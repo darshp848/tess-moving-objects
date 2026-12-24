@@ -16,8 +16,8 @@ Results under `results/part-a/`, claims in `CLAIMS-H.csv` and `CLAIMS-J.csv`, st
 
 ## Session G (Fable): second follow-up session, branch `fable-followup-2`
 Same work and rules as session F in `tasks/fable.md`. Read F's `CLAIMS-FABLE.csv` first and write your own `CLAIMS-G.csv`. Order at the start:
-1. S11 1-4 fast (973.4, 1831.6), z 27.0, V about 21, RA 211.267 Dec -30.087 at BTJD 1610.34, 13.2 px/day. Worker E has started: read what is there, tell E in your claims file that you take over, and go on. So bright an object without a match is most often a comet, an object with a poor orbit, or a reflection: test those three first.
-2. The three slow peaks of S13 1-3 (E's rule for unused images is on `survey-e`), then S7 1-3 slow z 9.55 and fast z 10.6, S30 1-3 fast.
+1. **Not S11 1-4 fast (z 27.0):** the lead took it at 12:33 UTC. Whatever your prompt says about it, leave it to the lead. (For the lead: a check against JPL's 4,099 comets and 11,699 orbits that reach 6 au found no match at that place and speed.)
+2. Start here. The three slow peaks of S13 1-3 (E's rule for unused images is on `survey-e`), then S7 1-3 slow z 9.55 and fast z 10.6, S30 1-3 fast.
 3. After that, every new peak of z 8 or more that session K finds no known object for.
 
 ## Session K (Sonnet): known-object desk, branch `known-desk`
