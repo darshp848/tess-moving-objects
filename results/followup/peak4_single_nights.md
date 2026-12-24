@@ -2,7 +2,9 @@
 
 Session A, 24 December 2026. Nothing was sent to anyone. The measurements were made by AI agents; no astronomer has reviewed them.
 
-**Result: 7 nights reach the limit by themselves in session A's first measurement: 5 in Pan-STARRS (2010 to 2013) and 2 in ZTF (2018, 2022). All are weak, S/N 5.1 to 6.2, and all are stacks of 2 to 6 images of one night. Three of them hold in all three measurements made in this session: 2010-11-07, 2011-10-23 and 2013-11-28.** Session R's code passes only the first of the three by itself (table below). One orbit fits all seven (chi2 8.7 for 14 numbers). No single image counts by itself.
+**Added in the evening: a third camera sees it.** 24 usable Mt Lemmon nights of 2020 to 2026, added at the places predicted before, give S/N 16.7 where 14.6 is expected; all 24 are positive. Three of them pass alone: 2023-09-22, 2024-10-25 and 2024-11-12 (S/N 5.2 to 5.4). Mt Lemmon played no part in the search or in the orbit. See the last section. **So 10 nights in all**, each of them weak.
+
+**The first seven: 7 nights reach the limit by themselves in session A's first measurement: 5 in Pan-STARRS (2010 to 2013) and 2 in ZTF (2018, 2022). All are weak, S/N 5.1 to 6.2, and all are stacks of 2 to 6 images of one night. Three of them hold in all three measurements made in this session: 2010-11-07, 2011-10-23 and 2013-11-28.** Session R's code passes only the first of the three by itself (table below). One orbit fits all seven (chi2 8.7 for 14 numbers). No single image counts by itself.
 
 ![single nights](peak4_single_nights.png)
 
@@ -103,6 +105,10 @@ Heliocentric elements at JD 2458828.43 (10 December 2019), n-body fit of the ZTF
 - The nights were looked for near the ZTF path, so part of this agreement is built in. The search ellipses had half axes of 4.4" to 8.0" by 1.3" to 1.6", and the five peaks lie within 0.45" of the ZTF path. Random places in those ellipses fit one orbit as well in 54 of 200,000 trials (`p4_ps1_chance.json`).
 - With the three firm nights only there are six numbers for six elements. Then the prediction is loose (34" along the path in 2018) and agrees at chi2 2.1 for 2.
 - One choice changed at a time (`orbit_changes.json`): without Pan-STARRS a 39.187, without ZTF 39.184, without the two threshold nights 39.189, times moved by 7 s 39.184, places moved by 0.1" 39.184 (all ± 0.003 to 0.005 au). Nothing moves a by more than 1.5 sigma.
+
+### With Mt Lemmon (after the fact)
+- The five Pan-STARRS nights and the three Mt Lemmon nights, **without any ZTF data**: one orbit, chi2 10.1 for 16 numbers and 6 free elements, a 39.181 ± 0.004 au (`p4_no_ztf.json`). ZTF alone gives 39.188 ± 0.011. The Mt Lemmon nights were looked for within 1.25" of the predicted place, so part of the agreement is built in.
+- All ten nights and the ZTF orbit: a 39.183 ± 0.003 au, chi2 14.8 for 20 numbers (`peak4_orbit4.json`).
 
 ### Resonance with Neptune
 On this orbit peak 4 goes round the Sun twice while Neptune goes round three times, as Pluto does. 21 orbits drawn from the fit, with errors three times as large, were followed for 200,000 years with the Sun and the four giant planets. All 21 stay in the 3:2 resonance: the resonance angle swings by 16 to 32 deg around 182 deg. The same program gives Pluto a swing of 82 deg around 179 deg, as it should (`p4_resonance.json`, `tools/archive/reson.py`). This rests on the orbit, so on the ZTF stacks and the seven nights.
