@@ -1,8 +1,13 @@
 {
- "s0006_1_3_slow_fwd_102_665": "agrees with DP2-U001 (SkyDex list, no designation): 0.2 px, 2.84 against 2.78, PA 275.5 against 275.1, V 22.1 against 22.3",
+ "s0006_1_3_slow_fwd_102_665": "agrees with DP2-U001 (SkyDex list) and MIT Candidate-6; see results/followup/s6_1_3_102_665_candidate6.md",
  "s0006_1_3_fast_fwd_1056_1391": "unexplained; point-like (0.86), all six parts positive",
  "s0006_1_3_slow_rev_371_1323": "reversed; dark and bright residue beside the peak in parts 5 and 6",
  "s0006_1_4_fast_fwd_960_1072": "unexplained; best peak of the part so far, follow-up running",
  "s0020_1_3_fast_fwd_1142_1127": "star residue: smeared in parts 2 and 5, nothing in part 4",
- "s0020_1_3_fast_fwd_940_2008": "path crosses asteroid Fringilla (V 13.6), at the edge of the CCD"
+ "s0020_1_3_fast_fwd_940_2008": "path crosses asteroid Fringilla (V 13.6), at the edge of the CCD",
+ "s0007_1_3_fast_fwd_1910_1125": "2026 EH139 (97-day arc): steady offset 13.6 to 14.0 px, same speed and direction; orbit error",
+ "s0007_1_3_fast_fwd_1868_338": "star residue: smeared in parts 3, 5 and 6",
+ "s0007_1_3_fast_fwd_377_1842": "path crosses asteroid Thusnelda (V 13.3)",
+ "s0007_1_3_slow_fwd_921_1774": "2026 ES136 (39-day arc): steady offset 8.4 to 8.8 px, same speed and direction; orbit error",
+ "s0007_1_3_slow_fwd_1666_1977": "unexplained; point-like, steady growth; orbit cloud to be computed"
 }

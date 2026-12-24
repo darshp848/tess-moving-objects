@@ -39,8 +39,6 @@ def cube(n):
 f = REPO/'CLAIMS-D.csv'
 if not f.exists(): f.write_text('sector,cam,ccd,part,claimed_utc\n')
 while subprocess.run('pgrep -f "search.field [0-9]"', shell=True, capture_output=True).returncode == 0: time.sleep(3)      # let a running field finish
-if 'rebuild' in sys.argv:
-    subprocess.run(['bash', str(REPO/'tools/d/rebuild.sh')]); print(f'{now():%H:%M} rebuild ended', flush=True)
 mine = {tuple(map(int, l.split(',')[:3])) for l in f.read_text().splitlines()[1:]}; fail = 0
 (REPO/'results/part-d').mkdir(parents=True, exist_ok=True)
 def queue():
@@ -48,6 +46,10 @@ def queue():
     while True:
         pf = REPO/'tools/d/priority.txt'; P = [tuple(map(int, l.split()[:3]))+('B',) for l in pf.read_text().splitlines() if l.strip()] if pf.exists() else []
         q = next((x for x in P+order() if x[:3] not in done), None)
+        rb = Path('/home/user/data/rebuild.txt')
+        if rb.exists():
+            J = rb.read_text().splitlines(); rb.unlink()
+            for j in J: print(f'{now():%H:%M} rebuild', j, flush=True); subprocess.run(['bash', str(REPO/'tools/d/rebuild.sh'), *j.split()]); print(f'{now():%H:%M} rebuild ended', flush=True)
         if q is None: return
         done.add(q[:3]); yield q
 for s, c, d, p in queue():
