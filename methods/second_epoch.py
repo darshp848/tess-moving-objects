@@ -64,6 +64,15 @@ if __name__ == '__main__':
         out = []
         for _ in range(24): b = max((k for k in hit if k[0] <= 55), key=lambda k: w[hit[k] & ~cov].sum()); cov |= hit[b]; out.append((b, round(float((w * cov).sum() / w.sum()), 2)))
         print('  greedy order of later fields and cumulative share:', out)
+    # partners of the northern first-epoch fields, best first; an object counts once per later field pair it adds
+    north = [j for j in A if j[0] > 13]; w = np.zeros(len(allq)); 
+    for lo, hi in ((6, 18), (1, 6)):
+        z = np.concatenate([ix[j][0][(ix[j][1] >= lo) & (ix[j][1] < hi)] for j in north]); w[z] += .5 / len(z)
+    cov = np.zeros(len(allq), bool); O = []
+    for _ in range(40):
+        b = max((k for k in hit if k[0] <= 55), key=lambda k: w[hit[k] & ~cov].sum()); cov |= hit[b]; part = sorted(((hit[b][ix[j][0]].mean(), j) for j in north), reverse=True)[:3]
+        O.append((*b, round(float(w[cov].sum()), 3), ' '.join(f'{j[0]}/{j[1]}-{j[2]}:{v:.2f}' for v, j in part if v > .02)))
+    c = csv.writer(open('methods/north_partners.csv', 'w')); c.writerow(['sector', 'cam', 'ccd', 'cumulative_share', 'first_epoch_fields_it_serves']); c.writerows(O); print('north, first-epoch fields', len(north), 'after 12, 24, 40 later fields', O[11][3], O[23][3], O[39][3])
     for lab in ('fast', 'slow'):
         q = [r for r in res if r['range'] == lab]; a = np.array([r['same_ccd'] for r in q if r['same_ccd'] is not None]); print(f"{lab}: {len(q)} first-epoch fields. Share seen again on the SAME CCD 26 sectors later: median {np.median(a):.2f}, max {a.max():.2f} ({len(a)} fields). Best single later CCD: median {np.median([r['best'][0][0] for r in q]):.2f}. All 4 CCDs of camera 1 in the best later sector: median {np.median([r['best_sector_cam1'][0] for r in q]):.2f}")
         for r in q[:40:4]: print('  ', r['field'], r['n'], 'same', r['same_ccd'], 'best', r['best'][:3], 'best sector', r['best_sector_cam1'])

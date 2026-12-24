@@ -8,6 +8,9 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 12 | **Second epoch for the Sector 14 to 23 fields** (none in the list) | 12 later fields hold 42% of the objects of those 24 fields, 24 hold 62% | - | 24 fields of 27 to 55 | **adopt if time is left** after `FIELDS.csv`: `methods/north_partners.csv`, top to bottom |
+| 9 | Chance links between noise peaks, two sectors two years apart | - | 1.2e-3 per pair fast (15 of 12,500), 0.8e-3 slow (8 of 10,500) | - | **change the linking rule**, see below |
+| 10 | Mask movers before the star fit, 4 times the radius for V < 14 | blocks on the comet's path: S/N +21 +- 2%; elsewhere +0.7%. Blind: 174 against 170 of 256 at 7.5 | reversed over 7: 11 against 13; over 7.5: 0 and 0 | +15 s | **better, but small. Do not stop the survey for it.** Use it if the code is changed anyway or a field with a bright comet is run again: `git cherry-pick 2fcab13` |
 | 11 | Check of the PRF width on 242 real stars (S19 1-2) | model right to 1% (median factor 0.991, by place 0.96 to 1.00) | - | 4 s | completeness is not inflated by the PRF |
 | 7b | Wrong PRF width; rotating sources | width x0.85: +0.17 mag, x1.15: -0.16, x1.3: -0.31. Rotation 0.3 and 0.8 mag peak to peak, 5 to 16 h: below 0.01 mag | - | - | no change needed |
 | 7a | Injections with orbits the search was not built for | retrograde 139/149 found (93 +- 2%), high radial speed 149/149, normal 197/200 (98.5 +- 0.9%), V 20.5 to 21.5 | - | - | no change needed. Name the small retrograde loss in the report |
@@ -26,6 +29,46 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 12. Partner fields for Sectors 14 to 23
+`FIELDS.csv` gives a second epoch only to the southern fields. For the 24 northern first-epoch fields the partners are Sectors 43 to 51, mostly n+27. `methods/north_partners.csv` ranks them by the share of objects each one adds (half weight for 6 to 18 px/day, half for 1 to 6). First: 49/1-3, 48/1-3, 50/1-3, 47/1-3, 49/1-4, 50/1-4, 48/1-4, 47/1-4. A peak in Sectors 20 to 23 can only be tested there. The same assumed population as in test 8.
+
+## 9. Chance links between two sectors
+Worker C tested wrong pairs of real-looking orbits. Most peaks between 6.5 and 7.5 are noise, so I drew random tracks of the search grid in S5 1-4 and in S32 1-4 or 1-3 and linked them with worker C's tool (same four conditions, errors 6 arcsec and 1 arcsec/day):
+
+| Range | pairs | links | per pair |
+|---|---|---|---|
+| fast, S32 1-4 | 2,500 | 3 | 1.2e-3 |
+| fast, S32 1-3 | 10,000 | 12 | 1.2e-3 |
+| slow, S32 1-4 | 2,500 | 8 | 3.2e-3 |
+| slow, S32 1-3 | 8,000 | 0 | under 4e-4 (95%) |
+
+What this means with the counts of S19 1-2 (about 80 forward peaks over 6.5 and 10 over 7):
+
+| Both sectors | chance links per pair of CCDs (fast) |
+|---|---|
+| 6.5 and 6.5 | 8 |
+| 7.0 and 7.0 | 0.12 |
+| one peak of 7.5 against all over 6.5 | 0.1 |
+| one peak of 7.5 against all over 7.0 | 0.012 |
+
+- **The present list (6.5 in both sectors) cannot give fewer than 0.1 chance links.** Suggested: at least 7.5 in one sector and 7.0 in the other.
+- Count over the whole survey: 20 peaks over 7.5, each tried in two later CCDs at 7.0, give about 0.5 chance links. So **a link of two sectors is not a confirmation**. It needs a third sector or ground images.
+- Two filters do not help enough. Requiring e < 0.7 and i < 45 keeps 11 of the 23 links. Smaller errors (4 arcsec, 0.6 arcsec/day) gave 0 of 4,000 fast and 8 of 4,000 slow links. Errors of recovered injections at S/N 7 to 8.5 are 2.2 arcsec and 0.3 arcsec/day (68%, 19 objects), so this may be safe, but the loss of real pairs was not measured.
+- Limits: one pair of fields, two years apart; pairs share tracks, so the errors are larger than counting suggests.
+
+## 10. Movers masked before the star fit
+Known movers got zero weight only after the fit, so the principal components had already learned them and spread their light over all bins of the block. Now their pixels are filled by interpolation in time first. Same injections, three strips of S19 1-2, 59 pieces in blocks crossed by movers brighter than V 14 and 312 in others:
+
+| | on the path: S/N ratio | noise | elsewhere: S/N ratio | noise values beyond 4 sigma, elsewhere |
+|---|---|---|---|---|
+| before | 1 | 1.01 | 1 | 1.5e-3 |
+| fill first | 1.060 +- 0.011 | 0.96 | 1.008 | 0.35e-3 |
+| radius x 1.7 | 1.098 +- 0.013 | 0.93 | 1.007 | 0.35e-3 |
+| x 2.5 | 1.171 +- 0.015 | 0.88 | 1.007 | 0.35e-3 |
+| x 4 (chosen) | 1.209 +- 0.015 | 0.86 | 1.007 | 0.35e-3 |
+
+Full blind run on the test 2 cube: 8 injections gained, 4 lost at 7.5; at an equal number of reversed peaks (10) 9 gained, 1 lost. That is about 2 sigma. The slow range was not tested with it.
 
 ## 7b and 11. PRF width and rotation
 The same 1500 orbits at V 21.0, injected with a wider or narrower PRF. The true-track S/N falls about 1% for each 1% of extra width, because the light is spread over more noisy pixels. So the MAST model matters. Test on real stars: 282 isolated, unsaturated stars in one frame, model fitted with a free width. 242 good fits, median factor 0.991, middle half 0.966 to 1.006; 0.96 to 0.97 near the left middle and top. The error on the completeness is therefore under about 0.04 mag, and on the safe side. One frame of one field was tested, so pointing drift inside a bin is not included. Rotation (two maxima per turn) does not matter at a fixed mean flux.
@@ -77,6 +120,8 @@ Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e und
 **Test 10, mask bright moving objects before the star fit** (written 09:45). Pixels within the mask radius of a known bright mover are replaced by values interpolated in time before splines and components are fitted, and still get zero weight afterwards. Keep it if S/N or noise tails improve in the blocks the comet crosses and nothing changes elsewhere (within 1%).
 
 **Test 9, chance links between noise peaks** (written 09:35, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
+
+**Test 12, partners of the northern fields** (written 10:25): geometry only, no threshold.
 
 **Test 6, negative-flux null** (written 09:26). Same cube as test 2, cleaned with your current version, searched forward and reversed, then again with the sign of the flux changed. Useful as a second null if its counts over 6.5 and 7 agree with the reversed counts within Poisson errors. If it gives more, it shows troughs left by star subtraction and is worth looking at; it never replaces the reversed count.
 
