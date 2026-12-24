@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 17:45 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 17:50 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -48,6 +48,9 @@ Updated 17:45 UTC. Running part C, last to first in each group, on commit 35ee0c
 - Limit of the E check: the known object 2025 MT437 in S39 1-4 (z 8.3) gets only 5.6 and so counts as "not supported" under the 6.0 rule. "Not supported" is not evidence against a peak near the limit.
 - S5 1-1: 2010 VW11, 2003 UZ117, 2014 WF510 and 2010 VK201 found blind (z 14 to 30). The two unmatched slow peaks are probably already reported objects: (697, 1203) z 8.8 = GCT0028 (0.4 px, V 22.2, i 22.5 against 22.7 deg from the track) and (416, 980) z 8.1 = GCT0264 (0.6 px, V 22.5, i 23.8 against 23.8). Those orbits have no published place along the orbit; 0 of 40 shifted tracks got such a match in each case.
 - S6 1-1 fast (661, 1825): ZTF does not decide it (S/N 3.0 against 4.5 in the forward test; the control object of V 22.0 also failed there). Still a one-sector peak. Boxes for Sector 33 1-1 (41% of the orbits) and 1-2 (54%) were written before either CCD was looked at: `results/followup/predictions_s0006_661.json`.
+- **S6 1-2 slow (548, 1259): confirmed from the ground in ZTF on the second try** (273 images, S/N 26.4; a 40.9, e 0.111, i 32.7, r 41.0 au; r mag 21.95). The first run with the unchanged method failed (8 usable images); the changed search was written down before later images were listed, and the pass limits stayed the same. The last two forward tests gave 13.1 and 18.1 against 4.7 and 4.5 at 200 shifted places. No match in the lists checked. No independent review yet. S6 1-2 fast (203, 1339): not decided. (1123, 1111): not followed up.
+- S38 1-2: slow z 10.0 at (902, 1743) is NSC0474 (reported by Giorgi, Zenodo 25157200; 0.8 px off), not in the MPC file. Fast z 14.0 is comet C/2017 F2 (PANSTARRS).
+- S6 1-1 fast (661, 1825): worker B's S33 1-2 has one passing peak in the box, z 6.6 only, where roughly 0.1 to 0.3 are expected by chance (my estimate); joint fit under way.
 
 
 ## Fields
@@ -118,10 +121,10 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0032_1_3 | fast | 1179.0 | 806.3 | 2187.24 | 9.78 | 1.59 | 10.9 | 7.8 | nothing | not run |
 | 0032_1_3 | slow | 730.9 | 552.2 | 2187.25 | 4.29 | 0.18 | 49.2 | 13.6 | REPORTED 2025 NA562, REPORTED V003, CROSS (201) Penelope | not run |
 | 0032_1_4 | slow | 1985.8 | 15.7 | 2187.25 | 2.09 | 0.12 | 96.6 | 8.3 | nothing | not run |
-| 0037_1_3 | fast | 1570.4 | 1009.7 | 2319.94 | 16.23 | -0.26 | 14.0 | 8.2 | not run | not run |
-| 0037_1_3 | fast | 1894.6 | 387.1 | 2319.94 | 16.12 | -1.63 | 8.4 | 7.7 | not run | not run |
-| 0037_1_3 | slow | 1444.0 | 1010.8 | 2319.97 | 6.31 | -0.14 | 33.0 | 8.9 | not run | not run |
-| 0037_1_3 | slow | 553.5 | 1789.0 | 2319.97 | 4.43 | -0.54 | 29.2 | 7.6 | not run | not run |
+| 0037_1_3 | fast | 1570.4 | 1009.7 | 2319.94 | 16.23 | -0.26 | 14.0 | 8.2 | nothing | not run |
+| 0037_1_3 | fast | 1894.6 | 387.1 | 2319.94 | 16.12 | -1.63 | 8.4 | 7.7 | nothing | not run |
+| 0037_1_3 | slow | 1444.0 | 1010.8 | 2319.97 | 6.31 | -0.14 | 33.0 | 8.9 | WEAK 2025 KS53, CROSS (407) Arachne | not run |
+| 0037_1_3 | slow | 553.5 | 1789.0 | 2319.97 | 4.43 | -0.54 | 29.2 | 7.6 | WEAK 2014 FZ69, WEAK 2026 ER145, REPORTED GCT0018 | not run |
 | 0037_1_2 | fast | 375.5 | 1525.5 | 2319.94 | -12.22 | -0.99 | 17.8 | 23.4 | nothing | not run |
 | 0037_1_2 | fast | 610.1 | 1333.2 | 2319.94 | -16.39 | -5.01 | 9.0 | 7.8 | nothing | not run |
 | 0037_1_2 | fast | 1393.3 | 1916.7 | 2319.94 | -17.01 | -1.92 | 4.1 | 7.6 | nothing | not run |
