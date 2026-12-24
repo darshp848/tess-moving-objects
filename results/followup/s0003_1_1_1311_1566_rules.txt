@@ -27,3 +27,32 @@ Control: 50 shifted places per image.
 2026-12-24 15:47:27 UTC. CHANGE for speed, all images. A source is called fixed, and fails, if the Legacy DR10 catalog has a source within 1 arcsec with
  more than half of its flux. The others are compared with up to 8 (not 12) images of other nights. Seen before this change: for the peak (2022.9, 1983.5) one chip
  (c4d_180911_033735 g, S17, 18% of the cloud, too shallow to count) with no passing source; for the peak (1311.0, 1565.8) nothing.
+
+2026-12-24 16:56:21 UTC. RESULT 1.
+ 7 Sep r (depth 23.66, counts): one source passes. 14.481676 -16.657546, S/N 10.0, r 22.91, width 1.16, others at most 1.2; control 2 of 50.
+ 11 Sep r (depth 23.22, 0.08 mag too shallow to count): 14.415963 -16.705434 passes a) to d), S/N 6.4, r 22.96; control 0 of 50. The 7 Sep place and the TESS track alone
+  predict it with 1 sigma 1.9, 1.5 arcsec: measured minus predicted 3.2, -2.4, chi2 2.8.
+ 11 Sep g (depth 23.82, too shallow): same place, S/N 6.7, but width 1.98: FAILS d).
+ 7 Sep g (depth 24.00, counts): NO source passes. A source 1.5 arcsec south of the r place has S/N 6.9 and width 1.89: FAILS d).
+ 1 Sep z (depth 22.16, too shallow): half of the region on the chip, nothing passes.
+ Strictly only ONE counted image passes. By the words of the rule: linked candidate (one sector and one ground night), not settled.
+SEEN AFTER THE FACT: in all four images of 7 and 11 Sep the source is double: two nearly equal stars, the second 1.3 to 1.7 arcsec south. Gain in chi2 of two stars over
+ one: 71, 24, 30, 14; ordinary stars of 22.0 to 22.6 mag gain 5 to 7 in the middle (largest 32 in r and 13 to 18 on 11 Sep; one blend in g).
+ This explains the failed widths. It was noticed after the look and is not a pass.
+RULE 2, written before the look. Light centre of the four images and the track: chi2 5.9 for 12 numbers.
+ 1 Sep z, c4d_180901_090610, chip N14, mid 58362.37976: predicted centre 14.573548 -16.584294 (sd 0.57, 0.38). The image is too shallow to count as a pass.
+ Test: summed light in a circle of 1.6 arcsec radius at the best place within 1.5 arcsec, against 200 random empty places on the chip with the same freedom.
+ Expected z of both together about 21.9 (r-z 0.4), so S/N about 4 to 5. Evidence for: fewer than 5% of the random places do as well. No statement otherwise.
+RULE 3 for any later night: a) to c) as rule 1; d) width 0.75 to 2.6, and two stars of the image's own width must fit better than one by a chi2 gain over 15,
+ with the southern one 1.0 to 2.0 arcsec from the northern one; or, where the seeing hides the double, the summed light must be right to 0.5 mag.
+
+2026-12-24 17:21:56 UTC. RESULT 2 (1 Sep z): summed light 3.7 sigma over the middle of the random places, 4.5% of them do as well; but a fixed catalog source of
+ z 23.28 lies 0.6 arcsec from the place. The image says nothing about the peak.
+RULE 4, MPC isolated tracklets. Seen so far: a list of 25 lines nearest to the middle of the path, no fit yet. Written before any fit.
+ Every tracklet inside the region (spread under 1 deg) is fitted with the track and the 7 and 11 Sep light centres: first and last observation, 0.3 arcsec per
+ axis. It fits if the chi2 of all numbers has p > 0.01 and the orbit is bound. One fitting tracklet proves nothing. Two tracklets of different nights that fit
+ one orbit together (p > 0.01) support the peak. Control: the same count with all tracklet places shifted by 0.3 to 0.6 deg in 20 directions.
+ 2026-12-24 17:22:22 UTC, before any fit: 'spread' means the 95% distance from the middle of the cloud (the largest value leaves only 2018 and 2019).
+
+2026-12-24 17:23:20 UTC. RESULT 4. 364 tracklets near the path, 2016 to 2022. One is slower than 200 arcsec a day and does not fit (chi2 226 for 4 numbers).
+ None passes; shifted places: none in 20. END. The peak stays a linked candidate.

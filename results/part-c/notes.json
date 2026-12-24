@@ -38,9 +38,9 @@
  "s0037_1_4_slow fwd 1840 1796": "ARTEFACT: ring-shaped star residue beside a bright star",
  "s0003_1_1 fwd 829 1433": "REAL AND ALREADY KNOWN: Centaur GCT0088, found blind a second time. It lies in the box written at 12:53 UTC for the S30 1-3 peak; both links give a 24.18, e 0.489, i 29.21 from TESS alone (chi2 0.6 for 3)",
  "s0003_1_1 fwd 1085 811": "ARTEFACT: residue, low weight, bright asteroid (387) Aquitania crosses",
- "s0003_1_1_slow fwd 2023 1983": "UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C)",
- "s0003_1_1_slow fwd 2023 1984": "UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C)",
- "s0003_1_1_slow fwd 1311 1566": "UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C)",
+ "s0003_1_1_slow fwd 2023 1983": "CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed",
+ "s0003_1_1_slow fwd 2023 1984": "CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed",
+ "s0003_1_1_slow fwd 1311 1566": "LINKED CANDIDATE (one sector plus one ground night): a faint source on 7 and 11 Sept 2018 moves as TESS asks, only one image passes strictly, and it looks double. r 39.6 au. a and e not known. See results/followup/s0003_1_1_1311_1566_ground.md",
  "s0023_1_1 fwd 216 556": "ARTEFACT: star residue, signal only at the two ends",
  "s0023_1_1_slow fwd 1694 330": "ARTEFACT: star residue beside a bright pair",
  "s0021_1_1_slow fwd 1334 1213": "UNEXPLAINED, open. Clean point source. NOT found in S48 1-2, which holds 70% of its orbits and should have shown it at z near 10. ZTF test running",
@@ -49,5 +49,6 @@
  "s0004_1_2 fwd 252 2003": "OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up",
  "s0004_1_2 fwd 708 190": "OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up",
  "s0048_1_2 fwd 1977 1036": "ARTEFACT: smear at the CCD edge, low weight, asteroid (292) Ludovica crosses",
- "s0048_1_2_slow fwd 630 1665": "UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2"
+ "s0048_1_2_slow fwd 630 1665": "UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2",
+ "s0034_1_2_slow fwd 653 1673": "Probably 2026 EN130: 12 px from its predicted place, same speed and direction, 39-day arc"
 }

@@ -1,0 +1,23 @@
+2026-12-24 17:13 UTC. RULE 1 for peak S48 1-2 slow (629.7, 1664.7), z 8.7. Written before any ground pixel was loaded; exposure lists only.
+STEP 0, NSC0004 (Giorgi table; a 76.202, e 0.53614, i 19.9861, node 46.342, perihelion 97.974): does NOT fit the track. With only the anomaly free, in 27 readings
+ (barycentric, heliocentric, mixed; nine epochs 2014 to 2025) the best miss is 57 E 142 N arcsec and 1.8, 1.5 arcsec/day, TESS chi2 1496 for 4 numbers.
+ It would also need perihelion in late 2024, while the table has r = q (35.347 au), so perihelion within months of its own epoch. Other list objects miss by more.
+ day -50  2021-12-23 00:00 UTC  RA 149.52347 Dec +34.08737  1 sigma along the long and short axis 85.5 x 26.4 arcsec
+ day -32  2022-01-10 00:00 UTC  RA 149.21612 Dec +34.29330  1 sigma along the long and short axis 33.7 x 17.1 arcsec
+ day -16  2022-01-26 00:00 UTC  RA 148.86186 Dec +34.46610  1 sigma along the long and short axis 10.8 x 9.3 arcsec
+ day +0  2022-02-11 00:00 UTC  RA 148.46248 Dec +34.61391  1 sigma along the long and short axis 4.6 x 4.1 arcsec
+ day +16  2022-02-27 00:00 UTC  RA 148.05318 Dec +34.72392  1 sigma along the long and short axis 10.1 x 8.9 arcsec
+ day +32  2022-03-15 00:00 UTC  RA 147.66987 Dec +34.78827  1 sigma along the long and short axis 35.3 x 16.5 arcsec
+EXPECTED V 22.7 on our scale, so r about 22.4 (22.1 to 22.8).
+ZTF has only 19 images within 32 days (none before 12 February: the survey paused), limits about 20.4, and 33 more at days 48 to 80.
+TEST 1: ZTF +-32 d, same code and cuts as before. PASS: p < 0.01 and S/N >= 5 against 168 control regions. A test only if artificial r 22.4 is found in at least half
+ of the cases. Artificial r 22.0 too. KNOWN-OBJECT CONTROL: (523774) 2014 XV40 (V 21.6), peak 1792, 775 of the same field.
+ If it passes, later images and Bok images follow as for S21. If it is too shallow, ZTF says nothing and is not used.
+
+2026-12-24 17:19 UTC. RESULT 1: NO TEST. 15 images, S/N 4.8, highest control 5.5, p 0.27. Artificial r 22.4 found in 10%, r 22.0 in 70%: too shallow for this peak.
+ The control 2014 XV40 passes (S/N 13.4, highest control 7.3). No image of CFHT, HSC, DECam, Bok or Mosaic-3 is listed near the path from November 2021 to May 2022.
+SECTOR 21 cam 1 CCD 1 (searched already) holds 86% of the orbits in February 2020. No peak of z 6.5 or more there links. Between z 5.5 and 6.5 one of eight slow peaks in the
+ region links: S21 1-1 (1632.0, 1718.1), z 5.7, chi2 1.4 for 3, r 43.0. That is weak and was found by looking below the limit.
+RULE 2, written before any image at that place was loaded: ZTF difference images +-32 d around MJD 58884 (winter 2020, much deeper), with the orbit cloud of THAT S21 track,
+ errors 5 arcsec and 0.8 arcsec/day. Same code. Pass p < 0.01 and S/N >= 5. Test if r 22.4 is found in half of the cases. If it passes, one orbit for both sectors and ZTF
+ is fitted and must predict Bok images of 2016 to 2018. If it fails, the S21 link is dropped.

@@ -1,0 +1,64 @@
+2026-12-24 16:28 UTC. RULE 1 for peak S21 1-1 slow (1333.9, 1213.3), z 10.7. Written before any ground pixel was loaded; exposure lists only.
+STEP 0, known objects: 16,707 orbits (MPCORB 23 Dec 2026, JPL comets, merged SkyDex, GCT and Giorgi list) moved to any place on their orbit. Ten pass within
+ 1.5 deg with a motion within 9 arcsec/day of the measured 97. All those with a known anomaly are 59 deg or more from the track in February 2020; the two long-period
+ comets without one here miss by 0.6 and 0.9 deg. SkyDex SFJC0021 comes closest (0.5 deg, 1.7 arcsec/day), but it was seen in October 2021, and its orbit puts it
+ 121 deg away. No known object fits. results/OBJECTS.md (lead, 14:38 UTC) does not hold this peak.
+ORBITS as for S30 and S36: bound, distance flat in ln(r), errors 4 arcsec and 0.5 arcsec/day; 27 to 44 au from TESS. Places from Palomar:
+ day -50  2019-12-17 00:00 UTC  RA 152.27466 Dec +35.89957  1 sigma along the long and short axis 137.6 x 26.4 arcsec
+ day -32  2020-01-04 00:00 UTC  RA 151.97611 Dec +36.15898  1 sigma along the long and short axis 50.5 x 16.6 arcsec
+ day -16  2020-01-20 00:00 UTC  RA 151.59166 Dec +36.38495  1 sigma along the long and short axis 12.2 x 8.7 arcsec
+ day +0  2020-02-05 00:00 UTC  RA 151.12877 Dec +36.58554  1 sigma along the long and short axis 4.7 x 4.1 arcsec
+ day +16  2020-02-21 00:00 UTC  RA 150.62830 Dec +36.74235  1 sigma along the long and short axis 12.9 x 9.4 arcsec
+ day +32  2020-03-08 00:00 UTC  RA 150.13517 Dec +36.84293  1 sigma along the long and short axis 46.3 x 17.6 arcsec
+EXPECTED V 22.4 on our scale. On the S30 peak r in ZTF was our V minus 0.3, so r about 22.1; 21.8 to 22.6 allowed.
+TEST 1, ZTF difference images, same code and cuts (listed limit 19.0 or deeper, infobits below 33554432, rigid shifts up to 12 arcsec, 168 control regions):
+ -16 to +16 d and -32 to +32 d around MJD 58884.0. PASS (run): p < 0.01 and S/N >= 5. A test only if artificial r 22.0 is found in at least half of the cases.
+KNOWN-OBJECT CONTROLS, same code, +-32 d, orbits from their TESS tracks: (315530) 2008 AP129 (V 20.8) and (495603) 2015 AM281 (V 21.2). Both must pass.
+TEST 2, if one run passes: one free orbit through the +-32 d images. Its chain (no rigid shift) must predict ZTF images of days -60 to -32 and 32 to 80, not used before:
+ best S/N over the chain against 200 rigid shifts of 40 to 120 arcsec; pass p < 0.01 and S/N >= 4. Artificial r 22.0 and 22.3 give the depth.
+TEST 3, if test 2 passes: refit, then other ZTF seasons in the same way, nearest first, each written here with its spread before it is loaded; then Bok, Mosaic-3,
+ CFHT, HSC and DECam images: S/N >= 5 inside the 95% region, < 3.5 at the place on other nights (at least 3), width 0.75 to 1.35 of stars, 50 shifted places,
+ one orbit with chi2 p > 0.01; depth g 23.0, r 22.6, z 22.0 or deeper. Times: header start plus half the exposure. Two nights passing = stop.
+"Confirmed from the ground" needs two nights in single images, or, for sums only, test 1 and at least two independent predictions (named "stacks only").
+
+2026-12-24 16:35 UTC. RESULT 1. Both runs pass.
+ -16 to +16 d: 74 images, S/N 12.55, highest of 168 controls 9.02, p 0.006, shift 1 W 2 N, r 22.1. Artificial r 22.0 / 22.4 found in 100 / 95%.
+ -32 to +32 d: 133 images, S/N 12.85, highest control 10.82, p 0.006, same shift, r 22.4; odd and even images 8.2 and 9.9. r 22.0 / 22.4: 100 / 85%.
+ One free orbit (124 images): S/N 16.6 twice, 300 rigid shifts reach 3.6, TESS chi2 0.7. r 30.54 au, a 38.7, e 0.25, i 22.41, forward.
+ Coordinator, 16:29: S48 1-2 has no match above z 6.5. Not used here. Test 2 is run next as written.
+
+2026-12-24 16:36 UTC. RESULT 2: PASS. 40 images of days -57 to 72, not used in the fit, no shift allowed: S/N 10.15; 200 shifted places median 2.4, highest 4.4, p 0.005
+ (lowest possible). r 22.1. Days before and after separately 7.9 and 6.4. Artificial r 22.0 and 22.3 found in 100%.
+TEST 3, other ZTF times, one after the other, refit after each pass. The script writes the spread of the chain here before it loads any image of that window.
+ Windows (days from 2020-02-05): -170 to -60 and 80 to 150; 200 to 520; -560 to -170; 560 to 900; 900 to 1260; -720 to -560. Pass for each as in test 2
+ (best S/N over the chain, 200 rigid shifts, p < 0.01, S/N >= 4). A window that fails is not used in the refit; if it had the depth, the run stops there.
+ 16:36 UTC   refit with 159 images: S/N 20.08 and 20.10, 300 rigid shifts at most 3.03, TESS chi2 0.72. r [30.499, 30.509, 30.519] rho [29.593, 29.603, 29.613] a [38.933, 39.223, 39.507] e [0.256, 0.268, 0.28] q [28.429, 28.699, 28.967] i [22.407, 22.408, 22.408]
+ 16:40 UTC window [(-170, -60), (80, 150)]: 67 images listed; place (RA, Dec, sd E and N in arcsec): day -170 149.3075 35.6278 4.1 0.7; day -60 152.2587 35.7368 0.5 0.4; day 80 149.1784 36.6377 0.5 0.4; day 150 150.1413 35.5329 2.0 1.4
+ 16:41 UTC   result: 48 images, S/N 9.06, 200 shifts median 1.93 highest 3.80, p 0.0050: PASS
+ 16:43 UTC   refit with 206 images: S/N 23.03 and 23.04, 300 rigid shifts at most 3.17, TESS chi2 0.73. r [30.507, 30.509, 30.51] rho [29.602, 29.603, 29.604] a [39.182, 39.236, 39.314] e [0.267, 0.269, 0.272] q [28.609, 28.677, 28.729] i [22.408, 22.408, 22.408]
+
+2026-12-24 16:48 UTC. The season runs were stopped after the first window (passed above), because single images are a better test. The 2020-21 window was only listed.
+RULE 4, Bok 90prime and Mosaic-3 images, written before any of their pixels were loaded (viewer list only). Orbit: chain fitted to TESS and 206 ZTF images (chs1).
+ Eight images of 2016 to 2018 list the place on a chip. MJD and exposure time from the viewer page, middle = start plus half. sd E and N in arcsec:
+  ksb_180221_090025 g 58170.375893  144.955807 38.322535   2.2 1.0     ksb_170302_080645 g 57814.338586  141.824488 39.025866   4.8 1.9
+  ksb_160211_070222 g 57429.293921  139.585220 39.534233   8.2 2.8     ksb_160216_055141 r 57434.244841  139.424925 39.563626   8.3 2.8
+  k4m_160225_070537 z 57443.296100  139.140917 39.600535   8.4 2.8     ksb_160313_052110 r 57460.223556  138.669183 39.608847   8.6 2.7
+  ksb_160402_044319 r 57480.197144  138.273303 39.518502   8.7 2.6     ksb_160402_044927 r 57480.201408  138.273239 39.518472   8.7 2.6
+ Pass rule as written at the top (S/N >= 5 in the 95% ellipse, < 3.5 on other nights, at least 3 of them, star-like, 50 shifted places; depth g 23.0, r 22.6, z 22.0).
+ Order: 2018 g, then 2017 g with the first chain; refit; the new places are written here; then 2016. Expected g 22.5 to 23.0, r 21.9 to 22.4, z 21.3 to 22.0.
+
+2026-12-24 16:53 UTC. RESULT 4, first two images: BOTH PASS.
+ 2018-02-21 g 144.954118 38.323265  S/N 11.1, g 22.63, width 1.01, chi2 5.97 (limit 5.99; the chain error is probably a little too small), others at most 1.6 (9 images)
+ 2017-03-02 g 141.821620 39.026913  S/N 10.2, g 22.73, width 1.03, chi2 4.15, others at most 1.6 (8 images)
+ One passing source each, 0 of 50 shifted places in both. Depth g 23.50 in both (counts).
+
+2026-12-24 16:55 UTC. REFIT with TESS, 204 ZTF images and the two Bok places (0.1 arcsec): ground chi2 0.6 for 4 numbers, TESS chi2 0.7. Two nights have passed.
+ One more prediction, to close it, written before the pixels of 2016 were loaded: ksb_160313_052110 r 138.664989 39.610197 and ksb_160402_044319 r 138.269109 39.519778
+ (sd 0.3 and 0.13 arcsec, plus 0.2 per axis in the test). Same pass rule. Further images are not needed.
+
+2026-12-24 17:00 UTC. RESULT 4, third night: 2016-03-13 r PASS: 138.665167 39.610166, S/N 8.5, r 22.15, width 0.94, 0.6 arcsec from the place written before (chi2 2.99), others at
+ most 1.7 (8 images), 0 of 50 shifted places. Depth r 22.73 (counts). 2016-04-02 r: the place is off the chip, no test.
+ One orbit, TESS, 204 ZTF images and three Bok places: ground chi2 2.2 for 6 numbers. The image work stops here.
+17:02 UTC, final known-object check, no rule written before: the MPC file of isolated tracklets holds C1M26KP (V00 = Bok 90prime, 2026-02-24, 4 positions, G 21.7 to 22.0),
+ 0.0 to 0.2 arcsec from this orbit. It is the only tracklet of 2004 to 2026 within 60 arcsec of the path.
+17:06 UTC, controls of rule 1: 2008 AP129 S/N 56.6 (highest control 26.1) and 2015 AM281 S/N 36.6 (7.8), both p 0.006: pass. They were run after tests 1 to 4, not before.

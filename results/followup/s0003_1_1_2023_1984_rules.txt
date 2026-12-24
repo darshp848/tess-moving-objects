@@ -38,3 +38,59 @@ Control: 50 shifted places per image.
  11 Sep r, g: only 0.03 to 0.21 of the cloud on good pixels; no passing source.
  One orbit with the TESS track: chi2 7.0 for 20 numbers, 6 parameters. r 36.7 +- 0.5, i 22.6.
  Next: known-object lists with this orbit, before more images.
+
+2026-12-24 16:23:42 UTC. LISTS with the orbit of result 1: 12,718 orbits (a over 20 au in MPCORB of 23 Dec 2026; the 3,152 of supp.json). None fits. Nearest
+ with a good orbit: GCT0112, 1124 arcsec away.
+RULE 2, written before any pixel at these places was looked at. Orbit cloud from the track and the 8 positions of 3, 7, 8 Sep 2018:
+ c4d_180812_052650 r 40 s mid 58342.22720  17.823370 -12.562790  cov 31.625 0.089 0.626  chips decam-764661-N26
+ c4d_180812_052758 g 81 s mid 58342.22823  17.823361 -12.562800  cov 31.619 0.089 0.626  chips decam-764662-N26
+ Same test as rule 1. Both images must show the source. The joint orbit must have chi2 p > 0.01.
+
+2026-12-24 16:29:44 UTC. RESULT 2 (12 Aug 2018): both images count and pass. r S/N 22.3, r 21.95, offset -1.3, 0.2 arcsec (chi2 0.14); g S/N 21.1, g 22.66, offset
+ -1.2, 0.2 (chi2 0.09). Other nights at most 1.3 within 1 pixel. Control 0 and 0 of 50. This night was predicted without being used: the peak is settled by rule 1.
+ Joint fit: chi2 7.9 for 24 numbers. r 36.70 +- 0.05, i 22.64 +- 0.06; a still open (about 45 to 250 au).
+RULE 3 for other seasons, written before any pixel at these places was looked at. Regions from track and 10 positions:
+ c4d_191008_041156 i 90 s mid 58764.17548  18.456399 -11.895857  cov 5786.517 4552.403 3591.798  chips decam-901457-S6,decam-901457-S7
+ c4d_191009_035640 i 90 s mid 58765.16488  18.435191 -11.902849  cov 5807.529 4567.447 3603.544  chips decam-901823-S21
+ Same test. The two October 2019 nights must show the same object: from any passing source of 8 Oct (or 9 Oct) the joint orbit must predict the source of
+ the other night within its 95% ellipse, with chi2 p > 0.01 for all data. i expected 21.3 to 22.0.
+
+2026-12-24 16:36:44 UTC. RESULT 3 (Oct 2019). The pair rule could NOT be met. 9 Oct i (depth 22.51, too shallow to count) has two passing sources; control 2 of 50.
+ i 20.82: its orbit puts it on a good pixel of 8 Oct, S/N there 1.2. Excluded, another object.
+ i 21.52 (18.433681 -11.903363, S/N 12.5, width 0.91): joint chi2 8.3 for 26 numbers. Its 8 Oct place falls between chips. Not confirmed; TRIAL position only.
+ 8 Oct (0.45 of the region on good pixels): no passing source.
+
+2026-12-24 16:40:20 UTC. RULE 4, written before any pixel at these places was looked at. Orbit: result 3 with the TRIAL position of 9 Oct 2019.
+
+ The regions are strips 14 to 60 arcsec long (1 sigma) and about 0.2 arcsec wide; 0.2 arcsec per axis is added.
+ Same test as rule 1. First 25 Oct 2020 (030242) and 22 Nov 2020 (003201). If a source passes, the refit must predict all other images (small regions, written
+ before each look). If deep enough images show nothing on good pixels, the trial position is wrong and is dropped.
+2026-12-24 16:41:25 UTC. Table of rule 4 (it was missing above by mistake; no pixel was looked at in between):
+ c4d_161002_043951 r 90 s mid 57663.19327  13.707335 -15.459942  cov 2277.877 1708.820 1281.959  chips decam-579897-S25
+ c4d_161002_044153 i 90 s mid 57663.19466  13.707304 -15.459953  cov 2277.899 1708.830 1281.961  chips decam-579898-S25
+ c4d_161002_044353 g 90 s mid 57663.19603  13.707273 -15.459963  cov 2277.921 1708.840 1281.964  chips decam-579899-S25
+ c4d_201025_015345 i 90 s mid 59147.07952  19.636963 -10.806547  cov 158.303 148.769 139.852  chips decam-948344-N8
+ c4d_201025_030242 i 90 s mid 59147.12740  19.635938 -10.806760  cov 158.065 148.638 139.816  chips decam-948378-N23
+ c4d_201121_005754 i 90 s mid 59174.04074  19.126789 -10.852555  cov 59.578 90.224 136.718  chips decam-956299-N19
+ c4d_201121_010354 i 90 s mid 59174.04491  19.126721 -10.852550  cov 59.568 90.218 136.720  chips decam-956302-S9
+ c4d_201122_003201 i 90 s mid 59175.02276  19.111353 -10.851242  cov 57.268 88.648 137.308  chips decam-956618-S28
+ c4d_201122_005355 i 90 s mid 59175.03797  19.111111 -10.851220  cov 57.232 88.623 137.317  chips decam-956629-N16
+ c4d_151227_011555 z 135 s mid 57383.05136  10.826257 -16.476294  cov 10918.389 6432.339 3789.536  chips decam-505977-S27
+ c4d_151227_012405 z 135 s mid 57383.05706  10.826263 -16.476226  cov 10918.192 6432.127 3789.355  chips decam-505980-N20
+
+2026-12-24 16:43:30 UTC. RESULT 4a. 25 Oct 2020 i (depth 23.06, counts): PASS, S/N 18.4, i 21.65, offset -2.4, -2.3 along the strip, chi2 0.06, control 0 of 50.
+ 22 Nov 2020 i 003201 (depth 22.77, counts): PASS, S/N 11.1, i 21.91, chi2 2.16, control 0 of 50. The trial position of 2019 is accepted.
+ New regions after the refit, for the images not yet looked at (same test):
+ c4d_161002_043951 r 90 s mid 57663.19327  13.704485 -15.462001  cov 0.407 0.291 0.215  chips decam-579897-S25
+ c4d_161002_044153 i 90 s mid 57663.19466  13.704454 -15.462012  cov 0.407 0.291 0.215  chips decam-579898-S25
+ c4d_161002_044353 g 90 s mid 57663.19603  13.704423 -15.462022  cov 0.407 0.291 0.215  chips decam-579899-S25
+ c4d_201025_015345 i 90 s mid 59147.07952  19.636284 -10.807214  cov 0.003 0.000 0.002  chips decam-948344-N8
+ c4d_201121_005754 i 90 s mid 59174.04074  19.126399 -10.853215  cov 0.003 -0.000 0.002  chips decam-956299-N19
+ c4d_201121_010354 i 90 s mid 59174.04491  19.126331 -10.853210  cov 0.003 -0.000 0.002  chips decam-956302-S9
+ c4d_201122_005355 i 90 s mid 59175.03797  19.110728 -10.851881  cov 0.003 -0.000 0.002  chips decam-956629-N16
+ c4d_151227_011555 z 135 s mid 57383.05136  10.819998 -16.479819  cov 1.675 0.943 0.546  chips decam-505977-S27
+ c4d_151227_012405 z 135 s mid 57383.05706  10.820004 -16.479751  cov 1.675 0.943 0.546  chips decam-505980-N20
+
+2026-12-24 17:23:20 UTC. RESULT 4b. All 7 remaining images looked at count and pass, one source each, control 0 of 50 in all: 2 Oct 2016 r, i, g (chi2 0.23, 0.42, 0.33); 27 Dec 2015
+ z, z (0.38, 0.13); 21 Nov 2020 i 010354 (0.26); 22 Nov 2020 i 005355 (0.23). Not tested: 201025_015345, 201121_005754 (same nights as others).
+ Final fit: chi2 17.4 for 44 numbers. END.
