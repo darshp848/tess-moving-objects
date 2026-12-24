@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 15:49 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 15:52 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -59,9 +59,10 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0013_1_1 | 29/37, 4/8, **0/0** | - | 23 | 9/6, 3/0, **1/0** | 2025 LK15 V 20.7 z 16.9; 2026 HU18 V 21.8 not found | 13 |
 | 0006_1_2 | 69/56, 10/5, **3/0** | - | 28 | 18/18, 2/4, **2/3** | 2010 XT58 V 21.9 not found | 20 |
 | 0007_1_2 | 69/47, 7/2, **2/0** | Thereus V 20.2 z 35.0 | 39 | 12/9, 6/1, **5/0** | 2026 AW33 V 21.7 z 11.6; 2014 WY535 V 21.8 z 13.1; 2026 EK122 V 22.0 z 8.2; 2012 UE185 V 22.1 z 10.6 | 34 |
-| 0011_1_1 | 69/48, 6/8, **0/0** | - | 33 | not done |
+| 0011_1_1 | 69/48, 6/8, **0/0** | - | 33 | 15/4, 3/1, **2/1** | Dziewanna V 19.7 z 47.1; 2010 EL139 V 21.2 z 15.7 | 25 |
+| 0006_1_1 | not done | not done |
 
-Totals at z >= 7.5, known objects included: fast 47 forward, 3 reversed; slow 49 forward, 5 reversed.
+Totals at z >= 7.5, known objects included: fast 47 forward, 3 reversed; slow 51 forward, 6 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -82,10 +83,10 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | WEAK 2015 VY227, WEAK 2017 BO239, WEAK 2026 AY33 | 4.7 no |
 | 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | 9.7 yes |
 | 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | 3.9 no |
-| 0020_1_4 | fast | 2037.6 | 731.5 | 1855.67 | -16.28 | 3.04 | 12.2 | 12.6 | CROSS (87) Sylvia | not run |
-| 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | CROSS (363) Padua | not run |
+| 0020_1_4 | fast | 2037.6 | 731.5 | 1855.67 | -16.28 | 3.04 | 12.2 | 12.6 | CROSS (87) Sylvia | 2.7 no |
+| 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | CROSS (363) Padua | 3.8 no |
 | 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | MATCH C/2005 L3 (McNaught) | not run |
-| 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | nothing | not run |
+| 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | nothing | 4.5 no |
 | 0011_1_4 | fast | 973.4 | 1831.6 | 1610.34 | 13.17 | 1.42 | 15.7 | 27.0 | nothing | not run |
 | 0018_1_3 | slow | 867.1 | 1973.5 | 1802.86 | -4.02 | -0.11 | 32.5 | 9.6 | REPORTED GCT0287, REPORTED GCT0301 | 6.5 yes |
 | 0001_1_3 | fast | 676.8 | 1697.3 | 1339.25 | 15.97 | 5.76 | 6.0 | 9.1 | nothing | error |
