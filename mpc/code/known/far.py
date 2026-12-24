@@ -1,7 +1,8 @@
 """JPL sb_ident at each night: all Centaurs and trans-Neptunian objects within 1 degree of the place, and all comets, seen from W84. This class filter answers in 3 s; the full asteroid list takes minutes."""
-import json,sys; sys.argv=[sys.argv[0],sys.argv[1],'','far']; import re
-src=open('jpl.py').read().split('out=[]')[0]; exec(src)
-out=[]
+import json,sys; sys.argv=[sys.argv[0],sys.argv[1],(sys.argv+[''])[2],'far']; import re
+src=open('jpl.py').read().split('out=json')[0]; exec(src)
+out=json.load(open(S+f'known/far_{k}.json')) if sys.argv[2] else []
+out=[r for r in out if r['night'] not in T]
 for nt,(m,ra,de,n) in sorted(T.items()):
     row=dict(night=nt,mjd=m)
     for kind,ex in (('far',{'sb-class':'CEN,TNO'}),('comet',{'sb-kind':'c'})):

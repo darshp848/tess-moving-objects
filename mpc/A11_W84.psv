@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line DRAFT, not submitted. No astronomer has checked this.
+! line Archival DECam images, NOIRLab Astro Data Archive, 4 nights, 2014 and 2018.
+! line One orbit fits all positions. Times are mid-exposure.
+! line The 2014 night has a single position. The 2018 positions alone cannot test it.
+! line It agrees with an orbit from other telescopes (sums of images, not reported here).
+! line Seen before in TESS images (Sectors 18, 58 and 85).
+! line These are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA11|c4d_140813_095040|CCD|W84|2014-08-13T09:48:38.391Z|27.1385726|+29.4040117|0.044|0.043|Gaia3|21.58|0.09|Pz|PS1_DR2|138|2014B-0404 expnum 347513
+|TMOA11|c4d_181002_055315|CCD|W84|2018-10-02T05:53:55.525Z|35.0834301|+32.1422060|0.047|0.049|Gaia3|21.17|0.08|Pz|PS1_DR2|80|2014B-0404 expnum 779928
+|TMOA11|c4d_181002_055503|CCD|W84|2018-10-02T05:55:43.600Z|35.0834084|+32.1421914|0.046|0.053|Gaia3|21.16|0.08|Pz|PS1_DR2|81|2014B-0404 expnum 779929
+|TMOA11|c4d_181103_040710|CCD|W84|2018-11-03T04:08:50.072Z|34.2989209|+31.9780376|0.050|0.062|Gaia3|22.90|0.07|Pg|PS1_DR2|200|2014B-0404 expnum 790265
+|TMOA11|c4d_181103_041058|CCD|W84|2018-11-03T04:11:35.538Z|34.2988798|+31.9780532|0.043|0.046|Gaia3|22.08|0.07|Pr|PS1_DR2|74|2014B-0404 expnum 790266
+|TMOA11|c4d_181103_042924|CCD|W84|2018-11-03T04:30:10.321Z|34.2985674|+31.9779641|0.052|0.056|Gaia3|22.01|0.07|Pr|PS1_DR2|91|2014B-0404 expnum 790272
+|TMOA11|c4d_181104_043623|CCD|W84|2018-11-04T04:38:03.203Z|34.2726977|+31.9698282|0.061|0.075|Gaia3|23.03|0.08|Pg|PS1_DR2|200|2014B-0404 expnum 790582

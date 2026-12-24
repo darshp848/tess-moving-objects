@@ -9,7 +9,8 @@ for n,o in C.items():
     p=R.get(n)
     if p: T.setdefault(n[4:10],(p['mjd']+p['exptime']/2/86400,o['ra'],o['dec'],n))
 if len(sys.argv)>2 and sys.argv[2]:
-    for q in sys.argv[2].split(';'): m,a,d=map(float,q.split(',')); T['x%.0f'%m]=(m,a,d,'extra')
+    T={}   # only the extra places; the rows are added to the file
+    for q in sys.argv[2].split(';'): m,a,d=map(float,q.split(',')); T[Time(m,format='mjd').strftime('%y%m%d')]=(m,a,d,'extra')
 hm=lambda v:f'{int(v):02d}-{int(v%1*60):02d}-{(v*60%1)*60:05.2f}'
 def ask(u,p,t=280):
     for i in range(3):
@@ -20,7 +21,8 @@ def ask(u,p,t=280):
         except Exception as x: e=repr(x)[:100]
         time.sleep(8*(i+1))
     return e
-out=[]
+out=json.load(open(S+f'known/{MODE}_{k}.json')) if len(sys.argv)>2 and sys.argv[2] else []
+out=[r for r in out if r['night'] not in T]
 for nt,(m,ra,de,n) in sorted(T.items()):
     t=Time(m,format='mjd'); hw=.15; row=dict(night=nt,image=n,mjd=m,ra=ra,dec=de)
     q={'mpc-code':'W84','obs-time':t.strftime('%Y-%m-%d_%H:%M:%S'),'fov-ra-center':hm(ra/15),'fov-dec-center':('M' if de<0 else '')+hm(abs(de)),'fov-ra-hwidth':'%.4f'%(hw/np.cos(np.radians(de))),'fov-dec-hwidth':'%.4f'%hw,'two-pass':'true','suppress-first-pass':'true'}

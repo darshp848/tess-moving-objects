@@ -1,6 +1,6 @@
 {
  "object": "A5",
- "written_utc": "2026-12-24T21:12:48Z",
+ "written_utc": "2026-12-24T21:25:45Z",
  "method": "Elliptical Moffat plus residual table from isolated Gaia stars on the chip; inverse-variance fit of x, y, flux, sky; Gaia DR3 tie with proper motion, polynomial correction to the header solution and a color term (BP-RP 1.2 for the object). rms = centroid error (artificial copies or the fit, the larger) and tie error in squares, without a floor.",
  "positions": [
   {
@@ -95,6 +95,11 @@
     -0.052
    ],
    "mjd_mid_check_s": -0.0,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    0.06,
+    0.08
+   ],
    "exptime": 70.0,
    "noise_scale": 1.014,
    "copies": {
@@ -135,7 +140,7 @@
      "fit_err": 0.0108
     }
    ],
-   "seconds": 12,
+   "seconds": 13,
    "note": ""
   },
   {
@@ -230,6 +235,11 @@
     0.013
    ],
    "mjd_mid_check_s": 0.0,
+   "mjd_obs_minus_date_obs_s": 0.0,
+   "initial_shift_px": [
+    0.1,
+    0.07
+   ],
    "exptime": 70.0,
    "noise_scale": 1.068,
    "copies": {
@@ -270,7 +280,7 @@
      "fit_err": 0.0135
     }
    ],
-   "seconds": 9,
+   "seconds": 14,
    "note": ""
   },
   {
@@ -356,6 +366,11 @@
     0.034
    ],
    "mjd_mid_check_s": 0.0,
+   "mjd_obs_minus_date_obs_s": 0.0,
+   "initial_shift_px": [
+    -0.08,
+    0.07
+   ],
    "exptime": 266.0,
    "noise_scale": 1.007,
    "copies": {
@@ -482,6 +497,11 @@
     -0.002
    ],
    "mjd_mid_check_s": 0.0,
+   "mjd_obs_minus_date_obs_s": 0.0,
+   "initial_shift_px": [
+    0.06,
+    0.1
+   ],
    "exptime": 198.0,
    "noise_scale": 1.016,
    "copies": {
@@ -522,7 +542,7 @@
      "fit_err": 0.0153
     }
    ],
-   "seconds": 8,
+   "seconds": 7,
    "note": ""
   },
   {
@@ -619,6 +639,11 @@
     0.001
    ],
    "mjd_mid_check_s": -0.0,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    0.08,
+    0.03
+   ],
    "exptime": 30.0,
    "noise_scale": 0.998,
    "copies": {
@@ -659,8 +684,8 @@
      "fit_err": 0.0384
     }
    ],
-   "seconds": 8,
-   "note": ""
+   "seconds": 6,
+   "note": "color term: 4 mas east, -27 mas north per mag of BP-RP; the object color 1.2 is assumed"
   },
   {
    "image": "c4d_200131_040201",
@@ -766,6 +791,11 @@
     -0.104
    ],
    "mjd_mid_check_s": -0.0,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    0.08,
+    0.04
+   ],
    "exptime": 35.0,
    "noise_scale": 0.985,
    "copies": {
@@ -806,8 +836,8 @@
      "fit_err": 0.0421
     }
    ],
-   "seconds": 11,
-   "note": ""
+   "seconds": 8,
+   "note": "color term: 6 mas east, -32 mas north per mag of BP-RP; the object color 1.2 is assumed"
   },
   {
    "image": "c4d_200203_055720",
@@ -892,6 +922,11 @@
     0.02
    ],
    "mjd_mid_check_s": -0.0,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    0.1,
+    0.13
+   ],
    "exptime": 30.0,
    "noise_scale": 0.982,
    "copies": {
@@ -932,8 +967,8 @@
      "fit_err": 0.0282
     }
    ],
-   "seconds": 8,
-   "note": ""
+   "seconds": 7,
+   "note": "color term: 40 mas east, -41 mas north per mag of BP-RP; the object color 1.2 is assumed"
   },
   {
    "image": "c4d_200203_055819",
@@ -1018,6 +1053,11 @@
     0.02
    ],
    "mjd_mid_check_s": 0.0,
+   "mjd_obs_minus_date_obs_s": 0.0,
+   "initial_shift_px": [
+    0.01,
+    0.12
+   ],
    "exptime": 30.0,
    "noise_scale": 1.001,
    "copies": {
@@ -1058,7 +1098,7 @@
      "fit_err": 0.0165
     }
    ],
-   "seconds": 9,
+   "seconds": 7,
    "note": ""
   },
   {
@@ -1144,6 +1184,11 @@
     0.015
    ],
    "mjd_mid_check_s": 0.0,
+   "mjd_obs_minus_date_obs_s": 0.0,
+   "initial_shift_px": [
+    -0.01,
+    0.11
+   ],
    "exptime": 79.0,
    "noise_scale": 1.012,
    "copies": {
@@ -1184,7 +1229,7 @@
      "fit_err": 0.0132
     }
    ],
-   "seconds": 10,
+   "seconds": 7,
    "note": ""
   },
   {
@@ -1270,6 +1315,11 @@
     0.016
    ],
    "mjd_mid_check_s": -0.0,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    -0.01,
+    0.1
+   ],
    "exptime": 69.0,
    "noise_scale": 1.014,
    "copies": {
@@ -1310,7 +1360,7 @@
      "fit_err": 0.0139
     }
    ],
-   "seconds": 9,
+   "seconds": 5,
    "note": ""
   },
   {
@@ -1405,6 +1455,11 @@
     -0.059
    ],
    "mjd_mid_check_s": -0.0,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    0.17,
+    0.15
+   ],
    "exptime": 90.0,
    "noise_scale": 1.013,
    "copies": {
@@ -1445,8 +1500,8 @@
      "fit_err": 0.0318
     }
    ],
-   "seconds": 10,
-   "note": ""
+   "seconds": 8,
+   "note": "color term: 36 mas east, -34 mas north per mag of BP-RP; the object color 1.2 is assumed"
   },
   {
    "image": "c4d_230128_062242",
@@ -1531,6 +1586,11 @@
     0.003
    ],
    "mjd_mid_check_s": 0.0,
+   "mjd_obs_minus_date_obs_s": 0.0,
+   "initial_shift_px": [
+    0.16,
+    0.14
+   ],
    "exptime": 90.0,
    "noise_scale": 1.0,
    "copies": {
@@ -1571,8 +1631,532 @@
      "fit_err": 0.028
     }
    ],
-   "seconds": 13,
-   "note": ""
+   "seconds": 8,
+   "note": "color term: 31 mas east, -30 mas north per mag of BP-RP; the object color 1.2 is assumed"
+  },
+  {
+   "image": "c4d_150308_025451",
+   "expnum": 419326,
+   "ccd": "N10",
+   "band": "VR",
+   "peaks": [
+    [
+     1823.05,
+     925.75,
+     14.1
+    ]
+   ],
+   "local_tie_residual_20_nearest": [
+    0.0009,
+    0.0032
+   ],
+   "radius_20_nearest_px": 245,
+   "utc_mid": "2015-03-08T02:52:48.660Z",
+   "ra_deg": 109.0335536,
+   "dec_deg": 8.6329093,
+   "rms_ra": 0.0345,
+   "rms_dec": 0.037,
+   "centroid_e": 0.0344,
+   "centroid_n": 0.0369,
+   "tie_e": 0.0014,
+   "tie_n": 0.0014,
+   "sn": 15.49,
+   "sn_fit": 15.49,
+   "width_ratio": 0.922,
+   "width_err": 0.074,
+   "chi2": 0.921,
+   "n_gaia": 730,
+   "n_gaia_near": 168,
+   "scatter_e": 0.008,
+   "scatter_n": 0.0083,
+   "edge_px": 222.0,
+   "flags": [],
+   "x": 1823.018,
+   "y": 925.711,
+   "flux": 5335.7,
+   "fwhm_px": 4.07,
+   "n_shape_stars": 50,
+   "tie_order": 3,
+   "color_e": [
+    0.0266,
+    0.0009
+   ],
+   "color_n": [
+    -0.0401,
+    0.0009
+   ],
+   "tie_other_orders_mas": {
+    "1": [
+     -4.9,
+     -2.8
+    ],
+    "2": [
+     -1.0,
+     2.2
+    ],
+    "3": [
+     0.0,
+     0.0
+    ]
+   },
+   "neighbors": [],
+   "nearest_gaia": [
+    10.38,
+    20.71
+   ],
+   "small_aperture_shift_px": [
+    0.006,
+    0.017
+   ],
+   "no_neighbor_fit_shift_px": [
+    -0.0,
+    -0.0
+   ],
+   "claimed_minus_measured": [
+    -0.059,
+    0.064
+   ],
+   "mjd_mid_check_s": null,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    -0.21,
+    0.08
+   ],
+   "exptime": 150.0,
+   "noise_scale": 1.039,
+   "copies": {
+    "n": 199,
+    "lost": 0.005,
+    "rms_px": [
+     0.18,
+     0.144
+    ],
+    "bias_px": [
+     -0.009,
+     -0.003
+    ]
+   },
+   "holdout": [
+    {
+     "gaia_g": 20.62,
+     "sn": 40.2,
+     "dist_px": 115,
+     "de": 0.0051,
+     "dn": -0.0143,
+     "fit_err": 0.0141
+    },
+    {
+     "gaia_g": 20.63,
+     "sn": 45.5,
+     "dist_px": 477,
+     "de": 0.0182,
+     "dn": 0.0048,
+     "fit_err": 0.0125
+    },
+    {
+     "gaia_g": 20.74,
+     "sn": 40.2,
+     "dist_px": 1196,
+     "de": -0.0317,
+     "dn": 0.0303,
+     "fit_err": 0.0142
+    }
+   ],
+   "seconds": 9,
+   "note": "start of exposure from DATE-OBS, about 3 min before the time in the file name; no MJD-END in the header, so the middle of the exposure is checked with MJD-OBS only; color term: 27 mas east, -40 mas north per mag of BP-RP; the object color 1.2 is assumed"
+  },
+  {
+   "image": "c4d_150308_025752",
+   "expnum": 419327,
+   "ccd": "N10",
+   "band": "VR",
+   "peaks": [
+    [
+     1740.72,
+     1445.3,
+     13.7
+    ]
+   ],
+   "local_tie_residual_20_nearest": [
+    -0.0033,
+    0.0004
+   ],
+   "radius_20_nearest_px": 240,
+   "utc_mid": "2015-03-08T02:55:47.353Z",
+   "ra_deg": 109.0335369,
+   "dec_deg": 8.6329066,
+   "rms_ra": 0.0346,
+   "rms_dec": 0.0376,
+   "centroid_e": 0.0346,
+   "centroid_n": 0.0375,
+   "tie_e": 0.0012,
+   "tie_n": 0.0012,
+   "sn": 15.08,
+   "sn_fit": 15.9,
+   "width_ratio": 1.085,
+   "width_err": 0.09,
+   "chi2": 0.992,
+   "n_gaia": 755,
+   "n_gaia_near": 180,
+   "scatter_e": 0.0084,
+   "scatter_n": 0.0087,
+   "edge_px": 304.3,
+   "flags": [],
+   "x": 1740.661,
+   "y": 1445.393,
+   "flux": 5635.3,
+   "fwhm_px": 4.18,
+   "n_shape_stars": 50,
+   "tie_order": 3,
+   "color_e": [
+    0.0281,
+    0.0009
+   ],
+   "color_n": [
+    -0.0398,
+    0.0009
+   ],
+   "tie_other_orders_mas": {
+    "1": [
+     1.4,
+     0.5
+    ],
+    "2": [
+     -1.3,
+     0.6
+    ],
+    "3": [
+     0.0,
+     0.0
+    ]
+   },
+   "neighbors": [],
+   "nearest_gaia": [
+    10.4,
+    20.71
+   ],
+   "small_aperture_shift_px": [
+    0.062,
+    -0.032
+   ],
+   "no_neighbor_fit_shift_px": [
+    -0.0,
+    0.002
+   ],
+   "claimed_minus_measured": [
+    0.0,
+    0.074
+   ],
+   "mjd_mid_check_s": null,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    -0.14,
+    0.02
+   ],
+   "exptime": 150.0,
+   "noise_scale": 1.041,
+   "copies": {
+    "n": 196,
+    "lost": 0.02,
+    "rms_px": [
+     0.181,
+     0.179
+    ],
+    "bias_px": [
+     0.002,
+     -0.004
+    ]
+   },
+   "holdout": [
+    {
+     "gaia_g": 20.62,
+     "sn": 39.9,
+     "dist_px": 115,
+     "de": -0.0105,
+     "dn": 0.0125,
+     "fit_err": 0.0153
+    },
+    {
+     "gaia_g": 20.63,
+     "sn": 42.5,
+     "dist_px": 477,
+     "de": 0.0124,
+     "dn": 0.0053,
+     "fit_err": 0.0137
+    },
+    {
+     "gaia_g": 20.55,
+     "sn": 50.0,
+     "dist_px": 351,
+     "de": -0.0259,
+     "dn": 0.0259,
+     "fit_err": 0.0132
+    }
+   ],
+   "seconds": 9,
+   "note": "start of exposure from DATE-OBS, about 3 min before the time in the file name; no MJD-END in the header, so the middle of the exposure is checked with MJD-OBS only; color term: 28 mas east, -40 mas north per mag of BP-RP; the object color 1.2 is assumed"
+  },
+  {
+   "image": "c4d_160303_024959",
+   "expnum": 522442,
+   "ccd": "N2",
+   "band": "VR",
+   "peaks": [
+    [
+     489.63,
+     638.69,
+     21.9
+    ]
+   ],
+   "local_tie_residual_20_nearest": [
+    0.0025,
+    0.0057
+   ],
+   "radius_20_nearest_px": 331,
+   "utc_mid": "2016-03-03T02:47:52.908Z",
+   "ra_deg": 110.0576361,
+   "dec_deg": 7.9088617,
+   "rms_ra": 0.025,
+   "rms_dec": 0.0314,
+   "centroid_e": 0.025,
+   "centroid_n": 0.0314,
+   "tie_e": 0.0013,
+   "tie_n": 0.0013,
+   "sn": 25.26,
+   "sn_fit": 25.26,
+   "width_ratio": 0.988,
+   "width_err": 0.051,
+   "chi2": 0.867,
+   "n_gaia": 641,
+   "n_gaia_near": 147,
+   "scatter_e": 0.0079,
+   "scatter_n": 0.0106,
+   "edge_px": 489.6,
+   "flags": [],
+   "x": 489.647,
+   "y": 638.704,
+   "flux": 21379.5,
+   "fwhm_px": 4.6,
+   "n_shape_stars": 50,
+   "tie_order": 3,
+   "color_e": [
+    0.0181,
+    0.001
+   ],
+   "color_n": [
+    -0.0369,
+    0.001
+   ],
+   "tie_other_orders_mas": {
+    "1": [
+     2.9,
+     -4.0
+    ],
+    "2": [
+     -1.0,
+     -2.3
+    ],
+    "3": [
+     0.0,
+     0.0
+    ]
+   },
+   "neighbors": [],
+   "nearest_gaia": [
+    3.85,
+    20.11
+   ],
+   "small_aperture_shift_px": [
+    0.01,
+    -0.018
+   ],
+   "no_neighbor_fit_shift_px": [
+    -0.0,
+    0.0
+   ],
+   "claimed_minus_measured": [
+    -0.036,
+    0.044
+   ],
+   "mjd_mid_check_s": null,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    43.98,
+    -25.4
+   ],
+   "exptime": 150.0,
+   "noise_scale": 1.082,
+   "copies": {
+    "n": 194,
+    "lost": 0.03,
+    "rms_px": [
+     0.13,
+     0.302
+    ],
+    "bias_px": [
+     0.005,
+     -0.01
+    ]
+   },
+   "holdout": [
+    {
+     "gaia_g": 20.66,
+     "sn": 74.5,
+     "dist_px": 342,
+     "de": -0.0158,
+     "dn": 0.0051,
+     "fit_err": 0.0085
+    },
+    {
+     "gaia_g": 20.51,
+     "sn": 72.7,
+     "dist_px": 495,
+     "de": -0.0071,
+     "dn": -0.0019,
+     "fit_err": 0.009
+    },
+    {
+     "gaia_g": 20.54,
+     "sn": 88.7,
+     "dist_px": 268,
+     "de": -0.018,
+     "dn": 0.0147,
+     "fit_err": 0.0073
+    }
+   ],
+   "seconds": 10,
+   "note": "no calibrated file exists for this frame: the overscan and flat step (and mask) was done by the other code and is shared; star tie and fit are independent; start of exposure from DATE-OBS, about 3 min before the time in the file name; no MJD-END in the header, so the middle of the exposure is checked with MJD-OBS only; color term: 18 mas east, -37 mas north per mag of BP-RP; the object color 1.2 is assumed"
+  },
+  {
+   "image": "c4d_160303_025255",
+   "expnum": 522443,
+   "ccd": "N2",
+   "band": "VR",
+   "peaks": [
+    [
+     261.68,
+     401.75,
+     21.5
+    ]
+   ],
+   "local_tie_residual_20_nearest": [
+    0.0004,
+    0.003
+   ],
+   "radius_20_nearest_px": 332,
+   "utc_mid": "2016-03-03T02:50:51.471Z",
+   "ra_deg": 110.0576208,
+   "dec_deg": 7.908871,
+   "rms_ra": 0.0291,
+   "rms_dec": 0.0323,
+   "centroid_e": 0.0291,
+   "centroid_n": 0.0322,
+   "tie_e": 0.0019,
+   "tie_n": 0.0019,
+   "sn": 22.41,
+   "sn_fit": 24.76,
+   "width_ratio": 0.992,
+   "width_err": 0.053,
+   "chi2": 1.06,
+   "n_gaia": 673,
+   "n_gaia_near": 109,
+   "scatter_e": 0.0087,
+   "scatter_n": 0.0104,
+   "edge_px": 261.7,
+   "flags": [],
+   "x": 261.706,
+   "y": 401.754,
+   "flux": 21639.4,
+   "fwhm_px": 4.72,
+   "n_shape_stars": 50,
+   "tie_order": 3,
+   "color_e": [
+    0.0179,
+    0.0009
+   ],
+   "color_n": [
+    -0.0353,
+    0.0009
+   ],
+   "tie_other_orders_mas": {
+    "1": [
+     4.4,
+     -3.6
+    ],
+    "2": [
+     -2.1,
+     -1.2
+    ],
+    "3": [
+     0.0,
+     0.0
+    ]
+   },
+   "neighbors": [],
+   "nearest_gaia": [
+    3.9,
+    20.11
+   ],
+   "small_aperture_shift_px": [
+    0.029,
+    0.008
+   ],
+   "no_neighbor_fit_shift_px": [
+    0.0,
+    0.0
+   ],
+   "claimed_minus_measured": [
+    0.019,
+    0.011
+   ],
+   "mjd_mid_check_s": null,
+   "mjd_obs_minus_date_obs_s": -0.0,
+   "initial_shift_px": [
+    43.41,
+    -33.55
+   ],
+   "exptime": 150.0,
+   "noise_scale": 1.085,
+   "copies": {
+    "n": 193,
+    "lost": 0.035,
+    "rms_px": [
+     0.169,
+     0.154
+    ],
+    "bias_px": [
+     -0.001,
+     0.003
+    ]
+   },
+   "holdout": [
+    {
+     "gaia_g": 20.66,
+     "sn": 73.4,
+     "dist_px": 342,
+     "de": -0.0036,
+     "dn": 0.0036,
+     "fit_err": 0.0089
+    },
+    {
+     "gaia_g": 20.54,
+     "sn": 85.1,
+     "dist_px": 268,
+     "de": -0.0137,
+     "dn": -0.0006,
+     "fit_err": 0.0076
+    },
+    {
+     "gaia_g": 20.49,
+     "sn": 85.6,
+     "dist_px": 577,
+     "de": 0.0021,
+     "dn": -0.0113,
+     "fit_err": 0.0075
+    }
+   ],
+   "seconds": 8,
+   "note": "no calibrated file exists for this frame: the overscan and flat step (and mask) was done by the other code and is shared; star tie and fit are independent; start of exposure from DATE-OBS, about 3 min before the time in the file name; no MJD-END in the header, so the middle of the exposure is checked with MJD-OBS only; color term: 18 mas east, -35 mas north per mag of BP-RP; the object color 1.2 is assumed"
   }
  ],
  "not_measured": [
@@ -1581,11 +2165,207 @@
    "reason": "no source converged within 1.0 arcsec of the claimed place (chip x 11, y 2398, edge 11 px); all pixels near it are flagged (bad edge columns, bleed or saturation), so no fit is possible"
   }
  ],
+ "inputs": [
+  {
+   "image": "c4d_190222_032247",
+   "ra": 113.118138,
+   "dec": 5.716724,
+   "id": "decam-826071-S16",
+   "filt": "z",
+   "expnum": 826071,
+   "ccd": "S16",
+   "gaia": "gaia_113.12_5.72.csv"
+  },
+  {
+   "image": "c4d_190222_033433",
+   "ra": 113.118021,
+   "dec": 5.716762,
+   "id": "decam-826078-N27",
+   "filt": "z",
+   "expnum": 826078,
+   "ccd": "N27",
+   "gaia": "gaia_113.12_5.72.csv"
+  },
+  {
+   "image": "c4d_191113_083749",
+   "ra": 115.735196,
+   "dec": 4.993075,
+   "id": "decam-907302-N25",
+   "filt": "z",
+   "expnum": 907302,
+   "ccd": "N25",
+   "gaia": "gaia_115.74_4.99.csv"
+  },
+  {
+   "image": "c4d_191211_083330",
+   "ra": 115.406978,
+   "dec": 4.874185,
+   "id": "decam-916347-N14",
+   "filt": "z",
+   "expnum": 916347,
+   "ccd": "N14",
+   "gaia": "gaia_115.41_4.87.csv"
+  },
+  {
+   "image": "c4d_191211_083824",
+   "ra": 115.406914,
+   "dec": 4.874194,
+   "id": "decam-916348-S19",
+   "filt": "z",
+   "expnum": 916348,
+   "ccd": "S19",
+   "gaia": "gaia_115.41_4.87.csv"
+  },
+  {
+   "image": "c4d_200131_040102",
+   "ra": 114.465226,
+   "dec": 4.901322,
+   "id": "decam-928195-N23",
+   "filt": "g",
+   "expnum": 928195,
+   "ccd": "N23",
+   "gaia": "gaia_114.47_4.90.csv"
+  },
+  {
+   "image": "c4d_200131_040201",
+   "ra": 114.465284,
+   "dec": 4.901333,
+   "id": "decam-928196-S4",
+   "filt": "g",
+   "expnum": 928196,
+   "ccd": "S4",
+   "gaia": "gaia_114.47_4.90.csv"
+  },
+  {
+   "image": "c4d_200203_055720",
+   "ra": 114.408889,
+   "dec": 4.911908,
+   "id": "decam-929465-S21",
+   "filt": "g",
+   "expnum": 929465,
+   "ccd": "S21",
+   "gaia": "gaia_114.41_4.91.csv"
+  },
+  {
+   "image": "c4d_200203_055819",
+   "ra": 114.408885,
+   "dec": 4.911926,
+   "id": "decam-929466-N23",
+   "filt": "r",
+   "expnum": 929466,
+   "ccd": "N23",
+   "gaia": "gaia_114.41_4.91.csv"
+  },
+  {
+   "image": "c4d_200317_031814",
+   "ra": 113.839974,
+   "dec": 5.112343,
+   "id": "decam-943708-N24",
+   "filt": "r",
+   "expnum": 943708,
+   "ccd": "N24",
+   "gaia": "gaia_113.84_5.11.csv"
+  },
+  {
+   "image": "c4d_200317_032001",
+   "ra": 113.839956,
+   "dec": 5.11237,
+   "id": "decam-943709-S8",
+   "filt": "r",
+   "expnum": 943709,
+   "ccd": "S8",
+   "gaia": "gaia_113.84_5.11.csv"
+  },
+  {
+   "image": "c4d_230123_064701",
+   "ra": 117.556089,
+   "dec": 2.680234,
+   "id": "decam-1166496-N3",
+   "filt": "g",
+   "expnum": 1166496,
+   "ccd": "N3",
+   "gaia": "gaia_117.56_2.68.csv"
+  },
+  {
+   "image": "c4d_230128_062242",
+   "ra": 117.460605,
+   "dec": 2.695223,
+   "id": "decam-1167887-N11",
+   "filt": "g",
+   "expnum": 1167887,
+   "ccd": "N11",
+   "gaia": "gaia_117.46_2.70.csv"
+  },
+  {
+   "image": "c4d_150308_025451",
+   "ra": 109.033537,
+   "dec": 8.632927,
+   "id": "decam-419326-N10",
+   "filt": "VR",
+   "expnum": 419326,
+   "ccd": "N10",
+   "files": [
+    "c4d_150308_025451_ooi_VR_v1_N10.fits",
+    "c4d_150308_025451_ood_VR_v1_N10.fits",
+    "c4d_150308_025451_oow_VR_v1_N10.fits"
+   ],
+   "gain": 4.0,
+   "gaia": "gaia_109.03_8.63.csv"
+  },
+  {
+   "image": "c4d_150308_025752",
+   "ra": 109.033537,
+   "dec": 8.632927,
+   "id": "decam-419327-N10",
+   "filt": "VR",
+   "expnum": 419327,
+   "ccd": "N10",
+   "files": [
+    "c4d_150308_025752_ooi_VR_v1_N10.fits",
+    "c4d_150308_025752_ood_VR_v1_N10.fits",
+    "c4d_150308_025752_oow_VR_v1_N10.fits"
+   ],
+   "gain": 4.0,
+   "gaia": "gaia_109.03_8.63.csv"
+  },
+  {
+   "image": "c4d_160303_024959",
+   "ra": 110.057626,
+   "dec": 7.908874,
+   "id": "decam-522442-N2",
+   "filt": "VR",
+   "expnum": 522442,
+   "ccd": "N2",
+   "files": [
+    "decam-522442-N2_image.fits",
+    "decam-522442-N2_dq.fits",
+    "decam-522442-N2_iv.fits"
+   ],
+   "gain": 1.0,
+   "gaia": "gaia_110.06_7.91.csv"
+  },
+  {
+   "image": "c4d_160303_025255",
+   "ra": 110.057626,
+   "dec": 7.908874,
+   "id": "decam-522443-N2",
+   "filt": "VR",
+   "expnum": 522443,
+   "ccd": "N2",
+   "files": [
+    "decam-522443-N2_image.fits",
+    "decam-522443-N2_dq.fits",
+    "decam-522443-N2_iv.fits"
+   ],
+   "gain": 1.0,
+   "gaia": "gaia_110.06_7.91.csv"
+  }
+ ],
  "holdout": {
-  "n": 36,
-  "rms_e": 0.026644339611507233,
-  "rms_n": 0.028397843227963633,
-  "median_fit_err": 0.02095,
+  "n": 48,
+  "rms_e": 0.024445185279177845,
+  "rms_n": 0.025584516802159857,
+  "median_fit_err": 0.01635,
   "note": "up to 3 Gaia stars per exposure left out of the tie, closest in flux and place; details in each position"
  }
 }
