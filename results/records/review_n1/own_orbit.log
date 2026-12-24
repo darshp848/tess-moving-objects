@@ -1,0 +1,39 @@
+--- n1_orbit3 (helper: TESS + ZTF, no CFHT) at my CFHT places
+   CFHT r13 Dec 2009    measured - predicted  +20.85 E  +21.59 N arcsec; 1 sigma 26.3 x 0.41 at PA 45; along +30.0 (1.14 sigma), across -0.44 (-1.07 sigma of orbit, with 0.1 arcsec added -1.04)
+   CFHT r14 Dec 2009    measured - predicted  +21.00 E  +21.72 N arcsec; 1 sigma 26.3 x 0.41 at PA 45; along +30.2 (1.15 sigma), across -0.41 (-1.01 sigma of orbit, with 0.1 arcsec added -0.98)
+   CFHT z13 Dec 2009    measured - predicted  +20.84 E  +21.63 N arcsec; 1 sigma 26.3 x 0.41 at PA 45; along +30.0 (1.14 sigma), across -0.47 (-1.15 sigma of orbit, with 0.1 arcsec added -1.12)
+   CFHT z14 Dec 2009    measured - predicted  +21.01 E  +21.74 N arcsec; 1 sigma 26.3 x 0.41 at PA 45; along +30.2 (1.15 sigma), across -0.42 (-1.03 sigma of orbit, with 0.1 arcsec added -1.00)
+--- n1_orbit4 (helper: + CFHT r) at my CFHT places
+   CFHT r13 Dec 2009    measured - predicted   -0.17 E   -0.09 N arcsec; 1 sigma 0.1 x 0.07 at PA 36; along -0.2 (-2.38 sigma), across -0.08 (-1.27 sigma of orbit, with 0.1 arcsec added -0.70)
+   CFHT r14 Dec 2009    measured - predicted   +0.00 E   +0.05 N arcsec; 1 sigma 0.1 x 0.07 at PA 36; along +0.0 (0.63 sigma), across -0.03 (-0.40 sigma of orbit, with 0.1 arcsec added -0.22)
+   CFHT z13 Dec 2009    measured - predicted   -0.17 E   -0.05 N arcsec; 1 sigma 0.1 x 0.07 at PA 36; along -0.1 (-2.01 sigma), across -0.11 (-1.68 sigma of orbit, with 0.1 arcsec added -0.93)
+   CFHT z14 Dec 2009    measured - predicted   +0.01 E   +0.07 N arcsec; 1 sigma 0.1 x 0.07 at PA 36; along +0.1 (0.93 sigma), across -0.03 (-0.45 sigma of orbit, with 0.1 arcsec added -0.25)
+--- B: TESS + CFHT (r and z, both nights), no ZTF; start = n1_orbit0: chi2 1.67 for 28 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458855.0 TDB: a 27.11833 +- 0.14951, e 0.45100 +- 0.00275, i 24.88695 +- 0.00133, node 25.59980 +- 0.00229, peri 75.26156 +- 0.07664, M 0.55487 +- 0.02213, q 14.88808 +- 0.00757, r 14.88998 +- 0.00776
+  state (barycentric ICRF, au, au/day): [-2.645825357884e+00  9.802037246100e+00  1.090182777328e+01
+ -5.210219371199e-03 -1.334268910236e-03  1.186122203101e-06]
+   TESS S20 pt 0          residual   +2.31   +4.18 arcsec (error 11.62)
+   TESS S20 pt 1          residual   -0.77   +5.69 arcsec (error 11.62)
+   TESS S20 pt 2          residual   -1.50   +3.90 arcsec (error 11.62)
+   TESS S20 pt 3          residual   -0.85   +2.93 arcsec (error 11.62)
+   TESS S20 pt 4          residual   +1.03   -0.81 arcsec (error 11.62)
+   TESS S47 pt 0          residual   -1.51   -1.77 arcsec (error 11.62)
+   TESS S47 pt 1          residual   -1.87   -4.37 arcsec (error 11.62)
+   TESS S47 pt 2          residual   -1.11   -4.00 arcsec (error 11.62)
+   TESS S47 pt 3          residual   -1.15   -3.68 arcsec (error 11.62)
+   TESS S47 pt 4          residual   +1.32   -0.10 arcsec (error 11.62)
+   CFHT r13 Dec 2009      residual   -0.00   +0.05 arcsec (error 0.10)
+   CFHT r14 Dec 2009      residual   +0.00   -0.03 arcsec (error 0.10)
+   CFHT z13 Dec 2009      residual   +0.00   +0.02 arcsec (error 0.10)
+   CFHT z14 Dec 2009      residual   -0.01   -0.04 arcsec (error 0.10)
+  B against the helper orbit4 at ZTF dates (geocentre):
+   2018-12-15 B: RA 94.51201 Dec +48.05693 delta 14.03 au, 1 sigma 11.60 x 3.24 arcsec PA 94; orbit4 - B: +19.34 E -2.54 N = along +19.46 (1.7 sigma) across +1.29 (0.4 sigma)
+   2019-10-15 B: RA 108.14124 Dec +46.86260 delta 14.74 au, 1 sigma 10.48 x 3.51 arcsec PA 119; orbit4 - B: +16.58 E -10.15 N = along +19.42 (1.9 sigma) across +0.91 (0.3 sigma)
+   2020-01-07 B: RA 104.90158 Dec +48.72105 delta 14.00 au, 1 sigma 5.45 x 3.48 arcsec PA 96; orbit4 - B: +0.62 E -2.86 N = along +0.93 (0.2 sigma) across +2.77 (0.8 sigma)
+   2020-03-15 B: RA 101.79064 Dec +47.86776 delta 14.64 au, 1 sigma 9.45 x 3.45 arcsec PA 73; orbit4 - B: -13.94 E -6.02 N = along -15.09 (-1.6 sigma) across +1.62 (0.5 sigma)
+   2020-12-17 B: RA 118.24265 Dec +47.67815 delta 14.14 au, 1 sigma 3.94 x 3.30 arcsec PA 135; orbit4 - B: +1.27 E -2.53 N = along +2.68 (0.7 sigma) across +0.90 (0.3 sigma)
+   2021-12-01 B: RA 129.84676 Dec +45.30435 delta 14.49 au, 1 sigma 7.67 x 3.40 arcsec PA 116; orbit4 - B: +8.70 E -5.10 N = along +10.06 (1.3 sigma) across +0.69 (0.2 sigma)
+   2022-01-14 B: RA 127.71090 Dec +46.35013 delta 14.21 au, 1 sigma 4.93 x 3.47 arcsec PA 106; orbit4 - B: -1.66 E +1.36 N = along -1.98 (-0.4 sigma) across -0.83 (-0.2 sigma)
+   2023-01-15 B: RA 137.85628 Dec +43.65055 delta 14.44 au, 1 sigma 11.95 x 3.58 arcsec PA 108; orbit4 - B: +13.71 E -2.81 N = along +13.91 (1.2 sigma) across -1.53 (-0.4 sigma)
+   2024-01-15 B: RA 146.76420 Dec +40.26625 delta 14.75 au, 1 sigma 26.23 x 3.59 arcsec PA 114; orbit4 - B: +38.67 E -16.01 N = along +41.83 (1.6 sigma) across -1.42 (-0.4 sigma)
+   2026-12-24 B: RA 166.99884 Dec +28.01531 delta 16.36 au, 1 sigma 100.72 x 3.22 arcsec PA 128; orbit4 - B: +149.59 E -115.43 N = along +188.95 (1.9 sigma) across -0.99 (-0.3 sigma)

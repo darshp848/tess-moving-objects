@@ -57,3 +57,6 @@ The 2026 sectors with a second code (the review session has written its own rule
 
 ### Tries
 Three sets of orbits, one main test. The review's two single-sector values were known before. The correction of the orbit set came before any sum.
+
+## The review session's own joint test (read 17:22 UTC): it does not confirm this
+With separate code it finds a largest joint number of 4.3, which 3% of its shifted copies reach, and calls it "not found". Its best value in Sector 100 lies about 10 pixels from our place. Its code is less deep: of planted sources as faint as ours (0.15 e/s) it finds 4 of 10, ours finds all 20 at V 23.0. Both searches covered the whole region that the TESS orbit allows. So one code passes and one does not. **The third epoch is disputed.** Every summary must give both numbers: 5.1 to 5.2 (0 of 400) and 4.3 (3%).
