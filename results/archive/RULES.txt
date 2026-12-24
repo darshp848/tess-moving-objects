@@ -183,3 +183,9 @@ PAN-STARRS ONE-NIGHT STACKS, S17 object (13:43:38 UTC), warps at the places of s
   Shifted places, 50 per night: none passes in any of the 11 nights. The deep Pan-STARRS stack catalogue has nothing within 3" of any of the 11 places, so no fixed source.
   Time: the catalogue's obsTime is 34 to 35 s later than the middle from the image header; that is TAI against UTC. The positions here use the header (UTC).
   These nightly positions replace the 12 catalogue positions in s17_positions.json. Refit: s17_orbit7.json.
+
+PEAK 4 IN PAN-STARRS, first result (13:46:03 UTC): four one-night stacks pass with the places written at 13:31 UTC (peak4_orbit.json).
+  2010-11-07 g S/N 5.1, 2011-10-23 r S/N 5.1, 2012-12-31 i S/N 5.1, 2013-01-01 g+r S/N 5.5. Offsets 0.02 to 0.45" from the place (1 sigma of the place 2 to 3" along the path). Star-like. The deep Pan-STARRS stack catalogue (r about 23) has nothing within 6" of any of the four.
+  Shifted places that pass: 1, 2, 4 and 5 of 50. The field is in the Milky Way and those are stars; a control without places that hold a catalogued star follows.
+  One orbit: chi2 4.2 for 8 numbers; each night left out is predicted within 0.24". Refit: peak4_orbit2.json, 1 sigma 0.1" x 0.07" in 2010 to 2014.
+  2010-10-31 r: the place is 1.4" from a star of r 19.0, no decision. SDSS 2005-12-06: the place falls 4 pixels off the edge of the camera column, no decision.
