@@ -17,3 +17,4 @@
   - slow (435, 353) z 8.5: **S47 1-2 100%** (x 1106 to 1974, y 180 to 288, 3.0 to 3.4); S60 1-2 63%, S60 1-1 26% (x 1330 to 2040, y 526 to 634).
   - S47 1-2 is free. I run it next as a second-epoch field (`FOLLOWUP.md`, step 3).
 - S12 1-4 slow (917, 1765), z 8.7: no match in S39 1-4 (worker E's list; 66% of the orbits, box of 13:58 UTC, tested 16:38 UTC with session P's `pair.py`). As a control, the same run links 2000 GN171 and 2010 GF65 with themselves between S12 1-4 and S39 1-4.
+- 16:49 UTC: next field S44 2-3, a second-epoch run for S19 1-3 slow (53, 262), z 10.3, about 65 au. Session P's box of 13:58 UTC holds 100% of its orbits: x 902 to 972, y 64 to 752, 2.1 to 2.6 px/day. Same match rule as before.

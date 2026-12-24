@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:39 UTC, 24 Dec 2026.
+Updated 16:48 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -20,6 +20,7 @@ Updated 16:39 UTC, 24 Dec 2026.
   - slow (435, 353) z 8.5: **S47 1-2 100%** (x 1106 to 1974, y 180 to 288, 3.0 to 3.4); S60 1-2 63%, S60 1-1 26% (x 1330 to 2040, y 526 to 634).
   - S47 1-2 is free. I run it next as a second-epoch field (`FOLLOWUP.md`, step 3).
 - S12 1-4 slow (917, 1765), z 8.7: no match in S39 1-4 (worker E's list; 66% of the orbits, box of 13:58 UTC, tested 16:38 UTC with session P's `pair.py`). As a control, the same run links 2000 GN171 and 2010 GF65 with themselves between S12 1-4 and S39 1-4.
+- 16:49 UTC: next field S44 2-3, a second-epoch run for S19 1-3 slow (53, 262), z 10.3, about 65 au. Session P's box of 13:58 UTC holds 100% of its orbits: x 902 to 972, y 64 to 752, 2.1 to 2.6 px/day. Same match rule as before.
 
 ## For the lead and sessions F, G, K and Q: linked peaks of S20 1-2 (16:35 UTC)
 Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No ground work done here, nobody has claimed it.
@@ -52,11 +53,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0039_1_2 | 34/58, 6/3, **0/0** | none | 20 | 17/12, 5/2, **2/0** | 2026 ED138 V 19.6 z 32.2; 2026 GS28 V 21.6 not found; 2026 HA23 V 21.8 not found | 15 |
 | 0031_1_2 | 64/33, 14/4, **3/1** | C/2020 S4 (PANSTARRS) V 20.4 not found; (418993) 2009 MS9 V 22.3 z 12.4 | 41 | 10/5, 6/2, **6/2** | (120348) 2004 TY364 V 20.3 z 48.2; 2017 OG69 V 21.8 z 9.7; (472262) 2014 QN441 V 22.0 z 14.0; (437360) 2013 TV158 V 22.1 z 11.4 | 34 |
 | 0047_1_2 | 42/42, 4/4, **0/2** | C/2024 C2 (PANSTARRS) V 21.0 not found | 39 | 11/3, 4/0, **2/0** | (230965) 2004 XA192 V 19.7 not found | 31 |
-| 0033_1_1 | not done | | | not done | | |
+| 0033_1_1 | 71/61, 7/8, **3/0** | C/2011 KP36 (Spacewatch) V 20.1 z 32.2 | 35 | 13/8, 8/1, **5/0** | (547893) 2010 WN75 V 21.6 z 16.5; 2012 VB116 V 22.0 z 10.4; (523764) 2014 WC510 V 22.1 z 9.4; (523761) 2014 WU509 V 22.1 z 10.1; 2012 YF12 V 22.3 z 7.7 | 30 |
 
-Total fast, 12 fields, forward/reversed: z 6.5 459/387, z 7.0 72/39, z 7.5 19/4.
+Total fast, 13 fields, forward/reversed: z 6.5 530/448, z 7.0 79/47, z 7.5 22/4.
 
-Total slow, 12 fields, forward/reversed: z 6.5 116/53, z 7.0 52/11, z 7.5 34/4.
+Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -89,6 +90,8 @@ Total slow, 12 fields, forward/reversed: z 6.5 116/53, z 7.0 52/11, z 7.5 34/4.
 | 0047_1_2 | fast | rev | 1532.2 | 875.8 | 2593.38 | -14.56 | 1.62 | 10.8 | 7.5 | 22.6 | 0.93 | - | - |  |
 | 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | not yet | Clean point source, both orbits, odd and even agree. Link B, at the predicted place |
 | 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | not yet | Small point source, odd bins stronger than even. Possible link C |
+| 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | not yet |  |
+| 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | not yet |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -128,3 +131,9 @@ Total slow, 12 fields, forward/reversed: z 6.5 116/53, z 7.0 52/11, z 7.5 34/4.
 | 0031_1_2 | slow | fwd | 395.6 | 1169.6 | 2157.27 | -3.84 | -0.37 | 34.9 | 11.4 | 22.4 | 0.90 | (437360) 2013 TV158 V 22.1, 0.3 px | match (437360) 2013 TV158, 0.3 px (also: GCT0350 (weak, 0.5 px), NSC0661 (weak, 0.7 px), HSC0024 (weak, 0.7 px)) |  |
 | 0031_1_2 | slow | fwd | 1468.5 | 676.0 | 2157.27 | -3.99 | -0.00 | 40.9 | 9.7 | 22.6 | 0.85 | 2017 OG69 V 21.8, 0.2 px | match 2017 OG69, 0.7 px (also: NSC0484 (weak, 0.4 px)) |  |
 | 0031_1_2 | slow | fwd | 544.2 | 1253.0 | 2157.27 | -3.71 | -0.24 | 43.4 | 7.7 | 23.0 | 0.98 | (495190) 2012 VS113 V 23.1, 0.1 px | match (495190) 2012 VS113, 0.8 px (also: NSC0553 (weak, 0.8 px), NSC0778 (weak, 0.8 px), GCT0106 (weak, 6.3 px)) |  |
+| 0033_1_1 | fast | fwd | 2036.5 | 1769.1 | 2214.66 | -11.70 | 0.63 | 13.6 | 32.2 | 19.2 | 0.95 | C/2011 KP36 (Spacewatch) V 20.1, 0.4 px | not yet |  |
+| 0033_1_1 | slow | fwd | 266.0 | 284.5 | 2214.68 | -4.17 | 0.12 | 34.7 | 16.5 | 21.9 | 0.89 | (547893) 2010 WN75 V 21.6, 0.2 px | not yet |  |
+| 0033_1_1 | slow | fwd | 1497.0 | 1757.9 | 2214.68 | -4.68 | -0.00 | 27.2 | 9.4 | 22.4 | 0.80 | (523764) 2014 WC510 V 22.1, 0.1 px | not yet |  |
+| 0033_1_1 | slow | fwd | 343.2 | 1175.7 | 2214.68 | -3.26 | -0.05 | 53.3 | 10.4 | 22.5 | 0.68 | 2012 VB116 V 22.0, 0.1 px | not yet |  |
+| 0033_1_1 | slow | fwd | 241.8 | 1790.6 | 2214.68 | -3.76 | -0.02 | 53.0 | 10.1 | 22.5 | 0.85 | (523761) 2014 WU509 V 22.1, 0.3 px | not yet |  |
+| 0033_1_1 | slow | fwd | 975.9 | 749.4 | 2214.68 | -3.61 | 0.15 | 39.7 | 7.7 | 22.6 | 0.83 | 2012 YF12 V 22.3, 0.1 px | not yet |  |
