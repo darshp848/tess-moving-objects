@@ -1,0 +1,14 @@
+TESS only chi2 0.0 {'a': 20.4033, 'e': 0.3435, 'i': 45.9496, 'node': 339.3994, 'peri': 267.673, 'M': 333.7908, 'q': 13.3948, 'r': 14.9143}
+   c4d_190214_074107 measured minus TESS-only orbit -9.1 E 5.0 N arcsec; 1 sigma [15.3, 5.2, 116.6]
+   c4d_230416_062004 measured minus TESS-only orbit 0.9 E 0.9 N arcsec; 1 sigma [5.0, 4.0, 161.8]
+--- TESS + 2 DECam nights: chi2 0.55 for 10 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2459293.0 TDB: a 20.60352 +- 0.09795, e 0.34784 +- 0.00220, i 45.95562 +- 0.00431, node 339.40169 +- 0.00311, peri 267.00643 +- 0.30361, M 334.44774 +- 0.30729, q 13.43682 +- 0.01940, r 14.93726 +- 0.01125
+  state (barycentric ICRF, au, au/day): [-1.358666839489e+01  1.328710227569e+00 -6.077703867270e+00
+  2.628190034259e-03 -2.258586869011e-03 -3.641643836902e-03]
+   S9                     residual   +0.49   +1.72 arcsec (error 5.00)
+   S36                    residual   -2.07   -0.71 arcsec (error 5.00)
+   S64                    residual   +2.39   -0.05 arcsec (error 5.00)
+   c4d_190214_074107      residual   +0.00   -0.00 arcsec (error 0.12)
+   c4d_230416_062004      residual   -0.00   +0.00 arcsec (error 0.12)
+left out c4d_190214_074107 [-8.23, 4.77] arcsec; 1 sigma [13.86, 4.53, 117.35]
+left out c4d_230416_062004 [1.25, -0.54] arcsec; 1 sigma [4.86, 4.07, 160.96]

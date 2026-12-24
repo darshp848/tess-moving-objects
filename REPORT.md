@@ -7,7 +7,7 @@ The search works. It finds known distant objects without being told where they a
 
 - **Centaur A14**, a body between Jupiter and Neptune, the kind we set out to find. Thirteen single nights between 2009 and 2026, on three telescopes, show it. A second AI session measured two of them again and could not break it.
 - **Centaur A24:** eleven nights between 2014 and 2023. A second session found it again, also in 23 unused images.
-- Centaur A29 passed our ground test with three nights. It is weaker.
+- Two more Centaurs passed: A16 in the last hour, and A29, which is weaker.
 - Eight objects beyond Neptune also passed and match no list.
 - Many other signals are only candidates, and many of those are false.
 
@@ -51,6 +51,7 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 |---|---|---|---|---|
 | **A14** | Centaur; 26.8, 14.9 | 13 nights, 2009 to 2026 | two tests failed; 8 nights rest on one program | yes |
 | A24 | Centaur; 22.2, 14.9 | 11 nights | three more nights failed their rule, but show it | yes |
+| A16 | Centaur; 20.6, 13.4 | 8 nights by GPT-6.3 Astra; 2 repeated here | the other six not repeated | in part |
 | A29 | Centaur; 17.6, 11.6 | 3 nights | weak second TESS peak; order of rules | yes |
 | A1 | beyond Neptune; 45.7, 38.2 | 27 nights, 2004 to 2026 | order of some rules not provable | yes |
 | A2 | same; 33.3, 21.2 | 33 nights | brightness differs by 0.5 mag | in part |
@@ -61,11 +62,11 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 | A19 | tilted backward (108 degrees); about 260, 20.1 | 3 nights by a written rule, 2 more seen by the reviewer, 2018 and 2019 | third night not fully blind | yes |
 | A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
 | A3, A21 | beyond Neptune | sums of many images only | no single image shows them | A21 no |
-| A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, not blind) | **candidates only** | partly |
+| A8, A9, A10, A15, A17, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, not blind) | **candidates only** | partly |
 
 A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. A25 is too weak to judge. For A18 and A20, camera images that should show a point of light show none.
 
-**Added after the run by the session in the owner's app, with the A19 row above (checks C15, C16):** one GPT-6.3 Astra session reports ground nights for A16 (ten camera images on eight nights, 2017 to 2023) and for A17 (several nights, 2015 to 2021), found in the last hour. No Claude session has measured those images. See `FINDINGS.md` on `main`, which is newer than this report.
+**A17:** one GPT-6.3 Astra session also reports several ground nights. No Claude session has measured them.
 
 Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between two sectors are often chance:** 99 pass our limit where shuffled or reversed lists give 38 to 57. Only a third sector or a ground image gives them weight.
 

@@ -7,6 +7,7 @@ Updated 19:09 UTC. **`REPORT.md` is pushed (final). The survey has ended on this
 
 - **A14 (N1), a Centaur, is confirmed from the ground** on five single nights and was reviewed: `results/followup/n1.md`, `n1_review.md`.
 - A24, a Centaur (eleven nights), and A19, on a backward orbit (five nights, four TESS sectors), were reviewed in the last hour and hold: `results/followup/a24_review.md`, `a19_review.md`.
+- A16, a Centaur: the lead repeated two of the eight nights that GPT-6.3 Astra reports, rule first, and they pass: `results/followup/a16_check.md`.
 - A9 (Sector 11): linked candidate. The 2026 sighting is disputed (5.1 here, 4.3 and "not found" on `fable-s11`): `results/followup/s11_third_sector.md`.
 
 ## For the owner to decide

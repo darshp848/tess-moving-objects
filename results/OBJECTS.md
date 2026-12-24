@@ -11,9 +11,9 @@ State of all branches at 18:33 UTC, 24 December 2026. One row per object. Same c
 | Group | Count |
 |---|---|
 | A. No identification, followed beyond one sector | 31 |
-| - confirmed from the ground | 14 (A1, A2, A4, A5, A7, A11, A13, A14, A19, A24, A26, A27, A28, A29) |
+| - confirmed from the ground | 15 (A1, A2, A4, A5, A7, A11, A13, A14, A16, A19, A24, A26, A27, A28, A29) |
 | - confirmed by stacked images only | 3 (A3, A6, A21) |
-| - linked candidate | 13 (A8, A9, A10, A12, A15, A16, A17, A18, A20, A23, A30, A31, A32) |
+| - linked candidate | 12 (A8, A9, A10, A12, A15, A17, A18, A20, A23, A30, A31, A32) |
 | - peak with a second-sector match, not graded | 1 (A25) |
 | B. Already reported by others, missed by the main catalogue match | 38 |
 | C. One-sector peaks of z 8 or more, still open | 64 |
@@ -47,7 +47,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 | A13 | S20 1-1 slow (1120.4, 1823.7) | confirmed from the ground | only four of nine nights passed the wide blind rule; first planned ZTF test failed | 7.3 | S20 (7.3), S47 | 12 | 68.790, 0.53521, 19.1078, 31.973 | trans-Neptunian | nothing found | two AI |
 | A14 | S20 1-2 fast (737.8, 731.7) | confirmed from the ground | BASS nights not re-measured by the reviewer; two of eleven tests failed | 13.1 | S20, S47 | 13 | 26.828, 0.4456, 24.885, 14.874 | Centaur | nothing found | one AI |
 | A15 | S20 1-2 slow (682.8, 333.8) | linked candidate | TESS only; no ground image looked at | 9.7 | S20, S60, S47 | 0 | 62, 0.56, 38.5, 27.7 | trans-Neptunian | nothing found | no |
-| A16 | S9 1-3 fast (1667.5, 1818.4) | linked candidate | TESS only; no ground image; ZTF support is weak | 8.5 | S9, S36, S64 | 0 | 20.69, 0.350, 45.9, 13.45 | Centaur | nothing found | one AI, in part |
+| A16 | S9 1-3 fast (1667.5, 1818.4) | confirmed from the ground | eight nights by GPT-6.3 Astra, only two repeated by another session; hours old | 8.5 | S9, S36, S64 | 8 | 20.60, 0.348, 45.96, 13.44 | Centaur | nothing found | two sessions, in part |
 | A17 | S6 1-2 fast (203.4, 1338.8) | linked candidate | two weak TESS peaks at 15 px/day; ground support was found with hindsight | 8.5 | S6, S34; S45 forced | 1 (with hindsight) | 12.2, 0.37, 19.8, 7.7 | Centaur | YES, if the link holds | one AI, in part |
 | A18 | S28 1-1 slow (526.5, 1089.4) | linked candidate | eleven DECam images that should show a star-like object show none | 18.1 | S28, S68, S96 | 0 | not measured, 0.987, 27.07, 22.83 | near-parabolic | nothing found | no |
 | A19 | S9 1-1 fast (313.4, 692.8) | confirmed from the ground | third night not wholly blind; all ground nights within one year | 9.9 | S9, S35, S62, S89 | 5 | 257, 0.922, 108.23, 20.07 | trans-Neptunian by a | nothing found | one AI |
@@ -370,7 +370,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 ### A16. S9 1-3 fast (1667.5, 1818.4), N3; was C11 and C22
 
-- **Status:** linked candidate (three sectors). Main doubt: TESS only; no ground image; ZTF support is weak.
+- **Status:** confirmed from the ground (changed 19:25 UTC). GPT-6.3 Astra: ten DECam images on eight nights, 2017 to 2023, rule first (`main: assistant/reviews-by-gpt/cloud-a16-ground.md`). The lead repeated the two deciding nights, 14 February 2019 and 16 April 2023, with own code and a rule pushed first: S/N 13.1 and 17.5, one orbit with three TESS peaks, chi2 0.55 for 10 (`results/followup/a16_check.md`). The lines below are older.
 - **TESS:** S9 z 8.5 blind (8.4 in the survey run). S36 1-2 fast (886.7, 734.9) z 9.5 blind, in a box written first. S64 2-4 fast (1791.1, 829.4) z 13.9 blind, in a box written first. One orbit for three sectors: chi2 0.95 for 7.
 - **Ground:** ZTF sum by GPT-6.3 Astra: S/N 7.9, none of 999 shifted searches as good, but its best path differs from the one in S64 and planted objects were not found: weak.
 - **Nights alone:** 0. - Years: 2019, 2021, 2023.
