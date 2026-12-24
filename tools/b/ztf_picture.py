@@ -3,13 +3,13 @@
 ztf_picture.py SECTOR CAM CCD X Y VX VY BTJD DIST OUT.png [DAYS]    centre = TESS place at the given distance, zero radial speed"""
 import sys, os, io, re, json, numpy as np, concurrent.futures as cf, math
 H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H, os.environ.get('LEAD_DIR', os.path.dirname(os.path.dirname(H)))]
-import peak_check; from archives import ephem, exposures, get
+import peak_check; from archives import ephem, ztf_irsa, get
 from ztf_stack import NZ; from astropy.io import fits; from astropy.wcs import WCS; from scipy.ndimage import map_coordinates, gaussian_filter
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 a = sys.argv; sec, cam, ccd = map(int, a[1:4]); x, y, vx, vy, t0, dist = map(float, a[4:10]); days = float(a[11]) if len(a) > 11 else 13; HALF = 90
 O, _ = peak_check.orbits(sec, cam, ccd, x, y, vx, vy, t0, dist * .98, dist * 1.02, 3)
 el = min(O, key=lambda o: (abs(o[0] - dist), abs(o[1]['M'])))[1]; m = t0 + 56999.5; q = [o for o in O if abs(o[0] - dist) < .01]; el = q[len(q) // 2][1]
-R = [r for r in exposures(el, m - days, m + days) if r['archive'] == 'ztf']; ra, dec, _ = ephem(el, [r['mjd'] for r in R], 'ztf')
+R = ztf_irsa(el, m - days, m + days); ra, dec, _ = ephem(el, [r['mjd'] for r in R], 'ztf')
 g = np.arange(-HALF, HALF + 1.); E, N = np.meshgrid(g, g)
 def one(i):
     r = R[i]; M = re.match(r'(ztf_(\d{4})(\d{4})(\d{6})_.*)_sciimg', r['image']); b = 'https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/%s/%s/%s/%s' % (M[2], M[3], M[4], M[1])

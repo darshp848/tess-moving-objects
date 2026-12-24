@@ -14,7 +14,11 @@ Updated 16:51 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 - x 430.0, y 931.8, z 8.6, with S29 x 538.8, y 989.0, z 7.7: one orbit at 37.14 +- 0.25 au. **Very probably MIT Candidate-5** (published 37.1 au), found here blind in both sectors.
 - x 582.6, y 791.5, z 7.9, with S29 x 962.8, y 653.5, z 6.7: one orbit at 31.3 au, i 27 deg, 0.026 chance links expected. **Linked candidate**, no known object so far. For K: please check. DECam is being tried here.
 
-**S29 1-1 fast, x 874.7, y -0.7, z 30.2, V about 20.5, with worker M's S1 1-2 fast, x 89.7, y 635.1, z 33.1, V about 20.1 (for the lead, M, F, G, K).** One orbit fits both: 12.2 au from the Sun in 2018, a 25, e 0.52, i 27.8 deg, chi2 0.4 for 3; 1 of 250 random places links. My box for Sector 1, pushed before I saw M's list, was missed (chip-edge bias), so the link needs its own test: DECam images of other nights, rule pushed at 16:00, running. No match at MPC or JPL. An object this bright may well be in a list we lack: **please check recent reports first.** Record: `results/followup/s0029_1_1_875_edge.md`.
+**S29 1-1 fast, x 874.7, y -0.7, z 30.2, V about 20.5, with worker M's S1 1-2 fast, x 89.7, y 635.1, z 33.1, V about 20.1 (for the lead, M, F, G, K).** One orbit fits both: 12.2 au from the Sun in 2018, a 25, e 0.52, i 27.8 deg, chi2 0.4 for 3; 1 of 250 random places links. My box for Sector 1, pushed before I saw M's list, was missed (chip-edge bias). DECam: no usable image. **Sector 97 (2025): not there at the expected brightness; S/N 5.5 at about a quarter of it, which is neither a pass nor a fail.** Linked in two sectors, not confirmed. No match at MPC or JPL. **K: please check recent reports.** Record: `results/followup/s0029_1_1_875_edge.md`.
+
+**S35 1-1 fast, x 1835.2, y 672.8, vx -8.02, vy 2.58, z 35.0, V about 20.7.** Stretched in TESS. ZTF images of the same weeks show a spread-out source at the same place (S/N 6.8, elsewhere at most 3.7; exploratory look). Probably an active comet, about 18 au in the one-sector orbit. No match at MPC or JPL. Record: `results/followup/s0035_1_1_1835_672.md`.
+
+**Clean, not followed up:** S27 1-2 slow x 380.2, y 1361.9, z 9.4 (V 22.6, orbit in `results/followup/`); S29 1-1 slow x 984.0, y 527.7, z 8.6 and x 1953.9, y 1553.9, z 8.0.
 
 **S28 1-3 fast, two clean peaks with no known object (13:20 UTC; for F, G and K):**
 - **x 1479.7, y 1957.5, vx 8.52, vy 2.61, z 14.9, V about 22.1**, RA 333.0246, Dec -29.4734 (August 2020).
