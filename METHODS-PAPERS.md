@@ -20,3 +20,26 @@ Collected by the assistant while reading work with Texas A&M authors and its nei
 - **Expected false links** (Bernardinelli et al. 2020, arXiv 1909.01478, Eq. 16): sum over the images searched of (area of the error ellipse) x (density of unrelated detections). Give this number for every link. They reject links with fewer than 6 separate nights and, of 132 links with exactly 6, confirmed 52.
 - **Test on the images that did not show it** (same paper, Section 4): add up the images where the orbit says the object should be but nothing was detected. A real object appears in the sum. They ask S/N above 2 x root(number of images).
 - **Short arcs drift to open orbits** (Abhijeet et al. 2026, arXiv 2609.26770): of 1140 starts on a simulated closed orbit (e 0.68), 472 failed and all 668 that converged gave an open one. Their arc is far shorter and noisier than a TESS sector, but the lesson holds: start from many distances, list every family of orbits with a similar chi2, fit with and without the closed-orbit condition, and do not take e above 1 as evidence by itself.
+
+## How other teams prove a find (added 15:10 UTC, 24 December 2026)
+
+Read by the assistant in the papers or on the page itself. Nothing here changes a rule that is already written.
+
+**What the Minor Planet Center will check** (its page "How archival observations are validated", changed 16 December 2026; planned, not in use yet). For archives that hold only images, each position must pass four steps: (1) an exposure exists whose MIDDLE is the reported time (reporting the start is rejected), (2) the chip covers the place, (3) there is a source there with enough S/N, (4) the source is ABSENT at the same place in an exposure of another date, far enough apart for a slow object. Then: known object or not, and are there enough nights. Requests can be declined; single submissions of scientifically interesting objects are possible, very large ones are not. So every table of ground positions here should carry one more column: which image of another date shows the place empty, and its depth.
+
+**Neptune Trojan from ZTF stacks** (Jongma 2026, arXiv 2611.16046; Claude wrote and ran the code, ChatGPT reviewed). 88 positions, 54 nights, eight telescopes. Useful habits:
+- Every archive position was found on the path of an orbit fitted WITHOUT that image.
+- False-link test on the real search: 400 trials with random candidates; 0 linked as well as the real group.
+- Forced brightness on other dates at each spot: S/N -2.2 to +1.3, so the sky is empty there.
+- One table of the orbit refitted with one choice changed at a time (each telescope left out, times moved by 7 s, error floors set to zero), with the shift in sigma.
+- Known-object check on every day of 2004 to 2026, not only on the dates of the images.
+
+**OrbitSift** (Cerati 2026, arXiv 2611.14330v5; Claude Code). An AI agent gave the image verdicts. In the blind round 110 control links were mixed with 217 real ones: 0 controls and 17 real ones passed. In production no false link was mixed in, and the paper says so. A check of identity by position missed 14 objects that were already designated on short arcs; the joint fit with their published positions found them. **For us: when an image is judged by eye or by an agent, mix in shifted places without telling the judge.**
+
+**DEEP** (Smotherman et al. 2023, arXiv 2310.03678). Backward-motion candidates were mixed into the human vetting: people passed 350 of 6,973 (5.0%) although none can be real. People make this mistake as well.
+
+**Dark Energy Survey, final search** (Bernardinelli et al. 2022, arXiv 2109.03758). At least 7 separate nights; then either 9 nights, or a sum of the images that did NOT show it above 1.2 x root(number of images), after three people had looked at them. The earlier paper asked 2 x root(number). Images of the same night as a used detection do not count.
+
+**A warning for TESS-only candidates** (de la Fuente Marcos et al. 2022, arXiv 2204.02230). Two of the 17 distant candidates of Rice & Laughlin 2020 were searched for on five nights with a 4.2 m telescope: nothing down to r 23. Fainter than predicted, or false.
+
+**Neural network on TESS** (Powell et al. 2026, arXiv 2605.12391). Half of the asteroids found at V 19.6 to 21.1, depending on the threshold; stacks of 64 frames (32 hours). A slow object beyond Jupiter gains more from a whole sector, so no reason to change our method. Its new tracks are not confirmed yet.
