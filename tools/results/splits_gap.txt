@@ -1,0 +1,14 @@
+2014 UZ224  arcs 0 
+2015 RR245  arcs 12 chi-square per free number, highest 4.8; a against JPL, worst 0.1737
+2012 VP113  arcs 4 chi-square per free number, highest 0.5; a against JPL, worst 0.1041
+54598       arcs 12 chi-square per free number, highest 4.9; a against JPL, worst 0.0003
+120347      arcs 12 chi-square per free number, highest 8.2; a against JPL, worst 0.0047
+2011 KT19   arcs 4 chi-square per free number, highest 4.7; a against JPL, worst 0.0006
+2014 SR349  arcs 10 chi-square per free number, highest 0.9; a against JPL, worst 0.3111
+2010 WG9    arcs 0 
+2013 FY27   arcs 3 chi-square per free number, highest 1.3; a against JPL, worst 0.0012
+2014 EZ51   arcs 12 chi-square per free number, highest 1.0; a against JPL, worst 0.0012
+471143      arcs 0 
+225088      arcs 12 chi-square per free number, highest 5.6; a against JPL, worst 0.0131
+2015 KH162  arcs 12 chi-square per free number, highest 7.3; a against JPL, worst 0.0994
+no good orbit found: 0 of 93

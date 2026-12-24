@@ -9,7 +9,7 @@ and compares rival explanations (a night is another source; a telescope has a co
 
 Orbit model: Sun (with the four inner planets), Jupiter, Saturn, Uranus, Neptune from JPL DE440s; light time; true place of the
 telescope. Six free numbers. The step scheme follows methods/linktool/link.py (branch lead). Good for objects beyond about 6 au.
-Limits of the flag were fixed in TOOLS-RULES.md before any test.
+The flag is version 2 of TOOLS-RULES.md: a night is flagged when it misses by more than the scatter of the OTHER nights allows.
 
 The ideas (refits without parts of the data, the range over ANY allowed orbit, errors raised to the scatter, a rival with extra free
 numbers judged by BIC) come from macrogrants/skydex, findings/code/gaia-dr4-5098635773927579904-dark-companion/ (analyze.py, orbit.py,
@@ -20,7 +20,7 @@ from pathlib import Path
 for _v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS'): os.environ.setdefault(_v, '1')        # small matrices: one thread is faster
 import numpy as np
 from numba import njit
-from scipy.stats import chi2 as CHI2, norm
+from scipy.stats import chi2 as CHI2, f as FD, norm
 warnings.filterwarnings('ignore')
 from astropy.time import Time
 from astropy.coordinates import ITRS, GCRS, CartesianRepresentation
@@ -129,7 +129,10 @@ class Obj:
     """All positions of one object. A fit can use a part of them (mask) and extra linear terms (E)."""
     def __init__(s, utc, stn, ra, de, sra, sde, t0=None):
         o = np.argsort(utc); s.utc, s.stn = [np.array(q)[o] for q in (utc, stn)]; s.ra, s.de, s.sr, s.sd = [np.array(q, float)[o] for q in (ra, de, sra, sde)]
-        s.n = len(s.ra); s.jd, s.obs = site(s.utc, s.stn); s.k0 = int(np.argmin(abs(PT - (s.jd.mean() if t0 is None else t0)))); s.t0 = PT[s.k0]
+        s.n = len(s.ra); s.jd, s.obs = site(s.utc, s.stn)
+        if t0 is None:                                       # epoch: the date with most other dates within 60 days, then the one nearest the middle
+            d = np.unique(np.round(s.jd, 1)); t0 = min(d, key=lambda q: (-(abs(d - q) < 60).sum(), abs(q - s.jd.mean())))
+        s.k0 = int(np.argmin(abs(PT - t0))); s.t0 = PT[s.k0]
         s.o0 = earth(np.array([s.t0]))[0]; j = np.argmin(abs(s.jd - s.t0)); s.F = frame(s.ra[j], s.de[j]); s.Fi = np.array([frame(a, b) for a, b in zip(s.ra, s.de)])
         # a night: same telescope, gaps under half a day
         s.night = np.zeros(s.n, int); last = {}; m = -1
@@ -178,29 +181,40 @@ class Obj:
         return p, float(r[:-1] @ r[:-1]), cov
 
     def fit(s, m=None, start=None, E=None, nbest=8):
-        """Best orbit. Without a start: grid of distance and radial speed."""
+        """Best orbit. Without a start: grid of distance and radial speed, each matched to the dates near the epoch; then the other dates
+        are brought in with errors of 600, 30, 1 and 0 arcsec added. (A direct start failed on A14, whose nights lie 9 years apart.)"""
         m = np.ones(s.n, bool) if m is None else m
         if start is not None: return s.lm(start, m, E)
-        P = []; w = 1 / s.sg[m]; T = (s.jd[m] - s.t0)
+        T = s.jd - s.t0; w = 60.
+        while len(set(s.night[m & (abs(T) < w)])) < 2 and w < 1e4: w *= 1.5
+        near = m & (abs(T) < w); A = np.stack([np.ones(near.sum()), T[near]], 1); P = []; sg = s.sg.copy(); best = None
         for rho in np.geomspace(6, 130, 26):
             for f in (-.8, -.5, -.2, 0, .2, .5, .8):
-                g = 1 / rho; p = np.array([0, 0, 0, 0, g, f * np.sqrt(2 * GM * g) * g]); A = np.stack([np.ones(len(T)), T], 1)
-                for _ in range(4):
-                    d = s.miss(p)[m] / AS; near = abs(T) < 400 if (abs(T) < 400).sum() > 2 else np.ones(len(T), bool); k = np.linalg.lstsq(A[near], d[near], rcond=None)[0]; p[:2] += k[0]; p[2:4] += k[1]
-                r = s.miss(p)[m] * w; c = (r * r).sum()
+                g = 1 / rho; p = np.array([0, 0, 0, 0, g, f * np.sqrt(2 * GM * g) * g])
+                for _ in range(4): k = np.linalg.lstsq(A, s.miss(p)[near] / AS, rcond=None)[0]; p[:2] += k[0]; p[2:4] += k[1]
+                c = np.hypot(*s.miss(p)[m].T).max() / 3600 + s.wall(p)
                 if np.isfinite(c): P.append((c, tuple(p)))
-        P.sort(); best = None
-        for c, p in P[:nbest] + P[nbest:nbest * 5:5]:
-            q = s.lm(np.array(p), m, E)
+        P.sort()
+        for j, (c, p) in enumerate(P[:nbest] + P[nbest:nbest * 5:5]):
+            p = np.array(p)
+            try:
+                for fl in (600., 30., 1.): s.sg = np.where(near[:, None], sg, np.hypot(sg, fl)); p = s.lm(p, m)[0]
+            except np.linalg.LinAlgError: continue
+            finally: s.sg = sg
+            q = s.lm(p, m, E)
             if best is None or q[1] < best[1] - 1e-3: best = q
-            if best[1] < CHI2.ppf(.9, max(2 * m.sum() - 6, 1)) and c > P[0][0]: break
+            if best[1] < CHI2.ppf(.99, max(2 * m.sum() - 6, 1)) or (j >= 3 and abs(q[1] - best[1]) < 1e-2 * best[1]): break
         return best
 
-    def predict(s, fitted, out):
-        """Joint test of the left-out positions: mean miss, predicted error, chance; errors of prediction and measurement."""
-        p, _, cov = fitted; d = s.miss(p)[out]; J = s.jac(p)[out].reshape(-1, 6); V = J @ cov @ J.T; M = V + np.diag((s.sg[out] ** 2).ravel()); y = d.ravel(); c = float(y @ np.linalg.solve(M, y)); k = len(y)
+    def predict(s, fitted, out, tries=1):
+        """Joint test of the left-out positions: mean miss, predicted error, chance; errors of prediction and measurement.
+        p: errors as claimed. p2: the larger of p and the F-test chance, which raises the errors to the scatter of the positions kept.
+        notice: smallest miss (arcsec, one position, worst direction) that rule b2 would flag."""
+        p, c0, cov = fitted; df = 2 * (s.n - len(out)) - 6; d = s.miss(p)[out]; J = s.jac(p)[out].reshape(-1, 6); V = J @ cov @ J.T; M = V + np.diag((s.sg[out] ** 2).ravel()); y = d.ravel(); c = float(y @ np.linalg.solve(M, y)); k = len(y)
         one = [np.sqrt(np.linalg.eigvalsh(V[2 * i:2 * i + 2, 2 * i:2 * i + 2]).max()) for i in range(k // 2)]; pr = float(CHI2.sf(c, k)); mm = M[:2, :2]
-        return dict(n=k // 2, east=float(d[:, 0].mean()), north=float(d[:, 1].mean()), miss=float(np.hypot(*d.mean(0))), pred_err=float(np.median(one)), chi2=c, p=pr, sigma=float(norm.isf(max(pr, 1e-300) / 2)),
+        k0 = c0 / df if df > 0 else np.inf; p2 = max(pr, float(FD.sf(c / k / max(k0, 1e-9), k, df))) if df > 0 else 1.; lim = .001 / tries
+        need = max(CHI2.isf(lim, k), k * k0 * FD.isf(lim, k, df)) if df > 0 else np.inf; big = np.sqrt(need * np.linalg.eigvalsh(M).max() / (k // 2)) if np.isfinite(need) else np.inf
+        return dict(n=k // 2, east=float(d[:, 0].mean()), north=float(d[:, 1].mean()), miss=float(np.hypot(*d.mean(0))), pred_err=float(np.median(one)), chi2=c, p=pr, sigma=float(norm.isf(max(pr, 1e-300) / 2)), p2=p2, notice=float(big),
                     area=float(np.pi * CHI2.isf(.0027, 2) * np.sqrt(np.linalg.det(mm))))
 
 
@@ -245,7 +259,7 @@ def analyse(s, full=True):
     def leave(out, name):
         m = ~out; q = dict(left_out=name)
         if m.sum() < 4 or len(set(s.night[m])) < 3: return q | dict(test='too few left')
-        g = s.fit(m, start=p); q |= s.predict(g, np.where(out)[0]); e = elements(*s.state(g[0]), s.t0); q |= dict(chi2_rest=round(g[1], 2), dof_rest=int(2 * m.sum() - 6), r=float(e['r']), a=float(e['a']), e=float(e['e']), i=float(e['i']))
+        g = s.fit(m, start=p); q |= s.predict(g, np.where(out)[0], s.nights); e = elements(*s.state(g[0]), s.t0); q |= dict(chi2_rest=round(g[1], 2), dof_rest=int(2 * m.sum() - 6), r=float(e['r']), a=float(e['a']), e=float(e['e']), i=float(e['i']))
         if q['pred_err'] > 30: q['test'] = 'too loose'
         return q
     R['without_night'] = [leave(s.night == k, s.label(k)) for k in range(s.nights)]; ok = [q for q in R['without_night'] if 'p' in q]; lim = .001 / s.nights
@@ -274,14 +288,17 @@ def analyse(s, full=True):
         o = np.argsort(W)[::-1]; R['without_influential'] = [leave(np.isin(i, o[:k]), ', '.join(s.utc[j][:16] for j in o[:k])) for k in range(1, max(1, min(3, s.n // 4)) + 1)]
         R['ranges_3sigma'], R['errors_raised_by'] = ranges(s, f); R['errors_raised_by'] = round(R['errors_raised_by'] ** .5, 2)
     R['rivals'] = sorted(B, key=lambda q: -q['better_by_BIC'])
-    # flag, rules of TOOLS-RULES.md
-    fl = []; w = min(ok, key=lambda q: q['p'], default=None)
-    if R['fit']['p'] < .001: fl.append('a: one orbit fits badly')
-    if w and w['p'] < lim: fl.append(f"b: {w['left_out']} misses its predicted place")
+    # flags: version 2 decides; version 1 (failed its test) is kept as a statement about the claimed errors
+    v1 = []; w = min(ok, key=lambda q: q['p'], default=None)
+    if R['fit']['p'] < .001: v1.append('a: one orbit fits badly with the claimed errors')
+    if w and w['p'] < lim: v1.append(f"b: {w['left_out']} misses its predicted place, claimed errors")
     x = max((q for q in B if q['rival'][0] == 'n'), key=lambda q: q['better_by_BIC'], default=None)
-    if x and x['better_by_BIC'] > 10: fl.append(f"c: {x['which']} is better explained as another source")
-    if not R['bound']: fl.append('d: no bound orbit')
-    R['flags'] = fl; R['suspect'] = x['which'] if x and fl else None; R['named_doubts'] = [q for q in R['rivals'] if q['better_by_BIC'] > 10 and q['rival'][0] != 'n']; R['weakly_tested_nights'] = [q['left_out'] for q in R['without_night'] if 'p' not in q or q['pred_err'] > 5]
+    if x and x['better_by_BIC'] > 10: v1.append(f"c: {x['which']} is better explained as another source, claimed errors")
+    fl = []; y = min(ok, key=lambda q: q['p2'], default=None)
+    if y and y['p2'] < lim: fl.append(f"b2: {y['left_out']} misses its predicted place by more than the scatter of the others allows")
+    if not R['bound']: fl.append('d: no bound orbit'); v1.append('d: no bound orbit')
+    R['flags_v1'] = v1; R['suspect_v1'] = x['which'] if x and v1 else None
+    R['flags'] = fl; R['suspect'] = y['left_out'] if y and fl else None; R['named_doubts'] = [q for q in R['rivals'] if q['better_by_BIC'] > 10 and q['rival'][0] != 'n']; R['weakly_tested_nights'] = [q['left_out'] for q in R['without_night'] if 'p' not in q or not q['notice'] < 5]
     s.best = f; return R
 
 
@@ -293,18 +310,22 @@ def read(f):
     return Obj(*q)
 
 
+def nt(v): return f'{v:.2f}' if v < 100 else 'over 100'
+
+
 def text(R, name):
+    """One page for a reader."""
     f = R['fit']; g = R['ranges_3sigma']; t = [f"# {name}: does one orbit hold when parts are left out?", '', f"Made by `tools/splits.py`, an AI-written program; no astronomer has checked it. {R['positions']} positions, {R['nights']} nights, {R['arc_years']} years, stations {', '.join(R['stations'])}. Ground positions only, errors as claimed.", '',
-         f"**Result: {'FLAGGED: ' + '; '.join(R['flags']) if R['flags'] else 'not flagged'}.** All together: chi-square {f['chi2']} for {f['dof']} (chance {f['p']:.2g}), rms {f['rms_arcsec']:.3f} arcsec.", '',
+         f"**Result: {'FLAGGED: ' + '; '.join(R['flags']) if R['flags'] else 'not flagged'}.** All together: chi-square {f['chi2']} for {f['dof']} (chance {f['p']:.2g}), rms {f['rms_arcsec']:.3f} arcsec." + (' Doubt about the claimed errors: ' + '; '.join(R['flags_v1']) + '.' if R['flags_v1'] and not R['flags'] else ''), '',
          '| | best | smallest | largest (any orbit within 3 sigma) |', '|---|---|---|---|'] + [f"| {n} | {g[k][0]:.{d}f} | {g[k][1]:.{d}f} | {g[k][2]:.{d}f} |" for k, n, d in (('r', 'distance from the Sun, au', 3), ('a', 'size of the orbit, au', 2), ('e', 'eccentricity', 4), ('i', 'tilt, deg', 4), ('q', 'closest to the Sun, au', 2))]
-    t += ['', f"At JD {R['epoch_jd_tdb']} (TDB), from the Sun. Errors raised by {R['errors_raised_by']} to match the scatter.", '', '| Left out | n | miss, arcsec | error of the prediction | sigma | orbit size of the rest |', '|---|---|---|---|---|---|']
+    t += ['', f"At JD {R['epoch_jd_tdb']} (TDB), from the Sun. Errors raised by {R['errors_raised_by']} to match the scatter.", '', '| Left out | n | miss, arcsec | error of the prediction | sigma | orbit size of the rest | would notice a miss of |', '|---|---|---|---|---|---|---|']
     for q in R['odd_even'] + R['without_night'] + R['without_year'] + R['without_telescope'] + [dict(q, left_out='strongest pull: ' + q['left_out']) for q in R['without_influential']]:
-        t.append(f"| {q['left_out']} | " + (f"{q['n']} | {q['miss']:.2f} | {q['pred_err']:.2f} | {q['sigma']:.1f}{' (too loose)' if 'test' in q else ''} | {q['a']:.2f} |" if 'p' in q else f"- | {q['test']} | | | |"))
+        t.append(f"| {q['left_out']} | " + (f"{q['n']} | {q['miss']:.2f} | {q['pred_err']:.2f} | {q['sigma']:.1f}{' (too loose)' if 'test' in q else ''} | {q['a']:.2f} | {nt(q['notice'])} |" if 'p' in q else f"- | {q['test']} | | | | |"))
     t += ['', 'Rivals, best of each kind (positive: the rival wins; over 10 counts):', '']; seen = set()
     for q in R['rivals']:
         if q['rival'] in seen: continue
         seen.add(q['rival']); t.append(f"- {q['rival']} ({q['which']}): {q['better_by_BIC']:+.1f}" + (f", {q['seconds']} s" if 'seconds' in q else '') + (f", {q['offset_arcsec']} arcsec" if 'offset_arcsec' in q else ''))
-    if R['weakly_tested_nights']: t += ['', f"Weakly tested nights (the others predict them to worse than 5 arcsec, or cannot): {', '.join(R['weakly_tested_nights'])}."]
+    if R['weakly_tested_nights']: t += ['', f"Weakly tested nights (a wrong source up to 5 arcsec off, or farther, would not be flagged): {', '.join(R['weakly_tested_nights'])}."]
     return '\n'.join(t) + '\n'
 
 

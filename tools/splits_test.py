@@ -1,5 +1,5 @@
 """Known-answer test of tools/splits.py (rules: TOOLS-RULES.md, section 2).
-  python tools/splits_test.py orbit MPCDIR | arcs MPCDIR OUT.json
+  python tools/splits_test.py orbit MPCDIR | arcs MPCDIR OUT.json [arcs per object] [set: 1 or 2]
 MPCDIR holds the observations of the known objects from the public API of the Minor Planet Center (data.minorplanetcenter.net/api/get-obs)."""
 import json, sys, urllib.parse, urllib.request, time
 from concurrent.futures import ProcessPoolExecutor
@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent)); import splits as S
 OBJ = ["2014 UZ224", "2015 RR245", "2012 VP113", "54598", "120347", "2011 KT19", "2014 SR349", "2010 WG9"]      # first eight of the list with 12 nights and 3 years or more (2013 RF98 has 2.4 years)
+SET2 = ['2013 FY27', '2014 EZ51', '471143', '225088', '2015 KH162', '2010 JO179', '2014 WK509', '10199', '2007 JJ43', '2005 UQ513', '2003 QX113', '2010 RE64']      # for version 2; the first five that qualify are used
 ST = {'W84', 'T14', 'F51', 'F52', '568', 'G96', 'V00', '695', 'T09', 'T12', '304'}
 SITE_RMS = {}
 
@@ -72,10 +73,12 @@ def draw(s, rng):
 
 
 def job(a):
-    o, d, n = a; D = load(d); s = D[o]; rng = np.random.default_rng(100 + OBJ.index(o)); T = truth(o, d); out = []; others = [q for q in OBJ if q != o]
+    o, d, n, L, sd = a; OBJ[:] = L; D = load(d); s = D[o]; rng = np.random.default_rng(sd + OBJ.index(o)); T = truth(o, d); out = []; others = [q for q in OBJ if q != o]
     for k in range(n):
         i = draw(s, rng); mk = lambda ra, de: S.Obj(s.utc[i], s.stn[i], ra, de, s.sr[i], s.sd[i]); A = mk(s.ra[i], s.de[i]); R = S.analyse(A, full=False); rg, kk = S.ranges(A, A.best); J = jpl_elements(T, A.t0)
-        rec = dict(obj=o, kind='true', nights=A.nights, n=A.n, arc=float(np.ptp(A.jd) / 365.25), chi_p=R['fit']['p'], flags=R['flags'], suspect=R['suspect'], cover={q: bool(rg[q][1] - 1e-9 <= J[q] <= rg[q][2] + 1e-9) for q in ('r', 'a', 'e', 'i')}, width_a=rg['a'][2] - rg['a'][1], raised=kk); out.append(rec)
+        rec = dict(obj=o, kind='true', nights=A.nights, n=A.n, arc=float(np.ptp(A.jd) / 365.25), chi_p=R['fit']['p'], flags=R['flags'], v1=R['flags_v1'], suspect=R['suspect'], cover={q: bool(rg[q][1] - 1e-9 <= J[q] <= rg[q][2] + 1e-9) for q in ('r', 'a', 'e', 'i')}, width_a=rg['a'][2] - rg['a'][1], raised=kk); out.append(rec)
+        # the same arc with artificial noise of exactly the assumed size
+        mb = A.miss(A.best[0]); zz = rng.normal(size=(A.n, 2)) * A.sg; cc = np.cos(np.radians(A.de)); Y = S.analyse(mk(A.ra + (zz[:, 0] - mb[:, 0]) / 3600 / cc, A.de + (zz[:, 1] - mb[:, 1]) / 3600), full=False); out.append(dict(obj=o, kind='synthetic', chi_p=Y['fit']['p'], flags=Y['flags'], v1=Y['flags_v1']))
         # wrong link: one night takes the motion of another object, off the true place by 0.5 to 30 arcsec
         w = rng.integers(A.nights); m = A.night == w; r = float(np.exp(rng.uniform(np.log(.5), np.log(30)))); th = rng.uniform(0, 2 * np.pi); q = D[others[rng.integers(len(others))]]; f = q.fit(start=q.best[0])[0]
         jq = q.t0 + rng.uniform(-600, 600); h = .5; g = []           # motion of the other object, arcsec a day, at a random date
@@ -83,14 +86,40 @@ def job(a):
         dt = A.jd[m] - A.jd[m][0]; ra, de = A.ra.copy(), A.de.copy(); c = np.cos(np.radians(de[m][0])); base = (ra[m][0], de[m][0]); nz = rng.normal(size=(m.sum(), 2)) * A.sg[m]
         ra[m] = base[0] + (r * np.cos(th) + mu[0] * dt + nz[:, 0]) / 3600 / c; de[m] = base[1] + (r * np.sin(th) + mu[1] * dt + nz[:, 1]) / 3600
         B = S.Obj(A.utc, A.stn, ra, de, A.sr, A.sd); Q = S.analyse(B, full=False); nq = next((z for z in Q['without_night'] if z['left_out'] == B.label(w)), {})
-        out.append(dict(obj=o, kind='wrong', r=r, nights=B.nights, n=B.n, chi_p=Q['fit']['p'], flags=Q['flags'], suspect=Q['suspect'], truth=B.label(w), named=Q['suspect'] == B.label(w), night_p=nq.get('p'), pred_err=nq.get('pred_err'), dof=Q['fit']['dof']))
+        out.append(dict(obj=o, kind='wrong', r=r, nights=B.nights, n=B.n, chi_p=Q['fit']['p'], flags=Q['flags'], v1=Q['flags_v1'], suspect=Q['suspect'], truth=B.label(w), named=Q['suspect'] == B.label(w), named_v1=Q['suspect_v1'] == B.label(w), night_p=nq.get('p'), notice=nq.get('notice'), pred_err=nq.get('pred_err'), dof=Q['fit']['dof']))
     # far-away source, once
-    m = A.night == 0; ra = A.ra.copy(); ra[m] += 1.; Q = S.analyse(S.Obj(A.utc, A.stn, ra, A.de, A.sr, A.sd), full=False); out.append(dict(obj=o, kind='far', flags=Q['flags'])); return out, dict(SITE_RMS)
+    m = A.night == 0; ra = A.ra.copy(); ra[m] += 1.; Q = S.analyse(S.Obj(A.utc, A.stn, ra, A.de, A.sr, A.sd), full=False); out.append(dict(obj=o, kind='far', flags=Q['flags'], v1=Q['flags_v1'])); return out, dict(SITE_RMS)
+
+
+def gap(d, n=12):
+    """Nights in two groups 8 years or more apart (the case of A14): does the start find the right orbit?"""
+    tot = bad = 0
+    for L in (list(OBJ), SET2[:5]):
+        OBJ[:] = L; D = load(d)
+        for o in L:
+            s = D[o]; rng = np.random.default_rng(77 + L.index(o)); T = truth(o, d); nt = np.array([s.jd[s.night == k][0] for k in range(s.nights)]); done = 0; w = []
+            for _ in range(400):
+                a, b = rng.integers(s.nights, size=2)
+                if nt[b] - nt[a] < 8 * 365.25: continue
+                g = [np.where((nt >= nt[q]) & (nt < nt[q] + 40))[0] for q in (a, b)]
+                if min(map(len, g)) < 2: continue
+                i = np.sort(np.concatenate([np.where(s.night == k)[0][:2] for q in g for k in rng.choice(q, min(3, len(q)), replace=False)])); A = S.Obj(s.utc[i], s.stn[i], s.ra[i], s.de[i], s.sr[i], s.sd[i]); f = A.fit(); e = S.elements(*A.state(f[0]), A.t0); J = jpl_elements(T, A.t0); sa = S.ranges(A, f, n=0)[0]['a']; w.append((f[1] / (2 * A.n - 6), abs(e['a'] / J['a'] - 1))); bad += w[-1][0] > 30; tot += 1; done += 1
+                if done == n: break
+            print(f'{o:11s} arcs {done}', 'chi-square per free number, highest %.1f; a against JPL, worst %.4f' % tuple(np.max(w, 0)) if w else '', flush=True)
+    print('no good orbit found:', int(bad), 'of', tot)
 
 
 if __name__ == '__main__':
     if sys.argv[1] == 'orbit': orbit(sys.argv[2])
+    elif sys.argv[1] == 'gap': gap(sys.argv[2])
     else:
-        d, out = sys.argv[2:4]; n = int(sys.argv[4]) if len(sys.argv) > 4 else 40
-        with ProcessPoolExecutor(3) as p: Z = list(p.map(job, [(o, d, n) for o in OBJ]))
-        json.dump(dict(site_rms=Z[0][1], cases=[c for z, _ in Z for c in z]), open(out, 'w')); print('done')
+        d, out = sys.argv[2:4]; n = int(sys.argv[4]) if len(sys.argv) > 4 else 40; st = int(sys.argv[5]) if len(sys.argv) > 5 else 1; L = OBJ
+        if st == 2:
+            L = []
+            for o in SET2:
+                P = [p for p in json.load(open(Path(d) / f"{o.replace(' ', '_')}.json")) if p['stn'] in ST and p['obstime'] >= '2010']; t = sorted(p['obstime'] for p in P)
+                if len({(p['stn'], p['obstime'][:10]) for p in P}) >= 12 and int(t[-1][:4]) + int(t[-1][5:7]) / 12 - int(t[0][:4]) - int(t[0][5:7]) / 12 > 3: L.append(o)
+            L = L[:5]
+        for o in L: truth(o, d)
+        with ProcessPoolExecutor(3) as p: Z = list(p.map(job, [(o, d, n, list(L), 100 if st == 1 else 9000) for o in L]))
+        json.dump(dict(objects=list(L), site_rms=Z[0][1], cases=[c for z, _ in Z for c in z]), open(out, 'w')); print('done')
