@@ -158,3 +158,17 @@ A further test, written before it is run. Why: the brightness range stops at r 2
  - The same star-like search on the same five exposures with the faint end moved to the 5-sigma limit: r 23.3, g 23.6, i 22.8, z 22.7. Nothing else changes.
  - Artificial stars at i 22.0, 22.4 and 22.8 (other bands by the same colours).
  - A pass here is weaker than a pass of the main rule: it needs a brightness that TESS did not give. It would need a second night on one orbit, as before.
+
+Entry 24 December 2026, 18:08 UTC: wider regions, written before they are looked at
+Why: a review on main (assistant/uncertainty/trail.md, Break 1) finds that the TESS sky map can be off by up to about 13" at some places. The regions above used 5" per sector. They may be too small, and a miss counts only if the region is large enough.
+New cloud: an independent shift of 13" (1 sigma, each axis, each sector) is added in quadrature to the 5". The rate error stays at 0.5"/day. 2000 orbits: r (August 2020) 24.20 (24.11 to 24.29) au, q 22.85 (22.74 to 22.98), e 1.000 (0.976 to 1.024), i 27.051 (27.038 to 27.065), node 76.255 (76.187 to 76.321), half slightly unbound.
+Two exposures only, as asked: B, and the deepest of 2017 and 2019, which is 4 June 2017 in r (limit 23.34).
+ c4d_211119_004953 z  RA 325.00304 Dec -39.12861  sigma  9.6" x 21.7" PA 95  95% region reaches E-W 53" N-S 24"
+ c4d_170604_102648 r  RA 305.67350 Dec -38.90847  sigma 26.4" x 91.1" PA 98  95% region reaches E-W 221" N-S 71"
+Rule 1, star-like: as before (S/N >= 5; width; S/N < 3.5 on at least 2 other nights that are deep enough). Main range r 20.5 to 22.1, z 20.0 to 22.0. The faint range of the entry of 18:04 (to r 23.3, z 22.7) is run at the same time and reported separately. On these two exposures it replaces the narrower run, which had not started.
+Rule 2, spread-out: as in the entry of 17:52, with a smoothing width of 10" added.
+ Fault found in that test: the background was measured in boxes of 17", which removes part of a broad source, and the artificial broad sources were put in after that step. So the shares found that it gave (FWHM 4") are too high. Now the boxes are 53" and all artificial broad sources go into the image before the background is measured.
+Chance: 200 shifted regions of the new size, at least 90% on the CCD. At most 2 of 50, so 8 of 200, may hold a passing source, for each rule and range. In June 2017 the shifted regions overlap each other.
+Artificial stars: i 20.8 to 22.8 in steps of 0.5. Broad sources: round, FWHM 4" and 10", total i 19.8, 20.3, 20.8, 21.3. Other bands by the same colours (r = i + 0.2, z = i - 0.1). They are placed by the new cloud.
+V of the object from the band: V = r + 0.18 and V = z + 0.32 (colours of the Sun; a redder object is brighter in r and z, so these limits are on the careful side).
+The narrow regions of these exposures lie inside the wide ones and have been looked at, so this look is not fully blind.
