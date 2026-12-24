@@ -158,3 +158,21 @@ MPC ISOLATED TRACKLET FILE, rule written 13:27:33 UTC, before the file was searc
   S17 object: a tracklet matches when every one of its positions lies within 2.0" of the place from s17_orbit5.json at its time and station. Control: the same with all times shifted by +-3, +-6, +-9 ... +-30 days along the orbit's place (20 shifts).
   Peak 3: the same with results/archive/peak3_orbit.json. Peak 4: the same inside the 95% ellipse of its own orbit fit (written before the search).
   A match is a position measured by somebody else in single images. It is then tested by a refit: chi2 per position within 3 sigma of the station's usual error (0.2" to 0.5").
+
+PEAK 4, single nights, rule written 13:31:19 UTC, before any pixel or detection was read by this session.
+  Orbit: peak4_orbit.json (session R's fit to 1134 ZTF images of 2018 to 2026; its covariance widened 3 times in sigma). Places: n-body, light time, observatory; see below and peak4_places.csv.
+  Known before (session R): the object is in ZTF stacks at S/N 38 (r about 22.3, g about 22.9); a mean night gives S/N 1.6; the best night is expected at 3.5; the highest night measured is 6.2.
+  ZTF nights: from the IRSA list, expected S/N of a night = root sum of squares of 5 * 10^(0.4 (maglimit - m)), m = r 22.35, g 22.95, i 22.15. Every night with an expected S/N of 2.0 or more is stacked, chosen from the list alone.
+   One-night stack: difference images (IRSA), each filtered with its own star shape, shifted by the predicted motion, weights = expected flux / variance. S/N in units of the scatter of 400 shifted places in the same stack.
+   Pass: main rule. S/N >= 5 at a peak inside chi2 < 5.99 (covariance plus 0.3" on each axis), width within 40% of the star shape, and at that sky place stacks of nights 3 or more days away (same depth or deeper) stay below 3.5.
+   Because nights are expected at 2 to 3.5, a night that passes is one where noise helped. Its place is right on average, but its brightness reads too high. Both are said with the result. The number of passing nights is compared with the number expected from the brightness, and with the same test at 200 shifted places per night.
+  Pan-STARRS nights 2010 to 2014: (a) single-exposure catalogue, same test as for the S17 object, magnitude limits as above; (b) one-night stacks of warps for nights with an expected S/N of 3.5 or more; ellipse about 7" x 1.4" (95%), so controls count more here.
+  Together: all passing nights must fit one orbit (3 sigma each) with the ZTF stack orbit.
+2010-10-15 10:00 F51 RA 57.24608 Dec +37.57394  1 sigma 3.09 x 0.57" PA 76  motion -2.64 E +0.26 N "/h
+2012-01-01 08:00 F51 RA 57.39750 Dec +37.64876  1 sigma 2.79 x 0.51" PA 77  motion -2.53 E -1.34 N "/h
+2014-01-01 08:00 F51 RA 61.87107 Dec +38.41386  1 sigma 1.82 x 0.41" PA 80  motion -2.73 E -1.26 N "/h
+2016-01-01 08:00 I41 RA 66.48017 Dec +39.01908  1 sigma 1.05 x 0.32" PA 83  motion -2.93 E -1.16 N "/h
+2018-09-01 10:00 I41 RA 75.71611 Dec +39.29765  1 sigma 0.25 x 0.19" PA 92  motion +1.23 E +1.27 N "/h
+2020-12-01 08:00 I41 RA 79.23846 Dec +39.79743  1 sigma 0.16 x 0.13" PA 90  motion -3.57 E -0.08 N "/h
+2023-12-01 08:00 I41 RA 86.49017 Dec +39.56787  1 sigma 0.18 x 0.17" PA 11  motion -3.45 E +0.22 N "/h
+2026-10-01 10:00 I41 RA 94.50090 Dec +38.56454  1 sigma 0.59 x 0.30" PA 102  motion +0.36 E +1.01 N "/h

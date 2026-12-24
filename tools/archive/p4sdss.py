@@ -1,0 +1,11 @@
+import json,sq,csv,io,sys,numpy as np,eph,ls1
+st=json.load(open('../../results/archive/start_states.json'))['p4']; json.dump(dict(state=st['state'],epoch=st['epoch'],cov=(np.eye(6)*1e-20).tolist()),open(ls1.SP+'/p4o.json','w')); F=eph.integrate(np.array(st['state']),st['epoch'],2451000,2458830)
+J=np.arange(2451500,2455200,30.); r,d=(np.ravel(v) for v in eph.sky(F,J,'645')); print('RA',r.min(),r.max(),'Dec',d.min(),d.max())
+t=sq.q(f"select run,camcol,field,ra,dec,raMin,raMax,decMin,decMax,mjd_r,quality from Field where ra between {r.min()-1} and {r.max()+1} and dec between {d.min()-1} and {d.max()+1}"); open(ls1.SP+'/sdss_fields_p4.csv','w').write(t); print(len(t.splitlines()))
+j=2453710.83744+.0008; r,d=(float(np.ravel(v)[0]) for v in eph.sky(F,[j],'645')); c=np.cos(np.radians(d)); e=75/3600
+t=sq.q(f"select p.objID,p.field,p.mode,p.type,p.ra,p.dec,p.psfMag_g g,p.psfMag_r r,p.psfMag_i i,p.psfMag_z z,p.psfMagErr_g eg,p.psfMagErr_r er,p.psfMagErr_i ei,p.psfMagErr_z ez,p.rowv,p.colv,p.rowvErr,p.colvErr,p.rowc_r,p.colc_r,p.flags from PhotoObjAll p where p.run=5934 and p.camcol=1 and p.field between 175 and 179 and p.ra between {r-e/c} and {r+e/c} and p.dec between {d-e} and {d+e}"); L=list(csv.DictReader(io.StringIO('\n'.join(t.splitlines()[1:]))))
+P=np.genfromtxt(io.StringIO(ls1.get('https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv',dict(ra=f"{r:.5f}",dec=f"{d:.5f}",radius=.04,pagesize=50000,columns='[raMean,decMean,nDetections,gMeanPSFMag,rMeanPSFMag,iMeanPSFMag]')).text),delimiter=',',skip_header=1); P=P[P[:,2]>=2]; print('SDSS in the box',len(L),'PS1 objects with 2 or more detections',len(P)); n=0
+for x in sorted(L,key=lambda x:np.hypot((float(x['ra'])-r)*c,float(x['dec'])-d)):
+    E,N=(float(x['ra'])-r)*c*3600,(float(x['dec'])-d)*3600; s=np.hypot((P[:,0]-float(x['ra']))*c,P[:,1]-float(x['dec'])).min()*3600
+    if s>1.0 and x['mode']!='3': n+=1; print(f"E {E:+.1f} N {N:+.1f} PS1 {s:.1f}\" type {x['type']} mode {x['mode']} g {float(x['g']):.2f}+-{float(x['eg']):.2f} r {float(x['r']):.2f}+-{float(x['er']):.2f} i {float(x['i']):.2f}+-{float(x['ei']):.2f} z {float(x['z']):.2f} v {float(x['rowv']):.3f}+-{float(x['rowvErr']):.3f} {float(x['colv']):.3f}+-{float(x['colvErr']):.3f} col {float(x['colc_r']):.0f}")
+print(n)
