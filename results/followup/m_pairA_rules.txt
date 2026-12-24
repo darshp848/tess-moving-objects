@@ -118,3 +118,28 @@ c4d_150911_004233 r RA 304.159828 Dec -50.204274 95% half axes 6.5 x 18.3 arcsec
 c4d_201125_020500 i RA 330.380200 Dec -35.644757 95% half axes 4.8 x 6.4 arcsec PA 67
 c4d_211118_010444 z RA 334.968893 Dec -32.244850 95% half axes 7.2 x 8.1 arcsec PA 90
 c4d_220702_084144 g RA 344.582609 Dec -27.891390 95% half axes 8.9 x 10.4 arcsec PA 97
+
+Entry 24 December 2026, 17:33 UTC. Looked at with the places of the entry of 17:22 UTC (region at least 1 arcsec). Passed under the first rule: 22 October 2018 z (S/N 8.0, z 22.00, 0.2 arcsec from the prediction),
+16 October 2017 r (S/N 11.9, r 22.75, 0.4 arcsec) and i (S/N 7.9, i 22.69, 0.3 arcsec); 0 of 200 shifted regions each. Failed: 17 October 2017 g, a source of S/N 6.2 (g 23.56) lies 0.5 arcsec from the prediction, but its fitted width is 0.57 of the stars (rule: 0.7 or more). Not used.
+8 November 2018 r with the flag entry: passes, 0.1 arcsec from the prediction; under the first rule it fails. Not used in the fit.
+Refit and places predicted before the next images were opened:
+TESS + 6 ground places; chi2 3.74 dof 18 prob 0.9999 {'r': '18.4237 +- 0.0007', 'a': '22.2089 +- 0.0055', 'e': '0.3310 +- 0.0001', 'q': '14.8582 +- 0.0018', 'i': '30.1295 +- 0.0003', 'node': '7.9098 +- 0.0010'}
+  TESS residuals in sigma [0.68, -0.47, -0.41, 0.4, -0.4, -0.1, 0.27, 0.05, 0.23, -0.17, -0.21, -1.04]
+  ground residuals E,N arcsec [('171016_024917', -0.05, -0.07), ('171016_025115', 0.06, 0.07), ('180915_045614', -0.06, -0.02), ('180915_045813', -0.0, -0.1), ('181022_011515', 0.09, 0.1), ('181109_004631', -0.03, 0.03)]
+c4d_181108_014019 r RA 320.199196 Dec -42.349294 95% half axes 1.0 x 1.0 arcsec PA 127
+c4d_170927_005316 r RA 315.189783 Dec -45.944625 95% half axes 1.0 x 1.0 arcsec PA 126
+c4d_170925_000239 r RA 315.253129 Dec -45.982005 95% half axes 1.0 x 1.0 arcsec PA 124
+c4d_170912_023321 g RA 315.747690 Dec -46.173809 95% half axes 1.0 x 1.0 arcsec PA 114
+c4d_160922_235552 r RA 309.610391 Dec -48.184739 95% half axes 1.0 x 1.2 arcsec PA 59
+c4d_161002_001645 r RA 309.396614 Dec -47.993061 95% half axes 1.0 x 1.2 arcsec PA 61
+c4d_161002_001844 g RA 309.396587 Dec -47.993029 95% half axes 1.0 x 1.2 arcsec PA 61
+c4d_150911_004233 r RA 304.159218 Dec -50.204311 95% half axes 1.3 x 2.5 arcsec PA 62
+c4d_150911_004431 g RA 304.159166 Dec -50.204288 95% half axes 1.3 x 2.5 arcsec PA 62
+c4d_150912_011611 r RA 304.122013 Dec -50.187217 95% half axes 1.3 x 2.5 arcsec PA 62
+c4d_140718_041043 r RA 301.035847 Dec -51.982026 95% half axes 1.9 x 4.1 arcsec PA 62
+c4d_140718_042431 g RA 301.035239 Dec -51.982089 95% half axes 1.9 x 4.1 arcsec PA 62
+c4d_201125_020500 i RA 330.380338 Dec -35.644785 95% half axes 1.3 x 2.8 arcsec PA 45
+c4d_211118_010444 z RA 334.969032 Dec -32.244941 95% half axes 1.8 x 5.5 arcsec PA 43
+c4d_220702_084144 g RA 344.582760 Dec -27.891516 95% half axes 2.0 x 9.6 arcsec PA 45
+c4d_230717_093022 r RA 348.719157 Dec -23.483071 95% half axes 2.5 x 14.9 arcsec PA 42
+c4d_230731_035208 z RA 348.293315 Dec -23.716320 95% half axes 2.6 x 14.9 arcsec PA 42
