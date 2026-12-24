@@ -1,0 +1,17 @@
+13:46:36     0s 17507 starting orbits
+13:47:19    44s shell 0 to 13: taken from the earlier run, 54 images loaded again
+13:48:06    90s shell 13 to 25: taken from the earlier run, 36 images loaded again
+13:49:01   146s shell 25 to 45: taken from the earlier run, 19 images loaded again
+13:49:32   177s shell 45 to 75: taken from the earlier run, 63 images loaded again
+13:50:43   247s shell 75 to 130: taken from the earlier run, 73 images loaded again
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 130, in <module>
+    if __name__ == '__main__': main()
+                               ~~~~^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 95, in main
+    d_ = pickle.load(open(f_, 'rb')); P.set_ref(d_['chain'][int(d_['z'].argmax())], FIRST_ZTF - 40, maxmjd + 40); before, after = rows_for(None, a, b); I = [Images(r_, P, d_['chain'][rng.permutation(len(d_['chain']))]) for r_ in (before, after)]
+                                                                                                                                                             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 37, in __init__
+    if H > 700: raise MemoryError(f'predicted region too wide: half-width {s.spread:.0f} arcsec')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError: predicted region too wide: half-width 135 arcsec

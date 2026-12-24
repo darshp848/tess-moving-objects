@@ -1,0 +1,9 @@
+13:57:39     0s 17507 starting orbits
+13:58:21    42s shell 0 to 13: taken from the earlier run, 56 images loaded again
+13:59:44   126s shell 13 to 25: taken from the earlier run, 36 images loaded again
+14:00:27   168s shell 25 to 45: taken from the earlier run, 19 images loaded again
+14:01:47   249s shell 45 to 75: taken from the earlier run, 63 images loaded again
+14:02:55   316s shell 75 to 130: taken from the earlier run, 73 images loaded again
+14:05:11   452s shell 130 to 500: taken from the earlier run, 462 images loaded again
+14:06:11   512s   cleaned chain of the last finished shell: 6746 orbits, S/N 44.0 {"a": [63.104, 63.11, 63.116], "e": [0.557, 0.557, 0.557], "i": [13.479, 13.479, 13.479], "node": [315.209, 315.209, 315.21], "peri": [99.873, 99.882, 99.891], "M": [351.478, 351.479, 351.48], "r": [29.813, 29.813, 29.813], "delta": [28.847, 28.847, 28.847]}
+14:06:11   512s shell 500 to 870 d: listed 2 before, 206 after

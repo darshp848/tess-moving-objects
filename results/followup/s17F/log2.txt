@@ -1,12 +1,24 @@
-13:04:01     0s 14595 starting orbits
-13:04:43    42s shell 0 to 13: taken from the earlier run, 104 images loaded again
-13:06:22   141s shell 13 to 25: taken from the earlier run, 39 images loaded again
-13:06:50   169s shell 25 to 45: taken from the earlier run, 40 images loaded again
-13:07:38   217s shell 45 to 75: taken from the earlier run, 41 images loaded again
-13:08:54   293s shell 75 to 130: taken from the earlier run, 70 images loaded again
-13:08:54   293s shell 130 to 500 d: listed 224 before, 211 after
-13:11:32   451s   usable [209, 204] half-width of predicted places [7.3, 7.4]
-13:21:43  1062s   TEST new images only, all: {"images": 413, "sn_best": 23.584564208984375, "sn_median": 7.715167045593262, "null_max": 13.636856079101562, "null_median": 2.631662368774414, "p": 0.0033222591362126247, "expected_sn": 25.92440662205002, "R": [15.0, 60.0], "halfwidth": 7.372803747347105, "verdict": "PASS", "rmag_new": 22.422256611973626}
-13:31:51  1670s   TEST before: {"images": 209, "sn_best": 19.045015335083008, "sn_median": 4.312955856323242, "null_max": 15.27373218536377, "null_median": 2.409914016723633, "p": 0.0033222591362126247, "expected_sn": 18.4758317115625, "R": [15.0, 60.0], "halfwidth": 7.257468253961611, "verdict": "PASS", "rmag_new": 22.28555484747445}
-13:31:51  1670s   TEST after: {"images": 204, "sn_best": 15.156509399414062, "sn_median": 5.184052467346191, "null_max": 4.695370674133301, "null_median": 2.21496844291687, "p": 0.0033222591362126247, "expected_sn": 18.174269211002674, "R": [15.0, 60.0], "halfwidth": 7.372803747347105, "verdict": "PASS", "rmag_new": 22.517418483420112}
-13:35:24  1883s   FIT all 707 images: S/N 29.8, r 22.37, orbit {"a": [30.483, 32.54, 33.283], "e": [0.282, 0.344, 0.364], "i": [38.72, 38.972, 40.05], "node": [217.666, 218.38, 218.552], "peri": [105.318, 105.852, 108.17], "M": [23.939, 24.586, 27.716], "r": [23.514, 23.562, 23.732], "delta": [22.558, 22.605, 22.776]}
+13:05:08     0s 17507 starting orbits
+13:05:35    27s shell 0 to 13: taken from the earlier run, 56 images loaded again
+13:06:59   112s shell 13 to 25: taken from the earlier run, 36 images loaded again
+13:08:18   190s shell 25 to 45: taken from the earlier run, 19 images loaded again
+13:09:44   276s shell 45 to 75: taken from the earlier run, 63 images loaded again
+13:10:55   347s shell 75 to 130: taken from the earlier run, 73 images loaded again
+13:10:55   347s shell 130 to 500 d: listed 339 before, 174 after
+13:13:14   486s   usable [320, 141] half-width of predicted places [3.4, 3.5]
+13:24:23  1156s   TEST new images only, all: {"images": 461, "sn_best": 25.05459976196289, "sn_median": 2.3327763080596924, "null_max": 4.787371635437012, "null_median": 2.505722761154175, "p": 0.0033222591362126247, "expected_sn": 39.30647561224211, "R": [15.0, 60.0], "halfwidth": 3.5316030348481133, "verdict": "PASS", "rmag_new": 22.35498151137796}
+13:35:45  1837s   TEST before: {"images": 320, "sn_best": 26.960844039916992, "sn_median": 1.7886048555374146, "null_max": 4.739743232727051, "null_median": 2.041138172149658, "p": 0.0033222591362126247, "expected_sn": 33.7820682653499, "R": [15.0, 60.0], "halfwidth": 3.3662715833935737, "verdict": "PASS", "rmag_new": 22.110587330766982}
+13:35:45  1837s   TEST after: {"images": 141, "sn_best": 16.393468856811523, "sn_median": 1.462146282196045, "null_max": 3.681114435195923, "null_median": 2.097447395324707, "p": 0.0033222591362126247, "expected_sn": 20.07209931117293, "R": [15.0, 60.0], "halfwidth": 3.5316030348481133, "verdict": "PASS", "rmag_new": 22.092251573680446}
+13:39:29  2061s   FIT all 708 images: S/N 42.0, r 21.98, orbit {"a": [63.082, 63.105, 63.128], "e": [0.557, 0.557, 0.558], "i": [13.439, 13.479, 13.479], "node": [314.846, 315.209, 315.21], "peri": [97.139, 99.87, 99.89], "M": [351.478, 351.481, 352.295], "r": [29.751, 29.813, 29.813], "delta": [28.785, 28.847, 28.848]}
+13:43:42  2315s shell 500 to 870 d: listed 2 before, 206 after
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 117, in <module>
+    if __name__ == '__main__': main()
+                               ~~~~^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 94, in main
+    I = [Images(r_, P, cloud) for r_ in (before, after)]; rec = dict(shell=[a, b], listed=[len(before), len(after)], usable=[len(i.t) for i in I], halfwidth=[i.spread for i in I]); log('  usable', rec['usable'], 'half-width of predicted places', [round(i.spread, 1) for i in I])
+         ~~~~~~^^^^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 36, in __init__
+    H = int(min(sp.max(), 300) + extra) if len(sp) else 1; s.H = H; psi = np.zeros((len(rows), 2 * H + 1, 2 * H + 1), 'f4'); phi = np.zeros_like(psi)
+                                                                          ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 23.8 GiB for an array with shape (206, 5565, 5565) and data type float32
