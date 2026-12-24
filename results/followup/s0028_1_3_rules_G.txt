@@ -101,3 +101,8 @@ Thu Dec 24 16:54:25 UTC 2026 RESULTS of the sharper tests (places committed at 6
  which the final orbit then fits to 0.03 arcsec: 2020-11-07 (H1, one of 14 single-night sources), 2019-10-01 (H2), 2019-06-26 (H3, 3.7 on one other-night image against the 3.5 limit).
 
 Thu Dec 24 17:00:23 UTC 2026 Control for 2021-11-18, run again after the memory kill: 0 of 30 shifted places hold a passing source.
+
+Thu Dec 24 17:09:16 UTC 2026 d2 (S28 1-3 fast 194.3, 1343.6, z 12.2): tracklet test straight from the TESS-only orbit cloud, rule fixed before the file is read for this peak.
+ MPC isolated tracklets (two or more positions in a night) within 400 days of the sector: (a) coarse: within 0.3 deg of some cloud orbit's place at that time, with motion within 3 arcsec/h of that orbit's;
+ (b) for each such tracklet a bound orbit through the TESS track and the tracklet (worker E's two-body fit, good enough within a year for this purpose): pass = chi2 probability > 0.01 with 0.5 arcsec per tracklet position.
+ Chance: the same with all tracklets shifted by 1 to 3 deg (10 shifts). A pass is a pointer (as P10RD3k was for d1) and needs a predicted image before it means more.
