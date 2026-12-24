@@ -1,0 +1,56 @@
+{
+ "source": "origin/methods:results/followup/peak2_years.json, key all (orbit fitted by the methods session to 454 ZTF images; the three-sector TESS orbit itself is in /home/user/runs, which is not on this machine)",
+ "barycentric_icrf_state_au_auday": [
+  5.507840968496195,
+  13.10206558593168,
+  14.884858136913458,
+  -0.0037925697382692374,
+  0.0013816476658212267,
+  -0.0013401199448809516
+ ],
+ "epoch_jd_tdb": 2458828.506382823,
+ "elements": {
+  "a": [
+   27.56254,
+   0.0013
+  ],
+  "e": [
+   0.35682,
+   2e-05
+  ],
+  "i": [
+   31.51215,
+   7e-05
+  ],
+  "q": [
+   17.72765,
+   0.00031
+  ],
+  "node": [
+   300.15273,
+   0.00016
+  ],
+  "peri": [
+   189.9751,
+   0.00337
+  ],
+  "r": [
+   20.575,
+   0.00015
+  ]
+ },
+ "mags": {
+  "zg": [
+   213,
+   22.86
+  ],
+  "zi": [
+   2,
+   22.53
+  ],
+  "zr": [
+   239,
+   22.09
+  ]
+ }
+}

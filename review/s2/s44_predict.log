@@ -1,0 +1,36 @@
+3278 frames in S44 1-4
+header ends (data start of image HDU): [[2880, 20160], [2880, 20160]] NAXIS 2136 2078
+BTJD [np.float64(2500.19), np.float64(2505.88), np.float64(2511.57), np.float64(2518.74), np.float64(2524.43)] BARYCORR min [7.26, 7.61, 7.85, 8.09, 8.15]
+a 8.65: start 376 1806  mid 4 15  end 326 1447 ; mid RA 49.104 Dec 16.144 dist 6.38
+a 8.66: start 379 1797  mid 4 15  end 330 1437 ; mid RA 49.052 Dec 16.110 dist 6.39
+a 8.67: start 384 1779  mid 4 15  end 335 1420 ; mid RA 48.958 Dec 16.054 dist 6.41
+a 8.68: start 386 1774  mid 4 15  end 337 1415 ; mid RA 48.932 Dec 16.034 dist 6.42
+a 8.69: start 390 1760  mid 4 15  end 342 1401 ; mid RA 48.857 Dec 15.988 dist 6.44
+a 8.70: start 394 1747  mid 4 15  end 346 1389 ; mid RA 48.789 Dec 15.946 dist 6.45
+a 8.71: start 398 1733  mid 4 15  end 350 1374 ; mid RA 48.709 Dec 15.898 dist 6.47
+a 8.72: start 403 1716  mid 4 15  end 355 1358 ; mid RA 48.622 Dec 15.845 dist 6.49
+a 8.73: start 408 1700  mid 4 15  end 360 1341 ; mid RA 48.533 Dec 15.793 dist 6.51
+a 8.74: start 412 1684  mid 3 15  end 365 1326 ; mid RA 48.450 Dec 15.742 dist 6.52
+a 8.75: start 418 1663  mid 3 15  end 371 1305 ; mid RA 48.336 Dec 15.676 dist 6.54
+a 8.76: start 423 1644  mid 3 15  end 377 1285 ; mid RA 48.231 Dec 15.615 dist 6.56
+a 8.77: start 429 1623  mid 3 15  end 383 1264 ; mid RA 48.117 Dec 15.548 dist 6.58
+a 8.78: start 435 1600  mid 3 14  end 389 1241 ; mid RA 47.993 Dec 15.476 dist 6.60
+a 8.79: start 440 1579  mid 3 14  end 395 1220 ; mid RA 47.879 Dec 15.410 dist 6.62
+a 8.80: start 446 1557  mid 3 14  end 401 1198 ; mid RA 47.761 Dec 15.342 dist 6.64
+a 8.81: start 452 1535  mid 3 14  end 407 1176 ; mid RA 47.643 Dec 15.274 dist 6.66
+a 8.82: start 458 1510  mid 3 14  end 414 1151 ; mid RA 47.511 Dec 15.198 dist 6.68
+a 8.83: start 464 1489  mid 2 14  end 420 1130 ; mid RA 47.395 Dec 15.131 dist 6.70
+a 8.84: start 468 1472  mid 2 14  end 425 1113 ; mid RA 47.308 Dec 15.079 dist 6.72
+a 8.85: start 474 1451  mid 2 14  end 431 1092 ; mid RA 47.194 Dec 15.013 dist 6.74
+a 8.86: start 477 1439  mid 2 14  end 435 1080 ; mid RA 47.130 Dec 14.974 dist 6.75
+a 8.87: start 481 1427  mid 2 14  end 438 1068 ; mid RA 47.064 Dec 14.934 dist 6.76
+a 8.88: start 483 1417  mid 2 14  end 441 1058 ; mid RA 47.015 Dec 14.903 dist 6.78
+a 8.89: start 486 1409  mid 2 14  end 444 1050 ; mid RA 46.973 Dec 14.875 dist 6.79
+a 8.90: start 487 1405  mid 2 14  end 446 1046 ; mid RA 46.952 Dec 14.860 dist 6.80
+a 8.91: start 489 1400  mid 2 14  end 448 1042 ; mid RA 46.927 Dec 14.842 dist 6.81
+a 8.92: start 489 1404  mid 2 14  end 447 1046 ; mid RA 46.949 Dec 14.849 dist 6.81
+a 8.93: start 490 1403  mid 2 14  end 449 1045 ; mid RA 46.944 Dec 14.842 dist 6.82
+a 8.94: start 490 1406  mid 2 14  end 448 1048 ; mid RA 46.963 Dec 14.847 dist 6.82
+a 8.95: start 490 1408  mid 2 14  end 449 1050 ; mid RA 46.975 Dec 14.849 dist 6.83
+a 8.96: start 490 1413  mid 2 14  end 448 1056 ; mid RA 47.003 Dec 14.860 dist 6.83
+lead (rule 5): start 433 1650, middle 412 1484, end 388 1293; mid RA 48.301 Dec 15.569
