@@ -7,7 +7,7 @@ from steps import Set_
 from search import orbit
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 _, S = pickle.load(open(D0 / A_[0], 'rb')); S0 = pickle.load(open(D0 / 'orbit.pkl', 'rb'))[1]; best = S['best'] if isinstance(S['best'], np.ndarray) else S['best']['p']
-sets = [('near', 'days -44 to 44 (in the first fit)'), ('season', 'days -111 to 95, predicted first'), ('season2', 'days 261 to 462, predicted first'), ('season3', 'days 560 to 900, predicted first')]; sets = [s for s in sets if (D0 / f'cut_{s[0]}.npz').exists()]
+sets = [('near', 'days -44 to 44 (after the blind test)'), ('season', 'days -111 to 95, predicted first'), ('season2', 'days 261 to 462, predicted first'), ('season3', 'days 560 to 900, predicted first')]; sets = [s for s in sets if (D0 / f'cut_{s[0]}.npz').exists()]
 fig, ax = plt.subplots(2, 4, figsize=(14, 7.2)); P = json.load(open(D0 / 'ground_decam.json'))
 for q in (0, 1):
     d, bad, w, *_ = load(q); d = flat(d, bad)
