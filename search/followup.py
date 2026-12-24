@@ -10,6 +10,8 @@ result there and a finished step is reused (delete its file to run it again).
  archives  region size by date; ZTF (IRSA), CFHT and others (CADC), DECam/BASS/MzLS (Legacy viewer)   -> archives.json
  ztf       stack of ZTF difference images, rule RULE below                     -> ztf.json
  dig       Legacy Surveys exposures at the predicted places                    -> dig.json
+ ztfyears  only when named, and only for an orbit good to about 1 arcmin over years (two or more TESS sectors): all ZTF
+           seasons, one free orbit fitted to the first part, tested on the rest  -> ztfyears.json, ztf_orbit.pkl
 A better orbit (search.joint, or a fit to ground positions) can be put in OUT/orbit.pkl; the later steps then use it.
 Needs tools/b/archives.py and tools/b/ztf_stack.py. Environment: SUPP = path of worker D's supp.json, ITF = itf.txt.gz.
 """
@@ -204,6 +206,93 @@ def ztf_stack(C, rows, REG=10, INN=140, inject=(), nmax=90, seed=9, log=print):
     return out
 
 
+# ------------------------------------------------------------------ all ZTF seasons on one orbit (this confirmed peak 4)
+def ztf_years(C, first=-560, last=1900, log=print):
+    """IRSA exposure list for every 8th day with more than 75 deg to the Sun. About 10 minutes."""
+    mj0 = C.T0 - 2400000.5; pos = []; out = {}; bad = []
+    for d in np.arange(max(first, 58200 - mj0), last, 8.):
+        ra, de, _, _ = C.middle(mj0 + d); s = known.sun_state(C.T0 + d)[0][0] - known.eph()[0, 3].compute(C.T0 + d) / known.AU
+        if known.sky2unit(ra, de) @ s / np.linalg.norm(s) < np.cos(np.deg2rad(75)): pos.append((d, ra, de))
+    def one(a):
+        for k in range(8):
+            try:
+                r = requests.get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', params=dict(POS=f'{a[1]:.5f},{a[2]:.5f}', ct='csv'), timeout=(10, 60))
+                if r.ok and 'obsjd' in r.text: return a[0], [x for x in csv.DictReader(io.StringIO(r.text)) if abs(float(x['obsjd']) - 2400000.5 - mj0 - a[0]) <= 4.01 and int(x['infobits']) < 33554432]
+            except requests.RequestException: pass
+            time.sleep(2 + k)
+        return a[0], None
+    with ThreadPoolExecutor(5) as p:
+        for i, (d, L) in enumerate(p.map(one, pos)):
+            if L is None: bad.append(float(d)); continue
+            for x in L: j = float(x['obsjd']) - 2400000.5; im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; out[im] = dict(image=im, mjd=j, day=j - mj0, filt=x['filtercode'], exptime=float(x['exptime']), maglim=float(x['maglimit']))
+            if i % 20 == 0: log(f'  ZTF list {i}/{len(pos)}, {len(out)} images', flush=True)
+    return sorted(out.values(), key=lambda r: r['mjd']), bad
+
+
+def ztf_cutouts(C, rows, fn, half=65, minlim=20.3, log=print):
+    """Matched-filter cutouts (1 arcsec pixels) at the middle of the predicted region. Cached in fn, resumable."""
+    import ztf_stack as Z
+    D = dict(np.load(fn)) if Path(fn).exists() else {}; todo = [r for r in rows if r['maglim'] > minlim and r['image'] not in D]
+    def one(r):
+        t = r['mjd'] + r['exptime'] / 2 / 86400; ra, de, _, _ = C.middle(t, 'ztf')
+        try: a, b = Z.load(r, ra, de, half)
+        except Exception: return r, None
+        s = a / np.sqrt(np.maximum(b, 1e-12)); g = b > .3 * np.median(b[b > 0]) if (b > 0).any() else b > 0
+        if g.mean() < .3: return r, None
+        n = 1.48 * np.median(np.abs(s[g])); m = np.abs(s) > 8 * n; return r, (np.array([np.where(m, 0, a / n**2), np.where(m, 0, b / n**2)], 'f4'), np.array([t, ra, de])) if .6 < n < 1.6 else None
+    with ThreadPoolExecutor(5) as p:
+        for i, (r, q) in enumerate(p.map(one, todo)):
+            D[r['image']] = np.zeros(1) if q is None else q[0]
+            if q is not None: D['m_' + r['image']] = q[1]
+            if i % 100 == 99: np.savez(fn, **D); log(f'  cutouts {i+1}/{len(todo)}', flush=True)
+    np.savez(fn, **D); return D
+
+
+class YearFit:
+    def __init__(self, S, D):
+        k = sorted((q[2:] for q in D if q.startswith('m_')), key=lambda q: D['m_' + q][0]); m = np.array([D['m_' + q] for q in k]); t = Time(m[:, 0], format='mjd', scale='utc'); jd = t.tdb.jd; s = SITE['ztf']
+        ob = ((known.eph()[0, 3].compute(jd) + known.eph()[3, 399].compute(jd)) / known.AU).T + EarthLocation.from_geodetic(s[0] * u.deg, s[1] * u.deg, s[2] * u.m).get_gcrs_posvel(t)[0].xyz.to_value(u.au).T
+        self.k = k; self.v = dict(jd=jd, ob=ob, ra=m[:, 1], de=m[:, 2], psi=np.array([D[q][0] for q in k]), phi=np.array([D[q][1] for q in k])); self.fr = S['frame']; self.day = jd - 2457000 - S['t0']; self.H = self.v['psi'].shape[1] // 2; self.mu = np.median(S['chain'], 0); self.L = np.linalg.cholesky(np.cov(S['chain'].T))
+
+    def sums(self, X, use, off=(0., 0.)):
+        """Matched-filter sums (images, orbits) for orbits mu + L X."""
+        w = {a: b[use] for a, b in self.v.items()}; p = self.mu + X @ self.L.T; q = orbit.pack(self.fr, p, np.zeros(len(p))); O = orbit.Orbits(q['bary'], q['jd'], min(w['jd'].min(), q['jd'].min()) - 20, max(w['jd'].max(), q['jd'].max()) + 20, h=8.); n = len(w['jd']); E = np.empty((n, len(p))); N = E.copy(); H = self.H
+        for i in range(n): E[i], N[i] = offsets(O.seen(w['jd'][i], w['ob'][i])[0], w['ra'][i], w['de'][i])
+        self.EN = E, N, w; return self.read(off)
+
+    def read(self, off):
+        E, N, w = self.EN; H = self.H; x, y = E + off[0] + H, N + off[1] + H; ok = (x > 0) & (x < 2 * H - 1) & (y > 0) & (y < 2 * H - 1); x, y = np.clip(x, 0, 2 * H - 1.01), np.clip(y, 0, 2 * H - 1.01); a, b = x.astype(int), y.astype(int); f, g = x - a, y - b; i = np.arange(len(E))[:, None]
+        return [((1 - g) * ((1 - f) * M[i, b, a] + f * M[i, b, a + 1]) + g * ((1 - f) * M[i, b + 1, a] + f * M[i, b + 1, a + 1])) * ok for M in (w['psi'], w['phi'])]
+
+    def sn(self, off): a, b = self.read(off); return a.sum(0) / np.sqrt(np.maximum(b.sum(0), 1e-9))
+
+    def fit(self, use, steps=200, seed=1, log=print):
+        rng = np.random.default_rng(seed)
+        def lp(X): a, b = self.sums(X, use); z = a.sum(0) / np.sqrt(np.maximum(b.sum(0), 1e-9)); return np.maximum(z, 0)**2 / 2 - .045 * (X**2).sum(1), z      # TESS prior, widened about three times
+        X = rng.normal(size=(6000, 6)) * 1.6; l, z = [np.concatenate(v) for v in zip(*[lp(X[k:k + 1500]) for k in range(0, 6000, 1500)])]; k = np.argsort(-l)[:96]; X, l, z = X[k], l[k], z[k]
+        for s in range(steps):
+            for a, b in ((slice(0, 48), slice(48, None)), (slice(48, None), slice(0, 48))):
+                A, B = X[a], X[b]; m = len(A)
+                if s % 3 == 2: j = np.argsort(rng.random((m, len(B))), 1)[:, :2]; Y = A + rng.choice([1., .7, .35], (m, 1)) * (B[j[:, 0]] - B[j[:, 1]]); lq = 0.
+                else: g = (rng.random(m) + 1)**2 / 2; o = B[rng.integers(len(B), size=m)]; Y = o + g[:, None] * (A - o); lq = 5 * np.log(g)
+                nl, nz = lp(Y); y = np.log(rng.random(m)) < nl + lq - l[a]; X[a] = np.where(y[:, None], Y, A); l[a] = np.where(y, nl, l[a]); z[a] = np.where(y, nz, z[a])
+            if s < steps // 2 and s % 20 == 19:                # walkers left behind restart near good ones
+                g = np.argsort(-l)[:24]; b = np.where(l < l.max() - 25)[0]
+                if len(b): X[b] = X[rng.choice(g, len(b))] + rng.normal(size=(len(b), 6)) * .02; l[b], z[b] = lp(X[b])
+        return X[np.argsort(-l)], float(z[l.argmax()])
+
+
+def ztf_years_test(S, D, split=None, log=print):
+    """Fit the first part (to day `split`; default: the first 60% of the weight), predict the rest, then fit everything."""
+    F = YearFit(S, D); w = np.median(F.v['phi'], axis=(1, 2)); split = split if split is not None else float(F.day[np.searchsorted(np.cumsum(w), .6 * w.sum())]); a = F.day < split; rng = np.random.default_rng(2); out = dict(images=len(F.day), split_day=split); X, z = F.fit(a, log=log); F.sums(X[:1], a); sh = [F.sn((x, y))[0] for x in range(-42, 43, 3) for y in range(-42, 43, 3) if 8 < np.hypot(x, y) < 43]; out['first'] = dict(images=int(a.sum()), sn=round(z, 2), shifted_max=round(float(max(sh)), 2))
+    F.sums(X[:1], ~a); G = [(x * .5, y * .5) for x in range(-3, 4) for y in range(-3, 4) if np.hypot(x, y) <= 3]; g = lambda o: max(F.sn((o[0] + x, o[1] + y))[0] for x, y in G); s = g((0, 0)); c = []
+    while len(c) < 200:
+        o = rng.uniform(-42, 42, 2)
+        if 6 < np.hypot(*o) < 44: c.append(g(o))
+    c = np.array(c); out['predicted'] = dict(images=int((~a).sum()), sn=round(float(s), 2), shifted_median=round(float(np.median(c)), 2), shifted_max=round(float(c.max()), 2), p=round(float((1 + (c >= s).sum()) / 201), 4)); X, z = F.fit(np.ones(len(a), bool), log=log); p = F.mu + X @ F.L.T; q = orbit.pack(F.fr, p, np.zeros(len(p))); u_, v = F.sums(X[:1], np.ones(len(a), bool)); fl = np.array([k.split('_')[3] for k in F.k])
+    out['all'] = dict(sn=round(z, 2), elements={k: [round(float(v_[0]), 5), round(float(v_.std()), 5)] for k, v_ in q['el'].items()}, epoch_jd_tdb=float(q['jd'][0]), barycentric_icrf_state=q['bary'][0].tolist(), mags={k: [int((fl == k).sum()), round(float(25 + dict(zg=.5, zr=0., zi=-.2)[k] - 2.5 * np.log10(max(u_[fl == k].sum() / v[fl == k].sum(), 1e-6))), 2)] for k in sorted(set(fl))}); return out, p
+
+
 # ------------------------------------------------------------------ Legacy Surveys exposures
 def ccd_image(name, layer, cache):
     import archives as A
@@ -265,7 +354,7 @@ def run(d, mode, x, y, out, steps=(), log=print):
     h, S = pickle.load(open(out / 'orbit.pkl', 'rb'))
     if 'sectors' in steps and not have('sectors'): save('sectors', orbit.predict(S, V=h.get('V', 22.), log=log))
     if 'known' in steps and not have('known'): log('known', json.dumps(save('known', known_step(F or Field(d, mode), h, S)), default=float)[:3000], flush=True)
-    C = Cloud(S) if {'archives', 'ztf', 'dig'} & set(steps) else None
+    C = Cloud(S, lo=-650 if 'ztfyears' in steps else -1550, hi=1950) if {'archives', 'ztf', 'dig', 'ztfyears'} & set(steps) else None
     if 'archives' in steps and not have('archives'):
         mj0 = C.T0 - 2400000.5; size = {str(k): [round(v, 4) for v in C.middle(mj0 + k)] for k in (-365, -180, -90, -60, -32, -16, 0, 16, 32, 60, 90, 180, 365)}; z, b1 = ztf_list(C, 45, log); c, b2 = cadc_list(C, 200, log); l, b3, dd = legacy_list(C, log=log)
         save('archives', dict(mjd0=mj0, region=size, ztf=z, cadc=c, legacy=l, legacy_days=dd, no_answer=dict(ztf=b1, cadc=b2, legacy=b3))); log('ZTF', len(z), 'CADC', len(c), [(r['instrument'], r['filt'], round(r['day']), r['share']) for r in c][:20], 'Legacy', [(r['image'], round(r['day'])) for r in l], 'region arcmin by day', {k: v[2:] for k, v in size.items()}, flush=True)
@@ -274,6 +363,10 @@ def run(d, mode, x, y, out, steps=(), log=print):
         for w in WIN: r[f'{w:.0f}d'] = ztf_stack(D, [q for q in A['ztf'] if abs(q['day']) <= w], inject=(21.3, 21.6, 21.9, 22.2)); log(f'ZTF +-{w:.0f} d', json.dumps(r[f'{w:.0f}d']), flush=True)
         r['detection'] = any(v.get('p', 1) < .01 for v in r.values() if isinstance(v, dict)); save('ztf', r)
     if 'dig' in steps and not have('dig'): A = json.load(open(out / 'archives.json')); save('dig', dig(C, A['legacy'], out / 'ccd', log=log))
+    if 'ztfyears' in steps and not have('ztfyears'):
+        f = out / 'ztf_years_list.json'
+        if not f.exists(): L, bad = ztf_years(C, log=log); f.write_text(json.dumps(L)); log('ZTF images', len(L), 'no answer for days', bad, flush=True)
+        r, p = ztf_years_test(S, ztf_cutouts(C, json.load(open(f)), out / 'ztf_cut.npz', log=log), log=log); pickle.dump(p, open(out / 'ztf_orbit.pkl', 'wb')); save('ztfyears', r); log(json.dumps(r), flush=True)
     return out
 
 

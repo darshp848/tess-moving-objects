@@ -12,6 +12,17 @@ Peak 3 (S23 1-2) shows that this works: a one-sector peak of z 10 was linked to 
 | Lead | gate-field peaks 1 to 4, S2 1-3 fast z 28.7 |
 Later peaks: whoever ran the field, if the picture is a clean point source with steady growth, z >= 8, and the known-object check is empty.
 
+## Update 12:10 UTC
+**Two peaks are now confirmed from the ground**: peak 3 (11 DECam images, 8 nights, independent review passed) and peak 4 (497 ZTF difference images, S/N 29 on one orbit; review running). The ZTF method is quick and needs only one sector, so try it first for every good peak north of Dec -28 and not brighter than its neighbours:
+1. Orbit cloud from the TESS track (all bound orbits, TESS's own position). Within 32 days of mid-sector the cloud is only some arcsec wide.
+2. ZTF difference images (`scimrefdiffimg`) from IRSA, list **from IRSA itself** (CADC's list misses many), g, r and i, +-32 days. Drop blank or bad images; cap the weight of any one image.
+3. Rule written first: best S/N within 10" of the cloud against at least 150 equal regions nearby, p < 0.01.
+4. If it passes: fit one orbit, add other seasons step by step, then the real test: **predict images that were not used in the fit**, years away.
+Scripts: `results/followup/code/` (peak 4 ones have p4 or z in the name), notes in `results/followup/peak4.md`. Controls: a known object of similar brightness in the same field must show up.
+
+More assignments (field owners): S7 1-4 slow (335.9, 1813.4) z 11.3 and (783.8, 1741.8) z 8.4; S7 1-3 fast (1910.4, 1125.2) z 10.6, slow (921.4, 1774.2) z 9.6 and (1666, 1977) z 8.2; S13 1-3 slow (868.5, 1928.2) z 8.7, (994.7, 1995.3) z 8.7, (1527.8, 1959.3) z 7.9 (three peaks close together at the edge of a crowded CCD: look hard for star residue), fast (954.2, 1281.8) z 8.9.
+**Warning, S7 1-4:** MIT's TESS TNO-8 (Han et al. 2026: a 43.9, e 0.10, i 25.9, r 42.2 au, V 21.6) was found in Sector 7 cam 1 CCD 4 and Sector 88 cam 1 CCD 4. MIT's Candidate-6 (r 52.1, i 12.1, V 21.8) is in Sector 6 cam 1 CCD 3. TNO-10 is in S8 1-1, TNO-1 in S7 1-1, TNO-7 in S13 1-1. A peak on those CCDs with that distance and inclination is probably that object, already published. Say so.
+
 ## Recipe
 1. **Known?** Worker D's tool, JPL sb_ident, MPC files, at least one date in the middle of the sector. Write which lists were searched.
 2. **Orbit cloud** from the track (`search/orbit.py` `posterior` while the cube still exists, or `tools/c/link.py` with the sky track). Keep the whole cloud, forward and backward orbits.
