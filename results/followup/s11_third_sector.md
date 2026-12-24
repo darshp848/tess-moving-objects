@@ -32,7 +32,7 @@ If set 1 misses and at least 18 of 20 sources of V 22.5 pass, the TESS object is
 | 3, "v1", close to TESS alone | 5.2 | 4.8 | 0.0025 | 3.0, 4.3 |
 
 - **Injections:** all 20 at V 22.0, all 20 at V 22.5 and all 20 at V 23.0 pass (set 3: 20, 20, 19). Median S/N 14.0, 8.8 and 5.3.
-- **Brightness: V about 23.1 on our scale**, against 20.8 in Sector 11. The inverse-square law gives 22.0. The object has faded by about 1 mag more than a solid body would. V 22.0 and 22.5 are excluded. So the review was right that the object is not there at the expected brightness, and its test at 0.30 e/s holds.
+- **Brightness: V about 23.1 +- 0.25 on our scale** (S/N error only; it is the best of many orbits, so the true value may be 0.1 to 0.2 fainter), against 20.8 in Sector 11. The inverse-square law gives 22.0. The object has faded by about 1 mag more than a solid body would. V 22.0 and 22.5 are excluded. So the review was right that the object is not there at the expected brightness, and its test at 0.30 e/s holds.
 - **Place:** x 1059.0, y 219.5 at BTJD 4087.13 in S100 1-2 (RA 171.6876, Dec -26.8267), x 1910.0, y 930.8 at BTJD 4113.86 in S101 1-4 (RA 170.1360, Dec -26.4552).
 
 ### Attempts to break it (after the look, `code/s11/third_break.py`, `third_break2.py`)
@@ -57,3 +57,6 @@ The 2026 sectors with a second code (the review session has written its own rule
 
 ### Tries
 Three sets of orbits, one main test. The review's two single-sector values were known before. The correction of the orbit set came before any sum.
+
+## The review session's own joint test (read 17:22 UTC): it does not confirm this
+With separate code it finds a largest joint number of 4.3, which 3% of its shifted copies reach, and calls it "not found". Its best value in Sector 100 lies about 10 pixels from our place. Its code is less deep: of planted sources as faint as ours (0.15 e/s) it finds 4 of 10, ours finds all 20 at V 23.0. Both searches covered the whole region that the TESS orbit allows. So one code passes and one does not. **The third epoch is disputed.** Every summary must give both numbers: 5.1 to 5.2 (0 of 400) and 4.3 (3%).

@@ -12,11 +12,11 @@ if sys.argv[5]=='cadc':
     for r in L: print(r['archive'],r['instrument'],r['image'],r['filt'],round(r['mjd'],3),Time(r['mjd'],format='mjd').iso[:10],r['exptime'],r['public'],r['share'])
 else:
     out={}; bad=[]; seen={}; cells={}
-    for m in np.arange(lo,hi,3.):                       # viewer pages at places along the uncertainty line, every 0.12 deg
+    for m in np.arange(lo,hi,2.):                       # viewer pages at places along the uncertainty line, every 0.12 deg
         U=c_.at(m); a,b=known.unit2sky(U); o=np.argsort(a); g=U[:,o]; pick=[0]
         for i in range(200):
             if np.degrees(np.arccos(min(1,g[:,i]@g[:,pick[-1]])))>.12: pick.append(i)
-        for i in pick: cells.setdefault((round(float(a[o][i]),1),round(float(b[o][i]),1)),[]).append(m)
+        for i in pick: cells.setdefault((round(float(a[o][i])*8)/8,round(float(b[o][i])*10)/10),[]).append(m)
     def one(k):
         try: return k,f.legacy_at(k[0],k[1],'ls-dr9-north')
         except Exception as e: return k,None

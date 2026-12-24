@@ -1,0 +1,8 @@
+13 Dec: detections S/N>=6 frame 1: 542, not static: 38; frame 5: 451, not static: 40
+  movers: 2
+   xi  -257.5 eta    +1.2  rate   -131.4   -195.3 arcsec/day  middle frames 3  distance from claimed place 298.9 arcsec
+   xi   +41.2 eta   +10.4  rate    -95.7    -20.8 arcsec/day  middle frames 3  distance from claimed place 0.1 arcsec
+14 Dec: detections S/N>=6 frame 1: 487, not static: 40; frame 5: 576, not static: 46
+  movers: 2
+   xi  -193.2 eta  +197.0  rate   +333.0   -498.3 arcsec/day  middle frames 3  distance from claimed place 257.6 arcsec
+   xi   -40.4 eta   -10.4  rate    -86.5    -19.4 arcsec/day  middle frames 3  distance from claimed place 0.1 arcsec

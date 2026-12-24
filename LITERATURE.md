@@ -13,10 +13,10 @@ Tags: **[F]** read in full text, or the relevant sections of it. **[A]** abstrac
 - Stack length: 128 frames (64 h), with a detection needed in two or more consecutive blocks.
 - Star removal: the background subtraction of Woods et al. 2021.
 - Depth: over 40% complete to V = 21, for all known asteroids together. No figure for slow objects.
-- Result: 2,145 tracks, 1,997 matched to known asteroids (a = 2.1 to 4.0 au), 148 unmatched and not followed up. Matched objects moved +0.4 to +1 pixel per frame along the ecliptic (19 to 48 pixels per day). **No detection in our range is reported.**
+- Result: 2,145 tracks, 1,997 matched to known asteroids (a = 2.1 to 4.0 au), 148 unmatched and not followed up. Matched objects moved +0.4 to +1 pixel per frame along the ecliptic (19 to 48 pixels per day). **No detection in our range is reported.** Their footnote 10 says that slow objects are removed by the star subtraction (the printed limit, 0.02 arcsec/s, looks like a misprint). So inside the velocity grid does not mean detectable.
 - Discussion item 7: the same pipeline, with 512-frame stacks and a smaller velocity range, recovered known TNOs and Centaurs, "early results". No fields, rates, completeness or candidates are given. We found no later paper with them.
 
-**Powell et al. 2026 (arXiv 2605.12391, AJ, doi 10.3847/1538-3881/ae6cfc) [F, key sections]** is not a stack, but it also covers the range. A neural network with no set speed limit was run on Sectors 1 to 26 in 64-frame (32 h) blocks. 50% detection is at V = 20.6 to 21.1 for 40% to 10% pixel precision (Table 3). It gives no separate result for slow objects.
+**Powell et al. 2026 (arXiv 2605.12391, AJ, doi 10.3847/1538-3881/ae6cfc) [F, key sections]** is not a stack. It ran on the same images with no preset speed limit; whether it can detect objects this slow is not shown. A neural network with no set speed limit was run on Sectors 1 to 26 in 64-frame (32 h) blocks. 50% detection is at V = 20.6 to 21.1 for 40% to 10% pixel precision (Table 3). It gives no separate result for slow objects.
 
 ### What can still be said
 > "We found no published blind TESS stack that uses a whole sector at 6 to 18 pixels per day, reports completeness as a function of speed in that range, or reports candidates there. Nguyen et al. (2024) included these speeds in a 64-hour stack of one CCD and reported no detections in the range. Searched 24 December 2026."
@@ -31,7 +31,7 @@ Approximate conversion: 1 pixel/day = 0.875"/h, so 6 to 18 pixels/day = 5.3 to 1
 | Search | Speed or distance searched | Overlap with 6-18 px/day | Read |
 |---|---|---|---|
 | Han et al. 2026 | 1-6 px/day | edge only | F |
-| Rice & Laughlin 2020 | 70-800 au; up to 47 px per sector | none | F, parts |
+| Rice & Laughlin 2020 | 70-800 au; 4 to 47 px in Sector 18, up to 58 in Sector 19 | none | F, parts |
 | Ganapathi 2022 (2209.09848) | about 5-80 px in 27 days (up to 3 px/day) | none | F, parts |
 | Walton, Zenodo 25174859 | 0.15-1 and 1-6 px/day | edge only | F |
 | Sharma, Zenodo 25508279 | distance shells 29-100 au | none or edge | F, TESS sections |
@@ -151,6 +151,7 @@ Ecliptic latitude 41 to 54 deg. 364 detections (202 unique), all called artefact
 
 ### Sharma, Zenodo 25508279 [F, TESS sections]
 - 48 clean fields in Sectors 1 to 22, 222 sq deg, latitudes 7 to 54 deg. Field centres are in `bundle/census_canonical_data.json`.
+- **The next values (shells, 96.7%, 77.2%) are not on the record's page** (check of 24 December, 17:05 UTC); they were read in the record's files, and the exact place was not written down. Do not quote them further.
 - Seven shells from 29 to 100 au. Even frames only. Five-day rolling median, background surface, 8-mode principal components.
 - S/N 6 or more plus split-half and shape tests, then a check on the unused odd frames.
 - Injections before detrending: 96.7% at T = 20.0 (V about 20.6), 77.2% at T = 20.5 (V about 21.1). Only 6 to 8 injections per field.
@@ -258,7 +259,7 @@ If they all lie within 30 deg of the ecliptic (about 20,600 sq deg), that is 0 t
 
 ### From the literature
 - **Kurlander et al. 2024 (2412.01687) [F, parts]:** a new linking search of Pan-STARRS1 (Dec > -30, r about 21.8) found 320 real objects, only nine of them new and one a new Centaur, 2010 RJ226 (i 38.8, e 0.58). They conclude that the Pan-STARRS pipeline had high completeness. Intrinsic population: 21,400 (+3,400, -2,800) with Hr < 13.7. This is the strongest evidence against many bright northern Centaurs being missed.
-- **Payne et al. 2019 [F]:** predicted about 750 new Centaurs and scattered-disk objects at Ic of about 22, from 0.1 per sq deg (Larsen et al. 2001). Our count above suggests this is far too high for 7 to 22 au at V < 21.5.
+- **Payne et al. 2019 [F]:** predicted about 750 new Centaurs and scattered-disk objects at Ic of about 22, from 0.1 per sq deg (Larsen et al. 2001). Not comparable directly with our count: they count scattered-disk objects too, at any distance beyond about 10 au, to another brightness and over a larger area.
 - **Holman et al. 2026 (2610.38693) [F, parts]:** the Rubin search that found 2,440 TNOs left out the region within 10 deg of the Galactic plane. No earlier search covered that region to this depth, and the all-sky search of Brown et al. 2015 used only latitudes above 20 deg. About 3 more TNOs with H < 4 should remain away from the plane.
 - **Rubin Centaur forecast (2506.02779) [A]:** a 7 to 12-fold increase, to 1,200 to 2,000 Centaurs, over ten years.
 

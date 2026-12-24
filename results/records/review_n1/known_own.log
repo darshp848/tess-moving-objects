@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/records/review_n1/known_own.py", line 8, in <module>
+    sys.argv_keep = sys.argv; import own_orbit as oo
+                              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/records/review_n1/own_orbit.py", line 8, in <module>
+    K = SPK.open(sys.argv[2]); AU = 149597870.7; CL = 173.144632674
+  File "/home/user/venv/lib/python3.13/site-packages/jplephem/spk.py", line 50, in open
+    return cls(DAF(f))
+               ~~~^^^
+  File "/home/user/venv/lib/python3.13/site-packages/jplephem/daf.py", line 66, in __init__
+    raise ValueError('file starts with {0!r}, not "NAIF/DAF" or "DAF/"'
+                     .format(self.locidw))
+ValueError: file starts with b'\x1f\x8b\x08\x08T9-K', not "NAIF/DAF" or "DAF/"
