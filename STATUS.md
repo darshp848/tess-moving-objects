@@ -1,14 +1,13 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 08:31 UTC. Gate: G1 to G3 under way on the gate fields. **No READY.md yet.**
+Updated 09:25 UTC. Gate: G4 review done, all gate fields are being run again with the corrected code. **No READY.md yet; expected about 10:15 UTC.**
 
 ## Progress
-- Pipeline in `search/`: loader 1.6 to 2.2 min per CCD-sector, star subtraction 2.2 min, search forward and reversed about 7 min (6 to 18 px/day).
-- G1 so far (blind, coordinates not used, first version): Bienor S19 1-2 at S/N 94, 2007 RG283 (V 20.5) S19 1-1 at S/N 31. The other gate objects are still to be run.
-- Injections of V = 20.5 give S/N about 33 (crowded S19 1-2) and 33 (sparse S23 1-2) along the true track, so S/N 7 is near V 22.1 for a full track. This is not yet a blind recovery figure.
-- Star subtraction, two methods compared by injection: splines only against splines plus principal components. S/N 23.2 against 29 to 33. Components chosen (32, with 1-day splines).
-- Work in hand: full blind injections, forward against reversed counts, protocol.
-- One peak in the gate field S19 1-1 (S/N 10.4, V about 22, 17.2 px/day) matches no known object so far. It is one sector only, so it is a peak and nothing more. It is being followed up.
+- G4: a Fable reviewer checked the code. The two-level sum equals a direct sum, the PRF orientation is right, the speed grid has no holes. Its must-fix points are in (`PROTOCOL.md`, "Changes from version 1").
+- Sky positions fixed (SIP reference pixel, found by workers C and E). Known-object lists and asteroid masks were right already, because `known.py` handles this correctly. Sky positions derived from pixels were wrong, so the ZTF check of the S19 1-1 peak is being repeated.
+- Blind finds in S19 1-2 with version 2 code, coordinates not used: Bienor z 119, and **2006 UX184 (V 22.0, 6.9 px/day) z 9.9**. Reversed: highest 7.6.
+- Two peaks match no known object: S19 1-1 (x 1840, y 1507, 17.2 px/day, z about 11) and S19 1-2 (x 848, y 803, 6.9 px/day, z about 9). Each is seen in one sector only. They are peaks, not discoveries.
+- A few bins around orbit gaps and scattered light had wide tails and are now dropped.
 
 ## ADVICE.md: taken so far
 | Point | Decision |
@@ -18,7 +17,9 @@ Updated 08:31 UTC. Gate: G1 to G3 under way on the gate fields. **No READY.md ye
 | No bonus for Milky Way or northern fields | Taken: fields will be ordered by latitude and depth |
 | Set thresholds on `z` only | Taken |
 | Fields with known Centaurs early | Taken |
-| Drop 1 to 6 px/day on survey fields | To be decided from its running time |
+| Slow range on survey fields | Taken after the correction: runs after the fast range from the same cube, with its own counts |
+| `z` normalised by speed (review) | Taken |
+| Two-years-later sectors before latitude 24 deg fields | Under consideration: a second epoch is needed for any link |
 
 ## G0 machine and network
 - 4 vCPU (Xeon 2.3 GHz, AVX-512), 15 GB RAM, about 60 GB disk free by `df` (30 GB assumed), no GPU.

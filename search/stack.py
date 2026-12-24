@@ -22,6 +22,10 @@ class Field:
         n = self.cfg['nseg']; e = np.linspace(self.t[0], self.t[-1] + 1e-6, n + 1); tb = np.searchsorted(self.t, e); tb[0] = 0; tb[-1] = T
         self.tb = np.unique(tb).astype('i4')      # empty segments vanish
 
+    def tile_of(self, h):
+        """The tile whose frame (delta, va, vb) of this hit belong to."""
+        return self.tile(h['tx'], h['ty']) if 'tx' in h else self.tile(int(np.clip(h['x'], 0, 2047)) // SIDE * SIDE, int(np.clip(h['y'], 0, 2047)) // SIDE * SIDE)
+
     def tile(self, x0, y0): return geom.Tile(self.w, x0 + SIDE / 2, y0 + SIDE / 2, self.t, self.obs, self.tref)
 
 
@@ -117,16 +121,18 @@ def one_tile(F, x0, y0, sign, par, T, ng, top):
     m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin); wt = np.ascontiguousarray(1 / sd(np.hypot(par[:, 3], par[:, 4])), 'f4')
     Z, idx, bd = stack(F, x0, y0, par, T, sign, dmin, wt)
     pk = (Z == maximum_filter(Z, 9)) & (idx >= 0) & (Z >= FLOOR); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx]); npk = len(o); o = o[:top]
-    hits = []
-    for j, k in enumerate(o):
+    hits = []; nout = 0
+    for k in o:
         p = par[idx[yy[k], xx[k]]]; (x, y, dl, va, vb), s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
         X, Y = T.paths(np.array([dl]), np.array([va]), np.array([vb])); q = np.c_[sign * X[0] + x, sign * Y[0] + y]; v = geom.linear(F.t, q, F.tref); u = float(sd(np.hypot(*v)))
-        z = (s - m) / u
+        z = (s - m) / u; rh = np.linalg.norm(T.R0 + dl * T.n); sp = np.hypot(*v); lo, hi = F.cfg['rate']
         if z < 5.5: continue
-        hits.append(dict(rank=j, x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
+        # refinement may walk out of the searched range or to an unbound path: such tracks are counted and dropped
+        if va * va + vb * vb > 2 * geom.GM / rh or not lo - .2 <= sp <= hi + .2: nout += 1; continue
+        hits.append(dict(tx=int(x0), ty=int(y0), x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
                          seg=[round(float(f / np.sqrt(max(w, 1e-3)) / u), 2) for f, w in zip(a, b)], segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
     hits.sort(key=lambda h: -h['z'])
-    return dict(mean=m, sd=[round(float(sd(v)), 3) for v in np.linspace(*F.cfg['rate'], 5)], ntrack=len(par), nshape=ng, dmin=dmin, npeak=npk, hits=hits)
+    return dict(mean=m, sd=[round(float(sd(v)), 3) for v in np.linspace(*F.cfg['rate'], 5)], ntrack=len(par), nshape=ng, dmin=dmin, npeak=npk, nout=nout, hits=hits)
 
 
 W = {}

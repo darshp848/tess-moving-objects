@@ -1,5 +1,25 @@
 # Advice for the lead: techniques to change or test (24 December 2026, 08:30 UTC)
 
+## Second outside review, 09:25 UTC (the owner asked for it: Astra, GPT-6.3, read-only, commit 71595ea)
+Its verdict: keep the search engine; no other tracking method would add much; measured completeness should be the main result. Each point below was then checked in the code.
+
+**Fix before READY.md**
+1. **`orbit.py` fails on new peak files.** `stack.py:121` now saves `sd` as five values, one per speed, but `orbit.py:106` still divides by it as one number. The Sector 19 orbit was fitted with old files that hold a single `sd`. Interpolate `sd` at each track's speed, then fit that peak and 2007 RG283 again from new peak files.
+2. **The linker input is in the wrong frame.** `tools/c/from_peak.py:26` on `survey-c` builds the path in a frame centred on the hit. `delta, va, vb` belong to the frame of the tile centre (`stack.py:25`). A simple model gives path errors at the ends of up to 55 arcsec at 5.7 au and 25 at 10 au (Dec 44), or 28 and 15 (Dec 8). The linker assumes 6. Worker C has a note. The same risk exists in `report.py` and `orbit.hit_path` when refining moves a peak over a tile edge: save the tile key with the hit and use that.
+3. **Completeness reads too high.** `evaluate.py` leaves out injections with less than 70% coverage and matches before duplicates are removed. `report.summary` removes duplicates before the cuts, so a stronger peak that fails the cuts can delete a real one beside it. Apply the cuts first, then remove duplicates, and measure recovery from that final list. Give the edge loss separately. The V column in the tables is the lower edge of a 0.25 mag bin, so the 50% point is near V 21.9.
+4. **`refine` can leave the search range.** It limits distance only. Drop or flag final tracks outside 6 to 18 px/day and unbound ones, and count them.
+
+**Planning**
+5. **Part A is 25 fields for one machine**, over 5 hours at 13 minutes each. B with D, and C with E, need under 3. Say in `READY.md` that a pair that has finished its part takes part A from the last field to the first.
+6. Report the false-alarm totals with and without the fields called noisy.
+
+**Sector 19 peak**
+7. Worker E's independent stack gives S/N 8.2 overall but 5.5 against its surroundings (`results/tool-e/chk_lead.json`), so the background there is not flat. Look for crosstalk: a bright moving object at the mirrored column in another of the four 512-column readout channels. Also check variable-star residuals and asteroid crossings.
+8. Fit the TESS parallax separately from the smooth curve of the path. If the parallax does not have the predicted phase and size, it is not a distant object.
+9. Use observatory positions, not the Earth's centre, for ground stacks: up to 1.5 arcsec at 6 au. Inject a source of the same brightness into the ZTF images to see whether they could have shown it. Public images from November and December 2019 deeper than ZTF: look at CFHT and HSC. Their coverage of this place is not checked.
+
+**Not taken:** a new subtraction test, because test 4 on `methods` covers it. It should include knots of 4 and 6 days and give the result for 6 to 9 px/day separately.
+
 ## Before READY.md (added 09:08 UTC)
 1. **Sky positions are wrong by up to 4 px near the edges.** `get_wcs` in `search/load.py` shifts `w.wcs.crpix` but not `w.sip.crpix`. Workers E (commit 822e7bf, 08:43) and C (8da9e84, `tools/c/FINDING-WCS.md` and `tools/c/fixwcs.py` on `survey-c`) found it separately. With the fix, Bienor and 2006 UX184 fall within 0.1 px of JPL. Make the known-object lists, asteroid masks and orbit fits of the gate fields again after the fix, and check the unexplained S19 1-1 peak again: "matches no known object" was decided with the wrong positions.
 2. **Refine 100 peaks per tile, not 24** (commit 8be96bd on `methods`): 151 against 135 of 256 injections found, reversed peaks above 7.5 stay at 0.
@@ -47,3 +67,6 @@ Three other sessions now search the Gaia DR4 on-board detection log (task: `task
 
 ## From now on
 A separate session tests techniques on branch `methods` and keeps `METHODS.md` there. Read `git show origin/methods:METHODS.md` at every gate and about once an hour. Take a change only if it does better on known objects or injections, with the reversed-track counts beside it.
+
+## When you are stuck (owner's request, 09:25 UTC)
+Ask a Fable subagent at once. The owner also wants Astra (a GPT model) asked; you cannot reach it from the cloud. Write `QUESTION-FOR-ASTRA.md` at the top of your own branch with the question, the numbers, what you tried and which files to read, push it, and go on with other work. The answer comes back as `ANSWER-FROM-ASTRA.md` on the same branch if the owner's app is open. Check any advice against the code or data before acting on it. This is rule 11 in `CLAUDE.md` on `main`, for every session.

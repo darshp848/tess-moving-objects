@@ -9,13 +9,14 @@ def tracks_of(F, H, sign):
     out = []
     ts = np.linspace(F.t[0], F.t[-1], 9); R = F.obs(ts); tiles = {}
     for h in H:
-        k = (int(np.clip(h['x'], 0, 2047)) // 256 * 256, int(np.clip(h['y'], 0, 2047)) // 256 * 256)
-        T = tiles.setdefault(k, F.tile(*k)); out.append(sign * T.path(h['delta'], h['va'], h['vb'], ts, R=R) + [h['x'], h['y']])
+        k = (h.get('tx'), h.get('ty'), int(h['x']) // 256, int(h['y']) // 256) if 'tx' not in h else (h['tx'], h['ty'])
+        T = tiles.get(k) or tiles.setdefault(k, F.tile_of(h)); out.append(sign * T.path(h['delta'], h['va'], h['vb'], ts, R=R) + [h['x'], h['y']])
     return np.array(out).reshape(-1, 9, 2)
 
 
 def dedupe(F, peaks, sign, zmin):
-    H = sorted([dict(h, tile=k) for k, v in peaks.items() for h in v['hits'] if h['z'] >= zmin], key=lambda h: -h['z'])
+    """Peaks that pass the cuts go first, so that a stronger peak that fails them cannot remove a good one."""
+    H = sorted([dict(h, tile=k, good=bool(cuts.good(h)), **cuts.stats(h)) for k, v in peaks.items() for h in v['hits'] if h['z'] >= zmin], key=lambda h: (not h['good'], -h['z']))
     X = tracks_of(F, H, sign); keep = []
     for i, h in enumerate(H):
         if any((np.hypot(*(X[i] - X[j]).T) < 6).sum() >= 2 for j in keep): continue    # shares part of a stronger track
@@ -30,7 +31,6 @@ def summary(d, mode, tag='', zmin=5.8, out=None, known=True):
         if not f.exists(): continue
         H = dedupe(F, json.load(open(f)), s, zmin)
         for h in H:
-            h['good'] = bool(cuts.good(h)); h.update(cuts.stats(h))
             if s > 0 and known:
                 from .known import match
                 k = match(m['sector'], m['cam'], m['ccd'], F.tref, h['x'], h['y'], h['vx'], h['vy'])
