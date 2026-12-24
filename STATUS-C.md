@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 16:02 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 16:11 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -20,6 +20,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
 | S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | UNEXPLAINED. Clean point source, steady. Second look: S48 1-2 (70% of orbits) runs next, box written first |
 | S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first |
+| S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 |  |
+| S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -69,11 +71,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S23 1-1 | slow | 7 / 1 / 1 | 11 / 2 / 0 | 22.86 |  |
 | S21 1-1 | fast | 49 / 7 / 3 | 39 / 4 / 0 | 38.4 |  |
 | S21 1-1 | slow | 10 / 7 / 6 | 4 / 0 / 0 | 33.29 |  |
-| S4 1-2 | fast | not finished | | | |
-| S4 1-2 | slow | not finished | | | |
+| S4 1-2 | fast | 60 / 11 / 2 | 34 / 3 / 0 | 37.53 |  |
+| S4 1-2 | slow | 13 / 5 / 4 | 1 / 0 / 0 | 32.72 |  |
+| S48 1-2 | fast | not finished | | | |
+| S48 1-2 | slow | not finished | | | |
 
-- Sum, fast: forward 707 / 149 / 45, reversed 389 / 35 / 7
-- Sum, slow: forward 149 / 106 / 89, reversed 39 / 11 / 3
+- Sum, fast: forward 767 / 160 / 47, reversed 423 / 38 / 7
+- Sum, slow: forward 162 / 111 / 93, reversed 40 / 11 / 3
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -225,6 +229,12 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S21 1-1 | slow | fwd | 1141.0, 1163.1 | 6.25, 0.35 | 9.2 | 22.3 | MATCH (666802) 2010 UU110 V 22.2 |  |
 | S21 1-1 | slow | fwd | 2033.0, 738.7 | 3.8, -0.45 | 8.0 | 22.4 | MATCH (535230) 2014 YH50 V 22.3 |  |
 | S21 1-1 | slow | fwd | 1537.1, 617.1 | 3.88, -0.14 | 7.6 | 22.7 | nothing known | UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first |
+| S4 1-2 | fast | fwd | 252.4, 2003.2 | -14.28, -4.29 | 8.0 | 22.7 | CROSS (20320) Eloypena V 16.8 |  |
+| S4 1-2 | fast | fwd | 708.1, 189.7 | -15.55, -5.12 | 7.6 | 22.7 | nothing known |  |
+| S4 1-2 | slow | fwd | 505.2, 851.0 | -3.78, 0.02 | 42.0 | 20.6 | MATCH (120348) 2004 TY364 V 20.3 |  |
+| S4 1-2 | slow | fwd | 114.2, 1649.1 | -4.2, -0.04 | 13.5 | 22.2 | MATCH (472262) 2014 QN441 V 22.0 |  |
+| S4 1-2 | slow | fwd | 344.5, 1457.3 | -3.83, -0.33 | 12.2 | 22.3 | MATCH (437360) 2013 TV158 V 22.1 |  |
+| S4 1-2 | slow | fwd | 1526.1, 671.0 | -4.03, 0.05 | 9.7 | 22.5 | MATCH 2017 OG69 V 21.8 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -410,3 +420,8 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S21 1-1 | slow | (495603) 2015 AM281 | 21.2 | 3.4 | 786, 1057 | 25.9 |
 | S21 1-1 | slow | (666802) 2010 UU110 | 22.2 | 6.2 | 1141, 1164 | 9.2 |
 | S21 1-1 | slow | (535230) 2014 YH50 | 22.3 | 3.8 | 2014, 741 | 8.0 |
+| S4 1-2 | fast | 2005 WF56 | 19.5 | 15.7 | 2046, 2043 | no |
+| S4 1-2 | slow | (120348) 2004 TY364 | 20.3 | 3.8 | 504, 852 | 42.0 |
+| S4 1-2 | slow | 2017 OG69 | 21.8 | 4.0 | 1525, 672 | 9.7 |
+| S4 1-2 | slow | (472262) 2014 QN441 | 22.0 | 4.2 | 114, 1650 | 13.5 |
+| S4 1-2 | slow | (437360) 2013 TV158 | 22.1 | 3.8 | 344, 1458 | 12.2 |
