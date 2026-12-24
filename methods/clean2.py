@@ -45,6 +45,10 @@ def block(X, t, cfg, tn):
 def job(a):
     d, y, c, tag, bins = a; clean.CFG[MODE].update({k: v for k, v in c.items()})
     if c.get('mine') or c.get('shrink') or c.get('pcshrink'): clean.block = block
+    if c.get('blk'):
+        clean.BLK = int(c['blk'])
+        for q in ([y, y + 64] if clean.BLK == 64 else [y // 256 * 256]): clean.work((d, q, MODE, tag, bins, f'cube_t{SFX}.npy'))
+        return
     clean.work((d, y, MODE, tag, bins, f'cube_t{SFX}.npy'))
 
 
@@ -58,8 +62,8 @@ def test(d, confs, seed=3, rows=ROWS):
     for name, c in confs:
         t0 = time.time(); tag = '_t'
         for q in 'ND': np.lib.format.open_memmap(d / f'{q}_{MODE}{tag}.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
-        np.lib.format.open_memmap(d / f'norm_{MODE}{tag}.npy', mode='w+', dtype='f4', shape=(16, 16))
-        with ProcessPoolExecutor(3) as p: list(p.map(job, [(str(d), y, c, tag, bins) for y in rows]))
+        np.lib.format.open_memmap(d / f'norm_{MODE}{tag}.npy', mode='w+', dtype='f4', shape=(32, 32))
+        with ProcessPoolExecutor(int(os.environ.get("NP", 3))) as p: list(p.map(job, [(str(d), y, c, tag, bins) for y in rows]))
         tc = time.time() - t0; F = stack.Field(d, MODE, tag); r = np.random.default_rng(seed); out = []; n0 = []
         for o in inj:
             T = None
@@ -69,7 +73,7 @@ def test(d, confs, seed=3, rows=ROWS):
                 i = (q[:, 1] > y0 + 1) & (q[:, 1] < y0 + 126) & (q[:, 0] > 1) & (q[:, 0] < 2045)
                 if i.mean() < .4: continue
                 Q = q[None] + np.c_[np.r_[0, r.uniform(-300, 300, 40)], np.r_[0, r.uniform(y0 + 2, y0 + 125, 40) - q[i, 1].mean()]][:, None]; Q[:, ~i] = -99
-                a, w = direct(F.N, F.D, Q[..., 0], Q[..., 1], F.g, 8, clean.UN, clean.UD); z = a.sum(1) / np.sqrt(np.maximum(w.sum(1), 1)); out.append((o['rate'], z[0] / np.sqrt(i.mean()), w[0].sum() > 20)); n0 += [(o['rate'], q) for q in z[1:][w[1:].sum(1) > 40]]
+                a, w = direct(F.N, F.D, Q[..., 0], Q[..., 1], F.g, 8, clean.UN, clean.UD); z = a.sum(1) / np.sqrt(np.maximum(w.sum(1), 1)); out.append((o['rate'], z[0] / np.sqrt(i.mean()), w[0].sum() > 20 * i.sum() / 400)); n0 += [(o['rate'], q) for q in z[1:][w[1:].sum(1) > .07 * len(F.t)]]
         n0 = np.array(n0); A = np.array(out); e = EDGE; U = []
         for p, q in zip(e, e[1:]):       # noise unit per speed class
             h = (n0[:, 0] >= p) & (n0[:, 0] < q); m = np.median(n0[h, 1]); sd = 1.4826 * np.median(abs(n0[h, 1] - m)); n0[h, 1] = (n0[h, 1] - m) / sd; U.append(sd); h = (A[:, 0] >= p) & (A[:, 0] < q); A[h, 1] = (A[h, 1] - m) / sd
