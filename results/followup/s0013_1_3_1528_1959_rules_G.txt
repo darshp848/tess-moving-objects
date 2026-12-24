@@ -13,3 +13,13 @@ PREDICTION for 2019-07-31 r, from TESS + these two positions only (code_G/p3_fit
  c4d_190731_022250 MJD 58695.09971  RA 287.36674 Dec -39.74521  1 sigma axes 9.4 x 6.9 arcsec, long axis PA 134 (0.2 arcsec added)
  c4d_190731_023052 MJD 58695.10530  RA 287.36657 Dec -39.74522  same ellipse
 Pass rule as fixed above (12:5x entry). No pixel of these images has been read by me; E's notes hold nothing on them as of the fetch at 12:55 UTC.
+
+Thu Dec 24 13:04:03 UTC 2026 RESULT 2019-07-31 r (written before reading E's result for this image; E's note of 12:55 exists, I have seen only its first 160 characters: "exactly one star-like source absent on other nights in each of three images: 2019-07-31 r (S/N 14, ...").
+ c4d_190731_022250 does not cover the place (viewer lists only c4d_190731_023052 there, CCD S31). So one exposure, not two: the "same source in the other exposure" part of my rule cannot be tested.
+ c4d_190731_023052 r (90 s, seeing 1.0 arcsec): one source inside the 95% ellipse that is absent on other nights: 6.1 W 6.7 S arcsec of the predicted place, chi2 1.7 (2 dof).
+ Smoothed S/N 17.2 (20.6 with the look script), fixed-width fit amplitude S/N 20.3, RA 287.364353 Dec -39.747071 (+- 0.03 arcsec formal), free width 0.96 +- 0.05 arcsec against stars 0.99: star-like, not a cosmic ray.
+ Other nights at that place: automated test max 3.6 of 12 images (0.6 arcsec circle around the grid peak; this is above the 3.5 of the rule by 0.1); direct look at the fitted place: at most 2.3 in 11 usable images 2017 to 2023 (two 2023 r images are off chip or masked). I count it as a pass of step 1 and say that the automated number missed the limit by 0.1.
+ Control: 14 of 50 shifted places also hold a source that passes (crowded field, galactic latitude about -20; only 2 single-night sources in the 2.6 arcmin cutout, of which this is one). So this image alone is weak evidence: chance of the order of 5 to 25%.
+ The other 7 peaks nearest the place are fixed stars (same S/N on other nights).
+ Three-night fit with TESS: chi2 0.96, residuals < 0.02 arcsec (three nights leave no freedom to test: 6 numbers, 6 parameters, plus the TESS track). a 215 e 0.88 i 21.2 q 26.3 r 27.6 au. a and e are still not trustworthy.
+NEXT, fixed now: every further DECam exposure, first those of 2019 (2019-05-17 z, 2019-10-05 i), then other years, each with place and ellipse written here from the fit to all earlier accepted positions, before its pixels are read. Pass per image as in results/followup/s0013_1_3_rules_G.txt (b). Depth needed: z 22.0, i 22.3, r 22.6, g 23.3 (E's limits). Expected from r about 21.9: i 21.3 to 21.9, z 21.2 to 22.0, g 22.6 to 23.2.
