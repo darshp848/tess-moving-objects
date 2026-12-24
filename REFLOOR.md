@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 17:59 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:00 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second TESS sector.** S58 1-4, blind, z 15.1 at (195.6, 1620.7). Its ZTF orbit, which used no TESS data of that sector, gave (195.7, 1620.7); the place was pushed at 17:24, before loading. Both floors find it, so this is not an effect of the repair: nobody had searched that field. (Not checked yet: the picture, and a second code.)
 
@@ -23,7 +23,7 @@ Interim state of 17:59 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S19 1-4 | A3 | 72, 1900 | (71.9, 1900.3) z 9.84 | - | 10.36 (10.19); planted ? (?); highest of 300 copies 3.05 |
 | S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | 64 and 64 of 64, median z 13.0 at V 21.6 | - |
 | S20 1-1 | A13 | 1120, 1824 | (1120.4, 1823.7) z 7.30 | 58 and 56 of 64, median z 8.0 at V 22.2 | 7.3 (7.41); planted ? (?); highest of 300 copies 2.91 |
-| S58 1-4, rows 1536 to 1792 | A11 | 196, 1621 | (195.6, 1620.7) z 15.12 | - | 16.15 (14.67); planted ? (?); highest of 300 copies 2.76 |
+| S58 1-4, rows 1536 to 1792 | A11 | 196, 1621 | (195.6, 1620.7) z 15.12 | 63 and 63 of 63, median z 16.4 at V 21.4 | 16.15 (14.67); planted 18.8 (17.5); highest of 300 copies 2.76 |
 | S59 1-4, rows 1536 to 1792 | A3 | 1203, 1565 | (1203.1, 1565.2) z 6.22 | 59 and 59 of 63, median z 11.9 at V 21.2 | 8.82 (7.48); planted ? (?); highest of 40 copies 3.61 |
 | S61 1-4, rows 1792 to 2048 | A4 | 347, 1837 | (347.8, 1837.3) z 6.90 | 26 and 26 of 32, median z 7.9 at V 22.0 | 7.68 (7.51); planted 9.7 (9.6); highest of 300 copies 2.39 |
 | S61 1-4, rows 1792 to 2048 | A5 | 1960, 1877 | (1959.8, 1876.6) z 6.46 | 31 and 31 of 32, median z 11.1 at V 21.8 | 6.44 (6.21); planted 12.6 (11.8); highest of 300 copies 3.58 |
