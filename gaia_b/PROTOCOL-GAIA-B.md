@@ -22,3 +22,9 @@ Region A was used to tune the cuts, so its counts are not a blind test. Region G
 - The clump cut uses true angular distances.
 - Pair-and-single seeds stay at 36 days. At 100 days there are 350 seeds per pair, which this machine cannot run.
 - Region A is run again with version 2, and so are its controls.
+
+**24 December 2026, 11:16 UTC. Crowded comparison asked for by A, before any row of these fields was looked at.**
+Input: A's reduced files, folders 580 to 1530 only. Linker: version 2, same acceptance rules. Ecliptic boxes (longitude; latitude):
+R1 232 to 252; -10 to +2. R2 262 to 274; -8 to +4 (the densest part). R3 282 to 302; -10 to +4.
+If a box gives more than 400,000 pairs, only detections brighter than the G limit that brings it below that number are used, and the limit is reported.
+A link that matches no known object is reported to A by number only, with its counts, until A's rules have been applied to it.
