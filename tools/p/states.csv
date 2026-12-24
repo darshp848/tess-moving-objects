@@ -9,6 +9,10 @@ s0020_1_3,fast,1141.8,1127.4,0,star residue (worker D)
 s0006_1_3,slow,101.5,665.3,0,reported by others: SkyDex DP2-U001 (worker D)
 s0007_1_3,slow,921.4,1774.2,0,known: 2026 ES136 (session F)
 s0007_1_3,fast,1910.4,1125.2,0,known: 2026 EH139 (session F)
+s0013_1_3,slow,868.5,1928.2,0,"seen from the ground (session G); second sector S27 1-4 found"
+s0013_1_3,slow,994.7,1995.3,0,"seen from the ground (session G); second sector S27 1-4 found"
+s0027_1_4,slow,740.1,1969.5,0,"same object as S13 1-3 slow (868.5, 1928.2)"
+s0027_1_4,slow,819.6,1979.6,0,"same object as S13 1-3 slow (994.7, 1995.3)"
 s0013_1_3,fast,954.2,1281.8,0,known: 2025 NP607 (worker E)
 s0003_1_3,fast,315.1,432.0,0.05,not seen in deep ground images (worker C)
 s0002_1_3,slow,1622.7,1511.5,0.05,not seen in ZTF (worker B)

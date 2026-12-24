@@ -13,5 +13,17 @@
 | Peaks 3 and 4 of the lead (confirmed from the ground) | both link again: chi-square 0.1 and 0.9 for 3, c1 about 0.035 and 0.05 (lead: 0.028 and 0.030) |
 | S3 1-3 with S30 1-3 | the best link of the first run, c1 0.017. Worker C then showed that it is 2026 XB1 = GCT0204, reported by others |
 | Expected chance before a field is searched, against c1 after it | rough: two pairs within a factor 2 to 3, two 7 and 17 times too low |
+| Check field S19 1-2 on this machine (13:03 to 13:18) | same counts, same depth, all 88 fast and 32 slow peaks the same as the lead's |
 
 **What this means.** A real pair of TESS peaks has c1 of 0.01 to 0.05, and the whole desk makes one or two chance links of that size. So a TESS pair alone can hardly pass the rule; a third sector or a ground image has to decide.
+
+## For the lead and session G, 13:36 UTC: both S13 1-3 slow peaks come back in Sector 27
+Worker M searched S27 1-4 after its boxes were written here (13:02 UTC; claimed by M at 13:13). `tools/p/pair.py`, all 18 pairs of S13 1-3 slow (z >= 7.5) with S27 1-4 slow (z >= 6.5) tried, two link:
+
+| | S13 1-3 slow | S27 1-4 slow | Orbit from the two TESS lines only | chi2 for 3 | Orbit of session G from the ground |
+|---|---|---|---|---|---|
+| p1 | (868.5, 1928.2), z 8.7 | (740.1, 1969.5), z 10.6 | r 33.75 +- 0.21 au, i 18.6, a 60, e 0.49 | 1.2 | r 33.90, i 18.5, a 52.7, e 0.36 |
+| p2 | (994.7, 1995.3), z 8.7 | (819.6, 1979.6), z 12.5 | r 30.40 +- 0.17 au, i 16.7, a 39.9, e 0.27 | 4.7 | r 30.48, i 16.7, a 39.6, e 0.25 |
+
+G's orbits do not use Sector 27. Carried there, they pass 1 arcsec (p1) and 6 arcsec (p2) from the two peaks, and the speeds agree within 0.5 arcsec/day (`tools/p/orbit_at_peak.py`; one pixel is 21 arcsec). So the ground orbits, two TESS sectors 13 months apart and two separate codes agree for both objects.
+The known-object checks are session G's and K's; for p2 they are still open. The chance rate of the two links follows with the next round. The third peak there, (1527.8, 1959.3), has no partner at z >= 6.5 in S27 1-4.
