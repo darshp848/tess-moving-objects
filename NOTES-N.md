@@ -298,3 +298,13 @@ I read every result file on every branch (344 field files, 564 known objects fou
 | slow | 20 to 60 | 73 | -0.07 (-0.35 to +0.28) |
 
 So the planted scale agrees with the catalogs for fast peaks, and gives values about 0.2 to 0.3 mag too bright for slow ones. The V in the pipeline's peak list (light in the stack) is too faint by about 0.7 mag for fast peaks. Only found objects are counted, so near the limit the ones that happened to look brighter are favored. For A19 this means V about 21.9 in 2019 and 21.4 in 2023, on the catalog scale. Worker E's rough DECam values are 0.6 mag fainter; the known object 2026 BS14 (listed V 21.7) has the same S/N in the same DECam images, which supports the catalog scale.
+
+## S89 2-1: a peak at the predicted place, first look (18:45 UTC, search still running, before the cuts)
+
+| | Written 18:03 UTC, before loading | Raw list of the search |
+|---|---|---|
+| x, y | 926.5 (925.7 to 927.2), 971.6 (969.9 to 973.3) | **926.3, 972.0** |
+| vx, vy (px/day) | -9.22, -2.41 | **-9.24, -2.40** |
+| z | 15 or more | **14.7** |
+
+It is the highest forward peak in the 40 of 64 tiles searched so far; the next one is z 7.4, and the highest reversed one is z 7.7. The cuts, the reference time and the orbit of all four sectors follow. The z is a little lower than the 15 I wrote; the rule asks for 6.5.
