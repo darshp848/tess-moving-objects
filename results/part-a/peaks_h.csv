@@ -64,8 +64,8 @@ s0031_1_1_slow_fwd2,31,1,1,slow,fwd,13.55,1018.3,1976.6,-5.4,0.03,5.4,26.4,2157.
 s0031_1_1_slow_fwd3,31,1,1,slow,fwd,10.55,840.8,2001.3,-4.49,-0.37,4.51,30.9,2157.268,22.4,0.89,7.9,(883538) 2016 SE56,
 s0031_1_1_slow_fwd4,31,1,1,slow,fwd,9.81,842.0,1569.3,-3.44,-0.27,3.45,39.7,2157.268,22.7,0.68,3.2,(483002) 2014 QS441,
 s0031_1_1_slow_fwd5,31,1,1,slow,fwd,7.72,1748.6,1386.0,-4.47,0.16,4.48,28.2,2157.268,22.7,0.88,12.2,2014 UQ277,
-s0027_1_1_fast_fwd1,27,1,1,fast,fwd,8.57,54.6,1006.2,-12.61,-2.17,12.8,15.2,2048.464,21.4,0.9,8.5,,
+s0027_1_1_fast_fwd1,27,1,1,fast,fwd,8.57,54.6,1006.2,-12.61,-2.17,12.8,15.2,2048.464,21.4,0.9,8.5,,"Residue near the left edge: broad, most of the signal in two short stretches, V 21.4 would give a much higher z. Leaves the CCD after two thirds. Drop"
 s0027_1_1_fast_fwd2,27,1,1,fast,fwd,9.11,1182.8,873.0,-9.74,-0.37,9.74,13.7,2048.464,22.4,0.93,8.5,(328884) 2010 LJ109,
-s0027_1_1_fast_fwd3,27,1,1,fast,fwd,7.55,1304.7,1026.5,-14.95,-2.1,15.1,7.4,2048.464,22.6,0.9,9.7,,
-s0027_1_1_slow_fwd1,27,1,1,slow,fwd,11.04,1582.4,2040.4,-4.64,-0.35,4.65,29.3,2048.484,22.4,0.8,4.2,,
-s0027_1_1_slow_fwd2,27,1,1,slow,fwd,7.68,119.6,2026.1,-4.03,0.32,4.05,32.1,2048.484,22.4,0.7,9.0,,
+s0027_1_1_fast_fwd3,27,1,1,fast,fwd,7.55,1304.7,1026.5,-14.95,-2.1,15.1,7.4,2048.464,22.6,0.9,9.7,,Streak of a crossing asteroid gives a third of the signal in one jump (day 2051). Drop
+s0027_1_1_slow_fwd1,27,1,1,slow,fwd,11.04,1582.4,2040.4,-4.64,-0.35,4.65,29.3,2048.484,22.4,0.8,4.2,,"**Best unmatched peak of this worker.** Point-like in odd and even bins and in all six parts, eight of eight segments positive, chi 4.2 for 7, reversed peaks of the field stay under 7.5. Caution: 2 to 10 px from the upper edge of the CCD, so part of the surroundings is missing"
+s0027_1_1_slow_fwd2,27,1,1,slow,fwd,7.68,119.6,2026.1,-4.03,0.32,4.05,32.1,2048.484,22.4,0.7,9.0,,"Point-like core but beside a dark spot, signal fades in the last third, crowded star field near the left edge. Doubtful"

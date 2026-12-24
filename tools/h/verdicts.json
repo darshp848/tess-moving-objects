@@ -15,5 +15,9 @@
  "s0030_1_2_fast_fwd2": "Bright asteroid crossing: more than half of the signal in one jump on day 2123 (streak in part 2/6). Drop",
  "s0031_1_1_fast_fwd2": "**Clean picture:** point-like in odd and even bins, steady growth in both orbits, eight of eight segments positive, chi 7.2 for 7, normal weight, no bright star on the path",
  "s0031_1_1_fast_rev1": "Star ghost or scattered light in the second orbit: noisy bins, broad gradients, jumps. Beside a bleeding star",
- "s0031_1_1_fast_rev2": "Point-like with steady growth, apart from a wide patch in part 5/6. A reversed peak can look almost as good as a real one: a clean picture near 7.5 proves little"
+ "s0031_1_1_fast_rev2": "Point-like with steady growth, apart from a wide patch in part 5/6. A reversed peak can look almost as good as a real one: a clean picture near 7.5 proves little",
+ "s0027_1_1_slow_fwd1": "**Best unmatched peak of this worker.** Point-like in odd and even bins and in all six parts, eight of eight segments positive, chi 4.2 for 7, reversed peaks of the field stay under 7.5. Caution: 2 to 10 px from the upper edge of the CCD, so part of the surroundings is missing",
+ "s0027_1_1_slow_fwd2": "Point-like core but beside a dark spot, signal fades in the last third, crowded star field near the left edge. Doubtful",
+ "s0027_1_1_fast_fwd1": "Residue near the left edge: broad, most of the signal in two short stretches, V 21.4 would give a much higher z. Leaves the CCD after two thirds. Drop",
+ "s0027_1_1_fast_fwd3": "Streak of a crossing asteroid gives a third of the signal in one jump (day 2051). Drop"
 }
