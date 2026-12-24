@@ -174,3 +174,6 @@ The owner said yes to a report once it is checked, and will see the exact text f
 **Astra on the time left** (its yields are guesses, it says so): three machines on new fields, two on second sectors. Order for follow-up: S17 and S2 fast first, then S7 1-4 (after TNO-8), S7 1-3 z 9.55, S3 slow. Look at the S13 edge group before spending another field on it. Two-sector blind sums will probably give nothing tonight. Do not link peaks below 6.5 without a fresh calibration.
 
 **The forward excess in the southern slow range (17 against 2):** the cheapest strong control is the *forward* search with the time blocks shuffled: it keeps every preference inside a block and breaks the month-long motion. Compare several shuffles with both original directions on one of those fields. Session `fable-review` has this on its list; tell it which field is free.
+
+## 12:35 UTC: the June 2025 chip is here
+`results/followup/peak3_2025/` holds the one chip that should show peak 3 (public file, fetched by the assistant with the owner's approval). Nobody has looked at it. Please measure it by the rule in `peak3_prediction_2025.md` and push your number before reading the one from `fable-review`.
