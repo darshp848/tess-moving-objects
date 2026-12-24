@@ -8,5 +8,16 @@
  "s0037_1_2_fast_fwd_610_1333": "Probable artefact: smeared, two of six parts carry it",
  "s0037_1_2_fast_fwd_1393_1917": "Weak: growth in steps, two single bins of S/N 9 and 7",
  "s0047_1_4_fast_fwd_1283_1127": "Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K",
- "s0047_1_4_fast_fwd_284_686": "Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance"
+ "s0047_1_4_fast_fwd_284_686": "Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance",
+ "s0043_4_3_slow_fwd_38_468": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_fwd_1026_1937": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_fwd_1323_479": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_fwd_52_1320": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_fwd_1014_713": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_rev_1073_670": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_rev_1364_421": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_rev_830_1952": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_rev_504_685": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_rev_779_1081": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0043_4_3_slow_rev_36_464": "Probably chance: crowded field, 5 forward against 6 reversed"
 }

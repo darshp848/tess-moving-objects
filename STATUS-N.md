@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 14:45 UTC. 4 fields finished. Running the slow range of S43 4-3.
+Updated 14:46 UTC. 5 fields finished. Running S9 1-1.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -17,6 +17,7 @@ Updated 14:45 UTC. 4 fields finished. Running the slow range of S43 4-3.
 - **For the lead and session P, 13:59 UTC: S37 1-2 fast (375.5, 1525.5), z 23.4, V about 21.6, lies in the box that session P wrote at 13:02 for the S11 1-4 fast peak (973.4, 1831.6) z 27.0.** I started the field at 13:40. RA 197.3142, Dec -30.5116 at BTJD 2319.939, 258.4 arcsec/day toward 288.2 deg, distance from TESS 17.8 au in the single-sector fit (no error given). Star-like, grows steadily in both orbits, all 8 segments positive, no reversed peak above 7.5 in the field. **The lead had already searched the same box between 13:33 and 13:49 UTC** (`results/followup/s11peak_rules.txt` on `lead`, rule 4 and result 4) and found the same peak, z 23.4 at the same place, with a joint orbit (i 151.4 deg, q 16.7 au, e 1.004 +- 0.004). Both runs use the same code, so they are not independent of each other. Mine adds the rest of the CCD: highest reversed peak in the whole field below 7.5, and the counts below. Nothing further is done here.
 - **S43 4-3 (second-epoch field, on the linker's 13:09 list) failed at 14:10 UTC in the fast search: out of memory.** The field was far from opposition, where the fast grid has 258,000 tracks per tile instead of 15,000 to 35,000, and four search processes need more than 16 GB. This is the machine, not a fault in a result. The linker's box there is in the slow range, so only the slow range is run (an option of `search.field`). The fast range of S43 4-3 is not searched. `tools/n/gridsize.py` gives the size of the grid before a field is loaded; the driver now asks it for every field outside `FIELDS.csv`.
 - **S47 1-4 (second-epoch field, linker's list of 13:59 UTC), 14:35 UTC.** The box written at 13:58 for S19 1-4 fast (1214, 945) z 8.3 holds one forward peak that also has the right velocity: (382, 1851), z 6.8, v (-11.48, 1.13), distance 17.0 au. It is below 7.5, so it has no picture and is weak by itself. The orbit test is left to session P. No reversed peak above 6.9 in this field.
+- **S43 4-3, slow range (14:46 UTC): nothing found, and the field cannot settle the S6 1-4 peak.** 88 peaks forward and 87 reversed at z 6.5 or more; 5 and 6 at 7.5 or more. That is what noise gives. The field is crowded (many faint stars) and far from opposition, where slow tracks curve and stay near the same stars. The linker's box for S6 1-4 fast (960, 1072) holds 26 forward and 23 reversed peaks of 6.5 or more, so no peak in it stands out. The five forward peaks at 7.5 or more are weak in the pictures and grow in only part of the sector. The slowest speeds are also shallower here (S/N 12 against 18 to 24 elsewhere).
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -29,11 +30,14 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 inj
 | S34 1-4 | slow | 6 / 3 / 2 | 1 / 1 / 0 | 19 32 38 | 21.6 22.0 22.0 | 0 of 0 | 2.7 |  |
 | S37 1-2 | fast | 71 / 7 / 3 | 41 / 2 / 0 | 34 41 43 | 22.2 22.3 22.3 | 0 of 0 | 15.4 |  |
 | S37 1-2 | slow | 10 / 0 / 0 | 11 / 0 / 0 | 22 34 41 | 21.8 22.1 22.1 | 0 of 0 | 1.9 |  |
+| S43 4-3 | slow | 88 / 29 / 5 | 87 / 23 / 6 | 12 25 |  | 0 of 1 | 3.5 |  |
 | S47 1-4 | fast | 26 / 8 / 4 | 9 / 0 / 0 | 29 33 37 | 22.1 22.1 22.2 | 1 of 1 | 19.0 |  |
 | S47 1-4 | slow | 5 / 3 / 2 | 1 / 0 / 0 | 18 27 31 | 21.5 21.8 21.8 | 2 of 2 | 3.1 |  |
 
-- Sum, fast, 4 fields, at 6.5 / 7 / 7.5 / 8: forward 169 / 26 / 8 / 4, reversed 118 / 6 / 0 / 0
-- Sum, slow, 4 fields, at 6.5 / 7 / 7.5 / 8: forward 31 / 11 / 7 / 7, reversed 18 / 1 / 0 / 0
+- Sum, fast, 3 fields, at 6.5 / 7 / 7.5 / 8: forward 143 / 18 / 4 / 1, reversed 109 / 6 / 0 / 0
+- Sum, slow, 3 fields, at 6.5 / 7 / 7.5 / 8: forward 26 / 8 / 5 / 5, reversed 17 / 1 / 0 / 0
+- Sum, slow, 2 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 93 / 32 / 7 / 2, reversed 88 / 23 / 6 / 1
+- Sum, fast, 1 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 26 / 8 / 4 / 3, reversed 9 / 0 / 0 / 0
 
 ## Peaks at z >= 7.5
 One sector each: these are peaks. "Known" is the pipeline's own list (`search/known.py`); the full check belongs to session K (`KNOWN.csv` on `known-desk`). V assumes V - T = 0.65.
@@ -49,6 +53,17 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S37 1-2 | fast | fwd | 375.5, 1525.5 | 2319.94 | -12.22, -0.99 | 17.8 | 23.4 | 21.6 | 0.93 | - | **Second sector of the S11 1-4 fast peak (z 27.0)**, in the box written before loading; the lead found it too and follows it up. Joint orbit backward, i 151 deg. No known object (session K) |
 | S37 1-2 | fast | fwd | 610.1, 1333.2 | 2319.94 | -16.39, -5.01 | 9.0 | 7.8 | 22.5 | 0.83 | - | Probable artefact: smeared, two of six parts carry it |
 | S37 1-2 | fast | fwd | 1393.3, 1916.7 | 2319.94 | -17.01, -1.92 | 4.1 | 7.6 | 22.8 | 0.96 | - | Weak: growth in steps, two single bins of S/N 9 and 7 |
+| S43 4-3 | slow | fwd | 37.7, 468.4 | 2486.54 | 0.78, -0.49 | 23.2 | 7.9 | 21.7 | 0.78 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | fwd | 1026.2, 1937.3 | 2486.54 | -1.35, -0.46 | 22.9 | 7.9 | 22.7 | 0.74 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | fwd | 1323.4, 479.2 | 2486.54 | -0.14, -2.52 | 20.7 | 7.7 | 22.1 | 0.91 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | fwd | 52.4, 1319.5 | 2486.54 | -1.19, -1.12 | 17.0 | 7.7 | 22.7 | 0.90 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | fwd | 1013.8, 713.2 | 2486.54 | -1.49, -0.31 | 18.0 | 7.5 | 22.7 | 0.83 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | rev | 1073.1, 669.8 | 2486.54 | 1.12, -0.12 | 17.0 | 8.4 | 22.4 | 0.89 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | rev | 1363.6, 421.1 | 2486.54 | 0.14, 2.23 | 20.5 | 7.8 | 22.4 | 0.84 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | rev | 830.3, 1951.7 | 2486.54 | 1.82, -0.56 | 18.0 | 7.7 | 22.4 | 0.92 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | rev | 504.4, 685.0 | 2486.54 | -0.94, -0.08 | 23.8 | 7.7 | 22.7 | 0.79 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | rev | 779.2, 1080.6 | 2486.54 | 2.74, 0.90 | 22.3 | 7.5 | 22.5 | 0.90 | - | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-3 | slow | rev | 36.4, 463.8 | 2486.54 | 1.07, 0.82 | 47.0 | 7.5 | 21.8 | 0.80 | - | Probably chance: crowded field, 5 forward against 6 reversed |
 | S47 1-4 | fast | fwd | 613.2, 1733.1 | 2593.38 | -8.72, 0.31 | 14.5 | 22.5 | 21.7 | 0.90 | (449097) 2012 UT68 V 21.3 |  |
 | S47 1-4 | fast | fwd | 1404.8, 885.9 | 2593.38 | -7.97, 0.69 | 16.5 | 9.3 | 22.4 | 0.62 | (797068) 2010 XS58 V 21.9 |  |
 | S47 1-4 | fast | fwd | 1282.7, 1127.3 | 2593.38 | -16.67, -0.54 | 5.6 | 8.6 | 22.4 | 0.95 | - | Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K |
