@@ -1,0 +1,4 @@
+Thu Dec 24 11:44:13 UTC 2026 RULE 1 (ZTF, fixed before any ZTF pixel was read): images within 16 d of mid-sector (mid = JD(TDB) 2458367.8185, seen from TESS). Difference images, matched filter.
+ Stack along 1500 orbits drawn from the TESS-only posterior, plus an offset grid of +-6 arcsec (1 arcsec steps) for the pipeline position error.
+ Control: the same stack at 48 places shifted by 30 to 130 arcsec. Detection = S/N >= 7, above all 48 controls, no single image with more than 40% of the weight, and S/N >= 3.5 in both the first and the second half of the nights at the same orbit.
+ If detected: refit the orbit with ZTF nightly or grouped positions, then predict other dates and write the places here before looking.
