@@ -128,3 +128,13 @@ Any change of these rules is a new dated entry below that says why.
  and place checks at the TESS dates miss it. Fit B (nothing later than 2020 in it) predicts those 13 positions to within 0.8 arcsec (predicted
  1 sigma 12.4 x 0.6) and Cerati's 14 DECam positions of 2023 and 2024 to within 0.5 arcsec (predicted 1 sigma 6 to 8 x 0.4).
  So the verdict word is "already known (G. Cerati, GCT0204 = 2026 XB1)". Remaining work: controls 3 and 4, picture, final write-up.
+
+2026-12-24 13:27:13 UTC. LAST RESULTS.
+ Control 2 (DECam, 2016 SE56 at the JPL place): 6 of 6 images pass a) to e): r S/N 34.8 and 24.6, i 21.0 and 20.3, z 11.6 and 13.2; at most 0.11 arcsec from JPL; 0/50 shifted places each.
+ Control 3 (ZTF, 2016 SE56, fixed JPL path, same code and split): first part 293 images S/N 28.2, shifted places at most 3.0, p 0.005; second part 190 images
+   S/N 20.5, at most 4.3, p 0.005; r 22.1 to 22.2. Passes in both parts.
+ Control 4 (injections into the target's maps, run again after the counting error was fixed): r 22.1, 22.5 and 23.0 each recovered at 25 of 25 places in both parts
+   (median S/N 26.1, 18.4, 12.2 in the first part; 22.7, 15.9, 10.4 in the second).
+ Not blind: my code on the four exposures of the fit gives the same sources as worker C (within 0.1 arcsec): r 21.71 (18 Sep 2017), z 21.78 (19 Oct 2018), r 22.08 and g 22.69 (30 Nov 2018).
+ VERDICT by the words fixed above: "already known (G. Cerati, GCT0204 = 2026 XB1)". By the ground tests alone it would also be "confirmed from the ground"
+ (one DECam night strictly, two by rule F-2; B1 and B2 pass). Write-up: s0003_1_3_374_1776.md.
