@@ -3,6 +3,7 @@ At every stage the orbit from the stage before predicts the images that are new 
 predicted path against 200 shifted places); then all images of the window are fitted. Saves stage_k.pkl and years.json."""
 import sys, time; from e7 import *; from astropy.time import Time
 import requests, csv, io
+src = open(W + 'lib/search/followup.py').read(); a_ = 'm = np.abs(s) > 8 * n; return r'; assert src.count(a_) == 1; exec(compile(src[src.index('def ztf_cutouts('):src.index('class YearFit')].replace(a_, a_.replace('8', '5')), 'z5', 'exec'), f.__dict__)
 def lister(C, lo, hi, have):
     mj0 = C.T0 - 2400000.5; pos = []; bad = []
     for d in np.arange(max(lo, 58200 - mj0) + 4, hi + 4, 8.):
@@ -23,6 +24,9 @@ def lister(C, lo, hi, have):
             have['days'].append(float(d))
             for x in L: j = float(x['obsjd']) - 2400000.5; im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; have['images'][im] = dict(image=im, mjd=j, day=j - mj0, filt=x['filtercode'], exptime=float(x['exptime']), maglim=float(x['maglimit']))
     return bad
+def thin(rows, n=8):
+    g = {}; [g.setdefault((int(r['mjd']), r['filt']), []).append(r) for r in rows]
+    return sorted((r for v in g.values() for r in sorted(v, key=lambda r: -r['maglim'])[:n]), key=lambda r: r['mjd'])
 def sample(F, use, steps=240, seed=1):
     """Ensemble sampling of z^2/2 with a wide prior from the last stage. Returns walkers of the second half and their S/N."""
     rng = np.random.default_rng(seed); keep = []; kz = []
@@ -50,7 +54,7 @@ if __name__ == '__main__':
     if (o / 'ylist.json').exists(): have = json.load(open(o / 'ylist.json'))
     for k, w in enumerate(sys.argv[2:]):
         lo, hi = map(float, w.split(',')); t0 = time.time(); fn = o / f'stage_{k}.pkl'; C = f.Cloud(S, 1500, lo - 40, hi + 40, h=4.); mj0 = C.T0 - 2400000.5; q = {d: C.middle(mj0 + d) for d in (lo, hi)}; half = int(max(30, 45 + 30 * max(max(v[2:]) for v in q.values()))); half = min(half, 110)
-        bad = lister(C, lo, hi, have); (o / 'ylist.json').write_text(json.dumps(have)); rows = sorted((r for r in have['images'].values() if lo <= r['day'] <= hi), key=lambda r: r['mjd'])
+        bad = lister(C, lo, hi, have); (o / 'ylist.json').write_text(json.dumps(have)); rows = sorted((r for r in have['images'].values() if lo <= r['day'] <= hi), key=lambda r: r['mjd']); rows = thin(rows)
         D = f.ztf_cutouts(C, rows, o / f'cut_{k}.npz', half=half, minlim=20.0, log=print); F = f.YearFit(S, D); new = np.array([not any(a <= d <= b for a, b in [tuple(map(float, v.split(','))) for v in sys.argv[2:2 + k]]) for d in F.day]); r = dict(window=[lo, hi], region_arcmin={d: [round(x, 2) for x in v[2:]] for d, v in q.items()}, half=half, listed=len(rows), used=len(F.day), no_answer=bad)
         if k and new.any(): x = np.linalg.solve(F.L, S['chain'][S['chain_z'].argmax()] - F.mu)[None]; r['predicted_new_images'] = forward(F, new, x)
         X, l, z = sample(F, np.ones(len(F.day), bool)); b = l.argmax(); p = F.mu + X @ F.L.T; r['fit'] = dict(sn=round(float(z[b]), 2)); a_, b_ = F.sums(X[b:b + 1], np.ones(len(F.day), bool)); m = F.H - 4; sh = [F.sn((x, y))[0] for x in range(-m, m, 4) for y in range(-m, m, 4) if 8 < np.hypot(x, y) < m]; r['fit'].update(shifted_max=round(float(max(sh)), 2), shifted_n=len(sh)); fl = np.array([v.split('_')[3] for v in F.k])

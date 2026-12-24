@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 12:10 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 12:20 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -8,6 +8,10 @@ Updated 12:10 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **For the lead, Sector 13 camera 1 CCD 3, slow range:** three forward peaks at z 8.7, 8.7 and 7.8 (V about 22.2 to 22.4, 30 to 36 au) with no reversed peak above 7. The first two look point-like and grow steadily in both orbits. Tool D gives one weak idea for the peak at (995, 1995): 2025 NA550, a 34 day arc, only if it is moved 26 deg along its orbit. Sector 39 (camera 1, CCD 3 or 4) sees this part of the sky again; a joint fit there is the test.
 - **Known object listed in the wrong place:** 2025 NP607 is at (935.6, 1279.4) in the list from `search/known.py`, but tool D matches it to the peak at (954.2, 1281.8), z 8.9, within 0.4 px. So this peak is a known object, found blind. Objects with positions off by this much in `known.py` can look unmatched.
 - **Sector 7 camera 1 CCD 4, slow range, z 11.3 at (336, 1813): probably TESS TNO-8 of Han et al. 2026, so not new.** They list TNO-8 in this CCD and sector (S/N 7.7, r 42.2 au, i 25.9 deg, V 21.6). For r = 42 au this path gives i about 24 deg and close to circular speed. This rests on distance, inclination and field only, because the paper gives no position in our table. The peak at (784, 1742), z 8.4, fits r 45 au and i 30 deg, so it is the second choice for TNO-8; if it is not, it is unexplained. Sector 34 camera 1 (CCD 3 or 4) sees this sky again.
+- **Sector 20 camera 1 CCD 4:** seven known objects found blind (six in the list of `known.py`, and comet C/2005 L3 (McNaught) through tool D, z 7.9, within 2 px, stack is elongated). Fast peaks z 12.6 (2038, 732) and z 9.5 (1547, 200) are smeared residue beside the bright asteroids (87) Sylvia and (363) Padua: drop them. Left unmatched: z 7.6 at (487, 1692).
+- From s0011_1_4 on the fields run on commit 0af6b87, as READY.md asks. The fields before it ran on 35ee0c5; only the slow-range segment test differs.
+- Follow-up of the peaks assigned to E in FOLLOWUP.md is under way in `results/followup/` (two Opus subagents).
+- Slow-range test of 10:50 UTC applied to the five fields run before it (from the JSON files, no local scaling). Peaks that pass only now, z >= 7.5: Sector 13 1-3 forward 2 (z 10.2 at (1370, 104), 9.7 at (1309, 117)) and reversed 4 (z 11.0 at (1332, 126), 8.6 at (1279, 120), 8.1 at (1384, 122), 7.6 at (522, 62)). Five of these six lie in one disturbed patch at x 1279 to 1384, y 104 to 126: residue. Nothing added at 7.5 in the other four fields. The table below keeps the counts of the original run.
 
 
 ## Fields
@@ -43,7 +47,7 @@ One sector each: these are peaks, nothing more. Tool D here runs without the lis
 | 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | WEAK 2015 VY227, WEAK 2017 BO239, WEAK 2026 AY33 | not run |
 | 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | not run |
 | 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | not run |
-| 0020_1_4 | fast | 2037.6 | 731.5 | 1855.67 | -16.28 | 3.04 | 12.2 | 12.6 | not run | not run |
-| 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | not run | not run |
-| 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | not run | not run |
-| 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | not run | not run |
+| 0020_1_4 | fast | 2037.6 | 731.5 | 1855.67 | -16.28 | 3.04 | 12.2 | 12.6 | CROSS (87) Sylvia | not run |
+| 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | CROSS (363) Padua | not run |
+| 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | MATCH C/2005 L3 (McNaught) | not run |
+| 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | nothing | not run |
