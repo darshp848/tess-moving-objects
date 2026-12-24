@@ -2,7 +2,7 @@ time_utc,session,object,what,state
 2026-12-24T12:42,G,S11 1-4 fast (973.4 1831.6) z 27.0,NOT taken: tasks/more.md and ADVICE.md leave it to the lead (taken 12:33 UTC),left to lead
 2026-12-24T12:42,G,S13 1-3 slow p1 (868.5 1928.2) z 8.7,"continue from worker E's DECam result (4 nights of 2019): images of other years, predicted without freedom; own measurement",done: confirmed from the ground; very probably Candidate-1 of Han et al. 2026
 2026-12-24T12:42,G,S13 1-3 slow p2 (994.7 1995.3) z 8.7,DECam / NSC DR2 at E's predicted places (E's rule of 12:08 on survey-e) then other years,done: already known = TESS TNO-9 of Han et al. 2026; confirmed from the ground 2019 to 2024
-2026-12-24T12:42,G,S13 1-3 slow p3 (1527.8 1959.3) z 7.9,same as p2,started
+2026-12-24T12:42,G,S13 1-3 slow p3 (1527.8 1959.3) z 7.9,same as p2,done: very probably Candidate-3 of Han et al. 2026; seen from the ground on five DECam nights 2019 to 2022
 2026-12-24T13:08,G (fork),S30 1-3 fast (793.7 1341.5) z 11.6,ground images near the TESS dates then prediction test; field owner C runs the second TESS sector (S43 1-1),released at 2026-12-24T13:18: worker C identified it as GCT0088 (SkyDex) at 13:08; no fork started
 2026-12-24T13:18,G (fork),S17 1-4 fast (1315.5 548.4) z 8.7,"worker B offered it to fable-followup at 12:55 and F has not claimed it: second orbit fit with other code, single deep images, isolated tracklets, identity",done: linked candidate (second orbit agrees; no known object; HSC frames wanted)
 2026-12-24T14:08,G,S28 1-3 fast (1479.7 1957.5) z 14.9 and (194.3 1343.6) z 12.2,"flagged by worker B at 13:20 for F G and K: list of ground images within 90 days, then pixels by the batch rule if any exist",started
