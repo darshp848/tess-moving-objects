@@ -1,0 +1,16 @@
+# Try to break A13: an independent measurement (24 December 2026, from about 16:50 UTC)
+
+The rules of `README.md` in this folder hold: internet allowed, rule written before looking, a known-answer test that can fail, nothing pushed, nobody contacted, failures reported as plainly as successes. Finish by 18:45 UTC.
+
+A session on branch `identity-2` says that A13 (TESS S20 1-1 slow (1120, 1824) and S47 1-1 slow (1705, 1823)) stands in 12 single exposures on nine nights from November 2015 to November 2017: `identity2/RULES-A13-SINGLE.md`, `identity2/results/A13_orbit_final.json`. Nobody else has measured it. Your job is to find out whether that is wrong.
+
+1. **Do not open** the measured positions, S/N values or stamps of that session until your own are written to a file. You may read the list of exposures and the orbit `identity2/results/A13_frozen_all.json` (ZTF and TESS only, made before any of these exposures was opened). Predict the places from that orbit with your own code. Say plainly what you had seen before.
+2. **Own pixels.** Get the exposures from the original archives (NOIRLab for Mosaic3 and 90Prime, CADC for CFHT MegaCam), or from the Legacy Surveys viewer if an archive does not answer. Own star tie to Gaia DR3 at the date of the image, with proper motions. Own source finding, S/N, shape, position with error. Plant sources of r 22.4 in each image; an exposure counts only if at least half of them are found.
+3. **Is it a mover?** The same sky place must be empty on other nights at the same depth. Where two or more exposures of one night exist, does the source move at the predicted rate (about 3 arcsec an hour)? This is the strongest single test: 24 November 2015 (6 minutes apart), 23 November 2017 and 24 November 2017.
+4. **Known asteroids** in at least four of the same images must come out at their places from JPL. That tests your times and your star tie.
+5. **One orbit** from your positions only, with planets and light time. Leave each night out in turn and predict it. Then compare with the TESS lines and with the ZTF sums. Honest errors.
+6. **Images nobody has opened yet:** search the archives (NOIRLab, CADC, Pan-STARRS DR2 single epochs, SDSS, Subaru, Zwicky) for more exposures that hold the place, write the predictions down, then look. A deep exposure without the source counts against the claim.
+7. **Is it known?** Compare the new sharp orbit (a 68.790, e 0.53521, i 19.1078, node 27.358, q 31.973 au, r 37.576 au in January 2020) with: all orbits of the Minor Planet Center, also at the date of each object's own last observation; JPL's service for small bodies in a field, on at least three of the dates; the file of isolated tracklets; SkyDex, OrbitSift version 6, Giorgi's tables (HSC0857 is another object: 80 degrees away), Han et al. 2026, OSSOS, DES, DEEP. State for each list its date and whether it answered.
+8. The chance that all this comes from unrelated sources, counting every exposure and place that was tried.
+
+**Hand over:** a verdict in one sentence (stands, stands with corrections, or broken), a table of your positions next to theirs with the differences, what you could not check, and `a13.zip` (code, positions, small cutouts, under 5 MB). Full text of REPORT.md in the chat.
