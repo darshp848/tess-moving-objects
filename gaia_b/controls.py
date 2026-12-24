@@ -17,5 +17,5 @@ def one(d,pl,mode,seed):
 if __name__=='__main__':
     d=dict(np.load(sys.argv[1]));pl=np.load(sys.argv[2]); out=[]
     for s in range(int(sys.argv[5]),int(sys.argv[5])+int(sys.argv[6])):
-        t=time.time(); o=one(d,pl,sys.argv[4],s); out.append(o); json.dump(out,open(sys.argv[3],'w'))
+        t=time.time(); o=one(d,pl,sys.argv[4],s); out.append(o); json.dump(out,open(sys.argv[3],'w'),default=float)
         print(o['mode'],s,'tracklets',o['tracklets'],'links by visits',np.bincount([f['vis'] for f in o['links']],minlength=6).tolist(),'accepted',o['accepted'],'weak',o['weak'],[f for f in o['links'] if f['vis']>=4],round(time.time()-t),'s',flush=True)
