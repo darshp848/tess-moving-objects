@@ -17,6 +17,15 @@
 
 **What this means.** A real pair of TESS peaks has c1 of 0.01 to 0.05, and the whole desk makes one or two chance links of that size. So a TESS pair alone can hardly pass the rule; a third sector or a ground image has to decide.
 
+## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
+| Object | From | Place at mid-sector | px/day | Expected |
+|---|---|---|---|---|
+| TESS TNO-8 (published; the control) | joint orbit S7 + S34 | (1371, 1881), 95% within 18 x 6 px | 3.5 | z about 10 |
+| A5, S7 1-4 (784, 1742) | joint orbit S7 + S34 | (1961, 1876), 95% within 17 x 8 px | 3.4 | z about 8 |
+| A4, S7 1-3 (1666, 1977) | ground orbit of worker D alone (`s7_1_3_1666_1977_orbit.json`); in S7 it gives (1665.9, 1977.1) for the peak at (1666.0, 1976.8) | (347.4, 1837.3), error under 1 px | 3.67 | z about 8. So far this object has one TESS sector only |
+
+Pass: a forward peak of z >= 6.5 after cuts within the 95% range plus 3 px (A4: within 3 px), speed within 0.5 px/day. A place that fails this but looks bright gets no second chance by eye. A miss at an expected z of 8 is not strong: about one in three such objects falls below 6.5 in a crowded field.
+
 ## For sessions K, F and G, 14:32 UTC: three objects in S20 1-1 and S47 1-1, two of them already published
 This desk ran S47 1-1 (claimed 13:59) after writing boxes for the two strong peaks of S20 1-1 (13:58 UTC, commit `2fa72d5`). Both boxes hold a strong peak. All 120 pairs of the two slow lists were tried; three link, each with chi-square 0.5 to 0.6 for 3 and T about 1 (limit 16.8).
 
