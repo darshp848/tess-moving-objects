@@ -4,15 +4,28 @@
 
 ## To correct now
 
-**C10. `FINDINGS.md` (17:55), rows A2 and A3 and the note on Mount Lemmon** (rows 3, 13). The separate check is now in the repository (`archive-hunt: results/archive/check_css/CHECK.md`) and does not give the same numbers, because it used fewer nights: A2 S/N 19.9 on 19 nights (not 24.8 on 43), A3 13.5 on 11 nights (not 16.7 on 24). It also says one of the single A2 nights counted as passing alone (2020-11-11) fails its own brightness rule. Replacement, after the first session's numbers: "A second check with its own code, on fewer nights, gets 19.9 (A2) and 13.5 (A3); both hold. It does not accept every single night." And remove "that file was not in the repository yet".
+**C13. `lead: REPORT.md` (b81a1bab, 18:33)**: the line-by-line list is in `FINAL-CHECKS.md`, part B. The two that matter most: the report says "Backward orbits were not searched on purpose" but lists two backward objects without saying how they were found; and the row of candidates hides that deep images count against A18 and A20.
 
-**C11. `FINDINGS.md`, depth line** (row 3). "The search finds 73 of 79 in the fast range and 182 of 213 in the slow one" of well-known objects brighter than V 22 leaves out comets (10 of 16 found in the fast range), and the choice to set aside one-season orbits was made after looking at the misses (a later check on 22 records passed). Add: "comets not counted (10 of 16 found)". (`wider: results/wider/recovery_by_orbit.json`.)
+**C12. `FINDINGS.md`** is now behind `REPORT.md`: A11, A13, A14 and A5 night counts, and the points of round 4 (A8 one night out, the finished A14 review).
 
-**C12. `FINDINGS.md`, not yet carried over from the branches** (row 13): (a) `safeguards` (18:06): with one night left out none of A8's three ground sums holds, and "confirmed from the ground" for A8 is not supported (an equally bright planted source also fails, so the sums are too shallow rather than shown false); A23's two peaks do not show one object; A25 is thin; A1's orbit errors grow by 9 to 27%. (b) `lead`, 18:09: the second-session review of A14 (N1) is finished, "claim not broken"; the page says it is not finished.
+**C10, C11 (`FINDINGS.md`, A2 and A3 second check; comets left out of the depth line)**: open on `FINDINGS.md`; the report has taken up C11.
 
-**Still open:** C1 (the path is still on 16 branches: chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider, and in history). C6 (`REPORT.md` not updated since 17:11). C9 (`gaia: STATUS-GAIA.md`). C8 (`GAIA-REPORT.md`; the checker adds that three of its own points are still open).
+**C1. A personal detail is public** (row 11): a local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`. Still on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`.
 
-**Closed since round 3:** C7 (`FINDINGS.md` now gives the finished Gaia result).
+**C9** (`gaia: STATUS-GAIA.md` line 12), **C8** (`GAIA-REPORT.md`, part A of `FINAL-CHECKS.md`): open.
+
+**Correction of my own:** round 2 gave the shuffled rate as "1.2 +- 0.5". The source (`fable-review: review/reversed/README.md`) says 1.2 +- 0.4, for the **whole** fast range. `REPORT.md` copied my figure.
+
+## Round 5, 18:33 UTC
+
+Looked at: `REPORT.md` first full version (20a09e97, 18:28) and its revision (b81a1bab, 18:33), `lead` master list, `safeguards`, `archive-hunt`, `refloor`, `survey-m`.
+
+- **Rows 3, 13.** `REPORT.md` checked (with an Opus subagent for the numbers). Its counts table, field counts, recovery counts and depth table hold. See `FINAL-CHECKS.md`.
+- **Row 5.** A24 and A27 to A30 against JPL's database (today, by a, e, tilt, q and node): no match (2026 JM12 is near A27 and 2025 QW50 near A30 in size and tilt, but their nodes are 148 and 30 degrees away).
+- **Row 6.** No new object compared with Han et al.'s table beyond round 2; the report's "candidate 6" is "probable" in the master list, not "very probable".
+- **Row 4.** No new citation; the report's Han, Nguyen and Powell sentences match what was checked in rounds 2 and 3.
+- **Row 7.** Nothing new from before the fix.
+- **Row 11.** C1.
 
 ## Round 4, 18:12 UTC
 

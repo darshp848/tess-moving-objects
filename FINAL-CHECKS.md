@@ -21,5 +21,21 @@ The null result stands.
 
 **Not checked:** the row counts of the reduction, the binary track files, the pipeline code, three of the cited repositories.
 
-## B. `lead: REPORT.md`
-Only the draft of 17:11 exists. See `CHECKS-LOG.md`, C6. To be checked line by line when the final version is pushed.
+## B. `lead: REPORT.md` at b81a1bab (18:33 UTC), checked 18:33 to 18:33 UTC
+
+### Should change
+| # | Sentence | Problem | Say instead | Evidence |
+|---|---|---|---|---|
+| 1 | "Backward orbits were not searched on purpose." | The report then lists A19 and A9, both backward. A reader cannot see how. | Add: "A search of forward paths can still pick up some backward objects, as with A9 and A19. It does not tell how many it misses." | `FINDINGS.md`, "What was searched"; `PROTOCOL.md` |
+| 2 | Candidates row: "at most one night, candidates only" | Hides the strongest evidence against two of them, both with strong TESS peaks | Add: "For A18 and A20 deep images that should show a point of light show none. A23 may well be two different objects." | `OBJECTS.md`, rows A18, A20; `survey-m: results/followup/m_pairE.md`; `safeguards: SAFEGUARDS.md` |
+| 3 | "Shuffled images give 1.2 +- 0.5 false signals per field" (under the 14-and-more line) | It is +- 0.4 (my error of round 2), from three fields, and for the whole fast range: 0.7 below 14 pixels a day, 0.5 above. The row "under 14" gets no warning, though the same rate could explain most of its unexplained signals | "In the fast range as a whole, shuffled images give about 1.2 +- 0.4 false signals per field (three fields only). That could explain most unexplained fast signals, below 14 pixels a day too." | `fable-review: review/reversed/README.md` lines 354 to 357 |
+| 4 | A1: "27 nights, 2004 to 2024" | The nights run to 2026 | "2004 to 2026" | `OBJECTS.md`, A1, "Nights alone" |
+| 5 | "very probably several unconfirmed candidates (1, 3, 5 and 6)" | The master list grades them apart: 5 firm (it is 2025 VS38), 1 and 3 very probable, 6 only probable | "Candidates 5 (now 2025 VS38), and very probably 1 and 3, probably 6" | `OBJECTS.md`, B2, B3, B7, B24 |
+| 6 | "A second AI session measured two of them again" (A14) | True now. The table says "Reviewed: yes" without that limit | In the table: "in part" | `lead: results/followup/n1_review.md` |
+| 7 | A24 "11 nights" | Still no outside review (the report says so). No change needed beyond that | | |
+
+### Holds
+130, 4 and 23 fields; the table of forward, known and reversed counts (recomputed from the field files); 91 of 106, 199 of 248, 6 of 38, 4 of 64; the depth table; "at most 73%"; a and q of every object that gives them; 64 open signals; 99 links against 38 to 57; A9's 5.1 and 4.3; 11 positions sent and nothing else.
+
+### Not checked
+Image pixels, `OBJECTS.csv`, the search code. A later version of the report is checked again.
