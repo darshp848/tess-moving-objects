@@ -113,3 +113,6 @@ Thu Dec 24 17:12:39 UTC 2026 OUTSIDE REVIEW (s0028_review_G.md): holds. Correcti
  among 6,482 isolated tracklets within 400 days, and the joint fit passes (chi2 0.5).
 
 Thu Dec 24 17:13:13 UTC 2026 RESULT d2 tracklet test from the TESS-only cloud (code_G/itf_cloud.py): 120,350 tracklets within 400 days in the cloud's box, no coarse match. (Known positive: the same test on d1 finds P10RD3k alone.) d2 stays "peak".
+
+Thu Dec 24 17:33:46 UTC 2026 CORRECTION to the entry on the cloud-only tracklet check for d1: its control fails (P10RD3k moved by +1 or +2 deg in RA still passes the coarse match and the joint fit; moved by -2 deg it does not match).
+ So that check tests the tracklet's motion only, not its place, and adds little. The evidence for d1 is the tracklet test made with H1 (2 chance matches in 200 shifted paths), the two predicted DECam nights, and the reviewer's split test.
