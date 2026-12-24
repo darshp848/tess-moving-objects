@@ -63,6 +63,14 @@ part = lambda k: INLIST.get(k, 'epoch2')         # fields outside FIELDS.csv are
 outdir = lambda k: REPO / 'results' / f'part-{part(k)}'
 
 
+def modes(k):
+    """Fields outside FIELDS.csv can lie far from opposition, where the fast grid is ten times larger and does not fit into memory: slow range only there."""
+    if k in INLIST: return []
+    r = subprocess.run([PY, str(REPO / 'tools/n/gridsize.py'), *map(str, k)], cwd=CODE, capture_output=True, text=True).stdout; m = re.search(r'fast tracks.*\[(.*)\]', r)
+    big = bool(m) and max(map(int, m[1].split(','))) > 60000; say(name(k), 'fast tracks per tile', m[1] if m else 'unknown', '-> slow range only' if big else '')
+    return ['slow'] if big else []
+
+
 def nextfield(bad):
     T = taken(); f = CODE / 'first.txt'; F = [tuple(map(int, l.split()[:3])) for l in f.read_text().splitlines() if l.strip()] if f.exists() else []
     w = wanted(); say('wanted by the linker:', *map(name, w)) if w else None
@@ -86,7 +94,7 @@ while True:
         push([CL], f'Worker N: claim {name(k)}')
         if k in taken(): say(name(k), 'claimed by someone else in the same moment, skipped'); bad.add(k); continue
     t = time.time(); log = CODE / f'log_{name(k)}.txt'; say('start', name(k))
-    with open(log, 'a') as f: rc = subprocess.run([PY, '-u', '-m', 'search.field', *map(str, k), part(k)], cwd=CODE, stdout=f, stderr=subprocess.STDOUT).returncode
+    with open(log, 'a') as f: rc = subprocess.run([PY, '-u', '-m', 'search.field', *map(str, k), part(k), *modes(k)], cwd=CODE, stdout=f, stderr=subprocess.STDOUT).returncode
     dst = []; O = outdir(k); O.mkdir(parents=True, exist_ok=True)
     for p in sorted((CODE / 'results' / f'part-{part(k)}').glob(name(k) + '*')): shutil.copy(p, O / p.name); dst.append(O / p.name)
     say('done' if rc == 0 else f'FAILED rc {rc}', name(k), f'{(time.time() - t) / 60:.1f} min')
