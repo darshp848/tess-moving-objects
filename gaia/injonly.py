@@ -10,7 +10,7 @@ def main(D, inj, name):
     k = np.searchsorted(num, rev, side="right")-1; ok = (k >= 0) & (rev < num[np.maximum(k, 0)]+4)
     for i in range(len(num)):
         q = o[ok & (k == i)]; np.savez(f"{D}/{name}red/rev{num[i]:05d}.npz", **{c: z[c][q] for c in ("tid", "ra", "dec", "g")})
-    os.system(f"rm -rf {D}/{name}pairs"); P.main(D, 2, 0.0, name+"pairs", name+"red"); n = m = 0
+    os.system(f"rm -rf {D}/{name}pairs"); P.main(D, 1, 0.0, name+"pairs", name+"red"); n = m = 0
     for i in num:
         a, b = f"{D}/{name}pairs/rev{i:05d}.npz", f"{D}/pairs/rev{i:05d}.npz"; x = dict(np.load(a)); n += len(x["a"])
         if len(x["a"]) == 0 or not os.path.exists(b): m += len(x["a"]); continue
