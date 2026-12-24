@@ -1,0 +1,68 @@
+{
+ "name": "L25",
+ "window": "3c",
+ "prior": "frozen",
+ "images": 67,
+ "dropped": {
+  "unavailable: 613_001510_zr_c10_o_q4_scim": 1,
+  "unavailable: 076_001510_zr_c10_o_q4_scim": 1,
+  "unavailable: no answer in 7 rounds": 1,
+  "mostly empty": 2,
+  "HTTPError('404 Client Error: Not Found f": 1,
+  "noise 2.09": 1,
+  "noise 1.60": 1,
+  "noise 3.65": 1,
+  "noise 2.22": 1,
+  "noise 2.33": 1,
+  "noise 2.08": 1,
+  "ValueError('image depth 24.3 not credibl": 1,
+  "noise 2.14": 1,
+  "noise 1.94": 1,
+  "noise 1.74": 1,
+  "noise 1.72": 1,
+  "noise 1.93": 1,
+  "noise 1.76": 1,
+  "noise 1.96": 1,
+  "noise 1.78": 1,
+  "noise 1.90": 2,
+  "noise 1.64": 1,
+  "noise 1.81": 1,
+  "noise 1.65": 1
+ },
+ "days": [
+  -118,
+  103
+ ],
+ "bundle_width_arcsec": [
+  80.69999694824219,
+  28.0
+ ],
+ "sn": 2.97,
+ "best_orbit_only": 0.53,
+ "shifted_median": 2.92,
+ "shifted_max": 5.29,
+ "as_good": 923,
+ "of": 2000,
+ "passes": false,
+ "mags_of_best": {
+  "zg": [
+   25,
+   1.4,
+   24.33
+  ],
+  "zr": [
+   37,
+   2.4,
+   23.65
+  ],
+  "zi": [
+   5,
+   1.2,
+   22.6
+  ],
+  "expected_sn": {
+   "22.0": 13.6,
+   "22.5": 8.6
+  }
+ }
+}

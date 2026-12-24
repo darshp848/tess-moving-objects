@@ -12,3 +12,9 @@ Written 16:40 UTC, 24 December 2026. Part 1 is finished; A13 is finished. The sa
 - **Test 1 passes:** S34 season, 67 images, S/N 7.7, 0 of 2,000 shifted searches as good (best 7.5). r 22.5.
 - **Test 2 fails:** S7 season, 34 images, S/N 5.4, but 49 of 2,000 shifted bundles as good (limit 9); expected 7.4 at r 22.5. The frozen orbits spread over 132 arcsec there. **L25 is a lead, not seen twice.**
 - **One further prediction, rule written before its image list:** ZTF images 45 to 130 days on both sides of the S34 mid-sector, the 400 orbits frozen from the S34 season and the TESS lines, cutouts around the best of them. Pass: S/N 5 or more and fewer than 10 of 2,000. This is the only further try. If it passes, L25 is "seen in ZTF sums, one prediction of two passed"; if it fails, L25 stays a lead.
+
+## Results, 17:59 UTC
+- **L25, further window** (67 images, 3 more never arrived): S/N 3.0, 923 of 2,000 as good; 8.6 expected at r 22.5. **Fails.** With one pass in six tries at the 0.5% limit and two failed predictions, the pass of test 1 is most likely chance.
+- L14: not seen (5.4, expected 11.6). L01, L02, L13: no decision (expected 7.3, 5.5, 5.7). L09: not tested, 10 and 14 images.
+- Not reached, because IRSA answered slowly: L12 (55 of 152 images fetched), L18, L16, L17, L20, L11, L22, L24, L03, L06, L07, L23, L05, L04, L26, L15.
+- Images that answered HTTP 500 six times were dropped from 17:12 on (12 of L02); decided before any S/N of these links was seen.

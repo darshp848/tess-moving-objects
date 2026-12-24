@@ -83,6 +83,26 @@ Every place is empty on other nights in at least two images deep enough to show 
 
 **TESS places against ground orbits** (`identity2/results/tess_minus_ground.txt`), 15 tracks of nine objects (A2 to A7, A10, A11, A13): median offset +0.3 E, -0.7 N, spread 2.1 and 2.5, largest single place 12.8 arcsec; drifts through a sector up to 17 arcsec are normal. This answers session F's open point about drifts. The limit of 21 arcsec is generous; L10 (19) and L21 (16) lie above anything in this sample, but their peaks are weaker (z 6.7 to 7.4). The ground orbits were partly fitted with TESS, so for some this is not an independent test.
 
+## The other unnamed links in ZTF
+One rule for the batch, pushed 16:40 (`identity2/RULES-LINKS-ZTF.md`). IRSA was slow, so 6 of 22 links were reached.
+
+| Link | TESS z | ZTF S/N | Shifted as good | Expected at r 22.5 | Verdict |
+|---|---|---|---|---|---|
+| L09 S9 1-3 (1667, 1818) + S36 1-2 (887, 735) | 8.5, 9.5 | - | - | - | not tested: 10 and 14 images |
+| L02 S8 1-4 (894, 249) + S36 1-2 (1675, 142) | 7.4, 6.8 | 5.0 | 608 of 2,000 | 5.5 | no decision |
+| L01 S7 1-4 (301, 25) + S73 1-4 (1694, 877) | 8.1, 6.8 | 4.3 | 1,441 | 7.3 | no decision |
+| L14 S18 1-3 (642, 1103) + S73 1-4 (594, 1625) | 6.9, 7.0 | 5.4 | 502 | 11.6 | not seen |
+| L13 S9 1-4 (184, 50) + S23 1-3 (1045, 196) | 7.2, 6.6 | 5.5 | 171 | 5.7 | no decision |
+| L25 S7 1-4 (203, 1012) + S34 1-4 (1331, 1023) | 6.7, 6.6 | 7.7 | 0 | 8.5 | passed the fit, then failed both predictions (5.4 with 49 as good; 3.0 with 923): most likely chance |
+
+L09 has the strongest peaks of the links still open. It needs images other than ZTF.
+
+## Next steps
+- The owner decides whether anything about A13 is sent anywhere. Before that: an astronomer's look, and the newest MPC files on that day.
+- L09 in other archives, with a rule of its own. The 16 links not reached, when IRSA is quick again.
+- Known-object checks of the linking list should compare at the published dates; that is how GV20 was found.
+- `OBJECTS.md` on `lead`: A13 becomes "confirmed from the ground"; add L10 = 2026 GV20 and L21 = 2026 DB72 to group B.
+
 ## Slips and limits
 - Window 3a was run once with 49 of 89 images missing (S/N 5.4). Nothing was changed because of it, and the code now refuses incomplete windows.
 - The CFHT star tie was changed after the look, from one shift to a cubic fit. It moves the 24 Nov 2017 place by 0.27 arcsec onto the orbit. The passes used the original tie.

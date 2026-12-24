@@ -20,7 +20,7 @@ def seen(X, t0, t, ob, P, M, c, e, n):
     return o
 def centre(C, mjd):
     jd = np.atleast_1d(mjd) + 2400000.5; X = states(C.get('best', C['P'][:1]), C['F'], C['o0']); D = core.look(X[0], float(C['t0']), core.utc2tdb(jd), core.ground(jd, 'I41'), core.P, core.MASS); D /= np.linalg.norm(D, axis=1)[:, None]; return np.degrees(np.arctan2(D[:, 1], D[:, 0])) % 360, np.degrees(np.arcsin(D[:, 2]))
-WIN = {'1': (0, [(-45, 45)]), '2': (1, [(-45, 45)]), '3a': (0, [(-130, -45), (45, 130)]), '3b': (0, [(200, 480)])}
+WIN = {'1': (0, [(-45, 45)]), '2': (1, [(-45, 45)]), '3a': (0, [(-130, -45), (45, 130)]), '3b': (0, [(200, 480)]), '3c': (1, [(-130, -45), (45, 130)])}
 def lister(nm, s):
     s = str(s); C = cloud(nm); mid = C['mid'][WIN[s][0]] - 2400000.5; R = {}; bad = []
     def one(d):
@@ -54,7 +54,7 @@ def cut(nm, s, secs=100):
         try: a, b = Z.load(r, ra[0], de[0], HALF)
         except Exception as e:
             net = isinstance(e, (requests.RequestException, OSError)) or 'irsa.ipac' in repr(e) or 'HTTP' in repr(e)
-            if net and '404' not in repr(e): return 0
+            if net and '404' not in repr(e) and 'HTTP 500' not in repr(e): return 0
             np.savez(f, bad=repr(e)[:200]); return 1
         z = a / np.sqrt(np.maximum(b, 1e-12)); g = b > .3 * np.median(b[b > 0]) if (b > 0).any() else b > 0
         if g.mean() < .3: np.savez(f, bad='mostly empty'); return 1
@@ -160,5 +160,7 @@ if __name__ == '__main__':
     if k == 'list': [lister(nm, s) for s in (sys.argv[3:] or ('1', '2'))]
     if k == 'cut': cut(nm, sys.argv[3], float(sys.argv[4]) if len(sys.argv) > 4 else 100)
     if k == 'predict': predict(nm, sys.argv[3], prior=sys.argv[4] if len(sys.argv) > 4 else 'frozen')
+    if k == 'freeze':                                           # orbits from one season alone
+        C = cloud(nm); p, z = posterior(C, loadcut(nm, int(sys.argv[3]))); np.savez(W / f'{nm}_frozen.npz', p=p, z=z); print('best', z[0])
     if k == 'refit': refit(nm, sys.argv[4:], sys.argv[3])
     if k == 'test': test(nm, tuple(map(int, sys.argv[3])) if len(sys.argv) > 3 else (1, 2))
