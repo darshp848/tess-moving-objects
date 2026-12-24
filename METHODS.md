@@ -3,7 +3,7 @@
 Error bars are 1 sigma. Times are UTC, 24 December 2026. All reviewers and advisers named here are AI sessions; no astronomer has checked this file.
 
 ## Summary for a reader new to the subject
-**The question.** The survey adds up hundreds of images from the TESS satellite along possible paths of a distant object. Something too faint for one image then shows up as a peak. Is there a better way than the one we use? Between 08:30 and 17:25 this session ran 43 numbered tests. Nearly all used four test fields and artificial objects put into the images. A rule for keeping or dropping each idea was written down first, with the exceptions named in the section on rules.
+**The question.** The survey adds up hundreds of images from the TESS satellite along possible paths of a distant object. Something too faint for one image then shows up as a peak. Is there a better way than the one we use? Between 08:30 and 17:32 this session ran 44 numbered tests. Nearly all used four test fields and artificial objects put into the images. A rule for keeping or dropping each idea was written down first, with the exceptions named in the section on rules.
 
 **The answer in one sentence: the core of the method is about as good as we can make it, and the gains came from what happens around it.** `z` below is the strength of a peak in units of the noise; the survey lists peaks over 7.5.
 
@@ -38,7 +38,7 @@ Error bars are 1 sigma. Times are UTC, 24 December 2026. All reviewers and advis
 - Colours of objects from TESS alone: not possible with one filter.
 
 **Weak points**
-- Nearly all tests use two to four fields (S19 1-1, 1-2, 1-4 and S23 1-2), all camera 1 and all with 30-minute images. Later sectors have shorter exposures; there we tested only strips, links, forced stacks and one slow search (test 43). The fast range has no completeness test in a later sector.
+- Nearly all tests use two to four fields (S19 1-1, 1-2, 1-4 and S23 1-2), all camera 1 and all with 30-minute images. Later sectors have shorter exposures; there we tested strips, links, forced stacks and one full field in both ranges (tests 43 and 44).
 - Many ideas were tried on the same fields. A gain of 1 to 3% in one of them may be chance. That is why 5% was asked for in most star-subtraction tests.
 - The limit e under 0.9 for links was chosen after a look at the first links.
 - For tests 24, 31 and 32, git alone cannot prove that the rule came before the result.
@@ -253,6 +253,7 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 44 | **Fast search in a later sector**, S59 1-4 (200 s images), 400 injections, floor 6.0 | true z over 8.5: 37 of 37 found; 7.5 to 8.5: 58 of 61; 6.5 to 7.5: 32 of 45 | reversed places over 6.5: 32; over 7.0: 3; over 7.5: 0 | 222 s | **as good as in the 30-minute sectors** |
 | 43 | **Slow search and floor of 5.0 in a later sector**, S59 1-4 (200 s images), 400 injections | true z over 7.5: 87 of 87 found with either floor. True z 6.5 to 7.5: 33 of 38 with floor 5.0, 23 of 38 with 6.0 (+26 points) | reversed places over 6.5: 9 and 8; over 7.0: 1 and 1; over 7.5: 0 and 0 | +17 s | **confirmed in a third field: adopt b01f9ab**. The search works as well with short images |
 | 42 | **The weighted segment test (32) on 800 unseen injections**, slow range | over 7.5: the present cuts lose 12 of 374, all in S23 1-2; 5 of the 12 come back, none is lost. Over 6.5: 6 of 15 back | reversed places over 7.5: 1 and 1; over 6.5: 53 against 44 | - | **not validated: keep the present cuts.** 5 of 12 is under the half asked for. It does little harm and brings back 1% of the objects, so `methods.rescue` may be used for a look |
 | 41 | **A second null that keeps the forward direction** (`methods/swapnull.py`: offsets between segments exchanged between the halves of the sector), S19 1-2, grid stage | - | places over 6.5 after the cuts, exchanged against reversed: slow 74 and 69, fast 594 and 547 (ratios 1.07 and 1.09). Over 7.5: slow 5 and 3, fast 5 and 1. One of the fast five is half of Bienor; the other four reach only 5.3 to 6.4 when summed along the exact track | 4 min per range | **the reversed count stands** (rule: a second null only from 1.5 times). Weak spots: one field, grid stage only, and the fast tail over 7.5 has too few places to decide. The first run was not valid (injections in the cube) |

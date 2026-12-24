@@ -1,0 +1,18 @@
+known asteroids masked: 619
+clean fast row 0 44s
+clean fast row 128 46s
+clean fast row 256 47s
+clean fast row 384 47s
+clean fast row 512 81s
+clean fast row 640 87s
+clean fast row 768 89s
+clean fast row 896 89s
+clean fast row 1024 128s
+clean fast row 1152 128s
+clean fast row 1280 131s
+clean fast row 1408 131s
+clean fast row 1536 174s
+clean fast row 1664 174s
+clean fast row 1792 174s
+clean fast row 1920 174s
+floor 6.0 found with true z 6-6.5 6/29 6.5-7 20/28 7-7.5 12/17 7.5-8.5 58/61 over 8.5 37/37 | reversed places over 6.5, 7, 7.5: 32 3 0 | 222 s refined per tile 17.1
