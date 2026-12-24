@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 14:32 UTC, 24 December 2026. Running: S36 1-2.
+Updated 14:36 UTC, 24 December 2026. Last field: s0036_1_2, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -45,9 +45,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0008_1_1 | 1 to 6 | 9:8 | 1:2 | 1:0 | 1:0 | 20 31 37 |  | 1 |
 | s0034_1_3 | 6 to 18 | 32:20 | 10:4 | 5:1 | 4:0 | 33 38 42 |  | 11 |
 | s0034_1_3 | 1 to 6 | 11:0 | 7:0 | 6:0 | 4:0 | 21 30 37 |  | 2 |
+| s0036_1_2 | 6 to 18 | 43:37 | 4:2 | 1:0 | 1:0 | 35 43 45 |  | 14 |
+| s0036_1_2 | 1 to 6 | 8:4 | 3:0 | 2:0 | 2:0 | 22 38 43 |  | 2 |
 
-Total 6 to 18 px/day, 6 fields: 275:159 at 6.5, 45:16 at 7, 16:3 at 7.5, 12:0 at 8.
-Total 1 to 6 px/day, 6 fields: 45:23 at 6.5, 26:5 at 7, 17:0 at 7.5, 15:0 at 8.
+Total 6 to 18 px/day, 7 fields: 318:196 at 6.5, 49:18 at 7, 17:3 at 7.5, 13:0 at 8.
+Total 1 to 6 px/day, 7 fields: 53:27 at 6.5, 29:5 at 7, 19:0 at 7.5, 17:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -90,3 +92,6 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0034_1_3 | 1 to 6 | fwd | 1133.3, 641.7 | 2241.444 | 4.63, 0.23 | 28.1 | 8.5 | 22.7 | 0.88 | 8/8 |  |
 | s0034_1_3 | 1 to 6 | fwd | 1099.2, 1942.0 | 2241.444 | 3.80, -0.10 | 52.2 | 7.7 | 23.0 | 0.89 | 8/8 | 2026 AV33 |
 | s0034_1_3 | 1 to 6 | fwd | 1343.2, 1127.5 | 2241.444 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 | 0.92 | 8/8 |  |
+| s0036_1_2 | 6 to 18 | fwd | 886.7, 734.9 | 2293.457 | -9.58, -2.45 | 14.9 | 9.5 | 22.6 | 0.90 | 7/8 |  |
+| s0036_1_2 | 1 to 6 | fwd | 274.2, 1801.5 | 2293.481 | -5.26, -0.37 | 29.5 | 9.2 | 22.6 | 0.92 | 8/8 |  |
+| s0036_1_2 | 1 to 6 | fwd | 1686.9, 1488.7 | 2293.481 | -3.16, 0.03 | 47.6 | 8.7 | 22.6 | 0.92 | 8/8 | 2015 DZ250 |
