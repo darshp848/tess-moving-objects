@@ -12,7 +12,9 @@
 
 ## Two kinds of V in this report
 
-The tables give V from the light in the stack, without a correction for light that the star removal takes away; it is about 0.7 mag too faint for fast peaks. The V in "Main results" comes from the S/N of planted objects in the same field. Both assume V - T = 0.65.
+The tables give V from the light in the stack, without a correction for light that the star removal takes away. The V in "Main results" comes from the S/N of planted objects in the same field. For fast peaks the first is about 0.7 mag fainter. Both assume V - T = 0.65.
+
+**Check on known objects (18:37 UTC, all result files on all branches):** for known objects found blind, V from planted objects minus the listed V is -0.01 mag in the middle for 68 fast matches of z 7.5 to 12 (68% between -0.46 and +0.31), and -0.28 for 172 slow ones (-0.58 to -0.03). Only found objects count, which favors bright moments. So the scale of the planted objects agrees with the catalogs, and the V in the tables is too faint. Worker E's DECam magnitudes of the three-sector object (r 22.1 to 22.4, called rough there) are about 0.6 mag fainter than my V 21.9 would give. In the same DECam images the known object 2026 BS14, listed at V 21.7, has the same S/N (12.5, 16.2, 12.1 against 15.8, 13.3, 12.6), so I trust the catalog scale more.
 
 ## Not checked
 

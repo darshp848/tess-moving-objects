@@ -283,3 +283,18 @@ That is 6 to 7" in total, a third of a TESS pixel; the Dec difference is 2.2 to 
 These ranges assume that the errors above are right and independent. The error of a TESS point is my estimate, not a measurement, so the true ranges can be wider.
 
 **S89 2-1:** the joint orbit moves the place by 10" west and 7" south (RA 131.7696, Dec -34.3539), less than 0.6 pixel. The rule and the place pushed at 18:03 stay as they are. Written while the field was still loading.
+
+## Which V is right? (18:38 UTC)
+
+I read every result file on every branch (344 field files, 564 known objects found blind) and compared the V that the planted objects give with the listed V.
+
+| Range | z | Matches | V (planted scale) minus listed V: middle, 68% range |
+|---|---|---|---|
+| fast | 7.5 to 12 | 68 | -0.01 (-0.46 to +0.31) |
+| fast | 12 to 20 | 66 | -0.14 (-0.51 to +0.11) |
+| fast | 20 to 60 | 80 | +0.13 (-0.30 to +0.69) |
+| slow | 7.5 to 12 | 172 | -0.28 (-0.58 to -0.03) |
+| slow | 12 to 20 | 103 | -0.24 (-0.45 to 0.00) |
+| slow | 20 to 60 | 73 | -0.07 (-0.35 to +0.28) |
+
+So the planted scale agrees with the catalogs for fast peaks, and gives values about 0.2 to 0.3 mag too bright for slow ones. The V in the pipeline's peak list (light in the stack) is too faint by about 0.7 mag for fast peaks. Only found objects are counted, so near the limit the ones that happened to look brighter are favored. For A19 this means V about 21.9 in 2019 and 21.4 in 2023, on the catalog scale. Worker E's rough DECam values are 0.6 mag fainter; the known object 2026 BS14 (listed V 21.7) has the same S/N in the same DECam images, which supports the catalog scale.
