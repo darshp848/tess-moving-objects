@@ -52,3 +52,19 @@ Cutouts at the JPL position (`test_known.py`):
 - Pan-STARRS1 warps have many gaps, so most listed exposures have no data at the position. About two thirds of listed DECam exposures had no reachable pixels.
 - SkyMapper single exposures are too shallow for objects at the TESS limit.
 - Magnitudes come from a small aperture and are rough. Queries send the assumed orbit to CADC.
+
+# ZTF stack along an uncertain track
+
+`ztf_stack.py` stacks ZTF difference images over position, velocity and distance errors of a track. `peak_check.py` does this for a TESS peak (sector, camera, CCD, pixel, speed) with TESS parallax included. It needs the lead's `search` package.
+
+```
+python tools/b/peak_check.py 19 1 1 1027 1162 8.74 1.03 1828.58
+```
+`sn` is the best S/N inside the position error. `off_max` is the best of 24 equal regions beside it, `lim5` the 5-sigma r magnitude of the stack, `track` the S/N per image. Compare `sn` with `off_max`, and check that no single image carries it.
+
+Test (`test_stack.py`, results in `results/part-b/ztf_stack_test.jsonl`): 23 known far objects at their brightest in Sectors 14 to 26, start position and speed blurred by 6" and 0.4"/day per axis, plus an empty place 200" away.
+- 15 had enough images. All 10 with V below 21.1 were found on the right track (S/N 6.9 to 17.7).
+- Fainter: 2005 RL43 (V 21.8, 21 images) found at S/N 9.0. 2013 PH44 (21.3) at S/N 6.5 but 4" off the track. 2011 OD16 (21.9), 2001 SQ73 (22.5) and 2002 QX47 (22.8) not above the noise, although the first two peaks lay on the true track.
+- Empty places: S/N 2.8 to 5.5 (15 places). The best of 24 regions was 4.2 to 8.6.
+- So S/N 8 or more in at least three images is a likely detection. 5.5 to 8 is open. Below 5.5 is nothing, and only counts against an object clearly brighter than `lim5`.
+- The other 8 had fewer than 3 usable images, or were south of declination -25. ZTF does not cover the south.
