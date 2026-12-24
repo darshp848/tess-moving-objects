@@ -54,16 +54,18 @@ def path_of(target): return PathFit() if target == 'p1' else PathHorizons()
 
 def lister(target, lo=58200., hi=61000., step=6.):
     P = path_of(target); fn = W + f'ztf_{target}_list.json'; have = json.load(open(fn)) if os.path.exists(fn) else dict(days=[], images={}, no_answer=[], skipped_wide=[])
+    print('path ...', flush=True)
     days = [d for d in np.arange(lo, hi, step) if not any(abs(d - x) < .1 for x in have['days'] + have['skipped_wide'])]; pl = P(days) if days else []; todo = []
     for d, (ra, de, sg) in zip(days, pl):
         s = known.sun_state(d + 2400000.5)[0][0] - known.eph()[0, 3].compute(d + 2400000.5) / known.AU
         if known.sky2unit(ra, de) @ s / np.linalg.norm(s) > np.cos(np.deg2rad(60)): have['days'].append(float(d)); continue           # too close to the Sun
         if sg >= 1.0: have['skipped_wide'].append(float(d)); continue
         todo.append((d, ra, de))
+    print('dates to ask', len(todo), 'too wide', len(have['skipped_wide']), flush=True)
     def one(a):
         for k in range(6):
             try:
-                r = requests.get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', params=dict(POS=f'{a[1]:.5f},{a[2]:.5f}', ct='csv'), timeout=(10, 90), headers=UA)
+                r = requests.get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', params=dict(POS=f'{a[1]:.5f},{a[2]:.5f}', ct='csv', WHERE=f'obsjd>{a[0] - step / 2 + 2400000.5:.4f} AND obsjd<{a[0] + step / 2 + 2400000.5:.4f}'), timeout=(10, 60), headers=UA)
                 if r.ok and 'obsjd' in r.text: return a[0], [x for x in csv.DictReader(io.StringIO(r.text)) if abs(float(x['obsjd']) - 2400000.5 - a[0]) <= step / 2 + .01 and int(x['infobits']) < 33554432]
             except requests.RequestException: pass
             time.sleep(2 + 2 * k)
@@ -74,7 +76,7 @@ def lister(target, lo=58200., hi=61000., step=6.):
             have['days'].append(float(d))
             for x in L: j = float(x['obsjd']) - 2400000.5; im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; have['images'][im] = dict(image=im, mjd=j, filt=x['filtercode'], exptime=float(x['exptime']), maglim=float(x['maglimit']))
             if i % 40 == 39: json.dump(have, open(fn, 'w')); print('  list', i + 1, '/', len(todo), 'images', len(have['images']), flush=True)
-    json.dump(have, open(fn, 'w')); print(target, 'days asked', len(have['days']), 'skipped (error >= 1 arcsec)', len(have['skipped_wide']), 'no answer', len(have['no_answer']), 'images', len(have['images']))
+    json.dump(have, open(fn, 'w')); print(target, 'days answered', len(have['days']), 'skipped (error >= 1 arcsec)', len(have['skipped_wide']), 'no answer', len(have['no_answer']), 'images', len(have['images']))
 
 
 def thin(rows, n=8, minlim=20.0):
