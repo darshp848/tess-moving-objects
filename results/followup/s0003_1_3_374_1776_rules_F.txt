@@ -115,3 +115,16 @@ Any change of these rules is a new dated entry below that says why.
   ZTF family (section B) = Fit B along the longest axis of its covariance. State vector and covariance: s0003_1_3_374_1776_orbit_F.json.
  Not blind any more: an orbit from the 7 ground positions alone (5 nights, 2015 to 2018) has chi2 1.20 for 14 numbers and passes both TESS tracks
   within 1.0 sigma in each of the 8 track numbers.
+
+2026-12-24 13:05:03 UTC. RESULT B (ZTF, Fit B family, 693 images listed by IRSA with maglimit >= 20, 553 usable; code zF.py) and KNOWN-OBJECT RESULT.
+ B1, FIRST PART (301 images before MJD 59400): S/N 27.95 at -0.05 sigma of the family, offset 0, r 22.11; 200 shifted places: median 2.28, highest 4.37; p 0.005 (lowest possible). PASS.
+ B2, SECOND PART (252 images from MJD 59400, not used to choose the member; member range -0.05 +- 2.5 x its error): S/N 27.77, offset 0, r 21.95;
+     200 shifted places: median 1.67, highest 3.94; p 0.005. PASS. By season: 2018 19.9, 2019 12.2, 2020 15.7, 2021 13.1, 2022 12.8, 2023 12.4, 2024 10.0, 2025 13.6.
+     With the whole DECam family (-3 to +3 sigma, 28 arcsec long) the shifted places reach 11.0: a shifted family can cross the real source. S/N 27.05, p 0.005.
+ The first run of the injection test (control 4) had a counting error (fewer than 100 controls left, so p < 0.01 could not be reached); it is run again.
+ KNOWN OBJECT (knownF.py, lists downloaded today 24 Dec 2026): the orbit is that of GCT0204 in G. Cerati's list (SkyDex repository, catalog.csv:
+ a 39.43, e 0.3081, i 15.629, node 99.834, peri 340.111, H 7.2, DECam 2023-08-25 to 2024-11-20, mpc_designation 2026 XB1).
+ MPC lists 2026 XB1 with 13 positions of 1 to 7 Dec 2026 (sites 587 and Z10); its MPC/JPL orbit is from a 2-day arc (a 28.5, U 9), so element
+ and place checks at the TESS dates miss it. Fit B (nothing later than 2020 in it) predicts those 13 positions to within 0.8 arcsec (predicted
+ 1 sigma 12.4 x 0.6) and Cerati's 14 DECam positions of 2023 and 2024 to within 0.5 arcsec (predicted 1 sigma 6 to 8 x 0.4).
+ So the verdict word is "already known (G. Cerati, GCT0204 = 2026 XB1)". Remaining work: controls 3 and 4, picture, final write-up.
