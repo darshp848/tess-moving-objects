@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 14:48 UTC, 24 December 2026. Running: S1 1-1.
+Updated 14:52 UTC, 24 December 2026. Last field: s0001_1_1, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -63,9 +63,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0034_1_3 | 1 to 6 | 11:0 | 7:0 | 6:0 | 4:0 | 21 30 37 |  | 2 |
 | s0036_1_2 | 6 to 18 | 43:37 | 4:2 | 1:0 | 1:0 | 35 43 45 |  | 14 |
 | s0036_1_2 | 1 to 6 | 8:4 | 3:0 | 2:0 | 2:0 | 22 38 43 |  | 2 |
+| s0001_1_1 | 6 to 18 | 95:72 | 17:8 | 7:0 | 5:0 | 35 41 44 |  | 10 |
+| s0001_1_1 | 1 to 6 | 5:9 | 0:2 | 0:0 | 0:0 | 20 34 44 |  | 2 |
 
-Total 6 to 18 px/day, 7 fields: 318:196 at 6.5, 49:18 at 7, 17:3 at 7.5, 13:0 at 8.
-Total 1 to 6 px/day, 7 fields: 53:27 at 6.5, 29:5 at 7, 19:0 at 7.5, 17:0 at 8.
+Total 6 to 18 px/day, 8 fields: 413:268 at 6.5, 66:26 at 7, 24:3 at 7.5, 18:0 at 8.
+Total 1 to 6 px/day, 8 fields: 58:36 at 6.5, 29:7 at 7, 19:0 at 7.5, 17:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -111,3 +113,10 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0036_1_2 | 6 to 18 | fwd | 886.7, 734.9 | 2293.457 | -9.58, -2.45 | 14.9 | 9.5 | 22.6 | 0.90 | 7/8 |  |
 | s0036_1_2 | 1 to 6 | fwd | 274.2, 1801.5 | 2293.481 | -5.26, -0.37 | 29.5 | 9.2 | 22.6 | 0.92 | 8/8 |  |
 | s0036_1_2 | 1 to 6 | fwd | 1686.9, 1488.7 | 2293.481 | -3.16, 0.03 | 47.6 | 8.7 | 22.6 | 0.92 | 8/8 | 2015 DZ250 |
+| s0001_1_1 | 6 to 18 | fwd | 387.3, 1900.0 | 1339.250 | -11.46, -0.41 | 9.8 | 15.8 | 21.9 | 0.94 | 8/8 | (773892) 2022 SJ21 |
+| s0001_1_1 | 6 to 18 | fwd | 1505.8, 1979.2 | 1339.250 | -6.94, -1.20 | 20.0 | 12.5 | 22.3 | 0.86 | 8/8 | (523709) 2014 JD80 |
+| s0001_1_1 | 6 to 18 | fwd | 753.0, 1060.1 | 1339.250 | -16.53, 2.27 | 6.4 | 9.5 | 22.5 | 0.98 | 8/8 | 2014 HY195 |
+| s0001_1_1 | 6 to 18 | fwd | 1338.5, 470.8 | 1339.250 | -7.31, 0.74 | 18.7 | 9.0 | 22.8 | 0.84 | 8/8 |  |
+| s0001_1_1 | 6 to 18 | fwd | 809.7, 795.5 | 1339.250 | -17.76, -2.36 | 5.2 | 8.2 | 22.6 | 0.89 | 8/8 |  |
+| s0001_1_1 | 6 to 18 | fwd | 1539.8, 334.6 | 1339.250 | -10.23, 2.49 | 12.2 | 7.9 | 22.8 | 0.90 | 8/8 |  |
+| s0001_1_1 | 6 to 18 | fwd | 818.1, 1633.8 | 1339.250 | -15.18, 4.46 | 4.9 | 7.5 | 22.7 | 0.89 | 8/8 |  |
