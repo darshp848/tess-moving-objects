@@ -1,7 +1,7 @@
 # STATUS, survey worker H
-16:02 UTC, 24 Dec 2026.
+16:17 UTC, 24 Dec 2026.
 
-Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
+Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
 **See also `ALERT-H.md`.** **For the lead: peaks that rest on almost no data pass the cuts, in both directions.** All four reversed peaks of z 9 or more in the whole survey so far use under 10% of the usual weight. So do 13 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
 
@@ -26,12 +26,13 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0010_1_1 | 87:35 / 14:3 / 4:0 | 30 33 37 41 43 | 4:1 / 1:0 / 0:0 | 15 22 29 37 42 | 13 |
 | s0017_1_1 | 42:32 / 3:2 / 2:0 | 25 28 31 34 37 | 9:4 / 2:0 / 1:0 | 9 12 18 23 27 | 13 |
 | s0030_1_1 | 66:38 / 8:7 / 2:1 | 29 32 35 40 42 | 5:1 / 4:1 / 1:0 | 13 20 30 34 39 | 21 |
-| s0035_1_2 | - | - | - | - | 0 |
+| s0035_1_2 | 67:44 / 7:1 / 3:0 | 31 33 37 41 42 | 6:4 / 2:2 / 2:0 | 13 22 31 36 43 | 14 |
+| s0030_1_2 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 10 fields, forward:reversed: 593:333 at 6.5, 79:41 at 7, 16:5 at 7.5, 9:2 at 8.  
-Total 1 to 6 px/day, 10 fields, forward:reversed: 59:16 at 6.5, 34:2 at 7, 24:0 at 7.5, 21:0 at 8.  
+Total 6 to 18 px/day, 11 fields, forward:reversed: 660:377 at 6.5, 86:42 at 7, 19:5 at 7.5, 12:2 at 8.  
+Total 1 to 6 px/day, 11 fields, forward:reversed: 65:20 at 6.5, 36:4 at 7, 26:0 at 7.5, 23:0 at 8.  
 
-Claimed, not finished: s0035_1_2.
+Claimed, not finished: s0030_1_2.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -83,6 +84,11 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0017_1_1_slow_fwd1 | 860.6, 860.4 | 3.52, -0.07 | 38.1 | 39.16 | 20.5 | 0.9 | (55636) 2002 TX300 |
 | s0030_1_1_fast_fwd1 | 1342.1, 1970.6 | -8.43, -1.31 | 15.3 | 25.47 | 21.7 | 0.91 | (471931) 2013 PH44 |
 | s0030_1_1_slow_fwd1 | 1948.2, 367.3 | -4.03, 0.01 | 32.3 | 28.99 | 21.2 | 0.96 | (523736) 2014 QA442 |
+| s0035_1_2_fast_fwd1 | 1270.2, 18.3 | -12.65, -0.86 | 7.6 | 31.57 | 19.8 | 0.95 | C/2016 X1 (Lemmon) |
+| s0035_1_2_fast_fwd2 | 1344.5, 1996.8 | -13.54, 3.28 | 6.9 | 20.19 | 21.7 | 0.96 | 2017 YG5 |
+| s0035_1_2_fast_fwd3 | 681.4, 1412.6 | -8.15, -0.52 | 15.6 | 10.71 | 22.6 | 0.89 | (559239) 2015 BF568 |
+| s0035_1_2_slow_fwd1 | 1307.5, 1688.8 | -3.2, -0.07 | 43.2 | 46.3 | 20.1 | 0.87 | (90482) Orcus |
+| s0035_1_2_slow_fwd2 | 706.2, 740.1 | -3.57, 0.03 | 39.9 | 9.11 | 22.6 | 0.71 | (543376) 2014 BE70 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -98,8 +104,8 @@ The full known-object check belongs to session K. V is the value printed by the 
 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
-| 0 to 20 | 1 | 1 | 1 |
+| 0 to 20 | 3 | 3 | 3 |
 | 20 to 21 | 3 | 3 | 3 |
-| 21 to 21.5 | 5 | 5 | 5 |
-| 21.5 to 22 | 10 | 10 | 10 |
-| 22 to 22.5 | 20 | 11 | 7 |
+| 21 to 21.5 | 6 | 6 | 6 |
+| 21.5 to 22 | 12 | 12 | 12 |
+| 22 to 22.5 | 21 | 12 | 8 |
