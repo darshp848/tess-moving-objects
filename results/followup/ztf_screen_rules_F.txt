@@ -31,7 +31,7 @@ NOTE 15:47 UTC. IRSA answered only part of the requests from 15:39 on. Two thing
      S/N 4.84 at the predicted places (limit 5), highest of 300 shifted places 4.13. By the rule this is "not PASS", but the list was incomplete, so the run is void and is
      made again with the full list. Both numbers will be reported. Log kept in s_screen/invalid_s0034_1_3_1133_642_log.txt.
 
-16:27 UTC. First screen results: S34 1-3 slow (1133, 642), z 8.5, full list: first fit 59 images S/N 7.4; shells 13-25 (56 images, S/N 6.5, highest shifted place 3.3)
+16:25 UTC. First screen results: S34 1-3 slow (1133, 642), z 8.5, full list: first fit 59 images S/N 7.4; shells 13-25 (56 images, S/N 6.5, highest shifted place 3.3)
 and 25-45 (41 images, S/N 6.1, highest 4.1) PASS: "seen in ZTF". The run goes on through the seasons.
 Identity, calculation: of its three weak matches, 2026 GZ20 (11 MPC positions of 5 to 12 April 2026, station X05, 7-day arc) fits one orbit with the TESS track
 (MPC rms 0.068 alone, 0.080 joint; TESS within 9.0 arcsec; shifted-track controls fail); 2026 DU90 does not fit.
