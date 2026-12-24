@@ -2,9 +2,9 @@
 Two-body motion about the Sun; the size of that error is shown with known objects moved over the same 19 years."""
 import math, sys, time, urllib.parse, urllib.request, json
 import numpy as np
-S = r'C:\Users\darsh\AppData\Local\Temp\claude\s\946108942251\scratchpad'; src = open(S + r'\sky_check2.py', encoding='utf-8').read()
+S = '.'; src = open(S + '/sky_check2.py', encoding='utf-8').read()
 exec(src[:src.index('F = {(23, 1, 2)')]); a = src.index('import math, time'); exec(src[a:src.index('def narrow(q)')])
-D = elements(); O = json.load(open(S + r'\peak4_orbit.json')) if len(sys.argv) > 1 else None
+D = elements(); O = json.load(open(S + '/peak4_orbit.json')) if len(sys.argv) > 1 else None
 a, e, i, om, w, q, r0, ep = 39.19, .103, 16.802, 335.62, 122.95, 35.14, 35.34, 2458828.434
 if O:
     el = O.get('elements') or O.get('orbit', {}).get('elements') or {}; print('orbit file keys', list(O)[:14]); a, e, i, om, w = [el.get(k, v) for k, v in zip(('a', 'e', 'i', 'node', 'peri'), (a, e, i, om, w))]
