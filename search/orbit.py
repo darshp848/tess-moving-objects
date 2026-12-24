@@ -107,9 +107,12 @@ def zscore(F, Q, norm):
 
 
 def tile_norm(F, h):
-    """Mean, spread and least weight of the S/N in the tile, as the search used them."""
-    f = F.d / f'peaks_{F.mode}_fwd.json'; k = f"{int(h['x'])//256*256}_{int(h['y'])//256*256}"; J = json.load(open(f)) if f.exists() else {}
-    return (J[k]['mean'], J[k]['sd'], J[k]['dmin']) if k in J else (0., .8, 1.)
+    """Mean, spread at the speed of the hit, and least weight of the S/N in its tile, as the search used them."""
+    f = F.d / f'peaks_{F.mode}_fwd.json'; J = json.load(open(f)) if f.exists() else {}; x, y = (h['tx'], h['ty']) if 'tx' in h else [int(np.clip(h[c], 0, 2047)) // 256 * 256 for c in 'xy']; q = J.get(f'{x}_{y}')
+    if q is None: return 0., .8, 1.
+    sd = q['sd']
+    if np.ndim(sd): sd = float(np.interp(np.hypot(*geom.linear(F.t, hit_path(F, h), F.tref)), np.linspace(*F.cfg['rate'], len(sd)), sd))
+    return q['mean'], sd, q['dmin']
 
 
 def elements(X, V):

@@ -48,12 +48,18 @@ A peak in one sector stays "a peak". It becomes a "linked candidate" only with a
 - A pair that has finished its part takes part A from the last field to the first.
 - No fields outside this list.
 
+## Second-epoch runs for the two gate-field peaks (written 09:45 UTC, before loading them)
+Peak 1 = S19 1-1 (1840, 1507). Peak 2 = S19 1-2 (848, 803). Predictions from their orbit samples:
+- Peak 2: Sector 73 1-4 (74% of the allowed orbits) and Sector 59 1-1 (58%), expected S/N about 7 to 8.
+- Peak 1: Sector 48 1-3 (85 to 90%), expected S/N about 4.5. A miss there says nothing.
+Rule: the standard search runs on the whole CCD. All forward peaks with z >= 6.5 after cuts that lie in the region holding the central 99% of allowed orbits (position, and speed within 0.5 px/day of an allowed orbit there) go to a joint orbit fit of both sectors. The chance rate is measured with the reversed peaks of the same CCD and with forward peaks moved by 100 to 400 px. The result is a "linked candidate" only if the joint fit is acceptable (probability over 0.001, bound, flux ratio within a factor 1.6 of the prediction) and fewer than 0.05 chance links are expected.
+
 ## Slow range, 1 to 6 px/day
 The same code with 3 h bins, splines of 9 days, 16 components, 20 to 160 au (`mode slow`). It has its own reversed counts and its own list. It is a second pass after the fast range and does not hold it up. Same threshold until its gate counts say otherwise.
 
 ## Changes from version 1
 - Noise scale by speed, refinement at constant mean velocity, every grid peak over 6.0 refined, search edges widened to 5.6 and 18.4 px/day and 4.5 au: all from the G4 review, before any survey field.
-- Bins with wide tails in a block (more than 1% of filtered pixels beyond 4 sigma) are dropped there: scattered light at orbit ends put single bins of S/N 9 into tracks.
+- Bins with wide tails in a block (more than 1% of filtered pixels beyond 4 sigma, and more than 3 times the usual share of that block) are dropped there: scattered light at orbit ends put single bins of S/N 9 into tracks.
 - Cuts before removal of duplicates; tracks outside the range dropped; completeness from the final list (second outside review).
 - Splines 1 to 2 days: injections of V 20.5 (S/N at 6 to 10, 10 to 14, 14 to 18 px/day): S19 1-2 25.1, 32.7, 36.3 became 27.0, 32.5, 34.9; S23 1-2 25.1, 34.1, 37.8 became 32.5, 39.7, 41.4.
 - Sky positions: the SIP reference pixel was not moved with the trimmed columns (up to 4 px near the edges). Found by workers C and E.

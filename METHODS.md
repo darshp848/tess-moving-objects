@@ -2,10 +2,8 @@
 
 Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 
-## URGENT for the lead (10:00 UTC): bug in `search/clean.py` since bb33aae
-Dropped bins are set to zero weight **before** `g = median(v)` is taken. Where more than half of the bins of a block are dropped, `g` is about 0 and 30 to 47% of the stored values saturate at 127. In S19 1-2 this ruins 7 of 256 blocks and the tiles around them: tile noise 1.2 to 3.2 instead of 0.85, **95 distinct reversed peaks over 7.5 instead of 0** (highest 20), and injections of V 20.6 lost. Gate runs made with this version should be repeated.
-Quick fix (commit de25adb): `g = float(np.median(v[~bad])) if (~bad).any() else 1.`
-Cause of the many dropped bins: comet C/2017 T2 (V 13) crosses these blocks. It is masked only after the principal components were fitted to it. A second fix (mask before the fit) is being tested now.
+## Bug in the bin filter: fixed by the lead at 09:38
+`clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
@@ -49,11 +47,13 @@ Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e und
 - Fast objects of one field are spread over several CCDs, so **a missing second detection says little** unless the predicted CCD was searched.
 - Table: `methods/second_epoch.csv` (four best CCDs per field). Code: `methods/second_epoch.py`. Not included: brightness changes and searched area lost to masks.
 
-**Test 9, chance links between noise peaks** (written 09:50, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
+**Test 10, mask bright moving objects before the star fit** (written 09:45). Pixels within the mask radius of a known bright mover are replaced by values interpolated in time before splines and components are fitted, and still get zero weight afterwards. Keep it if S/N or noise tails improve in the blocks the comet crosses and nothing changes elsewhere (within 1%).
 
-**Test 6, negative-flux null** (written 09:35). Same cube as test 2, cleaned with your current version, searched forward and reversed, then again with the sign of the flux changed. Useful as a second null if its counts over 6.5 and 7 agree with the reversed counts within Poisson errors. If it gives more, it shows troughs left by star subtraction and is worth looking at; it never replaces the reversed count.
+**Test 9, chance links between noise peaks** (written 09:35, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
 
-**Test 7, injections the search was not built for** (written 09:35). S19 1-2, V 20.5 to 21.5 (clearly above the limit), 200 normal orbits, 150 moving west around the Sun, 150 with a radial speed of 0.6 to 1.0 of escape speed, 100 at 2.5 to 4.4 au from TESS. A class that is recovered 10 percentage points less often than the normal ones must be named as a limit in the report. PRF width (x 0.85, 1.15, 1.3) and rotation (0.3 and 0.8 mag peak to peak) are measured as S/N on the true track. A loss over 5% must be in the error of the completeness.
+**Test 6, negative-flux null** (written 09:26). Same cube as test 2, cleaned with your current version, searched forward and reversed, then again with the sign of the flux changed. Useful as a second null if its counts over 6.5 and 7 agree with the reversed counts within Poisson errors. If it gives more, it shows troughs left by star subtraction and is worth looking at; it never replaces the reversed count.
+
+**Test 7, injections the search was not built for** (written 09:26). S19 1-2, V 20.5 to 21.5 (clearly above the limit), 200 normal orbits, 150 moving west around the Sun, 150 with a radial speed of 0.6 to 1.0 of escape speed, 100 at 2.5 to 4.4 au from TESS. A class that is recovered 10 percentage points less often than the normal ones must be named as a limit in the report. PRF width (x 0.85, 1.15, 1.3) and rotation (0.3 and 0.8 mag peak to peak) are measured as S/N on the true track. A loss over 5% must be in the error of the completeness.
 
 ## 5. Faster grid search
 The sums were limited by memory, not arithmetic. Three changes, no change in what is computed:
