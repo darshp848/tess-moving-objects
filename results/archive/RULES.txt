@@ -401,3 +401,7 @@ RESULT A11 (18:38:19 UTC): 42 nights count, S/N 30.6 at the predicted places whe
   The two-image set of 2025-10-01 is too bright (7.8, expected 2.0) and off by 1.5"; it stays in by the rule. Without it 41 nights, 30.1 (26.0 expected). Steps: 2023 to 2026 at places from earlier nights only, 20 nights, 21.1 (18.1 expected), 20 of 20.
   2026-02-13 not read (clock). 2025-11-11 program error, a bright star at the place.
 INDEPENDENT CHECK, round 3 (18:38:19 UTC): own code, own rule written at 18:27:30 UTC. A11 S/N 12.3 from 6 nights, A14 12.4 from 10 nights, no shifted set of 20,000 as high. Both pass. check_css/ROUND3.md.
+CORRECTION, shifted sets (18:39:14 UTC): css_report.py drops a shifted place when one single night has no value there. So its counts rest on 281 to 695 places, not on all 1000, and the words "0 of 281 for A11 ... has since dropped out because later nights have no value there" describe a fault of the count, not a result. css_shift_all.py skips the night, not the place. Out of 1000 sets as high as the object, and the highest:
+  S17 object 0 (5.9), peak 4 0 (3.0), peak 3 0 (7.5), A14 0 (22.5), A13 0 (11.7), A11 1 (49.6), A5 1 (164.6).
+  Without places where one night holds more than 15 sigma (after the fact): 0 for all seven, highest 3.6, 3.0, 3.4, 3.2, 3.0, 3.4, 3.5.
+  So by the letter of the rule A11 and A5 fail the clause "no shifted set as high"; the sets come from bright sources on one night each (2021-12-01 and 2020-01-27). The S/N values do not change.

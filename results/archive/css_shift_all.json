@@ -1,0 +1,86 @@
+[
+{
+"object": "s17",
+"nights": 43,
+"sn": 24.75,
+"sets": 1000,
+"as_high": 0,
+"highest": 5.9,
+"sets_without_bright": 972,
+"as_high_without": 0,
+"highest_without": 3.6,
+"scatter": 1.09
+},
+{
+"object": "p4",
+"nights": 24,
+"sn": 16.66,
+"sets": 1000,
+"as_high": 0,
+"highest": 3.0,
+"sets_without_bright": 1000,
+"as_high_without": 0,
+"highest_without": 3.0,
+"scatter": 1.01
+},
+{
+"object": "peak3",
+"nights": 49,
+"sn": 27.78,
+"sets": 1000,
+"as_high": 0,
+"highest": 7.5,
+"sets_without_bright": 989,
+"as_high_without": 0,
+"highest_without": 3.4,
+"scatter": 0.99
+},
+{
+"object": "a14",
+"nights": 42,
+"sn": 22.88,
+"sets": 1000,
+"as_high": 0,
+"highest": 22.5,
+"sets_without_bright": 995,
+"as_high_without": 0,
+"highest_without": 3.2,
+"scatter": 1.02
+},
+{
+"object": "a11",
+"nights": 42,
+"sn": 30.58,
+"sets": 1000,
+"as_high": 1,
+"highest": 49.6,
+"sets_without_bright": 991,
+"as_high_without": 0,
+"highest_without": 3.4,
+"scatter": 1.03
+},
+{
+"object": "a13",
+"nights": 36,
+"sn": 17.18,
+"sets": 1000,
+"as_high": 0,
+"highest": 11.7,
+"sets_without_bright": 973,
+"as_high_without": 0,
+"highest_without": 3.0,
+"scatter": 1.03
+},
+{
+"object": "a5",
+"nights": 29,
+"sn": 22.86,
+"sets": 1000,
+"as_high": 1,
+"highest": 164.6,
+"sets_without_bright": 991,
+"as_high_without": 0,
+"highest_without": 3.5,
+"scatter": 1.0
+}
+]

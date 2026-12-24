@@ -1,6 +1,6 @@
 # Archive hunt: nights that show each object alone
 
-Session A, branch `archive-hunt`, 24 December 2026, written 18:38 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
+Session A, branch `archive-hunt`, 24 December 2026, written 18:39 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
 In `FINDINGS.md` on `main` these are A2 (S17 object), A3 (peak 4) and A1 (peak 3).
 All measurements and checks here were made by AI agents. No astronomer has reviewed them.
 
@@ -13,6 +13,8 @@ All measurements and checks here were made by AI agents. No astronomer has revie
 
 No image of peak 4 from a larger telescope was found in any archive that could be asked.
 
+**Extra, outside the task:** the same Mt Lemmon archive also shows A11, A13, A14 and A5 at their predicted places (sums S/N 17 to 31). See "Extra" below. A second code agrees for A11 and A14; the other two rest on one code.
+
 | Object | Fitted | chi2 / numbers | a (au) | e | tilt (deg) | Distance from the Sun |
 |---|---|---|---|---|---|---|
 | S17 object | 33 nights | 64.9 / 66 | 33.280 | 0.364 | 38.72 | 23.5 au in 2019, 26.2 au now |
@@ -24,6 +26,7 @@ The rule was pushed first (`RULES.txt`, 15:55 UTC), then tested on five known di
 - **S17 object**: 43 usable nights. The light at the exact predicted places, added without any search, gives **S/N 24.8** where 26.3 is expected (0.94 ± 0.04 of the expected brightness; 43 of 43 nights positive). Of 545 shifted sets, none do as well (highest 5.2). **6 nights pass alone:** 2020-10-23 (S/N 6.9), 2020-11-11 (S/N 5.3), 2021-09-16 (S/N 5.3), 2022-01-06 (S/N 5.6), 2023-09-16 (S/N 6.3), 2023-12-04 (S/N 5.4).
 - **Peak 4**: 24 usable nights. The light at the exact predicted places, added without any search, gives **S/N 16.7** where 14.6 is expected (1.15 ± 0.07 of the expected brightness; 24 of 24 nights positive). Of 664 shifted sets, none do as well (highest 3.0). **3 nights pass alone:** 2023-09-22 (S/N 5.2), 2024-10-25 (S/N 5.4), 2024-11-12 (S/N 5.3).
 - **Peak 3**: 49 usable nights. The light at the exact predicted places, added without any search, gives **S/N 27.8** where 24.9 is expected (1.12 ± 0.04 of the expected brightness; 49 of 49 nights positive). Of 691 shifted sets, none do as well (highest 7.5). **11 nights pass alone:** 2020-01-04 (S/N 5.7), 2020-04-19 (S/N 7.6), 2020-05-18 (S/N 7.0), 2020-06-13 (S/N 5.7), 2020-12-23 (S/N 5.1), 2021-03-11 (S/N 5.7), 2021-04-05 (S/N 6.8), 2021-04-18 (S/N 6.3), 2021-06-01 (S/N 5.0), 2025-01-02 (S/N 5.7), 2026-04-12 (S/N 5.3).
+- **Shifted sets counted again at the end** (`css_shift_all.py`; the first count dropped every place that had no value on one night): of 1000 sets none is as high for any of the three. The highest is 5.9 for the S17 object, 3.0 for peak 4 and 7.5 for peak 3.
 - Tables with every night: at the end of the three pages in `results/followup/`.
 - **Known objects first:** outside December 2023 all 6 nights with an expected S/N of 4.5 or more reached S/N 5; 4 of 6 met every condition.
 - **Independent check, S17 object and peak 4** (an agent with its own code and its own rule, written before it measured; `results/archive/check_css/CHECK.md`). Added at the exact places: S17 object S/N 19.9 from 19 nights (21.8 expected); peak 4 S/N 13.5 from the 11 nights with no star near (11.8 expected), 14.0 from all 17 (14.3 expected). None of 20,000 shifted sets does as well. Of our nine single nights it measured seven: six reach S/N 5 there too (5.2 to 6.7), peak 4 on 2023-09-22 reaches 4.3 (5.2 here). Its own rule also asks for the right brightness: there S17 2020-11-11 is 2.4 sigma too faint and peak 4 on 2024-11-12 2.3 sigma too bright. It did not measure S17 2022-01-06 and 2023-09-16. For peak 4 the motion inside a night shows only weakly (S/N 14.2 along the motion, 13.8 without).
@@ -120,14 +123,14 @@ Not part of this session's task. Time was left, and the advice of 17:55 UTC on `
 
 | Object | Nights measured (counted) | S/N of the sum (expected) | Share of the expected light | Nights with positive light | Shifted sets as high; the same without places on bright sources, and the highest | Nights that pass alone |
 |---|---|---|---|---|---|---|
-| A14 | 44 (42) | 22.9 (24.1) | 0.95 ± 0.04 | 41 of 42 | 0 of 313; 0, highest 2.5 | 8: 2021-01-14, 2021-11-03, 2021-11-13, 2022-02-20, 2023-02-10, 2023-04-10, 2026-02-25, 2026-05-10 |
-| A11 | 51 (42) | 30.6 (26.1) | 1.17 ± 0.04 | 42 of 42 | 0 of 281; 0, highest 3.2 | 16: 2020-01-20, 2021-01-12, 2021-09-15, 2021-10-17, 2021-11-05, 2021-11-28, 2022-01-04, 2022-12-16, 2023-11-03, 2023-12-03, 2023-12-13, 2024-09-05, 2024-09-08, 2024-09-27, 2024-09-30, 2024-10-26 |
-| A13 | 40 (36) | 17.2 (19.5) | 0.88 ± 0.05 | 36 of 36 | 0 of 600; 0, highest 3.0 | 3: 2020-12-19, 2021-02-15, 2024-03-12 |
-| A5 | 39 (29) | 22.9 (21.8) | 1.05 ± 0.05 | 29 of 29 | 1 of 672; 0, highest 3.5 | 9: 2020-01-27, 2020-02-01, 2020-02-16, 2020-10-16, 2020-11-16, 2021-12-02, 2022-11-19, 2023-02-12, 2024-04-12 |
-| A21 | 3 (1) | 1.3 (3.9) | 0.33 ± 0.25 | 1 of 1 | 46 of 700; 46, highest 2.7 | 0 |
+| A14 | 44 (42) | 22.9 (24.1) | 0.95 ± 0.04 | 41 of 42 | 0 of 1000; 0, highest 3.2 | 8: 2021-01-14, 2021-11-03, 2021-11-13, 2022-02-20, 2023-02-10, 2023-04-10, 2026-02-25, 2026-05-10 |
+| A11 | 51 (42) | 30.6 (26.1) | 1.17 ± 0.04 | 42 of 42 | 1 of 1000; 0, highest 3.4 | 16: 2020-01-20, 2021-01-12, 2021-09-15, 2021-10-17, 2021-11-05, 2021-11-28, 2022-01-04, 2022-12-16, 2023-11-03, 2023-12-03, 2023-12-13, 2024-09-05, 2024-09-08, 2024-09-27, 2024-09-30, 2024-10-26 |
+| A13 | 40 (36) | 17.2 (19.5) | 0.88 ± 0.05 | 36 of 36 | 0 of 1000; 0, highest 3.0 | 3: 2020-12-19, 2021-02-15, 2024-03-12 |
+| A5 | 39 (29) | 22.9 (21.8) | 1.05 ± 0.05 | 29 of 29 | 1 of 1000; 0, highest 3.5 | 9: 2020-01-27, 2020-02-01, 2020-02-16, 2020-10-16, 2020-11-16, 2021-12-02, 2022-11-19, 2023-02-12, 2024-04-12 |
+| A21 | 3 (1) | 1.3 (3.9) | 0.33 ± 0.25 | 1 of 1 | 46 of 700 | 0 |
 
 - **What the sum means:** the light at the places predicted by the orbit, added without any search. "Expected" is what the depth of the images and the known brightness give.
-- **By the letter of the rule** ("no shifted set as high") an object fails if one shifted place falls on a bright source on a single night. That happens, so both counts are given. The second one leaves out shifted places on which one night holds more than 15 sigma. This was chosen after the fact.
+- **By the letter of the rule** ("no shifted set as high") an object fails if one shifted place falls on a bright source on a single night. That happens for A11 (2021-12-01) and A5 (2020-01-27), so by the letter these two fail that clause. Both counts are given. The second one leaves out shifted places on which one night holds more than 15 sigma. This was chosen after the fact.
 - **A11: the orbit of `survey-e` drifts.** By January 2026 its place is about 3.5" too far west. The orbits fitted here in steps (`a11_orbit_step2.json`, `a11_orbit_step3.json`) were pushed before the nights they predict. Use the newest one for any later search.
 - **A11 at the Bok telescope, 23 January 2025:** S/N 7.0 in four images of 30 s, 0.27" from the predicted place. Not counted, because the peak was seen before this place was made and no other Bok night shows the field.
 - **Independent check of A11 and A14** (an agent, own code, own rule before its pixels, nights chosen without knowing our results; `results/archive/check_css/ROUND3.md`): A11 S/N 12.3 from 6 nights (11.0 expected), A14 S/N 12.4 from 10 nights (13.4 expected), light positive on every night, none of 20,000 shifted sets as high. For A14 the motion inside the nights is shown at about 4.6 sigma, for A11 not (1.8). It used our orbit program for the places.
@@ -145,7 +148,7 @@ Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` a
 - The level of trust is for the lead to decide, not for this session.
 
 **The extra objects:**
-- **FINDINGS, A11, "One TESS sector only" and the ground part.** Can add: "42 Mt Lemmon nights of 2020 to 2026, which played no part in its first orbit, added at the predicted places, give S/N 30.6 where 26.1 is expected; the light is positive on 42 of 42 nights, and 16 pass alone. A second code on fewer nights agrees (S/N 12.3 from 6 nights)." The two further TESS sectors of A11 are the result of branch `refloor`, not of this session.
+- **FINDINGS, A11, "One TESS sector only" and the ground part.** Can add: "42 Mt Lemmon nights of 2020 to 2026, which played no part in its first orbit, added at the predicted places (from 2023 on predicted from the earlier of these nights), give S/N 30.6 where 26.1 is expected (30.1 where 26.0 is expected without one set of images that is too bright); the light is positive on 42 of 42 nights, and 16 pass alone. A second code on fewer nights agrees (S/N 12.3 from 6 nights)." The two further TESS sectors of A11 are the result of branch `refloor`, not of this session.
 - **FINDINGS, A14.** Can add: "42 Mt Lemmon nights of 2020 to 2026, which played no part in its orbit, added at the predicted places, give S/N 22.9 where 24.1 is expected; the light is positive on 41 of 42 nights, and 8 pass alone. A second code on fewer nights agrees (S/N 12.4 from 10 nights)."
 - **FINDINGS, A13.** Can add: "36 Mt Lemmon nights of 2020 to 2026, which played no part in its orbit, added at the predicted places, give S/N 17.2 where 19.5 is expected; the light is positive on 36 of 36 nights, and 3 pass alone. One session, one program, not checked by a second."
 - **FINDINGS, A5.** Can add: "29 Mt Lemmon nights of 2019 to 2024, which played no part in its orbit, added at the predicted places, give S/N 22.9 where 21.8 is expected; the light is positive on 29 of 29 nights, and 9 pass alone. One session, one program, not checked by a second."
@@ -165,6 +168,10 @@ Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` a
 - SkyBoT sometimes answers "nothing" or names a wrong object. One such answer put 2022 UD86 130" from the S17 object on 2018-10-13; JPL has it 60 deg away. All nights were asked again with a circle wide enough to always hold known asteroids.
 - One entry in `RULES.txt` about the CFHT images had a wrong time. It is corrected there.
 - The first run of the star match failed for eight Las Cumbres frames (see above).
+
+- The first count of shifted sets dropped every shifted place that had no value on one single night, so it rested on 281 to 695 places instead of 1000. Counted again, the three objects still have none as high.
+- The date fix for Mt Lemmon images skipped the 1.0 m telescope beside the main one. Two nights of A11 were first read one day off; the header clock showed it.
+- The A11 places of 2023 to 2026 would have been 1" to 3" off with the first orbit. The growing offset in the nights already read showed it, and the later places were made again before those nights were read.
 
 ## The positions
 RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 sigma. "Holds": passes in every check of this session. "Threshold": passes the rule, but another measurement puts it just below, or it passes a cut narrowly. "Weak": one-night ZTF stack, chosen as the best of many nights. "One code": measured only with this session's program. "Holds (changed rule)": S/N 5 or more in two codes, but it passes only with the change of the rule made after its first reading.
