@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 14:53 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 14:54 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -76,7 +76,7 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | MATCH C/2005 L3 (McNaught) | not run |
 | 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | nothing | not run |
 | 0011_1_4 | fast | 973.4 | 1831.6 | 1610.34 | 13.17 | 1.42 | 15.7 | 27.0 | nothing | not run |
-| 0018_1_3 | slow | 867.1 | 1973.5 | 1802.86 | -4.02 | -0.11 | 32.5 | 9.6 | REPORTED GCT0287, REPORTED GCT0301 | not run |
+| 0018_1_3 | slow | 867.1 | 1973.5 | 1802.86 | -4.02 | -0.11 | 32.5 | 9.6 | REPORTED GCT0287, REPORTED GCT0301 | 6.5 yes |
 | 0001_1_3 | fast | 676.8 | 1697.3 | 1339.25 | 15.97 | 5.76 | 6.0 | 9.1 | nothing | not run |
 | 0039_1_4 | fast | 1292.0 | 144.1 | 2375.75 | 9.16 | -0.85 | 11.8 | 8.3 | nothing | not run |
 | 0032_1_3 | fast | 1044.5 | 562.7 | 2187.24 | 7.86 | 0.18 | 27.9 | 9.5 | CROSS (201) Penelope | not run |
