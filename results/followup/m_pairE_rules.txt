@@ -41,3 +41,15 @@ Entry 24 December 2026, 17:04 UTC, before the region of A was looked at (only st
 - Pixel flags of the pipeline: 1, 2, 3, 4 and 8 (bad, saturated, bleed, streak) are masked. 5 (cosmic ray), 6 (low weight) and 7 (seen in one exposure of a set) are kept, because a moving object can carry 5 or 7;
   a source on flag 5 must have a fitted width of at least 0.8 times that of stars.
 - "Deep enough" for an image of another band uses g - r 0.6, r - i 0.2, r - z 0.3.
+
+Entry 24 December 2026, 17:15 UTC, after A and C were looked at (B, D, E still loading). Results so far: A no pass: all 22 sources in the region are fixed sources, seen on other nights.
+Artificial stars of i 20.5 to 21.5 in that region: 72 to 76% recovered, so 80% is not reached (two bright stars and faint galaxies in the region). C no pass; its limit is z 22.1, short of the z 22.2 asked, so C does not count.
+Known asteroids 674675 (V 21.8) and 745321 (V 22.0) in A were found by the same code at S/N 14.7 and 10.0, within 0.5" of the JPL place.
+Two additions, written before doing them. They do not change the rule above.
+ 1. Difference test for A, to reach the part hidden by fixed sources: the i images of 11 October 2017 (limits i 23.4) are matched to A and subtracted. Pass: S/N >= 5 in the difference inside the region, i 20.0 to 22.0,
+    width 0.7 to 1.4 of the stars, not within 1.5" of a star brighter than i 18 (residue), and at most 2 of 50 shifted regions pass. Artificial stars are put into A before the subtraction.
+ 2. The Sector 28 peak ALONE. The two peaks may be two different objects. All bound orbits of the S28 track alone (TESS errors 5" and 0.5"/day, 12 to 80 au) put it in A on a strip about 55' long and 3.7' wide
+    (middle RA 319.339 Dec -39.774; along the strip -1926" to +1411"). A source counts as a lead if it is within 15" of one of 3000 such orbits, S/N >= 5, i 20.2 to 22.0, width 0.7 to 1.25 of the stars
+    (main-belt asteroids move about 1" in 90 s and are a little wider), has no DR10 catalog source within 1", and is absent (S/N < 3.5) in at least 2 deep images of other nights.
+    About one unknown asteroid may pass by chance, so a lead alone means nothing. For each lead one orbit is fitted (TESS track and place) and its places in B, C, D, E are written down before looking there.
+    It becomes a "linked candidate" only if a second night passes the old rule on that orbit.
