@@ -7,7 +7,7 @@
 - **Switch:** `TESS_FAST=1` in front of the usual command. Without it the old code runs. `TESS_FAST=load,clean,search,depth,report,ahead` picks parts.
 - **Overlap:** add `next=SECTOR,CAM,CCD` to the command and that field loads while this one is computed. Or put fields in a text file: `TESS_FAST=1 python -m search.chain QUEUE.txt PART`. Add `slow` for the slow range alone (about one minute of computing). The queue was tried with three lines, one of them a field that does not exist: it was tried twice, passed over and named at the end.
 - **Same results:** both test fields pass every point of the pass line below.
-- **Connections:** my task allowed 4 to one host, so the new loader uses 4. `TESS_CONN=8` gives the old number, which `CLAUDE.md` allows. I have not run it with 8. For sectors from 27 on it should matter, because the load is then the slowest part.
+- **Connections:** my task allowed 4 to one host, so the new loader uses 4. `TESS_CONN=8` gives the old number, which `CLAUDE.md` allows. I have not run it with 8. (My runs of the unchanged code used its own 8, over the limit in my task. The list of known objects asks JPL with 6 at a time, old and new.) For sectors from 27 on it should matter, because the load is then the slowest part.
 - **Memory:** at most 7.6 GB in use, with the next field loading. Do not run a second heavy job beside it.
 - **Suggestion for the `PROTOCOL.md` entry:** "From field X on, run with `TESS_FAST=1`. Peak lists agree with the old code to 0.0001 in z on S22 1-4 and S19 1-2, so old and new fields stay comparable and none is run again."
 
