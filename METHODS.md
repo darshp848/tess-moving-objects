@@ -259,7 +259,7 @@ Frozen procedure of test 28, list of objects pushed first. The region comes from
 | 2006 UX184, fast | S19, 9.9 | 32, 15 | 5.6, 7.0 | 0.27 | 17" | 3.8, 21.9 | not found |
 
 - 2026 XE3: its catalogue orbit rests on 33 observations of 2025 and 2026. Stacked on that orbit's motion there is one source of S/N 9.4, 7 arcsec west of the listed place. So the stack found the object, and the orbit is off six years earlier. By the written rule it is not "right".
-- **My rule cannot be decided as written:** it spoke of objects with 40 images or more, and none of the ten has that many. What the table does show: an object of r 21.9 or brighter with 12 images or more was found in 5 of 5 slow cases (6 of 6 with 2026 XE3). So a slow peak that should be of r 21.9 or brighter and is not seen in 70 images is very probably false; the two "false" verdicts of test 28 stand on that and on their own injected sources.
+- **My rule cannot be decided as written:** it spoke of objects with 40 images or more, and none of the ten has that many. What the table does show: slow objects of r 21.9 or brighter with 12 images or more were found in 4 of 4 cases, and Chaos (r 20.8) with only 4 images. So a slow peak that should be of r 21.9 or brighter and is not seen in 70 images is very probably false; the two "false" verdicts of test 28 stand on that and on their own injected sources.
 - A fast object has a large region (200 arcsec here) and many trial tracks. For fast one-sector peaks a missing ZTF signal says little, unless r is under about 21.5.
 
 ## 34. False links
