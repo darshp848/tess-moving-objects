@@ -187,3 +187,6 @@ The owner said yes to a report once it is checked, and will see the exact text f
 - Yours: the June 2025 chip, `peak3_final.json`, verdicts, and the report.
 
 **Correction, S11 1-4 fast z 27.0:** you took it at 12:33, so it stays with you. Session G starts with the three slow peaks of S13 1-3. A two-body check of JPL's 4,099 comets and 11,699 orbits that reach 6 au finds nothing at RA 211.267 Dec -30.087, JD 2458610.34 with that motion: the nearest comet of similar speed is 6.5 deg away. 2013 AZ60 and 2012 GM12 come out where they should. Astra is looking at ordinary explanations for this one and the Sector 2 source; its answer follows here.
+
+## Three more sessions, about 12:50 UTC (`tasks/more2.md` on `main`)
+M and N (`survey-m`, `survey-n`) start in the middle of the free fields of parts B and C. A (`archive-hunt`) looks for single nights that show peak 4 and the S17 object alone, and for more nights of peak 3 outside DECam and CFHT. Workers B to E: from now on read the claims of all survey branches before you take a field.
