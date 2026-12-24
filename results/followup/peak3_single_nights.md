@@ -98,7 +98,7 @@ Images of the Catalina Sky Survey (1.5 m telescope G96, no filter, four images o
 - With the 3 usable nights of the Bok 2.3 m and Spacewatch 0.9 m telescopes: 52 nights, S/N 35.6 where 30.1 is expected, 52 of 52 positive.
 - **The Mt Lemmon nights that do not pass alone:** 38 nights, S/N **20.4** where 20.2 is expected, 1.01 ± 0.05 of the expected light, 38 of 38 positive; 0 of 691 shifted sets do as well, highest 9.8, scatter 1.03.
 - The object was measured on 68 nights. 16 of them do not count: 10 time label not proven, 2 a star too close, 4 fixed light at the place.
-- Not measured: 2022-06-06 (fewer than 4 images of other nights); 2023-05-13 (program error ValueError('All-NaN slice encountered')); 2025-03-22 (fewer than 4 images of other nights).
+- Not measured: 2022-06-06 (fewer than 4 images of other nights); 2023-05-13 (a star of G 9.2 stands 11" away, no usable pixel at the place); 2025-03-22 (fewer than 4 images of other nights).
 
 **Nights that pass alone** (S/N 5 or more within the small search circle, and all other cuts):
 
@@ -122,5 +122,5 @@ All nights: S/N / expected S/N. Star: a star is too close or fixed light is ther
 
 Errors hold the fit error and a floor of 0.2" (1 sigma, each axis). The floor was set after the fact: with it the scatter around the orbits is as expected for all three objects.
 
-The archive list gives some months a time that is wrong by one day. The right time (header keyword MJD) was used, and proven with known asteroids (`RULES.txt`, changes 2 and 3 and the correction).
+The archive list gives some months a time that is wrong by one day. The right time (header keyword MJD) was used, and proven with known asteroids (`RULES.txt`, changes 2 and 3 and the correction). On every Mt Lemmon and Bok night the time used equals the header time to 0.1 s, and the sidereal time in the header agrees (`css_header_clock.json`). So nights called "time not proven" most likely have the right time too; the rule asks for asteroids, so they are not counted.
 <!-- css end -->
