@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## Summary for `REPORT.md` (state 16:40 UTC; entries below hold the numbers)
+## Summary for `REPORT.md` (state 17:40 UTC; entries below hold the numbers)
 | Item | Verdict of the review | Word to use |
 |---|---|---|
 | Sector 2 offset of 12.5 arcsec | Not a light-time or time-stamp mistake in anyone's code. With my own code it is 11 arcsec and on the sky. TESS sees five times more light than ZTF finds in a point | moving source, probably not point-like |
@@ -16,6 +16,8 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | S13 1-3 p3 | Real on five nights (2022 nights weaker); very probably Han et al.'s Candidate-3 | confirmed from the ground; already reported as a candidate by others (very probably) |
 | S7 1-4 (783.8, 1741.8) | Ten images on six nights re-measured blind, one ground-only orbit that lands 0.4 px from the TESS peak; not TNO-8 | confirmed from the ground |
 | S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
+| S1 1-2 (z 33.1) and S29 1-1 (z 30.2), fast range | Bright, steady, no known object in the MPC orbit file or JPL's service; the six TESS places fit one orbit; DECam search: no decision; one 2019 image leans against the one-body orbit | two peaks (a third TESS sector is being tested) |
+| Whole survey, fast range | 195 forward peaks without a known object at z >= 7.5 in 120 fields; about 140 +- 53 expected false from shuffled data; false class reaches about z 14 | a fast peak below about z 14 is no evidence without a second sector or ground images |
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; 13 single-image positions of our own on CFHT nights of 2008 and 2009 (rule first); seven unlinked positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others in 2025-26; a Centaur orbit |
@@ -237,3 +239,11 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 The lead's own measurement of the same image gave S/N 4.7 and the same verdict (commit e3ed800), found separately.
 **Follows.** The final positions and times can be used as they are. "Confirmed from the ground" stands for peak 3. Small points for the lead: two predicted places for the 2025 image differ by 0.1 arcsec (note and final file); the 2024 i magnitude is 0.3 to 0.4 brighter than 2021 in both sets; `peak3_final.json` carries observer names from the image headers, which should not go into a report file; file-name times of the 2017 images are 1.6 to 4.1 minutes after the start and must not be used.
 **Not checked.** Colour terms (below 0.015 arcsec), the two CFHT stacks, known-object lists, independent photometry (same reference catalogue as the lead). The archive host astroarchive.noirlab.edu does not answer from here, so the 2025 pixels came from the lead's committed copy.
+
+## What this review did not do (overall)
+- No astronomer has looked at any of it. All reviewers were AI agents; where two of them measured the same pixels, that checks the measuring, not the sky.
+- TESS cubes of the survey were not re-run except S7 1-4, S2 1-3 and S7 1-3 (reversed-count tests) and my own strips of Sectors 2, 43 and 44. The z values of peaks 2, 3, 4 and S17 were taken as given.
+- Known-object checks by this review used JPL's identification service, the MPC orbit file and unlinked-observation file of 24 December 2026, and the lists quoted in the repository. Embargoed lists and recent circulars were not read.
+- The archive host astroarchive.noirlab.edu does not answer from this machine; nothing was done to get around it. Images that only it holds (DECam 2017, 2023 to 2025 on several tracks) were not tested.
+- The S11 1-4 object was left to the separate session on `fable-s11`, as the note of 14:16 asked.
+- Nothing was sent to anyone by this session.
