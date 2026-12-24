@@ -5,7 +5,7 @@ for x, y in (('A14', '2009'), ('A14', '2018'), ('A11', '2014'), ('A32', '2021'),
     q = S.read(f'{sys.argv[1]}/{x}.json'); f0 = q.fit(); g = np.array([u.startswith(y) for u in q.utc]); out = []
     for r in (1, 3, 10, 30, 100):
         L = []
-        for th in np.arange(0, 180, 15):
+        for th in np.arange(0, 360, 30):
             c = np.cos(np.radians(q.de)); a = np.radians(th); s = S.Obj(q.utc, q.stn, q.ra + g * r * np.cos(a) / 3600 / c, q.de + g * r * np.sin(a) / 3600, q.sr, q.sd); f = s.fit(start=f0[0]); e = s.el(f[0]); L.append((f[1] - f0[1], th, e['a'], e['e']))
-        m = min(L); out.append(f'{r}": best +{m[0]:.1f} (a {m[2]:.1f}, e {m[3]:.2f}), median +{np.median([l[0] for l in L]):.0f}')
+        m = min(L); out.append(f'{r}": best {m[0]:+.1f} (a {m[2]:.1f}, e {m[3]:.2f}), median {np.median([l[0] for l in L]):+.1f}, worst {max(L)[0]:+.1f}')
     print(x, y, 'chi-square rise when the group is moved by', ' | '.join(out), flush=True)

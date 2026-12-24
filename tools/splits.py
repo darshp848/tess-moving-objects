@@ -338,7 +338,7 @@ def text(R, name):
         if q['rival'][0] == 'c': continue
         if q['rival'] in seen: continue
         seen.add(q['rival']); t.append(f"- {q['rival']} ({q['which']}): {q['better_by_BIC']:+.1f}" + (f", {q['seconds']} s" if 'seconds' in q else '') + (f", {q['offset_arcsec']} arcsec" if 'offset_arcsec' in q else ''))
-    t += ['', 'Groups of nights (60 days or more apart). How far could a whole group lie elsewhere, and one orbit would still fit within 3 sigma?', '', '| Group | nights | worst direction, arcsec | best direction, arcsec |', '|---|---|---|---|'] + [f"| {q['group']} | {q['nights']} | {nt(q['could_shift_3sigma'])} | {nt(q['across'])} |" for q in R['groups'] if q['could_shift_3sigma'] is not None]
+    t += ['', 'Groups of nights (60 days or more apart). How far could a whole group lie elsewhere, and one orbit would still fit within 3 sigma? This is about the place alone: the motion inside a group is a separate test, not shown here. Counted from the best fitting shift, not from the measured place.', '', '| Group | nights | worst direction, arcsec | best direction, arcsec |', '|---|---|---|---|'] + [f"| {q['group']} | {q['nights']} | {nt(q['could_shift_3sigma'])} | {nt(q['across'])} |" for q in R['groups'] if q['could_shift_3sigma'] is not None]
     if R['weakly_tested_nights']: t += ['', f"Weakly tested nights (a wrong source up to 5 arcsec off, or farther, would not be flagged): {', '.join(R['weakly_tested_nights'])}."]
     return '\n'.join(t) + '\n'
 

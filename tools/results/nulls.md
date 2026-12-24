@@ -2,7 +2,7 @@
 
 24 December 2026. AI session, no astronomer has checked this. **Tests 1 and 2 pass. Test 3 fails: for A1, A23 and A25 it adds nothing to the reversed search.**
 
-The tool draws 4,000 random orbits from the search list within 100 pixels. Orbits near the claim, a known object or another strong peak are dropped. "Raw" sums each orbit as it is. "Best" first maximises each orbit over 9 x 9 pixels and one step in speed and distance, as the search does (2,000 drawn, 1,929 to 1,994 left).
+The tool draws 4,000 random orbits from the search list within 100 pixels. Orbits near the claim, a known object or another strong peak are dropped. "Raw" sums each orbit as it is. "Best" first maximises each orbit over 9 x 9 pixels and one step in speed and distance, in the way a found peak is refined (2,000 drawn, 1,929 to 1,994 left).
 
 | Test | Result | Limit | |
 |---|---|---|---|
@@ -28,6 +28,8 @@ Units: 1.00 is the noise unit the search uses now. No wrong orbit was as high as
 
 **Main limit.** A low chance does not mean a real object. Four false reversed peaks that fail the cuts were put in as claims (chosen after a look). Two got the lowest chance too, one of them with S/N 12.2. The search picks the highest of very many orbits; this tool does not count that. The reversed search does.
 What it can show: around the two false peaks in S1 the noise is 1.7 to 1.8 units, around the highest reversed peak of A25's strip 1.23. The present code already has a local noise scaling (`rough`).
+
+**Named by a reviewer.** The search tries every orbit of its list at each pixel, this tool only 27 neighbours, so its "best" values (5.2 to 6.0) are lower than those of the reversed search (about 7) and its chances are too low. Test 1 and 2 could hardly fail. By the raw chance all four false peaks passed. The noise unit here leaves out `rough`, the local scaling of the search: for A25 in S1 that gives 1.19, this tool 0.98.
 
 **Doubts.** Test 1 is easy: empty places are drawn like the wrong orbits. The 200 places lie in 10 areas of five strips, and each area shares one list, so they are not independent. After two areas the list was made longer (4,500 to 5,400), because fewer than 2,000 orbits were left per place; all areas were then run with the longer list. The first two gave 0 of 40 both times.
 **Not tested:** full chips, planted objects, the chance of the links between sectors, the fast range except two known objects, A25 in the fast range.

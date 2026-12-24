@@ -9,7 +9,7 @@ Written anew for moving objects; it needs the packages search/ and methods/ of b
 Two chances are given, each like for like:
  raw    one fixed random orbit against the claim. The claim was maximised, so this one flatters the claim. Its use is the scatter.
  best   every random orbit is first maximised over the neighbourhood a blind peak is maximised over (9 x 9 px, one grid step in
-        velocity and distance, then the same pattern search as search.stack.refine). The claim goes through the same function.
+        velocity and distance; the blind search itself tries far more orbits, so this chance is too low; then the same pattern search as search.stack.refine). The claim goes through the same function.
 Neither counts that the blind search looked at the whole chip: a low chance here does not replace the reversed search.
 """
 import json, sys, numpy as np

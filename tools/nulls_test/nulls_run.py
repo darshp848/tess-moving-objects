@@ -1,11 +1,11 @@
 """Tests 1 to 3 of nulls.py. Waits for strips; resumable through nulls.json."""
 import nulls, json, time, sys, os, subprocess, numpy as np
 from pathlib import Path
-OUT=Path('/home/user/tess-moving-objects/tools/results'); part=sys.argv[1]; fo=OUT/f'nulls_{part}.json'
+OUT=Path(__file__).resolve().parents[1]/'results' if '__file__' in globals() else Path('../results'); part=sys.argv[1]; fo=OUT/f'nulls_{part}.json'
 R=json.load(open(fo)) if fo.exists() else {}
 def save(): t=fo.with_suffix('.tmp'); json.dump(R,open(t,'w'),indent=1,default=float); t.rename(fo)
 def rec(b,f):
-    o=json.loads(subprocess.run(['git','show',f'origin/{b}:{f}'],capture_output=True,text=True,cwd='/home/user/tess-moving-objects').stdout); return o.get('peaks',o)
+    o=json.loads(subprocess.run(['git','show',f'origin/{b}:{f}'],capture_output=True,text=True,cwd=OUT.parent).stdout); return o.get('peaks',o)
 REC={'s23a':('lead','results/part-gates/s0023_1_2_slow.json'),'s19d1':('lead','results/part-gates/s0019_1_4_slow.json'),'s19d2':('lead','results/part-gates/s0019_1_4_slow.json'),'s19d3':('lead','results/part-gates/s0019_1_4_slow.json'),'s19b':('lead','results/part-gates/s0019_1_2.json'),'s19a':('lead','results/part-gates/s0019_1_1_slow.json'),'s2':('survey-b','results/part-b/s0002_1_1_slow.json'),'s29':('survey-b','results/part-b/s0029_1_1_slow.json'),'s1':('survey-m','results/part-b/s0001_1_2_slow.json'),'s28':('survey-m','results/part-b/s0028_1_2_slow.json'),'s50':('archive-hunt','results/part-epoch2/s0050_1_2_slow.json')}
 FF={}
 def strip(n):

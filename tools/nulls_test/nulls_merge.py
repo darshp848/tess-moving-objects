@@ -1,6 +1,6 @@
 import json, subprocess, numpy as np
 from pathlib import Path
-exec(open('/tmp/claude-0/-home-user-tess-moving-objects/51259a8c-79cc-5301-b59d-85c325f2489d/scratchpad/nulls_run.py').read().split("FF={}")[0].replace("part=sys.argv[1]","part='claims'"))
+exec(open('nulls_run.py').read().split("FF={}")[0].replace("part=sys.argv[1]","part='claims'"))
 L=lambda n:(lambda f: json.load(open(f)) if f.exists() else {})(OUT/f'nulls_{n}.json')
 c,k,e,x=map(L,('claims','known','empty','extra'))
 for q,n,hx in (('A1_S23','s23a',729.4),('A23_S2','s2',582.6),('A25_S1','s1',682.3),('A1_S50','s50',1306.5),('A23_S29','s29',962.8),('A25_S28','s28',756.5)):
