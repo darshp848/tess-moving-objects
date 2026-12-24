@@ -1,0 +1,1534 @@
+{
+ "object": "A14",
+ "unit": "arcsec, RA times cos Dec first, Dec second; code 2 minus code 1",
+ "cause": "Code 2 calls scipy least_squares with diff_step=1e-3. That step is relative to the parameter, and the parameter is the pixel number on the whole chip. At pixel 3300 to 4570 the derivative is taken over 3.3 to 4.6 px, about the width of the star or more, so the fit stops away from its own minimum. It acts mostly along the long pixel axis: Dec for CFHT, RA for Bok. Code 1 uses the default step and is not affected.",
+ "test": "Code 2 was run again on a copy outside the repository with only diff_step removed (stars and object). Scatter of the differences over the 21 passing frames, in units of code 1's errors: before 0.51 RA, 1.00 Dec; after 0.45 RA, 0.54 Dec. No frame then differs by more than 0.1 arcsec or 1.1 sigma.",
+ "excluded_causes": [
+  "star shape, sky slope and weights, as main cause: code 2 with its fault keeps nearly the same offset in 1147808 when any one of them is changed. In ksb_181213_075822 the faulty fit does depend on the shape (with code 1's shape it lands 0.010 from code 1), so there shape and step act together",
+  "cosmic ray or bad column: no bad column seen: the median of 121 rows is under 0.5 sigma per pixel in every column within 5 px of the five sources; the largest value, 0.45, is 3 px beside 1148021 and is part of a broad slope",
+  "plate order: on the same stars second and third order differ by up to about 0.1 arcsec on code 2's whole-chip star set, where third order is right; on code 1's smaller field second order agrees with that third order within about 0.03 arcsec"
+ ],
+ "doubts": [
+  "tie part of -0.03 in 1147811 and 1147812 is larger than code 1's own tie error (0.007 to 0.009); the 0.020 floor covers it only partly",
+  "ksb_181213_075822: 0.093 arcsec remains, close to the 0.1 limit",
+  "the writer of code 1 made this test; the Gaussian centroid uses code 1's sky-subtracted image"
+ ],
+ "changed": "No code 1 or code 2 file was changed.",
+ "frames": [
+  {
+   "image": "CFHT MegaCam 1147808",
+   "flagged": true,
+   "total_code2_minus_code1": [
+    -0.0107,
+    -0.0771
+   ],
+   "centroid_part": [
+    0.0061,
+    -0.0876
+   ],
+   "tie_part": [
+    -0.0167,
+    0.0105
+   ],
+   "after_mending_code2": [
+    -0.0325,
+    0.0303
+   ],
+   "after_mending_in_sigma": [
+    -0.89,
+    0.8
+   ],
+   "code2_chi2_at_its_place": 68.56,
+   "code2_chi2_at_its_true_minimum": 61.97,
+   "code2_derivative_step_px": [
+    0.21,
+    3.5
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0051,
+     0.0065
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0032,
+     -0.0162
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0189,
+     -0.033
+    ]
+   },
+   "cause": "Step fault: chi-square at code 2's place is 68.6, at its true minimum 62.0. The mended fit moves to the other side of code 1 (+0.030 in Dec, 0.8 sigma). A pixel 3.4 sigma above the star shape, 2 px from the centre, makes this faint source (S/N 8) uncertain, but code 1 moves by 0.013 arcsec at most when its radius is changed.",
+   "faulty_code": "code 2 (step of the fit)",
+   "fit_variants": {
+    "code1_r1.0": [
+     -0.0027,
+     0.013
+    ],
+    "code1_r1.2": [
+     -0.0027,
+     0.013
+    ],
+    "code1_r2.0": [
+     -0.0049,
+     0.0013
+    ],
+    "code1_r2.5": [
+     -0.0044,
+     0.0028
+    ],
+    "code1_poisson_weights": [
+     -0.0023,
+     -0.0032
+    ],
+    "code2_repeat": [
+     0.006,
+     -0.0876
+    ],
+    "code2_with_code1_shape": [
+     0.0114,
+     -0.0873
+    ],
+    "code2_flat_weights": [
+     0.0048,
+     -0.0877
+    ],
+    "code2_only_step_mended": [
+     -0.0153,
+     0.027
+    ],
+    "code2_no_sky_slope": [
+     0.0044,
+     -0.0812
+    ],
+    "code1_data_code2_shape_and_fit": [
+     0.0021,
+     0.0366
+    ]
+   },
+   "tie_tests": {
+    "code1_stars_order1": [
+     -0.2205,
+     -0.2454
+    ],
+    "code1_stars_order2": [
+     0.0,
+     -0.0
+    ],
+    "code2_stars_all_order2": [
+     0.0237,
+     0.0481,
+     36
+    ],
+    "code2_stars_all_order3": [
+     -0.0168,
+     0.0104,
+     37
+    ],
+    "code2_stars_inside_code1_cutout_order2": [
+     -0.0042,
+     0.0062,
+     18
+    ]
+   },
+   "planted_copies": {
+    "scatter_code1": [
+     0.030822747376276327,
+     0.026803475571941168
+    ],
+    "scatter_code2": [
+     0.03228942060177391,
+     0.03710288432136896
+    ],
+    "scatter_judge": [
+     0.029643659810770696,
+     0.02802088469674777
+    ],
+    "scatter_code2_minus_code1": [
+     0.015225541989441666,
+     0.021390248846171123
+    ],
+    "fraction_with_larger_difference": [
+     0.6833333333333333,
+     0.0
+    ],
+    "n": 120
+   },
+   "column_medians_sigma": [
+    0.8,
+    -0.7,
+    -0.3,
+    -1.2,
+    0.0,
+    1.2,
+    1.8,
+    -0.1,
+    0.1,
+    -0.7,
+    -1.4
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147809",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0054,
+    -0.0028
+   ],
+   "centroid_part": [
+    0.0053,
+    -0.0127
+   ],
+   "tie_part": [
+    -0.0107,
+    0.0099
+   ],
+   "after_mending_code2": [
+    -0.0099,
+    -0.0294
+   ],
+   "after_mending_in_sigma": [
+    -0.28,
+    -0.81
+   ],
+   "code2_chi2_at_its_place": 68.59,
+   "code2_chi2_at_its_true_minimum": 68.4,
+   "code2_derivative_step_px": [
+    0.16,
+    4.57
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.002,
+     0.0054
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0031,
+     0.0163
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0003,
+     0.0142
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1147811",
+   "flagged": true,
+   "total_code2_minus_code1": [
+    0.0009,
+    -0.0663
+   ],
+   "centroid_part": [
+    0.0066,
+    -0.0377
+   ],
+   "tie_part": [
+    -0.0057,
+    -0.0286
+   ],
+   "after_mending_code2": [
+    -0.0087,
+    -0.0002
+   ],
+   "after_mending_in_sigma": [
+    -0.24,
+    -0.01
+   ],
+   "code2_chi2_at_its_place": 45.07,
+   "code2_chi2_at_its_true_minimum": 43.24,
+   "code2_derivative_step_px": [
+    0.27,
+    4.54
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0014,
+     0.0036
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0143,
+     -0.0227
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0135,
+     -0.0365
+    ]
+   },
+   "cause": "Step fault for the centroid part (-0.038). The tie part (-0.029) is the different star set and order; it vanishes when code 2's fits, stars included, are mended.",
+   "faulty_code": "code 2 (step of the fit)",
+   "fit_variants": {
+    "code1_r1.0": [
+     0.0002,
+     0.0062
+    ],
+    "code1_r1.2": [
+     0.002,
+     0.0043
+    ],
+    "code1_r2.0": [
+     0.0008,
+     0.0007
+    ],
+    "code1_r2.5": [
+     -0.0001,
+     0.0018
+    ],
+    "code1_poisson_weights": [
+     0.0015,
+     -0.001
+    ],
+    "code2_repeat": [
+     0.0066,
+     -0.0377
+    ],
+    "code2_with_code1_shape": [
+     0.0024,
+     0.0143
+    ],
+    "code2_flat_weights": [
+     0.0066,
+     -0.0377
+    ],
+    "code2_only_step_mended": [
+     0.0002,
+     -0.0002
+    ],
+    "code2_no_sky_slope": [
+     0.0041,
+     -0.0377
+    ],
+    "code1_data_code2_shape_and_fit": [
+     0.0003,
+     -0.0005
+    ]
+   },
+   "tie_tests": {
+    "code1_stars_order1": [
+     -0.2158,
+     -0.254
+    ],
+    "code1_stars_order2": [
+     0.0,
+     0.0
+    ],
+    "code2_stars_all_order2": [
+     0.0237,
+     0.0426,
+     40
+    ],
+    "code2_stars_all_order3": [
+     -0.0057,
+     -0.0284,
+     44
+    ],
+    "code2_stars_inside_code1_cutout_order2": [
+     0.0045,
+     0.006,
+     21
+    ],
+    "code2_stars_inside_code1_cutout_order3": [
+     0.0267,
+     0.1337,
+     20
+    ]
+   },
+   "planted_copies": {
+    "scatter_code1": [
+     0.030119517521951984,
+     0.03045949383395119
+    ],
+    "scatter_code2": [
+     0.03469449276788655,
+     0.0326894743230279
+    ],
+    "scatter_judge": [
+     0.02828904717914962,
+     0.028816526023558744
+    ],
+    "scatter_code2_minus_code1": [
+     0.01717515351118215,
+     0.018619509865427236
+    ],
+    "fraction_with_larger_difference": [
+     0.65,
+     0.16666666666666666
+    ],
+    "n": 120
+   },
+   "column_medians_sigma": [
+    -2.8,
+    -3.0,
+    -1.4,
+    -4.2,
+    0.7,
+    -1.8,
+    -0.6,
+    -1.3,
+    -0.1,
+    -0.9,
+    -1.1
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147812",
+   "flagged": true,
+   "total_code2_minus_code1": [
+    -0.0174,
+    -0.0696
+   ],
+   "centroid_part": [
+    -0.0073,
+    -0.0355
+   ],
+   "tie_part": [
+    -0.0101,
+    -0.0341
+   ],
+   "after_mending_code2": [
+    -0.0139,
+    -0.0318
+   ],
+   "after_mending_in_sigma": [
+    -0.36,
+    -0.88
+   ],
+   "code2_chi2_at_its_place": 50.56,
+   "code2_chi2_at_its_true_minimum": 50.27,
+   "code2_derivative_step_px": [
+    0.2,
+    4.5
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0018,
+     -0.0099
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0023,
+     -0.0175
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0068,
+     -0.017
+    ]
+   },
+   "cause": "Half centroid (step fault), half tie. Mended: -0.032 in Dec, 0.9 sigma, of the size expected from the two ties near the end of the chip and the noise.",
+   "faulty_code": "code 2 (step of the fit)",
+   "fit_variants": {
+    "code1_r1.0": [
+     0.0046,
+     -0.0069
+    ],
+    "code1_r1.2": [
+     0.0031,
+     -0.0049
+    ],
+    "code1_r2.0": [
+     -0.0007,
+     -0.0012
+    ],
+    "code1_r2.5": [
+     -0.0008,
+     -0.0011
+    ],
+    "code1_poisson_weights": [
+     0.0002,
+     -0.0021
+    ],
+    "code2_repeat": [
+     -0.0026,
+     -0.036
+    ],
+    "code2_with_code1_shape": [
+     0.0002,
+     -0.0354
+    ],
+    "code2_flat_weights": [
+     -0.0043,
+     -0.036
+    ],
+    "code2_only_step_mended": [
+     -0.003,
+     -0.0195
+    ],
+    "code2_no_sky_slope": [
+     -0.0003,
+     -0.0346
+    ],
+    "code1_data_code2_shape_and_fit": [
+     0.0,
+     0.0
+    ]
+   },
+   "tie_tests": {
+    "code1_stars_order1": [
+     -0.2153,
+     -0.2549
+    ],
+    "code1_stars_order2": [
+     0.0,
+     0.0
+    ],
+    "code2_stars_all_order2": [
+     0.0341,
+     0.0894,
+     43
+    ],
+    "code2_stars_all_order3": [
+     -0.007,
+     -0.0215,
+     40
+    ],
+    "code2_stars_inside_code1_cutout_order2": [
+     -0.0061,
+     -0.0385,
+     18
+    ]
+   },
+   "planted_copies": {
+    "scatter_code1": [
+     0.03135767646981448,
+     0.029302684255305345
+    ],
+    "scatter_code2": [
+     0.030295918942249412,
+     0.033125361380465373
+    ],
+    "scatter_judge": [
+     0.033641098599053953,
+     0.02939454044260363
+    ],
+    "scatter_code2_minus_code1": [
+     0.01277835460724375,
+     0.022050006577259383
+    ],
+    "fraction_with_larger_difference": [
+     0.5916666666666667,
+     0.16666666666666666
+    ],
+    "n": 120
+   },
+   "column_medians_sigma": [
+    1.2,
+    0.8,
+    -1.3,
+    0.8,
+    0.3,
+    -0.1,
+    1.3,
+    1.3,
+    -0.0,
+    1.2,
+    -0.9
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147813",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    0.0051,
+    -0.0063
+   ],
+   "centroid_part": [
+    0.01,
+    -0.0038
+   ],
+   "tie_part": [
+    -0.0049,
+    -0.0025
+   ],
+   "after_mending_code2": [
+    0.0156,
+    -0.0077
+   ],
+   "after_mending_in_sigma": [
+    0.63,
+    -0.3
+   ],
+   "code2_chi2_at_its_place": 82.06,
+   "code2_chi2_at_its_true_minimum": 82.04,
+   "code2_derivative_step_px": [
+    0.22,
+    3.5
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0012,
+     -0.0002
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0097,
+     -0.0057
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0216,
+     -0.013
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1147814",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0067,
+    -0.0339
+   ],
+   "centroid_part": [
+    -0.0034,
+    -0.0295
+   ],
+   "tie_part": [
+    -0.0033,
+    -0.0045
+   ],
+   "after_mending_code2": [
+    -0.0107,
+    -0.0022
+   ],
+   "after_mending_in_sigma": [
+    -0.41,
+    -0.08
+   ],
+   "code2_chi2_at_its_place": 66.07,
+   "code2_chi2_at_its_true_minimum": 61.9,
+   "code2_derivative_step_px": [
+    0.16,
+    3.5
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0002,
+     0.0019
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0017,
+     -0.0045
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0149,
+     -0.0161
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1147816",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0231,
+    -0.0212
+   ],
+   "centroid_part": [
+    -0.0302,
+    -0.0163
+   ],
+   "tie_part": [
+    0.007,
+    -0.0048
+   ],
+   "after_mending_code2": [
+    -0.0215,
+    -0.0264
+   ],
+   "after_mending_in_sigma": [
+    -0.72,
+    -0.84
+   ],
+   "code2_chi2_at_its_place": 125.43,
+   "code2_chi2_at_its_true_minimum": 125.24,
+   "code2_derivative_step_px": [
+    0.28,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0001,
+     0.0023
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0126,
+     -0.0018
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0245,
+     -0.0047
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1147817",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    0.0036,
+    0.0166
+   ],
+   "centroid_part": [
+    0.0017,
+    0.0171
+   ],
+   "tie_part": [
+    0.0018,
+    -0.0005
+   ],
+   "after_mending_code2": [
+    0.0065,
+    0.0146
+   ],
+   "after_mending_in_sigma": [
+    0.22,
+    0.48
+   ],
+   "code2_chi2_at_its_place": 95.25,
+   "code2_chi2_at_its_true_minimum": 95.21,
+   "code2_derivative_step_px": [
+    0.21,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0015,
+     0.0042
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0059,
+     -0.0124
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.002,
+     -0.0341
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148015",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0006,
+    -0.0092
+   ],
+   "centroid_part": [
+    -0.0024,
+    -0.016
+   ],
+   "tie_part": [
+    0.0018,
+    0.0068
+   ],
+   "after_mending_code2": [
+    -0.003,
+    -0.0185
+   ],
+   "after_mending_in_sigma": [
+    -0.1,
+    -0.62
+   ],
+   "code2_chi2_at_its_place": 150.58,
+   "code2_chi2_at_its_true_minimum": 150.54,
+   "code2_derivative_step_px": [
+    0.66,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0003,
+     -0.0004
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0023,
+     0.0171
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0043,
+     0.0403
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148016",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0162,
+    0.0144
+   ],
+   "centroid_part": [
+    -0.0105,
+    0.006
+   ],
+   "tie_part": [
+    -0.0057,
+    0.0084
+   ],
+   "after_mending_code2": [
+    -0.0124,
+    0.0038
+   ],
+   "after_mending_in_sigma": [
+    -0.42,
+    0.13
+   ],
+   "code2_chi2_at_its_place": 136.98,
+   "code2_chi2_at_its_true_minimum": 136.98,
+   "code2_derivative_step_px": [
+    0.61,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0002,
+     0.0005
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0081,
+     -0.0023
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0246,
+     -0.0065
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148017",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0033,
+    -0.0115
+   ],
+   "centroid_part": [
+    -0.0045,
+    -0.01
+   ],
+   "tie_part": [
+    0.0012,
+    -0.0015
+   ],
+   "after_mending_code2": [
+    -0.0038,
+    -0.0069
+   ],
+   "after_mending_in_sigma": [
+    -0.14,
+    -0.26
+   ],
+   "code2_chi2_at_its_place": 97.73,
+   "code2_chi2_at_its_true_minimum": 97.22,
+   "code2_derivative_step_px": [
+    0.68,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0014,
+     0.0002
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0012,
+     0.0025
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0047,
+     0.005
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148018",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    0.0012,
+    -0.0073
+   ],
+   "centroid_part": [
+    0.0054,
+    -0.0054
+   ],
+   "tie_part": [
+    -0.0042,
+    -0.0019
+   ],
+   "after_mending_code2": [
+    0.0057,
+    -0.0049
+   ],
+   "after_mending_in_sigma": [
+    0.22,
+    -0.2
+   ],
+   "code2_chi2_at_its_place": 89.83,
+   "code2_chi2_at_its_true_minimum": 89.68,
+   "code2_derivative_step_px": [
+    0.72,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0021,
+     0.0015
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0003,
+     -0.0055
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0143,
+     -0.004
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148019",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    0.0005,
+    -0.0073
+   ],
+   "centroid_part": [
+    -0.0039,
+    -0.0022
+   ],
+   "tie_part": [
+    0.0005,
+    -0.0067
+   ],
+   "after_mending_code2": [
+    0.0044,
+    0.0091
+   ],
+   "after_mending_in_sigma": [
+    0.18,
+    0.38
+   ],
+   "code2_chi2_at_its_place": 81.95,
+   "code2_chi2_at_its_true_minimum": 81.47,
+   "code2_derivative_step_px": [
+    0.65,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0005,
+     0.0016
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0038,
+     -0.0011
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.002,
+     -0.0154
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148020",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0137,
+    0.0183
+   ],
+   "centroid_part": [
+    -0.0111,
+    0.0104
+   ],
+   "tie_part": [
+    -0.0026,
+    0.008
+   ],
+   "after_mending_code2": [
+    -0.0091,
+    -0.0079
+   ],
+   "after_mending_in_sigma": [
+    -0.31,
+    -0.27
+   ],
+   "code2_chi2_at_its_place": 41.04,
+   "code2_chi2_at_its_true_minimum": 40.24,
+   "code2_derivative_step_px": [
+    0.67,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0004,
+     -0.003
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0035,
+     0.0039
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0173,
+     0.0172
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148021",
+   "flagged": true,
+   "total_code2_minus_code1": [
+    -0.0216,
+    0.0562
+   ],
+   "centroid_part": [
+    -0.0197,
+    0.0494
+   ],
+   "tie_part": [
+    -0.0018,
+    0.0068
+   ],
+   "after_mending_code2": [
+    -0.007,
+    0.022
+   ],
+   "after_mending_in_sigma": [
+    -0.24,
+    0.75
+   ],
+   "code2_chi2_at_its_place": 70.97,
+   "code2_chi2_at_its_true_minimum": 68.95,
+   "code2_derivative_step_px": [
+    0.61,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0004,
+     -0.0017
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0028,
+     0.0079
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.021,
+     0.0049
+    ]
+   },
+   "cause": "Step fault. Mended: +0.022 in Dec, 0.8 sigma.",
+   "faulty_code": "code 2 (step of the fit)",
+   "fit_variants": {
+    "code1_r1.0": [
+     0.0002,
+     0.0017
+    ],
+    "code1_r1.2": [
+     -0.0008,
+     -0.0011
+    ],
+    "code1_r2.0": [
+     0.0013,
+     -0.0007
+    ],
+    "code1_r2.5": [
+     0.0014,
+     -0.0004
+    ],
+    "code1_poisson_weights": [
+     0.0002,
+     0.001
+    ],
+    "code2_repeat": [
+     -0.0197,
+     0.0494
+    ],
+    "code2_with_code1_shape": [
+     -0.0152,
+     0.0505
+    ],
+    "code2_flat_weights": [
+     -0.0197,
+     0.0494
+    ],
+    "code2_only_step_mended": [
+     -0.0115,
+     0.005
+    ],
+    "code2_no_sky_slope": [
+     -0.01,
+     0.0511
+    ],
+    "code1_data_code2_shape_and_fit": [
+     -0.0,
+     0.0002
+    ]
+   },
+   "tie_tests": {
+    "code1_stars_order1": [
+     -0.0214,
+     -0.1337
+    ],
+    "code1_stars_order2": [
+     -0.0,
+     -0.0
+    ],
+    "code2_stars_all_order2": [
+     0.0048,
+     0.015,
+     38
+    ],
+    "code2_stars_all_order3": [
+     -0.0035,
+     0.0047,
+     37
+    ],
+    "code2_stars_inside_code1_cutout_order2": [
+     0.0008,
+     0.0095,
+     19
+    ]
+   },
+   "planted_copies": {
+    "scatter_code1": [
+     0.021462302904881447,
+     0.020004722690312185
+    ],
+    "scatter_code2": [
+     0.02595579596710629,
+     0.02545616005006918
+    ],
+    "scatter_judge": [
+     0.020911672657313654,
+     0.021253708697761456
+    ],
+    "scatter_code2_minus_code1": [
+     0.010038256990448136,
+     0.013311910399079658
+    ],
+    "fraction_with_larger_difference": [
+     0.06666666666666667,
+     0.0
+    ],
+    "n": 120
+   },
+   "column_medians_sigma": [
+    0.7,
+    1.2,
+    0.7,
+    1.7,
+    -1.4,
+    4.2,
+    2.9,
+    3.4,
+    4.9,
+    3.0,
+    1.4
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148022",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.011,
+    0.0071
+   ],
+   "centroid_part": [
+    -0.0119,
+    -0.0004
+   ],
+   "tie_part": [
+    0.0009,
+    0.0075
+   ],
+   "after_mending_code2": [
+    -0.0117,
+    -0.0013
+   ],
+   "after_mending_in_sigma": [
+    -0.4,
+    -0.05
+   ],
+   "code2_chi2_at_its_place": 67.54,
+   "code2_chi2_at_its_true_minimum": 67.53,
+   "code2_derivative_step_px": [
+    0.68,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0036,
+     0.0015
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0039,
+     -0.0095
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     0.0108,
+     -0.0147
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148023",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0003,
+    -0.0204
+   ],
+   "centroid_part": [
+    -0.0013,
+    -0.0252
+   ],
+   "tie_part": [
+    -0.0016,
+    0.0018
+   ],
+   "after_mending_code2": [
+    0.0057,
+    -0.0235
+   ],
+   "after_mending_in_sigma": [
+    0.2,
+    -0.81
+   ],
+   "code2_chi2_at_its_place": 58.0,
+   "code2_chi2_at_its_true_minimum": 57.91,
+   "code2_derivative_step_px": [
+    0.73,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0014,
+     -0.0095
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     0.0024,
+     0.0063
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0088,
+     0.0345
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "CFHT MegaCam 1148024",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0046,
+    0.0183
+   ],
+   "centroid_part": [
+    -0.0042,
+    0.0292
+   ],
+   "tie_part": [
+    -0.001,
+    -0.0103
+   ],
+   "after_mending_code2": [
+    -0.0025,
+    -0.0014
+   ],
+   "after_mending_in_sigma": [
+    -0.09,
+    -0.05
+   ],
+   "code2_chi2_at_its_place": 35.96,
+   "code2_chi2_at_its_true_minimum": 33.68,
+   "code2_derivative_step_px": [
+    0.66,
+    3.49
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0016,
+     -0.0006
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0079,
+     -0.0028
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0143,
+     -0.0224
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "ksb_181212_094433 r",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    -0.0211,
+    0.0485
+   ],
+   "centroid_part": [
+    -0.0224,
+    0.0513
+   ],
+   "tie_part": [
+    0.0013,
+    -0.0028
+   ],
+   "after_mending_code2": [
+    0.0174,
+    -0.0056
+   ],
+   "after_mending_in_sigma": [
+    0.37,
+    -0.13
+   ],
+   "code2_chi2_at_its_place": 85.38,
+   "code2_chi2_at_its_true_minimum": 83.32,
+   "code2_derivative_step_px": [
+    1.91,
+    2.94
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0021,
+     0.0036
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.038,
+     -0.0013
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0621,
+     0.0144
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  },
+  {
+   "image": "ksb_181213_075822 r",
+   "flagged": true,
+   "total_code2_minus_code1": [
+    -0.1418,
+    -0.0015
+   ],
+   "centroid_part": [
+    -0.1519,
+    0.0202
+   ],
+   "tie_part": [
+    0.0101,
+    -0.0216
+   ],
+   "after_mending_code2": [
+    0.0931,
+    0.0644
+   ],
+   "after_mending_in_sigma": [
+    1.14,
+    0.97
+   ],
+   "code2_chi2_at_its_place": 135.66,
+   "code2_chi2_at_its_true_minimum": 133.04,
+   "code2_derivative_step_px": [
+    1.82,
+    3.3
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     -0.0026,
+     0.0029
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0198,
+     0.0093
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0327,
+     0.0049
+    ]
+   },
+   "cause": "The RA difference is centroid only and comes from the step fault. With the step mended it changes sign (+0.093, 1.1 sigma; Dec +0.064, 1.0 sigma). What is left is at the level of the scatter between the two star-shape fits on planted copies (0.08 RA, 0.04 Dec); the seeing was 2.1 arcsec. The Gaussian centroid lies within 0.033 arcsec of code 1.",
+   "faulty_code": "code 2 (step of the fit)",
+   "fit_variants": {
+    "code1_r1.0": [
+     -0.0092,
+     -0.0066
+    ],
+    "code1_r1.2": [
+     0.0063,
+     0.0047
+    ],
+    "code1_r2.0": [
+     -0.0008,
+     0.0002
+    ],
+    "code1_r2.5": [
+     -0.0016,
+     -0.0002
+    ],
+    "code1_poisson_weights": [
+     -0.0015,
+     -0.0001
+    ],
+    "code2_repeat": [
+     -0.1519,
+     0.0202
+    ],
+    "code2_with_code1_shape": [
+     0.0101,
+     -0.0164
+    ],
+    "code2_flat_weights": [
+     -0.1519,
+     0.0202
+    ],
+    "code2_only_step_mended": [
+     0.073,
+     0.0754
+    ],
+    "code2_no_sky_slope": [
+     -0.1493,
+     0.0182
+    ],
+    "code1_data_code2_shape_and_fit": [
+     0.0,
+     0.0
+    ]
+   },
+   "tie_tests": {
+    "code1_stars_order1": [
+     -0.2,
+     -0.2815
+    ],
+    "code1_stars_order2": [
+     0.1915,
+     -0.0303
+    ],
+    "code1_stars_order3": [
+     -0.0,
+     -0.0
+    ],
+    "code2_stars_all_order2": [
+     0.0154,
+     -0.0212,
+     279
+    ],
+    "code2_stars_all_order3": [
+     0.01,
+     -0.0218,
+     277
+    ],
+    "code2_stars_inside_code1_cutout_order2": [
+     0.0154,
+     -0.0212,
+     279
+    ],
+    "code2_stars_inside_code1_cutout_order3": [
+     0.01,
+     -0.0218,
+     277
+    ]
+   },
+   "planted_copies": {
+    "scatter_code1": [
+     0.07746178425116092,
+     0.0590464058057467
+    ],
+    "scatter_code2": [
+     0.11791614913532952,
+     0.0745662979069434
+    ],
+    "scatter_judge": [
+     0.07231239608084243,
+     0.05159395247820736
+    ],
+    "scatter_code2_minus_code1": [
+     0.07818514163342465,
+     0.039007308613980336
+    ],
+    "fraction_with_larger_difference": [
+     0.06666666666666667,
+     0.6
+    ],
+    "n": 120
+   },
+   "column_medians_sigma": [
+    0.5,
+    0.1,
+    1.0,
+    -2.4,
+    -0.2,
+    1.8,
+    -2.5,
+    3.2,
+    1.6,
+    1.3,
+    0.8
+   ]
+  },
+  {
+   "image": "ksb_181214_061717 r",
+   "flagged": false,
+   "total_code2_minus_code1": [
+    0.0042,
+    -0.0001
+   ],
+   "centroid_part": [
+    -0.0314,
+    0.0114
+   ],
+   "tie_part": [
+    0.0356,
+    -0.0114
+   ],
+   "after_mending_code2": [
+    -0.0125,
+    -0.0069
+   ],
+   "after_mending_in_sigma": [
+    -0.24,
+    -0.15
+   ],
+   "code2_chi2_at_its_place": 93.15,
+   "code2_chi2_at_its_true_minimum": 93.14,
+   "code2_derivative_step_px": [
+    1.73,
+    3.66
+   ],
+   "gaussian_centroid_minus_code1": {
+    "gauss_sigma_0.42_fwhm": [
+     0.0068,
+     0.002
+    ],
+    "gauss_sigma_0.60_fwhm": [
+     -0.0077,
+     0.0184
+    ],
+    "gauss_sigma_0.85_fwhm": [
+     -0.0148,
+     0.0142
+    ]
+   },
+   "cause": "not flagged; same step fault in code 2, small effect",
+   "faulty_code": "code 2 (step of the fit)"
+  }
+ ]
+}

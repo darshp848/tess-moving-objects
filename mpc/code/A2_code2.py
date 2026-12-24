@@ -16,7 +16,7 @@ import sep
 warnings.filterwarnings('ignore')
 W = '/tmp/w/A2_c2/'; DL = W + 'dl/'; REPO = '/home/user/tess-moving-objects/mpc/'
 DECAM = {'c4d_180902_061924': '767967-N1', 'c4d_181013_032906': '783054-N19', 'c4d_181015_015027': '783549-S30',
-         'c4d_231025_031208': '1250190-S30', 'c4d_241109_023556': os.environ.get('A2_DECAM5', '')}
+         'c4d_231025_031208': '1250190-S30', 'c4d_241109_023556': '1339336-N20'}
 SDSS_ROWPERIOD = 53.907456 / 2048
 FLOOR = dict(g=.040, r=.020, i=.020, z=.020)
 as2 = 206264.806
@@ -28,7 +28,7 @@ def exposures():
         if n.startswith('SDSS'):
             t = n.split(); run, cc, fi = t[2], t[4], t[6]
             for b in 'griz':
-                out.append(dict(name=f'SDSS {run}-{cc}-{fi} {b}', kind='sdss', band=b, ra=ra, de=de,
+                out.append(dict(name=f'SDSS run {run} camcol {cc} field {fi} band {b}', kind='sdss', band=b, ra=ra, de=de,
                                 f=f'frame-{b}-{int(run):06d}-{cc}-{int(fi):04d}.fits.bz2'))
         elif 'wrp' in n:
             out.append(dict(name=n, kind='ps1', band=n.split('.')[3], ra=ra, de=de, f=f'rings.v3.skycell.{n}.fits'))
@@ -43,11 +43,12 @@ def load(e):
         h = fits.open(p); H = h[0].header; im = h[1].data.astype(float); hw = h[1].header
         def last(q):
             z = fits.open(p.replace('_image', q)); return [x.data for x in z if x.data is not None][-1]
-        bad = (last('_dq') != 0) | (last('_iv') <= 0)
+        if os.path.exists(p.replace('_image', '_dq')): bad = (last('_dq') != 0) | (last('_iv') <= 0)
+        else: bad = ~np.isfinite(im); e['nomask'] = '; NO MASK FILE for this chip: masked pixels not checked'
         t0 = Time(H['MJD-OBS'], format='mjd', scale='utc'); tm = Time(H['MJD-OBS'] + H['EXPTIME'] / 2 / 86400, format='mjd', scale='utc')
         e['tnote'] = f"MJD-OBS (UTC, start) {t0.isot} + {H['EXPTIME']}/2 s"
         e['tfun'] = lambda y: tm
-        w = WCS(hw); sat = 0.8 * H.get('SATURATE', 4e4)
+        w = WCS(hw); sat = 0.8 * hw.get('SATURATE', H.get('SATURATE', 4e4))
     elif e['kind'] == 'ps1':
         h = fits.open(p); hw = h[1].header; im = h[1].data.astype(float)
         m = fits.open(p.replace('.fits', '.mask.fits'))[1].data.astype(int)
@@ -294,7 +295,7 @@ def measure(e):
             zp = np.median(zz); mag = round(float(zp - 2.5 * np.log10(of)), 2); nm = len(zz); magerr = round(float(np.hypot(1.0857 / sn, 1.48 * np.median(abs(np.array(zz) - zp)) / np.sqrt(nm))), 2)
     except Exception as ex: e['magfail'] = str(ex)[:80]
     lo, hi = np.percentile(pl[:, 3], [2.5, 97.5]); wr = rw[5] / wstar
-    note = f"{e['tnote']}; order {o}; FWHM {fwhm*ps:.2f} arcsec; planted width range {lo:.2f}-{hi:.2f}; nearest masked/empty pixel {dbad:.1f} px; edge {dedge:.0f} px; spike {spike:.1f} sigma; neighbour {nb:.2f}; S/N by planted copies {1/max(pl[good][:,2].std(),1e-9):.1f}; peaks (arcsec, sigma) {e['peaks']}"
+    note = f"{e['tnote']}{e.get('nomask', '')}; order {o}; FWHM {fwhm*ps:.2f} arcsec; planted width range {lo:.2f}-{hi:.2f}; nearest masked/empty pixel {dbad:.1f} px; edge {dedge:.0f} px; spike {spike:.1f} sigma; neighbour {nb:.2f}; S/N by planted copies {1/max(pl[good][:,2].std(),1e-9):.1f}; peaks (arcsec, sigma) {e['peaks']}"
     return dict(image=e['name'], utc_mid=tmid.isot, ra_deg=round(float(ra), 7), dec_deg=round(float(de), 7), centroid_ra=round(cr, 4), centroid_dec=round(cd, 4),
                 tie_ra=round(tie[0], 4), tie_dec=round(tie[1], 4), floor=FLOOR[e['band']], sigma_ra=round(float(np.sqrt(cr**2 + tie[0]**2 + FLOOR[e['band']]**2)), 4),
                 sigma_dec=round(float(np.sqrt(cd**2 + tie[1]**2 + FLOOR[e['band']]**2)), 4), sn=round(float(sn), 1), width_ratio=round(float(wr), 2), n_gaia=int(ok.sum()),

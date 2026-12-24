@@ -1,0 +1,4 @@
+{
+ "_verdict": "ready with named doubts",
+ "_notes": "code2_dra and code2_ddec are the blind values as first measured. ksb_181213_075822 (-0.142 RA) and 1147808 (-0.077 Dec) were over the limits. Cause: a fault in the fit of code 2 (derivative step of 3 to 5 pixels). With only that step mended, all 21 places agree within 0.093 arcsec and 1.1 sigma. Details: work/A14_differences.json"
+}

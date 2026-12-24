@@ -1,0 +1,54 @@
+A14 21 positions; code 2 minus code 1 (arcsec), flag if over 0.1 or 2 sigma
+   CFHT MegaCam 1147808 [-0.011 -0.077] sigma [-0.3 -2. ] *** S/N 8.0 6.9 dt 0.01 s
+   CFHT MegaCam 1147809 [-0.005 -0.003] sigma [-0.2 -0.1]  S/N 9.0 10.6 dt 0.00 s
+   CFHT MegaCam 1147811 [ 0.001 -0.066] sigma [ 0.  -1.9]  S/N 9.2 8.6 dt 0.00 s
+   CFHT MegaCam 1147812 [-0.017 -0.07 ] sigma [-0.4 -1.9]  S/N 9.1 9.0 dt -0.00 s
+   CFHT MegaCam 1147813 [ 0.005 -0.006] sigma [ 0.2 -0.2]  S/N 22.2 23.2 dt -0.00 s
+   CFHT MegaCam 1147814 [-0.007 -0.034] sigma [-0.3 -1.2]  S/N 20.5 21.2 dt 0.00 s
+   CFHT MegaCam 1147816 [-0.023 -0.021] sigma [-0.8 -0.7]  S/N 16.2 18.0 dt 0.01 s
+   CFHT MegaCam 1147817 [0.004 0.017] sigma [0.1 0.5]  S/N 19.1 18.3 dt -0.00 s
+   CFHT MegaCam 1148015 [-0.001 -0.009] sigma [-0.  -0.3]  S/N 23.2 21.9 dt -0.00 s
+   CFHT MegaCam 1148016 [-0.016  0.014] sigma [-0.5  0.5]  S/N 19.1 20.6 dt -0.00 s
+   CFHT MegaCam 1148017 [-0.003 -0.011] sigma [-0.1 -0.4]  S/N 21.9 24.6 dt -0.00 s
+   CFHT MegaCam 1148018 [ 0.001 -0.007] sigma [ 0.  -0.3]  S/N 23.5 24.2 dt 0.00 s
+   CFHT MegaCam 1148019 [ 0.001 -0.007] sigma [ 0.  -0.3]  S/N 27.1 28.6 dt -0.00 s
+   CFHT MegaCam 1148020 [-0.014  0.018] sigma [-0.5  0.6]  S/N 12.0 13.6 dt 0.01 s
+   CFHT MegaCam 1148021 [-0.022  0.056] sigma [-0.7  1.9]  S/N 11.9 13.6 dt 0.00 s
+   CFHT MegaCam 1148022 [-0.011  0.007] sigma [-0.4  0.2]  S/N 13.6 15.1 dt 0.01 s
+   CFHT MegaCam 1148023 [-0.   -0.02] sigma [-0.  -0.7]  S/N 12.4 13.5 dt 0.01 s
+   CFHT MegaCam 1148024 [-0.005  0.018] sigma [-0.2  0.7]  S/N 15.1 12.9 dt -0.00 s
+   ksb_181212_094433 r [-0.021  0.049] sigma [-0.4  1.1]  S/N 18.1 19.4 dt -0.00 s
+   ksb_181213_075822 r [-0.142 -0.001] sigma [-1.7 -0. ] *** S/N 16.2 16.3 dt 0.00 s
+   ksb_181214_061717 r [ 0.004 -0.   ] sigma [ 0.1 -0. ]  S/N 19.8 20.9 dt -0.00 s
+orbit: chi2 20.6 for 42 numbers and 6 parameters, probability 0.982; rms 0.025 arcsec per axis; 5 nights, arc 9.00 years; epoch JD 2458855.5 TDB
+heliocentric {'a': (26.82252, 0.02), 'e': (0.44535, 0.00046), 'i': (24.8853, 0.00045), 'node': (25.60467, 0.00079), 'peri': (75.35118, 0.061), 'M': (0.53484, 0.02), 'q': (14.8771, 0.004), 'r': (14.8788, 0.0041)}
+barycentric {'a': 27.00093, 'e': 0.44874, 'i': 24.87094, 'node': 25.59911, 'peri': 75.3589, 'M': 0.53099, 'q': 14.88442, 'r': 14.88614}
+   2009-12-13T06:07:29.479Z T14 CFHT MegaCam 1147808 residual [-0.007  0.022] sigma [-0.2  0.6] 
+   2009-12-13T06:11:17.750Z T14 CFHT MegaCam 1147809 residual [-0.05  -0.011] sigma [-1.4 -0.3] 
+   2009-12-13T06:18:55.560Z T14 CFHT MegaCam 1147811 residual [-0.009  0.015] sigma [-0.3  0.4] 
+   2009-12-13T06:22:49.777Z T14 CFHT MegaCam 1147812 residual [-0.018  0.037] sigma [-0.5  1. ] 
+   2009-12-13T06:27:56.225Z T14 CFHT MegaCam 1147813 residual [ 0.038 -0.007] sigma [ 1.5 -0.3] 
+   2009-12-13T06:31:44.326Z T14 CFHT MegaCam 1147814 residual [-0.011  0.007] sigma [-0.4  0.3] 
+   2009-12-13T06:39:25.137Z T14 CFHT MegaCam 1147816 residual [0.039 0.03 ] sigma [1.3 1. ] 
+   2009-12-13T06:43:13.949Z T14 CFHT MegaCam 1147817 residual [-0.034 -0.005] sigma [-1.2 -0.2] 
+   2009-12-14T05:20:21.859Z T14 CFHT MegaCam 1148015 residual [ 0.001 -0.016] sigma [ 0.  -0.5] 
+   2009-12-14T05:24:10.070Z T14 CFHT MegaCam 1148016 residual [-0.012  0.015] sigma [-0.4  0.5] 
+   2009-12-14T05:27:59.109Z T14 CFHT MegaCam 1148017 residual [-0.001 -0.002] sigma [-0.  -0.1] 
+   2009-12-14T05:31:47.974Z T14 CFHT MegaCam 1148018 residual [ 0.007 -0.004] sigma [ 0.3 -0.2] 
+   2009-12-14T05:35:42.496Z T14 CFHT MegaCam 1148019 residual [-0.002 -0.006] sigma [-0.1 -0.3] 
+   2009-12-14T05:40:46.354Z T14 CFHT MegaCam 1148020 residual [ 0.    -0.011] sigma [ 0.  -0.4] 
+   2009-12-14T05:44:36.233Z T14 CFHT MegaCam 1148021 residual [-0.017 -0.054] sigma [-0.6 -1.8] 
+   2009-12-14T05:48:24.443Z T14 CFHT MegaCam 1148022 residual [ 0.042 -0.003] sigma [ 1.4 -0.1] 
+   2009-12-14T05:52:13.214Z T14 CFHT MegaCam 1148023 residual [-0.019  0.   ] sigma [-0.7  0. ] 
+   2009-12-14T05:56:02.307Z T14 CFHT MegaCam 1148024 residual [0.005 0.012] sigma [0.2 0.5] 
+   2018-12-12T09:46:38.343Z V00 ksb_181212_094433 r residual [-0.021  0.034] sigma [-0.4  0.8] 
+   2018-12-13T08:00:27.248Z V00 ksb_181213_075822 r residual [ 0.083 -0.009] sigma [ 1.  -0.1] 
+   2018-12-14T06:18:48.437Z V00 ksb_181214_061717 r residual [-0.008 -0.031] sigma [-0.1 -0.7] 
+same with the places of code 2: chi2 23.3 {'a': np.float64(26.82952), 'e': np.float64(0.44527), 'i': np.float64(24.88595), 'node': np.float64(25.60536), 'peri': np.float64(75.26104), 'M': np.float64(0.5642), 'q': np.float64(14.88322), 'r': np.float64(14.8851)}
+   without {'night_left_out': '2009-12-13', 'measured_minus_predicted_arcsec': [-0.133, -0.007], 'expected_error_arcsec': [0.102, 0.038], 'a': 26.7121, 'e': 0.44269, 'q': 14.8868}
+   without {'night_left_out': '2009-12-14', 'measured_minus_predicted_arcsec': [0.122, -0.01], 'expected_error_arcsec': [0.1, 0.032], 'a': 26.7163, 'e': 0.44279, 'q': 14.8866}
+   without {'night_left_out': '2018-12-12', 'measured_minus_predicted_arcsec': [-0.045, 0.059], 'expected_error_arcsec': [0.117, 0.067], 'a': 26.8186, 'e': 0.44528, 'q': 14.8769}
+   without {'night_left_out': '2018-12-13', 'measured_minus_predicted_arcsec': [0.098, -0.011], 'expected_error_arcsec': [0.089, 0.073], 'a': 26.822, 'e': 0.44533, 'q': 14.8774}
+   without {'night_left_out': '2018-12-14', 'measured_minus_predicted_arcsec': [-0.011, -0.053], 'expected_error_arcsec': [0.119, 0.067], 'a': 26.8238, 'e': 0.44539, 'q': 14.8769}
+H per band (mean, scatter, number), G 0.15: {'z': [9.62, 0.09, 9], 'r': [9.96, 0.09, 11]}
+TESS (one pixel is 21 arcsec): {'S20 1-2': {'TESS_minus_ground_orbit_mean_arcsec': [10.8, -0.1], 'error_of_ground_orbit_there_arcsec': [13.4, 0.3], 'largest_single_arcsec': 14.0}, 'S47 1-1': {'TESS_minus_ground_orbit_mean_arcsec': [41.7, -10.0], 'error_of_ground_orbit_there_arcsec': [45.4, 13.4], 'largest_single_arcsec': 45.1}, 'orbit_with_TESS_added': {'a': [26.8279, 0.0179], 'e': [0.44559, 0.00033], 'q': [14.8736, 0.0011], 'chi2_ground': 21.6, 'TESS_largest_arcsec': 4.6, 'tess_error_used_arcsec': 7.35}}

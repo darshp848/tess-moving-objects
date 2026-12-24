@@ -1,0 +1,898 @@
+{
+ "object": "A14",
+ "code": "code 2, blind",
+ "positions": [
+  {
+   "image": "CFHT MegaCam 1147808",
+   "utc_mid": "2009-12-13T06:07:29.484",
+   "ra_deg": 28.98174682400457,
+   "dec_deg": 16.743735344659182,
+   "centroid_ra": 0.04728611001278055,
+   "centroid_dec": 0.044788469106794786,
+   "tie_ra": 0.01807904327678652,
+   "tie_dec": 0.01807904327678652,
+   "sn": 6.865878531638871,
+   "width_ratio": 1.4918717233237093,
+   "n_gaia": 37,
+   "gaia_rms_ra": 0.004206880971960036,
+   "gaia_rms_dec": 0.00622682428550625,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 54 px; planted width range 0.64-1.78; largest pixel above star shape 3.6 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.481,
+   "loo_rms_by_order": {
+    "1": [
+     0.14842589439477621,
+     0.2299359721397164
+    ],
+    "2": [
+     0.00884187570601613,
+     0.012037828075799067
+    ],
+    "3": [
+     0.005682457815227488,
+     0.008588303063840683
+    ]
+   },
+   "edge_dist_px": 54.27145454177389,
+   "offset_from_listed_arcsec": [
+    0.20230708735141242,
+    0.07149047379885691
+   ],
+   "pix": [
+    208.35148564569636,
+    3497.728545458226
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147809",
+   "utc_mid": "2009-12-13T06:11:17.754",
+   "ra_deg": 28.981666502639005,
+   "dec_deg": 16.743730212344914,
+   "centroid_ra": 0.03366116531262526,
+   "centroid_dec": 0.032503065083581556,
+   "tie_ra": 0.015101077056463299,
+   "tie_dec": 0.015101077056463299,
+   "sn": 10.572907381948617,
+   "width_ratio": 0.9090434764164992,
+   "n_gaia": 47,
+   "gaia_rms_ra": 0.003932714076068251,
+   "gaia_rms_dec": 0.006609933519303089,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 39 px; planted width range 0.72-1.52; largest pixel above star shape 1.2 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.518,
+   "loo_rms_by_order": {
+    "1": [
+     0.19139830400102367,
+     0.4256749270850174
+    ],
+    "2": [
+     0.008451417244225193,
+     0.01955279406939342
+    ],
+    "3": [
+     0.004803555585340306,
+     0.008573530548793062
+    ]
+   },
+   "edge_dist_px": 38.67371853773875,
+   "offset_from_listed_arcsec": [
+    0.14998042415396207,
+    0.10849637209171131
+   ],
+   "pix": [
+    155.96787986891275,
+    4571.326281462261
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147811",
+   "utc_mid": "2009-12-13T06:18:55.561",
+   "ra_deg": 28.981541607568147,
+   "dec_deg": 16.743687246048495,
+   "centroid_ra": 0.033782667276888986,
+   "centroid_dec": 0.03295799030730268,
+   "tie_ra": 0.015236879618033715,
+   "tie_dec": 0.0172318020643949,
+   "sn": 8.585735469969274,
+   "width_ratio": 0.9905720083961715,
+   "n_gaia": 45,
+   "gaia_rms_ra": 0.004513604577522025,
+   "gaia_rms_dec": 0.011981520923653502,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 72 px; planted width range 0.72-1.58; largest pixel above star shape 2.2 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.481,
+   "loo_rms_by_order": {
+    "1": [
+     0.1694168387608666,
+     0.3997790425523637
+    ],
+    "2": [
+     0.008894600421171005,
+     0.029731818048484928
+    ],
+    "3": [
+     0.006285965854390828,
+     0.014558625685263777
+    ]
+   },
+   "edge_dist_px": 71.751661371296,
+   "offset_from_listed_arcsec": [
+    0.1698095937175257,
+    0.06509028878611653
+   ],
+   "pix": [
+    267.7228309438766,
+    4538.248338628704
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147812",
+   "utc_mid": "2009-12-13T06:22:49.772",
+   "ra_deg": 28.98146293405017,
+   "dec_deg": 16.743675607979387,
+   "centroid_ra": 0.03233572810475877,
+   "centroid_dec": 0.03454308217879207,
+   "tie_ra": 0.01492303007939223,
+   "tie_dec": 0.015817086383915387,
+   "sn": 9.009059858216384,
+   "width_ratio": 1.0623546555711891,
+   "n_gaia": 43,
+   "gaia_rms_ra": 0.004914061587665254,
+   "gaia_rms_dec": 0.011164059521118055,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 110 px; planted width range 0.72-1.48; largest pixel above star shape 1.4 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.518,
+   "loo_rms_by_order": {
+    "1": [
+     0.1864409526227544,
+     0.40507714181825816
+    ],
+    "2": [
+     0.010287417239144944,
+     0.028006546452093568
+    ],
+    "3": [
+     0.0063129448957591075,
+     0.013687231182650852
+    ]
+   },
+   "edge_dist_px": 109.7557323884439,
+   "offset_from_listed_arcsec": [
+    0.1290082135254537,
+    0.0801194224998497
+   ],
+   "pix": [
+    198.90060578023443,
+    4500.244267611556
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147813",
+   "utc_mid": "2009-12-13T06:27:56.222",
+   "ra_deg": 28.981392705346252,
+   "dec_deg": 16.743658987063693,
+   "centroid_ra": 0.015198430795456788,
+   "centroid_dec": 0.01587535652623988,
+   "tie_ra": 0.017623114037349268,
+   "tie_dec": 0.017623114037349268,
+   "sn": 23.2375696444952,
+   "width_ratio": 0.9695086440771599,
+   "n_gaia": 32,
+   "gaia_rms_ra": 0.004488411601769895,
+   "gaia_rms_dec": 0.004649148195346804,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 58 px; planted width range 0.90-1.17; largest pixel above star shape 1.9 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.592,
+   "loo_rms_by_order": {
+    "1": [
+     0.15311370391720358,
+     0.2349863269349948
+    ],
+    "2": [
+     0.009644467757465438,
+     0.01272706571767357
+    ],
+    "3": [
+     0.006787617216625706,
+     0.007589380215569653
+    ]
+   },
+   "edge_dist_px": 57.90927255678935,
+   "offset_from_listed_arcsec": [
+    0.18838821822620963,
+    0.09476855386689796
+   ],
+   "pix": [
+    216.76815424393257,
+    3495.0907274432107
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147814",
+   "utc_mid": "2009-12-13T06:31:44.327",
+   "ra_deg": 28.981306074352798,
+   "dec_deg": 16.74363879755789,
+   "centroid_ra": 0.01872825183500911,
+   "centroid_dec": 0.017088771088919614,
+   "tie_ra": 0.01625680213088156,
+   "tie_dec": 0.01625680213088156,
+   "sn": 21.237239116855434,
+   "width_ratio": 0.9452502843901465,
+   "n_gaia": 40,
+   "gaia_rms_ra": 0.005066582559341375,
+   "gaia_rms_dec": 0.004900263426914135,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 42 px; planted width range 0.88-1.17; largest pixel above star shape 1.6 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.592,
+   "loo_rms_by_order": {
+    "1": [
+     0.16377427547636478,
+     0.24646357872943828
+    ],
+    "2": [
+     0.009552671714709866,
+     0.012645933649387419
+    ],
+    "3": [
+     0.007336942610733581,
+     0.006703810709119857
+    ]
+   },
+   "edge_dist_px": 41.90017303324976,
+   "offset_from_listed_arcsec": [
+    0.11414791723766927,
+    0.077528538039432
+   ],
+   "pix": [
+    164.31280995666265,
+    3495.0998269667502
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147816",
+   "utc_mid": "2009-12-13T06:39:25.142",
+   "ra_deg": 28.981176167386447,
+   "dec_deg": 16.74361574964341,
+   "centroid_ra": 0.02347951335497152,
+   "centroid_dec": 0.02574370250109311,
+   "tie_ra": 0.016558772582783522,
+   "tie_dec": 0.016558772582783522,
+   "sn": 18.011168876165073,
+   "width_ratio": 1.0122696126944986,
+   "n_gaia": 33,
+   "gaia_rms_ra": 0.006639670806058924,
+   "gaia_rms_dec": 0.0044331688222924385,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 75 px; planted width range 0.85-1.19; largest pixel above star shape 1.8 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.7215,
+   "loo_rms_by_order": {
+    "1": [
+     0.16480114563361095,
+     0.2671665287618221
+    ],
+    "2": [
+     0.01092884785627575,
+     0.012773425655836394
+    ],
+    "3": [
+     0.0102803038471271,
+     0.006518635334788721
+    ]
+   },
+   "edge_dist_px": 74.56439378930918,
+   "offset_from_listed_arcsec": [
+    0.11965783014525526,
+    0.10655958087287605
+   ],
+   "pix": [
+    275.68385392786854,
+    3494.435606210691
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1147817",
+   "utc_mid": "2009-12-13T06:43:13.948",
+   "ra_deg": 28.981093401393892,
+   "dec_deg": 16.743599928369715,
+   "centroid_ra": 0.025414353353593308,
+   "centroid_dec": 0.026397483918463593,
+   "tie_ra": 0.01628224504923841,
+   "tie_dec": 0.01628224504923841,
+   "sn": 18.313958292655844,
+   "width_ratio": 0.9606957932578329,
+   "n_gaia": 42,
+   "gaia_rms_ra": 0.005447617032417038,
+   "gaia_rms_dec": 0.0049469676864360495,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 113 px; planted width range 0.85-1.16; largest pixel above star shape 1.9 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.7585000000000001,
+   "loo_rms_by_order": {
+    "1": [
+     0.1507802408238135,
+     0.23288572399460825
+    ],
+    "2": [
+     0.0099125467269242,
+     0.010583518459103406
+    ],
+    "3": [
+     0.007705895360681521,
+     0.0065630369425347555
+    ]
+   },
+   "edge_dist_px": 112.88943794475199,
+   "offset_from_listed_arcsec": [
+    0.05943157878411642,
+    0.10521567381159957
+   ],
+   "pix": [
+    206.60000027927302,
+    3494.110562055248
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148015",
+   "utc_mid": "2009-12-14T05:20:21.858",
+   "ra_deg": 28.95766057561056,
+   "dec_deg": 16.737822764364424,
+   "centroid_ra": 0.022078571379673496,
+   "centroid_dec": 0.022560885049273463,
+   "tie_ra": 0.008002298515144616,
+   "tie_dec": 0.008002298515144616,
+   "sn": 21.864233724453143,
+   "width_ratio": 0.9915374188679515,
+   "n_gaia": 40,
+   "gaia_rms_ra": 0.008427981279581926,
+   "gaia_rms_dec": 0.0057563656265588806,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 173 px; planted width range 0.88-1.14; largest pixel above star shape 1.6 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.7955,
+   "loo_rms_by_order": {
+    "1": [
+     0.15740395733951534,
+     0.2790952574381209
+    ],
+    "2": [
+     0.011151638477858137,
+     0.013002699620068177
+    ],
+    "3": [
+     0.012134011108695724,
+     0.009768408824358189
+    ]
+   },
+   "edge_dist_px": 173.23194916259763,
+   "offset_from_listed_arcsec": [
+    -0.2418849703748326,
+    -0.029402121075518664
+   ],
+   "pix": [
+    660.7359629290154,
+    3491.7680508374024
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148016",
+   "utc_mid": "2009-12-14T05:24:10.069",
+   "ra_deg": 28.957585306980185,
+   "dec_deg": 16.737822413601943,
+   "centroid_ra": 0.020058701218967957,
+   "centroid_dec": 0.02132303752719091,
+   "tie_ra": 0.008116445707714783,
+   "tie_dec": 0.008116445707714783,
+   "sn": 20.56693609802155,
+   "width_ratio": 1.0730010026601613,
+   "n_gaia": 40,
+   "gaia_rms_ra": 0.005797412171724264,
+   "gaia_rms_dec": 0.004394687833600322,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 156 px; planted width range 0.88-1.17; largest pixel above star shape 2.9 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.7585000000000001,
+   "loo_rms_by_order": {
+    "1": [
+     0.16532587242451233,
+     0.2592291739221477
+    ],
+    "2": [
+     0.010856656696843433,
+     0.00959530032660516
+    ],
+    "3": [
+     0.007257947637893365,
+     0.0068197524031318735
+    ]
+   },
+   "edge_dist_px": 156.35691614618554,
+   "offset_from_listed_arcsec": [
+    -0.27685907243232377,
+    0.02480302086551274
+   ],
+   "pix": [
+    607.0151098717654,
+    3492.6430838538145
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148017",
+   "utc_mid": "2009-12-14T05:27:59.106",
+   "ra_deg": 28.95752489150117,
+   "dec_deg": 16.737794677955797,
+   "centroid_ra": 0.019208939154120485,
+   "centroid_dec": 0.019336263865006482,
+   "tie_ra": 0.00886617790185845,
+   "tie_dec": 0.00886617790185845,
+   "sn": 24.561826343356323,
+   "width_ratio": 0.9191978973218426,
+   "n_gaia": 38,
+   "gaia_rms_ra": 0.005402964665923149,
+   "gaia_rms_dec": 0.004657763890398833,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 121 px; planted width range 0.91-1.14; largest pixel above star shape 2.2 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.7030000000000001,
+   "loo_rms_by_order": {
+    "1": [
+     0.15966940454591824,
+     0.26897345484925433
+    ],
+    "2": [
+     0.008674229323191417,
+     0.012304515200771166
+    ],
+    "3": [
+     0.007959072348643351,
+     0.007291931079043435
+    ]
+   },
+   "edge_dist_px": 120.50285757120946,
+   "offset_from_listed_arcsec": [
+    -0.2598141195887844,
+    -0.01937653261608365
+   ],
+   "pix": [
+    679.0003650301746,
+    3490.4971424287905
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148018",
+   "utc_mid": "2009-12-14T05:31:47.975",
+   "ra_deg": 28.957461268754155,
+   "dec_deg": 16.737779578092255,
+   "centroid_ra": 0.018386362955678862,
+   "centroid_dec": 0.01833225285589246,
+   "tie_ra": 0.008013147565430248,
+   "tie_dec": 0.008013147565430248,
+   "sn": 24.171149974260825,
+   "width_ratio": 0.9824248610316437,
+   "n_gaia": 38,
+   "gaia_rms_ra": 0.0067088438824862515,
+   "gaia_rms_dec": 0.005767489133584709,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 190 px; planted width range 0.89-1.13; largest pixel above star shape 2.3 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.666,
+   "loo_rms_by_order": {
+    "1": [
+     0.16235961751788272,
+     0.2777579596632966
+    ],
+    "2": [
+     0.01263606369780237,
+     0.015191795803202693
+    ],
+    "3": [
+     0.009251761605738087,
+     0.008780686575266069
+    ]
+   },
+   "edge_dist_px": 190.27093809196094,
+   "offset_from_listed_arcsec": [
+    -0.2539920662058639,
+    -0.01810825976853352
+   ],
+   "pix": [
+    718.9404486650564,
+    3490.729061908039
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148019",
+   "utc_mid": "2009-12-14T05:35:42.492",
+   "ra_deg": 28.957389745764928,
+   "dec_deg": 16.737762875014564,
+   "centroid_ra": 0.014318204998713037,
+   "centroid_dec": 0.01366584043600429,
+   "tie_ra": 0.007882746551934843,
+   "tie_dec": 0.007882746551934843,
+   "sn": 28.5994654811168,
+   "width_ratio": 1.000365544477935,
+   "n_gaia": 40,
+   "gaia_rms_ra": 0.005680394556778983,
+   "gaia_rms_dec": 0.004555378961416693,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 228 px; planted width range 0.91-1.12; largest pixel above star shape 1.5 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.629,
+   "loo_rms_by_order": {
+    "1": [
+     0.15721076878404203,
+     0.2718312300018019
+    ],
+    "2": [
+     0.008985421177211874,
+     0.014675759890343669
+    ],
+    "3": [
+     0.007653373109455815,
+     0.006217076532709535
+    ]
+   },
+   "edge_dist_px": 227.87066847717597,
+   "offset_from_listed_arcsec": [
+    -0.2698490286191846,
+    -0.021238668733327203
+   ],
+   "pix": [
+    649.7445887149778,
+    3490.129331522824
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148020",
+   "utc_mid": "2009-12-14T05:40:46.359",
+   "ra_deg": 28.957296978329232,
+   "dec_deg": 16.737747885707023,
+   "centroid_ra": 0.022288680595088563,
+   "centroid_dec": 0.024522932125740474,
+   "tie_ra": 0.009007897709511886,
+   "tie_dec": 0.009007897709511886,
+   "sn": 13.608801916833935,
+   "width_ratio": 0.8716732455468899,
+   "n_gaia": 37,
+   "gaia_rms_ra": 0.004618459462349997,
+   "gaia_rms_dec": 0.005503626962641342,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 174 px; planted width range 0.83-1.26; largest pixel above star shape 1.5 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.481,
+   "loo_rms_by_order": {
+    "1": [
+     0.1420344003639394,
+     0.2479450654485902
+    ],
+    "2": [
+     0.007594149532315357,
+     0.009204695988310361
+    ],
+    "3": [
+     0.006409578906089877,
+     0.007853976950391701
+    ]
+   },
+   "edge_dist_px": 174.10124678709917,
+   "offset_from_listed_arcsec": [
+    -0.2907196899125299,
+    -0.0013436528598835856
+   ],
+   "pix": [
+    666.1927896910996,
+    3490.898753212901
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148021",
+   "utc_mid": "2009-12-14T05:44:36.235",
+   "ra_deg": 28.95722209944719,
+   "dec_deg": 16.73773055558187,
+   "centroid_ra": 0.02654033746512522,
+   "centroid_dec": 0.02835531509419478,
+   "tie_ra": 0.007820606214496364,
+   "tie_dec": 0.007820606214496364,
+   "sn": 13.597138828757846,
+   "width_ratio": 1.173624296645538,
+   "n_gaia": 38,
+   "gaia_rms_ra": 0.004365559872242031,
+   "gaia_rms_dec": 0.005105968527991947,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 158 px; planted width range 0.83-1.26; largest pixel above star shape 1.7 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.5549999999999999,
+   "loo_rms_by_order": {
+    "1": [
+     0.1544150131436077,
+     0.2651657229621831
+    ],
+    "2": [
+     0.007766342001576787,
+     0.009859703111231358
+    ],
+    "3": [
+     0.00603856099548259,
+     0.007007474874709988
+    ]
+   },
+   "edge_dist_px": 158.1252672544142,
+   "offset_from_listed_arcsec": [
+    -0.32271116364157293,
+    -0.00785928075984243
+   ],
+   "pix": [
+    613.4744614302747,
+    3490.874732745586
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148022",
+   "utc_mid": "2009-12-14T05:48:24.451",
+   "ra_deg": 28.957175293673235,
+   "dec_deg": 16.73771526859332,
+   "centroid_ra": 0.021654610941129925,
+   "centroid_dec": 0.02422057542673034,
+   "tie_ra": 0.008922605159005377,
+   "tie_dec": 0.008922605159005377,
+   "sn": 15.072255090804981,
+   "width_ratio": 0.9641213515649989,
+   "n_gaia": 37,
+   "gaia_rms_ra": 0.004751094400310283,
+   "gaia_rms_dec": 0.005787857621436573,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 121 px; planted width range 0.83-1.28; largest pixel above star shape 1.9 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.518,
+   "loo_rms_by_order": {
+    "1": [
+     0.1520654230258321,
+     0.2525604146400952
+    ],
+    "2": [
+     0.00827887963800393,
+     0.009175239447565086
+    ],
+    "3": [
+     0.0073309319049021104,
+     0.008515537894740034
+    ]
+   },
+   "edge_dist_px": 120.87660357369987,
+   "offset_from_listed_arcsec": [
+    -0.25955536268619506,
+    -0.007423396795079963
+   ],
+   "pix": [
+    684.490639822763,
+    3490.1233964263
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148023",
+   "utc_mid": "2009-12-14T05:52:13.221",
+   "ra_deg": 28.957093724579277,
+   "dec_deg": 16.73769288414807,
+   "centroid_ra": 0.023115736554338236,
+   "centroid_dec": 0.023673694371138587,
+   "tie_ra": 0.007955522665484936,
+   "tie_dec": 0.007955522665484936,
+   "sn": 13.45637180713192,
+   "width_ratio": 1.0082961787704603,
+   "n_gaia": 37,
+   "gaia_rms_ra": 0.004603805085488772,
+   "gaia_rms_dec": 0.005379798469206521,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 192 px; planted width range 0.81-1.26; largest pixel above star shape 1.8 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.5365000000000001,
+   "loo_rms_by_order": {
+    "1": [
+     0.13934917877352726,
+     0.25827198466160717
+    ],
+    "2": [
+     0.009121147273863784,
+     0.015208857526803666
+    ],
+    "3": [
+     0.007311413711973974,
+     0.008131520891723249
+    ]
+   },
+   "edge_dist_px": 191.69731280062797,
+   "offset_from_listed_arcsec": [
+    -0.31569956542156036,
+    -0.032403453916648874
+   ],
+   "pix": [
+    725.0638141526991,
+    3489.302687199372
+   ]
+  },
+  {
+   "image": "CFHT MegaCam 1148024",
+   "utc_mid": "2009-12-14T05:56:02.305",
+   "ra_deg": 28.95703200933326,
+   "dec_deg": 16.737691207521927,
+   "centroid_ra": 0.018574262028412097,
+   "centroid_dec": 0.023017808738754385,
+   "tie_ra": 0.010267324609960032,
+   "tie_dec": 0.010267324609960032,
+   "sn": 12.895981381994552,
+   "width_ratio": 0.8785042863261296,
+   "n_gaia": 38,
+   "gaia_rms_ra": 0.004325081794240869,
+   "gaia_rms_dec": 0.006400361145690955,
+   "mag": null,
+   "band": "z",
+   "note": "plate model order 3 by leave-one-out scatter; edge 229 px; planted width range 0.82-1.23; largest pixel above star shape 1.4 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 0.4995,
+   "loo_rms_by_order": {
+    "1": [
+     0.15171401085141287,
+     0.2501270235166194
+    ],
+    "2": [
+     0.00793989489728598,
+     0.015578419041636973
+    ],
+    "3": [
+     0.00593922693964143,
+     0.009243112848463108
+    ]
+   },
+   "edge_dist_px": 229.23627326785527,
+   "offset_from_listed_arcsec": [
+    -0.30308954966282164,
+    0.01724081461358295
+   ],
+   "pix": [
+    655.7452602332233,
+    3488.7637267321447
+   ]
+  },
+  {
+   "image": "ksb_181212_094433 r",
+   "utc_mid": "2018-12-12T09:46:38.342",
+   "ra_deg": 94.70586649736792,
+   "dec_deg": 48.02724455725989,
+   "centroid_ra": 0.04829005742996571,
+   "centroid_dec": 0.042372133800703496,
+   "tie_ra": 0.0013751437329133525,
+   "tie_dec": 0.0015241490303967802,
+   "sn": 19.431376811969386,
+   "width_ratio": 1.0848667283140563,
+   "n_gaia": 303,
+   "gaia_rms_ra": 0.009863720230019222,
+   "gaia_rms_dec": 0.013180671480862357,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 1140 px; planted width range 0.90-1.16; largest pixel above star shape 2.3 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 1.4982000000000002,
+   "loo_rms_by_order": {
+    "1": [
+     0.30143321267306117,
+     0.23919551495111946
+    ],
+    "2": [
+     0.017761159954954565,
+     0.01686785955738321
+    ],
+    "3": [
+     0.010185075021177206,
+     0.013606354174701496
+    ]
+   },
+   "edge_dist_px": 1140.0662472570662,
+   "offset_from_listed_arcsec": [
+    -0.004332244901304365,
+    0.1422115075686807
+   ],
+   "pix": [
+    1909.4015692486128,
+    2939.933752742934
+   ]
+  },
+  {
+   "image": "ksb_181213_075822 r",
+   "utc_mid": "2018-12-13T08:00:27.249",
+   "ra_deg": 94.63989542366642,
+   "dec_deg": 48.038020283811115,
+   "centroid_ra": 0.08943351291913268,
+   "centroid_dec": 0.07259891021713445,
+   "tie_ra": 0.002476361482192826,
+   "tie_dec": 0.002080076502179127,
+   "sn": 16.266246705853,
+   "width_ratio": 1.0658493437881533,
+   "n_gaia": 281,
+   "gaia_rms_ra": 0.019962094662049273,
+   "gaia_rms_dec": 0.016762425962277006,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 776 px; planted width range 0.86-1.19; largest pixel above star shape 2.3 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 2.1792000000000002,
+   "loo_rms_by_order": {
+    "1": [
+     0.26167431689541204,
+     0.2601258560090188
+    ],
+    "2": [
+     0.02530620250326095,
+     0.02005410827828496
+    ],
+    "3": [
+     0.02075733263548203,
+     0.017356692675096545
+    ]
+   },
+   "edge_dist_px": 775.7666298762256,
+   "offset_from_listed_arcsec": [
+    0.04323029615863122,
+    0.06009099622091955
+   ],
+   "pix": [
+    1816.1871636630128,
+    3304.2333701237744
+   ]
+  },
+  {
+   "image": "ksb_181214_061717 r",
+   "utc_mid": "2018-12-14T06:18:48.436",
+   "ra_deg": 94.57330276573502,
+   "dec_deg": 48.04836803558944,
+   "centroid_ra": 0.040930209444799866,
+   "centroid_dec": 0.03697201246892039,
+   "tie_ra": 0.0020671539457907994,
+   "tie_dec": 0.0020769281495828062,
+   "sn": 20.89249021466066,
+   "width_ratio": 0.9507419747198361,
+   "n_gaia": 218,
+   "gaia_rms_ra": 0.011252058297381322,
+   "gaia_rms_dec": 0.011920562499534035,
+   "mag": null,
+   "band": "r",
+   "note": "plate model order 3 by leave-one-out scatter; edge 424 px; planted width range 0.91-1.13; largest pixel above star shape 2.2 sigma; masked pixels in 1 FWHM 0; planted copies 250, lost 0; floor of 0.020 arcsec not included",
+   "fwhm_arcsec": 1.589,
+   "loo_rms_by_order": {
+    "1": [
+     0.2173460456769709,
+     0.25526275085770755
+    ],
+    "2": [
+     0.019326551668404045,
+     0.01814964761219215
+    ],
+    "3": [
+     0.011861590260751906,
+     0.012354212896842267
+    ]
+   },
+   "edge_dist_px": 423.72839270219583,
+   "offset_from_listed_arcsec": [
+    0.1030792398307134,
+    -0.1380564331299583
+   ],
+   "pix": [
+    1731.6454750456953,
+    3656.271607297804
+   ]
+  }
+ ],
+ "not_measured": [
+  {
+   "image": "CFHT MegaCam 1147810",
+   "reason": "edge: source 1.7 px from the end of the chip data, 10.0 needed (S/N 11.7 there, rough place 28.98159 16.74368, not to be used)"
+  },
+  {
+   "image": "CFHT MegaCam 1147815",
+   "reason": "edge: source 4.4 px from the end of the chip data, 10.0 needed (S/N 23.7 there, rough place 28.98124 16.74363, not to be used)"
+  }
+ ]
+}

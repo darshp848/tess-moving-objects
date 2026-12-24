@@ -1,0 +1,7 @@
+"""A14: does one group of nights plus the TESS-only orbit predict the other group? TESS as ten geocentric places of n1_orbit0 (11.6 arcsec each)."""
+import sys, json, numpy as np; sys.path.insert(0, sys.path[0]); from orbit import *
+P = json.load(open('mpc/A14.json'))['positions']; q = json.load(open('/tmp/w/tessorb_A14.json')); jd, O = observer([p['utc_mid'] for p in P], [p['stn'] for p in P]); ra, de = (np.array([p[k] for p in P]) for k in ('ra_deg', 'dec_deg')); s = np.array([[p['rms_ra'], p['rms_dec']] for p in P])
+t = np.r_[2458855. + np.linspace(-11, 11, 5), 2459593. + np.linspace(-11, 11, 5)]; o = np.array([(K[0, 3].compute(j) + K[3, 399].compute(j)) / AU for j in t]); S = sky(np.array(q['x']), q['ep'], t, o)[0]
+for n, k in (('2009', jd < 2457000), ('2018', jd > 2457000)):
+    x, C, r, c = fit(np.array(q['x']), q['ep'], np.r_[jd[k], t], np.vstack([O[k], o]), np.r_[ra[k], S[:, 0]], np.r_[de[k], S[:, 1]], np.vstack([s[k], np.full((10, 2), 11.6)])); T, U = predict(x, C, q['ep'], jd[~k], O[~k]); d = diff(ra[~k], de[~k], T[:, 0], T[:, 1])
+    for j in (0, len(d) // 2, -1): W = U[j] + np.diag(s[~k][j]**2); w, V = np.linalg.eigh(W); print(f'TESS + {n}: chi2 {c:.1f}; other group, measured minus predicted', d[j].round(2), 'arcsec, 1 sigma', np.sqrt(np.diag(W)).round(2), 'along/across the error ellipse in sigma', (d[j] @ V[:, 1] / w[1]**.5).round(2), (d[j] @ V[:, 0] / w[0]**.5).round(2), 'short axis', round(w[0]**.5, 2))

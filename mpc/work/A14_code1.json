@@ -1,0 +1,3920 @@
+{
+ "object": "A14",
+ "code": "mpc/code/A14_code1.py",
+ "written_utc": "2026-12-24T21:23:54Z",
+ "positions": [
+  {
+   "image": "CFHT MegaCam 1147808",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:05:59.410Z",
+   "exptime_s": 180.138,
+   "utc_mid": "2009-12-13T06:07:29.479Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.01 s; file written 187 s after the start, i.e. 6 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.98174991837556,
+   "dec_deg": 16.74375675777954,
+   "centroid_ra": 0.029982477850589013,
+   "centroid_dec": 0.031028402801723684,
+   "tie_ra": 0.006370083534296174,
+   "tie_dec": 0.007477139169973928,
+   "floor": 0.02,
+   "rms_ra": 0.03659954838922158,
+   "rms_dec": 0.0376652278712498,
+   "sn": 8.03,
+   "width_ratio": 1.008,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.589,
+   "mag_err": 0.136,
+   "n_phot": 11,
+   "program": "09BT04",
+   "expnum": "1147808",
+   "n_gaia": 22,
+   "gaia_rms_ra": 0.0043792855776431825,
+   "gaia_rms_dec": 0.004789870013800521,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.06671543571053075,
+    "2": 0.0056532543167252805
+   },
+   "edge_px": 53.8,
+   "fwhm_arcsec": 0.469,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147808p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148020",
+     "date": "2009-12-14",
+     "sn": 2.23,
+     "sn_at_exact_place": 1.24,
+     "sn_object_would_have": 10.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1148021",
+     "date": "2009-12-14",
+     "sn": 2.99,
+     "sn_at_exact_place": -0.84,
+     "sn_object_would_have": 10.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1148022",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 1 px from the chip edge, not used"
+    },
+    {
+     "image": "1148023",
+     "date": "2009-12-14",
+     "sn": 1.76,
+     "sn_at_exact_place": 0.52,
+     "sn_object_would_have": 9.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1148024",
+     "date": "2009-12-14",
+     "sn": 2.5,
+     "sn_at_exact_place": 0.76,
+     "sn_object_would_have": 11.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 2.5,
+     "sn_at_exact_place": 1.0,
+     "sn_object_would_have": 10.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 2.37,
+     "sn_at_exact_place": -1.38,
+     "sn_object_would_have": 11.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 3 px from the chip edge, not used"
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 1.37,
+     "sn_at_exact_place": -0.35,
+     "sn_object_would_have": 8.4,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 8.03,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.213,
+      0.149
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.008,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.63,
+      1.548
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.393,
+     "its_sn": 3.16,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 53.8,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 3.29
+    }
+   },
+   "pass": true,
+   "note": "leftover flux beside the source at S/N 3.2, under the limit of 3.5"
+  },
+  {
+   "image": "CFHT MegaCam 1147809",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:09:47.680Z",
+   "exptime_s": 180.14,
+   "utc_mid": "2009-12-13T06:11:17.750Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 186 s after the start, i.e. 6 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.981668070562428,
+   "dec_deg": 16.743730990943114,
+   "centroid_ra": 0.028097015910032653,
+   "centroid_dec": 0.02866142970610772,
+   "tie_ra": 0.0072201800220786224,
+   "tie_dec": 0.00938410219276841,
+   "floor": 0.02,
+   "rms_ra": 0.03523596603755673,
+   "rms_dec": 0.03618755209685334,
+   "sn": 9.01,
+   "width_ratio": 0.927,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.333,
+   "mag_err": 0.121,
+   "n_phot": 11,
+   "program": "09BT04",
+   "expnum": "1147809",
+   "n_gaia": 22,
+   "gaia_rms_ra": 0.004870326096113555,
+   "gaia_rms_dec": 0.005967073507762311,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.06718553733580863,
+    "2": 0.007240167108924775
+   },
+   "edge_px": 38.6,
+   "fwhm_arcsec": 0.49,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147809p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148020",
+     "date": "2009-12-14",
+     "sn": 2.74,
+     "sn_at_exact_place": 1.9,
+     "sn_object_would_have": 14.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1148021",
+     "date": "2009-12-14",
+     "sn": 2.97,
+     "sn_at_exact_place": -0.81,
+     "sn_object_would_have": 13.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1148022",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 2 px from the chip edge, not used"
+    },
+    {
+     "image": "1148023",
+     "date": "2009-12-14",
+     "sn": 1.64,
+     "sn_at_exact_place": 0.83,
+     "sn_object_would_have": 10.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1148024",
+     "date": "2009-12-14",
+     "sn": 2.21,
+     "sn_at_exact_place": -0.44,
+     "sn_object_would_have": 14.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 2.52,
+     "sn_at_exact_place": 1.02,
+     "sn_object_would_have": 12.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 2.21,
+     "sn_at_exact_place": -1.1,
+     "sn_object_would_have": 13.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 3 px from the chip edge, not used"
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 1.24,
+     "sn_at_exact_place": -0.68,
+     "sn_object_would_have": 10.4,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 9.01,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.155,
+      0.111
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.927,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.705,
+      1.311
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.112,
+     "its_sn": 1.01,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 38.6,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.15
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147810",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:13:36.290Z",
+   "exptime_s": 180.1260071,
+   "utc_mid": "2009-12-13T06:15:06.353Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.01 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.98162854428767,
+   "dec_deg": 16.743667792482903,
+   "centroid_ra": 0.02617961382760735,
+   "centroid_dec": 0.025157162593978728,
+   "tie_ra": 0.007302464615567953,
+   "tie_dec": 0.009132450336491713,
+   "floor": 0.02,
+   "rms_ra": 0.03374460208128512,
+   "rms_dec": 0.033410843732662156,
+   "sn": 9.53,
+   "width_ratio": 4.0,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.338,
+   "mag_err": 0.114,
+   "n_phot": 10,
+   "program": "09BT04",
+   "expnum": "1147810",
+   "n_gaia": 21,
+   "gaia_rms_ra": 0.004419727887719279,
+   "gaia_rms_dec": 0.005206300617469244,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.06896975342541302,
+    "2": 0.006346409948381861
+   },
+   "edge_px": 2.0,
+   "fwhm_arcsec": 0.476,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147810p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148020",
+     "date": "2009-12-14",
+     "sn": 2.23,
+     "sn_at_exact_place": -0.29,
+     "sn_object_would_have": 12.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1148021",
+     "date": "2009-12-14",
+     "sn": 2.95,
+     "sn_at_exact_place": 1.18,
+     "sn_object_would_have": 12.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1148022",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 3 px from the chip edge, not used"
+    },
+    {
+     "image": "1148023",
+     "date": "2009-12-14",
+     "sn": 1.58,
+     "sn_at_exact_place": 0.02,
+     "sn_object_would_have": 10.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1148024",
+     "date": "2009-12-14",
+     "sn": 2.34,
+     "sn_at_exact_place": 0.02,
+     "sn_object_would_have": 14.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 2.59,
+     "sn_at_exact_place": -1.47,
+     "sn_object_would_have": 13.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 2.3,
+     "sn_at_exact_place": -0.44,
+     "sn_object_would_have": 12.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 4 px from the chip edge, not used"
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 1.19,
+     "sn_at_exact_place": 0.2,
+     "sn_object_would_have": 10.2,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 9.53,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.244,
+      -0.061
+     ]
+    },
+    "2": {
+     "ok": false,
+     "width_ratio": 4.0,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.652,
+      1.37
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": false,
+     "largest_second_source_fraction": 0.604,
+     "its_sn": 5.75,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": false,
+     "edge_px": 2.0,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 3.18
+    }
+   },
+   "pass": false,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147811",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:17:25.490Z",
+   "exptime_s": 180.1390076,
+   "utc_mid": "2009-12-13T06:18:55.560Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 6 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.98154133774706,
+   "dec_deg": 16.743705659383902,
+   "centroid_ra": 0.030222005753389552,
+   "centroid_dec": 0.02789602188522984,
+   "tie_ra": 0.006513191978531241,
+   "tie_dec": 0.007289050687344804,
+   "floor": 0.02,
+   "rms_ra": 0.03682107143344847,
+   "rms_dec": 0.03509014529670551,
+   "sn": 9.21,
+   "width_ratio": 0.769,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.33,
+   "mag_err": 0.118,
+   "n_phot": 12,
+   "program": "09BT04",
+   "expnum": "1147811",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.004369114338831239,
+   "gaia_rms_dec": 0.004570690868360536,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.06536549487331683,
+    "2": 0.005889788334339404
+   },
+   "edge_px": 71.5,
+   "fwhm_arcsec": 0.477,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147811p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148020",
+     "date": "2009-12-14",
+     "sn": 2.52,
+     "sn_at_exact_place": -1.68,
+     "sn_object_would_have": 14.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1148021",
+     "date": "2009-12-14",
+     "sn": 2.9,
+     "sn_at_exact_place": 1.06,
+     "sn_object_would_have": 12.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1148022",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 2 px from the chip edge, not used"
+    },
+    {
+     "image": "1148023",
+     "date": "2009-12-14",
+     "sn": 1.87,
+     "sn_at_exact_place": -1.09,
+     "sn_object_would_have": 12.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1148024",
+     "date": "2009-12-14",
+     "sn": 2.44,
+     "sn_at_exact_place": -0.34,
+     "sn_object_would_have": 14.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 2.37,
+     "sn_at_exact_place": -0.37,
+     "sn_object_would_have": 11.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 2.19,
+     "sn_at_exact_place": -0.65,
+     "sn_object_would_have": 13.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 4 px from the chip edge, not used"
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 1.83,
+     "sn_at_exact_place": 0.0,
+     "sn_object_would_have": 12.2,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 9.21,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.169,
+      0.131
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.769,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.707,
+      1.495
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.225,
+     "its_sn": 2.07,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 71.5,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.6
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147812",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:21:19.710Z",
+   "exptime_s": 180.134,
+   "utc_mid": "2009-12-13T06:22:49.777Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.01 s; file written 186 s after the start, i.e. 6 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.98146798307298,
+   "dec_deg": 16.74369495010258,
+   "centroid_ra": 0.03264915504797894,
+   "centroid_dec": 0.02921654188255476,
+   "tie_ra": 0.006773530788325154,
+   "tie_dec": 0.0077159679685785895,
+   "floor": 0.02,
+   "rms_ra": 0.03888249020687021,
+   "rms_dec": 0.03623730786450902,
+   "sn": 9.08,
+   "width_ratio": 1.053,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.395,
+   "mag_err": 0.12,
+   "n_phot": 12,
+   "program": "09BT04",
+   "expnum": "1147812",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.0045727910467410985,
+   "gaia_rms_dec": 0.004799000274677599,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.06524360193824544,
+    "2": 0.0061528952721794
+   },
+   "edge_px": 109.6,
+   "fwhm_arcsec": 0.489,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147812p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148020",
+     "date": "2009-12-14",
+     "sn": 2.21,
+     "sn_at_exact_place": -1.55,
+     "sn_object_would_have": 11.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1148021",
+     "date": "2009-12-14",
+     "sn": 2.87,
+     "sn_at_exact_place": 0.08,
+     "sn_object_would_have": 11.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1148022",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 2 px from the chip edge, not used"
+    },
+    {
+     "image": "1148023",
+     "date": "2009-12-14",
+     "sn": 2.36,
+     "sn_at_exact_place": -0.03,
+     "sn_object_would_have": 10.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1148024",
+     "date": "2009-12-14",
+     "sn": 2.3,
+     "sn_at_exact_place": 1.03,
+     "sn_object_would_have": 15.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 2.73,
+     "sn_at_exact_place": -0.52,
+     "sn_object_would_have": 13.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 1.49,
+     "sn_at_exact_place": -0.29,
+     "sn_object_would_have": 11.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 4 px from the chip edge, not used"
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 1.85,
+     "sn_at_exact_place": 0.06,
+     "sn_object_would_have": 12.1,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 9.08,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.146,
+      0.15
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.053,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.708,
+      1.465
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.176,
+     "its_sn": 1.59,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 109.6,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.56
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147813",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:26:26.160Z",
+   "exptime_s": 180.13,
+   "utc_mid": "2009-12-13T06:27:56.225Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 186 s after the start, i.e. 6 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.981391220515754,
+   "dec_deg": 16.743660732279494,
+   "centroid_ra": 0.01324722661131853,
+   "centroid_dec": 0.014487688543412473,
+   "tie_ra": 0.006091748885307181,
+   "tie_dec": 0.0059635119513908146,
+   "floor": 0.02,
+   "rms_ra": 0.024750725592864287,
+   "rms_dec": 0.025405837796170117,
+   "sn": 22.19,
+   "width_ratio": 0.966,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.805,
+   "mag_err": 0.051,
+   "n_phot": 9,
+   "program": "09BT04",
+   "expnum": "1147813",
+   "n_gaia": 22,
+   "gaia_rms_ra": 0.003787267230415032,
+   "gaia_rms_dec": 0.00383441948506897,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.07133453721327347,
+    "2": 0.005279231092724648
+   },
+   "edge_px": 57.9,
+   "fwhm_arcsec": 0.565,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147813p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148015",
+     "date": "2009-12-14",
+     "sn": 1.62,
+     "sn_at_exact_place": -0.74,
+     "sn_object_would_have": 18.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1148016",
+     "date": "2009-12-14",
+     "sn": 2.12,
+     "sn_at_exact_place": -1.51,
+     "sn_object_would_have": 20.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1148017",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 4 px from the chip edge, not used"
+    },
+    {
+     "image": "1148018",
+     "date": "2009-12-14",
+     "sn": 2.02,
+     "sn_at_exact_place": 0.59,
+     "sn_object_would_have": 21.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1148019",
+     "date": "2009-12-14",
+     "sn": 1.52,
+     "sn_at_exact_place": 0.46,
+     "sn_object_would_have": 17.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 1.46,
+     "sn_at_exact_place": -0.64,
+     "sn_object_would_have": 19.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 3.26,
+     "sn_at_exact_place": -0.96,
+     "sn_object_would_have": 7.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 2.48,
+     "sn_at_exact_place": 0.22,
+     "sn_object_would_have": 39.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 1.54,
+     "sn_at_exact_place": 0.67,
+     "sn_object_would_have": 33.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.39,
+     "sn_at_exact_place": -0.89,
+     "sn_object_would_have": 42.6,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 22.19,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.183,
+      0.101
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.966,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.883,
+      1.155
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.108,
+     "its_sn": 2.4,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 57.9,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.24
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147814",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:30:14.260Z",
+   "exptime_s": 180.131,
+   "utc_mid": "2009-12-13T06:31:44.326Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.981308030357717,
+   "dec_deg": 16.74364822263075,
+   "centroid_ra": 0.015369883116116373,
+   "centroid_dec": 0.017119126295661702,
+   "tie_ra": 0.00552606211599397,
+   "tie_dec": 0.007867016629369982,
+   "floor": 0.02,
+   "rms_ra": 0.025821902902630995,
+   "rms_dec": 0.02747643418956688,
+   "sn": 20.46,
+   "width_ratio": 0.912,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.901,
+   "mag_err": 0.054,
+   "n_phot": 8,
+   "program": "09BT04",
+   "expnum": "1147814",
+   "n_gaia": 21,
+   "gaia_rms_ra": 0.0035432118502779233,
+   "gaia_rms_dec": 0.005036939031121329,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.07211121301577025,
+    "2": 0.006152875233329122
+   },
+   "edge_px": 41.7,
+   "fwhm_arcsec": 0.576,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147814p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148015",
+     "date": "2009-12-14",
+     "sn": 1.84,
+     "sn_at_exact_place": -1.8,
+     "sn_object_would_have": 15.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1148016",
+     "date": "2009-12-14",
+     "sn": 2.11,
+     "sn_at_exact_place": -0.08,
+     "sn_object_would_have": 15.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1148017",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 5 px from the chip edge, not used"
+    },
+    {
+     "image": "1148018",
+     "date": "2009-12-14",
+     "sn": 2.05,
+     "sn_at_exact_place": 1.69,
+     "sn_object_would_have": 19.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1148019",
+     "date": "2009-12-14",
+     "sn": 1.53,
+     "sn_at_exact_place": 0.19,
+     "sn_object_would_have": 17.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 1.94,
+     "sn_at_exact_place": -0.26,
+     "sn_object_would_have": 18.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 3.06,
+     "sn_at_exact_place": -1.83,
+     "sn_object_would_have": 7.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 3.01,
+     "sn_at_exact_place": 0.22,
+     "sn_object_would_have": 43.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 1.44,
+     "sn_at_exact_place": 1.32,
+     "sn_object_would_have": 28.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.69,
+     "sn_at_exact_place": 0.1,
+     "sn_object_would_have": 41.5,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 20.46,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.121,
+      0.111
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.912,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.85,
+      1.182
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.118,
+     "its_sn": 2.42,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 41.7,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.9
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147815",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:34:05.350Z",
+   "exptime_s": 180.1150055,
+   "utc_mid": "2009-12-13T06:35:35.408Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 188 s after the start, i.e. 8 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.981242048970827,
+   "dec_deg": 16.743629846898415,
+   "centroid_ra": 0.014622266311320319,
+   "centroid_dec": 0.014219362473500646,
+   "tie_ra": 0.007505642796698862,
+   "tie_dec": 0.006774212867210276,
+   "floor": 0.02,
+   "rms_ra": 0.02588716565927623,
+   "rms_dec": 0.025457419922746995,
+   "sn": 22.99,
+   "width_ratio": 0.989,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.731,
+   "mag_err": 0.048,
+   "n_phot": 8,
+   "program": "09BT04",
+   "expnum": "1147815",
+   "n_gaia": 22,
+   "gaia_rms_ra": 0.004685167470134986,
+   "gaia_rms_dec": 0.004155616168860735,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.0714616954076563,
+    "2": 0.005408215009856098
+   },
+   "edge_px": 4.4,
+   "fwhm_arcsec": 0.604,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147815p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148015",
+     "date": "2009-12-14",
+     "sn": 1.96,
+     "sn_at_exact_place": -1.0,
+     "sn_object_would_have": 19.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1148016",
+     "date": "2009-12-14",
+     "sn": 2.33,
+     "sn_at_exact_place": 0.09,
+     "sn_object_would_have": 20.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1148017",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 5 px from the chip edge, not used"
+    },
+    {
+     "image": "1148018",
+     "date": "2009-12-14",
+     "sn": 2.26,
+     "sn_at_exact_place": 2.31,
+     "sn_object_would_have": 25.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1148019",
+     "date": "2009-12-14",
+     "sn": 1.45,
+     "sn_at_exact_place": -0.19,
+     "sn_object_would_have": 24.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 1.81,
+     "sn_at_exact_place": 0.19,
+     "sn_object_would_have": 21.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 3.36,
+     "sn_at_exact_place": -0.84,
+     "sn_object_would_have": 8.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 2.59,
+     "sn_at_exact_place": 0.43,
+     "sn_object_would_have": 42.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 1.68,
+     "sn_at_exact_place": 1.57,
+     "sn_object_would_have": 38.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.83,
+     "sn_at_exact_place": 0.87,
+     "sn_object_would_have": 52.6,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 22.99,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.121,
+      0.101
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.989,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.878,
+      1.14
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.055,
+     "its_sn": 1.27,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": false,
+     "edge_px": 4.4,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.73
+    }
+   },
+   "pass": false,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147816",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:37:55.080Z",
+   "exptime_s": 180.114,
+   "utc_mid": "2009-12-13T06:39:25.137Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.981182874793724,
+   "dec_deg": 16.74362162669715,
+   "centroid_ra": 0.02115274476138383,
+   "centroid_dec": 0.022910230697256298,
+   "tie_ra": 0.006269123954762233,
+   "tie_dec": 0.007407217891467541,
+   "floor": 0.02,
+   "rms_ra": 0.02977818876460462,
+   "rms_dec": 0.03130088732756919,
+   "sn": 16.21,
+   "width_ratio": 1.019,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": null,
+   "mag_err": null,
+   "n_phot": 7,
+   "program": "09BT04",
+   "expnum": "1147816",
+   "n_gaia": 22,
+   "gaia_rms_ra": 0.003827115515132866,
+   "gaia_rms_dec": 0.004940105337786235,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.07205068866184411,
+    "2": 0.006165466300854617
+   },
+   "edge_px": 74.5,
+   "fwhm_arcsec": 0.717,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147816p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148015",
+     "date": "2009-12-14",
+     "sn": 2.16,
+     "sn_at_exact_place": -0.24,
+     "sn_object_would_have": 19.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1148016",
+     "date": "2009-12-14",
+     "sn": 2.51,
+     "sn_at_exact_place": 0.24,
+     "sn_object_would_have": 21.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1148017",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 5 px from the chip edge, not used"
+    },
+    {
+     "image": "1148018",
+     "date": "2009-12-14",
+     "sn": 2.62,
+     "sn_at_exact_place": 1.63,
+     "sn_object_would_have": 25.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1148019",
+     "date": "2009-12-14",
+     "sn": 1.0,
+     "sn_at_exact_place": 0.29,
+     "sn_object_would_have": 19.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 1.66,
+     "sn_at_exact_place": -0.11,
+     "sn_object_would_have": 17.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 2.84,
+     "sn_at_exact_place": -0.13,
+     "sn_object_would_have": 6.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 2.76,
+     "sn_at_exact_place": 0.29,
+     "sn_object_would_have": 42.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 1.59,
+     "sn_at_exact_place": 0.83,
+     "sn_object_would_have": 34.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.93,
+     "sn_at_exact_place": 0.06,
+     "sn_object_would_have": 48.7,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 16.21,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.143,
+      0.128
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.019,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.835,
+      1.261
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.114,
+     "its_sn": 1.86,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 74.5,
+     "needed_px": 11.5,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.59
+    }
+   },
+   "pass": true,
+   "note": "only 7 PS1 stars, no magnitude (raw value 22.83)"
+  },
+  {
+   "image": "CFHT MegaCam 1147817",
+   "stn": "T14",
+   "start_utc": "2009-12-13T06:41:43.890Z",
+   "exptime_s": 180.118,
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.98109236727137,
+   "dec_deg": 16.743595308924622,
+   "centroid_ra": 0.01950631898279003,
+   "centroid_dec": 0.022172248607861596,
+   "tie_ra": 0.009654899243733531,
+   "tie_dec": 0.006386408433209287,
+   "floor": 0.02,
+   "rms_ra": 0.029558646106765465,
+   "rms_dec": 0.03053514075625962,
+   "sn": 19.15,
+   "width_ratio": 1.001,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.688,
+   "mag_err": 0.058,
+   "n_phot": 8,
+   "program": "09BT04",
+   "expnum": "1147817",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.006592779813918455,
+   "gaia_rms_dec": 0.003980253225997318,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.07126756992584973,
+    "2": 0.006882419238598996
+   },
+   "edge_px": 113.0,
+   "fwhm_arcsec": 0.745,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1147817p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1148015",
+     "date": "2009-12-14",
+     "sn": 1.9,
+     "sn_at_exact_place": 0.06,
+     "sn_object_would_have": 21.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1148016",
+     "date": "2009-12-14",
+     "sn": 2.31,
+     "sn_at_exact_place": -1.6,
+     "sn_object_would_have": 21.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1148017",
+     "date": "2009-12-14",
+     "sn": null,
+     "depth_ok": false,
+     "note": "place is 6 px from the chip edge, not used"
+    },
+    {
+     "image": "1148018",
+     "date": "2009-12-14",
+     "sn": 2.16,
+     "sn_at_exact_place": 0.12,
+     "sn_object_would_have": 25.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1148019",
+     "date": "2009-12-14",
+     "sn": 1.88,
+     "sn_at_exact_place": -1.1,
+     "sn_object_would_have": 24.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 1.67,
+     "sn_at_exact_place": -0.01,
+     "sn_object_would_have": 20.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 3.25,
+     "sn_at_exact_place": 1.16,
+     "sn_object_would_have": 8.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 2.47,
+     "sn_at_exact_place": 0.29,
+     "sn_object_would_have": 40.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 1.71,
+     "sn_at_exact_place": -0.89,
+     "sn_object_would_have": 41.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.33,
+     "sn_at_exact_place": -0.19,
+     "sn_object_would_have": 40.2,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 19.15,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.056,
+      0.089
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.001,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.86,
+      1.166
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-14",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.086,
+     "its_sn": 1.65,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 113.0,
+     "needed_px": 11.9,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.96
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148015",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:18:51.820Z",
+   "exptime_s": 180.077,
+   "utc_mid": "2009-12-14T05:20:21.859Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 186 s after the start, i.e. 6 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.95766075202581,
+   "dec_deg": 16.73782532133959,
+   "centroid_ra": 0.020656878407803905,
+   "centroid_dec": 0.021645566422552952,
+   "tie_ra": 0.005322985168455881,
+   "tie_dec": 0.003577670490423406,
+   "floor": 0.02,
+   "rms_ra": 0.02924108063424463,
+   "rms_dec": 0.029687207209355318,
+   "sn": 23.25,
+   "width_ratio": 1.037,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.639,
+   "mag_err": 0.048,
+   "n_phot": 9,
+   "program": "09BT04",
+   "expnum": "1148015",
+   "n_gaia": 24,
+   "gaia_rms_ra": 0.007030352674225095,
+   "gaia_rms_dec": 0.004663077362471897,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.08263612043014273,
+    "2": 0.00818301596510484
+   },
+   "edge_px": 173.1,
+   "fwhm_arcsec": 0.755,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148015p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147813",
+     "date": "2009-12-13",
+     "sn": 1.83,
+     "sn_at_exact_place": 0.58,
+     "sn_object_would_have": 25.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1147814",
+     "date": "2009-12-13",
+     "sn": 16.0,
+     "sn_at_exact_place": -2.7,
+     "sn_object_would_have": 25.0,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.23 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1147815",
+     "date": "2009-12-13",
+     "sn": 1.81,
+     "sn_at_exact_place": -0.29,
+     "sn_object_would_have": 26.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1147816",
+     "date": "2009-12-13",
+     "sn": 1.31,
+     "sn_at_exact_place": -0.08,
+     "sn_object_would_have": 18.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1147817",
+     "date": "2009-12-13",
+     "sn": 2.54,
+     "sn_at_exact_place": 0.91,
+     "sn_object_would_have": 18.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 2.76,
+     "sn_at_exact_place": 0.5,
+     "sn_object_would_have": 21.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 1.63,
+     "sn_at_exact_place": 1.39,
+     "sn_object_would_have": 8.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 2.29,
+     "sn_at_exact_place": -1.21,
+     "sn_object_would_have": 52.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 1.3,
+     "sn_at_exact_place": 1.24,
+     "sn_object_would_have": 37.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.92,
+     "sn_at_exact_place": 1.25,
+     "sn_object_would_have": 52.4,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 23.25,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.241,
+      -0.02
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.037,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.898,
+      1.152
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.086,
+     "its_sn": 2.0,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 173.1,
+     "needed_px": 12.1,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.75
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148016",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:22:40.020Z",
+   "exptime_s": 180.099,
+   "utc_mid": "2009-12-14T05:24:10.070Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.957589997213177,
+   "dec_deg": 16.737818425500752,
+   "centroid_ra": 0.02146986534541047,
+   "centroid_dec": 0.02138499087585835,
+   "tie_ra": 0.005109658565730961,
+   "tie_dec": 0.003464133949662364,
+   "floor": 0.02,
+   "rms_ra": 0.029783615103079832,
+   "rms_dec": 0.02948420015502792,
+   "sn": 19.13,
+   "width_ratio": 1.155,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.798,
+   "mag_err": 0.057,
+   "n_phot": 10,
+   "program": "09BT04",
+   "expnum": "1148016",
+   "n_gaia": 25,
+   "gaia_rms_ra": 0.006740587305567771,
+   "gaia_rms_dec": 0.0046028433743274064,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.113325170208357,
+    "2": 0.007771321683547841
+   },
+   "edge_px": 156.4,
+   "fwhm_arcsec": 0.729,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148016p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147813",
+     "date": "2009-12-13",
+     "sn": 2.03,
+     "sn_at_exact_place": -0.22,
+     "sn_object_would_have": 24.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1147814",
+     "date": "2009-12-13",
+     "sn": 15.96,
+     "sn_at_exact_place": 1.09,
+     "sn_object_would_have": 21.2,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.23 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1147815",
+     "date": "2009-12-13",
+     "sn": 2.06,
+     "sn_at_exact_place": 0.21,
+     "sn_object_would_have": 26.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1147816",
+     "date": "2009-12-13",
+     "sn": 1.1,
+     "sn_at_exact_place": -0.4,
+     "sn_object_would_have": 13.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1147817",
+     "date": "2009-12-13",
+     "sn": 2.71,
+     "sn_at_exact_place": 1.41,
+     "sn_object_would_have": 17.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 2.66,
+     "sn_at_exact_place": -0.04,
+     "sn_object_would_have": 18.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 1.49,
+     "sn_at_exact_place": 1.41,
+     "sn_object_would_have": 6.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 2.19,
+     "sn_at_exact_place": -0.32,
+     "sn_object_would_have": 44.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 3.15,
+     "sn_at_exact_place": 1.1,
+     "sn_object_would_have": 39.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.86,
+     "sn_at_exact_place": 1.18,
+     "sn_object_would_have": 44.4,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 19.13,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.261,
+      0.01
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.155,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.885,
+      1.126
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.094,
+     "its_sn": 1.8,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 156.4,
+     "needed_px": 11.7,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.98
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148017",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:26:29.060Z",
+   "exptime_s": 180.0980072,
+   "utc_mid": "2009-12-14T05:27:59.109Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.95752585665046,
+   "dec_deg": 16.73779786856045,
+   "centroid_ra": 0.016950651335065816,
+   "centroid_dec": 0.016738125486131815,
+   "tie_ra": 0.00611332215049738,
+   "tie_dec": 0.004074635343495561,
+   "floor": 0.02,
+   "rms_ra": 0.02692020223547235,
+   "rms_dec": 0.026396353876472385,
+   "sn": 21.92,
+   "width_ratio": 0.95,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.745,
+   "mag_err": 0.05,
+   "n_phot": 9,
+   "program": "09BT04",
+   "expnum": "1148017",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.006451859073931761,
+   "gaia_rms_dec": 0.004368223843992372,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.08385619568642938,
+    "2": 0.007433941300776864
+   },
+   "edge_px": 120.4,
+   "fwhm_arcsec": 0.67,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148017p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147813",
+     "date": "2009-12-13",
+     "sn": 2.11,
+     "sn_at_exact_place": 0.09,
+     "sn_object_would_have": 27.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1147814",
+     "date": "2009-12-13",
+     "sn": 15.58,
+     "sn_at_exact_place": 8.66,
+     "sn_object_would_have": 22.5,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.24 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1147815",
+     "date": "2009-12-13",
+     "sn": 1.66,
+     "sn_at_exact_place": 0.69,
+     "sn_object_would_have": 24.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1147816",
+     "date": "2009-12-13",
+     "sn": 1.13,
+     "sn_at_exact_place": 0.61,
+     "sn_object_would_have": 16.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1147817",
+     "date": "2009-12-13",
+     "sn": 2.82,
+     "sn_at_exact_place": 0.46,
+     "sn_object_would_have": 17.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 3.04,
+     "sn_at_exact_place": -1.5,
+     "sn_object_would_have": 20.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 1.69,
+     "sn_at_exact_place": 1.57,
+     "sn_object_would_have": 7.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 1.9,
+     "sn_at_exact_place": 0.98,
+     "sn_object_would_have": 39.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 2.73,
+     "sn_at_exact_place": 0.24,
+     "sn_object_would_have": 37.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.41,
+     "sn_at_exact_place": -0.06,
+     "sn_object_would_have": 39.6,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 21.92,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.256,
+      -0.008
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.95,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.897,
+      1.119
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.078,
+     "its_sn": 1.71,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 120.4,
+     "needed_px": 10.7,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.46
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148018",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:30:17.930Z",
+   "exptime_s": 180.088,
+   "utc_mid": "2009-12-14T05:31:47.974Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.957460922584527,
+   "dec_deg": 16.737781605078233,
+   "centroid_ra": 0.016232709430883584,
+   "centroid_dec": 0.01412596301322568,
+   "tie_ra": 0.004301470266495534,
+   "tie_dec": 0.0040744312704932015,
+   "floor": 0.02,
+   "rms_ra": 0.026115196762058715,
+   "rms_dec": 0.02482224448411128,
+   "sn": 23.48,
+   "width_ratio": 1.048,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.753,
+   "mag_err": 0.047,
+   "n_phot": 8,
+   "program": "09BT04",
+   "expnum": "1148018",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.005456704915975382,
+   "gaia_rms_dec": 0.005567587179193568,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.08004730914785904,
+    "2": 0.006947120997972197
+   },
+   "edge_px": 190.2,
+   "fwhm_arcsec": 0.655,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148018p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147813",
+     "date": "2009-12-13",
+     "sn": 2.13,
+     "sn_at_exact_place": 0.78,
+     "sn_object_would_have": 25.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1147814",
+     "date": "2009-12-13",
+     "sn": 15.5,
+     "sn_at_exact_place": 11.26,
+     "sn_object_would_have": 22.4,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.23 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1147815",
+     "date": "2009-12-13",
+     "sn": 1.97,
+     "sn_at_exact_place": 0.47,
+     "sn_object_would_have": 24.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1147816",
+     "date": "2009-12-13",
+     "sn": 1.24,
+     "sn_at_exact_place": 0.88,
+     "sn_object_would_have": 19.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1147817",
+     "date": "2009-12-13",
+     "sn": 2.52,
+     "sn_at_exact_place": -1.06,
+     "sn_object_would_have": 16.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 3.31,
+     "sn_at_exact_place": -1.59,
+     "sn_object_would_have": 21.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 1.74,
+     "sn_at_exact_place": 1.39,
+     "sn_object_would_have": 7.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 1.98,
+     "sn_at_exact_place": 0.19,
+     "sn_object_would_have": 40.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 2.58,
+     "sn_at_exact_place": -0.98,
+     "sn_object_would_have": 34.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.65,
+     "sn_at_exact_place": -0.44,
+     "sn_object_would_have": 44.5,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 23.48,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.255,
+      -0.011
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.048,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.873,
+      1.127
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.066,
+     "its_sn": 1.54,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 190.2,
+     "needed_px": 10.5,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.42
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148019",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:34:12.450Z",
+   "exptime_s": 180.091,
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 186 s after the start, i.e. 5 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.957389590325555,
+   "dec_deg": 16.73776489377223,
+   "centroid_ra": 0.013109799782542573,
+   "centroid_dec": 0.012803382629390053,
+   "tie_ra": 0.004056330439853219,
+   "tie_dec": 0.003133499374600109,
+   "floor": 0.02,
+   "rms_ra": 0.024255322446333983,
+   "rms_dec": 0.0239529836363904,
+   "sn": 27.15,
+   "width_ratio": 1.064,
+   "band": "r",
+   "filter": "r.MP9601",
+   "mag": 22.659,
+   "mag_err": 0.041,
+   "n_phot": 8,
+   "program": "09BT04",
+   "expnum": "1148019",
+   "n_gaia": 22,
+   "gaia_rms_ra": 0.004870945292968359,
+   "gaia_rms_dec": 0.0038668072891023916,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.0715214082482001,
+    "2": 0.005800779688183903
+   },
+   "edge_px": 227.9,
+   "fwhm_arcsec": 0.6,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148019p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147813",
+     "date": "2009-12-13",
+     "sn": 1.82,
+     "sn_at_exact_place": 1.3,
+     "sn_object_would_have": 23.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1147814",
+     "date": "2009-12-13",
+     "sn": 14.52,
+     "sn_at_exact_place": 4.0,
+     "sn_object_would_have": 23.7,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.22 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1147815",
+     "date": "2009-12-13",
+     "sn": 1.72,
+     "sn_at_exact_place": 0.67,
+     "sn_object_would_have": 25.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1147816",
+     "date": "2009-12-13",
+     "sn": 1.09,
+     "sn_at_exact_place": 0.62,
+     "sn_object_would_have": 18.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1147817",
+     "date": "2009-12-13",
+     "sn": 2.98,
+     "sn_at_exact_place": -3.01,
+     "sn_object_would_have": 20.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1149815",
+     "date": "2009-12-19",
+     "sn": 2.77,
+     "sn_at_exact_place": -1.32,
+     "sn_object_would_have": 20.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1149816",
+     "date": "2009-12-19",
+     "sn": 1.84,
+     "sn_at_exact_place": 1.24,
+     "sn_object_would_have": 8.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1158821",
+     "date": "2010-01-08",
+     "sn": 2.08,
+     "sn_at_exact_place": -1.34,
+     "sn_object_would_have": 47.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1158822",
+     "date": "2010-01-08",
+     "sn": 2.76,
+     "sn_at_exact_place": 0.63,
+     "sn_object_would_have": 37.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1158823",
+     "date": "2010-01-08",
+     "sn": 1.63,
+     "sn_at_exact_place": -0.16,
+     "sn_object_would_have": 48.9,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 27.15,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.27,
+      -0.014
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.064,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.879,
+      1.118
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19",
+      "2010-01-08"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.052,
+     "its_sn": 1.4,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 227.9,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.59
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148020",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:39:16.310Z",
+   "exptime_s": 180.0870056,
+   "utc_mid": "2009-12-14T05:40:46.354Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.01 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.957300944400615,
+   "dec_deg": 16.737742794971158,
+   "centroid_ra": 0.02065730140182774,
+   "centroid_dec": 0.020998825131400226,
+   "tie_ra": 0.0038677186122260364,
+   "tie_dec": 0.004977991000984841,
+   "floor": 0.02,
+   "rms_ra": 0.029011779477814078,
+   "rms_dec": 0.029423307959932237,
+   "sn": 11.96,
+   "width_ratio": 0.828,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.392,
+   "mag_err": 0.091,
+   "n_phot": 13,
+   "program": "09BT04",
+   "expnum": "1148020",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.0053341177869274045,
+   "gaia_rms_dec": 0.00660518101809771,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.07920033470323194,
+    "2": 0.007967075490262286
+   },
+   "edge_px": 174.2,
+   "fwhm_arcsec": 0.472,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148020p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147808",
+     "date": "2009-12-13",
+     "sn": 2.2,
+     "sn_at_exact_place": -0.68,
+     "sn_object_would_have": 10.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1147809",
+     "date": "2009-12-13",
+     "sn": 2.39,
+     "sn_at_exact_place": -0.88,
+     "sn_object_would_have": 7.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1147810",
+     "date": "2009-12-13",
+     "sn": 2.53,
+     "sn_at_exact_place": -0.47,
+     "sn_object_would_have": 9.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1147811",
+     "date": "2009-12-13",
+     "sn": 2.17,
+     "sn_at_exact_place": 0.14,
+     "sn_object_would_have": 10.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1147812",
+     "date": "2009-12-13",
+     "sn": 1.61,
+     "sn_at_exact_place": -0.18,
+     "sn_object_would_have": 8.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 1.59,
+     "sn_at_exact_place": -0.05,
+     "sn_object_would_have": 14.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 20.63,
+     "sn_at_exact_place": 7.06,
+     "sn_object_would_have": 13.4,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.20 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": 2.38,
+     "sn_at_exact_place": 0.7,
+     "sn_object_would_have": 12.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 2.23,
+     "sn_at_exact_place": 1.08,
+     "sn_object_would_have": 11.2,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 11.96,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.277,
+      -0.02
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.828,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.782,
+      1.243
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.186,
+     "its_sn": 2.23,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 174.2,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.32
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148021",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:43:06.180Z",
+   "exptime_s": 180.106,
+   "utc_mid": "2009-12-14T05:44:36.233Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 186 s after the start, i.e. 6 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.957228354826523,
+   "dec_deg": 16.737714950639067,
+   "centroid_ra": 0.02065085459480201,
+   "centroid_dec": 0.021002600752128293,
+   "tie_ra": 0.003942022644124349,
+   "tie_dec": 0.003263365186384995,
+   "floor": 0.02,
+   "rms_ra": 0.029017190388155163,
+   "rms_dec": 0.02918490689882374,
+   "sn": 11.94,
+   "width_ratio": 1.291,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.39,
+   "mag_err": 0.091,
+   "n_phot": 15,
+   "program": "09BT04",
+   "expnum": "1148021",
+   "n_gaia": 24,
+   "gaia_rms_ra": 0.005718697733056097,
+   "gaia_rms_dec": 0.004467120751884092,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.11153974468924815,
+    "2": 0.006529064902743572
+   },
+   "edge_px": 158.4,
+   "fwhm_arcsec": 0.509,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148021p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147808",
+     "date": "2009-12-13",
+     "sn": 2.1,
+     "sn_at_exact_place": 0.06,
+     "sn_object_would_have": 9.7,
+     "depth_ok": true
+    },
+    {
+     "image": "1147809",
+     "date": "2009-12-13",
+     "sn": 2.16,
+     "sn_at_exact_place": 0.18,
+     "sn_object_would_have": 8.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1147810",
+     "date": "2009-12-13",
+     "sn": 2.4,
+     "sn_at_exact_place": 0.42,
+     "sn_object_would_have": 10.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1147811",
+     "date": "2009-12-13",
+     "sn": 1.9,
+     "sn_at_exact_place": 0.68,
+     "sn_object_would_have": 8.3,
+     "depth_ok": true
+    },
+    {
+     "image": "1147812",
+     "date": "2009-12-13",
+     "sn": 1.79,
+     "sn_at_exact_place": 0.2,
+     "sn_object_would_have": 9.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 1.5,
+     "sn_at_exact_place": -0.12,
+     "sn_object_would_have": 12.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 18.28,
+     "sn_at_exact_place": -1.91,
+     "sn_object_would_have": 12.0,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.25 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": 2.5,
+     "sn_at_exact_place": 0.53,
+     "sn_object_would_have": 13.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 2.44,
+     "sn_at_exact_place": 0.24,
+     "sn_object_would_have": 11.8,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 11.94,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.301,
+      -0.064
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.291,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.809,
+      1.255
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.273,
+     "its_sn": 3.26,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 158.4,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.1
+    }
+   },
+   "pass": true,
+   "note": "leftover flux beside the source at S/N 3.3, under the limit of 3.5"
+  },
+  {
+   "image": "CFHT MegaCam 1148022",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:46:54.400Z",
+   "exptime_s": 180.086,
+   "utc_mid": "2009-12-14T05:48:24.443Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.01 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.957178497248076,
+   "dec_deg": 16.73771330621014,
+   "centroid_ra": 0.020747602153011434,
+   "centroid_dec": 0.020158135649508174,
+   "tie_ra": 0.004572153345953554,
+   "tie_dec": 0.00487197760113222,
+   "floor": 0.02,
+   "rms_ra": 0.02917820387410025,
+   "rms_dec": 0.02881122348339109,
+   "sn": 13.6,
+   "width_ratio": 0.947,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.328,
+   "mag_err": 0.081,
+   "n_phot": 12,
+   "program": "09BT04",
+   "expnum": "1148022",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.005091597573657499,
+   "gaia_rms_dec": 0.005417602749613836,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.08216652988849231,
+    "2": 0.006252281948359112
+   },
+   "edge_px": 120.9,
+   "fwhm_arcsec": 0.493,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148022p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147808",
+     "date": "2009-12-13",
+     "sn": 2.24,
+     "sn_at_exact_place": 0.34,
+     "sn_object_would_have": 10.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1147809",
+     "date": "2009-12-13",
+     "sn": 1.95,
+     "sn_at_exact_place": 0.52,
+     "sn_object_would_have": 8.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1147810",
+     "date": "2009-12-13",
+     "sn": 1.91,
+     "sn_at_exact_place": 1.15,
+     "sn_object_would_have": 9.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1147811",
+     "date": "2009-12-13",
+     "sn": 1.49,
+     "sn_at_exact_place": 0.93,
+     "sn_object_would_have": 7.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1147812",
+     "date": "2009-12-13",
+     "sn": 1.52,
+     "sn_at_exact_place": 0.46,
+     "sn_object_would_have": 10.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 1.43,
+     "sn_at_exact_place": 0.03,
+     "sn_object_would_have": 13.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 18.5,
+     "sn_at_exact_place": -2.35,
+     "sn_object_would_have": 12.8,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.26 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": 2.71,
+     "sn_at_exact_place": -0.77,
+     "sn_object_would_have": 14.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 2.41,
+     "sn_at_exact_place": 0.4,
+     "sn_object_would_have": 11.3,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 13.6,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.249,
+      -0.014
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.947,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.803,
+      1.231
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.12,
+     "its_sn": 1.63,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 120.9,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.0
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148023",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:50:43.170Z",
+   "exptime_s": 180.0870056,
+   "utc_mid": "2009-12-14T05:52:13.214Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.01 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.957093799804376,
+   "dec_deg": 16.737698552644332,
+   "centroid_ra": 0.020241883962164687,
+   "centroid_dec": 0.02048068974000208,
+   "tie_ra": 0.003148056725136754,
+   "tie_dec": 0.004887827250399873,
+   "floor": 0.02,
+   "rms_ra": 0.028629427648530083,
+   "rms_dec": 0.029040480496299953,
+   "sn": 12.38,
+   "width_ratio": 1.002,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.266,
+   "mag_err": 0.088,
+   "n_phot": 12,
+   "program": "09BT04",
+   "expnum": "1148023",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.004170266511783399,
+   "gaia_rms_dec": 0.00590891450111395,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.06581668426242258,
+    "2": 0.006847960310726186
+   },
+   "edge_px": 191.6,
+   "fwhm_arcsec": 0.513,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148023p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147808",
+     "date": "2009-12-13",
+     "sn": 2.02,
+     "sn_at_exact_place": 0.29,
+     "sn_object_would_have": 11.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1147809",
+     "date": "2009-12-13",
+     "sn": 3.38,
+     "sn_at_exact_place": -0.04,
+     "sn_object_would_have": 11.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1147810",
+     "date": "2009-12-13",
+     "sn": 1.75,
+     "sn_at_exact_place": 0.1,
+     "sn_object_would_have": 10.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1147811",
+     "date": "2009-12-13",
+     "sn": 1.62,
+     "sn_at_exact_place": -0.17,
+     "sn_object_would_have": 9.4,
+     "depth_ok": true
+    },
+    {
+     "image": "1147812",
+     "date": "2009-12-13",
+     "sn": 1.5,
+     "sn_at_exact_place": -0.5,
+     "sn_object_would_have": 9.5,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 2.0,
+     "sn_at_exact_place": 0.33,
+     "sn_object_would_have": 14.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 14.79,
+     "sn_at_exact_place": -0.17,
+     "sn_object_would_have": 15.4,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.20 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": 2.41,
+     "sn_at_exact_place": -1.41,
+     "sn_object_would_have": 14.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 2.11,
+     "sn_at_exact_place": 0.14,
+     "sn_object_would_have": 11.9,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 12.38,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.315,
+      -0.012
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.002,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.779,
+      1.259
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.13,
+     "its_sn": 1.61,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 191.6,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.18
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148024",
+   "stn": "T14",
+   "start_utc": "2009-12-14T05:54:32.260Z",
+   "exptime_s": 180.093,
+   "utc_mid": "2009-12-14T05:56:02.307Z",
+   "time_note": "header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within 0.00 s; file written 187 s after the start, i.e. 7 s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made",
+   "ra_deg": 28.95703334757655,
+   "dec_deg": 16.737686122581255,
+   "centroid_ra": 0.01808202076276527,
+   "centroid_dec": 0.017407505021889275,
+   "tie_ra": 0.003916637980017303,
+   "tie_dec": 0.004887216589707667,
+   "floor": 0.02,
+   "rms_ra": 0.027245174397158633,
+   "rms_dec": 0.02696119650686546,
+   "sn": 15.06,
+   "width_ratio": 0.898,
+   "band": "z",
+   "filter": "z.MP9801",
+   "mag": 22.371,
+   "mag_err": 0.073,
+   "n_phot": 13,
+   "program": "09BT04",
+   "expnum": "1148024",
+   "n_gaia": 23,
+   "gaia_rms_ra": 0.005304727047246708,
+   "gaia_rms_dec": 0.006376148167451114,
+   "plate_order": 2,
+   "loo_arcsec": {
+    "1": 0.07916177179922368,
+    "2": 0.008015782220560817
+   },
+   "edge_px": 229.4,
+   "fwhm_arcsec": 0.463,
+   "chip": "ccd35",
+   "archive_url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/1148024p.fits.fz&CIRCLE=28.97 16.74 0.09",
+   "other_nights": [
+    {
+     "image": "1147808",
+     "date": "2009-12-13",
+     "sn": 2.25,
+     "sn_at_exact_place": -0.18,
+     "sn_object_would_have": 9.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1147809",
+     "date": "2009-12-13",
+     "sn": 3.0,
+     "sn_at_exact_place": -1.71,
+     "sn_object_would_have": 8.6,
+     "depth_ok": true
+    },
+    {
+     "image": "1147810",
+     "date": "2009-12-13",
+     "sn": 2.06,
+     "sn_at_exact_place": -1.65,
+     "sn_object_would_have": 10.1,
+     "depth_ok": true
+    },
+    {
+     "image": "1147811",
+     "date": "2009-12-13",
+     "sn": 2.12,
+     "sn_at_exact_place": -0.14,
+     "sn_object_would_have": 9.0,
+     "depth_ok": true
+    },
+    {
+     "image": "1147812",
+     "date": "2009-12-13",
+     "sn": 1.55,
+     "sn_at_exact_place": -0.97,
+     "sn_object_would_have": 8.9,
+     "depth_ok": true
+    },
+    {
+     "image": "1149810",
+     "date": "2009-12-19",
+     "sn": 2.39,
+     "sn_at_exact_place": 0.84,
+     "sn_object_would_have": 11.8,
+     "depth_ok": true
+    },
+    {
+     "image": "1149811",
+     "date": "2009-12-19",
+     "sn": 4.33,
+     "sn_at_exact_place": 0.05,
+     "sn_object_would_have": 13.4,
+     "depth_ok": true,
+     "note": "single-pixel spike, width 0.38 of the star shape: cosmic ray, frame not used"
+    },
+    {
+     "image": "1149812",
+     "date": "2009-12-19",
+     "sn": 2.48,
+     "sn_at_exact_place": -0.79,
+     "sn_object_would_have": 13.2,
+     "depth_ok": true
+    },
+    {
+     "image": "1149813",
+     "date": "2009-12-19",
+     "sn": 2.12,
+     "sn_at_exact_place": -0.27,
+     "sn_object_would_have": 12.1,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 15.06,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.298,
+      -0.001
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.898,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.807,
+      1.236
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2009-12-13",
+      "2009-12-19"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.143,
+     "its_sn": 2.16,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 229.4,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.54
+    }
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "image": "ksb_181212_094433 r",
+   "stn": "V00",
+   "start_utc": "2018-12-12T09:44:33.343Z",
+   "exptime_s": 250.0,
+   "utc_mid": "2018-12-12T09:46:38.343Z",
+   "time_note": "header DATE-OBS (comment: UTC shutter opened) + EXPTIME/2; the Legacy viewer lists start 2018-12-12T09:44:33.341846; difference -0.001 s; dark time 250.1 s",
+   "ra_deg": 94.7058752666196,
+   "dec_deg": 48.02723107681723,
+   "centroid_ra": 0.04307077049205097,
+   "centroid_dec": 0.03916729583384011,
+   "tie_ra": 0.00042391626782530944,
+   "tie_dec": 0.0005386424107478346,
+   "floor": 0.02,
+   "rms_ra": 0.04748969336372952,
+   "rms_dec": 0.0439814415246045,
+   "sn": 18.15,
+   "width_ratio": 1.117,
+   "band": "r",
+   "filter": "bokr",
+   "mag": 21.791,
+   "mag_err": 0.06,
+   "n_phot": 1397,
+   "program": "NOTBASS",
+   "expnum": "BASS_20181211_958be46-r-181212094433_oi",
+   "n_gaia": 2472,
+   "gaia_rms_ra": 0.011697878236910467,
+   "gaia_rms_dec": 0.013317802829557098,
+   "plate_order": 3,
+   "loo_arcsec": {
+    "1": 0.963397935073665,
+    "2": 0.1674863963129754,
+    "3": 0.010425834637955912
+   },
+   "edge_px": 1140.1,
+   "fwhm_arcsec": 1.441,
+   "chip": "CCD3",
+   "archive_url": "https://www.legacysurvey.org/viewer/image-data/ls-dr9-north/90prime-84640022-CCD3/",
+   "other_nights": [
+    {
+     "image": "ksb_181213_075822",
+     "date": "2018-12-13",
+     "sn": 1.94,
+     "sn_at_exact_place": 0.97,
+     "sn_object_would_have": 13.5,
+     "depth_ok": true
+    },
+    {
+     "image": "ksb_181214_061717",
+     "date": "2018-12-14",
+     "sn": 1.97,
+     "sn_at_exact_place": 0.18,
+     "sn_object_would_have": 16.3,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 18.15,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      -0.06,
+      0.112
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.117,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.869,
+      1.153
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2018-12-13",
+      "2018-12-14"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.169,
+     "its_sn": 3.07,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 1140.1,
+     "needed_px": 10,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.13
+    }
+   },
+   "pass": true,
+   "note": "leftover flux beside the source at S/N 3.1, under the limit of 3.5; program field in the header reads NOTBASS"
+  },
+  {
+   "image": "ksb_181213_075822 r",
+   "stn": "V00",
+   "start_utc": "2018-12-13T07:58:22.248Z",
+   "exptime_s": 250.0,
+   "utc_mid": "2018-12-13T08:00:27.248Z",
+   "time_note": "header DATE-OBS (comment: UTC shutter opened) + EXPTIME/2; the Legacy viewer lists start 2018-12-13T07:58:22.249146; difference 0.001 s; dark time 250.1 s",
+   "ra_deg": 94.63995433125295,
+   "dec_deg": 48.03802068811748,
+   "centroid_ra": 0.07931664923590802,
+   "centroid_dec": 0.06303846449603329,
+   "tie_ra": 0.000529923655530027,
+   "tie_dec": 0.0006928754767905336,
+   "floor": 0.02,
+   "rms_ra": 0.08180104929090311,
+   "rms_dec": 0.06613870336228242,
+   "sn": 16.25,
+   "width_ratio": 1.029,
+   "band": "r",
+   "filter": "bokr",
+   "mag": 21.648,
+   "mag_err": 0.067,
+   "n_phot": 1234,
+   "program": "NOTBASS",
+   "expnum": "BASS_20181212_958bf03-r-181213075822_oi",
+   "n_gaia": 2214,
+   "gaia_rms_ra": 0.017906693615117153,
+   "gaia_rms_dec": 0.020436073541377033,
+   "plate_order": 3,
+   "loo_arcsec": {
+    "1": 0.9168250293723812,
+    "2": 0.16070991217382719,
+    "3": 0.011608530687674794
+   },
+   "edge_px": 776.1,
+   "fwhm_arcsec": 2.14,
+   "chip": "CCD3",
+   "archive_url": "https://www.legacysurvey.org/viewer/image-data/ls-dr9-north/90prime-84650074-CCD3/",
+   "other_nights": [
+    {
+     "image": "ksb_181212_094433",
+     "date": "2018-12-12",
+     "sn": 1.71,
+     "sn_at_exact_place": 1.04,
+     "sn_object_would_have": 22.2,
+     "depth_ok": true
+    },
+    {
+     "image": "ksb_181214_061717",
+     "date": "2018-12-14",
+     "sn": 0.32,
+     "sn_at_exact_place": -1.41,
+     "sn_object_would_have": 20.6,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 16.25,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.131,
+      0.074
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 1.029,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.881,
+      1.218
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2018-12-12",
+      "2018-12-14"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.083,
+     "its_sn": 1.34,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 776.1,
+     "needed_px": 14.2,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 1.95
+    }
+   },
+   "pass": true,
+   "note": "program field in the header reads NOTBASS"
+  },
+  {
+   "image": "ksb_181214_061717 r",
+   "stn": "V00",
+   "start_utc": "2018-12-14T06:17:17.532Z",
+   "exptime_s": 181.81,
+   "utc_mid": "2018-12-14T06:18:48.437Z",
+   "time_note": "header DATE-OBS (comment: UTC shutter opened) + EXPTIME/2; the Legacy viewer lists start 2018-12-14T06:17:17.530804; difference -0.001 s; dark time 181.9 s",
+   "ra_deg": 94.57330101239658,
+   "dec_deg": 48.04836805115201,
+   "centroid_ra": 0.04837031710515571,
+   "centroid_dec": 0.039872075027915926,
+   "tie_ra": 0.0005516886441820442,
+   "tie_dec": 0.0006815351984539333,
+   "floor": 0.02,
+   "rms_ra": 0.052344932297343154,
+   "rms_dec": 0.044612182834495875,
+   "sn": 19.83,
+   "width_ratio": 0.909,
+   "band": "r",
+   "filter": "bokr",
+   "mag": 21.678,
+   "mag_err": 0.055,
+   "n_phot": 1291,
+   "program": "NOTBASS",
+   "expnum": "BASS_20181213_958cb65-r-181214061717_oi",
+   "n_gaia": 2428,
+   "gaia_rms_ra": 0.012977911673934639,
+   "gaia_rms_dec": 0.014348358511730133,
+   "plate_order": 3,
+   "loo_arcsec": {
+    "1": 0.9576463744143775,
+    "2": 0.1683037327606434,
+    "3": 0.010509241565828359
+   },
+   "edge_px": 423.8,
+   "fwhm_arcsec": 1.553,
+   "chip": "CCD3",
+   "archive_url": "https://www.legacysurvey.org/viewer/image-data/ls-dr9-north/90prime-84660056-CCD3/",
+   "other_nights": [
+    {
+     "image": "ksb_181212_094433",
+     "date": "2018-12-12",
+     "sn": 1.45,
+     "sn_at_exact_place": 0.22,
+     "sn_object_would_have": 19.9,
+     "depth_ok": true
+    },
+    {
+     "image": "ksb_181213_075822",
+     "date": "2018-12-13",
+     "sn": 0.87,
+     "sn_at_exact_place": -0.61,
+     "sn_object_would_have": 14.6,
+     "depth_ok": true
+    }
+   ],
+   "clauses": {
+    "1": {
+     "ok": true,
+     "sn": 19.83,
+     "n_blank": 250,
+     "offset_from_listed_place_arcsec": [
+      0.002,
+      -0.115
+     ]
+    },
+    "2": {
+     "ok": true,
+     "width_ratio": 0.909,
+     "allowed": [
+      0.7,
+      1.4
+     ],
+     "planted_95": [
+      0.867,
+      1.191
+     ]
+    },
+    "3": {
+     "ok": true,
+     "empty_nights": [
+      "2018-12-12",
+      "2018-12-13"
+     ],
+     "catalogue_only": false
+    },
+    "4": {
+     "ok": true,
+     "largest_second_source_fraction": 0.077,
+     "its_sn": 1.53,
+     "note": "highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on"
+    },
+    "5": {
+     "ok": true,
+     "edge_px": 423.8,
+     "needed_px": 10.3,
+     "masked_px_inside_1fwhm": 0
+    },
+    "6": {
+     "ok": true,
+     "largest_residual_sigma": 2.16
+    }
+   },
+   "pass": true,
+   "note": "program field in the header reads NOTBASS"
+  }
+ ],
+ "excluded": [
+  {
+   "image": "CFHT MegaCam 1147810",
+   "reason": "clause 2: {'width_ratio': 4.0, 'allowed': [0.7, 1.4], 'planted_95': [0.652, 1.37]}; clause 4: {'largest_second_source_fraction': 0.604, 'its_sn': 5.75, 'note': 'highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on'}; clause 5: {'edge_px': 2.0, 'needed_px': 10, 'masked_px_inside_1fwhm': 0}"
+  },
+  {
+   "image": "CFHT MegaCam 1147815",
+   "reason": "clause 5: {'edge_px': 4.4, 'needed_px': 10, 'masked_px_inside_1fwhm': 0}"
+  }
+ ],
+ "asteroids": [
+  {
+   "image": "1147813",
+   "name": "368848",
+   "stn": "T14",
+   "chip": "ccd25",
+   "utc_mid": "2009-12-13T06:27:56.225Z",
+   "V_jpl": 21.594,
+   "dra": 0.0083,
+   "ddec": -0.0213,
+   "err_arcsec": 0.0205,
+   "jpl_3sigma_ra_dec": [
+    0.113,
+    0.079
+   ],
+   "sn": 72.3,
+   "width_ratio": 1.11,
+   "n_gaia": 21,
+   "rate_arcsec_h": 9.89,
+   "time_offset_s": 1.5,
+   "time_error_detectable_s": 46.8,
+   "time_error_detectable_without_jpl_error_s": 22.4
+  },
+  {
+   "image": "1148015",
+   "name": "368848",
+   "stn": "T14",
+   "chip": "ccd26",
+   "utc_mid": "2009-12-14T05:20:21.859Z",
+   "V_jpl": 21.61,
+   "dra": 0.0119,
+   "ddec": -0.0075,
+   "err_arcsec": 0.0209,
+   "jpl_3sigma_ra_dec": [
+    0.113,
+    0.078
+   ],
+   "sn": 63.2,
+   "width_ratio": 1.03,
+   "n_gaia": 27,
+   "rate_arcsec_h": 8.98,
+   "time_offset_s": -2.4,
+   "time_error_detectable_s": 51.8,
+   "time_error_detectable_without_jpl_error_s": 25.2
+  },
+  {
+   "image": "1148019",
+   "name": "368848",
+   "stn": "T14",
+   "chip": "ccd26",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 21.61,
+   "dra": -0.0212,
+   "ddec": -0.0273,
+   "err_arcsec": 0.0205,
+   "jpl_3sigma_ra_dec": [
+    0.113,
+    0.078
+   ],
+   "sn": 81.9,
+   "width_ratio": 1.05,
+   "n_gaia": 29,
+   "rate_arcsec_h": 9.0,
+   "time_offset_s": 13.1,
+   "time_error_detectable_s": 51.4,
+   "time_error_detectable_without_jpl_error_s": 24.5
+  },
+  {
+   "image": "1147817",
+   "name": "275406",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "V_jpl": 21.479,
+   "dra": -0.0134,
+   "ddec": 0.0353,
+   "err_arcsec": 0.021,
+   "jpl_3sigma_ra_dec": [
+    0.131,
+    0.086
+   ],
+   "sn": 64.3,
+   "width_ratio": 1.07,
+   "n_gaia": 32,
+   "rate_arcsec_h": 9.15,
+   "time_offset_s": -9.3,
+   "time_error_detectable_s": 57.2,
+   "time_error_detectable_without_jpl_error_s": 24.7
+  },
+  {
+   "image": "1148019",
+   "name": "275406",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 21.498,
+   "dra": 0.0068,
+   "ddec": -0.0056,
+   "err_arcsec": 0.0204,
+   "jpl_3sigma_ra_dec": [
+    0.13,
+    0.085
+   ],
+   "sn": 82.5,
+   "width_ratio": 1.07,
+   "n_gaia": 33,
+   "rate_arcsec_h": 8.31,
+   "time_offset_s": 0.9,
+   "time_error_detectable_s": 62.2,
+   "time_error_detectable_without_jpl_error_s": 26.5
+  },
+  {
+   "image": "1147817",
+   "name": "645079",
+   "stn": "T14",
+   "chip": "ccd25",
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "V_jpl": 22.192,
+   "dra": 0.0297,
+   "ddec": 0.008,
+   "err_arcsec": 0.023,
+   "jpl_3sigma_ra_dec": [
+    0.111,
+    0.077
+   ],
+   "sn": 34.2,
+   "width_ratio": 0.99,
+   "n_gaia": 17,
+   "rate_arcsec_h": 8.16,
+   "time_offset_s": -13.0,
+   "time_error_detectable_s": 57.6,
+   "time_error_detectable_without_jpl_error_s": 30.4
+  },
+  {
+   "image": "1148019",
+   "name": "645079",
+   "stn": "T14",
+   "chip": "ccd25",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 22.213,
+   "dra": -0.0079,
+   "ddec": -0.0069,
+   "err_arcsec": 0.021,
+   "jpl_3sigma_ra_dec": [
+    0.11,
+    0.077
+   ],
+   "sn": 45.9,
+   "width_ratio": 1.11,
+   "n_gaia": 18,
+   "rate_arcsec_h": 7.15,
+   "time_offset_s": 5.2,
+   "time_error_detectable_s": 63.9,
+   "time_error_detectable_without_jpl_error_s": 31.8
+  },
+  {
+   "image": "1147817",
+   "name": "336791",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "V_jpl": 21.996,
+   "dra": 0.0094,
+   "ddec": 0.0327,
+   "err_arcsec": 0.0219,
+   "jpl_3sigma_ra_dec": [
+    0.104,
+    0.071
+   ],
+   "sn": 43.2,
+   "width_ratio": 1.11,
+   "n_gaia": 32,
+   "rate_arcsec_h": 6.07,
+   "time_offset_s": -19.3,
+   "time_error_detectable_s": 73.0,
+   "time_error_detectable_without_jpl_error_s": 38.9
+  },
+  {
+   "image": "1148019",
+   "name": "336791",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 22.021,
+   "dra": 0.0018,
+   "ddec": 0.0195,
+   "err_arcsec": 0.021,
+   "jpl_3sigma_ra_dec": [
+    0.104,
+    0.071
+   ],
+   "sn": 49.7,
+   "width_ratio": 0.99,
+   "n_gaia": 33,
+   "rate_arcsec_h": 5.07,
+   "time_offset_s": -13.1,
+   "time_error_detectable_s": 86.4,
+   "time_error_detectable_without_jpl_error_s": 44.7
+  },
+  {
+   "image": "ksb_181212_094433",
+   "name": "641167",
+   "stn": "V00",
+   "chip": "CCD3",
+   "utc_mid": "2018-12-12T09:46:38.343Z",
+   "V_jpl": 20.578,
+   "dra": 0.0143,
+   "ddec": -0.0017,
+   "err_arcsec": 0.0255,
+   "jpl_3sigma_ra_dec": [
+    0.164,
+    0.118
+   ],
+   "sn": 46.6,
+   "width_ratio": 1.29,
+   "n_gaia": 2472,
+   "rate_arcsec_h": 29.93,
+   "time_offset_s": -1.7,
+   "time_error_detectable_s": 21.8,
+   "time_error_detectable_without_jpl_error_s": 9.2
+  },
+  {
+   "image": "ksb_181213_075822",
+   "name": "641167",
+   "stn": "V00",
+   "chip": "CCD3",
+   "utc_mid": "2018-12-13T08:00:27.248Z",
+   "V_jpl": 20.569,
+   "dra": 0.0374,
+   "ddec": 0.0015,
+   "err_arcsec": 0.0303,
+   "jpl_3sigma_ra_dec": [
+    0.165,
+    0.118
+   ],
+   "sn": 48.1,
+   "width_ratio": 1.03,
+   "n_gaia": 2214,
+   "rate_arcsec_h": 30.39,
+   "time_offset_s": -4.4,
+   "time_error_detectable_s": 22.3,
+   "time_error_detectable_without_jpl_error_s": 10.8
+  },
+  {
+   "image": "ksb_181214_061717",
+   "name": "2020 FX48",
+   "stn": "V00",
+   "chip": "CCD3",
+   "utc_mid": "2018-12-14T06:18:48.437Z",
+   "V_jpl": 21.999,
+   "dra": 0.12,
+   "ddec": -0.086,
+   "err_arcsec": 0.0471,
+   "jpl_3sigma_ra_dec": [
+    1.086,
+    0.549
+   ],
+   "sn": 18.6,
+   "width_ratio": 1.13,
+   "n_gaia": 2428,
+   "rate_arcsec_h": 29.95,
+   "time_offset_s": -16.1,
+   "time_error_detectable_s": 131.7,
+   "time_error_detectable_without_jpl_error_s": 17.0
+  }
+ ],
+ "notes": [
+  "Departure 1: clause 3 is applied to nights. A night counts as empty when at least one frame deep enough shows less than S/N 3.5 within 1 arcsec and no star-like source is seen in any frame. Frames whose place is under 10 px from the chip edge are not used. Two frames show a peak near the 14 December place: 1147814 (S/N 14 to 16, r) and 1149811 (S/N 4 to 21, z). Both are narrower than 0.4 of the star width, so they are read as cosmic rays, and the other frames of the same nights show nothing there.",
+  "Departure 2: clause 4 gives no detection limit. A second source is counted only if it has more than 10% of the flux and S/N at least 3.5. In the z frames and in the Bok frames 10% of the flux is below the noise, so a faint neighbour there cannot be excluded from that frame alone. 1147808 (S/N 3.2), 1148021 (3.3) and ksb_181212_094433 (3.1) come close to the limit.",
+  "Departure 3: S/N is the fitted flux at the best place over the scatter of fits at fixed blank places; the copies planted in the frame carry their own photon noise.",
+  "Excluded by the edge clause only by geometry: 1147815 (source seen, 4 px from the edge) and 1147810 (2 px from the edge, half of the source is cut off).",
+  "CFHT sky map: the header is about 23 arcsec (E) and 14 arcsec (N) off. The tie uses 21 to 25 Gaia DR3 stars of the cutout of chip 35, second order in x and y, chosen by the leave-one-out scatter (first order 0.07 to 0.11, second 0.005 to 0.008 arcsec). The place on 13 December is near the edge of the chip and of the star field.",
+  "Bok: third order was the highest tried and was chosen (0.17 to about 0.01 arcsec from second to third). Fourth order was not tried.",
+  "CFHT time: UTC-OBS is the start by its header comment and agrees with MJD-OBS and with the CADC time bounds (these are probably taken from the same header, so they are no independent check). The file was written 5 to 8 s after start plus exposure. No shutter correction; about 1 s is not excluded. The asteroids would have shown an error of 47 to 86 s each when JPL's own 3 sigma error is included.",
+  "Bok time: DATE-OBS is 'UTC shutter opened' by its comment. The image comes from the Legacy viewer, not from the NOIRLab archive. Only asteroid 641167 gives a sharp test. On 14 December 2018 only 2020 FX48 was on the chip and its JPL error is large.",
+  "Brightness: r here is 0.05 to 0.3 mag fainter than the r 22.6 of the old notes, which used Legacy Surveys stars. Apertures in 7 frames agree with the PSF magnitudes within about 0.05 to 0.2 mag. The cause of the difference was not found. Only 8 to 15 stars per CFHT frame.",
+  "Check inside the CFHT nights (straight line, passing frames, centroid and tie errors only): RA chi-square 15.5 for 6 on 13 December, 5.8 for 8 on 14 December; Dec 3.7 for 6 and 7.5 for 8. With the 0.020 arcsec floor added the RA scatter of 13 December is acceptable.",
+  "Bok PROPID reads NOTBASS; the file names start with BASS_. JPL sb_ident did not answer for December 2009; the CFHT test asteroids come from an older list in the repository, their places from Horizons today.",
+  "The writer knew the old notes. No code 2 file was opened. No orbit was fitted."
+ ]
+}

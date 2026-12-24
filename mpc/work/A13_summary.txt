@@ -1,0 +1,34 @@
+A13 10 positions; code 2 minus code 1 (arcsec), flag if over 0.1 or 2 sigma
+   mosaic 151124084104-CCD3-z [0.052 0.023] sigma [0.5 0.2]  S/N 6.2 6.8 dt 0.00 s
+   mosaic 151124084729-CCD1-z [ 0.    -0.005] sigma [ 0.  -0.1]  S/N 13.7 13.1 dt 0.00 s
+   90prime 74220080-CCD3-r [-0.015  0.009] sigma [-0.1  0.1]  S/N 8.4 9.4 dt -0.00 s
+   90prime 74310048-CCD2-r [-0.012 -0.001] sigma [-0.2 -0. ]  S/N 8.7 9.1 dt 0.01 s
+   mosaic 3106316-CCD1-z [-0.011 -0.013] sigma [-0.1 -0.2]  S/N 6.2 6.1 dt 0.00 s
+   90prime 77980077-CCD4-r [-0.025  0.009] sigma [-0.3  0.1]  S/N 7.5 9.1 dt 0.00 s
+   cfht 2229463-ccd22-r [-0.007  0.006] sigma [-0.2  0.2]  S/N 13.3 14.0 dt -2.41 s
+   cfht 2229464-ccd22-r [-0.002 -0.004] sigma [-0.1 -0.1]  S/N 14.7 16.5 dt -2.41 s
+   cfht 2229465-ccd22-r [-0.002 -0.   ] sigma [-0.1 -0. ]  S/N 47.6 46.9 dt -2.39 s
+   cfht 2229723-ccd28-r [0.001 0.003] sigma [0.  0.1]  S/N 30.9 41.8 dt -2.36 s
+orbit: chi2 11.0 for 20 numbers and 6 parameters, probability 0.683; rms 0.046 arcsec per axis; 7 nights, arc 2.00 years; epoch JD 2458855.5 TDB
+heliocentric {'a': (68.75734, 0.033), 'e': (0.53491, 0.00032), 'i': (19.1078, 3e-05), 'node': (27.35729, 0.00055), 'peri': (139.9553, 0.019), 'M': (344.22539, 0.011), 'q': (31.97853, 0.0064), 'r': (37.57682, 0.0009)}
+barycentric {'a': 69.39914, 'e': 0.53817, 'i': 19.10286, 'node': 27.33034, 'peri': 139.5143, 'M': 344.56305, 'q': 32.05079, 'r': 37.5847}
+   2015-11-24T08:42:03.052Z 695 mosaic 151124084104-CCD3-z residual [-0.123 -0.062] sigma [-1.1 -0.5] 
+   2015-11-24T08:48:28.052Z 695 mosaic 151124084729-CCD1-z residual [0.013 0.001] sigma [0.4 0. ] 
+   2016-02-04T05:04:56.475Z V00 90prime 74220080-CCD3-r residual [-0.043  0.001] sigma [-0.4  0. ] 
+   2016-02-13T04:05:43.005Z V00 90prime 74310048-CCD2-r residual [ 0.012 -0.035] sigma [ 0.2 -0.5] 
+   2017-02-03T05:19:01.053Z 695 mosaic 3106316-CCD1-z residual [-0.06  0.05] sigma [-0.7  0.6] 
+   2017-02-14T04:35:19.377Z V00 90prime 77980077-CCD4-r residual [0.068 0.052] sigma [0.8 0.8] 
+   2017-11-23T11:38:36.498Z T14 cfht 2229463-ccd22-r residual [-0.018  0.037] sigma [-0.6  1.2] 
+   2017-11-23T11:39:48.252Z T14 cfht 2229464-ccd22-r residual [-0.    -0.065] sigma [-0.  -2.2] 
+   2017-11-23T11:43:14.770Z T14 cfht 2229465-ccd22-r residual [0.001 0.014] sigma [0.1 0.7] 
+   2017-11-24T13:33:53.451Z T14 cfht 2229723-ccd28-r residual [ 0.007 -0.004] sigma [ 0.3 -0.2] 
+same with the places of code 2: chi2 11.3 {'a': np.float64(68.75629), 'e': np.float64(0.53491), 'i': np.float64(19.1078), 'node': np.float64(27.35734), 'peri': np.float64(139.95658), 'M': np.float64(344.2248), 'q': np.float64(31.9782), 'r': np.float64(37.5767)}
+   without {'night_left_out': '2015-11-24', 'measured_minus_predicted_arcsec': [0.564, -0.113], 'expected_error_arcsec': [0.825, 0.172], 'a': 68.9059, 'e': 0.53614, 'q': 31.9626}
+   without {'night_left_out': '2016-02-04', 'measured_minus_predicted_arcsec': [-0.055, 0.003], 'expected_error_arcsec': [0.133, 0.105], 'a': 68.763, 'e': 0.53496, 'q': 31.9776}
+   without {'night_left_out': '2016-02-13', 'measured_minus_predicted_arcsec': [0.061, -0.047], 'expected_error_arcsec': [0.143, 0.08], 'a': 68.7366, 'e': 0.53472, 'q': 31.982}
+   without {'night_left_out': '2017-02-03', 'measured_minus_predicted_arcsec': [-0.114, 0.058], 'expected_error_arcsec': [0.118, 0.08], 'a': 68.7388, 'e': 0.53472, 'q': 31.983}
+   without {'night_left_out': '2017-02-14', 'measured_minus_predicted_arcsec': [0.139, 0.047], 'expected_error_arcsec': [0.126, 0.067], 'a': 68.7799, 'e': 0.53514, 'q': 31.973}
+   without {'night_left_out': '2017-11-23', 'measured_minus_predicted_arcsec': [-0.008, -0.066], 'expected_error_arcsec': [0.038, 0.036], 'a': 68.7587, 'e': 0.53492, 'q': 31.9782}
+   without {'night_left_out': '2017-11-24', 'measured_minus_predicted_arcsec': [0.01, -0.006], 'expected_error_arcsec': [0.027, 0.026], 'a': 68.7567, 'e': 0.5349, 'q': 31.9787}
+H per band (mean, scatter, number), G 0.15: {'z': [5.99, 0.1, 3], 'r': [6.45, 0.19, 7]}
+TESS (one pixel is 21 arcsec): {'s20-1-1-slow-1120-1824': {'TESS_minus_ground_orbit_mean_arcsec': [2.1, -4.2], 'error_of_ground_orbit_there_arcsec': [0.4, 0.1], 'largest_single_arcsec': 9.8}, 's47-1-1-slow-1705-1823': {'TESS_minus_ground_orbit_mean_arcsec': [3.1, 0.6], 'error_of_ground_orbit_there_arcsec': [1.3, 0.3], 'largest_single_arcsec': 5.9}, 'orbit_with_TESS_added': {'a': [68.763, 0.0322], 'e': [0.53496, 0.00031], 'q': [31.9774, 0.0062], 'chi2_ground': 11.1, 'TESS_largest_arcsec': 9.7, 'tess_error_used_arcsec': 7.35}}
