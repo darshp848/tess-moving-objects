@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## Summary for `REPORT.md` (state 15:10 UTC; entries below hold the numbers)
+## Summary for `REPORT.md` (state 16:05 UTC; entries below hold the numbers)
 | Item | Verdict of the review | Word to use |
 |---|---|---|
 | Sector 2 offset of 12.5 arcsec | Not a light-time or time-stamp mistake in anyone's code. With my own code it is 11 arcsec and on the sky. TESS sees five times more light than ZTF finds in a point | moving source, probably not point-like |
@@ -17,7 +17,20 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
-| Peak 2 (fast range, 6.9 px/day) | review running | |
+| Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; seven unlinked single-image positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others; a Centaur orbit |
+
+## 16:04 UTC. Peak 2 (S19 1-2, the fast-range find): holds up; others have single-image positions of it
+**Tested** (reviewer agent with its own code, `review/peak2/README.md`): ZTF sums at an orbit fitted on early images only (no TESS term, no prior) and then frozen, rule written 14:25 before any pixel; shifted and scrambled controls; the same sky a year apart; the Minor Planet Center's file of unlinked observations; the TESS geometry and the chance of the link; asteroid crossings; JPL's service; Pan-STARRS1 2010 to 2014.
+**Came out.**
+- Held-out ZTF: orbit fitted to images before July 2023, 116 later images, nothing free: S/N 18.4 at the exact place (17.0 expected); controls reach 2.6. Seasons 2023-24 to 2026-27: 13.5, 6.2, 9.1, 6.3. A shorter fit (before April 2021) predicts 2021-22 and 2022-23 (9.8 and 8.9) and then drifts by 4 to 5 arcsec, inside its own error. The same sky a year earlier and later: 0.3 and -1.0 where a fixed source would give 36.
+- Others have seen it: the MPC's unlinked file (fetched 14:27 UTC) holds exactly seven single-image positions within 1 arcsec of the orbit, from two stations (G37 on 2025-12-21, V00 on 2026-01-17); the next nearest observation is 306 arcsec away. They fall where the held-out ZTF sum of that season has its maximum, to 0.3 arcsec.
+- Pan-STARRS1, 17 nights 2010 to 2014: S/N 5.8 at the exact frozen place (8.6 expected), controls 3.1 there; a pass by a small margin.
+- TESS: the orbits pass 0.5 to 0.8 px from the three TESS places. The chance of the two-sector link alone was about 0.1, not small (the file's 0.087 should be 0.12; `search/chance.py` line 29 scales with the wrong count); the forced Sector 59 sum is what made it a track, and it was not redone here.
+- Asteroid crossings on its three tracks: dose 0.04 at most. Not the false class of the alert. JPL's service on four dates: nothing. Elements match none of Han et al.'s objects.
+- Mistakes in the record, none changing the result: the lead's "predicted" ZTF images came from a fit with a prior from all three TESS sectors (`search/followup.py` line 281), and its 13.3 is the best value within 1.5 arcsec, not the value at the place (line 298).
+- CFHT images of 2008 and 2009 hold the place and should show it at S/N 15 to 20 in single images; the reviewer's star tie failed there, so they are untested and no longer blind for this session.
+**Follows.** A real body on one orbit (a 27.6, e 0.36, i 31.5, q 17.7 au) from 2010 to 2026 in ZTF, Pan-STARRS and three TESS sectors, r 21.9. Because two nights of single-image positions exist, the word **confirmed from the ground** is met, but the two nights are other people's: say "no designation found; unlinked observations by others exist (two stations, December 2025 and January 2026)". Not "new", not "ours". Found blind in the fast range, on a Centaur orbit by the usual definition (a below 30 au): it is the project's main-goal result, with that caveat.
+**Not checked.** The TESS pixels and the Sector 59 forced sum; whether the two stations' tracklets belong to a known programme or an embargoed list; CFHT 2008 and 2009 (someone else should reduce them: they could give single-image positions of our own).
 
 ## 15:55 UTC. S13 1-3 slow p3: real on the ground, very probably Candidate-3 of Han et al. 2026. And the word for p1
 **Tested** (reviewer agent, `review/s13/p3/README.md`): session G's claim for p3 (1527.8, 1959.3). Six DECam images on five nights measured blind (rule 15:33 before pixels), own orbit, each night left out, the ground orbit carried to TESS, JPL's service, elements against the paper's Candidate-3 as quoted in the repository. Also how G tested "p1 is Candidate-1".

@@ -9,12 +9,12 @@ I tried to break it and could not. The object is real, it is on the claimed orbi
 
 - **Own ZTF stack, frozen orbit, nothing fitted.** An orbit that I fitted to ZTF images before 1 July 2023 only (no TESS term, no prior) predicts the later images (2023-24 to 2026-27): **S/N 18.4 at the exact place** in 116 images (expected 17.0); 168 shifted tracks reach 2.6, 300 scrambled stacks 2.5. Each of the four held-out seasons passes on its own (13.5, 6.2, 9.1, 6.3).
 - A first, shorter fit (images before April 2021 only) predicts 2021-22 and 2022-23 at the exact place (9.8 and 8.9) and then drifts: by 2025-26 the source is 4.4" from the prediction, inside the fit's own error. By the letter of my rule the exact-place test fails for 2025-26 with that short orbit. I report both.
-- **Unlinked MPC observations.** My own scan of the Isolated Tracklet File (8.7 million observations): exactly seven lie within 30" of the orbit, all within 1", on two nights from two telescopes (G37 on 2025-12-21, V00 on 2026-01-17). The next nearest is 306" away. Against my frozen orbit they are displaced by +0.6" to +0.9" east and -0.5" to -0.65" north. The ZTF stack of the held-out images has its maximum at +0.75", -0.5". Single-image positions of other telescopes and my ZTF stack agree to 0.2".
-- **Same sky a year apart:** SAMESKY_LINE
+- **Unlinked MPC observations.** My own scan of the Isolated Tracklet File (8.7 million observations): exactly seven lie within 30" of the orbit, all within 1", on two nights from two telescopes (G37 on 2025-12-21, V00 on 2026-01-17). The next nearest is 306" away. Against my frozen orbit they are displaced by +0.6" to +0.9" east and -0.5" to -0.65" north. The ZTF stack of the held-out images has its maximum at +0.75", -0.5". Single-image positions of other telescopes and my ZTF stack agree to about 0.3", on all four of my orbits.
+- **Same sky a year apart:** 519 images taken a year before a date, read at the object's place of that date, give S/N +0.3; 543 taken a year after give -1.0. A fixed source of this brightness would give 36 and 37.
 - **Pan-STARRS1, 2010 to 2014** (rule first): S/N 5.8 at the exact place of the frozen orbit; controls reach 3.1 there. Pass, by a small margin in the best-offset statistic.
 - **TESS geometry** with my own code: the orbits pass 0.5 to 0.8 pixel from the three TESS places. **Asteroid crossings:** dose 0.04, 0.00, 0.02: nothing. **JPL by position:** nothing within 2' on four dates.
 - **Other observers have measured this object** (December 2025, January 2026). It must not be called new or ours.
-- For an hour I believed the IRSA image service was down. It was my own mistake (the copied downloader read the peak 4 orbit). Found at 15:22, fixed; nothing was made from the wrong requests. It cost time: the stacks use the deepest 280 to 350 of 1,260 listed images, not all.
+- For an hour I believed the IRSA image service was down. It was my own mistake (the copied downloader read the peak 4 orbit). Found at 15:22, fixed; nothing was made from the wrong requests. It cost an hour. The first run of the tests used the deepest 350 of 1,260 listed images; a repeat with nearly all images gives the same picture with higher S/N (25.8 held out).
 
 Verdict at the end.
 
@@ -64,9 +64,18 @@ By the rule: the whole held-out set passes (A above every control, maximum withi
 
 All pass: A at least 5, above every control, maximum within 1.1". None of these seasons was in my fit, and none of my fits has a TESS term. Without the 5% strongest images: 16.5 (17.5 expected). 77 nights; the strongest carries 4.7% of the signal with 3.6% of the weight. 21 field-chip-quadrants; shares of signal follow shares of weight. Highest single image S/N 3.9; 91% of images positive. Brightness in the held-out set: r 22.01 +- 0.07, g about 22.6 (ZTF zero points; the object is nearer than in their mean epoch). Pictures: `maps_T1_heldout_on_early_orbit.png`, `maps_T2_heldout_after_2023_on_fit2_orbit.png`.
 
+**Confirmation run with all images (a repeat after the first results were seen, same rules; `result_full_*.json`).** At 15:44 the archive became fast and nearly all images arrived: 510 usable before April 2021, 731 before July 2023, 496 after April 2021.
+
+| Fit | Fit S/N | Held out | A (exact place) | Expected | Controls max (168 rigid / 300 scrambled) | Seasons at the exact place |
+|---|---|---|---|---|---|---|
+| before 2023-07-01, 731 images | 36.1 | 282 images, 2023-24 to 2026-27 | **25.8** (maximum 27.5 at +0.5", -0.25") | 21.8 | 2.2 / 2.7 | 16.7, 10.9, 14.4, 7.9 |
+| before 2021-04-01, 510 images | 29.8 | 509 images, 2021-22 to 2026-27 | 15.7 (maximum 20.8 at +1.25", -1.0") | 29.0 | 2.6 / 3.0 | 13.9, 11.4, 5.3, 0.2, 1.3, 2.4 |
+
+The picture is the same as in the first run. The orbit fitted to July 2023 holds to 0.6" for three more years. The orbit fitted to March 2021 holds for two seasons and then runs off along one line: the source is found at 17.1 (2023-24, 2.0" away), 11.8 (2024-25, 3.4"), 16.1 (2025-26, 4.9") and 8.3 (2026-27, 6.6"), each time within about one formal sigma of the prediction (2.1", 3.3", 4.9", 6.8"; `prederr_*.json`). So the exact-place test with the short orbit fails from 2024-25 on, and the reason is the orbit's own error, which the fit states. Brightness from the 282 held-out images: r 21.88 +- 0.05, g 22.6 +- 0.1.
+
 **Motion inside a season** (2023-24 on the second orbit, three blocks): S/N 7.7, 7.7, 7.6 at the exact place; centroids +0.09", -0.45"; +0.61", -0.49"; +0.78", -0.26" (each +-0.2"). A drift of 0.6" +- 0.25" along the track in 90 days, while the object moves 47" to 113" a day: the frozen orbit is slowly running off, as its error predicts.
 
-**Same sky a year apart.** SAMESKY_PARA
+**Same sky a year apart.** (`samesky.py`, `result_same_sky_other_year.json`; orbit: the all-image fit before July 2023.) Each image taken 365.25 days before a date is read at the object's place of that date: 519 images, **S/N +0.30**, controls scatter 1.06; a source fixed on the sky there would give 36.4. One year after: 543 images, **S/N -1.01**; 37.4 would be expected. No season is above 2.2. Pass. About half of the listed year-shifted images had arrived (deepest first).
 
 **What their numbers look like next to mine.** Their "predicted" S/N 13.3 is the best value within 1.5" (`search/followup.py` line 298) on an orbit that carried a TESS prior from later sectors (line 281). My version has neither and is stronger. Their three 32-day windows (5.65 failing, 9.2 and 6.9 passing with controls at 8.2 and 6.9) are weak tests by themselves, as they say; the frozen-orbit test replaces them.
 
@@ -111,6 +120,17 @@ The dose of `review/reversed/crossing.py`, computed for my own pixel path of the
 |---|---|---|---|---|
 | LA10352 | G37 | 2025-12-21.451, .486, .520 | -0.52", +0.25"; -0.50", +0.28"; -0.51", +0.27" | -4.8", +8.6" |
 | C1M26YP | V00 | 2026-01-17.310 to .327 (4) | -0.82" to -0.54", +0.18" to +0.35" | -6.7" to -6.4", +8.7" to +8.8" |
+
+  Against my own frozen orbits (none used these observations or any image after the date given):
+
+| My orbit | G37, 2025-12-21 | V00, 2026-01-17 | Formal error then | ZTF held-out maximum on the same orbit |
+|---|---|---|---|---|
+| fit before 2023-07-01, 219 images | +0.92" to +0.94", -0.55" to -0.58" | +0.59" to +0.88", -0.48" to -0.65" | 1.2" | +0.75", -0.50" (2025-26: +1.0", -0.25") |
+| fit before 2023-07-01, 731 images | +0.62", -0.46" | +0.29", -0.53" | 0.8" | +0.5", -0.25" (2025-26: +0.75", -0.25") |
+| fit before 2021-04-01, 174 images | +3.3", -3.1" | +2.9", -3.2" | 7" | 2025-26: +3.25", -3.0" |
+| fit before 2021-04-01, 510 images | +4.1", -3.1" | +3.6", -3.1" | 4.9" | 2025-26: +4.0", -2.75" |
+
+  On every one of my orbits the single-image positions of the two other telescopes fall where the ZTF stack of that season has its maximum, to 0.3". That ties the stacked source to a source seen in single images.
 
   This reproduces the methods session's table (`METHODS.md`, 13:51). The steady offset of 0.6" says the ZTF orbit has drifted by that much a year after its last image; the motion matches. Their magnitudes (G 21.4 to 21.7) are 0.5 mag brighter than the ZTF r 22.09 scaled to the smaller distance would suggest in r (about 21.9); band and method differ, not followed up.
   **What it means:** two nights of real single-image positions by two other telescopes. Somebody observed this object on purpose or by survey and reported it; it has no designation in the files I could read. Who saw it first cannot be said from these files.
@@ -163,7 +183,7 @@ At 25 au the object should be g 23.9, i 22.9; a 450 s image reaches about 25.5 a
 
 ## What was not checked
 
-- ZTF: about 900 of the 1,260 listed images (the shallower ones) were not used; no catalogued object of like brightness was run through the ZTF code (peak 4 stands in); per-night sums were not made (no night can reach 5 at this brightness).
+- ZTF: no catalogued object of like brightness was run through the ZTF code (peak 4 stands in); per-night sums were not made (no night can reach 5 at this brightness); half of the year-shifted images; i band; the December 2019 window on its own.
 - TESS pixels: no cube on the machine. z 9.1, 9.0 and 8.3 are not reproduced, only the geometry. The S59 forced test was not redone.
 - The posterior of the three-sector orbit (one printed orbit only).
 - MPC orbit file by position, SkyBoT, MPEC texts, GCT / SkyDex / Giorgi files (methods session's work).
@@ -177,6 +197,6 @@ In the repository's words: **confirmed from the ground**, with two things that m
 
 - Why the word holds: it needs at least two nights that passed a rule written first. There are two nights of **single-image positions**, by two telescopes that are not ours: G37 on 2025-12-21 (three positions) and V00 on 2026-01-17 (four). The methods session found them with its own test (chance 0.0003); my own scan of the file finds the same seven and nothing else within 300". They were in no fit. Against my frozen ZTF orbit (rule at 15:43) they lie 1.0" away where the fit's formal error is 1.2", and at the very place where my held-out ZTF stack has its maximum (0.2" apart). Around them: four held-out ZTF seasons at the exact place on an orbit with no TESS term (13.5, 6.2, 9.1, 6.3), a Pan-STARRS1 stack of 2010 to 2014 at S/N 5.8, and three TESS sectors whose places my geometry reproduces to under a pixel.
 - First thing to say with it: **the nights are other people's.** Somebody observed this object and reported it to the MPC. It has no designation in the files read here, but it is not ours to call new. "No designation found; unlinked observations by others exist."
-- Second: my weaknesses. I knew the MPC result before I compared it with my orbit, and my rule for that comparison had no number in it. My first, short orbit fails the exact-place test five years out (by its own error). The stacks use the deepest quarter of the ZTF images. The CFHT images of 2009, which could give our own single-image positions, were not measured (see section 7).
+- Second: my weaknesses. I knew the MPC result before I compared it with my orbit, and my rule for that comparison had no number in it. My first, short orbit fails the exact-place test five years out (by its own error). The all-image run is a repeat made after I had seen the first results. The CFHT images of 2009, which could give our own single-image positions, were not measured (see section 7).
 - Without the MPC nights the word would be "linked candidate, recovered in stacked images of two telescopes", as for peak 4.
 

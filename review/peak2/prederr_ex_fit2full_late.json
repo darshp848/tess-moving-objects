@@ -1,0 +1,34 @@
+{
+ "2023": {
+  "images": 112,
+  "early_minus_final_E": -0.3795600817484966,
+  "early_minus_final_N": 0.09073193812521348,
+  "formal_sigma_total": 0.29324061832230186,
+  "sigma_E": 0.24884703539578729,
+  "sigma_N": 0.15459189309367322
+ },
+ "2024": {
+  "images": 63,
+  "early_minus_final_E": -0.6762732668648134,
+  "early_minus_final_N": 0.36763246900599306,
+  "formal_sigma_total": 0.4935293536912063,
+  "sigma_E": 0.4019164614279739,
+  "sigma_N": 0.28556555406824485
+ },
+ "2025": {
+  "images": 92,
+  "early_minus_final_E": -1.0822070184465893,
+  "early_minus_final_N": 0.6964086935531285,
+  "formal_sigma_total": 0.78379234285165,
+  "sigma_E": 0.6361915750703797,
+  "sigma_N": 0.45714869321190926
+ },
+ "2026": {
+  "images": 15,
+  "early_minus_final_E": -1.5072537263346402,
+  "early_minus_final_N": 1.0862499522085045,
+  "formal_sigma_total": 1.1260285910204326,
+  "sigma_E": 0.9039622074285141,
+  "sigma_N": 0.6713907839274117
+ }
+}
