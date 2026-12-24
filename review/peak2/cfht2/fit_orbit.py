@@ -62,8 +62,14 @@ if __name__ == '__main__':
     # blended positions predicted from the orbit that does not use them
     x = np.array(out[1]['state']); rows = [r for r in load(False) if r['blended']]
     if rows:
-        pr, pd, _ = predict(x, np.array([r['jd'] for r in rows]), [r['site'] for r in rows]); out.append(dict(tag='blended positions against the orbit without them', rows=[]))
-        for r, a, b in zip(rows, pr, pd):
-            da = (r['ra'] - a) * np.cos(np.radians(b)) * 3600; dd = (r['dec'] - b) * 3600; out[-1]['rows'].append(dict(name=r['name'], dra=float(da), ddec=float(dd), sig_ra=float(da / r['era']), sig_dec=float(dd / r['ede'])))
-            print('   blended %s against the orbit without blended ones: %+.3f (%+.1f sig) %+.3f (%+.1f sig)' % (r['name'], da, da / r['era'], dd, dd / r['ede']))
+        jd_ = np.array([r['jd'] for r in rows]); st_ = [r['site'] for r in rows]; cov = np.array(out[1]['cov'])
+        pr, pd, _ = predict(x, jd_, st_); out.append(dict(tag='blended positions against the orbit without them', rows=[]))
+        Ja = np.zeros((len(rows), 6)); Jd = np.zeros((len(rows), 6))
+        for k in range(6):
+            d = np.zeros(6); d[k] = SC[k] * 10; p2 = predict(x + d, jd_, st_); Ja[:, k] = (p2[0] - pr) * np.cos(np.radians(pd)) * 3600 / d[k]; Jd[:, k] = (p2[1] - pd) * 3600 / d[k]
+        sa = np.sqrt(np.einsum('ij,jk,ik->i', Ja, cov, Ja)); sd = np.sqrt(np.einsum('ij,jk,ik->i', Jd, cov, Jd))
+        for r, a, b, pa_, pd_ in zip(rows, pr, pd, sa, sd):
+            r = dict(r, era=float(np.hypot(r['era'], pa_)), ede=float(np.hypot(r['ede'], pd_)), pred_err=[float(pa_), float(pd_)])
+            da = (r['ra'] - a) * np.cos(np.radians(b)) * 3600; dd = (r['dec'] - b) * 3600; out[-1]['rows'].append(dict(name=r['name'], dra=float(da), ddec=float(dd), sig_ra=float(da / r['era']), sig_dec=float(dd / r['ede']), predicted_error=r['pred_err']))
+            print('   blended %s against the orbit without blended ones: %+.3f (%+.1f sig) %+.3f (%+.1f sig); predicted error %.3f %.3f' % (r['name'], da, da / r['era'], dd, dd / r['ede'], *r['pred_err']))
     json.dump(out, open(HERE + 'my_orbit.json', 'w'), indent=1)

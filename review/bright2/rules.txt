@@ -1,0 +1,27 @@
+Rules for the two bright fast-range TESS peaks (S1 cam 1 CCD 2 (89.7, 635.1) and S29 cam 1 CCD 1 (874.7, -0.7)), reviewer session R (measurer).
+Written 2026-12-24T16:58:38Z, before I asked for any exposure list or read any pixel. Of review/reversed/ I have read nothing yet;
+the tracks below are as given to me by the session lead (places seen from TESS, good to about 20 arcsec; up to 45 arcsec from the ground place).
+ S1 track:  2018-07-25 19:30 UTC 330.2579 -40.3450; 2018-08-08 18:00 329.4109 -40.7916; 2018-08-17 19:30 328.8121 -41.0207
+ S29 track: 2020-08-26 17:39 UTC 354.0596 -35.2861; 2020-09-08 20:12 353.2955 -35.6046; 2020-09-21 17:39 352.4972 -35.8047
+Motion about 200 arcsec/day (8.4 arcsec/h), westward and slightly south.
+
+Search. For each track: a quadratic through the three points inside the sector; outside it, the straight line through the nearest
+two points' end (end place and end velocity of the quadratic). Places every 6 hours from 20 days before the first point to 20 days after
+the last. At each place: the Legacy Surveys viewer exposure lists, layers ls-dr10 and ls-dr11, with and without the "cut" list.
+Keep exposures taken within 3 hours of the queried time. For each kept exposure the place is recomputed at the exposure's own mid time
+(header), and the chip must hold it. Search radius: 90 arcsec inside the sector, plus 30 arcsec per day outside it.
+
+PASS for an image: a star-like source (width within 0.7 to 1.5 of the stars') with S/N >= 20 and r, i or z between 19.3 and 21.3
+ (g between 19.6 and 22.0 if only g exists), within the search radius of the interpolated place, with
+ - no Gaia DR3 source within 1.5 arcsec and no Legacy Surveys catalogue source within 1.5 arcsec (if the catalogue service answers;
+   if not, the forced test below stands in and I say so);
+ - forced S/N < 3.5 at that sky place in an image of another night (at least one usable).
+ If two exposures of one night or of nearby nights hold such a source, the motion between them must agree with the TESS motion
+ (rate and direction from the track at that time) to 15% in size and to 15% of a radian (9 deg) in direction.
+ More than one qualifying source in an image = NO DECISION for that image unless the motion test singles one out.
+"Confirmed from the ground" for a track = PASS images on two different nights whose sources are joined by the TESS motion.
+FAIL for a track: at least two images on different nights that reach S/N 20 for a V 20.5 source over the whole search circle
+ (all of it on good pixels) and hold no such source. Then the peak is not a body of that brightness.
+NO DECISION otherwise (no exposure, circle partly off the chip, too shallow).
+If found: Gaia DR3 tie at the date, header times, one orbit through my positions, then the other sector's track
+(same body if within the TESS place error of 20 arcsec plus the orbit error, and rate within 0.3 px/day), then JPL sb_ident.
