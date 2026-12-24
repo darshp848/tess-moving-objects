@@ -11,5 +11,7 @@
  "s0030_1_3_slow fwd 267 105": "ARTEFACT, probable: see the peak at 291, 125",
  "s0004_1_3_slow fwd 1870 317": "ARTEFACT, probable: broad smear, uneven growth, star residue in the parts, V 21.2 at only z 8.8",
  "s0010_1_4 fwd 519 1645": "ARTEFACT: a diagonal streak, a faster asteroid crossing the path",
- "s0010_1_4_slow fwd 1273 1886": "2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object"
+ "s0010_1_4_slow fwd 1273 1886": "2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object",
+ "s0021_1_3 fwd 1512 596": "ARTEFACT: nearly all signal from the last days, uneven growth",
+ "s0021_1_3_slow fwd 868 426": "ARTEFACT: horizontal smear, signal from a few bins at orbit starts; bright asteroid (83) Beatrix crosses"
 }
