@@ -13,18 +13,26 @@ SH = {'on': 0., 'yr-1': 365.25, 'yr+1': -365.25}      # date whose place is used
 SIZE = {'on': 500, 'yr-1': 150, 'yr+1': 150}
 
 
+class Down(Exception): pass
+
+
 def get(url, **kw):
-    for i in range(6):
+    for i in range(3):
         try:
-            r = S.get(url, timeout=(10, 60), **kw)
+            r = S.get(url, timeout=(10, 30), **kw)
             if r.status_code == 200: return r.content
             if r.status_code in (400, 404): return None
         except requests.RequestException: pass
         time.sleep(1 + i)
-    return None
+    raise Down(url)            # no answer: do NOT record the image as missing (IRSA timed out on 24 Dec 2026 from about 14:30 UTC)
 
 
 def one(x):
+    try: return one_(x)
+    except Down: return x['set'] + '_' + x['name'], 'noanswer'
+
+
+def one_(x):
     key = x['set'] + '_' + x['name']; fn = W + 'cut/' + key + '.npz'
     if os.path.exists(fn): return key, 'have'
     tmid = x['obsjd'] + (0.5 + x['exptime'] / 2) / 86400
@@ -66,7 +74,9 @@ while True:
     t0 = time.time(); c = {}
     with ThreadPoolExecutor(int(os.environ.get('DL_THREADS', 3))) as ex:
         for i, (key, st) in enumerate(ex.map(one, todo)):
-            done.add(key); c[st] = c.get(st, 0) + 1
+            c[st] = c.get(st, 0) + 1
+            if st != 'noanswer': done.add(key)
+            if c.get('noanswer', 0) >= 30 and c.get('ok', 0) == 0: print('archive does not answer, stopping this pass', flush=True); os._exit(3)
             if i % 50 == 0: print(time.strftime('%H:%M:%S'), i, len(todo), c, flush=True)
     print(time.strftime('%H:%M:%S'), 'pass done', len(todo), c, flush=True)
     if fin: break

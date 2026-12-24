@@ -48,3 +48,7 @@ the same freedom. To avoid the heavy tail seen for peak 4, the statistic is the 
 sigma left out on both sides (stated now, before looking); the plain sum is reported too.
 PASS: best S/N >= 5 and above every control. FAIL: weights predict >= 7 for r 22.9 at efficiency 0.65 and the best value is
 below the 95th percentile of the controls. Otherwise no decision; and if the weights predict under 5, a miss means nothing.
+2026-12-24 14:54:02 UTC. NOTE: from about 14:30 UTC the IRSA image service (irsa.ipac.caltech.edu/ibe/data) gives timeouts and resets for every cutout; the search service still answers. Not one ZTF cutout of peak 2 has arrived. A watcher retries every 90 s. If no images arrive, T1 cannot be run and I will say so.
+2026-12-24 14:57:26 UTC. T6 orbit choice made now, before any Pan-STARRS pixel: no ZTF image has arrived, so the second case of the rule holds: orbit_theirs.json frozen, one common rigid offset of at most 4" (0.5" grid, 197 offsets + the exact place).
+2026-12-24 15:05:35 UTC. Pan-STARRS regions are filtered; first stack of peak 2 now (RMAG=22.9 ps1.py stack peak4; 'peak4' is only the file tag of the copied code).
+2026-12-24 15:05:57 UTC. RESULT T6: exact place 5.79 (weights predict 8.6 for r 22.9; 24 warps, 17 nights); best within 4" 5.97 at 0.5" west. Controls with the same freedom (240): highest 5.44 with the stated statistic (5.92 plain sum); at the exact place highest 3.1 (4.1 plain). PASS by the rule, by a small margin for the best-offset statistic.

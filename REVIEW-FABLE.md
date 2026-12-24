@@ -2,6 +2,22 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
+## Summary for `REPORT.md` (state 15:10 UTC; entries below hold the numbers)
+| Item | Verdict of the review | Word to use |
+|---|---|---|
+| Sector 2 offset of 12.5 arcsec | Not a light-time or time-stamp mistake in anyone's code. With my own code it is 11 arcsec and on the sky. TESS sees five times more light than ZTF finds in a point | moving source, probably not point-like |
+| Sector 2 source, three years | My own Sector 44 strip shows a source at the lead's place (8.8, rank 1 of 32,481 shifts, statistic chosen after a first look). My Sector 43 strip: no decision | linked candidate |
+| Peak 3 | My 11 positions agree with the final ones to 0.02 arcsec; times right. 2025 image: no decision (S/N 4.8) | confirmed from the ground |
+| Peak 4 | Held-out ZTF sum S/N 26, Pan-STARRS 13.6 at the frozen place; no single-night position that passed a rule written first | linked candidate with strong stacked support (or say exactly what was seen) |
+| S17 1-3 | Five DECam images re-measured blind, agree to 0.03 arcsec, one orbit; the 06:00 image is in a chip gap | confirmed from the ground; not a Centaur by definition (a 33 au) |
+| S3 1-3 slow | Real on five nights; it is 2026 XB1 = GCT0204 | already known |
+| S13 1-3 p2 | Real on 8 nights; it is TESS TNO-9 of Han et al. 2026 | already known |
+| S13 1-3 p1 | Real, extra image predicted and found; probably Han et al.'s Candidate-1 | confirmed from the ground, probably the paper's Candidate-1 |
+| S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
+| Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
+| Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false | do not quote reversed counts as the false-alarm rate there |
+| Peak 2 (fast range, 6.9 px/day) | review running | |
+
 ## 14:51 UTC. Sector 2 source in Sector 43: my own strip gives no decision
 **Tested.** The same strip test as for Sector 44, in Sector 43 camera 2 CCD 1, where the lead's test had been changed after a first look (it then gave S/N 7.85 at x 1545.2, y 57.1 at mid-sector). Rule R4 and its one statistic written before any Sector 43 pixel (`review/s2/rules.txt`, `s43_stack.log`).
 **Came out.** Within 4 px of the lead's place my map holds 0.8. The highest place of the whole map is 5.1, 8.8 px away along the motion (next highest 4.7; time-reversed 3.5). The object moves 9 px a day here, so one day's difference between the lead's "mid-sector" time and mine would put that maximum on the lead's source; the record does not give the time. An injected source of the Sector 44 brightness (0.6 e/s) gives only 5.5 in my strip: the object is off the chip in the first days and close to the edge afterwards.

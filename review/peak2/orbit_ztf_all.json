@@ -1,0 +1,12 @@
+{
+ "note": "frozen orbit for the Pan-STARRS test = orbit_theirs.json (methods session, ZTF to December 2024); my own ZTF fit could not be made (IRSA down)",
+ "state": [
+  5.507840968496195,
+  13.10206558593168,
+  14.884858136913458,
+  -0.0037925697382692374,
+  0.0013816476658212267,
+  -0.0013401199448809516
+ ],
+ "epoch_jd_tdb": 2458828.506382823
+}

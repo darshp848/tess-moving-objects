@@ -1,0 +1,22 @@
+{
+ "peak4 all reads": {
+  "warps": 24,
+  "sn_exact": 5.78519816375685,
+  "max": 6.389185752130995,
+  "max_E": -0.25,
+  "max_N": -0.25,
+  "outside_3arcsec_mean": -0.20596060581070436,
+  "outside_3arcsec_sd": 0.9422657832557051,
+  "outside_3arcsec_max": 2.248792253242332
+ },
+ "peak4 single reads beyond 5 sigma left out (post hoc)": {
+  "warps": 24,
+  "sn_exact": 5.78519816375685,
+  "max": 6.389185752130995,
+  "max_E": -0.25,
+  "max_N": -0.25,
+  "outside_3arcsec_mean": -0.2005472144988154,
+  "outside_3arcsec_sd": 0.9524979534119814,
+  "outside_3arcsec_max": 2.617877766381575
+ }
+}
