@@ -100,3 +100,5 @@ ENTRY 17:36 UTC. TEST G1 is NOT passed. 19 Sep 2017 g: the place falls on the ch
  Change to the control of TEST G2, before G2 is run: the places of one night fall on other chips on most other nights, so they cannot be dealt round. Instead each image gets its own random shift, E up to +-60 and N up to +-20 arcsec (wrong motion), 200 times.
 
 ENTRY 17:47 UTC. TEST G2 passed: 44.8 at the found offset, next offset 15.0, highest of 200 wrong-motion controls 22.2. TEST G3 passed: 9 of 10 places are empty on two or more other nights. Status by the rule: linked candidate. TEST S was not run: with orbit G2 the place is on no DR10 chip on those nights.
+
+ENTRY 17:51 UTC, correction: the ten images are from SEVEN nights (8, 12, 23, 24, 25 September, 11 and 17 October 2017), not eight as written in the entry on TEST F.

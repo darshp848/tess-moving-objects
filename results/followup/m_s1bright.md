@@ -5,9 +5,9 @@ Worker B found the link with the Sector 29 peak (`s0029_1_1_875_edge.md` on `sur
 Rules, with the time of each entry: `m_s1bright_rules.txt`. Numbers: `m_s1bright.json`. Scripts: `code/m_s1bright/`.
 
 ## Status: linked candidate, NOT "confirmed from the ground"
-- A faint source with diffuse light round it moves along the orbit of the TESS peak on ten public DECam images from eight nights (8 September to 17 October 2017).
+- A faint source with diffuse light round it moves along the orbit of the TESS peak on ten public DECam images from seven nights (8 September to 17 October 2017).
 - **Doubt 1.** I saw it on these nights before I had a rule for it. The rule written afterwards (TEST G1) needed two images not yet measured there. It was **not passed**: one place is on a chip edge, the other holds a cosmic ray.
-- **Doubt 2.** All ground places come from one autumn. No ground image after 2017 shows it.
+- **Doubt 2.** All ground places come from one autumn. No ground image after 2017 that was looked at shows it.
 - For it: the chance test with the search over all offsets included (TEST G2) passed, and so did the fixed-source test (TEST G3).
 - It looks like an active body (a comet or an active Centaur): the light is spread out. This is a reading of the pictures, not a tested class.
 - No catalogued object was found at its place (checked 24 December 2026, list below). That does not show it is unknown.
