@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:26 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:32 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second and a third TESS sector.** Blind, both floors:
 
@@ -52,6 +52,8 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S85 1-4, rows 1536 to 1792 | 5.0 | 2 / 2 / 1 | 2 / 0 / 0 | 0 |
 | S88 1-3, rows 1792 to 2048 | 6.0 | 1 / 0 / 0 | 1 / 0 / 0 | 0 |
 | S88 1-3, rows 1792 to 2048 | 5.0 | 1 / 0 / 0 | 1 / 0 / 0 | 0 |
+| S88 1-4, rows 1792 to 2048 | 6.0 | 6 / 5 / 4 | 4 / 3 / 0 | 1 |
+| S88 1-4, rows 1792 to 2048 | 5.0 | 6 / 5 / 4 | 4 / 3 / 0 | 1 |
 
 | Field | Object or first peak | Predicted place (share of orbits) | Blind, floor 5.0 | Planted objects found over 6.5, floor 5.0 and 6.0 | Forced: fixed (base) |
 |---|---|---|---|---|---|
@@ -78,6 +80,7 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S61 1-4, rows 1792 to 2048 | A5 | 1960, 1877 | (1959.8, 1876.6) z 6.46 | 31 and 31 of 32, median z 11.1 at V 21.8; with the light of the first sector: median z 10.0, 91% over 6.5 | 6.44 (6.21); planted 12.6 (11.8); highest of 300 copies 3.58 |
 | S85 1-4, rows 1536 to 1792 | A11 | 1471, 1564 | (1471.1, 1564.6) z 8.04 | 60 and 60 of 63, median z 12.3 at V 21.3; with the light of the first sector: median z 8.6, 94% over 6.5 | 9.45 (8.89); planted 13.9 (12.6); highest of 300 copies 2.47; 0.51 +- 0.05 e/s |
 | S88 1-3, rows 1792 to 2048 | A4 | 1694, 1898 | (1692.8, 1898.0) z 6.95 | 35 and 35 of 64, median z 7.2 at V 22.0; with the light of the first sector: median z 6.1, 45% over 6.5 | 8.0 (7.25); planted 9.6 (9.1); highest of 300 copies 3.06; 0.32 +- 0.04 e/s |
+| S88 1-4, rows 1792 to 2048 | A5 | 1237, 2034 | nothing | 36 and 33 of 64, median z 6.8 at V 21.7; with the light of the first sector: median z 6.1, 45% over 6.5 | 5.13 (5.22); planted 9.2 (8.6); highest of 300 copies 2.88; 0.34 +- 0.07 e/s |
 
 
 **Known answer, S19 1-2: repeated.** 400 planted objects. True z 6.5 to 7.5: 42 of 46 found with floor 5.0, 33 of 46 with 6.0. 7.5 to 8.5: 39 and 34 of 41. Reversed places over 6.5: 24 and 21; over 7.5: 1 and 1. These are the numbers of session `methods` (test 36).

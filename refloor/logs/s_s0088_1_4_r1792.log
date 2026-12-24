@@ -1,0 +1,11 @@
+5s search slow tiles 4/8 top {1: 11.5, -1: 7.3}
+8s search slow tiles 8/8 top {1: 7.9, -1: 7.7}
+s0088_1_4_r1792 real 75 s {'6.0': {'fwd': {'6.5': 6, '7': 5, '7.5': 4, '8': 1}, 'rev': {'6.5': 4, '7': 3, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 6, '7': 5, '7.5': 4, '8': 1}, 'rev': {'6.5': 4, '7': 3, '7.5': 0, '8': 0}}}
+  BOX A5 {'6.0': [], '5.0': []}
+  PLACE {'dir': 'place', 'who': 'A5', 'x': 1237.2, 'y': 2033.5, 'base': 5.22, 'fixed': 5.13, 'raw_base': 6.31, 'raw_fixed': 6.76, 'controls': 300, 'unit_base': 1.269, 'unit_fixed': 1.346, 'sens': 15.04, 'sens_copies': 16.7, 'flux': 0.3413, 'flux_err': 0.0665, 'best_control_fixed': 2.88}
+  rescored 11 tracks 11 s
+4s search slow_p tiles 4/8 top {1: 13.0}
+5s search slow_p tiles 8/8 top {1: 13.9}
+  PLANTS {'who': 'A5', 'V': 21.74, 'n': 64, 'found_6.5_floor6': 33, 'found_7.5_floor6': 27, 'found_6.5_floor5': 36, 'found_7.5_floor5': 28, 'z_quartiles': [0.0, 6.8, 8.9]}
+  PLANTS FORCED {'who': 'A5', 'n': 22, 'base_quartiles': [5.7, 8.6, 12.6], 'fixed_quartiles': [8.6, 9.2, 12.1], 'gain_mag': 0.08, 'flux_ratio_quartiles': [0.86, 0.95, 1.04]}
+FINISHED s0088_1_4_r1792 141 s 18:32:09
