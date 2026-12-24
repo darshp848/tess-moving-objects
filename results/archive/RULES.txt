@@ -1,0 +1,30 @@
+RULES of session A (archive hunt) for single nights that show the S17 1-3 object and peak 4 alone.
+Written 2026-12-24 12:49:03 UTC (machine clock), before this session opened any image pixel. The time that counts is the commit time.
+
+PASS (from tasks/more2.md, made exact)
+ 1. S/N >= 5 in one image, or in a stack of images taken in one night, at a peak inside the 95% ellipse of the predicted place
+    (chi2 with 2 degrees of freedom < 5.99, with 0.3" added in quadrature to the predicted error for the image's own positions).
+    S/N = matched filter with a Gaussian of the image's seeing, noise from the robust scatter of the filtered image near the place.
+ 2. Star-like: width within 30% of the stars in the same image, or 40% when S/N < 8; not a cosmic ray (not sharper than the stars).
+ 3. Nothing at S/N >= 3.5 at the same sky place (0.6") in any image of another night that is deep enough to show the source if it stood still
+    (5-sigma depth at least as faint as the measured magnitude). At least two such images are needed, else "no decision".
+ 4. Known asteroids: JPL Small-Body Identification at the time of the image; a known object within 5" and 1 mag removes the detection.
+ 5. The set: all nights kept must fit one orbit, together with the ZTF arc, chi2 probability > 0.01. A night that passes 1 to 4 but does not fit is reported as an outlier.
+ Control: the same search at 50 shifted places in each image; the number that pass 1 to 3 is given.
+ An image counts as "deep enough" when the expected S/N is at least 5 (expected brightness below). An image that is deep enough and shows nothing is reported as a miss.
+
+ORDER for S17, so that each step predicts the next one
+ Stage 1: DECam 2018 (nearest to the ZTF arc of August 2019 to January 2020). Large ellipse, so a transient in one image can be an asteroid.
+          Stage 1 is passed only if at least two nights pass and lie on one orbit.
+ Stage 2: refit with the stage 1 positions; write and push the places for DECam 2017, 2023, 2024, HSC 2020, CFHT 2018, SDSS 2006 and 2009; then look.
+ Expected brightness of S17: r 22.2 (ZTF, worker B). Guess for colours: g 22.8, i 21.95, z 21.85, u 24.2. 2023-24 it is 1.4 au farther: 0.25 mag fainter.
+
+STAGE 1, predicted places (UTC middle of exposure; orbit results/archive/s17_orbit0.json = worker B's ZTF arc, planets added, errors widened to his MCMC spread)
+2018-09-02 06:00:57 W84 RA 9.69120 Dec +23.04891  1 sigma 31.07 x 11.70" PA 65  motion -3.79 E -1.34 N "/h
+2018-09-02 06:20:04 W84 RA 9.69084 Dec +23.04879  1 sigma 31.07 x 11.70" PA 65  motion -3.80 E -1.35 N "/h
+2018-10-07 02:25:35 W84 RA 8.59935 Dec +22.53509  1 sigma 32.08 x 10.44" PA 68  motion -4.67 E -2.95 N "/h
+2018-10-13 02:30:41 W84 RA 8.40240 Dec +22.41250  1 sigma 32.29 x 10.12" PA 68  motion -4.58 E -3.15 N "/h
+2018-10-13 03:30:02 W84 RA 8.40104 Dec +22.41163  1 sigma 32.29 x 10.12" PA 68  motion -4.59 E -3.16 N "/h
+2018-10-15 01:52:32 W84 RA 8.33874 Dec +22.37060  1 sigma 32.36 x 10.01" PA 68  motion -4.53 E -3.20 N "/h
+2018-11-11 04:24:26 W84 RA 7.57956 Dec +21.74720  1 sigma 32.90 x 8.37" PA 68  motion -3.18 E -3.58 N "/h
+Images: c4d_180902_060017 z 80 s, c4d_180902_061924 z 80 s, c4d_181007_022437 g 116 s, c4d_181013_022856 z 210 s, c4d_181013_032906 r 112 s, c4d_181015_015027 z 250 s, c4d_181111_042316 z 139 s.
