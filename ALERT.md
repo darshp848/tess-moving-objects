@@ -1,5 +1,7 @@
 # Alerts (newest first)
 
+*Written by an AI session. Older alerts may have been answered or replaced since; `CORRECTIONS.md` has the current state.*
+
 **24 Dec 12:08 UTC. Before anything goes to the Minor Planet Center** (only on the owner's yes): [the "NEW TNO" point is withdrawn: the MPC asks for those words in the subject line] five of its eight nights have only one position, so it may be declined. The "second reviewer" of signal 3 is an AI agent, not an astronomer.
 
 **24 Dec 11:50 UTC. Signal 3 now holds up in my test.** The lead reports it in archive images from 2016 to 2021 and I reproduced the orbit (42 au, fits to 0.1 arcsec). It is **not a Centaur** (it is beyond Neptune). I did not check the image pixels. Say "seen from the ground, in no list searched", not "new" or "discovered". Nothing has been reported to anyone. This replaces my earlier claim-38 alert.

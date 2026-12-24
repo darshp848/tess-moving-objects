@@ -1,6 +1,20 @@
 # Corrections (checker session, newest first)
 
+*Written by an AI session. No astronomer has checked it. Where rounds disagree, the newer one holds.*
+
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
+
+## Round 18, 24 December 2026, 15:59 UTC (the public pages, and the file sent to the MPC)
+
+**The file sent (`assistant/report/signal3_positions.psv`).** All 11 rows match the lead's final file: times, places, errors, exposure lengths, exposure numbers, and the Pan-STARRS magnitudes and band codes of `peak3_final.md`. I cannot check that it arrived or what the Center will do.
+
+**Privacy check.** No file on any branch holds a personal email address; commit addresses are "noreply" ones.
+
+**`FINDINGS.md` and `README.md` on `main`: things to fix now that they are public**
+1. **README, "Confirmed from the ground: at least two nights passed a rule that was written down before looking"** says more than the records show. For A3 the passes rest on sums of many nights, and for several objects the rule and the result came in one commit (`results/OBJECTS.md`, "Rule before the look"). Add: "our own test; not always provably written first".
+2. **FINDINGS, Gaia: "No unlisted object so far"** needs its depth. It found 21 of 21 known distant objects brighter than G 20.5, 9 of 10 at 20.5 to 20.75 and 6 of 16 at 20.75 to 21 (`STATUS-GAIA.md`, 15:05). Say "none brighter than about G 20.5 to 20.75".
+3. **FINDINGS does not say what was searched.** Add the number of TESS fields, the speeds, the depth, and that **backward orbits are not searched**. Without this a reader cannot tell what "nothing else" means.
+4. **The Centaur goal is not answered on the page.** Say plainly which of the objects are Centaurs (A6, A7, A8, A12), and that others had already measured A6, A7 and A12.
 
 ## Round 17, 24 December 2026, 15:33 UTC
 
