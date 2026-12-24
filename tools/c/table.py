@@ -33,7 +33,7 @@ with open(R/'results/part-c/peaks_7p5.csv','w') as f:
 now=dt.datetime.now(dt.timezone.utc).strftime('%H:%M')
 t=f"""# STATUS, survey worker C (24 Dec 2026)
 
-Updated {now} UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated {now} UTC. **All part C fields are finished. The summary is `SURVEY-C.md`.** Code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.

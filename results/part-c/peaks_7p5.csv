@@ -84,7 +84,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 36,1,4,fast,fwd,626.4,583.0,2293.46,172.1506,-6.6111,8.82,0.53,13.5,29.0,21.3,MATCH (543377) 2014 BF70 V 20.9,
 36,1,4,fast,fwd,1855.0,1293.2,2293.46,164.0121,-7.3721,9.0,-0.23,14.5,23.4,21.4,MATCH (523740) 2014 TV85 V 21.0,
 36,1,4,fast,fwd,1707.7,2035.2,2293.46,162.8175,-11.5102,13.81,-2.44,6.3,11.6,20.6,CROSS (409) Aspasia V 11.1,"ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses"
-36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,"UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md"
+36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,"UNEXPLAINED, open. Clean point source; worker E's code sees it too (6.6 forward, 3.3 reversed, V nearer 22.6, best at 10 to 12 au). Not found in S63 1-2, which holds 64% of the weighted orbits: counts moderately against it. ZTF too shallow at that brightness. See results/followup/s0036_792_792.md"
 36,1,4,fast,fwd,138.1,954.7,2293.46,173.8742,-9.6769,7.52,-0.52,17.4,9.4,22.5,MATCH (559177) 2015 BF518 V 22.3,
 36,1,4,fast,rev,1709.6,2035.9,2293.46,162.806,-11.5095,-9.4,2.8,18.8,9.3,21.2,CROSS (409) Aspasia V 11.1,
 36,1,4,slow,fwd,260.3,1839.0,2293.48,171.033,-14.0754,3.56,-0.26,36.8,16.2,22.1,MATCH (559181) 2015 BX518 V 21.7,
@@ -139,7 +139,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 21,1,1,fast,fwd,781.8,287.3,1884.11,157.522,39.906,14.79,-6.36,10.0,8.0,22.6,nothing known,"OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up"
 21,1,1,slow,fwd,1018.6,1198.0,1884.12,153.2268,35.8962,3.83,0.17,36.1,30.3,21.1,MATCH (315530) 2008 AP129 V 20.8,
 21,1,1,slow,fwd,785.7,1056.7,1884.12,155.1166,36.0429,3.44,0.12,39.5,25.9,21.5,MATCH (495603) 2015 AM281 V 21.2,
-21,1,1,slow,fwd,1333.9,1213.3,1884.12,151.1405,36.5823,4.65,-0.06,27.3,10.7,22.4,nothing known,"CONFIRMED FROM THE GROUND: Bok images on 3 nights (2016, 2017, 2018) and ZTF sums, rules written before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits; one unlinked MPC tracklet of 24 February 2026 (Bok) lies on the path, so others have measured it. The S48 1-2 miss is explained: the object was 400 px off that CCD. See results/followup/s0021_1334_1213_ground.md"
+21,1,1,slow,fwd,1333.9,1213.3,1884.12,151.1405,36.5823,4.65,-0.06,27.3,10.7,22.4,nothing known,"CONFIRMED FROM THE GROUND: Bok images; ZTF sums. A second AI session finds it on five clean nights (2016 to 2018), two of them in images not tested before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits, but others measured it: MPC isolated tracklet C1M26KP of 24 February 2026. See results/followup/s0021_1334_1213_ground.md and _review.md"
 21,1,1,slow,fwd,1141.0,1163.1,1884.12,152.5431,36.3808,6.25,0.35,22.7,9.2,22.3,MATCH (666802) 2010 UU110 V 22.2,
 21,1,1,slow,fwd,2033.0,738.7,1884.12,147.7097,40.6987,3.8,-0.45,35.7,8.0,22.4,MATCH (535230) 2014 YH50 V 22.3,
 21,1,1,slow,fwd,1537.1,617.1,1884.12,151.5202,40.1931,3.88,-0.14,34.3,7.6,22.7,nothing known,"Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8"

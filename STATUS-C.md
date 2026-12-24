@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 18:02 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 18:17 UTC. **All part C fields are finished. The summary is `SURVEY-C.md`.** Code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -10,7 +10,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
-| S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md |
+| S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED, open. Clean point source; worker E's code sees it too (6.6 forward, 3.3 reversed, V nearer 22.6, best at 10 to 12 au). Not found in S63 1-2, which holds 64% of the weighted orbits: counts moderately against it. ZTF too shallow at that brightness. See results/followup/s0036_792_792.md |
 | S34 1-3 | fast | 286.4, 1828.9 | 135.6025, 0.0384 at 2241.41 | 15.25, -2.0 | 6.8 | 8.1 | 22.6 | OPEN, weak: point-like and steady, but z 8.1 at 15.4 px/day, where the Fable review finds that most forward peaks of this strength are made by crossing asteroids. No follow-up unless more evidence |
 | S34 1-3 | slow | 1343.2, 1127.5 | 130.7321, 5.4722 at 2241.44 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 | Same as the fast peak: probably 2026 EH139 |
 | S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | LINKED with S7 1-4 slow (783.8, 1741.8): chi2 0.1 for 3, a 47.0, e 0.05, i 30.9. This is object A5 of the lead's list, confirmed from the ground by session fable-followup (a 47.59, e 0.064, i 30.86) |
@@ -18,7 +18,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 | CONFIRMED FROM THE GROUND: DECam, 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. A second AI session measured all 20 images again with its own code and agrees. No match in the lists searched on 24 December 2026. See results/followup/s0003_1_1_2023_1984_ground.md and _review.md |
 | S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 | OPEN, doubtful: one faint DECam source on two nights of Sept 2018 moves as TESS asks (one image passes strictly, looks double), but S30 1-1 shows nothing in the box where all its orbits fall and z near 8 was expected |
 | S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
-| S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | CONFIRMED FROM THE GROUND: Bok images on 3 nights (2016, 2017, 2018) and ZTF sums, rules written before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits; one unlinked MPC tracklet of 24 February 2026 (Bok) lies on the path, so others have measured it. The S48 1-2 miss is explained: the object was 400 px off that CCD. See results/followup/s0021_1334_1213_ground.md |
+| S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | CONFIRMED FROM THE GROUND: Bok images; ZTF sums. A second AI session finds it on five clean nights (2016 to 2018), two of them in images not tested before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits, but others measured it: MPC isolated tracklet C1M26KP of 24 February 2026. See results/followup/s0021_1334_1213_ground.md and _review.md |
 | S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8 |
 | S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
 | S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
@@ -179,7 +179,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S36 1-4 | fast | fwd | 626.4, 583.0 | 8.82, 0.53 | 29.0 | 21.3 | MATCH (543377) 2014 BF70 V 20.9 |  |
 | S36 1-4 | fast | fwd | 1855.0, 1293.2 | 9.0, -0.23 | 23.4 | 21.4 | MATCH (523740) 2014 TV85 V 21.0 |  |
 | S36 1-4 | fast | fwd | 1707.7, 2035.2 | 13.81, -2.44 | 11.6 | 20.6 | CROSS (409) Aspasia V 11.1 | ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses |
-| S36 1-4 | fast | fwd | 792.1, 791.9 | 11.2, 3.29 | 10.9 | 22.3 | nothing known | UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md |
+| S36 1-4 | fast | fwd | 792.1, 791.9 | 11.2, 3.29 | 10.9 | 22.3 | nothing known | UNEXPLAINED, open. Clean point source; worker E's code sees it too (6.6 forward, 3.3 reversed, V nearer 22.6, best at 10 to 12 au). Not found in S63 1-2, which holds 64% of the weighted orbits: counts moderately against it. ZTF too shallow at that brightness. See results/followup/s0036_792_792.md |
 | S36 1-4 | fast | fwd | 138.1, 954.7 | 7.52, -0.52 | 9.4 | 22.5 | MATCH (559177) 2015 BF518 V 22.3 |  |
 | S36 1-4 | fast | rev | 1709.6, 2035.9 | -9.4, 2.8 | 9.3 | 21.2 | CROSS (409) Aspasia V 11.1 |  |
 | S36 1-4 | slow | fwd | 260.3, 1839.0 | 3.56, -0.26 | 16.2 | 22.1 | MATCH (559181) 2015 BX518 V 21.7 |  |
@@ -234,7 +234,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S21 1-1 | fast | fwd | 781.8, 287.3 | 14.79, -6.36 | 8.0 | 22.6 | nothing known | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
 | S21 1-1 | slow | fwd | 1018.6, 1198.0 | 3.83, 0.17 | 30.3 | 21.1 | MATCH (315530) 2008 AP129 V 20.8 |  |
 | S21 1-1 | slow | fwd | 785.7, 1056.7 | 3.44, 0.12 | 25.9 | 21.5 | MATCH (495603) 2015 AM281 V 21.2 |  |
-| S21 1-1 | slow | fwd | 1333.9, 1213.3 | 4.65, -0.06 | 10.7 | 22.4 | nothing known | CONFIRMED FROM THE GROUND: Bok images on 3 nights (2016, 2017, 2018) and ZTF sums, rules written before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits; one unlinked MPC tracklet of 24 February 2026 (Bok) lies on the path, so others have measured it. The S48 1-2 miss is explained: the object was 400 px off that CCD. See results/followup/s0021_1334_1213_ground.md |
+| S21 1-1 | slow | fwd | 1333.9, 1213.3 | 4.65, -0.06 | 10.7 | 22.4 | nothing known | CONFIRMED FROM THE GROUND: Bok images; ZTF sums. A second AI session finds it on five clean nights (2016 to 2018), two of them in images not tested before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits, but others measured it: MPC isolated tracklet C1M26KP of 24 February 2026. See results/followup/s0021_1334_1213_ground.md and _review.md |
 | S21 1-1 | slow | fwd | 1141.0, 1163.1 | 6.25, 0.35 | 9.2 | 22.3 | MATCH (666802) 2010 UU110 V 22.2 |  |
 | S21 1-1 | slow | fwd | 2033.0, 738.7 | 3.8, -0.45 | 8.0 | 22.4 | MATCH (535230) 2014 YH50 V 22.3 |  |
 | S21 1-1 | slow | fwd | 1537.1, 617.1 | 3.88, -0.14 | 7.6 | 22.7 | nothing known | Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8 |

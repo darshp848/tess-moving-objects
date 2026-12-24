@@ -17,7 +17,7 @@
  "s0030_1_4 fwd -2 1914": "ARTEFACT: streak of a faster asteroid in the last days",
  "s0030_1_4 fwd 1726 27": "Probably edge glow: at the CCD edge, blotchy parts, z at the threshold",
  "s0036_1_4 fwd 1708 2035": "ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses",
- "s0036_1_4 fwd 792 792": "UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md",
+ "s0036_1_4 fwd 792 792": "UNEXPLAINED, open. Clean point source; worker E's code sees it too (6.6 forward, 3.3 reversed, V nearer 22.6, best at 10 to 12 au). Not found in S63 1-2, which holds 64% of the weighted orbits: counts moderately against it. ZTF too shallow at that brightness. See results/followup/s0036_792_792.md",
  "s0034_1_3 fwd 1075 9": "ARTEFACT: CCD edge, smear, low weight",
  "s0034_1_3 fwd 286 1829": "OPEN, weak: point-like and steady, but z 8.1 at 15.4 px/day, where the Fable review finds that most forward peaks of this strength are made by crossing asteroids. No follow-up unless more evidence",
  "s0034_1_3 fwd 102 1446": "Probably residue: blotchy, one part carries much of it, z at the threshold",
