@@ -51,7 +51,13 @@ def do_nsc():
         pickle.dump(m, open(o, 'wb')); print(k, im, 'objects', len(m), 'one detection in this exposure', sum(int(x['ndet']) == 1 and abs(float(x['mjd']) - float(f[2])) < .002 for x in m), flush=True)
 def do_link(keys):
     import link_ground as l
-    l.D = W; l.ALL = PEAKS; l.FW = {}; rng = np.random.default_rng(1)
+    l.D = W; l.ALL = PEAKS; l.FW = {}; rng = np.random.default_rng(1); l.B['VR'] = 'VR'; s0 = l.singles  # VR exposures count too (NSC columns vrmag, vrerr)
+    def s1(k, im, band):
+        m = s0(k, im, band)
+        if m is not None:
+            for x in m: x['VRmag'] = x.get('vrmag', ''); x['VRerr'] = x.get('vrerr', '')
+        return m
+    l.singles = s1
     for k in keys:
         if not pickle.load(open(W + k + '.pkl', 'rb'))[1]: print(k, 'no DECam exposure'); continue
         print(k, PEAKS[k]); N, o = l.run(k); c0 = []

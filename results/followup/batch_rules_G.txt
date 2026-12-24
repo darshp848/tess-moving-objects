@@ -7,3 +7,14 @@ Rule, fixed before any source list or pixel: worker E's rule of 12:08:57 UTC (s0
  A pair with a chance share below 0.1 is a pointer only: it then needs pixels (S/N < 3.5 on other nights) and a predicted third image, with the place written first. Nothing is called more than "peak" from this step.
  No pair: if two or more nights are deep enough (g 23.3, r 22.6, i 22.3, z 22.0 minus what TESS gives) that counts against the peak; otherwise it says nothing. Depths are taken from NSC DR2 (depth95) and stated.
  This batch is a screen. I chose the peaks by z and by the absence of a claim, before seeing any ground data for them.
+
+Thu Dec 24 13:46:09 UTC 2026 FIRST RESULT AND CHANGE OF THE SCREEN (before any re-run).
+ Result with the rule above: b1, b3, b7: no pair (0 of 40 shifted clouds for b1 and b7, 4 of 40 for b3). b2, b4, b5, b6, b8: no NSC DR2 data in the window (b2 and b5 have deep VR exposures of 390 to 650 s
+ on two nights each, 2019-01-11/12 and 2019-03-06/07, which are in neither NSC DR2 nor the Legacy viewer; NOIRLab's archive does not answer from this machine).
+ CONTROL FAILED: c2 = 2018 PR175 (V 21.7 to 21.9) gave no pair either. Cause found with JPL Horizons places (code_G/batch_truth.py): the cloud is right (true place inside every ellipse, chi2 0.0 to 1.4),
+ and NSC DR2 holds a single detection within 0.3 arcsec of the true place on six nights (g 22.0 to 22.2, z 20.6 to 21.3). But their NSC widths are 1.06 to 4.1 arcsec, and my run had no table of
+ exposure seeing (worker E's fwhm.json), so the cut "width within 30% of the stars" removed them. So the nulls above say nothing.
+ CHANGE, fixed now: the width cut is dropped in this screen (link_ground.run(star=False)), for the peaks and for the 40 shifted clouds alike, so the chance rate is measured with the same cut.
+ All else as before. The control must give at least one pair containing its true detections; if it does not, the screen is abandoned and that is reported.
+ Depths from NSC DR2 (depth95): g 23.7 to 23.9, r 23.1 to 23.3, z 22.2 to 22.4 for the exposures of b1, b3, b7.
+ Note from the p2 fork: for 2022 OU15 the cloud centre was 75 to 110 arcsec off at 25 to 28 days from mid-sector (2 to 3 sigma). For 2018 PR175 here it is 19 arcsec off at 28 days (chi2 0.7). So the cloud errors are not always too small; I keep them.
