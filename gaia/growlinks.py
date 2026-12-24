@@ -46,7 +46,7 @@ def job(a):
     if n == 0: return None
     uq, inv = np.unique(np.concatenate([z[k] for k in ("a1", "b1", "a2", "b2")]), return_inverse=True); R = d.rows(uq)[inv].reshape(4, n).T.copy()
     O = dict(n=np.zeros(nm, np.int32), v=np.zeros(nm, np.int32), chi=np.zeros(nm), s=np.zeros(nm), p=np.zeros((nm, 6)), t0=np.zeros(nm), m=np.full((nm, 60), -1, np.int64), c4=np.zeros(nm)); t1 = time.time()
-    k = run(R, z["r"], d.X[0], d.X[1], d.n0, d.rt, d.gt[0], d.gt[1]-d.gt[0], d.gG, L.NXC, L.OFC, L.N1, L.O1, L.SIG, L.REACH, AMAX, GATE, EMAX, 25.0, vmin, O["n"], O["v"], O["chi"], O["s"], O["p"], O["t0"], O["m"], O["c4"], stat)
+    k = run(R, z["r"], d.X[0], d.X[1], d.n0, d.rt, d.gt[0], d.gt[1]-d.gt[0], d.gG, L.NXC, L.OFC, L.N1, L.O1, L.SIG, L.REACH, AMAX, GATE, EMAX, float(os.environ.get("CMAX", 25)), vmin, O["n"], O["v"], O["chi"], O["s"], O["p"], O["t0"], O["m"], O["c4"], stat)
     O = {q: x[:k] for q, x in O.items()}; r = np.lexsort((O["chi"], -O["n"])); used = {}; keep = []       # best first; drop links that share half their rows with a better one
     for i in r:
         m = O["m"][i][:min(60, O["n"][i])]
