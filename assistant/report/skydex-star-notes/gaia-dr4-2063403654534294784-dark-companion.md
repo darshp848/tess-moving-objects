@@ -12,7 +12,7 @@ plot:
   x_label: Orbit better by (BIC difference)
   y_label: Simulated cases that reach it (%)
   x_log: true
-  highlight_x: 232.6
+  x_ref: 232.6
   series:
   - label: Simulated dark companions (100)
     color: '#1d4ed8'
