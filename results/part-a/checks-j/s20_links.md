@@ -67,3 +67,6 @@ S20 1-2 slow (435.5, 352.7) z 8.5 with S47 1-2 slow (1208.2, 258.5) z 7.8, insid
 
 ## Session P's separate count (its round of 16:09 UTC, read 16:40 UTC)
 Session P found link A on its own, with the same orbit, and calls it a linked candidate (c1 0.030, all three desk numbers 0.0). It had link B with two sectors only, as a possible link (c1 0.044, desk numbers 8.5 / 5.6 / 2.5). The S47 1-2 list came later. What carries B is the third sector at a place pushed before the search, not the two-sector chance count.
+
+## Asteroids on the path of link A
+Session R's `crossing.py`: S20 peak dose 0.06, S47 1-1 peak dose 0.24 (z gained is roughly 1.3 x dose). Catalogued asteroids do not explain either peak.

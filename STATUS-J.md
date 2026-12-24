@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:49 UTC, 24 Dec 2026.
+Updated 16:55 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -91,7 +91,7 @@ Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
 | 0047_1_2 | fast | rev | 1532.2 | 875.8 | 2593.38 | -14.56 | 1.62 | 10.8 | 7.5 | 22.6 | 0.93 | - | - |  |
 | 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | not yet | Clean point source, both orbits, odd and even agree. Link B, at the predicted place |
 | 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | not yet | Small point source, odd bins stronger than even. Possible link C |
-| 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | not yet | Residue: long smear along the motion, a third of the signal in one jump at the end of the sector |
+| 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | not yet | Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27) |
 | 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | not yet | Small point source close to the threshold, uneven growth |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
