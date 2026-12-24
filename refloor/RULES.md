@@ -29,3 +29,34 @@ The brightness comes from the S/N in the first sector and the measured S/N of pl
 | s0057_1_4_r0 | A2 | 1197.9, 201.5 | -5.79, -0.61 | 21.84 |
 
 Seen before by others, so not blind for me: A3 in S59 (lead: no peak; `methods`: 6.6 in a strip with floor 6.0), A4 in S61 (7.2 before the local scaling, under 6.5 after it), A5 in S61 (6.8). I found no record of anybody having searched S58 1-4, S85 1-4, S88 1-3, S88 1-4 or S57 1-4.
+
+## Round 2 (written 17:29 UTC, before any of these fields was loaded here): whole CCDs of Sectors 1 to 48
+All of them were searched before with floor 6.0 by the survey sessions, so the lists of floor 6.0 can be compared with theirs. What the floor 5.0 list holds at these places was not known to anybody.
+Boxes hold 95% of the orbits allowed by the first peak (`tools/p/ahead.py` of the linking desk, run here at 17:27 with its settings; `refloor/boxes.json`). "Share" is the part of the orbits on the CCD. A miss with a share under 50% says little even when the planted objects are found.
+S1_950 is B8 (GCT0130, G. Cerati) and S1_308 is B9 (very probably 2025 NA550, Rubin): real objects of others, so good tests. B9 was not seen in S28 1-4 with floor 6.0.
+Order: S20 1-1, S2 1-1, S21 1-1, S11 1-4, S8 1-1, S8 1-2, S28 1-4, S28 1-2, S47 1-1, S1 1-2, S29 1-1, S48 1-2, S39 1-4, S32 1-1, mixed with the strips of round 1, as far as time allows. Fields not reached are named in the report.
+
+| Field | Object or peak | First peak | Share | x | y | px/day | planted V |
+|---|---|---|---|---|---|---|---|
+| S20 1-1 | C49 | s0060_1_1 (221.3, 665.3) z 8.5 | 100% | 177.0 to 1147.7 | 236.0 to 349.7 | 2.5 to 2.8 | 21.57 |
+| S2 1-1 | C48 | s0029_1_1 (984.0, 527.7) z 8.6 | 100% | 916.4 to 1846.3 | 832.9 to 909.9 | 4.0 to 4.4 | 22.09 |
+| S21 1-1 | C47 | s0048_1_2 (629.7, 1664.7) z 8.7 | 91% | 1160.8 to 2011.4 | 1681.8 to 1756.3 | 3.4 to 3.8 | 21.98 |
+| S11 1-4 | C15 | s0038_1_4 (1231.4, 1319.6) z 8.3 | 95% | 55.2 to 1362.3 | 977.3 to 1067.3 | 4.7 to 5.4 | 22.02 |
+| S8 1-1 | C36 | s0035_1_1 (1075.3, 648.2) z 9.6 | 41% | 1715.4 to 2045.0 | 562.9 to 620.7 | 2.9 to 3.1 | 21.74 |
+| S8 1-2 | C36 | s0035_1_1 (1075.3, 648.2) z 9.6 | 44% | 18.7 to 382.1 | 537.9 to 607.9 | 2.9 to 3.2 | 21.74 |
+| S1 1-2 | C34 | s0068_1_2 (1075.8, 1386.7) z 9.9 | 62% | 639.6 to 2020.5 | 980.7 to 1155.1 | 3.1 to 3.9 | 21.81 |
+| S28 1-2 | C34 | s0068_1_2 (1075.8, 1386.7) z 9.9 | 100% | 337.3 to 1374.6 | 1078.8 to 1183.8 | 3.2 to 3.6 | 21.81 |
+| S28 1-2 | A23 | s0002_1_1 (582.6, 791.5) z 7.9 | 27% | 1655.2 to 2031.6 | 612.6 to 714.9 | 4.5 to 5.1 | 22.41 |
+| S28 1-2 | S2_430 | s0002_1_1 (430.0, 931.8) z 8.6 | 32% | 1607.7 to 2026.8 | 955.2 to 1062.0 | 3.9 to 4.4 | 22.19 |
+| S28 1-4 | S1_950 | s0001_1_4 (950.2, 1504.3) z 8.9 | 84% | 770.2 to 2025.9 | 1439.3 to 1503.6 | 4.6 to 5.3 | 21.81 |
+| S28 1-4 | S1_308 | s0001_1_4 (307.8, 1153.9) z 8.7 | 100% | 421.4 to 1405.2 | 1021.3 to 1087.9 | 3.7 to 4.1 | 21.74 |
+| S47 1-1 | C49 | s0060_1_1 (221.3, 665.3) z 8.5 | 100% | 1617.1 to 1930.7 | 411.1 to 453.6 | 2.5 to 2.7 | 21.57 |
+| S29 1-1 | A23 | s0002_1_1 (582.6, 791.5) z 7.9 | 69% | 22.0 to 1029.4 | 603.8 to 674.6 | 4.4 to 5.0 | 22.41 |
+| S29 1-1 | S2_430 | s0002_1_1 (430.0, 931.8) z 8.6 | 60% | 29.6 to 688.9 | 952.3 to 1013.9 | 3.9 to 4.3 | 22.19 |
+| S48 1-2 | C31 | s0021_1_1 (1333.9, 1213.3) z 10.7 | 56% | 15.8 to 786.3 | 1140.2 to 1228.9 | 4.2 to 4.9 | 21.91 |
+| S39 1-4 | C9 | s0012_1_4 (917.3, 1765.0) z 8.7 | 66% | 928.4 to 2027.6 | 1631.6 to 1710.1 | 4.8 to 5.6 | 21.29 |
+| S32 1-1 | C43 | s0005_1_1 (697.3, 1203.0) z 8.8 | 51% | 25.9 to 913.0 | 1239.5 to 1322.8 | 4.5 to 5.1 | 22.31 |
+| S20 1-1 | A13, ground orbit | s0020_1_1 (1120.4, 1823.7) z 7.3 | exact | 1120.4 | 1823.6 | 3.5 | 22.16 |
+| S47 1-1 | A13, ground orbit | s0020_1_1 (1120.4, 1823.7) z 7.3 | exact | 1705.0 | 1823.1 | 3.6 | 22.12 |
+
+Correction 17:29: A21 (S6 1-2) is not a test for S33 1-1. Its ZTF orbit puts it at x 2061, off the chip (`refloor/places2.csv`). The peak of S33 1-1 at (1762, 1448), z 7.2, in its older box is not A21.

@@ -28,13 +28,13 @@ def tiles(d, n):
     m = json.load(open(d / 'meta.json')); a, b = m.get('blocks', [0, 2048]); return [(x, y) for y in range(-(-a // 256) * 256, b // 256 * 256, 256) for x in range(0, 2048, 256)]
 
 
-def do_clean(d, tag='', src='cube.npy'):
+def do_clean(d, tag='', src='cube.npy', rng=None):
     m = json.load(open(d / 'meta.json')); m.setdefault('blocks', [0, 2048]); bins = clean.groups(m, clean.CFG[MODE]['hours']); T = len(bins); b = m['bins']
     from concurrent.futures import ProcessPoolExecutor
     for q in 'ND': np.lib.format.open_memmap(d / f'{q}_{MODE}{tag}.npy', mode='w+', dtype='i1', shape=(T, 2048, 2048))
     np.lib.format.open_memmap(d / f'norm_{MODE}{tag}.npy', mode='w+', dtype='f4', shape=(16, 16)); prf.raw(m['sector'], m['cam'], m['ccd']); clean.asteroids(m)
     json.dump([float(np.mean([b[i]['btjd'] for i in g])) for g in bins], open(d / f't_{MODE}.json', 'w'))
-    with ProcessPoolExecutor(4) as p: list(p.map(clean.work, [(str(d), y, MODE, tag, bins, src) for y in range(*m['blocks'], 128)]))
+    with ProcessPoolExecutor(4) as p: list(p.map(clean.work, [(str(d), y, MODE, tag, bins, src) for y in range(*(rng or m['blocks']), 128)]))
 
 
 def lists(F, P, sign, floor, known=True):
@@ -84,7 +84,7 @@ def main(n):
     for b in j['boxes']: print('  BOX', b['who'], b['found'], flush=True)
     sp = [dict(who=b['who'], V=b['V'], v=b['v'], delta=b['delta']) for b in j['boxes'] if b.get('V')]
     if sp:
-        rows = sorted({y for x, y in G}) if m.get('blocks') else sorted({int(np.clip(np.mean(b['y']), 0, 2047)) // 256 * 256 for b in j['boxes'] if b.get('V')}); I = plant(d, sp, rows); do_clean(d, '_p'); Q = stack.run(d, MODE, signs=(1,), only=[g for g in G if g[1] in rows], tag='_p'); FP = stack.Field(d, MODE, '_p'); res['plants'] = []
+        rows = sorted({y for x, y in G}) if m.get('blocks') else sorted({int(np.clip(np.mean(b['y']), 0, 2047)) // 256 * 256 for b in j['boxes'] if b.get('V')}); I = plant(d, sp, rows); lim = m.get('blocks', [0, 2048]); do_clean(d, '_p', rng=(max(lim[0], min(rows) - 128), min(lim[1], max(rows) + 384))); Q = stack.run(d, MODE, signs=(1,), only=[g for g in G if g[1] in rows], tag='_p'); FP = stack.Field(d, MODE, '_p'); res['plants'] = []
         Z = {fl: inject.match(I, {'a': dict(hits=[h for h in lists(FP, Q[1], 1, fl, False) if h['good']])}, MODE, 0.) for fl in (6.0, 5.0)}; w = np.array([o['who'] for o in I]); fr = np.array([o['frac'] for o in I])
         for s in sp:
             k = (w == s['who']) & (fr > .6); res['plants'].append(dict(who=s['who'], V=round(s['V'], 2), n=int(k.sum()), **{f'found_{t}_floor{fl:g}': int((Z[fl][k] >= t).sum()) for fl in (6.0, 5.0) for t in (6.5, 7.5)}, z_quartiles=[round(float(q), 1) for q in np.percentile(Z[5.0][k], [25, 50, 75])])); print('  PLANTS', res['plants'][-1], flush=True)
