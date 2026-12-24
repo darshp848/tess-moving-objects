@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 16:19 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 16:20 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -39,7 +39,8 @@ Updated 16:19 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S6 1-1: six known objects found blind (z 8.1 to 15.3). Unmatched: fast (661, 1825) z 8.1, steady and point-like, ZTF check started 16:15 UTC; slow (622, 1526) z 8.0, gains most of its S/N late and beside a dark patch: weak.
 - S20 1-4: separate code gives 2.7 and 3.8 for the two residue peaks and 4.5 for (487, 1692): none supported.
 - S11 1-1: Dziewanna z 47 and 2010 EL139 z 15.7 found blind.
-- **S11 1-4 / S37 1-2, state 16:25 UTC: linked candidate; worker E does not use "confirmed from the ground" yet.** Both TESS tracks fit one orbit (chi2 2.9 for 36 numbers; q 16.73 au, e 0.999, i 151.4 deg, r 17.5 and 18.6 au; flux ratio 0.70, predicted 0.77). 2 of 60 randomly placed tracks also fit, so the fit alone is not selective; the S/N of 27 and 23 carries the weight. DECam: four nights on the orbit pass one rule (summed S/N 11.1, 300 shifted copies at most 7.6), but the search for a star-like source failed, and both tests on images not used in the fit failed. The light is spread out, as for a distant comet. No match in the lists checked. Details: `results/followup/s0011_973_1832.md`.
+- **S11 1-4 / S37 1-2, state 16:20 UTC: linked candidate; worker E does not use "confirmed from the ground" yet.** Both TESS tracks fit one orbit (chi2 2.9 for 36 numbers; q 16.73 au, e 0.999, i 151.4 deg, r 17.5 and 18.6 au; flux ratio 0.70, predicted 0.77). 2 of 60 randomly placed tracks also fit, so the fit alone is not selective; the S/N of 27 and 23 carries the weight. DECam: four nights on the orbit pass one rule (summed S/N 11.1, 300 shifted copies at most 7.6), but the search for a star-like source failed, and both tests on images not used in the fit failed. The light is spread out, as for a distant comet. No match in the lists checked. Details: `results/followup/s0011_973_1832.md`.
+- S10 1-2: fast z 9.9 at (1435, 1788) is the known comet C/2013 U2 (Holvorcem), 2 to 5 px from its listed place; the stack shows a long tail. Three weak unmatched peaks (z 7.5 to 7.6).
 
 
 ## Fields
@@ -121,7 +122,7 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0007_1_2 | slow | 302.9 | 887.7 | 1503.89 | -5.72 | 0.05 | 21.9 | 8.5 | not run | not run |
 | 0006_1_1 | fast | 661.3 | 1824.6 | 1479.17 | -9.50 | -0.95 | 12.0 | 8.1 | nothing | not run |
 | 0006_1_1 | slow | 621.8 | 1526.3 | 1479.16 | -3.02 | 0.12 | 67.2 | 8.0 | nothing | not run |
-| 0010_1_2 | fast | 1435.2 | 1788.0 | 1582.56 | -12.32 | -2.64 | 8.7 | 9.9 | not run | not run |
-| 0010_1_2 | fast | 1476.7 | 1239.0 | 1582.56 | -17.91 | -0.80 | 4.8 | 7.6 | not run | not run |
-| 0010_1_2 | fast | 729.0 | 896.3 | 1582.56 | -17.23 | -0.42 | 4.4 | 7.5 | not run | not run |
-| 0010_1_2 | slow | 82.8 | 630.7 | 1582.56 | -1.67 | -0.16 | 89.7 | 7.6 | not run | not run |
+| 0010_1_2 | fast | 1435.2 | 1788.0 | 1582.56 | -12.32 | -2.64 | 8.7 | 9.9 | NEAR C/2013 U2 (Holvorcem) | not run |
+| 0010_1_2 | fast | 1476.7 | 1239.0 | 1582.56 | -17.91 | -0.80 | 4.8 | 7.6 | nothing | not run |
+| 0010_1_2 | fast | 729.0 | 896.3 | 1582.56 | -17.23 | -0.42 | 4.4 | 7.5 | nothing | not run |
+| 0010_1_2 | slow | 82.8 | 630.7 | 1582.56 | -1.67 | -0.16 | 89.7 | 7.6 | nothing | not run |
