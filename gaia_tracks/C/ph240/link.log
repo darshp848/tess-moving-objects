@@ -1,0 +1,10 @@
+{'tref': np.float64(380.0), 'pairs': 1221142, 'surv': 981301349, 'hyp': 1801, 'couples': 37329, 't_link': 463.6}
+{'tref': np.float64(440.0), 'pairs': 1218327, 'surv': 967368811, 'hyp': 1801, 'couples': 28489, 't_link': 453.5}
+{'tref': np.float64(500.0), 'pairs': 1187859, 'surv': 931480555, 'hyp': 1801, 'couples': 12906, 't_link': 435.0}
+{'tref': np.float64(560.0), 'pairs': 1415249, 'surv': 1121282517, 'hyp': 1801, 'couples': 54507, 't_link': 547.3}
+{'tref': np.float64(620.0), 'pairs': 1363349, 'surv': 1091381355, 'hyp': 1801, 'couples': 25555, 't_link': 377.4}
+{'tref': np.float64(680.0), 'pairs': 1300493, 'surv': 1055632036, 'hyp': 1801, 'couples': 9383, 't_link': 368.9}
+{'tref': np.float64(740.0), 'pairs': 1291495, 'surv': 1042177050, 'hyp': 1801, 'couples': 40089, 't_link': 360.7}
+{'tref': np.float64(800.0), 'pairs': 1264956, 'surv': 1000200190, 'hyp': 1801, 'couples': 22621, 't_link': 344.7}
+{'tref': np.float64(860.0), 'pairs': 1330717, 'surv': 1046655410, 'hyp': 1801, 'couples': 12373, 't_link': 342.3}
+{'tref': np.float64(920.0), 'pairs': 961550, 'surv': 751228804, 'hyp': 1801, 'couples': 11732, 't_link': 234.5}
