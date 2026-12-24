@@ -1,7 +1,7 @@
 """Injections for the independent linker. Synthetic objects get detections where the log shows that Gaia really looked
 (raw rows, stars included, near the predicted place in that crossing), thinned with a detection chance p(G), 0.05 arcsec noise,
 then go through clump cut, pairs and both linkers together with the real detections.
-usage: inject.py S tag n seed out.json l0 l1 b0 b1 pdet.csv"""
+usage: inject.py S tag n seed out.json l0 l1 b0 b1 pdet.csv [merged.npz [only]]"""
 import sys,glob,json,time,pickle,os,numpy as np
 import tracklets,clean,link
 from both import both,ok
@@ -47,6 +47,9 @@ if __name__=='__main__':
             if tot>=3: ts.append(st/tot)
         ts=np.array(ts); 
         if len(ts)>1: ts=ts[np.r_[True,np.diff(ts)>1500]]
+        for z in range(1,len(ts)):      # Gaia's two fields repeat after exactly 1.7761 or 4.2276 h
+            for D in (6393.96,15219.4):
+                if abs(ts[z]-ts[z-1]-D)<40: ts[z]=ts[z-1]+D
         scans[a]=len(ts); hit=ts[rng.random(len(ts))<det(Gm[a])]; jd=tojd(hit) if len(hit) else np.zeros(0); sv.append(len(np.unique(np.round(jd/3))))
         for h,t in zip(hit,jd):
             u=np.empty(3); link.direc(tab,tb,t,G(t),u); e=tracklets.EPS; y,z=u[1]*np.cos(e)-u[2]*np.sin(e),u[1]*np.sin(e)+u[2]*np.cos(e); dec=np.degrees(np.arcsin(z))+rng.normal(0,.05/3600)
@@ -56,6 +59,8 @@ if __name__=='__main__':
     nx=len(X['ra']); print('injected',n,'detections',nx,round(time.time()-t0),'s',flush=True); jd=np.array(X['jd'])
     d={k:np.r_[p[k],np.array(X[k])] for k in ('ra','dec','jd')}; d['g']=np.r_[p['g'],np.clip(X['g'],0,500)].astype(np.int16); d['tid']=np.r_[p['tid'],np.array(X['tid'],np.int64)]; d['obs']=np.r_[p['obs'],G(jd)]; d['obj']=np.r_[-np.ones(len(p['ra']),int),X['obj']]
     o=np.argsort(d['jd']); d={k:v[o] for k,v in d.items()}; c,s,_,_=clean.run(d); d={k:v[~c&~s] for k,v in d.items()}
+    if len(sys.argv)>11: np.savez(sys.argv[11],**d); json.dump([dict(r=x[0],G=float(m)) for x,m in zip(objs,Gm)],open(sys.argv[11]+'.json','w')); print('saved merged list')
+    if len(sys.argv)>12: sys.exit()
     i,j=tracklets.build(d); F,A,B=both(d,i,j,pl); print('linked',len(F),round(time.time()-t0),'s',flush=True); R=[]
     def best(FF,a,ids):
         b=[(int((d['obj'][f[7]]==a).sum()),f) for f in FF if ok(f)]; b=[x for x in b if x[0]>=5 and x[0]>=.7*x[1][0]]; return max((x[0] for x in b),default=0)

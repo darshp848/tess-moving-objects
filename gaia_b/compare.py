@@ -1,5 +1,5 @@
 """A's tracks against mine on the same detections, both named with the known-object table.
-usage: compare.py clean.npz my.pkl A_trackdir kcat.npz out.json"""
+usage: compare.py clean.npz my.pkl A_trackdir kcat.npz out.json      (A_trackdir may also be the ext.npz of extend.py)"""
 import sys,glob,json,pickle,numpy as np
 from kcat import Known
 from tracklets import frame
