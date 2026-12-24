@@ -3,7 +3,7 @@
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
-**For the lead: peaks that rest on almost no data pass the cuts, in both directions.** All four reversed peaks of z 9 or more in the whole survey so far use under 10% of the usual weight. So do 13 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
+**See also `ALERT-H.md`.** **For the lead: peaks that rest on almost no data pass the cuts, in both directions.** All four reversed peaks of z 9 or more in the whole survey so far use under 10% of the usual weight. So do 13 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
 
 **Check on S19 1-2 (finished 12:57 UTC): identical to the lead's file.** All counts, both depths and every peak of z 7 or more agree to the printed digits, in both speed ranges. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at x 848, y 803 z 9.1. No reversed peak at 7.5.
 
@@ -26,9 +26,12 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0010_1_1 | 87:35 / 14:3 / 4:0 | 30 33 37 41 43 | 4:1 / 1:0 / 0:0 | 15 22 29 37 42 | 13 |
 | s0017_1_1 | 42:32 / 3:2 / 2:0 | 25 28 31 34 37 | 9:4 / 2:0 / 1:0 | 9 12 18 23 27 | 13 |
 | s0030_1_1 | 66:38 / 8:7 / 2:1 | 29 32 35 40 42 | 5:1 / 4:1 / 1:0 | 13 20 30 34 39 | 21 |
+| s0035_1_2 | - | - | - | - | 0 |
 
 Total 6 to 18 px/day, 10 fields, forward:reversed: 593:333 at 6.5, 79:41 at 7, 16:5 at 7.5, 9:2 at 8.  
 Total 1 to 6 px/day, 10 fields, forward:reversed: 59:16 at 6.5, 34:2 at 7, 24:0 at 7.5, 21:0 at 8.  
+
+Claimed, not finished: s0035_1_2.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -44,7 +47,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0010_1_1_fast_fwd3 | 1923.9, 458.3 | -14.91, 1.32 | 11.0 | 7.77 | 22.5 | 0.93 | Light of a crossing bright mover: most of the signal comes in one jump on day 1578, streak in parts 2/6 and 3/6. Drop |
 | s0002_1_2_fast_fwd2 | 134.9, 1968.7 | -16.04, -4.65 | 11.4 | 7.74 | 22.8 | 0.9 | Point-like but most of the signal comes in two jumps (parts 2/6 and 4/6, top bins near 5 sigma). On the CCD for 5 of 6 parts. Doubtful |
 | s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 | Picture clean: point-like, steady growth in all six parts, odd bins stronger than even (5.6, 2.6). Path passes a star near its end. Second epoch in part A: S31 1-3 |
-| s0030_1_1_fast_fwd2 | 138.1, 1370.9 | -13.64, 0.75 | 11.3 | 7.68 | 22.5 | 0.9 |  |
+| s0030_1_1_fast_fwd2 | 138.1, 1370.9 | -13.64, 0.75 | 11.3 | 7.68 | 22.5 | 0.9 | Smeared along the motion, two thirds of the signal from one short stretch (days 2131 to 2133), chi 27 for 7. Residue; drop |
 | s0010_1_1_fast_fwd4 | 1499.7, 1819.0 | -14.03, -2.18 | 12.3 | 7.57 | 22.9 | 0.93 | Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful |
 
 ## Forward peaks that match a known object
@@ -89,7 +92,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0022_1_1_fast_rev1 | 1601.5, 1877.1 | -14.74, 3.07 | 11.9 | 7.54 | 22.9 | 0.9 | Not looked at in detail; reversed, so false by construction |
 | s0002_1_2_fast_rev1 | 1988.5, 1978.8 | 16.9, -4.93 | 5.5 | 13.28 | 19.0 | 0.83 | Residue at the CCD corner near a bright star: half of the signal in a few bins just before the path leaves the CCD, streak shape |
 | s0002_1_2_fast_rev2 | 1953.0, 1988.0 | 12.13, -3.11 | 16.4 | 7.84 | 20.7 | 0.83 | Same corner, residue, streak shape |
-| s0030_1_1_fast_rev1 | 693.2, 557.2 | 16.08, -4.57 | 5.3 | 8.16 | 22.0 | 0.82 |  |
+| s0030_1_1_fast_rev1 | 693.2, 557.2 | 16.08, -4.57 | 5.3 | 8.16 | 22.0 | 0.82 | Broad patch 6 px wide in part 5/6: scattered light or star residue. Chi-square 23 for 7, limit 28.5 |
 
 ## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
 
