@@ -14,3 +14,4 @@ Thu Dec 24 16:17:51 UTC 2026 RESULT dense stage q1: 37 images within 60 days, be
 Thu Dec 24 16:27:12 UTC 2026 RESULT q1, days -130 to 110: 39 new images, S/N 9.1 against at most 5.3, p 0.005: passes. The two deciding tests are not seen yet.
 Thu Dec 24 16:35:58 UTC 2026 RESULT q1, days 200 to 470: 62 new images, S/N 13.1 against at most 4.7, p 0.005: passes. One deciding test left.
 Thu Dec 24 16:47:02 UTC 2026 RESULT q1, days 560 to 840: 133 new images, S/N 18.1 against at most 4.5, p 0.005: passes. Both deciding tests passed: q1 is confirmed from the ground by the amended rule (second try).
+Thu Dec 24 17:14:56 UTC 2026 RESULT control 2010 XT58, dense stage: 38 images (21 more failed to download), best S/N 9.5 (gain 42.2); 4 shifted places at most 7.3 (gain 23.8). Best orbit i 22.27, node 170.9, r 31.60, a 38.0; MPC: i 22.21, node 171.2, r 31.58, a 39.9. The dense search finds the known object. No forward test was run for it, for lack of time.
