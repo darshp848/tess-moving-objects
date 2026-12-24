@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## 15:03 UTC. Sector 2 source in Sector 43: my own strip gives no decision
+## 14:51 UTC. Sector 2 source in Sector 43: my own strip gives no decision
 **Tested.** The same strip test as for Sector 44, in Sector 43 camera 2 CCD 1, where the lead's test had been changed after a first look (it then gave S/N 7.85 at x 1545.2, y 57.1 at mid-sector). Rule R4 and its one statistic written before any Sector 43 pixel (`review/s2/rules.txt`, `s43_stack.log`).
 **Came out.** Within 4 px of the lead's place my map holds 0.8. The highest place of the whole map is 5.1, 8.8 px away along the motion (next highest 4.7; time-reversed 3.5). The object moves 9 px a day here, so one day's difference between the lead's "mid-sector" time and mine would put that maximum on the lead's source; the record does not give the time. An injected source of the Sector 44 brightness (0.6 e/s) gives only 5.5 in my strip: the object is off the chip in the first days and close to the edge afterwards.
 **Follows.** No decision from my side: not a confirmation of the lead's Sector 43 signal and not a contradiction. The three-year link rests, in my own checks, on Sector 44 alone. The lead should write the reference time next to every pixel place it quotes.
