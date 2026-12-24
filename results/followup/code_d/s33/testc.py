@@ -21,7 +21,7 @@ while len(sh) < 300:
     if abs(-o[0] * ax[1] + o[1] * ax[0]) > w + 6 or (R < 15 and np.hypot(*o) > 12 + R): sh.append(o)
 ct = np.array([best(o)[0] for o in sh]); pv = lambda v: float((1 + (ct >= v).sum()) / (1 + len(ct))); print('shifted places: median', np.median(ct).round(2), '99%', np.percentile(ct, 99).round(2), 'highest', ct.max().round(2), flush=True)
 g = np.arange(-s.H, s.H + 1); yy, xx = np.meshgrid(g, g, indexing='ij')
-for mag in (21.9, RM, 22.4):
+for mag in (() if '--noinj' in sys.argv else (21.9, RM, 22.4)):
     r = []; keep = s.psi
     for q in range(40):
         o = sh[rng.integers(len(sh))]; j = rng.integers(Ei.shape[1]); s.psi = keep.copy()

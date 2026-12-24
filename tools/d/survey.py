@@ -72,7 +72,7 @@ for s, c, d, p in queue():
         if r.returncode == 0: break
     R = sorted((RUN/'results/part-d').glob(n+'*'))
     for q in R:
-        if q.stat().st_size < 1e6: shutil.copy(q, REPO/'results/part-d')
+        if q.stat().st_size < 1e6 or q.suffix == ".json": shutil.copy(q, REPO/'results/part-d')
     if r.returncode or not (RUN/f'results/part-d/{n}_slow.json').exists():
         fail += 1; print(f'{now():%H:%M} FAILED', n, open(LOG/f'{n}.log').read()[-400:], flush=True)
         big = RUN/'data'/n; shutil.rmtree(big, ignore_errors=True)        # our own scratch cube
