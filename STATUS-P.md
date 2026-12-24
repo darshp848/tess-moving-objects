@@ -2,6 +2,8 @@
 
 **Final state, 18:56 UTC. Start with `LINKS.md`, "Main results".** 317 peak lists of 162 CCD-sectors linked (last fetch 18:18 UTC). Fields run here: S47 1-1, S61 1-4, S33 1-1, S64 2-4, S65 1-1, S96 1-2 complete; S100 1-2 stopped early and S45 4-2 loaded for a forced sum only, neither counts as searched.
 
+**For the lead: MIT Candidate-5 is very probably 2025 VS38** (section below). It is not in `REPORT.md` or `OBJECTS.md` as of 18:55 UTC.
+
 - Branch `linker`. Rules `PROTOCOL-P.md` (12:46 UTC, before the first link). Results `LINKS.md`, `NEXT-FIELDS.md`, `BOXES.csv` (append only), `results/part-linker/links.json`.
 - One round = `tools/p/round.sh`: all peak lists of all branches (z >= 6.5, both directions), all pairs of sectors, chance rates, next fields. Only new pairs of lists are computed.
 - Survey fields run here use `search/` of `lead` at `e71511d`. Against `0af6b87` of READY.md only the loader (several processes, bit-identical bins, `c9206c4`) and the known-object list (later sectors) differ; cleaning, search and cuts are the same files.
@@ -79,7 +81,7 @@ Worker N and worker M ran these fields and saw the links themselves; this desk g
 | **N8** (worker M's pair E) | S28 1-1 slow (526.5, 1089.4) z 18.1; S68 1-2 slow (629.8, 922.7) z 20.2; S96 1-1 slow (651.1, 732.9) z 11.1 | chi-square 7.5 for 7 (0.38); r 24.2 au in 2020, i 27.05, q 22.8, e 0.95 to 1.01: near-parabolic, the size of the orbit is open. V about 21.5 | none |
 | **N9** (worker N) | S9 1-1 fast (313.4, 692.8) z 9.9; S35 2-3 fast (1375.1, 540.1) z 11.3; S62 2-4 fast (371.2, 1676.5) z 16.6 | chi-square 1.0 for 7 (0.99), every place within 0.5 arcsec; r 25.2 in 2019, **i 108.2 (backward)**, q 20.1, e 0.92, a about 260. V about 22.5 | none |
 
-S62 lies 1 px from the place worker N wrote before loading (`STATUS-N.md`). N8 and N9 match no plane in the 3,117 recent reports within 0.7 and 8 deg.
+S62 lies 1 px from the place worker N wrote before loading (`STATUS-N.md`). **Added 18:57 UTC: a fourth sector for N9.** Worker N's S89 2-1 holds (926.3, 972.0), z 14.7, the only fast peak over 7.5 there. The orbit of the first three sectors puts it at (926.5, 971.6). One orbit for all four: chi-square 1.9 for 11, a 252, e 0.920, i 108.23, q 20.07. N8 and N9 match no plane in the 3,117 recent reports within 0.7 and 8 deg.
 
 **Result for S96 1-2 (18:48 UTC): not found, but the known-object list solved the case.** No peak lies within 15 px of the place, cut peaks included. Expected z was only about 7, so the miss is weak. While looking, the pipeline's own list of known objects showed **2025 VS38 at (894.9, 1453.2), 3.81 px/day, 37.0 au**: 1.4 px from the place written before, (895.4, 1451.9).
 
