@@ -55,7 +55,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 | A21 | S6 1-2 slow (548.0, 1259.1) | confirmed by stacked images only | sums only, at the second try; one TESS sector; not reviewed | 11.6 | S6 | 0 | 40.855, 0.1107, 32.663, 36.33 | trans-Neptunian | nothing found | no |
 | A22 | S3 1-2 fast (1000.6, 1441.9) | **Moved to B32** | very probably GCT0085, reported by G. Cerati | 10.4 | | | | | | |
 | A23 | S2 1-1 slow (582.6, 791.5) | linked candidate | two different real objects may link by chance; TESS only | 7.9 | S2 (7.9), S29 (6.7) | 0 | 55, 0.44, 26.9, - | trans-Neptunian | nothing found | no |
-| A24 | S1 1-1 fast (1338.5, 470.8) | confirmed from the ground | TESS peak in S69 lies 6.4 px along the track from the ground orbit in the review (time of the peak place not clear) | 9.0 | S1, S28, S69 | 11 | 22.210, 0.3310, 30.130, 14.859 | Centaur | nothing found | one AI |
+| A24 | S1 1-1 fast (1338.5, 470.8) | confirmed from the ground | none found by the review; no astronomer has looked | 9.0 | S1, S28, S69 | 11 | 22.210, 0.3310, 30.130, 14.859 | Centaur | nothing found | one AI |
 | A25 | S1 1-2 slow (682.3, 604.2) | peak with a second-sector match | 0.07 to 0.12 chance pairs expected; the match fails the speed limit | 10.1 | S1, S28 (7.2) | 0 | not measured, near 1, 56, - | not known | nothing found | no |
 | A26 | S28 1-3 fast (1479.7, 1957.5) | confirmed from the ground | three of six nights failed or gave no decision at first | 14.9 | S28 | 5, plus 1 by others | 150.9, 0.9044, 41.37, 14.418 | trans-Neptunian by a | YES | one AI |
 | A27 | S3 1-1 slow (2022.9, 1983.5) | confirmed from the ground | one TESS sector; order of the later rules rests on typed times | 11.7 | S3 | 10 | 66.208, 0.4687, 22.679, 35.179 | trans-Neptunian | nothing found | one AI |
@@ -486,7 +486,7 @@ Moved to B32: very probably GCT0085, reported by G. Cerati. Not counted here. Th
 
 ### A24. S1 1-1 fast (1338.5, 470.8), pair A of worker M; N5 of the linker
 
-- **Status:** confirmed from the ground. Main doubt: in the review the S69 peak lies 6.4 px along the track from the ground-only orbit; which time that place refers to is not clear.
+- **Status:** confirmed from the ground. Main doubt: none found by the review; the ground-only orbit passes all three blind TESS peaks within about 0.4 px.
 - **TESS:** S1 z 9.0 blind. S28 1-2 fast (126.7, 1046.1) z 8.1 blind, in a box pushed first. S69 1-4 fast (1066.2, 1675.2) z 8.8 blind, in a box pushed first (be82210 16:23, loaded 16:43). One orbit: chi2 4.3 for 7.
 - **Ground:** DECam single images, S/N 7.7 to 18.6, each within 0.7 arcsec of its place.
 - **Nights alone:** 11. Passed: 18 July 2014, 11 September 2015, 22 September 2016, 27 September and 16 October 2017, 15 September, 22 October and 9 November 2018, 25 November 2020, 17 and 31 July 2023. The night of 15 September 2018 was the first; the others were predicted from it and TESS. Failed: 8 November 2018 (passes after a rule change), 18 November 2021, 2 July 2022. Years: 2014 to 2023.

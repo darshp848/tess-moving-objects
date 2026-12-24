@@ -3,11 +3,11 @@
 24 December 2026, 18:51 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
 
 ## Answer
-The search works. It finds known distant objects without being told where they are. It also found objects that match no list we checked.
+The search works. It finds known distant objects without being told where they are, and objects that match no list we checked.
 
 - **Centaur A14**, a body between Jupiter and Neptune, the kind we set out to find. Thirteen single nights between 2009 and 2026, on three telescopes, show it. A second AI session measured two of them again and could not break it.
-- **Centaur A24:** eleven nights between 2014 and 2023. A second session found it again, also in 23 images that had not been used.
-- Centaur A29 passed our ground test with three nights. It is the weakest of the three.
+- **Centaur A24:** eleven nights between 2014 and 2023. A second session found it again, also in 23 unused images.
+- Centaur A29 passed our ground test with three nights. It is weaker.
 - Eight objects beyond Neptune also passed and match no list.
 - Many other signals are only candidates, and many of those are false.
 
@@ -41,7 +41,7 @@ The same search was run along paths reversed in time, where no real object can a
 | Fast, 14 and more | 158 | 26 | 18 |
 
 - **Slow:** the reversed count is a fair measure of chance.
-- **Fast, 14 pixels per day and more:** it is not, because faint asteroids lift the forward count. Shuffled images give 1.2 +- 0.5 false signals per field. Most unexplained fast signals just above the limit are probably false. The surplus does not count undiscovered objects.
+- **Fast, 14 pixels per day and more:** it is not, because faint asteroids lift the forward count. Shuffled images give 1.2 +- 0.5 false signals per field. Most unexplained fast signals just above the limit are probably false. The surplus is not a count of real objects.
 - The slow search was changed after two known objects had failed in it, and once more after the survey began. Finished fields were judged again. Fields were counted with the code version of their run.
 
 ## Objects without a match

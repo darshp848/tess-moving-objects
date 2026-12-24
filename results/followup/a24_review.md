@@ -55,3 +55,6 @@ Zero points from DR10 PSF stars on the same chip. Magnitude minus 5 log(r x delt
 4. Same row, "One orbit: chi2 4.3 for 7" for TESS: add that a ground-only orbit passes S28 within 0.3 px and S1 within 2 px, and is 6.4 px along the track from the S69 peak place at the sector reference day (not explained).
 5. `m_pairA.md`: errors of 0.2 arcsec per place should read 0.06 arcsec measured scatter.
 6. The magnitude line could add: r minus 5 log(r delta) = 9.97, constant to 0.16 mag over 2014 to 2018.
+
+## Note by the lead, added after the review
+The offsets along the track in S1 and S69 come from the time. The places of our peaks hold at the reference time of each field (`tref`): BTJD 1339.251 in S1 and 3196.258 in S69. The review used 1339.5 and 3195.5. Moving its orbit place by its own motion to those times (0.249 day at 7.32 px/day, 0.758 day at 8.38 px/day) leaves 0.1 px along the track in S1 and 0.1 px in S69 (0.4 and 0.2 px across). With 0.3 px in S28, the orbit from ground images alone passes all three blind TESS peaks within about 0.4 px.
