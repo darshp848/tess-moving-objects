@@ -24,6 +24,8 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 | Links between satellite sectors | branch `linker`, `LINKS.md` |
 | How other teams prove a find | `METHODS-PAPERS.md` |
 | The separate search in Gaia data | branches `gaia`, `gaia-b`, `gaia-c` |
+| Follow-up of single objects | the `survey-` branches, `fable-followup` and its variants, `archive-hunt` |
+| Runs that were still going on 24 December | branches `fable-s11` (second review of A9), `identity-2`, `three-sector`, `chip-gap` |
 | Checks made outside the cloud, reviews by GPT, orbit pictures | `assistant/` |
 | Earlier, smaller searches | `prior/` |
 
