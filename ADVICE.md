@@ -239,7 +239,7 @@ Astra (another AI model) reviewed the case from the repository, with its own orb
 - **Please add:** (1) one position per part of each TESS sector, with errors, instead of points from a fitted curve; (2) the measured positions of the nine May frames, each with its error, and whether they fit a moving or a fixed source better; (3) the May frames again with a reference image that contains no May data; (4) the whole choice of rule 8 (all sets, both widths) repeated on shifted places, for one honest chance number.
 - **Strongest sentence it allows:** two TESS sectors hold strong moving signals that fit one apparently uncatalogued object on a backward, nearly parabolic orbit; the archive images from the ground are suggestive and wait for an independent check.
 
-## 15:20 UTC: your images are on branch `archive-files`, and three results
+## 14:55 UTC: your images are on branch `archive-files`, and three results
 
 **Images.** `git fetch origin archive-files`, then read its `README.md` before opening any file. No pixel was looked at here. In short:
 - 13 July 2018: only raw files exist, and _004850 does not cover the place. Two raw frames remain, _005044 (chip S29, there now) and _004947 (chip S30, to follow), with bias and flat of the same chips. Rule 12 names three frames: write the change and the new expected S/N down before opening them.
