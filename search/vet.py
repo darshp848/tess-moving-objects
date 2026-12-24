@@ -48,4 +48,4 @@ def picture(F, h, path, sign=1, title=''):
     im = np.log10(np.maximum(ref[ya:yb, xa:xb] - np.percentile(ref[ya:yb, xa:xb], 2) + 5, 1)); a.imshow(im, origin='lower', extent=(xa, xb, ya, yb), cmap='gray_r'); a.plot(q[:, 0], q[:, 1], 'r-', lw=.7); a.set_title('path on star image', fontsize=9)
     a = ax[1, 4]; c = np.cumsum(N[:, R, R]) / np.sqrt(max(D[:, R, R].sum(), 1)); a.plot(F.t, c); a.set_title('running S/N', fontsize=9)
     a = ax[1, 5]; a.plot(F.t, N[:, R, R] / np.sqrt(np.maximum(D[:, R, R], .05)), '.', ms=2); a.set_title('S/N per bin', fontsize=9)
-    f.suptitle(f"{title} z {h['z']:.1f}  x {h['x']:.1f} y {h['y']:.1f}  v {h['vx']:.2f},{h['vy']:.2f} px/d  V {v['V']:.1f}  shape {v['shape']:.2f}", fontsize=10); f.tight_layout(); f.savefig(path, dpi=60); plt.close(f); return v
+    Path(path).parent.mkdir(parents=True, exist_ok=True); f.suptitle(f"{title} z {h['z']:.1f}  x {h['x']:.1f} y {h['y']:.1f}  v {h['vx']:.2f},{h['vy']:.2f} px/d  V {v['V']:.1f}  shape {v['shape']:.2f}", fontsize=10); f.tight_layout(); f.savefig(path, dpi=60); plt.close(f); return v

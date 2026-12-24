@@ -44,7 +44,7 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
     m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
                            known_in_range=truth, tiles={n: len(json.load(open(d / f'peaks_{mode}_{n}.json'))) for n in ('fwd', 'rev')},
                            peaks={n: [{k: v for k, v in h.items()} for h in H if h['z'] >= 6.5] for n, H in R.items()})
-    json.dump(res, open(f, 'w'), default=float)
+    out.mkdir(parents=True, exist_ok=True); json.dump(res, open(f, 'w'), default=float)
     print('FIELD', name, 'fwd', count['fwd'], 'rev', count['rev'], 'depth S/N(20.5)', D.get('sn'), 'time', res['seconds'])
     for h in cand: print('  PEAK', f"z {h['z']:.1f} x {h['x']:.1f} y {h['y']:.1f} v {h['vx']:.2f} {h['vy']:.2f} V {h['vet']['V']:.1f} shape {h['vet']['shape']:.2f}", h.get('known'))
     for o in truth: print('  KNOWN', o)

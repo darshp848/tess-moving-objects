@@ -96,8 +96,10 @@ def work(a):
         v = corr(IV[:, :, xa:xb], K * K)
         n = n[:, y0 - ya:y0 - ya + cy, x0 - xa:x0 - xa + BLK]; v = v[:, y0 - ya:y0 - ya + cy, x0 - xa:x0 - xa + BLK]
         # bins whose filtered residuals have wide tails in this block (scattered light, pointing) are dropped
-        bad = (np.abs(n[:, ::2, ::2]) > 4 * np.sqrt(np.maximum(v[:, ::2, ::2], 1e-9))).mean((1, 2)) > .01; n[bad] = 0; v[bad] = 0
-        g = float(np.median(v)); norm[y0 // BLK, x0 // BLK] = g
+        bad = (np.abs(n[:, ::2, ::2]) > 4 * np.sqrt(np.maximum(v[:, ::2, ::2], 1e-9))).mean((1, 2))
+        bad = bad > max(.01, 3 * np.median(bad) + .005)          # relative: a bright variable star gives tails in every bin
+        if bad.mean() > .25: bad[:] = False
+        n[bad] = 0; v[bad] = 0; g = max(float(np.median(v[~bad])), 1e-6); norm[y0 // BLK, x0 // BLK] = g
         N[:, y0:y0 + cy, x0:x0 + BLK] = np.rint(np.clip(n / np.sqrt(g) * UN, -127, 127)).astype('i1')
         D[:, y0:y0 + cy, x0:x0 + BLK] = np.rint(np.clip(v / g * UD, 0, 127)).astype('i1')
     return y0

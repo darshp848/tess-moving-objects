@@ -68,9 +68,11 @@ class Tile:
         dt = (t - self.tref)[:, None]
         P0 = self.R0 + delta * self.n; r = np.linalg.norm(P0)
         base = P0 - .5 * GM * P0 / r**3 * dt**2 + vr * self.n * dt - R         # T,3
-        V = va[..., None, None] * self.e * dt + vb[..., None, None] * self.q * dt
-        xi, eta = self.tan(base + V)
-        return self.basis(xi, eta) @ self.co
+        z = 100 / (base @ self.n); dt = dt[:, 0]      # va and vb are perpendicular to n
+        a = (base @ self.e + va[..., None] * dt) * z; b = (base @ self.q + vb[..., None] * dt) * z; c = self.co; out = np.empty(a.shape + (2,))
+        for i in (0, 1):
+            g = c[:, i]; out[..., i] = g[0] + a * (g[1] + a * (g[3] + a * g[6]) + b * (g[4] + a * g[7] + b * g[8])) + b * (g[2] + b * (g[5] + b * g[9]))
+        return out
 
     def paths(self, delta, va, vb):
         """Same as path for arrays of (delta, va, vb), one track each, at the tile's own times."""

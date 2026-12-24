@@ -70,3 +70,26 @@ A separate session tests techniques on branch `methods` and keeps `METHODS.md` t
 
 ## When you are stuck (owner's request, 09:25 UTC)
 Ask a Fable subagent at once. The owner also wants Astra (a GPT model) asked; you cannot reach it from the cloud. Write `QUESTION-FOR-ASTRA.md` at the top of your own branch with the question, the numbers, what you tried and which files to read, push it, and go on with other work. The answer comes back as `ANSWER-FROM-ASTRA.md` on the same branch if the owner's app is open. Check any advice against the code or data before acting on it. This is rule 11 in `CLAUDE.md` on `main`, for every session.
+
+## A checker is running (owner request, 09:40 UTC)
+A Sonnet session tests statements by every session against the sources and writes `CORRECTIONS.md` on branch `checker`. Read `git show origin/checker:CORRECTIONS.md` about once an hour and before your final report. It can be wrong too: if you disagree, write why. The owner does not know the terms of this field, so explain each special word in the final report in plain words, or link `GLOSSARY.md` there. This is rule 12 in `CLAUDE.md` on `main`.
+
+## Backward (retrograde) orbits (10:00 UTC, from the checker, tested again by the assistant)
+`geom.grid` and `inject.py` allow only eastward motion around the Sun and at most 1.26 times circular speed, so "all bound orbits" in `PROTOCOL.md` step 5 is wrong, and the injections cannot show the loss. JPL list, 7 to 22 au on 1 July 2019, V < 21.5 (V from H, no phase term): 74 known Centaurs, 4 backward (2008 YB3, 2014 AT28, 2016 FH13, 2011 GN27), 1 too fast (2018 RR2).
+
+The search is not blind to all of them. A toy model (`tools/retro_test.py`; circular orbits, 27 days, best allowed path, grid spacing and cuts not included) gives for backward objects:
+| r | px/day | S/N kept, latitude 6 to 18 deg | latitude 40 deg |
+|---|---|---|---|
+| 9 au | 28 | outside the speed range | outside |
+| 13 au | 18 | 0.77 to 0.95 | 0.57 |
+| 18 au | 12 | 0.92 to 0.99 | 0.79 |
+| 22 au | 10 | 0.94 to 0.99 | 0.86 |
+
+The path that fits best then has a wrong, smaller distance (18 au looks like 13).
+
+Please:
+1. Correct the wording in `PROTOCOL.md`. State completeness for forward orbits.
+2. Inject a small extra set of backward orbits (about 100, 13 to 22 au, V 20.5 to 21.5) in one gate field and give the recovery separately. Do not delay READY for this.
+3. Let the orbit fit, the joint two-sector fit and the linker try backward orbits too. If they are forward only, a real backward object is found and then thrown away at that step. Count the extra trials in the false-alarm estimate.
+4. In the report: backward objects nearer than about 13 au were not searched.
+Do not widen the main speed range for this now.

@@ -53,11 +53,19 @@ def plan(F, tile, par, sign):
                 rx=rx, ry=ry, rw=(rw + 31) // 32 * 32, rh=rh)
 
 
+def order(par, h=.14):
+    """Neighbours in velocity follow each other (Z-order), so their level-1 sums stay in the cache. Used inside stack() only."""
+    i = np.floor((par[:, 3:5] - par[:, 3:5].min(0)) / h).astype(np.int64); k = np.zeros(len(par), np.int64)
+    for b in range(12): k |= ((i[:, 0] >> b) & 1) << (2 * b) | ((i[:, 1] >> b) & 1) << (2 * b + 1)
+    return np.lexsort((par[:, 0], k))
+
+
 def stack(F, x0, y0, par, tile, sign, dmin, wt):
-    p = plan(F, tile, par, sign); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
-    r = L.search(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff', 'rx', 'ry', 'rw', 'rh')],
-                 x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), ptr(best), ptr(idx), ptr(bd))
-    assert r == 0
+    """Best grid track per pixel. The map holds only values over FLOOR; everything else stays 0."""
+    o = order(par); p = plan(F, tile, par[o], sign); wt = np.ascontiguousarray(wt[o]); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
+    r = L.search2(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff')],
+                  x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), FLOOR - 1e-3, ptr(best), ptr(idx), ptr(bd), None)
+    assert r == 0; idx[idx >= 0] = o[idx[idx >= 0]]
     return best, idx, bd
 
 
@@ -121,7 +129,7 @@ def one_tile(F, x0, y0, sign, par, T, ng, top):
         if z < 5.5: continue
         # refinement may walk out of the searched range or to an unbound path: such tracks are counted and dropped
         if va * va + vb * vb > 2 * geom.GM / rh or not lo - .2 <= sp <= hi + .2: nout += 1; continue
-        hits.append(dict(tx=int(x0), ty=int(y0), x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
+        hits.append(dict(tx=int(x0), ty=int(y0), u=round(u, 4), x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
                          seg=[round(float(f / np.sqrt(max(w, 1e-3)) / u), 2) for f, w in zip(a, b)], segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
     hits.sort(key=lambda h: -h['z'])
     return dict(mean=m, sd=[round(float(sd(v)), 3) for v in np.linspace(*F.cfg['rate'], 5)], ntrack=len(par), nshape=ng, dmin=dmin, npeak=npk, nout=nout, hits=hits)
