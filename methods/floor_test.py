@@ -15,7 +15,7 @@ if __name__ == '__main__':
     O.mkdir(exist_ok=True); clean.CFG[MODE].update(premask=0, grow=1.)
     if not (O / 'inj.json').exists():
         I = inject.run(d, MODE, 400, seed=91, mags=(21.2, 22.3) if MODE == 'slow' else (21.6, 22.7), dst='cube_f.npy'); clean.run(d, MODE, 'cube_f.npy', 4, '_f'); (d / 'cube_f.npy').unlink(); json.dump(I, open(O / 'inj.json', 'w'))
-    I = json.load(open(O / 'inj.json')); F = stack.Field(d, MODE, '_f'); b = F.meta['bins']; tr = (b[0]['btjd'] + b[-1]['btjd']) / 2; R = {f: search_(f) for f in ((6.0, 5.0) if len(sys.argv) > 2 else (6.0, 5.5, 5.0, 4.5) if MODE == 'slow' else (6.0, 5.5, 5.2))}; Z = []; P = R[6.0]['1']
+    I = json.load(open(O / 'inj.json')); F = stack.Field(d, MODE, '_f'); b = F.meta['bins']; tr = (b[0]['btjd'] + b[-1]['btjd']) / 2; R = {f: search_(f) for f in ((6.0,) if MODE == 'fast' and len(sys.argv) > 2 else (6.0, 5.0) if len(sys.argv) > 2 else (6.0, 5.5, 5.0, 4.5) if MODE == 'slow' else (6.0, 5.5, 5.2))}; Z = []; P = R[6.0]['1']
     for o in I:
         q = (geom.Tile(F.w, o['x'], o['y'], F.t, F.obs, tr).path(o['delta'], o['va'], o['vb'], vr=o['vr']) + [o['x'], o['y']])[None]; v = P[f"{min(int(o['x'])//256,7)*256}_{min(int(o['y'])//256,7)*256}"]; Z.append((stack.score(F, q[..., 0], q[..., 1])[2][0] - v['mean']) / np.interp(o['rate'], np.linspace(*F.cfg['rate'], 5), v['sd']))
     Z = np.array(Z)
