@@ -16,3 +16,14 @@ Fixed now, before any pixel, for the pixel work through the Legacy Surveys viewe
  6. Expected brightness from TESS (V about 22.2, up to 0.4 fainter; solar to red): g 22.5 to 23.3, r 21.9 to 22.6, i 21.6 to 22.3, z 21.4 to 22.2.
     A step-1 source much brighter than this range (more than 1 mag) in a counting image is reported but does not pass by itself.
  7. Verdicts: as in points (a) to (d) of s0013_1_3_rules_G.txt. With two or more counting images and no step-2 pass: dropped, depth stated.
+
+Thu Dec 24 12:53:48 UTC 2026 Change of role (coordinator's message): worker E's subagent is ahead on p2. I have now read E's notes up to 12:50:55 UTC on survey-e:
+2019-06-23 z source S/N 15 in the ellipse; 2019-06-06 g source at 293.10339 -39.13023 (S/N 20); 2019-05-17 z predicted, passed (9.8 E 4.4 S of E's place);
+2019-08-08 i unusable (saturated star). I have still seen no pixel. I know one of E's positions (June 6) to 0.04 arcsec and the others not at all.
+What I do, fixed now:
+ A. Independent check of the three nights with my own program (code_G/p2_lib.py: own S/N map, own Gaussian fit, own tie to Gaia DR3 stars moved to the date).
+    2019-06-23 z: blind step 1 in E's 12:08 ellipse (points 2 to 4 above). 2019-06-06 g: blind step 1 in the 12:08 ellipse too; I report every step-1 candidate,
+    not only the one E names. 2019-05-17 z: place predicted by MY fit to TESS + my June 6 + my June 23 positions, written here before its pixels.
+    My positions are pushed before I compare them with E's numbers.
+ B. Chance rate: steps 1 and 2 on June 23 z and June 6 g with the ellipse centres moved by 40 offsets of 80 to 250 arcsec (same offset in both).
+ C. Then other years, places written here first. D. Control 2022 OU15 (k4) or 2025 NP607 (k1) the same way.
