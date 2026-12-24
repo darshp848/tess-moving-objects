@@ -1,0 +1,21 @@
+# Repairs after the check of our methods against their papers (24 December 2026, 17:25 UTC)
+
+The owner asked that somebody check that the papers are "properly understood and applied". An Opus reader compared 16 methods in the code with the papers: `assistant/papers-check/methods.md` (sections 1 to 6). No wrong formula was found in the parts read. Two methods are misapplied, and safeguards of the closest paper (Han et al. 2026, arXiv 2611.18452) are missing. The assistant in the app confirmed points 1 and 2 in the code and in the saved results. Read the paper's section yourself before you repair anything; if the reader was wrong, say so.
+
+General: `git fetch` first; read `CLAUDE.md`, `BRIEF.md`, `FINDINGS.md` on `main`, `STATUS.md`, `PROTOCOL.md`, `results/OBJECTS.md` and `ADVICE.md` on `origin/lead`. Write and push each rule before you look at the pixels it judges. Plant known answers in every test. Count every try. "Not tested" is not "passed". Name who made each result. No personal detail of the owner anywhere.
+
+## Session `safeguards` (Opus), branch `safeguards`, report `SAFEGUARDS.md`
+In this order; push after each part, first push within 25 minutes.
+1. **Two real objects that link by chance** (Han sec. 2.4: 10 of 13,038 pairs of different known objects). No images needed: put every recovered known or reported object together with every other one from another sector through `tools/c/link.py` with the limits now in use (`tools/p/` on `linker`). Count the acceptances: all, with e over 0.9, with a tilt over 60 deg. What does this say about A18 and A20 (strong peaks), and about A9, A15, A16, A17, A19, A23 to A25?
+2. **One night out** (Han sec. 2.5 and appendix D: S/N of 8, and each night removed in turn). For the ZTF sums of A8, A10, A11, A13, A14, A21, A22, then A3: remove each night in turn; report the lowest S/N, the share of the heaviest night, and the size of the region that was searched. A floor below 8 is fair only where the place was already known to about 2 arcsec. If the values per night were not saved, measure the images again.
+3. **Copies inside the camera** (Han sec. 2.3): the tests G1 to G4 of `REVIEW-S11-FABLE.md`, step 2 (branch `fable-s11`), for both sectors of A20 and A18, then A8, A14, A15. Also main-belt asteroids near their turning point. Both sectors of a pair must pass before strength may be used as an argument.
+4. **A1:** refit with 0.02 arcsec added to every place (tree rings) and 0.03 arcsec more along x for the three places near a chip edge (Bernstein et al. 2017, arXiv 1703.01679). Give the new errors beside the old ones. Send nothing to anybody.
+
+## Session `refloor` (Opus), branch `refloor`, report `REFLOOR.md`
+1. The search drops peaks under 6.0 on a grid of speeds that shows only 75 to 90% of the true S/N. Commit `b01f9ab` on `methods` refines slow peaks from 5.0. On planted objects of true S/N 6.5 to 7.5 it finds 42 of 46 instead of 33, and 36 of 41 instead of 25. It is only on `methods`. Take it over, repeat one known answer, and check that reversed runs do not get many more peaks over 7.5.
+2. Run the slow range again, most useful fields first: second sectors where a slow one-sector signal should be (A3, A4, A11, A13, then `BOXES.csv` and `NEXT-FIELDS.md` on `linker`, then slow C-list peaks of z 9 or more in `results/OBJECTS.md`). Before each run write down the predicted place and the box. Write the floor into every result file; do not mix counts of false peaks from the two floors.
+3. Give the new lists to `linker` as a table on your branch, with the reversed lists, so that chance pairs can be counted.
+4. If time is left: score the best 50 slow peaks of each field again with the filter that knows what the cleaner removed (`assistant/reviews-by-gpt/cloud-matched-filter.md`, the "fixed" variant: +0.29 and +0.41 mag on two real fields, nothing in simulation). A forced score at a known place is not a blind detection.
+5. Known objects: V - T of each recovered known object from its light in the stack, median and scatter per range. `search/inject.py` uses 0.65 for all; that number belongs to one object (arXiv 2610.40106).
+
+Both: first results by 18:40 UTC, final report by 19:20 UTC, so that the main run can use them.
