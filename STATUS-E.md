@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 16:06 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 16:13 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -36,6 +36,9 @@ Updated 16:06 UTC. Running part C, last to first in each group, on commit 35ee0c
 - Review of the ZTF objects: S7 1-4 (784, 1742) and S18 1-3 (867, 1974) stand. Unused ZTF seasons show both (S/N 7.4 to 10.5, and 15.9). No match in MPC, reported lists or the Han et al. tables, by the checks named in the records.
 - S11 1-4 and S37 1-2: one near-parabolic backward orbit fits both (q 16.7 au, i 151 deg): linked candidate. Ground images are not clear so far: a diffuse glow below the written threshold in March 2021 images.
 - S7 1-2: five known objects (six with 2026 EC176) found blind (Thereus z 35, 2014 WY535, 2026 AW33, 2012 UE185, 2026 EK122). Unmatched in both speed ranges: (303, 888), z 8.8 fast and 8.5 slow, V about 22.2, about 22 au. It is very probably the known object 2026 EC176: a shift of 0.16 deg along its 55 day orbit fits the path to 1.4 px, with equal V (22.1) and inclination (24 deg).
+- S6 1-1: six known objects found blind (z 8.1 to 15.3). Unmatched: fast (661, 1825) z 8.1, steady and point-like, ZTF check started 16:15 UTC; slow (622, 1526) z 8.0, gains most of its S/N late and beside a dark patch: weak.
+- S20 1-4: separate code gives 2.7 and 3.8 for the two residue peaks and 4.5 for (487, 1692): none supported.
+- S11 1-1: Dziewanna z 47 and 2010 EL139 z 15.7 found blind.
 
 
 ## Fields
