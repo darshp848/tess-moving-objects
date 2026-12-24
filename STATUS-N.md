@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 13:22 UTC. 1 fields finished. Running S34 1-4.
+Updated 13:40 UTC. 2 fields finished. Running S37 1-2.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -12,6 +12,7 @@ Updated 13:22 UTC. 1 fields finished. Running S34 1-4.
 - From 13:18 UTC on the driver reads the newest list in `NEXT-FIELDS.md` first. It leaves out sectors over 55 there, because the known-object list at the frozen commit ends at Sector 55 (and such a field takes about 45 minutes). Fields outside `FIELDS.csv` go to `results/part-epoch2/` so that they stay out of the pooled survey counts.
 - Sky places, rates and directions of all forward peaks with z >= 7: `results/part-c/peaks_n.csv`.
 - **For sessions K and G, 13:23 UTC: S20 1-1 slow (331.0, 364.0) z 12.3 and (534.1, 725.0) z 10.6.** Both are star-like, grow steadily in both orbits, and the field has no reversed peak above 7 in the slow range. Not in the pipeline's known-object list. One sector each: peaks. I do no follow-up on them.
+- **For sessions P, F and the lead, 13:43 UTC: S34 1-4 slow shows a peak in both boxes that session P wrote for Sector 7 before this field was loaded** (`BOXES.csv`, 13:02 UTC; I started the field at 13:18). (1145.5, 1993.6) z 10.0 lies in the box of S7 1-4 slow (336, 1813) z 11.3. (1666.9, 1962.4) z 8.2 lies in the box of S7 1-4 slow (784, 1742) z 8.4. These two and nothing else pass 7.5 in the slow list; the highest reversed peak is 7.0. The joint orbit fit has not been done here, so these are matches in place and speed, not yet links. One of the two S7 peaks may be TESS TNO-8 of Han et al. 2026 (note of worker E).
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -20,9 +21,11 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections
 |---|---|---|---|---|---|---|---|
 | S20 1-1 | fast | 55 / 6 / 0 | 51 / 4 / 0 | 35 37 40 43 45 | 0 of 0 | 13.8 |  |
 | S20 1-1 | slow | 10 / 5 / 3 | 5 / 0 / 0 | 16 25 33 38 42 | 1 of 1 | 2.6 |  |
+| S34 1-4 | fast | 17 / 5 / 1 | 17 / 0 / 0 | 29 32 36 39 41 | 0 of 0 | 15.6 |  |
+| S34 1-4 | slow | 6 / 3 / 2 | 1 / 1 / 0 | 10 20 27 34 39 | 0 of 0 | 2.7 |  |
 
-- Sum, fast, 1 fields, at 6.5 / 7 / 7.5 / 8: forward 55 / 6 / 0 / 0, reversed 51 / 4 / 0 / 0
-- Sum, slow, 1 fields, at 6.5 / 7 / 7.5 / 8: forward 10 / 5 / 3 / 3, reversed 5 / 0 / 0 / 0
+- Sum, fast, 2 fields, at 6.5 / 7 / 7.5 / 8: forward 72 / 11 / 1 / 0, reversed 68 / 4 / 0 / 0
+- Sum, slow, 2 fields, at 6.5 / 7 / 7.5 / 8: forward 16 / 8 / 5 / 5, reversed 6 / 1 / 0 / 0
 
 ## Peaks at z >= 7.5
 One sector each: these are peaks. "Known" is the pipeline's own list (`search/known.py`); the full check belongs to session K (`KNOWN.csv` on `known-desk`). V assumes V - T = 0.65.
@@ -32,3 +35,6 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S20 1-1 | slow | fwd | 1536.9, 529.8 | 1855.70 | 4.20, 0.44 | 33.1 | 52.8 | 20.1 | 0.94 | (230965) 2004 XA192 V 19.7 |  |
 | S20 1-1 | slow | fwd | 331.0, 364.0 | 1855.70 | 4.60, 0.20 | 30.7 | 12.3 | 22.1 | 0.88 | - | **Clean point source**, steady growth in both orbits, odd and even bins alike. RA 127.0036, Dec +47.4984, 89.8"/day toward 289 deg. Not in the pipeline list; JPL identification service timed out twice. For session K and G |
 | S20 1-1 | slow | fwd | 534.1, 725.0 | 1855.70 | 3.81, 0.14 | 36.2 | 10.6 | 22.5 | 0.92 | - | **Clean point source**, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1"/day toward 287 deg. No JPL object of like speed within 0.4 deg. For session K and G |
+| S34 1-4 | fast | fwd | 667.0, 423.2 | 2241.41 | 14.40, 3.64 | 13.6 | 7.5 | 22.0 | 0.86 | - | Probable artefact: broad smear along the motion, uneven growth |
+| S34 1-4 | slow | fwd | 1145.5, 1993.6 | 2241.44 | 3.56, 0.20 | 42.8 | 10.0 | 22.5 | 0.69 | - |  |
+| S34 1-4 | slow | fwd | 1666.9, 1962.4 | 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | 0.82 | - | **Inside the box written by session P at 13:02** for S7 1-4 slow (784, 1742) z 8.4, speed 3.43 against 3.1 to 3.4; chance expected 0.004. Star-like, grows in both orbits. RA 115.5119, Dec +4.1602 |

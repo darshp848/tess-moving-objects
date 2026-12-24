@@ -13,7 +13,7 @@ now = lambda: dt.datetime.now(dt.timezone.utc)
 git = lambda *a: subprocess.run(['git', *a], cwd=REPO, capture_output=True, text=True)
 name = lambda k: f's{k[0]:04}_{k[1]}_{k[2]}'
 say = lambda *a: print(f'{now():%H:%M:%S}', *a, flush=True)
-SRC = [(f'survey-{x}', f'CLAIMS-{x.upper()}.csv') for x in 'bcdehjm'] + [('linker', 'CLAIMS-P.csv'), ('linker', 'CLAIMS.csv')]
+SRC = [(f'survey-{x}', f'CLAIMS-{x.upper()}.csv') for x in 'bcdehjm'] + [('linker', 'CLAIMS-P.csv'), ('lead', 'CLAIMS-LEAD.csv')]
 
 
 def push(paths, msg):
