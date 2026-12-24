@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 17:00 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 17:11 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -44,6 +44,8 @@ Updated 17:00 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **S20 1-1: two published objects found blind.** (331, 364) z 12.3 is P9c0002 (SkyDex; published S/N 9.8 in this sector): our RA 127.0043 Dec +47.4982 against the published 127.0033 +47.4983, about 2 arcsec. (534, 725) z 10.6 is very probably TESS TNO-3 (published S/N 8.7): r 39.7 au gives i 27.4 deg, published 27.1. No reversed slow peak above 7.
 - S8 1-2: 2013 XZ8 z 55, 2014 BZ57 z 30, 2014 BE70 z 10.7, 2015 BF568 z 8.3 found blind; three weak unmatched fast peaks, z 7.6 to 7.8.
 - S6 1-2 (548, 1259), z 11.6: passes both deciding ZTF seasons (`results/followup/s0006_548_1259.md`), identity check under way.
+- S9 1-1: Orcus z 60 and 2026 BS14 z 9.2 found blind. Unmatched fast peak z 9.9 at (313, 693), about 22 au, steep orbit (i between about 55 and 115 deg): steady and point-like, ZTF check started 17:12 UTC. Three more unmatched at z 7.5 to 7.7.
+- Limit of the E check: the known object 2025 MT437 in S39 1-4 (z 8.3) gets only 5.6 and so counts as "not supported" under the 6.0 rule. "Not supported" is not evidence against a peak near the limit.
 
 
 ## Fields
@@ -72,9 +74,10 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0010_1_2 | 81/46, 8/0, **3/0** | - | 39 | 7/1, 3/0, **1/0** | - | 29 |
 | 0008_1_2 | 43/48, 10/4, **5/1** | 2013 XZ8 V 19.1 z 55.3; 2015 BF568 V 22.3 z 8.3 | 36 | 9/8, 3/2, **2/1** | 2014 BZ57 V 20.7 z 29.5; 2014 BE70 V 22.0 z 10.7 | 27 |
 | 0020_1_1 | 55/51, 6/4, **0/0** | - | 40 | 10/5, 5/0, **3/0** | 2004 XA192 V 19.7 z 52.8 | 33 |
-| 0009_1_1 | 54/53, 7/2, **4/0** | - | 38 | not done |
+| 0009_1_1 | 54/53, 7/2, **4/0** | - | 38 | 7/3, 2/1, **2/0** | Orcus V 19.0 z 59.8; 2026 BS14 V 21.6 z 9.2; 2024 GF30 V 21.7 not found | 30 |
+| 0005_1_1 | not done | not done |
 
-Totals at z >= 7.5, known objects included: fast 60 forward, 5 reversed; slow 64 forward, 7 reversed.
+Totals at z >= 7.5, known objects included: fast 60 forward, 5 reversed; slow 66 forward, 7 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -136,7 +139,7 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0008_1_2 | fast | 1052.4 | 70.1 | 1529.71 | -11.33 | 3.91 | 11.9 | 7.6 | not run | not run |
 | 0020_1_1 | slow | 331.0 | 364.0 | 1855.70 | 4.60 | 0.20 | 30.7 | 12.3 | REPORTED P9c0002 | not run |
 | 0020_1_1 | slow | 534.1 | 725.0 | 1855.70 | 3.81 | 0.14 | 36.2 | 10.6 | REPORTED GCT0463 | not run |
-| 0009_1_1 | fast | 313.4 | 692.8 | 1556.05 | -7.93 | -1.90 | 22.1 | 9.9 | not run | not run |
-| 0009_1_1 | fast | 596.4 | 1829.7 | 1556.05 | -17.94 | -3.01 | 7.1 | 7.7 | not run | not run |
-| 0009_1_1 | fast | 1352.9 | 1163.4 | 1556.05 | -17.17 | 1.18 | 4.7 | 7.7 | not run | not run |
-| 0009_1_1 | fast | 932.3 | 1085.5 | 1556.05 | -16.98 | -1.22 | 4.7 | 7.5 | not run | not run |
+| 0009_1_1 | fast | 313.4 | 692.8 | 1556.05 | -7.93 | -1.90 | 22.1 | 9.9 | nothing | not run |
+| 0009_1_1 | fast | 596.4 | 1829.7 | 1556.05 | -17.94 | -3.01 | 7.1 | 7.7 | nothing | not run |
+| 0009_1_1 | fast | 1352.9 | 1163.4 | 1556.05 | -17.17 | 1.18 | 4.7 | 7.7 | nothing | not run |
+| 0009_1_1 | fast | 932.3 | 1085.5 | 1556.05 | -16.98 | -1.22 | 4.7 | 7.5 | nothing | not run |
