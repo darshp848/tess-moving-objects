@@ -4,17 +4,27 @@
 
 ## To correct now
 
-**C1. A personal detail is in the public repository** (row 11). OPEN, partly fixed. A local Windows path holding the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`. Removed on `lead`, `asteroid-control`, `fable-s11` and `survey-m`. Still on 17 branches: archive-hunt, chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d (first file only), survey-h, survey-j, survey-n, three-sector, wider. Also in old commits of most branches; only a history rewrite and force push removes that, which is the owner's call. Not on `main`.
+**C10. `FINDINGS.md` (17:55), rows A2 and A3 and the note on Mount Lemmon** (rows 3, 13). The separate check is now in the repository (`archive-hunt: results/archive/check_css/CHECK.md`) and does not give the same numbers, because it used fewer nights: A2 S/N 19.9 on 19 nights (not 24.8 on 43), A3 13.5 on 11 nights (not 16.7 on 24). It also says one of the single A2 nights counted as passing alone (2020-11-11) fails its own brightness rule. Replacement, after the first session's numbers: "A second check with its own code, on fewer nights, gets 19.9 (A2) and 13.5 (A3); both hold. It does not accept every single night." And remove "that file was not in the repository yet".
 
-**C7. `FINDINGS.md` (17:49), "The search in Gaia data"** (row 13). "A deeper search was still running" is out of date: it finished (`gaia: GAIA-REPORT.md`, 17:36) and added two known objects, nothing unlisted. Replacement for the last sentence: "A deeper search added two known objects and nothing unlisted. Of synthetic objects of G 18.5 to 20.4 it recovers about 92%. The densest Milky Way fields are searched less deeply."
+**C11. `FINDINGS.md`, depth line** (row 3). "The search finds 73 of 79 in the fast range and 182 of 213 in the slow one" of well-known objects brighter than V 22 leaves out comets (10 of 16 found in the fast range), and the choice to set aside one-season orbits was made after looking at the misses (a later check on 22 records passed). Add: "comets not counted (10 of 16 found)". (`wider: results/wider/recovery_by_orbit.json`.)
 
-**C8. `gaia: GAIA-REPORT.md`** (rows 3, 13): see `FINAL-CHECKS.md`, part A. The largest: "fewer than 1.0 false objects a sky (95%)" assumes that three unequal shares have the same false rate.
+**C12. `FINDINGS.md`, not yet carried over from the branches** (row 13): (a) `safeguards` (18:06): with one night left out none of A8's three ground sums holds, and "confirmed from the ground" for A8 is not supported (an equally bright planted source also fails, so the sums are too shallow rather than shown false); A23's two peaks do not show one object; A25 is thin; A1's orbit errors grow by 9 to 27%. (b) `lead`, 18:09: the second-session review of A14 (N1) is finished, "claim not broken"; the page says it is not finished.
 
-**C9. `gaia: STATUS-GAIA.md` line 12** (row 5). Says Gaia's own table does not list 2013 AZ60. A subagent's query of the Gaia archive finds it in `gaiadr4.sso_source`, as are 2020 VF1 and 2019 UH12; they only lack a tag in the detection log. Replacement: "has no tag in `onboard_sso_af_detection`". (I did not repeat the query.)
+**Still open:** C1 (the path is still on 16 branches: chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider, and in history). C6 (`REPORT.md` not updated since 17:11). C9 (`gaia: STATUS-GAIA.md`). C8 (`GAIA-REPORT.md`; the checker adds that three of its own points are still open).
 
-**C6. `lead: REPORT.md` draft of 17:11**: still the only version. Points in round 2 and in `checker: FINAL-CHECK.md` stand. I check the next version line by line.
+**Closed since round 3:** C7 (`FINDINGS.md` now gives the finished Gaia result).
 
-**Closed since round 2:** C4 (the search for earlier discoveries of A14 to A26 was made, 17:25 to 17:47, and `FINDINGS.md` says so; it found A22 to be very probably GCT0085 of G. Cerati). C5 (31 signals).
+## Round 4, 18:12 UTC
+
+Looked at: pushes from 17:51 to 18:11: `main` FINDINGS, `archive-hunt` (first check and extra places), `safeguards`, `refloor`, `wider`, `lead` advice and N1 review, `checker` final check update.
+
+- **Row 3.** See C10, C11. The Mount Lemmon times: the first session found that one time field of the archive is a day wrong in some months; the second check says the December nights it had been told were wrong are real once the other time field is used. Both measure with corrected times, so no result changes.
+- **Row 4.** No new paper citation checked this round.
+- **Row 5.** No new list searched by me this round; `known-desk` has not pushed since 17:27.
+- **Row 6.** No new signal compared with the MIT group this round (none added to the object list since 17:45).
+- **Row 7.** `refloor` uses `lead`'s current code (fix included). Nothing from before the fix seen.
+- **Row 11.** C1.
+- **Row 13.** C10, C12. A3 was raised to "high": the separate check says the Mount Lemmon light is there, which supports it; the S/N quoted is the first session's (C10).
 
 ## Round 3, 17:51 UTC
 
