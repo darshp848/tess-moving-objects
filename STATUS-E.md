@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 13:36 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 13:38 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -20,6 +20,8 @@ Updated 13:36 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **S1 1-3 fast (676.8, 1697.3), z 9.1, 17 px/day, about 6 au:** no known object; tool D finds one unlinked MPC tracklet on the track (P10IKok, 2018-08-07, F51, 38 arcsec off, mag 22.0). Follow-up queued.
 - S1 1-3: comet C/2012 K1 (PANSTARRS) found blind at z 14.9.
 - **FIELDS.csv gives wrong sky positions for the second-epoch sectors** (found by the follow-up agent from image headers: S39 1-3 is at RA 264.9 Dec -34.9, the table has 290.7 -33.8). The fields run are right; only the table is off, so do not use it to choose which sector sees a peak again. Second-epoch boxes for E's peaks: `results/followup/predictions_e.json`.
+- **S39 1-4 fast (1292.0, 144.1), z 8.3: the only passing peak in the box written at 12:05 UTC, before loading, for the S11 1-3 peak (220, 582).** 0.3 px off the predicted line, speed inside the box. The box is long (2079 x 198 px), so this is not a link yet; joint orbit fit and chance rate are being made.
+- S7 1-4 (783.8, 1741.8): confirmed from the ground in ZTF under the third version of the rule (217 images, 2018 to 2021; a 47.6, e 0.066, i 30.9, r 45.6 au). Not TNO-8. No match in the lists checked. Two earlier versions of the rule failed, see the record. S34 1-4 (part C) should show it near x 1667, y 1962.
 
 
 ## Fields
@@ -35,9 +37,10 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0011_1_4 | 37/14, 6/0, **3/0** | 2019 DN V 20.9 not found; 2013 AZ60 V 21.2 z 19.4; 2012 GM12 V 22.3 z 9.4 | 30 | 6/2, 4/0, **3/0** | 2011 FX62 V 21.2 z 26.5; 2001 FZ173 V 21.4 z 16.2; 2014 GH54 V 21.9 not found; 2012 EE18 V 22.2 z 4.1; 2012 HX87 V 22.3 z 9.1 | 23 |
 | 0018_1_3 | 15/11, 4/1, **1/0** | 2019 UW4 V 21.0 not found; 2010 RG43 V 21.2 not found; 2011 UD63 V 21.2 z 17.6 | 26 | 4/4, 3/1, **2/0** | 2002 TC302 V 20.4 z 39.8; 2014 US224 V 21.4 z 6.2 | 17 |
 | 0001_1_3 | 47/25, 8/1, **2/0** | C/2012 K1 (PANSTARRS) V 20.2 z 14.9; C/2014 Y1 (PANSTARRS) V 21.5 not found | 33 | 5/3, 1/0, **0/0** | 2014 MC70 V 22.1 z 7.2 | 23 |
-| 0039_1_4 | 29/20, 9/1, **2/0** | 2010 GF65 V 20.9 z 14.5 | 22 | not done |
+| 0039_1_4 | 29/20, 9/1, **2/0** | 2010 GF65 V 20.9 z 14.5 | 22 | 5/7, 2/2, **2/1** | 2010 GF65 V 20.9 z 13.2; 2000 GN171 V 20.9 z 17.5; 2013 JW63 V 21.4 not found; 2014 HF200 V 21.5 not found; 2002 GN32 V 21.5 not found | 15 |
+| 0032_1_3 | not done | not done |
 
-Totals at z >= 7.5, known objects included: fast 28 forward, 2 reversed; slow 19 forward, 1 reversed.
+Totals at z >= 7.5, known objects included: fast 28 forward, 2 reversed; slow 21 forward, 2 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -65,4 +68,4 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0011_1_4 | fast | 973.4 | 1831.6 | 1610.34 | 13.17 | 1.42 | 15.7 | 27.0 | nothing | not run |
 | 0018_1_3 | slow | 867.1 | 1973.5 | 1802.86 | -4.02 | -0.11 | 32.5 | 9.6 | REPORTED GCT0287, REPORTED GCT0301 | not run |
 | 0001_1_3 | fast | 676.8 | 1697.3 | 1339.25 | 15.97 | 5.76 | 6.0 | 9.1 | nothing | not run |
-| 0039_1_4 | fast | 1292.0 | 144.1 | 2375.75 | 9.16 | -0.85 | 11.8 | 8.3 | not run | not run |
+| 0039_1_4 | fast | 1292.0 | 144.1 | 2375.75 | 9.16 | -0.85 | 11.8 | 8.3 | nothing | not run |
