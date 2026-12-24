@@ -67,3 +67,6 @@ s0033_1_2,fast,fwd,640.7,"artefact: star residue in the first two days, negative
 s0033_1_2,fast,fwd,592.5,"artefact: broad residue, same rows as the peak at x 640.7"
 s0033_1_2,slow,fwd,432.0,"at the threshold, shape 0.5"
 s0033_1_2,fast,rev,1761.8,"reversed"
+s0037_1_1,fast,fwd,1215.6,"**clean point source, steady growth, no known object** (also z 8.1 in the slow range). Not followed up"
+s0037_1_1,fast,fwd,1868.8,"**clean point source, steady growth, no known object.** Not followed up"
+s0037_1_1,slow,fwd,1215.5,"same source as in the fast range"

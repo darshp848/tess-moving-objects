@@ -1,6 +1,6 @@
 import sys,json,numpy as np; sys.path[:0]=['.','tools/c']
 import link; from from_peak import Small,convert; from search import geom
-S=sys.argv[1]+'/lead/'; R='/home/user/tess-moving-objects/results/part-b/'
+S=sys.argv[1]+'/lead/'; R='REPO/results/part-b/'
 def field(n):
     import os; d=S+'data/small/'+n; d=d if os.path.exists(d+'/meta.json') else S+'data/'+n
     return Small(d,'slow'),json.load(open(R+n+'_slow.json'))['peaks']

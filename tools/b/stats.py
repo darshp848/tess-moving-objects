@@ -16,6 +16,7 @@ for m in ('fast', 'slow'):
             if h['good'] and h['z'] >= 7.5:
                 c = [c for c in kk['fwd'] if abs(c['x'] - h['x']) < .6 and abs(c['y'] - h['y']) < .6]; M = c and any(o['cls'] in ('MATCH', 'NEAR') for o in c[0]['objects']); known += bool(M); unk += not M
         for o in {q['name']: q for q in d['known_in_range']}.values():
+            if o['r'] < 4.5: continue
             on = (o['on_chip'][1] - o['on_chip'][0]) / 25; K.setdefault(min(int(o['V'] * 2) / 2, 23), []).append((float(o['z'] or 0) >= 7.5, on > .7))
     print(m, 'fwd', T['fwd'], '\n     rev', T['rev'], '\n     fwd z>=7.5: known', known, 'not matched', unk, 'median depth S/N at V 20.5', np.median(D, 0).round(1))
-    for v in sorted(K): a = [x for x, on in K[v] if on]; print(f'     V {v:.1f} to {v + .5:.1f}: found {sum(a)} of {len(a)} known (on the chip over 70% of the time)')
+    for v in sorted(K): a = [x for x, on in K[v] if on]; print(f'     V {v:.1f} to {v + .5:.1f}: found {sum(a)} of {len(a)}')

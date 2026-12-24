@@ -10,7 +10,7 @@ class Pseudo:
         L=np.arange(20,30,.02); e=[np.abs(ends(l)-np.array(h['ends'])).max() for l in L]; s.err=min(e); s.L=L[int(np.argmin(e))]; s.t=np.linspace(tref-s.L/2,tref+s.L/2,300)
 def get(f,x,mode=''): 
     d=json.load(open(f)); return d,min((h for h in d['peaks']['fwd'] if h['good']),key=lambda h:abs(h['x']-x))
-R='/home/user/tess-moving-objects/results/part-b/'; S=sys.argv[1]
+R='REPO/results/part-b/'; S=sys.argv[1]
 d1,h1=get(S+'/M/s0001_1_2.json',89.7); d2,h2=get(R+'s0029_1_1.json',874.7)
 F1=Pseudo(1,1,2,d1['tref'],h1); F2=Pseudo(29,1,1,d2['tref'],h2); print('span',F1.L,F1.err,F2.L,F2.err)
 print('S1 peak',{k:h1[k] for k in('x','y','vx','vy','delta','z','seg','ends')}); 

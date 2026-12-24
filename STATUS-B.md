@@ -18,7 +18,7 @@ Updated 17:36 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 
 **S35 1-1 fast, x 1835.2, y 672.8, vx -8.02, vy 2.58, z 35.0, V about 20.7.** Stretched in TESS. ZTF images of the same weeks show a spread-out source at the same place (S/N 6.8, elsewhere at most 3.7; exploratory look). Probably an active comet, about 18 au in the one-sector orbit. No match at MPC or JPL. Record: `results/followup/s0035_1_1_1835_672.md`.
 
-**Clean, not followed up:** S27 1-2 slow x 380.2, y 1361.9, z 9.4 (V 22.6, orbit in `results/followup/`); S29 1-1 slow x 984.0, y 527.7, z 8.6 and x 1953.9, y 1553.9, z 8.0.
+**Clean, not followed up:** S37 1-1 fast x 1215.6, y 994.7, vx -6.21, vy 0.36, z 10.1 (V 22.6) and x 1868.8, y 962.3, vx -9.36, vy -0.62, z 10.1 (V 22.5), both April 2021, Dec -30 and -32; S27 1-2 slow x 380.2, y 1361.9, z 9.4 (V 22.6, orbit in `results/followup/`); S29 1-1 slow x 984.0, y 527.7, z 8.6 and x 1953.9, y 1553.9, z 8.0.
 
 **S28 1-3 fast, two clean peaks with no known object (13:20 UTC; for F, G and K):**
 - **x 1479.7, y 1957.5, vx 8.52, vy 2.61, z 14.9, V about 22.1**, RA 333.0246, Dec -29.4734 (August 2020).
