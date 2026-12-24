@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim version, 24 December 2026, 18:51 UTC. One Claude Opus session. A Fable subagent read the code and the main results at 18:30 and its points are in; no astronomer has checked any of it. Rules and predicted places: `refloor/RULES.md`. Nothing was sent to anyone.
+Interim version, 24 December 2026, 18:52 UTC. One Claude Opus session. A Fable subagent read the code and the main results at 18:30 and its points are in; no astronomer has checked any of it. Rules and predicted places: `refloor/RULES.md`. Nothing was sent to anyone.
 
 ## Answer first
 - **The repair does what `methods` said, and it is small.** On the 46 planted objects of true z 6.5 to 7.5 in S19 1-2, floor 5.0 finds 42 and floor 6.0 finds 33. In the fields below: of 1402 planted objects 1106 are found over 6.5 instead of 1072 (of those found between 6.5 and 7.5, 196 instead of 165); the real lists over 6.5 grow from 75 to 85 forward and from 37 to 40 reversed; over 7.5 from 35 to 36 forward (the extra one is an artefact, see below) and 1 to 1 reversed.
