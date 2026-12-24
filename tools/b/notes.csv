@@ -1,3 +1,6 @@
 field,mode,dir,x,note
 s0003_1_4,fast,fwd,106.6,"artefact: single bins of S/N 5 to 12 where asteroid (55015), V 16.8, crosses; off the CCD for the first part"
 s0002_1_3,fast,fwd,1545.5,"**strong, no known object**, see s0002_1_3_peak_x1545.md"
+s0002_1_3,slow,fwd,1622.7,"not seen in ZTF, where 21 of 24 injected r 22.2 sources are: results/followup/s0002_1_3_1622_1511.md"
+s0002_1_3,fast,rev,914.3,"reversed; asteroid (237), V 12.9, crosses"
+s0002_1_3,slow,rev,508.3,"reversed; asteroid (481), V 12.2, crosses"

@@ -1,9 +1,10 @@
 # STATUS, survey worker B (24 Dec 2026)
 
-Updated 11:37 UTC. Go-ahead read at 10:19. Known-object check passed, part B is running first to last.
+Updated 11:50 UTC. Go-ahead read at 10:19. Known-object check passed, part B is running first to last.
 
 **For the lead, 11:40 UTC: Sector 2 camera 1 CCD 3, x 1545.5, y 1356.0, vx 15.60, vy -0.77, delta 6.38, z 28.7.** Matches no known object so far, shows the parallax of TESS's orbit, and **a ZTF stack of the same weeks shows an extended source with the same motion, like a comet with a tail** (picture: `results/part-b/s0002_1_3_x1545_ztf.png`). Linked candidate, taken over by the lead. Details and open checks: `results/part-b/s0002_1_3_peak_x1545.md`.
 
+- Commit in use: `35ee0c5` up to S9 1-3, `0af6b87` from the next field on (only the slow-range segment test changed).
 - Check on S19 1-2 at commit `35ee0c5`: Bienor z 47.4, 2006 UX184 (V 22.0) z 9.9, unexplained peak x 848, y 803 z 9.1. No reversed peak at 7.5. Counts at 6.5, forward and reversed: 55 and 34 (6 to 18 px/day), 13 and 10 (1 to 6 px/day).
 - Driver: `tools/b/run_part.py`. Claims in `CLAIMS-B.csv`, results in `results/part-b/`.
 - Side work: ground-archive lookup and ZTF stack for TESS peaks in `tools/b/` (tests in its README). ZTF did not decide the S19 1-1 peak, see `results/part-b/gate_peak_ztf.md`.
@@ -51,6 +52,19 @@ Totals, forward:reversed. 6 to 18 px/day: 104:70 at 6.5, 24:7 at 7, 10:2 at 7.5,
 
 Totals, forward:reversed. 6 to 18 px/day: 136:88 at 6.5, 30:10 at 7, 12:2 at 7.5, 10:1 at 8. 1 to 6 px/day: 20:8 at 6.5, 11:1 at 7, 10:1 at 7.5, 9:1 at 8.
 
+### Results so far
+5 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
+
+| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
+|---|---|---|---|---|
+| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
+| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
+| s0009_1_3 | 40:19 / 10:2 / 5:1 | 28 30 34 37 40 | 10:0 / 5:0 / 3:0 | 17 23 30 36 41 |
+| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
+| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
+
+Totals, forward:reversed. 6 to 18 px/day: 176:107 at 6.5, 40:12 at 7, 17:3 at 7.5, 12:2 at 8. 1 to 6 px/day: 30:8 at 6.5, 16:1 at 7, 13:1 at 7.5, 11:1 at 8.
+
 ### Peaks at z 7.5 or more, after cuts
 | Field | Range | Direction | z | x | y | vx | vy | delta | V | RA, Dec mid-sector | Known-object check | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -61,11 +75,11 @@ Totals, forward:reversed. 6 to 18 px/day: 136:88 at 6.5, 30:10 at 7, 12:2 at 7.5
 | s0002_1_3 | fast | fwd | 13.9 | 1410.3 | 377.8 | 9.32 | 0.88 | 11.7 | 22.0 | 351.5446 -12.3812 | MATCH (606988) 2020 RR5 V 21.8 |  |
 | s0002_1_3 | fast | fwd | 13.0 | 1067.7 | 126.5 | 11.55 | 1.30 | 9.9 | 22.1 | 352.7474 -10.3575 | MATCH 2019 TG3 V 21.9 |  |
 | s0002_1_3 | fast | fwd | 7.8 | 1523.3 | 1264.9 | 8.02 | -1.80 | 23.4 | 22.9 | 353.1504 -17.2187 | MATCH 2012 RQ22 V 22.1 |  |
-| s0002_1_3 | fast | rev | 8.1 | 914.3 | 1689.5 | -5.59 | 0.34 | 36.7 | 21.4 | 357.6234 -17.9240 | CROSS (237) Coelestina V 12.9 |  |
+| s0002_1_3 | fast | rev | 8.1 | 914.3 | 1689.5 | -5.59 | 0.34 | 36.7 | 21.4 | 357.6234 -17.9240 | CROSS (237) Coelestina V 12.9 | reversed; asteroid (237), V 12.9, crosses |
 | s0002_1_3 | slow | fwd | 15.9 | 717.6 | 1952.9 | 3.68 | 0.12 | 38.3 | 22.2 | 359.4142 -18.7816 | MATCH (686073) 2010 PT66 V 21.7 |  |
 | s0002_1_3 | slow | fwd | 8.3 | 1365.9 | 492.3 | 3.71 | 0.33 | 35.7 | 22.6 | 352.0613 -12.8562 | MATCH 2011 OB60 V 22.6; WEAK 2025 MW348 V 22.0; WEAK 2025 NC552 V 24.0 |  |
-| s0002_1_3 | slow | fwd | 8.0 | 1622.7 | 1511.5 | 6.36 | 0.27 | 23.0 | 22.7 | 353.2393 -18.7600 | nothing known |  |
-| s0002_1_3 | slow | rev | 8.8 | 508.3 | 1752.4 | -4.82 | -0.36 | 42.7 | 19.8 | 359.9593 -17.2165 | CROSS (481) Emita V 12.2 |  |
+| s0002_1_3 | slow | fwd | 8.0 | 1622.7 | 1511.5 | 6.36 | 0.27 | 23.0 | 22.7 | 353.2393 -18.7600 | nothing known | not seen in ZTF, where 21 of 24 injected r 22.2 sources are: results/followup/s0002_1_3_1622_1511.md |
+| s0002_1_3 | slow | rev | 8.8 | 508.3 | 1752.4 | -4.82 | -0.36 | 42.7 | 19.8 | 359.9593 -17.2165 | CROSS (481) Emita V 12.2 | reversed; asteroid (481), V 12.2, crosses |
 | s0003_1_4 | fast | fwd | 32.9 | 580.4 | 1806.8 | 12.24 | 2.12 | 8.9 | 19.6 | 12.9032 -12.1371 | MATCH C/2012 LP26 (Palomar) V 20.4 |  |
 | s0003_1_4 | fast | fwd | 7.9 | 106.6 | 1261.7 | 17.77 | 4.82 | 5.7 | 22.3 | 14.2381 -8.1137 | CROSS (55015) 2001 QQ31 V 16.8 | artefact: single bins of S/N 5 to 12 where asteroid (55015), V 16.8, crosses; off the CCD for the first part |
 | s0003_1_4 | fast | rev | 8.0 | 203.6 | 6.7 | -10.28 | 2.74 | 10.2 | 21.0 | 10.9600 -1.8007 | CROSS (1472) Muonio V 13.5 |  |
@@ -73,6 +87,15 @@ Totals, forward:reversed. 6 to 18 px/day: 136:88 at 6.5, 30:10 at 7, 12:2 at 7.5
 | s0003_1_4 | slow | fwd | 15.5 | 643.6 | 1891.7 | 3.54 | 0.09 | 36.4 | 21.9 | 12.7515 -12.7397 | MATCH (523617) 2007 PS45 V 21.6; WEAK 2022 QU62 V 23.3; WEAK 2025 VL39 V 23.6 |  |
 | s0003_1_4 | slow | fwd | 12.3 | 1598.9 | 788.8 | 3.81 | 0.25 | 35.6 | 21.9 | 5.2637 -8.9350 | MATCH (653589) 2014 QW441 V 21.1; WEAK 2000 QK226 V 23.6 |  |
 | s0003_1_4 | slow | fwd | 12.1 | 1759.5 | 1229.5 | 2.95 | -0.12 | 50.1 | 21.9 | 5.3026 -11.6031 | MATCH (523639) 2010 RE64 V 21.5; WEAK 2025 VH39 V 23.6; WEAK 2006 QV180 V 23.1 |  |
+| s0009_1_3 | fast | fwd | 9.1 | 767.2 | 1800.8 | 11.11 | -2.44 | 16.4 | 21.1 | 173.7640 -14.8562 | nothing known |  |
+| s0009_1_3 | fast | fwd | 8.4 | 1667.5 | 1818.4 | 9.14 | 2.18 | 15.0 | 22.8 | 168.7645 -12.9430 | nothing known |  |
+| s0009_1_3 | fast | fwd | 8.0 | 713.6 | 1812.1 | 13.02 | -2.87 | 15.8 | 21.0 | 174.0314 -15.0310 | nothing known |  |
+| s0009_1_3 | fast | fwd | 7.7 | 1678.0 | 843.3 | 14.74 | 1.80 | 11.7 | 21.5 | 170.9350 -7.6957 | CROSS (141) Lumen V 12.9 |  |
+| s0009_1_3 | fast | fwd | 7.7 | 154.6 | 688.1 | 17.01 | 4.14 | 4.6 | 22.4 | 179.2657 -10.2285 | nothing known |  |
+| s0009_1_3 | fast | rev | 9.3 | 1363.2 | 318.9 | -11.55 | -0.37 | 8.2 | 21.0 | 173.7284 -5.6722 | CROSS 60P/Tsuchinshan 2 V 15.6 |  |
+| s0009_1_3 | slow | fwd | 14.3 | 1656.4 | 2025.4 | 3.53 | -0.22 | 37.6 | 22.2 | 168.3353 -14.0878 | MATCH (559181) 2015 BX518 V 21.7; WEAK 2016 FZ59 V 23.9; WEAK 2026 BS17 V 23.8 |  |
+| s0009_1_3 | slow | fwd | 11.9 | 568.2 | 557.1 | 4.26 | 0.06 | 47.2 | 22.2 | 177.3990 -8.6653 | MATCH (559178) 2015 BM518 V 21.9; WEAK 2016 FD59 V 23.1; WEAK 2026 DE93 V 23.8 |  |
+| s0009_1_3 | slow | fwd | 8.0 | 1576.6 | 946.4 | 5.52 | -0.01 | 23.4 | 22.5 | 171.2535 -8.4723 | MATCH 2015 BH518 V 22.2; WEAK 2016 AG402 V 23.6; WEAK 2026 EY177 V 22.9 |  |
 | s0021_1_4 | fast | fwd | 27.0 | 153.2 | 1617.9 | -17.70 | -5.25 | 6.5 | 21.1 | 143.9421 +30.3477 | MATCH (750120) 2014 RE12 V 21.0 |  |
 | s0021_1_4 | fast | fwd | 8.6 | 62.0 | 840.5 | -14.40 | -3.64 | 9.4 | 21.8 | 141.6829 +26.2632 | NEAR C/2012 K8 (Lemmon) V 23.0 |  |
 | s0021_1_4 | slow | fwd | 10.4 | 22.2 | 1984.1 | -3.61 | 0.32 | 37.4 | 22.3 | 143.9436 +32.6334 | MATCH (530955) 2011 YN79 V 22.1 |  |
@@ -95,19 +118,27 @@ Totals, forward:reversed. 6 to 18 px/day: 136:88 at 6.5, 30:10 at 7, 12:2 at 7.5
 | s0003_1_4 | slow | (523617) 2007 PS45 | 21.6 | 3.5 | 40.4 | 15.5 |
 | s0002_1_3 | slow | (686073) 2010 PT66 | 21.7 | 3.7 | 38.3 | 15.9 |
 | s0003_1_4 | slow | (469372) 2001 QF298 | 21.7 | 3.5 | 43.5 | 7.4 |
+| s0009_1_3 | slow | (559181) 2015 BX518 | 21.7 | 3.5 | 41.7 | 14.3 |
 | s0002_1_3 | fast | 2018 PR175 | 21.7 | 14.6 | 8.1 | 11.0 |
 | s0002_1_3 | fast | (606988) 2020 RR5 | 21.9 | 9.4 | 13.6 | 13.9 |
 | s0021_1_4 | slow | (729174) 2011 BR163 | 21.9 | 3.7 | 38.5 | 9.3 |
 | s0002_1_3 | fast | 2019 TG3 | 21.9 | 11.6 | 10.2 | 13.0 |
+| s0009_1_3 | slow | (559178) 2015 BM518 | 21.9 | 4.2 | 35.3 | 11.9 |
 | s0021_1_4 | slow | (469306) 1999 CD158 | 21.9 | 3.3 | 46.4 | 10.2 |
+| s0009_1_3 | fast | C/2022 F1 (ATLAS) | 22.0 | 16.3 | 10.2 | no |
 | s0002_1_3 | slow | 2025 NZ550 | 22.0 | 3.7 | 41.3 | no |
 | s0021_1_4 | slow | (530955) 2011 YN79 | 22.1 | 3.6 | 39.4 | 10.4 |
 | s0002_1_3 | fast | 2012 RQ22 | 22.1 | 8.2 | 22.7 | 7.8 |
+| s0009_1_3 | slow | 2015 BH518 | 22.2 | 5.5 | 25.4 | 8.0 |
 | s0002_1_3 | fast | C/2021 S4 (Tsuchinshan) | 22.3 | 10.3 | 13.4 | no |
 | s0021_1_4 | fast | (353222) 2009 YD7 | 22.3 | 8.6 | 16.5 | 7.1 |
+| s0009_1_3 | slow | (564160) 2016 FR59 | 22.3 | 4.1 | 36.7 | no |
+| s0009_1_3 | slow | 2026 FY35 | 22.3 | 3.0 | 50.1 | no |
+| s0009_1_3 | slow | 2013 FH28 | 22.3 | 3.7 | 41.0 | no |
 | s0002_1_3 | fast | P/2012 B1 (PANSTARRS) | 22.4 | 16.8 | 8.2 | 11.6 |
 | s0002_1_3 | slow | (533704) 2014 MZ69 | 22.4 | 3.6 | 41.8 | no |
 | s0002_1_3 | slow | 2013 PX74 | 22.4 | 3.3 | 45.6 | no |
 | s0023_1_3 | slow | 2026 DW92 | 22.4 | 4.2 | 36.3 | no |
+| s0009_1_3 | slow | (535169) 2014 XX40 | 22.4 | 4.3 | 32.2 | no |
 | s0003_1_4 | slow | 2022 QY7 | 22.4 | 4.2 | 35.2 | no |
 | s0003_1_4 | slow | 2006 QW180 | 22.5 | 4.7 | 31.2 | no |
