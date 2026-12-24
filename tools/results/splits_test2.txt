@@ -1,0 +1,17 @@
+assumed scatter, arcsec {'F52': 0.106, 'F51': 0.094, 'W84': 0.119, '304': 0.136, '568': 0.084, 'T14': 0.15}
+TRUE arcs, real positions: flagged by version 2 15/200 = 7.5% | version 1 66/200 = 33.0% | chi-square alone 53/200 = 26.5%
+TRUE arcs, artificial noise: flagged by version 2 0/200 = 0.0% | version 1 0/200 = 0.0% | chi-square alone 0/200 = 0.0%
+   2013 FY27 v2 3/40 = 7.5% v1 20/40 = 50.0% chi 17/40 = 42.5% cover {'r': 1.0, 'a': 1.0, 'e': 1.0, 'i': 1.0}
+   2014 EZ51 v2 2/40 = 5.0% v1 7/40 = 17.5% chi 4/40 = 10.0% cover {'r': 0.975, 'a': 0.975, 'e': 0.95, 'i': 0.975}
+   471143 v2 4/40 = 10.0% v1 19/40 = 47.5% chi 16/40 = 40.0% cover {'r': 0.975, 'a': 1.0, 'e': 1.0, 'i': 0.775}
+   225088 v2 3/40 = 7.5% v1 13/40 = 32.5% chi 9/40 = 22.5% cover {'r': 0.95, 'a': 1.0, 'e': 1.0, 'i': 0.925}
+   2015 KH162 v2 3/40 = 7.5% v1 7/40 = 17.5% chi 7/40 = 17.5% cover {'r': 0.95, 'a': 0.975, 'e': 0.975, 'i': 1.0}
+range holds the JPL value: {'r': '194/200 = 97.0%', 'a': '198/200 = 99.0%', 'e': '197/200 = 98.5%', 'i': '187/200 = 93.5%'} all four 179/200 = 89.5%
+WRONG 0.5-1": v2 19/38 = 50.0% right night 19/19 = 100.0% | v1 37/38 = 97.4% right night 34/37 = 91.9% | chi 35/38 = 92.1%
+WRONG 1-3": v2 45/51 = 88.2% right night 45/45 = 100.0% | v1 51/51 = 100.0% right night 50/51 = 98.0% | chi 51/51 = 100.0%
+WRONG 3-10": v2 55/55 = 100.0% right night 55/55 = 100.0% | v1 55/55 = 100.0% right night 55/55 = 100.0% | chi 55/55 = 100.0%
+WRONG 10-30.1": v2 56/56 = 100.0% right night 55/56 = 98.2% | v1 56/56 = 100.0% right night 55/56 = 98.2% | chi 56/56 = 100.0%
+WRONG 3-30.1": v2 111/111 = 100.0% right night 110/111 = 99.1% | v1 111/111 = 100.0% right night 110/111 = 99.1% | chi 111/111 = 100.0%
+far source 5/5 = 100.0%
+missed by v2, 3" and more (object, off, would notice, nights): []
+off by more than the "would notice" number: 157/158 = 99.4% | by less: 18/42 = 42.9%

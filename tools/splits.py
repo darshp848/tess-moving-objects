@@ -141,7 +141,7 @@ class Obj:
             if q is not None and s.jd[i] - s.jd[q] < .5: s.night[i] = s.night[q]
             else: m += 1; s.night[i] = m
             last[s.stn[i]] = i
-        s.nights = m + 1; s.year = np.array([int(q[:4]) for q in s.utc]); s.sg = np.c_[s.sr, s.sd]
+        s.nights = m + 1; s.year = np.array([int(q[:4]) for q in s.utc]); s.sg = np.c_[s.sr, s.sd]; s.ep = s.t0           # ep: date for which elements are given
 
     def label(s, k): i = np.where(s.night == k)[0][0]; return f'{s.utc[i][:10]} {s.stn[i]}'
 
@@ -154,6 +154,11 @@ class Obj:
         x, v = s.state(p); x = x - PP[s.k0, 0]; v = v - (PP[s.k0 + 1, 0] - PP[s.k0 - 1, 0]) / H; return 1e3 * max(0., v @ v * np.linalg.norm(x) / (2 * GM) - .9995)
 
     def state(s, p): u = p[0] * s.F[0] + p[1] * s.F[1] + s.F[2]; return s.o0 + u / p[4], (p[2] * s.F[0] + p[3] * s.F[1] + p[5] * u) / p[4]
+
+    def el(s, p):
+        x, v = s.state(p)
+        if s.ep != s.t0: q = propagate(x, v, s.k0, np.array([s.ep]), PT, PP, MASS)[0]; x, v = q[:3], q[3:]
+        return elements(x, v, s.ep)
 
     STEP = np.array([1e-6, 1e-6, 1e-8, 1e-8, 1e-6, 1e-7])
 
@@ -232,7 +237,7 @@ def ranges(s, fitted, m=None, lim=9., n=400, seed=1):
     """Smallest and largest r, a, e, i, q over all orbits with chi-square within `lim` of the best, errors raised to the scatter.
     From each best orbit the limit surface is followed towards the extreme of each number; random directions are a cross-check."""
     m = np.ones(s.n, bool) if m is None else m; p0, c0, cov = fitted; w = 1 / s.sg[m]; k = max(1., c0 / max(2 * m.sum() - 6, 1)); D = 1 / np.sqrt(np.diag(cov)); ew, ev = np.linalg.eigh(cov * np.outer(D, D)); L = (ev * np.sqrt(np.maximum(ew, 0))) / D[:, None]
-    el = lambda p: elements(*s.state(p), s.t0); ch = lambda p: (((s.miss(p)[m] * w) ** 2).sum() - c0) / k; keys = ('r', 'a', 'e', 'i', 'q'); P = [p0]; rng = np.random.default_rng(seed)
+    el = s.el; ch = lambda p: (((s.miss(p)[m] * w) ** 2).sum() - c0) / k; keys = ('r', 'a', 'e', 'i', 'q'); P = [p0]; rng = np.random.default_rng(seed)
     def edge(z):                                            # largest step along z (unit, in sigma) that stays allowed and bound
         z = z / np.linalg.norm(z); lo, hi = 0., 3 * np.sqrt(k)
         good = lambda u: (lambda p: 1 / 3000 < p[4] < .5 and ch(p) <= lim and elements(*s.state(p), s.t0)['e'] < 1)(p0 + L @ (z * u))
@@ -254,12 +259,12 @@ def ranges(s, fitted, m=None, lim=9., n=400, seed=1):
 
 
 def analyse(s, full=True):
-    N = 2 * s.n; f = s.fit(); R = dict(positions=s.n, nights=s.nights, arc_years=round(float(np.ptp(s.jd)) / 365.25, 2), stations=sorted(set(map(str, s.stn))), epoch_jd_tdb=float(s.t0)); p, c, cov = f; dof = N - 6
-    d = s.miss(p); R['fit'] = dict(chi2=round(c, 2), dof=dof, p=float(CHI2.sf(c, dof)), rms_arcsec=round(float(np.sqrt((d ** 2).mean())), 4), elements={k: float(v) for k, v in elements(*s.state(p), s.t0).items()}); R['bound'] = bool(R['fit']['elements']['e'] < 1 and s.wall(p) == 0)
+    N = 2 * s.n; f = s.fit(); R = dict(positions=s.n, nights=s.nights, arc_years=round(float(np.ptp(s.jd)) / 365.25, 2), stations=sorted(set(map(str, s.stn))), epoch_jd_tdb=float(s.ep)); p, c, cov = f; dof = N - 6
+    d = s.miss(p); R['fit'] = dict(chi2=round(c, 2), dof=dof, p=float(CHI2.sf(c, dof)), rms_arcsec=round(float(np.sqrt((d ** 2).mean())), 4), elements={k: float(v) for k, v in s.el(p).items()}); R['bound'] = bool(R['fit']['elements']['e'] < 1 and s.wall(p) == 0)
     def leave(out, name):
         m = ~out; q = dict(left_out=name)
         if m.sum() < 4 or len(set(s.night[m])) < 3: return q | dict(test='too few left')
-        g = s.fit(m, start=p); q |= s.predict(g, np.where(out)[0], s.nights); e = elements(*s.state(g[0]), s.t0); q |= dict(chi2_rest=round(g[1], 2), dof_rest=int(2 * m.sum() - 6), r=float(e['r']), a=float(e['a']), e=float(e['e']), i=float(e['i']))
+        g = s.fit(m, start=p); q |= s.predict(g, np.where(out)[0], s.nights); e = s.el(g[0]); q |= dict(chi2_rest=round(g[1], 2), dof_rest=int(2 * m.sum() - 6), r=float(e['r']), a=float(e['a']), e=float(e['e']), i=float(e['i']))
         if q['pred_err'] > 30: q['test'] = 'too loose'
         return q
     R['without_night'] = [leave(s.night == k, s.label(k)) for k in range(s.nights)]; ok = [q for q in R['without_night'] if 'p' in q]; lim = .001 / s.nights
@@ -279,6 +284,11 @@ def analyse(s, full=True):
             E = np.zeros((s.n, 2, 2)); E[o, 0, 0] = 1 / s.sg[o, 0]; E[o, 1, 1] = 1 / s.sg[o, 1]; E = E.reshape(-1, 2); g = s.fit(al, start=p, E=E); r = ((s.miss(g[0])) / s.sg).ravel(); of = np.linalg.lstsq(E, r, rcond=None)[0]; B.append(dict(rival='telescope has a constant offset', which=str(st), better_by_BIC=bic(g[1], 2), offset_arcsec=[round(float(v), 3) for v in of]))
         for nm, o in [(f'telescope {st}', s.stn == st) for st in sorted(set(s.stn))] + [(s.label(j), s.night == j) for j in range(s.nights)]:
             E = np.where(o[:, None], vel / s.sg, 0).reshape(-1, 1); g = s.fit(al, start=p, E=E); r = (s.miss(g[0]) / s.sg).ravel(); of = np.linalg.lstsq(E, r, rcond=None)[0][0]; B.append(dict(rival='time error', which=nm, better_by_BIC=bic(g[1], 1, 1 if nm[:4] == 'tele' else s.nights), seconds=round(float(-of * 86400), 1)))
+        # groups of nights (a gap of 60 days or more between them): how far could the whole group lie elsewhere and still fit one orbit?
+        gr = np.r_[0, np.cumsum(np.diff(s.jd) > 60)]; R['groups'] = []; Jw = (s.jac(p) / s.sg[:, :, None]).reshape(-1, 6); zz = (d / s.sg).ravel()
+        for j in range(gr.max() + 1):
+            o = gr == j; E = np.zeros((s.n, 2, 2)); E[o, 0, 0] = 1 / s.sg[o, 0]; E[o, 1, 1] = 1 / s.sg[o, 1]; M = np.c_[Jw, E.reshape(-1, 2)]; sc = 1 / np.sqrt((M * M).sum(0) + 1e-30); V = np.linalg.pinv((M * sc).T @ (M * sc), rcond=1e-14) * np.outer(sc, sc); x = V @ M.T @ zz; w, U = np.linalg.eigh(V[6:, 6:]); of = x[6:]; c2 = float(of @ np.linalg.solve(V[6:, 6:], of))
+            free = gr.max() == 0; R['groups'].append(dict(group=f'{s.utc[o][0][:10]} to {s.utc[o][-1][:10]}', nights=len(set(s.night[o])), could_shift_3sigma=None if free else float(3 * np.sqrt(w[1] * max(1., c / dof))), across=None if free else float(3 * np.sqrt(w[0] * max(1., c / dof))), offset=[float(v) for v in of], p=float(CHI2.sf(c2, 2))))
         i = np.arange(s.n); R['odd_even'] = [leave(i % 2 == 1, 'odd ones left out'), leave(i % 2 == 0, 'even ones left out')]
         R['without_year'] = [leave(s.year == y, str(y)) for y in sorted(set(s.year))]; R['without_telescope'] = [leave(s.stn == t, str(t)) for t in sorted(set(s.stn))] if len(set(s.stn)) > 1 else []
         # influence of one position: shift of the orbit when it is left out, in sigma of the orbit (Cook)
@@ -318,17 +328,21 @@ def text(R, name):
     f = R['fit']; g = R['ranges_3sigma']; t = [f"# {name}: does one orbit hold when parts are left out?", '', f"Made by `tools/splits.py`, an AI-written program; no astronomer has checked it. {R['positions']} positions, {R['nights']} nights, {R['arc_years']} years, stations {', '.join(R['stations'])}. Ground positions only, errors as claimed.", '',
          f"**Result: {'FLAGGED: ' + '; '.join(R['flags']) if R['flags'] else 'not flagged'}.** All together: chi-square {f['chi2']} for {f['dof']} (chance {f['p']:.2g}), rms {f['rms_arcsec']:.3f} arcsec." + (' Doubt about the claimed errors: ' + '; '.join(R['flags_v1']) + '.' if R['flags_v1'] and not R['flags'] else ''), '',
          '| | best | smallest | largest (any orbit within 3 sigma) |', '|---|---|---|---|'] + [f"| {n} | {g[k][0]:.{d}f} | {g[k][1]:.{d}f} | {g[k][2]:.{d}f} |" for k, n, d in (('r', 'distance from the Sun, au', 3), ('a', 'size of the orbit, au', 2), ('e', 'eccentricity', 4), ('i', 'tilt, deg', 4), ('q', 'closest to the Sun, au', 2))]
-    t += ['', f"At JD {R['epoch_jd_tdb']} (TDB), from the Sun. Errors raised by {R['errors_raised_by']} to match the scatter.", '', '| Left out | n | miss, arcsec | error of the prediction | sigma | orbit size of the rest | would notice a miss of |', '|---|---|---|---|---|---|---|']
+    t += ['', f"At JD {R['epoch_jd_tdb']} (TDB), measured from the Sun; the planets make these numbers swing with the date, so compare only values for the same date. Errors raised by {R['errors_raised_by']} to match the scatter.", '', '| Left out | n | miss, arcsec | error of the prediction | sigma | orbit size of the rest | would notice a miss of |', '|---|---|---|---|---|---|---|']
     for q in R['odd_even'] + R['without_night'] + R['without_year'] + R['without_telescope'] + [dict(q, left_out='strongest pull: ' + q['left_out']) for q in R['without_influential']]:
         t.append(f"| {q['left_out']} | " + (f"{q['n']} | {q['miss']:.2f} | {q['pred_err']:.2f} | {q['sigma']:.1f}{' (too loose)' if 'test' in q else ''} | {q['a']:.2f} | {nt(q['notice'])} |" if 'p' in q else f"- | {q['test']} | | | | |"))
     t += ['', 'Rivals, best of each kind (positive: the rival wins; over 10 counts):', '']; seen = set()
     for q in R['rivals']:
         if q['rival'] in seen: continue
         seen.add(q['rival']); t.append(f"- {q['rival']} ({q['which']}): {q['better_by_BIC']:+.1f}" + (f", {q['seconds']} s" if 'seconds' in q else '') + (f", {q['offset_arcsec']} arcsec" if 'offset_arcsec' in q else ''))
+    t += ['', 'Groups of nights (60 days or more apart). How far could a whole group lie elsewhere, and one orbit would still fit within 3 sigma?', '', '| Group | nights | worst direction, arcsec | best direction, arcsec |', '|---|---|---|---|'] + [f"| {q['group']} | {q['nights']} | {nt(q['could_shift_3sigma'])} | {nt(q['across'])} |" for q in R['groups'] if q['could_shift_3sigma'] is not None]
     if R['weakly_tested_nights']: t += ['', f"Weakly tested nights (a wrong source up to 5 arcsec off, or farther, would not be flagged): {', '.join(R['weakly_tested_nights'])}."]
     return '\n'.join(t) + '\n'
 
 
 if __name__ == '__main__':
-    a = argparse.ArgumentParser(); a.add_argument('file'); a.add_argument('--name'); a.add_argument('--out'); a = a.parse_args(); nm = a.name or Path(a.file).stem; R = analyse(read(a.file)); T = text(R, nm); print(T)
+    a = argparse.ArgumentParser(); a.add_argument('file'); a.add_argument('--name'); a.add_argument('--out'); a.add_argument('--epoch', type=float, help='JD (TDB) for the elements; default: the epoch in the .json, else the middle date'); a = a.parse_args(); nm = a.name or Path(a.file).stem; s = read(a.file)
+    if a.epoch is None and a.file.endswith('.json'): o = json.load(open(a.file))['orbit']; a.epoch = next((float(o[k]) for k in ('epoch_jd_tdb', 'epoch_jd') if k in o), None)
+    if a.epoch: s.ep = a.epoch
+    R = analyse(s); T = text(R, nm); print(T)
     if a.out: o = Path(a.out); o.mkdir(parents=True, exist_ok=True); (o / f'{nm}.md').write_text(T); json.dump(R, open(o / f'{nm}.json', 'w'), indent=1)

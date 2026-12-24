@@ -1,0 +1,6 @@
+tools/results/splits_test2.json 15 of 200 true arcs flagged by version 2; chi-square limit with the same count: chance under 1.2e-06
+  0.5-1 arcsec off, 38 arcs: night test 19, chi-square 33
+  1-2 arcsec off, 27 arcs: night test 22, chi-square 27
+  2-3 arcsec off, 24 arcs: night test 23, chi-square 24
+  3-30.1 arcsec off, 111 arcs: night test 111, chi-square 111
+  flagged true arcs: [('2013 FY27', '2013-02-05 F51'), ('2013 FY27', '2013-02-05 F51'), ('2013 FY27', '2013-07-06 304'), ('2014 EZ51', '2014-07-25 F51'), ('2014 EZ51', '2014-07-25 F51'), ('471143', '2011-03-11 304'), ('471143', '2011-03-11 304'), ('471143', '2011-03-11 304'), ('471143', '2010-04-06 F51'), ('225088', '2013-11-17 F51'), ('225088', '2013-11-17 F51'), ('225088', '2013-11-17 F51'), ('2015 KH162', '2014-04-24 F51'), ('2015 KH162', '2014-04-24 F51'), ('2015 KH162', '2011-07-22 F51')]
