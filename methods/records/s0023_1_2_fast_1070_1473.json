@@ -1,0 +1,1 @@
+{"images": 8, "filters": {"zg": 4, "zr": 4, "zi": 0}, "tracks": 1427, "sn": 3.75, "off_median": 4.06, "off_max": 5.18, "p": 0.8225, "offset": [-8, -6], "r_mag": 22.14, "depth5": 21.83, "dropped": 9, "injected": {"21.5": {"median_sn": 6.7, "found": 0.88}, "22.0": {"median_sn": 4.8, "found": 0.32}}, "nights": 6, "no_answer": []}

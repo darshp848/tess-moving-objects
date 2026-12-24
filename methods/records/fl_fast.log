@@ -1,0 +1,5 @@
+10 fields 91 peaks
+   set 1 S 19 8.3 S 59 7.3 {'prob': 0.143, 'a': 29.152, 'e': 0.717, 'i': 144.616, 'q': 8.261, 'r': 17.572}
+   set 5 S 19 7.2 S 59 7.3 {'prob': 0.005, 'a': 22.289, 'e': 0.427, 'i': 144.05, 'q': 12.776, 'r': 17.894}
+   set 8 S 19 11.2 S 59 7.3 {'prob': 0.126, 'a': 10.581, 'e': 0.305, 'i': 138.201, 'q': 7.349, 'r': 12.751}
+fast over 7.0: 10 sets, pairs fitted per set 484, links 3, per set 0.30. The sets hold both lists, so twice the noise peaks: expected false links in the real lists about 0.07 (a quarter), 95% upper about 0.21; 339 s

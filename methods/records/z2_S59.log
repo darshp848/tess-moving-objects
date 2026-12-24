@@ -1,0 +1,2 @@
+S59 listed 26 no answer [] nights 14 place [85.47015, 43.34711]
+S59 {"images": 18, "filters": {"zg": 7, "zr": 11, "zi": 0}, "tracks": 399, "sn": 9.2, "off_median": 4.51, "off_max": 8.21, "p": 0.0059, "offset": [4, 0], "r_mag": 21.69, "depth5": 22.37, "dropped": 8, "injected": {"21.5": {"median_sn": 11.7, "found": 1.0}, "22.0": {"median_sn": 7.1, "found": 0.08}}}

@@ -1,0 +1,10 @@
+470443|data/s0059_1_4|slow|490|647
+2018 PO175|data/s0059_1_4|slow|139|1650
+2019 BX15|data/s0059_1_4|slow|728|1647
+470443|data/s0073_1_3|slow|1027|749
+2019 BX15|data/s0073_1_3|slow|1353|1650
+19521|data/s0073_1_4|slow|485|121
+2018 RW137|data/s0073_1_4|slow|1171|846
+78799|data/s0073_1_4|slow|1392|667
+2026 XE3|data/s0019_1_1|slow|616.9|1740|results/part-gates/s0019_1_1_slow.json
+613619|data/s0019_1_2|fast|1455|1371|results/part-gates/s0019_1_2.json

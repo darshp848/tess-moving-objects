@@ -1,0 +1,2 @@
+S73 listed 13 no answer [] nights 8 place [90.95981, 41.14389]
+S73 {"images": 11, "filters": {"zg": 5, "zr": 5, "zi": 1}, "tracks": 398, "sn": 6.91, "off_median": 4.01, "off_max": 6.89, "p": 0.0059, "offset": [1, 7], "r_mag": 21.55, "depth5": 21.93, "dropped": 2, "injected": {"21.5": {"median_sn": 7.0, "found": 0.56}, "22.0": {"median_sn": 4.6, "found": 0.0}}}

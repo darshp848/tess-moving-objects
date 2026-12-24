@@ -1,0 +1,12 @@
+normal           n 325 median S/N 19.20 by rate 18.38 18.67 19.48 21.10 | against first: all 1.000+-0.000 by rate 1.000+-0.000 1.000+-0.000 1.000+-0.000 1.000+-0.000 | noise 0.76 0.84 0.89 0.89 beyond 4: 1.6e-4 -4: 4.0e-4 3: 3.7e-3 | 29s
+width 0.85       n 325 median S/N 22.34 by rate 21.53 21.95 22.54 24.17 | against first: all 1.000+-0.000 by rate 1.000+-0.000 1.000+-0.000 1.000+-0.000 1.000+-0.000 | noise 0.76 0.84 0.89 0.90 beyond 4: 1.6e-4 -4: 4.0e-4 3: 3.9e-3 | 35s
+width 1.15       n 325 median S/N 16.59 by rate 15.62 16.12 16.96 18.57 | against first: all 1.000+-0.000 by rate 1.000+-0.000 1.000+-0.000 1.000+-0.000 1.000+-0.000 | noise 0.77 0.85 0.89 0.89 beyond 4: 1.6e-4 -4: 4.0e-4 3: 3.6e-3 | 30s
+width 1.3        n 325 median S/N 14.43 by rate 13.58 13.99 14.76 16.06 | against first: all 1.000+-0.000 by rate 1.000+-0.000 1.000+-0.000 1.000+-0.000 1.000+-0.000 | noise 0.76 0.84 0.89 0.90 beyond 4: 1.6e-4 -4: 3.2e-4 3: 3.5e-3 | 30s
+rotation 0.3 mag n 325 median S/N 19.15 by rate 18.27 18.59 19.49 21.01 | against first: all 1.000+-0.000 by rate 1.000+-0.000 1.000+-0.000 1.000+-0.000 1.000+-0.000 | noise 0.77 0.85 0.89 0.90 beyond 4: 1.6e-4 -4: 4.0e-4 3: 3.5e-3 | 29s
+rotation 0.8 mag n 325 median S/N 19.18 by rate 18.34 18.72 19.49 21.08 | against first: all 1.000+-0.000 by rate 1.000+-0.000 1.000+-0.000 1.000+-0.000 1.000+-0.000 | noise 0.76 0.84 0.89 0.90 beyond 4: 1.6e-4 -4: 4.0e-4 3: 3.7e-3 | 29s
+normal             S/N ratio to normal: median 1.000 +- 0.000   = +0.00 mag
+width 0.85         S/N ratio to normal: median 1.165 +- 0.001   = +0.17 mag
+width 1.15         S/N ratio to normal: median 0.865 +- 0.001   = -0.16 mag
+width 1.3          S/N ratio to normal: median 0.753 +- 0.002   = -0.31 mag
+rotation 0.3 mag   S/N ratio to normal: median 0.996 +- 0.000   = -0.00 mag
+rotation 0.8 mag   S/N ratio to normal: median 1.000 +- 0.000   = -0.00 mag

@@ -1,0 +1,2 @@
+S19 listed 24 no answer [] nights 9 place [66.48467, 47.43415]
+S19 {"images": 22, "filters": {"zg": 12, "zr": 10, "zi": 0}, "tracks": 399, "sn": 5.65, "off_median": 4.39, "off_max": 5.77, "p": 0.0118, "offset": [1, -5], "r_mag": 21.61, "depth5": 21.79, "dropped": 0, "injected": {"21.5": {"median_sn": 6.3, "found": 0.68}, "22.0": {"median_sn": 5.1, "found": 0.16}}}
