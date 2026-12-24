@@ -30,8 +30,17 @@ def order():
         for g in ([sorted({r['group'] for r in S})] if p == 'B' else [[None]])[0]:
             out += [(int(r['sector']), int(r['cam']), int(r['ccd']), p) for r in reversed(S) if g is None or r['group'] == g]
     return out
+def cube(n):
+    d = RUN/'data'/n
+    if not (d/'cube.npy').exists(): d = RUN/'data/small'/n; print('no cube, known check only', n)
+    with open(LOG/f'{n}_known.log', 'w') as L: subprocess.run([sys.executable, 'tools/d/post.py', n, str(d)], cwd=REPO, stdout=L, stderr=subprocess.STDOUT)
+    subprocess.run([sys.executable, '-c', f"from search import field; field.tidy({int(n[1:5])}, {n[6]}, {n[8]})"], cwd=RUN)
+    print(f'{now():%H:%M} checked', n, [l.strip() for l in open(LOG/f'{n}_known.log') if l.startswith('ORBIT')], flush=True)
 f = REPO/'CLAIMS-D.csv'
 if not f.exists(): f.write_text('sector,cam,ccd,part,claimed_utc\n')
+while subprocess.run('pgrep -f "search.field [0-9]"', shell=True, capture_output=True).returncode == 0: time.sleep(3)      # let a running field finish
+if 'rebuild' in sys.argv:
+    subprocess.run(['bash', str(REPO/'tools/d/rebuild.sh')]); print(f'{now():%H:%M} rebuild ended', flush=True)
 mine = {tuple(map(int, l.split(',')[:3])) for l in f.read_text().splitlines()[1:]}; fail = 0
 (REPO/'results/part-d').mkdir(parents=True, exist_ok=True)
 for s, c, d, p in order():
@@ -48,7 +57,7 @@ for s, c, d, p in order():
         if k in claims(): print('claimed by both at the same time, B keeps it:', n, flush=True); continue
     print(f'{now():%H:%M} start', n, flush=True); t0 = time.time()
     for tr in range(2):
-        with open(LOG/f'{n}.log', 'a') as L: r = subprocess.run([sys.executable, '-u', '-m', 'search.field', str(s), str(c), str(d), 'd'], cwd=RUN, stdout=L, stderr=subprocess.STDOUT)
+        with open(LOG/f'{n}.log', 'a') as L: r = subprocess.run([sys.executable, '-u', '-m', 'search.field', str(s), str(c), str(d), 'd', 'keep'], cwd=RUN, stdout=L, stderr=subprocess.STDOUT)
         if r.returncode == 0: break
     R = sorted((RUN/'results/part-d').glob(n+'*'))
     for q in R:
@@ -59,6 +68,5 @@ for s, c, d, p in order():
         if fail >= 3: print('three failures in a row, stopping'); break
         continue
     fail = 0; print(f'{now():%H:%M} done', n, f'{(time.time()-t0)/60:.1f} min', [l for l in open(LOG/f'{n}.log') if l.startswith('FIELD')], flush=True)
-    push(f'Worker D: field {n}')
-    subprocess.Popen(f'for m in "" _slow; do NUMBA_NUM_THREADS=1 {sys.executable} -W ignore tools/d/field_check.py /home/user/data results/part-d/{n}$m.json {RUN}/data/small/{n} 7.5; done > {LOG}/{n}_known.log 2>&1', shell=True, cwd=REPO)
+    push(f'Worker D: field {n}'); cube(n)
 print('END')
