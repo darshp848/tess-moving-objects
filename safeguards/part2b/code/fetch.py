@@ -1,18 +1,20 @@
 """python fetch.py NAME ...   image list (IRSA) and raw cutouts of difference image and PSF. 4 requests at a time, resumable."""
 from common import *
 import requests
-tl = threading.local(); t0 = time.time(); say = lambda *a: print(f'{time.time() - t0:6.0f}s', *a, flush=True)
+TRY = [6]; tl = threading.local(); ST = []; t0 = time.time(); say = lambda *a: print(f'{time.time() - t0:6.0f}s', *a, flush=True)
 
 
 def get(url, params=None, tries=40):
     for k in range(tries):
         if not hasattr(tl, 's'): tl.s = requests.Session()
+        q = time.time()
         try:
-            r = tl.s.get(url, params=params, timeout=(8, 60), headers=UA)
+            r = tl.s.get(url, params=params, timeout=(6, 12 if 'data' in url else 45), headers=UA)
             if r.status_code == 404: return None
-            if r.ok and len(r.content) > 100: return r.content
-        except requests.RequestException: tl.s = requests.Session()
-        time.sleep(min(1 + k, 8))
+            if r.ok and len(r.content) > 100: ST.append((time.time() - q, 'ok')); return r.content
+            ST.append((time.time() - q, r.status_code))
+        except requests.RequestException as e: ST.append((time.time() - q, type(e).__name__)); tl.s = requests.Session()
+        time.sleep(min(.5 + k / 2, 4))
     raise RuntimeError('no answer')
 
 
@@ -43,19 +45,20 @@ def raw(name, r):
     c = Path(DL + f"raw/{name}_{r['image']}.npz")
     if c.exists(): return 0
     m = r['image'][:-len('_sciimg.fits')]; d = m[4:]; b = f'https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/{d[:4]}/{d[4:8]}/{d[8:14]}/{m}'
-    try: x = get(b + '_scimrefdiffimg.fits.fz', dict(center=f"{r['ra']:.6f},{r['dec']:.6f}", size=f"{2 * OBJ[name]['half'] + 30}arcsec", gzip='false')); y = get(b + '_diffimgpsf.fits') if x else None
+    try: x = get(b + '_scimrefdiffimg.fits.fz', dict(center=f"{r['ra']:.6f},{r['dec']:.6f}", size=f"{2 * OBJ[name]['half'] + 30}arcsec", gzip='false'), TRY[0]); y = get(b + '_diffimgpsf.fits', None, TRY[0]) if x else None
     except RuntimeError: return 2
     t = str(c) + f'.{os.getpid()}.npz'; np.savez(t, ok=bool(x and y), diff=np.frombuffer(x or b'0', 'u1'), psf=np.frombuffer(y or b'0', 'u1')); os.replace(t, c); return 1
 
 
 if __name__ == '__main__':
-    for name in sys.argv[1:]:
-        L = listing(name)['rows']
-        for go in range(3):
-            with cf.ThreadPoolExecutor(4) as p:
-                n = [0, 0, 0]
-                for i, k in enumerate(p.map(lambda r: raw(name, r), L)):
-                    n[k] += 1
-                    if i % 25 == 24: say(name, 'cutouts', i + 1, '/', len(L), 'had, new, failed', n)
-            if not n[2]: break
-        say(name, 'finished; failed', n[2])
+    for TRY[0], names in ((5, sys.argv[1:]), (12, sys.argv[1:]), (12, sys.argv[1:])):      # first every object once, then the ones that gave no answer
+        for name in names:
+            L = listing(name)['rows']
+            for go in range(1):
+                with cf.ThreadPoolExecutor(4) as p:
+                    n = [0, 0, 0]
+                    for i, k in enumerate(p.map(lambda r: raw(name, r), L)):
+                        n[k] += 1
+                        if i % 25 == 24: say(name, 'cutouts', i + 1, '/', len(L), 'had, new, failed', n, {k: (len(v), round(float(np.mean(v)), 1)) for k in {b for _, b in ST} if (v := [a for a, b in ST if b == k])}); ST.clear()
+                if not n[2]: break
+            say(name, 'finished; failed', n[2])
