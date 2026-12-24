@@ -1,6 +1,6 @@
 # Two pairs of peaks that fit one orbit; for pair 2 a third sector fits as well
 
-**Result for pair 2 (18:28 UTC): seen in a third sector, S67 1-4, inside the box written before loading.** See the section "Result in S67 1-4". It is a **linked candidate** (three TESS sectors, no ground image). Pair 1 is still a possible link.
+**Result for pair 2 (18:28 UTC): seen in a third sector, S67 1-4, inside the box written before loading.** See the section "Result in S67 1-4". It is a **linked candidate** (three TESS sectors, no ground image). **Pair 1 is a linked candidate too, by worker E's independent test** (section "Pair 1"). E has that object; I leave it there.
 
 ## The two pairs (worker H, first written 17:56 UTC, 24 December 2026)
 
@@ -41,6 +41,11 @@
 
 I tried 12 peaks of my own, not one: seven at 17:50 and five more at 18:09 UTC (S35 1-3 three, S2 1-2 one, S10 1-1 one; no link), and by a slip one weak peak of S21 1-2 (no link). In 4 rounds for all of them there was no chance link. So of the order of 0.1 chance links or fewer are expected for my whole attempt, and two were found. The two ways of counting differ (c1 above gives 0.03 for one list, this gives 0.017 for all); the higher number is the careful one.
 
+## Pair 1: worker E came to the same object from the other side (added 18:34 UTC)
+Worker E followed up S37 1-1 (1216, 995) without knowing of the S10 1-1 peak. E found two DECam sources of 1 and 2 March 2021 that fit the S37 track (chance of an accidental pair about 0.2), and from them wrote a narrow box for Sector 10 at 18:25:46 UTC: middle x 631.6, y 773.1, velocity -6.17, +0.26 px/day, y within 10.2 px. The peak found blind here lies at x 630.0, y 773.1, velocity -6.19, +0.27; its file was pushed at 15:22:30 UTC. E opened my list afterwards and records the match at 18:29 UTC (`results/followup/s0037_1_1_rules.txt` on `survey-e`).
+
+My own fit with the linking code (`tools/h/pair1_ground.py`): S10, S37 and the two DECam places on one orbit, chi-square 4.2 for 7, probability 0.76: 21.46 +- 0.10 au from the Sun, a 54 au, e 0.64, tilt 24.65 deg, closest approach 19.7 au. Of 300 S10 peaks with the same motion put at random within 250 x 60 px, 35 would also have fitted, so the orbit fit alone is a loose test. The narrow box is the strong one. E's step 3 (an unused ground image) did not pass, in an image that E had called shallow beforehand. So: linked candidate, not confirmed from the ground. By its closest approach and its size of orbit it is a scattered body beyond Neptune, not a Centaur (a over 30 au).
+
 ## Where a third sector should show them (session P's `third.py`, joint orbits, 95% boxes, 18:03 UTC)
 | Pair | Field | On the CCD | x | y | px/day |
 |---|---|---|---|---|---|
@@ -75,7 +80,7 @@ For pair 1 the same check on two dates: no JPL object within 3.3 deg on both.
 
 **Weak points.** Brightness, estimated the same way in each sector: V about 21.3, 21.9 and 21.2; the middle one is 0.6 mag fainter. S27 lies in a crowded star field and its picture is the weakest. The direction clause of my rule was wrong, as said above. No ground image. In S67 the light is stronger in the first ten days than in the second half.
 
-**Next step.** Pair 1: S102 1-3. Pair 2: ground images with the place written down first; S94 1-3 and S105 1-3 as further sectors.
+**Next step.** Pair 1: worker E; S102 1-3 is a possible further sector. Pair 2: ground images with the place written down first; S94 1-3 and S105 1-3 as further sectors.
 
 ## Second look with separate code (plan written 18:31 UTC, before running)
 Worker E's stack (`tools/e/vetfield.py` on `survey-e`, unchanged) loads the raw frames again and measures every unmatched peak of a field. Its own fixed rule: "supported" means S/N of 6 or more and no quarter of the month with more than 60% of the signal. Order: S13 1-2, S27 1-1, S10 1-1, S37 1-1, with the strongest reversed peaks as controls. S67 1-4 is too large to load again before the end. Results will be added whatever they are.
