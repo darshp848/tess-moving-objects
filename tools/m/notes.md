@@ -113,7 +113,7 @@ Session K's table led to this. The comparison uses the elements and CCDs of Han 
 
 | My pair | My orbit | Reported | CCDs in the paper | CCDs that my orbit predicts |
 |---|---|---|---|---|
-| S1 1-2 slow (81, 1340) z 16.0 + S28 1-1 slow (1947, 1299) z 12.4 | a 42.0 +- 1.6, e 0.05 +- 0.09, i 22.69, node 62.4, r 42.4 | **TESS TNO-4**: a 41.47, e 0.018, i 22.71, r 42.2. Probably also GCT0112 of SkyDex (a 41.8, i 22.57, node 61.5) | S1 1-2, S28 1-1, S68 1-2, S95 1-2 | S68 1-2, S95 1-2 (100% each) |
+| S1 1-2 slow (81, 1340) z 16.0 + S28 1-1 slow (1947, 1299) z 12.4 | a 42.0 +- 1.6, e 0.05 +- 0.09, i 22.69, node 62.4, r 42.4 | **TESS TNO-4**: a 41.47, e 0.018, i 22.71, r 42.2. GCT0112 of SkyDex has a similar orbit, but a review noted on the lead's list puts it over 116 deg away on that orbit; I had written "probably the same" | S1 1-2, S28 1-1, S68 1-2, S95 1-2 | S68 1-2, S95 1-2 (100% each) |
 | C: S1 1-2 slow (1612, 1786) z 7.8 + S28 1-2 slow (2039, 1543) z 7.5 | a 41 +- 2, e 0.41 +- 0.04, i 21.67, node 86.95, r 24.8 | **TESS TNO-11**: a 39.01, e 0.364, i 21.64, r 24.9 to 25.1. Same elements as GCT0331 of SkyDex (node 86.86) | S69 1-1, S96 1-2, S107 1-3 | S69 1-1, S96 1-2, S107 1-3 (100% each) |
 
 **These are recoveries. The credit belongs to Han et al. and to the makers of the SkyDex list.** The paper prints no positions, so the match rests on elements, distance and CCDs; all of them agree. The boxes below were written without knowing this. Pairs A and B, S9 with S36, the S1 1-2 fast peak z 33 and the S28 1-1 slow peak z 18 match no entry of that paper by tilt, distance and CCD.
@@ -190,8 +190,8 @@ Test in a third sector. Rule: a forward slow peak of z 6.5 or more in this box w
 | S34 1-3 fast | 286.4, 1828.9 | 8.1 | Clean point, steady growth, 15.4 px/day, V about 22.6. z below 8.5 at this speed: the asteroid-crossing warning applies (the crossing test gives 0.6 of z). RA 135.6025 Dec 0.0384 at BTJD 2241.414. One sector: a peak |
 | S34 1-3 fast | 1074.7, 8.7 | 9.1 | Star residue at the CCD's edge, two parts give all of it: drop |
 | S34 1-3 fast | 101.7, 1446.0 | 7.5 | Smeared, residue beside it in part 5: drop |
-| S27 1-4 slow | 819.6, 1979.6 | 12.5 | Inside the box the linking desk wrote before the field was loaded, for S13 1-3 (869, 1928). That object is **probably Candidate-1 of Han et al. 2026** (`NOTE-FOR-G.md` on `fable-followup-2`): not our find. Point-like, steady growth |
-| S27 1-4 slow | 740.1, 1969.5 | 10.6 | On the ground orbit of the second S13 1-3 object, says session P. That object **is TNO-9 of Han et al. 2026**: a recovery |
+| S27 1-4 slow | 819.6, 1979.6 | 12.5 | **TNO-9 of Han et al. 2026**, second sector of the S13 1-3 object (995, 1995): a recovery (chi2 4.7 for 3). Point-like, steady growth. Corrected 18:35 UTC: I had it swapped with the next row |
+| S27 1-4 slow | 740.1, 1969.5 | 10.6 | **Probably Candidate-1 of Han et al. 2026**, second sector of the S13 1-3 object (869, 1928) (chi2 1.2 for 3): not our find. The other way round the fits fail (chi2 366 and 236) |
 | S27 1-4 fast | 80.4, 1173.7 | 13.7 | **Probably a streak along the detector columns, not an object**: `results/part-b/s0027_1_4_x80_y1174.md` |
 | S27 1-4 fast | 262.3, 326.7 | 8.3 | Smeared star residue: drop |
 | S27 1-4 fast | 386.0, 51.5 | 7.8 | 15.7 px/day, z below 8.5: the asteroid-crossing warning in `ALERT-FABLE.md` applies |

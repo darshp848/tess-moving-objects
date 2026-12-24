@@ -3,27 +3,27 @@ s0027_1_4,fast,262,smeared star residue: drop,drop
 s0027_1_4,fast,386,above 14 px/day and z below 8.5: may be lifted by crossing asteroids (`ALERT-FABLE.md`),open
 s0027_1_4,fast,1897,"at the threshold, uneven segments: probably chance",drop
 s0027_1_4,fast,1898,"at the threshold, uneven segments: probably chance",drop
-s0027_1_4,slow,820,"probably Candidate-1 of Han et al. 2026, second sector of the S13 1-3 object (869, 1928): not our find",known
-s0027_1_4,slow,740,"TNO-9 of Han et al. 2026, second sector of the S13 1-3 object (995, 1995): a recovery",known
+s0027_1_4,slow,820,"**TESS TNO-9 (Han et al. 2026)**, second sector of the S13 1-3 object (995, 1995): a recovery",known
+s0027_1_4,slow,740,"probably Candidate-1 of Han et al. 2026, second sector of the S13 1-3 object (869, 1928): not our find",known
 s0017_1_2,fast,423,an asteroid trail in part 5 gives most of the S/N: drop,drop
 s0008_1_1,fast,1863,"**unmatched, clean point source, steady growth; no known asteroid crosses its path.** One sector",open
 s0034_1_3,slow,1133,"**is 2026 GZ20** (7-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
 s0034_1_3,fast,1343,"**is 2026 EH139** (97-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
 s0034_1_3,slow,1343,"**is 2026 EH139** (97-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
-s0034_1_3,fast,286,"clean point source, steady growth; above 14 px/day and z below 8.5, so the asteroid warning applies",open
+s0034_1_3,fast,286,"**A17 (session P's N2), linked candidate**, with S6 1-2 fast (203, 1339) z 8.5: see the lead's list. Clean point source, steady growth",open
 s0034_1_3,fast,1075,star residue at the CCD's edge: drop,drop
 s0034_1_3,fast,102,"smeared, star residue: drop",drop
-s0036_1_2,fast,887,"**unmatched, clean point source, steady growth; in the box written beforehand for S9 1-3 fast (1667, 1818) z 8.4.** One bound orbit fits both peaks (chi2 0.36, r 15.8 au, a 20.6, e 0.35, i 45.9): session P calls it a "possible link"",open
+s0036_1_2,fast,887,"**A16 (session P's N3), linked candidate in three sectors**, with S9 1-3 fast (1667, 1818) z 8.4 and S64 2-4 fast (1791, 829) z 13.9: r 15.8 au, a 20.7, e 0.35, i 45.9. Found here in the box written beforehand",open
 s0036_1_2,slow,274,"**is 2026 GR20** (10-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
 s0001_1_1,fast,1540,"**unmatched, clean point source, even growth, no asteroid on the path.** One sector",open
 s0001_1_1,fast,810,bright asteroid trail in parts 1 and 2: drop,drop
 s0001_1_1,fast,818,two asteroid trails: drop,drop
-s0018_1_2,fast,170,"**unmatched, point-like, seen in both orbits**; a faint star on the path. One sector",open
-s0018_1_2,fast,171,"**unmatched, point-like, seen in both orbits**; a faint star on the path. One sector",open
+s0018_1_2,fast,170,"**is comet 167P/CINEOS** (session K, 0.6 px; I checked with JPL: within 8 arcsec, V 22.2). I first had it as unmatched",known
+s0018_1_2,fast,171,"**is comet 167P/CINEOS** (session K, 0.6 px; I checked with JPL: within 8 arcsec, V 22.2). I first had it as unmatched",known
 s0018_1_2,fast,478,"unmatched, point-like; an asteroid trail in part 5 gives about 1 of z. One sector",open
 s0009_1_2,fast,545,"unmatched, point-like; above 14 px/day and z below 8.5, and (880) Herba crosses its path: weak. One sector",open
 s0009_1_2,fast,1602,"smeared star residue, odd and even bins differ: drop",drop
-s0013_1_2,slow,73,"**unmatched, clean point source, both orbits, V about 22.0.** Published lists of others not checked yet. One sector",open
+s0013_1_2,slow,73,"**A31, linked candidate** in S13, S27 (z 7.7) and S67 (worker H's pair; third sector in a box written before): see the lead's list. Clean point source, both orbits, V about 22.0. No ground image",open
 s0013_1_2,fast,978,"**is 2025 NJ560** (36-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
 s0013_1_2,slow,363,"at the CCD's edge, smeared background: drop",drop
 s0001_1_2,slow,682,"**unmatched so far; a faint one-sided streak moves with it: comet or instrument, not decided.** One sector",open
@@ -31,13 +31,13 @@ s0001_1_2,fast,682,"same source as in the slow range (682, 604)",open
 s0001_1_2,fast,683,"same source as in the slow range (682, 604)",open
 s0001_1_2,slow,1691,"straylight edge, two parts only: drop",drop
 s0028_1_1,slow,47,"straylight around it, at the threshold. One sector",open
-s0028_1_1,fast,1127,"asteroid streaks in two parts",drop
-s0028_1_1,fast,1128,"asteroid streaks in two parts",drop
+s0028_1_1,fast,1127,asteroid streaks in two parts,drop
+s0028_1_1,fast,1128,asteroid streaks in two parts,drop
 s0028_1_1,fast,691,"bright blobs in two parts, no steady source",drop
 s0028_1_1,fast,692,"bright blobs in two parts, no steady source",drop
-s0028_1_1,fast,922,"asteroid trail gives about 1.2 of the z; weak",open
-s0001_1_2,slow,81,"**TESS TNO-4 (Han et al. 2026)**, probably GCT0112 of SkyDex; second sector S28 1-1 (1947, 1299)",known
-s0028_1_1,slow,1947,"**TESS TNO-4 (Han et al. 2026)**, probably GCT0112 of SkyDex; found in the box written for S1 1-2 (81, 1340)",known
+s0028_1_1,fast,922,asteroid trail gives about 1.2 of the z; weak,open
+s0001_1_2,slow,81,"**TESS TNO-4 (Han et al. 2026)**; second sector S28 1-1 (1947, 1299)",known
+s0028_1_1,slow,1947,"**TESS TNO-4 (Han et al. 2026)**; found in the box written for S1 1-2 (81, 1340)",known
 s0001_1_2,slow,1611,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; second sector S28 1-2 (2039, 1543)",known
 s0001_1_2,slow,1612,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; second sector S28 1-2 (2039, 1543)",known
 s0028_1_2,slow,2039,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; found in the box written for S1 1-2 (1612, 1786)",known
@@ -45,23 +45,23 @@ s0001_1_2,fast,848,"most of the signal after BTJD 1345; 81% of its orbits fall o
 s0068_1_2,slow,664,"TESS TNO-4 (Han et al. 2026), 4 px from the place written before",known
 s0068_1_2,slow,665,"TESS TNO-4 (Han et al. 2026), 4 px from the place written before",known
 s0068_1_2,slow,1076,"unmatched, clean; no partner in S28 1-2 where all of its bound orbits fall",open
-s0068_1_2,fast,1042,"most of the signal from a few days with bright blobs",drop
-s0068_1_2,fast,416,"asteroid streaks and a jump in the last days",drop
-s0001_1_2,fast,90,"**unmatched, V about 20.1; one orbit fits it and worker B's S29 1-1 fast (875, -1) z 30.2** (12.2 au, a 25.0, e 0.52, i 27.8). Link found after a look; worker B tests it in S97",open
-s0028_1_2,fast,127,"**linked candidate A in three sectors** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object; not seen from the ground",open
-s0001_1_1,fast,1338,"**linked candidate A in three sectors** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object; not seen from the ground",open
-s0001_1_1,fast,1339,"**linked candidate A in three sectors** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object; not seen from the ground",open
-s0069_1_4,fast,1066,"**linked candidate A in three sectors** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object; not seen from the ground",open
-s0069_1_4,fast,1426,"asteroid streaks through the source",drop
-s0069_1_4,fast,349,"point-like but a streak early in the sector lifts it; above 14 px/day: weak",open
-s0069_1_4,slow,588,"unmatched, clean point source. One sector",open
-s0069_1_4,slow,379,"unmatched, odd 5.6 and even 3.2. One sector",open
-s0028_1_1,slow,526,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0028_1_1,slow,527,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0068_1_2,slow,629,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0068_1_2,slow,630,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0096_1_1,slow,651,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0096_1_1,fast,1905,"at the threshold; reversed peaks reach 7.25 here. One sector",open
+s0068_1_2,fast,1042,most of the signal from a few days with bright blobs,drop
+s0068_1_2,fast,416,asteroid streaks and a jump in the last days,drop
+s0001_1_2,fast,90,"**A20, linked candidate**: one orbit fits it and worker B's S29 1-1 fast (875, -1) z 30.2 (12.2 au, a 25.0, e 0.52, i 27.8). Link found after a look; worker B's test in S97 was neither pass nor fail",open
+s0028_1_2,fast,127,"**A24, linked candidate in three sectors, confirmed from the ground** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object",open
+s0001_1_1,fast,1338,"**A24, linked candidate in three sectors, confirmed from the ground** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object",open
+s0001_1_1,fast,1339,"**A24, linked candidate in three sectors, confirmed from the ground** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object",open
+s0069_1_4,fast,1066,"**A24, linked candidate in three sectors, confirmed from the ground** (S1 1-1 (1338, 471), S28 1-2 (127, 1046), S69 1-4 (1066, 1675)): 18.4 au, a 22.3, e 0.33, i 30.1; no known object",open
+s0069_1_4,fast,1426,asteroid streaks through the source,drop
+s0069_1_4,fast,349,point-like but a streak early in the sector lifts it; above 14 px/day: weak,open
+s0069_1_4,slow,588,"unmatched, clean point source; weak idea 2025 VE39 (8-day arc, session K). One sector",open
+s0069_1_4,slow,379,"unmatched, odd 5.6 and even 3.2; weak idea GCT0346 of SkyDex (session K). One sector",open
+s0028_1_1,slow,526,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0028_1_1,slow,527,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0068_1_2,slow,629,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0068_1_2,slow,630,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0096_1_1,slow,651,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0096_1_1,fast,1905,at the threshold; reversed peaks reach 7.25 here. One sector,open
 s0095_1_2,slow,1748,"TNO-4 of Han et al. 2026, fourth sector, in the box written before",known
 s0095_1_2,slow,1749,"TNO-4 of Han et al. 2026, fourth sector, in the box written before",known
 s0095_1_2,fast,145,"unmatched, clean and steady point source, leaves the CCD at x = 0; 15 px/day. One sector",open
