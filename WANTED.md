@@ -15,12 +15,18 @@ Any other public DECam exposure of 60 s or more that holds the place of its date
 ## For the Sector 2 object (`results/followup/s2peak.md`), added 14:55 UTC
 Same conditions: only the chip that holds the place, calibrated, with header; please do not look for the object in the pixels. The rule is written into `results/followup/s2peak_rules.txt` before the files are opened here.
 
-| Priority | Image | UTC start | Band, s | RA, Dec (deg, J2000) |
-|---|---|---|---|---|
-| 1 | DECam c4d_191008_042805 | 2019-10-08 04:28 | i 90 | 10.87432, -7.13939 |
-| 1 | DECam c4d_191009_030209 | 2019-10-09 03:02 | i 90 | 10.78873, -7.16260 |
+**Withdrawn 24 December, 15:10 UTC:** DECam c4d_191008_042805 and c4d_191009_030209. They do not hold the place (2.8 and 1.5 deg away). My mistake, an old list.
 
-**Whole chips please, not cutouts** (asteroid control and star tie need the area), with the original headers (MJD-OBS, EXPTIME, WCS) and the data quality map ("ood") if there is one.
+| Priority | Image | UTC start | Band, s | RA, Dec at mid-exposure (deg, J2000) | 1 sigma (arcsec) | How to get it |
+|---|---|---|---|---|---|---|
+| 1 | Subaru HSC (SSP-Wide) HSCA23755000, HSCA23755800, HSCA23756400 | 2020-11-19 11:20, 11:31, 11:40 | r2 150 each | 26.62796 +4.19482; 26.62743 +4.19478; 26.62695 +4.19473 | 2.3 x 0.7 | account or data request: **needs the owner's yes** |
+| 2 | Subaru HSC HSCA24000200 | 2020-12-11 10:44 | g 150 | 25.40636 +4.24276 | 2.6 x 0.7 | **needs the owner's yes** |
+| 2 | Subaru HSC HSCA23138200 | 2020-10-18 14:37 | i2 200 | 29.43746 +4.70813 | 1.7 x 0.7 | **needs the owner's yes** |
+| 2 | Subaru HSC HSCA29257400, HSCA29270000 (program hsc05162; may still be private) | 2022-10-29 09:36, 14:42 | r2 250, 200 | 67.24736 +23.92954; 67.23066 +23.93020 | 5.5 x 1.3 | **needs the owner's yes** |
+| 2 | INT WFC runs 201910220147976301 to 201910220147976901, seven files | 2019-10-23 01:12 to 01:22 | r 71 each | 9.56688 -7.43075 (moves -12.3, -2.0 arcsec/h) | 1.4 x 0.5 | data request form at the ING archive in Cambridge: **needs the owner's yes** |
+| 3 | DECam c4d_130505_073310, 073454, 073640, 073824 (ooi_r) | 2013-05-05 07:33 to 07:38 | r 75 each | 260.32536 -28.10813 | 42 x 1.5 | NOIRLab archive, public |
+
+The three November 2020 HSC images are the best: one night, 20 minutes apart, S/N over 100 for a point of r 22.5. The rule for any of these is written before the files are opened here.
 
 Any other public DECam exposure of 60 s or more that holds the object on another date would help: 2018-09-06 near 353.26, -17.75 (about 0.05 deg/day); ask for the place of other dates.
 
