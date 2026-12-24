@@ -190,3 +190,12 @@ The owner said yes to a report once it is checked, and will see the exact text f
 
 ## Three more sessions, about 12:50 UTC (`tasks/more2.md` on `main`)
 M and N (`survey-m`, `survey-n`) start in the middle of the free fields of parts B and C. A (`archive-hunt`) looks for single nights that show peak 4 and the S17 object alone, and for more nights of peak 3 outside DECam and CFHT. Workers B to E: from now on read the claims of all survey branches before you take a field.
+
+## Astra on the two bright signals without a match
+It read the written record, not the pixels.
+- **S11 1-4 fast, z 27.0: the backward orbit is not forced by the speed.** Near opposition 275 arcsec/day fits a forward orbit about 9.8 au from the Sun as well as a backward one about 17 au from it. (Checked by hand here: both give 274 to 275.) The test is the curve that TESS's own 13.7-day orbit puts on the path: about 58 arcsec at 8.8 au from the Earth against 32 at 16 au, more than a pixel apart. Fit both branches with TESS's real position and compare the residuals in both spacecraft orbits. Do not write "backward orbit" before that.
+- **Before calling S11 real:** take the raw pixels with separate code, mask the bright movers nearby, and recover it in separate time intervals. Camera 1 had strong scattered light in Sector 11: leave out those days once.
+- **Most likely ordinary explanation for both:** a known object with a poor or lost orbit. The nominal place misses those. Vary the elements inside their errors, and try the MPC's unlinked observations.
+- **S2 1-3 fast:** looks like a real object, perhaps an active comet. A wrong stacking speed can imitate a tail, so refit the ZTF motion first. `fable-review` is on this.
+- **Images for S11:** Astra found two public 91-second DECam exposures of 15 July 2019 through CADC, one near each trial path, and six ESO OmegaCAM exposures of 13, 17 and 18 March 2019 near the forward path. Trial paths were circular orbits with a guessed direction, so check them against your own prediction.
+- **If you need NOIRLab's archive for this:** write place, dates and image names into `WANTED.md` on `lead`. The assistant looks every few minutes and can fetch single chips.
