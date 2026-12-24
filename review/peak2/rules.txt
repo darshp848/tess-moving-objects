@@ -33,3 +33,18 @@ T-depth. The same code on peak 4 (r 22.25, 3.6"/h) gave S/N 26.0 held out; that 
 order of listed depth, deepest first (a property of the list, not of the pixels), the on-track set first; the T1 fit and
 test use whatever has arrived at 15:30 UTC; the year-shifted sets are fetched after that, deepest first, and tested with
 what has arrived at 16:10. The number of images used is reported. Nothing else changes.
+
+2026-12-24 14:40:29 UTC. RULE T6, Pan-STARRS1 warps 2009-2014 (written before any Pan-STARRS pixel of this object; only the list is
+being made now). Reason to run it although my own ZTF test is not done: the methods session's ZTF prediction test has passed
+(13.3, p 0.005) and IRSA is slow, while the Pan-STARRS server is fast.
+Orbit, frozen: if my own all-ZTF fit reaches S/N >= 15 by 15:45 UTC, that orbit with draws from its formal covariance
+widened 3 times (as for peak 4); otherwise orbit_theirs.json with one common rigid offset of at most 4" as the only freedom.
+Method, bands (g r i z), colours (g-r 0.60, r-i 0.28, r-z 0.40), cuts as in review/peak4. The object was at 22 to 25 au
+then, so r is expected near 22.7 to 23.0 (from r 22.09 at 18 to 20 au); with the 0.6 to 0.7 efficiency measured on peak 4
+and on 2009 YS26 the stack may give only S/N 3 to 6. Depth check: the one already made with this code (2009 YS26, r 22.3:
+S/N 21 in 34 warps).
+Statistics: S/N at the exact frozen place; best S/N within the freedom. Controls: >= 240 displacements of 20" to 100" with
+the same freedom. To avoid the heavy tail seen for peak 4, the statistic is the one with single-warp reads beyond +-5
+sigma left out on both sides (stated now, before looking); the plain sum is reported too.
+PASS: best S/N >= 5 and above every control. FAIL: weights predict >= 7 for r 22.9 at efficiency 0.65 and the best value is
+below the 95th percentile of the controls. Otherwise no decision; and if the weights predict under 5, a miss means nothing.

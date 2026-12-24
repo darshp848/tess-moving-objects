@@ -26,8 +26,8 @@ def table(R):
     return o
 
 
-def mask(d, sec, cam, ccd, tag='_mask'):
-    F = stack.Field(d, MODE); t = F.t; O = A.objects(sec, cam, ccd); ob = [o for o in O['obj'] if o['V'] < RADII[-1][0] and o['rate'] > 18.5]
+def mask(d, sec, cam, ccd, tag='_mask', vmin=-99.):
+    F = stack.Field(d, MODE); t = F.t; O = A.objects(sec, cam, ccd); ob = [o for o in O['obj'] if vmin <= o['V'] < RADII[-1][0] and o['rate'] > 18.5]
     X, Y, ts = O['X'], O['Y'], O['t']; grp = []; lo = -99
     for v, rad in RADII:
         j = np.array([o['j'] for o in ob if lo <= o['V'] < v], int); lo = v; m = int(np.ceil(rad)); dy, dx = np.mgrid[-m:m + 1, -m:m + 1]; k = dx ** 2 + dy ** 2 <= rad * rad; grp.append((j, dx[k], dy[k]))
@@ -60,6 +60,13 @@ def main(sec, cam, ccd, nsh=2):
         stack.run(d, MODE, tag='_mask', procs=P); r = table(report.summary(d, MODE, tag='_mask', zmin=6.0)); r['mask'] = m; res['after'] = r; save()
         for q in d.glob('*_fast_mask*'): q.unlink()
     print(f'{time.time()-t0:.0f}s AFTER', {n: {k: v for k, v in res['after'][n].items() if k in ('6.5', '7.5')} for n in ('fwd', 'rev')}, res['after']['mask'], flush=True)
+    # added after the first result (post hoc, not in mask_rule.txt): mask only the asteroids of V 15 to 21.5 and leave the bright
+    # ones as search/clean.py has them, because the large holes around bright asteroids switch off the local-S/N scaling there
+    if 'after_faint_only' not in res and 'faint' in sys.argv:
+        m = mask(d, sec, cam, ccd, tag='_mfaint', vmin=15.); print(f'{time.time()-t0:.0f}s masked faint only', m, flush=True)
+        stack.run(d, MODE, tag='_mfaint', procs=P); r = table(report.summary(d, MODE, tag='_mfaint', zmin=6.0)); r['mask'] = m; res['after_faint_only'] = r; save()
+        for q in d.glob('*_fast_mfaint*'): q.unlink()
+        print(f'{time.time()-t0:.0f}s AFTER faint only', {n: {k: v for k, v in r[n].items() if k in ('6.5', '7.5')} for n in ('fwd', 'rev')}, flush=True)
     for s in range(1, nsh + 1):
         key = f'shuffle {s}'; tag = f'_sh{s}'
         if key in res: continue
@@ -69,4 +76,4 @@ def main(sec, cam, ccd, nsh=2):
     print('done', flush=True)
 
 
-if __name__ == '__main__': main(*map(int, sys.argv[1:]))
+if __name__ == '__main__': main(*[int(a) for a in sys.argv[1:] if a.isdigit()])
