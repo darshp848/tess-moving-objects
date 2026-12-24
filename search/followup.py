@@ -162,11 +162,18 @@ def legacy_list(C, maxlen=6., step=10., span=1500, log=print):
 
 
 # ------------------------------------------------------------------ ZTF stack
-def ztf_stack(C, rows, REG=10, INN=140, inject=(), nmax=90, seed=9, log=print):
+def ztf_stack(C, rows, REG=10, INN=140, inject=(), nmax=90, seed=9, log=print, night=4, clip=None):
     """Matched-filter stack of difference images along every allowed orbit. Images are dropped when their noise scale is off
     (0.6 to 1.6 of the expected one; nearly blank cutouts gave a false p of 0.006 on peak 3) and no image may carry more
     than 15% of the weight. The control is the same search at 168 places nearby."""
     import ztf_stack as Z
+    # at most `night` images per night and filter, deepest first: some fields have a night with 165 repeat exposures, where star
+    # residues stay in place and the 90 deepest images all came from that night (2018 RW137: wrong place at S/N 31)
+    k, q = {}, []
+    for r in sorted(rows, key=lambda r: -r['maglim']):
+        n = (int(r['mjd']), r['filt']); k[n] = k.get(n, 0) + 1
+        if k[n] <= night: q.append(r)
+    rows = sorted(q, key=lambda r: r['mjd'])
     if len(rows) > nmax: rows = sorted(sorted(rows, key=lambda r: -r['maglim'])[:nmax], key=lambda r: r['mjd'])
     z = []
     for r in rows:
@@ -185,7 +192,9 @@ def ztf_stack(C, rows, REG=10, INN=140, inject=(), nmax=90, seed=9, log=print):
             if g.mean() < .3: why.append('mostly blank'); continue
             n = 1.48 * np.median(np.abs(s[g]))
             if not .6 < n < 1.6: why.append(f'noise scale {n:.2f}'); continue
-            m = np.abs(s) > 8 * n; psi.append(np.where(m, 0, a / n**2).astype('f4')); phi.append(np.where(m, 0, b / n**2).astype('f4')); ok.append(r)
+            m = np.abs(s) > 8 * n
+            if clip: a = np.where(np.abs(s) > clip * n, np.sign(s) * clip * n * np.sqrt(b), a)        # limits the vote of one image, for faint targets
+            psi.append(np.where(m, 0, a / n**2).astype('f4')); phi.append(np.where(m, 0, b / n**2).astype('f4')); ok.append(r)
     n = len(ok)
     if n < 3: return dict(images=n, note='fewer than 3 usable images', dropped=why)
     w = np.array([np.median(b) for b in phi]); f = np.minimum(1, .15 * w.sum() / w) if n > 7 else np.ones(n); psi, phi = np.array(psi) * f[:, None, None].astype('f4'), np.array(phi) * f[:, None, None].astype('f4')
