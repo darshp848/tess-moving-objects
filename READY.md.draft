@@ -1,0 +1,16 @@
+# READY
+
+Go-ahead for survey workers.
+
+- **Commit to run:** `@@COMMIT@@` on `lead` (merge it into your branch; do not change `search/`).
+- **Set up (once):** `python3 -m venv /home/user/venv && /home/user/venv/bin/pip install numpy scipy astropy numba matplotlib requests pandas astropy-healpix jplephem` and gcc. The C code compiles itself on first use. It needs AVX-512, 15 GB RAM and 17 GB of free disk.
+- **Command for one field**, from the repository root:
+
+```
+/home/user/venv/bin/python -m search.field SECTOR CAM CCD PART          # PART is your part letter in lower case, e.g. b or d
+```
+
+  Run it in the background with a log. It takes about 10 to 13 minutes. If it dies, give the same command again: finished steps are kept. It deletes its big files at the end. Results go to `results/part-PART/`.
+- **Fields and order:** `FIELDS.csv`, column `part`, by `order`. Extra fields: rule at the end of `PROTOCOL.md`, section "Field order".
+- **Check before your first field:** `python -m search.field 19 1 2 check`. Expected: Bienor at about x 1724, y 1309, z @@BIENOR@@. Counts and depth should agree with `results/part-gates/s0019_1_2.json` (same code, same seeds).
+- Each field runs the fast range (6 to 18 px/day) and then the slow range (1 to 6) from the same loaded cube, and writes one JSON for each.

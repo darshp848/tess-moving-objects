@@ -12,6 +12,15 @@ THR = cuts.THR
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def tidy(sec, cam, ccd):
+    d = ROOT / 'data' / f's{sec:04}_{cam}_{ccd}'; s = ROOT / 'data' / 'small' / d.name
+    if not d.exists(): return
+    s.mkdir(parents=True, exist_ok=True)
+    for q in d.iterdir():
+        if q.name.startswith('peaks') or q.suffix == '.json': shutil.copy(q, s)
+    shutil.rmtree(d)
+
+
 def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
     name = f's{sec:04}_{cam}_{ccd}'; out = ROOT / 'results' / f'part-{part}'; out.mkdir(parents=True, exist_ok=True); f = out / (name + ('' if mode == 'fast' else '_' + mode) + '.json')
     if f.exists(): print('already done', f); return json.load(open(f))
@@ -39,12 +48,11 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
     print('FIELD', name, 'fwd', count['fwd'], 'rev', count['rev'], 'depth S/N(20.5)', D.get('sn'), 'time', res['seconds'])
     for h in cand: print('  PEAK', f"z {h['z']:.1f} x {h['x']:.1f} y {h['y']:.1f} v {h['vx']:.2f} {h['vy']:.2f} V {h['vet']['V']:.1f} shape {h['vet']['shape']:.2f}", h.get('known'))
     for o in truth: print('  KNOWN', o)
-    if not keep:
-        s = ROOT / 'data' / 'small' / name; s.mkdir(parents=True, exist_ok=True)
-        for q in d.iterdir():
-            if q.name.startswith('peaks') or q.suffix == '.json': shutil.copy(q, s)
-        shutil.rmtree(d)
+    if not keep: tidy(sec, cam, ccd)
     return res
 
 
-if __name__ == '__main__': main(*map(int, sys.argv[1:4]), *(sys.argv[4:5] or ['a']), keep='keep' in sys.argv)
+if __name__ == '__main__':
+    a = list(map(int, sys.argv[1:4])); part = sys.argv[4] if len(sys.argv) > 4 else 'a'; modes = [m for m in ('fast', 'slow') if m in sys.argv[5:]] or ['fast', 'slow']
+    for m in modes: main(*a, part, keep=True, mode=m)
+    if 'keep' not in sys.argv: tidy(*a)
