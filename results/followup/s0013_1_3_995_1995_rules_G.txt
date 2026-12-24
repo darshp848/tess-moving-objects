@@ -83,3 +83,27 @@ Thu Dec 24 13:23:35 UTC 2026 Result, 2019-10-05 i (c4d_191005_013804) at MY pred
  All predictions are written by the program in one block and pushed before any of these pixels is read. Order: 2018, 2021, 2022, 2017, 2023, 2024, 2015, 2014.
  Count at the end: images that count (in the viewer, place on the CCD and not masked), passes in the 95% ellipse, passes only in the doubled ellipse, and empty places.
  By point (b): "confirmed from the ground" needs at least two nights that pass in years other than 2019.
+
+Thu Dec 24 13:23:45 UTC 2026 Fit to TESS + 5 ground positions (190623, 190606, 190517, 190820, 191005): chi2 4.80 for 28 numbers, a 39.610 e 0.2460 i 16.699 q 29.86 r 30.48; largest ground residual 0.061 arcsec.
+ PREDICTIONS from this fit, written and pushed before the pixels of these images are read at these places (0.2 arcsec added; pass = step 1 in the 95% ellipse; second reading: axes doubled):
+  c4d_180722_063734 r mid MJD 58321.27662  RA 288.520658 Dec -39.738186  1 sigma E 4.68 N 0.69 corr 0.33 (axes 4.68 x 0.65 arcsec)
+  c4d_180722_063934 i mid MJD 58321.27800  RA 288.520612 Dec -39.738187  1 sigma E 4.68 N 0.69 corr 0.33 (axes 4.68 x 0.65 arcsec)
+  c4d_180723_082115 r mid MJD 58322.34862  RA 288.485524 Dec -39.739055  1 sigma E 4.69 N 0.69 corr 0.33 (axes 4.69 x 0.65 arcsec)
+  c4d_210921_023223 z mid MJD 59478.10635  RA 296.310417 Dec -38.330556  1 sigma E 7.26 N 2.70 corr 0.57 (axes 7.43 x 2.16 arcsec)
+  c4d_210921_023423 z mid MJD 59478.10774  RA 296.310403 Dec -38.330545  1 sigma E 7.26 N 2.70 corr 0.57 (axes 7.43 x 2.16 arcsec)
+  c4d_220903_032542 i mid MJD 59825.14337  RA 299.517046 Dec -37.906920  1 sigma E 12.48 N 4.72 corr 0.78 (axes 13.04 x 2.82 arcsec)
+  c4d_220910_043613 z mid MJD 59832.19234  RA 299.380685 Dec -37.875428  1 sigma E 12.39 N 4.76 corr 0.77 (axes 12.96 x 2.88 arcsec)
+  c4d_221009_024232 z mid MJD 59861.11340  RA 299.125002 Dec -37.658644  1 sigma E 12.25 N 5.12 corr 0.76 (axes 12.90 x 3.14 arcsec)
+  c4d_170808_002501 z mid MJD 57973.01625  RA 284.814686 Dec -39.976726  1 sigma E 11.48 N 1.25 corr -0.03 (axes 11.48 x 1.25 arcsec)
+  c4d_170808_034317 z mid MJD 57973.15394  RA 284.810837 Dec -39.976305  1 sigma E 11.48 N 1.25 corr -0.03 (axes 11.48 x 1.25 arcsec)
+  c4d_170808_053909 z mid MJD 57973.23440  RA 284.808596 Dec -39.976043  1 sigma E 11.48 N 1.25 corr -0.03 (axes 11.48 x 1.25 arcsec)
+  c4d_230617_064149 r mid MJD 60112.27956  RA 304.632162 Dec -36.982036  1 sigma E 21.82 N 8.52 corr 0.92 (axes 23.21 x 3.13 arcsec)
+  c4d_230623_060003 r mid MJD 60118.25057  RA 304.483996 Dec -37.037261  1 sigma E 21.73 N 8.42 corr 0.92 (axes 23.10 x 3.14 arcsec)
+  c4d_240627_082155 z mid MJD 60488.34908  RA 307.129538 Dec -36.368648  1 sigma E 31.60 N 12.93 corr 0.95 (axes 33.93 x 3.78 arcsec)
+  c4d_150901_022502 VR mid MJD 57266.09927  RA 277.919453 Dec -40.068545  1 sigma E 32.35 N 3.34 corr -0.69 (axes 32.44 x 2.40 arcsec)
+  c4d_150901_022802 VR mid MJD 57266.10132  RA 277.919428 Dec -40.068529  1 sigma E 32.35 N 3.34 corr -0.69 (axes 32.44 x 2.40 arcsec)
+  c4d_150901_023101 VR mid MJD 57266.10340  RA 277.919403 Dec -40.068513  1 sigma E 32.35 N 3.34 corr -0.69 (axes 32.44 x 2.40 arcsec)
+  c4d_150901_023401 VR mid MJD 57266.10547  RA 277.919378 Dec -40.068497  1 sigma E 32.35 N 3.34 corr -0.69 (axes 32.44 x 2.40 arcsec)
+  c4d_140627_034207 VR mid MJD 56835.15307  RA 276.415175 Dec -40.284604  1 sigma E 45.33 N 4.50 corr -0.71 (axes 45.45 x 3.16 arcsec)
+  c4d_140627_081108 VR mid MJD 56835.33987  RA 276.408589 Dec -40.284888  1 sigma E 45.34 N 4.51 corr -0.71 (axes 45.46 x 3.16 arcsec)
+  c4d_140627_081529 VR mid MJD 56835.34288  RA 276.408484 Dec -40.284892  1 sigma E 45.34 N 4.51 corr -0.71 (axes 45.46 x 3.16 arcsec)
