@@ -43,7 +43,7 @@ def tess(sector, btjd):
 
 class Fit:
     def __init__(self, obs, t0):
-        self.obs = obs; self.t0 = t0; self.T = []; self.O = []
+        self.obs = obs; self.t0 = t0; self.prior = True; self.T = []; self.O = []
         for o in obs:
             if o['site'] == 'ctio': t = float(tdb_of_utc(o['mjd'])); self.T.append(t); self.O.append(ctio(o['mjd']))
             else:
@@ -76,7 +76,11 @@ class Fit:
         return np.array(R) * 206264.806
 
     def fit(self, y0):
-        sc = np.r_[np.full(3, 1e-4), np.full(3, 1e-7)]; f = lambda p: (self.resid(y0 + p * sc) / self.sig[:, None]).ravel(); r = least_squares(f, np.zeros(6), x_scale=1., diff_step=1e-3, method='lm', max_nfev=400)
+        sc = np.r_[np.full(3, 1e-4), np.full(3, 1e-7)]
+        def pri(y):
+            # prior for short arcs, as in the rule ("one bound orbit"): radial speed 0 +- 2 escape speeds / 1 ... weak; wall at 0.97 of the escape energy
+            s = K[0, 10].compute_and_differentiate(self.t0); x = y[:3] - s[0] / AU; v = y[3:] - s[1] / AU; rr = np.linalg.norm(x); ve = np.sqrt(2 * GM[0] / rr); return [30 * max(v @ v / ve**2 - .97, 0), .5 * (v @ x / rr) / ve]
+        f = lambda p: np.r_[(self.resid(y0 + p * sc) / self.sig[:, None]).ravel(), pri(y0 + p * sc) if self.prior else []]; r = least_squares(f, np.zeros(6), x_scale=1., diff_step=1e-3, method='lm', max_nfev=400)
         y = y0 + r.x * sc; J = r.jac / sc[None]; C = np.linalg.pinv(J.T @ J); return y, float(2 * r.cost), C
 
 

@@ -27,3 +27,17 @@ What I do, fixed now:
     My positions are pushed before I compare them with E's numbers.
  B. Chance rate: steps 1 and 2 on June 23 z and June 6 g with the ellipse centres moved by 40 offsets of 80 to 250 arcsec (same offset in both).
  C. Then other years, places written here first. D. Control 2022 OU15 (k4) or 2025 NP607 (k1) the same way.
+
+Thu Dec 24 13:07:10 UTC 2026 Results so far (my program, blind in E's 12:08 ellipses):
+ 2019-06-23 z: one step-1 pass: S/N 14.9 (fit 14.1, width 1.03 of the stars), E -6.1 N 6.7 arcsec from the centre, chi2 1.71, at most 2.0 on 20 other-night images.
+   My position, tied to 8 Gaia DR3 stars: RA 292.623279 Dec -39.261570, mid-exposure MJD 58657.373809 UTC. (E wrote S/N 15, chi2 1.7. Agrees.)
+ 2019-06-06 g: NO step-1 pass inside the 95% ellipse of 12:08 (53 peaks, all fixed sources, cosmic rays or too wide).
+   E's June 6 source (293.10339 -39.13023) lies about 56 W 52 N arcsec of the 12:08 centre, which I work out as chi2 about 7.7: outside the 95% ellipse (5.99), inside 99%  (9.21).
+   So by the letter of the 12:08 rule June 6 has no candidate. E went on with a joint-orbit test instead. I say this in the report.
+ Fixed now, before I look outside the 95% ellipse on June 6:
+  - Step 1 on June 6 g in the wider region chi2 < 13.8 (99.9%) of the 12:08 ellipse; all candidates are listed.
+  - Step 2: each June 6 candidate with my June 23 source and the TESS track in my own N-body fit (code_G/p2_orb.py; bound-orbit prior: wall at 0.97 of the escape
+    energy and radial speed 0 +- 2 escape speeds), pass if chi2 probability > 0.01 for the ground numbers (chi2 < 13.3 for 4 numbers, as E used).
+  - Chance rate with the SAME wider limit: 40 offsets of 80 to 250 arcsec (offsets whose region leaves the CCD are replaced), step 1 on June 23 (chi2 < 5.99) and
+    June 6 (chi2 < 13.8) at the shifted centres, TESS track shifted alike, same fit and limit. Reported: number of offsets with any passing pair.
+  - Then 2019-05-17 z: place from MY fit of TESS + my June 23 + my June 6 positions, written here before its pixels; pass = step 1 inside the 95% ellipse of that prediction.
