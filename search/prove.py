@@ -5,7 +5,7 @@ from .clib import L
 
 
 def main(d, x0=1024, y0=1280, side=64):
-    L.omp_set_num_threads(1); stack.SIDE = side; F = stack.Field(d, 'fast'); T = F.tile(x0, y0); par, _ = geom.tracks(T, F.cfg); bad = 0
+    L.omp_set_num_threads(1); stack.SIDE = side; stack.FLOOR = .01; F = stack.Field(d, 'fast'); T = F.tile(x0, y0); par, _ = geom.tracks(T, F.cfg); bad = 0
     for sign in (1, -1):
         m, sd, _, b = stack.noise(F, T, par, sign, x0, y0, 0., 1600, 5); dmin = float(.25 * np.percentile(b.sum(1), 90)); wt = np.ascontiguousarray(1 / sd(np.hypot(par[:, 3], par[:, 4])), 'f4')
         best, idx, _ = stack.stack(F, x0, y0, par, T, sign, dmin, wt); p = stack.plan(F, T, par, sign); k = np.arange(len(F.t)); s = np.searchsorted(F.tb, k, 'right') - 1; r = np.random.default_rng(1)
