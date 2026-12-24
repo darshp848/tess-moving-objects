@@ -1,0 +1,77 @@
+# version=2022
+# observatory
+! mpcCode U90
+! name Kitt Peak, Nicholas U. Mayall Telescope
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Mayall 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.26
+# comment
+! line Archival Mosaic3 images (MzLS), Legacy Surveys, 2 nights, 2015 to 2017.
+! line One orbit fits these and the positions of the other stations (TMOA13). Times are mid-exposure.
+! line First seen in TESS images.
+! line 5 of 7 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA13|mosaic_151124084104-CCD3-z|CCD|U90|2015-11-24T08:42:03.052Z|109.7424845|+41.3783654|0.112|0.137|Gaia3|22.02|0.18|Pz|PS1_DR2|118|2015B-2001 expnum kp4m.20151124T084104
+|TMOA13|mosaic_151124084729-CCD1-z|CCD|U90|2015-11-24T08:48:28.052Z|109.7424548|+41.3784193|0.036|0.034|Gaia3|21.94|0.08|Pz|PS1_DR2|118|2015B-2001 expnum kp4m.20151124T084729
+|TMOA13|mosaic_3106316-CCD1-z|CCD|U90|2017-02-03T05:19:01.053Z|110.1630568|+41.5519569|0.088|0.079|Gaia3|22.09|0.18|Pz|PS1_DR2|250|2016A-0453 expnum 3106316
+# observatory
+! mpcCode V00
+! name Kitt Peak-Bok
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Bok 2.3m
+! design Reflector
+! aperture 2.3
+! detector CCD
+! pixelScale 0.454
+# comment
+! line Archival 90Prime images (BASS), Legacy Surveys, 3 nights, 2016 to 2017.
+! line One orbit fits these and the positions of the other stations (TMOA13). Times are mid-exposure.
+! line First seen in TESS images.
+! line 5 of 7 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA13|90prime_74220080-CCD3-r|CCD|V00|2016-02-04T05:04:56.475Z|107.8968029|+41.6594615|0.117|0.101|Gaia3|22.08|0.13|Pr|PS1_DR2|154|2015A-0801 expnum ksb160204050339
+|TMOA13|90prime_74310048-CCD2-r|CCD|V00|2016-02-13T04:05:43.005Z|107.6898372|+41.6392328|0.071|0.073|Gaia3|22.72|0.13|Pr|PS1_DR2|133|2015A-0801 expnum ksb160213040436
+|TMOA13|90prime_77980077-CCD4-r|CCD|V00|2017-02-14T04:35:19.377Z|109.9042087|+41.5309039|0.084|0.065|Gaia3|22.44|0.15|Pr|PS1_DR2|230|BASS expnum ksb170214043324
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name CFHT 3.6m
+! design Reflector
+! aperture 3.58
+! detector CCD
+! pixelScale 0.187
+# comment
+! line Archival CFHT MegaCam images, CADC archive, 2 nights, 2017.
+! line One orbit fits these and the positions of the other stations (TMOA13). Times are mid-exposure.
+! line First seen in TESS images.
+! line 5 of 7 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA13|cfht_2229463-ccd22-r|CCD|T14|2017-11-23T11:38:36.498Z|114.2890098|+41.0344591|0.031|0.031|Gaia3|22.60|0.08|Pr|PS1_DR2|30|17BP99 expnum 2229463
+|TMOA13|cfht_2229464-ccd22-r|CCD|T14|2017-11-23T11:39:48.252Z|114.2890031|+41.0344384|0.031|0.030|Gaia3|22.34|0.08|Pr|PS1_DR2|30|17BP99 expnum 2229464
+|TMOA13|cfht_2229465-ccd22-r|CCD|T14|2017-11-23T11:43:14.770Z|114.2889655|+41.0344817|0.021|0.021|Gaia3|22.48|0.03|Pr|PS1_DR2|300|17BP99 expnum 2229465
+|TMOA13|cfht_2229723-ccd28-r|CCD|T14|2017-11-24T13:33:53.451Z|114.2718876|+41.0439293|0.022|0.021|Gaia3|22.46|0.04|Pr|PS1_DR2|132|17BP99 expnum 2229723

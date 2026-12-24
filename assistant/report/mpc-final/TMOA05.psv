@@ -1,0 +1,36 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Archival DECam images, NOIRLab Astro Data Archive, 8 nights, 2016 to 2023.
+! line One orbit fits all positions. Times are mid-exposure.
+! line First seen in TESS images (Sectors 7, 34 and 61).
+! line 3 of 8 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA05|c4d_160303_024959|CCD|W84|2016-03-03T02:47:52.908Z|110.0576366|+7.9088638|0.035|0.031|Gaia3|||||150|2016A-0189 expnum 522442 VR filter, no magnitude
+|TMOA05|c4d_160303_025255|CCD|W84|2016-03-03T02:50:51.471Z|110.0576207|+7.9088731|0.036|0.034|Gaia3|||||150|2016A-0189 expnum 522443 VR filter, no magnitude
+|TMOA05|c4d_190222_032247|CCD|W84|2019-02-22T03:23:22.283Z|113.1181298|+5.7167387|0.050|0.050|Gaia3|21.79|0.12|Pz|PS1_DR2|70|2019A-0272 expnum 826071
+|TMOA05|c4d_190222_033433|CCD|W84|2019-02-22T03:35:08.005Z|113.1180312|+5.7167559|0.049|0.044|Gaia3|21.83|0.10|Pz|PS1_DR2|70|2019A-0272 expnum 826078
+|TMOA05|c4d_191211_083330|CCD|W84|2019-12-11T08:35:43.699Z|115.4069783|+4.8741764|0.055|0.056|Gaia3|21.81|0.09|Pz|PS1_DR2|266|2019B-0323 expnum 916347
+|TMOA05|c4d_191211_083824|CCD|W84|2019-12-11T08:40:03.770Z|115.4069116|+4.8741940|0.060|0.058|Gaia3|21.80|0.11|Pz|PS1_DR2|198|2019B-0323 expnum 916348
+|TMOA05|c4d_200131_040102|CCD|W84|2020-01-31T04:01:17.869Z|114.4652320|+4.9013213|0.118|0.119|Gaia3|22.68|0.17|Pg|PS1_DR2|30|2019B-0323 expnum 928195
+|TMOA05|c4d_200203_055720|CCD|W84|2020-02-03T05:57:35.342Z|114.4088869|+4.9119041|0.057|0.061|Gaia3|22.29|0.11|Pg|PS1_DR2|30|2020A-0399 expnum 929465
+|TMOA05|c4d_200203_055819|CCD|W84|2020-02-03T05:58:34.661Z|114.4088810|+4.9119204|0.034|0.034|Gaia3|21.87|0.07|Pr|PS1_DR2|30|2020A-0399 expnum 929466
+|TMOA05|c4d_200317_031814|CCD|W84|2020-03-17T03:18:53.671Z|113.8399700|+5.1123399|0.032|0.033|Gaia3|22.09|0.06|Pr|PS1_DR2|79|2020A-0399 expnum 943708
+|TMOA05|c4d_200317_032001|CCD|W84|2020-03-17T03:20:35.529Z|113.8399559|+5.1123671|0.035|0.035|Gaia3|22.09|0.06|Pr|PS1_DR2|69|2020A-0399 expnum 943709
+|TMOA05|c4d_230123_064701|CCD|W84|2023-01-23T06:47:46.498Z|117.5560771|+2.6802549|0.039|0.039|Gaia3|22.40|0.06|Pg|PS1_DR2|90|2019A-0305 expnum 1166496
+|TMOA05|c4d_230128_062242|CCD|W84|2023-01-28T06:23:27.133Z|117.4606007|+2.6952236|0.042|0.044|Gaia3|22.32|0.07|Pg|PS1_DR2|90|2019A-0305 expnum 1167887
