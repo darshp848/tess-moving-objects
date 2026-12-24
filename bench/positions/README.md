@@ -3,43 +3,43 @@
 *24 December 2026, written by an AI session; no astronomer has checked it. Nothing was sent to anyone.*
 
 ## Result
-**No difference shown between our two codes and the outside programs. We keep ours.** All 80 common asteroid images lie within 0.3 arcsec of JPL's place in every code. The stated errors of our codes are honest on this sample: no factor is needed here, but one of up to about 1.2 is not excluded (see the review below). **No alert was needed.**
+**No difference shown between our two codes and the outside programs. We keep ours.** All 94 common asteroid images lie within 0.3 arcsec of JPL's place in every code. The stated errors of our codes are honest on this sample: no factor is needed here, but one of up to about 1.2 is not excluded (see the review below). **No alert was needed.**
 
-80 asteroid images on 26 exposures and nights, one asteroid each, V 21 to 23, bands g 16, r 26, i 22, z 16. All three codes measured them. Offsets are code minus JPL Horizons, in arcsec. In brackets: 95% ranges.
+94 asteroid images on 31 exposures and nights, one asteroid each, V 21 to 23, bands g 20, r 29, i 25, z 20. (The first version of this file had 80 on 26; see change 5.) All three codes measured them. Offsets are code minus JPL Horizons, in arcsec. In brackets: 95% ranges.
 
 | | C1 (ours) | C2 (ours) | Outside, own error | Outside, with our 0.02 floor |
 |---|---|---|---|---|
-| median offset east | +0.033 | +0.030 | +0.029 | same |
-| median offset north | -0.007 | -0.011 | -0.009 | same |
-| **scatter per axis, all** | 0.044 [0.031, 0.053] | 0.040 [0.030, 0.049] | 0.047 [0.034, 0.054] | same |
-| scatter, V under 22 (46) | 0.031 | 0.030 | 0.035 | same |
-| scatter, V over 22 (34) | 0.061 | 0.053 | 0.058 | same |
-| scatter g / r / i / z | 0.030 / 0.018 / 0.058 / 0.064 | 0.033 / 0.021 / 0.050 / 0.063 | 0.032 / 0.030 / 0.052 / 0.068 | same |
-| within 1 stated error (68.3% expected) | 71% | 71% | 67% | 74% |
+| median offset east | +0.032 | +0.028 | +0.028 | same |
+| median offset north | -0.003 | -0.005 | -0.006 | same |
+| **scatter per axis, all** | 0.043 [0.034, 0.051] | 0.039 [0.033, 0.047] | 0.046 [0.037, 0.052] | same |
+| scatter, V under 22 (56) | 0.037 | 0.032 | 0.041 | same |
+| scatter, V over 22 (38) | 0.059 | 0.052 | 0.058 | same |
+| scatter g / r / i / z | 0.034 / 0.025 / 0.060 / 0.062 | 0.040 / 0.023 / 0.052 / 0.059 | 0.039 / 0.028 / 0.056 / 0.061 | same |
+| within 1 stated error (68.3% expected) | 70% | 71% | 66% | 74% |
 | within 2 stated errors (95.4% expected) | 99% | 98% | 96% | 98% |
-| factor that would give 68.3% | 0.96 [0.82, 1.04] | 0.97 [0.82, 1.04] | 1.03 [0.92, 1.16] | 0.91 |
-| the same, if JPL's own error were zero | 1.17 | 1.25 | 1.39 | 1.12 |
-| the same, JPL zero, V under 22 | 1.30 | 1.29 | 1.54 | 1.20 |
-| measured / missed, of 86 without a blend | 81 / 5 | 82 / 4 | 82 / 4 | - |
+| factor that would give 68.3% | 0.97 [0.87, 1.06] | 0.97 [0.83, 1.04] | 1.03 [0.94, 1.12] | 0.91 [0.84, 1.00] |
+| the same, if JPL's own error were zero | 1.23 | 1.24 | 1.39 | 1.12 |
+| the same, JPL zero, V under 22 | 1.27 | 1.26 | 1.53 | 1.16 |
+| measured / missed, of 102 without a blend | 95 / 7 | 97 / 5 | 97 / 5 | - |
 
-- **Scatter, outside divided by ours:** 1.06 [0.89, 1.28] against C1, 1.16 [0.95, 1.34] against C2. Both ranges hold 1. C2 against C1: 0.92 [0.80, 1.09].
-- **Honest errors:** the nominal shares lie in the binomial range (61 to 76% and 92 to 98% for 160 numbers) for all three. C1's 98.75% within 2 errors is a little above it, so its errors are slightly wide. For V under 22 the outside error without a floor is near the low edge (60%, range 59 to 77%).
-- **Codes against each other:** they differ by about 0.004 (C1, C2) and 0.009 arcsec (outside, ours) in scatter, far less than the 0.04 against JPL. Most of the 0.04 is shared by all codes: noise in the same pixels, and JPL's orbits (median 1-sigma error 0.027). A difference between codes of a few 0.001 arcsec cannot be seen here.
-- **On each code's own set** the numbers hardly change (`results.json`, `own_set`). So also with every catalog neighbour left out (76 images), and on the 40 images with the smallest JPL errors.
+- **Scatter, outside divided by ours:** 1.07 [0.90, 1.21] against C1, 1.20 [0.97, 1.29] against C2. Both ranges hold 1. C2 against C1: 0.90 [0.82, 1.06].
+- **Honest errors:** the nominal shares lie in the binomial range (about 61 to 75% and 92 to 98% for 188 numbers) for all three. C1's 99% within 2 errors is a little above it, so its errors are slightly wide. For V under 22 the outside error without a floor is near the low edge (62%).
+- **Codes against each other:** they differ by about 0.004 (C1, C2) and 0.009 arcsec (outside, ours) in scatter, far less than the 0.04 against JPL. Most of the 0.04 is shared by all codes: noise in the same pixels, and JPL's orbits (median 1-sigma error 0.026). A difference between codes of a few 0.001 arcsec cannot be seen here.
+- **On each code's own set** the numbers hardly change (`results.json`, `own_set`). So also with every catalog neighbour left out (90 images), and on the 47 images with the smallest JPL errors.
 
 ## Does ours lean to one side?
-All codes lie 0.02 to 0.03 arcsec **east** of JPL (weighted mean +0.022 +- 0.005; mean over exposures +0.026 +- 0.008 for C1, +0.019 +- 0.009 outside). North is within 0.012.
-- It is the same for asteroids moving east and west (+0.035 and +0.029 for C1), so it is not a clock error. As a clock error it would be 2.3 +- 1.7 s. On the first 59 images it was also the same on both sides of the meridian and in early and late years.
-- The outside programs show it too, with their own star shape and star tie. So it does not come from our code. What all share is the Gaia tie, the pixels and JPL. A lean in JPL's orbits from older star catalogs is possible. **This was not tested.**
-- It is under the alarm limit of 0.05 arcsec. The 0.02 floor covers most of it.
+All codes lie 0.02 to 0.03 arcsec **east** of JPL (weighted mean +0.022 +- 0.005 for C1, +0.020 +- 0.004 outside). North is within 0.006. **Bright asteroids with good JPL orbits do not show it (section "Bright asteroids"). So it is not a fault of the star tie, the times or the kind of place.**
+- It is the same for asteroids moving east and west (+0.034 and +0.030 for C1), so it is not a clock error. As a clock error it would be 2.2 +- 1.6 s. It is also there on both sides of the meridian and in early and late years.
+- The outside programs show it too, with their own star shape and star tie. So it does not come from our code. What all share is the Gaia tie, the pixels and JPL. A lean in JPL's orbits of faint asteroids, from older star catalogs, fits; it is not proven.
+- It is under the alarm limit of 0.05 arcsec. No correction should be applied to our positions for it.
 
 ## Star tie or centroid?
 | Centroid | Star tie | scatter |
 |---|---|---|
-| C1 | C1 | 0.044 |
-| C1 | SCAMP | 0.048 |
-| outside | C1 | 0.040 |
-| outside | SCAMP | 0.047 |
+| C1 | C1 | 0.043 |
+| C1 | SCAMP | 0.049 |
+| outside | C1 | 0.042 |
+| outside | SCAMP | 0.046 |
 
 The differences between the ties are no result: the ranges hold 1, and with other SCAMP settings the outside scatter moves from 0.95 to 1.07 times ours (review). SCAMP solved ten terms on one chip without a color term; ours solves six and a color term.
 
@@ -52,14 +52,17 @@ The differences between the ties are no result: the ranges hold 1, and with othe
 | 478870, 873158 z | 22.3 | S/N 4.7 | measured | measured |
 | 449423, 506286 i | 22.8 | measured | measured | S/N 4.7 |
 | 474122, 454864 i | 22.8 | S/N 4.2 | S/N 4.3 | S/N just under 5 |
+| 491073, 768834 z | 22.5 | S/N 2.0 | S/N 2.6 | nothing |
+| 544595, 768834 z | 22.3 | S/N 4.7 | measured | measured |
 
 Forced fits with photutils were not run: detection misses no more than ours.
 
 ## Changes after the start, in order
 1. 22:03 UTC, before any outside result: SPREAD_MODEL dropped (it took most of the time and is not used); PSF_SIZE from 35 to the default 25.
-2. **22:07, after the first 11 images on 4 exposures were seen: a fault in our set-up of SExtractor mended.** It compares the filtered image with the noise of single unfiltered pixels. So the default DETECT_THRESH 1.5 means S/N 10 to 12 for a star here, and faint asteroids were missed. The threshold is now computed per chip so that a star of S/N 4 reaches it (about 0.6). The table above is this second run. **First run with 1.5:** 69 measured, 17 missed, scatter 0.039 (brighter objects only).
+2. **22:07, after the first 11 images on 4 exposures were seen: a fault in our set-up of SExtractor mended.** It compares the filtered image with the noise of single unfiltered pixels. So the default DETECT_THRESH 1.5 means S/N 10 to 12 for a star here, and faint asteroids were missed. The threshold is now computed per chip so that a star of S/N 4 reaches it (about 0.6). The table above is this second run. **First run with 1.5:** 83 measured, 19 missed, scatter 0.043 (brighter objects only).
 3. JPL's service for a field answered for 10 exposures and then timed out. For the others, rough places came from the cached orbit file (`select/local.py`; within about 1 arcmin of JPL on the 10). JPL Horizons gave the final place, magnitude and error for every asteroid used.
-4. 22:18: cut to the first 24 exposures of the fixed list to save time. 22:20: one more added in place of an exposure without usable chips. 22:35: extended to all 36 when time was left. An interim table of 8 exposures had been seen by then. The list itself was never changed. Of the 36, 10 gave no image (no chip that the DR10 list uses, or no asteroid that passes).
+4. 22:18: cut to the first 24 exposures of the fixed list to save time. 22:20: one more added in place of an exposure without usable chips. 22:35: extended to all 36 when time was left. An interim table of 8 exposures had been seen by then. The list itself was never changed. Of the 36, 5 gave no image (no chip that the DR10 list uses).
+5. **Correction, 22:57:** our loop stopped before the last 5 exposures (20 images) were measured, and the first version of this file gave a wrong reason for their absence. They were measured with nothing else changed, and the tables here are for all 122 images. No conclusion changed. The review below was made on the first 102.
 
 ## Review (`bench/review/positions.md`)
 A second session looked for unfairness to the outside programs and found none that changes the outcome. What it adds:
@@ -70,12 +73,41 @@ A second session looked for unfairness to the outside programs and found none th
 - Two asteroids were probably dropped as blends because the catalog holds the asteroid itself. The same for all codes.
 - PSFEx also had `SAMPLE_IMAFLAGMASK` set, which the list below does not name.
 
+## Bright asteroids
+**Plan, written 24 December 2026, 23:01 UTC, before any bright asteroid was looked up or measured.**
+Question: is the shared lean of +0.021 arcsec east there for bright asteroids with good orbits?
+- Data, by calculation only: the chips already on disk; every numbered asteroid of V 17 to 20 on them; JPL 3-sigma error under 0.06 arcsec on both axes; trail under 0.4 of the seeing; 60 pixels from the edge; no blend (same rule as above); no masked pixel within one seeing width in C1 and no saturation flag in SExtractor.
+- Codes: C1 and the outside programs, unchanged. Same true place and time as above.
+- Number that decides: the weighted mean offset east, weights 1/(own error squared + JPL error squared). Its error is the larger of the formal one and a bootstrap over exposures.
+- **Shared cause** (tie, time, kind of place): in both codes more than 3 sigma from zero and within 2 sigma of +0.021. **Not shared** (JPL's orbits of the faint sample, or chance): within 2 sigma of zero and more than 2 sigma below +0.021. Anything else: **undecided**.
+- Also listed, not deciding: north; motion east or west and the fit as a clock error; hour angle; shift along the zenith direction times tan(zenith distance), per band.
+
+**Result, 23:18 UTC: not shared.** 28 asteroids, V 17.5 to 20.0, on 14 exposures. Offsets in arcsec:
+
+| | C1 | Outside |
+|---|---|---|
+| **weighted mean east** | -0.001 +- 0.004 | +0.002 +- 0.004 |
+| distance from +0.021 | 3.4 sigma | 3.0 sigma |
+| weighted mean north | 0.000 +- 0.004 | +0.002 +- 0.004 |
+| scatter east, north | 0.008, 0.014 | 0.010, 0.018 |
+| east, moving east (17) / west (11) | -0.001 / 0.000 (+- 0.006) | 0.000 / +0.003 (+- 0.006) |
+| east, before (12) / after (16) the meridian | -0.001 / -0.001 (+- 0.006) | 0.000 / +0.003 (+- 0.006) |
+| as a clock error | -1.2 +- 1.2 s | -1.8 +- 1.2 s |
+| toward the zenith per tan z, g band (10) | -0.004 +- 0.008 | 0.000 +- 0.009 |
+
+- By the rule written before, the lean does not come from the star tie, the times or the kind of place. That leaves JPL's orbits of the faint sample, or chance. An effect of faint light in the pixels that shifts all codes east is not excluded by this test, but we know of none.
+- JPL's 1-sigma error here is about 0.001 arcsec for nearly all, far below the 0.026 of the faint sample. We did not check which observations those orbits rest on.
+- No sign of colour refraction in r, i or z either; the errors are 0.01 to 0.02 there (`bright.json`).
+- C1's stated error of 0.02 is mostly its floor. For bright objects the real scatter is smaller.
+- Left out by the rules: 50192 on 454864 (masked pixel), 34130 on 768834 (no catalog there). A full disk stopped C1 after 23 objects; space was made and it went on with the rest. A table of 22 was seen before that and gave the same verdict.
+- Rough places came from the cached orbit file, final places from JPL Horizons. Programs: `bright.py`, `select/bright_choose.py`.
+
 ## Doubts
 - Both of our codes were tested as they ran for A24. The other `mpc-*` codes were not.
-- The true places are JPL's, with errors as large as those of the bright measurements. If JPL's errors are overstated, ours are a little too small; the table bounds this (at most 1.17 to 1.25, or 1.3 for V under 22).
-- z band is the weakest: scatter 0.064 and a factor of 1.15 [0.82, 1.39] for C1 on 16 images.
+- The true places are JPL's, with errors as large as those of the bright measurements. If JPL's errors are overstated, ours are a little too small; the table bounds this (about 1.25).
+- z band is the weakest: scatter 0.062 and a factor of 1.10 [0.84, 1.36] for C1 on 20 images.
 - Asteroids at S/N under 5, trails, crowded fields, chip edges, blends, airmass over 1.8 and seeing over 1.35 were not tested.
-- 3 images were left out because the DR10 catalog gave no source list there; 13 as blends.
+- 4 images were left out because the DR10 catalog gave no source list there; 16 as blends.
 - All codes were handed the place to 0.4 arcsec or better, so this says nothing about finding objects.
 - The tie part of the outside error (10/number of stars) is our own choice; SCAMP gives no error per place.
 - C1 and C2 treat every masked pixel as bad, code 7 included. The outside run does not. No object was lost by that here.
