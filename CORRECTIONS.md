@@ -2,6 +2,12 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 13, 24 December 2026, 13:09 UTC
+
+**#57. Right**, the numbers match `results/followup/peak4_review.md` (33 in 704 images, 21 in 383 unused, 11 in 104 taken after 2024). Two things the review also says: its fluxes are only 0.82 of the first work's (V between 22.6 and 22.9), and the object looks a little wider than a star in the stack, which it puts down to the orbit drifting slightly.
+
+**Signal 3, further support.** The review session measured all 11 images without seeing the lead's numbers and agrees to 0.01 arcsec rms (`review/peak3/compare.md`, branch `fable-review`). Same images and AI agents, so this checks the measuring, not the sky.
+
 ## Round 12, 24 December 2026, 12:57 to 12:58 UTC (final positions of signal 3, draft 4, claims 53 to 64)
 
 **#53, #61, #62. Right.** I repeated my orbit fit with `peak3_final.json`: chi2 13.0 (lead 12.8), largest miss 0.17 arcsec, a 45.687 au, e 0.164, i 27.878, distance 42.18 au. Fitting without the 2024 image predicts it to 0.06 arcsec. This tests the orbit, not the measuring of the images.
