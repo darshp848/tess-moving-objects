@@ -259,7 +259,7 @@ def predict(S, sectors=None, V=None, min_frac=.01, log=print):
 
 
 # ------------------------------------------------------------------ targeted test in another sector
-def targeted(sector, cam, ccd, S, mode='fast', res=.7, nmax=60000, ncontrol=400, reach=300, seed=0, F=None, log=print):
+def targeted(sector, cam, ccd, S, mode='fast', res=.7, nmax=60000, ncontrol=400, reach=300, seed=0, F=None, avoid=(), log=print):
     """Score the bundle in a loaded and cleaned CCD-sector.
 
     Orbits come from the posterior chain; two orbits are the same if start, middle and end positions agree to about
@@ -267,7 +267,8 @@ def targeted(sector, cam, ccd, S, mode='fast', res=.7, nmax=60000, ncontrol=400,
     it is well below 1 the region is too large for this bundle and a miss means little. The control moves the whole
     bundle by random offsets (15 to `reach` px), so it has the same number of trials. p = (1 + controls at least as
     high) / (1 + controls). Controls overlap when the bundle is wider than `reach`; `ncontrol` is then not the number of
-    independent tests, so p is rough near its floor."""
+    independent tests, so p is rough near its floor. `avoid`: (x, y, radius) of known bright bodies at mid-sector; tracks
+    there count nowhere. Control tracks within 6 px of the best real track are dropped too, or the peak would be its own control."""
     from .stack import Field
     from .load import ROOT
     rng = np.random.default_rng(seed); F = F or Field(ROOT / f's{sector:04}_{cam}_{ccd}', mode); O = known.tess(sector); w = F.w; ch = S['chain']
@@ -284,11 +285,15 @@ def targeted(sector, cam, ccd, S, mode='fast', res=.7, nmax=60000, ncontrol=400,
     Q = CubicSpline(tn, B, axis=1)(F.t); log(f'  {len(B)} separate tracks from {len(X)} orbits, covered {cov:.2f}, on chip {frac:.2f}', flush=True); from .clib import direct; from . import clean
     def score(off):
         a, b = direct(F.N, F.D, Q[..., 0] + off[0], Q[..., 1] + off[1], np.zeros(len(F.t), 'i4'), 1, clean.UN, clean.UD); b = b[:, 0]; return np.where(b > .25 * len(F.t), a[:, 0] / np.sqrt(np.maximum(b, 1e-3)), 0.)
-    z = score((0, 0)); sd = 1.4826 * np.median(np.abs(z - np.median(z))) if len(z) > 3000 else .8; ct = []; allz = []; t0 = time.time()
+    mid = Q[:, len(F.t) // 2]
+    def drop(c, off, extra=()):
+        for x, y, r in (*avoid, *extra): c = np.where(np.hypot(mid[:, 0] + off[0] - x, mid[:, 1] + off[1] - y) < r, 0., c)
+        return c
+    z = drop(score((0, 0)), (0, 0)); own = [(*mid[z.argmax()], 6.)]; sd = 1.4826 * np.median(np.abs(z - np.median(z))) if len(z) > 3000 else .8; ct = []; allz = []; t0 = time.time()
     while len(ct) < ncontrol and (time.time() - t0 < 1500 or len(ct) < 30):
         o = rng.uniform(-reach, reach, 2)
         if np.hypot(*o) < 15: continue
-        c = score(o)
+        c = drop(score(o), o, own)
         if (c != 0).mean() < .7 * (z != 0).mean(): continue                      # moved off the chip
         ct.append(float(c.max())); allz.append(c[::7])
     a = np.concatenate(allz); a = a[a != 0]; m, sd = float(np.median(a)), float(1.4826 * np.median(np.abs(a - np.median(a)))); j = int(z.argmax()); ct = (np.array(ct) - m) / sd; best = float((z[j] - m) / sd)
