@@ -22,6 +22,7 @@ for k in sorted(D):
     elif d['time_label'] != 'right': w.append('f: time label ' + d['time_label'])
     if (d['key'][1], d['night']) in ST: d['static_sn'] = ST[(d['key'][1], d['night'])]
     if d['star_near'] or abs(d['static_sn']) >= 3.5: w.append('c: ' + ('star near' if d['star_near'] else f"fixed light S/N {d['static_sn']:.1f}"))
+    if nm[0] == 'a' and k[1] == 'catalina_bokneosurvey': w.append('c: Bok night, measured by css_bok.py and reported apart')     # A11, A13: no other Bok night, or a detector gap
     d['in_sum'] = not w
     if d['sn'] < 5: w.append('a: below 5')
     if d['controls_ge5'] > 10 * d['controls'] / 1000: w.append(f"b: {d['controls_ge5']} of {d['controls']}")

@@ -1,12 +1,12 @@
 {
 "object": "a13",
-"nights": 31,
-"sn": 16.13,
-"shifted": 604,
+"nights": 36,
+"sn": 17.18,
+"shifted": 600,
 "as_high": 0,
-"highest": 12.1,
-"left_out": 31,
+"highest": 11.7,
+"left_out": 18,
 "as_high_without": 0,
-"highest_without": 2.8,
+"highest_without": 3.0,
 "object_highest_single_night": 5.5
 }

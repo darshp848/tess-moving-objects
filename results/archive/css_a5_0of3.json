@@ -878,5 +878,73 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 4.02
+},
+{
+"state": "ok",
+"n": 3,
+"nref": 11,
+"utc": "2024-10-31 11:40:41.2",
+"jd_mid": 2460614.9865882415,
+"sn": 3.08,
+"dE": 0.386,
+"dN": 0.308,
+"G": 22.37,
+"G_err": 0.35,
+"sn_exact": 2.98,
+"flux_exact": 0.6813958663450546,
+"err_exact": 0.22877174184081076,
+"static_sn": 1.46,
+"static_flux": 0.17378855443106156,
+"star_near": false,
+"noise_scale": 0.9,
+"zero": 0.04,
+"fwhm": 2.26,
+"m5_images": [
+21.3,
+21.37,
+21.37
+],
+"images": [
+"g96_20241031_2b_n01055_01_0002.arch",
+"g96_20241031_2b_n01055_01_0003.arch",
+"g96_20241031_2b_n01055_01_0004.arch"
+],
+"per_image": [
+3.37,
+0.61,
+1.77
+],
+"best_width": 0.5,
+"sn_without_best": 1.86,
+"widths": [
+3.19,
+3.13,
+3.11,
+3.08,
+3.02,
+2.86,
+2.5
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 2,
+"control_max": 3.26,
+"pos_err": 0.48,
+"refs": [
+"20240930",
+"20241006",
+"20241129"
+],
+"place_orbit": "A5 DECam",
+"key": [
+2460614,
+"catalina_lemmon",
+"n01055"
+],
+"night": "2024-10-31",
+"G_exp": 22.15,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 3.81
 }
 ]
