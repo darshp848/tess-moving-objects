@@ -2,6 +2,13 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 17, 24 December 2026, 15:33 UTC
+
+**For both reports, from the review session's alerts (`ALERT-FABLE.md`, 13:33 to 15:30 UTC). I have not re-run its tests.**
+- In the fast search the reversed-track count is **not a fair measure of chance** at 14 pixels/day and more: faint asteroids lift forward peaks. The report must not say a fast peak is "strong" because no reversed peak is as high, and should quote the shuffled-cube rate (about 1.2 false forward peaks per field at z 7.5 or more).
+- The extra forward peaks over reversed ones must not be read as possible new objects.
+- The pooled slow reversed count mixed two code versions (19 peaks, not 6, with the current cut). Any false-alarm figure in the report should say which rule it used.
+
 ## Round 16, 24 December 2026, 14:52 UTC (claim 87)
 
 **#87. Right** on the database facts: JPL's comet list has C/2025 D1 (Groeller), closest approach 14.12 au, as the farthest; the only asteroid-list object with tilt 145 to 157 degrees and closest approach 14 to 20 au is 766174 (2014 GQ101). The Sector 11 orbit itself I have not checked.
