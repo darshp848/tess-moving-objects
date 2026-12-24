@@ -17,6 +17,7 @@ def both(d,i,j,pl,rev=False,verbose=False,**k):
 if __name__=='__main__':
     t=time.time();d=dict(np.load(sys.argv[1]));q=np.load(sys.argv[2]);pl=np.load(sys.argv[3]);rev=len(sys.argv)>5 and sys.argv[5]=='1'
     if len(sys.argv)>6: a=link(d,q['i'],q['j'],pl,rev);b=[];F=merge(a)      # pair+pair seeds only
-    else: F,a,b=both(d,q['i'],q['j'],pl,rev,True);pickle.dump(F,open(sys.argv[4],'wb'))
+    else: F,a,b=both(d,q['i'],q['j'],pl,rev,True)
+    pickle.dump(F,open(sys.argv[4],'wb'))
     for n,x in (('pair+pair',a),('pair+single',b),('merged',F)): print(n,'links by visits',np.bincount([f[1] for f in x],minlength=5).tolist(),'accepted',sum(map(ok,x)),'weak',sum(map(weak,x)))
     print(round(time.time()-t),'s')

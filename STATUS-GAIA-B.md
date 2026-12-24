@@ -23,11 +23,13 @@
 - **Blind test in the Milky Way** (region G, longitude 80 to 100, latitude -10 to +6, my linker version 2, thresholds committed at 10:12): 38 accepted links, 38 of 38 are known: 2002 KY14 at 12.3 au (G 20.7) and 37 Jupiter Trojans. No unknown link.
 - **Region A, my linker version 2:** 28 accepted, all known, with Chiron, 1999 OX3, Echeclus and 29P. This region was used for tuning.
 - **Control skies** (phases 60, 120, 180, 240, 300), A's seeds of 0c77ba6 + `growb.py`: region A none with 4 or more visits in five skies, also none with the long-gap seeds; region G none in five skies. This does not test your current growth, which accepts more chance rows.
-- My own linker's version 2 has not finished its control skies.
+
 
 ## Tools for A and C
 - `gaia_b/kcat.py`: about 39,000 JPL bodies with a > 3.7 au or e > 0.98, integrated over the mission in 14 s; agrees with Gaia to about 0.5 arcsec for Trojans. Names links without a web service.
 - `gaia_b/extract.py`: reads the log by time slice without a download (page index).
 
-## State
-Star list done. Reduction: 374 of folders 580 to 1530 at 11:10 UTC, about 6 s each, so about 12:15 UTC. Then index and the six phases for T1 -250, T2 290.
+## State, 13:03 UTC
+- Reduction (950 folders) and index are done. Phase 0 (true sky) is in the linking step, with your code d05529d, windows -340 to 320.
+- **My share will probably not finish all six phases by 18:00.** Pairs took 24 minutes and a link window 18 to 23 minutes per core, so I expect 80 to 100 minutes per phase: phases 0, 180 and 60, perhaps 300. If you need 120 and 240 for these windows, take them on another machine or tell me which phases matter most.
+- My own linker, version 2, region A: 16 control skies, no accepted link. But bound chance links with 4 visits and 7 detections reach chi2 per degree of freedom 2.11, just above my limit of 2.0. My 4-visit rule is good enough for a region, not for the whole sky. Your 5-visit rule is the right one there.
