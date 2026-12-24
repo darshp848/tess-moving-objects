@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 18:09 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 18:17 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -51,6 +51,9 @@ Updated 18:09 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **S6 1-2 slow (548, 1259): confirmed from the ground in ZTF on the second try** (273 images, S/N 26.4; a 40.9, e 0.111, i 32.7, r 41.0 au; r mag 21.95). The first run with the unchanged method failed (8 usable images); the changed search was written down before later images were listed, and the pass limits stayed the same. The last two forward tests gave 13.1 and 18.1 against 4.7 and 4.5 at 200 shifted places. No match in the lists checked. No independent review yet. S6 1-2 fast (203, 1339): not decided. (1123, 1111): not followed up.
 - S38 1-2: slow z 10.0 at (902, 1743) is NSC0474 (reported by Giorgi, Zenodo 25157200; 0.8 px off), not in the MPC file. Fast z 14.0 is comet C/2017 F2 (PANSTARRS).
 - S6 1-1 fast (661, 1825): **no partner in Sector 33.** The one peak in the box (S33 1-2, z 6.6) fails the joint fit (chi2 173.5), and S33 1-1 has no forward peak in the box. The two CCDs hold 95% of the orbits, so this counts mildly against the peak.
+- **S9 1-1 (313, 693): seen in DECam on three nights of 2019 on one orbit (i 107 deg, r 25 au).** It meets the written rule; no image was fully blind and one of 50 shifted places passed too. Fable review running. Box for S35 camera 2 CCD 3: `results/followup/predictions_s0009_313.json`.
+- **S37 1-1, last field: two unmatched, point-like, steady peaks at z 10.1:** (1216, 995), about 22 au, also in the slow range, and (1869, 962), about 14 au. DECam check started 18:20 UTC.
+- The survey run stopped at 18:16 UTC with 26 fields. Report: `SURVEY-E.md`.
 
 
 ## Fields
@@ -83,9 +86,9 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0005_1_1 | 43/42, 1/7, **0/1** | - | 43 | 8/3, 6/0, **6/0** | 2010 VW11 V 21.1 z 29.5; 2003 UZ117 V 21.1 z 24.3; 2010 VK201 V 21.7 z 14.4; 2014 WF510 V 22.0 z 16.6 | 34 |
 | 0038_1_2 | 85/67, 11/8, **2/1** | 2021 NJ4 V 21.5 not found | 28 | 17/7, 3/0, **1/0** | - | 21 |
 | 0033_1_1 | 71/61, 7/8, **3/0** | C/2011 KP36 (Spacewatch) V 20.1 z 32.2 | 35 | 13/8, 8/1, **5/0** | 2010 WN75 V 21.6 z 16.5; 2012 VB116 V 22.0 z 10.4; 2014 WC510 V 22.1 z 9.4; 2014 WU509 V 22.1 z 10.1; 2012 YF12 V 22.3 z 7.7 | 30 |
-| 0037_1_1 | not done | not done |
+| 0037_1_1 | 68/56, 9/7, **4/0** | 2013 XZ8 V 18.8 z 52.7; 2025 GE V 20.6 z 38.4 | 40 | 6/5, 2/0, **1/0** | - | 31 |
 
-Totals at z >= 7.5, known objects included: fast 65 forward, 7 reversed; slow 78 forward, 7 reversed.
+Totals at z >= 7.5, known objects included: fast 69 forward, 7 reversed; slow 79 forward, 7 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -157,3 +160,6 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0038_1_2 | slow | 901.6 | 1743.2 | 2347.24 | -3.42 | -0.27 | 40.5 | 10.0 | WEAK 2025 JJ12, WEAK 2026 GQ26, WEAK 2026 GP28 | not run |
 | 0033_1_1 | fast | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | CROSS (313) Chaldaea | not run |
 | 0033_1_1 | fast | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | nothing | not run |
+| 0037_1_1 | fast | 1215.6 | 994.7 | 2319.94 | -6.21 | 0.36 | 22.1 | 10.1 | nothing | not run |
+| 0037_1_1 | fast | 1868.8 | 962.3 | 2319.94 | -9.36 | -0.62 | 14.3 | 10.1 | nothing | not run |
+| 0037_1_1 | slow | 1215.5 | 994.8 | 2319.97 | -6.22 | 0.37 | 22.5 | 8.1 | nothing | not run |
