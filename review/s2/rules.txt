@@ -1,0 +1,11 @@
+Thu Dec 24 12:31:06 UTC 2026 RULE R1 (reviewer, written before my code read any ZTF pixel; I have seen worker B's and the lead's written results, not their images).
+ Path: my own orbit from my own TESS strip measurement (review/s2/tess_orbit.json, radial speed 0, d 6.29 au), n-body, light time once,
+ TESS frame times = BTJD - BARYCORR, ZTF times = obsjd + 15 s (UTC), observer = Palomar (lon -116.8650, lat 33.3563, 1712 m). No fitting to ZTF.
+ Images: ZTF difference images, g and r (i if present), obsjd within 16 d of JD 2458367.82, list from IRSA, every usable image, PSF-matched filter, weights 1/variance.
+ Statistic: the S/N map of the stack on a 1 arcsec grid, +-200 arcsec around my predicted place.
+ Outcomes fixed now:
+  (a) maximum within 25 arcsec of the prediction has S/N >= 6 and exceeds the maxima of all control discs (radius 25, centres on a 50 arcsec lattice, at least 50 from the prediction):
+      a source is there. Then: if it lies within 3 arcsec of the prediction, the 12.5 arcsec offset was a mistake of the path; if it lies more than 5 arcsec away, an offset is real in my path too.
+  (b) no such maximum: my stack does not show the ZTF source; say so.
+ Shape: second moments of the peak against a point source injected with each image's PSF 75 arcsec north of the path, same images, same stack.
+ Also reported for information: the same stack on the vr = +-0.3 escape-speed orbits of my family, and on the pipeline-style path (BTJD used as spacecraft time).
