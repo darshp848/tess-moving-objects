@@ -16,9 +16,8 @@ s0027_1_4,slow,819.6,1979.6,0,"known: TESS TNO-9"
 s0013_1_3,fast,954.2,1281.8,0,known: 2025 NP607 (worker E)
 s0003_1_3,fast,315.1,432.0,0.05,not seen in deep ground images (worker C)
 s0002_1_3,slow,1622.7,1511.5,0.05,not seen in ZTF (worker B)
-s0002_1_3,fast,1545.4,1356.0,0.5,"signal in S43 on the same orbit (lead); S44 decides"
-s0011_1_4,fast,973.4,1831.6,1,follow-up by the lead
-s0017_1_3,slow,955.9,1606.6,0.5,seen in ZTF at predicted places (worker B); follow-up by session F
+s0002_1_3,fast,1545.4,1356.0,0.2,"S43 and S44 on one orbit (lead)"
+s0011_1_4,fast,973.4,1831.6,0,"linked with S37 1-2; third sector S100 1-2 running"
 s0003_1_3,slow,373.7,1776.3,0,known: 2026 XB1 = GCT0204 (worker C)
 s0002_1_3,fast,1826.3,156.5,0.2,near comet P/2012 B1 (worker B)
 s0007_1_4,slow,335.8,1813.4,0,"known: TESS TNO-8 (session F)"
@@ -30,3 +29,10 @@ s0047_1_1,slow,830.6,576.2,0,"known: P9c0002"
 s0047_1_1,slow,1179.9,886.4,0,"known, very probably: TESS TNO-3"
 s0047_1_1,slow,1704.9,1823.1,0,"linked with S20 1-1; no third CCD holds it"
 s0037_1_2,fast,375.0,1525.5,0,"linked with S11 1-4; third sector S100 1-2 running"
+s0007_1_4,slow,783.8,1741.8,0,"confirmed from the ground (lead)"
+s0034_1_4,slow,1667.0,1962.4,0,"confirmed from the ground (lead)"
+s0006_1_4,fast,959.9,1071.9,0,"confirmed from the ground (lead)"
+s0017_1_3,slow,955.9,1606.6,0,"confirmed from the ground (lead)"
+s0043_1_2,slow,1753.3,329.0,0,"confirmed from the ground (lead)"
+s0043_1_2,fast,1753.3,329.0,0,"confirmed from the ground (lead)"
+s0007_1_3,slow,1666.0,1976.8,0,"confirmed from the ground (lead)"
