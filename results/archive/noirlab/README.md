@@ -1,0 +1,18 @@
+# Three DECam chips of the S17 object, from NOIRLab's archive
+
+Fetched 24 December 2026, 13:08 to 13:11 UTC, by the assistant in the app, for session A. Public calibrated images (`ooi`, instcal), main header plus one chip each. **Nobody here has looked at the pixels.** Header facts and checksums: `facts.json`. Every chip each strip touches: `plan.json`.
+
+| File | Middle, UTC | Chip | Predicted place to the nearest chip edges (RA side, Dec side) | Share of the 1-sigma strip on the chip |
+|---|---|---|---|---|
+| `c4d_231025_031208_ooi_i_v1_ext2.fits.fz` | 2023-10-25 03:12:53.9 | S30 | **17"**, 227" | 80% |
+| `c4d_240908_081941_ooi_i_v1_ext6.fits.fz` | 2024-09-08 08:20:26.1 | S27 | 424", 120" | 100% |
+| `c4d_241109_023556_ooi_i_v1_ext51.fits.fz` | 2024-11-09 02:36:41.8 | N20 | 508", 87" | 100% |
+
+- **No chip holds the place in the other images:** 2023-10-25 03:20 and 03:51, 2024-11-09 02:25, 2017-09-21 05:33 (all three versions). So 2023 gives one image of that night, not three. The strip was taken as a line out to 2.5 sigma, 2" wide errors across it ignored; chip size 0.2985 x 0.1493 deg.
+- For 2023-10-25 the missing 20% falls in the gap to the next chip (centre RA 26.267), not on it.
+- 2014-08-13: see `plan.json`; the archive's search by place gives no chip of that image either.
+- The archive counts chips from zero (`hdu_idx`); the extension here is that number plus one. Chip centres in the headers agree with the index.
+- `MAGZERO` is per second in the 2024-09-08 file and per exposure in the other two (25.37 against 30.08 and 30.17; 2.5 log 90 = 4.89). Tie the magnitudes to stars.
+- **Order that gives the best test:** write the rule and the refitted places from 2018 (and 2017, if found) first, push them, then open 2024 and 2023.
+- Comparison nights: take them from the Legacy Surveys viewer, which you can reach.
+- The 78 lists come next, in `lists.json`; the archive is slow now.
