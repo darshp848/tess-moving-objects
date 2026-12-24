@@ -3,6 +3,7 @@ python catch.py NAME ORBIT.json OUT.json"""
 import sys, json, time, requests, numpy as np, eph; from astropy.time import Time; from concurrent.futures import ThreadPoolExecutor
 nm, f, out = sys.argv[1:4]; o = json.load(open(f)); F = eph.integrate(np.array(o['state']), o['epoch'], 2452600, 2461420)
 SRC = {'catalina_lemmon': ('G96', '2019-11-20', '2026-11-01'), 'catalina_bokneosurvey': ('V00', '2025-01-10', '2026-11-01'), 'spacewatch': ('691', '2003-03-20', '2016-12-31')}
+import os; SRC = {k: v for k, v in SRC.items() if k in os.environ.get('ONLY', ','.join(SRC)).split(',')}
 at = lambda j, s='568': [np.ravel(v) for v in eph.sky(F, np.atleast_1d(j), s)[:2]]
 def q(a):
     src, j = a; r, d = at(np.linspace(j, j + 10, 6)); r0, d0 = r[2:4].mean() if np.ptp(r) < 180 else r[2], d[2:4].mean(); w = np.hypot((r - r0) * np.cos(np.radians(d0)), d - d0).max() * 60 + 1.5

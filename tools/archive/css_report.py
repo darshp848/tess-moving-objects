@@ -9,11 +9,13 @@ O = {}
 for f in glob.glob(R + f'cssok_{nm}_*.json') + glob.glob(R + 'cssok2_*.json'):
     for d in json.load(open(f)):
         if d['object'] == nm and (tuple(d['key']) not in O or O[tuple(d['key'])]['state'] != 'right'): O[tuple(d['key'])] = d
+CL = {(d['night'], d['source']): d for d in json.load(open(R + f'css_header_clock_{nm}.json'))} if __import__('os').path.exists(R + f'css_header_clock_{nm}.json') else None     # A14 and A11: the header clock is condition f
 ST = {(p['image'][:-11], p['image'][-10:]): max(v['at_place'] for v in p['stack'].values()) for p in (json.load(open(R + f'{nm}_css_static.json')) if __import__('os').path.exists(R + f'{nm}_css_static.json') else [])}     # nights without subtraction: the deep Pan-STARRS stack at the place
 T = []; LIST = {}
 for v in json.load(open(R + f'{nm}_catch.json'))['images']: LIST.setdefault((int(v['jd_mid'] - .2), v['source'], '' if v['source'] == 'spacewatch' else v['product'].split('_')[-3]), []).append(v)
 for k in sorted(D):
     d = D[k]; o = O.get(k); d['time_label'] = o['state'] if o else 'not checked'; d['asteroids_found'] = f"{o['found']} of {o['tried']}" if o else '-'; w = []
+    if CL is not None: c = CL.get((d['night'], k[1]), {}); d['time_label'] = 'right' if 'error' not in c and c.get('date_agrees') and abs(c['used_minus_MJD_s']) < 1 and (c['sidereal_used_minus_header_s'] is None or abs(c['sidereal_used_minus_header_s']) < 60) else 'header clock disagrees'
     d['date_corrected'] = bool(k in LIST and 'jd_header' in LIST[k][0]); d['wrong_time'] = k not in LIST
     if d['state'] != 'ok': d['verdict'] = d['state']; T.append(d); continue
     if d['wrong_time']: w.append('read at the wrong header time, empty control')
