@@ -43,3 +43,9 @@ Read by the assistant in the papers or on the page itself. Nothing here changes 
 **A warning for TESS-only candidates** (de la Fuente Marcos et al. 2022, arXiv 2204.02230). Two of the 17 distant candidates of Rice & Laughlin 2020 were searched for on five nights with a 4.2 m telescope: nothing down to r 23. Fainter than predicted, or false.
 
 **Neural network on TESS** (Powell et al. 2026, arXiv 2605.12391). Half of the asteroids found at V 19.6 to 21.1, depending on the threshold; stacks of 64 frames (32 hours). A slow object beyond Jupiter gains more from a whole sector, so no reason to change our method. Its new tracks are not confirmed yet.
+
+## Update: newer versions and named objects (added about 15:15 UTC, 24 December 2026)
+The two headings above say 15:10 UTC; that note was pushed at 15:00. Read by the assistant in the sources.
+- **OrbitSift is at version 6 (22 December 2026):** 498 objects in its best group, 75 of them named by the Minor Planet Center since, 423 still candidates. It now releases 11,018 measured positions (`https://arxiv.org/e-print/2611.14330v6`, folder `anc/`); the positions of 110 objects are held back, their orbits are in the SkyDex list that session K uses.
+- **Signal 3 against those positions:** its orbit was carried to the moment of each of the 11,018; the nearest is 0.199 deg away (GCT0319, 14 March 2018). No match. The same code puts signal 3 within 0.2 arcsec of its own 11 images.
+- **What turned archive candidates into named objects:** one more night from a telescope. The Neptune Trojan of Jongma and Cerati became 2026 WM7 after images from Sormano; GCT0084 became 2014 XU61 (MPEC 2026-Y06) after a recovery with the Lowell Discovery Telescope, with the credit going to the DECam position of 2014. So for each of our confirmed objects the final report should hold a finding chart: place, motion, error and brightness for January to June 2027.
