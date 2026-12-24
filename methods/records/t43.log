@@ -1,0 +1,33 @@
+33s frames 108/11142
+109s frames 968/11142
+183s frames 1832/11142
+261s frames 2696/11142
+324s frames 3539/11142
+386s frames 4403/11142
+458s frames 5267/11142
+536s frames 6112/11142
+608s frames 6976/11142
+669s frames 7840/11142
+732s frames 8685/11142
+795s frames 9549/11142
+873s frames 10413/11142
+loaded s0059_1_4 623 bins 930s
+known asteroids masked: 619
+clean slow row 0 11s
+clean slow row 128 11s
+clean slow row 256 11s
+clean slow row 384 11s
+clean slow row 512 20s
+clean slow row 640 21s
+clean slow row 768 21s
+clean slow row 896 21s
+clean slow row 1024 32s
+clean slow row 1152 32s
+clean slow row 1280 32s
+clean slow row 1408 32s
+clean slow row 1536 43s
+clean slow row 1664 43s
+clean slow row 1792 43s
+clean slow row 1920 43s
+floor 6.0 found with true z 6-6.5 6/26 6.5-7 8/19 7-7.5 15/19 7.5-8.5 26/26 over 8.5 61/61 | reversed places over 6.5, 7, 7.5: 8 1 0 | 27 s refined per tile 4.0
+floor 5.0 found with true z 6-6.5 10/26 6.5-7 15/19 7-7.5 18/19 7.5-8.5 26/26 over 8.5 61/61 | reversed places over 6.5, 7, 7.5: 9 1 0 | 44 s refined per tile 51.2
