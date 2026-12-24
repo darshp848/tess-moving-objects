@@ -60,9 +60,9 @@ I loaded S73 1-3 to test the forced stack (test 17). The blind slow search (your
 
 | Fast range, px/day | 6-9 | 9-12 | 12-15 | 15-18 | | Slow range | 1-2.2 | 2.2-3.5 | 3.5-4.8 | 4.8-6 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 17 | **Forced stack in a third sector along a linked orbit** (`methods/forced.py`) | 2010 WD81: z 10.6 in S73 (JPL orbit 10.5) and 14.1 in S59 (13.9), 0.2 px off. Peak 4: z 5.3 in S59 where the blind list has nothing | z of 4 or more at 0.1 to 1.4% of random places | 1 min once the field is cleaned | **adopt** for every linked pair. More known objects being added |
+| 17 | **Forced stack in a third sector along a linked orbit** (`methods/forced.py`) | 6 of 6 tests on 3 known objects: within 0.5 px, 97 to 102% of the z on the JPL orbit. Finds what the blind list misses: 2019 BX15 z 5.2, peak 4 z 5.3 | z of 4 or more at 0.05 to 1.5% of random places, depending on the field | 1 min once the field is cleaned | **adopt** for every linked pair; ask for z 5 and the measured p, not z 4 |
 | 21 | Wiener-type star subtraction (each component taken off only as far as a group of pixels shows it), slow range, S23 1-2 | best of five variants +2.2 +- 1.7%; more components (48) -1.8%; 4-day knots -9% | more negative tails (17 to 32e-4 beyond -4 sigma against 8e-4) | equal | **drop**: under the 5% asked for. S19 not run |
-| 20 | **Link all saved peak lists with each other** (`methods/linkall.py`, e < 0.9) | 8 links in 7 slow fields: 6 of known objects, peak 3, peak 4 | reversed: 0 | 9 s | **adopt** for the slow range; not tried on the fast range |
+| 20 | **Link all saved peak lists with each other** (`methods/linkall.py`, e < 0.9) | 10 links in 8 slow fields: 8 of known objects, peak 3, peak 4. None false | reversed: 0 of 35 pairs, even with a floor of 6.2 | 10 to 20 s | **adopt** for the slow range |
 | 19 | **Pooling tool for the saved survey results**: `python -m methods.pool 'results/part-*/s*.json'` | reversed tail with its error, known objects against magnitude, repeats at one detector place, corrected V | gate fields: 13 unexplained forward peaks over 7.5, 0 reversed | 2 s | **use for the report** (fits no threshold by itself) |
 | 18 | Are the forward peaks caused by faint catalogued asteroids (V 19 to 21.5, not masked)? | not the strong ones: they add 0.0 to 0.6 to the z of each peak over 7.5 | they do lift weak peaks: 39% of the forward peaks at 6.5 to 7 have more asteroid light than 84% of random tracks (reversed 24%, chance 16%) | - | no change; reversed counts are slightly too low as a null near 6.5 |
 | 16 | **Flux scale of `vet.py`** against injected flux and known objects | listed V is 0.5 to 0.9 mag too faint (1.5 at 1 to 2 px/day) | - | - | **adopt the correction table above** for every listed V |
@@ -107,6 +107,24 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 17 and 20. Forced stacks and all-pairs links
+Known objects treated as unknown: only their blind peaks in two sectors were used.
+
+| Object, V | Fitted on | Forced in | z found | z on the JPL orbit | off by (px) | p | random places over z 4 |
+|---|---|---|---|---|---|---|---|
+| 2010 WD81, 21.2 | S19, S59 | S73 | 10.6 | 10.5 | 0.2 | 0.0005 | 1.4% |
+| 2010 WD81 | S19, S73 | S59 | 14.1 | 13.9 | 0.2 | 0.0005 | 0.3% |
+| 2007 XV50, 21.4 | S59, S73 | S86 | 6.9 | 7.1 | 0.4 | 0.001 | 1.1% |
+| 2007 XV50 | S73, S86 | S59 | 11.8 | 12.1 | 0.1 | 0.0005 | 0.05% |
+| 2007 XV50 | S59, S86 | S73 | 10.3 | 10.1 | 0.2 | 0.0005 | 1.0% |
+| 2019 BX15, 22.2 | S59, S73 | S86 | 5.2 | 5.2 | 0.3 | 0.0035 | 1.5% |
+
+- p is limited by the 2,000 random places (0.0005 is the smallest possible). Some of those places hold real objects or star residue; they were not removed.
+- My rule had two parts. Position and strength passed in every case. The null part asked for under 1% over z 4; three of six fields are at 1.0 to 1.5%. So the bar must be z 5 or the measured p, not z 4.
+- I asked for five objects; three could be tested. 2018 PO175 has no blind peak in S73 or S86, 2003 VS2 waits for S73 1-4.
+- The orbits are drawn with errors of 4 arcsec and 0.6 arcsec/day per track.
+- Sector 86 was loaded after the cut e < 0.9 was chosen. It added two links, both 2007 XV50, and no false one. That is a small but independent check.
 
 ## 19. Pooled view of the four gate fields
 | | fields | over 6.5 | 7 | 7.5 | 8 | 9 |
