@@ -1,4 +1,4 @@
-# Repairs after the check of our methods against their papers (24 December 2026, 17:25 UTC)
+# Repairs after the check of our methods against their papers (24 December 2026, 17:14 UTC)
 
 The owner asked that somebody check that the papers are "properly understood and applied". An Opus reader compared 16 methods in the code with the papers: `assistant/papers-check/methods.md` (sections 1 to 6). No wrong formula was found in the parts read. Two methods are misapplied, and safeguards of the closest paper (Han et al. 2026, arXiv 2611.18452) are missing. The assistant in the app confirmed points 1 and 2 in the code and in the saved results. Read the paper's section yourself before you repair anything; if the reader was wrong, say so.
 
