@@ -1,3 +1,3 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 08:04 UTC. No go-ahead yet (`READY.md` missing on `lead`). Side work: independent shift-and-stack in `tools/e/`, first run on Sector 19 camera 1 CCD 2. No new field has been searched.
+Updated 08:46 UTC. No go-ahead yet (`READY.md` missing on `lead`). Side work: independent shift-and-stack in `tools/e/`. Bienor found blind in S19 1-2 (S/N 79 over 64 tiles, next unrelated peak 7.5). A WCS fault was found and fixed in my code; the same fault is in `search/load.py`, see `NOTE-FOR-LEAD-wcs-bug.md`. No new field has been searched.

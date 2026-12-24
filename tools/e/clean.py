@@ -15,7 +15,7 @@ raw=np.memmap(DIR+'/cube.f4','f4','r',shape=(NT,NY,NX))
 INJ=json.load(open(sys.argv[2])) if len(sys.argv)>2 else None
 TAG='_inj' if INJ else ''
 def wcs():
-    w=WCS(fits.Header.fromtextfile(DIR+'/wcs.hdr')).celestial; w.wcs.crpix[0]-=44; return w
+    h=fits.Header.fromtextfile(DIR+'/wcs.hdr'); h['CRPIX1']-=44; return WCS(h).celestial   # in the header, so that SIP moves too
 def grid():
     """tangent-plane grid: pixel (i,j) of the plane <-> CCD pixel. Scale 21 arcsec."""
     w=wcs(); ra,de=w.all_pix2world([[1023.5,1023.5]],0)[0]
