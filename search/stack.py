@@ -90,30 +90,51 @@ def refine(F, tile, p, sign, xy, dv):
     return cur, float(best), seg
 
 
-def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=12, out=None):
-    F = Field(d, mode, tag); t0 = time.time(); grid = [(x, y) for y in range(0, 2048, SIDE) for x in range(0, 2048, SIDE)]
-    if only: grid = only
-    F.N = np.array(F.N); F.D = np.array(F.D)     # in memory: 5 GB
-    for sign in signs:
-        f = Path(out or F.d) / f'peaks_{mode}{tag}_{"fwd" if sign > 0 else "rev"}.json'; done = json.load(open(f)) if f.exists() else {}
-        for i, (x0, y0) in enumerate(grid):
-            key = f'{x0}_{y0}'
-            if key in done: continue
-            T = F.tile(x0, y0); par, ng = geom.tracks(T, F.cfg)
-            _, _, _, b = noise(F, T, par, sign, x0, y0, 0., 1500, 5); dmin = float(.25 * np.percentile(b.sum(1), 90))
-            m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin)
-            z, idx, bd = stack(F, x0, y0, par, T, sign, dmin); Z = (z - m) / sd
-            pk = (Z == maximum_filter(Z, 9)) & (idx >= 0); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx])[:top]; pxr = np.linalg.norm(T.co[1:3], axis=1).mean() * 100
-            hits = []
-            for k in o:
-                p = par[idx[yy[k], xx[k]]]; c, s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
-                dl = float(np.exp(c[4])); q = sign * T.path(dl, c[2] * dl / pxr, c[3] * dl / pxr) + c[:2]; v = geom.linear(F.t, q, F.tref)
-                hits.append(dict(x=float(c[0]), y=float(c[1]), vx=float(v[0]), vy=float(v[1]), delta=dl, va=float(c[2] * dl / pxr), vb=float(c[3] * dl / pxr),
-                                 z0=float(Z[yy[k], xx[k]]), z=(s - m) / sd, d=float(b.sum()), seg=[round(float(u / np.sqrt(max(w, 1e-3)) / sd), 2) for u, w in zip(a, b)], segd=[round(float(w), 1) for w in b],
-                                 ends=q[[0, -1]].round(1).tolist()))
-            hits.sort(key=lambda h: -h['z'])
-            done[key] = dict(mean=m, sd=sd, ntrack=len(par), nshape=ng, dmin=dmin, dtyp=dmin * 4, hits=hits); json.dump(done, open(str(f) + '.tmp', 'w')); Path(str(f) + '.tmp').rename(f)
-            print(f'{time.time()-t0:.0f}s {mode} {sign:+d} {key} tracks {len(par)} sd {sd:.2f} top', [round(h['z'], 1) for h in hits[:4]], flush=True)
+def one_tile(F, x0, y0, sign, par, T, ng, top):
+    _, _, _, b = noise(F, T, par, sign, x0, y0, 0., 1500, 5); dmin = float(.25 * np.percentile(b.sum(1), 90))
+    m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin)
+    z, idx, bd = stack(F, x0, y0, par, T, sign, dmin); Z = (z - m) / sd
+    pk = (Z == maximum_filter(Z, 9)) & (idx >= 0); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx])[:top]; pxr = np.linalg.norm(T.co[1:3], axis=1).mean() * 100
+    hits = []
+    for k in o:
+        p = par[idx[yy[k], xx[k]]]; c, s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
+        dl = float(np.exp(c[4])); va, vb = c[2] * dl / pxr, c[3] * dl / pxr; q = sign * T.path(dl, va, vb) + c[:2]; v = geom.linear(F.t, q, F.tref)
+        hits.append(dict(x=float(c[0]), y=float(c[1]), vx=float(v[0]), vy=float(v[1]), delta=dl, va=float(va), vb=float(vb),
+                         z0=float(Z[yy[k], xx[k]]), z=(s - m) / sd, d=float(b.sum()), seg=[round(float(u / np.sqrt(max(w, 1e-3)) / sd), 2) for u, w in zip(a, b)],
+                         segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
+    hits.sort(key=lambda h: -h['z'])
+    return dict(mean=m, sd=sd, ntrack=len(par), nshape=ng, dmin=dmin, hits=hits)
+
+
+W = {}
+
+
+def init(d, mode, tag):
+    L.omp_set_num_threads(1); W['F'] = Field(d, mode, tag)
+
+
+def job(a):
+    x0, y0, signs, top = a; F = W['F']; T = F.tile(x0, y0); par, ng = geom.tracks(T, F.cfg)
+    return f'{x0}_{y0}', {s: one_tile(F, x0, y0, s, par, T, ng, top) for s in signs}
+
+
+def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=24, out=None, procs=4):
+    """Resumable: finished tiles are kept in the peaks files."""
+    from multiprocessing import get_context
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+    out = Path(out or d); t0 = time.time(); grid = only or [(x, y) for y in range(0, 2048, SIDE) for x in range(0, 2048, SIDE)]
+    Field(d, mode, tag)          # makes the observer cache once
+    fs = {s: out / f'peaks_{mode}{tag}_{"fwd" if s > 0 else "rev"}.json' for s in signs}; done = {s: json.load(open(f)) if f.exists() else {} for s, f in fs.items()}
+    todo = [(x, y, signs, top) for x, y in grid if any(f'{x}_{y}' not in done[s] for s in signs)]
+    with ProcessPoolExecutor(procs, mp_context=get_context('spawn'), initializer=init, initargs=(d, mode, tag)) as p:
+        for i, f in enumerate(as_completed([p.submit(job, a) for a in todo])):
+            key, r = f.result()
+            for s in signs: done[s][key] = r[s]
+            if i % 4 == 3 or i == len(todo) - 1:
+                for s in signs:
+                    q = Path(str(fs[s]) + '.tmp'); json.dump(done[s], open(q, 'w')); q.rename(fs[s])
+                print(f'{time.time()-t0:.0f}s search {mode}{tag} tiles {i+1}/{len(todo)} top', {s: round(max((h["z"] for h in r[s]["hits"]), default=0), 1) for s in signs}, flush=True)
+    return done
 
 
 if __name__ == '__main__': run(sys.argv[1], sys.argv[2])

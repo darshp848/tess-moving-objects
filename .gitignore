@@ -1,4 +1,5 @@
 data/
+known/
 __pycache__/
 *.so
 *.npy

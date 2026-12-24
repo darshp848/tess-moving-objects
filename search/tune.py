@@ -30,6 +30,6 @@ def go(d, mode, confs, rows=(768, 896), nin=500, V=20.5):
 
 
 if __name__ == '__main__':
-    base = dict(npc=16, knot=2.0, clip=5.); C = [('base', base)]
+    base = {k: clean.CFG[sys.argv[2]][k] for k in ('npc', 'knot', 'clip')}; C = [('base', base)]
     for a in sys.argv[3:]: C.append((a, {**base, **{k: (int(v) if k == 'npc' else float(v)) for k, v in (z.split('=') for z in a.split(','))}}))
     go(sys.argv[1], sys.argv[2], C)

@@ -6,8 +6,8 @@ from astropy.coordinates import SkyCoord
 import astropy.units as u
 ROOT = Path(__file__).resolve().parent.parent / 'data'
 GM = 0.01720209895 ** 2
-RANGES = dict(fast=dict(rate=(6., 18.), delta=(5.5, 30.), dv=.13, seg_dv=.6, nseg=16),
-              slow=dict(rate=(1., 6.), delta=(22., 160.), dv=.10, seg_dv=.35, nseg=9))
+RANGES = dict(fast=dict(rate=(6., 18.), delta=(5.5, 30.), dv=.14, seg_dv=.8, nseg=16, tol=.8),
+              slow=dict(rate=(1., 6.), delta=(22., 160.), dv=.10, seg_dv=.35, nseg=9, tol=.7))
 
 
 def observer(t, center='@10', who='-95'):
@@ -85,9 +85,9 @@ def linear(t, D, tref):
     x = t - t.mean(); return np.tensordot(D - D.mean(-2, keepdims=True), x / (x @ x), axes=(-2, 0))
 
 
-def tracks(tile, cfg, tol=.7):
+def tracks(tile, cfg, tol=None):
     """All trajectories of a tile: list of parameters and node offsets at segment-resolved times."""
-    lo, hi = cfg['delta']; gam = np.geomspace(1 / hi, 1 / lo, 60)
+    tol = tol or cfg['tol']; lo, hi = cfg['delta']; gam = np.geomspace(1 / hi, 1 / lo, 60)
     t = tile.t; k = np.linspace(0, len(t) - 1, 40).astype(int); tk = t[k]
     A = np.c_[np.ones(len(k)), tk - tile.tref]; Q = np.eye(len(k)) - A @ np.linalg.pinv(A)
     shapes = np.array([Q @ tile.path(1 / g, 0., 0., tk, R=tile.R[k]) for g in gam])

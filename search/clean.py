@@ -11,7 +11,7 @@ from scipy.interpolate import BSpline
 from . import prf
 from .clib import corr, crms
 UN, UD = 10., 24.
-CFG = dict(fast=dict(hours=1, npc=16, knot=2.0, clip=5.), slow=dict(hours=3, npc=16, knot=9.0, clip=5.))
+CFG = dict(fast=dict(hours=1, npc=32, knot=1.0, clip=5., red=6), slow=dict(hours=3, npc=16, knot=9.0, clip=5., red=8))
 BLK = 128
 
 
@@ -50,8 +50,14 @@ def block(X, t, cfg, tn):
     return Z / w[:, None], sg, s
 
 
+def asteroids(meta):
+    from .known import load_known
+    K = load_known(meta['sector'], meta['cam'], meta['ccd'])
+    return [(o['V'], np.array(o['track'], float)) for o in K if o['V'] < 19 and o['rate_px_day'] > 20 and len(o.get('track', [])) > 1]
+
+
 def work(a):
-    d, y0, mode, keep, bins, srcn = a
+    d, y0, mode, tag, bins, srcn = a; tag = tag or ''
     d = Path(d); cfg = CFG[mode]; meta = json.load(open(d / 'meta.json'))
     t0 = np.array([b['btjd'] for b in meta['bins']]); idx = np.array([b['bin'] for b in meta['bins']])
     tn = np.array([b['noise'] for b in meta['bins']]); cube = np.load(d / srcn, mmap_mode='r'); half = 3
@@ -64,12 +70,24 @@ def work(a):
         X = F[:, :, x0:x0 + BLK]; r, sg, s = block(X.reshape(T, -1), t, cfg, nz); shp = X.shape[1:]
         # floor on pixel noise: 60% of the block's 20th percentile
         sg = np.maximum(sg, .6 * np.percentile(sg, 20)).reshape(shp); r = r.reshape(X.shape)
-        sd = sg[None] * s[:, None, None]
-        r = np.clip(r / sd, -cfg['clip'], cfg['clip'])
+        r = np.clip(r / (sg[None] * s[:, None, None]), -cfg['clip'], cfg['clip'])
+        # pixels whose residuals stay correlated in time (variable or saturated stars) get less weight
+        G = T // cfg['red']; q = r[:G * cfg['red']].reshape(G, cfg['red'], *shp).mean(1)
+        rho = np.maximum(1, cfg['red'] * (q * q).mean(0) / np.maximum((r * r).mean(0), .05) / 1.2)
+        r /= np.sqrt(rho); sd = sg[None] * s[:, None, None] * np.sqrt(rho)
         R[:, :, x0:x0 + BLK] = r / sd; IV[:, :, x0:x0 + BLK] = 1 / sd**2
     del F
-    N = np.lib.format.open_memmap(d / f'N_{mode}.npy', mode='r+'); D = np.lib.format.open_memmap(d / f'D_{mode}.npy', mode='r+')
-    norm = np.lib.format.open_memmap(d / f'norm_{mode}.npy', mode='r+')
+    # known fast asteroids (V < 19, over 20 px/day) are cut out of the residuals
+    ns = max(1, int(cfg['hours'])); sub = ((np.arange(ns) + .5) / ns - .5) * cfg['hours'] / 24
+    for V, tr, dt in [(*o, q) for o in asteroids(meta) for q in sub]:
+        x, y = np.interp(t + dt, tr[:, 0], tr[:, 1], np.nan, np.nan), np.interp(t + dt, tr[:, 0], tr[:, 2], np.nan, np.nan)
+        rad = 12 if V < 10 else 8 if V < 13 else 5 if V < 15 else 3.6 if V < 17 else 2.6; m = int(rad)
+        for k in np.where(np.isfinite(x) & (y > ya - rad) & (y < yb + rad))[0]:
+            cx, cy = int(round(x[k])), int(round(y[k])); a, b = max(cx - m, 0), min(cx + m + 1, W); c, e = max(cy - m - ya, 0), min(cy + m + 1 - ya, H)
+            if a < b and c < e:
+                yy, xx = np.ogrid[c:e, a:b]; z = (xx - x[k])**2 + (yy + ya - y[k])**2 <= rad * rad; R[k, c:e, a:b][z] = 0; IV[k, c:e, a:b][z] = 0
+    N = np.lib.format.open_memmap(d / f'N_{mode}{tag}.npy', mode='r+'); D = np.lib.format.open_memmap(d / f'D_{mode}{tag}.npy', mode='r+')
+    norm = np.lib.format.open_memmap(d / f'norm_{mode}{tag}.npy', mode='r+')
     sec, cam, ccd = meta['sector'], meta['cam'], meta['ccd']; cy = min(BLK, 2048 - y0)
     for x0 in range(0, W, BLK):
         K = prf.kernel(prf.model(sec, cam, ccd, x0 + BLK / 2, y0 + BLK / 2), half).astype('f4')
@@ -89,14 +107,14 @@ def groups(meta, hours):
     return [np.where(g == k)[0] for k in np.unique(g)]
 
 
-def run(d, mode='fast', src='cube.npy', procs=4):
+def run(d, mode='fast', src='cube.npy', procs=4, tag=''):
     d = Path(d); meta = json.load(open(d / 'meta.json')); bins = groups(meta, CFG[mode]['hours']); T = len(bins)
     t0 = time.time()
-    for n, s in ((f'N_{mode}.npy', (T, 2048, 2048)), (f'D_{mode}.npy', (T, 2048, 2048))):
+    for n, s in ((f'N_{mode}{tag}.npy', (T, 2048, 2048)), (f'D_{mode}{tag}.npy', (T, 2048, 2048))):
         np.lib.format.open_memmap(d / n, mode='w+', dtype='i1', shape=s)
-    np.lib.format.open_memmap(d / f'norm_{mode}.npy', mode='w+', dtype='f4', shape=(16, 16))
-    prf.raw(meta['sector'], meta['cam'], meta['ccd'])
-    jobs = [(str(d), y, mode, None, bins, src) for y in range(0, 2048, BLK)]
+    np.lib.format.open_memmap(d / f'norm_{mode}{tag}.npy', mode='w+', dtype='f4', shape=(16, 16))
+    prf.raw(meta['sector'], meta['cam'], meta['ccd']); print('known asteroids masked:', len(asteroids(meta)), flush=True)
+    jobs = [(str(d), y, mode, tag, bins, src) for y in range(0, 2048, BLK)]
     with ProcessPoolExecutor(procs) as p:
         for k, y in enumerate(p.map(work, jobs)): print(f'clean {mode} row {y} {time.time()-t0:.0f}s', flush=True)
     b = meta['bins']; t = [float(np.mean([b[i]['btjd'] for i in g])) for g in bins]

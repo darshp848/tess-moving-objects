@@ -14,7 +14,7 @@ The magnitude is V from H and G (comets: total magnitude). Published H values ca
 
 Cache (about 1 GB for 55 sectors): $TESS_KNOWN_CACHE or /home/user/tess_cache/known. The first call for a new
 set of 13 sectors runs the integration (about 90 s on one core). After that one CCD takes 2-20 s.
-Asteroids with rate >= 25 px/day are kept to V = 21; if fainter than V = 17 they carry no `track`, `type`, `src` or `bend_px`.
+Asteroids with rate >= 25 px/day are kept to V = 21; if fainter than V = 19 they carry no `track`, `type`, `src` or `bend_px`.
 """
 import gzip, io, json, os, re, sys, threading, time, warnings
 from concurrent.futures import ThreadPoolExecutor
@@ -479,7 +479,7 @@ def build(sector, cam, ccd, use_horizons=True, log=print):
                  delta_au=round(float(d1[h]), 3), rate_px_day=round(rate, 2), vx=round(float(cx[0]), 3), vy=round(float(cy[0]), 3),
                  btjd_mid=round(float(tc), 3), x=round(float(cx[1]), 1), y=round(float(cy[1]), 1), bend_px=round(float(dev), 2),
                  on_chip=[round(float(tb[i[0]]), 2), round(float(tb[i[-1]]), 2)], src=src, **extra)
-        if rate < TRACK_RATE or mv < 17:
+        if rate < TRACK_RATE or mv < 19:
             sel = np.unique(np.r_[i[0], np.arange(i[0], i[-1] + 1, 4), i[-1]]); sel = sel[np.isfinite(xx[sel])]
             z['track'] = [[round(float(tb[e]), 3), round(float(xx[e]), 2), round(float(yy[e]), 2)] for e in sel]
         else:                                   # keep files small
