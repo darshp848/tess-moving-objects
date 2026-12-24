@@ -125,5 +125,6 @@ NSC0300 of Giorgi (Zenodo 25157200) has nearly the same plane (0.26 deg) and siz
 - NSC DR2 single-epoch values, CFHT and SkyMapper images were not opened. No search for a coma or a companion.
 - At most 11 images of other nights were compared per place, not all that exist.
 - Code: `srch.py`, `im.py`, `orb.py` and `ident.py` come from the pair E helper and were adapted; `arch.py` is `tools/b/archives.py`; the TESS tracks come from the linker of session P.
-- Nobody has reviewed this. An independent fit with other code should repeat at least two nights.
+- Nobody has measured the places a second time with other code.
+- **Second orbit fit, worker M, 18:15 UTC** (`code/m_pairA/check_m.py`, `m_pairA_check_m.json`): own integration and light time, observer from astropy, start from a rough guess, the 14 ground places only, no TESS. a 22.2096, e 0.3309, i 30.1295, node 7.9098, q 14.859 au, r 18.424 au (from the Sun, 9 August 2018); scatter 0.05 arcsec per axis, largest residual 0.10. Same orbit. It checks the fit, not the measured places.
 - Nothing was sent to anyone.
