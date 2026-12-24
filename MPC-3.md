@@ -1,6 +1,6 @@
 # MPC-3: positions of A19, A27 and A32 for possible reports
 
-Session `mpc-3`, 24 December 2026, 21:02 to 21:37 (JPL queries for A27 still running) UTC. Rules pushed 21:05 UTC, before the first measurement (`mpc/RULES.md`; one dated addition at 21:30). **Nothing was sent to anyone. No astronomer has checked any of this.** All work was done by AI sessions. "Not in the lists" means only: not found on 24 December 2026 in the lists named in each note.
+Session `mpc-3`, 24 December 2026, 21:02 to 21:41 UTC. Rules pushed 21:05 UTC, before the first measurement (`mpc/RULES.md`; one dated addition at 21:30). **Nothing was sent to anyone. No astronomer has checked any of this.** All work was done by AI sessions. "Not in the lists" means only: not found on 24 December 2026 in the lists named in each note.
 
 | Object | Verdict | Positions, nights | Rms per axis (arcsec) | Largest difference between the two codes | Main doubts |
 |---|---|---|---|---|---|
@@ -22,12 +22,12 @@ Heliocentric, ecliptic J2000, from the reported positions alone, without TESS; f
 3. Names of submitter and measurer are `[submitter]` in all four files.
 
 ## What came out on the way
-- **Positions close to a chip edge are wrong by up to 0.4 arcsec.** Three subagents saw it separately with Gaia stars: about 0.08 arcsec at 15 px, 0.2 to 0.4 at 9 to 13 px. It explains why two exposures of A19 on 12 March 2018 did not fit, and part of the miss of A32 on 5 May 2018. Those three stay out by the rules written before. **Other objects of the search with places within 20 px of an edge should be checked for this.**
+- **Positions close to a chip edge are wrong by up to 0.4 arcsec.** Four subagents saw it separately with Gaia stars: about 0.08 arcsec at 15 px, 0.2 to 0.4 at 9 to 13 px. It explains why two exposures of A19 on 12 March 2018 did not fit, and part of the miss of A32 on 5 May 2018. Those three stay out by the rules written before. **Other objects of the search with places within 20 px of an edge should be checked for this.**
 - 5 May 2018 is the most useful image left out for A32: with it the orbit is about ten times sharper. The rules forbid it because masked pixels lie 3.5 px from its center.
 - For A27 five of 23 exposures fail a rule: three of October 2016 have a faint fixed source 0.8 arcsec away, two fail narrowly. All 23 still fit one orbit.
 - A32: both codes put the places 0.02 to 0.08 arcsec west of Astra's. Not explained.
 - **Time:** 38 DECam exposures against known asteroids: header times are on average 0.5 +- 0.3 s early, as the shutter's travel explains. The scatter between exposures is 1.3 s larger than expected, not explained; it was added to the errors after seeing the results. For these objects 10 s is about 0.01 arcsec.
-- **Known objects:** no match for any of the three in the orbit file and daily update of the Minor Planet Center, 8.9 million isolated tracklets, SkyDex, OrbitSift and JPL. JPL is not finished for A27. The tracklet search was tested on a real one (C1M76NP). SkyBoT refused this machine.
+- **Known objects:** no match for any of the three in the orbit file and daily update of the Minor Planet Center, 8.9 million isolated tracklets, SkyDex, OrbitSift and JPL (every reported night). The tracklet search was tested on a real one (C1M76NP). SkyBoT refused this machine.
 
 ## How independent the two codes are
 Both used the same chips, masks and Gaia stars, so their agreement tests the programs, not the images. The second measurers were told only image names and places rounded to about 2 arcsec. The one for A27 had also seen the general `BRIEF.md`; it holds no place of A27. The first measurers knew the older notes.
