@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 14:46 UTC, 24 Dec 2026.
+Updated 14:55 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -21,11 +21,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0027_1_3 | 40/13, 9/0, **5/0** | 2020 KY7 V 20.2 not found; 2020 OM92 V 20.9 not found; 2024 OZ14 V 21.1 z 18.2; (120061) 2003 CO1 V 21.9 z 8.9; 2022 OU15 V 21.9 not found | 29 | 3/0, 1/0, **1/0** | (671593) 2014 NT86 V 21.4 z 13.1; 2025 MR351 V 22.0 not found | 19 |
 | 0012_1_1 | 39/45, 4/5, **0/0** | C/2014 W2 (PANSTARRS) V 21.8 not found | 18 | 7/5, 2/1, **0/0** | 2011 HP83 V 20.7 not found; 2011 HO60 V 21.9 not found | 10 |
 | 0018_1_1 | 52/49, 8/9, **1/1** | (860375) 2014 AD17 V 20.0 not found; 2020 VF1 V 20.2 z 40.9 | 25 | 3/3, 1/0, **0/0** | none | 17 |
-| 0020_1_2 | not done | | | not done | | |
+| 0020_1_2 | 58/38, 6/3, **1/0** | none | 37 | 9/2, 4/0, **3/0** | 2018 RH138 V 21.9 z 9.2 | 30 |
 
-Total fast, 7 fields, forward/reversed: z 6.5 220/178, z 7.0 38/22, z 7.5 15/1.
+Total fast, 8 fields, forward/reversed: z 6.5 278/216, z 7.0 44/25, z 7.5 16/1.
 
-Total slow, 7 fields, forward/reversed: z 6.5 48/19, z 7.0 23/4, z 7.5 18/0.
+Total slow, 8 fields, forward/reversed: z 6.5 57/21, z 7.0 27/4, z 7.5 21/0.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -40,6 +40,9 @@ Total slow, 7 fields, forward/reversed: z 6.5 48/19, z 7.0 23/4, z 7.5 18/0.
 | 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | none (crossed by (262) Valda V 15.5 (0.64 px, 0.2 d)) | Stretched along the motion with dark patches beside it in parts 3 and 4: probably residue of bright asteroids or stars |
 | 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | none | Small point source, weak in single parts, steady growth; close to the threshold |
 | 0018_1_1 | fast | rev | 123.3 | 1587.3 | 1802.85 | -13.39 | 2.27 | 6.6 | 7.6 | 20.4 | 0.81 | - | - |  |
+| 0020_1_2 | fast | fwd | 737.8 | 731.7 | 1855.67 | 8.58 | -0.35 | 14.7 | 13.1 | 22.2 | 0.87 | - | not yet |  |
+| 0020_1_2 | slow | fwd | 682.8 | 333.8 | 1855.70 | 5.04 | 0.69 | 28.0 | 9.7 | 22.5 | 0.96 | - | not yet |  |
+| 0020_1_2 | slow | fwd | 435.5 | 352.7 | 1855.70 | 3.31 | -0.07 | 52.5 | 8.5 | 22.7 | 0.93 | - | not yet |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -70,3 +73,4 @@ Total slow, 7 fields, forward/reversed: z 6.5 48/19, z 7.0 23/4, z 7.5 18/0.
 | 0027_1_3 | fast | fwd | 1008.8 | 1531.6 | 2048.46 | 7.33 | 0.53 | 18.1 | 8.9 | 22.6 | 0.78 | (120061) 2003 CO1 V 21.9, 0.1 px | match (120061) 2003 CO1, 0.3 px |  |
 | 0027_1_3 | slow | fwd | 2006.5 | 371.2 | 2048.48 | 4.10 | -0.08 | 32.0 | 13.1 | 21.8 | 0.83 | (671593) 2014 NT86 V 21.4, 0.4 px | match (671593) 2014 NT86, 0.8 px (Jupiter 8.83 deg; Saturn 8.19 deg; Pluto 7.45 deg; also: GCT0382 (weak, 10.8 px), 2025 OX343 (weak, 5.9 px), 2025 MC402 (weak, 7.4 px)) |  |
 | 0018_1_1 | fast | fwd | 1314.6 | 1686.1 | 1802.85 | 13.51 | 4.61 | 9.3 | 40.9 | 20.6 | 0.98 | 2020 VF1 V 20.2, 0.1 px | not yet |  |
+| 0020_1_2 | slow | fwd | 1397.9 | 1248.9 | 1855.70 | 3.90 | -0.26 | 39.3 | 9.2 | 22.6 | 0.95 | 2018 RH138 V 21.9, 0.2 px | not yet |  |
