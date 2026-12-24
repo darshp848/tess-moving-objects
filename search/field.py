@@ -25,7 +25,7 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True, nxt=None):
     name = f's{sec:04}_{cam}_{ccd}'; out = ROOT / 'results' / f'part-{part}'; out.mkdir(parents=True, exist_ok=True); f = out / (name + ('' if mode == 'fast' else '_' + mode) + '.json')
     if f.exists(): print('already done', f); return json.load(open(f))
     t0 = time.time()
-    if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)      # a load of this field that is under way
+    fast.wait_ahead(sec, cam, ccd)      # a load of this field that is under way
     free = shutil.disk_usage(ROOT).free / 1e9
     if free < 17 and not (ROOT / 'data' / name / 'cube.npy').exists(): raise SystemExit(f'only {free:.0f} GB free, a field needs 17')
     side = fast.known_aside(sec, cam, ccd) if fast.on('load') else None      # the list of known objects is made while the frames load
@@ -48,7 +48,7 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True, nxt=None):
     raw = {n: {str(t): int(sum(h['z'] >= t for h in H)) for t in (7, 7.5, 8)} for n, H in R.items()}
     truth = [dict(name=o['name'], V=o['V'], rate=o['rate_px_day'], r=o['r_au'], x=o['x'], y=o['y'], on_chip=o['on_chip'],
                   z=max([h['z'] for h in R['fwd'] if o['name'] in [q['name'] for q in h.get('known', [])]], default=None)) for o in K if o['V'] < 22.5 and stack.geom.RANGES[mode]['rate'][0] <= o['rate_px_day'] <= stack.geom.RANGES[mode]['rate'][1]]
-    T['report'] = time.time() - a; m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
+    T['report'] = time.time() - a; T = T if fast.on('report') else {k: v for k, v in T.items() if k not in ('known', 'report')}; m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
                            known_in_range=truth, tiles={n: len(json.load(open(d / f'peaks_{mode}_{n}.json'))) for n in ('fwd', 'rev')},
                            peaks={n: [{k: v for k, v in h.items()} for h in H if h['z'] >= 6.5] for n, H in R.items()})
     out.mkdir(parents=True, exist_ok=True); json.dump(res, open(f, 'w'), default=float)

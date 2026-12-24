@@ -12,18 +12,35 @@ def on(part): v = os.environ.get('TESS_FAST', ''); return v not in ('', '0') and
 
 def lib(name='fast', flags=('-ffp-contract=off', '-fno-math-errno', '-fno-trapping-math')):
     so = H / f'_{name}.so'
-    if not so.exists() or so.stat().st_mtime < (H / f'{name}.c').stat().st_mtime:
+    if not so.exists() or so.stat().st_mtime < max((H / q).stat().st_mtime for q in (f'{name}.c', 'stack.c')):
         t = f'{so}.{os.getpid()}.tmp'; subprocess.check_call(['gcc', '-O3', '-march=native', *flags, '-shared', '-fPIC', '-o', t, str(H / f'{name}.c'), '-lm']); os.replace(t, so)
     return ctypes.CDLL(str(so))
 
 
-L = lib(); P = ctypes.c_void_p; I = ctypes.c_int; G = ctypes.c_long; F = ctypes.c_float
-L.fr_read.argtypes = [P, I, I, P, P]; L.fr_read.restype = G; L.fr_cells.argtypes = [P, P]; L.fr_add.argtypes = [P, P, P, I]; L.fr_add.restype = F; L.fr_half.argtypes = [P, I, P]
-L.cl_read.argtypes = [P, I, I, I, P, P, I, I, I, I, I, P]; L.med0.argtypes = [P, I, I, I, I, P]; L.take.argtypes = [P, I, I, I, I, P, P]; L.submed.argtypes = [P, I, I, P]
-L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P, P]
-L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, P, I, I, I, I, P, P, G, ctypes.c_double, F, P, P, I, I, I]; L.filt.restype = F
-L.stamps_c.argtypes = [P, I, I, I, P, ctypes.c_double, P]
-for _f in (L.stamps_c, L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
+P = ctypes.c_void_p; I = ctypes.c_int; G = ctypes.c_long; F = ctypes.c_float
+
+
+def _open():
+    L = lib()
+    L.fr_read.argtypes = [P, I, I, P, P]; L.fr_read.restype = G; L.fr_cells.argtypes = [P, P]; L.fr_add.argtypes = [P, P, P, I]; L.fr_add.restype = F; L.fr_half.argtypes = [P, I, P]
+    L.cl_read.argtypes = [P, I, I, I, P, P, I, I, I, I, I, P]; L.med0.argtypes = [P, I, I, I, I, P]; L.take.argtypes = [P, I, I, I, I, P, P]; L.submed.argtypes = [P, I, I, P]
+    L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P, P]
+    L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, P, I, I, I, I, P, P, G, ctypes.c_double, F, P, P, I, I, I]; L.filt.restype = F
+    L.stamps_c.argtypes = [P, I, I, I, P, ctypes.c_double, P]
+    for _f in (L.stamps_c, L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
+    return L
+
+
+class _Later:
+    """The library is compiled and opened at the first call, so the old path never needs it."""
+    lock = threading.Lock()
+
+    def __getattr__(s, k):
+        with s.lock: s.__dict__['lib'] = s.__dict__.get('lib') or _open()
+        f = getattr(s.lib, k); s.__dict__[k] = f; return f
+
+
+L = _Later()
 p = lambda a: a.ctypes.data
 
 
@@ -301,9 +318,17 @@ def unique_tracks(X, r=6., n=2):
 def known_list(f, stamp): return json.loads(Path(f).read_text())      # known.match reads the 1 MB list again for every peak
 
 
+def alive(f):
+    try: c = Path(f'/proc/{int(f.read_text())}/cmdline').read_bytes()
+    except (OSError, ValueError): return False
+    return b'search.fast' in c and b'ahead' in c
+
+
 def ahead(sec, cam, ccd):
     """Load the next field and make its list of known objects in a process of low priority. field.main waits for it if it comes to that field."""
-    d = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}'; d.mkdir(parents=True, exist_ok=True); log = open(H.parent / 'data' / f'ahead_{d.name}.log', 'w')
+    d = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}'; d.mkdir(parents=True, exist_ok=True)
+    if alive(d / 'ahead.pid') or (d / 'meta.json').exists(): return      # under way (a restarted field) or ready
+    log = open(H.parent / 'data' / f'ahead_{d.name}.log', 'w')
     q = subprocess.Popen(['nice', '-n', '10', sys.executable, '-m', 'search.fast', 'ahead', *map(str, (sec, cam, ccd))], cwd=H.parent, stdout=log, stderr=log, start_new_session=True); (d / 'ahead.pid').write_text(str(q.pid)); return q
 
 
@@ -356,9 +381,7 @@ def wait_ahead(sec, cam, ccd):
     """If a process of ahead() is still at work on this field, wait for its end; if it died, the normal way starts from the beginning."""
     f = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}' / 'ahead.pid'
     if not f.exists(): return
-    pid = int(f.read_text())
-    if pid == os.getpid(): return
-    while (c := Path(f'/proc/{pid}/cmdline')).exists() and b'ahead' in c.read_bytes(): time.sleep(.5)
+    while alive(f): time.sleep(.5)
     f.unlink(missing_ok=True)
 
 

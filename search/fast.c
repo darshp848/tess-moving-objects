@@ -22,7 +22,7 @@ long fr_read(const uint8_t*raw,int stride,int x0,const float*ref,float*D){ const
   const __m512i sw=_mm512_broadcast_i32x4(_mm_set_epi8(12,13,14,15,8,9,10,11,4,5,6,7,0,1,2,3)),ex=_mm512_set1_epi32(0x7f800000);
   for(int y=0;y<S;y++){ const uint8_t*p=raw+4L*((long)y*stride+x0); float*d=D+(long)y*S; const float*r=ref?ref+(long)y*S:0;
     for(int x=0;x<S;x+=16){ __m512i v=_mm512_shuffle_epi8(_mm512_loadu_si512(p+4*x),sw); __mmask16 ok=_mm512_cmpneq_epi32_mask(_mm512_and_si512(v,ex),ex); fin+=__builtin_popcount(ok);
-      __m512 a=_mm512_maskz_mov_ps(ok,_mm512_castsi512_ps(v)); if(r) a=_mm512_sub_ps(a,_mm512_loadu_ps(r+x)); _mm512_storeu_ps(d+x,a); } }
+      __m512 a=_mm512_castsi512_ps(v); if(ok!=0xFFFF){ __mmask16 nan=_mm512_cmp_ps_mask(a,a,_CMP_UNORD_Q); a=_mm512_maskz_mov_ps(~nan,_mm512_max_ps(_mm512_set1_ps(-3.4028234663852886e38f),_mm512_min_ps(_mm512_set1_ps(3.4028234663852886e38f),a))); } if(r) a=_mm512_sub_ps(a,_mm512_loadu_ps(r+x)); _mm512_storeu_ps(d+x,a); } }
   return fin; }
 /* medians of the 64 x 64 cells of 32 px, every second pixel */
 void fr_cells(const float*D,float*g){ float b[256]; for(int c=0;c<64;c++) for(int e=0;e<64;e++){ int n=0;
