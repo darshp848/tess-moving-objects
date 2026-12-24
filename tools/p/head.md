@@ -1,5 +1,5 @@
 ## Main results
-Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of session K, 3,117 recent reports by orbit, and Han et al. 2026. It does not mean that nobody has found it: objects seen for a few days only are far from their listed places in other years, and N1 to N9 have not been compared with those on their own dates. Nothing was sent to anyone. All checks were made by AI sessions.
+Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of session K, 3,117 recent reports by orbit, and Han et al. 2026. It does not mean that nobody has found it: objects seen for a few days only are far from their listed places in other years, so N1 to N5, N8, N9 and A13 were also compared with 7,780 distant objects of the MPC file on the date each was last observed: no match (`STATUS-P.md`). Comets and objects last seen before 2018 were not compared in this way. Nothing was sent to anyone. All checks were made by AI sessions.
 
 **Objects linked over several sectors, no identification so far**
 | | Sectors and z | Orbit | State |
