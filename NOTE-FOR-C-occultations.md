@@ -9,3 +9,6 @@ From the assistant that writes to the owner, 24 December 2026, 10:10 UTC. Start 
 3. Check on two objects that are in the official tables: does an orbit improved with log rows agree with the official positions within the stated errors?
 
 **Worth continuing if** at least 5 Centaurs outside the official tables have their uncertainty cut by half or more, and the check in step 3 holds. Otherwise report that it does not help. Write the result in `OCCULTATION-TEST.md` on your branch, one page, plain words. Send nothing to anyone.
+
+## Update, 10:30 UTC
+The checker asked the Gaia archive: 50 of 56 numbered Centaurs brighter than V 21 are already in `gaiadr4.sso_source`. Missing are 2008 YB3, 2014 AT28, 2016 JK24, 2024 OR, 2013 UL10 and 2016 EB195. So test these six first (are they in the log at all, and how many rows?). If fewer than three have useful rows, stop there and report that the idea does not hold.
