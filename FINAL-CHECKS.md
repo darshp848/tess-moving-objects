@@ -2,7 +2,7 @@
 
 *Written by an AI session (Claude). No astronomer has checked it. These are additions to `checker: FINAL-CHECK.md`, not repeats. The checks were made with an Opus subagent; no pipeline code was re-run.*
 
-## A. `gaia: GAIA-REPORT.md` at 6dc861d2 (17:36 UTC), checked 17:40 to 17:55 UTC
+## A. `gaia: GAIA-REPORT.md` at 6dc861d2 (17:36 UTC), checked 17:43 to 17:51 UTC
 The null result stands.
 
 | Sentence | Problem | Say instead | Evidence |
