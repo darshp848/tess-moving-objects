@@ -13,3 +13,12 @@ Links: seeds from two pairs 4 to 100 days apart, `link.py` with its default sett
 - Controls: 2-day blocks of the sky moved by random 0.15 to 0.5 deg offsets, with the true and with the mirrored Gaia orbit. Same thresholds.
 
 Region A was used to tune the cuts, so its counts are not a blind test. Region G is.
+
+**24 December 2026, 10:12 UTC. Version 2, after a Fable review and tests on region A only. Region G and its controls have not been linked yet; only its star removal, clump cut (13% of the sky lost) and pair count (512,161) were seen.**
+- Seeds from two pairs: gap 4 to 250 days (was 100). Reason: Echeclus and 29P were lost to gaps of about 200 days.
+- Bound test after the first 4-detection fit loosened to 1.2 times escape speed; radial speed is mostly noise there.
+- Growth keeps the branch with the most detections (was: an earlier branch could block a better one by one detection).
+- Accepted and weak links must be bound, or close to it (1/a above -0.02 per au). Reason: 43% of chance links are unbound.
+- The clump cut uses true angular distances.
+- Pair-and-single seeds stay at 36 days. At 100 days there are 350 seeds per pair, which this machine cannot run.
+- Region A is run again with version 2, and so are its controls.

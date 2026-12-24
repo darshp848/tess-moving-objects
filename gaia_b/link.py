@@ -138,20 +138,53 @@ def solve2(i1,j1,i2,j2,U,R,jd,out):
     if r+3*sq<5.3 or r-3*sq>31 or (sq<0.25*r and np.sqrt(vt2)>np.sqrt(2.1*MU/r)*(1+4*sq/r)) or abs(vr)>np.sqrt(2.1*MU/r)+4*sq/T: return 1e30
     return chi
 @nb.njit(parallel=True,cache=True)
+def quantities(I,J,U,R,jd):
+    """per pair: u(0:3) R(3:6) e(6:9) n(9:12), then e.w n.w e.V n.V, gap, mean time"""
+    Q=np.empty((len(I),18))
+    for a in nb.prange(len(I)):
+        i=I[a];j=J[a];d=jd[j]-jd[i];e=np.empty(3);n=np.empty(3);u=np.empty(3)
+        for q in range(3): u[q]=.5*(U[i,q]+U[j,q]);Q[a,q]=u[q];Q[a,3+q]=.5*(R[i,q]+R[j,q])
+        basis(u,e,n);x0=0.;x1=0.;x2=0.;x3=0.
+        for q in range(3):
+            Q[a,6+q]=e[q];Q[a,9+q]=n[q];w=(U[j,q]-U[i,q])/d;v=(R[j,q]-R[i,q])/d;x0+=e[q]*w;x1+=n[q]*w;x2+=e[q]*v;x3+=n[q]*v
+        Q[a,12]=x0;Q[a,13]=x1;Q[a,14]=x2;Q[a,15]=x3;Q[a,16]=d;Q[a,17]=.5*(jd[i]+jd[j])
+    return Q
+@nb.njit(cache=True,fastmath=True)
+def quick(A,B,T):
+    """first step of solve2 without acceleration, scalars only. False only when solve2 would certainly reject"""
+    D0=(B[3]-A[3])/T;D1=(B[4]-A[4])/T;D2=(B[5]-A[5])/T
+    a0=A[12];a1=A[13];b0=-(A[6]*B[0]+A[7]*B[1]+A[8]*B[2])/T;b1=-(A[9]*B[0]+A[10]*B[1]+A[11]*B[2])/T
+    c0=A[14]-(A[6]*D0+A[7]*D1+A[8]*D2);c1=A[15]-(A[9]*D0+A[10]*D1+A[11]*D2)
+    a2=(B[6]*A[0]+B[7]*A[1]+B[8]*A[2])/T;a3=(B[9]*A[0]+B[10]*A[1]+B[11]*A[2])/T;b2=B[12];b3=B[13]
+    c2=B[14]-(B[6]*D0+B[7]*D1+B[8]*D2);c3=B[15]-(B[9]*D0+B[10]*D1+B[11]*D2)
+    k=1/(12.*SIG*1.42);wa=(A[16]*k)**2;wb=(B[16]*k)**2
+    M00=wa*(a0*a0+a1*a1)+wb*(a2*a2+a3*a3);M01=wa*(a0*b0+a1*b1)+wb*(a2*b2+a3*b3);M11=wa*(b0*b0+b1*b1)+wb*(b2*b2+b3*b3)
+    g0=-wa*(a0*c0+a1*c1)-wb*(a2*c2+a3*c3);g1=-wa*(b0*c0+b1*c1)-wb*(b2*c2+b3*c3);det=M00*M11-M01*M01
+    if det<=0: return False
+    x=(M11*g0-M01*g1)/det;y=(M00*g1-M01*g0)/det
+    if x<3.5 or y<3.5 or x>40 or y>40: return False
+    chi=wa*((a0*x+b0*y+c0)**2+(a1*x+b1*y+c1)**2)+wb*((a2*x+b2*y+c2)**2+(a3*x+b3*y+c3)**2)
+    return chi<=1e5
+@nb.njit(parallel=True,cache=True)
 def seeds(I,J,tt,U,R,jd,g,Tmin,Tmax,cmax,dgmax,cap,first):
-    n=len(I); cnt=np.zeros(n,np.int64); K=np.empty((n,cap),np.int32); tested=np.zeros(n,np.int64)
+    n=len(I); cnt=np.zeros(n,np.int64); K=np.empty((n,cap),np.int32); tested=np.zeros(n,np.int64); Q=quantities(I,J,U,R,jd); gm=np.empty(n,np.float32)
+    H=np.empty((n,4),np.float32)      # hot columns for the first cuts
     for a in nb.prange(n):
-        out=np.empty(6);m=0;b=np.searchsorted(tt,tt[a]+Tmin); i=I[a]; ga=0.5*(int(g[i])+int(g[J[a]]))
+        for q in range(3): H[a,q]=Q[a,q]
+        H[a,3]=0.5*(int(g[I[a]])+int(g[J[a]]))
+    for a in nb.prange(n): gm[a]=0.5*(int(g[I[a]])+int(g[J[a]]))
+    for a in nb.prange(n):
+        out=np.empty(6);m=0;ts=0;b=np.searchsorted(tt,tt[a]+Tmin); A=Q[a]; ga=gm[a]
         while b<n and tt[b]<tt[a]+Tmax:
-            T=tt[b]-tt[a]; k=I[b]; lim=min(0.35,(500.*T+1500)/AS)
-            d2=(U[i,0]-U[k,0])**2+(U[i,1]-U[k,1])**2+(U[i,2]-U[k,2])**2
-            if d2<lim*lim and abs(0.5*(int(g[k])+int(g[J[b]]))-ga)<=dgmax:
-                tested[a]+=1
-                if solve2(I[a],J[a],I[b],J[b],U,R,jd,out)<cmax:
-                    if m<cap: K[a,m]=b
-                    m+=1
+            if abs(H[b,3]-ga)<=dgmax:
+                T=tt[b]-tt[a]; lim=min(0.35,(500.*T+1500)/AS); d2=(H[a,0]-H[b,0])**2+(H[a,1]-H[b,1])**2+(H[a,2]-H[b,2])**2
+                if d2<lim*lim:
+                    ts+=1
+                    if quick(A,Q[b],T) and solve2(I[a],J[a],I[b],J[b],U,R,jd,out)<cmax:
+                        if m<cap: K[a,m]=b
+                        m+=1
             b+=1
-        cnt[a]=m
+        cnt[a]=m;tested[a]=ts
     return cnt,K,tested
 @nb.njit(cache=True)
 def grow(s,k,idx,n,U,R,jd,g,B,cs,ce,ct,pos,gm,tp0,cov,maxarea,used,gapmax,stats):
