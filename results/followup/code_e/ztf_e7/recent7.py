@@ -4,7 +4,7 @@ near those dates only. python recent7.py RUN:STAGE ..."""
 import sys, resource; from e7 import *; from astropy.time import Time
 z = np.load('/root/work/kd/objects.npz'); a_ = z['a']; d = np.flatnonzero((a_ > 5.5) | (a_ < 0)); nm_ = z['name'][d]; arc = z['arc'][d]; tj = z['tj']; el_ = {k: z[k][d] for k in ('a', 'e', 'i') if k in z.files}; D = np.load('/root/work/kd/states.npy', mmap_mode='r'); print('distant objects', len(d), 'states until', Time(tj[-1], format='jd').iso[:10], 'peak memory MB', resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024)
 for q in sys.argv[1:]:
-    n, k = q.split(':'); h, S = pickle.load(open(W + f'run/{n}/stage_{k}.pkl', 'rb')); C = f.Cloud(S, 300, -30, 2950 if n[0] == 'p' else 2650, h=8.); best = {}
+    n, k = q.split(':'); h, S = pickle.load(open(W + f'run/{n}/stage_{k}.pkl', 'rb')); C = f.Cloud(S, 300, -30, 2950 if n[0] in 'pq' else 2650, h=8.); best = {}
     for ts in [f'{y}-{m:02}-15' for y in (2025, 2026) for m in range(1, 13)]:
         t = Time(ts).tdb.jd; ob = (known.eph()[0, 3].compute(t) + known.eph()[3, 399].compute(t)) / known.AU; i = int(np.argmin(abs(tj - t))); Y = np.array(D[i][d], float); dt = t - tj[i]
         def view(dt, ob, t): p = Y[:, :3] + Y[:, 3:] * dt - orbit.GM * Y[:, :3] / np.linalg.norm(Y[:, :3], axis=1)[:, None]**3 * dt**2 / 2; w = p + known.sun_state(t)[0][0] - ob; w = w - Y[:, 3:] * (np.linalg.norm(w, axis=1) / orbit.C)[:, None]; return w / np.linalg.norm(w, axis=1)[:, None], np.linalg.norm(p, axis=1)

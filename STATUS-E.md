@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 16:27 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 16:35 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -67,9 +67,10 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0011_1_1 | 69/48, 6/8, **0/0** | - | 33 | 15/4, 3/1, **2/1** | Dziewanna V 19.7 z 47.1; 2010 EL139 V 21.2 z 15.7 | 25 |
 | 0006_1_1 | 59/53, 6/6, **1/1** | 2010 TH V 22.0 z 6.8 | 33 | 15/16, 7/3, **7/0** | 2010 WN75 V 21.6 z 15.3; 2012 VB116 V 22.0 z 8.9; 2014 WC510 V 22.1 z 8.1; 2014 WU509 V 22.1 z 9.8; 2012 YF12 V 22.3 z 10.5; 2012 XW159 V 22.5 z 9.0 | 24 |
 | 0010_1_2 | 81/46, 8/0, **3/0** | - | 39 | 7/1, 3/0, **1/0** | - | 29 |
-| 0008_1_2 | not done | not done |
+| 0008_1_2 | 43/48, 10/4, **5/1** | 2013 XZ8 V 19.1 z 55.3; 2015 BF568 V 22.3 z 8.3 | 36 | 9/8, 3/2, **2/1** | 2014 BZ57 V 20.7 z 29.5; 2014 BE70 V 22.0 z 10.7 | 27 |
+| 0020_1_1 | not done | not done |
 
-Totals at z >= 7.5, known objects included: fast 51 forward, 4 reversed; slow 59 forward, 6 reversed.
+Totals at z >= 7.5, known objects included: fast 56 forward, 5 reversed; slow 61 forward, 7 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -126,3 +127,6 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0010_1_2 | fast | 1476.7 | 1239.0 | 1582.56 | -17.91 | -0.80 | 4.8 | 7.6 | nothing | not run |
 | 0010_1_2 | fast | 729.0 | 896.3 | 1582.56 | -17.23 | -0.42 | 4.4 | 7.5 | nothing | not run |
 | 0010_1_2 | slow | 82.8 | 630.7 | 1582.56 | -1.67 | -0.16 | 89.7 | 7.6 | nothing | not run |
+| 0008_1_2 | fast | 442.9 | 536.8 | 1529.71 | -14.63 | 2.28 | 10.2 | 7.8 | not run | not run |
+| 0008_1_2 | fast | 494.5 | 1452.2 | 1529.71 | -15.93 | -4.91 | 7.4 | 7.8 | not run | not run |
+| 0008_1_2 | fast | 1052.4 | 70.1 | 1529.71 | -11.33 | 3.91 | 11.9 | 7.6 | not run | not run |

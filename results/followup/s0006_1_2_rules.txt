@@ -12,3 +12,4 @@ AMENDMENT, second try for q1, and first use for the control and q2: the first st
 Thu Dec 24 16:09:31 UTC 2026 CHANGE for speed, before any result of dense.py was seen: 800,000 orbits, best 2,000 improved, 4 shifted places instead of 12.
 Thu Dec 24 16:17:51 UTC 2026 RESULT dense stage q1: 37 images within 60 days, best S/N 8.4 (gain 34.1), 4 shifted places at most S/N 6.6 (gain 18.2). Best orbit a 39.9, e 0.11, i 33.0, r 41.1. Forward tests follow; days beyond 60 not seen.
 Thu Dec 24 16:27:12 UTC 2026 RESULT q1, days -130 to 110: 39 new images, S/N 9.1 against at most 5.3, p 0.005: passes. The two deciding tests are not seen yet.
+Thu Dec 24 16:35:58 UTC 2026 RESULT q1, days 200 to 470: 62 new images, S/N 13.1 against at most 4.7, p 0.005: passes. One deciding test left.
