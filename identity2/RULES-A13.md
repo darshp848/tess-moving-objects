@@ -1,0 +1,15 @@
+# A13 in ZTF: rule, written before any image list or pixel of these places was opened by this session
+
+Written 15:34 UTC, 24 December 2026 (machine clock). A13 = S20 1-1 slow (1120.4, 1823.7), z 7.3, with S47 1-1 slow (1704.9, 1823.1), z 8.3. Part 1 did not name it: no published object of the lists in RULES-Q.md passes the screen. Place at mid-sector: RA 117.96, Dec +40.84 (JD 2458855.7) and RA 122.59, Dec +40.17 (JD 2459593.4). Region from the two TESS lines (one sigma): 5 arcsec at mid-sector, 32 x 6 arcsec 45 days before, 31 x 5 after; in the second season 4 arcsec, 22 x 4 at the ends. TESS V 22.3 and 22.7, so r about 21.7 to 22.3.
+
+**Images.** ZTF difference images (scimrefdiffimg) in g, r and i, list from IRSA, 45 days on each side of mid-sector: season 1 around S20, season 2 around S47. Listed depth over 20.0; at most 8 per night and filter, deepest first. Matched filter with the image's own PSF. Dropped: images whose noise is off by 1.6 or more from the listed one, blank ones; pixels beyond 5 sigma are masked; no image may carry more than 15% of the weight. Colours fixed at g - r = 0.5, r - i = 0.2.
+
+**Season 1.** 30,000 orbits drawn from the joint fit of both TESS lines (bound or not); best summed S/N, then the best 20 are improved by small random steps (6 rounds of 60 trials each). The same search, with the same orbits and the same steps, at 2,000 places shifted by 25 to 170 arcsec. **Pass: S/N at least 7, and fewer than 10 of 2,000 shifted searches (0.5%) reach it.**
+
+**Season 2.** The orbit is frozen: 400 orbits drawn from what season 1 and the TESS lines allow (weight exp(z^2/2) times the TESS prior). Nothing of season 2 goes into them. Highest S/N over the 400. The same bundle at 2,000 shifted places, 25 to 170 arcsec. **Pass: S/N at least 5, and fewer than 10 of 2,000 as good.** Season 2 is run and reported also if season 1 fails, but then it cannot make a pass.
+
+**Reverse order** (season 2 first, season 1 predicted) is made afterwards for information only. It cannot turn a failure into a pass.
+
+**Controls, run with the same code before A13:** the two other slow pairs of the same two CCDs, objects published by others: P9c0002 (S20 (331.0, 364.0), S47 (830.6, 576.2)) and very probably TESS TNO-3 (S20 (534.1, 725.0), S47 (1179.9, 886.4)). If neither passes, a failure of A13 says nothing. Also given: the S/N that a source of r 22.0 and 22.5 would have on the best orbit, so that a miss can be read.
+
+**If both pass:** joint orbit of all images of both seasons, then the lists of part 1 again with that orbit, then other archives, each with a rule of its own. One pass of both seasons is a sum of many nights, not a sighting on one night.
