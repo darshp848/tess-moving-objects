@@ -11,7 +11,7 @@
 3. Two unmatched peaks from a test chip outside `FIELDS.csv` (S44 1-3), for you to take or leave: slow z 14.7 at RA 43.387, Dec +26.616, 4.8 px/day; fast z 11.0 at RA 40.078, Dec +16.907, 7.3 px/day (mid-sector, BTJD 2512.32, seen from TESS). Point-like. Compared only with today's MPC orbits, JPL comets and JPL's identification service: nothing fits. Recent lists and unlinked sightings were **not** checked. One sector: peaks only.
 4. The ecliptic is usable for the slow range, not yet for the fast one (proposal 5).
 
-Final (corrected after a check by a second helper), 18:13 UTC, 24 December 2026. First version 17:03. M = measured here or from the run's records, P = from a paper, E = estimated by a rule, G = guessed.
+Final (corrected after a check by a second helper), 18:16 UTC, 24 December 2026. First version 17:03. M = measured here or from the run's records, P = from a paper, E = estimated by a rule, G = guessed.
 
 ## Proposals, best first
 
