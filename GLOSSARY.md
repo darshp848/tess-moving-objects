@@ -70,3 +70,14 @@
 - **Difference image**: a picture with an earlier picture of the same sky taken away, so that only changes remain.
 - **Preprint**: a paper posted before other experts have reviewed it.
 - **Magnitude limit at 50% (V50)**: the brightness at which a search finds half of the objects.
+
+## Added 11:50 UTC
+- **DECam**: a large camera on a 4 m telescope in Chile. Its old pictures are public.
+- **CFHT**: a 3.6 m telescope in Hawaii.
+- **g, r, i, z, u**: colour filters, from blue (u, g) through red (r) to near infrared (i, z).
+- **Arc**: the span of time over which an object has been seen. Longer arcs give better orbits.
+- **Astrometry**: measuring exactly where on the sky something is.
+- **Stack**: several pictures added together to bring out faint things.
+- **State vector**: an object's position and speed at one moment; enough to work out its whole orbit.
+- **Precovery**: finding an object in pictures taken before anyone knew about it.
+- **Confirmed from the ground** (this project's phrase): seen on one orbit in pictures from another telescope. It is not an official discovery.

@@ -1,5 +1,7 @@
 # Alerts (newest first)
 
+**24 Dec 11:50 UTC. Signal 3 now holds up in my test.** The lead reports it in archive images from 2016 to 2021 and I reproduced the orbit (42 au, fits to 0.1 arcsec). It is **not a Centaur** (it is beyond Neptune). I did not check the image pixels. Say "seen from the ground, in no list searched", not "new" or "discovered". Nothing has been reported to anyone. This replaces my earlier claim-38 alert.
+
 **24 Dec 10:58 UTC. Claim 38: signal 3 should not yet be called a candidate.** The one-orbit fit that the project's own rule requires is not committed, the chance figure (3%) was worked out differently from the rule, and the second-month peak is at the noise level (that chip has 8 certainly false peaks above the same floor of 6.5). Say "a possible match, still being tested".
 
 **24 Dec 10:06 UTC. Claim 29 misleads.** The $15 million station network is designed to weigh a hidden planet using known asteroids, **not to find new small objects**. And a volunteer network of 64 stations (RECON) already exists. Claim 25: the full Rubin Data Preview 2 (not only the early one) has been live since 15 December.

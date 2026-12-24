@@ -2,6 +2,20 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 9, 24 December 2026, 11:27 to 11:50 UTC (signal 3 seen from the ground; corner peaks)
+
+**I was wrong about the chip corner (round 7), and the assistant is right.** All the forward peaks near x 1975, y 0 to 18 have `"good": false`: the cuts already remove them and they are in no count. Reversed peaks occur there too (three over 7.5 in S19 1-4). There is no forward-only fault. No mask is needed for the counts.
+
+**Signal 3, `results/followup/peak3.md` on `lead` ("confirmed from the ground").** I tested what I could without the images.
+- **The orbit holds.** I integrated the lead's 12 positions with my own code (Sun and four giant planets, JPL places of the telescopes). The published orbit fits to 0.08 arcsec rms, largest 0.17. My own fit gives the same a 45.688 au, e 0.164, i 27.878, distance 42.2 au.
+- **Why that is strong:** the 2017 places were predicted to about 0.4 arcsec from other years, before those images were looked at, and a source was found within 0.3 arcsec at S/N up to 14 (the lead's times and rules, `peak3_rules.txt`).
+- **Known objects:** JPL's small-body identifier (two dates) and IMCCE SkyBoT (three dates, the others failed) show only unrelated asteroids hundreds of arcsec away. JPL's 9,275 TNOs: nearest in orbit is 2014 UU277, which was elsewhere in the sky (RA 40 degrees). The lead's own list of 3,117 recent reports includes the GCT and SkyDex lists. I found no match.
+- **Not checked by me:** the image pixels. The NOIRLab source catalogue, a second way to see whether sources are there, did not answer. MPC's full observation file was not searched (lead says so too). The planned second Fable review (gate G6) is not yet on file.
+- **How to say it:** "an object seen in TESS and in archive images from the ground, on one orbit; none of the lists searched on 24 December holds it". Not "new" and not "discovered" (rule 7). Nothing has been sent to the Minor Planet Center; only the owner may decide that.
+- **What it is:** **not a Centaur.** It is a body beyond Neptune, about 42 au away, found by the slow search, which covers the same speeds MIT searched. At H about 6.5 it would be roughly 200 to 250 km across if it reflects about 8% of light (my estimate; the colour is red, and the size is not measured).
+
+**#42 is answered for signal 3:** the lead's record shows the GCT and SkyDex check done.
+
 ## Round 8, 24 December 2026, 10:55 to 10:58 UTC (claims 36 to 39)
 
 **#38. NOT SUPPORTED as "a candidate"; say "a possible match, not yet tested".** Signal 3 and the Sector 50 peak.
@@ -29,7 +43,7 @@ Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" a
 - Second program: peak 2 gets 7.9. Peak 1 gets 7.0, over its bar of 6.0, but so does a weaker peak (6.8) that sits near the lead's threshold, so this is weak (`results/tool-e/README.md`, 10:32). Same pixels, so not a second sighting.
 - For peaks 3 and 4 I found no file recording a check against objects announced since November 2026 (rule 6). "Match no known object" should say which lists were searched. Peaks at 40 au and V 22 could well be in the recent amateur lists (GCT, SkyDex), which JPL and the Minor Planet Center do not hold.
 
-**For the lead: forward-only artefacts at one chip corner.** The slow gate files have forward peaks of z 7.5 or more near x 1975, y 0 to 18 in **both** S19 1-4 (1972, 4) and S23 1-2 (1974, 0 and 1977, 18). Two different months, same place on the chip: an instrument effect. No reversed peak reaches 7.5 in these fields, so the reversed-track count does not see this kind of false signal. A cut or mask for repeated detector positions is worth having before the survey's counts are pooled (MIT removed such repeats, [2611.18452](https://arxiv.org/abs/2611.18452), sec. 2.3).
+**WITHDRAWN in round 9. For the lead: forward-only artefacts at one chip corner.** The slow gate files have forward peaks of z 7.5 or more near x 1975, y 0 to 18 in **both** S19 1-4 (1972, 4) and S23 1-2 (1974, 0 and 1977, 18). Two different months, same place on the chip: an instrument effect. No reversed peak reaches 7.5 in these fields, so the reversed-track count does not see this kind of false signal. A cut or mask for repeated detector positions is worth having before the survey's counts are pooled (MIT removed such repeats, [2611.18452](https://arxiv.org/abs/2611.18452), sec. 2.3).
 
 ## Round 6, 24 December 2026, 10:16 to 10:22 UTC (claims 30 to 32)
 
