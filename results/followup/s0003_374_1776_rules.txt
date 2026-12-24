@@ -1,0 +1,76 @@
+2026-12-24 11:45:22 UTC. RULE 1 for ground images of peak S3 1-3 slow (373.7, 1776.3), z 8.4.
+Written before any image pixel was downloaded or looked at. So far only exposure lists and chip outlines were read.
+
+Orbit cloud: the straight sky track of Sector 3 with errors 4 arcsec and 0.5 arcsec/day per axis, distance drawn flat in
+ln(r), radial speed flat, all bound orbits (e < 1), forward and backward. Seen from the telescope (topocentric, light time).
+Images (DECam, Dark Energy Survey, 90 s each, chips in the Legacy Surveys DR10 viewer) that hold part of the cloud:
+ image               band mid-time MJD   predicted RA, Dec       1 sigma E, N (arcsec)   share of the cloud on a chip
+ c4d_180921_083548   i    58382.35872    25.87509 -6.25838       7.9   7.8               about 65% (chip edge)
+ c4d_181019_042521   z    58410.18479    25.21849 -6.55129       9.0   9.2               all
+ c4d_181130_040106   r    58452.16795    24.26813 -6.78198       35    106 (long, thin)  about 92%, two chips
+ c4d_181130_040304   g    58452.16932    24.26810 -6.78198       35    106               about 92%, two chips
+Expected brightness from TESS: V about 22.9 (22.4 plus the 0.5 mag correction), so r 22.3-22.7, i 21.9-22.5, z 21.7-22.4,
+g 23.1-23.7.
+
+An image counts only at 5 sigma point-source depth (AB) of g 24.1, r 23.3, i 22.9, z 22.6 or deeper, measured at the place.
+Pass for a source in one image:
+ a) S/N >= 5 (smoothed image, noise from the scatter of the smoothed image);
+ b) inside the 95% region: chi2 (2 dof) < 5.99 with the covariance of the cloud plus 0.2 arcsec per axis;
+ c) S/N < 3.5 within 2 pixels of the same sky place in each of up to 12 images of other nights, same band first and deepest
+    first, then the other bands; at least 3 such images are needed; the mean of these maps must also be < 3.5;
+ d) star-like: fitted width between 0.75 and 1.35 of the median of stars in the same image.
+Order: Sept i and Oct z are tested first with the TESS cloud alone. Every pair (Sept, Oct) of passing sources, and each single
+passing source if the other image has none, gets a joint orbit with the TESS track; it stays only if chi2 p > 0.01 and bound.
+Only then is the 30 Nov region computed from that joint orbit (written here with a time before the look) and the r and g
+images are tested with the same rule at that smaller region.
+Brightness must be in line with one object: colours g-r 0.3 to 1.3, r-i -0.1 to 0.7, i-z -0.2 to 0.6, each with 0.4 mag for errors
+and rotation; V from the ground within 0.6 mag of 22.9. A miss of this item is reported, not hidden.
+Control: the same test at 50 shifted places on the same chip, the number that pass is given for each image.
+Words: one night passing = linked candidate. Two or more nights passing on one orbit = confirmed from the ground.
+If a deep enough image has nothing in the region where the whole cloud is covered, that counts against the peak.
+
+2026-12-24 11:51:19 UTC. RESULT 1.
+ 19 Oct z (5 sigma depth z 22.34, so 0.26 mag SHALLOWER than the rule asks: strictly this image does not count):
+   one source of 3 passes: S/N 8.0, z 21.83, chi2 1.8, width 0.79 of the stars, other nights at most 0.9 (11 images),
+   RA 25.215138 Dec -6.550192. Control: 0 of 50 shifted places.
+ 21 Sep i: only 20% of the cloud is on good pixels (chip edge). No passing source. Says little.
+RULE 2 for the 30 Nov images, written before any pixel of 30 Nov was downloaded.
+ Joint orbit: S3 track plus the 19 Oct position (0.15 arcsec). All bound orbits.
+ r 24.26058 -6.76119, g 24.26055 -6.76119, covariance E,N (arcsec^2) [[771, 2088],[2088, 8205]]: a long thin region, about 0.5 by 6 arcmin.
+ Same test a) to d) as rule 1. In addition, because r and g were taken 118 s apart:
+ e) the same source must pass in both, and the two places must agree within 0.4 arcsec (the orbit moves less than 0.1;
+    a main-belt asteroid moves about 0.5 to 1.2 arcsec).
+ f) the joint orbit of track, Oct and Nov places must have chi2 p > 0.01.
+ The region is large, so one pass here is not enough by itself: the orbit from it must then predict DES images of other years
+ (rule 3, to be written before looking at them).
+
+2026-12-24 11:57:10 UTC. RESULT 2. In both images of 30 Nov exactly one source passes in the region, the same one (chip S16):
+ r 24.264752 -6.738673 S/N 27.8, r 22.09, width 1.10, other nights at most 2.0 (11 images); depth r 23.95 (counts)
+ g 24.264724 -6.738670 S/N 19.5, g 22.69, width 1.11, other nights at most 1.6 (11 images); depth g 24.16 (counts)
+ Control: 15 (r) and 10 (g) of 50 shifted places hold a passing source, so a pass by chance is NOT rare in this large region.
+ The pair must therefore be proven by an orbit that predicts other images.
+
+2026-12-24 12:10:56 UTC. JOINT ORBIT of the S3 track, 19 Oct z and 30 Nov r, g: chi2 0.8 for 10 numbers and 6 parameters. r 31.1 au
+(30.5 to 31.9, 95%), i 15.7, prograde. Track and Nov alone predict 19 Oct with an error of 0.7, 2.8 arcsec at 1 sigma 4.6, 8.0.
+ 21 Sep i again: only 28% of the joint cloud is on the chip. No passing source there. Not a test.
+RULE 3 for DECam images of 2017, written before any pixel of 2017 at these places was looked at (some of these images may have been
+ loaded as "other nights" for the 2018 places; their S/N was then read only at the 2018 places).
+ Images and share of the joint cloud on their chips (places along the cloud, viewer list):
+  170914_090248 i 1.00 | 170918_084653 r 1.00 | 171022_054435 g 0.43 | 171030_045329 i, 045528 z 0.71 | 171109_043100 i 0.29 | 171115_035317 r, 035515 g 0.14
+ The region in each is a band about 1760 by 70 arcsec (95%), centred for 14 Sep at 23.9671 -7.1271, for 18 Sep at 23.8858 -7.1744.
+ For any orbit of the cloud the 14 Sep place fixes the 18 Sep place to 0.4 arcsec and the Oct and Nov places to 2 to 5 arcsec.
+ 1. In 14 Sep i and 18 Sep r list all sources with S/N >= 5 in the band, S/N < 3.5 at that place in up to 12 images of other nights
+    (at least 3), mean < 3.5, width 0.75 to 1.35 (as rule 1). Depth needed i 22.9, r 23.3.
+ 2. A pair is a match if a source of 14 Sep carried along the cloud lands within 1.5 arcsec of a source of 18 Sep, i 21.2 to 22.4, r 21.5 to 22.7.
+ 3. Each match gets a full joint orbit with all places (chi2 p > 0.01). That orbit must then predict the later 2017 images: a passing source
+    within the 95% ellipse in every image that is deep enough and has the place on good pixels free of a catalog source within 1.5 arcsec.
+ Pass = one match survives 3 with at least one more night, or, if no later chip holds the place, the pair itself plus the 2018 images.
+ Control: the 18 Sep list shifted 50 times by 10 to 200 arcsec; number of shifts with a match.
+ Fail = no match although both chips cover the band: then the 30 Nov or the 19 Oct source, or both, are other objects.
+
+2026-12-24 12:12:03 UTC. Message from worker C: a second TESS track (S30 1-3, x 48.2 y 1740.5, z 7.07) passed the rule written for it.
+ Rule 3 (2017 band) was started and stopped before it gave any output; no 2017 result was seen. It is replaced by rule 4.
+ Two TESS sectors alone (no ground data) predict: 19 Oct 25.21720 -6.54983 (sd 7.8, 4.7), 30 Nov 24.27230 -6.73690 (sd 23, 7).
+ The sources already found lie at chi2 0.94 and 1.38 (2 dof). This check was made after the sources were found, not before.
+ S3 plus ground, without S30, predicts the S30 track: chi2 1.4 for 4 numbers (loose: spread 280 sigma along the path).
+ Joint fit of both tracks and three images: chi2 2.3 for 14 numbers, r 30.93, a 39.1 +- 0.5, e 0.30, i 15.635.
