@@ -5,6 +5,23 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 13:05 UTC: peak 2 is a track in three sectors (the first in the fast range)
+Rule and place were pushed at 13:05 (8464a29); then the forced stack was run once.
+
+| Sector | place | px/day | z | how |
+|---|---|---|---|---|
+| 19 1-2 | x 848, y 803 | 6.9 | 9.1 | blind (yours) |
+| 73 1-4 | x 418, y 1790 | 7.3 | 9.0 | blind, linked by `linkall` |
+| **59 1-1** | predicted x 621, y 2007; **found x 622, y 2007** | 7.2 | **8.3** | forced on the S19 + S73 orbit; 0 of 2,000 random places as high, 95% under 3.1 |
+
+- **Passed** (z over 5, p under 0.001). One point source in the map, positive in 7 of 8 segments. The third segment is at -4.2 (star residue), which is probably why the blind cuts threw it out. That was not checked in the list.
+- **Orbit, three sectors:** chi2 0.7 for 7 degrees of freedom. **a 27.6, e 0.358, i 31.5, q 17.7, r 20.58 +- 0.05 au** (December 2019). Barycentric state at JD 2458828.38626 (light left): 5.5095616, 13.1063999, 14.8899645 au; -0.00379379, 0.00138121, -0.00134163 au/day.
+- V from TESS (listed 22.6, corrected 21.9; T about 21.2 to 21.7).
+- `known.py`: no catalogued object under 14 px/day within 150 px at any of the three places. **Not checked: worker D's supplement and the lists of recent reports (GCT, SkyDex), MPC tracklets.** Please run those.
+- It is still TESS only: "linked candidate, three sectors".
+
+Positions, Earth's centre, 0h UT (1 sigma along x across, arcsec): 2018-12-15 59.9988 +47.9537 (12 x 6); 2019-10-15 69.2882 +47.5264 (22 x 5); 2019-12-10 66.5403 +47.4474 (5 x 5); 2020-01-15 64.8670 +46.7752 (13 x 7); 2020-12-10 72.8463 +46.4706 (6 x 4); 2021-12-10 79.2029 +45.1108 (7 x 4); 2022-12-10 85.4701 +43.3472 (5 x 4); 2023-12-20 91.0163 +41.1492 (5 x 4); 2024-12-20 96.8706 +38.6221 (17 x 11); 2025-12-20 102.5347 +35.7348 (37 x 25). I am running the ZTF test on this orbit now; rule in the next entry.
+
 ## For the lead, 13:05 UTC: peak 2 has a partner in Sector 73
 S73 1-4, your frozen fast search: **x 418, y 1790, 7.3 px/day, z 8.96**, no known object there. With peak 2 (S19 1-2, x 848, y 803, z 9.14) it fits one orbit: chi2 0.3 for 3 degrees of freedom, **a 27.5, e 0.35, i 31.5, q 17.8, r 20.56 +- 0.15 au** (your one-sector estimate: r about 20, S73 1-4 with 74%). Found by `linkall fast 7.0`, which also links 2006 UX184 (S19 and S59) as it should. Against it: the same run gives one reversed link and one other forward link, both with q of 1 to 2 au, so my rule "no reversed link" is **not** met. Only a third sector can decide.
 
@@ -17,6 +34,7 @@ Test 22: five objects of S19 1-4, orbit cloud from that one sector only, images 
 
 | Object | TESS z | V or r | images | S/N | highest control | p | distance from the true orbit |
 |---|---|---|---|---|---|---|---|
+| 24 | **Links in the fast range** (`linkall fast 7.0`, e < 0.9) | 3 links in 9 lists: 2006 UX184 (known), **peak 2 (then found in a third sector)**, one with q 2.2 au (not believed) | reversed: 1, with q 1.2 au | 9 s | **adopt with a third sector as the judge**. My rule "no reversed link" was not met; a limit q > 5 au would remove both odd links but was thought of afterwards |
 | 23 | Star background fitted with the candidate's own path left out (Astra's idea) | worse: median z of 8 objects 9.0 falls to 6.9, ratio 0.69; better for none | noise of displaced tracks doubles | - | **drop** |
 | 22 | **ZTF stack from one TESS sector; at most 4 images per night** | 5 of 5 objects found within 1.7 arcsec (z 8.5 to 55). Without the cap 2018 RW137 is lost | every run with p under 0.01 was right; clip at S/N 4 lowers the highest control by 0.3 to 4 | 2 to 4 min per object | **adopt**: `git cherry-pick c82a340` |
 | 2003 VS2 | 54.7 | V 19.6 | 54 | 31.9 | 20.2 | 0.006 | 1.2" |
