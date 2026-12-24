@@ -15,8 +15,8 @@ t0 = time.time(); rows = []; names = []; ep_cache = {}
 for l in gzip.open(sys.argv[1], 'rt', encoding='latin1'):
     if len(l) < 160 or not l[26:35].strip(): continue
     try:
-        e = l[20:25]; ep_cache.setdefault(e, unpack_epoch(e)); H = float(l[8:13]) if l[8:13].strip() else np.nan
-        rows.append((ep_cache[e], float(l[26:35]), float(l[37:46]), float(l[48:57]), float(l[59:68]), float(l[70:79]), float(l[92:103]), H)); names.append(l[0:7].strip() + ' | ' + l[166:194].strip() + ' | obs ' + l[117:122].strip() + ' opp ' + l[123:126].strip() + ' arc ' + l[127:136].strip() + ' | last ' + l[194:202])
+        e = l[20:25]; H = float(l[8:13]) if l[8:13].strip() else np.nan
+        rows.append((ep_cache[e] if e in ep_cache else ep_cache.setdefault(e, unpack_epoch(e)), float(l[26:35]), float(l[37:46]), float(l[48:57]), float(l[59:68]), float(l[70:79]), float(l[92:103]), H)); names.append(l[0:7].strip() + ' | ' + l[166:194].strip() + ' | obs ' + l[117:122].strip() + ' opp ' + l[123:126].strip() + ' arc ' + l[127:136].strip() + ' | last ' + l[194:202])
     except (ValueError, KeyError): pass
 A = np.array(rows); print('MPCORB orbits read', len(A), 'in %.0f s' % (time.time() - t0), 'newest last-observation date', max(n[-8:] for n in names), flush=True)
 ep, M0, peri, node, inc, ecc, a, H = A.T

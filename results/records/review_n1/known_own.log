@@ -1,0 +1,106 @@
+MPCORB orbits read 1603986 in 6 s newest last-observation date 20261224
+(1a) elements a 20-34, e 0.30-0.60, i 18.9-30.9: 42
+    a 20.29 e 0.575 i 24.76 node 119.3 peri 354.8 M 136.5 H 7.1  05145 | (5145) Pholus | obs 392 opp 31 arc 1977-2025 | last 20250622
+    a 20.66 e 0.473 i 19.76 node 78.6 peri 115.9 M 75.9 H 9.1  C0061 | (120061) 2003 CO1 | obs 267 opp 18 arc 2002-2020 | last 20200628
+    a 29.87 e 0.566 i 19.68 node 46.8 peri 108.1 M 35.9 H 7.8  V0071 | (310071) 2010 KR59 | obs 507 opp 16 arc 2005-2025 | last 20250720
+    a 30.71 e 0.315 i 19.26 node 234.3 peri 225.4 M 65.7 H 7.2  V6179 | (316179) 2010 EN65 | obs 218 opp 21 arc 1989-2026 | last 20260701
+    a 21.97 e 0.367 i 22.48 node 156.9 peri 327.4 M 97.7 H 10.2  g7507 | (427507) 2002 DH5 | obs 52 opp 6 arc 2002-2018 | last 20180410
+    a 21.26 e 0.384 i 24.31 node 8.5 peri 96.2 M 323.9 H 7.8  n9522 | (499522) 2010 PL66 | obs 621 opp 17 arc 2010-2026 | last 20261118
+    a 23.17 e 0.520 i 20.45 node 215.9 peri 233.4 M 321.5 H 6.4  q3727 | (523727) 2014 NW65 | obs 977 opp 17 arc 2010-2026 | last 20261221
+    a 31.89 e 0.410 i 26.47 node 159.2 peri 234.8 M 13.2 H 8.7  q3734 | (523734) 2014 QV441 | obs 162 opp 15 arc 2010-2026 | last 20261108
+    a 25.18 e 0.311 i 22.80 node 129.4 peri 59.2 M 50.4 H 9.4  r3396 | (533396) 2014 GQ53 | obs 78 opp 10 arc 2011-2021 | last 20210714
+    a 31.60 e 0.457 i 27.00 node 131.4 peri 170.6 M 351.9 H 8.5  t2678 | (552678) 2010 JG210 | obs 126 opp 13 arc 2010-2022 | last 20220830
+    a 24.55 e 0.499 i 22.91 node 167.6 peri 346.4 M 23.7 H 10.7  t8094 | (558094) 2014 WX535 | obs 156 opp 10 arc 2012-2023 | last 20230326
+    a 26.17 e 0.379 i 29.86 node 139.6 peri 99.4 M 22.1 H 9.5  v6162 | (576162) 2012 GT41 | obs 115 opp 12 arc 2011-2022 | last 20220821
+    a 20.16 e 0.317 i 21.01 node 102.4 peri 58.0 M 53.4 H 10.3  v8559 | (578559) 2014 DC143 | obs 86 opp 10 arc 2008-2021 | last 20210530
+    a 32.04 e 0.580 i 24.48 node 167.5 peri 192.9 M 5.5 H 9.1  w5912 | (585912) 2020 QK3 | obs 466 opp 17 arc 2010-2026 | last 20261213
+    a 29.93 e 0.452 i 20.41 node 57.4 peri 10.8 M 357.8 H 8.7  ~0D5d | (670321) 2013 NT33 | obs 339 opp 16 arc 2010-2026 | last 20261218
+    a 21.34 e 0.417 i 30.31 node 203.2 peri 333.9 M 352.0 H 9.8  ~0DkK | (672844) 2014 WV535 | obs 122 opp 7 arc 2014-2026 | last 20260221
+    a 23.08 e 0.416 i 29.25 node 327.3 peri 69.7 M 29.3 H 9.3  ~0g6F | (781835) 2013 TP145 | obs 93 opp 8 arc 2009-2026 | last 20261212
+    a 23.79 e 0.392 i 30.44 node 245.6 peri 64.0 M 26.4 H 10.3  ~0nWz | (810401) 2020 OF139 | obs 71 opp 9 arc 2011-2025 | last 20250915
+    a 29.52 e 0.581 i 25.87 node 303.9 peri 11.3 M 2.0 H 8.7  ~17TV | (887065) 2024 OR | obs 338 opp 12 arc 2011-2026 | last 20261031
+    a 33.78 e 0.327 i 24.32 node 180.7 peri 327.6 M 297.5 H 8.1  K13TM7S | 2013 TS227 | obs 20 opp 5 arc 2013-2024 | last 20241124
+    a 23.42 e 0.384 i 21.31 node 18.9 peri 82.3 M 2.7 H 10.4  K14UM5J | 2014 UJ225 | obs 76 opp 8 arc 2012-2026 | last 20261115
+    a 21.32 e 0.355 i 22.18 node 194.6 peri 240.9 M 75.5 H 11.7  K15DO8T | 2015 DT248 | obs 20 opp 1 arc 10 days | last 20150227
+    a 31.38 e 0.305 i 28.31 node 206.6 peri 235.0 M 115.9 H 7.7  K15G55V | 2015 GV55 | obs 46 opp 5 arc 2015-2026 | last 20260712
+    a 26.22 e 0.398 i 21.03 node 223.9 peri 36.9 M 20.4 H 11.1  K15Kk4J | 2015 KJ464 | obs 13 opp 1 arc 89 days | last 20150710
+    a 26.28 e 0.378 i 22.94 node 288.7 peri 293.1 M 346.7 H 12.1  K16Ch3P | 2016 CP433 | obs 27 opp 3 arc 2016-2022 | last 20221223
+    a 21.47 e 0.511 i 19.99 node 216.3 peri 325.0 M 37.9 H 12.1  K16F14D | 2016 FD14 | obs 92 opp 6 arc 2014-2019 | last 20190509
+    a 33.69 e 0.418 i 25.29 node 173.3 peri 192.9 M 188.8 H 7.9  K19C33N | 2019 CN33 | obs 9 opp 1 arc 59 days | last 20190405
+    a 29.90 e 0.567 i 21.18 node 325.2 peri 304.4 M 18.6 H 10.6  K22O15U | 2022 OU15 | obs 106 opp 7 arc 2014-2025 | last 20250827
+    a 23.76 e 0.576 i 29.99 node 57.4 peri 120.5 M 11.3 H 11.8  K23X45Q | 2023 XQ45 | obs 112 opp 7 arc 2019-2026 | last 20260227
+    a 22.30 e 0.379 i 25.91 node 291.2 peri 172.9 M 0.1 H 11.2  K24X48C | 2024 XC48 | obs 12 opp 1 arc 51 days | last 20250121
+    a 28.13 e 0.447 i 30.06 node 241.5 peri 62.8 M 341.3 H 10.1  K25Mg6D | 2025 MD426 | obs 13 opp 1 arc 29 days | last 20250720
+    a 27.47 e 0.377 i 26.76 node 88.9 peri 48.6 M 344.6 H 10.2  K25Y11X | 2025 YX11 | obs 28 opp 1 arc 93 days | last 20251222
+    a 31.80 e 0.345 i 27.73 node 311.8 peri 339.9 M 253.0 H 8.3  K26D64K | 2026 DK64 | obs 142 opp 1 arc 7 days | last 20260226
+    a 33.82 e 0.351 i 28.10 node 25.2 peri 336.0 M 182.2 H 7.7  K26D89P | 2026 DP89 | obs 12 opp 1 arc 60 days | last 20260420
+    a 20.60 e 0.340 i 20.02 node 239.6 peri 126.4 M 133.7 H 9.0  K26ED8L | 2026 EL138 | obs 71 opp 1 arc 53 days | last 20260501
+    a 27.03 e 0.360 i 21.11 node 262.5 peri 341.5 M 314.8 H 8.8  K26ED9L | 2026 EL139 | obs 92 opp 1 arc 86 days | last 20260531
+    a 31.98 e 0.355 i 24.10 node 208.8 peri 203.5 M 50.0 H 8.1  K26EH6C | 2026 EC176 | obs 10 opp 1 arc 55 days | last 20260429
+    a 22.22 e 0.314 i 19.82 node 320.7 peri 316.9 M 269.0 H 9.2  K26EH8J | 2026 EJ178 | obs 10 opp 1 arc 79 days | last 20260526
+    a 29.89 e 0.349 i 27.36 node 33.1 peri 125.0 M 82.1 H 8.0  K26H22Y | 2026 HY22 | obs 12 opp 1 arc 53 days | last 20260614
+    a 28.37 e 0.542 i 21.88 node 282.3 peri 176.5 M 344.4 H 9.4  K26RI5W | 2026 RW185 | obs 42 opp 3 arc 2024-2026 | last 20261210
+    a 21.23 e 0.369 i 21.61 node 85.2 peri 220.5 M 25.4 H 10.3  K26S12E | 2026 SE12 | obs 29 opp 3 arc 2024-2026 | last 20260922
+    a 30.97 e 0.511 i 23.30 node 6.2 peri 136.2 M 250.4 H 7.6  _PN00K8 | 2025 NY669 | obs 8 opp 1 arc 47 days | last 20250817
+(1b) same orbit plane (i within 1 deg, node within 5 deg of 24.885, 25.60), a > 8: 7
+    a 43.76 e 0.286 i 24.98 node 21.4 peri 149.3 M 235.8 H 6.6  K13U17K | 2013 UK17 | obs 40 opp 4 arc 2013-2018 | last 20180912
+    a 50.01 e 0.338 i 25.79 node 24.9 peri 247.1 M 342.3 H 7.5  K15HJ5G | 2015 HG195 | obs 28 opp 3 arc 2014-2026 | last 20260614
+    a 49.57 e 0.518 i 25.48 node 22.9 peri 227.6 M 338.4 H 11.5  K26D87L | 2026 DL87 | obs 8 opp 1 arc 60 days | last 20260420
+    a 41.92 e 0.216 i 25.51 node 30.2 peri 78.7 M 51.7 H 8.8  K26D90W | 2026 DW90 | obs 15 opp 1 arc 60 days | last 20260420
+    a 51.97 e 0.299 i 25.10 node 23.6 peri 276.9 M 326.0 H 7.3  K26D90Y | 2026 DY90 | obs 11 opp 1 arc 100 days | last 20260607
+    a 68.80 e 0.542 i 25.76 node 26.9 peri 296.6 M 351.7 H 8.1  K26G29A | 2026 GA29 | obs 13 opp 1 arc 78 days | last 20260629
+    a 65.65 e 0.420 i 24.91 node 28.3 peri 256.9 M 4.4 H 7.2  K26H28W | 2026 HW28 | obs 13 opp 1 arc 71 days | last 20260707
+(1c) two-body places of all MPCORB orbits against N1 (orbit B, geocentre):
+  2009-12-14 N1 at RA 28.9631 Dec +16.7391 delta 17.49: any orbit within 0.5 deg: 83; orbits with a > 6 au within 3 deg: 8
+      sep 0.042 deg  a 2.22 e 0.221 i 20.0 delta 1.6 H 21.0  K15Kr0E | 2015 KE530 | obs 19 opp 1 arc 2 days | last 20150522  (epoch gap 16 yr)
+      sep 0.066 deg  a 2.18 e 0.159 i 6.6 delta 1.6 H 18.8  ~0BTg | (664124) 2008 EW76 | obs 100 opp 7 arc 2008-2025 | last 20251022  (epoch gap 16 yr)
+      sep 0.066 deg  a 2.58 e 0.348 i 5.3 delta 2.0 H 20.4  K21PJ2Q | 2021 PQ192 | obs 9 opp 1 arc 29 days | last 20210831  (epoch gap 16 yr)
+      sep 0.076 deg  a 2.12 e 0.582 i 7.7 delta 2.4 H 28.5  K24G01Q | 2024 GQ1 | obs 29 opp 1 arc 1 days | last 20240408  (epoch gap 16 yr)
+      sep 0.111 deg  a 2.76 e 0.184 i 7.6 delta 1.5 H 19.0  K23X47H | 2023 XH47 | obs 11 opp 1 arc 11 days | last 20231215  (epoch gap 16 yr)
+      sep 0.118 deg  a 2.79 e 0.034 i 3.7 delta 2.1 H 17.8  ~0khy | (799550) 2013 PY146 | obs 43 opp 8 arc 2012-2025 | last 20250303  (epoch gap 16 yr)
+      sep 0.136 deg  a 5.22 e 0.120 i 6.3 delta 4.8 H 14.5  h7308 | (437308) 2013 CF133 | obs 193 opp 15 arc 2009-2026 | last 20260409  (epoch gap 16 yr)
+      sep 0.156 deg  a 2.56 e 0.196 i 4.0 delta 2.3 H 19.1  K20J28Y | 2020 JY28 | obs 22 opp 2 arc 2020-2024 | last 20240509  (epoch gap 16 yr)
+      sep 0.161 deg  a 2.27 e 0.097 i 6.0 delta 1.5 H 19.2  K21F54K | 2021 FK54 | obs 35 opp 6 arc 2014-2025 | last 20250723  (epoch gap 16 yr)
+      sep 0.175 deg  a 2.99 e 0.068 i 4.3 delta 2.3 H 17.5  K15Y37J | 2015 YJ37 | obs 37 opp 7 arc 2011-2026 | last 20260114  (epoch gap 16 yr)
+      sep 0.178 deg  a 3.17 e 0.085 i 10.6 delta 2.2 H 17.4  K14S75J | 2014 SJ75 | obs 71 opp 5 arc 2009-2026 | last 20261201  (epoch gap 16 yr)
+      sep 0.182 deg  a 2.67 e 0.130 i 8.0 delta 1.9 H 18.0  K22SC4J | 2022 SJ124 | obs 82 opp 8 arc 2000-2026 | last 20261001  (epoch gap 16 yr)
+  2015-01-15 N1 at RA 54.1589 Dec +36.3779 delta 15.19: any orbit within 0.5 deg: 24; orbits with a > 6 au within 3 deg: 0
+      sep 0.045 deg  a 2.85 e 0.116 i 13.7 delta 1.8 H 17.8  K16FD3R | 2016 FR133 | obs 48 opp 4 arc 2016-2025 | last 20250121  (epoch gap 11 yr)
+      sep 0.167 deg  a 2.72 e 0.089 i 15.2 delta 2.3 H 16.0  X0887 | (330887) 2009 RZ50 | obs 429 opp 17 arc 2000-2026 | last 20260902  (epoch gap 11 yr)
+      sep 0.270 deg  a 2.65 e 0.173 i 12.3 delta 1.8 H 18.5  K05R63B | 2005 RB63 | obs 32 opp 3 arc 2005-2022 | last 20220920  (epoch gap 11 yr)
+      sep 0.280 deg  a 2.57 e 0.246 i 13.1 delta 2.5 H 16.3  M0534 | (220534) 2004 FC34 | obs 615 opp 16 arc 2000-2026 | last 20261207  (epoch gap 11 yr)
+      sep 0.312 deg  a 5.19 e 0.136 i 28.9 delta 5.2 H 14.7  K23O09Z | 2023 OZ9 | obs 45 opp 6 arc 2018-2026 | last 20261120  (epoch gap 11 yr)
+      sep 0.341 deg  a 2.66 e 0.160 i 11.9 delta 1.5 H 17.7  z9119 | (619119) 2005 SY208 | obs 93 opp 7 arc 2005-2024 | last 20240115  (epoch gap 11 yr)
+      sep 0.367 deg  a 2.73 e 0.358 i 16.7 delta 2.6 H 17.0  n0488 | (490488) 2009 TR6 | obs 171 opp 10 arc 2008-2026 | last 20260226  (epoch gap 11 yr)
+      sep 0.368 deg  a 5.09 e 0.057 i 14.9 delta 4.4 H 14.6  ~0T7S | (731938) 2013 TK119 | obs 118 opp 11 arc 2007-2025 | last 20251219  (epoch gap 11 yr)
+      sep 0.372 deg  a 2.55 e 0.073 i 14.7 delta 2.1 H 18.9  K25NZ5L | 2025 NL355 | obs 29 opp 5 arc 2013-2026 | last 20261105  (epoch gap 11 yr)
+      sep 0.373 deg  a 2.61 e 0.207 i 12.8 delta 2.4 H 16.6  M1155 | (221155) 2005 TK79 | obs 335 opp 16 arc 2004-2026 | last 20261203  (epoch gap 11 yr)
+      sep 0.387 deg  a 2.89 e 0.111 i 14.1 delta 1.9 H 16.3  g0101 | (420101) 2011 EK80 | obs 236 opp 14 arc 2004-2026 | last 20260517  (epoch gap 11 yr)
+      sep 0.393 deg  a 2.74 e 0.185 i 13.5 delta 2.0 H 17.4  ~07NX | (648367) 2009 SH382 | obs 124 opp 9 arc 2000-2026 | last 20260417  (epoch gap 11 yr)
+  2020-01-07 N1 at RA 104.9016 Dec +48.7210 delta 14.00: any orbit within 0.5 deg: 6; orbits with a > 6 au within 3 deg: 0
+      sep 0.225 deg  a 3.17 e 0.226 i 26.7 delta 1.9 H 15.1  b7305 | (377305) 2004 FF137 | obs 915 opp 14 arc 2004-2026 | last 20260704  (epoch gap 6 yr)
+      sep 0.226 deg  a 3.11 e 0.185 i 16.2 delta 1.6 H 16.8  t5259 | (555259) 2013 TA179 | obs 174 opp 8 arc 2013-2026 | last 20260411  (epoch gap 6 yr)
+      sep 0.262 deg  a 2.54 e 0.142 i 15.8 delta 1.6 H 18.3  K13H66F | 2013 HF66 | obs 57 opp 6 arc 2013-2024 | last 20240205  (epoch gap 6 yr)
+      sep 0.262 deg  a 3.13 e 0.115 i 24.9 delta 2.3 H 16.9  K13TM3V | 2013 TV223 | obs 64 opp 5 arc 2013-2024 | last 20241220  (epoch gap 6 yr)
+      sep 0.374 deg  a 3.09 e 0.386 i 14.0 delta 1.0 H 15.1  O4436 | (244436) 2002 RT7 | obs 2273 opp 12 arc 2002-2026 | last 20260510  (epoch gap 6 yr)
+      sep 0.444 deg  a 2.74 e 0.310 i 16.1 delta 1.6 H 18.7  K14Qo2X | 2014 QX502 | obs 57 opp 3 arc 2014-2023 | last 20231109  (epoch gap 6 yr)
+  2022-01-14 N1 at RA 127.7109 Dec +46.3501 delta 14.21: any orbit within 0.5 deg: 4; orbits with a > 6 au within 3 deg: 0
+      sep 0.276 deg  a 3.08 e 0.186 i 18.0 delta 1.9 H 17.2  K15VA3H | 2015 VH103 | obs 106 opp 5 arc 2015-2026 | last 20261212  (epoch gap 4 yr)
+      sep 0.297 deg  a 2.67 e 0.211 i 16.2 delta 1.2 H 18.9  K25UC0L | 2025 UL120 | obs 14 opp 1 arc 36 days | last 20251124  (epoch gap 4 yr)
+      sep 0.316 deg  a 3.06 e 0.287 i 25.3 delta 2.4 H 17.7  K20O21D | 2020 OD21 | obs 79 opp 4 arc 2020-2026 | last 20261201  (epoch gap 4 yr)
+      sep 0.360 deg  a 3.15 e 0.186 i 18.0 delta 2.0 H 16.9  K09U94O | 2009 UO94 | obs 163 opp 4 arc 2009-2026 | last 20261213  (epoch gap 4 yr)
+  2026-12-24 N1 at RA 166.9988 Dec +28.0153 delta 16.36: any orbit within 0.5 deg: 13; orbits with a > 6 au within 3 deg: 3
+      sep 0.014 deg  a 2.77 e 0.298 i 20.1 delta 3.0 H 17.9  K10L26K | 2010 LK26 | obs 72 opp 6 arc 2005-2024 | last 20241008  (epoch gap 1 yr)
+      sep 0.153 deg  a 2.58 e 0.183 i 18.6 delta 2.0 H 18.6  K13WB6Q | 2013 WQ116 | obs 66 opp 4 arc 2013-2025 | last 20250915  (epoch gap 1 yr)
+      sep 0.173 deg  a 2.60 e 0.142 i 16.4 delta 2.1 H 19.2  K21TF1E | 2021 TE151 | obs 17 opp 2 arc 2021-2025 | last 20250929  (epoch gap 1 yr)
+      sep 0.183 deg  a 2.65 e 0.116 i 16.5 delta 2.2 H 15.8  N6551 | (236551) 2006 HT52 | obs 767 opp 17 arc 1999-2026 | last 20261221  (epoch gap 1 yr)
+      sep 0.191 deg  a 3.21 e 0.335 i 27.8 delta 3.8 H 17.1  K18U21X | 2018 UX21 | obs 66 opp 4 arc 2005-2024 | last 20241218  (epoch gap 1 yr)
+      sep 0.227 deg  a 2.63 e 0.170 i 32.9 delta 2.5 H 17.6  K16QG2A | 2016 QA162 | obs 11 opp 1 arc 38 days | last 20161005  (epoch gap 1 yr)
+      sep 0.300 deg  a 2.53 e 0.129 i 16.0 delta 1.9 H 16.4  U6915 | (306915) 2001 TM231 | obs 432 opp 15 arc 2001-2026 | last 20261221  (epoch gap 1 yr)
+      sep 0.321 deg  a 3.23 e 0.059 i 20.9 delta 2.9 H 14.6  H1242 | (171242) 2005 LJ5 | obs 806 opp 20 arc 1999-2026 | last 20261221  (epoch gap 1 yr)
+      sep 0.339 deg  a 2.38 e 0.238 i 25.0 delta 2.0 H 16.8  e6926 | (406926) 2009 FC66 | obs 357 opp 10 arc 2003-2026 | last 20260115  (epoch gap 1 yr)
+      sep 0.348 deg  a 2.52 e 0.223 i 14.6 delta 1.3 H 18.6  K15F28D | 2015 FD28 | obs 46 opp 4 arc 2011-2023 | last 20230320  (epoch gap 1 yr)
+      sep 0.350 deg  a 3.20 e 0.123 i 19.2 delta 2.9 H 16.8  K05GB4W | 2005 GW114 | obs 86 opp 6 arc 2005-2024 | last 20241123  (epoch gap 1 yr)
+      sep 0.401 deg  a 1.92 e 0.054 i 23.3 delta 1.3 H 18.1  ~0pvN | (819601) 2014 KK39 | obs 165 opp 7 arc 2014-2025 | last 20250704  (epoch gap 1 yr)
+(2) ITF: N1 path Dec -11.1 to 48.7 in 2000-2026
+    ITF lines 8922938 newest date 2026 12 23 ; in the Dec range and 2000-2026: 7063695 ; within 90 arcsec of N1 at their own time: 0

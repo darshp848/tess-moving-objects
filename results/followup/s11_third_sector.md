@@ -23,7 +23,7 @@ Three sets of orbits are tested, in this order. All numbers will be given.
 Pass line for each: joint p at or below 0.01. The object counts as **seen a third time by TESS** only if set 1 passes. Set 2 is a second look at almost the same place, not a second proof. For sets 1 and 2 each box is moved so that a random orbit of the set runs through the injected source.
 If set 1 misses and at least 18 of 20 sources of V 22.5 pass, the TESS object is not at the place that the faint ground source demands, at that brightness.
 
-## Result, 16:45 UTC: **set 1 passes. TESS saw the object a third time, in 2026, but fainter than expected**
+## Result, 16:45 UTC: **set 1 passes here (S/N 5.1). A second code does not reproduce it (4.3): see the end. A third-epoch candidate, not more**
 
 | Set of orbits | Joint S/N | Highest of 400 shifted sets | p | S/N in S100, S101 at that place |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ If set 1 misses and at least 18 of 20 sources of V 22.5 pass, the TESS object is
 - All of them together: chi2 28.4 for 32, e 0.9990 +- 0.0002, q 16.734 au, i 151.41. Barycentric 1/a = 0.00001 +- 0.00001 per au. The orbit is nearly parabolic; bound or not stays open. The small error on e rests on the February source, which passed no rule.
 
 ### What this means
-- The Sector 11 object is now a **linked candidate in three TESS epochs (2019, 2021, 2026)**. The third was a test with the rule pushed first.
+- The Sector 11 object is a linked candidate in two TESS epochs (2019, 2021) with **a third-epoch candidate in 2026**: S/N 5.1 in one code with the rule pushed first, not reproduced by a second (4.3). Both use the same pixels, so neither is an independent sighting. The fading by one magnitude rests on this 5.1 alone.
 - The faint DECam source of 23 May 2018 lies on that orbit, so it may well be the same object (but see the archive nights below). It is still **one** ground night that passed a rule. "Confirmed from the ground" needs a second one. 15 February 2019 fits but passed no rule written before the look.
 - Faint in ground images, bright in TESS, and fading fast: this fits light that is mostly spread out, as from dust. We have not seen that dust directly.
 
