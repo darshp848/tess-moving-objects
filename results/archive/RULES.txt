@@ -79,3 +79,13 @@ STAGE 3 RULE (catalogs of single exposures), written 13:12:24 UTC, before any de
 2009-10-18 03:57 645 RA 327.61726 Dec +24.28123  1 sigma 94.92 x 2.94" PA 84  motion -1.63 E -4.57 N "/h
 2009-11-10 01:18 645 RA 327.56607 Dec +23.59689  1 sigma 93.30 x 2.88" PA 83  motion +0.88 E -4.28 N "/h
 2006-05-27 08:45 645 RA 316.88622 Dec +23.38521  1 sigma 154.11 x 3.79" PA 80  motion -0.67 E +3.92 N "/h
+
+STAGE 4, written 13:16:30 UTC, before any pixel of these files was opened: three DECam i 90 s chips of 2023 and 2024 (results/archive/noirlab, fetched by the assistant).
+  Places from the orbit of the 2018 positions (s17_orbit2.json) at mid-exposure; site W84. Rule: main rule. The 95% ellipse is 2.45 sigma, with at least 1.0" across the line.
+  Expected brightness: i about 21.3 to 21.6, S/N 25 or more in 90 s, so a moving source this bright is a strong test.
+  Because the ellipse is long here (up to 60"), the chance of an unrelated asteroid is not small. So a source passes this stage only if it also lies on the line of possible orbits
+  within 3 sigma across it, and the three images (2023-10-25, 2024-09-08, 2024-11-09) are fitted by one orbit with the 2018 positions (3 sigma in every coordinate).
+  Order: 2023 first, refit, then 2024-09, refit, then 2024-11.
+2023-10-25 03:12:53.9 W84 RA 26.08894 Dec +17.84378  1 sigma 16.64 x 1.49" PA 109  motion -4.59 E -2.63 N "/h
+2024-09-08 08:20:26.1 W84 RA 30.52032 Dec +17.51282  1 sigma 24.48 x 1.70" PA 107  motion -2.77 E -1.45 N "/h
+2024-11-09 02:36:41.8 W84 RA 28.79213 Dec +16.60964  1 sigma 23.70 x 1.76" PA 111  motion -4.34 E -2.57 N "/h

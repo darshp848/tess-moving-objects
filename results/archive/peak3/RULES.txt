@@ -1,0 +1,195 @@
+RULES for peak 3 in images outside DECam and CFHT (session A, subagent). Written 2026-12-24 13:16:07 UTC (machine clock), before any pixel near a predicted place was read.
+Done before this: archive lists, headers, download of the LCO and WFI files (not opened as images). The time that counts is the commit time.
+Orbit: results/archive/peak3_orbit.json (refit of the 11 final DECam positions, chi2 12.8 for 22 numbers; same elements as peak3_final.md). Places: n-body, light time, observatory of each camera.
+
+PASS
+ 1. S/N >= 5 in one image, or in the stack of the images of one night, at a peak inside the 95% ellipse:
+    chi2 (2 degrees of freedom) < 5.99 with the predicted covariance plus 0.3" added in quadrature on each axis (about 0.75" radius).
+    Stack: images shifted by the predicted motion, weight = expected flux / variance (brightness g 23.2, r 22.3, i 21.8, z 21.4 for all filters together).
+    S/N: matched filter with the star shape of the image (Gaussian of the measured width), noise from the robust scatter of the filtered image at blank places within 60".
+    Masked pixels are left out; an image with more than half of the star shape masked at the place does not count.
+ 2. Star-like: width within 30% of the stars of the same image or stack, 40% when S/N < 8; not sharper than the stars (cosmic ray). In a stack of three or more, no single image gives more than 60% of the signal
+    unless its weight says so (tolerance 2 sigma).
+ 3. Nothing at S/N >= 3.5 at that sky place (0.6") in images of other nights that are deep enough (a source of the measured brightness would give S/N >= 5): at least two such nights, else "no decision".
+    Images for this: single DECam exposures from the Legacy Surveys viewer, or nightly Pan-STARRS stacks. The Legacy DR10 coadd is looked at too: a source there with more than 25% of the measured flux within 1" means "blended", position not used.
+ 4. SDSS: if the frames cannot be had, the catalogue of SkyServer (run 5071 only) counts as the image: a primary or secondary detection inside the ellipse, S/N from the error of psfMag, combined over g, r, i.
+ 5. Known asteroids: JPL Small-Body Identification at the time; a known object within 5" and 1 mag removes the detection.
+ 6. All nights that pass must fit one orbit with the 11 DECam positions, chi2 probability > 0.01. A night that passes 1 to 5 but does not fit is reported as an outlier.
+ Control: the same test (points 1 and 2) at 50 shifted places, 8" to 60" away, in every night's stack; the number that pass is given.
+ A night with expected S/N >= 5 that shows nothing is reported as a miss. All nights below are tested once; nights with expected S/N under 4 are tested too, but no result is expected from them.
+
+NIGHTS (expected S/N is an estimate from published depths, not from the images)
+2004-12-15 SDSS             4 images, girz, S/N 9.0
+2010-02-19 PS1              2 images, g, S/N 2.0
+2010-02-21 PS1              2 images, r, S/N 3.9
+2010-02-25 PS1              2 images, i, S/N 4.6
+2011-01-25 PS1              1 images, z, S/N 2.7
+2011-03-25 PS1             12 images, ir, S/N 10.6
+2011-03-26 PS1              6 images, g, S/N 3.6
+2011-04-04 PS1              3 images, r, S/N 4.8
+2011-04-06 PS1              4 images, i, S/N 6.7
+2011-06-15 PS1              2 images, z, S/N 3.8
+2012-01-11 PS1              2 images, z, S/N 3.9
+2012-03-14 PS1              4 images, gr, S/N 4.5
+2012-03-29 PS1              4 images, i, S/N 6.8
+2012-03-30 PS1              2 images, g, S/N 2.1
+2012-03-31 PS1              1 images, g, S/N 1.5
+2012-04-01 PS1              8 images, ir, S/N 8.8
+2012-06-14 PS1              1 images, z, S/N 2.7
+2012-12-31 PS1              3 images, z, S/N 4.8
+2013-01-26 PS1              2 images, z, S/N 4.0
+2013-03-02 PS1              4 images, i, S/N 6.9
+2013-03-04 PS1              2 images, r, S/N 4.0
+2013-03-06 PS1              2 images, i, S/N 4.9
+2013-03-08 PS1              2 images, g, S/N 2.1
+2013-03-09 PS1              2 images, g, S/N 2.1
+2013-05-03 PS1              1 images, g, S/N 1.5
+2013-07-02 PS1              1 images, z, S/N 2.7
+2014-01-17 PS1              1 images, r, S/N 2.8
+2014-02-09 PS1              1 images, g, S/N 1.5
+2014-02-21 PS1              1 images, z, S/N 2.9
+2014-02-22 PS1              2 images, i, S/N 4.9
+2014-05-05 PS1              6 images, r, S/N 7.0
+2014-05-20 PS1              3 images, z, S/N 4.9
+2016-04-07 WFI 2.2m         3 images, r, S/N 5.2
+2018-01-11 HSC              6 images, g, S/N 56.3   [account needed, not tested now]
+2020-06-12 LCO 1m0-11 fa12 31 images, i, S/N 11.3
+2025-05-05 HSC              3 images, g, S/N 25.4   [account needed, not tested now]
+
+PLACES (one line per image; ICRS deg at the middle of the exposure, UTC; 1 sigma E and N in arcsec without the 0.3" floor)
+2004-12-15T11:04:15 645 r    54s RA 179.16975 Dec +28.93440 s 0.50 0.15 rho -0.83 S/N  5.6 run 5071 camcol 1 field 413 r
+2004-12-15T11:05:26 645 i    54s RA 179.16975 Dec +28.93441 s 0.50 0.15 rho -0.83 S/N  5.6 run 5071 camcol 1 field 413 i
+2004-12-15T11:07:50 645 z    54s RA 179.16976 Dec +28.93443 s 0.50 0.15 rho -0.83 S/N  2.0 run 5071 camcol 1 field 413 z
+2004-12-15T11:09:01 645 g    54s RA 179.16976 Dec +28.93443 s 0.50 0.15 rho -0.83 S/N  3.6 run 5071 camcol 1 field 413 g
+2010-02-19T15:04:44 F51 g    43s RA 185.57893 Dec +27.79050 s 0.23 0.09 rho -0.79 S/N  1.4 rings.v3.skycell.1890.092.wrp.g.55246_62804.fits
+2010-02-19T15:18:07 F51 g    43s RA 185.57878 Dec +27.79061 s 0.23 0.09 rho -0.79 S/N  1.4 rings.v3.skycell.1890.092.wrp.g.55246_63734.fits
+2010-02-21T14:41:50 F51 r    40s RA 185.54714 Dec +27.81446 s 0.23 0.09 rho -0.80 S/N  2.7 rings.v3.skycell.1890.092.wrp.r.55248_61216.fits
+2010-02-21T14:54:17 F51 r    40s RA 185.54699 Dec +27.81456 s 0.23 0.09 rho -0.80 S/N  2.7 rings.v3.skycell.1890.092.wrp.r.55248_62081.fits
+2010-02-25T14:19:22 F51 i    45s RA 185.48052 Dec +27.86142 s 0.23 0.10 rho -0.80 S/N  3.3 rings.v3.skycell.1890.092.wrp.i.55252_59653.fits
+2010-02-25T14:33:20 F51 i    45s RA 185.48035 Dec +27.86153 s 0.23 0.10 rho -0.80 S/N  3.3 rings.v3.skycell.1890.092.wrp.i.55252_60623.fits
+2011-01-25T13:15:50 F51 z    30s RA 187.23805 Dec +27.03427 s 0.18 0.08 rho -0.74 S/N  2.7 rings.v3.skycell.1891.078.wrp.z.55586_55249.fits
+2011-03-25T11:24:32 F51 r    40s RA 186.32471 Dec +27.70096 s 0.19 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.090.wrp.r.55645_47515.fits
+2011-03-25T11:25:25 F51 r    40s RA 186.32470 Dec +27.70097 s 0.19 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.090.wrp.r.55645_47576.fits
+2011-03-25T11:26:20 F51 r    40s RA 186.32469 Dec +27.70097 s 0.19 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.090.wrp.r.55645_47639.fits
+2011-03-25T11:40:58 F51 r    40s RA 186.32448 Dec +27.70104 s 0.19 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.090.wrp.r.55645_48656.fits
+2011-03-25T11:41:50 F51 r    40s RA 186.32447 Dec +27.70105 s 0.19 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.090.wrp.r.55645_48716.fits
+2011-03-25T11:42:45 F51 r    40s RA 186.32445 Dec +27.70105 s 0.19 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.090.wrp.r.55645_48779.fits
+2011-03-25T12:02:52 F51 i    45s RA 186.32417 Dec +27.70116 s 0.19 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.090.wrp.i.55645_50174.fits
+2011-03-25T12:03:49 F51 i    45s RA 186.32415 Dec +27.70116 s 0.19 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.090.wrp.i.55645_50240.fits
+2011-03-25T12:04:47 F51 i    45s RA 186.32414 Dec +27.70117 s 0.19 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.090.wrp.i.55645_50307.fits
+2011-03-25T12:20:09 F51 i    45s RA 186.32392 Dec +27.70125 s 0.19 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.090.wrp.i.55645_51374.fits
+2011-03-25T12:21:06 F51 i    45s RA 186.32390 Dec +27.70125 s 0.19 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.090.wrp.i.55645_51440.fits
+2011-03-25T12:22:03 F51 i    45s RA 186.32389 Dec +27.70126 s 0.19 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.090.wrp.i.55645_51506.fits
+2011-03-26T07:56:29 F51 g    43s RA 186.30744 Dec +27.70723 s 0.19 0.08 rho -0.79 S/N  1.5 rings.v3.skycell.1890.090.wrp.g.55646_33065.fits
+2011-03-26T07:57:24 F51 g    43s RA 186.30743 Dec +27.70724 s 0.19 0.08 rho -0.79 S/N  1.5 rings.v3.skycell.1890.090.wrp.g.55646_33128.fits
+2011-03-26T07:58:18 F51 g    43s RA 186.30742 Dec +27.70724 s 0.19 0.08 rho -0.79 S/N  1.5 rings.v3.skycell.1890.090.wrp.g.55646_33191.fits
+2011-03-26T08:13:18 F51 g    43s RA 186.30720 Dec +27.70732 s 0.19 0.08 rho -0.79 S/N  1.5 rings.v3.skycell.1890.090.wrp.g.55646_34233.fits
+2011-03-26T08:14:13 F51 g    43s RA 186.30719 Dec +27.70732 s 0.19 0.08 rho -0.79 S/N  1.5 rings.v3.skycell.1890.090.wrp.g.55646_34296.fits
+2011-03-26T08:15:07 F51 g    43s RA 186.30718 Dec +27.70733 s 0.19 0.08 rho -0.79 S/N  1.5 rings.v3.skycell.1890.090.wrp.g.55646_34359.fits
+2011-04-04T07:30:11 F51 r    40s RA 186.12585 Dec +27.76394 s 0.20 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.091.wrp.r.55655_31240.fits
+2011-04-04T07:44:14 F51 r    40s RA 186.12565 Dec +27.76400 s 0.20 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.091.wrp.r.55655_32216.fits
+2011-04-04T07:45:59 F51 r    40s RA 186.12562 Dec +27.76400 s 0.20 0.08 rho -0.79 S/N  2.8 rings.v3.skycell.1890.091.wrp.r.55655_32337.fits
+2011-04-06T07:12:02 F51 i    45s RA 186.08608 Dec +27.77412 s 0.20 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.091.wrp.i.55657_29977.fits
+2011-04-06T07:13:56 F51 i    45s RA 186.08605 Dec +27.77413 s 0.20 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.091.wrp.i.55657_30109.fits
+2011-04-06T07:43:07 F51 i    45s RA 186.08564 Dec +27.77423 s 0.20 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.091.wrp.i.55657_32135.fits
+2011-04-06T07:45:01 F51 i    45s RA 186.08561 Dec +27.77424 s 0.20 0.08 rho -0.79 S/N  3.3 rings.v3.skycell.1890.091.wrp.i.55657_32267.fits
+2011-06-15T07:56:51 F51 z    30s RA 185.21440 Dec +27.55476 s 0.20 0.08 rho -0.77 S/N  2.7 rings.v3.skycell.1890.083.wrp.z.55727_33098.fits
+2011-06-15T08:13:31 F51 z    30s RA 185.21438 Dec +27.55464 s 0.20 0.08 rho -0.77 S/N  2.7 rings.v3.skycell.1890.083.wrp.z.55727_34255.fits
+2012-01-11T13:57:03 F51 z    30s RA 188.64538 Dec +26.40871 s 0.15 0.06 rho -0.68 S/N  2.7 rings.v3.skycell.1891.065.wrp.z.55937_58112.fits
+2012-01-11T14:13:57 F51 z    30s RA 188.64537 Dec +26.40884 s 0.15 0.06 rho -0.68 S/N  2.7 rings.v3.skycell.1891.065.wrp.z.55937_59285.fits
+2012-03-14T08:38:30 F51 g    43s RA 187.90460 Dec +27.16868 s 0.15 0.07 rho -0.74 S/N  1.5 rings.v3.skycell.1891.076.wrp.g.56000_35983.fits
+2012-03-14T09:02:02 F51 g    43s RA 187.90427 Dec +27.16884 s 0.15 0.07 rho -0.74 S/N  1.5 rings.v3.skycell.1891.076.wrp.g.56000_37617.fits
+2012-03-14T09:19:28 F51 r    40s RA 187.90403 Dec +27.16896 s 0.15 0.07 rho -0.74 S/N  2.8 rings.v3.skycell.1891.076.wrp.r.56000_38829.fits
+2012-03-14T09:35:53 F51 r    40s RA 187.90381 Dec +27.16907 s 0.15 0.07 rho -0.74 S/N  2.8 rings.v3.skycell.1891.076.wrp.r.56000_39969.fits
+2012-03-29T08:24:11 F51 i    45s RA 187.60459 Dec +27.29154 s 0.16 0.07 rho -0.75 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56015_34987.fits
+2012-03-29T08:25:08 F51 i    45s RA 187.60458 Dec +27.29154 s 0.16 0.07 rho -0.75 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56015_35053.fits
+2012-03-29T08:42:10 F51 i    45s RA 187.60433 Dec +27.29162 s 0.16 0.07 rho -0.75 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56015_36236.fits
+2012-03-29T08:43:06 F51 i    45s RA 187.60432 Dec +27.29163 s 0.16 0.07 rho -0.75 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56015_36301.fits
+2012-03-30T11:38:51 F51 g    43s RA 187.58154 Dec +27.29903 s 0.16 0.07 rho -0.75 S/N  1.5 rings.v3.skycell.1891.087.wrp.g.56016_48507.fits
+2012-03-30T11:43:39 F51 g    43s RA 187.58148 Dec +27.29905 s 0.16 0.07 rho -0.75 S/N  1.5 rings.v3.skycell.1891.087.wrp.g.56016_48840.fits
+2012-03-31T12:31:16 F51 g    43s RA 187.56056 Dec +27.30563 s 0.16 0.07 rho -0.76 S/N  1.5 rings.v3.skycell.1891.087.wrp.g.56017_52147.fits
+2012-04-01T11:14:11 F51 i    45s RA 187.54144 Dec +27.31146 s 0.16 0.07 rho -0.76 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56018_46793.fits
+2012-04-01T11:19:01 F51 i    45s RA 187.54137 Dec +27.31148 s 0.16 0.07 rho -0.76 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56018_47128.fits
+2012-04-01T11:32:40 F51 i    45s RA 187.54118 Dec +27.31154 s 0.16 0.07 rho -0.76 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56018_48076.fits
+2012-04-01T11:37:26 F51 i    45s RA 187.54111 Dec +27.31156 s 0.16 0.07 rho -0.76 S/N  3.4 rings.v3.skycell.1891.087.wrp.i.56018_48407.fits
+2012-04-01T11:51:55 F51 r    40s RA 187.54090 Dec +27.31162 s 0.16 0.07 rho -0.76 S/N  2.8 rings.v3.skycell.1891.087.wrp.r.56018_49416.fits
+2012-04-01T11:56:32 F51 r    40s RA 187.54083 Dec +27.31164 s 0.16 0.07 rho -0.76 S/N  2.8 rings.v3.skycell.1891.087.wrp.r.56018_49737.fits
+2012-04-01T12:09:02 F51 r    40s RA 187.54066 Dec +27.31169 s 0.16 0.07 rho -0.76 S/N  2.8 rings.v3.skycell.1891.087.wrp.r.56018_50605.fits
+2012-04-01T12:13:40 F51 r    40s RA 187.54059 Dec +27.31171 s 0.16 0.07 rho -0.76 S/N  2.8 rings.v3.skycell.1891.087.wrp.r.56018_50926.fits
+2012-06-14T06:55:00 F51 z    30s RA 186.56072 Dec +27.13378 s 0.16 0.07 rho -0.74 S/N  2.7 rings.v3.skycell.1890.070.wrp.z.56092_28803.fits
+2012-12-31T13:26:55 F51 z    30s RA 189.97113 Dec +25.83026 s 0.11 0.05 rho -0.61 S/N  2.8 rings.v3.skycell.1891.042.wrp.z.56292_56019.fits
+2012-12-31T13:44:15 F51 z    30s RA 189.97117 Dec +25.83038 s 0.11 0.05 rho -0.61 S/N  2.8 rings.v3.skycell.1891.042.wrp.z.56292_57223.fits
+2012-12-31T13:44:58 F51 z    30s RA 189.97117 Dec +25.83039 s 0.11 0.05 rho -0.61 S/N  2.8 rings.v3.skycell.1891.042.wrp.z.56292_57272.fits
+2013-01-26T13:22:19 F51 z    30s RA 189.93508 Dec +26.13670 s 0.11 0.05 rho -0.64 S/N  2.8 rings.v3.skycell.1891.052.wrp.z.56318_55700.fits
+2013-01-26T13:39:03 F51 z    30s RA 189.93500 Dec +26.13685 s 0.11 0.05 rho -0.64 S/N  2.8 rings.v3.skycell.1891.052.wrp.z.56318_56862.fits
+2013-03-02T13:03:31 F51 i    45s RA 189.49861 Dec +26.57769 s 0.12 0.06 rho -0.68 S/N  3.4 rings.v3.skycell.1891.063.wrp.i.56353_54385.fits
+2013-03-02T13:21:47 F51 i    45s RA 189.49838 Dec +26.57784 s 0.12 0.06 rho -0.68 S/N  3.4 rings.v3.skycell.1891.063.wrp.i.56353_55654.fits
+2013-03-02T14:06:15 F51 i    45s RA 189.49784 Dec +26.57819 s 0.12 0.06 rho -0.68 S/N  3.4 rings.v3.skycell.1891.063.wrp.i.56353_58742.fits
+2013-03-02T14:22:33 F51 i    45s RA 189.49764 Dec +26.57832 s 0.12 0.06 rho -0.68 S/N  3.4 rings.v3.skycell.1891.063.wrp.i.56353_59874.fits
+2013-03-04T13:30:33 F51 r    40s RA 189.46325 Dec +26.60058 s 0.12 0.06 rho -0.69 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56355_56266.fits
+2013-03-04T13:46:07 F51 r    40s RA 189.46305 Dec +26.60070 s 0.12 0.06 rho -0.69 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56355_57347.fits
+2013-03-06T13:59:17 F51 i    45s RA 189.42707 Dec +26.62298 s 0.12 0.06 rho -0.69 S/N  3.4 rings.v3.skycell.1891.063.wrp.i.56357_58258.fits
+2013-03-06T14:17:01 F51 i    45s RA 189.42684 Dec +26.62311 s 0.12 0.06 rho -0.69 S/N  3.4 rings.v3.skycell.1891.063.wrp.i.56357_59490.fits
+2013-03-08T14:30:44 F51 g    43s RA 189.39012 Dec +26.64485 s 0.12 0.06 rho -0.69 S/N  1.5 rings.v3.skycell.1891.063.wrp.g.56359_60443.fits
+2013-03-08T14:46:32 F51 g    43s RA 189.38992 Dec +26.64497 s 0.12 0.06 rho -0.69 S/N  1.5 rings.v3.skycell.1891.063.wrp.g.56359_61541.fits
+2013-03-09T09:31:12 F51 g    43s RA 189.37554 Dec +26.65327 s 0.12 0.06 rho -0.69 S/N  1.5 rings.v3.skycell.1891.063.wrp.g.56360_39642.fits
+2013-03-09T09:48:18 F51 g    43s RA 189.37531 Dec +26.65339 s 0.12 0.06 rho -0.69 S/N  1.5 rings.v3.skycell.1891.063.wrp.g.56360_40830.fits
+2013-05-03T07:26:42 F51 g    43s RA 188.32281 Dec +26.93846 s 0.13 0.06 rho -0.72 S/N  1.5 rings.v3.skycell.1891.076.wrp.g.56415_30997.fits
+2013-07-02T07:05:33 F51 z    30s RA 187.92404 Dec +26.49025 s 0.13 0.05 rho -0.66 S/N  2.7 rings.v3.skycell.1891.066.wrp.z.56475_29535.fits
+2014-01-17T13:09:33 F51 r    40s RA 191.32726 Dec +25.53768 s 0.08 0.04 rho -0.56 S/N  2.8 rings.v3.skycell.1892.039.wrp.r.56674_54807.fits
+2014-02-09T15:41:23 F51 g    43s RA 191.16894 Dec +25.83270 s 0.08 0.04 rho -0.58 S/N  1.5 rings.v3.skycell.1892.049.wrp.g.56697_65350.fits
+2014-02-21T15:40:52 F51 z    30s RA 191.01324 Dec +25.98592 s 0.08 0.05 rho -0.60 S/N  2.9 rings.v3.skycell.1892.059.wrp.z.56709_65321.fits
+2014-02-22T13:28:24 F51 i    45s RA 190.99977 Dec +25.99720 s 0.08 0.05 rho -0.60 S/N  3.5 rings.v3.skycell.1892.059.wrp.i.56710_56113.fits
+2014-02-22T13:46:53 F51 i    45s RA 190.99957 Dec +25.99736 s 0.08 0.05 rho -0.60 S/N  3.5 rings.v3.skycell.1892.059.wrp.i.56710_57397.fits
+2014-05-05T06:13:32 F51 r    40s RA 189.66328 Dec +26.46992 s 0.09 0.05 rho -0.67 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56782_25917.fits
+2014-05-05T06:21:11 F51 r    40s RA 189.66320 Dec +26.46992 s 0.09 0.05 rho -0.67 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56782_26448.fits
+2014-05-05T06:32:11 F51 r    40s RA 189.66307 Dec +26.46991 s 0.09 0.05 rho -0.67 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56782_27212.fits
+2014-05-05T06:40:02 F51 r    40s RA 189.66298 Dec +26.46990 s 0.09 0.05 rho -0.67 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56782_27757.fits
+2014-05-05T06:51:08 F51 r    40s RA 189.66285 Dec +26.46989 s 0.09 0.05 rho -0.67 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56782_28528.fits
+2014-05-05T07:10:06 F51 r    40s RA 189.66264 Dec +26.46988 s 0.09 0.05 rho -0.67 S/N  2.9 rings.v3.skycell.1891.063.wrp.r.56782_29846.fits
+2014-05-20T06:01:31 F51 z    30s RA 189.45171 Dec +26.42503 s 0.10 0.05 rho -0.66 S/N  2.8 rings.v3.skycell.1891.063.wrp.z.56797_25089.fits
+2014-05-20T06:03:37 F51 z    30s RA 189.45170 Dec +26.42503 s 0.10 0.05 rho -0.66 S/N  2.8 rings.v3.skycell.1891.063.wrp.z.56797_25234.fits
+2014-05-20T06:05:44 F51 z    30s RA 189.45168 Dec +26.42502 s 0.10 0.05 rho -0.66 S/N  2.8 rings.v3.skycell.1891.063.wrp.z.56797_25381.fits
+2016-04-07T04:10:42 809 r    30s RA 192.92076 Dec +25.41516 s 0.04 0.03 rho -0.44 S/N  3.0 WFI.2016-04-07T04:10:27.348 | chip 5, Rc filter, open at dataportal.eso.org
+2016-04-07T04:12:27 809 r    30s RA 192.92074 Dec +25.41517 s 0.04 0.03 rho -0.44 S/N  3.0 WFI.2016-04-07T04:12:12.589 | at the edge between chips 1 and 2, Rc filter, open at dataportal.eso.org
+2016-04-07T04:14:12 809 r    30s RA 192.92071 Dec +25.41517 s 0.04 0.03 rho -0.44 S/N  3.0 WFI.2016-04-07T04:13:57.261 | chip 2, Rc filter, open at dataportal.eso.org
+2018-01-11T13:39:14 T09 g    30s RA 196.69954 Dec +23.38703 s 0.02 0.02 rho -0.41 S/N 11.8 HSCA13649646 CCD 91 | 3" from the chip edge; SMOKA, account needed
+2018-01-11T13:40:59 T09 g   120s RA 196.69954 Dec +23.38704 s 0.02 0.02 rho -0.41 S/N 24.6 HSCA13649846 CCD 91 | 3" from the chip edge; SMOKA, account needed
+2018-01-11T13:43:30 T09 g   120s RA 196.69955 Dec +23.38706 s 0.02 0.02 rho -0.41 S/N 24.6 HSCA13650055 CCD 97 | 97" from the chip edge; SMOKA, account needed
+2018-01-11T13:46:00 T09 g   120s RA 196.69955 Dec +23.38708 s 0.02 0.02 rho -0.41 S/N 24.6 HSCA13650245 CCD 92 | 120" from the chip edge; SMOKA, account needed
+2018-01-11T13:48:31 T09 g   120s RA 196.69956 Dec +23.38710 s 0.02 0.02 rho -0.41 S/N 24.6 HSCA13650446 CCD 91 | 151" from the chip edge; SMOKA, account needed
+2018-01-11T13:51:01 T09 g   120s RA 196.69956 Dec +23.38712 s 0.02 0.02 rho -0.41 S/N 24.6 HSCA13650656 CCD 96 | 39" from the chip edge; SMOKA, account needed
+2020-06-12T08:50:10 Q63 i   100s RA 197.34933 Dec +23.18045 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0077-e91
+2020-06-12T08:52:23 Q63 i   100s RA 197.34932 Dec +23.18044 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0078-e91
+2020-06-12T08:54:36 Q63 i   100s RA 197.34931 Dec +23.18043 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0079-e91
+2020-06-12T08:56:49 Q63 i   100s RA 197.34930 Dec +23.18041 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0080-e91
+2020-06-12T08:59:02 Q63 i   100s RA 197.34928 Dec +23.18040 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0081-e91
+2020-06-12T09:01:15 Q63 i   100s RA 197.34927 Dec +23.18039 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0082-e91
+2020-06-12T09:03:28 Q63 i   100s RA 197.34926 Dec +23.18037 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0083-e91
+2020-06-12T09:05:41 Q63 i   100s RA 197.34925 Dec +23.18036 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0084-e91
+2020-06-12T09:07:54 Q63 i   100s RA 197.34924 Dec +23.18035 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0085-e91
+2020-06-12T09:10:07 Q63 i   100s RA 197.34923 Dec +23.18033 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0086-e91
+2020-06-12T09:12:20 Q63 i   100s RA 197.34922 Dec +23.18032 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0087-e91
+2020-06-12T09:14:33 Q63 i   100s RA 197.34920 Dec +23.18031 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0088-e91
+2020-06-12T09:16:47 Q63 i   100s RA 197.34919 Dec +23.18030 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0089-e91
+2020-06-12T09:19:00 Q63 i   100s RA 197.34918 Dec +23.18028 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0090-e91
+2020-06-12T09:21:13 Q63 i   100s RA 197.34917 Dec +23.18027 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0091-e91
+2020-06-12T09:23:26 Q63 i   100s RA 197.34916 Dec +23.18026 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0092-e91
+2020-06-12T09:25:40 Q63 i   100s RA 197.34915 Dec +23.18024 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0093-e91
+2020-06-12T09:27:53 Q63 i   100s RA 197.34914 Dec +23.18023 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0094-e91
+2020-06-12T09:30:07 Q63 i   100s RA 197.34912 Dec +23.18022 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0095-e91
+2020-06-12T09:32:20 Q63 i   100s RA 197.34911 Dec +23.18020 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0096-e91
+2020-06-12T09:34:33 Q63 i   100s RA 197.34910 Dec +23.18019 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0097-e91
+2020-06-12T09:36:47 Q63 i   100s RA 197.34909 Dec +23.18018 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0098-e91
+2020-06-12T09:39:00 Q63 i   100s RA 197.34908 Dec +23.18017 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0099-e91
+2020-06-12T09:41:13 Q63 i   100s RA 197.34907 Dec +23.18015 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0100-e91
+2020-06-12T09:43:26 Q63 i   100s RA 197.34905 Dec +23.18014 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0101-e91
+2020-06-12T09:45:40 Q63 i   100s RA 197.34904 Dec +23.18013 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0102-e91
+2020-06-12T09:47:54 Q63 i   100s RA 197.34903 Dec +23.18011 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0103-e91
+2020-06-12T09:50:06 Q63 i   100s RA 197.34902 Dec +23.18010 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0104-e91
+2020-06-12T09:52:20 Q63 i   100s RA 197.34901 Dec +23.18009 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0105-e91
+2020-06-12T09:54:33 Q63 i   100s RA 197.34900 Dec +23.18007 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0106-e91
+2020-06-12T09:56:43 Q63 i    94s RA 197.34899 Dec +23.18006 s 0.04 0.02 rho -0.51 S/N  2.0 coj1m011-fa12-20200612-0107-e91
+2025-05-05T07:18:03 T09 g    60s RA 204.60544 Dec +20.31404 s 0.05 0.04 rho -0.35 S/N 14.7 HSCA36164839 CCD 86 | 147" from the chip edge; SMOKA, account needed
+2025-05-05T07:21:05 T09 g    60s RA 204.60540 Dec +20.31404 s 0.05 0.04 rho -0.35 S/N 14.7 HSCA361652xx CCD 50 | 13" from the chip edge; SMOKA, account needed
+2025-05-05T07:24:07 T09 g    60s RA 204.60536 Dec +20.31404 s 0.05 0.04 rho -0.35 S/N 14.7 HSCA36165630 CCD 16 | -5" from the chip edge (OFF the chip); SMOKA, account needed
