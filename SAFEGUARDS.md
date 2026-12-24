@@ -1,19 +1,54 @@
 # Safeguards that the search had left out
 
-Branch `safeguards`, 24 December 2026. **First version, 17:33 UTC: parts 1 and 4 are done, parts 2 and 3 are half done. Corrected 17:54 UTC: the first text called A17 and A25 weaker because of a wrong rate.** Made by one Claude Opus session with subagents. No astronomer has checked it. Nothing was sent to anyone. Rules, pushed before the counts and pixels: `safeguards/RULES.md`.
+Branch `safeguards`, 24 December 2026, 18:06 UTC. **Interim version: parts 1, 3 and 4 are done; of part 2, A3, A10, A11 and A13 are still running.** Made by one Claude Opus session with Opus subagents; Fable subagents took a second look at parts 1 and 3 and at A8 and A14. No astronomer has checked it. Nothing was sent to anyone. Rules, pushed before the counts and pixels, with every later change dated: `safeguards/RULES.md` and the files `RULES-ADDED.md`.
+
+The closest published search (Han et al. 2026, arXiv 2611.18452) guards itself against false objects in three ways that this run had left out or done loosely. They were added here for the objects named in the task.
 
 | Object | Test | Result | What it means for its status | Not tested |
 |---|---|---|---|---|
-| A18 | two real objects by chance | under 0.001 expected | strength of both peaks is a fair argument on this point; the extreme orbit (e 0.985) is more typical of chance links than of true ones | ground |
-| A18 | copies in the camera, S28 and S68 | no copy found | no change | repeats at one row in S68 (only one chip searched) |
-| A20 | two real objects by chance | under 0.0001 | the same argument holds | ground |
-| A20 | copies in the camera, S1 and S29 | no copy found; one flag in S29 for 9 hours, explained | no change | output-edge test (no edge crossed) |
-| A8 | one night out | sums 7.5, 6.8, 8.2 fall to 6.6, 6.2, 7.7: none holds | **stays a linked candidate**; "confirmed from the ground" in its record is not supported | |
-| A21 | one night out | three sums hold | keeps "confirmed by stacked images" | |
-| A23 | two real objects by chance | 0.6 expected | **weaker:** the two peaks alone do not show one object | |
-| A25 | two real objects by chance | 0.07 (0.12 with the wider limit) | thin | |
-| A9, A14 to A17, A19, A24 | two real objects by chance | under 0.03 | no change; false peaks are the main worry for the weak ones | |
-| A1 | larger errors for tree rings and chip edges | orbit moves by less than 0.2 of its old error; errors grow by 9 to 27% | no change; quote the larger errors | real size of the effects on these chips |
-| A3, A10, A11, A13, A14, A22 | one night out | running | | |
+| **A23** | two real objects by chance | 0.6 such pairs expected (0.2 with an ordinary orbit) | **Weaker.** The two TESS peaks do not show that there is one object | ground, copies |
+| **A25** | two real objects by chance | 0.07 expected (0.12 at the wider limit) | **Thin.** The orbit is at the edge of being bound, which is typical of chance links | ground, copies |
+| **A8** | one night out | three sums of S/N 7.5, 6.8, 8.2 fall to 6.6, 6.2, 7.7. None holds | **Linked candidate, not confirmed.** "Confirmed from the ground" in its record is not supported. An equally bright planted source also fails, so the sums are too shallow, not shown to be false | |
+| A8 | copies in the camera, S2 and S44 | no copy found; a brief flag in S44 (974 Lioba, 12 h) | no change | S43; own flux in S44 |
+| A20 | two real objects by chance | under 0.0001 expected | strength of both peaks is a fair argument on this point | |
+| A20 | copies in the camera, S1 and S29 | no copy found; a brief flag in S29 (17 Thetis, 9 h), flux the same without it | the strength argument may be used with the flag named. Still a linked candidate | output-edge test (no edge crossed); ground |
+| A18 | two real objects by chance | under 0.001 expected | as A20; but e 0.985 is typical of chance links, rare among true ones | |
+| A18 | copies in the camera, S28 and S68 | no copy found, no flag | the strength argument may be used. Still a linked candidate | repeats at one row in S68 (one chip searched); ground |
+| A14 | copies in the camera, S20 and S47 | no copy found; brief flags in S20 (two asteroids, 13 and 20 h), flux the same without them | no change | output-edge test |
+| A15 | copies in the camera, S20, S60, S47 | no copy found; a brief flag in S47 (Moon, 1 h) | no change. Its own flux is the weakest here (S/N 6.4 to 8.0 with simpler cleaning) | repeats at one row in S60; ground |
+| A21 | one night out | three later sums of S/N 9 to 18 all stay over 8 | keeps "confirmed by stacked images" | its known-object check is still open |
+| A14 | one night out | five later sums hold (lowest 10.8 to 20.3); the first one (8.8) falls to 7.7 | keeps "confirmed by stacked images". The weak first sum gave the orbit for the next ones | |
+| A22 | one night out | days 16 to 32: 10.5, falls to 9.5, holds. Days 32 to 50: 8.8, falls to 7.94, weak by the rule | stays a linked candidate, with one sum that holds | second sector |
+| A3, A10, A11, A13 | one night out | running | | |
+| A9, A14 to A17, A19, A24 | two real objects by chance | under 0.03 expected | no change. For the weak ones false peaks are the main worry, not this | |
+| A1 | larger errors for tree rings and chip edges | orbit moves by less than 0.2 of its old error; errors grow by 9 to 27% | no change; quote the larger errors | true size of both effects on these chips |
 
-Details of part 1: `safeguards/part1/NOTES.md`. Part 4: `safeguards/part4/refit.log`.
+"Expected" is the number of chance pairs of two different real objects, at least as strong, if every unmatched TESS peak were real. "S/N" is signal over noise.
+
+## Part 1. Two real objects that link by chance
+- 554 peaks of 386 known or reported objects were paired with each other. Of 6,203 pairs of different objects that an orbit could join in principle, `tools/c/link.py` accepts 1; with the distance and brightness test of the linker in use, 0. Han et al. count 10 of 13,038. So our rate is not shown to be higher than theirs, as the reader of the papers had expected.
+- 171 of 174 pairs of the same object are accepted, so the test has power.
+- With the same motions put at random places: 1 in 2,900 for two slow peaks, 1 in 111,600 (one case) for two fast ones, none in 545,000 for a slow with a fast one.
+- 53 of the 75 slow chance links have e over 0.9 or a tilt over 60 deg, against 5 of 171 true pairs. Links with such orbits deserve more doubt: A9, A18, A19, A25.
+- **Corrected at 17:54 UTC:** the first version also called A17 weaker. One rate had been used for all kinds of pairs. The Fable subagent found it.
+- Details: `safeguards/part1/NOTES.md`.
+
+## Part 2. One night out
+- Han et al. ask for S/N 8 and that this survives the removal of any one night. All images were measured again.
+- Planted sources spread over all nights and planted sources in one night only were put through the same steps. The one-night sources are caught every time. The even ones show that short sums cannot reach 8 without their best night even for an honest source.
+- Details per sum: `safeguards/part2a/NOTES.md`, `safeguards/part2b/NOTES.md`.
+
+## Part 3. Copies inside the camera
+- No copy was found in any of eleven sectors. Copies keep the detector row and the readout index; this was checked on real copies of Neptune and Uranus. The strongest is 0.00014 of its source, so a copy needs a source about 7,000 times brighter than the peak. Along the mapped tracks nothing moves that is brighter than 9 times the peak.
+- **By the letter of our rule only two pairs pass with no flag in both sectors: A18, and A15 in S20 and S60.** The rule flags any bright body that crosses the same row and index at any time. All flags last 1 to 20 hours in about 26 days. Such a crossing cannot make a track of weeks, but the rule was not changed.
+- No known asteroid to V 22.5 is near any place with a like motion. A main-belt body at 2 au would keep at most 7% of its S/N on these paths.
+- The distance from the curve inside each sector agrees with the joint orbit: within 4% for A20, 5% for A14, 2% for A15 (S20, S60), 15% and 3% for A18.
+- Details: `safeguards/part3/NOTES.md` and `NOTES-G5-G6.md`.
+
+## Part 4. A1 with larger errors
+a 45.68704 +- 0.00123 au (before 45.68692 +- 0.00108), e 0.163620 +- 0.000027 (0.000023), i 27.877842 +- 0.0000057 deg (0.0000047), q 38.21173 +- 0.00106 au (0.00097). Heliocentric, JD 2458941.25. Chi-square 11.5 for 16. Four images lie near a chip edge, not three as the task said (also 1 April 2024), and the edge term acts in Dec, not in RA. Nothing was sent. Details: `safeguards/part4/NOTES.md`.
+
+## What was not tested
+- Copies from another camera of TESS, ghosts of bright stars, bleed columns of overexposed planets.
+- Camera copies for A9 (done on branch `fable-s11`), A16, A17, A19 and A23 to A25. For these "not tested" is not "passed".
+- No new ground image was looked for.

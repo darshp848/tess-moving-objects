@@ -23,3 +23,10 @@
 - To give the peak of A20 (z 33), an asteroid at 2 au would need a true S/N of about 1,000, at 3 au about 200. It would be a bright known object. All ten peaks pass: the near distance is worse by far more than 9 in S/N squared.
 - At 4 au and beyond the fast range keeps 70 to 90%, so this test does not separate Trojans and outer bodies.
 - The distance from the curve inside each sector agrees with the joint orbit within 4% for A20 in both sectors, within 5% for A14 and within 2% for A15. For A18 it is 26.7 against 23.2 au in S28 (15%, inside the 17% that the linker allows) and 25.5 against 24.7 in S68. The joint orbit used the straight lines only, so this is a separate check. A copy of Uranus or Neptune would show the distance of the planet, 18 to 31 au, not 12.
+
+## After a second look at part 3 by a Fable subagent (read only)
+It could not break "no copy found" and found no error in the mapping. It adds these limits:
+- Copies from ANOTHER camera were not tested. Bleed columns of overexposed planets were not tested either.
+- G1 takes a 2-day median off each pixel. It keeps 95% of a point source at 5 pixels a day, 61% at 3 and 28% at 2. A slow, overexposed body could hide from G1; only G3 covers that case.
+- The planted copies test the code, not the geometry. The geometry rests on the real copies of Neptune and Uranus.
+- A8 in S44 is the weakest case: path from a record, its own flux not measured. Uranus is on the same chip there, but at least 1,138 rows away, and it was not flagged.
