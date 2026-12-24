@@ -143,3 +143,16 @@ c4d_211118_010444 z RA 334.969032 Dec -32.244941 95% half axes 1.8 x 5.5 arcsec 
 c4d_220702_084144 g RA 344.582760 Dec -27.891516 95% half axes 2.0 x 9.6 arcsec PA 45
 c4d_230717_093022 r RA 348.719157 Dec -23.483071 95% half axes 2.5 x 14.9 arcsec PA 42
 c4d_230731_035208 z RA 348.293315 Dec -23.716320 95% half axes 2.6 x 14.9 arcsec PA 42
+
+Entry 24 December 2026, 17:41 UTC. Passed under the first rule with the places of the entry of 17:33 UTC, 0 of 200 shifted regions each: 22 September 2016 r (S/N 14.7, 0.1 arcsec from the prediction), 11 September 2015 r (12.4, 0.3),
+25 November 2020 i (10.0, 0.6), 27 September 2017 r (12.6, 0.0), 18 July 2014 r (8.8, 0.6). None failed in this batch.
+Refit and places predicted before the next images were opened. The two images of 18 July 2014 are 11 and 16 minutes after the first one, for the motion inside a night:
+TESS + 11 ground places; chi2 4.38 dof 28 prob 1.0000 {'r': '18.4238 +- 0.0005', 'a': '22.2080 +- 0.0034', 'e': '0.3309 +- 0.0001', 'q': '14.8587 +- 0.0011', 'i': '30.1295 +- 0.0001', 'node': '7.9100 +- 0.0003'}
+  TESS residuals in sigma [0.67, -0.46, -0.41, 0.4, -0.47, -0.17, 0.27, 0.05, -0.08, -0.55, -0.21, -1.04]
+  ground residuals E,N arcsec [('140718_041043', 0.03, -0.06), ('150911_004233', -0.01, 0.01), ('160922_235552', -0.0, -0.0), ('170927_005316', 0.0, 0.01), ('171016_024917', -0.06, -0.03), ('171016_025115', 0.05, 0.11), ('180915_045614', -0.08, -0.01), ('180915_045813', -0.02, -0.09), ('181022_011515', 0.08, 0.1), ('181109_004631', -0.05, 0.02), ('201125_020500', 0.07, -0.03)]
+c4d_140718_042213 r RA 301.035092 Dec -51.982124 95% half axes 1.0 x 1.0 arcsec PA 75
+c4d_140718_042649 g RA 301.034892 Dec -51.982144 95% half axes 1.0 x 1.0 arcsec PA 75
+c4d_211118_010444 z RA 334.968795 Dec -32.245183 95% half axes 1.0 x 1.0 arcsec PA 40
+c4d_220702_084144 g RA 344.582339 Dec -27.891919 95% half axes 1.0 x 2.4 arcsec PA 65
+c4d_230717_093022 r RA 348.718564 Dec -23.483709 95% half axes 1.1 x 3.2 arcsec PA 59
+c4d_230731_035208 z RA 348.292719 Dec -23.716957 95% half axes 1.1 x 3.1 arcsec PA 59
