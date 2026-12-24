@@ -1,0 +1,18 @@
+"""Reviewer, step 4b. JPL small-body identification (sb_ident) at the N1 place on three dates, half-width 0.25 deg.
+Places: 2009 = my CFHT measurement (site 568); 2020 and 2026 = helper orbit4 seen from the geocentre (my integrator)."""
+import requests, json, numpy as np, time
+def sexa(ra, de):
+    h = ra / 15; m = (h % 1) * 60; a = abs(de); n = (a % 1) * 60
+    return '%02d-%02d-%05.2f' % (int(h), int(m), (m % 1) * 60), ('M' if de < 0 else '') + '%02d-%02d-%04.1f' % (int(a), int(n), (n % 1) * 60)
+for dt, code, ra, de in (('2009-12-14_05:28:00', '568', 28.95754, 16.73777), ('2020-01-07_00:00:00', '500', 104.90182, 48.72026), ('2026-12-24_00:00:00', '500', 167.04590, 27.98325)):
+    a, b = sexa(ra, de); q = {'mpc-code': code, 'obs-time': dt, 'fov-ra-center': a, 'fov-dec-center': b, 'fov-ra-hwidth': .25, 'fov-dec-hwidth': .25, 'two-pass': 'true', 'suppress-first-pass': 'true', 'req-elem': 'false'}
+    for k in range(4):
+        try: j = requests.get('https://ssd-api.jpl.nasa.gov/sb_ident.api', params=q, timeout=(15, 280), headers={'User-Agent': 'python-requests'}).json(); break
+        except Exception as e: j = dict(error=type(e).__name__); time.sleep(5)
+    L = j.get('data_second_pass') or []; F = j.get('fields_second', [])
+    print(dt, 'site', code, 'place %.5f %+.5f' % (ra, de), '| objects within the 0.5 x 0.5 deg box:', j.get('n_second_pass', j.get('error', j.get('message'))), '| JPL source', j.get('signature', {}).get('version'), flush=True)
+    if L:
+        ir, idd = [next(i for i, f in enumerate(F) if s in f) for s in ('Dist. from center RA', 'Dist. from center Dec')]; vr, vd = [next((i for i, f in enumerate(F) if s in f), None) for s in ('RA rate', 'Dec rate')]
+        fl = lambda s: float(str(s).replace('E', 'e')); L.sort(key=lambda v: np.hypot(fl(v[ir]), fl(v[idd]))); print('   fields', F)
+        for v in L[:5]: print('   nearest:', v)
+        slow = [v for v in L if vr is not None and np.hypot(fl(v[vr]), fl(v[vd])) < 15]; print('   slower than 15 arcsec/h:', slow)

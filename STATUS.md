@@ -1,6 +1,6 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 17:23 UTC. **Survey (G5) running on nine machines, follow-up (G6) in parallel.** 107 fast and 107 slow survey fields pooled at 16:07 (`results/pooled.json`), more since.
+Updated 17:22 UTC. **Survey (G5) running on nine machines, follow-up (G6) in parallel.** 107 fast and 107 slow survey fields pooled at 16:07 (`results/pooled.json`), more since.
 
 ## Where things stand
 **The full list with sources is `results/OBJECTS.md` (as of 14:36 UTC; next edition about 18:30).** "No match" below means: not in the lists named in each record. It does not mean nobody has found it. **11 positions of peak 3 were sent to the Minor Planet Center by the owner on 24 December 2026, no answer yet. Nothing else was sent.**

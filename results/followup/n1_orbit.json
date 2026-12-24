@@ -1,0 +1,270 @@
+{
+ "status": "confirmed from the ground",
+ "what": "N1 = S20 1-2 fast (737.8, 731.7) + S47 1-1 fast (1366.5, 617.3)",
+ "written": "24 December 2026",
+ "frame": "barycentric ICRF state, au and au/day; elements heliocentric J2000 ecliptic",
+ "epoch_jd_tdb": 2458855.0,
+ "bary_icrf_state_au_auday": [
+  -2.643400520322368,
+  9.792755573373093,
+  10.890607310270738,
+  -0.005202313858256502,
+  -0.001335596384771285,
+  -2.1237885092854226e-06
+ ],
+ "cov": [
+  [
+   2.5700087969965344e-10,
+   -6.30879283470994e-10,
+   -7.548239848052286e-10,
+   5.475352594455022e-13,
+   -8.796872145586054e-14,
+   -2.2302043436737053e-13
+  ],
+  [
+   -6.308792834709832e-10,
+   1.6506926972614176e-09,
+   1.95909483291213e-09,
+   -1.4127877848279966e-12,
+   2.330655603843701e-13,
+   5.809105685578439e-13
+  ],
+  [
+   -7.548239848052152e-10,
+   1.959094832912129e-09,
+   2.3573022621619927e-09,
+   -1.6902579670073067e-12,
+   2.7597811912325397e-13,
+   6.970190751702155e-13
+  ],
+  [
+   5.475352594454972e-13,
+   -1.412787784828007e-12,
+   -1.690257967007319e-12,
+   1.258663365152928e-15,
+   -1.841860121491945e-16,
+   -4.936494200770808e-16
+  ],
+  [
+   -8.79687214558575e-14,
+   2.330655603843658e-13,
+   2.759781191232471e-13,
+   -1.8418601214918758e-16,
+   4.1454884323581556e-17,
+   8.381934910986403e-17
+  ],
+  [
+   -2.230204343673666e-13,
+   5.80910568557843e-13,
+   6.970190751702124e-13,
+   -4.936494200770784e-16,
+   8.38193491098708e-17,
+   2.1022956478353013e-16
+  ]
+ ],
+ "elements": {
+  "a": [
+   26.82807,
+   0.00129
+  ],
+  "e": [
+   0.44559,
+   2e-05
+  ],
+  "i": [
+   24.88492,
+   2e-05
+  ],
+  "q": [
+   14.87367,
+   6e-05
+  ],
+  "node": [
+   25.60419,
+   5e-05
+  ],
+  "peri": [
+   75.40377,
+   0.00068
+  ],
+  "r": [
+   14.87523,
+   7e-05
+  ]
+ },
+ "chi2": 14.1,
+ "numbers": 26,
+ "parameters": 6,
+ "note": "Errors are formal. ZTF places are season means along the orbit (stacks), with 0.2 arcsec added; CFHT and BASS places are single nights tied to Legacy Surveys sources. A weak pull from TESS and the first ZTF fit (covariance x25) is included. Forces: Sun and 8 planets.",
+ "places": [
+  {
+   "utc": "2009-12-13 06:35:35",
+   "site": "cfht",
+   "ra": 28.981222,
+   "dec": 16.743576,
+   "err_arcsec": 0.1,
+   "sn": 44.4,
+   "what": "CFHT r 5x180 s, 1147813-817",
+   "measured_minus_orbit_arcsec": [
+    -0.09,
+    -0.06
+   ]
+  },
+  {
+   "utc": "2009-12-14 05:28:00",
+   "site": "cfht",
+   "ra": 28.957557,
+   "dec": 16.73778,
+   "err_arcsec": 0.1,
+   "sn": 50.7,
+   "what": "CFHT r 5x180 s, 1148015-019",
+   "measured_minus_orbit_arcsec": [
+    0.08,
+    0.07
+   ]
+  },
+  {
+   "utc": "2018-12-12 09:46:38",
+   "site": "kpno",
+   "ra": 94.705876,
+   "dec": 48.027235,
+   "err_arcsec": 0.12,
+   "sn": 16.6,
+   "what": "ksb_181212_094433",
+   "measured_minus_orbit_arcsec": [
+    -0.06,
+    0.06
+   ]
+  },
+  {
+   "utc": "2018-12-13 08:00:27",
+   "site": "kpno",
+   "ra": 94.63995,
+   "dec": 48.038024,
+   "err_arcsec": 0.12,
+   "sn": 11.8,
+   "what": "ksb_181213_075822",
+   "measured_minus_orbit_arcsec": [
+    0.06,
+    0.01
+   ]
+  },
+  {
+   "utc": "2018-12-14 06:18:47",
+   "site": "kpno",
+   "ra": 94.573309,
+   "dec": 48.04837,
+   "err_arcsec": 0.12,
+   "sn": 16.6,
+   "what": "ksb_181214_061717",
+   "measured_minus_orbit_arcsec": [
+    0.02,
+    -0.03
+   ]
+  },
+  {
+   "utc": "2018-10-27 15:55:18",
+   "site": "ztf",
+   "ra": 96.906034,
+   "dec": 47.045869,
+   "err_arcsec": 0.234,
+   "sn": 16.1,
+   "what": "ZTF season mean, 72 images",
+   "measured_minus_orbit_arcsec": [
+    -0.11,
+    -0.31
+   ]
+  },
+  {
+   "utc": "2019-10-13 05:40:35",
+   "site": "ztf",
+   "ra": 108.107773,
+   "dec": 46.811675,
+   "err_arcsec": 0.242,
+   "sn": 11.8,
+   "what": "ZTF season mean, 63 images",
+   "measured_minus_orbit_arcsec": [
+    -0.05,
+    0.18
+   ]
+  },
+  {
+   "utc": "2020-01-16 03:41:04",
+   "site": "ztf",
+   "ra": 104.227012,
+   "dec": 48.74329,
+   "err_arcsec": 0.246,
+   "sn": 10.6,
+   "what": "ZTF season mean, 26 images",
+   "measured_minus_orbit_arcsec": [
+    0.31,
+    -0.31
+   ]
+  },
+  {
+   "utc": "2020-03-08 01:59:43",
+   "site": "ztf",
+   "ra": 101.813753,
+   "dec": 48.034739,
+   "err_arcsec": 0.24,
+   "sn": 12.8,
+   "what": "ZTF season mean, 61 images",
+   "measured_minus_orbit_arcsec": [
+    -0.41,
+    -0.01
+   ]
+  },
+  {
+   "utc": "2020-12-31 00:51:54",
+   "site": "ztf",
+   "ra": 117.351907,
+   "dec": 47.953897,
+   "err_arcsec": 0.229,
+   "sn": 21.9,
+   "what": "ZTF season mean, 74 images",
+   "measured_minus_orbit_arcsec": [
+    0.28,
+    0.2
+   ]
+  },
+  {
+   "utc": "2021-11-22 13:33:43",
+   "site": "ztf",
+   "ra": 129.981164,
+   "dec": 45.066201,
+   "err_arcsec": 0.23,
+   "sn": 19.8,
+   "what": "ZTF season mean, 179 images",
+   "measured_minus_orbit_arcsec": [
+    -0.02,
+    -0.0
+   ]
+  },
+  {
+   "utc": "2022-12-29 09:02:14",
+   "site": "ztf",
+   "ra": 138.737315,
+   "dec": 43.264838,
+   "err_arcsec": 0.238,
+   "sn": 13.5,
+   "what": "ZTF season mean, 87 images",
+   "measured_minus_orbit_arcsec": [
+    -0.03,
+    0.02
+   ]
+  },
+  {
+   "utc": "2024-01-27 05:34:05",
+   "site": "ztf",
+   "ra": 146.117587,
+   "dec": 40.519184,
+   "err_arcsec": 0.237,
+   "sn": 13.8,
+   "what": "ZTF season mean, 86 images",
+   "measured_minus_orbit_arcsec": [
+    -0.02,
+    0.02
+   ]
+  }
+ ]
+}

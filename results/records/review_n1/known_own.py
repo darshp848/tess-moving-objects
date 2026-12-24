@@ -1,5 +1,5 @@
 """Reviewer, step 4. Is N1 a catalogued object? Own checks.
-known_own.py MPCORB.gz ITF.gz DE440s.bsp
+known_own.py MPCORB.gz DE440s.bsp ITF.gz
 (1) MPCORB (file of 24 Dec 2026): objects with similar elements; all objects by two-body place on 4 dates.
 (2) MPC isolated tracklet file: every observation within 90 arcsec of the N1 place at its own time, 2000 to 2026.
 The N1 path is my own orbit B (TESS + CFHT, no ZTF)."""
@@ -57,7 +57,7 @@ def flush():
     t = np.array([b[0] for b in buf]); r = np.radians([b[1] for b in buf]); d = np.radians([b[2] for b in buf]); u_ = np.c_[np.cos(d) * np.cos(r), np.cos(d) * np.sin(r), np.sin(d)]; q = cs(t); q /= np.linalg.norm(q, axis=1)[:, None]; s = np.degrees(np.linalg.norm(u_ - q, axis=1)) * 3600
     for i in np.where(s < 90)[0]: hit.append((round(float(s[i]), 1), buf[i][3]))
     buf = []
-for l in gzip.open(sys.argv[2], 'rt', encoding='latin1'):
+for l in gzip.open(sys.argv[3], 'rt', encoding='latin1'):
     nall += 1; k = l[15:25]
     try:
         if k not in dj: dj[k] = (np.datetime64(k.replace(' ', '-')) - np.datetime64('2000-01-01')).astype(int) + 2451544.5

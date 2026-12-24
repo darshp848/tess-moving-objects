@@ -37,3 +37,22 @@
    2023-01-15 B: RA 137.85628 Dec +43.65055 delta 14.44 au, 1 sigma 11.95 x 3.58 arcsec PA 108; orbit4 - B: +13.71 E -2.81 N = along +13.91 (1.2 sigma) across -1.53 (-0.4 sigma)
    2024-01-15 B: RA 146.76420 Dec +40.26625 delta 14.75 au, 1 sigma 26.23 x 3.59 arcsec PA 114; orbit4 - B: +38.67 E -16.01 N = along +41.83 (1.6 sigma) across -1.42 (-0.4 sigma)
    2026-12-24 B: RA 166.99884 Dec +28.01531 delta 16.36 au, 1 sigma 100.72 x 3.22 arcsec PA 128; orbit4 - B: +149.59 E -115.43 N = along +188.95 (1.9 sigma) across -0.99 (-0.3 sigma)
+--- C: TESS + CFHT 13 Dec kept, 14 Dec predicted: chi2 0.84
+   CFHT r14 Dec 2009 measured - predicted +0.12 E +0.10 N; 1 sigma 0.53 x 0.09 PA 47
+   CFHT z14 Dec 2009 measured - predicted +0.13 E +0.12 N; 1 sigma 0.53 x 0.09 PA 47
+--- C: TESS + CFHT 14 Dec kept, 13 Dec predicted: chi2 0.79
+   CFHT r13 Dec 2009 measured - predicted -0.12 E -0.13 N; 1 sigma 0.52 x 0.11 PA 52
+   CFHT z13 Dec 2009 measured - predicted -0.12 E -0.09 N; 1 sigma 0.52 x 0.11 PA 52
+--- D: no TESS: CFHT + 4 pseudo-places from the helper ZTF orbit3 (0.5 arcsec): chi2 7.61 for 16 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458855.0 TDB: a 26.82749 +- 0.00352, e 0.44558 +- 0.00007, i 24.88491 +- 0.00013, node 25.60421 +- 0.00139, peri 75.40394 +- 0.00161, M 0.51400 +- 0.00074, q 14.87365 +- 0.00017, r 14.87521 +- 0.00017
+  state (barycentric ICRF, au, au/day): [-2.643397993846e+00  9.792741235038e+00  1.089058961027e+01
+ -5.202296698003e-03 -1.335596730798e-03 -2.128050706810e-06]
+   ZTF pseudo 2019-10-15  residual   -0.05   +0.15 arcsec (error 0.50)
+   ZTF pseudo 2020-01-07  residual   +0.02   +0.03 arcsec (error 0.50)
+   ZTF pseudo 2020-03-15  residual   +0.05   +0.06 arcsec (error 0.50)
+   ZTF pseudo 2021-12-01  residual   +0.05   -0.04 arcsec (error 0.50)
+   CFHT r13 Dec 2009      residual   +0.17   +0.09 arcsec (error 0.10)
+   CFHT r14 Dec 2009      residual   -0.01   -0.05 arcsec (error 0.10)
+   CFHT z13 Dec 2009      residual   +0.17   +0.05 arcsec (error 0.10)
+   CFHT z14 Dec 2009      residual   -0.01   -0.07 arcsec (error 0.10)
+   TESS track points, measured - D prediction (arcsec): [[-6.1, -0.9], [-1.4, -2.7], [0.9, -1.0], [1.9, -0.2], [1.6, 3.5], [-0.2, 1.7], [1.8, 3.6], [2.7, 2.7], [4.5, 1.8], [3.8, -2.2]] chi2 1.07 for 20 numbers (helper counts 14 independent)
