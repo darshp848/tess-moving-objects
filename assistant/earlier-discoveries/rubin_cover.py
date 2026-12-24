@@ -1,5 +1,6 @@
 """Coverage only: does the public Rubin alert stream hold anything within 1 deg of the 2026 paths of A4, A5, A6, A8, A9, A10?
-Two-body places, good to a few hundredths of a degree. No alert is compared with a predicted place here."""
+Controls (24 Dec 2026, 16:34 UTC): 1-degree circles return 4330 objects at XMM-LSS (35.6, -4.8) and 49 at (135, -3), so an empty answer is a real one; the richest deep fields time out at 1 degree.
+Usage: rubin_cover.py out.json [days between circles] [names]. Two-body places, good to a few hundredths of a degree. No alert is compared with a predicted place here."""
 import json, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from math import *
@@ -43,12 +44,16 @@ def ask(q):
             z = json.loads(urllib.request.urlopen(U + urllib.parse.urlencode(dict(ra=round(r, 4), dec=round(d, 4), radius=3600, n=100)), timeout=25).read()); return n, jd, r, d, len(z)
         except Exception as x: err = type(x).__name__; time.sleep(2)
     return n, jd, r, d, err
-Q = [('control', 0, 53.1, -28.1)]
+DT = float(sys.argv[2]) if len(sys.argv) > 2 else 30.4; NAMES = sys.argv[3:]
+Q = [('control', 0, 35.6, -4.8), ('control', 0, 135., -3.)]
 for n, (t, s) in O.items():
-    for m in range(0, 12, 1):
-        jd = 2461041.5 + 30.4 * m + 10; r, d = radec(step(s, jd - t), jd)
-        if n != 'A5' or True: Q.append((n, jd, r, d))
-if '--places' in sys.argv: [print(q[0], f'{q[2]:.2f} {q[3]:+.2f}') for q in Q if q[1] == 0 or int((q[1] - 2461051.5) / 30.4 + .1) in (0, 6, 11)]; sys.exit()
+    if NAMES and n not in NAMES: continue
+    jd = 2461041.5 + 5
+    while jd < 2461041.5 + 357: r, d = radec(step(s, jd - t), jd); Q.append((n, jd, r, d)); jd += DT
 with ThreadPoolExecutor(4) as p: A = list(p.map(ask, Q))
-for n in ['control', *O]: print(n, [f'{r:.1f}{d:+.1f}:{c}' for m, _, r, d, c in A if m == n])
+for n in ['control', *O]:
+    B = [a for a in A if a[0] == n]
+    if not B: continue
+    gap = max([hypot((b[2] - a[2]) * cos(radians(a[3])), b[3] - a[3]) for a, b in zip(B, B[1:])] or [0])
+    print(n, len(B), 'circles, largest step', round(gap, 2), 'deg; failed', sum(isinstance(b[4], str) for b in B), '; with alerts', [f'{b[2]:.2f}{b[3]:+.2f}:{b[4]}' for b in B if not isinstance(b[4], str) and b[4]])
 json.dump(A, open(sys.argv[1], 'w'))
