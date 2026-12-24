@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 17:25 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 17:26 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -18,7 +18,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 | CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed |
 | S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 | OPEN, doubtful: one faint DECam source on two nights of Sept 2018 moves as TESS asks (one image passes strictly, looks double), but S30 1-1 shows nothing in the box where all its orbits fall and z near 8 was expected |
 | S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
-| S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | UNEXPLAINED, open. Clean point source. NOT found in S48 1-2, which holds 70% of its orbits and should have shown it at z near 10. ZTF test running |
+| S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | CONFIRMED FROM THE GROUND: Bok images on 3 nights (2016, 2017, 2018) and ZTF sums, rules written before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits; one unlinked MPC tracklet of 24 February 2026 (Bok) lies on the path, so others have measured it. The S48 1-2 miss is explained: the object was 400 px off that CCD. See results/followup/s0021_1334_1213_ground.md |
 | S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8 |
 | S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
 | S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
@@ -233,7 +233,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S21 1-1 | fast | fwd | 781.8, 287.3 | 14.79, -6.36 | 8.0 | 22.6 | nothing known | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
 | S21 1-1 | slow | fwd | 1018.6, 1198.0 | 3.83, 0.17 | 30.3 | 21.1 | MATCH (315530) 2008 AP129 V 20.8 |  |
 | S21 1-1 | slow | fwd | 785.7, 1056.7 | 3.44, 0.12 | 25.9 | 21.5 | MATCH (495603) 2015 AM281 V 21.2 |  |
-| S21 1-1 | slow | fwd | 1333.9, 1213.3 | 4.65, -0.06 | 10.7 | 22.4 | nothing known | UNEXPLAINED, open. Clean point source. NOT found in S48 1-2, which holds 70% of its orbits and should have shown it at z near 10. ZTF test running |
+| S21 1-1 | slow | fwd | 1333.9, 1213.3 | 4.65, -0.06 | 10.7 | 22.4 | nothing known | CONFIRMED FROM THE GROUND: Bok images on 3 nights (2016, 2017, 2018) and ZTF sums, rules written before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits; one unlinked MPC tracklet of 24 February 2026 (Bok) lies on the path, so others have measured it. The S48 1-2 miss is explained: the object was 400 px off that CCD. See results/followup/s0021_1334_1213_ground.md |
 | S21 1-1 | slow | fwd | 1141.0, 1163.1 | 6.25, 0.35 | 9.2 | 22.3 | MATCH (666802) 2010 UU110 V 22.2 |  |
 | S21 1-1 | slow | fwd | 2033.0, 738.7 | 3.8, -0.45 | 8.0 | 22.4 | MATCH (535230) 2014 YH50 V 22.3 |  |
 | S21 1-1 | slow | fwd | 1537.1, 617.1 | 3.88, -0.14 | 7.6 | 22.7 | nothing known | Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8 |

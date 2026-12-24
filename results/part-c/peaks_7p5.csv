@@ -139,7 +139,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 21,1,1,fast,fwd,781.8,287.3,1884.11,157.522,39.906,14.79,-6.36,10.0,8.0,22.6,nothing known,"OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up"
 21,1,1,slow,fwd,1018.6,1198.0,1884.12,153.2268,35.8962,3.83,0.17,36.1,30.3,21.1,MATCH (315530) 2008 AP129 V 20.8,
 21,1,1,slow,fwd,785.7,1056.7,1884.12,155.1166,36.0429,3.44,0.12,39.5,25.9,21.5,MATCH (495603) 2015 AM281 V 21.2,
-21,1,1,slow,fwd,1333.9,1213.3,1884.12,151.1405,36.5823,4.65,-0.06,27.3,10.7,22.4,nothing known,"UNEXPLAINED, open. Clean point source. NOT found in S48 1-2, which holds 70% of its orbits and should have shown it at z near 10. ZTF test running"
+21,1,1,slow,fwd,1333.9,1213.3,1884.12,151.1405,36.5823,4.65,-0.06,27.3,10.7,22.4,nothing known,"CONFIRMED FROM THE GROUND: Bok images on 3 nights (2016, 2017, 2018) and ZTF sums, rules written before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits; one unlinked MPC tracklet of 24 February 2026 (Bok) lies on the path, so others have measured it. The S48 1-2 miss is explained: the object was 400 px off that CCD. See results/followup/s0021_1334_1213_ground.md"
 21,1,1,slow,fwd,1141.0,1163.1,1884.12,152.5431,36.3808,6.25,0.35,22.7,9.2,22.3,MATCH (666802) 2010 UU110 V 22.2,
 21,1,1,slow,fwd,2033.0,738.7,1884.12,147.7097,40.6987,3.8,-0.45,35.7,8.0,22.4,MATCH (535230) 2014 YH50 V 22.3,
 21,1,1,slow,fwd,1537.1,617.1,1884.12,151.5202,40.1931,3.88,-0.14,34.3,7.6,22.7,nothing known,"Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8"
