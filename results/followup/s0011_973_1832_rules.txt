@@ -25,3 +25,20 @@ Thu Dec 24 13:59:50 UTC 2026 Result with the new z detection: one star-like sour
 Thu Dec 24 14:03:53 UTC 2026 Result: the z source at RA 207.14504 Dec -28.46132 is a fixed very red star: it is at the same place in i images of 2019-02-09 and 2021-03-23 (S/N 12 to 23) and a z image of 2023; r images are too shallow for it. NOT the object. The catalogue veto was not enough there; every remaining i and z source is now checked in pixels of other nights.
 Thu Dec 24 14:12:48 UTC 2026 Second-epoch boxes written (predictions_s0011_973.json) before any of those CCDs was loaded, pointings from image headers. Backward family: Sector 37 camera 1 CCD 2, 100% of the cloud, x 168 to 1698, y about 1014 to 1547, 11.8 to 19.7 px/day, expected z about 30 (17 to 67). Sectors 9, 10 and 12 do not see the place.
 Thu Dec 24 14:31:56 UTC 2026 RESULT OF RULE 1: FAIL, no counterpart. 15 Feb g, 27 Feb i: no pair fits an orbit. Pairs with the two z images that fit were checked in pixels: cosmic ray trails, a bleed trail (i, Dec -30.5246), glow at a CCD edge (g, RA 217.06415), fixed red stars. Injected V 21.3 sources recovered (single-image): g 0.82, i 0.86, z 0.97 in at least one of the two exposures (0.77, 0.85, 0.96 at V 22.3). Control C passes: 1 pair, chi2 2.8, r 12.27 au. Its orbits lie on the edge of what the rule can miss: the bleed trail in i was not searched.
+
+Thu Dec 24 14:33:21 UTC 2026
+RULE 2, written before any VST pixel was read (only a file header size was requested). Images: ESO VST OMEGACAM, raw public files, no login: 13 March 2019 r (two of 45 s), 17 March g (two of 50 s), 18 March g (two of 50 s). Places, seen from Paranal, 1 sigma axes:
+all OMEGA.2019-03-13T09:23:37.586 r RA 215.67736 Dec -30.62481 axes 135.2 x 56.3
+all OMEGA.2019-03-13T09:25:06.717 r RA 215.67729 Dec -30.62482 axes 135.2 x 56.3
+all OMEGA.2019-03-17T08:53:22.629 g RA 215.41374 Dec -30.63331 axes 112.8 x 50.2
+all OMEGA.2019-03-17T08:54:56.729 g RA 215.41366 Dec -30.63331 axes 112.8 x 50.2
+all OMEGA.2019-03-18T09:20:17.177 g RA 215.34381 Dec -30.63428 axes 107.4 x 48.7
+all OMEGA.2019-03-18T09:21:51.417 g RA 215.34373 Dec -30.63428 axes 107.4 x 48.7
+fwd OMEGA.2019-03-13T09:23:37.586 r RA 215.57813 Dec -30.47726 axes 230.9 x 142.7
+fwd OMEGA.2019-03-13T09:25:06.717 r RA 215.57807 Dec -30.47727 axes 230.9 x 142.7
+fwd OMEGA.2019-03-17T08:53:22.629 g RA 215.33966 Dec -30.50761 axes 194.6 x 127.9
+fwd OMEGA.2019-03-17T08:54:56.729 g RA 215.33959 Dec -30.50762 axes 194.6 x 127.8
+fwd OMEGA.2019-03-18T09:20:17.177 g RA 215.27550 Dec -30.51376 axes 185.9 x 124.1
+fwd OMEGA.2019-03-18T09:21:51.417 g RA 215.27543 Dec -30.51377 axes 185.9 x 124.1
+Processing: overscan and a sky flat made from the image itself, positions and magnitudes tied to NOIRLab Source Catalog stars. A night counts if injected sources of V 21.3 (r 21.0, g 21.8) are recovered in at least 60% of the places of the cloud.
+Step 1: S/N >= 5 in one exposure and >= 4 in the other of the pair within 1 arcsec, star-like, no NSC DR2 object of other nights within 1 arcsec; magnitude r 20.2 to 21.8, g 20.8 to 22.6. Step 2, pass: such sources on at least two nights that fit one bound orbit with the TESS track (chi2 p > 0.01, 0.3 arcsec per position, 8 arcsec per TESS point), then S/N >= 5 at the predicted place on the third night or in a DECam image of February, unless a star or gap is there. Chance rate: 40 shifted clouds. The forward cloud gets the same test.
