@@ -29,3 +29,11 @@ TESS reads four outputs per CCD (A to D, 512 science columns each; A and C from 
 - G3: list of planets and of asteroids and comets with V < 13 on camera 1 (all four CCDs, plus 3 deg around) during the sector, from JPL (Horizons, sb_ident). For each: pixel track on its CCD, the row and readout-index distance to the peak's track at the same time, and the motion vector. Flag: same row within 10 px and same readout index within 10 px (copied or mirrored) at any time.
 - G4 optical: for each object of that list, its point reflection through the camera's optical centre (gnomonic plane about the point where the four CCDs meet). Flag: the reflected place within 1.0 deg of the peak at mid-sector AND reflected motion within 3 px/day of the peak's motion. Also the direct list of stars brighter than T = 4 within 1 deg of the reflected place of the peak is NOT done unless time allows; I say so.
 - Verdict of step 2: "ghost" if G1 or G3 flags a source bright enough, or G2 fails; "no ghost found" otherwise, with what was not covered.
+
+### Amendment 1, 2026-12-24 14:27 UTC: cleaner changed, and why
+Seen so far: only S11, first cleaner. Null tracks scattered 5.8 times more than the noise model (pixel residuals correlated 0.5 between neighbours, single values up to 800 sigma), and 306 of 1248 frames (25%, one stretch of 2.8 days) were dropped because they carry the stray-light flags. The peak showed at z 3.3 only. A cleaner that bad cannot test anything, so before any further look:
+- Frames with only the stray-light flags (2048, 4096) are kept, as the survey does; their higher noise is weighted down by the per-bin noise. Every S/N is also given without those bins.
+- Sky: medians in 32 x 32 px cells, interpolated in both directions.
+- After the +-1 day running median: values beyond 5 sigma and their 8 neighbours get zero weight; a Gaussian-smoothed (sigma 4 px) copy of the remaining residual is removed from each bin; noise scales and the 5 sigma mask are made again.
+- Start of the fit: curvature from the survey's own track ends (S11 a = (-0.022, -0.054) px/day^2 about v = (13.02, 1.45); S37 from its ends in the same way once the frame times are known, tried next to zero curvature), then free.
+Pass lines R1 to R5 and G1 to G4 are unchanged. If the null spread stays above 1.5 I say so; z is always divided by it.

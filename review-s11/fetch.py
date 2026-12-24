@@ -7,10 +7,10 @@ import sys, re, io, json, time, os, threading
 import numpy as np, requests
 from astropy.io import fits
 from concurrent.futures import ThreadPoolExecutor
-sec, cam, ccd, y0, y1 = [int(v) for v in sys.argv[1:6]]; out = sys.argv[6]
+sec, cam, ccd, y0, y1 = [int(v) for v in sys.argv[1:6]]; out = sys.argv[6]; suf = sys.argv[7] if len(sys.argv) > 7 else ''
 B = 'https://stpubdata.s3.amazonaws.com/'
 UA = {'User-Agent': 'research-script/1.0'}
-tag = f'{out}/s{sec:04d}_{cam}_{ccd}'
+tag = f'{out}/s{sec:04d}_{cam}_{ccd}{suf}'
 def listing():
     f = tag + '_keys.json'
     if os.path.exists(f): return json.load(open(f))
