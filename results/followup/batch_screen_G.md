@@ -19,6 +19,8 @@
 
 All eight stay "peak". None is confirmed, none is firmly dropped. b1 and b3 have the ground evidence against them stated above.
 
+**Read with session R's alert of 13:33 UTC (`ALERT-FABLE.md` on `fable-review`):** forward peaks at 14 px/day or more with z below about 8.5 are often noise lifted by a crossing main-belt asteroid, and the reversed counts do not measure that. b2 (15.8 px/day), b3 (14.9), b4 (15.9) and b6 (19.0), all z 8.0 to 8.1, are in that class. So the prior that they are real is low, and the missing counterparts of b3 fit that. b1 (9.9 px/day), b5 (11.6), b7 (9.3) and b8 (slow) are outside it.
+
 ## SkyDex and GCT orbits for all strong peaks
 `skydex_check_G.csv`: 177 forward peaks with z >= 7.5 from all survey branches against 1,551 distinct orbits in the SkyDex repository (clone of 12:54 UTC), place along the orbit left free (`code_G/gct_match.py`, `peaks_vs_skydex.py`). The method finds GCT0088 for the S30 1-3 fast peak (66 and 71 arcsec at both ends of the track; worker C found the same at 13:08) and GCT0204 for S3 1-3 slow. Of the 47 peaks with no match from worker D's tool, none has a SkyDex orbit within 60 and 120 arcsec at the two ends of its track. Loose tolerance: places are compared from Earth's centre and the catalogue gives neither epoch nor centre.
 
