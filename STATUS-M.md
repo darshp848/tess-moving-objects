@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 13:46 UTC, 24 December 2026. Running: s0017_1_2.
+Updated 13:57 UTC, 24 December 2026. Last field: s0017_1_2, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -30,9 +30,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0027_1_4 | 1 to 6 | 6:1 | 4:1 | 3:0 | 3:0 | 7 11 16 22 28 |  | 2 |
 | s0028_1_4 | 6 to 18 | 29:6 | 4:0 | 1:0 | 1:0 | 23 26 29 33 35 |  | 5 |
 | s0028_1_4 | 1 to 6 | 5:0 | 4:0 | 1:0 | 1:0 | 9 14 22 30 33 |  | 2 |
+| s0017_1_2 | 6 to 18 | 58:36 | 7:4 | 2:1 | 1:0 | 26 30 33 36 38 |  | 8 |
+| s0017_1_2 | 1 to 6 | 3:6 | 1:0 | 1:0 | 1:0 | 9 15 21 31 35 |  | 2 |
 
-Total 6 to 18 px/day, 3 fields: 143:60 at 6.5, 24:7 at 7, 8:1 at 7.5, 6:0 at 8.
-Total 1 to 6 px/day, 3 fields: 22:9 at 6.5, 17:3 at 7, 9:0 at 7.5, 9:0 at 8.
+Total 6 to 18 px/day, 4 fields: 201:96 at 6.5, 31:11 at 7, 10:2 at 7.5, 7:0 at 8.
+Total 1 to 6 px/day, 4 fields: 25:15 at 6.5, 18:3 at 7, 10:0 at 7.5, 10:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -57,3 +59,7 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0027_1_4 | 1 to 6 | fwd | 740.1, 1969.5 | 2048.485 | 3.97, 0.11 | 31.5 | 10.6 | 22.3 | 0.82 | 8/8 |  |
 | s0028_1_4 | 6 to 18 | fwd | 1785.6, 1320.5 | 2074.485 | 18.39, 1.96 | 6.3 | 46.2 | 19.9 | 0.98 | 8/8 | (145627) 2006 RY102 |
 | s0028_1_4 | 1 to 6 | fwd | 88.5, 378.1 | 2074.500 | 3.74, 0.06 | 39.4 | 11.8 | 22.0 | 0.82 | 7/7 | 2010 PU75 |
+| s0017_1_2 | 6 to 18 | fwd | 1711.9, 1167.5 | 1777.193 | 8.09, 1.34 | 16.2 | 12.3 | 22.1 | 0.87 | 7/7 | 2017 SX398 |
+| s0017_1_2 | 6 to 18 | fwd | 422.8, 1614.7 | 1777.193 | 15.42, 3.01 | 8.6 | 7.6 | 22.7 | 0.90 | 7/7 |  |
+| s0017_1_2 | 6 to 18 | rev | 375.5, 1511.7 | 1777.193 | -16.55, 6.55 | 7.8 | 7.9 | 22.6 | 0.86 | 7/7 |  |
+| s0017_1_2 | 1 to 6 | fwd | 44.6, 766.2 | 1777.193 | 3.11, -0.01 | 43.7 | 30.2 | 21.1 | 0.86 | 7/7 | (202421) 2005 UQ513 |
