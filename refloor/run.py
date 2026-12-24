@@ -93,6 +93,11 @@ def main(n):
         L = {nm: lists(F, P[s], s, fl) for s, nm in ((1, 'fwd'), (-1, 'rev'))}
         res['lists'][str(fl)] = dict(count={k: {str(t): int(sum(h['good'] and h['z'] >= t for h in H)) for t in (6.5, 7, 7.5, 8)} for k, H in L.items()}, peaks={k: [h for h in H if h['z'] >= 6.5] for k, H in L.items()})
         for b in j['boxes']: b.setdefault('found', {})[str(fl)] = [dict((k, round(h[k], 2)) for k in ('x', 'y', 'vx', 'vy', 'delta', 'z', 'z0')) | dict(good=h['good'], known=[q['name'] for q in h['known']]) for h in L['fwd'] if h['z'] >= 6.0 and inside(h, b)]
+    try:
+        from search import vet
+        for b in j['boxes']:
+            for i, h in enumerate([h for h in L['fwd'] if h['good'] and h['z'] >= 6.0 and inside(h, b)][:4]): b.setdefault('pictures', []).append(dict(x=h['x'], y=h['y'], **vet.picture(F, h, OUT / f"{n}_{b['who'].replace(' ', '')}_{i+1}.png", 1, f"{n} {b['who']}")))
+    except Exception as e: print('picture failed', repr(e), flush=True)
     json.dump(res, open(f, 'w'), default=float); print(n, 'real', round(time.time() - t0), 's', {k: v['count'] for k, v in res['lists'].items()}, flush=True)
     for b in j['boxes']: print('  BOX', b['who'], b['found'], flush=True)
     try:
