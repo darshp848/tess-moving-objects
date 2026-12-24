@@ -312,3 +312,21 @@ CHECKS WITHOUT A RULE WRITTEN FIRST ("after the fact", noted 15:39:32 UTC). They
   4. Peak 4 and the 3:2 resonance with Neptune, 21 orbits, 200,000 years: reson.py, p4_resonance.json. Control: Pluto comes out locked, swing 82 deg.
   5. Las Cumbres series of peak 4 without the frames that hold star light, and with Tenerife alone.
   6. Positions published by OrbitSift (arXiv 2611.14330v6, 11,018 places): none near the three objects. gctpos.py, gct_positions_check.json. Control: the program finds its own test places to 0.15" or better.
+
+MT LEMMON, BOK AND SPACEWATCH (NASA PDS Small Bodies Node, service CATCH, no account), rule written 15:55:11 UTC, before any pixel at the place of one of our objects was read
+  Why: these archives were not asked before today (a gap also named in assistant/reviews-by-gpt/six-things-worth-trying.md on main). They hold images of 2003 to 2026. Mt Lemmon (station G96, 1.5 m, no filter, 4 images of 30 s within about 30 minutes) is a telescope that has not been used for any of our objects.
+  Objects: S17 object, peak 4, peak 3. Orbits: s17_orbit8.json, peak4_orbit3.json, peak3_orbit.json, not changed. None of these images is in them.
+  Lists: s17_catch.json, p4_catch.json, peak3_catch.json (all images that hold the place, by the corners the archive gives). Predicted places: s17_css_places.csv, p4_css_places.csv, peak3_css_places.csv.
+  A night: all images of one field of one night (2 or more good ones). 
+  Measuring (css.py): cutouts of 10'. Star shape, sky tie and zero point from Gaia DR3 stars in the same cutout, moved to the date. The four images are added along the predicted motion. The light that is always at that place is measured the same way in up to 14 images of the same field from other nights, when the object was more than 25" away, and subtracted. For Bok and Spacewatch nights nothing is subtracted; there the place is checked in the deep Pan-STARRS stack.
+  A night PASSES if all of these hold:
+   a. highest S/N within 1.0" of the predicted place (1.25" for peak 4, whose orbit error is larger) is 5.0 or more, after scaling the noise to the scatter of blank places;
+   b. at most 10 of 1000 blank places 20" to 240" away reach 5.0 with the same search;
+   c. nothing at the same place on the other nights: S/N between -3.5 and 3.5 there; and no Gaia star within 4" (6" for stars brighter than G 17, more for brighter ones);
+   d. star-like: the best width is 0.7 to 1.5 of the star width;
+   e. S/N 3.5 or more without the best image.
+  A night with S/N 5 that fails one of b to e is listed as "not counted" with the reason.
+  Expected brightness: G = r of 21.94 (S17 object, 2018), 22.35 (peak 4), 22.4 (peak 3), scaled with distance. The colour term between G and r is not known (about 0.2 mag), nor is the phase effect (up to 0.2 mag).
+  THE SUM (main test, no search): all nights that satisfy c, passing or not, are added at the exact predicted place. Report S/N, brightness divided by the expected one, and how many of 1000 sets of shifted places reach the same. If the object is real and the orbit right, the S/N is near the root of the summed squares of the expected values and the brightness ratio is 0.7 to 1.3. A ratio below 0.5 with a small error counts against the object. For peak 4 this is the most important test of the day, because the telescope is independent of ZTF and Pan-STARRS.
+  All nights are reported, also the ones that fail.
+  Known answer first: five numbered distant objects of V 22.1 to 22.3 go through the same program with JPL places. They were chosen by sky area only (528381, 603108 at high latitude; 616560, 863637, 534625 near the Milky Way like peak 4). The program is used on our objects only if at least half of the nights with an expected S/N of 5 or more pass, the places agree with JPL within 3 times the stated error, and the shifted places behave (b holds on most nights).
