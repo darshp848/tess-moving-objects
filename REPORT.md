@@ -16,7 +16,7 @@ The search works. It finds known distant objects blind, and objects that match n
 ## What was searched
 A field is one TESS camera chip (12 by 12 degrees) in one sector (about 27 days). We searched 130 fields, plus 4 test fields and 23 fields for second looks (some in one speed range only), at 6 to 18 pixels per day (fast) and 1 to 6 (slow). List: `results/checks/fields_done.json`.
 
-Stars and bright known asteroids were removed. Then the images were added up along millions of possible orbits. The strength z of a signal is its light divided by the noise. The limit z 7.5 was set before the survey. No position of a known object was used to find anything.
+Stars and bright known asteroids were removed. The images were then summed along millions of possible orbits. The strength z of a signal is its light divided by the noise. The limit z 7.5 was set before the survey. No position of a known object was used to find anything.
 
 Backward orbits were not searched on purpose. Some turn up anyway, such as A9 and A19.
 
@@ -68,7 +68,7 @@ A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. GPT-
 
 Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between two sectors are often chance:** 99 pass our limit where shuffled or reversed lists give 38 to 57. Only a third sector or a ground image gives them weight.
 
-**A9** moves backward on a nearly parabolic orbit. It is strong in 2019 and 2021, but no ground image shows a point as bright as TESS says. In 2026 one of our codes finds a weak signal (5.1, none of 400 shifted copies as high); a second gets 4.3 and calls it not found. We do not know what it is.
+**A9** moves backward on a nearly parabolic orbit. It is strong in 2019 and 2021, but no ground image shows a point as bright as TESS says. In 2026 one of our codes finds a weak signal (5.1, none of 400 shifted copies as high); a second gets 4.3 and calls it not found. Its nature is unknown.
 
 ## Found by others first
 38 more signals belong to objects that others had reported. Among them are TNO-8, TNO-9 and Candidate-5 of Han et al. 2026, very probably their Candidates 1 and 3 and probably 6, 2026 XB1, GCT0088 (Cerati), P9c0002 (SkyDex) and Rubin objects. The finds are theirs.
@@ -91,6 +91,6 @@ Han et al. covered 1 to 6 pixels per day in 572 fields. Nguyen et al. 2024 inclu
 1. Somebody with experience should look at the images, A14 first. **Then the owner decides** what else to report.
 2. Read the newest lists again on that day.
 3. One deep image now would help most for A9 and A8.
-4. Handle faint asteroids and crowded fields better before searching more.
+4. Handle faint asteroids and crowded fields better.
 
 How to repeat a field: `READY.md`. Rules: `PROTOCOL.md`.
