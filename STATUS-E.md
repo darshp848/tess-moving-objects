@@ -52,8 +52,9 @@ Updated 18:35 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S38 1-2: slow z 10.0 at (902, 1743) is NSC0474 (reported by Giorgi, Zenodo 25157200; 0.8 px off), not in the MPC file. Fast z 14.0 is comet C/2017 F2 (PANSTARRS).
 - S6 1-1 fast (661, 1825): **no partner in Sector 33.** The one peak in the box (S33 1-2, z 6.6) fails the joint fit (chi2 173.5), and S33 1-1 has no forward peak in the box. The two CCDs hold 95% of the orbits, so this counts mildly against the peak.
 - **S9 1-1 (313, 693): seen in DECam on three nights of 2019 on one orbit (i 107 deg, r 25 au).** It meets the written rule; no image was fully blind and one of 50 shifted places passed too. Fable review running. Box for S35 camera 2 CCD 3: `results/followup/predictions_s0009_313.json`.
-- **S37 1-1, last field: two unmatched, point-like, steady peaks at z 10.1:** (1216, 995), about 22 au, also in the slow range, and (1869, 962), about 14 au. DECam check started 18:20 UTC.
 - The survey run stopped at 18:16 UTC with 26 fields. Report: `SURVEY-E.md`.
+
+- **S37 1-1 (1216, 995), z 10.1: linked candidate with S10 1-1 (630, 773), z 8.2**, and two DECam sources of March 2021 (`results/followup/s0037_1_1_rules.txt`). One orbit: a about 54, e 0.64, i 24.7, r 20.7 au. A further DECam test of July 2021 was not passed. S37 1-1 (1869, 962), z 10.1: open; separate stack 8.5; no partner in the S10 box.
 
 
 ## Fields
