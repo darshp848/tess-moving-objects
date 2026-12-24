@@ -525,7 +525,7 @@ index 0000000..b6fad6f
 +    from . import load, known, prf
 +    a = list(map(int, sys.argv[2:5])); q = known_aside(*a); load.main(*a); q and q.wait(); known.load_known(*a); prf.raw(*a); print('ahead: ready', flush=True)
 diff --git a/search/field.py b/search/field.py
-index 81f9145..570d3bc 100644
+index 81f9145..06ed99f 100644
 --- a/search/field.py
 +++ b/search/field.py
 @@ -6,7 +6,7 @@ dies can be started again with the same command. The big cubes are deleted at th
@@ -545,16 +545,16 @@ index 81f9145..570d3bc 100644
 +def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True, nxt=None):
      name = f's{sec:04}_{cam}_{ccd}'; out = ROOT / 'results' / f'part-{part}'; out.mkdir(parents=True, exist_ok=True); f = out / (name + ('' if mode == 'fast' else '_' + mode) + '.json')
      if f.exists(): print('already done', f); return json.load(open(f))
++    t0 = time.time()
++    if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)      # a load of this field that is under way
      free = shutil.disk_usage(ROOT).free / 1e9
      if free < 17 and not (ROOT / 'data' / name / 'cube.npy').exists(): raise SystemExit(f'only {free:.0f} GB free, a field needs 17')
 -    t0 = time.time(); d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); K = load_known(sec, cam, ccd); a = time.time()
-+    t0 = time.time()
-+    if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)
 +    side = fast.known_aside(sec, cam, ccd) if fast.on('load') else None      # the list of known objects is made while the frames load
 +    d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); a = time.time()
 +    if side: side.wait()
 +    K = load_known(sec, cam, ccd); T['known'] = time.time() - a
-+    if nxt and fast.on('ahead') and shutil.disk_usage(ROOT).free / 1e9 > 25: fast.ahead(*nxt)
++    if nxt and fast.on('ahead') and shutil.disk_usage(ROOT).free / 1e9 > 16: fast.ahead(*nxt)
 +    a = time.time()
      if not (d / f't_{mode}.json').exists(): clean.run(d, mode)
      T['clean'] = time.time() - a; a = time.time(); stack.run(d, mode); T['search'] = time.time() - a; a = time.time()

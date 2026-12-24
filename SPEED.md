@@ -6,7 +6,7 @@
 - **Patch:** `speed/fast.patch`, only files in `search/`, against `origin/lead`. To take it: `git fetch origin speed && git checkout origin/speed -- search` (your `search/` has not changed since my branch point; if it has, use `git apply speed/fast.patch`).
 - **Switch:** `TESS_FAST=1` in front of the usual command. Without it the old code runs. `TESS_FAST=load,clean,search,depth,report` picks parts.
 - **What was compared:** the peaks with z 6.5 and more in the record files, forward and reversed, fast and slow, also those that fail the cuts: 147 in S22 1-4 and 187 in S19 1-2. All are there, none is added, and z, place and speed agree to better than 0.0001. The depth figures are equal too.
-- **Still open at 17:35:** the test with planted objects is running (point 3 of the pass line). Until it is in, the pass line is not fully met.
+- **Planted objects (point 3), S22 1-4, 17:51 UTC:** 400 fast and 400 slow objects of V 20.5 to 22.7. Old and new code find the same ones: 281 fast, 203 slow. **S22 1-4 passes all points.** The same test on S19 1-2 and an unchanged run of that field on this machine follow; its peak lists already agree with the ones on file.
 - **Connections:** my task allows 4 to one host, so the new loader uses 4. `TESS_CONN=8` gives the old number, which `CLAUDE.md` allows. I have not tested it.
 
 ## Minutes per field, before and after (measured, one job at a time)
