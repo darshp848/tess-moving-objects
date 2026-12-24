@@ -1,0 +1,17 @@
+128 rows; failed windows []
+58200 58420 0 {'zg': 0, 'zr': 0, 'zi': 0}
+58420 58780 0 {'zg': 0, 'zr': 0, 'zi': 0}
+58780 59150 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59150 59373.4 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59373.4 59500 19 {'zg': 11, 'zr': 8, 'zi': 0}
+59500 59880 61 {'zg': 30, 'zr': 31, 'zi': 0}
+59880 60240 48 {'zg': 27, 'zr': 21, 'zi': 0}
+60240 60600 0 {'zg': 0, 'zr': 0, 'zi': 0}
+60600 61100 0 {'zg': 0, 'zr': 0, 'zi': 0}
+0 64 1 1 s
+done 64 64
+0 64 1 1 s
+done 64 64
+A: listed 64, selected 48, usable 45 {'zg': 21, 'zr': 24, 'zi': 0}; T = 5.81 at E 1 N 0 arcsec; S/N exactly on path 3.89; r mag 22.755862525944302; controls: max 3.38, median 1.54, n 224, above T: 0; highest of whole map 5.81 at E 1 N 0; map rms 0.93; share of images positive on path 0.69
+B: listed 64, selected 58, usable 36 {'zg': 20, 'zr': 16, 'zi': 0}; T = 5.40 at E 3 N 0 arcsec; S/N exactly on path 0.05; r mag 22.62544872726255; controls: max 3.37, median 1.44, n 224, above T: 0; highest of whole map 5.40 at E 3 N 0; map rms 0.87; share of images positive on path 0.58
+ALLDONE

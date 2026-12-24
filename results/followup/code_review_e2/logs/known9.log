@@ -1,0 +1,35 @@
+catalogue bodies compared: 13392 of 1607089
+===== c1
+  JD 2458672.5 r 24.93 au (helio frame): nearest [('C/2008 C9 (SOHO)', 'dist 4.70 au', 'angle 6.81 deg', 'a -630000.0 e 1.00 U   arc 2008-02-15..2008-02-15'), ('2026 DE87', 'dist 4.76 au', 'angle 8.98 deg', 'a 74.4 e 0.72 U 5 arc 128 days'), ('C/2003 O1 (LINEAR)', 'dist 5.40 au', 'angle 6.71 deg', 'a -4890.7 e 1.00 U   arc 2002-07-27..2006-02-25')]
+  JD 2459408.5 r 23.51 au (helio frame): nearest [('C/2012 J1 (Catalina)', 'dist 2.62 au', 'angle 1.02 deg', 'a -2430.0 e 1.00 U   arc 2012-05-13..2014-03-21'), ('C/2008 R3 (LINEAR)', 'dist 4.06 au', 'angle 9.95 deg', 'a 18.4 e 0.90 U   arc 2008-09-07..2009-03-02'), ('(309139) 2006 XQ51', 'dist 5.04 au', 'angle 6.93 deg', 'a 15.9 e 0.37 U 2 arc 2001-2023')]
+  JD 2460144.5 r 22.27 au (bary frame): nearest [('C/2008 R3 (LINEAR)', 'dist 3.06 au', 'angle 3.19 deg', 'a 18.4 e 0.90 U   arc 2008-09-07..2009-03-02'), ('(309139) 2006 XQ51', 'dist 4.56 au', 'angle 10.66 deg', 'a 15.9 e 0.37 U 2 arc 2001-2023'), ('(690149) 2013 YA173', 'dist 4.79 au', 'angle 11.45 deg', 'a 27.6 e 0.43 U 3 arc 2013-2023')]
+  JD 2460848.5 r 21.32 au (helio frame): nearest [('C/2016 T1 (Matheny)', 'dist 4.07 au', 'angle 11.00 deg', 'a 126.4 e 0.98 U   arc 2016-10-06..2017-05-26'), ('2017 PY24', 'dist 4.32 au', 'angle 7.50 deg', 'a 17.4 e 0.92 U 3 arc 161 days'), ('C/2014 R3 (PANSTARRS)', 'dist 4.62 au', 'angle 11.85 deg', 'a 14552.0 e 1.00 U   arc 2014-09-06..2020-02-27')]
+  JD 2461392.5 r 20.75 au (helio frame): nearest [('C/2016 T1 (Matheny)', 'dist 4.90 au', 'angle 11.02 deg', 'a 126.4 e 0.98 U   arc 2016-10-06..2017-05-26'), ('2017 PY24', 'dist 4.93 au', 'angle 13.70 deg', 'a 17.4 e 0.92 U 3 arc 161 days'), ('C/2014 R3 (PANSTARRS)', 'dist 5.59 au', 'angle 14.89 deg', 'a 14552.0 e 1.00 U   arc 2014-09-06..2020-02-27')]
+  mine: a 256.59 e 0.922 i 108.24 node 350.14
+   by elements (states as heliocentric) score 8.6 2025 DB51 a 389.76 e 0.965 i 104.79 node 357.17 r 14.3 U 2 2021-2025
+   by elements (states as heliocentric) score 12.1 C/2010 A4 (Siding Spring) a 285.12 e 0.990 i 96.65 node 346.58 r 21.3 U   2010-01-12..2011-10-29
+   by elements (states as heliocentric) score 14.3 C/2026 B3 (PANSTARRS) a 824.87 e 0.993 i 100.87 node 346.29 r 18.1 U   2025-01-08..2026-12-18
+   by elements (states as heliocentric) score 15.0 2012 RQ22 a 74.55 e 0.795 i 102.30 node 343.88 r 23.5 U 6 2012-2026
+   by elements (states as heliocentric) score 15.1 C/2012 E3 (PANSTARRS) a 200.90 e 0.981 i 105.65 node 5.59 r 19.4 U   2012-03-14..2012-06-18
+   supp score 19.3 {'name': 'A/2025 P1', 'mpc': '2025 P1', 'a': 56.75734013069602, 'e': 0.96166468300233, 'i': 117.7921151253621, 'node': 342.4163033760202, 'peri': 334.5264201207575, 'H': 17.032, 'src': 'JPL only'}
+   supp score 22.1 {'name': 'A/2019 O4', 'mpc': '2019 O4', 'a': 32.88192373559318, 'e': 0.8891662685558797, 'i': 115.0853841737136, 'node': 354.9195856530654, 'peri': 61.80770804979484, 'H': 15.478, 'src': 'JPL only'}
+   supp score 27.9 {'name': 'A/2019 T1', 'mpc': '2019 T1', 'a': 38.25350220945651, 'e': 0.8880730965985855, 'i': 120.8697564890195, 'node': 6.953380652922024, 'peri': 91.03647921541229, 'H': 13.466, 'src': 'JPL only'}
+   supp score 35.0 {'name': 'GCT0084', 'mpc': '2014 XU61', 'a': 53.846, 'e': 0.5722, 'i': 138.455, 'node': 342.133, 'peri': 310.302, 'H': 8.4, 'src': 'SkyDex gct-archive-407-tnos'}
+   supp score 37.5 {'name': 'A/2025 A7', 'mpc': '2025 A7', 'a': 4023.52473632374, 'e': 0.9992833577135105, 'i': 133.6487944250392, 'node': 348.8437302879262, 'peri': 195.559733727586, 'H': 15.423, 'src': 'JPL only'}
+===== c2
+  JD 2458672.5 r 41.05 au (bary frame): nearest [('C/1999 K12 (SOHO)', 'dist 1.28 au', 'angle 1.73 deg', 'a -60000.0 e 1.00 U   arc 1999-05-23..1999-05-23'), ('C/2001 K6 (SOHO)', 'dist 3.06 au', 'angle 2.82 deg', 'a -60000.0 e 1.00 U   arc 2001-05-23..2001-05-23'), ('C/2001 L2 (SOHO)', 'dist 3.89 au', 'angle 4.40 deg', 'a -50000.0 e 1.00 U   arc 2001-06-04..2001-06-04')]
+  JD 2459408.5 r 41.27 au (helio frame): nearest [('C/2001 K6 (SOHO)', 'dist 1.93 au', 'angle 2.65 deg', 'a -60000.0 e 1.00 U   arc 2001-05-23..2001-05-23'), ('C/2002 X13 (SOHO)', 'dist 1.95 au', 'angle 0.98 deg', 'a -50000.0 e 1.00 U   arc 2002-12-03..2002-12-03'), ('C/2002 X8 (SOHO)', 'dist 2.49 au', 'angle 2.39 deg', 'a -50000.0 e 1.00 U   arc 2002-12-05..2002-12-05')]
+  JD 2460144.5 r 41.50 au (helio frame): nearest [('C/2002 X8 (SOHO)', 'dist 2.17 au', 'angle 2.79 deg', 'a -50000.0 e 1.00 U   arc 2002-12-05..2002-12-05'), ('C/2002 X13 (SOHO)', 'dist 2.58 au', 'angle 3.37 deg', 'a -50000.0 e 1.00 U   arc 2002-12-03..2002-12-03'), ('C/2003 X9 (SOHO)', 'dist 2.81 au', 'angle 3.81 deg', 'a -50000.0 e 1.00 U   arc 2003-12-08..2003-12-08')]
+  JD 2460848.5 r 41.71 au (bary frame): nearest [('C/2003 Y3 (SOHO)', 'dist 3.64 au', 'angle 4.29 deg', 'a -70000.0 e 1.00 U   arc 2003-12-19..2003-12-20'), ('C/2004 K8 (SOHO)', 'dist 3.94 au', 'angle 5.09 deg', 'a -70000.0 e 1.00 U   arc 2004-05-24..2004-05-24'), ('C/2007 X13 (SOHO)', 'dist 3.98 au', 'angle 1.76 deg', 'a -80000.0 e 1.00 U   arc 2007-12-14..2007-12-14')]
+  JD 2461392.5 r 41.86 au (bary frame): nearest [('C/2007 X13 (SOHO)', 'dist 1.98 au', 'angle 1.08 deg', 'a -80000.0 e 1.00 U   arc 2007-12-14..2007-12-14'), ('C/2006 M8 (SOHO)', 'dist 3.92 au', 'angle 5.34 deg', 'a -80000.0 e 1.00 U   arc 2006-06-25..2006-06-25'), ('C/2007 Y6 (SOHO)', 'dist 4.13 au', 'angle 5.16 deg', 'a -100000.0 e 1.00 U   arc 2007-12-26..2007-12-26')]
+  mine: a 40.85 e 0.111 i 32.68 node 136.51
+   by elements (states as heliocentric) score 1.2 2015 QY33 a 42.89 e 0.039 i 32.65 node 138.01 r 43.5 U 4 2014-2017
+   by elements (states as heliocentric) score 2.2 2014 YJ92 a 43.61 e 0.299 i 32.75 node 134.60 r 36.0 U 3 2014-2018
+   by elements (states as heliocentric) score 2.4 2014 SX373 a 42.73 e 0.161 i 32.87 node 140.72 r 36.2 U 4 2014-2018
+   by elements (states as heliocentric) score 2.5 2025 MO349 a 46.30 e 0.094 i 32.32 node 140.45 r 42.0 U 9 55 days
+   by elements (states as heliocentric) score 2.9 2014 RU86 a 39.45 e 0.222 i 30.20 node 137.97 r 43.3 U 4 2014-2018
+   supp score 2.4 {'name': 'NSC0393', 'mpc': '2014 SX373', 'a': 42.902, 'e': 0.16348, 'i': 32.865, 'node': 140.8133, 'peri': 251.3878, 'H': 7.56, 'src': 'Giorgi Zenodo 25157200'}
+   supp score 3.2 {'name': 'NSC0383', 'mpc': '2014 YF92', 'a': 43.282, 'e': 0.1197, 'i': 29.6582, 'node': 138.3643, 'peri': 352.9904, 'H': 6.8, 'src': 'Giorgi Zenodo 25157200'}
+   supp score 4.4 {'name': 'NSC0319', 'mpc': '2014 XY40', 'a': 47.236, 'e': 0.14791, 'i': 29.0637, 'node': 132.7825, 'peri': 37.8433, 'H': 5.04, 'src': 'Giorgi Zenodo 25157200'}
+   supp score 4.6 {'name': 'NSC0576', 'mpc': '(386723) 2009 YE7', 'a': 44.326, 'e': 0.14366, 'i': 29.0906, 'node': 141.5654, 'peri': 100.1221, 'H': 4.63, 'src': 'Giorgi Zenodo 25157200'}
+   supp score 4.6 {'name': 'GCT0111', 'mpc': '', 'a': 46.76, 'e': 0.2307, 'i': 29.955, 'node': 142.54, 'peri': 262.424, 'H': 7.8, 'src': 'SkyDex gct-archive-407-tnos'}

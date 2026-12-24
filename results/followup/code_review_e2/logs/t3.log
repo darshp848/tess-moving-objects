@@ -1,0 +1,22 @@
+predicted shift E N [-2.5   0.62]
+CCDs {'c4d_180312_060456': {('ls-dr11', 'decam-729409-S13'), ('ls-dr11', 'decam-729409-S7'), ('ls-dr11', 'decam-729409-S12')}, 'c4d_180312_062843': {('ls-dr11', 'decam-729421-S1')}}
+decam-729409-S12 exptime 90.0 zero point nan None None ['ZPDELRA', 'ZPDELDEC']
+decam-729409-S12 tie [ 0.028 -0.004] star sigma px 1.53 depth5 (header zero point) nan peaks >= 4.0: 3095 mjd 58189.25395
+decam-729409-S13 exptime 90.0 zero point nan None None ['ZPDELRA', 'ZPDELDEC']
+decam-729409-S13 tie [ 0.067 -0.042] star sigma px 1.60 depth5 (header zero point) nan peaks >= 4.0: 3150 mjd 58189.25395
+decam-729409-S7 exptime 90.0 zero point nan None None ['ZPDELRA', 'ZPDELDEC']
+decam-729409-S7 tie [-0.001  0.005] star sigma px 1.55 depth5 (header zero point) nan peaks >= 4.0: 1520 mjd 58189.25395
+decam-729421-S1 exptime 90.0 zero point 30.007 25.121 None ['ZPDELRA', 'ZPDELDEC', 'MAGZERO', 'MAGZPT']
+decam-729421-S1 tie [0.03  0.022] star sigma px 1.68 depth5 (header zero point) 23.66 peaks >= 4.0: 3787 mjd 58189.27047
+share of region usable: first 0.68 second 0.99 both 0.68
+peaks >= 5 inside the region, first exposure: 631
+PREDICTED shift threshold 5.0 : pairs 13 of them moving (nothing at the other place): 1
+    {"ra1": 155.10436, "de1": -13.68711, "sn1": 16.55593, "ra2": 155.1037, "de2": -13.68702, "sn2": 18.47776, "miss": 0.35349, "first_place_in_second": 1.22146, "second_place_in_first": 0.4656}
+control: reversed shift threshold 5.0 : pairs 10 of them moving (nothing at the other place): 1
+    {"ra1": 155.05501, "de1": -13.68786, "sn1": 5.05867, "ra2": 155.05595, "de2": -13.688, "sn2": 6.80182, "miss": 0.79752, "first_place_in_second": 1.49351, "second_place_in_first": NaN}
+control: shift turned +90 threshold 5.0 : pairs 7 of them moving (nothing at the other place): 0
+control: shift turned -90 threshold 5.0 : pairs 7 of them moving (nothing at the other place): 0
+for information, predicted shift threshold 4.0 : pairs 16 of them moving (nothing at the other place): 2
+    {"ra1": 155.10436, "de1": -13.68711, "sn1": 16.55593, "ra2": 155.1037, "de2": -13.68702, "sn2": 18.47776, "miss": 0.35349, "first_place_in_second": 1.22146, "second_place_in_first": 0.4656}
+    {"ra1": 155.12115, "de1": -13.68774, "sn1": 4.8498, "ra2": 155.12057, "de2": -13.68738, "sn2": 8.29708, "miss": 0.82001, "first_place_in_second": 1.02418, "second_place_in_first": 1.12839}
+for information, reversed threshold 4.0 : pairs 13 of them moving (nothing at the other place): 2

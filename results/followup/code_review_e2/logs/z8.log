@@ -1,0 +1,20 @@
+195 rows; failed windows []
+58200 58420 0 {'zg': 0, 'zr': 0, 'zi': 0}
+58420 58780 0 {'zg': 0, 'zr': 0, 'zi': 0}
+58780 59150 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59150 59373.4 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59373.4 59500 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59500 59880 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59880 60240 20 {'zg': 11, 'zr': 9, 'zi': 0}
+60240 60600 82 {'zg': 36, 'zr': 46, 'zi': 0}
+60600 61100 93 {'zg': 45, 'zr': 48, 'zi': 0}
+0 90 1 2 s
+done 90 90
+0 105 1 1 s
+FAILED ztf_20250123151481_000461_zg_c07_o_q1_scimrefdiffimg.fits.fz 500
+100 105 98 51 s
+done 105 102
+C: listed 90, selected 65, usable 51 {'zg': 20, 'zr': 31, 'zi': 0}; T = 8.13 at E 1 N 0 arcsec; S/N exactly on path 6.89; r mag 22.467675689615252; controls: max 3.00, median 1.42, n 224, above T: 0; highest of whole map 8.13 at E 1 N 0; map rms 0.93; share of images positive on path 0.86
+D: listed 105, selected 74, usable 54 {'zg': 26, 'zr': 28, 'zi': 0}; T = 7.29 at E 1 N 0 arcsec; S/N exactly on path 4.97; r mag 22.389179474148854; controls: max 3.67, median 1.41, n 224, above T: 0; highest of whole map 7.29 at E 1 N 0; map rms 0.86; share of images positive on path 0.81
+CD: listed 195, selected 139, usable 105 {'zg': 46, 'zr': 59, 'zi': 0}; T = 10.91 at E 1 N 0 arcsec; S/N exactly on path 8.48; r mag 22.434780545778793; controls: max 3.17, median 1.46, n 224, above T: 0; highest of whole map 10.91 at E 1 N 0; map rms 0.90; share of images positive on path 0.84
+ALLDONE

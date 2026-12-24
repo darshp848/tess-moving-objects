@@ -1,0 +1,34 @@
+939 rows; failed windows []
+58200 58420 83 {'zg': 43, 'zr': 40, 'zi': 0}
+58420 58780 158 {'zg': 69, 'zr': 89, 'zi': 0}
+58780 59150 470 {'zg': 72, 'zr': 393, 'zi': 5}
+59150 59373.4 228 {'zg': 104, 'zr': 82, 'zi': 42}
+59373.4 59500 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59500 59880 0 {'zg': 0, 'zr': 0, 'zi': 0}
+59880 60240 0 {'zg': 0, 'zr': 0, 'zi': 0}
+60240 60600 0 {'zg': 0, 'zr': 0, 'zi': 0}
+60600 61100 0 {'zg': 0, 'zr': 0, 'zi': 0}
+0 939 1 15 s
+100 939 100 50 s
+FAILED ztf_20181216462465_000410_zr_c16_o_q2_scimrefdiffimg.fits.fz 500
+FAILED ztf_20190110208773_000409_zg_c13_o_q2_scimrefdiffimg.fits.fz 500
+FAILED ztf_20190428159676_000460_zr_c03_o_q4_scimrefdiffimg.fits.fz 500
+FAILED ztf_20190428160382_000460_zr_c03_o_q4_scimrefdiffimg.fits.fz 500
+FAILED ztf_20190428160046_000460_zr_c03_o_q4_scimrefdiffimg.fits.fz 500
+200 939 194 124 s
+FAILED ztf_20191118483067_000410_zg_c16_o_q1_scimrefdiffimg.fits.fz 500
+300 939 293 159 s
+400 939 393 162 s
+500 939 493 180 s
+600 939 593 201 s
+700 939 690 220 s
+800 939 750 238 s
+FAILED ztf_20201217373252_001455_zg_c12_o_q4_scimrefdiffimg.fits.fz 503
+FAILED ztf_20201217373738_001455_zg_c12_o_q4_scimrefdiffimg.fits.fz 500
+FAILED ztf_20210204215370_000460_zg_c02_o_q1_scimrefdiffimg.fits.fz 500
+900 939 847 296 s
+done 939 885
+U1: listed 198, selected 148, usable 137 {'zg': 63, 'zr': 74, 'zi': 0}; T = 13.31 at E 0 N 0 arcsec; S/N exactly on path 13.31; r mag 22.279871633926298; controls: max 3.83, median 1.58, n 224, above T: 0; highest of whole map 13.31 at E 0 N 0; map rms 0.88; share of images positive on path 0.77
+U2: listed 420, selected 126, usable 120 {'zg': 42, 'zr': 78, 'zi': 0}; T = 13.59 at E 0 N 0 arcsec; S/N exactly on path 13.59; r mag 22.2484774433333; controls: max 4.03, median 1.76, n 224, above T: 0; highest of whole map 13.59 at E 0 N 0; map rms 1.03; share of images positive on path 0.90
+U3: listed 321, selected 242, usable 170 {'zg': 77, 'zr': 93, 'zi': 0}; T = 15.92 at E 0 N 0 arcsec; S/N exactly on path 15.92; r mag 22.338616156425076; controls: max 3.82, median 1.76, n 224, above T: 0; highest of whole map 15.92 at E 0 N 0; map rms 0.91; share of images positive on path 0.89
+ALLDONE

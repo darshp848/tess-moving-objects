@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 18:47 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 18:50 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -133,11 +133,11 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0037_1_2 | fast | 375.5 | 1525.5 | 2319.94 | -12.22 | -0.99 | 17.8 | 23.4 | nothing | not run |
 | 0037_1_2 | fast | 610.1 | 1333.2 | 2319.94 | -16.39 | -5.01 | 9.0 | 7.8 | nothing | not run |
 | 0037_1_2 | fast | 1393.3 | 1916.7 | 2319.94 | -17.01 | -1.92 | 4.1 | 7.6 | nothing | not run |
-| 0006_1_2 | fast | 203.4 | 1338.8 | 1479.17 | -14.47 | 0.35 | 6.5 | 8.5 | nothing | not run |
-| 0006_1_2 | fast | 769.6 | 1978.1 | 1479.17 | -17.17 | 5.47 | 9.4 | 7.8 | nothing | not run |
-| 0006_1_2 | fast | 1866.7 | 912.4 | 1479.17 | -9.44 | 1.45 | 22.0 | 8.0 | nothing | not run |
-| 0006_1_2 | slow | 548.0 | 1259.1 | 1479.16 | -3.69 | 0.33 | 49.5 | 11.6 | WEAK 2006 SL371, WEAK 2026 AP33, REPORTED GCT0156 | not run |
-| 0006_1_2 | slow | 1123.2 | 1110.9 | 1479.16 | -3.10 | -0.01 | 55.6 | 8.2 | WEAK C/2007 X3 (SOHO) | not run |
+| 0006_1_2 | fast | 203.4 | 1338.8 | 1479.17 | -14.47 | 0.35 | 6.5 | 8.5 | nothing | 4.9 no |
+| 0006_1_2 | fast | 769.6 | 1978.1 | 1479.17 | -17.17 | 5.47 | 9.4 | 7.8 | nothing | 4.9 no |
+| 0006_1_2 | fast | 1866.7 | 912.4 | 1479.17 | -9.44 | 1.45 | 22.0 | 8.0 | nothing | 5.2 no |
+| 0006_1_2 | slow | 548.0 | 1259.1 | 1479.16 | -3.69 | 0.33 | 49.5 | 11.6 | WEAK 2006 SL371, WEAK 2026 AP33, REPORTED GCT0156 | 9.1 yes |
+| 0006_1_2 | slow | 1123.2 | 1110.9 | 1479.16 | -3.10 | -0.01 | 55.6 | 8.2 | WEAK C/2007 X3 (SOHO) | 6.0 yes |
 | 0007_1_2 | fast | 303.1 | 887.6 | 1503.86 | -5.73 | 0.04 | 21.5 | 8.8 | WEAK 2026 EC176 | not run |
 | 0007_1_2 | slow | 302.9 | 887.7 | 1503.89 | -5.72 | 0.05 | 21.9 | 8.5 | not run | not run |
 | 0006_1_1 | fast | 661.3 | 1824.6 | 1479.17 | -9.50 | -0.95 | 12.0 | 8.1 | nothing | not run |
