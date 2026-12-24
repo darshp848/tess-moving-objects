@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Stream a strip of full rows of one CCD-sector from the raw frames into 1 h bins (small memory).
-strip.py SECTOR CAM CCD ROW0 ROW1 OUT.npz      rows are 0-based as in the trimmed image (row = y)"""
-import sys, re, io, json, numpy as np, requests, threading, concurrent.futures as cf
+strip.py SECTOR CAM CCD ROW0 ROW1 OUT.npz [COL0 COL1]      rows are 0-based as in the trimmed image (row = y)"""
+import sys, re, io, os, json, numpy as np, requests, threading, concurrent.futures as cf
+from datetime import datetime
 from astropy.io import fits
 S3 = 'https://stpubdata.s3.amazonaws.com/'; tl = threading.local()
 def get(u, **k):
@@ -33,8 +34,14 @@ def main(sec, cam, ccd, r0, r1, out):
         h = hs[1]; n1 = h['NAXIS1']
         d = get(S3 + k, headers={'Range': f'bytes={pos + r0 * n1 * 4}-{pos + r1 * n1 * 4 - 1}'}).content
         return (h['TSTART'] + h['TSTOP']) / 2, h['DQUALITY'], h.get('BARYCORR', 0), np.frombuffer(d, '>f4').reshape(r1 - r0, n1)[:, 44:44 + 2048].astype('f4')
-    with cf.ThreadPoolExecutor(8) as ex: F = list(ex.map(one, K))
-    t = np.array([f[0] for f in F]); q = np.array([f[1] for f in F]); bc = np.array([f[2] for f in F]); I = np.stack([f[3] for f in F]); ok = (q & ~(2048 | 4096)) == 0      # stray-light flags kept
-    b = np.floor((t - t[0]) * 24).astype(int); B = [np.where((b == i) & ok)[0] for i in np.unique(b)]; B = [i for i in B if len(i)]
-    np.savez(out, t=[t[i].mean() for i in B], bc=[bc[i].mean() for i in B], n=[len(i) for i in B], cube=np.stack([I[i].mean(0) for i in B]), r0=r0); print(len(K), 'frames', ok.sum(), 'used', len(B), 'bins')
+    c0, c1 = COLS; ts = np.array([datetime.strptime(re.search(r'tess(\d{13})-', k)[1], '%Y%j%H%M%S').timestamp() / 3600 for k in K]); g = np.floor(ts - ts[0]).astype(int); G = [np.where(g == u)[0] for u in np.unique(g)]
+    def binned(ix):                              # one hour at a time, so memory stays small
+        A = 0; m = 0; t = b = 0
+        for f in map(one, [K[i] for i in ix]):
+            if (f[1] & ~(2048 | 4096)) or not np.isfinite(f[3]).mean() > .9: continue
+            A = A + np.nan_to_num(f[3][:, c0:c1]).astype('f8'); m += 1; t += f[0]; b += f[2]
+        return (t / m, b / m, m, (A / m).astype('f4')) if m else None
+    with cf.ThreadPoolExecutor(8) as ex: F = [f for f in ex.map(binned, G) if f]
+    np.savez(out, t=[f[0] for f in F], bc=[f[1] for f in F], n=[f[2] for f in F], cube=np.stack([f[3] for f in F]), r0=r0, c0=c0); print(len(K), 'frames', sum(f[2] for f in F), 'used', len(F), 'bins')
+COLS = (int(sys.argv[7]), int(sys.argv[8])) if len(sys.argv) > 8 else (0, 2048)
 if __name__ == '__main__': main(*map(int, sys.argv[1:6]), sys.argv[6])
