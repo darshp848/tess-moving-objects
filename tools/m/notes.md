@@ -40,6 +40,11 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## S95 1-2: TNO-4 in a fourth sector, no match for the S68 peak (written 18:03 UTC)
+- **TNO-4 (Han et al. 2026) as a test of the whole chain.** Box pushed at 16:47 UTC: x 1759 (1705 to 1823), y 1372 (1364 to 1380), 3.3 px/day. Found: slow (1748.5, 1373.7) z 13.4, 3.54 px/day. One orbit fits S1, S28, S68 and S95 (2018 to 2025): chi-square 3.9 for 11, a 41.71 +- 0.31 au, e 0.014 +- 0.005, i 22.693, node 62.46 (from the Sun, August 2018). The paper has a 41.47, e 0.018, i 22.71. **So links made this way give the right orbit for an object that others measured.** One object, not a rate.
+- **S68 1-2 slow (1076, 1387) z 9.9:** 97% of its orbits lie on this CCD (x 1359 to 2041, y 1314 to 1389, 3.0 px/day). The only peak of z 6.5 or more there is TNO-4. It moves 0.54 px/day faster than the box says and belongs to the TNO-4 orbit. So the S68 peak has no partner in S28 1-2 or S95 1-2, where about z 9 was expected. It is probably not a steady distant object.
+- New unmatched fast peaks: (145.2, 1176.6) z 11.9, 15.0 px/day, about 7 au; it leaves the CCD at x = 0. (1518.5, 1556.9) z 9.9, 11.9 px/day, about 8.5 au. Both point-like and steady. One sector each.
+
 ## **FINDINGS**: lines of `FINDINGS.md` on `main` that my results change (17:41 UTC)
 Numbers of the lead's list (`results/OBJECTS.md`): pair A = **A24**, pair E = **A18**, the bright S1 peak = **A20**, the S9/S36/S64 object = A16.
 1. **A24 line.** Right text: "in **three** TESS sectors, the third (S69 1-4, z 8.8) inside a box written before (`survey-m`, 17:08 UTC). DECam: see `results/followup/m_pairA.md`, with the night of 8 November 2018, which failed the first form of the rule because of a cosmic-ray streak on another night."
