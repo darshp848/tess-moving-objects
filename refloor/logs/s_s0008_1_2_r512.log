@@ -1,0 +1,10 @@
+8s search slow tiles 4/8 top {1: 6.0, -1: 5.9}
+11s search slow tiles 8/8 top {1: 6.0, -1: 5.7}
+s0008_1_2_r512 real 25 s {'6.0': {'fwd': {'6.5': 4, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 4, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}}
+  BOX C36 {'6.0': [], '5.0': []}
+  rescored 4 tracks 3 s
+3s search slow_p tiles 4/8 top {1: 12.5}
+4s search slow_p tiles 8/8 top {1: 11.3}
+  PLANTS {'who': 'C36', 'V': 21.74, 'n': 63, 'found_6.5_floor6': 58, 'found_7.5_floor6': 56, 'found_6.5_floor5': 59, 'found_7.5_floor5': 56, 'z_quartiles': [8.6, 9.7, 10.5]}
+  PLANTS FORCED {'who': 'C36', 'n': 21, 'base_quartiles': [9.4, 11.1, 12.8], 'fixed_quartiles': [11.6, 13.3, 16.7], 'gain_mag': 0.19, 'flux_ratio_quartiles': [0.99, 1.03, 1.08]}
+FINISHED s0008_1_2_r512 74 s 18:22:29
