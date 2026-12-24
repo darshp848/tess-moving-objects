@@ -138,6 +138,8 @@ def mags(C, p, D):
         if m.any(): a, b = sums(T[:, m], D['psi'][m], D['phi'][m]); o[f] = [int(m.sum()), round(float(a[0] / np.sqrt(b[0])), 1), round(float(25 + dict(zg=.5, zr=0., zi=-.2)[f] - 2.5 * np.log10(max(a[0] / b[0], 1e-6))), 2)]
     a, b = sums(T, D['psi'], D['phi']); o['expected_sn'] = {m: round(float(10**(.4 * (25 - m)) * np.sqrt(b[0])), 1) for m in (22., 22.5)}; return o
 def test(nm, order=(1, 2), n=2000):
+    for s in order:
+        if loadcut(nm, s)['bad'].get('missing'): raise SystemExit(f'images of season {s} still missing: no test')
     t0 = time.time(); C = cloud(nm); A, B = (loadcut(nm, s) for s in order); R = dict(name=nm, order=order, images=[len(A['rows']), len(B['rows'])], dropped=[A['bad'], B['bad']]); T = tracks(C, C['P'], A); z, _ = search(T, A['psi'], A['phi'], 0., 0., True, 99991); sh = shifted(T, A['psi'], A['phi'], shifts(n, 11), True)
     R['fit'] = dict(sn=round(float(z), 2), shifted_median=round(float(np.median(sh)), 2), shifted_max=round(float(sh.max()), 2), as_good=int((sh >= z).sum()), of=n); R['fit']['passes'] = bool(z >= 7 and (sh >= z).sum() < n * .005); print(R, round(time.time() - t0), 's', flush=True)
     p, zz = posterior(C, A); np.savez(W / f'{nm}_frozen.npz', p=p, z=zz) if order == (1, 2) else None; Tb = tracks(C, p, B); w = np.ptp(Tb, 0); v, _ = search(Tb, B['psi'], B['phi'], 0., 0., False, 0); s2 = shifted(Tb, B['psi'], B['phi'], shifts(n, 12), False)
