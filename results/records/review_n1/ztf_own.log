@@ -1,0 +1,10 @@
+image list from L21.json 410
+chosen 100 filters {'zg': 54, 'zr': 46, 'zi': 0}
+loaded 84 failed 16 ['https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2020', 'https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2021', 'image depth 24.3 not credible (blank fill or cloud)', 'image depth 24.4 not credible (blank fill or cloud)', 'image depth 25.0 not credible (blank fill or cloud)']
+used after the noise check 79
+S/N at the exact place 24.12; highest within 2 arcsec 24.12 at +0 E +0 N arcsec
+map (111 x 111 arcsec): highest anywhere 24.12 at +0 E +0 N; places farther than 10 arcsec: 12004, highest 4.14, scatter 1.06, mean 0.23
+first half 15.30, second half 18.78 (at the exact place); by filter: {'zg': 13.54, 'zr': 19.96}
+single images at the place: 76 of 79 positive, largest single share of the weight 0.023, median single S/N 2.49
+motion destroyed (each image moved 15 to 40 arcsec at random), 200 draws: highest within 2 arcsec of the centre: median 1.86, max 3.54
+flux at the place in the loader units -> mag 21.85 (loader zero point 25.0; g, r, i mixed)

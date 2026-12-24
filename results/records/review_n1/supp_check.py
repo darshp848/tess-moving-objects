@@ -10,3 +10,6 @@ C = [o for o in L if abs(f(o['a']) * (1 - f(o['e'])) - 14.87) < 1.5 and abs(f(o[
 for nm, X in (('same plane: i within 2 deg, node within 8 deg', A), ('a 20-34, e 0.30-0.60, i 19-31', B), ('q within 1.5 au of 14.87 and i within 5 deg', C)):
     print(nm + ':', len(X))
     for o in X[:25]: print('    ', o)
+print('same-plane set: a values sorted', sorted(round(f(o['a']), 1) for o in A))
+print('a 20-34 set: nearest node to 25.6:', sorted((round(dn(f(o['node']), 25.6), 1), o['name'], round(f(o['a']), 2), round(f(o['i']), 2)) for o in B)[:4])
+T = [o for o in L if abs(f(o['i']) - 24.885) < 0.5 and dn(f(o['node']), 25.60) < 2]; print('i within 0.5 and node within 2 deg:', [(o['name'], round(f(o['a']), 2), round(f(o['e']), 3), round(f(o['i']), 2), round(f(o['node']), 2), o['src']) for o in T])

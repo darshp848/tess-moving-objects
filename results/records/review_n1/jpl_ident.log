@@ -1,0 +1,16 @@
+2020-01-07_00:00:00 site 500 place 104.90182 +48.72026 | objects in the 0.5 x 0.5 deg box: 4 | 44 s | {'signature': {'source': 'NASA/JPL Small-Body Identification API', 'version': '1.1'}, 'summary': {'mpc-code': '500', 'suppress-first-pass': 'true', 'obs-time': '2020-01-07 00:00:00', 'fov-ra-hwidth': '0.25', 'req-elem': 'false', 'fov-dec-center': '48-43-12.9', 'two-pass': 'true', 'fov-ra-center': '0
+   fields ['Object name', 'Astrometric RA (hh:mm:ss)', 'Astrometric Dec (dd mm\'ss")', 'Dist. from center RA (")', 'Dist. from center Dec (")', 'Dist. from center Norm (")', 'Visual magnitude (V)', 'RA rate ("/h)', 'Dec rate ("/h)']
+   nearest: ['(2023 OL40)', '06:59:05.22', '+48 42\'30.6"', '-309.', '-42.3', '311.8', '22.3', '-3.547E+01', '-1.339E+01']
+   nearest: ['(2013 TV223)', '06:59:53.70', '+48 38\'34.4"', '171.', '-278.', '326.7', '21.8', '-3.048E+01', '1.171E+01']
+   nearest: ['872784 (2018 UT34)', '07:00:23.72', '+48 41\'35.6"', '468.', '-97.3', '478.0', '21.9', '-2.932E+01', '3.788E+00']
+   nearest: ['(2016 EN355)', '06:59:45.98', '+48 54\'55.5"', '94.4', '703.', '708.9', '21.6', '-3.214E+01', '4.206E+00']
+   slower than 15 arcsec/h: []
+2026-12-24_00:00:00 site 500 place 167.04590 +27.98325 | objects in the 0.5 x 0.5 deg box: 7 | 113 s | {'signature': {'source': 'NASA/JPL Small-Body Identification API', 'version': '1.1'}, 'summary': {'fov-ra-center': '11-08-11.02', 'req-elem': 'false', 'mpc-code': '500', 'fov-dec-hwidth': '0.25', 'fov-dec-center': '27-58-59.7', 'fov-ra-hwidth': '0.25', 'two-pass': 'true', 'obs-time': '2026-12-24 00:
+   fields ['Object name', 'Astrometric RA (hh:mm:ss)', 'Astrometric Dec (dd mm\'ss")', 'Dist. from center RA (")', 'Dist. from center Dec (")', 'Dist. from center Norm (")', 'Visual magnitude (V)', 'RA rate ("/h)', 'Dec rate ("/h)']
+   nearest: ['(2010 LK26)', '11:07:58.93', '+28 00\'16.3"', '-160.', '76.6', '177.6', '23.8', '8.798E+00', '1.597E+01']
+   nearest: ['236551 (2006 HT52)', '11:08:43.18', '+27 56\'19.5"', '426.', '-160.', '455.2', '20.7', '1.597E+01', '1.222E+01']
+   nearest: ['(2021 TE151)', '11:07:45.72', '+27 52\'20.6"', '-335.', '-399.', '521.3', '24.0', '1.287E+01', '1.020E+01']
+   nearest: ['(2013 WQ116)', '11:07:20.27', '+27 57\'05.4"', '-672.', '-114.', '681.9', '23.2', '1.683E+01', '1.961E+01']
+   nearest: ['(2018 UX21)', '11:07:04.28', '+28 01\'44.8"', '-884.', '165.', '899.1', '23.8', '-6.517E-01', '6.689E+00']
+   slower than 15 arcsec/h: [['(2018 UX21)', '11:07:04.28', '+28 01\'44.8"', '-884.', '165.', '899.1', '23.8', '-6.517E-01', '6.689E+00'], ['(2005 GW114)', '11:09:14.40', '+28 12\'27.8"', '840.', '808.', '1165.', '22.6', '7.665E+00', '8.340E+00'], ['406926 (2009 FC66)', '11:09:09.45', '+28 13\'50.6"', '774.', '891.', '1180.', '21.3', '3.054E+00', '2.994E+00']]
+2009-12-14_05:28:00 site 568 place 28.95754 +16.73777 | objects in the 0.5 x 0.5 deg box: ReadTimeout | 581 s | {'error': 'ReadTimeout'}

@@ -27,12 +27,15 @@ def one(m):
         except requests.RequestException: pass
         time.sleep(2 + k)
     return None
-rows = {}; bad = 0
-with ThreadPoolExecutor(4) as p:
-    for L in p.map(one, np.arange(LO + 2, HI, 4.)):
-        if L is None: bad += 1; continue
-        for x in L: im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; rows[im] = dict(image=im, mjd=float(x['obsjd']) - 2400000.5 + float(x['exptime']) / 172800, filt=x['filtercode'], maglim=float(x['maglimit']))
-print('IRSA list: images', len(rows), 'windows without answer', bad, flush=True)
+if len(sys.argv) > 4:        # IRSA did not answer my list queries in 5 minutes: image list (names, times, depths only) from the helper's saved IRSA list
+    rows = {r['image']: dict(image=r['image'], mjd=r['mjd'] + r.get('exptime', 30.) / 172800, filt=r['filt'], maglim=r['maglim']) for r in json.load(open(sys.argv[4]))[0] if LO <= r['mjd'] <= HI}; print('image list from', sys.argv[4].split('/')[-1], len(rows), flush=True)
+else:
+    rows = {}; bad = 0
+    with ThreadPoolExecutor(4) as p:
+        for L in p.map(one, np.arange(LO + 2, HI, 4.)):
+            if L is None: bad += 1; continue
+            for x in L: im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; rows[im] = dict(image=im, mjd=float(x['obsjd']) - 2400000.5 + float(x['exptime']) / 172800, filt=x['filtercode'], maglim=float(x['maglimit']))
+    print('IRSA list: images', len(rows), 'windows without answer', bad, flush=True)
 cnt = {}; sel = []
 for r in sorted(rows.values(), key=lambda r: -r['maglim']):
     k = (int(r['mjd']), r['filt'])
