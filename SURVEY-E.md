@@ -1,6 +1,6 @@
 # SURVEY-E: report of survey worker E
 
-24 December 2026, 18:35 UTC. Part C, last to first in each group. Nothing was sent to anyone.
+24 December 2026, 18:52 UTC. Part C, last to first in each group. Nothing was sent to anyone.
 
 ## Answer
 The search works on real objects: 70 listed known distant objects and comets were found blind, among them the published TESS TNO-3, TNO-7, TNO-8 and TNO-9 and the reported object P9c0002. Reversed peaks at z >= 7.5 are few.
@@ -11,10 +11,10 @@ Seven objects without a match in the lists checked were followed beyond one sect
 |---|---|---|
 | S7 1-4 (784, 1742) | Confirmed from the ground (ZTF, seven seasons with the review's four). Its orbit gave the place of a blind peak in S34 1-4 before that field was claimed. Reviewed: stands | a 47.6, e 0.07, i 30.9, r 45.6 au |
 | S18 1-3 (867, 1974) | Confirmed from the ground (ZTF and DECam). Reviewed: stands | a 54.3, e 0.36, i 16.9, r 35.4 au |
-| S6 1-2 (548, 1259) | Confirmed from the ground (ZTF) on the second try. Review running | a 40.9, e 0.11, i 32.7, r 41.0 au |
-| S9 1-1 (313, 693) | Meets the DECam rule on three nights of 2019, but no image was fully blind. Review running; treat as a linked candidate until then | i 107, r 25 au; a and e open |
+| S6 1-2 (548, 1259) | Confirmed from the ground (ZTF) on the second try. Reviewed: stands, with changes. Four unused seasons show it, but the orbit in the record drifts (14 arcsec by 2026) and the brightness differs from TESS by 0.2 to 0.5 mag | a 40.8, e 0.11, i 32.7, r 41.0 au |
+| S9 1-1 (313, 693) | Confirmed from the ground (DECam, six nights, March 2018 to February 2020, two of the added tests blind). Reviewed: stands, with corrections to the record. A steep, long orbit | a 264, i 108.2, q 20.1, r 25 au (eight positions, review) |
 | S11 1-4 (973, 1832) and S37 1-2 (375, 1525) | Linked candidate: z 27.0 and 23.4, second box written before loading. Spread-out light in DECam; tests on unused images failed | near-parabolic, q 16.7 au, i 151 |
-| S37 1-1 (1216, 995) and S10 1-1 (630, 773) | Linked candidate: z 10.1 and 8.2. A box from S37 and two DECam sources (March 2021) gave x 632, y 773 before the S10 list was opened; the peak there is at x 630, y 773. Both TESS tracks alone put it within 6 arcsec of the DECam sources. A further DECam test (July 2021) was not passed. Worker H had noted the same S10 and S37 pair | a about 54, e 0.64, i 24.7, q 19.7, r 20.7 au |
+| S37 1-1 (1216, 995) and S10 1-1 (630, 773) | Confirmed from the ground (DECam, five nights 2018 to 2021) and in two sectors. The S10 place was written before its list was opened. A test of July 2021 was not passed; its depth was not measured. Worker H linked the two peaks separately. Not reviewed | a 53.2, e 0.63, i 24.7, q 19.8, r 20.7 au |
 | S1 1-3 (677, 1697) | Linked candidate with one unlinked MPC tracklet | r 7.2 au, i 29 |
 
 DECam images also confirm S13 1-3 (869, 1928), probably Candidate-1 of Han et al. 2026, which had no ground confirmation in that paper.
@@ -81,9 +81,9 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 | 0018_1_3 | slow | 867.1 | 1973.5 | 1802.86 | -4.02, -0.11 | 32.5 | 22.4 | 9.6 | 6.5 | confirmed from the ground (ZTF, DECam), reviewed |
 | 0001_1_3 | fast | 676.8 | 1697.3 | 1339.25 | 15.97, 5.76 | 6.0 | 22.4 | 9.1 | - | linked candidate with MPC tracklet P10IKok |
 | 0037_1_2 | fast | 375.5 | 1525.5 | 2319.94 | -12.22, -0.99 | 17.8 | 21.6 | 23.4 | - | linked candidate with S11 1-4 |
-| 0006_1_2 | slow | 548.0 | 1259.1 | 1479.16 | -3.69, 0.33 | 49.5 | 22.1 | 11.6 | - | confirmed from the ground (ZTF) on the second try, not reviewed |
-| 0009_1_1 | fast | 313.4 | 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 22.6 | 9.9 | - | DECam, three nights of 2019 on one orbit, i 107 deg, r 25 au; meets the written rule, but no fully blind image yet; review running |
-| 0037_1_1 | fast | 1215.6 | 994.7 | 2319.94 | -6.21, 0.36 | 22.1 | 22.6 | 10.1 | 9.5 | linked candidate with S10 1-1 (630, 773), z 8.2, and a DECam pair of March 2021 |
+| 0006_1_2 | slow | 548.0 | 1259.1 | 1479.16 | -3.69, 0.33 | 49.5 | 22.1 | 11.6 | 9.1 | confirmed from the ground (ZTF) on the second try, reviewed: stands with changes |
+| 0009_1_1 | fast | 313.4 | 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 22.6 | 9.9 | 6.5 | confirmed from the ground (DECam, six nights 2018 to 2020), reviewed |
+| 0037_1_1 | fast | 1215.6 | 994.7 | 2319.94 | -6.21, 0.36 | 22.1 | 22.6 | 10.1 | 9.5 | confirmed from the ground (DECam, five nights) and S10 1-1 (630, 773); not reviewed |
 | 0037_1_1 | slow | 1215.5 | 994.8 | 2319.97 | -6.22, 0.37 | 22.5 | 22.4 | 8.1 | - | same object as (1216, 995) fast |
 
 ## Peaks outside the field lists that are known or reported by others
@@ -111,25 +111,25 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 
 | Field | Range | x | y | BTJD | vx, vy (px/day) | Delta au | V est. | z | E stack | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0037_1_1 | fast | 1868.8 | 962.3 | 2319.94 | -9.36, -0.62 | 14.3 | 22.5 | 10.1 | 8.4 | point-like and steady, supported by the separate stack; no partner in the wide S10 1-1 box; DECam check running |
-| 0006_1_2 | fast | 203.4 | 1338.8 | 1479.17 | -14.47, 0.35 | 6.5 | 22.4 | 8.5 | - | ZTF search not decided |
+| 0037_1_1 | fast | 1868.8 | 962.3 | 2319.94 | -9.36, -0.62 | 14.3 | 22.5 | 10.1 | 8.4 | point-like and steady, supported by the separate stack; no DECam image near in time; no partner in the S10 1-1 box; next test S64 1-2 |
+| 0006_1_2 | fast | 203.4 | 1338.8 | 1479.17 | -14.47, 0.35 | 6.5 | 22.4 | 8.5 | 4.9 | ZTF search not decided |
 | 0032_1_4 | slow | 1985.8 | 15.7 | 2187.25 | 2.09, 0.12 | 96.6 | 21.7 | 8.3 | - |  |
-| 0006_1_2 | slow | 1123.2 | 1110.9 | 1479.16 | -3.10, -0.01 | 55.6 | 22.5 | 8.2 | - |  |
+| 0006_1_2 | slow | 1123.2 | 1110.9 | 1479.16 | -3.10, -0.01 | 55.6 | 22.5 | 8.2 | 6.0 |  |
 | 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32, -1.69 | 20.9 | 21.5 | 8.1 | 2.3 |  |
 | 0006_1_1 | fast | 661.3 | 1824.6 | 1479.17 | -9.50, -0.95 | 12.0 | 22.6 | 8.1 | - | ZTF does not decide; no partner in S33 1-1 or 1-2: mildly against |
 | 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03, 2.53 | 5.3 | 22.3 | 8.0 | 5.8 |  |
-| 0006_1_2 | fast | 1866.7 | 912.4 | 1479.17 | -9.44, 1.45 | 22.0 | 22.3 | 8.0 | - |  |
+| 0006_1_2 | fast | 1866.7 | 912.4 | 1479.17 | -9.44, 1.45 | 22.0 | 22.3 | 8.0 | 5.2 |  |
 | 0006_1_1 | slow | 621.8 | 1526.3 | 1479.16 | -3.02, 0.12 | 67.2 | 22.7 | 8.0 | - | gains late, beside a dark patch: weak |
 | 0038_1_2 | fast | 480.0 | 436.8 | 2347.21 | -16.89, -0.30 | 4.9 | 22.4 | 8.0 | - |  |
 | 0032_1_3 | fast | 1628.1 | 1921.7 | 2187.24 | 16.61, 3.52 | 4.6 | 22.6 | 7.9 | - |  |
 | 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44, 0.94 | 10.5 | 22.2 | 7.8 | 3.9 |  |
 | 0032_1_3 | fast | 1179.0 | 806.3 | 2187.24 | 9.78, 1.59 | 10.9 | 22.5 | 7.8 | - |  |
 | 0037_1_2 | fast | 610.1 | 1333.2 | 2319.94 | -16.39, -5.01 | 9.0 | 22.5 | 7.8 | - |  |
-| 0006_1_2 | fast | 769.6 | 1978.1 | 1479.17 | -17.17, 5.47 | 9.4 | 21.3 | 7.8 | - |  |
+| 0006_1_2 | fast | 769.6 | 1978.1 | 1479.17 | -17.17, 5.47 | 9.4 | 21.3 | 7.8 | 4.9 |  |
 | 0008_1_2 | fast | 442.9 | 536.8 | 1529.71 | -14.63, 2.28 | 10.2 | 22.4 | 7.8 | - |  |
 | 0008_1_2 | fast | 494.5 | 1452.2 | 1529.71 | -15.93, -4.91 | 7.4 | 22.7 | 7.8 | - |  |
-| 0009_1_1 | fast | 596.4 | 1829.7 | 1556.05 | -17.94, -3.01 | 7.1 | 21.5 | 7.7 | - |  |
-| 0009_1_1 | fast | 1352.9 | 1163.4 | 1556.05 | -17.17, 1.18 | 4.7 | 22.8 | 7.7 | - |  |
+| 0009_1_1 | fast | 596.4 | 1829.7 | 1556.05 | -17.94, -3.01 | 7.1 | 21.5 | 7.7 | 1.9 |  |
+| 0009_1_1 | fast | 1352.9 | 1163.4 | 1556.05 | -17.17, 1.18 | 4.7 | 22.8 | 7.7 | 7.0 |  |
 | 0012_1_3 | fast | 1561.3 | 1530.1 | 1639.51 | 14.04, 0.32 | 9.8 | 21.8 | 7.6 | 4.9 |  |
 | 0013_1_3 | fast | 1868.0 | -1.0 | 1668.90 | 16.77, 3.79 | 5.2 | 21.5 | 7.6 | 7.0 | enters at the CCD edge; E stack 7.0, mostly from the last quarter |
 | 0007_1_4 | fast | 1711.7 | 1679.4 | 1503.87 | 14.41, -0.37 | 8.3 | 22.3 | 7.6 | 2.6 |  |
@@ -142,7 +142,7 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 | 0008_1_2 | fast | 1052.4 | 70.1 | 1529.71 | -11.33, 3.91 | 11.9 | 22.7 | 7.6 | - |  |
 | 0033_1_1 | fast | 489.5 | 601.3 | 2214.66 | -13.95, 2.55 | 8.1 | 22.6 | 7.6 | - |  |
 | 0010_1_2 | fast | 729.0 | 896.3 | 1582.56 | -17.23, -0.42 | 4.4 | 22.8 | 7.5 | - |  |
-| 0009_1_1 | fast | 932.3 | 1085.5 | 1556.05 | -16.98, -1.22 | 4.7 | 22.8 | 7.5 | - |  |
+| 0009_1_1 | fast | 932.3 | 1085.5 | 1556.05 | -16.98, -1.22 | 4.7 | 22.8 | 7.5 | 5.8 |  |
 
 ## Residue
 | Field | Range | x | y | BTJD | vx, vy (px/day) | Delta au | V est. | z | E stack | Note |
@@ -173,7 +173,8 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 - Second TESS sectors for most open peaks. No open peak below z 8 was followed up.
 - My separate stack covers only part of the peaks (see the column).
 - NOIRLab archive (connection reset) and most DECam list queries, which got no answer: missing DECam images are not evidence.
-- The second review (S9 1-1 and S6 1-2) had not reported when this was written; see `results/followup/review_e2.md`. The review of S11 1-4 is with the lead.
+- Independent review of S37 1-1 (1216, 995). Its record was not compared with the tables of Han et al. by its author; I compared a, i and r by eye and saw no match. The review of S11 1-4 is with the lead.
+- The corrections that `review_e2.md` asks for are not yet made in the S9 1-1 and S6 1-2 records.
 - Backward orbits nearer than about 12 au, and objects that are on the CCD for less than half of a sector.
 
-Records: `STATUS-E.md`, `results/part-c/`, `results/followup/` (with `review_e.md`), `results/tool-e/`, `tools/e/`.
+Records: `STATUS-E.md`, `results/part-c/`, `results/followup/` (with `review_e.md`, `review_e2.md`), `results/tool-e/`, `tools/e/`.
