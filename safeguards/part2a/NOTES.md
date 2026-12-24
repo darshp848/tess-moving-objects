@@ -18,6 +18,7 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A14 | Z5 | 174 | 56 | 18.8 (179 images) | 18.7 | **17.95** (2021-11-08) | 17.95 | 7% (2021-11-06) | 7% (2021-11-08) | 17.4 arcsec, 2000 orbits x 1 shifts | 4.65 / 5.1 (120) | Holds |
 | A14 | Z6a | 74 | 32 | 21.7 (74 images) | 21.7 | **20.27** (2021-01-18) | 20.27 | 9% (2021-01-18) | 11% (2021-01-18) | 2.4 arcsec, 2000 orbits x 1 shifts | 3.58 / 3.66 (120) | Holds |
 | A14 | Z6b | 72 | 35 | 15.8 (72 images) | 15.84 | **14.84** (2018-09-21) | 14.84 | 9% (2018-09-22) | 9% (2018-09-21) | 4.2 arcsec, 2000 orbits x 1 shifts | 4.12 / 4.13 (120) | Holds |
+| A3 | late | 397 | 219 | 26.0 (550 images) | 22.52 | **22.11** (2022-11-23) | none | 2% (2022-11-23) | 3% (2022-11-23) | exact place, no search | 2.04 / 2.24 (112) | Not reproduced |
 
 | Object, sum | Even source: S/N, lowest without one night | Source in one night: S/N, lowest |
 |---|---|---|
@@ -27,6 +28,7 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A8 2018 wide | 7.92, 7.24 | 10.57, 0.97 |
 | A14 Z1 | 7.32, 6.1 | 8.86, 0.99 |
 | A14 Z6b | 16.78, 15.65 | 8.81, 1.46 |
+| A3 late | 22.02, 21.67 | not run |
 
 ## A8
 - All three sums came back: 7.47 (published 7.7), 6.77 (6.7) and 8.24 (8.2), with the same number of images and the same best shift in 2018.

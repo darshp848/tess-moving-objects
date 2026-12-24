@@ -15,3 +15,6 @@
 **Thu Dec 24 17:37:25 UTC 2026** (after the first look at A8 and at A14 Z1; the verdicts of the objects are not touched)
 - Planted (a): the published PSF loader gives back only about 0.78 of the flux of a planted point (12 places in Z1, check_plant.py; blurring by the change to 1 arcsec pixels). A source planted with the flux measured for the object is therefore too faint. From now on it is planted twice: first with the measured flux, to find the share that comes back, then with the measured flux divided by that share. The second one is the known answer. Both are saved.
 - A8, September 2018, is also measured with the 15 x 2 arcsec filter, as information only: that filter was chosen by the published work after it had seen these images.
+
+**Thu Dec 24 18:22:09 UTC 2026** (after the first run of A3)
+- A3 first run: 397 images, S/N 22.5, where 550 images gave 26.0. That is 13% less, outside the 10% of the rule: "not reproduced" so far. Reason found: my image list for April 2021 to December 2024 came from the first review's saved list, which leaves out many images (39 against 95 in the season 2021-22, 101 against 161 in 2022-23). The list is now asked from IRSA for all of those dates, with no other change, and the sum is run again. Both results are kept (a3_first.json, a3.json).

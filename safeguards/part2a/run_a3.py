@@ -40,7 +40,15 @@ def allmaps(L, ra, de, inj=None):
         except Exception as e: return str(e)[:40]
     with ThreadPoolExecutor(3) as ex: return list(ex.map(f, range(len(L))))
 CTL = [(30 * x, 30 * y) for x in range(-6, 7) for y in range(-6, 7) if 30 <= 30 * np.hypot(x, y) <= 180]
+def complete():
+    """Asks IRSA for every date from April 2021 to the end of the saved list too (places more than 40 deg from the Sun), and joins the lists."""
+    L, bad = json.load(open(W + 'list.json')); g = np.arange(LO - 9, HI + 12, 3.); r, d = lib.sky(X, EP, g); a, b = CubicSpline(g, np.unwrap(r[:, 0], period=360)), CubicSpline(g, d[:, 0]); D = {q['image'].replace('.fits', ''): q for q in L}
+    for lo, hi in ((59400., 59710.), (59765., 60075.), (60130., 60440.), (60495., 60664.)):                # object in the evening or night sky
+        M, m = net.ztf_list(lambda t: (float(a(t)) % 360, float(b(t))), lo, hi, step=6.); bad = bad + m; n = len(D)
+        for q in M: D.setdefault(q['image'].replace('.fits', ''), q)
+        print('dates', lo, hi, 'images', len(M), 'new', len(D) - n, flush=True); json.dump([sorted(D.values(), key=lambda q: q['mjd']), bad], open(W + 'list.json', 'w'))
 if __name__ == '__main__':
+    if 'complete' in sys.argv: complete()
     L, bad = listing(); t, ra, de = place(L); print(time.strftime('%T'), 'listed', len(L), 'no answer', bad, flush=True)
     if 'fetch' in sys.argv:
         def g(i):
