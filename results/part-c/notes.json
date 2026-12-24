@@ -1,4 +1,8 @@
-{"s0003_1_3 fwd 315 432": "UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Allowed distance about 5 to 12 au. No sector with a good chance of a second look (best 13%)",
+{
+ "s0003_1_3 fwd 315 432": "UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au)",
  "s0003_1_3_slow fwd 374 1776": "UNEXPLAINED. Point-like, steady growth. Worker E's code: same place, S/N 6.6 forward, 3.0 reversed. Allowed distance about 29 to 44 au. 94% of allowed orbits fall on S30 1-3 (field 44, part B). 2022 QY7 needs a 19 deg shift, unlikely",
  "s0003_1_3_slow rev 1011 1537": "reversed track; crosses bright asteroid (1048) Feodosia",
- "s0022_1_3_slow rev 1594 1175": "reversed track"}
+ "s0022_1_3_slow rev 1594 1175": "reversed track",
+ "s0009_1_4 fwd 700 810": "ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place",
+ "s0009_1_4 rev 674 811": "reversed track; residue of (85) Io"
+}

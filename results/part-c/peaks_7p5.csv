@@ -4,7 +4,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 22,1,3,slow,rev,1593.9,1175.0,1912.92,167.5373,18.9968,2.11,0.07,67.3,8.4,20.8,nothing known,reversed track
 3,1,3,fast,fwd,669.2,194.7,1395.71,20.2403,0.9804,13.94,0.94,10.8,21.1,20.3,MATCH C/2012 F3 (PANSTARRS) V 20.7,
 3,1,3,fast,fwd,831.5,1438.3,1395.71,22.388,-5.7022,7.19,-0.62,17.9,14.3,22.0,MATCH (670321) 2013 NT33 V 21.4,
-3,1,3,fast,fwd,315.1,432.0,1395.71,22.5995,0.5529,17.84,-3.47,12.4,9.8,22.1,nothing known,"UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Allowed distance about 5 to 12 au. No sector with a good chance of a second look (best 13%)"
+3,1,3,fast,fwd,315.1,432.0,1395.71,22.5995,0.5529,17.84,-3.47,12.4,9.8,22.1,nothing known,"UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au)"
 3,1,3,slow,fwd,751.5,1161.7,1395.72,22.131,-4.0796,2.81,-0.08,58.4,23.4,21.5,MATCH (303775) 2005 QU182 V 21.0,
 3,1,3,slow,fwd,536.6,2030.5,1395.72,25.3821,-8.1097,4.05,0.18,32.8,21.8,21.6,MATCH (523629) 2008 SP266 V 21.3,
 3,1,3,slow,fwd,1668.8,1466.3,1395.72,17.9927,-7.8056,3.9,-0.32,33.8,21.1,21.6,MATCH (523735) 2014 QX441 V 21.2,
@@ -12,9 +12,9 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 3,1,3,slow,fwd,1017.6,1798.1,1395.72,22.2916,-8.0322,3.6,-0.12,37.4,13.2,22.1,MATCH (834635) 2010 RN64 V 21.6,
 3,1,3,slow,fwd,373.7,1776.3,1395.72,25.5864,-6.4019,4.62,-0.01,31.0,8.4,22.4,WEAK 2022 QY7 V 22.5,"UNEXPLAINED. Point-like, steady growth. Worker E's code: same place, S/N 6.6 forward, 3.0 reversed. Allowed distance about 29 to 44 au. 94% of allowed orbits fall on S30 1-3 (field 44, part B). 2022 QY7 needs a 19 deg shift, unlikely"
 3,1,3,slow,rev,1010.8,1537.2,1395.72,21.6871,-6.6386,-5.09,0.95,36.5,7.8,21.8,CROSS (1048) Feodosia V 14.1,reversed track; crosses bright asteroid (1048) Feodosia
-9,1,4,fast,fwd,699.8,810.0,1556.04,164.6497,-4.7964,12.43,-1.81,17.4,9.9,20.2,CROSS (85) Io V 12.4,
+9,1,4,fast,fwd,699.8,810.0,1556.04,164.6497,-4.7964,12.43,-1.81,17.4,9.9,20.2,CROSS (85) Io V 12.4,"ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place"
 9,1,4,fast,fwd,877.9,1298.2,1556.04,162.5292,-6.9317,7.51,-0.49,15.1,10.5,22.6,MATCH (559177) 2015 BF518 V 22.4,
-9,1,4,fast,rev,673.5,811.1,1556.04,164.7864,-4.8619,-10.22,1.5,20.8,8.6,19.9,CROSS (85) Io V 12.4,
+9,1,4,fast,rev,673.5,811.1,1556.04,164.7864,-4.8619,-10.22,1.5,20.8,8.6,19.9,CROSS (85) Io V 12.4,reversed track; residue of (85) Io
 9,1,4,slow,fwd,1408.4,1143.2,1556.05,160.1289,-4.9018,3.18,0.04,43.2,21.5,21.5,MATCH (523671) 2013 FZ27 V 21.1,
 9,1,4,slow,fwd,145.3,1061.1,1556.05,167.0269,-7.3888,4.64,-0.03,32.2,12.3,22.2,MATCH (523771) 2014 XP40 V 21.6,
 9,1,4,slow,fwd,1139.1,1757.0,1556.05,160.0127,-8.7273,3.71,-0.11,37.6,11.3,22.3,MATCH 2014 XW40 V 22.1,
