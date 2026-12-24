@@ -524,5 +524,96 @@
   ],
   "bytes": 6249600,
   "sha256": "0281f9c4aed6fada17ce41f167c77be6c03d879444f3dd846875e7633cac826d"
+ },
+ {
+  "want": "lead S13 2013",
+  "image": "c4d_130505_073310",
+  "state": "ok",
+  "file": "c4d_130505_073310_ooi_hdu14.fits.fz",
+  "archive_file": "c4d_130505_073310_ooi_r_v1.fits.fz",
+  "archive_md5": "eb9ff818d625ddda262ac2424292bc30",
+  "hdu": 14,
+  "ccdnum": 14,
+  "detpos": "S15",
+  "x": 1142.9,
+  "y": 2210.2,
+  "size": [
+   2046,
+   4094
+  ],
+  "filter": "r DECam SDSS c0002 6415.0 1480.0",
+  "exptime": 75.0,
+  "date_obs": "2013-05-05T07:33:10.377517",
+  "mjd_obs": 56417.31470344,
+  "propid": "2013A-0327",
+  "quality_file": "c4d_130505_073310_ood_hdu14.fits.fz"
+ },
+ {
+  "want": "lead S13 2013",
+  "image": "c4d_130505_073454",
+  "state": "ok",
+  "file": "c4d_130505_073454_ooi_hdu14.fits.fz",
+  "archive_file": "c4d_130505_073454_ooi_r_v1.fits.fz",
+  "archive_md5": "cba558f5c4f2c3d013169528a637d836",
+  "hdu": 14,
+  "ccdnum": 14,
+  "detpos": "S15",
+  "x": 915.7,
+  "y": 1974.1,
+  "size": [
+   2046,
+   4094
+  ],
+  "filter": "r DECam SDSS c0002 6415.0 1480.0",
+  "exptime": 75.0,
+  "date_obs": "2013-05-05T07:34:54.490002",
+  "mjd_obs": 56417.31590845,
+  "propid": "2013A-0327",
+  "quality_file": "c4d_130505_073454_ood_hdu14.fits.fz"
+ },
+ {
+  "want": "lead S13 2013",
+  "image": "c4d_130505_073640",
+  "state": "ok",
+  "file": "c4d_130505_073640_ooi_hdu14.fits.fz",
+  "archive_file": "c4d_130505_073640_ooi_r_v1.fits.fz",
+  "archive_md5": "36378e3ab688e0e54e3411cabef889d3",
+  "hdu": 14,
+  "ccdnum": 14,
+  "detpos": "S15",
+  "x": 903.9,
+  "y": 2213.9,
+  "size": [
+   2046,
+   4094
+  ],
+  "filter": "r DECam SDSS c0002 6415.0 1480.0",
+  "exptime": 75.0,
+  "date_obs": "2013-05-05T07:36:40.439621",
+  "mjd_obs": 56417.31713472,
+  "propid": "2013A-0327",
+  "quality_file": "c4d_130505_073640_ood_hdu14.fits.fz"
+ },
+ {
+  "want": "lead S13 2013",
+  "image": "c4d_130505_073824",
+  "state": "ok",
+  "file": "c4d_130505_073824_ooi_hdu14.fits.fz",
+  "archive_file": "c4d_130505_073824_ooi_r_v1.fits.fz",
+  "archive_md5": "d1b07da934486fa9bf42da3c83b02b31",
+  "hdu": 14,
+  "ccdnum": 14,
+  "detpos": "S15",
+  "x": 1168.1,
+  "y": 1944.3,
+  "size": [
+   2046,
+   4094
+  ],
+  "filter": "r DECam SDSS c0002 6415.0 1480.0",
+  "exptime": 75.0,
+  "date_obs": "2013-05-05T07:38:24.214993",
+  "mjd_obs": 56417.31833582,
+  "propid": "2013A-0327"
  }
 ]

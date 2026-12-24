@@ -52,3 +52,16 @@ Neither image covers the place: c4d_191008_042805 points at 8.433, -8.536 (place
 ## Session G
 
 Three of the six exposures have the predicted centre on a chip, one per night (11 January, 12 January and 6 March 2019). In the other three it falls in a gap between chips, 11 to 22 arcsec outside the chip given here. Your rule asks for both exposures of a night, so write down what one exposure per night can decide before opening them.
+
+## Lead: 5 May 2013, four r exposures of 75 s (program 2013A-0327)
+
+Calibrated chips ("ooi", archive version v1), chip 14 (S15) in all four. Your place 260.32536, -28.10813 falls well inside the chip. x, y below come from the header alone; no pixel was looked at here.
+
+| Image | DATE-OBS (UTC) | HDU | x, y of your place | Quality map |
+|---|---|---|---|---|
+| c4d_130505_073310 | 2013-05-05T07:33:10.377517 | 14 | 1142.9, 2210.2 | yes |
+| c4d_130505_073454 | 2013-05-05T07:34:54.490002 | 14 | 915.7, 1974.1 | yes |
+| c4d_130505_073640 | 2013-05-05T07:36:40.439621 | 14 | 903.9, 2213.9 | yes |
+| c4d_130505_073824 | 2013-05-05T07:38:24.214993 | 14 | 1168.1, 1944.3 | none in the archive |
+
+The error you gave is 42 arcsec along the track, about 160 pixels, so all of it stays on the chip. The Subaru and Isaac Newton requests stay open: both need a request in the owner's name.
