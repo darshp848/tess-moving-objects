@@ -16,7 +16,7 @@ Updated 15:14 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 No ZTF image exists for the first and one for the second. The Legacy Surveys DR10 list and CADC have no optical image near the date for the first. A second TESS sector is the way: orbit clouds are saved, see `results/followup/s0028_1_3_orbits.json`.
 
 - S2 1-3 slow, x 1622.7, z 8.0: not seen in ZTF, where 21 of 24 injected sources of r 22.2 are. Probably chance.
-- S9 1-3 fast, x 1667.5, y 1818.4, z 8.4: clean picture. ZTF test pending with a longer image list.
+- S9 1-3 fast, x 1667.5, y 1818.4, z 8.4: clean picture, but ZTF has too few images to test it. Sector 36 camera 1 CCD 2 (55%) or CCD 1 (37%) could: `results/followup/s0009_1_3_1667_1818.md`.
 - Commit in use: `35ee0c5` up to S9 1-3, `0af6b87` from the next field on (only the slow-range segment test changed).
 - Check on S19 1-2 at commit `35ee0c5`: Bienor z 47.4, 2006 UX184 (V 22.0) z 9.9, unexplained peak x 848, y 803 z 9.1. No reversed peak at 7.5. Counts at 6.5, forward and reversed: 55 and 34 (6 to 18 px/day), 13 and 10 (1 to 6 px/day).
 - Driver: `tools/b/run_part.py`. Claims in `CLAIMS-B.csv`, results in `results/part-b/`.
