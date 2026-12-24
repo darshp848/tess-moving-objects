@@ -19,8 +19,7 @@ for u in np.arange(-2.6, 2.61, 0.2):
 print('  CCD images of the night that touch the region:', len(ccds), sorted({i for i, _, _ in ccds}), flush=True)
 times = {i[:17]: (m, p) for i, m, b, p in im}; det = []; info = []
 for (i, lay, c), b in sorted(ccds.items()):
-    if i[:17] not in times: print('  ', i, 'not in the CADC list (no cloud at its time): skipped'); continue
-    m, (ra, de) = times[i[:17]]; A0, D0, CD, Ci, wi, vi = frame(ra, de); iv = np.linalg.inv(Ci)
+    m, (ra, de) = times.get(i[:17], (ref[1], ref[3])); A0, D0, CD, Ci, wi, vi = frame(ra, de); iv = np.linalg.inv(Ci)   # exposures of other nights (reference for fixed sources) use the cloud of the first listed exposure; A0, D0, CD, Ci, wi, vi = frame(ra, de); iv = np.linalg.inv(Ci)
     try: a, wc, hd = L.pix.ccd(lay, c)
     except Exception as x: print('  ', i, c, 'download failed', str(x)[:60]); continue
     ny, nx = a.shape; rc, dc = wc.all_pix2world(nx / 2, ny / 2, 0); I = L.Img(lay, c, float(rc), float(dc), 2200)
@@ -35,5 +34,5 @@ for (i, lay, c), b in sorted(ccds.items()):
         det.append(dict(exp=i[:17], ccd=c, layer=lay, mjd=m, ra=f['ra'], dec=f['dec'], sn=sn, fsn=f['sn'], mag=mag, chi=chi, wr=f['width_ratio']))
     info.append(dict(exp=i[:17], ccd=c, layer=lay, depth=I.depth5(), fwhm=I.sig * 2.355 * L.PS, cover_sqarcsec=cover, exptime=hd.get('EXPTIME'))); print('  ', i[:17], c, 'fwhm %.2f depth %s' % (I.sig * 2.355 * L.PS, None if I.depth5() is None else round(I.depth5(), 2)), 'peaks %d, star-like in region %d, region covered %.0f sq arcsec' % (n_all, n_in, cover), flush=True)
     del I
-    pickle.dump(dict(det=det, info=info, ref=ref[0]), open(L.W + k + '_det.pkl', 'wb'))
+    pickle.dump(dict(det=det, info=info, ref=ref[0]), open(L.W + k + '_det_%s.pkl' % night, 'wb'))
 print('  95%% region area %.0f sq arcsec' % (np.pi * 5.99 * w[0] * w[1]))

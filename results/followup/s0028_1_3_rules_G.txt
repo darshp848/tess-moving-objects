@@ -19,3 +19,12 @@ Thu Dec 24 14:44:04 UTC 2026 RESULT d2 (code_G/s28_scan.py, s28_pairs.py): NO DE
  Null directions give 3, 3 and 0 pairs (mean 2), so even a pair alone would mean little at this seeing.
  Coverage: only places seen by two exposures at least 20 minutes apart can pass. Exposure 020146 covers 87% of the region, the other three together at most 43%. Below the 80% the rule asks for: the null does not count against the peak.
  d1 was not run (two exposures 2 minutes apart, no motion test possible, 545 arcsec ellipse): time went to the identity test of the S13 objects. Both S28 peaks stay "peak".
+
+Thu Dec 24 16:10:11 UTC 2026 RESULT d1 (S28 1-3 fast 1479.7, 1957.5, z 14.9), one exposure c4d_201107_021140 g (the second exposure of the night is not in the viewer, so the two-exposure part of the rule could not be applied):
+ 85% of the 95% region covered (seeing 1.6 arcsec). 592 star-like sources inside; 105 without a source within 1 arcsec on the reference nights 2019-10-01 and 2021-11-18; 14 of them stay below S/N 3.5 on every other night (6 to 19 images).
+ Of the 14: S/N 132 (width 0.71 of the stars; about V 19.4: far too bright); S/N 50.4 = (149177) 2002 JQ4, 0.1 arcsec from JPL's place, V 20.5 (this fixes the scale: S/N 5 is about V 23.0);
+ S/N 15.6 at RA 330.492043 Dec -30.610246 (fit 13.9, width 0.98, chi2 2.0 in the ellipse, about V 21.8; no JPL asteroid within 147 arcsec; 12 other-night images at most 1.7); and 11 between S/N 5.1 and 6.9 whose fitted S/N is 1.9 to 5.3 (noise peaks; five lie on one detector row).
+ By the letter of the rule: more than one source, so NO DECISION from this night. One source is in the expected brightness range (V 22.1 in TESS at opposition, about 22.4 expected here): the S/N 15.6 one. It is a pointer, called H1.
+ NEXT, fixed now before any pixel at the new places: orbit from the TESS track + H1 (worker E's fit code, follow_pair.fitset), predicted places and error regions in the other viewer nights; the places are written below before their pixels are read.
+ Pass for H1 = on at least one other night a star-like source with S/N >= 5 inside the 95% region, below 3.5 on other nights, no JPL asteroid within 10 arcsec, AND the orbit refitted with it then predicts a further night
+ to a region under 200 sq arcsec where a source is found. Chance rate: the same search in regions shifted by 3 to 6 times the ellipse. If no night can test it (regions too large or not covered), d1 stays "peak" with H1 named as a pointer.
