@@ -37,3 +37,4 @@ Links with c1 >= 0.05 are only counted, not listed one by one, unless a third se
 - c3 is computed in the same way for the links of the null lists. **Desk numbers (a), (a2) and (b) now count null links with a c3 as small as this one.**
 - **Linked candidate:** passes T, no known object, c3 < 0.01, and desk (a) and (b) below 0.5. **Possible link:** c3 < 0.01 and a desk number of 0.5 or more. The rest is chance level.
 - c1, c2 and the version 2 verdict stay in the table.
+- 15:11 UTC, correction of the code: where none of the 150,000 random places linked, c3 was set to a fixed tiny number. It is now the value of one hit, for real and null links alike.

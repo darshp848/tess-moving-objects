@@ -6,15 +6,13 @@ One list, always the current one (old ones: `NEXT-FIELDS-OLD.md`). **Before you 
 Fields near the ecliptic and far from opposition are counted at one fifth: main-belt asteroids there slow down to under 25 px/day and fill the peak lists. The expected chance uses the length and speeds of the lists so far, so it is too low for such fields. Elsewhere it is rough: against four pairs of lists searched since, it was right within a factor of 2 or 3 twice, and 7 and 17 times too low in the other two (`tools/p/test_ahead.py`). The measured c1 in `LINKS.md` is the one that counts.
 A box with an expected chance over 0.05 cannot make a linked candidate alone. It can still show a peak that a third sector then tests.
 
-## 14:52 UTC
+## 15:12 UTC
 
 **First: a third sector for linked pairs.** The joint orbit of two sectors gives a box of a few hundred pixels at most, so one field decides.
 
 | Field | Pair | z | 95% box (search it widened by 30 px) | px/day | State |
 |---|---|---|---|---|---|
-| **S100 1-2** | s11-1-4-fast-973-1832 + s37-1-2-fast-375-1525 | 27.0, 23.4 | x 1036 to 1077, y 204 to 240 (written 14:17) | 9.4 | linker 2026-12-24T14:17 |
 | **S101 1-4** | s11-1-4-fast-973-1832 + s37-1-2-fast-375-1525 | 27.0, 23.4 | x 1886 to 1938, y 915 to 944 (written 14:17) | 10.8 | FREE |
-| **S92 1-1** | s11-1-3-fast-220-582 + s39-1-4-fast-1292-144 | 8.1, 8.3 | x 1731 to 1785, y 341 to 659 (written 14:18) | 4.8 | FREE |
 | **S61 1-4** | s7-1-4-slow-784-1742 + s34-1-4-slow-1667-1962 | 8.4, 8.2 | x 1944 to 1977, y 1869 to 1884 (written 14:41) | 3.4 | FREE |
 | **S88 1-4** | s7-1-4-slow-784-1742 + s34-1-4-slow-1667-1962 | 8.4, 8.2 | x 1189 to 1287, y 2011 to 2054 (written 14:41) | 3.6 | FREE |
 | **S46 1-4** | s6-1-4-fast-960-1072 + s33-1-3-fast-1412-169 | 10.0, 6.7 | x 713 to 733, y 939 to 1001 (written 14:41) | 7.4 | survey-d 2026-12-24T14:25:28Z |
