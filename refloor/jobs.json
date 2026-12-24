@@ -1207,5 +1207,50 @@
     "source": "known object"
    }
   ]
+ },
+ "KL_s0004_1_3": {
+  "field": [
+   4,
+   1,
+   3
+  ],
+  "kind": "light",
+  "boxes": []
+ },
+ "KL_s0010_1_4": {
+  "field": [
+   10,
+   1,
+   4
+  ],
+  "kind": "light",
+  "boxes": []
+ },
+ "KL_s0005_1_4": {
+  "field": [
+   5,
+   1,
+   4
+  ],
+  "kind": "light",
+  "boxes": []
+ },
+ "KL_s0003_1_3": {
+  "field": [
+   3,
+   1,
+   3
+  ],
+  "kind": "light",
+  "boxes": []
+ },
+ "KL_s0009_1_4": {
+  "field": [
+   9,
+   1,
+   4
+  ],
+  "kind": "light",
+  "boxes": []
  }
 }

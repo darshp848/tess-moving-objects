@@ -86,6 +86,9 @@ def inside(h, q):
 def main(n):
     j = J[n]; d = where(n); t0 = time.time(); OUT.mkdir(parents=True, exist_ok=True); f = OUT / f'{n}_slow_floor5.json'
     if f.exists(): print('done', n); return
+    if j.get('kind') == 'light':
+        from refloor import known_light
+        known_light.main(d, ROOT / 'refloor' / f'light_{n}.json'); shutil.rmtree(d); return
     G = tiles(d, n)
     if not (d / f't_{MODE}.json').exists(): do_clean(d)
     P = stack.run(d, MODE, only=G); F = stack.Field(d, MODE); m = F.meta; res = dict(name=n, sector=m['sector'], cam=m['cam'], ccd=m['ccd'], mode=MODE, rows=m.get('blocks', [0, 2048]), tiles=len(G), frames=m['frames'], bins=len(F.t), tref=F.tref, threshold=cuts.THR, floor=stack.FLOORS[MODE], cap=stack.CAP, boxes=j['boxes'], lists={})
