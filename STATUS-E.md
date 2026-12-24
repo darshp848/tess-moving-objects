@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 16:47 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 16:55 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -41,6 +41,9 @@ Updated 16:47 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S11 1-1: Dziewanna z 47 and 2010 EL139 z 15.7 found blind.
 - **S11 1-4 / S37 1-2, state 16:20 UTC: linked candidate; worker E does not use "confirmed from the ground" yet.** Both TESS tracks fit one orbit (chi2 2.9 for 36 numbers; q 16.73 au, e 0.999, i 151.4 deg, r 17.5 and 18.6 au; flux ratio 0.70, predicted 0.77). 2 of 60 randomly placed tracks also fit, so the fit alone is not selective; the S/N of 27 and 23 carries the weight. DECam: four nights on the orbit pass one rule (summed S/N 11.1, 300 shifted copies at most 7.6), but the search for a star-like source failed, and both tests on images not used in the fit failed. The light is spread out, as for a distant comet. No match in the lists checked. Details: `results/followup/s0011_973_1832.md`.
 - S10 1-2: fast z 9.9 at (1435, 1788) is the known comet C/2013 U2 (Holvorcem), 2 to 5 px from its listed place; the stack shows a long tail. Three weak unmatched peaks (z 7.5 to 7.6).
+- **S20 1-1: two published objects found blind.** (331, 364) z 12.3 is P9c0002 (SkyDex; published S/N 9.8 in this sector): our RA 127.0043 Dec +47.4982 against the published 127.0033 +47.4983, about 2 arcsec. (534, 725) z 10.6 is very probably TESS TNO-3 (published S/N 8.7): r 39.7 au gives i 27.4 deg, published 27.1. No reversed slow peak above 7.
+- S8 1-2: 2013 XZ8 z 55, 2014 BZ57 z 30, 2014 BE70 z 10.7, 2015 BF568 z 8.3 found blind; three weak unmatched fast peaks, z 7.6 to 7.8.
+- S6 1-2 (548, 1259), z 11.6: passes both deciding ZTF seasons (`results/followup/s0006_548_1259.md`), identity check under way.
 
 
 ## Fields
@@ -131,5 +134,5 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0008_1_2 | fast | 442.9 | 536.8 | 1529.71 | -14.63 | 2.28 | 10.2 | 7.8 | not run | not run |
 | 0008_1_2 | fast | 494.5 | 1452.2 | 1529.71 | -15.93 | -4.91 | 7.4 | 7.8 | not run | not run |
 | 0008_1_2 | fast | 1052.4 | 70.1 | 1529.71 | -11.33 | 3.91 | 11.9 | 7.6 | not run | not run |
-| 0020_1_1 | slow | 331.0 | 364.0 | 1855.70 | 4.60 | 0.20 | 30.7 | 12.3 | not run | not run |
-| 0020_1_1 | slow | 534.1 | 725.0 | 1855.70 | 3.81 | 0.14 | 36.2 | 10.6 | not run | not run |
+| 0020_1_1 | slow | 331.0 | 364.0 | 1855.70 | 4.60 | 0.20 | 30.7 | 12.3 | REPORTED P9c0002 | not run |
+| 0020_1_1 | slow | 534.1 | 725.0 | 1855.70 | 3.81 | 0.14 | 36.2 | 10.6 | REPORTED GCT0463 | not run |
