@@ -1,0 +1,102 @@
+{
+ "sector": 19,
+ "camera": 1,
+ "ccd": 2,
+ "epoch_system": "BTJD = JD - 2457000; Horizons times are JD UT (UT vs TDB offset ~69 s ignored); positions are astrometric RA/Dec (ICRF) seen from TESS (500@-95); pixels are 0-based from S19 trimmed CCD WCS via all_world2pix(origin=0)",
+ "footprint": {
+  "science_cols": [
+   0,
+   2047
+  ],
+  "science_rows": [
+   0,
+   2047
+  ],
+  "corners_radec_from_wcs": [
+   [
+    72.732,
+    52.749
+   ],
+   [
+    55.298,
+    49.636
+   ],
+   [
+    74.859,
+    41.135
+   ],
+   [
+    59.886,
+    38.789
+   ]
+  ],
+  "center_radec": [
+   65.0,
+   46.0
+  ],
+  "btjd_range": [
+   1815.8,
+   1841.2
+  ],
+  "mid_btjd": 1828.5
+ },
+ "selection": {
+  "sbdb": "sb-class=TNO,CEN, kind=asteroid, H<8",
+  "n_sbdb": 5527,
+  "prefilter": "two-body position at BTJD 1828.5 within footprint +150 px and est. V<23",
+  "n_prefilter": 2,
+  "n_horizons_calls": 2
+ },
+ "objects": [
+  {
+   "designation": "54598",
+   "name": "54598 Bienor (2000 QC243)",
+   "sbdb_class": "CEN",
+   "H": 7.49,
+   "V_mid": 19.17,
+   "r_au_mid": 14.484,
+   "delta_au_mid": 13.583,
+   "epochs": {
+    "start": {
+     "btjd": 1815.8,
+     "ra": 61.54614,
+     "dec": 43.51593,
+     "x": 1601.0,
+     "y": 1313.3
+    },
+    "mid": {
+     "btjd": 1828.5,
+     "ra": 60.64055,
+     "dec": 43.34716,
+     "x": 1723.3,
+     "y": 1308.6
+    },
+    "end": {
+     "btjd": 1841.2,
+     "ra": 59.81616,
+     "dec": 43.10785,
+     "x": 1840.0,
+     "y": 1317.5
+    }
+   },
+   "rate_ra_cosdec_arcsec_hr_mean": -7.328,
+   "rate_dec_arcsec_hr_mean": -2.391,
+   "rate_px_day": {
+    "dx": 9.456,
+    "dy": 0.166,
+    "total": 9.457
+   },
+   "on_chip_btjd": [
+    1816.5,
+    1840.5
+   ],
+   "on_chip_note": "sampled at Horizons step (6h Makemake, 1d others); edges uncertain by one step",
+   "sources": [
+    "JPL SBDB query API",
+    "JPL Horizons API, CENTER=500@-95 (TESS)",
+    "WCS: acquire/S19 trimmed CCD"
+   ]
+  }
+ ],
+ "makemake_track": null
+}

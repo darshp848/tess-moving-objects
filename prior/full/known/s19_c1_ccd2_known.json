@@ -1,0 +1,25 @@
+{
+ "sector": 19, "camera": 1, "ccd": 2,
+ "btjd_range": [1815.8, 1841.2],
+ "btjd_range_note": "From task brief; not independently confirmed against MAST orbit times (time limit).",
+ "footprint": {"ra_deg": [56.0, 74.0], "dec_deg": [40.0, 52.0],
+   "extreme_grid_hits": {"min_ra": [56.0, 48.0], "max_ra": [74.0, 42.0], "min_dec": [60.0, 40.0], "max_dec": [68.0, 52.0]},
+   "note": "Bounding box of 2-deg grid points returned as S19/cam1/ccd2 by TESScut. CCD is rotated, so the region is a tilted square inside this box; true edges are within ~2 deg of the box limits. Raw grid hits are in s19_known_raw.json."},
+ "footprint_method": "MAST TESScut sector API (radius=0) on a 2-deg grid RA 44-90, Dec 32-60 (360 points, 8 failed). tess-point and astroquery are not installed. Accuracy about +/-2 deg (grid step).",
+ "makemake_136472": "Not on S19 cam1 ccd2. Makemake was near RA ~13h, Dec ~+24 (the S23 field); S19 cam1 ccd2 is at RA 56-74 deg. This is from known ephemeris context and was not checked with Horizons in this run.",
+ "objects": [],
+ "objects_note": "No known object confirmed on chip. SBDB (q>25 AU, H<7.5) returned 3844 rows. A two-body Kepler prefilter at mid-sector (box +/-6 deg) left 5 candidates. Horizons returned an ephemeris for only 1 of them, and it was not within 3 deg of the box. Horizons failed for the other 4: 24835 (1995 SM55), 118228 (1996 TQ66), 530930 (2011 WG157), 681280 (2004 VV130). These 4 must be re-checked before the empty list is trusted.",
+ "unverified_candidates": ["24835 (1995 SM55)", "118228 (1996 TQ66)", "530930 (2011 WG157)", "681280 (2004 VV130)"],
+ "published_detections": [],
+ "published_detections_note": "arXiv:2611.18452 is Han, Audenaert, Shporer, Muthukrishna & Ricker, 'Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS' (submitted 13 Nov 2026): a blind shift-and-stack search of 95 sectors and 572 CCD fields; 11 new TNOs (V 20.8-22.1) and 8 candidates. Only the abstract was read; its per-sector tables were not checked for S19 1-2. Holman+2019, Payne+2019 and Rice & Laughlin 2020 were not read. arXiv:2003.05932 is Nielsen+2020, a hot-Jupiter paper, not Rice & Laughlin.",
+ "references": ["https://arxiv.org/abs/2611.18452", "https://ssd-api.jpl.nasa.gov/sbdb_query.api", "https://ssd.jpl.nasa.gov/api/horizons.api", "https://mast.stsci.edu/tesscut/api/v0.1/sector"],
+ "limitations": [
+  "tess-point is not installed, so there are no pixel x,y; the footprint comes from a 2-deg TESScut grid.",
+  "TESScut coarse 3-deg probe: 241/289 requests failed (rate limited). The 2-deg retry pass lost 8/360.",
+  "Horizons failed for 4 of 5 prefilter candidates (listed above); the cause was not diagnosed. Likely a DES= or '@-95' center syntax problem.",
+  "The Kepler prefilter uses osculating SBDB elements and an approximate Earth position (error up to ~1 deg for TNOs); the +/-6 deg margin should cover that.",
+  "SBDB filter q>25 AU, H<7.5 excludes Centaurs with q<25 AU and fainter objects that could still reach V<22.",
+  "The Han+2026 full text and the older TESS shift-stack papers were not read, so published S19 detections are unknown, not absent.",
+  "BTJD range not confirmed against MAST; ~4 min budget exhausted."
+ ]
+}

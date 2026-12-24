@@ -1,0 +1,1247 @@
+{
+ "sector": 23,
+ "camera": 1,
+ "ccd": 2,
+ "epoch_system": "BTJD = JD - 2457000; Horizons times are JD UT (UT vs TDB offset ~69 s ignored); positions are astrometric RA/Dec (ICRF) seen from TESS (500@-95); pixels are 0-based from probe.fits HDU1 WCS via all_world2pix(origin=0)",
+ "footprint": {
+  "science_cols": [
+   44,
+   2091
+  ],
+  "science_rows": [
+   0,
+   2047
+  ],
+  "corners_radec_from_wcs": [
+   [
+    203.259,
+    22.808
+   ],
+   [
+    191.627,
+    26.957
+   ],
+   [
+    198.269,
+    12.084
+   ],
+   [
+    187.035,
+    16.455
+   ]
+  ],
+  "center_radec": [
+   194.97,
+   19.86
+  ],
+  "btjd_range": [
+   1928.1,
+   1954.9
+  ],
+  "mid_btjd": 1941.5
+ },
+ "selection": {
+  "sbdb": "sb-class=TNO,CEN, kind=asteroid, H<8",
+  "n_sbdb": 5527,
+  "prefilter": "two-body position at BTJD 1941.5 within footprint +150 px and est. V<23",
+  "n_prefilter": 2,
+  "n_horizons_calls": 2
+ },
+ "objects": [
+  {
+   "designation": "136472",
+   "name": "136472 Makemake (2005 FY9)",
+   "sbdb_class": "TNO",
+   "H": -0.25,
+   "V_mid": 17.03,
+   "r_au_mid": 52.579,
+   "delta_au_mid": 51.705,
+   "epochs": {
+    "start": {
+     "btjd": 1928.1,
+     "ra": 197.18523,
+     "dec": 23.81608,
+     "x": 1012.7,
+     "y": 231.6
+    },
+    "mid": {
+     "btjd": 1941.5,
+     "ra": 196.96313,
+     "dec": 23.91075,
+     "x": 1052.6,
+     "y": 229.2
+    },
+    "end": {
+     "btjd": 1954.9,
+     "ra": 196.73603,
+     "dec": 23.97683,
+     "x": 1091.2,
+     "y": 231.9
+    }
+   },
+   "rate_ra_cosdec_arcsec_hr_mean": -2.296,
+   "rate_dec_arcsec_hr_mean": 0.893,
+   "rate_px_day": {
+    "dx": 2.94,
+    "dy": 0.012,
+    "total": 2.94
+   },
+   "on_chip_btjd": [
+    1928.25,
+    1954.75
+   ],
+   "on_chip_note": "sampled at Horizons step (6h Makemake, 1d others); edges uncertain by one step",
+   "sources": [
+    "JPL SBDB query API",
+    "JPL Horizons API, CENTER=500@-95 (TESS)",
+    "WCS: acquire/probe.fits HDU1"
+   ]
+  },
+  {
+   "designation": "2007 FO51",
+   "name": "(2007 FO51)",
+   "sbdb_class": "TNO",
+   "H": 7.18,
+   "V_mid": 22.8,
+   "r_au_mid": 36.099,
+   "delta_au_mid": 35.163,
+   "epochs": {
+    "start": {
+     "btjd": 1928.1,
+     "ra": 191.59233,
+     "dec": 15.7697,
+     "x": 1314.3,
+     "y": 1886.6
+    },
+    "mid": {
+     "btjd": 1941.5,
+     "ra": 191.28634,
+     "dec": 15.87293,
+     "x": 1369.0,
+     "y": 1888.5
+    },
+    "end": {
+     "btjd": 1954.9,
+     "ra": 190.98271,
+     "dec": 15.94495,
+     "x": 1421.5,
+     "y": 1895.3
+    }
+   },
+   "rate_ra_cosdec_arcsec_hr_mean": -3.274,
+   "rate_dec_arcsec_hr_mean": 0.97,
+   "rate_px_day": {
+    "dx": 4.014,
+    "dy": 0.326,
+    "total": 4.028
+   },
+   "on_chip_btjd": [
+    1928.5,
+    1954.5
+   ],
+   "on_chip_note": "sampled at Horizons step (6h Makemake, 1d others); edges uncertain by one step",
+   "sources": [
+    "JPL SBDB query API",
+    "JPL Horizons API, CENTER=500@-95 (TESS)",
+    "WCS: acquire/probe.fits HDU1"
+   ],
+   "note": "V_mid > 22: below the stated V<22 cut, kept for completeness"
+  }
+ ],
+ "makemake_track": [
+  {
+   "btjd": 1928.25,
+   "ra": 197.182990729,
+   "dec": 23.817205038,
+   "x": 1013.07,
+   "y": 231.52,
+   "dra_cosdec_arcsec_hr": -2.04661,
+   "ddec_arcsec_hr": 1.135114,
+   "V": 17.025
+  },
+  {
+   "btjd": 1928.5,
+   "ra": 197.179260211,
+   "dec": 23.81910651,
+   "x": 1013.76,
+   "y": 231.43,
+   "dra_cosdec_arcsec_hr": -2.04973,
+   "ddec_arcsec_hr": 1.146086,
+   "V": 17.025
+  },
+  {
+   "btjd": 1928.75,
+   "ra": 197.175519192,
+   "dec": 23.821023081,
+   "x": 1014.45,
+   "y": 231.33,
+   "dra_cosdec_arcsec_hr": -2.05747,
+   "ddec_arcsec_hr": 1.15341,
+   "V": 17.025
+  },
+  {
+   "btjd": 1929.0,
+   "ra": 197.171761912,
+   "dec": 23.822949508,
+   "x": 1015.15,
+   "y": 231.24,
+   "dra_cosdec_arcsec_hr": -2.06724,
+   "ddec_arcsec_hr": 1.158054,
+   "V": 17.025
+  },
+  {
+   "btjd": 1929.25,
+   "ra": 197.167985915,
+   "dec": 23.824881961,
+   "x": 1015.85,
+   "y": 231.14,
+   "dra_cosdec_arcsec_hr": -2.07782,
+   "ddec_arcsec_hr": 1.160744,
+   "V": 17.025
+  },
+  {
+   "btjd": 1929.5,
+   "ra": 197.164190303,
+   "dec": 23.826817633,
+   "x": 1016.56,
+   "y": 231.05,
+   "dra_cosdec_arcsec_hr": -2.08864,
+   "ddec_arcsec_hr": 1.161987,
+   "V": 17.025
+  },
+  {
+   "btjd": 1929.75,
+   "ra": 197.160374928,
+   "dec": 23.828754421,
+   "x": 1017.27,
+   "y": 230.95,
+   "dra_cosdec_arcsec_hr": -2.09942,
+   "ddec_arcsec_hr": 1.162134,
+   "V": 17.025
+  },
+  {
+   "btjd": 1930.0,
+   "ra": 197.15654,
+   "dec": 23.830690719,
+   "x": 1017.98,
+   "y": 230.86,
+   "dra_cosdec_arcsec_hr": -2.11003,
+   "ddec_arcsec_hr": 1.161435,
+   "V": 17.024
+  },
+  {
+   "btjd": 1930.25,
+   "ra": 197.152685897,
+   "dec": 23.83262527,
+   "x": 1018.69,
+   "y": 230.77,
+   "dra_cosdec_arcsec_hr": -2.1204,
+   "ddec_arcsec_hr": 1.160066,
+   "V": 17.024
+  },
+  {
+   "btjd": 1930.5,
+   "ra": 197.148813063,
+   "dec": 23.834557073,
+   "x": 1019.41,
+   "y": 230.68,
+   "dra_cosdec_arcsec_hr": -2.13052,
+   "ddec_arcsec_hr": 1.158156,
+   "V": 17.024
+  },
+  {
+   "btjd": 1930.75,
+   "ra": 197.144921958,
+   "dec": 23.836485311,
+   "x": 1020.13,
+   "y": 230.6,
+   "dra_cosdec_arcsec_hr": -2.14039,
+   "ddec_arcsec_hr": 1.155804,
+   "V": 17.024
+  },
+  {
+   "btjd": 1931.0,
+   "ra": 197.141013034,
+   "dec": 23.838409309,
+   "x": 1020.85,
+   "y": 230.51,
+   "dra_cosdec_arcsec_hr": -2.15002,
+   "ddec_arcsec_hr": 1.153081,
+   "V": 17.024
+  },
+  {
+   "btjd": 1931.25,
+   "ra": 197.137086718,
+   "dec": 23.840328498,
+   "x": 1021.57,
+   "y": 230.43,
+   "dra_cosdec_arcsec_hr": -2.15942,
+   "ddec_arcsec_hr": 1.150044,
+   "V": 17.024
+  },
+  {
+   "btjd": 1931.5,
+   "ra": 197.133143412,
+   "dec": 23.842242394,
+   "x": 1022.29,
+   "y": 230.35,
+   "dra_cosdec_arcsec_hr": -2.16861,
+   "ddec_arcsec_hr": 1.146736,
+   "V": 17.024
+  },
+  {
+   "btjd": 1931.75,
+   "ra": 197.129183483,
+   "dec": 23.844150574,
+   "x": 1023.02,
+   "y": 230.27,
+   "dra_cosdec_arcsec_hr": -2.17761,
+   "ddec_arcsec_hr": 1.143193,
+   "V": 17.024
+  },
+  {
+   "btjd": 1932.0,
+   "ra": 197.12520727,
+   "dec": 23.84605267,
+   "x": 1023.75,
+   "y": 230.19,
+   "dra_cosdec_arcsec_hr": -2.18642,
+   "ddec_arcsec_hr": 1.139442,
+   "V": 17.024
+  },
+  {
+   "btjd": 1932.25,
+   "ra": 197.121215045,
+   "dec": 23.847948386,
+   "x": 1024.48,
+   "y": 230.11,
+   "dra_cosdec_arcsec_hr": -2.19508,
+   "ddec_arcsec_hr": 1.135505,
+   "V": 17.024
+  },
+  {
+   "btjd": 1932.5,
+   "ra": 197.117207148,
+   "dec": 23.849837365,
+   "x": 1025.22,
+   "y": 230.04,
+   "dra_cosdec_arcsec_hr": -2.2036,
+   "ddec_arcsec_hr": 1.131399,
+   "V": 17.024
+  },
+  {
+   "btjd": 1932.75,
+   "ra": 197.113183799,
+   "dec": 23.851719369,
+   "x": 1025.95,
+   "y": 229.97,
+   "dra_cosdec_arcsec_hr": -2.21198,
+   "ddec_arcsec_hr": 1.127139,
+   "V": 17.024
+  },
+  {
+   "btjd": 1933.0,
+   "ra": 197.109145221,
+   "dec": 23.85359415,
+   "x": 1026.69,
+   "y": 229.9,
+   "dra_cosdec_arcsec_hr": -2.22025,
+   "ddec_arcsec_hr": 1.122736,
+   "V": 17.024
+  },
+  {
+   "btjd": 1933.25,
+   "ra": 197.10509161,
+   "dec": 23.85546148,
+   "x": 1027.43,
+   "y": 229.83,
+   "dra_cosdec_arcsec_hr": -2.22842,
+   "ddec_arcsec_hr": 1.1182,
+   "V": 17.024
+  },
+  {
+   "btjd": 1933.5,
+   "ra": 197.101023139,
+   "dec": 23.857321141,
+   "x": 1028.17,
+   "y": 229.77,
+   "dra_cosdec_arcsec_hr": -2.2365,
+   "ddec_arcsec_hr": 1.113538,
+   "V": 17.024
+  },
+  {
+   "btjd": 1933.75,
+   "ra": 197.096939955,
+   "dec": 23.85917293,
+   "x": 1028.91,
+   "y": 229.7,
+   "dra_cosdec_arcsec_hr": -2.24451,
+   "ddec_arcsec_hr": 1.108755,
+   "V": 17.024
+  },
+  {
+   "btjd": 1934.0,
+   "ra": 197.092842181,
+   "dec": 23.86101665,
+   "x": 1029.65,
+   "y": 229.64,
+   "dra_cosdec_arcsec_hr": -2.25245,
+   "ddec_arcsec_hr": 1.103857,
+   "V": 17.024
+  },
+  {
+   "btjd": 1934.25,
+   "ra": 197.088729921,
+   "dec": 23.86285211,
+   "x": 1030.4,
+   "y": 229.58,
+   "dra_cosdec_arcsec_hr": -2.26035,
+   "ddec_arcsec_hr": 1.098846,
+   "V": 17.024
+  },
+  {
+   "btjd": 1934.5,
+   "ra": 197.08460325,
+   "dec": 23.864679123,
+   "x": 1031.14,
+   "y": 229.53,
+   "dra_cosdec_arcsec_hr": -2.26821,
+   "ddec_arcsec_hr": 1.093723,
+   "V": 17.024
+  },
+  {
+   "btjd": 1934.75,
+   "ra": 197.080462223,
+   "dec": 23.866497505,
+   "x": 1031.89,
+   "y": 229.47,
+   "dra_cosdec_arcsec_hr": -2.27604,
+   "ddec_arcsec_hr": 1.08849,
+   "V": 17.024
+  },
+  {
+   "btjd": 1935.0,
+   "ra": 197.076306872,
+   "dec": 23.86830707,
+   "x": 1032.64,
+   "y": 229.42,
+   "dra_cosdec_arcsec_hr": -2.28387,
+   "ddec_arcsec_hr": 1.083145,
+   "V": 17.024
+  },
+  {
+   "btjd": 1935.25,
+   "ra": 197.072137201,
+   "dec": 23.870107629,
+   "x": 1033.39,
+   "y": 229.37,
+   "dra_cosdec_arcsec_hr": -2.29169,
+   "ddec_arcsec_hr": 1.077687,
+   "V": 17.024
+  },
+  {
+   "btjd": 1935.5,
+   "ra": 197.067953192,
+   "dec": 23.871898994,
+   "x": 1034.14,
+   "y": 229.33,
+   "dra_cosdec_arcsec_hr": -2.29954,
+   "ddec_arcsec_hr": 1.072111,
+   "V": 17.024
+  },
+  {
+   "btjd": 1935.75,
+   "ra": 197.063754796,
+   "dec": 23.873680965,
+   "x": 1034.9,
+   "y": 229.28,
+   "dra_cosdec_arcsec_hr": -2.30742,
+   "ddec_arcsec_hr": 1.066415,
+   "V": 17.024
+  },
+  {
+   "btjd": 1936.0,
+   "ra": 197.05954194,
+   "dec": 23.875453335,
+   "x": 1035.65,
+   "y": 229.24,
+   "dra_cosdec_arcsec_hr": -2.31535,
+   "ddec_arcsec_hr": 1.060591,
+   "V": 17.024
+  },
+  {
+   "btjd": 1936.25,
+   "ra": 197.055314515,
+   "dec": 23.877215883,
+   "x": 1036.41,
+   "y": 229.2,
+   "dra_cosdec_arcsec_hr": -2.32335,
+   "ddec_arcsec_hr": 1.05463,
+   "V": 17.024
+  },
+  {
+   "btjd": 1936.5,
+   "ra": 197.051072383,
+   "dec": 23.878968376,
+   "x": 1037.17,
+   "y": 229.17,
+   "dra_cosdec_arcsec_hr": -2.33143,
+   "ddec_arcsec_hr": 1.048524,
+   "V": 17.024
+  },
+  {
+   "btjd": 1936.75,
+   "ra": 197.046815368,
+   "dec": 23.880710558,
+   "x": 1037.93,
+   "y": 229.13,
+   "dra_cosdec_arcsec_hr": -2.33962,
+   "ddec_arcsec_hr": 1.042257,
+   "V": 17.024
+  },
+  {
+   "btjd": 1937.0,
+   "ra": 197.042543252,
+   "dec": 23.88244215,
+   "x": 1038.69,
+   "y": 229.1,
+   "dra_cosdec_arcsec_hr": -2.34795,
+   "ddec_arcsec_hr": 1.035814,
+   "V": 17.024
+  },
+  {
+   "btjd": 1937.25,
+   "ra": 197.038255776,
+   "dec": 23.88416284,
+   "x": 1039.45,
+   "y": 229.07,
+   "dra_cosdec_arcsec_hr": -2.35642,
+   "ddec_arcsec_hr": 1.029174,
+   "V": 17.024
+  },
+  {
+   "btjd": 1937.5,
+   "ra": 197.033952631,
+   "dec": 23.885872279,
+   "x": 1040.22,
+   "y": 229.05,
+   "dra_cosdec_arcsec_hr": -2.36508,
+   "ddec_arcsec_hr": 1.02231,
+   "V": 17.024
+  },
+  {
+   "btjd": 1937.75,
+   "ra": 197.029633453,
+   "dec": 23.887570066,
+   "x": 1040.98,
+   "y": 229.02,
+   "dra_cosdec_arcsec_hr": -2.37396,
+   "ddec_arcsec_hr": 1.015188,
+   "V": 17.024
+  },
+  {
+   "btjd": 1938.0,
+   "ra": 197.025297821,
+   "dec": 23.889255737,
+   "x": 1041.75,
+   "y": 229.0,
+   "dra_cosdec_arcsec_hr": -2.38308,
+   "ddec_arcsec_hr": 1.007765,
+   "V": 17.024
+  },
+  {
+   "btjd": 1938.25,
+   "ra": 197.020945248,
+   "dec": 23.890928747,
+   "x": 1042.52,
+   "y": 228.99,
+   "dra_cosdec_arcsec_hr": -2.39249,
+   "ddec_arcsec_hr": 0.999985,
+   "V": 17.024
+  },
+  {
+   "btjd": 1938.5,
+   "ra": 197.01657518,
+   "dec": 23.892588441,
+   "x": 1043.29,
+   "y": 228.97,
+   "dra_cosdec_arcsec_hr": -2.40223,
+   "ddec_arcsec_hr": 0.991775,
+   "V": 17.024
+  },
+  {
+   "btjd": 1938.75,
+   "ra": 197.012186994,
+   "dec": 23.894234023,
+   "x": 1044.06,
+   "y": 228.96,
+   "dra_cosdec_arcsec_hr": -2.41232,
+   "ddec_arcsec_hr": 0.983035,
+   "V": 17.024
+  },
+  {
+   "btjd": 1939.0,
+   "ra": 197.00778001,
+   "dec": 23.895864506,
+   "x": 1044.83,
+   "y": 228.96,
+   "dra_cosdec_arcsec_hr": -2.4228,
+   "ddec_arcsec_hr": 0.973632,
+   "V": 17.025
+  },
+  {
+   "btjd": 1939.25,
+   "ra": 197.003353525,
+   "dec": 23.897478646,
+   "x": 1045.61,
+   "y": 228.96,
+   "dra_cosdec_arcsec_hr": -2.43367,
+   "ddec_arcsec_hr": 0.963381,
+   "V": 17.025
+  },
+  {
+   "btjd": 1939.5,
+   "ra": 196.998906839,
+   "dec": 23.899074807,
+   "x": 1046.39,
+   "y": 228.96,
+   "dra_cosdec_arcsec_hr": -2.44488,
+   "ddec_arcsec_hr": 0.952017,
+   "V": 17.025
+  },
+  {
+   "btjd": 1939.75,
+   "ra": 196.994439466,
+   "dec": 23.900650846,
+   "x": 1047.17,
+   "y": 228.97,
+   "dra_cosdec_arcsec_hr": -2.45626,
+   "ddec_arcsec_hr": 0.939163,
+   "V": 17.025
+  },
+  {
+   "btjd": 1940.0,
+   "ra": 196.989951423,
+   "dec": 23.902203848,
+   "x": 1047.95,
+   "y": 228.98,
+   "dra_cosdec_arcsec_hr": -2.46739,
+   "ddec_arcsec_hr": 0.924266,
+   "V": 17.025
+  },
+  {
+   "btjd": 1940.25,
+   "ra": 196.98544397,
+   "dec": 23.90372978,
+   "x": 1048.73,
+   "y": 229.0,
+   "dra_cosdec_arcsec_hr": -2.47726,
+   "ddec_arcsec_hr": 0.906523,
+   "V": 17.025
+  },
+  {
+   "btjd": 1940.5,
+   "ra": 196.980921253,
+   "dec": 23.905223025,
+   "x": 1049.51,
+   "y": 229.02,
+   "dra_cosdec_arcsec_hr": -2.48353,
+   "ddec_arcsec_hr": 0.884841,
+   "V": 17.025
+  },
+  {
+   "btjd": 1940.75,
+   "ra": 196.976393936,
+   "dec": 23.906676026,
+   "x": 1050.29,
+   "y": 229.05,
+   "dra_cosdec_arcsec_hr": -2.48104,
+   "ddec_arcsec_hr": 0.858089,
+   "V": 17.025
+  },
+  {
+   "btjd": 1941.0,
+   "ra": 196.971886432,
+   "dec": 23.908080226,
+   "x": 1051.06,
+   "y": 229.09,
+   "dra_cosdec_arcsec_hr": -2.45957,
+   "ddec_arcsec_hr": 0.82666,
+   "V": 17.025
+  },
+  {
+   "btjd": 1941.25,
+   "ra": 196.967445522,
+   "dec": 23.909431916,
+   "x": 1051.82,
+   "y": 229.13,
+   "dra_cosdec_arcsec_hr": -2.40635,
+   "ddec_arcsec_hr": 0.796932,
+   "V": 17.025
+  },
+  {
+   "btjd": 1941.5,
+   "ra": 196.963129286,
+   "dec": 23.910745153,
+   "x": 1052.56,
+   "y": 229.17,
+   "dra_cosdec_arcsec_hr": -2.32665,
+   "ddec_arcsec_hr": 0.782826,
+   "V": 17.026
+  },
+  {
+   "btjd": 1941.75,
+   "ra": 196.958956684,
+   "dec": 23.912052746,
+   "x": 1053.28,
+   "y": 229.21,
+   "dra_cosdec_arcsec_hr": -2.25495,
+   "ddec_arcsec_hr": 0.78918,
+   "V": 17.026
+  },
+  {
+   "btjd": 1942.0,
+   "ra": 196.954888626,
+   "dec": 23.913380287,
+   "x": 1053.98,
+   "y": 229.23,
+   "dra_cosdec_arcsec_hr": -2.21259,
+   "ddec_arcsec_hr": 0.804483,
+   "V": 17.026
+  },
+  {
+   "btjd": 1942.25,
+   "ra": 196.950874343,
+   "dec": 23.914733405,
+   "x": 1054.67,
+   "y": 229.25,
+   "dra_cosdec_arcsec_hr": -2.19398,
+   "ddec_arcsec_hr": 0.818906,
+   "V": 17.026
+  },
+  {
+   "btjd": 1942.5,
+   "ra": 196.946880514,
+   "dec": 23.916107562,
+   "x": 1055.37,
+   "y": 229.26,
+   "dra_cosdec_arcsec_hr": -2.18868,
+   "ddec_arcsec_hr": 0.829632,
+   "V": 17.026
+  },
+  {
+   "btjd": 1942.75,
+   "ra": 196.942889493,
+   "dec": 23.917496546,
+   "x": 1056.06,
+   "y": 229.27,
+   "dra_cosdec_arcsec_hr": -2.19007,
+   "ddec_arcsec_hr": 0.83681,
+   "V": 17.026
+  },
+  {
+   "btjd": 1943.0,
+   "ra": 196.938892573,
+   "dec": 23.918895062,
+   "x": 1056.76,
+   "y": 229.28,
+   "dra_cosdec_arcsec_hr": -2.19471,
+   "ddec_arcsec_hr": 0.841197,
+   "V": 17.026
+  },
+  {
+   "btjd": 1943.25,
+   "ra": 196.934885549,
+   "dec": 23.920299054,
+   "x": 1057.46,
+   "y": 229.29,
+   "dra_cosdec_arcsec_hr": -2.20091,
+   "ddec_arcsec_hr": 0.843485,
+   "V": 17.027
+  },
+  {
+   "btjd": 1943.5,
+   "ra": 196.930866466,
+   "dec": 23.921705483,
+   "x": 1058.16,
+   "y": 229.29,
+   "dra_cosdec_arcsec_hr": -2.20779,
+   "ddec_arcsec_hr": 0.844196,
+   "V": 17.027
+  },
+  {
+   "btjd": 1943.75,
+   "ra": 196.926834513,
+   "dec": 23.923112053,
+   "x": 1058.86,
+   "y": 229.3,
+   "dra_cosdec_arcsec_hr": -2.21493,
+   "ddec_arcsec_hr": 0.843707,
+   "V": 17.027
+  },
+  {
+   "btjd": 1944.0,
+   "ra": 196.922789471,
+   "dec": 23.924517,
+   "x": 1059.56,
+   "y": 229.31,
+   "dra_cosdec_arcsec_hr": -2.22208,
+   "ddec_arcsec_hr": 0.842288,
+   "V": 17.027
+  },
+  {
+   "btjd": 1944.25,
+   "ra": 196.918731427,
+   "dec": 23.925918948,
+   "x": 1060.27,
+   "y": 229.32,
+   "dra_cosdec_arcsec_hr": -2.22913,
+   "ddec_arcsec_hr": 0.840136,
+   "V": 17.027
+  },
+  {
+   "btjd": 1944.5,
+   "ra": 196.914660625,
+   "dec": 23.9273168,
+   "x": 1060.98,
+   "y": 229.33,
+   "dra_cosdec_arcsec_hr": -2.23602,
+   "ddec_arcsec_hr": 0.837395,
+   "V": 17.027
+  },
+  {
+   "btjd": 1944.75,
+   "ra": 196.910577383,
+   "dec": 23.928709668,
+   "x": 1061.69,
+   "y": 229.35,
+   "dra_cosdec_arcsec_hr": -2.24272,
+   "ddec_arcsec_hr": 0.834172,
+   "V": 17.028
+  },
+  {
+   "btjd": 1945.0,
+   "ra": 196.906482048,
+   "dec": 23.930096819,
+   "x": 1062.4,
+   "y": 229.36,
+   "dra_cosdec_arcsec_hr": -2.24923,
+   "ddec_arcsec_hr": 0.830549,
+   "V": 17.028
+  },
+  {
+   "btjd": 1945.25,
+   "ra": 196.902374972,
+   "dec": 23.931477644,
+   "x": 1063.11,
+   "y": 229.38,
+   "dra_cosdec_arcsec_hr": -2.25555,
+   "ddec_arcsec_hr": 0.826589,
+   "V": 17.028
+  },
+  {
+   "btjd": 1945.5,
+   "ra": 196.898256496,
+   "dec": 23.932851622,
+   "x": 1063.82,
+   "y": 229.4,
+   "dra_cosdec_arcsec_hr": -2.26169,
+   "ddec_arcsec_hr": 0.822342,
+   "V": 17.028
+  },
+  {
+   "btjd": 1945.75,
+   "ra": 196.894126945,
+   "dec": 23.934218308,
+   "x": 1064.54,
+   "y": 229.42,
+   "dra_cosdec_arcsec_hr": -2.26766,
+   "ddec_arcsec_hr": 0.817846,
+   "V": 17.028
+  },
+  {
+   "btjd": 1946.0,
+   "ra": 196.889986622,
+   "dec": 23.935577315,
+   "x": 1065.25,
+   "y": 229.44,
+   "dra_cosdec_arcsec_hr": -2.27346,
+   "ddec_arcsec_hr": 0.813133,
+   "V": 17.029
+  },
+  {
+   "btjd": 1946.25,
+   "ra": 196.885835806,
+   "dec": 23.936928305,
+   "x": 1065.97,
+   "y": 229.47,
+   "dra_cosdec_arcsec_hr": -2.27912,
+   "ddec_arcsec_hr": 0.808227,
+   "V": 17.029
+  },
+  {
+   "btjd": 1946.5,
+   "ra": 196.881674757,
+   "dec": 23.938270969,
+   "x": 1066.68,
+   "y": 229.49,
+   "dra_cosdec_arcsec_hr": -2.28464,
+   "ddec_arcsec_hr": 0.80315,
+   "V": 17.029
+  },
+  {
+   "btjd": 1946.75,
+   "ra": 196.877503707,
+   "dec": 23.939605038,
+   "x": 1067.4,
+   "y": 229.52,
+   "dra_cosdec_arcsec_hr": -2.29005,
+   "ddec_arcsec_hr": 0.797916,
+   "V": 17.029
+  },
+  {
+   "btjd": 1947.0,
+   "ra": 196.873322866,
+   "dec": 23.940930263,
+   "x": 1068.12,
+   "y": 229.55,
+   "dra_cosdec_arcsec_hr": -2.29534,
+   "ddec_arcsec_hr": 0.792541,
+   "V": 17.029
+  },
+  {
+   "btjd": 1947.25,
+   "ra": 196.86913242,
+   "dec": 23.942246418,
+   "x": 1068.84,
+   "y": 229.59,
+   "dra_cosdec_arcsec_hr": -2.30054,
+   "ddec_arcsec_hr": 0.787034,
+   "V": 17.03
+  },
+  {
+   "btjd": 1947.5,
+   "ra": 196.864932534,
+   "dec": 23.943553292,
+   "x": 1069.56,
+   "y": 229.62,
+   "dra_cosdec_arcsec_hr": -2.30565,
+   "ddec_arcsec_hr": 0.781406,
+   "V": 17.03
+  },
+  {
+   "btjd": 1947.75,
+   "ra": 196.860723349,
+   "dec": 23.944850686,
+   "x": 1070.28,
+   "y": 229.66,
+   "dra_cosdec_arcsec_hr": -2.31069,
+   "ddec_arcsec_hr": 0.775662,
+   "V": 17.03
+  },
+  {
+   "btjd": 1948.0,
+   "ra": 196.856504986,
+   "dec": 23.946138416,
+   "x": 1071.0,
+   "y": 229.7,
+   "dra_cosdec_arcsec_hr": -2.31567,
+   "ddec_arcsec_hr": 0.769809,
+   "V": 17.03
+  },
+  {
+   "btjd": 1948.25,
+   "ra": 196.852277542,
+   "dec": 23.947416301,
+   "x": 1071.73,
+   "y": 229.74,
+   "dra_cosdec_arcsec_hr": -2.32061,
+   "ddec_arcsec_hr": 0.763851,
+   "V": 17.031
+  },
+  {
+   "btjd": 1948.5,
+   "ra": 196.848041093,
+   "dec": 23.948684171,
+   "x": 1072.45,
+   "y": 229.79,
+   "dra_cosdec_arcsec_hr": -2.32551,
+   "ddec_arcsec_hr": 0.757791,
+   "V": 17.031
+  },
+  {
+   "btjd": 1948.75,
+   "ra": 196.843795689,
+   "dec": 23.949941855,
+   "x": 1073.17,
+   "y": 229.83,
+   "dra_cosdec_arcsec_hr": -2.33039,
+   "ddec_arcsec_hr": 0.751631,
+   "V": 17.031
+  },
+  {
+   "btjd": 1949.0,
+   "ra": 196.839541362,
+   "dec": 23.951189189,
+   "x": 1073.9,
+   "y": 229.88,
+   "dra_cosdec_arcsec_hr": -2.33526,
+   "ddec_arcsec_hr": 0.745371,
+   "V": 17.031
+  },
+  {
+   "btjd": 1949.25,
+   "ra": 196.835278114,
+   "dec": 23.952426006,
+   "x": 1074.62,
+   "y": 229.93,
+   "dra_cosdec_arcsec_hr": -2.34013,
+   "ddec_arcsec_hr": 0.739011,
+   "V": 17.032
+  },
+  {
+   "btjd": 1949.5,
+   "ra": 196.831005926,
+   "dec": 23.953652137,
+   "x": 1075.35,
+   "y": 229.98,
+   "dra_cosdec_arcsec_hr": -2.34502,
+   "ddec_arcsec_hr": 0.73255,
+   "V": 17.032
+  },
+  {
+   "btjd": 1949.75,
+   "ra": 196.826724749,
+   "dec": 23.954867412,
+   "x": 1076.07,
+   "y": 230.04,
+   "dra_cosdec_arcsec_hr": -2.34995,
+   "ddec_arcsec_hr": 0.725984,
+   "V": 17.032
+  },
+  {
+   "btjd": 1950.0,
+   "ra": 196.822434505,
+   "dec": 23.956071653,
+   "x": 1076.8,
+   "y": 230.1,
+   "dra_cosdec_arcsec_hr": -2.35492,
+   "ddec_arcsec_hr": 0.719309,
+   "V": 17.032
+  },
+  {
+   "btjd": 1950.25,
+   "ra": 196.818135086,
+   "dec": 23.957264673,
+   "x": 1077.53,
+   "y": 230.16,
+   "dra_cosdec_arcsec_hr": -2.35997,
+   "ddec_arcsec_hr": 0.712519,
+   "V": 17.033
+  },
+  {
+   "btjd": 1950.5,
+   "ra": 196.813826347,
+   "dec": 23.958446274,
+   "x": 1078.25,
+   "y": 230.22,
+   "dra_cosdec_arcsec_hr": -2.36511,
+   "ddec_arcsec_hr": 0.705606,
+   "V": 17.033
+  },
+  {
+   "btjd": 1950.75,
+   "ra": 196.809508107,
+   "dec": 23.959616243,
+   "x": 1078.98,
+   "y": 230.29,
+   "dra_cosdec_arcsec_hr": -2.37035,
+   "ddec_arcsec_hr": 0.698559,
+   "V": 17.033
+  },
+  {
+   "btjd": 1951.0,
+   "ra": 196.805180141,
+   "dec": 23.960774347,
+   "x": 1079.71,
+   "y": 230.35,
+   "dra_cosdec_arcsec_hr": -2.37574,
+   "ddec_arcsec_hr": 0.691366,
+   "V": 17.033
+  },
+  {
+   "btjd": 1951.25,
+   "ra": 196.800842177,
+   "dec": 23.961920329,
+   "x": 1080.44,
+   "y": 230.42,
+   "dra_cosdec_arcsec_hr": -2.38128,
+   "ddec_arcsec_hr": 0.68401,
+   "V": 17.034
+  },
+  {
+   "btjd": 1951.5,
+   "ra": 196.79649389,
+   "dec": 23.963053898,
+   "x": 1081.17,
+   "y": 230.5,
+   "dra_cosdec_arcsec_hr": -2.38702,
+   "ddec_arcsec_hr": 0.676469,
+   "V": 17.034
+  },
+  {
+   "btjd": 1951.75,
+   "ra": 196.792134892,
+   "dec": 23.964174726,
+   "x": 1081.9,
+   "y": 230.57,
+   "dra_cosdec_arcsec_hr": -2.39299,
+   "ddec_arcsec_hr": 0.668716,
+   "V": 17.034
+  },
+  {
+   "btjd": 1952.0,
+   "ra": 196.787764728,
+   "dec": 23.96528243,
+   "x": 1082.63,
+   "y": 230.65,
+   "dra_cosdec_arcsec_hr": -2.39924,
+   "ddec_arcsec_hr": 0.660715,
+   "V": 17.034
+  },
+  {
+   "btjd": 1952.25,
+   "ra": 196.783382864,
+   "dec": 23.966376561,
+   "x": 1083.36,
+   "y": 230.74,
+   "dra_cosdec_arcsec_hr": -2.40579,
+   "ddec_arcsec_hr": 0.652421,
+   "V": 17.035
+  },
+  {
+   "btjd": 1952.5,
+   "ra": 196.778988674,
+   "dec": 23.967456582,
+   "x": 1084.1,
+   "y": 230.82,
+   "dra_cosdec_arcsec_hr": -2.41272,
+   "ddec_arcsec_hr": 0.643772,
+   "V": 17.035
+  },
+  {
+   "btjd": 1952.75,
+   "ra": 196.774581433,
+   "dec": 23.968521837,
+   "x": 1084.83,
+   "y": 230.91,
+   "dra_cosdec_arcsec_hr": -2.42008,
+   "ddec_arcsec_hr": 0.634687,
+   "V": 17.035
+  },
+  {
+   "btjd": 1953.0,
+   "ra": 196.770160305,
+   "dec": 23.969571511,
+   "x": 1085.57,
+   "y": 231.0,
+   "dra_cosdec_arcsec_hr": -2.42792,
+   "ddec_arcsec_hr": 0.625055,
+   "V": 17.036
+  },
+  {
+   "btjd": 1953.25,
+   "ra": 196.765724347,
+   "dec": 23.970604578,
+   "x": 1086.3,
+   "y": 231.1,
+   "dra_cosdec_arcsec_hr": -2.43632,
+   "ddec_arcsec_hr": 0.614719,
+   "V": 17.036
+  },
+  {
+   "btjd": 1953.5,
+   "ra": 196.761272495,
+   "dec": 23.971619674,
+   "x": 1087.04,
+   "y": 231.2,
+   "dra_cosdec_arcsec_hr": -2.44532,
+   "ddec_arcsec_hr": 0.603457,
+   "V": 17.036
+  },
+  {
+   "btjd": 1953.75,
+   "ra": 196.756803656,
+   "dec": 23.972615007,
+   "x": 1087.78,
+   "y": 231.3,
+   "dra_cosdec_arcsec_hr": -2.45491,
+   "ddec_arcsec_hr": 0.590941,
+   "V": 17.036
+  },
+  {
+   "btjd": 1954.0,
+   "ra": 196.752316832,
+   "dec": 23.973588105,
+   "x": 1088.52,
+   "y": 231.41,
+   "dra_cosdec_arcsec_hr": -2.46496,
+   "ddec_arcsec_hr": 0.576675,
+   "V": 17.037
+  },
+  {
+   "btjd": 1954.25,
+   "ra": 196.747811518,
+   "dec": 23.974535462,
+   "x": 1089.26,
+   "y": 231.52,
+   "dra_cosdec_arcsec_hr": -2.47502,
+   "ddec_arcsec_hr": 0.559895,
+   "V": 17.037
+  },
+  {
+   "btjd": 1954.5,
+   "ra": 196.743288707,
+   "dec": 23.975451965,
+   "x": 1090.0,
+   "y": 231.64,
+   "dra_cosdec_arcsec_hr": -2.48378,
+   "ddec_arcsec_hr": 0.53941,
+   "V": 17.037
+  },
+  {
+   "btjd": 1954.75,
+   "ra": 196.738753464,
+   "dec": 23.976330065,
+   "x": 1090.74,
+   "y": 231.77,
+   "dra_cosdec_arcsec_hr": -2.48774,
+   "ddec_arcsec_hr": 0.51348,
+   "V": 17.038
+  }
+ ],
+ "published_detections": [
+  {
+   "ref": "Han, Audenaert, Shporer, Muthukrishna, Ricker (2026), arXiv:2611.18452",
+   "note": "Verified abstract: \"Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS\"; blind shift-stack over 95 sectors / 572 CCD fields; 11 new TNOs + 8 candidates; recovered 314 known TNOs/Centaurs (50% at V=21.6). Abstract does not mention Sector 23 or list per-CCD detections; full text/tables NOT read, so whether any new object or candidate falls on S23 C1 CCD2 is UNVERIFIED."
+  },
+  {
+   "ref": "Holman et al. 2019; Payne et al. 2019; Rice & Laughlin 2020",
+   "note": "Not checked within the time budget; no S23 C1 CCD2 detections recorded from these papers."
+  }
+ ],
+ "references": [
+  "https://arxiv.org/abs/2611.18452",
+  "JPL SBDB query API https://ssd-api.jpl.nasa.gov/sbdb_query.api",
+  "JPL Horizons API https://ssd.jpl.nasa.gov/api/horizons.api (CENTER=500@-95)",
+  "Local WCS: acquire/probe.fits HDU1"
+ ],
+ "limitations": [
+  "Catalog limited to SBDB classes TNO and CEN with H<8; closer Centaurs/Jupiter-family/Trojan or other distant objects with H>=8 but V<22 are NOT included.",
+  "Prefilter uses two-body heliocentric orbits (no perturbations) at mid-sector, +150 px margin; an object grazing the chip edge only at start/end of sector could be missed.",
+  "Field is ~+25 deg ecliptic latitude, so only high-inclination TNOs reach it; the small count is expected but not independently cross-checked (e.g. against MPC or Horizons sb_ident).",
+  "Horizons times are UT JD, BTJD approximated as JD_UT-2457000 (~69 s TDB offset ignored). On-chip intervals sampled at the ephemeris step.",
+  "Pixel positions use a single FFI WCS (probe.fits); WCS changes across the sector (pointing jitter, the orbit gap) not modelled.",
+  "Literature: only the abstract of arXiv:2611.18452 was read; earlier TESS shift-stack papers were not checked."
+ ]
+}
