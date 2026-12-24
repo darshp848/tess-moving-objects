@@ -35,7 +35,13 @@ def queue():
     x = Path('/home/user/first.txt'); q = [tuple(map(int, l.split())) for l in x.read_text().splitlines() if l.strip()] if x.exists() else []
     F = [r for r in csv.DictReader(open(R / 'FIELDS.csv')) if r['part'] == 'A']
     for g in '1234': q += [(int(r['sector']), int(r['cam']), int(r['ccd'])) for r in reversed(F) if r['group'][0] == g]
-    x = Path('/home/user/extra.txt'); return q + ([tuple(map(int, l.split())) for l in x.read_text().splitlines() if l.strip()] if x.exists() else [])
+    import re                                       # after part A: free fields of B and C, first those session P names, then from the middle
+    G = [r for r in csv.DictReader(open(R / 'FIELDS.csv')) if r['part'] in 'BC']; c = claimed()
+    free = [f for f in ((int(r['sector']), int(r['cam']), int(r['ccd'])) for r in G) if f not in c]
+    t = git('show', 'origin/linker:NEXT-FIELDS.md', ok=False).split('\n## '); t = t[1] if len(t) > 1 else ''
+    named = [tuple(map(int, m)) for m in re.findall(r'\| \*\*S(\d+) (\d)-(\d)\*\* \| part [BC]', t)]
+    m = len(free) // 2; mid = sorted(free, key=lambda f: abs(free.index(f) - m))
+    return q + [f for f in named if f in free] + mid
 n = 1  # the shell loop starts this script once per field
 while n and now() < END and not Path('/home/user/stop').exists():
     fetch(); c = claimed(); q = [f for f in queue() if f not in c]
