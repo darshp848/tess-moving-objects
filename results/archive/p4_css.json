@@ -3,48 +3,48 @@
 "sums": [
 {
 "which": "all usable nights",
-"nights": 3,
-"sn": 6.65,
-"expected_sn": 6.47,
-"brightness_ratio": 1.028,
-"error": 0.155,
-"chi2_between_nights": 0.5,
-"shifted_sets": 673,
+"nights": 8,
+"sn": 9.47,
+"expected_sn": 8.95,
+"brightness_ratio": 1.058,
+"error": 0.112,
+"chi2_between_nights": 5.0,
+"shifted_sets": 670,
 "as_high": 0,
-"shifted_scatter": 0.96,
-"shifted_mean": -0.05,
-"shifted_max": 4.68,
-"positive": 3
+"shifted_scatter": 0.99,
+"shifted_mean": -0.02,
+"shifted_max": 3.96,
+"positive": 8
 },
 {
 "which": "usable nights that do not pass",
-"nights": 3,
-"sn": 6.65,
-"expected_sn": 6.47,
-"brightness_ratio": 1.028,
-"error": 0.155,
-"chi2_between_nights": 0.5,
-"shifted_sets": 673,
+"nights": 7,
+"sn": 8.37,
+"expected_sn": 8.42,
+"brightness_ratio": 0.994,
+"error": 0.119,
+"chi2_between_nights": 2.5,
+"shifted_sets": 670,
 "as_high": 0,
-"shifted_scatter": 0.96,
-"shifted_mean": -0.05,
-"shifted_max": 4.68,
-"positive": 3
+"shifted_scatter": 0.95,
+"shifted_mean": -0.06,
+"shifted_max": 3.54,
+"positive": 7
 },
 {
 "which": "Mt Lemmon only",
-"nights": 3,
-"sn": 6.65,
-"expected_sn": 6.47,
-"brightness_ratio": 1.028,
-"error": 0.155,
-"chi2_between_nights": 0.5,
-"shifted_sets": 673,
+"nights": 8,
+"sn": 9.47,
+"expected_sn": 8.95,
+"brightness_ratio": 1.058,
+"error": 0.112,
+"chi2_between_nights": 5.0,
+"shifted_sets": 670,
 "as_high": 0,
-"shifted_scatter": 0.96,
-"shifted_mean": -0.05,
-"shifted_max": 4.68,
-"positive": 3
+"shifted_scatter": 0.99,
+"shifted_mean": -0.02,
+"shifted_max": 3.96,
+"positive": 8
 }
 ],
 "nights": [
@@ -118,30 +118,33 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 3.65,
-"time_label": "not checked",
-"asteroids_found": "-",
-"in_sum": false,
+"time_label": "right",
+"asteroids_found": "3 of 4",
+"date_corrected": false,
+"wrong_time": false,
+"in_sum": true,
 "why": [
-"f: time label not checked",
 "a: below 5"
 ],
-"verdict": "not counted"
+"verdict": "below 5"
 },
 {
 "state": "fewer than 4 images of other nights",
 "n": 4,
 "nref": 0,
 "key": [
-2459200,
+2459201,
 "catalina_lemmon",
 "n38029"
 ],
-"night": "2020-12-17",
+"night": "2020-12-18",
 "G_exp": 22.34,
 "exp": 30.0,
 "n_listed": 4,
-"time_label": "wrong",
-"asteroids_found": "0 of 4",
+"time_label": "not checked",
+"asteroids_found": "-",
+"date_corrected": true,
+"wrong_time": false,
 "verdict": "fewer than 4 images of other nights"
 },
 {
@@ -216,6 +219,8 @@
 "sn_expected": 4.09,
 "time_label": "right",
 "asteroids_found": "3 of 4",
+"date_corrected": false,
+"wrong_time": false,
 "in_sum": true,
 "why": [
 "a: below 5",
@@ -293,11 +298,13 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 4.14,
-"time_label": "not checked",
-"asteroids_found": "-",
+"time_label": "unclear",
+"asteroids_found": "1 of 3",
+"date_corrected": false,
+"wrong_time": false,
 "in_sum": false,
 "why": [
-"f: time label not checked",
+"f: time label unclear",
 "a: below 5",
 "d: width 0.5",
 "e: 2.4 without best"
@@ -376,6 +383,8 @@
 "sn_expected": 3.42,
 "time_label": "right",
 "asteroids_found": "3 of 4",
+"date_corrected": false,
+"wrong_time": false,
 "in_sum": true,
 "why": [
 "a: below 5",
@@ -456,11 +465,418 @@
 "sn_expected": 3.66,
 "time_label": "right",
 "asteroids_found": "2 of 4",
+"date_corrected": false,
+"wrong_time": false,
 "in_sum": true,
 "why": [
 "a: below 5"
 ],
 "verdict": "below 5"
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 14,
+"utc": "2022-11-25 06:30:10.0",
+"jd_mid": 2459908.7709493735,
+"sn": 1.47,
+"dE": 0.0,
+"dN": -1.25,
+"G": 22.44,
+"G_err": 0.74,
+"sn_exact": 0.44,
+"flux_exact": 0.19848691447704275,
+"err_exact": 0.4537445313060224,
+"static_sn": -3.32,
+"static_flux": -0.3495939942678114,
+"star_near": false,
+"noise_scale": 1.31,
+"zero": -0.28,
+"fwhm": 3.91,
+"m5_images": [
+20.62,
+20.61,
+20.8,
+20.86
+],
+"images": [
+"g96_20221125_2b_n38031_01_0001.arch",
+"g96_20221125_2b_n38031_01_0002.arch",
+"g96_20221125_2b_n38031_01_0003.arch",
+"g96_20221125_2b_n38031_01_0004.arch"
+],
+"per_image": [
+0.71,
+2.17,
+1.46,
+0.03
+],
+"best_width": 2.0,
+"sn_without_best": 0.95,
+"widths": [
+0.16,
+0.19,
+0.59,
+1.47,
+3.57,
+8.81,
+17.25
+],
+"controls": 1000,
+"controls_ge5": 78,
+"controls_as_high": 236,
+"control_max": 20.45,
+"pos_err": 1.65,
+"refs": [
+"20220923",
+"20221007",
+"20221102",
+"20230110"
+],
+"key": [
+2459908,
+"catalina_lemmon",
+"n38031"
+],
+"night": "2022-11-25",
+"G_exp": 22.34,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 1.61,
+"time_label": "right",
+"asteroids_found": "2 of 4",
+"date_corrected": false,
+"wrong_time": false,
+"in_sum": true,
+"why": [
+"a: below 5",
+"b: 78 of 1000",
+"d: width 2.0",
+"e: 0.9 without best"
+],
+"verdict": "not counted"
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 11,
+"utc": "2023-02-10 04:27:05.4",
+"jd_mid": 2459985.685479407,
+"sn": 2.87,
+"dE": -0.119,
+"dN": 0.475,
+"G": 22.42,
+"G_err": 0.38,
+"sn_exact": 2.71,
+"flux_exact": 0.6421380818872097,
+"err_exact": 0.23680933114853342,
+"static_sn": -0.07,
+"static_flux": -0.018193157618815497,
+"star_near": false,
+"noise_scale": 0.9,
+"zero": 0.1,
+"fwhm": 2.27,
+"m5_images": [
+21.31,
+21.3,
+21.23,
+21.36
+],
+"images": [
+"g96_20230210_2b_n38030_01_0001.arch",
+"g96_20230210_2b_n38030_01_0002.arch",
+"g96_20230210_2b_n38030_01_0003.arch",
+"g96_20230210_2b_n38030_01_0004.arch"
+],
+"per_image": [
+1.26,
+1.11,
+1.76,
+2.85
+],
+"best_width": 0.5,
+"sn_without_best": 2.63,
+"widths": [
+3.4,
+3.22,
+3.05,
+2.87,
+2.63,
+2.28,
+1.73
+],
+"controls": 1000,
+"controls_ge5": 11,
+"controls_as_high": 31,
+"control_max": 16.41,
+"pos_err": 0.52,
+"refs": [
+"20221125",
+"20230304",
+"20230408"
+],
+"key": [
+2459985,
+"catalina_lemmon",
+"n38030"
+],
+"night": "2023-02-10",
+"G_exp": 22.36,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 3.03,
+"time_label": "right",
+"asteroids_found": "3 of 4",
+"date_corrected": false,
+"wrong_time": false,
+"in_sum": true,
+"why": [
+"a: below 5",
+"b: 11 of 1000",
+"d: width 0.5",
+"e: 2.6 without best"
+],
+"verdict": "not counted"
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 14,
+"utc": "2023-03-04 03:51:31.9",
+"jd_mid": 2460007.660785888,
+"sn": 2.7,
+"dE": -0.244,
+"dN": -0.261,
+"G": 22.06,
+"G_err": 0.4,
+"sn_exact": 2.65,
+"flux_exact": 0.9358500722183843,
+"err_exact": 0.35353996978506236,
+"static_sn": -0.47,
+"static_flux": -0.0382449761839545,
+"star_near": false,
+"noise_scale": 0.93,
+"zero": -0.11,
+"fwhm": 1.74,
+"m5_images": [
+20.42,
+20.58,
+20.81,
+20.76
+],
+"images": [
+"g96_20230304_2b_n38030_01_0001.arch",
+"g96_20230304_2b_n38030_01_0002.arch",
+"g96_20230304_2b_n38030_01_0003.arch",
+"g96_20230304_2b_n38030_01_0004.arch"
+],
+"per_image": [
+0.88,
+0.45,
+2.83,
+0.84
+],
+"best_width": 1.2,
+"sn_without_best": 1.34,
+"widths": [
+2.67,
+2.67,
+2.69,
+2.7,
+2.71,
+2.69,
+2.5
+],
+"controls": 1000,
+"controls_ge5": 0,
+"controls_as_high": 23,
+"control_max": 4.97,
+"pos_err": 0.45,
+"refs": [
+"20221102",
+"20221125",
+"20230210",
+"20230408"
+],
+"key": [
+2460007,
+"catalina_lemmon",
+"n38030"
+],
+"night": "2023-03-04",
+"G_exp": 22.38,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 1.99,
+"time_label": "right",
+"asteroids_found": "4 of 4",
+"date_corrected": false,
+"wrong_time": false,
+"in_sum": true,
+"why": [
+"a: below 5",
+"e: 1.3 without best"
+],
+"verdict": "not counted"
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 14,
+"utc": "2023-04-08 03:38:08.9",
+"jd_mid": 2460042.651492572,
+"sn": 1.11,
+"dE": 0.265,
+"dN": 1.12,
+"G": 23.3,
+"G_err": 0.98,
+"sn_exact": 0.66,
+"flux_exact": 0.18015543114206745,
+"err_exact": 0.27203752929525954,
+"static_sn": 21.98,
+"static_flux": 1.3142479517984493,
+"star_near": true,
+"noise_scale": 0.9,
+"zero": -0.11,
+"fwhm": 2.12,
+"m5_images": [
+21.09,
+20.98,
+20.88,
+20.72
+],
+"images": [
+"g96_20230408_2b_n38030_01_0001.arch",
+"g96_20230408_2b_n38030_01_0002.arch",
+"g96_20230408_2b_n38030_01_0003.arch",
+"g96_20230408_2b_n38030_01_0004.arch"
+],
+"per_image": [
+-1.49,
+0.65,
+1.85,
+1.91
+],
+"best_width": 1.0,
+"sn_without_best": 0.39,
+"widths": [
+0.39,
+0.19,
+0.26,
+1.11,
+0.95,
+0.68,
+0.12
+],
+"controls": 1000,
+"controls_ge5": 1,
+"controls_as_high": 320,
+"control_max": 12.16,
+"pos_err": 1.28,
+"refs": [
+"20221102",
+"20221125",
+"20230210",
+"20230304"
+],
+"key": [
+2460042,
+"catalina_lemmon",
+"n38030"
+],
+"night": "2023-04-08",
+"G_exp": 22.41,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 2.52,
+"time_label": "right",
+"asteroids_found": "2 of 2",
+"date_corrected": false,
+"wrong_time": false,
+"in_sum": false,
+"why": [
+"c: star near",
+"a: below 5",
+"e: 0.4 without best"
+],
+"verdict": "not counted"
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 9,
+"utc": "2023-09-22 11:29:25.3",
+"jd_mid": 2460209.978766049,
+"sn": 5.16,
+"dE": 0.829,
+"dN": -0.258,
+"G": 21.81,
+"G_err": 0.21,
+"sn_exact": 4.71,
+"flux_exact": 1.0829800547529653,
+"err_exact": 0.2301427968930808,
+"static_sn": -2.39,
+"static_flux": -0.4383728077843386,
+"star_near": false,
+"noise_scale": 0.9,
+"zero": 0.12,
+"fwhm": 2.47,
+"m5_images": [
+21.28,
+21.31,
+21.33,
+21.08
+],
+"images": [
+"g96_20230922_2b_n38032_01_0001.arch",
+"g96_20230922_2b_n38032_01_0002.arch",
+"g96_20230922_2b_n38032_01_0003.arch",
+"g96_20230922_2b_n38032_01_0004.arch"
+],
+"per_image": [
+2.95,
+4.2,
+1.99,
+2.74
+],
+"best_width": 1.5,
+"sn_without_best": 4.87,
+"widths": [
+4.51,
+4.85,
+5.03,
+5.16,
+5.27,
+5.33,
+5.25
+],
+"controls": 1000,
+"controls_ge5": 7,
+"controls_as_high": 7,
+"control_max": 8.82,
+"pos_err": 0.31,
+"refs": [
+"20231021",
+"20231122",
+"20231203"
+],
+"key": [
+2460209,
+"catalina_lemmon",
+"n38032"
+],
+"night": "2023-09-22",
+"G_exp": 22.39,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 3.03,
+"time_label": "right",
+"asteroids_found": "3 of 4",
+"date_corrected": false,
+"wrong_time": false,
+"in_sum": true,
+"why": [],
+"verdict": "PASS"
 }
 ]
 }

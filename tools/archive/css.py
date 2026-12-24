@@ -72,11 +72,12 @@ def GA(r, d):
     for (a, b), v in _g.items():
         if np.hypot((a - r) * np.cos(np.radians(d)), b - d) < .03: return v
     _g[(r, d)] = v = gaia(round(r, 2), round(d, 2)); return v
+from css_dates import fix     # header dates that are one day off
 def listing(ra, de, a, b, src='catalina_lemmon', rad=.5):
     for k in range(5):
         try:
             z = requests.get('https://catch-api.astro.umd.edu/fixed', params=dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', sources=src, start_date=a, stop_date=b, radius=rad, intersection_type='ImageContainsArea'), timeout=90)
-            if z.ok: return [dict(jd_mid=(v['mjd_start'] + v['mjd_stop']) / 2 + 2400000.5, cutout=v['cutout_url'].split('?')[0], product=v['product_id']) for v in z.json()['data']]
+            if z.ok: return [dict(jd_mid=fix((v['mjd_start'] + v['mjd_stop']) / 2 + 2400000.5, v['product_id']), cutout=v['cutout_url'].split('?')[0], product=v['product_id']) for v in z.json()['data']]
         except (requests.RequestException, ValueError, KeyError): pass
         time.sleep(2 + 3 * k)
     return []

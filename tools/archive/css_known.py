@@ -34,10 +34,10 @@ if sys.argv[1] == 'run':
         try: D = get_('https://catch-api.astro.umd.edu/fixed', params=dict(ra=f'{c[0]:.5f}', dec=f'{c[1]:.5f}', sources='catalina_lemmon', start_date=Time(T[k], format='jd').iso[:16], stop_date=Time(T[k] + 8, format='jd').iso[:16], radius=round(float(w), 1)), timeout=90).json()['data']
         except Exception as e: print('list failed', e); continue
         for v in D: I[v['product_id']] = v
-    L = [dict(jd_mid=(v['mjd_start'] + v['mjd_stop']) / 2 + 2400000.5, cutout=v['cutout_url'].split('?')[0], product=v['product_id'], fov=v['fov']) for v in I.values()]; L.sort(key=lambda v: v['jd_mid']); P = hor(nm, [v['jd_mid'] for v in L]); L = [(v, p) for v, p in zip(L, P) if inside(v['fov'], p[0], p[1]) > 20]; N = {}
+    L = [dict(jd_mid=css.fix((v['mjd_start'] + v['mjd_stop']) / 2 + 2400000.5, v['product_id']), wrong=abs(css.fix((v['mjd_start'] + v['mjd_stop']) / 2 + 2400000.5, v['product_id']) - (v['mjd_start'] + v['mjd_stop']) / 2 - 2400000.5) > .5, cutout=v['cutout_url'].split('?')[0], product=v['product_id'], fov=v['fov']) for v in I.values()]; L.sort(key=lambda v: v['jd_mid']); P = hor(nm, [v['jd_mid'] for v in L]); L = [(v, p) for v, p in zip(L, P) if inside(v['fov'], p[0], p[1]) > 20]; N = {}
     for v, p in L: N.setdefault((int(v['jd_mid'] - .2), v['product'].split('_')[-3]), []).append((v, p))
     print(nm, 'images', len(L), 'nights/fields', len(N), 'V', P[0][2] if P else None, flush=True); out = []; wh = lambda J: (np.interp(J, T, E[:, 0], left=0, right=0), np.interp(J, T, E[:, 1], left=0, right=0))
     for (k, fd), X in list(sorted(N.items()))[:nmax]:
-        if len(X) < 3: continue
+        if len(X) < 3 or (os.environ.get('DEC') and not X[0][0]['wrong']): continue     # DEC=1: only nights with a corrected date
         t = time.time(); r = css.night([v for v, _ in X], [(p[0], p[1]) for _, p in X], wh); r['pos_err'] = r.get('pos_err'); r.update(object=nm, V=X[0][1][2], field=fd); out.append(r); print(Time(k + .7, format='jd').iso[:10], fd, 'V', X[0][1][2], {q: r.get(q) for q in ('state', 'n', 'nref', 'sn', 'sn_exact', 'dE', 'dN', 'G', 'static_sn', 'star_near', 'noise_scale', 'zero', 'fwhm', 'm5_images', 'per_image', 'best_width', 'controls', 'controls_ge5', 'control_max', 'pos_err', 'err_exact', 'flux_exact')}, round(time.time() - t), 's', flush=True)
-    json.dump(out, open(f'../../results/archive/css_known_{nm.replace(" ", "")}.json', 'w'), indent=0)
+    json.dump(out, open(f'../../results/archive/css_known_{"dates_" if os.environ.get("DEC") else ""}{nm.replace(" ", "")}.json', 'w'), indent=0)

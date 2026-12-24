@@ -5,11 +5,18 @@ for f in glob.glob(R + f'css_{nm}_*of*.json'):
     for d in json.load(open(f)):
         if d['state'] == 'ok' or tuple(d['key']) not in D: D[tuple(d['key'])] = d
 D = dict(D)
-O = {tuple(d['key']): d for f in glob.glob(R + f'cssok_{nm}_*.json') for d in json.load(open(f))}; T = []
+O = {}
+for f in glob.glob(R + f'cssok_{nm}_*.json') + glob.glob(R + 'cssok2_*.json'):
+    for d in json.load(open(f)):
+        if d['object'] == nm and (tuple(d['key']) not in O or O[tuple(d['key'])]['state'] != 'right'): O[tuple(d['key'])] = d
+T = []; LIST = {}
+for v in json.load(open(R + f'{nm}_catch.json'))['images']: LIST.setdefault((int(v['jd_mid'] - .2), v['source'], '' if v['source'] == 'spacewatch' else v['product'].split('_')[-3]), []).append(v)
 for k in sorted(D):
     d = D[k]; o = O.get(k); d['time_label'] = o['state'] if o else 'not checked'; d['asteroids_found'] = f"{o['found']} of {o['tried']}" if o else '-'; w = []
+    d['date_corrected'] = bool(k in LIST and 'jd_header' in LIST[k][0]); d['wrong_time'] = k not in LIST
     if d['state'] != 'ok': d['verdict'] = d['state']; T.append(d); continue
-    if d['time_label'] != 'right': w.append('f: time label ' + d['time_label'])
+    if d['wrong_time']: w.append('read at the wrong header time, empty control')
+    elif d['time_label'] != 'right': w.append('f: time label ' + d['time_label'])
     if d['star_near'] or abs(d['static_sn']) >= 3.5: w.append('c: ' + ('star near' if d['star_near'] else f"fixed light S/N {d['static_sn']:.1f}"))
     d['in_sum'] = not w
     if d['sn'] < 5: w.append('a: below 5')
@@ -23,7 +30,7 @@ def total(S, tag):
     if not F: return
     n = min(len(f) for f in F); F, E = np.array([f[:n] for f in F]), np.array([e[:n] for e in E]); w = np.where(np.isfinite(F), 1 / E ** 2, 0); F = np.nan_to_num(F); r = (F * w).sum(0) / w.sum(0); s = r * np.sqrt(w.sum(0)); ok = np.isfinite(s) & (w.sum(0) > .5 * w[:, 0].sum()); s = np.r_[s[0], s[1:][ok[1:]]]; n = len(s); chi = float(((F[:, 0] - r[0]) ** 2 * w[:, 0]).sum())
     q = dict(which=tag, nights=len(S), sn=round(float(s[0]), 2), expected_sn=round(float(np.sqrt(w[:, 0].sum())), 2), brightness_ratio=round(float(r[0]), 3), error=round(float(w[:, 0].sum() ** -.5), 3), chi2_between_nights=round(chi, 1), shifted_sets=n - 1, as_high=int((s[1:] >= s[0]).sum()), shifted_scatter=round(float(1.4826 * np.median(abs(s[1:] - np.median(s[1:])))), 2), shifted_mean=round(float(np.median(s[1:])), 2), shifted_max=round(float(s[1:].max()), 2), positive=int((F[:, 0] > 0).sum())); print(q); return q
-A = [d for d in T if d.get('in_sum')]; P = [d for d in A if d['verdict'] == 'PASS']; print(nm, 'nights', len(T), 'usable for the sum', len(A), 'pass', len(P)); Q = [total(A, 'all usable nights'), total([d for d in A if d['verdict'] != 'PASS'], 'usable nights that do not pass'), total([d for d in A if d['key'][1] == 'catalina_lemmon'], 'Mt Lemmon only'), total([d for d in T if d['state'] == 'ok' and not d.get('in_sum') and d['time_label'] == 'wrong' and not d['star_near'] and abs(d['static_sn']) < 3.5], 'nights with a wrong time label (should be empty)')]
+A = [d for d in T if d.get('in_sum')]; P = [d for d in A if d['verdict'] == 'PASS']; print(nm, 'nights', len(T), 'usable for the sum', len(A), 'pass', len(P)); Q = [total(A, 'all usable nights'), total([d for d in A if d['verdict'] != 'PASS'], 'usable nights that do not pass'), total([d for d in A if d['key'][1] == 'catalina_lemmon'], 'Mt Lemmon only'), total([d for d in T if d['state'] == 'ok' and d['wrong_time'] and not d['star_near'] and abs(d['static_sn']) < 3.5], 'nights read at the wrong header time (should be empty)'), total([d for d in A if d['date_corrected']], 'nights with a corrected date only')]
 for d in T:
     if d['state'] == 'ok': print(d['night'], d['key'][1][9:16] if 'cat' in d['key'][1] else 'spacew', 'n', d['n'], 'sn %.1f exp %.1f exact %.1f' % (d['sn'], d['sn_expected'], d['sn_exact']), 'dE %.2f dN %.2f +- %.2f' % (d['dE'], d['dN'], d['pos_err']), 'G %.2f exp %.2f' % (d['G'], d['G_exp']), 'ge5', d['controls_ge5'], 'label', d['time_label'], d['asteroids_found'], '|', d['verdict'], '; '.join(d['why']))
     else: print(d['night'], d['state'])

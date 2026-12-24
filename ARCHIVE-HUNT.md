@@ -1,6 +1,6 @@
 # Archive hunt: nights that show each object alone
 
-Session A, branch `archive-hunt`, 24 December 2026, written 16:49 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
+Session A, branch `archive-hunt`, 24 December 2026, written 17:02 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
 In `FINDINGS.md` on `main` these are A2 (S17 object), A3 (peak 4) and A1 (peak 3).
 All measurements and checks here were made by AI agents. No astronomer has reviewed them.
 
@@ -20,7 +20,11 @@ No image of peak 4 from a larger telescope was found in any archive that could b
 | Peak 3 | 11 DECam images and 6 nights | 19.7 / 34 | 45.69 | 0.164 | 27.88 | 42.2 au in 2020, 41.3 au now |
 
 ## Mt Lemmon, Bok and Spacewatch survey images (NASA Planetary Data System, CATCH service)
-**In progress at this hour.** The rule was pushed first (`RULES.txt`, 15:55 UTC), then tested on five known distant objects, then used. First nights of the S17 object: the summed light at the predicted places gives S/N 13.7 on 10 nights where 15.2 is expected. The full result follows in the next version of this page.
+**In progress; numbers of this hour.** The rule was pushed first (`RULES.txt`, 15:55 UTC), then tested on five known distant objects, then used.
+- **S17 object**: 14 usable nights so far. The light at the exact predicted places, added without any search, gives **S/N 15.6** where 17.6 is expected (0.89 ± 0.06 of the expected brightness). None of 649 shifted sets does as well (their highest: 5.2). Nights that pass alone so far: 2020-10-23 (S/N 6.9), 2020-11-11 (S/N 5.3), 2021-09-16 (S/N 5.3).
+- **Peak 4**: 8 usable nights so far. The light at the exact predicted places, added without any search, gives **S/N 9.5** where 8.9 is expected (1.06 ± 0.11 of the expected brightness). None of 670 shifted sets does as well (their highest: 4.0). Nights that pass alone so far: 2023-09-22 (S/N 5.2).
+
+**For the other sessions.** This archive is open without an account and gives S/N 3 to 7 per night at V 22 to 22.3, from November 2019 to 2026, over most of the sky north of the far south. `tools/archive/catch.py` makes the list, `css.py` measures. **Take care with the dates:** the header time of some months is wrong by exactly one day (December 2020 and 2024 too early; December 2021 to 2023, March 2020 and mid-March 2024 too late). The date in the file name is right. `css_dates.py` corrects it, and `css_ok.py` checks each night with known asteroids. This was found because four known objects were missing in December 2023; with the corrected date 528381 is back at S/N 5.0.
 
 ## The pages with all details
 - `results/followup/s0017_1_3_955_1606_single_nights.md`, `peak4_single_nights.md`, `peak3_single_nights.md` (same folder): image names, magnitudes, single images, failures, pictures.

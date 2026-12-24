@@ -6,14 +6,16 @@ for nm in sys.argv[2:]:
     for v in json.load(open(R + f'{nm}_catch.json'))['images']:
         if v['edge_arcsec'] > 12: G.setdefault((int(v['jd_mid'] - .2), v['source'], '' if v['source'] == 'spacewatch' else v['product'].split('_')[-3]), []).append(v)
     N += [(nm, k, sorted(L, key=lambda v: v['jd_mid'])) for k, L in sorted(G.items()) if len(L) >= 2]
+import os; FC = '/tmp/claude-0/s/710951617327/scratchpad/fov.json'; CA = json.load(open(FC)) if os.path.exists(FC) else {}
 def fov(x):
-    nm, k, L = x; a, b = L[0], L[-1]
+    nm, k, L = x; a, b = L[0], L[-1]; ja, jb = sorted((a.get('jd_header', a['jd_mid']), b.get('jd_header', b['jd_mid'])))
+    if a['product'] in CA and b['product'] in CA: return CA[a['product']], CA[b['product']]
     for q in range(6):
-        try: F = {v['product_id']: v['fov'] for v in requests.get('https://catch-api.astro.umd.edu/fixed', params=dict(ra=f"{a['ra']:.5f}", dec=f"{a['dec']:.5f}", sources=k[1], start_date=Time(a['jd_mid'] - .05, format='jd').iso[:16], stop_date=Time(b['jd_mid'] + .05, format='jd').iso[:16], radius=2), timeout=60).json()['data']}; return F[a['product']], F[b['product']]
+        try: F = {v['product_id']: v['fov'] for v in requests.get('https://catch-api.astro.umd.edu/fixed', params=dict(ra=f"{a['ra']:.5f}", dec=f"{a['dec']:.5f}", sources=k[1], start_date=Time(ja - .05, format='jd').iso[:16], stop_date=Time(jb + .05, format='jd').iso[:16], radius=3), timeout=60).json()['data']}; CA.update(F); return F[a['product']], F[b['product']]
         except Exception: time.sleep(2 + 2 * q)
     return None
 with ThreadPoolExecutor(3) as ex: FV = list(ex.map(fov, N))
-print(time.strftime('%H:%M:%S', time.gmtime()), 'nights', len(N), 'corners', sum(f is not None for f in FV), flush=True); E = []
+json.dump(CA, open(FC, 'w')); print(time.strftime('%H:%M:%S', time.gmtime()), 'nights', len(N), 'corners', sum(f is not None for f in FV), flush=True); E = []
 unp = lambda c: int(c) if c.isdigit() else ord(c) - 55 if c.isupper() else ord(c) - 61
 for l in gzip.open('/tmp/claude-0/s/710951617327/scratchpad/MPCORB.DAT.gz', 'rt', errors='replace'):
     if len(l) < 160 or not l[8:13].strip().replace('.', '').replace('-', '').isdigit() or l[5:7] != '  ': continue
