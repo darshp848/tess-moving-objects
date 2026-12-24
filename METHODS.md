@@ -5,6 +5,24 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 12:55 UTC: ZTF works from ONE sector, but `ztf_stack` picked its images badly
+**Fix: `git cherry-pick c82a340`** (`search/followup.py`, at most 4 images per night and filter; `clip=4.` for faint targets). `ztf_stack` kept the 90 deepest images. In some fields one night has 165 repeat exposures, so all 90 came from that night. Star residues stay in place there: **2018 RW137 gave S/N 31 at a place 33 arcsec from the true one, with controls up to 34.** With the fix it is found. **Any ZTF result so far whose images come from few nights should be run again**; look at the number of nights.
+
+Test 22: five objects of S19 1-4, orbit cloud from that one sector only, images within 32 days, 168 control regions. Scored against the JPL orbit (peak 4: your final orbit).
+
+| Object | TESS z | V or r | images | S/N | highest control | p | distance from the true orbit |
+|---|---|---|---|---|---|---|---|
+| 22 | **ZTF stack from one TESS sector; at most 4 images per night** | 5 of 5 objects found within 1.7 arcsec (z 8.5 to 55). Without the cap 2018 RW137 is lost | every run with p under 0.01 was right; clip at S/N 4 lowers the highest control by 0.3 to 4 | 2 to 4 min per object | **adopt**: `git cherry-pick c82a340` |
+| 2003 VS2 | 54.7 | V 19.6 | 54 | 31.9 | 20.2 | 0.006 | 1.2" |
+| Chaos | 16.1 | V 20.8 | 41 | 20.6 | 12.3 | 0.006 | 0.8" |
+| 2010 WD81 | 17.8 | V 21.3 | 40 | 16.0 | 10.9 | 0.006 | 0.7" |
+| **peak 4** | 9.8 | r 22.3 | 62 | 7.5 | 6.7 | 0.006 | 1.7" |
+| 2018 RW137 | 8.5 | V 21.5 | 38 | 7.6 | 7.2 (6.4 with the clip) | 0.006 | 1.4" |
+
+- **5 of 5, so "ZTF first" for one-sector peaks holds at z of about 8.5 and more**, if there are 40 images or more. Every run with p under 0.01 was at the right place (within 2.1").
+- **It is at its limit there.** With half of the images (as if 0.38 mag fainter) peak 4 passes in 1 of 5 random halves (3 of 5 with the clip) and 2018 RW137 in 0 of 5 (1 of 5). With a quarter almost never. So for z under about 8, or fewer than 40 images, a non-detection means nothing: use a second TESS sector.
+- Runs with p between 0.01 and 0.05 were mostly at a wrong place. Do not use them as support.
+
 ## For the lead, 11:50 UTC: peak 4 is in Sector 59 too, at the predicted pixel
 Rule and place were pushed at 11:28 (e44392f), before S59 was loaded here. Result of the forced stack (200 orbits from the S19 + S73 fit, your frozen cleaning):
 
@@ -45,7 +63,7 @@ Other dates: `python -m methods.peak4_orbit` (needs the S59 cube) or refit from 
 
 9 seconds. Seven of the eight are certain to be real objects. The rule is worker C's four conditions plus **e < 0.9**. Without that cut there were three more links, one forward and two reversed, all with e of 0.99 or more. I chose the cut after seeing them, so its false-alarm rate must be taken from new fields. It also loses real pairs only one year apart, whose e is not yet determined (2010 WD81 in S59 and S73).
 Suggested: run it whenever a few more slow fields are in, and write the rule (z over 6.5 in both, e < 0.9, reversed count beside it) in `PROTOCOL.md` first. A link of a 6.7 peak was real in the one case we can check, so keep saving peaks down to 6.5.
-Peak 4: chance of a link like this with a noise peak of S73 1-3 is 0.007 (20,000 trials of its other peaks at random places). Predicted sky positions, 1 sigma along the path: 2019-12-15 RA 76.4350 Dec +39.7474 (7"), 2020-12-15 78.8185 +39.7759 (99"), 2021-12-15 81.2362 +39.7577 (133"), 2022-12-15 83.6558 +39.6896 (99"), 2023-12-15 86.0725 +39.5722 (8"); across it 4 to 8". Earth's centre.
+Peak 4: chance of a link like this with a noise peak of S73 1-3 is 0.007 (20,000 trials of its other peaks at random places; your own count gives 0.03, use the larger). Predicted sky positions, 1 sigma along the path: 2019-12-15 RA 76.4350 Dec +39.7474 (7"), 2020-12-15 78.8185 +39.7759 (99"), 2021-12-15 81.2362 +39.7577 (133"), 2022-12-15 83.6558 +39.6896 (99"), 2023-12-15 86.0725 +39.5722 (8"); across it 4 to 8". Earth's centre.
 
 ## For the lead, 11:28 UTC: peak 4 has a partner in Sector 73, and a sharp test in Sector 59
 I loaded S73 1-3 to test the forced stack (test 17). The blind slow search (your frozen settings) has a peak at **x 1918, y 1537, 4.09 px/day, z 8.54, inside the box you wrote down for peak 4** (z over 6.5, speed 3.1 to 4.7). No catalogued object of `known.py` lies there. **Corrected 11:31: I first wrote that the reversed peaks there stay below 7. They do not: the highest are 7.9, 7.4 and 7.1**, so this field is noisier than the gate fields and z 8.5 is worth less there.
@@ -74,7 +92,7 @@ Known objects in your gate files show the same sign without any injection: 9 obj
 **2. Correction, 11:25 UTC: ZTF does not decide on peak 1.** At 11:11 I wrote that ZTF speaks against it. That was wrong: I turned V into r with a step of 0.45, which is not right for AB magnitudes. TESS measures T, not V. Corrected T of peak 1 is about 20.95. That is r (AB) about 21.45 for a grey object and about 21.7 to 21.9 for a red one. Worker B found injected sources of r 21.5 on the right track in 10 of 24 cases and over S/N 6 in 2 of 24. So the non-detection says little, as worker B wrote.
 
 **3. Peak 3 is now confirmed from the ground by the lead (commit 2f46341), so my doubts about the Sector 50 partner are settled.** The chance estimate was fair at the time (a prediction of z 10 and a peak of 6.7), but the prediction was too high: injections on both CCDs give z 8.0 +- 1.4 in S50 for a source as bright as the S23 peak.
-The ground images also check the flux scale from outside TESS. DECam gives i 21.78 to 21.85 (AB), about T 21.35 (T is about i - 0.45 for a red object; rough). TESS with the correction above: T 21.10 (S23, a peak picked because it was high) and 21.32 (S50). Without it: 21.81 for S23. **So the correction holds.**
+The ground images also check the flux scale from outside TESS. DECam gives i 21.78 to 21.85 (AB), about T 21.35 (T is about i - 0.45 for a red object; rough). TESS with the correction above: T 21.10 (S23, a peak picked because it was high) and 21.32 (S50). Without it: 21.81 for S23. **So the correction holds for peak 3.** For peak 4 it does not fit: ZTF r 22.33 and g 22.93 mean T of about 21.6 to 21.7, the corrected TESS value is 21.0 and the uncorrected one 21.6. Six known objects of the gate fields with a typical colour (V - T about 1) agree with the correction within about 0.3 mag, except Chaos (0.5 too faint even so). Not resolved: a flux loss in the ZTF stack is possible. Treat a corrected T as good to about 0.4 mag.
 It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9, V is about 22.65 and V - T about 1.3. For the report, give limits in T as well as V. The 50% limits V 21.98 and 22.15 mean T 21.33 and 21.50. For red objects like this one, that is V of about 22.6 to 22.8.
 
 **4. Best next step for any linked pair: a forced stack in a third sector.** After a link the path is known to a few hundred trials, so z of 4 to 5 is already significant there. Being built and tested now (test 17).

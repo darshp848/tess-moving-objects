@@ -24,9 +24,16 @@ def truth(name, mjd):
 def images(name, C, days=32, INN=140):
     """Matched-filter images around the middle of the cloud, unclipped, with the same acceptance as followup.ztf_stack."""
     import ztf_stack as Z
-    p = W / f'{name}_img.pkl'
+    p = W / f"{name}_img{os.environ.get('PERNIGHT', '')}.pkl"
     if p.exists(): return pickle.load(open(p, 'rb'))
-    rows, bad = f.ztf_list(C, days); rows = sorted(sorted(rows, key=lambda r: -r['maglim'])[:90], key=lambda r: r['mjd']); z = []
+    rows, bad = f.ztf_list(C, days); 
+    if os.environ.get('PERNIGHT'):          # at most this many per night and filter, the deepest first
+        k = {}; q = []
+        for r in sorted(rows, key=lambda r: -r['maglim']):
+            n = (int(r['mjd']), r['filt']); k[n] = k.get(n, 0) + 1
+            if k[n] <= int(os.environ['PERNIGHT']): q.append(r)
+        rows = q
+    rows = sorted(sorted(rows, key=lambda r: -r['maglim'])[:90], key=lambda r: r['mjd']); z = []
     for r in rows: t = r['mjd'] + r['exptime'] / 2 / 86400; ra, de, _, _ = C.middle(t, 'ztf'); E, N = f.offsets(C.at(t, 'ztf'), ra, de); z.append(dict(r, t=t, ra=ra, dec=de, E=E, N=N))
     pad = int(max(np.abs(np.r_[r['E'], r['N']]).max() for r in z)) + 3; print(name, 'images listed', len(rows), 'no answer', bad, 'cloud half-width', pad, 'arcsec', flush=True)
     if pad > 300: raise SystemExit('region too large')
@@ -64,4 +71,4 @@ if __name__ == '__main__':
         out[lab] = run(ok, psi, phi, pad, al, clip, tru); print(name, lab, 'all', out[lab], f'{time.time()-t0:.0f} s', flush=True)
         for fr in (2, 4):
             q = [run(ok, psi, phi, pad, np.sort(np.random.default_rng(10 * fr + i).permutation(len(ok))[:len(ok) // fr]), clip, tru) for i in range(5)]; out[f'{lab}{fr}'] = q; print(name, lab, f'1/{fr}', 'S/N', [v['sn'] for v in q], 'max control', [v['ctrl_max'] for v in q], 'p', [v['p'] for v in q], 'miss', [v['miss'] for v in q], flush=True)
-    json.dump(out, open(W / f'{name}.json', 'w'))
+    json.dump(out, open(W / f"{name}{os.environ.get('PERNIGHT', '')}.json", 'w'))
