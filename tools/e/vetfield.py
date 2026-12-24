@@ -30,7 +30,7 @@ for mode,sfx,win in (('fast','','3.5'),('slow','_slow','9')):
                 for dx in (-45,0,45):
                     for dy in (-45,0,45):
                         if 0<=X+dx<2048 and 0<=Y+dy<2048: tl.add((int(Y+dy)//128*128,int(X+dx)//128*128))
-    run(['clean.py',W],TILES=';'.join(f'{a}_{b}' for a,b in sorted(tl)),WIN=win,WORKERS='1')
+    run(['clean.py',W],TILES=';'.join(f'{a}_{b}' for a,b in sorted(tl)),WIN=win,WORKERS='1',MINFREE='4')
     for i,(k,h) in enumerate(P):
         o=R/f'results/part-{part}/evet_{n}_{mode}_{k}_{h["x"]:.0f}_{h["y"]:.0f}'
         try: run(['check.py',W,o,'--track',h['x'],h['y'],j['tref'],h['vx'],h['vy'],'--box','5','--drate','.3'])

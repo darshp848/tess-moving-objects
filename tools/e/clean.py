@@ -107,14 +107,16 @@ def project(k):
     d=np.minimum(d,30); n=np.where(d>1e-3,n,0)
     out=np.memmap(DIR+f'/nd{TAG}.i2','i2','r+',shape=(2,NT,NG,NG)); out[0,k]=np.clip(np.rint(n*SN),-32000,32000).reshape(NG,NG); out[1,k]=np.rint(d*SD).reshape(NG,NG); return k
 if __name__=='__main__':
+    def free(): return int([l for l in open('/proc/meminfo') if l.startswith('MemAvailable')][0].split()[1])/1e6
+    while free()<float(os.environ.get('MINFREE','0')): time.sleep(5)   # wait until other work leaves enough memory (GB)
     t0=time.time(); w,g=grid()
     p=DIR+'/ref.npz'
     if os.path.exists(p): z=np.load(p); REF=z['REF'];BAD=z['BAD']
     else:
-        idx=np.linspace(0,NT-1,61).astype(int); REF=np.nanmedian(np.array([raw[i] for i in idx]),0); 
+        idx=np.linspace(0,NT-1,61).astype(int); REF=np.concatenate([np.nanmedian(np.array([raw[i,y:y+128] for i in idx]),0) for y in range(0,NY,128)]).astype('f4'); 
         BAD=~np.isfinite(REF)|(REF>np.nanpercentile(REF,85)); np.savez(p,REF=REF,BAD=BAD)
     print('reference',round(time.time()-t0),flush=True)
-    with ProcessPoolExecutor(4) as ex: BG=np.array(list(ex.map(bkg,range(NT),chunksize=8)))
+    with ProcessPoolExecutor(int(os.environ.get('WORKERS','4'))) as ex: BG=np.array(list(ex.map(bkg,range(NT),chunksize=8)))
     lev=np.median(BG,(1,2)); print('background',round(time.time()-t0),'range',lev.min(),lev.max(),flush=True)
     np.savetxt(DIR+'/bg.txt',np.c_[T,lev])
     RES=os.environ.get('RESUME')=='1'   # star subtraction already finished, only project
@@ -132,7 +134,7 @@ if __name__=='__main__':
     B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=(B[::40,max(ROWS[0],0)//128*128:ROWS[1]] if TILES is None else np.stack([B[::40,y:y+128,x:x+128] for y,x in TILES])).astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
     print('project; one-bin noise of a point source (e-/s)',1/np.sqrt(DREF),flush=True)
     with open(DIR+f'/nd{TAG}.i2','wb') as f: f.truncate(2*2*NT*NG*NG)
-    with ProcessPoolExecutor(4) as ex: list(ex.map(project,range(NT),chunksize=8))
+    with ProcessPoolExecutor(min(4,2*int(os.environ.get('WORKERS','4')))) as ex: list(ex.map(project,range(NT),chunksize=8))
     json.dump(dict(NG=NG,SN=SN,SD=SD,DREF=DREF),open(DIR+f'/proj{TAG}.json','w'))
     for n in ('fw','ww'): os.remove(DIR+f'/{n}{TAG}.f2')
     print('done',round(time.time()-t0),flush=True)

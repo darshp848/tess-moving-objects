@@ -5,10 +5,12 @@ sys.path.insert(0, '/root/work/fu13/b/tools/b'); import archives as A
 from astropy.io import fits; from astropy.wcs import WCS; from scipy.ndimage import gaussian_filter, maximum_filter; warnings.filterwarnings('ignore')
 D = '/root/work/fu13/img/'
 def lst(ra, de):
+    """{exposure: (layer, ccd, band)} of the CCDs whose image holds the place. A layer that fails is reported, not hidden."""
     o = {}
     for y in ('ls-dr11', 'ls-dr10'):
-        s = A.get('https://www.legacysurvey.org/viewer/exposures/', dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', layer=y)).text
-        for c, i, b in re.findall(r'/viewer/ccd/%s/(decam-\d+-\w+)\.xhtml[^>]*>decam (\w+) .*?(c4d_\d{6}_\d{6})' % y, s) and [(m[0], m[2], m[1]) for m in re.findall(r'/viewer/ccd/%s/(decam-\d+-\w+)\.xhtml[^>]*>decam (\w+) .*?(c4d_\d{6}_\d{6})' % y, s)]: o.setdefault(i, (y, c, b))
+        try: s = A.get('https://www.legacysurvey.org/viewer/exposures/', dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', layer=y)).text
+        except Exception as e: print('   LIST FAILED', y, str(e)[-40:]); continue
+        for c, b, i in re.findall(r'/viewer/ccd/%s/(decam-\d+-\w+)\.xhtml[^>]*>decam (\w+) .*?(c4d_\d{6}_\d{6})' % y, s): o.setdefault(i, (y, c, b))
     return o
 def ccd(y, c, kind='image-data'):
     f = D + f'{y}_{c}.fits'

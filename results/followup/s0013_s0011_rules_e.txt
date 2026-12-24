@@ -45,3 +45,4 @@ RULE for p1 images NOT used in the fit, fixed before their pixels were looked at
  2018-07-13 03:59 g  290.02204 -38.82768  92 x 2.4, and 04:13 r  290.02173 -38.82772 92 x 2.4 (same offset needed in both)
  Expected z 21.4, i 21.6, r 21.8, g 22.3 (0.3 mag either way). Pass = S/N >= 5 inside the 95% ellipse (chi2 < 5.99, 0.2 arcsec added), S/N < 3.5 there on other nights, star-like, one orbit for all (chi2 p > 0.01). Order: August, then October with a refit, then 2018 with a refit. 50 shifted places as control.
 Thu Dec 24 12:31:15 UTC 2026 result: 2019-08-20 z: a fixed star lies 0.8 arcsec from the predicted place (S/N 39 in this image, 32 at most on other nights). Not usable. Next: 2019-10-05 i, place as above.
+Thu Dec 24 12:32:55 UTC 2026 result: 2019-10-05 i PASS: star-like source S/N 16 (fit 12), 1.5 E 2.2 N arcsec from the place (chi2 1.0), 0.4 at most there on 11 other images, 0 of 50 shifted places pass. Refit with it, then 2018.
