@@ -34,3 +34,8 @@ Pass: listed fraction (cuts, z >= 7.5) for one-opposition orbits is under half o
 Objects: known objects with well-fixed orbits (two or more oppositions, U of 2 or less) whose blind peaks (cuts, z >= 7.5) are in two or more sectors in the saved records. For each, fit an orbit to the two TESS peaks alone with the project's own link tool, predict the sky place 1, 3 and 7 years after the later sector, and compare with JPL Horizons. Offset divided by the formal error gives one number per object and time.
 Scale factor k: fitted on every second object (alphabetical), so that 68% of its offsets lie within k times the formal error.
 Pass: on the other half, 55 to 80% of offsets lie within k times the formal error. Fewer than 6 objects in the test half: no test.
+
+## Result of the second chip and of the ecliptic test, 18:13 UTC
+S44 1-1: fast 54 of 84 listed (64%), reversed 4; slow 6 of 6, reversed 0. Pooled with S44 1-3: fast 54 of 84, **failed** both parts of the line; slow 9 of 9 listed, reversed 0 on both chips, **passed**.
+The fast objects of S44 1-1 lie at 4.6 to 5.7 au from the Sun (149 of 150 to V 22 in that range): Jupiter Trojans.
+Run with `run_fast_match.py` for this chip (same matching rule; pictures for the first six peaks only).
