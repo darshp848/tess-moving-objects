@@ -1,6 +1,6 @@
 # Safeguards that the search had left out
 
-Branch `safeguards`, 24 December 2026, 18:06 UTC. **Interim version: parts 1, 3 and 4 are done; of part 2, A3, A10, A11 and A13 are still running.** Made by one Claude Opus session with Opus subagents; Fable subagents took a second look at parts 1 and 3 and at A8 and A14. No astronomer has checked it. Nothing was sent to anyone. Rules, pushed before the counts and pixels, with every later change dated: `safeguards/RULES.md` and the files `RULES-ADDED.md`.
+Branch `safeguards`, 24 December 2026, 18:39 UTC. **All parts are done except A10 in part 2, which is still being measured.** Made by one Claude Opus session with Opus subagents; Fable subagents took a second look at parts 1 and 3 and at A8 and A14. No astronomer has checked it. Nothing was sent to anyone. Rules, pushed before the counts and pixels, with every later change dated: `safeguards/RULES.md` and the files `RULES-ADDED.md`.
 
 The closest published search (Han et al. 2026, arXiv 2611.18452) guards itself against false objects in three ways that this run had left out or done loosely. They were added here for the objects named in the task.
 
@@ -16,10 +16,13 @@ The closest published search (Han et al. 2026, arXiv 2611.18452) guards itself a
 | A18 | copies in the camera, S28 and S68 | no copy found, no flag | the strength argument may be used. Still a linked candidate | repeats at one row in S68 (one chip searched); ground |
 | A14 | copies in the camera, S20 and S47 | no copy found; brief flags in S20 (two asteroids, 13 and 20 h), flux the same without them | no change | output-edge test |
 | A15 | copies in the camera, S20, S60, S47 | no copy found; a brief flag in S47 (Moon, 1 h) | no change. Its own flux is the weakest here (S/N 6.4 to 8.0 with simpler cleaning) | repeats at one row in S60; ground |
-| A21 | one night out | three later sums of S/N 9 to 18 all stay over 8 | keeps "confirmed by stacked images" | its known-object check is still open |
+| A21 | one night out | three later sums: 9.6, 12.9, 18.6 fall to 8.6, 11.7, 18.1. All hold | keeps "confirmed by stacked images" | its known-object check is still open |
 | A14 | one night out | five later sums hold (lowest 10.8 to 20.3); the first one (8.8) falls to 7.7 | keeps "confirmed by stacked images". The weak first sum gave the orbit for the next ones | |
-| A22 | one night out | days 16 to 32: 10.5, falls to 9.5, holds. Days 32 to 50: 8.8, falls to 7.94, weak by the rule | stays a linked candidate, with one sum that holds | second sector |
-| A3, A10, A11, A13 | one night out | running | | |
+| A3 | one night out | later images at the place of an orbit fitted before: 25.0, falls to 24.5. Holds. Four of five seasons hold alone; 2025-26 does not (7.2, 6.7) | keeps "confirmed by stacked images" | older ZTF, Pan-STARRS and LCO sums |
+| A11 | one night out | four later sums: 10.7, 18.0, 19.2, 13.8 fall to 9.7, 17.1, 18.7, 12.9. All hold | no change | |
+| A13 | one night out | two later sums: 10.1 and 19.0 fall to 9.2 and 18.3. Both hold | no change; its case rests on single images | the failed season of 2021-22 |
+| A22 | one night out | days 16 to 32: 10.5, falls to 9.5, holds. Days 32 to 50: 8.8 (published 7.9, so not the same within 10%), falls to 7.94, weak by the rule | stays a linked candidate, with one sum that holds | second sector |
+| A10 | one night out | running | | |
 | A9, A14 to A17, A19, A24 | two real objects by chance | under 0.03 expected | no change. For the weak ones false peaks are the main worry, not this | |
 | A1 | larger errors for tree rings and chip edges | orbit moves by less than 0.2 of its old error; errors grow by 9 to 27% | no change; quote the larger errors | true size of both effects on these chips |
 
