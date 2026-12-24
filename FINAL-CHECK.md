@@ -30,6 +30,8 @@ Also: `results/OBJECTS.md`, which the report sends the reader to, still says A14
 | 5 | "(2025 GE), a Centaur at 19.7 au" | 19.7 au is its closest approach to the Sun, not where it "is". | "whose closest approach to the Sun is 19.7 au". | JPL: q 19.7, a 21.9 |
 | 6 | "@@DEEPN@@" | Not filled. | | |
 
+**Update 17:30 UTC, `GAIA-REPORT.md` at `ab89d50` (17:21):** row 1 is fixed (92%, fewer than 3.3). Row 2 is largely answered (no control link passes even at the first limit of 20); that first limit was itself set on some of these windows, so "not fully blind" still holds, but it is a small point. Rows 3 (densest fields not named in the Answer), 4, 5 and 6 are open. New numbers in that version (492 Trojans, 39 distant; 534 in all) add up.
+
 ## C. Checked and fine
 - TESS report: z limit 7.5 set before the survey; reversed counts not fair at 14 pixels/day and more, 1.2 false per field (the review session's figure, not re-run by me); "31 more ... found by others" matches `OBJECTS.md`; MIT's 572 fields and speeds; "no published wide search that says how complete it is at 6 to 18"; 11 positions sent, nothing else.
 - TESS report depth: V 22.0 to 22.15 fast and 21.6 to 21.8 slow match the injection files; Milky Way field 21.2 and 20.6 match; field median 22.06 and 21.7 match `depth_by_field_summary.json`.
