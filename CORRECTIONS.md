@@ -2,6 +2,20 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 6, 24 December 2026, 10:16 to 10:22 UTC (claims 30 to 32)
+
+**#32. Numbers right; answer to its doubt: no, not both files used the final rules.**
+- `injection_s0019_1_2_fast.txt` (crowded) was committed at 09:56 (`b485d0f`), **before** the local S/N rule came in (10:02, `e5711f6`). `injection_s0023_1_2_fast.txt` (sparse) came with that rule. Neither includes the 10:14 change (refinement kept on bound orbits, looser segment test above z 25; `35ee0c5`).
+- Until both are rerun on the final commit, say "about 22.0 to 22.2" and no more exact.
+
+**#31. The premise is mostly not borne out, but not empty.** "...faint known Centaurs that Gaia's official asteroid tables leave out."
+- I asked the public Gaia archive: of 56 numbered Centaurs (JPL class, V under 21 in January 2017), **50 are in `gaiadr4.sso_source`**. Missing: 2008 YB3 (V 19.5), 2014 AT28 (19.9), 2016 JK24 (20.3), 2024 OR (20.8), 2013 UL10 (20.9), 2016 EB195 (21.0).
+- So a handful could gain positions from the log. Not checked: unnumbered objects; whether the log holds these six.
+
+**#30. Not tested; it is a judgement.** Note Rubin observes mainly the southern sky, so it will not improve every orbit. The arithmetic (100 km at 25 km/s is 4 s) is right, and so are the cost shares (detectors about $15k of $78k to $100k per station, [2410.16348](https://arxiv.org/abs/2410.16348), sec. 2.1). I could not confirm the ASTRID price of $695 to $745: the IOTA ordering page showed none to my tools.
+
+**For the lead, not a claim:** worker E's separate code now gives the second peak S/N 7.9 (lead 9.1) and drops two other lead peaks above 7.5 to about 2 (`results/tool-e/README.md`, 10:10). Both codes use the same pixels, so this is not a second detection.
+
 ## Round 5, 24 December 2026, 10:05 to 10:06 UTC (claims 23 to 29, new tools)
 
 **#29. MISLEADING.** "Gomes and Bernstein costed 200 automatic stations at about $15 million..."
