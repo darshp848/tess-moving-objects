@@ -21,7 +21,7 @@ Errors are formal. Barycentric ICRF state (au, au/day): -36.983528, -12.236419, 
 Prediction, geocentre to about 1": 2026-12-24.2 UTC RA 208.3740, Dec +17.7582 (1 sigma 0.9" x 0.5"). 2027-01-15.3 RA 208.6094, Dec +17.9197.
 
 ## Positions
-Mid-exposure UTC, ICRS degrees. DECam positions are tied to the Legacy Surveys star catalog, magnitudes (AB) too. The error is one sigma per axis, used in the fit.
+ICRS degrees. **The DECam times in this table are exposure ends, 23 to 98 s late (found by the reviewer). Use `peak3_astrometry_v2.json`, which has the middle of each exposure and the 2024 image.** DECam positions are tied to the Legacy Surveys star catalog, magnitudes (AB) too. The error is one sigma per axis, used in the fit.
 
 | Image | UTC | RA | Dec | Error (") | Mag |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Mid-exposure UTC, ICRS degrees. DECam positions are tied to the Legacy Surveys s
 | CFHT u stack, 2496200 to 2496203 | 2020-06-21T06:55:41 | 197.300249 | 23.097351 | 0.25 | 25.3 |
 | CFHT u stack, 2500352 to 2500361 | 2020-07-13T06:26:34 | 197.308150 | 22.836827 | 0.25 | 25.4 |
 
-Times come from the CADC image list (start plus half the exposure). They were not checked against the DECam shutter times. An error of 10 s would shift a position by less than 0.01". Pictures: `peak3_decam.png`.
+Times came from the CADC SSOIS list, which already gives the middle of the exposure; half the exposure was added by mistake. With the right times the orbit changes by less than its errors. Pictures: `peak3_decam.png`.
 
 ## How it was found, in order
 1. Sector 23 peak, z 10.2. The orbit from that sector alone put the object on S50 cam1 ccd2 only.
