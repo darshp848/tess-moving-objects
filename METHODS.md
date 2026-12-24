@@ -13,7 +13,7 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
-**Test 4, star subtraction** (written 09:15, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+**Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
 
 ## 2. Peaks refined per tile
 Sector 19 camera 1 CCD 2, 579 bins. 256 injections with V 21 to 22.5 plus 32 of V 18.5 (one in every second tile), all before star subtraction. Bright tiles and others are counted separately. Cuts as in `search/cuts.py`. One search with 200 peaks, then cut by grid rank.

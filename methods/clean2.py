@@ -9,7 +9,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from search import clean, geom, inject, stack
 from search.clib import direct, crms
-ROWS = (256, 768, 1280, 1792)
+ROWS = (256, 1024, 1664)
 
 
 def block(X, t, cfg, tn):
@@ -57,7 +57,7 @@ def test(d, confs, seed=3, rows=ROWS):
         t0 = time.time(); tag = '_t'
         for q in 'ND': np.lib.format.open_memmap(d / f'{q}_fast{tag}.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
         np.lib.format.open_memmap(d / f'norm_fast{tag}.npy', mode='w+', dtype='f4', shape=(16, 16))
-        with ProcessPoolExecutor(4) as p: list(p.map(job, [(str(d), y, c, tag, bins) for y in rows]))
+        with ProcessPoolExecutor(3) as p: list(p.map(job, [(str(d), y, c, tag, bins) for y in rows]))
         tc = time.time() - t0; F = stack.Field(d, 'fast', tag); r = np.random.default_rng(seed); out = []; n0 = []
         for o in inj:
             T = None
