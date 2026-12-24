@@ -10,7 +10,7 @@ for f in glob.glob(R + f'css_{nm}_*of*.json'):     # fix the measured places bef
     json.dump(D, open(f, 'w'), indent=0)
 P = {tuple(d['key']): d['place_radec'] for f in glob.glob(R + f'css_{nm}_*of*.json') for d in json.load(open(f)) if d['state'] == 'ok'}; obs = []
 for d in json.load(open(R + f'{nm}_css.json'))['nights']:
-    if d['state'] == 'ok' and d.get('in_sum') and not d['wrong_time'] and d['sn'] >= 3.5 and d['night'] < cut: a, b = P[tuple(d['key'])]; e = float(np.hypot(d['pos_err'], .2)); obs.append(dict(jd=d['jd_mid'], ra=a + d['dE'] / 3600 / np.cos(np.radians(b)), dec=b + d['dN'] / 3600, se=e, sn=e, site=SITE[d['key'][1]], tag=d['night']))
+    if d['state'] == 'ok' and d.get('in_sum') and not d['wrong_time'] and d['sn'] >= 3.5 and d['night'] < cut and f"{d['night']}:{d['n']}" != os.environ.get('SKIP', ''): a, b = P[tuple(d['key'])]; e = float(np.hypot(d['pos_err'], .2)); obs.append(dict(jd=d['jd_mid'], ra=a + d['dE'] / 3600 / np.cos(np.radians(b)), dec=b + d['dN'] / 3600, se=e, sn=e, site=SITE[d['key'][1]], tag=d['night']))
 n = len(obs)
 for t in Z: j = Time(t).jd; a, b = at(F0, j); obs.append(dict(jd=j, ra=a, dec=b, se=.25, sn=.25, site='G96', tag='ZTF ' + t))
 s = np.array(z0['state']); S0, C, c2, r = fit.fit(s, o['epoch'], obs, prior=(s, np.diag(1 / np.array([.02] * 3 + [2e-5] * 3) ** 2))); e = eph.elements(S0, o['epoch']); E = [eph.elements(x, o['epoch']) for x in fit.draw(S0, C, 300)]

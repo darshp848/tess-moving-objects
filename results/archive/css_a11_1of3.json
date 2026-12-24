@@ -1294,7 +1294,11 @@
 "G_exp": 22.19,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 5.15
+"sn_expected": 5.15,
+"place_radec": [
+49.68862246018135,
+34.91841319002203
+]
 },
 {
 "state": "ok",
@@ -1366,7 +1370,11 @@
 "G_exp": 22.17,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 4.33
+"sn_expected": 4.33,
+"place_radec": [
+49.44492289414213,
+35.005915914956894
+]
 },
 {
 "state": "ok",
@@ -1438,7 +1446,11 @@
 "G_exp": 22.16,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 2.52
+"sn_expected": 2.52,
+"place_radec": [
+49.11003857381268,
+35.01347073950485
+]
 },
 {
 "state": "ok",
@@ -1510,7 +1522,11 @@
 "G_exp": 22.15,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 2.09
+"sn_expected": 2.09,
+"place_radec": [
+48.337058598180555,
+34.895967629518005
+]
 },
 {
 "state": "ok",
@@ -1577,7 +1593,11 @@
 "G_exp": 22.19,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 4.96
+"sn_expected": 4.96,
+"place_radec": [
+47.011872173119265,
+34.2379702724152
+]
 },
 {
 "state": "ok",
@@ -1648,7 +1668,11 @@
 "G_exp": 22.17,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 2.74
+"sn_expected": 2.74,
+"place_radec": [
+51.87037222650665,
+35.3309160843238
+]
 },
 {
 "state": "ok",
@@ -1720,7 +1744,11 @@
 "G_exp": 22.15,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 2.67
+"sn_expected": 2.67,
+"place_radec": [
+51.3800621817187,
+35.32411759992333
+]
 },
 {
 "state": "ok",
@@ -1791,6 +1819,10 @@
 "G_exp": 22.19,
 "exp": 30.0,
 "n_listed": 4,
-"sn_expected": 1.73
+"sn_expected": 1.73,
+"place_radec": [
+49.431196477296325,
+34.54141063630731
+]
 }
 ]

@@ -3,10 +3,12 @@
   "The 11 nights of 2024 to 2026, at places from an orbit that holds none of them: S/N 15.8 where 13.0 is expected, positive on 11 of 11. The 20 nights from 2023 on, each at places made from earlier nights only: 21.1 (18.1 expected), 20 of 20. Both without the two-image set named below.",
   "**One set is too bright and is not trusted:** 2025-10-01, field with two images, S/N 7.8 where 2.0 is expected, peak 1.5\" south. No rule excludes it, so it is in the sum above. Without it: 41 nights, S/N 30.1 (26.0 expected), 1.16 of the expected light.",
   "**Independent check** (an agent with its own code, a rule written before its pixels, and nights chosen without knowing these results; `results/archive/check_css/ROUND3.md`): S/N 12.3 from 6 nights (11.0 expected), positive on 6 of 6, none of 20,000 shifted sets as high (highest 9.3). Four single nights reach 5 there (2020-08-28, 2022-01-04, 2023-12-13, 2024-10-26). The motion inside a night is not shown (1.8 sigma). It reached 7 of 16 planned nights; four have a bright star at the place, five were stopped by the clock and by server errors.",
-  "**The start orbit drifted, and the later nights follow the corrected one.** The offset to the east grew from 0.2\" in 2021 to 0.8\" at the end of 2022. The orbit fitted to the nights up to 2022 was pushed before the nights of 2023 were read, and the orbit fitted up to 2023 before those of 2024 to 2026. So the place that `survey-e` predicts for January 2026 is about 3.5\" too far west.",
+  "**The start orbit drifted, and the later nights follow the corrected one.** The offset to the east grew from 0.2\" in 2021 to 0.8\" at the end of 2022. The orbit fitted to the nights up to 2022 was pushed before the nights of 2023 were read, and the orbit fitted up to 2023 before those of 2024 to 2026. So the place that `survey-e` predicts is about 3.9\" too far west in January 2026 and 5.7\" in January 2027.",
   "Bok 2.3 m telescope, 23 January 2025, four images of 30 s through thin cloud: S/N 7.0, G 21.8, 0.09\" east and 0.25\" north of the place predicted from the nights up to 2023; single images 4.3, 0.7, 5.1, 4.2. **Not counted:** the peak had been seen in a wide look before this place was made, 15 of 1000 empty places do as well, and no other Bok night shows whether fixed light is there (the Pan-STARRS catalogue lists nothing within 4\").",
   "Two nights come from the 1.0 m telescope I52 (2021-12-01 and 2021-12-12). Their list time was one day late. At the right date they give S/N 3.8 and 4.4.",
-  "Not finished: 2026-02-13 was not read. 2025-11-11 gave a program error (a star of G 13 at the place)."
+  "**Orbit from all of it** (`results/archive/a11_orbit_all.json`: 32 Mt Lemmon nights with S/N 3.5 or more, without the untrusted set, and three places of the ZTF orbit): a 54.334 \u00b1 0.008 au, e 0.3551, tilt 16.885 deg, closest 35.040 au; chi2 60.1 for 70 numbers. The three clear Bok images, not in the fit, lie within 0.5\" of it.",
+  "**Where to point:** `results/archive/a11_finding_2027.csv`. On 1 January 2027, 0 h UTC: RA 03:28:42.7, Dec +35:08:08, r about 22.2, error 0.4\" x 0.2\", 136 deg from the Sun.",
+  "2025-11-11 gave a program error (a star of G 13 at the place). 2026-02-13 was read at 18:40 UTC and shows nothing: the stars are 7.5\" wide."
  ],
  "a13": [
   "Bok 2.3 m telescope, 24 February 2025: the place falls in the gap between the detectors. No data.",
@@ -15,7 +17,8 @@
  "a5": [
   "The nights to March 2021 were read at the places of the ZTF orbit. For the later nights the orbit was fitted to five DECam places of 2015 to 2023 (branch `fable-followup`) and three places of the ZTF orbit, without any Mt Lemmon night, and pushed first.",
   "The 19 counted nights from November 2021 on, read at those places: S/N 17.4 where 17.2 is expected, positive on 19 of 19; highest shifted set 3.0 without places on bright sources.",
-  "**Not finished:** the nights were read in the order of their dates and the reading was stopped by the clock. 18 nights, nearly all from December 2024 to April 2026, were not read."
+  "**Not finished:** the nights were read in the order of their dates and the reading was stopped by the clock. 18 nights, nearly all from December 2024 to April 2026, were not read.",
+  "Where to point: `results/archive/a5_finding_2027.csv`, error about 1.2\" x 0.4\"."
  ],
  "a21": [
   "**Undecided.** Two of the three nights have a star at the place. The start orbit may be off by more than the search radius after 2021."
