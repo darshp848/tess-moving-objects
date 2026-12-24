@@ -8,6 +8,13 @@
 
 **Note 20:07 UTC.** `FINDINGS.md` (19:52) is newer than the report and says so. Where they differ it is because of later checks, for example A11 now has 19 nights (report: 16), and more sessions have looked at A16's two deciding nights. Where the two differ, go by `FINDINGS.md`. A late outside review by GPT-6.3 Astra (`assistant/reviews-by-gpt/review-of-thirteen-branches.md`) says that A11's image totals in one record do not add up (486 claimed, 476 summed) and should be reconciled before it is called confirmed without a qualifier; I did not test this.
 
+## Last state, 20:36 UTC (this replaces the version numbers above)
+Checked the edits made at 20:10: `REPORT.md` at `aa37f9d` and `GAIA-REPORT.md` at `39a02f4`. **Both are fit to read.**
+- TESS: one added paragraph says `FINDINGS.md` is newer. That is right. `FINDINGS.md` (20:25) goes further than the report for some objects, for example A32 (a candidate in the report) now has five ground nights, "hours old" and not reviewed. **For the latest state, read `FINDINGS.md`.**
+- Gaia: the missing "no astronomer" sentence and the densest fields are now stated (rows 1 and 2 of my Gaia table are closed), and the false-alarm wording is more careful.
+- Left, both small: the TESS report is now 1,549 words against a limit of 1,500; the Gaia report still says "a Centaur at 19.7 au", which is its closest approach to the Sun.
+- I did not recheck every changed object in `FINDINGS.md`. Its newest entries (A5, A17, A19, A21, A32) rest on the records of the sessions named there.
+
 ## Verdict
 - **`REPORT.md`: fit to read.** I found no wrong statement that matters. All ten points of my first pass on the 17:11 draft are fixed. Small points below.
 - **`GAIA-REPORT.md`: fit to read**, with one sentence to add: that no astronomer has checked it.
