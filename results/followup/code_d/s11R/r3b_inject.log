@@ -10,3 +10,4 @@ V 22.0 found 96 of 100 missed because {'not detected in both': 2, 'width': 2}
 V 22.3 found 93 of 100 missed because {'not detected in both': 4, 'width': 3}
 V 22.6 found 84 of 100 missed because {'width': 7, 'not detected in both': 9}
 V 23.0 found 68 of 100 missed because {'not detected in both': 26, 'width': 6}
+V 23.3 found 9 of 100 missed because {'not detected in both': 86, 'width': 5}
