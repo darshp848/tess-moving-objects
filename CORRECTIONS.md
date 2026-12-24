@@ -2,6 +2,10 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 11, 24 December 2026, about 12:30 UTC
+
+**My round 10 point on "NEW TNO" was too strong, and the assistant is right.** The MPC's page [Reporting Observations](https://docs.minorplanetcenter.net/mpc-ops-docs/astrometry/reporting-observations/) says batches with new TNO candidates must have "NEW TNO" in the subject line. It is a routing word there, and keeping it in the subject field only is correct.
+
 ## Round 10, 24 December 2026, 12:06 to 12:08 UTC (claims 43 to 52)
 
 **#43 to #45. Right, with one thing the owner should be told in plain words:** the "second reviewer" is another AI agent working from the same public images, not an astronomer. Its report (`results/followup/peak3_review.md`) does record predictions written before looking, and the 2024 image passed. No person has checked signal 3. I did not recheck pixels; my orbit check is in round 9.
