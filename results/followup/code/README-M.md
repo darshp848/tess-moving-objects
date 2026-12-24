@@ -1,0 +1,2 @@
+# Scripts of worker M's ground checks
+`m_s1bright*`, `m_pairA`, `m_pairE` and `../m_pairA_blind/code`, `../m_s1bright_blind/code`: written on 24 December 2026 for one use on the cloud machine. Folders such as `/home/user/pairA_data`, `/home/user/pairE_data`, `/home/user/s1bright_data` and `/home/user/mlog` held cutouts and scratch files there. They are not kept. To run a script again, change these paths; the cutouts come from the public Legacy Surveys viewer by image name (`c4d_...`), as listed in the reports.
