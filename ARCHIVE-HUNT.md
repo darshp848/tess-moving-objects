@@ -48,7 +48,9 @@ Lists by orbit cover 2000 to 2026 unless a line says otherwise. "Shallow" means 
 | SDSS | 2009: 2 scans pass. 2006-05-27: place between the camera columns | 2005-12-06: place just off the chip |
 | ZTF | 38 best nights stacked, 9 pass | 33 best nights stacked, 2 pass |
 | CFHT MegaCam | u, 80 s: on a chip in 3 single images, S/N 0.3, 1.2, 2.8. CaHK 2018-12-12: shallow | none |
-| Subaru HSC (SMOKA, asked directly, 2014 to 2026) | 2020-10-23 z, three images 0.57 deg from the centre: **wanted, account needed**. 2019-12-31, 5 s: shallow | none |
+| Subaru HSC (SMOKA, asked directly, 2014 to 2026) | **Four images hold the place on a chip: 2020-10-23 z (30, 30, 120 s) and 2019-12-31 i2 (5 s). Expected S/N about 15 to 40 each. Wanted, account needed** | none |
+| Subaru Suprime-Cam 2000 to 2017, MOIRCS 2005 to 2026 (SMOKA, asked directly; control field COSMOS 2004 gives 869 frames) | none | none |
+| Kiso Schmidt KWFC 2012 to 2026 (SMOKA) | none (one 10 s frame 1.45 deg away) | none |
 | Las Cumbres | 10 to 14 s frames only: shallow | 58 frames, see above |
 | ESO (raw frames) | only EFOSC 2026-11-09, 0.49 deg away | WFCAM J H K, 10 s frames of 2012 and 2009: shallow |
 | Gemini | none | none |

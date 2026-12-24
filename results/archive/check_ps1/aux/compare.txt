@@ -1,0 +1,19 @@
+s17 55376 theirs: n2 snr 6.0 use True dE -0.10 dN -0.17 (file +0.02 -0.09) | mine: pass        snr 5.3 dE +0.06 dN -0.40 | diff -0.15 +0.23 = -1.1 +1.6 sigma | without my tie +0.04 +0.02
+s17 55424 theirs: n7 snr 9.0 use True dE +0.04 dN +0.04 (file +0.21 +0.12) | mine: pass        snr 9.3 dE +0.04 dN +0.14 | diff -0.01 -0.10 = -0.1 -0.6 sigma | without my tie +0.08 -0.29
+s17 55429 theirs: n4 snr 9.2 use True dE -0.17 dN -0.06 (file +0.01 +0.02) | mine: pass        snr 9.1 dE -0.23 dN -0.13 | diff +0.06 +0.07 = +0.3 +0.5 sigma | without my tie +0.13 -0.10
+s17 55455 theirs: n2 snr 6.9 use True dE -0.16 dN -0.05 (file +0.06 +0.05) | mine: pass        snr 6.9 dE -0.09 dN -0.01 | diff -0.07 -0.03 = -0.4 -0.2 sigma | without my tie +0.01 -0.20
+s17 55523 theirs: n2 snr 5.6 use False dE -0.48 dN +0.14 (file -0.23 +0.30) | mine: no decision max SN in ellipse 9.44
+s17 55764 theirs: n2 snr 5.0 use True dE +0.26 dN +0.36 (file +0.33 +0.42) | mine: no decision max SN in ellipse 4.58
+s17 55822 theirs: n4 snr 12.3 use True dE -0.04 dN -0.05 (file +0.10 +0.03) | mine: pass        snr 11.3 dE -0.04 dN -0.06 | diff -0.00 +0.01 = -0.0 +0.1 sigma | without my tie +0.16 -0.20
+s17 55839 theirs: n2 snr 5.4 use True dE -0.01 dN +0.05 (file +0.16 +0.15) | mine: pass        snr 5.0 dE -0.06 dN +0.00 | diff +0.06 +0.05 = +0.2 +0.2 sigma | without my tie +0.16 -0.17
+s17 56468 theirs: n1 snr 6.1 use True dE +0.14 dN -0.08 (file +0.11 -0.02) | mine: pass        snr 6.1 dE +0.14 dN -0.14 | diff +0.00 +0.06 = +0.0 +0.4 sigma | without my tie +0.07 -0.11
+s17 56558 theirs: n2 snr 9.1 use True dE +0.10 dN -0.04 (file +0.16 +0.02) | mine: pass        snr 9.2 dE +0.13 dN -0.06 | diff -0.03 +0.02 = -0.3 +0.2 sigma | without my tie +0.12 -0.06
+s17 56571 theirs: n2 snr 6.6 use True dE +0.01 dN +0.14 (file +0.08 +0.21) | mine: pass        snr 6.0 dE -0.13 dN +0.08 | diff +0.14 +0.05 = +0.6 +0.2 sigma | without my tie +0.35 -0.11
+s17 56589 theirs: n2 snr 6.5 use True dE +0.01 dN -0.05 (file +0.10 +0.04) | mine: pass        snr 6.5 dE +0.23 dN -0.01 | diff -0.22 -0.04 = -1.4 -0.2 sigma | without my tie -0.11 -0.28
+p4 55500 theirs: n2 snr 91.2 use False dE +1.54 dN -0.10 (file +1.54 -0.10) | mine: no decision max SN in ellipse 86.69
+p4 55507 theirs: n2 snr 5.1 use True dE +0.38 dN -0.23 (file +0.38 -0.23) | mine: pass        snr 5.1 dE +0.43 dN -0.00 | diff -0.05 -0.23 = -0.3 -1.3 sigma | without my tie +0.14 -0.38
+p4 55857 theirs: n2 snr 5.1 use True dE +0.26 dN +0.01 (file +0.26 +0.01) | mine: pass        snr 5.0 dE +0.26 dN +0.06 | diff -0.01 -0.05 = -0.0 -0.2 sigma | without my tie +0.12 -0.23
+p4 56292 theirs: n2 snr 5.1 use True dE +0.02 dN -0.21 (file +0.02 -0.21) | mine: no decision max SN in ellipse 4.65
+p4 56293 theirs: n4 snr 5.5 use True dE +0.07 dN -0.02 (file +0.07 -0.02) | mine: no decision max SN in ellipse 5.28
+p4 56624 theirs: n6 snr 6.2 use True dE +0.22 dN -0.09 (file +0.22 -0.11) | mine: pass        snr 6.3 dE +0.35 dN -0.24 | diff -0.13 +0.15 = -0.7 +0.7 sigma | without my tie +0.04 -0.01
+n 13 mean diff E -0.032 N 0.014 ; rms 0.093 0.108 ; rms in sigma 0.59 0.66 ; mean diff without my tie 0.101 -0.163 rms 0.102 0.111

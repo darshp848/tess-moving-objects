@@ -1,0 +1,713 @@
+[
+ {
+  "object": "s17",
+  "night": "55376",
+  "their_n_images": 2,
+  "their_images": [
+   "1924.040.wrp.z.55376_45486",
+   "1924.040.wrp.z.55376_46603"
+  ],
+  "their_snr": 6.03,
+  "their_use": true,
+  "their_dE_file": 0.023,
+  "their_dN_file": -0.09,
+  "their_dE_recomputed": -0.096,
+  "their_dN_recomputed": -0.172,
+  "their_sig": [
+   0.092,
+   0.09
+  ],
+  "their_width": 0.62,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 5.31,
+  "my_n_used": 2,
+  "my_snr": 5.31,
+  "my_dE": 0.055,
+  "my_dN": -0.399,
+  "my_err": [
+   0.102,
+   0.11
+  ],
+  "diff_E": -0.151,
+  "diff_N": 0.227,
+  "diff_E_sigma": -1.1,
+  "diff_N_sigma": 1.6,
+  "my_tie": [
+   -0.189,
+   0.205
+  ],
+  "diff_if_I_skip_tie": [
+   0.038,
+   0.022
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "55424",
+  "their_n_images": 7,
+  "their_images": [
+   "1924.043.wrp.r.55424_41105",
+   "1924.043.wrp.r.55424_41368",
+   "1924.043.wrp.r.55424_42331",
+   "1924.043.wrp.g.55424_51029",
+   "1924.043.wrp.g.55424_51159",
+   "1924.043.wrp.g.55424_52152",
+   "1924.043.wrp.g.55424_52280"
+  ],
+  "their_snr": 8.97,
+  "their_use": true,
+  "their_dE_file": 0.212,
+  "their_dN_file": 0.116,
+  "their_dE_recomputed": 0.037,
+  "their_dN_recomputed": 0.045,
+  "their_sig": [
+   0.074,
+   0.067
+  ],
+  "their_width": 1.02,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 9.32,
+  "my_n_used": 7,
+  "my_snr": 9.32,
+  "my_dE": 0.044,
+  "my_dN": 0.142,
+  "my_err": [
+   0.119,
+   0.143
+  ],
+  "diff_E": -0.007,
+  "diff_N": -0.097,
+  "diff_E_sigma": -0.05,
+  "diff_N_sigma": -0.61,
+  "my_tie": [
+   -0.087,
+   0.193
+  ],
+  "diff_if_I_skip_tie": [
+   0.08,
+   -0.29
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "55429",
+  "their_n_images": 4,
+  "their_images": [
+   "1924.043.wrp.i.55429_36904",
+   "1924.043.wrp.i.55429_37041",
+   "1924.043.wrp.i.55429_38061",
+   "1924.043.wrp.i.55429_38207"
+  ],
+  "their_snr": 9.17,
+  "their_use": true,
+  "their_dE_file": 0.014,
+  "their_dN_file": 0.017,
+  "their_dE_recomputed": -0.168,
+  "their_dN_recomputed": -0.063,
+  "their_sig": [
+   0.075,
+   0.07
+  ],
+  "their_width": 1.04,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 9.05,
+  "my_n_used": 4,
+  "my_snr": 9.05,
+  "my_dE": -0.226,
+  "my_dN": -0.131,
+  "my_err": [
+   0.164,
+   0.127
+  ],
+  "diff_E": 0.058,
+  "diff_N": 0.067,
+  "diff_E_sigma": 0.32,
+  "diff_N_sigma": 0.47,
+  "my_tie": [
+   -0.073,
+   0.169
+  ],
+  "diff_if_I_skip_tie": [
+   0.131,
+   -0.102
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "55455",
+  "their_n_images": 2,
+  "their_images": [
+   "1924.036.wrp.i.55455_24081",
+   "1924.036.wrp.i.55455_25271"
+  ],
+  "their_snr": 6.95,
+  "their_use": true,
+  "their_dE_file": 0.06,
+  "their_dN_file": 0.052,
+  "their_dE_recomputed": -0.157,
+  "their_dN_recomputed": -0.047,
+  "their_sig": [
+   0.095,
+   0.102
+  ],
+  "their_width": 0.81,
+  "their_control_pass": 0.0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 6.87,
+  "my_n_used": 2,
+  "my_snr": 6.87,
+  "my_dE": -0.09,
+  "my_dN": -0.014,
+  "my_err": [
+   0.148,
+   0.118
+  ],
+  "diff_E": -0.068,
+  "diff_N": -0.033,
+  "diff_E_sigma": -0.39,
+  "diff_N_sigma": -0.21,
+  "my_tie": [
+   -0.081,
+   0.17
+  ],
+  "diff_if_I_skip_tie": [
+   0.013,
+   -0.203
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "55523",
+  "their_n_images": 2,
+  "their_images": [
+   "1842.089.wrp.z.55523_26738",
+   "1842.089.wrp.z.55523_27822"
+  ],
+  "their_snr": 5.57,
+  "their_use": false,
+  "their_dE_file": -0.231,
+  "their_dN_file": 0.304,
+  "their_dE_recomputed": -0.481,
+  "their_dN_recomputed": 0.138,
+  "their_sig": [
+   0.103,
+   0.111
+  ],
+  "their_width": 0.51,
+  "their_control_pass": 0,
+  "my_verdict": "no decision",
+  "my_reason": "no peak passes; night too shallow or partly masked (injection recovery 68%, ellipse covered 100%)",
+  "my_max_sn_in_ellipse": 9.44,
+  "my_n_used": 2
+ },
+ {
+  "object": "s17",
+  "night": "55764",
+  "their_n_images": 2,
+  "their_images": [
+   "1925.050.wrp.z.55764_59728",
+   "1925.050.wrp.z.55764_61118"
+  ],
+  "their_snr": 5.02,
+  "their_use": true,
+  "their_dE_file": 0.333,
+  "their_dN_file": 0.421,
+  "their_dE_recomputed": 0.262,
+  "their_dN_recomputed": 0.357,
+  "their_sig": [
+   0.134,
+   0.148
+  ],
+  "their_width": 0.95,
+  "their_control_pass": 0,
+  "my_verdict": "no decision",
+  "my_reason": "no peak passes; night too shallow or partly masked (injection recovery 39%, ellipse covered 100%)",
+  "my_max_sn_in_ellipse": 4.58,
+  "my_n_used": 2
+ },
+ {
+  "object": "s17",
+  "night": "55822",
+  "their_n_images": 4,
+  "their_images": [
+   "1925.045.wrp.g.55822_27690",
+   "1925.045.wrp.g.55822_28944",
+   "1925.045.wrp.r.55822_30269",
+   "1925.045.wrp.r.55822_31466"
+  ],
+  "their_snr": 12.31,
+  "their_use": true,
+  "their_dE_file": 0.098,
+  "their_dN_file": 0.031,
+  "their_dE_recomputed": -0.045,
+  "their_dN_recomputed": -0.052,
+  "their_sig": [
+   0.038,
+   0.044
+  ],
+  "their_width": 0.93,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 11.28,
+  "my_n_used": 4,
+  "my_snr": 11.28,
+  "my_dE": -0.045,
+  "my_dN": -0.059,
+  "my_err": [
+   0.064,
+   0.07
+  ],
+  "diff_E": -0.0,
+  "diff_N": 0.006,
+  "diff_E_sigma": -0.0,
+  "diff_N_sigma": 0.08,
+  "my_tie": [
+   -0.164,
+   0.204
+  ],
+  "diff_if_I_skip_tie": [
+   0.164,
+   -0.198
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "55839",
+  "their_n_images": 2,
+  "their_images": [
+   "1925.026.wrp.i.55839_28881",
+   "1925.026.wrp.i.55839_30176"
+  ],
+  "their_snr": 5.37,
+  "their_use": true,
+  "their_dE_file": 0.157,
+  "their_dN_file": 0.151,
+  "their_dE_recomputed": -0.006,
+  "their_dN_recomputed": 0.052,
+  "their_sig": [
+   0.178,
+   0.142
+  ],
+  "their_width": 0.62,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 5.02,
+  "my_n_used": 2,
+  "my_snr": 5.02,
+  "my_dE": -0.061,
+  "my_dN": 0.004,
+  "my_err": [
+   0.215,
+   0.221
+  ],
+  "diff_E": 0.055,
+  "diff_N": 0.048,
+  "diff_E_sigma": 0.2,
+  "diff_N_sigma": 0.18,
+  "my_tie": [
+   -0.106,
+   0.217
+  ],
+  "diff_if_I_skip_tie": [
+   0.161,
+   -0.169
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "56468",
+  "their_n_images": 1,
+  "their_images": [
+   "1928.038.wrp.z.56468_54662"
+  ],
+  "their_snr": 6.11,
+  "their_use": true,
+  "their_dE_file": 0.109,
+  "their_dN_file": -0.018,
+  "their_dE_recomputed": 0.138,
+  "their_dN_recomputed": -0.079,
+  "their_sig": [
+   0.104,
+   0.103
+  ],
+  "their_width": 0.8,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 6.12,
+  "my_n_used": 1,
+  "my_snr": 6.12,
+  "my_dE": 0.136,
+  "my_dN": -0.142,
+  "my_err": [
+   0.128,
+   0.132
+  ],
+  "diff_E": 0.003,
+  "diff_N": 0.064,
+  "diff_E_sigma": 0.02,
+  "diff_N_sigma": 0.38,
+  "my_tie": [
+   -0.069,
+   0.172
+  ],
+  "diff_if_I_skip_tie": [
+   0.072,
+   -0.108
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "56558",
+  "their_n_images": 2,
+  "their_images": [
+   "1927.033.wrp.r.56558_29948",
+   "1927.033.wrp.r.56558_31067"
+  ],
+  "their_snr": 9.09,
+  "their_use": true,
+  "their_dE_file": 0.155,
+  "their_dN_file": 0.025,
+  "their_dE_recomputed": 0.102,
+  "their_dN_recomputed": -0.041,
+  "their_sig": [
+   0.06,
+   0.055
+  ],
+  "their_width": 1.16,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 9.18,
+  "my_n_used": 2,
+  "my_snr": 9.18,
+  "my_dE": 0.129,
+  "my_dN": -0.058,
+  "my_err": [
+   0.074,
+   0.07
+  ],
+  "diff_E": -0.028,
+  "diff_N": 0.017,
+  "diff_E_sigma": -0.29,
+  "diff_N_sigma": 0.19,
+  "my_tie": [
+   -0.151,
+   0.081
+  ],
+  "diff_if_I_skip_tie": [
+   0.123,
+   -0.064
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "56571",
+  "their_n_images": 2,
+  "their_images": [
+   "1927.024.wrp.r.56571_25527",
+   "1927.024.wrp.r.56571_26616"
+  ],
+  "their_snr": 6.6,
+  "their_use": true,
+  "their_dE_file": 0.08,
+  "their_dN_file": 0.21,
+  "their_dE_recomputed": 0.012,
+  "their_dN_recomputed": 0.135,
+  "their_sig": [
+   0.115,
+   0.114
+  ],
+  "their_width": 0.96,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 5.96,
+  "my_n_used": 2,
+  "my_snr": 5.96,
+  "my_dE": -0.129,
+  "my_dN": 0.083,
+  "my_err": [
+   0.191,
+   0.17
+  ],
+  "diff_E": 0.141,
+  "diff_N": 0.052,
+  "diff_E_sigma": 0.63,
+  "diff_N_sigma": 0.25,
+  "my_tie": [
+   -0.208,
+   0.161
+  ],
+  "diff_if_I_skip_tie": [
+   0.349,
+   -0.109
+  ]
+ },
+ {
+  "object": "s17",
+  "night": "56589",
+  "their_n_images": 2,
+  "their_images": [
+   "1927.015.wrp.i.56589_22566",
+   "1927.015.wrp.i.56589_23764"
+  ],
+  "their_snr": 6.51,
+  "their_use": true,
+  "their_dE_file": 0.097,
+  "their_dN_file": 0.037,
+  "their_dE_recomputed": 0.012,
+  "their_dN_recomputed": -0.052,
+  "their_sig": [
+   0.091,
+   0.097
+  ],
+  "their_width": 0.94,
+  "their_control_pass": 0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 6.53,
+  "my_n_used": 3,
+  "my_snr": 6.53,
+  "my_dE": 0.234,
+  "my_dN": -0.011,
+  "my_err": [
+   0.132,
+   0.151
+  ],
+  "diff_E": -0.222,
+  "diff_N": -0.041,
+  "diff_E_sigma": -1.39,
+  "diff_N_sigma": -0.23,
+  "my_tie": [
+   -0.11,
+   0.241
+  ],
+  "diff_if_I_skip_tie": [
+   -0.112,
+   -0.282
+  ]
+ },
+ {
+  "object": "p4",
+  "night": "55500",
+  "their_n_images": 2,
+  "their_images": [
+   "2096.031.wrp.r.55500_58865",
+   "2096.031.wrp.r.55500_60039"
+  ],
+  "their_snr": 91.21,
+  "their_use": false,
+  "their_dE_file": 1.539,
+  "their_dN_file": -0.1,
+  "their_dE_recomputed": 1.539,
+  "their_dN_recomputed": -0.1,
+  "their_sig": [
+   0.021,
+   0.021
+  ],
+  "their_width": 1.33,
+  "their_control_pass": 0.0,
+  "my_verdict": "no decision",
+  "my_reason": "no peak passes; night too shallow or partly masked (injection recovery 69%, ellipse covered 100%) ; peaks >=5 in area fail: SN 86.7 R5/R7",
+  "my_max_sn_in_ellipse": 86.69,
+  "my_n_used": 4
+ },
+ {
+  "object": "p4",
+  "night": "55507",
+  "their_n_images": 2,
+  "their_images": [
+   "2096.031.wrp.g.55507_53244",
+   "2096.031.wrp.g.55507_54426"
+  ],
+  "their_snr": 5.1,
+  "their_use": true,
+  "their_dE_file": 0.381,
+  "their_dN_file": -0.232,
+  "their_dE_recomputed": 0.381,
+  "their_dN_recomputed": -0.231,
+  "their_sig": [
+   0.104,
+   0.107
+  ],
+  "their_width": 0.94,
+  "their_control_pass": 1.0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0026",
+  "my_max_sn_in_ellipse": 5.08,
+  "my_n_used": 4,
+  "my_snr": 5.08,
+  "my_dE": 0.432,
+  "my_dN": -0.0,
+  "my_err": [
+   0.163,
+   0.146
+  ],
+  "diff_E": -0.051,
+  "diff_N": -0.231,
+  "diff_E_sigma": -0.26,
+  "diff_N_sigma": -1.27,
+  "my_tie": [
+   -0.188,
+   0.147
+  ],
+  "diff_if_I_skip_tie": [
+   0.137,
+   -0.378
+  ]
+ },
+ {
+  "object": "p4",
+  "night": "55857",
+  "their_n_images": 2,
+  "their_images": [
+   "2097.046.wrp.r.55857_58765",
+   "2097.046.wrp.r.55857_59917"
+  ],
+  "their_snr": 5.11,
+  "their_use": true,
+  "their_dE_file": 0.255,
+  "their_dN_file": 0.014,
+  "their_dE_recomputed": 0.255,
+  "their_dN_recomputed": 0.014,
+  "their_sig": [
+   0.099,
+   0.118
+  ],
+  "their_width": 0.89,
+  "their_control_pass": 2.0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0014",
+  "my_max_sn_in_ellipse": 5.02,
+  "my_n_used": 2,
+  "my_snr": 5.02,
+  "my_dE": 0.261,
+  "my_dN": 0.061,
+  "my_err": [
+   0.158,
+   0.195
+  ],
+  "diff_E": -0.006,
+  "diff_N": -0.047,
+  "diff_E_sigma": -0.03,
+  "diff_N_sigma": -0.21,
+  "my_tie": [
+   -0.126,
+   0.178
+  ],
+  "diff_if_I_skip_tie": [
+   0.12,
+   -0.225
+  ]
+ },
+ {
+  "object": "p4",
+  "night": "56292",
+  "their_n_images": 2,
+  "their_images": [
+   "2097.055.wrp.i.56292_39782",
+   "2097.055.wrp.i.56292_41046"
+  ],
+  "their_snr": 5.08,
+  "their_use": true,
+  "their_dE_file": 0.025,
+  "their_dN_file": -0.206,
+  "their_dE_recomputed": 0.024,
+  "their_dN_recomputed": -0.206,
+  "their_sig": [
+   0.127,
+   0.128
+  ],
+  "their_width": 0.86,
+  "their_control_pass": 4.0,
+  "my_verdict": "no decision",
+  "my_reason": "no peak passes; night too shallow or partly masked (injection recovery 32%, ellipse covered 100%)",
+  "my_max_sn_in_ellipse": 4.65,
+  "my_n_used": 2
+ },
+ {
+  "object": "p4",
+  "night": "56293",
+  "their_n_images": 4,
+  "their_images": [
+   "2097.055.wrp.g.56293_26183",
+   "2097.055.wrp.g.56293_27402",
+   "2097.055.wrp.r.56293_28803",
+   "2097.055.wrp.r.56293_29991"
+  ],
+  "their_snr": 5.49,
+  "their_use": true,
+  "their_dE_file": 0.074,
+  "their_dN_file": -0.017,
+  "their_dE_recomputed": 0.074,
+  "their_dN_recomputed": -0.017,
+  "their_sig": [
+   0.118,
+   0.141
+  ],
+  "their_width": 0.66,
+  "their_control_pass": 5.0,
+  "my_verdict": "no decision",
+  "my_reason": "no peak passes; night too shallow or partly masked (injection recovery 70%, ellipse covered 100%) ; peaks >=5 in area fail: SN 5.3 R5",
+  "my_max_sn_in_ellipse": 5.28,
+  "my_n_used": 4
+ },
+ {
+  "object": "p4",
+  "night": "56624",
+  "their_n_images": 6,
+  "their_images": [
+   "2098.069.wrp.g.56624_32922",
+   "2098.069.wrp.g.56624_34182",
+   "2098.069.wrp.r.56624_35397",
+   "2098.069.wrp.r.56624_36553",
+   "2098.069.wrp.r.56624_50766",
+   "2098.069.wrp.r.56624_51922"
+  ],
+  "their_snr": 6.24,
+  "their_use": true,
+  "their_dE_file": 0.22,
+  "their_dN_file": -0.108,
+  "their_dE_recomputed": 0.218,
+  "their_dN_recomputed": -0.092,
+  "their_sig": [
+   0.094,
+   0.115
+  ],
+  "their_width": 0.86,
+  "their_control_pass": 3.0,
+  "my_verdict": "pass",
+  "my_reason": "one peak passes R1-R7; false-alarm fraction 0.0000",
+  "my_max_sn_in_ellipse": 6.3,
+  "my_n_used": 8,
+  "my_snr": 6.3,
+  "my_dE": 0.352,
+  "my_dN": -0.238,
+  "my_err": [
+   0.167,
+   0.186
+  ],
+  "diff_E": -0.134,
+  "diff_N": 0.146,
+  "diff_E_sigma": -0.7,
+  "diff_N_sigma": 0.67,
+  "my_tie": [
+   -0.176,
+   0.158
+  ],
+  "diff_if_I_skip_tie": [
+   0.042,
+   -0.012
+  ]
+ }
+]

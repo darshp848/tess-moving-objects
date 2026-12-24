@@ -1,0 +1,98 @@
+Independent check of s17 and p4 in Pan-STARRS1 warps. Rules written 24 Dec 2026, 14:23 UTC (machine clock),
+before any image was stacked. Only the input list, one FITS header and one mask histogram were seen.
+
+DATA
+- Input: chk/input.json (152 warp cut-outs, 27 nights s17, 30 nights p4). Predicted place and covariance as given.
+- Bad pixel: non-finite, or (mask & 0x3F7F) != 0, except mask value exactly 0x40.
+- Pixel scale 0.25"/px. Linearity (BSOFTEN/BOFFSET) is checked from the header and the pixel histogram.
+
+PER WARP
+- Background: median in 64 px boxes, interpolated, bad pixels left out.
+- Seeing: Gaussian fit to isolated bright unsaturated stars in the cut; median FWHM. Fallback header FWHM.
+- Matched filter: circular Gaussian of that FWHM. flux = conv(img*good,P)/conv(good,P^2). Coverage = conv(good,P^2)/sum(P^2).
+- Noise: measured on the image itself. Robust scatter (1.4826 MAD) of the matched-filter flux in sky pixels,
+  scaled by 1/sqrt(coverage). This includes the pixel correlation of the warp.
+- Zero point: header zero point plus exposure time, checked against Pan-STARRS/Gaia stars if time allows.
+
+PER NIGHT
+- Each warp is sampled at (predicted place at its own time + offset). So the stack follows the predicted motion.
+- Weights: expected flux / variance, with the predicted magnitude for the filter of the warp
+  (s17 g 22.87 r 21.94 i 21.55 z 21.35; p4 g 22.95 r 22.35 i 22.10 z 21.95). S/N = sum(w f)/sqrt(sum(w^2 var)).
+- A warp with coverage < 0.7 at a place does not count at that place.
+
+DETECTION RULE (same for target and control places)
+R1 Local maximum of the night S/N map with S/N >= 5.0.
+R2 Centre inside the search area: the 95% ellipse of the given covariance (chi2 = 5.991), each semi-axis lengthened by 0.3".
+R3 Star-like: fitted FWHM of the stacked source between 0.6 and 1.8 times the night's seeing,
+   and the brightest single pixel holds less than 50% of the matched-filter sum.
+R4 Coverage >= 0.7 in every warp used. If only one warp is left at that place the night is marked "single warp".
+R5 With 2 or more warps: no warp is more than 3.5 sigma from the weighted mean flux (after scaling to one filter),
+   and the S/N without the strongest warp stays >= 2.5.
+R6 Fixed-star veto. A star keeps its sky place while the stack follows the object. For the peak, the sky place is
+   worked out for the time of each warp. A sky-fixed image (PS1 deep stack in the same filter, or warps of other
+   nights that cover that sky place) is matched-filtered and read at those places, with the same weights.
+   Veto if that static flux is >= 30% of the night flux. If no static image could be read, the night can be at most "no decision".
+R7 Brightness: measured magnitude not more than 1.0 mag brighter than predicted. (Fainter is limited by R1.)
+
+CONTROL
+- At least 200 shifted places per night in the same cut-out, same ellipse, same R1-R7 (R6 where the static image covers the place;
+  the number with and without R6 is given). Shifts keep clear of the target ellipse by at least one ellipse length.
+- False-alarm fraction f = control places with at least one peak that passes / all control places.
+
+VERDICT PER NIGHT
+- pass: a peak passes R1-R7 and f <= 0.05. If more than one peak passes, the night is "no decision".
+- fail: no peak passes, and the night was deep enough: copies injected at the predicted magnitude, at sub-pixel places,
+  into the images before filtering, are recovered by R1-R5 in at least 80% of trials.
+- no decision: everything else (too shallow, masked, veto not possible, f > 0.05, several peaks).
+- "single warp" nights are listed apart. One warp cannot show motion or repeat, so a pass there is weaker.
+
+MEASURES
+- Offset E, N from the predicted place: centroid of the S/N-weighted flux map (Gaussian fit). Error: scatter of the recovered
+  place of injected copies of the same flux (at least 100 per night), plus the astrometric tie error.
+- Position: tie to Gaia DR3 moved to the epoch of the night, using stars in the cut. Give RA, Dec, error, mid UTC.
+- An object-level statement needs the offsets of passing nights to agree with one smooth correction of the orbit
+  (the offsets should change slowly with time). Scattered offsets count against the claim.
+
+Any later change to these rules is written below with the time and the reason.
+
+CHANGE 24 Dec 2026 14:25 UTC, before any stacking. R6 static image.
+Reason: a deep stack in the SAME filter contains the warps of the night itself (PS1 has about 12 exposures per filter,
+a night can hold 4 of them), so the object would veto itself. Changed to: the deep stack in a filter that was NOT
+observed on that night (r,g or g+r night: i stack; i or i+r night: z stack; z night: i stack). The static flux is
+compared after scaling with the predicted colours of the object: veto if static flux / predicted object flux in the
+static filter >= 0.3 x (night flux / predicted flux). Stack matched filter: Gaussian FWHM 1.3". Stack rows are read for a
+band of about +-85" in Dec around the target, so control places are taken inside that band (all R.A. of the cut).
+Limit of this veto: a very red or very blue static source can slip through; warps of other nights are used where time allows.
+
+CHANGE 24 Dec 2026 14:36 UTC. R3 width fit, implementation only.
+On the first test night (s17 55376, the code test) the width fit used a 15 px box with free background. With 0.8" seeing the
+box is 5 FWHM wide and the fit locked on neighbouring noise. Changed to: box of +-1.5 seeing FWHM around the peak pixel,
+background fixed at zero, on the stacked matched-filter map; the limits 0.6 to 1.8 x seeing for the source are applied as
+1.166 to 2.06 x seeing for the map width. A fit that moves more than 2 px fails R3. The offset E,N comes from the same fit.
+This was decided after seeing the target peak of that one night. Controls get the same fit, so the false-alarm fraction stays honest.
+
+CHANGE 24 Dec 2026 14:35 UTC. One cut per exposure.
+The input list holds six exposures twice (p4 nights 55843 and 56293), cut from two overlapping skycells. They are the same
+photons and not independent. Only one cut per exposure is used: the one with more good pixels near the target.
+One mask file of the list is missing on disk (p4 56293, skycell 2097.045, g, 56293_27402); that cut is left out.
+Also: the reference frame of a night is its largest cut (some cuts are smaller than 2000 px).
+
+CHANGE 24 Dec 2026 14:49 UTC, after the first verdict table. "fail" needs the injection test to stand for the target place.
+On s17 55827 the r warp is masked at the predicted place (17% of the ellipse has all three warps). The injected copies sit
+elsewhere in the cut, where all warps count, and 87% are recovered. At the target the expected S/N is 4.2, below the limit.
+The first rule called this night "fail"; that is wrong for the place itself. Changed to: "fail" also needs the expected S/N
+at the predicted place, for the predicted magnitude, to be at least 6.5, and at least 90% of the ellipse covered by all
+warps used. Else "no decision". The first-rule verdict is kept in results.json as verdict_first_rule.
+Also: a peak >= 5 inside the ellipse that fails a cut does not turn a night into "fail"; it is listed in the reason.
+
+CHANGE 24 Dec 2026 14:51 UTC. R2 is applied in the Gaia frame. My own mistake, found from the Gaia tie.
+Star places from the warp WCS (astropy, pixel centres at whole numbers) differ from Gaia DR3 at epoch by about -0.15" E and
++0.17" N on every night of both objects (0.25" pixels; mostly a half-pixel convention of the PS1 skycells, plus up to 0.08"
+of real scatter per exposure). The first run tested the ellipse with WCS offsets. Now the offset of each peak from the
+predicted place is corrected by the Gaia tie of the night before the ellipse test. Peaks up to twice the ellipse are kept for this.
+Control places are not affected (a constant shift).
+
+NOTE 15:09 UTC. Times in this file are from the machine clock (date -u), read within about two minutes of writing.
+Extra checks added after the verdicts, for information only, no rule: samefilter.py (deep stack in the same filter),
+othernights.py (warps of other nights at the same sky place), p4check.py (masks and neighbours), motion.py (sky-fixed stack
+against the stack along the motion), compare.py (the other measurement, opened at 14:57 UTC after results.json was on disk).

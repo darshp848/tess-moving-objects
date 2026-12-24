@@ -31,4 +31,4 @@ def spz(y):
     if t.startswith('ERR'): return t
     try: return [(v['instrument_name'], float(v['t_min']) + 2400000.5, float(v['t_exptime'] or 0), float(v['s_ra']), float(v['s_dec']), v.get('obs_id', '')) for v in csv.DictReader(io.StringIO(t))]
     except (KeyError, ValueError) as e: return 'ERR ' + repr(e) + t[:200]
-with ThreadPoolExecutor(3) as ex: rep('Spitzer', list(ex.map(spz, np.arange(2452880., 2458870., 20.))), .2, ats)
+with ThreadPoolExecutor(1) as ex: rep('Spitzer', list(ex.map(spz, np.arange(2452880., 2458870., 20.))), .2, ats)

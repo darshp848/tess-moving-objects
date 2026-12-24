@@ -1,0 +1,64 @@
+{
+ "s17 not passing": {
+  "target": 7.521604517177328,
+  "n_places": 366,
+  "mean": 3.4850001247604503,
+  "sd": 27.943824431405243,
+  "robust_sd": 1.2360998759382815,
+  "max": 442.1489458508303,
+  "n_ge5": 23,
+  "n_ge_target": 16
+ },
+ "s17 all": {
+  "target": 23.464544175914494,
+  "n_places": 392,
+  "mean": 3.549485505173872,
+  "sd": 14.330722954706621,
+  "robust_sd": 1.8045607475597147,
+  "max": 188.87610259017234,
+  "n_ge5": 48,
+  "n_ge_target": 14
+ },
+ "p4 not passing": {
+  "target": 12.840462302659148,
+  "n_places": 381,
+  "mean": 6.72704778157391,
+  "sd": 37.074570354101986,
+  "robust_sd": 1.5527585070825818,
+  "max": 541.0295709340107,
+  "n_ge5": 55,
+  "n_ge_target": 25
+ },
+ "p4 all": {
+  "target": 15.875629941835706,
+  "n_places": 409,
+  "mean": 12.204503399712664,
+  "sd": 56.40070094953903,
+  "robust_sd": 2.345855470034189,
+  "max": 575.5324092371225,
+  "n_ge5": 91,
+  "n_ge_target": 35
+ },
+ "s17 not passing, 10 px grid": {
+  "target": 7.521604397866992,
+  "largest_night": 3.531418561935425,
+  "places": 895,
+  "places_sum_ge_target": 48,
+  "places_no_night_above_8": 817,
+  "of_those_sum_ge_target": 0,
+  "of_those_sum_ge_5": 0,
+  "sd_clean": 1.1880614876845492,
+  "max_clean": 4.213112439781945
+ },
+ "p4 not passing, 10 px grid": {
+  "target": 12.840462250182155,
+  "largest_night": 5.280313968658447,
+  "places": 789,
+  "places_sum_ge_target": 50,
+  "places_no_night_above_8": 615,
+  "of_those_sum_ge_target": 0,
+  "of_those_sum_ge_5": 1,
+  "sd_clean": 1.205597855826263,
+  "max_clean": 5.890014813171467
+ }
+}

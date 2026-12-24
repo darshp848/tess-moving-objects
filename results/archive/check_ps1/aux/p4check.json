@@ -1,0 +1,929 @@
+{
+ "p4_55455": {
+  "warps": [
+   {
+    "file": "2097.039.wrp.z.55455_62094.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.04176706827309237,
+    "dist_nearest_bad_as": 4.190763653560053,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "CONV.POOR",
+     "FLAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2097.039.wrp.z.55455_63076.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.10446570972886762,
+    "dist_nearest_bad_as": 3.5858753148157865,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "CONV.POOR",
+     "DETECTOR",
+     "FLAT",
+     "SAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    8.8,
+    22.1
+   ],
+   [
+    10.0,
+    22.2
+   ],
+   [
+    15.3,
+    19.2
+   ],
+   [
+    15.3,
+    21.7
+   ],
+   [
+    18.0,
+    21.9
+   ],
+   [
+    19.1,
+    21.6
+   ],
+   [
+    19.1,
+    17.9
+   ],
+   [
+    19.2,
+    21.8
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "p4_55500": {
+  "warps": [
+   {
+    "file": "2096.031.wrp.r.55500_58865.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.612294619069562,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2096.031.wrp.r.55500_58986.cut.fits",
+    "bad_frac_2as": 1.0,
+    "bad_frac_5as": 1.0,
+    "dist_nearest_bad_as": 0.06595115612552813,
+    "bits_within_5as": [
+     "CONV.BAD"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2096.031.wrp.r.55500_60039.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.665875636848442,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2096.031.wrp.r.55500_60161.cut.fits",
+    "bad_frac_2as": 1.0,
+    "bad_frac_5as": 1.0,
+    "dist_nearest_bad_as": 0.09733156649875058,
+    "bits_within_5as": [
+     "CONV.BAD"
+    ],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    0.5,
+    18.4
+   ],
+   [
+    10.4,
+    22.2
+   ],
+   [
+    12.1,
+    19.4
+   ],
+   [
+    15.2,
+    22.2
+   ],
+   [
+    17.4,
+    21.4
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "p4_55507": {
+  "warps": [
+   {
+    "file": "2096.031.wrp.g.55507_54426.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 23.997969181523924,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2096.031.wrp.g.55507_53244.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 23.060836402024123,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2096.031.wrp.g.55507_53566.cut.fits",
+    "bad_frac_2as": 1.0,
+    "bad_frac_5as": 1.0,
+    "dist_nearest_bad_as": 0.14621809378929404,
+    "bits_within_5as": [
+     "CONV.BAD"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2096.031.wrp.g.55507_54794.cut.fits",
+    "bad_frac_2as": 1.0,
+    "bad_frac_5as": 1.0,
+    "dist_nearest_bad_as": 0.09421470981595562,
+    "bits_within_5as": [
+     "CONV.BAD"
+    ],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    13.8,
+    20.5
+   ],
+   [
+    18.6,
+    18.8
+   ],
+   [
+    19.5,
+    22.4
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "p4_55857": {
+  "warps": [
+   {
+    "file": "2097.046.wrp.r.55857_58765.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 13.950186451751927,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2097.046.wrp.r.55857_59917.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 15.00592673234196,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    12.0,
+    14.9
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "p4_56292": {
+  "warps": [
+   {
+    "file": "2097.055.wrp.i.56292_41046.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 17.596164354767776,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2097.055.wrp.i.56292_39782.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.422207680678127,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "z",
+  "fixed_sources_within_20as": [
+   [
+    7.0,
+    19.4
+   ],
+   [
+    15.7,
+    18.7
+   ],
+   [
+    16.3,
+    15.1
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "p4_56293": {
+  "warps": [
+   {
+    "file": "2097.055.wrp.g.56293_26183.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.570973257480409,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2097.055.wrp.g.56293_27402.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.705716729371831,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2097.055.wrp.r.56293_28803.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 7.1850010760837355,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2097.055.wrp.r.56293_29991.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 7.61782724513828,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    16.4,
+    22.1
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "p4_56624": {
+  "warps": [
+   {
+    "file": "2098.069.wrp.r.56624_50766.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 22.96809348198125,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2098.069.wrp.g.56624_32922.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 11.832675791143089,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2098.069.wrp.g.56624_34182.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.89019795962282,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2098.069.wrp.r.56624_35397.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.68860603642685,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2098.069.wrp.r.56624_36553.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.651431962406427,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2098.069.wrp.g.56624_45517.cut.fits",
+    "bad_frac_2as": 1.0,
+    "bad_frac_5as": 1.0,
+    "dist_nearest_bad_as": 0.07811968359609839,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "DARK",
+     "DETECTOR",
+     "FLAT",
+     "SAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2098.069.wrp.g.56624_46763.cut.fits",
+    "bad_frac_2as": 1.0,
+    "bad_frac_5as": 1.0,
+    "dist_nearest_bad_as": 0.07330422137194362,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "CTE",
+     "DARK",
+     "DETECTOR",
+     "FLAT",
+     "SAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "2098.069.wrp.r.56624_51922.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 22.844590525969103,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    10.0,
+    21.0
+   ],
+   [
+    10.3,
+    22.3
+   ],
+   [
+    12.5,
+    21.0
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55376": {
+  "warps": [
+   {
+    "file": "1924.040.wrp.z.55376_46603.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.03261734287987271,
+    "dist_nearest_bad_as": 4.35793663747051,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "CONV.POOR",
+     "DETECTOR",
+     "FLAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.040.wrp.z.55376_45486.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0643879173290938,
+    "dist_nearest_bad_as": 3.905667555770114,
+    "bits_within_5as": [
+     "BLANK",
+     "CONV.BAD",
+     "CONV.POOR",
+     "DETECTOR",
+     "FLAT",
+     "SAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    2.9,
+    22.2
+   ],
+   [
+    4.0,
+    21.8
+   ],
+   [
+    14.3,
+    22.2
+   ],
+   [
+    17.0,
+    22.5
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55424": {
+  "warps": [
+   {
+    "file": "1924.043.wrp.g.55424_52152.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 11.639715745254845,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.r.55424_41105.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 9.66081732741476,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.r.55424_41368.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.310798940472553,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.r.55424_42331.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.2557731839305,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.g.55424_51029.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 8.716032350262385,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.g.55424_51159.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.127684695234745,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.g.55424_52280.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.797363476097715,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    9.2,
+    22.5
+   ],
+   [
+    19.0,
+    20.3
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55429": {
+  "warps": [
+   {
+    "file": "1924.043.wrp.i.55429_36904.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 28.371150636261845,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.i.55429_37041.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.829909645319258,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.i.55429_38061.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 28.31490538894917,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.043.wrp.i.55429_38207.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.38624807955741,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "z",
+  "fixed_sources_within_20as": [
+   [
+    8.3,
+    20.1
+   ],
+   [
+    16.5,
+    20.7
+   ],
+   [
+    18.0,
+    21.2
+   ],
+   [
+    19.0,
+    20.8
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55455": {
+  "warps": [
+   {
+    "file": "1924.036.wrp.i.55455_25271.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 5.695545781838641,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1924.036.wrp.i.55455_24081.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.011084718923198733,
+    "dist_nearest_bad_as": 4.605460334143232,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "CONV.POOR"
+    ],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "z",
+  "fixed_sources_within_20as": [
+   [
+    18.2,
+    21.1
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55523": {
+  "warps": [
+   {
+    "file": "1842.089.wrp.z.55523_27822.cut.fits",
+    "bad_frac_2as": 0.010362694300518135,
+    "bad_frac_5as": 0.06827309236947791,
+    "dist_nearest_bad_as": 1.75,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "CONV.POOR",
+     "FLAT",
+     "SAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1842.089.wrp.z.55523_26738.cut.fits",
+    "bad_frac_2as": 0.225,
+    "bad_frac_5as": 0.07091633466135458,
+    "dist_nearest_bad_as": 0.5491840766856618,
+    "bits_within_5as": [
+     "CONV.BAD",
+     "CONV.POOR",
+     "FLAT",
+     "SAT"
+    ],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    4.9,
+    13.9
+   ],
+   [
+    13.1,
+    20.7
+   ],
+   [
+    15.9,
+    15.8
+   ],
+   [
+    18.2,
+    22.6
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55764": {
+  "warps": [
+   {
+    "file": "1925.050.wrp.z.55764_61118.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 12.298373876248844,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1925.050.wrp.z.55764_59728.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 10.097556115513724,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    8.0,
+    22.0
+   ],
+   [
+    11.1,
+    22.7
+   ],
+   [
+    17.1,
+    19.8
+   ],
+   [
+    17.3,
+    14.7
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55812": {
+  "warps": [
+   {
+    "file": "1925.044.wrp.i.55812_32618.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 11.149551560488879,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "z",
+  "fixed_sources_within_20as": [
+   [
+    1.3,
+    21.8
+   ],
+   [
+    9.9,
+    22.1
+   ],
+   [
+    12.0,
+    22.1
+   ],
+   [
+    16.6,
+    21.7
+   ],
+   [
+    19.1,
+    20.4
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55822": {
+  "warps": [
+   {
+    "file": "1925.045.wrp.g.55822_27690.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 18.245602385135303,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1925.045.wrp.g.55822_28944.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 18.395344439868804,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1925.045.wrp.r.55822_30269.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 6.5551058451174615,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1925.045.wrp.r.55822_31466.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 7.59474013734889,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_55839": {
+  "warps": [
+   {
+    "file": "1925.026.wrp.i.55839_30176.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 31.498651814344495,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1925.026.wrp.i.55839_28881.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 31.216212536567035,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "z",
+  "fixed_sources_within_20as": [
+   [
+    11.6,
+    20.0
+   ],
+   [
+    19.9,
+    20.3
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_56468": {
+  "warps": [
+   {
+    "file": "1928.038.wrp.z.56468_54662.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.08844621513944223,
+    "dist_nearest_bad_as": 3.6684409904399766,
+    "bits_within_5as": [
+     "GHOST"
+    ],
+    "spike_or_ghost_within_10as": true
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    18.3,
+    22.3
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_56558": {
+  "warps": [
+   {
+    "file": "1927.033.wrp.r.56558_31067.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 7.231767491869656,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1927.033.wrp.r.56558_29948.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 5.784771762658127,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    16.5,
+    22.3
+   ],
+   [
+    19.6,
+    17.6
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_56571": {
+  "warps": [
+   {
+    "file": "1927.024.wrp.r.56571_25527.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 19.80595338480047,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1927.024.wrp.r.56571_26616.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 18.468675721364356,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "i",
+  "fixed_sources_within_20as": [
+   [
+    18.8,
+    21.7
+   ],
+   [
+    19.2,
+    22.7
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ },
+ "s17_56589": {
+  "warps": [
+   {
+    "file": "1927.015.wrp.i.56589_22566.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 17.159580085801327,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1927.015.wrp.i.56589_23566.cut.fits",
+    "bad_frac_2as": 1.0,
+    "bad_frac_5as": 1.0,
+    "dist_nearest_bad_as": 0.1376668883578071,
+    "bits_within_5as": [
+     "CONV.BAD"
+    ],
+    "spike_or_ghost_within_10as": false
+   },
+   {
+    "file": "1927.015.wrp.i.56589_23764.cut.fits",
+    "bad_frac_2as": 0.0,
+    "bad_frac_5as": 0.0,
+    "dist_nearest_bad_as": 18.344142096101194,
+    "bits_within_5as": [],
+    "spike_or_ghost_within_10as": false
+   }
+  ],
+  "stack_filter": "z",
+  "fixed_sources_within_20as": [
+   [
+    8.2,
+    19.8
+   ],
+   [
+    14.0,
+    21.7
+   ]
+  ],
+  "stack_masked_within_20as": 0.0
+ }
+}

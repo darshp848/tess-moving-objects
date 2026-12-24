@@ -2,28 +2,32 @@
 
 Session A, 24 December 2026. Private. Nothing was sent to anyone.
 
-**Result: 7 nights reach the limit by themselves: 5 in Pan-STARRS (2010 to 2013) and 2 in ZTF (2018, 2022). All are weak, S/N 5.1 to 6.2, and all are stacks of 2 to 6 images of one night. One orbit fits them** (chi2 8.7 for 14 numbers). No single image counts by itself (see below).
+**Result: 7 nights reach the limit by themselves in session A's first measurement: 5 in Pan-STARRS (2010 to 2013) and 2 in ZTF (2018, 2022). All are weak, S/N 5.1 to 6.2, and all are stacks of 2 to 6 images of one night. Three of them hold in all three measurements made in this session: 2010-11-07, 2011-10-23 and 2013-11-28.** Session R's code passes only the first of the three by itself (table below). One orbit fits all seven (chi2 8.7 for 14 numbers). No single image counts by itself.
 
 ![single nights](peak4_single_nights.png)
 
 ## How far to trust each night
 The object lies in the Milky Way (galactic latitude -13 to +4), so star light is the main danger. 400 to 600 shifted places were put through each stack.
 
-| Night | Shifted places that pass | Session R, own code | Stars subtracted: S/N (shifted places as high) | Remark |
-|---|---|---|---|---|
-| 2010-11-07 | 2 of 600 | pass, S/N 6.0 | 5.6 (7 of 1000) | |
-| 2011-10-23 | 0 of 600 | 4.7, just below | 5.3 (5 of 1000) | 11.6" from a star of r 15.5 |
-| 2012-12-31 | 9 of 600 | S/N 5.4 with the next night, fails its extra rule | 4.5 (19 of 1000) | the weakest: 1.5% of empty places do as well |
-| 2013-01-01 | 0 of 600 | same as above | 4.7 (2 of 1000) | |
-| 2013-11-28 | 3 of 600 | 3.4 and 4.2 in two parts | 5.4 (5 of 1000) | |
-| 2018-09-09 | 0 of 400 | not measured | already a difference image | about 1.7 times brighter than expected: noise helped |
-| 2022-11-23 | 0 of 400 | not measured | already a difference image | about 1.6 times brighter than expected: noise helped |
+| Night | Shifted places that pass | Session R, own code | Stars subtracted: S/N (shifted places as high) | Independent check: S/N (shifted places that pass) | Remark |
+|---|---|---|---|---|---|
+| 2010-11-07 | 2 of 600 | pass, S/N 6.0 | 5.6 (7 of 1000) | pass, 5.1 (1 of 387) | |
+| 2011-10-23 | 0 of 600 | 4.7, just below | 5.3 (5 of 1000) | pass, 5.0 (1 of 708) | 11.6" from a star of r 15.5 |
+| 2012-12-31 | 9 of 600 | S/N 5.4 with the next night, fails its extra rule | 4.5 (19 of 1000) | no decision, 4.65 (0 of 738) | the weakest: 1.5% of empty places do as well |
+| 2013-01-01 | 0 of 600 | same as above | 4.7 (2 of 1000) | no decision, 5.3 (0 of 965) | one of its four images carries it: 2.3 without that image |
+| 2013-11-28 | 3 of 600 | 3.4 and 4.2 in two parts | 5.4 (5 of 1000) | pass, 6.3 (0 of 1540) | the firmest night |
+| 2018-09-09 | 0 of 400 | not measured | already a difference image | not measured | about 1.7 times brighter than expected: noise helped |
+| 2022-11-23 | 0 of 400 | not measured | already a difference image | not measured | about 1.6 times brighter than expected: noise helped |
 
 **Stars subtracted (second method).** The deep Pan-STARRS stack of the same sky was matched to each image and subtracted, and the night stacks were made again. Rule and test came first (513 added copies came back at 0.92 to 1.01 of their brightness). Three nights hold at S/N 5 or more, two hold weakly (4.5, 4.7). The places agree with the first method to 0.06". These are the same pixels, so this checks the measuring and the star light, not the sky.
 
 **The nights that did not pass, added together.** 13 Pan-STARRS nights fell below the limit. They were not used in the orbit. Added at the exact place the orbit gives, with stars subtracted, they reach **S/N 12.1 where 11.1 is expected**, and the brightness is 1.09 ± 0.09 of r 22.35. 1 of 1000 shifted places is as high (a star that does not subtract); the others scatter by 1.0. Each of the 13 is positive (1.6 to 4.6). This sum has no selection in its favour. It was thought of after the single nights were known, and its rule was pushed before it was calculated. It supports the object and its brightness. It gives no position, because it covers many nights.
 
-Safest for a report to the Minor Planet Center, if the owner ever wants one: 2010-11-07, 2011-10-23, 2013-01-01, 2013-11-28. The two ZTF nights are the highest of 32, so their S/N is biased upward. Their positions are still unbiased within the errors.
+**Independent check.** A second agent measured all Pan-STARRS nights with its own code and rule, before it saw these results (`results/archive/check_ps1/CHECK.md`). It passes three of the five. The other two are threshold cases, not failures. It also added the nights that do not pass, in its own way: S/N 12.8, all 14 positive. On the longest night (2013-11-28, 16.6" of motion) the stack along the motion gives 6.3 and the stack fixed on the sky 2.1. A star cannot do that. Positions agree within the errors.
+
+**Orbit from the three firm nights only** (with the ZTF orbit as start; `peak4_orbit_firm.json`): a 39.19 au, e 0.103, i 16.80 deg. It puts the other four nights where they were measured: chi2 2.2, 1.8, 0.8 and 2.9, each for 2 numbers. The ZTF nights are part of the ZTF orbit as well, so only the two Pan-STARRS ones are a separate test.
+
+Safest for a report to the Minor Planet Center, if the owner ever wants one: 2010-11-07, 2011-10-23, 2013-11-28. The other two Pan-STARRS nights are threshold cases. The two ZTF nights are the highest of 32, so their S/N is biased upward. Their positions are not biased by that in any known way, but their errors are larger.
 
 ## How the nights were chosen
 - Rule and places were pushed before any pixel was read (`results/archive/RULES.txt`): S/N 5 or more, star-like, inside the 95% ellipse, no fixed source at S/N 3.5.
@@ -97,7 +101,7 @@ Heliocentric elements at JD 2458828.43 (10 December 2019), n-body fit of the ZTF
 58 images in the i filter, 1 m telescopes, eight nights. No single block of images passes (highest S/N 3.5). The whole series gives S/N 7.9, but one block (McDonald, 3 January 2022) holds star light that is not explained. Without McDonald, Tenerife alone gives S/N 5.1 where 5.1 was expected, 0.15" from the place; 3 of 400 empty places do as well. This is a stack over several nights, so it gives no position the Minor Planet Center would take. It supports the orbit in between.
 
 ## Known objects
-Session R asked JPL's identification service at four dates: none within 2'. Other nights: see `ARCHIVE-HUNT.md`.
+Session R asked JPL's identification service at four dates: none within 2'. SkyBoT was asked for all seven nights with a radius of 180" (`p4_skybot.json`): the nearest are 2017 QA218 (V 21.8), 125" away on 2013-01-01, and 2010 RP217 (V 22.4), 168" away on 2022-11-23. Nothing at the place. The orbits of Han et al. 2026 (arXiv 2611.18452) do not match. Their TNO-9 has nearly the same a (39.2 au) and i (16.7 deg), but it is 31 au away with e 0.24, and was seen in another part of the sky.
 
 ## Not settled
 - 2010-10-31: the object was 1.4" from a star of r 19.0. With the stars subtracted S/N 4.0: below the limit.
