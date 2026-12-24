@@ -2,6 +2,36 @@
 
 Reviewer session (Fable subagent). Private. Nothing was sent to anyone. Newest entry first. Code: `code_G/rev_*.py`. Work files: `/root/work/g_rev/` on the cloud machine.
 
+## 3. Pixels, measured with my own code (14:20 UTC)
+**Tested.** `code_G/rev_pix.py` (own download of the viewer's CCD image, stars' width from about 280 stars on the CCD, own background, matched-filter S/N map, free Gaussian fit with two widths; nothing from `pix.py` or `p2_lib.py`). Highest peak within 2 arcsec of the listed place; the offset from the listed place was only printed afterwards. Other nights: highest S/N within 0.6 arcsec of the same sky place, six images each, same band first. Positions are on the viewer's WCS (no Gaia tie of mine).
+
+| Object, image | My S/N (map) | Record S/N | My place minus listed (E, N arcsec) | Width / stars | Other nights, highest S/N |
+|---|---|---|---|---|---|
+| p1 180713_035806 g | 23.2 | 20.2 | -0.01, 0.00 | 0.99 | 3.1 (16 images; second highest 2.4) |
+| p1 180713_041303 r (50 s) | 30.8 | 25.1 | 0.00, -0.01 | 0.98 | 3.2 (16 images) |
+| p1 190606_084903 g | 25.5 | 19.1 | +0.01, 0.00 | 1.03 | 2.1 (6) |
+| p1 191005_015224 i | 16.3 | 12.1 | -0.01, -0.01 | 0.94 | 0.9 (6) |
+| p1 221009_024630 z | 7.8 | 6.0 | -0.03, -0.06 | 0.93 | 1.1 (5) |
+| p2 190517_073453 z | 16.8 | 15.6 | +0.01, 0.00 | 0.97 | 1.2 (6) |
+| p2 190606_084903 g | 27.2 | 24.5 | 0.00, +0.02 | 0.96 | 0.6 (6) |
+| p2 210921_023423 z | 11.0 | 8.9 | -0.02, +0.07 | 1.10 | 1.1 (6) |
+| p2 240627_082800 z | 7.5 | 7.3 | -0.02, +0.04 | 0.82 | 1.5 (6) |
+
+The widths in the two pixel directions agree to 15% in every image, and the peak pixel holds 5 to 9% of the light in a 7 x 7 box: not a cosmic ray, not a bad column, not a trail, not a galaxy. Pictures: `s0013_1_3_869_1928_review_G.png`, `s0013_1_3_995_1995_review_G.png`.
+**What follows.** Every source is there, star-like, at the listed place to 0.07 arcsec, and gone on other nights. My S/N values are 3 to 30% higher than the records' (different noise estimate); none is lower. Points against the records: (a) at p1's 2018 place the record says "17 images, at most 1.9"; I get 3.1 and 3.2 in one z image of 2017-08-08 (c4d_170808_003256 region; the other 2017 z image gives 0.7) and worker E reports 3.9 to 4.0. All three are under or near the 3.5 limit and far under the source's 23 to 31, so the detection stands, but the record's 1.9 is too low by my count and it does not mention E's number. Within 1.5 arcsec I see up to 4.0 (z, 2014) and 3.8 (g, 2019-06-07): a faint fixed source may lie about 1 arcsec away, as E says. (b) p2's 2024 source has width 0.82 of the stars (record: 0.81), the narrowest of all; at S/N 7.5 the width is uncertain by about 15%, so this is inside the rule's 0.7 limit but it is the weakest single detection of p2. (c) p1's 2018 sources lie 94 to 105 pixels from the chip edge; no harm seen. (d) 2019-08-08 i for p1 is not in the viewer; nobody in this project has seen its pixels. It rests on the NSC DR2 list alone.
+
+## 1b, result. Forward test for p1 (14:20 UTC)
+The places of entry 1b were pushed at 14:06 UTC (commit ae64b96), the pixels read afterwards (`code_G/rev_fwd.py measure`).
+
+| Exposure | Highest S/N in the 3 sigma region | From my place (E, N arcsec) | chi2 | Width / stars | Found place on other nights | Verdict |
+|---|---|---|---|---|---|---|
+| c4d_190603_044201 g | 24.8 | +0.07, -0.02 | 0.05 | 0.91 | 4.9 in one i image (2019-08-08), under 1 in four others | source at the place; not a clean pass because of the 4.9 (E: wing of a bright star) |
+| c4d_190820_033640 z | 41.2 | -0.67, -0.53 | 7.3 | 1.30 | 34, 12, 7, 5 | a fixed star; not usable (as E found) |
+| c4d_230617_064551 r | 25.1 (28.1 with the noise of undamaged columns) | +0.01, -0.19 | 0.26 | 1.03 | 0.2 and 1.3 (two images only) | pass |
+| c4d_240627_082155 z | 5.7 (6.8 with the noise of undamaged columns) | +0.06, -0.22 | 0.32 | 0.91 | 1.2, 0.8, 0.0, 0.6, 1.3 | pass; a night nobody had looked at |
+
+Predicted errors were 0.15 x 0.07, 0.55 x 0.22 and 0.87 x 0.27 arcsec; the sources lie 0.07, 0.19 and 0.23 arcsec from the places. The 2024 region (3 sigma, 0.3 arcsec added) covers about 14 square arcsec; the stamp holds 2 peaks that high, fixed stars included, in 803 square arcsec, so a chance peak there has a probability of about 0.03, and a chance peak that is also absent on five other nights much less. Weak points: the 2024 source is faint (S/N 6 to 7), sits 31 pixels from the chip edge in a 20 pixel wide strip between columns that the camera pipeline filled in by interpolation (10 pixels away on each side), and the image is one exposure. The 2023 source is 79 pixels from the edge with filled columns 10 pixels away. Measured places (viewer WCS): 2023-06-17 r, MJD 60112.28236, 304.483469 -38.045210; 2024-06-27 z, MJD 60488.34907, 306.878811 -37.842939. **p1 is now seen on eight nights from 2018-07-13 to 2024-06-27 (seven clean), all on the orbit of point 1.** No deep image with an empty place was found for p1: of the 26 nights tried, four exposures held the place and none was empty.
+
 ## 1b. Forward test for p1 with my own orbit: places written before the pixels (14:06 UTC)
 The p1 rule file says "then: list every other DECam exposure 2013 to 2024 on this orbit, write places here, test them". The file holds no such list and no result. I did it (`code_G/rev_fwd.py predict`): my six-position orbit of point 1, 26 nights on which DECam worked in this region, viewer asked for exposures holding the orbit's place. Four exposures of nights not in the fit hold it (one list request failed: layer ls-dr10 for 2017-08-08). Places fixed now, no pixel of them read by me at these places:
 
