@@ -1,10 +1,22 @@
 # STATUS, survey worker M
 
-Updated 13:27 UTC, 24 December 2026. Last field: s0027_1_4, done.
+Updated 13:46 UTC, 24 December 2026. Last field: s0028_1_4, done.
 
-- Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded).
+- Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
 - Peaks are only listed here. Known-object checks: session K. Follow-up: F, G and the lead.
+
+## Peaks worth a look
+| Field | x, y | z | What |
+|---|---|---|---|
+| **S27 1-4 slow** | 819.6, 1979.6 | 12.5 | Inside the box the linking desk wrote before the field was loaded, for S13 1-3 (869, 1928): position and speed. Point-like, steady growth. Session P links both S27 peaks to the ground orbits of session G |
+| **S27 1-4 slow** | 740.1, 1969.5 | 10.6 | Point-like, steady growth. The second S13 1-3 object of session G, says session P |
+| S27 1-4 fast | 80.4, 1173.7 | 13.7 | **Probably a streak along the detector columns, not an object**: `results/part-b/s0027_1_4_x80_y1174.md` |
+| S27 1-4 fast | 262.3, 326.7 | 8.3 | Smeared star residue: drop |
+| S27 1-4 fast | 386.0, 51.5 | 7.8 | 15.7 px/day, z below 8.5: the asteroid-crossing warning in `ALERT-FABLE.md` applies |
+| S27 1-4 fast | 1897.5, 1285.1 | 7.6 | At the threshold, uneven segments: probably chance |
+
+- S28 1-4: the first try stopped on a dropped connection to JPL Horizons; the second resumed from the saved steps.
 
 ## Fields
 Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects in five speed bins, slow to fast.
@@ -15,9 +27,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0005_1_2 | 1 to 6 | 11:8 | 9:2 | 5:0 | 5:0 | 16 23 31 40 47 |  | 2 |
 | s0027_1_4 | 6 to 18 | 36:23 | 10:4 | 5:1 | 3:0 | 18 21 25 27 30 |  | 11 |
 | s0027_1_4 | 1 to 6 | 6:1 | 4:1 | 3:0 | 3:0 | 7 11 16 22 28 |  | 2 |
+| s0028_1_4 | 6 to 18 | 29:6 | 4:0 | 1:0 | 1:0 | 23 26 29 33 35 |  | 5 |
+| s0028_1_4 | 1 to 6 | 5:0 | 4:0 | 1:0 | 1:0 | 9 14 22 30 33 |  | 2 |
 
-Total 6 to 18 px/day, 2 fields: 114:54 at 6.5, 20:7 at 7, 7:1 at 7.5, 5:0 at 8.
-Total 1 to 6 px/day, 2 fields: 17:9 at 6.5, 13:3 at 7, 8:0 at 7.5, 8:0 at 8.
+Total 6 to 18 px/day, 3 fields: 143:60 at 6.5, 24:7 at 7, 8:1 at 7.5, 6:0 at 8.
+Total 1 to 6 px/day, 3 fields: 22:9 at 6.5, 17:3 at 7, 9:0 at 7.5, 9:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -40,3 +54,5 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0027_1_4 | 1 to 6 | fwd | 819.6, 1979.6 | 2048.485 | 4.43, -0.10 | 34.8 | 12.5 | 22.0 | 0.83 | 8/8 |  |
 | s0027_1_4 | 1 to 6 | fwd | 881.0, 15.3 | 2048.485 | 6.44, -0.49 | 18.3 | 12.0 | 21.7 | 0.93 | 8/8 | (55576) Amycus |
 | s0027_1_4 | 1 to 6 | fwd | 740.1, 1969.5 | 2048.485 | 3.97, 0.11 | 31.5 | 10.6 | 22.3 | 0.82 | 8/8 |  |
+| s0028_1_4 | 6 to 18 | fwd | 1785.6, 1320.5 | 2074.485 | 18.39, 1.96 | 6.3 | 46.2 | 19.9 | 0.98 | 8/8 | (145627) 2006 RY102 |
+| s0028_1_4 | 1 to 6 | fwd | 88.5, 378.1 | 2074.500 | 3.74, 0.06 | 39.4 | 11.8 | 22.0 | 0.82 | 7/7 | 2010 PU75 |
