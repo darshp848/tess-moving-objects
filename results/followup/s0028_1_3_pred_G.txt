@@ -1,0 +1,6 @@
+d1 c4d_201107_021140 59160.09196 g RA 330.33977 Dec -30.77265 1 sigma E 335.2 N 432.2 corr 0.98, axes 544.7 x 48.9 arcsec 95% area 501032 sq arcsec exp 90 s orbits 25
+d1 c4d_201107_021339 59160.09333 g RA 330.33977 Dec -30.77264 1 sigma E 335.2 N 432.2 corr 0.98, axes 544.8 x 48.9 arcsec 95% area 501056 sq arcsec exp 90 s orbits 10
+d2 c4d_201107_010808 59160.04784 g RA 333.02068 Dec -23.73383 1 sigma E 688.5 N 534.7 corr 0.92, axes 855.4 x 167.8 arcsec 95% area 2700564 sq arcsec exp 90 s orbits 10
+d2 c4d_201107_011230 59160.05087 g RA 333.02071 Dec -23.73371 1 sigma E 688.5 N 534.7 corr 0.92, axes 855.5 x 167.8 arcsec 95% area 2700856 sq arcsec exp 90 s orbits 5
+d2 c4d_201107_020146 59160.08509 g RA 333.02114 Dec -23.73238 1 sigma E 689.1 N 535.1 corr 0.92, axes 856.2 x 167.8 arcsec 95% area 2704163 sq arcsec exp 90 s orbits 25
+d2 c4d_201107_023335 59160.10718 g RA 333.02142 Dec -23.73152 1 sigma E 689.5 N 535.3 corr 0.92, axes 856.6 x 167.9 arcsec 95% area 2706300 sq arcsec exp 90 s orbits 5
