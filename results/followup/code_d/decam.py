@@ -15,7 +15,7 @@ sel = lambda n, k: next(q for q in fits.open(D0 / 'dec' / f'{n}_{k}_25.fits') if
 
 class Im:
     def __init__(self, n, exp, inj=None):
-        h = sel(n, 'ooi'); d = h.data.astype(float); self.h = h.header; self.w = WCS(h.header); q = sel(n, 'ood').data if (D0 / 'dec' / f'{n}_ood_25.fits').exists() else np.zeros(d.shape); self.exp = exp; self.zp = h.header['MAGZERO']; bad = ~np.isfinite(d) | (q > 0)
+        h = sel(n, 'ooi'); d = h.data.astype(float); self.h = h.header; self.w = WCS(h.header); q = sel(n, 'ood').data if (D0 / 'dec' / f'{n}_ood_25.fits').exists() else np.zeros(d.shape); self.exp = exp; self.zp = h.header['MAGZERO']; bad = ~np.isfinite(d) | ((q > 0) & (q != 7))
         self.t = h.header['MJD-OBS'] + exp / 2 / 86400; self.seeing = self.star_width(d, bad) if inj is None else inj[0]; s = self.seeing / 2.355
         if inj is not None:
             for x, y, m in inj[1]:

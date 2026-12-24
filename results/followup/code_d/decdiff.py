@@ -10,7 +10,7 @@ def load(q, inj=()):
     n, exp = EXP[q]; h = sel(n, 'ooi'); d = h.data.astype(float); dq = sel(n, 'ood').data; w = WCS(h.header); s = SEE[q] / 2.355; zp = h.header['MAGZERO']
     for x, y, m in inj:
         X, Y = int(round(x)), int(round(y)); g = np.s_[Y - 12:Y + 13, X - 12:X + 13]; yy, xx = np.mgrid[Y - 12:Y + 13, X - 12:X + 13]; d[g] += 10**(.4 * (zp - m)) / (2 * np.pi * s * s) * np.exp(-((xx - x)**2 + (yy - y)**2) / 2 / s**2)
-    return d, (dq > 0) | ~np.isfinite(d), w, zp, h.header['MJD-OBS'] + exp / 2 / 86400
+    return d, ((dq > 0) & (dq != 7)) | ~np.isfinite(d), w, zp, h.header['MJD-OBS'] + exp / 2 / 86400
 SEE = [4.92, 5.29]
 
 

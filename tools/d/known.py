@@ -122,7 +122,7 @@ class Known:
         lim = np.where(Un >= 0, np.array(RUN)[Un]*np.maximum(yrs, 3)/10*3/3600, 30.)     # degrees, 3 x runoff
         com = s.z['kind'][idx] == 'C'       # comets carry no U code: use the length of the observed arc
         lim = np.where(com, [1. if s.long[n] else 30. for n in idx], lim)
-        lim = np.minimum(lim, 30.); keep = (lim*3600 > 30)
+        lim = np.minimum(lim, 30.); keep = (lim*3600 > 30) & ~(s.mag(s.look(tr.tm, idx), idx, tr.tm) > 24.5)     # fainter ones are dropped at the end anyway
         idx, lim = idx[keep], lim[keep]; S0 = S[idx]
         out = [s.row('WEAK', idx[h['j']], s.mag(h['o'][None], idx[[h['j']]], tr.tm)[0], h['o'], **h['info']) for h in s.slide(tr, p, S0, lim) if idx[h['j']] not in seen]
         if s.supp is None: return out

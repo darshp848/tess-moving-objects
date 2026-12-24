@@ -3,7 +3,7 @@ sectors for clean unmatched forward peaks with z >= 8 (FOLLOWUP.md, steps 1 to 3
 import json, os, subprocess, sys
 from pathlib import Path
 REPO = Path('/home/user/tess-moving-objects'); FU = '/home/user/fu'; n, d = sys.argv[1:3]
-env = {**os.environ, 'SUPP': '/home/user/data/supp.json', 'ITF': '/home/user/data/mpc/itf.txt.gz', 'NUMBA_NUM_THREADS': '4'}
+env = {**os.environ, 'SUPP': '/home/user/data/supp.json', 'ITF': '/home/user/data/mpc/itf.txt.gz', 'NUMBA_NUM_THREADS': '2'}
 for m, s in (('fast', ''), ('slow', '_slow')):
     f = REPO/f'results/part-d/{n}{s}.json'
     r = subprocess.run([sys.executable, '-W', 'ignore', 'tools/d/field_check.py', '/home/user/data', str(f), d, '7.5'], cwd=REPO, env=env, capture_output=True, text=True); print(r.stdout[-6000:], r.stderr[-800:], flush=True)
