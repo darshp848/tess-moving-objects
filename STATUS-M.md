@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 13:13 UTC, 24 December 2026. Last field: s0005_1_2, done.
+Updated 13:27 UTC, 24 December 2026. Last field: s0027_1_4, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded).
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -13,9 +13,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 |---|---|---|---|---|---|---|---|---|
 | s0005_1_2 | 6 to 18 | 78:31 | 10:3 | 2:0 | 2:0 | 31 35 41 44 48 |  | 11 |
 | s0005_1_2 | 1 to 6 | 11:8 | 9:2 | 5:0 | 5:0 | 16 23 31 40 47 |  | 2 |
+| s0027_1_4 | 6 to 18 | 36:23 | 10:4 | 5:1 | 3:0 | 18 21 25 27 30 |  | 11 |
+| s0027_1_4 | 1 to 6 | 6:1 | 4:1 | 3:0 | 3:0 | 7 11 16 22 28 |  | 2 |
 
-Total 6 to 18 px/day, 1 fields: 78:31 at 6.5, 10:3 at 7, 2:0 at 7.5, 2:0 at 8.
-Total 1 to 6 px/day, 1 fields: 11:8 at 6.5, 9:2 at 7, 5:0 at 7.5, 5:0 at 8.
+Total 6 to 18 px/day, 2 fields: 114:54 at 6.5, 20:7 at 7, 7:1 at 7.5, 5:0 at 8.
+Total 1 to 6 px/day, 2 fields: 17:9 at 6.5, 13:3 at 7, 8:0 at 7.5, 8:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -29,3 +31,12 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0005_1_2 | 1 to 6 | fwd | 564.5, 497.0 | 1450.985 | -6.40, -0.19 | 19.4 | 24.5 | 21.3 | 0.98 | 7/7 | (600217) 2011 QY100 |
 | s0005_1_2 | 1 to 6 | fwd | 338.5, 1850.8 | 1450.985 | -3.37, 0.12 | 46.4 | 12.9 | 22.4 | 0.94 | 8/8 | (535020) 2014 WG509 |
 | s0005_1_2 | 1 to 6 | fwd | 765.4, 1965.0 | 1450.985 | -4.04, -0.22 | 32.5 | 8.2 | 22.8 | 0.82 | 8/8 | (856771) 2011 VZ24 |
+| s0027_1_4 | 6 to 18 | fwd | 80.4, 1173.7 | 2048.464 | 11.21, -3.72 | 14.1 | 13.7 | 21.6 | 0.88 | 7/7 |  |
+| s0027_1_4 | 6 to 18 | fwd | 880.8, 15.1 | 2048.464 | 6.46, -0.49 | 21.3 | 12.0 | 22.0 | 0.81 | 8/8 | (55576) Amycus |
+| s0027_1_4 | 6 to 18 | fwd | 262.3, 326.7 | 2048.464 | 9.62, 3.66 | 15.5 | 8.3 | 20.6 | 0.85 | 8/8 |  |
+| s0027_1_4 | 6 to 18 | fwd | 386.0, 51.5 | 2048.464 | 15.62, -1.43 | 4.5 | 7.8 | 22.2 | 0.87 | 8/8 |  |
+| s0027_1_4 | 6 to 18 | fwd | 1897.5, 1285.1 | 2048.464 | 13.64, -0.51 | 5.3 | 7.6 | 21.9 | 0.88 | 8/8 |  |
+| s0027_1_4 | 6 to 18 | rev | 1922.5, 1665.4 | 2048.464 | -13.50, -3.73 | 6.9 | 7.6 | 22.3 | 0.95 | 7/7 |  |
+| s0027_1_4 | 1 to 6 | fwd | 819.6, 1979.6 | 2048.485 | 4.43, -0.10 | 34.8 | 12.5 | 22.0 | 0.83 | 8/8 |  |
+| s0027_1_4 | 1 to 6 | fwd | 881.0, 15.3 | 2048.485 | 6.44, -0.49 | 18.3 | 12.0 | 21.7 | 0.93 | 8/8 | (55576) Amycus |
+| s0027_1_4 | 1 to 6 | fwd | 740.1, 1969.5 | 2048.485 | 3.97, 0.11 | 31.5 | 10.6 | 22.3 | 0.82 | 8/8 |  |
