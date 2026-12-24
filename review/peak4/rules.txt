@@ -56,3 +56,29 @@ images add it up. It is the same at every place, so it is not a source, but it w
 Fix, applied to all images and all sets: subtract from each image's filtered map (psi) its own median over the cutout.
 If a level remains after this, S/N values are reported as (value - control mean) / control scatter as well as raw.
 Still no held-out image stacked.
+2026-12-24 12:58:38 UTC. Early-only orbit fixed (orbit_early.json, S/N 26.4 on 585 early images, within 0.1" rms of their final orbit). Now reading the held-out images for the first time (extract.py orbit_early.json on ex_early_late late).
+
+2026-12-24 13:08:28 UTC. RESULT T1 (first read of the held-out images): see result_T1_heldout_on_early_orbit.json.
+A = 26.0 at the exact place, 196 rigid controls reach 3.1, 300 scrambled reach 2.5, map maximum 0.35" away. PASS.
+
+2026-12-24 13:08:28 UTC. RULE T7 for Pan-STARRS1 single-epoch images (warps), written before any Pan-STARRS pixel at a
+predicted place has been read. Seen so far: the list of warp names and dates (g 20, r 23, i 15, z 21, y 25, 2009-2014), and
+one warp at RA 150, Dec +30 (unrelated sky) to learn the file format.
+- Orbit: orbit_ztf_all.json, my fit to all my ZTF images 2018-2026, frozen now. Places for the warp mid-times (MJD-OBS +
+  EXPTIME/2), observer Haleakala (lon -156.2571, lat 20.7075, 3048 m). The orbit is carried back 4 to 9 years, so the places
+  have an error. Allowed freedom: the six orbit corrections drawn from the formal covariance of that fit, widened 3 times
+  (2,000 draws, fixed seed) plus the frozen orbit itself. Statistic: highest stack S/N over these draws.
+- Per warp: cutout around the place; the stack of the same skycell and filter, scaled to the warp with bright pixels, is
+  subtracted; matched filter with a Gaussian of the warp's seeing; noise from the robust scatter; pixels flagged in the mask
+  or where the scaled stack is brighter than 5 noise sigma are dropped (with 2 pixels around). A warp whose place is dropped
+  does not count. Bands g, r, i, z are used; y is too shallow. Fluxes are put on the r scale with fixed colours
+  g-r 0.60, r-i 0.28, r-z 0.40. Weights inverse-variance. S/N maps rescaled to unit robust scatter per warp, per-warp
+  median of the filtered map removed (as for ZTF).
+- Controls: the same draws with every place displaced rigidly by 20" to 100" (at least 200 displacements).
+- Depth check first, same code, no freedom: a known object of V 22.3 to 22.8 from JPL (picked by ps1_known_pick.py from
+  catalogue numbers only), stacked at its JPL places. The method counts as deep enough if that object gives S/N >= 5 and
+  >= 0.5 of the S/N its magnitude predicts from my weights. If not, a miss of peak 4 means nothing and I say so.
+- PASS for peak 4: best S/N >= 5 and above every control. FAIL: depth check passed, the weights predict >= 7 for r 22.3,
+  and the best S/N is below the 95th percentile of the controls. Otherwise no decision.
+- If PASS: per-night sums at the best draw are reported, but a night counts as a single-night position only if its own
+  S/N >= 5 (not expected: one warp gives about 2 to 3).
