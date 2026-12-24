@@ -1,6 +1,6 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 11:25 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) starts.**
+Updated 11:35 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) starts.**
 
 ## Gate results (all blind: coordinates not used by the search)
 | Gate | Result |
@@ -26,11 +26,13 @@ Updated 11:25 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) start
 |---|---|---|---|---|
 | 1 | S19 1-1 (1840, 1507) | 17.2 | 11.2 | Peak. r 5.9 au if real. ZTF no detection. No good second sector |
 | 2 | S19 1-2 (848, 803) | 6.9 | 9.1 | Peak. r about 20 au. S73 1-4 could show it, large region |
-| 3 | S23 1-2 (729, 253) | 3.5 | 10.2 | **Linked candidate**: a peak in S50 fits the same orbit (chance about 0.03). r 42 au. Two DECam images of 1 June 2021 show a source 2.5 arcsec from the predicted place, but it is fainter than TESS suggests. Independent images are being checked |
-| 4 | S19 1-4 (72, 1900) | 4.1 | 9.8 | **No match in S59**, where it should have appeared. S73 1-3 is loading |
+| 3 | S23 1-2 (729, 253) | 3.5 | 10.2 | **Seen from the ground.** A blind peak in S50 fits the same orbit. The orbit then predicted the places in DECam archive images, and the object is there: 10 images, 7 nights, 2017 to 2021. a 45.69 au, e 0.16, i 27.9 deg, 42 au from the Sun, V about 22.7. No match in the lists checked. Record: `results/followup/peak3.md`. A second reviewer is trying to break it now |
+| 4 | S19 1-4 (72, 1900) | 4.1 | 9.8 | **Linked candidate.** A blind peak in S73 (z 8.5) lies in the box written down before loading and fits one orbit: a 39.2, e 0.10, i 16.8, 35 au; chance about 0.03. But S59 showed no match, which has to be explained. Ground images are being searched |
+
+"No match in the lists checked" does not mean nobody has found it. Nothing has been sent to anyone; reporting needs the owner's yes.
 
 ## This machine now
-S73 1-3 for peak 4, then 150 backward orbits as injections, then part A of `FIELDS.csv`.
+150 backward orbits as injections, then part A of `FIELDS.csv`, with pauses for second-epoch sectors.
 
 ## Hosts and machine (G0)
 4 vCPU with AVX-512, 15 GB RAM, about 60 GB disk. TESS bucket 124 MB/s. One 30-minute CCD-sector: load 1.7 min, clean 2.5, search both ways 3.5, slow range 2. All hosts in the brief answer except astroarchive.noirlab.edu (no answer).
