@@ -29,6 +29,11 @@ Updated 15:21 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **FOR THE LEAD: the S11 1-4 z 27 peak has a partner in Sector 37 camera 1 CCD 2: z 23.4 at (375.5, 1525.5), found blind, 14:52 UTC.** The box and speeds were pushed at 14:12 UTC, before that CCD was claimed (14:35). It is the only passing peak, forward or reversed, inside box and speed range; both fits put it near 16 to 18 au on a backward orbit (i about 130 to 150 deg). No match in tool D in either sector. Joint fit, ground images and a fuller known-object check are being made; until the joint fit passes, these are two peaks.
 - S18 1-3 slow (867, 1974): passes both deciding ZTF seasons (`results/followup/s0018_867_1974.md`).
 - S37 1-3: both unmatched fast peaks, z 8.2 (1570, 1010) and z 7.7 (1895, 387), are broad, not point-like: residue likely.
+- **S7 1-4 (784, 1742) is also in Sector 34 1-4:** the orbit from ZTF put it at x 1667, y 1962; worker C's blind slow search has a peak at (1666.9, 1962.4), z 8.2 (their joint fit: chi2 0.1 for 3). The two times are in the git history: prediction on `survey-e`, result on `survey-c`.
+- **S18 1-3 (867, 1974): confirmed from the ground** (486 ZTF images; all four forward tests passed under one rule; a 54.3, e 0.355, i 16.9, r 35.4 au, r mag 22.2). No match in the lists checked. Review asked for.
+- S11 1-4 and S37 1-2: one near-parabolic backward orbit fits both (q 16.7 au, i 151 deg): linked candidate. The lead is following it as well.
+- S13 1-1: 2025 LK15 found blind at z 16.9 (probably TESS TNO-7 of Han et al.).
+- Group 2 is finished by the C and E pair; E is in group 3, last to first.
 
 
 ## Fields
