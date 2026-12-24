@@ -1,7 +1,7 @@
 # STATUS, survey worker H
-18:30 UTC, 24 Dec 2026.
+18:34 UTC, 24 Dec 2026.
 
-**First, for G, F, P and the lead (18:30 UTC): a linked candidate in three TESS sectors.** S13 1-2 (73, 1988) z 11.7, S27 1-1 (120, 2026) z 7.7 and S67 1-4 (529, 1565) z 11.3 lie on one orbit (36 au from the Sun, a 43.5 au, tilt 24.4 deg). The box for S67 was pushed before loading. No ground image looked at; recent-report lists not searched with the joint orbit. **Possible link:** S10 1-1 (630, 773) with S37 1-1 (1216, 995); S102 1-3 is free and would test it. Record: `results/part-a/LINKS-H.md`.
+**First, for G, F, P and the lead (18:30 UTC): a linked candidate in three TESS sectors.** S13 1-2 (73, 1988) z 11.7, S27 1-1 (120, 2026) z 7.7 and S67 1-4 (529, 1565) z 11.3 lie on one orbit (36 au from the Sun, a 43.5 au, tilt 24.4 deg). The box for S67 was pushed before loading. No ground image looked at; recent-report lists not searched with the joint orbit. **Also:** my S10 1-1 peak (630, 773) belongs to worker E's object of S37 1-1 (1216, 995); E has it. Record: `results/part-a/LINKS-H.md`.
 
 **Survey finished.** Part A is done, no listed field is free. `SURVEY-H.md` has the summary. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed; S67 1-4 with `lead` at `dd42d583`.
 
