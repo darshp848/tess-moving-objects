@@ -25,7 +25,7 @@ def run(d, mode, thr=7.5):
     print('V50 (50% of all), ceiling: all', out['V50_all'], ' tracks on chip 70% or more', out['V50_full_tracks'])
     for a, b in zip(e, e[1:]):
         k = (R >= a) & (R < b); out['by_rate'].append([round(a, 1), round(b, 1), int(k.sum()), *v50(k)]); print(f'  {a:.1f} to {b:.1f} px/day: n {k.sum()}, V50 {out["by_rate"][-1][3]}, ceiling {out["by_rate"][-1][4]}')
-    m = (V < 21.25) & ~ok; print('missed brighter than 21.25 (x, y, V, px/day, on-chip share, raw z):', [(round(I[i]['x']), round(I[i]['y']), round(V[i], 2), round(R[i], 1), round(fr[i], 2), round(float(raw[i]), 1)) for i in np.where(m)[0]])
+    m = (V < 21.25) & ~ok; print('missed brighter than 21.25 (x, y, V, px/day, on-chip share, raw z):', [(round(I[i]['x']), round(I[i]['y']), round(float(V[i]), 2), round(float(R[i]), 1), round(float(fr[i]), 2), round(float(raw[i]), 1)) for i in np.where(m)[0]])
     json.dump(out, open(f'{d}/completeness_{mode}.json', 'w'), default=float); return out
 
 
