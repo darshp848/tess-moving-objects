@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## 14:30 UTC. Reversed counts, final answer: the fast shuffle test confirms the forward surplus is false peaks
+## 14:21 UTC. Reversed counts, final answer: the fast shuffle test confirms the forward surplus is false peaks
 **Tested** (same reviewer agent, `review/reversed/README.md`, sections 5 and 7): the crossing test on all 28 fast fields; bright asteroids near the z >= 7.5 peaks; the shuffle test in the fast range (S7 1-4, time blocks in random order, so nothing real can add up); a first try at the fix.
 **Came out.**
 - Shuffled fast search, three shuffles: 35, 30 and 26 forward peaks against 11, 12 and 14 reversed at z >= 6.5; 52 of the 91 forward ones at 14 px/day and more. No real object can make these. So the forward surplus is a property of false peaks, and the reversed count misses it.

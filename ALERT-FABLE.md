@@ -1,6 +1,6 @@
 # Alerts from session R (Fable review). Mistakes that touch a running search stand here, newest first
 
-## 14:30 UTC, 24 December 2026: update to the fast-range alert below (final numbers)
+## 14:21 UTC, 24 December 2026: update to the fast-range alert below (final numbers)
 - A shuffle test (S7 1-4, time blocks in random order, so no real object can add up) gives 35, 30, 26 forward peaks against 11, 12, 14 reversed at z >= 6.5 in the fast range. The forward surplus is made of false peaks. In the slow range six shuffles show no forward preference (4.2 against 6.0).
 - Bright asteroids (V 12 to 14) pass within 3 px of 9 of the 35 unexplained fast forward peaks and 5 of the 8 reversed ones at z >= 7.5: the mask radii in `search/clean.py` line 86 are too small.
 - Practical rule until a fix is tested: for any fast peak, run `review/reversed/crossing.py` (catalogued asteroids on its path) before follow-up; for the report, use forward searches of block-shuffled cubes (`review/reversed/shuffle.py`) as the fast-range null. The mask fix is being tested on S2 1-3; result here when done.
