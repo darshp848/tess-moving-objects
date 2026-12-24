@@ -17,7 +17,7 @@
 
 **What this means.** A real pair of TESS peaks has c1 of 0.01 to 0.05, and the whole desk makes one or two chance links of that size. So a TESS pair alone can hardly pass the rule; a third sector or a ground image has to decide.
 
-## For the lead and session G, 13:36 UTC: both S13 1-3 slow peaks come back in Sector 27
+## For the lead and session G, 13:34 UTC: both S13 1-3 slow peaks come back in Sector 27
 Worker M searched S27 1-4 after its boxes were written here (13:02 UTC; claimed by M at 13:13). `tools/p/pair.py`, all 18 pairs of S13 1-3 slow (z >= 7.5) with S27 1-4 slow (z >= 6.5) tried, two link:
 
 | | S13 1-3 slow | S27 1-4 slow | Orbit from the two TESS lines only | chi2 for 3 | Orbit of session G from the ground |
