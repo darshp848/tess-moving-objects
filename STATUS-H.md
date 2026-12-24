@@ -1,9 +1,9 @@
 # STATUS, survey worker H
-16:17 UTC, 24 Dec 2026.
+16:36 UTC, 24 Dec 2026.
 
 Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
-**See also `ALERT-H.md`.** **For the lead: peaks that rest on almost no data pass the cuts, in both directions.** All four reversed peaks of z 9 or more in the whole survey so far use under 10% of the usual weight. So do 13 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
+**See also `ALERT-H.md`.** **For the lead: peaks that rest on almost no data pass the cuts, in both directions.** At 16:36 UTC, over 268 result files, 4 of 6 reversed peaks of z 9 or more use under 10% of the usual weight. So do 14 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
 
 **Check on S19 1-2 (finished 12:57 UTC): identical to the lead's file.** All counts, both depths and every peak of z 7 or more agree to the printed digits, in both speed ranges. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at x 848, y 803 z 9.1. No reversed peak at 7.5.
 
@@ -27,12 +27,13 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0017_1_1 | 42:32 / 3:2 / 2:0 | 25 28 31 34 37 | 9:4 / 2:0 / 1:0 | 9 12 18 23 27 | 13 |
 | s0030_1_1 | 66:38 / 8:7 / 2:1 | 29 32 35 40 42 | 5:1 / 4:1 / 1:0 | 13 20 30 34 39 | 21 |
 | s0035_1_2 | 67:44 / 7:1 / 3:0 | 31 33 37 41 42 | 6:4 / 2:2 / 2:0 | 13 22 31 36 43 | 14 |
-| s0030_1_2 | - | - | - | - | 0 |
+| s0030_1_2 | 81:30 / 13:4 / 2:0 | 35 38 43 46 49 | 14:7 / 5:0 / 4:0 | 18 24 33 40 44 | 17 |
+| s0031_1_1 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 11 fields, forward:reversed: 660:377 at 6.5, 86:42 at 7, 19:5 at 7.5, 12:2 at 8.  
-Total 1 to 6 px/day, 11 fields, forward:reversed: 65:20 at 6.5, 36:4 at 7, 26:0 at 7.5, 23:0 at 8.  
+Total 6 to 18 px/day, 12 fields, forward:reversed: 741:407 at 6.5, 99:46 at 7, 21:5 at 7.5, 13:2 at 8.  
+Total 1 to 6 px/day, 12 fields, forward:reversed: 79:27 at 6.5, 41:4 at 7, 30:0 at 7.5, 27:0 at 8.  
 
-Claimed, not finished: s0030_1_2.
+Claimed, not finished: s0031_1_1.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -50,6 +51,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 | Picture clean: point-like, steady growth in all six parts, odd bins stronger than even (5.6, 2.6). Path passes a star near its end. Second epoch in part A: S31 1-3 |
 | s0030_1_1_fast_fwd2 | 138.1, 1370.9 | -13.64, 0.75 | 11.3 | 7.68 | 22.5 | 0.9 | Smeared along the motion, two thirds of the signal from one short stretch (days 2131 to 2133), chi 27 for 7. Residue; drop |
 | s0010_1_1_fast_fwd4 | 1499.7, 1819.0 | -14.03, -2.18 | 12.3 | 7.57 | 22.9 | 0.93 | Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful |
+| s0030_1_2_fast_fwd2 | 1216.6, 246.2 | -17.21, -5.2 | 4.8 | 7.54 | 22.7 | 0.97 | Bright asteroid crossing: more than half of the signal in one jump on day 2123 (streak in part 2/6). Drop |
 
 ## Forward peaks that match a known object
 
@@ -89,6 +91,11 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0035_1_2_fast_fwd3 | 681.4, 1412.6 | -8.15, -0.52 | 15.6 | 10.71 | 22.6 | 0.89 | (559239) 2015 BF568 |
 | s0035_1_2_slow_fwd1 | 1307.5, 1688.8 | -3.2, -0.07 | 43.2 | 46.3 | 20.1 | 0.87 | (90482) Orcus |
 | s0035_1_2_slow_fwd2 | 706.2, 740.1 | -3.57, 0.03 | 39.9 | 9.11 | 22.6 | 0.71 | (543376) 2014 BE70 |
+| s0030_1_2_fast_fwd1 | 936.3, 610.2 | -14.1, 5.38 | 11.9 | 18.53 | 20.9 | 0.9 | C/2018 S3 (TESS) |
+| s0030_1_2_slow_fwd1 | 405.8, 498.2 | -3.93, -0.14 | 34.3 | 16.83 | 21.9 | 0.94 | (728767) 2010 RF64 |
+| s0030_1_2_slow_fwd2 | 115.9, 1286.4 | -3.72, 0.3 | 38.3 | 13.91 | 22.2 | 0.84 | (834655) 2010 RD188 |
+| s0030_1_2_slow_fwd3 | 497.2, 1225.2 | -3.49, 0.16 | 49.0 | 9.13 | 22.6 | 0.8 | 2014 WA556 |
+| s0030_1_2_slow_fwd4 | 1172.8, 720.3 | -3.65, 0.26 | 54.1 | 8.45 | 22.7 | 0.73 | 2014 SS373 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -105,7 +112,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
 | 0 to 20 | 3 | 3 | 3 |
-| 20 to 21 | 3 | 3 | 3 |
-| 21 to 21.5 | 6 | 6 | 6 |
-| 21.5 to 22 | 12 | 12 | 12 |
-| 22 to 22.5 | 21 | 12 | 8 |
+| 20 to 21 | 4 | 4 | 4 |
+| 21 to 21.5 | 7 | 7 | 7 |
+| 21.5 to 22 | 13 | 13 | 13 |
+| 22 to 22.5 | 22 | 13 | 9 |
