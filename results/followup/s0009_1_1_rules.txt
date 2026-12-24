@@ -47,3 +47,8 @@ Thu Dec 24 17:58:21 UTC 2026 Further image, place written before looking: 6 June
 PLACE c4d_190606_230807 g RA 150.58903 Dec -15.19116 1 sigma 39.7 x 15.5
 CCDs {}
 A source S/N >= 5 in the 95% region, absent on other nights and star-like, that fits one orbit (chi2 p > 0.01), extends the arc to 129 days.
+Thu Dec 24 18:00:03 UTC 2026 The viewer holds no CCD of 6 June 2019. Instead: 12 March 2018, r and g, two of each 24 min apart, place 203 x 52 arcsec (1 sigma), a year before. Rule before looking: a source in both r exposures (S/N >= 4.5 each) moving between them as the orbit says (within 0.9 arcsec), absent on other nights, S/N >= 3 in at least one g exposure, and one orbit with everything else (chi2 p > 0.01). If more than one source does this, none is taken.
+PLACE c4d_180312_060456 r RA 155.04167 Dec -13.68411 1 sigma 203 x 52, from the first 0.00 E 0.00 N
+PLACE c4d_180312_062843 r RA 155.04096 Dec -13.68394 1 sigma 203 x 52, from the first -2.49 E 0.62 N
+PLACE c4d_180312_060258 g RA 155.04173 Dec -13.68413 1 sigma 203 x 52, from the first 0.20 E -0.05 N
+PLACE c4d_180312_062645 g RA 155.04101 Dec -13.68396 1 sigma 203 x 52, from the first -2.30 E 0.57 N
