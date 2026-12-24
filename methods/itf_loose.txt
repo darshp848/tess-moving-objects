@@ -1,0 +1,8 @@
+strict and mag < 21.8 or none window +-0 d: mean per field all 0.02, cam 1 0.06, |lat|<20 0.05; fields with one or more: all 0.02, |lat|<20 0.03; max 2
+strict and mag < 21.8 or none window +-15 d: mean per field all 0.19, cam 1 0.68, |lat|<20 1.55; fields with one or more: all 0.08, |lat|<20 0.42; max 21
+strict and mag < 21.8 or none window +-30 d: mean per field all 0.50, cam 1 1.88, |lat|<20 4.08; fields with one or more: all 0.13, |lat|<20 0.75; max 28
+strict and mag < 21.8 or none window +-60 d: mean per field all 0.88, cam 1 3.23, |lat|<20 6.35; fields with one or more: all 0.18, |lat|<20 0.85; max 32
+loose and mag < 21.8 or none window +-0 d: mean per field all 0.08, cam 1 0.26, |lat|<20 0.38; fields with one or more: all 0.06, |lat|<20 0.28; max 3
+loose and mag < 21.8 or none window +-15 d: mean per field all 0.39, cam 1 1.37, |lat|<20 2.70; fields with one or more: all 0.14, |lat|<20 0.68; max 27
+loose and mag < 21.8 or none window +-30 d: mean per field all 0.91, cam 1 3.35, |lat|<20 6.67; fields with one or more: all 0.18, |lat|<20 0.82; max 40
+loose and mag < 21.8 or none window +-60 d: mean per field all 1.46, cam 1 5.37, |lat|<20 10.18; fields with one or more: all 0.23, |lat|<20 0.88; max 45
