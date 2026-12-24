@@ -2,6 +2,7 @@
 Not a blind detection. Called by refloor.run for jobs of kind "light". V - T = V_catalogue - (20.44 - 2.5 log10 flux)."""
 import json, numpy as np
 from types import SimpleNamespace
+from scipy.interpolate import CubicSpline
 from search import clean
 from search.known import load_known
 from . import fixed
@@ -13,8 +14,8 @@ def main(d, out, mode='slow', lo=1., hi=6.2):
         if not (lo <= o['rate_px_day'] <= hi and o['V'] < 22.5 and o.get('src') == 'jpl') or len(o.get('track', [])) < 5: continue
         tr = np.array(o['track'], float)
         if tr[0, 0] > t[0] + 1.1 or tr[-1, 0] < t[-1] - 1.1: continue
-        k = np.polynomial.Polynomial.fit(tr[:, 0], tr[:, 1], 7), np.polynomial.Polynomial.fit(tr[:, 0], tr[:, 2], 7); q = np.c_[k[0](t), k[1](t)]; e = max(abs(k[0](tr[:, 0]) - tr[:, 1]).max(), abs(k[1](tr[:, 0]) - tr[:, 2]).max())
-        if q.min() < 8 or q.max() > 2039 or e > .15: continue
+        k = [CubicSpline(tr[:, 0], tr[:, i]) for i in (1, 2)]; q = np.c_[k[0](t), k[1](t)]          # daily JPL places
+        if q.min() < 8 or q.max() > 2039: continue
         X.append(q); L.append(dict(name=o['name'], V=o['V'], px_day=o['rate_px_day'], r=o['r_au'], x=o['x'], y=o['y']))
     R = [dict(a, **(b or {})) for a, b in zip(L, fixed.rescore(d, F, np.array(X), nctl=60))] if X else []
     for r in R:
