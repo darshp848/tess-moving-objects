@@ -1,0 +1,5 @@
+181005 c4d_181005_065524 decam-780759-S22 g star width " 1.18 zero point, stars, scatter [nan  3.  0.] 5-sigma depth nan
+181005 c4d_181005_065715 decam-780760-S22 r star width " 1.02 zero point, stars, scatter [29.27  6.    0.09] 5-sigma depth 23.49
+181005 c4d_181005_070501 decam-780765-S16 r star width " 0.98 zero point, stars, scatter [29.39 15.    0.04] 5-sigma depth 23.65
+181005 c4d_181005_070613 decam-780766-S16 g star width " 1.11 zero point, stars, scatter [29.65 13.    0.03] 5-sigma depth 24.07
+   other nights that are deep enough (S/N of common stars over 0.6 of ours): [('161013', 0.64), ('181007', 1.44), ('181007', 1.23), ('181101', 0.76), ('181110', 0.81), ('181110', 0.66), ('181112', 0.89), ('181113', 1.65), ('190218', 0.64), ('190222', 1.01), ('191207', 0.71), ('200224', 1.16), ('200224', 1.14), ('200314', 2.67), ('200317', 0.88), ('201023', 1.41), ('210225', 0.62)] left out [('161013', 0.0), ('170808', 0.31), ('181101', 0.57), ('200208', 0.53), ('210217', 0.52)] 38 s

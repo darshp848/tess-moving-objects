@@ -1,0 +1,15 @@
+{"window": [-752.6, -719.6], "orbit": "orbitJ.pkl", "listed": 34, "used": 34, "filters": {"zg": 11, "zr": 23}, "nights": 15, "orbits": 1501, "spread": 64.8, "places": 198, "median": 3.44, "top": [4.44, 4.51, 4.82], "depth5": 22.46} 4 dropped 13 s
+  injected r 21.9 {'median_sn': 6.3, 'found': 0.91} 19 s
+  injected r 22.2 {'median_sn': 5.1, 'found': 0.64} 25 s
+  injected r 22.5 {'median_sn': 4.3, 'found': 0.21} 30 s
+30 s
+{"window": [-769.1, -703.1], "orbit": "orbitJ.pkl", "listed": 54, "used": 54, "filters": {"zg": 22, "zr": 32}, "nights": 25, "orbits": 1501, "spread": 88.3, "places": 148, "median": 3.59, "top": [4.53, 4.57, 4.85], "depth5": 22.7} 14 dropped 20 s
+  injected r 21.9 {'median_sn': 7.6, 'found': 1.0} 28 s
+  injected r 22.2 {'median_sn': 5.9, 'found': 0.83} 37 s
+  injected r 22.5 {'median_sn': 4.9, 'found': 0.52} 46 s
+46 s
+{"window": [-784.1, -688.1], "orbit": "orbitJ.pkl", "listed": 68, "used": 68, "filters": {"zg": 28, "zr": 40}, "nights": 31, "orbits": 1501, "spread": 129.7, "places": 28, "median": 3.68, "top": [4.03, 4.65, 5.24], "depth5": 22.92} 14 dropped 24 s
+  injected r 21.9 {'median_sn': 8.7, 'found': 0.0} 32 s
+  injected r 22.2 {'median_sn': 7.1, 'found': 0.0} 40 s
+  injected r 22.5 {'median_sn': 5.9, 'found': 0.0} 48 s
+48 s
