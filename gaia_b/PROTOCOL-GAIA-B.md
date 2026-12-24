@@ -41,3 +41,5 @@ A link that counts and matches no JPL body or moon is checked by Gaia's tag, the
 
 **24 December 2026, 16:47 UTC. Second search of the whole band, before looking.** The eight extra boxes gave 162 accepted links, all known, in 10 minutes. So the same search now runs on every box of 20 degrees in ecliptic longitude (from 0) and 12 degrees in latitude (-22 to -10, -10 to +2, +2 to +14, +14 to +26): 72 boxes, folders 580 to 1530.
 Same linker, same G-limit rule, same rule for a link to count. Order: by latitude band as listed. No new box after 17:35 UTC; what is not reached is listed.
+
+**24 December 2026, 17:00 UTC.** The same band is run as a control sky (2-day blocks moved by 0.15 to 0.5 deg, Gaia's orbit mirrored, seed 900), same limits and rules.
