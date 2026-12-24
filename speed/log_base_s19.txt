@@ -1,0 +1,44 @@
+START 19 1 2 1798134681
+1798134785 loaded s0019_1_2 579 bins 103s
+1798134785 known asteroids masked: 148
+1798134829 clean fast row 0 44s
+1798134829 clean fast row 128 44s
+1798134830 clean fast row 256 44s
+1798134832 clean fast row 384 46s
+1798134875 clean fast row 512 89s
+1798134875 clean fast row 640 89s
+1798134875 clean fast row 768 89s
+1798134875 clean fast row 896 89s
+1798134913 clean fast row 1024 128s
+1798134919 clean fast row 1152 134s
+1798134919 clean fast row 1280 134s
+1798134921 clean fast row 1408 136s
+1798134962 clean fast row 1536 177s
+1798134970 clean fast row 1664 184s
+1798134970 clean fast row 1792 184s
+1798134970 clean fast row 1920 184s
+1798135357 FIELD s0019_1_2 fwd {'6.5': 55, '6.75': 19, '7': 6, '7.25': 3, '7.5': 3, '7.75': 3, '8': 3, '9': 3} rev {'6.5': 34, '6.75': 11, '7': 7, '7.25': 3, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [24.4, 26.53, 30.11, 32.01, 34.6] time {'load': 103, 'clean': 184, 'search': 240, 'depth': 91}
+1798135357   PEAK z 47.4 x 1724.3 y 1308.8 v 9.47 0.19 V 19.6 shape 0.94 [{'name': '(54598) Bienor', 'V': 19.17, 'sep': 0.2}]
+1798135357   PEAK z 9.9 x 1455.1 y 1370.9 v 6.85 -1.11 V 22.4 shape 0.84 [{'name': '(613619) 2006 UX184', 'V': 22.0, 'sep': 0.1}]
+1798135357   PEAK z 9.1 x 848.3 y 803.2 v 6.89 0.80 V 22.6 shape 0.69 []
+1798135357   KNOWN {'name': '(54598) Bienor', 'V': 19.17, 'rate': 9.46, 'r': 14.484, 'x': 1724.9, 'y': 1309.9, 'on_chip': [1816.08, 1841.33], 'z': np.float32(47.383835)}
+1798135357   KNOWN {'name': '(613619) 2006 UX184', 'V': 22.0, 'rate': 6.91, 'r': 20.646, 'x': 1455.4, 'y': 1371.6, 'on_chip': [1816.08, 1841.33], 'z': 9.925563209811816}
+1798135357 known asteroids masked: 148
+1798135370 clean slow row 0 13s
+1798135370 clean slow row 128 13s
+1798135370 clean slow row 256 13s
+1798135370 clean slow row 384 13s
+1798135380 clean slow row 512 23s
+1798135380 clean slow row 640 23s
+1798135382 clean slow row 768 25s
+1798135382 clean slow row 896 25s
+1798135393 clean slow row 1024 36s
+1798135393 clean slow row 1152 36s
+1798135393 clean slow row 1280 36s
+1798135393 clean slow row 1408 36s
+1798135404 clean slow row 1536 46s
+1798135405 clean slow row 1664 47s
+1798135405 clean slow row 1792 47s
+1798135405 clean slow row 1920 47s
+1798135498 FIELD s0019_1_2 fwd {'6.5': 13, '6.75': 5, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} rev {'6.5': 11, '6.75': 6, '7': 2, '7.25': 2, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [11.35, 16.32, 23.88, 29.11, 33.08] time {'load': 0, 'clean': 47, 'search': 21, 'depth': 63}
+END 19 1 2 1798135498
