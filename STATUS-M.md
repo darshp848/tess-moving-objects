@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 16:12 UTC, 24 December 2026. Running: S28 1-2.
+Updated 16:17 UTC, 24 December 2026. Last field: s0028_1_2, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -96,7 +96,7 @@ Test in a third sector. Rule: a forward slow peak of z 6.5 or more in this box w
 - Are strong unmatched peaks piled up near x 80? Four of mine are (S1 1-2 twice, S13 1-2, S27 1-4). Over all 147 unmatched forward peaks of z 8 and more from all workers the x places are even (7 of 147 below x 128, 9 expected), and known objects are found at x 73 to 96 as well. So this is no sign of an instrument effect.
 - S13 1-2 slow (73, 1988): session K lists one weak entry, 2026 GS28 (U 8, arc 64 days), which would have to be shifted 16.8 deg along its orbit; 67 of 1,145 moved tracks get such an entry by chance. So it stays unexplained.
 - S1 1-2 fast (90, 635) z 33: JPL asked at 15:50 UTC. No comet or far asteroid within 1.9 deg at a fitting speed, and nothing with a rate like the track within 0.3 deg. The motion does not copy Mars (25 deg away), Saturn or Neptune: each fits worse than a straight line. So it is not a planet ghost of the simple kind. Session K's lists are still to be asked.
-- **Box test for S1 1-1 fast (1338, 471), z 9.0: no match.** 81% of its allowed orbits fall on S28 1-1 (box x 663 to 2047, y 893 to 1095, 7.9 px/day). No fast or slow peak of z 6.5 or more joins it on one orbit. That counts against the peak; 19% of the orbits miss the CCD, and at z 9.0 in S1 it should have been seen.
+- **Box test for S1 1-1 fast (1338, 471), z 9.0: no match.** 81% of its allowed orbits fall on S28 1-1 (box x 663 to 2047, y 893 to 1095, 7.9 px/day). No fast or slow peak of z 6.5 or more joins it on one orbit (corrected 16:14 UTC: when this line was first pushed at 16:12, the fast list had not been finished; all 67 fast peaks have now been fitted one by one, none with a probability over 0.001; no slow peak passes the link rule of `pair.py`). That counts against the peak; 19% of the orbits miss the CCD, and at z 9.0 in S1 it should have been seen.
 
 ## Fields
 Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects: median at 6 to 10, 10 to 14, 14 to 18 px/day (fast range) or at 1 to 2.7, 2.7 to 4.3, 4.3 to 6 (slow range).
@@ -129,9 +129,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0001_1_2 | 1 to 6 | 12:6 | 4:0 | 4:0 | 2:0 | 16 25 31 |  | 2 |
 | s0028_1_1 | 6 to 18 | 67:45 | 9:5 | 3:1 | 1:0 | 32 39 42 |  | 14 |
 | s0028_1_1 | 1 to 6 | 6:4 | 4:0 | 3:0 | 2:0 | 17 31 38 |  | 2 |
+| s0028_1_2 | 6 to 18 | 72:50 | 8:3 | 3:0 | 3:0 | 30 38 42 |  | 15 |
+| s0028_1_2 | 1 to 6 | 7:3 | 3:2 | 1:0 | 0:0 | 18 33 39 |  | 2 |
 
-Total 6 to 18 px/day, 13 fields: 732:486 at 6.5, 110:53 at 7, 38:6 at 7.5, 26:0 at 8.
-Total 1 to 6 px/day, 13 fields: 93:57 at 6.5, 43:10 at 7, 30:0 at 7.5, 23:0 at 8.
+Total 6 to 18 px/day, 14 fields: 804:536 at 6.5, 118:56 at 7, 41:6 at 7.5, 29:0 at 8.
+Total 1 to 6 px/day, 14 fields: 100:60 at 6.5, 46:12 at 7, 31:0 at 7.5, 23:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -212,3 +214,7 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0028_1_1 | 1 to 6 | fwd | 526.5, 1089.4 | 2074.500 | -5.28, -0.41 | 26.7 | 18.1 | 21.5 | 0.93 | 7/7 |  |
 | s0028_1_1 | 1 to 6 | fwd | 1947.2, 1298.5 | 2074.500 | -3.36, -0.01 | 47.0 | 12.4 | 22.3 | 0.81 | 7/7 |  |
 | s0028_1_1 | 1 to 6 | fwd | 47.2, 122.0 | 2074.500 | -3.42, 0.02 | 46.4 | 7.5 | 22.2 | 0.88 | 6/6 |  |
+| s0028_1_2 | 6 to 18 | fwd | 752.4, 356.6 | 2074.485 | -11.50, -1.01 | 15.6 | 16.3 | 21.5 | 0.89 | 8/8 | C/2011 J2 (LINEAR) |
+| s0028_1_2 | 6 to 18 | fwd | 1386.2, 1590.2 | 2074.485 | -11.21, -0.21 | 10.4 | 11.5 | 22.3 | 0.95 | 8/8 | (773892) 2022 SJ21 |
+| s0028_1_2 | 6 to 18 | fwd | 126.7, 1046.1 | 2074.485 | -7.55, 0.94 | 16.7 | 8.1 | 22.8 | 0.77 | 6/7 |  |
+| s0028_1_2 | 1 to 6 | fwd | 2038.9, 1543.1 | 2074.500 | -5.52, -0.26 | 26.8 | 7.5 | 22.3 | 0.84 | 4/4 |  |
