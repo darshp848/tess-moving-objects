@@ -73,3 +73,43 @@ Pass for an image: a source with S/N >= 5 inside the 95% ellipse (chi2 < 5.99, 0
 Thu Dec 24 14:56:28 UTC 2026 ADDITION to rule 3, before pixels at these places were looked at. An object with q 16.7 au and e about 1 is probably a comet and may be diffuse, so TESS (21 arcsec pixels) can see much more light than a star filter in DECam. Disclosure: in the first loose NSC DR2 list (12:40 UTC, no magnitude or width cut) one pair, 15 Feb g RA 217.13131 Dec -30.47931 (g 23.7) and 27 Feb i RA 216.57156 Dec -30.60241 (i 22.6, width 2.4 arcsec in 0.86 arcsec seeing), fitted an orbit and was set aside as noise; it lies near the places above. So these two images are not blind any more either. The z images of 15 July and the VST images are blind. Test for every image: Gaussian filters of the star width and of sigma 1.2 and 2.0 arcsec, catalogue sources masked; best S/N in the 95% ellipse against 200 equal ellipses nearby (p < 0.02 for each filter set as a whole) and nothing at the place on other nights.
 Thu Dec 24 15:11:28 UTC 2026 RESULT OF RULE 3 (DECam, star to 2 arcsec filters): FAIL. 15 Feb g best S/N 6.3 at RA 217.13130 Dec -30.47928 (g about 23.6, the faint source already disclosed; equal regions reach 4.1 in the median), 27 Feb i: nothing (6.2 is a fixed star's edge, control median 6.4), 15 July z second exposure 3.4 (control 4.4); the first z exposure misses the place. An object of V 21.3 that looks like a star is excluded at these places.
 RULE 4, before any map with wider filters was made: the light may be spread over many arcsec. Background from a 270 pixel (70 arcsec) mesh, NSC sources and cosmic rays masked, filters of sigma 2, 3.5 and 5 arcsec. Statistic: sum over the three DECam images (g, i, z) of the S/N at the places of one orbit, over 3000 orbits of the two-track fit, best filter. Control: the same with 300 common offsets of 40 to 180 arcsec. Pass: above 99% of the controls and S/N >= 3 in at least two images on that orbit. Injected Gaussian sources of total V 21.3 with sigma 2, 4 and 6 arcsec show what would be found.
+Thu Dec 24 15:12:22 UTC 2026 Rule 4, change: cells with S/N above 9 in one image are masked (saturated stars missing from NSC gave controls of 70,000). Made after seeing that p was 0.69 with those controls; the best orbit itself (sum 5.7; g 3.7, i 4.6, z 1.5) was printed at the same time.
+
+Thu Dec 24 15:16:45 UTC 2026
+RULE 5, blind images of other nights and years, places from the two TESS tracks only (e not limited), written before any pixel or source list at these places was looked at:
+c4d_170406_040158 57849.16693 z RA 230.91988 Dec -28.28228  1 sigma 168.1 x 7.9 ('ls-dr11', 'decam-637600-S13', 'z')
+c4d_170406_040556 57849.16968 z RA 230.91967 Dec -28.28228  1 sigma 168.1 x 7.9 ('ls-dr11', 'decam-637602-S1', 'z')
+c4d_170407_054933 57850.24133 z RA 230.83708 Dec -28.28110  1 sigma 167.5 x 7.9 ('ls-dr11', 'decam-638054-S18', 'z')
+c4d_170407_084505 57850.36355 r RA 230.82750 Dec -28.28093  1 sigma 167.5 x 7.9 ('ls-dr11', 'decam-638140-S13', 'r')
+c4d_170407_084635 57850.36477 g RA 230.82741 Dec -28.28093  1 sigma 167.5 x 7.9 ('ls-dr11', 'decam-638141-S13', 'g')
+c4d_170407_090227 57850.37560 r RA 230.82656 Dec -28.28091  1 sigma 167.5 x 7.9 ('ls-dr11', 'decam-638150-S1', 'r')
+c4d_170407_090356 57850.37680 g RA 230.82647 Dec -28.28091  1 sigma 167.5 x 7.9 ('ls-dr11', 'decam-638151-S1', 'g')
+c4d_180523_044748 58261.20032 z RA 218.25429 Dec -29.08454  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750142-N25', 'z')
+c4d_180523_044935 58261.20156 z RA 218.25418 Dec -29.08451  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750143-N25', 'z')
+c4d_180523_045122 58261.20280 z RA 218.25407 Dec -29.08449  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750144-N25', 'z')
+c4d_180523_045310 58261.20405 i RA 218.25397 Dec -29.08447  1 sigma 46.3 x 4.5 no pixels in the viewer at this place
+c4d_180523_045458 58261.20529 i RA 218.25386 Dec -29.08444  1 sigma 46.3 x 4.5 no pixels in the viewer at this place
+c4d_180523_045645 58261.20654 i RA 218.25376 Dec -29.08442  1 sigma 46.3 x 4.5 no pixels in the viewer at this place
+c4d_180523_045832 58261.20768 r RA 218.25366 Dec -29.08439  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750148-N25', 'r')
+c4d_180523_050003 58261.20874 r RA 218.25357 Dec -29.08437  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750149-N25', 'r')
+c4d_180523_050134 58261.20979 r RA 218.25348 Dec -29.08435  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750150-N25', 'r')
+c4d_180523_050305 58261.21078 g RA 218.25339 Dec -29.08433  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750151-N25', 'g')
+c4d_180523_050426 58261.21172 g RA 218.25331 Dec -29.08431  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750152-N25', 'g')
+c4d_180523_050547 58261.21265 g RA 218.25323 Dec -29.08429  1 sigma 46.3 x 4.5 ('ls-dr10', 'decam-750153-N25', 'g')
+c4d_180713_004850 58312.03409 r RA 214.95956 Dec -28.06526  1 sigma 30.5 x 8.9 no pixels in the viewer at this place
+c4d_180713_005044 58312.03541 r RA 214.95950 Dec -28.06523  1 sigma 30.5 x 8.9 no pixels in the viewer at this place
+c4d_190814_002000 58709.01476 z RA 206.64968 Dec -28.09300  1 sigma 14.8 x 4.5 ('ls-dr11', 'decam-886382-N22', 'z')
+c4d_200202_082433 58881.35056 r RA 209.69330 Dec -30.81114  1 sigma 18.4 x 2.4 ('ls-dr11', 'decam-929099-N7', 'r')
+c4d_200202_082532 58881.35124 r RA 209.69328 Dec -30.81115  1 sigma 18.4 x 2.4 no pixels in the viewer at this place
+c4d_210226_072049 59271.30705 i RA 200.92055 Dec -31.05520  1 sigma 13.6 x 2.6 no pixels in the viewer at this place
+c4d_210301_075203 59274.32833 i RA 200.72896 Dec -31.05625  1 sigma 13.1 x 2.6 ('ls-dr10', 'decam-970176-S3', 'i')
+c4d_210301_083149 59274.35661 i RA 200.72711 Dec -31.05624  1 sigma 13.0 x 2.6 no pixels in the viewer at this place
+c4d_210302_064519 59275.28211 i RA 200.66704 Dec -31.05559  1 sigma 12.9 x 2.6 ('ls-dr10', 'decam-970419-N24', 'i')
+c4d_210725_233551 59420.98341 g RA 192.69846 Dec -27.91870  1 sigma 22.4 x 4.4 ('ls-dr11', 'decam-1019889-N16', 'g')
+c4d_210725_233651 59420.98410 g RA 192.69846 Dec -27.91869  1 sigma 22.4 x 4.4 no pixels in the viewer at this place
+c4d_220628_224403 59758.94744 r RA 186.63257 Dec -27.77654  1 sigma 64.8 x 6.9 no pixels in the viewer at this place
+c4d_220629_224629 59759.94912 r RA 186.61593 Dec -27.75318  1 sigma 65.0 x 6.9 no pixels in the viewer at this place
+c4d_230416_061739 60050.26278 r RA 183.88076 Dec -29.05863  1 sigma 103.8 x 5.6 no pixels in the viewer at this place
+c4d_240115_072224 60324.30762 r RA 183.41931 Dec -28.88512  1 sigma 125.6 x 6.5 no pixels in the viewer at this place
+Step 1, per night: a source at S/N >= 5 (star filter or 1.2 arcsec filter) inside the 95% ellipse, S/N < 3.5 at that place on other nights, not a cosmic ray; where a night has several exposures the source must be in at least two of them. Brightness is reported, not used, since the object may be diffuse or fainter than TESS suggests.
+Step 2, pass: such sources on at least two nights that fit one orbit with both TESS tracks (chi2 p > 0.01; 0.2 arcsec per ground position, 8 arcsec per TESS point). Then the orbit predicts the other nights to about an arcsecond, and at least one more night must show it. Shifted places (50) give the chance rate. Order: 1 and 2 March 2021 i, 23 May 2018, then the rest.
