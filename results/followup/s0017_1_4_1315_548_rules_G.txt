@@ -23,3 +23,20 @@ PLAN for ZTF, fixed now. These are the same ZTF difference images B used (day -7
  (2) My own orbit: n-body (session F's nb.py, Sun + 8 planets), free 6-parameter fit to those positions (ZTF topocentric) + the 9 TESS track points (6 arcsec each, seen from TESS, JPL Horizons). Compared with B's two-body elements.
  (3) Ordinary-orbit test: the same fit held to e <= 0.35 and 3.5 <= a <= 5.3 au (Hilda, Trojan, outer belt), many starts. "Ordinary orbit excluded" if its best chi2 exceeds the free fit's by more than 25; "not excluded" if by less than 9; between: open.
  (4) Windows [-70,-46] and [45,75]: S/N at my orbit's place and the best S/N within +-40 arcsec, against the same statistic at 200 shifted places 60 to 150 arcsec away... limited by the cutout size: I use offsets up to 45 arcsec and shifted centres inside the cutouts. A source there with S/N >= 5 and p < 0.01 means the orbit drifts; nothing means it is fainter there or gone.
+
+Thu Dec 24 13:50:45 UTC 2026 RESULTS so far (ZTF images of 2019, the same B used; measurement, not a test).
+ Six windows count (S/N 5.4 to 13.7, each within 0.3 arcsec of B's orbit): mean days -32.5, -17.1, +1.5, +2.6, +4.9, +10.4. Windows -13..-4, -4..0, +13..+25, +25..+45 are too shallow in my lists (S/N 3.8, 4.1, 2.7, 3.9) and do not count.
+ All 290 usable images of day -42 to +42 on B's orbit: S/N 22.7, r 22.01; highest elsewhere within 45 arcsec 3.7.
+ My n-body free fit to the six positions + TESS: chi2 13.0 for 30 numbers; a 42.86, e 0.8821, i 7.472, node 288.673, peri 117.89, q 5.055, r 5.123 au. B's two-body: 42.85, 0.882, 7.472, 288.674, 117.91, 5.055. Same orbit.
+ Day -68 to -46 (35 images, 5-sigma depth r 22.56): S/N 1.7 at the orbit, highest within 5 arcsec 2.7, highest within 45 arcsec 3.2. No source. Brightness in my windows: r 21.9 (day +2), 22.14 (day -17), 22.39 (day -32).
+ JPL sb_ident (asteroids and comets, 0.4 x 0.4 deg, 2019-10-20 08:00 and 2019-11-12 06:00 at the orbit's places): only (621475) 2008 WD149, 40 arcsec away on 20 October but moving twice as fast in another direction, and one more 777 arcsec away; no comet. November asteroid query not back yet.
+
+PREDICTION TEST IN THE 2020 SEASON, fixed now, before any 2020 image list or pixel is read.
+ My orbit (fit to 2019 only) puts the object at opposition on about 12 December 2020: RA 79.8 Dec +27.4 (galactic latitude about -5 deg), 5.49 au from the Sun, 4.50 au from Earth.
+ Formal 1 sigma region there: about 220 x 3 arcsec, long axis along the path. Expected r 22.3 if it reflects like in 2019 (0.33 mag fainter by distance); a comet could differ.
+ Images: every ZTF difference image IRSA lists at the nominal place for MJD 59180 to 59210 (solar elongation above 160 deg), read with B's loader and its cuts.
+ Orbits: 1000 draws from my fit's covariance with all errors multiplied by 1.5, kept if they stay within +-330 arcsec of the nominal place (the cutout size). No refit, no free shift.
+ Statistic: highest stacked S/N over those orbits. Control: the same set of orbits moved rigidly to 200 places 15 to 60 arcsec off the line (random directions, at least 12 arcsec across the line), same statistic.
+ PASS: S/N >= 5 and p < 0.01 (no control as high, or at most 1 of 200). Then the best orbit's offset along the line and its r magnitude are reported, and the wording becomes "confirmed from the ground by stacked ZTF images of two seasons (one telescope, no single image shows it)".
+ FAIL: no pass although the stack's 5-sigma depth at the nominal place is r 22.8 or deeper: the object is not on this orbit in December 2020 or is at least 0.5 mag fainter than expected. If the depth is shallower than 22.8, the test says nothing and I say so.
+ Either way the 2019 result stays what it is: one season of ZTF and one TESS sector = linked candidate.
