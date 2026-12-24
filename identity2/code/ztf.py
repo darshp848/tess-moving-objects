@@ -19,9 +19,10 @@ def seen(X, t0, t, ob, P, M, c, e, n):
         for k in range(len(t)): z = D[k] @ c[k]; o[i, k, 0] = (D[k] @ e[k]) / z * 206264.806; o[i, k, 1] = (D[k] @ n[k]) / z * 206264.806
     return o
 def centre(C, mjd):
-    jd = np.atleast_1d(mjd) + 2400000.5; X = states(C['P'][:1], C['F'], C['o0']); D = core.look(X[0], float(C['t0']), core.utc2tdb(jd), core.ground(jd, 'I41'), core.P, core.MASS); D /= np.linalg.norm(D, axis=1)[:, None]; return np.degrees(np.arctan2(D[:, 1], D[:, 0])) % 360, np.degrees(np.arcsin(D[:, 2]))
+    jd = np.atleast_1d(mjd) + 2400000.5; X = states(C.get('best', C['P'][:1]), C['F'], C['o0']); D = core.look(X[0], float(C['t0']), core.utc2tdb(jd), core.ground(jd, 'I41'), core.P, core.MASS); D /= np.linalg.norm(D, axis=1)[:, None]; return np.degrees(np.arctan2(D[:, 1], D[:, 0])) % 360, np.degrees(np.arcsin(D[:, 2]))
+WIN = {'1': (0, [(-45, 45)]), '2': (1, [(-45, 45)]), '3a': (0, [(-130, -45), (45, 130)]), '3b': (0, [(200, 480)])}
 def lister(nm, s):
-    C = cloud(nm); mid = C['mid'][s - 1] - 2400000.5; R = {}; bad = []
+    s = str(s); C = cloud(nm); mid = C['mid'][WIN[s][0]] - 2400000.5; R = {}; bad = []
     def one(d):
         ra, de = centre(C, mid + d); q = dict(POS=f'{ra[0]:.5f},{de[0]:.5f}', ct='csv', WHERE=f'obsjd>{mid + d - 4 + 2400000.5:.4f} AND obsjd<{mid + d + 4 + 2400000.5:.4f}')
         c = W / f'q_{nm}_{s}_{d:.0f}.csv'
@@ -34,16 +35,18 @@ def lister(nm, s):
             time.sleep(3)
         return d, None
     with ThreadPoolExecutor(2) as p:
-        for d, L in p.map(one, np.arange(-41, 45, 8.)):
+        for d, L in p.map(one, np.concatenate([np.arange(a + 4, b + 4, 8.) for a, b in WIN[s][1]])):
             if L is None: bad.append(float(d)); continue
             for x in L:
                 j = float(x['obsjd']) - 2400000.5
-                if abs(j - mid) <= 45 and int(x['infobits']) < 33554432: im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; R[im] = dict(image=im, mjd=j, day=j - mid, filt=x['filtercode'], exptime=float(x['exptime']), maglim=float(x['maglimit']))
+                if any(a <= j - mid <= b for a, b in WIN[s][1]) and int(x['infobits']) < 33554432: im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; R[im] = dict(image=im, mjd=j, day=j - mid, filt=x['filtercode'], exptime=float(x['exptime']), maglim=float(x['maglimit']))
     g = {}; [g.setdefault((int(r['mjd']), r['filt']), []).append(r) for r in R.values() if r['maglim'] > 20]; rows = sorted((r for v in g.values() for r in sorted(v, key=lambda r: -r['maglim'])[:8]), key=lambda r: r['mjd'])
     json.dump(dict(rows=rows, listed=len(R), no_answer=bad), open(W / f'{nm}_{s}_list.json', 'w')); print(nm, s, 'listed', len(R), 'kept', len(rows), {f: sum(r['filt'] == f for r in rows) for f in ('zg', 'zr', 'zi')}, 'nights', len({int(r['mjd']) for r in rows}), 'no answer', bad)
 def cut(nm, s, secs=100):
     sys.path.insert(0, str(core.DL.parent / 'linker/tools/b')); import ztf_stack as Z
-    C = cloud(nm); rows = json.load(open(W / f'{nm}_{s}_list.json'))['rows']; d = W / f'{nm}_{s}'; d.mkdir(exist_ok=True); t0 = time.time(); todo = [r for r in rows if not (d / (r['image'] + '.npz')).exists()]
+    C = cloud(nm); g = W / f'{nm}_frozen.npz'
+    if str(s)[0] == '3': C['best'] = np.load(g)['p'][:1]           # cut around the frozen orbit
+    rows = json.load(open(W / f'{nm}_{s}_list.json'))['rows']; d = W / f'{nm}_{s}'; d.mkdir(exist_ok=True); t0 = time.time(); todo = [r for r in rows if not (d / (r['image'] + '.npz')).exists()]
     def one(r):
         if time.time() - t0 > secs: return 0
         t = r['mjd'] + r['exptime'] / 2 / 86400; ra, de = centre(C, t); f = d / (r['image'] + '.npz')
@@ -136,11 +139,11 @@ def mags(C, p, D):
 def test(nm, order=(1, 2), n=2000):
     t0 = time.time(); C = cloud(nm); A, B = (loadcut(nm, s) for s in order); R = dict(name=nm, order=order, images=[len(A['rows']), len(B['rows'])], dropped=[A['bad'], B['bad']]); T = tracks(C, C['P'], A); z, _ = search(T, A['psi'], A['phi'], 0., 0., True, 99991); sh = shifted(T, A['psi'], A['phi'], shifts(n, 11), True)
     R['fit'] = dict(sn=round(float(z), 2), shifted_median=round(float(np.median(sh)), 2), shifted_max=round(float(sh.max()), 2), as_good=int((sh >= z).sum()), of=n); R['fit']['passes'] = bool(z >= 7 and (sh >= z).sum() < n * .005); print(R, round(time.time() - t0), 's', flush=True)
-    p, zz = posterior(C, A); Tb = tracks(C, p, B); w = np.ptp(Tb, 0); v, _ = search(Tb, B['psi'], B['phi'], 0., 0., False, 0); s2 = shifted(Tb, B['psi'], B['phi'], shifts(n, 12), False)
+    p, zz = posterior(C, A); np.savez(W / f'{nm}_frozen.npz', p=p, z=zz) if order == (1, 2) else None; Tb = tracks(C, p, B); w = np.ptp(Tb, 0); v, _ = search(Tb, B['psi'], B['phi'], 0., 0., False, 0); s2 = shifted(Tb, B['psi'], B['phi'], shifts(n, 12), False)
     R['best_in_posterior'] = round(float(zz[0]), 2); R['predict'] = dict(sn=round(float(v), 2), best_orbit_only=round(float(one_sn(Tb[0], B['psi'], B['phi'], 0., 0.)), 2), shifted_median=round(float(np.median(s2)), 2), shifted_max=round(float(s2.max()), 2), as_good=int((s2 >= v).sum()), of=n, bundle_width_arcsec=w.max(0).round(1).tolist()); R['predict']['passes'] = bool(v >= 5 and (s2 >= v).sum() < n * .005); R['mags'] = [mags(C, p[0], A), mags(C, p[0], B)]
     R['elements'] = {k: round(float(x), 3) for k, x in core.elements(core.tostate(p[0], C['F'], C['o0']), float(C['t0'])).items()}; R['seconds'] = round(time.time() - t0); print(json.dumps(R), flush=True); json.dump(R, open(W / f"{nm}_test_{''.join(map(str, order))}.json", 'w'), indent=1); return R
 if __name__ == '__main__':
     k, nm = sys.argv[1:3]
-    if k == 'list': [lister(nm, s) for s in (1, 2)]
-    if k == 'cut': cut(nm, int(sys.argv[3]), float(sys.argv[4]) if len(sys.argv) > 4 else 100)
+    if k == 'list': [lister(nm, s) for s in (sys.argv[3:] or ('1', '2'))]
+    if k == 'cut': cut(nm, sys.argv[3], float(sys.argv[4]) if len(sys.argv) > 4 else 100)
     if k == 'test': test(nm, tuple(map(int, sys.argv[3])) if len(sys.argv) > 3 else (1, 2))

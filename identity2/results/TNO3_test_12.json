@@ -1,0 +1,101 @@
+{
+ "name": "TNO3",
+ "order": [
+  1,
+  2
+ ],
+ "images": [
+  82,
+  18
+ ],
+ "dropped": [
+  {
+   "noise 1.72": 1,
+   "noise 2.07": 1,
+   "noise 1.81": 1,
+   "noise 1.80": 1,
+   "noise 2.33": 1,
+   "noise 2.64": 1,
+   "noise 2.13": 1,
+   "noise 2.40": 1,
+   "noise 1.89": 1,
+   "noise 1.87": 1
+  },
+  {
+   "noise 1.75": 1,
+   "noise 2.02": 1,
+   "noise 1.72": 1,
+   "noise 1.90": 1
+  }
+ ],
+ "fit": {
+  "sn": 14.89,
+  "shifted_median": 4.41,
+  "shifted_max": 14.71,
+  "as_good": 0,
+  "of": 2000,
+  "passes": true
+ },
+ "best_in_posterior": 14.91,
+ "predict": {
+  "sn": 4.27,
+  "best_orbit_only": -0.97,
+  "shifted_median": 2.68,
+  "shifted_max": 4.75,
+  "as_good": 4,
+  "of": 2000,
+  "bundle_width_arcsec": [
+   34.0,
+   32.400001525878906
+  ],
+  "passes": false
+ },
+ "mags": [
+  {
+   "zg": [
+    37,
+    7.6,
+    22.78
+   ],
+   "zr": [
+    45,
+    12.9,
+    22.21
+   ],
+   "expected_sn": {
+    "22.0": 18.4,
+    "22.5": 11.6
+   }
+  },
+  {
+   "zg": [
+    7,
+    -0.0,
+    40.5
+   ],
+   "zr": [
+    8,
+    -1.3,
+    40.0
+   ],
+   "zi": [
+    3,
+    0.2,
+    24.27
+   ],
+   "expected_sn": {
+    "22.0": 7.3,
+    "22.5": 4.6
+   }
+  }
+ ],
+ "elements": {
+  "a": 55.515,
+  "e": 0.35,
+  "i": 27.145,
+  "node": 1.201,
+  "q": 36.099,
+  "r": 39.463
+ },
+ "seconds": 45
+}

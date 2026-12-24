@@ -1,0 +1,103 @@
+{
+ "name": "P9",
+ "order": [
+  1,
+  2
+ ],
+ "images": [
+  33,
+  15
+ ],
+ "dropped": [
+  {
+   "noise 2.01": 1,
+   "noise 2.22": 1,
+   "noise 1.84": 1,
+   "noise 2.11": 1,
+   "mostly empty": 3,
+   "ValueError('image depth 23.0 not credibl": 1,
+   "HTTPError('404 Client Error: Not Found f": 1,
+   "ValueError('image depth 24.0 not credibl": 1,
+   "noise 1.86": 1,
+   "noise 1.90": 1,
+   "noise 2.17": 1,
+   "noise 1.88": 1,
+   "noise 1.82": 1,
+   "noise 2.10": 1
+  },
+  {
+   "noise 1.71": 1,
+   "noise 1.98": 1
+  }
+ ],
+ "fit": {
+  "sn": 10.23,
+  "shifted_median": 3.76,
+  "shifted_max": 5.15,
+  "as_good": 0,
+  "of": 2000,
+  "passes": true
+ },
+ "best_in_posterior": 10.2,
+ "predict": {
+  "sn": 4.96,
+  "best_orbit_only": 1.48,
+  "shifted_median": 3.15,
+  "shifted_max": 6.51,
+  "as_good": 54,
+  "of": 2000,
+  "bundle_width_arcsec": [
+   74.30000305175781,
+   44.900001525878906
+  ],
+  "passes": false
+ },
+ "mags": [
+  {
+   "zg": [
+    11,
+    3.7,
+    22.73
+   ],
+   "zr": [
+    22,
+    9.6,
+    21.92
+   ],
+   "expected_sn": {
+    "22.0": 10.0,
+    "22.5": 6.3
+   }
+  },
+  {
+   "zg": [
+    3,
+    -0.0,
+    40.5
+   ],
+   "zr": [
+    10,
+    1.7,
+    23.24
+   ],
+   "zi": [
+    2,
+    0.0,
+    26.66
+   ],
+   "expected_sn": {
+    "22.0": 6.3,
+    "22.5": 4.0
+   }
+  }
+ ],
+ "elements": {
+  "a": 39.54,
+  "e": 0.226,
+  "i": 29.03,
+  "node": 2.07,
+  "q": 30.62,
+  "r": 33.048
+ },
+ "seconds": 23
+}

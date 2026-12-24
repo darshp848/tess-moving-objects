@@ -1,0 +1,87 @@
+{
+ "name": "A13",
+ "order": [
+  1,
+  2
+ ],
+ "images": [
+  97,
+  13
+ ],
+ "dropped": [
+  {
+   "mostly empty": 3
+  },
+  {}
+ ],
+ "fit": {
+  "sn": 12.28,
+  "shifted_median": 5.31,
+  "shifted_max": 11.28,
+  "as_good": 0,
+  "of": 2000,
+  "passes": true
+ },
+ "best_in_posterior": 12.3,
+ "predict": {
+  "sn": 3.88,
+  "best_orbit_only": 2.5,
+  "shifted_median": 2.75,
+  "shifted_max": 5.56,
+  "as_good": 56,
+  "of": 2000,
+  "bundle_width_arcsec": [
+   49.400001525878906,
+   27.200000762939453
+  ],
+  "passes": false
+ },
+ "mags": [
+  {
+   "zg": [
+    24,
+    2.4,
+    23.63
+   ],
+   "zr": [
+    73,
+    12.2,
+    22.55
+   ],
+   "expected_sn": {
+    "22.0": 21.3,
+    "22.5": 13.4
+   }
+  },
+  {
+   "zg": [
+    4,
+    0.0,
+    30.95
+   ],
+   "zr": [
+    7,
+    2.1,
+    22.93
+   ],
+   "zi": [
+    2,
+    2.4,
+    21.63
+   ],
+   "expected_sn": {
+    "22.0": 6.3,
+    "22.5": 4.0
+   }
+  }
+ ],
+ "elements": {
+  "a": 69.852,
+  "e": 0.546,
+  "i": 19.107,
+  "node": 27.341,
+  "q": 31.717,
+  "r": 37.576
+ },
+ "seconds": 46
+}
