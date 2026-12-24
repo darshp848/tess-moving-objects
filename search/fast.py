@@ -20,8 +20,8 @@ def lib(name='fast', flags=('-ffp-contract=off', '-fno-math-errno', '-fno-trappi
 L = lib(); P = ctypes.c_void_p; I = ctypes.c_int; G = ctypes.c_long; F = ctypes.c_float
 L.fr_read.argtypes = [P, I, I, P, P]; L.fr_read.restype = G; L.fr_cells.argtypes = [P, P]; L.fr_add.argtypes = [P, P, P, I]; L.fr_add.restype = F; L.fr_half.argtypes = [P, I, P]
 L.cl_read.argtypes = [P, I, I, I, P, P, I, I, I, I, I, P]; L.med0.argtypes = [P, I, I, I, I, P]; L.take.argtypes = [P, I, I, I, I, P, P]; L.submed.argtypes = [P, I, I, P]
-L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P]
-L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, I, I, I, I, P, P, G, F, F, P, P, I, I, I]; L.filt.restype = F
+L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P, P]
+L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, P, I, I, I, I, P, P, G, ctypes.c_double, F, P, P, I, I, I]; L.filt.restype = F
 for _f in (L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
 p = lambda a: a.ctypes.data
 
@@ -106,7 +106,6 @@ def block(X, t, cfg, tn, O):
     """Same steps as clean.block. The residual times w goes to O (T, P); returns w, sigma per pixel, scale per bin."""
     from .clean import splines
     from .clib import L as C0
-    from scipy.linalg import eigh
     T, Pn = X.shape; s = (np.maximum(tn, 1e-3) / np.median(tn)).astype('f4'); md = np.empty(Pn, 'f4'); L.med0(p(X), T, Pn, 3, 0, p(md)); L.submed(p(X), T, Pn, p(md)); S0 = splines(t, cfg['knot']).astype('f4')
     sg = np.empty(Pn, 'f4'); cuts = [(a, min(a + CH, Pn)) for a in range(0, Pn, CH)]
     def rms(Z, m, s0): L.med0(p(Z), T, m, 9, 1, p(s0)); s0 *= np.float32(1.4826); s0 += np.float32(1e-9); C0.crms0(p(Z), T, m, p(s0)); np.maximum(s0, np.float32(1e-3), out=s0); return s0
@@ -114,14 +113,15 @@ def block(X, t, cfg, tn, O):
     B = _buf[T] if {b - a for a, b in cuts} <= set(_buf[T]) else _buf[T].update({m: [np.empty((T, m), 'f4') for _ in range(4)] for m in {b - a for a, b in cuts}}) or _buf[T]
     def proj(Q, y, tmp, z, of=None): np.matmul(Q, Q.T @ (y if of is None else of), out=tmp); np.subtract(y, tmp, out=z)
     for it in range(2):
-        w = 1 / s; Q = np.ascontiguousarray(np.linalg.qr(S0 * w[:, None])[0]); C = np.zeros((T, T), 'f4')
+        w = 1 / s; Q = np.linalg.qr(S0 * w[:, None])[0]
         for a, b in cuts:
-            m = b - a; y, z, tmp, y2 = B[m]; L.take(p(X), T, Pn, a, m, p(w), p(y)); proj(Q, y, tmp, z); s0 = rms(z, m, np.empty(m, 'f4')); L.divclip(p(z), T, m, p(s0), 4.); C += z @ z.T
-        U = eigh(C, subset_by_index=[T - cfg['npc'], T - 1], driver='evr', overwrite_a=True, check_finite=False)[1]; Q = np.ascontiguousarray(np.linalg.qr(np.c_[Q, U.astype('f4')])[0])
+            m = b - a; y, z, tmp, y2 = B[m]; L.take(p(X), T, Pn, a, m, p(w), p(y)); proj(Q, y, tmp, z); s0 = rms(z, m, np.empty(m, 'f4')); L.divclip(p(z), T, m, p(s0), 4.); L.put(p(O), T, Pn, a, m, p(z))
+        # one product of the whole block and the same solver as before: the last component is decided by rounding, and weak peaks follow it
+        U = np.linalg.eigh(O @ O.T)[1][:, -cfg['npc']:]; Q = np.linalg.qr(np.c_[Q, U])[0]
         for a, b in cuts:
             m = b - a; y, z, tmp, y2 = B[m]; L.take(p(X), T, Pn, a, m, p(w), p(y)); proj(Q, y, tmp, z); s0 = rms(z, m, np.empty(m, 'f4')); L.unclip(p(y), p(z), T, m, p(s0), p(y2))
             proj(Q, y, tmp, z, y2); sg[a:b] = rms(z, m, np.empty(m, 'f4')); L.put(p(O), T, Pn, a, m, p(z))
-        h = (Q * Q).sum(1); f = np.empty(T, 'f4'); L.rowrms(p(O), T, Pn, p(sg), p(f)); f = np.maximum(f, 1e-2) / np.sqrt(np.maximum(1 - h, .05))
+        h = (Q * Q).sum(1); f = np.empty(T, 'f4'); L.rowrms(p(O), T, Pn, p(sg), p(f), ctypes.cast(C0.crms1, P)); f = np.maximum(f, 1e-2) / np.sqrt(np.maximum(1 - h, .05))
         if it == 0: s = s * f; s = np.maximum(s / np.median(s), .6).astype('f4')
     s = s * f; s = np.maximum(s, .6 * np.median(s)); s[h > .5] = 1e3
     return w, sg, s.astype('f4')
@@ -150,18 +150,18 @@ def work(a, strip=None, half=None):
     t0 = np.array([b['btjd'] for b in meta['bins']]); idx = np.array([b['bin'] for b in meta['bins']]); tn = np.array([b['noise'] for b in meta['bins']]); cube = np.load(d / srcn, mmap_mode='r')
     ya, yb = max(0, y0 - 4), min(2048, y0 + BLK + 4); h = yb - ya; T = len(bins); cy = min(BLK, 2048 - y0)
     t = np.array([t0[g].mean() for g in bins]); nz = np.array([np.sqrt((tn[g]**2).sum()) / len(g) for g in bins]); go = np.r_[0, np.cumsum([len(g) for g in bins])].astype('i4'); ix = np.concatenate([idx[g] for g in bins]).astype('i4')
-    N, D, norm = [np.lib.format.open_memmap(d / f'{n}_{mode}{tag}.npy', mode='r+') for n in ('N', 'D', 'norm')]; mk = masked(meta, t, cfg, ya, yb); R = {}; IA = {}; IB = {}; pool = []; X = np.empty((T, h * BLK), 'f4'); nb = 2048 // BLK; y00 = 0
+    N, D, norm = [np.lib.format.open_memmap(d / f'{n}_{mode}{tag}.npy', mode='r+') for n in ('N', 'D', 'norm')]; mk = masked(meta, t, cfg, ya, yb); R = {}; SG = {}; RT = {}; SC = {}; pool = []; X = np.empty((T, h * BLK), 'f4'); nb = 2048 // BLK; y00 = 0
     k0, k1 = (0, nb) if half is None else (half * nb // 2, (half + 1) * nb // 2)          # blocks to write; their neighbours are cleaned too
     if strip is not None: cube = strip(cube, ya, yb); y00 = ya
     def emit(k):
         tri = [k - 1, k, k + 1]; ok = [0 <= j < nb for j in tri]; q = mk[(mk[:, 2] >= k * BLK - 3) & (mk[:, 2] < (k + 1) * BLK + 3)].copy(); q[:, 2] -= k * BLK; q = np.ascontiguousarray(q)
         arr = lambda M: (P * 3)(*[p(M[j]) if o else None for j, o in zip(tri, ok)])
         K = np.ascontiguousarray(prf.kernel(prf.model(meta['sector'], meta['cam'], meta['ccd'], k * BLK + BLK / 2, y0 + BLK / 2), 3).astype('f4'))
-        norm[y0 // BLK, k] = L.filt(arr(R), arr(IA), arr(IB), T, h, y0 - ya, cy, p(K), p(q), len(q), UN, UD, p(N), p(D), 2048, y0, k * BLK)
+        norm[y0 // BLK, k] = L.filt(arr(R), arr(SG), arr(RT), arr(SC), T, h, y0 - ya, cy, p(K), p(q), len(q), UN, UD, p(N), p(D), 2048, y0, k * BLK)
     for k in range(max(k0 - 1, 0), min(k1 + 1, nb)):
         L.cl_read(p(cube), 2048, cube.shape[1], y00, p(ix), p(go), T, ya, h, k * BLK, BLK, p(X))
         Z = pool.pop() if pool else np.empty_like(X); w, sg, s = block(X, t, cfg, nz, Z)
-        sg = np.ascontiguousarray(np.maximum(sg, .6 * np.percentile(sg, 20)), 'f4'); IA[k] = np.empty(h * BLK, 'f4'); L.finish(p(Z), T, h * BLK, p(w), p(s), p(sg), cfg['clip'], cfg['red'], int(mode == 'slow'), p(IA[k])); IB[k] = 1 / s**2
+        sg = np.ascontiguousarray(np.maximum(sg, .6 * np.percentile(sg, 20)), 'f4'); SG[k] = sg; SC[k] = s; RT[k] = np.empty(h * BLK, 'f4'); L.finish(p(Z), T, h * BLK, p(w), p(s), p(sg), cfg['clip'], cfg['red'], int(mode == 'slow'), p(RT[k]))
         q = mk[(mk[:, 2] >= k * BLK) & (mk[:, 2] < (k + 1) * BLK)]; Z.reshape(T, h, BLK)[q[:, 0], q[:, 1], q[:, 2] - k * BLK] = 0; R[k] = Z
         if k - 1 >= k0: emit(k - 1)
         if k - 2 in R: pool.append(R.pop(k - 2))
@@ -306,6 +306,44 @@ def ahead(sec, cam, ccd):
     q = subprocess.Popen(['nice', '-n', '10', sys.executable, '-m', 'search.fast', 'ahead', *map(str, (sec, cam, ccd))], cwd=H.parent, stdout=log, stderr=log, start_new_session=True); (d / 'ahead.pid').write_text(str(q.pid)); return q
 
 
+@functools.lru_cache(4)
+def _at(sector, cam, ccd, t0, stamp):
+    """Place and possible velocities of every known object at t0, as known.match computes them, once for all peaks."""
+    from .known import load_known, CubicSpline
+    Z, XY, VS = [], [], []
+    for z in load_known(sector, cam, ccd):
+        vs = [(z['vx'], z['vy'])]
+        if len(z.get('track', ())) > 1:
+            A = np.array(z['track']); t = A[:, 0]
+            if not t[0] - 1.5 <= t0 <= t[-1] + 1.5: continue
+            if len(t) > 3: X, Y = CubicSpline(t, A[:, 1:3])(t0)
+            else: X, Y = np.interp(t0, t, A[:, 1]), np.interp(t0, t, A[:, 2])
+            for hw in (3, 6):
+                q = np.abs(t - t0) <= hw
+                if q.sum() > 2: vs.append((np.polyfit(t[q], A[q, 1], 1)[0], np.polyfit(t[q], A[q, 2], 1)[0]))
+        else:
+            if not z['on_chip'][0] - .5 <= t0 <= z['on_chip'][1] + .5: continue
+            X, Y = z['x'] + z['vx'] * (t0 - z['btjd_mid']), z['y'] + z['vy'] * (t0 - z['btjd_mid'])
+        Z.append(z); XY.append((X, Y)); VS.append(vs)
+    return Z, np.array(XY, float).reshape(-1, 2), VS
+
+
+def match_known(sector, cam, ccd, t0, x, y, vx, vy, tol_px, tol_v):
+    from .known import OUT, load_known
+    f = OUT / f's{sector:04}_c{cam}_ccd{ccd}.json'; f.exists() or load_known(sector, cam, ccd); Z, XY, VS = _at(sector, cam, ccd, t0, f.stat().st_mtime_ns); out = []
+    s = np.hypot(XY[:, 0] - x, XY[:, 1] - y)
+    for i in np.where(s <= tol_px)[0]:
+        dv = float(min(np.hypot(a - vx, b - vy) for a, b in VS[i]))
+        if dv <= tol_v: out.append({**Z[i], 'sep_px': round(float(s[i]), 2), 'dv': round(dv, 3)})
+    return sorted(out, key=lambda z: z['sep_px'])
+
+
+def known_aside(sec, cam, ccd):
+    from .known import OUT
+    if (OUT / f's{sec:04}_c{cam}_ccd{ccd}.json').exists(): return None
+    return subprocess.Popen([sys.executable, '-m', 'search.known', *map(str, (sec, cam, ccd))], cwd=H.parent, stdout=subprocess.DEVNULL)
+
+
 def wait_ahead(sec, cam, ccd):
     """If a process of ahead() is still at work on this field, wait for its end; if it died, the normal way starts from the beginning."""
     f = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}' / 'ahead.pid'
@@ -318,4 +356,4 @@ def wait_ahead(sec, cam, ccd):
 
 if __name__ == '__main__':
     from . import load, known, prf
-    a = list(map(int, sys.argv[2:5])); load.main(*a); known.load_known(*a); prf.raw(*a); print('ahead: ready', flush=True)
+    a = list(map(int, sys.argv[2:5])); q = known_aside(*a); load.main(*a); q and q.wait(); known.load_known(*a); prf.raw(*a); print('ahead: ready', flush=True)

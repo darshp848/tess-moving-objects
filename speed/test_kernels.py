@@ -16,9 +16,9 @@ for m, k in (('fast', 1), ('slow', 3)):
     K = np.outer(*[np.exp(-(np.arange(7) - 3.1)**2 / 3)] * 2).astype('f4'); K /= K.sum(); n = clean.corr(r1[:, :, 124:260], K)[:, 4:132, 4:132]; v = clean.corr(i1[:, :, 124:260], K * K)[:, 4:132, 4:132]
     bad = (np.abs(n[:, ::2, ::2]) > 4 * np.sqrt(np.maximum(v[:, ::2, ::2], 1e-9))).mean((1, 2)); bad = bad > max(.01, 3 * np.median(bad) + .005); bad[:] = False if bad.mean() > .25 else bad; n[bad] = 0; v[bad] = 0; g = float(np.median(v[~bad]))
     N1 = np.rint(np.clip(n / np.sqrt(g) * clean.UN, -127, 127)).astype('i1'); D1 = np.rint(np.clip(v / g * clean.UD, 0, 127)).astype('i1'); b = time.time()
-    ia = np.empty(Pn, 'f4'); p = fast.p; sf = np.ascontiguousarray(sg.ravel(), 'f4'); fast.L.finish(p(O), len(u), Pn, p(w), p(s2), p(sf), 5., c['red'], int(m == 'slow'), p(ia)); ib = 1 / s2**2; A = [O.copy().reshape(-1, *shp) for _ in range(3)]; ms = []
+    ia = np.empty(Pn, 'f4'); p = fast.p; sf = np.ascontiguousarray(sg.ravel(), 'f4'); fast.L.finish(p(O), len(u), Pn, p(w), p(s2), p(sf), 5., c['red'], int(m == 'slow'), p(ia)); A = [O.copy().reshape(-1, *shp) for _ in range(3)]; ms = []
     for y0, y1, y2 in mk: A[y2 // 128][y0, y1, y2 % 128] = 0; ms.append((y0, y1, y2 - 128))
-    q = np.array(sorted(ms), 'i4'); N2 = np.zeros((len(u), 128, 128), 'i1'); D2 = N2.copy(); V = lambda L: (fast.P * 3)(*map(p, L)); g2 = fast.L.filt(V(A), V([ia] * 3), V([ib] * 3), len(u), 136, 4, 128, p(K), p(q), len(q), clean.UN, clean.UD, p(N2), p(D2), 128, 0, 0); e = time.time()
+    q = np.array(sorted(ms), 'i4'); N2 = np.zeros((len(u), 128, 128), 'i1'); D2 = N2.copy(); V = lambda L: (fast.P * 3)(*map(p, L)); g2 = fast.L.filt(V(A), V([sf] * 3), V([ia] * 3), V([s2] * 3), len(u), 136, 4, 128, p(K), p(q), len(q), clean.UN, clean.UD, p(N2), p(D2), 128, 0, 0); e = time.time()
     dN, dD = np.abs(N1.astype(int) - N2), np.abs(D1.astype(int) - D2); print('   filter old %.2f new %.2f s' % (b - a, e - b), 'norm', g2 / g - 1, 'dropped bins', bad.sum(), 'N differs', (dN > 0).mean(), dN.max(), 'D differs', (dD > 0).mean(), dD.max())
 Xt = r.uniform(0, 300, (900, 1, 2)) + r.normal(size=(900, 9, 2)); keep = []
 for i in range(900):

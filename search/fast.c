@@ -63,14 +63,11 @@ void divclip(float*Z,int T,int P,const float*sg,float c){ for(int t=0;t<T;t++){ 
 /* Y2 = Y - Z + clip(Z, +-3.5 sg) */
 void unclip(const float*Y,const float*Z,int T,int P,const float*sg,float*O){ for(int t=0;t<T;t++){ size_t o=(size_t)t*P; for(int p=0;p<P;p++){ float l=3.5f*sg[p],z=Z[o+p]; O[o+p]=Y[o+p]-z+fmin2(fmax2(z,-l),l); } } }
 void put(float*X,int T,int P,int p0,int m,const float*Z){ for(int t=0;t<T;t++) memcpy(X+(size_t)t*P+p0,Z+(size_t)t*m,4L*m); }
-/* clipped rms of each row of Z/sg: seed 1.4826 median |.[::37]|, 3 passes at 3 sigma */
-void rowrms(const float*Z,int T,int P,const float*sg,float*s){ float*b=malloc(4L*P),*u=malloc(4L*P);
-  for(int t=0;t<T;t++){ const float*z=Z+(size_t)t*P; int n=0; for(int p=0;p<P;p++) u[p]=z[p]/sg[p]; for(int p=0;p<P;p+=37) b[n++]=fabsf(u[p]); float v=1.4826f*med(b,n)+1e-9f;
-    for(int it=0;it<3;it++){ __m512 A=_mm512_setzero_ps(),L=_mm512_set1_ps(9*v*v); long c=0; int p=0; for(;p+16<=P;p+=16){ __m512 q=_mm512_loadu_ps(u+p); q=_mm512_mul_ps(q,q); __mmask16 k=_mm512_cmp_ps_mask(q,L,_CMP_LT_OQ); A=_mm512_mask_add_ps(A,k,A,q); c+=__builtin_popcount(k); }
-      float a=_mm512_reduce_add_ps(A); for(;p<P;p++){ float q=u[p]*u[p]; if(q<9*v*v){a+=q;c++;} } v=sqrtf(a/fmax2(c,1)*1.0275f); }
-    s[t]=v; } free(b); free(u); }
-/* residual Z (T,P; still times w) -> R = r/sd in place, ia = 1/(sg^2 rho) per pixel. sd = sg s sqrt(rho); r = clip(Z/w/(sg s)). slow: medians */
-void finish(float*Z,int T,int P,const float*w,const float*s,const float*sg,float clip,int red,int slow,float*ia){
+/* Z/sg row by row through crms1 of stack.c (passed as a pointer, so that the order of its sums stays the same) */
+void rowrms(const float*Z,int T,int P,const float*sg,float*s,void(*crms1)(const float*,int,int,float*)){ float*b=malloc(4L*P),*u=aligned_alloc(64,(4L*P+63)/64*64);
+  for(int t=0;t<T;t++){ const float*z=Z+(size_t)t*P; int n=0; for(int p=0;p<P;p++) u[p]=z[p]/sg[p]; for(int p=0;p<P;p+=37) b[n++]=fabsf(u[p]); s[t]=1.4826f*med(b,n)+1e-9f; crms1(u,1,P,s+t); } free(b); free(u); }
+/* residual Z (T,P; still times w) -> R = r/sd in place, rt = sqrt(rho) per pixel. sd = sg s sqrt(rho); r = clip(Z/w/(sg s)) / sqrt(rho). slow: medians */
+void finish(float*Z,int T,int P,const float*w,const float*s,const float*sg,float clip,int red,int slow,float*rt){
   int G=T/red; const int C=256; __m512*vb=aligned_alloc(64,64L*T); float*r=malloc(4L*T*C),*q=malloc(4L*G*C),rr[256],qq[256],ir[256];
   for(int p0=0;p0<P;p0+=C){ int m=P-p0<C?P-p0:C;
     for(int t=0;t<T;t++){ const float*z=Z+(size_t)t*P+p0; float*o=r+(size_t)t*C,a=w[t],e=s[t]; for(int p=0;p<m;p++) o[p]=fmin2(fmax2(z[p]/a/(sg[p0+p]*e),-clip),clip); }
@@ -78,8 +75,8 @@ void finish(float*Z,int T,int P,const float*w,const float*s,const float*sg,float
     if(slow) for(int p=0;p<m;p+=16){ __mmask16 k=m-p<16?(1<<(m-p))-1:0xFFFF; float a[16],c[16]; for(int g=0;g<G;g++){ __m512 v=_mm512_maskz_loadu_ps(k,q+(size_t)g*C+p); vb[g]=_mm512_mul_ps(v,v); } _mm512_storeu_ps(a,med16(vb,G)); for(int t=0;t<T;t++){ __m512 v=_mm512_maskz_loadu_ps(k,r+(size_t)t*C+p); vb[t]=_mm512_mul_ps(v,v); } _mm512_storeu_ps(c,med16(vb,T)); for(int i=0;i<16&&p+i<m;i++) ir[p+i]=fmax2(1,red*a[i]/.455f/fmax2(c[i]/.455f,.05f)/1.6f); }
     else { for(int p=0;p<m;p++) rr[p]=qq[p]=0; for(int t=0;t<T;t++){ const float*z=r+(size_t)t*C; for(int p=0;p<m;p++) rr[p]+=z[p]*z[p]; } for(int g=0;g<G;g++){ const float*z=q+(size_t)g*C; for(int p=0;p<m;p++) qq[p]+=z[p]*z[p]; }
       for(int p=0;p<m;p++) ir[p]=fmax2(1,red*(qq[p]/G)/fmax2(rr[p]/T,.05f)/1.2f); }
-    for(int p=0;p<m;p++){ ia[p0+p]=1/(sg[p0+p]*sg[p0+p]*ir[p]); ir[p]=1/(sg[p0+p]*ir[p]); }          /* r/sqrt(rho)/sd = r/(sg s rho) */
-    for(int t=0;t<T;t++){ float*z=Z+(size_t)t*P+p0; const float*o=r+(size_t)t*C; float e=1/s[t]; for(int p=0;p<m;p++) z[p]=o[p]*ir[p]*e; } }
+    for(int p=0;p<m;p++) rt[p0+p]=ir[p]=sqrtf(ir[p]);
+    for(int t=0;t<T;t++){ float*z=Z+(size_t)t*P+p0; const float*o=r+(size_t)t*C; float e=s[t]; for(int p=0;p<m;p++) z[p]=o[p]/ir[p]/(sg[p0+p]*e*ir[p]); } }
   free(r);free(q);free(vb); }
 /* k-th and (k-1)-th value of the variances of the good bins through a histogram of the float bits */
 static float bigmed(const float*v,int T,long B,const uint8_t*bad){ static __thread int*H=0; const int SH=11; long nb=1L<<(31-SH); if(!H) H=malloc(4*nb); memset(H,0,4*nb); long n=0;
@@ -89,21 +86,27 @@ static float bigmed(const float*v,int T,long B,const uint8_t*bad){ static __thre
   float hi=kth(a,m,k-c),lo; if(n&1){free(a);return hi;}
   if(k-c>0){ lo=a[0]; for(long i=1;i<k-c;i++) if(a[i]>lo) lo=a[i]; } else { lo=0; for(int t=0;t<T;t++) if(!bad[t]) for(long i=0;i<B;i++){ float x=v[(size_t)t*B+i]; if(x<hi&&x>lo) lo=x; } }
   free(a); return (lo+hi)*.5f; }
-/* Matched filter of the middle of three blocks of residuals (T, H, 128), with 3 columns of the neighbours (NULL at the chip edge).
- The variance is a product (pixel part ia) x (bin part ib) in each block, so it needs one filtered image per block, not one per bin; masked pixels
- (list mk: t, y, x with x from -3 to 130, sorted, each once) are taken off one by one. Writes int8 N and D into the cubes and returns the norm. */
-float filt(const float*const*R,const float*const*ia,const float*const*ib,int T,int H,int oy,int cy,const float*K,const int*mk,long nm,float un,float ud,i8*N,i8*D,int SZ,int y0,int x0){
-  const int B=128,h=3,W=B+6; float K2[49]; for(int i=0;i<49;i++) K2[i]=K[i]*K[i]; long S=(long)cy*B; float*V=calloc(3*S,4),*n=aligned_alloc(64,4*S*T),*v=aligned_alloc(64,4*S*T),*A=calloc((H+6)*(long)(W+32),4); int LW=W+32;
-  for(int c=0;c<3;c++) if(ia[c]) for(int y=0;y<cy;y++) for(int x=0;x<B;x++){ float a=0; for(int j=-h;j<=h;j++){ int q=oy+y+j; if(q<0||q>=H) continue; for(int i=-h;i<=h;i++){ int z=x+i; int b=z<0?0:z>=B?2:1; if(b!=c) continue; a+=K2[(j+h)*7+i+h]*ia[c][q*B+z-(b-1)*B]; } } V[c*S+y*B+x]=a; }
-  uint8_t*bad=calloc(T,1); float*bf=malloc(4L*T),*bs=malloc(4L*T); long im=0;
-  for(int t=0;t<T;t++){ for(int y=0;y<H;y++){ float*a=A+(long)(y+3)*LW; if(R[0]) memcpy(a,R[0]+((size_t)t*H+y)*B+B-3,12); memcpy(a+3,R[1]+((size_t)t*H+y)*B,4*B); if(R[2]) memcpy(a+3+B,R[2]+((size_t)t*H+y)*B,12); }
-    float*no=n+t*S,*vo=v+t*S; float f0=ib[0]?ib[0][t]:0,f1=ib[1][t],f2=ib[2]?ib[2][t]:0; for(long i=0;i<S;i++) vo[i]=f0*V[i]+f1*V[S+i]+f2*V[2*S+i];
-    for(int y=0;y<cy;y++) for(int x=0;x<B;x+=32){ __m512 a=_mm512_setzero_ps(),b=a; for(int j=0;j<7;j++){ const float*r=A+(long)(oy+y+j)*LW+x; for(int i=0;i<7;i++){ __m512 k=_mm512_set1_ps(K[j*7+i]); a=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i),a); b=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i+16),b); } } _mm512_store_ps(no+y*B+x,a); _mm512_store_ps(no+y*B+x+16,b); }
-    for(;im<nm&&mk[3*im]==t;im++){ int my=mk[3*im+1],mx=mk[3*im+2],b=mx<0?0:mx>=B?2:1; if(!ia[b]) continue; float iv=ia[b][my*B+mx-(b-1)*B]*ib[b][t];
-      for(int j=-h;j<=h;j++){ int y=my-oy-j; if(y<0||y>=cy) continue; for(int i=-h;i<=h;i++){ int x=mx-i; if(x<0||x>=B) continue; float*q=vo+y*B+x; *q-=K2[(j+h)*7+i+h]*iv; if(*q<1e-5f*(f0*V[y*B+x]+f1*V[S+y*B+x]+f2*V[2*S+y*B+x])) *q=0; } } }
-    long c=0; for(int y=0;y<cy;y+=2) for(int x=0;x<B;x+=2){ float z=no[y*B+x],u=fmax2(vo[y*B+x],1e-9f); c+=z*z>16*u; } bf[t]=(float)c/((cy+1)/2*(B/2)); }
-  memcpy(bs,bf,4L*T); float lim=fmax2(.01f,3*med(bs,T)+.005f); int nb=0; for(int t=0;t<T;t++){ bad[t]=bf[t]>lim; nb+=bad[t]; } if((float)nb/T>.25f) memset(bad,0,T);
-  float g=fmax2(bigmed(v,T,S,bad),1e-6f),fn=un/sqrtf(g),fd=ud/g; __m512 FN=_mm512_set1_ps(fn),FD=_mm512_set1_ps(fd),lo=_mm512_set1_ps(-127),hi=_mm512_set1_ps(127),z0=_mm512_setzero_ps();
+/* Matched filter of the middle of three blocks of residuals (T, H, 128), with 3 columns of the neighbours (NULL at the chip edge). Weights are 1/sd^2 with
+ sd = sg s rt; masked pixels (list mk: t, y, x with x from -3 to 130, sorted by t) have none. Same order of sums as corr() in stack.c.
+ Writes int8 N and D into the cubes and returns the norm. */
+float filt(const float*const*R,const float*const*sg,const float*const*rt,const float*const*sc,int T,int H,int oy,int cy,const float*K,const int*mk,long nm,double un,float ud,i8*N,i8*D,int SZ,int y0,int x0){
+  const int B=128,W=B+6; float K2[49]; for(int i=0;i<49;i++) K2[i]=K[i]*K[i]; long S=(long)cy*B; float*n=aligned_alloc(64,4*S*T),*v=aligned_alloc(64,4*S*T); int LW=W+32; float*A=calloc((H+6)*(long)LW,4),*I=calloc((H+6)*(long)LW,4);
+  uint8_t*bad=calloc(T,1); double*bf=malloc(8L*T); float*bs=malloc(4L*T); long im=0;
+  for(int t=0;t<T;t++){
+    for(int y=0;y<H;y++){ float*a=A+(long)(y+3)*LW; if(R[0]) memcpy(a,R[0]+((size_t)t*H+y)*B+B-3,12); memcpy(a+3,R[1]+((size_t)t*H+y)*B,4*B); if(R[2]) memcpy(a+3+B,R[2]+((size_t)t*H+y)*B,12); 
+      float*b=I+(long)(y+3)*LW; for(int c=0;c<3;c++) if(sg[c]){ int x0_=c==0?B-3:0,x1=c==2?3:B,o=c==0?-(B-3):c==1?3:3+B; const float*g=sg[c]+(long)y*B,*r=rt[c]+(long)y*B; float e=sc[c][t]; for(int x=x0_;x<x1;x++){ float d=g[x]*e*r[x]; b[x+o]=1/(d*d); } } }
+    for(;im<nm&&mk[3*im]==t;im++) I[(long)(mk[3*im+1]+3)*LW+mk[3*im+2]+3]=0;
+    float*no=n+t*S,*vo=v+t*S;
+    for(int m=0;m<2;m++){ const float*src=m?I:A,*k7=m?K2:K; float*out=m?vo:no;
+      for(int y=0;y<cy;y++) for(int x=0;x<B;x+=64){ __m512 a=_mm512_setzero_ps(),b=a,c=a,d=a; for(int j=0;j<7;j++){ const float*r=src+(long)(oy+y+j)*LW+x; for(int i=0;i<7;i++){ __m512 k=_mm512_set1_ps(k7[j*7+i]); a=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i),a); b=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i+16),b); c=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i+32),c); d=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i+48),d); } }
+        _mm512_store_ps(out+y*B+x,a); _mm512_store_ps(out+y*B+x+16,b); _mm512_store_ps(out+y*B+x+32,c); _mm512_store_ps(out+y*B+x+48,d); } }
+    long c=0; for(int y=0;y<cy;y+=2) for(int x=0;x<B;x+=2) c+=fabsf(no[y*B+x])>4*sqrtf(fmax2(vo[y*B+x],1e-9f)); bf[t]=(double)c/((cy+1)/2*(B/2)); }
+  /* median of doubles, as numpy */
+  double md; { double*q=malloc(8L*T); memcpy(q,bf,8L*T); for(int i=1;i<T;i++){ double x=q[i]; int j=i-1; while(j>=0&&q[j]>x){q[j+1]=q[j];j--;} q[j+1]=x; } md=T&1?q[T/2]:(q[T/2-1]+q[T/2])/2; free(q); }
+  double lim=3*md+.005; if(lim<.01) lim=.01; int nb=0; for(int t=0;t<T;t++){ bad[t]=bf[t]>lim; nb+=bad[t]; } if((double)nb/T>.25) memset(bad,0,T);
+  double g=bigmed(v,T,S,bad); if(!(g>1e-6)) g=1e-6; float gf=(float)g; double sq=sqrt(g); __m512d SQ=_mm512_set1_pd(sq),UN=_mm512_set1_pd(un),l=_mm512_set1_pd(-127),h=_mm512_set1_pd(127); __m512 GF=_mm512_set1_ps(gf),UD=_mm512_set1_ps(ud),hi=_mm512_set1_ps(127),z0=_mm512_setzero_ps();
+  #define HALF(q) _mm512_cvtpd_epi32(_mm512_min_pd(h,_mm512_max_pd(l,_mm512_mul_pd(_mm512_div_pd(_mm512_cvtps_pd(q),SQ),UN))))
   for(int t=0;t<T;t++) for(int y=0;y<cy;y++){ i8*a=N+((size_t)t*SZ+y0+y)*SZ+x0,*d=D+((size_t)t*SZ+y0+y)*SZ+x0; if(bad[t]){ memset(a,0,B); memset(d,0,B); continue; } const float*p=n+t*S+y*B,*q=v+t*S+y*B;
-    for(int x=0;x<B;x+=16){ _mm_storeu_si128((void*)(a+x),_mm512_cvtepi32_epi8(_mm512_cvtps_epi32(_mm512_min_ps(hi,_mm512_max_ps(lo,_mm512_mul_ps(_mm512_load_ps(p+x),FN)))))); _mm_storeu_si128((void*)(d+x),_mm512_cvtepi32_epi8(_mm512_cvtps_epi32(_mm512_min_ps(hi,_mm512_max_ps(z0,_mm512_mul_ps(_mm512_load_ps(q+x),FD)))))); } }
-  free(V);free(n);free(v);free(A);free(bad);free(bf);free(bs); return g; }
+    for(int x=0;x<B;x+=16){ __m256i e=HALF(_mm256_load_ps(p+x)),f=HALF(_mm256_load_ps(p+x+8)); _mm_storeu_si128((void*)(a+x),_mm512_cvtepi32_epi8(_mm512_inserti64x4(_mm512_castsi256_si512(e),f,1)));
+      _mm_storeu_si128((void*)(d+x),_mm512_cvtepi32_epi8(_mm512_cvtps_epi32(_mm512_min_ps(hi,_mm512_max_ps(z0,_mm512_mul_ps(_mm512_div_ps(_mm512_load_ps(q+x),GF),UD)))))); } }
+  free(n);free(v);free(A);free(I);free(bad);free(bf);free(bs); return gf; }

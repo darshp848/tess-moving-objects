@@ -28,7 +28,10 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True, nxt=None):
     if free < 17 and not (ROOT / 'data' / name / 'cube.npy').exists(): raise SystemExit(f'only {free:.0f} GB free, a field needs 17')
     t0 = time.time()
     if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)
-    d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); a = time.time(); K = load_known(sec, cam, ccd); T['known'] = time.time() - a
+    side = fast.known_aside(sec, cam, ccd) if fast.on('load') else None      # the list of known objects is made while the frames load
+    d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); a = time.time()
+    if side: side.wait()
+    K = load_known(sec, cam, ccd); T['known'] = time.time() - a
     if nxt and fast.on('ahead') and shutil.disk_usage(ROOT).free / 1e9 > 25: fast.ahead(*nxt)
     a = time.time()
     if not (d / f't_{mode}.json').exists(): clean.run(d, mode)

@@ -511,6 +511,8 @@ def match(sector, cam, ccd, btjd_ref, x, y, vx, vy, tol_px=6, tol_v=0.5):
     """Known objects within tol_px of (x, y) at btjd_ref and within tol_v px/day of (vx, vy). The known velocity is
     the closest of: whole-track fit, and fits over +-3 and +-6 days around btjd_ref. Objects faster than 25 px/day and fainter than V 17 have a
     straight line only (wrong by up to about 7 px). Sorted by distance; each dict gets sep_px and dv."""
+    from . import fast
+    if fast.on('report'): return fast.match_known(sector, cam, ccd, btjd_ref, x, y, vx, vy, tol_px, tol_v)
     out = []
     for z in load_known(sector, cam, ccd):
         vs = [(z['vx'], z['vy'])]
