@@ -3,9 +3,9 @@
 24 December 2026, state at @@TIME UTC. Blind search of TESS camera 1 fields with the lead's pipeline (commit `35ee0c5` for S13 1-4, `0af6b87` for the rest; nothing in `search/` changed). All vetting, follow-up and review was done by AI sessions. No astronomer has checked anything. This worker sent nothing to anyone.
 
 ## Result in short
-- @@NF survey fields and one second-epoch field (S46 1-4).
+- @@NF survey fields and two second-epoch fields (S46 1-4; S46 3-2, slow range only, for the linking desk: no match for its pair).
 - **Two objects without a match in the lists checked are seen on the ground:** S6 1-4 (Centaur-type, 13.9 au; another survey has measured it too, tracklet C1M76NP) and S7 1-3 (trans-Neptunian, 38.8 au). Both passed an independent AI review with corrections.
-- **One strong lead:** S11 1-2 fast peak at 6.6 au. @@R
+- **Two linked candidates:** S11 1-2 fast (Centaur-type, 6.5 au): one sector and one DECam night, with no second night and no review. S32 1-2 fast with S5 1-2 (a 17.6, e 0.34, i 46.7, 19.9 au): @@S32
 - **Five peaks turned out to be objects reported by others that the MPC file of 23 December lacks or misplaces:** DP2-U001 (which also fits MIT Candidate-6), GCT0130, NSC0474 = GCT0229, 2026 GW20, and very probably TESS TNO-1.
 - Two clean peaks failed in second sectors that held 95 to 100% of their orbits (S38 1-3, S11 1-2 slow). A clean picture in one sector is not enough.
 
@@ -35,6 +35,7 @@ Forward counts contain known objects; reversed ones do not. No field had more th
 | S6 1-3 (101.5, 665.3) = DP2-U001 | `s6_1_3_102_665_candidate6.md` |
 | S1 1-4, two peaks | `s1_1_4_slow_two_peaks.md` |
 | S38 1-3 and 1-4 | `s38_1_3_1650_1522.md`, `s38_1_4_1231_1320.md` |
+| S32 1-2 (814.7, 1533.2) with S5 1-2 (758.9, 696.6) | `s32_1_2_815_1533.md` |
 
 Code, logs and rules of the helpers and reviewers: `results/followup/code_d/`. Known-object tools: `tools/d/`.
 

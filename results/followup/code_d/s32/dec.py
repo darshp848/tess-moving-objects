@@ -8,9 +8,9 @@ if __name__ == '__main__':
     h, S = pickle.load(open(D0 / sys.argv[2], 'rb')); C = f.Cloud(S, 400, -830, 10, h=4.); X = {x['exposure'][:17]: x for x in json.load(open(D0 / 'declist.json'))}; J = {}; jobs = []
     for n, L in NIGHTS.items():
         x = X[L[0]]; U = C.at(x['t'], 'decam'); E, N = f.offsets(U, x['ra'], x['de']); k = np.argsort(E); O = {}
-        for q in (.05, .5, .95):
+        for q in (.5,):
             i = k[int(q * len(k))]; r, d = x['ra'] + E[i] / 3600 / np.cos(np.radians(x['de'])), x['de'] + N[i] / 3600
-            for c, ref in f.legacy_at(r, d, 'ls-dr10'): O.setdefault(c, [ref, 0]); O[c][1] += 1
+            for c, ref in sorted({v for s in ((0, 0), (.006, .006), (.006, -.006), (-.006, .006), (-.006, -.006)) for v in f.legacy_at(r + s[0], d + s[1], 'ls-dr10')}): O.setdefault(c, [ref, 0]); O[c][1] += 1
         J[n] = dict(mine={r: [c for c, (ref, _) in O.items() if ref == r] for r in L}, other={c: (ref, m) for c, (ref, m) in O.items() if ref[4:10] != n}, ra=x['ra'], de=x['de'], t={r: X[r]['t'] for r in L}, filt={r: X[r]['filt'] for r in L}, exptime={r: X[r]['exptime'] for r in L}); jobs += [c for c in O]; print(n, J[n]['mine'], 'others', len(J[n]['other']), sorted({v[0][4:10] for v in J[n]['other'].values()}), flush=True)
     json.dump(J, open(D0 / 'dec.json', 'w'))
     def one(c):

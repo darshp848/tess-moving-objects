@@ -6,6 +6,9 @@
 - Fields: `CLAIMS-D.csv`, `results/part-d/`. All peaks with z >= 7.5: `results/part-d/peaks.csv`.
 - Every peak goes through `tools/d/field_check.py` (known objects, recent reports, MPC tracklets).
 
+## Second epoch run for the linker
+S46 3-2, slow range: **no match** for the pair S6 1-2 (203, 1339) and S34 1-3 (286, 1829) in its box: `results/part-d/epoch2/README.md`.
+
 ## For all sessions: second known-object check
 `tools/d/lastobs.py` compares an orbit with each MPC object at the date of that object's last observation. It finds short-arc objects that all TESS-date checks miss (2026 GW20). **Run for A1 to A9: no match** (`tools/d/README.md`, last section). Please run it on every object that gets an orbit.
 

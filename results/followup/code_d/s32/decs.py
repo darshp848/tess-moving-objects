@@ -4,7 +4,7 @@ import run, sys, json, pickle, time, numpy as np
 from zs import D0, f
 from scipy.ndimage import gaussian_filter, maximum_filter, median_filter, map_coordinates
 import warnings; warnings.filterwarnings('ignore')
-T0 = time.time(); J = json.load(open(D0 / 'dec.json')); h, S = pickle.load(open(D0 / sys.argv[1], 'rb')); W = 640; G0 = 20.; NC = 260
+T0 = time.time(); J = json.load(open(D0 / 'dec.json')); J = {n: q for n, q in J.items() if '--nights' not in sys.argv or n in sys.argv[sys.argv.index('--nights') + 1].split(',')}; PASS = int(sys.argv[sys.argv.index('--pass') + 1]) if '--pass' in sys.argv else 3; h, S = pickle.load(open(D0 / sys.argv[1], 'rb')); W = 640; G0 = 20.; NC = 260
 EXPT = {'c4d_181005_065524': 82, 'c4d_181005_065715': 40, 'c4d_181005_070501': 43, 'c4d_181005_070613': 71, 'c4d_181101_060803': 250, 'c4d_181101_084644': 86, 'c4d_190915_084933': 212, 'c4d_191008_090544': 41, 'c4d_191009_085824': 50}
 raw = {}
 def ccd(c):
@@ -22,20 +22,31 @@ def width(d, bad):
 
 class Im:
     """Part of a CCD within W pixels of (ra, de)."""
-    def __init__(s, c, ra, de):
+    def __init__(s, c, ra, de, st=None):
+        s.dx = s.dy = 0.; s.nast = 0
         a, w = ccd(c); x, y = [int(round(float(v))) for v in w.all_world2pix(ra, de, 0)]; s.x0, s.y0 = max(0, x - W), max(0, y - W); d = np.array(a[s.y0:max(0, y + W + 1), s.x0:max(0, x + W + 1)], float); s.w = w; s.name = c; s.ok = min(d.shape) > 100
         if not s.ok: return
         s.bad = ~np.isfinite(d) | (d == 0); s.d = d; full = np.array(a, float); s.s = width(full, ~np.isfinite(full) | (full == 0)) / 2.355; s.zp = None; s.filt()
+        if st is not None: s.astrom(full, st)
 
     def filt(s, d=None):
         d = s.d if d is None else d; k = 32; b = np.where(s.bad, np.nan, d); H, L = b.shape; h2, l2 = H // k, L // k; g = np.nanmedian(b[:h2 * k, :l2 * k].reshape(h2, k, l2, k), axis=(1, 3)); g = median_filter(np.where(np.isfinite(g), g, np.nanmedian(g)), 5); yy, xx = np.indices(d.shape); bg = map_coordinates(g, [(yy + .5) / k - .5, (xx + .5) / k - .5], order=1, mode='nearest'); cov = gaussian_filter((~s.bad).astype(float), s.s); s.G = np.where(cov > .7, gaussian_filter(np.where(s.bad, 0, d - bg), s.s), np.nan); s.sd = 1.4826 * np.nanmedian(np.abs(s.G - np.nanmedian(s.G))); s.sn = s.G / s.sd; return s
 
-    def pix(s, ra, de): x, y = s.w.all_world2pix(ra, de, 0); return x - s.x0, y - s.y0
+    def astrom(s, full, st):
+        """Offset of the image from the Pan-STARRS1 places of stars (pixels), from the whole CCD."""
+        d = full; bad = ~np.isfinite(d) | (d == 0); G = gaussian_filter(np.where(bad, 0, d - np.nanmedian(d[~bad])), s.s); x, y = s.w.all_world2pix(st[:, 0], st[:, 1], 0); g = (x > 20) & (x < d.shape[1] - 21) & (y > 20) & (y < d.shape[0] - 21); o = []
+        for u, v in zip(x[g], y[g]):
+            X, Y = int(round(float(u))), int(round(float(v))); q = G[Y - 9:Y + 10, X - 9:X + 10]; j, i = np.unravel_index(q.argmax(), q.shape)
+            if 0 < i < 18 and 0 < j < 18 and not bad[Y - 9:Y + 10, X - 9:X + 10].any(): m = lambda a, b, c: .5 * (c - a) / max(2 * b - a - c, 1e-6); o.append((X + i - 9 + m(q[j, i - 1], q[j, i], q[j, i + 1]) - u, Y + j - 9 + m(q[j - 1, i], q[j, i], q[j + 1, i]) - v))
+        o = np.array(o)
+        if len(o) > 8: s.dx, s.dy = np.median(o, 0); k = np.hypot(*(o - (s.dx, s.dy)).T) < 1.5; s.dx, s.dy = np.median(o[k], 0); s.nast = int(k.sum()); s.sast = float(1.48 * np.median(np.abs(o[k] - (s.dx, s.dy))) * .262)
+
+    def pix(s, ra, de): x, y = s.w.all_world2pix(ra, de, 0); return x + s.dx - s.x0, y + s.dy - s.y0
 
     def flux(s): return s.G * 4 * np.pi * s.s**2          # total flux of a star whose peak in the filtered image is G
 
     def sources(s, lim):
-        q = np.nan_to_num(s.sn, nan=-9); y, x = np.where((q == maximum_filter(q, 5)) & (q >= lim)); g = (y > 3) & (x > 3) & (y < q.shape[0] - 4) & (x < q.shape[1] - 4); y, x = y[g], x[g]; m = lambda a, b, c: np.clip(.5 * (c - a) / np.maximum(2 * b - a - c, 1e-6), -.5, .5); X, Y = x + m(q[y, x - 1], q[y, x], q[y, x + 1]), y + m(q[y - 1, x], q[y, x], q[y + 1, x]); ra, de = s.w.all_pix2world(X + s.x0, Y + s.y0, 0); return dict(ra=ra, de=de, sn=q[y, x], fl=s.flux()[y, x])
+        q = np.nan_to_num(s.sn, nan=-9); y, x = np.where((q == maximum_filter(q, 5)) & (q >= lim)); g = (y > 3) & (x > 3) & (y < q.shape[0] - 4) & (x < q.shape[1] - 4); y, x = y[g], x[g]; m = lambda a, b, c: np.clip(.5 * (c - a) / np.maximum(2 * b - a - c, 1e-6), -.5, .5); X, Y = x + m(q[y, x - 1], q[y, x], q[y, x + 1]), y + m(q[y - 1, x], q[y, x], q[y + 1, x]); ra, de = s.w.all_pix2world(X + s.x0 - s.dx, Y + s.y0 - s.dy, 0); return dict(ra=ra, de=de, sn=q[y, x], fl=s.flux()[y, x])
 
     def near(s, ra, de, rad=1.):
         x, y = s.pix(ra, de); out = np.full(len(x), np.nan); r_ = int(rad / .262) + 1; gy, gx = np.mgrid[-r_:r_ + 1, -r_:r_ + 1]
@@ -52,7 +63,7 @@ def zero(im, stars, band):
     """Whole CCD: the same filter on the full image, Pan-STARRS1 stars of 17 to 20.5 mag."""
     a, w = ccd(im.name); d = np.array(a, float); bad = ~np.isfinite(d) | (d == 0); G = gaussian_filter(np.where(bad, 0, d - np.nanmedian(d[~bad])), im.s); x, y = w.all_world2pix(stars[:, 0], stars[:, 1], 0); m = []
     for u, v, q in zip(x, y, stars[:, 2]):
-        X, Y = int(round(float(u))), int(round(float(v)))
+        X, Y = int(round(float(u + im.dx))), int(round(float(v + im.dy)))
         if not (20 < X < d.shape[1] - 21 and 20 < Y < d.shape[0] - 21) or bad[Y - 8:Y + 9, X - 8:X + 9].any(): continue
         g = G[Y - 4:Y + 5, X - 4:X + 5].max() - np.median(G[Y - 20:Y + 21, X - 20:X + 21])
         if g > 0: m.append(q + 2.5 * np.log10(g * 4 * np.pi * im.s**2))
@@ -62,19 +73,19 @@ def zero(im, stars, band):
 C = f.Cloud(S, 3000, -830, 10, h=4.); D = {}; EN = {}
 from zero import catalog                   # Pan-STARRS1 stars: ra, dec, g, r, z
 for n, q in J.items():
-    L = list(q['mine']); st = catalog(n, q['ra'], q['de']); L = [(r, c) for r in L for c in q['mine'][r]]; D[n] = [Im(c, q['ra'], q['de']) for r, c in L]; EN[n] = []
+    L = list(q['mine']); st = catalog(n, q['ra'], q['de']); L = [(r, c) for r in L for c in q['mine'][r]]; D[n] = [Im(c, q['ra'], q['de'], st['r']) for r, c in L]; EN[n] = []
     for (r, _), im in zip(L, D[n]):
         im.ref = r
-        im.t = q['t'][r] ; b = q['filt'][r][0]; im.b = b; im.zp = zero(im, st[b], b); im.depth = im.zp[0] - 2.5 * np.log10(5 * im.sd * 4 * np.pi * im.s**2); U = C.at(im.t, 'decam'); EN[n].append(f.offsets(U, q['ra'], q['de'])); print(n, r, im.name, b, 'star width "', round(im.s * 2.355 * .262, 2), 'zero point, stars, scatter', np.round(im.zp, 2), '5-sigma depth', round(im.depth, 2), flush=True)
+        im.t = q['t'][r] ; b = q['filt'][r][0]; im.b = b; im.zp = zero(im, st[b], b); im.depth = im.zp[0] - 2.5 * np.log10(5 * im.sd * 4 * np.pi * im.s**2); U = C.at(im.t, 'decam'); EN[n].append(f.offsets(U, q['ra'], q['de'])); print(n, r, im.name, b, 'star width "', round(im.s * 2.355 * .262, 2), 'zero point, stars, scatter', np.round(im.zp, 2), '5-sigma depth', round(im.depth, 2), 'moved by "', round(float(im.dx * .262), 2), round(float(im.dy * .262), 2), 'stars', im.nast, 'scatter', round(getattr(im, 'sast', 9.), 3), flush=True)
     im0 = max(D[n], key=lambda i: np.isfinite(i.sn).sum()); oth = []
     for c, (ref, m) in q['other'].items():
         if m == 0: continue
-        o = Im(c, q['ra'], q['de']); raw.pop(c, None)
+        o = Im(c, q['ra'], q['de'], st['r']); raw.pop(c, None)
         if not o.ok: continue
         o.night = ref[4:10]; b = {'g': 'g', 'r': 'r', 'i': 'r', 'z': 'z', 'Y': 'z'}
         # depth compared with stars seen in both: S/N ratio of common sources
         A, B = im0.sources(30), None; v = o.near(A['ra'], A['de']); g = np.isfinite(v); o.rel = float(np.median(v[g] / A['sn'][g])) if g.sum() > 5 else 0.; oth.append(o)
-    q['oth'] = [o for o in oth if o.rel > .6]; print('   other nights that are deep enough (S/N of common stars over 0.6 of ours):', [(o.night, round(o.rel, 2)) for o in q['oth']], 'left out', [(o.night, round(o.rel, 2)) for o in oth if o.rel <= .6], round(time.time() - T0), 's', flush=True)
+    q['oth'] = [o for o in oth if o.rel > .6 and o.nast > 8]; print('   other nights that are deep enough (S/N of common stars over 0.6 of ours):', [(o.night, round(o.rel, 2), round(float(np.hypot(o.dx, o.dy) * .262), 2), o.nast) for o in q['oth']], 'left out', [(o.night, round(o.rel, 2)) for o in oth if o.rel <= .6], round(time.time() - T0), 's', flush=True)
     raw.clear(); [delattr(o, k) for o in q['oth'] for k in ('d', 'G', 'bad')]; [setattr(o, 'sn', o.sn.astype('f4')) for o in q['oth']]
 raw.clear()
 
@@ -101,7 +112,7 @@ def lists(D_):
     return R
 
 
-O0 = {n: (EN[n][0][0], EN[n][0][1]) for n in J}; MV = [(x, y) for x in (-3, -1.5, 0, 1.5, 3) for y in (-3, -1.5, 0, 1.5, 3) if np.hypot(x, y) <= 3]
+O0 = {n: (EN[n][0][0], EN[n][0][1]) for n in J}; mv_ = float(sys.argv[sys.argv.index('--move') + 1]) if '--move' in sys.argv else 3.; MV = [(x, y) for x in np.array((-1, -.5, 0, .5, 1)) * mv_ for y in np.array((-1, -.5, 0, .5, 1)) * mv_ if np.hypot(x, y) <= mv_]
 def rmag(m):                                # r from each night, colours of rule 2: g-r 0.4 to 1.0, r-z 0.1 to 0.7
     return np.mean([v - {'g': .7, 'r': 0, 'z': -.4}[b] for b, v in m.items()])
 def match(R, off, tol=1.):
@@ -122,13 +133,21 @@ def match(R, off, tol=1.):
 
 R = lists(D); print('sources that count, by night (all with S/N, after the other nights):', {n: (R[n + '_all'], len(R[n])) for n in J}, 'of a field of', round(2 * W * .262), '"', flush=True)
 rng = np.random.default_rng(4); SH = []                 # one shift for all nights (rigid), away from the target
+NEED = {4: 3, 2: 2, 1: 1}
+def cov(n, o):
+    """Is the shifted middle of the orbits on a CCD in as many exposures as the rule needs?"""
+    q = J[n]; hit = {}
+    for im, (e, nn) in zip(D[n], EN[n]):
+        x, y = im.pix(q['ra'] + (np.median(e) + o[0]) / 3600 / np.cos(np.radians(q['de'])), q['de'] + (np.median(nn) + o[1]) / 3600); X, Y = int(x), int(y); hit[im.ref] = hit.get(im.ref, False) or (8 < X < im.sn.shape[1] - 9 and 8 < Y < im.sn.shape[0] - 9 and np.isfinite(im.sn[Y - 6:Y + 7, X - 6:X + 7]).all())
+    return sum(hit.values()) >= NEED[len(hit)]
+print('target place on a CCD in as many exposures as needed:', {n: cov(n, (0., 0.)) for n in J})
 lim = {n: W * .262 - np.abs(np.r_[EN[n][0][0], EN[n][0][1]]).max() - 4 for n in J}; print('shifts up to', {k: round(float(v)) for k, v in lim.items()})
 while len(SH) < NC:                          # a different random shift for each night gives independent chance pairs
     o = {n: rng.uniform(-lim[n], lim[n], 2) for n in J}
-    if all(abs(v[1]) > 30 for v in o.values()): SH.append(o)
+    if all(abs(v[1]) > 12 and np.hypot(*v) > 15 for v in o.values()) and all(cov(n, o[n]) for n in J): SH.append(o)
 c = [match(R, o)[0][0] for o in SH]; print('shifted places:', len(c), 'with matches on 0, 1, 2, 3 or more nights:', [int(np.sum(np.array(c) == k)) for k in (0, 1, 2)], int((np.array(c) >= 3).sum()), round(time.time() - T0), 's', flush=True)
 if '--inject' in sys.argv:
-    k = sys.argv.index('--inject') + 1; mags = [float(x) for x in sys.argv[k:] if x[:2] != '--']; keep = {id(im): (im.d, im.G, im.sn, im.sd) for n in J for im in D[n]}
+    k = sys.argv.index('--inject') + 1; mags = [float(x) for x in sys.argv[k:k + 3]]; keep = {id(im): (im.d, im.G, im.sn, im.sd) for n in J for im in D[n]}
     for mag in mags:
         got = []; per = {n: [] for n in J}
         for b in range(6):                   # 10 sources at a time
@@ -145,7 +164,7 @@ if '--inject' in sys.argv:
                 for n in J: per[n].append(any(np.hypot(p[0] - o[n][0] - O0[n][0][j], p[1] - o[n][1] - O0[n][1][j]) < .7 for p in Q[n]))
         for n in J:
             for im in D[n]: im.d, im.G, im.sn, im.sd = keep[id(im)]
-        print('injected r', mag, 'pass (3 or more nights)', np.mean(np.array(got) >= 3).round(2), 'by night', {n: round(float(np.mean(v)), 2) for n, v in per.items()}, round(time.time() - T0), 's', flush=True)
+        print('injected r', mag, 'on one orbit on', PASS, 'or more nights', np.mean(np.array(got) >= PASS).round(2), 'by night', {n: round(float(np.mean(v)), 2) for n, v in per.items()}, round(time.time() - T0), 's', flush=True)
 if '--look' in sys.argv:
     b, bx = match(R, {n: (0., 0.) for n in J}); print('TARGET: nights on one orbit', b); print('TARGET: sources that count in the box of the orbits', {n: len(v) for n, v in bx.items()})
     for n, q in J.items():
