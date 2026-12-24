@@ -1,0 +1,14 @@
+Thu Dec 24 12:44:36 UTC 2026 Session G. Peaks S13 1-3 slow p1 (868.5,1928.2), p2 (994.7,1995.3), p3 (1527.8,1959.3).
+I adopt worker E's rule of 12:08:57 UTC (results/followup/s0013_s0011_rules_e.txt, copied unchanged from survey-e) for step 1 and step 2,
+with E's predicted places, depth limits, colours, controls k1 (2025 NP607) and k4 (2022 OU15), and 40 shifted clouds as chance rate.
+State of my knowledge at this time: I have read E's written results for p1 (three 2019 DECam positions fitted, 2019-10-05 predicted and passed, written by E).
+I have seen no source list and no pixel for p2 or p3, and none for p1 myself.
+What I add, fixed now:
+ (a) p2 and p3: E's rule as written. A pass in 2019 makes a "linked candidate" (TESS + ground nights of the same season). It is not "confirmed from the ground" until (b) passes.
+ (b) The deciding test for any of the three: orbit fitted to 2019 only (TESS + ground positions of 2019), then predicted places in images of OTHER years
+     (2013 to 2018 and 2020 on), no freedom left. Each predicted place and error ellipse is written to this file before the pixels of that image are read.
+     Pass for one image = E's step 1 (S/N >= 5 inside the 95% ellipse with 0.2 arcsec added, S/N < 3.5 at that place on every other night, star-like), 50 shifted places as control.
+     "Confirmed from the ground" needs at least two nights that pass in years other than 2019, on one orbit (chi2 p > 0.01, 0.2 arcsec per ground position), and no deep enough image with an empty place.
+     After each pass the orbit may be refitted with that image, and this is said.
+ (c) Control for (b): one known object of similar brightness in the same field (k4 2022 OU15 or k1 2025 NP607), same code, from its TESS track and 2019 detections only; its other-year places are compared with JPL.
+ (d) Fail: two or more images deep enough (E's limits) in the 95% region with no source: the object is not there at the brightness TESS gives. Dropped, with the depth stated.

@@ -1,0 +1,48 @@
+Thu Dec 24 12:08:57 UTC 2026 RULE for the ground images of four peaks (S13 1-3 slow: p1 = 868.5,1928.2; p2 = 994.7,1995.3; p3 = 1527.8,1959.3; S11 1-3 fast: p4 = 220.1,582.0) and four controls run the same way from their own TESS tracks (k1 2025 NP607, k2 2010 EU65, k3 2014 CN23, k4 2022 OU15). Fixed before any ground pixel or source list at these places was read. Only the exposure lists were seen.
+Predicted places (orbit cloud from the TESS sky track alone, code_e/cloud.py, 2 arcsec added), DECam, topocentric, middle of exposure:
+p1 c4d_190603_044201 58637.19637 g RA 293.90487 Dec -38.57670 1 sigma E 28.7 N 22.6 corr -0.63, axes 33.3 x 15.1 arcsec 95% area 9458 sq arcsec
+p1 c4d_190606_084706 58640.36656 g RA 293.83286 Dec -38.60264 1 sigma E 22.6 N 19.3 corr -0.56, axes 26.4 x 13.7 arcsec 95% area 6796 sq arcsec
+p1 c4d_190606_084903 58640.36793 g RA 293.83283 Dec -38.60265 1 sigma E 22.6 N 19.3 corr -0.56, axes 26.4 x 13.7 arcsec 95% area 6795 sq arcsec
+p1 c4d_190808_010736 58703.04747 i RA 292.07890 Dec -38.91341 1 sigma E 17.2 N 32.8 corr 0.08, axes 32.8 x 17.1 arcsec 95% area 10583 sq arcsec
+p2 c4d_190603_044201 58637.19637 g RA 293.20686 Dec -39.11984 1 sigma E 29.4 N 24.2 corr -0.67, axes 35.0 x 15.1 arcsec 95% area 9910 sq arcsec
+p2 c4d_190606_084903 58640.36793 g RA 293.12356 Dec -39.14454 1 sigma E 23.0 N 20.5 corr -0.60, axes 27.7 x 13.6 arcsec 95% area 7093 sq arcsec
+p2 c4d_190623_085732 58657.37381 z RA 292.62546 Dec -39.26345 1 sigma E 6.7 N 6.9 corr -0.04, axes 6.9 x 6.6 arcsec 95% area 865 sq arcsec
+p2 c4d_190731_022852 58695.10390 r RA 291.38616 Dec -39.40419 1 sigma E 13.7 N 21.4 corr -0.08, axes 21.5 x 13.6 arcsec 95% area 5511 sq arcsec
+p2 c4d_190808_005533 58703.03910 i RA 291.13992 Dec -39.40758 1 sigma E 18.0 N 35.1 corr 0.16, axes 35.3 x 17.7 arcsec 95% area 11725 sq arcsec
+p3 c4d_190601_074252 58635.32196 g RA 289.30521 Dec -39.37201 1 sigma E 31.1 N 28.9 corr -0.70, axes 39.1 x 16.4 arcsec 95% area 12093 sq arcsec
+p3 c4d_190607_075633 58641.33146 g RA 289.13921 Dec -39.43081 1 sigma E 19.8 N 20.6 corr -0.55, axes 25.2 x 13.6 arcsec 95% area 6425 sq arcsec
+p3 c4d_190731_022250 58695.09971 r RA 287.36489 Dec -39.75815 1 sigma E 14.3 N 23.0 corr 0.18, axes 23.3 x 13.9 arcsec 95% area 6089 sq arcsec
+p3 c4d_190731_023052 58695.10530 r RA 287.36471 Dec -39.75816 1 sigma E 14.3 N 23.1 corr 0.18, axes 23.3 x 13.9 arcsec 95% area 6092 sq arcsec
+p4 c4d_190605_044940 58639.20168 g RA 230.37665 Dec -27.76807 1 sigma E 25.4 N 27.5 corr -0.16, axes 28.7 x 24.0 arcsec 95% area 12984 sq arcsec
+p4 c4d_190609_043511 58643.19163 g RA 230.17831 Dec -27.69499 1 sigma E 32.7 N 33.8 corr -0.02, axes 33.9 x 32.6 arcsec 95% area 20759 sq arcsec
+p4 c4d_190610_005326 58644.03764 i RA 230.13770 Dec -27.67944 1 sigma E 34.5 N 35.1 corr 0.01, axes 35.2 x 34.5 arcsec 95% area 22817 sq arcsec
+k1 c4d_190601_090701 58635.38040 g RA 293.31934 Dec -34.82890 1 sigma E 75.0 N 39.8 corr -0.76, axes 81.5 x 23.9 arcsec 95% area 36597 sq arcsec
+k1 c4d_190606_085302 58640.37069 g RA 293.09928 Dec -34.89823 1 sigma E 48.6 N 30.0 corr -0.71, axes 53.8 x 19.2 arcsec 95% area 19435 sq arcsec
+k1 c4d_190609_062839 58643.27042 g RA 292.96183 Dec -34.93747 1 sigma E 36.4 N 24.6 corr -0.66, axes 40.7 x 16.6 arcsec 95% area 12732 sq arcsec
+k1 c4d_190808_005939 58703.04195 i RA 289.46231 Dec -35.33924 1 sigma E 40.8 N 58.6 corr 0.43, axes 62.5 x 34.6 arcsec 95% area 40642 sq arcsec
+k2 c4d_190513_052844 58616.22881 i RA 226.54046 Dec -29.48678 1 sigma E 5.6 N 5.7 corr 0.11, axes 6.0 x 5.3 arcsec 95% area 602 sq arcsec
+k2 c4d_190519_061338 58622.26034 Y RA 226.23813 Dec -29.42514 1 sigma E 7.6 N 8.0 corr -0.13, axes 8.3 x 7.2 arcsec 95% area 1133 sq arcsec
+k2 c4d_190519_061638 58622.26243 Y RA 226.23802 Dec -29.42512 1 sigma E 7.6 N 8.0 corr -0.13, axes 8.3 x 7.3 arcsec 95% area 1133 sq arcsec
+k2 c4d_190606_042600 58640.18524 g RA 225.39070 Dec -29.21157 1 sigma E 26.5 N 33.2 corr 0.45, axes 36.7 x 21.3 arcsec 95% area 14759 sq arcsec
+k2 c4d_190606_042757 58640.18661 g RA 225.39064 Dec -29.21155 1 sigma E 26.5 N 33.2 corr 0.45, axes 36.7 x 21.3 arcsec 95% area 14762 sq arcsec
+k3 c4d_190605_045537 58639.20582 g RA 230.29961 Dec -31.48583 1 sigma E 18.3 N 32.2 corr -0.04, axes 32.3 x 18.3 arcsec 95% area 11085 sq arcsec
+k3 c4d_190609_043115 58643.18890 g RA 230.12072 Dec -31.43787 1 sigma E 22.6 N 40.3 corr 0.16, axes 40.5 x 22.2 arcsec 95% area 16914 sq arcsec
+k4 c4d_190601_090106 58635.37629 g RA 292.05627 Dec -36.92427 1 sigma E 67.6 N 44.7 corr -0.80, axes 77.6 x 23.3 arcsec 95% area 33997 sq arcsec
+k4 c4d_190601_090305 58635.37766 g RA 292.05620 Dec -36.92429 1 sigma E 67.6 N 44.7 corr -0.80, axes 77.6 x 23.3 arcsec 95% area 33991 sq arcsec
+k4 c4d_190606_085102 58640.36930 g RA 291.81495 Dec -36.96696 1 sigma E 43.8 N 33.1 corr -0.74, axes 51.5 x 18.9 arcsec 95% area 18284 sq arcsec
+k4 c4d_190609_061603 58643.26167 g RA 291.66461 Dec -36.98988 1 sigma E 32.8 N 26.9 corr -0.69, axes 39.2 x 16.4 arcsec 95% area 12080 sq arcsec
+An image counts only if its 5 sigma point-source depth is g 23.3, r 22.6, i 22.3, z 22.0 or deeper (V 22.2 from TESS, up to 0.4 mag fainter, solar to red colour).
+Step 1, one image: a peak of the smoothed image with S/N >= 5 inside the 95% ellipse (chi2 < 5.99), S/N < 3.5 at the same place (0.6 arcsec) in every image of another night (at least 2 such images; if there are fewer, a deep catalogue instead), star-like (not a cosmic ray, not a trail: width within 30% of the stars).
+Step 2, the pass: step-1 sources on at least two different nights that fit ONE bound orbit together with the TESS track (chi2 probability > 0.01, 0.2 arcsec per ground position, 12 arcsec per TESS point), with colours that a Solar System object can have (g-r 0.3 to 1.2, r-i 0 to 0.6, i-z -0.1 to 0.5), and no image that is deep enough shows an empty place at the orbit's position.
+Chance rate: the same two steps with the whole cloud moved by 40 different offsets of 80 to 250 arcsec, the same offset in all images.
+Fail: with at least two nights deep enough and no pass, the peak has no counterpart brighter than the depth reached. That speaks against a real object as bright as TESS suggests, provided the controls pass.
+If a set passes: known-object check by place, then predict an unused image and test it.
+
+Thu Dec 24 12:29:35 UTC 2026 Result so far, p1: DECam 2019-06-06 g and 2019-08-08 i hold star-like single detections in NSC DR2 that fit one bound orbit with the TESS track (chi2 1.8); that orbit then put the object 0.6 arcsec from a source in the 2019-06-03 g image, next to a bright star. Pixels of June 3 and June 6 seen: S/N 18 and 19 (fit), nothing there on other nights apart from the star's wing on June 3.
+RULE for p1 images NOT used in the fit, fixed before their pixels were looked at at these places (orbit from the three 2019 positions and TESS only; RA Dec, 1 sigma axes):
+ 2019-08-20 03:37 z  291.79200 -38.89397  0.9 x 0.3
+ 2019-10-05 01:53 i  291.30296 -38.66068  7.4 x 1.4
+ 2018-07-13 03:59 g  290.02204 -38.82768  92 x 2.4, and 04:13 r  290.02173 -38.82772 92 x 2.4 (same offset needed in both)
+ Expected z 21.4, i 21.6, r 21.8, g 22.3 (0.3 mag either way). Pass = S/N >= 5 inside the 95% ellipse (chi2 < 5.99, 0.2 arcsec added), S/N < 3.5 there on other nights, star-like, one orbit for all (chi2 p > 0.01). Order: August, then October with a refit, then 2018 with a refit. 50 shifted places as control.
+Thu Dec 24 12:31:15 UTC 2026 result: 2019-08-20 z: a fixed star lies 0.8 arcsec from the predicted place (S/N 39 in this image, 32 at most on other nights). Not usable. Next: 2019-10-05 i, place as above.
+Thu Dec 24 12:32:55 UTC 2026 result: 2019-10-05 i PASS: star-like source S/N 16 (fit 12), 1.5 E 2.2 N arcsec from the place (chi2 1.0), 0.4 at most there on 11 other images, 0 of 50 shifted places pass. Refit with it, then 2018.
