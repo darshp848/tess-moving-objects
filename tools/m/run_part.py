@@ -71,7 +71,8 @@ def wanted(F):
     """Fields that the linking desk names first, part B before the rest, in its order. Only fields of FIELDS.csv."""
     r = git('show', 'origin/linker:NEXT-FIELDS.md'); W = []
     if r.returncode: return W
-    for m in re.finditer(r'\b[sS](?:ector )?0*(\d{1,3})[ _]*(?:cam(?:era)? ?)?1[-_ ](?:CCD ?)?([1-4])\b', r.stdout):
+    new = re.split(r'^## ', r.stdout, flags=re.M)[1:2]                       # newest list only: it stands first
+    for m in re.finditer(r'\b[sS](?:ector )?0*(\d{1,3})[ _]+(?:cam(?:era)? ?)?1[-_ ](?:CCD ?)?([1-4])\b', new[0] if new else ''):
         k = (int(m[1]), 1, int(m[2]))
         if k in F and k not in W: W.append(k)
     return sorted(W, key=lambda k: F[k]['part'] != 'B')
