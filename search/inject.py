@@ -7,7 +7,7 @@ import json, sys, shutil, numpy as np
 from pathlib import Path
 from . import geom, prf
 from .load import get_wcs
-VT = 0.8     # assumed V - Tmag for a slightly red outer solar system object
+VT = 0.65   # V - Tmag used in the literature for these objects (Han 2026, Walton)
 ZP = 20.44
 
 
@@ -29,7 +29,7 @@ def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='c
             cx, cy = c[i]
             if not (5 <= cx < 2043 and 5 <= cy < 2043): continue
             add.setdefault(ib[i], []).append((cx, cy, (fl * K[i]).astype('f4'))); on += 1
-        out.append(dict(x=x, y=y, vx=float(v[0]), vy=float(v[1]), rate=sp, delta=dl, r=float(rh), V=V, frac=on / len(t), lat=T.lat))
+        out.append(dict(x=x, y=y, va=float(va), vb=float(vb), vr=float(vr), vx=float(v[0]), vy=float(v[1]), rate=sp, delta=dl, r=float(rh), V=V, frac=on / len(t), lat=T.lat))
     for i, L in add.items():
         z = np.array(C[i], 'f4')
         for cx, cy, k in L: z[cy - 5:cy + 6, cx - 5:cx + 6] += k

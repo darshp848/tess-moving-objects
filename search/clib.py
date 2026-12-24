@@ -1,6 +1,6 @@
 import ctypes, subprocess, numpy as np
 from pathlib import Path
-H = Path(__file__).parent; so = H / 'stack.so'
+H = Path(__file__).parent; so = H / '_cstack.so'
 if not so.exists() or so.stat().st_mtime < (H / 'stack.c').stat().st_mtime:
     subprocess.check_call(['gcc', '-O3', '-march=native', '-ffast-math', '-fopenmp', '-shared', '-fPIC', '-o', str(so) + '.tmp', str(H / 'stack.c'), '-lm'])
     Path(str(so) + '.tmp').rename(so)

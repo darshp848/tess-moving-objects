@@ -42,8 +42,12 @@ def block(X, t, cfg, tn):
         sg = np.maximum(mad(Z, 0), 1e-3); lim = 3.5 * sg; Z2 = np.clip(Z, -lim, lim); Y2 = Y - Z + Z2
         Z = Y - Q @ (Q.T @ Y2)
         sg = np.maximum(mad(Z, 0), 1e-3)
-        if it == 0: s = s * np.maximum(mad(Z / sg, 1), 1e-2); s /= np.median(s)
-    return Z / w[:, None], sg, s * np.maximum(mad(Z / sg, 1), 1e-2)
+        # A component can lock on to one bin and leave no residual there. Correct the scale for the
+        # leverage h, never let a bin look better than 0.6 of the median, and drop bins with h > 0.5.
+        h = (Q * Q).sum(1); f = np.maximum(mad(Z / sg, 1), 1e-2) / np.sqrt(np.maximum(1 - h, .05))
+        if it == 0: s = s * f; s = np.maximum(s / np.median(s), .6).astype('f4')
+    s = s * f; s = np.maximum(s, .6 * np.median(s)); s[h > .5] = 1e3
+    return Z / w[:, None], sg, s
 
 
 def work(a):
