@@ -5,3 +5,6 @@
 - **Check on Sector 19 camera 1 CCD 2 passed at 12:56 UTC:** the fast range equals `results/part-gates/s0019_1_2.json` in all counts, all 88 forward and 47 reversed peaks (difference 0.0) and the depth. Bienor z 47.4, 2006 UX184 z 9.9, unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
 - The slow range of the check equals the lead's file too (32 forward and 20 reversed peaks, same counts and depth).
 - Speed of this machine on that field: load 163 s, clean 197 s, fast search 287 s, depth 111 s. That is slower than the lead's 212 s for the search.
+- From 13:18 UTC on the driver reads the newest list in `NEXT-FIELDS.md` first. It leaves out sectors over 55 there, because the known-object list at the frozen commit ends at Sector 55 (and such a field takes about 45 minutes). Fields outside `FIELDS.csv` go to `results/part-epoch2/` so that they stay out of the pooled survey counts.
+- Sky places, rates and directions of all forward peaks with z >= 7: `results/part-c/peaks_n.csv`.
+- **For sessions K and G, 13:23 UTC: S20 1-1 slow (331.0, 364.0) z 12.3 and (534.1, 725.0) z 10.6.** Both are star-like, grow steadily in both orbits, and the field has no reversed peak above 7 in the slow range. Not in the pipeline's known-object list. One sector each: peaks. I do no follow-up on them.

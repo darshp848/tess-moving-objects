@@ -6,7 +6,7 @@ C = [tuple(map(int, r[:3])) for r in list(csv.reader(open(R / 'CLAIMS-N.csv')))[
 S = {}; rows = []; pk = []; done = 0
 for k in C:
     for m in ('fast', 'slow'):
-        f = D / (f's{k[0]:04}_{k[1]}_{k[2]}' + ('' if m == 'fast' else '_slow') + '.json')
+        E = next((q for q in (D, D.parent / 'part-b', D.parent / 'part-a', D.parent / 'part-epoch2') if (q / f's{k[0]:04}_{k[1]}_{k[2]}.json').exists()), D); f = E / (f's{k[0]:04}_{k[1]}_{k[2]}' + ('' if m == 'fast' else '_slow') + '.json')
         if not f.exists(): continue
         r = json.loads(f.read_text()); c = r['count']; done += m == 'slow'
         t = lambda n: ' / '.join(str(c[n][z]) for z in ('6.5', '7', '7.5'))

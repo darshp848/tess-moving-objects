@@ -1,1 +1,4 @@
-{}
+{
+ "s0020_1_1_slow_fwd_331_364": "**Clean point source**, steady growth in both orbits, odd and even bins alike. RA 127.0036, Dec +47.4984, 89.8\"/day toward 289 deg. Not in the pipeline list; JPL identification service timed out twice. For session K and G",
+ "s0020_1_1_slow_fwd_534_725": "**Clean point source**, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1\"/day toward 287 deg. No JPL object of like speed within 0.4 deg. For session K and G"
+}
