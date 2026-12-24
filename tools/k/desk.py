@@ -26,7 +26,7 @@ ZMIN = 7.0
 OUT = ROOT / 'results' / 'known-desk'
 FIELD = re.compile(r'^results/(part-[\w-]+)/s(\d{4})_(\d)_(\d)(_slow)?\.json$')
 TOL_PX = 3.
-LISTS = 'MPCORB 2026-12-23; JPL comets 12-24; supp(SkyDex 12-24,Giorgi,DTN,P9c0002,JPL-only); MPC ITF 12-24; Han+2026 CCDs'
+LISTS = 'MPCORB 2026-12-23; JPL comets 12-24; supp(SkyDex 12-24,Giorgi,DTN,P9c0002,JPL-only); MPC ITF 12-24; Han+2026 CCDs; JPL sb_ident (unmatched z>=8, see note)'
 now = lambda: datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
 
 
@@ -192,6 +192,13 @@ def main(D):
             last = time.time(); cf.write_text(json.dumps(done)); print(f'{last-t0:.0f}s new {new} of {len(todo)}', flush=True)
     cf.write_text(json.dumps(done))
     rows, diffs = [], []
+    of = OUT / 'outside.json'; outside = json.loads(of.read_text()) if of.exists() else dict(ident={}, horizons={})
+    matched = {}
+    cp = OUT / 'control.json'; C = list(json.loads(cp.read_text()).values()) if cp.exists() else []
+    nc = len(C); n_weak = sum(v['sure'] == 'weak' and v['cls'] != 'NEAR' for v in C); n_near = sum(v['sure'] == 'match' or v['cls'] == 'NEAR' for v in C)
+    for f, m, h in todo:
+        c = done.get(key(f, m, h))
+        if c and c['cands'] and c['cands'][0]['sure'] == 'match': matched.setdefault(f, []).append((h['x'], h['y'], c['cands'][0]['name'], m))
     for f, m, h in todo:
         kk = key(f, m, h)
         if kk not in done: continue
@@ -205,9 +212,36 @@ def main(D):
             if sure == 'none' and near_pub:
                 sure, name, how = 'weak', ' or '.join(near_pub), 'same CCD and sector and similar distance; no position published'
         if len(c['cands']) > 1: notes.append('also: ' + ', '.join(f"{o['name']} ({o['sure']}, {o['d']:.1f} px)" if o['d'] is not None else o['name'] for o in c['cands'][1:4]))
+        hz = outside['horizons'].get(kk)
+        if hz:
+            notes.append(f"JPL Horizons for {hz['name']}: {min(hz['sep_px']):.1f} to {max(hz['sep_px']):.1f} px")
+            if max(hz['sep_px']) < TOL_PX and sure != 'match' and name == hz['name']: sure, how = 'match', 'JPL Horizons place within 3 px (local orbit was further off)'
+        ci = outside['ident'].get(kk)
+        if ci: notes.append(ident_note(ci))
+        if sure != 'match':
+            near = [(np.hypot(h['x'] - a, h['y'] - b), n, mm) for a, b, n, mm in matched.get(f, []) if np.hypot(h['x'] - a, h['y'] - b) < 15]
+            if near: notes.append(f'{min(near)[0]:.0f} px from a {min(near)[2]}-range peak matched to {min(near)[1]}')
+        for q in csv.DictReader(open(ROOT / 'tools' / 'k' / 'positions.csv')):
+            tq = float(q['jd']) - 2457000.
+            if not c['btjd'] - 14 < tq < c['btjd'] + 14: continue
+            m_ = field_meta(f)
+            if not m_['t0'] - 1 < tq < m_['t1'] + 1: continue
+            tr = c.get('track') or track(f, h); c['track'] = tr
+            off = float(ang(Track(dict(tr)).f([tq])[0], vec(float(q['ra']), float(q['dec']))) * 3600 / 21)
+            if off < TOL_PX: sure, name, how = 'match', q['name'], f"published position at BTJD {tq:.2f} is {off:.1f} px from the track ({q['source']})"
+            elif off < 30: notes.append(f"{q['name']} published position {off:.0f} px off")
+        kind = lambda v: v['cls'] == 'REPORTED' and 'path only' in v['how']
+        if sure == 'none' or not C: chance = ''
+        elif how.startswith('published position'): chance = 'not calibrated (published position within 3 px)'
+        elif how.startswith('same CCD'): chance = 'no position to test'
+        elif sure == 'match' or how.startswith('NEAR'): chance = f'{n_near} of {nc} moved tracks'
+        else:
+            d_ = best['d']; path = 'path only' in how
+            k_ = sum(v['sure'] == 'weak' and v['cls'] != 'NEAR' and kind(v) == path and v['d'] is not None and v['d'] <= max(d_, 1) for v in C)
+            chance = f'{k_} of {nc} moved tracks had a weak entry of this kind within {max(d_, 1):.1f} px'
         rows.append(dict(field=f, range=m, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), passed_cuts=int(bool(h.get('good'))),
                          best_match=name, distance_px='' if not best or best['d'] is None else round(best['d'], 1),
-                         speed_diff_px_day='' if not best or best['dv'] is None else round(best['dv'], 2), how_sure=sure, basis=how,
+                         speed_diff_px_day='' if not best or best['dv'] is None else round(best['dv'], 2), how_sure=sure, basis=how, chance=chance,
                          speed_px_day=round(c['rate'], 2), pa_deg=round(c['pa'], 1), delta_fit_au=round(h['delta'], 1), ra=round(c['ra'], 4), dec=round(c['dec'], 4), btjd=round(c['btjd'], 2),
                          note='; '.join(notes), found_on=' '.join(h['src']), lists=LISTS, checked=c['checked']))
         diffs.append((rows[-1], h))
@@ -218,6 +252,13 @@ def main(D):
     n = {s: sum(r['how_sure'] == s and r['passed_cuts'] == 1 for r in rows) for s in ('match', 'weak', 'none')}
     print('ROUND', now(), 'fields', len(peaks), 'peaks', len(rows), 'new', new, 'passed-cuts', n, 'errors', len(errors), 'heads', heads)
     for e in errors[:10]: print('ERR', e)
+
+
+def ident_note(ci):
+    d = ci.get('data') or []
+    if not d: return 'JPL sb_ident: nothing within 0.06 deg box'
+    F = ci['fields']; i = F.index('Dist. from center Norm (")'); n, dist = min(((r[0], float(r[i])) for r in d), key=lambda v: v[1])
+    return f'JPL sb_ident: nearest {n} at {dist:.0f} arcsec' + (' (within 3 px; motion not compared)' if dist < 63 else ' (more than 3 px)')
 
 
 def norm(s):
@@ -239,16 +280,16 @@ def write_diff(diffs, heads):
         said = ', '.join(f'{n} [{how}]' for how, n in worker if n) or ('nothing (tool D run)' if ran_d else 'nothing (search.known field list only)')
         if r['how_sure'] == 'match' and not any(mine in n or n in mine for n in names if n):
             line = f"desk MATCH {r['best_match']} ({r['distance_px']} px); worker's files: {said}."
-        elif r['how_sure'] != 'match' and any(how in ('search.known', 'tool-d MATCH') for how, n in worker):
+        elif r['how_sure'] != 'match' and any(how in ('search.known', 'tool-d MATCH') for how, n in worker) and ('tool-d NEAR', r['best_match']) not in worker:
             line = f"desk says {r['how_sure']}" + (f" {r['best_match']} ({r['distance_px']} px, {r['basis']})" if r['best_match'] else '') + f"; worker's files name {said}."
-        elif r['how_sure'] == 'weak' and not names:
+        elif r['how_sure'] == 'weak' and not names and r['basis'].startswith(('NEAR', 'same CCD')):
             line = f"desk has a weak candidate {r['best_match']} ({r['basis']}); worker's files: {said}."
         if line and k not in state: state[k] = dict(line=line, t=r['checked'], n=len(state))
     sf.write_text(json.dumps(state))
     with open(f, 'w') as fh:
         fh.write('# Where the known-object desk differs from a worker\n\nNewest first. Compared with the machine-readable files only (the `known` field and `_known.json`). '
                  'A weak candidate is not a match. No verdict on what is real. Differences from prose in STATUS files are at the end, by hand.\n\n')
-        for k, v in sorted(state.items(), key=lambda a: -a[1]['n']):
+        for k, v in sorted(state.items(), key=lambda a: (a[1]['t'], a[1]['n']), reverse=True):
             fh.write(f"- {v['t']} | {k}: {v['line']}\n")
         h = OUT / 'diff_hand.md'
         if h.exists(): fh.write('\n' + h.read_text())
