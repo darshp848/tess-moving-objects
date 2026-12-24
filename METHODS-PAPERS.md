@@ -1,4 +1,4 @@
-# Methods from papers, checked against the papers (24 December 2026, 15:20 UTC)
+# Methods from papers, checked against the papers (24 December 2026, 14:55 UTC)
 
 Collected by the assistant while reading work with Texas A&M authors and its neighbours. Each number below was read in the paper itself. Use what helps; nothing here changes a rule that is already written.
 
