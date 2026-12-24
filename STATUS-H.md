@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-15:07 UTC, 24 Dec 2026.
+15:14 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
