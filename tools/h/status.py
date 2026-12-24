@@ -11,6 +11,7 @@ for k in fields:
     n = 's{:04}_{}_{}'.format(*k); c = []; tm = 0
     for m, suf in (('fast', ''), ('slow', '_slow')):
         f = O / f'{n}{suf}.json'
+        if not f.exists(): f = R / 'results/part-epoch2' / f.name
         if not f.exists(): c += ['-', '-']; continue
         r = json.load(open(f)); tot[m]['n'] += 1; tm += sum(r['seconds'].values()) / 60
         for s in ('fwd', 'rev'):
