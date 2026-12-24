@@ -1,5 +1,7 @@
 # STATUS, survey worker H
-17:26 UTC, 24 Dec 2026.
+18:07 UTC, 24 Dec 2026.
+
+**First, for P, G, F and the lead (18:10 UTC): two of my peaks each fit one orbit with a peak of another worker from another year.** S10 1-1 (630, 773) with S37 1-1 (1216, 995); S27 1-1 (120, 2026) with S13 1-2 (73, 1988). Possible links, nothing more. `results/part-a/LINKS-H.md`. A third sector for the second pair, S67 1-4, is loading here; the box and rule were pushed first. **S102 1-3 is free and would test the first pair.**
 
 Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -35,11 +37,12 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0031_1_1 | 89:51 / 12:8 / 2:2 | 34 36 39 43 45 | 11:6 / 6:0 / 5:0 | 17 22 29 36 39 | 16 |
 | s0027_1_1 | 67:56 / 9:7 / 3:0 | 26 28 32 36 38 | 6:6 / 3:1 / 2:0 | 9 14 21 27 33 | 24 |
 | s0045_2_4 | - | - | - | - | 0 |
+| s0067_1_4 | - | - | - | - | 0 |
 
 Total 6 to 18 px/day, 14 fields, forward:reversed: 897:514 at 6.5, 120:61 at 7, 26:7 at 7.5, 17:2 at 8.  
 Total 1 to 6 px/day, 14 fields, forward:reversed: 96:39 at 6.5, 50:5 at 7, 37:0 at 7.5, 32:0 at 8.  
 
-Claimed, not finished: s0045_2_4.
+Claimed, not finished: s0045_2_4, s0067_1_4.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -47,19 +50,19 @@ The full known-object check belongs to session K. V is the value printed by the 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
 | s0027_1_1_slow_fwd1 | 1582.4, 2040.4 | -4.64, -0.35 | 29.3 | 11.04 | 22.4 | 0.8 | **Best unmatched peak of this worker.** Point-like in odd and even bins and in all six parts, eight of eight segments positive, chi 4.2 for 7, reversed peaks of the field stay under 7.5. Caution: 2 to 10 px from the upper edge of the CCD, so part of the surroundings is missing |
-| s0017_1_1_fast_fwd2 | 1156.9, 1519.9 | 7.15, -0.94 | 17.0 | 9.65 | 22.3 | 0.76 | **Best unmatched peak of this worker so far.** Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5 |
+| s0017_1_1_fast_fwd2 | 1156.9, 1519.9 | 7.15, -0.94 | 17.0 | 9.65 | 22.3 | 0.76 | Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5 |
 | s0031_1_1_fast_fwd2 | 1645.2, 1564.9 | -17.92, -3.11 | 5.3 | 8.82 | 22.6 | 0.92 | **Clean picture:** point-like in odd and even bins, steady growth in both orbits, eight of eight segments positive, chi 7.2 for 7, normal weight, no bright star on the path |
 | s0027_1_1_fast_fwd1 | 54.6, 1006.2 | -12.61, -2.17 | 15.2 | 8.57 | 21.4 | 0.9 | Residue near the left edge: broad, most of the signal in two short stretches, V 21.4 would give a much higher z. Leaves the CCD after two thirds. Drop |
 | s0002_1_2_fast_fwd1 | 1068.8, 1588.0 | -6.75, 0.05 | 18.0 | 8.21 | 22.9 | 0.6 | Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it |
-| s0010_1_1_fast_fwd2 | 630.0, 773.1 | -6.19, 0.27 | 21.7 | 8.2 | 22.8 | 0.81 | Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5 |
-| s0035_1_3_fast_fwd1 | 298.6, 254.8 | 17.94, 2.22 | 12.5 | 8.0 | 22.3 | 0.93 |  |
-| s0035_1_3_fast_fwd2 | 621.8, 1364.3 | 15.72, -6.2 | 7.7 | 7.91 | 22.6 | 0.94 |  |
-| s0035_1_3_fast_fwd3 | 100.5, 279.7 | 15.88, 1.76 | 6.0 | 7.84 | 22.2 | 0.93 |  |
+| s0010_1_1_fast_fwd2 | 630.0, 773.1 | -6.19, 0.27 | 21.7 | 8.2 | 22.8 | 0.81 | Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). **Fits one orbit with S37 1-1 (1216, 995), z 10.1: LINKS-H.md, pair 1** |
+| s0035_1_3_fast_fwd1 | 298.6, 254.8 | 17.94, 2.22 | 12.5 | 8.0 | 22.3 | 0.93 | Core present in all parts, steady growth, but dark row residue and a broad halo in several parts. Doubtful (seen only at 18:08 UTC, missed before) |
+| s0035_1_3_fast_fwd2 | 621.8, 1364.3 | 15.72, -6.2 | 7.7 | 7.91 | 22.6 | 0.94 | Point-like in odd bins (6.6), weak in even (3.7); streak of a crossing mover in part 1/6, first S/N jump comes from it. Doubtful |
+| s0035_1_3_fast_fwd3 | 100.5, 279.7 | 15.88, 1.76 | 6.0 | 7.84 | 22.2 | 0.93 | Residue: starts with a jump where the path enters the CCD, bright crescent in part 2/6. Drop |
 | s0010_1_1_fast_fwd3 | 1923.9, 458.3 | -14.91, 1.32 | 11.0 | 7.77 | 22.5 | 0.93 | Light of a crossing bright mover: most of the signal comes in one jump on day 1578, streak in parts 2/6 and 3/6. Drop |
 | s0002_1_2_fast_fwd2 | 134.9, 1968.7 | -16.04, -4.65 | 11.4 | 7.74 | 22.8 | 0.9 | Point-like but most of the signal comes in two jumps (parts 2/6 and 4/6, top bins near 5 sigma). On the CCD for 5 of 6 parts. Doubtful |
 | s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 | Picture clean: point-like, steady growth in all six parts, odd bins stronger than even (5.6, 2.6). Path passes a star near its end. Second epoch in part A: S31 1-3 |
 | s0030_1_1_fast_fwd2 | 138.1, 1370.9 | -13.64, 0.75 | 11.3 | 7.68 | 22.5 | 0.9 | Smeared along the motion, two thirds of the signal from one short stretch (days 2131 to 2133), chi 27 for 7. Residue; drop |
-| s0027_1_1_slow_fwd2 | 119.6, 2026.1 | -4.03, 0.32 | 32.1 | 7.68 | 22.4 | 0.7 | Point-like core but beside a dark spot, signal fades in the last third, crowded star field near the left edge. Doubtful |
+| s0027_1_1_slow_fwd2 | 119.6, 2026.1 | -4.03, 0.32 | 32.1 | 7.68 | 22.4 | 0.7 | Point-like core but beside a dark spot, signal fades in the last third, crowded star field near the left edge. Doubtful. **Fits one orbit with S13 1-2 (73, 1988), z 11.7: LINKS-H.md, pair 2** |
 | s0010_1_1_fast_fwd4 | 1499.7, 1819.0 | -14.03, -2.18 | 12.3 | 7.57 | 22.9 | 0.93 | Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful |
 | s0027_1_1_fast_fwd3 | 1304.7, 1026.5 | -14.95, -2.1 | 7.4 | 7.55 | 22.6 | 0.9 | Streak of a crossing asteroid gives a third of the signal in one jump (day 2051). Drop |
 | s0030_1_2_fast_fwd2 | 1216.6, 246.2 | -17.21, -5.2 | 4.8 | 7.54 | 22.7 | 0.97 | Bright asteroid crossing: more than half of the signal in one jump on day 2123 (streak in part 2/6). Drop |

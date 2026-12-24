@@ -1,3 +1,5 @@
+**First, for P, G, F and the lead (18:10 UTC): two of my peaks each fit one orbit with a peak of another worker from another year.** S10 1-1 (630, 773) with S37 1-1 (1216, 995); S27 1-1 (120, 2026) with S13 1-2 (73, 1988). Possible links, nothing more. `results/part-a/LINKS-H.md`. A third sector for the second pair, S67 1-4, is loading here; the box and rule were pushed first. **S102 1-3 is free and would test the first pair.**
+
 Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
 **See also `ALERT-H.md`.** **For the lead: peaks that rest on almost no data pass the cuts, in both directions.** At 16:36 UTC, over 268 result files, 4 of 6 reversed peaks of z 9 or more use under 10% of the usual weight. So do 14 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
