@@ -2,7 +2,7 @@
 """Run the fields of one part in order, one at a time (worker B). Survives restarts: finished fields are skipped.
 usage: run_part.py CODE_DIR PYTHON LETTER PARTNER [CSV]    CODE_DIR = worktree at the commit named in READY.md
 Claims a field and pushes the claim before the run. Skips fields the partner has claimed. No new field after 18:15 UTC."""
-import csv, datetime as dt, os, shutil, subprocess, sys, time
+import csv, datetime as dt, json, os, shutil, subprocess, sys, time
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]; CODE, PY, ME, PARTNER = Path(sys.argv[1]), sys.argv[2], sys.argv[3].upper(), sys.argv[4].upper()
 TAIL = '\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01T1ZLNCmooV41UPb32NcZwP'
@@ -22,6 +22,20 @@ def push(paths, msg):
 def claimed(txt): return {tuple(int(r[k]) for k in ('sector', 'cam', 'ccd')) for r in csv.DictReader(txt.splitlines())}
 
 
+QUEUE = Path(os.environ.get('QUEUE', CODE / 'queue')); QUEUE.mkdir(exist_ok=True)
+
+
+def orbits(name):
+    """Orbit cloud of every unidentified forward peak at z >= 7.5, while the cleaned cube exists (search/followup.py, step orbit)."""
+    for mode, f in (('fast', f'{name}.json'), ('slow', f'{name}_slow.json')):
+        for h in json.load(open(CODE / 'results' / f'part-{ME.lower()}' / f))['peaks']['fwd']:
+            if h['z'] < 7.5 or not h['good'] or h.get('known'): continue
+            o = CODE / 'follow' / f"{name}_{mode}_{h['x']:.0f}_{h['y']:.0f}"; o.mkdir(parents=True, exist_ok=True)
+            try: r = subprocess.run([PY, '-m', 'search.followup', str(CODE / 'data' / name), mode, str(h['x']), str(h['y']), str(o), 'orbit'], cwd=REPO, stdout=open(o / 'log.txt', 'w'), stderr=subprocess.STDOUT, timeout=300).returncode
+            except subprocess.TimeoutExpired: r = 'timeout'
+            print(f'{now():%H:%M} orbit', o.name, r, flush=True)
+
+
 OUT.mkdir(parents=True, exist_ok=True); fails = 0
 if not CL.exists(): CL.write_text('sector,cam,ccd,claimed_utc\n')
 rows = [r for r in csv.DictReader(open(CODE / FIELDS if not Path(FIELDS).is_absolute() else FIELDS)) if r.get('part', 'B') == 'B']
@@ -37,7 +51,7 @@ for r in rows:
         with open(CL, 'a') as f: f.write(f'{k[0]},{k[1]},{k[2]},{now():%Y-%m-%dT%H:%M}\n')
         push([CL], f'Worker {ME}: claim {name}')
     t = time.time(); log = CODE / f'log_{name}.txt'; print(f'{now():%H:%M} start', name, flush=True)
-    with open(log, 'w') as f: rc = subprocess.run([PY, '-u', '-m', 'search.field', *map(str, k), ME.lower()], cwd=CODE, stdout=f, stderr=subprocess.STDOUT).returncode
+    with open(log, 'w') as f: rc = subprocess.run([PY, '-u', '-m', 'search.field', *map(str, k), ME.lower(), 'keep'], cwd=CODE, stdout=f, stderr=subprocess.STDOUT).returncode
     new = sorted((CODE / 'results' / f'part-{ME.lower()}').glob(f'{name}*')); dst = []
     for p in new:
         shutil.copy(p, OUT / p.name); dst.append(OUT / p.name)
@@ -45,4 +59,8 @@ for r in rows:
     else: fails += 1
     print(f'{now():%H:%M} {"done" if rc == 0 else "FAILED"} {name} {(time.time() - t) / 60:.1f} min', flush=True)
     print(''.join('   ' + l for l in open(log) if l.startswith(('FIELD', '  PEAK', '  KNOWN')) or 'Error' in l), flush=True)
+    if rc == 0: orbits(name)
+    subprocess.run([PY, '-c', f'from search.field import tidy; tidy{k}'], cwd=CODE)
+    for q in sorted(QUEUE.glob('*.sh')):             # jobs that need the cores, run between fields
+        print(f'{now():%H:%M} queue', q.name, flush=True); subprocess.run(['bash', str(q)], stdout=open(q.with_suffix('.log'), 'w'), stderr=subprocess.STDOUT); q.rename(q.with_suffix('.done'))
     if fails >= 3: print('three failures in a row, stopping', flush=True); break
