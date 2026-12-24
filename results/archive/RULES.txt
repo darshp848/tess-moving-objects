@@ -176,3 +176,10 @@ PEAK 4, single nights, rule written 13:31:19 UTC, before any pixel or detection 
 2020-12-01 08:00 I41 RA 79.23846 Dec +39.79743  1 sigma 0.16 x 0.13" PA 90  motion -3.57 E -0.08 N "/h
 2023-12-01 08:00 I41 RA 86.49017 Dec +39.56787  1 sigma 0.18 x 0.17" PA 11  motion -3.45 E +0.22 N "/h
 2026-10-01 10:00 I41 RA 94.50090 Dec +38.56454  1 sigma 0.59 x 0.30" PA 102  motion +0.36 E +1.01 N "/h
+
+PAN-STARRS ONE-NIGHT STACKS, S17 object (13:43:38 UTC), warps at the places of s17_orbit5.json: s17_ps1_nights.json, s17_ps1_night_positions.json.
+  27 nights with g, r, i or z images. 11 nights pass (S/N 5.0 to 12.3): 2010-06-29 z, 2010-08-16 g r, 2010-08-21 i, 2010-09-16 i, 2011-07-22 z, 2011-09-18 g r, 2011-10-05 i, 2013-06-25 z, 2013-09-23 r, 2013-10-06 r, 2013-10-24 i.
+  1 night fails on width only (2010-11-23 z, S/N 5.6, width 0.51). 7 nights show S/N 2 to 4.3 at the place, below the rule. 2 nights nothing or nearly (expected 2.3 to 2.9). 6 nights have no unmasked image at the place.
+  Shifted places, 50 per night: none passes in any of the 11 nights. The deep Pan-STARRS stack catalogue has nothing within 3" of any of the 11 places, so no fixed source.
+  Time: the catalogue's obsTime is 34 to 35 s later than the middle from the image header; that is TAI against UTC. The positions here use the header (UTC).
+  These nightly positions replace the 12 catalogue positions in s17_positions.json. Refit: s17_orbit7.json.
