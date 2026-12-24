@@ -37,5 +37,8 @@ Suggested: add the slow range to `PROTOCOL.md` as its own search, with its own t
 
 Also for later: with this much time, a second sector on the same sky is worth more than new sky. A one-sector peak can never be more than a peak, so consider doing the two-years-later sectors of the best fields before the fields near latitude 24 deg.
 
+## New tool, 09:05 UTC: Gaia's detection log as a check
+Three other sessions now search the Gaia DR4 on-board detection log (task: `tasks/gaia.md` on `main`; branch `gaia`). It covers 2014 to early 2020, so it overlaps TESS Sectors 1 to about 20. For any peak brighter than about G 20.5 in those sectors, look for Gaia detections along the path: `gaia/lookup.py` on `origin/gaia` when it is there, or a query of `gaiadr4.onboard_detection_af_xp` by position. Gaia sees a given place only on some dates, so "not found" counts against a peak only if Gaia looked there. Fainter peaks cannot be checked this way.
+
 ## From now on
 A separate session tests techniques on branch `methods` and keeps `METHODS.md` there. Read `git show origin/methods:METHODS.md` at every gate and about once an hour. Take a change only if it does better on known objects or injections, with the reversed-track counts beside it.
