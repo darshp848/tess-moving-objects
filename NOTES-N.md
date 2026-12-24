@@ -39,7 +39,7 @@
 
 ## A link between two sectors: S9 1-1 (313, 693) and S35 2-3 (1375, 540) (16:48 UTC)
 
-**For the lead, sessions F, G, K and P.** Two independent peaks fit one orbit. This is a link from TESS images only. It is not confirmed from the ground.
+**For the lead, sessions F, G, K and P.** Two independent peaks fit one orbit. This is a link from TESS images only. It is not confirmed from the ground. **Later: this object (A19) was seen in DECam on six nights of 2018 to 2020 by worker E and a reviewer, and in S89 2-1; see the end of these notes.**
 
 | | Sector 9, camera 1 CCD 1 | Sector 35, camera 2 CCD 3 |
 |---|---|---|
@@ -148,7 +148,7 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
 ## Third sector: S62 2-4 shows the S9 + S35 object at the place written before loading (18:01 UTC)
 
-**For the lead, sessions F, G, K and P (A19 in the lead's table).** TESS images only. **Not confirmed from the ground.**
+**For the lead, sessions F, G, K and P (A19 in the lead's table).** TESS images only. **Not confirmed from the ground.** **Later: this object (A19) was seen in DECam on six nights of 2018 to 2020 by worker E and a reviewer, and in S89 2-1; see the end of these notes.**
 
 **Result by the rule of 16:51 UTC: seen.** The place was pushed at 16:51 (commit 2a6c38d); loading began at 17:10; the search ran from 17:48 to 17:55.
 

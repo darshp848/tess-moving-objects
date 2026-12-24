@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 19:01 UTC. 14 fields finished. **SURVEY FINISHED, all fields done. A19 is in four TESS sectors: S9, S35, S62 and S89 2-1 (926, 972), z 14.7, half a pixel from the place pushed before loading.** The ground-only orbit of the review on survey-e (eight DECam places, 2018 to 2020) passes within 7 arcsec of the S62 and S89 tracks, so ground and TESS show one object. One orbit for all: closest approach 20.10 au, a 245 au (244 to 246), tilt 108.24 deg. Place on 24 Dec 2026: RA 125.8232, Dec -40.2510 (2.4 arcsec). The second link is the reported object GCT0028.
+Updated 19:03 UTC. 14 fields finished. **SURVEY FINISHED, all fields done; SURVEY-N.md is final. A19 is in four TESS sectors: S9, S35, S62 and S89 2-1 (926, 972), z 14.7, half a pixel from the place pushed before loading.** The ground-only orbit of the review on survey-e (eight DECam places, 2018 to 2020) passes within 7 arcsec of the S62 and S89 tracks, so ground and TESS show one object. One orbit for all: closest approach 20.10 au, a 245 au (244 to 246), tilt 108.24 deg. Place on 24 Dec 2026: RA 125.8232, Dec -40.2510 (2.4 arcsec). Places for unused DECam images of 2014, 2021 and 2023: under HAND-OVER below. The second link is the reported object GCT0028.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -43,7 +43,7 @@ Updated 19:01 UTC. 14 fields finished. **SURVEY FINISHED, all fields done. A19 i
 
 ## A link between two sectors: S9 1-1 (313, 693) and S35 2-3 (1375, 540) (16:48 UTC)
 
-**For the lead, sessions F, G, K and P.** Two independent peaks fit one orbit. This is a link from TESS images only. It is not confirmed from the ground.
+**For the lead, sessions F, G, K and P.** Two independent peaks fit one orbit. This is a link from TESS images only. It is not confirmed from the ground. **Later: this object (A19) was seen in DECam on six nights of 2018 to 2020 by worker E and a reviewer, and in S89 2-1; see the end of these notes.**
 
 | | Sector 9, camera 1 CCD 1 | Sector 35, camera 2 CCD 3 |
 |---|---|---|
@@ -152,7 +152,7 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
 ## Third sector: S62 2-4 shows the S9 + S35 object at the place written before loading (18:01 UTC)
 
-**For the lead, sessions F, G, K and P (A19 in the lead's table).** TESS images only. **Not confirmed from the ground.**
+**For the lead, sessions F, G, K and P (A19 in the lead's table).** TESS images only. **Not confirmed from the ground.** **Later: this object (A19) was seen in DECam on six nights of 2018 to 2020 by worker E and a reviewer, and in S89 2-1; see the end of these notes.**
 
 **Result by the rule of 16:51 UTC: seen.** The place was pushed at 16:51 (commit 2a6c38d); loading began at 17:10; the search ran from 17:48 to 17:55.
 
@@ -230,33 +230,36 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
 ## HAND-OVER to the lead and sessions F, G and A: ground images that cover the three-sector object (A19) (18:18 UTC)
 
-(Added later: worker E has already found the object on three DECam nights of 2019, see the section below. The nights of 2023 and 2018 would lengthen the arc.) Follow-up is not my task, so **I opened no image.** I only made the list: `results/part-c/images_n.csv`, 1,003 rows from the CADC image search by orbit (the open route of `tools/b/README.md`), with places and errors from my own orbit code. `astroarchive.noirlab.edu` resets connections from this machine; I did not go around it. The CADC list repeats an exposure for each of its products, so counts of images are too high; "covers" means the camera's field, and the place can still fall into a gap between chips. The places are for the middle time that the list gives; check the times in the headers.
+(Added later: worker E has already found the object on three DECam nights of 2019, see the section below. The reviewer on `survey-e` has added 2018 and 2020. The nights of 2014, 2021 and 2023 would lengthen the arc.) Follow-up is not my task, so **I opened no image.** I only made the list: `results/part-c/images_n.csv`, 1,003 rows from the CADC image search by orbit (the open route of `tools/b/README.md`), with places and errors from my own orbit code. `astroarchive.noirlab.edu` resets connections from this machine; I did not go around it. The CADC list repeats an exposure for each of its products, so counts of images are too high; "covers" means the camera's field, and the place can still fall into a gap between chips. The places are for the middle time that the list gives; check the times in the headers.
 
-**Best first: DECam, March 2023.** Eight nights with 240 s in r and 180 s in i, during and just after Sector 62. The object should be near V 21.4, and the error of the place is only about 2". Single images should show it, moving about 185"/day.
+**Best first: DECam, March 2023.** Eight nights with 240 s in r and 180 s in i, during and just after Sector 62. The object should be near r 21.7, and the error of the place is about 1". Single images should show it, moving about 185"/day.
 
-*Places updated 18:59 UTC with the orbit of four TESS sectors and worker E's four DECam places; so is `images_n.csv`. Earlier versions: 18:18 (TESS, three sectors) and 18:33. The errors assume 4.2" for each TESS point. Between the last two versions the places of March 2023 moved by 3" and those of March 2018 by 3", so search a circle of about 5" (15" for 2014 and 2015). The object is near V 21.4 in 2023 and V 22 in 2018 on the catalog scale; worker E's rough values would make it 0.6 mag fainter.*
+*Places updated 19:03 UTC with the orbit of four TESS sectors and the eight DECam places of the review on `survey-e` (March 2018 to February 2020); so is `images_n.csv`. Earlier versions: 18:18, 18:33 and 18:59. The nights already used by worker E and the reviewer are left out here. The errors are formal; daily steps add up to 0.3", so search a circle of 2" (3" for 2025). The object is near r 22 (DECam, 2018 and 2019) and brighter by about 0.6 mag in 2023, because it comes closer.*
 
 | UTC (listed) | Camera | Images in the list | RA | Dec | 1-sigma error |
 |---|---|---|---|---|---|
-| 2018-03-12 06:03 | DECam | g 90 s, r 90 s | 155.10412 | -13.68759 | 1" x 1" |
-| 2019-06-06 23:08 | DECam | g 90 s | 150.58452 | -15.19799 | 1" x 1" |
-| 2020-02-01 08:36 | DECam | g 90 s | 151.72528 | -19.26062 | 1" x 1" |
-| 2021-01-26 05:33 | DECam | i 64 s | 149.06464 | -22.12213 | 1" x 1" |
-| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25745 | -28.07953 | 1" x 1" |
-| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19981 | -28.06609 | 1" x 1" |
-| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07930 | -28.03612 | 1" x 1" |
-| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02768 | -28.02254 | 1" x 1" |
-| 2023-03-08 03:18 | DECam | i 180 s | 139.91972 | -27.99257 | 1" x 1" |
-| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86220 | -27.97573 | 1" x 1" |
-| 2023-03-11 01:10 | DECam | r 240 s, i 180 s | 139.76452 | -27.94575 | 1" x 1" |
-| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70451 | -27.92637 | 1" x 1" |
-| 2023-05-11 01:11 | DECam | r 90 s | 137.82733 | -26.59758 | 1" x 2" |
-| 2015-03-17 11:02 | Subaru HSC | r 90 s | 161.37776 | -6.59406 | 3" x 4" |
-| 2014-03-01 01:48 | DECam | g 174 s | 163.83920 | -4.63500 | 4" x 5" |
-| 2014-03-02 03:54 | DECam | g 160 s | 163.79854 | -4.62710 | 4" x 5" |
-| 2014-03-03 03:39 | DECam | g 160 s | 163.76154 | -4.61979 | 4" x 5" |
-| 2014-03-04 03:43 | DECam | g 160 s | 163.72401 | -4.61225 | 4" x 5" |
-| 2014-03-05 03:56 | DECam | g 160 s | 163.68628 | -4.60455 | 4" x 5" |
+| 2014-03-01 01:48 | DECam | g 174 s | 163.84156 | -4.63239 | 0.5" x 0.6" |
+| 2014-03-02 03:54 | DECam | g 160 s | 163.80090 | -4.62449 | 0.5" x 0.6" |
+| 2014-03-03 03:39 | DECam | g 160 s | 163.76390 | -4.61718 | 0.5" x 0.6" |
+| 2014-03-04 03:43 | DECam | g 160 s | 163.72637 | -4.60965 | 0.5" x 0.6" |
+| 2014-03-05 03:56 | DECam | g 160 s | 163.68863 | -4.60194 | 0.5" x 0.6" |
+| 2015-03-17 11:02 | Subaru HSC | r 90 s | 161.37959 | -6.59206 | 0.4" x 0.4" |
+| 2015-12-27 06:25 | DECam | z 89 s | 162.16241 | -8.88472 | 0.4" x 0.3" |
+| 2016-04-08 05:56 | CFHT MegaCam | GRI 60 s, GRI 40 s | 158.57343 | -8.57009 | 0.2" x 0.3" |
+| 2019-02-23 05:09 | DECam | z 46 s, z 53 s, z 56 s, z 51 s | 153.37142 | -16.45548 | 0.1" x 0.0" |
+| 2019-06-06 23:08 | DECam | g 90 s | 150.58452 | -15.19821 | 0.3" x 0.2" |
+| 2021-01-26 05:33 | DECam | i 64 s | 149.06393 | -22.12265 | 0.2" x 0.2" |
+| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25682 | -28.08002 | 0.8" x 0.6" |
+| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19918 | -28.06657 | 0.8" x 0.6" |
+| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07869 | -28.03662 | 0.8" x 0.6" |
+| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02708 | -28.02304 | 0.8" x 0.6" |
+| 2023-03-08 03:18 | DECam | i 180 s | 139.91913 | -27.99307 | 0.8" x 0.6" |
+| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86162 | -27.97623 | 0.8" x 0.6" |
+| 2023-03-11 01:10 | DECam | r 240 s, i 180 s | 139.76395 | -27.94626 | 0.8" x 0.6" |
+| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70396 | -27.92688 | 0.8" x 0.6" |
+| 2023-05-11 01:11 | DECam | r 90 s | 137.82702 | -26.59832 | 1.0" x 0.6" |
+| 2024-05-03 22:54 | DECam | r 30 s | 133.79122 | -29.68250 | 1.4" x 0.9" |
+| 2025-03-25 05:14 | DECam | g 30 s | 130.29485 | -33.75003 | 1.8" x 1.2" |
 
 The 2018 to 2021 images may be in the Legacy Surveys release (not checked). The images of 2023 are the most useful but may need the NOIRLab archive, which these machines cannot reach; if so, they belong in a WANTED list for the owner. Write the rule before opening an image.
 
