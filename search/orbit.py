@@ -100,6 +100,12 @@ def elements(X, V):
     return dict(a=a, e=e, i=np.arccos(h[:, 2] / hh) * DEG, q=hh**2 / GM / (1 + e), node=node * DEG % 360, peri=L * DEG % 360, r=r)
 
 
+def pack(fr, q, z):
+    """Samples in the parameters of Model (fr = S['frame']) as heliocentric and barycentric ICRF states (au, au/day)."""
+    M = Model.__new__(Model); M.__dict__.update(fr); X, V = M.state(q); dl = np.linalg.norm(X - M.R0, axis=1); jd = 2457000 + M.t0 - dl / C; s, sv = known.sun_state(jd)
+    return dict(p=q, z=z, jd=jd, helio=np.c_[X, V], bary=np.c_[X + s, V + sv], delta=dl, el=elements(X, V))
+
+
 def posterior(F, hit, n=400, walkers=128, steps=3000, seed=0, sign=1, log=print):
     rng = np.random.default_rng(seed); M = Model(F, hit['x'], hit['y']); norm = tile_norm(F, hit); Q = hit_path(F, hit, sign); t0 = time.time()
 
@@ -131,13 +137,10 @@ def posterior(F, hit, n=400, walkers=128, steps=3000, seed=0, sign=1, log=print)
     burn = steps // 3; c = ch[burn:]; T, W, _ = c.shape
     tau = [autocorr(c[..., k]) for k in range(6)]; half_d = [float(np.median(c[:T // 2, :, 4])), float(np.median(c[T // 2:, :, 4]))]
     flat = c.reshape(-1, 6); zf = zz[burn:].ravel(); k = rng.choice(len(flat), n, replace=False)
-    def pack(q, z):
-        X, V = M.state(q); dl = np.linalg.norm(X - M.R0, axis=1); jd = 2457000 + M.t0 - dl / C; s, sv = known.sun_state(jd)
-        return dict(p=q, z=z, jd=jd, helio=np.c_[X, V], bary=np.c_[X + s, V + sv], delta=dl, el=elements(X, V))
-    S = pack(flat[k], zf[k]); S['chain'] = flat; S['chain_z'] = zf; S['pack'] = pack; S['best'] = pack(flat[zf.argmax()][None], zf.max()[None] if np.ndim(zf.max()) else np.array([zf.max()]))
+    fr = {a: getattr(M, a) for a in ('R0', 'V0', 'n', 'e', 'q', 't0')}; S = pack(fr, flat[k], zf[k]); S.update(frame=fr, chain=flat, chain_z=zf, best=pack(fr, flat[zf.argmax()][None], np.array([zf.max()])))
     S['sector'] = F.meta['sector']; S['cam'], S['ccd'] = F.meta['cam'], F.meta['ccd']; S['t0'] = M.t0; S['V'] = hit.get('V'); sd = M.sky(flat[k])[:, len(F.t) // 2]
     S['Rsun'] = float(np.linalg.norm(M.R0)); pc = lambda v: [round(float(x), 4) for x in np.percentile(v, [2.5, 16, 50, 84, 97.5])]
-    a0 = M.R0 * 0; u = np.exp(flat[k][:, 4:5]) * (M.n + flat[k][:, :1] * M.e + flat[k][:, 1:2] * M.q); ra, dec = known.unit2sky((u / np.linalg.norm(u, axis=1)[:, None]).T)
+    u = M.n + flat[k][:, :1] * M.e + flat[k][:, 1:2] * M.q; ra, dec = known.unit2sky((u / np.linalg.norm(u, axis=1)[:, None]).T)
     S['summary'] = dict(percentiles='2.5 16 50 84 97.5', a=pc(S['el']['a']), e=pc(S['el']['e']), i=pc(S['el']['i']), q=pc(S['el']['q']), Q=pc(S['el']['a'] * (1 + S['el']['e'])), r=pc(S['el']['r']), delta=pc(S['delta']),
                         ra=pc(ra), dec=pc(dec), z=pc(S['z']), zmax=float(zf.max()), autocorr=[round(float(t)) for t in tau], n_eff=round(T * W / max(tau)), acceptance=round(acc / steps, 2),
                         delta_halves=[round(np.exp(h), 3) for h in half_d], start_fit_px=float(miss.min()), poly_err_px=float(M.fiterr), btjd_sc=M.t0)
@@ -200,7 +203,7 @@ def region(u):
     U = np.linalg.svd(Y - Y.mean(0), full_matrices=False)[2]; L, W = (Y @ U.T).T; W = W - np.polyval(np.polyfit(L, W, 3), L); f = lambda v: float(np.diff(np.percentile(v, [2.5, 97.5]))[0]); return f(L), f(W)
 
 
-def predict(S, sectors=None, V=None, min_frac=.01, log=print, truth=None):
+def predict(S, sectors=None, V=None, min_frac=.01, log=print):
     """One row per CCD that holds at least min_frac of the samples at mid-sector."""
     days = sector_days(); sectors = [s for s in (sectors or sorted(days)) if s in days]; T = known.mids(); V = V if V is not None else S.get('V'); jd = [T[s] for s in sectors]
     O = Orbits(S['bary'], S['jd'], min(jd) - 20, max(jd) + 20); phase = lambda r, d, R: known.vmag(0., .15, 0, r, d, R); r0 = S['el']['r']; V0 = phase(r0, S['delta'], S['Rsun']); rows = []; nohdr = []
@@ -237,7 +240,7 @@ def targeted(sector, cam, ccd, S, mode='fast', res=.7, nmax=60000, ncontrol=400,
     from .stack import Field
     from .load import ROOT
     rng = np.random.default_rng(seed); F = F or Field(ROOT / f's{sector:04}_{cam}_{ccd}', mode); O = known.tess(sector); w = F.w; ch = S['chain']
-    k = rng.choice(len(ch), min(nmax, len(ch)), replace=False); q = S['pack'](ch[k], S['chain_z'][k])
+    k = rng.choice(len(ch), min(nmax, len(ch)), replace=False); q = pack(S['frame'], ch[k], S['chain_z'][k])
     ra0, dec0 = np.deg2rad(w.all_pix2world([[1023.5, 1023.5]], 0)[0]); u0 = np.array([np.cos(dec0) * np.cos(ra0), np.cos(dec0) * np.sin(ra0), np.sin(dec0)]); tn = np.linspace(F.t[0], F.t[-1], 15); tsc = tn - O(tn) @ u0 / C
     orb = Orbits(q['bary'], q['jd'], min(tsc[0] + 2457000, q['jd'].min()) - 3, max(tsc[-1] + 2457000, q['jd'].max()) + 3, h=2.)
     X = np.array([np.array(known.sky2pix(w, *known.unit2sky(orb.seen(t + 2457000, O(t))[0]))) for t in tsc]).transpose(2, 0, 1)      # n, 15, 2
@@ -247,7 +250,7 @@ def targeted(sector, cam, ccd, S, mode='fast', res=.7, nmax=60000, ncontrol=400,
     from scipy.spatial import cKDTree
     dd = cKDTree(B[:, [0, 7, 14]].reshape(-1, 6)).query(X[:nh, [0, 7, 14]].reshape(-1, 6), distance_upper_bound=1.5 * res * np.sqrt(3), p=2)[0]; cov = float(np.isfinite(dd).mean())
     from scipy.interpolate import CubicSpline
-    Q = CubicSpline(tn, B, axis=1)(F.t); log(f'  {len(B)} separate tracks from {len(X)} orbits, covered {cov:.2f}, on chip {frac:.2f}', flush=True); norm = (0., 1., 0.); from .clib import direct; from . import clean
+    Q = CubicSpline(tn, B, axis=1)(F.t); log(f'  {len(B)} separate tracks from {len(X)} orbits, covered {cov:.2f}, on chip {frac:.2f}', flush=True); from .clib import direct; from . import clean
     def score(off):
         a, b = direct(F.N, F.D, Q[..., 0] + off[0], Q[..., 1] + off[1], np.zeros(len(F.t), 'i4'), 1, clean.UN, clean.UD); b = b[:, 0]; return np.where(b > .25 * len(F.t), a[:, 0] / np.sqrt(np.maximum(b, 1e-3)), 0.)
     z = score((0, 0)); sd = 1.4826 * np.median(np.abs(z - np.median(z))) if len(z) > 3000 else .8; ct = []; allz = []; t0 = time.time()

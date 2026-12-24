@@ -24,8 +24,18 @@ Verdict: the core method is sound (time model per pixel, PRF matched filter, wei
 5. **Ecliptic Sectors 42 to 46.** Perhaps twice as many Centaurs per CCD, but scattered light, 63 GB per CCD-sector, and slow main-belt asteroids far from opposition. Use only if a depth test on one CCD is within 0.4 mag of Sector 19.
 
 ## Suggested to drop
-- The 1 to 6 px/day search on survey fields. Keep it for the gate objects. Candidate-5 and Candidate-6 are fainter than MIT's 50% depth, so a miss would mean nothing.
+- ~~The 1 to 6 px/day search on survey fields.~~ Withdrawn on 24 December 2026, 08:45 UTC, see the next section.
 - Split-half or segment tests as confirmation. A chance peak passes them as easily as a real source. They only remove artefacts.
+
+## Correction, 08:45 UTC: run the slow range on the survey fields too
+The owner pointed out that the easy objects have probably been found. That is true, and it speaks against dropping 1 to 6 px/day:
+- Few Centaurs are missing. `LITERATURE.md` section 5 puts it at 0 to 0.35 per CCD-sector, and a new search of Pan-STARRS1 data found one new Centaur.
+- The slow range still gives new objects. Section 2, point 5: P9c0002 was reported at S/N 9.8 and 9.6 from the same CCD and sectors as TESS TNO-3, in a field MIT had searched. DTN0002 is a weaker example. Both are single-author reports.
+- There is time. At your 12 minutes per field, 76 fields on five machines take about three hours.
+
+Suggested: add the slow range to `PROTOCOL.md` as its own search, with its own threshold from its own reversed counts and its own injections, before `READY.md`. Do not hold up `READY.md` for the fast range: the slow search can follow as a second pass if it is not ready. The fast range stays the main goal, because nobody has published its completeness.
+
+Also for later: with this much time, a second sector on the same sky is worth more than new sky. A one-sector peak can never be more than a peak, so consider doing the two-years-later sectors of the best fields before the fields near latitude 24 deg.
 
 ## From now on
 A separate session tests techniques on branch `methods` and keeps `METHODS.md` there. Read `git show origin/methods:METHODS.md` at every gate and about once an hour. Take a change only if it does better on known objects or injections, with the reversed-track counts beside it.

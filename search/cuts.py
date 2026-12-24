@@ -1,5 +1,6 @@
 """Detection cuts applied to refined peaks. Thresholds are fixed in PROTOCOL.md."""
 import numpy as np
+THR = 7.5
 
 
 def stats(h):
