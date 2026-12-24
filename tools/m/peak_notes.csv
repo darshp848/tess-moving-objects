@@ -28,7 +28,6 @@ s0009_1_2,fast,1602,"smeared star residue, odd and even bins differ: drop",drop
 s0013_1_2,slow,73,"**unmatched, clean point source, both orbits, V about 22.0.** Published lists of others not checked yet. One sector",open
 s0013_1_2,fast,978,"**is 2025 NJ560** (36-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
 s0013_1_2,slow,363,"at the CCD's edge, smeared background: drop",drop
-s0001_1_2,fast,90,"**unmatched so far, V about 20.1; bright enough that others should know it.** Checks open. One sector",open
 s0001_1_2,slow,682,"**unmatched so far; a faint one-sided streak moves with it: comet or instrument, not decided.** One sector",open
 s0001_1_2,fast,682,"same source as in the slow range (682, 604)",open
 s0001_1_2,fast,683,"same source as in the slow range (682, 604)",open
@@ -55,3 +54,4 @@ s0068_1_2,slow,665,"TESS TNO-4 (Han et al. 2026), 4 px from the place written be
 s0068_1_2,slow,1076,"unmatched, clean; no partner in S28 1-2 where all of its bound orbits fall",open
 s0068_1_2,fast,1042,"most of the signal from a few days with bright blobs",drop
 s0068_1_2,fast,416,"asteroid streaks and a jump in the last days",drop
+s0001_1_2,fast,90,"**unmatched, V about 20.1; one orbit fits it and worker B's S29 1-1 fast (875, -1) z 30.2** (12.2 au, a 25.0, e 0.52, i 27.8). Link found after a look; worker B tests it in S97",open
