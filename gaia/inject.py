@@ -170,11 +170,22 @@ def same_place(tid, ra, dec):
 def lat(u):
     """Ecliptic and Galactic latitude of equatorial unit vectors."""
     n = M.unit(192.85948, 27.12825); return np.degrees(np.arcsin(u @ np.array([0, -math.sin(EPS), math.cos(EPS)]))), np.degrees(np.arcsin(u @ n))
+def pdet(c, G, tid):
+    """Session C's curve, version 3: by period (OBMT rev 1284, 1454, 3760) and field of view."""
+    rev = (tid >> 17)*2.048e-4/21600; j = 1+2*np.searchsorted([1284, 1454, 3760], rev, side="right")+((tid >> 15) & 3); o = np.empty(len(G))
+    for q in np.unique(j): o[j == q] = np.interp(G[j == q], c[:, 0], c[:, q])
+    return o
+KEEP = np.array([[.99, .97, .97, .84], [.99, .97, .84, .70], [.98, .95, .84, .76], [.98, .79, .50, .53]])
+def kept(G, u):
+    """Share of known detections with a single entry and no star near (session C, 11:10 UTC), by G and Galactic place, times 0.98
+    for the neighbour and fixed-place cuts (assumed)."""
+    n = M.unit(192.85948, 27.12825); cen = M.unit(266.405, -28.936); b = np.abs(np.degrees(np.arcsin(u @ n))); near = (u @ cen) > 0.5
+    return 0.98*KEEP[np.searchsorted([19, 20, 20.5], G), np.where(b > 20, 0, np.where(b > 10, 1, np.where(near, 3, 2)))]
 def make(D, out, n=300, seed=20261224, stars=True):
     t0 = time.time(); rng = np.random.default_rng(seed); pl = Planets(D); S0, E = draw(n, rng, pl); O = Orbits(S0, pl.im, pl); sc = Scan(D); gp = gaps(D)
-    c = np.array([[float(y) for y in l.split(",")[:2]] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pdet.csv")) if l[:1].isdigit()])
+    c = np.array([[float(y) for y in l.split(",")] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pdet_c.csv")) if l[:1].isdigit()])
     tm = pl.t[pl.im]-M.T0; u, rm, dm = O.seen(np.arange(n), np.full(n, tm)); beta, b = lat(u); ra0, dec0 = M.radec(u)
-    E |= dict(obj=np.arange(n), a=E["q"]/(1-E["e"]), delta_mid=dm, G_mid=rng.uniform(18.5, 20.9, n), ra_mid=ra0, dec_mid=dec0, ecl_lat=beta, gal_lat=b, amp=rng.uniform(0, 0.2, n), period_h=rng.uniform(4, 20, n), phase=rng.uniform(0, 1, n))
+    E |= dict(obj=np.arange(n), a=E["q"]/(1-E["e"]), delta_mid=dm, G_mid=rng.uniform(18.5, 20.9, n), ra_mid=ra0, dec_mid=dec0, ecl_lat=beta, gal_lat=b, gal_cen=np.degrees(np.arccos(u @ M.unit(266.405, -28.936))), amp=rng.uniform(0, 0.2, n), period_h=rng.uniform(4, 20, n), phase=rng.uniform(0, 1, n))
     for k in ("n_transit", "n_inlog", "n_camera", "n_star", "n_same", "n_det", "n_visit", "n_visit2"): E[k] = np.zeros(n, int)
     E["r_min"] = np.linalg.norm(O.S[..., :3], axis=-1).min(1); E["G_mean"] = np.full(n, np.nan); R = []
     st = [np.load(f"{D}/stars/{k}.npy", mmap_mode="r") for k in ("start", "stars")] if stars else None
@@ -184,7 +195,7 @@ def make(D, out, n=300, seed=20261224, stars=True):
         if not len(tid): continue
         t = M.tid_time(tid); u, rb, d = O.seen(np.full(len(t), i), t)
         G = E["G_mid"][i]+5*np.log10(rb*d/(rm[i]*dm[i]))+E["amp"][i]*np.sin(2*np.pi*((t-tm)*24/E["period_h"][i]+E["phase"][i])); E["G_mean"][i] = G.mean()
-        k = r.random(len(t)) < np.interp(G, c[:, 0], c[:, 1]); g = np.rint((21-(G+r.normal(0, 0.12, len(t))))*64)
+        k = r.random(len(t)) < pdet(c, G, tid)*kept(G, u); g = np.rint((21-(G+r.normal(0, 0.12, len(t))))*64)
         s = np.where(r.random(len(t)) < 0.02, 0.2, 0.06)/3600; ra, de = M.radec(u); de = de+r.normal(0, 1, len(t))*s; ra = (ra+r.normal(0, 1, len(t))*s/np.cos(np.radians(de))) % 360
         k &= (g >= 0) & (g <= 576); tid, g, ra, de, u = tid[k], g[k].astype(np.int16), ra[k].astype(np.float32), de[k].astype(np.float32), u[k]; E["n_camera"][i] = len(tid)
         if stars:

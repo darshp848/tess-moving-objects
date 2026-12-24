@@ -1,5 +1,7 @@
 # GAIA-READY
 
+> **11:50 UTC: hold step 2 for a few minutes if you have not started it. If it runs, let phase 0 finish and stop then.** Linking with visits up to 190 days apart (windows of 200 days) finds 1,893 of 3,000 synthetic objects where the 90-day windows find 1,427 (first third of the mission), and loses none. The final commands with new window centres follow here at about 12:15 UTC, after a timing test and a control sky. Go on with the reduction.
+
 **Steps 1 and 2 are final (11:05 UTC). Take the code of the commit that adds this line, or later, and run them.**
 
 ## Step 1, sessions A, B and C, from 09:50 UTC

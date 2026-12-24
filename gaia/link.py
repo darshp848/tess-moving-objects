@@ -1,19 +1,20 @@
-"""Link pairs of different visits (gap 0.5 to 60 days) under a grid of distances and radial speeds, fit an orbit,
+"""Link pairs of different visits (gap 0.5 to 190 days) under a grid of distances and radial speeds, fit an orbit,
 then grow each link with every detection (also single ones) that falls on the predicted path.
-usage: link.py DIR T1 T2 OUT [WORKERS] [PHASE] [PAIRSUB]   window centres from T1 to T2 (days from T0), step 30"""
+usage: link.py DIR T1 T2 OUT [WORKERS] [PHASE] [PAIRSUB]   window centres from T1 to T2 (days from T0), step 60"""
 import sys, os, numpy as np, numba as nb, math, glob, time, pickle, concurrent.futures as cf, multiprocessing as mp
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M
-HALF, STEP, GAP = (float(x) for x in os.environ.get("LINKWIN", "45 30 60").split())
+HALF, STEP, GAP = (float(x) for x in os.environ.get("LINKWIN", "100 60 190").split())
 SIG = 0.07 / M.AS                 # position error per axis used in the fits
 DS = 1.3e-3                       # step in 1/r (1/au)
 CELL = 300.0                      # arcsec, position cell of the cluster search
+RDF = float(os.environ.get("RDF", 0.7))             # largest radial speed searched, in units of escape speed
 REACH = float(os.environ.get("REACH", 400)); GAPMAX = float(os.environ.get("GAPMAX", 260))                     # days of growth on each side
 GPAIR = float(os.environ.get('GPAIR', 20.7))                      # both members of a pair must be brighter than this (on-board G); growth uses all rows
 def hypotheses():
     H = []
     for s in np.arange(1/31.0, 1/5.3 + DS/2, DS):
-        r = 1/s; m = 0.95*math.sqrt(2*M.GM/r); st = 2*6.5e-4*r*r/HALF; n = max(0, math.ceil(m/st - 0.5))
+        r = 1/s; m = RDF*math.sqrt(2*M.GM/r); st = 2*6.5e-4*r*r/HALF; n = max(0, math.ceil(m/st - 0.5))
         for k in range(-n, n+1): H.append((r, k*st if n else 0.0))
     return np.array(H)
 @nb.njit(cache=True, fastmath=True)
