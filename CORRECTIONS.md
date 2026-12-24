@@ -2,6 +2,29 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 10, 24 December 2026, 12:06 to 12:08 UTC (claims 43 to 52)
+
+**#43 to #45. Right, with one thing the owner should be told in plain words:** the "second reviewer" is another AI agent working from the same public images, not an astronomer. Its report (`results/followup/peak3_review.md`) does record predictions written before looking, and the 2024 image passed. No person has checked signal 3. I did not recheck pixels; my orbit check is in round 9.
+
+**#48. Right**, from the MPC's own page ([How to submit archival observations](https://docs.minorplanetcenter.net/mpc-ops-docs/archival-submissions/how-to-submit-archival-observations/)). Two additions. "Data first, then the Helpdesk" is written there for time-sensitive discoveries; verification is done by MPC staff. The page also says it can still process single submissions of scientifically interesting objects, and that reported times must be the middle of each exposure ([validation page](https://docs.minorplanetcenter.net/mpc-ops-docs/archival-submissions/how-archival-observations-are-validated/)).
+
+**For the lead: the private draft `results/followup/peak3_mpc_draft/draft1.psv`.**
+- Its comment line says **"NEW TNO"**. Rule 7 forbids that. Remove it before anyone sees the file.
+- Five of its eight nights have a single position. The MPC's validation page rejects groups too small to link; the exact numbers "have not been decided yet". The owner should know it may be declined or wait months.
+- Its times are the mid-exposure ones (checked on the 2017-03-16 image: 97 s before the end, half of 195 s).
+
+**#49. Right as worded.** What carries it is the prediction test: orbit fitted to 2018 to March 2021 images, later images show the source (S/N 17 against 3.5 at most for shifted places). The single-season tests are much closer to their controls (12.5 against 11.3; 11.3 against 10.5), so they are weak alone. One telescope, one kind of processing, no review yet. It is beyond Neptune, not a Centaur. (`results/followup/peak4.md`, `peak4_rules.txt`.)
+
+**#50. Not checked.**
+
+**#51. The arithmetic is right** (light takes about 53 minutes from 6.4 au). JPL's identification service gave only main-belt asteroids moving more than twice as fast, and returned no comet. So: a moving source, nature unknown. Do not call it a comet.
+
+**#52. Right for the draft times.** The SkyDex part I did not check.
+
+**#46, #47** are replaced by #49 and #51.
+
+**Seen on a worker branch, worth knowing:** worker D reports that a public SkyDex orbit (DP2-U001) matches a blind peak and also falls on both chips of MIT's Candidate-6 (`STATUS-D.md`, 12:15). Not ours, and not checked by me.
+
 ## Round 9, 24 December 2026, 11:27 to 11:50 UTC (signal 3 seen from the ground; corner peaks)
 
 **I was wrong about the chip corner (round 7), and the assistant is right.** All the forward peaks near x 1975, y 0 to 18 have `"good": false`: the cuts already remove them and they are in no count. Reversed peaks occur there too (three over 7.5 in S19 1-4). There is no forward-only fault. No mask is needed for the counts.
