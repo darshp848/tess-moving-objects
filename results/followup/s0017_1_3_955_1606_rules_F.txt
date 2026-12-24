@@ -1,7 +1,7 @@
-RULES of session F for S17 1-3 slow (955.9, 1606.6). Written 24 December 2026, 13:12 UTC, before session F opened any ZTF pixel.
+RULES of session F for S17 1-3 slow (955.9, 1606.6). Written 24 December 2026, before session F opened any ZTF pixel. Pushed in commit f0a8e90 at 12:26:45 UTC (machine clock); the first image request of session F was at 12:28 UTC.
 What others have seen already: worker B's ZTF sums within 25 days of MJD 58776.69 (rule and result in s0017_1_3_955_1606.md). Nothing beyond 25 days has been reported to me.
 
-A. Identity with 2026 WM7 = GCT0044 (calculation only, done 13:10 UTC, code_F/wm7.py; no images)
+A. Identity with 2026 WM7 = GCT0044 (calculation only, done 12:25 UTC, code_F/wm7.py; no images)
    The 10 published positions of GCT0044 (2014 to 2018, ancillary file of arXiv 2611.14330) fitted alone predict the 8 MPC positions of 2026 WM7
    (Nov/Dec 2026) to 4.5 arcsec, and all 18 fit one orbit with rms 0.13 arcsec (a 29.94, e 0.063, i 20.39). So GCT0044 = 2026 WM7 holds.
    On MJD 58776.693 that object was at RA 38.2009, Dec +26.6645. The peak is at RA 12.0650, Dec +21.4858: 24.4 deg away. The peak is NOT 2026 WM7.
@@ -31,3 +31,6 @@ B. ZTF, all seasons (code_F/fz.py; worker B's arc.py with planets added through 
    Planets: positions are two-body about the Sun plus the difference (n-body with Sun and 8 planets, DE440s, minus two-body) of the current best orbit,
    recomputed before each shell. Check of that shortcut on the control object against JPL Horizons is reported.
 C. Not allowed to change after results are seen: thresholds above, the order of shells, image cuts. Any change gets a new dated entry here with the reason.
+
+NOTE 12:31 UTC: the first version of this file carried the times "13:12" and "13:10". They were typed from a wrong guess of the clock, not read from it.
+The commit time (12:26:45 UTC) is the true one. Nothing else was changed. Order kept: rules pushed, then the first ZTF request (12:28:06, log of fz.py).
