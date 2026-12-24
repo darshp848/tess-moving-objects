@@ -24,7 +24,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
-| s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 |  |
+| s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 | Picture clean: point-like, steady growth in all six parts, odd bins stronger than even (5.6, 2.6). Path passes a star near its end. Second epoch in part A: S31 1-3 |
 
 ## Forward peaks that match a known object
 
