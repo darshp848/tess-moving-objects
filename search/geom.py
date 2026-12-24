@@ -6,8 +6,11 @@ from astropy.coordinates import SkyCoord
 import astropy.units as u
 ROOT = Path(__file__).resolve().parent.parent / 'data'
 GM = 0.01720209895 ** 2
-RANGES = dict(fast=dict(rate=(6., 18.), delta=(5.5, 30.), dv=.14, seg_dv=.8, nseg=16, tol=.8),
-              slow=dict(rate=(1., 6.), delta=(22., 160.), dv=.10, seg_dv=.35, nseg=9, tol=.7))
+RANGES = dict(fast=dict(rate=(5.6, 18.4), delta=(4.5, 32.), dv=.14, seg_dv=.8, nseg=16, tol=.8),
+              slow=dict(rate=(.8, 6.4), delta=(20., 160.), dv=.10, seg_dv=.35, nseg=9, tol=.7))
+
+
+REPORT = dict(fast=(6., 18.), slow=(1., 6.))     # speeds the completeness refers to; the grid goes a little beyond
 
 
 def observer(t, center='@10', who='-95'):
@@ -54,7 +57,8 @@ class Tile:
     @staticmethod
     def basis(a, b):
         s = 100.; a = a * s; b = b * s
-        return np.stack([np.ones_like(a), a, b, a * a, a * b, b * b, a**3, a * a * b, a * b * b, b**3], -1)
+        aa, ab, bb = a * a, a * b, b * b
+        return np.stack([np.ones_like(a), a, b, aa, ab, bb, aa * a, aa * b, a * bb, bb * b], -1)
 
     def path(self, delta, va, vb, t=None, vr=0., R=None):
         """Offsets (…, T, 2) in pixels from the tile centre. va, vb: heliocentric transverse velocity
@@ -67,6 +71,27 @@ class Tile:
         V = va[..., None, None] * self.e * dt + vb[..., None, None] * self.q * dt
         xi, eta = self.tan(base + V)
         return self.basis(xi, eta) @ self.co
+
+    def paths(self, delta, va, vb):
+        """Same as path for arrays of (delta, va, vb), one track each, at the tile's own times."""
+        dt = self.t - self.tref; P0 = self.R0 + delta[:, None] * self.n; r = np.linalg.norm(P0, axis=1)
+        k = 1 - .5 * GM / r[:, None]**3 * dt**2                                   # m,T
+        pr = lambda u: (P0 @ u)[:, None] * k - self.R @ u
+        z = pr(self.n); a = 100 * (pr(self.e) + va[:, None] * dt) / z; b = 100 * (pr(self.q) + vb[:, None] * dt) / z; c = self.co
+        out = []
+        for i in (0, 1):
+            g = c[:, i]; out.append(g[0] + a * (g[1] + a * (g[3] + a * g[6]) + b * (g[4] + a * g[7] + b * g[8])) + b * (g[2] + b * (g[5] + b * g[9])))
+        return out
+
+    def reflex(self, ld):
+        """Mean position and velocity (px, px/day, east and north) of a body at rest at log distance ld."""
+        if not hasattr(self, '_rf'):
+            g = np.linspace(np.log(2.), np.log(400.), 80); dt = self.t - self.tref; A = np.linalg.pinv(np.c_[np.ones(len(dt)), dt]); o = []
+            px = np.linalg.norm(self.co[1:3], axis=1).mean() * 100
+            for q in g:
+                d = np.exp(q); P0 = self.R0 + d * self.n; r = np.linalg.norm(P0); a, b = self.tan(P0 - .5 * GM * P0 / r**3 * dt[:, None]**2 - self.R); o.append(np.r_[A @ a, A @ b] * px)
+            self._rf = g, np.array(o)
+        g, o = self._rf; return np.stack([np.interp(ld, g, o[:, k]) for k in (0, 2, 1, 3)], -1)      # e0, n0, ve, vn
 
     def grid(self, delta, dv):
         """Transverse velocities on a lattice of about dv px/day for one distance."""

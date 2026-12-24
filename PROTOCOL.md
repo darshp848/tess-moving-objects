@@ -8,7 +8,7 @@ Version 1, 24 December 2026, 08:45 UTC. Written before any survey field was load
 3. Known asteroids with V < 19 moving faster than 20 px/day are cut out.
 4. Matched filter with the TESS PRF, with a variance map.
 5. Search: tiles of 256 px, all bound orbits (transverse speed up to 1.26 times the circular speed) moving eastward around the Sun, 5.5 to 30 au from TESS, with mean rate 6 to 18 px/day. Paths are two-body orbits seen from TESS's own position. Speed step 0.14 px/day; distance steps so that the curve is right to 0.8 px. Two-level sum in integers.
-6. The 60 highest local peaks per tile are refined with interpolated sums over position, velocity and distance. Radial speed is taken as zero.
+6. The 100 highest local peaks per tile are refined with interpolated sums over position, velocity and distance. Radial speed is taken as zero.
 7. S/N `z` = weighted sum over its standard deviation, divided by the measured spread of random tracks in the same tile.
 8. The same search with every offset reversed in sign (x and y), same cuts, same threshold.
 

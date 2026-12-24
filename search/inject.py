@@ -21,7 +21,7 @@ def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='c
         vm = np.sqrt(1.6 * geom.GM / rh); s = vm * np.sqrt(r.uniform()); a = r.uniform(0, 2 * np.pi); va, vb = s * np.cos(a), s * np.sin(a)
         if (va * T.e + vb * T.q) @ T.east <= 0: continue
         vr = r.normal(0, .25 * vm); P = T.path(dl, va, vb, ts, vr=vr, R=Rs) + [x, y]; v = geom.linear(ts, P, tref); sp = float(np.hypot(*v))
-        if not cfg['rate'][0] <= sp <= cfg['rate'][1]: continue
+        if not geom.REPORT[mode][0] <= sp <= geom.REPORT[mode][1]: continue
         V = r.uniform(*mags); fl = 10 ** (-.4 * (V - VT - ZP)); A = prf.model(meta['sector'], meta['cam'], meta['ccd'], x, y); on = 0
         X = P.reshape(len(t), 3, 2); c = np.rint(X[:, 1]).astype(int); K = np.zeros((len(t), 11, 11))
         for k in range(3): K += prf.stamp(A, X[:, k, 0] - c[:, 0], X[:, k, 1] - c[:, 1]) / 3

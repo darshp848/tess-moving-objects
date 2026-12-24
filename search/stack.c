@@ -4,6 +4,7 @@
 #include <string.h>
 #include <math.h>
 #include <omp.h>
+#include <sys/mman.h>
 #include <immintrin.h>
 typedef int16_t i16; typedef int8_t i8;
 
@@ -28,10 +29,12 @@ void corr(const float*A,int T,int H,int W,const float*K,int h,float*O){
  score = sumN / sqrt(sumD); needs sumD >= dmin.  best/idx per pixel, for the block. */
 int search(const i8*N,const i8*D,int SZ,int nseg,const int*tb,int nl1,const int*l1seg,const i16*ds,const long*dsoff,
   const int*rx,const int*ry,const int*rw,const int*rh,int x0,int y0,int B,int nt,const int*e2,const i16*ex,
-  float un,float ud,float dmin,float*best,int*idx,float*bestd){
+  float un,float ud,float dmin,const float*wt,float*best,int*idx,float*bestd){
   long*pos=malloc(sizeof(long)*nl1); long tot=0;
   for(int e=0;e<nl1;e++){int s=l1seg[e]; pos[e]=tot; tot+=(long)rw[s]*rh[s];}
-  i16*SN=aligned_alloc(64,((tot*2+63)/64+1)*64),*SD=aligned_alloc(64,((tot*2+63)/64+1)*64); if(!SN||!SD) return -1;
+  // one buffer per process, kept between calls: fresh gigabyte allocations cost more in page faults than the sums
+  static i16*buf=0; static long cap=0; if(2*tot+256>cap){ free(buf); cap=(long)((2*tot+256)*1.15); long by=(cap*2/2097152+1)*2097152; buf=aligned_alloc(2097152,by); if(!buf){cap=0;return -1;} madvise(buf,by,MADV_HUGEPAGE); }
+  i16*SN=buf,*SD=buf+((tot+63)/64)*64;
   #pragma omp parallel for schedule(dynamic,2)
   for(int e=0;e<nl1;e++){ int s=l1seg[e],w=rw[s],h=rh[s]; i16*n=SN+pos[e],*d=SD+pos[e]; memset(n,0,2L*w*h); memset(d,0,2L*w*h);
     for(int r=0;r<h;r++){ i16*nr=n+(long)r*w,*dr=d+(long)r*w;
@@ -48,13 +51,13 @@ int search(const i8*N,const i8*D,int SZ,int nseg,const int*tb,int nl1,const int*
         for(int r=0;r<nr;r++){ long o=pos[e]+(long)(yb+r+q[1]-ry[s])*w+(q[0]-rx[s]); const i16*a=SN+o,*b=SD+o; i16*nn=n+r*B,*dd=d+r*B;
           for(int x=0;x<B;x+=32){ _mm512_store_si512(nn+x,_mm512_adds_epi16(_mm512_load_si512(nn+x),_mm512_loadu_si512(a+x)));
                                   _mm512_store_si512(dd+x,_mm512_adds_epi16(_mm512_load_si512(dd+x),_mm512_loadu_si512(b+x))); } } }
-      __m512 F=_mm512_set1_ps(fu),mn=_mm512_set1_ps(dmin*ud); __m512i J=_mm512_set1_epi32(j);
+      __m512 F=_mm512_set1_ps(fu*wt[j]),mn=_mm512_set1_ps(dmin*ud); __m512i J=_mm512_set1_epi32(j);
       for(int x=0;x<M;x+=16){ __m512 a=_mm512_cvtepi32_ps(_mm512_cvtepi16_epi32(_mm256_load_si256((void*)(n+x)))),b=_mm512_cvtepi32_ps(_mm512_cvtepi16_epi32(_mm256_load_si256((void*)(d+x))));
         __m512 z=_mm512_mul_ps(_mm512_mul_ps(a,F),_mm512_rsqrt14_ps(_mm512_max_ps(b,mn)));
         __m512 o=_mm512_loadu_ps(bb+x); __mmask16 m=_mm512_mask_cmp_ps_mask(_mm512_cmp_ps_mask(b,mn,_CMP_GE_OQ),z,o,_CMP_GT_OQ);
         if(m){_mm512_storeu_ps(bb+x,_mm512_mask_mov_ps(o,m,z)); _mm512_mask_storeu_epi32(ii+x,m,J); _mm512_mask_storeu_ps(bd+x,m,b);} } }
     free(n);free(d); }
-  free(SN);free(SD);free(pos); return 0; }
+  free(pos); return 0; }
 
 /* Direct sums with bilinear interpolation for m tracks: px,py (m,T) positions; outputs per segment sums gN,gD (m,G). */
 void direct(const i8*N,const i8*D,int SZ,int T,int m,const float*px,const float*py,const int*g,int G,float un,float ud,float*gN,float*gD){

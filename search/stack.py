@@ -49,10 +49,10 @@ def plan(F, tile, par, sign):
                 rx=rx, ry=ry, rw=(rw + 31) // 32 * 32, rh=rh)
 
 
-def stack(F, x0, y0, par, tile, sign, dmin):
+def stack(F, x0, y0, par, tile, sign, dmin, wt):
     p = plan(F, tile, par, sign); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
     r = L.search(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff', 'rx', 'ry', 'rw', 'rh')],
-                 x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(best), ptr(idx), ptr(bd))
+                 x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), ptr(best), ptr(idx), ptr(bd))
     assert r == 0
     return best, idx, bd
 
@@ -62,48 +62,63 @@ def score(F, px, py, nan=False):
     return a, b, a.sum(1) / np.sqrt(np.maximum(b.sum(1), 1e-3))
 
 
-def noise(F, tile, par, sign, x0, y0, dmin, n=6000, seed=1):
-    """Spread of random track sums: the empirical S/N unit of the tile."""
-    r = np.random.default_rng(seed); j = r.integers(len(par), size=n); D = np.empty((n, len(F.t), 2))
-    for d in np.unique(par[j, 0]):
-        k = np.where(par[j, 0] == d)[0]; D[k] = tile.path(d, par[j[k], 1], par[j[k], 2])
-    P = sign * D + np.c_[r.uniform(x0, x0 + SIDE, n), r.uniform(y0, y0 + SIDE, n)][:, None]
-    a, b, z = score(F, P[:, :, 0], P[:, :, 1]); z = z[b.sum(1) > dmin]; m = np.median(z)
-    return float(m), float(1.4826 * np.median(abs(z - m))), len(z), b
+def noise(F, tile, par, sign, x0, y0, dmin, n=9000, seed=1):
+    """Spread of random track sums as a function of speed: the empirical S/N unit of the tile."""
+    r = np.random.default_rng(seed); s = np.hypot(par[:, 3], par[:, 4]); lo, hi = F.cfg['rate']; f = (s - lo) / (hi - lo)
+    # equal numbers per speed quarter
+    j = np.concatenate([r.choice(k, n // 4) for k in (np.where((f >= i / 4) & (f <= (i + 1) / 4))[0] for i in range(4)) if len(k)]); n = len(j)
+    X, Y = tile.paths(par[j, 0], par[j, 1], par[j, 2])
+    a, b, z = score(F, sign * X + r.uniform(x0, x0 + SIDE, n)[:, None], sign * Y + r.uniform(y0, y0 + SIDE, n)[:, None])
+    k = b.sum(1) > dmin; z, g = z[k], f[j][k]; sd = np.full(4, np.nan); m = float(np.median(z))
+    for i in range(4):
+        q = z[(g >= i / 4) & (g <= (i + 1) / 4)]
+        if len(q) > 200: sd[i] = 1.4826 * np.median(abs(q - m))
+    ok = np.isfinite(sd); c = (np.arange(4) + .5) / 4
+    if not ok.any(): return m, lambda v: np.ones_like(np.asarray(v, float)), 0, b
+    P = np.polyfit(c[ok], sd[ok], 1 if ok.sum() > 1 else 0); lim = np.nanmin(sd) * .9, np.nanmax(sd) * 1.1
+    return m, lambda v: np.clip(np.polyval(P, (np.asarray(v, float) - lo) / (hi - lo)), *lim), int(k.sum()), b
 
 
 def refine(F, tile, p, sign, xy, dv):
-    """Pattern search on (x, y, va, vb, delta) with interpolated sums."""
-    pxrad = np.linalg.norm(tile.co[1:3], axis=1).mean() * 100
-    cur = np.array([xy[0], xy[1], p[1] / p[0] * pxrad, p[2] / p[0] * pxrad, np.log(p[0])]); step = np.array([.5, .5, dv * .5, dv * .5, .06]); best = -9
+    """Pattern search with interpolated sums over mean position, mean velocity and log distance. A distance step
+    keeps the mean position and velocity on the detector, so it only changes the shape of the path."""
+    pxrad = np.linalg.norm(tile.co[1:3], axis=1).mean() * 100; J = tile.co[1:3].T * 100 / pxrad      # (e, n) px -> detector px
+    def model(C):
+        dl = np.exp(C[:, 4]); q = tile.reflex(C[:, 4]); ue, un = C[:, 2] - q[:, 2], C[:, 3] - q[:, 3]
+        o = C[:, :2] - sign * q[:, :2] @ J.T
+        return dl, ue * dl / pxrad, un * dl / pxrad, o
+    q0 = tile.reflex(np.log(p[0:1]))[0]; cur = np.r_[np.array(xy, float) + sign * J @ q0[:2], p[1] / p[0] * pxrad + q0[2], p[2] / p[0] * pxrad + q0[3], np.log(p[0])]
+    step = np.array([.5, .5, dv * .5, dv * .5, .08]); lim = np.log([F.cfg['delta'][0] * .85, F.cfg['delta'][1] * 1.2])
     def ev(C):
-        Q = np.stack([sign * tile.path(np.exp(c[4]), c[2] * np.exp(c[4]) / pxrad, c[3] * np.exp(c[4]) / pxrad) + c[:2] for c in C])
-        return score(F, Q[:, :, 0], Q[:, :, 1])
+        dl, va, vb, o = model(C); X, Y = tile.paths(dl, va, vb); return score(F, sign * X + o[:, :1], sign * Y + o[:, 1:])
     a, b, z = ev(cur[None]); best = z[0]; seg = (a[0], b[0])
-    for it in range(14):
-        C = [cur + s * step * np.eye(5)[i] for i in range(5) for s in (-1, 1)]
-        # position/velocity are free, so distance steps keep the mean pixel velocity by refitting next round
-        a, b, z = ev(np.array(C)); k = z.argmax()
+    for it in range(24):
+        C = np.array([cur + s * step * np.eye(5)[i] for i in range(5) for s in (-1, 1)]); C[:, 4] = np.clip(C[:, 4], *lim)
+        a, b, z = ev(C); k = z.argmax()
         if z[k] > best + 1e-4: cur, best, seg = C[k], z[k], (a[k], b[k])
         else: step = step / 2
         if step[0] < .06: break
-    return cur, float(best), seg
+    dl, va, vb, o = model(cur[None]); return (o[0, 0], o[0, 1], float(dl[0]), float(va[0]), float(vb[0])), float(best), seg
+
+
+FLOOR, CAP = 6.0, 250     # every local grid peak above FLOOR is refined, CAP is a safety limit
 
 
 def one_tile(F, x0, y0, sign, par, T, ng, top):
-    _, _, _, b = noise(F, T, par, sign, x0, y0, 0., 1500, 5); dmin = float(.25 * np.percentile(b.sum(1), 90))
-    m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin)
-    z, idx, bd = stack(F, x0, y0, par, T, sign, dmin); Z = (z - m) / sd
-    pk = (Z == maximum_filter(Z, 9)) & (idx >= 0); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx])[:top]; pxr = np.linalg.norm(T.co[1:3], axis=1).mean() * 100
+    _, _, _, b = noise(F, T, par, sign, x0, y0, 0., 1600, 5); dmin = float(.25 * np.percentile(b.sum(1), 90))
+    m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin); wt = np.ascontiguousarray(1 / sd(np.hypot(par[:, 3], par[:, 4])), 'f4')
+    Z, idx, bd = stack(F, x0, y0, par, T, sign, dmin, wt)
+    pk = (Z == maximum_filter(Z, 9)) & (idx >= 0) & (Z >= FLOOR); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx]); npk = len(o); o = o[:top]
     hits = []
     for k in o:
-        p = par[idx[yy[k], xx[k]]]; c, s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
-        dl = float(np.exp(c[4])); va, vb = c[2] * dl / pxr, c[3] * dl / pxr; q = sign * T.path(dl, va, vb) + c[:2]; v = geom.linear(F.t, q, F.tref)
-        hits.append(dict(x=float(c[0]), y=float(c[1]), vx=float(v[0]), vy=float(v[1]), delta=dl, va=float(va), vb=float(vb),
-                         z0=float(Z[yy[k], xx[k]]), z=(s - m) / sd, d=float(b.sum()), seg=[round(float(u / np.sqrt(max(w, 1e-3)) / sd), 2) for u, w in zip(a, b)],
-                         segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
+        p = par[idx[yy[k], xx[k]]]; (x, y, dl, va, vb), s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
+        X, Y = T.paths(np.array([dl]), np.array([va]), np.array([vb])); q = np.c_[sign * X[0] + x, sign * Y[0] + y]; v = geom.linear(F.t, q, F.tref); u = float(sd(np.hypot(*v)))
+        z = (s - m) / u
+        if z < 5.5: continue
+        hits.append(dict(x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
+                         seg=[round(float(f / np.sqrt(max(w, 1e-3)) / u), 2) for f, w in zip(a, b)], segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
     hits.sort(key=lambda h: -h['z'])
-    return dict(mean=m, sd=sd, ntrack=len(par), nshape=ng, dmin=dmin, hits=hits)
+    return dict(mean=m, sd=[round(float(sd(v)), 3) for v in np.linspace(*F.cfg['rate'], 5)], ntrack=len(par), nshape=ng, dmin=dmin, npeak=npk, hits=hits)
 
 
 W = {}
@@ -118,7 +133,7 @@ def job(a):
     return f'{x0}_{y0}', {s: one_tile(F, x0, y0, s, par, T, ng, top) for s in signs}
 
 
-def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=60, out=None, procs=4):
+def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=CAP, out=None, procs=4):
     """Resumable: finished tiles are kept in the peaks files."""
     from multiprocessing import get_context
     from concurrent.futures import ProcessPoolExecutor, as_completed
