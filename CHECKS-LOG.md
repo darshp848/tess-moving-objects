@@ -4,7 +4,7 @@
 
 ## To correct now
 
-**C1. A personal detail is in the public repository** (row 11). A local Windows path holding the owner's first name is at line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on: archive-hunt, asteroid-control, chip-gap, fable-followup, fable-followup-2, fable-review, fable-s11, identity-2, known-desk, lead, linker, methods, speed, survey-h, survey-j, survey-m (both files), survey-d (first file). It is also in the history (commits dcc0681, 6b5fa6a). Not on `main`. The path is also a local path, which row 11 forbids.
+**C1. A personal detail is in the public repository** (row 11). A local Windows path holding the owner's first name is at line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on: archive-hunt, asteroid-control, chip-gap, fable-followup, fable-followup-2, fable-review, fable-s11, identity-2, known-desk, lead, linker, methods, speed, survey-h, survey-j, survey-m, survey-n, three-sector, wider (20 branches in all; survey-d holds only the first file). It is also in the history (commits dcc0681, 6b5fa6a). Not on `main`. The path is also a local path, which row 11 forbids.
 Fix: each branch's owner replaces the path with a relative one and pushes. That leaves it in the history; removing it there needs a history rewrite and a force push, which is the owner's call. The repository owner's account name is public anyway, so the added exposure is small.
 
 **C2. `lead: STATUS.md` and `results/followup/s11_third_sector.md` say more about A9 than the data allow** (rows 3, 13). "Linked candidate in three TESS epochs" / "TESS saw the object a third time". One code gets S/N 5.1; the other, on the same pixels, gets 4.3 and says not found (see round 1).
