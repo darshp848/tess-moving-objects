@@ -73,14 +73,26 @@
 },
 {
 "object": "a5",
-"nights": 29,
-"sn": 22.86,
+"nights": 45,
+"sn": 26.89,
 "sets": 1000,
 "as_high": 1,
-"highest": 164.6,
+"highest": 140.7,
 "sets_without_bright": 991,
 "as_high_without": 0,
-"highest_without": 3.5,
-"scatter": 1.0
+"highest_without": 3.7,
+"scatter": 0.94
+},
+{
+"object": "a4",
+"nights": 42,
+"sn": 12.97,
+"sets": 1000,
+"as_high": 3,
+"highest": 164.3,
+"sets_without_bright": 991,
+"as_high_without": 0,
+"highest_without": 3.3,
+"scatter": 0.97
 }
 ]

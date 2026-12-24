@@ -1022,5 +1022,77 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 3.05
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 14,
+"utc": "2026-04-18 03:05:18.3",
+"jd_mid": 2461148.6286843186,
+"sn": 5.06,
+"dE": -0.333,
+"dN": -1.463,
+"G": 21.35,
+"G_err": 0.21,
+"sn_exact": 3.46,
+"flux_exact": 1.2399586186902758,
+"err_exact": 0.3581322571592078,
+"static_sn": 2.42,
+"static_flux": 1.2680045955677932,
+"star_near": false,
+"noise_scale": 0.98,
+"zero": -0.07,
+"fwhm": 3.1,
+"m5_images": [
+20.53,
+20.71,
+20.6,
+20.83
+],
+"images": [
+"g96.26apr18.g96_20260418_2b_n01055_01_0001.arch",
+"g96.26apr18.g96_20260418_2b_n01055_01_0002.arch",
+"g96.26apr18.g96_20260418_2b_n01055_01_0003.arch",
+"g96.26apr18.g96_20260418_2b_n01055_01_0004.arch"
+],
+"per_image": [
+1.53,
+3.1,
+5.01,
+1.31
+],
+"best_width": 2.0,
+"sn_without_best": 3.49,
+"widths": [
+2.22,
+3.15,
+4.04,
+5.06,
+6.58,
+7.3,
+10.94
+],
+"controls": 1000,
+"controls_ge5": 23,
+"controls_as_high": 23,
+"control_max": 12.32,
+"pos_err": 0.39,
+"refs": [
+"26feb08.",
+"26feb24.",
+"26mar12.",
+"26mar19."
+],
+"place_orbit": "A5 DECam",
+"key": [
+2461148,
+"catalina_lemmon",
+"n01055"
+],
+"night": "2026-04-18",
+"G_exp": 22.15,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 2.43
 }
 ]

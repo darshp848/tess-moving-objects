@@ -1073,5 +1073,292 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 0.8
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 9,
+"utc": "2025-02-20 05:08:12.8",
+"jd_mid": 2460726.714037504,
+"sn": 2.29,
+"dE": 0.347,
+"dN": -0.937,
+"G": 22.81,
+"G_err": 0.47,
+"sn_exact": 1.79,
+"flux_exact": 0.37638933332156727,
+"err_exact": 0.2097784230898398,
+"static_sn": -0.39,
+"static_flux": -0.12982500200858707,
+"star_near": false,
+"noise_scale": 0.94,
+"zero": 0.07,
+"fwhm": 2.4,
+"m5_images": [
+21.44,
+21.51,
+21.49,
+21.39
+],
+"images": [
+"g96_20250220_2b_s01059_01_0001.arch",
+"g96_20250220_2b_s01059_01_0002.arch",
+"g96_20250220_2b_s01059_01_0003.arch",
+"g96_20250220_2b_s01059_01_0004.arch"
+],
+"per_image": [
+0.74,
+2.76,
+-0.28,
+2.58
+],
+"best_width": 0.85,
+"sn_without_best": 1.78,
+"widths": [
+2.07,
+2.3,
+2.35,
+2.29,
+2.11,
+1.76,
+1.25
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 10,
+"control_max": 3.33,
+"pos_err": 0.68,
+"refs": [
+"20241226",
+"20250204",
+"20250206"
+],
+"place_orbit": "A4 start",
+"key": [
+2460726,
+"catalina_lemmon",
+"s01059"
+],
+"night": "2025-02-20",
+"G_exp": 22.54,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 2.9
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 13,
+"utc": "2025-12-02 11:56:06.7",
+"jd_mid": 2461011.997300451,
+"sn": 3.13,
+"dE": -0.239,
+"dN": -0.468,
+"G": 22.21,
+"G_err": 0.35,
+"sn_exact": 2.82,
+"flux_exact": 0.745316144010493,
+"err_exact": 0.26471030687792385,
+"static_sn": 1.76,
+"static_flux": 0.1903859412250096,
+"star_near": false,
+"noise_scale": 1.08,
+"zero": 0.17,
+"fwhm": 1.88,
+"m5_images": [
+21.34,
+21.18,
+21.22,
+21.29
+],
+"images": [
+"g96.25dec02.g96_20251202_2b_s01061_01_0001.arch",
+"g96.25dec02.g96_20251202_2b_s01061_01_0002.arch",
+"g96.25dec02.g96_20251202_2b_s01061_01_0003.arch",
+"g96.25dec02.g96_20251202_2b_s01061_01_0004.arch"
+],
+"per_image": [
+2.61,
+1.29,
+1.66,
+2.28
+],
+"best_width": 0.7,
+"sn_without_best": 2.82,
+"widths": [
+3.16,
+3.22,
+3.19,
+3.13,
+3.03,
+2.84,
+2.52
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 1,
+"control_max": 3.63,
+"pos_err": 0.41,
+"refs": [
+"25dec12.",
+"25oct30.",
+"26feb08.",
+"26jan16."
+],
+"place_orbit": "A4 start",
+"key": [
+2461011,
+"catalina_lemmon",
+"s01061"
+],
+"night": "2025-12-02",
+"G_exp": 22.57,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 2.23
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 12,
+"utc": "2026-02-08 08:48:34.1",
+"jd_mid": 2461079.8670618045,
+"sn": 3.13,
+"dE": 0.435,
+"dN": -0.011,
+"G": 22.06,
+"G_err": 0.35,
+"sn_exact": 3.06,
+"flux_exact": 0.9294770205213163,
+"err_exact": 0.303609640395448,
+"static_sn": 0.06,
+"static_flux": 0.04036895029944868,
+"star_near": false,
+"noise_scale": 0.96,
+"zero": -0.01,
+"fwhm": 2.83,
+"m5_images": [
+21.06,
+20.87,
+20.79,
+20.74
+],
+"images": [
+"g96.26feb08.g96_20260208_2b_s01060_01_0001.arch",
+"g96.26feb08.g96_20260208_2b_s01060_01_0002.arch",
+"g96.26feb08.g96_20260208_2b_s01060_01_0003.arch",
+"g96.26feb08.g96_20260208_2b_s01060_01_0004.arch"
+],
+"per_image": [
+1.75,
+0.69,
+1.78,
+2.66
+],
+"best_width": 0.7,
+"sn_without_best": 2.53,
+"widths": [
+3.37,
+3.4,
+3.31,
+3.13,
+2.81,
+2.25,
+1.38
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 0,
+"control_max": 3.05,
+"pos_err": 0.58,
+"refs": [
+"26feb24.",
+"26jan16.",
+"26mar12.",
+"26mar19."
+],
+"place_orbit": "A4 start",
+"key": [
+2461079,
+"catalina_lemmon",
+"s01060"
+],
+"night": "2026-02-08",
+"G_exp": 22.55,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 1.98
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 14,
+"utc": "2026-03-19 04:45:52.3",
+"jd_mid": 2461118.698522668,
+"sn": 0.89,
+"dE": 0.453,
+"dN": -0.892,
+"G": 23.45,
+"G_err": 1.22,
+"sn_exact": 0.44,
+"flux_exact": 0.1298674838564985,
+"err_exact": 0.2955919482233579,
+"static_sn": -2.06,
+"static_flux": -0.3594025050983457,
+"star_near": false,
+"noise_scale": 1.05,
+"zero": 0.05,
+"fwhm": 2.93,
+"m5_images": [
+20.9,
+20.98,
+21.01,
+20.99
+],
+"images": [
+"g96.26mar19.g96_20260319_2b_s01060_01_0001.arch",
+"g96.26mar19.g96_20260319_2b_s01060_01_0002.arch",
+"g96.26mar19.g96_20260319_2b_s01060_01_0003.arch",
+"g96.26mar19.g96_20260319_2b_s01060_01_0004.arch"
+],
+"per_image": [
+-0.63,
+0.46,
+0.81,
+1.31
+],
+"best_width": 0.5,
+"sn_without_best": 0.39,
+"widths": [
+1.11,
+0.99,
+0.93,
+0.89,
+0.85,
+0.79,
+0.67
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 77,
+"control_max": 4.57,
+"pos_err": 2.09,
+"refs": [
+"26apr19.",
+"26feb08.",
+"26feb24.",
+"26mar12."
+],
+"place_orbit": "A4 start",
+"key": [
+2461118,
+"catalina_lemmon",
+"s01060"
+],
+"night": "2026-03-19",
+"G_exp": 22.56,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 2.02
 }
 ]

@@ -426,7 +426,10 @@
 "object": "a5",
 "night": "2025-10-30",
 "source": "catalina_lemmon",
-"error": "ValueError('Empty filename: None')"
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2025-10-30",
+"date_agrees": true
 },
 {
 "object": "a5",
