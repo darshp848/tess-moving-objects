@@ -125,9 +125,9 @@ def fetch(path,row,cols=('tid','ra','dec','g')):
         if do:
             key=(path,k,do)
             if key not in _dc:
-                b=get(BASE+path,do,do+20000)
-                try:dic=dictionary(b,DT[k])
-                except Exception:dic=dictionary(get(BASE+path,do,do+400000),DT[k])
+                b=get(BASE+path,do,do+9000);t=Th(b);h=t.st();n=t.p+h[3]
+                if n>len(b):b=get(BASE+path,do,do+n)
+                dic=dictionary(b,DT[k])
                 with _dl:_dc[key]=dic
             dic=_dc[key]
         out[k]=decode(get(BASE+path,o,o+s),DT[k],dic)

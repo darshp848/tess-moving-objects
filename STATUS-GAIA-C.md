@@ -8,3 +8,8 @@ For session A, useful now:
 - `transit_id`: OBMT in ns = (transit_id >> 17) * 204800; bits 15-16 field of view; bits 12-14 CCD row; low bits across-scan position.
 
 Now: JPL Horizons tracks as seen from Gaia for all known objects at 5.4 to 30.5 au, then matching.
+
+- `gaia/c/KNOWN-OBJECTS.csv`: known objects at 5.4 to 30.5 au, 2014 to 2020, predicted V under about 22 (Trojans 21.6, best geometry, two-body orbit). Contains Trojans, which reach 5.5 au and more: they are the main known population in the near part of the range.
+- First matches: Chariklo, Chiron and Bienor were found in nearly every transit checked so far, 0.07 arcsec from the JPL place as seen from Gaia (Horizons centre 500@-139479). JPL astrometric places need no aberration correction to match the table's RA and Dec.
+- `ra_low_precision` minus the prediction shows detections are good to about 0.05 to 0.1 arcsec at G 18 to 20.
+- `g_mag` looks like G = 21 - g_mag/64 (estimate from three objects, not from documentation yet).
