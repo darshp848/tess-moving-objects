@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## 14:26 UTC. S13 1-3 slow p1 and p2: both real on the ground; p2 is already published (TESS TNO-9), p1 probably too. "No known object found" must be changed
+## 14:23 UTC. S13 1-3 slow p1 and p2: both real on the ground; p2 is already published (TESS TNO-9), p1 probably too. "No known object found" must be changed
 **Tested** (reviewer agent, `review/s13/README.md`): session G's two claims. Own blind measurement of the DECam images from rounded places (rule at 13:52 before any pixel), own orbits, each night left out, the ground orbit carried to TESS, JPL's identification service, and the elements against Han et al. 2026 (numbers from `LITERATURE.md` and `NOTE-FOR-G.md`; the paper itself was not opened).
 **Came out.**
 - p2 (994.7, 1995.3): 8 nights 2019 to 2024, S/N 7.7 to 23, mine minus G rms 0.02 arcsec; one orbit, chi-square 12.5 for 10; a 39.623, e 0.247, i 16.699, 30.5 au. The ground orbit lands 0.31 px from the TESS peak. **It is TESS TNO-9 of Han et al. 2026**: a 39.22, e 0.2399, i 16.703, q 29.81 at their epoch against their 39.22(7), 0.2394(27), 16.702(3), 29.83(5), same camera and CCD in their sectors.
