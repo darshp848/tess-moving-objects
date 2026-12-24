@@ -1,0 +1,15 @@
+ctlA180 followed 143 visits [22, 117, 4] | pass all 0 | pass all but distance 0 | visits+rows+chi 0 | best score 28.4 with >=5 visits 18.2 and chi ok 11.8
+ctlB120 followed 154 visits [46, 98, 10] | pass all 0 | pass all but distance 0 | visits+rows+chi 1 | best score 28.5 with >=5 visits 25.6 and chi ok 17.3
+ctlB180 followed 131 visits [11, 112, 8] | pass all 0 | pass all but distance 0 | visits+rows+chi 1 | best score 16.7 with >=5 visits 16.7 and chi ok 12.4
+ctlB240 followed 101 visits [18, 74, 9] | pass all 0 | pass all but distance 0 | visits+rows+chi 0 | best score 23.9 with >=5 visits 18.7 and chi ok 14.5
+ctlB300 followed 114 visits [28, 80, 6] | pass all 0 | pass all but distance 0 | visits+rows+chi 0 | best score 77.6 with >=5 visits 20.3 and chi ok 13.0
+ctlB60 followed 156 visits [42, 105, 9] | pass all 0 | pass all but distance 0 | visits+rows+chi 0 | best score 50.6 with >=5 visits 50.6 and chi ok 12.0
+ctlC120 followed 16 visits [5, 11] | pass all 0 | pass all but distance 0 | visits+rows+chi 0 | best score 19.4 with >=5 visits 14.2 and chi ok 0
+ctlC180 followed 19 visits [3, 11, 5] | pass all 0 | pass all but distance 0 | visits+rows+chi 0 | best score 21.8 with >=5 visits 19.1 and chi ok 5.1
+ctlC240 followed 45 visits [30, 14, 1] | pass all 0 | pass all but distance 0 | visits+rows+chi 1 | best score 24.9 with >=5 visits 20.9 and chi ok 19.6
+ctlC300 followed 48 visits [25, 22, 1] | pass all 0 | pass all but distance 0 | visits+rows+chi 0 | best score 64.9 with >=5 visits 64.9 and chi ok 10.5
+ctlC60 followed 23 visits [10, 11, 2] | pass all 0 | pass all but distance 0 | visits+rows+chi 1 | best score 51.1 with >=5 visits 16.4 and chi ok 16.4
+total passing 0
+windows 96 skies 3.00 | links 81471 followed 950 with 5+ visits 710 | chi2 ok 74 and 8 rows 4 | pass all rules 0
+best score by visits 21.0 with chi2 ok 17.4 | best score by rows 64.9 with chi2 ok 19.6 | chi2 ok, by visits over 8 10 12 14 16: [45, 24, 11, 5, 2]
+mean excess over 8: 2.78 | model: chi2-ok links over 25 for each whole sky: 0.033
