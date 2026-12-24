@@ -106,3 +106,8 @@ Thu Dec 24 17:09:16 UTC 2026 d2 (S28 1-3 fast 194.3, 1343.6, z 12.2): tracklet t
  MPC isolated tracklets (two or more positions in a night) within 400 days of the sector: (a) coarse: within 0.3 deg of some cloud orbit's place at that time, with motion within 3 arcsec/h of that orbit's;
  (b) for each such tracklet a bound orbit through the TESS track and the tracklet (worker E's two-body fit, good enough within a year for this purpose): pass = chi2 probability > 0.01 with 0.5 arcsec per tracklet position.
  Chance: the same with all tracklets shifted by 1 to 3 deg (10 shifts). A pass is a pointer (as P10RD3k was for d1) and needs a predicted image before it means more.
+
+Thu Dec 24 17:12:39 UTC 2026 OUTSIDE REVIEW (s0028_review_G.md): holds. Corrections taken: perihelion was in December 2017, not mid 2020 (M 0.46 deg at a 163 au is 2.7 years); barycentric a 150.9, e 0.9044, q 14.418, i 41.37;
+ the Pan-STARRS positions had 0.7 arcsec in the final fit, not 0.3 as written above (my edit of the file did not take; chi2 0.57 belongs to 0.7); "fits the after-the-fact sources to 0.03 arcsec" holds for two of them, the 2020-11-07 one has 0.10.
+ Check of the tracklet test without the DECam pointer (code_G/itf_cloud.py, 17:15 UTC): from the TESS-only orbit cloud, P10RD3k is the only coarse match (place within 0.3 deg and motion within 3 arcsec/h of some cloud orbit)
+ among 6,482 isolated tracklets within 400 days, and the joint fit passes (chi2 0.5).
