@@ -1,0 +1,366 @@
+{
+ "2019-12-17_n32014": {
+  "night": "2019-12-17",
+  "field": "n32014",
+  "orbit": "a11_orbit_start.json",
+  "G_expected": 22.21,
+  "n_images": 4,
+  "ref_nights": [
+   "2020-01-03",
+   "2020-01-20"
+  ],
+  "sn": NaN,
+  "sn_expected": 0.0,
+  "ratio": NaN,
+  "ratio_err": Infinity,
+  "images_ratio": [
+   NaN,
+   NaN,
+   NaN,
+   NaN
+  ],
+  "star_rule": false,
+  "near_gaia": [
+   [
+    2.8,
+    15.4
+   ],
+   [
+    14.2,
+    17.3
+   ]
+  ],
+  "static_over_expected": 6.016595353427248,
+  "n_shifted": 658,
+  "shifted_as_high": 0,
+  "shifted_over5": 0,
+  "scatter_over_formal": 1.3324652127009293,
+  "fwhm": 2.3930218912411307,
+  "gaia_rms": 0.01862241358098741,
+  "header_minus_list_s_and_sidereal_s": [
+   0.0,
+   -17
+  ],
+  "place": [
+   35.60386043037495,
+   32.14731396977561
+  ],
+  "place_minus_csv": [
+   0.0,
+   0.01
+  ],
+  "place_minus_list": [
+   0.0,
+   0.0
+  ],
+  "r_delta": [
+   35.434112947013496,
+   34.71312976033589
+  ],
+  "sec": 29
+ },
+ "2020-11-22_n32015": {
+  "night": "2020-11-22",
+  "field": "n32015",
+  "orbit": "a11_orbit_start.json",
+  "G_expected": 22.18,
+  "n_images": 4,
+  "ref_nights": [
+   "2020-12-17",
+   "2021-01-14"
+  ],
+  "sn": 4.437559191032304,
+  "sn_expected": 3.5183671334100732,
+  "ratio": 1.261255299054403,
+  "ratio_err": 0.2842227550684228,
+  "images_ratio": [
+   1.215666902498914,
+   1.3835430567303002,
+   0.8973954922603228,
+   1.4746001416022925
+  ],
+  "star_rule": true,
+  "near_gaia": [
+   [
+    14.3,
+    19.5
+   ],
+   [
+    15.5,
+    20.4
+   ]
+  ],
+  "static_over_expected": -0.08656788846135186,
+  "n_shifted": 743,
+  "shifted_as_high": 0,
+  "shifted_over5": 0,
+  "scatter_over_formal": 1.1247609095992728,
+  "fwhm": 2.2376512533518627,
+  "gaia_rms": 0.030759432401305267,
+  "header_minus_list_s_and_sidereal_s": [
+   0.0,
+   -16
+  ],
+  "place": [
+   38.4103573348914,
+   32.97426271346507
+  ],
+  "place_minus_csv": [
+   -0.07,
+   -0.03
+  ],
+  "place_minus_list": [
+   -0.0,
+   0.0
+  ],
+  "r_delta": [
+   35.352651946695396,
+   34.43208896939652
+  ],
+  "sec": 33
+ },
+ "2021-10-27_n34016": {
+  "night": "2021-10-27",
+  "field": "n34016",
+  "orbit": "a11_orbit_start.json",
+  "G_expected": 22.18,
+  "n_images": 4,
+  "ref_nights": [
+   "2021-11-05",
+   "2021-10-17",
+   "2021-11-28"
+  ],
+  "sn": NaN,
+  "sn_expected": 0.0,
+  "ratio": NaN,
+  "ratio_err": Infinity,
+  "images_ratio": [
+   NaN,
+   NaN,
+   NaN,
+   NaN
+  ],
+  "star_rule": false,
+  "near_gaia": [
+   [
+    9.4,
+    16.5
+   ],
+   [
+    10.8,
+    13.0
+   ]
+  ],
+  "static_over_expected": 0.9205714160468184,
+  "n_shifted": 696,
+  "shifted_as_high": 0,
+  "shifted_over5": 2,
+  "scatter_over_formal": 1.088841028903019,
+  "fwhm": 2.206659669121922,
+  "gaia_rms": 0.027204683085186362,
+  "header_minus_list_s_and_sidereal_s": [
+   -0.0,
+   -17
+  ],
+  "place": [
+   41.45711491360292,
+   33.69743074651351
+  ],
+  "place_minus_csv": [
+   0.01,
+   0.0
+  ],
+  "place_minus_list": [
+   0.0,
+   -0.0
+  ],
+  "r_delta": [
+   35.28135089816548,
+   34.36263403065217
+  ],
+  "sec": 32
+ },
+ "2022-10-20_n34017": {
+  "night": "2022-10-20",
+  "field": "n34017",
+  "orbit": "a11_orbit_start.json",
+  "G_expected": 22.17,
+  "n_images": 4,
+  "ref_nights": [
+   "2022-10-07",
+   "2022-11-05",
+   "2022-11-12"
+  ],
+  "sn": NaN,
+  "sn_expected": 0.0,
+  "ratio": NaN,
+  "ratio_err": Infinity,
+  "images_ratio": [
+   NaN,
+   NaN,
+   NaN,
+   NaN
+  ],
+  "star_rule": false,
+  "near_gaia": [
+   [
+    10.7,
+    12.7
+   ],
+   [
+    13.3,
+    18.1
+   ]
+  ],
+  "static_over_expected": -0.9064071249879827,
+  "n_shifted": 588,
+  "shifted_as_high": 0,
+  "shifted_over5": 0,
+  "scatter_over_formal": 1.206914993451044,
+  "fwhm": 2.7396037155421364,
+  "gaia_rms": 0.018809095524693946,
+  "header_minus_list_s_and_sidereal_s": [
+   -0.0,
+   -17
+  ],
+  "place": [
+   44.05714029485985,
+   34.20148450035778
+  ],
+  "place_minus_csv": [
+   0.0,
+   0.02
+  ],
+  "place_minus_list": [
+   0.0,
+   0.0
+  ],
+  "r_delta": [
+   35.21618535617682,
+   34.348834836558254
+  ],
+  "sec": 25
+ },
+ "2023-02-13_n34017": {
+  "night": "2023-02-13",
+  "field": "n34017",
+  "orbit": "a11_orbit_step2.json",
+  "G_expected": 22.23,
+  "n_images": 4,
+  "ref_nights": [
+   "2023-02-02",
+   "2022-12-16",
+   "2022-11-26"
+  ],
+  "sn": 2.7530987080451363,
+  "sn_expected": 3.954779531352704,
+  "ratio": 0.6961446741137194,
+  "ratio_err": 0.25285859605376215,
+  "images_ratio": [
+   0.9278080656186709,
+   0.5734035411086444,
+   0.5314894858261651,
+   0.7545000056154589
+  ],
+  "star_rule": true,
+  "near_gaia": [
+   [
+    41.2,
+    19.0
+   ],
+   [
+    48.0,
+    16.1
+   ]
+  ],
+  "static_over_expected": -0.05282931118931672,
+  "n_shifted": 801,
+  "shifted_as_high": 3,
+  "shifted_over5": 0,
+  "scatter_over_formal": 1.2310015483400325,
+  "fwhm": 2.526741434957746,
+  "gaia_rms": 0.04290862584758795,
+  "header_minus_list_s_and_sidereal_s": [
+   0.0,
+   -17
+  ],
+  "place": [
+   42.34245316651996,
+   33.22641959770759
+  ],
+  "place_minus_csv": [
+   0.01,
+   -0.0
+  ],
+  "place_minus_list": [
+   0.0,
+   0.0
+  ],
+  "r_delta": [
+   35.19706616247268,
+   35.2471856645775
+  ],
+  "sec": 24
+ },
+ "2023-12-13_n34018": {
+  "night": "2023-12-13",
+  "field": "n34018",
+  "orbit": "a11_orbit_step2.json",
+  "G_expected": 22.16,
+  "n_images": 4,
+  "ref_nights": [
+   "2023-12-03",
+   "2023-11-22",
+   "2023-11-02"
+  ],
+  "sn": 6.225476233827329,
+  "sn_expected": 5.897256422512033,
+  "ratio": 1.0556563574312894,
+  "ratio_err": 0.1695703778765031,
+  "images_ratio": [
+   1.1140963459379625,
+   0.6235591518791297,
+   1.2689047955465993,
+   1.1452340424746565
+  ],
+  "star_rule": true,
+  "near_gaia": [
+   [
+    18.1,
+    19.0
+   ],
+   [
+    27.0,
+    18.6
+   ]
+  ],
+  "static_over_expected": -0.07459480323035723,
+  "n_shifted": 739,
+  "shifted_as_high": 1,
+  "shifted_over5": 2,
+  "scatter_over_formal": 1.2018450249680648,
+  "fwhm": 2.0962291620904123,
+  "gaia_rms": 0.03355069608824387,
+  "header_minus_list_s_and_sidereal_s": [
+   0.0,
+   -17
+  ],
+  "place": [
+   45.12361735826489,
+   34.24585002619347
+  ],
+  "place_minus_csv": [
+   -0.01,
+   0.0
+  ],
+  "place_minus_list": [
+   0.0,
+   -0.0
+  ],
+  "r_delta": [
+   35.15195364642,
+   34.314515494040265
+  ],
+  "sec": 24
+ }
+}
