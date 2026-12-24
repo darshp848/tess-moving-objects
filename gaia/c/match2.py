@@ -63,7 +63,7 @@ if __name__=='__main__':
         a=np.searchsorted(t,lo[i]-W);e=np.searchsorted(t,hi[i]+W)
         if e>a:jobs.append((b,i,C[a:e]))
     print(len(jobs),'files',flush=True);t0=time.time();n=0
-    with ProcessPoolExecutor(8,mp_context=mp.get_context('spawn')) as ex:
+    with ProcessPoolExecutor(int(os.environ.get('NW','8')),mp_context=mp.get_context('spawn')) as ex:
         for k,m in enumerate(ex.map(job,jobs)):
             n+=m
             if k%100==0:print(k,n,round(time.time()-t0),flush=True)

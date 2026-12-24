@@ -13,3 +13,11 @@ q['den']=pd.cut(q.nbg,[-1,0,2,5,12,30,200]);print(q.groupby('den',observed=True)
 print(q.groupby(pd.cut(q.G,[10,18,19,19.5,20,20.5,21]),observed=True)[['single','star','ok']].mean().round(3).to_string())
 print(q.groupby(pd.cut(q.rate,[0,1,2,5,10,40]),observed=True)[['single','star','ok']].mean().round(3).to_string())
 q[['tid','single','star','ok']].to_csv('surv.csv',index=False)
+print('--- objects with good orbit, at least 5 detections and 15% of transits found')
+h=d[d.seen&d.obs&d.good].groupby('sp').det.agg(['sum','mean']);h=h[(h['sum']>=5)&(h['mean']>.15)].index;q=q[q.sp.isin(h)&q.good&((q.G-q.groupby('sp').G.transform('median')).abs()<.8)]
+print(len(q),len(h),q[['single','star','ok']].mean().round(3).to_dict())
+print(q.groupby([pd.cut(q.G,[10,19,19.5,20,20.25,20.5,20.75,21])],observed=True)[['single','star','ok']].mean().round(3).assign(n=q.groupby([pd.cut(q.G,[10,19,19.5,20,20.25,20.5,20.75,21])],observed=True).size()).to_string())
+print(q.groupby(pd.cut(q.nbg,[-1,0,2,5,12,200]),observed=True)[['single','star','ok']].mean().round(3).to_string())
+m=q[~q.single].copy();m['rev']=m.ob/21600e9;print(m.groupby(pd.cut(m.rev,[1000,1500,2500,3500,4500,5500,6500,7500,8500,9200]),observed=True).size().div(q.groupby(pd.cut(q.ob/21600e9,[1000,1500,2500,3500,4500,5500,6500,7500,8500,9200]),observed=True).size()).round(3).to_string())
+for r in(.6,1.,2.):
+    s2=np.empty(len(q),bool);T.match((q.ra.values+q.dx.values/3600/np.cos(np.radians(q.dec.values)))%360,q.dec.values+q.dy.values/3600,T.NX,T.OFF,A['s_start'],A['s_stars'],r,s2);print('single within',r,s2.mean())
