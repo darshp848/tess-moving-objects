@@ -267,3 +267,15 @@ CFHT u IMAGES of the S17 object, rule written 14:37:21 UTC, before the pixels we
   Test: the one-night stack along the orbit, each image filtered with its own star shape. S/N 5 or more inside the 95% ellipse (0.3" added), star-like, nothing fixed there (other nights of the same set or Pan-STARRS stacks). 400 shifted places. All five nights together are also given (not usable for a position).
   CORRECTION (14:38:11 UTC): the entry above says "before the pixels were fetched". That is wrong. The cut-outs were fetched at 13:07 and measured at 13:08 UTC with an older orbit (cfht_meas.py; no peak above S/N 2.8), and this was not written down then. So this is not a test with a rule written first.
   RESULT: the place lies on a chip in three single images only. S/N at the exact place: 2016-11-02 0.3, 2018-01-15 1.2, 2018-07-19 2.8 (0.2" away). In the other six images the place is outside the chips (gap or edge). Nothing passes, and nothing was expected to. It fits u of about 24.5 or fainter.
+
+PEAK 4 WITH THE STARS SUBTRACTED (second method, same images), rule written 14:43:16 UTC, before any difference image was made.
+  Why: the field is crowded. In the plain stacks 0 to 9 of 600 empty places pass, and single images pass at 5% of empty places. Fixed stars cause that.
+  How: for every Pan-STARRS warp of all 31 nights the deep stack of the same sky tile and filter is matched with a fitted kernel (17 x 17 pixels, least squares over about 5' x 5') and subtracted. Each pixel is weighted by its measured noise, larger under stars. Then the matched filter and the one-night stack along the orbit (peak4_orbit.json, no Pan-STARRS input), as before.
+  S/N is in units of the scatter of the map itself. Shifted places: 1000 a night, anywhere in the field, NO star list, same cuts.
+  What counts:
+   - The five nights that passed: S/N 5 or more again = "holds"; 4 to 5 = "holds weakly"; below 4 = marked down in the report.
+   - 2010-10-31 (star of r 19.0 at 1.4") gets a decision if at least half of the expected S/N is left there.
+   - Any other night that reaches 5 with at most 2 of 1000 shifted places as good is reported as "passes with the second method only". It counts as a second look at the same data.
+   - Single images: S/N 5 or more with at most 2 of 1000 shifted places as good.
+  Expected S/N: as in p4_ps1_nights.json, 1.6 to 4.7 a night. All 31 nights are reported.
+  Test of the method before the object is looked at: copies of the object (r 22.35) added at 100 blank places of the warps of two nights must come back with the right brightness (within 10% on average) and S/N.

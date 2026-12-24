@@ -61,7 +61,7 @@ Lists by orbit cover 2000 to 2026 unless a line says otherwise. "Shallow" means 
 Peak 3's own table of archives is in `results/archive/peak3/RESULTS.md`.
 
 ## Known objects
-- None of the 11 objects and 8 candidates of Han et al. 2026 (arXiv 2611.18452, table "New TNOs and candidates") has the orbit of any of the three. The nearest in inclination and distance differ by more than 1.5 deg or by tens of au.
+- None of the 11 objects and 8 candidates of Han et al. 2026 (arXiv 2611.18452, table "New TNOs and candidates") has the orbit of any of the three. TESS TNO-9 comes near peak 4 in two numbers (a 39.2 au and i 16.7 deg against 39.2 to 39.4 and 16.8), but it is 31 au away with e 0.24, against 35 au and e 0.10, and it was seen in Sectors 67 and 94, in another part of the sky.
 - MPC and JPL lists, and the MPC file of isolated tracklets: no object on these orbits (S17 object and peak 4, 24 December 2026).
 - SkyBoT, 180" around each night: (running)
 
