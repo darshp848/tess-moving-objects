@@ -1,76 +1,93 @@
 # Report: a blind search of TESS images for slow objects beyond Jupiter
 
-24 December 2026. **Draft of 17:11 UTC; the final version comes before 19:45.** AI sessions did the work and wrote this text. No astronomer has checked it. Special terms: `GLOSSARY.md` on branch `checker`.
+24 December 2026, 18:28 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
 
 ## Answer
-The search works, and it found real objects. Several match no list that we checked, among them bodies of the kind we set out to find: **Centaurs**, which orbit between Jupiter and Neptune. "No match" means only: not in the lists we read on 24 December 2026. Others may know them.
+The search works. It finds known distant objects without being told where they are. It also found objects that match no list we checked.
 
-- **Confirmed from the ground, no match found:** A1, A2, A4, A5, A13 (beyond Neptune) and A14 (a Centaur). A26 is confirmed too, but one night of it belongs to another survey.
-- The owner sent 11 positions of A1 to the Minor Planet Center. There is no answer yet. Nothing else was sent to anyone.
-- One TESS signal alone never counts as an object here.
+- **Centaur A14**, a body between Jupiter and Neptune, the kind we set out to find. Five single nights on two telescopes show it. A second AI session measured it again and could not break it.
+- Two more Centaurs, A24 and A29, passed our ground test in the last hours. A24 has had no review.
+- Seven objects beyond Neptune also passed and match no list.
+- Many other signals are only candidates, and many of those are false.
 
-"Confirmed" is our own word: at least two nights on the ground passed a rule.
+"No match" means: not in the lists we read on 24 December 2026. Others may know them. "Confirmed" is our own word: at least two nights on the ground passed a rule. The owner sent 11 positions of A1 to the Minor Planet Center; there is no answer yet. Nothing else was sent.
 
 ## What was searched
-A field is one TESS camera chip (12 by 12 degrees) during one sector (about 27 days). We searched FIELDCOUNT, each at 6 to 18 pixels per day (fast) and 1 to 6 (slow). One pixel is 21 arcsec. The list is `results/checks/fields_done.json`.
+A field is one TESS camera chip (12 by 12 degrees) in one sector (about 27 days). We searched 130 fields, plus 4 test fields and 23 fields for second looks (some in one speed range only), at 6 to 18 pixels per day (fast) and 1 to 6 (slow). A pixel is 21 arcsec. List: `results/checks/fields_done.json`.
 
-For each field the stars were removed, and the images were added up along millions of possible orbits. The strength of a signal is z, its brightness divided by the noise. The limit z 7.5 was fixed before the survey. Known objects were not used in the search.
+Stars and bright known asteroids were removed. Then the images were added up along millions of possible orbits. The strength z of a signal is its light divided by the noise. The limit z 7.5 was set before the survey. No position of a known object was used to find anything.
 
 Backward orbits were not searched on purpose.
 
 ## How deep it goes
-Planted objects were put into the raw images and searched blind. V is brightness; a larger number is fainter.
+We planted objects in the hourly images before the stars were removed, and searched blind. V is brightness; larger is fainter. These limits assume a usual color (V - T = 0.65).
 
-| Field | Fast: half found at | Slow: half found at |
+| Half of the planted objects are found at | Fast | Slow |
 |---|---|---|
-| Sparse to normal star fields (three fields) | V 22.0 to 22.15 | V 21.6 to 21.8 |
-| Milky Way, S39 camera 1 chip 3 | V 21.2 | V 20.6 |
-| Middle of all fields (estimate from a depth test in each) | V 22.06 | V 21.7 |
+| Three fields with few or normal stars | V 22.0 to 22.15 | V 21.6 to 21.8 |
+| Milky Way (Sector 39 chip 3) | V 21.2 | V 20.6 |
+| Middle of all fields, estimated | V 22.1 | V 21.7 |
 
-The slowest third of the slow range is about 0.4 mag worse. Very red objects count about 0.5 mag fainter in V.
-
-Real objects tell the same story. RECOVERY
+Real objects were counted too: those beyond 4.5 au, on the chip 20 days or more. Down to V 22 the search found 91 of 106 in the fast range and 199 of 248 in the slow range. Brighter than V 21 it missed 6 of 38 and 4 of 64. Some misses are wrong catalogue places: with well-known orbits the `wider` session counts 73 of 79 and 182 of 213. Half of the real objects are found at about V 22.1 in both ranges. In the slow range even bright objects are lost in some fields: at most 73% are found in two of the test fields. Ixion (V 19.4) was missed in the Milky Way.
 
 ## Forward and reversed counts
-The same search was run along paths reversed in time. No real object can appear there.
+The same search was run along paths reversed in time, where no real object can appear.
 
-COUNTS
+| 130 survey fields, z 7.5 or more | Forward | Known objects among them | Reversed |
+|---|---|---|---|
+| Slow | 423 | 316 | 28 |
+| Fast, under 14 pixels per day | 196 | 100 | 33 |
+| Fast, 14 and more | 158 | 26 | 18 |
 
-These numbers must be read with care:
-- **Slow range:** the reversed count is a fair measure of chance.
-- **Fast range at 14 pixels per day and more:** it is not. Faint asteroids lift the forward count. In shuffled data the search finds about 1.2 false forward signals per field. So most unexplained fast signals just above the limit are probably false. The surplus is not a count of undiscovered objects.
-- The slow search was adjusted after two known objects had failed in it, before the survey began.
+- **Slow:** the reversed count is a fair measure of chance.
+- **Fast, 14 pixels per day and more:** it is not, because faint asteroids lift the forward count. Shuffled images give 1.2 +- 0.5 false signals per field. Most unexplained fast signals just above the limit are probably false. The surplus does not count undiscovered objects.
+- The slow search was changed after two known objects had failed in it, and once more after the survey began. Finished fields were judged again. Fields were counted with the code version of their run.
 
-## Objects
-OBJECTTABLE
+## Objects without a match
+Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to the Sun) are heliocentric. All reviews are by other AI sessions.
 
-Every row has its full record, with failed tests, in `results/OBJECTS.md`. **The list of links between two sectors as a whole almost surely holds some false ones.**
+| Object | Kind; a, q (au) | Seen from the ground | Main doubt | Reviewed |
+|---|---|---|---|---|
+| **A14** | Centaur; 26.8, 14.9 | 5 nights, 2009 and 2018; ZTF sums | 2 of 13 tests failed | yes |
+| A24 | Centaur; 22.2, 14.9 | 11 nights | one session, three nights failed | no |
+| A29 | Centaur; 17.6, 11.6 | 3 nights | weak second TESS peak; order of rules | yes |
+| A1 | beyond Neptune; 45.7, 38.2 | 27 nights, 2004 to 2024 | order of some rules not provable | yes |
+| A2 | same; 33.3, 21.2 | 33 nights | brightness differs by 0.5 mag | in part |
+| A4 | same; 41.6, 36.3 | 6 nights | jump of 0.9 mag in a day | yes |
+| A5 | same; 47.6, 44.5 | 8 nights | three pass every clause | yes |
+| A13 | same; 68.8, 32.0 | 9 nights | four pass the blind rule | yes |
+| A19 | tilted backward (108 degrees); 257, 20.1 | 3 nights | one night predicted beforehand | no |
+| A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
+| A3, A11, A21 | beyond Neptune | sums of many images only | no single night passed | A21 no |
+| A8, A9, A10, A15, A16, A18, A20, A23, A30 | mixed | at most one night | **candidates only** | partly |
 
-**The Sector 11 object (A9).** It moves backward on a nearly parabolic orbit that comes no closer to the Sun than 16.7 au. It is strong in 2019 and 2021. An outside review found that TESS also covered it in 2026 and did not see it at the brightness expected. We then added both 2026 sectors along one orbit, with the rule pushed first: a weak signal is there (z 5.1, none of 400 shifted copies as high), about one magnitude fainter than a solid body would be. A faint source was at the right place on one ground night in 2018. All other nights together did not pass (chance 0.006 where 0.005 was needed). It is a linked candidate. We do not know what it is.
+A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. A25 is too weak to judge.
+
+Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between two sectors are often chance:** 144 pass our limit where scrambled lists give 92. Only a third sector or a ground image gives them weight.
+
+**A9** moves backward on a nearly parabolic orbit. It is strong in 2019 and 2021, but no ground image shows a point as bright as TESS says. In 2026 one of our codes finds a weak signal (5.1, none of 400 shifted copies as high); a second gets 4.3 and calls it not found. We do not know what it is.
 
 ## Found by others first
-31 more signals belong to objects that others had reported, among them TNO-8 and TNO-9, and very probably Candidate-1 and Candidate-3, of Han et al. 2026, 2026 XB1 (Cerati), GCT0088, P9c0002 (SkyDex) and Rubin objects such as 2026 EH139. The finds are theirs. That a blind search meets them shows that the method works. For the two candidates of Han et al. we found ground images, which their paper did not have.
+38 more signals belong to objects that others had reported. Among them are TNO-8, TNO-9 and very probably several unconfirmed candidates (1, 3, 5 and 6) of Han et al. 2026, 2026 XB1 and GCT0088 (Cerati), P9c0002 (SkyDex) and Rubin objects. The finds are theirs.
 
-Others searched this ground before. Han et al. 2026 covered 1 to 6 pixels per day in 572 fields. Nguyen et al. 2024 included our fast speeds on one chip, and Powell et al. 2026 ran a neural network on Sectors 1 to 26. We found no published wide search that says how complete it is at 6 to 18 pixels per day.
+Others searched these images before. Han et al. covered 1 to 6 pixels per day in 572 fields. Nguyen et al. 2024 included our fast speeds on one chip. Powell et al. 2026 ran a neural network on Sectors 1 to 26. We found no published wide search that says how complete it is at 6 to 18 pixels per day.
 
 ## What could be wrong
-- Some rules reached the repository together with their results. For those nights nobody can prove which came first. Some rules were changed after a first failure. `OBJECTS.md` names them.
-- Reviewers were other AI sessions. They can share our blind spots.
-- Brightness is not tied together between telescopes; differences of 0.3 to 0.5 mag are common.
-- Errors of the orbits come from the fits alone and are too small.
-- TESS positions can be off by up to half a pixel, because the sky map of the images is not perfect.
-- Bright slow objects can be lost near the Milky Way: Ixion (V 19.4) was missed in Sector 39.
+- Some rules were pushed together with their results, so nobody can prove which came first. Some were changed after a failure. `OBJECTS.md` names them.
+- AI reviewers can share our blind spots.
+- Brightness differs by 0.3 to 0.5 mag between telescopes.
+- Orbit errors come from the fits alone and are too small, so none are given here.
+- TESS positions can be off by half a pixel.
 
-## What was not checked
-- Embargoed lists, the text of the newest circulars, and SkyBoT, which refuses this machine.
-- NOIRLab's archive and several others that need an account.
-- Backward orbits in most fields, and speeds under 1 or over 18 pixels per day.
-- CCOUNT open one-sector signals of z 8 or more. Most have had only a first look.
+## Not checked
+- Embargoed lists, the newest circulars, and SkyBoT, which refuses this machine.
+- Images on NOIRLab's own server, which did not answer, and in Subaru's archive, which needs an account.
+- 64 open one-sector signals of z 8 or more; most had only a first look.
 
 ## Next steps
-1. **The owner decides** whether to report more objects, after somebody with experience has looked at the images. A14, A13 and A2 are the best prepared.
+1. Somebody with experience should look at the images, A14 first. **Then the owner decides** what else to report.
 2. Read the newest lists again on that day.
-3. One deep image now would settle A9 and A8.
-4. A better treatment of faint asteroids in the fast range, and of crowded fields, before more fields are searched.
+3. One deep image now would help most for A9 and A8.
+4. Handle faint asteroids and crowded fields better before searching more.
 
-Code and instructions: `READY.md`. Rules: `PROTOCOL.md`. Corrections: `CORRECTIONS.md` on branch `checker`.
+To repeat a field: `READY.md`. Rules: `PROTOCOL.md`. Corrections: `CORRECTIONS.md` on branch `checker`.

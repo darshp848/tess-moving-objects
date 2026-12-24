@@ -5,7 +5,7 @@ Tags: **[F]** read in full text, or the relevant sections of it. **[A]** abstrac
 
 ## 1. Has anyone already run a blind TESS stack at 6 to 18 pixels per day?
 
-**Yes, in a limited form. The claim in `BRIEF.md` is false as worded and should be changed.**
+**Yes, in a limited form. The claim in the first `BRIEF.md` was false as worded; it was corrected on 24 December, 17:01 UTC.**
 
 **Nguyen, Woods, Ruprecht & Birge 2024 (AJ 167, 113, doi 10.3847/1538-3881/ad20e0) [F, all but part of the algorithm section]** ran a blind stack whose velocity grid contains our range.
 - Data: Sector 5, camera 1, CCD 4. First 512 frames (10.7 days), one CCD (Sect. 4).
