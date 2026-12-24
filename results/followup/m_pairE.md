@@ -1,6 +1,6 @@
 # Pair E in DECam images: no star-like source at the predicted places
 
-Written 24 December 2026, 18:24 UTC. Pair E (A18 in the lead's list) is one orbit through three TESS sectors: S28 1-1, S68 1-2 and S96 1-1.
+Written 24 December 2026, 18:24 UTC. **A fourth sector (S106 1-2) came later: see the last entry.** Pair E (A18 in the lead's list) is one orbit through three TESS sectors: S28 1-1, S68 1-2 and S96 1-1.
 
 **Result.** Eleven DECam images of eight nights (2017 to 2021) were searched. None shows it. **The ground images count strongly against a star-like object as bright as TESS says on this orbit. They do not prove that it is absent.**
 - An object of V about 21.6 would be missed in both wide looks with a chance of 4%. With all nights the chance is 2.2%. For V about 22.1 the numbers are 2.4% and 1.6%.
@@ -118,3 +118,41 @@ TESS pixels are 21" wide. A source with a broad halo could look like a point in 
 ## Files
 - Rules with all dated entries: `results/followup/m_pairE_rules.txt`.
 - Scripts: `results/followup/code/m_pairE/`. Wide looks: `cloud13.py`, `reg13.py`, `look6.py`, `look7.py`, `chkw.py`, `miss.py`.
+
+## Entry 24 December 2026, 18:47 UTC: four TESS sectors, places only
+Worker M reports the peak in a fourth sector: S106 1-2 slow (692.99, 760.66), z 14.9, V about 22.05, within 1 px of the place written before (`results/part-epoch2/s0106_1_2_slow.json`). No pixels were opened for this entry. Two new clouds of 2000 orbits each go through all four sectors.
+
+| | 5" error per sector | with 13" more per sector and axis |
+|---|---|---|
+| distance (August 2020), au | 24.22 (24.16 to 24.28) | 24.19 (24.11 to 24.28) |
+| perihelion, au | 22.88 (22.80 to 22.95) | 22.84 (22.73 to 22.96) |
+| e, from the Sun | 1.006 (0.995 to 1.018) | 1.001 (0.985 to 1.018) |
+| tilt, deg | 27.053 (27.049 to 27.056) | 27.052 (27.043 to 27.062) |
+
+**Where the new clouds put the object, against the regions already searched.** Sigma is short x long axis. "Offset" is the distance from the middle of the searched region. "Inside" is the share of the new cloud in that region.
+
+| exposure, searched region | cloud | RA, Dec | sigma, arcsec (PA) | offset | inside |
+|---|---|---|---|---|---|
+| c4d_170604_102648 r, wide | 5" | 305.67061 -38.90913 | 9.2 x 24.3 (101) | 8.5" | 100% |
+| | 13" | 305.66756 -38.90765 | 23.6 x 66.3 (99) | 16.9" | 98.5% |
+| c4d_211119_004953 z, wide | 5" | 325.00600 -39.12903 | 3.4 x 9.3 (100) | 8.4" | 100% |
+| | 13" | 325.00338 -39.12859 | 9.4 x 15.8 (100) | 0.9" | 97.7% |
+| c4d_170703_095434 g, narrow | 5" | 304.87819 -39.40801 | 8.2 x 25.8 (99) | 15.7" | 98.7% |
+| | 13" | 304.87383 -39.40702 | 22.7 x 68.4 (97) | 28.2" | 46% |
+| c4d_191107_012713 i, narrow | 5" | 314.09075 -39.84777 | 5.2 x 14.6 (97) | 3.1" | 97.1% |
+| | 13" | 314.08678 -39.84731 | 14.7 x 29.1 (95) | 8.0" | 46% |
+
+- **More than 95% of both new clouds lies inside each wide region that was searched.** 96.8% of the 13" cloud lies inside both at once, and all of the 5" cloud. No new search is needed for these two images.
+- The narrow regions of July 2017 and November 2019 cover the 5" cloud. They cover less than half of the 13" cloud.
+- **Chance that a star-like object was missed in both wide looks** (shares of planted stars found as measured on 24 December, 32 of 37 and 32 of 37 for V 21.6, 24 of 26 and 34 of 37 for V 22.1):
+
+| | three sectors, 13" (before) | four sectors, 5" | four sectors, 13" |
+|---|---|---|---|
+| V about 21.6 | 3.9% | 1.8% | 2.8% |
+| V about 22.1 | 2.4% | 0.6% | 1.5% |
+
+- **So the fourth sector makes the case against a star-like object on this orbit a little stronger, not weaker.** The TESS peaks and the ground images still disagree. This entry does not explain why. What was said above about broad sources stays: 10" wide at the brightness of TESS is not excluded on either night.
+- Doubts: the shares found come from planted stars spread over the wide regions, not only near the new places. They rest on 26 to 37 stars each. Misses on the two nights are taken as independent. A shift of the sky map that changes within a sector is not in the clouds.
+- Checks: the first three tracks are unchanged. My copy of the linker gives M's chi-square for four sectors (21.65 for 11). Both clouds return all four TESS places within 7".
+- Status is unchanged from the ground: no night passed.
+- Files: `results/followup/m_pairE_four.json`, scripts `tracks4.py`, `cloud4.py`, `cloud4_13.py`, `places4.py` in `results/followup/code/m_pairE/`.
