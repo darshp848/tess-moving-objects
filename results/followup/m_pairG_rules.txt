@@ -12,3 +12,7 @@ Step 1, July 2024 to today, where the orbit is well known. A tracklet (same id, 
 Step 2, 2010 to June 2024, where the orbit is less well known: same hits, but a match needs tracklets of two different nights on one orbit, and the control must give such a pair in at most 1 of 20 steps.
 No hit: says little, because the file holds only what others reported and could not link.
 Known objects: JPL's service at the S95 and S106 places and JPL's database by orbit were asked before (nothing).
+
+Entry 18:57 UTC: result for pair G. 18,975 lines of the file lie near the path (2010 to 2026, 5,596 ids). Step 1: no hit (controls: 0 in 20). Step 2: no hit (controls: 0 in 20). Test of the code afterwards: 40 of 40 planted tracklets were found.
+Entry 18:57 UTC, before the look: pair H, S95 1-2 fast (1518.5, 1556.9) z 9.9 + S106 1-2 fast (1963.4, 364.0) z 7.4 (from the Sun, JD 2460894.5: r 9.81, a 16.7 +- 0.3, e 0.42, i 21.6, node 77.6, q 9.79) gets exactly the same search and rule.
+Box for S107 1-4, not searched, written 18:57 UTC, no data of that field looked at: pair H at x 1269 (1267 to 1272), y 493 (493 to 494), 12.2 px/day, fast range. Usual rule: forward peak of z 6.5 or more, box widened by 15 px, speed within 0.5 px/day, one orbit through three sectors with probability above 0.001. Expected V 22.5 to 22.8.
