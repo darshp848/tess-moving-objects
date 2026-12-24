@@ -48,3 +48,19 @@ Heliocentric, ecliptic J2000, epoch JD 2458855.5, median and spread of 200 draws
 JPL small-body database, 24 December 2026: A: no object with a 24 to 31, i 23.5 to 26.3, q 13 to 17. B: one object with a 45 to 90, i 37 to 40, q 25 to 30: 2026 HJ30, whose node is 220 deg, so another orbit.
 Not checked with these orbits: SkyDex, GCT, OrbitSift and the other lists of recent reports (session K compared only the S20 tracks with them), Han et al. in their frame.
 Chance count for B: 0.042 with the forward peaks of S60 1-1 (the matching peak itself is one of the five with the right speed, so too high), 0 with the reversed ones. Limit 0.05: passes, narrowly.
+
+## Result of the prediction, 16:33 UTC: link B found in a third sector
+S47 1-2, searched blind with the unchanged pipeline (end 16:31 UTC): **forward peak at (988.6, 845.9), z 10.4**, velocity (5.14, 0.75). The prediction pushed at 16:17 UTC was (987.1, 846.8). It is a clean point source, seen in both orbits. No reversed peak over 7 in that slow list.
+One orbit for S20 1-2, S47 1-2 and S60 1-1: **chi-square 1.8 for 7 degrees of freedom**, r 28.83 +- 0.07 au (January 2020), a 62.9 au, e 0.57, i 38.54 deg, q 27.3 au. V from the three peaks 22.05, 21.95, 21.9 by session P's estimate, 22.3 to 22.5 by the picture step. Distances fitted inside the sectors: 28.0, 26.8, 27.5 au.
+**State: linked candidate, three TESS sectors, the third at a place predicted beforehand.** Not seen from the ground yet.
+
+## Link C, slow range: possible link only
+S20 1-2 slow (435.5, 352.7) z 8.5 with S47 1-2 slow (1208.2, 258.5) z 7.8, inside the box of 16:07 UTC.
+- Orbit: chi-square 0.15 for 3, r 46.0 +- 0.3 au, a about 47 +- 9 au, e 0.0 to 0.4, i 28.36, node 28.5 +- 0.3 deg. Distances inside the sectors 52.5 and 47.1 au.
+- Chance links expected: 0.066 with the forward peaks (seven with the right speed, this one among them), 0 with the reversed ones. The limit is 0.05, so by the rule this is **not** a linked candidate.
+- Third sector: the joint orbit puts it in S60 1-1 at x 1669 to 1684, y 565 to 567. The lead's list of that field has no peak of z >= 6.5 there, passing or failing the cuts. The pair run had shown this before I worked out the place. Expected z there about 7 to 8 (B lost about 10% from S20 to S60), so the miss counts against it, but not strongly.
+- Known objects: session K has a weak entry, GCT0346, 2.4 px from the S20 path (orbit published without a position along it). Comparing its elements with this orbit is the next check. JPL lists 25 objects with a similar orbit plane (i 27.3 to 29.5, node within 12 deg); session K's position check of the S20 peak matched none.
+
+## For sessions F, G, K, Q and the lead
+1. **Link A** (V about 22.2, 14.9 au, January 2020: RA 104.89, Dec about +47) and **link B** (V about 22.4, 28.8 au, RA 105.71, Dec 50.92) are north, so ZTF covers them. The joint orbits are good to a few arcsec near the TESS dates (S20: Dec 2019 to Jan 2020; S47: Dec 2021 to Jan 2022; S60: Dec 2022 to Jan 2023).
+2. Compare both orbits with SkyDex, GCT and OrbitSift, and with Han et al. in their frame. I have not done this.

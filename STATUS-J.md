@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:31 UTC, 24 Dec 2026.
+Updated 16:33 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -20,17 +20,18 @@ Updated 16:31 UTC, 24 Dec 2026.
   - slow (435, 353) z 8.5: **S47 1-2 100%** (x 1106 to 1974, y 180 to 288, 3.0 to 3.4); S60 1-2 63%, S60 1-1 26% (x 1330 to 2040, y 526 to 634).
   - S47 1-2 is free. I run it next as a second-epoch field (`FOLLOWUP.md`, step 3).
 
-## For sessions F, G and K: open peaks of this part (15:00 UTC)
-| Field | x, y | z | Why |
-|---|---|---|---|
-| **S20 1-2 fast** | **737.8, 731.7** | **13.1** | Clean point source in all six parts of the sector. Session K: no known object. Asteroids on its path add about 0.1 to z. RA 104.892, Dec about +47: ZTF can see it. No reversed peak above 7.5 in the field. **Nobody has claimed it (15:41 UTC)** |
-| S20 1-2 slow | 682.8, 333.8 | 9.7 | Clean point source, straight growth. Session K: no known object |
-| S12 1-4 fast | 529.3, 703.4 | 9.8 | Clean point source; no known object (session K). Asteroids on its path add about 0.1. Not found again in S39 1-1 and 1-2 (95% of its orbits, expected S/N 8 to 9): counts mildly against it |
-| S20 1-2 slow | 435.5, 352.7 | 8.5 | Point source, weaker |
-| S12 1-4 slow | 917.3, 1765.0 | 8.7 | Clean point source; only a weak entry at session K |
-| S19 1-3 slow | 53.1, 262.4 | 10.3 | Point source near the CCD edge; only a weak entry at session K |
+## For the lead and sessions F, G, K and Q: linked peaks of S20 1-2 (16:35 UTC)
+Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No ground work done here, nobody has claimed it.
 
-I do no ground work on these myself. No verdict: one sector each.
+| | Peaks | Orbit | State |
+|---|---|---|---|
+| **B** | S20 1-2 slow (682.8, 333.8) z 9.7; S60 1-1 slow (1180.6, 1404.0) z 8.9; **S47 1-2 slow (988.6, 845.9) z 10.4, within 2 px of the place pushed before the search** | a 63, e 0.57, i 38.5, node 321.5, 28.8 au; chi-square 1.8 for 7 | Linked candidate, three sectors |
+| **A** | S20 1-2 fast (737.8, 731.7) z 13.1; S47 1-1 fast (1366.5, 617.3) z 12.0 | a 27.0, e 0.45, i 24.9, node 25.6, 14.9 au; chi-square 0.6 for 3 | Linked candidate, two sectors |
+| C | S20 1-2 slow (435.5, 352.7) z 8.5; S47 1-2 slow (1208.2, 258.5) z 7.8 | r 46, i 28.4, node 28.5; chi-square 0.15 for 3 | Possible link only: chance 0.066, not seen in S60 1-1, weak entry GCT0346 |
+
+Known objects: nothing in JPL's database has the orbit of A or B; session K found nothing at the S20 places. Not compared yet: the lists of recent reports against the joint orbits.
+
+Other open peaks: S12 1-4 fast (529.3, 703.4) z 9.8, not found again in S39 1-1 and 1-2 (95% of its orbits); S12 1-4 slow (917.3, 1765.0) z 8.7; S19 1-3 slow (53.1, 262.4) z 10.3.
 
 
 ## Fields
@@ -50,6 +51,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0039_1_2 | 34/58, 6/3, **0/0** | none | 20 | 17/12, 5/2, **2/0** | 2026 ED138 V 19.6 z 32.2; 2026 GS28 V 21.6 not found; 2026 HA23 V 21.8 not found | 15 |
 | 0031_1_2 | 64/33, 14/4, **3/1** | C/2020 S4 (PANSTARRS) V 20.4 not found; (418993) 2009 MS9 V 22.3 z 12.4 | 41 | 10/5, 6/2, **6/2** | (120348) 2004 TY364 V 20.3 z 48.2; 2017 OG69 V 21.8 z 9.7; (472262) 2014 QN441 V 22.0 z 14.0; (437360) 2013 TV158 V 22.1 z 11.4 | 34 |
 | 0047_1_2 | 42/42, 4/4, **0/2** | C/2024 C2 (PANSTARRS) V 21.0 not found | 39 | 11/3, 4/0, **2/0** | (230965) 2004 XA192 V 19.7 not found | 31 |
+| 0033_1_1 | not done | | | not done | | |
 
 Total fast, 12 fields, forward/reversed: z 6.5 459/387, z 7.0 72/39, z 7.5 19/4.
 
@@ -76,16 +78,16 @@ Total slow, 12 fields, forward/reversed: z 6.5 116/53, z 7.0 52/11, z 7.5 34/4.
 | 0039_1_1 | slow | fwd | 1259.7 | -0.1 | 2375.78 | -1.67 | 0.05 | 88.9 | 8.0 | 21.3 | 0.86 | - | none | On pixel row 0: edge residue |
 | 0039_1_1 | slow | rev | 1292.7 | 7.5 | 2375.78 | 3.83 | -0.33 | 51.2 | 7.6 | 20.8 | 0.85 | - | - |  |
 | 0039_1_1 | slow | rev | 1433.6 | 2.9 | 2375.78 | 3.17 | -0.12 | 54.2 | 8.1 | 21.0 | 0.87 | - | - |  |
-| 0039_1_2 | slow | fwd | 2039.1 | 579.6 | 2375.78 | -1.92 | 0.24 | 81.5 | 8.6 | 22.1 | 0.85 | - | not yet | At the CCD edge (x 2039), on the CCD for half of the sector, on a bright column streak: residue |
-| 0031_1_2 | fast | fwd | 399.5 | 1802.5 | 2157.24 | -17.01 | -5.95 | 10.8 | 7.5 | 22.8 | 0.84 | - | not yet |  |
+| 0039_1_2 | slow | fwd | 2039.1 | 579.6 | 2375.78 | -1.92 | 0.24 | 81.5 | 8.6 | 22.1 | 0.85 | - | none (JPL sb_ident: nothing within 0.06 deg box) | At the CCD edge (x 2039), on the CCD for half of the sector, on a bright column streak: residue |
+| 0031_1_2 | fast | fwd | 399.5 | 1802.5 | 2157.24 | -17.01 | -5.95 | 10.8 | 7.5 | 22.8 | 0.84 | - | none |  |
 | 0031_1_2 | fast | rev | 277.8 | 745.7 | 2157.24 | 17.10 | -5.45 | 7.0 | 7.6 | 23.0 | 0.80 | - | - |  |
-| 0031_1_2 | slow | fwd | 1091.3 | 2037.1 | 2157.27 | -2.49 | 0.18 | 77.4 | 7.6 | 22.7 | 0.82 | - | not yet |  |
+| 0031_1_2 | slow | fwd | 1091.3 | 2037.1 | 2157.27 | -2.49 | 0.18 | 77.4 | 7.6 | 22.7 | 0.82 | - | none |  |
 | 0031_1_2 | slow | rev | 82.0 | 765.8 | 2157.27 | 3.66 | 0.53 | 38.2 | 7.6 | 22.6 | 0.88 | - | - |  |
 | 0031_1_2 | slow | rev | 39.3 | 759.4 | 2157.27 | 5.83 | 1.25 | 22.6 | 8.8 | 22.2 | 0.85 | - | - |  |
 | 0047_1_2 | fast | rev | 959.5 | 351.2 | 2593.38 | -18.31 | -0.36 | 10.9 | 7.8 | 22.6 | 0.95 | - | - |  |
 | 0047_1_2 | fast | rev | 1532.2 | 875.8 | 2593.38 | -14.56 | 1.62 | 10.8 | 7.5 | 22.6 | 0.93 | - | - |  |
-| 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | not yet |  |
-| 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | not yet |  |
+| 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | not yet | Clean point source, both orbits, odd and even agree. Link B, at the predicted place |
+| 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | not yet | Small point source, odd bins stronger than even. Possible link C |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -117,11 +119,11 @@ Total slow, 12 fields, forward/reversed: z 6.5 116/53, z 7.0 52/11, z 7.5 34/4.
 | 0027_1_3 | slow | fwd | 2006.5 | 371.2 | 2048.48 | 4.10 | -0.08 | 32.0 | 13.1 | 21.8 | 0.83 | (671593) 2014 NT86 V 21.4, 0.4 px | match (671593) 2014 NT86, 0.8 px (Jupiter 8.83 deg; Saturn 8.19 deg; Pluto 7.45 deg; also: GCT0382 (weak, 10.8 px), 2025 OX343 (weak, 5.9 px), 2025 MC402 (weak, 7.4 px)) |  |
 | 0018_1_1 | fast | fwd | 1314.6 | 1686.1 | 1802.85 | 13.51 | 4.61 | 9.3 | 40.9 | 20.6 | 0.98 | 2020 VF1 V 20.2, 0.1 px | match 2020 VF1, 0.9 px |  |
 | 0020_1_2 | slow | fwd | 1397.9 | 1248.9 | 1855.70 | 3.90 | -0.26 | 39.3 | 9.2 | 22.6 | 0.95 | 2018 RH138 V 21.9, 0.2 px | match 2018 RH138, 0.3 px (also: NSC0006 (weak, 9.0 px), GCT0389 (weak, 13.2 px)) |  |
-| 0039_1_2 | slow | fwd | 1286.0 | 1563.1 | 2375.78 | -3.15 | 0.12 | 56.9 | 32.2 | 20.4 | 0.79 | 2026 ED138 V 19.6, 0.1 px | not yet |  |
-| 0031_1_2 | fast | fwd | 1230.9 | 1018.7 | 2157.24 | -9.39 | -2.43 | 17.0 | 12.4 | 22.4 | 0.92 | (418993) 2009 MS9 V 22.3, 0.1 px | not yet |  |
-| 0031_1_2 | fast | fwd | 1028.7 | 1696.4 | 2157.24 | -10.40 | 0.79 | 11.9 | 7.6 | 22.9 | 0.78 | 2024 XA48 V 22.8, 0.2 px | not yet |  |
-| 0031_1_2 | slow | fwd | 408.1 | 827.3 | 2157.27 | -3.79 | -0.01 | 36.2 | 48.2 | 20.6 | 0.91 | (120348) 2004 TY364 V 20.3, 0.1 px | not yet |  |
-| 0031_1_2 | slow | fwd | 216.7 | 1590.6 | 2157.27 | -4.19 | -0.04 | 33.3 | 14.0 | 22.1 | 0.86 | (472262) 2014 QN441 V 22.0, 0.0 px | not yet |  |
-| 0031_1_2 | slow | fwd | 395.6 | 1169.6 | 2157.27 | -3.84 | -0.37 | 34.9 | 11.4 | 22.4 | 0.90 | (437360) 2013 TV158 V 22.1, 0.3 px | not yet |  |
-| 0031_1_2 | slow | fwd | 1468.5 | 676.0 | 2157.27 | -3.99 | -0.00 | 40.9 | 9.7 | 22.6 | 0.85 | 2017 OG69 V 21.8, 0.2 px | not yet |  |
-| 0031_1_2 | slow | fwd | 544.2 | 1253.0 | 2157.27 | -3.71 | -0.24 | 43.4 | 7.7 | 23.0 | 0.98 | (495190) 2012 VS113 V 23.1, 0.1 px | not yet |  |
+| 0039_1_2 | slow | fwd | 1286.0 | 1563.1 | 2375.78 | -3.15 | 0.12 | 56.9 | 32.2 | 20.4 | 0.79 | 2026 ED138 V 19.6, 0.1 px | match 2026 ED138, 0.7 px (also: DCP0001 (match, 2.4 px), 2026 GZ25 (weak, 13.9 px), 2026 HB18 (weak, 8.7 px)) |  |
+| 0031_1_2 | fast | fwd | 1230.9 | 1018.7 | 2157.24 | -9.39 | -2.43 | 17.0 | 12.4 | 22.4 | 0.92 | (418993) 2009 MS9 V 22.3, 0.1 px | match (418993) 2009 MS9, 0.4 px |  |
+| 0031_1_2 | fast | fwd | 1028.7 | 1696.4 | 2157.24 | -10.40 | 0.79 | 11.9 | 7.6 | 22.9 | 0.78 | 2024 XA48 V 22.8, 0.2 px | match 2024 XA48, 0.5 px |  |
+| 0031_1_2 | slow | fwd | 408.1 | 827.3 | 2157.27 | -3.79 | -0.01 | 36.2 | 48.2 | 20.6 | 0.91 | (120348) 2004 TY364 V 20.3, 0.1 px | match (120348) 2004 TY364, 0.2 px (also: NSC0333 (weak, 0.1 px), NSC0788 (weak, 0.1 px)) |  |
+| 0031_1_2 | slow | fwd | 216.7 | 1590.6 | 2157.27 | -4.19 | -0.04 | 33.3 | 14.0 | 22.1 | 0.86 | (472262) 2014 QN441 V 22.0, 0.0 px | match (472262) 2014 QN441, 0.4 px (also: NSC0671 (weak, 0.2 px), NSC0782 (weak, 0.2 px), GCT0531 (weak, 0.9 px)) |  |
+| 0031_1_2 | slow | fwd | 395.6 | 1169.6 | 2157.27 | -3.84 | -0.37 | 34.9 | 11.4 | 22.4 | 0.90 | (437360) 2013 TV158 V 22.1, 0.3 px | match (437360) 2013 TV158, 0.3 px (also: GCT0350 (weak, 0.5 px), NSC0661 (weak, 0.7 px), HSC0024 (weak, 0.7 px)) |  |
+| 0031_1_2 | slow | fwd | 1468.5 | 676.0 | 2157.27 | -3.99 | -0.00 | 40.9 | 9.7 | 22.6 | 0.85 | 2017 OG69 V 21.8, 0.2 px | match 2017 OG69, 0.7 px (also: NSC0484 (weak, 0.4 px)) |  |
+| 0031_1_2 | slow | fwd | 544.2 | 1253.0 | 2157.27 | -3.71 | -0.24 | 43.4 | 7.7 | 23.0 | 0.98 | (495190) 2012 VS113 V 23.1, 0.1 px | match (495190) 2012 VS113, 0.8 px (also: NSC0553 (weak, 0.8 px), NSC0778 (weak, 0.8 px), GCT0106 (weak, 6.3 px)) |  |

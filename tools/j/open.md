@@ -1,12 +1,13 @@
-## For sessions F, G and K: open peaks of this part (15:00 UTC)
-| Field | x, y | z | Why |
-|---|---|---|---|
-| **S20 1-2 fast** | **737.8, 731.7** | **13.1** | Clean point source in all six parts of the sector. Session K: no known object. Asteroids on its path add about 0.1 to z. RA 104.892, Dec about +47: ZTF can see it. No reversed peak above 7.5 in the field. **Nobody has claimed it (15:41 UTC)** |
-| S20 1-2 slow | 682.8, 333.8 | 9.7 | Clean point source, straight growth. Session K: no known object |
-| S12 1-4 fast | 529.3, 703.4 | 9.8 | Clean point source; no known object (session K). Asteroids on its path add about 0.1. Not found again in S39 1-1 and 1-2 (95% of its orbits, expected S/N 8 to 9): counts mildly against it |
-| S20 1-2 slow | 435.5, 352.7 | 8.5 | Point source, weaker |
-| S12 1-4 slow | 917.3, 1765.0 | 8.7 | Clean point source; only a weak entry at session K |
-| S19 1-3 slow | 53.1, 262.4 | 10.3 | Point source near the CCD edge; only a weak entry at session K |
+## For the lead and sessions F, G, K and Q: linked peaks of S20 1-2 (16:35 UTC)
+Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No ground work done here, nobody has claimed it.
 
-I do no ground work on these myself. No verdict: one sector each.
+| | Peaks | Orbit | State |
+|---|---|---|---|
+| **B** | S20 1-2 slow (682.8, 333.8) z 9.7; S60 1-1 slow (1180.6, 1404.0) z 8.9; **S47 1-2 slow (988.6, 845.9) z 10.4, within 2 px of the place pushed before the search** | a 63, e 0.57, i 38.5, node 321.5, 28.8 au; chi-square 1.8 for 7 | Linked candidate, three sectors |
+| **A** | S20 1-2 fast (737.8, 731.7) z 13.1; S47 1-1 fast (1366.5, 617.3) z 12.0 | a 27.0, e 0.45, i 24.9, node 25.6, 14.9 au; chi-square 0.6 for 3 | Linked candidate, two sectors |
+| C | S20 1-2 slow (435.5, 352.7) z 8.5; S47 1-2 slow (1208.2, 258.5) z 7.8 | r 46, i 28.4, node 28.5; chi-square 0.15 for 3 | Possible link only: chance 0.066, not seen in S60 1-1, weak entry GCT0346 |
+
+Known objects: nothing in JPL's database has the orbit of A or B; session K found nothing at the S20 places. Not compared yet: the lists of recent reports against the joint orbits.
+
+Other open peaks: S12 1-4 fast (529.3, 703.4) z 9.8, not found again in S39 1-1 and 1-2 (95% of its orbits); S12 1-4 slow (917.3, 1765.0) z 8.7; S19 1-3 slow (53.1, 262.4) z 10.3.
 
