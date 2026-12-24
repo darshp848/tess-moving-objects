@@ -1,3 +1,35 @@
+diff --git a/search/chain.py b/search/chain.py
+new file mode 100644
+index 0000000..d09e150
+--- /dev/null
++++ b/search/chain.py
+@@ -0,0 +1,26 @@
++"""Fields one after the other, the next one loading while the present one is computed.   TESS_FAST=1 python -m search.chain QUEUE.txt PART [slow]
++
++QUEUE.txt: one field per line, "SECTOR CAM CCD". It is read again after every field, so lines may be added, moved or taken out at any time, except the
++one that is loading already (it is named in the output). Fields with a record in results/part-PART are passed over. Claims stay your own work:
++claim a field before you put it in the queue. A field that fails twice is left out and named at the end. Ends when the queue is empty.
++"""
++import subprocess, sys, time
++from pathlib import Path
++ROOT = Path(__file__).resolve().parent.parent
++
++
++def queue(f): return [tuple(map(int, l.split()[:3])) for l in open(f) if len(l.split()) >= 3 and l.lstrip()[0] != '#']
++
++
++def main(f, part, modes):
++    bad = {}; last = 'fast' if modes == ['fast'] else 'slow'
++    done = lambda q: (ROOT / 'results' / f'part-{part}' / (f's{q[0]:04}_{q[1]}_{q[2]}' + ('_slow' if last == 'slow' else '') + '.json')).exists()
++    while todo := [q for q in dict.fromkeys(queue(f)) if not done(q) and bad.get(q, 0) < 2]:
++        q = todo[0]; n = todo[1] if len(todo) > 1 else None; t = time.time(); print('CHAIN field', *q, 'loading next', n, flush=True)
++        r = subprocess.run([sys.executable, '-m', 'search.field', *map(str, q), part, *modes, *([f'next={n[0]},{n[1]},{n[2]}'] if n else [])], cwd=ROOT).returncode
++        print('CHAIN', *q, 'ended' if done(q) else f'FAILED (code {r})', f'{(time.time()-t)/60:.1f} min', flush=True)
++        if not done(q): bad[q] = bad.get(q, 0) + 1
++    if bad: print('CHAIN failures:', {' '.join(map(str, k)): v for k, v in bad.items()})
++
++
++if __name__ == '__main__': main(sys.argv[1], sys.argv[2], [m for m in ('fast', 'slow') if m in sys.argv[3:]])
 diff --git a/search/clean.py b/search/clean.py
 index 87013c8..ce647d0 100644
 --- a/search/clean.py
@@ -43,10 +75,10 @@ index 76feef3..52f5cca 100644
  
 diff --git a/search/fast.c b/search/fast.c
 new file mode 100644
-index 0000000..839ce4c
+index 0000000..4affa0c
 --- /dev/null
 +++ b/search/fast.c
-@@ -0,0 +1,112 @@
+@@ -0,0 +1,117 @@
 +/* Faster kernels for load.py and clean.py (search/fast.py). Same arithmetic as the numpy lines they replace.
 + gcc -O3 -march=native -ffp-contract=off -fno-math-errno -fno-trapping-math */
 +#include <stdint.h>
@@ -71,7 +103,7 @@ index 0000000..839ce4c
 +  const __m512i sw=_mm512_broadcast_i32x4(_mm_set_epi8(12,13,14,15,8,9,10,11,4,5,6,7,0,1,2,3)),ex=_mm512_set1_epi32(0x7f800000);
 +  for(int y=0;y<S;y++){ const uint8_t*p=raw+4L*((long)y*stride+x0); float*d=D+(long)y*S; const float*r=ref?ref+(long)y*S:0;
 +    for(int x=0;x<S;x+=16){ __m512i v=_mm512_shuffle_epi8(_mm512_loadu_si512(p+4*x),sw); __mmask16 ok=_mm512_cmpneq_epi32_mask(_mm512_and_si512(v,ex),ex); fin+=__builtin_popcount(ok);
-+      __m512 a=_mm512_maskz_mov_ps(ok,_mm512_castsi512_ps(v)); if(r) a=_mm512_sub_ps(a,_mm512_loadu_ps(r+x)); _mm512_storeu_ps(d+x,a); } }
++      __m512 a=_mm512_castsi512_ps(v); if(ok!=0xFFFF){ __mmask16 nan=_mm512_cmp_ps_mask(a,a,_CMP_UNORD_Q); a=_mm512_maskz_mov_ps(~nan,_mm512_max_ps(_mm512_set1_ps(-3.4028234663852886e38f),_mm512_min_ps(_mm512_set1_ps(3.4028234663852886e38f),a))); } if(r) a=_mm512_sub_ps(a,_mm512_loadu_ps(r+x)); _mm512_storeu_ps(d+x,a); } }
 +  return fin; }
 +/* medians of the 64 x 64 cells of 32 px, every second pixel */
 +void fr_cells(const float*D,float*g){ float b[256]; for(int c=0;c<64;c++) for(int e=0;e<64;e++){ int n=0;
@@ -159,12 +191,17 @@ index 0000000..839ce4c
 +    for(int x=0;x<B;x+=16){ __m256i e=HALF(_mm256_load_ps(p+x)),f=HALF(_mm256_load_ps(p+x+8)); _mm_storeu_si128((void*)(a+x),_mm512_cvtepi32_epi8(_mm512_inserti64x4(_mm512_castsi256_si512(e),f,1)));
 +      _mm_storeu_si128((void*)(d+x),_mm512_cvtepi32_epi8(_mm512_cvtps_epi32(_mm512_min_ps(hi,_mm512_max_ps(z0,_mm512_mul_ps(_mm512_div_ps(_mm512_load_ps(q+x),GF),UD)))))); } }
 +  free(n);free(v);free(A);free(I);free(bad);free(bf);free(bs); return gf; }
++/* vet.stamps for one cube: (2R+1)^2 pixels around each place of the track, bilinear, in double precision as numpy did; places off the chip are 0 */
++void stamps_c(const i8*C,int SZ,int T,int R,const double*q,double s,float*O){ int n=2*R+1; double Z[64*64];
++  for(int k=0;k<T;k++){ double x=q[2*k],y=q[2*k+1]; int ix=(int)floor(x),iy=(int)floor(y); double u=x-ix,v=y-iy; int a=ix-R>0?ix-R:0,b=ix+R+2<SZ?ix+R+2:SZ,c=iy-R>0?iy-R:0,d=iy+R+2<SZ?iy+R+2:SZ; if(b-a<2||d-c<2) continue;
++    memset(Z,0,sizeof(double)*(n+1)*(n+1)); for(int j=c;j<d;j++) for(int i=a;i<b;i++) Z[(j-iy+R)*(n+1)+i-ix+R]=C[((size_t)k*SZ+j)*SZ+i];
++    float*o=O+(size_t)k*n*n; for(int j=0;j<n;j++) for(int i=0;i<n;i++){ const double*z=Z+j*(n+1)+i; o[j*n+i]=(float)(((1-v)*((1-u)*z[0]+u*z[1])+v*((1-u)*z[n+1]+u*z[n+2]))/s); } } }
 diff --git a/search/fast.py b/search/fast.py
 new file mode 100644
-index 0000000..b6fad6f
+index 0000000..00427bf
 --- /dev/null
 +++ b/search/fast.py
-@@ -0,0 +1,359 @@
+@@ -0,0 +1,390 @@
 +"""Faster versions of the four steps of one field, with the same arithmetic (SPEED.md on branch `speed`).
 +
 +Off by default. TESS_FAST=1 turns all of it on, TESS_FAST=load,clean,search,depth only the parts named.
@@ -179,17 +216,35 @@ index 0000000..b6fad6f
 +
 +def lib(name='fast', flags=('-ffp-contract=off', '-fno-math-errno', '-fno-trapping-math')):
 +    so = H / f'_{name}.so'
-+    if not so.exists() or so.stat().st_mtime < (H / f'{name}.c').stat().st_mtime:
++    if not so.exists() or so.stat().st_mtime < max((H / q).stat().st_mtime for q in (f'{name}.c', 'stack.c')):
 +        t = f'{so}.{os.getpid()}.tmp'; subprocess.check_call(['gcc', '-O3', '-march=native', *flags, '-shared', '-fPIC', '-o', t, str(H / f'{name}.c'), '-lm']); os.replace(t, so)
 +    return ctypes.CDLL(str(so))
 +
 +
-+L = lib(); P = ctypes.c_void_p; I = ctypes.c_int; G = ctypes.c_long; F = ctypes.c_float
-+L.fr_read.argtypes = [P, I, I, P, P]; L.fr_read.restype = G; L.fr_cells.argtypes = [P, P]; L.fr_add.argtypes = [P, P, P, I]; L.fr_add.restype = F; L.fr_half.argtypes = [P, I, P]
-+L.cl_read.argtypes = [P, I, I, I, P, P, I, I, I, I, I, P]; L.med0.argtypes = [P, I, I, I, I, P]; L.take.argtypes = [P, I, I, I, I, P, P]; L.submed.argtypes = [P, I, I, P]
-+L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P, P]
-+L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, P, I, I, I, I, P, P, G, ctypes.c_double, F, P, P, I, I, I]; L.filt.restype = F
-+for _f in (L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
++P = ctypes.c_void_p; I = ctypes.c_int; G = ctypes.c_long; F = ctypes.c_float
++
++
++def _open():
++    L = lib()
++    L.fr_read.argtypes = [P, I, I, P, P]; L.fr_read.restype = G; L.fr_cells.argtypes = [P, P]; L.fr_add.argtypes = [P, P, P, I]; L.fr_add.restype = F; L.fr_half.argtypes = [P, I, P]
++    L.cl_read.argtypes = [P, I, I, I, P, P, I, I, I, I, I, P]; L.med0.argtypes = [P, I, I, I, I, P]; L.take.argtypes = [P, I, I, I, I, P, P]; L.submed.argtypes = [P, I, I, P]
++    L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P, P]
++    L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, P, I, I, I, I, P, P, G, ctypes.c_double, F, P, P, I, I, I]; L.filt.restype = F
++    L.stamps_c.argtypes = [P, I, I, I, P, ctypes.c_double, P]
++    for _f in (L.stamps_c, L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
++    return L
++
++
++class _Later:
++    """The library is compiled and opened at the first call, so the old path never needs it."""
++    lock = threading.Lock()
++
++    def __getattr__(s, k):
++        with s.lock: s.__dict__['lib'] = s.__dict__.get('lib') or _open()
++        f = getattr(s.lib, k); s.__dict__[k] = f; return f
++
++
++L = _Later()
 +p = lambda a: a.ctypes.data
 +
 +
@@ -467,9 +522,17 @@ index 0000000..b6fad6f
 +def known_list(f, stamp): return json.loads(Path(f).read_text())      # known.match reads the 1 MB list again for every peak
 +
 +
++def alive(f):
++    try: c = Path(f'/proc/{int(f.read_text())}/cmdline').read_bytes()
++    except (OSError, ValueError): return False
++    return b'search.fast' in c and b'ahead' in c
++
++
 +def ahead(sec, cam, ccd):
 +    """Load the next field and make its list of known objects in a process of low priority. field.main waits for it if it comes to that field."""
-+    d = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}'; d.mkdir(parents=True, exist_ok=True); log = open(H.parent / 'data' / f'ahead_{d.name}.log', 'w')
++    d = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}'; d.mkdir(parents=True, exist_ok=True)
++    if alive(d / 'ahead.pid') or (d / 'meta.json').exists(): return      # under way (a restarted field) or ready
++    log = open(H.parent / 'data' / f'ahead_{d.name}.log', 'w')
 +    q = subprocess.Popen(['nice', '-n', '10', sys.executable, '-m', 'search.fast', 'ahead', *map(str, (sec, cam, ccd))], cwd=H.parent, stdout=log, stderr=log, start_new_session=True); (d / 'ahead.pid').write_text(str(q.pid)); return q
 +
 +
@@ -505,6 +568,13 @@ index 0000000..b6fad6f
 +    return sorted(out, key=lambda z: z['sep_px'])
 +
 +
++def stamps(F_, q, R, T):
++    from .clean import UN, UD
++    q = np.ascontiguousarray(q, 'f8'); n = 2 * R + 1; N = np.zeros((T, n, n), 'f4'); D = np.zeros_like(N)
++    for A, O, s in ((F_.N, N, UN), (F_.D, D, UD)): L.stamps_c(p(A), A.shape[1], T, R, p(q), s, p(O))
++    return N, D
++
++
 +def known_aside(sec, cam, ccd):
 +    from .known import OUT
 +    if (OUT / f's{sec:04}_c{cam}_ccd{ccd}.json').exists(): return None
@@ -515,9 +585,7 @@ index 0000000..b6fad6f
 +    """If a process of ahead() is still at work on this field, wait for its end; if it died, the normal way starts from the beginning."""
 +    f = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}' / 'ahead.pid'
 +    if not f.exists(): return
-+    pid = int(f.read_text())
-+    if pid == os.getpid(): return
-+    while (c := Path(f'/proc/{pid}/cmdline')).exists() and b'ahead' in c.read_bytes(): time.sleep(.5)
++    while alive(f): time.sleep(.5)
 +    f.unlink(missing_ok=True)
 +
 +
@@ -525,7 +593,7 @@ index 0000000..b6fad6f
 +    from . import load, known, prf
 +    a = list(map(int, sys.argv[2:5])); q = known_aside(*a); load.main(*a); q and q.wait(); known.load_known(*a); prf.raw(*a); print('ahead: ready', flush=True)
 diff --git a/search/field.py b/search/field.py
-index 81f9145..06ed99f 100644
+index 81f9145..327a381 100644
 --- a/search/field.py
 +++ b/search/field.py
 @@ -6,7 +6,7 @@ dies can be started again with the same command. The big cubes are deleted at th
@@ -546,7 +614,7 @@ index 81f9145..06ed99f 100644
      name = f's{sec:04}_{cam}_{ccd}'; out = ROOT / 'results' / f'part-{part}'; out.mkdir(parents=True, exist_ok=True); f = out / (name + ('' if mode == 'fast' else '_' + mode) + '.json')
      if f.exists(): print('already done', f); return json.load(open(f))
 +    t0 = time.time()
-+    if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)      # a load of this field that is under way
++    fast.wait_ahead(sec, cam, ccd)      # a load of this field that is under way
      free = shutil.disk_usage(ROOT).free / 1e9
      if free < 17 and not (ROOT / 'data' / name / 'cube.npy').exists(): raise SystemExit(f'only {free:.0f} GB free, a field needs 17')
 -    t0 = time.time(); d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); K = load_known(sec, cam, ccd); a = time.time()
@@ -570,7 +638,7 @@ index 81f9145..06ed99f 100644
      truth = [dict(name=o['name'], V=o['V'], rate=o['rate_px_day'], r=o['r_au'], x=o['x'], y=o['y'], on_chip=o['on_chip'],
                    z=max([h['z'] for h in R['fwd'] if o['name'] in [q['name'] for q in h.get('known', [])]], default=None)) for o in K if o['V'] < 22.5 and stack.geom.RANGES[mode]['rate'][0] <= o['rate_px_day'] <= stack.geom.RANGES[mode]['rate'][1]]
 -    m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
-+    T['report'] = time.time() - a; m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
++    T['report'] = time.time() - a; T = T if fast.on('report') else {k: v for k, v in T.items() if k not in ('known', 'report')}; m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
                             known_in_range=truth, tiles={n: len(json.load(open(d / f'peaks_{mode}_{n}.json'))) for n in ('fwd', 'rev')},
                             peaks={n: [{k: v for k, v in h.items()} for h in H if h['z'] >= 6.5] for n, H in R.items()})
      out.mkdir(parents=True, exist_ok=True); json.dump(res, open(f, 'w'), default=float)
@@ -862,3 +930,16 @@ index 6d5dbf6..9260837 100644
      return f'{x0}_{y0}', {s: one_tile(F, x0, y0, s, par, T, ng, top) for s in signs}
  
  
+diff --git a/search/vet.py b/search/vet.py
+index 1b3eb51..7b250f4 100644
+--- a/search/vet.py
++++ b/search/vet.py
+@@ -10,6 +10,8 @@ R = 12
+ def stamps(F, h, sign=1):
+     T = F.tile_of(h)
+     q = sign * T.path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]; n = 2 * R + 1; N = np.zeros((len(F.t), n, n), 'f4'); D = np.zeros_like(N)
++    from . import fast
++    if fast.on('report'): return (q, *fast.stamps(F, q, R, len(F.t)))
+     for k, (x, y) in enumerate(q):
+         ix, iy = int(np.floor(x)), int(np.floor(y)); u, v = x - ix, y - iy
+         a, b = max(0, ix - R), min(2048, ix + R + 2); c, d = max(0, iy - R), min(2048, iy + R + 2)

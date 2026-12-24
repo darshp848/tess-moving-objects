@@ -1,12 +1,12 @@
 # SPEED: the same search in less time (session R, branch `speed`)
 
-## For the lead (17:35 UTC, 24 December 2026)
+## For the lead (updated 18:18 UTC, 24 December 2026)
 **One field takes 7 to 8 minutes instead of about 17 (one measured before, two after), on the same 4 cores, with the same peak lists.** Nothing changes unless you switch it on. Survey sessions: adopt nothing until the lead has written an entry in `PROTOCOL.md`.
 
 - **Patch:** `speed/fast.patch`, only files in `search/`, against `origin/lead`. To take it: `git fetch origin speed && git checkout origin/speed -- search` (your `search/` has not changed since my branch point; if it has, use `git apply speed/fast.patch`).
 - **Switch:** `TESS_FAST=1` in front of the usual command. Without it the old code runs. `TESS_FAST=load,clean,search,depth,report` picks parts.
 - **What was compared:** the peaks with z 6.5 and more in the record files, forward and reversed, fast and slow, also those that fail the cuts: 147 in S22 1-4 and 187 in S19 1-2. All are there, none is added, and z, place and speed agree to better than 0.0001. The depth figures are equal too.
-- **Planted objects (point 3), S22 1-4, 17:51 UTC:** 400 fast and 400 slow objects of V 20.5 to 22.7. Old and new code find the same ones: 281 fast, 203 slow. **S22 1-4 passes all points.** The same test on S19 1-2 and an unchanged run of that field on this machine follow; its peak lists already agree with the ones on file.
+- **Planted objects (point 3), S22 1-4, 17:51 UTC:** 400 fast and 400 slow objects of V 20.5 to 22.7. Old and new code find the same ones: 281 fast, 203 slow. **S22 1-4 passes all points.** S19 1-2, 18:17 UTC: the same 273 fast and 195 slow objects by both. **Both fields pass all points.** An unchanged run of S19 1-2 on this machine took 817 s, the new one 419 s.
 - **Connections:** my task allows 4 to one host, so the new loader uses 4. `TESS_CONN=8` gives the old number, which `CLAUDE.md` allows. I have not tested it.
 
 ## Minutes per field, before and after (measured, one job at a time)
