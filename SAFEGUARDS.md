@@ -1,6 +1,6 @@
 # Safeguards that the search had left out
 
-Branch `safeguards`, 24 December 2026. **First version, 17:33 UTC: parts 1 and 4 are done, parts 2 and 3 are half done. Corrected 17:58 UTC: the first text called A17 and A25 weaker because of a wrong rate.** Made by one Claude Opus session with subagents. No astronomer has checked it. Nothing was sent to anyone. Rules, pushed before the counts and pixels: `safeguards/RULES.md`.
+Branch `safeguards`, 24 December 2026. **First version, 17:33 UTC: parts 1 and 4 are done, parts 2 and 3 are half done. Corrected 17:54 UTC: the first text called A17 and A25 weaker because of a wrong rate.** Made by one Claude Opus session with subagents. No astronomer has checked it. Nothing was sent to anyone. Rules, pushed before the counts and pixels: `safeguards/RULES.md`.
 
 | Object | Test | Result | What it means for its status | Not tested |
 |---|---|---|---|---|
