@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 16:48 UTC. 11 fields finished. **One link between two sectors: S9 1-1 (313, 693) z 9.9 and S35 2-3 (1375, 540) z 11.3, see the section below.** Running S32 1-1.
+Updated 16:51 UTC. 11 fields finished. **One link between two sectors: S9 1-1 (313, 693) z 9.9 and S35 2-3 (1375, 540) z 11.3, see the section below.** Running S32 1-1; next S62 2-4, the third sector for the link.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -62,6 +62,14 @@ Updated 16:48 UTC. 11 fields finished. **One link between two sectors: S9 1-1 (3
 - **Brightness** agrees to 0.2 mag.
 - **Known objects.** Session K found none for the Sector 9 peak (15:09 UTC). JPL's small-body service lists three objects within 0.4 deg of the Sector 35 place; the nearest is 651" away and none moves alike. **Session K should check the Sector 35 place and the joint orbit.**
 - **Not checked by me:** the chance numbers c1 to c3 of `PROTOCOL-P.md`, an independent stack, a moving electronic ghost, ground images, a third sector.
+
+### Third sector for this link: S62 2-4, written 16:51 UTC before the field is loaded
+- The joint orbit puts the object on **Sector 62, camera 2 CCD 4 at x 370 (363 to 379), y 1675 (1655 to 1697)** in the middle of the sector (95%), moving **vx 8.65 to 8.86, vy 1.49 to 1.57 px/day**. Sky place at BTJD 3001.3: RA 140.505 +- 0.058, Dec -28.123 +- 0.047. The box is about 16 x 41 px, so one field decides. Code: `tools/n/third.py`, with session P's orbit code.
+- **Rule, fixed now:** full pipeline, unchanged, both ranges. It counts as seen if a forward fast peak of z 6.5 or more after cuts lies in the box widened by 30 px (session P's margin for a third sector), with vx and vy within 0.5 px/day of the ranges above, and one bound orbit fits all three sectors (fit probability over 0.001). Anything else is a miss, and I will report it as one.
+- **What to expect:** at V 21.7 the z would be about 10 if the depth is like that of the first two sectors. So a clean miss would speak against the link.
+- The fast grid has 35,000 to 38,000 tracks per tile, so the field fits this machine. Sector 62 has images every 200 s, so loading takes about 25 to 30 minutes. It starts after S32 1-1, near 17:08 UTC. **I claim S62 2-4.**
+- After that, S89 2-1: x 929 (898 to 954), y 978 (902 to 1042), vx -10.0 to -9.6, vy -2.7 to -2.4 px/day. I will not have time for that one; it is free.
+- For ground images: the joint orbit gives RA 151.476 Dec -15.929 at BTJD 1582.6, RA 146.389 Dec -21.796 at 2293.4, RA 148.194 Dec -23.646 at 2538.1 and RA 142.036 Dec -28.225 at 2975.5 (seen from TESS; errors 0.01 deg or less to 2022, 0.05 deg in 2023).
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
