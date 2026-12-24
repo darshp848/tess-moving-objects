@@ -57,3 +57,15 @@ Thu Dec 24 16:17:13 UTC 2026 RESULT of the tracklet test (code_G/itf_chance.py, 
  A pass makes two ground nights that passed rules written first (the tracklet of 2019-09-19 and 2019-10-01), on one orbit with the TESS peak and H1: "confirmed from the ground".
  A deep, covered, empty place on 2019-10-01 breaks the three-epoch orbit: then the tracklet match was chance and d1 goes back to "peak".
  Then June 2019 (refit after October), then 2021 and 2022, same rule.
+
+Thu Dec 24 16:24:49 UTC 2026 RESULT 2019-10-01 (code_G/s28_test.py): FAILS BY THE LETTER, with a source on the track line.
+ c4d_191001_012700 is not in the viewer at the place. c4d_191001_014057 i (seeing 1.34 arcsec, place fully on good pixels): nothing inside the 95% ellipse (S/N -0.9 at the exact place).
+ After that failure I looked wider (8 arcsec): one star-like source, S/N 21 to 25 (fit 23), width 0.97 of the stars, at most 2.3 on 12 other-night images, at RA 321.269484 Dec -27.573395:
+ 4.10 arcsec WEST and 0.00 arcsec north of the predicted place, that is on the track line, 4.5 times my stated 0.9 arcsec along it. None of 100 shifted places has such a source within the same 8 arcsec.
+ Its brightness is as expected (i about 21.3 predicted S/N 10 to 20). So either my along-track error was too small (the same was found for other objects today: linear errors from worker E's fit code are too small,
+ and the tracklet was fitted with the wrong observatory position), or this is a chance source. It was found after the look, so it does not count as a pass. Called H2.
+ NEXT TEST, fixed now before any pixel or list at these places: orbit refitted with H2 (five ground positions + TESS). Predicted places for the June 2019 images are written by code_G/s28_h1.py into
+ results/followup/s0028_1_3_pred_june2019_G.txt and pushed before the pixels. Because the formal errors were shown too small, the test region is the formal ellipse with every axis times 3, and not below 1.5 arcsec (1 sigma).
+ Pass for a night = star-like source S/N >= 5 inside that region's 95% contour, < 3.5 on other nights, 50 shifted places as control; where two exposures of the night cover it, the same source in both, shifted as predicted within 0.7 arcsec.
+ Two June nights exist (2019-06-04 g g; 2019-06-26 g g i). If both pass: with the tracklet that is three nights that passed rules written first -> "confirmed from the ground". If one passes: "linked candidate".
+ If the places are covered, deep enough (S/N of H2 scaled: expected g about 22.4, S/N 8 to 12) and empty: H2 and the tracklet link are not supported; d1 goes back to "peak" with H1 as an untested pointer.
