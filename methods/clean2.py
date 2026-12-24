@@ -19,6 +19,10 @@ def block(X, t, cfg, tn):
     T, P = X.shape; s = (np.maximum(tn, 1e-3) / np.median(tn)).astype('f4'); X = X - np.median(X[::3], 0); mad = crms; sh, psh = cfg.get('shrink', 0), cfg.get('pcshrink', 0)
     def fit(Q, ns, Y, sg):
         c = Q.T @ Y
+        if cfg.get('wien'):
+            e = (c / sg) ** 2; k0 = 1; n = int(cfg['wien']); p = e[k0:].mean(0); o = np.argsort(p); g = np.ones_like(c)
+            for a in np.array_split(o, n): g[k0:, a] = np.clip(1 - cfg.get('wk', 1.) / np.maximum(np.minimum(e[k0:, a], 400).mean(1), 1e-6), 0, 1)[:, None]
+            return Q @ (c * g), g
         if sh or psh:
             g = np.ones_like(c); e = (c / sg) ** 2
             if sh:   # constant and slope kept; prior variance of the other spline modes per pixel, smoothed over 6 neighbouring modes
@@ -32,6 +36,7 @@ def block(X, t, cfg, tn):
         if sh:      # splines ordered from slow to fast: orthogonal cosines have the same span at the knot scale
             n = max(1, int(round((t[-1] - t[0]) / cfg['knot']))) + 3; u = (t - t[0]) / (t[-1] - t[0]); S = np.cos(np.pi * u[:, None] * np.arange(n)).astype('f4') * w[:, None]
         else: S = clean.splines(t, cfg['knot']).astype('f4') * w[:, None]
+        if cfg.get('wien'): S = np.c_[w[:, None], S[:, 1:]].astype('f4')     # constant first, kept whole
         Q = np.linalg.qr(S)[0].astype('f4'); ns = Q.shape[1]; Y = X * w[:, None]; Z = Y - Q @ (Q.T @ Y); sg = np.maximum(mad(Z, 0), 1e-3); Z = np.clip(Z / sg, -4, 4)
         if cfg['npc']: C = Z @ Z.T; ev, U = np.linalg.eigh(C); U = U[:, -cfg['npc']:]; Q = np.linalg.qr(np.c_[Q, U])[0].astype('f4')
         Z = Y - Q @ (Q.T @ Y); sg = np.maximum(mad(Z, 0), 1e-3); lim = 3.5 * sg; Z2 = np.clip(Z, -lim, lim); Y2 = Y - Z + Z2
@@ -44,7 +49,7 @@ def block(X, t, cfg, tn):
 
 def job(a):
     d, y, c, tag, bins = a; clean.CFG[MODE].update({k: v for k, v in c.items()})
-    if c.get('mine') or c.get('shrink') or c.get('pcshrink'): clean.block = block
+    if c.get('mine') or c.get('shrink') or c.get('pcshrink') or c.get('wien'): clean.block = block
     if c.get('blk'):
         clean.BLK = int(c['blk'])
         for q in ([y, y + 64] if clean.BLK == 64 else [y // 256 * 256]): clean.work((d, q, MODE, tag, bins, f'cube_t{SFX}.npy'))

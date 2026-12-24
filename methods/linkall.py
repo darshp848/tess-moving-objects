@@ -30,7 +30,7 @@ def one(p):
 
 
 def main(mode, zmin, files):
-    R = [r for r in (json.load(open(f)) for f in files) if r.get('mode', 'fast') == mode and 'peaks' in r]; A = []; t0 = time.time()
+    R = [r for r in (json.load(open(f)) for f in files) if r.get('mode', 'fast') == mode and 'peaks' in r and 'sector' in r]; A = []; t0 = time.time()
     for r in R:
         F = field(r)
         for n in ('fwd', 'rev'):
