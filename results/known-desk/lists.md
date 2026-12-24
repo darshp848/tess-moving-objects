@@ -34,3 +34,5 @@
 - No verdict on what is real. Nothing was sent to anyone.
 
 **"Same CCD and sector" labels for Han et al. objects** (`basis` starts so): the distance from the TESS track is within 25% and the tilt estimated from the track within 5 deg. A slow peak on an unrelated CCD passes this 16 to 21% of the time (559 peaks, measured 16:58 UTC). Treat it as a lead, not an identification. The stronger cases are TNO-1 (S7 1-1, z 16.7), TNO-4 (S1 1-2, z 16.0; S28 1-1, z 12.4), because the peaks are strong and the tilt agrees to 1 deg.
+
+**Which result files are read:** `results/part-*/` of `lead`, `linker`, `methods`, `fable-followup`, `fable-followup-2` and `survey-b/c/d/e/h/j/m/n`. Other branches (`speed`, `wider`, `three-sector`, `identity-2`, `chip-gap`, `asteroid-control`, `fable-review`, `fable-s11`, `archive-hunt`) held no field that is missing from those when checked at 17:20 UTC; peaks that only their other code finds are not in the table.

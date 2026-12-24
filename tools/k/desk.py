@@ -21,7 +21,7 @@ from known import Known, Track, vec, ang, motion          # noqa: E402
 from kernels import _drift_all                            # noqa: E402
 from search import geom, load                             # noqa: E402
 
-BRANCHES = ['lead', 'methods', 'fable-followup', 'fable-followup-2'] + [f'survey-{c}' for c in 'bcdehjmn']
+BRANCHES = ['lead', 'linker', 'methods', 'fable-followup', 'fable-followup-2'] + [f'survey-{c}' for c in 'bcdehjmn']
 ZMIN = 7.0
 OUT = ROOT / 'results' / 'known-desk'
 FIELD = re.compile(r'^results/(part-[\w-]+)/s(\d{4})_(\d)_(\d)(_slow)?\.json$')

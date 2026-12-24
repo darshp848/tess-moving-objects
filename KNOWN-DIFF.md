@@ -2,6 +2,9 @@
 
 Newest first. Compared with the machine-readable files only (the `known` field and `_known.json`). A weak candidate is not a match. No verdict on what is real. Differences from prose in STATUS files are at the end, by hand.
 
+- 2026-12-24 17:16 UTC | s0032_1_1 slow (559.6, 330.4) z 8.01: desk MATCH NSC0685 (1.4 px); worker's files: nothing (search.known field list only).
+- 2026-12-24 17:15 UTC | s0032_1_1 slow (645.9, 515.0) z 8.93: desk MATCH NSC0499 (1.1 px); worker's files: nothing (search.known field list only).
+- 2026-12-24 17:15 UTC | s0047_1_1 slow (830.6, 576.2) z 10.12: desk MATCH P9c0002 ( px); worker's files: nothing (search.known field list only).
 - 2026-12-24 16:58 UTC | s0036_1_1 slow (1028.3, 1889.9) z 7.01: desk says weak 2026 FA36 (4.6 px, NEAR: max 5.1 px over sector); worker's files name 2026 FA36 [search.known].
 - 2026-12-24 16:55 UTC | s0033_1_1 fast (2036.5, 1769.1) z 32.19: desk says weak C/2011 KP36 (Spacewatch) (0.3 px, NEAR: max 3.6 px over sector); worker's files name C/2011 KP36 (Spacewatch) [search.known].
 - 2026-12-24 16:13 UTC | s0028_1_1 slow (1909.3, 677.1) z 7.14: desk has a weak candidate TESS TNO-4 (same CCD and sector and similar distance; no position published); worker's files: nothing (search.known field list only).
@@ -72,6 +75,8 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 - No verdict on what is real. Nothing was sent to anyone.
 
 **"Same CCD and sector" labels for Han et al. objects** (`basis` starts so): the distance from the TESS track is within 25% and the tilt estimated from the track within 5 deg. A slow peak on an unrelated CCD passes this 16 to 21% of the time (559 peaks, measured 16:58 UTC). Treat it as a lead, not an identification. The stronger cases are TNO-1 (S7 1-1, z 16.7), TNO-4 (S1 1-2, z 16.0; S28 1-1, z 12.4), because the peaks are strong and the tilt agrees to 1 deg.
+
+**Which result files are read:** `results/part-*/` of `lead`, `linker`, `methods`, `fable-followup`, `fable-followup-2` and `survey-b/c/d/e/h/j/m/n`. Other branches (`speed`, `wider`, `three-sector`, `identity-2`, `chip-gap`, `asteroid-control`, `fable-review`, `fable-s11`, `archive-hunt`) held no field that is missing from those when checked at 17:20 UTC; peaks that only their other code finds are not in the table.
 
 ## Differences and remarks against what workers wrote in prose (by hand, about 13:55 UTC)
 
