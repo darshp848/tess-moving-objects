@@ -5,7 +5,7 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
-## For the lead, 11:20 UTC: magnitudes read too faint, and what that does to peaks 1 and 3
+## For the lead, 11:10 UTC: magnitudes read too faint, and what that does to peaks 1 and 3
 **1. The V given by `search/vet.py` is too faint by 0.5 to 1 mag** (test 16). The star subtraction removes part of the source and the flux is read without correcting for it. Subtract this from the listed V:
 
 | Fast range, px/day | 6-9 | 9-12 | 12-15 | 15-18 | | Slow range | 1-2.2 | 2.2-3.5 | 3.5-4.8 | 4.8-6 |
@@ -182,7 +182,7 @@ Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e und
 
 **Test 9, chance links between noise peaks** (written 09:35, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
 
-**Test 17, forced stack in a third sector** (written 11:20, idea from the third Fable round). Take known objects as if unknown: use only their blind peaks in two sectors, fit one orbit, draw 200 orbits from the fit, and read the best S/N along those paths in a third sector. Null: the same bundle of paths at 2,000 random offsets on the same CCD, and reversed. Keep it if at least 4 of 5 known objects are recovered with 70% or more of the z on their catalogue orbit and within 2 px, and if the null gives z of 4 or more in under 1% of cases.
+**Test 17, forced stack in a third sector** (written 11:10, idea from the third Fable round). Take known objects as if unknown: use only their blind peaks in two sectors, fit one orbit, draw 200 orbits from the fit, and read the best S/N along those paths in a third sector. Null: the same bundle of paths at 2,000 random offsets on the same CCD, and reversed. Keep it if at least 4 of 5 known objects are recovered with 70% or more of the z on their catalogue orbit and within 2 px, and if the null gives z of 4 or more in under 1% of cases.
 
 **Test 13, star subtraction in the slow range** (written 10:35; block size added 10:42). S19 1-2, 1 to 6 px/day, 3 h bins, 1500 injections of V 21.0 before subtraction. Vary knots (now 9 days) and components (now 16), with the noise measured per speed class. Then repeat the best variant on the sparse field S23 1-2. Keep it if the median S/N rises by more than 3 sigma and 5% in some speed class, with no more noise beyond 4 sigma, and confirm with reversed counts.
 
