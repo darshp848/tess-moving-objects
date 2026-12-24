@@ -61,7 +61,10 @@ def block(y0):
             xs=np.array(s['x']);ys=np.array(s['y'])
             for k in np.where((ys>y0-5)&(ys<y1+5)&(xs>-5)&(xs<NX+5))[0]:
                 iy=np.arange(max(y0,int(ys[k])-4),min(y1,int(ys[k])+6)); ix=np.arange(max(0,int(xs[k])-4),min(NX,int(xs[k])+6))
-                if len(iy) and len(ix): a[np.ix_([k],iy,ix)]+=(s['flux']*np.outer(psf1(iy-ys[k]),psf1(ix-xs[k]))).astype('f4')
+                if not (len(iy) and len(ix)): continue
+                j=min(k,NT-2); dt=T[j+1]-T[j]; mx,my=((xs[j+1]-xs[j])/dt/48,(ys[j+1]-ys[j])/dt/48) if dt<.1 else (0,0)
+                for h in (-.67,0,.67): # smear inside the 1 h bin
+                    a[np.ix_([k],iy,ix)]+=(s['flux']/3*np.outer(psf1(iy-ys[k]-h*my),psf1(ix-xs[k]-h*mx))).astype('f4')
     for k in range(NT): a[k]-=upsample(BG[k],y0,y1)
     ed,tc,orb=windows(); m=medblocks(a,ed)
     tr=np.zeros(NT,bool)
@@ -73,21 +76,20 @@ def block(y0):
     a[~tr]=np.nan
     fw=np.zeros(a.shape,'f4'); ww=np.zeros(a.shape,'f4')
     for x0 in range(0,NX,128):
-        s=a[:,:,x0:x0+128].reshape(NT,-1); ok=np.isfinite(s); s=np.where(ok,s,0)
-        sig=1.4826*np.median(np.abs(s[tr]),0); sig=np.maximum(sig,np.median(sig)*.3)+1e-6
-        st=1.4826*np.median(np.abs(s/sig),1); st[~tr]=np.inf
-        z=np.clip(s/sig,-6,6)/np.maximum(st,.3)[:,None]; z[~tr]=0
-        G=z@z.T; v,U=np.linalg.eigh(G); U=U[:,-NPC:]
-        wt=np.where(tr,1/np.maximum(st,.3),0); A=U*wt[:,None]   # weighted fit, basis in data units
-        Bs=U/np.where(wt>0,wt,1)[:,None]; Bs[~tr]=0
-        sc=np.clip(s,-6*sig*np.maximum(np.where(tr,st,1),.3)[:,None],6*sig*np.maximum(np.where(tr,st,1),.3)[:,None])
-        s=s-Bs@(A.T@sc)
-        sig=1.4826*np.median(np.abs(s[tr]),0); floor=np.median(sig)*.5; sig=np.maximum(sig,floor)+1e-6
-        rms=np.sqrt(np.mean(np.clip(s[tr]/sig,-8,8)**2,0)); sig=sig*np.maximum(rms,1)
-        st=1.4826*np.median(np.abs(s/sig),1); st[~tr]=np.inf; st=np.maximum(st,.5)
-        w=ok/(sig**2*st[:,None]**2); w[:,sig>12*np.median(sig)]=0; w[~np.isfinite(w)]=0
-        lim=CLIP*sig*np.where(np.isfinite(st),st,1)[:,None]; s=np.clip(s,-lim,lim)
-        fw[:,:,x0:x0+128]=(s*w).reshape(NT,128,-1); ww[:,:,x0:x0+128]=w.reshape(NT,128,-1)
+        s=np.ascontiguousarray(a[:,:,x0:x0+128].reshape(NT,-1).T); ok=np.isfinite(s); s[~ok]=0   # [pixel,time] float32
+        mad=lambda q:1.4826*np.median(np.abs(q[:,tr]),1).astype('f4')
+        def madt(q): return 1.4826*np.median(np.ascontiguousarray(np.abs(q).T),1).astype('f4')
+        sig=mad(s); sig=np.maximum(sig,np.median(sig)*.3)+1e-6
+        z=s/sig[:,None]; st=madt(z); st3=np.maximum(st,.3); z=np.clip(z,-6,6)/st3; z[:,~tr]=0
+        G=(z.T@z).astype('f8'); v,U=np.linalg.eigh(G); U=U[:,-NPC:]
+        A=np.where(tr,1/st3,0)[:,None]*U; Bs=np.where(tr,st3,0)[:,None]*U   # weighted fit, basis in data units
+        lim=6*sig[:,None]*np.where(tr,st3,1).astype('f4'); s-=(np.clip(s,-lim,lim)@A.astype('f4'))@Bs.T.astype('f4')
+        sig=mad(s); sig=np.maximum(sig,np.median(sig)*.5)+1e-6
+        rms=np.sqrt(np.mean(np.clip(s[:,tr]/sig[:,None],-8,8)**2,1)); sig=sig*np.maximum(rms,1)
+        st=madt(s/sig[:,None]); st=np.maximum(st,.5); st[~tr]=np.inf
+        w=ok/(sig[:,None]*st)**2; w[sig>12*np.median(sig)]=0; w[~np.isfinite(w)]=0
+        lim=CLIP*sig[:,None]*np.where(np.isfinite(st),st,1).astype('f4'); s=np.clip(s,-lim,lim)
+        fw[:,:,x0:x0+128]=(s*w).T.reshape(NT,128,-1); ww[:,:,x0:x0+128]=w.T.reshape(NT,128,-1)
     A=np.memmap(DIR+f'/fw{TAG}.f4','f4','r+',shape=(NT,NY,NX)); B=np.memmap(DIR+f'/ww{TAG}.f4','f4','r+',shape=(NT,NY,NX))
     A[:,y0:y1]=fw; B[:,y0:y1]=ww
     return y0

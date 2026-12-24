@@ -6,11 +6,17 @@ import numpy as np
 from numpy.ctypeslib import ndpointer as P
 from concurrent.futures import ThreadPoolExecutor
 ap=argparse.ArgumentParser(); ap.add_argument('dir');ap.add_argument('out');ap.add_argument('--tiles',default='all');ap.add_argument('--rate',nargs=2,type=float,default=[6,18])
-ap.add_argument('--reverse',action='store_true');ap.add_argument('--tag',default='');ap.add_argument('--dv',type=float,default=.08);ap.add_argument('--thr',type=float,default=6);ap.add_argument('--threads',type=int,default=4)
+ap.add_argument('--reverse',action='store_true');ap.add_argument('--tag',default='');ap.add_argument('--dv',type=float,default=.08);ap.add_argument('--thr',type=float,default=6);ap.add_argument('--rebin',type=int,default=1,help='coadd this many bins (faster, more smear)');ap.add_argument('--threads',type=int,default=4)
 a=ap.parse_args(); sys.argv=['x',a.dir]
 import clean as C
 K=0.01720209895
 T=C.T;NT=C.NT;NG=C.NG; pj=json.load(open(f'{a.dir}/proj{a.tag}.json')); M=np.memmap(f'{a.dir}/nd{a.tag}.i2','i2','r',shape=(2,NT,NG,NG))
+if a.rebin>1:
+    grp=np.floor(T*24/a.rebin).astype(int); ids=np.unique(grp); R_=np.zeros((2,len(ids),NG,NG),'i2')
+    def coadd(k):
+        for c in (0,1): R_[c,k]=np.clip(M[c][np.where(grp==ids[k])[0]].sum(0,dtype='i4'),-32000,32000)
+    with ThreadPoolExecutor(4) as ex: list(ex.map(coadd,range(len(ids))))
+    T=np.array([T[grp==q].mean() for q in ids]); M=R_; NT=len(T); print('coadded to',NT,flush=True)
 eph=np.loadtxt(a.dir+'/tess.txt'); tm=(T[0]+T[-1])/2; E=np.array([np.interp(np.r_[T,tm],eph[:,0],eph[:,i]) for i in (1,2,3)]).T; E0=E[-1];E=E[:-1]
 w,g=C.grid(); r,d=np.radians(g.wcs.crval); cv=np.array([np.cos(d)*np.cos(r),np.cos(d)*np.sin(r),np.sin(d)]); ev=np.array([-np.sin(r),np.cos(r),0]); nv=np.cross(cv,ev)
 inv=np.linalg.inv(g.pixel_scale_matrix)
@@ -47,7 +53,7 @@ def tile(ji):
     if a.reverse: sh=-sh
     q=np.rint(sh).astype('i2'); sx=np.ascontiguousarray(q[...,0]);sy=np.ascontiguousarray(q[...,1])
     best=np.full(S*S,-99,'f4');arg=np.zeros(S*S,'i4');hist=np.zeros(403)
-    f(M[0].ctypes.data,M[1].ctypes.data,NT,NG,y0,x0,S,len(U),sx,sy,np.sqrt(pj['SD'])/pj['SN'],.15*NT*pj['SD'],best,arg,hist)
+    f(M[0].ctypes.data,M[1].ctypes.data,NT,NG,y0,x0,S,len(U),sx,sy,np.sqrt(pj['SD'])/pj['SN'],.15*C.NT*pj['SD'],best,arg,hist)
     mean=hist[1]/max(hist[0],1); h=np.cumsum(hist[3:])/max(hist[0],1); lo,hi=np.interp([.1587,.8413],h,np.arange(400)/10-20+.1); sg=max((hi-lo)/2,.1); med=(hi+lo)/2
     B=((best-med)/sg).reshape(S,S); A=arg.reshape(S,S); pk=[]; W=B.copy()
     for _ in range(40):
