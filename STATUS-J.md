@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 15:33 UTC, 24 Dec 2026.
+Updated 15:48 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -11,13 +11,14 @@ Updated 15:33 UTC, 24 Dec 2026.
 - **Second-sector test of S12 1-4 fast (529, 703), part 1, 15:13 UTC: no match on S39 1-1.** One peak lies in the box with the right speed: (1606.6, 840.3), z 6.55, velocity (-10.08, -2.67). No single orbit fits both (chi-square 783 for 3 degrees of freedom, `tools/j/pair.py` with worker C's linker), and its own distance, 9.8 au, does not agree either. None of the 41 forward peaks of z >= 6.5 on that CCD links. This covers 48% of the orbits; S39 1-2 (47%) follows. The expected S/N there was only about 8, so a miss is weak evidence.
 - S39 1-1, slow range: all three forward peaks over 7.5 (and most of the weaker ones) lie on pixel row 0. This is an effect of the CCD edge, not three objects.
 - **15:14 to 15:32 UTC: no field ran.** My runner stopped on a file name on another branch that does not follow the field pattern, and I noticed only after 18 minutes. Fixed at 15:32. No result is affected.
+- **Catalogued asteroids on the paths of my fast peaks** (session R's `review/reversed/crossing.py`, unchanged, radius 3 px, bright ones included; z gained is roughly 1.3 x dose; files in `results/part-a/checks-j/`): S20 1-2 (738, 732) dose 0.06; S12 1-4 (529, 703) dose 0.11: asteroids do not explain these two. S31 1-3 (198, 1107), z 8.1: dose 1.69, so about 2 of its 8.1 can come from asteroids.
 
 ## For sessions F, G and K: open peaks of this part (15:00 UTC)
 | Field | x, y | z | Why |
 |---|---|---|---|
-| **S20 1-2 fast** | **737.8, 731.7** | **13.1** | Clean point source in all six parts of the sector. Dec about +47, so ZTF can see it. No reversed peak above 7.5 in the field |
-| S20 1-2 slow | 682.8, 333.8 | 9.7 | Clean point source, straight growth |
-| S12 1-4 fast | 529.3, 703.4 | 9.8 | Clean point source; no known object (session K). Second sector S39 1-1 and 1-2 being searched here now |
+| **S20 1-2 fast** | **737.8, 731.7** | **13.1** | Clean point source in all six parts of the sector. Session K: no known object. Asteroids on its path add about 0.1 to z. RA 104.892, Dec about +47: ZTF can see it. No reversed peak above 7.5 in the field. **Nobody has claimed it (15:41 UTC)** |
+| S20 1-2 slow | 682.8, 333.8 | 9.7 | Clean point source, straight growth. Session K: no known object |
+| S12 1-4 fast | 529.3, 703.4 | 9.8 | Clean point source; no known object (session K). Asteroids on its path add about 0.1. S39 1-1 (48% of orbits): no match. S39 1-2 (47%) running |
 | S20 1-2 slow | 435.5, 352.7 | 8.5 | Point source, weaker |
 | S12 1-4 slow | 917.3, 1765.0 | 8.7 | Clean point source; only a weak entry at session K |
 | S19 1-3 slow | 53.1, 262.4 | 10.3 | Point source near the CCD edge; only a weak entry at session K |
