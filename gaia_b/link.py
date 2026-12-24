@@ -135,7 +135,7 @@ def solve2(i1,j1,i2,j2,U,R,jd,out):
     for q in range(3): vr+=out[3+q]*out[q]/r
     vt2=v2-vr*vr
     sq=np.sqrt((M00+M11+2*abs(M01))/det)
-    if r+3*sq<5.3 or r-3*sq>31 or vt2>2.1*MU/r or abs(vr)>np.sqrt(2.1*MU/r)+4*sq/T: return 1e30
+    if r+3*sq<5.3 or r-3*sq>31 or (sq<0.25*r and np.sqrt(vt2)>np.sqrt(2.1*MU/r)*(1+4*sq/r)) or abs(vr)>np.sqrt(2.1*MU/r)+4*sq/T: return 1e30
     return chi
 @nb.njit(parallel=True,cache=True)
 def seeds(I,J,tt,U,R,jd,g,Tmin,Tmax,cmax,dgmax,cap,first):
@@ -271,7 +271,7 @@ def run(A,Bk,I,J,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,maxarea,area2,gapmax,depth):
     return IDX,nn,chi,S,KK,chi4
 def nvis(jd,ix):
     t=np.sort(jd[ix]); return 1+int((np.diff(t)>3).sum())
-def link(d,ti,tj,pl,rev=False,Tmin=4.,Tmax=80.,cmax=14.,dg=40,maxarea=2500.,area2=150000.,gapmax=250.,depth=5,verbose=True,limit=None):
+def link(d,ti,tj,pl,rev=False,Tmin=4.,Tmax=100.,cmax=14.,dg=40,maxarea=2500.,area2=150000.,gapmax=250.,depth=5,verbose=True,limit=None):
     t0=time.time(); U0,R0=frame(d,rev); jd0=d['jd']; b=np.degrees(np.arcsin(U0[:,2])); cs,ce=crossings(jd0)
     o=np.concatenate([s+np.argsort(b[s:e]) for s,e in zip(cs,ce)]); inv=np.empty(len(o),np.int64); inv[o]=np.arange(len(o))
     U=np.ascontiguousarray(U0[o]);R=np.ascontiguousarray(R0[o]);jd=jd0[o];g=d['g'][o].astype(np.float64);Bl=b[o]; ct=np.array([np.median(jd[s:e]) for s,e in zip(cs,ce)])
