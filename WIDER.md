@@ -10,8 +10,9 @@
 2. Ixion was most likely lost to the crowded sky of the galactic bulge, not to a bug.
 3. Two unmatched peaks from a test chip outside `FIELDS.csv` (S44 1-3), for you to take or leave: slow z 14.7 at RA 43.387, Dec +26.616, 4.8 px/day; fast z 11.0 at RA 40.078, Dec +16.907, 7.3 px/day (mid-sector, BTJD 2512.32, seen from TESS). Point-like. Compared only with today's MPC orbits, JPL comets and JPL's identification service: nothing fits. Recent lists and unlinked sightings were **not** checked. One sector: peaks only.
 4. The ecliptic is usable for the slow range, not yet for the fast one (proposal 5).
+5. Known-object matching needs speeds within 0.5 px/day. On S44 1-1 that left six known objects (z 12 to 43) looking unknown; they sit within 2 px. Check any strong unmatched fast peak again with 1.5 px/day (found on a Trojan field; not tested elsewhere).
 
-Final (corrected after a check by a second helper), 18:16 UTC, 24 December 2026. First version 17:03. M = measured here or from the run's records, P = from a paper, E = estimated by a rule, G = guessed.
+Final (corrected after a check by a second helper), 18:18 UTC, 24 December 2026. First version 17:03. M = measured here or from the run's records, P = from a paper, E = estimated by a rule, G = guessed.
 
 ## Proposals, best first
 
@@ -71,7 +72,7 @@ In the last row three entries (two from the same chip) are 2013 QQ95, whose orbi
 | Forward / reversed peaks at 7.5 | 3 / 0 | 7 / 0 | 120 / 4 | 10 / 0 |
 | Known, V to 22, sound orbit, listed | none there | 3 of 3 | 54 of 84 | 6 of 6 |
 
-S44 1-1 lies in a Jupiter Trojan cloud. Its fast list is mostly Trojans. **32 fast peaks match nothing in `known.py`, six of them over z 12 (43.1, 36.7, 21.7, 19.4, 15.2, 12.1) and unexplained**: two of those six sit within 30 px of the lower chip edge. They were not examined; do not read them as objects or as faint Trojans. Of the 30 known ones missed, 5 have a peak over 7.5 that the cuts removed, 3 pass the cuts at under 7.5, 1 is cut and under 7.5, and 21 have no matched peak (why: not examined).
+S44 1-1 lies in a Jupiter Trojan cloud. Its fast list is mostly Trojans. 32 fast peaks at 7.5 or more match nothing under the matching rule, six of them over z 12. A look made afterwards (`loose_match.py`): those six are catalogued objects within 2 px, rejected only because their speed differs by more than the rule's 0.5 px/day. With a tolerance of 1.5 px/day 20 peaks stay unmatched, all under z 12, not examined. **So on fast, curved tracks the known-object check is too strict**, and peaks it passes as unknown need a looser second look. Of the 30 known ones missed, 5 have a peak over 7.5 that the cuts removed, 3 pass the cuts at under 7.5, 1 is cut and under 7.5, and 21 have no matched peak (why: not examined).
 
 ### 4. What others do better
 `results/wider/literature.md`: nothing found clearly beats the core method on a 4-core machine. Public code, licences and the numbers from each paper are in its table.
