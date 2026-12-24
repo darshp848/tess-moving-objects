@@ -120,3 +120,10 @@ STAGE 4, written 13:16:30 UTC, before any pixel of these files was opened: three
 2009-10-18 03:57 645 RA 327.61905 Dec +24.28295  1 sigma 3.36 x 0.13" PA 84  motion -1.63 E -4.57 N "/h
 2009-11-10 01:18 645 RA 327.56781 Dec +23.59862  1 sigma 3.31 x 0.15" PA 84  motion +0.88 E -4.28 N "/h
 2006-05-27 08:45 645 RA 316.88936 Dec +23.38771  1 sigma 5.02 x 0.14" PA 81  motion -0.67 E +3.92 N "/h
+
+SDSS RULE, written 13:21:52 UTC, before the catalogue was asked near these places.
+  The image server of SDSS does not answer from here, so the catalogue of SkyServer (PhotoObjAll of that one scan) stands for the image.
+  S17 object: runs 8116 (2009-10-18), 8142 (2009-11-10), 6177 (2006-05-27), places above (s17_orbit4.json). Peak 4: run 5934 (2005-12-06), place from start_states.json, 45.333 +34.713, tested out to 60" because its error is not yet known.
+  Pass: a detection with S/N (psfMag errors of g, r, i, z combined) >= 5 inside the 95% ellipse (0.3" added on each axis), type star or S/N < 8, brightness within 0.7 mag of the expected
+  (S17: r 21.9, i 21.6; peak 4: r 22.5), nothing within 1.0" in the Pan-STARRS1 DR2 mean catalogue or in the deep DECam list, and all passing scans fitted by one orbit.
+  Control: the same test at 300 places shifted by 10 to 55".

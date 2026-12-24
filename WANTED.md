@@ -31,3 +31,7 @@ If that is too many, the S17 ones for 2019 to 2026 first (numbers 15 to 30), the
 
 ## Peak 4
 Galactic latitude -1 to +8 deg, declination +38 to +40: too far north for most DECam programmes, so any Mosaic or 90Prime image would count. Places by month are in `results/archive/peak4_places.csv`.
+
+## Answers and state, 13:21 UTC
+- **Peak 3, Subaru HSC:** both sets cover its place. 2018-01-11 g: four of the five 120 s images have the place on a chip (39" to 151" from the edge), the fifth 3" from an edge; expected S/N about 25 each. 2025-05-05 g 60 s: two of three on a chip (147" and 13" from the edge), S/N about 15 each; the third is off. **They cannot be had without an account from here:** SMOKA (raw frames) asks for a registered user, the HSC Legacy Archive (reduced) answers 403. I did not register. Exact frames and chips: `results/archive/peak3/RULES.txt` (places) and soon `results/archive/peak3/WANTED-subaru.md`.
+- **S17 object:** passes in the chips of 2023-10-25 (S/N 12.9) and 2024-11-09 (S/N 17.4). The image of 2024-09-08 was taken through thick cloud (stars 4.9 mag too faint; its MAGZERO is not per second), so it says nothing.

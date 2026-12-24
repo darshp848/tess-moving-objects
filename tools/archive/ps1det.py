@@ -18,9 +18,10 @@ for (f, m, _, _), x in W.items():
     if i in set(I) and abs(T[i] - float(m) - 2400000.5) < .6 and np.hypot((float(x['ra']) - R[0, i]) * .92, float(x['dec']) - D[0, i]) < .16: ex_.append((float(m), f))
 ex_ = sorted(set(ex_)); nights = sorted({int(m) for m, _ in ex_}); print('exposures on dates when the object is near', len(ex_), 'nights', len(nights)); out = []
 def det(n):
-    m = np.mean([a for a, _ in ex_ if int(a) == n]) + 2400000.5; r, d = (v[:, 0] for v in eph.sky(F, [m], 'F51')); r0, d0, c = eph.cov(r, d); rad = min(3 * np.sqrt(np.linalg.eigvalsh(c).max()) / 3600 + .012, .12)
+    m = np.mean([a for a, _ in ex_ if int(a) == n]) + 2400000.5; r, d = (v[:, 0] for v in eph.sky(F, [m], 'F51')); r0, d0, c = eph.cov(r, d); rad = min(3 * np.sqrt(np.linalg.eigvalsh(c).max()) / 3600 + .02, .12)
     t = ls1.get('https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv', dict(ra=f'{r0:.5f}', dec=f'{d0:.5f}', radius=f'{rad:.5f}', pagesize=50000, columns='[objID,detectID,filterID,obsTime,ra,dec,raErr,decErr,psfFlux,psfFluxErr,psfQfPerfect,zp,expTime,airMass,psfMajorFWHM,infoFlag]')).text
     return n, r0, d0, rad, list(csv.DictReader(io.StringIO(t)))
+if len(sys.argv) > 3: json.dump([(n, [f for a, f in ex_ if int(a) == n]) for n in nights], open(sys.argv[2], 'w')); sys.exit()
 with ThreadPoolExecutor(4) as ex:
     for n, r0, d0, rad, L in ex.map(det, nights): out.append(dict(night=n, ra=r0, dec=d0, rad=rad, exposures=[(a, f) for a, f in ex_ if int(a) == n], det=L)); print(n, round(r0, 4), round(d0, 4), f'{rad * 3600:.0f}"', [f for a, f in ex_ if int(a) == n], len(L), sum(int(float(x['obsTime'])) == n for x in L), flush=True)
 json.dump(out, open(sys.argv[2], 'w'))
