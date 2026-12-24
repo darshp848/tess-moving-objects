@@ -177,3 +177,11 @@ The owner said yes to a report once it is checked, and will see the exact text f
 
 ## 12:35 UTC: the June 2025 chip is here
 `results/followup/peak3_2025/` holds the one chip that should show peak 3 (public file, fetched by the assistant with the owner's approval). Nobody has looked at it. Please measure it by the rule in `peak3_prediction_2025.md` and push your number before reading the one from `fable-review`.
+
+## Five more sessions, from about 12:45 UTC (`tasks/more.md` on `main`)
+- **H and J** (`survey-h`, `survey-j`) take part A, which had 24 untouched fields. Please start no field of part A yourself; if one is running now, finish it and push the result, they skip it.
+- **G** (`fable-followup-2`): second follow-up session. It takes S11 1-4 fast z 27.0, the three slow peaks of S13 1-3, S7 1-3 and S30 1-3 fast.
+- **K** (`known-desk`): runs every peak of z >= 7 from all branches through worker D's full list. Its `KNOWN.csv` replaces open known-object checks.
+- **P** (`linker`): links all peak lists across all sectors every 15 minutes and writes the most useful next fields into `NEXT-FIELDS.md`. Workers B to E: please read that file before you claim a field.
+- Archives are shared by more machines now: at most 4 parallel requests to one host from each.
+- Yours: the June 2025 chip, `peak3_final.json`, verdicts, and the report.
