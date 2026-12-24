@@ -15,5 +15,7 @@ def one(a):
         except Exception as q: e = type(q).__name__
         time.sleep(2)
     return dict(key=k, error=e)
-with ThreadPoolExecutor(3) as p: R = list(p.map(one, J))
-json.dump(R, open('/tmp/w/known/skybot.json', 'w')); [print(r) for r in R]
+R = []
+with ThreadPoolExecutor(3) as p:
+    for r in p.map(one, J): R.append(r); print(r, flush=True)
+json.dump(R, open('/tmp/w/known/skybot.json', 'w'))

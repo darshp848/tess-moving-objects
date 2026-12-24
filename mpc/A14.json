@@ -1,0 +1,1173 @@
+{
+ "object": "A14",
+ "trkSub": "TMOA14",
+ "verdict": "ready with named doubts",
+ "status": "Prepared from archive images by AI sessions; no astronomer has checked it; nothing was sent to the MPC.",
+ "orbit": {
+  "epoch_jd_tdb": 2458855.5,
+  "elements_heliocentric_ecliptic_J2000": {
+   "a": [
+    26.822524,
+    0.0199
+   ],
+   "e": [
+    0.44535,
+    0.000459
+   ],
+   "i": [
+    24.885295,
+    0.000454
+   ],
+   "node": [
+    25.604674,
+    0.000789
+   ],
+   "peri": [
+    75.351177,
+    0.0609
+   ],
+   "M": [
+    0.534839,
+    0.0199
+   ],
+   "q": [
+    14.877104,
+    0.00401
+   ],
+   "r": [
+    14.878796,
+    0.00413
+   ]
+  },
+  "elements_barycentric": {
+   "a": 27.00093,
+   "e": 0.448744,
+   "i": 24.870936,
+   "node": 25.599115,
+   "peri": 75.358897,
+   "M": 0.530993,
+   "q": 14.884423,
+   "r": 14.886135
+  },
+  "state_barycentric_icrf_au_auday": [
+   -2.6458466508365404,
+   9.794559348947313,
+   10.89326037083264,
+   -0.00520141348365549,
+   -0.0013346751596661046,
+   -1.362949756387928e-06
+  ],
+  "cov": [
+   [
+    9.473273045907369e-08,
+    3.41878701177406e-07,
+    3.4923815357781516e-07,
+    2.906317793215635e-10,
+    2.511179621104195e-10,
+    1.9755351450116594e-10
+   ],
+   [
+    3.4187870005747705e-07,
+    8.57823060645635e-06,
+    9.263792269487197e-06,
+    2.2345723564442192e-09,
+    4.556123954588813e-09,
+    4.289052699293384e-09
+   ],
+   [
+    3.492381523573952e-07,
+    9.26379226921152e-06,
+    1.000906638152142e-05,
+    2.3635406569869664e-09,
+    4.9031289634357655e-09,
+    4.6252798692957786e-09
+   ],
+   [
+    2.906317791407637e-10,
+    2.234572359227711e-09,
+    2.3635406600647247e-09,
+    1.0830910154797444e-12,
+    1.3596706708796068e-12,
+    1.1834241253321835e-12
+   ],
+   [
+    2.5111796155386475e-10,
+    4.556123955549039e-09,
+    4.90312896461915e-09,
+    1.359670669651353e-12,
+    2.4794990670680104e-12,
+    2.3008504209382492e-12
+   ],
+   [
+    1.975535139558575e-10,
+    4.289052699660925e-09,
+    4.6252798698305285e-09,
+    1.1834241240361993e-12,
+    2.3008504206533546e-12,
+    2.1532312409325625e-12
+   ]
+  ],
+  "chi2": 20.59,
+  "numbers": 42,
+  "parameters": 6,
+  "probability": 0.9816,
+  "rms_arcsec": 0.0251,
+  "nights": 5,
+  "arc_years": 9.002,
+  "H_by_band_G015": {
+   "z": [
+    9.62,
+    0.09,
+    9
+   ],
+   "r": [
+    9.96,
+    0.09,
+    11
+   ]
+  },
+  "errors": "formal, from the reported position errors",
+  "leave_one_night_out": [
+   {
+    "night_left_out": "2009-12-13",
+    "measured_minus_predicted_arcsec": [
+     -0.133,
+     -0.007
+    ],
+    "expected_error_arcsec": [
+     0.102,
+     0.038
+    ],
+    "a": 26.7121,
+    "e": 0.44269,
+    "q": 14.8868
+   },
+   {
+    "night_left_out": "2009-12-14",
+    "measured_minus_predicted_arcsec": [
+     0.122,
+     -0.01
+    ],
+    "expected_error_arcsec": [
+     0.1,
+     0.032
+    ],
+    "a": 26.7163,
+    "e": 0.44279,
+    "q": 14.8866
+   },
+   {
+    "night_left_out": "2018-12-12",
+    "measured_minus_predicted_arcsec": [
+     -0.045,
+     0.059
+    ],
+    "expected_error_arcsec": [
+     0.117,
+     0.067
+    ],
+    "a": 26.8186,
+    "e": 0.44528,
+    "q": 14.8769
+   },
+   {
+    "night_left_out": "2018-12-13",
+    "measured_minus_predicted_arcsec": [
+     0.098,
+     -0.011
+    ],
+    "expected_error_arcsec": [
+     0.089,
+     0.073
+    ],
+    "a": 26.822,
+    "e": 0.44533,
+    "q": 14.8774
+   },
+   {
+    "night_left_out": "2018-12-14",
+    "measured_minus_predicted_arcsec": [
+     -0.011,
+     -0.053
+    ],
+    "expected_error_arcsec": [
+     0.119,
+     0.067
+    ],
+    "a": 26.8238,
+    "e": 0.44539,
+    "q": 14.8769
+   }
+  ],
+  "TESS_check": {
+   "S20 1-2": {
+    "TESS_minus_ground_orbit_mean_arcsec": [
+     10.8,
+     -0.1
+    ],
+    "error_of_ground_orbit_there_arcsec": [
+     13.4,
+     0.3
+    ],
+    "largest_single_arcsec": 14.0
+   },
+   "S47 1-1": {
+    "TESS_minus_ground_orbit_mean_arcsec": [
+     41.7,
+     -10.0
+    ],
+    "error_of_ground_orbit_there_arcsec": [
+     45.4,
+     13.4
+    ],
+    "largest_single_arcsec": 45.1
+   },
+   "orbit_with_TESS_added": {
+    "a": [
+     26.8279,
+     0.0179
+    ],
+    "e": [
+     0.44559,
+     0.00033
+    ],
+    "q": [
+     14.8736,
+     0.0011
+    ],
+    "chi2_ground": 21.6,
+    "TESS_largest_arcsec": 4.6,
+    "tess_error_used_arcsec": 7.35
+   }
+  }
+ },
+ "positions": [
+  {
+   "image": "CFHT MegaCam 1147808",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:07:29.479Z",
+   "ra_deg": 28.9817499,
+   "dec_deg": 16.7437568,
+   "rms_ra": 0.037,
+   "rms_dec": 0.038,
+   "sn": 8.0,
+   "mag": 22.589,
+   "mag_err": 0.136,
+   "band": "z",
+   "exptime_s": 180.138,
+   "program": "09BT04",
+   "expnum": "1147808",
+   "n_gaia": 22,
+   "centroid": [
+    0.03,
+    0.031
+   ],
+   "tie": [
+    0.0064,
+    0.0075
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0107,
+   "code2_ddec": -0.0771,
+   "res_ra": -0.0066,
+   "res_dec": 0.0225,
+   "note": "leftover flux beside the source at S/N 3.2, under the limit of 3.5"
+  },
+  {
+   "image": "CFHT MegaCam 1147809",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:11:17.750Z",
+   "ra_deg": 28.9816681,
+   "dec_deg": 16.743731,
+   "rms_ra": 0.035,
+   "rms_dec": 0.036,
+   "sn": 9.0,
+   "mag": 22.333,
+   "mag_err": 0.121,
+   "band": "z",
+   "exptime_s": 180.14,
+   "program": "09BT04",
+   "expnum": "1147809",
+   "n_gaia": 22,
+   "centroid": [
+    0.0281,
+    0.0287
+   ],
+   "tie": [
+    0.0072,
+    0.0094
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0054,
+   "code2_ddec": -0.0028,
+   "res_ra": -0.0504,
+   "res_dec": -0.0115,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147811",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:18:55.560Z",
+   "ra_deg": 28.9815413,
+   "dec_deg": 16.7437057,
+   "rms_ra": 0.037,
+   "rms_dec": 0.035,
+   "sn": 9.2,
+   "mag": 22.33,
+   "mag_err": 0.118,
+   "band": "z",
+   "exptime_s": 180.1390076,
+   "program": "09BT04",
+   "expnum": "1147811",
+   "n_gaia": 23,
+   "centroid": [
+    0.0302,
+    0.0279
+   ],
+   "tie": [
+    0.0065,
+    0.0073
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0009,
+   "code2_ddec": -0.0663,
+   "res_ra": -0.0093,
+   "res_dec": 0.0153,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147812",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:22:49.777Z",
+   "ra_deg": 28.981468,
+   "dec_deg": 16.743695,
+   "rms_ra": 0.039,
+   "rms_dec": 0.036,
+   "sn": 9.1,
+   "mag": 22.395,
+   "mag_err": 0.12,
+   "band": "z",
+   "exptime_s": 180.134,
+   "program": "09BT04",
+   "expnum": "1147812",
+   "n_gaia": 23,
+   "centroid": [
+    0.0326,
+    0.0292
+   ],
+   "tie": [
+    0.0068,
+    0.0077
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0174,
+   "code2_ddec": -0.0696,
+   "res_ra": -0.0176,
+   "res_dec": 0.0372,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147813",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:27:56.225Z",
+   "ra_deg": 28.9813912,
+   "dec_deg": 16.7436607,
+   "rms_ra": 0.025,
+   "rms_dec": 0.025,
+   "sn": 22.2,
+   "mag": 22.805,
+   "mag_err": 0.051,
+   "band": "r",
+   "exptime_s": 180.13,
+   "program": "09BT04",
+   "expnum": "1147813",
+   "n_gaia": 22,
+   "centroid": [
+    0.0132,
+    0.0145
+   ],
+   "tie": [
+    0.0061,
+    0.006
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0051,
+   "code2_ddec": -0.0063,
+   "res_ra": 0.0377,
+   "res_dec": -0.0068,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147814",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:31:44.326Z",
+   "ra_deg": 28.981308,
+   "dec_deg": 16.7436482,
+   "rms_ra": 0.026,
+   "rms_dec": 0.027,
+   "sn": 20.5,
+   "mag": 22.901,
+   "mag_err": 0.054,
+   "band": "r",
+   "exptime_s": 180.131,
+   "program": "09BT04",
+   "expnum": "1147814",
+   "n_gaia": 21,
+   "centroid": [
+    0.0154,
+    0.0171
+   ],
+   "tie": [
+    0.0055,
+    0.0079
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0067,
+   "code2_ddec": -0.0339,
+   "res_ra": -0.0109,
+   "res_dec": 0.0071,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1147816",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:39:25.137Z",
+   "ra_deg": 28.9811829,
+   "dec_deg": 16.7436216,
+   "rms_ra": 0.03,
+   "rms_dec": 0.031,
+   "sn": 16.2,
+   "mag": null,
+   "mag_err": null,
+   "band": "r",
+   "exptime_s": 180.114,
+   "program": "09BT04",
+   "expnum": "1147816",
+   "n_gaia": 22,
+   "centroid": [
+    0.0212,
+    0.0229
+   ],
+   "tie": [
+    0.0063,
+    0.0074
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0231,
+   "code2_ddec": -0.0212,
+   "res_ra": 0.0387,
+   "res_dec": 0.0305,
+   "note": "only 7 PS1 stars, no magnitude (raw value 22.83)"
+  },
+  {
+   "image": "CFHT MegaCam 1147817",
+   "stn": "T14",
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "ra_deg": 28.9810924,
+   "dec_deg": 16.7435953,
+   "rms_ra": 0.03,
+   "rms_dec": 0.031,
+   "sn": 19.1,
+   "mag": 22.688,
+   "mag_err": 0.058,
+   "band": "r",
+   "exptime_s": 180.118,
+   "program": "09BT04",
+   "expnum": "1147817",
+   "n_gaia": 23,
+   "centroid": [
+    0.0195,
+    0.0222
+   ],
+   "tie": [
+    0.0097,
+    0.0064
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0036,
+   "code2_ddec": 0.0166,
+   "res_ra": -0.0344,
+   "res_dec": -0.005,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148015",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:20:21.859Z",
+   "ra_deg": 28.9576608,
+   "dec_deg": 16.7378253,
+   "rms_ra": 0.029,
+   "rms_dec": 0.03,
+   "sn": 23.2,
+   "mag": 22.639,
+   "mag_err": 0.048,
+   "band": "r",
+   "exptime_s": 180.077,
+   "program": "09BT04",
+   "expnum": "1148015",
+   "n_gaia": 24,
+   "centroid": [
+    0.0207,
+    0.0216
+   ],
+   "tie": [
+    0.0053,
+    0.0036
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0006,
+   "code2_ddec": -0.0092,
+   "res_ra": 0.0014,
+   "res_dec": -0.0162,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148016",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:24:10.070Z",
+   "ra_deg": 28.95759,
+   "dec_deg": 16.7378184,
+   "rms_ra": 0.03,
+   "rms_dec": 0.029,
+   "sn": 19.1,
+   "mag": 22.798,
+   "mag_err": 0.057,
+   "band": "r",
+   "exptime_s": 180.099,
+   "program": "09BT04",
+   "expnum": "1148016",
+   "n_gaia": 25,
+   "centroid": [
+    0.0215,
+    0.0214
+   ],
+   "tie": [
+    0.0051,
+    0.0035
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0162,
+   "code2_ddec": 0.0144,
+   "res_ra": -0.0117,
+   "res_dec": 0.0153,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148017",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:27:59.109Z",
+   "ra_deg": 28.9575259,
+   "dec_deg": 16.7377979,
+   "rms_ra": 0.027,
+   "rms_dec": 0.026,
+   "sn": 21.9,
+   "mag": 22.745,
+   "mag_err": 0.05,
+   "band": "r",
+   "exptime_s": 180.0980072,
+   "program": "09BT04",
+   "expnum": "1148017",
+   "n_gaia": 23,
+   "centroid": [
+    0.017,
+    0.0167
+   ],
+   "tie": [
+    0.0061,
+    0.0041
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0033,
+   "code2_ddec": -0.0115,
+   "res_ra": -0.001,
+   "res_dec": -0.0021,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148018",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:31:47.974Z",
+   "ra_deg": 28.9574609,
+   "dec_deg": 16.7377816,
+   "rms_ra": 0.026,
+   "rms_dec": 0.025,
+   "sn": 23.5,
+   "mag": 22.753,
+   "mag_err": 0.047,
+   "band": "r",
+   "exptime_s": 180.088,
+   "program": "09BT04",
+   "expnum": "1148018",
+   "n_gaia": 23,
+   "centroid": [
+    0.0162,
+    0.0141
+   ],
+   "tie": [
+    0.0043,
+    0.0041
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0012,
+   "code2_ddec": -0.0073,
+   "res_ra": 0.0067,
+   "res_dec": -0.0041,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148019",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "ra_deg": 28.9573896,
+   "dec_deg": 16.7377649,
+   "rms_ra": 0.024,
+   "rms_dec": 0.024,
+   "sn": 27.1,
+   "mag": 22.659,
+   "mag_err": 0.041,
+   "band": "r",
+   "exptime_s": 180.091,
+   "program": "09BT04",
+   "expnum": "1148019",
+   "n_gaia": 22,
+   "centroid": [
+    0.0131,
+    0.0128
+   ],
+   "tie": [
+    0.0041,
+    0.0031
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0005,
+   "code2_ddec": -0.0073,
+   "res_ra": -0.0019,
+   "res_dec": -0.0062,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148020",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:40:46.354Z",
+   "ra_deg": 28.9573009,
+   "dec_deg": 16.7377428,
+   "rms_ra": 0.029,
+   "rms_dec": 0.029,
+   "sn": 12.0,
+   "mag": 22.392,
+   "mag_err": 0.091,
+   "band": "z",
+   "exptime_s": 180.0870056,
+   "program": "09BT04",
+   "expnum": "1148020",
+   "n_gaia": 23,
+   "centroid": [
+    0.0207,
+    0.021
+   ],
+   "tie": [
+    0.0039,
+    0.005
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0137,
+   "code2_ddec": 0.0183,
+   "res_ra": 0.0001,
+   "res_dec": -0.0106,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148021",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:44:36.233Z",
+   "ra_deg": 28.9572284,
+   "dec_deg": 16.737715,
+   "rms_ra": 0.029,
+   "rms_dec": 0.029,
+   "sn": 11.9,
+   "mag": 22.39,
+   "mag_err": 0.091,
+   "band": "z",
+   "exptime_s": 180.106,
+   "program": "09BT04",
+   "expnum": "1148021",
+   "n_gaia": 24,
+   "centroid": [
+    0.0207,
+    0.021
+   ],
+   "tie": [
+    0.0039,
+    0.0033
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0216,
+   "code2_ddec": 0.0562,
+   "res_ra": -0.0175,
+   "res_dec": -0.0539,
+   "note": "leftover flux beside the source at S/N 3.3, under the limit of 3.5"
+  },
+  {
+   "image": "CFHT MegaCam 1148022",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:48:24.443Z",
+   "ra_deg": 28.9571785,
+   "dec_deg": 16.7377133,
+   "rms_ra": 0.029,
+   "rms_dec": 0.029,
+   "sn": 13.6,
+   "mag": 22.328,
+   "mag_err": 0.081,
+   "band": "z",
+   "exptime_s": 180.086,
+   "program": "09BT04",
+   "expnum": "1148022",
+   "n_gaia": 23,
+   "centroid": [
+    0.0207,
+    0.0202
+   ],
+   "tie": [
+    0.0046,
+    0.0049
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.011,
+   "code2_ddec": 0.0071,
+   "res_ra": 0.0417,
+   "res_dec": -0.0033,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148023",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:52:13.214Z",
+   "ra_deg": 28.9570938,
+   "dec_deg": 16.7376986,
+   "rms_ra": 0.029,
+   "rms_dec": 0.029,
+   "sn": 12.4,
+   "mag": 22.266,
+   "mag_err": 0.088,
+   "band": "z",
+   "exptime_s": 180.0870056,
+   "program": "09BT04",
+   "expnum": "1148023",
+   "n_gaia": 23,
+   "centroid": [
+    0.0202,
+    0.0205
+   ],
+   "tie": [
+    0.0031,
+    0.0049
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0003,
+   "code2_ddec": -0.0204,
+   "res_ra": -0.0187,
+   "res_dec": 0.0003,
+   "note": ""
+  },
+  {
+   "image": "CFHT MegaCam 1148024",
+   "stn": "T14",
+   "utc_mid": "2009-12-14T05:56:02.307Z",
+   "ra_deg": 28.9570333,
+   "dec_deg": 16.7376861,
+   "rms_ra": 0.027,
+   "rms_dec": 0.027,
+   "sn": 15.1,
+   "mag": 22.371,
+   "mag_err": 0.073,
+   "band": "z",
+   "exptime_s": 180.093,
+   "program": "09BT04",
+   "expnum": "1148024",
+   "n_gaia": 23,
+   "centroid": [
+    0.0181,
+    0.0174
+   ],
+   "tie": [
+    0.0039,
+    0.0049
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0046,
+   "code2_ddec": 0.0183,
+   "res_ra": 0.0048,
+   "res_dec": 0.0124,
+   "note": ""
+  },
+  {
+   "image": "ksb_181212_094433 r",
+   "stn": "V00",
+   "utc_mid": "2018-12-12T09:46:38.343Z",
+   "ra_deg": 94.7058753,
+   "dec_deg": 48.0272311,
+   "rms_ra": 0.047,
+   "rms_dec": 0.044,
+   "sn": 18.1,
+   "mag": 21.791,
+   "mag_err": 0.06,
+   "band": "r",
+   "exptime_s": 250.0,
+   "program": "NOTBASS",
+   "expnum": "BASS_20181211_958be46-r-181212094433_oi",
+   "n_gaia": 2472,
+   "centroid": [
+    0.0431,
+    0.0392
+   ],
+   "tie": [
+    0.0004,
+    0.0005
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0211,
+   "code2_ddec": 0.0485,
+   "res_ra": -0.0214,
+   "res_dec": 0.0341,
+   "note": "leftover flux beside the source at S/N 3.1, under the limit of 3.5; program field in the header reads NOTBASS"
+  },
+  {
+   "image": "ksb_181213_075822 r",
+   "stn": "V00",
+   "utc_mid": "2018-12-13T08:00:27.248Z",
+   "ra_deg": 94.6399543,
+   "dec_deg": 48.0380207,
+   "rms_ra": 0.082,
+   "rms_dec": 0.066,
+   "sn": 16.2,
+   "mag": 21.648,
+   "mag_err": 0.067,
+   "band": "r",
+   "exptime_s": 250.0,
+   "program": "NOTBASS",
+   "expnum": "BASS_20181212_958bf03-r-181213075822_oi",
+   "n_gaia": 2214,
+   "centroid": [
+    0.0793,
+    0.063
+   ],
+   "tie": [
+    0.0005,
+    0.0007
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.1418,
+   "code2_ddec": -0.0015,
+   "res_ra": 0.0827,
+   "res_dec": -0.0089,
+   "note": "program field in the header reads NOTBASS"
+  },
+  {
+   "image": "ksb_181214_061717 r",
+   "stn": "V00",
+   "utc_mid": "2018-12-14T06:18:48.437Z",
+   "ra_deg": 94.573301,
+   "dec_deg": 48.0483681,
+   "rms_ra": 0.052,
+   "rms_dec": 0.045,
+   "sn": 19.8,
+   "mag": 21.678,
+   "mag_err": 0.055,
+   "band": "r",
+   "exptime_s": 181.81,
+   "program": "NOTBASS",
+   "expnum": "BASS_20181213_958cb65-r-181214061717_oi",
+   "n_gaia": 2428,
+   "centroid": [
+    0.0484,
+    0.0399
+   ],
+   "tie": [
+    0.0006,
+    0.0007
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0042,
+   "code2_ddec": -0.0001,
+   "res_ra": -0.0078,
+   "res_dec": -0.0311,
+   "note": "program field in the header reads NOTBASS"
+  }
+ ],
+ "excluded": [
+  {
+   "image": "CFHT MegaCam 1147810",
+   "reason": "clause 2: {'width_ratio': 4.0, 'allowed': [0.7, 1.4], 'planted_95': [0.652, 1.37]}; clause 4: {'largest_second_source_fraction': 0.604, 'its_sn': 5.75, 'note': 'highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on'}; clause 5: {'edge_px': 2.0, 'needed_px': 10, 'masked_px_inside_1fwhm': 0}"
+  },
+  {
+   "image": "CFHT MegaCam 1147815",
+   "reason": "clause 5: {'edge_px': 4.4, 'needed_px': 10, 'masked_px_inside_1fwhm': 0}"
+  }
+ ],
+ "asteroids": [
+  {
+   "image": "1147813",
+   "name": "368848",
+   "stn": "T14",
+   "chip": "ccd25",
+   "utc_mid": "2009-12-13T06:27:56.225Z",
+   "V_jpl": 21.594,
+   "dra": 0.0083,
+   "ddec": -0.0213,
+   "err_arcsec": 0.0205,
+   "jpl_3sigma_ra_dec": [
+    0.113,
+    0.079
+   ],
+   "sn": 72.3,
+   "width_ratio": 1.11,
+   "n_gaia": 21,
+   "rate_arcsec_h": 9.89,
+   "time_offset_s": 1.5,
+   "time_error_detectable_s": 46.8,
+   "time_error_detectable_without_jpl_error_s": 22.4
+  },
+  {
+   "image": "1148015",
+   "name": "368848",
+   "stn": "T14",
+   "chip": "ccd26",
+   "utc_mid": "2009-12-14T05:20:21.859Z",
+   "V_jpl": 21.61,
+   "dra": 0.0119,
+   "ddec": -0.0075,
+   "err_arcsec": 0.0209,
+   "jpl_3sigma_ra_dec": [
+    0.113,
+    0.078
+   ],
+   "sn": 63.2,
+   "width_ratio": 1.03,
+   "n_gaia": 27,
+   "rate_arcsec_h": 8.98,
+   "time_offset_s": -2.4,
+   "time_error_detectable_s": 51.8,
+   "time_error_detectable_without_jpl_error_s": 25.2
+  },
+  {
+   "image": "1148019",
+   "name": "368848",
+   "stn": "T14",
+   "chip": "ccd26",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 21.61,
+   "dra": -0.0212,
+   "ddec": -0.0273,
+   "err_arcsec": 0.0205,
+   "jpl_3sigma_ra_dec": [
+    0.113,
+    0.078
+   ],
+   "sn": 81.9,
+   "width_ratio": 1.05,
+   "n_gaia": 29,
+   "rate_arcsec_h": 9.0,
+   "time_offset_s": 13.1,
+   "time_error_detectable_s": 51.4,
+   "time_error_detectable_without_jpl_error_s": 24.5
+  },
+  {
+   "image": "1147817",
+   "name": "275406",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "V_jpl": 21.479,
+   "dra": -0.0134,
+   "ddec": 0.0353,
+   "err_arcsec": 0.021,
+   "jpl_3sigma_ra_dec": [
+    0.131,
+    0.086
+   ],
+   "sn": 64.3,
+   "width_ratio": 1.07,
+   "n_gaia": 32,
+   "rate_arcsec_h": 9.15,
+   "time_offset_s": -9.3,
+   "time_error_detectable_s": 57.2,
+   "time_error_detectable_without_jpl_error_s": 24.7
+  },
+  {
+   "image": "1148019",
+   "name": "275406",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 21.498,
+   "dra": 0.0068,
+   "ddec": -0.0056,
+   "err_arcsec": 0.0204,
+   "jpl_3sigma_ra_dec": [
+    0.13,
+    0.085
+   ],
+   "sn": 82.5,
+   "width_ratio": 1.07,
+   "n_gaia": 33,
+   "rate_arcsec_h": 8.31,
+   "time_offset_s": 0.9,
+   "time_error_detectable_s": 62.2,
+   "time_error_detectable_without_jpl_error_s": 26.5
+  },
+  {
+   "image": "1147817",
+   "name": "645079",
+   "stn": "T14",
+   "chip": "ccd25",
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "V_jpl": 22.192,
+   "dra": 0.0297,
+   "ddec": 0.008,
+   "err_arcsec": 0.023,
+   "jpl_3sigma_ra_dec": [
+    0.111,
+    0.077
+   ],
+   "sn": 34.2,
+   "width_ratio": 0.99,
+   "n_gaia": 17,
+   "rate_arcsec_h": 8.16,
+   "time_offset_s": -13.0,
+   "time_error_detectable_s": 57.6,
+   "time_error_detectable_without_jpl_error_s": 30.4
+  },
+  {
+   "image": "1148019",
+   "name": "645079",
+   "stn": "T14",
+   "chip": "ccd25",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 22.213,
+   "dra": -0.0079,
+   "ddec": -0.0069,
+   "err_arcsec": 0.021,
+   "jpl_3sigma_ra_dec": [
+    0.11,
+    0.077
+   ],
+   "sn": 45.9,
+   "width_ratio": 1.11,
+   "n_gaia": 18,
+   "rate_arcsec_h": 7.15,
+   "time_offset_s": 5.2,
+   "time_error_detectable_s": 63.9,
+   "time_error_detectable_without_jpl_error_s": 31.8
+  },
+  {
+   "image": "1147817",
+   "name": "336791",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-13T06:43:13.949Z",
+   "V_jpl": 21.996,
+   "dra": 0.0094,
+   "ddec": 0.0327,
+   "err_arcsec": 0.0219,
+   "jpl_3sigma_ra_dec": [
+    0.104,
+    0.071
+   ],
+   "sn": 43.2,
+   "width_ratio": 1.11,
+   "n_gaia": 32,
+   "rate_arcsec_h": 6.07,
+   "time_offset_s": -19.3,
+   "time_error_detectable_s": 73.0,
+   "time_error_detectable_without_jpl_error_s": 38.9
+  },
+  {
+   "image": "1148019",
+   "name": "336791",
+   "stn": "T14",
+   "chip": "ccd34",
+   "utc_mid": "2009-12-14T05:35:42.496Z",
+   "V_jpl": 22.021,
+   "dra": 0.0018,
+   "ddec": 0.0195,
+   "err_arcsec": 0.021,
+   "jpl_3sigma_ra_dec": [
+    0.104,
+    0.071
+   ],
+   "sn": 49.7,
+   "width_ratio": 0.99,
+   "n_gaia": 33,
+   "rate_arcsec_h": 5.07,
+   "time_offset_s": -13.1,
+   "time_error_detectable_s": 86.4,
+   "time_error_detectable_without_jpl_error_s": 44.7
+  },
+  {
+   "image": "ksb_181212_094433",
+   "name": "641167",
+   "stn": "V00",
+   "chip": "CCD3",
+   "utc_mid": "2018-12-12T09:46:38.343Z",
+   "V_jpl": 20.578,
+   "dra": 0.0143,
+   "ddec": -0.0017,
+   "err_arcsec": 0.0255,
+   "jpl_3sigma_ra_dec": [
+    0.164,
+    0.118
+   ],
+   "sn": 46.6,
+   "width_ratio": 1.29,
+   "n_gaia": 2472,
+   "rate_arcsec_h": 29.93,
+   "time_offset_s": -1.7,
+   "time_error_detectable_s": 21.8,
+   "time_error_detectable_without_jpl_error_s": 9.2
+  },
+  {
+   "image": "ksb_181213_075822",
+   "name": "641167",
+   "stn": "V00",
+   "chip": "CCD3",
+   "utc_mid": "2018-12-13T08:00:27.248Z",
+   "V_jpl": 20.569,
+   "dra": 0.0374,
+   "ddec": 0.0015,
+   "err_arcsec": 0.0303,
+   "jpl_3sigma_ra_dec": [
+    0.165,
+    0.118
+   ],
+   "sn": 48.1,
+   "width_ratio": 1.03,
+   "n_gaia": 2214,
+   "rate_arcsec_h": 30.39,
+   "time_offset_s": -4.4,
+   "time_error_detectable_s": 22.3,
+   "time_error_detectable_without_jpl_error_s": 10.8
+  },
+  {
+   "image": "ksb_181214_061717",
+   "name": "2020 FX48",
+   "stn": "V00",
+   "chip": "CCD3",
+   "utc_mid": "2018-12-14T06:18:48.437Z",
+   "V_jpl": 21.999,
+   "dra": 0.12,
+   "ddec": -0.086,
+   "err_arcsec": 0.0471,
+   "jpl_3sigma_ra_dec": [
+    1.086,
+    0.549
+   ],
+   "sn": 18.6,
+   "width_ratio": 1.13,
+   "n_gaia": 2428,
+   "rate_arcsec_h": 29.95,
+   "time_offset_s": -16.1,
+   "time_error_detectable_s": 131.7,
+   "time_error_detectable_without_jpl_error_s": 17.0
+  }
+ ]
+}

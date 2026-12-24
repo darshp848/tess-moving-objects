@@ -236,3 +236,13 @@ if __name__=='__main__':
     sel=sys.argv[1:]; J=[j for j in JOBS if not sel or str(j[1]) in sel]
     with Pool(2) as p: R=p.map(safe,J,chunksize=1)
     import pickle; pickle.dump(R,open(D+'res%s.pkl'%('_'+sel[0] if sel else ''),'wb'))
+    # ---- JSON (full runs only)
+    if not sel:
+        pos=[];no=[]
+        for r in R:
+            if 'ra_deg' not in r: no.append(dict(image=r['image'],reason=r['fail'])); continue
+            need=max(10,3*r['fwhm_arcsec']/(.185 if r['image'].startswith('CFHT') else .454))
+            if r['edge_dist_px']<need: no.append(dict(image=r['image'],reason=f"edge: source {r['edge_dist_px']:.1f} px from the end of the chip data, {need:.1f} needed (S/N {r['sn']:.1f} there, rough place {r['ra_deg']:.5f} {r['dec_deg']:.5f}, not to be used)")); continue
+            n=f"plate model order {r['order']} by leave-one-out scatter; edge {r['edge_dist_px']:.0f} px; planted width range {r['width_range_planted'][0]:.2f}-{r['width_range_planted'][1]:.2f}; largest pixel above star shape {r['max_pixel_resid_sigma']:.1f} sigma; masked pixels in 1 FWHM {r['masked_in_fwhm']}; planted copies {r['n_planted']}, lost {r['n_planted_lost']}; floor of 0.020 arcsec not included"
+            pos.append({**{k:r[k] for k in('image','utc_mid','ra_deg','dec_deg','centroid_ra','centroid_dec','tie_ra','tie_dec','sn','width_ratio','n_gaia','gaia_rms_ra','gaia_rms_dec')},'mag':None,'band':r['band'],'note':n,'fwhm_arcsec':r['fwhm_arcsec'],'loo_rms_by_order':r['loo'],'edge_dist_px':r['edge_dist_px'],'offset_from_listed_arcsec':r['off_listed'],'pix':r['pix']})
+        json.dump(dict(object='A14',code='code 2, blind',positions=pos,not_measured=no),open('/home/user/tess-moving-objects/mpc/work/A14_code2.json','w'),indent=1,default=float)
