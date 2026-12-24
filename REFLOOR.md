@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:20 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:21 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second and a third TESS sector.** Blind, both floors:
 
@@ -52,7 +52,7 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S2 1-1 | C48 | x 916 to 1846, y 833 to 910 (100%) | nothing | 62 and 61 of 64, median z 8.9 at V 22.1 | - |
 | S7 1-3, rows 1792 to 2048 | A4 | 1666, 1977 | (1666.0, 1976.8) z 8.34 | - | 8.94 (8.7); planted ? (?); highest of 300 copies 3.35; 0.37 +- 0.04 e/s |
 | S7 1-4, rows 1536 to 1792 | A5 | 784, 1742 | (783.8, 1741.7) z 8.27 | - | 10.89 (9.22); planted ? (?); highest of 300 copies 3.09; 0.49 +- 0.04 e/s |
-| S8 1-1, rows 512 to 768 | C36 | x 1715 to 2045, y 563 to 621 (41%) | nothing | - | - |
+| S8 1-1, rows 512 to 768 | C36 | x 1715 to 2045, y 563 to 621 (41%) | nothing | 60 and 59 of 63, median z 9.4 at V 21.7 | - |
 | S11 1-4 | C15 | x 55 to 1362, y 977 to 1067 (95%) | nothing | 22 and 18 of 64, median z 5.9 at V 22.0 | - |
 | S17 1-3, rows 1536 to 1792 | A2 | 956, 1607 | (955.9, 1606.6) z 7.76 | - | 9.85 (10.02); planted ? (?); highest of 300 copies 2.96; 0.54 +- 0.05 e/s |
 | S18 1-3, rows 1792 to 2048 | A11 | 867, 1974 | (867.2, 1973.5) z 9.02 | - | 10.12 (9.36); planted ? (?); highest of 300 copies 2.57; 0.54 +- 0.05 e/s |
