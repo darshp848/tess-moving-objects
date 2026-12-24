@@ -1,13 +1,13 @@
 # SURVEY-H: fields searched by worker H ({{TIME}} UTC, 24 December 2026)
 
-**In short.** {{NA}} CCD-sectors were searched for slowly moving points of light, at 6 to 18 and at 1 to 6 pixels per day, {{AREA}} square degrees in all, no place twice. In two more CCD-sectors only the slow range was searched, to test links between years. All known objects between V 20 and V 22 that were on a CCD for more than 20 days were found (28 of 28). Seventeen forward peaks match no known object in `search/known.py`: from the pictures I judge six to be residue, six doubtful and five clean. **Two of these peaks each fit one orbit with a peak that another worker found in another year. For one of the two pairs a third sector was then searched, and the object is there, inside a box written down before the images were loaded: a linked candidate, about 36 au from the Sun. No ground image has been looked at.** Nothing was sent to anyone.
+**In short.** {{NA}} CCD-sectors were searched for slowly moving points of light, at 6 to 18 and at 1 to 6 pixels per day, {{AREA}} square degrees in all, no place twice. In two more CCD-sectors only the slow range was searched, to test links between years. All known objects between V 20 and V 22 that were on a CCD for more than 20 days were found (29 of 29, by catalogue brightness). Twenty forward peaks of z 7.5 or more match no known object in `search/known.py`: from the pictures I judge six to be residue, six doubtful and eight clean, three of these in the extra field S67 1-4. **Two of these peaks each fit one orbit with a peak that another worker found in another year. For one of the two pairs a third sector was then searched, and the object is there, inside a box written down before the images were loaded: a linked candidate, about 36 au from the Sun. No ground image has been looked at.** Nothing was sent to anyone.
 
 Words: a *CCD-sector* is one of the 16 detectors of TESS during one month. *z* is the signal-to-noise ratio of the summed track after all corrections. *Reversed* means the same search with all motions turned round: what it finds is false by construction and shows how many false peaks to expect. *V* is brightness in magnitudes; a larger number is fainter.
 
 ## Results
 {{TAB}}
 
-"No match" uses `search/known.py` only. Session K's desk checked these peaks against longer lists; its verdicts are in `KNOWN.csv` on branch `known-desk`.
+The table holds all 14 fields and the slow range of S67 1-4; S45 2-4 is left out (see below). "No match" uses `search/known.py` only. Session K's desk checked these peaks against longer lists; its verdicts are in `KNOWN.csv` on branch `known-desk`.
 
 **Two pairs of peaks** (details, chance counts, boxes and rules: `results/part-a/LINKS-H.md`)
 1. S10 1-1 fast (630, 773), z 8.2, with worker B's S37 1-1 fast (1216, 995), z 10.1, two years later. 21.5 au from the Sun, a about 54 au, e 0.63, tilt 24.6 deg, closest approach about 19.8 au. Expected chance links 0.02 to 0.03. No third sector and no ground image looked at. The third sector would be S102 1-3.

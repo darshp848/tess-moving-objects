@@ -42,7 +42,7 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 Total 6 to 18 px/day, 14 fields, forward:reversed: 897:514 at 6.5, 120:61 at 7, 26:7 at 7.5, 17:2 at 8.  
 Total 1 to 6 px/day, 15 fields, forward:reversed: 105:45 at 6.5, 55:5 at 7, 41:0 at 7.5, 36:0 at 8.  
 
-Claimed, not finished: s0045_2_4, s0067_1_4.
+No result file: s0045_2_4.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.

@@ -24,14 +24,14 @@ for k in fields:
                 if h['good'] and h['z'] >= 7.5:
                     i += 1; q = h.get('vet', {}); key = f'{n}_{m}_{s}{i}'; kn = '; '.join(o['name'] for o in h.get('known', []))
                     peaks.append(dict(key=key, sector=k[0], cam=k[1], ccd=k[2], mode=m, dir=s, z=round(h['z'], 2), x=round(h['x'], 1), y=round(h['y'], 1), vx=round(h['vx'], 2), vy=round(h['vy'], 2), rate=round(math.hypot(h['vx'], h['vy']), 2), delta=round(h['delta'], 1), btjd=round(r['tref'], 3), V=round(q.get('V', 0), 1), shape=round(q.get('shape', -1), 2), chi=round(h['chi'], 1), known=kn, note=V.get(key, '')))
-    if '-' in c: wait.append(n)
+    if c[2] == '-': wait.append(n)
     rows.append(f'| {n} | ' + ' | '.join(c) + f' | {tm:.0f} |')
 if peaks:
     with open(O / 'peaks_h.csv', 'w', newline='') as f: w = csv.DictWriter(f, peaks[0]); w.writeheader(); w.writerows(peaks)
 L = ['# STATUS, survey worker H', f'{datetime.now(timezone.utc):%H:%M} UTC, 24 Dec 2026.', '', (H / 'notes.md').read_text().strip() if (H / 'notes.md').exists() else '', '', '## Fields',
      'Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.', '', '| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth | Minutes |', '|---|---|---|---|---|---|', *rows, '']
 for m, t in (('fast', '6 to 18'), ('slow', '1 to 6')): L.append(f"Total {t} px/day, {tot[m]['n']} fields, forward:reversed: " + ', '.join(f"{tot[m]['fwd'][a]}:{tot[m]['rev'][a]} at {a}" for a in T) + '.  ')
-if wait: L += ['', 'Claimed, not finished: ' + ', '.join(wait) + '.']
+if wait: L += ['', 'No result file: ' + ', '.join(wait) + '.']
 hd = ['| Peak | x, y | vx, vy | delta | z | V | shape | Note |', '|---|---|---|---|---|---|---|---|']
 def tab(P): return [f"| {p['key']} | {p['x']}, {p['y']} | {p['vx']}, {p['vy']} | {p['delta']} | {p['z']} | {p['V']} | {p['shape']} | {p['known'] or p['note']} |" for p in P]
 L += ['', '## Forward peaks, z >= 7.5, no known object found by `search/known.py`', "The full known-object check belongs to session K. V is the value printed by the vetting step.", '', *hd, *tab(sorted((p for p in peaks if p['dir'] == 'fwd' and not p['known']), key=lambda p: -p['z'])), '', '## Forward peaks that match a known object', '', *hd, *tab([p for p in peaks if p['dir'] == 'fwd' and p['known']]), '', '## Reversed peaks, z >= 7.5', '', *hd, *tab([p for p in peaks if p['dir'] == 'rev'])]
