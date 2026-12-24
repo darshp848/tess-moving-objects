@@ -1,0 +1,187 @@
+{
+ "TMOA02": {
+  "lines": 15,
+  "records": 21,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 15,
+  "largest_time_difference_s": 0.0007280000000022824,
+  "start_from": [
+   "mpc-1/mpc/work/A2_code1.json"
+  ],
+  "no_start_record": [],
+  "lines_with_time_in_GPT_report": 4,
+  "largest_time_difference_to_GPT_report_s": 0.0
+ },
+ "TMOA13": {
+  "lines": 10,
+  "records": 10,
+  "errors": [],
+  "notes": [
+   "NOTE cfht_2229465-ccd22-r: start + half the exposure differs by +0.065 s (mpc-1/mpc/work/A13_code1.json)",
+   "NOTE cfht_2229723-ccd28-r: start + half the exposure differs by +0.029 s (mpc-1/mpc/work/A13_code1.json)"
+  ],
+  "header_start_found": 10,
+  "largest_time_difference_s": 0.06499999999999773,
+  "start_from": [
+   "mpc-1/mpc/work/A13_code1.json"
+  ],
+  "no_start_record": [],
+  "lines_with_time_in_GPT_report": 0,
+  "largest_time_difference_to_GPT_report_s": null
+ },
+ "TMOA14": {
+  "lines": 21,
+  "records": 21,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 21,
+  "largest_time_difference_s": -0.0005000000000023874,
+  "start_from": [
+   "mpc-1/mpc/work/A14_code1.json"
+  ],
+  "no_start_record": [],
+  "lines_with_time_in_GPT_report": 0,
+  "largest_time_difference_to_GPT_report_s": null
+ },
+ "TMOA05": {
+  "lines": 13,
+  "records": 14,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 13,
+  "largest_time_difference_s": -0.00038599999999888723,
+  "start_from": [
+   "mpc-2/mpc/code/a5/results.json"
+  ],
+  "no_start_record": [],
+  "lines_with_time_in_GPT_report": 13,
+  "largest_time_difference_to_GPT_report_s": 0.0
+ },
+ "TMOA11": {
+  "lines": 7,
+  "records": 7,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 7,
+  "largest_time_difference_s": 0.0007540000000005875,
+  "start_from": [
+   "mpc-2/mpc/code2/A11.json"
+  ],
+  "no_start_record": [],
+  "lines_with_time_in_GPT_report": 7,
+  "largest_time_difference_to_GPT_report_s": 0.001
+ },
+ "TMOA24": {
+  "lines": 28,
+  "records": 29,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 0,
+  "largest_time_difference_s": 0.0,
+  "start_from": [],
+  "no_start_record": [
+   "c4d_140718_041043",
+   "c4d_140718_041152",
+   "c4d_140718_041259",
+   "c4d_140718_042108",
+   "c4d_140718_042213",
+   "c4d_140718_042324",
+   "c4d_150911_004034",
+   "c4d_150911_004233",
+   "c4d_150911_011606",
+   "c4d_150913_011133",
+   "c4d_160909_004048",
+   "c4d_160922_235155",
+   "c4d_160922_235552",
+   "c4d_160924_003953",
+   "c4d_170908_011010",
+   "c4d_170927_005316",
+   "c4d_171016_024917",
+   "c4d_171016_025115",
+   "c4d_180915_045614",
+   "c4d_180915_045813",
+   "c4d_181022_011515",
+   "c4d_181108_014019",
+   "c4d_181109_004631",
+   "c4d_201125_020500",
+   "c4d_230703_085527",
+   "c4d_230717_093022",
+   "c4d_230731_035208",
+   "c4d_230731_053605"
+  ],
+  "lines_with_time_in_GPT_report": 28,
+  "largest_time_difference_to_GPT_report_s": 0.0
+ },
+ "TMOA19": {
+  "lines": 8,
+  "records": 8,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 8,
+  "largest_time_difference_s": -0.0003469999999978768,
+  "start_from": [
+   "mpc-3/mpc/A19.json"
+  ],
+  "no_start_record": [],
+  "lines_with_time_in_GPT_report": 8,
+  "largest_time_difference_to_GPT_report_s": 0.0
+ },
+ "TMOA27": {
+  "lines": 17,
+  "records": 18,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 0,
+  "largest_time_difference_s": 0.0,
+  "start_from": [],
+  "no_start_record": [
+   "c4d_151227_011555",
+   "c4d_151227_012405",
+   "c4d_180812_052650",
+   "c4d_180903_091239",
+   "c4d_180907_061453",
+   "c4d_180907_061603",
+   "c4d_180907_062932",
+   "c4d_180907_063041",
+   "c4d_180908_051603",
+   "c4d_180908_051728",
+   "c4d_191009_035640",
+   "c4d_201025_030242",
+   "c4d_201121_010354",
+   "c4d_201122_005355",
+   "2165634p",
+   "2165635p",
+   "2165636p"
+  ],
+  "lines_with_time_in_GPT_report": 14,
+  "largest_time_difference_to_GPT_report_s": 0.0
+ },
+ "TMOA32": {
+  "lines": 14,
+  "records": 14,
+  "errors": [],
+  "notes": [],
+  "header_start_found": 0,
+  "largest_time_difference_s": 0.0,
+  "start_from": [],
+  "no_start_record": [
+   "c4d_190129_050548",
+   "c4d_190129_050647",
+   "c4d_190224_080229",
+   "c4d_190712_000349",
+   "c4d_210226_052633",
+   "c4d_210301_080100",
+   "c4d_210302_063613",
+   "c4d_220510_234259",
+   "c4d_240212_063128",
+   "c4d_240217_064635",
+   "c4d_250417_090349",
+   "c4d_250418_084020",
+   "c4d_250418_090310",
+   "c4d_250418_091547"
+  ],
+  "lines_with_time_in_GPT_report": 22,
+  "largest_time_difference_to_GPT_report_s": 0.0
+ }
+}

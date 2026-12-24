@@ -2,7 +2,7 @@
   python combine.py FOLDER_OF_FITS OUT.json"""
 import sys, json, math
 from pathlib import Path
-F = Path(sys.argv[1]); OUT = {}; files = json.load(open(F / 'files.json')); dl = json.load(open(F / 'datalab.json')) if (F / 'datalab.json').exists() else {}
+F = Path(sys.argv[1]); OUT = {}; files = json.load(open(F / 'files.json')); dl = {}          # reserved for a second list of times; none was used
 KNOWN = {k: False for k in ('02', '05', '11', '13', '14', '19', '24', '27', '32')}     # a match with a known object or isolated tracklet in the notes of today: none
 r = lambda x, n: None if x is None else round(x, n)
 def diff(a, b): return max(math.hypot(((p['ra'] - q['ra'] + 180) % 360 - 180) * math.cos(math.radians(p['dec'])), p['dec'] - q['dec']) * 3600 for p, q in zip(a, b))

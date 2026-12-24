@@ -299,34 +299,34 @@
     "no known object or isolated tracklet matched today": true,
     "no error in the file check": true
    },
-   "positions": 5,
+   "positions": 7,
    "nights": 4,
    "first": "2014-08-13T09:48:38.391Z",
    "last": "2018-11-04T04:38:03.203Z",
    "frame": "heliocentric, ecliptic J2000",
    "epoch_jd_tdb": 2458392.5,
    "splits": {
-    "a_au": 54.1526,
-    "e": 0.3529308,
-    "i_deg": 16.881957,
-    "node_deg": 304.832478,
-    "peri_deg": 116.61495,
-    "M_deg": 351.315725,
-    "q_au": 35.04048,
-    "distance_from_sun_au": 35.55733,
+    "a_au": 54.06715,
+    "e": 0.351382,
+    "i_deg": 16.881927,
+    "node_deg": 304.833924,
+    "peri_deg": 116.14093,
+    "M_deg": 351.498357,
+    "q_au": 35.06892,
+    "distance_from_sun_au": 35.55931,
     "sigma": {
-     "a_au": 0.28,
-     "e": 0.0051,
-     "i_deg": 9.9e-05,
-     "q_au": 0.094
+     "a_au": 0.22,
+     "e": 0.004,
+     "i_deg": 8e-05,
+     "q_au": 0.074
     },
-    "rms_ra_arcsec": 0.0645,
-    "rms_dec_arcsec": 0.0592,
-    "rms_arcsec": 0.0619,
-    "chi2": 10.19,
-    "dof": 4,
-    "chance": 0.0373,
-    "largest_residual_sigma": 1.87,
+    "rms_ra_arcsec": 0.0552,
+    "rms_dec_arcsec": 0.0585,
+    "rms_arcsec": 0.0569,
+    "chi2": 12.71,
+    "dof": 8,
+    "chance": 0.1223,
+    "largest_residual_sigma": 1.88,
     "largest_residual_at": [
      "2018-11-04T04:38:03.203Z",
      "W84",
@@ -338,99 +338,100 @@
     "program": "layup 1.1.0 with ASSIST 1.2.3",
     "start": "no start given",
     "chi2_after_each_pass": [
-     10.194362562491479,
-     10.194362562491479
+     12.708374871757785,
+     12.708374871757785
     ],
-    "a_au": 54.15259,
-    "e": 0.3529306,
-    "i_deg": 16.881957,
-    "node_deg": 304.832479,
-    "peri_deg": 116.6149,
-    "M_deg": 351.315744,
-    "q_au": 35.04048,
-    "distance_from_sun_au": 35.55733,
+    "a_au": 54.06714,
+    "e": 0.3513819,
+    "i_deg": 16.881927,
+    "node_deg": 304.833924,
+    "peri_deg": 116.14092,
+    "M_deg": 351.498364,
+    "q_au": 35.06893,
+    "distance_from_sun_au": 35.55931,
     "sigma": {
-     "a_au": 0.28,
-     "e": 0.0051,
-     "i_deg": 9.9e-05,
-     "q_au": 0.094
+     "a_au": 0.22,
+     "e": 0.004,
+     "i_deg": 8e-05,
+     "q_au": 0.074
     },
-    "rms_arcsec": 0.0619,
-    "chi2": 10.19,
-    "dof": 4,
-    "chance": 0.0373,
-    "largest_residual_sigma": 1.87
+    "rms_arcsec": 0.0569,
+    "chi2": 12.71,
+    "dof": 8,
+    "chance": 0.1223,
+    "largest_residual_sigma": 1.88
    },
    "largest_difference_of_places_arcsec": 0.0,
    "same_with_second_engine_of_layup": 0.0,
    "range_3sigma": {
     "a": [
-     52.04178,
-     58.1737
+     53.02187,
+     55.42545
     ],
     "e": [
-     0.31542,
-     0.41927
+     0.33223,
+     0.37544
     ],
     "i": [
-     16.88091,
-     16.883
+     16.8815,
+     16.88235
     ],
     "q": [
-     33.78297,
-     35.62712
+     34.61646,
+     35.40664
     ],
     "r": [
-     35.48708,
-     35.62789
+     35.53043,
+     35.58825
     ]
    },
    "distance_from_sun_at_positions_within_3sigma_au": [
-    35.526,
-    36.184
+    35.533,
+    36.155
    ],
    "unbound_or_inside_5_au_within_3sigma": false,
-   "sigmas_from_e_equal_1": 127,
+   "sigmas_from_e_equal_1": 161,
    "next_best_distance_in_scan": [
     {
      "distance_from_telescope": 36.0,
-     "chi2": 31212.2,
+     "chi2": 48111.7,
      "r": 36.779,
-     "a": -22.96,
-     "e": 1.631
+     "a": -23.1,
+     "e": 1.628
     }
    ],
    "weakly_tested_nights": [
     "2014-08-13 W84",
-    "2018-10-02 W84"
+    "2018-10-02 W84",
+    "2018-11-03 W84"
    ],
    "H_G015_by_band": {
     "Pz": {
      "H": 5.63,
      "positions": 3,
-     "scatter": 0.15
-    },
-    "Pr": {
-     "H": 6.46,
-     "positions": 1,
-     "scatter": null
+     "scatter": 0.16
     },
     "Pg": {
-     "H": 7.48,
-     "positions": 1,
-     "scatter": null
+     "H": 7.41,
+     "positions": 2,
+     "scatter": 0.09
+    },
+    "Pr": {
+     "H": 6.5,
+     "positions": 2,
+     "scatter": 0.05
     }
    },
    "place_2027_02_01": {
     "utc": "2027-02-01T00:00:00Z",
     "seen_from": "center of the Earth (500), astrometric ICRF",
-    "ra_deg": 51.87271,
-    "dec_deg": 34.84265,
-    "err_ra_cosdec_arcsec": 175.56,
-    "err_dec_arcsec": 22.83,
-    "err_long_axis_arcsec": 177.04,
-    "err_short_axis_arcsec": 0.14,
-    "layup_minus_splits_arcsec": 0.006
+    "ra_deg": 51.85459,
+    "dec_deg": 34.84071,
+    "err_ra_cosdec_arcsec": 140.86,
+    "err_dec_arcsec": 18.31,
+    "err_long_axis_arcsec": 142.05,
+    "err_short_axis_arcsec": 0.12,
+    "layup_minus_splits_arcsec": 0.002
    }
   },
   "TMOA13": {
@@ -1161,36 +1162,36 @@
     "no known object or isolated tracklet matched today": true,
     "no error in the file check": true
    },
-   "positions": 6,
-   "nights": 5,
+   "positions": 14,
+   "nights": 11,
    "first": "2019-01-29T05:06:03.335Z",
-   "last": "2021-03-02T06:37:10.177Z",
+   "last": "2025-04-18T09:16:47.552Z",
    "frame": "heliocentric, ecliptic J2000",
-   "epoch_jd_tdb": 2458540.5,
+   "epoch_jd_tdb": 2459276.5,
    "splits": {
-    "a_au": 54.00771,
-    "e": 0.6340056,
-    "i_deg": 24.651298,
-    "node_deg": 269.01587,
-    "peri_deg": 316.87747,
-    "M_deg": 353.108301,
-    "q_au": 19.76652,
-    "distance_from_sun_au": 21.49719,
+    "a_au": 53.27066,
+    "e": 0.6290626,
+    "i_deg": 24.653984,
+    "node_deg": 268.995684,
+    "peri_deg": 317.05593,
+    "M_deg": 354.793373,
+    "q_au": 19.76008,
+    "distance_from_sun_au": 20.72882,
     "sigma": {
-     "a_au": 0.028,
-     "e": 0.00026,
-     "i_deg": 7.6e-05,
-     "q_au": 0.0037
+     "a_au": 0.0026,
+     "e": 1.7e-05,
+     "i_deg": 8e-06,
+     "q_au": 8.5e-05
     },
-    "rms_ra_arcsec": 0.0392,
-    "rms_dec_arcsec": 0.0317,
-    "rms_arcsec": 0.0357,
-    "chi2": 4.68,
-    "dof": 6,
-    "chance": 0.5854,
-    "largest_residual_sigma": 1.28,
+    "rms_ra_arcsec": 0.0463,
+    "rms_dec_arcsec": 0.0211,
+    "rms_arcsec": 0.036,
+    "chi2": 10.0,
+    "dof": 22,
+    "chance": 0.9863,
+    "largest_residual_sigma": 1.81,
     "largest_residual_at": [
-     "2021-03-02T06:37:10.177Z",
+     "2019-02-24T08:02:57.979Z",
      "W84",
      "RA"
     ],
@@ -1200,72 +1201,69 @@
     "program": "layup 1.1.0 with ASSIST 1.2.3",
     "start": "own start failed; started from a state wrong by about 1 percent",
     "chi2_after_each_pass": [
-     4.6806069331474465,
-     4.6806069331474465
+     9.997593790030969,
+     9.99759378916891
     ],
-    "a_au": 54.00771,
-    "e": 0.6340056,
-    "i_deg": 24.651298,
-    "node_deg": 269.01587,
-    "peri_deg": 316.87747,
-    "M_deg": 353.108301,
-    "q_au": 19.76652,
-    "distance_from_sun_au": 21.49719,
+    "a_au": 53.27066,
+    "e": 0.6290626,
+    "i_deg": 24.653984,
+    "node_deg": 268.995684,
+    "peri_deg": 317.05593,
+    "M_deg": 354.793373,
+    "q_au": 19.76008,
+    "distance_from_sun_au": 20.72882,
     "sigma": {
-     "a_au": 0.028,
-     "e": 0.00026,
-     "i_deg": 7.6e-05,
-     "q_au": 0.0037
+     "a_au": 0.0026,
+     "e": 1.7e-05,
+     "i_deg": 8e-06,
+     "q_au": 8.5e-05
     },
-    "rms_arcsec": 0.0357,
-    "chi2": 4.68,
-    "dof": 6,
-    "chance": 0.5854,
-    "largest_residual_sigma": 1.28
+    "rms_arcsec": 0.036,
+    "chi2": 10.0,
+    "dof": 22,
+    "chance": 0.9863,
+    "largest_residual_sigma": 1.81
    },
-   "largest_difference_of_places_arcsec": 0.0,
-   "same_with_second_engine_of_layup": 0.0,
+   "largest_difference_of_places_arcsec": 2e-05,
+   "same_with_second_engine_of_layup": 2e-05,
    "range_3sigma": {
     "a": [
-     53.9233,
-     54.09286
+     53.26274,
+     53.27858
     ],
     "e": [
-     0.63323,
-     0.63478
+     0.62901,
+     0.62911
     ],
     "i": [
-     24.65107,
-     24.65152
+     24.65396,
+     24.65401
     ],
     "q": [
-     19.75541,
-     19.77761
+     19.75983,
+     19.76034
     ],
     "r": [
-     21.49546,
-     21.49891
+     20.7286,
+     20.72905
     ]
    },
    "distance_from_sun_at_positions_within_3sigma_au": [
-    20.727,
-    21.532
+    19.838,
+    21.529
    ],
    "unbound_or_inside_5_au_within_3sigma": false,
-   "sigmas_from_e_equal_1": 1412,
+   "sigmas_from_e_equal_1": 21997,
    "next_best_distance_in_scan": [
     {
      "distance_from_telescope": 20.0,
-     "chi2": 1790256.9,
-     "r": 20.752,
-     "a": 60.48,
-     "e": 0.671
+     "chi2": 27616.9,
+     "r": 20.716,
+     "a": 52.84,
+     "e": 0.626
     }
    ],
-   "weakly_tested_nights": [
-    "2019-01-29 W84",
-    "2019-07-12 W84"
-   ],
+   "weakly_tested_nights": [],
    "H_G015_by_band": {
     "Pr": {
      "H": 8.82,
@@ -1273,7 +1271,7 @@
      "scatter": 0.06
     },
     "Pz": {
-     "H": 8.41,
+     "H": 8.42,
      "positions": 2,
      "scatter": 0.08
     }
@@ -1281,13 +1279,13 @@
    "place_2027_02_01": {
     "utc": "2027-02-01T00:00:00Z",
     "seen_from": "center of the Earth (500), astrometric ICRF",
-    "ra_deg": 226.01985,
-    "dec_deg": -33.84791,
-    "err_ra_cosdec_arcsec": 25.33,
-    "err_dec_arcsec": 1.56,
-    "err_long_axis_arcsec": 25.38,
-    "err_short_axis_arcsec": 0.12,
-    "layup_minus_splits_arcsec": 0.001
+    "ra_deg": 226.00583,
+    "dec_deg": -33.8486,
+    "err_ra_cosdec_arcsec": 0.1,
+    "err_dec_arcsec": 0.03,
+    "err_long_axis_arcsec": 0.1,
+    "err_short_axis_arcsec": 0.03,
+    "layup_minus_splits_arcsec": 0.0
    }
   }
  }
