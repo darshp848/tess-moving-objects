@@ -3,6 +3,11 @@ import json, glob, numpy as np, decam as dc
 from astropy.table import Table
 from scipy.ndimage import maximum_filter
 ps = json.load(open('othernights_pred.json'))
+REG = {k.split()[1]: v for k, v in json.load(open('regcheck.json')).items() if k.startswith('night')}   # absolute offset of the target frame against the DR10 coadd (arcsec, grid x, dec)
+from scipy.signal import fftconvolve
+def reloff(a, b, hw=25):
+    c0 = dc.N // 2; A = np.clip(a[c0 - 250:c0 + 250, c0 - 250:c0 + 250], 0, 20); B = np.clip(b[c0 - 250:c0 + 250, c0 - 250:c0 + 250], 0, 20)
+    cc = fftconvolve(A, B[::-1, ::-1], mode='same'); k = cc[250 - hw:250 + hw + 1, 250 - hw:250 + hw + 1]; j = np.unravel_index(np.argmax(k), k.shape); return (j[1] - hw), (j[0] - hw)
 BR = dict(g=21.5, r=20.9, i=20.7, z=20.6); FA = dict(g=0.30, r=0.49, i=0.49, z=0.49); RD0 = 17.12 * 16.17
 places = [l.split() for l in open(dc.DD + 'other_tiles.txt')]
 out = []
@@ -18,6 +23,7 @@ for h in ps:
     f, var, good = dc.prep(img, wt, meta); n, d = dc.mf(f, var, good, meta['fwhm'] / 2.355)
     ok = d > 0.5 * np.median(d[d > 0]); ft = n / np.maximum(d, 1e-30); et = 1 / np.sqrt(np.maximum(d, 1e-30))
     # references: other epochs
+    dropped = []
     def refstack(sameband):
         num = 0; den = 0; k = 0
         for r in t:
@@ -25,7 +31,10 @@ for h in ps:
             if sameband and str(r['filter']).strip() != band: continue
             im2, w2, m2 = dc.load_exposure(int(r['expnum']), str(r['ccdname']).strip(), ra0=ra0, de0=de0, dirs=dirs)
             if m2 is None: continue
-            f2, v2, g2 = dc.prep(im2, w2, m2); n2, d2 = dc.mf(f2, v2, g2, m2['fwhm'] / 2.355); num = num + n2; den = den + d2; k += 1
+            f2, v2, g2 = dc.prep(im2, w2, m2); n2, d2 = dc.mf(f2, v2, g2, m2['fwhm'] / 2.355)
+            ox, oy = reloff(np.where(ok, ft, 0), np.where(d2 > 0, n2 / np.maximum(d2, 1e-30), 0))
+            if abs(ox) > 1 or abs(oy) > 1: dropped.append(int(r['expnum'])); continue
+            num = num + n2; den = den + d2; k += 1
         return (num, den, k)
     num, den, nref = refstack(True); same = True
     if nref == 0: num, den, nref = refstack(False); same = False
@@ -35,7 +44,8 @@ for h in ps:
     Fb = 10 ** (-0.4 * (BR[band] - 22.5)) * scale; Ff = FA[band] * scale
     def region(key, lim, pad):
         C = np.array(h[key]['cov']) + pad ** 2 * np.eye(2); Ci = np.linalg.inv(C)
-        dx = dc.XI - (h[key]['ra'] - ra0) * np.cos(np.radians(de0)) * 3600; dy = dc.ETA - (h[key]['dec'] - de0) * 3600
+        rg = REG.get(str(h['expnum']), [0, 0, 0])   # features of this frame sit at (grid x + rg[0], dec + rg[1]) against the true sky
+        dx = dc.XI - (h[key]['ra'] - ra0) * np.cos(np.radians(de0)) * 3600 + rg[0]; dy = dc.ETA - (h[key]['dec'] - de0) * 3600 - rg[1]
         return (Ci[0, 0] * dx * dx + 2 * Ci[0, 1] * dx * dy + Ci[1, 1] * dy * dy) <= lim
     # (A) bright
     regA = region('two', 13.8, 3.0)
@@ -57,7 +67,7 @@ for h in ps:
         if ok[yy, xx].mean() < 0.9 or np.hypot(vy[k] - ys.mean(), vx[k] - xs.mean()) * dc.PIX < 15: continue
         nullv.append(zmap[yy, xx].max())
     nullv = np.array(nullv); p = float((nullv >= zt).mean()) if len(nullv) else None
-    rec = dict(expnum=h['expnum'], band=band, mjd=h['mjd'], exptime=h['exptime'], fwhm=meta['fwhm'], depth5=float(22.5 - 2.5 * np.log10(5 * np.median(et[ok]))), n_ref=nref, ref_same_band=same, bright_expected=float(Fb), bright_expected_sn=float(Fb / np.median(et[ok])), A_cover=cover, A_ref_cover=refcover, A_blind=blind, A_candidates=lst, A_static_bright=int(static_bright.sum()),
+    rec = dict(reg_offset=REG.get(str(h['expnum'])), refs_left_out=sorted(set(dropped)), expnum=h['expnum'], band=band, mjd=h['mjd'], exptime=h['exptime'], fwhm=meta['fwhm'], depth5=float(22.5 - 2.5 * np.log10(5 * np.median(et[ok]))), n_ref=nref, ref_same_band=same, bright_expected=float(Fb), bright_expected_sn=float(Fb / np.median(et[ok])), A_cover=cover, A_ref_cover=refcover, A_blind=blind, A_candidates=lst, A_static_bright=int(static_bright.sum()),
                faint_expected=float(Ff), faint_expected_sn=float(Ff / np.median(et[ok])), B_z=zt, B_flux=float(ft[yb, xb]), B_err=float(et[yb, xb]), B_ref=float(fr[yb, xb]), B_xi=float(dc.XI[yb, xb]), B_eta=float(dc.ETA[yb, xb]), B_p=p, B_n_null=int(len(nullv)), B_region_px=int(regB.sum()), spread=float(sp))
     out.append(rec); print(json.dumps(rec), flush=True)
-    json.dump(out, open('step5_othernights.json', 'w'), indent=1)
+    json.dump(out, open('step5_othernights_fixed.json', 'w'), indent=1)

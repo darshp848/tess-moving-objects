@@ -1,0 +1,31 @@
+reference 737034 g offset px 0 -3 LEFT OUT
+reference 737035 r offset px 0 -14 LEFT OUT
+reference 737037 z offset px 0 -14 LEFT OUT
+reference 737083 g offset px 0 0 kept
+reference 737084 r offset px 0 0 kept
+reference 737086 z offset px 0 -14 LEFT OUT
+reference 737285 g offset px 0 0 kept
+reference 737286 r offset px 0 0 kept
+reference 737288 z offset px 0 -14 LEFT OUT
+reference 741226 g offset px 0 -14 LEFT OUT
+reference 741227 r offset px 0 -14 LEFT OUT
+reference 741229 z offset px 0 -4 LEFT OUT
+reference 741746 g offset px 0 -14 LEFT OUT
+reference 741747 r offset px 0 -5 LEFT OUT
+reference 741749 z offset px 0 -5 LEFT OUT
+reference 742219 g offset px 0 0 kept
+reference 742220 r offset px 0 0 kept
+reference 742222 z offset px 0 0 kept
+reference 742751 g offset px 0 0 kept
+reference 742752 r offset px 0 0 kept
+reference 742754 z offset px 0 0 kept
+reference frames kept 10 {'z': 2, 'r': 4, 'g': 4}
+share of grid with zero weight near bright static sources 0.04169609761683283
+TARGET: largest three-band m in the region for the predicted vector (4.684942722320557, -48.994, -7.86) | per band z at that place [4.684942722320557, 8.135852813720703, 4.981977462768555] | direct look place was xi -49.3 eta -8.1
+m at the direct-look place 4.684942722320557 | local peaks in the region above it: 0 | top five peaks in the region [1.6643703 1.7016946 1.8038391 2.1419985 4.6849427]
+wrong vectors at speed factor 1.0 done; null boxes 87 largest 10.846787452697754
+wrong vectors at speed factor 0.5 done; null boxes 175 largest 17.045896530151367
+wrong vectors at speed factor 2.0 done; null boxes 261 largest 17.045896530151367
+null boxes 261 share reaching the target 0.08045977011494253 top null values [ 8.55467319  8.58689308  9.12553883 10.84678745 11.41946983 15.31268978
+ 15.8636446  17.04589653]
+{"target": {"m": 4.684942722320557, "xi": -48.994, "eta": -7.86, "u": 49.614469500889314, "v": -0.7720441343111952, "ra": 218.24360000120674, "dec": -29.086501476385088, "mjd": 58261.20874158334, "z_bands": [4.684942722320557, 8.135852813720703, 4.981977462768555]}, "look_place_m": 4.684942722320557, "n_null": 261, "p": 0.08045977011494253, "p_floor": 0.003816793893129771, "chance_after_9": 0.5299580607566354, "null_top": [8.554673194885254, 8.586893081665039, 9.12553882598877, 10.846787452697754, 11.419469833374023, 15.312689781188965, 15.86364459991455, 17.045896530151367]}
