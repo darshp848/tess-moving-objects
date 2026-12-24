@@ -99,7 +99,7 @@ def one_tile(F, x0, y0, sign, par, T, ng, top):
     for k in o:
         p = par[idx[yy[k], xx[k]]]; c, s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
         dl = float(np.exp(c[4])); va, vb = c[2] * dl / pxr, c[3] * dl / pxr; q = sign * T.path(dl, va, vb) + c[:2]; v = geom.linear(F.t, q, F.tref)
-        hits.append(dict(x=float(c[0]), y=float(c[1]), vx=float(v[0]), vy=float(v[1]), delta=dl, va=float(va), vb=float(vb),
+        hits.append(dict(rank=len(hits), x=float(c[0]), y=float(c[1]), vx=float(v[0]), vy=float(v[1]), delta=dl, va=float(va), vb=float(vb),
                          z0=float(Z[yy[k], xx[k]]), z=(s - m) / sd, d=float(b.sum()), seg=[round(float(u / np.sqrt(max(w, 1e-3)) / sd), 2) for u, w in zip(a, b)],
                          segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
     hits.sort(key=lambda h: -h['z'])
@@ -118,7 +118,7 @@ def job(a):
     return f'{x0}_{y0}', {s: one_tile(F, x0, y0, s, par, T, ng, top) for s in signs}
 
 
-def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=60, out=None, procs=4):
+def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=100, out=None, procs=4):
     """Resumable: finished tiles are kept in the peaks files."""
     from multiprocessing import get_context
     from concurrent.futures import ProcessPoolExecutor, as_completed
