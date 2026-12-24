@@ -13,7 +13,8 @@ c,r,t,dc,dr=q.track
 def plane(col,row): return S.g.all_world2pix(S.w.all_pix2world([[col,row]],0),0)[0]
 half=(S.T[-1]-S.T[0])/2; p0=plane(c,r); p=plane(c+dc,r+dr); vel=p-p0; mid=p0+vel*(S.tm-t)
 FLIP=1
-for FLIP in (1,-1):   # a track that no prograde orbit fits is a reversed control track: use the shapes of the opposite motion
+for S.FAC,FLIP in ((1.,1),(1.25,1),(1.,-1),(1.25,-1)):   # circular speed first, then 1.25 times that (near-parabolic)
+   #   a track that no prograde orbit fits is a reversed control track: use the shapes of the opposite motion
     U,dist,sh=S.trials(*mid,max(.3,np.hypot(*vel)-q.drate*1.5),np.hypot(*vel)+q.drate*1.5,.04)
     k=np.hypot(*(U-FLIP*vel).T)<=q.drate; U,dist,sh=U[k],dist[k],FLIP*sh[k]
     if len(U)>=20: break

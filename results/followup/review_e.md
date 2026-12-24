@@ -43,7 +43,7 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 
 **(b) Unused image: PASS, narrowly.** DECam c4d_240627_082155 z, 90 s (viewer ls-dr11, decam-1306330-N25). Predicted 306.87878 -37.84293, error 0.14 x 0.09 arcsec. Found: a star-like source (width 0.99 of the stars) 0.13 arcsec from the place, at 306.87881 -37.84296.
 - S/N 6.0 with the noise from a box of 240 pixels (my standard measure, used for all positions below). With a box of 66 pixels the S/N is 4.75, under the limit of 5. The place is 24 pixels from the CCD edge.
-- z 21.83 with the header zero point (expected 21.5 to 22.0). Depth by my measure: z 21.95 at 5 sigma, just short of the 22.0 I asked for.
+- z 21.83 with the header zero point (expected 21.5 to 22.0). Header zero points proved wrong by 0.5 mag in g, so this value is rough. Depth by my measure: z 21.95 at 5 sigma, just short of the 22.0 I asked for.
 - Same place on four images of other nights: S/N 2.2 (z, shallow), 0.9 (r), 1.6 (r), -1.1 (g). A red fixed star could hide from the r and g images, and the other z image reaches only 20.9. A chance source of this brightness within 0.6 arcsec is unlikely (about 0.003 for 10 sources per square arcminute).
 - The arc is now 6.0 years, nine images on eight nights.
 
@@ -54,7 +54,7 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 **Corrections needed**
 1. "No list checked below holds this object": add Han's Candidate-1 (table above). "Not checked: TESS TNO-7" is the wrong row to worry about.
 2. "Not tried: DECam ... 2024": the 2024-06-27 z image is in the viewer and passes.
-3. Magnitudes are not secure. With the header zero points I get g 21.50 and 21.60 (record 22.04, 22.06) and z 22.26 in 2022 (record 21.77). I did not calibrate on stars, so I cannot say which is right. "g - r 0.46", V and H depend on it.
+3. Magnitudes: agreed. With zero points from Gaia DR3 stars (36 to 97 per image) I get g 22.13 and 22.12 (record 22.04, 22.06) and r 21.66 in 2023 (record: not measured). The header zero points are wrong by 0.5 to 0.6 mag in g and must not be used. I could not calibrate z this way, so my z values (2022, 2024) are not reliable.
 4. My positions are on average 0.06 arcsec south of the record's. The orbit does not change.
 5. Sector 67 camera 1 CCD 3 also holds the object (x 1337, y 1865). Worth saying under "Next".
 
@@ -100,7 +100,7 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 **Corrections needed**
 1. Status: "linked candidate" fits the evidence better than "confirmed from the ground". The letter of `FOLLOWUP.md` is met (three nights passed a rule written first). But no unused image has been tested, and the fit has no freedom left to fail.
 2. Add: probably Candidate-3 of Han et al. 2026 (i, r and all three CCDs agree). "By elements nothing close" is wrong for that table. If it is the same object, Han's three later sectors support the fast, eccentric orbit.
-3. Brightness and colour are not secure: with header zero points I get g 22.57 and 22.45 (record 23.06 twice) and r 22.28 (record 22.15). That would make g - r about 0.2 to 0.3, at the lower limit of the rule (0.3), not 0.9. Han gives V 21.9; the record V 22.6. I did not calibrate on stars.
+3. Brightness: the record's DECam values are right. With zero points from Gaia DR3 stars (about 200 per image) I get g 23.13 and 23.13 (record 23.06 twice) and r 22.14 (record 22.15), so g - r is 1.0. That is red but inside the rule (0.3 to 1.2). Han gives V 21.9 for Candidate-3; the record's V 22.6 is 0.7 mag fainter. This gap is open and is the main doubt about the identity.
 4. "2019-10-05 i: not usable": say that a third of the ellipse was on the chip and held only a fixed source.
 5. The June 7 prediction error is 2.0 x 1.3 arcsec in my fit, not 1.3.
 
@@ -141,7 +141,7 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 
 ## Errors and limits of my own work
 - CPU time was short (survey running, nice 15), so several checks are thin. For a few minutes more than one of my processes ran at once (downloads and one compute job).
-- My DECam magnitudes use the header zero point. They differ from the record's by up to 0.5 mag in g and z. Not resolved.
+- My first DECam magnitudes used the header zero point and were wrong by 0.5 mag in g. With Gaia stars (`calib.py`; colour polynomials written from memory) g and r agree with the record to 0.1 mag. z is not calibrated.
 - S/N depends on the noise box: the 2024 pass for claim 1 is 6.0 or 4.75.
 - The ZTF quality check was added after the first run (see claim 4).
 - The CCD places in later sectors use the repository's `search/known.py` for the TESS pointing. The orbits are mine.

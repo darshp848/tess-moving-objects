@@ -29,6 +29,7 @@ def unit(x,y):
     s=np.radians(g.pixel_scale_matrix@np.array([x-1123.5,y-1123.5])); v=cv+s[0]*ev+s[1]*nv; return v/np.linalg.norm(v)
 tt=T-tm
 def rate(z): return np.polyfit(tt,z,1)[0]
+FAC=1.   # own speed / circular speed that fixes the distance of each trial
 def trials(x,y,rmin,rmax,dv):
     """shift tables [nv,nt] for a tile centred at plane pixel x,y"""
     n=unit(x,y); l=np.cross(pole,n); l/=np.linalg.norm(l); b=np.cross(n,l)
@@ -39,7 +40,7 @@ def trials(x,y,rmin,rmax,dv):
         J=np.stack([rate(pix(n*dist+np.outer(tt,q)*1e-3))/1e-3 for q in (l,b)],1); tab.append((dist,K/np.sqrt(rr),base,J))
     h=np.arange(-rmax-dv,rmax+2*dv,dv); u,v=np.meshgrid(h,h); s=np.hypot(u,v); q=(s>=rmin)&(s<=rmax); U=np.c_[u[q],v[q]]
     own=np.array([(np.linalg.inv(J)@(U-base).T).T/vc for _,vc,base,J in tab])   # [nd,nU,2] own transverse speed / circular
-    f=np.hypot(own[...,0],own[...,1])-1; keep=[]
+    f=np.hypot(own[...,0],own[...,1])-FAC; keep=[]
     for i in range(len(U)):
         c=np.where((f[:-1,i]*f[1:,i]<0)&(own[:-1,i,0]>.3))[0]   # prograde, inclination below about 72 deg
         for j in c[:2]: keep.append((i,ds[j]+(ds[j+1]-ds[j])*f[j,i]/(f[j,i]-f[j+1,i]),*own[j,i],tab[j][1]))

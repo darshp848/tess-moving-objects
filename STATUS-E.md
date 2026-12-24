@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 15:25 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 15:34 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -34,6 +34,7 @@ Updated 15:25 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S11 1-4 and S37 1-2: one near-parabolic backward orbit fits both (q 16.7 au, i 151 deg): linked candidate. The lead is following it as well.
 - S13 1-1: 2025 LK15 found blind at z 16.9 (probably TESS TNO-7 of Han et al.).
 - Group 2 is finished by the C and E pair; E is in group 3, last to first.
+- S6 1-2 (crowded): slow z 11.6 at (548, 1259) and fast z 8.5 at (203, 1339) look point-like and steady; ZTF follow-up started 15:40 UTC. This field also has three reversed slow peaks over 7.5 (the first gets most of its S/N from a few bins at the end), so its weaker forward peaks deserve little weight.
 
 
 ## Fields
@@ -102,8 +103,8 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0037_1_2 | fast | 375.5 | 1525.5 | 2319.94 | -12.22 | -0.99 | 17.8 | 23.4 | nothing | not run |
 | 0037_1_2 | fast | 610.1 | 1333.2 | 2319.94 | -16.39 | -5.01 | 9.0 | 7.8 | nothing | not run |
 | 0037_1_2 | fast | 1393.3 | 1916.7 | 2319.94 | -17.01 | -1.92 | 4.1 | 7.6 | nothing | not run |
-| 0006_1_2 | fast | 203.4 | 1338.8 | 1479.17 | -14.47 | 0.35 | 6.5 | 8.5 | not run | not run |
-| 0006_1_2 | fast | 769.6 | 1978.1 | 1479.17 | -17.17 | 5.47 | 9.4 | 7.8 | not run | not run |
-| 0006_1_2 | fast | 1866.7 | 912.4 | 1479.17 | -9.44 | 1.45 | 22.0 | 8.0 | not run | not run |
-| 0006_1_2 | slow | 548.0 | 1259.1 | 1479.16 | -3.69 | 0.33 | 49.5 | 11.6 | not run | not run |
-| 0006_1_2 | slow | 1123.2 | 1110.9 | 1479.16 | -3.10 | -0.01 | 55.6 | 8.2 | not run | not run |
+| 0006_1_2 | fast | 203.4 | 1338.8 | 1479.17 | -14.47 | 0.35 | 6.5 | 8.5 | nothing | not run |
+| 0006_1_2 | fast | 769.6 | 1978.1 | 1479.17 | -17.17 | 5.47 | 9.4 | 7.8 | nothing | not run |
+| 0006_1_2 | fast | 1866.7 | 912.4 | 1479.17 | -9.44 | 1.45 | 22.0 | 8.0 | nothing | not run |
+| 0006_1_2 | slow | 548.0 | 1259.1 | 1479.16 | -3.69 | 0.33 | 49.5 | 11.6 | WEAK 2006 SL371, WEAK 2026 AP33, REPORTED GCT0156 | not run |
+| 0006_1_2 | slow | 1123.2 | 1110.9 | 1479.16 | -3.10 | -0.01 | 55.6 | 8.2 | WEAK C/2007 X3 (SOHO) | not run |
