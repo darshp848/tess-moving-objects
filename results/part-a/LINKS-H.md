@@ -99,6 +99,7 @@ An AI agent that had no part in this work tried to break it: `LINKS-H-REVIEW.md`
 |---|---|---|---|---|
 | S13 1-2 slow (73, 1988), pair 2 | 11.7 | 7.9 (8.4) | 3.5 | yes |
 | S27 1-1 slow (120, 2026), pair 2 | 7.7 | 5.4 (6.2) | 3.0 | **no**, just under the limit |
+| S10 1-1 fast (630, 773), pair 1 (19:22 UTC) | 8.2 | 8.5 (8.2) | 3.0 | yes |
 | S27 1-1 slow (1582, 2040), single peak | 11.0 | 7.3 (8.6) | 3.0 | yes |
 | S27 1-1 fast (55, 1006) and (1305, 1027), called residue here | 8.6, 7.5 | 1.8, 4.2 | 2.3, 2.7 | no |
 | Known (328884) 2010 LJ109 in S13 and S27 | 13.2, 9.1 | 8.8, 6.5 | 1.9, 2.0 | yes |
@@ -106,4 +107,4 @@ An AI agent that had no part in this work tried to break it: `LINKS-H-REVIEW.md`
 
 The one reversed peak that passes (S27 1-1 slow, 1923, 1116) lies in very rough surroundings: its local S/N is only 4.9. So "supported" is not proof, and the local value should be read with it.
 
-E's code gives lower S/N than the main search in general (8.8 for 13.2, 7.9 for 11.7), so 5.4 for a z of 7.7 is about what a real source would give. But the rule was fixed, and by it the S27 peak is **not supported**. What holds it is its place: 0.5 px from where S13 and S67 put it. S67 was not repeated with E's code.
+E's code gives lower S/N than the main search in general (8.8 for 13.2, 7.9 for 11.7), so 5.4 for a z of 7.7 is about what a real source would give. But the rule was fixed, and by it the S27 peak is **not supported**. What holds it is its place: 0.5 px from where S13 and S67 put it. S67 1-4, S37 1-1 and the other peaks of S10 1-1 were not repeated with E's code here.

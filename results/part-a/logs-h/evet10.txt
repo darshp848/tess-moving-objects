@@ -1,0 +1,3 @@
+19:12 start 10 1 1
+fast fwd {'x': 1891.6, 'y': 269.2, 'vx': -13.77, 'vy': -2.6, 'z': 13.14, 'known': ['(315898) 2008 QD4'], 'e_sn': 12.78, 'e_local': 8.19, 'quarters_raw': [5.71, 9.71, 7.72, 9.66], 'opposite': 3.15, 'supported': True}
+fast fwd {'x': 630.0, 'y': 773.1, 'vx': -6.19, 'vy': 0.27, 'z': 8.2, 'known': [], 'e_sn': 8.46, 'e_local': 8.23, 'quarters_raw': [4.69, 5.72, 3.25, 8.3], 'opposite': 2.98, 'supported': True}
