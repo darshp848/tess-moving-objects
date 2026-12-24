@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:09 UTC, 24 Dec 2026.
+Updated 16:17 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -49,6 +49,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0039_1_1 | 41/38, 4/3, **0/0** | none | 19 | 21/12, 10/3, **3/2** | 2011 HP83 V 20.8 z 6.6; 2011 HO60 V 21.9 z 7.3 | 13 |
 | 0039_1_2 | 34/58, 6/3, **0/0** | none | 20 | 17/12, 5/2, **2/0** | 2026 ED138 V 19.6 z 32.2; 2026 GS28 V 21.6 not found; 2026 HA23 V 21.8 not found | 15 |
 | 0031_1_2 | 64/33, 14/4, **3/1** | C/2020 S4 (PANSTARRS) V 20.4 not found; (418993) 2009 MS9 V 22.3 z 12.4 | 41 | 10/5, 6/2, **6/2** | (120348) 2004 TY364 V 20.3 z 48.2; 2017 OG69 V 21.8 z 9.7; (472262) 2014 QN441 V 22.0 z 14.0; (437360) 2013 TV158 V 22.1 z 11.4 | 34 |
+| 0047_1_2 | not done | | | not done | | |
 
 Total fast, 11 fields, forward/reversed: z 6.5 417/345, z 7.0 68/35, z 7.5 19/2.
 
