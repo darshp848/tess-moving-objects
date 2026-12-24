@@ -1,0 +1,41 @@
+field,range,x,y,weight,state
+s0023_1_2,slow,729.4,253.2,0,peak 3 of the lead: confirmed from the ground
+s0019_1_4,slow,71.9,1900.3,0,peak 4 of the lead: confirmed from the ground
+s0073_1_3,slow,1917.7,1536.9,0,peak 4 of the lead: confirmed from the ground
+s0020_1_4,fast,2037.6,731.5,0,residue beside (87) Sylvia (worker E)
+s0020_1_4,fast,1546.8,200.2,0,residue beside (363) Padua (worker E)
+s0009_1_4,fast,699.8,810.0,0,smeared star residue (lead)
+s0020_1_3,fast,1141.8,1127.4,0,star residue (worker D)
+s0006_1_3,slow,101.5,665.3,0,reported by others: SkyDex DP2-U001 (worker D)
+s0007_1_3,slow,921.4,1774.2,0,known: 2026 ES136 (session F)
+s0007_1_3,fast,1910.4,1125.2,0,known: 2026 EH139 (session F)
+s0013_1_3,slow,868.5,1928.2,0,"seen from the ground (session G); second sector S27 1-4 found"
+s0013_1_3,slow,994.7,1995.3,0,"known: TESS TNO-9"
+s0027_1_4,slow,740.1,1969.5,0,"same object as S13 1-3 slow (868.5, 1928.2)"
+s0027_1_4,slow,819.6,1979.6,0,"known: TESS TNO-9"
+s0013_1_3,fast,954.2,1281.8,0,known: 2025 NP607 (worker E)
+s0003_1_3,fast,315.1,432.0,0.05,not seen in deep ground images (worker C)
+s0002_1_3,slow,1622.7,1511.5,0.05,not seen in ZTF (worker B)
+s0002_1_3,fast,1545.4,1356.0,0.2,"S43 and S44 on one orbit (lead)"
+s0011_1_4,fast,973.4,1831.6,0,"linked with S37 1-2; third sector S100 1-2 running"
+s0003_1_3,slow,373.7,1776.3,0,known: 2026 XB1 = GCT0204 (worker C)
+s0002_1_3,fast,1826.3,156.5,0.2,near comet P/2012 B1 (worker B)
+s0007_1_4,slow,335.8,1813.4,0,"known: TESS TNO-8 (session F)"
+s0019_1_2,fast,848.3,803.2,0.3,"peak 2: three TESS sectors (methods session); follow-up by the lead"
+s0030_1_3,fast,793.7,1341.5,0,"known: GCT0088 (worker C)"
+s0020_1_1,slow,331.0,364.0,0,"known: P9c0002"
+s0020_1_1,slow,534.1,725.0,0,"known, very probably: TESS TNO-3"
+s0047_1_1,slow,830.6,576.2,0,"known: P9c0002"
+s0047_1_1,slow,1179.9,886.4,0,"known, very probably: TESS TNO-3"
+s0047_1_1,slow,1704.9,1823.1,0,"linked with S20 1-1; no third CCD holds it"
+s0037_1_2,fast,375.0,1525.5,0,"linked with S11 1-4; third sector S100 1-2 running"
+s0007_1_4,slow,783.8,1741.8,0,"confirmed from the ground (lead)"
+s0034_1_4,slow,1667.0,1962.4,0,"confirmed from the ground (lead)"
+s0006_1_4,fast,959.9,1071.9,0,"confirmed from the ground (lead)"
+s0017_1_3,slow,955.9,1606.6,0,"confirmed from the ground (lead)"
+s0043_1_2,slow,1753.3,329.0,0,"confirmed from the ground (lead)"
+s0043_1_2,fast,1753.3,329.0,0,"confirmed from the ground (lead)"
+s0007_1_3,slow,1666.0,1976.8,0,"confirmed from the ground (lead)"
+s0011_1_3,fast,220.1,582.0,0,"known: 2025 MT437 (worker E)"
+s0039_1_4,fast,1292.0,144.1,0,"known: 2025 MT437 (worker E)"
+s0034_1_4,slow,1145.0,1994.0,0,"known: TESS TNO-8 (same orbit as S7 1-4 (336, 1813))"

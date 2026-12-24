@@ -1,0 +1,96 @@
+"""Slow range with grid floor 5.0, one field or one strip, with planted objects of the expected brightness.
+
+  python -m refloor.run load NAME            # loads what refloor/jobs.json says for NAME
+  python -m refloor.run search NAME          # clean, blind search forward and reversed, then plants, then the result file
+
+One search at floor 5.0 gives both lists: a list at floor 6.0 is made of the same hits whose grid value z0 is 6.0 or more
+(refinement of one grid peak does not depend on the others). Cuts, removal of duplicates and local scaling run for each list on its own.
+"""
+import json, sys, time, shutil, numpy as np
+from pathlib import Path
+from search import stack, clean, report, geom, inject, prf, load, cuts
+from methods import strip
+ROOT = Path(__file__).resolve().parent.parent; OUT = ROOT / 'results' / 'part-refloor'; J = json.load(open(ROOT / 'refloor' / 'jobs.json')); MODE = 'slow'
+PLANTS = 64          # per row of eight tiles
+
+
+def where(n): return ROOT / 'data' / ('rf_' + n)
+
+
+def do_load(n):
+    j = J[n]; d = where(n)
+    if (d / 'meta.json').exists(): return
+    if j.get('rows'): strip.main(*j['field'], *j['rows'], str(d))
+    else: q = load.main(*j['field']); Path(q).rename(d)
+
+
+def tiles(d, n):
+    m = json.load(open(d / 'meta.json')); a, b = m.get('blocks', [0, 2048]); return [(x, y) for y in range(-(-a // 256) * 256, b // 256 * 256, 256) for x in range(0, 2048, 256)]
+
+
+def do_clean(d, tag='', src='cube.npy'):
+    m = json.load(open(d / 'meta.json')); m.setdefault('blocks', [0, 2048]); bins = clean.groups(m, clean.CFG[MODE]['hours']); T = len(bins); b = m['bins']
+    from concurrent.futures import ProcessPoolExecutor
+    for q in 'ND': np.lib.format.open_memmap(d / f'{q}_{MODE}{tag}.npy', mode='w+', dtype='i1', shape=(T, 2048, 2048))
+    np.lib.format.open_memmap(d / f'norm_{MODE}{tag}.npy', mode='w+', dtype='f4', shape=(16, 16)); prf.raw(m['sector'], m['cam'], m['ccd']); clean.asteroids(m)
+    json.dump([float(np.mean([b[i]['btjd'] for i in g])) for g in bins], open(d / f't_{MODE}.json', 'w'))
+    with ProcessPoolExecutor(4) as p: list(p.map(clean.work, [(str(d), y, MODE, tag, bins, src) for y in range(*m['blocks'], 128)]))
+
+
+def lists(F, P, sign, floor, known=True):
+    P = {k: dict(v, hits=[h for h in v['hits'] if h['z0'] >= floor]) for k, v in P.items()}; H = report.localise(F, report.dedupe(F, P, sign, 6.0), sign); m = F.meta
+    if known and sign > 0:
+        from search.known import match
+        for h in H: h['known'] = [dict(name=q['name'], V=q['V'], sep=round(float(q.get('sep_px', -1)), 1)) for q in match(m['sector'], m['cam'], m['ccd'], F.tref, h['x'], h['y'], h['vx'], h['vy'])][:2]
+    return H
+
+
+def plant(d, spec, rows, seed=11):
+    """Adds objects with the distance, velocity (within 0.6 px/day) and brightness of the prediction to the cube, before star subtraction."""
+    meta = json.load(open(d / 'meta.json')); w = load.get_wcs(meta); b = meta['bins']; t = np.array([q['btjd'] for q in b]); tref = (t[0] + t[-1]) / 2; obs = geom.observer(t); sub = (np.arange(3) - 1) / 3 * meta['hours'] / 24; ts = (t[:, None] + sub).ravel(); Rs = obs(ts); r = np.random.default_rng(seed)
+    C = np.lib.format.open_memmap(d / 'cube.npy', mode='r+'); add = {}; out = []; n = PLANTS * len(rows); tries = 0
+    while len(out) < n and tries < 40 * n:
+        tries += 1; s = spec[len(out) % len(spec)]; y0 = rows[len(out) % len(rows)]; x, y = r.uniform(8, 2039), r.uniform(max(8, y0 + 2), min(2039, y0 + 254)); T = geom.Tile(w, x, y, t, obs, tref); dl = s['delta'] * np.exp(r.normal(0, .08)); e = 1e-3
+        rh = np.linalg.norm(T.R0 + dl * T.n); vm = np.sqrt(2 * geom.GM / rh); v = lambda a, c: geom.linear(ts, T.path(dl, a, c, ts, R=Rs), tref); v0 = v(0., 0.); A = np.c_[v(e, 0.) - v0, v(0., e) - v0] / e
+        goal = np.array(s['v']) + r.uniform(-.6, .6, 2); va, vb = np.linalg.solve(A, goal - v0)
+        if va * va + vb * vb > .95 * vm**2 or not geom.REPORT[MODE][0] - .1 < np.hypot(*goal) < 6.3: continue
+        P = T.path(dl, va, vb, ts, vr=r.normal(0, .15 * vm), R=Rs) + [x, y]; sp = geom.linear(ts, P, tref); V = s['V']; fl = 10 ** (-.4 * (V - inject.VT - inject.ZP)); K0 = prf.model(meta['sector'], meta['cam'], meta['ccd'], x, y); X = P.reshape(len(t), 3, 2); c = np.rint(X[:, 1]).astype(int); K = np.zeros((len(t), 11, 11)); on = 0
+        for k in range(3): K += prf.stamp(K0, X[:, k, 0] - c[:, 0], X[:, k, 1] - c[:, 1]) / 3
+        for i in range(len(t)):
+            if 5 <= c[i, 0] < 2043 and 5 <= c[i, 1] < 2043: add.setdefault(b[i]['bin'], []).append((*c[i], (fl * K[i]).astype('f4'))); on += 1
+        out.append(dict(x=x, y=y, vx=float(sp[0]), vy=float(sp[1]), rate=float(np.hypot(*sp)), delta=float(dl), V=V, frac=on / len(t), who=s['who']))
+    for i, L in add.items():
+        z = np.array(C[i], 'f4')
+        for cx, cy, k in L: z[cy - 5:cy + 6, cx - 5:cx + 6] += k
+        C[i] = z
+    C.flush(); return out
+
+
+def inside(h, q):
+    m = q.get('margin', 15); sp = np.hypot(h['vx'], h['vy']); return q['x'][0] - m < h['x'] < q['x'][1] + m and q['y'][0] - m < h['y'] < q['y'][1] + m and q['speed'][0] - .5 < sp < q['speed'][1] + .5
+
+
+def main(n):
+    j = J[n]; d = where(n); t0 = time.time(); OUT.mkdir(parents=True, exist_ok=True); f = OUT / f'{n}.json'
+    if f.exists(): print('done', n); return
+    G = tiles(d, n)
+    if not (d / f't_{MODE}.json').exists(): do_clean(d)
+    P = stack.run(d, MODE, only=G); F = stack.Field(d, MODE); m = F.meta; res = dict(name=n, sector=m['sector'], cam=m['cam'], ccd=m['ccd'], mode=MODE, rows=m.get('blocks', [0, 2048]), tiles=len(G), frames=m['frames'], bins=len(F.t), tref=F.tref, threshold=cuts.THR, floor=stack.FLOORS[MODE], cap=stack.CAP, boxes=j['boxes'], lists={})
+    for fl in (6.0, 5.0):
+        L = {nm: lists(F, P[s], s, fl) for s, nm in ((1, 'fwd'), (-1, 'rev'))}
+        res['lists'][str(fl)] = dict(count={k: {str(t): int(sum(h['good'] and h['z'] >= t for h in H)) for t in (6.5, 7, 7.5, 8)} for k, H in L.items()}, peaks={k: [h for h in H if h['z'] >= 6.5] for k, H in L.items()})
+        for b in j['boxes']: b.setdefault('found', {})[str(fl)] = [dict((k, round(h[k], 2)) for k in ('x', 'y', 'vx', 'vy', 'delta', 'z', 'z0')) | dict(good=h['good'], known=[q['name'] for q in h['known']]) for h in L['fwd'] if h['z'] >= 6.0 and inside(h, b)]
+    json.dump(res, open(f, 'w'), default=float); print(n, 'real', round(time.time() - t0), 's', {k: v['count'] for k, v in res['lists'].items()}, flush=True)
+    for b in j['boxes']: print('  BOX', b['who'], b['found'], flush=True)
+    sp = [dict(who=b['who'], V=b['V'], v=b['v'], delta=b['delta']) for b in j['boxes'] if b.get('V')]
+    if sp:
+        rows = sorted({y for x, y in G}) if m.get('blocks') else sorted({int(np.clip(np.mean(b['y']), 0, 2047)) // 256 * 256 for b in j['boxes'] if b.get('V')}); I = plant(d, sp, rows); do_clean(d, '_p'); Q = stack.run(d, MODE, signs=(1,), only=[g for g in G if g[1] in rows], tag='_p'); FP = stack.Field(d, MODE, '_p'); res['plants'] = []
+        Z = {fl: inject.match(I, {'a': dict(hits=[h for h in lists(FP, Q[1], 1, fl, False) if h['good']])}, MODE, 0.) for fl in (6.0, 5.0)}; w = np.array([o['who'] for o in I]); fr = np.array([o['frac'] for o in I])
+        for s in sp:
+            k = (w == s['who']) & (fr > .6); res['plants'].append(dict(who=s['who'], V=round(s['V'], 2), n=int(k.sum()), **{f'found_{t}_floor{fl:g}': int((Z[fl][k] >= t).sum()) for fl in (6.0, 5.0) for t in (6.5, 7.5)}, z_quartiles=[round(float(q), 1) for q in np.percentile(Z[5.0][k], [25, 50, 75])])); print('  PLANTS', res['plants'][-1], flush=True)
+        res['plant_list'] = [dict((a, round(o[a], 2) if a != 'who' else o[a]) for a in o) | dict(z6=round(float(a6), 2), z5=round(float(a5), 2)) for o, a6, a5 in zip(I, Z[6.0], Z[5.0])]
+    res['seconds'] = round(time.time() - t0); json.dump(res, open(f, 'w'), default=float); print('FINISHED', n, res['seconds'], 's', time.strftime('%H:%M:%S', time.gmtime()), flush=True)
+    if 'keep' not in sys.argv: shutil.rmtree(d)
+
+
+if __name__ == '__main__': (do_load if sys.argv[1] == 'load' else main)(sys.argv[2])

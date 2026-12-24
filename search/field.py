@@ -41,7 +41,7 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
     raw = {n: {str(t): int(sum(h['z'] >= t for h in H)) for t in (7, 7.5, 8)} for n, H in R.items()}
     truth = [dict(name=o['name'], V=o['V'], rate=o['rate_px_day'], r=o['r_au'], x=o['x'], y=o['y'], on_chip=o['on_chip'],
                   z=max([h['z'] for h in R['fwd'] if o['name'] in [q['name'] for q in h.get('known', [])]], default=None)) for o in K if o['V'] < 22.5 and stack.geom.RANGES[mode]['rate'][0] <= o['rate_px_day'] <= stack.geom.RANGES[mode]['rate'][1]]
-    m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
+    m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, floor=stack.FLOORS[mode], cap=stack.CAP, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
                            known_in_range=truth, tiles={n: len(json.load(open(d / f'peaks_{mode}_{n}.json'))) for n in ('fwd', 'rev')},
                            peaks={n: [{k: v for k, v in h.items()} for h in H if h['z'] >= 6.5] for n, H in R.items()})
     out.mkdir(parents=True, exist_ok=True); json.dump(res, open(f, 'w'), default=float)
