@@ -97,3 +97,24 @@ c4d_220702_084144 g RA 344.581716 Dec -27.891515 95% half axes 10.7 x 20.5 arcse
 c4d_160922_235552 r RA 309.608826 Dec -48.185319 95% half axes 4.6 x 28.5 arcsec PA 64
 c4d_150911_004233 r RA 304.156501 Dec -50.204920 95% half axes 7.7 x 46.2 arcsec PA 68
 c4d_140718_041043 r RA 301.030772 Dec -51.982565 95% half axes 15.1 x 67.4 arcsec PA 71
+
+Entry 24 December 2026, 17:22 UTC, a change of rule 2 after a look. Results so far: 9 November 2018 g passed (S/N 11.0, g 23.43, 0 of 200 shifted regions). 8 November 2018 r FAILS the rule as written:
+a star-like source of S/N 17.6, r 22.60 lies in the region at E -2.1 N 0.7 arcsec, but one image of another night (c4d_171010_021446 r) shows S/N 57 at that place. Seven images do not (1.4 at most). The pixels there are a cosmic-ray streak
+that the DECam pipeline flags (flag 5), and the i image taken 2 minutes earlier is empty. I had loaded the other-night images without their flags. NEW: an other-night image with a flag 1, 2, 3, 4, 5 or 8 within 2 pixels of the place does not count there.
+It applies to the real and the shifted regions of every image, and the counts for the rule as first written are given too. 8 November 2018 stays listed as failed under the first rule; it is not used for the next prediction, only as a check of the orbit.
+Refit with 9 November 2018 and places predicted before the next images were opened:
+TESS + 3 ground places; chi2 2.62 dof 12 prob 0.9977 {'r': '18.4240 +- 0.0011', 'a': '22.2107 +- 0.0069', 'e': '0.3310 +- 0.0002', 'q': '14.8580 +- 0.0040', 'i': '30.1298 +- 0.0016', 'node': '7.9090 +- 0.0055'}
+  TESS residuals in sigma [0.67, -0.46, -0.41, 0.4, -0.49, -0.1, 0.27, 0.06, 0.15, -0.04, -0.21, -1.04]
+  ground residuals E,N arcsec [('180915_045614', -0.04, 0.03), ('180915_045813', 0.02, -0.05), ('181109_004631', 0.02, 0.02)]
+c4d_181108_014019 r RA 320.199213 Dec -42.349294 95% half axes 1.0 x 1.0 arcsec PA 126
+c4d_181022_011515 z RA 320.163528 Dec -42.844463 95% half axes 1.0 x 1.0 arcsec PA 101
+c4d_171017_030900 g RA 314.810929 Dec -45.485794 95% half axes 2.3 x 4.9 arcsec PA 68
+c4d_171016_025115 r RA 314.818788 Dec -45.512409 95% half axes 2.3 x 4.9 arcsec PA 68
+c4d_171016_024917 i RA 314.818801 Dec -45.512445 95% half axes 2.3 x 4.9 arcsec PA 68
+c4d_170927_005316 r RA 315.189938 Dec -45.944598 95% half axes 2.4 x 5.2 arcsec PA 65
+c4d_170925_000239 r RA 315.253284 Dec -45.981978 95% half axes 2.4 x 5.2 arcsec PA 65
+c4d_160922_235552 r RA 309.610745 Dec -48.184700 95% half axes 4.5 x 11.2 arcsec PA 68
+c4d_150911_004233 r RA 304.159828 Dec -50.204274 95% half axes 6.5 x 18.3 arcsec PA 71
+c4d_201125_020500 i RA 330.380200 Dec -35.644757 95% half axes 4.8 x 6.4 arcsec PA 67
+c4d_211118_010444 z RA 334.968893 Dec -32.244850 95% half axes 7.2 x 8.1 arcsec PA 90
+c4d_220702_084144 g RA 344.582609 Dec -27.891390 95% half axes 8.9 x 10.4 arcsec PA 97
