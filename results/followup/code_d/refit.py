@@ -4,6 +4,7 @@ import sys, pickle, json
 sys.path.insert(0, '/home/user/tess-moving-objects/results/followup/code_d')
 import numpy as np
 from zs import D0, f, known, orbit
+f.SITE['bok'] = (-111.6004, 31.9629, 2071)
 
 
 def model(S):
@@ -14,7 +15,7 @@ def fit(S, obs, steps=3000, nw=64, seed=1, log=print, ztf=None, start=None):
     """obs: list of (mjd, site, ra, dec, error in arcsec)."""
     M = orbit.Model.__new__(orbit.Model); M.__dict__.update(S['frame']); chi = model(S); rng = np.random.default_rng(seed); lo, hi = min(o[0] for o in obs), max(o[0] for o in obs)
     def c2(p):
-        q = orbit.pack(S['frame'], p, np.zeros(len(p))); T0 = 2457000 + S['t0']; C = f.Cloud.__new__(f.Cloud); C.T0 = T0; C.O = orbit.Orbits(q['bary'], q['jd'], min(lo + 2400000.5, T0) - 3, max(hi + 2400000.5, T0) + 3, h=2.); r = [f.offsets(C.at(o[0], o[1]), o[2], o[3]) for o in obs]; return np.array([(a / o[4], b / o[4]) for (a, b), o in zip(r, obs)]).reshape(-1, len(p))
+        q = orbit.pack(S['frame'], p, np.zeros(len(p))); T0 = 2457000 + S['t0']; C = f.Cloud.__new__(f.Cloud); C.T0 = T0; C.O = orbit.Orbits(q['bary'], q['jd'], min(lo + 2400000.5, T0) - 3 - (hi - lo > 200) * 20, max(hi + 2400000.5, T0) + 3 + (hi - lo > 200) * 20, h=8. if hi - lo > 200 else 2.); r = [f.offsets(C.at(o[0], o[1]), o[2], o[3]) for o in obs]; return np.array([(a / o[4], b / o[4]) for (a, b), o in zip(r, obs)]).reshape(-1, len(p))
     def lp(p):
         X, V = M.state(p); r = np.linalg.norm(X, axis=1); ve = np.sqrt(2 * orbit.GM / r); ok = ((V * V).sum(1) < ve**2) & (p[:, 4] > 0) & (p[:, 4] < 5.7); out = np.full(len(p), -np.inf)
         if ok.any(): out[ok] = -.5 * chi(p[ok]) - .5 * (c2(p[ok])**2).sum(0) + 3 * (p[ok, 4] - np.log(ve[ok]))

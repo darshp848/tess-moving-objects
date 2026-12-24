@@ -1,6 +1,7 @@
 from check import *
 from pathlib import Path
-import requests
+import requests; from concurrent.futures import ThreadPoolExecutor as _TP
+f.ThreadPoolExecutor=lambda n:_TP(min(n,4))      # at most 4 requests at a time
 fitf,lo,hi,tag=sys.argv[1],float(sys.argv[2]),float(sys.argv[3]),sys.argv[4]; o,s=pickle.load(open(D+fitf,'rb')); C=cloud(s[:400],lo-10,hi+10); lf=Path(D+f'ztf5_{tag}.json')
 if not lf.exists(): L,bad=f.ztf_years(C,first=lo,last=hi); lf.write_text(json.dumps(L)); print('no answer for days',bad)
 L=[q for q in json.loads(lf.read_text()) if lo<=q['day']<=hi]; print('listed',len(L),'deep enough',sum(q['maglim']>20.3 for q in L),flush=True)
