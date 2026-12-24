@@ -9,7 +9,7 @@ Exposure lists: CADC SSOIS, which holds ZTF, Pan-STARRS1, DECam, SkyMapper,
 CFHT and others. Cutouts: IRSA (ZTF), MAST S3 (Pan-STARRS1 warps, HTTP Range),
 SkyMapper SIAP, NOIRLab Data Lab SIA (DECam). See README.md for tests and limits.
 """
-import argparse, concurrent.futures as cf, csv, gzip, io, json, math, os, re, sys, time, warnings
+import argparse, concurrent.futures as cf, csv, gzip, io, json, math, os, re, sys, threading, time, warnings
 import numpy as np, requests
 from astropy.coordinates import SkyCoord, get_body_barycentric_posvel, solar_system_ephemeris
 from astropy.io import fits
@@ -28,11 +28,15 @@ WANT = {'ZTF': 'ztf', 'Pan-STARRS1': 'ps1', 'CTIO-4m/DECam': 'decam', 'Skymapper
         'CFHT/MegaCam': 'cfht', 'Subaru/HSC': 'hsc'}
 
 
+_tl = threading.local()
+
+
 def get(url, params=None, timeout=60, tries=3, **k):
-    err = None
+    err, hd = None, {**UA, **k.pop('headers', {})}
+    if not hasattr(_tl, 's'): _tl.s = requests.Session()      # one kept-open connection per thread
     for i in range(tries):
         try:
-            r = requests.get(url, params=params, timeout=(15, timeout), headers={**UA, **k.pop('headers', {})}, **k)
+            r = _tl.s.get(url, params=params, timeout=(10, timeout), headers=hd, **k)
             if r.status_code < 500:
                 r.raise_for_status()
                 return r
@@ -40,7 +44,7 @@ def get(url, params=None, timeout=60, tries=3, **k):
         except requests.HTTPError:
             raise
         except requests.RequestException as e:
-            err = type(e).__name__
+            err = type(e).__name__; _tl.s = requests.Session()
         time.sleep(1.5 * (i + 1))
     raise RuntimeError(f'{url.split("?")[0]}: {err}')
 
