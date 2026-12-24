@@ -1,0 +1,7 @@
+{
+ "images": 79,
+ "sigma_true_psf_median": 1.5062401483843353,
+ "sigma_gauss_guess_median": 1.1516814261828476,
+ "ratio_median": 1.329231829798588,
+ "sigma_of_weighted_mean_profile": 1.5796324699678916
+}

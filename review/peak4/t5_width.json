@@ -1,0 +1,18 @@
+{
+ "ex_early_late": {
+  "centre_E": -0.31187104697224727,
+  "centre_N": -0.3147098069598562,
+  "sigma_E": 1.4618873200726594,
+  "sigma_N": 1.4504529291871,
+  "expected_sigma_point_source": 1.187624952906132,
+  "weighted_mean_seeing_fwhm": 1.9340693142091583
+ },
+ "ex_final_all": {
+  "centre_E": -0.06961259518639834,
+  "centre_N": 0.055679452601379506,
+  "sigma_E": 1.4744968141458346,
+  "sigma_N": 1.4138255551127026,
+  "expected_sigma_point_source": 1.2307082199100048,
+  "weighted_mean_seeing_fwhm": 2.0022018961091623
+ }
+}

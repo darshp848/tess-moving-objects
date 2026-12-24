@@ -41,3 +41,7 @@ AMENDMENT 2, before any pixel of the two extra images. Other-night images by the
                            decam-797876-N2 r 90 (2018-11-30); decam-493530-S2 r 90 (2015-11-16: the image where worker C found a cosmic ray 1.4 arcsec away)
   place of 19 Oct 2018 z (decam-785020-N14): decam-698772-S22 z 90 (2017-11-23); decam-677391-S2 z 90 (2017-09-14); decam-590590-N21 z 90; decam-495356-N14 z 90
  Extra look outside the rule, reported apart: S/N at the 18 Sep 2017 place in decam-493530-S2 within 1.0 and within 0.3 arcsec.
+
+2026-12-24 13:33:55 UTC. RESULT of the two extra images: 18 Sep 2017 r PASS (other night S/N 0.6, expected 30.5); 19 Oct 2018 z PASS, narrowly on item c (width ratio 0.70,
+ the lower limit). Extra look: in decam-493530-S2 the pixels within 1.0 arcsec of the 18 Sep 2017 place include masked ones; within 0.3 arcsec S/N -0.7.
+ No rule was changed after a result. Verdict by the words above: re-measured on 5 nights.

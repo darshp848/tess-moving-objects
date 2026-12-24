@@ -2,6 +2,17 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
+## 13:40 UTC. S3 1-3 slow (373.7, 1776.3): "confirmed from the ground" holds, and it is the already known 2026 XB1 = GCT0204
+**Tested** (reviewer agent, `review/s3/README.md`): identity with the published object; worker C's and session F's DECam positions and times; own measurement of one image on each of five nights, rule written before the pixels; whether rules were committed before results. The same identity test on the Sector 7 peaks.
+**Came out.**
+- Identity: the same object. The published orbit of 2026 XB1 (2 to 5 day arc) cannot show it: it is 2.4 to 2.8 deg from the TESS tracks, which says nothing. Turned round, an orbit fitted to the seven DECam positions of 2015 to 2018 alone (a 39.287, e 0.306, i 15.63) predicts the 14 positions of 2023 to 2024 in the public GCT list within 1.5 arcsec, the 13 Minor Planet Center positions of December 2026 within 2.5 arcsec, and both TESS tracks within 0.25 px and 0.04 px/day. All inside the predicted errors.
+- Ground images: five nights re-measured (2015, two in 2017, two in 2018), S/N 8.6 to 31, centres within 0.05 arcsec of worker C's, the same sky place empty on another night each time. All pass; 19 October 2018 narrowly (width at the rule's limit). Times are exposure middles.
+- Rules: only one of worker C's rules reached git before its result; the others were committed together with their results, so "written before looking" rests on times typed in the file. Session F's rule was pushed before its result. F changed one rule item after a fail and said so; the verdict holds without the change.
+- Sector 7: peak (1910.4, 1125.2) is 2026 EH139, well supported. Peak (921.4, 1774.2) is probably 2026 ES136, not firm: the error region is 2236 by 97 arcsec and a place 21 arcmin away fits as well; "already known" in `s0007_1_3_921_1774.md` line 1 is too firm. S7 1-4 as MIT's TNO-8 cannot be tested: the paper gives no place.
+- Small mistakes: `s0003_374_1776.md` line 27 on `survey-c` gives a "place at mid-time" that is the centre of a straight line, 36 arcsec from where the object was; `s0007_336_1813.md` line 53 on `survey-e` holds the text CONTROL_PLACEHOLDER where a section should be; F's note says "MPC/JPL orbit from a 2-day arc" where the MPC's has 5 days.
+**Follows.** The record stands: seen from the ground on several nights, **already known** (G. Cerati's GCT0204, designated 2026 XB1), not ours. It is a useful proof that the slow search and the follow-up recipe find real bodies.
+**Not checked.** F's ZTF stacks; an independent Gaia tie (same served image WCS as worker C; the GCT positions bound a common error to 0.4 arcsec); whether the MPC links the two names. The agent read the public SkyDex list through the session's repository route after the GitHub API refused it; nothing blocked was worked around.
+
 ## 13:33 UTC. Are the reversed counts a fair measure of false peaks? Slow range: yes. Fast range at 14 px/day and more: no
 **Tested** (reviewer agent, `review/reversed/README.md`, first answer): what "reversed" does in the code; one table of all 59 field runs on all branches (`table.csv`); forward against reversed after known objects; asteroid rates by calculation from the MPC orbit file; a crossing test (time that catalogued asteroids spend on each peak's path, against shifted paths); a shuffle test on S7 1-4 (time segments in random order, 6 shuffles, slow range so far).
 **Came out.**

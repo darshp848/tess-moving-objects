@@ -92,7 +92,10 @@ def test(image, name, ra, dec, others, mjd_mid_claimed):
     return R
 JOBS = {'2015': ('c4d_151227_023318', 'decam-506004-N18', 17.912608, -9.349292, ['decam-768057-N21', 'decam-793098-N21', 'decam-901814-N18', 'decam-956624-N15'], 57383.10501),
         '2017': ('c4d_171030_045329', 'decam-692416-N31', 22.835894, -7.595677, ['decam-506001-N7', 'decam-505998-S1', 'decam-696356-N31', 'decam-696357-N31'], 58056.20433),
-        '2018': ('c4d_181130_040106', 'decam-797876-S16', 24.264752, -6.738673, ['decam-678984-S30', 'decam-587046-S11', 'decam-493530-S16', 'decam-484900-N3'], 58452.16795)}
+        '2018': ('c4d_181130_040106', 'decam-797876-S16', 24.264752, -6.738673, ['decam-678984-S30', 'decam-587046-S11', 'decam-493530-S16', 'decam-484900-N3'], 58452.16795),
+        # the two extra images (amendment 2 of rules.txt)
+        '2017sep': ('c4d_170918_084653', 'decam-678984-S15', 23.835792, -7.187553, ['decam-697271-S31', 'decam-587046-N10', 'decam-797876-N2', 'decam-493530-S2'], 58014.36641),
+        '2018oct': ('c4d_181019_042521', 'decam-785020-N14', 25.215138, -6.550192, ['decam-698772-S22', 'decam-677391-S2', 'decam-590590-N21', 'decam-495356-N14'], 58410.18479)}
 if __name__ == '__main__':
     fn = '/home/user/tess-moving-objects/review/s3/t3_pixels.json'; out = json.load(open(fn)) if os.path.exists(fn) else {}
     for k in sys.argv[1:]:
