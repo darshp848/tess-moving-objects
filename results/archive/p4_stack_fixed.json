@@ -1,0 +1,177 @@
+[
+{
+"image": "ps1-night-55507-g",
+"ra": 56.658907878917105,
+"dec": 37.56221552258882,
+"stack": {
+"g": {
+"at_place": 0.1,
+"max_1arcsec": 0.9,
+"if_fixed": 6.4,
+"masked": false
+},
+"i": {
+"at_place": -1.3,
+"max_1arcsec": 1.3,
+"if_fixed": 8.5,
+"masked": false
+},
+"r": {
+"at_place": 1.1,
+"max_1arcsec": 1.5,
+"if_fixed": 8.8,
+"masked": false
+}
+}
+},
+{
+"image": "ps1-night-55857-r",
+"ra": 59.280202965681895,
+"dec": 37.98994470945479,
+"stack": {
+"g": {
+"at_place": 0.6,
+"max_1arcsec": 1.3,
+"if_fixed": 6.7,
+"masked": false
+},
+"i": {
+"at_place": 0.2,
+"max_1arcsec": 1.0,
+"if_fixed": 9.5,
+"masked": false
+},
+"r": {
+"at_place": 0.2,
+"max_1arcsec": 1.3,
+"if_fixed": 10.4,
+"masked": false
+}
+}
+},
+{
+"image": "ps1-night-56292-i",
+"ra": 59.628120554421,
+"dec": 38.054953796866535,
+"stack": {
+"g": {
+"at_place": -0.1,
+"max_1arcsec": 0.4,
+"if_fixed": 6.3,
+"masked": false
+},
+"i": {
+"at_place": 1.2,
+"max_1arcsec": 1.5,
+"if_fixed": 8.2,
+"masked": false
+},
+"r": {
+"at_place": -0.1,
+"max_1arcsec": 1.5,
+"if_fixed": 11.3,
+"masked": false
+}
+}
+},
+{
+"image": "ps1-night-56293-gr",
+"ra": 59.608969808346856,
+"dec": 38.04735476181163,
+"stack": {
+"g": {
+"at_place": -1.2,
+"max_1arcsec": 0.5,
+"if_fixed": 6.0,
+"masked": false
+},
+"i": {
+"at_place": 1.0,
+"max_1arcsec": 1.2,
+"if_fixed": 7.7,
+"masked": false
+},
+"r": {
+"at_place": 2.3,
+"max_1arcsec": 2.6,
+"if_fixed": 11.7,
+"masked": false
+}
+}
+},
+{
+"image": "ps1-night-56624-gr",
+"ra": 62.799324750068884,
+"dec": 38.638610094027264,
+"stack": {
+"g": {
+"at_place": 0.3,
+"max_1arcsec": 0.7,
+"if_fixed": 5.5,
+"masked": false
+},
+"i": {
+"at_place": 0.0,
+"max_1arcsec": 1.4,
+"if_fixed": 8.3,
+"masked": false
+},
+"r": {
+"at_place": 0.6,
+"max_1arcsec": 2.0,
+"if_fixed": 10.9,
+"masked": false
+}
+}
+},
+{
+"image": "ztf-night-2458370-gr",
+"ra": 75.78452970528085,
+"dec": 39.363615431032386,
+"stack": {
+"g": {
+"at_place": -0.3,
+"max_1arcsec": 1.2,
+"if_fixed": 5.8,
+"masked": false
+},
+"i": {
+"at_place": 1.3,
+"max_1arcsec": 1.7,
+"if_fixed": 8.2,
+"masked": false
+},
+"r": {
+"at_place": 1.2,
+"max_1arcsec": 1.3,
+"if_fixed": 9.4,
+"masked": false
+}
+}
+},
+{
+"image": "ztf-night-2459906-gr",
+"ra": 84.30450638452442,
+"dec": 39.683034540726325,
+"stack": {
+"g": {
+"at_place": -0.9,
+"max_1arcsec": 0.8,
+"if_fixed": 6.6,
+"masked": false
+},
+"i": {
+"at_place": -0.6,
+"max_1arcsec": 0.2,
+"if_fixed": 8.1,
+"masked": false
+},
+"r": {
+"at_place": -0.6,
+"max_1arcsec": 0.2,
+"if_fixed": 8.1,
+"masked": false
+}
+}
+}
+]

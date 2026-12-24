@@ -206,3 +206,12 @@ ZTF ONE-NIGHT STACKS, results (13:55:00 UTC). Files p4_ztf_nights.json, p4_ztf_f
   Orbits: peak4_orbit3.json (chi2 8.7 for 14 numbers, 7 nights), s17_orbit8.json (chi2 51.0 for 54 numbers, 27 nights).
   Peak 4 on 2013-11-28 (Pan-STARRS g r, 6 warps): S/N 6.2, passes. Crowded-field control (static4.py, 600 shifted places a night without catalogued stars): 2, 0, 9 and 0 pass on 2010-11-07, 2011-10-23, 2012-12-31, 2013-01-01.
    So 2012-12-31 alone has a chance of about 1.5% of being a residual; the others 0.3% or less. 2013-11-28 follows.
+
+PEAK 4, LCO 1 m series (frames of another programme, public since January 2023), rule written 14:02:59 UTC before any pixel was loaded. List and exact places: p4_lco_frames.json (58 reduced frames, i band, 30 or 90 s, 14 blocks from 2021-12-29 23:31 to 2022-01-05 21:09, Tenerife and McDonald).
+  Orbit peak4_orbit3.json. Frames taken from headers only. Expected S/N for i 22.1: about 2.0 a block of 150 s, 2.7 a block of 270 s, 8 to 9 for all 58 frames.
+  Test A, one block (one site, one night): S/N 5 or more inside the 95% ellipse (0.3" added), width within 40% of a star, nothing at S/N 3.5 at the same fixed place in the stack of the frames taken 2 or more days away. By brightness about 0.1 of 14 should pass, so a failure says nothing.
+  Test B, all 58 frames along the orbit: the peak inside the 95% ellipse (0.3" added) has S/N 5 or more, and at most 1 of 200 shifted places that hold no catalogued star reaches the same value. S/N below 3 with an expected value above 7 (from copies put into the frames) counts against the object.
+  Test B is a many-night stack. It gives no position for the MPC. It is a check of the object with other telescopes and another camera.
+2021-12-29 23:33 W84 RA 80.77182 Dec +39.71115  1 sigma 0.13 x 0.11" PA 92  motion -3.45 E -0.60 N "/h
+2022-01-01 21:50 W84 RA 80.68590 Dec +39.69828  1 sigma 0.13 x 0.11" PA 92  motion -3.36 E -0.65 N "/h
+2022-01-05 21:07 W84 RA 80.57271 Dec +39.67904  1 sigma 0.13 x 0.11" PA 91  motion -3.23 E -0.73 N "/h
