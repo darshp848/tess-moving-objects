@@ -369,3 +369,4 @@ RULE 17:57:04 UTC, EXTRA: A14 and A11 in the Mt Lemmon images. This is outside t
   Expected brightness: G = r of 21.94 at the distances of January 2021 (A14) and r 22.20 at those of November 2019 (A11). Colour term and phase effect not known, 0.2 mag each.
   THE SUM, main test, no search: all nights that satisfy c and f, at the exact predicted place. PASS: S/N of 5 or more, no shifted set as high, brightness ratio 0.6 to 1.4. Against the object: ratio below 0.4 with an error of 0.1 or less.
   Single nights: as before. All nights are reported.
+  A11 places (17:59:21 UTC, before any pixel at A11): a11_css_places.csv, 52 Mt Lemmon nights and one Bok night (2025-01-23). The Bok night follows change 4: other Bok nights of the field show where fixed light is; if there are fewer than 3 such images, the night is only reported. No error axes: the orbit file has no covariance (its page says 1.4" x 0.2" for the end of 2026).
