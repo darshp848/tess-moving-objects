@@ -14,13 +14,15 @@ J, S, O = [], [], []
 for n, x, y in P:
     r = json.load(open(glob.glob(R + f'part-*/{n}.json')[0])); h = min(r['peaks']['fwd'], key=lambda h: np.hypot(h['x'] - x, h['y'] - y)); w = get_wcs(json.load(open(f'data/small/{n}/meta.json'))); b = json.load(open(f'data/small/{n}/t_fast.json')); b = np.ravel(b['t'] if isinstance(b, dict) else b)
     t = np.array([b.min(), r['tref'], b.max()]) + 2457000; a = w.all_pix2world([h['ends'][0], [h['x'], h['y']], h['ends'][1]], 0); J += t.tolist(); S += a.tolist(); O += ephem.tess(t).tolist()
-G = [('2019-01-28T03:56:54', 154.56198, -16.49434), ('2019-01-29T02:50:11', 154.52103, -16.49750), ('2019-01-29T02:51:10', 154.52100, -16.49742), ('2019-02-16T02:33:47', 153.70530, -16.49079)]     # DECam places of worker E (results/followup/s0009_313_693.md on survey-e), middle of the exposure; W84
+G = [('2019-01-28T03:56:54', 154.56198, -16.49434), ('2019-01-29T02:50:11', 154.52103, -16.49750), ('2019-01-29T02:51:10', 154.52100, -16.49742), ('2019-02-16T02:33:47', 153.70530, -16.49079)]
+if os.environ.get('N_GROUND') == '8': G = [('2018-03-12T06:05:41', 155.10437, -13.68709), ('2018-03-12T06:29:28', 155.10368, -13.68705), ('2019-01-26T08:09:25', 154.63947, -16.48724), ('2019-01-28T03:56:54', 154.56198, -16.49431), ('2019-01-29T02:50:11', 154.52100, -16.49745), ('2019-01-29T02:51:10', 154.52097, -16.49743), ('2019-02-16T02:33:47', 153.70530, -16.49081), ('2020-02-01T08:36:02', 151.72482, -19.26094)]     # the reviewer's eight places (results/followup/review_e2.md on survey-e)
+# DECam places of worker E (results/followup/s0009_313_693.md on survey-e), middle of the exposure; W84
 def ground(iso): t = at.Time(iso, scale='utc'); s_ = ac.EarthLocation.from_geodetic(-70.80649, -30.16967, 2207); q = s_.get_gcrs_posvel(t)[0].xyz.to('au').value; return t.tdb.jd, ac.get_body_barycentric('earth', t).xyz.to('au').value + q
 W_ = [4.2] * len(J); GR = [(*ground(i), r_, d_) for i, r_, d_ in G]
 if os.environ.get('N_GROUND'):          # ground places join the fit, 0.15" each
     for t, o, r_, d_ in GR: J.append(t); S.append([r_, d_]); O.append(o.tolist()); W_.append(.15)
 J, S, O, W_ = map(np.array, (J, S, O, W_)); k_ = np.argsort(J); J, S, O, W_ = J[k_], S[k_], O[k_], W_[k_]; T0 = (J.min() + J.max()) / 2; u = np.c_[np.cos(np.radians(S[:, 1])) * np.cos(np.radians(S[:, 0])), np.cos(np.radians(S[:, 1])) * np.sin(np.radians(S[:, 0])), np.sin(np.radians(S[:, 1]))]
-E = np.c_[-np.sin(np.radians(S[:, 0])), np.cos(np.radians(S[:, 0])), 0 * S[:, 0]]; N = np.cross(u, E); H = 2.; lo = 2456200. if os.environ.get('N_EPH') else 2457780.; g = np.arange(lo, 2461500., H / 2)
+E = np.c_[-np.sin(np.radians(S[:, 0])), np.cos(np.radians(S[:, 0])), 0 * S[:, 0]]; N = np.cross(u, E); H = 2.; lo = 2456200.5 if os.environ.get('N_EPH') else 2457780.5; g = np.arange(lo, 2461500., H / 2)
 B = {k: ac.get_body_barycentric(k, at.Time(g, format='jd', scale='tdb')).xyz.to('au').value.T for k in M}; i0 = int(round((T0 - lo) / H)) * 2; T0 = g[i0]
 def acc(p, i): return sum(GM * m * (B[k][i] - p) / np.linalg.norm(B[k][i] - p) ** 3 for k, m in M.items())
 LIM = [J.min() - 12, J.max() + 12]
@@ -39,6 +41,10 @@ def model(s):
     return q / d[:, None], d
 SG = np.r_[W_, W_] / 206264.806
 def res(z): q, d = model(z * np.r_[1, 1, 1, K, K, K]); return np.r_[(q * E).sum(1), (q * N).sum(1)] / SG
+if os.environ.get('N_STATE'):          # test: the reviewer's ground-only orbit (eight DECam places, no TESS) against the TESS tracks
+    T0 = 2458530.5; i0 = int(round((T0 - lo) / H)) * 2; assert g[i0] == T0; LIM[0] = min(LIM[0], T0 - 12); s = np.array([-21.76943788, 10.84984044, -6.697338412, .003822753251, .001331989852, -.002427195722]); q, d = model(s)
+    for i in range(len(J)): print('BTJD %.2f' % (J[i] - 2457000), 'TESS minus ground orbit: %+.1f" E  %+.1f" N' % (-(q[i] @ E[i]) * 206264.8, -(q[i] @ N[i]) * 206264.8))
+    sys.exit()
 def elements(s, sun):
     p, v = s[:3].copy(), s[3:].copy(); c, si = np.cos(np.radians(23.4392911)), np.sin(np.radians(23.4392911))
     if sun: p -= B['sun'][i0]; v -= (B['sun'][i0 + 2] - B['sun'][i0 - 2]) / (g[i0 + 2] - g[i0 - 2])

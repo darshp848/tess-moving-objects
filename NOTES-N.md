@@ -336,4 +336,34 @@ It is the highest forward peak in the 40 of 64 tiles searched so far; the next o
 
 Places from the Earth, 0 h UTC, with 1-sigma errors: 2025-03-06 RA 131.2906, Dec -34.2051 (2"); 2026-03-01 RA 126.4786, Dec -37.3411 (4" x 3"); **2026-12-24 RA 125.8211, Dec -40.2529 (4" x 5")**. The object is a southern target now, near V 21.3 on the catalog scale.
 
-One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What is still missing: a review by a session that did none of this work, and a ground night far from 2019. Nothing was sent to anyone.
+One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What was still missing when I wrote this: a review by a session that did none of this work, and a ground night far from 2019. Both exist since 18:55 UTC, see the next section. Nothing was sent to anyone.
+
+## The ground-only orbit predicts all four TESS sectors (19:01 UTC)
+
+An agent on the branch `survey-e` that did none of the first work has reviewed worker E's claim (`results/followup/review_e2.md`, verdict "stands with changes"). It measured the four DECam places again and added 26 January 2019, 12 March 2018 (two images 24 minutes apart, moving) and 1 February 2020, each by a rule pushed first. So the ground arc is six nights from March 2018 to February 2020.
+
+**Test: that reviewer's orbit from the eight DECam places alone, no TESS, against my tracks** (`orbit_own.py` with `N_STATE=1`; the state is copied from the review; my integrator). TESS place minus ground orbit, in arcsec; a TESS pixel is 21":
+
+| Sector | First image, E / N | Middle | Last image |
+|---|---|---|---|
+| S9 (2019) | +5.7 / +5.4 | -5.2 / +1.1 | +0.9 / +12.2 |
+| S35 (2021) | +4.5 / +8.5 | +0.7 / +1.9 | +2.4 / +1.5 |
+| S62 (2023) | +0.8 / -4.4 | -0.4 / -1.4 | +0.1 / -2.5 |
+| S89 (2025) | -2.2 / -3.9 | -6.0 / -2.2 | -4.1 / -1.6 |
+
+The orbit ends in February 2020. It meets the S62 track three years later within 5" and the S89 track five years later within 7". The review had not used S35, S62 or S89, and my four places had been fixed before I read it. **So the DECam object and the four TESS peaks are one object.**
+
+**One orbit for the four sectors and the eight DECam places** (own code, 4.2" and 0.15"): chi2 28.1 for 34 degrees of freedom; DECam places fitted to 0.3", largest TESS miss 12.2".
+
+| Against the center of mass, 95% ranges | Value |
+|---|---|
+| a | 245.1 au (244.1 to 246.0) |
+| e | 0.918 |
+| tilt | 108.242 deg (108.241 to 108.243) |
+| node | 350.122 deg |
+| perihelion direction | 260.772 deg (260.763 to 260.781) |
+| closest approach | 20.099 au (20.097 to 20.101) |
+
+- Place from the Earth on 24 December 2026, 0 h UTC: RA 125.8232, Dec -40.2510 (2.4" x 2.0"). On 1 March 2026: RA 126.4803, Dec -37.3400 (2").
+- Brightness is not settled: the review gives r 22.2 to 22.4 and g 22.6 to 22.8, so V about 22.4 to 22.5; the S/N in TESS, on the scale of the planted and the known objects, gives V about 21.9 for 2019.
+- My sentences "no independent session has reviewed it" and "no ground night far from 2019" were right when written and are now out of date.

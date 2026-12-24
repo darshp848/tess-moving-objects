@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 18:57 UTC. 14 fields finished. **SURVEY FINISHED, all fields done. A19 is in a fourth sector: S89 2-1 (926, 972), z 14.7, half a pixel from the place pushed before loading.** S9, S35, S62 and S89 by me, three DECam nights of 2019 by worker E, one orbit for all: closest approach 20.09 au, a 244 au, tilt 108.24 deg. For E, G and A: places for ground images of 2018 and March 2023 under HAND-OVER below. The second link is the reported object GCT0028.
+Updated 19:01 UTC. 14 fields finished. **SURVEY FINISHED, all fields done. A19 is in four TESS sectors: S9, S35, S62 and S89 2-1 (926, 972), z 14.7, half a pixel from the place pushed before loading.** The ground-only orbit of the review on survey-e (eight DECam places, 2018 to 2020) passes within 7 arcsec of the S62 and S89 tracks, so ground and TESS show one object. One orbit for all: closest approach 20.10 au, a 245 au (244 to 246), tilt 108.24 deg. Place on 24 Dec 2026: RA 125.8232, Dec -40.2510 (2.4 arcsec). The second link is the reported object GCT0028.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -234,24 +234,29 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
 **Best first: DECam, March 2023.** Eight nights with 240 s in r and 180 s in i, during and just after Sector 62. The object should be near V 21.4, and the error of the place is only about 2". Single images should show it, moving about 185"/day.
 
-*Places updated 18:32 UTC with the joint orbit of three TESS sectors and worker E's four DECam places; so is `images_n.csv`. The first version (18:18) used TESS only.*
+*Places updated 18:59 UTC with the orbit of four TESS sectors and worker E's four DECam places; so is `images_n.csv`. Earlier versions: 18:18 (TESS, three sectors) and 18:33. The errors assume 4.2" for each TESS point. Between the last two versions the places of March 2023 moved by 3" and those of March 2018 by 3", so search a circle of about 5" (15" for 2014 and 2015). The object is near V 21.4 in 2023 and V 22 in 2018 on the catalog scale; worker E's rough values would make it 0.6 mag fainter.*
 
 | UTC (listed) | Camera | Images in the list | RA | Dec | 1-sigma error |
 |---|---|---|---|---|---|
-| **2018-03-12 06:03** | DECam | g 90 s, r 90 s | 155.10345 | -13.68816 | 1" |
-| 2019-06-06 23:08 | DECam | g 90 s | 150.58456 | -15.19772 | 1" |
-| 2020-02-01 08:36 | DECam | g 90 s | 151.72584 | -19.26025 | 1" |
-| 2021-01-26 05:33 | DECam | i 64 s | 149.06549 | -22.12174 | 2" x 1" |
-| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25692 | -28.08031 | 2" |
-| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19925 | -28.06686 | 2" |
-| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07870 | -28.03689 | 2" |
-| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02707 | -28.02330 | 2" |
-| 2023-03-08 03:18 | DECam | i 180 s, r 240 s | 139.91907 | -27.99333 | 2" |
-| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86154 | -27.97647 | 2" |
-| 2023-03-11 01:10 | DECam | r 240 s, i 180 s | 139.76383 | -27.94649 | 2" |
-| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70380 | -27.92710 | 2" |
-| 2014-03-01 01:48 to 03-05 03:56 | DECam | g 160 to 174 s, five nights | 163.83447 to 163.68158 | -4.63992 to -4.60947 | 9" x 10" |
-| 2015-03-17 11:02 | Subaru HSC | r 90 s, 4 images | 161.37427 | -6.59771 | 7" x 8" |
+| 2018-03-12 06:03 | DECam | g 90 s, r 90 s | 155.10412 | -13.68759 | 1" x 1" |
+| 2019-06-06 23:08 | DECam | g 90 s | 150.58452 | -15.19799 | 1" x 1" |
+| 2020-02-01 08:36 | DECam | g 90 s | 151.72528 | -19.26062 | 1" x 1" |
+| 2021-01-26 05:33 | DECam | i 64 s | 149.06464 | -22.12213 | 1" x 1" |
+| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25745 | -28.07953 | 1" x 1" |
+| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19981 | -28.06609 | 1" x 1" |
+| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07930 | -28.03612 | 1" x 1" |
+| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02768 | -28.02254 | 1" x 1" |
+| 2023-03-08 03:18 | DECam | i 180 s | 139.91972 | -27.99257 | 1" x 1" |
+| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86220 | -27.97573 | 1" x 1" |
+| 2023-03-11 01:10 | DECam | r 240 s, i 180 s | 139.76452 | -27.94575 | 1" x 1" |
+| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70451 | -27.92637 | 1" x 1" |
+| 2023-05-11 01:11 | DECam | r 90 s | 137.82733 | -26.59758 | 1" x 2" |
+| 2015-03-17 11:02 | Subaru HSC | r 90 s | 161.37776 | -6.59406 | 3" x 4" |
+| 2014-03-01 01:48 | DECam | g 174 s | 163.83920 | -4.63500 | 4" x 5" |
+| 2014-03-02 03:54 | DECam | g 160 s | 163.79854 | -4.62710 | 4" x 5" |
+| 2014-03-03 03:39 | DECam | g 160 s | 163.76154 | -4.61979 | 4" x 5" |
+| 2014-03-04 03:43 | DECam | g 160 s | 163.72401 | -4.61225 | 4" x 5" |
+| 2014-03-05 03:56 | DECam | g 160 s | 163.68628 | -4.60455 | 4" x 5" |
 
 The 2018 to 2021 images may be in the Legacy Surveys release (not checked). The images of 2023 are the most useful but may need the NOIRLab archive, which these machines cannot reach; if so, they belong in a WANTED list for the owner. Write the rule before opening an image.
 
@@ -329,11 +334,43 @@ It is the highest forward peak in the 40 of 64 tiles searched so far; the next o
 - I wrote "z 15 or more"; 14.7 is a little less.
 - **All four sectors, session P's code:** a 252, e 0.920, tilt 108.23 deg, closest approach 20.07 au (against the Sun, March 2019).
 - **Four sectors and worker E's four DECam places, own code:** chi2 22.4 for 26 degrees of freedom. Against the center of mass, 95% ranges: a 244.4 au (242.3 to 246.4), e 0.918 (0.917 to 0.918), tilt 108.242 deg (108.240 to 108.244), node 350.122 deg, perihelion direction 260.82 deg (260.77 to 260.86), closest approach 20.09 au (20.08 to 20.10). The largest TESS miss is 11.9" (0.6 px). The ranges assume 4.2" for a TESS point, which is my estimate.
-- JPL's list of asteroids near the place did not answer (three timeouts between 18:54 and 18:56 UTC). **Not checked there.**
+- JPL's service timed out four times and then answered (18:58 UTC): no matching record within 0.3 deg to V 23.5 at the S89 place and time. The orbit planes were compared before (nearest of the MPC file with a > 8: 7.6 deg away).
+- No catalogued asteroid to V 22.5 crosses the path (`cross_n.csv`), and none of 12 catalogued objects brighter than V 17 on the camera shares row and readout index with it (`copy_n.json`).
+- Distance from the Sun 25.2, 23.8, 22.5 and 21.4 au in the four sectors, 20.7 au now. V minus 5 log(r x distance from TESS) is 7.92, 7.94, 7.95 and 8.11: one brightness fits all four within the errors.
 
 Places from the Earth, 0 h UTC, with 1-sigma errors: 2025-03-06 RA 131.2906, Dec -34.2051 (2"); 2026-03-01 RA 126.4786, Dec -37.3411 (4" x 3"); **2026-12-24 RA 125.8211, Dec -40.2529 (4" x 5")**. The object is a southern target now, near V 21.3 on the catalog scale.
 
-One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What is still missing: a review by a session that did none of this work, a ground night far from 2019, and a full check of known objects at the S89 place. Nothing was sent to anyone.
+One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What was still missing when I wrote this: a review by a session that did none of this work, and a ground night far from 2019. Both exist since 18:55 UTC, see the next section. Nothing was sent to anyone.
+
+## The ground-only orbit predicts all four TESS sectors (19:01 UTC)
+
+An agent on the branch `survey-e` that did none of the first work has reviewed worker E's claim (`results/followup/review_e2.md`, verdict "stands with changes"). It measured the four DECam places again and added 26 January 2019, 12 March 2018 (two images 24 minutes apart, moving) and 1 February 2020, each by a rule pushed first. So the ground arc is six nights from March 2018 to February 2020.
+
+**Test: that reviewer's orbit from the eight DECam places alone, no TESS, against my tracks** (`orbit_own.py` with `N_STATE=1`; the state is copied from the review; my integrator). TESS place minus ground orbit, in arcsec; a TESS pixel is 21":
+
+| Sector | First image, E / N | Middle | Last image |
+|---|---|---|---|
+| S9 (2019) | +5.7 / +5.4 | -5.2 / +1.1 | +0.9 / +12.2 |
+| S35 (2021) | +4.5 / +8.5 | +0.7 / +1.9 | +2.4 / +1.5 |
+| S62 (2023) | +0.8 / -4.4 | -0.4 / -1.4 | +0.1 / -2.5 |
+| S89 (2025) | -2.2 / -3.9 | -6.0 / -2.2 | -4.1 / -1.6 |
+
+The orbit ends in February 2020. It meets the S62 track three years later within 5" and the S89 track five years later within 7". The review had not used S35, S62 or S89, and my four places had been fixed before I read it. **So the DECam object and the four TESS peaks are one object.**
+
+**One orbit for the four sectors and the eight DECam places** (own code, 4.2" and 0.15"): chi2 28.1 for 34 degrees of freedom; DECam places fitted to 0.3", largest TESS miss 12.2".
+
+| Against the center of mass, 95% ranges | Value |
+|---|---|
+| a | 245.1 au (244.1 to 246.0) |
+| e | 0.918 |
+| tilt | 108.242 deg (108.241 to 108.243) |
+| node | 350.122 deg |
+| perihelion direction | 260.772 deg (260.763 to 260.781) |
+| closest approach | 20.099 au (20.097 to 20.101) |
+
+- Place from the Earth on 24 December 2026, 0 h UTC: RA 125.8232, Dec -40.2510 (2.4" x 2.0"). On 1 March 2026: RA 126.4803, Dec -37.3400 (2").
+- Brightness is not settled: the review gives r 22.2 to 22.4 and g 22.6 to 22.8, so V about 22.4 to 22.5; the S/N in TESS, on the scale of the planted and the known objects, gives V about 21.9 for 2019.
+- My sentences "no independent session has reviewed it" and "no ground night far from 2019" were right when written and are now out of date.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -402,7 +439,7 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S47 1-4 | fast | fwd | 284.1, 685.9 | 2593.38 | -12.77, 0.55 | 6.9 | 7.7 | 22.5 | 0.92 | - | Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance |
 | S47 1-4 | slow | fwd | 2029.2, 444.4 | 2593.39 | -3.68, 0.28 | 39.5 | 26.0 | 20.5 | 0.90 | (20000) Varuna V 20.3 |  |
 | S47 1-4 | slow | fwd | 1297.1, 616.8 | 2593.39 | -4.58, 0.01 | 31.3 | 24.4 | 21.0 | 0.96 | (523655) 2011 VJ24 V 20.9 |  |
-| S9 1-1 | fast | fwd | 313.4, 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 9.9 | 22.6 | 0.90 | - | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
+| S9 1-1 | fast | fwd | 313.4, 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 9.9 | 22.6 | 0.90 | - | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on six nights of 2018 to 2020 (worker E and its reviewer).** **Also in S89 2-1 (926, 972), z 14.7.** |
 | S9 1-1 | fast | fwd | 596.4, 1829.7 | 1556.05 | -17.94, -3.01 | 7.1 | 7.7 | 21.5 | 0.83 | - | Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px |
 | S9 1-1 | fast | fwd | 1352.9, 1163.4 | 1556.05 | -17.17, 1.18 | 4.7 | 7.7 | 22.8 | 0.88 | - | **Drop: asteroid (32451) 2000 SP25, V 19.3, lies on the path for 0.6 days** near day 1562 and gives most of the S/N |
 | S9 1-1 | fast | fwd | 932.3, 1085.5 | 1556.05 | -16.98, -1.22 | 4.7 | 7.5 | 22.8 | 0.94 | - | An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance |
@@ -440,7 +477,7 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S5 1-1 | slow | fwd | 587.6, 109.9 | 1450.99 | -3.28, -0.02 | 50.2 | 14.4 | 22.3 | 0.91 | (523645) 2010 VK201 V 21.7 |  |
 | S5 1-1 | slow | fwd | 697.3, 1203.0 | 1450.99 | -4.80, 0.19 | 31.0 | 8.8 | 22.7 | 0.94 | - | **Very probably GCT0028, reported by G. Cerati** (named first by worker E). Found again in S32 1-1 (696, 1275) in a box written before loading |
 | S5 1-1 | slow | fwd | 415.7, 979.7 | 1450.99 | -4.05, 0.01 | 36.1 | 8.1 | 22.7 | 0.90 | - | Star-like. Probably GCT0264, a reported object (worker E, 0.6 px; session K calls it weak) |
-| S35 2-3 | fast | fwd | 1375.1, 540.1 | 2267.49 | 8.37, 2.02 | 22.5 | 11.3 | 22.4 | 0.89 | - | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
+| S35 2-3 | fast | fwd | 1375.1, 540.1 | 2267.49 | 8.37, 2.02 | 22.5 | 11.3 | 22.4 | 0.89 | - | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on six nights of 2018 to 2020 (worker E and its reviewer).** **Also in S89 2-1 (926, 972), z 14.7.** |
 | S35 2-3 | slow | fwd | 869.4, 1272.7 | 2267.49 | 2.74, 0.20 | 55.3 | 7.7 | 22.5 | 0.90 | - | Uneven: most growth in two steps, stretched along the column. Probably chance |
 | S32 1-1 | fast | fwd | 678.6, 1219.7 | 2187.24 | -17.76, 2.89 | 4.2 | 10.5 | 22.4 | 0.86 | - | **Star-like, steady growth, all parts positive.** Best distance 4.2 au from TESS, so about where the Trojans of Jupiter are. JPL lists 13 or more asteroids within 0.4 deg, none seen with a like motion. Session K (17:15 UTC): nothing known. Crossing asteroids give no more than a tenth of its height. Open |
 | S32 1-1 | fast | fwd | 1962.3, 209.2 | 2187.24 | -13.68, 0.87 | 13.5 | 9.0 | 20.4 | 0.87 | - | Drop: smeared, gains in two short bursts |
@@ -459,6 +496,6 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S32 1-1 | slow | fwd | 1380.6, 499.5 | 2187.25 | -6.06, 0.31 | 22.2 | 8.1 | 22.5 | 0.87 | 2014 UY224 V 22.4 |  |
 | S32 1-1 | slow | fwd | 559.6, 330.4 | 2187.25 | -4.00, 0.18 | 40.2 | 8.0 | 22.9 | 0.91 | - | **NSC0685, a reported object** at its own place (1.4 px, session K) |
 | S32 1-1 | slow | fwd | 1135.7, 1290.5 | 2187.25 | -5.54, -0.80 | 23.2 | 7.5 | 22.8 | 0.90 | - | Star-like, at the threshold. No match in session K's lists; S5 1-1 holds 87% of its orbits and shows nothing: unexplained |
-| S62 2-4 | fast | fwd | 371.2, 1676.5 | 3001.30 | 8.60, 2.03 | 22.0 | 16.6 | 22.1 | 0.94 | - | **Third sector of the S9 1-1 + S35 2-3 link, at the place written before loading** (1 px off). One orbit fits all three: chi2 1.04 for 7 **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
-| S89 2-1 | fast | fwd | 926.3, 972.0 | 3732.54 | -9.24, -2.40 | 20.9 | 14.7 | 22.0 | 0.90 | - | **Fourth sector of the S9 1-1 + S35 2-3 + S62 2-4 object, half a pixel from the place written before loading, with the predicted speed.** All eight segments positive. One orbit fits all four sectors (chi2 1.9 for 11) and worker E's three DECam nights |
+| S62 2-4 | fast | fwd | 371.2, 1676.5 | 3001.30 | 8.60, 2.03 | 22.0 | 16.6 | 22.1 | 0.94 | - | **Third sector of the S9 1-1 + S35 2-3 link, at the place written before loading** (1 px off). One orbit fits all three: chi2 1.04 for 7 **Seen in DECam on six nights of 2018 to 2020 (worker E and its reviewer).** **Also in S89 2-1 (926, 972), z 14.7.** |
+| S89 2-1 | fast | fwd | 926.3, 972.0 | 3732.54 | -9.24, -2.40 | 20.9 | 14.7 | 22.0 | 0.90 | - | **Fourth sector of the S9 1-1 + S35 2-3 + S62 2-4 object, half a pixel from the place written before loading, with the predicted speed.** All eight segments positive. One orbit fits all four sectors (chi2 1.9 for 11) and the DECam places of six nights (worker E and its reviewer) |
 | S89 2-1 | fast | rev | 1249.6, 259.0 | 3732.54 | 8.93, 2.16 | 12.9 | 7.6 | 22.5 | 0.96 | - |  |
