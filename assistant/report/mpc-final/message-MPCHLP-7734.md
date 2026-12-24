@@ -1,0 +1,43 @@
+Sent to the help desk of the Minor Planet Center on 24 December 2026 at 23:39 UTC, reference MPCHLP-7734. The contact lines are left out here.
+
+Subject: Archival positions of seven distant object candidates (02, 05, 13, 19, 24, 27, 32), one submission each
+
+Hello,
+
+I submitted 105 archival positions of seven objects that I could not match to any known object, one file per object. I am not yet a verified submitter of archival observations; this adds to my request MPCHLP-7722 of 24 December (TMO0003). I know that seven objects are a lot to review, and there is no hurry. Up to two more objects may follow after a further check.
+
+Why they may matter: the fitted orbit of TMOA19 is retrograde (i 108 deg) and large (a 265 au, q 20 au). If you can only look at one, please take this one. TMOA24 has the orbit of a Centaur. TMOA13, TMOA27 and TMOA32 have orbits larger than 50 au. The positions cover 1.9 to 15 years.
+
+TMOA02  submission 2026-12-24T23:01:29.044_0000CRuX
+   a 33.4 au, e 0.366, i 38.7 deg, q 21.2 au; 15 positions on 13 nights, 2009-10-18 to 2024-11-09; stations 645 F51 W84; rms 0.07 arcsec
+   main doubt: five of the 15 images are faint (S/N 5.4 to 6.4), all of them Pan-STARRS warps
+TMOA05  submission 2026-12-24T23:01:30.140_0000CRuY
+   a 47.5 au, e 0.064, i 30.9 deg, q 44.5 au; 13 positions on 8 nights, 2016-03-03 to 2023-01-28; stations W84; rms 0.06 arcsec
+   main doubt: the first night (2016 March 3) was reduced from raw data with a program made for this project, has no asteroid check of its time, and a star lies 4 arcsec away
+TMOA13  submission 2026-12-24T23:04:15.842_0000CRue
+   a 69.8 au, e 0.541, i 19.1 deg, q 32.0 au; 10 positions on 7 nights, 2015-11-24 to 2017-11-24; stations 695 T14 U90; rms 0.05 arcsec
+   main doubt: arc of two years; one weak image (S/N 6) on the first night; asteroids hint at a clock error of about 13 s in one Mayall image (under 0.01 arcsec)
+TMOA19  submission 2026-12-24T23:01:32.432_0000CRua
+   a 264.8 au, e 0.924, i 108.2 deg, q 20.1 au; 8 positions on 6 nights, 2018-03-12 to 2020-02-01; stations W84; rms 0.04 arcsec
+   main doubt: the size of the orbit depends on the first and last nights (a is good to about 1 au, the formal error is 0.24); two more images of the first night were left out at a chip edge; one telescope, 1.9 years
+TMOA24  submission 2026-12-24T23:01:33.606_0000CRub
+   a 22.2 au, e 0.331, i 30.1 deg, q 14.9 au; 28 positions on 17 nights, 2014-07-18 to 2023-07-31; stations W84; rms 0.06 arcsec
+   main doubt: 11 of 17 nights have one image; asteroids tested the time on 4 of the 17 nights
+TMOA27  submission 2026-12-24T23:01:34.746_0000CRuc
+   a 66.2 au, e 0.468, i 22.7 deg, q 35.2 au; 17 positions on 10 nights, 2015-12-27 to 2020-11-22; stations T14 W84; rms 0.03 arcsec
+   main doubt: the shutter times of the three CFHT images differ by 3 seconds between two header fields (0.002 arcsec)
+TMOA32  submission 2026-12-24T23:01:35.895_0000CRud
+   a 53.3 au, e 0.629, i 24.7 deg, q 19.8 au; 14 positions on 11 nights, 2019-01-29 to 2025-04-18; stations W84; rms 0.04 arcsec
+   main doubt: eight of the 14 images were measured by two GPT sessions, none by Claude
+
+Checks so far: two AI systems (Claude and GPT) measured the images separately against Gaia DR3, with the exception named for TMOA32. Only positions that both accept are in the files, and they agree within 0.08 arcsec on each axis. Images of other nights show nothing at these places. One orbit fits all positions of each object in two separate orbit programs. For every object, known asteroids in at least one of the images were used to check time and position. Times are mid-exposure in UTC; the Pan-STARRS warp times were changed from TAI to UTC. I found no match in MPCORB, the Isolated Tracklet File, the JPL small-body service, SkyBoT (no answer for one night of TMOA24), the positions released with arXiv 2611.14330v6 or the public SkyDex lists on 24 December 2026.
+
+One question about the station code: the Bok 2.3m images of TMOA13 are older than the start date of V00 (2019 August 12), and V00 was refused. I used 695 (Kitt Peak) for them and named the telescope in the file. Please tell me if you want another code.
+
+Two things you should know. Most nights have only one position, because these are archive images. The search, the measurements and the checks were done with AI tools under my direction. I am a student at Texas A&M University, not a professional astronomer, and no astronomer has reviewed this yet.
+
+All code, measurements, checks and corrections are in a public repository on my GitHub: https://github.com/darshp848/tess-moving-objects
+The objects are called A2, A5, A13, A19, A24, A27, A32 there. I can also send image cutouts.
+
+Thank you,
+D. Patel
