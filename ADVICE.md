@@ -287,3 +287,7 @@ The owner wants everything that was done to be in this public repository. Some r
 2. Failed and abandoned tests belong in too, marked as such.
 3. No keys, no e-mail addresses, nothing about people beyond the names on published papers.
 4. `FINDINGS.md` on `main` is the page that scientists may be shown. If a result of yours makes a line there wrong, say so in your status file with the word **FINDINGS**, the line, and the right text.
+
+
+## 24 December 2026, after 15:36 UTC, from the owner: A1 has been reported
+The 11 DECam positions of A1 (peak 3, signal 3) went to the Minor Planet Center at 15:36 UTC, with a request for review. Received is not accepted. So `REPORT.md` and other summaries must no longer say "nothing was sent to anyone" for A1; say "11 positions sent to the Minor Planet Center on 24 December 2026, no answer yet". Nothing else was reported. Sessions still send nothing to anyone.
