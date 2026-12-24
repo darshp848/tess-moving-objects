@@ -16,7 +16,7 @@ def test(k, obs, im, mjd, png=None, extra=None):
     L = pix.lst(a0, d0); t = A.decam_sec(im); me = [(i, v) for i, v in L.items() if A.decam_sec(i)[0] == t[0] and abs(A.decam_sec(i)[1] - t[1]) < 5]
     print('==', k, im, 'RA %.5f Dec %.5f axes %.1f x %.1f arcsec' % (a0, d0, w[1], w[0]), me)
     if not me: return None
-    v0 = me[0][1]; s, x, y, wc, x0, y0, hd = pix.cut(v0[0], v0[1], a0, d0, half); sig = pix.seeing(pix.ccd(v0[0], v0[1])[0]); G, bad = pix.snmap(s, sig); pk = (G == maximum_filter(G, 7)) & (G >= 5) & ~bad; py, px = np.where(pk); R, D = wc.all_pix2world(px + x0, py + y0, 0); T = [[(r - a0) * c * 3600, (d - d0) * 3600, float(G[u, v]), [], r, d] for r, d, u, v in zip(R, D, py, px)]; no = 0
+    v0 = me[0][1]; s, x, y, wc, x0, y0, hd = pix.cut(v0[0], v0[1], a0, d0, half); ARR, WC, _ = pix.ccd(v0[0], v0[1]); qx, qy = WC.all_world2pix(ra, de, 0); on = (qx > 5) & (qx < ARR.shape[1] - 6) & (qy > 5) & (qy < ARR.shape[0] - 6); print('  share of the cloud on this CCD %.2f' % on.mean(), 'median place at x %.0f y %.0f of %s' % (np.median(qx), np.median(qy), ARR.shape[::-1])); sig = pix.seeing(pix.ccd(v0[0], v0[1])[0]); G, bad = pix.snmap(s, sig); pk = (G == maximum_filter(G, 7)) & (G >= 5) & ~bad; py, px = np.where(pk); R, D = wc.all_pix2world(px + x0, py + y0, 0); T = [[(r - a0) * c * 3600, (d - d0) * 3600, float(G[u, v]), [], r, d] for r, d, u, v in zip(R, D, py, px)]; no = 0
     for i, v in L.items():
         if A.decam_sec(i)[0] == t[0]: continue
         try: s2, _, _, w2, X0, Y0, _ = pix.cut(v[0], v[1], a0, d0, half)

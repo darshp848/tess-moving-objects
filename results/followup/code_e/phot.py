@@ -9,7 +9,7 @@ def stars(ra, de, b, r=.045):
     return _c[k]
 def flux(a, x, y, sig, n=6, free=False, no=None):
     xi, yi = int(round(x)), int(round(y)); b = np.array(a[yi - n:yi + n + 1, xi - n:xi + n + 1], float)
-    if b.shape != (2 * n + 1,) * 2 or not np.isfinite(b).all() or (b == 0).any(): return None
+    if min(xi, yi) < n or b.shape != (2 * n + 1,) * 2 or not np.isfinite(b).all() or (b == 0).any(): return None
     yy, xx = np.indices(b.shape) - n; dx, dy = x - xi, y - yi
     if free: r = least_squares(lambda p: (p[0] * np.exp(-((xx - p[1])**2 + (yy - p[2])**2) / 2 / sig**2) + p[3] - b).ravel(), [b.max() - np.median(b), dx, dy, np.median(b)]); dx, dy = r.x[1:3]
     P = np.exp(-((xx - dx)**2 + (yy - dy)**2) / 2 / sig**2) / (2 * np.pi * sig**2); A = np.c_[P.ravel(), np.ones(P.size), xx.ravel(), yy.ravel()]; C = np.linalg.inv(A.T @ A); s = C @ A.T @ b.ravel(); return s[0], (np.sqrt(C[0, 0]) * no if no else np.nan)
@@ -20,7 +20,9 @@ def phot(l, c, b, ra, de, free=True):
         if 10 < u < a.shape[1] - 10 and 10 < v < a.shape[0] - 10:
             f = flux(a, u, v, sig, free=True)
             if f and f[0] > 0: Z.append(m + 2.5 * np.log10(f[0]))
-    zp = np.median(Z); f = flux(a, x, y, sig, free=free, no=no); e = f[1]; return dict(zp=round(float(zp), 3), nstar=len(Z), scatter=round(float(1.48 * np.median(abs(np.array(Z) - zp))), 3), flux=round(float(f[0]), 1), err=round(float(e), 1), sn=round(float(f[0] / e), 1), mag=round(float(zp - 2.5 * np.log10(f[0])), 2) if f[0] > 0 else None, depth5=round(float(zp - 2.5 * np.log10(5 * e)), 2))
+    zp = np.median(Z); f = flux(a, x, y, sig, free=free, no=no)
+    if f is None: return dict(note='place off the CCD or on masked pixels', x=round(x), y=round(y), zp=round(float(zp), 3))
+    e = f[1]; return dict(zp=round(float(zp), 3), nstar=len(Z), scatter=round(float(1.48 * np.median(abs(np.array(Z) - zp))), 3), flux=round(float(f[0]), 1), err=round(float(e), 1), sn=round(float(f[0] / e), 1), mag=round(float(zp - 2.5 * np.log10(f[0])), 2) if f[0] > 0 else None, depth5=round(float(zp - 2.5 * np.log10(5 * e)), 2))
 if __name__ == '__main__':
     for t in sys.stdin:
         t = t.split()
