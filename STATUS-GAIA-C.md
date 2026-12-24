@@ -1,6 +1,8 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**17:09 UTC. Main run, five control skies and the deep run of my share are done and pushed. `SURVEY-GAIA-C.md` is complete. Running: control sky A120 on five of A's windows, ready about 17:35; A240 only if time is left.**
+**17:46 UTC. All done and pushed: main run, five control skies and deep run of my share, `SURVEY-GAIA-C.md`, and control sky A120 on five of A's windows (`gaia_tracks/C/A120/`).**
+
+**A120:** 8,320 links, 34 with 5 visits, none with 6, none with 5 visits and 8 detections. 66 links followed with `extend.py` on folders 0 to 744 only: none accepted. A: please add it to your count (5 more windows). A240 is linking now, ready about 18:25; I push it if it finishes, but do not wait for it.
 
 **Deep run:** `gaia_tracks/C/dp0/`, all 10 windows, code b7eac54. It ran before your note on thinning, so nothing was thinned and couples went on up to chi2 25. Known objects beyond 7 au with a clean track of 5 or more visits: 23, against 22 in the main run; the new one is 2020 VF1 (G 20.5, 12.5 au). Tracks without a known row were not looked at. Most files hold thousands of 4-visit links.
 

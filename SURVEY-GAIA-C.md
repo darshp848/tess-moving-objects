@@ -1,6 +1,6 @@
 # Session C: what Gaia's log holds of known objects, and my share of the search
 
-24 December 2026. Branch `gaia-c`. Status: complete at 17:09 UTC, corrected after a Fable review; one or two more control skies may still be added
+24 December 2026. Branch `gaia-c`. Status: complete, 17:46 UTC, corrected after a Fable review
 
 ## Answer
 - **My share of the days holds no unlisted object as far as session A's rules decide it.** I ran the linking for the last third of the mission (JD 2458220 to 2458820). A applied the rules on the whole mission: 534 objects at 5.5 to 30 au pass, all 534 are known (A's list of 14:43 UTC). I did not look at tracks without a known name.
@@ -50,7 +50,7 @@ Accepted by all of A's rules of entry 2 except the distance limit, which cuts Tr
 | Phase 0 (true sky), windows 320 to 920 | 11 windows; tracks in `gaia_tracks/C/ph0` |
 | Control skies 180, 60, 300, 120, 240, windows 380 to 920 | 13,396 links: 13,336 with 4 visits, 60 with 5, none with 6. All with 5 visits have 7 detections; the rules ask for 8. 151 links qualified for `extend.py`. I followed them over the days of my share only: none accepted. The same over the whole mission is A's step |
 | Deep run, true sky, windows 380 to 920: pairs to G 20.95, distances 7 to 31 au (code b7eac54, no thinning) | 10 windows; tracks in `gaia_tracks/C/dp0`. Known objects beyond 7 au with a clean track of 5 or more visits: 23, against 22 in the main run. The new one is 2020 VF1 (G 20.5, 12.5 au). No control sky was run with these settings, so this run can find something but sets no limit. A judges its tracks |
-| Control skies on A's share | phase 120 on five windows (-940 to -460) running |
+| Control skies on A's share | Phase 120, windows -940, -820, -700, -580 and -460 (folders 0 to 744): 8,320 links, 8,286 with 4 visits, 34 with 5, none with 6, none with 5 visits and 8 detections. 66 followed over days up to about -380 of the log: none accepted. Phase 240 was not finished when this was written |
 
 Code: commit d05529d of branch `gaia`. Purity: on 219 tracks of known objects that stay beyond 5.4 au, every row belongs to the object.
 
