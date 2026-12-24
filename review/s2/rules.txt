@@ -9,3 +9,7 @@ Thu Dec 24 12:31:06 UTC 2026 RULE R1 (reviewer, written before my code read any 
   (b) no such maximum: my stack does not show the ZTF source; say so.
  Shape: second moments of the peak against a point source injected with each image's PSF 75 arcsec north of the path, same images, same stack.
  Also reported for information: the same stack on the vr = +-0.3 escape-speed orbits of my family, and on the pipeline-style path (BTJD used as spacecraft time).
+Thu Dec 24 12:42:11 UTC 2026 Change to R1 before any ZTF result was seen (the first run is still downloading; its log shows only the image count):
+ the path for the test is the robust fit review/s2/tess_orbit_robust14.json (d 6.40 au; 9 of 14 segments; segments that are not star-like or lie > 3.5 sigma off are left out),
+ because the first fit lost two segments to 16 blank frames and one segment is contaminated (S/N 23, width at the limit). The two fits differ by about 4 arcsec at mid-sector:
+ that is my own position uncertainty, so "within 3 arcsec" in outcome (a) becomes "within 5 arcsec", and "more than 5" becomes "more than 8".

@@ -7,6 +7,7 @@ from scipy.ndimage import map_coordinates
 sys.path.insert(0,'/home/user/tess-moving-objects/review/s2'); import eph
 D='/home/user/work-r/s2/'; Y0=1300; X0=1244
 m=json.load(open(D+'meta_keep.json')); res=np.load(D+'res.npy'); sd=np.load(D+'sd.npy'); fs=np.load(D+'fs.npy')
+print('blank frames dropped:',int((fs<0.05).sum())); fs[fs<0.05]=np.inf
 btjd=np.array([(float(x['TSTART'])+float(x['TSTOP']))/2 for x in m]); bc=np.array([float(x['BARYCORR']) for x in m])
 def mkwcs(c):
     h=fits.Header()
@@ -46,7 +47,7 @@ def stack(xy,sel,half=7):
         if not(half+2<x<res.shape[2]-half-3 and half+2<y<res.shape[1]-half-3): continue
         yy,xx=np.meshgrid(y+g,x+g,indexing='ij')
         v=map_coordinates(res[i],[yy,xx],order=1); k=map_coordinates(good.astype(float),[yy,xx],order=1)>0.99
-        w=k/fs[i]**2; num+=w*v; den+=w
+        k&=np.isfinite(v); v=np.where(k,v,0); w=k/fs[i]**2; num+=w*v; den+=w
     return num/np.maximum(den,1e-9), 1/np.sqrt(np.maximum(den,1e-9))
 def gfit(img,err,half=7):
     g=np.arange(-half,half+1.); yy,xx=np.meshgrid(g,g,indexing='ij')
