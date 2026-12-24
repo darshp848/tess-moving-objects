@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 13:39 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 13:57 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -12,6 +12,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 |---|---|---|---|---|---|---|---|---|
 | S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
 | S10 1-4 | slow | 1273.4, 1886.3 | 182.8969, -19.3955 at 1582.57 | 3.81, 0.01 | 34.1 | 7.7 | 22.8 | 2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object |
+| S30 1-4 | fast | -2.4, 1914.1 | 19.0302, -10.2418 at 2129.21 | 17.75, -0.8 | 7.7 | 8.0 | 22.4 |  |
+| S30 1-4 | fast | 1725.8, 26.9 | 5.936, -4.1136 at 2129.21 | 17.52, 0.09 | 4.6 | 7.5 | 22.1 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -43,11 +45,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S21 1-3 | slow | 9 / 7 / 6 | 1 / 1 / 0 | 24.15 |  |
 | S29 1-4 | fast | 41 / 10 / 1 | 10 / 2 / 1 | 29.77 |  |
 | S29 1-4 | slow | 2 / 1 / 1 | 1 / 0 / 0 | 20.67 |  |
-| S30 1-4 | fast | not finished | | | |
-| S30 1-4 | slow | not finished | | | |
+| S30 1-4 | fast | 33 / 12 / 4 | 5 / 0 / 0 | 32.4 |  |
+| S30 1-4 | slow | 7 / 5 / 5 | 0 / 0 / 0 | 25.82 |  |
+| S28 1-4 | fast | not finished | | | |
+| S28 1-4 | slow | not finished | | | |
 
-- Sum, fast: forward 304 / 72 / 17, reversed 136 / 14 / 3
-- Sum, slow: forward 73 / 57 / 49, reversed 14 / 5 / 2
+- Sum, fast: forward 337 / 84 / 21, reversed 141 / 14 / 3
+- Sum, slow: forward 80 / 62 / 54, reversed 14 / 5 / 2
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -126,6 +130,15 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S29 1-4 | fast | fwd | 576.8, 1278.0 | 16.56, -3.17 | 8.1 | 22.5 | MATCH 2014 HY195 V 22.6 |  |
 | S29 1-4 | fast | rev | 1417.9, 413.2 | -9.73, -1.29 | 7.7 | 21.4 | CROSS (415) Palatia V 12.6 |  |
 | S29 1-4 | slow | fwd | 731.5, 1313.4 | 3.49, -0.04 | 35.2 | 21.0 | MATCH (175113) 2004 PF115 V 20.7 |  |
+| S30 1-4 | fast | fwd | 1166.1, 1680.6 | 16.93, 6.86 | 14.8 | 21.8 | MATCH 2020 RP11 V 21.6 |  |
+| S30 1-4 | fast | fwd | 1484.0, 985.7 | 9.79, 0.38 | 15.5 | 21.8 | MATCH (606988) 2020 RR5 V 21.6 |  |
+| S30 1-4 | fast | fwd | -2.4, 1914.1 | 17.75, -0.8 | 8.0 | 22.4 | nothing known |  |
+| S30 1-4 | fast | fwd | 1725.8, 26.9 | 17.52, 0.09 | 7.5 | 22.1 | nothing known |  |
+| S30 1-4 | slow | fwd | 229.7, 1417.6 | 3.81, -0.38 | 22.0 | 21.5 | MATCH (305543) 2008 QY40 V 21.1 |  |
+| S30 1-4 | slow | fwd | 628.9, 1984.4 | 3.52, 0.07 | 17.0 | 22.1 | MATCH (523617) 2007 PS45 V 21.6 |  |
+| S30 1-4 | slow | fwd | 1935.9, 1201.1 | 3.02, -0.14 | 15.7 | 21.8 | MATCH (523639) 2010 RE64 V 21.4 |  |
+| S30 1-4 | slow | fwd | 1623.9, 1039.7 | 3.78, 0.24 | 15.0 | 21.8 | MATCH (653589) 2014 QW441 V 21.1 |  |
+| S30 1-4 | slow | fwd | 847.9, 710.3 | 3.44, 0.16 | 9.7 | 22.4 | MATCH (469372) 2001 QF298 V 21.7 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -228,3 +241,15 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S29 1-4 | slow | (533704) 2014 MZ69 | 22.4 | 3.4 | 20, 298 | no |
 | S29 1-4 | slow | (661333) 2004 PY117 | 22.4 | 4.2 | 21, 1550 | no |
 | S29 1-4 | slow | 2025 NG552 | 22.5 | 3.7 | 1414, 818 | no |
+| S30 1-4 | fast | (729680) 2011 LZ5 | 18.2 | 17.9 | 1319, 18 | no |
+| S30 1-4 | fast | (599879) 2011 AG18 | 21.4 | 18.3 | 1221, 2047 | no |
+| S30 1-4 | fast | (606988) 2020 RR5 | 21.6 | 9.8 | 1489, 984 | 15.5 |
+| S30 1-4 | fast | 2020 RP11 | 21.6 | 18.2 | 1175, 1678 | 14.8 |
+| S30 1-4 | fast | 450P/LONEOS | 22.1 | 14.0 | 49, 917 | no |
+| S30 1-4 | fast | 2021 TK223 | 22.4 | 16.3 | 721, 24 | 7.1 |
+| S30 1-4 | slow | (305543) 2008 QY40 | 21.1 | 3.8 | 232, 1417 | 22.0 |
+| S30 1-4 | slow | (653589) 2014 QW441 | 21.1 | 3.8 | 1626, 1039 | 15.0 |
+| S30 1-4 | slow | (523639) 2010 RE64 | 21.4 | 3.0 | 1937, 1200 | 15.7 |
+| S30 1-4 | slow | (523617) 2007 PS45 | 21.6 | 3.5 | 631, 1984 | 17.0 |
+| S30 1-4 | slow | (469372) 2001 QF298 | 21.7 | 3.5 | 850, 710 | 9.7 |
+| S30 1-4 | slow | 2022 QY7 | 22.4 | 4.2 | 1463, 1789 | no |
