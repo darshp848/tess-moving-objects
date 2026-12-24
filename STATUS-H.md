@@ -1,9 +1,11 @@
 # STATUS, survey worker H
-14:15 UTC, 24 Dec 2026.
+14:33 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
 **Check on S19 1-2 (finished 12:57 UTC): identical to the lead's file.** All counts, both depths and every peak of z 7 or more agree to the printed digits, in both speed ranges. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at x 848, y 803 z 9.1. No reversed peak at 7.5.
+
+S22 1-1: the peak at x 169, y 1449 (z 16.0) matches 2016 FH13, one of the four known backward (retrograde) Centaurs named in `ADVICE.md`. The search only has forward paths, so this is one real case where such an object is still caught.
 
 ## Fields
 Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
@@ -14,12 +16,13 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0005_1_3 | 12:15 / 2:0 / 0:0 | 27 31 35 38 41 | 8:1 / 8:0 / 5:0 | 16 22 27 35 39 | 13 |
 | s0029_1_3 | 34:12 / 7:1 / 0:0 | 26 29 32 34 37 | 1:0 / 1:0 / 1:0 | 12 16 23 29 33 | 17 |
 | s0035_1_3 | 44:15 / 6:3 / 3:1 | 26 29 33 36 38 | 6:0 / 5:0 / 5:0 | 12 19 25 32 38 | 14 |
-| s0022_1_1 | - | - | - | - | 0 |
+| s0022_1_1 | 84:62 / 9:10 / 1:1 | 30 33 37 40 43 | 4:1 / 2:0 / 1:0 | 15 22 30 38 44 | 15 |
+| s0002_1_2 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 4 fields, forward:reversed: 129:55 at 6.5, 22:4 at 7, 5:1 at 7.5, 2:0 at 8.  
-Total 1 to 6 px/day, 4 fields, forward:reversed: 25:2 at 6.5, 20:0 at 7, 16:0 at 7.5, 13:0 at 8.  
+Total 6 to 18 px/day, 5 fields, forward:reversed: 213:117 at 6.5, 31:14 at 7, 6:2 at 7.5, 3:0 at 8.  
+Total 1 to 6 px/day, 5 fields, forward:reversed: 29:3 at 6.5, 22:0 at 7, 17:0 at 7.5, 14:0 at 8.  
 
-Claimed, not finished: s0022_1_1.
+Claimed, not finished: s0002_1_2.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -52,12 +55,15 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0035_1_3_slow_fwd3 | 1210.9, 297.6 | 3.52, 0.11 | 41.5 | 8.76 | 22.5 | 0.92 | (535027) 2014 WY509 |
 | s0035_1_3_slow_fwd4 | 374.8, 242.5 | 3.89, 0.31 | 36.1 | 8.57 | 22.2 | 0.84 | (119878) 2002 CY224 |
 | s0035_1_3_slow_fwd5 | 230.8, 916.4 | 3.78, -0.05 | 36.4 | 7.96 | 22.5 | 0.91 | (620088) 2015 DJ249 |
+| s0022_1_1_fast_fwd1 | 168.6, 1448.8 | 15.19, -4.27 | 12.3 | 16.0 | 21.5 | 0.96 | (518151) 2016 FH13 |
+| s0022_1_1_slow_fwd1 | 1719.1, 411.6 | 3.82, -0.09 | 34.7 | 9.12 | 22.6 | 0.77 | 2011 EZ90 |
 
 ## Reversed peaks, z >= 7.5
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
 | s0035_1_3_fast_rev1 | 1669.0, 1451.3 | -15.18, -1.47 | 7.3 | 7.57 | 22.8 | 0.8 | Picture: weak vertical streak beside the track, not quite point-like. Reversed, so false by construction |
+| s0022_1_1_fast_rev1 | 1601.5, 1877.1 | -14.74, 3.07 | 11.9 | 7.54 | 22.9 | 0.9 | Not looked at in detail; reversed, so false by construction |
 
 ## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
 
@@ -65,6 +71,6 @@ The full known-object check belongs to session K. V is the value printed by the 
 |---|---|---|---|
 | 0 to 20 | 0 | 0 | 0 |
 | 20 to 21 | 2 | 2 | 2 |
-| 21 to 21.5 | 2 | 2 | 2 |
+| 21 to 21.5 | 3 | 3 | 3 |
 | 21.5 to 22 | 7 | 7 | 7 |
-| 22 to 22.5 | 12 | 7 | 4 |
+| 22 to 22.5 | 13 | 8 | 5 |
