@@ -12,8 +12,12 @@ from scipy.ndimage import map_coordinates
 c,r,t,dc,dr=q.track
 def plane(col,row): return S.g.all_world2pix(S.w.all_pix2world([[col,row]],0),0)[0]
 half=(S.T[-1]-S.T[0])/2; p0=plane(c,r); p=plane(c+dc,r+dr); vel=p-p0; mid=p0+vel*(S.tm-t)
-U,dist,sh=S.trials(*mid,max(.3,np.hypot(*vel)-q.drate*1.5),np.hypot(*vel)+q.drate*1.5,.04)
-k=np.hypot(*(U-vel).T)<=q.drate; U,dist,sh=U[k],dist[k],sh[k]
+FLIP=1
+for FLIP in (1,-1):   # a track that no prograde orbit fits is a reversed control track: use the shapes of the opposite motion
+    U,dist,sh=S.trials(*mid,max(.3,np.hypot(*vel)-q.drate*1.5),np.hypot(*vel)+q.drate*1.5,.04)
+    k=np.hypot(*(U-FLIP*vel).T)<=q.drate; U,dist,sh=U[k],dist[k],FLIP*sh[k]
+    if len(U)>=20: break
+assert len(U), 'no orbit in the model fits this track in either sense'
 # the given point is at time t, so move each trial start by the difference between its shape and a straight line
 n=q.box; yy,xx=np.mgrid[-n:n+1,-n:n+1]
 ZN=np.sqrt(S.pj['SD'])/S.pj['SN']
@@ -22,9 +26,10 @@ def cube(center,sh1,h):
     for b in range(S.NT):
         X=center[0]+sh1[b,0];Y=center[1]+sh1[b,1]; x0=int(np.floor(X))-h;y0=int(np.floor(Y))-h
         if x0<0 or y0<0 or x0+2*h+2>=S.NG or y0+2*h+2>=S.NG: continue
-        fx=X-np.floor(X);fy=Y-np.floor(Y)
-        for A,o in ((S.M[0],N),(S.M[1],D)):
-            s=A[b,y0:y0+2*h+2,x0:x0+2*h+2].astype(float); o[b]=(s[:-1,:-1]*(1-fx)+s[:-1,1:]*fx)*(1-fy)+(s[1:,:-1]*(1-fx)+s[1:,1:]*fx)*fy
+        if x0<4 or y0<4 or x0+2*h+7>=S.NG or y0+2*h+7>=S.NG: continue
+        yy_=y+Y-y0+4; xx_=x+X-x0+4   # cubic, on a patch with a 4 pixel rim
+        for A,o in ((S.M[0],N),(S.M[1],D)): o[b]=map_coordinates(A[b,y0-4:y0+2*h+7,x0-4:x0+2*h+7].astype(float),[yy_,xx_],order=3)
+        D[b]=np.maximum(D[b],0)
     return N,D
 def snr(N,D): d=D.sum(0); return np.where(d>.02*D.shape[0]*S.pj['SD'],N.sum(0)*ZN/np.sqrt(np.maximum(d,1)),0)
 def best(sign):
@@ -44,7 +49,7 @@ def spread(sign,cen,m=600,seed=1):
         v=S.M[:,kk[ok],w[ok,1],w[ok,0]].astype(float).sum(1)
         if v[1]>.15*S.NT*S.pj['SD']: z.append(v[0]*ZN/np.sqrt(v[1]))
     lo,hi=np.percentile(z,[15.87,84.13]); return (hi-lo)/2
-out={}
+out={'given_track_is_reversed':FLIP==-1}   # 'forward' below always means the track as given
 for name,sg_ in (('forward',1),('reversed',-1)):
     m,i,cen=best(sg_); N,D=cube(cen,sg_*sh[i],12); z=snr(N,D); edges=np.linspace(S.T[0],S.T[-1]+1e-6,5)
     qs=[float(snr(N[a],D[a])[12,12]) for a in [(S.T>=edges[j])&(S.T<edges[j+1]) for j in range(4)]]

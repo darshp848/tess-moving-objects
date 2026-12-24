@@ -6,7 +6,7 @@ Separate code for checking peaks. Written without reading `search/`.
 |---|---|---|
 | 1 | `load.py S CAM CCD DIR` | Streams all good `ffic` frames (first 18 MB each) into 1 h means. About 2 min, 9.5 GB |
 | 2 | `ephem.py DIR` | TESS position relative to the Sun, hourly, from JPL Horizons |
-| 3 | `clean.py DIR [inject.json]` | Background on a 32 pixel grid; running median (2 day windows, each orbit alone); 8 principal components per 128 pixel tile, from clipped and scaled data; inverse-variance weights; PSF filter; tangent-plane grid of 21 arcsec |
+| 3 | `clean.py DIR [inject.json]` | Background on a 32 pixel grid; running median (3.5 day windows, each orbit alone); 8 principal components per 128 pixel tile, from clipped and scaled data; inverse-variance weights; PSF filter; tangent-plane grid of 21 arcsec |
 | 4 | `search.py DIR OUT.json` | Direct sum of every trial track, forward or `--reverse` |
 | 5 | `check.py DIR OUT --track COL ROW BTJD DCOL DROW` | Local check of one track: S/N, four quarters, flux, reversed control, stamp |
 | 6 | `parallax.py DIR COL ROW BTJD DCOL DROW` | S/N of one track against assumed distance, with and without the TESS orbit part |

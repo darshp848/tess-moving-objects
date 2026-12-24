@@ -1,3 +1,8 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 09:28 UTC. No go-ahead yet (`READY.md` missing on `lead`). Side work: independent shift-and-stack in `tools/e/`. Bienor found blind in S19 1-2 (S/N 79 over 64 tiles, next unrelated peak 7.5). A WCS fault was found and fixed in my code; the lead fixed the same fault in commit 71595ea, see `NOTE-FOR-LEAD-wcs-bug.md`. The lead's S19 1-1 peak at 17.2 px/day gives S/N 6.7 with this code (lead 10.5); an earlier 8.2 was on a different scale and is withdrawn, see `results/tool-e/`. Injection test running. No new field has been searched.
+Updated 10:13 UTC. No go-ahead yet (`READY.md` missing on `lead`; the lead expects about 10:30). No new field has been searched.
+
+- Tool E works: Bienor found blind in S19 1-2, 120 blind injections, checker calibrated on known objects, injections and reversed peaks. See `tools/e/README.md` and `results/tool-e/README.md`.
+- Peak 2 of the lead (S19 1-2, x 848, y 803): S/N 7.9 with separate code, lead 9.1. Two other lead peaks above 7.5 drop to about 2.
+- Peak 1 (S19 1-1, x 1840, y 1507): 6.7 with the older version of my code. Being measured again with the improved one.
+- An earlier 8.2 for peak 1 was on a different scale and is withdrawn.

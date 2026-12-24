@@ -36,7 +36,7 @@ def medblocks(a,ed):
     return o
 def orbits():
     g=np.where(np.diff(T)>0.5)[0]+1; return list(zip(np.r_[0,g],np.r_[g,NT]))
-def windows(width=2.0,step=0.5):
+def windows(width=3.5,step=0.5):
     ed=[];tc=[];orb=[]
     for k,(a,b) in enumerate(orbits()):
         if b-a<12: continue
@@ -100,7 +100,7 @@ def project(k):
     from scipy.ndimage import correlate1d
     P=psf1(np.arange(-3,4)); A=np.fromfile(DIR+f'/fw{TAG}.f2','f2',NY*NX,offset=2*k*NY*NX).reshape(NY,NX).astype('f4'); B=np.fromfile(DIR+f'/ww{TAG}.f2','f2',NY*NX,offset=2*k*NY*NX).reshape(NY,NX).astype('f4')
     n=correlate1d(correlate1d(A,P,0,mode='constant'),P,1,mode='constant'); d=correlate1d(correlate1d(B,P**2,0,mode='constant'),P**2,1,mode='constant')
-    n=map_coordinates(n,MAP,order=1,cval=0); d=map_coordinates(d,MAP,order=1,cval=0)
+    n=map_coordinates(n,MAP,order=3,cval=0); d=np.maximum(map_coordinates(d,MAP,order=3,cval=0),0)
     d/=DREF; n/=np.sqrt(DREF); r=np.sqrt(np.maximum(d,1e-9)); n=np.clip(n,-CLIP*r,CLIP*r)
     d=np.minimum(d,30); n=np.where(d>1e-3,n,0)
     out=np.memmap(DIR+f'/nd{TAG}.i2','i2','r+',shape=(2,NT,NG,NG)); out[0,k]=np.clip(np.rint(n*SN),-32000,32000).reshape(NG,NG); out[1,k]=np.rint(d*SD).reshape(NG,NG); return k
