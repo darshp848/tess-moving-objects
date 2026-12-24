@@ -12,3 +12,5 @@ s0009_1_3,fast,fwd,1667.5,"clean point source, steady growth. Follow-up: results
 s0009_1_3,fast,rev,1363.2,"reversed; comet 60P crosses"
 s0017_1_3,fast,fwd,540.2,"artefact: smeared, S/N comes from the last days"
 s0017_1_3,slow,fwd,955.9,"clean point source, steady growth. Follow-up: results/followup/s0017_1_3_955_1606.md"
+s0017_1_4,fast,fwd,1315.5,"clean point source. Follow-up: results/followup/s0017_1_4_1315_548.md"
+s0017_1_4,fast,fwd,566.3,"artefact: smeared along the rows"
