@@ -28,8 +28,10 @@ So MATCH, NEAR and REPORTED mean something on a fast track. For WEAK, read `shif
 ## First use
 Gate field Sector 19 camera 1 CCD 1, peaks from `results/gates/s0019_1_1_fast.txt`, path rebuilt from the printed numbers:
 - z 31.1: MATCH with 2007 RG283, within 0.6 px over the sector.
-- z 10.5 (x 1840, y 1507, RA 77.0637, Dec +44.4728 at BTJD 1828.6, 16.7 units of 21"/day toward position angle 265): **no known object, no reported object, no unlinked tracklet, no planet near.** Still one peak in one sector.
+- z 10.5 (x 1840, y 1507, RA 77.0512, Dec +44.4688 at BTJD 1828.6, 16.7 units of 21"/day toward position angle 265): **no known object, no reported object, no unlinked tracklet, no planet near.** Still one peak in one sector.
 - z 7.6 (x 433, y 210): nothing either.
+
+Repeated at 09:35 UTC with the corrected sky positions (lead commit 71595ea): same result for all three.
 
 `field_check.py` does this for a whole field result.
 
