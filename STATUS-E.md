@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 13:13 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 13:14 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -16,6 +16,10 @@ Updated 13:13 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S11 1-4 z 27 peak, separate code (12:50 UTC): S/N 18.8, reversed 4.0 (E scale, forward orbits only in that check). With distance, place and rate free the best undivided S/N is 28.3 at 14 to 17 au, against 25.8 at 10 au, 23.2 at 8.5 au and 21.4 at infinity (spread 1.28). So the separate code also prefers about 15 au and hence a backward orbit. Same photons, so this is no second detection.
 - Tool D was run again on the S11 1-4 z 27 peak with the list of recently reported objects (SkyDex repository, Zenodo 25157200, JPL-only objects; 3,152 orbits): still no match.
 - S7 1-4 (336, 1813): the ZTF follow-up finds it in two seasons on the published orbit of TESS TNO-8 (see `results/followup/s0007_336_1813.md`). Already published by Han et al. 2026.
+- **Follow-up in DECam images (rules and all results: `results/followup/s0013_s0011_rules_e.txt`), state 13:15 UTC, identity check with the better orbits still to do:** S13 1-3 (869, 1928) and (995, 1995): seen on several nights, including images predicted before they were looked at and not used in the fit; a 52.7 e 0.36 i 18.5 and a 39.6 e 0.25 i 16.7. S13 1-3 (1528, 1959): three nights on one orbit, no unused image tested yet. S11 1-3 (220, 582): one night only so far. S7 1-4 (784, 1742): passes two later ZTF seasons.
+- **S1 1-3 fast (676.8, 1697.3), z 9.1, 17 px/day, about 6 au:** no known object; tool D finds one unlinked MPC tracklet on the track (P10IKok, 2018-08-07, F51, 38 arcsec off, mag 22.0). Follow-up queued.
+- S1 1-3: comet C/2012 K1 (PANSTARRS) found blind at z 14.9.
+- **FIELDS.csv gives wrong sky positions for the second-epoch sectors** (found by the follow-up agent from image headers: S39 1-3 is at RA 264.9 Dec -34.9, the table has 290.7 -33.8). The fields run are right; only the table is off, so do not use it to choose which sector sees a peak again. Second-epoch boxes for E's peaks: `results/followup/predictions_e.json`.
 
 
 ## Fields
@@ -30,7 +34,8 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0020_1_4 | 43/21, 10/2, **6/0** | 2005 UN524 V 21.5 z 19.5; 2010 XS58 V 21.8 z 9.0 | 31 | 7/3, 5/1, **4/0** | 2011 VJ24 V 20.9 z 24.3; 2014 WD510 V 21.8 z 12.1; 2014 WQ509 V 22.1 z 7.9; 1998 XY95 V 22.1 z 10.0 | 25 |
 | 0011_1_4 | 37/14, 6/0, **3/0** | 2019 DN V 20.9 not found; 2013 AZ60 V 21.2 z 19.4; 2012 GM12 V 22.3 z 9.4 | 30 | 6/2, 4/0, **3/0** | 2011 FX62 V 21.2 z 26.5; 2001 FZ173 V 21.4 z 16.2; 2014 GH54 V 21.9 not found; 2012 EE18 V 22.2 z 4.1; 2012 HX87 V 22.3 z 9.1 | 23 |
 | 0018_1_3 | 15/11, 4/1, **1/0** | 2019 UW4 V 21.0 not found; 2010 RG43 V 21.2 not found; 2011 UD63 V 21.2 z 17.6 | 26 | 4/4, 3/1, **2/0** | 2002 TC302 V 20.4 z 39.8; 2014 US224 V 21.4 z 6.2 | 17 |
-| 0001_1_3 | 47/25, 8/1, **2/0** | C/2012 K1 (PANSTARRS) V 20.2 z 14.9; C/2014 Y1 (PANSTARRS) V 21.5 not found | 33 | not done |
+| 0001_1_3 | 47/25, 8/1, **2/0** | C/2012 K1 (PANSTARRS) V 20.2 z 14.9; C/2014 Y1 (PANSTARRS) V 21.5 not found | 33 | 5/3, 1/0, **0/0** | 2014 MC70 V 22.1 z 7.2 | 23 |
+| 0039_1_4 | not done | not done |
 
 Totals at z >= 7.5, known objects included: fast 26 forward, 2 reversed; slow 19 forward, 1 reversed.
 
@@ -59,4 +64,4 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | nothing | not run |
 | 0011_1_4 | fast | 973.4 | 1831.6 | 1610.34 | 13.17 | 1.42 | 15.7 | 27.0 | nothing | not run |
 | 0018_1_3 | slow | 867.1 | 1973.5 | 1802.86 | -4.02 | -0.11 | 32.5 | 9.6 | REPORTED GCT0287, REPORTED GCT0301 | not run |
-| 0001_1_3 | fast | 676.8 | 1697.3 | 1339.25 | 15.97 | 5.76 | 6.0 | 9.1 | not run | not run |
+| 0001_1_3 | fast | 676.8 | 1697.3 | 1339.25 | 15.97 | 5.76 | 6.0 | 9.1 | nothing | not run |
