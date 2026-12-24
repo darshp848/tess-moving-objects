@@ -29,12 +29,15 @@
  "s0007_1_1_slow_fwd_1428_1934": "very probably TESS TNO-1 (Han et al. 2026): same CCD and sector, r 37.3 au there against 38 to 47 au for our orbits, i 21.9 deg inside our range",
  "s0007_1_1_slow_rev_352_375": "reversed",
  "s0011_1_2_fast_fwd_224_1538": "unexplained; clean, r 6.6 au from the curve of its path; ground search under way: results/followup/s11_1_2_two_peaks.md",
- "s0011_1_2_slow_fwd_1848_1333": "unexplained; clean, r about 34 au; S38 1-2 (100% of orbits) is run next: results/followup/s11_1_2_two_peaks.md",
+ "s0011_1_2_slow_fwd_1848_1333": "no match in S38 1-2, which held 100% of its orbits at the same depth: probably not real",
  "s0046_1_4_fast_fwd_721_976": "the S6 1-4 object, 1.8 px from a place pushed before loading",
  "s0038_1_1_slow_fwd_1888_1399": "unexplained, shape 0.77; no orbit computed",
  "s0038_1_1_slow_fwd_2033_1450": "at the threshold and at the CCD edge",
  "s0038_1_1_slow_fwd_365_48": "at the threshold, near the CCD edge",
  "s0038_1_1_fast_fwd_142_2003": "below z 8, near the CCD edge",
  "s0038_1_1_fast_fwd_1509_5": "at the threshold, at the CCD edge",
- "s0038_1_1_fast_fwd_1187_1874": "at the threshold"
+ "s0038_1_1_fast_fwd_1187_1874": "at the threshold",
+ "s0038_1_2_slow_fwd_902_1743": "NSC0474 = GCT0229 (reported by Giorgi and Cerati, no designation): 0.8 px, same speed, direction and brightness",
+ "s0038_1_2_fast_fwd_1194_1848": "comet C/2017 F2 (NEAR), about 2 mag brighter than its catalog value",
+ "s0038_1_2_fast_fwd_480_437": "unexplained, z below 8"
 }

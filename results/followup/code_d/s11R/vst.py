@@ -12,7 +12,7 @@ def gaia():
     fn=D+'gaia_vst.csv'
     import os
     if not os.path.exists(fn):
-        r=requests.get('https://gea.esac.esa.int/tap-server/tap/sync',params=dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',MAXREC=100000,QUERY=f"SELECT ra,dec,pmra,pmdec,phot_g_mean_mag,bp_rp FROM gaiadr3.gaia_source WHERE ra BETWEEN {RA-.5} AND {RA+.5} AND dec BETWEEN {DE-.35} AND {DE+.35} AND phot_g_mean_mag BETWEEN 16 AND 20.5 AND pmra IS NOT NULL AND bp_rp IS NOT NULL"),timeout=110); open(fn,'w').write(r.text)
+        r=requests.get('https://datalab.noirlab.edu/tap/sync',params=dict(REQUEST='doQuery',LANG='ADQL',FORMAT='csv',MAXREC=100000,QUERY=f"SELECT ra,dec,pmra,pmdec,phot_g_mean_mag,bp_rp FROM gaia_dr3.gaia_source WHERE ra BETWEEN {RA-.5} AND {RA+.5} AND dec BETWEEN {DE-.35} AND {DE+.35} AND phot_g_mean_mag BETWEEN 16 AND 20.5 AND pmra IS NOT NULL AND bp_rp IS NOT NULL"),timeout=110); assert not r.text.lstrip().startswith('<'),r.text[-300:]; open(fn,'w').write(r.text)
     g=np.array([[float(v) for v in x.values()] for x in csv.DictReader(open(fn))]); dt=2019.49-2016; x=g[:,5]; return g[:,0]+g[:,2]*dt/3.6e6/cd,g[:,1]+g[:,3]*dt/3.6e6,g[:,4]+.12879-.24662*x+.027464*x**2+.049465*x**3
 def frame(k,gr,gd,gm,add=None):
     """Filtered flux (r 25 = 1 count scale) and noise on the moving grid."""
