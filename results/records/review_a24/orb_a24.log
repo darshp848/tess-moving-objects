@@ -1,0 +1,67 @@
+places 14 nights 11
+--- A: all my DECam places, no TESS (error 0.12 arcsec each): chi2 5.80 for 28 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458339.5 TDB: a 22.20955 +- 0.00097, e 0.33095 +- 0.00002, i 30.12949 +- 0.00002, node 7.90988 +- 0.00007, peri 16.70206 +- 0.00387, M 317.25273 +- 0.00443, q 14.85933 +- 0.00027, r 18.42402 +- 0.00013
+  state (barycentric ICRF, au, au/day): [ 1.090083202188e+01 -8.246837383124e+00 -1.234660986859e+01
+  2.589295308681e-03  2.217878274343e-03  2.675412020448e-03]
+   c4d_140718_041043 r    residual   -0.02   -0.01 arcsec (error 0.12)
+   c4d_140718_042213 r    residual   -0.03   -0.06 arcsec (error 0.12)
+   c4d_150911_004233 r    residual   +0.05   +0.03 arcsec (error 0.12)
+   c4d_160922_235552 r    residual   +0.04   -0.00 arcsec (error 0.12)
+   c4d_170927_005316 r    residual   +0.03   +0.02 arcsec (error 0.12)
+   c4d_171016_024917 i    residual   -0.07   -0.06 arcsec (error 0.12)
+   c4d_171016_025115 r    residual   +0.07   +0.08 arcsec (error 0.12)
+   c4d_180915_045614 r    residual   -0.08   +0.05 arcsec (error 0.12)
+   c4d_180915_045813 i    residual   -0.02   -0.04 arcsec (error 0.12)
+   c4d_181022_011515 z    residual   +0.07   +0.08 arcsec (error 0.12)
+   c4d_181109_004631 g    residual   -0.06   -0.02 arcsec (error 0.12)
+   c4d_201125_020500 i    residual   +0.01   -0.08 arcsec (error 0.12)
+   c4d_230717_093022 r    residual   -0.08   -0.02 arcsec (error 0.12)
+   c4d_230731_035208 z    residual   +0.10   +0.03 arcsec (error 0.12)
+  rms residual 0.055 arcsec per coordinate
+  perturbed start: chi2 5.80, state shift from A [-9.152e-09  7.741e-09  1.170e-08 -1.651e-12 -3.175e-12 -4.047e-12]
+--- B: leave one night out, predict it
+   c4d_140718_041043 r    left out: measured - predicted  +0.09 E  +0.09 N arcsec; orbit 1 sigma 0.13 x 0.11 arcsec; chi2 of the rest 4.8 for 18
+   c4d_140718_042213 r    left out: measured - predicted  +0.10 E  +0.14 N arcsec; orbit 1 sigma 0.13 x 0.11 arcsec; chi2 of the rest 4.8 for 18
+   c4d_150911_004233 r    left out: measured - predicted  -0.06 E  -0.03 N arcsec; orbit 1 sigma 0.06 x 0.05 arcsec; chi2 of the rest 5.5 for 20
+   c4d_160922_235552 r    left out: measured - predicted  -0.04 E  +0.00 N arcsec; orbit 1 sigma 0.05 x 0.04 arcsec; chi2 of the rest 5.7 for 20
+   c4d_170927_005316 r    left out: measured - predicted  -0.04 E  -0.02 N arcsec; orbit 1 sigma 0.05 x 0.03 arcsec; chi2 of the rest 5.7 for 20
+   c4d_171016_024917 i    left out: measured - predicted  +0.07 E  +0.05 N arcsec; orbit 1 sigma 0.05 x 0.04 arcsec; chi2 of the rest 4.4 for 18
+   c4d_171016_025115 r    left out: measured - predicted  -0.07 E  -0.09 N arcsec; orbit 1 sigma 0.05 x 0.04 arcsec; chi2 of the rest 4.4 for 18
+   c4d_180915_045614 r    left out: measured - predicted  +0.10 E  -0.04 N arcsec; orbit 1 sigma 0.06 x 0.03 arcsec; chi2 of the rest 4.9 for 18
+   c4d_180915_045813 i    left out: measured - predicted  +0.04 E  +0.04 N arcsec; orbit 1 sigma 0.06 x 0.03 arcsec; chi2 of the rest 4.9 for 18
+   c4d_181022_011515 z    left out: measured - predicted  -0.09 E  -0.09 N arcsec; orbit 1 sigma 0.05 x 0.04 arcsec; chi2 of the rest 4.8 for 20
+   c4d_181109_004631 g    left out: measured - predicted  +0.07 E  +0.02 N arcsec; orbit 1 sigma 0.05 x 0.05 arcsec; chi2 of the rest 5.5 for 20
+   c4d_201125_020500 i    left out: measured - predicted  -0.01 E  +0.10 N arcsec; orbit 1 sigma 0.11 x 0.05 arcsec; chi2 of the rest 5.2 for 20
+   c4d_230717_093022 r    left out: measured - predicted  +0.16 E  +0.05 N arcsec; orbit 1 sigma 0.11 x 0.09 arcsec; chi2 of the rest 4.8 for 20
+   c4d_230731_035208 z    left out: measured - predicted  -0.18 E  -0.07 N arcsec; orbit 1 sigma 0.10 x 0.10 arcsec; chi2 of the rest 4.4 for 20
+--- C: fit 2014-2017 only -> later: chi2 1.7 for 8
+   c4d_180915_045614 r    measured - predicted   -0.00 E   -0.07 N; 1 sigma 0.31 x 0.19 PA 36
+   c4d_180915_045813 i    measured - predicted   -0.07 E   +0.01 N; 1 sigma 0.31 x 0.19 PA 36
+   c4d_181022_011515 z    measured - predicted   -0.14 E   -0.12 N; 1 sigma 0.35 x 0.09 PA 42
+   c4d_181109_004631 g    measured - predicted   -0.01 E   -0.03 N; 1 sigma 0.36 x 0.08 PA 45
+   c4d_201125_020500 i    measured - predicted   -0.38 E   -0.26 N; 1 sigma 1.60 x 0.17 PA 40
+   c4d_230717_093022 r    measured - predicted   -1.32 E   -1.39 N; 1 sigma 4.93 x 0.83 PA 37
+   c4d_230731_035208 z    measured - predicted   -1.50 E   -1.44 N; 1 sigma 5.00 x 0.82 PA 36
+--- C: fit 2018-2023 only -> earlier: chi2 2.4 for 8
+   c4d_140718_041043 r    measured - predicted   +0.51 E   +0.45 N; 1 sigma 0.76 x 0.16 PA 58
+   c4d_140718_042213 r    measured - predicted   +0.52 E   +0.50 N; 1 sigma 0.76 x 0.16 PA 58
+   c4d_150911_004233 r    measured - predicted   +0.34 E   +0.28 N; 1 sigma 0.57 x 0.11 PA 60
+   c4d_160922_235552 r    measured - predicted   +0.16 E   +0.20 N; 1 sigma 0.35 x 0.08 PA 57
+   c4d_170927_005316 r    measured - predicted   +0.03 E   +0.09 N; 1 sigma 0.17 x 0.07 PA 52
+   c4d_171016_024917 i    measured - predicted   +0.16 E   +0.14 N; 1 sigma 0.17 x 0.06 PA 60
+   c4d_171016_025115 r    measured - predicted   +0.01 E   -0.00 N; 1 sigma 0.17 x 0.06 PA 60
+--- C: fit first 3 nights (2014, 2015, 2016) -> rest: chi2 0.1 for 2
+   c4d_170927_005316 r    measured - predicted   -0.17 E   -0.17 N; 1 sigma 0.86 x 0.22 PA 40
+   c4d_171016_024917 i    measured - predicted   -0.07 E   -0.11 N; 1 sigma 0.91 x 0.17 PA 43
+   c4d_171016_025115 r    measured - predicted   -0.22 E   -0.25 N; 1 sigma 0.91 x 0.17 PA 43
+   c4d_180915_045614 r    measured - predicted   -0.42 E   -0.50 N; 1 sigma 2.39 x 0.41 PA 42
+   c4d_180915_045813 i    measured - predicted   -0.49 E   -0.42 N; 1 sigma 2.39 x 0.41 PA 42
+   c4d_181022_011515 z    measured - predicted   -0.57 E   -0.57 N; 1 sigma 2.52 x 0.27 PA 43
+   c4d_181109_004631 g    measured - predicted   -0.45 E   -0.50 N; 1 sigma 2.58 x 0.24 PA 43
+   c4d_201125_020500 i    measured - predicted   -1.71 E   -1.82 N; 1 sigma 8.54 x 0.46 PA 40
+   c4d_230717_093022 r    measured - predicted   -4.95 E   -6.13 N; 1 sigma 24.53 x 1.44 PA 36
+   c4d_230731_035208 z    measured - predicted   -5.16 E   -6.23 N; 1 sigma 24.81 x 1.43 PA 36
+--- D: ground-only orbit A at the TESS peaks (pixels, 0-based trimmed, as known.sky2pix)
+   S1 failed: TypeError 'NoneType' object is not callable
+   S28 1-2 peak (126.7, 1046.1) z 8.1 | orbit A at reference time BTJD 2074.5: (126.43, 1046.02), orbit scatter 0.003 x 0.002 px; peak - orbit: +0.27, +0.08 px | at first frame (220.8, 1039.9), last (31.5, 1063.6); delta 16.60 au
+   S69 1-4 peak (1066.2, 1675.2) z 8.8 | orbit A at reference time BTJD 3195.5: (1059.95, 1676.57), orbit scatter 0.005 x 0.004 px; peak - orbit: +6.25, -1.37 px | at first frame (950.6, 1692.9), last (1162.2, 1652.0); delta 15.33 au

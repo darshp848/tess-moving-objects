@@ -1,0 +1,6 @@
+1 header keys ['key', 't0', 't1', 'header'] t0 1325.3130924074073 t1 1353.1672141666666 mid ref 1339.5
+  S1 peak (1338.5, 470.8); orbit A at BTJD 1339.5: (1336.58, 470.63); peak - orbit +1.92 +0.17 px = along track -1.89, across -0.37 px; motion 7.32 px/day; nearest approach of the path to the peak 1.93 px at BTJD 1339.5
+69 header keys ['key', 't0', 't1', 'header'] t0 3182.3493076851855 t1 3208.1386331481485 mid ref 3195.5
+  S69 peak (1066.2, 1675.2); orbit A at BTJD 3195.5: (1059.95, 1676.57); peak - orbit +6.25 -1.37 px = along track +6.40, across -0.17 px; motion 8.38 px/day; nearest approach of the path to the peak 2.25 px at BTJD 3196.5
+28 header keys ['key', 't0', 't1', 'header'] t0 2061.84750212963 t1 2087.0974461111114 mid ref 2074.5
+  S28 peak (126.7, 1046.1); orbit A at BTJD 2074.5: (126.43, 1046.02); peak - orbit +0.27 +0.08 px = along track -0.25, across -0.12 px; motion 7.57 px/day; nearest approach of the path to the peak 0.28 px at BTJD 2074.5

@@ -1,0 +1,19 @@
+extra exposures 40 measured 37 other: [('c4d_161002_001645', 'off chip'), ('c4d_161002_001844', 'off chip'), ('c4d_230730_072738', 'off chip')]
+on a bright star (no test): ['c4d_150912_011611', 'c4d_150912_011806', 'c4d_161006_000515']
+g clean 13 | S/N at place >=5: 6 | 3-5: 2 | <3: [('c4d_140718_040938', 2.3, 'depth5 23.46'), ('c4d_140718_042431', 0.9, 'depth5 23.24'), ('c4d_140718_042539', 2.0, 'depth5 23.22'), ('c4d_140718_042649', 2.5, 'depth5 23.15'), ('c4d_150908_013201', 1.0, 'depth5 22.97')]
+r clean 6 | S/N at place >=5: 6 | 3-5: 0 | <3: []
+i clean 4 | S/N at place >=5: 4 | 3-5: 0 | <3: []
+z clean 11 | S/N at place >=5: 7 | 3-5: 2 | <3: [('c4d_170929_000418', 2.3, 'depth5 21.80'), ('c4d_171004_001417', -0.2, 'depth5 20.75')]
+clean total 34 S/N>=5 at the orbit place: 23
+failed night c4d_181108_014019 r S/N at place 17.8, centroid offset +0.00 -0.03 arcsec, mag 22.61
+failed night c4d_211118_010444 z S/N at place 11.7, centroid offset +0.03 +0.04 arcsec, mag 21.69
+failed night c4d_220702_084144 g S/N at place 7.6, centroid offset -0.07 -0.02 arcsec, mag 23.35
+g mags of the 14: [23.44]
+r mags of the 14: [23.01, 22.77, 22.91, 22.94, 22.76, 22.76, 22.84]
+i mags of the 14: [22.11, 22.36, 22.69]
+z mags of the 14: [22.01]
+{'a': [22.20955, 0.00097], 'e': [0.33095, 2e-05], 'i': [30.12949, 2e-05], 'node': [7.90988, 7e-05], 'peri': [16.70206, 0.00387], 'M': [317.25273, 0.00443], 'q': [14.85933, 0.00027], 'r': [18.42402, 0.00013]} chi2 5.8 rms 0.055
+leave-one-night-out: largest offset 0.19 arcsec [('140718_042213', 0.1, 0.14), ('230717_093022', 0.16, 0.05), ('230731_035208', -0.18, -0.07)]
+2014-2017 only -> later largest offset 2.08 arcsec at c4d_230731_035208 z (1 sigma 5.00 x 0.82)
+2018-2023 only -> earlier largest offset 0.72 arcsec at c4d_140718_042213 r (1 sigma 0.76 x 0.16)
+first 3 nights (2014, 2015, 2016) -> rest largest offset 8.09 arcsec at c4d_230731_035208 z (1 sigma 24.81 x 1.43)
