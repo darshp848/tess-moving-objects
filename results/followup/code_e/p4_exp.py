@@ -3,10 +3,10 @@ import sys, json, csv, io, pickle, numpy as np, joint as j, cloud as c, nbody, p
 import archives as A
 from astropy.time import Time
 from search import orbit
-g = json.load(open('/root/work/fu13/p4obs.json')) + (json.load(open(sys.argv[1])) if len(sys.argv) > 1 else []); m = j.J('p4', [j.T('s0039_1_4', 1292.0, 39)], g); f = m.fit(pickle.load(open('/root/work/fu13/p4three.pkl', 'rb'))['p']); j.show(f, m); pickle.dump({k: f[k] for k in ('p', 'C', 'chi', 'el')}, open('/root/work/fu13/p4now.pkl', 'wb'))
+g = json.load(open('/root/work/fu13/p4obs.json')) + (json.load(open(sys.argv[1])) if len(sys.argv) > 1 else []); m = j.J('p4', [j.T('s0039_1_4', 1292.0, 39)], g); f = m.fit(pickle.load(open('/root/work/fu13/p4now.pkl', 'rb'))['p']); j.show(f, m); pickle.dump({k: f[k] for k in ('p', 'C', 'chi', 'el')}, open('/root/work/fu13/p4now.pkl', 'wb'))
 if __name__ == '__main__':
     R = {}
-    for a in np.arange(57800, 60700, 365.):
+    for a in np.arange(56200, 60700, 365.):
         P, S = nbody.where(f, [a + 180], 1); Q = orbit.Orbits(S['bary'][:1], S['jd'][:1], 2456100, 2460900); jd = np.floor(a + 180 + 2400000.5); from search import known
         i = int(round((jd - Q.t[0]) / (Q.t[1] - Q.t[0]))); s, sv = known.sun_state(Q.t[i]); e = A.state_to_elements(Q.X[i, :, 0] - s[0], Q.V[i, :, 0] - sv[0], Q.t[i] - 2400000.5); d = lambda t: Time(t, format='mjd').to_datetime().strftime('%Y %m %d')
         q = dict(lang='en', search='orbel', epoch=f"{e['epoch'] + 2400000.5:.5f}", a=f"{e['a']:.7f}", e=f"{e['e']:.7f}", i=f"{e['i']:.6f}", longi=f"{e['node']:.6f}", peri=f"{e['peri']:.6f}", anom=f"{e['M']:.6f}", epoch1=d(a), epoch2=d(a + 365), eellipse='', eunits='arcseconds', extres='no', xyres='no', format='tsv')
