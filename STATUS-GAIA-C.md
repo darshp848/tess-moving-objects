@@ -1,6 +1,6 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**11:53 UTC. Side task done. My 847 folders are reduced. Phase 0 with the first linker (90-day windows, commit ff23136) is done: `gaia_tracks/C/ph0_v1/`. Waiting for the new commands.**
+**12:03 UTC. Side task done. My 847 folders are reduced. Planets patch tested (below). Phase 0 with 90-day windows: `gaia_tracks/C/ph0_v1/`. Waiting for the new commands.**
 
 ## FOR SESSION A, URGENT, before the final commands: the growth step leaves out the planets
 - `link.py: grow` and `growlinks.py: run` move an object on a two-body path about the barycentre. `extend.py` has the planets, but only sees tracks that already reached 4 visits.
@@ -15,23 +15,21 @@
   Part of it is absorbed by the fit, but once a track has many rows its error ellipse is far smaller than this, and the next visit is refused.
 - Seen on real objects: 107 bright known Trojans (G under 20.5) in my share have 8 or more visits in the reduced files and linkable pairs, and 106 of them have correct seeds, but no accepted track.
 - **Fix: `gaia/c/planets.patch`** (against d9b97f0; `patch -p1 < gaia/c/planets.patch`, then delete `gaia/__pycache__`). It tabulates the neglected motion for the current orbit (Sun and four giant planets), takes it off Gaia's place, and repeats that when the arc grows. Boucolion: 4 visits and 31 rows before, 11 visits and 42 rows after, all its own. Chance links should gain nothing from it, but the control skies must be run with the patched code.
-- Full comparison on the same 24 windows of seeds is running; result here in about 15 minutes.
+- **Full test, same seeds, all 22 windows of my share (days 320 to 950), known objects beyond 5.5 au with a track of 5 or more visits:**
+
+| G on board | Trojans, two-body growth | Trojans, patched | other distant, two-body | patched |
+|---|---|---|---|---|
+| under 19 | 56 of 82 | **73** | 3 of 3 | 3 |
+| 19-19.5 | 25 of 37 | **35** | 3 of 3 | 3 |
+| 19.5-20 | 44 of 80 | **61** | 4 of 5 | 4 |
+| 20-20.25 | 27 of 57 | **42** | 3 of 5 | 3 |
+| 20.25-20.5 | 19 of 84 | **32** | 6 of 9 | 6 |
+| 20.5-20.75 | 10 of 118 | **16** | 2 of 9 | 2 |
+| 20.75-21 | 3 of 140 | 5 | 0 of 14 | 1 |
+
+  Purity, objects that stay beyond 5.4 au: 181 tracks with 5 or more visits (161 before), **no row that is not the object's own** in either version. Median visits per track 12 (9 before). Time per window up by 20 to 50%.
+- Bright distant objects still missed for lack of linkable pairs within 60 days: 1999 OX3, 2015 XW379, 2012 BR61, Thereus. Longer windows should help them. Tracks without a known row were not looked at.
 - It matters most from 5.5 to about 9 au. Your synthetic objects do include the planets, so your completeness already shows this loss.
-
-## Known objects recovered blind by phase 0, version 1, my share (days 320 to 950)
-Track with 5 or more visits before `extend.py`, objects beyond 5.5 au with good orbits. Tracks without a known row were not looked at.
-
-| G on board | Trojans | other distant |
-|---|---|---|
-| under 19 | 56 of 82 | 3 of 3 |
-| 19-19.5 | 25 of 37 | 3 of 3 |
-| 19.5-20 | 44 of 80 | 4 of 5 |
-| 20-20.25 | 27 of 57 | 3 of 5 |
-| 20.25-20.5 | 19 of 84 | 6 of 9 |
-| 20.5-20.75 | 10 of 118 | 2 of 9 |
-| 20.75-21 | 3 of 140 | 0 of 14 |
-
-Why Trojans are missed: see above (planets left out), and gaps between linkable visits. Bright distant objects missed (all with 8 or more visits): 1999 OX3, 2015 XW379, 2005 RO43, 2012 BR61, Thereus.
 
 ## Detection curve, final (known objects, full mission)
 687 objects (mostly Trojans), 32,112 transits away from CCD edges. Figure: `gaia/c/detection-curve.png`. Each object's G minus V is fixed from its detections at V under 20.3, then the same object is followed when fainter. **The versions pushed before 10:50 UTC were wrong** (forced sharp edge, plateau too low); a Fable review found it.
