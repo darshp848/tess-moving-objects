@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-13:34 UTC, 24 Dec 2026.
+13:58 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -12,12 +12,13 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 |---|---|---|---|---|---|
 | s0010_1_3 | 39:13 / 7:0 / 2:0 | 27 30 33 37 39 | 10:1 / 6:0 / 5:0 | 12 20 25 31 36 | 9 |
 | s0005_1_3 | 12:15 / 2:0 / 0:0 | 27 31 35 38 41 | 8:1 / 8:0 / 5:0 | 16 22 27 35 39 | 13 |
-| s0029_1_3 | - | - | - | - | 0 |
+| s0029_1_3 | 34:12 / 7:1 / 0:0 | 26 29 32 34 37 | 1:0 / 1:0 / 1:0 | 12 16 23 29 33 | 17 |
+| s0035_1_3 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 2 fields, forward:reversed: 51:28 at 6.5, 9:0 at 7, 2:0 at 7.5, 2:0 at 8.  
-Total 1 to 6 px/day, 2 fields, forward:reversed: 18:2 at 6.5, 14:0 at 7, 10:0 at 7.5, 8:0 at 8.  
+Total 6 to 18 px/day, 3 fields, forward:reversed: 85:40 at 6.5, 16:1 at 7, 2:0 at 7.5, 2:0 at 8.  
+Total 1 to 6 px/day, 3 fields, forward:reversed: 19:2 at 6.5, 15:0 at 7, 11:0 at 7.5, 9:0 at 8.  
 
-Claimed, not finished: s0029_1_3.
+Claimed, not finished: s0035_1_3.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -41,6 +42,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0005_1_3_slow_fwd2 | 1339.4, 1710.6 | 4.61, 0.02 | 29.9 | 16.55 | 22.0 | 0.96 | (523751) 2014 UU224 |
 | s0005_1_3_slow_fwd3 | 343.0, 1774.5 | 3.93, 0.31 | 39.9 | 15.91 | 21.9 | 0.9 | (15874) 1996 TL66 |
 | s0005_1_3_slow_fwd4 | 1431.2, 1305.1 | 3.65, -0.24 | 36.6 | 8.65 | 22.7 | 0.85 | (523622) 2007 TG422 |
+| s0029_1_3_slow_fwd1 | 640.8, 2037.9 | 3.66, 0.12 | 49.2 | 10.83 | 22.3 | 0.88 | (686073) 2010 PT66 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -54,5 +56,5 @@ The full known-object check belongs to session K. V is the value printed by the 
 | 0 to 20 | 0 | 0 | 0 |
 | 20 to 21 | 2 | 2 | 2 |
 | 21 to 21.5 | 1 | 1 | 1 |
-| 21.5 to 22 | 5 | 5 | 5 |
-| 22 to 22.5 | 8 | 5 | 2 |
+| 21.5 to 22 | 6 | 6 | 6 |
+| 22 to 22.5 | 9 | 5 | 2 |
