@@ -488,5 +488,19 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 2.89
+},
+{
+"state": "fewer than 4 images of other nights",
+"n": 4,
+"nref": 1,
+"key": [
+2459522,
+"catalina_lemmon",
+"n38045"
+],
+"night": "2021-11-04",
+"G_exp": 22.41,
+"exp": 30.0,
+"n_listed": 4
 }
 ]

@@ -627,5 +627,75 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 4.57
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 14,
+"utc": "2021-12-12 08:43:48.8",
+"jd_mid": 2459560.863759333,
+"sn": 4.58,
+"dE": 0.175,
+"dN": 0.493,
+"G": 21.91,
+"G_err": 0.24,
+"sn_exact": 4.42,
+"flux_exact": 1.0460516933275015,
+"err_exact": 0.2365151405327863,
+"static_sn": -1.06,
+"static_flux": -0.12541804136884885,
+"star_near": false,
+"noise_scale": 0.98,
+"zero": 0.09,
+"fwhm": 2.87,
+"m5_images": [
+21.18,
+21.26,
+21.1,
+21.17
+],
+"images": [
+"i52_20211212_1c_u1p40n_01_0001.arch",
+"i52_20211212_1c_u1p40n_01_0002.arch",
+"i52_20211212_1c_u1p40n_01_0003.arch",
+"i52_20211212_1c_u1p40n_01_0004.arch"
+],
+"per_image": [
+4.13,
+1.96,
+3.17,
+1.01
+],
+"best_width": 0.85,
+"sn_without_best": 3.56,
+"widths": [
+4.07,
+4.49,
+4.59,
+4.58,
+4.46,
+4.19,
+3.72
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 0,
+"control_max": 3.14,
+"pos_err": 0.4,
+"refs": [
+"20211128",
+"20211201"
+],
+"place_orbit": "A11 start",
+"key": [
+2459560,
+"catalina_lemmon",
+"u1p40n"
+],
+"night": "2021-12-12",
+"G_exp": 22.18,
+"exp": 58.0,
+"n_listed": 4,
+"sn_expected": 3.58
 }
 ]
