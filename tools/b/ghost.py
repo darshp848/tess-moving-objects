@@ -48,7 +48,7 @@ for _ in range(400):
 sc = 1.4826 * np.median(abs(np.array(nul) - np.median(nul))); a, b = sums(e, iv, c0, P1); print(f'S/N on path {a.sum() / math.sqrt(b.sum()) / sc:.1f} (scale {sc:.2f}, {len(nul)} nearby paths), flux {a.sum() / b.sum():.2f} e/s')
 print('alpha  best S/N over distance and small shifts')
 best = {}
-for al in np.arange(-1, 3.01, .25):
+for al in ([] if 'crosstalk' in sys.argv else np.arange(-1, 3.01, .25)):
     q = (-9, None)
     for d in np.geomspace(4.5, 16, 12):
         P = path(al, d)
@@ -57,8 +57,9 @@ for al in np.arange(-1, 3.01, .25):
                 a, b = sums(e, iv, c0, P + [dx, dy]); s = a.sum() / math.sqrt(b.sum()) / sc
                 if s > q[0]: q = (s, round(float(d), 1), dx, dy)
     best[al] = q[0]; print(f'{al:5.2f}  {q[0]:.2f}  d {q[1]} shift {q[2:]}', flush=True)
-al = np.array(list(best)); z2 = np.array(list(best.values())) ** 2 / 2; k = z2.argmax(); k = min(max(k, 2), len(al) - 3); f = np.polyfit(al[k - 2:k + 3], z2[k - 2:k + 3], 2)
-print(f'parallax amplitude {-f[1] / 2 / f[0]:.2f} +- {1 / math.sqrt(max(-2 * f[0], 1e-9)):.2f}   (1 = object seen from TESS, 0 = none)')
+if best:
+    al = np.array(list(best)); z2 = np.array(list(best.values())) ** 2 / 2; k = z2.argmax(); k = min(max(k, 2), len(al) - 3); f = np.polyfit(al[k - 2:k + 3], z2[k - 2:k + 3], 2)
+    print(f'parallax amplitude {-f[1] / 2 / f[0]:.2f} +- {1 / math.sqrt(max(-2 * f[0], 1e-9)):.2f}   (1 = object seen from TESS, 0 = none)')
 out = int(h['x']) // 512
 for o in range(4):
     for mir in (0, 1):
