@@ -15,4 +15,4 @@ for c,(k,b,ra,de) in enumerate(I):
             if z is not None: st.append(np.clip(z,-6,12))
     for r,(z,t) in enumerate(((cut(me[0]),f'20{k[4:6]}-{k[6:8]}-{k[8:10]} {b}'),(np.mean(st,0)*np.sqrt(len(st)),f'same place, {len(st)} other images'))):
         a=ax[r,c]; a.imshow(z[:,::-1],origin='lower',vmin=-3,vmax=9,cmap='gray'); a.set_title(t,fontsize=9); a.axis('off'); a.plot([n-9,n-4],[n,n],'c-',lw=.8); a.plot([n,n],[n+4,n+9],'c-',lw=.8)
-f.suptitle('Peak 3: DECam exposures at the measured places (11.8 arcsec wide, north up, east left). Lower row: mean of images from other nights',fontsize=10); f.tight_layout(); f.savefig('/home/user/tess-moving-objects/results/followup/peak3_decam.png',dpi=65)
+f.suptitle('Peak 3: DECam exposures at the measured places (11.8 arcsec wide, north up, east left). Lower row: mean of images from other nights',fontsize=10); f.tight_layout(); f.savefig('REPO/results/followup/peak3_decam.png',dpi=65)

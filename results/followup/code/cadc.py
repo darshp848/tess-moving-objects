@@ -1,4 +1,4 @@
-import sys,pickle,numpy as np,csv,io,re,json; sys.path.insert(0,'/home/user/tess-moving-objects')
+import sys,pickle,numpy as np,csv,io,re,json; sys.path.insert(0,'REPO')
 from concurrent.futures import ThreadPoolExecutor
 from search import orbit,known
 S='/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/'; w=sys.argv[1]; Y=float(sys.argv[2])

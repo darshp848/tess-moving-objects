@@ -1,5 +1,5 @@
 S='/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/'
-import sys,json,pickle,numpy as np; sys.path.insert(0,'/home/user/tess-moving-objects')
+import sys,json,pickle,numpy as np; sys.path.insert(0,'REPO')
 from search import orbit,known; from astropy.time import Time; from astropy.coordinates import EarthLocation; import astropy.units as U
 h,P=pickle.load(open(S+'j3.pkl','rb')); r=np.random.default_rng(0); ch=P['chain']; k=r.choice(len(ch),min(20000,len(ch)),replace=False); q=orbit.pack(P['frame'],ch[k],P['chain_z'][k]); T0=2457000+P['t0']; O=orbit.Orbits(q['bary'],q['jd'],T0-10,T0+130,h=2.); loc=EarthLocation.from_geodetic(-155.4689*U.deg,19.8253*U.deg,4204*U.m)
 N=json.load(open(S+'cf2.json')); E=[];Nn=[];SN=[];PH=[];FL=[];days=[]

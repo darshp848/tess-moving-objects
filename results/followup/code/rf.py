@@ -1,5 +1,5 @@
 S='/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/'
-import sys,json,pickle,numpy as np; sys.path[:0]=['/home/user/tess-moving-objects',S+'tools/b']
+import sys,json,pickle,numpy as np; sys.path[:0]=['REPO',S+'tools/b']
 from search import orbit,known; from astropy.time import Time; from astropy.coordinates import EarthLocation; import astropy.units as U
 SITE=dict(cfht=(-155.4689,19.8253,4204),decam=(-70.8065,-30.1690,2207),hsc=(-155.4761,19.8255,4139),ps1=(-156.2569,20.7082,3055),ztf=(-116.863,33.356,1712))
 h,P=pickle.load(open(S+'j3.pkl','rb')); T0=2457000+P['t0']; fr=P['frame']; ch=P['chain']; mu=np.median(ch,0); Lc=np.linalg.cholesky(np.cov(ch.T))

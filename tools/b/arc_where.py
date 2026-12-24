@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Where a ZTF orbit (chain of arc.py) falls on TESS CCDs, and which saved peaks of any branch lie there.  arc_where.py START.json CHAIN.pkl [DAYS]
-Two-body orbits, seen from TESS. Reports the 95% region; peaks count when inside it widened by 15 px, speed within 0.5 px/day."""
+Two-body orbits, seen from TESS. Local result files count too. Reports the 95% region; peaks count when inside it widened by 15 px, speed within 0.5 px/day."""
 import sys, os, json, pickle, re, subprocess, numpy as np
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path[:0] = [R, os.path.join(R, 'tools', 'b')]
 import arc; from search import known, orbit

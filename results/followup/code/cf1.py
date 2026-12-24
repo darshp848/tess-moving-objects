@@ -1,4 +1,4 @@
-import sys,pickle,json,io,glob,os,numpy as np,requests; sys.path.insert(0,'/home/user/tess-moving-objects')
+import sys,pickle,json,io,glob,os,numpy as np,requests; sys.path.insert(0,'REPO')
 from astropy.io import fits; from astropy.wcs import WCS; from astropy.time import Time; from astropy.coordinates import EarthLocation; import astropy.units as U
 from search import orbit,known; from scipy.ndimage import map_coordinates,gaussian_filter; import warnings; warnings.filterwarnings('ignore')
 S='/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/'
