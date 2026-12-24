@@ -29,3 +29,11 @@ Links with c1 >= 0.05 are only counted, not listed one by one, unless a third se
 3. **c1** = expected chance links of the first peak with the forward peaks of the second list that match no known object, each with its own speed, put at random places on the CCD (reversed peaks for a reversed first peak). In practice nearly all of it comes from the partner itself. Its counting error is given.
 4. **Desk (a)**: reversed lists, scaled by the number of pairs tried, separately for fast-fast, slow-slow and mixed. **Desk (b)**: forward lists with every second-sector peak put at random places of its CCD, at least 100 px away; copies of pairs that link in their true place are left out.
 5. The rule for "linked candidate" stays: no known object, c1 < 0.05, desk numbers (a) and (b) below 0.5.
+
+## Version 3, 24 December 2026, 14:40 UTC: the strength of the peaks counts
+**What had been seen.** The round of 14:37 UTC with version 2 verdicts for all its links. So this change is not blind for them, and `LINKS.md` shows the version 2 verdict beside the new one for every link.
+**Why.** c1 takes the partner peak as given (outside review, 13:37 UTC, before those links existed). It therefore gives two peaks of z 6.6 the same rank as two of z 25, although strong false peaks are rare. The null links are nearly all made of peaks near 6.5.
+- **c3** = expected number of links between this first peak and an average list on the second CCD, made of all unmatched forward peaks of that range from all lists that are at least as strong as the partner (own speed and direction to the ecliptic, random places), times the share of unmatched forward peaks at least as strong as the first peak. Real unknown objects are in that pool, so c3 is on the high side.
+- c3 is computed in the same way for the links of the null lists. **Desk numbers (a), (a2) and (b) now count null links with a c3 as small as this one.**
+- **Linked candidate:** passes T, no known object, c3 < 0.01, and desk (a) and (b) below 0.5. **Possible link:** c3 < 0.01 and a desk number of 0.5 or more. The rest is chance level.
+- c1, c2 and the version 2 verdict stay in the table.

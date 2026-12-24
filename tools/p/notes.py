@@ -31,9 +31,17 @@ def about(p):
     return kind, txt
 
 
+def states():
+    import csv; from lite import R
+    return [r for r in csv.DictReader(open(R / 'tools/p/states.csv')) if r['state'].startswith('known')]
+
+
 def label(P):
     """Adds note, kind; a peak that the owner matched to a known or reported object gets its `known` name from the note."""
+    K = states()
     for p in P:
         if p['dir'] == 'fwd':
+            for r in K:
+                if (r['field'], r['range']) == tuple(p['key']) and abs(float(r['x']) - p['x']) < 1.5 and abs(float(r['y']) - p['y']) < 1.5: p['known'] = p['known'] or re.sub(r'^known[^:]*:\s*|\s*[=(].*$', '', r['state'])
             p['kind'], p['note'] = about(p)
             if p['kind'] == 'known' and not p['known']: m = re.search(r'(?:MATCH|REPORTED|ALREADY KNOWN:?|Probably)\s+([^,;|"/]{3,40})', p['note']); p['known'] = m[1].strip() if m else 'see owner\'s note'

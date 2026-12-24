@@ -122,9 +122,9 @@ def pooled(a):
     import desk, link_all as A
     tr, (s, c, k), pool, nlists, seed = a; pool = [q for q in pool if q['z'] >= tr['zmin']]
     if not pool: return 0., 0
-    rng = np.random.default_rng(seed); n = min(len(pool), 80); headers([s], (c,), (k,)); f = Fake(s, c, k, [pool[i] for i in rng.choice(len(pool), n, replace=False)], pool[0]['key'][1])
+    rng = np.random.default_rng(seed); n = min(len(pool), 1500); headers([s], (c,), (k,)); f = Fake(s, c, k, [pool[i] for i in rng.choice(len(pool), n, replace=False)], pool[0]['key'][1])
     if len(f.pk['fwd']) == 0: return 0., 0
-    S = desk.Src(tr, {s: f.pk0}); r, nl, _ = A.chance1(S, f, rng, 120000, 600, 30); return r * len(pool) / n / nlists, nl
+    S = desk.Src(tr, {s: f.pk0}); r, nl, _ = A.chance1(S, f, rng, 150000, 250, 20); return r * len(pool) / n / nlists, nl
 
 
 COST = lambda s: 12 if s < 27 else 22 if s < 56 else 45
