@@ -1,4 +1,4 @@
-"""Is a pair of tracks a reported object whose place along the orbit was not published?
+"""UNFINISHED: prints the joint orbit only; the comparison with reported orbits was not written. No result rests on it. Is a pair of tracks a reported object whose place along the orbit was not published?
 Each reported orbit (a, e, i, node, peri fixed as printed) is moved with ONE free number, the mean anomaly, to both sectors at once and compared with the two tracks (5 places each, 20 days).
   PYTHONPATH=tools/p:tools/c python reported.py SUPP.json.gz F1 MODE1 X1 Y1 F2 MODE2 X2 Y2     run in a worktree of branch linker
 Two readings of the printed elements are tried: around the Sun and around the barycentre. Two-body motion for two years (error far below a pixel). All other reported orbits are the controls."""

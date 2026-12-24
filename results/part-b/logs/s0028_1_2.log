@@ -1,0 +1,106 @@
+5s frames 5/3464
+19s frames 167/3464
+32s frames 305/3464
+45s frames 455/3464
+60s frames 605/3464
+73s frames 755/3464
+86s frames 911/3464
+98s frames 1055/3464
+114s frames 1205/3464
+129s frames 1343/3464
+143s frames 1511/3464
+158s frames 1649/3464
+174s frames 1795/3464
+189s frames 1939/3464
+213s frames 2155/3464
+221s frames 2233/3464
+239s frames 2383/3464
+263s frames 2593/3464
+273s frames 2689/3464
+289s frames 2839/3464
+305s frames 3001/3464
+319s frames 3145/3464
+335s frames 3307/3464
+349s frames 3452/3464
+loaded s0028_1_2 579 bins 352s
+  9027 coarse, 1648 near the chip, 7 go to Horizons, 2 s
+  Horizons done, 3 s
+  own orbit minus JPL, px: median 0.003, 90% 0.035, over 1 px: []
+  1103 objects, 0.34 MB, 3 s: /home/user/run-0af6b87/known/s0028_c1_ccd2.json
+known asteroids masked: 207
+clean fast row 0 51s
+clean fast row 128 54s
+clean fast row 256 54s
+clean fast row 384 54s
+clean fast row 512 97s
+clean fast row 640 106s
+clean fast row 768 106s
+clean fast row 896 106s
+clean fast row 1024 139s
+clean fast row 1152 156s
+clean fast row 1280 157s
+clean fast row 1408 157s
+clean fast row 1536 180s
+clean fast row 1664 198s
+clean fast row 1792 199s
+clean fast row 1920 199s
+18s search fast tiles 4/64 top {1: 6.7, -1: 6.3}
+34s search fast tiles 8/64 top {1: 6.8, -1: 6.0}
+52s search fast tiles 12/64 top {1: 10.0, -1: 6.2}
+67s search fast tiles 16/64 top {1: 6.4, -1: 6.7}
+80s search fast tiles 20/64 top {1: 8.2, -1: 6.4}
+94s search fast tiles 24/64 top {1: 7.7, -1: 6.4}
+110s search fast tiles 28/64 top {1: 6.6, -1: 6.2}
+124s search fast tiles 32/64 top {1: 6.4, -1: 6.7}
+140s search fast tiles 36/64 top {1: 6.8, -1: 6.7}
+152s search fast tiles 40/64 top {1: 6.6, -1: 6.5}
+165s search fast tiles 44/64 top {1: 6.0, -1: 6.4}
+177s search fast tiles 48/64 top {1: 6.6, -1: 6.1}
+190s search fast tiles 52/64 top {1: 6.3, -1: 6.6}
+206s search fast tiles 56/64 top {1: 6.9, -1: 6.9}
+218s search fast tiles 60/64 top {1: 6.6, -1: 6.9}
+229s search fast tiles 64/64 top {1: 6.7, -1: 6.0}
+FIELD s0028_1_2 fwd {'6.5': 72, '6.75': 18, '7': 8, '7.25': 5, '7.5': 3, '7.75': 3, '8': 3, '9': 2} rev {'6.5': 50, '6.75': 15, '7': 3, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [28.43, 32.15, 36.71, 40.2, 43.53] time {'load': 352, 'clean': 199, 'search': 229, 'depth': 92}
+  PEAK z 16.3 x 752.4 y 356.6 v -11.50 -1.01 V 21.5 shape 0.89 [{'name': 'C/2011 J2 (LINEAR)', 'V': 22.99, 'sep': 1.1}]
+  PEAK z 11.5 x 1386.2 y 1590.2 v -11.21 -0.21 V 22.3 shape 0.95 [{'name': '(773892) 2022 SJ21', 'V': 22.12, 'sep': 0.2}]
+  PEAK z 8.1 x 126.7 y 1046.1 v -7.55 0.94 V 22.8 shape 0.77 []
+  KNOWN {'name': '2016 QF99', 'V': 20.99, 'rate': 18.2, 'r': 1.674, 'x': 1876.8, 'y': 1931.5, 'on_chip': [2064.34, 2087.34], 'z': None}
+  KNOWN {'name': '2020 OP4', 'V': 21.28, 'rate': 10.64, 'r': 1.487, 'x': 1299.8, 'y': 1873.0, 'on_chip': [2061.84, 2084.34], 'z': None}
+  KNOWN {'name': '(523709) 2014 JD80', 'V': 22.0, 'rate': 7.22, 'r': 19.331, 'x': 19.7, 'y': 1057.4, 'on_chip': [2061.84, 2067.59], 'z': None}
+  KNOWN {'name': '(773892) 2022 SJ21', 'V': 22.12, 'rate': 11.2, 'r': 11.179, 'x': 1382.5, 'y': 1593.9, 'on_chip': [2061.84, 2087.34], 'z': 11.514651545362184}
+known asteroids masked: 207
+clean slow row 0 14s
+clean slow row 128 14s
+clean slow row 256 14s
+clean slow row 384 14s
+clean slow row 512 22s
+clean slow row 640 22s
+clean slow row 768 23s
+clean slow row 896 24s
+clean slow row 1024 31s
+clean slow row 1152 32s
+clean slow row 1280 32s
+clean slow row 1408 32s
+clean slow row 1536 44s
+clean slow row 1664 44s
+clean slow row 1792 44s
+clean slow row 1920 44s
+2s search slow tiles 4/64 top {1: 6.1, -1: 6.3}
+4s search slow tiles 8/64 top {1: 6.1, -1: 7.2}
+4s search slow tiles 12/64 top {1: 5.7, -1: 0}
+5s search slow tiles 16/64 top {1: 6.2, -1: 6.4}
+6s search slow tiles 20/64 top {1: 0, -1: 6.7}
+7s search slow tiles 24/64 top {1: 6.6, -1: 7.2}
+8s search slow tiles 28/64 top {1: 6.1, -1: 6.2}
+9s search slow tiles 32/64 top {1: 0, -1: 5.9}
+10s search slow tiles 36/64 top {1: 5.8, -1: 6.1}
+11s search slow tiles 40/64 top {1: 5.7, -1: 0}
+12s search slow tiles 44/64 top {1: 5.8, -1: 5.8}
+13s search slow tiles 48/64 top {1: 0, -1: 0}
+13s search slow tiles 52/64 top {1: 0, -1: 0}
+15s search slow tiles 56/64 top {1: 7.5, -1: 0}
+15s search slow tiles 60/64 top {1: 0, -1: 6.1}
+16s search slow tiles 64/64 top {1: 6.3, -1: 6.2}
+FIELD s0028_1_2 fwd {'6.5': 7, '6.75': 3, '7': 3, '7.25': 1, '7.5': 1, '7.75': 0, '8': 0, '9': 0} rev {'6.5': 3, '6.75': 2, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [11.67, 17.08, 25.47, 33.69, 39.12] time {'load': 0, 'clean': 44, 'search': 17, 'depth': 47}
+  PEAK z 7.5 x 2038.9 y 1543.1 v -5.52 -0.26 V 22.3 shape 0.84 []
+  KNOWN {'name': '(523793) 2015 OV79', 'V': 22.07, 'rate': 3.8, 'r': 40.302, 'x': 2044.3, 'y': 1792.9, 'on_chip': [2086.09, 2087.34], 'z': None}
