@@ -12,13 +12,15 @@ Updated 15:53 UTC, 24 Dec 2026.
 - S39 1-1, slow range: all three forward peaks over 7.5 (and most of the weaker ones) lie on pixel row 0. This is an effect of the CCD edge, not three objects.
 - **15:14 to 15:32 UTC: no field ran.** My runner stopped on a file name on another branch that does not follow the field pattern, and I noticed only after 18 minutes. Fixed at 15:32. No result is affected.
 - **Catalogued asteroids on the paths of my fast peaks** (session R's `review/reversed/crossing.py`, unchanged, radius 3 px, bright ones included; z gained is roughly 1.3 x dose; files in `results/part-a/checks-j/`): S20 1-2 (738, 732) dose 0.06; S12 1-4 (529, 703) dose 0.11: asteroids do not explain these two. S31 1-3 (198, 1107), z 8.1: dose 1.69, so about 2 of its 8.1 can come from asteroids.
+- **S12 1-4 fast (529, 703), part 2, 15:54 UTC: no match on S39 1-2 either.** None of its 34 forward peaks of z >= 6.5 fits one orbit with it (six lie in the box). The two CCDs together hold about 95% of the orbits, and the expected S/N was about 8 to 9 (scaled by depth only, distance not included). This counts mildly against the peak. It stays one peak in one sector.
+- Asteroids on the path, other fast peaks (same check): S27 1-3 (2035, 756) dose 168 and (849, 1077) dose 19: residue of bright asteroids. S27 1-3 (1533, 1955) 1.5 and S19 1-3 (435, 645) 1.1: partly explained.
 
 ## For sessions F, G and K: open peaks of this part (15:00 UTC)
 | Field | x, y | z | Why |
 |---|---|---|---|
 | **S20 1-2 fast** | **737.8, 731.7** | **13.1** | Clean point source in all six parts of the sector. Session K: no known object. Asteroids on its path add about 0.1 to z. RA 104.892, Dec about +47: ZTF can see it. No reversed peak above 7.5 in the field. **Nobody has claimed it (15:41 UTC)** |
 | S20 1-2 slow | 682.8, 333.8 | 9.7 | Clean point source, straight growth. Session K: no known object |
-| S12 1-4 fast | 529.3, 703.4 | 9.8 | Clean point source; no known object (session K). Asteroids on its path add about 0.1. S39 1-1 (48% of orbits): no match. S39 1-2 (47%) running |
+| S12 1-4 fast | 529.3, 703.4 | 9.8 | Clean point source; no known object (session K). Asteroids on its path add about 0.1. Not found again in S39 1-1 and 1-2 (95% of its orbits, expected S/N 8 to 9): counts mildly against it |
 | S20 1-2 slow | 435.5, 352.7 | 8.5 | Point source, weaker |
 | S12 1-4 slow | 917.3, 1765.0 | 8.7 | Clean point source; only a weak entry at session K |
 | S19 1-3 slow | 53.1, 262.4 | 10.3 | Point source near the CCD edge; only a weak entry at session K |
@@ -41,6 +43,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0020_1_2 | 58/38, 6/3, **1/0** | none | 37 | 9/2, 4/0, **3/0** | 2018 RH138 V 21.9 z 9.2 | 30 |
 | 0039_1_1 | 41/38, 4/3, **0/0** | none | 19 | 21/12, 10/3, **3/2** | 2011 HP83 V 20.8 z 6.6; 2011 HO60 V 21.9 z 7.3 | 13 |
 | 0039_1_2 | 34/58, 6/3, **0/0** | none | 20 | 17/12, 5/2, **2/0** | 2026 ED138 V 19.6 z 32.2; 2026 GS28 V 21.6 not found; 2026 HA23 V 21.8 not found | 15 |
+| 0031_1_2 | not done | | | not done | | |
 
 Total fast, 10 fields, forward/reversed: z 6.5 353/312, z 7.0 54/31, z 7.5 16/1.
 
@@ -52,22 +55,22 @@ Total slow, 10 fields, forward/reversed: z 6.5 95/45, z 7.0 42/9, z 7.5 26/2.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 0012_1_4 | fast | fwd | 529.3 | 703.4 | 1639.32 | 9.73 | 3.60 | 13.8 | 9.8 | 21.6 | 0.93 | - | none (JPL sb_ident: nearest (2014 CZ23) at 162 arcsec (more than 3 px)) | Clean point source, odd and even bins agree, growth in both orbits with a pause in the middle; weak in part 1 and 4 of 6 |
 | 0012_1_4 | slow | fwd | 917.3 | 1765.0 | 1639.32 | 4.61 | -0.18 | 33.1 | 8.7 | 22.0 | 0.90 | - | weak GCT0301, 2.7 px (also: GCT0409 (weak, 7.9 px), 2026 HT18 (weak, 9.1 px), 2026 HH17 (weak, 19.6 px); JPL sb_ident: nothing within 0.06 deg box) | Clean point source, odd and even bins agree, growth in both orbits |
-| 0019_1_3 | fast | fwd | 435.3 | 644.9 | 1828.63 | -15.86 | -0.39 | 8.4 | 8.9 | 21.2 | 0.87 | - | none (JPL sb_ident: nearest (2014 QQ38) at 245 arcsec (more than 3 px)) | Smeared along the motion, most of the signal from two of six parts: probably residue of a bright asteroid or star |
+| 0019_1_3 | fast | fwd | 435.3 | 644.9 | 1828.63 | -15.86 | -0.39 | 8.4 | 8.9 | 21.2 | 0.87 | - | none (JPL sb_ident: nearest (2014 QQ38) at 245 arcsec (more than 3 px)) | Smeared, most signal from two of six parts; asteroids on its path can give 1 to 1.5 of its z (dose 1.1) |
 | 0019_1_3 | slow | fwd | 53.1 | 262.4 | 1828.64 | -3.29 | -0.08 | 64.6 | 10.3 | 22.0 | 0.85 | - | weak GCT0438, 12.9 px (JPL sb_ident: nothing within 0.06 deg box) | Point source in most parts, odd and even bins agree, steady growth with a gap in the middle; path crosses a star and starts near x 10 |
-| 0031_1_3 | fast | fwd | 197.8 | 1107.4 | 2157.24 | 13.40 | 3.63 | 15.4 | 8.1 | 21.4 | 0.83 | - | none (JPL sb_ident: nothing within 0.06 deg box) | Broad and stretched along the motion, wider than a star, most signal from the first half: probably residue of bright asteroids |
-| 0027_1_3 | fast | fwd | 2034.9 | 755.9 | 2048.46 | 7.73 | -0.28 | 18.3 | 9.1 | 19.7 | 0.88 | - | none (Jupiter 10.7 deg; Saturn 10.31 deg; Pluto 9.48 deg; JPL sb_ident: nearest 21883 (1999 UC25) at 177 arcsec (more than 3 px)) | Residue: almost all of the signal in one step at BTJD 2042 beside a bright streak at the CCD edge |
-| 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | none (crossed by (262) Valda V 15.5 (0.64 px, 0.2 d)) | Stretched along the motion with dark patches beside it in parts 3 and 4: probably residue of bright asteroids or stars |
-| 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | none | Small point source, weak in single parts, steady growth; close to the threshold |
+| 0031_1_3 | fast | fwd | 197.8 | 1107.4 | 2157.24 | 13.40 | 3.63 | 15.4 | 8.1 | 21.4 | 0.83 | - | none (JPL sb_ident: nothing within 0.06 deg box) | Broad and stretched; asteroids on its path can give about 2 of its z (dose 1.7) |
+| 0027_1_3 | fast | fwd | 2034.9 | 755.9 | 2048.46 | 7.73 | -0.28 | 18.3 | 9.1 | 19.7 | 0.88 | - | none (Jupiter 10.7 deg; Saturn 10.31 deg; Pluto 9.48 deg; JPL sb_ident: nearest 21883 (1999 UC25) at 177 arcsec (more than 3 px)) | Residue of a bright asteroid: catalogued objects on its path (dose 168); one step at BTJD 2042 at the CCD edge |
+| 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | none (crossed by (262) Valda V 15.5 (0.64 px, 0.2 d)) | Residue: bright catalogued asteroid on its path (dose 19), stretched along the motion |
+| 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | none | Small point source, weak in single parts; asteroids on its path can give about 2 of its z (dose 1.5) |
 | 0018_1_1 | fast | rev | 123.3 | 1587.3 | 1802.85 | -13.39 | 2.27 | 6.6 | 7.6 | 20.4 | 0.81 | - | - |  |
-| 0020_1_2 | fast | fwd | 737.8 | 731.7 | 1855.67 | 8.58 | -0.35 | 14.7 | 13.1 | 22.2 | 0.87 | - | none | Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list |
-| 0020_1_2 | slow | fwd | 682.8 | 333.8 | 1855.70 | 5.04 | 0.69 | 28.0 | 9.7 | 22.5 | 0.96 | - | none | Clean point source, odd and even bins agree, straight growth in both orbits |
-| 0020_1_2 | slow | fwd | 435.5 | 352.7 | 1855.70 | 3.31 | -0.07 | 52.5 | 8.5 | 22.7 | 0.93 | - | weak GCT0346, 2.4 px | Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6) |
-| 0039_1_1 | slow | fwd | 523.0 | -0.7 | 2375.78 | -4.70 | 0.30 | 27.1 | 8.9 | 20.9 | 0.81 | - | not yet | On pixel row 0: edge residue |
-| 0039_1_1 | slow | fwd | 1197.7 | 0.8 | 2375.78 | -2.67 | -0.11 | 73.6 | 9.3 | 20.7 | 0.93 | - | not yet | On pixel row 0: edge residue |
-| 0039_1_1 | slow | fwd | 1259.7 | -0.1 | 2375.78 | -1.67 | 0.05 | 88.9 | 8.0 | 21.3 | 0.86 | - | not yet | On pixel row 0: edge residue |
+| 0020_1_2 | fast | fwd | 737.8 | 731.7 | 1855.67 | 8.58 | -0.35 | 14.7 | 13.1 | 22.2 | 0.87 | - | none (JPL sb_ident: nothing within 0.06 deg box) | Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list |
+| 0020_1_2 | slow | fwd | 682.8 | 333.8 | 1855.70 | 5.04 | 0.69 | 28.0 | 9.7 | 22.5 | 0.96 | - | none (JPL sb_ident: nothing within 0.06 deg box) | Clean point source, odd and even bins agree, straight growth in both orbits |
+| 0020_1_2 | slow | fwd | 435.5 | 352.7 | 1855.70 | 3.31 | -0.07 | 52.5 | 8.5 | 22.7 | 0.93 | - | weak GCT0346, 2.4 px (JPL sb_ident: nothing within 0.06 deg box) | Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6) |
+| 0039_1_1 | slow | fwd | 523.0 | -0.7 | 2375.78 | -4.70 | 0.30 | 27.1 | 8.9 | 20.9 | 0.81 | - | weak 2026 GS28, 26.0 px (JPL sb_ident: nothing within 0.06 deg box) | On pixel row 0: edge residue |
+| 0039_1_1 | slow | fwd | 1197.7 | 0.8 | 2375.78 | -2.67 | -0.11 | 73.6 | 9.3 | 20.7 | 0.93 | - | none (JPL sb_ident: nearest (2008 BQ58) at 246 arcsec (more than 3 px)) | On pixel row 0: edge residue |
+| 0039_1_1 | slow | fwd | 1259.7 | -0.1 | 2375.78 | -1.67 | 0.05 | 88.9 | 8.0 | 21.3 | 0.86 | - | none | On pixel row 0: edge residue |
 | 0039_1_1 | slow | rev | 1292.7 | 7.5 | 2375.78 | 3.83 | -0.33 | 51.2 | 7.6 | 20.8 | 0.85 | - | - |  |
 | 0039_1_1 | slow | rev | 1433.6 | 2.9 | 2375.78 | 3.17 | -0.12 | 54.2 | 8.1 | 21.0 | 0.87 | - | - |  |
-| 0039_1_2 | slow | fwd | 2039.1 | 579.6 | 2375.78 | -1.92 | 0.24 | 81.5 | 8.6 | 22.1 | 0.85 | - | not yet |  |
+| 0039_1_2 | slow | fwd | 2039.1 | 579.6 | 2375.78 | -1.92 | 0.24 | 81.5 | 8.6 | 22.1 | 0.85 | - | not yet | At the CCD edge (x 2039), on the CCD for half of the sector, on a bright column streak: residue |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 

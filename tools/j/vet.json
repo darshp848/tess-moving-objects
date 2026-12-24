@@ -1,16 +1,17 @@
 {
  "0012_1_4 fast fwd 529 703": "Clean point source, odd and even bins agree, growth in both orbits with a pause in the middle; weak in part 1 and 4 of 6",
  "0012_1_4 slow fwd 917 1765": "Clean point source, odd and even bins agree, growth in both orbits",
- "0019_1_3 fast fwd 435 645": "Smeared along the motion, most of the signal from two of six parts: probably residue of a bright asteroid or star",
+ "0019_1_3 fast fwd 435 645": "Smeared, most signal from two of six parts; asteroids on its path can give 1 to 1.5 of its z (dose 1.1)",
  "0019_1_3 slow fwd 53 262": "Point source in most parts, odd and even bins agree, steady growth with a gap in the middle; path crosses a star and starts near x 10",
- "0031_1_3 fast fwd 198 1107": "Broad and stretched along the motion, wider than a star, most signal from the first half: probably residue of bright asteroids",
- "0027_1_3 fast fwd 2035 756": "Residue: almost all of the signal in one step at BTJD 2042 beside a bright streak at the CCD edge",
- "0027_1_3 fast fwd 849 1077": "Stretched along the motion with dark patches beside it in parts 3 and 4: probably residue of bright asteroids or stars",
- "0027_1_3 fast fwd 1533 1955": "Small point source, weak in single parts, steady growth; close to the threshold",
+ "0031_1_3 fast fwd 198 1107": "Broad and stretched; asteroids on its path can give about 2 of its z (dose 1.7)",
+ "0027_1_3 fast fwd 2035 756": "Residue of a bright asteroid: catalogued objects on its path (dose 168); one step at BTJD 2042 at the CCD edge",
+ "0027_1_3 fast fwd 849 1077": "Residue: bright catalogued asteroid on its path (dose 19), stretched along the motion",
+ "0027_1_3 fast fwd 1533 1955": "Small point source, weak in single parts; asteroids on its path can give about 2 of its z (dose 1.5)",
  "0020_1_2 fast fwd 738 732": "Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list",
  "0020_1_2 slow fwd 683 334": "Clean point source, odd and even bins agree, straight growth in both orbits",
  "0020_1_2 slow fwd 435 353": "Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6)",
  "0039_1_1 slow fwd 523 -1": "On pixel row 0: edge residue",
  "0039_1_1 slow fwd 1198 1": "On pixel row 0: edge residue",
- "0039_1_1 slow fwd 1260 -0": "On pixel row 0: edge residue"
+ "0039_1_1 slow fwd 1260 -0": "On pixel row 0: edge residue",
+ "0039_1_2 slow fwd 2039 580": "At the CCD edge (x 2039), on the CCD for half of the sector, on a bright column streak: residue"
 }
