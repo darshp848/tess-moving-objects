@@ -12,6 +12,9 @@ def stats(h):
     return dict(chi=chi, dof=dof, nseg=int(ok.sum()), rest=rest, npos=int((s[ok] > 0).sum()), half=half)
 
 
-def good(h, thr=None, chi=3.5, rest=.65, nseg=4):
-    q = stats(h); z = h['z0loc'] if 'z0loc' in h else h['z']
-    return (thr is None or h['z'] >= thr) and q['nseg'] >= nseg and q['chi'] <= (chi * q['dof'] + 4) * (1 if z < 25 else 10) and q['rest'] >= rest * z and q['npos'] >= q['nseg'] - 1
+def good(h, thr=None, chi=3.5, rest=.65, nseg=4, mode='fast'):
+    q = stats(h); z = h['z0loc'] if 'z0loc' in h else h['z']; lim = chi * q['dof'] + 4
+    if mode == 'slow':      # slow objects sit on few pixels: allow each segment a 30% model error
+        s = np.array(h['seg']); w = np.array(h['segd']); e = z * np.sqrt(w / max(w.sum(), 1e-3)); c = float(((s - e) ** 2 / (1 + (.3 * e) ** 2))[w > .5].sum())
+    else: c = q['chi']; lim *= 1 if z < 25 else 10
+    return (thr is None or h['z'] >= thr) and q['nseg'] >= nseg and c <= lim and q['rest'] >= rest * z and q['npos'] >= q['nseg'] - 1
