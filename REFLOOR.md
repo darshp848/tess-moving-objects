@@ -1,12 +1,13 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Near-final version, 24 December 2026, 19:01 UTC. One Claude Opus session. A Fable subagent read the code and the main results at 18:30 and its points are in; no astronomer has checked any of it. Rules and predicted places: `refloor/RULES.md`. Nothing was sent to anyone.
+Final version, 24 December 2026, 19:01 UTC. One Claude Opus session. A Fable subagent read the code and the main results at 18:30 and its points are in; no astronomer has checked any of it. Rules and predicted places: `refloor/RULES.md`. Nothing was sent to anyone.
 
 ## Answer first
-- **The repair does what `methods` said, and it is small.** On the 46 planted objects of true z 6.5 to 7.5 in S19 1-2, floor 5.0 finds 42 and floor 6.0 finds 33. In the fields below: of 1402 planted objects 1106 are found over 6.5 instead of 1072 (of those found between 6.5 and 7.5, 196 instead of 165); the real lists over 6.5 grow from 75 to 84 forward and from 36 to 39 reversed; over 7.5 from 35 to 36 forward (the extra one is an artefact, see below) and 1 to 1 reversed (S19 1-4 counted once).
+- **The repair does what `methods` said, and it is small.** On the 46 planted objects of true z 6.5 to 7.5 in S19 1-2, floor 5.0 finds 42 and floor 6.0 finds 33. In the fields below: of 1466 planted objects 1166 are found over 6.5 instead of 1129 (of those found between 6.5 and 7.5, 202 instead of 168); the real lists over 6.5 grow from 76 to 85 forward and from 36 to 39 reversed; over 7.5 from 36 to 37 forward (the extra one is an artefact, see below) and 1 to 1 reversed (S19 1-4 counted once).
 - **None of the second-sector matches here comes from the repair.** Every one is also in the list of floor 6.0. What helped was searching the right field.
 - **V - T of known slow objects is about 0.94, not 0.65** (task 5).
 - **A11 now has three TESS sectors:** S58 1-4 at z 15.1 and S85 1-4 at z 8.0, blind, at places pushed before.
+- **A2 has a third TESS sector:** S57 1-4 at z 10.2, blind, 0.1 px from the place pushed before; light 0.48 +- 0.04 e/s against 0.54 +- 0.05 in S17.
 - **A4 has a weak match in S61 1-4 and in S88 1-3** (z 6.9 both).
 - **A3 in S59 is not a real contradiction.** A blind peak of z 6.2 sits 0.3 px from its place; the light measured in S19 leads one to expect about 7.0, not 9.5. The forced score there is 8.8.
 - **A5 stays under 6.5 in S61 (6.46)** where the planted objects say it should pass. The forced score is 6.4. In S88 1-4 it is not found; that field is a weak test.
@@ -126,7 +127,7 @@ The places were pushed at 17:24 and the first result at 18:00. Worker E had writ
 - Low-weight peaks: with floor 5.0 a forward "peak" of z 7.5 appears in S58 at (1610, 1715) with almost no data behind it (1% of the normal weight). It passes the cuts. A least weight after the refinement would remove such cases; not tested.
 
 ## Forced score with the "fixed" template (task 4)
-Written anew from the text; the original code is not in the repository. It returns the planted light within 5% (that only shows that it agrees with its own model). Gain in S/N over the plain template on 480 planted objects: +0.10 +- 0.01 mag; 1 to 3 px/day +0.01 +- 0.04, 3 to 4 px/day +0.09 +- 0.02, 4 to 6.3 px/day +0.13 +- 0.02. On 35 real known objects: +0.11 +- 0.03 mag. So I do not confirm the +0.29 and +0.41 mag. Those are averages over 1 to 3 px/day; most of my objects move at 3 to 5 px/day, so this is not a test of the slowest ones. Only the 20 best peaks of each strip were scored again, not the 50 of every field.
+Written anew from the text; the original code is not in the repository. It returns the planted light within 5% (that only shows that it agrees with its own model). Gain in S/N over the plain template on 502 planted objects: +0.10 +- 0.01 mag; 1 to 3 px/day +0.01 +- 0.04, 3 to 4 px/day +0.09 +- 0.02, 4 to 6.3 px/day +0.13 +- 0.02. On 35 real known objects: +0.11 +- 0.03 mag. At 3 to 6 px/day this agrees with Astra's own table (+0.08 to +0.23). Below 3 px/day, where Astra has the larger gains (+0.29 and +0.41 on average), I see none, but on few objects, all at 2.4 to 3.0 px/day. Only the 20 best peaks of each strip were scored again, not the 50 of every field.
 
 ## V - T of known objects (task 5)
 Light measured at the JPL place of every known object of V under 22.5 at 1 to 6 px/day in 5 fields of Sectors 3 to 10 (`refloor/light_*.json`, 43 objects), whether the search had found it or not. **V - T = 0.95 +- 0.04 (n 31, scatter 0.18) for forced S/N of 7 or more**; V under 21.5, no limit on S/N: 0.92 +- 0.03 (n 10, scatter 0.07); all with S/N over 3: 0.94 +- 0.04 (n 36, scatter 0.21). V is the catalogue value and is itself uncertain by 0.1 to 0.2 mag. 7 of the 43 objects have a forced S/N under 3.
@@ -153,7 +154,8 @@ A cruder way (`refloor/colour.py`, from the S/N in the saved lists of all branch
 | S58 1-4 | forward | 1610, 1715 | 7.53 | 5.66 | almost no data, artefact |
 
 ## Not done
-- S57 1-4 (A2) is still loading; S48 1-2 (C31), S39 1-4 (C9), S32 1-1 (C43) and S70 3-1 (A2) were not reached. A1 was not run again.
+- S48 1-2 (C31), S39 1-4 (C9), S32 1-1 (C43) and S70 3-1 (A2) were not reached. A1 was not run again.
 - Predicted speeds are taken over one day at mid-sector, found ones over the whole sector. They can differ by 0.3 px/day from TESS's own motion, inside the limit of 0.5.
 - The scaling with first-sector light uses the distance from TESS only and does not carry the 10% error of the light.
+- No second code for A2 in S57; its picture is `results/part-refloor/s0057_1_4_r0_A2_1.png`.
 - For the first two strips (S59, S61) the light was not measured.
