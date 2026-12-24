@@ -1,0 +1,10 @@
+[
+{
+"mode": "fast",
+"dir": "fwd",
+"x": 676.8219051220378,
+"y": 1697.3127801629557,
+"z": 9.136035512828185,
+"error": "ls/e/check.py\", line 20, in <module>\n    assert len(U), 'no orbit in the model fits this track in either sense'\n           ~~~^^^\nAssertionError: no orbit in the model fits this track in either sense\n"
+}
+]
