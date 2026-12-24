@@ -21,6 +21,7 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 | Links between satellite sectors | branch `linker`, `LINKS.md` |
 | How other teams prove a find | `METHODS-PAPERS.md` |
 | The separate search in Gaia data | branches `gaia`, `gaia-b`, `gaia-c` |
+| Checks made outside the cloud, reviews by GPT, orbit pictures | `assistant/` |
 | Earlier, smaller searches | `prior/` |
 
 ## Words used
