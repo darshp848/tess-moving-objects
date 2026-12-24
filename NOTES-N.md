@@ -230,26 +230,28 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
 **Best first: DECam, March 2023.** Eight nights with 240 s in r and 180 s in i, during and just after Sector 62. The object should be near V 21.4, and the error of the place is only about 2". Single images should show it, moving about 185"/day.
 
+*Places updated 18:32 UTC with the joint orbit of three TESS sectors and worker E's four DECam places; so is `images_n.csv`. The first version (18:18) used TESS only.*
+
 | UTC (listed) | Camera | Images in the list | RA | Dec | 1-sigma error |
 |---|---|---|---|---|---|
-| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25705 | -28.08039 | 2" |
-| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19938 | -28.06693 | 2" |
-| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07881 | -28.03695 | 2" |
-| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02717 | -28.02336 | 2" |
-| 2023-03-08 03:18 to 03:57 | DECam | i 180 s, r 240 s | 139.91916 | -27.99337 | 2" |
-| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86162 | -27.97651 | 2" |
-| 2023-03-11 01:10 to 04:38 | DECam | r 240 s, i 180 s | 139.76389 | -27.94651 | 2" |
-| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70386 | -27.92712 | 3" x 2" |
-| 2018-03-12 06:03 | DECam | g 90 s, r 90 s | 155.10432 | -13.68534 | 4" |
-| 2019-02-16 02:33 | DECam | i 90 s | 153.70587 | -16.48925 | 4" x 2" |
-| 2020-02-01 08:36 | DECam | g 90 s | 151.72612 | -19.25962 | 4" x 2" |
-| 2021-01-26 05:33 | DECam | i 64 s | 149.06551 | -22.12172 | 4" x 2" |
-| 2014-03-01 to 03-05 | DECam | g 160 to 174 s, five nights | 163.840 to 163.687 | -4.631 to -4.600 | 20" |
-| 2015-03-17 11:02 | Subaru HSC | r 90 s, 4 images | 161.37819 | -6.59031 | 14" x 16" |
+| **2018-03-12 06:03** | DECam | g 90 s, r 90 s | 155.10345 | -13.68816 | 1" |
+| 2019-06-06 23:08 | DECam | g 90 s | 150.58456 | -15.19772 | 1" |
+| 2020-02-01 08:36 | DECam | g 90 s | 151.72584 | -19.26025 | 1" |
+| 2021-01-26 05:33 | DECam | i 64 s | 149.06549 | -22.12174 | 2" x 1" |
+| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25692 | -28.08031 | 2" |
+| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19925 | -28.06686 | 2" |
+| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07870 | -28.03689 | 2" |
+| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02707 | -28.02330 | 2" |
+| 2023-03-08 03:18 | DECam | i 180 s, r 240 s | 139.91907 | -27.99333 | 2" |
+| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86154 | -27.97647 | 2" |
+| 2023-03-11 01:10 | DECam | r 240 s, i 180 s | 139.76383 | -27.94649 | 2" |
+| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70380 | -27.92710 | 2" |
+| 2014-03-01 01:48 to 03-05 03:56 | DECam | g 160 to 174 s, five nights | 163.83447 to 163.68158 | -4.63992 to -4.60947 | 9" x 10" |
+| 2015-03-17 11:02 | Subaru HSC | r 90 s, 4 images | 161.37427 | -6.59771 | 7" x 8" |
 
 The 2018 to 2021 images may be in the Legacy Surveys release (not checked). The images of 2023 are the most useful but may need the NOIRLab archive, which these machines cannot reach; if so, they belong in a WANTED list for the owner. Write the rule before opening an image.
 
-The places that CADC itself prints in its list are about 14" west and 14" south of mine, the same at all dates. I did not find out why. Mine agree with session P's code to 3" and with the TESS peaks, so use the places in my table, and search a circle that includes both.
+The places that CADC itself prints in its list are about 14" west and 14" south of the TESS-only ones, much the same at all dates. I did not find out why. My places agree with session P's code and with E's DECam images, so use the ones in my table.
 
 ## Worker E's ground images and my orbit agree (18:29 UTC)
 
