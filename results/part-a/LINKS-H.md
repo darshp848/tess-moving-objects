@@ -17,6 +17,8 @@
 | Pictures | both point-like, both grow through both orbits | S13 clean and strong; S27 point-like core beside a dark spot, fades at the end |
 | Weak known-object entries (session K) | none | 2026 GS28 for S13, 2015 KG176 and GCT0242 for S27; each would have to be moved far along its orbit |
 
+**A bug reported in session P's code at 17:49 UTC** (`ADVICE.md` on `lead`) gives reversed tracks no chance links in P's own table. It sits in `ahead.py`. My counts do not use that part: the reversed peaks here were put in the place of the forward ones and tried as such.
+
 **How found.** I took my seven best unmatched peaks after seeing their pictures and ran session P's code, unchanged, against all 299 lists of other sectors on all branches (`tools/h/link_mine.py`, 17:50 UTC). Three links came back, two of them the same pair 1 (fast and slow list). The other five peaks link to nothing. Control: S37 1-2 (375, 1525) was tried the same way and gave back its known partner S11 1-4 (973, 1832) and nothing else.
 
 **Orbit elements** (heliocentric, J2000 ecliptic, two-body at the epoch; 95% range in brackets; `tools/h/orbit_elements.py`):
@@ -33,7 +35,7 @@
 | S27 1-1 (120, 2026) | 0 | under 0.05 (95%) |
 | S13 1-2 (73, 1988) | 0 | under 0.05 (95%) |
 
-I tried seven peaks of my own, not one. In 4 rounds for all seven there was no chance link. So of the order of 0.1 chance links or fewer are expected for my whole attempt, and two were found. The two ways of counting differ (c1 above gives 0.03 for one list, this gives 0.017 for all); the higher number is the careful one.
+I tried 12 peaks of my own, not one: seven at 17:50 and five more at 18:09 UTC (S35 1-3 three, S2 1-2 one, S10 1-1 one; no link), and by a slip one weak peak of S21 1-2 (no link). In 4 rounds for all of them there was no chance link. So of the order of 0.1 chance links or fewer are expected for my whole attempt, and two were found. The two ways of counting differ (c1 above gives 0.03 for one list, this gives 0.017 for all); the higher number is the careful one.
 
 ## Where a third sector should show them (session P's `third.py`, joint orbits, 95% boxes, 18:03 UTC)
 | Pair | Field | On the CCD | x | y | px/day |

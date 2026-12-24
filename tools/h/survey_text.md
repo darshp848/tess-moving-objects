@@ -1,6 +1,6 @@
 # SURVEY-H: fields searched by worker H ({{TIME}} UTC, 24 December 2026)
 
-**In short.** {{NA}} CCD-sectors were searched for slowly moving points of light, at 6 to 18 and at 1 to 6 pixels per day, {{AREA}} square degrees in all, no place twice. {{SECOND}} All known objects between V 20 and V 22 that were on a CCD for more than 20 days were found (28 of 28). Eighteen forward peaks match no known object in `search/known.py`; I judge seven of them to be residue or doubtful from the pictures. **Two of the peaks each fit one orbit with a peak that another worker found in another year. They are possible links, not objects.** Nothing was sent to anyone.
+**In short.** {{NA}} CCD-sectors were searched for slowly moving points of light, at 6 to 18 and at 1 to 6 pixels per day, {{AREA}} square degrees in all, no place twice. {{SECOND}} All known objects between V 20 and V 22 that were on a CCD for more than 20 days were found (28 of 28). Seventeen forward peaks match no known object in `search/known.py`: from the pictures I judge six to be residue, six doubtful and five clean. **Two of the peaks each fit one orbit with a peak that another worker found in another year. They are possible links, not objects.** Nothing was sent to anyone.
 
 Words: a *CCD-sector* is one of the 16 detectors of TESS during one month. *z* is the signal-to-noise ratio of the summed track after all corrections. *Reversed* means the same search with all motions turned round: what it finds is false by construction and shows how many false peaks to expect. *V* is brightness in magnitudes; a larger number is fainter.
 
@@ -31,7 +31,7 @@ All fields of part A were claimed by H, J or the lead; H did the ones below, the
 ## Known objects as a test
 {{KO}}
 
-This is a test on real objects, but the brightness is the catalogue value (error 0.3 mag or more) and most are slow: only {{NFASTK}} are in the fast range. No full injection test was run in these fields; the "Depth" columns are the protocol's short test (S/N of V 20.5 sources put into the images, measured along the true track, not found blind).
+This is a test on real objects, but the brightness is the catalogue value (error 0.3 mag or more) and most are slow: only 13 are in the fast range (12 of them found; the miss is comet C/2022 R3, V 22.45). No full injection test was run in these fields; the "Depth" columns are the protocol's short test (S/N of V 20.5 sources put into the images, measured along the true track, not found blind).
 
 ## Forward peaks, z >= 7.5, no match in `search/known.py`
 {{UN}}
@@ -54,7 +54,6 @@ This is a test on real objects, but the brightness is the catalogue value (error
 
 ## Not checked
 - No ground images for any peak of mine. No independent stack with worker E's code.
-- Five of the 14 fast peaks without a match were judged from one picture each, by me alone. Clean pictures prove little near z 7.5: a reversed peak in S31 1-1 looks almost as good.
+- All peaks were judged from one picture each, by me alone. Clean pictures prove little near z 7.5: a reversed peak in S31 1-1 looks almost as good.
 - The joint orbits of the two pairs were compared with JPL's list only (1,545 objects with a over 15 au and tilt 21 to 29 deg), not with the lists of recent reports. Session K checked the single peaks against those lists by place.
 - Objects on a CCD for less than about half of the month, objects that leave it before mid-sector, and backward orbits nearer than about 13 au are not covered by the method.
-- Whether the two sides of a pair are equally strong in worker E's or the lead's own second look: not asked.
