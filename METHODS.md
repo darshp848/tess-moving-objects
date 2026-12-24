@@ -10,6 +10,7 @@ The rule was pushed at 13:06 (c109e5f), before any image was loaded. Each window
 
 | Window (32 days either side) | images, nights | S/N | highest of 168 controls | p | r mag |
 |---|---|---|---|---|---|
+| 25 | A cut that forgives one bad segment | +2 of 756 injections (0.3%) | reversed peaks over 7.5: 39 places before, 67 after, in 10 lists | - | **drop**. Keep the cuts for the blind list; recover such cases with the forced stack, which uses no cuts. (These raw lists come before the local noise scaling, so their counts are higher than yours) |
 | December 2019 (S19) | 22, 9 | 5.65 | 5.77 | 0.012, fails | 21.6 |
 | December 2022 (S59) | 18, 14 | **9.2** | 8.2 | **0.006, passes** | 21.7 |
 | December 2023 (S73) | 11, 8 | **6.9** | 6.9 | **0.006, passes** | 21.55 |
