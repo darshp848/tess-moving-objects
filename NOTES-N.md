@@ -230,24 +230,29 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
 **Best first: DECam, March 2023.** Eight nights with 240 s in r and 180 s in i, during and just after Sector 62. The object should be near V 21.4, and the error of the place is only about 2". Single images should show it, moving about 185"/day.
 
-*Places updated 18:32 UTC with the joint orbit of three TESS sectors and worker E's four DECam places; so is `images_n.csv`. The first version (18:18) used TESS only.*
+*Places updated 18:59 UTC with the orbit of four TESS sectors and worker E's four DECam places; so is `images_n.csv`. Earlier versions: 18:18 (TESS, three sectors) and 18:33. The errors assume 4.2" for each TESS point. Between the last two versions the places of March 2023 moved by 3" and those of March 2018 by 3", so search a circle of about 5" (15" for 2014 and 2015). The object is near V 21.4 in 2023 and V 22 in 2018 on the catalog scale; worker E's rough values would make it 0.6 mag fainter.*
 
 | UTC (listed) | Camera | Images in the list | RA | Dec | 1-sigma error |
 |---|---|---|---|---|---|
-| **2018-03-12 06:03** | DECam | g 90 s, r 90 s | 155.10345 | -13.68816 | 1" |
-| 2019-06-06 23:08 | DECam | g 90 s | 150.58456 | -15.19772 | 1" |
-| 2020-02-01 08:36 | DECam | g 90 s | 151.72584 | -19.26025 | 1" |
-| 2021-01-26 05:33 | DECam | i 64 s | 149.06549 | -22.12174 | 2" x 1" |
-| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25692 | -28.08031 | 2" |
-| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19925 | -28.06686 | 2" |
-| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07870 | -28.03689 | 2" |
-| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02707 | -28.02330 | 2" |
-| 2023-03-08 03:18 | DECam | i 180 s, r 240 s | 139.91907 | -27.99333 | 2" |
-| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86154 | -27.97647 | 2" |
-| 2023-03-11 01:10 | DECam | r 240 s, i 180 s | 139.76383 | -27.94649 | 2" |
-| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70380 | -27.92710 | 2" |
-| 2014-03-01 01:48 to 03-05 03:56 | DECam | g 160 to 174 s, five nights | 163.83447 to 163.68158 | -4.63992 to -4.60947 | 9" x 10" |
-| 2015-03-17 11:02 | Subaru HSC | r 90 s, 4 images | 161.37427 | -6.59771 | 7" x 8" |
+| 2018-03-12 06:03 | DECam | g 90 s, r 90 s | 155.10412 | -13.68759 | 1" x 1" |
+| 2019-06-06 23:08 | DECam | g 90 s | 150.58452 | -15.19799 | 1" x 1" |
+| 2020-02-01 08:36 | DECam | g 90 s | 151.72528 | -19.26062 | 1" x 1" |
+| 2021-01-26 05:33 | DECam | i 64 s | 149.06464 | -22.12213 | 1" x 1" |
+| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25745 | -28.07953 | 1" x 1" |
+| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19981 | -28.06609 | 1" x 1" |
+| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07930 | -28.03612 | 1" x 1" |
+| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02768 | -28.02254 | 1" x 1" |
+| 2023-03-08 03:18 | DECam | i 180 s | 139.91972 | -27.99257 | 1" x 1" |
+| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86220 | -27.97573 | 1" x 1" |
+| 2023-03-11 01:10 | DECam | r 240 s, i 180 s | 139.76452 | -27.94575 | 1" x 1" |
+| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70451 | -27.92637 | 1" x 1" |
+| 2023-05-11 01:11 | DECam | r 90 s | 137.82733 | -26.59758 | 1" x 2" |
+| 2015-03-17 11:02 | Subaru HSC | r 90 s | 161.37776 | -6.59406 | 3" x 4" |
+| 2014-03-01 01:48 | DECam | g 174 s | 163.83920 | -4.63500 | 4" x 5" |
+| 2014-03-02 03:54 | DECam | g 160 s | 163.79854 | -4.62710 | 4" x 5" |
+| 2014-03-03 03:39 | DECam | g 160 s | 163.76154 | -4.61979 | 4" x 5" |
+| 2014-03-04 03:43 | DECam | g 160 s | 163.72401 | -4.61225 | 4" x 5" |
+| 2014-03-05 03:56 | DECam | g 160 s | 163.68628 | -4.60455 | 4" x 5" |
 
 The 2018 to 2021 images may be in the Legacy Surveys release (not checked). The images of 2023 are the most useful but may need the NOIRLab archive, which these machines cannot reach; if so, they belong in a WANTED list for the owner. Write the rule before opening an image.
 
@@ -325,8 +330,10 @@ It is the highest forward peak in the 40 of 64 tiles searched so far; the next o
 - I wrote "z 15 or more"; 14.7 is a little less.
 - **All four sectors, session P's code:** a 252, e 0.920, tilt 108.23 deg, closest approach 20.07 au (against the Sun, March 2019).
 - **Four sectors and worker E's four DECam places, own code:** chi2 22.4 for 26 degrees of freedom. Against the center of mass, 95% ranges: a 244.4 au (242.3 to 246.4), e 0.918 (0.917 to 0.918), tilt 108.242 deg (108.240 to 108.244), node 350.122 deg, perihelion direction 260.82 deg (260.77 to 260.86), closest approach 20.09 au (20.08 to 20.10). The largest TESS miss is 11.9" (0.6 px). The ranges assume 4.2" for a TESS point, which is my estimate.
-- JPL's list of asteroids near the place did not answer (three timeouts between 18:54 and 18:56 UTC). **Not checked there.**
+- JPL's service timed out four times and then answered (18:58 UTC): no matching record within 0.3 deg to V 23.5 at the S89 place and time. The orbit planes were compared before (nearest of the MPC file with a > 8: 7.6 deg away).
+- No catalogued asteroid to V 22.5 crosses the path (`cross_n.csv`), and none of 12 catalogued objects brighter than V 17 on the camera shares row and readout index with it (`copy_n.json`).
+- Distance from the Sun 25.2, 23.8, 22.5 and 21.4 au in the four sectors, 20.7 au now. V minus 5 log(r x distance from TESS) is 7.92, 7.94, 7.95 and 8.11: one brightness fits all four within the errors.
 
 Places from the Earth, 0 h UTC, with 1-sigma errors: 2025-03-06 RA 131.2906, Dec -34.2051 (2"); 2026-03-01 RA 126.4786, Dec -37.3411 (4" x 3"); **2026-12-24 RA 125.8211, Dec -40.2529 (4" x 5")**. The object is a southern target now, near V 21.3 on the catalog scale.
 
-One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What is still missing: a review by a session that did none of this work, a ground night far from 2019, and a full check of known objects at the S89 place. Nothing was sent to anyone.
+One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What is still missing: a review by a session that did none of this work, and a ground night far from 2019. Nothing was sent to anyone.

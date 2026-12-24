@@ -8,7 +8,7 @@
 
 ## Asteroids that cross the fast peaks
 
-`results/part-c/cross_n.csv` lists, for each fast peak of z 7.5 or more, the catalogued asteroids to V 22.5 within 1.5 px of its path (code `tools/n/cross.py`, method of the review session). What they explain is in the notes above. None crosses any of the three peaks of the first object.
+`results/part-c/cross_n.csv` lists, for each fast peak of z 7.5 or more, the catalogued asteroids to V 22.5 within 1.5 px of its path (code `tools/n/cross.py`, method of the review session). What they explain is in the notes above. None crosses any of the four peaks of the first object.
 
 ## Two kinds of V in this report
 

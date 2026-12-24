@@ -98,5 +98,26 @@
   "outputs": [
    0
   ]
+ },
+ {
+  "peak": [
+   "s0089_2_1",
+   926.3,
+   972.0
+  ],
+  "objects_V17": 12,
+  "largest_share": 0.0,
+  "of": [
+   "copy",
+   1,
+   "(45153) 1999 XD113",
+   15.7
+  ],
+  "flagged": false,
+  "control_largest": 0.0,
+  "outputs": [
+   1,
+   2
+  ]
  }
 ]
