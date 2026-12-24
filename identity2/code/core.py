@@ -7,6 +7,7 @@ from jplephem.spk import SPK
 DL = Path(os.environ['Q_DL']); AU = 149597870.7; GM = 0.00029591220828411951; C = 173.144632674; AS = 180 / np.pi * 3600
 MASS = np.array([1 + 1 / 6023600 + 1 / 408523.71 + 1 / 328900.56 + 1 / 3098708, 1 / 1047.3486, 1 / 3497.898, 1 / 22902.98, 1 / 19412.24]); H = 4; TG = 2446000.5
 K = SPK.open(str(DL / 'jpl/de440s.bsp'))
+K[0, 3].compute(2458000.5); K[3, 399].compute(2458000.5)          # read into memory now: child processes share the file handle and would mix up their reads
 _f = DL / 'planets_q.npy'
 if not _f.exists(): t = np.arange(TG, 2463000, 1.); np.save(_f, np.stack([K[0, i].compute(t).T for i in (10, 5, 6, 7, 8)], 1) / AU)
 P = np.ascontiguousarray(np.load(_f))
