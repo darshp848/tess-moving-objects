@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 17:23 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 17:32 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -46,6 +46,7 @@ Updated 17:23 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S6 1-2 (548, 1259), z 11.6: passes both deciding ZTF seasons (`results/followup/s0006_548_1259.md`), identity check under way.
 - S9 1-1: Orcus z 60 and 2026 BS14 z 9.2 found blind. Unmatched fast peak z 9.9 at (313, 693), about 22 au, steep orbit (i between about 55 and 115 deg): steady and point-like, ZTF check started 17:12 UTC. Three more unmatched at z 7.5 to 7.7.
 - Limit of the E check: the known object 2025 MT437 in S39 1-4 (z 8.3) gets only 5.6 and so counts as "not supported" under the 6.0 rule. "Not supported" is not evidence against a peak near the limit.
+- S5 1-1: 2010 VW11, 2003 UZ117, 2014 WF510 and 2010 VK201 found blind (z 14 to 30). The two unmatched slow peaks are probably already reported objects: (697, 1203) z 8.8 = GCT0028 (0.4 px, V 22.2, i 22.5 against 22.7 deg from the track) and (416, 980) z 8.1 = GCT0264 (0.6 px, V 22.5, i 23.8 against 23.8). Those orbits have no published place along the orbit; 0 of 40 shifted tracks got such a match in each case.
 
 
 ## Fields
@@ -144,5 +145,5 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0009_1_1 | fast | 596.4 | 1829.7 | 1556.05 | -17.94 | -3.01 | 7.1 | 7.7 | nothing | not run |
 | 0009_1_1 | fast | 1352.9 | 1163.4 | 1556.05 | -17.17 | 1.18 | 4.7 | 7.7 | nothing | not run |
 | 0009_1_1 | fast | 932.3 | 1085.5 | 1556.05 | -16.98 | -1.22 | 4.7 | 7.5 | nothing | not run |
-| 0005_1_1 | slow | 697.3 | 1203.0 | 1450.99 | -4.80 | 0.19 | 31.0 | 8.8 | not run | not run |
-| 0005_1_1 | slow | 415.7 | 979.7 | 1450.99 | -4.05 | 0.01 | 36.1 | 8.1 | not run | not run |
+| 0005_1_1 | slow | 697.3 | 1203.0 | 1450.99 | -4.80 | 0.19 | 31.0 | 8.8 | REPORTED GCT0028, REPORTED GCT0045 | not run |
+| 0005_1_1 | slow | 415.7 | 979.7 | 1450.99 | -4.05 | 0.01 | 36.1 | 8.1 | REPORTED GCT0264 | not run |
