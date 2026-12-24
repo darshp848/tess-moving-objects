@@ -64,3 +64,9 @@ Thu Dec 24 13:14:31 UTC 2026 Result, 2019-05-17 z at MY predicted place: FAILS m
  (axes 2.12 x 0.59), 0.2 added. Because my linear errors proved too small once, I also fix a second, wider reading now: the same ellipse with all axes doubled (chi2 < 5.99 * 4).
  A pass only in the doubled ellipse is reported as "pass in the doubled ellipse", with its chance count from 50 shifted places.
  (I know E's place for this image, 290.82024 -39.36605, 1.1 arcsec from mine, and that E found a source 0.6 E 0.2 N of it.)
+
+Thu Dec 24 13:18:37 UTC 2026 Result, 2019-08-20 z at MY predicted place: PASS in the 95% ellipse. Star-like source S/N 13.6 (fit 14.6, width 0.99), 0.44 W 0.33 S arcsec of my place (chi2 0.79),
+ at most 2.2 on 18 other-night images, 0 of 50 shifted places pass. My position (68 Gaia stars): RA 290.820472 Dec -39.366028, MJD 58715.150953. Flux 2132 (June 23: 2463, May 17: 2231, all z).
+ Next: fit with the four nights, then 2019-10-05 i (E has a prediction for it; I make my own), then images of other years that E has not reported:
+ 2018-07-22 r and i, 2018-07-23 r, 2017-08-08 z (three), 2022-09-03 i, 2022-09-10 z, 2022-10-09 z, 2023-06-17 r, 2023-06-23 r, 2024-06-27 z, 2021-09-21 z (E has a prediction).
+ The program code_G/p2_next.py writes each prediction here and pushes it before it reads the pixels. Refits use only passes inside the 95% ellipse.
