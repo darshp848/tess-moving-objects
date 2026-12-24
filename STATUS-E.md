@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 12:29 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 12:31 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -12,6 +12,7 @@ Updated 12:29 UTC. Running part C, last to first in each group, on commit 35ee0c
 - From s0011_1_4 on the fields run on commit 0af6b87, as READY.md asks. The fields before it ran on 35ee0c5; only the slow-range segment test differs.
 - Follow-up of the peaks assigned to E in FOLLOWUP.md is under way in `results/followup/` (two Opus subagents).
 - Slow-range test of 10:50 UTC applied to the five fields run before it (from the JSON files, no local scaling). Peaks that pass only now, z >= 7.5: Sector 13 1-3 forward 2 (z 10.2 at (1370, 104), 9.7 at (1309, 117)) and reversed 4 (z 11.0 at (1332, 126), 8.6 at (1279, 120), 8.1 at (1384, 122), 7.6 at (522, 62)). Five of these six lie in one disturbed patch at x 1279 to 1384, y 104 to 126: residue. Nothing added at 7.5 in the other four fields. The table below keeps the counts of the original run.
+- **FOR THE LEAD, strongest unmatched peak of this part: Sector 11 camera 1 CCD 4, fast range, z 27.0 at (973.4, 1831.6), 13.2 px/day**, RA 211.267 Dec -30.087 at BTJD 1610.34, V about 21. Point source, steady growth in both orbits, no reversed peak above 7 in the field. No match in `known.py`, and none in tool D (without the list of recently reported objects). The refined distance is 15.7 au, which at this speed means a backward orbit (i about 140 to 150 deg); a nearer forward orbit has to be ruled out. One sector so far: a peak. Follow-up started 12:35 UTC.
 
 
 ## Fields
@@ -52,4 +53,4 @@ One sector each: these are peaks, nothing more. Tool D here runs without the lis
 | 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | CROSS (363) Padua | not run |
 | 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | MATCH C/2005 L3 (McNaught) | not run |
 | 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | nothing | not run |
-| 0011_1_4 | fast | 973.4 | 1831.6 | 1610.34 | 13.17 | 1.42 | 15.7 | 27.0 | not run | not run |
+| 0011_1_4 | fast | 973.4 | 1831.6 | 1610.34 | 13.17 | 1.42 | 15.7 | 27.0 | nothing | not run |
