@@ -10,6 +10,8 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 
 | Fast range, px/day | 6-9 | 9-12 | 12-15 | 15-18 | | Slow range | 1-2.2 | 2.2-3.5 | 3.5-4.8 | 4.8-6 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 19 | **Pooling tool for the saved survey results**: `python -m methods.pool 'results/part-*/s*.json'` | reversed tail with its error, known objects against magnitude, repeats at one detector place, corrected V | gate fields: 13 unexplained forward peaks over 7.5, 0 reversed | 2 s | **use for the report** (fits no threshold by itself) |
+| 18 | Are the forward peaks caused by faint catalogued asteroids (V 19 to 21.5, not masked)? | not the strong ones: they add 0.0 to 0.6 to the z of each peak over 7.5 | they do lift weak peaks: 39% of the forward peaks at 6.5 to 7 have more asteroid light than 84% of random tracks (reversed 24%, chance 16%) | - | no change; reversed counts are slightly too low as a null near 6.5 |
 | 16 | **Flux scale of `vet.py`** against injected flux and known objects | listed V is 0.5 to 0.9 mag too faint (1.5 at 1 to 2 px/day) | - | - | **adopt the correction table above** for every listed V |
 | measured / true flux | 0.50 | 0.57 | 0.62 | 0.65 | | | 0.25-0.28 | 0.44-0.47 | 0.53-0.56 | 0.57-0.62 |
 | mag to subtract | 0.74 | 0.61 | 0.52 | 0.47 | | | 1.4-1.5 | 0.8-0.9 | 0.65 | 0.55 |
@@ -50,6 +52,27 @@ Known objects in your gate files show the same sign without any injection: 9 obj
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 19. Pooled view of the four gate fields
+| | fields | over 6.5 | 7 | 7.5 | 8 | 9 |
+|---|---|---|---|---|---|---|
+| fast, reversed | 4 | 172 | 21 | 0 | 0 | 0 |
+| fast, forward, no known object | 4 | 181 | 24 | 7 | 4 | 2 |
+| slow, reversed | 4 | 24 | 4 | 0 | 0 | 0 |
+| slow, forward, no known object | 4 | 36 | 10 | 6 | 3 | 2 |
+
+- The reversed counts fall as exp(-4.6 +- 0.4 per unit z) in the fast range and exp(-3.3 +- 0.7) in the slow range. That predicts 1.7 (0.9 to 3.0) and 0.9 (0.3 to 2.7) false peaks over 7.5 in the four fields. None were seen, which is consistent.
+- **Forward there are 13.** So either some are real, or there is a kind of false peak that only goes forward and that the reversed search cannot show. The survey report should say this and not use the reversed counts alone as the false-alarm rate for forward peaks.
+- For four fields, 0.1 expected false peaks is reached at z 8.1 fast (7.9 to 8.3) and 8.2 slow (7.8 to 9.0). For the whole survey the level is higher; the tool prints it.
+- Known objects beyond 5.6 au on the chip most of the month (slow range): 5 of 5 found brighter than JPL V 21.5, 2 of 5 between 21.5 and 22.5.
+- Tested on the gate fields only. I have not run it on survey fields.
+
+## 18. Light of faint asteroids
+`methods/asteroids.py` moves all 1.5 million catalogued orbits and gives pixel tracks to V 21.5: 1,000 to 5,000 per CCD, within about 1 px (median of the largest error) of the JPL tracks. For each peak I summed the light of all asteroids of V 19 to 21.5 that pass its track and compared it with 400 random tracks of the same speeds.
+- Peak 1 (S19 1-1): 0.00. Peak 2: 0.06. Peak 3: 0.00. Peak 4: 0.05. S19 1-4 x 1214 y 945 (z 8.3): 0.64, more than 91% of random tracks. S23 1-2 x 1111 y 1512 (z 8.0): 0.30, more than 95%.
+- In S19 1-4, near the ecliptic plane and with 5,000 asteroids, a random forward track gets 0.24 (median) to 0.82 (95%).
+- The two S23 peaks at (1111, 1512) and (1070, 1473) have the same speed and lie 57 px apart. Not explained here; look at them together.
+- Uncatalogued asteroids and brightness errors of the catalogue are not covered.
 
 ## 16. Flux scale
 `vet.py` takes the sum of N over the sum of D along the track. For injected sources the median ratio to the true flux is 0.567 +- 0.007 in the fast range (S19 1-2, 256 sources, 68% between 0.47 and 0.66), 0.380 +- 0.011 in the slow range in S19 1-2 (267) and 0.420 +- 0.011 in S23 1-2 (271). It depends on speed because slow sources lose more to the splines and components. The fast value was measured with 2-day knots and the lead's version of 09:42. V - T = 0.65 and T 20.44 = 1 e/s are used on both sides, so they do not enter the injection ratio. They do enter the comparison with JPL magnitudes, which are themselves uncertain by about 0.3 mag.
@@ -183,6 +206,8 @@ Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e und
 **Test 9, chance links between noise peaks** (written 09:35, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
 
 **Test 17, forced stack in a third sector** (written 11:10, idea from the third Fable round). Take known objects as if unknown: use only their blind peaks in two sectors, fit one orbit, draw 200 orbits from the fit, and read the best S/N along those paths in a third sector. Null: the same bundle of paths at 2,000 random offsets on the same CCD, and reversed. Keep it if at least 4 of 5 known objects are recovered with 70% or more of the z on their catalogue orbit and within 2 px, and if the null gives z of 4 or more in under 1% of cases.
+
+**Test 18, asteroid light** (written 11:14). If the unexplained forward peaks over 7.5 have clearly more asteroid light than random tracks (over 1 in z), mask asteroids to V 21 and repeat the blind run. If not, drop.
 
 **Test 13, star subtraction in the slow range** (written 10:35; block size added 10:42). S19 1-2, 1 to 6 px/day, 3 h bins, 1500 injections of V 21.0 before subtraction. Vary knots (now 9 days) and components (now 16), with the noise measured per speed class. Then repeat the best variant on the sparse field S23 1-2. Keep it if the median S/N rises by more than 3 sigma and 5% in some speed class, with no more noise beyond 4 sigma, and confirm with reversed counts.
 
