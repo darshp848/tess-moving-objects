@@ -14,7 +14,12 @@ J, S, O = [], [], []
 for n, x, y in P:
     r = json.load(open(glob.glob(R + f'part-*/{n}.json')[0])); h = min(r['peaks']['fwd'], key=lambda h: np.hypot(h['x'] - x, h['y'] - y)); w = get_wcs(json.load(open(f'data/small/{n}/meta.json'))); b = json.load(open(f'data/small/{n}/t_fast.json')); b = np.ravel(b['t'] if isinstance(b, dict) else b)
     t = np.array([b.min(), r['tref'], b.max()]) + 2457000; a = w.all_pix2world([h['ends'][0], [h['x'], h['y']], h['ends'][1]], 0); J += t.tolist(); S += a.tolist(); O += ephem.tess(t).tolist()
-J, S, O = map(np.array, (J, S, O)); T0 = J.mean(); u = np.c_[np.cos(np.radians(S[:, 1])) * np.cos(np.radians(S[:, 0])), np.cos(np.radians(S[:, 1])) * np.sin(np.radians(S[:, 0])), np.sin(np.radians(S[:, 1]))]
+G = [('2019-01-28T03:56:54', 154.56198, -16.49434), ('2019-01-29T02:50:11', 154.52103, -16.49750), ('2019-01-29T02:51:10', 154.52100, -16.49742), ('2019-02-16T02:33:47', 153.70530, -16.49079)]     # DECam places of worker E (results/followup/s0009_313_693.md on survey-e), middle of the exposure; W84
+def ground(iso): t = at.Time(iso, scale='utc'); s_ = ac.EarthLocation.from_geodetic(-70.80649, -30.16967, 2207); q = s_.get_gcrs_posvel(t)[0].xyz.to('au').value; return t.tdb.jd, ac.get_body_barycentric('earth', t).xyz.to('au').value + q
+W_ = [4.2] * len(J); GR = [(*ground(i), r_, d_) for i, r_, d_ in G]
+if os.environ.get('N_GROUND'):          # ground places join the fit, 0.15" each
+    for t, o, r_, d_ in GR: J.append(t); S.append([r_, d_]); O.append(o.tolist()); W_.append(.15)
+J, S, O, W_ = map(np.array, (J, S, O, W_)); k_ = np.argsort(J); J, S, O, W_ = J[k_], S[k_], O[k_], W_[k_]; T0 = (J.min() + J.max()) / 2; u = np.c_[np.cos(np.radians(S[:, 1])) * np.cos(np.radians(S[:, 0])), np.cos(np.radians(S[:, 1])) * np.sin(np.radians(S[:, 0])), np.sin(np.radians(S[:, 1]))]
 E = np.c_[-np.sin(np.radians(S[:, 0])), np.cos(np.radians(S[:, 0])), 0 * S[:, 0]]; N = np.cross(u, E); H = 2.; lo = 2456200. if os.environ.get('N_EPH') else 2457780.; g = np.arange(lo, 2461500., H / 2)
 B = {k: ac.get_body_barycentric(k, at.Time(g, format='jd', scale='tdb')).xyz.to('au').value.T for k in M}; i0 = int(round((T0 - lo) / H)) * 2; T0 = g[i0]
 def acc(p, i): return sum(GM * m * (B[k][i] - p) / np.linalg.norm(B[k][i] - p) ** 3 for k, m in M.items())
@@ -32,7 +37,7 @@ def model(s):
     X = path(s); k = np.isfinite(X[:, 0]); f = CH(g[::2][k], X[k, :3], X[k, 3:]); d = 22.
     for _ in range(4): q = f(J - d / C) - O; d = np.linalg.norm(q, axis=1)
     return q / d[:, None], d
-SG = 4.2 / 206264.806
+SG = np.r_[W_, W_] / 206264.806
 def res(z): q, d = model(z * np.r_[1, 1, 1, K, K, K]); return np.r_[(q * E).sum(1), (q * N).sum(1)] / SG
 def elements(s, sun):
     p, v = s[:3].copy(), s[3:].copy(); c, si = np.cos(np.radians(23.4392911)), np.sin(np.radians(23.4392911))
@@ -44,7 +49,7 @@ for d in (10, 15, 20, 25, 30, 40):
     dt = J[-1] - J[0]; p = O + d * u; v = (p[-1] - p[0]) / dt; s = np.r_[O[m] + d * u[m] + v * (T0 - J[m]), v]; f = least_squares(res, s / np.r_[1, 1, 1, K, K, K], x_scale='jac', max_nfev=60)
     if best is None or 2 * f.cost < 2 * best.cost: best = f
     print('start', d, 'au: chi2 %.2f' % (2 * f.cost), flush=True)
-f = best; cov = np.linalg.inv(f.jac.T @ f.jac); s = f.x * np.r_[1, 1, 1, K, K, K]; print('points', len(J), 'chi2 %.2f for %d' % (2 * f.cost, 2 * len(J) - 6), 'largest miss %.1f"' % (np.abs(f.fun).max() * 4.2)); q, d = model(s); print('distance from TESS', np.round(d, 2).tolist())
+f = best; cov = np.linalg.inv(f.jac.T @ f.jac); s = f.x * np.r_[1, 1, 1, K, K, K]; print('points', len(J), 'chi2 %.2f for %d' % (2 * f.cost, 2 * len(J) - 6), 'largest miss %.1f"' % (np.abs(f.fun * np.r_[W_, W_]).max()), 'chi2 of the TESS points %.2f' % (f.fun.reshape(2, -1)[:, W_ > 1] ** 2).sum()); q, d = model(s); print('distance from TESS', np.round(d, 2).tolist())
 D = np.random.default_rng(1).multivariate_normal(f.x, cov, 3000) * np.r_[1, 1, 1, K, K, K]
 for nm, sun in (('heliocentric', True), ('centre of mass', False)):
     e = elements(s, sun); Z = [elements(z, sun) for z in D]; print(nm, 'JD %.1f' % T0, {k: [round(float(v), 3)] + np.round(np.percentile([z[k] for z in Z], [2.5, 97.5]), 3).tolist() for k, v in e.items()})
@@ -54,6 +59,12 @@ def place(z):
     X = path(z); k = np.isfinite(X[:, 0]); f = CH(g[::2][k], X[k, :3], X[k, 3:]); d = 23.
     for _ in range(4): q = f(jj - d / C) - ob; d = np.linalg.norm(q, axis=1)
     return np.degrees(np.arctan2(q[:, 1], q[:, 0])) % 360, np.degrees(np.arcsin(q[:, 2] / d))
+def seen(z, jj, ob):          # RA, Dec at given times and places of the observer
+    X = path(z); k = np.isfinite(X[:, 0]); f = CH(g[::2][k], X[k, :3], X[k, 3:]); d = 23.
+    for _ in range(4): q = f(jj - d / C) - ob; d = np.linalg.norm(q, axis=1)
+    return np.degrees(np.arctan2(q[:, 1], q[:, 0])) % 360, np.degrees(np.arcsin(q[:, 2] / d))
+gt, go = np.array([z[0] for z in GR]), np.array([z[1] for z in GR]); c0 = seen(s, gt, go); Zg = np.array([seen(z, gt, go) for z in D[:40]])
+for i, z in enumerate(GR): cd = np.cos(np.radians(z[3])); print('DECam', G[i][0], 'fit minus measured  RA %+.2f" +- %.1f   Dec %+.2f" +- %.1f' % ((c0[0][i] - z[2]) * cd * 3600, np.std(Zg[:, 0, i]) * cd * 3600, (c0[1][i] - z[3]) * 3600, np.std(Zg[:, 1, i]) * 3600))
 b0 = place(s); Z = np.array([place(z) for z in D[:40]])
 for i, j in enumerate(jj): print(at.Time(j, format='jd').iso[:16], 'TESS' if i == len(jd) else 'Earth', f'RA {b0[0][i]:.4f} Dec {b0[1][i]:+.4f} +- {np.std(Z[:, 0, i]) * np.cos(np.radians(b0[1][i])) * 3600:.1f}" {np.std(Z[:, 1, i]) * 3600:.1f}"')
 if os.environ.get('N_EPH'):          # daily places from the Earth, 2012 to 2026, for lists of archive images: JD, RA, Dec, 1-sigma errors in arcsec

@@ -226,7 +226,7 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
 ## HAND-OVER to the lead and sessions F, G and A: ground images that cover the three-sector object (A19) (18:18 UTC)
 
-Follow-up is not my task, so **I opened no image.** I only made the list: `results/part-c/images_n.csv`, 1,003 rows from the CADC image search by orbit (the open route of `tools/b/README.md`), with places and errors from my own orbit code. `astroarchive.noirlab.edu` resets connections from this machine; I did not go around it. The CADC list repeats an exposure for each of its products, so counts of images are too high; "covers" means the camera's field, and the place can still fall into a gap between chips. The places are for the middle time that the list gives; check the times in the headers.
+(Added later: worker E has already found the object on three DECam nights of 2019, see the section below. The nights of 2023 and 2018 would lengthen the arc.) Follow-up is not my task, so **I opened no image.** I only made the list: `results/part-c/images_n.csv`, 1,003 rows from the CADC image search by orbit (the open route of `tools/b/README.md`), with places and errors from my own orbit code. `astroarchive.noirlab.edu` resets connections from this machine; I did not go around it. The CADC list repeats an exposure for each of its products, so counts of images are too high; "covers" means the camera's field, and the place can still fall into a gap between chips. The places are for the middle time that the list gives; check the times in the headers.
 
 **Best first: DECam, March 2023.** Eight nights with 240 s in r and 180 s in i, during and just after Sector 62. The object should be near V 21.4, and the error of the place is only about 2". Single images should show it, moving about 185"/day.
 
@@ -248,3 +248,36 @@ Follow-up is not my task, so **I opened no image.** I only made the list: `resul
 | 2015-03-17 11:02 | Subaru HSC | r 90 s, 4 images | 161.37819 | -6.59031 | 14" x 16" |
 
 The 2018 to 2021 images may be in the Legacy Surveys release (not checked). The images of 2023 are the most useful but may need the NOIRLab archive, which these machines cannot reach; if so, they belong in a WANTED list for the owner. Write the rule before opening an image.
+
+The places that CADC itself prints in its list are about 14" west and 14" south of mine, the same at all dates. I did not find out why. Mine agree with session P's code to 3" and with the TESS peaks, so use the places in my table, and search a circle that includes both.
+
+## Worker E's ground images and my orbit agree (18:29 UTC)
+
+**My words "TESS only, not confirmed from the ground" were out of date.** Worker E had found the object of S9 1-1 (313, 693) in DECam images of three nights (28 and 29 January and 16 February 2019; `results/followup/s0009_313_693.md` on `survey-e`), by a rule written first, and the lead lists A19 as confirmed from the ground. I had not read that; E had not read my S35 and S62 peaks. E also names the weak points: a first pass was void because of a mask, no night was wholly blind, 1 of 50 shifted places passed, and no independent session has reviewed it.
+
+**A check that neither of us planned.** My orbit from the three TESS sectors was fitted and pushed (18:09, d547a2ea) without E's places. It gives, against E's measured places:
+
+| DECam exposure (middle, UTC) | Fit minus measured, RA | Dec |
+|---|---|---|
+| 2019-01-28 03:56:54 | +3.4" (error of the fit 4.8") | +5.6" (2.5") |
+| 2019-01-29 02:50:11 | +3.2" (4.7") | +5.7" (2.5") |
+| 2019-01-29 02:51:10 | +3.3" (4.7") | +5.4" (2.5") |
+| 2019-02-16 02:33:47 | +2.0" (3.2") | +5.6" (2.3") |
+
+That is 6 to 7" in total, a third of a TESS pixel; the Dec difference is 2.2 to 2.4 times my error, the same on all nights. I chose no star or image: the four places are the ones in E's table.
+
+**One orbit for everything: S9, S35, S62 and four DECam places** (`tools/n/orbit_own.py` with `N_GROUND=1`; 4.2" for a TESS point, 0.15" for a DECam place): chi2 18.2 for 20 degrees of freedom; DECam places fitted to 0.2", largest TESS miss 11.6" (half a pixel).
+
+| Against the center of mass, 95% ranges | Value |
+|---|---|
+| a | 245.3 au (243.0 to 247.5) |
+| e | 0.918 (0.917 to 0.919) |
+| tilt | 108.242 deg (108.238 to 108.245) |
+| node | 350.122 deg (350.120 to 350.123) |
+| perihelion direction | 260.90 deg (260.80 to 261.00) |
+| closest approach | 20.08 au (20.06 to 20.09) |
+| distance from the Sun, February 2021 | 23.8 au |
+
+These ranges assume that the errors above are right and independent. The error of a TESS point is my estimate, not a measurement, so the true ranges can be wider.
+
+**S89 2-1:** the joint orbit moves the place by 10" west and 7" south (RA 131.7696, Dec -34.3539), less than 0.6 pixel. The rule and the place pushed at 18:03 stay as they are. Written while the field was still loading.
