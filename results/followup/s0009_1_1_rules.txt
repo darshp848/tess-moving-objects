@@ -30,3 +30,14 @@ Thu Dec 24 17:42:59 UTC 2026 CONTROL FAILS, and it found an error of mine. 2026 
 Thu Dec 24 17:45:21 UTC 2026 CONTROL with the corrected mask: 2026 BS14 appears on all three nights at the same distance from the JPL place, 4.0 E, 0.0 +- 0.2 N arcsec: 27 Jan r S/N 12.5, 29 Jan r 16.2, 16 Feb i 12.1. That is outside the 1.5 arcsec I had written; one constant offset over 20 days is an error of the JPL orbit (U 6), not chance. The control finds the object. Scaled from it, V 22.4 should give S/N about 6 to 8 per image. Step 1 is now run again.
 Thu Dec 24 17:51:30 UTC 2026 STEP 1 AGAIN, corrected mask: one star-like source on 28 Jan r (S/N 15.8, RA 154.56198 Dec -16.49434) and in both exposures of 29 Jan r (13.3, 12.9, RA 154.52102 Dec -16.49746), at the same offset (-41 E, -90 N arcsec) from the middle of the TESS cloud, inside its 95% region. STEP 2, orbit with the TESS track:
 STEP 3, written before the new maps of 16 Feb, 23 Feb, 26 Jan and 6 June were looked at (they are being computed): places above. Pass as in the DECam rule.
+Thu Dec 24 17:53:55 UTC 2026 (the fit had not finished at the last entry) orbit g1 and places, written before the corrected maps of 26 Jan, 16 Feb and 23 Feb were looked at:
+chi2 2.7 for 24 numbers (TESS part 1.6) {'a': (-352.026, -1506.172, 709.687), 'e': (1.053, 0.656, 1.555), 'i': (108.285, 105.64, 110.683), 'q': (18.617, 15.335, 22.803), 'node': (350.161, 348.819, 351.421), 'peri': (266.539, 245.861, 275.687), 'r': (25.143, 24.835, 25.473)}
+  ground residuals, sigma [[-0.0, 0.2], [0.0, 0.6], [0.0, -0.9]]
+c4d_190216_023302 i RA 153.70556 Dec -16.49043  1 sigma 2.52 x 2.11 arcsec
+c4d_190223_050929 z RA 153.37158 Dec -16.45489  1 sigma 2.90 x 2.32 arcsec
+c4d_190223_051043 z RA 153.37154 Dec -16.45489  1 sigma 2.90 x 2.32 arcsec
+c4d_190223_054222 z RA 153.37049 Dec -16.45475  1 sigma 2.90 x 2.32 arcsec
+c4d_190223_054347 z RA 153.37045 Dec -16.45475  1 sigma 2.90 x 2.32 arcsec
+c4d_190126_080828 z RA 154.63939 Dec -16.48733  1 sigma 0.55 x 0.52 arcsec
+c4d_190606_230807 g RA 150.57958 Dec -15.19173  1 sigma 60.49 x 19.27 arcsec
+Disclosure: the void first run had printed weak peaks of 4.5 (16 Feb, RA 153.70522 Dec -16.49113) and 4.7 (26 Jan z, RA 154.63952 Dec -16.48693); both lie within 3 arcsec of these places.
