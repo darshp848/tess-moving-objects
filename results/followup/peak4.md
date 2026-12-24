@@ -53,7 +53,7 @@ The signal is spread out: 87% of the images are positive, the ten heaviest carry
 - Not checked: SkyBoT, JPL identification by position, embargoed lists, MPEC texts.
 
 ## Other archives
-- Legacy Surveys viewer (DR10 and DR9 north): no exposures at five places along the path. The field is at Dec +39.7, close to the Milky Way.
+- Legacy Surveys viewer (DR10 and DR9 north): the exposure page answers with an error (HTTP 500) at five places along the path. It does the same at every other place I tried in the Milky Way, and works at higher latitude. So the field is very probably outside these surveys (galactic latitude -1 to +8 deg), but I have no list that says so directly.
 - CADC, +-2,400 days: no CFHT, Subaru or Gemini image holds the place. SSOIS lists no DECam or HSC image.
 - Pan-STARRS1: 48 warps listed, 2010 to 2014, not measured. Single warps are too shallow for r 22.3.
 

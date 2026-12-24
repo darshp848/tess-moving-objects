@@ -137,7 +137,8 @@ def cadc_list(C, days, log=print):
 
 
 def legacy_at(ra, de, layer='ls-dr10'):
-    """CCDs in the Legacy Surveys viewer at one place: (ccd name, date text)."""
+    """CCDs in the Legacy Surveys viewer at one place: (ccd name, date text). The page gives HTTP 500 outside the survey
+    footprint (all places tried in the Milky Way), so a list of `no_answer` days there most likely means no coverage."""
     import archives as A
     t = A.get('https://www.legacysurvey.org/viewer/exposures/', dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', layer=layer)).text
     return sorted(set(re.findall(r'/viewer/ccd/%s/([\w-]+)\.xhtml.*?(c4d_\d{6}_\d{6}|ksb_\d{6}_\d{6}|k4m_\d{6}_\d{6})' % re.escape(layer), t)))

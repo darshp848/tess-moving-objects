@@ -14,8 +14,10 @@ survey,9,1,3,fast,9.06,767.18,1800.84,11.11,-2.44,16.36,1.11,0.86,20.7,5.8,origi
 survey,13,1,3,fast,8.86,954.24,1281.83,8.83,-0.07,14.5,1.06,0.94,21.8,9.5,origin/survey-e:results/part-c/s0013_1_3.json
 survey,13,1,3,slow,8.72,868.5,1928.23,4.06,0.15,33.42,1.07,0.83,21.7,6.6,origin/survey-e:results/part-c/s0013_1_3_slow.json
 survey,13,1,3,slow,8.67,994.7,1995.3,4.48,-0.03,36.19,0.83,0.71,21.7,7.3,origin/survey-e:results/part-c/s0013_1_3_slow.json
+survey,17,1,3,slow,8.6,955.87,1606.62,-6.19,-1.11,24.09,0.94,0.95,21.8,8.5,origin/survey-b:results/part-b/s0017_1_3_slow.json
 gates,19,1,1,slow,8.58,593.63,1749.0,3.72,-0.57,45.44,1.34,0.94,21.9,10.4,HEAD:results/part-gates/s0019_1_1_slow.json
 epoch2,73,1,3,slow,8.54,1917.69,1536.88,-4.09,-0.07,31.82,1.13,0.87,21.8,5.4,HEAD:results/part-epoch2/s0073_1_3_slow.json
+survey,17,1,3,fast,8.43,540.2,964.56,-14.89,-5.72,7.07,1.02,0.83,21.9,11.4,origin/survey-b:results/part-b/s0017_1_3.json
 survey,7,1,4,slow,8.42,783.77,1741.8,3.34,0.24,41.11,0.97,0.83,22.0,6.9,origin/survey-e:results/part-c/s0007_1_4_slow.json
 survey,9,1,3,fast,8.41,1667.49,1818.36,9.14,2.18,14.99,0.9,0.81,22.4,8.4,origin/survey-b:results/part-b/s0009_1_3.json
 survey,3,1,3,slow,8.36,373.73,1776.27,4.62,-0.01,31.0,1.2,0.92,21.9,0.8,origin/survey-c:results/part-c/s0003_1_3_slow.json
