@@ -18,20 +18,23 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0035_1_3 | 44:15 / 6:3 / 3:1 | 26 29 33 36 38 | 6:0 / 5:0 / 5:0 | 12 19 25 32 38 | 14 |
 | s0022_1_1 | 84:62 / 9:10 / 1:1 | 30 33 37 40 43 | 4:1 / 2:0 / 1:0 | 15 22 30 38 44 | 15 |
 | s0002_1_2 | 117:55 / 15:10 / 2:2 | 37 41 46 50 54 | 9:7 / 4:1 / 4:0 | 18 26 35 44 51 | 14 |
+| s0021_1_2 | - | - | - | - | 0 |
 
 Total 6 to 18 px/day, 6 fields, forward:reversed: 330:172 at 6.5, 46:24 at 7, 8:4 at 7.5, 4:1 at 8.  
 Total 1 to 6 px/day, 6 fields, forward:reversed: 38:10 at 6.5, 26:1 at 7, 21:0 at 7.5, 18:0 at 8.  
+
+Claimed, not finished: s0021_1_2.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
-| s0002_1_2_fast_fwd1 | 1068.8, 1588.0 | -6.75, 0.05 | 18.0 | 8.21 | 22.9 | 0.6 |  |
+| s0002_1_2_fast_fwd1 | 1068.8, 1588.0 | -6.75, 0.05 | 18.0 | 8.21 | 22.9 | 0.6 | Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it |
 | s0035_1_3_fast_fwd1 | 298.6, 254.8 | 17.94, 2.22 | 12.5 | 8.0 | 22.3 | 0.93 |  |
 | s0035_1_3_fast_fwd2 | 621.8, 1364.3 | 15.72, -6.2 | 7.7 | 7.91 | 22.6 | 0.94 |  |
 | s0035_1_3_fast_fwd3 | 100.5, 279.7 | 15.88, 1.76 | 6.0 | 7.84 | 22.2 | 0.93 |  |
-| s0002_1_2_fast_fwd2 | 134.9, 1968.7 | -16.04, -4.65 | 11.4 | 7.74 | 22.8 | 0.9 |  |
+| s0002_1_2_fast_fwd2 | 134.9, 1968.7 | -16.04, -4.65 | 11.4 | 7.74 | 22.8 | 0.9 | Point-like but most of the signal comes in two jumps (parts 2/6 and 4/6, top bins near 5 sigma). On the CCD for 5 of 6 parts. Doubtful |
 | s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 | Picture clean: point-like, steady growth in all six parts, odd bins stronger than even (5.6, 2.6). Path passes a star near its end. Second epoch in part A: S31 1-3 |
 
 ## Forward peaks that match a known object
@@ -68,8 +71,8 @@ The full known-object check belongs to session K. V is the value printed by the 
 |---|---|---|---|---|---|---|---|
 | s0035_1_3_fast_rev1 | 1669.0, 1451.3 | -15.18, -1.47 | 7.3 | 7.57 | 22.8 | 0.8 | Picture: weak vertical streak beside the track, not quite point-like. Reversed, so false by construction |
 | s0022_1_1_fast_rev1 | 1601.5, 1877.1 | -14.74, 3.07 | 11.9 | 7.54 | 22.9 | 0.9 | Not looked at in detail; reversed, so false by construction |
-| s0002_1_2_fast_rev1 | 1988.5, 1978.8 | 16.9, -4.93 | 5.5 | 13.28 | 19.0 | 0.83 |  |
-| s0002_1_2_fast_rev2 | 1953.0, 1988.0 | 12.13, -3.11 | 16.4 | 7.84 | 20.7 | 0.83 |  |
+| s0002_1_2_fast_rev1 | 1988.5, 1978.8 | 16.9, -4.93 | 5.5 | 13.28 | 19.0 | 0.83 | Residue at the CCD corner near a bright star: half of the signal in a few bins just before the path leaves the CCD, streak shape |
+| s0002_1_2_fast_rev2 | 1953.0, 1988.0 | 12.13, -3.11 | 16.4 | 7.84 | 20.7 | 0.83 | Same corner, residue, streak shape |
 
 ## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
 
