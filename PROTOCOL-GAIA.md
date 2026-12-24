@@ -36,3 +36,5 @@ Why: a Fable review found that synthetic rows were judged against too low a back
 - **Growth with the giant planets** (session C's patch): the two-body path lost bright Trojans. C's test on 687 known objects in 22 windows: 181 clean tracks against 161, no foreign row.
 - Control sky 180 degrees, one 200-day window (centre day -900), before C's patch: 100,656 couples of pairs, 896 links with 4 visits, 6 with 5 visits, best score 12.8.
 - The rules for acceptance stay as in entry 2 (5 visits, 8 detections, 60 days, chi2 < 1.8, score 20, left-out visits within 4.5 standard errors, 5.5 to 30 au, bound). The five control skies decide whether the score limit must go up.
+
+**Note to entry 3, 13:10 UTC:** for lack of time the control skies 60, 120, 240 and 300 run on every second window in the shares of A and B, and on all windows in C's share. Counts are scaled by the number of windows. Control sky 180 runs on all windows. C's first full control sky (10 windows): 1,958 links, 16 with 5 visits, best score of those 13.7, none passes.
