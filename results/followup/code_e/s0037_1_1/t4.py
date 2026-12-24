@@ -1,0 +1,3 @@
+from gc_ import *; import j2
+f=pickle.load(open(D9+'a3.pkl','rb')); O5=OBS+[(58512.2130,179.84176,-27.20112,.15),(58512.2136,179.84175,-27.20113,.15),(58538.3357,179.18168,-27.32828,.2),(58243.1223,172.37131,-24.51593,.15)]; m=J('X',[j2.track10()],obs=O5,sig=10.); f=m.fit(f['p']); print('FINAL chi2 %.1f for %d numbers'%(f['chi'],36+2*len(O5)),el(f)); print('  ground residuals arcsec',(f['r'][36:-2].reshape(-1,2)*np.array([o[3] for o in O5])[:,None]).round(2).tolist()); Sp=orbit.pack(f['fr'],f['p'][None],np.zeros(1)); print('  state',Sp['jd'][0],Sp['bary'][0].tolist())
+(ra,de,V,w),=pred(f,[61399.0]); print('  2026-12-25.0 from Cerro Tololo RA %.4f Dec %.4f 1 sigma %.1f x %.1f'%(ra,de,w[1],w[0]))
