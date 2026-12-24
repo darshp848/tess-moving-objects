@@ -34,14 +34,24 @@ def best(sign):
         z=snr(*cube(cen,s,n)); m=z.max()
         if m>b[0]: j=np.unravel_index(z.argmax(),z.shape); b=(m,i,cen+[j[1]-n,j[0]-n])
     return b
+def spread(sign,cen,m=600,seed=1):
+    """robust width of S/N for random tracks: same rates, starts 15 to 120 px away. Should be 1 for ideal noise."""
+    g=np.random.default_rng(seed); z=[]; kk=np.arange(S.NT)
+    for _ in range(m):
+        a=g.uniform(0,2*np.pi); w=np.rint(cen+g.uniform(15,120)*np.array([np.cos(a),np.sin(a)])+sign*sh[g.integers(len(U))]).astype(int)
+        ok=(w>=0).all(1)&(w<S.NG).all(1)
+        if ok.mean()<.6: continue
+        v=S.M[:,kk[ok],w[ok,1],w[ok,0]].astype(float).sum(1)
+        if v[1]>.15*S.NT*S.pj['SD']: z.append(v[0]*ZN/np.sqrt(v[1]))
+    lo,hi=np.percentile(z,[15.87,84.13]); return (hi-lo)/2
 out={}
-for name,sg in (('forward',1),('reversed',-1)):
-    m,i,cen=best(sg); N,D=cube(cen,sg*sh[i],12); z=snr(N,D); edges=np.linspace(S.T[0],S.T[-1]+1e-6,5)
+for name,sg_ in (('forward',1),('reversed',-1)):
+    m,i,cen=best(sg_); N,D=cube(cen,sg_*sh[i],12); z=snr(N,D); edges=np.linspace(S.T[0],S.T[-1]+1e-6,5)
     qs=[float(snr(N[a],D[a])[12,12]) for a in [(S.T>=edges[j])&(S.T<edges[j+1]) for j in range(4)]]
     ring=np.hypot(*np.mgrid[-12:13,-12:13])>4
-    sky=S.g.all_pix2world([cen],0)[0]; e=S.w.all_world2pix([sky],0,quiet=True)[0]; ends=S.w.all_world2pix(S.g.all_pix2world(cen+sg*sh[i][[0,-1]],0),0,quiet=True)
+    sky=S.g.all_pix2world([cen],0)[0]; e=S.w.all_world2pix([sky],0,quiet=True)[0]; ends=S.w.all_world2pix(S.g.all_pix2world(cen+sg_*sh[i][[0,-1]],0),0,quiet=True)
     N0=N.sum(0)[12,12];D0=D.sum(0)[12,12]
-    out[name]=dict(sn=round(float(m),2),sn_local=round(float((z[12,12]-np.median(z[ring]))/np.std(z[ring])),2),quarters=[round(v,2) for v in qs],rate=round(float(np.hypot(*U[i])),3),dist_circ=round(float(dist[i]),2),
+    sg=spread(sg_,cen); out[name]=dict(sn=round(float(m/sg),2),spread=round(float(sg),2),sn_raw=round(float(m),2),sn_local=round(float((z[12,12]-np.median(z[ring]))/np.std(z[ring])),2),quarters_raw=[round(v,2) for v in qs],rate=round(float(np.hypot(*U[i])),3),dist_circ=round(float(dist[i]),2),
       flux=round(float(N0*ZN*np.sqrt(S.pj['SD'])/max(D0,1)/np.sqrt(S.pj['DREF'])),3),btjd_mid=round(S.tm,4),ra=round(float(sky[0]),5),dec=round(float(sky[1]),5),col=round(float(e[0]),2),row=round(float(e[1]),2),start=ends[0].round(1).tolist(),end=ends[1].round(1).tolist()); out[name+'_z']=z
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 f,ax=plt.subplots(1,2,figsize=(7,3.4))

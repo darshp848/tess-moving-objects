@@ -1,8 +1,10 @@
 {
  "forward": {
-  "sn": 30.16,
+  "sn": 25.93,
+  "spread": 1.16,
+  "sn_raw": 30.16,
   "sn_local": 18.5,
-  "quarters": [
+  "quarters_raw": [
    16.25,
    14.99,
    13.8,
@@ -26,9 +28,11 @@
   ]
  },
  "reversed": {
-  "sn": 3.18,
+  "sn": 2.76,
+  "spread": 1.15,
+  "sn_raw": 3.18,
   "sn_local": 3.75,
-  "quarters": [
+  "quarters_raw": [
    2.64,
    0.17,
    1.16,
