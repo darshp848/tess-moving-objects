@@ -3,7 +3,7 @@
 24 December 2026, 18:40 UTC. Session safeguards, one Claude Opus agent. No astronomer has checked this. Nothing was sent to anyone. Rules: `../RULES.md` part 2 and `RULES-ADDED.md`. Per night numbers: `A21.json` and so on. Planted sources: `A21_planted.json` and so on.
 
 ## Result
-- **Eight of the nine forward sums that were tested again keep S/N 8 or more without any one night.** "Forward" means: the published test took the orbit from other images.
+- **Ten of the eleven forward sums keep S/N 8 or more without any one night.** "Forward" means: the published test took the orbit from other images.
 - **One is weak: A22, days 32 to 50.** S/N 8.83 falls to 7.94 without 20 August 2018. The published value was 7.88 with fewer images, so the published sum was already below 8. This sum also came back 12% higher than published (43 images against 34; the published run had gaps in its image list). So by the letter it is not within 10%.
 - A22 still has one sum that holds: days 16 to 32, 10.54, lowest 9.46.
 - No sum rests on one night. The largest share of the signal in one night is 17% in the forward sums. It is 36% in the first sum of A22 (S/N 5.8), which falls to 4.3 without that night.
@@ -57,7 +57,7 @@ The column "95% extent" is the smallest and the largest over the images of a sum
 - No value per image was on file. All images were measured again with the published loader and cuts. Image counts agree within a few images, except A22.
 - The published sets of orbits are not on file. The sets here were rebuilt with the published sampler from the earlier windows, but **started around the published final orbit**, which knows all images. So this is not a new blind forward test. It tests nights, nothing else.
 - The rebuilt sets differ in width from the published ones. For A11 days 33 to 60 the 95% extent is at most 15 arcsec; the published orbits reached 76.
-- Displaced sets: 200, 300 or 500 places, up to 60 to 96 arcsec away. A13 was published with 2,000 up to 170.
+- Displaced sets: 200, 300 or 500 places, up to 60 to 106 arcsec away. A13 was published with 2,000 up to 170.
 - A13 also has a sum along the orbit that includes the single-image nights (in the JSON as P2): 10.09 and 18.85, lowest 9.21 and 18.21. That orbit has the ZTF orbits as a prior, so it is not independent.
 - A13 was measured twice, because my first image list left out days near the Sun (`RULES-ADDED.md`).
 - 14 images got no answer from IRSA: A21 1, A11 3, A13 10 (one in window 1, nine in 3b). They are not in the sums.
