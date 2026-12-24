@@ -1,5 +1,5 @@
 """Session G: every forward peak with z >= ZMIN in the *_known.json files of all survey branches against the SkyDex orbits (place along the orbit free).
-peaks_vs_skydex.py CLONE OUT.csv [ZMIN]   Uses the first and last point of the saved TESS track (seen from TESS; compared from Earth's centre, so
+peaks_vs_skydex.py CLONE[,DIR2,...] OUT.csv [ZMIN]   (several folders of tables, comma-separated: SkyDex clone, Giorgi tables)   Uses the first and last point of the saved TESS track (seen from TESS; compared from Earth's centre, so
 tolerances are 200 and 700 arcsec; beyond 15 au the difference is below 35 arcsec). A HIT is only a pointer: it needs the closer test (joint orbit, brightness)."""
 import sys, os, csv, json, math, subprocess, numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../code_F')); import nb
@@ -13,7 +13,7 @@ def val(low, names):
             except (TypeError, ValueError): pass
     return None
 O = {}
-for d, _, fs in os.walk(root):
+for d, _, fs in [w for rt in root.split(',') for w in os.walk(rt)]:
     if '.git' in d: continue
     for f in fs:
         if not f.lower().endswith('.csv'): continue
@@ -23,7 +23,7 @@ for d, _, fs in os.walk(root):
                 for r in csv.DictReader(h):
                     low = {k.lower().strip(): v for k, v in r.items() if k}; g = {k: val(low, v) for k, v in SYN.items()}
                     if None in g.values() or not (4 < g['a'] < 2000 and 0 <= g['e'] < .995): continue
-                    nm = next((low[c] for c in NAME if low.get(c)), '?'); O.setdefault((nm, round(g['a'], 2), round(g['i'], 2), round(g['node'], 1)), (g, os.path.relpath(p, root), low.get('mpc_designation', '')))
+                    nm = next((low[c] for c in NAME if low.get(c)), '?'); O.setdefault((nm, round(g['a'], 2), round(g['i'], 2), round(g['node'], 1)), (g, p[-80:], low.get('mpc_designation', '')))
         except Exception: pass
 OL = list(O.items()); print('SkyDex orbits:', len(OL), flush=True)
 def unit(ra, de): ra, de = math.radians(ra), math.radians(de); return np.array([math.cos(de) * math.cos(ra), math.cos(de) * math.sin(ra), math.sin(de)])
