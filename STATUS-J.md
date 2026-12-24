@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 14:55 UTC, 24 Dec 2026.
+Updated 15:13 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -35,11 +35,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0012_1_1 | 39/45, 4/5, **0/0** | C/2014 W2 (PANSTARRS) V 21.8 not found | 18 | 7/5, 2/1, **0/0** | 2011 HP83 V 20.7 not found; 2011 HO60 V 21.9 not found | 10 |
 | 0018_1_1 | 52/49, 8/9, **1/1** | (860375) 2014 AD17 V 20.0 not found; 2020 VF1 V 20.2 z 40.9 | 25 | 3/3, 1/0, **0/0** | none | 17 |
 | 0020_1_2 | 58/38, 6/3, **1/0** | none | 37 | 9/2, 4/0, **3/0** | 2018 RH138 V 21.9 z 9.2 | 30 |
-| 0039_1_1 | not done | | | not done | | |
+| 0039_1_1 | 41/38, 4/3, **0/0** | none | 19 | 21/12, 10/3, **3/2** | 2011 HP83 V 20.8 z 6.6; 2011 HO60 V 21.9 z 7.3 | 13 |
 
-Total fast, 8 fields, forward/reversed: z 6.5 278/216, z 7.0 44/25, z 7.5 16/1.
+Total fast, 9 fields, forward/reversed: z 6.5 319/254, z 7.0 48/28, z 7.5 16/1.
 
-Total slow, 8 fields, forward/reversed: z 6.5 57/21, z 7.0 27/4, z 7.5 21/0.
+Total slow, 9 fields, forward/reversed: z 6.5 78/33, z 7.0 37/7, z 7.5 24/2.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -57,6 +57,11 @@ Total slow, 8 fields, forward/reversed: z 6.5 57/21, z 7.0 27/4, z 7.5 21/0.
 | 0020_1_2 | fast | fwd | 737.8 | 731.7 | 1855.67 | 8.58 | -0.35 | 14.7 | 13.1 | 22.2 | 0.87 | - | not yet | Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list |
 | 0020_1_2 | slow | fwd | 682.8 | 333.8 | 1855.70 | 5.04 | 0.69 | 28.0 | 9.7 | 22.5 | 0.96 | - | not yet | Clean point source, odd and even bins agree, straight growth in both orbits |
 | 0020_1_2 | slow | fwd | 435.5 | 352.7 | 1855.70 | 3.31 | -0.07 | 52.5 | 8.5 | 22.7 | 0.93 | - | not yet | Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6) |
+| 0039_1_1 | slow | fwd | 523.0 | -0.7 | 2375.78 | -4.70 | 0.30 | 27.1 | 8.9 | 20.9 | 0.81 | - | not yet |  |
+| 0039_1_1 | slow | fwd | 1197.7 | 0.8 | 2375.78 | -2.67 | -0.11 | 73.6 | 9.3 | 20.7 | 0.93 | - | not yet |  |
+| 0039_1_1 | slow | fwd | 1259.7 | -0.1 | 2375.78 | -1.67 | 0.05 | 88.9 | 8.0 | 21.3 | 0.86 | - | not yet |  |
+| 0039_1_1 | slow | rev | 1292.7 | 7.5 | 2375.78 | 3.83 | -0.33 | 51.2 | 7.6 | 20.8 | 0.85 | - | - |  |
+| 0039_1_1 | slow | rev | 1433.6 | 2.9 | 2375.78 | 3.17 | -0.12 | 54.2 | 8.1 | 21.0 | 0.87 | - | - |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
