@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 14:00 UTC, 24 Dec 2026.
+Updated 14:16 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -15,10 +15,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0019_1_3 | 20/18, 5/3, **4/0** | (503273) 2015 PN291 V 20.0 not found; (523746) 2014 UT114 V 20.7 z 31.5; (248835) 2006 SX368 V 21.6 z 9.2; (679995) 2022 YM7 V 22.2 z 7.8 | 30 | 8/1, 4/0, **4/0** | (470443) 2007 XV50 V 21.4 z 13.9; 2018 PO175 V 22.0 z 10.7 | 21 |
 | 0039_1_3 | 24/27, 3/4, **1/0** | (440904) 2006 VA V 18.5 not found; (875354) 2003 HM57 V 20.1 z 12.0; 2021 LN8 V 20.3 not found; (463663) 2014 HY123 V 21.6 not found | 14 | 8/6, 2/2, **1/0** | (28978) Ixion V 19.4 not found; 2010 KZ39 V 20.7 z 15.5 | 10 |
 | 0031_1_3 | 19/6, 5/0, **2/0** | (866819) 2015 TP237 V 18.6 not found; 2019 UH12 V 20.2 z 39.4 | 33 | 14/0, 9/0, **8/0** | (47171) Lempo V 19.8 z 45.7; (55637) Uni V 19.9 z 35.2; (144897) 2004 UX10 V 20.4 z 35.0; (341520) Mors-Somnus V 21.4 z 12.7; (145474) 2005 SA278 V 21.9 z 11.1; (523618) 2007 RT15 V 21.9 z 9.0; (26308) 1998 SM165 V 22.0 z 13.9; (613490) 2006 RJ103 V 22.2 z 8.4 | 25 |
+| 0027_1_3 | 40/13, 9/0, **5/0** | 2020 KY7 V 20.2 not found; 2020 OM92 V 20.9 not found; 2024 OZ14 V 21.1 z 18.2; (120061) 2003 CO1 V 21.9 z 8.9; 2022 OU15 V 21.9 not found | 29 | 3/0, 1/0, **1/0** | (671593) 2014 NT86 V 21.4 z 13.1; 2025 MR351 V 22.0 not found | 19 |
 
-Total fast, 4 fields, forward/reversed: z 6.5 89/71, z 7.0 17/8, z 7.5 9/0.
+Total fast, 5 fields, forward/reversed: z 6.5 129/84, z 7.0 26/8, z 7.5 14/0.
 
-Total slow, 4 fields, forward/reversed: z 6.5 35/11, z 7.0 19/3, z 7.5 17/0.
+Total slow, 5 fields, forward/reversed: z 6.5 38/11, z 7.0 20/3, z 7.5 18/0.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -28,7 +29,10 @@ Total slow, 4 fields, forward/reversed: z 6.5 35/11, z 7.0 19/3, z 7.5 17/0.
 | 0012_1_4 | slow | fwd | 917.3 | 1765.0 | 1639.32 | 4.61 | -0.18 | 33.1 | 8.7 | 22.0 | 0.90 | - | not yet | Clean point source, odd and even bins agree, growth in both orbits |
 | 0019_1_3 | fast | fwd | 435.3 | 644.9 | 1828.63 | -15.86 | -0.39 | 8.4 | 8.9 | 21.2 | 0.87 | - | not yet | Smeared along the motion, most of the signal from two of six parts: probably residue of a bright asteroid or star |
 | 0019_1_3 | slow | fwd | 53.1 | 262.4 | 1828.64 | -3.29 | -0.08 | 64.6 | 10.3 | 22.0 | 0.85 | - | not yet | Point source in most parts, odd and even bins agree, steady growth with a gap in the middle; path crosses a star and starts near x 10 |
-| 0031_1_3 | fast | fwd | 197.8 | 1107.4 | 2157.24 | 13.40 | 3.63 | 15.4 | 8.1 | 21.4 | 0.83 | - | not yet |  |
+| 0031_1_3 | fast | fwd | 197.8 | 1107.4 | 2157.24 | 13.40 | 3.63 | 15.4 | 8.1 | 21.4 | 0.83 | - | not yet | Broad and stretched along the motion, wider than a star, most signal from the first half: probably residue of bright asteroids |
+| 0027_1_3 | fast | fwd | 2034.9 | 755.9 | 2048.46 | 7.73 | -0.28 | 18.3 | 9.1 | 19.7 | 0.88 | - | not yet |  |
+| 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | not yet |  |
+| 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | not yet |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -55,3 +59,6 @@ Total slow, 4 fields, forward/reversed: z 6.5 35/11, z 7.0 19/3, z 7.5 17/0.
 | 0031_1_3 | slow | fwd | 903.0 | 1511.8 | 2157.27 | 3.92 | 0.18 | 51.7 | 11.1 | 22.3 | 0.93 | (145474) 2005 SA278 V 21.9, 0.3 px | not yet |  |
 | 0031_1_3 | slow | fwd | 297.8 | 149.0 | 2157.27 | 4.65 | -0.09 | 29.2 | 9.0 | 22.0 | 0.95 | (523618) 2007 RT15 V 21.9, 0.2 px | not yet |  |
 | 0031_1_3 | slow | fwd | 785.6 | 375.7 | 2157.27 | 4.96 | 0.00 | 26.8 | 8.4 | 22.5 | 0.93 | (613490) 2006 RJ103 V 22.2, 0.1 px | not yet |  |
+| 0027_1_3 | fast | fwd | 1032.8 | 565.8 | 2048.46 | 9.12 | 0.19 | 13.4 | 18.2 | 21.6 | 0.90 | 2024 OZ14 V 21.1, 0.2 px | not yet |  |
+| 0027_1_3 | fast | fwd | 1008.8 | 1531.6 | 2048.46 | 7.33 | 0.53 | 18.1 | 8.9 | 22.6 | 0.78 | (120061) 2003 CO1 V 21.9, 0.1 px | not yet |  |
+| 0027_1_3 | slow | fwd | 2006.5 | 371.2 | 2048.48 | 4.10 | -0.08 | 32.0 | 13.1 | 21.8 | 0.83 | (671593) 2014 NT86 V 21.4, 0.4 px | not yet |  |

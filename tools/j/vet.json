@@ -2,5 +2,6 @@
  "0012_1_4 fast fwd 529 703": "Clean point source, odd and even bins agree, growth in both orbits with a pause in the middle; weak in part 1 and 4 of 6",
  "0012_1_4 slow fwd 917 1765": "Clean point source, odd and even bins agree, growth in both orbits",
  "0019_1_3 fast fwd 435 645": "Smeared along the motion, most of the signal from two of six parts: probably residue of a bright asteroid or star",
- "0019_1_3 slow fwd 53 262": "Point source in most parts, odd and even bins agree, steady growth with a gap in the middle; path crosses a star and starts near x 10"
+ "0019_1_3 slow fwd 53 262": "Point source in most parts, odd and even bins agree, steady growth with a gap in the middle; path crosses a star and starts near x 10",
+ "0031_1_3 fast fwd 198 1107": "Broad and stretched along the motion, wider than a star, most signal from the first half: probably residue of bright asteroids"
 }
