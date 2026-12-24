@@ -1,11 +1,11 @@
 # SURVEY-E: report of survey worker E
 
-24 December 2026, 18:17 UTC. Part C, last to first in each group. Nothing was sent to anyone.
+24 December 2026, 18:35 UTC. Part C, last to first in each group. Nothing was sent to anyone.
 
 ## Answer
 The search works on real objects: 70 listed known distant objects and comets were found blind, among them the published TESS TNO-3, TNO-7, TNO-8 and TNO-9 and the reported object P9c0002. Reversed peaks at z >= 7.5 are few.
 
-Six objects without a match in the lists checked were followed beyond one sector. That does not mean nobody has found them.
+Seven objects without a match in the lists checked were followed beyond one sector. That does not mean nobody has found them.
 
 | Object | State | Orbit |
 |---|---|---|
@@ -14,11 +14,12 @@ Six objects without a match in the lists checked were followed beyond one sector
 | S6 1-2 (548, 1259) | Confirmed from the ground (ZTF) on the second try. Review running | a 40.9, e 0.11, i 32.7, r 41.0 au |
 | S9 1-1 (313, 693) | Meets the DECam rule on three nights of 2019, but no image was fully blind. Review running; treat as a linked candidate until then | i 107, r 25 au; a and e open |
 | S11 1-4 (973, 1832) and S37 1-2 (375, 1525) | Linked candidate: z 27.0 and 23.4, second box written before loading. Spread-out light in DECam; tests on unused images failed | near-parabolic, q 16.7 au, i 151 |
+| S37 1-1 (1216, 995) and S10 1-1 (630, 773) | Linked candidate: z 10.1 and 8.2. A box from S37 and two DECam sources (March 2021) gave x 632, y 773 before the S10 list was opened; the peak there is at x 630, y 773. Both TESS tracks alone put it within 6 arcsec of the DECam sources. A further DECam test (July 2021) was not passed. Worker H had noted the same S10 and S37 pair | a about 54, e 0.64, i 24.7, q 19.7, r 20.7 au |
 | S1 1-3 (677, 1697) | Linked candidate with one unlinked MPC tracklet | r 7.2 au, i 29 |
 
 DECam images also confirm S13 1-3 (869, 1928), probably Candidate-1 of Han et al. 2026, which had no ground confirmation in that paper.
 
-**Most worth a second look:** S37 1-1 (1216, 995) and (1869, 962), both z 10.1, found in the last field.
+**Open and worth a second look:** S37 1-1 (1869, 962), z 10.1, about 14 au from TESS. Point-like and steady, 8.5 in my separate stack, no known object found. No partner in the S10 1-1 box.
 
 ## Fields and area
 26 CCD-sectors finished in the fast range (6 to 18 px/day) and 26 in the slow range (1 to 6), about 3484 sq deg counted with repeats (134 sq deg per CCD). The check field S19 1-2 is not counted. Fields before s0011_1_4 ran on commit 35ee0c5, the rest on 0af6b87; `search/` was not changed.
@@ -60,7 +61,7 @@ Depth is the median S/N of 96 or so injections at V = 20.5 measured along the tr
 | Fast | 1268 / 939 | 182 / 96 | 69 / 7 |
 | Slow | 237 / 149 | 102 / 21 | 79 / 7 |
 
-At z >= 7.5, 80 of the 148 forward peaks match the field lists of known objects (70 different objects). Hand checks add 16 peaks that are known or reported by others, and 7 that were followed beyond one sector. That leaves 36 fast and 9 slow forward peaks that are residue or open, against 7 fast and 7 slow reversed ones. The fast excess is larger than noise alone gives. Residue of bright asteroids moves the forward way and adds to it; reversed tracks do not measure that.
+At z >= 7.5, 80 of the 148 forward peaks match the field lists of known objects (70 different objects). Hand checks add 16 peaks that are known or reported by others, and 9 that were followed beyond one sector. That leaves 35 fast and 8 slow forward peaks that are residue or open, against 7 fast and 7 slow reversed ones. The fast excess is larger than noise alone gives. Residue of bright asteroids moves the forward way and adds to it; reversed tracks do not measure that.
 
 ## Completeness
 No full blind injection run was made on these fields. The lead's figures for S22 1-4 are 50% at V 22.0 (fast) and 21.6 (slow). The depth check at V 20.5 gives a median S/N from 14 to 43 (middle field 33) in the fast range and 8 to 34 (middle 25) in the slow range.
@@ -82,6 +83,8 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 | 0037_1_2 | fast | 375.5 | 1525.5 | 2319.94 | -12.22, -0.99 | 17.8 | 21.6 | 23.4 | - | linked candidate with S11 1-4 |
 | 0006_1_2 | slow | 548.0 | 1259.1 | 1479.16 | -3.69, 0.33 | 49.5 | 22.1 | 11.6 | - | confirmed from the ground (ZTF) on the second try, not reviewed |
 | 0009_1_1 | fast | 313.4 | 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 22.6 | 9.9 | - | DECam, three nights of 2019 on one orbit, i 107 deg, r 25 au; meets the written rule, but no fully blind image yet; review running |
+| 0037_1_1 | fast | 1215.6 | 994.7 | 2319.94 | -6.21, 0.36 | 22.1 | 22.6 | 10.1 | 9.5 | linked candidate with S10 1-1 (630, 773), z 8.2, and a DECam pair of March 2021 |
+| 0037_1_1 | slow | 1215.5 | 994.8 | 2319.97 | -6.22, 0.37 | 22.5 | 22.4 | 8.1 | - | same object as (1216, 995) fast |
 
 ## Peaks outside the field lists that are known or reported by others
 | Field | Range | x | y | BTJD | vx, vy (px/day) | Delta au | V est. | z | E stack | Note |
@@ -108,15 +111,12 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 
 | Field | Range | x | y | BTJD | vx, vy (px/day) | Delta au | V est. | z | E stack | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0037_1_1 | fast | 1215.6 | 994.7 | 2319.94 | -6.21, 0.36 | 22.1 | 22.6 | 10.1 | - | point-like, steady, also in the slow range; DECam check started 18:20 UTC |
-| 0037_1_1 | fast | 1868.8 | 962.3 | 2319.94 | -9.36, -0.62 | 14.3 | 22.5 | 10.1 | - | point-like, steady; DECam check started 18:20 UTC |
-| 0037_1_3 | slow | 1444.0 | 1010.8 | 2319.97 | 6.31, -0.14 | 33.0 | 20.6 | 8.9 | - |  |
+| 0037_1_1 | fast | 1868.8 | 962.3 | 2319.94 | -9.36, -0.62 | 14.3 | 22.5 | 10.1 | 8.4 | point-like and steady, supported by the separate stack; no partner in the wide S10 1-1 box; DECam check running |
 | 0006_1_2 | fast | 203.4 | 1338.8 | 1479.17 | -14.47, 0.35 | 6.5 | 22.4 | 8.5 | - | ZTF search not decided |
 | 0032_1_4 | slow | 1985.8 | 15.7 | 2187.25 | 2.09, 0.12 | 96.6 | 21.7 | 8.3 | - |  |
 | 0006_1_2 | slow | 1123.2 | 1110.9 | 1479.16 | -3.10, -0.01 | 55.6 | 22.5 | 8.2 | - |  |
 | 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32, -1.69 | 20.9 | 21.5 | 8.1 | 2.3 |  |
 | 0006_1_1 | fast | 661.3 | 1824.6 | 1479.17 | -9.50, -0.95 | 12.0 | 22.6 | 8.1 | - | ZTF does not decide; no partner in S33 1-1 or 1-2: mildly against |
-| 0037_1_1 | slow | 1215.5 | 994.8 | 2319.97 | -6.22, 0.37 | 22.5 | 22.4 | 8.1 | - | same object as the fast peak (1216, 995) |
 | 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03, 2.53 | 5.3 | 22.3 | 8.0 | 5.8 |  |
 | 0006_1_2 | fast | 1866.7 | 912.4 | 1479.17 | -9.44, 1.45 | 22.0 | 22.3 | 8.0 | - |  |
 | 0006_1_1 | slow | 621.8 | 1526.3 | 1479.16 | -3.02, 0.12 | 67.2 | 22.7 | 8.0 | - | gains late, beside a dark patch: weak |
@@ -154,8 +154,9 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 | 0032_1_3 | fast | 1499.5 | 546.3 | 2187.24 | 18.31, -1.21 | 12.8 | 19.0 | 12.1 | - | residue of (201) Penelope |
 | 0032_1_3 | fast | 273.5 | 188.5 | 2187.24 | 9.07, 1.11 | 12.8 | 21.5 | 8.2 | - | smeared star residue |
 | 0032_1_3 | slow | 730.9 | 552.2 | 2187.25 | 4.29, 0.18 | 49.2 | 19.2 | 13.6 | - | residue of (201) Penelope (same row and brightness) |
-| 0037_1_3 | fast | 1570.4 | 1009.7 | 2319.94 | 16.23, -0.26 | 14.0 | 21.6 | 8.2 | - | broad, residue likely |
+| 0037_1_3 | fast | 1570.4 | 1009.7 | 2319.94 | 16.23, -0.26 | 14.0 | 21.6 | 8.2 | - | broad, same row as (407) Arachne: residue likely |
 | 0037_1_3 | fast | 1894.6 | 387.1 | 2319.94 | 16.12, -1.63 | 8.4 | 22.0 | 7.7 | - | broad, residue likely |
+| 0037_1_3 | slow | 1444.0 | 1010.8 | 2319.97 | 6.31, -0.14 | 33.0 | 20.6 | 8.9 | - | residue of asteroid (407) Arachne, V 13.1, 0.7 px from the path |
 | 0033_1_1 | fast | 1708.1 | 1489.9 | 2214.66 | -10.89, 3.18 | 11.8 | 18.3 | 16.5 | - | residue of asteroid (313) Chaldaea |
 
 ## Problems
@@ -172,7 +173,7 @@ Known objects on the CCD at mid-sector, found at z >= 7.5 (all from the field li
 - Second TESS sectors for most open peaks. No open peak below z 8 was followed up.
 - My separate stack covers only part of the peaks (see the column).
 - NOIRLab archive (connection reset) and most DECam list queries, which got no answer: missing DECam images are not evidence.
-- Independent review of S6 1-2 (548, 1259). The review of S11 1-4 is with the lead.
+- The second review (S9 1-1 and S6 1-2) had not reported when this was written; see `results/followup/review_e2.md`. The review of S11 1-4 is with the lead.
 - Backward orbits nearer than about 12 au, and objects that are on the CCD for less than half of a sector.
 
 Records: `STATUS-E.md`, `results/part-c/`, `results/followup/` (with `review_e.md`), `results/tool-e/`, `tools/e/`.
