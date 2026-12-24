@@ -101,3 +101,13 @@
 
 So this field gives false forward peaks in the slow range although no reversed one reaches 7.5. The link above rests on the box that was written first, not on the height of its second peak alone.
 
+## Third sector for the second link: S98 1-2, written before loading (17:39 UTC)
+
+Rule for the link of S5 1-1 slow (697, 1203) and S32 1-1 slow (696, 1275):
+- **Place in S98 1-2** (session P's code, orbits that fit both sectors, 90% of them on the CCD): x 90 (-46 to 236), y 1638 (1613 to 1664), vx -5.3 to -4.9, vy 0.1 to 0.2 px/day; RA 77.35, Dec 2.14 at BTJD 4017.2.
+- **Seen** means: a forward peak of the slow range with z of 6.5 or more after the cuts, inside the box widened by 30 px (x up to 266, y 1583 to 1694), vx and vy within 0.5 px/day of the range, and one bound orbit that fits all three sectors (probability over 0.001). Anything else is a miss and is reported as one.
+- Expected z about 8 if the field is as deep as S32 1-1. A tenth of the orbits lie off the left edge, and a track near the edge loses part of its time, so a miss would count against the link but would not rule it out.
+- **Slow range first**, because the object is in that range and time is short. The fast range follows if it can end before the final report; if not, it is listed as not searched.
+- I put this before the linker's ranked fields: it is a third sector for a linked pair, the kind that the linker puts first.
+
+**Problem at 17:37 UTC.** S62 2-4 stopped after loading: the frozen code computes the paths of known objects only to Sector 55. I did not change it. I made the missing file for Sector 62 (and 53 to 65) with the lead's later version of the same tool (`tools/n/states_late.py`), and the search starts again from the loaded images. About 10 minutes lost.

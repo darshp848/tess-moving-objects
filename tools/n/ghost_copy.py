@@ -2,7 +2,7 @@
 Rule, written before running (24 Dec 2026): a peak is flagged if one object of V < 17 on any CCD of its camera has the same row and the same readout index (copied or mirrored, outputs of 512 columns read from both sides) within 3 px for 20% or more of the sector.
 A copy at the usual strength (below 1/300) of a V 21.7 to 22.3 peak needs a source brighter than about V 15.5 to 16; V 17 leaves room.
 Control: the same with the path moved by 100, 200 and 300 rows up and down.  This looks only at catalogued objects, not at the pixels, and not at reflections in the optics.
-usage: cd /home/user/rev; python /path/tools/n/copy.py"""
+usage: cd /home/user/rev; python /path/tools/n/ghost_copy.py"""
 import json, sys, numpy as np
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path[:0] = ['/home/user/rev/review/reversed', '/home/user/rev']

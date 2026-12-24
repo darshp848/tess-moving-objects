@@ -65,6 +65,8 @@ outdir = lambda k: REPO / 'results' / f'part-{part(k)}'
 
 def modes(k):
     """Fields outside FIELDS.csv can lie far from opposition, where the fast grid is ten times larger and does not fit into memory: slow range only there."""
+    f = CODE / 'first.txt'                         # "sector cam ccd slow" in first.txt: slow range only, loaded images kept so that the fast range can follow
+    if f.exists() and any(l.split()[:4] == [*map(str, k), 'slow'] for l in f.read_text().splitlines()): return ['slow', 'keep']
     if k in INLIST: return []
     r = subprocess.run([PY, str(REPO / 'tools/n/gridsize.py'), *map(str, k)], cwd=CODE, capture_output=True, text=True).stdout; m = re.search(r'fast tracks.*\[(.*)\]', r)
     big = bool(m) and max(map(int, m[1].split(','))) > 60000; say(name(k), 'fast tracks per tile', m[1] if m else 'unknown', '-> slow range only' if big else '')
