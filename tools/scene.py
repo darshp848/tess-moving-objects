@@ -9,6 +9,7 @@ For each block (128 columns, 136 rows) and each time bin, bin minus median image
   g2  g1 and the second derivatives (focus, width)
   m1, m2  the same made from the median image of the block, without Gaia
   gm  g2 and m1 together
+  p   constant and plane alone (control, added 22:10 UTC after the first numbers of Sector 23)
 and the fit is taken off (weighted, two rounds with clipping). Then search/clean.py goes on with splines and npc components.
 drop:Q leaves out the fraction Q of the bins with the brightest background (chip median); dropmax:Q uses the brightest cell.
 
@@ -208,8 +209,8 @@ def test(d, out, confs):
         t0 = time.time(); bins = choose(meta, c)
         for q in 'ND': np.lib.format.open_memmap(d / f'{q}_fast_t.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
         np.lib.format.open_memmap(d / 'norm_fast_t.npy', mode='w+', dtype='f4', shape=(32, 32)); json.dump([meta['bins'][g[0]]['btjd'] for g in bins], open(d / 't_fast.json', 'w'))
-        with ProcessPoolExecutor(int(os.environ.get('NP', 3)), max_tasks_per_child=1) as p: list(p.map(job, [(str(d), y, c, '_t', bins, 'cube.npy') for y in ROWS]))
-        tc = time.time() - t0; t1 = time.time(); keep[key, name] = P, K = score(d, bins); pickle.dump(keep, open(pk, 'wb')); P0, K0 = keep[key, first]
+        with ProcessPoolExecutor(int(os.environ.get('NP', 3))) as p: list(p.map(job, [(str(d), y, c, '_t', bins, 'cube.npy') for y in ROWS]))
+        tc = time.time() - t0; t1 = time.time(); keep[key, name] = P, K = score(d, bins); pickle.dump(keep, open(str(pk) + '.t', 'wb')); os.replace(str(pk) + '.t', pk); P0, K0 = keep[key, first]
         z, U, n = units(P, list(P), EDGE); v, e, m, _, _ = compare(P, P0, EDGE); kv, ke, km, kk, kb = compare(K, K0, KEDGE, 5.); ka = units(K, kk, KEDGE)[0]; R = lambda a: [round(float(x), 3) for x in a]
         full = json.load(open(out)) if out.exists() else {}
         full.setdefault(key, {})[name] = dict(conf=c, bins=len(bins), planted=m, median_sn=round(float(np.median(z)), 2), ratio=R(v[:1])[0], err=R(e[:1])[0], pair_ratio=R(v[1:2])[0], pair_err=R(e[1:2])[0], by_rate=R(v[2:]), by_rate_err=R(e[2:]), noise_unit=U, over4_e4=round((n > 4).mean() * 1e4, 1), under4_e4=round((n < -4).mean() * 1e4, 1), abs3_e3=round((abs(n) > 3).mean() * 1e3, 1), clean_s=round(tc), score_s=round(time.time() - t1),

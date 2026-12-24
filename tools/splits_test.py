@@ -109,8 +109,28 @@ def gap(d, n=12):
     print('no good orbit found:', int(bad), 'of', tot)
 
 
+def few(d, n=60):
+    """Arcs of 4 to 6 nights within 1 to 5 years; true, one wrong night, two wrong nights moved alike. Counts for a, b2, either."""
+    from collections import Counter
+    K = Counter(); tot = Counter()
+    for L in (list(OBJ), SET2[:5]):
+        OBJ[:] = L; D = load(d)
+        for o in L[:5]:
+            s = D[o]; rng = np.random.default_rng(500 + L.index(o)); nt = np.array([s.jd[s.night == k][0] for k in range(s.nights)]); j = 0
+            for _ in range(4000):
+                if j == n // 10 * 3: break
+                N = 4 + j % 3; q = rng.choice(s.nights, N, replace=False)
+                if not 365 < np.ptp(nt[q]) < 1826: continue
+                j += 1; i = np.sort(np.concatenate([np.where(s.night == k)[0][:2] for k in q])); r = np.exp(rng.uniform(np.log(3), np.log(30))); th = rng.uniform(0, 2 * np.pi)
+                for w in (0, 1, 2):
+                    A = S.Obj(s.utc[i], s.stn[i], s.ra[i], s.de[i], s.sr[i], s.sd[i]); W = rng.choice(A.nights, w, replace=False); m = np.isin(A.night, W); c = np.cos(np.radians(A.de)); B = S.Obj(A.utc, A.stn, A.ra + m * r * np.cos(th) / 3600 / c, A.de + m * r * np.sin(th) / 3600, A.sr, A.sd); R = S.analyse(B, full=False); a = R['fit']['p'] < .001; b = any(x[0] == 'b' for x in R['flags']); tot[N, w] += 1; K[N, w, 'a'] += a; K[N, w, 'b2'] += b; K[N, w, 'either'] += bool(R['flags'])
+    for N in (4, 5, 6):
+        for w in (0, 1, 2): print(f'{N} nights, {w} wrong: {tot[N, w]} arcs, flagged by chi-square {K[N, w, "a"]}, by the night test {K[N, w, "b2"]}, by either {K[N, w, "either"]}')
+
+
 if __name__ == '__main__':
     if sys.argv[1] == 'orbit': orbit(sys.argv[2])
+    elif sys.argv[1] == 'few': few(sys.argv[2])
     elif sys.argv[1] == 'gap': gap(sys.argv[2])
     else:
         d, out = sys.argv[2:4]; n = int(sys.argv[4]) if len(sys.argv) > 4 else 40; st = int(sys.argv[5]) if len(sys.argv) > 5 else 1; L = OBJ

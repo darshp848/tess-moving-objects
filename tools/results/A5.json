@@ -446,12 +446,6 @@
  "rivals": [
   {
    "rival": "time error",
-   "which": "telescope W84",
-   "better_by_BIC": -3.1,
-   "seconds": 31.3
-  },
-  {
-   "rival": "time error",
    "which": "2020-03-17 W84",
    "better_by_BIC": -6.8,
    "seconds": 98.0

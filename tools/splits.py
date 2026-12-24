@@ -9,7 +9,8 @@ and compares rival explanations (a night is another source; a telescope has a co
 
 Orbit model: Sun (with the four inner planets), Jupiter, Saturn, Uranus, Neptune from JPL DE440s; light time; true place of the
 telescope. Six free numbers. The step scheme follows methods/linktool/link.py (branch lead). Good for objects beyond about 6 au.
-The flag is version 2 of TOOLS-RULES.md: a night is flagged when it misses by more than the scatter of the OTHER nights allows.
+The flag is version 3 of TOOLS-RULES.md: the total chi-square fails with the claimed errors, or a night misses by more than the scatter
+of the OTHER nights allows (this names the night, but alone it is blind to two wrong nights), or no bound orbit fits.
 
 The ideas (refits without parts of the data, the range over ANY allowed orbit, errors raised to the scatter, a rival with extra free
 numbers judged by BIC) come from macrogrants/skydex, findings/code/gaia-dr4-5098635773927579904-dark-companion/ (analyze.py, orbit.py,
@@ -20,7 +21,7 @@ from pathlib import Path
 for _v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS'): os.environ.setdefault(_v, '1')        # small matrices: one thread is faster
 import numpy as np
 from numba import njit
-from scipy.stats import chi2 as CHI2, f as FD, norm
+from scipy.stats import chi2 as CHI2, f as FD, norm, t as TD
 warnings.filterwarnings('ignore')
 from astropy.time import Time
 from astropy.coordinates import ITRS, GCRS, CartesianRepresentation
@@ -68,6 +69,7 @@ def _acc(x, k, P, M, a):
 
 @njit(cache=True, error_model='numpy')
 def propagate(x0, v0, k0, ts, tg, P, M):
+    if ts.min() < tg[2] + 2 * H or ts.max() > tg[-3] - 2 * H: raise ValueError('date outside 2000 to 2029')
     """Positions and velocities at times ts (RK4 outward from grid point k0, Hermite between steps)."""
     n = ts.size; out = np.empty((n, 6)); a = np.empty(3); b = np.empty(3); c = np.empty(3); d = np.empty(3)
     for sgn in (1, -1):
@@ -236,7 +238,7 @@ def elements(x, v, t):
 def ranges(s, fitted, m=None, lim=9., n=400, seed=1):
     """Smallest and largest r, a, e, i, q over all orbits with chi-square within `lim` of the best, errors raised to the scatter.
     From each best orbit the limit surface is followed towards the extreme of each number; random directions are a cross-check."""
-    m = np.ones(s.n, bool) if m is None else m; p0, c0, cov = fitted; w = 1 / s.sg[m]; k = max(1., c0 / max(2 * m.sum() - 6, 1)); D = 1 / np.sqrt(np.diag(cov)); ew, ev = np.linalg.eigh(cov * np.outer(D, D)); L = (ev * np.sqrt(np.maximum(ew, 0))) / D[:, None]
+    m = np.ones(s.n, bool) if m is None else m; p0, c0, cov = fitted; w = 1 / s.sg[m]; k = max(1., c0 / max(2 * m.sum() - 6, 1)); lim = lim if k == 1 else float(TD.isf(norm.sf(lim ** .5), 2 * m.sum() - 6)) ** 2; D = 1 / np.sqrt(np.diag(cov)); ew, ev = np.linalg.eigh(cov * np.outer(D, D)); L = (ev * np.sqrt(np.maximum(ew, 0))) / D[:, None]
     el = s.el; ch = lambda p: (((s.miss(p)[m] * w) ** 2).sum() - c0) / k; keys = ('r', 'a', 'e', 'i', 'q'); P = [p0]; rng = np.random.default_rng(seed)
     def edge(z):                                            # largest step along z (unit, in sigma) that stays allowed and bound
         z = z / np.linalg.norm(z); lo, hi = 0., 3 * np.sqrt(k)
@@ -282,7 +284,7 @@ def analyse(s, full=True):
             o = s.stn == st
             if o.all(): continue
             E = np.zeros((s.n, 2, 2)); E[o, 0, 0] = 1 / s.sg[o, 0]; E[o, 1, 1] = 1 / s.sg[o, 1]; E = E.reshape(-1, 2); g = s.fit(al, start=p, E=E); r = ((s.miss(g[0])) / s.sg).ravel(); of = np.linalg.lstsq(E, r, rcond=None)[0]; B.append(dict(rival='telescope has a constant offset', which=str(st), better_by_BIC=bic(g[1], 2), offset_arcsec=[round(float(v), 3) for v in of]))
-        for nm, o in [(f'telescope {st}', s.stn == st) for st in sorted(set(s.stn))] + [(s.label(j), s.night == j) for j in range(s.nights)]:
+        for nm, o in [(f'telescope {st}', s.stn == st) for st in sorted(set(s.stn)) if len(set(s.stn)) > 1] + [(s.label(j), s.night == j) for j in range(s.nights)]:
             E = np.where(o[:, None], vel / s.sg, 0).reshape(-1, 1); g = s.fit(al, start=p, E=E); r = (s.miss(g[0]) / s.sg).ravel(); of = np.linalg.lstsq(E, r, rcond=None)[0][0]; B.append(dict(rival='time error', which=nm, better_by_BIC=bic(g[1], 1, 1 if nm[:4] == 'tele' else s.nights), seconds=round(float(-of * 86400), 1)))
         # groups of nights (a gap of 60 days or more between them): how far could the whole group lie elsewhere and still fit one orbit?
         gr = np.r_[0, np.cumsum(np.diff(s.jd) > 60)]; R['groups'] = []; Jw = (s.jac(p) / s.sg[:, :, None]).reshape(-1, 6); zz = (d / s.sg).ravel()
@@ -304,7 +306,7 @@ def analyse(s, full=True):
     if w and w['p'] < lim: v1.append(f"b: {w['left_out']} misses its predicted place, claimed errors")
     x = max((q for q in B if q['rival'][0] == 'n'), key=lambda q: q['better_by_BIC'], default=None)
     if x and x['better_by_BIC'] > 10: v1.append(f"c: {x['which']} is better explained as another source, claimed errors")
-    fl = []; y = min(ok, key=lambda q: q['p2'], default=None)
+    fl = ['a: one orbit does not fit with the claimed errors (a wrong night, or errors too small)'] if R['fit']['p'] < .001 else []; y = min(ok, key=lambda q: q['p2'], default=None)
     if y and y['p2'] < lim: fl.append(f"b2: {y['left_out']} misses its predicted place by more than the scatter of the others allows")
     if not R['bound']: fl.append('d: no bound orbit'); v1.append('d: no bound orbit')
     R['flags_v1'] = v1; R['suspect_v1'] = x['which'] if x and v1 else None
@@ -328,11 +330,12 @@ def text(R, name):
     f = R['fit']; g = R['ranges_3sigma']; t = [f"# {name}: does one orbit hold when parts are left out?", '', f"Made by `tools/splits.py`, an AI-written program; no astronomer has checked it. {R['positions']} positions, {R['nights']} nights, {R['arc_years']} years, stations {', '.join(R['stations'])}. Ground positions only, errors as claimed.", '',
          f"**Result: {'FLAGGED: ' + '; '.join(R['flags']) if R['flags'] else 'not flagged'}.** All together: chi-square {f['chi2']} for {f['dof']} (chance {f['p']:.2g}), rms {f['rms_arcsec']:.3f} arcsec." + (' Doubt about the claimed errors: ' + '; '.join(R['flags_v1']) + '.' if R['flags_v1'] and not R['flags'] else ''), '',
          '| | best | smallest | largest (any orbit within 3 sigma) |', '|---|---|---|---|'] + [f"| {n} | {g[k][0]:.{d}f} | {g[k][1]:.{d}f} | {g[k][2]:.{d}f} |" for k, n, d in (('r', 'distance from the Sun, au', 3), ('a', 'size of the orbit, au', 2), ('e', 'eccentricity', 4), ('i', 'tilt, deg', 4), ('q', 'closest to the Sun, au', 2))]
-    t += ['', f"At JD {R['epoch_jd_tdb']} (TDB), measured from the Sun; the planets make these numbers swing with the date, so compare only values for the same date. Errors raised by {R['errors_raised_by']} to match the scatter.", '', '| Left out | n | miss, arcsec | error of the prediction | sigma | orbit size of the rest | would notice a miss of |', '|---|---|---|---|---|---|---|']
+    t += ['', f"At JD {R['epoch_jd_tdb']} (TDB), measured from the Sun; the planets make these numbers swing with the date, so compare only values for the same date. Errors raised by {R['errors_raised_by']} to match the scatter. In tests with known objects the range of the tilt was too narrow in 7 to 12% of cases, by about 0.0001 deg; the other ranges held in 97% or more.", '', '| Left out | n | miss, arcsec | error of the prediction | sigma (claimed errors) | orbit size of the rest | would notice a miss of |', '|---|---|---|---|---|---|---|']
     for q in R['odd_even'] + R['without_night'] + R['without_year'] + R['without_telescope'] + [dict(q, left_out='strongest pull: ' + q['left_out']) for q in R['without_influential']]:
         t.append(f"| {q['left_out']} | " + (f"{q['n']} | {q['miss']:.2f} | {q['pred_err']:.2f} | {q['sigma']:.1f}{' (too loose)' if 'test' in q else ''} | {q['a']:.2f} | {nt(q['notice'])} |" if 'p' in q else f"- | {q['test']} | | | | |"))
-    t += ['', 'Rivals, best of each kind (positive: the rival wins; over 10 counts):', '']; seen = set()
+    t += ['', 'Rivals, best of each kind (positive: the rival wins; over 10 counts). A large offset or time beside a negative number only means that these positions cannot tell it from a change of the orbit:', '']; seen = set()
     for q in R['rivals']:
+        if q['rival'][0] == 'c': continue
         if q['rival'] in seen: continue
         seen.add(q['rival']); t.append(f"- {q['rival']} ({q['which']}): {q['better_by_BIC']:+.1f}" + (f", {q['seconds']} s" if 'seconds' in q else '') + (f", {q['offset_arcsec']} arcsec" if 'offset_arcsec' in q else ''))
     t += ['', 'Groups of nights (60 days or more apart). How far could a whole group lie elsewhere, and one orbit would still fit within 3 sigma?', '', '| Group | nights | worst direction, arcsec | best direction, arcsec |', '|---|---|---|---|'] + [f"| {q['group']} | {q['nights']} | {nt(q['could_shift_3sigma'])} | {nt(q['across'])} |" for q in R['groups'] if q['could_shift_3sigma'] is not None]
