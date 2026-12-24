@@ -35,7 +35,7 @@ class Images(arc.Images):
         s.spread = float(np.median(sp)) if len(sp) else 0.; s.R1 = max(15., 1.5 * s.spread); s.R2 = max(60., 4 * s.spread); extra = s.R2 + 12
         H = int(min(sp.max(), 300) + extra) if len(sp) else 1; s.H = H
         if H > 700: raise MemoryError(f'predicted region too wide: half-width {s.spread:.0f} arcsec')
-         psi = np.zeros((len(rows), 2 * H + 1, 2 * H + 1), 'f4'); phi = np.zeros_like(psi)
+        psi = np.zeros((len(rows), 2 * H + 1, 2 * H + 1), 'f4'); phi = np.zeros_like(psi)
         def one(i):
             h = int(min(sp[i], 300) + extra)
             try: v = Z.load(rows[i], math.degrees(ra[i]) % 360, math.degrees(de[i]), h)
