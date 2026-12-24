@@ -1,6 +1,6 @@
 """Test 41: a second null that keeps the forward direction. Within a segment the shifts are those of the forward search; the offsets between
 segments are exchanged between the two halves of the sector, so a real object adds up only half. Counts from the grid stage plus the usual cuts.
-python -m methods.swapnull DIR MODE TAG FWD_RUN.json OUT.json"""
+python -m methods.swapnull DIR MODE TAG peaks_MODE_fwd.json OUT.json"""
 import search, json, sys, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from multiprocessing import get_context
@@ -30,13 +30,14 @@ def job(a):
             q = par[idx[y, x]]; X, Y = T.paths(q[:1], q[1:2], q[2:3]); X, Y = sign * X[0], sign * Y[0]
             if sw: O = np.c_[np.interp(tm, F.t, X), np.interp(tm, F.t, Y)]; D = np.roll(O, S // 2, axis=0) - O; X, Y = X + D[sg, 0], Y + D[sg, 1]
             a, b, z = stack.score(F, (X + x0 + x)[None], (Y + y0 + y)[None]); k = u[idx[y, x]]; z = float((z[0] - m) * k)
-            H.append(dict(x=int(x0 + x), y=int(y0 + y), z0=float(Z[y, x]), z=z, seg=[float(v / np.sqrt(max(w, 1e-3)) * k) for v, w in zip(a[0], b[0])], segd=[float(w) for w in b[0]]))
+            n = len(F.t) // 4; mid = [[float(F.t[i] - F.tref), float(X[i] + x0 + x), float(Y[i] + y0 + y)] for i in (n, 3 * n)]
+            H.append(dict(mid=mid, x=int(x0 + x), y=int(y0 + y), z0=float(Z[y, x]), z=z, seg=[float(v / np.sqrt(max(w, 1e-3)) * k) for v, w in zip(a[0], b[0])], segd=[float(w) for w in b[0]]))
         out[name] = H
     return out
 
 
 if __name__ == '__main__':
-    d, mode, tag, fwd, dst = sys.argv[1:6]; big = [h for v in json.load(open(fwd))['1'].values() for h in v['hits'] if h['z'] > 15]; A = dict(fwd=[], rev=[], swap=[])
+    d, mode, tag, fwd, dst = sys.argv[1:6]; allp = [h for v in json.load(open(fwd)).values() for h in v['hits']]; big = [h for h in allp if h['z'] > 15]; near9 = [h for h in allp if h['z'] > 9]; A = dict(fwd=[], rev=[], swap=[])
     with ProcessPoolExecutor(3, mp_context=get_context('spawn'), initializer=init, initargs=(d, mode, tag)) as p:
         for i, r in enumerate(p.map(job, [(x, y) for y in range(0, 2048, 256) for x in range(0, 2048, 256)])):
             for k, v in r.items(): A[k] += v
@@ -49,6 +50,7 @@ if __name__ == '__main__':
                 P = []
                 for h in sorted(v, key=lambda h: -h['z0']):
                     if h['z0'] < th or (cut and not cuts.good(h, mode=mode)) or any(np.hypot(h['x'] - q['x'], h['y'] - q['y']) < 30 for q in big) or any(np.hypot(h['x'] - q['x'], h['y'] - q['y']) < 8 for q in P): continue
+                    if k == 'swap' and any(np.hypot(q['x'] + q['vx'] * m[0] - m[1], q['y'] + q['vy'] * m[0] - m[2]) < 5 for q in near9 for m in h['mid']): continue
                     P.append(h)
                 s.append(f"{k} {'cut' if cut else 'raw'} {len(P)}")
         print(d, mode, 'z0 over', th, '|', ', '.join(s), flush=True)

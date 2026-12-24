@@ -1,0 +1,8 @@
+tiles 16 {'fwd': 287, 'rev': 196, 'swap': 242}
+tiles 32 {'fwd': 537, 'rev': 382, 'swap': 494}
+tiles 48 {'fwd': 794, 'rev': 570, 'swap': 723}
+tiles 64 {'fwd': 1037, 'rev': 742, 'swap': 952}
+data/s0019_1_2 slow z0 over 6.0 | fwd raw 590, fwd cut 473, rev raw 360, rev cut 270, swap raw 553, swap cut 386
+data/s0019_1_2 slow z0 over 6.5 | fwd raw 288, fwd cut 250, rev raw 78, rev cut 49, swap raw 195, swap cut 119
+data/s0019_1_2 slow z0 over 7.0 | fwd raw 186, fwd cut 170, rev raw 22, rev cut 12, swap raw 88, swap cut 48
+data/s0019_1_2 slow z0 over 7.5 | fwd raw 146, fwd cut 137, rev raw 7, rev cut 6, swap raw 41, swap cut 20
