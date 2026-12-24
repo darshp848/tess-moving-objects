@@ -1,8 +1,8 @@
 # STATUS-GAIA (branch `gaia`, session A leads)
 
-**11:05 UTC. Settings and rules are fixed (`PROTOCOL-GAIA.md` entry 2). `GAIA-READY.md` has step 2 for B and C. Reduction here: 555 of 965 folders.**
+**11:14 UTC. Settings and rules are fixed (`PROTOCOL-GAIA.md` entry 2). `GAIA-READY.md` has step 2 for B and C. Reduction here: about 600 of 1,997 folders; the rest runs until about 13:15.**
 
-- **Blind result on the first 9 months (7 windows, true sky, 10:38 UTC): 205 objects, 201 with the tag of a known object** (nearly all Jupiter Trojans; also 944 Hidalgo at 8.4 au, 2008 FC76 at 10.2 au, Huya at 28.5 au). Orbits agree with the catalogue. The 4 without a tag have not been looked at; the rules changed after that run and it will be repeated.
+- **Blind result with the fixed rules, link windows of the first 9 months, true sky, 11:08 UTC:** 602 objects followed, 471 pass every rule except the distance limits, 118 of these also lie at 5.5 to 30 au. 470 of the 471 carry the tag of one known object each, none of two. **The one without a tag is (2013 AZ60)**, a known object at 7.9 au that Gaia's own table does not list (q 7.90 against 7.88 au, i 16.5, node 349.2 against 349.1). So all 471 are real and known. Beyond 6.3 au: 2009 HH36, Hidalgo, 2006 RY102, 2013 AZ60, 2008 FC76, 2009 MS9, Thereus, 2002 GZ32, Huya.
 - **Control sky (orbit of Gaia turned by 180 degrees), same 7 windows:** 132 links with 4 visits, best chance score 6.1, none with 5 visits. The rule asks for 5 visits and a score of 20.
 - A Fable review found that synthetic objects had been judged too kindly (recovery 1.5 times too high) and that rule 3 was weak. Both are corrected. Recovery numbers given here before 11:00 UTC are void.
 - B's point 1 (growth loses objects) is solved with long ellipses and the best row in each revolution.
