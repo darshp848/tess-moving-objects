@@ -42,3 +42,14 @@ The owner does not work in this field and cannot spot mistakes in it. The checke
 | # | Statement | Doubt |
 |---|---|---|
 | 22 | A few Centaurs orbit the Sun backwards (4 of 74 known bright ones at 7 to 22 au). The TESS search misses those nearer than about 13 au, because they move too fast for it. Farther ones it mostly follows. | our own toy model |
+
+## What new tools the field needs (the owner asked about new sensors, hardware or software)
+| # | Statement | Doubt |
+|---|---|---|
+| 23 | Collecting pictures of the sky is being taken care of: Rubin is working (one early search found 2,440 new distant objects) and the Argus Array (1,200 small telescopes, northern sky) plans first light in 2027. Another survey telescope is not the gap. | |
+| 24 | Rubin's automatic catalogs missed a dwarf-planet candidate in 24 of the 38 visits whose images show it, mostly because of crowded star fields (Holman et al. 2026). The band near the Milky Way still needs a deep search. | whether someone has started it |
+| 25 | Students at US institutions have Rubin data rights, and an early version of Data Preview 2 is available. | whether it holds images, and of which sky |
+| 26 | Star occultations (a star blinks out as an unseen object passes in front) can show objects far too small to photograph, and give the size of known ones. | |
+| 27 | OASES used two 28 cm telescopes with commercial cameras for 60 hours and has one possible event. An hour of its data took about 7.7 hours to process in 2024. | newer status |
+| 28 | TAOS II (three 1.3 m telescopes, Mexico) started its survey in September 2025. No reported detections found. | newest talks and papers |
+| 29 | Gomes and Bernstein costed 200 automatic stations at about $15 million, a crude estimate, and say cheaper stations help a lot. No such network was found built. | the most important one to test |
