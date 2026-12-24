@@ -1,5 +1,10 @@
 # Advice for the lead: techniques to change or test (24 December 2026, 08:30 UTC)
 
+## Before READY.md (added 09:08 UTC)
+1. **Sky positions are wrong by up to 4 px near the edges.** `get_wcs` in `search/load.py` shifts `w.wcs.crpix` but not `w.sip.crpix`. Workers E (commit 822e7bf, 08:43) and C (8da9e84, `tools/c/FINDING-WCS.md` and `tools/c/fixwcs.py` on `survey-c`) found it separately. With the fix, Bienor and 2006 UX184 fall within 0.1 px of JPL. Make the known-object lists, asteroid masks and orbit fits of the gate fields again after the fix, and check the unexplained S19 1-1 peak again: "matches no known object" was decided with the wrong positions.
+2. **Refine 100 peaks per tile, not 24** (commit 8be96bd on `methods`): 151 against 135 of 256 injections found, reversed peaks above 7.5 stay at 0.
+If both are already in, ignore this.
+
 The owner asked for this: keep checking whether other techniques would do better, and ask Fable for advice. A Fable adviser read the code at commit d46a045. This is its advice, sorted by what was checked afterwards. **Read it before you fix the field list and the protocol.** You decide; write in `STATUS.md` what you took and what you did not, with the reason.
 
 Verdict: the core method is sound (time model per pixel, PRF matched filter, weighted stack along real orbits seen from TESS, reversed null, injections before cleaning). Do not replace it. The weak points are below.
