@@ -17,5 +17,13 @@
  "s0030_1_4 fwd -2 1914": "ARTEFACT: streak of a faster asteroid in the last days",
  "s0030_1_4 fwd 1726 27": "Probably edge glow: at the CCD edge, blotchy parts, z at the threshold",
  "s0036_1_4 fwd 1708 2035": "ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses",
- "s0036_1_4 fwd 792 792": "UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started"
+ "s0036_1_4 fwd 792 792": "UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started",
+ "s0034_1_3 fwd 1075 9": "ARTEFACT: CCD edge, smear, low weight",
+ "s0034_1_3 fwd 286 1829": "OPEN, weak: point-like and steady, but z 8.1 at 15.4 px/day, where the Fable review finds that most forward peaks of this strength are made by crossing asteroids. No follow-up unless more evidence",
+ "s0034_1_3 fwd 102 1446": "Probably residue: blotchy, one part carries much of it, z at the threshold",
+ "s0034_1_3 fwd 1343 1128": "Probably 2026 EH139 (short arc; NEAR in place, speed and V). Session fable-followup tied this object to an S7 1-3 peak by a joint orbit",
+ "s0034_1_3_slow fwd 1343 1127": "Same as the fast peak: probably 2026 EH139",
+ "s0034_1_3_slow fwd 1602 1601": "Probably 2026 ES136 (NEAR; short arc). Session fable-followup tied this object to an S7 1-3 peak by a joint orbit",
+ "s0034_1_3_slow fwd 1133 642": "Probably 2026 GZ20: 7-day arc in April 2026; moved along its orbit it passes within 0.9 px at the same speed (4.62 and 4.63 px/day), V 22.0. Not proven by a joint fit",
+ "s0034_1_3_slow fwd 1343 1128": "Same as the fast peak: probably 2026 EH139"
 }
