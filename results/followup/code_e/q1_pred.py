@@ -1,0 +1,8 @@
+"""Second-epoch CCDs for the S1 1-3 peak from TESS + the tracklet (Sector 30 is the only one of 27 to 47 that holds it)."""
+import json, numpy as np, nbody, datetime
+from search import orbit, known
+f = nbody.nfit('q1', json.load(open('/root/work/fu13/q1obs.json'))); p = nbody.draws(f, 3000); S = orbit.pack(f['fr'], p, np.zeros(len(p))); B = []
+for t in ((30, 2, 4), (30, 1, 1)):
+    h = known.field(*t); w = known.wcs_of(h); m = (h['t0'] + h['t1']) / 2; T = known.tess(t[0]); O = orbit.Orbits(S['bary'], S['jd'], S['jd'].min() - 3, m + 2457016); P = [np.array(known.sky2pix(w, *known.unit2sky(O.seen(m + a + 2457000, T(m + a))[0]))) for a in (-.5, 0, .5)]; x, y = P[1]; v = P[2] - P[0]; on = np.isfinite(v).all(0) & (x > 0) & (x < 2047) & (y > 0) & (y < 2047); C = np.polyfit(x[on], y[on], 2); q = lambda a: [round(float(b), 1) for b in np.percentile(a[on], [2.5, 50, 97.5])]
+    B.append(dict(sector=t[0], cam=t[1], ccd=t[2], btjd=round(m, 3), share=round(float(on.mean()), 3), x=q(x), y=q(y), y_poly_in_x=[float('%.6g' % a) for a in C], tol_px=round(float(np.percentile(abs(y[on] - np.polyval(C, x[on])), 97.5)) + 4, 1), vx=q(v[0]), vy=q(v[1]))); print(B[-1])
+F = '/home/user/tess-moving-objects/results/followup/predictions_e.json'; J = json.load(open(F)); J['peaks']['q1'] = dict(id='fwd x677 y1697', field='s0001_1_3', z=9.14, written_utc=datetime.datetime.utcnow().isoformat(timespec='seconds'), status='linked candidate: TESS Sector 1 plus one unlinked MPC tracklet of one night', orbit_from='TESS + P10IKok (F51, 2018-08-07)', elements={a: round(v, 3) for a, v in f['el'].items()}, chi2=round(f['chi'], 2), boxes=B); json.dump(J, open(F, 'w'), indent=1)
