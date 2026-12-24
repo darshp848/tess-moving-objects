@@ -107,3 +107,7 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 | 50 | Corrects #39: signal 4 is not 2000 YQ142; they were 13.7 degrees apart in December 2000. | |
 | 51 | Corrects #47: the "tail" of the Sector 2 signal may be a timing mistake. The offset is 52 minutes of its motion, close to the 53 minutes light takes to reach us from there. It is a moving source, not known to be a comet. | |
 | 52 | The 11 image times now agree with the observatory's archive to 0.15 s, and signal 3 is in none of SkyDex's public files as of 11:57 UTC. | |
+| 53 | The assistant's own orbit code reproduces all 11 DECam places of signal 3 to within 0.15 arcsec. | `results/followup/code/exact_place.py` on `lead` |
+| 54 | A public DECam image of 1 June 2025 should show signal 3, 16 arcsec from a chip edge. The prediction was pushed before anyone opened the image. Not tested yet. | `results/followup/peak3_prediction_2025.md` on `lead` |
+| 55 | NOIRLab's archive lists no second DECam image of signal 3 on any of the five nights that have a single position. | same file |
+| 56 | MPC format: note Z is reserved for other stations, plain g r i z are retired bands, observers are optional, comments hold 100 characters, "TNO" is an option on the web form. | MPC pages and submit.xsd, read 24 December 2026 |
