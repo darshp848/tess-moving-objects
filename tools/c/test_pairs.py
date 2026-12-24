@@ -52,7 +52,7 @@ def observe(x, v, t, tmid, kind, sig, rng):
     obs = ephem.tess(ts); te = ts.copy()
     t0 = float(np.round(t - link.PT[0]) + link.PT[0])
     for _ in range(3):
-        X = link.propagate(x, v, t0, te, link.PT[0], link.PP, link.MASS); D = X - obs
+        X = link.propagate(x, v, t0, te, link.PT[0], link.PP, link.MASS)[:, :3]; D = X - obs
         te = ts - np.linalg.norm(D, axis=1) / link.C
     u = D / np.linalg.norm(D, axis=1)[:, None]
     ra = np.degrees(np.arctan2(u[:, 1], u[:, 0])) % 360; de = np.degrees(np.arcsin(u[:, 2]))
@@ -101,7 +101,7 @@ if __name__ == "__main__":
             for j, (g, k, w) in enumerate((g, k, w) for g in GAPS for k in KINDS for w in (False, True))
             for i in range(n if w else nr)]
     t = time.time()
-    with Pool(4) as p:
+    with Pool(int(sys.argv[2]) if len(sys.argv) > 2 else 4) as p:
         R = p.map(one, jobs, chunksize=10)
     out = []
     for g in GAPS:

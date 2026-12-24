@@ -26,27 +26,26 @@ except ImportError:
 GM, MASS, PT, PP = ephem.GM_SUN, ephem.MASS, ephem.PT, ephem.PP
 C = 173.144632674
 AS = 180 / np.pi * 3600
-H = 2.0                                  # integration step in days (planet grid is 1 d)
+H = 8                                    # integration step in days (even; planet grid is 1 d)
 
 
-@njit(cache=True, fastmath=True)
+@njit(cache=True, error_model='numpy')
 def _acc(x, k, P, M, a):
     a[:] = 0
     for j in range(M.size):
         d0, d1, d2 = P[k, j, 0] - x[0], P[k, j, 1] - x[1], P[k, j, 2] - x[2]
-        r2 = d0 * d0 + d1 * d1 + d2 * d2
+        r2 = d0 * d0 + d1 * d1 + d2 * d2 + 1e-7       # tiny softening, no effect beyond 1 au
         w = GM * M[j] / (r2 * np.sqrt(r2))
         a[0] += w * d0; a[1] += w * d1; a[2] += w * d2
 
 
-@njit(cache=True)
+@njit(cache=True, error_model='numpy')
 def propagate(x0, v0, t0, ts, t_grid0, P, M):
-    """Positions at sorted or unsorted times ts. RK4 outward from t0 snapped to the 1 d grid."""
+    """Positions and velocities at times ts. RK4 outward from t0, which must be on the 1 d grid."""
     n = ts.size
-    out = np.empty((n, 3))
+    out = np.empty((n, 6))
     a = np.empty(3); b = np.empty(3); c = np.empty(3); d = np.empty(3)
     k0 = int(round(t0 - t_grid0))
-    # state is defined at the grid time k0; the caller passes t0 on the grid
     for sgn in (1, -1):
         x = x0.copy(); v = v0.copy(); k = k0
         todo = 0; far = 0.0
@@ -57,29 +56,31 @@ def propagate(x0, v0, t0, ts, t_grid0, P, M):
                 far = max(far, u)
         if todo == 0:
             continue
-        h = 2.0 * sgn
+        h = float(H * sgn)
         s = 0.0
         while s <= far:
             _acc(x, k, P, M, a)
             x2 = x + h / 2 * v; v2 = v + h / 2 * a
-            _acc(x2, k + sgn, P, M, b)
+            _acc(x2, k + H // 2 * sgn, P, M, b)
             x3 = x + h / 2 * v2; v3 = v + h / 2 * b
-            _acc(x3, k + sgn, P, M, c)
+            _acc(x3, k + H // 2 * sgn, P, M, c)
             x4 = x + h * v3; v4 = v + h * c
-            _acc(x4, k + 2 * sgn, P, M, d)
+            _acc(x4, k + H * sgn, P, M, d)
             xn = x + h / 6 * (v + 2 * v2 + 2 * v3 + v4)
             vn = v + h / 6 * (a + 2 * b + 2 * c + d)
             for i in range(n):
                 u = (ts[i] - t_grid0 - k0) * sgn
-                if u >= s and u < s + 2 and ((sgn == 1) or u > 0):
-                    q = (u - s) / 2
-                    out[i] = ((1 + 2 * q) * (1 - q) ** 2 * x + q * (1 - q) ** 2 * h * v
-                              + q * q * (3 - 2 * q) * xn + q * q * (q - 1) * h * vn)
-            x = xn; v = vn; k += 2 * sgn; s += 2
+                if u >= s and u < s + H and ((sgn == 1) or u > 0):
+                    q = (u - s) / H
+                    for j in range(3):
+                        out[i, j] = ((1 + 2 * q) * (1 - q) ** 2 * x[j] + q * (1 - q) ** 2 * h * v[j]
+                                     + q * q * (3 - 2 * q) * xn[j] + q * q * (q - 1) * h * vn[j])
+                        out[i, 3 + j] = v[j] + q * (vn[j] - v[j])
+            x = xn; v = vn; k += H * sgn; s += H
     return out
 
 
-@njit(cache=True)
+@njit(cache=True, error_model='numpy')
 def model(p, frame, obs0, t0, ts, obs, tg0, P, M):
     """p = tangent-plane a, b [rad], da, db [rad/d], g = 1/rho, gd = rhodot/rho at t0.
     `frame` rows: east, north, line of sight. Returns unit vectors (ICRF) from the spacecraft."""
@@ -91,11 +92,14 @@ def model(p, frame, obs0, t0, ts, obs, tg0, P, M):
         v[i] = rho * (p[2] * frame[0, i] + p[3] * frame[1, i]) + rho * p[5] * u
     n = ts.size
     te = ts - rho / C
-    for it in range(3):
-        X = propagate(x, v, t0, te, tg0, P, M)
-        D = X - obs
-        for i in range(n):
-            te[i] = ts[i] - np.sqrt((D[i] ** 2).sum()) / C
+    X = propagate(x, v, t0, te, tg0, P, M)
+    D = np.empty((n, 3))
+    for i in range(n):
+        dt = 0.0
+        for it in range(3):                              # light time: a shift of minutes to an hour
+            for j in range(3):
+                D[i, j] = X[i, j] + dt * X[i, 3 + j] - obs[i, j]
+            dt = ts[i] - np.sqrt((D[i] ** 2).sum()) / C - te[i]
     # the state is at t0 in the object's own time; the offset of the start is absorbed by the fit
     for i in range(n):
         D[i] /= np.sqrt((D[i] ** 2).sum())
@@ -161,7 +165,10 @@ class Data:
         self.o0 = ephem.tess([self.t0])[0]
         self.ndata = sum(2 * w.shape[0] for w, _ in W)
 
-    def pred(self, p):
+    def pred(self, p, only=None):
+        if only is not None:
+            s = self.slices[only]
+            return plane(model(p, self.F, self.o0, self.t0, self.t[s], self.obs[s], PT[0], PP, MASS), self.W[only][1])
         u = model(p, self.F, self.o0, self.t0, self.t, self.obs, PT[0], PP, MASS)
         return np.concatenate([plane(u[s], f) for (_, f), s in zip(self.W, self.slices)])
 
@@ -238,7 +245,7 @@ def starts(D, idx=0):
             p = np.array([D.Y[s][:, 0].mean(), D.Y[s][:, 1].mean(), 0, 0, g, f * np.sqrt(2 * GM * g) * g])
             A = np.stack([np.ones(len(t)), t - D.t0], 1)
             for _ in range(3):                              # linear in the first four parameters
-                d = D.Y[s] - D.pred(p)[s]
+                d = D.Y[s] - D.pred(p, idx)
                 k = np.linalg.lstsq(A, d, rcond=None)[0]
                 p[:2] += k[0]; p[2:4] += k[1]
             yield p
