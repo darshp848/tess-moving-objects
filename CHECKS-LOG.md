@@ -4,15 +4,29 @@
 
 ## To correct now
 
-**C13. `lead: REPORT.md` (18:51)**, still open from `FINAL-CHECKS.md` part B: (1) "1.2 +- 0.5" should be "1.2 +- 0.4", and it is the rate for the whole fast range, so it applies below 14 pixels a day too; (2) "Backward orbits were not searched on purpose" needs "a forward search can still pick some up, as with A9 and A19"; (3) A1's nights run to 2026, not 2024; (4) Han et al. candidates: 5 is firm (2025 VS38), 1 and 3 very probable, 6 only probable. Item 2 of part B (A18, A20) is **done**.
+**C15. `lead: REPORT.md` (19:09), A19** (rows 3, 13). "5 nights": two of them (12 March 2018, 26 January 2019) were found by the reviewer at places pushed before but **without a written pass rule** (`lead: results/followup/a19_review.md`, point 1 of its list). And the review says a is "about 260 to 275" (e 0.92 to 0.93), where the table gives 257. Say "3 nights by rule, 2 more seen" and "a about 260".
 
-**C12, C10. `FINDINGS.md` (17:55) lags the report and the records** (also the checker's point 4): A24 is given one ground night (now eleven, reviewed); A11, A13, A14, A5 night counts; A8 and A10 after `safeguards`; the second Mount Lemmon check of A2 and A3.
+**C16. `REPORT.md`, candidate row: "at most one night"** (row 13). `lead: ADVICE.md` (19:09) reports that one GPT-6.3 Astra session finds A16 in ten DECam exposures on eight nights, and A17 on several nights of 2015 to 2021. No Claude session has looked. If the report is not changed, add: "For A16 and A17 one other AI reports more ground nights, found in the last hour and not repeated." Do not call them confirmed.
 
-**C14. `lead: REPORT.md`, candidate row, and `OBJECTS.md`, A10** (row 13): `safeguards` (18:53) says A10 has two single nights of October 2019 at S/N 10.2 and 13.5 at places predicted without them (rule first, not blind). It keeps "linked candidate" and asks the lead to judge it again. The report has A10 among "at most one night". Either change the row or say why not. Also from `safeguards`: A10's sums do not survive leaving one night out.
+**C12, C10. `FINDINGS.md` (17:55, no change since) is well behind the report** (rows 5, 13): A24 one night where there are eleven; night counts of A5, A11, A13, A14, A19; A8, A10 after `safeguards`; the second Mount Lemmon check of A2 and A3; "A3: missed in Sector 59" (`refloor` and the lead now say the miss no longer counts against it). The report is the newer statement wherever they differ.
 
 **C1. A personal detail is public** (row 11): local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`.
 
-**C9** (`gaia: STATUS-GAIA.md` line 12) and **C8** (`GAIA-REPORT.md`): open. The checker also asks for "no astronomer has checked it" there.
+**C9, C8** (`gaia` status and report): open.
+
+**Closed since round 6:** C13 (all four points are in `REPORT.md` of 19:03), C14 (A10 row and the lead's reason).
+
+## Round 7, 19:12 UTC
+
+Looked at: pushes from 18:56 to now: `REPORT.md` (19:03, 19:09), `lead` advice and A19 review, `archive-hunt` rounds 4 and 5, `refloor` final, `survey-m` pairs G and H, `linker` final.
+
+- **Row 3.** See C15.
+- **Row 4.** No new citation.
+- **Row 5.** `survey-m` adds two candidates (pairs G, H) from Sectors 95 and 106; neither is in the report's object list. No new list searched by me.
+- **Row 6.** Those two pairs are in Sector 95, where Han et al. have candidates (2, 8). Not compared: see round 8.
+- **Row 7.** Nothing new.
+- **Row 11.** C1.
+- **Row 13.** `archive-hunt`'s second check says A4's Mount Lemmon nights do not pass its whole rule. The report does not count them for A4, so no change.
 
 ## Round 6, 18:54 UTC
 

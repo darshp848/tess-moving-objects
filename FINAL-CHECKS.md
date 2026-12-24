@@ -39,3 +39,6 @@ The null result stands.
 
 ### Not checked
 Image pixels, `OBJECTS.csv`, the search code. A later version of the report is checked again.
+
+## B2. `lead: REPORT.md` at 19:09 UTC
+Items 1 to 5 of part B are done. Left: C15 (A19 nights and a) and C16 (A16, A17) in `CHECKS-LOG.md`. Nothing else in the changed lines was found wrong.
