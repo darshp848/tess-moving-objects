@@ -1,3 +1,4 @@
+# cut/*.npz (cutout arrays, 3 MB) are kept outside the repository in /home/user/review_a24/cut_npz; png.py, extra.py and the local-noise step read them from cut/
 import numpy as np, json, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 C=[r for r in json.load(open('cut.json')) if r.get('status')=='ok']; fig,ax=plt.subplots(4,len(C),figsize=(1.5*len(C),6.4))
 for i,r in enumerate(C):
