@@ -50,10 +50,11 @@ while n<2000:
     g,q=test(t1,t2,x,y); c+=len(q)>0; one.append((len(g[0]),len(g[1]))); n+=1
 print('shifted places: pairs pass at',c,'of',n,'; share with a lone transient',np.mean(np.array(one)>0,0).round(3))
 # injections of a moving star at other places through the whole test
-for mag in (21.5,21.8,22.0,22.2,22.4,22.6):
-    ok=0; m=100; why={}; base=[s.sn.copy() for s in I]; fl0=[s.fl.copy() for s in I]; dep=[]
+def inject(mag,here):
+    global rng
+    ok=0; m=200 if here else 100; x=y=0.; why={}; base=[s.sn.copy() for s in I]; fl0=[s.fl.copy() for s in I]; dep=[]
     for _ in range(m):
-        while 1:
+        while not here:
             x,y=rng.uniform(-140,140,2); x=x if x>-110 and x<110 else rng.uniform(-110,110)
             if np.hypot(x,y)>20: break
         k=rng.integers(len(sh)); pk=[]
@@ -63,8 +64,10 @@ for mag in (21.5,21.8,22.0,22.2,22.4,22.6):
             yy,xx=np.mgrid[a-H:a+H+1,b-H:b+H+1]; q=np.s_[a-H:a+H+1,b-H:b+H+1]; G=np.exp(-((yy-Y)**2+(xx-X)**2)/2/s.sig**2)/(2*np.pi*s.sig**2)*10**(.4*(s.zp-mag-s.dm)); z=Im.__new__(Im); z.__dict__.update(s.__dict__); z.d=np.where(s.bad[q],0,s.d[q]+G); z.w=s.w[q]; z.x0=s.x0+b-H; z.y0=s.y0+a-H; A=fftconvolve(z.d*z.w,s.k,'same'); B=np.maximum(fftconvolve(z.w,s.k**2,'same'),1e-12); z.sn=A/np.sqrt(B)/s.n; z.fl=A/B; z.sn[:12]=0; z.sn[-12:]=0; z.sn[:,:12]=0; z.sn[:,-12:]=0; p=z.peaks()
             if len(p): p[:,0]-=s.off[0]/3600/cd; p[:,1]-=s.off[1]/3600; p[:,3]-=s.dm; d=tr.query(np.c_[p[:,0]*cd,p[:,1]]*3600)[0]; v=np.array([I[1-j].at(a_+I[1-j].off[0]/3600/cd,b_+I[1-j].off[1]/3600)[0] for a_,b_ in p[:,:2]]); r_=np.hypot((p[:,0]-s.ra)*cd*3600-o[j][0][k]-x,(p[:,1]-s.de)*3600-o[j][1][k]-y); w_=r_.argmin(); L_='not detected' if r_[w_]>.6 else 'catalog source within 1 arcsec' if d[w_]<=1 else 'source there in the other night' if v[w_]>=3.5 else 'ok'; L_+=' n%d'%(j+1); why[L_]=why.get(L_,0)+1; p=p[(d>1.)&~(v>=3.5)]
             pk.append(p if len(p) else np.zeros((0,7)))
-        if len(pk[0]) and len(pk[1]): ok+=len(test(pk[0],pk[1],x,y)[1])>0
-    print('injected i',mag,'found',ok,'of',m,why,flush=True)
+        if len(pk[0]) and len(pk[1]): ok+=any(np.hypot((pk[0][i_,0]-I[0].ra)*cd*3600-o[0][0][k]-x,(pk[0][i_,1]-I[0].de)*3600-o[0][1][k]-y)<.8 for i_,*_ in test(pk[0],pk[1],x,y)[1])
+    print('injected at the target' if here else 'injected nearby',mag,'found',ok,'of',m,why,flush=True)
+for mag in (21.5,22.0,22.2,22.4,22.6): inject(mag,True)
+if not T: [inject(m_,False) for m_ in (21.5,22.0,22.4)]
 if T:
     g,q=test(t1,t2); print('TARGET transients within 8":',len(g[0]),len(g[1]),'pairs',len(q))
     for i,j,m,v in q: print('  pair',t1[i][:5].round(5),t2[j][:5].round(5),'miss of shift',round(m,2),'shift',v.round(2),'offsets',[((p[0]-s.ra)*cd*3600,(p[1]-s.de)*3600) for p,s in ((t1[i],I[0]),(t2[j],I[1]))])
