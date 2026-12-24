@@ -40,7 +40,7 @@
  "s0003_1_1 fwd 1085 811": "ARTEFACT: residue, low weight, bright asteroid (387) Aquitania crosses",
  "s0003_1_1_slow fwd 2023 1983": "CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed",
  "s0003_1_1_slow fwd 2023 1984": "CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed",
- "s0003_1_1_slow fwd 1311 1566": "LINKED CANDIDATE (one sector plus one ground night): a faint source on 7 and 11 Sept 2018 moves as TESS asks, only one image passes strictly, and it looks double. r 39.6 au. a and e not known. See results/followup/s0003_1_1_1311_1566_ground.md",
+ "s0003_1_1_slow fwd 1311 1566": "OPEN, doubtful: one faint DECam source on two nights of Sept 2018 moves as TESS asks (one image passes strictly, looks double), but S30 1-1 shows nothing in the box where all its orbits fall and z near 8 was expected",
  "s0023_1_1 fwd 216 556": "ARTEFACT: star residue, signal only at the two ends",
  "s0023_1_1_slow fwd 1694 330": "ARTEFACT: star residue beside a bright pair",
  "s0021_1_1_slow fwd 1334 1213": "UNEXPLAINED, open. Clean point source. NOT found in S48 1-2, which holds 70% of its orbits and should have shown it at z near 10. ZTF test running",

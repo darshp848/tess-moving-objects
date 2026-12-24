@@ -130,7 +130,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 3,1,1,fast,rev,659.7,550.4,1395.71,12.7519,-23.661,15.42,6.48,6.7,7.8,22.7,nothing known,
 3,1,1,slow,fwd,1763.3,411.2,1395.72,19.3808,-21.9734,-3.99,-0.03,36.4,28.0,21.3,MATCH (523736) 2014 QA442 V 20.7,
 3,1,1,slow,fwd,2022.9,1983.5,1395.72,16.9476,-13.0666,-3.75,0.23,34.2,11.7,22.3,REPORTED GCT0028 V 22.7,"CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed"
-3,1,1,slow,fwd,1311.0,1565.8,1395.72,13.9817,-16.9555,-3.64,-0.25,35.7,8.2,22.7,REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2,"LINKED CANDIDATE (one sector plus one ground night): a faint source on 7 and 11 Sept 2018 moves as TESS asks, only one image passes strictly, and it looks double. r 39.6 au. a and e not known. See results/followup/s0003_1_1_1311_1566_ground.md"
+3,1,1,slow,fwd,1311.0,1565.8,1395.72,13.9817,-16.9555,-3.64,-0.25,35.7,8.2,22.7,REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2,"OPEN, doubtful: one faint DECam source on two nights of Sept 2018 moves as TESS asks (one image passes strictly, looks double), but S30 1-1 shows nothing in the box where all its orbits fall and z near 8 was expected"
 23,1,1,fast,fwd,216.3,555.6,1941.5,212.2763,15.1302,10.81,-2.0,9.3,7.8,21.9,nothing known,"ARTEFACT: star residue, signal only at the two ends"
 23,1,1,fast,rev,487.2,1555.4,1941.5,208.4956,10.6948,-11.07,1.61,19.4,7.5,22.6,nothing known,
 23,1,1,slow,fwd,1694.5,330.0,1941.49,205.0667,20.0279,2.64,-0.01,52.9,8.1,22.5,nothing known,ARTEFACT: star residue beside a bright pair
@@ -164,3 +164,6 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 34,1,2,slow,fwd,1602.7,1693.7,2241.44,133.8178,-3.519,-3.57,-0.03,38.5,8.6,22.7,MATCH (544977) 2014 WZ535 V 22.5,
 34,1,2,slow,fwd,653.3,1672.7,2241.44,128.4936,-2.3804,-3.91,0.33,40.9,8.5,22.9,NEAR 2026 EN130 V 22.1; WEAK 2026 EJ122 V 23.7; WEAK 2026 EB123 V 24.0; WEAK 2026 EC130 V 24.0; WEAK 2015 DS248 V 23.8; REPORTED GCT0610 V 23.7,"Probably 2026 EN130: 12 px from its predicted place, same speed and direction, 39-day arc"
 34,1,2,slow,rev,1854.1,1016.0,2241.44,134.2275,-7.5551,3.05,0.09,47.6,7.6,22.9,nothing known,
+34,1,1,fast,fwd,1034.2,968.6,2241.41,117.4189,-3.8494,-5.68,-0.53,26.0,7.8,22.8,MATCH 2026 AS33 V 22.5,
+34,1,1,slow,fwd,828.9,1784.1,2241.44,,,-3.87,-0.12,42.3,10.2,22.3,not checked,
+34,1,1,slow,rev,456.4,626.7,2241.44,,,2.66,-0.12,55.9,7.9,22.6,not checked,

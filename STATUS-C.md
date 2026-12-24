@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 17:23 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 17:25 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -16,13 +16,14 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | LINKED with S7 1-4 slow (783.8, 1741.8): chi2 0.1 for 3, a 47.0, e 0.05, i 30.9. This is object A5 of the lead's list, confirmed from the ground by session fable-followup (a 47.59, e 0.064, i 30.86) |
 | S37 1-4 | fast | 944.4, 1089.3 | 193.014, -18.659 at 2319.94 | 16.1, -1.33 | 7.2 | 7.5 | 22.3 | Crossed by asteroid (639) Latona, V 13.1; z at the threshold: not followed |
 | S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 | CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed |
-| S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 | LINKED CANDIDATE (one sector plus one ground night): a faint source on 7 and 11 Sept 2018 moves as TESS asks, only one image passes strictly, and it looks double. r 39.6 au. a and e not known. See results/followup/s0003_1_1_1311_1566_ground.md |
+| S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 | OPEN, doubtful: one faint DECam source on two nights of Sept 2018 moves as TESS asks (one image passes strictly, looks double), but S30 1-1 shows nothing in the box where all its orbits fall and z near 8 was expected |
 | S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
 | S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | UNEXPLAINED, open. Clean point source. NOT found in S48 1-2, which holds 70% of its orbits and should have shown it at z near 10. ZTF test running |
 | S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8 |
 | S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
 | S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
 | S48 1-2 | slow | 629.7, 1664.7 | 148.449, 34.6179 at 2622.0 | 3.86, -0.09 | 39.3 | 8.7 | 22.7 | UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2 |
+| S34 1-1 | slow | 828.9, 1784.1 | ,  at 2241.44 | -3.87, -0.12 | 42.3 | 10.2 | 22.3 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -80,11 +81,11 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S36 1-1 | slow | 9 / 5 / 2 | 4 / 0 / 0 | 33.14 |  |
 | S34 1-2 | fast | 50 / 4 / 1 | 53 / 2 / 0 | 41.21 |  |
 | S34 1-2 | slow | 13 / 6 / 5 | 6 / 2 / 1 | 33.55 |  |
-| S34 1-1 | fast | not finished | | | |
-| S34 1-1 | slow | not finished | | | |
+| S34 1-1 | fast | 40 / 4 / 1 | 45 / 6 / 0 | 35.46 |  |
+| S34 1-1 | slow | 6 / 2 / 1 | 8 / 3 / 1 | 28.04 |  |
 
-- Sum, fast: forward 899 / 169 / 50, reversed 544 / 44 / 7
-- Sum, slow: forward 194 / 127 / 104, reversed 51 / 13 / 4
+- Sum, fast: forward 939 / 173 / 51, reversed 589 / 50 / 7
+- Sum, slow: forward 200 / 129 / 105, reversed 59 / 16 / 5
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -223,7 +224,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S3 1-1 | fast | rev | 659.7, 550.4 | 15.42, 6.48 | 7.8 | 22.7 | nothing known |  |
 | S3 1-1 | slow | fwd | 1763.3, 411.2 | -3.99, -0.03 | 28.0 | 21.3 | MATCH (523736) 2014 QA442 V 20.7 |  |
 | S3 1-1 | slow | fwd | 2022.9, 1983.5 | -3.75, 0.23 | 11.7 | 22.3 | REPORTED GCT0028 V 22.7 | CONFIRMED FROM THE GROUND: 19 DECam images on 9 nights (2015 to 2020) pass rules written before looking. a 66.21, e 0.469, i 22.7, q 35.2, r 36.7 au. No match in the lists searched on 24 December 2026 (named in results/followup/s0003_1_1_2023_1984_ground.md). Measured by one AI agent; a second measurement is needed |
-| S3 1-1 | slow | fwd | 1311.0, 1565.8 | -3.64, -0.25 | 8.2 | 22.7 | REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2 | LINKED CANDIDATE (one sector plus one ground night): a faint source on 7 and 11 Sept 2018 moves as TESS asks, only one image passes strictly, and it looks double. r 39.6 au. a and e not known. See results/followup/s0003_1_1_1311_1566_ground.md |
+| S3 1-1 | slow | fwd | 1311.0, 1565.8 | -3.64, -0.25 | 8.2 | 22.7 | REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2 | OPEN, doubtful: one faint DECam source on two nights of Sept 2018 moves as TESS asks (one image passes strictly, looks double), but S30 1-1 shows nothing in the box where all its orbits fall and z near 8 was expected |
 | S23 1-1 | fast | fwd | 216.3, 555.6 | 10.81, -2.0 | 7.8 | 21.9 | nothing known | ARTEFACT: star residue, signal only at the two ends |
 | S23 1-1 | fast | rev | 487.2, 1555.4 | -11.07, 1.61 | 7.5 | 22.6 | nothing known |  |
 | S23 1-1 | slow | fwd | 1694.5, 330.0 | 2.64, -0.01 | 8.1 | 22.5 | nothing known | ARTEFACT: star residue beside a bright pair |
@@ -257,6 +258,9 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S34 1-2 | slow | fwd | 1602.7, 1693.7 | -3.57, -0.03 | 8.6 | 22.7 | MATCH (544977) 2014 WZ535 V 22.5 |  |
 | S34 1-2 | slow | fwd | 653.3, 1672.7 | -3.91, 0.33 | 8.5 | 22.9 | NEAR 2026 EN130 V 22.1; WEAK 2026 EJ122 V 23.7; WEAK 2026 EB123 V 24.0; WEAK 2026 EC130 V 24.0; WEAK 2015 DS248 V 23.8; REPORTED GCT0610 V 23.7 | Probably 2026 EN130: 12 px from its predicted place, same speed and direction, 39-day arc |
 | S34 1-2 | slow | rev | 1854.1, 1016.0 | 3.05, 0.09 | 7.6 | 22.9 | nothing known |  |
+| S34 1-1 | fast | fwd | 1034.2, 968.6 | -5.68, -0.53 | 7.8 | 22.8 | MATCH 2026 AS33 V 22.5 |  |
+| S34 1-1 | slow | fwd | 828.9, 1784.1 | -3.87, -0.12 | 10.2 | 22.3 | not checked |  |
+| S34 1-1 | slow | rev | 456.4, 626.7 | 2.66, -0.12 | 7.9 | 22.6 | not checked |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
