@@ -1,0 +1,81 @@
+RULES FOR THE GROUND IMAGES OF PAIR A, written 24 December 2026, 17:15 UTC, before any ground image pixel or single-epoch catalog value at the place was opened
+Helper of worker M. Source: S1 1-1 fast (1338.5, 470.8) z 9.0, S28 1-2 fast (126.7, 1046.1) z 8.1, S69 1-4 fast (1066.2, 1675.2) z 8.8. Linked candidate in three TESS sectors. Nothing here is a claim.
+Opened so far: exposure lists only (CADC SSOIS along the orbit; Legacy Surveys viewer lists ls-dr10 and ls-dr11 at the predicted places).
+
+ORBIT CLOUD (TESS only). 2000 orbits from Metropolis chains through the three tracks, seen from TESS, Sun and 8 planets of DE440s. TESS errors 4 arcsec in place and 0.5 arcsec/day in motion, widened by 1.5 (6 and 0.75).
+In August 2018: r 18.43 +- 0.04 au, a 22.28 +- 0.24, e 0.332 +- 0.004, i 30.129 +- 0.005, node 7.911 +- 0.007, q 14.88.
+Predictor check: the cloud returns the three TESS tracks within 2.6 arcsec and 0.7 arcsec/day (cloud scatter 5 to 6 arcsec); for Chariklo (10199), Asbolus (8405) and 95626 seen from DECam at eight dates of 2013 to 2025 it agrees with JPL Horizons to better than 0.01 arcsec.
+
+EXPOSURES with open pixels (Legacy Surveys viewer, DECam). Mid-exposure time, middle of the cloud, half axes of the 95% region (arcsec, chi-square < 5.99, 0.3 arcsec added), position angle of the long axis, motion E and N in arcsec/h, expected magnitude, brightness change dm against September 2018 from distance alone.
+c4d_140718_040717 g 40s N26 JD 2456856.67111 RA 301.03316 Dec -51.98126   23.4 x 115.3  PA  67  -5.85 -0.97  expected g 23.2  dm +0.44
+c4d_140718_040824 g 40s N26 JD 2456856.67191 RA 301.03311 Dec -51.98126   23.4 x 115.3  PA  67  -5.85 -0.97  expected g 23.2  dm +0.44
+c4d_140718_040938 g 40s N26 JD 2456856.67271 RA 301.03306 Dec -51.98127   23.4 x 115.3  PA  67  -5.85 -0.97  expected g 23.2  dm +0.44
+c4d_140718_041043 r 40s N26 JD 2456856.67350 RA 301.03301 Dec -51.98127   23.4 x 115.3  PA  67  -5.85 -0.97  expected r 22.7  dm +0.44
+c4d_140718_041152 r 40s N26 JD 2456856.67428 RA 301.03296 Dec -51.98128   23.4 x 115.3  PA  67  -5.85 -0.97  expected r 22.7  dm +0.44
+c4d_140718_041259 r 40s N26 JD 2456856.67509 RA 301.03291 Dec -51.98128   23.4 x 115.3  PA  67  -5.85 -0.97  expected r 22.7  dm +0.44
+c4d_140718_042108 r 40s S31 JD 2456856.68074 RA 301.03255 Dec -51.98132   23.4 x 115.3  PA  67  -5.85 -0.97  expected r 22.7  dm +0.44
+c4d_140718_042213 r 40s S31 JD 2456856.68152 RA 301.03250 Dec -51.98132   23.4 x 115.3  PA  67  -5.85 -0.97  expected r 22.7  dm +0.44
+c4d_140718_042324 r 40s S31 JD 2456856.68230 RA 301.03245 Dec -51.98133   23.4 x 115.3  PA  67  -5.85 -0.97  expected r 22.7  dm +0.44
+c4d_140718_042431 g 40s S31 JD 2456856.68309 RA 301.03240 Dec -51.98134   23.4 x 115.3  PA  67  -5.85 -0.97  expected g 23.2  dm +0.44
+c4d_140718_042539 g 40s S31 JD 2456856.68387 RA 301.03235 Dec -51.98134   23.4 x 115.3  PA  67  -5.85 -0.97  expected g 23.2  dm +0.44
+c4d_140718_042649 g 40s S31 JD 2456856.68467 RA 301.03230 Dec -51.98135   23.4 x 115.3  PA  67  -5.85 -0.97  expected g 23.2  dm +0.44
+c4d_150908_013201 g 90s S21 JD 2457273.56331 RA 304.27261 Dec -50.25093   21.2 x 102.3  PA  73  -3.92 +2.28  expected g 23.2  dm +0.35
+c4d_150911_004034 i 90s S21 JD 2457276.52756 RA 304.15901 Dec -50.20394   21.4 x 103.4  PA  74  -3.64 +2.46  expected i 22.4  dm +0.36
+c4d_150911_004233 r 90s S21 JD 2457276.52893 RA 304.15895 Dec -50.20391   21.4 x 103.4  PA  74  -3.64 +2.46  expected r 22.6  dm +0.36
+c4d_150911_004431 g 90s S21 JD 2457276.53032 RA 304.15890 Dec -50.20389   21.4 x 103.4  PA  74  -3.64 +2.46  expected g 23.2  dm +0.36
+c4d_150911_011606 z 90s S21 JD 2457276.55225 RA 304.15807 Dec -50.20353   21.4 x 103.4  PA  74  -3.63 +2.48  expected z 22.3  dm +0.36
+c4d_150912_011611 r 90s S17 JD 2457277.55228 RA 304.12179 Dec -50.18684   21.5 x 103.7  PA  74  -3.54 +2.54  expected r 22.6  dm +0.36
+c4d_150912_011806 g 90s S17 JD 2457277.55364 RA 304.12174 Dec -50.18681   21.5 x 103.7  PA  74  -3.54 +2.54  expected g 23.2  dm +0.36
+c4d_150913_011133 i 90s S17 JD 2457278.54903 RA 304.08665 Dec -50.16975   21.6 x 104.0  PA  75  -3.44 +2.60  expected i 22.4  dm +0.36
+c4d_150913_011328 g 90s S17 JD 2457278.55041 RA 304.08660 Dec -50.16973   21.6 x 104.0  PA  75  -3.44 +2.60  expected g 23.2  dm +0.36
+c4d_150929_001901 z 90s S26 JD 2457294.51263 RA 303.67476 Dec -49.84499   22.9 x 107.5  PA  79  -1.69 +3.47  expected z 22.3  dm +0.38
+c4d_160907_234544 z 90s S18 JD 2457639.48952 RA 310.15675 Dec -48.42840   19.0 x  70.0  PA  72  -4.42 +1.89  expected z 22.1  dm +0.24
+c4d_160909_004048 z 90s S13 JD 2457640.52775 RA 310.11201 Dec -48.41482   19.1 x  70.5  PA  73  -4.34 +1.98  expected z 22.1  dm +0.24
+c4d_160922_235155 i 90s N24 JD 2457654.49379 RA 309.61068 Dec -48.18458   20.0 x  75.6  PA  77  -2.98 +2.91  expected i 22.3  dm +0.26
+c4d_160922_235552 r 90s S18 JD 2457654.49656 RA 309.61060 Dec -48.18453   20.0 x  75.6  PA  77  -2.98 +2.91  expected r 22.5  dm +0.26
+c4d_160924_003953 g 90s S18 JD 2457655.52712 RA 309.58151 Dec -48.16422   20.1 x  76.0  PA  78  -2.87 +2.99  expected g 23.1  dm +0.26
+c4d_161002_001645 r 90s N12 JD 2457663.51105 RA 309.39707 Dec -47.99293   20.7 x  77.9  PA  80  -1.96 +3.44  expected r 22.5  dm +0.27
+c4d_161002_001844 g 90s N12 JD 2457663.51243 RA 309.39704 Dec -47.99290   20.7 x  77.9  PA  80  -1.96 +3.44  expected g 23.1  dm +0.27
+c4d_161006_000515 z 90s N12 JD 2457667.50305 RA 309.33286 Dec -47.89866   21.0 x  78.6  PA  82  -1.48 +3.65  expected z 22.2  dm +0.27
+c4d_170908_011010 z 90s S17 JD 2458004.54978 RA 315.93291 Dec -46.21682   16.2 x  46.2  PA  74  -5.00 +1.43  expected z 22.0  dm +0.13
+c4d_170912_023321 g 90s  S3 JD 2458008.60754 RA 315.74777 Dec -46.17346   16.3 x  48.4  PA  75  -4.68 +1.77  expected g 22.9  dm +0.13
+c4d_170924_000548 z 90s  S9 JD 2458020.50508 RA 315.28632 Dec -45.99937   16.6 x  54.2  PA  80  -3.56 +2.60  expected z 22.0  dm +0.14
+c4d_170925_000239 r 90s  S9 JD 2458021.50288 RA 315.25377 Dec -45.98171   16.6 x  54.6  PA  81  -3.45 +2.67  expected r 22.4  dm +0.14
+c4d_170926_235846 i 90s  S9 JD 2458023.50019 RA 315.19170 Dec -45.94504   16.7 x  55.4  PA  81  -3.24 +2.80  expected i 22.1  dm +0.15
+c4d_170927_005316 r 90s  S9 JD 2458023.53804 RA 315.19052 Dec -45.94433   16.7 x  55.4  PA  81  -3.24 +2.82  expected r 22.4  dm +0.15
+c4d_170929_000418 z 90s S26 JD 2458025.50404 RA 315.13357 Dec -45.90650   16.8 x  56.2  PA  82  -3.02 +2.94  expected z 22.0  dm +0.15
+c4d_171004_001417 z 90s S29 JD 2458030.51097 RA 315.00733 Dec -45.80282   16.9 x  57.9  PA  84  -2.45 +3.26  expected z 22.1  dm +0.16
+c4d_171016_024917 i 90s N29 JD 2458042.61860 RA 314.81980 Dec -45.51237   17.2 x  61.0  PA  89  -0.95 +3.98  expected i 22.2  dm +0.17
+c4d_171016_025115 r 90s N29 JD 2458042.61997 RA 314.81979 Dec -45.51233   17.2 x  61.0  PA  89  -0.94 +3.98  expected r 22.4  dm +0.17
+c4d_171017_030900 g 90s N29 JD 2458043.63230 RA 314.81193 Dec -45.48573   17.3 x  61.1  PA  89  -0.81 +4.03  expected g 23.0  dm +0.17
+c4d_180915_045614 r 90s  S6 JD 2458376.70676 RA 321.19030 Dec -43.53637   12.6 x  36.8  PA  80  -4.98 +1.55  expected r 22.3  dm +0.02
+c4d_180915_045813 i 90s  S6 JD 2458376.70814 RA 321.19024 Dec -43.53636   12.6 x  36.8  PA  80  -4.98 +1.55  expected i 22.0  dm +0.02
+c4d_181022_011515 z 90s S26 JD 2458413.55331 RA 320.16515 Dec -42.84414   12.1 x  53.5  PA  93  -0.97 +4.01  expected z 22.0  dm +0.06
+c4d_181108_014019 r 90s N27 JD 2458430.57071 RA 320.20095 Dec -42.34915   11.9 x  55.7  PA  99  +1.29 +4.76  expected r 22.3  dm +0.09
+c4d_181109_004631 g 90s N27 JD 2458431.53335 RA 320.21328 Dec -42.31884   11.9 x  55.8  PA 100  +1.40 +4.78  expected g 22.9  dm +0.09
+c4d_201125_020500 i 90s S16 JD 2459178.58785 RA 330.38304 Dec -35.64410   11.7 x  59.4  PA  91  +2.28 +5.11  expected i 21.9  dm -0.12
+c4d_211118_010444 z 90s N29 JD 2459536.54601 RA 334.97193 Dec -32.24387   11.4 x  64.2  PA  82  +0.55 +4.52  expected z 21.7  dm -0.24
+c4d_220702_084144 g 90s S17 JD 2459762.86336 RA 344.58093 Dec -27.89173   10.7 x  47.5  PA  60  -2.25 -2.53  expected g 22.4  dm -0.38
+c4d_230703_085527 z 149s  N9 JD 2460128.87357 RA 348.97740 Dec -23.27259   13.0 x  64.9  PA  58  -1.76 -2.03  expected z 21.4  dm -0.48
+c4d_230717_093022 r 90s N15 JD 2460142.89714 RA 348.71678 Dec -23.48393   13.2 x  56.7  PA  60  -3.57 -2.42  expected r 21.7  dm -0.50
+c4d_230730_072738 z 80s S29 JD 2460155.81179 RA 348.32190 Dec -23.70228   13.5 x  46.5  PA  63  -5.04 -2.58  expected z 21.4  dm -0.53
+c4d_230731_035208 z 124s N19 JD 2460156.66264 RA 348.29134 Dec -23.71692   13.5 x  45.8  PA  63  -5.09 -2.62  expected z 21.4  dm -0.53
+c4d_230731_053605 z 87s N23 JD 2460156.73441 RA 348.28867 Dec -23.71818   13.5 x  45.7  PA  63  -5.12 -2.60  expected z 21.4  dm -0.53
+Listed by CADC but without pixels in that viewer: 78 more, among them 14 July 2018 (c4d_180714_061943 r 30 s, region about 13 x 27), 29 September 2018 z, 18 July 2021 i (two), 29 July 2022 g (two), 1 August 2022 g, 18 and 19 September 2022 i, September to December 2023 g and i, and 1 s to 20 s frames of 2013. Host astroarchive.noirlab.edu does not connect (connection reset).
+
+BRIGHTNESS. TESS gives V about 22.5, perhaps 0.3 or more off. Accepted range in September 2018: r 21.2 to 23.2, g 21.8 to 23.8, i 20.9 to 23.0, z 20.7 to 22.9; plus dm for each date.
+DEPTH. An image counts (for or against) only if artificial stars of the expected magnitude, put into the region at sub-pixel places before the source search, are found again by the same code and rule in at least half of the tries.
+
+AN IMAGE PASSES if all of these hold:
+ 1. a matched-filter source of S/N >= 5 inside the 95% region, in the magnitude range;
+ 2. S/N < 3.5 within 0.6 arcsec of the same sky place in every image of another night that is deep enough to show it at S/N 5; at least two such images. (The DR10 catalog is reported but is no veto, because its stacks hold these same exposures.)
+ 3. star-like: fitted width 0.7 to 1.4 times that of the stars of the image, not on a pixel flagged bad, saturated, bleed or streak; a source on a cosmic-ray flag needs a width of 0.8 or more;
+ 4. chance: in the same image, at least 50 shifted regions of the same size and shape off the real one; fewer than 3 of 50 (6%) may hold a source that passes 1 to 3. The number is reported.
+MOTION. Where two images of one night are far enough apart for a shift of more than 0.5 arcsec, the shift must agree with the orbit within 3 sigma. Where they are close in time, the source must be in both, at the places the motion gives (within 3 sigma), if the second image is deep enough.
+ONE ORBIT. All passes and the three TESS tracks on one orbit: chi-square probability above 0.001 with TESS errors 6 arcsec and 0.75 arcsec/day and ground errors 0.2 arcsec or FWHM/(2.35 S/N), whichever is larger, added to the scatter of the star places.
+
+ORDER. (1) 15 September 2018, r then i. If more than one source passes, all are kept and the next nights decide.
+ (2) If (1) passes: refit, write the new predicted places to this file or a log before opening, then 8 November 2018 r, 9 November 2018 g, 22 October 2018 z, then October and September 2017, 2016, 2015, 2014, and forward 25 November 2020 i, 18 November 2021 z, 2 July 2022 g, July 2023. The new 95% region counts, with at least 1 arcsec half width. Then each night is left out once and predicted from the others.
+ (3) If (1) does not pass and the images are deep enough, this counts against the pair. The other nights are then still searched with the regions above; only sources of two or more nights on one orbit with TESS count.
+CONTROL. Known asteroids in the September 2018 exposure from JPL sb_ident: 463651 (V 21.4), 770459 (V 21.7), 2022 LS9 (V 21.8), 2024 SM51 (V 22.4). Those that lie on a CCD must be found by the same code within 1 arcsec of the JPL place.
+WORDS. One night: still "linked candidate". Two or more nights that pass: "confirmed from the ground". Nothing is sent to anyone.
