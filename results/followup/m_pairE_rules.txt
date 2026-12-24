@@ -172,3 +172,10 @@ Chance: 200 shifted regions of the new size, at least 90% on the CCD. At most 2 
 Artificial stars: i 20.8 to 22.8 in steps of 0.5. Broad sources: round, FWHM 4" and 10", total i 19.8, 20.3, 20.8, 21.3. Other bands by the same colours (r = i + 0.2, z = i - 0.1). They are placed by the new cloud.
 V of the object from the band: V = r + 0.18 and V = z + 0.32 (colours of the Sun; a redder object is brighter in r and z, so these limits are on the careful side).
 The narrow regions of these exposures lie inside the wide ones and have been looked at, so this look is not fully blind.
+
+Entry 24 December 2026, 18:20 UTC: results of the wide regions
+ Star-like, main range: no pass on either night. Shifted regions 0 of 200 on both. Planted stars found: z 20.7 to 22.2 86 to 92%; r 21.0 to 22.5 80 to 92%.
+ Star-like, faint range: November 2021 no pass (24 of 200 shifted, so a pass would not have counted). June 2017 one source at r 23.28, S/N 5.1; 144 of 200 shifted regions pass, so the rule is FAILED on chance.
+ Spread-out: November 2021 no peak in the region (34 of 200 shifted). June 2017 6 peaks pass the points, 200 of 200 shifted regions pass, so the rule is FAILED on chance. The peaks are two cosmic rays and the r 23.28 source.
+ Changes of code after this rule was pushed, none to the rule: planted stars are searched only near their places; at most about 250 stars set the zero point; the cut of the June 2017 broad search was made smaller (E-W 241", N-S 236") to save memory.
+ The two exposures count against a star-like object on this orbit. Details: m_pairE.md.
