@@ -117,12 +117,16 @@ def follow(mem, nd, s, A, D, k0, PG, sig, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, 
                 if c2-c0 >= NXC[jd]: c2 = c0+NXC[jd]-1
                 for cc in range(c0, c2+1):
                     ce = OFC[jd]+cc % NXC[jd]
+                    ntot = 0                            # rows of both tables count as background
+                    for ds in range(2 if two else 1):
+                        Z = X if ds == 0 else Y; hi = Z[4][b+1]
+                        if Z[4][b] < hi: ntot += L.findcell(Z, Z[4][b], hi, ce+1, NXC, OFC)-L.findcell(Z, Z[4][b], hi, ce, NXC, OFC)
+                    dens = max(ntot, 1)/cellarea
                     for ds in range(2 if two else 1):
                         Z = X if ds == 0 else Y; hi = Z[4][b+1]
                         if Z[4][b] == hi: continue
                         r = L.findcell(Z, Z[4][b], hi, ce, NXC, OFC); r1 = r
                         while r1 < hi and cellof(Z[1][r1], Z[2][r1], NXC, OFC) == ce: r1 += 1
-                        dens = max(r1-r, 1)/cellarea
                         for r0 in range(r, r1):
                             rr = r0 if ds == 0 else r0+n0; g = 21-Z[3][r0]/64.
                             if abs(g-gs/nd) > 1.5 or abs(Z[2][r0]-dc) > pad: continue
@@ -176,22 +180,24 @@ def one(a):
     vis = np.r_[0, np.cumsum(np.diff(T) > 0.6)]; miss = []
     for q in range(vis[-1]+1):                          # predict each visit without it
         w = np.where(vis == q, 0., 1.)
-        if w.sum() < 4: miss.append((9e9, 9e9)); continue
+        if w.sum() < 4: miss.append((9e9, 0.)); continue
         y = s.copy(); c, N3 = nfit(y, A, D, k0, PG, U, T, GG, nd, L.SIG, 3, XX, VV, w); e = 0.; k = np.flatnonzero(vis == q); C3 = np.linalg.pinv(N3)
         for z in range(7):
             yy = y.copy()
             if z: yy[(0 if z < 4 else 3):(3 if z < 4 else 6)] += D[z-1]*A[(z-1) % 3]
             integrate(yy, k0, PG, XX[z], VV[z], min(k0, max(0, int((T.min()-TN0)/H)-2)), max(k0, min(NN-1, int((T.max()-TN0)/H)+3)))
-        for i in k[:1]:
+        worst = 0.; far = 0.
+        for i in k:
             see(XX[0], VV[0], T[i], GG[i], u); F = M.frame(u); r2 = F[:2] @ U[i]; J = np.empty((2, 6))
             for z in range(6): w3 = np.empty(3); see(XX[z+1], VV[z+1], T[i], GG[i], w3); J[:, z] = F[:2] @ w3
-            S2 = J @ C3 @ J.T; e = np.hypot(*r2)*M.AS; miss.append((e, np.sqrt(np.linalg.eigvalsh(S2)[1])*M.AS))
-    return dict(tid=d.tid(m), T=T, g=g, vis=vis, chi=chi, score=tot, s=s, epoch=TN0+k0*H, el=elements(s), loo=np.array(miss), n0=len(r), v0=v0)
+            S2 = J @ C3 @ J.T+np.eye(2)*L.SIG**2; worst = max(worst, float(r2 @ np.linalg.solve(S2, r2))); far = max(far, np.hypot(*r2)*M.AS)
+        miss.append((far, np.sqrt(worst)))            # largest miss in arcsec, and in standard errors (2-D)
+    return dict(tid=d.tid(m), T=T, g=g, vis=vis, chi=chi, score=tot+v0, s=s, epoch=TN0+k0*H, el=elements(s), loo=np.array(miss), n0=len(r))
 def main():
     D, TR, OUT = sys.argv[1:4]; phase = float(sys.argv[4]) if len(sys.argv) > 4 else 0.; idx = sys.argv[5] if len(sys.argv) > 5 else "idx"; w = int(sys.argv[6]) if len(sys.argv) > 6 else 3; J = []; seen = {}
     for f in [f for q in TR.split(",") for f in sorted(glob.glob(q+"/tracks_*.npz"))]:
-        z = np.load(f); tid = z["tid"]; n = z["n"]; p = z["p"]; t0 = z["t0"]; v = z["v"]
-        for i in range(len(n)): t = tid[i]; J.append((t[t > 0], p[i], t0[i], int(v[i])))
+        z = np.load(f); tid = z["tid"]; n = z["n"]; p = z["p"]; t0 = z["t0"]; v = z["s"]
+        for i in range(len(n)): t = tid[i]; J.append((t[t > 0], p[i], t0[i], float(v[i])))
     J.sort(key=lambda x: -len(x[0])); print(len(J), "tracks", flush=True); R = []; t = time.time(); used = {}
     with cf.ProcessPoolExecutor(w, mp_context=mp.get_context("spawn"), initializer=init, initargs=(D, phase, idx)) as e:
         for k in range(0, len(J), 200):                 # tracks already inside a followed object are skipped

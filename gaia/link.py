@@ -8,12 +8,12 @@ HALF, STEP, GAP = 45.0, 30.0, 60.0
 SIG = 0.07 / M.AS                 # position error per axis used in the fits
 DS = 1.3e-3                       # step in 1/r (1/au)
 CELL = 300.0                      # arcsec, position cell of the cluster search
-REACH = 160.0                     # days of growth on each side
+REACH = float(os.environ.get("REACH", 400)); GAPMAX = float(os.environ.get("GAPMAX", 260))                     # days of growth on each side
 GPAIR = float(os.environ.get('GPAIR', 20.7))                      # both members of a pair must be brighter than this (on-board G); growth uses all rows
 def hypotheses():
     H = []
     for s in np.arange(1/31.0, 1/5.3 + DS/2, DS):
-        r = 1/s; m = 0.8*math.sqrt(2*M.GM/r); st = 2*6.5e-4*r*r/HALF; n = max(0, math.ceil(m/st - 0.5))
+        r = 1/s; m = 0.95*math.sqrt(2*M.GM/r); st = 2*6.5e-4*r*r/HALF; n = max(0, math.ceil(m/st - 0.5))
         for k in range(-n, n+1): H.append((r, k*st if n else 0.0))
     return np.array(H)
 @nb.njit(cache=True, fastmath=True)
@@ -134,8 +134,8 @@ def grow(det, nd, p, A, t0, G0, sig, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O
     while True:
         if cnt < nin: b = kl+cnt; cnt += 1
         else:
-            if goL and (Lb < 0 or tmin-rt[Lb] > reach or ta-rt[Lb] > 130): goL = False
-            if goR and (R >= nr or rt[R]-tmax > reach or rt[R]-tb > 130): goR = False
+            if goL and (Lb < 0 or tmin-rt[Lb] > reach or ta-rt[Lb] > GAPMAX): goL = False
+            if goR and (R >= nr or rt[R]-tmax > reach or rt[R]-tb > GAPMAX): goR = False
             if not goL and not goR: break
             if goL and (not goR or ta-rt[Lb] < rt[R]-tb): b = Lb; Lb -= 1
             else: b = R; R += 1
@@ -169,12 +169,16 @@ def grow(det, nd, p, A, t0, G0, sig, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O
                 if c2_-c0 >= NXC[jd]: c2_ = c0+NXC[jd]-1
                 for cc in range(c0, c2_+1):
                     ce = OFC[jd]+cc % NXC[jd]
+                    ntot = 0                            # rows of both tables count as background
+                    for ds in range(2 if two else 1):
+                        Z = X if ds == 0 else Y; hi = Z[4][b+1]
+                        if Z[4][b] < hi: ntot += findcell(Z, Z[4][b], hi, ce+1, NXC, OFC)-findcell(Z, Z[4][b], hi, ce, NXC, OFC)
+                    dens = max(ntot, 1)/cellarea
                     for ds in range(2 if two else 1):
                         Z = X if ds == 0 else Y; hi = Z[4][b+1]
                         if Z[4][b] == hi: continue
                         r = findcell(Z, Z[4][b], hi, ce, NXC, OFC); r1 = r
                         while r1 < hi and cellof(Z[1][r1], Z[2][r1], NXC, OFC) == ce: r1 += 1
-                        dens = max(r1-r, 1)/cellarea
                         for r0 in range(r, r1):
                             rr = r0 if ds == 0 else r0+n0; g = 21-Z[3][r0]/64.
                             if abs(g-gs/nd) > 0.9 or abs(Z[2][r0]-dc) > pad: continue

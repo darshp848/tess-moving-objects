@@ -18,3 +18,15 @@ Seen so far: one 90-day pilot window (centre day -940). 35 tracks were followed;
 **Known-object check** comes only after acceptance: tags by transit id, session B's JPL list, MPC lists.
 
 **Recovery** is measured with synthetic objects put in as single detections in the real scan pattern (`inject.py`, session C's detection curve times the losses of `reduce.py`), with the local magnitude limits of the real pairs, and found by the same steps.
+
+## Entry 2, 24 December 2026, 11:03 UTC (still before any untagged track was looked at)
+Why: a Fable review found that synthetic rows were judged against too low a background, that rule 3 tested only one row of a visit, and that nothing used the chance score. Tests on synthetic objects then showed that longer error ellipses recover more objects without impure tracks.
+
+- **Growth:** background counted over real and synthetic rows together; up to 5 chance rows may be expected in the error ellipse (was 0.4), the best row is taken; growth to 400 days on each side with gaps up to 260 days (was 160 and 130). Radial speeds up to 0.95 of escape speed (was 0.8). Synthetic test, 4 windows: 535 of 3,000 objects with the old numbers, 783 with the new, 1 impure track.
+- **Score:** for each added row, ln(1/expected chance rows in its ellipse), zero when more than one is expected. The score of an object is the sum. By construction chance links should fall about as exp(-score).
+- **Rule 1 is now:** V = 5 visits, at least 8 detections, arc of at least 60 days, **score of at least 20**.
+- **Rule 3 is now:** every row of a left-out visit lies within 4.5 standard errors (two-dimensional, 0.07" added) of the prediction from the other visits.
+- Rules 2 and 4 are unchanged.
+- Basis: control sky 180 degrees, 7 windows (days -1045 to -775), 16,642 couples of pairs: 132 grown links with 4 visits, best score 6.1; none with 5 visits. All five control skies over the whole mission will test this. If any control object passes, or if the tail of the scores predicts more than 0.1 at the limit, the limit goes up and everything is judged again.
+- **Real seeds with chance rows** (not covered by the turned skies): measured on the true sky with the tagged objects. Every accepted object that has tagged rows must have rows of one known object only, and its orbit must agree with that object. The share that fails is reported.
+- Injections now go through `extend.py` and the same rules. The losses of `reduce.py` in dense fields are in the synthetic objects only as an average over the sky: completeness in the Milky Way will be too high by an amount session C is asked to measure.

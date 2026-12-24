@@ -4,7 +4,7 @@ at least 4 visits) with members, orbit, chi2 and score = sum of ln(1/expected ch
 import sys, os, numpy as np, numba as nb, glob, time, concurrent.futures as cf, multiprocessing as mp
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M, link as L
-AMAX, GATE, EMAX = float(os.environ.get('AMAX', 1500)), 16.0, float(os.environ.get('EMAX', 0.4))
+AMAX, GATE, EMAX = float(os.environ.get('AMAX', 1500)), 16.0, float(os.environ.get('EMAX', 5.0))
 @nb.njit(cache=True)
 def run(R, r0, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O1, sig, reach, amax, gate, emax, cmax, vmin, O_n, O_v, O_chi, O_s, O_p, O_t0, O_m, O_c4, stat):
     mem = np.empty(200, np.int64); g0 = np.empty(3); u = np.empty(3); U = np.empty((4, 3)); T = np.empty(4); GG = np.empty((4, 3)); k = 0

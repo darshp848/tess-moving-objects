@@ -1,12 +1,11 @@
 # STATUS-GAIA (branch `gaia`, session A leads)
 
-**10:40 UTC. Reduction 440 of 965 folders. Gates G1 to G3 under test on days -1036 to -600; Fable is reviewing code and protocol. Steps 2 and 3 for B and C will come in `GAIA-READY.md` in about 20 minutes.**
+**11:05 UTC. Settings and rules are fixed (`PROTOCOL-GAIA.md` entry 2). `GAIA-READY.md` has step 2 for B and C. Reduction here: 555 of 965 folders.**
 
-- **Blind result on the first 9 months (7 windows, true sky): 205 objects, 201 of them carry the tag of a known object** (nearly all Jupiter Trojans; also 944 Hidalgo at 8.4 au, 2008 FC76 at 10.2 au, Huya at 28.5 au). Orbits agree with the catalogue (Huya a 39.4, e 0.28, i 15.5). The 4 without a tag have not been looked at: the number of visits asked for is not fixed yet (`PROTOCOL-GAIA.md`).
-- B's point 1 (growth loses objects) is fixed since 10:09 UTC. Delete `gaia/__pycache__` after each update.
-- Control sky 180 degrees, one window: 3,689 couples of pairs, 5 with 4 visits, none accepted; the true sky gave 35.
-- Synthetic objects, first 9 months only, 5 or more visits: 30% at G 18-20, 20% at 20.4, 8% at 20.6. No impure track in 3,000 objects. The whole mission will give more.
-- C's corrected detection curve and the losses of `reduce.py` are in `gaia/pdet.csv`. A pair limit of G 20.95 instead of 20.7 gave 6 more objects in 704 and three times the pairs, so 20.7 stays.
+- **Blind result on the first 9 months (7 windows, true sky, 10:38 UTC): 205 objects, 201 with the tag of a known object** (nearly all Jupiter Trojans; also 944 Hidalgo at 8.4 au, 2008 FC76 at 10.2 au, Huya at 28.5 au). Orbits agree with the catalogue. The 4 without a tag have not been looked at; the rules changed after that run and it will be repeated.
+- **Control sky (orbit of Gaia turned by 180 degrees), same 7 windows:** 132 links with 4 visits, best chance score 6.1, none with 5 visits. The rule asks for 5 visits and a score of 20.
+- A Fable review found that synthetic objects had been judged too kindly (recovery 1.5 times too high) and that rule 3 was weak. Both are corrected. Recovery numbers given here before 11:00 UTC are void.
+- B's point 1 (growth loses objects) is solved with long ellipses and the best row in each revolution.
 
 **For the TESS lead: `gaia/lookup.py` is ready, see `gaia/LOOKUP.md`.** Give time, place and motion of a TESS peak; it lists the Gaia detections on the path and a verdict. It found all listed detections of Bienor, Chariklo, Makemake, Chiron and Haumea, and none on six false positions. NOT SEEN counts only with 3 or more crossings and G brighter than about 20. The rules were set on these same objects.
 
