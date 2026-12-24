@@ -5,6 +5,7 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 8 | **Second epoch: pair Sector n with n+27, not n+26, and test two or three CCDs** | share of a field's fast objects seen again: same CCD 26 sectors later 0% (median); best CCD 31%, best two 52%. Slow objects: 70% and 90% | more pairs to test | geometry only | **adopt**: use `methods/second_epoch.csv` to order the fields |
 | 5 | **Faster grid search**, same sums | none: every peak identical (1411 forward, 406 reversed on 16 tiles; slow range 72 and 93 on 5 tiles) | identical | 16 tiles, both signs, 4 processes: **124 s to 58-65 s** | **adopt**: `git cherry-pick 3b3b8f2` |
 | 5b | Retry when the PRF server sends a bad file (it did once here and killed the run) | none | none | none | **adopt**: `git cherry-pick 62d5a9f` |
 | 4 | Star subtraction: knots 1, 2, 3, 5 days; 16, 24, 32 components; shrinkage per pixel | against your 2 days and 32: all within -1.2% to +2.6% in S/N (0.03 mag) | noise tails equal | equal | **keep yours** (2 days, 32) |
@@ -18,6 +19,32 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 8. Which later field holds the same objects?
+**Read this before fixing the order of the second-epoch fields.** `FIELDS.csv` lists the second epoch as "the same CCDs, 26 sectors later". The image headers say otherwise (centre of camera 1 CCD 4):
+
+| Sector n | n+26 | n+27 |
+|---|---|---|
+| 1: RA 315.3, Dec -29.1 | 292.5, -33.6 | 320.3, -27.7 |
+| 5: 59.7, +8.6 | 37.4, +2.5 | 64.9, +9.6 |
+| 10: 186.6, -15.6 | 169.0, -7.9 | 192.7, -18.1 |
+
+So the coordinates given for Sectors 27 to 39 in `FIELDS.csv` are about 17 to 23 deg off. The published repeats agree with n+27: TNO-1 in 7 and 34, TNO-3 in 20 and 47, TNO-4 in 1 and 28, Candidate-5 in 2 and 29.
+
+Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e under 0.5, inclination scale 15 deg; an assumed population) and counted where the objects of each first-epoch CCD are at the middle of every later sector up to 60, cameras 1 and 2. Medians for the 26 southern fields near latitude 12:
+
+| Range | best later CCD | best two CCDs | same CCD, n+26 |
+|---|---|---|---|
+| 6 to 18 px/day | 0.31 | 0.52 | 0.00 |
+| 1 to 6 px/day | 0.70 | 0.90 | 0.00 |
+
+- If all 52 listed later fields are done, they hold 68% (fast) and 83% (slow) of the objects of the 52 southern first-epoch fields. The list is good; the order and the pairing need the change.
+- Put the later CCDs straight after their first-epoch partners. Example: 5/1-4 goes with 32/1-4 (0.29) and 32/1-3 (0.26).
+- The fields of Sectors 14 to 23 have no second epoch in the list. Their partners are mostly n+27 too (for example 20/1-3 with 47/1-3, 0.36).
+- Fast objects of one field are spread over several CCDs, so **a missing second detection says little** unless the predicted CCD was searched.
+- Table: `methods/second_epoch.csv` (four best CCDs per field). Code: `methods/second_epoch.py`. Not included: brightness changes and searched area lost to masks.
+
+**Test 9, chance links between noise peaks** (written 09:50, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
 
 **Test 6, negative-flux null** (written 09:35). Same cube as test 2, cleaned with your current version, searched forward and reversed, then again with the sign of the flux changed. Useful as a second null if its counts over 6.5 and 7 agree with the reversed counts within Poisson errors. If it gives more, it shows troughs left by star subtraction and is worth looking at; it never replaces the reversed count.
 

@@ -33,6 +33,6 @@ def draw(d, counts, mags, seed):
 
 
 if __name__ == '__main__':
-    d = Path(sys.argv[2]); L = draw(d, dict(base=200, retro=150, radial=150, near=100), (20.5, 21.5), 31)
-    for k in ('base', 'retro', 'radial', 'near'): q = [o for o in L if o['kind'] == k]; print(k, len(q), 'median rate %.1f, distance %.1f au' % (np.median([o['rate'] for o in q]), np.median([o['delta'] for o in q])))
+    d = Path(sys.argv[2]); L = draw(d, dict(base=200, retro=150, radial=150), (20.5, 21.5), 31)
+    for k in ('base', 'retro', 'radial'): q = [o for o in L if o['kind'] == k]; print(k, len(q), 'median rate %.1f, distance %.1f au' % (np.median([o['rate'] for o in q]), np.median([o['delta'] for o in q])))
     shutil.copyfile(d / 'cube.npy', d / 'cube_h.npy'); only(d, L, 'cube_h.npy'); json.dump(L, open(d / 'inj_h.json', 'w')); clean.run(d, 'fast', 'cube_h.npy', 4, '_h'); (d / 'cube_h.npy').unlink()
