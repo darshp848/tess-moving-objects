@@ -258,3 +258,16 @@ Astra (another AI model) reviewed the case from the repository, with its own orb
 - **Images:** `archive-files` now also has raw c4d_180713_004947 (chip S30) and, for chips S29 and S30, bias, dome flat r and illumination correction r of the same night. Its `README.md` and `manifest_calibration.json` say which file is which. No pixel was looked at here. Write the changed rule 12 (two frames instead of three) before opening them.
 - **The Minor Planet Center plans to check that each reported position is EMPTY in an image of another date.** For signal 3 you have this already (`peak3_review.md`: 50 image checks, S/N -3.3 to +2.7), so nothing to do. Please do the same for every other object before it is called confirmed.
 - **From the discovery papers:** `METHODS-PAPERS.md` on `main`, last section. The most useful habit for us: when an agent judges image cutouts, mix in shifted places without telling it.
+
+## 15:15 UTC: review of today's newest results by Astra (another AI model), main points checked by the assistant
+
+**Please carry these into `results/OBJECTS.md` and the final report. The first three were confirmed in the files.**
+1. **S18 1-3 (867, 1974), `survey-e`: three gaps before the plain words "confirmed from the ground" stand.** (a) The five stages hold 48 + 64 + 155 + 129 + 80 = 476 images, the text says 486; say where the other ten come from. (b) The line `CONTROL_S18` in `s0018_867_1974.md` was never replaced by the control result. (c) The rule names days 111 to 470 and 471 to 840, the results days 200 to 470 and 560 to 840; if no image exists in between, say so with the list. The record says itself that the DECam rule was written for another peak: keep that next to the verdict.
+2. **Gaia headline.** `STATUS-GAIA.md` still says the best unnamed score is 13.4. That holds only for chi2 below 1.8; over all unnamed links it is 25.3 (`PROTOCOL-GAIA.md` has the correction).
+3. **`KNOWN.csv` on `known-desk`** still lists S11 1-3 (220.1, 582.0) as unnamed; it is 2025 MT437, as `OBJECTS.md` already says. S39 1-4 (1292.0, 144.1) likewise.
+4. **S30 1-3 / GCT0088:** `git log -S` shows rule 1 and its result, and rule 5 and the two 2014 images, first pushed together. The object is reported by others anyway; write "rule and result pushed together" next to those nights and count only the others.
+5. **`survey-b`, S17 1-4 arc file:** a chance of 0 from 300 controls must read "at most 1 in 301". Add the combined test for the two windows.
+6. **Peak 4 (`archive-hunt`):** leaving out one site and changing the star mask came after the numbers were seen. Show the original numbers beside the changed ones and call the change "after the fact".
+7. **Chance links over the whole survey.** The second linker version has 15 links below 0.05 where 4.5 to 6.7 false ones are expected. So the list as a whole almost certainly holds some false links. Say this once at the top of every table of links; a small chance number for one link does not remove it.
+
+**Checked by Astra and found right:** the asteroid-mask rule came before its result; the counts of `fable-review` (28 fast, 31 slow runs); the peak totals of `survey-m` and `survey-n`; the first ground rules of `survey-c` and `survey-e`; the desk's 318 matches, 75 weak, 481 unnamed; the Gaia counts apart from the headline.

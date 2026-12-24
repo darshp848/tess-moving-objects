@@ -90,15 +90,29 @@ ZTF r at the orbit, for a round filter of the given sigma, as if the source were
 | MPC isolated tracklets, 8.9 million observations, those of 2010 to 2026 compared with the final orbit | none inside 60" plus 3 sigma |
 | Planet moons | no planet near in 2018 (worker D's tool) |
 
-**Next test.** Rule 13, for the DECam images of 8 and 9 October 2019, was written before any pixel was read: `s2peak_rules.txt`. Not yet run.
+**Rule 13 was not run: the images do not cover the place.** The two DECam images of 8 and 9 October 2019 point 2.8 and 1.5 deg away. I took the names from the list made for the first, TESS-only orbit and gave them new coordinates without checking the pointings.
 
 ## Not checked or not possible
 - SkyBoT and the NOIRLab archive reset the connection. The MPC checker page opens, but I did not query it. Embargoed lists and very recent MPECs.
-- **Images worth getting** (exist, pixels not reachable from here); predicted places, 1 sigma about 0.5" x 1.2" for DECam and 0.7" x 2.5" for HSC:
-  - DECam c4d_191008_042805 (i, 90 s): 10.87432, -7.13939. c4d_191009_030209 (i, 90 s): 10.78873, -7.16260.
-  - HSC 2020-11-19 11:22 (r2, 150 s): 26.62801, +4.19483. 2020-12-11 10:44 (g, 150 s): 25.40639, +4.24275. 2020-10-18 14:37 (i2, 200 s): 29.43746, +4.70813.
-- DECam 2013 and 2014 and Pan-STARRS1 2010 to 2015: known to exist, not tried; 1 sigma 30" to 40", crowded fields.
+- **Images worth getting** are in the table below.
 - TESS S42 (almost at rest there), S70, S71. ZTF after 2021. CFHT u or CaHK 2025.
 - The orbit and tests were made by one worker's code. The independent review was not read.
+
+## Deep single-night images that hold the place
+From the CADC list of 2009 to 2025 with the final orbit. The list checks footprints with a place that can be 60" off; I checked the pointing only for INT and VST. S/N is a rough estimate for one night, for r 22.5 (fainter before 2016, when it was farther) as a point, and spread to 5" width.
+
+| Image | UTC | Place (RA, Dec) | 1 sigma (") | Point | 5" wide | Pixels |
+|---|---|---|---|---|---|---|
+| HSC r2, 3 x 150 s | 2020-11-19 11:22 to 11:43 | 26.62796, +4.19482 | 2.3 x 0.7 | over 100 | 20 to 30 | need an account |
+| HSC i2, 200 s | 2020-10-18 14:39 | 29.43746, +4.70813 | 1.7 x 0.7 | about 70 | 10 | same |
+| HSC g, 150 s | 2020-12-11 10:45 | 25.40636, +4.24276 | 2.6 x 0.7 | about 80 | 10 | same |
+| HSC z, 7 x 200 s | 2020-12-08 and 12-09 | 25.52331, +4.21197; 25.48810, +4.21998 | 2.6 x 0.7 | about 60 | 10 | same |
+| HSC r2, 250 and 200 s | 2022-10-29 09:38, 14:44 | 67.24736, +23.92954; 67.23066, +23.93020 | 5.5 x 1.3 | over 100 | 20 | same |
+| INT WFC r, 7 x 71 s | 2019-10-23 01:12 to 01:24 | 9.56688, -7.43075 | 1.4 x 0.5 | 15 to 20 | 3 to 4 | data request form, not sent; the place is 3.5' east and 8.8' south of the pointing, chip not checked |
+| DECam r, 4 x 75 s | 2014-06-30 07:42 | 272.83125, -31.88306 | 31 x 1.6 | about 10 | 2 | 2 of 4 reachable; bulge field, no template, not tried |
+| DECam r, 2 x 150 s and 4 x 75 s | 2013-05-05 07:28 | 260.32536, -28.10813 | 42 x 1.5 | about 10 | 2 | not reachable |
+| VST g, 38 x 39 s | 2013-06-10 04:59 to 07:08 | 257.29941, -28.31060 | 45 x 1.5 | 8 to 12 | 2 | open; only 20 to 35% of the region is on the chip (rule 14) |
+
+Pan-STARRS1 (about 100 warps, 2009 to 2014, 30 to 50 s) and VISTA (4 s in K) are too shallow.
 
 Picture: `s2peak.png`. Code: `code/s2peak/` (paths point to the scratch folder).
