@@ -63,7 +63,7 @@ Written 24 December 2026 by a Claude Sonnet session asked to review the words on
 ### 10. Chi-square per degree of freedom well below 1
 **Meaning.** A score of how far points miss a curve compared with their stated errors. About 1 per free number is expected. Much below 1 means the errors were probably set too large, or points are not independent; it is not extra proof.
 **Our question.** A13: 6.4 for 24 numbers, with errors set as a floor of "0.1 arcsec or more"; its ± on a (68.776 ± 0.014) then means little either way. A1: 12.8 for 22 numbers (16 free), which is unremarkable and fine. A9: 8.68 for 24.
-**Record: partly.** Stated in `identity-2: RULES-A13-SINGLE.md`; A9 caveat in Astra's review; a p-value given for A1 in `peak3_final.md`. A13 not discussed. Note the source: reduced chi-square is shaky for nonlinear fits such as orbits.
+**Record: partly.** Stated in `identity-2: RULES-A13-SINGLE.md`; A9 caveat in Astra's review; a p-value given for A1 in `peak3_final.md`. A13 not discussed. Note the source: its authors say that reduced chi-square must not be used for nonlinear fits, and orbit fits are nonlinear.
 **Source.** https://arxiv.org/abs/1012.3754
 
 ### 11. Signal-to-noise, threshold, and how the noise was measured
@@ -100,7 +100,7 @@ Written 24 December 2026 by a Claude Sonnet session asked to review the words on
 **Meaning.** Turning counts into a brightness needs a calibration (**zero point**) and a correction for filter differences (**colour term**). A lumpy spinning body brightens and fades (**light curve**); brightness also changes with viewing angle (**phase**).
 **Our question.** A4 changed almost 1 magnitude in a day, about 2.5 times in light. Is that a tumbling shape, or two different sources? A1 is 0.3 mag brighter in 2024 than 2021.
 **Record: partly.** FINDINGS says "not explained" and weak point 4. No light-curve test found: searched "light curve|rotation|phase" in `lead: results/OBJECTS.md`.
-**Source.** https://arxiv.org/abs/1203.0297
+**Source.** For zero points and color terms only: https://arxiv.org/abs/1203.0297. No source is given here for light curves or phase.
 
 ### 17. Precovery, attribution and "not found in the lists"
 **Meaning.** **Precovery**: finding it in pictures taken before anyone knew. **Attribution**: matching new sightings to something already recorded, including the Center's file of unlinked sightings (ITF).
