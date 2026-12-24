@@ -154,21 +154,21 @@
 },
 {
 "object": "a11",
-"night": "2021-12-02",
+"night": "2021-12-01",
 "source": "catalina_lemmon",
-"used_minus_MJD_s": 86400.0,
-"sidereal_used_minus_header_s": 255.1,
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 18.6,
 "date_obs": "2021-12-01",
-"date_agrees": false
+"date_agrees": true
 },
 {
 "object": "a11",
-"night": "2021-12-13",
+"night": "2021-12-12",
 "source": "catalina_lemmon",
-"used_minus_MJD_s": 86400.0,
-"sidereal_used_minus_header_s": 266.5,
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 29.9,
 "date_obs": "2021-12-12",
-"date_agrees": false
+"date_agrees": true
 },
 {
 "object": "a11",
