@@ -73,7 +73,9 @@ def work(a):
         r = np.clip(r / (sg[None] * s[:, None, None]), -cfg['clip'], cfg['clip'])
         # pixels whose residuals stay correlated in time (variable or saturated stars) get less weight
         G = T // cfg['red']; q = r[:G * cfg['red']].reshape(G, cfg['red'], *shp).mean(1)
-        rho = np.maximum(1, cfg['red'] * (q * q).mean(0) / np.maximum((r * r).mean(0), .05) / 1.2)
+        if mode == 'slow':       # a bright slow object stays about a day on a pixel and must not count as a bad star: use medians
+            rho = np.maximum(1, cfg['red'] * np.median(q * q, 0) / .455 / np.maximum(np.median(r * r, 0) / .455, .05) / 1.6)
+        else: rho = np.maximum(1, cfg['red'] * (q * q).mean(0) / np.maximum((r * r).mean(0), .05) / 1.2)
         r /= np.sqrt(rho); sd = sg[None] * s[:, None, None] * np.sqrt(rho)
         R[:, :, x0:x0 + BLK] = r / sd; IV[:, :, x0:x0 + BLK] = 1 / sd**2
     del F
