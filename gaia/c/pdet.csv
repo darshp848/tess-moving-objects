@@ -1,4 +1,4 @@
-# Session C, 11:00 UTC. Chance of a log row per crossing of CCD rows 1-7; CCD edges and gaps included (0.96); reduce.py losses NOT included. g = calm G of the object on the on-board scale of field-average; transit scatter already included. P1: OBMT rev under 1284, P2: 1284-1454, P3: 1454-3760, P4: 3760 and later; f1/f2 field of view
+# Session C, 10:50 UTC. Chance of a log row per crossing of CCD rows 1-7; CCD edges and gaps included (0.96); reduce.py losses NOT included. g = calm G of the object on the on-board scale of field-average; transit scatter already included. P1: OBMT rev under 1284, P2: 1284-1454, P3: 1454-3760, P4: 3760 and later; f1/f2 field of view
 # g,P1f1,P1f2,P2f1,P2f2,P3f1,P3f2,P4f1,P4f2
 12.0000,0.9531,0.9565,0.9456,0.9456,0.9514,0.9485,0.9533,0.9582
 12.0500,0.9531,0.9565,0.9456,0.9456,0.9514,0.9485,0.9533,0.9582

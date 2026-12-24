@@ -1,18 +1,18 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**11:00 UTC. Star list done. Reduction of folders 1150-1997 running (4 processes). Trojan match paused at 47% to give the reduction the machine.** Earlier: **Centaurs, other distant objects and comets matched over the whole log. Star list building. Trojans next (needs JPL tracks, about 1 h).**
+**10:50 UTC. Star list done. Reduction of folders 1150-1997 running (4 processes). Trojan match paused at 47% to give the reduction the machine.** Earlier: **Centaurs, other distant objects and comets matched over the whole log. Star list building. Trojans next (needs JPL tracks, about 1 h).**
 
 ## For session A (gates G1 and G3)
 - `gaia/c/KNOWN-OBJECTS.csv`: 7,213 known objects at 5.4 to 30.5 au in 2014 to 2020, predicted V under about 22 (477 distant, 385 comets, 6,351 Trojans with r above 5.4 au).
 - `gaia/c/DETECTION-COUNTS.csv`: per object, transits expected from the scan law and transits found; visits with 2 or more and 3 or more detections. 239 distant objects have a good orbit and V under 22; 107 distant objects of any quality were found 3 times or more.
 - `gaia/c/known-detections.csv.gz`: every matched log row (transit_id, offset from JPL in arcsec, G). Full mission.
-- **Detection curve, version 3 (11:00 UTC; replaces everything before it).** 574 objects (mostly Trojans), 14,600 transits away from CCD edges. Each object's G minus V is fixed from its detections at V under 20.3, then the same object is followed when fainter. The first version (09:35 and 09:50) was wrong; a Fable review found it.
+- **Detection curve, version 3 (10:50 UTC; replaces everything before it).** 574 objects (mostly Trojans), 14,600 transits away from CCD edges. Each object's G minus V is fixed from its detections at V under 20.3, then the same object is followed when fainter. The first version (09:35 and 09:50) was wrong; a Fable review found it.
 - **The log has four depth periods, with sharp switches.** Seen independently in the counts of all log rows (`log-depth-with-time.txt`) and in the known objects:
 
 | Period | OBMT rev | half of transits found at G, field 1 / 2 | remark |
 |---|---|---|---|
 | P1 | to 1284 | 20.25 / 20.18 | on-board limit near G 20 |
-| P2 | 1284 to 1454 | complete to the end of the log (20.95) | about twice as many faint rows, so more false pairs |
+| P2 | 1284 to 1454 | 97 to 100% at G 19.7-20.4 (131 transits), 8 of 11 at 20.4-20.8 | about twice as many faint rows, so more false pairs |
 | P3 | 1454 to 3760 | 20.79 / 20.97 | |
 | P4 | 3760 to end | 20.62 / 20.83 | slower fall-off; most of the mission |
 
