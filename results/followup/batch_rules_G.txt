@@ -20,3 +20,6 @@ Thu Dec 24 13:46:09 UTC 2026 FIRST RESULT AND CHANGE OF THE SCREEN (before any r
  Note from the p2 fork: for 2022 OU15 the cloud centre was 75 to 110 arcsec off at 25 to 28 days from mid-sector (2 to 3 sigma). For 2018 PR175 here it is 19 arcsec off at 28 days (chi2 0.7). So the cloud errors are not always too small; I keep them.
 
 Thu Dec 24 17:13:13 UTC 2026 Tracklet test for b1 to b8, fixed before the file is read for them: the rule written for d2 in s0028_1_3_rules_G.txt (isolated tracklets within 400 days whose place and motion fit some orbit of the TESS-only cloud, then a joint two-body fit, p > 0.01; a pass is a pointer only). Known positive: the S28 z 14.9 object (P10RD3k found alone among 6,482).
+
+Thu Dec 24 17:17:07 UTC 2026 The same tracklet test (same rule) for eight strong unexplained peaks of other sessions, as a service; results go to NOTE-FROM-G.md as pointers only, verdicts stay with their owners:
+ S2 1-3 fast (1545.5), S11 1-4 fast (973.4), S6 1-4 fast (959.9), S19 1-1 fast (1840), S19 1-2 fast (848.3), S21 1-3 slow (868.4), S38 1-3 fast (1649.6), S1 1-3 fast (676.8). Written before the file is read for them.

@@ -9,7 +9,7 @@ c.PEAKS = {k: (stem, x, sec)}; c.R = W + 'known/'
 import link_ground as l, follow_pair as F
 from astropy.time import Time
 from scipy.stats import chi2 as X2
-l.D = W; l.ALL = c.PEAKS; S, im = pickle.load(open(W + k + '.pkl', 'rb')); t0 = S['t0'] + 56999.5
+l.D = W; l.ALL = c.PEAKS; S, im = pickle.load(open(W + k + '.pkl', 'rb')); t0 = S['t0'] + 56999.5; YR = Time(t0, format='mjd').datetime.year
 # cloud places on a time grid (Earth's centre), every 20 days over +-400 d
 g = np.arange(-400, 401, 20.); P = c.places(S, [t0 + 2400000.5 + d for d in g]); RAc = np.array([p[0] for p in P]); DEc = np.array([p[1] for p in P]); P2 = c.places(S, [t0 + 2400000.5 + d + .05 for d in g]); cdc = np.cos(np.radians(DEc)); vE = (np.array([p[0] for p in P2]) - RAc) * cdc * 3600 / 1.2; vN = (np.array([p[1] for p in P2]) - DEc) * 3600 / 1.2
 ra_lo, ra_hi, de_lo, de_hi = RAc.min() - 1, RAc.max() + 1, DEc.min() - 1, DEc.max() + 1; print('cloud box RA %.1f to %.1f Dec %.1f to %.1f' % (ra_lo, ra_hi, de_lo, de_hi), flush=True); G = {}
@@ -17,7 +17,7 @@ for ln in gzip.open(itf, 'rt', errors='replace'):
     if len(ln) < 80: continue
     try:
         y = int(ln[15:19])
-        if abs(y - 2020) > 2: continue
+        if abs(y - YR) > 2: continue
         ra = (int(ln[32:34]) + int(ln[35:37]) / 60 + float(ln[38:44]) / 3600) * 15 + shift; de = (int(ln[45:47]) + int(ln[48:50]) / 60 + float(ln[51:56]) / 3600) * (-1 if ln[44] == '-' else 1)
         if not (ra_lo < ra < ra_hi and de_lo < de < de_hi): continue
         m, d = int(ln[20:22]), float(ln[23:32])
