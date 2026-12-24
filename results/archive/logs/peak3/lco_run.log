@@ -1,0 +1,35 @@
+fringe amplitude (counts rms): [3.7 3.7 3.7 3.7 3.7 3.6 3.7 3.6 3.9 3.9 3.8 3.9 3.8 3.7 3.7 3.7 3.7 3.6
+ 3.6 3.5 3.6 3.6 3.5 3.5 3.5 3.5 3.4 3.5 3.4 3.3 3.2]
+stripe tilt 0.00, rms 1.27 counts
+coj1m011-fa12-20200612-0077-e91 i fwhm 1.85" sd 27.3 stars 25 rms 0.070 0.062 tie 0.018 0.018 shift 0.11 -0.04 zp 27.31 +- 0.06 (25) S/N expected 0.8
+coj1m011-fa12-20200612-0078-e91 i fwhm 2.50" sd 27.3 stars 15 rms 0.049 0.068 tie 0.022 0.029 shift 0.15 -0.07 zp 27.19 +- 0.07 (15) S/N expected 0.5
+coj1m011-fa12-20200612-0079-e91 i fwhm 1.80" sd 27.4 stars 27 rms 0.056 0.080 tie 0.014 0.021 shift 0.11 -0.05 zp 27.38 +- 0.06 (27) S/N expected 0.9
+coj1m011-fa12-20200612-0080-e91 i fwhm 1.48" sd 27.1 stars 36 rms 0.042 0.027 tie 0.010 0.010 shift 0.12 -0.05 zp 27.73 +- 0.06 (36) S/N expected 1.5
+coj1m011-fa12-20200612-0081-e91 i fwhm 1.48" sd 27.2 stars 37 rms 0.047 0.040 tie 0.011 0.010 shift 0.11 -0.06 zp 27.74 +- 0.06 (37) S/N expected 1.5
+coj1m011-fa12-20200612-0082-e91 i fwhm 1.52" sd 27.1 stars 35 rms 0.042 0.036 tie 0.011 0.010 shift 0.11 -0.05 zp 27.78 +- 0.04 (35) S/N expected 1.5
+coj1m011-fa12-20200612-0083-e91 i fwhm 1.82" sd 27.3 stars 31 rms 0.042 0.050 tie 0.012 0.013 shift 0.11 -0.07 zp 27.75 +- 0.05 (31) S/N expected 1.2
+coj1m011-fa12-20200612-0084-e91 i fwhm 1.69" sd 27.0 stars 32 rms 0.041 0.056 tie 0.011 0.014 shift 0.13 -0.09 zp 27.64 +- 0.08 (32) S/N expected 1.2
+coj1m011-fa12-20200612-0085-e91 i fwhm 1.74" sd 27.7 stars 32 rms 0.042 0.056 tie 0.012 0.013 shift 0.13 -0.08 zp 27.69 +- 0.07 (32) S/N expected 1.2
+coj1m011-fa12-20200612-0086-e91 i fwhm 1.94" sd 27.6 stars 31 rms 0.062 0.058 tie 0.014 0.014 shift 0.16 -0.08 zp 27.76 +- 0.05 (31) S/N expected 1.1
+coj1m011-fa12-20200612-0087-e91 i fwhm 1.74" sd 27.5 stars 32 rms 0.049 0.052 tie 0.012 0.014 shift 0.12 -0.09 zp 27.77 +- 0.04 (32) S/N expected 1.3
+coj1m011-fa12-20200612-0088-e91 i fwhm 1.75" sd 27.6 stars 28 rms 0.043 0.036 tie 0.012 0.012 shift 0.10 -0.08 zp 27.58 +- 0.07 (28) S/N expected 1.1
+coj1m011-fa12-20200612-0089-e91 i fwhm 2.52" sd 27.6 stars 17 rms 0.066 0.048 tie 0.023 0.019 shift 0.16 -0.07 zp 27.36 +- 0.05 (17) S/N expected 0.6
+coj1m011-fa12-20200612-0090-e91 i fwhm 2.01" sd 27.4 stars 28 rms 0.076 0.048 tie 0.019 0.013 shift 0.13 -0.09 zp 27.67 +- 0.07 (28) S/N expected 1.0
+coj1m011-fa12-20200612-0091-e91 i fwhm 2.09" sd 27.3 stars 27 rms 0.066 0.056 tie 0.017 0.015 shift 0.14 -0.12 zp 27.61 +- 0.08 (27) S/N expected 0.9
+coj1m011-fa12-20200612-0092-e91 i fwhm 1.97" sd 27.4 stars 29 rms 0.047 0.050 tie 0.013 0.013 shift 0.13 -0.08 zp 27.65 +- 0.03 (29) S/N expected 1.0
+coj1m011-fa12-20200612-0093-e91 i fwhm 1.63" sd 27.4 stars 33 rms 0.043 0.040 tie 0.011 0.011 shift 0.11 -0.11 zp 27.70 +- 0.06 (33) S/N expected 1.3
+coj1m011-fa12-20200612-0094-e91 i fwhm 2.01" sd 27.2 stars 26 rms 0.062 0.070 tie 0.016 0.018 shift 0.18 -0.15 zp 27.46 +- 0.09 (26) S/N expected 0.8
+coj1m011-fa12-20200612-0095-e91 i fwhm 1.92" sd 26.9 stars 17 rms 0.061 0.043 tie 0.025 0.017 shift 0.14 -0.10 zp 27.00 +- 0.03 (17) S/N expected 0.6
+coj1m011-fa12-20200612-0096-e91 i fwhm 2.58" sd 26.9 stars 13 rms 0.089 0.073 tie 0.023 0.020 shift 0.07 -0.15 zp 27.05 +- 0.04 (13) S/N expected 0.5
+coj1m011-fa12-20200612-0097-e91 i fwhm 1.79" sd 26.9 stars 30 rms 0.043 0.051 tie 0.012 0.012 shift 0.13 -0.10 zp 27.67 +- 0.05 (30) S/N expected 1.2
+coj1m011-fa12-20200612-0098-e91 i fwhm 1.76" sd 26.8 stars 27 rms 0.052 0.055 tie 0.015 0.016 shift 0.12 -0.09 zp 27.47 +- 0.06 (27) S/N expected 1.0
+coj1m011-fa12-20200612-0099-e91 i fwhm 1.97" sd 26.6 stars 24 rms 0.036 0.068 tie 0.015 0.019 shift 0.11 -0.10 zp 27.35 +- 0.10 (24) S/N expected 0.8
+coj1m011-fa12-20200612-0100-e91 i fwhm 2.49" sd 26.7 stars 14 rms 0.046 0.030 tie 0.022 0.022 shift 0.19 -0.09 zp 27.16 +- 0.06 (14) S/N expected 0.5
+coj1m011-fa12-20200612-0101-e91 i fwhm 2.64" sd 26.9 stars 15 rms 0.059 0.048 tie 0.019 0.019 shift 0.17 -0.12 zp 27.34 +- 0.06 (15) S/N expected 0.6
+coj1m011-fa12-20200612-0102-e91 i fwhm 2.63" sd 26.7 stars 20 rms 0.072 0.072 tie 0.018 0.023 shift 0.15 -0.16 zp 27.46 +- 0.08 (20) S/N expected 0.7
+coj1m011-fa12-20200612-0103-e91 i fwhm 2.65" sd 26.5 stars 26 rms 0.132 0.104 tie 0.027 0.024 shift 0.15 -0.20 zp 27.73 +- 0.06 (26) S/N expected 0.8
+coj1m011-fa12-20200612-0104-e91 i fwhm 2.85" sd 26.7 stars 21 rms 0.088 0.086 tie 0.022 0.021 shift 0.16 -0.16 zp 27.64 +- 0.03 (21) S/N expected 0.7
+coj1m011-fa12-20200612-0105-e91 i fwhm 2.36" sd 26.3 stars 30 rms 0.061 0.062 tie 0.016 0.014 shift 0.17 -0.14 zp 27.88 +- 0.06 (30) S/N expected 1.1
+coj1m011-fa12-20200612-0106-e91 i fwhm 2.27" sd 26.1 stars 32 rms 0.052 0.066 tie 0.013 0.015 shift 0.12 -0.15 zp 27.97 +- 0.06 (32) S/N expected 1.3
+coj1m011-fa12-20200612-0107-e91 i fwhm 2.35" sd 25.6 stars 30 rms 0.068 0.077 tie 0.016 0.019 shift 0.17 -0.12 zp 27.81 +- 0.06 (30) S/N expected 1.1
+2020-06-12 LCO {'night': '2020-06-12 LCO', 'n_images': 31, 'n_used': 31, 'jd_mid': 2459012.8885962428, 'utc_mid': '2020-06-12T09:19:34.715', 'images': ['coj1m011-fa12-20200612-0077-e91', 'coj1m011-fa12-20200612-0078-e91', 'coj1m011-fa12-20200612-0079-e91', 'coj1m011-fa12-20200612-0080-e91', 'coj1m011-fa12-20200612-0081-e91', 'coj1m011-fa12-20200612-0082-e91', 'coj1m011-fa12-20200612-0083-e91', 'coj1m011-fa12-20200612-0084-e91', 'coj1m011-fa12-20200612-0085-e91', 'coj1m011-fa12-20200612-0086-e91', 'coj1m011-fa12-20200612-0087-e91', 'coj1m011-fa12-20200612-0088-e91', 'coj1m011-fa12-20200612-0089-e91', 'coj1m011-fa12-20200612-0090-e91', 'coj1m011-fa12-20200612-0091-e91', 'coj1m011-fa12-20200612-0092-e91', 'coj1m011-fa12-20200612-0093-e91', 'coj1m011-fa12-20200612-0094-e91', 'coj1m011-fa12-20200612-0095-e91', 'coj1m011-fa12-20200612-0096-e91', 'coj1m011-fa12-20200612-0097-e91', 'coj1m011-fa12-20200612-0098-e91', 'coj1m011-fa12-20200612-0099-e91', 'coj1m011-fa12-20200612-0100-e91', 'coj1m011-fa12-20200612-0101-e91', 'coj1m011-fa12-20200612-0102-e91', 'coj1m011-fa12-20200612-0103-e91', 'coj1m011-fa12-20200612-0104-e91', 'coj1m011-fa12-20200612-0105-e91', 'coj1m011-fa12-20200612-0106-e91', 'coj1m011-fa12-20200612-0107-e91'], 'filt': 'i', 'expected': 2.700375056057298, 'noise_scale': np.float64(2.0947078528082868), 'noise_zero': np.float64(-0.05144139596770955), 'fwhm': 1.9274385288346916, 'result': 'no peak in the ellipse'}

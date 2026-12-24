@@ -1,0 +1,20 @@
+== c4d_181013_032906 r 112.0 s place 8.40104 22.41163 axes [32.3 10.1]
+    c4d_140811_093613 z 127.0 5 sigma 21.87 (9 stars) FWHM 1.56"
+    c4d_161115_025734 z 239.0 5 sigma 22.36 (5 stars) FWHM 1.04"
+    c4d_170721_091309 r 50.0 5 sigma 23.30 (4 stars) FWHM 1.27"
+    c4d_170721_091658 g 200.0 5 sigma nan (3 stars) FWHM 1.40"
+    c4d_170722_090731 g 128.0 5 sigma 23.95 (7 stars) FWHM 1.32"
+    c4d_170726_091328 g 128.0 5 sigma nan (2 stars) FWHM 1.47"
+    c4d_170801_083225 g 200.0 5 sigma 23.57 (4 stars) FWHM 1.87"
+    c4d_170915_054536 r 146.0 5 sigma 23.13 (4 stars) FWHM 1.93"
+    c4d_170916_054822 r 91.0 5 sigma nan (1 stars) FWHM 1.51"
+    c4d_170917_054252 r 51.0 5 sigma 23.47 (4 stars) FWHM 1.07"
+    c4d_171025_025223 z 101.0 5 sigma 22.55 (6 stars) FWHM 1.07"
+    c4d_180902_060017 z 80.0 5 sigma 22.77 (10 stars) FWHM 1.07"
+    c4d_180918_040649 z 149.0 5 sigma 22.40 (9 stars) FWHM 1.81"
+    c4d_181007_022437 g 116.0 5 sigma 23.94 (4 stars) FWHM 1.43"
+    c4d_181013_032906 r 112.0 5 sigma nan (3 stars) FWHM 1.74"
+    c4d_181015_015027 z 250.0 5 sigma 22.22 (10 stars) FWHM 1.75"
+   peaks 128, not on other nights 2, inside the ellipse 1; shifted places that pass 8/50
+   RA 8.38907 Dec 22.40832 E -39.8 N -11.9 chi2 1.78 S/N 15.9 mag nan width 0.99 others max 2.1 of 12
+c4d_181013_022856 place not on a chip; listed: 16

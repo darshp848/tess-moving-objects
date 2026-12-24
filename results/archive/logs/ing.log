@@ -1,0 +1,98 @@
+== s17_orbit8
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 3 failed 0
+400 windows, frames 2313 failed 0
+500 windows, frames 9225 failed 0
+600 windows, frames 9228 failed 0
+INT WFC windows 657 failed 0 [] cut 3 frames in the circles 9228
+within 0.45 deg: 0 nearest 0.58 deg
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 0 failed 0
+400 windows, frames 97 failed 0
+500 windows, frames 2953 failed 0
+600 windows, frames 2953 failed 0
+WHT ACAM windows 657 failed 0 [] cut 1 frames in the circles 2953
+within 0.1 deg: 0 nearest 6.56 deg
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 0 failed 0
+400 windows, frames 0 failed 0
+500 windows, frames 0 failed 0
+600 windows, frames 0 failed 0
+WHT PFIP windows 657 failed 0 [] cut 0 frames in the circles 0
+== peak4_orbit3
+100 windows, frames 0 failed 0
+200 windows, frames 3 failed 0
+300 windows, frames 3 failed 0
+400 windows, frames 3 failed 0
+500 windows, frames 3 failed 0
+600 windows, frames 3 failed 0
+INT WFC windows 657 failed 0 [] cut 0 frames in the circles 3
+within 0.45 deg: 0 nearest 0.48 deg
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 0 failed 0
+400 windows, frames 0 failed 0
+500 windows, frames 0 failed 0
+600 windows, frames 0 failed 0
+WHT ACAM windows 657 failed 0 [] cut 0 frames in the circles 0
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 0 failed 0
+400 windows, frames 0 failed 0
+500 windows, frames 0 failed 0
+600 windows, frames 0 failed 0
+WHT PFIP windows 657 failed 0 [] cut 0 frames in the circles 0
+== peak3_orbit
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 22 failed 0
+400 windows, frames 91 failed 0
+500 windows, frames 91 failed 0
+600 windows, frames 91 failed 0
+INT WFC windows 657 failed 0 [] cut 0 frames in the circles 91
+   0.395  H 785769 12:29:19.20 +27:06:00.0 Coma cpp3 stU stromgren u 89.98 01:53:13 20110217 1.110151 TARGET INT/WFC 
+   0.395  H 785770 12:29:19.20 +27:06:00.1 Coma cpp3 stV stromgren v 30.08 01:55:48 20110217 1.105932 TARGET INT/WFC 
+   0.395  H 785771 12:29:19.20 +27:06:00.0 Coma cpp3 stB stromgren b 12.059 01:57:20 20110217 1.103197 TARGET INT/WFC 
+   0.395  H 785772 12:29:19.20 +27:06:00.0 Coma cpp3 stY stromgren y 12.069 01:58:40 20110217 1.100588 TARGET INT/WFC 
+   0.395  H 785774 12:29:19.20 +27:06:00.0 Coma cpp3 Hbn Hbeta narrow 90.05 02:01:10 20110217 1.094604 TARGET INT/WFC 
+   0.395  H 785773 12:29:19.20 +27:05:59.9 Coma cpp3 Hbb Hbeta broad 12.07 01:59:54 20110217 1.098234 TARGET INT/WFC 
+   0.428  H 1058978 12:36:57.26 +26:07:37.7 NGC4565S R 90.06 21:45:55 20140512 1.013323 TARGET INT/WFC 
+   0.428  H 1058976 12:36:57.26 +26:07:37.8 NGC4565S R 90.02 21:41:21 20140512 1.016306 TARGET INT/WFC 
+   0.428  H 1058977 12:36:57.26 +26:07:37.7 NGC4565S R 90.0 21:43:38 20140512 1.014775 TARGET INT/WFC 
+   0.428  H 1058975 12:36:57.26 +26:07:37.8 NGC4565S R 15.08 21:26:11 20140512 1.029252 TARGET INT/WFC 
+   0.428  H 1058974 12:36:57.26 +26:07:37.8 NGC4565S R 15.11 21:24:51 20140512 1.030521 TARGET INT/WFC 
+   0.438  H 1058898 12:36:57.26 +26:07:37.8 NGC4565S R 90.01 23:20:21 20140511 1.020633 TARGET INT/WFC 
+   0.438  H 1058899 12:36:57.25 +26:07:37.7 NGC4565S R 90.0 23:22:38 20140511 1.022461 TARGET INT/WFC 
+   0.438  H 1058897 12:36:57.26 +26:07:37.6 NGC4565S R 90.08 23:18:02 20140511 1.018852 TARGET INT/WFC 
+   0.438  H 1058895 12:36:57.26 +26:07:37.8 NGC4565S Halpha 499.83 23:06:01 20140511 1.013067 TARGET INT/WFC 
+   0.438  H 1058893 12:36:57.26 +26:07:38.2 NGC4565S Halpha 499.88 22:44:15 20140511 1.003552 TARGET INT/WFC 
+   0.438  H 1058894 12:36:57.26 +26:07:37.5 NGC4565S Halpha 499.77 22:56:08 20140511 1.007837 TARGET INT/WFC 
+   0.438  H 1058892 12:36:57.26 +26:07:37.8 NGC4565S Halpha 499.85 22:30:48 20140511 1.001307 TARGET INT/WFC 
+   0.438  H 1058909 12:36:59.48 +26:07:07.7 NGC4565S R 90.02 00:36:15 20140511 1.133953 TARGET INT/WFC 
+   0.438  H 1058908 12:36:59.48 +26:07:07.7 NGC4565S R 90.02 00:33:57 20140511 1.128702 TARGET INT/WFC 
+   0.438  H 1058907 12:36:59.48 +26:07:07.6 NGC4565S R 90.04 00:31:40 20140511 1.123603 TARGET INT/WFC 
+   0.438  H 1058906 12:36:59.49 +26:07:07.8 NGC4565S Halpha 499.79 00:20:56 20140511 1.108183 TARGET INT/WFC 
+   0.438  H 1058905 12:36:59.48 +26:07:07.8 NGC4565S Halpha 499.82 00:11:48 20140511 1.090649 TARGET INT/WFC 
+   0.438  H 1058904 12:36:59.48 +26:07:07.7 NGC4565S Halpha 499.78 00:02:42 20140511 1.074995 TARGET INT/WFC 
+   0.438  H 1058903 12:36:59.48 +26:07:08.0 NGC4565S Halpha 499.75 23:53:34 20140511 1.06104 TARGET INT/WFC 
+   0.439  H 1058900 12:36:59.49 +26:07:07.8 NGC4565S R 90.05 23:35:16 20140511 1.034157 TARGET INT/WFC 
+   0.439  H 1058901 12:36:59.49 +26:07:07.7 NGC4565S R 90.039 23:37:33 20140511 1.036562 TARGET INT/WFC 
+   0.439  H 1058902 12:36:59.48 +26:07:07.7 NGC4565S R 90.08 23:39:50 20140511 1.039076 TARGET INT/WFC 
+within 0.45 deg: 28 nearest 0.40 deg
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 0 failed 0
+400 windows, frames 0 failed 0
+500 windows, frames 0 failed 0
+600 windows, frames 0 failed 0
+WHT ACAM windows 657 failed 0 [] cut 0 frames in the circles 0
+100 windows, frames 0 failed 0
+200 windows, frames 0 failed 0
+300 windows, frames 0 failed 0
+400 windows, frames 0 failed 0
+500 windows, frames 0 failed 0
+600 windows, frames 0 failed 0
+WHT PFIP windows 657 failed 0 [] cut 0 frames in the circles 0

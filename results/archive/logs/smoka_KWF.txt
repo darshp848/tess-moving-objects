@@ -1,0 +1,102 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/html4/loose.dtd">
+
+<html lang="en" dir="LTR">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- HTML header -->
+<head>
+ <title>SMOKA</title>
+ <meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
+ <meta http-equiv="Content-Script-Type" content="text/javascript">
+ <meta http-equiv="Content-Style-Type" content="text/css">
+
+ <link rev="made" href="mailto: data_center @ dbc.nao.ac.jp">
+</head>
+<!-- end HTML header -->
+
+<body bgcolor="#ffffff">
+<div class="body">
+
+<script language="javascript" src="/results.js"></script>
+
+
+<!-- get H1 string -->
+
+
+<pre>
+FRAMEID       DATE_OBS    DATA_TYPE  OBJECT               FILTER  RA2000        DEC2000       UT_START  EXPTIME  
+KWFC0011606X  2012-05-10  OBJECT     J123020.34+272352.0  I       12:31:41.078  +27:42:06.11  14:41:14    10.00
+KWFC0011607X  2012-05-10  OBJECT     J123020.34+272352.0  I       12:31:48.061  +27:52:26.64  14:42:10    10.00
+KWFC0011608X  2012-05-10  OBJECT     J124953.84+262706.9  I       12:51:07.478  +26:44:20.03  14:45:45    20.00
+KWFC0011609X  2012-05-10  OBJECT     J124953.84+262706.9  I       12:51:17.305  +26:45:37.98  14:46:51    20.00
+KWFC0013279X  2012-06-01  OBJECT     J123020.34+272352.0  I       12:31:53.373  +27:42:21.98  11:30:11    10.00
+KWFC0013280X  2012-06-01  OBJECT     J123020.34+272352.0  I       12:32:03.810  +27:44:13.29  11:31:07    10.00
+KWFC0013281X  2012-06-01  OBJECT     J123020.34+272352.0  I       12:32:14.983  +27:46:03.32  11:32:03    10.00
+
+</pre>
+
+
+
+
+<table>
+<tr class="search_form">
+<td>
+<form method="post" action="/fssearch" name="search_form">
+<input type="hidden" name="object" value="">
+<input type="hidden" name="resolver" value="NONE">
+<input type="hidden" name="ra" value="">
+<input type="hidden" name="dec" value="">
+<input type="hidden" name="radius" value="10.0">
+<input type="hidden" name="equinox" value="J2000">
+<input type="hidden" name="date_obs" value="2012-01-01..2012-12-31">
+<input type="hidden" name="exptime" value="">
+<input type="hidden" name="observer" value="">
+<input type="hidden" name="prop_id" value="">
+<input type="hidden" name="frameid" value="">
+<input type="hidden" name="exp_id" value="">
+<input type="hidden" name="dataset" value="">
+<input type="hidden" name="obs_mod" value="IMAG">
+<input type="hidden" name="data_typ" value="OBJECT">
+
+
+<input type="hidden" name="bandwidth_type" value="FILTER">
+<input type="hidden" name="band" value="">
+
+<input type="hidden" name="dispcol" value="FRAMEID">
+<input type="hidden" name="dispcol" value="DATE_OBS">
+<input type="hidden" name="dispcol" value="DATA_TYPE">
+<input type="hidden" name="dispcol" value="OBJECT">
+<input type="hidden" name="dispcol" value="FILTER">
+<input type="hidden" name="dispcol" value="RA2000">
+<input type="hidden" name="dispcol" value="DEC2000">
+<input type="hidden" name="dispcol" value="UT_START">
+<input type="hidden" name="dispcol" value="EXPTIME">
+<input type="hidden" name="orderby" value="FRAMEID">
+<input type="hidden" name="asc" value="true">
+<input type="hidden" name="asc" value="true">
+<input type="hidden" name="asc" value="true">
+
+</td>
+</tr>
+</table>
+

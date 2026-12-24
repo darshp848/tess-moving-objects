@@ -1,0 +1,9 @@
+circles along the path 98
+40 queries, different frames 306 failed 0
+80 queries, different frames 2886 failed 0
+frames {'INT': 3918} since 2000: 3845 failed queries 0
+   INT 0.477  H 451232 03:00:00.00 +33:59:59.9 Bias frame Unknown 0.003 14:26:06 20050522 1.146637 BIAS INT/WFC 
+   INT 0.477  H 451233 03:00:00.00 +34:00:00.0 Bias frame Unknown 0.006 14:28:16 20050522 1.151757 BIAS INT/WFC 
+   INT 0.477  H 451234 03:00:00.00 +34:00:00.0 Bias frame CLEAR 0.006 14:29:36 20050522 1.154958 BIAS INT/WFC 
+nearest [(0.48, ' H 451232 03:00:00.00 +33:59:59.9 Bias frame Unknown 0.003 14:26:06 20050522 1.146637 BIAS INT/WFC '), (0.48, ' H 451233 03:00:00.00 +34:00:00.0 Bias frame Unknown 0.006 14:28:16 20050522 1.151757 BIAS INT/WFC '), (0.48, ' H 451234 03:00:00.00 +34:00:00.0 Bias frame CLEAR 0.006 14:29:36 20050522 1.154958 BIAS INT/WFC ')]
+done

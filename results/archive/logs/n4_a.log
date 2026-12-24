@@ -1,0 +1,49 @@
+rings.v3.skycell.2097.039.wrp.z.55452_62877.fits masked at the place
+rings.v3.skycell.2096.031.wrp.r.55500_58986.fits masked at the place
+rings.v3.skycell.2096.031.wrp.r.55500_60161.fits masked at the place
+2096.031.wrp.r.55500_58865 r fwhm 1.20" sd 9.8 stars 76 rms 0.020 0.016 tie 0.004 0.004 shift 0.14 0.18 zp 28.35 +- 0.04 (72) S/N expected 3.4
+2096.031.wrp.r.55500_60039 r fwhm 0.98" sd 9.8 stars 77 rms 0.019 0.017 tie 0.004 0.004 shift 0.15 0.17 zp 28.30 +- 0.03 (73) S/N expected 3.9
+55500 {'night': '55500', 'n_images': 2, 'n_used': 2, 'jd_mid': 2455501.096, 'utc_mid': '2010-10-31T14:18:14.994', 'filt': 'r', 'expected': 4.414, 'noise_scale': 1.167, 'noise_zero': -0.111, 'fwhm': 1.082, 'sn': 91.214, 'at_place': 32.508, 'dE': 1.539, 'dN': -0.1, 'chi2': 0.504, 'rel_flux': 20.642, 'width_ratio': 1.331, 'fitE': 1.36, 'fitN': -0.123, 'control_n': 50, 'control_sn5': 1, 'control_pass': np.int64(0), 'control_max': 12.383, 'inj': [0.007, 0.007, 1.32, 90.155, 200.0]} per image [49.2, 77.9]
+rings.v3.skycell.2096.032.wrp.i.55516_47059.fits masked at the place
+rings.v3.skycell.2096.032.wrp.i.55516_48313.fits masked at the place
+2097.045.wrp.z.55791_61325 z fwhm 1.08" sd 12.5 stars 98 rms 0.020 0.021 tie 0.005 0.005 shift 0.10 0.14 zp 27.65 +- 0.03 (98) S/N expected 2.1
+2097.045.wrp.z.55791_62413 z fwhm 0.90" sd 12.8 stars 97 rms 0.016 0.017 tie 0.005 0.005 shift 0.10 0.14 zp 27.61 +- 0.04 (97) S/N expected 2.4
+55791 {'night': '55791', 'n_images': 2, 'n_used': 2, 'jd_mid': 2455792.12, 'utc_mid': '2011-08-18T14:52:41.703', 'filt': 'z', 'expected': 2.72, 'noise_scale': 1.167, 'noise_zero': -0.071, 'fwhm': 0.986, 'sn': 3.561, 'at_place': 3.43, 'dE': 0.168, 'dN': -0.113, 'chi2': 0.019, 'rel_flux': 1.287, 'width_ratio': 0.493, 'fitE': 0.253, 'fitN': -0.089, 'control_n': 50, 'control_sn5': 1, 'control_pass': np.int64(1), 'control_max': 11.582} per image [1.3, 3.5]
+rings.v3.skycell.2097.046.wrp.i.55853_61338.fits masked at the place
+rings.v3.skycell.2097.046.wrp.i.55853_62536.fits masked at the place
+rings.v3.skycell.2097.046.wrp.g.55859_60103.fits masked at the place
+rings.v3.skycell.2097.046.wrp.g.55859_61310.fits masked at the place
+rings.v3.skycell.2096.031.wrp.z.55955_22985.fits masked at the place
+rings.v3.skycell.2096.031.wrp.z.55955_24086.fits masked at the place
+2096.031.wrp.z.55955_29227 z fwhm 1.04" sd 11.2 stars 102 rms 0.018 0.019 tie 0.004 0.004 shift 0.17 0.15 zp 27.59 +- 0.04 (100) S/N expected 2.4
+2096.031.wrp.z.55955_30296 z fwhm 1.00" sd 11.1 stars 101 rms 0.013 0.012 tie 0.004 0.004 shift 0.17 0.15 zp 27.58 +- 0.04 (99) S/N expected 2.5
+55955 {'night': '55955', 'n_images': 2, 'n_used': 2, 'jd_mid': 2455955.798, 'utc_mid': '2012-01-29T07:09:41.052', 'filt': 'z', 'expected': 2.874, 'noise_scale': 1.208, 'noise_zero': -0.061, 'fwhm': 1.018, 'sn': 2.992, 'at_place': 2.807, 'dE': 0.219, 'dN': 0.054, 'chi2': 0.018, 'rel_flux': 1.023, 'width_ratio': 0.919, 'fitE': 0.249, 'fitN': 0.098, 'control_n': 50, 'control_sn5': 4, 'control_pass': np.int64(3), 'control_max': 261.172} per image [1.6, 2.5]
+2097.053.wrp.g.56243_39361 g fwhm 1.75" sd 7.1 stars 47 rms 0.049 0.068 tie 0.006 0.008 shift 0.21 0.18 zp 28.29 +- 0.06 (33) S/N expected 1.8
+2097.053.wrp.g.56243_40726 g fwhm 1.96" sd 7.1 stars 46 rms 0.068 0.112 tie 0.008 0.012 shift 0.21 0.17 zp 28.28 +- 0.05 (34) S/N expected 1.6
+56243 {'night': '56243', 'n_images': 2, 'n_used': 2, 'jd_mid': 2456243.9, 'utc_mid': '2012-11-12T09:36:23.032', 'filt': 'g', 'expected': 1.784, 'noise_scale': 1.329, 'noise_zero': -0.094, 'fwhm': 1.844, 'sn': 2.094, 'at_place': 1.413, 'dE': -0.321, 'dN': -1.316, 'chi2': 4.607, 'rel_flux': 1.134, 'width_ratio': 0.94, 'fitE': -0.435, 'fitN': -1.408, 'control_n': 50, 'control_sn5': 1, 'control_pass': np.int64(1), 'control_max': 10.303} per image [1.8, 1.0]
+rings.v3.skycell.2097.055.wrp.i.56291_39043.fits masked at the place
+rings.v3.skycell.2097.055.wrp.i.56291_40425.fits masked at the place
+rings.v3.skycell.2097.045.wrp.g.56293_26183.fits place off the cut
+missing /tmp/claude-0/s/710951617327/scratchpad/w4/rings.v3.skycell.2097.045.wrp.g.56293_27402.cut.fits
+rings.v3.skycell.2097.045.wrp.r.56293_28803.fits place off the cut
+rings.v3.skycell.2097.045.wrp.r.56293_29991.fits place off the cut
+2097.055.wrp.g.56293_26183 g fwhm 1.33" sd 7.3 stars 87 rms 0.033 0.044 tie 0.004 0.004 shift 0.17 0.21 zp 28.13 +- 0.07 (64) S/N expected 1.9
+2097.055.wrp.g.56293_27402 g fwhm 1.63" sd 7.5 stars 79 rms 0.051 0.043 tie 0.005 0.004 shift 0.16 0.20 zp 28.19 +- 0.06 (65) S/N expected 1.6
+2097.055.wrp.r.56293_28803 r fwhm 1.27" sd 8.7 stars 98 rms 0.021 0.029 tie 0.003 0.003 shift 0.17 0.20 zp 28.18 +- 0.06 (92) S/N expected 3.1
+2097.055.wrp.r.56293_29991 r fwhm 1.05" sd 9.4 stars 98 rms 0.014 0.016 tie 0.003 0.003 shift 0.17 0.19 zp 28.35 +- 0.03 (94) S/N expected 4.1
+56293 {'night': '56293', 'n_images': 4, 'n_used': 4, 'jd_mid': 2456293.791, 'utc_mid': '2013-01-01T06:58:26.783', 'filt': 'gr', 'expected': 4.675, 'noise_scale': 1.22, 'noise_zero': -0.194, 'fwhm': 1.205, 'sn': 5.485, 'at_place': 5.485, 'dE': 0.074, 'dN': -0.017, 'chi2': 0.0, 'rel_flux': 1.139, 'width_ratio': 0.665, 'fitE': 0.05, 'fitN': 0.011, 'control_n': 50, 'control_sn5': 5, 'control_pass': np.int64(5), 'control_max': 1328.599, 'inj': [0.116, 0.14, 0.856, 5.447, 200.0]} per image [2.2, 0.2, 1.6, 5.2]
+2098.067.wrp.r.56582_51528 r fwhm 1.10" sd 17.8 stars 106 rms 0.026 0.020 tie 0.004 0.004 shift 0.04 0.22 zp 28.30 +- 0.05 (105) S/N expected 2.0
+2098.067.wrp.r.56582_52778 r fwhm 1.10" sd 17.6 stars 105 rms 0.029 0.024 tie 0.005 0.005 shift 0.04 0.23 zp 28.29 +- 0.04 (104) S/N expected 2.0
+56582 {'night': '56582', 'n_images': 2, 'n_used': 2, 'jd_mid': 2456583.022, 'utc_mid': '2013-10-17T12:31:54.384', 'filt': 'r', 'expected': 2.481, 'noise_scale': 1.113, 'noise_zero': 0.024, 'fwhm': 1.102, 'sn': 3.309, 'at_place': 1.945, 'dE': 0.692, 'dN': 0.816, 'chi2': 1.717, 'rel_flux': 1.343, 'width_ratio': 0.471, 'fitE': 0.742, 'fitN': 0.708, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 3.579} per image [2.1, 2.6]
+rings.v3.skycell.2098.069.wrp.g.56623_32159.fits masked at the place
+rings.v3.skycell.2098.069.wrp.g.56623_33377.fits masked at the place
+rings.v3.skycell.2098.069.wrp.i.56633_29200.fits masked at the place
+rings.v3.skycell.2098.069.wrp.i.56633_30465.fits masked at the place
+rings.v3.skycell.2098.069.wrp.r.56633_32875.fits masked at the place
+2097.051.wrp.r.56663_24910 r fwhm 1.47" sd 10.6 stars 99 rms 0.027 0.037 tie 0.004 0.004 shift 0.24 0.11 zp 28.34 +- 0.05 (96) S/N expected 2.6
+2097.051.wrp.r.56663_25826 r fwhm 1.43" sd 10.6 stars 101 rms 0.041 0.039 tie 0.004 0.004 shift 0.26 0.10 zp 28.32 +- 0.05 (98) S/N expected 2.6
+56663 {'night': '56663', 'n_images': 2, 'n_used': 2, 'jd_mid': 2456663.754, 'utc_mid': '2014-01-06T06:06:16.808', 'filt': 'r', 'expected': 2.747, 'noise_scale': 1.326, 'noise_zero': -0.202, 'fwhm': 1.449, 'sn': 3.305, 'at_place': 2.934, 'dE': 0.318, 'dN': 0.628, 'chi2': 1.91, 'rel_flux': 1.148, 'width_ratio': 0.876, 'fitE': 0.354, 'fitN': 0.631, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 3.422} per image [2.7, 1.7]
+rings.v3.skycell.2098.075.wrp.i.56994_42630.fits masked at the place
+2098.075.wrp.i.56994_39157 i fwhm 1.14" sd 16.4 stars 179 rms 0.016 0.018 tie 0.003 0.003 shift 0.23 0.14 zp 28.37 +- 0.03 (174) S/N expected 2.8
+2098.075.wrp.i.56994_40319 i fwhm 0.96" sd 16.5 stars 177 rms 0.013 0.013 tie 0.003 0.003 shift 0.23 0.14 zp 28.38 +- 0.03 (172) S/N expected 3.3
+56994 {'night': '56994', 'n_images': 2, 'n_used': 2, 'jd_mid': 2456994.901, 'utc_mid': '2014-12-03T09:36:58.119', 'filt': 'i', 'expected': 3.203, 'noise_scale': 1.225, 'noise_zero': -0.132, 'fwhm': 1.015, 'sn': 4.261, 'at_place': 3.878, 'dE': -0.045, 'dN': -0.474, 'chi2': 1.095, 'rel_flux': 1.195, 'width_ratio': 1.333, 'fitE': -0.054, 'fitN': -0.383, 'control_n': 50, 'control_sn5': 3, 'control_pass': np.int64(0), 'control_max': 50.01, 'inj': [0.144, 0.147, 1.007, 4.361, 200.0]} per image [3.1, 2.8]

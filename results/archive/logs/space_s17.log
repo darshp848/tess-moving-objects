@@ -1,0 +1,3 @@
+HST queries 54 failed 0 [] in the box 6162 within 6.0 ': 0 []
+Spitzer states 600 distance from the Earth 2019: 1.77 au
+Spitzer queries 300 failed 10 ['ERR ConnectionError'] in the box 1758 within 12.0 ': 0 []

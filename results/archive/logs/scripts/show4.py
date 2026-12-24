@@ -1,0 +1,3 @@
+import json,sys
+S='/tmp/claude-0/s/710951617327/scratchpad/'; R=sorted(sum([json.load(open(S+f'n4_{k}.json')) for k in 'ab'],[]),key=lambda r:int(r['night'])); json.dump(R,open('/home/user/tess-moving-objects/results/archive/p4_ps1_nights.json','w'),indent=0,default=float)
+for r in R: print(r['night'],r.get('utc_mid','')[:16],r.get('filt'),r.get('n_used'),*( ['exp %.1f SN %.1f at %.1f dE %+.2f dN %+.2f chi2 %.1f w %.2f flux %.2f ctl %d max %.1f'%(r['expected'],r['sn'],r['at_place'],r['dE'],r['dN'],r['chi2'],r['width_ratio'],r['rel_flux'],r['control_pass'],r['control_max'])] if 'sn' in r else [str(r.get('result'))[:80],r.get('expected')]))

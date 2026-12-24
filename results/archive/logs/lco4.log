@@ -1,0 +1,74 @@
+6164 stars to mask
+elp1m006-fa07-20220101-0107-e91 fwhm 4.30 zp 26.54 stars 196 S/N 0.27 masked 0.20 place masked False header off 0.2 -0.6 px
+elp1m006-fa07-20220101-0108-e91 fwhm 3.99 zp 26.56 stars 196 S/N 0.29 masked 0.19 place masked False header off 0.2 -0.6 px
+elp1m006-fa07-20220101-0109-e91 fwhm 3.86 zp 26.57 stars 206 S/N 0.31 masked 0.18 place masked False header off -0.1 -0.3 px
+elp1m006-fa07-20220101-0110-e91 fwhm 3.97 zp 26.57 stars 201 S/N 0.30 masked 0.19 place masked False header off 0.1 -0.7 px
+elp1m006-fa07-20220101-0111-e91 fwhm 4.17 zp 26.55 stars 193 S/N 0.28 masked 0.20 place masked False header off 0.3 -0.4 px
+elp1m008-fa05-20211229-0222-e91 fwhm 2.13 zp 26.43 stars 129 S/N 0.44 masked 0.09 place masked False header off 0.6 0.3 px
+elp1m008-fa05-20211229-0223-e91 fwhm 2.09 zp 26.41 stars 125 S/N 0.44 masked 0.09 place masked False header off -0.2 0.4 px
+elp1m008-fa05-20211229-0224-e91 fwhm 2.16 zp 26.42 stars 123 S/N 0.43 masked 0.09 place masked False header off 0.6 0.5 px
+elp1m008-fa05-20211229-0225-e91 fwhm 2.39 zp 26.44 stars 120 S/N 0.40 masked 0.10 place masked False header off 0.6 0.2 px
+elp1m008-fa05-20211229-0226-e91 fwhm 2.72 zp 26.54 stars 114 S/N 0.38 masked 0.12 place masked False header off 1.2 0.1 px
+elp1m008-fa05-20211230-0134-e91 fwhm 2.42 zp 22.39 stars 9 S/N 0.01 masked 0.01 place masked False header off -0.8 1.2 px
+elp1m008-fa05-20211230-0135-e91 fwhm 2.28 zp 22.35 stars 10 S/N 0.01 masked 0.01 place masked False header off -0.7 1.0 px
+elp1m008-fa05-20211230-0136-e91 fwhm 2.40 zp 22.81 stars 15 S/N 0.02 masked 0.02 place masked False header off -0.8 1.1 px
+elp1m008-fa05-20211230-0137-e91 fwhm 2.10 zp 24.85 stars 71 S/N 0.12 masked 0.05 place masked False header off -0.2 0.6 px
+elp1m008-fa05-20211230-0138-e91 fwhm 2.21 zp 25.69 stars 114 S/N 0.25 masked 0.08 place masked False header off -0.6 0.9 px
+elp1m008-fa05-20220101-0099-e91 fwhm 3.37 zp 26.50 stars 232 S/N 0.35 masked 0.16 place masked False header off -1.1 0.4 px
+elp1m008-fa05-20220101-0100-e91 fwhm 3.73 zp 26.49 stars 206 S/N 0.31 masked 0.18 place masked False header off -0.1 -0.1 px
+elp1m008-fa05-20220101-0101-e91 fwhm 4.12 zp 26.45 stars 189 S/N 0.27 masked 0.19 place masked False header off 0.2 0.3 px
+elp1m008-fa05-20220101-0102-e91 fwhm 3.62 zp 26.49 stars 214 S/N 0.32 masked 0.17 place masked False header off -0.1 0.7 px
+elp1m008-fa05-20220101-0103-e91 fwhm 3.86 zp 26.48 stars 202 S/N 0.29 masked 0.18 place masked False header off -0.1 0.7 px
+elp1m008-fa05-20220102-0186-e91 fwhm 3.13 zp 27.69 stars 344 S/N 0.65 masked 0.18 place masked False header off 0.4 1.7 px
+elp1m008-fa05-20220102-0187-e91 fwhm 2.94 zp 27.65 stars 337 S/N 0.65 masked 0.17 place masked False header off 0.3 1.9 px
+elp1m008-fa05-20220102-0188-e91 fwhm 3.27 zp 27.74 stars 344 S/N 0.63 masked 0.19 place masked False header off 0.5 1.5 px
+elp1m008-fa05-20220103-0219-e91 fwhm 2.34 zp 27.70 stars 382 S/N 0.86 masked 0.13 place masked True header off -0.0 -0.3 px
+elp1m008-fa05-20220103-0220-e91 fwhm 2.25 zp 27.71 stars 395 S/N 0.91 masked 0.12 place masked True header off 0.0 -0.4 px
+elp1m008-fa05-20220103-0221-e91 fwhm 2.29 zp 27.71 stars 387 S/N 0.89 masked 0.12 place masked True header off -0.1 -0.5 px
+tfn1m001-fa11-20220101-0119-e91 fwhm 1.82 zp 26.80 stars 309 S/N 0.78 masked 0.09 place masked False header off -0.3 0.1 px
+tfn1m001-fa11-20220101-0120-e91 fwhm 1.70 zp 26.80 stars 325 S/N 0.83 masked 0.08 place masked False header off -0.3 -0.1 px
+tfn1m001-fa11-20220101-0121-e91 fwhm 1.51 zp 26.77 stars 333 S/N 0.91 masked 0.07 place masked False header off -0.1 -0.2 px
+tfn1m001-fa11-20220101-0122-e91 fwhm 1.58 zp 26.79 stars 327 S/N 0.89 masked 0.07 place masked False header off -0.3 0.0 px
+tfn1m001-fa11-20220101-0123-e91 fwhm 1.81 zp 26.85 stars 312 S/N 0.82 masked 0.09 place masked False header off -0.4 -0.1 px
+tfn1m001-fa11-20220102-0094-e91 fwhm 1.48 zp 27.96 stars 260 S/N 1.93 masked 0.09 place masked False header off -16.4 -105.6 px
+tfn1m001-fa11-20220102-0095-e91 fwhm 1.35 zp 27.97 stars 252 S/N 2.16 masked 0.08 place masked False header off -15.8 -105.9 px
+tfn1m001-fa11-20220102-0096-e91 fwhm 1.55 zp 27.97 stars 305 S/N 1.88 masked 0.09 place masked False header off -15.7 -105.5 px
+tfn1m001-fa11-20220103-0078-e91 fwhm 2.04 zp 28.06 stars 357 S/N 1.44 masked 0.13 place masked False header off -17.5 -60.9 px
+tfn1m001-fa11-20220103-0079-e91 fwhm 2.23 zp 28.11 stars 329 S/N 1.38 masked 0.15 place masked False header off -17.1 -62.3 px
+tfn1m001-fa11-20220103-0080-e91 fwhm 2.45 zp 28.13 stars 439 S/N 1.27 masked 0.16 place masked False header off 0.0 -0.3 px
+tfn1m001-fa11-20220104-0120-e91 fwhm 1.35 zp 28.01 stars 263 S/N 2.38 masked 0.07 place masked False header off -21.4 -60.0 px
+tfn1m001-fa11-20220104-0121-e91 fwhm 1.41 zp 28.01 stars 268 S/N 2.30 masked 0.08 place masked False header off -21.5 -60.2 px
+tfn1m001-fa11-20220104-0122-e91 fwhm 1.54 zp 28.04 stars 310 S/N 2.15 masked 0.09 place masked False header off -21.8 -60.2 px
+tfn1m001-fa11-20220105-0060-e91 fwhm 2.45 zp 28.02 stars 465 S/N 1.21 masked 0.12 place masked False header off -0.1 -0.3 px
+tfn1m001-fa11-20220105-0061-e91 fwhm 2.37 zp 28.00 stars 460 S/N 1.23 masked 0.12 place masked False header off -0.1 -0.0 px
+tfn1m001-fa11-20220105-0062-e91 fwhm 2.35 zp 27.99 stars 476 S/N 1.23 masked 0.11 place masked False header off -0.2 -0.1 px
+tfn1m014-fa20-20211229-0181-e91 fwhm 1.72 zp 26.82 stars 141 S/N 0.91 masked 0.09 place masked False header off -0.2 0.1 px
+tfn1m014-fa20-20211229-0182-e91 fwhm 1.99 zp 26.82 stars 131 S/N 0.77 masked 0.10 place masked False header off -0.1 0.1 px
+tfn1m014-fa20-20211229-0183-e91 fwhm 1.81 zp 26.81 stars 135 S/N 0.85 masked 0.09 place masked False header off -0.2 -0.1 px
+tfn1m014-fa20-20211229-0184-e91 fwhm 1.95 zp 26.80 stars 130 S/N 0.78 masked 0.10 place masked False header off -0.1 0.3 px
+tfn1m014-fa20-20211229-0185-e91 fwhm 2.03 zp 26.79 stars 127 S/N 0.74 masked 0.10 place masked False header off -0.1 -0.1 px
+tfn1m014-fa20-20211230-0093-e91 fwhm 2.01 zp 26.81 stars 165 S/N 0.55 masked 0.09 place masked False header off 0.6 0.2 px
+tfn1m014-fa20-20211230-0094-e91 fwhm 2.00 zp 26.80 stars 161 S/N 0.55 masked 0.09 place masked False header off 0.9 0.2 px
+tfn1m014-fa20-20211230-0095-e91 fwhm 2.00 zp 26.81 stars 168 S/N 0.56 masked 0.09 place masked False header off 0.6 0.3 px
+tfn1m014-fa20-20211230-0096-e91 fwhm 1.99 zp 26.82 stars 162 S/N 0.56 masked 0.09 place masked False header off 0.1 0.3 px
+tfn1m014-fa20-20211230-0097-e91 fwhm 1.99 zp 26.82 stars 163 S/N 0.56 masked 0.09 place masked False header off 1.3 -0.1 px
+tfn1m014-fa20-20211231-0243-e91 fwhm 2.25 zp 26.65 stars 218 S/N 0.56 masked 0.11 place masked False header off 0.8 0.4 px
+tfn1m014-fa20-20211231-0244-e91 fwhm 2.17 zp 26.58 stars 209 S/N 0.54 masked 0.10 place masked False header off 1.3 0.5 px
+tfn1m014-fa20-20211231-0245-e91 fwhm 2.91 zp 26.73 stars 193 S/N 0.46 masked 0.15 place masked False header off 0.1 0.8 px
+tfn1m014-fa20-20211231-0246-e91 fwhm 1.54 zp 26.54 stars 242 S/N 0.74 masked 0.07 place masked False header off 0.0 1.0 px
+tfn1m014-fa20-20211231-0247-e91 fwhm 1.73 zp 26.71 stars 247 S/N 0.78 masked 0.08 place masked False header off -0.2 0.3 px
+{'name': '2021-12-29 23:31 Z31', 'frames': 5, 'used': 5, 'jd_mid': 2459578.48, 'expected': 1.25, 'noise_scale': 1.37, 'at_place': 3.1, 'fwhm': 1.87, 'sn': 3.45, 'dE': 0.65, 'dN': 0.35, 'width': 1.73, 'rel_flux': 2.37, 'controls': 200, 'control_max': 5.62, 'control_as_high': 2, 'control_ge5': 1}
+{'name': '2021-12-30 09:31 V37', 'frames': 5, 'used': 5, 'jd_mid': 2459578.9, 'expected': 0.62, 'noise_scale': 1.51, 'at_place': 1.37, 'fwhm': 2.28, 'controls': 200, 'control_max': 2.67, 'control_as_high': 0, 'control_ge5': 0}
+{'name': '2021-12-30 20:00 Z31', 'frames': 5, 'used': 5, 'jd_mid': 2459579.34, 'expected': 0.92, 'noise_scale': 1.35, 'at_place': 1.58, 'fwhm': 2.0, 'sn': 1.68, 'dE': -0.87, 'dN': 0.04, 'width': 1.97, 'rel_flux': 1.13, 'controls': 200, 'control_max': 2.09, 'control_as_high': 6, 'control_ge5': 0}
+{'name': '2021-12-31 05:34 V37', 'frames': 2, 'used': 2, 'jd_mid': 2459579.73, 'expected': 0.28, 'noise_scale': 1.0, 'at_place': 2.23, 'fwhm': 2.19, 'sn': 2.35, 'dE': 0.19, 'dN': -0.45, 'width': 0.4, 'rel_flux': 7.07, 'controls': 200, 'control_max': 3.04, 'control_as_high': 3, 'control_ge5': 0}
+{'name': '2022-01-01 01:31 Z31', 'frames': 5, 'used': 5, 'jd_mid': 2459580.57, 'expected': 1.08, 'noise_scale': 1.31, 'at_place': 3.01, 'fwhm': 2.0, 'controls': 200, 'control_max': 52.44, 'control_as_high': 0, 'control_ge5': 1}
+{'name': '2022-01-01 21:48 Z24', 'frames': 5, 'used': 5, 'jd_mid': 2459581.41, 'expected': 1.67, 'noise_scale': 1.13, 'at_place': 2.81, 'fwhm': 1.67, 'sn': 2.95, 'dE': 0.35, 'dN': -0.15, 'width': 0.6, 'rel_flux': 1.44, 'controls': 200, 'control_max': 3.62, 'control_as_high': 1, 'control_ge5': 0}
+{'name': '2022-01-02 07:34 V37', 'frames': 5, 'used': 5, 'jd_mid': 2459581.82, 'expected': 0.37, 'noise_scale': 1.6, 'at_place': -1.65, 'fwhm': 3.67, 'controls': 200, 'control_max': 5.66, 'control_as_high': 0, 'control_ge5': 1}
+{'name': '2022-01-02 07:42 V39', 'frames': 5, 'used': 5, 'jd_mid': 2459581.82, 'expected': 0.3, 'noise_scale': 1.82, 'at_place': -0.12, 'fwhm': 4.03, 'controls': 200, 'control_max': 2.42, 'control_as_high': 0, 'control_ge5': 0}
+{'name': '2022-01-02 21:13 Z24', 'frames': 3, 'used': 3, 'jd_mid': 2459582.39, 'expected': 3.12, 'noise_scale': 1.11, 'at_place': 3.35, 'fwhm': 1.45, 'sn': 3.48, 'dE': 0.02, 'dN': 0.25, 'width': 1.55, 'rel_flux': 0.92, 'controls': 200, 'control_max': 3.93, 'control_as_high': 1, 'control_ge5': 0}
+{'name': '2022-01-03 09:01 V37', 'frames': 3, 'used': 3, 'jd_mid': 2459582.88, 'expected': 0.71, 'noise_scale': 1.57, 'at_place': 12.93, 'fwhm': 3.11, 'controls': 200, 'control_max': 2.95, 'control_as_high': 0, 'control_ge5': 0}
+{'name': '2022-01-03 21:01 Z24', 'frames': 3, 'used': 3, 'jd_mid': 2459583.38, 'expected': 1.88, 'noise_scale': 1.26, 'at_place': 1.79, 'fwhm': 2.23, 'controls': 200, 'control_max': 2.28, 'control_as_high': 0, 'control_ge5': 0}
+{'name': '2022-01-04 09:01 V37', 'frames': 3, 'used': 0}
+{'name': '2022-01-04 21:48 Z24', 'frames': 3, 'used': 3, 'jd_mid': 2459584.41, 'expected': 3.42, 'noise_scale': 1.15, 'at_place': 2.78, 'fwhm': 1.43, 'sn': 3.07, 'dE': 0.14, 'dN': -0.35, 'width': 0.66, 'rel_flux': 0.71, 'controls': 200, 'control_max': 13.97, 'control_as_high': 3, 'control_ge5': 1}
+{'name': '2022-01-05 21:05 Z24', 'frames': 3, 'used': 3, 'jd_mid': 2459585.38, 'expected': 1.36, 'noise_scale': 1.56, 'at_place': 0.68, 'fwhm': 2.39, 'controls': 200, 'control_max': 2.91, 'control_as_high': 0, 'control_ge5': 0}
+{'name': 'all', 'frames': 55, 'used': 52, 'jd_mid': 2459582.87, 'expected': 5.16, 'noise_scale': 1.38, 'at_place': 7.83, 'fwhm': 1.84, 'sn': 7.9, 'dE': -0.02, 'dN': 0.18, 'width': 1.15, 'rel_flux': 1.14, 'controls': 200, 'control_max': 5.98, 'control_as_high': 0, 'control_ge5': 1, 'inj': [0.14035549987206772, 0.1470684777322447, 0.9607905173073567, 5.184337827533595, 200]}

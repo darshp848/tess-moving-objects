@@ -1,0 +1,14 @@
+{'image': 'c4d_200215_072256', 'filt': 'i', 'sn': 0.27, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_210222_073349', 'filt': 'i', 'sn': 1.03, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_180207_083619', 'filt': 'z', 'sn': 0.84, 'expected': np.float64(11.5), 'm5': 22.4}
+{'image': 'c4d_170316_061635', 'filt': 'z', 'sn': 1.39, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_160608_232552', 'filt': 'z', 'sn': 1.12, 'expected': np.float64(8.5), 'm5': 22.08}
+{'image': 'c4d_180208_081222', 'filt': 'z', 'sn': 0.09, 'expected': np.float64(11.2), 'm5': 22.37}
+{'image': 'c4d_180517_004318', 'filt': 'r', 'sn': 2.24, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_160116_085026', 'filt': 'z', 'sn': -0.34, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_180223_072650', 'filt': 'r', 'sn': 1.06, 'expected': np.float64(17.7), 'm5': 23.77}
+{'image': 'c4d_210221_074228', 'filt': 'i', 'sn': 2.25, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_170422_025302', 'filt': 'r', 'sn': 2.67, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_170330_041028', 'filt': 'r', 'sn': 0.95, 'expected': np.float64(nan), 'm5': nan}
+{'image': 'c4d_180218_072734', 'filt': 'r', 'sn': 2.25, 'expected': np.float64(15.7), 'm5': 23.64}
+tractor JSONDecodeError('Expecting value: line 3 column 1 (char 2)')

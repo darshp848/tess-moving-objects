@@ -1,0 +1,14 @@
+13:57:51 2004-12-15 200 {"flag":-1,"ticket":188546618001389502,"status":200,"message":"SkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 1
+13:58:03 2010-02-21 2 [('2004 AX6', 'MB>Outer', 20.4, 427.997), ('2004 XZ133', 'MB>Middle', 20.6, 793.632)] ['Num', 'Name', 'RA (hms)', 'DEC (dms)', 'Class', 'VMag (mag)', 'Err (arcsec)', 'd (arcsec)', 'dRA (arcsec/h)', 'dDEC (arcsec/h)', 'dg (ua)', 'dh (ua)']
+13:58:18 2011-03-25 ConnectionError
+13:58:24 2012-03-14 2 [('2014 TT88', 'MB>Middle', 20, 296.023), ('2022 XR9', 'MB>Outer', 21.6, 529.692)] ['Name', 'RA (hms)', 'DEC (dms)', 'Class', 'VMag (mag)', 'Err (arcsec)', 'd (arcsec)', 'dRA (arcsec/h)', 'dDEC (arcsec/h)', 'dg (ua)', 'dh (ua)', 'ssodnet']
+13:58:30 2012-04-01 1 [('2017 JC5', 'MB>Middle', 21.3, 926.036)] ['Name', 'RA (hms)', 'DEC (dms)', 'Class', 'VMag (mag)', 'Err (arcsec)', 'd (arcsec)', 'dRA (arcsec/h)', 'dDEC (arcsec/h)', 'dg (ua)', 'dh (ua)', 'ssodnet']
+13:58:46 2014-05-05 ConnectionError
+13:59:02 2016-04-07 ConnectionError
+13:59:08 2020-06-12 3 [('2001 EC28', 'Hungaria', 22.1, 659.641), ('2005 PE4', 'MB>Outer', 22.2, 688.095), ('2009 DN40', 'Hungaria', 21.8, 897.732)] ['Name', 'RA (hms)', 'DEC (dms)', 'Class', 'VMag (mag)', 'Err (arcsec)', 'd (arcsec)', 'dRA (arcsec/h)', 'dDEC (arcsec/h)', 'dg (ua)', 'dh (ua)', 'ssodnet']
+13:59:32 2004-12-15 200 {"flag":-1,"ticket":188546628687940802,"status":200,"message":"SkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 1
+13:59:37 2011-03-25 1 [('2007 MV1', 'MB>Middle', 20.6, 474.847)] 
+13:59:43 2014-05-05 3 [('2015 MY43', 'MB>Outer', 22.2, 194.355), ('2010 XQ78', 'Trojan', 20.6, 229.88), ('2020 GJ13', 'MB>Outer', 21.9, 1060.529)] 
+14:00:09 2016-04-07 2 [('2005 GB180', 'MB>Outer', 19.9, 939.832), ('2015 AQ208', 'MB>Outer', 20.8, 946.252)] 
+14:00:45 2004-12-15 ConnectionError
+14:01:11 2004-12-15 4 [('2022 UZ169', 'Hungaria', 23.3, 640.799), ('2014 WF512', 'Hungaria', 23.1, 741.242), ('2008 JL43', 'Hungaria', 22.5, 878.244), ('2000 HZ35', 'MB>Outer', 20.5, 927.508)] 

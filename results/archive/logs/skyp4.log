@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/tools/archive/skybot.py", line 20, in <module>
+    f = r.get('found'); print(r['image'], r.get('error', ''), f if isinstance(f, str) else [(v.get('Name'), v.get('Mv') or v.get('VMag (mag)'), v.get('d') or v.get('d (arcsec)')) for v in f][:4])
+                                                                                                                                                                                            ^
+TypeError: 'NoneType' object is not iterable

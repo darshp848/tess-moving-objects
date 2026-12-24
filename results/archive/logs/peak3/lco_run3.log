@@ -1,0 +1,38 @@
+fringe frame from 21 images; amplitudes [2.3 1.1 1.9 2.1 4.5 3.7 6.2 2.1 1.9 6.5 6.4 2.8 3.2 3.7 6.8 2.3 1.5 2.4
+ 1.  2.4 2.1]
+fringe frame from 21 images; amplitudes [2.1 1.  1.8 1.9 3.6 3.4 6.  2.  1.7 4.9 4.4 2.7 3.  3.5 6.6 2.1 1.3 2.2
+ 0.9 2.2 1.7]
+fringe frame from 21 images; amplitudes [2.  0.9 1.7 1.9 3.3 3.3 5.9 1.9 1.5 3.9 3.3 2.6 3.  3.4 6.5 2.1 1.3 2.2
+ 0.8 2.2 1.6]
+fringe frame from 21 images; amplitudes [2.  0.9 1.7 1.8 3.  3.2 5.7 1.9 1.4 3.1 2.6 2.6 2.9 3.4 6.3 2.  1.2 2.1
+ 0.8 2.1 1.5]
+fringe frame from 21 images; amplitudes [1.8 0.8 1.5 1.6 2.7 3.  5.2 1.7 1.3 2.6 2.1 2.3 2.7 3.1 5.6 1.8 1.1 1.9
+ 0.7 1.9 1.3]
+fringe frame from 21 images; amplitudes [1.4 0.6 1.2 1.3 2.2 2.4 4.1 1.3 1.  1.9 1.6 1.8 2.1 2.4 4.3 1.5 0.9 1.5
+ 0.6 1.5 1.1]
+fringe amplitude (counts rms): [3.7 3.7 3.7 3.7 3.7 3.6 3.7 3.6 3.9 3.9 3.8 3.9 3.8 3.7 3.7 3.7 3.7 3.6
+ 3.6 3.5 3.6 3.6 3.5 3.5 3.5 3.5 3.4 3.5 3.4 3.3 3.2]
+stripe tilt 0.00, rms 1.27 counts
+2020-06-12 LCO {'night': '2020-06-12 LCO', 'n_images': 31, 'n_used': 31, 'jd_mid': 2459012.8885962428, 'utc_mid': '2020-06-12T09:19:34.715', 'images': ['coj1m011-fa12-20200612-0077-e91', 'coj1m011-fa12-20200612-0078-e91', 'coj1m011-fa12-20200612-0079-e91', 'coj1m011-fa12-20200612-0080-e91', 'coj1m011-fa12-20200612-0081-e91', 'coj1m011-fa12-20200612-0082-e91', 'coj1m011-fa12-20200612-0083-e91', 'coj1m011-fa12-20200612-0084-e91', 'coj1m011-fa12-20200612-0085-e91', 'coj1m011-fa12-20200612-0086-e91', 'coj1m011-fa12-20200612-0087-e91', 'coj1m011-fa12-20200612-0088-e91', 'coj1m011-fa12-20200612-0089-e91', 'coj1m011-fa12-20200612-0090-e91', 'coj1m011-fa12-20200612-0091-e91', 'coj1m011-fa12-20200612-0092-e91', 'coj1m011-fa12-20200612-0093-e91', 'coj1m011-fa12-20200612-0094-e91', 'coj1m011-fa12-20200612-0095-e91', 'coj1m011-fa12-20200612-0096-e91', 'coj1m011-fa12-20200612-0097-e91', 'coj1m011-fa12-20200612-0098-e91', 'coj1m011-fa12-20200612-0099-e91', 'coj1m011-fa12-20200612-0100-e91', 'coj1m011-fa12-20200612-0101-e91', 'coj1m011-fa12-20200612-0102-e91', 'coj1m011-fa12-20200612-0103-e91', 'coj1m011-fa12-20200612-0104-e91', 'coj1m011-fa12-20200612-0105-e91', 'coj1m011-fa12-20200612-0106-e91', 'coj1m011-fa12-20200612-0107-e91'], 'filt': 'i', 'expected': 2.700375056057298, 'noise_scale': np.float64(2.0947078528082868), 'noise_zero': np.float64(-0.05144139596770955), 'fwhm': 1.9274385288346916, 'result': 'no peak in the ellipse'}
+TEMPLATE fringe_2.npy noise scale 2.09 expected S/N 2.70 value at place -1.42, highest within 0.75" -0.74 None
+fringe amplitude (counts rms): [4.  4.  4.  4.  3.9 3.9 4.  3.9 4.2 4.2 4.1 4.1 4.1 4.  4.  4.  4.  3.9
+ 3.8 3.8 3.9 3.8 3.7 3.8 3.8 3.8 3.7 3.7 3.6 3.6 3.4]
+stripe tilt 0.00, rms 1.07 counts
+TEMPLATE fringe_8.npy noise scale 1.74 expected S/N 3.26 value at place 1.19, highest within 0.75" 1.25 1.2539489897576759
+fringe amplitude (counts rms): [4.  4.  4.1 4.1 4.  4.  4.1 3.9 4.2 4.3 4.2 4.2 4.2 4.1 4.1 4.1 4.1 4.
+ 3.9 3.9 3.9 3.9 3.8 3.8 3.9 3.8 3.8 3.8 3.7 3.7 3.5]
+stripe tilt 0.00, rms 1.02 counts
+TEMPLATE fringe_16.npy noise scale 1.45 expected S/N 3.91 value at place 2.92, highest within 0.75" 2.92 2.9239510277865914
+fringe amplitude (counts rms): [4.  4.  4.1 4.  4.  4.  4.1 3.9 4.2 4.2 4.2 4.2 4.1 4.1 4.  4.1 4.1 4.
+ 3.9 3.9 3.9 3.9 3.8 3.8 3.9 3.8 3.8 3.8 3.7 3.6 3.5]
+stripe tilt 0.00, rms 1.05 counts
+TEMPLATE fringe_32.npy noise scale 1.33 expected S/N 4.24 value at place 3.91, highest within 0.75" 3.92 3.915794504539255
+fringe amplitude (counts rms): [3.7 3.7 3.8 3.7 3.7 3.7 3.8 3.6 3.9 3.9 3.9 3.9 3.8 3.8 3.7 3.8 3.8 3.7
+ 3.6 3.6 3.6 3.6 3.5 3.5 3.6 3.5 3.5 3.5 3.4 3.4 3.2]
+stripe tilt 0.16, rms 1.42 counts
+TEMPLATE fringe_64.npy noise scale 1.53 expected S/N 3.69 value at place 3.34, highest within 0.75" 3.52 3.5168654637813503
+fringe amplitude (counts rms): [2.9 3.  3.  2.9 2.9 2.9 3.  2.8 3.1 3.1 3.1 3.1 3.  3.  2.9 3.  3.  2.9
+ 2.9 2.8 2.9 2.8 2.8 2.8 2.8 2.8 2.8 2.8 2.7 2.7 2.5]
+stripe tilt 0.16, rms 2.42 counts
+2020-06-12 LCO {'night': '2020-06-12 LCO', 'n_images': 31, 'n_used': 31, 'jd_mid': 2459012.8885508333, 'utc_mid': '2020-06-12T09:19:30.792', 'images': ['coj1m011-fa12-20200612-0077-e91', 'coj1m011-fa12-20200612-0078-e91', 'coj1m011-fa12-20200612-0079-e91', 'coj1m011-fa12-20200612-0080-e91', 'coj1m011-fa12-20200612-0081-e91', 'coj1m011-fa12-20200612-0082-e91', 'coj1m011-fa12-20200612-0083-e91', 'coj1m011-fa12-20200612-0084-e91', 'coj1m011-fa12-20200612-0085-e91', 'coj1m011-fa12-20200612-0086-e91', 'coj1m011-fa12-20200612-0087-e91', 'coj1m011-fa12-20200612-0088-e91', 'coj1m011-fa12-20200612-0089-e91', 'coj1m011-fa12-20200612-0090-e91', 'coj1m011-fa12-20200612-0091-e91', 'coj1m011-fa12-20200612-0092-e91', 'coj1m011-fa12-20200612-0093-e91', 'coj1m011-fa12-20200612-0094-e91', 'coj1m011-fa12-20200612-0095-e91', 'coj1m011-fa12-20200612-0096-e91', 'coj1m011-fa12-20200612-0097-e91', 'coj1m011-fa12-20200612-0098-e91', 'coj1m011-fa12-20200612-0099-e91', 'coj1m011-fa12-20200612-0100-e91', 'coj1m011-fa12-20200612-0101-e91', 'coj1m011-fa12-20200612-0102-e91', 'coj1m011-fa12-20200612-0103-e91', 'coj1m011-fa12-20200612-0104-e91', 'coj1m011-fa12-20200612-0105-e91', 'coj1m011-fa12-20200612-0106-e91', 'coj1m011-fa12-20200612-0107-e91'], 'filt': 'i', 'expected': 3.088501836249786, 'noise_scale': np.float64(1.8294321063910488), 'noise_zero': np.float64(-0.09692920281280264), 'fwhm': 1.9232837467275659, 'result': 'no peak in the ellipse'}
+TEMPLATE fringe_128.npy noise scale 1.83 expected S/N 3.09 value at place 2.75, highest within 0.75" 3.04 None

@@ -1,0 +1,1 @@
+LCO fringe template: along-stripe smoothing 2, 8, 16, 32 px done (noise scale 2.09, 1.74, 1.45, 1.33). Next and last: 64 and 128 px. Rule: the version with the lowest noise at blank places counts, whatever it shows at the place. Thu Dec 24 13:52:39 UTC 2026

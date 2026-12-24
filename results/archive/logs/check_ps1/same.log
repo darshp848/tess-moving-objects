@@ -1,0 +1,16 @@
+p4 55507 {'filter': 'g', 'n_inputs': 21, 'n_night': 2, 'stack_A': 0.03496437673396492, 'stack_sn': 0.8042477437462966, 'night_A': 1.0543195843913666, 'expected_if_mover': 0.10041138898965396}
+p4 55857 {'filter': 'r', 'n_inputs': 32, 'n_night': 2, 'stack_A': 0.10417065093593739, 'stack_sn': 1.586290972718474, 'night_A': 0.8082122846158986, 'expected_if_mover': 0.05051326778849366}
+p4 56624 {'filter': 'g', 'n_inputs': 16, 'n_night': 2, 'stack_A': 0.24307321999897208, 'stack_sn': 1.6630526951932085, 'night_A': 0.8345178519409064, 'expected_if_mover': 0.1043147314926133}
+p4 56624 {'filter': 'r', 'n_inputs': 26, 'n_night': 4, 'stack_A': 0.15409392902109112, 'stack_sn': 2.015922573282566, 'night_A': 0.8345178519409064, 'expected_if_mover': 0.12838736183706254}
+s17 55376 {'filter': 'z', 'n_inputs': 20, 'n_night': 2, 'stack_A': 0.14625896898561186, 'stack_sn': 1.6905863354268922, 'night_A': 0.8392128744825571, 'expected_if_mover': 0.08392128744825572}
+s17 55424 {'filter': 'g', 'n_inputs': 16, 'n_night': 4, 'stack_A': 0.08264454662736341, 'stack_sn': 0.9216781296719521, 'night_A': 0.8067384131923029, 'expected_if_mover': 0.20168460329807572}
+s17 55424 {'filter': 'r', 'n_inputs': 18, 'n_night': 3, 'stack_A': 0.11925750883856501, 'stack_sn': 1.9236055697104981, 'night_A': 0.8067384131923029, 'expected_if_mover': 0.13445640219871713}
+s17 55429 {'filter': 'i', 'n_inputs': 22, 'n_night': 4, 'stack_A': 0.08483714956107755, 'stack_sn': 1.4385480648093802, 'night_A': 0.8550783182835237, 'expected_if_mover': 0.15546878514245885}
+s17 55455 {'filter': 'i', 'n_inputs': 24, 'n_night': 2, 'stack_A': 0.07003638219443628, 'stack_sn': 1.0060395369149906, 'night_A': 0.8264847102215513, 'expected_if_mover': 0.06887372585179594}
+s17 55822 {'filter': 'g', 'n_inputs': 24, 'n_night': 2, 'stack_A': 0.3805647797093443, 'stack_sn': 2.33407185457169, 'night_A': 0.7369620127389311, 'expected_if_mover': 0.06141350106157759}
+s17 55822 {'filter': 'r', 'n_inputs': 26, 'n_night': 2, 'stack_A': 0.0757277630207541, 'stack_sn': 1.4259774449401568, 'night_A': 0.7369620127389311, 'expected_if_mover': 0.0566893855953024}
+s17 55839 {'filter': 'i', 'n_inputs': 32, 'n_night': 2, 'stack_A': -0.024337209448220796, 'stack_sn': 0.005122252770888385, 'night_A': 0.8301641411724445, 'expected_if_mover': 0.05188525882327778}
+s17 56468 {'filter': 'z', 'n_inputs': 24, 'n_night': 1, 'stack_A': 0.0935446435061714, 'stack_sn': 0.9102625705865259, 'night_A': 1.0687422980948684, 'expected_if_mover': 0.04453092908728618}
+s17 56558 {'filter': 'r', 'n_inputs': 18, 'n_night': 2, 'stack_A': 0.14374572253433435, 'stack_sn': 2.8933227788905054, 'night_A': 0.9102284585117093, 'expected_if_mover': 0.10113649539018991}
+s17 56571 {'filter': 'r', 'n_inputs': 20, 'n_night': 2, 'stack_A': 0.10012844913919153, 'stack_sn': 2.0772277572203848, 'night_A': 0.8839621836208729, 'expected_if_mover': 0.08839621836208729}
+s17 56589 {'filter': 'i', 'n_inputs': 32, 'n_night': 2, 'stack_A': 0.02148278927117418, 'stack_sn': 0.5685684004120073, 'night_A': 0.670184813305687, 'expected_if_mover': 0.04188655083160544}

@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/html4/loose.dtd">
+
+<html lang="en" dir="LTR">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- HTML header -->
+<head>
+ <title>SMOKA</title>
+ <meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
+ <meta http-equiv="Content-Script-Type" content="text/javascript">
+ <meta http-equiv="Content-Style-Type" content="text/css">
+<link rel='stylesheet' type='text/css' href='/default.css'>
+
+ <link rev="made" href="mailto: data_center @ dbc.nao.ac.jp">
+</head>
+<!-- end HTML header -->
+
+<body bgcolor="#ffffff">
+<div class="body">
+
+<script language="javascript" src="/results.js"></script>
+
+
+<!-- get H1 string -->
+
+<table border="0" cellpadding="5" summary="body">
+<tr valign="top"><td>
+<h1>Results</h1>
+<p class="noindent">
+<b><i><a href="/help/help_results.jsp"><font color="#336666" size=4>Click here</font></a><font color="#000099" size=3> to know how to look search results.</font></i></b>
+</p>
+<p class="noindent">
+No matching frame were found. Try <A HREF="/fssearch.jsp">new search</A>.
+</p>
+<h2>Your query constraints</h2>
+<pre>
+Object   : 
+Resolver : NONE
+R.A.     : 
+Decl.    : 
+Radius   : 10.0
+Equinox  : J2000
+Gal Long : 
+Gal Lat  : 
+Ecl Long : 
+Ecl Lat  : 
+Date-Obs : 2005-01-01..2005-12-31
+Exptime  : 
+Observer : 
+Frame ID : 
+Exp ID   : 
+Instruments  : 
+MCS 
+obs-mod : 
+IMAG 
+data-typ : 
+OBJECT 
+
+Bandwidth: FILTER
+Band     : 
+
+Dispcol  : 
+FRAMEID DATE_OBS DATA_TYPE OBJECT FILTER RA2000 DEC2000 UT_START EXPTIME 
+</pre>
+</td>
+</tr>
+</table>
+</div>
+
+<hr>
+
+<div class="footer">
+
+<div align="center">
+<a href="/index.jsp" target="_top">Toppage</a> |
+<a href="/about/index.jsp" target="_top">Web Index</a> |
+<a href="/about/overview.jsp" target="_top">Overview</a> |
+<!--<a href="/status.jsp" target="_top">Archive status</a> |-->
+<a href="/help/howto_search.jsp" target="_top">How to search data</a> |
+<!--<a href="/register.jsp" target="_top">Registration</a>| -->
+<a href="/help/onlinehelp.jsp" target="_top">Online-help</a>
+<br>
+<a href="/objectSearch.jsp" target="_top">Simple Search</a> |
+<a href="/fssearch.jsp" target="_top">Advanced Search</a> |
+<a href="/SUPsearch.jsp" target="_top">SUP Search</a> |
+<a href="/HSCsearch.jsp" target="_top">HSC Search</a> |
+<!--a href="/mp/servlet/MpSearch" target="_top">MB Search</a> |-->
+<!--a href="/aksearch1.jsp" target="_top">All Keywords Search</a> |-->
+<!--a href="/ftsearch.jsp" target="_top">Full-Text Search</a> |-->
+<a href="/calendar.jsp" target="_top">Calendar Search</a>
+</div>
+
+<hr>
+
+<table border="0" cellspacing="0" cellpadding="3" width="100%" summary="footer">
+ <tr valign="top">
+  <td align="left" rowspan="2">
+  Copyright (C) 2001-2026
+  <a href="http://dbc.nao.ac.jp/index.html.en">ADAC, ADC, NAOJ</a>.
+  &nbsp;&nbsp; All Rights Reserved.
+  <br>
+  Feel free to contact <a href="/about/helpdesk.jsp">helpdesk</a> if you have any questions.  
+  <br>
+  Last-modified: Wed Nov 12 13:33:52 JST 2014 <br>
+  SMOKA3
+  </td>
+
+  <td align="right" valign="middle" nowrap>
+   <a href="http://SubaruTelescope.org/"><img width="120" src="/pic/subarutelescope_logo.gif"
+   border="0" vspace="0" hspace="10" alt="subaru"></a>
+   <a href="http://www.oao.nao.ac.jp/en/"><img width="100" src="/pic/oao_logo.gif"
+   border="0" vspace="0" hspace="10" alt="oao"></a>
+   <a href="http://dbc.nao.ac.jp/index.html.en"><img src="/pic/adac_transparent_logo.gif"
+   border="0" vspace="0" hspace="10" alt="adac"></a>
+  </td>
+ </tr>
+
+ <tr valign="top">
+  <td align="right" valign="middle" nowrap>
+   <a href="http://www.ioa.s.u-tokyo.ac.jp/kisohp/top_e.html"><img width="120" src="/pic/kisohp_logo.jpg"
+   border="0" vspace="0" hspace="10" alt="kiso"></a>
+   <a href="http://hasc.hiroshima-u.ac.jp/telescope/kanatatel-e.html"><img width="100" src="/pic/hho_logo.gif"
+   border="0" vspace="0" hspace="10" alt="higashi-hiroshima"></a>
+   <a href="http://www.nao.ac.jp/en/"><img src="/pic/naoj_logo-en.gif"
+   border="0" vspace="0" hspace="10" alt="naoj"></a>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+</body>
+</html>
+
+
+

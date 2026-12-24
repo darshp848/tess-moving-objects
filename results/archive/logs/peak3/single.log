@@ -1,0 +1,27 @@
+2010-02-19 single {'night': '2010-02-19 single', 'n_images': 1, 'n_used': 1, 'jd_mid': 2455247.1375888423, 'utc_mid': '2010-02-19T15:18:07.676', 'images': ['1890.092.wrp.g.55246_63734'], 'filt': 'g', 'expected': 1.3764231611718118, 'noise_scale': np.float64(1.202824161295139), 'noise_zero': np.float64(-0.07626639641330779), 'fwhm': 1.5261393666485954, 'result': 'no peak in the ellipse'}
+2010-02-21 .092.wrp.r.55248_61216 S/N 6.2 exp 3.5 dE -0.06 dN 0.10 width 0.88 control>=5 0
+2010-02-21 .092.wrp.r.55248_62081 S/N 5.1 exp 3.5 dE -0.31 dN 0.35 width 0.77 control>=5 0
+2011-01-25 .078.wrp.z.55586_55249 S/N 4.8 exp 3.8 dE 0.15 dN 0.15 width 0.97 control>=5 0
+2011-03-25 .090.wrp.r.55645_47576 S/N 4.4 exp 3.6 dE -0.05 dN 0.19 width 1.02 control>=5 0
+2011-03-25 .090.wrp.r.55645_48716 S/N 4.0 exp 3.5 dE -0.03 dN 0.09 width 0.40 control>=5 0
+2011-04-04 .091.wrp.r.55655_32216 S/N 4.7 exp 4.1 dE -0.20 dN 0.00 width 0.50 control>=5 0
+2011-04-06 .091.wrp.i.55657_29977 S/N 5.1 exp 2.3 dE -0.29 dN 0.24 width 1.42 control>=5 0
+2012-01-11 single {'night': '2012-01-11 single', 'n_images': 1, 'n_used': 1, 'jd_mid': 2455938.093023611, 'utc_mid': '2012-01-11T14:13:57.240', 'images': ['1891.065.wrp.z.55937_59285'], 'filt': 'z', 'expected': 2.3634133356691653, 'noise_scale': np.float64(1.150960157139974), 'noise_zero': np.float64(0.02268469927733493), 'fwhm': 1.2304424474448956, 'result': 'no peak in the ellipse'}
+2012-03-14 single {'night': '2012-03-14 single', 'n_images': 1, 'n_used': 1, 'jd_mid': 2456000.8600788424, 'utc_mid': '2012-03-14T08:38:30.812', 'images': ['1891.076.wrp.g.56000_35983'], 'filt': 'g', 'expected': 1.338426722136021, 'noise_scale': np.float64(1.1930843192631915), 'noise_zero': np.float64(-0.02784033366794883), 'fwhm': 1.2960237965720154, 'result': 'no peak in the ellipse'}
+2012-03-14 .076.wrp.r.56000_38829 S/N 5.3 exp 4.5 dE -0.30 dN 0.12 width 1.04 control>=5 0
+2012-03-14 .076.wrp.r.56000_39969 S/N 7.8 exp 4.5 dE -0.03 dN 0.04 width 1.10 control>=5 0
+2012-04-01 .087.wrp.i.56018_47128 S/N 6.2 exp 4.1 dE -0.00 dN -0.07 width 0.90 control>=5 0
+2012-04-01 .087.wrp.i.56018_48407 S/N 6.2 exp 5.2 dE -0.24 dN 0.20 width 1.09 control>=5 0
+2012-04-01 .087.wrp.r.56018_49737 S/N 5.2 exp 3.4 dE -0.10 dN 0.25 width 0.75 control>=5 0
+2012-04-01 .087.wrp.r.56018_50926 S/N 3.8 exp 4.1 dE -0.03 dN -0.04 width 2.17 control>=5 0
+2013-03-02 single {'night': '2013-03-02 single', 'n_images': 1, 'n_used': 0, 'result': 'no unmasked image at the place'}
+2013-03-02 single {'night': '2013-03-02 single', 'n_images': 1, 'n_used': 0, 'result': 'no unmasked image at the place'}
+2013-03-04 .063.wrp.r.56355_56266 S/N 4.2 exp 2.8 dE -0.57 dN 0.21 width 1.23 control>=5 0
+2013-03-09 single {'night': '2013-03-09 single', 'n_images': 1, 'n_used': 1, 'jd_mid': 2456360.8966688425, 'utc_mid': '2013-03-09T09:31:12.188', 'images': ['1891.063.wrp.g.56360_39642'], 'filt': 'g', 'expected': 1.0969300706153795, 'noise_scale': np.float64(1.3464181747612196), 'noise_zero': np.float64(-0.005258946324967461), 'fwhm': 1.5885821761531644, 'result': 'no peak in the ellipse'}
+2013-03-09 single {'night': '2013-03-09 single', 'n_images': 1, 'n_used': 1, 'jd_mid': 2456360.908548842, 'utc_mid': '2013-03-09T09:48:18.620', 'images': ['1891.063.wrp.g.56360_40830'], 'filt': 'g', 'expected': 1.19333516863333, 'noise_scale': np.float64(1.3283866561041608), 'noise_zero': np.float64(-0.0088860228282431), 'fwhm': 1.4342677771747216, 'result': 'no peak in the ellipse'}
+2013-07-02 .066.wrp.z.56475_29535 S/N 4.2 exp 4.4 dE 0.16 dN 0.10 width 0.61 control>=5 0
+2014-02-22 .059.wrp.i.56710_57397 S/N 3.5 exp 2.4 dE -0.26 dN 0.13 width 0.96 control>=5 0
+2014-05-05 .063.wrp.r.56782_25917 S/N 4.7 exp 3.6 dE -0.08 dN -0.23 width 0.79 control>=5 0
+2014-05-05 .063.wrp.r.56782_28528 S/N 4.6 exp 3.5 dE -0.09 dN 0.16 width 1.93 control>=5 0
+2014-05-05 .063.wrp.r.56782_29846 S/N 4.4 exp 3.8 dE -0.26 dN 0.15 width 1.16 control>=5 0
+2014-05-20 single {'night': '2014-05-20 single', 'n_images': 1, 'n_used': 1, 'jd_mid': 2456797.752513611, 'utc_mid': '2014-05-20T06:03:37.176', 'images': ['1891.063.wrp.z.56797_25234'], 'filt': 'z', 'expected': 1.653830122292658, 'noise_scale': np.float64(1.211833953028555), 'noise_zero': np.float64(-0.003924148764887713), 'fwhm': 1.7556311149713157, 'result': 'no peak in the ellipse'}

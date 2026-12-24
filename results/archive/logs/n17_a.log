@@ -1,0 +1,32 @@
+1924.040.wrp.z.55376_45486 z fwhm 0.72" sd 16.6 stars 75 rms 0.012 0.012 tie 0.004 0.004 shift 0.18 0.20 zp 27.61 +- 0.03 (75) S/N expected 6.2
+1924.040.wrp.z.55376_46603 z fwhm 0.83" sd 16.7 stars 76 rms 0.016 0.012 tie 0.004 0.004 shift 0.17 0.20 zp 27.71 +- 0.05 (76) S/N expected 5.8
+55376 {'night': '55376', 'n_images': 2, 'n_used': 2, 'jd_mid': 2455376.96, 'utc_mid': '2010-06-29T11:03:01.568', 'filt': 'z', 'expected': 7.15, 'noise_scale': 1.187, 'noise_zero': -0.036, 'fwhm': 0.772, 'sn': 6.032, 'at_place': 6.032, 'dE': 0.023, 'dN': -0.09, 'chi2': 0.0, 'rel_flux': 0.839, 'width_ratio': 0.62, 'fitE': -0.053, 'fitN': -0.106, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 3.233, 'inj': [0.09, 0.088, 0.947, 5.944, 200.0]} per image [3.9, 4.6]
+rings.v3.skycell.1924.045.wrp.g.55447_27852.fits masked at the place
+rings.v3.skycell.1924.045.wrp.g.55447_28112.fits masked at the place
+rings.v3.skycell.1924.045.wrp.g.55447_28953.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_30240.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_30302.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_31456.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_31517.fits masked at the place
+1925.050.wrp.z.55764_59728 z fwhm 1.19" sd 12.7 stars 65 rms 0.041 0.025 tie 0.005 0.004 shift 0.05 0.23 zp 27.64 +- 0.05 (65) S/N expected 5.0
+1925.050.wrp.z.55764_61118 z fwhm 1.28" sd 13.1 stars 61 rms 0.034 0.036 tie 0.004 0.004 shift 0.05 0.22 zp 27.63 +- 0.05 (61) S/N expected 4.4
+55764 {'night': '55764', 'n_images': 2, 'n_used': 2, 'jd_mid': 2455765.104, 'utc_mid': '2011-07-22T14:29:41.197', 'filt': 'z', 'expected': 5.578, 'noise_scale': 1.203, 'noise_zero': -0.073, 'fwhm': 1.227, 'sn': 5.017, 'at_place': 4.368, 'dE': 0.333, 'dN': 0.421, 'chi2': 3.038, 'rel_flux': 0.888, 'width_ratio': 0.95, 'fitE': 0.311, 'fitN': 0.426, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 3.983, 'inj': [0.133, 0.146, 0.958, 4.969, 200.0]} per image [4.3, 2.6]
+rings.v3.skycell.1925.035.wrp.r.55827_44517.fits masked at the place
+1925.035.wrp.g.55827_30352 g fwhm 0.98" sd 6.8 stars 60 rms 0.024 0.023 tie 0.004 0.004 shift 0.10 0.20 zp 28.07 +- 0.04 (50) S/N expected 4.3
+1925.035.wrp.g.55827_31584 g fwhm 1.08" sd 7.0 stars 55 rms 0.031 0.023 tie 0.005 0.005 shift 0.10 0.20 zp 27.85 +- 0.05 (50) S/N expected 3.1
+55827 {'night': '55827', 'n_images': 2, 'n_used': 2, 'jd_mid': 2455827.808, 'utc_mid': '2011-09-23T07:24:03.188', 'filt': 'g', 'expected': 4.285, 'noise_scale': 1.228, 'noise_zero': -0.129, 'fwhm': 1.012, 'sn': 2.387, 'at_place': 1.442, 'dE': 0.034, 'dN': 0.453, 'chi2': 2.734, 'rel_flux': 0.533, 'width_ratio': 0.783, 'fitE': 0.055, 'fitN': 0.432, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 3.381} per image [2.2, 0.8]
+1926.051.wrp.z.56149_59454 z fwhm 1.06" sd 14.6 stars 49 rms 0.024 0.013 tie 0.004 0.004 shift 0.16 0.21 zp 27.62 +- 0.03 (49) S/N expected 4.7
+1926.051.wrp.z.56149_60574 z fwhm 1.15" sd 15.4 stars 48 rms 0.021 0.014 tie 0.005 0.005 shift 0.15 0.20 zp 27.56 +- 0.04 (48) S/N expected 3.9
+56149 {'night': '56149', 'n_images': 2, 'n_used': 2, 'jd_mid': 2456150.1, 'utc_mid': '2012-08-10T14:23:35.104', 'filt': 'z', 'expected': 4.972, 'noise_scale': 1.226, 'noise_zero': -0.014, 'fwhm': 1.095, 'sn': 2.515, 'at_place': 2.296, 'dE': -0.03, 'dN': 0.255, 'chi2': 0.681, 'rel_flux': 0.504, 'width_ratio': 0.578, 'fitE': 0.014, 'fitN': 0.227, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 2.369} per image [1.9, 1.7]
+rings.v3.skycell.1926.025.wrp.g.56207_23678.fits masked at the place
+rings.v3.skycell.1926.025.wrp.g.56207_25081.fits masked at the place
+1928.038.wrp.z.56468_54662 z fwhm 0.99" sd 20.1 stars 35 rms 0.012 0.010 tie 0.006 0.006 shift 0.07 0.17 zp 28.48 +- 0.02 (35) S/N expected 7.4
+56468 {'night': '56468', 'n_images': 1, 'n_used': 1, 'jd_mid': 2456469.047, 'utc_mid': '2013-06-25T13:08:13.030', 'filt': 'z', 'expected': 5.96, 'noise_scale': 1.243, 'noise_zero': -0.032, 'fwhm': 0.995, 'sn': 6.111, 'at_place': 6.111, 'dE': 0.109, 'dN': -0.018, 'chi2': 0.0, 'rel_flux': 1.021, 'width_ratio': 0.803, 'fitE': 0.121, 'fitN': -0.021, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 3.673, 'inj': [0.102, 0.101, 0.985, 6.002, 200.0]} per image [6.1]
+1927.042.wrp.g.56544_33788 g fwhm 1.50" sd 7.5 stars 35 rms 0.067 0.027 tie 0.010 0.007 shift 0.17 0.22 zp 28.25 +- 0.04 (25) S/N expected 2.8
+1927.042.wrp.g.56544_33978 g fwhm 1.29" sd 6.3 stars 42 rms 0.040 0.029 tie 0.007 0.006 shift 0.15 0.22 zp 28.20 +- 0.03 (27) S/N expected 3.7
+1927.042.wrp.g.56544_34936 g fwhm 1.45" sd 8.0 stars 35 rms 0.038 0.028 tie 0.007 0.007 shift 0.17 0.24 zp 28.28 +- 0.05 (26) S/N expected 2.8
+1927.042.wrp.g.56544_35126 g fwhm 1.13" sd 6.3 stars 41 rms 0.036 0.020 tie 0.006 0.006 shift 0.15 0.21 zp 28.23 +- 0.03 (26) S/N expected 4.4
+56544 {'night': '56544', 'n_images': 4, 'n_used': 4, 'jd_mid': 2456544.846, 'utc_mid': '2013-09-09T08:18:31.597', 'filt': 'g', 'expected': 5.46, 'noise_scale': 1.274, 'noise_zero': -0.127, 'fwhm': 1.297, 'sn': 4.125, 'at_place': 4.008, 'dE': 0.087, 'dN': 0.174, 'chi2': 0.687, 'rel_flux': 0.737, 'width_ratio': 0.515, 'fitE': -0.109, 'fitN': 0.091, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 1.552, 'inj': [0.202, 0.181, 0.756, 4.157, 200.0]} per image [1.5, 3.2, -0.1, 2.8]
+1927.024.wrp.r.56571_25527 r fwhm 1.53" sd 8.9 stars 63 rms 0.028 0.034 tie 0.004 0.004 shift 0.19 0.17 zp 28.33 +- 0.05 (60) S/N expected 5.8
+1927.024.wrp.r.56571_26616 r fwhm 1.38" sd 8.9 stars 64 rms 0.029 0.021 tie 0.004 0.004 shift 0.21 0.16 zp 28.25 +- 0.04 (60) S/N expected 6.0
+56571 {'night': '56571', 'n_images': 2, 'n_used': 2, 'jd_mid': 2456571.762, 'utc_mid': '2013-10-06T06:16:36.523', 'filt': 'r', 'expected': 6.944, 'noise_scale': 1.211, 'noise_zero': -0.196, 'fwhm': 1.45, 'sn': 6.603, 'at_place': 6.39, 'dE': 0.08, 'dN': 0.21, 'chi2': 0.689, 'rel_flux': 0.928, 'width_ratio': 0.958, 'fitE': 0.087, 'fitN': 0.181, 'control_n': 50, 'control_sn5': 0, 'control_pass': 0, 'control_max': 2.311, 'inj': [0.113, 0.112, 0.955, 6.302, 200.0]} per image [3.9, 5.2]

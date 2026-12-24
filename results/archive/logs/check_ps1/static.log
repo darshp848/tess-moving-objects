@@ -1,0 +1,58 @@
+p4_55452.jsonp4_55451.json no data
+ no data
+p4 55455 i 2097.039 ok lim 22.4 npk 52 t 2s
+p4 55500 i 2096.031 ok lim 22.5 npk 32 t 2s
+p4 55516 z 2096.032 ok lim 22.1 npk 58 t 2s
+p4 55507 i 2096.031 ok lim 22.5 npk 22 t 2s
+p4 55595 i 2096.025 ok lim 22.6 npk 42 t 2s
+p4_55843.json no data
+p4 55791 i 2097.045 ok lim 22.6 npk 42 t 2s
+p4 55857 i 2097.046 ok lim 22.7 npk 39 t 1s
+p4 55853 z 2097.046 ok lim 22.0 npk 60 t 2s
+p4 55859 i 2097.046 ok lim 22.7 npk 23 t 2s
+p4 55863 i 2097.046 ok lim 22.7 npk 28 t 2s
+p4 56200 i 2097.051 ok lim 22.6 npk 44 t 2s
+p4 55955 i 2096.031 ok lim 22.5 npk 49 t 2s
+p4 56243 i 2097.053 ok lim 22.6 npk 22 t 2s
+p4_56291.json no data
+p4 56290 i 2097.055 ok lim 22.5 npk 2 t 1s
+p4 56292 z 2097.055 ok lim 21.9 npk 34 t 1s
+p4_56302.json no data
+p4 56293 i 2097.055 ok lim 22.5 npk 44 t 2s
+p4 56582 i 2098.067 ok lim 22.6 npk 33 t 2s
+p4_56623.json no data
+p4 56618 i 2098.068 ok lim 22.6 npk 53 t 2s
+p4_56633.json no data
+p4_56638.json no data
+p4 56624 i 2098.069 ok lim 22.6 npk 115 t 2s
+p4 56663 i 2097.051 ok lim 22.6 npk 35 t 2s
+p4 56994 z 2098.075 ok lim 22.0 npk 120 t 2s
+p4 56937 i 2098.072 ok lim 22.6 npk 117 t 2s
+p4 57004 i 2098.075 ok lim 22.5 npk 51 t 2s
+s17 55376 i 1924.040 ok lim 22.9 npk 37 t 2s
+s17 55424 i 1924.043 ok lim 22.8 npk 59 t 1s
+s17 55429 z 1924.043 ok lim 21.9 npk 40 t 1s
+s17 55447 i 1924.045 ok lim 22.8 npk 25 t 2s
+s17 55455 z 1924.036 ok lim 21.9 npk 49 t 2s
+s17 55523 i 1842.089 ok lim 22.9 npk 21 t 2s
+s17 55764 i 1925.050 ok lim 22.8 npk 23 t 2s
+s17 55812 z 1925.044 ok lim 22.2 npk 19 t 2s
+s17 55822 i 1925.045 ok lim 22.8 npk 57 t 1s
+s17 55827 i 1925.035 ok lim 22.8 npk 59 t 1s
+s17 55839 z 1925.026 ok lim 22.0 npk 24 t 2s
+s17 55902 i 1843.088 ok lim 23.0 npk 29 t 2s
+s17_56192.json no data
+s17_56204.json no data
+s17 56149 i 1926.051 ok lim 22.8 npk 24 t 2s
+s17 56207 i 1926.025 ok lim 23.1 npk 9 t 2s
+s17 56233 i 1926.006 ok lim 22.9 npk 20 t 1s
+s17 56261 i 1844.097 ok lim 22.6 npk 1 t 1s
+s17 56468 i 1928.038 ok lim 22.8 npk 18 t 2s
+s17 56532 z 1927.041 ok lim 22.1 npk 12 t 2s
+s17 56535 i 1927.042 ok lim 22.8 npk 14 t 2s
+s17 56544 i 1927.042 ok lim 22.8 npk 15 t 2s
+s17 56558 i 1927.033 ok lim 22.9 npk 22 t 2s
+s17 56563 i 1927.034 ok lim 22.9 npk 14 t 2s
+s17 56571 i 1927.024 ok lim 22.9 npk 18 t 2s
+s17 56589 z 1927.015 ok lim 22.0 npk 24 t 2s
+s17 56640 i 1845.086 ok lim 22.8 npk 9 t 2s

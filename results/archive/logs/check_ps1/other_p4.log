@@ -1,0 +1,5 @@
+p4 55500 SN 86.7 A 14.64 cutfail | other nights at same sky: none cover it
+p4 55507 SN 5.1 A 1.05 ok | other nights at same sky: none cover it
+p4 55857 SN 5.0 A 0.81 ok | other nights at same sky: 55859[gg,n2] A=0.39+-0.25
+p4 56293 SN 5.3 A 0.80 cutfail | other nights at same sky: 56292[ii,n2] A=0.19+-0.21
+p4 56624 SN 6.3 A 0.83 ok | other nights at same sky: none cover it

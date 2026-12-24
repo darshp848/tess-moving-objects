@@ -1,0 +1,58 @@
+p4 55451 z        no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 55452 z        no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 55455 zz       no decision expSN  5.2 maxSN  4.87  | no peak passes; night too shallow or partly masked (injection recovery 49%, ellipse covered 82%)
+p4 55500 rrrr     no decision expSN 5.92 maxSN 86.69  | no peak passes; night too shallow or partly masked (injection recovery 69%, ellipse covered 100%) ; peaks >=5 
+p4 55507 gggg     pass        expSN 4.82 maxSN  5.08 SN 5.1 dE +0.43 dN +0.00 +-0.16/0.15 A 1.05 stat -0.07 fa 1/387 | one peak passes R1-R7; false-alarm fraction 0.0026
+p4 55516 ii       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 55595 zz       no decision expSN 4.08 maxSN  3.61  | no peak passes; night too shallow or partly masked (injection recovery 14%, ellipse covered 100%)
+p4 55791 zz       no decision expSN 3.75 maxSN  3.35  | no peak passes; night too shallow or partly masked (injection recovery 9%, ellipse covered 100%)
+p4 55843 zzzz     no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 55853 ii       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 55857 rr       pass        expSN 6.21 maxSN  5.02 SN 5.0 dE +0.26 dN +0.06 +-0.16/0.20 A 0.81 stat 0.05 fa 1/708 | one peak passes R1-R7; false-alarm fraction 0.0014
+p4 55859 gg       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 55863 gg       no decision expSN  2.0 maxSN   2.9  | no peak passes; night too shallow or partly masked (injection recovery 3%, ellipse covered 53%)
+p4 55955 zzzz     no decision expSN 3.97 maxSN  2.63  | no peak passes; night too shallow or partly masked (injection recovery 15%, ellipse covered 99%)
+p4 56200 zzzz     no decision expSN 2.79 maxSN  3.28  | no peak passes; night too shallow or partly masked (injection recovery 2%, ellipse covered 100%)
+p4 56243 gg       no decision expSN 2.22 maxSN  2.17  | no peak passes; night too shallow or partly masked (injection recovery 0%, ellipse covered 100%)
+p4 56290 rr       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 56291 ii       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 56292 ii       no decision expSN 4.78 maxSN  4.65  | no peak passes; night too shallow or partly masked (injection recovery 32%, ellipse covered 100%)
+p4 56293 ggrr     no decision expSN 6.57 maxSN  5.28  | no peak passes; night too shallow or partly masked (injection recovery 70%, ellipse covered 100%) ; peaks >=5 
+p4 56302 gg       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 56582 rr       no decision expSN 3.56 maxSN  3.82  | no peak passes; night too shallow or partly masked (injection recovery 9%, ellipse covered 100%)
+p4 56618 z        no decision expSN 3.97 maxSN  3.52  | no peak passes; night too shallow or partly masked (injection recovery 14%, ellipse covered 100%)
+p4 56623 gg       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 56624 rggrrggr pass        expSN 7.55 maxSN   6.3 SN 6.3 dE +0.35 dN -0.24 +-0.17/0.19 A 0.83 stat -0.00 fa 0/1540 | one peak passes R1-R7; false-alarm fraction 0.0000
+p4 56633 iir      no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 56638 ii       no decision expSN None maxSN  None  | no good pixels at the predicted place
+p4 56663 rr       no decision expSN  3.7 maxSN  3.47  | no peak passes; night too shallow or partly masked (injection recovery 9%, ellipse covered 100%)
+p4 56937 zz       no decision expSN 3.42 maxSN  3.64  | no peak passes; night too shallow or partly masked (injection recovery 3%, ellipse covered 100%)
+p4 56994 iii      no decision expSN 4.34 maxSN  4.14  | no peak passes; night too shallow or partly masked (injection recovery 47%, ellipse covered 100%)
+p4 57004 rrrr     no decision expSN None maxSN  None  | no good pixels at the predicted place
+s17 55376 zz       pass        expSN 6.33 maxSN  5.31 SN 5.3 dE +0.06 dN -0.40 +-0.10/0.11 A 0.84 stat -0.02 fa 0/2130 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 55424 grrrggg  pass        expSN 11.55 maxSN  9.32 SN 9.3 dE +0.04 dN +0.14 +-0.12/0.14 A 0.81 stat -0.00 fa 0/2297 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 55429 iiii     pass        expSN 10.58 maxSN  9.05 SN 9.1 dE -0.23 dN -0.13 +-0.16/0.13 A 0.85 stat 0.00 fa 0/1326 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 55447 gggrrrr  no decision expSN None maxSN  None  | no good pixels at the predicted place
+s17 55455 ii       pass        expSN 8.32 maxSN  6.87 SN 6.9 dE -0.09 dN -0.01 +-0.15/0.12 A 0.83 stat -0.37 fa 0/1576 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 55523 zz       no decision expSN  5.6 maxSN  9.44  | no peak passes; night too shallow or partly masked (injection recovery 68%, ellipse covered 100%)
+s17 55764 zz       no decision expSN 5.15 maxSN  4.58  | no peak passes; night too shallow or partly masked (injection recovery 39%, ellipse covered 100%)
+s17 55812 i        no decision expSN 4.45 maxSN  4.71  | no peak passes; night too shallow or partly masked (injection recovery 12%, ellipse covered 100%)
+s17 55822 ggrr     pass        expSN 15.3 maxSN 11.28 SN 11.3 dE -0.04 dN -0.06 +-0.06/0.07 A 0.74 stat -0.03 fa 0/2959 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 55827 ggr      no decision expSN 4.24 maxSN  2.51  | no peak passes; injections recovered 87% elsewhere in the cut, but at the place the expected S/N is 4.2 and on
+s17 55839 ii       pass        expSN 6.05 maxSN  5.02 SN 5.0 dE -0.06 dN +0.01 +-0.21/0.22 A 0.83 stat 0.06 fa 0/1955 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 55902 zz       no decision expSN 3.11 maxSN  0.55  | no peak passes; night too shallow or partly masked (injection recovery 3%, ellipse covered 100%)
+s17 56149 zz       no decision expSN 4.91 maxSN  2.27  | no peak passes; night too shallow or partly masked (injection recovery 36%, ellipse covered 100%)
+s17 56192 r        no decision expSN None maxSN  None  | no good pixels at the predicted place
+s17 56204 i        no decision expSN None maxSN  None  | no good pixels at the predicted place
+s17 56207 gg       no decision expSN None maxSN  None  | no good pixels at the predicted place
+s17 56233 r        no decision expSN  5.3 maxSN  3.99  | no peak passes; night too shallow or partly masked (injection recovery 58%, ellipse covered 100%)
+s17 56261 rr       no decision expSN None maxSN  None  | no good pixels at the predicted place
+s17 56468 z        pass        expSN 5.72 maxSN  6.12 SN 6.1 dE +0.14 dN -0.14 +-0.13/0.13 A 1.07 stat 0.02 fa 0/2866 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 56532 i        no decision expSN None maxSN  None  | no good pixels at the predicted place
+s17 56535 gg       no decision expSN 4.41 maxSN  2.64  | no peak passes; night too shallow or partly masked (injection recovery 24%, ellipse covered 100%)
+s17 56544 gggg     no decision expSN 5.35 maxSN  4.29  | no peak passes; night too shallow or partly masked (injection recovery 46%, ellipse covered 100%)
+s17 56558 rr       pass        expSN 10.09 maxSN  9.18 SN 9.2 dE +0.13 dN -0.06 +-0.07/0.07 A 0.91 stat -0.06 fa 0/2172 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 56563 gggg     no decision expSN 2.02 maxSN  3.83  | no peak passes; night too shallow or partly masked (injection recovery 0%, ellipse covered 100%)
+s17 56571 rr       pass        expSN 6.74 maxSN  5.96 SN 6.0 dE -0.13 dN +0.08 +-0.19/0.17 A 0.88 stat -0.02 fa 0/2681 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 56589 iii      pass        expSN 9.75 maxSN  6.53 SN 6.5 dE +0.23 dN -0.01 +-0.13/0.15 A 0.67 stat -0.01 fa 0/3751 | one peak passes R1-R7; false-alarm fraction 0.0000
+s17 56640 z        no decision expSN 2.46 maxSN  2.06  | no peak passes; night too shallow or partly masked (injection recovery 1%, ellipse covered 100%)

@@ -1,0 +1,15 @@
+('c4d_240908_081941', 'i', 90.0) mid 2024-09-08 08:20:26.094 FWHM 4.121347 place 30.52133 17.51161
+== c4d_240908_081941 i 90.0 s place 30.52133 17.51161 axes [1.1 1. ]
+    c4d_151011_082300 r 108.0 5 sigma 22.83 (5 stars) FWHM 1.85"
+    c4d_160723_092246 z 161.0 5 sigma 22.65 (8 stars) FWHM 1.16"
+    c4d_170917_093316 z 129.0 5 sigma 22.29 (6 stars) FWHM 1.27"
+    c4d_171113_040942 g 200.0 5 sigma nan (3 stars) FWHM 1.32"
+    c4d_180812_083510 r 47.0 5 sigma 23.51 (7 stars) FWHM 1.18"
+    c4d_180904_072632 z 100.0 5 sigma 22.38 (10 stars) FWHM 1.37"
+    c4d_180906_082911 r 76.0 5 sigma 23.69 (7 stars) FWHM 1.26"
+    c4d_180908_064757 g 71.0 5 sigma nan (2 stars) FWHM 1.13"
+    c4d_181005_035715 g 152.0 5 sigma nan (1 stars) FWHM 1.55"
+    c4d_181104_052641 r 40.0 5 sigma 23.53 (5 stars) FWHM 1.04"
+    c4d_190102_010749 z 250.0 5 sigma 22.63 (7 stars) FWHM 1.17"
+    c4d_240908_081941 i 90.0 5 sigma 18.38 (8 stars) FWHM 1.11"
+   peaks 2, not on other nights 1, inside the ellipse 0; shifted places that pass 1/50

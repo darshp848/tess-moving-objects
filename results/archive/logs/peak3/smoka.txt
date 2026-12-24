@@ -1,0 +1,113 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/html4/loose.dtd">
+
+<html lang="en" dir="LTR">
+
+<!-- header file copy -->
+<head>
+ <title>SMOKA</title>
+ <meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
+ <meta http-equiv="Content-Script-Type" content="text/javascript">
+ <meta http-equiv="Content-Style-Type" content="text/css">
+ <link rev="made" href="mailto: data_center @ dbc.nao.ac.jp">
+</head>
+
+
+
+
+
+
+
+
+
+<body bgcolor="#ffffff">
+<div class="body">
+
+<!-- end of header file copy -->
+
+
+
+
+
+
+
+
+
+
+<script language="javascript" src="/HSCresults.js"></script>
+
+
+<!-- get H1 string -->
+
+
+
+
+<pre>
+FRAMEID       DATE_OBS    DATA_TYPE  OBJECT                        FILTER  RA2000        DEC2000       UT_START      EXPTIME  EXP_ID        PSF_SIGMA  LIM_MAG  
+HSCA136496XX  2018-01-11  OBJECT     SDSS_calib                    HSC-g   13:05:56.220  +22:46:09.30  13:38:59.007    30.00  HSCE00136496       ----     ----
+HSCA136498XX  2018-01-11  OBJECT     sdss_GMBCG587742014899224718  HSC-g   13:05:56.220  +22:46:09.44  13:39:59.344   120.00  HSCE00136498       1.05     ----
+HSCA136500XX  2018-01-11  OBJECT     sdss_GMBCG587742014899224718  HSC-g   13:06:07.064  +22:43:39.29  13:42:30.175   120.00  HSCE00136500       1.07     ----
+HSCA136502XX  2018-01-11  OBJECT     sdss_GMBCG587742014899224718  HSC-g   13:06:17.913  +22:47:24.29  13:45:00.860   120.00  HSCE00136502       0.98     ----
+HSCA136504XX  2018-01-11  OBJECT     sdss_GMBCG587742014899224718  HSC-g   13:05:45.378  +22:48:39.38  13:47:31.333   120.00  HSCE00136504       0.93    19.88
+HSCA136506XX  2018-01-11  OBJECT     sdss_GMBCG587742014899224718  HSC-g   13:05:34.528  +22:44:54.16  13:50:01.718   120.00  HSCE00136506       1.04     ----
+HSCA136508XX  2018-01-11  OBJECT     SDSS_calib                    HSC-g   13:10:28.541  +21:53:03.67  13:52:33.763    30.00  HSCE00136508       ----     ----
+HSCA136510XX  2018-01-11  OBJECT     sdss_GMBCG587742013825941760  HSC-g   13:10:28.544  +21:53:03.94  13:53:34.306   120.00  HSCE00136510       ----     ----
+HSCA136512XX  2018-01-11  OBJECT     sdss_GMBCG587742013825941760  HSC-g   13:10:39.320  +21:50:33.88  13:56:05.755   120.00  HSCE00136512       0.96     ----
+HSCA136514XX  2018-01-11  OBJECT     sdss_GMBCG587742013825941760  HSC-g   13:10:50.096  +21:54:18.77  13:58:36.345   120.00  HSCE00136514       ----     ----
+HSCA136516XX  2018-01-11  OBJECT     sdss_GMBCG587742013825941760  HSC-g   13:10:17.764  +21:55:33.90  14:01:07.067   120.00  HSCE00136516       ----     ----
+HSCA136518XX  2018-01-11  OBJECT     sdss_GMBCG587742013825941760  HSC-g   13:10:06.988  +21:51:48.70  14:03:41.993   120.00  HSCE00136518       1.05     ----
+
+</pre>
+
+
+
+<table>
+<tr class="search_form">
+<td>
+<form method="post" action="/HSCsearch" name="search_form">
+<input type="hidden" name="object"   value="">
+<input type="hidden" name="resolver" value="NONE">
+<input type="hidden" name="ra"       value="">
+<input type="hidden" name="dec"      value="">
+<input type="hidden" name="radius"   value="10.0">
+<input type="hidden" name="equinox"  value="J2000">
+<input type="hidden" name="date_obs" value="2018-01-11">
+<input type="hidden" name="exptime"  value="">
+<input type="hidden" name="observer" value="">
+<input type="hidden" name="prop_id"  value="">
+<input type="hidden" name="frameid"  value="">
+<input type="hidden" name="exp_id"   value="">
+<input type="hidden" name="dataset"  value="">
+<input type="hidden" name="instruments" value="HSC">
+<input type="hidden" name="obs_mod" value="IMAG">
+<input type="hidden" name="data_typ" value="OBJECT">
+<input type="hidden" name="obs_cat" value="Science Observation">
+<input type="hidden" name="obs_cat" value="Engineering Observation">
+
+
+<input type="hidden" name="bandwidth_type" value="FILTER">
+<input type="hidden" name="band" value="EB-gri&HSC-Y&HSC-g&HSC-i&HSC-i2&HSC-r&HSC-r2&HSC-z&NB0387&NB0391&NB0395&NB0400&NB0430&NB0468&NB0497&NB0506&NB0515&NB0527&NB0656&NB0718&NB0816&NB0872&NB0921&NB0926&NB0973&NB1010&IB0945&SH">
+
+<input type="hidden" name="dispcol" value="FRAMEID">
+<input type="hidden" name="dispcol" value="DATE_OBS">
+<input type="hidden" name="dispcol" value="DATA_TYPE">
+<input type="hidden" name="dispcol" value="OBJECT">
+<input type="hidden" name="dispcol" value="FILTER">
+<input type="hidden" name="dispcol" value="RA2000">
+<input type="hidden" name="dispcol" value="DEC2000">
+<input type="hidden" name="dispcol" value="UT_START">
+<input type="hidden" name="dispcol" value="EXPTIME">
+<input type="hidden" name="dispcol" value="EXP_ID">
+<input type="hidden" name="dispcol" value="PSF_SIGMA">
+<input type="hidden" name="dispcol" value="LIM_MAG">
+<input type="hidden" name="orderby" value="FRAMEID">
+<input type="hidden" name="asc" value="true">
+<input type="hidden" name="asc" value="true">
+<input type="hidden" name="asc" value="true">
+
+</td>
+</tr>
+</table>
+

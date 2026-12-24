@@ -1,0 +1,2 @@
+failed 0 hits 1
+{'sep': 0.08144076312651115, 'filename': 'N20240815S0001.fits.bz2', 'ut_datetime': '2024-08-15 02:18:20.400000', 'instrument': 'GMOS-N', 'filter_name': 'r', 'exposure_time': 1.0, 'object': 'GCALflat', 'ra': 202.842983016833, 'dec': 19.959769653288, 'release': '2024-08-15'}

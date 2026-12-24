@@ -1,0 +1,46 @@
+55424 1924.043.wrp.r.55424_41105 2010-08-16 09:52:49 exp 5.1 S/N 3.6 E 0.17 N 0.22 width 0.84  
+55424 1924.043.wrp.r.55424_41368 2010-08-16 09:56:36 exp 7.3 S/N 7.2 E 0.22 N 0.24 width 0.70 PASS 
+55424 1924.043.wrp.r.55424_42331 2010-08-16 10:10:28 exp 7.3 S/N 5.5 E 0.22 N -0.22 width 0.70 PASS 
+55424 {'night': '55424', 'n_images': 1, 'n_used': 1, 'jd_mid': 2455425.010940306, 'utc_mid': '2010-08-16T12:15:45.242', 'images': ['1924.043.wrp.g.55424_51029'], 'filt': 'g', 'expected': 3.242774218826695, 'noise_scale': np.float64(1.2396633953810168), 'noise_zero': np.float64(-0.09934632694039383), 'fwhm': 1.0659933251452844, 'result': 'no peak in the ellipse'}
+55424 1924.043.wrp.g.55424_51029 2010-08-16 12:15:45 exp 3.2 S/N 0.0 E 0.00 N 0.00 width 0.00  no peak in the ellipse
+55424 1924.043.wrp.g.55424_51159 2010-08-16 12:17:37 exp 3.3 S/N 3.8 E -0.17 N 0.34 width 0.62  
+55424 {'night': '55424', 'n_images': 1, 'n_used': 1, 'jd_mid': 2455425.0221699565, 'utc_mid': '2010-08-16T12:31:55.484', 'images': ['1924.043.wrp.g.55424_52152'], 'filt': 'g', 'expected': 2.0894837665381076, 'noise_scale': np.float64(1.2729040885670433), 'noise_zero': np.float64(-0.10671088134848328), 'fwhm': 1.715485522212295, 'result': 'no peak in the ellipse'}
+55424 1924.043.wrp.g.55424_52152 2010-08-16 12:31:55 exp 2.1 S/N 0.0 E 0.00 N 0.00 width 0.00  no peak in the ellipse
+55424 {'night': '55424', 'n_images': 1, 'n_used': 1, 'jd_mid': 2455425.023452734, 'utc_mid': '2010-08-16T12:33:46.316', 'images': ['1924.043.wrp.g.55424_52280'], 'filt': 'g', 'expected': 1.6898888645857608, 'noise_scale': np.float64(1.4472742211205416), 'noise_zero': np.float64(-0.025308857505003904), 'fwhm': 1.8683171429373786, 'result': 'no peak in the ellipse'}
+55424 1924.043.wrp.g.55424_52280 2010-08-16 12:33:46 exp 1.7 S/N 0.0 E 0.00 N 0.00 width 0.00  no peak in the ellipse
+rings.v3.skycell.1924.045.wrp.g.55447_27852.fits masked at the place
+rings.v3.skycell.1924.045.wrp.g.55447_28112.fits masked at the place
+rings.v3.skycell.1924.045.wrp.g.55447_28953.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_30240.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_30302.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_31456.fits masked at the place
+rings.v3.skycell.1924.045.wrp.r.55447_31517.fits masked at the place
+55523 {'night': '55523', 'n_images': 1, 'n_used': 1, 'jd_mid': 2455523.767960032, 'utc_mid': '2010-11-23T06:25:51.747', 'images': ['1842.089.wrp.z.55523_26738'], 'filt': 'z', 'expected': 3.662951854494414, 'noise_scale': np.float64(1.1869256167122513), 'noise_zero': np.float64(-0.04883875560899632), 'fwhm': 1.108432223343693, 'result': 'no peak in the ellipse'}
+55523 1842.089.wrp.z.55523_26738 2010-11-23 06:25:51 exp 3.7 S/N 0.0 E 0.00 N 0.00 width 0.00  no peak in the ellipse
+55523 1842.089.wrp.z.55523_27822 2010-11-23 06:41:27 exp 4.5 S/N 3.1 E 0.53 N -0.47 width 0.40  
+55812 1925.044.wrp.i.55812_32618 2011-09-08 07:50:38 exp 3.9 S/N 3.5 E -0.16 N 0.18 width 1.24  
+rings.v3.skycell.1925.035.wrp.r.55827_44517.fits masked at the place
+55827 1925.035.wrp.g.55827_30352 2011-09-23 07:17:59 exp 3.6 S/N 2.4 E 0.12 N 0.58 width 0.98  
+55827 1925.035.wrp.g.55827_31584 2011-09-23 07:35:45 exp 2.4 S/N 1.5 E -0.20 N 0.01 width 0.67  
+55902 {'night': '55902', 'n_images': 1, 'n_used': 1, 'jd_mid': 2455902.756548622, 'utc_mid': '2011-12-07T06:09:25.801', 'images': ['1843.088.wrp.z.55902_25597'], 'filt': 'z', 'expected': 2.0575427330928204, 'noise_scale': np.float64(1.1995847958809875), 'noise_zero': np.float64(-0.014262374644977455), 'fwhm': 1.7616754439616549, 'result': 'no peak in the ellipse'}
+55902 1843.088.wrp.z.55902_25597 2011-12-07 06:09:25 exp 2.1 S/N 0.0 E 0.00 N 0.00 width 0.00  no peak in the ellipse
+55902 1843.088.wrp.z.55902_26706 2011-12-07 06:25:23 exp 2.1 S/N 1.1 E 0.07 N -0.53 width 0.40  
+rings.v3.skycell.1926.034.wrp.r.56192_27729.fits masked at the place
+rings.v3.skycell.1926.025.wrp.g.56207_23678.fits masked at the place
+rings.v3.skycell.1926.025.wrp.g.56207_25081.fits masked at the place
+rings.v3.skycell.1844.097.wrp.r.56261_21300.fits masked at the place
+rings.v3.skycell.1844.097.wrp.r.56261_22606.fits masked at the place
+rings.v3.skycell.1927.041.wrp.i.56532_37845.fits masked at the place
+56544 1927.042.wrp.g.56544_33788 2013-09-09 08:07:30 exp 2.2 S/N 1.9 E 0.51 N 0.41 width 2.77  
+56544 1927.042.wrp.g.56544_33978 2013-09-09 08:10:14 exp 3.0 S/N 3.4 E 0.19 N 0.16 width 0.55  
+56544 1927.042.wrp.g.56544_34936 2013-09-09 08:24:01 exp 2.4 S/N 0.4 E -0.83 N -0.23 width 0.40  
+56544 1927.042.wrp.g.56544_35126 2013-09-09 08:26:46 exp 3.6 S/N 3.1 E 0.19 N 0.02 width 0.40  
+rings.v3.skycell.1927.034.wrp.g.56563_32328.fits masked at the place
+rings.v3.skycell.1927.034.wrp.g.56563_33502.fits masked at the place
+56563 1927.034.wrp.g.56563_33293 2013-09-28 08:00:21 exp 2.1 S/N 3.8 E 0.09 N 0.28 width 0.71  
+56563 {'night': '56563', 'n_images': 1, 'n_used': 1, 'jd_mid': 2456563.8453423306, 'utc_mid': '2013-09-28T08:17:17.577', 'images': ['1927.034.wrp.g.56563_34469'], 'filt': 'g', 'expected': 0.6618071925113952, 'noise_scale': np.float64(1.1659665775423336), 'noise_zero': np.float64(-0.00774905622767519), 'fwhm': 1.038272074761363, 'result': 'no peak in the ellipse'}
+56563 1927.034.wrp.g.56563_34469 2013-09-28 08:17:17 exp 0.7 S/N 0.0 E 0.00 N 0.00 width 0.00  no peak in the ellipse
+rings.v3.skycell.1927.015.wrp.i.56589_23566.fits masked at the place
+56589 1927.015.wrp.i.56589_22566 2013-10-24 05:25:54 exp 6.4 S/N 4.4 E 0.16 N -0.02 width 0.68  
+56589 1927.015.wrp.i.56589_23764 2013-10-24 05:43:09 exp 6.9 S/N 5.4 E -0.02 N 0.24 width 1.07 PASS 
+done

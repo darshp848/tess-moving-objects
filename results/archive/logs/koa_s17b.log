@@ -1,0 +1,6 @@
+koa_lris years 27 failed 0 [] frames in the box 17491 near the place 0 []
+koa_deimos years 27 failed 0 [] frames in the box 2912 near the place 0 []
+koa_esi years 27 failed 1 ['ERR ConnectionError'] frames in the box 1906 near the place 0 []
+koa_nirc2 years 27 failed 0 [] frames in the box 65920 near the place 0 []
+koa_mosfire years 27 failed 0 [] frames in the box 4357 near the place 0 []
+koa_nirspec years 27 failed 0 [] frames in the box 78441 near the place 0 []

@@ -1,0 +1,4 @@
+gemini {'200': 64} listed 90 near 0 []
+lco {'200': 34, '400': 30} listed 0 near 0 []
+eso {'200': 64} listed 322 near 92 [(('WFCAM', '2012-10-11'), 48), (('WFCAM', '2012-09-06'), 32), (('WFCAM', '2009-12-03'), 6), (('WFCAM', '2009-12-15'), 6)]
+koa {'400 Failed to execute select statement [select koaid from koa_esi where (ra between ': 60, 'ConnectionError': 4} listed 0 near 0 []

@@ -1,0 +1,7 @@
+ps1-night-55507-g  known objects in 0.6 deg: 21 within 180": [] nearest: ('2016 HB37', 310.18, 22.9)
+ps1-night-55857-r  known objects in 0.6 deg: 23 within 180": [] nearest: ('Pendleton', 765.388, 17.9)
+ps1-night-56292-i  known objects in 0.6 deg: 29 within 180": [] nearest: ('2017 QA218', 220.144, 21.8)
+ps1-night-56293-gr  known objects in 0.6 deg: 29 within 180": [{'Num': None, 'Name': '2017 QA218', 'VMag (mag)': 21.8, 'd (arcsec)': 125.126, 'Err (arcsec)': 1.502}] nearest: ('2017 QA218', 125.126, 21.8)
+ps1-night-56624-gr  known objects in 0.6 deg: 24 within 180": [] nearest: ('1998 FP10', 327.542, 20.3)
+ztf-night-2458370-gr  known objects in 0.6 deg: 24 within 180": [] nearest: ('2023 QH130', 847.285, 24)
+ztf-night-2459906-gr  known objects in 0.6 deg: 29 within 180": [{'Num': None, 'Name': '2010 RP217', 'VMag (mag)': 22.4, 'd (arcsec)': 167.584, 'Err (arcsec)': 0.081}] nearest: ('2010 RP217', 167.584, 22.4)

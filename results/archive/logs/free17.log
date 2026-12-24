@@ -1,0 +1,30 @@
+no ZTF: chi2 51.00 for 54 numbers minus 6
+{'a': (33.27984, 0.00058), 'e': (0.36421, 1e-05), 'i': (38.72008, 1e-05), 'node': (218.55219, 2e-05), 'peri': (105.30057, 0.00077), 'M': (23.95943, 0.00095), 'r': (23.51359, 6e-05), 'q': (21.15886, 8e-05)}
+ZTF arc 2019 against it: chi2 7.0 for 6
+sdss-run8116-camcol3-field35 left out: E -0.02 N -0.02, predicted error 0.05 x 0.03", chi2 0.2
+sdss-run8142-camcol1-field33 left out: E +0.01 N -0.04, predicted error 0.05 x 0.02", chi2 0.4
+ps1-night-55376-z left out: E -0.15 N -0.16, predicted error 0.04 x 0.02", chi2 4.8
+ps1-night-55424-gr left out: E +0.12 N +0.06, predicted error 0.03 x 0.02", chi2 2.8
+ps1-night-55429-i left out: E -0.10 N -0.05, predicted error 0.03 x 0.02", chi2 1.9
+ps1-night-55455-i left out: E -0.01 N +0.00, predicted error 0.02 x 0.02", chi2 0.0
+ps1-night-55764-z left out: E +0.20 N +0.38, predicted error 0.04 x 0.02", chi2 8.1
+ps1-night-55822-gr left out: E +0.00 N -0.01, predicted error 0.03 x 0.02", chi2 0.1
+ps1-night-55839-i left out: E +0.08 N +0.12, predicted error 0.02 x 0.02", chi2 0.9
+ps1-night-56468-z left out: E -0.06 N -0.05, predicted error 0.05 x 0.02", chi2 0.5
+ps1-night-56558-r left out: E +0.07 N -0.00, predicted error 0.03 x 0.02", chi2 1.0
+ps1-night-56571-r left out: E -0.00 N +0.19, predicted error 0.02 x 0.02", chi2 2.7
+ps1-night-56589-i left out: E +0.03 N +0.03, predicted error 0.02 x 0.02", chi2 0.2
+c4d_180902_061924 left out: E -0.06 N -0.07, predicted error 0.03 x 0.02", chi2 2.7
+ztf-night-2458367-gr left out: E -0.02 N +0.36, predicted error 0.03 x 0.02", chi2 2.6
+ztf-night-2458368-gr left out: E -0.55 N +0.36, predicted error 0.03 x 0.02", chi2 5.5
+ztf-night-2458371-r left out: E +0.31 N -0.43, predicted error 0.03 x 0.02", chi2 4.3
+c4d_181013_032906 left out: E +0.01 N -0.00, predicted error 0.04 x 0.02", chi2 0.0
+c4d_181015_015027 left out: E +0.06 N +0.12, predicted error 0.03 x 0.02", chi2 2.5
+ztf-night-2458726-gr left out: E -0.19 N +0.12, predicted error 0.02 x 0.02", chi2 0.7
+ztf-night-2458747-gir left out: E -0.25 N -0.07, predicted error 0.03 x 0.02", chi2 0.9
+ztf-night-2458750-gir left out: E +0.80 N +0.13, predicted error 0.03 x 0.02", chi2 6.0
+ztf-night-2458757-gir left out: E +0.17 N +0.20, predicted error 0.03 x 0.02", chi2 0.7
+ztf-night-2458759-r left out: E -0.34 N +0.04, predicted error 0.03 x 0.02", chi2 2.0
+ztf-night-2458760-gr left out: E +0.03 N +0.36, predicted error 0.03 x 0.02", chi2 1.5
+c4d_231025_031208 left out: E +0.06 N -0.06, predicted error 0.03 x 0.03", chi2 0.7
+c4d_241109_023556 left out: E +0.00 N -0.02, predicted error 0.11 x 0.04", chi2 0.1

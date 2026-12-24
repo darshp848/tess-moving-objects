@@ -1,0 +1,64 @@
+28 tiles and filters
+WARNING: FITSFixedWarning: PC001001= -1. 
+this form of the PCi_ja keyword is deprecated, use PCi_ja. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: PC001002= 0. 
+this form of the PCi_ja keyword is deprecated, use PCi_ja. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: PC002001= 0. 
+this form of the PCi_ja keyword is deprecated, use PCi_ja. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: PC002002= 1. 
+this form of the PCi_ja keyword is deprecated, use PCi_ja. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2011-11-28T07:47:58.736' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-06-08T12:25:14.404' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-03-06T19:20:54.825' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-03-01T05:14:05.756' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-11-13T04:04:05.414' from MJD-OBS'. [astropy.wcs.wcs]
+(('2096', '025', 'z'), (1282, 1281))
+(('2096', '031', 'g'), (1221, 1286))
+(('2096', '031', 'r'), (982, 1285))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2011-11-07T21:54:17.660' from MJD-OBS'. [astropy.wcs.wcs]
+(('2096', '031', 'z'), (1290, 1234))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-04-25T19:23:15.267' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-01-08T19:08:16.978' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2011-12-21T14:51:26.120' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-07-25T23:59:24.391' from MJD-OBS'. [astropy.wcs.wcs]
+(('2096', '032', 'i'), (1282, 1286))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-05-19T15:56:25.718' from MJD-OBS'. [astropy.wcs.wcs]
+(('2097', '039', 'z'), (1666, 1596))
+(('2097', '045', 'g'), (190, 1284))
+(('2097', '045', 'r'), (193, 1284))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-07-19T03:18:20.851' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-07-08T04:50:17.695' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-02-07T11:02:44.190' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-07-02T16:44:40.289' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-10-15T12:53:13.187' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-07-10T01:40:46.190' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-05-01T07:58:18.381' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-01-16T06:40:03.668' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-04-09T06:37:59.634' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-04-18T16:35:31.799' from MJD-OBS'. [astropy.wcs.wcs]
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2011-09-18T18:20:44.433' from MJD-OBS'. [astropy.wcs.wcs]
+(('2097', '045', 'z'), (6141, 4213))
+(('2097', '046', 'g'), (1346, 4704))
+(('2097', '046', 'i'), (1067, 1284))
+(('2097', '046', 'r'), (997, 1285))
+(('2097', '051', 'r'), (1136, 1284))
+(('2097', '051', 'z'), (1282, 1283))
+(('2097', '053', 'g'), (1282, 1286))
+(('2097', '055', 'g'), (1282, 1284))
+(('2097', '055', 'i'), (1406, 1537))
+(('2097', '055', 'r'), (1639, 2015))
+(('2097', '055', 'z'), (343, 1284))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-08-25T01:50:47.403' from MJD-OBS'. [astropy.wcs.wcs]
+(('2097', '060', 'i'), (1282, 1285))
+(('2098', '067', 'r'), (1282, 1282))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-08-11T19:31:16.756' from MJD-OBS'. [astropy.wcs.wcs]
+(('2098', '068', 'z'), (1281, 1281))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-07-21T15:41:12.999' from MJD-OBS'. [astropy.wcs.wcs]
+(('2098', '069', 'g'), (1343, 1670))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2012-11-30T22:52:22.471' from MJD-OBS'. [astropy.wcs.wcs]
+(('2098', '069', 'i'), (1282, 1285))
+WARNING: FITSFixedWarning: 'datfix' made the change 'Set DATE-OBS to '2013-03-27T07:47:13.202' from MJD-OBS'. [astropy.wcs.wcs]
+(('2098', '069', 'r'), (1859, 4302))
+(('2098', '072', 'z'), (1282, 1282))
+(('2098', '075', 'i'), (1283, 1278))
+(('2098', '075', 'r'), (1284, 1294))
