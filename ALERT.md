@@ -1,5 +1,7 @@
 # Alerts (newest first)
 
+**24 Dec 10:12 UTC. Claim 29 misleads.** The $15 million station network is designed to weigh a hidden planet using known asteroids, **not to find new small objects**. And a volunteer network of 64 stations (RECON) already exists. Claim 25: the full Rubin Data Preview 2 (not only the early one) has been live since 15 December.
+
 **24 Dec 10:12 UTC. Claim 16, more.** The "12 au" and the stretched shape of that orbit are **not measured at all**: one month cannot fix them, they come from what the fit assumes. Only "about 6 au now, if real" has support. (And for claim 8 I was wrong that no file existed; new recovery numbers are in CORRECTIONS.md round 4: half found at V 22.0 crowded, 22.15 sparse, forward orbits only.)
 
 **24 Dec 09:42 UTC. Claim 16.** "About 12 au from the Sun on average" misleads. In the fit the object is now about **6 au** from the Sun, just outside Jupiter; 12 au is the size of its stretched orbit. A second code gives the signal S/N 6.7, not 11. It is one peak in one month, not a find.

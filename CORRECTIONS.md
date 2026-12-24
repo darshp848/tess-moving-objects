@@ -2,6 +2,25 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 5, 24 December 2026, 10:06 to 10:12 UTC (claims 23 to 29, new tools)
+
+**#29. MISLEADING.** "Gomes and Bernstein costed 200 automatic stations at about $15 million..."
+- The design is **not for finding new objects**. It times known asteroids (main belt and Jupiter's Trojans) passing in front of stars, to feel the pull of an unseen planet. It would also measure shapes of about 1,800 known distant objects as a by-product. ([2410.16348](https://arxiv.org/abs/2410.16348), abstract and sec. 6.)
+- "No such network was found built": no 200-station automatic one, but the same paper (sec. 3.6) describes **RECON, 64 stations with 28 cm telescopes** over about 2,000 km, run by volunteers now and then.
+- The $15 million (about 40 cm telescopes) is the authors' own "very crude" figure and leaves out site leases and running costs. Sure.
+
+**#25. OUT OF DATE.** "...an early version of Data Preview 2 is available."
+- The **full** Data Preview 2 went live on 15 December 2026, with single images (about 15,000 square degrees) and combined images (about 3,000), from April 2025 to January 2026. [Rubin forum announcement](https://www.rubin.community/t/2026-12-15-rsp-data-lsst-cloud-dp2-now-live/13139).
+- Access needs data rights and a login, which this project may not create without the owner's yes.
+
+**#23. Right**, two small points. Argus: 1,200 telescopes of 28 cm, northern sky, "planned to be **completed** in 2027" ([Argus](https://argus.unc.edu/for-scientists)); that is not a promised first-light date. The 2,440 new distant objects are reported in [Holman et al.](https://arxiv.org/abs/2610.38693); the paper describing that search was still in preparation. "Another telescope is not the gap" is an opinion.
+
+**#24. Right.** [Holman et al. 2026](https://arxiv.org/abs/2610.38693), sec. 9.2: no catalog entry in 24 of 38 visits.
+
+**#26. Right.** **#27. Right** ([2411.04436](https://arxiv.org/abs/2411.04436)): two 28 cm telescopes, 60 hours, one candidate (the author notes it is still debated and could be a nearer asteroid). The 7.7 hours is for one hour of data from the **upgraded** system's trial pipeline.
+
+**#28. Probably right, checked only through a search summary** of a 2026 conference abstract (survey start September 2025); the page itself would not load. I found no reported detections.
+
 ## Round 4, 24 December 2026, 10:05 to 10:12 UTC
 
 **#8. I was wrong to say no file exists.** The assistant is right: commit `3b8663f` on `lead`, `results/gates/s0019_1_1_injection_top24.txt`, column "with cuts 7, 7.5" at 7.5, gives 98, 84 (the 21.50 bin), 50 and 28%. A later commit removed the file. It is from version 1 of the code (08:41).
