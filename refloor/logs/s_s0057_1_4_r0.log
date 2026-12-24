@@ -1,0 +1,11 @@
+3s search slow tiles 4/8 top {1: 5.7, -1: 5.8}
+4s search slow tiles 8/8 top {1: 5.9, -1: 5.7}
+s0057_1_4_r0 real 18 s {'6.0': {'fwd': {'6.5': 1, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 1, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}}
+  BOX A2 {'6.0': [{'x': 1197.96, 'y': 201.57, 'vx': -6.12, 'vy': -0.89, 'delta': 20.94, 'z': 10.23, 'z0': 9.56, 'good': True, 'known': []}], '5.0': [{'x': 1197.96, 'y': 201.57, 'vx': -6.12, 'vy': -0.89, 'delta': 20.94, 'z': 10.23, 'z0': 9.56, 'good': True, 'known': []}]}
+  PLACE {'dir': 'place', 'who': 'A2', 'x': 1197.9, 'y': 201.5, 'base': 10.49, 'fixed': 11.88, 'raw_base': 11.06, 'raw_fixed': 12.96, 'controls': 300, 'unit_base': 1.073, 'unit_fixed': 1.092, 'sens': 24.81, 'sens_copies': 24.69, 'flux': 0.479, 'flux_err': 0.0403, 'best_control_fixed': 2.88}
+  rescored 2 tracks 11 s
+2s search slow_p tiles 4/8 top {1: 12.3}
+2s search slow_p tiles 8/8 top {1: 8.7}
+  PLANTS {'who': 'A2', 'V': 21.84, 'n': 64, 'found_6.5_floor6': 57, 'found_7.5_floor6': 54, 'found_6.5_floor5': 60, 'found_7.5_floor5': 54, 'z_quartiles': [8.5, 9.7, 10.6]}
+  PLANTS FORCED {'who': 'A2', 'n': 22, 'base_quartiles': [8.1, 9.8, 13.0], 'fixed_quartiles': [10.1, 11.5, 14.0], 'gain_mag': 0.18, 'flux_ratio_quartiles': [0.92, 0.98, 1.07]}
+FINISHED s0057_1_4_r0 76 s 19:01:11
