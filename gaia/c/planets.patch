@@ -1,0 +1,122 @@
+--- a/gaia/geom.py	2026-12-24 11:45:51.000000000 +0000
++++ a/gaia/geom.py	2026-12-24 11:52:37.564196842 +0000
+@@ -51,6 +51,41 @@
+     g1 = -chi**3*S/sm                      # g - t
+     return f1*x[0]+g1*v[0], f1*x[1]+g1*v[1], f1*x[2]+g1*v[2]
+ 
++# planets: what the two-body path about the barycentre leaves out (session C, 24 Dec 2026). The difference between the
++# path under the Sun and four giant planets and the two-body path is tabulated every 4 days and taken off Gaia's place.
++_pl = np.load(W + "/planets.npy"); PLT0 = _pl[0, 0, 0] - T0; PLX = np.ascontiguousarray(_pl[:, :, 1:4].transpose(1, 0, 2)); PLN = len(PLX)
++PLM = 2.959122082855911e-4 * np.array([1.0, 1/1047.348644, 1/3497.9018, 1/22902.98, 1/19412.26]); NK = 150
++@nb.njit(cache=True, fastmath=True)
++def _acc(x, t, a):
++    f = (t-PLT0)/2; i = min(max(0, int(f)), PLN-2); f -= i; a[:] = 0
++    for b in range(5):
++        d0 = PLX[i, b, 0]*(1-f)+PLX[i+1, b, 0]*f-x[0]; d1 = PLX[i, b, 1]*(1-f)+PLX[i+1, b, 1]*f-x[1]; d2 = PLX[i, b, 2]*(1-f)+PLX[i+1, b, 2]*f-x[2]
++        r = d0*d0+d1*d1+d2*d2; g = PLM[b]/(r*math.sqrt(r)); a[0] += g*d0; a[1] += g*d1; a[2] += g*d2
++@nb.njit(cache=True, fastmath=True)
++def perturb(p, A, t0, G0, ta, tb, dl):
++    """dl[NK+k] = place under all bodies minus two-body place, at t0+4k days, for ta..tb; constant outside."""
++    d = 1/p[2]; X0 = np.empty(3); V0 = np.empty(3); x = np.empty(3); v = np.empty(3); y = np.empty(3); a1 = np.empty(3); a2 = np.empty(3); a3 = np.empty(3)
++    for k in range(3):
++        X0[k] = G0[k]+d*(p[0]*A[0, k]+p[1]*A[1, k]+A[2, k]); V0[k] = d*(p[3]*A[0, k]+p[4]*A[1, k]+p[5]*A[2, k])
++    dl[:] = 0
++    for s in (1, -1):
++        h = 4.*s; n = min(NK, max(0, int(math.ceil((tb-t0 if s == 1 else t0-ta)/4))+1)); x[:] = X0; v[:] = V0; t = t0
++        for q in range(1, n+1):
++            _acc(x, t, a1)
++            for k in range(3): y[k] = x[k]+0.5*h*v[k]+0.125*h*h*a1[k]
++            _acc(y, t+0.5*h, a2)
++            for k in range(3): y[k] = x[k]+h*v[k]+0.5*h*h*a2[k]
++            _acc(y, t+h, a3)
++            for k in range(3): x[k] += h*v[k]+h*h/6*(a1[k]+2*a2[k]); v[k] += h/6*(a1[k]+4*a2[k]+a3[k])
++            t += h; tau = t-t0; g0, g1, g2 = grav(X0, V0, tau); j = NK+s*q
++            dl[j, 0] = x[0]-X0[0]-V0[0]*tau-g0; dl[j, 1] = x[1]-X0[1]-V0[1]*tau-g1; dl[j, 2] = x[2]-X0[2]-V0[2]*tau-g2
++        for q in range(n+1, NK+1): dl[NK+s*q] = dl[NK+s*n]
++@nb.njit(cache=True, fastmath=True)
++def shift(t, t0, dl, G):
++    """Gaia's place minus the neglected motion."""
++    f = (t-t0)/4+NK; i = min(max(0, int(f)), 2*NK-1); f = min(max(f-i, 0.), 1.)
++    for k in range(3): G[k] -= dl[i, k]*(1-f)+dl[i+1, k]*f
++
+ @nb.njit(cache=True, fastmath=True)
+ def frame(u):
+     """Tangent-plane axes: east, north, outward."""
+--- a/gaia/link.py	2026-12-24 11:45:51.000000000 +0000
++++ a/gaia/link.py	2026-12-24 11:52:37.564386274 +0000
+@@ -125,9 +125,10 @@
+     each. A row counts only where the error ellipse is expected to hold less than emax chance rows. Returns nd, chi2 and
+     the sum of ln(1/expected chance rows) of the added rows."""
+     AS = 206264.80624709636; o = np.empty(2); o1 = np.empty(2); q = np.empty(6); Gt = np.empty(3); st = np.array([1e-6, 1e-6, 1e-5, 1e-7, 1e-7, 1e-6]); u = np.empty(3)
++    dl = np.zeros((2*M.NK+1, 3)); t9 = T9 = 0.
+     U = np.empty((200, 3)); T = np.empty(200); GG = np.empty((200, 3)); d2r = math.pi/180; tot = 0.; gs = 0.; JC = np.empty((2, 6)); J = np.empty((6, 2)); W = np.empty((2, 3)); wn = -99
+     for i in range(nd):
+-        T[i], g = row(X, Y, n0, det[i], rt, u); U[i] = u; interpG(T[i], gt0, gdt, gG, Gt); GG[i] = Gt; gs += g
++        T[i], g = row(X, Y, n0, det[i], rt, u); U[i] = u; interpG(T[i], gt0, gdt, gG, Gt); M.shift(T[i], t0, dl, Gt); GG[i] = Gt; gs += g
+     chi, N = M.fit(U[:nd], T[:nd], GG[:nd], p, A, t0, G0, sig, 8)
+     if chi > 1e90: return nd, chi, tot
+     ta = T[:nd].min(); tb = T[:nd].max(); tmin = ta; tmax = tb; C = np.linalg.inv(N); nr = len(rt)-1; two = Y[4][-1] > 0
+@@ -142,17 +143,22 @@
+             else: b = R; R += 1
+         if X[4][b+1]-X[4][b]+Y[4][b+1]-Y[4][b] == 0: continue
+         tc = 0.5*(rt[b]+rt[b+1]); w0 = b//16
++        if wn == -99 and (ta < t9-3 or tb > T9+3 or T9 == t9):  # orbit known better: neglected motion again, fit again
++            t9 = ta; T9 = tb; M.perturb(p, A, t0, G0, max(ta-GAPMAX-5, tmin-reach-5), min(tb+GAPMAX+5, tmax+reach+5), dl)
++            for i in range(nd): interpG(T[i], gt0, gdt, gG, Gt); M.shift(T[i], t0, dl, Gt); GG[i] = Gt
++            q[:] = p; c2, N2 = M.fit(U[:nd], T[:nd], GG[:nd], q, A, t0, G0, sig, 4)
++            if c2 < 1e90: p[:] = q; chi = c2; N = N2; C = np.linalg.inv(N)
+         if w0 != wn:                                    # coarse path: straight between places 4 days apart, good to 30 arcsec
+             for k in range(2):
+                 tw = rt[b]+(w0*16+k*16-b)*0.25
+-                interpG(tw, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tw, Gt, o)
++                interpG(tw, gt0, gdt, gG, Gt); M.shift(tw, t0, dl, Gt); M.model(p, A, t0, G0, tw, Gt, o)
+                 for m in range(3): W[k, m] = A[2, m]+o[0]*A[0, m]+o[1]*A[1, m]
+             wn = w0
+         f = (b+0.5)/16-w0; x = W[0, 0]*(1-f)+W[1, 0]*f; y = W[0, 1]*(1-f)+W[1, 1]*f; z = W[0, 2]*(1-f)+W[1, 2]*f; h = math.sqrt(x*x+y*y+z*z)
+         dc = math.asin(z/h)/d2r; rc = (math.atan2(y, x)/d2r) % 360; j = min(179, int(dc+90)); c1 = O1[j]+min(N1[j]-1, int(rc*N1[j]/360))
+         if not (X[5][b, c1 >> 3] >> (c1 & 7)) & 1: continue
+         # exact place and error ellipse at the middle of this revolution
+-        interpG(tc, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tc, Gt, o)
++        interpG(tc, gt0, gdt, gG, Gt); M.shift(tc, t0, dl, Gt); M.model(p, A, t0, G0, tc, Gt, o)
+         for k in range(6):
+             q[:] = p; q[k] += st[k]; M.model(q, A, t0, G0, tc, Gt, o1); JC[0, k] = (o1[0]-o[0])/st[k]; JC[1, k] = (o1[1]-o[1])/st[k]
+         s00 = sig*sig; s11 = sig*sig; s01 = 0.
+@@ -189,12 +195,12 @@
+                             for i in range(nd):
+                                 if abs(T[i]-tt) < 0.02: dup = True
+                             if dup: continue
+-                            interpG(tt, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tt, Gt, o)
++                            interpG(tt, gt0, gdt, gG, Gt); M.shift(tt, t0, dl, Gt); M.model(p, A, t0, G0, tt, Gt, o)
+                             zz = u[0]*A[2, 0]+u[1]*A[2, 1]+u[2]*A[2, 2]; e0 = (u[0]*A[0, 0]+u[1]*A[0, 1]+u[2]*A[0, 2])/zz-o[0]; e1 = (u[0]*A[1, 0]+u[1]*A[1, 1]+u[2]*A[1, 2])/zz-o[1]
+                             D = s00*s11-s01*s01; mah = (s11*e0*e0-2*s01*e0*e1+s00*e1*e1)/D; ex = math.pi*gate*math.sqrt(max(D, 0.))*AS*AS*dens
+                             if mah < best and ex < emax: best = mah; br = rr; be = ex; bt = tt; bg = g
+             if br < 0 or nd >= 190: break
+-            det[nd] = br; tt, g = row(X, Y, n0, br, rt, u); T[nd] = tt; U[nd] = u; interpG(tt, gt0, gdt, gG, Gt); GG[nd] = Gt; q[:] = p
++            det[nd] = br; tt, g = row(X, Y, n0, br, rt, u); T[nd] = tt; U[nd] = u; interpG(tt, gt0, gdt, gG, Gt); M.shift(tt, t0, dl, Gt); GG[nd] = Gt; q[:] = p
+             c2, N2 = M.fit(U[:nd+1], T[:nd+1], GG[:nd+1], q, A, t0, G0, sig, 4)
+             if c2 > 1e90 or c2-chi > gate+4: break
+             p[:] = q; chi = c2; N = N2; C = np.linalg.inv(N); gs += g; nd += 1; wn = -99
+--- a/gaia/growlinks.py	2026-12-24 11:45:51.000000000 +0000
++++ a/gaia/growlinks.py	2026-12-24 11:52:37.564433734 +0000
+@@ -7,7 +7,7 @@
+ AMAX, GATE, EMAX = float(os.environ.get('AMAX', 1500)), 16.0, float(os.environ.get('EMAX', 5.0))
+ @nb.njit(cache=True)
+ def run(R, r0, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O1, sig, reach, amax, gate, emax, cmax, vmin, O_n, O_v, O_chi, O_s, O_p, O_t0, O_m, O_c4, stat):
+-    mem = np.empty(200, np.int64); g0 = np.empty(3); u = np.empty(3); U = np.empty((4, 3)); T = np.empty(4); GG = np.empty((4, 3)); k = 0
++    mem = np.empty(200, np.int64); dl = np.zeros((2*M.NK+1, 3)); g0 = np.empty(3); u = np.empty(3); U = np.empty((4, 3)); T = np.empty(4); GG = np.empty((4, 3)); k = 0
+     for i in range(len(R)):
+         rr = np.unique(R[i])
+         if len(rr) < 4 or rr[0] < 0: continue
+@@ -17,6 +17,12 @@
+         p = np.zeros(6); p[2] = 1/q; V = (GG[f]+qf*U[f]-GG[e]-qe*U[e])/(T[f]-T[e])
+         for a in range(3): p[3+a] = (A[a, 0]*V[0]+A[a, 1]*V[1]+A[a, 2]*V[2])/q
+         chi, N = M.fit(U, T, GG, p, A, t0, G0, sig, 8)
++        if chi < 1e90 and T[f]-T[e] > 20:               # planets over long seeds
++            for w in range(2):
++                M.perturb(p, A, t0, G0, T[e]-5, T[f]+5, dl)
++                for a in range(4): L.interpG(T[a], gt0, gdt, gG, g0); M.shift(T[a], t0, dl, g0); GG[a] = g0
++                chi, N = M.fit(U, T, GG, p, A, t0, G0, sig, 6)
++                if chi > 1e90: break
+         if not (chi < cmax): continue
+         v2 = (p[3]**2+p[4]**2+p[5]**2)/p[2]**2; X2 = 0.
+         for a in range(3): X2 += (G0[a]+(p[0]*A[0, a]+p[1]*A[1, a]+A[2, a])/p[2])**2
