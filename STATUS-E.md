@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 18:50 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 18:52 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -51,11 +51,10 @@ Updated 18:50 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **S6 1-2 slow (548, 1259): confirmed from the ground in ZTF on the second try** (273 images, S/N 26.4; a 40.9, e 0.111, i 32.7, r 41.0 au; r mag 21.95). The first run with the unchanged method failed (8 usable images); the changed search was written down before later images were listed, and the pass limits stayed the same. The last two forward tests gave 13.1 and 18.1 against 4.7 and 4.5 at 200 shifted places. No match in the lists checked. No independent review yet. S6 1-2 fast (203, 1339): not decided. (1123, 1111): not followed up.
 - S38 1-2: slow z 10.0 at (902, 1743) is NSC0474 (reported by Giorgi, Zenodo 25157200; 0.8 px off), not in the MPC file. Fast z 14.0 is comet C/2017 F2 (PANSTARRS).
 - S6 1-1 fast (661, 1825): **no partner in Sector 33.** The one peak in the box (S33 1-2, z 6.6) fails the joint fit (chi2 173.5), and S33 1-1 has no forward peak in the box. The two CCDs hold 95% of the orbits, so this counts mildly against the peak.
-- **S9 1-1 (313, 693): seen in DECam on three nights of 2019 on one orbit (i 107 deg, r 25 au).** It meets the written rule; no image was fully blind and one of 50 shifted places passed too. Fable review running. Box for S35 camera 2 CCD 3: `results/followup/predictions_s0009_313.json`.
 - The survey run stopped at 18:16 UTC with 26 fields. Report: `SURVEY-E.md`.
 
-- **S37 1-1 (1216, 995), z 10.1: linked candidate with S10 1-1 (630, 773), z 8.2**, and two DECam sources of March 2021 (`results/followup/s0037_1_1_rules.txt`). One orbit: a about 54, e 0.64, i 24.7, r 20.7 au. A further DECam test of July 2021 was not passed. S37 1-1 (1869, 962), z 10.1: open; separate stack 8.5; no partner in the S10 box.
 
+- **S9 1-1 (313, 693): confirmed from the ground and reviewed** (DECam, six nights 2018 to 2020; a 264, i 108.2, q 20.1 au). **S37 1-1 (1216, 995): confirmed from the ground** (five DECam nights, and S10 1-1 as well; a 53.2, e 0.63, i 24.7, r 20.7 au), not reviewed. S6 1-2 (548, 1259): review says stands with changes. S37 1-1 (1869, 962), z 10.1: open. See `SURVEY-E.md`.
 
 ## Fields
 Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the median S/N of injections at V = 20.5. Known objects: on the CCD at mid-sector, V < 22 or found.
