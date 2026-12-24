@@ -11,7 +11,7 @@
 
 ## Not checked
 - No ground images for any peak. No stack with separate code (tool E) for any peak, A and B included.
-- The original observations of 2025 VS38: I used JPL's ephemeris inside its arc.
+- Who else has linked 2025 VS38 with Candidate-5: I did not search for that.
 - Four short-arc objects with planes like A, B or C: 2011 UU412, 1999 DG8, 2009 JU18, 2009 KT36 (the linker's planet table starts in 2018).
 - The joint orbits of A, B and C against SkyDex, GCT and OrbitSift. For C, session K's weak entry GCT0346 is open.
 - Electronic copies of bright moving objects (ghosts) for A and B. Three sectors on one orbit speak against a copy for B; nothing was tested.

@@ -1,5 +1,5 @@
 ## For the lead and session K: MIT Candidate-5 (18:05 UTC)
-**B24 in `results/OBJECTS.md` is very probably 2025 VS38** (11-day arc, November 2025), and is seen in a third sector, S69 1-1 slow (1719.6, 1410.6) z 8.2. Rule pushed first; all three parts pass. `results/part-epoch2/candidate5_is_2025VS38.md`.
+**B24 in `results/OBJECTS.md` is very probably 2025 VS38** (11-day arc, November 2025), and is seen in a third sector, S69 1-1 slow (1719.6, 1410.6) z 8.2. Rule pushed first; all three parts pass; one orbit also fits its 14 original positions from station X05 with three TESS sectors. `results/part-epoch2/candidate5_is_2025VS38.md`.
 **A method worth using on the other links:** JPL's place for a short-arc object is good only inside its own arc. Search JPL for a similar plane (tilt and node), then carry the TESS orbit to that date (`tools/j/vs38.py`, `tools/j/short_arc.py`). The planet table of `tools/c` starts in May 2018.
 
 ## For the lead and sessions F, G, K and Q: linked peaks of S20 1-2 (16:35 UTC)

@@ -13,5 +13,15 @@ Before the test the planes already agreed: JPL i 24, node 54.2; TESS i 24.05, no
 **What it means:** the object Han et al. list as Candidate-5, without ground confirmation, was seen from the ground in November 2025 and has a designation. So the TESS signal is real. The credit for the TESS find belongs to Han et al., and the designation to whoever reported 2025 VS38.
 **Limits:**
 - That our S2 + S29 object is Candidate-5 rests on inclination, distances and CCDs; the paper prints no position.
-- I used JPL's ephemeris inside its own arc in place of the 14 observations, with 3 arcsec errors. It is seen from TESS, not from the Earth's centre as the rule said; this only suits the fitting code.
+- In the test of the rule I used JPL's ephemeris inside its own arc in place of the 14 observations, with 3 arcsec errors (the original ones follow below). It is seen from TESS, not from the Earth's centre as the rule said; this only suits the fitting code.
 - I did not look at who else may have noticed this. Nothing was sent to anyone.
+
+## With the original observations, 18:04 UTC (`tools/j/vs38_obs.py`)
+The Minor Planet Center's public service lists 14 positions of 2025 VS38, all from station X05 (Rubin Observatory), 15 to 26 November 2025, magnitude i about 22.0 to 22.3, r 22.3 to 22.8, g 23.0. One orbit for these 14 and the three TESS tracks:
+
+| Error given to each ground position | chi-square / degrees of freedom | a | e | i | q |
+|---|---|---|---|---|---|
+| 0.3 arcsec | 6.1 / 35 | 44.87 | 0.178 | 24.047 | 36.90 |
+| 0.08 arcsec | 13.0 / 35 | 44.90 | 0.178 | 24.048 | 36.90 |
+
+This step was not in the rule; it replaces the first limit's use of JPL's ephemeris. The observer was placed at the Earth's centre, at most 0.25 arcsec off. The 11 days of ground positions alone leave a and e nearly free. With TESS the arc is 7.2 years.
