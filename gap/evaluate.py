@@ -40,9 +40,21 @@ def false(fields):
         rv = [h['z'] for h in json.load(open(OUT / f'{f}_rev.json'))['peaks'] if h['cross']]; res[f] = dict(copies=n, total=len(z), top=np.sort(z)[::-1][:6].round(2).tolist(), slope=round(float(lam), 2), reversed=np.sort(rv)[::-1][:6]); print(f, res[f])
     print('line, mean per copy (both fields), exponential fit')
     for e, a, b in zip(E, S, X): print(f'{e:.2f} {a:.3f} {b:.4f}')
-    res['table'] = np.c_[E, S, X].round(4).tolist(); ok = [e for e, a, b in zip(E, S, X) if e >= 8 and max(a, b) < .1]; res['line'] = float(ok[0]) if ok else None; print('LINE', res['line']); json.dump(res, open(OUT / 'false.json', 'w'), indent=1, default=list); return res
+    res['table'] = np.c_[E, S, X].round(4).tolist(); ok = [e for e, a, b in zip(E, S, X) if e >= 8 and max(a, b) < .1]; res['line'] = float(ok[0]) if ok else None; print('LINE', res['line']); json.dump(res, open(OUT / 'false_pilot.json', 'w'), indent=1, default=list); return res
+
+
+def false_added(secs):
+    """Added boundaries: pooled exponential fit, expected number summed over all of them (5 copies each)."""
+    E = np.arange(6.5, 10.01, .25); Z = []; res = {}
+    for s in secs:
+        P = [json.load(open(p)) for p in sorted(OUT.glob(f's{s:04}_1_34_sh*.json'))]; z = np.array([h['z'] for q in P for h in q['peaks']]); rv = sorted([h['z'] for h in json.load(open(OUT / f's{s:04}_1_34_rev.json'))['peaks'] if h['cross']])[::-1]
+        assert len(P) == 5; Z.append(z); res[s] = dict(copies=5, n=len(z), top=np.sort(z)[::-1][:4].round(2).tolist(), reversed_n=len(rv), reversed_top=np.round(rv[:3], 2).tolist()); print(s, res[s])
+    z = np.concatenate(Z); lam = 1 / (z - 6.5).mean(); T = [[float(e), round((z >= e).sum() / 5, 3), round(len(z) / 5 * float(np.exp(-lam * (e - 6.5))), 4)] for e in E]; print('slope', round(lam, 2), '| line, sum by count, sum by fit')
+    for t in T: print(*t)
+    res['slope'] = float(lam); res['table'] = T; res['line'] = next((t[0] for t in T if t[0] >= 8 and max(t[1:]) < .1), None); print('LINE', res['line']); json.dump(res, open(OUT / 'false_added.json', 'w'), indent=1); return res
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == 'false': false(sys.argv[2:])
+    if sys.argv[1] == 'added': false_added(list(map(int, sys.argv[2:])))
+    elif sys.argv[1] == 'false': false(sys.argv[2:])
     else: main(float(sys.argv[1]), sys.argv[2:])
