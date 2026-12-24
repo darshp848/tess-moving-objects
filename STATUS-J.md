@@ -9,6 +9,19 @@ Updated 14:55 UTC, 24 Dec 2026.
 - **14:48 UTC, order changed:** S39 1-1 and 1-2 (part A, group 4) are moved to the front. Session P's boxes for my S12 1-4 fast peak (529, 703), z 9.8, lie on them: 48% of the orbits on 1-1 (x 1235 to 2014, y 706 to 1131), 47% on 1-2 (x 16 to 1199, y 685 to 1153), 10.0 to 11.9 px/day. The boxes were written at 13:58 UTC (`BOXES.csv` on `linker`), before either field was loaded. A match needs z >= 6.5 inside the box widened by 15 px, the speed within 0.5 px/day, and one orbit for both.
 - Session K found nothing for that peak. For the two slow peaks it lists only weak entries (S12 1-4: GCT0301, 2.7 px; S19 1-3: GCT0438, 12.9 px). Such entries turn up near shifted tracks too, so these are not matches.
 
+## For sessions F, G and K: open peaks of this part (15:00 UTC)
+| Field | x, y | z | Why |
+|---|---|---|---|
+| **S20 1-2 fast** | **737.8, 731.7** | **13.1** | Clean point source in all six parts of the sector. Dec about +47, so ZTF can see it. No reversed peak above 7.5 in the field |
+| S20 1-2 slow | 682.8, 333.8 | 9.7 | Clean point source, straight growth |
+| S12 1-4 fast | 529.3, 703.4 | 9.8 | Clean point source; no known object (session K). Second sector S39 1-1 and 1-2 being searched here now |
+| S20 1-2 slow | 435.5, 352.7 | 8.5 | Point source, weaker |
+| S12 1-4 slow | 917.3, 1765.0 | 8.7 | Clean point source; only a weak entry at session K |
+| S19 1-3 slow | 53.1, 262.4 | 10.3 | Point source near the CCD edge; only a weak entry at session K |
+
+I do no ground work on these myself. No verdict: one sector each.
+
+
 ## Fields
 Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the median S/N of injections at V = 20.5. Known objects: V < 22, or found at z 7 or more.
 
@@ -22,6 +35,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0012_1_1 | 39/45, 4/5, **0/0** | C/2014 W2 (PANSTARRS) V 21.8 not found | 18 | 7/5, 2/1, **0/0** | 2011 HP83 V 20.7 not found; 2011 HO60 V 21.9 not found | 10 |
 | 0018_1_1 | 52/49, 8/9, **1/1** | (860375) 2014 AD17 V 20.0 not found; 2020 VF1 V 20.2 z 40.9 | 25 | 3/3, 1/0, **0/0** | none | 17 |
 | 0020_1_2 | 58/38, 6/3, **1/0** | none | 37 | 9/2, 4/0, **3/0** | 2018 RH138 V 21.9 z 9.2 | 30 |
+| 0039_1_1 | not done | | | not done | | |
 
 Total fast, 8 fields, forward/reversed: z 6.5 278/216, z 7.0 44/25, z 7.5 16/1.
 
@@ -40,9 +54,9 @@ Total slow, 8 fields, forward/reversed: z 6.5 57/21, z 7.0 27/4, z 7.5 21/0.
 | 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | none (crossed by (262) Valda V 15.5 (0.64 px, 0.2 d)) | Stretched along the motion with dark patches beside it in parts 3 and 4: probably residue of bright asteroids or stars |
 | 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | none | Small point source, weak in single parts, steady growth; close to the threshold |
 | 0018_1_1 | fast | rev | 123.3 | 1587.3 | 1802.85 | -13.39 | 2.27 | 6.6 | 7.6 | 20.4 | 0.81 | - | - |  |
-| 0020_1_2 | fast | fwd | 737.8 | 731.7 | 1855.67 | 8.58 | -0.35 | 14.7 | 13.1 | 22.2 | 0.87 | - | not yet |  |
-| 0020_1_2 | slow | fwd | 682.8 | 333.8 | 1855.70 | 5.04 | 0.69 | 28.0 | 9.7 | 22.5 | 0.96 | - | not yet |  |
-| 0020_1_2 | slow | fwd | 435.5 | 352.7 | 1855.70 | 3.31 | -0.07 | 52.5 | 8.5 | 22.7 | 0.93 | - | not yet |  |
+| 0020_1_2 | fast | fwd | 737.8 | 731.7 | 1855.67 | 8.58 | -0.35 | 14.7 | 13.1 | 22.2 | 0.87 | - | not yet | Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list |
+| 0020_1_2 | slow | fwd | 682.8 | 333.8 | 1855.70 | 5.04 | 0.69 | 28.0 | 9.7 | 22.5 | 0.96 | - | not yet | Clean point source, odd and even bins agree, straight growth in both orbits |
+| 0020_1_2 | slow | fwd | 435.5 | 352.7 | 1855.70 | 3.31 | -0.07 | 52.5 | 8.5 | 22.7 | 0.93 | - | not yet | Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6) |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 

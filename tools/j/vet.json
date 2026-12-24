@@ -6,5 +6,8 @@
  "0031_1_3 fast fwd 198 1107": "Broad and stretched along the motion, wider than a star, most signal from the first half: probably residue of bright asteroids",
  "0027_1_3 fast fwd 2035 756": "Residue: almost all of the signal in one step at BTJD 2042 beside a bright streak at the CCD edge",
  "0027_1_3 fast fwd 849 1077": "Stretched along the motion with dark patches beside it in parts 3 and 4: probably residue of bright asteroids or stars",
- "0027_1_3 fast fwd 1533 1955": "Small point source, weak in single parts, steady growth; close to the threshold"
+ "0027_1_3 fast fwd 1533 1955": "Small point source, weak in single parts, steady growth; close to the threshold",
+ "0020_1_2 fast fwd 738 732": "Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list",
+ "0020_1_2 slow fwd 683 334": "Clean point source, odd and even bins agree, straight growth in both orbits",
+ "0020_1_2 slow fwd 435 353": "Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6)"
 }
