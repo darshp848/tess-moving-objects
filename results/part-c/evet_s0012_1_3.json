@@ -1,0 +1,23 @@
+[
+{
+"mode": "fast",
+"dir": "fwd",
+"x": 1561.3,
+"y": 1530.1,
+"vx": 14.04,
+"vy": 0.32,
+"z": 7.59,
+"known": [],
+"e_sn": 4.92,
+"e_local": 4.72,
+"quarters_raw": [
+5.34,
+1.8,
+2.52,
+5.24
+],
+"flux": 0.657,
+"opposite": 3.12,
+"supported": false
+}
+]

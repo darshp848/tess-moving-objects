@@ -1,10 +1,12 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 11:22 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 11:52 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
 - Side work (tool E) and its tests: `results/tool-e/README.md`.
+- **For the lead, Sector 13 camera 1 CCD 3, slow range:** three forward peaks at z 8.7, 8.7 and 7.8 (V about 22.2 to 22.4, 30 to 36 au) with no reversed peak above 7. The first two look point-like and grow steadily in both orbits. Tool D gives one weak idea for the peak at (995, 1995): 2025 NA550, a 34 day arc, only if it is moved 26 deg along its orbit. Sector 39 (camera 1, CCD 3 or 4) sees this part of the sky again; a joint fit there is the test.
+- **Known object listed in the wrong place:** 2025 NP607 is at (935.6, 1279.4) in the list from `search/known.py`, but tool D matches it to the peak at (954.2, 1281.8), z 8.9, within 0.4 px. So this peak is a known object, found blind. Objects with positions off by this much in `known.py` can look unmatched.
 
 
 ## Fields
@@ -13,17 +15,29 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | Field | Fast counts | Known, fast | Depth | Slow counts | Known, slow | Depth |
 |---|---|---|---|---|---|---|
 | 0012_1_3 | 25/25, 3/3, **2/0** | 2003 HM57 V 20.4 z 19.3; 2010 EO65 V 21.3 not found | 14 | 3/6, 1/0, **1/0** | 2010 KZ39 V 20.7 z 7.6 | 8 |
-| 0013_1_3 | not done | not done |
-| 0007_1_4 | not done | not done |
+| 0013_1_3 | 38/28, 8/5, **4/1** | Amycus V 20.9 z 8.6; 2022 OU15 V 21.9 z 9.6; 2025 NP607 V 21.9 not found | 24 | 14/4, 6/0, **3/0** | 2025 NU191 V 21.8 not found | 16 |
+| 0007_1_4 | 21/15, 4/2, **4/0** | 2013 WV107 V 20.3 z 35.2; 2014 WW508 V 22.3 z 7.1 | 33 | 8/3, 4/1, **4/1** | 2021 CK46 V 22.1 z 7.8 | 25 |
 | 0011_1_3 | 37/27, 7/5, **4/1** | 2010 EU65 V 21.4 z 13.1; 2014 CN23 V 21.7 z 9.6 | 28 | 3/5, 3/0, **2/0** | Goibniu V 19.9 z 43.9; 2004 EW95 V 20.9 z 22.1; 2025 MY349 V 21.8 not found; 2014 GF54 V 22.1 z 7.4 | 21 |
+| 0020_1_4 | not done | not done |
 
-Totals at z >= 7.5, known objects included: fast 6 forward, 1 reversed; slow 3 forward, 0 reversed.
+Totals at z >= 7.5, known objects included: fast 14 forward, 2 reversed; slow 10 forward, 1 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D here runs without the list of recently reported objects (`supp.json`), so that check is still open. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
 
 | Field | Range | x | y | BTJD | vx | vy | Delta au | z | Tool D | E stack |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 0012_1_3 | fast | 1561.3 | 1530.1 | 1639.51 | 14.04 | 0.32 | 9.8 | 7.6 | nothing | not run |
+| 0012_1_3 | fast | 1561.3 | 1530.1 | 1639.51 | 14.04 | 0.32 | 9.8 | 7.6 | nothing | 4.9 no |
+| 0013_1_3 | fast | 954.2 | 1281.8 | 1668.90 | 8.83 | -0.07 | 14.5 | 8.9 | MATCH 2025 NP607, WEAK C/2005 G2 (SOHO) | not run |
+| 0013_1_3 | fast | 1868.0 | -1.0 | 1668.90 | 16.77 | 3.79 | 5.2 | 7.6 | nothing | not run |
+| 0013_1_3 | slow | 868.5 | 1928.2 | 1668.93 | 4.06 | 0.15 | 33.4 | 8.7 | WEAK 2025 NA550 | not run |
+| 0013_1_3 | slow | 994.7 | 1995.3 | 1668.93 | 4.48 | -0.03 | 36.2 | 8.7 | WEAK 2025 NA550, CROSS (38270) Wettzell, CROSS (79733) 1998 SU134 | not run |
+| 0013_1_3 | slow | 1527.8 | 1959.3 | 1668.93 | 4.59 | 0.37 | 29.6 | 7.8 | nothing | not run |
+| 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32 | -1.69 | 20.9 | 8.1 | not run | not run |
+| 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03 | 2.53 | 5.3 | 8.0 | not run | not run |
+| 0007_1_4 | fast | 1711.7 | 1679.4 | 1503.87 | 14.41 | -0.37 | 8.3 | 7.6 | not run | not run |
+| 0007_1_4 | slow | 335.8 | 1813.4 | 1503.89 | 3.52 | 0.19 | 38.0 | 11.3 | not run | not run |
+| 0007_1_4 | slow | 783.8 | 1741.8 | 1503.89 | 3.34 | 0.24 | 41.1 | 8.4 | not run | not run |
+| 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | not run | not run |
 | 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | not run |
 | 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | not run |
