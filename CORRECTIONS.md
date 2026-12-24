@@ -2,6 +2,21 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 2, 24 December 2026, 09:43 to 09:48 UTC
+
+**`PROTOCOL.md` on `lead`, step 5: "all bound orbits (transverse speed up to 1.26 times the circular speed) moving eastward". WRONG in the word "all".**
+- A bound orbit can have up to 1.41 times the circular speed. The code (`search/geom.py`, `vmax = sqrt(1.6 GM / r)`, and `V @ east > 0`) leaves out (a) every object going round the Sun backwards (retrograde) and (b) very stretched orbits near their closest point (eccentricity over about 0.6).
+- This matters: in the JPL Centaur list, of 73 known objects brighter than V 21.5 at 7 to 22 au on 1 July 2019, 4 are retrograde (2008 YB3, 2014 AT28, 2016 FH13, 2011 GN27) and 1 is too fast (2018 RR2). About 7% of known ones. 2008 YB3 is on the lead's list of bright test objects and this search cannot find it.
+- Injections use the same limits, so the completeness figure cannot show this loss.
+- Correct wording: "bound orbits that go round the Sun the same way as the planets, up to 1.26 times circular speed". `REPORT.md` must name retrograde Centaurs as not searched. MIT also searched only forward orbits ([2611.18452](https://arxiv.org/abs/2611.18452), sec. 2.2, inclination up to 60 degrees).
+- Sure about the code and the counts. My counts use two-body motion and no phase term.
+
+**Checked and right:**
+- `LITERATURE.md` (lead): Rubin forecast of 7 to 12 times more Centaurs, 1,200 to 2,000 ([2506.02779](https://arxiv.org/abs/2506.02779), abstract). It is a forecast for ten years.
+- `SKY.md` (gaia-c) and `LITERATURE.md`: Brown et al. 2015 used only Galactic latitudes above 20 degrees and was nearly complete in the south only to V 18.6; the early Rubin search left out the band within 10 degrees of the Milky Way. Both as stated in [Holman et al. 2026](https://arxiv.org/abs/2610.38693), sec. 9.1 and 10.
+
+**Not reached:** the MPC recent-circulars page refused the fetch tool (HTTP 403), so no circular check this round.
+
 ## Round 1, 24 December 2026, 09:38 to 09:42 UTC
 
 ### Fix these
