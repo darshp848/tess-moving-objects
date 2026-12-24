@@ -35,8 +35,8 @@ if wait: L += ['', 'Claimed, not finished: ' + ', '.join(wait) + '.']
 hd = ['| Peak | x, y | vx, vy | delta | z | V | shape | Note |', '|---|---|---|---|---|---|---|---|']
 def tab(P): return [f"| {p['key']} | {p['x']}, {p['y']} | {p['vx']}, {p['vy']} | {p['delta']} | {p['z']} | {p['V']} | {p['shape']} | {p['known'] or p['note']} |" for p in P]
 L += ['', '## Forward peaks, z >= 7.5, no known object found by `search/known.py`', "The full known-object check belongs to session K. V is the value printed by the vetting step.", '', *hd, *tab(sorted((p for p in peaks if p['dir'] == 'fwd' and not p['known']), key=lambda p: -p['z'])), '', '## Forward peaks that match a known object', '', *hd, *tab([p for p in peaks if p['dir'] == 'fwd' and p['known']]), '', '## Reversed peaks, z >= 7.5', '', *hd, *tab([p for p in peaks if p['dir'] == 'rev'])]
-on = [(n, m, o) for n, m, o in known if o['on_chip'][1] - o['on_chip'][0] > 20]
-L += ['', '## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days', '', '| V | in range | found (any z >= 6) | found z >= 7.5 |', '|---|---|---|---|']
+on = [(n, m, o) for n, m, o in known if o['on_chip'][1] - o['on_chip'][0] > 20 and o['r'] > 4]
+L += ['', '## Known objects in the speed range, V < 22.5, farther than 4 au from the Sun, on the CCD for more than 20 days', '', '| V | in range | found (any z >= 6) | found z >= 7.5 |', '|---|---|---|---|']
 for a, b in ((0, 20), (20, 21), (21, 21.5), (21.5, 22), (22, 22.5)):
     q = [o for *_, o in on if a <= o['V'] < b]; L.append(f"| {a} to {b} | {len(q)} | {sum(o['z'] is not None for o in q)} | {sum((o['z'] or 0) >= 7.5 for o in q)} |")
 mb = [f"{n} {m} {o['name']} V {o['V']:.1f}" for n, m, o in on if o['z'] is None and o['V'] < 21.5]

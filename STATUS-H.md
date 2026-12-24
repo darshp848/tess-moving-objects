@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-17:20 UTC, 24 Dec 2026.
+17:26 UTC, 24 Dec 2026.
 
 Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -127,14 +127,12 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0031_1_1_fast_rev1 | 1494.1, 949.2 | 8.26, -1.22 | 24.8 | 7.78 | 23.1 | 0.75 | Star ghost or scattered light in the second orbit: noisy bins, broad gradients, jumps. Beside a bleeding star |
 | s0031_1_1_fast_rev2 | 1786.4, 1373.0 | 13.59, -0.14 | 7.6 | 7.51 | 22.6 | 0.8 | Point-like with steady growth, apart from a wide patch in part 5/6. A reversed peak can look almost as good as a real one: a clean picture near 7.5 proves little |
 
-## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
+## Known objects in the speed range, V < 22.5, farther than 4 au from the Sun, on the CCD for more than 20 days
 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
-| 0 to 20 | 4 | 3 | 3 |
+| 0 to 20 | 3 | 3 | 3 |
 | 20 to 21 | 5 | 5 | 5 |
 | 21 to 21.5 | 7 | 7 | 7 |
 | 21.5 to 22 | 16 | 16 | 16 |
 | 22 to 22.5 | 28 | 17 | 12 |
-
-Brighter than V 21.5 and not found: s0027_1_1 slow 2024 GQ9 V 19.9.
