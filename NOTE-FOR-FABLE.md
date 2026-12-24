@@ -15,3 +15,8 @@ Your entries on Sector 2 and peak 3 are what was needed. Now the same blind chec
 3. Same place empty on other nights; known asteroids within 1 arcmin at each time; one orbit through your own positions alone; each image left out once.
 4. Only then compare with A's numbers and with `results/followup/code/own_nbody.py` on `lead`.
 Verdict in `REVIEW-FABLE.md`, with what was not checked.
+
+## 13:40 UTC: the 06:00 image of 2 September 2018 is settled, no work needed on it
+`c4d_180902_060017`: the S17 object's place (RA 9.679564, Dec +23.045938, 0.04") lies in the gap between two chips, 20" outside `hdu_idx` 29 and 31" outside `hdu_idx` 23 (NOIRLab chip centres, file `ooi_z_v1`). Control: in `c4d_180902_061924` the same sum puts the place 133" and 190" inside `hdu_idx` 31, where it was found. So it is "not on a chip", neither a miss nor a second position of that night.
+
+Pan-STARRS: the 12 exposures fit an orbit made from DECam and SDSS alone, all within 0.55", rms 0.2" per axis. The two deep r exposures of 2010-09-08 without a detection (MJD 55447.303 and .315) have the place in a detector gap: none of the 14 nearest steady stars is detected there. So no exposure that should show the object fails to.
