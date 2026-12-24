@@ -1,0 +1,10 @@
+first and one later 6.5 298 21.281
+any two 6.5 314 21.316
+line 9.8 start S19                  313 found V50 21.342  against first and one later 6.5: +0.062 +- 0.027  against any two 6.5: +0.027 +- 0.033
+line 9.8 start S19 or S59           335 found V50 21.405  against first and one later 6.5: +0.125 +- 0.034  against any two 6.5: +0.090 +- 0.032
+line 9.8 start any                  346 found V50 21.435  against first and one later 6.5: +0.155 +- 0.035  against any two 6.5: +0.120 +- 0.033
+line 9.8 start any or any two 6.5   367 found V50 21.455  against first and one later 6.5: +0.175 +- 0.032  against any two 6.5: +0.140 +- 0.027
+line 10.1 start S19                  306 found V50 21.323  against first and one later 6.5: +0.042 +- 0.026  against any two 6.5: +0.007 +- 0.031
+line 10.1 start S19 or S59           328 found V50 21.376  against first and one later 6.5: +0.096 +- 0.031  against any two 6.5: +0.061 +- 0.030
+line 10.1 start any                  339 found V50 21.408  against first and one later 6.5: +0.127 +- 0.033  against any two 6.5: +0.092 +- 0.031
+line 10.1 start any or any two 6.5   360 found V50 21.429  against first and one later 6.5: +0.148 +- 0.030  against any two 6.5: +0.113 +- 0.026

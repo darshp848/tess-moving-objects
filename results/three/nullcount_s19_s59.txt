@@ -1,0 +1,24 @@
+null_0.json peaks 34 sets 500.0
+null_s59_0.json peaks 28 sets 250.0
+9.4 false passes [70, 22] per pilot 0.228 upper 95% 0.277
+9.5 false passes [61, 20] per pilot 0.202 upper 95% 0.250
+9.6 false passes [49, 16] per pilot 0.162 upper 95% 0.205
+9.7 false passes [40, 14] per pilot 0.136 upper 95% 0.177
+9.8 false passes [31, 13] per pilot 0.114 upper 95% 0.153
+9.9 false passes [24, 9] per pilot 0.084 upper 95% 0.118
+10.0 false passes [21, 9] per pilot 0.078 upper 95% 0.111
+10.1 false passes [19, 7] per pilot 0.066 upper 95% 0.098
+10.2 false passes [18, 6] per pilot 0.060 upper 95% 0.090
+10.3 false passes [16, 5] per pilot 0.052 upper 95% 0.081
+10.4 false passes [13, 4] per pilot 0.042 upper 95% 0.069
+10.5 false passes [12, 3] per pilot 0.036 upper 95% 0.062
+10.6 false passes [12, 3] per pilot 0.036 upper 95% 0.061
+10.7 false passes [11, 3] per pilot 0.034 upper 95% 0.059
+10.8 false passes [10, 3] per pilot 0.032 upper 95% 0.056
+10.9 false passes [9, 3] per pilot 0.030 upper 95% 0.055
+11.0 false passes [8, 3] per pilot 0.028 upper 95% 0.052
+11.1 false passes [7, 3] per pilot 0.026 upper 95% 0.049
+11.2 false passes [7, 2] per pilot 0.022 upper 95% 0.044
+11.3 false passes [6, 2] per pilot 0.020 upper 95% 0.042
+11.4 false passes [3, 2] per pilot 0.014 upper 95% 0.035
+11.5 false passes [2, 2] per pilot 0.012 upper 95% 0.032

@@ -24,6 +24,6 @@ def hit(D, l):
 V0 = {}
 for nm, g in (('first and one later 6.5', P), ('any two 6.5', two)): V0[nm] = v50(g, V)[0], np.array([v50(g[k], V[k])[0] for k in K]); print(nm, g.sum(), round(V0[nm][0], 3))
 for l in map(float, sys.argv[1:]):
-    f1 = hit(D[0], l); f = f1 | hit(D[1], l) | hit(D[2], l)
-    for nm, g in (('start S19', f1), ('start any', f), ('start any or any two 6.5', f | two)):
+    f1 = hit(D[0], l); f2 = f1 | hit(D[1], l); f = f2 | hit(D[2], l)
+    for nm, g in (('start S19', f1), ('start S19 or S59', f2), ('start any', f), ('start any or any two 6.5', f | two)):
         x = np.array([v50(g[k], V[k])[0] for k in K]); print(f'line {l} {nm:26} {g.sum()} found V50 {v50(g, V)[0]:.3f} ', '  '.join(f'against {q}: {v50(g, V)[0]-V0[q][0]:+.3f} +- {np.nanstd(x-V0[q][1]):.3f}' for q in V0), flush=True)

@@ -1,0 +1,6 @@
+present rule                                                298 V50 21.281 gain +0.000 +- 0.000
+joint 9.8, no first line (not a possible search)            397 V50 21.521 gain +0.240 +- 0.033
+joint 9.8, best sector 6.0                                  397 V50 21.521 gain +0.240 +- 0.033
+joint 9.8, best sector 6.0, others 3                        385 V50 21.506 gain +0.225 +- 0.034
+joint 9.8, first sector 6.0, others 3                       370 V50 21.450 gain +0.170 +- 0.031
+any two of three 6.5, blind                                 314 V50 21.316 gain +0.035 +- 0.016
