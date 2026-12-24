@@ -115,7 +115,7 @@ def main(n):
             k = (w == s['who']) & (fr > .6); res['plants'].append(dict(who=s['who'], V=round(s['V'], 2), n=int(k.sum()), **{f'found_{t}_floor{fl:g}': int((Z[fl][k] >= t).sum()) for fl in (6.0, 5.0) for t in (6.5, 7.5)}, z_quartiles=[round(float(q), 1) for q in np.percentile(Z[5.0][k], [25, 50, 75])])); print('  PLANTS', res['plants'][-1], flush=True)
         try:
             from refloor import fixed
-            K = [i for i, o in enumerate(I) if o['frac'] > .6][::4]; m2 = FP.meta; tr = (m2['bins'][0]['btjd'] + m2['bins'][-1]['btjd']) / 2; Y = []
+            K = [i for i, o in enumerate(I) if o['frac'] > .6][::3]; m2 = FP.meta; tr = (m2['bins'][0]['btjd'] + m2['bins'][-1]['btjd']) / 2; Y = []
             for i in K:
                 o = I[i]; T = geom.Tile(FP.w, o['x'], o['y'], FP.t, FP.obs, tr); Y.append(T.path(o['delta'], o['va'], o['vb'], vr=o['vr']) + [o['x'], o['y']])
             fx = fixed.rescore(d, FP, np.array(Y), nctl=16)

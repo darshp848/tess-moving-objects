@@ -8,7 +8,7 @@ for d in D:
     kn = {fl: {name(h): (h['z'], h['known'][0]['V'], h['known'][0]['sep']) for h in reversed(L[fl]['peaks']['fwd']) if h['good'] and h.get('known')} for fl in L}; new = {k: v for k, v in kn['5.0'].items() if k not in kn['6.0']}
     for fl in ('6.0', '5.0'):
         c = L[fl]['count']; T1.append(f"| {n} | {fl} | {c['fwd']['6.5']} / {c['fwd']['7']} / {c['fwd']['7.5']} | {c['rev']['6.5']} / {c['rev']['7']} / {c['rev']['7.5']} | {len(kn[fl])}{'' if fl == '6.0' or not new else ', new: ' + ', '.join(f'{k} (V {v[1]:.1f}, z {v[0]:.1f}, {v[2]} px off)' for k, v in new.items())} |")
-    pl = {q['who']: q for q in d.get('plants', [])}; fo = {q['who']: q for q in d.get('rescored', []) if q['dir'] == 'place'}; pf = {q['who']: q for q in d.get('plants_forced', [])}; lk = [q for q in d.get('links', []) if 'chance' not in q]; ch = {q['chance']['who']: q['chance'] for q in d.get('links', []) if 'chance' in q}
+    pl = {q['who']: q for q in d.get('plants', [])}; fo = {q['who']: q for q in d.get('rescored', []) if q['dir'] == 'place'}; pf = {q['who']: q for q in d.get('plants_forced', []) if q['n']}; lk = [q for q in d.get('links', []) if 'chance' not in q]; ch = {q['chance']['who']: q['chance'] for q in d.get('links', []) if 'chance' in q}
     for b in d['boxes']:
         ex = b['x'][0] == b['x'][1]; f5, f6 = [sorted([h for h in b['found'][k] if h['good'] and h['z'] >= (6.0 if ex else 6.5)], key=lambda h: -h['z']) for k in ('5.0', '6.0')]; old = {(h['x'], h['y']) for h in f6}
         tx = '; '.join(f"({h['x']:.1f}, {h['y']:.1f}) z {h['z']:.2f}{'' if (h['x'], h['y']) in old else ' NEW with 5.0'}{' = ' + h['known'][0] if h['known'] else ''}" for h in f5) or 'nothing'
