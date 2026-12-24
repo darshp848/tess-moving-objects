@@ -61,9 +61,11 @@ Order: S20 1-1, S2 1-1, S21 1-1, S11 1-4, S8 1-1, S8 1-2, S28 1-4, S28 1-2, S47 
 
 Correction 17:29: A21 (S6 1-2) is not a test for S33 1-1. Its ZTF orbit puts it at x 2061, off the chip (`refloor/places2.csv`). The peak of S33 1-1 at (1762, 1448), z 7.2, in its older box is not A21.
 
-## Forced score at a known place (written 17:38 UTC)
+## Forced score at a known place (written 17:36 UTC)
 Task 4 of `tasks/repairs.md`. `refloor/fixed.py` scores a track with a template that went through the same star subtraction as the data ("fixed") and with the plain template ("base"). It is written anew from the text of GPT-6.3 Astra; his code is not in the repository.
 **One result was seen before this rule: A3 in S59 1-4** at the place of its ground orbit, 8.8 (fixed) and 7.5 (base), 40 displaced copies, highest 3.6. So for A3 this is not a test with a rule written first.
 For all others from now on: 300 displaced copies (10 to 110 px away, same speed). "Light at the known place": fixed S/N of 5 or more and higher than every copy. Expected value: the median of the planted objects of the same field, scored the same way. Under half of that is a contradiction to the object's brightness. Nothing is fitted: the path is that of the ground orbit.
 A forced score is never a blind detection and does not count as a match in the table.
 The 50 best forward and reversed peaks of each field are scored again too. That only sorts peaks; no limit is set on it here, and no peak is accepted or dropped by it.
+
+Added 17:37 UTC, before loading: S19 1-4, whole CCD, as a second known answer. 2003 UP292 is in no list with floor 6.0; `methods` measured a true z of 6.8 to 7.2 for it. Test: is it in the list with floor 5.0, within 5 px of its JPL place? A3 is there too (z 9.8 on file). No objects are planted.
