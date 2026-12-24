@@ -12,7 +12,7 @@
 ## Peaks worth the lead's attention
 | Field | x, y | vx, vy | delta | z | What |
 |---|---|---|---|---|---|
-| **S11 1-2 fast** | 223.9, 1537.9 | -16.52, -1.31 | 5.5 | 10.5 | r 6.5 au, a about 8.8, e 0.27, i 18.8. Nothing known. **One DECam night (27 April 2019, r and z) shows a source with the predicted motion**, 0 of 200 shifted places pass. VST images of June 2019 show nothing but would have found only half. A lead, not a confirmation: `results/followup/s11_1_2_R.md` |
+| **S11 1-2 fast** | 223.9, 1537.9 | -16.52, -1.31 | 5.5 | 10.5 | r 6.5 au, a about 8.8, e 0.27, i 18.8. Nothing known. **One DECam night (27 April 2019, r and z) shows a source with the predicted motion**, 0 of 200 shifted places pass. VST images of June 2019 show nothing but would have found only half. **Linked candidate** (one sector and one ground night), not reviewed: `results/followup/s11_1_2_R.md` |
 | **S32 1-2 fast** | 814.7, 1533.2 | -7.71, 1.26 | 19.2 | 8.3 | Nothing known. **S5 1-2 has a z 6.8 peak at (758.9, 696.6) with the place and motion one orbit asks for** (a about 19, e 0.4, i 46.8, r 19.9 au). **Linked candidate:** joint orbit a 17.6 +- 0.3, e 0.34, i 46.7, r 19.9 au, 0.04 chance links expected. DECam and ZTF tests under way: `results/followup/s32_1_2_815_1533.md` |
 | S11 1-2 slow | 1847.8, 1333.3 | -4.45, -0.26 | 29.1 | 9.6 | **No match in S38 1-2**, which held 100% of its orbits at the same depth: probably not real |
 | S38 1-2 slow | 901.6, 1743.2 | -3.42, -0.27 | 40.5 | 10.0 | NSC0474 = GCT0229, reported by F. Giorgi and G. Cerati without designation: 0.8 px, same speed, direction, brightness. Not our find |
