@@ -1,0 +1,18 @@
+two-body: within 1.5 deg 761 ; of these V < 25: 741
+100 done, 24 s
+200 done, 46 s
+300 done, 68 s
+400 done, 82 s
+500 done, 104 s
+600 done, 127 s
+700 done, 150 s
+Horizons places: 741 ; no answer: 0 []
+within 120 arcsec of the CFHT source: []
+nearest five:
+   (645079) 2007 EO29           436 arcsec (+376 E +222 N), rate -6.0 -3.9 arcsec/h, V 22.2; two-body place was 0.56 deg off
+   2025 OH795                   504 arcsec (+205 E +460 N), rate -8.0 -3.2 arcsec/h, V 24.0; two-body place was 0.68 deg off
+   (782484) 2014 EL60           517 arcsec (+517 E +20 N), rate -5.8 -5.5 arcsec/h, V 22.1; two-body place was 0.50 deg off
+   (664124) 2008 EW76           529 arcsec (+490 E +200 N), rate -6.9 -0.7 arcsec/h, V 22.7; two-body place was 0.06 deg off
+   (275406) 2011 BR48           531 arcsec (+331 E -415 N), rate -3.6 -7.5 arcsec/h, V 21.5; two-body place was 0.22 deg off
+two-body error for this set (Horizons distance minus two-body distance): median 1976 arcsec, 95% 12609 arcsec, max 373116 arcsec
+slower than 6 arcsec/h within 30 arcmin: [('(336791) 2011 CR54', 552, -2.2, -4.6, 22.021), ('2017 BG15', 609, 0.9, -3.6, 22.559), ('2023 VU32', 738, -3.9, -4.3, 22.76), ('(693859) 2015 MO201', 766, 4.5, -0.4, 21.644), ('(700075) 1998 TV38', 795, 3.2, -0.1, 21.993), ('(374461) 2005 XW49', 1001, -3.1, -3.8, 21.384), ('(477355) 2009 UX79', 1131, 1.4, -1.5, 21.613), ('2017 PE71', 1383, 1.7, -1.2, 22.823), ('(223693) 2004 RG16', 1504, -0.8, -3.9, 20.477), ('2016 GT359', 1540, -3.9, -2.4, 22.427), ('(575029) 2011 FD78', 1613, -2.0, 1.3, 21.333), ('(153787) 2001 VM65', 1648, 3.0, -1.5, 19.563)]

@@ -25,7 +25,7 @@ z = np.sin(w) * np.sin(i) * xp + np.cos(w) * np.sin(i) * yp; e_ = np.radians(23.
 g = (K[0, 3].compute(JD) + K[3, 399].compute(JD)) / AU; hel = np.array([x, y, z]); X = hel + (K[0, 10].compute(JD) / AU - g)[:, None]; dist = np.linalg.norm(X, axis=0); r = np.linalg.norm(hel, axis=0)
 ra = np.degrees(np.arctan2(X[1], X[0])) % 360; de = np.degrees(np.arcsin(X[2] / dist)); sep = np.degrees(np.arccos(np.clip(np.sin(np.radians(de)) * np.sin(np.radians(DE0)) + np.cos(np.radians(de)) * np.cos(np.radians(DE0)) * np.cos(np.radians(ra - RA0)), -1, 1)))
 V = H + 5 * np.log10(np.maximum(r * dist, 1e-3)) + 0.5        # 0.5 mag for phase, rough
-sel = np.where(ok & (sep < 1.5) & (V < 25))[0]; print('two-body: within 1.5 deg', int((ok & (sep < 1.5)).sum()), '; of these V < 25:', len(sel), flush=True)
+R0, R1, VL = [float(v) for v in (sys.argv[4:7] if len(sys.argv) > 6 else (0, 1.5, 25))]; sel = np.where(ok & (sep >= R0) & (sep < R1) & (V < VL))[0]; print('two-body: %.1f to %.1f deg' % (R0, R1), int((ok & (sep >= R0) & (sep < R1)).sum()), '; of these V < %.1f:' % VL, len(sel), flush=True)
 def one(j):
     nm = names[j]; m = re.match(r'\((\d+)\)', nm); cmd = f"'{m[1]};'" if m else f"'DES={nm};'"
     q = dict(format='text', COMMAND=cmd, OBJ_DATA="'NO'", MAKE_EPHEM="'YES'", EPHEM_TYPE="'OBSERVER'", CENTER="'568'", TLIST=f"'{JD}'", QUANTITIES="'1,3,9'", ANG_FORMAT="'DEG'", CSV_FORMAT="'YES'")
