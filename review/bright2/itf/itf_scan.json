@@ -1,0 +1,182 @@
+{
+ "file": "MPC itf.txt.gz, fetched 2026-12-24 14:27 UTC, Last-Modified 13:27 UTC, 129,027,827 bytes",
+ "observations_read_2010_on_south": 3563559,
+ "sector_window_S1": {
+  "window": [
+   "2018-07-25",
+   "2018-08-22"
+  ],
+  "plus_minus_days": 30,
+  "observations_within_3arcmin": 0,
+  "within_10arcmin": 0,
+  "within_1deg": 0,
+  "tracklets": [],
+  "shifted_strips_counts_within_3arcmin": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "track_rate_arcsec_per_day": [
+   -174.94562285521485,
+   -103.86169888945415
+  ]
+ },
+ "sector_window_S29": {
+  "window": [
+   "2020-08-26",
+   "2020-09-22"
+  ],
+  "plus_minus_days": 30,
+  "observations_within_3arcmin": 0,
+  "within_10arcmin": 0,
+  "within_1deg": 0,
+  "tracklets": [],
+  "shifted_strips_counts_within_3arcmin": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "track_rate_arcsec_per_day": [
+   -140.1299479855913,
+   -56.21138235459729
+  ]
+ },
+ "one_body_orbit_2010_2026": {
+  "strip": "half-width 2 arcmin + 1.5 arcmin per year from the nearer sector, at most 20 arcmin",
+  "observations_in_strip": 6,
+  "tracklets": [
+   {
+    "tracklet": "P11Yr4x",
+    "station": "F51",
+    "date": "2024-09-09 12:30",
+    "n": 4,
+    "mag": [
+     22.24,
+     22.17,
+     22.12,
+     22.31
+    ],
+    "offset_E": -284.07458343872725,
+    "offset_N": -60.54873122030209,
+    "dist_arcsec": 290.5015994026695,
+    "track_rate_E": -120.55800857112412,
+    "track_rate_N": -92.71717701540155,
+    "obs_rate_E": -248.10306058458926,
+    "obs_rate_N": -522.9744322546751,
+    "rate_ratio": 3.8059679898451213,
+    "angle_deg": 27.05728671011365,
+    "motion_fits": false
+   },
+   {
+    "tracklet": "P12g9xI",
+    "station": "F51",
+    "date": "2025-10-01 11:31",
+    "n": 2,
+    "mag": [
+     21.45,
+     21.53
+    ],
+    "offset_E": -543.3022181361823,
+    "offset_N": -164.47398790824116,
+    "dist_arcsec": 567.652367714176,
+    "track_rate_E": -154.27965222964116,
+    "track_rate_N": -69.35104929584045,
+    "obs_rate_E": -641.3659796398717,
+    "obs_rate_N": -140.10232062544645,
+    "rate_ratio": 3.8811069682137744,
+    "angle_deg": 11.882307147303196,
+    "motion_fits": false
+   }
+  ],
+  "tracklets_whose_motion_fits": [],
+  "shifted_strips": [
+   {
+    "shift": [
+     0,
+     1
+    ],
+    "observations": 0,
+    "tracklets": 0,
+    "motion_fits": 0
+   },
+   {
+    "shift": [
+     0,
+     -1
+    ],
+    "observations": 0,
+    "tracklets": 0,
+    "motion_fits": 0
+   },
+   {
+    "shift": [
+     0,
+     2
+    ],
+    "observations": 0,
+    "tracklets": 0,
+    "motion_fits": 0
+   },
+   {
+    "shift": [
+     0,
+     -2
+    ],
+    "observations": 7,
+    "tracklets": 2,
+    "motion_fits": 0
+   },
+   {
+    "shift": [
+     0,
+     3
+    ],
+    "observations": 8,
+    "tracklets": 2,
+    "motion_fits": 0
+   },
+   {
+    "shift": [
+     0,
+     -3
+    ],
+    "observations": 4,
+    "tracklets": 1,
+    "motion_fits": 0
+   },
+   {
+    "shift": [
+     1.5,
+     0
+    ],
+    "observations": 10,
+    "tracklets": 3,
+    "motion_fits": 0
+   },
+   {
+    "shift": [
+     -1.5,
+     0
+    ],
+    "observations": 20,
+    "tracklets": 5,
+    "motion_fits": 0
+   }
+  ],
+  "expected_by_chance": {
+   "observations": 6.125,
+   "tracklets": 1.625,
+   "motion_fits": 0.0
+  }
+ }
+}

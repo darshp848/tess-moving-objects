@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## Summary for `REPORT.md` (final, 18:28 UTC; entries below hold the numbers)
+## Summary for `REPORT.md` (final, 18:38 UTC; entries below hold the numbers)
 | Item | Verdict of the review | Word to use |
 |---|---|---|
 | Sector 2 offset of 12.5 arcsec | Not a light-time or time-stamp mistake in anyone's code. With my own code it is 11 arcsec and on the sky. TESS sees five times more light than ZTF finds in a point | moving source, probably not point-like |
@@ -21,6 +21,12 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; 13 single-image positions of our own on CFHT nights of 2008 and 2009 (rule first); seven unlinked positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others in 2025-26; a Centaur orbit |
+
+## 18:38 UTC. The two bright fast peaks: no unlinked observation by others found (a weak null)
+**Tested** (`review/bright2/itf/README.md`): the Minor Planet Center's unlinked-observation file of 24 December 2026 (fetched 14:27 UTC; 3.56 million observations from 2010 on, Dec -75 to 0) along both tracks within 30 days of each sector and along the one-body orbit over 2010 to 2026; JPL's database by elements.
+**Came out.** Within 1 degree of either track in the sector windows: no unlinked observation at all (shifted strips: none either). On the one-body orbit: two tracklets in the strip, both moving 3.8 times too fast, as many as chance gives. Eight catalogued objects have like elements (a 20 to 30, q 10 to 14, i 24 to 32); none was within 28 degrees of the tracks.
+**Follows.** No sign in these files that others have seen either source. The null is weak: at Dec -35 to -41 the file holds about one unlinked observation per square degree in three months, and an object the MPC has linked would not be in it. Still two peaks.
+**Not checked.** The MPC orbit file by position at these dates beyond the earlier cross-match; SkyBoT; recent circulars.
 
 ## 18:28 UTC. The two bright fast peaks, TESS test: the Sector 29 source is seen by a second camera; the one-body link cannot be tested in these sectors
 **Tested** (reviewer agent, rule 17:39 before any prediction, `review/reversed/bright_rule.txt`, README last section): where the orbits fall on the 8 chips of cameras 1 and 2 in Sectors 1, 2, 27, 28, 29 and 30; the survey's own blind search on S29 camera 2 CCD 4, which shares the strip of sky at the bottom edge of S29 camera 1 CCD 1 and had not been run by anyone; the standard pictures of all three detections.
