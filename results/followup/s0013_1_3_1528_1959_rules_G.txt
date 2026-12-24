@@ -72,3 +72,36 @@ Thu Dec 24 13:54:12 UTC 2026 SECOND TESS SECTOR (asked by the session lead; writ
  Sector 27 camera 1 CCD 4 at BTJD 2048.485: x 1187.2 +- 4.4, y 2116.0 +- 0.7, vx 4.749 +- 0.013, vy 0.278 +- 0.003 px/day. The CCD ends at y 2047: the place is 69 pixels beyond the top edge, 0 of 295 draws on the CCD.
  On camera 1 CCD 1 of the same sector the same place is x 860, y 2084: also beyond the edge. It falls in the gap between the two CCDs for the whole sector (y changes by 8 px in 27 days). So Sector 27 cannot test p3. Worker M's peak list for S27 1-4 holds nothing for p3 by construction and I did not read it.
  Sector 67 (July 2023, 200 s frames) camera 1 CCD 2: x 1000 +- 32, y 1972 +- 9, vx -4.80 +- 0.05, vy -0.27 +- 0.01 px/day at BTJD 3140.5, all draws on the CCD (95% region 3,300 px^2). No branch holds a search of S67 1-2 as of this time. If someone runs it: rule = forward slow peak z >= 6.5 inside that region (chi2 < 5.99 with the covariance in results/followup/s0013_1_3_1528_1959_tess.json) with |vx| and vy within 0.3 px/day; chance = forward peaks x 3,300 / 2048^2.
+
+Thu Dec 24 13:59:38 UTC 2026 RESULT 2022-06-29 g (two exposures 2 minutes apart; depth being measured): 94% of the ellipse is on good pixels of c4d_220629_093412, 48% of c4d_220629_093610, 44% on both.
+ In the part covered by both: no star-like single-night pair inside the ellipse. One pair in the whole band lies 310 arcsec across the track (chi2 about 16), S/N 16 and 14, and moves 0.7 arcsec in 2 minutes: a main-belt asteroid, not this object.
+ In the part covered by one exposure only: 6 star-like single-night candidates of S/N 5 to 30 inside the ellipse (and 2 brighter, S/N 77 and 125, too bright by 2 mag or more). None can be checked in the second exposure (not covered). By the rule a single candidate does not count by itself.
+HYPOTHESIS TEST, fixed before any pixel at these places (rule b, last sentence): each of the 6 candidates is taken in turn as the object; N-body refit of TESS + three 2019 nights + that position (code_G/p3_hyp.py; all numbers in results/followup/s0013_1_3_1528_1959_hyp2022.json); predicted places for the z exposures of 2022-09-10 and 2022-10-09, each 1 sigma 2.1 x 0.3 arcsec (95% area about 11 sq arcsec):
+ H1: June 29 g RA 302.189719 Dec -39.889909 (S/N 27.8, offset E -409.8 N 86.7), refit chi2 4.19, a 165 e 0.835 q 27.24
+     c4d_220910_041234 299.99612 -40.13472
+     c4d_221009_022232 299.77637 -39.89855
+     c4d_221009_024828 299.77642 -39.89835
+ H2: June 29 g RA 302.212491 Dec -39.891244 (S/N 13.7, offset E -346.8 N 82.1), refit chi2 3.54, a 168 e 0.838 q 27.16
+     c4d_220910_041234 300.01530 -40.13710
+     c4d_221009_022232 299.79518 -39.90043
+     c4d_221009_024828 299.79523 -39.90023
+ H3: June 29 g RA 302.281551 Dec -39.916719 (S/N 10.9, offset E -156.1 N -9.5), refit chi2 1.10, a 193 e 0.863 q 26.55
+     c4d_220910_041234 300.06216 -40.16815
+     c4d_221009_022232 299.84017 -39.92880
+     c4d_221009_024828 299.84022 -39.92860
+ H4: June 29 g RA 302.309495 Dec -39.884809 (S/N 5.3, offset E -78.9 N 105.2), refit chi2 2.85, a 187 e 0.856 q 26.92
+     c4d_220910_041234 300.10339 -40.13375
+     c4d_221009_022232 299.88221 -39.89566
+     c4d_221009_024828 299.88226 -39.89546
+ H5: June 29 g RA 302.314783 Dec -39.882303 (S/N 6.3, offset E -64.4 N 114.2), refit chi2 3.10, a 187 e 0.856 q 26.93
+     c4d_220910_041234 300.10933 -40.13117
+     c4d_221009_022232 299.88817 -39.89312
+     c4d_221009_024828 299.88822 -39.89292
+ H6: June 29 g RA 302.316353 Dec -39.910864 (S/N 6.4, offset E -60.1 N 11.3), refit chi2 1.02, a 203 e 0.869 q 26.49
+     c4d_220910_041234 300.09566 -40.16301
+     c4d_221009_022232 299.87342 -39.92335
+     c4d_221009_024828 299.87347 -39.92315
+ Pass for a hypothesis = in October (deep, seeing about 1 arcsec): a star-like source of S/N >= 5 inside its ellipse (chi2 < 5.99) in c4d_221009_024828 or c4d_221009_022232; if both exposures cover the place, the source must be in both and must have moved by the orbit's motion (0.14 E, 0.72 N arcsec in 26 minutes) within 0.4 arcsec, and not be at the same sky place in both; and S/N < 3.5 at those sky places in the images of other nights. If only one October exposure covers it, a source there is called a weak pass only (other nights are shallower in z, so a faint fixed star cannot be excluded) and needs the September image or another night.
+ September (depth z 21.3) is looked at for the same place: support only, never a fail.
+ Chance: the six ellipses together cover about 66 sq arcsec; the density of peaks S/N >= 5 in the October images is measured and given with the result.
+ If no hypothesis passes: the 2022 images reachable from here give no counterpart; p3 stays a linked candidate from 2019 alone.
