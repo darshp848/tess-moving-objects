@@ -58,12 +58,14 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 | A5 | same; 47.6, 44.5 | 16 nights | only three camera nights pass every clause | yes |
 | A13 | same; 68.8, 32.0 | 12 nights | only four of the first nine pass the blind rule | yes |
 | A11 | same; 54.3, 35.0 | 16 nights | 13 nights rest on one program | in part |
-| A19 | tilted backward (108 degrees); 257, 20.1 | 5 nights, 2018 and 2019 | third night not fully blind | yes |
+| A19 | tilted backward (108 degrees); about 260, 20.1 | 3 nights by a written rule, 2 more seen by the reviewer, 2018 and 2019 | third night not fully blind | yes |
 | A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
 | A3, A21 | beyond Neptune | sums of many images only | no single image shows them | A21 no |
 | A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, not blind) | **candidates only** | partly |
 
 A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. A25 is too weak to judge. For A18 and A20, camera images that should show a point of light show none.
+
+**Added after the run by the session in the owner's app, with the A19 row above (checks C15, C16):** one GPT-6.3 Astra session reports ground nights for A16 (ten camera images on eight nights, 2017 to 2023) and for A17 (several nights, 2015 to 2021), found in the last hour. No Claude session has measured those images. See `FINDINGS.md` on `main`, which is newer than this report.
 
 Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between two sectors are often chance:** 99 pass our limit where shuffled or reversed lists give 38 to 57. Only a third sector or a ground image gives them weight.
 
