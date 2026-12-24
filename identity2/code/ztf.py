@@ -45,6 +45,7 @@ def lister(nm, s):
 def cut(nm, s, secs=100):
     sys.path.insert(0, str(core.DL.parent / 'linker/tools/b')); import ztf_stack as Z
     C = cloud(nm); g = W / f'{nm}_frozen.npz'
+    g = W / f'{nm}_frozen13.npz' if s == '3b' else g
     if str(s)[0] == '3': C['best'] = np.load(g)['p'][:1]           # cut around the frozen orbit
     rows = json.load(open(W / f'{nm}_{s}_list.json'))['rows']; d = W / f'{nm}_{s}'; d.mkdir(exist_ok=True); t0 = time.time(); todo = [r for r in rows if not (d / (r['image'] + '.npz')).exists()]
     def one(r):
@@ -107,9 +108,9 @@ def shifted(T, psi, phi, sh, refine):
     for i in prange(len(sh)): out[i] = search(T, psi, phi, sh[i, 0], sh[i, 1], refine, i)[0]
     return out
 def shifts(n, seed): g = np.random.default_rng(seed); r = np.sqrt(g.uniform(25**2, 170**2, n)); a = g.uniform(0, 2 * np.pi, n); return np.stack([r * np.cos(a), r * np.sin(a)], 1)
-def posterior(C, D, n=400, seed=3):
+def posterior(C, D, n=400, seed=3, start=None, prior=None):
     """400 orbits with weight exp(z^2/2) x TESS prior: ensemble sampling with exact orbits; D is one season or a list."""
-    D = D if isinstance(D, list) else [D]; P = C['P']; mu = P.mean(0); L = np.linalg.cholesky(np.cov(P.T) + 0 * np.eye(6)); g = np.random.default_rng(seed)
+    D = D if isinstance(D, list) else [D]; P = C['P'] if start is None else start; mu, Q = (P.mean(0), np.cov(P.T)) if prior is None else prior; L = np.linalg.cholesky(Q); g = np.random.default_rng(seed)
     def lp(X):
         p = mu + X @ L.T; a = np.zeros(len(X)); b = np.zeros(len(X))
         for d in D: q = sums(tracks(C, p, d), d['psi'], d['phi']); a += q[0]; b += q[1]
@@ -142,8 +143,20 @@ def test(nm, order=(1, 2), n=2000):
     p, zz = posterior(C, A); np.savez(W / f'{nm}_frozen.npz', p=p, z=zz) if order == (1, 2) else None; Tb = tracks(C, p, B); w = np.ptp(Tb, 0); v, _ = search(Tb, B['psi'], B['phi'], 0., 0., False, 0); s2 = shifted(Tb, B['psi'], B['phi'], shifts(n, 12), False)
     R['best_in_posterior'] = round(float(zz[0]), 2); R['predict'] = dict(sn=round(float(v), 2), best_orbit_only=round(float(one_sn(Tb[0], B['psi'], B['phi'], 0., 0.)), 2), shifted_median=round(float(np.median(s2)), 2), shifted_max=round(float(s2.max()), 2), as_good=int((s2 >= v).sum()), of=n, bundle_width_arcsec=w.max(0).round(1).tolist()); R['predict']['passes'] = bool(v >= 5 and (s2 >= v).sum() < n * .005); R['mags'] = [mags(C, p[0], A), mags(C, p[0], B)]
     R['elements'] = {k: round(float(x), 3) for k, x in core.elements(core.tostate(p[0], C['F'], C['o0']), float(C['t0'])).items()}; R['seconds'] = round(time.time() - t0); print(json.dumps(R), flush=True); json.dump(R, open(W / f"{nm}_test_{''.join(map(str, order))}.json", 'w'), indent=1); return R
+def predict(nm, s, n=2000, prior='frozen', seed=21):
+    """Frozen orbits against window 3a or 3b."""
+    C = cloud(nm); f = np.load(W / f'{nm}_{prior}.npz')['p']; D = loadcut(nm, s);
+    if D['bad'].get('missing'): raise SystemExit(f"{D['bad']['missing']} images still missing: no test on part of a window")
+    T = tracks(C, f, D); w = np.ptp(T, 0); day = np.array([r['day'] for r in D['rows']]); v, _ = search(T, D['psi'], D['phi'], 0., 0., False, 0); s2 = shifted(T, D['psi'], D['phi'], shifts(n, seed), False)
+    R = dict(name=nm, window=s, prior=prior, images=len(day), dropped=D['bad'], days=[round(float(day.min())), round(float(day.max()))], bundle_width_arcsec=w.max(0).round(1).tolist(), sn=round(float(v), 2), best_orbit_only=round(float(one_sn(T[0], D['psi'], D['phi'], 0., 0.)), 2), shifted_median=round(float(np.median(s2)), 2), shifted_max=round(float(s2.max()), 2), as_good=int((s2 >= v).sum()), of=n); R['passes'] = bool(v >= 5 and R['as_good'] < n * .005); a, b = sums(T, D['psi'], D['phi']); k = int((a / np.sqrt(b)).argmax()); R['mags_of_best'] = mags(C, f[k], D); print(json.dumps(R)); json.dump(R, open(W / f'{nm}_predict_{s}.json', 'w'), indent=1)
+def refit(nm, seasons, out):
+    """Draw the orbits again from several windows together; prior from the TESS lines."""
+    C = cloud(nm); f = np.load(W / f'{nm}_frozen.npz')['p']; D = [loadcut(nm, s) for s in seasons]; C['P'] = C['P'].copy(); m, Q = C['P'].mean(0), np.cov(C['P'].T); p, z = posterior(C, D, start=f, prior=(m, Q)); np.savez(W / f'{nm}_{out}.npz', p=p, z=z); e = [core.elements(core.tostate(q, C['F'], C['o0']), float(C['t0'])) for q in p]
+    R = dict(seasons=seasons, images=[len(d['rows']) for d in D], best_sn=round(float(z[0]), 2), elements={k: [round(float(e[0][k]), 4), round(float(np.std([x[k] for x in e])), 4)] for k in e[0]}, state=core.tostate(p[0], C['F'], C['o0']).tolist(), epoch=float(C['t0']), mags=[mags(C, p[0], d) for d in D]); print(json.dumps(R)); json.dump(R, open(W / f'{nm}_{out}.json', 'w'), indent=1)
 if __name__ == '__main__':
     k, nm = sys.argv[1:3]
     if k == 'list': [lister(nm, s) for s in (sys.argv[3:] or ('1', '2'))]
     if k == 'cut': cut(nm, sys.argv[3], float(sys.argv[4]) if len(sys.argv) > 4 else 100)
+    if k == 'predict': predict(nm, sys.argv[3], prior=sys.argv[4] if len(sys.argv) > 4 else 'frozen')
+    if k == 'refit': refit(nm, sys.argv[4:], sys.argv[3])
     if k == 'test': test(nm, tuple(map(int, sys.argv[3])) if len(sys.argv) > 3 else (1, 2))

@@ -23,3 +23,8 @@ The lists: season 1 has 393 images, 100 after the cuts (33 nights). **Season 2 h
 - Controls: P9c0002 season 1 S/N 10.2 (33 images; best of 2,000 shifted 5.2): passes; season 2 5.0 (54 of 2,000 as good): fails. TNO-3 season 1 14.9 (82 images, 0 of 2,000): passes; season 2 4.3 (4 as good): fails on the S/N line. **So season 2 fails also for the two objects that are real and brighter: it has little power.**
 - **A13 season 1: S/N 12.3 (97 images), 0 of 2,000 shifted searches as good (best 11.3, median 5.3): passes.** r 22.55, g 23.6.
 - **A13 season 2: S/N 3.9 (13 images), 56 of 2,000 as good: does not pass.** Expected at r 22.0: 6.3, so by the letter of the addendum this is a failure and not "no decision". At the r of 22.55 that season 1 gives, 3.8 is expected; that number came afterwards. **The task's own rule (both seasons) is NOT passed.**
+
+## Result of window 3a, 15:58 UTC
+- **S/N 10.3 (86 images, 45 to 130 days before and after mid-sector), 0 of 2,000 shifted bundles as good (best 5.0, median 2.0): passes.** The orbits came from season 1 and the TESS lines only. r 22.4 and g 22.9 there.
+- A slip: the test was first run while 49 of the 89 images were still missing (S/N 5.4, 0 of 2,000; `results/A13_predict_3a_partial_look.json`). Nothing was changed because of that look; the code now refuses incomplete windows. The result above is the full window.
+- Orbit from seasons 1 and 3a: a 69.6 +- 0.7, e 0.543 +- 0.007, i 19.108, node 27.37, q 31.8 +- 0.15 au, r 37.58 au. Used next, frozen, for 3b (394 listed, 294 images), whose pixels were not opened before this line was pushed.

@@ -1,0 +1,41 @@
+{
+ "name": "A13",
+ "window": "3a",
+ "prior": "frozen",
+ "images": 86,
+ "dropped": {
+  "mostly empty": 2,
+  "noise 1.70": 1
+ },
+ "days": [
+  -129,
+  118
+ ],
+ "bundle_width_arcsec": [
+  30.0,
+  18.899999618530273
+ ],
+ "sn": 10.31,
+ "best_orbit_only": 9.68,
+ "shifted_median": 2.02,
+ "shifted_max": 5.03,
+ "as_good": 0,
+ "of": 2000,
+ "passes": true,
+ "mags_of_best": {
+  "zg": [
+   41,
+   5.8,
+   22.87
+  ],
+  "zr": [
+   45,
+   8.5,
+   22.39
+  ],
+  "expected_sn": {
+   "22.0": 14.7,
+   "22.5": 9.3
+  }
+ }
+}
