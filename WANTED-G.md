@@ -1,0 +1,14 @@
+# Images wanted by session G (NOIRLab archive does not answer from the cloud machines)
+
+For the lead or the assistant, if single chips can be fetched as for peak 3. Each would decide a z 8 fast peak in one step (V about 22 against a depth near 24.5). Places are the cloud centres from the TESS track alone (`results/followup/batch_pred_G.txt`), topocentric CTIO, exposure middle.
+
+| Peak | Image | MJD (middle) | Filter, exposure | RA | Dec | 1 sigma |
+|---|---|---|---|---|---|---|
+| b2 = S7 1-4 fast (1659.2, 1290.0) z 8.0 | c4d_190111_034231 | 58494.15743 | VR 500 s | 110.16813 | +9.05801 | 7.2 x 6.5 arcsec |
+| | c4d_190111_035123 | 58494.16347 | VR 480 s | 110.16749 | +9.05798 | 7.2 x 6.5 |
+| | c4d_190112_034349 | 58495.15920 | VR 650 s | 110.06592 | +9.05349 | 6.5 x 6.0 |
+| | c4d_190112_035511 | 58495.16680 | VR 600 s | 110.06513 | +9.05346 | 6.5 x 6.0 |
+| b5 = S8 1-4 fast (424.4, 186.5) z 8.0 | c4d_190306_034706 | 58548.15997 | VR 390 s | 142.18577 | +7.75037 | 17.2 x 12.2 |
+| | c4d_190307_032329 | 58549.14389 | VR 445 s | 142.13023 | +7.78137 | 19.2 x 12.9 |
+
+Rule if they arrive (fixed now, 24 December 2026, 13:55 UTC): a star-like source with S/N >= 5 inside the 95% ellipse in both exposures of a night, moved between them as the track says (b2: 3.4 arcsec west in 8.7 and 10.9 minutes... to be computed from the cloud before looking), and on the second night at the place the same orbit gives; 50 shifted places as control. Nothing there to VR 24: the peak is dropped.

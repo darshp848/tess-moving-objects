@@ -7,7 +7,7 @@ import os, sys, json, csv, io, pickle, numpy as np
 os.environ['TESS_KNOWN_CACHE'] = '/root/work/g_b/cache'
 sys.path.insert(0, '../code_e'); sys.path.insert(0, '/root/work/fu13/b/tools/b'); sys.path.insert(0, '/home/user/tess-moving-objects')
 import cloud as c
-W = '/root/work/g_b/'
+W = '/root/work/g_b/'; STAR = os.environ.get('STAR', '1') == '1'  # STAR=0: no width cut (rule change of 13:50 UTC)
 PEAKS = {'b1': ('s0007_1_4', 301.0, 7), 'b2': ('s0007_1_4', 1659.2, 7), 'b3': ('s0007_1_3', 1868.2, 7), 'b4': ('s0008_1_4', 1531.8, 8), 'b5': ('s0008_1_4', 424.4, 8),
          'b6': ('s0001_1_4', 1122.7, 1), 'b7': ('s0009_1_3', 1667.5, 9), 'b8': ('s0002_1_3_slow', 1622.7, 2), 'c1': ('s0002_1_3', 1523.3, 2), 'c2': ('s0002_1_3', 1475.3, 2)}  # c1 2012 RQ22, c2 2018 PR175
 c.PEAKS = PEAKS; c.R = W + 'known/'
@@ -60,8 +60,8 @@ def do_link(keys):
     l.singles = s1
     for k in keys:
         if not pickle.load(open(W + k + '.pkl', 'rb'))[1]: print(k, 'no DECam exposure'); continue
-        print(k, PEAKS[k]); N, o = l.run(k); c0 = []
-        for _ in range(40): r, a = rng.uniform(80, 250), rng.uniform(0, 2 * np.pi); c0.append(len(l.run(k, (r * np.cos(a), r * np.sin(a)), False)[1]))
+        print(k, PEAKS[k]); N, o = l.run(k, star=STAR); c0 = []
+        for _ in range(40): r, a = rng.uniform(80, 250), rng.uniform(0, 2 * np.pi); c0.append(len(l.run(k, (r * np.cos(a), r * np.sin(a)), False, STAR)[1]))
         print('   pairs that fit one orbit:', len(o), '; in 40 shifted places: mean %.2f, share with any %.2f' % (np.mean(c0), np.mean(np.array(c0) > 0)), flush=True)
 if __name__ == '__main__':
     if sys.argv[1] == 'list': do_list()
