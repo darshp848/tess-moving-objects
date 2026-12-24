@@ -1,12 +1,13 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 11:52 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 11:54 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
 - Side work (tool E) and its tests: `results/tool-e/README.md`.
 - **For the lead, Sector 13 camera 1 CCD 3, slow range:** three forward peaks at z 8.7, 8.7 and 7.8 (V about 22.2 to 22.4, 30 to 36 au) with no reversed peak above 7. The first two look point-like and grow steadily in both orbits. Tool D gives one weak idea for the peak at (995, 1995): 2025 NA550, a 34 day arc, only if it is moved 26 deg along its orbit. Sector 39 (camera 1, CCD 3 or 4) sees this part of the sky again; a joint fit there is the test.
 - **Known object listed in the wrong place:** 2025 NP607 is at (935.6, 1279.4) in the list from `search/known.py`, but tool D matches it to the peak at (954.2, 1281.8), z 8.9, within 0.4 px. So this peak is a known object, found blind. Objects with positions off by this much in `known.py` can look unmatched.
+- **Sector 7 camera 1 CCD 4, slow range, z 11.3 at (336, 1813): probably TESS TNO-8 of Han et al. 2026, so not new.** They list TNO-8 in this CCD and sector (S/N 7.7, r 42.2 au, i 25.9 deg, V 21.6). For r = 42 au this path gives i about 24 deg and close to circular speed. This rests on distance, inclination and field only, because the paper gives no position in our table. The peak at (784, 1742), z 8.4, fits r 45 au and i 30 deg, so it is the second choice for TNO-8; if it is not, it is unexplained. Sector 34 camera 1 (CCD 3 or 4) sees this sky again.
 
 
 ## Fields
@@ -33,11 +34,11 @@ One sector each: these are peaks, nothing more. Tool D here runs without the lis
 | 0013_1_3 | slow | 868.5 | 1928.2 | 1668.93 | 4.06 | 0.15 | 33.4 | 8.7 | WEAK 2025 NA550 | not run |
 | 0013_1_3 | slow | 994.7 | 1995.3 | 1668.93 | 4.48 | -0.03 | 36.2 | 8.7 | WEAK 2025 NA550, CROSS (38270) Wettzell, CROSS (79733) 1998 SU134 | not run |
 | 0013_1_3 | slow | 1527.8 | 1959.3 | 1668.93 | 4.59 | 0.37 | 29.6 | 7.8 | nothing | not run |
-| 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32 | -1.69 | 20.9 | 8.1 | not run | not run |
-| 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03 | 2.53 | 5.3 | 8.0 | not run | not run |
-| 0007_1_4 | fast | 1711.7 | 1679.4 | 1503.87 | 14.41 | -0.37 | 8.3 | 7.6 | not run | not run |
-| 0007_1_4 | slow | 335.8 | 1813.4 | 1503.89 | 3.52 | 0.19 | 38.0 | 11.3 | not run | not run |
-| 0007_1_4 | slow | 783.8 | 1741.8 | 1503.89 | 3.34 | 0.24 | 41.1 | 8.4 | not run | not run |
-| 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | not run | not run |
+| 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32 | -1.69 | 20.9 | 8.1 | nothing | not run |
+| 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03 | 2.53 | 5.3 | 8.0 | nothing | not run |
+| 0007_1_4 | fast | 1711.7 | 1679.4 | 1503.87 | 14.41 | -0.37 | 8.3 | 7.6 | CROSS (3202) Graff | not run |
+| 0007_1_4 | slow | 335.8 | 1813.4 | 1503.89 | 3.52 | 0.19 | 38.0 | 11.3 | WEAK 2016 CG438, WEAK 2025 XA26, WEAK 2026 EN123 | not run |
+| 0007_1_4 | slow | 783.8 | 1741.8 | 1503.89 | 3.34 | 0.24 | 41.1 | 8.4 | WEAK 2025 XA26, WEAK 2026 EO130, WEAK 2015 BQ646 | not run |
+| 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | WEAK 2015 VY227, WEAK 2017 BO239, WEAK 2026 AY33 | not run |
 | 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | not run |
 | 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | not run |
