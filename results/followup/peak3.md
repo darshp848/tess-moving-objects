@@ -2,6 +2,12 @@
 
 24 December 2026, about 11:25 UTC. Private. Nothing was submitted or sent to anyone.
 
+**Corrections after the independent review (`peak3_review.md`, 11:50 UTC)**
+- Now 11 DECam images on 8 nights, 2017 to 2024. The reviewer predicted an unused image of 2024-04-01 with their own orbit fit, wrote the pass rule first, and found the object 0.09" from the predicted place (i 21.50, S/N 17.8). So "Not tried: DECam 2023 to 2025" below is out of date.
+- The DECam times below are exposure **ends**, not middles (23 to 97 s late). Corrected, the fit has chi2 10.6 instead of 9.8 and a changes by 0.0006 au. Do not use the table for a report before the times are corrected.
+- TESS TNO-6 (Han et al.) is close in a and e, but its inclination is 26.3 deg (here 27.9) and it was seen in another part of the sky. It is a different object.
+- The depth limits called "too shallow" are our own estimates; the DR11 image lists give slightly different depths.
+
 **Status: confirmed from the ground.** One orbit fits 10 DECam images on 7 nights (2017 to 2021) and two CFHT nightly stacks (2020). The same orbit, fitted without TESS data, gives S/N 10.0 in Sector 23 and 6.6 in Sector 50. No catalog or list checked below holds this object. That does not show that nobody has found it.
 
 ## Orbit

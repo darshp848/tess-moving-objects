@@ -1,6 +1,6 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 11:35 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) starts.**
+Updated 12:00 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) starts.**
 
 ## Gate results (all blind: coordinates not used by the search)
 | Gate | Result |
@@ -27,8 +27,8 @@ Correction, 11:50 UTC: the two fast-range rows used peak lists made just before 
 |---|---|---|---|---|
 | 1 | S19 1-1 (1840, 1507) | 17.2 | 11.2 | Peak. r 5.9 au if real. ZTF no detection. No good second sector |
 | 2 | S19 1-2 (848, 803) | 6.9 | 9.1 | Peak. r about 20 au. S73 1-4 could show it, large region |
-| 3 | S23 1-2 (729, 253) | 3.5 | 10.2 | **Seen from the ground.** A blind peak in S50 fits the same orbit. The orbit then predicted the places in DECam archive images, and the object is there: 10 images, 7 nights, 2017 to 2021. a 45.69 au, e 0.16, i 27.9 deg, 42 au from the Sun, V about 22.7. No match in the lists checked. Record: `results/followup/peak3.md`. A second reviewer is trying to break it now |
-| 4 | S19 1-4 (72, 1900) | 4.1 | 9.8 | **Linked candidate.** A blind peak in S73 (z 8.5) lies in the box written down before loading and fits one orbit: a 39.2, e 0.10, i 16.8, 35 au; chance about 0.03. But S59 showed no match, which has to be explained. Ground images are being searched |
+| 3 | S23 1-2 (729, 253) | 3.5 | 10.2 | **Seen from the ground.** A blind peak in S50 fits the same orbit. The orbit then predicted the places in DECam archive images, and the object is there: 11 images, 8 nights, 2017 to 2024, the last one predicted and found by an independent reviewer. a 45.69 au, e 0.16, i 27.9 deg, 42 au from the Sun, V about 22.7. No match in the lists checked. Record: `results/followup/peak3.md`. Review: `results/followup/peak3_review.md` |
+| 4 | S19 1-4 (72, 1900) | 4.1 | 9.8 | **Linked candidate.** A blind peak in S73 (z 8.5) lies in the box written down before loading and fits one orbit: a 39.2, e 0.10, i 16.8, 35 au; chance about 0.03. The orbit's exact place in S59 shows S/N 5.7, below the blind limit (p < 0.002), so three sectors agree. Ground images are being searched |
 
 "No match in the lists checked" does not mean nobody has found it. Nothing has been sent to anyone; reporting needs the owner's yes.
 

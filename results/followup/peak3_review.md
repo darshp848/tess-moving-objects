@@ -28,7 +28,7 @@ Expected brightness from peak3.md: i 21.8, z 21.5, r 22.3, g 23.2.
 
 **Test C (consistency):** NSC DR2 rows for the exposures that peak3.md did use must lie within 0.3" of the positions in the table. A row at that place from any other night (2013 to 2019) counts against the claim.
 
-## Results (written 12:10 UTC, after the tests)
+## Results (written 11:48 UTC, after the tests)
 
 Aim: show that the object is not real or is already known. I could not do either. Code, logs and a cutout picture are in `/home/user/review2/` (`fit.py`, `refit2.py`, `measure.py`, `testA.py`, `mpcorb.py`, `review_cutouts.png`).
 
@@ -40,11 +40,11 @@ Aim: show that the object is not real or is already known. I could not do either
 - Chance fit: I moved all 12 positions at random within 1" of the real ones, 2 million times. None fitted an orbit (chi2 below 28.9). Within 0.5": 305 of 2 million. Unrelated sources are not placed within 1" in advance, so a chance fit of 12 of them is out of the question. The weaker link is the first step (finding the 2021 and 2018 sources in ellipses of 600 square arcsec, where 1 or 2 of 50 shifted places also pass). The 2017 and 2024 predictions are what settle it.
 
 ### 2. Pixels, measured by me
-I downloaded 45 DECam CCD images from the Legacy Surveys viewer and measured all 10 DECam sources with my own centroid, star tie (Legacy DR10 stars) and aperture photometry.
+I downloaded 48 DECam CCD images from the Legacy Surveys viewer and measured all 10 DECam sources with my own centroid, star tie (Legacy DR10 stars) and aperture photometry.
 - My positions minus theirs: at most 0.06" in each axis, except 2021-02-20 (0.03" E, 0.08" N; only 2 tie stars, cosmic-ray trail 2" away).
 - My S/N: 11.7, 6.0, 12.1, 8.0, 15.7, 9.0, 7.9, 21.1, 16.1, 13.3. Magnitudes: z 21.44, g 23.38, r 22.22, g 23.10, r 22.26, r 22.45, g 23.31, i 21.73, i 21.79, i 21.74. All within 0.14 mag of theirs.
 - Widths match the stars within 12%, except 2021-02-20 (1.73 against 1.37 px, 2 stars).
-- Same place on other nights: 40 image checks, S/N between -3.3 and +1.9. Nothing there.
+- Same place on other nights: 50 image checks, S/N between -3.3 and +2.7. Nothing there.
 - Legacy DR10 catalog: nearest source 3.1" to 9.5" away at 8 places. At the June 2021 place the catalog has a source 0.07" away with flux in i only (g, r, z are zero within errors). That is what a moving object seen in two of three i images would leave.
 - Gaia and Pan-STARRS1 were not queried separately. DR10 is deeper than both.
 
