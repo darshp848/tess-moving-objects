@@ -99,6 +99,7 @@ def fill(d, ref, bins, keys, t0):
 
 # ------------------------------------------------------------------ clean: in pieces that fit the cache, one spectrum of variances per block
 CH = 1088
+_buf = {}
 
 
 def block(X, t, cfg, tn, O):
@@ -109,14 +110,17 @@ def block(X, t, cfg, tn, O):
     T, Pn = X.shape; s = (np.maximum(tn, 1e-3) / np.median(tn)).astype('f4'); md = np.empty(Pn, 'f4'); L.med0(p(X), T, Pn, 3, 0, p(md)); L.submed(p(X), T, Pn, p(md)); S0 = splines(t, cfg['knot']).astype('f4')
     sg = np.empty(Pn, 'f4'); cuts = [(a, min(a + CH, Pn)) for a in range(0, Pn, CH)]
     def rms(Z, m, s0): L.med0(p(Z), T, m, 9, 1, p(s0)); s0 *= np.float32(1.4826); s0 += np.float32(1e-9); C0.crms0(p(Z), T, m, p(s0)); np.maximum(s0, np.float32(1e-3), out=s0); return s0
+    if T not in _buf: _buf.clear(); _buf[T] = {m: [np.empty((T, m), 'f4') for _ in range(4)] for m in {b - a for a, b in cuts}}      # fresh arrays cost more in page faults than the sums
+    B = _buf[T] if {b - a for a, b in cuts} <= set(_buf[T]) else _buf[T].update({m: [np.empty((T, m), 'f4') for _ in range(4)] for m in {b - a for a, b in cuts}}) or _buf[T]
+    def proj(Q, y, tmp, z, of=None): np.matmul(Q, Q.T @ (y if of is None else of), out=tmp); np.subtract(y, tmp, out=z)
     for it in range(2):
-        w = 1 / s; Q = np.linalg.qr(S0 * w[:, None])[0]; Y = [np.empty((T, b - a), 'f4') for a, b in (cuts[0], cuts[-1])]; C = np.zeros((T, T), 'f4')
+        w = 1 / s; Q = np.ascontiguousarray(np.linalg.qr(S0 * w[:, None])[0]); C = np.zeros((T, T), 'f4')
         for a, b in cuts:
-            y = Y[0] if b - a == CH else Y[1]; L.take(p(X), T, Pn, a, b - a, p(w), p(y)); z = np.ascontiguousarray(y - Q @ (Q.T @ y)); s0 = rms(z, b - a, np.empty(b - a, 'f4')); L.divclip(p(z), T, b - a, p(s0), 4.); C += z @ z.T
-        U = eigh(C, subset_by_index=[T - cfg['npc'], T - 1], driver='evr', overwrite_a=True, check_finite=False)[1]; Q = np.linalg.qr(np.c_[Q, U.astype('f4')])[0]
+            m = b - a; y, z, tmp, y2 = B[m]; L.take(p(X), T, Pn, a, m, p(w), p(y)); proj(Q, y, tmp, z); s0 = rms(z, m, np.empty(m, 'f4')); L.divclip(p(z), T, m, p(s0), 4.); C += z @ z.T
+        U = eigh(C, subset_by_index=[T - cfg['npc'], T - 1], driver='evr', overwrite_a=True, check_finite=False)[1]; Q = np.ascontiguousarray(np.linalg.qr(np.c_[Q, U.astype('f4')])[0])
         for a, b in cuts:
-            m = b - a; y = Y[0] if m == CH else Y[1]; L.take(p(X), T, Pn, a, m, p(w), p(y)); z = np.ascontiguousarray(y - Q @ (Q.T @ y)); s0 = rms(z, m, np.empty(m, 'f4')); y2 = np.empty_like(z); L.unclip(p(y), p(z), T, m, p(s0), p(y2))
-            z = np.ascontiguousarray(y - Q @ (Q.T @ y2)); sg[a:b] = rms(z, m, np.empty(m, 'f4')); L.put(p(O), T, Pn, a, m, p(z))
+            m = b - a; y, z, tmp, y2 = B[m]; L.take(p(X), T, Pn, a, m, p(w), p(y)); proj(Q, y, tmp, z); s0 = rms(z, m, np.empty(m, 'f4')); L.unclip(p(y), p(z), T, m, p(s0), p(y2))
+            proj(Q, y, tmp, z, y2); sg[a:b] = rms(z, m, np.empty(m, 'f4')); L.put(p(O), T, Pn, a, m, p(z))
         h = (Q * Q).sum(1); f = np.empty(T, 'f4'); L.rowrms(p(O), T, Pn, p(sg), p(f)); f = np.maximum(f, 1e-2) / np.sqrt(np.maximum(1 - h, .05))
         if it == 0: s = s * f; s = np.maximum(s / np.median(s), .6).astype('f4')
     s = s * f; s = np.maximum(s, .6 * np.median(s)); s[h > .5] = 1e3
@@ -224,8 +228,8 @@ def noise(F_, tile, par, sign, x0, y0, dmin, n=9000, seed=1):
         @staticmethod
         def paths(dl, va, vb): return _Lazy(dl, va, vb), _Lazy(dl, va, vb)
     def score(_, X, Y):
-        dl, va, vb = [np.ascontiguousarray(q, 'f8') for q in X.par]; m = len(dl); T = len(tile.t); px = np.empty((m, T), 'f4'); py = np.empty((m, T), 'f4')
-        S.paths_f(ctypes.byref(geo(tile)), m, p(dl), p(va), p(vb), sign, p(np.ascontiguousarray(X.off, 'f8')), p(np.ascontiguousarray(Y.off, 'f8')), p(px), p(py)); a = np.empty(m, 'f4'); b = np.empty(m, 'f4')
+        dl, va, vb, ox, oy = [np.ascontiguousarray(q, 'f8') for q in (*X.par, X.off, Y.off)]; m = len(dl); T = len(tile.t); px = np.empty((m, T), 'f4'); py = np.empty((m, T), 'f4')
+        S.paths_f(ctypes.byref(geo(tile)), m, p(dl), p(va), p(vb), sign, p(ox), p(oy), p(px), p(py)); a = np.empty(m, 'f4'); b = np.empty(m, 'f4')
         from .clean import UN, UD
         S.direct_t(p(F_.N), p(F_.D), F_.N.shape[1], T, m, p(px), p(py), UN, UD, p(a), p(b)); return a[:, None], b[:, None], a / np.sqrt(np.maximum(b, 1e-3))
     stack.score = score

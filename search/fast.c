@@ -49,10 +49,12 @@ void cl_read(const uint16_t*cube,int SZ,int NR,int y00,const int*idx,const int*g
     for(int y=0;y<h;y++) for(int x=0;x<w;x+=16){ long q=(long)(ya-y00+y)*SZ+x0+x; __m512 a=RD(cube+(long)idx[goff[b]]*NR*SZ+q);
       for(int k=goff[b]+1;k<goff[b+1];k++) a=_mm512_add_ps(a,RD(cube+(long)idx[k]*NR*SZ+q));
       if(n>1){ a=_mm512_div_ps(a,M); } _mm512_storeu_ps(o+(long)y*w+x,a); } } }
+/* medians of 16 columns at once: Batcher's odd-even merge sort, one vector per element (order of comparisons does not depend on the data) */
+static void sort16(__m512*v,int n){ for(int p=1;p<n;p*=2) for(int k=p;k>=1;k/=2) for(int j=k%p;j+k<n;j+=2*k) for(int i=0;i<k&&i+j+k<n;i++) if((i+j)/(2*p)==(i+j+k)/(2*p)){ __m512 a=v[i+j],b=v[i+j+k]; v[i+j]=_mm512_min_ps(a,b); v[i+j+k]=_mm512_max_ps(a,b); } }
+static __m512 med16(__m512*v,int n){ sort16(v,n); return n&1?v[n/2]:_mm512_mul_ps(_mm512_add_ps(v[n/2-1],v[n/2]),_mm512_set1_ps(.5f)); }
 /* per-pixel median of |X[::st]| (ab=1) or X[::st] */
-void med0(const float*X,int T,int P,int st,int ab,float*out){ int n=(T+st-1)/st; float*b=malloc(4L*n*32);
-  for(int p=0;p<P;p+=32){ int m=P-p<32?P-p:32; for(int i=0;i<n;i++){ const float*x=X+(size_t)i*st*P+p; for(int k=0;k<m;k++) b[(long)k*n+i]=ab?fabsf(x[k]):x[k]; }
-    for(int k=0;k<m;k++) out[p+k]=med(b+(long)k*n,n); } free(b); }
+void med0(const float*X,int T,int P,int st,int ab,float*out){ int n=(T+st-1)/st; __m512*v=aligned_alloc(64,64L*n);
+  for(int p=0;p<P;p+=16){ __mmask16 m=P-p<16?(1<<(P-p))-1:0xFFFF; for(int i=0;i<n;i++){ __m512 a=_mm512_maskz_loadu_ps(m,X+(size_t)i*st*P+p); v[i]=ab?_mm512_abs_ps(a):a; } _mm512_mask_storeu_ps(out+p,m,med16(v,n)); } free(v); }
 /* O = X[:, p0:p0+m] * w (per row), minus med (or NULL) */
 void take(const float*X,int T,int P,int p0,int m,const float*w,float*O){ for(int t=0;t<T;t++){ const float*x=X+(size_t)t*P+p0; float*o=O+(size_t)t*m,a=w[t]; for(int p=0;p<m;p++) o[p]=x[p]*a; } }
 void submed(float*X,int T,int P,const float*md){ for(int t=0;t<T;t++){ float*x=X+(size_t)t*P; for(int p=0;p<P;p++) x[p]-=md[p]; } }
@@ -69,16 +71,16 @@ void rowrms(const float*Z,int T,int P,const float*sg,float*s){ float*b=malloc(4L
     s[t]=v; } free(b); free(u); }
 /* residual Z (T,P; still times w) -> R = r/sd in place, ia = 1/(sg^2 rho) per pixel. sd = sg s sqrt(rho); r = clip(Z/w/(sg s)). slow: medians */
 void finish(float*Z,int T,int P,const float*w,const float*s,const float*sg,float clip,int red,int slow,float*ia){
-  int G=T/red; const int C=256; float*r=malloc(4L*T*C),*q=malloc(4L*G*C),*b=malloc(4L*(T+G)),rr[256],qq[256],ir[256];
+  int G=T/red; const int C=256; __m512*vb=aligned_alloc(64,64L*T); float*r=malloc(4L*T*C),*q=malloc(4L*G*C),rr[256],qq[256],ir[256];
   for(int p0=0;p0<P;p0+=C){ int m=P-p0<C?P-p0:C;
     for(int t=0;t<T;t++){ const float*z=Z+(size_t)t*P+p0; float*o=r+(size_t)t*C,a=w[t],e=s[t]; for(int p=0;p<m;p++) o[p]=fmin2(fmax2(z[p]/a/(sg[p0+p]*e),-clip),clip); }
     for(int g=0;g<G;g++){ float*o=q+(size_t)g*C; for(int p=0;p<m;p++) o[p]=0; for(int k=0;k<red;k++){ const float*z=r+(size_t)(g*red+k)*C; for(int p=0;p<m;p++) o[p]+=z[p]; } for(int p=0;p<m;p++) o[p]/=red; }
-    if(slow) for(int p=0;p<m;p++){ for(int g=0;g<G;g++){float v=q[(size_t)g*C+p]; b[g]=v*v;} float a=med(b,G); for(int t=0;t<T;t++){float v=r[(size_t)t*C+p]; b[t]=v*v;} float c=med(b,T); ir[p]=fmax2(1,red*a/.455f/fmax2(c/.455f,.05f)/1.6f); }
+    if(slow) for(int p=0;p<m;p+=16){ __mmask16 k=m-p<16?(1<<(m-p))-1:0xFFFF; float a[16],c[16]; for(int g=0;g<G;g++){ __m512 v=_mm512_maskz_loadu_ps(k,q+(size_t)g*C+p); vb[g]=_mm512_mul_ps(v,v); } _mm512_storeu_ps(a,med16(vb,G)); for(int t=0;t<T;t++){ __m512 v=_mm512_maskz_loadu_ps(k,r+(size_t)t*C+p); vb[t]=_mm512_mul_ps(v,v); } _mm512_storeu_ps(c,med16(vb,T)); for(int i=0;i<16&&p+i<m;i++) ir[p+i]=fmax2(1,red*a[i]/.455f/fmax2(c[i]/.455f,.05f)/1.6f); }
     else { for(int p=0;p<m;p++) rr[p]=qq[p]=0; for(int t=0;t<T;t++){ const float*z=r+(size_t)t*C; for(int p=0;p<m;p++) rr[p]+=z[p]*z[p]; } for(int g=0;g<G;g++){ const float*z=q+(size_t)g*C; for(int p=0;p<m;p++) qq[p]+=z[p]*z[p]; }
       for(int p=0;p<m;p++) ir[p]=fmax2(1,red*(qq[p]/G)/fmax2(rr[p]/T,.05f)/1.2f); }
     for(int p=0;p<m;p++){ ia[p0+p]=1/(sg[p0+p]*sg[p0+p]*ir[p]); ir[p]=1/(sg[p0+p]*ir[p]); }          /* r/sqrt(rho)/sd = r/(sg s rho) */
     for(int t=0;t<T;t++){ float*z=Z+(size_t)t*P+p0; const float*o=r+(size_t)t*C; float e=1/s[t]; for(int p=0;p<m;p++) z[p]=o[p]*ir[p]*e; } }
-  free(r);free(q);free(b); }
+  free(r);free(q);free(vb); }
 /* k-th and (k-1)-th value of the variances of the good bins through a histogram of the float bits */
 static float bigmed(const float*v,int T,long B,const uint8_t*bad){ static __thread int*H=0; const int SH=11; long nb=1L<<(31-SH); if(!H) H=malloc(4*nb); memset(H,0,4*nb); long n=0;
   for(int t=0;t<T;t++) if(!bad[t]){ const uint32_t*u=(const uint32_t*)(v+(size_t)t*B); for(long i=0;i<B;i++) H[(u[i]&0x7fffffff)>>SH]++; n+=B; }
