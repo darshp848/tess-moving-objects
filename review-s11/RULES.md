@@ -50,3 +50,20 @@ Pass lines R1 to R5 and G1 to G4 are unchanged. If the null spread stays above 1
 - From samples of the two-sector fit I predict, for every TESS sector in the public bucket, the place at the first, middle and last day, and test it against the WCS of all 16 CCDs. A sector "covers" the object if the 99% region stays at least 10 px inside a CCD for more than half of the sector. If none does, I say so and step 4 ends there.
 - If one does: before loading it I write here the CCD, the box (99% region of position at mid-sector, widened by 3 px), the velocity range, the expected z (my S11/S37 flux scaled by r^-2 delta^-2 and by the number of bins and the measured noise of that band) and the pass line. The pass line will be: a peak inside the box with z >= 5 (if expected z >= 8) whose position and velocity agree with the prediction, then a three-sector fit with probability above 0.001; fewer than 0.01 chance peaks expected in the box from shifted boxes on the same band (at least 200 boxes). FAIL (claim broken) if expected z >= 8, the injected controls at the predicted flux are recovered in at least 8 of 10 boxes, and no peak z >= 5 is in the box. If expected z < 8 or the controls fail, the test says nothing and I say so.
 - Controls: ten point sources of the predicted flux injected before cleaning on shifted copies of the predicted track, found by the same blind box search.
+
+## Step 4, specific part, written 2026-12-24 15:02 UTC, before any frame of Sector 100 or 101 was requested
+Footprint test (`predict.py`, all 5371 CCD headers of Sectors 1 to 101 in the bucket, first, middle and last day):
+- 2023: Sector 63 cam 1 CCD 2 holds the place only on its last days, at the CCD edge (x about 2016); Sector 64 misses it by about 130 px. Not usable.
+- 2025: Sector 90: on CCD 2 for the first few days, then in the gap, then on CCD 1 for about the last 6 days. Less than half a sector: not used as the test (it may be looked at later as an extra, and I will say so).
+- 2026: **Sector 100 cam 1 CCD 2** (BTJD about 4074 to 4099) and **Sector 101 cam 1 CCD 4** (about 4101 to 4126) hold the 99% region for the whole sector. No neighbour of S11 or S37 (S10, S12, S36, S38) holds it.
+Prediction from 1500 samples of my two-sector fit (Earth-centre observer; the TESS offset is added for the search):
+- S100 1-2: trimmed pixel (x, y) = (1163, 152) at 4074.5, (1076, 206) at 4086.5, (986, 275) at 4098.5; 99% range +-22 px in x, +-19 px in y; distance 21.95 au, r 22.64 au.
+- S101 1-4: (1786, 1004) at 4101.5, (1892, 940) at 4113.5, (1996, 867) at 4125.5; 99% range +-27 px in x, +-15 px in y; distance 21.84 au, r 22.72 au.
+- Expected flux if the brightness falls as r^-2 delta^-2 from S37 (0.69 e/s) and S11 (0.89 e/s, which agree with that law to 1%): 0.30 e/s in both. With the S37 noise and about 580 one-hour bins that is z about 9. A comet can fade faster or more slowly than that law, so the injections are made at 0.30 e/s and also at 0.20 e/s.
+Search (same cleaner as steps 1 to 3; frames averaged into 1 h bins while loading because these sectors have 200 s frames):
+- Candidate tracks = the 1500 sample orbits, each seen from TESS, each also shifted on a grid of +-3 px in steps of 0.75 px in x and y (the "box"). The test number is the largest z over all of them.
+- Chance: the same set of tracks moved as a whole by at least 200 offsets of 40 px or more inside the band; the share of offsets whose largest z reaches the observed one.
+- Controls: ten point sources at 0.30 e/s (and ten at 0.20 e/s) injected before cleaning on sample tracks moved by such offsets; recovered = largest z in their box >= 5 and within 2 px of the injected place.
+- PASS (third sector found): largest z >= 5 in the box, share of offsets reaching it below 0.01, and a three-sector orbit fit with probability above 0.001. Each of S100 and S101 is judged alone, S100 first.
+- FAIL (claim broken): controls at 0.30 e/s recovered in at least 8 of 10 AND largest z in the box below 5, in S100 and in S101. One sector failing and one passing: undecided, and I say so.
+- If the controls are recovered in fewer than 8 of 10, that sector says nothing.
