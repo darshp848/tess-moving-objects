@@ -19,5 +19,5 @@ for t in ('koa_lris', 'koa_deimos', 'koa_esi', 'koa_nirc2', 'koa_mosfire', 'koa_
     for v in L:
         try: j = Time(v['date_obs'][:10] + 'T' + v['ut']).jd; r, d = (float(x[0]) for x in at(j)); s = np.hypot((float(v['ra']) - r) * np.cos(np.radians(d)), float(v['dec']) - d)
         except Exception: continue
-        if s < .25: K.append((v['koaid'], v['koaimtyp'], v['date_obs'][:10], v['elaptime'], round(s, 3)))
-    print(t, 'years', len(Y), 'failed', len(bad), bad[:1], 'frames in the box', len(L), 'near the place', len(K), K[:12], flush=True)
+        if s < .09: K.append((v['koaid'], v['koaimtyp'], v['date_obs'][:10], v['elaptime'], round(s, 3)))
+    print(t, 'years', len(Y), 'failed', len(bad), bad[:1], 'frames in the box', len(L), 'near the place', len(K), sorted({(k[2], k[1], round(k[4], 2)) for k in K}, key=lambda z: z[2])[:14], flush=True)

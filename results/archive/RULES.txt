@@ -234,3 +234,8 @@ SINGLE PAN-STARRS IMAGES, rule written 14:23:38 UTC, before any single warp was 
   Pass: S/N 5 or more, inside the 95% ellipse, width within 40% of the stars (30% from S/N 8). The fixed-place test is the one already made for the night (deep stacks).
   Expected: S17 object about 5 to 8 on the best nights (2011-09-18, 2013-09-23, 2013-10-06); peak 4: none expected, a pair at S/N 5.1 to 6.2 means 3.5 to 4.5 each.
   Control: 50 shifted places per image for the S17 object, 100 for peak 4, same cuts except the fixed-place test.
+
+DECAM 2018 AGAIN, WITH A SMALL ELLIPSE, written 14:32:06 UTC, before the run. The three nights of 2018 were first found in a region of about 40", where 8 to 40 of 50 shifted places also held something. That count says little about the object now.
+  Orbit: fitted without any DECam image (SDSS, Pan-STARRS and ZTF nights only). It predicts all five DECam places; the misses are listed.
+  Then hunt.py on the three images of 2018 with that place and ellipse (0.3" added), 1000 shifted places each, and the SAME cuts for target and shifted places: S/N 5, nothing at 3.5 on another night, width 0.6 to 1.4 of the stars.
+  Expected: the object in all three, less than 1% of the shifted places.
