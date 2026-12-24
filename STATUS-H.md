@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-18:49 UTC, 24 Dec 2026.
+19:12 UTC, 24 Dec 2026.
 
 **First, for G, F, P and the lead (18:30 UTC): a linked candidate in three TESS sectors.** S13 1-2 (73, 1988) z 11.7, S27 1-1 (120, 2026) z 7.7 and S67 1-4 (529, 1565) z 11.3 lie on one orbit (36 au from the Sun, a 43.5 au, tilt 24.4 deg). The box for S67 was pushed before loading. No ground image looked at. A separate AI agent reviewed it and could not break it; no match in the lists it searched. **Also:** my S10 1-1 peak (630, 773) belongs to worker E's object of S37 1-1 (1216, 995); E has it. Record: `results/part-a/LINKS-H.md`.
 
