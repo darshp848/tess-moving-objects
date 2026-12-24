@@ -57,6 +57,8 @@
 - **Joint orbit** (session P's code, straight lines of both sectors): chi2 0.88 for 3 degrees of freedom, probability 0.83. Distance from the Sun 25.1 +- 0.1 au, closest approach about 20 au, tilt about 108 deg, e about 0.9, a about 230 au. The orbit's size and shape are poorly known from two short tracks; the distance and tilt are better.
 - **Brightness** agrees to 0.2 mag.
 - **Known objects.** Session K found none for the Sector 9 peak (15:09 UTC). JPL's small-body service lists three objects within 0.4 deg of the Sector 35 place; the nearest is 651" away and none moves alike. **Session K should check the Sector 35 place and the joint orbit.**
+- **Orbit plane against the catalogs** (`tools/n/plane.py`): tilt 108.23 (108.20 to 108.27) deg, node 350.13 deg. a is only known to lie between 134 and 1100 au, closest approach 19.4 to 20.8 au (95%, if the orbit is bound). Of 9,996 catalogued orbits with a over 8 au the nearest plane is 7.6 deg away (2025 DB51). Three comets have planes within 3.4 deg: C/1854 L1, C/2026 X1 and C/2025 K3. By my rough calculation from their elements they were elsewhere in 2019: the first about 170 au away, the other two 70 deg or more along the orbit from our place. JPL did not list any of them near our places.
+- **Asteroids on the path:** none to V 22.5 within 1.5 px in either sector (`results/part-c/cross_n.csv`).
 - **Not checked by me:** the chance numbers c1 to c3 of `PROTOCOL-P.md`, an independent stack, a moving electronic ghost, ground images, a third sector.
 
 ### Third sector for this link: S62 2-4, written 16:51 UTC before the field is loaded
