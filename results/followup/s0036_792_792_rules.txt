@@ -39,3 +39,34 @@ IF ZTF IS TOO SHALLOW: the region in deep images of other years is degrees wide,
   another for days after). Pass: p < 0.02 (at most none of 60 as high) and S/N of the outside images >= 4 on that orbit.
  Depth: 20 artificial sources of r 22.0 on random orbits of the chain, put into the shifted outside images. If fewer than half are found, a miss says nothing.
  DECam in the wider season: no exposure of Nov 2020 to June 2021 within 1.2 deg of the path at Data Lab (calibrated and archive lists).
+ 15:02 UTC: test 2 was stopped after 10 controls because it used 1.1 GB; started again from zero with the images in half precision. Rule and seeds unchanged. Seen before the stop: real joint value 8.66, highest of 10 controls 8.56.
+
+2026-12-24 15:11 UTC. RESULT 2: FAILS, narrowly. Joint value 8.69 (outside images alone S/N 5.95, 42 images, inside 6.39); 60 shifted repeats: median 8.04, highest 8.73, p 0.033
+ (limit 0.02). It was deep enough: artificial r 22.0 on the fitted orbits is found in 95% (joint median 10.7, outside median 9.1).
+ So no detection is claimed. Either the object is fainter than r 22.0, or the +-32 d signal was noise and the true orbit is elsewhere in the TESS cloud.
+TEST 3, written 15:12 UTC, before running it, but after its images were used in tests 1 and 2, so it is a depth statement and not an independent test:
+ all ZTF images within 47 days, one free orbit over the WHOLE TESS cloud (not the fitted chain). Same sampler, 3 starts, value sqrt(S/N^2 - TESS chi2).
+ 60 controls with all images shifted by 30 to 100 arcsec. Artificial sources of r 22.0, 22.3 and 22.6 (15 each) on random orbits of the TESS cloud.
+ "Found" = above all controls. If r 22.0 is found in 90% and the peak is not, an object of r 22.0 or brighter is excluded at that level.
+
+2026-12-24 15:24 UTC. RESULT 3.
+ 44 images, value 6.75, 60 controls: median 4.73, highest 6.94, p 0.033. No detection by the limit used above. Artificial sources above all controls:
+ r 22.0 15 of 15, r 22.3 8 of 15, r 22.6 0 of 15. So a source of r 22.0 or brighter on an allowed orbit would have been found. A source of r 22.3 to 22.5, which
+ is within the range expected from TESS, would often look just like this. ZTF within 47 days neither confirms nor rules out the peak.
+HYPOTHESIS TO BE TESTED. 24 sampler starts on all images of days -72 to 62 end at one orbit: r 11.44 au, a 29.1, e 0.62, q 11.1, i 34.6 (value 8.75). It may be noise.
+ It predicts sharp places, so it can be tested on images never used:
+RULE 4, written before loading any image earlier than day -72 or later than day +62. Chain of that orbit (from the best start, walk of all starts pooled).
+ ZTF images of days -116 to -72 and +62 to +92, same cuts. Statistic: best S/N over 1,500 orbits of the chain, no rigid shift. Control: 200 rigid shifts
+ of 30 to 90 arcsec. Pass: p < 0.01 and S/N >= 4. Depth: artificial r 22.3 on random orbits of the chain at 40 shifted places, share above that limit.
+ If it passes, the orbit is refitted and DECam images of other years are tested under rule 1. If it fails and the depth is enough, the orbit is dropped.
+
+2026-12-24 15:26 UTC. RESULT 4: FAILS. 40 images of days -111 to 84 never used before: S/N 3.4, 200 shifts median 2.7, highest 4.6, p 0.12. Depth was enough:
+ artificial r 22.0 / 22.3 / 22.6 are above all controls in 100 / 97 / 70%. The orbit r 11.44, a 29.1 is dropped. No DECam image is tested with it.
+
+2026-12-24 15:26 UTC. RULE 5, the deepest use of ZTF, written before running it.
+ Why: a source of r 22.3 gives about the same value as noise in +-47 days (result 3), so the best orbit there may be a wrong one and the right one a lower peak.
+ A. In the images within 47 days, list the separate local best orbits over the whole TESS cloud (value sqrt(S/N^2 - TESS chi2), 4 arcsec apart), the best 40.
+ B. Each is refitted with the images of days -72 to -47 and 47 to 62, staying within 8 arcsec of its own path inside 47 days.
+ C. Each then predicts the images of days -116 to -72 and 62 to 92. These were looked at only along the dropped orbit.
+ Statistic: highest S/N in C over the 40 chains. Control: the same highest value for 200 rigid shifts (30 to 90 arcsec) of the C images. Pass: p < 0.01.
+ Reach: artificial sources of r 22.0, 22.3 in the C images on 40 random members. If it passes, DECam images follow under rule 1; if not, ZTF is finished.

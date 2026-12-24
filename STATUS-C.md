@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 15:32 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 15:33 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -15,10 +15,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S34 1-3 | slow | 1343.2, 1127.5 | 130.7321, 5.4722 at 2241.44 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 | Same as the fast peak: probably 2026 EH139 |
 | S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | LINKED with S7 1-4 slow (783.8, 1741.8): chi2 0.1 for 3, a 47.0, e 0.05, i 30.9. This is object A5 of the lead's list, confirmed from the ground by session fable-followup (a 47.59, e 0.064, i 30.86) |
 | S37 1-4 | fast | 944.4, 1089.3 | 193.014, -18.659 at 2319.94 | 16.1, -1.33 | 7.2 | 7.5 | 22.3 | Crossed by asteroid (639) Latona, V 13.1; z at the threshold: not followed |
-| S3 1-1 | fast | 828.7, 1432.8 | 11.5949, -18.7129 at 1395.71 | -9.94, 2.08 | 12.5 | 15.4 | 22.0 |  |
-| S3 1-1 | fast | 1085.3, 811.1 | 14.5339, -21.4397 at 1395.71 | -6.56, -1.71 | 26.6 | 7.8 | 21.8 |  |
-| S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 |  |
-| S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 |  |
+| S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 | UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C) |
+| S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 | UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C) |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -202,12 +200,12 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S37 1-4 | slow | fwd | 644.6, 798.8 | 3.44, -0.1 | 8.3 | 22.7 | MATCH (472232) 2014 FW71 V 22.3 |  |
 | S37 1-4 | slow | fwd | 1840.1, 1796.2 | 2.35, -0.27 | 7.6 | 22.6 | WEAK 2026 DN89 V 23.0; WEAK 2026 JD12 V 22.3 | ARTEFACT: ring-shaped star residue beside a bright star |
 | S37 1-4 | slow | rev | 385.9, 1936.7 | -3.65, -0.57 | 8.6 | 20.5 | CROSS (174) Phaedra V 11.9 |  |
-| S3 1-1 | fast | fwd | 828.7, 1432.8 | -9.94, 2.08 | 15.4 | 22.0 | REPORTED GCT0088 V 21.5 |  |
-| S3 1-1 | fast | fwd | 1085.3, 811.1 | -6.56, -1.71 | 7.8 | 21.8 | CROSS (387) Aquitania V 11.1 |  |
+| S3 1-1 | fast | fwd | 828.7, 1432.8 | -9.94, 2.08 | 15.4 | 22.0 | REPORTED GCT0088 V 21.5 | REAL AND ALREADY KNOWN: Centaur GCT0088, found blind a second time. It lies in the box written at 12:53 UTC for the S30 1-3 peak; both links give a 24.18, e 0.489, i 29.21 from TESS alone (chi2 0.6 for 3) |
+| S3 1-1 | fast | fwd | 1085.3, 811.1 | -6.56, -1.71 | 7.8 | 21.8 | CROSS (387) Aquitania V 11.1 | ARTEFACT: residue, low weight, bright asteroid (387) Aquitania crosses |
 | S3 1-1 | fast | rev | 659.7, 550.4 | 15.42, 6.48 | 7.8 | 22.7 | nothing known |  |
 | S3 1-1 | slow | fwd | 1763.3, 411.2 | -3.99, -0.03 | 28.0 | 21.3 | MATCH (523736) 2014 QA442 V 20.7 |  |
-| S3 1-1 | slow | fwd | 2022.9, 1983.5 | -3.75, 0.23 | 11.7 | 22.3 | REPORTED GCT0028 V 22.7 |  |
-| S3 1-1 | slow | fwd | 1311.0, 1565.8 | -3.64, -0.25 | 8.2 | 22.7 | REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2 |  |
+| S3 1-1 | slow | fwd | 2022.9, 1983.5 | -3.75, 0.23 | 11.7 | 22.3 | REPORTED GCT0028 V 22.7 | UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C) |
+| S3 1-1 | slow | fwd | 1311.0, 1565.8 | -3.64, -0.25 | 8.2 | 22.7 | REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2 | UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C) |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |

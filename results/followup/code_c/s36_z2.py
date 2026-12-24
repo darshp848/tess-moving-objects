@@ -3,12 +3,15 @@ from s36_zfit import *
 import time
 R=[r for r in json.load(open(W+'zl_season.json')) if r['info']<33554432 and r['maglim']>=19.0]; c1=np.load(W+'ch1.npy'); Q=c1[np.random.default_rng(3).choice(len(c1),1500)]
 I=Set([r for r in json.load(open(W+'zl60.json')) if abs(r['day'])<=32 and r['info']<33554432 and r['maglim']>=19.0],np.load(W+'cloud.npy'))
-o=[r for r in R if -72<=r['day']<-32 or 32<r['day']<=62]; E=zs.offs(Q,o); G=[];k=[]
+o=[r for r in R if -72<=r['day']<-32 or 32<r['day']<=62]; E=zs.offs(Q,o); G=[];k=[]; F0=1e4   # images kept in half precision, scaled by F0 (phi) and its root (psi), to stay below 0.8 GB
 h=[int(np.ceil(np.percentile(np.abs(e).max(0),98))+105) for e in E]; print(len(o),'images, half sizes',min(h),max(h),'memory MB %.0f'%(sum((2*x+1)**2*8 for x in h)/1e6),flush=True)
 for r,x in zip(o,h): 
-    g=zs.cut(r,x); os.system('rm -f '+zs.CAC+r['image'][:-12]+f'_*_{x}.npy.keep') if 0 else None
-    if g.ndim==3: G.append(g); k.append((r,x))
-O=object.__new__(Set); O.rows=[a for a,_ in k]; O.n=len(k); O.dropped=len(o)-len(k); O.h=np.array([x for _,x in k]); O.setup(G); O.G=None; del G
+    g=zs.cut(r,x); 
+    if g.ndim==3: G.append(np.array([g[0]*F0**.5,g[1]*F0],'f2')); k.append((r,x))
+O=object.__new__(Set); O.rows=[a for a,_ in k]; O.n=len(k); O.dropped=len(o)-len(k); O.h=np.array([x for _,x in k]); O.off=np.r_[0,np.cumsum([g.size for g in G])][:-1]; O.phi=np.array([np.median(g[1]) for g in G])/F0; O.eps=[orb.obs(r['mjd']+r['exptime']/172800,'ztf') for r in O.rows]; O.f=np.array([link.frame_at(r['ra'],r['dec']) for r in O.rows]); O.day=np.array([r['day'] for r in O.rows])
+O.buf=np.empty(sum(g.size for g in G),'f2')
+for i,q in enumerate(O.off): O.buf[q:q+G[i].size]=G[i].ravel(); G[i]=None
+del G; _ab=O.ab; O.ab=lambda E,N,s=(0,0):[v/f for v,f in zip(_ab(E,N,s),(F0**.5,F0))]
 dep=25-2.5*np.log10(5/np.sqrt(O.phi.sum())); print('used',O.n,'dropped',O.dropped,'stack depth %.2f'%dep,'inside depth %.2f'%(25-2.5*np.log10(5/np.sqrt(I.phi.sum()))),flush=True)
 bef=O.day<0
 def stat(sh,seed,src=None,steps=160):
