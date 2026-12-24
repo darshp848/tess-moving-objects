@@ -22,7 +22,8 @@ L.fr_read.argtypes = [P, I, I, P, P]; L.fr_read.restype = G; L.fr_cells.argtypes
 L.cl_read.argtypes = [P, I, I, I, P, P, I, I, I, I, I, P]; L.med0.argtypes = [P, I, I, I, I, P]; L.take.argtypes = [P, I, I, I, I, P, P]; L.submed.argtypes = [P, I, I, P]
 L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P, P]
 L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, P, I, I, I, I, P, P, G, ctypes.c_double, F, P, P, I, I, I]; L.filt.restype = F
-for _f in (L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
+L.stamps_c.argtypes = [P, I, I, I, P, ctypes.c_double, P]
+for _f in (L.stamps_c, L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
 p = lambda a: a.ctypes.data
 
 
@@ -336,6 +337,13 @@ def match_known(sector, cam, ccd, t0, x, y, vx, vy, tol_px, tol_v):
         dv = float(min(np.hypot(a - vx, b - vy) for a, b in VS[i]))
         if dv <= tol_v: out.append({**Z[i], 'sep_px': round(float(s[i]), 2), 'dv': round(dv, 3)})
     return sorted(out, key=lambda z: z['sep_px'])
+
+
+def stamps(F_, q, R, T):
+    from .clean import UN, UD
+    q = np.ascontiguousarray(q, 'f8'); n = 2 * R + 1; N = np.zeros((T, n, n), 'f4'); D = np.zeros_like(N)
+    for A, O, s in ((F_.N, N, UN), (F_.D, D, UD)): L.stamps_c(p(A), A.shape[1], T, R, p(q), s, p(O))
+    return N, D
 
 
 def known_aside(sec, cam, ccd):

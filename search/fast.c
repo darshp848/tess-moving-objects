@@ -110,3 +110,8 @@ float filt(const float*const*R,const float*const*sg,const float*const*rt,const f
     for(int x=0;x<B;x+=16){ __m256i e=HALF(_mm256_load_ps(p+x)),f=HALF(_mm256_load_ps(p+x+8)); _mm_storeu_si128((void*)(a+x),_mm512_cvtepi32_epi8(_mm512_inserti64x4(_mm512_castsi256_si512(e),f,1)));
       _mm_storeu_si128((void*)(d+x),_mm512_cvtepi32_epi8(_mm512_cvtps_epi32(_mm512_min_ps(hi,_mm512_max_ps(z0,_mm512_mul_ps(_mm512_div_ps(_mm512_load_ps(q+x),GF),UD)))))); } }
   free(n);free(v);free(A);free(I);free(bad);free(bf);free(bs); return gf; }
+/* vet.stamps for one cube: (2R+1)^2 pixels around each place of the track, bilinear, in double precision as numpy did; places off the chip are 0 */
+void stamps_c(const i8*C,int SZ,int T,int R,const double*q,double s,float*O){ int n=2*R+1; double Z[64*64];
+  for(int k=0;k<T;k++){ double x=q[2*k],y=q[2*k+1]; int ix=(int)floor(x),iy=(int)floor(y); double u=x-ix,v=y-iy; int a=ix-R>0?ix-R:0,b=ix+R+2<SZ?ix+R+2:SZ,c=iy-R>0?iy-R:0,d=iy+R+2<SZ?iy+R+2:SZ; if(b-a<2||d-c<2) continue;
+    memset(Z,0,sizeof(double)*(n+1)*(n+1)); for(int j=c;j<d;j++) for(int i=a;i<b;i++) Z[(j-iy+R)*(n+1)+i-ix+R]=C[((size_t)k*SZ+j)*SZ+i];
+    float*o=O+(size_t)k*n*n; for(int j=0;j<n;j++) for(int i=0;i<n;i++){ const double*z=Z+j*(n+1)+i; o[j*n+i]=(float)(((1-v)*((1-u)*z[0]+u*z[1])+v*((1-u)*z[n+1]+u*z[n+2]))/s); } } }

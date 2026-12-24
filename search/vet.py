@@ -10,6 +10,8 @@ R = 12
 def stamps(F, h, sign=1):
     T = F.tile_of(h)
     q = sign * T.path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]; n = 2 * R + 1; N = np.zeros((len(F.t), n, n), 'f4'); D = np.zeros_like(N)
+    from . import fast
+    if fast.on('report'): return (q, *fast.stamps(F, q, R, len(F.t)))
     for k, (x, y) in enumerate(q):
         ix, iy = int(np.floor(x)), int(np.floor(y)); u, v = x - ix, y - iy
         a, b = max(0, ix - R), min(2048, ix + R + 2); c, d = max(0, iy - R), min(2048, iy + R + 2)
