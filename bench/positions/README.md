@@ -3,7 +3,7 @@
 *24 December 2026, written by an AI session; no astronomer has checked it. Nothing was sent to anyone.*
 
 ## Result
-**No difference shown between our two codes and the outside programs. We keep ours.** All 80 common asteroid images lie within 0.3 arcsec of JPL's place in every code. The stated errors of our codes are honest on this sample: they need no factor. **No alert was needed.**
+**No difference shown between our two codes and the outside programs. We keep ours.** All 80 common asteroid images lie within 0.3 arcsec of JPL's place in every code. The stated errors of our codes are honest on this sample: no factor is needed here, but one of up to about 1.2 is not excluded (see the review below). **No alert was needed.**
 
 80 asteroid images on 26 exposures and nights, one asteroid each, V 21 to 23, bands g 16, r 26, i 22, z 16. All three codes measured them. Offsets are code minus JPL Horizons, in arcsec. In brackets: 95% ranges.
 
@@ -41,7 +41,7 @@ All codes lie 0.02 to 0.03 arcsec **east** of JPL (weighted mean +0.022 +- 0.005
 | outside | C1 | 0.040 |
 | outside | SCAMP | 0.047 |
 
-With our tie the scatter is lower for both centroids (ratio 0.91 and 0.85), but the ranges hold 1 ([0.76, 1.03] for the first, [0.76, 1.04] for the second). This is a hint, not a result. SCAMP solved ten terms on one chip without a color term; ours solves six and a color term. Swapping mixes two star shapes, which can add a small shift.
+The differences between the ties are no result: the ranges hold 1, and with other SCAMP settings the outside scatter moves from 0.95 to 1.07 times ours (review). SCAMP solved ten terms on one chip without a color term; ours solves six and a color term.
 
 ## Misses
 | Image | V | C1 | C2 | outside |
@@ -60,6 +60,15 @@ Forced fits with photutils were not run: detection misses no more than ours.
 2. **22:07, after the first 11 images on 4 exposures were seen: a fault in our set-up of SExtractor mended.** It compares the filtered image with the noise of single unfiltered pixels. So the default DETECT_THRESH 1.5 means S/N 10 to 12 for a star here, and faint asteroids were missed. The threshold is now computed per chip so that a star of S/N 4 reaches it (about 0.6). The table above is this second run. **First run with 1.5:** 69 measured, 17 missed, scatter 0.039 (brighter objects only).
 3. JPL's service for a field answered for 10 exposures and then timed out. For the others, rough places came from the cached orbit file (`select/local.py`; within about 1 arcmin of JPL on the 10). JPL Horizons gave the final place, magnitude and error for every asteroid used.
 4. 22:18: cut to the first 24 exposures of the fixed list to save time. 22:20: one more added in place of an exposure without usable chips. 22:35: extended to all 36 when time was left. An interim table of 8 exposures had been seen by then. The list itself was never changed. Of the 36, 10 gave no image (no chip that the DR10 list uses, or no asteroid that passes).
+
+## Review (`bench/review/positions.md`)
+A second session looked for unfairness to the outside programs and found none that changes the outcome. What it adds:
+- Within 1 stated error C1 has 62% of the places east and 80% north; the 71% is their average. The factor for our own error fits at 0.95 to 1.05, with a range of 0.75 to 1.20.
+- The test is weak: the ratio of the scatters is known to about 20%, twice our margin of 10%.
+- The lean to the east (0.021 +- 0.005 arcsec) is real in this sample. Clock, Gaia date, kind of place and pixel direction are not the cause. JPL's orbits may be; not proven. Brighter asteroids on the same chips would test it.
+- C2 leaves out the parallax of the Gaia stars: under 0.001 arcsec here, but it should be mended.
+- Two asteroids were probably dropped as blends because the catalog holds the asteroid itself. The same for all codes.
+- PSFEx also had `SAMPLE_IMAFLAGMASK` set, which the list below does not name.
 
 ## Doubts
 - Both of our codes were tested as they ran for A24. The other `mpc-*` codes were not.
