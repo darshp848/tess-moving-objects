@@ -101,7 +101,7 @@ def elements(P, ch):
 def main():
     o = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True); W = [float(v) for v in sys.argv[3:]] or [13, 25, 45, 75]; P = Path(o); rng = np.random.default_rng(1); T0 = time.time()
     log = lambda *a: (print(f'{time.time() - T0:5.0f}s', *a, flush=True)); n = 60000
-    s = np.c_[rng.normal(0, o['epos'], (n, 2)) + o.get('p0', [0, 0]), rng.normal(0, 1, (n, 2)) * o['evel'] + [o['mura'], o['mudec']], np.log(rng.uniform(o['dist'] * .6, o['dist'] * 1.6, n)), rng.normal(0, 3e-3, n) / o['dist']]
+    s = np.c_[rng.normal(0, o['epos'], (n, 2)) + o.get('p0', [0, 0]), rng.normal(0, 1, (n, 2)) * o['evel'] + [o['mura'], o['mudec']], np.log(rng.uniform(o['dist'] * o.get('dlo', .6), o['dist'] * 1.6, n)), rng.normal(0, 3e-3, n) / o['dist']]
     X, V, D = P.state(s); r = np.linalg.norm(X, axis=1); s = s[(V * V).sum(1) < 1.9 * GM / r]; log(len(s), 'starting orbits'); im = []; last = 0.; res = []
     el = lambda c: A.state_to_elements(*[v[0] for v in P.state(c)[:2]], P.t0 - math.exp(c[0, 4]) / C)
     for w in W:
