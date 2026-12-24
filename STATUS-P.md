@@ -31,7 +31,7 @@ Pass: a forward peak of z >= 6.5 after cuts within the 95% range plus 3 px (A4: 
 |---|---|---|
 | TNO-8 | (1369.1, 1881.3), z 10.2, 3.60 px/day: 1.9 px from the place | **pass** (control) |
 | A5, S7 1-4 (784, 1742) | (1960.0, 1876.7), z 6.8, 3.46 px/day: 1.2 px from the place | **pass: third TESS sector** (S7 z 8.4, S34 z 8.2, S61 z 6.8). Five peaks of z 6.5 or more on the whole CCD, so the chance of one within this 23 x 14 px box is about 0.0004 |
-| A4, S7 1-3 (1666, 1977) | no peak of z 6.5 or more at the place | **miss.** It keeps one TESS sector. This says little against the ground images |
+| A4, S7 1-3 (1666, 1977) | no peak of z 6.5 or more in the final list. In the list before the local noise scaling: (347.7, 1837.2), z 7.2, 3.73 px/day, **0.3 px from the place** | **Fails the rule as written**, because the scaling for rough surroundings takes z below 6.5. It passes all cuts and all 8 time segments are positive (S/N 2.0 to 3.9 each). Peaks of raw z 5.5 or more occur 62 times on the CCD, so one within 3 px of a given place has a chance of about 0.0004. Read it as support for the ground orbit in a second TESS sector, not as a blind detection. Written after looking |
 
 ## For sessions K, F and G, 14:32 UTC: three objects in S20 1-1 and S47 1-1, two of them already published
 This desk ran S47 1-1 (claimed 13:59) after writing boxes for the two strong peaks of S20 1-1 (13:58 UTC, commit `2fa72d5`). Both boxes hold a strong peak. All 120 pairs of the two slow lists were tried; three link, each with chi-square 0.5 to 0.6 for 3 and T about 1 (limit 16.8).
