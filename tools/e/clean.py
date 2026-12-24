@@ -102,6 +102,7 @@ def project(k):
     P=psf1(np.arange(-3,4)); A=np.fromfile(DIR+f'/fw{TAG}.f2','f2',NY*NX,offset=2*k*NY*NX).reshape(NY,NX).astype('f4'); B=np.fromfile(DIR+f'/ww{TAG}.f2','f2',NY*NX,offset=2*k*NY*NX).reshape(NY,NX).astype('f4')
     n=correlate1d(correlate1d(A,P,0,mode='constant'),P,1,mode='constant'); d=correlate1d(correlate1d(B,P**2,0,mode='constant'),P**2,1,mode='constant')
     n=map_coordinates(n,MAP,order=3,cval=0); d=np.maximum(map_coordinates(d,MAP,order=3,cval=0),0)
+    if SEL is not None: n_=np.zeros(NG*NG);d_=np.zeros(NG*NG); n_[SEL]=n;d_[SEL]=d; n,d=n_,d_
     d/=DREF; n/=np.sqrt(DREF); r=np.sqrt(np.maximum(d,1e-9)); n=np.clip(n,-CLIP*r,CLIP*r)
     d=np.minimum(d,30); n=np.where(d>1e-3,n,0)
     out=np.memmap(DIR+f'/nd{TAG}.i2','i2','r+',shape=(2,NT,NG,NG)); out[0,k]=np.clip(np.rint(n*SN),-32000,32000).reshape(NG,NG); out[1,k]=np.rint(d*SD).reshape(NG,NG); return k
@@ -123,7 +124,11 @@ if __name__=='__main__':
     os.environ['OPENBLAS_NUM_THREADS']='1'
     with ProcessPoolExecutor(int(os.environ.get('WORKERS','3'))) as ex:   # about 2.6 GB each
         for y in ex.map(block,[y for y in range(0,NY,128) if y<ROWS[1] and y+128>ROWS[0] and (TILES is None or any(t[0]==y for t in TILES))] if not RES else []): print('rows',y,round(time.time()-t0),flush=True)
-    yy,xx=np.mgrid[0:NG,0:NG]; wd=g.wcs_pix2world(np.c_[xx.ravel(),yy.ravel()],0); xy=w.all_world2pix(wd,0,quiet=True); MAP=np.array([xy[:,1],xy[:,0]])
+    yy,xx=np.mgrid[0:NG,0:NG]; wd=g.wcs_pix2world(np.c_[xx.ravel(),yy.ravel()],0); xy=w.all_world2pix(wd,0,quiet=True); MAP=np.array([xy[:,1],xy[:,0]]); SEL=None
+    if TILES is not None:   # project only grid points inside the cleaned tiles (and 4 px around)
+        SEL=np.zeros(NG*NG,bool)
+        for y,x in TILES: SEL|=(xy[:,0]>x-4)&(xy[:,0]<x+132)&(xy[:,1]>y-4)&(xy[:,1]<y+132)
+        SEL=np.flatnonzero(SEL); MAP=MAP[:,SEL]
     B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=(B[::40,max(ROWS[0],0)//128*128:ROWS[1]] if TILES is None else np.stack([B[::40,y:y+128,x:x+128] for y,x in TILES])).astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
     print('project; one-bin noise of a point source (e-/s)',1/np.sqrt(DREF),flush=True)
     with open(DIR+f'/nd{TAG}.i2','wb') as f: f.truncate(2*2*NT*NG*NG)

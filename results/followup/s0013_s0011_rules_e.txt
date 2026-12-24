@@ -37,3 +37,10 @@ Step 2, the pass: step-1 sources on at least two different nights that fit ONE b
 Chance rate: the same two steps with the whole cloud moved by 40 different offsets of 80 to 250 arcsec, the same offset in all images.
 Fail: with at least two nights deep enough and no pass, the peak has no counterpart brighter than the depth reached. That speaks against a real object as bright as TESS suggests, provided the controls pass.
 If a set passes: known-object check by place, then predict an unused image and test it.
+
+Thu Dec 24 12:29:35 UTC 2026 Result so far, p1: DECam 2019-06-06 g and 2019-08-08 i hold star-like single detections in NSC DR2 that fit one bound orbit with the TESS track (chi2 1.8); that orbit then put the object 0.6 arcsec from a source in the 2019-06-03 g image, next to a bright star. Pixels of June 3 and June 6 seen: S/N 18 and 19 (fit), nothing there on other nights apart from the star's wing on June 3.
+RULE for p1 images NOT used in the fit, fixed before their pixels were looked at at these places (orbit from the three 2019 positions and TESS only; RA Dec, 1 sigma axes):
+ 2019-08-20 03:37 z  291.79200 -38.89397  0.9 x 0.3
+ 2019-10-05 01:53 i  291.30296 -38.66068  7.4 x 1.4
+ 2018-07-13 03:59 g  290.02204 -38.82768  92 x 2.4, and 04:13 r  290.02173 -38.82772 92 x 2.4 (same offset needed in both)
+ Expected z 21.4, i 21.6, r 21.8, g 22.3 (0.3 mag either way). Pass = S/N >= 5 inside the 95% ellipse (chi2 < 5.99, 0.2 arcsec added), S/N < 3.5 there on other nights, star-like, one orbit for all (chi2 p > 0.01). Order: August, then October with a refit, then 2018 with a refit. 50 shifted places as control.

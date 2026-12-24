@@ -13,10 +13,11 @@ def run(cmd,**env):
 for mode,sfx,win in (('fast','','3.5'),('slow','_slow','9')):
     f=R/f'results/part-{part}/{n}{sfx}.json'
     if not f.exists(): continue
-    j=json.load(open(f)); P=[]
+    j=json.load(open(f)); P=[]; g=f.with_name(f.stem+'_known.json'); m=[]
+    if g.exists(): m=[(c['x'],c['y']) for c in json.load(open(g))['fwd'] if any(o['cls']=='MATCH' for o in c['objects'])]   # matched by tool D: no need
     for k in ('fwd','rev'):
         q=[h for h in j['peaks'][k] if h.get('good',True)]
-        q=[h for h in q if h['z']>=zmin and (full or not h.get('known'))] if k=='fwd' else (q[:3] if full else [h for h in q if h['z']>=zmin])
+        q=[h for h in q if h['z']>=zmin and (full or not (h.get('known') or any(abs(h['x']-x)<1 and abs(h['y']-y)<1 for x,y in m)))] if k=='fwd' else (q[:3] if full else [])
         P+=[(k,h) for h in q]
     if not P: print(mode,'nothing at or above',zmin); continue
     if not (W/'bins.json').exists(): run(['load.py',s,c,d,W]); run(['ephem.py',W])
