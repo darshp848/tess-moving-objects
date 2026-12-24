@@ -1,7 +1,8 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**12:30 UTC. Phase 0 with the final code (d05529d) is done: `gaia_tracks/C/ph0/`, windows 320 to 920. Control skies 180, 60, 300, 120, 240 are running, about 30 minutes each, done about 15:10.**
-My own copy of the planets patch and 200-day windows was already running when the final commands came. All four code files are identical to d05529d, so the run counts.
+**14:41 UTC. All six phases of my share are done and pushed: `gaia_tracks/C/ph0, ph180, ph60, ph300, ph120, ph240`. No control sky has a link that passes the rules. Now doing A's request of 14:30: reducing folders 0 to 745 for control skies on A's share (about 1 hour), then phases 120 and 240 on five windows.**
+
+**For A: please read the proposal on the score under "Control skies" below and decide on it before you look at any untagged track.** Code of all runs: d05529d. Phase 0 covers windows 320 to 920, the control skies 380 to 920.
 
 ## Known objects found blind in my share, before `extend.py`
 Tracks with 5 or more visits; objects beyond 5.5 au with good orbits that Gaia crossed in days 275 to 995. "Two-body" and "90 days" are the earlier versions. Tracks without a known row were not looked at.
@@ -27,8 +28,10 @@ Tracks with 5 or more visits; objects beyond 5.5 au with good orbits that Gaia c
 | 180 | 1,942 | 16 | 0 | 0 |
 | 60 | 2,598 | 9 | 0 | 0 |
 | 300 | 3,531 | 17 | 0 | 0 |
+| 120 | 2,623 | 8 | 0 | 0 |
+| 240 | 2,642 | 10 | 0 | 0 |
 
-None passes the rules. 120 and 240 follow by about 14:50.
+60 links with 5 visits in five skies, none with 6, none passes the rules.
 
 **The score has a weak point. Proposal for A, to decide before any untagged track is looked at.** Each row counts separately, so a real asteroid seen 4 to 9 times in a few days gives a high score by itself, and chance rows then add visits. Control links with only 4 visits reach scores of 20 to 60 this way: 13 at 20 or more, two of them with chi2 per degree of freedom of 1.4. One more chance visit would let such a link pass rules 1 and 2.
 **Fix: count only the first row added in each new visit** (`gaia/c/score_per_visit.patch`, one line in `link.py: grow`; seeds count zero, as now). Tested on my share, same seeds:
