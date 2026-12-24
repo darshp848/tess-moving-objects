@@ -1,4 +1,8 @@
-# Two pairs of peaks that fit one orbit (worker H, first written 17:56 UTC, 24 December 2026)
+# Two pairs of peaks that fit one orbit; for pair 2 a third sector fits as well
+
+**Result for pair 2 (18:28 UTC): seen in a third sector, S67 1-4, inside the box written before loading.** See the section "Result in S67 1-4". It is a **linked candidate** (three TESS sectors, no ground image). Pair 1 is still a possible link.
+
+## The two pairs (worker H, first written 17:56 UTC, 24 December 2026)
 
 **For P, G, F and the lead.** Two of my peaks each fit one bound orbit together with a peak that another worker found blind in a later or earlier year. Neither pair is in `LINKS.md` (last round 16:09 UTC, before these fields were done). These are **possible links**, not objects: no third sector and no ground image has been looked at. No match with a known object was found by `search/known.py` or session K, except the weak ones named below.
 
@@ -47,4 +51,22 @@ I tried 12 peaks of my own, not one: seven at 17:50 and five more at 18:09 UTC (
 
 **Rule for S67 1-4, written 18:03 UTC, before any image of that field was loaded.** Slow range only (1 to 6 px/day), standard search on the whole CCD. Pass: a forward peak with z >= 6.5 after cuts inside the box widened by 30 px on each side (x 448 to 631, y 1518 to 1620), speed 3.3 to 4.3 px/day moving to smaller x, and one bound orbit for all three sectors with fit probability over 0.001. If the object is as bright as in one of the two sectors, z should be about 7 to 12, so a miss counts against the pair but does not settle it. Reversed peaks in the same box are counted as well. S102 1-3 is left free for anyone: this machine can load only one more field.
 
-**Next step.** The third sector above, then ground images, with the place written down first.
+## Result in S67 1-4 (18:28 UTC; images loaded from 18:03 UTC, box pushed at 18:03:12 UTC in commit 0083425c)
+The standard slow search found one forward peak in the widened box and no reversed one: **x 529.1, y 1564.7, z 11.3, vx 3.86, vy -0.36 px/day**, July 2023. In the whole CCD there are 9 forward and 6 reversed peaks of z 6.5 or more.
+
+| Test | Result |
+|---|---|
+| Inside the box (not only the widened one) | yes: 478 to 601, 1548 to 1590 |
+| z >= 6.5 after cuts | 11.3; eight of eight segments positive |
+| Speed 3.3 to 4.3 px/day | 3.88 |
+| "Moving to smaller x" | **no, as worded.** I wrote the wrong sign: CCDs 3 and 4 of a TESS camera are turned by 180 degrees against 1 and 2. The orbit from S13 and S27 alone, computed afterwards without S67, gives vx +3.79 (95%: +3.61 to +3.99) and vy -0.34 there. The peak has +3.86 and -0.36 |
+| One bound orbit for all three | yes, fit probability 0.97 (chi-square 1.8 for 7) |
+| How easily would a wrong peak pass the last test | 18 of 400 random places in the widened box, with the same velocity, also give one orbit |
+
+**Joint orbit from three sectors (2019, 2020, 2023):** 35.95 +- 0.11 au from the Sun in 2019, a 43.5 au, e 0.19, tilt 24.41 deg, closest approach 35.3 au. It is a body beyond Neptune, not a Centaur.
+
+**Chance.** Nine peaks on 2048 x 2048 px put about 0.04 in the widened box; with the orbit test that is about 0.002, before the speed is used. This is a rough estimate, made after the look.
+
+**Weak points.** Brightness, estimated the same way in each sector: V about 21.3, 21.9 and 21.2; the middle one is 0.6 mag fainter. S27 lies in a crowded star field and its picture is the weakest. The signs of the direction clause above. No ground image. In S67 the light is stronger in the first ten days than in the second half.
+
+**Next step.** Pair 1: S102 1-3. Pair 2: ground images with the place written down first; S94 1-3 and S105 1-3 as further sectors.
