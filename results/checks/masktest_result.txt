@@ -1,0 +1,6 @@
+mask V<19   counts {'fwd': {'6.5': 40, '7': 10, '7.5': 5}, 'rev': {'6.5': 19, '7': 2, '7.5': 1}}
+   fwd z>=6.5: under 14 px/day 15  14 and over 25 | z>=7.5: 3 2
+   rev z>=6.5: under 14 px/day 10  14 and over 9 | z>=7.5: 1 0
+mask V<21.5 counts {'fwd': {'6.5': 15, '7': 7, '7.5': 4}, 'rev': {'6.5': 12, '7': 1, '7.5': 1}}
+   fwd z>=6.5: under 14 px/day 5  14 and over 10 | z>=7.5: 3 1
+   rev z>=6.5: under 14 px/day 5  14 and over 7 | z>=7.5: 1 0
