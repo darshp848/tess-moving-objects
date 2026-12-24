@@ -16,3 +16,13 @@ Pass, for each range (fast, slow) on its own:
 1. Known objects with sound orbits (two oppositions or more), V 22 or brighter, beyond 4.5 au, on the chip 20 days or more: at least 75% in the list (passes the cuts, z 7.5 or more). Fewer than 5 such objects: no test for that range.
 2. Reversed peaks at z 7.5 or more after the cuts: 2 at most.
 Reported beside it, without a pass line: forward peaks at z 7.5 or more that are not catalogued distant objects (latitude 12 to 24 mean, 121 fields: 2.7 fast and 3.2 slow per field, known ones included). Many more would mean asteroids, which reversed tracks do not show.
+
+## Result of the first chip (S44 1-3), 17:23 UTC
+Reversed peaks at z 7.5 or more: 0 fast, 0 slow (pass). Known sound-orbit objects V <= 22: 0 fast, 3 slow, all 3 listed; under the minimum of 5, so no recovery test. Forward at 7.5: 3 fast, 7 slow.
+
+## Second chip, written 17:23 UTC, before loading it
+The first chip had too few bright objects. S44 camera 1 CCD 1 is run the same way, and the recovery line (75% of at least 5, per range) is applied to both chips together. Reversed peaks: 2 at most per chip and range, as before. This is a second look after an undecided first one, and is said so wherever the result is quoted.
+
+## Out-of-sample check of the bad-orbit finding, written 17:23 UTC, before reading any new record
+My figures come from a snapshot of the records taken about 16:55 UTC. Records pushed to any branch after that (survey or second-epoch fields not in the snapshot) are the test set. Known objects beyond 4.5 au, on the chip 20 days or more, V <= 22.5, comets left out.
+Pass: listed fraction (cuts, z >= 7.5) for one-opposition orbits is under half of that for orbits with two or more oppositions. Fewer than 10 one-opposition objects in the test set: no test.
