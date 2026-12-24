@@ -1,0 +1,15 @@
+CLAIM 1 2024-06-27 z (search radius 0.73 arcsec; rule uses 0.6) ls-dr11 decam-1306330-N25 mjd 60488.34908 band z place at pixel x 2022.3 y 3183.6 of 2046 x 4094
+   tie E -0.02 N 0.07, 59 stars, star sigma 1.63 px
+   share of the ellipse on the chip 1.00, masked share 0.00, 5-sigma depth 21.73 (header zero point), peaks >= 3.5:
+      {'sn': 4.75, 'dE': 0.13, 'dN': -0.0, 'chi2': 0.19, 'width': 0.99, 'mag': 21.83, 'ra': np.float64(306.87883), 'dec': -37.84293}
+   measure: {'on': True, 'x': 2021.98745, 'y': 3183.50283, 'sn_at': 5.98318, 'sn_peak': 5.98318, 'masked': 0.0, 'sigma_stars': 1.62956, 'tie': (-0.023470287453125654, 0.06978965102462098), 'ntie': None, 'ra': np.float64(306.87881), 'dec': -37.84296, 'dE': np.float64(0.08139), 'dN': -0.1013, 'width_ratio': np.float64(0.98774), 'mag_free': np.float64(21.84761), 'mag': np.float64(21.83104), 'depth5': np.float64(21.9537), 'sn_flux': np.float64(5.59798)}
+   other nights (of 12): [('c4d_170415_075803', 'z', 2.2, 1.1, np.float64(20.87)), ('c4d_170604_102448', 'r', 0.9, 0.1, np.float64(23.51)), ('c4d_170702_063834', 'r', 1.6, 0.6, np.float64(23.66)), ('c4d_170703_095236', 'g', -1.1, -2.0, np.float64(23.06))]
+CLAIM 3a 2019-10-05 i ls-dr10 decam-900655-S14 mjd 58761.06011 band i place at pixel x -9.3 y 2306.7 of 2046 x 4094
+   tie E -0.00 N 0.02, 223 stars, star sigma 1.51 px
+   share of the ellipse on the chip 0.37, masked share 0.00, 5-sigma depth 22.95 (header zero point), peaks >= 3.5:
+      {'sn': 294.8, 'dE': -16.6, 'dN': -8.28, 'chi2': 3.36, 'width': 1.08, 'mag': 18.56, 'ra': np.float64(286.45143), 'dec': -39.43024}
+      {'sn': 88.19, 'dE': -5.83, 'dN': -7.64, 'chi2': 5.5, 'width': 1.03, 'mag': 19.81, 'ra': np.float64(286.45531), 'dec': -39.43006}
+      {'sn': 9.05, 'dE': -10.02, 'dN': -7.06, 'chi2': 2.33, 'width': 0.94, 'mag': 22.18, 'ra': np.float64(286.4538), 'dec': -39.4299}
+   shifted ellipses fully on the chip: 50; with a star-like peak S/N >= 5 (fixed stars included): 49
+CLAIM 3b 2019-05-17 z ls-dr11 decam-859064-N21 mjd 58620.31132 band z place at pixel x -51.5 y 2608.3 of 2046 x 4094
+   tie E 0.02 N 0.04, 122 stars, star sigma 1.25 px

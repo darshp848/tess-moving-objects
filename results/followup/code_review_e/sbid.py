@@ -8,7 +8,7 @@ Q = [('p1', '807', '2018-07-13_03:58:51', 290.010837, -38.829492), ('p1', '807',
 S = requests.Session(); S.headers['User-Agent'] = 'astro-review-client'; out = []
 for k, code, t, ra, de in Q:
     a = Angle(ra, u.deg).to_string(unit=u.hour, sep='-', precision=2, pad=True); d = Angle(de, u.deg).to_string(unit=u.deg, sep='-', precision=1, pad=True, alwayssign=False); d = d.replace('-', 'M', 1) if de < 0 else d
-    for kind in ('a', 'c'):
+    for kind in (sys.argv[1:] or ['a']):
         p = {'sb-kind': kind, 'mpc-code': code, 'obs-time': t, 'fov-ra-center': a, 'fov-dec-center': d, 'fov-ra-hwidth': 0.1, 'fov-dec-hwidth': 0.1, 'two-pass': 'true', 'mag-required': 'false', 'req-elem': 'false'}
         for n in range(4):
             try:
@@ -16,4 +16,4 @@ for k, code, t, ra, de in Q:
             except Exception as e: j = {'error': str(e)[:80]}; time.sleep(5 * (n + 1))
         rows = j.get('n_second_pass', j.get('n_first_pass')); L = [(x[0], x[1], x[2], x[3], x[4], x[5], x[6]) for x in j.get('data_second_pass', [])] if 'data_second_pass' in j else j.get('error', j.get('message', ''))
         print(k, code, t, kind, 'RA', a, 'Dec', d, 'n', rows, L, flush=True); out.append((k, t, kind, rows, L))
-json.dump(out, open('/root/work/rev/sbid.json', 'w'))
+json.dump(out, open('/root/work/rev/sbid_%s.json' % ''.join(sys.argv[1:] or ['a']), 'w'))

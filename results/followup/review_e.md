@@ -32,7 +32,7 @@ I moved my orbits to the later sectors and used the repository's field headers o
 Other lists, checked by me on 24 December 2026 with my own code on worker D's data files (`knownrev.py`):
 - By place in space, five dates from 2019 to 2026, 13,392 orbits with a > 5.5 au or far aphelion, and comets (MPCORB of 23 December 2026): no body within 1.2 au of any of the four orbits. The nearest are old comets on extrapolated orbits and unrelated short-arc objects 1.3 to 6 au away.
 - By elements (a, e, i, node), same file and `supp.json` (3,152 orbits): nearest to claim 1: 2026 DA91 = GCT0295 (i 18.34, node 41.6, r 38.0); claim 2: (534631) 2014 UX229 (i 15.98), 2011 UD411; claim 3: 2026 GC133 (a 134, i 23.1); claim 4: 2026 EO130 and 2026 EN123 (a 40 to 41, arcs of 14 and 24 days). None agrees in i and node together with r.
-- JPL sb_ident, asteroids, 0.1 deg half width, at three dates per object (claim 4: 2019-01-20 and 2025-01-28 answered; 2026-12-25 did not finish): only main-belt objects, the nearest 130 arcsec away.
+- JPL sb_ident, asteroids, 0.1 deg half width, at three dates per object (claim 4: 2019-01-20, 2025-01-28, 2026-12-25): only main-belt objects, the nearest 130 arcsec away.
 - So TNO-9 has no designation in the MPC file that I could find.
 
 ## Claim 1: S13 1-3 (868.5, 1928.2)
@@ -70,7 +70,7 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 - My rule had a fault: it asked that the mirror place show no equal negative source. A turned subtraction must give one. I ignored that clause. It did not decide anything.
 - The CADC list shows deep DECam series of April to June 2025 at the orbit's place (r 185 s, i 150 s, z 155 s). They would be a strong test. Not served by the viewer; the NOIRLab archive host resets the connection here.
 
-**(c) Positions measured again:** 2021-09-21 z: S/N 7.0, 0.03 arcsec east and 0.05 south of the record, width 1.05, other nights at most 0.6 on four images. 2019-06-23 z and 2019-06-06 g were queued but not finished in time.
+**(c) Positions measured again:** 2021-09-21 z: S/N 7.0, 0.03 arcsec east and 0.05 south of the record, width 1.05, other nights at most 0.6 on four images. 2019-06-23 z: S/N 16.9, 0.02 arcsec east and 0.03 south, width 1.00, other nights at most 0.7 on four images. 2019-06-06 g was not measured again.
 
 **(e) TESS against the ground-only orbit:** within 15.7 arcsec (first point), mean 1.3 east, 2.3 north. The record says 16 and 9: agreed.
 
@@ -91,7 +91,7 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 **(b) Unused images: NO TEST in all three tries.**
 - 3a, c4d_191005_012548 i: the predicted place is 9 pixels (2.4 arcsec) off the CCD, as the record says. But 37% of the 95% ellipse is on the CCD. It holds one faint star-like source (S/N 9, i 22.2, chi2 2.3). That source is also there on 2023-06-17 in r (S/N 5.3): a fixed source, not the object. Nothing else above S/N 3.5 that is not a bright star. Part of the ellipse is off the chip, so no test.
 - 3b, c4d_190517_072730 z: the place is 51 pixels (13.5 arcsec) off the CCD. Agreed with the record.
-- 3c, NOIRLab Source Catalog rows of 2019-05-17, 2019-10-05 and 2019-10-09: the Data Lab service gave connection-pool errors in 14 tries. Not done.
+- 3c, NOIRLab Source Catalog rows of 2019-05-17, 2019-10-05 and 2019-10-09: the Data Lab service gave connection-pool errors in 26 tries. Not done.
 
 **(c) Positions measured again:** June 1 g: S/N 9.8, width 1.15 of the stars (record: 1.34 in a free fit). June 7 g: S/N 6.4, width 1.02. July 31 r: S/N 19.0, width 0.97. Mine minus record: at most 0.03 arcsec east, 0.06 south. Same place on other nights, July 31: -0.3, 0.1, -0.7 (three images). For June 1 and June 7 my other-night check failed on a program fault (images without a header zero point) and was not repeated.
 
@@ -120,7 +120,7 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 - The source stays within about 1 arcsec of the record's path until July 2025. The record's error estimate (1.8 x 1.5 arcsec in January 2025) is right.
 - Picture: `review_e_ztf.png`.
 
-**(a) Own orbit.** I also stacked the record's own seasons (679 of 692 listed images) and measured the offset of the stack peak in eight seasons from 2018 to 2025 as normal points. Each season shows the source: S/N 7.8, 7.0 (2018-19, two halves), 10.1 (the record's season A), 13.5 (B), then C to F as above; highest control 4.4. My fit to the eight points alone, no TESS: a 47.624 +- 0.009, e 0.0658, i 30.8585, q 44.491, node 267.002, peri 263.59 +- 0.18. Record: 47.613 +- 0.008, 0.0657, 30.857, 44.49, 267.00, 263.7. chi2 is 25 for 16 numbers, so my point errors (0.15 to 0.28 arcsec) are too small; residuals are at most 0.66 arcsec. The fit started from the record's orbit; a run from fresh starts had not finished when this was written.
+**(a) Own orbit.** I also stacked the record's own seasons (679 of 692 listed images) and measured the offset of the stack peak in eight seasons from 2018 to 2025 as normal points. Each season shows the source: S/N 7.8, 7.0 (2018-19, two halves), 10.1 (the record's season A), 13.5 (B), then C to F as above; highest control 4.4. My fit to the eight points alone, no TESS: a 47.624 +- 0.009, e 0.0658, i 30.8585, q 44.491, node 267.002, peri 263.59 +- 0.18. Record: 47.613 +- 0.008, 0.0657, 30.857, 44.49, 267.00, 263.7. chi2 is 25 for 16 numbers, so my point errors (0.15 to 0.28 arcsec) are too small; residuals are at most 0.66 arcsec. With the TESS track added and fresh starts at 30, 40 and 55 au, all three runs end at the same orbit (a 47.624, e 0.0658, i 30.8585).
 
 **(c) Other causes at the place.** The path moves 6 deg over seven years, so one fixed star cannot make the signal. No single image carries it: the median image has S/N 0.9. Controls are flat (2.5 to 3.4). I did not look for asteroids image by image; a main-belt asteroid stays on a TNO path for one night at most.
 

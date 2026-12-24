@@ -1,0 +1,3 @@
+fit to June 1 + July 31 + TESS: chi2 0.48 {'a': 371.836, 'e': 0.933, 'i': 21.525, 'q': 24.756, 'node': 55.772, 'peri': 270.561, 'M': 359.467, 'r': 27.869}
+June 7 predicted 289.12777 -39.41991, 1 sigma 2.05 x 1.27 arcsec PA 123; measured minus predicted E 0.39 N -1.09
+joint fit, linear samples: a 16/50/84%: [169. 206. 285.]; e: [0.841 0.872 0.909]; q: [25.86 26.47 26.95]; share with e < 0.6: 0.000; share unbound: 0.003

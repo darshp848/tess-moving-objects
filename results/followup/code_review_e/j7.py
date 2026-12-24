@@ -1,0 +1,8 @@
+"""Claim 3: predict 2019-06-07 from 2019-06-01 + 2019-07-31 + TESS (my fit), compare with the measured place."""
+import sys, json, numpy as np; sys.path.insert(0, '/root/work/rev'); import orb
+P = json.load(open('/home/user/tess-moving-objects/results/followup/e_positions.json'))['p3']; T = orb.tess_obs(orb.track('s0013_1_3_slow', 1527.8)); F = json.load(open('/root/work/rev/fit13_p3.json'))['p3']
+two = [r for r in P if '190607' not in r[4]]; left = [r for r in P if '190607' in r[4]]; f = orb.Fit(orb.decam_obs(two) + T, F['jd0']); f.solve(np.array(F['Xj'])); L = orb.decam_obs(left); pr = f.predict(np.array([L[0][0]]), np.array([L[0][1]]))[0]
+print('fit to June 1 + July 31 + TESS: chi2 %.2f' % f.chi2, {k: round(float(v), 3) for k, v in orb.elements(f.X, F['jd0']).items()}); print('June 7 predicted %.5f %.5f, 1 sigma %.2f x %.2f arcsec PA %.0f; measured minus predicted E %.2f N %.2f' % (pr['ra'], pr['dec'], pr['major'], pr['minor'], pr['pa'], (L[0][2] - pr['ra']) * np.cos(np.radians(L[0][3])) * 3600, (L[0][3] - pr['dec']) * 3600))
+# is an ordinary orbit possible? scan e by fixing the start distance and refitting from several starts: report chi2 of the joint fit as a function of a
+S = np.random.default_rng(2).multivariate_normal(np.array(F['Xj']), np.array(F['covj']), 2000); E = np.array([[orb.elements(s, F['jd0'])[k] for k in ('a', 'e', 'q', 'i')] for s in S]); ok = E[:, 1] < 1
+print('joint fit, linear samples: a 16/50/84%%: %s; e: %s; q: %s; share with e < 0.6: %.3f; share unbound: %.3f' % (np.round(np.percentile(E[ok, 0], [16, 50, 84]), 0), np.round(np.percentile(E[:, 1], [16, 50, 84]), 3), np.round(np.percentile(E[:, 2], [16, 50, 84]), 2), (E[:, 1] < 0.6).mean(), (~ok).mean()))

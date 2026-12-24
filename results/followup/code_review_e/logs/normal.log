@@ -1,0 +1,13 @@
+S0a MJD 58363-58503: 57 images, T(4 arcsec) 7.78, controls max 4.39, peak offset E -0.26 N -0.74 arcsec (width 2.00), err 0.26, r mag 22.47, mid MJD 58448.81
+S0b MJD 58503-58650: 30 images, T(4 arcsec) 7.03, controls max 3.43, peak offset E -0.02 N -0.27 arcsec (width 2.00), err 0.28, r mag 22.24, mid MJD 58558.56
+A MJD 58700-59010: 87 images, T(4 arcsec) 10.13, controls max 2.98, peak offset E -0.11 N 0.14 arcsec (width 1.33), err 0.15, r mag 22.42, mid MJD 58853.33
+B MJD 59060-59373: 134 images, T(4 arcsec) 13.48, controls max 3.01, peak offset E -0.30 N -0.48 arcsec (width 1.58), err 0.15, r mag 22.53, mid MJD 59197.39
+C MJD 59450-59760: 76 images, T(4 arcsec) 7.38, controls max 2.52, peak offset E 0.08 N -0.76 arcsec (width 1.76), err 0.24, r mag 22.65, mid MJD 59558.96
+D MJD 59815-60125: 64 images, T(4 arcsec) 8.43, controls max 2.95, peak offset E -0.59 N -0.42 arcsec (width 1.36), err 0.16, r mag 22.47, mid MJD 59935.62
+E MJD 60180-60490: 64 images, T(4 arcsec) 9.38, controls max 3.14, peak offset E -0.12 N -0.99 arcsec (width 1.71), err 0.18, r mag 22.30, mid MJD 60323.47
+F MJD 60545-60860: 130 images, T(4 arcsec) 10.45, controls max 3.22, peak offset E -0.61 N -0.93 arcsec (width 1.30), err 0.15, r mag 22.48, mid MJD 60663.30
+my fit to 8 normal points (ZTF only): chi2 25.35 {'a': 47.6243, 'e': 0.0658, 'i': 30.8585, 'q': 44.4909, 'node': 267.0019, 'peri': 263.5948, 'M': 313.5984, 'r': 45.5792}
+  residuals E [ 0.04  0.16 -0.03  0.02 -0.43  0.22 -0.23  0.09] N [ 0.66  0.08 -0.38  0.11  0.25 -0.24  0.18  0.01]
+  sigma {'a': 0.0089, 'e': 0.0002, 'i': 0.0003, 'q': 0.009, 'node': 0.0005, 'peri': 0.1793, 'r': 0.0019}
+  TESS track minus my ZTF-only orbit: E [ 3.9  2.1  0.1 -1.9 -2.8 -3.4 -4.4 -5.  -4.9] N [-2.2 -2.8 -3.3 -3.7 -4.4 -4.6 -4.4 -4.1 -4.1] max 6.5 arcsec
+  joint fit from fresh starts (30, 40, 55 au): [(np.float64(27.04), 30), (np.float64(27.04), 55), (np.float64(27.04), 40)] {'a': 47.6241, 'e': 0.0658, 'i': 30.8585, 'q': 44.4908, 'node': 267.0019, 'peri': 263.5969, 'M': 313.5965, 'r': 45.5792}

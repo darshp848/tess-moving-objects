@@ -1,0 +1,8 @@
+place pixel x 1012.2 y 1108.0 of 2046 x 4094, mjd 58703.03910 band i
+tie (0.012822585628107983, 0.017114206627866224, 2.3221382633388163, 195, 0.0012018522658432114) place in image frame x 1012.2 y 1108.1
+saturation level 47994; pixels above 0.8 saturation in box: 0; zero or nan pixels: 0
+within 1.5 px of the place: values [1016.0, 1036.0, 1014.0, 992.0, 1037.0, 954.0, 969.0, 1019.0] bad 0
+max within 20 px 21715; background median 847
+star centre in box 112.76 93.89; the place is 3.68 arcsec from it, direction (dx -12.6, dy 6.2 px)
+flux at the place (best within 0.5 arcsec) 3110, good-pixel share 1.00; ring places used 32: median 337, robust scatter 1076; mirror place -2454
+S/N on ring noise 2.6; magnitude 21.57; 5-sigma ring depth 20.85 (header zero point 30.174); offset of the peak from the place 0.05 arcsec
