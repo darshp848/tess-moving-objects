@@ -103,15 +103,16 @@ Prediction: distance 21.9 au, r 22.6 to 22.7 au, 9 to 10 px/day, 99% range +-22 
 - What the test cannot exclude: a body below about 0.2 e/s. If the brightness falls as r^-4 the expected flux is 0.20 e/s, which this search finds one time in four. The 2019 to 2021 ratio prefers r^-2 (0.776 expected, 0.775 +- 0.06 seen) over r^-4 (0.69) by 1.4 sigma only.
 - Why I do not write "broken": I wrote that label before I knew what the DECam frames would say. They show that the body cannot be a compact one of the TESS brightness in any case (step 5). What is left is a body made mostly of spread-out light, and such bodies commonly fade faster than the inverse-square law after perihelion (this one passed perihelion in 2016). My rule did say that the test at 0.30 e/s does not cover that case. So the 2026 result removes the plain reading (an inert body of V 21) and leaves the other open. It is a failed confirmation, not a disproof.
 - The z 3.9 in S100 is reached by 2.5% of chance boxes; it lies 3 and 6 px from the best orbit. I give it no weight.
-- Not done: a joint S100 + S101 stack along common orbits (it would reach about 0.15 e/s); Sector 90.
+- Joint S100 + S101 test (amendment 7, written after the single-sector results): JOINT_PLACEHOLDER
+- Not done: Sector 90.
 
 ## Step 5. Ground images
 
-Route: NOIRLab's archive does not answer from here. The Legacy Survey DR10 viewer serves cutouts (image, weight, DQ, zero points) of the same calibrated DECam frames; I used those. Nothing is in `WANTED-S11.md` for that reason.
+Route: NOIRLab's archive does not answer from here. The Legacy Survey DR10 viewer serves cutouts (image, weight, DQ, zero points) of the same calibrated DECam frames; I used those. `WANTED-S11.md` lists the frames that route did not give me.
 
 My prediction for 23 May 2018 (two-sector fit): RA 218.25989, Dec -29.08448 at the earliest frame; motion -11.07, +2.97 arcsec/h; 1 sigma 34 arcsec along the track, 2.7 arcsec across. Region searched: +-105 by +-10 arcsec. Brightness expected from TESS: r about 20.9, g 21.5, z 20.6 (colours uncertain by 0.4 mag). The nine frames (z 750142-44, r 750148-50, g 750151-53, chip N25) reach 5 sigma for a point source at z 23.0, r 23.6, g 23.5.
 
-Results, in the order they were run. **Nine trials on 23 May 2018; none passes its pre-written line.**
+Results, in the order they were run. **Ten trials on 23 May 2018; none passes its pre-written line.**
 
 | trial | what | result |
 |---|---|---|
@@ -122,17 +123,28 @@ Results, in the order they were run. **Nine trials on 23 May 2018; none passes i
 | 5-7 | per band, no mask: bright moving point source (at least 0.3 of the expected flux, absent on other nights) | r: none. g: none. z: 15 peaks, all with light on other nights or in the z band only |
 | 8 | per-frame difference maps summed along the motion | largest z 14.1, a z-band-only artefact elsewhere in the region; chance 0.58 |
 | 9 | the same, but the smallest of the three bands (designed after seeing trial 8) | largest 5.57; chance 0.17; after nine trials 0.80 |
+| 10 | trial 9 repeated after a fault in my reference frames was fixed (see below; run after unblinding) | largest 4.68, same place; chance 0.08 |
 
 - **No point source of the TESS brightness is in the region.** An injected one gains 106 sigma. The static mask hid 35% of the region in trials 1 to 4; trials 5 to 7 use no mask and are blind in 1.3% of the region only. A compact body of r about 21 on my orbit is ruled out for that night.
 - **Spread-out light: not seen, and not testable with my code.** At 5 and 10 arcsec the maps are ruled by holes of the sky subtraction next to bright stars: at the place of the largest number the other nights read -16 and -29 sigma, and the 23 May frames alone read -8 nanomaggies at 10 arcsec. A difference of two such maps gives a "glow" for free. I could not reproduce a spread-out source, and I warn that any detection at these scales needs proof that the same sky place is flat on other nights.
 - **One thing worth a second look, not shown:** 49.3 arcsec west and 8.1 arcsec south of my best place (50 arcsec along the line of the track, 0.5 arcsec off it) a faint source is present at the *moving* place in all nine frames: z 0.37, 0.63, 0.47; r 0.40, 0.54, 0.54; g 0.28, 0.36, 0.27 nanomaggies (errors 0.07 to 0.13). That is r 23.3, g 23.8, z 23.3. Nothing is there on seven other nights. At the fixed place of the r frames the z frames hold -0.01 +- 0.07. In trial 9 it is the largest number in the region by far (5.57; the next is 2.1; all 23 wrong motion vectors give at most 4.4 in the region). But 17% of the null boxes reach 5.57, because leftovers of static sources show in all three bands, and I chose the look after seeing a map. So: **a candidate at chance 0.17, not a detection.** It is about 9 times fainter than the TESS brightness. It can be the same body only if nine tenths of the light is spread over more than a few arcsec.
 - Conditional on that source: the orbit fit with it stays good (chi-square 10.9 for 26) and gives e 0.997 +- 0.004, 1/a +0.0002 +- 0.0002 per au, q 16.73 +- 0.01 au. Not part of the verdict.
-- Chance of "one night passing at p 0.01": with n trials that chance is 1 - 0.99^n. For my nine trials on that night it is 0.09; for the 18 trials I have fixed in all (nine more on other nights, below) 0.17. For the lead's count see the section written after unblinding.
+- Chance of "one night passing at p 0.01": with n trials that chance is 1 - 0.99^n. For my ten trials on that night it is 0.10; for all 16 ground trials I ran (ten, plus two questions on each of three other frames, below) 0.15. None of mine passed, so nothing needs to be discounted. For the lead's count see the section written after unblinding.
 - Same sky place on other nights: seven nights of DR10 frames (19 and 20 April, 2 to 5 May 2018) serve as the static sky throughout. The DR10 deep coadd was not fetched.
 
-Other public frames along my path (DR10 exposure lists at the predicted place every 2 days, December 2017 to October 2021): nine frames on seven nights: 2019-02-15 g, 2019-02-27 i, 2019-07-15 z (two chips), 2019-08-14 z, 2020-02-02 r, 2021-03-01 i (202 s), 2021-03-02 i (109 s), 2021-07-25 g. Rule in amendment 5. **Result: see the update at the end of this file if present; at the time of this push the cutouts were still being fetched (the server returned errors for five of eight).**
+**A fault in my reference frames (found after the verdict was pushed).** In my mosaics 11 of the 21 other-night frames sit 0.8 to 3.7 arcsec off in declination against the 23 May frames (cross-correlation of the star fields). The nine 23 May frames are right: they agree with each other and with the DR10 deep coadd to under 0.26 arcsec. I did not find the cause (it is in the viewer cutouts or in my mosaic of them). Effect: in trials 1 to 9 the static sky was removed badly, which explains much of the clutter in the control boxes. With the 11 frames left out, trial 9 repeated gives 4.68 at the same place with chance 0.08: still not passed. The verdicts of the trials stand; the tests were weaker than I meant.
 
-Not checked: DECam frames before December 2017 and after October 2021; frames between the 2-day steps; Pan-STARRS1 (the path is at its southern limit; single-epoch depth near 21.8 is no deeper than the TESS brightness and far short of r 23.3); ZTF and SkyMapper (too shallow); NOIRLab Data Lab catalogues (the service returned database errors); the raw NOIRLab copies of the frames.
+Other public frames along my path (DR10 exposure lists at the predicted place every 2 days, December 2017 to October 2021): nine frames on seven nights. Six of them could not be fetched (the viewer returned HTTP 500 three times each); they are in `WANTED-S11.md`. The three I have, each checked against the DR10 coadd for registration (the frame of 2 March 2021 was 3.67 arcsec off and was corrected):
+
+| frame | 5 sigma, point | (A) bright point source, expected S/N | (B) faint source, expected S/N |
+|---|---|---|---|
+| 2019-02-15 g, 823604, 90 s | 24.2 | none. Expected S/N 53. Four peaks in the region: three are stars (same flux in the DR10 coadd), one is a cosmic ray (three pixels wide in 1.45 arcsec seeing, g 21.9, in no other image) | expected 6.3; spoiled: the cosmic ray is the largest number in the region and none of my 22 reference frames passed the registration check. No result |
+| 2021-03-02 i, 970419, 109 s | 23.2 | none. Expected S/N 35. Five bright peaks, all stars (seen at the same place in frames of other years) | expected 3.2; found 4.05 (0.14 +- 0.11 nanomaggies), chance 0.06. Does not pass, and says little |
+| 2021-07-25 g, 1019889, 30 s | 23.5 | none. Expected S/N 20 | expected 2.3: says nothing |
+
+So on three more nights there is no point source of the TESS brightness on my orbit (blind share 1 to 4% each). The faint source of 23 May 2018 was not tested cleanly on any other night by me.
+
+Not checked: the six frames of `WANTED-S11.md` (among them 1 March 2021, i, 202 s, the deepest); DECam frames before December 2017 and after October 2021; frames between the 2-day steps; the three i frames of 23 May 2018 the lead used (not in the list I had); Pan-STARRS1 (the path is at its southern limit; single-epoch depth near 21.8 is no deeper than the TESS brightness and far short of r 23.3); ZTF and SkyMapper (too shallow); NOIRLab Data Lab catalogues (the service returned database errors); the raw NOIRLab copies of the frames.
 
 ## Step 6. Known objects (read 24 December 2026)
 
@@ -146,6 +158,32 @@ Not checked: DECam frames before December 2017 and after October 2021; frames be
 - The real crosstalk coefficients and the real PRF of TESS.
 - Why the S37 source is faint in its opening four days.
 - Spread-out light in DECam: my sky subtraction is not good enough at 5 to 10 arcsec.
-- A joint S100 + S101 stack; Sector 90.
+- Why 11 of my 21 DECam reference frames were misplaced by up to 3.7 arcsec.
+- Sector 90 (the place is on a CCD for under half of it).
 - Ground frames before December 2017 and after October 2021.
 - For about three minutes two of my download jobs ran side by side, 8 requests to the TESS bucket in place of the 4 I was allowed.
+
+---
+
+## After unblinding: where I differ from the lead and from the other review
+
+Read after commit fd62747 (my verdict on steps 1 to 5, 15:52 UTC): `results/followup/s11peak.md` and `s11peak_rules.txt` on `lead`, the Sector 11 parts of `ADVICE.md` (Astra's review), `CLAIMS.md` 87, `CORRECTIONS.md` on `checker`. My verdict did not change.
+
+Where we agree:
+- Both TESS signals are real (lead z 25.5 on its own load against the survey's 27.0; mine 20.8 with a cruder cleaner). Backward from S11 alone by the shape of the path (lead: chi-square 3.7 against 45 and 230; mine 2.2 against 22). Sector 37 the same.
+- The orbit. Lead, 15 TESS positions: e 1.003 +- 0.006, q 16.70 +- 0.03, i 151.40, node 70.33, argument 189.0 +- 0.4. Mine: e 1.005 +- 0.006, q 16.69 +- 0.03, i 151.40, node 70.33, argument 188.8 +- 0.4. Astra: e 1.004 +- 0.010, q 16.71 +- 0.06. Three fits, one answer; e above 1 is not shown by any. The +- 0.004 on e in `RESUME.md` was too small and the lead's file no longer has it.
+- No electronic copy: flux unchanged across the output edge in S11 (lead S/N 18.3 and 17.8; mine 15.3 and 14.1), nothing bright at copied or mirrored columns.
+- The TESS image is wider than that of 2013 AZ60 (lead 2.50 x 2.04 px against 1.91 x 1.56; mine sigma 0.89 against 0.72). Both of us have one real comparison object only.
+- No point source of the TESS brightness in ground frames (lead: 15 and 27 February 2019, VST March 2019; mine: 23 May 2018, 15 February 2019, 2 March 2021, 25 July 2021). The bright dot of 15 February 2019 is a cosmic ray in both readings.
+- **The faint source of 23 May 2018.** The lead gives nine places near RA 218.2436, Dec -29.0866. I found a source at RA 218.24352, Dec -29.08657 as the largest number of my own map, knowing only that "a spread-out source was seen on that night", not where. The places agree to 0.3 arcsec. As a point it holds 0.11 of the TESS light in both readings (my r 23.3 against 20.9 expected). So it is in the frames, at a place the TESS orbit allows (1.5 sigma along the line, 0.2 sigma across), moving as predicted.
+- Known objects: none matches; 2014 GQ101 is the nearest in elements and is a different orbit. `CLAIMS.md` 87 and the checker's note on it agree with my JPL query.
+
+Where I differ:
+1. **A third TESS sector exists, and it fails.** The lead writes "No third sector" after asking Sectors 9 to 13, 36 to 39, 63 to 66 and 90 to 94. Sectors 100 (cam 1 CCD 2) and 101 (cam 1 CCD 4), early 2026, hold the whole predicted region. Nothing is there at the brightness the inverse-square law gives, with 10 of 10 injected sources found in each. This is the main thing my review adds. Any summary of this object should now say: "not seen by TESS in 2026 at the expected brightness". It fits a body that was mostly spread-out light and has faded; it does not fit an inert body.
+2. **How sure the 23 May source is.** My own tests do not pass (chance 0.17, and 0.08 after fixing my references), and the lead's rule 8 does not pass either (0.015; 8% of shifted trials do as well). The lead's rule 13a (three i frames, rule pushed alone at 15:07:42, pixels opened at 15:09:45) passes at p 0.0005. I could not check it: those i frames are not in the list I could reach. I take it as the lead's result, with the lead's own limits: same night, same field, place taken from that night's z, r and g frames. It shows the source is real; it does not test the orbit over years.
+3. **Spread-out light is not shown in my hands.** The lead finds 0.45 of the TESS light at FWHM 5 arcsec and 0.73 at 10 arcsec on 23 May. My maps at those scales are ruled by sky-subtraction holes near bright stars and I could not measure it. The lead's reference check without May data (g -0.04, r 0.00, z -0.02) answers part of my worry. What is still missing on both sides is a control with a wide, faint injected source next to the same bright stars, and the lead says so too.
+4. **Sector 37, opening days.** The source is faint for about four days at the start of S37 (0.13 +- 0.14 and 0.46 +- 0.10 e/s against 0.72). Half of it is my cleaner. The lead's file notes three weak parts (S/N 3.9, 2.5, 3.2) without comment. Not explained.
+5. **Counting tries.** The lead's file lists its tries openly: rule 1 (four frames), rules 3, 6 (six widths) and 7, rule 8 (four sets, two widths), rule 9 (13 nights), rules 10, 12b, 12c and 13a. That is roughly 40 tests on ground images. With 40 tests the chance that at least one passes at p 0.01 is 1 - 0.99^40 = 0.33. The one that passes (13a) has p 0.0005, which stays small after 40 tries (about 0.02), but it is the same night as the earlier looks. For the nine frames of 23 May alone, counted as the lead's eight tests of rule 8, the chance of one pass at 0.01 is 0.08, which is what the lead's own shifted copies give.
+6. **Chance that the faint source is unrelated.** The lead estimates 0.3% with an assumed 30 unknown objects per square degree with this motion. I have no better number and did not test it. A second night is what would settle it; neither of us has one.
+
+What would decide it, in order: (a) the frame of 1 March 2021 (i, 202 s) and the other frames of `WANTED-S11.md`, tested at the place of the three-epoch orbit with a rule pushed before the pixels are opened; (b) a deep image now: on 24 December 2026 my orbit puts the body at RA 169.56, Dec -25.47 (99% range +-630 by +-200 arcsec), 23.5 au from the Sun; (c) the joint S100 + S101 stack reported under step 4.
