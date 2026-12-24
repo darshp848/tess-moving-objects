@@ -1,0 +1,11 @@
+Thu Dec 24 10:17:44 UTC 2026 rule for peak 3, fixed before any ZTF image was read: two runs, +-20 d and +-45 d, REG 10 arcsec, 8000 orbits, detection only if p<0.01 in one of them
+Thu Dec 24 10:38:47 UTC 2026 RULE for ground images of peak 3 on the joint S23+S50 orbit, fixed before any image pixel at joint-orbit positions was examined (already seen: ZTF stacks along the S23-only region, +-20 d p 0.071 and +-45 d p 0.006 with a doubtful noise model; CFHT u cutouts downloaded, pixels not looked at):
+pass = source at S/N >= 5 inside the 95% region, absent at the same sky place on other nights, in at least two images whose positions fit the joint orbit (chi2 probability > 0.01). Same test at 50 shifted positions gives the false-pass count.
+Thu Dec 24 10:58:37 UTC 2026 RULE for the 2018 images, fixed before any of them was looked at at the refit positions:
+orbit = fit to CFHT nights 79.x->80 and 102 (day numbers from mid S23), DECam 2021-02-20, 2021-06-01 (2 images), TESS prior. Predictions (RA Dec, 1-sigma E N arcsec):
+ DECam g 180213_075320 196.5641 23.7911 4.9 3.7 | r 180214_080406 196.5535 23.8042 5.0 3.8 | r 180314_062626 196.1400 24.1436 6.4 5.0 | g 180314_062753 196.1400 24.1437 6.4 5.0
+ HSC g 5x120 s day -811 196.6994 23.3870 4.5 2.2 (if pixels are reachable). CFHT 2024 (30 s) 202.6522 20.3216 21 13.
+ expected from the i images: r 22.3-22.9, g 23.0-23.8. An image counts only if its 5 sigma depth is at least r 22.9 or g 23.8.
+ pass = S/N >= 5 inside the 95% ellipse (chi2 2 dof < 5.99, 0.2 arcsec added), S/N < 3.5 at that place (2 px) in every image of another night, star-like; and one orbit fits all accepted positions (chi2 p > 0.01). Control: same test at 50 shifted centres per image.
+Thu Dec 24 11:04:35 UTC 2026 Result of the 2018 test: 3 of 3 images usable passed (2 nights); c4d_180213_075320 has no reachable pixels. Next, fixed before looking: DECam 2017 and 2016 images at the refit (CFHT 2020, DECam 2018 and 2021) positions, 1-sigma E N arcsec:
+ 170316 z 194.73077 24.70938 .37 .20 | 170328 g 194.49894 24.81993 .42 .22 | 170329 r 194.47901 24.82800 and g .42 .22 | 170522 g 193.51077 24.93194 .58 .22 | 160229 z 193.63675 25.06065 .79 .36. Same pass rule (S/N >= 5, z images count only if deep enough: z 5 sigma >= 22.2).
