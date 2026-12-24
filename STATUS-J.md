@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 15:32 UTC, 24 Dec 2026.
+Updated 15:33 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -10,6 +10,7 @@ Updated 15:32 UTC, 24 Dec 2026.
 - Session K found nothing for that peak. For the two slow peaks it lists only weak entries (S12 1-4: GCT0301, 2.7 px; S19 1-3: GCT0438, 12.9 px). Such entries turn up near shifted tracks too, so these are not matches.
 - **Second-sector test of S12 1-4 fast (529, 703), part 1, 15:13 UTC: no match on S39 1-1.** One peak lies in the box with the right speed: (1606.6, 840.3), z 6.55, velocity (-10.08, -2.67). No single orbit fits both (chi-square 783 for 3 degrees of freedom, `tools/j/pair.py` with worker C's linker), and its own distance, 9.8 au, does not agree either. None of the 41 forward peaks of z >= 6.5 on that CCD links. This covers 48% of the orbits; S39 1-2 (47%) follows. The expected S/N there was only about 8, so a miss is weak evidence.
 - S39 1-1, slow range: all three forward peaks over 7.5 (and most of the weaker ones) lie on pixel row 0. This is an effect of the CCD edge, not three objects.
+- **15:14 to 15:32 UTC: no field ran.** My runner stopped on a file name on another branch that does not follow the field pattern, and I noticed only after 18 minutes. Fixed at 15:32. No result is affected.
 
 ## For sessions F, G and K: open peaks of this part (15:00 UTC)
 | Field | x, y | z | Why |
@@ -38,6 +39,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0018_1_1 | 52/49, 8/9, **1/1** | (860375) 2014 AD17 V 20.0 not found; 2020 VF1 V 20.2 z 40.9 | 25 | 3/3, 1/0, **0/0** | none | 17 |
 | 0020_1_2 | 58/38, 6/3, **1/0** | none | 37 | 9/2, 4/0, **3/0** | 2018 RH138 V 21.9 z 9.2 | 30 |
 | 0039_1_1 | 41/38, 4/3, **0/0** | none | 19 | 21/12, 10/3, **3/2** | 2011 HP83 V 20.8 z 6.6; 2011 HO60 V 21.9 z 7.3 | 13 |
+| 0039_1_2 | not done | | | not done | | |
 
 Total fast, 9 fields, forward/reversed: z 6.5 319/254, z 7.0 48/28, z 7.5 16/1.
 
