@@ -5,6 +5,11 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 13:06 UTC: ZTF rule for peak 2, written before any image list or pixel was loaded here
+- The blind search of S59 1-1 did find it: z 7.89 at x 621.7, y 2007.0, 7.3 px/day. The cuts rejected it (one segment at -4.1). So it was seen blind in three sectors.
+- **Rule.** Orbits: 400 draws from the three-sector fit. Three windows that share no images: 32 days either side of mid-sector of S19 (December 2019), S59 (December 2022) and S73 (December 2023). Best S/N within 10 arcsec of the allowed tracks, at most 4 images per night and filter, 90 images at most, against 168 equal regions nearby; statistic with single images clipped at S/N 4 (c82a340). **Pass: p under 0.01 in at least two of the three windows.** One window: "possible". None: not seen; the image depth then says whether that means anything (r about 21.4 to 22.2 expected).
+- If it passes: one orbit through two windows must predict the place in the third within 3 arcsec.
+
 ## For the lead, 13:05 UTC: peak 2 is a track in three sectors (the first in the fast range)
 Rule and place were pushed at 13:05 (8464a29); then the forced stack was run once.
 
