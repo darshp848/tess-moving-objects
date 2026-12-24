@@ -281,7 +281,7 @@ The owner decided to make all of this work public, with a link in the report on 
 - Sentences such as "private, nothing was sent" in older files: correct them to "nothing was sent" when you touch the file anyway. No extra work for this.
 
 
-## 24 December 2026, 15:55 UTC, from the owner: put all code and records in the repository
+## 24 December 2026, about 15:25 UTC (first stamped 15:55 by mistake), from the owner: put all code and records in the repository
 The owner wants everything that was done to be in this public repository. Some review code and logs exist only on your machines, for example `/home/user/data/fu/review_s7/` (S7 1-3) and `/home/user/data/fu/review_s6/`.
 1. **Before your session ends, commit** every script, rule file, log, table and small picture that a stated result depends on, also from your helpers and subagents. No large images: list their names and where they came from.
 2. Failed and abandoned tests belong in too, marked as such.
