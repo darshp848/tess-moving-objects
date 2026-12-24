@@ -434,5 +434,95 @@
   "filter": "r DECam SDSS",
   "bytes": 5993280,
   "sha256": "e4f8939a8f1cc402ce9defc589e8b94ea151e67afa1d4727f756741631591d4b"
+ },
+ {
+  "kind": "calibration",
+  "what": "bias",
+  "file": "c4d_180713_193404_zci_v1_ccd1.fits.fz",
+  "archive_file": "c4d_180713_193404_zci_v1.fits.fz",
+  "archive_md5": "634cef4299477364217d5b018e8ea973",
+  "ccdnum": 1,
+  "right_chip": true,
+  "size": [
+   2040,
+   4088
+  ],
+  "bytes": 5325120,
+  "sha256": "6c8f8c6328790bb693e374611ded3d55ebfa5e567d1febd9604e78f4775e44ef"
+ },
+ {
+  "kind": "calibration",
+  "what": "bias",
+  "file": "c4d_180713_193404_zci_v1_ccd2.fits.fz",
+  "archive_file": "c4d_180713_193404_zci_v1.fits.fz",
+  "archive_md5": "634cef4299477364217d5b018e8ea973",
+  "ccdnum": 2,
+  "right_chip": true,
+  "size": [
+   2040,
+   4088
+  ],
+  "bytes": 5284800,
+  "sha256": "960e443c37974e55e974daa1a68767233aae133b1852b6fe00d3810292bab44b"
+ },
+ {
+  "kind": "calibration",
+  "what": "dome flat r",
+  "file": "c4d_180713_200242_fci_r_v1_ccd1.fits.fz",
+  "archive_file": "c4d_180713_200242_fci_r_v1.fits.fz",
+  "archive_md5": "8ec2d8bce16b9264284afe4aeb790a6d",
+  "ccdnum": 1,
+  "right_chip": true,
+  "size": [
+   2040,
+   4088
+  ],
+  "bytes": 4968000,
+  "sha256": "14c490a89692f5bf1ca6f3698b3c10b81fb863e64748c06a0bc037721204b2bc"
+ },
+ {
+  "kind": "calibration",
+  "what": "dome flat r",
+  "file": "c4d_180713_200242_fci_r_v1_ccd2.fits.fz",
+  "archive_file": "c4d_180713_200242_fci_r_v1.fits.fz",
+  "archive_md5": "8ec2d8bce16b9264284afe4aeb790a6d",
+  "ccdnum": 2,
+  "right_chip": true,
+  "size": [
+   2040,
+   4088
+  ],
+  "bytes": 5106240,
+  "sha256": "19608122b04a04057561912de673bbc621e04bbf1043a35c1cb3f82bddc82bc7"
+ },
+ {
+  "kind": "calibration",
+  "what": "illumination correction r",
+  "file": "c4d_180713_041303_ici_r_v1_ccd1.fits.fz",
+  "archive_file": "c4d_180713_041303_ici_r_v1.fits.fz",
+  "archive_md5": "b82446ded194cdfc60df635f2ad37831",
+  "ccdnum": 1,
+  "right_chip": true,
+  "size": [
+   2046,
+   4094
+  ],
+  "bytes": 5996160,
+  "sha256": "ac8aaf164c047e5985b29bf6dfe679272bd0c37a4bf0b4872640be9746f54d22"
+ },
+ {
+  "kind": "calibration",
+  "what": "illumination correction r",
+  "file": "c4d_180713_041303_ici_r_v1_ccd2.fits.fz",
+  "archive_file": "c4d_180713_041303_ici_r_v1.fits.fz",
+  "archive_md5": "b82446ded194cdfc60df635f2ad37831",
+  "ccdnum": 2,
+  "right_chip": true,
+  "size": [
+   2046,
+   4094
+  ],
+  "bytes": 6249600,
+  "sha256": "0281f9c4aed6fada17ce41f167c77be6c03d879444f3dd846875e7633cac826d"
  }
 ]
