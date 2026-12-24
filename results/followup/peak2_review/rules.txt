@@ -1,0 +1,63 @@
+REVIEW OF PEAK 2: RULES WRITTEN BEFORE PIXELS
+Written 2026-12-24 14:59 UTC. No ZTF, DECam, PS1 or CFHT pixel has been opened by the reviewer, except one
+ZTF difference cutout (20191213143623, zg) fetched to test the URL; only its shape, header keys and standard deviation were printed.
+
+ORBITS
+ A = the claimed ZTF orbit (peak2_years.json), propagated with my own n-body code.
+ B = A bent through the seven tracklet observations (orbitB.json: pseudo-points from A, 2018-2024, 0.3", plus 7 obs at 0.15").
+ Predicted places (I41, 08:00 UTC) for both are in predict_table.txt. B minus A grows from 0.1" (2018-2023) to -0.56", +0.27" (Dec 2025)
+ and -0.84", +0.51" (Dec 2026).
+
+ZTF TEST (ztf_get.py, ztf_stack.py; my code, difference images, Gaussian matched filter with the header seeing)
+ Images: all public zg and zr images that hold the place, limiting mag over 20.0, seeing under 3.5", at most 4 per night and filter (deepest).
+ Set N1: images of 2018 to 2024 whose names are NOT among the 454 used by the claim.
+ Set N2: images taken after 2024-12-31 UTC and not among the 454 (the claim says it used none after 2024; six names of early 2025 are in its file and are left out).
+ Set U: the claim's own images. Not a test; used only to measure normal points.
+ Statistic: sum over images of matched-filter flux with inverse-variance weight, zg scaled for g-r = 0.6 (fixed now), single-image pixels
+ with |S/N| over 5 masked. Value = highest S/N within 1.0" of the place of orbit B.
+ Control: the same statistic at all grid places 5" apart within +-37.5" of the track, leaving out those within 8" of the centre (at least 200).
+ PASS for a set: value >= 5.0 AND above every control value. FAIL (counts against the claim): value < 3.0 while the expected value
+ (r 22.1, g 22.9 with the summed depth) is over 6. Anything else: undecided.
+ Extra checks, reported whatever they give: flux in r against the claimed r 22.09 (agree within 0.5 mag); the peak must lie within 1.0" of B
+ in N2 (if it is nearer to A than to B, the tracklets do not belong to the object).
+ If a set has an expected value under 4, it is reported as "too shallow", not as a failure.
+ Each set is stacked once with these settings. Any later variant is labelled as a variant.
+
+SINGLE DEEP IMAGES (DECam through the Legacy Surveys viewer, Pan-STARRS1, CFHT through CADC)
+ Place from the refined orbit at the exposure mid-time, topocentric. An image counts only if its 5-sigma depth is at least 22.6 in r
+ (or the filter equivalent: g 23.4, i 22.4, z 22.2) and the place is on a good part of the detector.
+ SEEN: a point source with S/N >= 5 within 1.0" (plus 3 sigma of the orbit) of the place, not present at that sky position in a deep stack
+ or in another exposure taken on another night. NOT SEEN in an image that is deep enough (expected S/N >= 7): counts against the claim.
+ PS1 stack images are sums over years and cannot show it; only single-epoch warps count.
+
+KNOWN OBJECT
+ MPCORB by elements and by place (two-body, to the tracklet dates), SkyDex repository text, web search. A known object within 30" at the
+ tracklet times with the same motion makes the claim "already known".
+Thu Dec 24 15:17:06 UTC 2026
+Image list made (metadata only): see ztf_sel.json. Download of pixels starts now.
+
+CFHT ADDENDUM, written 2026-12-24 15:20 UTC, before any CFHT pixel was fetched.
+ CADC metadata (ivoa.ObsCore, 2001-2026, CFHT, Subaru, Gemini, NOAO/NOIRLab collections) against orbit B gives these deep exposures holding the place:
+ MegaPrime, PAndAS fields: 2008-10-25 (4 x 450 s g) and 2008-10-27 (3 x 450 s i), place about 0.50 deg from field centre (may be off the detector);
+ 2009-09-20 (2 x 450 s g: 1118978, 1118979), 2009-09-21 (3 x 450 s g: 1119092-94; 3 x 450 s i: 1119102-04), 2009-09-22 (45 s g and i, too shallow).
+ Expected: g about 23.7, i about 22.8 in 2009 (H from the claimed r 22.09, g-r 0.77), so S/N over 20 in each 450 s exposure.
+ Also listed and too shallow by the rule: Suprime-Cam 2005-08-03 (5 s, 12 s), MegaPrime CaHK 2024-12-31 (200 s narrow band), WIRCam, IGRINS-2.
+ The claim's own archive search covered +-200 days of the TESS epochs, so these images were not seen by the claim.
+ Place: from the final orbit (ZTF normal points + tracklets), with the 3-sigma region from its covariance, at each mid-exposure, site 568.
+ SEEN: a point source of S/N >= 5 inside the region (plus 1.0") on 2009-09-20 AND on 2009-09-21, each absent at that sky place on the other night,
+ with the shift between nights equal to the predicted shift within 0.7", and g within 1 mag of 23.7.
+ NOT SEEN: the region is on a detector on both nights and holds no such pair. That would count heavily against the orbit (not against the ZTF source).
+ If the region falls in a chip gap or on a star: no test.
+
+2026-12-24 15:53 UTC FIRST RUN FAILED FOR A CODE REASON, reported in full in ztf_result_test_run1.json: N1 value 0.16, N2 value 0.99, with 'expected' 432 and 73.
+Cause: about 5% of cutouts have a noise estimate far too small (my 5-sigma depth 24.8 to 25.8 against an archive limit near 20.5) and took nearly all the weight.
+Fix, chosen from the depth numbers only (not from the target's signal): drop an image unless my depth is within 0.6 mag of (archive maglimit + 0.57). All else as written. Run 2 follows.
+
+2026-12-24 16:11 UTC Final orbit fixed (final_orbit.json, chi2 27.3 for 42 dof). CFHT places: 2009-09-20 RA 19.02850 Dec +43.37046, 1-sigma 0.99 x 0.14 arcsec, long axis at PA 67 deg;
+2009-09-21 RA 18.99315 Dec +43.37081 (same ellipse); 2008-10-25 RA 14.16694 Dec +41.87104, 1.18 x 0.15 arcsec at PA 64 deg. CFHT pixels are opened after this line.
+
+2026-12-24 16:20 UTC CFHT RESULT (2009): rule met. See cfht_table.json. A fit with these 7 CFHT positions is running (final_orbit2.json).
+RULE FOR 2008, written before those pixels are looked at at the new place: with the orbit that includes CFHT 2009, the 2008-10-25 (g) and
+2008-10-27 (i) places get a 3-sigma region. SEEN: a point source of S/N >= 5 within the region plus 0.5" in at least two exposures of one night,
+following the predicted motion. If the place is off the detector or in a gap: no test. With the first orbit the g place on 2008-10-25 was
+about 10" off the detector edge (header check only).

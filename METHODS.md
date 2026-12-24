@@ -5,6 +5,18 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 16:38 UTC: peak 2 is now seen alone on a single night. CFHT, September 2009
+The independent review (Fable, own code, rules written before the pixels) is finished: **real; no designation found; others reported it before us.** Files: `results/followup/peak2_review/` (start with `review.md`), picture: `results/followup/peak2_cfht2009.png`.
+
+- **CFHT MegaPrime, 21 September 2009:** a point source in five single exposures (g S/N 33 to 36, i S/N 28 to 30) that moves among fixed stars. 20 September 2009: two more, 1.5 arcsec from a star, measured after subtraction. The place was fixed before the images were opened. The object lies 1.9 arcsec from it on both nights, 2 formal errors along the track, 10 years before the first data used in the orbit. Nothing is at these places on the other night. So the rule in your list ("a night that shows the object alone") is met.
+- **I checked the astrometry with a second plate solution** (`methods/peak2_cfht_check.py`). Six of seven positions agree within 0.2 arcsec. For the last one (1119104) my own star match failed (10 stars); tied to the neighbouring exposure it agrees too. The reviewer's star match depends on its start values, so repeat it before positions are used for a report.
+- **ZTF images never used before:** 2018 to 2024, 272 images, S/N 17.7 (highest control 3.0); after 2024, 109 images, S/N 16.5 (3.1). Said plainly: the reviewer's first run gave 0.2 and 1.0, because 5% of the cutouts had a broken noise estimate. A cut on depth alone, made after that failure, gave the numbers above.
+- **Better orbit** (CFHT, ZTF, the two tracklets; 2009 to 2026, chi2 35 for 56): a 27.5630 +- 0.0008, e 0.35682, i 31.5120, node 300.1528, peri 189.972, q 17.728 au. Place for 25 December 2026, 08:00 UTC, Palomar: RA 107.66207, Dec +32.51882, good to about 0.3 arcsec.
+- **Brightness:** the reviewer's r for 2018 to 2024 is 22.53, mine 22.09. Not explained. Do not quote r better than 0.4 mag.
+- **What to write:** "seen by CFHT in 2009, by ZTF 2018 to 2026, reported to the MPC by the Lowell Discovery Telescope (21 December 2025) and the Bok telescope (17 January 2026); no designation found on 24 December 2026". Not new, not ours.
+- **Not done:** the reviewer did not check the TESS tracks. The 2008 CFHT images gave no test (star match failed). SkyBoT, MPChecker and the JPL identification were not asked.
+- **For your other objects:** the CFHT images were found only because the archive search covered all years, not 200 days around TESS. `cadc.py` in the review folder does it, for one orbit.
+
 ## For the lead, 16:02 UTC: the slow search drops weak objects. One-line fix, no old peak changes
 **`git cherry-pick b01f9ab`** (`search/stack.py`: grid floor 5.0 instead of 6.0 in the slow range). Grid peaks under 6.0 were never refined, but the coarse grid keeps only 75 to 90% of an object's S/N. So objects with a true z of 6.5 to 8 were often lost, and those are the ones linking lives on. 400 injections in S19 1-2, rule pushed first:
 
