@@ -1,0 +1,30 @@
+old chi2 12.84 of 16, p 0.68
+  a     45.6869154 +- 0.0010791  shift 0.00 old sigma, error x 1.00
+  e     0.1636162 +- 0.0000226  shift 0.00 old sigma, error x 1.00
+  i     27.8778421 +- 0.0000047  shift 0.00 old sigma, error x 1.00
+  q     38.2117952 +- 0.0009651  shift 0.00 old sigma, error x 1.00
+  node  98.6449933 +- 0.0001427  shift 0.00 old sigma, error x 1.00
+  peri  159.5796827 +- 0.0061754  shift 0.00 old sigma, error x 1.00
+  M     -53.7567381 +- 0.0052502  shift 0.00 old sigma, error x 1.00
+  r     42.1817954 +- 0.0002198  shift 0.00 old sigma, error x 1.00
+  place error now, April 2027: [[0.126, 0.078], [0.125, 0.066]]
+A chi2 11.47 of 16, p 0.78
+  a     45.6870281 +- 0.0012339  shift 0.10 old sigma, error x 1.14
+  e     0.1636194 +- 0.0000262  shift 0.14 old sigma, error x 1.16
+  i     27.8778421 +- 0.0000054  shift -0.00 old sigma, error x 1.15
+  q     38.2117421 +- 0.0010572  shift -0.06 old sigma, error x 1.10
+  node  98.6449903 +- 0.0001615  shift -0.02 old sigma, error x 1.13
+  peri  159.5797107 +- 0.0067526  shift 0.00 old sigma, error x 1.09
+  M     -53.7564422 +- 0.0058587  shift 0.06 old sigma, error x 1.12
+  r     42.1818138 +- 0.0002468  shift 0.08 old sigma, error x 1.12
+  place error now, April 2027: [[0.141, 0.088], [0.14, 0.076]]
+B chi2 11.51 of 16, p 0.78
+  a     45.6870421 +- 0.0012346  shift 0.12 old sigma, error x 1.14
+  e     0.1636200 +- 0.0000267  shift 0.17 old sigma, error x 1.18
+  i     27.8778419 +- 0.0000057  shift -0.04 old sigma, error x 1.20
+  q     38.2117292 +- 0.0010629  shift -0.07 old sigma, error x 1.10
+  node  98.6449828 +- 0.0001809  shift -0.07 old sigma, error x 1.27
+  peri  159.5797423 +- 0.0067182  shift 0.01 old sigma, error x 1.09
+  M     -53.7564107 +- 0.0058189  shift 0.06 old sigma, error x 1.11
+  r     42.1818146 +- 0.0002470  shift 0.09 old sigma, error x 1.12
+  place error now, April 2027: [[0.127, 0.106], [0.127, 0.094]]

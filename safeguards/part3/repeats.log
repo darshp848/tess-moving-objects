@@ -1,0 +1,10 @@
+A20 s0001_1_2 fast z 33.1 output A index 90 row 635 CCDs ['s0001_1_1', 's0001_1_2', 's0001_1_3', 's0001_1_4'] compared 475 same place [] none
+A20 s0029_1_1 fast z 30.2 output B index 148 row -1 CCDs ['s0029_1_1', 's0029_1_2', 's0029_1_3', 's0029_1_4'] compared 367 same place [] none
+A18 s0028_1_1 slow z 18.1 output B index 497 row 1089 CCDs ['s0028_1_1', 's0028_1_2', 's0028_1_3', 's0028_1_4'] compared 346 same place [] none
+A18 s0068_1_2 slow z 20.2 output B index 393 row 923 CCDs ['s0068_1_2'] compared 123 same place [] none
+A8 s0002_1_3 fast z 28.7 output D index 502 row 1356 CCDs ['s0002_1_1', 's0002_1_2', 's0002_1_3', 's0002_1_4'] compared 453 same place [] none
+A14 s0020_1_2 fast z 13.1 output B index 285 row 732 CCDs ['s0020_1_1', 's0020_1_2', 's0020_1_3', 's0020_1_4'] compared 351 same place [] none
+A14 s0047_1_1 fast z 12.0 output C index 343 row 617 CCDs ['s0047_1_1', 's0047_1_2', 's0047_1_4'] compared 257 same place [] none
+A15 s0020_1_2 slow z 9.7 output B index 340 row 334 CCDs ['s0020_1_1', 's0020_1_2', 's0020_1_3', 's0020_1_4'] compared 351 same place [] none
+A15 s0060_1_1 slow z 8.9 output C index 157 row 1404 CCDs ['s0060_1_1'] compared 97 same place [] none
+A15 s0047_1_2 slow z 10.4 output B index 34 row 846 CCDs ['s0047_1_1', 's0047_1_2', 's0047_1_4'] compared 257 same place [] none
