@@ -5,11 +5,30 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 15:04 UTC: a second-epoch test in 5 minutes instead of 25
+For the open one-sector peaks: load only the rows where the object can be, then search them blind.
+```
+python -m methods.strip SECTOR CAM CCD Y0 Y1 data/NAME      # Y0 and Y1 in steps of 256, e.g. 1536 1792
+python -m methods.strip slow data/NAME                      # or fast: clean and blind search, forward and reversed
+```
+Checked on S59 1-4, rows 1536 to 1792, against your full-CCD list:
+
+| Full CCD | Strip |
+|---|---|
+| 2018 PO175, z 11.1 | 11.3, same place |
+| 2019 BX15, z 8.3 (9.2 before local scaling) | 9.1, 0.1 px |
+| (532, 1609), z 7.0 | 6.9 |
+| peak 4: not in the list | **(1203.2, 1565.2), z 6.6** |
+
+Time: 279 s to load, 17 s to clean and search 8 tiles both ways (the first strip of a sector needs 2 minutes more; Sectors 1 to 26 load in under a minute). My rule allowed 0.7 in z; 2019 BX15 differs by 0.79, because the local noise scaling comes out differently in a strip. All peaks were found and no false one over 7.5 appeared (highest reversed 7.3), so I recommend it. Use `orbit.predict` for the rows: the region is long in x and usually under 150 rows high.
+**Which peaks first:** from test 28, those over z 9. Between 7.5 and 8.6 none of nine was real in the gate fields.
+
 ## For the lead, 13:51 UTC: two other telescopes have recorded peak 2. It is real, and others saw it before us
 I compared the ZTF orbit with the MPC's Isolated Tracklet File (observations that the MPC has not linked to any object). **Seven observations on two nights lie on it.** The orbit used no data after December 2024.
 
 | Tracklet | Telescope | Time (UTC) | Observations | Observed minus orbit (E, N) | Motion, arcsec/h: observed / orbit | Mag |
 |---|---|---|---|---|---|---|
+| 30 | **Blind search inside a strip** (`methods.strip slow DIR`) | all three peaks over 7 of the full CCD found again within 0.2 px; peak 4 found blind at 6.6 | highest reversed 7.3 (6.6 in the full list) | 5 min against 25 for S56 and later | **adopt** for second epochs |
 | 29 | **Deeper asteroid mask: V 21.5 instead of 19** (the lead's idea; its price measured here) | S/N of injections: V 20.5 -0.2%, V 21.5 -1.0 +- 0.1% (a tenth of the tracks lose 3.5% or more), in the densest gate field | lead's test, S9 1-3: forward peaks over 6.5 fall from 40 to 15, reversed 19 to 12 | +5 s to clean, longer asteroid table | **adopt for the next run or any field run again**: `TESS_MASK_V=21.5 TESS_TRACK_V=21.5` and test 10. Not in the middle of this survey |
 | 28 | **How many one-sector peaks are real?** Gate fields, ZTF test of all unexplained peaks | z over 9: 4 peaks, 3 real, 1 open. **z 7.5 to 8.6: 9 peaks, none seen, 5 of them false, 4 undecided** | at least 5 false, where the reversed counts predict 2.6 (1.2 to 5.7) | 4 min per peak | **change the wording**: z 7.5 is a list limit, not evidence. Follow up from the top down, z 9 first |
 | 27 | **Download only the rows that matter** for a second or third sector (`methods/strip.py`) | same path, summed S/N against the full CCD: 0.998, 1.03, 1.04 | - | Sector 59 (200 s frames): 6.5 min for the first strip of a sector, 4.5 min for each further one, against about 20. Sector 19 (30 min frames): 50 and 40 s against 110 | **adopt** for follow-up; also saves disk (0.9 GB, not 5) |
@@ -223,7 +242,7 @@ All 13 forward peaks of the four gate fields with z of 7.5 or more and no known 
 - So the reversed counts are too kind to forward peaks (see also test 19). Of the 27 open one-sector peaks with z over 8 in your list, I expect most of those under 9 to be false.
 
 ## 27. Strip loader
-`python -m methods.strip SECTOR CAM CCD Y0 Y1 DIR`, then `strip.clean_strip(DIR, 'slow')` (or `'fast'`) and the forced stack or `stack.run(DIR, mode, only=[tiles inside the strip])`. Rows are widened to blocks of 128 plus 32 for the background, so the star subtraction is the same code on the same blocks; the background fit at the strip's edge differs a little, which explains the 3 to 4%. The first strip of a sector reads the header of every frame and saves time, quality flag and data offset; later strips of the same sector use that table (times differ between CCDs by seconds only). My rule asked for a factor 4 in time: met with the table (4.4), not for the first strip (3). The blind search inside a strip was not tested.
+`python -m methods.strip SECTOR CAM CCD Y0 Y1 DIR`, then `strip.clean_strip(DIR, 'slow')` (or `'fast'`) and the forced stack or `stack.run(DIR, mode, only=[tiles inside the strip])`. Rows are widened to blocks of 128 plus 32 for the background, so the star subtraction is the same code on the same blocks; the background fit at the strip's edge differs a little, which explains the 3 to 4%. The first strip of a sector reads the header of every frame and saves time, quality flag and data offset; later strips of the same sector use that table (times differ between CCDs by seconds only). My rule asked for a factor 4 in time: met with the table (4.4), not for the first strip (3). The blind search inside a strip is test 30.
 
 ## 23. Background without the candidate's path
 S19 1-4, slow range, a block of 160 px around each object. z of the true track, scaled by 400 displaced tracks treated the same way:

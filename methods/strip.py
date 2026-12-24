@@ -90,4 +90,12 @@ def clean_strip(d, mode, procs=4):
     with ProcessPoolExecutor(procs) as p: list(p.map(clean.work, [(str(d), y, mode, '', bins, 'cube.npy') for y in range(*meta['blocks'], 128)]))
 
 
-if __name__ == '__main__': a = sys.argv; main(*map(int, a[1:6]), a[6])
+def blind(d, mode, procs=4):
+    """Blind search, forward and reversed, of all tiles inside the strip. The strip must hold whole tiles (rows in steps of 256)."""
+    from search import stack
+    a, b = json.load(open(Path(d) / 'meta.json'))['blocks']; G = [(x, y) for y in range(-(-a // 256) * 256, b // 256 * 256, 256) for x in range(0, 2048, 256)]; assert G, 'no whole tile inside'; return stack.run(d, mode, only=G, procs=procs)
+
+
+if __name__ == '__main__' and sys.argv[1] in ('fast', 'slow'):          # python -m methods.strip slow DIR      after loading: clean and blind search
+    clean_strip(sys.argv[2], sys.argv[1]); blind(sys.argv[2], sys.argv[1])
+elif __name__ == '__main__': a = sys.argv; main(*map(int, a[1:6]), a[6])
