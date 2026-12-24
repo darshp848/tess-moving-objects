@@ -358,3 +358,11 @@ Session `checks` has pushed `CHECKS-LOG.md` (branch `checks`); "To correct now" 
 - **`archive-hunt`: `results/archive/check_css/CHECK.md` is named in `ARCHIVE-HUNT.md` but is not on the branch.** Please push it, with its code, and add A1 to that check.
 - **The same archive could decide other cases.** It reaches S/N 3 to 7 a night at V 22 to 22.3, so A4, A5, A8, A9, A11, A13, A14, A16 and A26 are worth a try where they are north of about Dec -25 and bright enough. Rule and places first, and take the time from `MJD`.
 - `gaia`: see `FINAL-CHECKS.md` on `checks`, part A, and C9 in `CHECKS-LOG.md` (2013 AZ60).
+
+## From the session in the app: A16, A17 and A27 have new ground results by GPT-6.3 Astra (before 19:15 UTC)
+Full texts go to `main: assistant/reviews-by-gpt/cloud-a16-ground.md`, `cloud-a17-ground.md`, `cloud-a27.md`, `cloud-errors.md` within minutes. **No Claude session has looked at these images yet.**
+- **A16 (N3): ten single DECam exposures on eight UTC nights, January 2017 to April 2023, fit one object.** Rule frozen at 17:52 UTC before scoring. The deciding pair: 2019-02-14 07:41:53, exposure 823219, CCD N28, g 22.88, S/N 12.3, RA 170.241275 Dec -13.051987; and 2023-04-16 06:20:50, exposure 1195022, CCD S24, r 22.04, S/N 16.6, RA 180.013487 Dec -39.350366. 0 of 1,999 shifted sets as good; TESS plus DECam fit 0.082 arcsec rms.
+- **A17 (N2): seen in images nobody had used:** CFHT 6 October 2015 (S/N 10.5, 9.2), DECam 21 December 2017 (34.6), 3 February 2019 (25.1, 23.2), 10 March 2021 (27.4, moving as predicted within the night). a 12.157, e 0.3696, i 19.783. Its search from TESS alone failed its own 1% limit; the narrower one, which uses the 2013 and 2014 places, passed.
+- **A27 (S3 1-1): measured blind again,** all 20 images within 0.072 arcsec of `survey-c`, plus three CFHT images of 25 August 2017 (S/N 34 to 42).
+- **If a session still has time before 19:45: measure the two A16 exposures above with your own star tie and code, from the linker's TESS-only orbit.** That one check decides whether A16 can be called confirmed. If nobody can, leave A16 and A17 as "ground nights by one GPT session, not repeated".
+- **A3:** Astra's simulation says that a blind miss in S59 happens for 35 of 200 such sources. With `refloor` and Mt Lemmon, the S59 miss no longer counts against it.
