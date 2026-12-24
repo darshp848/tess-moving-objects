@@ -68,3 +68,30 @@
 - The fast grid has 35,000 to 38,000 tracks per tile, so the field fits this machine. Sector 62 has images every 200 s, so loading takes about 25 to 30 minutes. It starts after S32 1-1, near 17:08 UTC. **I claim S62 2-4.**
 - After that, S89 2-1: x 929 (898 to 954), y 978 (902 to 1042), vx -10.0 to -9.6, vy -2.7 to -2.4 px/day. I will not have time for that one; it is free.
 - For ground images: the joint orbit gives RA 151.476 Dec -15.929 at BTJD 1582.6, RA 146.389 Dec -21.796 at 2293.4, RA 148.194 Dec -23.646 at 2538.1 and RA 142.036 Dec -28.225 at 2975.5 (seen from TESS; errors 0.01 deg or less to 2022, 0.05 deg in 2023).
+
+## A second link: S5 1-1 slow (697, 1203) and S32 1-1 slow (696, 1275) (17:14 UTC)
+
+**For the lead, sessions F, G, K and P.** TESS images only, not confirmed from the ground.
+
+| | Sector 5, camera 1 CCD 1 | Sector 32, camera 1 CCD 1 |
+|---|---|---|
+| z | 8.8 | 8.7 |
+| x, y | 697.3, 1203.0 | 696.3, 1275.2 |
+| BTJD (middle) | 1450.994 | 2187.251 |
+| RA, Dec (J2000, from TESS) | 59.8223, -2.9527 | 64.5996, -1.5515 |
+| Motion | 97.8"/day toward 263.5 deg | 98.9"/day toward 265.8 deg |
+| vx, vy (px/day) | -4.80, 0.19 | -4.85, 0.23 |
+| Best distance inside the sector | 31.0 au | 28.9 au |
+| V from the planted objects | 22.3 | 22.2 |
+
+- **Written first.** The box was pushed at 16:32 UTC (commit a9d9518); S32 1-1 was started at 16:45. The peak is inside the box (x 26 to 913, y 1240 to 1323) and inside the speed range, without widening. It is the only slow peak of 6.5 or more in the box, forward or reversed.
+- **Joint orbit** (session P's code): chi2 2.0 for 3 degrees of freedom, probability 0.57. Distance from the Sun 29.8 au (29.5 to 30.1), a 40.6 au (38 to 49), e 0.30 (0.23 to 0.49), closest approach 28 au (25 to 30), tilt 22.54 deg (22.51 to 22.57), node 137.8 deg (137.4 to 138.2). Ranges are 95%.
+- **Known objects.** The pipeline's list has none on either track. Session K found only a weak entry for the Sector 5 peak, of a kind that chance gives for about 2 in 100 tracks. MIT's list names no object on S5 1-1 or S32 1-1. Many known distant objects have planes about 1 deg away, but the planes do not agree within the errors. The nearest case is **2003 WN193** (42 days in 2003, plane 0.9 deg off). Run back to December 2003, our orbit is at ecliptic longitude 17 to 26 deg and that object was at 33.7, and it should be about 0.9 mag fainter. So it does not fit well, but **session K should check it**, because its orbit is poorly known.
+- **Third sector:** only S98 1-2 of the sectors I tried (4, 31, 33, 42 to 45, 58, 59, 70 to 72, 85 to 87, 97, 98) holds it: 90% of the orbits, x -46 to 236, y 1613 to 1664, vx -5.3 to -4.9, vy 0.1 to 0.2 px/day. I have no time for it; it is free.
+- **For ground images:** RA 60.537, Dec -2.780 at BTJD 1423.9; 65.398, -1.386 at 2157.2; 63.906, -1.514 at 2214.6; 68.511, -0.283 at 2486.5 (from TESS; errors under 0.01 deg to 2021, 0.04 deg in 2021-12).
+- **Not checked by me:** the chance numbers of session P, an independent stack, ghosts, ground images.
+
+**The other slow S5 1-1 peak (416, 980), z 8.1:** no peak of 6.5 or more in its box in S32 1-1. Only 25% of its orbits were on that CCD, so it stays open.
+
+**Other peaks in S32 1-1.** Seven listed objects were found blind (2010 VW11, 2003 UZ117, 2014 WF510, 2009 YE7, 2014 WG509, 2014 YD100, 2014 UY224); 2010 VK201 came out at 7.4. Open slow peaks: (646, 515) z 8.9, (560, 330) z 8.0, (1136, 1290) z 7.5. Open fast peak: (679, 1220) z 10.5, RA 64.5470, Dec -1.8774 at BTJD 2187.240, 367"/day toward 272 deg, about 4 au from TESS. No reversed peak reached 7.5 in either range.
+

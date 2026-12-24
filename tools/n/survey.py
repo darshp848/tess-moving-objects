@@ -22,11 +22,11 @@ def inside(w0, w):
 
 rows = {'part-c': [], 'part-epoch2': []}; T = {}; unk = []; kn = []; rev = []; W = []; miss = []; done = set(); alone = []
 for k in C:
-    n = f's{k[0]:04}_{k[1]}_{k[2]}'; P = next((p for p in rows if any((R / 'results' / p / (n + s + '.json')).exists() for s in ('', '_slow'))), None)
+    n = f's{k[0]:04}_{k[1]}_{k[2]}'; Q = next((p for p in ('part-c', 'part-b', 'part-epoch2') if any((R / 'results' / p / (n + s + '.json')).exists() for s in ('', '_slow'))), None); P = 'part-c' if Q == 'part-b' else Q
     if not P: alone.append(f'S{k[0]} {k[1]}-{k[2]}'); continue
-    w = get_wcs(json.load(open(f'data/small/{n}/meta.json'))); W.append((P, n, w)); L = f'S{k[0]} {k[1]}-{k[2]}'
+    w = get_wcs(json.load(open(f'data/small/{n}/meta.json'))); W.append((P, n, w)); L = f'S{k[0]} {k[1]}-{k[2]}' + (' (part B)' if Q == 'part-b' else '')
     for m, s in (('fast', ''), ('slow', '_slow')):
-        f = R / 'results' / P / (n + s + '.json')
+        f = R / 'results' / Q / (n + s + '.json')
         if not f.exists(): continue
         r = json.loads(f.read_text()); c = r['count']; b = r['depth']['by_rate']; done.add((P, n, m)); v = [a + 2.5 * np.log10(x[2] / q) for x, (a, q) in zip(b, REF[m])]
         K = [o for o in r['known_in_range'] if o['on_chip'][1] - o['on_chip'][0] > 14 and o['V'] < 22]; got = sum((o['z'] or 0) >= 7.5 for o in K)
@@ -51,7 +51,7 @@ tot = lambda p: [f"**{'6 to 18' if m == 'fast' else '1 to 6'} px/day, {t['n']} f
 H = '| Field | Range | 6.5 | 7 | 7.5 | 8 | 9 | S/N at V 20.5 | 50% limit, V | Known | Noisy |\n|---|---|---|---|---|---|---|---|---|---|---|'
 PH = '| Field | Range | x, y | BTJD | RA, Dec (deg) | vx, vy | px/day | delta au | z | V | shape | {} |\n|---|---|---|---|---|---|---|---|---|---|---|---|'
 o = ['# SURVEY, worker N', '', f'Written {now:%H:%M} UTC, 24 December 2026. {head}', '', (R / 'tools/n/survey_head.md').read_text().strip(), '', '## Fields done', '',
-     f"**Part C: {len(A['part-c'])} CCD-sectors, {sum(A['part-c']):.0f} square degrees** summed over sectors, {seen:.0f} square degrees of different sky (from the pointing in the images). Another {len(A['part-epoch2'])} second-epoch fields, {sum(A['part-epoch2']):.0f} square degrees, are counted apart, because they were chosen for peaks already seen.", '',
+     f"**{len(A['part-c'])} CCD-sectors of `FIELDS.csv` (part C, and S32 1-1 of part B), {sum(A['part-c']):.0f} square degrees** summed over sectors, {seen:.0f} square degrees of different sky (from the pointing in the images). Another {len(A['part-epoch2'])} second-epoch fields, {sum(A['part-epoch2']):.0f} square degrees, are counted apart, because they were chosen for peaks already seen.", '',
      'Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of planted objects of V 20.5 in three speed groups (6 to 10, 10 to 14, 14 to 18 px/day; slow: 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "50% limit" is the V at which half of the planted objects are found: the full blind test of Sector 22 camera 1 CCD 4 scaled by that S/N. It is an estimate, not a blind test in each field. "Known" counts listed objects brighter than V 22 that were on the CCD for more than 14 days, and how many came out at z 7.5 or more.', '',
      H, *rows['part-c'], ''] + sum([[x, ''] for x in tot('part-c')], []) + ['### Second-epoch fields', '', H, *rows['part-epoch2'], ''] + sum([[x, ''] for x in tot('part-epoch2')], [])
 o += ['## Forward peaks with z of 7.5 or more and no known object in the pipeline\'s own list', '', 'Each is a peak from one sector unless the note says more. V assumes V - T = 0.65. RA and Dec are J2000 at the BTJD given.', '', PH.format('Note'), *[l for _, l in sorted(unk)], '',

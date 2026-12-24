@@ -13,7 +13,7 @@ def inside(a, b, rad):
 zmin = float(sys.argv[1]) if len(sys.argv) > 1 else 7.5; out = R / 'results/part-c/cross_n.csv'; H = 'field dir x y z px_day dose15 control15 bright3 nearest'.split()
 old = list(csv.DictReader(open(out))) if out.exists() else []; have = {o['field'] for o in old}; new = []
 for k in [tuple(map(int, r[:3])) for r in list(csv.reader(open(R / 'CLAIMS-N.csv')))[1:]]:
-    n = f's{k[0]:04}_{k[1]}_{k[2]}'; f = next((R / 'results' / p / (n + '.json') for p in ('part-c', 'part-epoch2') if (R / 'results' / p / (n + '.json')).exists()), None)
+    n = f's{k[0]:04}_{k[1]}_{k[2]}'; f = next((R / 'results' / p / (n + '.json') for p in ('part-c', 'part-b', 'part-epoch2') if (R / 'results' / p / (n + '.json')).exists()), None)
     if n in have or not f: continue
     r = json.load(open(f)); P = [(d, h) for d in ('fwd', 'rev') for h in r['peaks'][d] if h['good'] and h['z'] >= zmin]
     if not P: continue
