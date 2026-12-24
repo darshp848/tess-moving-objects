@@ -1,0 +1,3 @@
+s0028_1_4_r960 {'who': 'S1_950', 'x': 949.5, 'y': 1470.4, 'z': 6.92, 'z0': 6.69, 'speed': 4.4, 'delta1': 33.6, 'delta2': 31.7, 'known': [], 'verdict': 'LINK', 'chi2': 0.087, 'prob': 0.993, 'r': 31.07, 'a': 38.751, 'e': 0.219, 'i': 14.09, 'q': 30.259}
+s0028_1_4_r960 CHANCE {'who': 'S1_950', 'box_share_of_area': 0.0925, 'peaks_with_the_speed': 1, 'tried': 40, 'linked': 40, 'expected_links': 0.0925}
+s0028_1_4_r960 CHANCE {'who': 'S1_308', 'box_share_of_area': 0.0747, 'peaks_with_the_speed': 1, 'tried': 40, 'linked': 0, 'expected_links': 0.0}

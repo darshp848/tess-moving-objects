@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:10 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:13 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second TESS sector.** S58 1-4, blind, z 15.1 at (195.6, 1620.7). Its ZTF orbit, which used no TESS data of that sector, gave (195.7, 1620.7); the place was pushed at 17:24, before loading. Both floors find it, so this is not an effect of the repair: nobody had searched that field. (Not checked yet: the picture, and a second code.)
 
@@ -20,6 +20,8 @@ Interim state of 18:10 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S20 1-1 | 5.0 | 10 / 5 / 3 | 6 / 0 / 0 | 1 |
 | S21 1-1 | 6.0 | 10 / 7 / 6 | 4 / 0 / 0 | 4 |
 | S21 1-1 | 5.0 | 12 / 7 / 6 | 4 / 0 / 0 | 4 |
+| S28 1-4, rows 896 to 1536 | 6.0 | 1 / 0 / 0 | 0 / 0 / 0 | 0 |
+| S28 1-4, rows 896 to 1536 | 5.0 | 1 / 0 / 0 | 0 / 0 / 0 | 0 |
 | S58 1-4, rows 1536 to 1792 | 6.0 | 2 / 2 / 1 | 0 / 0 / 0 | 0 |
 | S58 1-4, rows 1536 to 1792 | 5.0 | 3 / 3 / 2 | 0 / 0 / 0 | 0 |
 | S59 1-4, rows 1536 to 1792 | 6.0 | 2 / 1 / 1 | 1 / 0 / 0 | 1 |
@@ -38,6 +40,8 @@ Interim state of 18:10 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | 64 and 64 of 64, median z 13.0 at V 21.6 | - |
 | S20 1-1 | A13 | 1120, 1824 | (1120.4, 1823.7) z 7.30 | 58 and 56 of 64, median z 8.0 at V 22.2 | 7.3 (7.41); planted ? (?); highest of 300 copies 2.91; 0.29 +- 0.04 e/s |
 | S21 1-1 | C47 | x 1161 to 2011, y 1682 to 1756 (91%) | nothing | 61 and 61 of 64, median z 9.7 at V 22.0 | - |
+| S28 1-4, rows 896 to 1536 | S1_950 | x 770 to 2026, y 1439 to 1504 (84%) | (949.5, 1470.4) z 6.92. Orbit: (949.5, 1470.4) LINK. Chance links 0.0925 | 50 and 47 of 64, median z 7.6 at V 21.8 | - |
+| S28 1-4, rows 896 to 1536 | S1_308 | x 421 to 1405, y 1021 to 1088 (100%) | nothing. Orbit: -. Chance links 0.0 | 55 and 50 of 64, median z 8.2 at V 21.7 | - |
 | S58 1-4, rows 1536 to 1792 | A11 | 196, 1621 | (195.6, 1620.7) z 15.12 | 63 and 63 of 63, median z 16.4 at V 21.4; with the light of the first sector: median z 11.5, 100% over 6.5 | 16.15 (14.67); planted 18.8 (17.5); highest of 300 copies 2.76; 0.64 +- 0.04 e/s |
 | S59 1-4, rows 1536 to 1792 | A3 | 1203, 1565 | (1203.1, 1565.2) z 6.22 | 59 and 59 of 63, median z 11.9 at V 21.2; with the light of the first sector: median z 7.0, 71% over 6.5 | 8.82 (7.48); planted ? (?); highest of 40 copies 3.61 |
 | S61 1-4, rows 1792 to 2048 | A4 | 347, 1837 | (347.8, 1837.3) z 6.90 | 26 and 26 of 32, median z 7.9 at V 22.0; with the light of the first sector: median z 6.7, 62% over 6.5 | 7.68 (7.51); planted 9.7 (9.6); highest of 300 copies 2.39 |
