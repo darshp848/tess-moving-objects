@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 14:22 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 14:23 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -16,14 +16,16 @@ Updated 14:22 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S11 1-4 z 27 peak, separate code (12:50 UTC): S/N 18.8, reversed 4.0 (E scale, forward orbits only in that check). With distance, place and rate free the best undivided S/N is 28.3 at 14 to 17 au, against 25.8 at 10 au, 23.2 at 8.5 au and 21.4 at infinity (spread 1.28). So the separate code also prefers about 15 au and hence a backward orbit. Same photons, so this is no second detection.
 - Tool D was run again on the S11 1-4 z 27 peak with the list of recently reported objects (SkyDex repository, Zenodo 25157200, JPL-only objects; 3,152 orbits): still no match.
 - S7 1-4 (336, 1813): the ZTF follow-up finds it in two seasons on the published orbit of TESS TNO-8 (see `results/followup/s0007_336_1813.md`). Already published by Han et al. 2026.
-- **Follow-up in DECam images (rules and all results: `results/followup/s0013_s0011_rules_e.txt`), state 13:15 UTC, identity check with the better orbits still to do:** S13 1-3 (869, 1928) and (995, 1995): seen on several nights, including images predicted before they were looked at and not used in the fit; a 52.7 e 0.36 i 18.5 and a 39.6 e 0.25 i 16.7. S13 1-3 (1528, 1959): three nights on one orbit, no unused image tested yet. S11 1-3 (220, 582): one night only so far. S7 1-4 (784, 1742): passes two later ZTF seasons.
-- **S1 1-3 fast (676.8, 1697.3), z 9.1, 17 px/day, about 6 au:** no known object; tool D finds one unlinked MPC tracklet on the track (P10IKok, 2018-08-07, F51, 38 arcsec off, mag 22.0). Follow-up queued.
 - S1 1-3: comet C/2012 K1 (PANSTARRS) found blind at z 14.9.
 - **FIELDS.csv gives wrong sky positions for the second-epoch sectors** (found by the follow-up agent from image headers: S39 1-3 is at RA 264.9 Dec -34.9, the table has 290.7 -33.8). The fields run are right; only the table is off, so do not use it to choose which sector sees a peak again. Second-epoch boxes for E's peaks: `results/followup/predictions_e.json`.
-- **S39 1-4 fast (1292.0, 144.1), z 8.3: the only passing peak in the box written at 12:05 UTC, before loading, for the S11 1-3 peak (220, 582).** 0.3 px off the predicted line, speed inside the box. The box is long (2079 x 198 px), so this is not a link yet; joint orbit fit and chance rate are being made.
 - S7 1-4 (783.8, 1741.8): confirmed from the ground in ZTF under the third version of the rule (217 images, 2018 to 2021; a 47.6, e 0.066, i 30.9, r 45.6 au). Not TNO-8. No match in the lists checked. Two earlier versions of the rule failed, see the record. S34 1-4 (part C) should show it near x 1667, y 1962.
 - S32 1-3: six known distant objects found blind in the slow range, down to V 22.4. The four peaks near row 550 (x 1500, 1045, 836 fast; 731 slow, V about 19) are smeared residue of the asteroid (201) Penelope, V 12.1. (274, 189) is star residue. Drop all five. Left unmatched: z 7.9 at (1628, 1922) and z 7.8 at (1179, 806).
-- S11 1-3 (220, 582): separate code gives S/N 9.7 (lead's code 8.1), so it is supported. (1377, 303) gives 3.9: not supported.
+- **S11 1-3 (220, 582) and S39 1-4 (1292, 144) are the known object 2025 MT437.** Found blind in both sectors (z 8.1 and 8.3) and missed by tool D. Separate code gave S/N 9.7 in S11. The other S11 1-3 peak, (1377, 303), gets 3.9: not supported.
+- **Tool D misses some objects of 2025 with short arcs.** "Nothing" in the table below is therefore weaker than it looks. `results/followup/code_e/recent.py` compares places in 2025 once an orbit is known.
+- **S13 1-3 (869, 1928) and (995, 1995): confirmed from the ground** by the rules of FOLLOWUP.md (DECam, 7 and 6 nights; a 52.7 e 0.36 i 18.5 r 33.9; a 39.6 e 0.25 i 16.7 r 30.5; V 21.8 and 21.7). No match in the lists checked. S13 1-3 (1528, 1959): three DECam nights on one orbit, weaker, no unused image could be tested. A Fable review of these and of S7 1-4 (784, 1742) is running.
+- **S1 1-3 (677, 1697): linked candidate** (one TESS sector and the unlinked MPC tracklet P10IKok of 7 Aug 2018; chance below 1 in 1000 by shifted tracks; r 7.2 au).
+- **Request to the lead:** the sky of Sector 13 returns in Sector 27, camera 1 CCD 4 (part B), not Sector 39. Expected there: (740, 1969) and (819, 1980).
+- S37 1-2 is run ahead of its group: it should hold the S11 1-4 z 27 peak if that is real (box written 14:12 UTC in `results/followup/predictions_s0011_973.json`, expected z about 17 to 67).
 
 
 ## Fields
