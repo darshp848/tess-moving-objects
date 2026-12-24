@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 10:33 UTC. `READY.md` seen at 10:19. Check field S19 1-2 is running on commit 35ee0c5. No new field has been searched.
+Updated 10:35 UTC. **Check on S19 1-2 passed for the fast range**: counts, depth and all peaks above 7 equal `results/part-gates/s0019_1_2.json` (commit 35ee0c5; minutes: load 3.0, clean 5.2, search 5.1, depth 1.2). The slow range of the check is running, then part C starts, last to first within each group.
 
 - Tool E works: Bienor found blind in S19 1-2, 120 blind injections, checker calibrated on known objects, injections and reversed peaks. See `tools/e/README.md` and `results/tool-e/README.md`.
 - Peak 2 of the lead (S19 1-2, x 848, y 803): S/N 7.9 with separate code, lead 9.1. Two other lead peaks above 7.5 drop to about 2.
