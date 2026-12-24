@@ -2,6 +2,22 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 8, 24 December 2026, 11:00 to 11:06 UTC (claims 36 to 39)
+
+**#38. NOT SUPPORTED as "a candidate"; say "a possible match, not yet tested".** Signal 3 and the Sector 50 peak.
+- The project's own rule (`PROTOCOL.md`, second-epoch runs) calls it a "linked candidate" only if **one orbit fits both months** (with a brightness check) **and** fewer than 0.05 chance matches are expected. I found no committed result of that joint fit or brightness check on any file of `lead`; only the chance count (`results/part-epoch2/chance_peak3_s0050.json`).
+- The chance count was not done the way the rule says. The rule: move forward peaks by 100 to 400 pixels. `search/chance.py` instead puts peaks at random places over the whole chip.
+- The match is weak by itself. It is at z 6.67, just over the 6.5 floor, and that chip has 8 **reversed** (certainly false) peaks over 6.5 (`s0050_1_2_slow.json`).
+- The test is loose: of random peaks that land in the box with the right speed, 142 of 619 (23%) also "link".
+- 0.028 is for this one test. Several signals and second months are being tried, so the chance of at least one false match is higher.
+- What would settle it: the joint fit, the ZTF stack, a third month.
+
+**#37. Right, but it leaves out the important half.** MIT dropped those three **because ground images (ZTF) did not show them** where a real object would have appeared ([2611.18452](https://arxiv.org/abs/2611.18452), sec. 2.4). If signal 3 were one of them, it would most likely be false, not an already-found object.
+
+**#36. Right as far as it goes** (JPL holds 9,275 TNOs and 1,182 Centaurs today, 10,457 together). It does **not** cover the recent amateur lists (for example GCT with 509 orbits, listed in `LITERATURE.md`), which rule 6 requires before anything is called unknown.
+
+**#39. Right and suitably weak.** Five sightings over two days cannot fix where 2000 YQ142 is now.
+
 ## Round 7, 24 December 2026, 10:35 to 10:38 UTC (claims 33, 34; the survey go-ahead)
 
 **#33. Numbers right; "passed its tests ... without using their positions" needs two caveats.**
