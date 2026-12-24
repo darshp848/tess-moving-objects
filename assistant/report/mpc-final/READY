@@ -1,0 +1,2 @@
+24 December 2026, 22:52 UTC: the nine files are final. TMOA11 now has 7 positions, TMOA32 has 14; the other seven are unchanged.
+TMOA32: the eight positions of 26 February 2021 and of 2022 to 2025 are not in mpc/A32.json. For the file check compare them with assistant/reviews-by-gpt/cloud-mpc-a19-a27-a32.md, cloud-mpc-a11-a32-extra.md and a32_meta.json.
