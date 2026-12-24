@@ -1,5 +1,5 @@
 ## Main results
-Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of session K, 3,117 recent reports by orbit, and Han et al. 2026. It does not mean that nobody has found it. Nothing was sent to anyone. All checks were made by AI sessions.
+Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of session K, 3,117 recent reports by orbit, and Han et al. 2026. It does not mean that nobody has found it: objects seen for a few days only are far from their listed places in other years, and N1 to N9 have not been compared with those on their own dates. Nothing was sent to anyone. All checks were made by AI sessions.
 
 **Objects linked over several sectors, no identification so far**
 | | Sectors and z | Orbit | State |
@@ -14,7 +14,7 @@ Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of 
 
 Orbits and places by date for ground work: `results/part-linker/orbits.json`, `ephem_N1.csv` and so on.
 
-**MIT Candidate-5 (Han et al. 2026), not confirmed from the ground so far:** both their signals (S2 1-1 z 8.6, S29 1-1 z 7.7) come out blind with our code, and a third sector that they do not list shows it in a box written before: S69 1-1, z 8.2. One orbit for all three (chi-square 3.6 for 7): a 44.0, e 0.16, i 24.05, r 37.0 au. The find is theirs.
+**MIT Candidate-5 (Han et al. 2026) is very probably 2025 VS38.** Both their signals (S2 1-1 z 8.6, S29 1-1 z 7.7) come out blind with our code, and S69 1-1 (z 8.2), which they do not list, shows it in a box written before. One orbit for all three: a 44.0, e 0.16, i 24.05, r 37.0 au. Carried to November 2025 it passes 26 arcsec from the ground positions of 2025 VS38 (1-sigma ellipse 21 x 7 arcsec). They could not confirm it from the ground. Not checked: a joint fit with those ground positions, and whether somebody has said so already.
 
-**Links that turned out to be objects of others:** TESS TNO-3, TNO-4, TNO-8, TNO-9, MIT Candidate-5 (above) and probably Candidate-1, P9c0002, 2026 XB1, 2025 MT437. **Links confirmed from the ground by other sessions here:** peaks 3 and 4, S17 1-3, S6 1-4, S7 1-4. That so many of the best links are real is the main evidence that the linker works.
+**Links that turned out to be objects of others:** TESS TNO-3, TNO-4, TNO-8, TNO-9, MIT Candidate-5 = 2025 VS38 (above) and probably Candidate-1, P9c0002, 2026 XB1, 2025 MT437. **Links confirmed from the ground by other sessions here:** peaks 3 and 4, S17 1-3, S6 1-4, S7 1-4. That so many of the best links are real is the main evidence that the linker works.
 

@@ -79,6 +79,16 @@ Worker N and worker M ran these fields and saw the links themselves; this desk g
 
 S62 lies 1 px from the place worker N wrote before loading (`STATUS-N.md`). N8 and N9 match no plane in the 3,117 recent reports within 0.7 and 8 deg.
 
+**Result for S96 1-2 (18:48 UTC): not found, but the known-object list solved the case.** No peak lies within 15 px of the place, cut peaks included. Expected z was only about 7, so the miss is weak. While looking, the pipeline's own list of known objects showed **2025 VS38 at (894.9, 1453.2), 3.81 px/day, 37.0 au**: 1.4 px from the place written before, (895.4, 1451.9).
+
+## MIT Candidate-5 is very probably 2025 VS38 (18:48 UTC)
+- 2025 VS38 is in the MPC and JPL lists with 14 observations over 11 days, 15 to 26 November 2025, quality code 9. Its orbit (a 68, e 0.59, both without errors) is close to useless for other years: in Sector 2 it is 3,800 arcsec off. That is why neither our known-object checks nor session K found it for the peaks of 2018 and 2020. In November 2025 its place is good.
+- **Test** (`tools/p/check_vs38.py`): the orbit of S2, S29 and S69 alone, which knows nothing of 2025 VS38, carried two years ahead to 15, 21 and 26 November 2025. 2025 VS38 is 26 to 27 arcsec away on all three dates. The 1-sigma ellipse there is 21 x 7 arcsec: chi-square 1.6 for 2. So they agree in place and in motion.
+- Orbit plane: i 24.045, node 54.05 (54.0 to 54.1) from TESS; i 24, node 54.2 listed. Distance 37 au and V 22.3 to 22.5 agree too.
+- **Meaning.** Han et al. 2026 list Candidate-5 without ground confirmation. If this holds, ground observers have seen it, seven years after its first TESS signal. The find in TESS is Han et al.'s; the designation belongs to those who reported 2025 VS38. What this desk adds is the third TESS sector and the connection between the two.
+- **Not done:** a joint fit with the 14 ground positions themselves, and a search of the literature for somebody who has already said this. For the lead and session K. Whether to tell anyone is the owner's decision; nothing was sent.
+- Lesson for every "none" in session K's list: objects with arcs of days are far from their listed places in other years. **The orbits N1 to N9 should be compared in the same way with all short-arc objects at the dates on which those were observed.** This has not been done.
+
 ## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
 | Object | From | Place at mid-sector | px/day | Expected |
 |---|---|---|---|---|
