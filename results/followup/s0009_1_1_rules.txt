@@ -1,0 +1,8 @@
+Thu Dec 24 17:13:20 UTC 2026 RULES for the fast peak of S9 1-1 (x 313.4, y 692.8), z 9.9, written before any image list or pixel was seen at its places. TESS V 22.2 to 22.6, so r about 21.7 to 22.4. Track points 10 arcsec each (3.3 arcsec in place, 0.42 arcsec/day in rate); all bound orbits, forward and backward.
+Method: as for S18 1-3 (s0018_1_3_rules.txt, copies of code_e/ztf_e7/): ZTF difference images, list from IRSA, g r i, at most 8 per night and filter, listed depth above 20.0, single-image limit S/N 5. Days from mid-sector (JD 2458556).
+Stages, each fitted to all images so far: +-33; +-60; -130 to 110; -130 to 470. (The S18 stage to day 840 is left out because of the hard stop at 18:20 UTC; it is run only if time is left.)
+Forward test at each new stage: highest S/N over 400 orbits of the fit before, each moved by up to 1.5 arcsec, on the images new in that stage; control: the same orbits moved together to 200 places.
+Pass = S/N >= 5 and higher than at all 200 places (p = 0.005).
+CONFIRMED only if the last two forward tests (new images of -130 to 110, and days 111 to 470) both pass. One of them alone, or only earlier ones: not confirmed. One try, no other windows.
+Control in the same field: 2026 BS14, V 21.8, 50 au; its cloud is made from the JPL track over the sector with the random errors of a peak, then used like a peak. It passes if its last forward test passes and i agrees with JPL. It is brighter than the peak by 0.4 to 0.8 mag, so its success does not prove the reach at V 22.5.
+DECam (Legacy Surveys viewer) only after a ZTF pass, with the rule of s0018_867_1974.md: S/N >= 5 inside the predicted region, below 3.5 there in at least 3 images of other nights, at most 2 of 50 shifted places pass.
