@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Archival DECam images, NOIRLab Astro Data Archive, 5 nights, 2019 to 2021.
+! line One orbit fits all positions. Times are mid-exposure.
+! line Also seen in TESS images (Sectors 10 and 37).
+! line 4 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude, some reviews by GPT).
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA32|c4d_190129_050548|CCD|W84|2019-01-29T05:06:03.335Z|179.8417159|-27.2011235|0.040|0.044|Gaia3|22.43|0.08|Pr|PS1_DR2|30|2018A-0386 expnum 817176
+|TMOA32|c4d_190129_050647|CCD|W84|2019-01-29T05:07:02.314Z|179.8417063|-27.2011400|0.033|0.035|Gaia3|22.34|0.06|Pr|PS1_DR2|30|2018A-0386 expnum 817177
+|TMOA32|c4d_190224_080229|CCD|W84|2019-02-24T08:02:57.979Z|179.1816621|-27.3283193|0.043|0.047|Gaia3|21.86|0.10|Pz|PS1_DR2|56|2019A-0272 expnum 827105
+|TMOA32|c4d_190712_000349|CCD|W84|2019-07-12T00:04:27.031Z|177.2428698|-25.1021994|0.104|0.099|Gaia3|22.09|0.18|Pz|PS1_DR2|75|2019A-0272 expnum 872542
+|TMOA32|c4d_210301_080100|CCD|W84|2021-03-01T08:03:22.099Z|189.3416539|-30.4475169|0.031|0.030|Gaia3|||||284|2021A-0149 expnum 970178
+|TMOA32|c4d_210302_063613|CCD|W84|2021-03-02T06:37:10.177Z|189.3126795|-30.4472507|0.064|0.057|Gaia3|||||114|2021A-0149 expnum 970416

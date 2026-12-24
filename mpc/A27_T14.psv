@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name CFHT 3.6m
+! design Reflector
+! aperture 3.58
+! detector CCD
+! pixelScale 0.187
+# comment
+! line Archival CFHT MegaCam images, CADC archive, 1 night, 2017.
+! line One orbit fits all positions. Times are mid-exposure.
+! line Also seen in TESS images (Sector 3).
+! line Search, measurements and checks were done with AI tools (Claude, some reviews by GPT).
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA27|2165634p|CCD|T14|2017-08-25T10:54:46.455Z|16.0707870|-13.8957233|0.027|0.028|Gaia3|||||40.038|17BH99 expnum 2165634
+|TMOA27|2165635p|CCD|T14|2017-08-25T10:56:08.505Z|16.0707740|-13.8957397|0.028|0.027|Gaia3|||||40.041|17BH99 expnum 2165635
+|TMOA27|2165636p|CCD|T14|2017-08-25T10:57:30.773Z|16.0707644|-13.8957470|0.027|0.025|Gaia3|||||40.063|17BH99 expnum 2165636

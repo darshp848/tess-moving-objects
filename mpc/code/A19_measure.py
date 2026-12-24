@@ -8,7 +8,7 @@ from astropy.time import Time,TimeDelta
 from scipy.optimize import least_squares
 from scipy.spatial import cKDTree
 import sep
-B='/tmp/claude-0/-home-user-tess-moving-objects/eb3d66f4-f3df-5eb1-803c-7004fc967ec0/scratchpad/'; W=B+'first/A19/'
+B='./'; W=B+'first/A19/'
 # image, chip, rounded place from the old notes, place key, mjd night
 L=[('c4d_180312_060258','729408-S13','g',155.1044,-13.6871,'M'),('c4d_180312_060456','729409-S13','r',155.1044,-13.6871,'M'),
 ('c4d_180312_062645','729420-S1','g',155.1037,-13.6870,'M'),('c4d_180312_062843','729421-S1','r',155.1037,-13.6870,'M'),

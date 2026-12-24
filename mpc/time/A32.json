@@ -1,0 +1,236 @@
+[
+ {
+  "expnum": 742574,
+  "image": "decam-742574-S15",
+  "utc_mid": "2018-05-05T02:56:18.788",
+  "asteroids": [
+   {
+    "name": "97399 (2000 AR115)",
+    "V": 18.379,
+    "chip": "decam-742574-N13",
+    "ra": 173.794309866,
+    "dec": -25.222099848,
+    "d_along": 0.0094,
+    "d_across": -0.0068,
+    "rate_arcsec_per_h": 21.99,
+    "dt_s": 1.55,
+    "dt_err_s": 1.38,
+    "snr": 441.5,
+    "n_gaia": 225,
+    "orbit_1sigma_arcsec": 0.0003,
+    "pixel": [
+     665.26,
+     1218.79
+    ]
+   }
+  ],
+  "dt_s": 1.55,
+  "dt_err_s": 1.38,
+  "detectable_3sigma_s": 4.1,
+  "openshut_minus_dateobs_s": 0.043,
+  "mjdend_mid_minus_mid_s": 0.0,
+  "openshut_mid_minus_mid_s": 0.043,
+  "exptime_s": 120.0,
+  "band": "r",
+  "rejected": [],
+  "note": "1 asteroid only"
+ },
+ {
+  "expnum": 817176,
+  "image": "decam-817176-S19",
+  "utc_mid": "2019-01-29T05:06:03.335",
+  "asteroids": [
+   {
+    "name": "22357 (1992 YJ)",
+    "V": 19.632,
+    "chip": "decam-817176-N16",
+    "ra": 178.861108063,
+    "dec": -28.057508141,
+    "d_along": -0.0009,
+    "d_across": -0.0025,
+    "rate_arcsec_per_h": 18.48,
+    "dt_s": -0.17,
+    "dt_err_s": 2.07,
+    "snr": 111.5,
+    "n_gaia": 117,
+    "orbit_1sigma_arcsec": 0.0002,
+    "pixel": [
+     640.83,
+     3021.38
+    ]
+   },
+   {
+    "name": "596522 (2005 VJ139)",
+    "V": 21.377,
+    "chip": "decam-817176-S19",
+    "ra": 179.88523528,
+    "dec": -27.244061118,
+    "d_along": 0.0139,
+    "d_across": -0.0324,
+    "rate_arcsec_per_h": 9.96,
+    "dt_s": 5.03,
+    "dt_err_s": 13.72,
+    "snr": 30.6,
+    "n_gaia": 113,
+    "orbit_1sigma_arcsec": 0.0329,
+    "pixel": [
+     791.5,
+     2697.94
+    ]
+   }
+  ],
+  "dt_s": -0.05,
+  "dt_err_s": 2.05,
+  "detectable_3sigma_s": 6.1,
+  "openshut_minus_dateobs_s": 0.167,
+  "mjdend_mid_minus_mid_s": 0.0,
+  "openshut_mid_minus_mid_s": 0.167,
+  "exptime_s": 30.0,
+  "band": "r",
+  "rejected": [],
+  "note": "2 asteroids, reduced chi2 0.14"
+ },
+ {
+  "expnum": 817177,
+  "image": "decam-817177-N24",
+  "utc_mid": "2019-01-29T05:07:02.314",
+  "asteroids": [],
+  "dt_s": null,
+  "dt_err_s": null,
+  "detectable_3sigma_s": null,
+  "openshut_minus_dateobs_s": 0.148,
+  "mjdend_mid_minus_mid_s": -0.0,
+  "openshut_mid_minus_mid_s": 0.148,
+  "exptime_s": 30.0,
+  "band": "r",
+  "rejected": [],
+  "note": "no usable asteroid measured"
+ },
+ {
+  "expnum": 817365,
+  "image": "decam-817365-S19",
+  "utc_mid": "2019-01-29T09:05:38.585",
+  "asteroids": [],
+  "dt_s": null,
+  "dt_err_s": null,
+  "detectable_3sigma_s": null,
+  "openshut_minus_dateobs_s": 0.147,
+  "mjdend_mid_minus_mid_s": 0.0,
+  "openshut_mid_minus_mid_s": 0.147,
+  "exptime_s": 56.0,
+  "band": "z",
+  "rejected": [],
+  "note": "no usable asteroid measured"
+ },
+ {
+  "expnum": 827105,
+  "image": "decam-827105-N13",
+  "utc_mid": "2019-02-24T08:02:57.979",
+  "asteroids": [],
+  "dt_s": null,
+  "dt_err_s": null,
+  "detectable_3sigma_s": null,
+  "openshut_minus_dateobs_s": 0.153,
+  "mjdend_mid_minus_mid_s": 0.0,
+  "openshut_mid_minus_mid_s": 0.153,
+  "exptime_s": 56.0,
+  "band": "z",
+  "rejected": [],
+  "note": "no usable asteroid measured"
+ },
+ {
+  "expnum": 872542,
+  "image": "decam-872542-S8",
+  "utc_mid": "2019-07-12T00:04:27.031",
+  "asteroids": [],
+  "dt_s": null,
+  "dt_err_s": null,
+  "detectable_3sigma_s": null,
+  "openshut_minus_dateobs_s": 0.053,
+  "mjdend_mid_minus_mid_s": -0.0,
+  "openshut_mid_minus_mid_s": 0.053,
+  "exptime_s": 75.0,
+  "band": "z",
+  "rejected": [],
+  "note": "no usable asteroid measured"
+ },
+ {
+  "expnum": 970178,
+  "image": "decam-970178-N18",
+  "utc_mid": "2021-03-01T08:03:22.099",
+  "asteroids": [],
+  "dt_s": null,
+  "dt_err_s": null,
+  "detectable_3sigma_s": null,
+  "openshut_minus_dateobs_s": 0.148,
+  "mjdend_mid_minus_mid_s": 0.0,
+  "openshut_mid_minus_mid_s": 0.148,
+  "exptime_s": 284.0,
+  "band": "i",
+  "rejected": [
+   {
+    "name": "381667 (2009 BT28)",
+    "chip": "decam-970178-N15",
+    "why": "bad fit chi2 13.47"
+   },
+   {
+    "name": "83629 (2001 SY316)",
+    "chip": "decam-970178-N3",
+    "why": "bad fit chi2 208.02"
+   },
+   {
+    "name": "403092 (2008 CA73)",
+    "chip": "decam-970178-N9",
+    "why": "bad fit chi2 3.18"
+   }
+  ],
+  "note": "no usable asteroid measured"
+ },
+ {
+  "expnum": 970416,
+  "image": "decam-970416-S23",
+  "utc_mid": "2021-03-02T06:37:10.177",
+  "asteroids": [
+   {
+    "name": "381667 (2009 BT28)",
+    "V": 20.382,
+    "chip": "decam-970416-S14",
+    "ra": 188.012108562,
+    "dec": -30.572705885,
+    "d_along": 0.0746,
+    "d_across": -0.0253,
+    "rate_arcsec_per_h": 26.12,
+    "dt_s": 10.28,
+    "dt_err_s": 4.96,
+    "snr": 46.2,
+    "n_gaia": 113,
+    "orbit_1sigma_arcsec": 0.0309,
+    "pixel": [
+     590.56,
+     2303.51
+    ]
+   }
+  ],
+  "dt_s": 10.28,
+  "dt_err_s": 4.96,
+  "detectable_3sigma_s": 14.9,
+  "openshut_minus_dateobs_s": 0.15,
+  "mjdend_mid_minus_mid_s": 0.0,
+  "openshut_mid_minus_mid_s": 0.15,
+  "exptime_s": 114.0,
+  "band": "i",
+  "rejected": [
+   {
+    "name": "228505 (2001 TF21)",
+    "chip": "decam-970416-N21",
+    "why": "off>0.15; bad fit chi2 8.35"
+   },
+   {
+    "name": "403092 (2008 CA73)",
+    "chip": "decam-970416-S20",
+    "why": "bad fit chi2 3.48"
+   }
+  ],
+  "note": "1 asteroid only"
+ }
+]

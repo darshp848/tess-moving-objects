@@ -1,0 +1,1431 @@
+{
+ "object": "A32",
+ "method": "Empirical PSF (3-sigma-clipped stack of 60 chip stars) least-squares fit; Gaia DR3 with proper motion and parallax; header TPV + 2nd order polynomial, same PSF fit on the Gaia stars; errors from planted copies of the star shape. Pixels 0-based.",
+ "positions": [
+  {
+   "image": "c4d_180505_025518",
+   "chip": "decam-742574-S15",
+   "utc_mid": "2018-05-05T02:56:18.788",
+   "ra_deg": 172.371334,
+   "dec_deg": -24.5158805,
+   "rms_ra": 0.0336,
+   "rms_dec": 0.0386,
+   "err_parts": {
+    "centroid": [
+     0.0315,
+     0.0319
+    ],
+    "star_tie": [
+     0.0033,
+     0.0033
+    ],
+    "local_distortion": [
+     0.008,
+     0.008
+    ],
+    "colour": [
+     0.0013,
+     0.0009
+    ],
+    "chip_edge": [
+     0.008,
+     0.02
+    ]
+   },
+   "sn": 13.0,
+   "x": 16.587,
+   "y": 557.241,
+   "n_gaia": 180,
+   "gaia_rms_ra": 0.008,
+   "gaia_rms_dec": 0.0099,
+   "width_ratio": 0.68,
+   "axis_ratio": 0.64,
+   "planted_width_ratio_mean_sd": [
+    1.0,
+    0.08
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.73,
+    0.87
+   ],
+   "star_axis_ratio": 0.96,
+   "flags": [
+    {
+     "code": 1,
+     "dist_px": 3.6
+    },
+    {
+     "code": 1,
+     "dist_px": 3.7
+    },
+    {
+     "code": 1,
+     "dist_px": 3.8
+    },
+    {
+     "code": 1,
+     "dist_px": 4.0
+    }
+   ],
+   "edge_px": 16.6,
+   "neighbour": {
+    "dist_arcsec": 1.98,
+    "rel_brightness": 0.16,
+    "sn": 2.1
+   },
+   "extra": {
+    "chi2": 1.07,
+    "approx_mag_G_zeropoint": 22.47,
+    "fwhm_px": 3.39,
+    "centroid_err_px": [
+     0.121,
+     0.12
+    ],
+    "planted_bias_px": [
+     -0.001,
+     -0.003
+    ],
+    "planted_ok": [
+     399,
+     399
+    ],
+    "windowed_minus_psf_px": [
+     -0.012,
+     0.003
+    ],
+    "windowed_err_px": [
+     0.114,
+     0.114
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      -0.002,
+      0.003
+     ],
+     "R+2": [
+      -0.008,
+      -0.007
+     ],
+     "mask_cr": [
+      -0.0,
+      0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     0.0019,
+     -0.0036
+    ],
+    "order1_minus_order2_arcsec": [
+     -0.0057,
+     -0.0021
+    ],
+    "nearest_gaia": [
+     13.07,
+     18.69
+    ],
+    "gaia_check": {
+     "17-19": [
+      95,
+      0.0006,
+      0.0004,
+      0.0055,
+      0.008
+     ],
+     "19-20.5": [
+      111,
+      0.001,
+      -0.0012,
+      0.0079,
+      0.009
+     ],
+     "17-20.5": [
+      206,
+      0.0007,
+      -0.0001,
+      0.0063,
+      0.0087
+     ]
+    },
+    "gaia_local700": [
+     16,
+     0.003,
+     0.0026
+    ],
+    "openshut_minus_dateobs_s": 0.043,
+    "mjdend_minus_dateobs_minus_exptime_s": 0.0001,
+    "pix_to_sky": [
+     [
+      -0.0018,
+      0.2627
+     ],
+     [
+      -0.2628,
+      -0.0009
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 16.59,
+      "y": 557.24,
+      "px": [
+       17,
+       557
+      ],
+      "sn": 13.0,
+      "mf": 11.0,
+      "chi2": 1.07,
+      "dE": 1.09,
+      "dN": 0.35,
+      "r": 1.06,
+      "dq": []
+     },
+     {
+      "x": NaN,
+      "y": NaN,
+      "px": [
+       11,
+       556
+      ],
+      "sn": 10.8,
+      "mf": 10.8,
+      "chi2": NaN,
+      "dE": NaN,
+      "dN": NaN,
+      "r": 1.98,
+      "dq": [
+       1
+      ]
+     },
+     {
+      "x": NaN,
+      "y": NaN,
+      "px": [
+       11,
+       565
+      ],
+      "sn": 8.7,
+      "mf": 8.7,
+      "chi2": NaN,
+      "dE": NaN,
+      "dN": NaN,
+      "r": 3.62,
+      "dq": [
+       1
+      ]
+     },
+     {
+      "x": NaN,
+      "y": NaN,
+      "px": [
+       10,
+       547
+      ],
+      "sn": 8.4,
+      "mf": 8.4,
+      "chi2": NaN,
+      "dE": NaN,
+      "dN": NaN,
+      "r": 2.63,
+      "dq": [
+       1
+      ]
+     }
+    ]
+   },
+   "note": "16.6 px from the chip edge (columns x<=13 masked). DEC includes an edge correction of +0.082 arcsec (Gaia minus measured, 10 stars at x=12.5-19.6 on five OTHER chips, scatter 0.013); without it dec_deg would be 0.0000226 deg lower. This chip has no Gaia star that close to the edge. Source looks slightly narrow."
+  },
+  {
+   "image": "c4d_190129_050548",
+   "chip": "decam-817176-S19",
+   "utc_mid": "2019-01-29T05:06:03.335",
+   "ra_deg": 179.8417153,
+   "dec_deg": -27.2011245,
+   "rms_ra": 0.0334,
+   "rms_dec": 0.0291,
+   "err_parts": {
+    "centroid": [
+     0.0317,
+     0.0276
+    ],
+    "star_tie": [
+     0.0023,
+     0.0027
+    ],
+    "local_distortion": [
+     0.008,
+     0.008
+    ],
+    "colour": [
+     0.0065,
+     0.0037
+    ],
+    "chip_edge": [
+     0.0,
+     0.0
+    ]
+   },
+   "sn": 14.4,
+   "x": 200.892,
+   "y": 2171.601,
+   "n_gaia": 203,
+   "gaia_rms_ra": 0.0121,
+   "gaia_rms_dec": 0.0143,
+   "width_ratio": 0.86,
+   "axis_ratio": 0.67,
+   "planted_width_ratio_mean_sd": [
+    0.98,
+    0.09
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.69,
+    0.83
+   ],
+   "star_axis_ratio": 0.89,
+   "flags": [],
+   "edge_px": 200.9,
+   "neighbour": {
+    "dist_arcsec": 1.86,
+    "rel_brightness": 0.17,
+    "sn": 2.5
+   },
+   "extra": {
+    "chi2": 1.33,
+    "approx_mag_G_zeropoint": 22.3,
+    "fwhm_px": 3.39,
+    "centroid_err_px": [
+     0.105,
+     0.121
+    ],
+    "planted_bias_px": [
+     0.003,
+     0.006
+    ],
+    "planted_ok": [
+     400,
+     400
+    ],
+    "windowed_minus_psf_px": [
+     -0.003,
+     0.009
+    ],
+    "windowed_err_px": [
+     0.104,
+     0.126
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      -0.002,
+      -0.026
+     ],
+     "R+2": [
+      -0.008,
+      -0.001
+     ],
+     "mask_cr": [
+      0.0,
+      0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     -0.006,
+     -0.0032
+    ],
+    "order1_minus_order2_arcsec": [
+     -0.0024,
+     -0.0014
+    ],
+    "nearest_gaia": [
+     26.23,
+     19.85
+    ],
+    "gaia_check": {
+     "17-19": [
+      91,
+      0.0014,
+      0.0017,
+      0.0113,
+      0.0143
+     ],
+     "19-20.5": [
+      146,
+      -0.0037,
+      -0.0031,
+      0.0145,
+      0.0165
+     ],
+     "17-20.5": [
+      237,
+      -0.0009,
+      -0.0004,
+      0.0139,
+      0.0152
+     ]
+    },
+    "gaia_local700": [
+     19,
+     -0.0023,
+     -0.0016
+    ],
+    "openshut_minus_dateobs_s": 0.167,
+    "mjdend_minus_dateobs_minus_exptime_s": 0.0002,
+    "pix_to_sky": [
+     [
+      0.0019,
+      0.2624
+     ],
+     [
+      -0.2628,
+      0.0011
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 200.89,
+      "y": 2171.6,
+      "px": [
+       201,
+       2172
+      ],
+      "sn": 14.4,
+      "mf": 12.7,
+      "chi2": 1.33,
+      "dE": -0.91,
+      "dN": -0.45,
+      "r": 0.94,
+      "dq": []
+     }
+    ]
+   },
+   "note": "One clear source. Slightly elongated for its S/N. Nothing at this place in c4d_190129_090510 (z)."
+  },
+  {
+   "image": "c4d_190129_050647",
+   "chip": "decam-817177-N24",
+   "utc_mid": "2019-01-29T05:07:02.314",
+   "ra_deg": 179.8417048,
+   "dec_deg": -27.2011423,
+   "rms_ra": 0.0267,
+   "rms_dec": 0.027,
+   "err_parts": {
+    "centroid": [
+     0.0249,
+     0.0257
+    ],
+    "star_tie": [
+     0.0016,
+     0.0016
+    ],
+    "local_distortion": [
+     0.008,
+     0.008
+    ],
+    "colour": [
+     0.0051,
+     0.0001
+    ],
+    "chip_edge": [
+     0.0,
+     0.0
+    ]
+   },
+   "sn": 15.3,
+   "x": 573.02,
+   "y": 1367.68,
+   "n_gaia": 201,
+   "gaia_rms_ra": 0.0101,
+   "gaia_rms_dec": 0.0085,
+   "width_ratio": 0.91,
+   "axis_ratio": 0.74,
+   "planted_width_ratio_mean_sd": [
+    1.01,
+    0.07
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.73,
+    0.87
+   ],
+   "star_axis_ratio": 0.97,
+   "flags": [],
+   "edge_px": 573.0,
+   "neighbour": {
+    "dist_arcsec": 2.56,
+    "rel_brightness": 0.21,
+    "sn": 3.3
+   },
+   "extra": {
+    "chi2": 0.99,
+    "approx_mag_G_zeropoint": 22.28,
+    "fwhm_px": 3.19,
+    "centroid_err_px": [
+     0.098,
+     0.095
+    ],
+    "planted_bias_px": [
+     -0.005,
+     0.004
+    ],
+    "planted_ok": [
+     400,
+     400
+    ],
+    "windowed_minus_psf_px": [
+     -0.027,
+     0.018
+    ],
+    "windowed_err_px": [
+     0.097,
+     0.094
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      -0.011,
+      0.002
+     ],
+     "R+2": [
+      0.006,
+      0.002
+     ],
+     "mask_cr": [
+      0.0,
+      -0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     0.0042,
+     -0.0074
+    ],
+    "order1_minus_order2_arcsec": [
+     0.0032,
+     0.0057
+    ],
+    "nearest_gaia": [
+     26.21,
+     20.75
+    ],
+    "gaia_check": {
+     "17-19": [
+      94,
+      0.0012,
+      0.0001,
+      0.0082,
+      0.0076
+     ],
+     "19-20.5": [
+      132,
+      -0.0026,
+      0.0007,
+      0.0105,
+      0.0104
+     ],
+     "17-20.5": [
+      226,
+      -0.0012,
+      0.0002,
+      0.0101,
+      0.009
+     ]
+    },
+    "gaia_local700": [
+     33,
+     0.0021,
+     -0.0018
+    ],
+    "openshut_minus_dateobs_s": 0.148,
+    "mjdend_minus_dateobs_minus_exptime_s": -0.0001,
+    "pix_to_sky": [
+     [
+      0.0006,
+      0.2628
+     ],
+     [
+      -0.2628,
+      0.0015
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 573.02,
+      "y": 1367.68,
+      "px": [
+       573,
+       1368
+      ],
+      "sn": 15.3,
+      "mf": 14.4,
+      "chi2": 0.99,
+      "dE": -0.94,
+      "dN": -0.51,
+      "r": 1.0,
+      "dq": []
+     }
+    ]
+   },
+   "note": "One clear source."
+  },
+  {
+   "image": "c4d_190129_090510",
+   "chip": "decam-817365-S19",
+   "utc_mid": "2019-01-29T09:05:38.585",
+   "ra_deg": 179.8387747,
+   "dec_deg": -27.2029972,
+   "rms_ra": 0.0782,
+   "rms_dec": 0.0701,
+   "err_parts": {
+    "centroid": [
+     0.0776,
+     0.0696
+    ],
+    "star_tie": [
+     0.0024,
+     0.0024
+    ],
+    "local_distortion": [
+     0.0094,
+     0.008
+    ],
+    "colour": [
+     0.0001,
+     0.0003
+    ],
+    "chip_edge": [
+     0.0,
+     0.0
+    ]
+   },
+   "sn": 6.2,
+   "x": 215.324,
+   "y": 2130.736,
+   "n_gaia": 199,
+   "gaia_rms_ra": 0.0099,
+   "gaia_rms_dec": 0.0103,
+   "width_ratio": 1.07,
+   "axis_ratio": 0.75,
+   "planted_width_ratio_mean_sd": [
+    0.99,
+    0.15
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.47,
+    0.74
+   ],
+   "star_axis_ratio": 0.9,
+   "flags": [],
+   "edge_px": 215.3,
+   "neighbour": {
+    "dist_arcsec": 2.81,
+    "rel_brightness": 0.43,
+    "sn": 2.7
+   },
+   "extra": {
+    "chi2": 1.34,
+    "approx_mag_G_zeropoint": 22.54,
+    "fwhm_px": 3.39,
+    "centroid_err_px": [
+     0.265,
+     0.296
+    ],
+    "planted_bias_px": [
+     -0.014,
+     0.002
+    ],
+    "planted_ok": [
+     400,
+     400
+    ],
+    "windowed_minus_psf_px": [
+     -0.018,
+     -0.039
+    ],
+    "windowed_err_px": [
+     0.282,
+     0.29
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      -0.024,
+      -0.077
+     ],
+     "R+2": [
+      -0.024,
+      -0.04
+     ],
+     "mask_cr": [
+      -0.0,
+      -0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     0.0072,
+     -0.0042
+    ],
+    "order1_minus_order2_arcsec": [
+     -0.0031,
+     -0.0065
+    ],
+    "nearest_gaia": [
+     16.43,
+     20.75
+    ],
+    "gaia_check": {
+     "17-19": [
+      88,
+      -0.0008,
+      0.0012,
+      0.0095,
+      0.0104
+     ],
+     "19-20.5": [
+      143,
+      0.0001,
+      -0.0019,
+      0.0116,
+      0.0097
+     ],
+     "17-20.5": [
+      231,
+      -0.0002,
+      -0.0011,
+      0.0107,
+      0.0102
+     ]
+    },
+    "gaia_local700": [
+     19,
+     0.0094,
+     0.0008
+    ],
+    "openshut_minus_dateobs_s": 0.147,
+    "mjdend_minus_dateobs_minus_exptime_s": 0.0001,
+    "pix_to_sky": [
+     [
+      0.002,
+      0.2624
+     ],
+     [
+      -0.2628,
+      0.0012
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 215.32,
+      "y": 2130.74,
+      "px": [
+       215,
+       2131
+      ],
+      "sn": 6.2,
+      "mf": 6.5,
+      "chi2": 1.34,
+      "dE": -0.72,
+      "dN": 0.01,
+      "r": 0.66,
+      "dq": []
+     },
+     {
+      "x": 201.82,
+      "y": 2135.58,
+      "px": [
+       202,
+       2136
+      ],
+      "sn": 4.0,
+      "mf": 2.5,
+      "chi2": 1.13,
+      "dE": 0.52,
+      "dN": 3.56,
+      "r": 3.58,
+      "dq": []
+     }
+    ]
+   },
+   "note": "Weak, one peak only. Nothing at this place in c4d_190129_050548 (r)."
+  },
+  {
+   "image": "c4d_190224_080229",
+   "chip": "decam-827105-N13",
+   "utc_mid": "2019-02-24T08:02:57.979",
+   "ra_deg": 179.1816608,
+   "dec_deg": -27.3283192,
+   "rms_ra": 0.0434,
+   "rms_dec": 0.0469,
+   "err_parts": {
+    "centroid": [
+     0.0426,
+     0.0461
+    ],
+    "star_tie": [
+     0.0025,
+     0.0025
+    ],
+    "local_distortion": [
+     0.008,
+     0.008
+    ],
+    "colour": [
+     0.0,
+     0.0002
+    ],
+    "chip_edge": [
+     0.0,
+     0.0
+    ]
+   },
+   "sn": 8.0,
+   "x": 480.491,
+   "y": 3686.75,
+   "n_gaia": 201,
+   "gaia_rms_ra": 0.0072,
+   "gaia_rms_dec": 0.0074,
+   "width_ratio": 1.18,
+   "axis_ratio": 0.91,
+   "planted_width_ratio_mean_sd": [
+    0.97,
+    0.15
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.49,
+    0.75
+   ],
+   "star_axis_ratio": 0.93,
+   "flags": [],
+   "edge_px": 406.2,
+   "neighbour": {
+    "dist_arcsec": 2.03,
+    "rel_brightness": 0.29,
+    "sn": 2.3
+   },
+   "extra": {
+    "chi2": 1.03,
+    "approx_mag_G_zeropoint": 22.37,
+    "fwhm_px": 3.19,
+    "centroid_err_px": [
+     0.175,
+     0.163
+    ],
+    "planted_bias_px": [
+     -0.02,
+     -0.014
+    ],
+    "planted_ok": [
+     400,
+     400
+    ],
+    "windowed_minus_psf_px": [
+     -0.034,
+     -0.048
+    ],
+    "windowed_err_px": [
+     0.174,
+     0.156
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      -0.017,
+      0.012
+     ],
+     "R+2": [
+      -0.003,
+      -0.0
+     ],
+     "mask_cr": [
+      0.0,
+      -0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     0.003,
+     -0.0001
+    ],
+    "order1_minus_order2_arcsec": [
+     0.0062,
+     0.0012
+    ],
+    "nearest_gaia": [
+     32.32,
+     19.3
+    ],
+    "gaia_check": {
+     "17-19": [
+      107,
+      -0.0013,
+      0.0004,
+      0.0063,
+      0.0064
+     ],
+     "19-20.5": [
+      109,
+      0.0007,
+      0.0009,
+      0.0094,
+      0.0081
+     ],
+     "17-20.5": [
+      216,
+      -0.0001,
+      0.0006,
+      0.0081,
+      0.0075
+     ]
+    },
+    "gaia_local700": [
+     21,
+     -0.0025,
+     0.0021
+    ],
+    "openshut_minus_dateobs_s": 0.153,
+    "mjdend_minus_dateobs_minus_exptime_s": 0.0001,
+    "pix_to_sky": [
+     [
+      0.0013,
+      0.2621
+     ],
+     [
+      -0.263,
+      0.0017
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 480.49,
+      "y": 3686.75,
+      "px": [
+       481,
+       3687
+      ],
+      "sn": 8.0,
+      "mf": 8.6,
+      "chi2": 1.03,
+      "dE": -1.09,
+      "dN": -1.15,
+      "r": 1.64,
+      "dq": []
+     }
+    ]
+   },
+   "note": "Weak but single peak."
+  },
+  {
+   "image": "c4d_190712_000349",
+   "chip": "decam-872542-S8",
+   "utc_mid": "2019-07-12T00:04:27.031",
+   "ra_deg": 177.2428704,
+   "dec_deg": -25.1021987,
+   "rms_ra": 0.0974,
+   "rms_dec": 0.0948,
+   "err_parts": {
+    "centroid": [
+     0.097,
+     0.0945
+    ],
+    "star_tie": [
+     0.0018,
+     0.0018
+    ],
+    "local_distortion": [
+     0.008,
+     0.008
+    ],
+    "colour": [
+     0.0006,
+     0.0001
+    ],
+    "chip_edge": [
+     0.0,
+     0.0
+    ]
+   },
+   "sn": 5.0,
+   "x": 1619.109,
+   "y": 1152.977,
+   "n_gaia": 147,
+   "gaia_rms_ra": 0.007,
+   "gaia_rms_dec": 0.0084,
+   "width_ratio": 1.11,
+   "axis_ratio": 0.88,
+   "planted_width_ratio_mean_sd": [
+    0.97,
+    0.18
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.39,
+    0.69
+   ],
+   "star_axis_ratio": 0.94,
+   "flags": [],
+   "edge_px": 425.9,
+   "neighbour": {
+    "dist_arcsec": 1.9,
+    "rel_brightness": 0.48,
+    "sn": 2.4
+   },
+   "extra": {
+    "chi2": 1.18,
+    "approx_mag_G_zeropoint": 22.59,
+    "fwhm_px": 3.39,
+    "centroid_err_px": [
+     0.359,
+     0.37
+    ],
+    "planted_bias_px": [
+     0.031,
+     0.033
+    ],
+    "planted_ok": [
+     400,
+     400
+    ],
+    "windowed_minus_psf_px": [
+     -0.071,
+     -0.011
+    ],
+    "windowed_err_px": [
+     0.358,
+     0.338
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      -0.223,
+      0.003
+     ],
+     "R+2": [
+      -0.011,
+      0.006
+     ],
+     "mask_cr": [
+      0.0,
+      -0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     -0.003,
+     -0.0039
+    ],
+    "order1_minus_order2_arcsec": [
+     0.0006,
+     -0.0003
+    ],
+    "nearest_gaia": [
+     26.26,
+     18.73
+    ],
+    "gaia_check": {
+     "17-19": [
+      55,
+      -0.0005,
+      0.0007,
+      0.0054,
+      0.0075
+     ],
+     "19-20.5": [
+      119,
+      0.0009,
+      -0.0002,
+      0.0097,
+      0.0097
+     ],
+     "17-20.5": [
+      174,
+      -0.0,
+      -0.0002,
+      0.0075,
+      0.0089
+     ]
+    },
+    "gaia_local700": [
+     26,
+     -0.0022,
+     -0.005
+    ],
+    "openshut_minus_dateobs_s": 0.053,
+    "mjdend_minus_dateobs_minus_exptime_s": 0.0,
+    "pix_to_sky": [
+     [
+      -0.0022,
+      0.2622
+     ],
+     [
+      -0.263,
+      -0.0018
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 1619.11,
+      "y": 1152.98,
+      "px": [
+       1619,
+       1153
+      ],
+      "sn": 5.0,
+      "mf": 5.0,
+      "chi2": 1.2,
+      "dE": -0.42,
+      "dN": -0.72,
+      "r": 0.8,
+      "dq": []
+     },
+     {
+      "x": 1600.05,
+      "y": 1148.9,
+      "px": [
+       1600,
+       1149
+      ],
+      "sn": 4.2,
+      "mf": 5.6,
+      "chi2": 1.16,
+      "dE": -1.45,
+      "dN": 4.3,
+      "r": 4.55,
+      "dq": []
+     }
+    ]
+   },
+   "note": "Weak, S/N 5.0; the only peak above 2.5 sigma within 3 arcsec. A smaller fit radius moves x by -0.22 px (0.06 arcsec in Dec), inside the error."
+  },
+  {
+   "image": "c4d_210301_080100",
+   "chip": "decam-970178-N18",
+   "utc_mid": "2021-03-01T08:03:22.099",
+   "ra_deg": 189.3416531,
+   "dec_deg": -30.447518,
+   "rms_ra": 0.0255,
+   "rms_dec": 0.0271,
+   "err_parts": {
+    "centroid": [
+     0.0241,
+     0.0259
+    ],
+    "star_tie": [
+     0.0018,
+     0.0018
+    ],
+    "local_distortion": [
+     0.008,
+     0.008
+    ],
+    "colour": [
+     0.0006,
+     0.0001
+    ],
+    "chip_edge": [
+     0.0,
+     0.0
+    ]
+   },
+   "sn": 15.6,
+   "x": 383.38,
+   "y": 1975.221,
+   "n_gaia": 188,
+   "gaia_rms_ra": 0.0071,
+   "gaia_rms_dec": 0.0082,
+   "width_ratio": 0.94,
+   "axis_ratio": 1.0,
+   "planted_width_ratio_mean_sd": [
+    0.99,
+    0.06
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.78,
+    0.89
+   ],
+   "star_axis_ratio": 0.95,
+   "flags": [],
+   "edge_px": 383.4,
+   "neighbour": {
+    "dist_arcsec": 2.52,
+    "rel_brightness": 0.18,
+    "sn": 2.9
+   },
+   "extra": {
+    "chi2": 0.94,
+    "approx_mag_G_zeropoint": 22.13,
+    "fwhm_px": 3.39,
+    "centroid_err_px": [
+     0.098,
+     0.092
+    ],
+    "planted_bias_px": [
+     0.009,
+     0.007
+    ],
+    "planted_ok": [
+     400,
+     400
+    ],
+    "windowed_minus_psf_px": [
+     -0.016,
+     -0.015
+    ],
+    "windowed_err_px": [
+     0.092,
+     0.092
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      0.026,
+      0.003
+     ],
+     "R+2": [
+      -0.007,
+      0.007
+     ],
+     "mask_cr": [
+      -0.0,
+      -0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     0.0006,
+     0.0002
+    ],
+    "order1_minus_order2_arcsec": [
+     0.0005,
+     0.001
+    ],
+    "nearest_gaia": [
+     8.05,
+     20.85
+    ],
+    "gaia_check": {
+     "17-19": [
+      103,
+      -0.0021,
+      0.0003,
+      0.0065,
+      0.0086
+     ],
+     "19-20.5": [
+      158,
+      0.002,
+      0.0016,
+      0.0091,
+      0.0092
+     ],
+     "17-20.5": [
+      261,
+      0.0003,
+      0.0011,
+      0.0077,
+      0.0089
+     ]
+    },
+    "gaia_local700": [
+     27,
+     0.0005,
+     -0.0026
+    ],
+    "openshut_minus_dateobs_s": 0.148,
+    "mjdend_minus_dateobs_minus_exptime_s": 0.0004,
+    "pix_to_sky": [
+     [
+      0.0004,
+      0.263
+     ],
+     [
+      -0.2632,
+      0.001
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 383.38,
+      "y": 1975.22,
+      "px": [
+       383,
+       1975
+      ],
+      "sn": 15.6,
+      "mf": 16.4,
+      "chi2": 0.94,
+      "dE": -1.08,
+      "dN": 1.74,
+      "r": 2.16,
+      "dq": []
+     },
+     {
+      "x": 375.55,
+      "y": 1986.46,
+      "px": [
+       376,
+       1986
+      ],
+      "sn": 5.1,
+      "mf": 6.9,
+      "chi2": 1.14,
+      "dE": 1.88,
+      "dN": 3.81,
+      "r": 4.08,
+      "dq": []
+     }
+    ]
+   },
+   "note": "One clear source, round. 284 s exposure."
+  },
+  {
+   "image": "c4d_210302_063613",
+   "chip": "decam-970416-S23",
+   "utc_mid": "2021-03-02T06:37:10.177",
+   "ra_deg": 189.3126782,
+   "dec_deg": -30.4472532,
+   "rms_ra": 0.0643,
+   "rms_dec": 0.0648,
+   "err_parts": {
+    "centroid": [
+     0.0638,
+     0.0643
+    ],
+    "star_tie": [
+     0.0014,
+     0.0014
+    ],
+    "local_distortion": [
+     0.008,
+     0.008
+    ],
+    "colour": [
+     0.0001,
+     0.0002
+    ],
+    "chip_edge": [
+     0.0,
+     0.0
+    ]
+   },
+   "sn": 7.3,
+   "x": 1068.024,
+   "y": 2751.026,
+   "n_gaia": 233,
+   "gaia_rms_ra": 0.0068,
+   "gaia_rms_dec": 0.0089,
+   "width_ratio": 1.07,
+   "axis_ratio": 0.74,
+   "planted_width_ratio_mean_sd": [
+    0.97,
+    0.11
+   ],
+   "planted_axis_ratio_p5_p50": [
+    0.6,
+    0.79
+   ],
+   "star_axis_ratio": 0.9,
+   "flags": [],
+   "edge_px": 977.0,
+   "neighbour": {
+    "dist_arcsec": 2.82,
+    "rel_brightness": 0.35,
+    "sn": 2.6
+   },
+   "extra": {
+    "chi2": 1.1,
+    "approx_mag_G_zeropoint": 22.29,
+    "fwhm_px": 3.57,
+    "centroid_err_px": [
+     0.245,
+     0.243
+    ],
+    "planted_bias_px": [
+     -0.004,
+     -0.009
+    ],
+    "planted_ok": [
+     400,
+     400
+    ],
+    "windowed_minus_psf_px": [
+     -0.011,
+     0.009
+    ],
+    "windowed_err_px": [
+     0.248,
+     0.242
+    ],
+    "alt_fit_px": {
+     "R-1": [
+      -0.031,
+      0.165
+     ],
+     "R+2": [
+      -0.04,
+      0.048
+     ],
+     "mask_cr": [
+      0.0,
+      -0.0
+     ]
+    },
+    "order3_minus_order2_arcsec": [
+     0.0011,
+     -0.0012
+    ],
+    "order1_minus_order2_arcsec": [
+     -0.0014,
+     -0.0029
+    ],
+    "nearest_gaia": [
+     15.51,
+     18.52
+    ],
+    "gaia_check": {
+     "17-19": [
+      121,
+      -0.0004,
+      0.0007,
+      0.0061,
+      0.0081
+     ],
+     "19-20.5": [
+      156,
+      0.0014,
+      0.0012,
+      0.0079,
+      0.0101
+     ],
+     "17-20.5": [
+      277,
+      0.0003,
+      0.0011,
+      0.0069,
+      0.009
+     ]
+    },
+    "gaia_local700": [
+     43,
+     0.0008,
+     0.0016
+    ],
+    "openshut_minus_dateobs_s": 0.15,
+    "mjdend_minus_dateobs_minus_exptime_s": 0.0004,
+    "pix_to_sky": [
+     [
+      0.0006,
+      0.2631
+     ],
+     [
+      -0.2628,
+      -0.0001
+     ]
+    ],
+    "peaks_within_5arcsec": [
+     {
+      "x": 1068.02,
+      "y": 2751.03,
+      "px": [
+       1068,
+       2751
+      ],
+      "sn": 7.3,
+      "mf": 7.9,
+      "chi2": 1.1,
+      "dE": -1.0,
+      "dN": -0.91,
+      "r": 1.36,
+      "dq": []
+     }
+    ]
+   },
+   "note": "Weak, single peak. A smaller fit radius moves y by +0.17 px (0.04 arcsec in RA), inside the error."
+  }
+ ]
+}

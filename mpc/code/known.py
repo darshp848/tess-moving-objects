@@ -131,7 +131,7 @@ def jpl():
         ra, de = rd(CU(m + 2400000.5 + 69.2 / 86400)); r = {}
         d = ask(float(ra), float(de), m, 0.1); r = dict(place=[round(float(ra), 5), round(float(de), 5)], warning=d.get('warning'), error=d.get('error') or d.get('message'), fields=d.get('fields_second'), rows=sorted(d.get('data_second_pass', []), key=lambda x: abs(float(x[5])))[:5])   # asteroids and comets together
         return Time(m, format='mjd').iso[:16], r
-    with ThreadPoolExecutor(1) as ex:
+    with ThreadPoolExecutor(3) as ex:
         for k, r in ex.map(one, sorted(day.values())): out[k] = r; json.dump(out, open(f'{name}_jpl.json', 'w'), indent=1, default=float); print(k, json.dumps(r), flush=True)
     return out
 for w in (what,) if what != 'all' else ('itf', 'mpcorb', 'lists', 'jpl'):

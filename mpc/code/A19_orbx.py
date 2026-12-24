@@ -5,7 +5,7 @@ from jplephem.spk import SPK
 from astropy.time import Time
 from astropy.utils import iers; iers.conf.auto_download = False; iers.conf.iers_degraded_accuracy = 'warn'
 import warnings; warnings.filterwarnings('ignore')
-K = SPK.open('/tmp/claude-0/-home-user-tess-moving-objects/eb3d66f4-f3df-5eb1-803c-7004fc967ec0/scratchpad/k/de440s.bsp'); AU = 149597870.7; C = 173.14463267424
+K = SPK.open('./k/de440s.bsp'); AU = 149597870.7; C = 173.14463267424
 GMS = 2.9591220828411956e-04
 GM = {10: GMS, 1: 4.9125001948893182e-11, 2: 7.2434523326441187e-10, 3: 8.9970113929473466e-10, 4: 9.5495488297258119e-11, 5: 2.8253458252257917e-07, 6: 8.4597059933762903e-08, 7: 1.2920265649682399e-08, 8: 1.5243573478851939e-08, 9: 2.1750964648933581e-12}
 OBL = np.radians(23.439291111); H = 4.0
@@ -56,7 +56,7 @@ def site_obs(mjd_utc, lon, lat, h):
     p, _ = loc.get_gcrs_posvel(t); jd = t.tdb.jd; return earth(jd).T + p.xyz.to_value(u.au).T, jd
 def geo(mjd_utc):
     t = Time(np.atleast_1d(mjd_utc), format='mjd', scale='utc'); jd = t.tdb.jd; return earth(jd).T, jd
-def tess(jd_tdb, cache='/tmp/claude-0/-home-user-tess-moving-objects/eb3d66f4-f3df-5eb1-803c-7004fc967ec0/scratchpad/tess_hz.json'):
+def tess(jd_tdb, cache='./tess_hz.json'):
     """TESS barycentric position (au, ICRF) from JPL Horizons at TDB JDs (cached)."""
     jd_tdb = np.atleast_1d(jd_tdb); c = json.load(open(cache)) if os.path.exists(cache) else {}; out = []
     need = [j for j in jd_tdb if f'{j:.6f}' not in c]
@@ -139,4 +139,4 @@ def decam_obs(rows):
         p, jd = site_ctio(m); out.append((jd[0], p[0], ra, de, sg))
     return out
 def track(name, x):
-    d = json.load(open('/tmp/claude-0/-home-user-tess-moving-objects/eb3d66f4-f3df-5eb1-803c-7004fc967ec0/scratchpad/r/' + name + '_known.json')); return min(d['fwd'], key=lambda h: abs(h['x'] - x))['track']
+    d = json.load(open('./r/' + name + '_known.json')); return min(d['fwd'], key=lambda h: abs(h['x'] - x))['track']

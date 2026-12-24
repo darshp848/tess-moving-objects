@@ -2,7 +2,7 @@
 Use: make_psv.py <mpc folder> <object> ; then check with the official ADES tools offline (psvtoxml, submit schema)."""
 import json, sys, os
 D, ob = sys.argv[1:3]; J = json.load(open(f'{D}/{ob}.json')); sec = {'A19': 'Sectors 9, 35 and 62', 'A27': 'Sector 3', 'A32': 'Sectors 10 and 37'}[ob]
-TEL = {'W84': ('Cerro Tololo-DECam', 'Blanco 4m', '4.0', '0.263', 'DECam images, NOIRLab Astro Data Archive'), 'T14': ('Maunakea-CFHT', 'CFHT 3.6m', '3.58', '0.187', 'CFHT MegaCam images, CADC archive')}
+TEL = {'W84': ('Cerro Tololo-DECam', 'Blanco 4m', '4.0', '0.263', 'DECam images, NOIRLab Astro Data Archive'), 'T14': ('Canada-France-Hawaii Telescope, Maunakea', 'CFHT 3.6m', '3.58', '0.187', 'CFHT MegaCam images, CADC archive')}
 f = lambda v, n: '' if v is None else f'{v:.{n}f}'
 for st in sorted({p['stn'] for p in J['positions']}):
     P = sorted((p for p in J['positions'] if p['stn'] == st), key=lambda p: p['utc_mid']); T = TEL[st]; nt = [p['utc_mid'][:10] for p in P]; one = sum(nt.count(n) == 1 for n in set(nt)); y = (nt[0][:4], nt[-1][:4])

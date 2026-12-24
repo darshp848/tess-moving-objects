@@ -1,0 +1,43 @@
+{
+ "orbitsift_files": 128,
+ "skydex_text_files": 16478,
+ "positions_by_source": {
+  "OrbitSift": 11018,
+  "SkyDex": 72477
+ },
+ "positions": 83495,
+ "nearest": [
+  {
+   "sep_deg": 1.909,
+   "jd": 2458189.75,
+   "row": "SkyDex/findings/code/rubin-discoveries-decam-precoveries/psv/archival_positions_ades.psv  2026 EW123 CCD W84 2018-03-12T06:01:44.790Z 155.4388175 -11.8060082 0"
+  },
+  {
+   "sep_deg": 2.143,
+   "jd": 2458189.74,
+   "row": "SkyDex/findings/code/rubin-discoveries-decam-precoveries/psv/archival_positions_ades.psv  2026 BS14 CCD W84 2018-03-12T05:39:57.345Z 153.0064279 -14.3553072 0."
+  },
+  {
+   "sep_deg": 2.428,
+   "jd": 2458530.62,
+   "row": "SkyDex/findings/code/rubin-discoveries-decam-precoveries/psv/archival_positions_ades.psv  2026 BS14 CCD W84 2019-02-16T02:59:51.687Z 154.2920591 -14.1293607 0."
+  },
+  {
+   "sep_deg": 2.649,
+   "jd": 2456368.73,
+   "row": "SkyDex/findings/code/2026-fy35-rl00k86-link/2026_FY35_nbody_residuals.csv 33 ITF_W84 2013-03-17T05:28:35.616 56368.228190 W84 164.3378333 -5.102"
+  },
+  {
+   "sep_deg": 2.649,
+   "jd": 2456368.66,
+   "row": "SkyDex/findings/code/2026-fy35-rl00k86-link/2026_FY35_nbody_residuals.csv 32 ITF_W84 2013-03-17T03:57:28.224 56368.164910 W84 164.3388333 -5.102"
+  },
+  {
+   "sep_deg": 2.65,
+   "jd": 2456368.6,
+   "row": "SkyDex/findings/code/2026-fy35-rl00k86-link/2026_FY35_nbody_residuals.csv 31 ITF_W84 2013-03-17T02:26:27.744 56368.101710 W84 164.3397917 -5.102"
+  }
+ ],
+ "our_image_names_found": [],
+ "control": "planted: a place on our path reads 0.00 arcsec"
+}

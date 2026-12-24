@@ -3,7 +3,7 @@ import requests,gzip,os,time,sys
 from concurrent.futures import ThreadPoolExecutor
 from astropy.io import fits
 from astropy.wcs import WCS
-B='/tmp/claude-0/-home-user-tess-moving-objects/eb3d66f4-f3df-5eb1-803c-7004fc967ec0/scratchpad/'
+B='./'
 s=requests.Session(); s.headers['User-Agent']='astro-research-client/1.0'
 OWN=['729408-S13','729409-S13','729420-S1','729421-S1','815947-S18','816646-N2','817040-N27','817041-S25','823875-S15','928666-N15']
 OTH={'M':['816219-N16','817033-S16','928662-S16','992169-N16','815950-S13','823888-S13'],
