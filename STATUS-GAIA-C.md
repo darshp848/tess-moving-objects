@@ -1,6 +1,21 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**11:45 UTC. Side task done. My 847 folders (1150 to 1997) are reduced: 341 million rows kept. The six phases of linking are running (true sky first, started 11:34). Tracks go to `gaia_tracks/C/ph<P>/` after each phase.**
+**11:58 UTC. Side task done. My 847 folders are reduced. Phase 0 with the first linker version (90-day windows, commit ff23136) is done: `gaia_tracks/C/ph0_v1/`. Stopped there as asked at 11:50; waiting for the new commands.**
+
+## Known objects recovered blind by phase 0, version 1, my share (days 320 to 950)
+Track with 5 or more visits before `extend.py`, objects beyond 5.5 au with good orbits. Tracks without a known row were not looked at.
+
+| G on board | Trojans | other distant |
+|---|---|---|
+| under 19 | 56 of 82 | 3 of 3 |
+| 19-19.5 | 25 of 37 | 3 of 3 |
+| 19.5-20 | 44 of 80 | 4 of 5 |
+| 20-20.25 | 27 of 57 | 3 of 5 |
+| 20.25-20.5 | 19 of 84 | 6 of 9 |
+| 20.5-20.75 | 10 of 118 | 2 of 9 |
+| 20.75-21 | 3 of 140 | 0 of 14 |
+
+Bright Trojans are missed although each has about 9 visits: the visits lie too far apart for 90-day windows. This supports the change to longer windows. Bright distant objects missed (all with 8 or more visits): 1999 OX3, 2015 XW379, 2005 RO43, 2012 BR61, Thereus.
 
 ## Detection curve, final (known objects, full mission)
 687 objects (mostly Trojans), 32,112 transits away from CCD edges. Figure: `gaia/c/detection-curve.png`. Each object's G minus V is fixed from its detections at V under 20.3, then the same object is followed when fainter. **The versions pushed before 10:50 UTC were wrong** (forced sharp edge, plateau too low); a Fable review found it.
