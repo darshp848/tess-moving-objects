@@ -52,3 +52,7 @@ Reason: a Fable review estimates that known distant objects at G 20.4 to 20.9 wo
 Stop at 17:45 UTC whatever the state.
 
 **Control skies of the main run:** phases 60 and 300 on A's share are dropped to make room. A's share has 180 (all windows) and 120 and 240 (every second window, run by C); C's share has all five; B's share has 180 and what is done by 17:00.
+
+## Entry 5, 24 December 2026, 15:17 UTC: score limit raised from 20 to 30
+Control skies followed over the whole mission so far: C's share with phases 60, 120, 180, 240, 300 (10 windows each), B's share with 180 (12 windows) and 60 (6 windows). That is 68 windows, about 2.1 times the whole mission. 438 links were followed. **None passes the rules.** But three have 5 visits, 8 detections and chi2 < 1.8, and one of these has a score of 19.6, just under the limit. Entry 2 says that the limit goes up in such a case.
+Estimate: 3 such links in 2.1 skies, scores up to 19.6, mean excess about 4 (few numbers, so this is rough). At a limit of 30 this gives about 0.04 false objects for each whole sky; at 20 it would be about 0.5. The new limit is 30 for the main run, the deep run and the synthetic objects. The weakest accepted object of the main run has 59.6, so its result does not change.

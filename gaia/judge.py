@@ -1,9 +1,9 @@
-"""Apply the rules of PROTOCOL-GAIA.md (entry 2) to the objects of extend.py.
+"""Apply the rules of PROTOCOL-GAIA.md (entries 2 and 5) to the objects of extend.py.
 usage: judge.py OUT.npz TAGS.parquet [reveal]   counts only, tagged objects named; untagged are listed only with "reveal"."""
 import sys, os, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M
-VMIN, NMIN, ARC, CHI, SCORE, LOO, RLO, RHI = 5, 8, 60., 1.8, 20., 4.5, 5.5, 30.
+VMIN, NMIN, ARC, CHI, SCORE, LOO, RLO, RHI = 5, 8, 60., 1.8, 30., 4.5, 5.5, 30.
 def rmid(r):
     """Barycentric distance at the middle of the arc."""
     s = r["s"]; g = np.array(M.grav(s[:3].copy(), s[3:].copy(), float(r["T"].mean()-r["epoch"]))); return np.linalg.norm(s[:3]+s[3:]*(r["T"].mean()-r["epoch"])+g)
