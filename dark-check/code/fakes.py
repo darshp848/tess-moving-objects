@@ -6,7 +6,7 @@ import json, os, sys
 import numpy as np
 import orbit, dc
 
-SIG = 45.0  # mas
+SIG = float(os.environ.get("SIG", 45.0))  # mas
 X = np.linspace(-0.3, 1.02, 1200)
 
 

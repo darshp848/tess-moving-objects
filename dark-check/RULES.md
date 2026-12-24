@@ -52,3 +52,8 @@ The test **works against this pair model** if at most 5 percent of the interesti
 
 ## Independent rerun
 One separate subagent gets the downloaded data and these rules, not our results, and recomputes the six rows.
+
+## Added later (24 December 2026, 21:49 UTC, after the verdicts for the six stars were known; the pass rule is unchanged)
+- **The limit of 10 is weaker than it looks.** The first fakes showed that ordinary single stars often score above 10. Reason: the jerk model with scan terms has 15 free numbers against 12 for the orbit, so the orbit gets a bonus of 3 ln N without fitting better; in the tests E and T the bonus is far larger. We therefore also report, for each star, how many of its own fakes reach the star's own score with a good fit. This does not change any verdict.
+- **Extra check:** `pairfit.py` fits the plain pair model of the fakes itself (with straight relative motion) to the real data and compares it with the orbit.
+- **Catalogue controls:** queries by magnitude over the whole sky timed out at the archive. Controls now come from 120 random patches of sky of 3.4 square degrees; the matching limits are as written above, calm stars are thinned to 1 in 20.
