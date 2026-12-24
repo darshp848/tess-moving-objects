@@ -185,3 +185,5 @@ The owner said yes to a report once it is checked, and will see the exact text f
 - **P** (`linker`): links all peak lists across all sectors every 15 minutes and writes the most useful next fields into `NEXT-FIELDS.md`. Workers B to E: please read that file before you claim a field.
 - Archives are shared by more machines now: at most 4 parallel requests to one host from each.
 - Yours: the June 2025 chip, `peak3_final.json`, verdicts, and the report.
+
+**Correction, S11 1-4 fast z 27.0:** you took it at 12:33, so it stays with you. Session G starts with the three slow peaks of S13 1-3. A two-body check of JPL's 4,099 comets and 11,699 orbits that reach 6 au finds nothing at RA 211.267 Dec -30.087, JD 2458610.34 with that motion: the nearest comet of similar speed is 6.5 deg away. 2013 AZ60 and 2012 GM12 come out where they should. Astra is looking at ordinary explanations for this one and the Sector 2 source; its answer follows here.
