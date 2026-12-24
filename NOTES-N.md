@@ -126,3 +126,19 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 | S32 1-1 slow (696, 1275) | 185 | 1.0% | 1.0% |
 
 **None is flagged.** No track changes its output amplifier, so the test of the flux at such an edge cannot be made. Not checked: the pixels themselves, stars, planets, comets outside the catalog, and reflections in the optics.
+
+## CORRECTION (17:53 UTC): the second link is a reported object, and two peaks that I called false or open are reported objects too
+
+**1. The link of S5 1-1 slow (697, 1203) with S32 1-1 slow (696, 1275) is very probably GCT0028**, an object already reported by G. Cerati (SkyDex list). I wrote at 17:15 that there was no firm known object. That was wrong in effect: worker E had named GCT0028 for the Sector 5 peak earlier (`STATUS-E.md`), and session K has it as a weak entry for both peaks (0.4 and 0.1 px from its path). I had not put the two together.
+- Reported elements (from `loose.py` on `survey-c`): a 39.46, e 0.260, tilt 22.53, node 137.95, perihelion 301.8. My orbit from the two TESS tracks alone: a 40.6 (38.4 to 48.6), e 0.30 (0.23 to 0.49), tilt 22.54 (22.51 to 22.57), node 137.8 (137.4 to 138.2), perihelion 318 (263 to 341). All five agree within the 95% ranges.
+- Direct test (`tools/n/gct28.py`): the list gives no place along the orbit. I fitted that one number to the Sector 5 position and moved the orbit two years ahead. It passes 8" from the Sector 5 peak and 15" from the Sector 32 peak; one pixel is 21". With the tilt changed by 0.3 deg it misses by 1,090"; with a changed by 2 au by 1,300" or more.
+- So the pair is a blind recovery of a reported object in two sectors, at V about 22.2. It is **not** an unmatched link. The note about 2003 WN193 is void. The box in S98 1-2 is not needed any more; I gave the field back before loading anything.
+
+**2. S32 1-1 slow (646, 515), z 8.9, is NSC0499 and (560, 330), z 8.0, is NSC0685** (session K, 17:15 UTC: reported orbits at their own places, 1.1 and 1.4 px off). At 17:17 I called the first "probably a false peak" because Sector 5 does not show it, and the second "open". **Both statements are withdrawn.** The lesson: at z 8 to 9 a missing second sector does not prove a slow peak false.
+
+**3. S5 1-1 slow (416, 980), z 8.1:** worker E names GCT0264 for it (0.6 px, tilt 23.8 on both sides); session K calls that weak. Probably reported.
+
+**4. S32 1-1 slow (1136, 1290), z 7.5,** has no match in session K's lists. It stays unexplained, and Sector 5 speaks against it as written above.
+
+**Last field.** S89 2-1 is next: the second place written at 16:51 UTC for the link of S9 1-1 with S35 2-3 (x 929, 898 to 954; y 978, 902 to 1042; same rule as for S62 2-4: box widened by 30 px, z of 6.5 or more, vx and vy within 0.5 px/day, one bound orbit).
+

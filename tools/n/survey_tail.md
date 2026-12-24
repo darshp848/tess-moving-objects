@@ -13,8 +13,8 @@
 ## Not checked
 
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
-- No independent stack was made and no ground image was looked at by me for any peak. The joint orbits of my two links were fitted with session P's code, not with a second one. The other links are quoted from session P and the lead.
-- For the two links: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
+- No independent stack was made and no ground image was looked at by me for any peak. The joint orbit of my link was fitted with session P's code, not with a second one. The other links are quoted from session P and the lead.
+- For the link: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that; `safeguards` gives 0.03 to 0.04 for two real objects); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
 - The 50% limits are scaled from one field of the lead. I made no blind test in my own fields.
 - Speeds under 1 and over 18 pixels per day; objects that were not on the CCD at the middle of the sector; objects closer than 4.5 au to TESS. Orbits that go backward around the Sun are not in the grid: beyond about 13 au most are caught by a forward path, nearer ones are not searched. Very bright stars leave holes that I did not map.
 - Peaks between z 6.5 and 7.5 are listed in the result files. I looked at none of them one by one, except those in a box of the linker.

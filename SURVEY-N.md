@@ -1,15 +1,13 @@
 # SURVEY, worker N
 
-Written 17:17 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 17:53 UTC, 24 December 2026. DRAFT, made while the survey runs.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
 ## Main results
 
-Both are links between two TESS sectors. Each place was written and pushed before the second field was loaded. Neither is confirmed from the ground, and no known object was found for either so far. Details and open checks are in `NOTES-N.md`.
-
-1. **S9 1-1 fast (313, 693), z 9.9, with S35 2-3 fast (1375, 540), z 11.3.** One orbit fits both (chi2 0.9 for 3 degrees of freedom): 25.1 au from the Sun, tilt about 108 deg, V about 21.7. Box pushed 16:17 UTC, field started 16:23.
-2. **S5 1-1 slow (697, 1203), z 8.8, with S32 1-1 slow (696, 1275), z 8.7.** One orbit fits both (chi2 2.0 for 3): 29.8 au from the Sun, a about 41 au, tilt 22.5 deg, V about 22.2. Box pushed 16:32 UTC, field started 16:45.
+1. **Link between two TESS sectors: S9 1-1 fast (313, 693), z 9.9, with S35 2-3 fast (1375, 540), z 11.3.** The place was written and pushed (16:17 UTC) before the second field was started (16:23). One orbit fits both (chi2 0.9 for 3 degrees of freedom): 25.1 au from the Sun, tilt about 108 deg, V about 21.7. No known object was found for it so far (session K, JPL, orbit planes). TESS only, not confirmed from the ground.
+2. **A reported object found again in two sectors, blind: S5 1-1 slow (697, 1203), z 8.8, and S32 1-1 slow (696, 1275), z 8.7,** the second in a box written first. Very probably GCT0028 of G. Cerati, at V about 22.2. I first wrote it down as a link without a match; that is corrected in `NOTES-N.md`.
 
 ## Fields done
 
@@ -64,19 +62,19 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S20 1-1 | slow | 331.0, 364.0 | 1855.699 | 127.0036 47.4984 | 4.60, 0.20 | 4.6 | 30.7 | 12.3 | 22.1 | 0.88 | **Known: P9c0002** (SkyDex, December 2026). Its published place at BTJD 1855.71 is 0.1 px from this track (session K, 13:36 UTC). Found blind here. Not our find |
 | S35 2-3 | fast | 1375.1, 540.1 | 2267.487 | 147.6752 -22.1004 | 8.37, 2.02 | 8.6 | 22.5 | 11.3 | 22.4 | 0.89 | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade |
 | S20 1-1 | slow | 534.1, 725.0 | 1855.699 | 124.6108 45.9931 | 3.81, 0.14 | 3.8 | 36.2 | 10.6 | 22.5 | 0.92 | Star-like, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1"/day toward 287 deg. Session K: no firm match (weak: GCT0463). **MIT found TESS TNO-3 on this CCD (38.6 au), and this path fits 36.2 au, so it is probably that object**; the paper gives no position |
-| S32 1-1 (part B) | fast | 678.6, 1219.7 | 2187.240 | 64.5470 -1.8774 | -17.76, 2.89 | 18.0 | 4.2 | 10.5 | 22.4 | 0.86 | **Star-like, steady growth, all parts positive.** Best distance 4.2 au from TESS, so about where the Trojans of Jupiter are. JPL lists 13 or more asteroids within 0.4 deg, none seen with a like motion. For session K |
+| S32 1-1 (part B) | fast | 678.6, 1219.7 | 2187.240 | 64.5470 -1.8774 | -17.76, 2.89 | 18.0 | 4.2 | 10.5 | 22.4 | 0.86 | **Star-like, steady growth, all parts positive.** Best distance 4.2 au from TESS, so about where the Trojans of Jupiter are. JPL lists 13 or more asteroids within 0.4 deg, none seen with a like motion. Session K (17:15 UTC): nothing known. Crossing asteroids give no more than a tenth of its height. Open |
 | S34 1-4 | slow | 1145.5, 1993.6 | 2241.444 | 118.3475 3.3039 | 3.56, 0.20 | 3.6 | 42.8 | 10.0 | 22.5 | 0.69 | **Fits one orbit with S7 1-4 slow (336, 1813)** z 11.3 (session P: r 42.4, a 43.6, e 0.03, i 26.0), in the box written before loading. **Very probably TESS TNO-8** of Han et al. 2026 (a 43.9, e 0.10, i 25.9, r 42.2), so already published |
 | S9 1-1 | fast | 313.4, 692.8 | 1556.047 | 152.5241 -16.2913 | -7.93, -1.90 | 8.2 | 22.1 | 9.9 | 22.6 | 0.90 | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path |
 | S32 1-1 (part B) | fast | 833.4, 1267.9 | 2187.240 | 65.3780 -1.4977 | -11.50, 1.88 | 11.7 | 12.8 | 9.1 | 21.4 | 0.87 | Drop: smeared, gains when something bright crosses |
 | S32 1-1 (part B) | fast | 1962.3, 209.2 | 2187.240 | 72.6660 -6.6373 | -13.68, 0.87 | 13.7 | 13.5 | 9.0 | 20.4 | 0.87 | Drop: smeared, gains in two short bursts |
-| S32 1-1 (part B) | slow | 645.9, 515.0 | 2187.251 | 64.9593 -5.8233 | -2.84, 0.14 | 2.8 | 52.3 | 8.9 | 22.9 | 0.84 | Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false** |
-| S5 1-1 | slow | 697.3, 1203.0 | 1450.994 | 59.8223 -2.9527 | -4.80, 0.19 | 4.8 | 31.0 | 8.8 | 22.7 | 0.94 | **Linked with S32 1-1 slow (696, 1275), z 8.7, in the box written before that field was loaded** (below). Star-like, all eight segments positive and even. No firm known object (session K, 16:29 UTC) |
-| S32 1-1 (part B) | slow | 696.3, 1275.2 | 2187.251 | 64.5996 -1.5515 | -4.85, 0.23 | 4.9 | 28.9 | 8.7 | 22.6 | 0.88 | **Second sector of S5 1-1 (697, 1203), z 8.8.** One orbit fits both: chi2 2.0 for 3, r 29.8 au, i 22.5 deg (below) |
+| S32 1-1 (part B) | slow | 645.9, 515.0 | 2187.251 | 64.9593 -5.8233 | -2.84, 0.14 | 2.8 | 52.3 | 8.9 | 22.9 | 0.84 | **NSC0499, a reported object** at its own place (1.1 px, session K) |
+| S5 1-1 | slow | 697.3, 1203.0 | 1450.994 | 59.8223 -2.9527 | -4.80, 0.19 | 4.8 | 31.0 | 8.8 | 22.7 | 0.94 | **Very probably GCT0028, reported by G. Cerati** (named first by worker E). Found again in S32 1-1 (696, 1275) in a box written before loading |
+| S32 1-1 (part B) | slow | 696.3, 1275.2 | 2187.251 | 64.5996 -1.5515 | -4.85, 0.23 | 4.9 | 28.9 | 8.7 | 22.6 | 0.88 | **Very probably GCT0028, reported by G. Cerati.** Same object as S5 1-1 (697, 1203); the reported orbit passes 15" from it (`tools/n/gct28.py`) |
 | S47 1-4 | fast | 1282.7, 1127.3 | 2593.379 | 126.7345 31.7540 | -16.67, -0.54 | 16.7 | 5.6 | 8.6 | 22.4 | 0.95 | Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K |
 | S43 4-2 | slow | 425.3, 67.1 | 2486.545 | 75.5490 20.6421 | 0.98, -0.67 | 1.2 | 20.3 | 8.5 | 22.6 | 0.86 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S34 1-4 | slow | 1666.9, 1962.4 | 2241.444 | 115.5119 4.1602 | 3.42, 0.24 | 3.4 | 54.4 | 8.2 | 22.6 | 0.82 | **Possible link with S7 1-4 slow (784, 1742)** z 8.4 (session P: r 45.4 +- 0.3, a 47.0, e 0.05, i 30.9; c1 0.027), in the box written before loading. No firm known object (session K). RA 115.5119, Dec +4.1602 |
-| S5 1-1 | slow | 415.7, 979.7 | 1450.994 | 58.4912 -4.4325 | -4.05, 0.01 | 4.0 | 36.1 | 8.1 | 22.7 | 0.90 | Star-like, all eight segments positive, growth steady. No firm known object (session K, 16:29 UTC). S32 1-1 holds only 25% of its orbits and shows no fitting peak: open |
-| S32 1-1 (part B) | slow | 559.6, 330.4 | 2187.251 | 64.6400 -6.8738 | -4.00, 0.18 | 4.0 | 40.2 | 8.0 | 22.9 | 0.91 | Star-like. S5 1-1 holds all its orbits and has only a peak of z 6.4 in the box, just under the limit: does not count, **open** |
+| S5 1-1 | slow | 415.7, 979.7 | 1450.994 | 58.4912 -4.4325 | -4.05, 0.01 | 4.0 | 36.1 | 8.1 | 22.7 | 0.90 | Star-like. Probably GCT0264, a reported object (worker E, 0.6 px; session K calls it weak) |
+| S32 1-1 (part B) | slow | 559.6, 330.4 | 2187.251 | 64.6400 -6.8738 | -4.00, 0.18 | 4.0 | 40.2 | 8.0 | 22.9 | 0.91 | **NSC0685, a reported object** at its own place (1.4 px, session K) |
 | S43 4-3 | slow | 37.7, 468.4 | 2486.544 | 97.4592 12.1300 | 0.78, -0.49 | 0.9 | 23.2 | 7.9 | 21.7 | 0.78 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 1026.2, 1937.3 | 2486.544 | 89.0671 17.6924 | -1.35, -0.46 | 1.4 | 22.9 | 7.9 | 22.7 | 0.74 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S8 1-2 | fast | 442.9, 536.8 | 1529.709 | 142.0785 -13.6554 | -14.63, 2.28 | 14.8 | 10.2 | 7.8 | 22.4 | 0.89 | Uneven: the first four parts hold broad light beside the track. Weak. For session K |
@@ -96,7 +94,7 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S37 1-2 | fast | 1393.3, 1916.7 | 2319.939 | 204.6534 -30.5044 | -17.01, -1.92 | 17.1 | 4.1 | 7.6 | 22.8 | 0.96 | Weak: growth in steps, two single bins of S/N 9 and 7 |
 | S8 1-2 | fast | 1052.4, 70.1 | 1529.709 | 144.5754 -17.1540 | -11.33, 3.91 | 12.0 | 11.9 | 7.6 | 22.7 | 0.92 | Star-like but weak, growth in both orbits. Session P (16:09 UTC): **possible link** with S35 1-3 fast (1513, 1605) z 6.6 (r 15.0, a 32.6, e 0.58, i 74.9; c1 0.021). Not settled |
 | S34 1-4 | fast | 667.0, 423.2 | 2241.414 | 123.2460 11.4341 | 14.40, 3.64 | 14.9 | 13.6 | 7.5 | 22.0 | 0.86 | Probable artefact: broad smear along the motion, uneven growth |
-| S32 1-1 (part B) | slow | 1135.7, 1290.5 | 2187.251 | 67.0777 -1.1556 | -5.54, -0.80 | 5.6 | 23.2 | 7.5 | 22.8 | 0.90 | Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false** |
+| S32 1-1 (part B) | slow | 1135.7, 1290.5 | 2187.251 | 67.0777 -1.1556 | -5.54, -0.80 | 5.6 | 23.2 | 7.5 | 22.8 | 0.90 | Star-like, at the threshold. No match in session K's lists; S5 1-1 holds 87% of its orbits and shows nothing: unexplained |
 | S9 1-1 | fast | 932.3, 1085.5 | 1556.047 | 156.7049 -15.9052 | -16.98, -1.22 | 17.0 | 4.7 | 7.5 | 22.8 | 0.94 | An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance |
 | S43 4-3 | slow | 1013.8, 713.2 | 2486.544 | 96.4544 17.5263 | -1.49, -0.31 | 1.5 | 18.0 | 7.5 | 22.7 | 0.83 | Probably chance: crowded field, 5 forward against 6 reversed |
 
@@ -193,14 +191,14 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 
 ## Claimed but not finished
 
-S62 2-4.
+S62 2-4, S89 2-1.
 
 ## Problems
 
 - **S43 4-2, S43 4-3 and S45 4-2: fast range not searched.** Far from opposition the fast grid has up to 270,000 tracks per tile, ten times the normal number, and the search did not fit in 16 GB. Only the slow range ran (an option of the pipeline).
 - **S43 4-2 and S43 4-3 say little in the slow range too.** They give as many peaks backward as forward, or more. In S43 4-2 none of 27 listed objects brighter than V 22 reached z 7.5. The peaks they were meant to test could be missed there. The one from S6 1-4 (960, 1072) was settled elsewhere: worker D has it in Sector 46 (z 11.4) and the lead confirmed it from the ground.
-- My driver leaves out fields of Sectors 56 and later that the linker names. The pipeline's own list of known objects ends at Sector 55, and one such field takes about 45 minutes here.
-
+- **Sectors after 55.** The frozen code computes the paths of known objects only to Sector 55, so S62 2-4 stopped once after loading. I left the code as it is and made the missing files with the lead's later version of the same tool (`tools/n/states_late.py`). My driver left out all fields of Sectors 56 and later that the linker names, because one takes 45 minutes or more.
+- **Weak slow peaks are lost.** The frozen search refines only grid peaks above 6.0. The owner's review found that with a floor of 5.0 it finds 42 instead of 33 of 46 planted slow objects of true S/N 6.5 to 7.5 (`ADVICE.md`, 17:25 UTC; branch `methods`). I was told not to change the pipeline, so all my slow counts have the floor of 6.0, and an empty slow box between z 6.5 and 7.5 says less than it seems.
 - **The reversed count is not a fair measure of chance in the fast range.** The review session found that crossing asteroids lift forward tracks at 14 px/day and more, but not reversed ones (`ALERT-FABLE.md` on `fable-review`). Its rate from shuffled images is about 1.2 false forward peaks per field at z 7.5 or more. So the surplus of forward over reversed peaks above must not be read as real objects, and no fast peak under about z 9 is called strong here. In the slow range the reversed count is fair as far as that session tested.
 
 ## Asteroids that cross the fast peaks
@@ -210,7 +208,8 @@ S62 2-4.
 ## Not checked
 
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
-- No independent stack, no orbit fit and no ground image was made by me for any peak. Links between sectors are quoted from session P and the lead.
+- No independent stack was made and no ground image was looked at by me for any peak. The joint orbit of my link was fitted with session P's code, not with a second one. The other links are quoted from session P and the lead.
+- For the link: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that; `safeguards` gives 0.03 to 0.04 for two real objects); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
 - The 50% limits are scaled from one field of the lead. I made no blind test in my own fields.
 - Speeds under 1 and over 18 pixels per day; objects that were not on the CCD at the middle of the sector; objects closer than 4.5 au to TESS. Orbits that go backward around the Sun are not in the grid: beyond about 13 au most are caught by a forward path, nearer ones are not searched. Very bright stars leave holes that I did not map.
 - Peaks between z 6.5 and 7.5 are listed in the result files. I looked at none of them one by one, except those in a box of the linker.
