@@ -1,9 +1,11 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 17:56 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 17:58 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 | Field | Floor | Forward over 6.5 / 7 / 7.5 | Reversed over 6.5 / 7 / 7.5 | Known objects over 6.5 |
 |---|---|---|---|---|
+| S19 1-4 | 6.0 | 6 / 5 / 5 | 3 / 0 / 0 | 4 |
+| S19 1-4 | 5.0 | 7 / 5 / 5 | 3 / 0 / 0 | 4 |
 | S20 1-1 | 6.0 | 10 / 5 / 3 | 5 / 0 / 0 | 1 |
 | S20 1-1 | 5.0 | 10 / 5 / 3 | 6 / 0 / 0 | 1 |
 | S59 1-4, rows 1536 to 1792 | 6.0 | 2 / 1 / 1 | 1 / 0 / 0 | 1 |
@@ -13,6 +15,8 @@ Interim state of 17:56 UTC, 24 December 2026. Work goes on; rules and predicted 
 
 | Field | Object or first peak | Predicted place (share of orbits) | Blind, floor 5.0 | Planted objects found over 6.5, floor 5.0 and 6.0 | Forced: fixed (base) |
 |---|---|---|---|---|---|
+| S19 1-4 | 2003 UP292 | 70, 843 | nothing | - | - |
+| S19 1-4 | A3 | 72, 1900 | (71.9, 1900.3) z 9.84 | - | 10.36 (10.19); planted ? (?); highest of 300 copies 3.05 |
 | S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | 64 and 64 of 64, median z 13.0 at V 21.6 | - |
 | S20 1-1 | A13 | 1120, 1824 | (1120.4, 1823.7) z 7.30 | 58 and 56 of 64, median z 8.0 at V 22.2 | 7.3 (7.41); planted ? (?); highest of 300 copies 2.91 |
 | S59 1-4, rows 1536 to 1792 | A3 | 1203, 1565 | (1203.1, 1565.2) z 6.22 | 59 and 59 of 63, median z 11.9 at V 21.2 | 8.82 (7.48); planted ? (?); highest of 40 copies 3.61 |

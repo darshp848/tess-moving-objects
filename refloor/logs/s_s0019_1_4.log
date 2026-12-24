@@ -1,0 +1,22 @@
+7s search slow tiles 4/64 top {1: 16.1, -1: 6.2}
+12s search slow tiles 8/64 top {1: 5.6, -1: 5.9}
+14s search slow tiles 12/64 top {1: 6.4, -1: 5.6}
+17s search slow tiles 16/64 top {1: 0, -1: 5.7}
+19s search slow tiles 20/64 top {1: 5.9, -1: 5.7}
+23s search slow tiles 24/64 top {1: 6.3, -1: 5.5}
+26s search slow tiles 28/64 top {1: 0, -1: 6.4}
+28s search slow tiles 32/64 top {1: 0, -1: 5.6}
+33s search slow tiles 36/64 top {1: 6.3, -1: 6.5}
+36s search slow tiles 40/64 top {1: 6.2, -1: 6.9}
+40s search slow tiles 44/64 top {1: 6.0, -1: 6.6}
+43s search slow tiles 48/64 top {1: 0, -1: 5.7}
+48s search slow tiles 52/64 top {1: 6.3, -1: 6.3}
+51s search slow tiles 56/64 top {1: 8.5, -1: 6.2}
+57s search slow tiles 60/64 top {1: 6.1, -1: 6.1}
+60s search slow tiles 64/64 top {1: 5.9, -1: 6.0}
+s0019_1_4 real 198 s {'6.0': {'fwd': {'6.5': 6, '7': 5, '7.5': 5, '8': 5}, 'rev': {'6.5': 3, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 7, '7': 5, '7.5': 5, '8': 5}, 'rev': {'6.5': 3, '7': 0, '7.5': 0, '8': 0}}}
+  BOX 2003 UP292 {'6.0': [], '5.0': []}
+  BOX A3 {'6.0': [{'x': 71.94, 'y': 1900.31, 'vx': -4.08, 'vy': -0.08, 'delta': 31.84, 'z': 9.84, 'z0': 10.05, 'good': True, 'known': []}], '5.0': [{'x': 71.94, 'y': 1900.31, 'vx': -4.08, 'vy': -0.08, 'delta': 31.84, 'z': 9.84, 'z0': 10.05, 'good': True, 'known': []}]}
+  PLACE {'dir': 'place', 'who': 'A3', 'x': 72.0, 'y': 1900.1, 'base': 10.19, 'fixed': 10.36, 'raw_base': 10.41, 'raw_fixed': 11.51, 'controls': 300, 'unit_base': 1.016, 'unit_fixed': 1.099, 'sens': 20.63, 'sens_copies': 19.55, 'flux': 0.5024, 'flux_err': 0.0485, 'best_control_fixed': 3.05}
+  rescored 1 tracks 5 s
+FINISHED s0019_1_4 204 s 17:58:09
