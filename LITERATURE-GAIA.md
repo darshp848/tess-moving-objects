@@ -53,3 +53,25 @@ DR4 documentation [25.5.5](https://gea.esac.esa.int/archive/documentation/GDR4/G
 - Waikar's near-Earth controls: 13,922 of 13,985 "judged" transits; no magnitudes.
 - West-Roberts: half depth G 20.45.
 - We found no published curve against G for moving objects.
+
+## Second check, 24 December 2026, 16:01 UTC
+
+**Searched 15:57 to 16:01 UTC:** Zenodo, arXiv (340 astro-ph.EP titles, December), alphaXiv, web, skydex front page data (2,355 entries), GitHub repository search, MPC lists and MPECs 2026-X01 to X267, Y01 to Y119.
+
+**At 5 to 30 au:** we found no search of the on-board log aimed at this range. Waikar's distance range is still not public.
+
+**Missed this morning:**
+- Waikar, [Zenodo 25177110](https://zenodo.org/records/25177110): 2026 LO4 and 2025 LP, from known orbits, not blind.
+- Li, [Zenodo 25460253](https://zenodo.org/records/25460253): possible companion of the known Centaur 2014 NW65, from published epoch astrometry; not a search for new objects (summary read).
+
+Waikar 25074023 still has one version. Gao's repository has one fork; its page shows no Centaur result.
+
+**MPC (lists of 24.53 December):** no Centaur or distant object has Gaia (code 258) as discovery site. No MPEC checked mentions Gaia or has code 258 observations. No listed orbit matches Waikar's object (a 42.0 au, i 41.6 deg).
+
+**Not checked:** full texts, GitHub code, ADS.
+
+**Citations**
+- Gaia DR4: Gaia Collaboration 2016 (mission) and 2026 (arXiv:2612.06191), doi:10.57780/esa-da4c46f; [required ESA/DPAC text](https://gea.esac.esa.int/archive/documentation/GDR4/Miscellaneous/sec_credit_and_citation_instructions/).
+- DR4 solar system objects: arXiv:2612.04628.
+- Gaia FPR: Gaia Collaboration, David et al. 2023, A&A 680, A37, doi:10.1051/0004-6361/202347270; same ESA/DPAC text.
+- Horizons/SBDB: "NASA/JPL Solar System Dynamics. Data retrieved on (date). (Page title). https://ssd.jpl.nasa.gov"; for Horizons, papers also cite Giorgini 2015, IAU General Assembly 29, 2256293.
