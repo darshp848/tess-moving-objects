@@ -1,0 +1,62 @@
+{
+ "a13 all": {
+  "nights": 13,
+  "share": 0.9295274946297033,
+  "sn_centre": 11.708244822210348,
+  "sn_peak": 11.8695140370796,
+  "peak_east": 0.0,
+  "peak_north": -0.25,
+  "half_width_E": 0.125,
+  "half_width_N": 0.0,
+  "highest_beyond_6arcsec": 2.81463962943276,
+  "lowest": -4.071401939709028
+ },
+ "a13 without 2022-01-21": {
+  "nights": 12,
+  "share": 0.8578566804899245,
+  "sn_centre": 10.494172105346275,
+  "sn_peak": 10.694901721463877,
+  "peak_east": 0.0,
+  "peak_north": -0.25,
+  "half_width_E": 0.125,
+  "half_width_N": 0.0,
+  "highest_beyond_6arcsec": 3.4055736244630714,
+  "lowest": -3.9049093656285923
+ },
+ "a5 all": {
+  "nights": 13,
+  "share": 0.9364875924305938,
+  "sn_centre": 13.047292603932659,
+  "sn_peak": 13.075743402991668,
+  "peak_east": -0.25,
+  "peak_north": 0.0,
+  "half_width_E": 0.125,
+  "half_width_N": 0.0,
+  "highest_beyond_6arcsec": 3.131001933797027,
+  "lowest": -3.9061831745203874
+ },
+ "a5 start orbit": {
+  "nights": 4,
+  "share": 0.9267703734921109,
+  "sn_centre": 8.925607441772264,
+  "sn_peak": 9.085737989445944,
+  "peak_east": -0.25,
+  "peak_north": 0.25,
+  "half_width_E": 0.0,
+  "half_width_N": 0.125,
+  "highest_beyond_6arcsec": 3.0124279374957594,
+  "lowest": -3.376476226044629
+ },
+ "a5 DECam orbit": {
+  "nights": 9,
+  "share": 0.9453805030761956,
+  "sn_centre": 9.517465500243436,
+  "sn_peak": 9.517465500243436,
+  "peak_east": 0.0,
+  "peak_north": 0.0,
+  "half_width_E": 0.0,
+  "half_width_N": 0.0,
+  "highest_beyond_6arcsec": 4.590811822116555,
+  "lowest": -3.211275193238203
+ }
+}
