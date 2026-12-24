@@ -13,16 +13,16 @@ def cloud(ts, n=400, seed=2):
 
 
 def rows(D, P, skip=()):
-    S = [int(s) for s in known.mids() if s < 200]; ahead.headers(S, (1, 2, 3, 4), (1,)); T = {s: (ahead.H[s, 1, 1]['t0'] + ahead.H[s, 1, 1]['t1']) / 2 + 2457000 for s in S if ahead.H.get((s, 1, 1))}; ss = [s for s in sorted(T) if T[s] + 1 < ephem._te[-1, 0] and s not in skip]; ahead.headers(ss); ts = np.array([T[s] + d for s in ss for d in (-.25, .25)]); o = ephem.tess(ts); U = np.array([link.model(p, D.F, D.o0, D.t0, ts, o, link.PT[0], link.PP, link.MASS) for p in P]); out = []
+    S = [int(s) for s in known.mids() if s < 200]; ahead.headers(S, (1, 2, 3, 4), (1,)); T = {s: (ahead.H[s, 1, 1]['t0'] + ahead.H[s, 1, 1]['t1']) / 2 + 2457000 for s in S if ahead.H.get((s, 1, 1))}; ss = [s for s in sorted(T) if T[s] + 11 < ephem._te[-1, 0] and s not in skip]; ahead.headers(ss); ts = np.array([T[s] + d for s in ss for d in (-.25, .25, -10., 10.)]); o = ephem.tess(ts); U = np.array([link.model(p, D.F, D.o0, D.t0, ts, o, link.PT[0], link.PP, link.MASS) for p in P]); out = []
     for i, s in enumerate(ss):
-        a, b = U[:, 2 * i], U[:, 2 * i + 1]; m = a + b; m /= np.linalg.norm(m, axis=1)[:, None]
+        a, b, a2, b2 = [U[:, 4 * i + j] for j in range(4)]; m = a + b; m /= np.linalg.norm(m, axis=1)[:, None]
         for c in (1, 2, 3, 4):
             for k in (1, 2, 3, 4):
                 z = ahead.cen(s, c, k)
                 if z is None or (m @ z[1]).max() < np.cos(np.radians(9.5)): continue
                 x, y = known.sky2pix(z[0], *known.unit2sky(m.T)); on = (x > -100) & (x < 2147) & (y > -100) & (y < 2147); ins = (x > 0) & (x < 2047) & (y > 0) & (y < 2047)
                 if ins.mean() < .1: continue
-                xa, ya = known.sky2pix(z[0], *known.unit2sky(a.T)); xb, yb = known.sky2pix(z[0], *known.unit2sky(b.T)); v = 2 * np.hypot(xb - xa, yb - ya); out.append(dict(sector=s, cam=c, ccd=k, share=ins.mean(), x=np.median(x[on]), y=np.median(y[on]), xr=np.percentile(x[on], [2.5, 97.5]), yr=np.percentile(y[on], [2.5, 97.5]), v=np.median(v[on])))
+                xa, ya = known.sky2pix(z[0], *known.unit2sky(a2.T)); xb, yb = known.sky2pix(z[0], *known.unit2sky(b2.T)); v = np.hypot(xb - xa, yb - ya) / 20; out.append(dict(sector=s, cam=c, ccd=k, share=ins.mean(), x=np.median(x[on]), y=np.median(y[on]), xr=np.percentile(x[on], [2.5, 97.5]), yr=np.percentile(y[on], [2.5, 97.5]), v=np.median(v[on])))
     return out
 
 

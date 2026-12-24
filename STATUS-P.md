@@ -35,6 +35,13 @@ Worker J found N1 and N4 at the same time by a separate route, with the same orb
 
 **S64 2-4 for N3, claimed 16:32 UTC, before loading.** Place from the joint orbit: x 1755 to 1829, y 806 to 850 (95%), 10.7 px/day. Pass: forward peak of z >= 6.5 after cuts in the box widened by 30 px, speed within 0.5 px/day, and one orbit for all three sectors with probability over 0.001. Expected z: 8 to 9 if this camera is as deep as camera 1.
 
+**N3: third sector found (17:12 UTC).** S64 2-4 fast (`results/part-p/s0064_2_4.json`): (1791.1, 829.4), **z 13.9**, inside the box (x 1755 to 1829, y 806 to 850) and 4 px from its centre. One orbit fits S9, S36 and S64: chi-square 0.95 for 7 (probability 0.996), every place within 1.3 arcsec, every speed within 0.3 arcsec/day. r 15.8 au in 2019, a 20.69, e 0.350, i 45.91, q 13.45: a Centaur orbit.
+- **One part of the written rule failed, and the fault was mine.** I wrote 10.7 px/day; the peak moves 9.70. My tool gave the speed of the middle day, not the mean over the sector that the search measures. Corrected (`tools/p/third.py`), the same orbit gives 9.7. The orbit fit, which was also in the rule, uses the right speed and passes. The older boxes from `third.py` have the same small fault (up to 1 px/day for fast objects).
+- Chance: 129 forward peaks of z 6.5 or more on this CCD, but only two of z 7.5 or more. One of those in the box widened by 30 px (134 x 104 px): 0.007; with the speed and the orbit fit much less.
+- **N3 is a linked candidate in three sectors, 2019, 2021 and 2023, with z 8.5, 9.5 and 13.9.**
+
+**For ground work on N1 to N4 and A13 (S20 1-1):** `results/part-linker/orbits.json` (barycentric state, covariance, elements) and `results/part-linker/ephem_N1.csv` and so on (place every 10 days from 2018 to 2026 with the 1-sigma ellipse). They rest on TESS lines only. Errors near the TESS dates are 3 to 15 arcsec for N3 and N4; allow at least twice that. N3 is a southern object now (Dec -44 in January 2024, -53 in March 2025), so DECam; N1 and N4 are northern (Dec +36 to +51), so ZTF, Pan-STARRS, CFHT.
+
 ## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
 | Object | From | Place at mid-sector | px/day | Expected |
 |---|---|---|---|---|
