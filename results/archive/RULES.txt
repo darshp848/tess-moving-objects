@@ -189,3 +189,9 @@ PEAK 4 IN PAN-STARRS, first result (13:46:03 UTC): four one-night stacks pass wi
   Shifted places that pass: 1, 2, 4 and 5 of 50. The field is in the Milky Way and those are stars; a control without places that hold a catalogued star follows.
   One orbit: chi2 4.2 for 8 numbers; each night left out is predicted within 0.24". Refit: peak4_orbit2.json, 1 sigma 0.1" x 0.07" in 2010 to 2014.
   2010-10-31 r: the place is 1.4" from a star of r 19.0, no decision. SDSS 2005-12-06: the place falls 4 pixels off the edge of the camera column, no decision.
+
+ZTF NIGHTS OF THE S17 OBJECT, rule written 13:50:39 UTC before any of these stacks was made.
+  Orbit s17_orbit7.json (its fit uses no new ZTF image; ZTF enters through the 2019 arc only). Nights: from the IRSA list alone, every night with an expected S/N of 3.0 or more for r 21.95, g 22.85, i 21.6 (40 nights).
+  Stack: tools/archive/ztf1night.py, the same as for peak 4: difference images, each filtered with its own star shape, one night at a time. Ellipse 95% with 0.3" added. 400 shifted places a night.
+  Pass: S/N 5 or more, width within 40% of a star, and nothing at S/N 3.5 at the same fixed place in other nights of similar depth (stack of the difference images of up to 6 other nights, and no source within 1.5" in the deep Pan-STARRS stack catalogue).
+  The same fixed-place check applies to the two peak 4 nights that reach S/N 5 (2018-09-09 and 2022-11-23); it was not made yet.
