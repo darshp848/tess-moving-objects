@@ -40,3 +40,4 @@ PLACE c4d_190224_080229 z RA 179.18211 Dec -27.32824 1 sigma 1.12 x 0.44
 PLACE c4d_180505_025518 r RA 172.37707 Dec -24.51807 1 sigma 33.89 x 0.34
 PLACE c4d_190712_000349 z RA 177.24439 Dec -25.10332 1 sigma 4.44 x 1.25
 PLACE c4d_210725_233250 g RA 187.33004 Dec -28.06102 1 sigma 7.04 x 1.97
+Thu Dec 24 18:43:34 UTC 2026 24 Feb 2019 z: PASS. S/N 12 at RA 179.18168 Dec -27.32828, 1.6 W 0.3 S arcsec of the place (chi2 2.3), 0 of 50 shifted places, at most 2.3 there in six images of other nights.
