@@ -194,7 +194,7 @@ def main(D):
     rows, diffs = [], []
     of = OUT / 'outside.json'; outside = json.loads(of.read_text()) if of.exists() else dict(ident={}, horizons={})
     matched = {}
-    rp = OUT / 'reverse.json'; rev = json.loads(rp.read_text())['nearest'] if rp.exists() else {}
+    rp = OUT / 'reverse.json'; R_ = json.loads(rp.read_text()) if rp.exists() else {}; rev = R_.get('nearest', {}); han = R_.get('han', {})
     cp = OUT / 'control.json'; C = list(json.loads(cp.read_text()).values()) if cp.exists() else []
     nc = len(C); n_weak = sum(v['sure'] == 'weak' and v['cls'] != 'NEAR' for v in C); n_near = sum(v['sure'] == 'match' or v['cls'] == 'NEAR' for v in C)
     for f, m, h in todo:
@@ -253,6 +253,9 @@ def main(D):
                 v = rev[lab]
                 notes.append('reverse test (our ground orbit run to the last-observation day of 4,949 short-arc catalog objects): ' +
                              (f"nearest {v[0]['object']} at {v[0]['sep_arcmin']} arcmin, r {v[0]['r_cat']} against ours {v[0]['r_ours']}" if v else 'none within 1 deg'))
+                if lab in han:
+                    e_ = han[lab]; nh = e_['nearest_han']
+                    notes.append(f"Han 2026 elements (same frame and date): {'agrees with ' + ', '.join(e_['agrees']) if e_['agrees'] else 'no entry agrees'}; nearest {nh['name']}, tilt differs {nh['di_deg']} deg, a by {100 * nh['da_frac']:.0f}%")
         rows.append(dict(field=f, range=m, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), passed_cuts=int(bool(h.get('good'))),
                          best_match=name, distance_px='' if not best or best['d'] is None else round(best['d'], 1),
                          speed_diff_px_day='' if not best or best['dv'] is None else round(best['dv'], 2), how_sure=sure, basis=how, chance=chance,

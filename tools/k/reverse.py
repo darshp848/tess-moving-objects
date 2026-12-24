@@ -80,6 +80,24 @@ def main(D):
         except Exception as ex: print('SKIP', o[0], repr(ex)); continue
         ours.append((y - sunv(t), t)); names.append(o[0])
     mine = run(np.array([y for y, _ in ours]), np.array([t for _, t in ours]), targets)
+    # our orbits in the frame of Han et al. 2026: barycentric, ecliptic J2000, JD 2460000.5
+    import csv
+    han = list(csv.DictReader(open(ROOT / 'tools/k/han_elements.csv'))); t0 = 2460000.5; k0 = int(t0 - grid0)
+    st = run(np.array([y for y, _ in ours]), np.array([t for _, t in ours]), np.array([k0]))[0].astype(float)
+    mu = K2 * (1 + float(sum(gm)) / K2); eps = np.radians(84381.448 / 3600); R = np.array([[1, 0, 0], [0, np.cos(eps), np.sin(eps)], [0, -np.sin(eps), np.cos(eps)]])
+    elements = {}
+    for n, y in zip(names, st):
+        b = y + sunv(grid0 + k0); x, v = R @ b[:3], R @ b[3:]; r = np.linalg.norm(x); h = np.cross(x, v); ev = np.cross(v, h) / mu - x / r
+        a = 1 / (2 / r - v @ v / mu); e = np.linalg.norm(ev); i = np.degrees(np.arccos(h[2] / np.linalg.norm(h))); q = a * (1 - e)
+        near = []
+        for c in han:
+            di = abs(i - float(c['i'])); da = abs(a / float(c['a']) - 1); dq = abs(q - float(c['q'])) if c['q'] else None
+            near.append((di + 5 * da + (dq or 0) / 5, c['name'], round(di, 2), round(float(da), 3), None if dq is None else round(float(dq), 2)))
+        near.sort()
+        elements[n] = dict(a=round(float(a), 3), e=round(float(e), 4), i=round(float(i), 3), q=round(float(q), 2),
+                           nearest_han=dict(name=near[0][1], di_deg=near[0][2], da_frac=near[0][3], dq_au=near[0][4]),
+                           agrees=[c[1] for c in near if c[2] < .3 and c[3] < .05 and (c[4] is None or c[4] < 1)])
+        print('HAN', n, elements[n])
     out = {n: [] for n in names}
     for k, day in enumerate(targets):
         here = np.flatnonzero(np.round(tl - grid0).astype(int) == day); t = grid0 + day
@@ -92,7 +110,7 @@ def main(D):
                 out[n].append(dict(object=r[0], sep_arcmin=round(float(d[q]) * 60, 2), arc=r[9], last_obs=str(dt.date.fromordinal(int(r[2] - 1721425.0))),
                                    r_ours=round(float(m[j, 4]), 2), r_cat=round(float(c[q, 4]), 2), i_cat=float(r[5]), a_cat=float(r[8])))
     for n in out: out[n].sort(key=lambda v: v['sep_arcmin']); out[n] = out[n][:5]
-    res = dict(objects_compared=len(rows), made=str(dt.datetime.now(dt.timezone.utc))[:16] + ' UTC', nearest=out)
+    res = dict(han=elements, objects_compared=len(rows), made=str(dt.datetime.now(dt.timezone.utc))[:16] + ' UTC', nearest=out)
     (ROOT / 'results/known-desk/reverse.json').write_text(json.dumps(res, indent=1))
     print('compared', len(rows), 'short-arc objects')
     for n in names: print(n, '|', [(v['object'], v['sep_arcmin'], v['arc'], v['r_cat'], v['r_ours']) for v in out[n][:3]])
