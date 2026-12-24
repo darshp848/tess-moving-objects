@@ -903,6 +903,18 @@
   {
    "image": "CFHT MegaCam 1147815",
    "reason": "clause 5: {'edge_px': 4.4, 'needed_px': 10, 'masked_px_inside_1fwhm': 0}"
+  },
+  {
+   "image": "CFHT u, 17 and 21 December 2020",
+   "reason": "not measured again: the older notes give S/N 6.0 with a failed control and 3.9"
+  },
+  {
+   "image": "ZTF seasons 2018 to 2024",
+   "reason": "sums of 9 to 179 images"
+  },
+  {
+   "image": "Mt Lemmon nights",
+   "reason": "sums of images of a night"
   }
  ],
  "asteroids": [

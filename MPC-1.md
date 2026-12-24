@@ -8,7 +8,7 @@ Session mpc-1, branch `mpc-1`, 24 December 2026. Made by AI sessions (Claude); n
 | **A13** (TMOA13) | ready, with named doubts | 10 on 7 nights, 2015 to 2017 (Mayall, Bok, CFHT) | 0.046 arcsec | 0.052 arcsec | arc of two years only; a hint of a 13 s clock error in one Mayall image; no time test on 3 February 2017 |
 | **A14** (TMOA14), a Centaur | ready, with named doubts | 21 on 5 nights, December 2009 and December 2018 (CFHT, Bok) | 0.025 arcsec | 0.142 arcsec as first measured; 0.093 after a fault in the second code was mended | two groups of nights nine years apart; weak time test at CFHT |
 
-"rms" is the scatter around one orbit fitted to these positions alone, without TESS. No residual is over 3 sigma. For each object: `mpc/<object>.md` (read this first), `.json` (all numbers), one `.psv` draft per station. All seven drafts pass the MPC's official ADES file check offline; copies with a broken place or an empty time fail it, as they should. The check does not test whether the contents are right.
+"rms" is the scatter around one orbit fitted to these positions alone, without TESS. No residual is over 3 sigma. For each object: `mpc/<object>.md` (read this first), `.json` (all numbers), one `.psv` draft per station. All eight drafts pass the MPC's official ADES file check offline; copies with a broken place or an empty time fail it, as they should. The check does not test whether the contents are right.
 
 ## What was done
 - `mpc/RULES.md` was pushed at 21:04 UTC, before this session opened a pixel. It was written after reading the old notes, so it is not blind.

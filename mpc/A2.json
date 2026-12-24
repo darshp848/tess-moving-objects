@@ -1517,6 +1517,18 @@
     "note": "",
     "pass": false
    }
+  },
+  {
+   "image": "ZTF nights 2018 and 2019 (9), g r i",
+   "reason": "sums of 2 to 8 images of a night; no single image was claimed"
+  },
+  {
+   "image": "Mt Lemmon nights 2020 to 2025 (43; 6 alone over S/N 5)",
+   "reason": "sums of images of a night"
+  },
+  {
+   "image": "Pan-STARRS nightly sums (11 nights)",
+   "reason": "sums; the single images among them are reported instead"
   }
  ],
  "asteroids": [

@@ -15,7 +15,7 @@
 # comment
 ! line Archival SDSS imaging frames, DR17, 2009 to 2009.
 ! line One orbit fits these and the positions of the other stations (TMOA02).
-! line Times are mid-exposure. First seen in TESS images.
+! line Times are mid-exposure. The search started from TESS images.
 ! line Archival images: single positions of a night cannot be repeated.
 ! line Search, measurements and checks were done with AI tools (Claude); no astronomer has checked them.
 permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks

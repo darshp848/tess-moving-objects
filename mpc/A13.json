@@ -3,6 +3,7 @@
  "trkSub": "TMOA13",
  "verdict": "ready with named doubts",
  "status": "Prepared from archive images by AI sessions; no astronomer has checked it; nothing was sent to the MPC.",
+ "code_difference_notes": null,
  "orbit": {
   "epoch_jd_tdb": 2458855.5,
   "elements_heliocentric_ecliptic_J2000": {
@@ -593,6 +594,14 @@
   {
    "image": "90prime 74240061-CCD3-g",
    "reason": "fails clause 2, 4; a bright fixed star about 4 arcsec away (blend); 5-sigma depth g 23.03, found place 0.69 arcsec from the listed one: no trust in this peak; clause 2: {\"ok\": false, \"width_ratio\": 2.124, \"limits\": [0.53, 1.95], \"planted_95\": [0.53, 1.95]}; clause 4: {\"ok\": false, \"largest_flux_fraction\": 7.823, \"its_sn\": 46.18, \"note\": \"star shape removed, then forced fits at 0.8-1.5 FWHM; counted as a source from S/N 3.5; fraction under 0.1 not testable at this depth (3.5 sigma = 0.58 of the flux), see other nights\"}"
+  },
+  {
+   "image": "ZTF windows 2019 to 2022",
+   "reason": "sums of 13 to 254 images"
+  },
+  {
+   "image": "Mt Lemmon nights",
+   "reason": "sums of images of a night"
   }
  ],
  "asteroids": [

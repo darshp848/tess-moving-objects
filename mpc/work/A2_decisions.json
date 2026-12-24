@@ -1,4 +1,18 @@
 {
  "_verdict": "ready with named doubts",
- "_notes": "SDSS run 8116: the middle times of the two codes differ by 0.37 s, which moves the object by under 0.001 arcsec; cause not looked for."
+ "_notes": "SDSS run 8116: the middle times of the two codes differ by 0.37 s, which moves the object by under 0.001 arcsec; cause not looked for.",
+ "_groups": [
+  {
+   "image": "ZTF nights 2018 and 2019 (9), g r i",
+   "reason": "sums of 2 to 8 images of a night; no single image was claimed"
+  },
+  {
+   "image": "Mt Lemmon nights 2020 to 2025 (43; 6 alone over S/N 5)",
+   "reason": "sums of images of a night"
+  },
+  {
+   "image": "Pan-STARRS nightly sums (11 nights)",
+   "reason": "sums; the single images among them are reported instead"
+  }
+ ]
 }

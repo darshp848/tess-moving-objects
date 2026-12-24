@@ -1,1 +1,13 @@
-{"_verdict":"ready with named doubts"}
+{
+ "_verdict": "ready with named doubts",
+ "_groups": [
+  {
+   "image": "ZTF windows 2019 to 2022",
+   "reason": "sums of 13 to 254 images"
+  },
+  {
+   "image": "Mt Lemmon nights",
+   "reason": "sums of images of a night"
+  }
+ ]
+}
