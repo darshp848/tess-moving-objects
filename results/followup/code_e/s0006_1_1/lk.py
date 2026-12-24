@@ -1,0 +1,5 @@
+import sys,json,numpy as np; sys.path.insert(0,'/root/work/fu6c/tools/c'); import link,ephem
+from astropy.time import Time
+def line(t,s,sg):
+    tb=np.array(t['btjd'])+2457000; u=link.unit(np.array(t['ra']),np.array(t['dec'])); n=u[4]; ts=tb-(ephem.tess(tb)@n)/link.C; f=link.frame_at(t['ra'][4],t['dec'][4]); y=link.plane(u,f); g=np.linspace(ts[0],ts[-1],link.NLINE); yg=np.stack([np.interp(g,ts,y[:,i]) for i in(0,1)],1); k=np.polyfit(g-g.mean(),yg,1); w=f[2]+k[1]@f[:2]; w/=np.linalg.norm(w); return dict(id=str(s),sector=s,line=dict(start=ts[0],stop=ts[-1],ra=float(np.degrees(np.arctan2(w[1],w[0]))%360),dec=float(np.degrees(np.arcsin(w[2]))),rate_ra=float(k[0][0]*link.AS),rate_dec=float(k[0][1]*link.AS),sigma_pos=sg[0],sigma_rate=sg[1]))
+a=min(json.load(open('/home/user/tess-moving-objects/results/part-c/s0006_1_1_known.json'))['fwd'],key=lambda h:abs(h['x']-661.3))['track']; A=line(a,6,(4.,.5)); B=line(json.load(open(sys.argv[1])),33,(5.,.8)); print(A['line'],B['line']); r=link.fit([A,B]); print(link.verdict(r),None if r is None else {k:r[k] for k in('chi2','dof','prob','r','a','e','i')})
