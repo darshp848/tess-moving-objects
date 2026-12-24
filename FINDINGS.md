@@ -1,10 +1,10 @@
 # Findings and how uncertain they are
 
-State of 24 December 2026, 20:50 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
+State of 24 December 2026, 21:19 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots.
 
-**What none of this is.** None of these objects has an official number or name from the Minor Planet Center, as far as we know. Eleven positions of A1 were sent to it on 24 December 2026 at 15:36 UTC, with a request for review; there was no answer yet when this was written. Nothing else was sent. "No match" means only: not in the lists we read on 24 December 2026. **Any of these objects may already be known to others.**
+**What none of this is.** None of these objects has an official number or name from the Minor Planet Center, as far as we know. Eleven positions of A1 were sent to it on 24 December 2026 at 15:36 UTC, with a request for review; there was no answer yet when this was written. At 21:17 UTC the same day A1 was also published as a candidate on [SkyDex](https://skydex.org/tmo0003-tess-decam-tno-candidate), an open public list; its automatic checks passed, but no person has reviewed it there. Position reports for up to nine more objects (`tasks/mpc-report.md`) are being prepared; none has been sent. "No match" means only: not in the lists we read on 24 December 2026. **Any of these objects may already be known to others.**
 
 ## Words used here
 - **S/N** (signal over noise): how far the light stands above the noise. 5 is the least we count in one image; our limit for a TESS signal is 7.5.
