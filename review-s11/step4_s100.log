@@ -7,3 +7,62 @@ chance boxes 80 max so far 4.306912036707804 median 2.8239373999611006 448s
 chance boxes 120 max so far 4.306912036707804 median 2.8191123394300877 542s
 chance boxes 160 max so far 4.334485825685741 median 2.8239373999611006 645s
 chance boxes 200 max so far 4.334485825685741 median 2.8118375087707994 756s
+injection 0.3 z in box 7.14 pos err 0.06 z on true track 7.09
+injection 0.3 z in box 7.09 pos err 0.19 z on true track 7.22
+injection 0.3 z in box 7.93 pos err 0.04 z on true track 7.81
+injection 0.3 z in box 7.53 pos err 0.38 z on true track 7.55
+injection 0.3 z in box 7.37 pos err 0.17 z on true track 7.35
+injection 0.3 z in box 7.43 pos err 0.36 z on true track 7.54
+injection 0.3 z in box 7.22 pos err 0.07 z on true track 7.23
+injection 0.3 z in box 7.42 pos err 0.19 z on true track 7.37
+injection 0.3 z in box 7.04 pos err 0.08 z on true track 6.98
+injection 0.3 z in box 6.3 pos err 0.22 z on true track 6.19
+injection 0.2 z in box 5.4 pos err 0.13 z on true track 5.39
+injection 0.2 z in box 3.83 pos err 0.06 z on true track 3.77
+injection 0.2 z in box 4.67 pos err 0.57 z on true track 4.96
+injection 0.2 z in box 3.19 pos err 0.81 z on true track 2.67
+injection 0.2 z in box 4.18 pos err 0.05 z on true track 4.18
+injection 0.2 z in box 4.79 pos err 22.64 z on true track 4.71
+injection 0.2 z in box 4.26 pos err 0.16 z on true track 4.44
+injection 0.2 z in box 6.97 pos err 0.24 z on true track 6.91
+injection 0.2 z in box 2.67 pos err 25.45 z on true track 2.3
+injection 0.2 z in box 3.93 pos err 0.16 z on true track 3.89
+{
+ "sector": 100,
+ "cam": 1,
+ "ccd": 2,
+ "bins": 622,
+ "pred_mid": [
+  1071.2466175041193,
+  209.03089913870463
+ ],
+ "delta": 21.94183243279799,
+ "r": 22.646080622568327,
+ "vel": [
+  -7.408213982590271,
+  5.209861455190004
+ ],
+ "spread": 1.4516469580642852,
+ "z_box": 3.9244895627271075,
+ "best_track": 1439,
+ "best_shift": [
+  2.25,
+  2.25
+ ],
+ "x_mid_found": 1068.3566320958396,
+ "y_mid_found": 214.9525147067411,
+ "offset_from_best_orbit_px": [
+  -2.889985408279699,
+  5.921615568036486
+ ],
+ "flux": 0.15360149744146767,
+ "flux_err": 0.03913922944280447,
+ "chance_share": 0.025,
+ "chance_max": 4.334485825685741,
+ "chance_median": 2.8118375087707994,
+ "chance_p99": 4.180892308277654,
+ "found_030": 10,
+ "found_020": 2,
+ "z_true_030": 7.23339785342426,
+ "z_true_020": 4.322907956617451
+}
