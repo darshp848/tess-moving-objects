@@ -1,7 +1,9 @@
 # STATUS, survey worker H
-15:06 UTC, 24 Dec 2026.
+15:07 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
+
+**For the lead: peaks that rest on almost no data pass the cuts, in both directions.** All four reversed peaks of z 9 or more in the whole survey so far use under 10% of the usual weight. So do 13 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
 
 **Check on S19 1-2 (finished 12:57 UTC): identical to the lead's file.** All counts, both depths and every peak of z 7 or more agree to the printed digits, in both speed ranges. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at x 848, y 803 z 9.1. No reversed peak at 7.5.
 
@@ -19,9 +21,12 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0022_1_1 | 84:62 / 9:10 / 1:1 | 30 33 37 40 43 | 4:1 / 2:0 / 1:0 | 15 22 30 38 44 | 15 |
 | s0002_1_2 | 117:55 / 15:10 / 2:2 | 37 41 46 50 54 | 9:7 / 4:1 / 4:0 | 18 26 35 44 51 | 14 |
 | s0021_1_2 | 68:56 / 8:5 / 0:0 | 37 39 43 45 48 | 3:0 / 1:0 / 1:0 | 18 31 36 42 45 | 15 |
+| s0010_1_1 | - | - | - | - | 0 |
 
 Total 6 to 18 px/day, 7 fields, forward:reversed: 398:228 at 6.5, 54:29 at 7, 8:4 at 7.5, 4:1 at 8.  
 Total 1 to 6 px/day, 7 fields, forward:reversed: 41:10 at 6.5, 27:1 at 7, 22:0 at 7.5, 19:0 at 8.  
+
+Claimed, not finished: s0010_1_1.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
