@@ -19,5 +19,7 @@
  "0033_1_1 fast fwd 1708 1490": "Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27)",
  "0033_1_1 fast fwd 490 601": "Small point source close to the threshold, uneven growth",
  "0069_1_1 slow fwd 1720 1411": "Small point source, both orbits. Third sector of MIT Candidate-5, very probably 2025 VS38",
- "0069_1_1 slow fwd 1930 1679": "Small point source with a dark row beside it. TESS TNO-11"
+ "0069_1_1 slow fwd 1930 1679": "Small point source with a dark row beside it. TESS TNO-11",
+ "0031_1_2 fast fwd 400 1802": "First part of the sector shows a streak across the stamp (a passing object); the rest is weak. At the threshold, probably chance",
+ "0031_1_2 slow fwd 1091 2037": "Near the CCD edge (y 2037), broad streaks in the second half: residue"
 }

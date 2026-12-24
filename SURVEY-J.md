@@ -86,7 +86,7 @@ Limits in the table are scaled from the 400 injections of S22 1-4 by each field'
 | 0039_1_2 | slow | fwd | 2039.1 | 579.6 | 2375.78 | -1.92 | 0.24 | 81.5 | 8.6 | 22.1 | 0.85 | - | none (JPL sb_ident: nothing within 0.06 deg box) | At the CCD edge (x 2039), on the CCD for half of the sector, on a bright column streak: residue |
 | 0031_1_2 | fast | fwd | 399.5 | 1802.5 | 2157.24 | -17.01 | -5.95 | 10.8 | 7.5 | 22.8 | 0.84 | - | none |  |
 | 0031_1_2 | fast | rev | 277.8 | 745.7 | 2157.24 | 17.10 | -5.45 | 7.0 | 7.6 | 23.0 | 0.80 | - | - |  |
-| 0031_1_2 | slow | fwd | 1091.3 | 2037.1 | 2157.27 | -2.49 | 0.18 | 77.4 | 7.6 | 22.7 | 0.82 | - | none |  |
+| 0031_1_2 | slow | fwd | 1091.3 | 2037.1 | 2157.27 | -2.49 | 0.18 | 77.4 | 7.6 | 22.7 | 0.82 | - | none | Near the CCD edge (y 2037), broad streaks in the second half: residue |
 | 0031_1_2 | slow | rev | 82.0 | 765.8 | 2157.27 | 3.66 | 0.53 | 38.2 | 7.6 | 22.6 | 0.88 | - | - |  |
 | 0031_1_2 | slow | rev | 39.3 | 759.4 | 2157.27 | 5.83 | 1.25 | 22.6 | 8.8 | 22.2 | 0.85 | - | - |  |
 | 0047_1_2 | fast | rev | 959.5 | 351.2 | 2593.38 | -18.31 | -0.36 | 10.9 | 7.8 | 22.6 | 0.95 | - | - |  |
@@ -107,6 +107,7 @@ Limits in the table are scaled from the 400 injections of S22 1-4 by each field'
 - S39 1-1, slow range: three forward peaks over 7.5 and two reversed ones lie on or near pixel row 0. This is an edge effect that the cuts do not remove.
 - I changed the order twice, to reach fields that hold boxes of open peaks sooner. The boxes were written before the fields were loaded, except S47 1-1 and S60 1-1, which others had searched already: there I pushed the box before opening the list.
 
+- **S33 1-1 was searched by three sessions: count it once.** Session P had claimed it at 16:11 UTC. I took it at 16:31, because my runner did not read P's claims file. Worker E ran it again at 17:40. All counts and depths agree exactly in the three runs. S69 1-1, S47 1-2 and the part A fields are on no other claims list.
 - S69 1-1 ran with the lead's later `search/` files, because the known-object list of `0af6b87` ends at Sector 55. The search, cuts and report code is byte-identical; `clean.py` differs only in an option that was not used.
 - No field was started after 17:28 UTC. All fields of `FIELDS.csv` were claimed by then, and the second-epoch fields left would have ended after 18:45 or lie on the ecliptic.
 

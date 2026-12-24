@@ -72,7 +72,7 @@ Traceback (most recent call last):
     if n.startswith('s0') and n.endswith('.json') and n.count('_') == 2: a = n[1:-5].split('_'); s.add(tuple(map(int, a)))
                                                                                                        ~~~~~^^^^^^^^^^^^^
 ValueError: invalid literal for int() with base 10: 's0007'
-FETCH FAILED fatal: unable to access 'https://github.com/darshp848/tess-moving-objects/': The requested URL returned error: 403
+FETCH FAILED fatal: unable to access (repository): The requested URL returned error: 403
 
 Traceback (most recent call last):
   File "/home/user/tess-moving-objects/tools/j/run.py", line 47, in <module>
@@ -82,7 +82,7 @@ Traceback (most recent call last):
     if n.startswith('s0') and n.endswith('.json') and n.count('_') == 2: a = n[1:-5].split('_'); s.add(tuple(map(int, a)))
                                                                                                        ~~~~~^^^^^^^^^^^^^
 ValueError: invalid literal for int() with base 10: 's0007'
-FETCH FAILED fatal: unable to access 'https://github.com/darshp848/tess-moving-objects/': The requested URL returned error: 403
+FETCH FAILED fatal: unable to access (repository): The requested URL returned error: 403
 
 Traceback (most recent call last):
   File "/home/user/tess-moving-objects/tools/j/run.py", line 47, in <module>
@@ -10341,3 +10341,14 @@ ValueError: invalid literal for int() with base 10: 's0007'
 16:31 START s0033_1_1
 16:48 END s0033_1_1 exit 0 17.6 min
 16:49 START s0044_2_3
+17:15 fast range of s0044_2_3 stopped by hand; slow range only
+17:15 START s0044_2_3
+17:26 END s0044_2_3 exit 143
+17:26 START s0098_1_4
+17:27 s0098_1_4 stopped by hand: 24162 frames, too many for the time left
+17:28 START s0069_1_1
+17:45 END s0069_1_1 exit 1 17.8 min
+queue empty
+17:45 RUNNER PROBLEM
+17:46 START s0069_1_1
+17:58 END s0069_1_1 exit 0
