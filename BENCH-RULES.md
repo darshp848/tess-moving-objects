@@ -55,3 +55,13 @@ MIT and BSD code may be copied with notice and credit. GPL programs stay separat
 
 ## What this cannot show
 Two chips, a few dozen asteroids and a few dozen orbits are a small sample. "No difference shown" does not mean "equal".
+
+## Later changes
+- **24 December, 22:08 UTC, orbits, before any result on the known objects was read as a whole (a trial run of 4 arcs had been seen).**
+  1. find_orb chooses by itself which planets to include, and for distant objects it often left some or all out. Its state was then compared with programs that include all of them, which is a fault of our set-up. It now runs with all planets and the Moon (`PERTURBERS=7fe`, the setting its own file describes) and one last full fit (`-j`).
+  2. find_orb and layup sometimes find no first orbit on arcs with few nights, or drop most positions. That is counted. They then get a rough starting orbit, wrong by about 1% in distance and in each part of the speed, so that the fits themselves can be compared.
+  3. layup gives every position an error of 1 arcsec unless told otherwise. We use its option for supplied errors.
+  4. All solutions are carried to the left-out dates by one integrator, so that only the fits differ. This integrator is checked against JPL separately.
+  5. Our own second program (O2) runs on every third arc only, because it is slow.
+  6. In (b) JPL's orbit rests partly on the same positions, so its places at the left-out nights are not wholly independent. Dates in 2027 count in (b) only where JPL's own 3-sigma error is under 0.6 arcsec.
+  7. Fourteen objects met the rule. Not every object allows every arc: 69 arcs in all. Arc L is 4.5 to 6 years long, not 7, because most of these records end in 2018.
