@@ -4,13 +4,26 @@
 
 ## To correct now
 
-**Nothing found that makes a sentence of the final `REPORT.md` or `FINDINGS.md` wrong in a way that matters.** `FINDINGS.md` (19:25) took up all 15 points of C17. What is left:
+**C19. `FINDINGS.md`, A19** (row 13). "All nights within one year ... one session" is out of date. A second review (`survey-e: results/followup/review_e2.md`, d2) passed a sixth night, 1 February 2020 (S/N 26.4, rule and place pushed first), and `OBJECTS.md` does not have it either. Say "six nights, March 2018 to February 2020; two AI reviews".
+
+**C20. `FINDINGS.md` and `REPORT.md`, A32** (row 13). The page says "its follow-up test failed"; the report has it as a candidate. Later, `survey-e: results/followup/s0037_1216_995.md` (18:45) says "confirmed from the ground": DECam images of five nights, two TESS sectors, the 2018 and 2019 places pushed before the pixels; the July 2021 test failed. One session, no independent review, the images not measured by me. Say: "A32: one session now reports five ground nights and calls it confirmed; not reviewed."
+
+**C21. Public side pages** (rows 11, 13): `README.md` on `lead` and most work branches still says "Private workspace." `main: RESUME.md` is from 14:10 and lists finished work as open; add one line "out of date, kept as history". `SURVEY-B.md` lists "objects with no match" one of which is A22 (very probably GCT0085) and one A10 (candidate only). `LINKS.md` rows for A16, A18, A19 are behind.
 
 **C18. `FINDINGS.md`, A16 "high"** (row 3). It rests on two nights whose images were picked by the session that found them (a repeat, not a blind search; the page says so), and by the record 5 to 7% of random places nearby hold something as bright. "Medium to high" would fit the rest of the table better. A judgment, not an error.
 
 **C1. A personal detail is public** (row 11): local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`. **The owner or a session on those branches has to remove it; this session may not.**
 
 **C9, C8.** `gaia: STATUS-GAIA.md` line 12 and the points of `GAIA-REPORT.md` in `FINAL-CHECKS.md` part A (report unchanged since 17:36; the null result stands).
+
+## Round 10, 19:48 UTC
+
+Looked at: the other final reports on the branches (opening sections and keyword search, by an Opus subagent; most of METHODS, REVIEW-FABLE, LINKS, ARCHIVE-HUNT, REFLOOR, SPEED and WIDER not read below their summaries). I opened the two records behind C19 and C20 myself.
+
+- **Rows 3, 4, 6, 7.** Nothing new.
+- **Row 5.** A32's record says no list it checked holds it; I did not repeat that.
+- **Row 11.** C1, C21. Pattern search of all branch tips for e-mail addresses, home paths and keys found nothing else.
+- **Row 13.** C19, C20.
 
 ## Round 9, 19:47 UTC
 

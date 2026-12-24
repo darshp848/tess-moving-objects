@@ -72,3 +72,6 @@ The images; the V - T of 0.94; the camera-copy result; the earlier-discovery rep
 
 ## D. The last versions, 19:47 UTC
 `REPORT.md` at 84e1ec6 and `FINDINGS.md` at 16f1025: points of parts B and C are taken up. The object lists of the two agree (A14, A24, A16, A29; A1, A2, A4, A5, A11, A13, A19, A27). Left: C18 (A16 "high"). `GAIA-REPORT.md` has not changed since part A.
+
+## E. The other final reports, 19:48 UTC (skimmed, not line by line)
+See C19 to C21 in `CHECKS-LOG.md`. No wording of "discovery", "new" or "first" that claims more than it should was found in the keyword hits read. No e-mail address, home path or key besides the path of C1.
