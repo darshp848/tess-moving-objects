@@ -139,3 +139,14 @@ Changes to the rule, and why. They hold for all looks from now on:
 The other points stay: S/N >= 5, g 21.2 to 22.9, r 20.5 to 22.1, i and z 20.0 to 22.0, width 0.7 to 1.4 of stars, at most 2 of 50 shifted regions with a passing source (200 are tried).
 Order: 8 August 2017 (z, three exposures over 5.4 hours) first, then B, then June and July 2017 (r, z, g), D and E, C, April 2017, A last (an i 15.8 star lies 8" from its predicted place).
 If one source passes in a night: refit with it and predict the others. If several pass: all are kept, and the orbit decides between nights. If a deep enough image is empty in its region, that counts against the object at that place, and it will be said.
+
+Entry 24 December 2026, 17:52 UTC, after 8 August 2017 and B were looked at with the three-sector regions (the other nights are still running)
+ 8 August 2017: no pass. Limits z 21.9, 21.9 and 20.2 (third too shallow). Artificial stars of z 21.2: 63% and 51% found; a bright star lies in the region. A weak null.
+ B, 19 November 2021: no pass, limit z 22.7, artificial stars of z 20.7 to 21.7: 87 to 95% found. The region holds one faint source (z 22.2), a DR10 source, so a fixed one.
+ This is a deep, clean image: a star-like source of z 20.5 to 21.8 is NOT at the place that the three-sector orbit gives. That counts against the pair as a star-like object on this orbit.
+A further test, written before it is run. Why: TESS adds up light over 21" pixels, and the old rule asks for a star-like source. A spread-out source (for example a coma, which an orbit with e near 1 allows) would be missed. This is a new question with its own chance rate; it does not turn the null above into a pass.
+ - Same regions, same exposures. Images of other nights are put on the pixel grid of the exposure and added; every pixel where they show light (S/N > 3.5 at the star width, grown by 3 pixels) is masked in the exposure.
+ - The masked exposure is smoothed with Gaussians of FWHM 1.0 (star width), 2.5", 4" and 6". S/N is scaled so that the map has a spread of 1.
+ - A source counts if S/N >= 5 at one of these widths inside the region, total brightness within 20.0 to 22.5 (z, i), 20.5 to 22.6 (r), 21.2 to 23.4 (g), and S/N < 3.5 at the same place, width and mask in every image of another night deep enough to show it at S/N 5 (at least 2 images).
+ - At most 2 of 50 shifted regions may pass (200 tried, all four widths together). Artificial round sources of FWHM 4" and total brightness i 20.8 and 21.3 (other bands as before) are put in as control.
+ - Two nights on one orbit are needed, as before. One night alone means nothing.
