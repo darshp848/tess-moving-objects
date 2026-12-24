@@ -1,6 +1,6 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 13:35 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
+Updated 13:22 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
 
 ## Where things stand
 | Object | State |
