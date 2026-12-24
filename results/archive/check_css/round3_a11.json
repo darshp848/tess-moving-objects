@@ -362,5 +362,125 @@
    34.314515494040265
   ],
   "sec": 24
+ },
+ "2024-10-26_n34019": {
+  "night": "2024-10-26",
+  "field": "n34019",
+  "orbit": "a11_orbit_step3.json",
+  "G_expected": 22.16,
+  "n_images": 4,
+  "ref_nights": [
+   "2024-10-14",
+   "2024-11-13",
+   "2024-11-20"
+  ],
+  "sn": 6.315780062750181,
+  "sn_expected": 4.255398778909425,
+  "ratio": 1.4841805412109441,
+  "ratio_err": 0.2349956025170173,
+  "images_ratio": [
+   1.6747406106668556,
+   1.0404349550412801,
+   1.2330091679940676,
+   1.984971776068056
+  ],
+  "star_rule": true,
+  "near_gaia": [
+   [
+    11.8,
+    18.4
+   ],
+   [
+    18.7,
+    19.8
+   ]
+  ],
+  "static_over_expected": -0.369942964287228,
+  "n_shifted": 781,
+  "shifted_as_high": 0,
+  "shifted_over5": 0,
+  "scatter_over_formal": 1.3616148008468538,
+  "fwhm": 2.350852203783425,
+  "gaia_rms": 0.022983791714622004,
+  "header_minus_list_s_and_sidereal_s": [
+   -0.0,
+   -16
+  ],
+  "place": [
+   48.818922917000286,
+   34.985849978172375
+  ],
+  "place_minus_csv": [
+   0.01,
+   -0.0
+  ],
+  "place_minus_list": [
+   -0.0,
+   -0.0
+  ],
+  "r_delta": [
+   35.110983582135056,
+   34.22842485718798
+  ],
+  "sec": 154
+ },
+ "2025-11-11_n34020": {
+  "night": "2025-11-11",
+  "field": "n34020",
+  "orbit": "a11_orbit_step3.json",
+  "G_expected": 22.15,
+  "n_images": 3,
+  "ref_nights": [
+   "2025-12-08",
+   "2025-10-01"
+  ],
+  "sn": NaN,
+  "sn_expected": 0.0,
+  "ratio": NaN,
+  "ratio_err": Infinity,
+  "images_ratio": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "star_rule": false,
+  "near_gaia": [
+   [
+    1.7,
+    13.2
+   ],
+   [
+    34.5,
+    18.1
+   ]
+  ],
+  "static_over_expected": 0.09137581447657116,
+  "n_shifted": 742,
+  "shifted_as_high": 0,
+  "shifted_over5": 0,
+  "scatter_over_formal": 1.1280857752108062,
+  "fwhm": 2.3222293189536307,
+  "gaia_rms": 0.037249363746133274,
+  "header_minus_list_s_and_sidereal_s": [
+   -0.0,
+   -16
+  ],
+  "place": [
+   50.898928553172624,
+   35.250829968253086
+  ],
+  "place_minus_csv": [
+   -0.0,
+   -0.0
+  ],
+  "place_minus_list": [
+   -0.0,
+   0.0
+  ],
+  "r_delta": [
+   35.073209136524355,
+   34.13159634939614
+  ],
+  "sec": 109
  }
 }

@@ -1302,5 +1302,139 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 4.5
+},
+{
+"state": "ok",
+"n": 3,
+"nref": 11,
+"utc": "2024-11-20 09:15:07.2",
+"jd_mid": 2460634.8855007715,
+"sn": 2.0,
+"dE": -0.455,
+"dN": 1.126,
+"G": 22.71,
+"G_err": 0.54,
+"sn_exact": 0.45,
+"flux_exact": 0.11873944309921747,
+"err_exact": 0.2623671293731643,
+"static_sn": 27.17,
+"static_flux": 1.1133950094370053,
+"star_near": false,
+"noise_scale": 0.91,
+"zero": -0.06,
+"fwhm": 2.05,
+"m5_images": [
+21.14,
+21.16,
+21.17
+],
+"images": [
+"g96_20241120_2b_n34019_01_0001.arch",
+"g96_20241120_2b_n34019_01_0002.arch",
+"g96_20241120_2b_n34019_01_0003.arch"
+],
+"per_image": [
+1.21,
+0.04,
+2.23
+],
+"best_width": 0.5,
+"sn_without_best": 0.96,
+"widths": [
+2.15,
+1.89,
+1.47,
+2.0,
+1.37,
+0.24,
+-1.63
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 25,
+"control_max": 3.04,
+"pos_err": 0.69,
+"refs": [
+"20241014",
+"20241026",
+"20241113",
+"20241220"
+],
+"place_orbit": "A11 step3",
+"key": [
+2460634,
+"catalina_lemmon",
+"n34019"
+],
+"night": "2024-11-20",
+"G_exp": 22.15,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 3.32
+},
+{
+"state": "ok",
+"n": 2,
+"nref": 14,
+"utc": "2025-10-01 08:37:23.3",
+"jd_mid": 2460949.859297777,
+"sn": 10.43,
+"dE": 0.0,
+"dN": -1.5,
+"G": 20.35,
+"G_err": 0.1,
+"sn_exact": 7.82,
+"flux_exact": 3.421268481709035,
+"err_exact": 0.4373127017783119,
+"static_sn": -2.62,
+"static_flux": -0.5692398759611205,
+"star_near": false,
+"noise_scale": 1.15,
+"zero": 0.09,
+"fwhm": 2.56,
+"m5_images": [
+21.05,
+21.07
+],
+"images": [
+"g96.25oct01.g96_20251001_2b_n36020_01_0001.arch",
+"g96.25oct01.g96_20251001_2b_n36020_01_0002.arch"
+],
+"per_image": [
+9.8,
+9.19
+],
+"best_width": 2.0,
+"sn_without_best": 7.99,
+"widths": [
+6.38,
+7.84,
+9.11,
+10.43,
+12.19,
+14.67,
+18.16
+],
+"controls": 1000,
+"controls_ge5": 44,
+"controls_as_high": 21,
+"control_max": 16.94,
+"pos_err": 0.16,
+"refs": [
+"25dec08.",
+"25nov11.",
+"25oct24."
+],
+"place_orbit": "A11 step3",
+"key": [
+2460949,
+"catalina_lemmon",
+"n36020"
+],
+"night": "2025-10-01",
+"G_exp": 22.17,
+"exp": 30.0,
+"n_listed": 2,
+"sn_expected": 1.96
 }
 ]

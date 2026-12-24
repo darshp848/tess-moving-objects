@@ -1,12 +1,12 @@
 {
 "object": "a5",
-"nights": 22,
-"sn": 21.2,
-"shifted": 674,
+"nights": 29,
+"sn": 22.86,
+"shifted": 672,
 "as_high": 1,
-"highest": 181.2,
+"highest": 164.6,
 "left_out": 9,
 "as_high_without": 0,
-"highest_without": 3.6,
-"object_highest_single_night": 6.2
+"highest_without": 3.5,
+"object_highest_single_night": 6.5
 }

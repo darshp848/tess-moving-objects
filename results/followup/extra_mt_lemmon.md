@@ -1,6 +1,6 @@
-# Six more objects in the Mt Lemmon survey images
+# More objects in the Mt Lemmon survey images
 
-Session A, 24 December 2026, 18:25 UTC. An extra outside the task of this session: time was left, no other session uses this archive, and the advice of 17:55 UTC on `lead` asked for it. Made by AI agents; no astronomer has reviewed it. **Measured with one code only.** Nothing was sent to anyone.
+Session A, 24 December 2026, 18:34 UTC. An extra outside the task of this session: time was left, no other session uses this archive, and the advice of 17:55 UTC on `lead` asked for it. Made by AI agents; no astronomer has reviewed it. **Measured with one code only.** Nothing was sent to anyone.
 
 Images: Catalina Sky Survey, 1.5 m telescope G96 (and a few of the 1.0 m telescope I52 beside it) on Mt Lemmon, no filter, mostly four images of 30 s a night, from the public CATCH service of the NASA Planetary Data System. Program, tests on known objects and doubts: `ARCHIVE-HUNT.md`. Rules and places were pushed before the pixels they apply to (`results/archive/RULES.txt`, from "EXTRA", 17:57 UTC, on; places `results/archive/a*_css_places*.csv`). No start orbit holds a Catalina image.
 
@@ -8,8 +8,8 @@ Images: Catalina Sky Survey, 1.5 m telescope G96 (and a few of the 1.0 m telesco
 |---|---|---|---|---|---|---|
 | A14 | 44 (42) | 22.9 (24.1) | 0.95 ± 0.04 | 41 of 42 | 0 of 313; 0, highest 2.5 | 8: 2021-01-14, 2021-11-03, 2021-11-13, 2022-02-20, 2023-02-10, 2023-04-10, 2026-02-25, 2026-05-10 |
 | A11 | 39 (32) | 27.0 (23.9) | 1.13 ± 0.04 | 32 of 32 | 1 of 686; 0, highest 3.9 | 13: 2020-01-20, 2021-01-12, 2021-09-15, 2021-10-17, 2021-11-05, 2021-11-28, 2022-01-04, 2022-12-16, 2023-11-03, 2023-12-03, 2023-12-13, 2024-09-05, 2024-09-08 |
-| A13 | 34 (30) | 16.1 (17.9) | 0.90 ± 0.06 | 30 of 30 | 0 of 604; 0, highest 2.8 | 3: 2020-12-19, 2021-02-15, 2024-03-12 |
-| A5 | 29 (22) | 21.2 (19.9) | 1.07 ± 0.05 | 22 of 22 | 1 of 674; 0, highest 3.6 | 8: 2020-01-27, 2020-02-01, 2020-02-16, 2020-10-16, 2020-11-16, 2021-12-02, 2022-11-19, 2023-02-12 |
+| A13 | 40 (36) | 17.2 (19.5) | 0.88 ± 0.05 | 36 of 36 | 0 of 600; 0, highest 3.0 | 3: 2020-12-19, 2021-02-15, 2024-03-12 |
+| A5 | 39 (29) | 22.9 (21.8) | 1.05 ± 0.05 | 29 of 29 | 1 of 672; 0, highest 3.5 | 9: 2020-01-27, 2020-02-01, 2020-02-16, 2020-10-16, 2020-11-16, 2021-12-02, 2022-11-19, 2023-02-12, 2024-04-12 |
 | A21 | 3 (1) | 1.3 (3.9) | 0.33 ± 0.25 | 1 of 1 | 46 of 700; 46, highest 2.7 | 0 |
 
 ## A14 (S20 1-2 fast, 737.8, 731.7), a Centaur by its orbit
@@ -67,12 +67,12 @@ All nights, S/N at the exact place / expected ("star": not counted, a star or fi
 ## A13 (S20 1-1 slow, 1120.4, 1823.7)
 Orbit: `A13_orbit_final.json` of branch `identity-2` (single images of 2015 to 2017, ZTF, TESS). It gives all places.
 
-- **Sum at the exact predicted places, no search:** 30 nights, S/N **16.1** where 17.9 is expected; 0.90 ± 0.06 of the expected light; positive on 30 of 30 nights; none of 604 shifted sets as high (highest 12.1).
-- The nights that do not pass alone: 27 nights, S/N **13.6** where 16.2 is expected; 0.84 ± 0.06 of the expected light; positive on 27 of 27 nights; none of 604 shifted sets as high (highest 12.9).
-- 34 nights measured, 4 not counted in the sum (a star or fixed light at the place). **3 nights pass alone.**
+- **Sum at the exact predicted places, no search:** 36 nights, S/N **17.2** where 19.5 is expected; 0.88 ± 0.05 of the expected light; positive on 36 of 36 nights; none of 600 shifted sets as high (highest 11.7).
+- The nights that do not pass alone: 33 nights, S/N **14.9** where 18.0 is expected; 0.83 ± 0.06 of the expected light; positive on 33 of 33 nights; none of 600 shifted sets as high (highest 12.4).
+- 40 nights measured, 4 not counted in the sum (a star or fixed light at the place). **3 nights pass alone.**
 - Bok 2.3 m telescope, 24 February 2025: the place falls in the gap between the detectors. No data.
 - The orbit gives every place from 2020 to 2026 and was not changed.
-- Shifted sets without the 31 places where a single night holds more than 15 sigma, so a bright source (after the fact): none as high, highest 2.8. The object's own highest single night: 5.5.
+- Shifted sets without the 18 places where a single night holds more than 15 sigma, so a bright source (after the fact): none as high, highest 3.0. The object's own highest single night: 5.5.
 - Not measured: 2021-11-04 (fewer than 4 images of other nights), 2023-02-10 (fewer than 4 images of other nights).
 
 | Middle (UTC) | Station | RA (deg) | Dec (deg) | Error (") | S/N (expected) | Offset E, N (") | G |
@@ -81,16 +81,18 @@ Orbit: `A13_orbit_final.json` of branch `identity-2` (single images of 2015 to 2
 | 2021-02-15 06:05:54 | G96 | 119.25497 | +40.61999 | 0.32 | 5.8 (4.2) | -0.22, +0.43 | 22.1 |
 | 2024-03-12 05:22:21 | G96 | 126.03415 | +39.30006 | 0.33 | 5.1 (4.3) | -0.29, +0.34 | 22.1 |
 
-All nights, S/N at the exact place / expected ("star": not counted, a star or fixed light there): 2020-01-19 2.0/3.4, 2020-03-26 2.1/2.7, 2020-09-05 1.3/1.4, 2020-10-05 1.1/2.3, 2020-10-22 star, 2020-11-28 1.5/1.9, 2020-12-19 5.1/4.4, 2021-01-03 2.5/2.7, 2021-01-31 1.3/2.0, 2021-02-15 5.5/4.2, 2021-03-05 2.9/4.0, 2021-03-31 2.4/4.2, 2021-04-14 3.1/2.9, 2021-10-24 0.3/1.7, 2021-11-17 3.7/2.2, 2021-12-04 3.2/2.9, 2022-01-21 star, 2022-01-30 0.5/1.4, 2022-02-07 3.2/2.9, 2022-03-26 3.3/3.1, 2022-11-25 1.6/2.5, 2023-04-13 star, 2023-10-21 2.9/3.4, 2024-02-17 4.3/3.5, 2024-03-12 4.9/4.3, 2024-03-31 3.4/3.9, 2024-05-26 1.7/2.9, 2024-10-13 3.9/3.8, 2024-10-26 3.3/3.9, 2024-11-12 3.8/4.6, 2024-12-10 1.1/3.4, 2025-01-21 3.7/3.8, 2025-02-24 0.0/0.0, 2025-02-24 3.5/3.6.
+All nights, S/N at the exact place / expected ("star": not counted, a star or fixed light there): 2020-01-19 2.0/3.4, 2020-03-26 2.1/2.7, 2020-09-05 1.3/1.4, 2020-10-05 1.1/2.3, 2020-10-22 star, 2020-11-28 1.5/1.9, 2020-12-19 5.1/4.4, 2021-01-03 2.5/2.7, 2021-01-31 1.3/2.0, 2021-02-15 5.5/4.2, 2021-03-05 2.9/4.0, 2021-03-31 2.4/4.2, 2021-04-14 3.1/2.9, 2021-10-24 0.3/1.7, 2021-11-17 3.7/2.2, 2021-12-04 3.2/2.9, 2022-01-21 star, 2022-01-30 0.5/1.4, 2022-02-07 3.2/2.9, 2022-03-26 3.3/3.1, 2022-11-25 1.6/2.5, 2023-04-13 star, 2023-10-21 2.9/3.4, 2024-02-17 4.3/3.5, 2024-03-12 4.9/4.3, 2024-03-31 3.4/3.9, 2024-05-26 1.7/2.9, 2024-10-13 3.9/3.8, 2024-10-26 3.3/3.9, 2024-11-12 3.8/4.6, 2024-12-10 1.1/3.4, 2025-01-21 3.7/3.8, 2025-02-24 3.5/3.6, 2025-03-19 star, 2025-04-16 3.3/1.7, 2025-10-24 1.4/3.5, 2026-01-21 3.0/3.4, 2026-02-10 3.3/3.8, 2026-03-07 0.7/2.6, 2026-03-25 3.3/3.8.
 
 ## A5 (S7 1-4 slow, 783.8, 1741.8)
 Start orbit: `s0007_784_1742_ztf.json` of branch `survey-e` (ZTF, August 2018 to June 2021). It gives the places to June 2021; later places come from steps, as for A11.
 
-- **Sum at the exact predicted places, no search:** 22 nights, S/N **21.2** where 19.9 is expected; 1.07 ± 0.05 of the expected light; positive on 22 of 22 nights; 1 of 674 shifted sets as high (highest 181.2).
-- The nights that do not pass alone: 14 nights, S/N **14.3** where 14.6 is expected; 0.98 ± 0.07 of the expected light; positive on 14 of 14 nights; none of 676 shifted sets as high (highest 7.3).
-- 29 nights measured, 7 not counted in the sum (a star or fixed light at the place). **8 nights pass alone.**
+- **Sum at the exact predicted places, no search:** 29 nights, S/N **22.9** where 21.8 is expected; 1.05 ± 0.05 of the expected light; positive on 29 of 29 nights; 1 of 672 shifted sets as high (highest 164.6).
+- The nights that do not pass alone: 20 nights, S/N **15.6** where 16.6 is expected; 0.94 ± 0.06 of the expected light; positive on 20 of 20 nights; none of 674 shifted sets as high (highest 6.6).
+- 39 nights measured, 10 not counted in the sum (a star or fixed light at the place). **9 nights pass alone.**
 - The nights to March 2021 were read at the places of the ZTF orbit. For the later nights the orbit was fitted to five DECam places of 2015 to 2023 (branch `fable-followup`) and three places of the ZTF orbit, without any Mt Lemmon night, and pushed first.
-- Shifted sets without the 9 places where a single night holds more than 15 sigma, so a bright source (after the fact): none as high, highest 3.6. The object's own highest single night: 6.2.
+- The 19 counted nights from November 2021 on, read at those places: S/N 17.4 where 17.2 is expected, positive on 19 of 19; highest shifted set 3.0 without places on bright sources.
+- **Not finished:** the nights were read in the order of their dates and the reading was stopped by the clock. 18 nights, nearly all from December 2024 to April 2026, were not read.
+- Shifted sets without the 9 places where a single night holds more than 15 sigma, so a bright source (after the fact): none as high, highest 3.5. The object's own highest single night: 6.5.
 
 | Middle (UTC) | Station | RA (deg) | Dec (deg) | Error (") | S/N (expected) | Offset E, N (") | G |
 |---|---|---|---|---|---|---|---|
@@ -102,8 +104,9 @@ Start orbit: `s0007_784_1742_ztf.json` of branch `survey-e` (ZTF, August 2018 to
 | 2021-12-02 09:27:29 | G96 | 117.47955 | +3.44433 | 0.29 | 6.3 (5.3) | +0.32, -0.60 | 21.9 |
 | 2022-11-19 10:16:15 | G96 | 118.59577 | +2.78041 | 0.33 | 5.3 (5.3) | -0.27, +0.01 | 22.1 |
 | 2023-02-12 03:46:21 | G96 | 117.19120 | +2.75465 | 0.33 | 5.6 (4.2) | -0.20, +0.21 | 21.8 |
+| 2024-04-12 03:39:02 | G96 | 117.63983 | +2.36018 | 0.28 | 6.6 (4.0) | +0.14, +0.20 | 21.6 |
 
-All nights, S/N at the exact place / expected ("star": not counted, a star or fixed light there): 2019-12-21 4.5/4.8, 2020-01-07 2.9/2.1, 2020-01-27 5.2/4.7, 2020-02-01 5.7/4.3, 2020-02-16 6.2/5.7, 2020-10-16 5.3/4.0, 2020-10-29 2.8/2.8, 2020-11-16 6.1/4.4, 2020-11-25 star, 2020-12-20 star, 2021-01-11 2.4/3.4, 2021-01-22 star, 2021-02-07 4.6/4.9, 2021-03-21 star, 2021-11-10 4.5/4.3, 2021-12-02 5.6/5.3, 2022-01-08 4.3/5.0, 2022-01-25 5.4/4.6, 2022-02-07 4.2/2.9, 2022-03-03 star, 2022-03-04 1.1/1.2, 2022-04-14 0.2/2.3, 2022-10-28 4.5/4.7, 2022-11-19 5.2/5.3, 2022-12-01 5.0/5.8, 2022-12-19 4.9/2.8, 2023-01-14 star, 2023-02-12 5.5/4.2, 2023-02-28 star.
+All nights, S/N at the exact place / expected ("star": not counted, a star or fixed light there): 2019-12-21 4.5/4.8, 2020-01-07 2.9/2.1, 2020-01-27 5.2/4.7, 2020-02-01 5.7/4.3, 2020-02-16 6.2/5.7, 2020-10-16 5.3/4.0, 2020-10-29 2.8/2.8, 2020-11-16 6.1/4.4, 2020-11-25 star, 2020-12-20 star, 2021-01-11 2.4/3.4, 2021-01-22 star, 2021-02-07 4.6/4.9, 2021-03-21 star, 2021-11-10 4.5/4.3, 2021-12-02 5.6/5.3, 2022-01-08 4.3/5.0, 2022-01-25 5.4/4.6, 2022-02-07 4.2/2.9, 2022-03-03 star, 2022-03-04 1.1/1.2, 2022-04-14 0.2/2.3, 2022-10-28 4.5/4.7, 2022-11-19 5.2/5.3, 2022-12-01 5.0/5.8, 2022-12-19 4.9/2.8, 2023-01-14 star, 2023-02-12 5.5/4.2, 2023-02-28 star, 2023-04-17 2.9/2.6, 2023-11-06 star, 2023-11-07 star, 2023-12-06 star, 2024-01-14 1.1/2.2, 2024-04-12 6.5/4.0, 2024-09-30 2.8/3.7, 2024-10-06 2.9/3.5, 2024-10-31 3.0/3.8, 2024-11-29 2.5/3.0.
 
 ## A21 (S6 1-2 slow, 548.0, 1259.1)
 Orbit: `s0006_548_1259_ztf.json` of branch `survey-e` (ZTF to 2021).

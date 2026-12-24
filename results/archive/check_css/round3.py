@@ -3,6 +3,11 @@ import sys,os; sys.dont_write_bytecode=True; os.environ["CSS_SLOTS"]="4"; os.env
 sys.path.insert(0,'/home/user/tess-moving-objects/tools/archive'); sys.path.insert(0,'/home/user/tess-moving-objects/results/archive/check_css')
 from chk import *
 import chk
+import css
+_g0=S.get
+def _g(*a,**k):
+    with css.slot(): return _g0(*a,**k)   # shared lock: at most 4 requests from all processes together
+S.get=_g; chk.SEM=threading.Semaphore(1)
 def plan(o):
     """every third (A11) or second (A14) night of the list, regular 30 s fields only, with at least one other night of the same field"""
     F=[(o+"_css_places.csv","a14_orbit.json",lambda n:True)] if o=="a14" else [("a11_css_places.csv","a11_orbit_start.json",lambda n:n<"2023"),("a11_css_places_step2.csv","a11_orbit_step2.json",lambda n:"2023"<=n<"2024"),("a11_css_places_step3.csv","a11_orbit_step3.json",lambda n:n>="2024")]
@@ -18,11 +23,6 @@ def places(orb,jds):
     import eph
     d=json.load(open(REPO+orb)); f=eph.integrate(np.array([d["state"]]),d["epoch"],min(min(jds),d["epoch"]-2)-2,max(max(jds),d["epoch"]+2)+2); ra,de,D,r=eph.sky(f,np.array(jds),"G96",full=True); return ra[0],de[0],D[0],r[0]
 def run(o):
-    import css
-    g0=S.get
-    def g(*a,**k):
-        with css.slot(): return g0(*a,**k)
-    S.get=g; chk.SEM=threading.Semaphore(1)
     R,G,P=plan(o); I=images(o); p=OUT+f"round3_{o}.json"; Z=json.load(open(p)) if os.path.exists(p) else {}; ns=P[::2]+P[1::2]
     for r in ns:
         key=r["night"]+"_"+r["field"]
