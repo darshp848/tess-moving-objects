@@ -1,0 +1,2 @@
+- Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`).
+- Known-object check on Sector 19 camera 1 CCD 2: running.
