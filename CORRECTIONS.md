@@ -2,6 +2,33 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 4, 24 December 2026, 10:05 to 10:12 UTC
+
+**#8. I was wrong to say no file exists.** The assistant is right: commit `3b8663f` on `lead`, `results/gates/s0019_1_1_injection_top24.txt`, column "with cuts 7, 7.5" at 7.5, gives 98, 84 (the 21.50 bin), 50 and 28%. A later commit removed the file. It is from version 1 of the code (08:41).
+- **New numbers to use** (`results/gates/injection_s0019_1_2_fast.txt` and `..._s0023_1_2_fast.txt` on `lead`, 09:56 and 10:02; z 7.5 or more after cuts, all injections counted):
+
+| V | crowded field S19 1-2 | sparse field S23 1-2 |
+|---|---|---|
+| 21.0 to 21.5 | 100% | 94 to 100% |
+| 21.5 to 21.75 | 97% | 95% |
+| 21.75 to 22.0 | 64% | 82% |
+| 22.0 to 22.25 | 21% | 51% |
+| 22.25 to 22.5 | 10% | 18% |
+
+- Half are found at V 22.0 (crowded) and 22.15 (sparse).
+- What must be said with them: 400 artificial objects per field; **forward orbits only**; only objects on the chip at mid-month; both fields were used to tune the method; an injection shares the search's own model of the camera, so it cannot test that model. Known objects are the only outside check.
+
+**#16. Stronger than I put it: the 12 au and the eccentricity 0.52 are not measurements.**
+- One month cannot measure the speed toward or away from us. `search/orbit.py` says the assumed range of that speed (the prior) "decides most of what one sector cannot measure".
+- So only the present distance (about 6 au) and the tilt have some support, **if** the signal is real. Say: "If real, it is about 6 au from the Sun now. Its orbit is not known." Sure.
+
+**Gaia false alarms (asked for by the assistant).** No false-alarm figure exists yet for the lead linker: `STATUS-GAIA.md` says gate none. Session B has 0 accepted links in 2 scrambled runs of one region of about 240 square degrees.
+- Two empty runs only say "fewer than 1.5 false links per region" (95%). The whole sky is about 170 such regions. Gate G2 (fewer than 0.1 per sky) is nowhere near shown. No session claims it is.
+- The same runs gave 107 and 114 false links with only 3 visits, so 3-visit links mean nothing by themselves (B says so too).
+- B reports that the lead linker finds 7 known objects where B's finds 22 on the same data (`STATUS-GAIA-B.md`, 09:58). Until that is fixed, "none found" from the Gaia search would mean little.
+
+**#4, looked at again. The lower end "0" is doubtful.** In the JPL list, of 68 known Centaurs now brighter than V 21.5 at 7 to 22 au, 14 carry a year-designation of 2024 or later (4 of 27 brighter than 20.5). Bright ones are still being found, so the pool of unknown ones was not empty. I could not check the upper end 0.35 against an independent population model. Say "probably less than one per field searched; our own rough estimate".
+
 ## Round 3, 24 December 2026, 09:54 to 09:58 UTC (claims 19 to 22)
 
 **A correction to my own round 2.** I wrote that the search "cannot find" 2008 YB3 and that retrograde objects are simply missed. Too strong. They are not **looked for**, but a forward path at a wrong distance can follow part of their motion (the lead's toy model, `tools/retro_test.py`).
