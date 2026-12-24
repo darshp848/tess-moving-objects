@@ -1,6 +1,6 @@
 # Findings and how uncertain they are
 
-State of 24 December 2026, 19:12 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
+State of 24 December 2026, 19:15 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots.
 
@@ -33,10 +33,10 @@ State of 24 December 2026, 19:12 UTC. This page is a summary. The full record of
 | **A24**, a Centaur | 18.4 au; orbit 22.2 au | 11 nights, 2014 to 2023; three TESS sectors | three more nights failed their rule, though they show it | one session, which also found it in 23 unused images | high |
 | **A16**, a Centaur | 15.8 au; orbit 20.7 au | **newer than `OBJECTS.md`:** 8 nights, 2017 to 2023, ten Dark Energy Camera images; three TESS sectors | hours old; measured by one GPT session only | see note 1 | medium to high |
 | **A27** | 36.7 au; orbit 66.2 au | 11 nights, 2015 to 2020, S/N 11 to 42 | one TESS sector only | two sessions, one of them blind: all 20 places agree within 0.07 arcsec | high |
-| **A19** | 25.1 au; orbit about 257 au, tilted backward (108 degrees), closest to the Sun 20.1 au | 5 nights, March 2018 to February 2019, S/N 10 to 21; four TESS sectors | all nights within one year; one night was not wholly blind, and two were added by the reviewer without a written pass rule | one session | high |
+| **A19** | 25.1 au; orbit about 260 au, tilted backward (108 degrees), closest to the Sun 20.1 au | 3 nights by a written rule, 2 more seen by the reviewer, March 2018 to February 2019, S/N 10 to 21; four TESS sectors | all nights within one year; one night was not wholly blind, and two were added by the reviewer without a written pass rule | one session | high |
 | **A29**, a Centaur | 19.9 au; orbit 17.6 au | 3 nights, 2018 and 2019 | hours old; weak second TESS signal; the claimed order of the rules was corrected | one session | medium |
 | **A3** (signal 4) | 35.3 au; orbit 39.2 au | only sums of many images: ZTF, Pan-STARRS, Mt Lemmon (S/N 16.7; 13.5 with separate code) | **no single image shows it**; ten weak nights, S/N 5.1 to 6.2 | two sessions | high |
-| **A21** | 41.0 au; orbit 40.9 au | only sums of many ZTF images of one season | no single image or night; passed at the second try; one TESS sector | none | medium |
+| **A21** | 41.0 au; orbit 40.9 au | only sums of many ZTF images, 2018 to 2021 | no single image or night; passed at the second try; one TESS sector | none | medium |
 
 Note 1. GPT-6.3 Astra wrote its rule at 17:52 UTC and then looked (`assistant/reviews-by-gpt/cloud-a16-ground.md`). The lead assistant compared its two deciding places with the prediction that branch `linker` had published at 17:12 UTC from TESS alone: they lie 2.1 and 1.3 arcsec from it, inside its error. A second measurement had been asked for when this was written.
 
