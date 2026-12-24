@@ -1,6 +1,6 @@
 """Worker J's runner: claim a field, push the claim, run the unchanged pipeline (worktree at the READY commit), push results.
 python tools/j/run.py [n_fields]. Order: part A by group, last to first inside the group; then a hand-written extra list."""
-import csv, json, subprocess as sp, sys, shutil, time, fcntl
+import csv, json, re, subprocess as sp, sys, shutil, time, fcntl
 from datetime import datetime, timezone
 from pathlib import Path
 R = Path('/home/user/tess-moving-objects'); W = Path('/home/user/run'); PY = '/home/user/venv/bin/python'
@@ -27,7 +27,8 @@ def claimed():
     for b in ('lead', *[f'survey-{x}' for x in 'bcdehmn']):
         for l in git('ls-tree', '-r', '--name-only', f'origin/{b}', 'results/', ok=False).splitlines():
             n = Path(l).name
-            if n.startswith('s0') and n.endswith('.json') and n.count('_') == 2: a = n[1:-5].split('_'); s.add(tuple(map(int, a)))
+            a = re.fullmatch(r's(\d{4})_(\d)_(\d)\.json', n)          # only whole-field result files
+            if a and '/part-' in l and 'masktest' not in l: s.add(tuple(map(int, a.groups())))
     f = R / 'CLAIMS-J.csv'
     if f.exists(): s |= {tuple(map(int, l.split(',')[:3])) for l in f.read_text().splitlines()[1:]}
     return s
@@ -35,7 +36,7 @@ def queue():
     x = Path('/home/user/first.txt'); q = [tuple(map(int, l.split())) for l in x.read_text().splitlines() if l.strip()] if x.exists() else []
     F = [r for r in csv.DictReader(open(R / 'FIELDS.csv')) if r['part'] == 'A']
     for g in '1234': q += [(int(r['sector']), int(r['cam']), int(r['ccd'])) for r in reversed(F) if r['group'][0] == g]
-    import re                                       # after part A: free fields of B and C, first those session P names, then from the middle
+    # after part A: free fields of B and C, first those session P names, then from the middle
     G = [r for r in csv.DictReader(open(R / 'FIELDS.csv')) if r['part'] in 'BC']; c = claimed()
     free = [f for f in ((int(r['sector']), int(r['cam']), int(r['ccd'])) for r in G) if f not in c]
     t = git('show', 'origin/linker:NEXT-FIELDS.md', ok=False).split('\n## '); t = t[1] if len(t) > 1 else ''
