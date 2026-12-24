@@ -23,7 +23,7 @@ def main(sec, cam, a, b, stages):
         if s == 'join':
             for d in D:
                 if not (d / 'done').exists(): clean.run(d); (d / 'done').touch()
-            M.run(sec, cam, a, b); (o / 'joined').touch()
+            M.run(sec, cam, a, b); (o / 'joined').touch(); [(d / f'{q}.npy').unlink() for d in D for q in 'nd']
         elif s[:3] == 'inj':
             k = int(s[3:]); t = f'_i{k}'; I = inject.run(sec, cam, a, b, seed=k, dst=f'cube_inj{t}.npy')
             for d in D: clean.run(d, f'cube_inj{t}.npy', t); (d / f'cube_inj{t}.npy').unlink()

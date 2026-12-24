@@ -1,12 +1,17 @@
 """Stream one chip, keep only a strip of columns next to the gap.  python -m gap.load SECTOR CAM CCD X0 X1 [conn]
-Same steps as search/load.py (whole frame is read, same background and reference), but cube.npy is a sparse
-2048 x 2048 file in which only columns X0..X1 are written. At most 4 connections at once."""
+Same steps as search/load.py (whole frame is read, same background and reference), but cube.npy
+holds columns X0..X1 only. At most 4 connections at once."""
 import sys, json, time, re, numpy as np
 from pathlib import Path
 from datetime import datetime
 from search import load as L
 ROOT = L.ROOT.parent / 'data' / 'gap'
 _r = {}
+
+
+def strip(f, s0, s1):
+    """Columns s0..s1 of a cube file, whether it holds the whole chip (first runs) or only the strip."""
+    A = np.load(f, mmap_mode='r'); return A[:, :, s0:s1] if A.shape[2] == 2048 else A
 
 
 def one(d, b, ks, x0, x1):
@@ -18,7 +23,7 @@ def one(d, b, ks, x0, x1):
         D = A - ref; g = L.smooth_bg(D); D -= L.expand(g); acc = acc + D[:, x0:x1]; bg = bg + g; ts.append(info['btjd']); nz.append(float(1.4826 * np.median(abs(D[::8, ::8]))))
     m = len(ts)
     if not m: return b, None, len(ks)
-    cube[b, :, x0:x1] = np.clip(acc / m, -6e4, 6e4); g = bg / m
+    cube[b] = np.clip(acc / m, -6e4, 6e4); g = bg / m
     return b, dict(bin=b, btjd=float(np.mean(ts)), n=m, bg=float(np.median(g)), bgmax=float(g.max()), noise=float(np.median(nz))), len(ks)
 
 
@@ -32,7 +37,7 @@ def main(sec, cam, ccd, x0, x1, W=4, hours=1.0):
     mid = next(x for x in (L.grab(keys[j]) for j in range(n // 3, n)) if x[1] is not None); np.save(d / 'ref.npy', mid[1]); h = mid[2]
     T = np.array([datetime.strptime(re.search(r'tess(\d{13})-', k)[1], '%Y%j%H%M%S').timestamp() / 86400 for k in keys])
     grp = np.floor((T - T[0]) / (hours / 24) + .25).astype(int); bins = [np.where(grp == g)[0] for g in np.unique(grp)]
-    np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='w+', dtype='f2', shape=(len(bins), 2048, 2048)).flush()
+    np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='w+', dtype='f2', shape=(len(bins), 2048, x1 - x0)).flush()
     from multiprocessing import get_context
     from concurrent.futures import ProcessPoolExecutor, as_completed
     out = [None] * len(bins); done = 0

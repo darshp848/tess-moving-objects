@@ -8,6 +8,7 @@ from search import geom, prf
 from search.load import get_wcs
 from search.inject import VT, ZP
 from . import mosaic as M
+from .load import strip
 
 
 def run(sec, cam, a, b, n=200, seed=1, mags=(19.5, 22.5), share=.10, dst='cube_inj.npy', write=True):
@@ -32,11 +33,11 @@ def run(sec, cam, a, b, n=200, seed=1, mags=(19.5, 22.5), share=.10, dst='cube_i
     print(f'{n} crossing tracks from {tried} random tracks with their middle in the strip ({100*n/tried:.0f}%)', flush=True)
     if write:
         for d, L, kk in ((da, add[0], ka), (db, add[1], kb)):
-            m = json.load(open(d / 'meta.json')); s0, s1 = m['strip']; S = np.load(d / 'cube.npy', mmap_mode='r'); C = np.lib.format.open_memmap(d / dst, mode='w+', dtype='f2', shape=S.shape)
-            for lo in range(0, len(S), 32): C[lo:lo + 32, :, s0:s1] = S[lo:lo + 32, :, s0:s1]
+            m = json.load(open(d / 'meta.json')); s0, s1 = m['strip']; S = strip(d / 'cube.npy', s0, s1); C = np.lib.format.open_memmap(d / dst, mode='w+', dtype='f2', shape=S.shape)
+            for lo in range(0, len(S), 32): C[lo:lo + 32] = S[lo:lo + 32]
             for i, l in L.items():
                 ib = m['bins'][kk[i]]['bin']; z = np.zeros((2072, 2072), 'f4')
                 for cx, cy, k in l: z[cy + 7:cy + 18, cx + 7:cx + 18] += k
-                C[ib, :, s0:s1] = np.array(C[ib, :, s0:s1], 'f4') + z[12:2060, 12 + s0:12 + s1]
+                C[ib] = np.array(C[ib], 'f4') + z[12:2060, 12 + s0:12 + s1]
             C.flush(); del C
     json.dump(dict(n=n, tried=tried, inj=out), open(o / f'inj{dst[8:-4]}.json', 'w')); return out

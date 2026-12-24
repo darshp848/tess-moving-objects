@@ -6,6 +6,7 @@ from concurrent.futures import ProcessPoolExecutor
 from search import clean as C, prf
 from search.known import load_known
 from search.clib import corr
+from .load import strip
 BLK = C.BLK; MASKV = 21.5
 RAD = ((11, 27), (13, 17), (15, 9), (17, 5), (19, 3.2), (MASKV, 2.2))        # V limit, radius in px before the matched filter
 
@@ -16,7 +17,7 @@ def asteroids(m): return [(o['V'], np.array(o['track'], float)) for o in load_kn
 def work(a):
     d, y0, tag, src = a; d = Path(d); cfg = C.CFG['fast']; meta = json.load(open(d / 'meta.json')); X0, X1 = meta['strip']
     bins = C.groups(meta, 1); t = np.array([b['btjd'] for b in meta['bins']]); idx = np.array([b['bin'] for b in meta['bins']]); nz = np.array([b['noise'] for b in meta['bins']])
-    ya, yb = max(0, y0 - 4), min(2048, y0 + BLK + 4); F = np.array(np.load(d / src, mmap_mode='r')[:, ya:yb, X0:X1]).astype('f4')[idx]
+    ya, yb = max(0, y0 - 4), min(2048, y0 + BLK + 4); F = np.array(strip(d / src, X0, X1)[:, ya:yb]).astype('f4')[idx]
     T, H, W = F.shape; R = np.empty_like(F); IV = np.empty_like(F)
     for x0 in range(0, W, BLK):
         X = F[:, :, x0:x0 + BLK]; r, sg, s = C.block(X.reshape(T, -1), t, cfg, nz); shp = X.shape[1:]
