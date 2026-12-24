@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 14:26 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 14:40 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -14,6 +14,13 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S10 1-4 | slow | 1273.4, 1886.3 | 182.8969, -19.3955 at 1582.57 | 3.81, 0.01 | 34.1 | 7.7 | 22.8 | 2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object |
 | S30 1-4 | fast | 1725.8, 26.9 | 5.936, -4.1136 at 2129.21 | 17.52, 0.09 | 4.6 | 7.5 | 22.1 | Probably edge glow: at the CCD edge, blotchy parts, z at the threshold |
 | S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started |
+| S34 1-3 | fast | 1074.7, 8.7 | 133.7065, 11.1601 at 2241.41 | 17.85, -2.42 | 6.3 | 9.1 | 20.8 |  |
+| S34 1-3 | fast | 1343.0, 1127.7 | 130.7316, 5.4711 at 2241.41 | 6.42, 0.01 | 21.5 | 8.5 | 22.7 |  |
+| S34 1-3 | fast | 286.4, 1828.9 | 135.6025, 0.0384 at 2241.41 | 15.25, -2.0 | 6.8 | 8.1 | 22.6 |  |
+| S34 1-3 | fast | 101.7, 1446.0 | 137.0939, 1.9066 at 2241.41 | 10.5, -2.07 | 10.2 | 7.5 | 22.4 |  |
+| S34 1-3 | slow | 1602.1, 1601.4 | 128.6115, 3.1696 at 2241.44 | 3.73, -0.19 | 35.4 | 12.7 | 22.3 |  |
+| S34 1-3 | slow | 1133.3, 641.7 | 132.5608, 7.8535 at 2241.44 | 4.63, 0.23 | 28.1 | 8.5 | 22.7 |  |
+| S34 1-3 | slow | 1343.2, 1127.5 | 130.7321, 5.4722 at 2241.44 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -51,11 +58,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S28 1-4 | slow | 5 / 4 / 1 | 0 / 0 / 0 | 21.55 |  |
 | S36 1-4 | fast | 18 / 6 / 5 | 14 / 2 / 1 | 34.43 |  |
 | S36 1-4 | slow | 9 / 7 / 6 | 4 / 1 / 0 | 27.45 |  |
-| S34 1-3 | fast | not finished | | | |
-| S34 1-3 | slow | not finished | | | |
+| S34 1-3 | fast | 32 / 10 / 5 | 20 / 4 / 1 | 36.83 |  |
+| S34 1-3 | slow | 11 / 7 / 6 | 0 / 0 / 0 | 28.72 |  |
+| S34 1-4 | fast | not finished | | | |
+| S34 1-4 | slow | not finished | | | |
 
-- Sum, fast: forward 384 / 94 / 27, reversed 161 / 16 / 4
-- Sum, slow: forward 94 / 73 / 61, reversed 18 / 6 / 2
+- Sum, fast: forward 416 / 104 / 32, reversed 181 / 20 / 5
+- Sum, slow: forward 105 / 80 / 67, reversed 18 / 6 / 2
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -157,6 +166,18 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S36 1-4 | slow | fwd | 1829.0, 1722.1 | 3.85, -0.12 | 9.0 | 22.4 | MATCH 2014 XW40 V 22.0 |  |
 | S36 1-4 | slow | fwd | 540.9, 354.4 | 5.15, 0.57 | 7.9 | 22.4 | MATCH (523755) 2014 WZ508 V 22.2 |  |
 | S36 1-4 | slow | fwd | 831.7, 1707.7 | 3.78, 0.31 | 7.7 | 22.8 | MATCH (535993) 2015 BG519 V 22.4 |  |
+| S34 1-3 | fast | fwd | 1074.7, 8.7 | 17.85, -2.42 | 9.1 | 20.8 | nothing known |  |
+| S34 1-3 | fast | fwd | 1343.0, 1127.7 | 6.42, 0.01 | 8.5 | 22.7 | NEAR 2026 EH139 V 22.3; REPORTED GCT0147 V 22.9 |  |
+| S34 1-3 | fast | fwd | 569.0, 247.2 | 10.51, -0.51 | 8.1 | 22.7 | MATCH 2021 CP5 V 22.5 |  |
+| S34 1-3 | fast | fwd | 286.4, 1828.9 | 15.25, -2.0 | 8.1 | 22.6 | nothing known |  |
+| S34 1-3 | fast | fwd | 101.7, 1446.0 | 10.5, -2.07 | 7.5 | 22.4 | nothing known |  |
+| S34 1-3 | fast | rev | 220.5, 17.4 | -16.13, 3.69 | 7.6 | 21.8 | nothing known |  |
+| S34 1-3 | slow | fwd | 1602.1, 1601.4 | 3.73, -0.19 | 12.7 | 22.3 | NEAR 2026 ES136 V 21.9; WEAK 2016 AF402 V 23.9; WEAK 2016 EP398 V 23.9; WEAK 2017 BO239 V 23.2; WEAK 2026 EC124 V 24.0; WEAK 2015 BL641 V 23.6; WEAK 2015 BQ646 V 23.3 |  |
+| S34 1-3 | slow | fwd | 1087.6, 1508.6 | 3.33, 0.17 | 12.3 | 22.4 | MATCH (670857) 2014 BD70 V 22.0 |  |
+| S34 1-3 | slow | fwd | 1413.4, 861.0 | 4.11, 0.04 | 10.9 | 22.3 | MATCH (672947) 2014 YD50 V 21.8 |  |
+| S34 1-3 | slow | fwd | 1133.3, 641.7 | 4.63, 0.23 | 8.5 | 22.7 | WEAK 2026 DU90 V 22.7; WEAK 2026 GZ20 V 22.0; WEAK 2026 GN24 V 22.9 |  |
+| S34 1-3 | slow | fwd | 1099.2, 1942.0 | 3.8, -0.1 | 7.7 | 23.0 | MATCH 2026 AV33 V 22.6 |  |
+| S34 1-3 | slow | fwd | 1343.2, 1127.5 | 6.44, 0.01 | 7.6 | 22.6 | NEAR 2026 EH139 V 22.3; REPORTED GCT0147 V 22.9 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -294,3 +315,16 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S36 1-4 | slow | (535169) 2014 XX40 | 22.4 | 4.4 | 9, 404 | no |
 | S36 1-4 | slow | (535993) 2015 BG519 | 22.5 | 3.8 | 831, 1707 | 7.7 |
 | S36 1-4 | slow | 2026 EC122 | 22.5 | 3.5 | 789, 624 | no |
+| S34 1-3 | fast | C/2006 S3 (LONEOS) | 21.9 | 11.4 | 25, 1544 | no |
+| S34 1-3 | fast | 2026 EH139 | 22.3 | 6.5 | 1349, 1127 | no |
+| S34 1-3 | fast | 2021 CP5 | 22.5 | 10.5 | 570, 245 | 8.1 |
+| S34 1-3 | slow | 2026 ES136 | 21.7 | 3.8 | 1606, 1602 | 12.7 |
+| S34 1-3 | slow | 2026 GZ20 | 21.7 | 5.0 | 1264, 614 | no |
+| S34 1-3 | slow | (672947) 2014 YD50 | 21.9 | 4.1 | 1413, 860 | 10.9 |
+| S34 1-3 | slow | 2026 GV23 | 21.9 | 3.4 | 731, 854 | no |
+| S34 1-3 | slow | (670857) 2014 BD70 | 22.0 | 3.3 | 1088, 1508 | 12.3 |
+| S34 1-3 | slow | 2026 GV20 | 22.1 | 4.0 | 1714, 943 | no |
+| S34 1-3 | slow | 2026 EK137 | 22.1 | 3.0 | 799, 52 | no |
+| S34 1-3 | slow | 2026 GZ23 | 22.3 | 3.1 | 1261, 784 | no |
+| S34 1-3 | slow | 2026 EK133 | 22.4 | 3.8 | 669, 1061 | no |
+| S34 1-3 | slow | 2015 BG568 | 22.4 | 4.0 | 327, 1914 | 7.5 |
