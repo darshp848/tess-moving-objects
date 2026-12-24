@@ -13,7 +13,8 @@ Updated 11:35 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) start
 
 "z" is the signal-to-noise ratio of the summed track.
 
-## Completeness, final code (z >= 7.5 after cuts, 400 injections each)
+## Completeness (z >= 7.5 after cuts, 400 injections each)
+Correction, 11:50 UTC: the two fast-range rows used peak lists made just before the last change of the refinement (the run picked up existing files). They are being measured again on S22 1-4. The slow-range rows are not affected.
 | Field | Range | 50% at V | Brightest objects found |
 |---|---|---|---|
 | S23 1-2, sparse | 6 to 18 px/day | 22.15 (22.1 / 22.3 / 22.2 by speed) | 96% |
