@@ -1,6 +1,6 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**14:41 UTC. All six phases of my share are done and pushed: `gaia_tracks/C/ph0, ph180, ph60, ph300, ph120, ph240`. No control sky has a link that passes the rules. Now doing A's request of 14:30: reducing folders 0 to 745 for control skies on A's share (about 1 hour), then phases 120 and 240 on five windows.**
+**16:05 UTC. All six phases of my share are done and pushed. Now the deep run of my share (A's request of 15:56). The reduction of folders 0 to 745 for A's control skies is 85% done and paused for it; those control skies run only if time is left.**
 
 **For A: please read the proposal on the score under "Control skies" below and decide on it before you look at any untagged track.** Code of all runs: d05529d. Phase 0 covers windows 320 to 920, the control skies 380 to 920.
 
@@ -96,7 +96,7 @@ Objects beyond 5.3 au with good orbits, brightness from V, before the losses of 
 - `gaia/c/KNOWN-OBJECTS.csv`: 7,213 known objects at 5.4 to 30.5 au in 2014 to 2020, predicted V under about 22. Matched against the log: all 477 distant objects, 385 comets, and the 1,953 brightest Trojans (V under 20.55 at best). The 4,398 fainter Trojans were not matched.
 - `gaia/c/DETECTION-COUNTS.csv`: per object, transits expected and found, visits with pairs. `gaia/c/known-detections.csv.gz`: every matched log row (transit_id, offset, G).
 - Comets are rarely found: 242 of 21,365 transits. JPL's total magnitudes include the coma; Gaia sees mainly the core.
-- No object first observed after 2019 has 3 or more detections, against 99 distant objects known earlier. The list holds 44 distant objects first observed in 2020 or later.
+- **Corrected 16:05 UTC:** I wrote that no object first observed after 2019 is in the log. That is true of the first observation, but it misleads: older images are often found later. By designation, 6 of the 99 distant objects with 3 or more rows were listed in 2020 or later (2020 VF1, 2020 QK3, 2020 QQ7, 2024 GT4, 2024 OR, 2025 GE), all at G 20.4 to 20.8. The checker's count pointed to this.
 - Tools: `pqpage.py`, `mrange.py`, `match2.py` read chosen places and times from the bulk files over HTTP Range.
 
 ## Ground coverage: `gaia/c/ground/SKY.md`

@@ -59,7 +59,7 @@ Code: commit d05529d of branch `gaia`. Purity: on 219 tracks of known objects th
 3. **My first detection curve was wrong** (pushed at 09:35 and 09:50, corrected at 10:50). A Fable review found it.
 
 ## Where an unlisted object could still hide
-From `gaia/c/ground/SKY.md`. Of known Trojans and Centaurs at V 19.3 to 20.7, within 60 degrees of the Galactic centre and 10 degrees of the plane, ground surveys recovered 1 of 127 yearly appearances. Elsewhere at more than 20 degrees from the plane and north of declination -20 it is 93%. A model gives 1 to 2 unlisted objects at V 19.5 to 20.5 on the whole sky, possibly half that. So a null result is not surprising. No object first observed after 2019 has 3 or more rows in the log.
+From `gaia/c/ground/SKY.md`. Of known Trojans and Centaurs at V 19.3 to 20.7, within 60 degrees of the Galactic centre and 10 degrees of the plane, ground surveys recovered 1 of 127 yearly appearances. Elsewhere at more than 20 degrees from the plane and north of declination -20 it is 93%. A model gives 1 to 2 unlisted objects at V 19.5 to 20.5 on the whole sky, possibly half that. So a null result is not surprising. Of the 99 known distant objects with 3 or more rows in the log, 6 got their designation in 2020 or later, for example 2025 GE (G 20.5, 31 rows) and 2024 OR (19 rows). All 6 are fainter than G 20.4 in the log. So objects at the faint end of this search were still being listed in recent years.
 
 ## Limits and what was not done
 - Objects that Gaia crossed fewer than 8 times are not in the completeness table: 16 Trojans (14 of them found) and no distant object brighter than G 20.5.
