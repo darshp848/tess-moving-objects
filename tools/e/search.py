@@ -10,7 +10,9 @@ ap.add_argument('--reverse',action='store_true');ap.add_argument('--tag',default
 a=ap.parse_args(); sys.argv=['x',a.dir]
 import clean as C
 K=0.01720209895
-T=C.T;NT=C.NT;NG=C.NG; pj=json.load(open(f'{a.dir}/proj{a.tag}.json')); M=np.memmap(f'{a.dir}/nd{a.tag}.i2','i2','r',shape=(2,NT,NG,NG))
+T=C.T;NT=C.NT;NG=C.NG
+if os.path.exists(f'{a.dir}/proj{a.tag}.json'):   # absent when only the geometry is needed (inject.py)
+    pj=json.load(open(f'{a.dir}/proj{a.tag}.json')); M=np.memmap(f'{a.dir}/nd{a.tag}.i2','i2','r',shape=(2,NT,NG,NG))
 if a.rebin>1:
     grp=np.floor(T*24/a.rebin).astype(int); ids=np.unique(grp); R_=np.zeros((2,len(ids),NG,NG),'i2')
     def coadd(k):

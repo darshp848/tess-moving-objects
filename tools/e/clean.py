@@ -103,7 +103,7 @@ def project(k):
     n=map_coordinates(n,MAP,order=1,cval=0); d=map_coordinates(d,MAP,order=1,cval=0)
     d/=DREF; n/=np.sqrt(DREF); r=np.sqrt(np.maximum(d,1e-9)); n=np.clip(n,-CLIP*r,CLIP*r)
     d=np.minimum(d,30); n=np.where(d>1e-3,n,0)
-    out=np.memmap(DIR+f'/nd{TAG}.i2','i2','r+',shape=(2,NT,NG,NG)); out[0,k]=np.clip(np.rint(n*SN),-32000,32000); out[1,k]=np.rint(d*SD); return k
+    out=np.memmap(DIR+f'/nd{TAG}.i2','i2','r+',shape=(2,NT,NG,NG)); out[0,k]=np.clip(np.rint(n*SN),-32000,32000).reshape(NG,NG); out[1,k]=np.rint(d*SD).reshape(NG,NG); return k
 if __name__=='__main__':
     t0=time.time(); w,g=grid()
     p=DIR+'/ref.npz'
@@ -115,12 +115,13 @@ if __name__=='__main__':
     with ProcessPoolExecutor(4) as ex: BG=np.array(list(ex.map(bkg,range(NT),chunksize=8)))
     lev=np.median(BG,(1,2)); print('background',round(time.time()-t0),'range',lev.min(),lev.max(),flush=True)
     np.savetxt(DIR+'/bg.txt',np.c_[T,lev])
-    for n in ('fw','ww'):
+    RES=os.environ.get('RESUME')=='1'   # star subtraction already finished, only project
+    for n in ('fw','ww') if not RES else ():
         with open(DIR+f'/{n}{TAG}.f2','wb') as f: f.truncate(NT*NY*NX*2)
     medblocks(np.zeros((9,2,2),'f4'),np.array([[0,9]]))
     os.environ['OPENBLAS_NUM_THREADS']='1'
     with ProcessPoolExecutor(3) as ex:
-        for y in ex.map(block,range(0,NY,128)): print('rows',y,round(time.time()-t0),flush=True)
+        for y in ex.map(block,range(0,NY,128) if not RES else []): print('rows',y,round(time.time()-t0),flush=True)
     yy,xx=np.mgrid[0:NG,0:NG]; wd=g.wcs_pix2world(np.c_[xx.ravel(),yy.ravel()],0); xy=w.all_world2pix(wd,0,quiet=True); MAP=np.array([xy[:,1],xy[:,0]])
     B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=B[::40].astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
     print('project; one-bin noise of a point source (e-/s)',1/np.sqrt(DREF),flush=True)
