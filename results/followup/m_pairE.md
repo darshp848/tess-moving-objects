@@ -1,9 +1,9 @@
 # Pair E in DECam images: no star-like source at the predicted places
 
-Written 24 December 2026, 18:20 UTC. Pair E (A18 in the lead's list) is one orbit through three TESS sectors: S28 1-1, S68 1-2 and S96 1-1.
+Written 24 December 2026, 18:24 UTC. Pair E (A18 in the lead's list) is one orbit through three TESS sectors: S28 1-1, S68 1-2 and S96 1-1.
 
-**Result.** No DECam image shows it. **The ground images count strongly against a star-like object as bright as TESS says on this orbit. They do not prove that it is absent.**
-- An object of V about 21.6 would be missed in both wide looks with a chance of 4%. With all nights the chance is 2.4%. For V about 22.1 the numbers are 2.4% and 1.7%.
+**Result.** Eleven DECam images of eight nights (2017 to 2021) were searched. None shows it. **The ground images count strongly against a star-like object as bright as TESS says on this orbit. They do not prove that it is absent.**
+- An object of V about 21.6 would be missed in both wide looks with a chance of 4%. With all nights the chance is 2.2%. For V about 22.1 the numbers are 2.4% and 1.6%.
 - These numbers use the orbits allowed by the wider TESS errors (13" per sector) and the measured shares of planted stars found. They assume that misses on different nights are independent, and that one orbit links the three TESS peaks.
 - The images say less about a spread-out source: see below.
 
@@ -32,12 +32,12 @@ The rule was pushed at 18:08 UTC, before the look (commit 2afae1a4).
 | c4d_170604_102648 | r | 26.4 x 91.1 | 23.33 | 220 | 1 | 0 of 200 | 21.0: 80%; 21.5: 86%; 22.0: 92%; 22.5: 88%; 23.0: 68% | V 22.7 |
 | c4d_211119_004953 | z | 9.6 x 21.7 | 22.69 | 5 | 0 | 0 of 200 | 20.7: 88%; 21.2: 86%; 21.7: 92%; 22.2: 92%; 22.7: 52% | V 22.5 |
 
-- **19 November 2021, z: empty.** No source passes, down to the limit. Planted stars are found at 86 to 92% from z 20.7 to 22.2. A star-like object is excluded there to V 22.5. TESS gives about V 21.7 for that date.
-- **4 June 2017, r: no pass in the main range** (r 20.5 to 22.1). Planted stars are found at 80 to 92% from r 21.0 to 22.5. A star-like object is excluded there to about V 22.3, the end of the main range. TESS gives about V 21.3 for that date.
+- **19 November 2021, z: empty.** No source passes, down to the limit. Planted stars are found at 86 to 92% from z 20.7 to 22.2. A star-like object is excluded there to V 22.5. The TESS brightness gives about V 21.7 for that date (V 21.5 in August 2020, scaled with distance).
+- **4 June 2017, r: no pass in the main range** (r 20.5 to 22.1). Planted stars are found at 80 to 92% from r 21.0 to 22.5. A star-like object is excluded there to about V 22.3, the end of the main range, and to V 22.7 with the faint range, where only the source of the next point is left. The TESS brightness gives about V 21.3 for that date.
 - **One faint source passed the star-like points in June 2017 and failed the chance rule.** r 23.28, S/N 5.1, RA 305.641546 Dec -38.901310. In 144 of 200 shifted regions a source passes as well; at most 8 were allowed. It is also about 2 mag too faint. It is not evidence for pair E.
 - V is worked out with the colors of the Sun (V = r + 0.18, z + 0.32, i + 0.29). A redder object is brighter in these bands, so the limits are on the careful side. For g the careful side is a red object: V = g - 0.6.
 - The narrow regions had been looked at before, so this look was not fully blind.
-- **Sources in the regions that failed on width or brightness alone were checked too.** November 2021: 3, all there on other nights. June 2017: 89, of which 87 are there on other nights. The other two are cosmic rays. One (r 20.73) is a streak with pixel flag 5. The other (r 21.18, RA 305.693949 Dec -38.899286) has no flag, but it covers 2 to 3 pixels, 0.35 of the width of a star, so it is not light that came through the telescope.
+- **Sources in the regions that failed on width or brightness alone were checked too.** November 2021: 3, all there on other nights. June 2017: 89, of which 87 are there on other nights. The other two look like cosmic rays. One (r 20.73) is a streak with pixel flag 5. The other (r 21.18, RA 305.693949 Dec -38.899286) has no flag, but it covers 2 to 3 pixels, 0.35 of the width of a star, much sharper than any star in this image.
 
 ## Star-like source, narrow regions (5" errors): all nights
 These regions may be too small. They hold 33 to 55% of the wider set of orbits, so a miss here counts less.
@@ -45,6 +45,7 @@ These regions may be too small. They hold 33 to 55% of the wider set of orbits, 
 | exposure | band | sigma, arcsec | limit | sources in region | passing | shifted regions passing | planted stars found (band magnitude: share) | excluded at 80% or more |
 |---|---|---|---|---|---|---|---|---|
 | c4d_170604_102648 | r | 11.1 x 38.6 | 23.34 | 39 | 0 | 0 of 200 | 21.0: 79%; 21.5: 84%; 22.0: 62% | none at 80% |
+| c4d_170605_052657 | z | 11.0 x 38.5 | 21.72 | 22 | 0 | 0 of 200 | 20.7: 71%; 21.2: 70%; 21.7: 40% | none at 80% |
 | c4d_170703_095434 | g | 9.4 x 35.7 | 23.61 | 21 | 0 | 0 of 200 | 21.6: 90%; 22.1: 86%; 22.6: 81% | V 22.0 |
 | c4d_170808_014010 | z | 9.1 x 33.5 | 21.88 | 28 | 0 | 0 of 200 | 20.7: 81%; 21.2: 63%; 21.7: 38% | V 21.0 |
 | c4d_170808_032311 | z | 9.1 x 33.5 | 21.91 | 28 | 0 | 0 of 200 | 20.7: 51%; 21.2: 51%; 21.7: 45% | none at 80% |
@@ -52,15 +53,18 @@ These regions may be too small. They hold 33 to 55% of the wider set of orbits, 
 | c4d_191107_012713 | i | 5.5 x 16.7 | 22.89 | 6 | 0 | 9 of 200 | 20.8: 86%; 21.3: 90%; 21.8: 85% | V 22.1 |
 | c4d_191107_015141 | i | 5.5 x 16.7 | 22.54 | 4 | 0 | 1 of 200 | 20.8: 89%; 21.3: 87%; 21.8: 67% | V 21.6 |
 | c4d_201125_012857 | i | 4.2 x 16.3 | 22.75 | 6 | 0 | 0 of 200 | 20.8: 63%; 21.3: 74%; 21.8: 76% | none at 80% |
+| c4d_210922_040702 | z | 3.6 x 12.8 | 22.11 | 1 | 0 | 0 of 200 | 20.7: 84%; 21.2: 84%; 21.7: 76% | V 21.5 |
 | c4d_211119_004953 | z | 3.5 x 18.5 | 22.69 | 1 | 0 | 0 of 200 | 20.7: 94%; 21.2: 87%; 21.7: 95% | V 22.0 |
 
 - **No night passed.** July 2017 (g), November 2019 (i, two images) and November 2021 (z) are deep and clean.
+- 22 September 2021 (z) is empty too: 76 to 84% of planted stars are found, to a limit of z 22.1.
+- 5 June 2017 (z) reaches z 21.72. That is short of the 21.8 asked, so it does not count.
 - 8 August 2017 is weak: 38 to 81% found, and the third image is too shallow. A bright star lies in the region.
 - 25 November 2020 is weak: an i 15.8 star lies 8" from the place, and only 63 to 76% of planted stars are found.
 - In image c4d_191107_012713 9 of 200 shifted regions hold a passing source, one more than allowed. A single pass there would not have counted.
-- "Excluded" is the faintest planted star up to which at least 80% are found.
+- "Excluded" means: if the object lies in the region. It is the faintest planted star up to which at least 80% are found.
 
-## Spread-out source: not excluded
+## Spread-out source: mostly not excluded
 TESS pixels are 21" wide. A source with a broad halo could look like a point in TESS and be missed by a search for stars.
 
 | exposure | regions | 5-sigma limits by width | region hidden | passing | shifted regions passing | planted broad sources found |
@@ -97,6 +101,7 @@ TESS pixels are 21" wide. A source with a broad halo could look like a point in 
 - **One of my processes used 5.1 GB and was killed by the kernel at 17:18 UTC.** My limit was 2 GB. Another used about 6 GB and I stopped it. The survey run was not hit. The limit was then set to 1 GB for all my jobs. Two later runs of the broad search reached 1.07 and 1.10 GB, and for part of the first a paused job of mine held 0.34 GB more.
 - **The difference test of image A is not valid.** The subtraction kernel came out near zero, so nothing was subtracted. No number from it is used.
 - **The first broad-source test gave shares that are too high** (background boxes of 17", sources put in after the background step). The wide looks correct this. The other nights were not run again.
+- **Planted stars were added after the background had been measured.** For sources this small the effect should be small. It was not measured.
 - **The first rule used the DR10 catalog to reject sources.** That was wrong, because DR10 was made from some of these same images. It was changed at 17:45 UTC, before the looks at the three-sector places.
 - The first looks (two-sector regions, images A to E) gave no pass either. Their numbers are in the rules file.
 - The spot of g 19.7 in the July 2017 image, 9" from the narrow middle, is a cosmic ray: 0.27 star widths wide, pixel flag 5.
@@ -108,7 +113,7 @@ TESS pixels are 21" wide. A source with a broad halo could look like a point in 
 - The test for fainter sources (entry of 18:04) was run on the two wide looks only, not on July 2017 and November 2019.
 - Objects much redder or bluer than the Sun, strongly variable, or broader than 10" were not tested.
 - Whether a fault of the camera can make three peaks that follow one orbit was not tested here.
-- 15 April 2017 (z) was not looked at. 5 June 2017 (z) and 22 September 2021 (z, limit 22.1) were queued; if they are not in the table of narrow regions, they were not finished.
+- 15 April 2017 (z) was not looked at.
 
 ## Files
 - Rules with all dated entries: `results/followup/m_pairE_rules.txt`.

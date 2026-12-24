@@ -9,7 +9,7 @@ for m in ('21.3', '21.8'):
         best = np.zeros(len(X)); txt = ''
         for k in g:
             for src, reg in ((load(f'res3_{g[0]}.json'), N), (load(f'res6_{g[0]}.json'), W)):
-                if k not in src or src[k].get('limit', 0) < 21: continue
+                if k not in src or src[k].get('limit', 0) < 21 or not src[k]['injected'][m][1]: continue
                 r = reg[k]; tt, O = orb.ctio(np.array([r['mjd'] + r['exptime'] / 172800.]) + 2400000.5); a, d, _ = orb.seen(X, V, tt, O); e = (a[:, 0] - r['ra']) * np.cos(np.radians(r['dec'])) * 3600; n = (d[:, 0] - r['dec']) * 3600; iv = np.linalg.inv(np.array(r['cov']) + np.eye(2)); inside = iv[0, 0] * e**2 + 2 * iv[0, 1] * e * n + iv[1, 1] * n**2 < 5.99; s = src[k]['injected'][m]; c = inside * s[0] / s[1]; best = np.maximum(best, c); txt += ' %s: inside %.2f, found %d of %d;' % ('wide' if reg is W else 'narrow', inside.mean(), *s)
                 if reg is W: Pw *= 1 - c
         if txt: P *= 1 - best; print('  ', g[0], txt, 'chance to be found %.2f' % best.mean())

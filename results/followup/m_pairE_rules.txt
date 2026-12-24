@@ -179,3 +179,7 @@ Entry 24 December 2026, 18:20 UTC: results of the wide regions
  Spread-out: November 2021 no peak in the region (34 of 200 shifted). June 2017 6 peaks pass the points, 200 of 200 shifted regions pass, so the rule is FAILED on chance. The peaks are two cosmic rays and the r 23.28 source.
  Changes of code after this rule was pushed, none to the rule: planted stars are searched only near their places; at most about 250 stars set the zero point; the cut of the June 2017 broad search was made smaller (E-W 241", N-S 236") to save memory.
  The two exposures count against a star-like object on this orbit. Details: m_pairE.md.
+
+Entry 24 December 2026, 18:24 UTC: last narrow looks
+ 22 September 2021 (z): no pass, limit 22.11, planted stars found 76 to 84%, 0 of 200 shifted. 5 June 2017 (z): no pass, limit 21.72, too shallow to count (21.8 asked).
+ 15 April 2017 (z) was not looked at. The fainter test of 18:04 was run only on the two wide looks. No ground night passed the rule.
