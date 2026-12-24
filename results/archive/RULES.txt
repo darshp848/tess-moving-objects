@@ -215,3 +215,6 @@ PEAK 4, LCO 1 m series (frames of another programme, public since January 2023),
 2021-12-29 23:33 W84 RA 80.77182 Dec +39.71115  1 sigma 0.13 x 0.11" PA 92  motion -3.45 E -0.60 N "/h
 2022-01-01 21:50 W84 RA 80.68590 Dec +39.69828  1 sigma 0.13 x 0.11" PA 92  motion -3.36 E -0.65 N "/h
 2022-01-05 21:07 W84 RA 80.57271 Dec +39.67904  1 sigma 0.13 x 0.11" PA 91  motion -3.23 E -0.73 N "/h
+
+PEAK 3 outside DECam and CFHT, result (14:07:20 UTC): peak3/RESULTS.md. Six nights pass: SDSS 2004-12-15, Pan-STARRS 2010-02-21, 2011-03-25, 2012-03-14, 2012-04-01, 2014-05-05. One orbit with the 11 DECam positions. LCO 2020-06-12 and WFI 2016-04-07 stay below 5.
+EMPTY-SKY TEST in the deep Pan-STARRS stacks (g r i): p4_stack_fixed.json, s17_stack_fixed.json. At the 7 places of peak 4 the highest S/N within 1" is 2.6, at the 27 places of the S17 object 3.9 (2.8 at the place itself). A fixed source as bright as the measured one would give 5.5 to 12 and 7 to 24.
