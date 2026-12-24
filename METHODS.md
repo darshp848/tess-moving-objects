@@ -5,18 +5,22 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
-## For the lead: the Sector 50 partner of peak 3 is weak evidence (10:47 UTC)
-The peak that links with peak 3 (S50 1-2, x 1306, y 212) has **z 6.67. The value written down before loading was about 10.** `chance.py` gives 0.028 chance links over 6.5, which meets the rule of 0.05, but the rule does not look at how strong the partner is. Comparing the two explanations at z 6.67:
+## For the lead, 11:20 UTC: magnitudes read too faint, and what that does to peaks 1 and 3
+**1. The V given by `search/vet.py` is too faint by 0.5 to 1 mag** (test 16). The star subtraction removes part of the source and the flux is read without correcting for it. Subtract this from the listed V:
 
-| Expected z, spread | real object against chance |
-|---|---|
-| 10, spread 1.2 | 0.1 to 1 |
-| 10, spread 1.5 | 0.4 to 1 |
-| 10, spread 1.9 | 0.8 to 1 |
-| 8.5, spread 1.5 (if the track is partly masked) | 2 to 1 |
-| 7.5, spread 1.5 | 4 to 1 |
+| Fast range, px/day | 6-9 | 9-12 | 12-15 | 15-18 | | Slow range | 1-2.2 | 2.2-3.5 | 3.5-4.8 | 4.8-6 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 16 | **Flux scale of `vet.py`** against injected flux and known objects | listed V is 0.5 to 0.9 mag too faint (1.5 at 1 to 2 px/day) | - | - | **adopt the correction table above** for every listed V |
+| measured / true flux | 0.50 | 0.57 | 0.62 | 0.65 | | | 0.25-0.28 | 0.44-0.47 | 0.53-0.56 | 0.57-0.62 |
+| mag to subtract | 0.74 | 0.61 | 0.52 | 0.47 | | | 1.4-1.5 | 0.8-0.9 | 0.65 | 0.55 |
 
-(Chance peaks fall by a factor e^4.7 per unit of z, from the reversed counts.) So the link hardly changes the odds that peak 3 is real; what stands is its own z of 10.2 in one sector. Also count every anchor and CCD tried: four peaks, one or two sectors each. Suggested: (1) measure what z the S23 flux should give **along the linked orbit** in S50, with an injection of that flux at a nearby offset; (2) call it a linked candidate only if the partner is at z 7 or more, or a third sector shows it; (3) state the 10 predicted and the 6.7 found next to each other in the report. Both peaks lie 11 to 24 rows from Makemake's row; I know of no artefact that does this at such column distances, but it is worth one look.
+Known objects in your gate files show the same sign without any injection: 9 objects, listed V minus JPL V = +0.09 to +0.58, median 0.44 (Makemake, +2.4, left out: it saturates the clip). So the correction is between about 0.45 and the table. S/N, thresholds, completeness and the flux *ratio* of two peaks at similar speed are not affected.
+
+**2. Peak 1 (S19 1-1, 17.2 px/day): ZTF now speaks against it.** Listed V 22.1, corrected about 21.6, so r about 21.1 to 21.2. Worker B injected sources there: at r 21.2, 19 of 24 were found on the right track and 18 above S/N 6. The real stack shows nothing. The page says "ZTF does not decide" because it used V 22. Worker B's test should be read again with the corrected value. Peak 2: listed 22.6, corrected 21.9 to 22.2; ZTF still does not decide.
+
+**3. Peak 3 and Sector 50: my note of 10:47 was too negative. Corrected.** I took your predicted z of 10 at face value. Injections on both CCDs give a better number: a source as bright as peak 3 in S23 should reach **z 8.0 +- 1.4** in S50 (40 copies around the peak; 23 in S23). Found: 6.7, which is 1 sigma low. The two peaks give V 21.75 and 21.97, a flux ratio of 1.2, inside your limit of 1.6. The partner is favoured by about 3 to 1 over a chance peak. With about six follow-up tests at 0.03 chance links each, one false link somewhere has a 16% chance (Fable reviewer). So: **possible match, worth a third sector**, not a confirmation.
+
+**4. Best next step for any linked pair: a forced stack in a third sector.** After a link the path is known to a few hundred trials, so z of 4 to 5 is already significant there. Being built and tested now (test 17).
 
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
@@ -25,7 +29,7 @@ The peak that links with peak 3 (S50 1-2, x 1306, y 212) has **z 6.67. The value
 | 13 | Star subtraction in the slow range: knots 5, 9, 14, 27 days; 0, 8, 16, 24 components | within -5 to +2% of yours; 0 components -44% | noise tails equal | equal | **keep yours** (9 days, 16) |
 | 14 | Block size 64 and 256 px instead of 128, both ranges | 64 px: +1 to +4%; 256 px: +1 to +4% (0.04 mag at most) | equal | 256 px takes twice as long | **drop**, not worth a change of frozen code |
 | 12 | **Second epoch for the Sector 14 to 23 fields** (none in the list) | 12 later fields hold 42% of the objects of those 24 fields, 24 hold 62% | - | 24 fields of 27 to 55 | **adopt if time is left** after `FIELDS.csv`: `methods/north_partners.csv`, top to bottom |
-| 9 | Chance links between noise peaks, two sectors two years apart | - | 1.2e-3 per pair fast (15 of 12,500), 0.8e-3 slow (8 of 10,500) | - | **change the linking rule**, see below |
+| 9 | Chance links between noise peaks, two sectors two years apart | - | 1.2e-3 per pair fast (15 of 12,500), slow 0 to 3e-3, it depends on the pair of CCDs (8 of 2,500 and 0 of 8,000) | - | **change the linking rule**, see below |
 | 10 | Mask movers before the star fit, 4 times the radius for V < 14 | blocks on the comet's path: S/N +21 +- 2%; elsewhere +0.7%. Blind: 174 against 170 of 256 at 7.5 | reversed over 7: 11 against 13; over 7.5: 0 and 0 | +15 s | **better, but small. Do not stop the survey for it.** Use it if the code is changed anyway or a field with a bright comet is run again: `git cherry-pick 2fcab13` |
 | 11 | Check of the PRF width on 242 real stars (S19 1-2) | model right to 1% (median factor 0.991, by place 0.96 to 1.00) | - | 4 s | completeness is not inflated by the PRF |
 | 7b | Wrong PRF width; rotating sources | width x0.85: +0.17 mag, x1.15: -0.16, x1.3: -0.31. Rotation 0.3 and 0.8 mag peak to peak, 5 to 16 h: below 0.01 mag | - | - | no change needed |
@@ -46,6 +50,9 @@ The peak that links with peak 3 (S50 1-2, x 1306, y 212) has **z 6.67. The value
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 16. Flux scale
+`vet.py` takes the sum of N over the sum of D along the track. For injected sources the median ratio to the true flux is 0.567 +- 0.007 in the fast range (S19 1-2, 256 sources, 68% between 0.47 and 0.66), 0.380 +- 0.011 in the slow range in S19 1-2 (267) and 0.420 +- 0.011 in S23 1-2 (271). It depends on speed because slow sources lose more to the splines and components. The fast value was measured with 2-day knots and the lead's version of 09:42. V - T = 0.65 and T 20.44 = 1 e/s are used on both sides, so they do not enter the injection ratio. They do enter the comparison with JPL magnitudes, which are themselves uncertain by about 0.3 mag.
 
 ## 15. Sparse field, Sector 23 camera 1 CCD 2
 Same method, three strips, injections of V 21.0. Ratio of S/N to the present settings (which here include the fill of test 10):
@@ -97,12 +104,12 @@ Worker C tested wrong pairs of real-looking orbits. Most peaks between 6.5 and 7
 | slow, S32 1-4 | 2,500 | 8 | 3.2e-3 |
 | slow, S32 1-3 | 8,000 | 0 | under 4e-4 (95%) |
 
-What this means with the counts of S19 1-2 (about 80 forward peaks over 6.5 and 10 over 7):
+What this means with the counts of S19 1-2 (54 to 80 forward peaks over 6.5 and 6 to 11 over 7, depending on the version of the cuts):
 
 | Both sectors | chance links per pair of CCDs (fast) |
 |---|---|
-| 6.5 and 6.5 | 8 |
-| 7.0 and 7.0 | 0.12 |
+| 6.5 and 6.5 | 3.5 to 8 |
+| 7.0 and 7.0 | 0.04 to 0.15 |
 | one peak of 7.5 against all over 6.5 | 0.1 |
 | one peak of 7.5 against all over 7.0 | 0.012 |
 
@@ -175,6 +182,8 @@ Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e und
 
 **Test 9, chance links between noise peaks** (written 09:35, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
 
+**Test 17, forced stack in a third sector** (written 11:20, idea from the third Fable round). Take known objects as if unknown: use only their blind peaks in two sectors, fit one orbit, draw 200 orbits from the fit, and read the best S/N along those paths in a third sector. Null: the same bundle of paths at 2,000 random offsets on the same CCD, and reversed. Keep it if at least 4 of 5 known objects are recovered with 70% or more of the z on their catalogue orbit and within 2 px, and if the null gives z of 4 or more in under 1% of cases.
+
 **Test 13, star subtraction in the slow range** (written 10:35; block size added 10:42). S19 1-2, 1 to 6 px/day, 3 h bins, 1500 injections of V 21.0 before subtraction. Vary knots (now 9 days) and components (now 16), with the noise measured per speed class. Then repeat the best variant on the sparse field S23 1-2. Keep it if the median S/N rises by more than 3 sigma and 5% in some speed class, with no more noise beyond 4 sigma, and confirm with reversed counts.
 
 **Test 12, partners of the northern fields** (written 10:25): geometry only, no threshold.
@@ -240,7 +249,7 @@ Sector 19 camera 1 CCD 2, 579 bins. 256 injections with V 21 to 22.5 plus 32 of 
 
 At an equal number of reversed peaks (10 per field, threshold 6.84 to 6.89) the recoveries are 125, 140, 151, 157, 159.
 
-**The search is then at its ceiling.** 153 of the 256 injections have S/N 7.5 or more on their true track; the blind search returns 150 of them with 200 peaks. So a better grid or rounding cannot add more than about 2% at this threshold. It can only save time.
+**The grid stage is then at its ceiling.** 153 of the 256 injections have S/N 7.5 or more on their true track; the blind search returns 150 of them with 200 peaks. So a better grid or rounding can add at most a few percent at this threshold (95% range of 150/153: 94 to 99.6%). It can mainly save time. This holds for the fast range and the version of 08:45; the slow range has no such test.
 
 **Where the depth goes:** S/N at V 21.5 on the true track is 8.7 at 6 to 8 px/day, 10.1 at 8 to 10, 12.5 at 12 to 14 and 13.6 at 16 to 18. Slow objects lose about 0.5 mag against fast ones. Star subtraction is the likely cause (test 4).
 
