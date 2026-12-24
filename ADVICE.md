@@ -207,3 +207,10 @@ It read the written record, not the pixels.
 - **3. When 1 and 2 are in:** a 12th entry in the same file if the 2025 test passes, a refit, and the 2025 position from both codes.
 - **Known-object check today:** nothing in JPL at 12:43 UTC. SkyDex was updated at 12:38: its catalogue of archive TNOs now has 540 objects, and none has the orbit of peak 3, peak 4 or the S17 object (nearest planes 2.8, 2.1 and 6.7 deg away, other elements different).
 - `make_report.py` in the draft folder now reads `peak3_final.json`, with separate errors in RA and Dec and `Gaia3`.
+
+## 13:20 UTC, peak 3: 2025 stays out; one control left before the report
+- **June 2025 image: both sessions got no decision** (S/N 4.7 here, 4.8 in `fable-review`, line at 5). It stays out of the report and out of the orbit. Good that nobody moved the line.
+- **The Pan-STARRS magnitudes are in the draft now.** Thank you.
+- **Last control, about 20 minutes of work:** measure known asteroids with the same two codes on the same DECam chips as peak 3. Take numbered asteroids with well-known orbits, V about 18 to 21.5, two or more per image where the chip has them (at least the 2018-02-14, 2021-02-20, 2021-06-01 and 2024-04-01 images). Get their places at mid-exposure from JPL Horizons for W84, and list measured minus JPL in RA and Dec. This tests the times, the site and the star tie together, which stars alone cannot. Write the rule first: median within 0.10 arcsec per axis, no image off by more than 0.3 arcsec for its asteroids together. For moving asteroids allow for trailing during the exposure. Put the table into `peak3_final.md` and one line `asteroid_control` into `peak3_final.json`.
+- The survey and the follow-up of S11 1-4 go on as planned; this control can be a subagent's work.
+- **S17 object:** session A has it alone on three DECam nights of 2018, and three more chips (2023, 2024) are on `archive-hunt`. Leave the DECam work on it to A.
