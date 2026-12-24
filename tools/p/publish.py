@@ -11,14 +11,25 @@ rev = [r for r in L if r['kind'] == 'rev' and not r['noisy']]; rsh = [r for r in
 cnt = lambda q, c, d=1, m=None: sum(r['c1'] <= c and bright(r) and (m is None or rng(r) == m) for r in q) / d
 C2 = {}
 cf = lite.C / 'c2.json'; C2 = json.load(open(cf)) if cf.exists() else {}
-def c2(r):
-    """Expected chance links of the first peak summed over all lists it was tried against (computed once per peak and set of lists)."""
-    t = R['tried'].get(str(r['na']), []); k = '2' + r['A'] + '|' + ' '.join(sorted(map(str, t)))
+def world():
+    import link_all as LA
+    if not hasattr(world, 'L'): world.L, q = LA.load(); LA.setup(world.L, q); world.P = {t['id']: t for t in q if t['dir'] == 'fwd'}
+    return LA, world.L, world.P
+def fine(r):
+    """c1 again with many more random places (60,000 placed, up to 1,000 fitted) and its counting error; once per pair of lists."""
+    k = f"fine {r['A']} {P[r['nb']]['key']}"
     if k not in C2:
-        import link_all as LA, desk
-        if not hasattr(c2, 'L'): c2.L, c2.P = LA.load(); LA.setup(c2.L, c2.P); c2.P = {q['id']: q for q in c2.P if q['dir'] == 'fwd'}
-        f = [c2.L[tuple(q)] for q in t if tuple(q) in c2.L]; S = desk.Src(c2.P[r['A']], {g.meta['sector']: g.pk0 for g in f}); C2[k] = float(sum(LA.chance1(S, g, np.random.default_rng(3), 12000, 60)[0] for g in f)); json.dump(C2, open(cf, 'w'))
+        LA, LL, PP = world(); import desk; g = LL[tuple(P[r['nb']]['key'])]; S = desk.Src(PP[r['A']], {g.meta['sector']: g.pk0}); c, nl, nfit = LA.chance1(S, g, np.random.default_rng(11), 60000, 1000); C2[k] = [c, c / max(nl, 1)**.5]; json.dump(C2, open(cf, 'w'))
     return C2[k]
+def c2(r):
+    """c1 of this pair plus the expected chance links of the first peak in all other lists it was tried against."""
+    t = [q for q in R['tried'].get(str(r['na']), []) if q != P[r['nb']]['key']]; k = f"rest {r['A']} not {P[r['nb']]['key']} " + ' '.join(sorted(map(str, t)))
+    if k not in C2:
+        LA, LL, PP = world(); import desk; f = [LL[tuple(q)] for q in t if tuple(q) in LL]
+        S = desk.Src(PP[r['A']], {g.meta['sector']: g.pk0 for g in f}) if f else None; C2[k] = float(sum(LA.chance1(S, g, np.random.default_rng(3), 20000, 150)[0] for g in f)); json.dump(C2, open(cf, 'w'))
+    return C2[k] + fine(r)[0]
+for r in un:
+    if r['c1'] < .1: r['c1raw'] = r['c1']; r['c1'], r['c1e'] = fine(r)
 def verdict(r):
     a, b = cnt(rev, r['c1']), cnt(sh, r['c1'], N)
     if not bright(r): return 'fails on brightness' if r['dV'] is not None else 'brightness unknown'
@@ -37,7 +48,7 @@ o = [f'# Links between sectors (session P, round of {now} UTC, 24 December 2026)
      f'Check: {len(same)} links join a known object with itself in another sector; {len(cross)} links join a known object to something else' + (': ' + '; '.join(f"{r['A']} ({r['ka']}) with {r['B']} ({r['kb']}), c1 {r['c1']:.3f}" for r in cross) if cross else '') + '.', '', '## Links without a known object, c1 below 0.05', '| First peak | Second peak | z | Speed px/day | Orbit | chi2/3 | dV | c1 | c2 | desk (a) / (a2) / (b) | Verdict |', '|---|---|---|---|---|---|---|---|---|---|---|']
 top = sorted([r for r in un if r['c1'] < .05], key=lambda r: r['c1']); more = []
 for r in top:
-    a, b = P[r['na']], P[r['nb']]; nt = S.get((r['A'], r['B'])); o.append(f"| {r['A']} | {r['B']} | {r['za']:.1f}, {r['zb']:.1f} | {a['v']:.2f}, {b['v']:.2f} | r {r['r']:.1f} +- {r['sigma_r']:.1f}, a {r['a']:.1f}, e {r['e']:.2f}, i {r['i']:.1f} | {r['chi2']:.1f} | {r['dV'] if r['dV'] is not None else '?'} | {r['c1']:.3f} | {c2(r):.2f} | {cnt(rev, r['c1']):.0f} / {cnt(rsh, r['c1'], N):.1f} / {cnt(sh, r['c1'], N):.1f} | {verdict(r)} |"); more.append(f"- {r['A']} with {r['B']}: pictures {png(a)}; {png(b)}." + (' ' + nt if nt else ''))
+    a, b = P[r['na']], P[r['nb']]; nt = S.get((r['A'], r['B'])); o.append(f"| {r['A']} | {r['B']} | {r['za']:.1f}, {r['zb']:.1f} | {a['v']:.2f}, {b['v']:.2f} | r {r['r']:.1f} +- {r['sigma_r']:.1f}, a {r['a']:.1f}, e {r['e']:.2f}, i {r['i']:.1f} | {r['chi2']:.1f} | {r['dV'] if r['dV'] is not None else '?'} | {r['c1']:.3f} +- {r['c1e']:.3f} | {c2(r):.2f} | {cnt(rev, r['c1']):.0f} / {cnt(rsh, r['c1'], N):.1f} / {cnt(sh, r['c1'], N):.1f} | {verdict(r)} |"); more.append(f"- {r['A']} with {r['B']}: pictures {png(a)}; {png(b)}." + (' ' + nt if nt else ''))
 o += ['', 'c2 is the sum of c1 over all lists the first peak was tried against. "desk" is the number of links at least this good, brightness included, that the null lists give.', ''] + more
 rest = [r for r in un if r['c1'] >= .05]; o += ['', f'Other links without a known object: {len(rest)} with c1 of 0.05 or more. They are at chance level and are kept only in `results/part-linker/links.json`.']
 # chains: orbits joined by a third sector
@@ -71,7 +82,7 @@ hd = '''# Next fields: which unsearched CCDs would settle the most open peaks (s
 Newest list first; take the first free field of the newest list. Claim it as usual. Run the pipeline unchanged.
 **Value** = sum over open peaks of (weight of the peak) x (share of its orbits on the CCD) / (1 + expected chance links / 0.05). Weight: 0.8 at z 10 and more, 0.6 at 9, 0.4 at 8, 0.15 below; other weights with reasons in `tools/p/states.csv`. The ranking divides by the square root of the time.
 **Boxes** hold 95% of the bound orbits that fit the track's line within its errors. All boxes, with the time they were written and the state of the field then, are in `BOXES.csv`; a line there is never changed. A match needs z >= 6.5, the box widened by 15 px, the speed within 0.5 px/day, one orbit for both, and fewer than 0.05 chance links.
-Fields near the ecliptic and far from opposition are counted at one fifth: main-belt asteroids there slow down to under 25 px/day and fill the peak lists. The expected chance uses the length and speeds of the lists so far, so it is too low for such fields.
+Fields near the ecliptic and far from opposition are counted at one fifth: main-belt asteroids there slow down to under 25 px/day and fill the peak lists. The expected chance uses the length and speeds of the lists so far, so it is too low for such fields. Elsewhere it is rough: against four pairs of lists searched since, it was right within a factor of 2 or 3 twice, and 7 and 17 times too low in the other two (`tools/p/test_ahead.py`). The measured c1 in `LINKS.md` is the one that counts.
 A box with an expected chance over 0.05 cannot make a linked candidate alone. It can still show a peak that a third sector then tests.
 '''
 nf_ = W / 'NEXT-FIELDS.md'; prev = nf_.read_text().split('\n## ', 1)[1] if nf_.exists() and '\n## ' in nf_.read_text() else ''; nf_.write_text(hd + '\n' + '\n'.join(b) + '\n' + ('\n## ' + prev if prev else '')); print(now, 'links c1<.05:', len(top), 'new boxes', nb, 'best', best[:5])

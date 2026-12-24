@@ -9,19 +9,20 @@ import lite
 from lite import link, ephem, known
 from search import orbit
 GM = link.GM
-days = orbit.sector_days; H = {}
+PROCS = int(__import__("os").environ.get("LINK_PROCS", 2)); days = orbit.sector_days; H = {}
 
 
 def cloud(tr, n=500, seed=1):
     """Parameters of link.model, one row per orbit."""
-    rng = np.random.default_rng(seed); L = tr['line']; D = link.Data([tr]); k = int(round(D.t0 - link.PT[0])); sun, sv = link.PP[k, 0], (link.PP[k + 1, 0] - link.PP[k - 1, 0]) / 2; out = []; W = []
+    import link_all; lim = link_all.tol(tr) if link_all.TOL else None; rng = np.random.default_rng(seed); L = tr['line']; D = link.Data([tr]); k = int(round(D.t0 - link.PT[0])); sun, sv = link.PP[k, 0], (link.PP[k + 1, 0] - link.PP[k - 1, 0]) / 2; out = []; W = []
     # calibrate a,b,da,db on a few distances, then a smooth curve in g for each radial speed (one Newton step is exact enough after that)
-    N = 6 * n; g = 1 / np.exp(rng.uniform(np.log(4.5), np.log(150), N)); f = rng.uniform(-1, 1, N); tm = (L['start'] + L['stop']) / 2 - D.t0; t = D.t - D.t0; A = np.linalg.pinv(np.stack([np.ones(len(t)), t], 1))
+    N = 6 * n; g = 1 / np.exp(rng.uniform(*((np.log(4.5), np.log(150)) if not lim else (max(np.log(3.5), np.log(tr['delta']) - lim), np.log(tr['delta']) + lim)), N)); f = rng.uniform(-1, 1, N); tm = (L['start'] + L['stop']) / 2 - D.t0; t = D.t - D.t0; A = np.linalg.pinv(np.stack([np.ones(len(t)), t], 1))
     for i in range(N):
         ve = np.sqrt(2 * GM * g[i]); p = np.array([0, 0, 0, 0, g[i], f[i] * ve * g[i]])
         for _ in range(3): q = A @ (D.Y - D.pred(p)); p[:2] += q[0]; p[2:4] += q[1]
         dr = rng.normal(0, L['sigma_rate'] / link.AS, 2); p[2:4] += dr; p[:2] += rng.normal(0, L['sigma_pos'] / link.AS, 2) - dr * tm; u = p[0] * D.F[0] + p[1] * D.F[1] + D.F[2]; x = D.o0 + u / g[i] - sun; v = (p[2] * D.F[0] + p[3] * D.F[1] + p[5] * u) / g[i] - sv; r = np.linalg.norm(x)
         if v @ v * r / (2 * GM) >= .98: continue
+        if lim and abs(np.log(np.linalg.norm(u) / g[i] / tr['delta'])) > lim: continue
         out.append(p); W.append((1 / g[i] / np.sqrt(2 * GM / r))**2)
     if len(out) < 20: return D, np.array(out)
     W = np.array(W); j = rng.choice(len(out), n, p=W / W.sum()); return D, np.array(out)[j]
@@ -71,9 +72,10 @@ def one(a):
 
 class Fake:
     """A CCD nobody has searched yet, with a typical peak list: straight tracks with the pixel velocities of peaks found elsewhere."""
-    def __init__(self, s, c, k, peaks):
+    def __init__(self, s, c, k, peaks, m):
+        self.m = m
         q = H[s, c, k]; self.meta = dict(sector=s, cam=c, ccd=k); self.w = known.wcs_of(q); self.mode = 'x'; self.tref = (q['t0'] + q['t1']) / 2; h = (q['t1'] - q['t0']) / 2; self.t = np.linspace(self.tref - h, self.tref + h, 61); self.cen = link.frame_at(*self.w.all_pix2world([[1023.5, 1023.5]], 0)[0]); self.pk0 = (self.t[0] + 2457000, self.t[-1] + 2457000); self.pk = dict(fwd=[], rev=[]); e, n = ecl(self.cen[2]); pix = lambda d: np.array(known.sky2pix(self.w, *known.unit2sky((self.cen[2] + d) / np.linalg.norm(self.cen[2] + d))))[:, 0]; g = 1e-3; J = np.stack([pix(g * e) - pix(-g * e), pix(g * n) - pix(-g * n)], 1) / (2 * g) * 21 / link.AS
-        for p in peaks: v = J @ p['ecl']; h = dict(x=1000., y=1000., z=p['z'], vx=v[0], vy=v[1], delta=0., va=v[0], vb=v[1], tx=0, ty=0); t = self.track(h); t['h'] = h; self.pk['fwd'].append(t)
+        for p in peaks: v = J @ p['ecl']; h = dict(x=1000., y=1000., z=p['z'], vx=v[0], vy=v[1], delta=0., va=v[0], vb=v[1], tx=0, ty=0); t = self.track(h); t.update(h=h, delta=p['delta'], key=['', self.m]); self.pk['fwd'].append(t)
     def tile(self, h):
         f = self
         class T:
@@ -89,7 +91,7 @@ def chance_ahead(a):
     import desk, link_all as A
     tr, (s, c, k), pool, nlist, seed = a; rng = np.random.default_rng(seed)
     if not pool: return None
-    f = Fake(s, c, k, [pool[i] for i in rng.choice(len(pool), min(24, len(pool)), replace=False)])
+    f = Fake(s, c, k, [pool[i] for i in rng.choice(len(pool), min(24, len(pool)), replace=False)], pool[0]['key'][1])
     if f.pk0[0] < tr['line']['start']: return None if True else 0
     S = desk.Src(tr, {s: f.pk0}); r = A.chance1(S, f, rng, 5000, 40)[0]; return r * 2 / len(f.pk['fwd']) * nlist
 
@@ -142,7 +144,7 @@ if __name__ == '__main__':
         q = next((v for (f, m, x, y), v in st.items() if f == p['key'][0] and m == p['key'][1] and abs(x - p['x']) < 4 and abs(y - p['y']) < 4), None); p['w'] = float(q['weight']) if q else .8 if p['z'] >= 10 else .6 if p['z'] >= 9 else .4 if p['z'] >= 8 else .15; p['state'] = q['state'] if q else 'open'
         if p['kind'] == 'bad' and not q: p['w'] = 0.; p['state'] = 'artefact or residue (field owner)'
         O.append(p)
-    with Pool(4) as p: rows = p.map(one, [(dict(q), S if q['w'] > 0 else []) for q in O], chunksize=1)
+    with Pool(PROCS) as p: rows = p.map(one, [(dict(q), S if q['w'] > 0 else []) for q in O], chunksize=1)
     print(len(O), 'peaks without a match,', sum(map(len, rows)), 'peak-field rows', f'{time.time()-t0:.0f} s', flush=True)
     fw = [q for q in R['peaks'] if q['dir'] == 'fwd' and not q['known']]; nl = {m: np.median([sum(1 for q in R['peaks'] if tuple(q['key']) == (f, m) and not q['known'] and q['dir'] == d) for f, mm, *_ in R['lists'] if mm == m for d in ('fwd', 'rev')]) for m in ('fast', 'slow')}
     jobs = []; back = []
@@ -151,8 +153,8 @@ if __name__ == '__main__':
         for r in rr:
             r['mode'] = 'fast' if r['fast'] > .5 else 'slow'; pool = [q for q in fw if q['key'][1] == r['mode'] ]; r['chance'] = None
             if o['w'] > 0 and r['frac'] >= .15 and r['sector'] > o['sector'] : jobs.append((dict(o), (r['sector'], r['cam'], r['ccd']), pool, max(nl[r['mode']], 4), 7)); back.append(r)
-    cf = lite.C / 'ahead_chance.json'; CC = json.load(open(cf)) if cf.exists() else {}; key = lambda j: f"{j[0]['id']} {j[1]}"; todo = [j for j in jobs if key(j) not in CC]       # one value per peak and field, from the lists at the time it was first asked
-    with Pool(4) as p: CC.update({key(j): c for j, c in zip(todo, p.map(chance_ahead, todo, chunksize=2))})
+    cf = lite.C / ('ahead_chance2.json' if __import__('link_all').TOL else 'ahead_chance.json'); CC = json.load(open(cf)) if cf.exists() else {}; key = lambda j: f"{j[0]['id']} {j[1]}"; todo = [j for j in jobs if key(j) not in CC]       # one value per peak and field, from the lists at the time it was first asked
+    with Pool(PROCS) as p: CC.update({key(j): c for j, c in zip(todo, p.map(chance_ahead, todo, chunksize=2))})
     cf.write_text(json.dumps(CC, default=float))
     for r, j in zip(back, jobs): c = CC[key(j)]; r['chance'] = None if c is None else round(c, 3)
     json.dump(dict(time=time.strftime('%H:%M', time.gmtime()), peaks=[dict(o, rows=r) for o, r in zip(O, rows)], nlist=nl), open(sys.argv[2], 'w'), default=float); print('written', f'{time.time()-t0:.0f} s')

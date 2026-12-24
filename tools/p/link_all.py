@@ -46,7 +46,7 @@ def load():
             for h in J['peaks'][d]:
                 if not (h['good'] and h['z'] >= ZMIN): continue
                 n = [q['name'] for q in h.get('known', []) if q['sep'] < 3 and q.get('V', 0) < 23.5] if d == 'fwd' else []; n += [q[2] for q in K.get(key, []) if np.hypot(q[0] - h['x'], q[1] - h['y']) < 2] if d == 'fwd' else []
-                t = f.track(h); t.update(h=h, key=key, dir=d, known=n[0] if n else None, V=vest(J, h)[0], n=len(P)); P.append(t); f.pk[d].append(t)
+                t = f.track(h); t.update(h=h, delta=h['delta'], key=key, dir=d, known=n[0] if n else None, V=vest(J, h)[0], n=len(P)); P.append(t); f.pk[d].append(t)
     return L, P
 
 
@@ -72,13 +72,40 @@ def init(shifts):
     NS = shifts; setup(*load())
 
 
-def pair_fits(S, f, at, cand, Y, sig, rng):
+def pair_fits(S, f, at, cand, Y, sig, dl):
     """Screen rows Y (one sigma pair for all) and fit the ones that pass. cand(i) gives the full track of row i."""
     W = desk.precision(at, sig); c = desk.chi(at, W, Y); m = c.min(1); out = []
     for i in np.where(m < desk.LIM)[0]:
         q = desk.quick(S, cand(i), at[0][np.argsort(c[i])])
-        if link.verdict(q) == 'LINK': out.append((i, q))
+        if link.verdict(q) == 'LINK' and far_ok(S.tr, dict(cand(i), key=f.key, delta=dl), q): out.append((i, q))
     return out, int((m < desk.LIM).sum())
+
+
+TOL = json.load(open(lite.R / 'tools/p/dist_tol.json')) if (lite.R / 'tools/p/dist_tol.json').exists() else None
+
+
+def tol(t):
+    """95% limit of |ln(distance fitted inside the sector / true distance)| from the injections of delta_test.py, by range and z."""
+    r = TOL[t['key'][1]]; return next(v for zmax, v in r if t['z'] < zmax)
+
+
+def dists(ta, tb, q):
+    """Distance from TESS at both mid times on the joint orbit."""
+    a, b = (ta, tb) if ta['line']['start'] < tb['line']['start'] else (tb, ta); D = link.Data([a, b]); p = np.array(q['par']); rho = 1 / p[4]; u = p[0] * D.F[0] + p[1] * D.F[1] + D.F[2]; x = D.o0 + rho * u; w = rho * (p[2] * D.F[0] + p[3] * D.F[1]) + rho * p[5] * u; o = []
+    for t in (ta, tb):
+        tm = (t['line']['start'] + t['line']['stop']) / 2; X = link.propagate(x, w, D.t0, np.array([tm - rho / link.C]), link.PT[0], link.PP, link.MASS)[0, :3]; o.append(float(np.linalg.norm(X - lite.ephem.tess([tm])[0])))
+    return o
+
+
+def far_ok(ta, tb, q):
+    """Protocol version 2: the joint orbit must agree with the distance that the curve inside each sector gave."""
+    return TOL is None or all(abs(np.log(d / t['delta'])) < tol(t) for d, t in zip(dists(ta, tb, q), (ta, tb)))
+
+
+def near(S, ta, at):
+    """Grid points whose distance is allowed by A's own curve (with one grid step to spare)."""
+    if TOL is None: return at
+    k = abs(np.log(1 / S.par[at[0], 4] / ta['delta'])) < tol(ta) + .1; return tuple(q[k] for q in at)
 
 
 def dmag(ta, tb, q):
@@ -95,11 +122,12 @@ def chance1(S, f, rng, n=12000, maxfit=150):
     """Expected number of links of A with unrelated peaks of this list (PROTOCOL-P c1). Returns c1 and its counts."""
     B = f.pk['fwd'] + f.pk['rev']
     if not B: return 0., 0, 0
-    fr = f.cen; at = S.at(f.meta['sector'], fr); nl = 0.; per = max(1, n // len(B)); tot = 0; nfit = 0; hits = []
+    fr = f.cen; at = near(S, S.tr, S.at(f.meta['sector'], fr)); nl = 0.; per = max(1, n // len(B)); tot = 0; nfit = 0; hits = []
     if not len(at[0]): return 0., 0, 0
     for tb in B:
         h = tb['h']; x, y = rng.uniform(0, 2048, (2, per)); Y, _ = many(f, h, x - h['x'], y - h['y']); tot += per; W = desk.precision(at, (tb['line']['sigma_pos'], tb['line']['sigma_rate'])); c = desk.chi(at, W, Y); m = c.min(1); hits += [(tb, x[i] - h['x'], y[i] - h['y'], at[0][np.argsort(c[i])[:60]]) for i in np.where(m < desk.LIM)[0]]
-    k = rng.permutation(len(hits))[:maxfit]; nl = sum(link.verdict(desk.quick(S, moved(f, *hits[i][:3]), hits[i][3])) == 'LINK' for i in k); fr_ = nl / max(len(k), 1) * len(hits) / tot; return fr_ * len(B) / 2, nl, len(k)
+    k = rng.permutation(len(hits))[:maxfit]; nl = 0
+    for i in k: q = desk.quick(S, moved(f, *hits[i][:3]), hits[i][3]); nl += link.verdict(q) == 'LINK' and far_ok(S.tr, hits[i][0], q); fr_ = nl / max(len(k), 1) * len(hits) / tot; return fr_ * len(B) / 2, nl, len(k)
 
 
 def job(a):
@@ -108,22 +136,22 @@ def job(a):
     S = desk.Src(ta, sec); C1 = {}
     def rec(kind, f, tb, q, shift=None):
         if f.key not in C1: C1[f.key] = chance1(S, f, rng, *((40000, 400) if kind in ('real', 'rev') else ()))
-        out.append(dict(kind=kind, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb.get('n', nb), ka=ta['known'], kb=kb, za=ta['z'], zb=tb['z'], c1=C1[f.key][0], c1n=C1[f.key][1:], dV=dmag(ta, dict(tb, V=vb), q), noisy=LL[ta['key']].noisy or f.noisy, shift=shift, **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
+        out.append(dict(kind=kind, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb.get('n', nb), ka=ta['known'], kb=kb, za=ta['z'], zb=tb['z'], c1=C1[f.key][0], c1n=C1[f.key][1:], dV=dmag(ta, dict(tb, V=vb), q), dist=dists(ta, tb, q), noisy=LL[ta['key']].noisy or f.noisy, shift=shift, **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
     for f in todo:
-        at = S.at(f.meta['sector'], f.cen)
+        at = near(S, ta, S.at(f.meta['sector'], f.cen))
         if not len(at[0]) or np.abs(at[1][:, :2]).max(1).min() > np.radians(12): continue
         d = ta['dir']; tried.append(f.key)
         for tb in f.pk[d]:
             nb, kb, vb = tb['n'], tb['known'], tb['V']; sg = (tb['line']['sigma_pos'], tb['line']['sigma_rate']); h = tb['h']
             a = rng.uniform(0, 2 * np.pi, 6 * NS); r = rng.uniform(100, 400, 6 * NS); dx, dy = r * np.cos(a), r * np.sin(a); ok = (abs(h['x'] + dx - 1024) < 1024) & (abs(h['y'] + dy - 1024) < 1024); dx, dy = np.r_[0, dx[ok][:NS]], np.r_[0, dy[ok][:NS]]
-            Y, _ = many(f, h, dx, dy); L, _ = pair_fits(S, f, at, lambda j: tb if j == 0 else moved(f, tb, dx[j], dy[j]), Y, sg, rng)
+            Y, _ = many(f, h, dx, dy); L, _ = pair_fits(S, f, at, lambda j: tb if j == 0 else moved(f, tb, dx[j], dy[j]), Y, sg, h['delta'])
             for j, q in L: rec(('real' if j == 0 else 'shift') if d == 'fwd' else ('rev' if j == 0 else 'revshift'), f, tb, q, int(j))
     return out, tried
 
 
 def run(procs=4, shifts=10, log=print):
     """Only list pairs that are not in the cache (by content of both files) are computed. Names of known objects are put on afterwards."""
-    t0 = time.time(); L, P = load(); setup(L, P); cf = lite.C / f'pairs_{shifts}.pkl'; C = pickle.load(open(cf, 'rb')) if cf.exists() else {}; jobs = []
+    t0 = time.time(); L, P = load(); setup(L, P); cf = lite.C / f'pairs{"2" if TOL else ""}_{shifts}.pkl'; C = pickle.load(open(cf, 'rb')) if cf.exists() else {}; jobs = []
     for A in L.values():
         t = A.pk['fwd'] + A.pk['rev']; todo = [B.key for B in L.values() if t and hasattr(B, 'pk0') and B.pk0[0] > A.pk0[1] and (A.sha, B.sha) not in C]
         if todo: jobs += [(q['n'], todo) for q in t]
@@ -150,6 +178,6 @@ def run(procs=4, shifts=10, log=print):
 
 if __name__ == '__main__':
     pr, sh = int(sys.argv[2]) if len(sys.argv) > 2 else 4, int(sys.argv[3]) if len(sys.argv) > 3 else 10; L, P, R, tr = run(pr, sh)
-    info = lambda t: dict(id=t['id'], key=list(t['key']), sector=t['sector'], dir=t['dir'], x=t['h']['x'], y=t['h']['y'], z=t['h']['z'], vx=t['h']['vx'], vy=t['h']['vy'], v=float(np.hypot(t['h']['vx'], t['h']['vy'])), V=t['V'], known=t['known'], src=L[t['key']].src, line=t['line'], noisy=L[t['key']].noisy)
+    info = lambda t: dict(id=t['id'], key=list(t['key']), sector=t['sector'], dir=t['dir'], x=t['h']['x'], y=t['h']['y'], z=t['h']['z'], vx=t['h']['vx'], vy=t['h']['vy'], v=float(np.hypot(t['h']['vx'], t['h']['vy'])), V=t['V'], delta=t['delta'], known=t['known'], src=L[t['key']].src, line=t['line'], noisy=L[t['key']].noisy)
     json.dump(dict(time=time.strftime('%H:%M', time.gmtime()), shifts=sh, lists=[[*k, L[k].src, L[k].noisy] for k in L], peaks=[info(t) for t in P], links=R, tried={str(k): [list(q) for q in v] for k, v in tr.items()}), open(sys.argv[1], 'w'), default=float)
     print('links', {k: sum(r['kind'] == k for r in R) for k in ('real', 'rev', 'shift', 'revshift')})
