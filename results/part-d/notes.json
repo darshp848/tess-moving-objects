@@ -16,10 +16,12 @@
  "s0033_1_4_fast_fwd_1253_335": "residue: steps in the running S/N, dark patches, wide shape; V 20.8 for z 9.5 means a noisy place",
  "s0001_1_4_fast_fwd_1123_1221": "residue: wide, most of the signal in the first sixth",
  "s0001_1_4_fast_fwd_1257_1069": "unexplained, at the threshold",
- "s0001_1_4_slow_fwd_950_1504": "unexplained or GCT0130; second look in S28 1-4, rule in results/followup/s1_1_4_slow_two_peaks.md",
- "s0001_1_4_slow_fwd_308_1154": "probably 2025 NA550 (34-day arc): 1.3 px after a shift of 0.19 deg along its orbit; second look in S28 1-4",
+ "s0001_1_4_slow_fwd_950_1504": "GCT0130 (reported by G. Cerati, no designation): its orbit fixed at this peak predicts the blind S28 1-4 peak (949.6, 1470.5) to 2.1 px",
+ "s0001_1_4_slow_fwd_308_1154": "probably 2025 NA550 (34-day arc), 1.3 px after a shift of 0.19 deg; not seen in S28 1-4, where z near 7 was expected",
  "s0038_1_3_fast_fwd_1650_1522": "unexplained; clean point source, steady growth, r about 18.5 au; no match in S11 1-3 and 1-4 (95% of orbits): results/followup/s38_1_3_1650_1522.md",
  "s0038_1_3_fast_fwd_1127_858": "residue: elongated, asteroid 1999 CA4 and comet C/2020 J1 (V 13.8) cross",
  "s0038_1_3_fast_fwd_291_1434": "at the threshold; star residue in parts 4 to 6",
- "s0038_1_3_fast_fwd_-1_1345": "2010 EU65 probably (NEAR), at the CCD edge"
+ "s0038_1_3_fast_fwd_-1_1345": "2010 EU65 probably (NEAR), at the CCD edge",
+ "s0038_1_4_fast_fwd_1022_1328": "star residue: long streaks in parts 2 and 5",
+ "s0038_1_4_slow_fwd_1231_1320": "unexplained point source; no match in S11 1-4 (96% of orbits): results/followup/s38_1_4_1231_1320.md"
 }

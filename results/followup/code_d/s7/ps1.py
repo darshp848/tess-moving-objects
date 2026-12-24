@@ -4,7 +4,7 @@ from astropy.io import fits; from astropy.wcs import WCS; from scipy.ndimage imp
 sys.path[:0]=['/home/user/fu','/home/user/fu/tools/b']; import archives as A
 O='/home/user/data/fu/s0007_1_3_slow_1666_1976/dec/'; a=sys.argv[1:]
 for n,ra,de in zip(a[::3],map(float,a[1::3]),map(float,a[2::3])):
-    t=requests.get('https://ps1images.stsci.edu/cgi-bin/ps1filenames.py',params=dict(ra=ra,dec=de,filters='griz',type='stack'),timeout=(10,60)).text.splitlines(); h=t[0].split()
+    t=requests.get('https://ps1images.stsci.edu/cgi-bin/ps1filenames.py',params=dict(ra=ra,dec=de,filters='riz',type='stack'),timeout=(10,60)).text.splitlines(); h=t[0].split()
     for l in t[1:]:
         r=dict(zip(h,l.split())); fn=O+f"ps1_{n}_{r['filter']}.fits"
         if not os.path.exists(fn):

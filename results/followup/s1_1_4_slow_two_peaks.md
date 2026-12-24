@@ -21,3 +21,14 @@ Orbit clouds from Sector 1 alone, all bound orbits, forward and backward (`searc
 - The whole standard search is run, and the field counts as a survey field.
 
 **13:32:** worker M claimed S28 1-4 at 13:27, after this rule was pushed (13:09 by the server clock). I stopped my own run of it before any search. M's peak lists are used for the test.
+
+## Sector 28 camera 1 CCD 4: result (13:54)
+Lists from worker M (`origin/survey-m`, `results/part-b/s0028_1_4_slow.json`). Slow range: 5 forward peaks with z >= 6.5 after cuts, no reversed one.
+
+**Peak P: match, and it is GCT0130.** The only peak in P's box is (949.6, 1470.5), z 6.7, 4.42 px/day (Sector 1: 4.41).
+- The orbit published for GCT0130 (G. Cerati's list; a 39.203, e 0.2718, i 14.086 deg) has no place along the orbit. I fixed that one number with the Sector 1 peak. The orbit then passes 1.8 px from the Sector 1 peak and predicts Sector 28, two years and about 5 deg later, at (949.0, 1472.5). Measured: (949.6, 1470.5), **2.1 px away**. Predicted V 22.3, speed 4.4 px/day. r 30.8 au in 2018, 31.3 au in 2020.
+- The box was 1187 x 48 px. A chance peak within 2.1 px of a place written by another person's orbit is very unlikely.
+- The orbit is a two-body path (`code_d/orbit_two_places.py`), good to some arcsec over two years.
+- So P is an object **already reported by someone else**, without a designation that we know of. Not our find. It was found blind in both sectors.
+
+**Peak Q: no match.** Nothing with z >= 6.5 in Q's box, although it held 100% of the orbits. 2025 NA550, shifted to fit Q, would be near (608, 1027). Known 2013 MA12 fell from z 8.5 in Sector 1 to 7.2 in Sector 28, so Q would be expected near 7 and could be missed. The identification with 2025 NA550 stays probable, not tested.
