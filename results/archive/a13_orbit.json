@@ -1,0 +1,14 @@
+{
+"name": "A13",
+"state": [
+-13.276706411973286,
+25.36454210557805,
+24.350138976335987,
+-0.002589233333887927,
+-0.0018929660594369014,
+-0.0011012692753650266
+],
+"epoch": 2458855.5,
+"cov": null,
+"source": "identity2/results/A13_orbit_final.json of branch identity-2 (ground places 2015 to 2017 and ZTF), 24 December 2026"
+}

@@ -8,7 +8,7 @@ def sess():
     return _loc.s
 import fcntl, contextlib
 @contextlib.contextmanager
-def slot(n=3):     # never more than n requests at once from all processes together
+def slot(n=int(os.environ.get("CSS_SLOTS", 3))):     # never more than n requests at once from all processes together
     fs = [open(f'{DIR}slot{i}', 'w') for i in range(n)]; got = None
     while got is None:
         for f in fs:

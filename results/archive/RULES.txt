@@ -370,3 +370,8 @@ RULE 17:57:04 UTC, EXTRA: A14 and A11 in the Mt Lemmon images. This is outside t
   THE SUM, main test, no search: all nights that satisfy c and f, at the exact predicted place. PASS: S/N of 5 or more, no shifted set as high, brightness ratio 0.6 to 1.4. Against the object: ratio below 0.4 with an error of 0.1 or less.
   Single nights: as before. All nights are reported.
   A11 places (17:59:21 UTC, before any pixel at A11): a11_css_places.csv, 52 Mt Lemmon nights and one Bok night (2025-01-23). The Bok night follows change 4: other Bok nights of the field show where fixed light is; if there are fewer than 3 such images, the night is only reported. No error axes: the orbit file has no covariance (its page says 1.4" x 0.2" for the end of 2026).
+  FOUR MORE (18:03:15 UTC): A21, A13, A5, A4, in this order as far as the time goes. The advice of 17:55 UTC on `lead` asks for it. No pixel at any of them has been opened. Same program, conditions, sum test and pass line as for A14 and A11.
+  Orbits, not changed, none holds a Catalina image: A21 s0006_548_1259_ztf.json (survey-e, last fit, ZTF only), A13 A13_orbit_final.json (identity-2), A5 s0007_784_1742_ztf.json (survey-e, last fit, ZTF only), A4 p1_their.json (lead, ground places only).
+  Search radius 1.5" for A21 and A5 (ZTF orbits), 1.0" for A13 and A4. Expected G = r: A21 21.95, A13 22.45, A5 22.13, A4 22.45, scaled with distance.
+  Not tried: A8 (TESS and ZTF disagree by 11", so no exact place), A9 and A16 (places too uncertain for a test without a search), A26 (far south: Dec about -28 in 2020).
+  The places come as NAME_css_places.csv, each pushed before the pixels of that object.
