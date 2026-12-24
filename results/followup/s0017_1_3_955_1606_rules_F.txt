@@ -34,3 +34,9 @@ C. Not allowed to change after results are seen: thresholds above, the order of 
 
 NOTE 12:31 UTC: the first version of this file carried the times "13:12" and "13:10". They were typed from a wrong guess of the clock, not read from it.
 The commit time (12:26:45 UTC) is the true one. Nothing else was changed. Order kept: rules pushed, then the first ZTF request (12:28:06, log of fz.py).
+
+AMENDMENT 1, 13:05 UTC (machine clock), before any image of the shell 130-500 gave a number (the run was killed for lack of memory while loading them; the log holds no test line for that shell).
+   Reason: the half-width w was taken from the most distant of 400 chain orbits. A few stray orbits of the chain lie 9 sigma out (sigma along the path is 25 arcsec one year away,
+   the most distant orbit 220 arcsec), so cutouts of 1600 arcsec were asked for and 8.6 GB were used.
+   Change: w = the half-width that holds 98% of the fitted orbits (largest of the east and north offsets from the median place). R1 = max(15, 1.5 w), R2 = max(60, 4 w) stay.
+   Orbits that fall outside a cutout count as zero for the peak and for the shifted places alike. Nothing else changes. The 2019-season results (shells up to 130 days) stand as run.
