@@ -1,0 +1,9 @@
+4 nights, 0 wrong: 60 arcs, flagged by chi-square 5, by the night test 0, by either 5
+4 nights, 1 wrong: 60 arcs, flagged by chi-square 57, by the night test 49, by either 57
+4 nights, 2 wrong: 60 arcs, flagged by chi-square 59, by the night test 45, by either 59
+5 nights, 0 wrong: 60 arcs, flagged by chi-square 8, by the night test 3, by either 10
+5 nights, 1 wrong: 60 arcs, flagged by chi-square 59, by the night test 59, by either 60
+5 nights, 2 wrong: 60 arcs, flagged by chi-square 58, by the night test 29, by either 58
+6 nights, 0 wrong: 60 arcs, flagged by chi-square 12, by the night test 4, by either 13
+6 nights, 1 wrong: 60 arcs, flagged by chi-square 60, by the night test 60, by either 60
+6 nights, 2 wrong: 60 arcs, flagged by chi-square 60, by the night test 25, by either 60

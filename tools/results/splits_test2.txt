@@ -1,6 +1,6 @@
 assumed scatter, arcsec {'F52': 0.106, 'F51': 0.094, 'W84': 0.119, '304': 0.136, '568': 0.084, 'T14': 0.15}
-TRUE arcs, real positions: flagged by version 2 15/200 = 7.5% | version 1 66/200 = 33.0% | chi-square alone 53/200 = 26.5%
-TRUE arcs, artificial noise: flagged by version 2 0/200 = 0.0% | version 1 0/200 = 0.0% | chi-square alone 0/200 = 0.0%
+TRUE arcs, real positions: flagged by version 3 59/200 = 29.5% | version 2 15/200 = 7.5% | version 1 66/200 = 33.0% | chi-square alone 53/200 = 26.5%
+TRUE arcs, artificial noise: flagged by version 3 0/200 = 0.0% | version 2 0/200 = 0.0% | version 1 0/200 = 0.0% | chi-square alone 0/200 = 0.0%
    2013 FY27 v2 3/40 = 7.5% v1 20/40 = 50.0% chi 17/40 = 42.5% cover {'r': 1.0, 'a': 1.0, 'e': 1.0, 'i': 1.0}
    2014 EZ51 v2 2/40 = 5.0% v1 7/40 = 17.5% chi 4/40 = 10.0% cover {'r': 0.975, 'a': 0.975, 'e': 0.95, 'i': 0.975}
    471143 v2 4/40 = 10.0% v1 19/40 = 47.5% chi 16/40 = 40.0% cover {'r': 0.975, 'a': 1.0, 'e': 1.0, 'i': 0.775}

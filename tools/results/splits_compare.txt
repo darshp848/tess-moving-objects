@@ -1,3 +1,9 @@
+tools/results/splits_test1b.json 33 of 320 true arcs flagged by version 2; chi-square limit with the same count: chance under 1.7e-07
+  0.5-1 arcsec off, 62 arcs: night test 29, chi-square 41
+  1-2 arcsec off, 55 arcs: night test 47, chi-square 53
+  2-3 arcsec off, 24 arcs: night test 24, chi-square 24
+  3-30.1 arcsec off, 179 arcs: night test 177, chi-square 178
+  flagged true arcs: [('2015 RR245', '2011-06-12 F51'), ('2015 RR245', '2014-08-30 F51'), ('2015 RR245', '2010-10-14 F51'), ('2012 VP113', '2011-10-22 568'), ('54598', '2010-10-13 F51'), ('54598', '2010-07-23 F51'), ('54598', '2025-11-03 F51'), ('54598', '2025-11-03 F51'), ('54598', '2010-10-13 F51'), ('54598', '2013-11-06 F51'), ('120347', '2021-10-26 F52'), ('120347', '2018-07-25 F51'), ('120347', '2023-10-09 F51'), ('120347', '2017-08-26 568'), ('120347', '2024-09-13 F52'), ('120347', '2015-12-21 F51'), ('120347', '2015-12-29 F51'), ('120347', '2021-10-06 F51'), ('120347', '2018-07-25 F51'), ('2011 KT19', '2014-05-22 568'), ('2011 KT19', '2014-05-22 568'), ('2011 KT19', '2014-05-22 568'), ('2011 KT19', '2014-05-22 568'), ('2011 KT19', '2021-05-11 F51'), ('2011 KT19', '2014-05-22 568'), ('2011 KT19', '2014-05-22 568'), ('2010 WG9', '2013-12-10 F51'), ('2010 WG9', '2011-01-12 F51'), ('2010 WG9', '2013-12-10 F51'), ('2010 WG9', '2011-12-06 F51'), ('2010 WG9', '2011-01-12 F51'), ('2010 WG9', '2013-12-10 F51'), ('2010 WG9', '2013-12-10 F51')]
 tools/results/splits_test2.json 15 of 200 true arcs flagged by version 2; chi-square limit with the same count: chance under 1.2e-06
   0.5-1 arcsec off, 38 arcs: night test 19, chi-square 33
   1-2 arcsec off, 27 arcs: night test 22, chi-square 27
