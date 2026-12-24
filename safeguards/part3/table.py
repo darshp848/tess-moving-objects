@@ -10,6 +10,6 @@ for n in 'A20_S1 A20_S29 A18_S28 A18_S68 A8_S2 A8_S44 A14_S20 A14_S47 A15_S20 A1
     g2 = a['G2'] if a else 'not tested'
     if a and g2 in ('pass', 'fail'): g2 += ' (' + ', '.join(f"{k} {v['flux']} +- {v['err']}, S/N {v['sn']}" for k, v in a['own']['sides'].items()) + ')'
     if g2 == 'not testable': g2 = 'not testable (no output edge crossed)'
-    v = 'incomplete' if not (a and b) else 'copy?' if a['G1'] == 'flag' or a['G2'] == 'fail' or b['G4'] == 'flag' else 'no copy found' if not nc else 'no copy found, not all covered'
+    v = 'incomplete' if not (a and b) else 'copy?' if a['G1'] == 'flag' or a['G2'] == 'fail' or b['G4'] == 'flag' else 'no copy found; G3 flag stands by the letter of the rule' if not nc and b['G3'] == 'flag' else 'no copy found' if not nc else 'no copy found, not all covered'
     L.append(f"| {o} | {s} | {a['G1'] if a else 'not tested'} | {a['largest_frac_above_300F']*100:.1f}% | {m['median_over_F']} +- {m['err_over_F']} (CCD {m['ccd']} {m['output']}, {m['orient']}) | {g2} | {g3} | {b['G4'] if b else 'not tested'} | {', '.join(nc) or 'none'} | {v} |" if a else f'| {o} | {s} | not tested | | | not tested | {g3} | {b["G4"]} | G1, G2 | incomplete |')
 t = '\n'.join(L); s = open(H + 'NOTES.md').read(); s = re.sub(r'<!-- table -->.*<!-- end -->', lambda _: '<!-- table -->\n' + t + '\n<!-- end -->', s, flags=re.S); open(H + 'NOTES.md', 'w').write(s); print(t)
