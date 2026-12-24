@@ -1,7 +1,7 @@
 """Predicted places on the Legacy viewer CCDs: S/N inside the region, same place on other nights, shifted places. check.py FITFILE ref:mjd_mid ..."""
 import sys,pickle,re,numpy as np
 sys.path[:0]=['/home/user/fu','/home/user/fu/tools/b','/home/user/tess-moving-objects/results/followup/code_d/s7']
-from fit import *; from scipy.ndimage import maximum_filter,gaussian_filter; import warnings; warnings.filterwarnings('ignore')
+from fit import *; from scipy.ndimage import maximum_filter,gaussian_filter,binary_dilation; import warnings; warnings.filterwarnings('ignore')
 def cloud(s,lo,hi): C=f.Cloud.__new__(f.Cloud); Q=orbit.pack(fr,s,np.zeros(len(s))); C.O=orbit.Orbits(Q['bary'],Q['jd'],T7+lo-20,T7+hi+20,h=8.); C.T0=T7; return C
 def smap(name,ra,de,half,lay='ls-dr10'):
     a,w=f.ccd_image(name,lay,D+'ccd'); x,y=[int(round(float(v))) for v in w.all_world2pix(ra,de,0)]
@@ -9,6 +9,10 @@ def smap(name,ra,de,half,lay='ls-dr10'):
     y0,x0=max(0,y-half),max(0,x-half); s=np.array(a[y0:y+half+1,x0:x+half+1],float)
     if min(s.shape)<40: return None
     bad=~np.isfinite(s)|(s==0); med=np.median(s[~bad]); s=np.where(bad,0,s-med); G=gaussian_filter(s,1.7); sd=1.48*np.median(abs(G[~bad]-np.median(G[~bad]))); yy,xx=np.indices(s.shape); r,d=w.all_pix2world(xx+x0,yy+y0,0); return G/sd,r,d,s,bad
+def ok_(bad,_=None):
+    """Pixels with no bad pixel and no CCD edge within 3 arcsec (the border of the cutout counts as an edge)."""
+    b=np.pad(bad,1,constant_values=True); return ~binary_dilation(b,iterations=11)[1:-1,1:-1]
+def a_shape(n): return None
 def one(C,ref,mjd,nother=12,log=True):
     U=C.at(mjd,'decam'); m=U.mean(1); ra,de=[float(v) for v in known.unit2sky(m/np.linalg.norm(m))]; E,N=f.offsets(U,ra,de); cv=np.cov(E,N)+np.eye(2)*.12**2; iv=np.linalg.inv(cv); L=np.sqrt(np.linalg.eigvalsh(cv)[::-1]); near=f.legacy_at(ra,de); me=[q for q in near if q[1]==ref]
     print('==',ref,'pred %.6f %.6f 1 sigma %.2f x %.2f"'%(ra,de,*L),'exposures here',len(near),flush=True)
@@ -17,15 +21,15 @@ def one(C,ref,mjd,nother=12,log=True):
     if q is None: print('   edge'); return None
     sn,R,Q,im,bad=q; c=np.cos(np.radians(de)); X,Y=(R-ra)*c*3600,(Q-de)*3600; ch=lambda x,y: iv[0,0]*x*x+2*iv[0,1]*x*y+iv[1,1]*y*y; lim=max(5.99,(.5/L[1])**2); ot=[]
     for n_,rf in [z for z in near if abs(int(z[1][4:10])-int(ref[4:10]))>0][:nother]:
-        try: m=smap(n_,ra,de,half+8)
+        try: m=smap(n_,ra,de,half+14)
         except Exception as e: continue
-        if m is not None: ot.append((rf,*m[:3]))
+        if m is not None: ot.append((rf,*m[:3],ok_(m[4],a_shape(n_))))
     pk=[]
     for a,b in zip(*np.where((sn==maximum_filter(sn,7))&(sn>=4.))):
         v=[]
         for o_ in ot:
             g=np.hypot((o_[2]-R[a,b])*c,o_[3]-Q[a,b])*3600<.6
-            if g.any() and (o_[1][g]!=0).all(): v.append(o_[1][g].max())
+            if g.any() and o_[4][g].all(): v.append(o_[1][g].max())
         pk.append((X[a,b],Y[a,b],sn[a,b],max(v) if v else np.nan,len(v),R[a,b],Q[a,b],a,b))
     tr=[p for p in pk if p[2]>=5 and p[4]>=3 and p[3]<3.5]; rng=np.random.default_rng(1); cnt=0
     for _ in range(50):
