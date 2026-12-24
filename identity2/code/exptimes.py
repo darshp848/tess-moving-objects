@@ -24,4 +24,4 @@ for k, v in R.items():
     if k not in J: continue
     mid = v['mjd'] + v['exptime'] / 2 / 86400; ra, de, se, sn = legacy.place(mid + 2400000.5)
     if inside(ra[0], de[0], J[k]['poly']): hit.append(dict(ccd=k, **v, mid=mid, ra=float(ra[0]), dec=float(de[0]), sig=[round(float(se[0]), 1), round(float(sn[0]), 1)]))
-hit.sort(key=lambda h: h['mid']); print(len(R), 'exposures with times;', len(hit), 'held the place'); [print('  ', h['ccd'], str(np.datetime64('1858-11-17') + int(h['mid'])), h['exptime'], 's', h['file'].split('/')[-1], '%.5f %+.5f' % (h['ra'], h['dec']), h['sig']) for h in hit]; json.dump(hit, open(A[4], 'w'), indent=0)
+hit.sort(key=lambda h: h['mid']); print(len(R), 'exposures with times;', len(hit), 'held the place'); [print('  ', h['ccd'], str(np.datetime64('1858-11-17') + int(h['mid'])), h['exptime'], 's', h['file'].split('/')[-1], '%.5f %+.5f' % (h['ra'], h['dec']), h['sig']) for h in hit]; json.dump(hit, open(A[4], 'w'), indent=0); json.dump(R, open(A[4].replace('exp_', 'times_'), 'w'))

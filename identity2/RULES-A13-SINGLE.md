@@ -20,3 +20,13 @@ Written 16:02 UTC, 24 December 2026. Orbit: `results/A13_frozen_all.json` (ZTF 2
 **An exposure is deep enough** if at least 50% of 200 planted sources (r 22.4, g 23.2, z 22.0) come out at S/N 5 or more within 1.5 arcsec. Otherwise it does not count, in either direction.
 **A night passes** if in a deep enough exposure (1) the highest peak in the region has S/N 5 or more; (2) it is star-like: width within 0.7 to 1.4 times that of the stars, not a cosmic ray, 5 pixels or more; (3) the same place has S/N under 3.5 in at least two exposures of other nights that are as deep (or there is no source within 1.0 arcsec in the Legacy Surveys catalogue to 1 mag fainter); (4) at most 2% of 200 shifted regions of the same shape on the same CCD pass (1) to (3).
 **A13 is "confirmed from the ground on single nights"** if two or more nights pass and one orbit fits TESS, ZTF and all passing places, with every place within 0.5 arcsec. All eight exposures are reported, also the misses. After two passes the orbit is fitted again and the other nights are predicted anew; those new places are written down before the second look.
+
+## Result, 16:22 UTC (`results/A13_single_log.txt`)
+The list has nine exposures on eight nights (the rule text says eight exposures). **Four nights pass all clauses:** 4 Feb 2016 (r, S/N 9.2), 13 Feb 2016 (r, 11.1), 14 Feb 2017 (r, 8.8), 20 Mar 2017 (r, 10.7); shifted regions passing 0, 3, 0 and 0 of 200.
+
+| Night | Result |
+|---|---|
+| 24 Nov 2015, 2 exposures | the second has S/N 13.5, z 22.0, star-like, empty on other nights, but 12 of 200 shifted regions pass as well (limit 4): **does not pass**. The first has a brighter non-stellar peak in the region (S/N 39, no width): does not pass |
+| 26 Jan 2016 | a fixed star of z 19.8 lies in the region: does not pass |
+| 6 Feb 2016 | not deep enough (18% of planted sources found): does not count |
+| 3 Feb 2017 | a bright fixed source lies in the region: does not pass |
