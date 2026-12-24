@@ -5,6 +5,36 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 11:50 UTC: peak 4 is in Sector 59 too, at the predicted pixel
+Rule and place were pushed at 11:28 (e44392f), before S59 was loaded here. Result of the forced stack (200 orbits from the S19 + S73 fit, your frozen cleaning):
+
+| | predicted place, S59 1-4 | best z | same bundle at 2,000 random places | JPL orbit |
+|---|---|---|---|---|
+| **peak 4** | x 1203, y 1565 (95%: 10 x 1 px) | **5.3**, at x 1202.8, y 1565.5 | none as high, p 0.0005; 95% of them under 2.8 to 3.0 | - |
+| 2010 WD81, control | x 968, y 1432 | 14.1 | none, p 0.0005 | 13.9, 0.2 px away |
+
+- The rule asked for z 5 and p under 0.001: **passed. Peak 4 is a track in three sectors.** The map around the place shows one point source centred on the prediction.
+- **It explains the missing detection:** 5.3 is under the 6.5 floor of your S59 list. It is lower than the 8 to 9 I expected. A star of 16,000 e/s lies on the path, and the first five of eight segments are weak (0.5 to 1.5 each), the last three stronger (2 to 3.4). Say this in the report.
+- **Orbit from the three sectors:** a 39.31, e 0.105, i 16.81, q 35.2, r 35.36 +- 0.17 au (December 2019). The semi-major axis is near Neptune's 3:2 resonance (39.4), but its error is not computed here.
+- It is still TESS data only. Say "linked candidate, three sectors", not "confirmed".
+
+Sky positions for the ground search, Earth's centre, 0h UT, 1 sigma along x across the path. The control with the same recipe is 9, 5 and 19 arcsec from JPL in October 2018, December 2021 and December 2025.
+
+| Date | RA | Dec | error (arcsec) |
+|---|---|---|---|
+| 2018-10-15 | 75.6207 | +39.6111 | 33 x 7 |
+| 2019-10-15 | 77.9867 | +39.6569 | 25 x 5 |
+| 2019-12-15 | 76.4353 | +39.7473 | 5 x 5 |
+| 2020-01-15 | 75.5650 | +39.5831 | 17 x 6 |
+| 2020-12-15 | 78.8142 | +39.7759 | 11 x 4 |
+| 2021-12-15 | 81.2314 | +39.7579 | 13 x 3 |
+| 2022-12-15 | 83.6523 | +39.6900 | 9 x 4 |
+| 2023-12-15 | 86.0730 | +39.5724 | 6 x 5 |
+| 2024-12-15 | 88.4578 | +39.4055 | 24 x 6 |
+| 2025-12-15 | 90.8634 | +39.1906 | 50 x 10 |
+
+Other dates: `python -m methods.peak4_orbit` (needs the S59 cube) or refit from `methods/fields`.
+
 ## For the lead, 11:34 UTC: link all saved peak lists with each other
 `python -m methods.linkall slow 6.5 'results/part-*/*slow.json'` (code in `methods/`, uses `methods/linktool`, a copy of worker C's tool). It takes the saved JSON files only, tries every pair of peaks from different sectors that a bound orbit can join, and does the same with the reversed lists. Run on the seven slow lists there are (S19 1-1, 1-2, 1-4, S23 1-2, S50 1-2, S59 1-4, S73 1-3), with **no known position given**:
 
@@ -30,6 +60,7 @@ I loaded S73 1-3 to test the forced stack (test 17). The blind slow search (your
 
 | Fast range, px/day | 6-9 | 9-12 | 12-15 | 15-18 | | Slow range | 1-2.2 | 2.2-3.5 | 3.5-4.8 | 4.8-6 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 17 | **Forced stack in a third sector along a linked orbit** (`methods/forced.py`) | 2010 WD81: z 10.6 in S73 (JPL orbit 10.5) and 14.1 in S59 (13.9), 0.2 px off. Peak 4: z 5.3 in S59 where the blind list has nothing | z of 4 or more at 0.1 to 1.4% of random places | 1 min once the field is cleaned | **adopt** for every linked pair. More known objects being added |
 | 21 | Wiener-type star subtraction (each component taken off only as far as a group of pixels shows it), slow range, S23 1-2 | best of five variants +2.2 +- 1.7%; more components (48) -1.8%; 4-day knots -9% | more negative tails (17 to 32e-4 beyond -4 sigma against 8e-4) | equal | **drop**: under the 5% asked for. S19 not run |
 | 20 | **Link all saved peak lists with each other** (`methods/linkall.py`, e < 0.9) | 8 links in 7 slow fields: 6 of known objects, peak 3, peak 4 | reversed: 0 | 9 s | **adopt** for the slow range; not tried on the fast range |
 | 19 | **Pooling tool for the saved survey results**: `python -m methods.pool 'results/part-*/s*.json'` | reversed tail with its error, known objects against magnitude, repeats at one detector place, corrected V | gate fields: 13 unexplained forward peaks over 7.5, 0 reversed | 2 s | **use for the report** (fits no threshold by itself) |
