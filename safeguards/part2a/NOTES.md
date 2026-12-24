@@ -19,6 +19,9 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A14 | Z6a | 74 | 32 | 21.7 (74 images) | 21.7 | **20.27** (2021-01-18) | 20.27 | 9% (2021-01-18) | 11% (2021-01-18) | 2.4 arcsec, 2000 orbits x 1 shifts | 3.58 / 3.66 (120) | Holds |
 | A14 | Z6b | 72 | 35 | 15.8 (72 images) | 15.84 | **14.84** (2018-09-21) | 14.84 | 9% (2018-09-22) | 9% (2018-09-21) | 4.2 arcsec, 2000 orbits x 1 shifts | 4.12 / 4.13 (120) | Holds |
 | A3 | late | 529 | 253 | 26.0 (550 images) | 24.96 | **24.52** (2022-08-10) | none | 2% (2022-08-10) | 3% (2022-08-10) | exact place, no search | 2.06 / 2.02 (112) | Holds |
+| A10 | 13 to 25 d | 35 | 12 | 9.25 (35 images) | 9.0 | **7.56** (2019-10-03) | 7.59 | 36% (2019-10-03) | 32% (2019-10-03) | 220.1 arcsec, 3000 orbits x 1 shifts | 5.24 / 5.61 (300) | Weak |
+| A10 | 25 to 45 d | 61 | 19 | 6.5 (61 images) | 6.57 | **5.86** (2019-09-22) | 5.88 | 12% (2019-09-25) | 15% (2019-09-25) | 4.6 arcsec, 3000 orbits x 1 shifts | 3.51 / 3.47 (300) | Below the floor |
+| A10 | 0 to 13 d | 201 | 22 | 19.3 (201 images) | 19.34 | **14.25** (2019-10-23) | 14.42 | 50% (2019-10-23) | 48% (2019-10-23) | 0.8 arcsec, 3000 orbits x 1 shifts | 3.24 / 3.82 (300) | not a test (fit); numbers only |
 
 | Object, sum | Even source: S/N, lowest without one night | Source in one night: S/N, lowest |
 |---|---|---|
@@ -29,6 +32,8 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A14 Z1 | 7.32, 6.1 | 8.86, 0.99 |
 | A14 Z6b | 16.78, 15.65 | 8.81, 1.46 |
 | A3 late | 23.3, 22.97 | not run |
+| A10 13 to 25 d | 11.68, 9.67 | not run |
+| A10 25 to 45 d | 7.77, 7.05 | not run |
 
 ## A8
 - All three sums came back: 7.47 (published 7.7), 6.77 (6.7) and 8.24 (8.2), with the same number of images and the same best shift in 2018.
@@ -44,14 +49,35 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 - Every sum after the first **holds**: the lowest value without one night is 10.8 or more. In each case the orbit had been fixed on other images (Z4 and Z5 on the orbit of Z1, Z6 on the orbit of Z1 and Z4), so these are tests and not fits.
 - **Z1, the first sum (January 2020), is weak.** It falls from 8.83 to 7.73 without 16 January 2020, or 7.90 if the orbit is searched again. That night carries 27% of the weight. Z1 alone would not meet Han's limit. The orbit used for Z4 and Z5 came from Z1.
 - By the rule A14 keeps "confirmed by stacked images". Its CFHT and BASS single nights (rules C2 and C3) are a separate and stronger kind of evidence; they were not looked at here.
+- In Z6a, on an orbit fixed before, two single nights reach S/N 7.9 (18 January 2021, 6 images) and 7.4 (12 February 2021, 4 images). This was seen after the sum and is not a test.
 - The planted even source in Z1 gives 7.3 and falls to 6.1. So Z1 is too shallow for S/N 8 without its best night. In Z6b the planted even source gives 16.8 and keeps 15.7: it holds, as it must. The source planted in one night gives 8.8 and falls to 1.5: it is caught.
 
 ## A3 (peak 4)
 - The images from April 2021 to September 2026 were read at the exact place of an orbit that was fitted to earlier images only. This is a forced sum with no search. S/N 24.96 from 529 images on 253 nights (published: 26.0 from 550). Without any one night it is 24.5 or more. **It holds.**
 - No night carries more than 1.6% of the weight or 2.6% of the signal.
-- Taken alone, four seasons (2021-22 to 2024-25) are also over 8 without any one night: 9.6, 14.6, 10.1 and 10.1. The season 2025-26 is not: 7.18, and 6.70 without 15 January 2026. The published review had 7.0 at the exact place there and 9.0 at 0.8 arcsec beside it. The orbit fitted only to images before April 2021 has drifted by then. The 12 images of autumn 2026 are too few (3.7).
+- Taken alone, four seasons (2021-22 to 2024-25) are also over 8 without any one night: 9.6, 14.6, 10.1 and 10.1. The season 2025-26 is not: 7.18, and 6.70 without 15 January 2026. The published review had 7.0 at the exact place there and 9.0 at 0.8 arcsec beside it. That review found the source 0.25 to 0.75 arcsec west of this orbit by then. The 12 images of autumn 2026 are too few (3.7).
 - First run: "not reproduced" (22.5 from 397 images), because the image list was not complete. The list was completed for two of the four gaps, and the sum came back within 4%. Both files are kept.
 - Not tested: the older ZTF sums of A3 (December 2019, seasons A and B, the 201 later images with a best value within 1.5 arcsec), the fit of all 497 images, the Pan-STARRS and LCO sums. They are no longer the strongest ground for the claim.
 - By the rule A3 keeps "confirmed by stacked images".
 - The planted even source gives 23.3 and keeps 23.0. A source in one night only was not planted in A3.
 
+## A10
+- Worker B's chain was run again from the saved start values. It gave the same orbits and the same numbers to the last digit printed (S/N 19.3 and 21.3, new images 9.3).
+- **Days 13 to 25: weak.** 9.00 falls to 7.56 without 3 October 2019, or 7.59 if the orbits are searched again. That night alone carries 36% of the weight and 32% of the signal. The orbits spread over 220 arcsec there, so the place was not known before.
+- **Days 25 to 45: below the floor.** 6.57 (5.86 without 22 September 2019). It stays above all 300 displaced searches (3.5). The region is 4.6 arcsec, more than the 2 arcsec that the rule asks for.
+- So no sum of A10 that was a test holds without any one night. By the rule none can carry "confirmed by stacked images". A10 is already a "linked candidate", and stays one.
+- Days 0 to 13 are a fit to the same images and can not count. As information: 19.3, and 14.3 without 23 October 2019, which carries half of the weight.
+- **Seen on the way, not a test:** on the fitted orbit three single nights of days 0 to 13 are strong alone: 23 October 2019 (50 images, S/N 13.1), 22 October (40 images, 9.4), 25 October (50 images, 6.6). The object sheet says that no single night is reported. The orbit was fitted to these nights, so these values are too high by an unknown amount, and no displaced search was made per night. A rule written first, with each night taken out of the fit, could turn this into single-night evidence.
+- Planted even source: 11.7 and 9.7 in days 13 to 25, 7.8 and 7.1 in days 25 to 45. So the first window could have held for an even source, the second could hardly.
+- Displaced places lie only 15 to 60 arcsec away, as published. In days 13 to 25 this is less than the size of the region, so they can catch light of the object itself.
+- Not tested: days -68 to -46 (published S/N 1.7, no detection to test), the sum of both windows together (never defined before), the 290-image sum of 22.7 (a fit), the 2020 season (no decision). A source in one night only was not planted.
+
+## Checks and doubts
+- Every sum in the table came back within 4% of the published one. A3 needed a second, fuller image list.
+- The published PSF loader gives back 75% to 84% of a planted flux. The magnitudes that rest on it are about 0.2 to 0.3 too faint. This does not change any S/N of an object. It fits the note in the record of A14 that magnitudes may be 0.4 too faint.
+- Known answer (b), a source in one night only, was run in A8 and A14 and was caught each time: 8.8 to 11.0 with the night, 0.5 to 1.6 without. It was put in after the clip on single images, because that clip would have cut out much of it. The clip itself already limits what one bright spot can do.
+- Known answer (a), an even source at the flux of the object: it holds in A14 Z6b, A3 and A10 days 13 to 25. It does not hold in A8, A14 Z1 and A10 days 25 to 45. In these the images are too shallow for S/N 8 without any one night, so a "weak" there says that the evidence is thin. It does not say that the object is false.
+- The weak verdicts of A8 autumn 2020 (7.74), A14 Z1 (7.73) and A10 days 13 to 25 (7.56) are all close to the limit of 8. A sum of 8.2 can hardly keep 8 in any case.
+- The orbit sets of A8 were made again and are not the lost files. The September 2018 place was used as one point.
+- Not looked at: single images by eye, other causes that repeat over many nights (star leftovers, ghosts), other filters.
+- Files: `a8.json`, `a14.json`, `a3.json`, `a3_first.json`, `a10.json` hold every night: date, images, weight share, signal share, S/N without it.

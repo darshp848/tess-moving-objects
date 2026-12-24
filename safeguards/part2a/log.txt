@@ -1,0 +1,144 @@
+== a8_orbits
+zero vr fit chi2 1.71 res E [ 0.66  0.01 -0.29 -0.28  0.01 -0.42 -0.45 -0.04  0.82] N [ 0.05 -0.07  0.01  0.09  0.04 -0.14 -0.08  0.02  0.08]
+{'a': 9.518, 'e': 0.308, 'i': 12.28, 'q': 6.591, 'node': 58.831, 'peri': 234.587, 'r': 7.257} delta 6.274192797963495
+halves ln d 1.8387556164268188 1.8393470179379392 tau [34, 37, 34, 34, 34, 35]
+a [ 8.476  8.814  9.198  9.624 10.116]
+e [0.149 0.202 0.256 0.31  0.363]
+i [12.181 12.247 12.32  12.404 12.49 ]
+q [6.358 6.601 6.847 7.087 7.283]
+node [56.559 57.425 58.262 59.024 59.727]
+peri [223.987 232.77  243.496 256.826 274.275]
+r [7.075 7.17  7.27  7.378 7.484]
+delta [6.092 6.187 6.287 6.395 6.502]
+-1000 2015-12-11 RA 284.1940 Dec -30.9074 1sig axes arcsec [  357.3 11777.3]
+-365 2017-09-06 RA 329.1737 Dec -27.6598 1sig axes arcsec [ 127.8 4180.9]
+-90 2018-06-08 RA 355.1704 Dec -15.2637 1sig axes arcsec [ 41.  300.8]
+-40 2018-07-28 RA 355.9885 Dec -16.1944 1sig axes arcsec [17.  45.1]
+-25 2018-08-12 RA 355.2346 Dec -16.7752 1sig axes arcsec [ 8.4 14.2]
+-15 2018-08-22 RA 354.5265 Dec -17.1805 1sig axes arcsec [3.6 3.9]
+0 2018-09-06 RA 353.2573 Dec -17.7497 1sig axes arcsec [1.9 2.5]
+15 2018-09-21 RA 351.8909 Dec -18.1964 1sig axes arcsec [3.4 4. ]
+25 2018-10-01 RA 351.0207 Dec -18.3904 1sig axes arcsec [ 8.7 13.5]
+40 2018-10-16 RA 349.9075 Dec -18.4915 1sig axes arcsec [19.  42.1]
+60 2018-11-05 RA 349.0015 Dec -18.2472 1sig axes arcsec [ 33.2 110.6]
+90 2018-12-05 RA 349.2171 Dec -17.1370 1sig axes arcsec [ 51.6 277.9]
+365 2019-09-06 RA 12.3835 Dec -6.8798 1sig axes arcsec [ 106.8 3171.2]
+j44 chi2 8.4 for 48 numbers {'a': '8.7871 +- 0.0128', 'e': '0.1763 +- 0.0011', 'i': '12.4453 +- 0.0029', 'q': '7.2379 +- 0.0039', 'node': '56.6399 +- 0.0079', 'peri': '308.5692 +- 0.8069', 'r': '7.3002 +- 0.0089'}
+   2021-10-14 RA 49.11639 Dec 15.68130 1 sigma axes [2.1  2.43]
+   2020-09-13 RA 32.19013 Dec 5.51548 1 sigma axes [  1.63 125.77]
+j21 chi2 14.0 for 52 numbers {'a': '8.7949 +- 0.0055', 'e': '0.1770 +- 0.0004', 'i': '12.4447 +- 0.0015', 'q': '7.2382 +- 0.0021', 'node': '56.6457 +- 0.0034', 'peri': '308.4018 +- 0.3914', 'r': '7.2995 +- 0.0046'}
+   2021-10-14 RA 49.11737 Dec 15.68098 1 sigma axes [1.16 1.51]
+   2020-09-13 RA 32.19714 Dec 5.51917 1 sigma axes [ 1.07 57.83]
+== fetch_a14
+17:34:30 list 0 31 0
+17:34:41 list 10 31 11
+17:35:14 list 20 31 72
+17:35:50 list 30 31 113
+17:35:51 Z4a listed 113 no answer [] chosen 77 half 193
+17:39:39 Z4a used 62 dropped {'image depth 23.4 not credible (blank fill or cloud)': 1, 'image depth 23.6 not credible (blank fill or cloud)': 1, 'noise scale or blank': 8, 'image depth 23.5 not credible (blank fill or cloud)': 2, 'image depth 22.8 not credible (blank fill or cloud)': 1, 'image depth 23.3 not credible (blank fill or cloud)': 1, 'download 503 <html>\r\n<head><title>503 Service Temp
+17:40:24 list 0 28 0
+17:40:34 list 10 28 59
+17:40:55 list 20 28 82
+17:42:20 Z4b listed 103 no answer [] chosen 74 half 190
+17:43:41 Z4b used 61 dropped {'image depth 25.0 not credible (blank fill or cloud)': 1, 'noise scale or blank': 9, 'image depth 24.1 not credible (blank fill or cloud)': 2, 'image depth 24.2 not credible (blank fill or cloud)': 1}
+17:44:08 list 0 70 0
+17:44:35 list 10 70 64
+17:45:06 list 20 70 130
+17:45:25 list 30 70 208
+17:45:59 list 40 70 208
+17:46:21 list 50 70 247
+17:46:47 list 60 70 267
+17:47:27 Z5 listed 307 no answer [] chosen 197 half 193
+17:48:59 Z5 used 174 dropped {'noise scale or blank': 12, 'image depth 23.1 not credible (blank fill or cloud)': 1, 'image depth 24.8 not credible (blank fill or cloud)': 1, 'image depth 24.2 not credible (blank fill or cloud)': 2, 'image depth 24.1 not credible (blank fill or cloud)': 2, 'image depth 24.0 not credible (blank fill or cloud)': 1, 'image depth 22.8 not credible (blank fill or cloud)
+17:49:23 list 0 73 0
+17:49:43 list 10 73 31
+17:50:10 list 20 73 60
+17:50:36 list 30 73 134
+17:50:51 list 40 73 194
+17:51:19 list 50 73 329
+17:51:31 list 60 73 420
+17:52:27 list 70 73 466
+17:52:27 Z6a listed 472 no answer [] chosen 90 half 163
+17:53:55 Z6a used 74 dropped {'image depth 24.4 not credible (blank fill or cloud)': 1, 'noise scale or blank': 5, 'image depth 24.2 not credible (blank fill or cloud)': 2, 'image depth 24.8 not credible (blank fill or cloud)': 1, 'image depth 24.3 not credible (blank fill or cloud)': 1, 'download 500 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//E': 3, 'image depth 24.5 not credible (blank fill o
+17:54:23 list 0 78 0
+17:54:48 list 10 78 15
+17:55:08 list 20 78 74
+17:55:28 list 30 78 142
+17:55:44 list 40 78 173
+17:56:28 list 50 78 190
+17:56:53 list 60 78 202
+17:57:19 list 70 78 209
+17:57:33 Z6b listed 211 no answer [] chosen 90 half 166
+18:01:39 Z6b used 72 dropped {'image depth 23.0 not credible (blank fill or cloud)': 2, 'image depth 23.4 not credible (blank fill or cloud)': 1, 'image depth 23.2 not credible (blank fill or cloud)': 1, 'noise scale or blank': 12, 'image depth 24.3 not credible (blank fill or cloud)': 1, 'download 500 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//E': 1}
+== fetch_a3
+18:01:55 list 0 104 0
+18:02:19 list 10 104 24
+18:02:45 list 20 104 49
+18:02:55 list 30 104 61
+18:03:35 list 40 104 114
+18:04:28 list 50 104 139
+18:04:45 list 60 104 165
+18:05:22 list 70 104 191
+18:05:42 list 80 104 191
+18:06:42 list 90 104 191
+18:07:25 list 100 104 208
+saved list 336 to MJD 60663.41035880009 new 215
+18:07:31 listed 458 no answer []
+18:07:42 0 458 failed 0
+18:07:58 50 458 failed 0
+18:08:46 100 458 failed 0
+18:11:11 150 458 failed 0
+18:12:37 200 458 failed 0
+18:14:09 250 458 failed 0
+18:15:27 300 458 failed 0
+18:16:43 350 458 failed 0
+18:19:30 400 458 failed 1
+18:20:18 450 458 failed 1
+done
+== fetch_a3b
+18:29:00 listed 609 no answer []
+18:29:42 0 609 failed 0
+18:29:42 50 609 failed 0
+18:30:08 100 609 failed 0
+18:30:32 150 609 failed 0
+18:30:32 200 609 failed 0
+18:30:32 250 609 failed 0
+18:30:35 300 609 failed 0
+18:30:35 350 609 failed 0
+18:30:35 400 609 failed 0
+18:30:35 450 609 failed 0
+18:30:35 500 609 failed 0
+18:30:35 550 609 failed 0
+18:30:35 600 609 failed 0
+done
+== chain_a10
+    0s 33884 starting orbits
+  145s window 0 to 13 d: 205 images, 201 usable, half-width of the allowed places 37.3"
+  159s   best starting orbit S/N 15.4
+  202s   all images: S/N 19.3, r 21.93, orbit {"a": [29.808, 37.609, 43.028], "e": [0.822, 0.861, 0.883], "i": [7.469, 7.482, 7.499], "node": [288.613, 289.505, 290.391], "peri": [91.509, 104.503, 118.34], "M": [0.529, 180.069, 359.604], "r": [5.116, 5.229, 5.339], "delta": [4.137, 4.25, 4.361]}
+  IRSA gave no answer for 1 of 4 time blocks
+  386s window 13 to 25 d: 40 images, 35 usable, half-width of the allowed places 265.4"
+  435s   NEW images only, at the predicted places: best S/N 9.3, median over orbits 5.1. 300 shifted places: median 4.0, largest 6.0, p = 0.000
+  489s   all images: S/N 21.3, r 21.94, orbit {"a": [42.763, 42.995, 43.196], "e": [0.882, 0.882, 0.883], "i": [7.472, 7.473, 7.475], "node": [288.626, 288.65, 288.68], "peri": [117.872, 118.213, 118.435], "M": [359.58, 359.586, 359.593], "r": [5.12, 5.124, 5.129], "delta": [4.142, 4.146, 4.15]}
+  650s window 25 to 45 d: 65 images, 61 usable, half-width of the allowed places 8.6"
+  762s   NEW images only, at the predicted places: best S/N 6.5, median over orbits 4.5. 300 shifted places: median 1.8, largest 3.4, p = 0.000
+== run_a8
+17:38:03 {"images": 54, "nights": 22, "sn_full": 7.47, "orbits": 1500, "shifts": 169, "best_shift": [6.0, 4.0], "best_orbit": 1260, "region95_arcsec": 5.3, "region95_with_shifts_arcsec": 13.78, "flux": 11.737833291121175, "lowest_F": 6.55, "lowest_F_night": "2018-09-07", "R_there": 6.55, "lowest_R": 6.55, "largest_weight_share": 0.168, "largest_weight_night": "2018-09-10", "largest_signal_share": 
+planted 2018 {"even, measured flux": {"place": [55.4, 23.0], "before": 4.05, "share_of_flux_back": 0.81, "sn": 6.55, "lowest_F": 5.74, "night": "2018-09-10", "verdict": "above 5"}, "even": {"place": [55.4, 23.0], "before": 4.05, "share_of_flux_back": 0.81, "sn": 7.94, "lowest_F": 7.01, "night": "2018-09-10", "verdict": "above 5"}, "one night": {"place": [-60.0, 0.0], "night": "2018-09-10", "images
+17:38:20 {"images": 67, "nights": 29, "sn_full": 6.77, "orbits": 300, "shifts": 25, "best_shift": [2.0, -1.0], "best_orbit": 118, "region95_arcsec": 9.78, "region95_with_shifts_arcsec": 12.61, "flux": 0.21876985089869533, "lowest_F": 6.23, "lowest_F_night": "2021-11-03", "R_there": 6.24, "lowest_R": 6.24, "largest_weight_share": 0.111, "largest_weight_night": "2021-11-03", "largest_signal_share": 
+planted 2021 {"even, measured flux": {"place": [-3.7, -120.9], "before": 2.275, "share_of_flux_back": 0.99, "sn": 6.59, "lowest_F": 6.07, "night": "2021-11-03", "verdict": "above 5"}, "even": {"place": [-3.7, -120.9], "before": 2.275, "share_of_flux_back": 0.99, "sn": 6.66, "lowest_F": 6.13, "night": "2021-11-03", "verdict": "above 5"}, "one night": {"place": [-38.7, 98.3], "night": "2021-11-05", 
+dropped by the published depth cut: [('ztf_20200727420509_000451_zg', 23.6), ('ztf_20200727421447_000451_zg', 23.6), ('ztf_20200727462882_000451_zr', 24.2), ('ztf_20200727463808_000451_zr', 24.2), ('ztf_20200912424757_000451_zr', 23.6), ('ztf_20201013294549_000450_zg', 23.6)]
+17:38:42 {"images": 100, "nights": 46, "sn_full": 8.24, "orbits": 600, "shifts": 25, "best_shift": [-2.0, -2.0], "best_orbit": 297, "region95_arcsec": 111.33, "region95_with_shifts_arcsec": 114.16, "flux": 0.38698455625427797, "lowest_F": 7.74, "lowest_F_night": "2020-07-24", "R_there": 7.74, "lowest_R": 7.74, "largest_weight_share": 0.068, "largest_weight_night": "2020-07-24", "largest_signal_sha
+planted 2020 {"even, measured flux": {"place": [-31.7, 34.1], "before": 3.275, "share_of_flux_back": 0.99, "sn": 7.78, "lowest_F": 7.19, "night": "2020-10-14", "verdict": "above 5"}, "even": {"place": [-31.7, 34.1], "before": 3.275, "share_of_flux_back": 0.99, "sn": 7.83, "lowest_F": 7.23, "night": "2020-10-14", "verdict": "above 5"}, "one night": {"place": [-10.7, -56.6], "night": "2020-10-14", "
+17:39:32 {"images": 54, "nights": 22, "sn_full": 9.13, "orbits": 1500, "shifts": 169, "best_shift": [-3.0, 1.0], "best_orbit": 1033, "region95_arcsec": 5.3, "region95_with_shifts_arcsec": 13.78, "flux": 0.35940948600113215, "lowest_F": 8.05, "lowest_F_night": "2018-09-10", "R_there": 8.05, "lowest_R": 8.05, "largest_weight_share": 0.147, "largest_weight_night": "2018-09-10", "largest_signal_share"
+planted 2018 wide {"even, measured flux": {"place": [-90.0, 0.0], "before": 2.99, "share_of_flux_back": 0.99, "sn": 7.84, "lowest_F": 7.16, "night": "2018-09-16", "verdict": "above 5"}, "even": {"place": [-90.0, 0.0], "before": 2.99, "share_of_flux_back": 0.99, "sn": 7.92, "lowest_F": 7.24, "night": "2018-09-10", "verdict": "above 5"}, "one night": {"place": [-24.7, 24.7], "night": "2018-09-10", "
+== run_a3
+18:30:44 listed 609 no answer []
+{"images": 529, "nights": 253, "sn_full": 24.96, "orbits": 1, "shifts": 1, "best_shift": [0.0, 0.0], "best_orbit": 0, "region95_arcsec": 0.0, "region95_with_shifts_arcsec": 0.0, "flux": 12.015910296648956, "lowest_F": 24.52, "lowest_F_night": "2022-08-10", "R_there": null, "lowest_R": null, "largest_weight_share": 0.016, "largest_weight_night": "2022-08-10", "largest_signal_share": 0.026, "largest
+2021 {'images': 101, 'nights': 38, 'sn_full': 10.09, 'lowest_F': 9.6, 'lowest_F_night': '2021-08-02', 'largest_weight_share': 0.07, 'largest_signal_share': 0.077, 'displaced_max': 3.61}
+2022 {'images': 171, 'nights': 71, 'sn_full': 15.31, 'lowest_F': 14.57, 'lowest_F_night': '2022-08-10', 'largest_weight_share': 0.048, 'largest_signal_share': 0.072, 'displaced_max': 2.32}
+2023 {'images': 88, 'nights': 47, 'sn_full': 10.59, 'lowest_F': 10.1, 'lowest_F_night': '2024-02-12', 'largest_weight_share': 0.051, 'largest_signal_share': 0.064, 'displaced_max': 2.5}
+2024 {'images': 75, 'nights': 44, 'sn_full': 10.8, 'lowest_F': 10.08, 'lowest_F_night': '2024-12-29', 'largest_weight_share': 0.044, 'largest_signal_share': 0.087, 'displaced_max': 2.34}
+2025 {'images': 82, 'nights': 42, 'sn_full': 7.18, 'lowest_F': 6.7, 'lowest_F_night': '2026-01-15', 'largest_weight_share': 0.059, 'largest_signal_share': 0.082, 'displaced_max': 2.18}
+2026 {'images': 12, 'nights': 11, 'sn_full': 3.73, 'lowest_F': 3.2, 'lowest_F_night': '2026-08-10', 'largest_weight_share': 0.218, 'largest_signal_share': 0.227, 'displaced_max': 2.3}
+{"even, measured flux": {"place": [-120.0, 30.0], "before": 0.08499999999999999, "share_of_flux_back": 0.83, "sn": 19.35, "lowest_F": 19.03, "night": "2022-11-26", "verdict": "Holds"}, "even": {"place": [-120.0, 30.0], "before": 0.08499999999999999, "share_of_flux_back": 0.83, "sn": 23.3, "lowest_F": 22.97, "night": "2022-11-26", "verdict": "Holds"}}
