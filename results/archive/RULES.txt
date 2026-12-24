@@ -218,3 +218,12 @@ PEAK 4, LCO 1 m series (frames of another programme, public since January 2023),
 
 PEAK 3 outside DECam and CFHT, result (14:07:20 UTC): peak3/RESULTS.md. Six nights pass: SDSS 2004-12-15, Pan-STARRS 2010-02-21, 2011-03-25, 2012-03-14, 2012-04-01, 2014-05-05. One orbit with the 11 DECam positions. LCO 2020-06-12 and WFI 2016-04-07 stay below 5.
 EMPTY-SKY TEST in the deep Pan-STARRS stacks (g r i): p4_stack_fixed.json, s17_stack_fixed.json. At the 7 places of peak 4 the highest S/N within 1" is 2.6, at the 27 places of the S17 object 3.9 (2.8 at the place itself). A fixed source as bright as the measured one would give 5.5 to 12 and 7 to 24.
+
+LCO RESULT, peak 4 (14:14:51 UTC): p4_lco.json. Test A: no single block passes (highest 3.5 at 2022-01-02 21:13, 3.1 expected). Test B as written: S/N 7.9, 0.2" from the place, 0 of 200 shifted places as high: pass.
+  But one block (McDonald 2022-01-03 09:01, seeing 3.1") reads 12.9 at the place with no peak there: light that is not the object. Without McDonald, Tenerife alone gives S/N 5.1 where 5.1 is expected for i 22.1, 0.15" from the place, width 0.84; 3 of 400 shifted places are as high. That is the number to quote.
+  Changed after the first run: 8 frames had headers 15" to 40" off, so their star masks missed (seen in the number of tied stars, 13 to 23 against 300 or more). A coarse star match was added. Frames with fewer than 60 tied stars are left out (3). The leak test for starlight was added after the values had been seen.
+CONTROL COUNTS: the shifted places of hunt.py, sdsstest.py and ztf1night.py were not put through the width cut and, for ZTF, not through the fixed-place cut. The real detections were. The control counts are therefore upper limits.
+
+ASTEROID CONTROL for the times and the star tie of the five DECam images of the S17 object, rule written before any of these asteroids was measured.
+  Numbered asteroids of V 17 to 21.5 (SkyBoT list) that fall on the same chip as the object, 60 px or more from its edge. Place at mid-exposure from JPL Horizons, astrometric, site W84. Measured with the same code (meas.py). Unmatched or blended ones (S/N below 8, or 1.5" or more from the Horizons place) are listed, not used.
+  Pass: median of measured minus Horizons within 0.10" on each axis, and no image off by more than 0.3" for its asteroids together.
