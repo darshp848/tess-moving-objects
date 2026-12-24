@@ -11,7 +11,7 @@ from scipy.interpolate import BSpline
 from . import prf
 from .clib import corr, crms
 UN, UD = 10., 24.
-CFG = dict(fast=dict(hours=1, npc=32, knot=1.0, clip=5., red=6), slow=dict(hours=3, npc=16, knot=9.0, clip=5., red=8))
+CFG = dict(fast=dict(hours=1, npc=32, knot=2.0, clip=5., red=6), slow=dict(hours=3, npc=16, knot=9.0, clip=5., red=8))
 BLK = 128
 
 

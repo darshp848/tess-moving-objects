@@ -126,6 +126,10 @@ def main(sec, cam, ccd, hours=1.0):
 
 def get_wcs(meta):
     w = WCS(fits.Header.fromstring(meta['wcs'], sep='\n')).celestial
+    # the SIP distortion has its own reference pixel, which must move with the trimmed columns
+    if w.sip is not None:
+        from astropy.wcs import Sip
+        w.sip = Sip(w.sip.a, w.sip.b, w.sip.ap, w.sip.bp, w.sip.crpix - np.array([44., 0]))
     w.wcs.crpix[0] -= 44
     return w
 

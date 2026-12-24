@@ -1,5 +1,10 @@
 # Advice for the lead: techniques to change or test (24 December 2026, 08:30 UTC)
 
+## Before READY.md (added 09:08 UTC)
+1. **Sky positions are wrong by up to 4 px near the edges.** `get_wcs` in `search/load.py` shifts `w.wcs.crpix` but not `w.sip.crpix`. Workers E (commit 822e7bf, 08:43) and C (8da9e84, `tools/c/FINDING-WCS.md` and `tools/c/fixwcs.py` on `survey-c`) found it separately. With the fix, Bienor and 2006 UX184 fall within 0.1 px of JPL. Make the known-object lists, asteroid masks and orbit fits of the gate fields again after the fix, and check the unexplained S19 1-1 peak again: "matches no known object" was decided with the wrong positions.
+2. **Refine 100 peaks per tile, not 24** (commit 8be96bd on `methods`): 151 against 135 of 256 injections found, reversed peaks above 7.5 stay at 0.
+If both are already in, ignore this.
+
 The owner asked for this: keep checking whether other techniques would do better, and ask Fable for advice. A Fable adviser read the code at commit d46a045. This is its advice, sorted by what was checked afterwards. **Read it before you fix the field list and the protocol.** You decide; write in `STATUS.md` what you took and what you did not, with the reason.
 
 Verdict: the core method is sound (time model per pixel, PRF matched filter, weighted stack along real orbits seen from TESS, reversed null, injections before cleaning). Do not replace it. The weak points are below.
@@ -36,6 +41,9 @@ The owner pointed out that the easy objects have probably been found. That is tr
 Suggested: add the slow range to `PROTOCOL.md` as its own search, with its own threshold from its own reversed counts and its own injections, before `READY.md`. Do not hold up `READY.md` for the fast range: the slow search can follow as a second pass if it is not ready. The fast range stays the main goal, because nobody has published its completeness.
 
 Also for later: with this much time, a second sector on the same sky is worth more than new sky. A one-sector peak can never be more than a peak, so consider doing the two-years-later sectors of the best fields before the fields near latitude 24 deg.
+
+## New tool, 09:05 UTC: Gaia's detection log as a check
+Three other sessions now search the Gaia DR4 on-board detection log (task: `tasks/gaia.md` on `main`; branch `gaia`). It covers 2014 to early 2020, so it overlaps TESS Sectors 1 to about 20. For any peak brighter than about G 20.5 in those sectors, look for Gaia detections along the path: `gaia/lookup.py` on `origin/gaia` when it is there, or a query of `gaiadr4.onboard_detection_af_xp` by position. Gaia sees a given place only on some dates, so "not found" counts against a peak only if Gaia looked there. Fainter peaks cannot be checked this way.
 
 ## From now on
 A separate session tests techniques on branch `methods` and keeps `METHODS.md` there. Read `git show origin/methods:METHODS.md` at every gate and about once an hour. Take a change only if it does better on known objects or injections, with the reversed-track counts beside it.

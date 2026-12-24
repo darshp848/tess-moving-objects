@@ -42,7 +42,7 @@ def block(X, t, cfg, tn):
 
 def job(a):
     d, y, c, tag, bins = a; clean.CFG['fast'].update({k: v for k, v in c.items()})
-    if c.get('mine'): clean.block = block
+    if c.get('mine') or c.get('shrink') or c.get('pcshrink'): clean.block = block
     clean.work((d, y, 'fast', tag, bins, 'cube_t.npy'))
 
 
@@ -67,11 +67,14 @@ def test(d, confs, seed=3, rows=ROWS):
                 i = (q[:, 1] > y0 + 1) & (q[:, 1] < y0 + 126) & (q[:, 0] > 1) & (q[:, 0] < 2045)
                 if i.mean() < .4: continue
                 Q = q[None] + np.c_[np.r_[0, r.uniform(-300, 300, 40)], np.r_[0, r.uniform(y0 + 2, y0 + 125, 40) - q[i, 1].mean()]][:, None]; Q[:, ~i] = -99
-                a, w = direct(F.N, F.D, Q[..., 0], Q[..., 1], F.g, 8, clean.UN, clean.UD); z = a.sum(1) / np.sqrt(np.maximum(w.sum(1), 1)); out.append((o['rate'], z[0] / np.sqrt(i.mean()), w[0].sum() > 20)); n0 += list(z[1:][w[1:].sum(1) > 40])
-        n0 = np.array(n0); m = np.median(n0); sd = 1.4826 * np.median(abs(n0 - m)); A = np.array(out); A[:, 1] = (A[:, 1] - m) / sd; k = A[:, 2] > 0; e = [6, 8, 10, 14, 18.1]; keep[name] = A
+                a, w = direct(F.N, F.D, Q[..., 0], Q[..., 1], F.g, 8, clean.UN, clean.UD); z = a.sum(1) / np.sqrt(np.maximum(w.sum(1), 1)); out.append((o['rate'], z[0] / np.sqrt(i.mean()), w[0].sum() > 20)); n0 += [(o['rate'], q) for q in z[1:][w[1:].sum(1) > 40]]
+        n0 = np.array(n0); A = np.array(out); e = [6, 8, 10, 14, 18.1]; U = []
+        for p, q in zip(e, e[1:]):       # noise unit per speed class
+            h = (n0[:, 0] >= p) & (n0[:, 0] < q); m = np.median(n0[h, 1]); sd = 1.4826 * np.median(abs(n0[h, 1] - m)); n0[h, 1] = (n0[h, 1] - m) / sd; U.append(sd); h = (A[:, 0] >= p) & (A[:, 0] < q); A[h, 1] = (A[h, 1] - m) / sd
+        n0 = n0[:, 1]; k = A[:, 2] > 0; keep[name] = A
         B = keep[confs[0][0]]; g = k & (B[:, 2] > 0); dr = lambda m: np.median(A[m, 1]) / np.median(B[m, 1])
-        rt = [g & (A[:, 0] >= p) & (A[:, 0] < q) for p, q in zip(e, e[1:])]; bs = np.random.default_rng(1); er = np.std([dr(bs.choice(np.where(g)[0], g.sum())) for _ in range(200)])
-        print(f'{name:16s} n {g.sum()} median S/N {np.median(A[k,1]):.2f} by rate {" ".join(f"{np.median(A[m,1]):.2f}" for m in rt)} | against first: all {dr(g):.3f}+-{er:.3f} by rate {" ".join(f"{dr(m):.3f}" for m in rt)} | noise {sd:.3f} beyond 4: {(abs(n0-m)>4*sd).mean()*1e4:.1f}e-4 3: {(abs(n0-m)>3*sd).mean()*1e3:.1f}e-3 | {tc:.0f}s', flush=True)
+        rt = [g & (A[:, 0] >= p) & (A[:, 0] < q) for p, q in zip(e, e[1:])]; bs = np.random.default_rng(1); er = [np.std([dr(bs.choice(np.where(m)[0], m.sum())) for _ in range(200)]) for m in [g] + rt]
+        print(f'{name:16s} n {g.sum()} median S/N {np.median(A[k,1]):.2f} by rate {" ".join(f"{np.median(A[m,1]):.2f}" for m in rt)} | against first: all {dr(g):.3f}+-{er[0]:.3f} by rate {" ".join(f"{dr(m):.3f}+-{u:.3f}" for m, u in zip(rt, er[1:]))} | noise {' '.join(f'{u:.2f}' for u in U)} beyond 4: {(n0>4).mean()*1e4:.1f}e-4 -4: {(n0<-4).mean()*1e4:.1f}e-4 3: {(abs(n0)>3).mean()*1e3:.1f}e-3 | {tc:.0f}s', flush=True)
     return keep
 
 
