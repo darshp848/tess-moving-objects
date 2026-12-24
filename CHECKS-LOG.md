@@ -23,7 +23,7 @@ Looked at: `main: FINDINGS.md` (rewritten 19:12, edited 19:15 and 19:17), `REPOR
 - **Rows 3, 13.** `FINDINGS.md` checked (Opus subagent; I checked the A22 double count, A16's status and the A5/A11 clause myself). Sizes and distances of all 14 table rows and most night counts match the records. The error-budget numbers are quoted correctly but were measured on camera 1 only, with stars, not moving objects.
 - **Row 4.** No new citation.
 - **Row 5.** `FINDINGS.md` says A28 to A32 have not been through the newest lists. I did not add a search.
-- **Row 6.** `survey-m` pairs G and H (S95 1-2 with S106 1-2) against Han et al.: their candidates in Sector 95 (2, 7, 8) are also seen in S105 or S94 and at 30 to 41 au; the pairs move 12 to 15 pixels a day, far faster than a body at that distance. **Not the same objects.**
+- **Row 6.** `survey-m` pairs G and H (S95 1-2 with S106 1-2) against Han et al.: their candidates in Sectors 94 and 95 (2, 7 and 8) are at 30 to 41 au; the pairs move 12 to 15 pixels a day, far faster than a body at that distance. **Not the same objects.**
 - **Row 7.** Nothing new.
 - **Row 11.** C1. `main` holds no address, path or key (pattern search).
 
