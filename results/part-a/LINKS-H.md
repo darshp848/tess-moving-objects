@@ -35,4 +35,14 @@
 
 I tried seven peaks of my own, not one. In 4 rounds for all seven there was no chance link. So of the order of 0.1 chance links or fewer are expected for my whole attempt, and two were found. The two ways of counting differ (c1 above gives 0.03 for one list, this gives 0.017 for all); the higher number is the careful one.
 
-**Next step.** A third sector or ground images, with the place written down first. Not done by me.
+## Where a third sector should show them (session P's `third.py`, joint orbits, 95% boxes, 18:03 UTC)
+| Pair | Field | On the CCD | x | y | px/day |
+|---|---|---|---|---|---|
+| 1 | **S102 1-3** | 100% | 379 to 839 | 1734 to 1985 | 5.4 |
+| 2 | **S67 1-4** | 100% | 478 to 601 | 1548 to 1590 | 3.8 |
+| 2 | S94 1-3 | 100% | 1662 to 1966 | 1331 to 1431 | 3.8 |
+| 2 | S105 1-3 | 100% | 1118 to 1541 | 148 to 338 | 3.6 |
+
+**Rule for S67 1-4, written 18:03 UTC, before any image of that field was loaded.** Slow range only (1 to 6 px/day), standard search on the whole CCD. Pass: a forward peak with z >= 6.5 after cuts inside the box widened by 30 px on each side (x 448 to 631, y 1518 to 1620), speed 3.3 to 4.3 px/day moving to smaller x, and one bound orbit for all three sectors with fit probability over 0.001. If the object is as bright as in one of the two sectors, z should be about 7 to 12, so a miss counts against the pair but does not settle it. Reversed peaks in the same box are counted as well. S102 1-3 is left free for anyone: this machine can load only one more field.
+
+**Next step.** The third sector above, then ground images, with the place written down first.
