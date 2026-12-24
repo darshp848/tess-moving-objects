@@ -4,6 +4,15 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 19, 24 December 2026, 16:39 UTC (the updated `FINDINGS.md`)
+
+**Right:** the fixes to the public pages are in (what was searched, Gaia depth, our own test's wording, which objects are Centaurs). "About 118 fields" is consistent with the field files on the branches (131 distinct by now). The fast-range depth (V about 22.0) matches the injection files. "About 21.6" for the slow range matches the one slow file in S23 1-2 (V50 21.67).
+
+**Softer points**
+- Slow range: even bright planted objects were found only about 90% of the time in that file, and about 78% below 2.7 pixels/day. A rule change after it raises this; if the page is about the final rules, rerun the file.
+- **Backward orbits now have a measurement**, which replaces my "not measured" in #22: `results/gates/injection_s0022_1_4_backward.txt` on `lead` (200 planted objects, one field) recovers 88 to 100% down to V 22 and half at about V 22.4. This is for the distances that were planted (the earlier note says 13 au and beyond).
+- **Gaia, deep run:** couples in the densest cells were dropped before growth (`STATUS-GAIA.md`, 16:45 addition), so the deep run says nothing about the densest star fields. The report must say this.
+
 ## Round 18, 24 December 2026, 15:59 UTC (the public pages, and the file sent to the MPC)
 
 **The file sent (`assistant/report/signal3_positions.psv`).** All 11 rows match the lead's final file: times, places, errors, exposure lengths, exposure numbers, and the Pan-STARRS magnitudes and band codes of `peak3_final.md`. I cannot check that it arrived or what the Center will do.
