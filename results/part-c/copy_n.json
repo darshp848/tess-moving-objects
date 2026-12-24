@@ -1,0 +1,82 @@
+[
+ {
+  "peak": [
+   "s0009_1_1",
+   313.4,
+   692.8
+  ],
+  "objects_V17": 137,
+  "largest_share": 0.0,
+  "of": [
+   "copy",
+   1,
+   "(466) Tisiphone",
+   13.0
+  ],
+  "flagged": false,
+  "control_largest": 0.01,
+  "outputs": [
+   0
+  ]
+ },
+ {
+  "peak": [
+   "s0035_2_3",
+   1375.1,
+   540.1
+  ],
+  "objects_V17": 11,
+  "largest_share": 0.0,
+  "of": [
+   "copy",
+   1,
+   "(4742) Caliumi",
+   15.4
+  ],
+  "flagged": false,
+  "control_largest": 0.0,
+  "outputs": [
+   2
+  ]
+ },
+ {
+  "peak": [
+   "s0005_1_1_slow",
+   697.3,
+   1203.0
+  ],
+  "objects_V17": 172,
+  "largest_share": 0.009,
+  "of": [
+   "mirror",
+   3,
+   "(14515) Koichisato",
+   15.8
+  ],
+  "flagged": false,
+  "control_largest": 0.009,
+  "outputs": [
+   1
+  ]
+ },
+ {
+  "peak": [
+   "s0032_1_1_slow",
+   696.3,
+   1275.2
+  ],
+  "objects_V17": 185,
+  "largest_share": 0.01,
+  "of": [
+   "copy",
+   2,
+   "(4167) Riemann",
+   16.4
+  ],
+  "flagged": false,
+  "control_largest": 0.01,
+  "outputs": [
+   1
+  ]
+ }
+]

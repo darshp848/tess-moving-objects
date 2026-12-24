@@ -2,8 +2,8 @@
 
 - **S43 4-2, S43 4-3 and S45 4-2: fast range not searched.** Far from opposition the fast grid has up to 270,000 tracks per tile, ten times the normal number, and the search did not fit in 16 GB. Only the slow range ran (an option of the pipeline).
 - **S43 4-2 and S43 4-3 say little in the slow range too.** They give as many peaks backward as forward, or more. In S43 4-2 none of 27 listed objects brighter than V 22 reached z 7.5. The peaks they were meant to test could be missed there. The one from S6 1-4 (960, 1072) was settled elsewhere: worker D has it in Sector 46 (z 11.4) and the lead confirmed it from the ground.
-- My driver leaves out fields of Sectors 56 and later that the linker names. The pipeline's own list of known objects ends at Sector 55, and one such field takes about 45 minutes here.
-
+- **Sectors after 55.** The frozen code computes the paths of known objects only to Sector 55, so S62 2-4 stopped once after loading. I left the code as it is and made the missing files with the lead's later version of the same tool (`tools/n/states_late.py`). My driver left out all fields of Sectors 56 and later that the linker names, because one takes 45 minutes or more.
+- **Weak slow peaks are lost.** The frozen search refines only grid peaks above 6.0. The owner's review found that with a floor of 5.0 it finds 42 instead of 33 of 46 planted slow objects of true S/N 6.5 to 7.5 (`ADVICE.md`, 17:25 UTC; branch `methods`). I was told not to change the pipeline, so all my slow counts have the floor of 6.0, and an empty slow box between z 6.5 and 7.5 says less than it seems.
 - **The reversed count is not a fair measure of chance in the fast range.** The review session found that crossing asteroids lift forward tracks at 14 px/day and more, but not reversed ones (`ALERT-FABLE.md` on `fable-review`). Its rate from shuffled images is about 1.2 false forward peaks per field at z 7.5 or more. So the surplus of forward over reversed peaks above must not be read as real objects, and no fast peak under about z 9 is called strong here. In the slow range the reversed count is fair as far as that session tested.
 
 ## Asteroids that cross the fast peaks
@@ -13,7 +13,8 @@
 ## Not checked
 
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
-- No independent stack, no orbit fit and no ground image was made by me for any peak. Links between sectors are quoted from session P and the lead.
+- No independent stack was made and no ground image was looked at by me for any peak. The joint orbits of my two links were fitted with session P's code, not with a second one. The other links are quoted from session P and the lead.
+- For the two links: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
 - The 50% limits are scaled from one field of the lead. I made no blind test in my own fields.
 - Speeds under 1 and over 18 pixels per day; objects that were not on the CCD at the middle of the sector; objects closer than 4.5 au to TESS. Orbits that go backward around the Sun are not in the grid: beyond about 13 au most are caught by a forward path, nearer ones are not searched. Very bright stars leave holes that I did not map.
 - Peaks between z 6.5 and 7.5 are listed in the result files. I looked at none of them one by one, except those in a box of the linker.

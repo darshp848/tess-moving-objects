@@ -111,3 +111,18 @@ Rule for the link of S5 1-1 slow (697, 1203) and S32 1-1 slow (696, 1275):
 - I put this before the linker's ranked fields: it is a third sector for a linked pair, the kind that the linker puts first.
 
 **Problem at 17:37 UTC.** S62 2-4 stopped after loading: the frozen code computes the paths of known objects only to Sector 55. I did not change it. I made the missing file for Sector 62 (and 53 to 65) with the lead's later version of the same tool (`tools/n/states_late.py`), and the search starts again from the loaded images. About 10 minutes lost.
+
+**The three S32 1-3 peaks that S43 4-2 was meant to test** (836, 557), (1044, 563) and (1500, 546) are rejected in the lead's table: residue of the asteroid (201) Penelope (`results/OBJECTS.md` on `lead`, D5, D9, D13). So nothing is open there.
+
+## Copies of a bright moving object inside the camera (17:45 UTC)
+
+Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/ghost_copy.py` because the first name broke a Python import; the rule is the same). For each of the four peaks of my two links I took every catalogued object brighter than V 17 on all four CCDs of that camera, and asked whether one keeps the same row and the same readout index (copied or mirrored) within 3 px for 20% of the sector or more.
+
+| Peak | Objects brighter than V 17 on the camera | Largest share of the sector | Largest share on shifted paths |
+|---|---|---|---|
+| S9 1-1 (313, 693) | 137 | 0.0% | 1.0% |
+| S35 2-3 (1375, 540) | 11 | 0.0% | 0.0% |
+| S5 1-1 slow (697, 1203) | 172 | 0.9% | 0.9% |
+| S32 1-1 slow (696, 1275) | 185 | 1.0% | 1.0% |
+
+**None is flagged.** No track changes its output amplifier, so the test of the flux at such an edge cannot be made. Not checked: the pixels themselves, stars, planets, comets outside the catalog, and reflections in the optics.
