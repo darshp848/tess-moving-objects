@@ -23,3 +23,14 @@ PREDICTION, fixed now, before I look again: orbit from my four positions (2019-0
   1 sigma 4.2 x 0.1 arcsec, long axis PA 89 deg; I add 0.3 arcsec in quadrature for the astrometry. Motion between the two exposures: 0.9 arcsec west.
 Pass (my rule b): S/N >= 5 inside the 95% ellipse in each image, the r place 0.9 arcsec west of the g place within 0.5 arcsec, S/N < 3.5 at that place on other nights (E reports 3.9 to 4.0 there from a faint fixed source: if I find the same I say so and it counts as "passed with a nearby fixed source"), star-like.
 Then: list every other DECam exposure 2013 to 2024 on this orbit, write places here, test them.
+
+Thu Dec 24 13:51:47 UTC 2026 SECOND TESS SECTOR for p1 and p2, session G. Worker M has searched S27 cam 1 CCD 4 (survey-m, results/part-b/s0027_1_4_slow.json). I have read only the names of its fields and its tref, no peak.
+ Check of the method on Sector 13 itself (code_G/tess2.py: ground orbit, seen from TESS, the survey's WCS): p1 comes out at x 868.51 y 1928.32, vx 4.03 vy 0.17 (blind peak 868.5, 1928.2, 4.06, 0.15);
+ p2, whose eight-night orbit used no TESS data, at x 994.77 y 1995.63, vx 4.46 vy 0.00 (blind peak 994.7, 1995.3, 4.48, -0.03). So the DECam objects are the TESS peaks, to 0.3 px.
+ PREDICTION for S27 1-4 at tref BTJD 2048.4845 (no freedom; orbit errors below 0.1 px):
+   p1: x 740.2 y 1969.5, vx +3.96 vy +0.10 px/day (RA 295.45328 Dec -38.82046 seen from TESS)
+   p2: x 819.6 y 1979.9, vx +4.41 vy -0.07 px/day (RA 294.87957 Dec -38.95166)
+ RULE: a forward peak of the slow range in worker M's list (z >= 6.5 after cuts) within 1.5 px of the predicted x, y, with vx within 0.3 and vy within 0.3 px/day. That is a second TESS sector on the ground orbit.
+ Chance rate: the number of forward slow peaks in the list times the box (pi * 1.5^2 px^2 of 2048^2, times the speed box); also the same test on the reversed list and at 200 shifted places.
+ If there is no such peak: I report the highest z within 3 px in the list, say that the objects sit 70 to 80 px from the top edge of the CCD (y 1970 to 1980), and count the miss against nothing unless
+ the sector's depth (median S/N of V 20.5 injections in the same file) says a V 22 object should be found. The DECam confirmation does not depend on this test.
