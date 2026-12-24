@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 14:56 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 15:11 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -49,7 +49,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0032_1_4 | 19/8, 1/2, **1/1** | 2007 VM301 V 19.0 z 10.0; 2005 RL43 V 21.8 z 14.0 | 33 | 6/1, 5/1, **5/0** | 2005 RR43 V 20.2 z 36.4; 2005 RL43 V 21.8 z 14.4; 2010 VX224 V 22.2 z 9.0 | 25 |
 | 0037_1_3 | 52/18, 11/2, **4/0** | 2013 FN28 V 21.5 z 13.7; 2014 XQ40 V 21.9 z 13.9 | 36 | 10/3, 8/1, **8/0** | 2003 FY128 V 20.8 z 22.6; 2013 FN28 V 21.5 z 14.7; 2011 GZ61 V 21.7 z 10.6; 2014 GK65 V 21.7 z 14.9; 2015 GZ89 V 22.0 z 10.2 | 27 |
 | 0037_1_2 | 71/41, 7/2, **3/0** | - | 39 | 10/11, 0/0, **0/0** | 2026 EL143 V 22.3 z 6.4 | 31 |
-| 0013_1_1 | not done | not done |
+| 0013_1_1 | 29/37, 4/8, **0/0** | - | 23 | not done |
 
 Totals at z >= 7.5, known objects included: fast 42 forward, 3 reversed; slow 41 forward, 2 reversed.
 
