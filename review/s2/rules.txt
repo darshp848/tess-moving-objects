@@ -13,3 +13,9 @@ Thu Dec 24 12:42:11 UTC 2026 Change to R1 before any ZTF result was seen (the fi
  the path for the test is the robust fit review/s2/tess_orbit_robust14.json (d 6.40 au; 9 of 14 segments; segments that are not star-like or lie > 3.5 sigma off are left out),
  because the first fit lost two segments to 16 blank frames and one segment is contaminated (S/N 23, width at the limit). The two fits differ by about 4 arcsec at mid-sector:
  that is my own position uncertainty, so "within 3 arcsec" in outcome (a) becomes "within 5 arcsec", and "more than 5" becomes "more than 8".
+Thu Dec 24 14:24:46 UTC 2026 RULE R2 (DECam, written before any DECam pixel or exposure list was read). Purpose: a deep single image near the TESS dates can show whether the source is point-like and where it lies.
+ Exposure list: Legacy Surveys viewer (ls-dr10, ls-dr11) at my predicted place (orbit vr -0.05, the best TESS fit) for every 6 hours from 2018-07-20 to 2018-11-20; keep exposures taken within 3 hours of the queried time whose chip holds the place.
+ Predicted place for each exposure from the same orbit at the exposure middle, seen from Cerro Tololo. My path error: 1.5 arcsec within 4 days of BTJD 1367.8, about 10 arcsec at 16 days, more beyond (stated per image by the spread of the vr -0.3 to +0.3 family).
+ PASS for an image: a source of S/N >= 5 within 20 arcsec plus the family spread of the predicted place, which is absent (forced S/N < 3.5) in an image of another night at the same sky place, and is not in the Legacy Surveys catalogue as a fixed source seen on other nights. Report its offset from the prediction (ZTF found +11 E, +2 N), its width against stars, its magnitude, and the flux in apertures of 2, 5, 10, 15 arcsec.
+ FAIL: the image reaches r 22.5 (5 sigma, point source) at the place and holds no such source. Then TESS's light (as bright as V 20.7) is not in any compact body there.
+ If no exposure covers the place: say so.
