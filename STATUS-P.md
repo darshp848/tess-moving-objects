@@ -46,6 +46,8 @@ Worker J found N1 and N4 at the same time by a separate route, with the same orb
 
 **N2, result (17:28 UTC): seen in a third sector by the forced sum.** S45 4-2: best S/N 5.1 at (1728.2, 1333.5), close to the middle of the box; none of 400 shifted controls is as high (99% of them are below 4.3). Flux 0.17 +- 0.03 e/s; expected from the two peaks at the distance of 2021: 0.24 (V 22.7). All parts of the rule pass. It is a forced detection at S/N 5, not a blind one. **N2 is a linked candidate in two sectors with support in a third.**
 
+N2 in S46 3-2 (18:37 UTC, worker D's field): no match in the box. Expected there: V 22.5, which at this field's depth is a z of only 4 to 5. The miss says nothing.
+
 ## Round of 17:23 UTC: more pairs (17:28 UTC)
 | | Peaks | Orbit | What it is |
 |---|---|---|---|

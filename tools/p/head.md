@@ -10,7 +10,7 @@ Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of 
 | **N8** | S28 1-1 (18.1), S68 1-2 (20.2), S96 1-1 (11.1) | near-parabolic, i 27.0, q 22.8, r 24 | Linked candidate, three sectors. Worker M's find |
 | **N9** | S9 1-1 (9.9), S35 2-3 (11.3), S62 2-4 (16.6) | backward: i 108.2, q 20.1, e 0.92, r 25 | Linked candidate, three sectors. Worker N's find; S62 at the place written before loading |
 | **N1** | S20 1-2 (13.1), S47 1-1 (12.0) | a 27.1, e 0.45, i 24.9, q 14.9, Centaur | Linked candidate, two sectors. No third CCD holds it for a whole sector |
-| **N2** | S6 1-2 (8.5), S34 1-3 (8.1), S45 4-2 forced (5.1) | a 12.2, e 0.37, i 19.8, q 7.7, Centaur | Linked candidate, two sectors, support in a third |
+| **N2** | S6 1-2 (8.5), S34 1-3 (8.1), S45 4-2 forced (5.1) | a 12.2, e 0.37, i 19.8, q 7.7, Centaur | Linked candidate, two sectors, support in a third (not seen in S46 3-2, which is too shallow to tell) |
 
 Orbits and places by date for ground work: `results/part-linker/orbits.json`, `ephem_N1.csv` and so on.
 
