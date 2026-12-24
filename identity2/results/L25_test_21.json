@@ -1,0 +1,125 @@
+{
+ "name": "L25",
+ "order": [
+  2,
+  1
+ ],
+ "images": [
+  67,
+  34
+ ],
+ "dropped": [
+  {
+   "ValueError('image depth 24.4 not credibl": 2,
+   "ValueError('image depth 24.8 not credibl": 1,
+   "ValueError('image depth 24.9 not credibl": 1,
+   "ValueError('image depth 24.1 not credibl": 1,
+   "noise 1.79": 1,
+   "noise 1.62": 1,
+   "ValueError('image depth 23.2 not credibl": 5,
+   "noise 1.66": 1,
+   "noise 1.80": 1,
+   "noise 2.16": 1,
+   "noise 2.17": 1,
+   "noise 1.91": 1,
+   "noise 1.83": 1,
+   "noise 2.13": 1,
+   "noise 1.64": 1,
+   "noise 1.61": 1,
+   "noise 1.82": 1,
+   "ValueError('image depth 23.0 not credibl": 3,
+   "ValueError('image depth 23.1 not credibl": 3,
+   "ValueError('image depth 23.5 not credibl": 4,
+   "ValueError('image depth 22.9 not credibl": 2,
+   "ValueError('image depth 22.5 not credibl": 1,
+   "ValueError('image depth 24.0 not credibl": 1,
+   "ValueError('image depth 23.8 not credibl": 2,
+   "ValueError('image depth 23.3 not credibl": 1,
+   "ValueError('image depth 23.4 not credibl": 1,
+   "ValueError('image depth 23.7 not credibl": 1,
+   "ValueError('image depth 22.7 not credibl": 1,
+   "ValueError('image depth 23.6 not credibl": 5,
+   "noise 2.55": 1,
+   "ValueError('image depth 22.8 not credibl": 1,
+   "noise 2.93": 1,
+   "noise 2.89": 1,
+   "noise 2.46": 1,
+   "noise 2.66": 1,
+   "noise 1.90": 1,
+   "noise 1.81": 1
+  },
+  {
+   "noise 1.95": 1
+  }
+ ],
+ "fit": {
+  "sn": 7.7,
+  "shifted_median": 5.63,
+  "shifted_max": 7.54,
+  "as_good": 0,
+  "of": 2000,
+  "passes": true
+ },
+ "best_in_posterior": 7.95,
+ "predict": {
+  "sn": 5.42,
+  "best_orbit_only": 0.8,
+  "shifted_median": 3.39,
+  "shifted_max": 7.16,
+  "as_good": 49,
+  "of": 2000,
+  "bundle_width_arcsec": [
+   132.0,
+   37.400001525878906
+  ],
+  "passes": false
+ },
+ "mags": [
+  {
+   "zg": [
+    25,
+    2.7,
+    23.52
+   ],
+   "zr": [
+    36,
+    7.3,
+    22.47
+   ],
+   "zi": [
+    6,
+    2.4,
+    22.09
+   ],
+   "expected_sn": {
+    "22.0": 13.5,
+    "22.5": 8.5
+   }
+  },
+  {
+   "zg": [
+    7,
+    -0.6,
+    40.5
+   ],
+   "zr": [
+    27,
+    1.0,
+    24.68
+   ],
+   "expected_sn": {
+    "22.0": 11.7,
+    "22.5": 7.4
+   }
+  }
+ ],
+ "elements": {
+  "a": 96.841,
+  "e": 0.961,
+  "i": 11.44,
+  "node": 203.069,
+  "q": 3.739,
+  "r": 47.062
+ },
+ "seconds": 34
+}

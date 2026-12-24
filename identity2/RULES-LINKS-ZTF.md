@@ -7,3 +7,8 @@ Written 16:40 UTC, 24 December 2026. Part 1 is finished; A13 is finished. The sa
 - **A miss counts** as "not seen" if the expected S/N at r 22.5 is 8 or more; else "no decision". TESS V of these peaks is 22 to 23, so r is about 21.5 to 22.5 if real.
 - **Trials:** up to 22 links, one season each. With the limit of 0.5% about 0.1 false passes of test 1 are expected. Both tests passed: "seen in ZTF sums"; then the lists of part 1 again with the better orbit.
 - A pass of test 1 alone is a lead, not a confirmation.
+
+## L25, 17:38 UTC
+- **Test 1 passes:** S34 season, 67 images, S/N 7.7, 0 of 2,000 shifted searches as good (best 7.5). r 22.5.
+- **Test 2 fails:** S7 season, 34 images, S/N 5.4, but 49 of 2,000 shifted bundles as good (limit 9); expected 7.4 at r 22.5. The frozen orbits spread over 132 arcsec there. **L25 is a lead, not seen twice.**
+- **One further prediction, rule written before its image list:** ZTF images 45 to 130 days on both sides of the S34 mid-sector, the 400 orbits frozen from the S34 season and the TESS lines, cutouts around the best of them. Pass: S/N 5 or more and fewer than 10 of 2,000. This is the only further try. If it passes, L25 is "seen in ZTF sums, one prediction of two passed"; if it fails, L25 stays a lead.
