@@ -28,6 +28,8 @@ I compared the ZTF orbit with the MPC's Isolated Tracklet File (observations tha
 
 | Tracklet | Telescope | Time (UTC) | Observations | Observed minus orbit (E, N) | Motion, arcsec/h: observed / orbit | Mag |
 |---|---|---|---|---|---|---|
+| 32 | **Segment test weighted by the light in each segment**, slow range (`methods/wcut.py`) | S23 1-2: 215 against 208 injections kept, none lost; S19 1-2: 189 and 189 | reversed over 7.5 in six fields: 20 and 20; over 6.5: 98 and 107 | can be applied to the saved results | **adopt for the next run; now: `python -m methods.rescue 'results/part-*/s*_slow.json'`** lists what it brings back |
+| 31 | Ceiling of the slow search | blind search returns 211 of 216 (S23 1-2) and 186 of 194 (S19 1-2) reachable injections. Cuts lose 8 more in S23, 0 in S19 | - | 3 min | grid and refinement are fine; the losses are all under 2.7 px/day |
 | 30 | **Blind search inside a strip** (`methods.strip slow DIR`) | all three peaks over 7 of the full CCD found again within 0.2 px; peak 4 found blind at 6.6 | highest reversed 7.3 (6.6 in the full list) | 5 min against 25 for S56 and later | **adopt** for second epochs |
 | 29 | **Deeper asteroid mask: V 21.5 instead of 19** (the lead's idea; its price measured here) | S/N of injections: V 20.5 -0.2%, V 21.5 -1.0 +- 0.1% (a tenth of the tracks lose 3.5% or more), in the densest gate field | lead's test, S9 1-3: forward peaks over 6.5 fall from 40 to 15, reversed 19 to 12 | +5 s to clean, longer asteroid table | **adopt for the next run or any field run again**: `TESS_MASK_V=21.5 TESS_TRACK_V=21.5` and test 10. Not in the middle of this survey |
 | 28 | **How many one-sector peaks are real?** Gate fields, ZTF test of all unexplained peaks | z over 9: 4 peaks, 3 real, 1 open. **z 7.5 to 8.6: 9 peaks, none seen, 5 of them false, 4 undecided** | at least 5 false, where the reversed counts predict 2.6 (1.2 to 5.7) | 4 min per peak | **change the wording**: z 7.5 is a list limit, not evidence. Follow up from the top down, z 9 first |
@@ -220,6 +222,21 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 31 and 32. Slow range: what the search and the cuts lose
+300 injections of V 20.5 to 22.3 per field. Reachable means z over 7.5 on the true track.
+
+| Field | reachable | found by the search | kept by the cuts | with the weighted test |
+|---|---|---|---|---|
+| S23 1-2 | 216 | 211 | 203 | - |
+| S19 1-2 | 194 | 186 | 186 | - |
+| all found over 7.5, S23 1-2 | - | 218 | 208 | 215 |
+| all found over 7.5, S19 1-2 | - | 190 | 189 | 189 |
+
+- By speed in S23 1-2: 53 of 65 reachable ones are kept at 1 to 2 px/day, 150 of 151 above 2. **So the slowest, most distant objects (about 60 au and beyond) lose a fifth to the cuts in that field.**
+- Reason: in a slow track one or two of the eight segments often hold only 1 to 8% of the weight, because the track sits on a masked star. Such a segment can be 5 sigma off and spoil the chi-square. The weighted test multiplies each term by min(1, 8 x its share).
+- The test was designed on the S23 losses. The other field had only one object to bring back, so the gain is shown on one field only; the false alarms were measured on six other fields.
+- An error on the way: my first run for S19 compared with the peaks of S23 (same file name) and gave nonsense (23 of 171). It was seen at once and run again.
 
 ## 28. Reliability of one-sector peaks
 All 13 forward peaks of the four gate fields with z of 7.5 or more and no known object. Peaks 2, 3 and 4 are real. Peak 1 (z 11.2) is open. The other nine, ZTF difference images around the sector, clip 4, at most 4 images per night and filter:
