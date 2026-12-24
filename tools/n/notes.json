@@ -20,7 +20,7 @@
  "s0043_4_3_slow_rev_504_685": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_779_1081": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_36_464": "Probably chance: crowded field, 5 forward against 6 reversed",
- "s0009_1_1_fast_fwd_313_693": "**Star-like, steady growth, equal in both orbits (S/N 7.0 and 7.0), all eight segments positive.** RA 152.5241, Dec -16.2913, 158.6\"/day toward 285 deg. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path",
+ "s0009_1_1_fast_fwd_313_693": "**Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path",
  "s0009_1_1_fast_fwd_596_1830": "Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px",
  "s0009_1_1_fast_fwd_1353_1163": "**Drop: asteroid (32451) 2000 SP25, V 19.3, lies on the path for 0.6 days** near day 1562 and gives most of the S/N",
  "s0009_1_1_fast_fwd_932_1085": "An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance",
@@ -47,5 +47,7 @@
  "s0043_4_2_slow_rev_1026_673": "Probably chance or star residue: 4 forward against 10 reversed here",
  "s0005_1_1_slow_fwd_697_1203": "**Star-like, all eight segments positive and even (chi2 2 for 7), growth steady through the sector.** For session K and the linker",
  "s0005_1_1_slow_fwd_416_980": "**Star-like, all eight segments positive, growth steady.** A star trail lies 10 px away in one part. For session K and the linker",
- "s0005_1_1_fast_rev_236_1114": "Broad light from a crossing object in one part"
+ "s0005_1_1_fast_rev_236_1114": "Broad light from a crossing object in one part",
+ "s0035_2_3_fast_fwd_1375_540": "**Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade",
+ "s0035_2_3_slow_fwd_869_1273": "Uneven: most growth in two steps, stretched along the column. Probably chance"
 }

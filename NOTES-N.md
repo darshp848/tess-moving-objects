@@ -36,3 +36,25 @@
   - S5 1-1 (697, 1203), z 8.8: 51% of the orbits on this CCD; x 26 to 913, y 1240 to 1323 (band 888 x 72 px); vx -5.1 to -4.5, vy 0.1 to 0.3 px/day.
   - S5 1-1 (416, 980), z 8.1: 25% on this CCD; x 10 to 427, y 892 to 953 (band 417 x 58 px); vx -4.2 to -3.8, vy 0.0 to 0.1 px/day.
   Same rule for a match as before: z 6.5 or more, box widened by 15 px, speed within 0.5 px/day, one orbit for both. In S31 1-2 (worker J, done) the boxes hold 5% and 24% of the orbits; its slow list has no peak of 6 or more there. The rest of the orbits fall between CCDs or off the field, so a miss will not rule the peaks out.
+
+## A link between two sectors: S9 1-1 (313, 693) and S35 2-3 (1375, 540) (16:48 UTC)
+
+**For the lead, sessions F, G, K and P.** Two independent peaks fit one orbit. This is a link from TESS images only. It is not confirmed from the ground.
+
+| | Sector 9, camera 1 CCD 1 | Sector 35, camera 2 CCD 3 |
+|---|---|---|
+| z | 9.9 | 11.3 |
+| x, y | 313.4, 692.8 | 1375.1, 540.1 |
+| BTJD (middle) | 1556.047 | 2267.487 |
+| RA, Dec (J2000, from TESS) | 152.5241, -16.2913 | 147.6752, -22.1004 |
+| Motion | 158.6"/day toward 285.0 deg | 176.2"/day toward 278.0 deg |
+| vx, vy (px/day) | -7.93, -1.90 | 8.37, 2.02 |
+| Best distance inside the sector | 22.1 au | 22.5 au |
+| V from the planted objects | 21.8 | 21.6 |
+
+- **Written first.** The box was pushed at 16:17 UTC (commit 935d972). Loading of S35 2-3 began at 16:23. The peak is inside the box without widening, and its speed is inside the predicted range (vx 7.4 to 9.1, vy 1.3 to 2.1).
+- **It stands alone.** It is the only fast peak of 7.5 or more in S35 2-3, forward or reversed. Two weaker forward peaks (z 6.8 and 6.6) also lie in the box, and no reversed one.
+- **Joint orbit** (session P's code, straight lines of both sectors): chi2 0.88 for 3 degrees of freedom, probability 0.83. Distance from the Sun 25.1 +- 0.1 au, closest approach about 20 au, tilt about 108 deg, e about 0.9, a about 230 au. The orbit's size and shape are poorly known from two short tracks; the distance and tilt are better.
+- **Brightness** agrees to 0.2 mag.
+- **Known objects.** Session K found none for the Sector 9 peak (15:09 UTC). JPL's small-body service lists three objects within 0.4 deg of the Sector 35 place; the nearest is 651" away and none moves alike. **Session K should check the Sector 35 place and the joint orbit.**
+- **Not checked by me:** the chance numbers c1 to c3 of `PROTOCOL-P.md`, an independent stack, a moving electronic ghost, ground images, a third sector.

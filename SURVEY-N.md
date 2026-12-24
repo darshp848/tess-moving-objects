@@ -1,12 +1,16 @@
 # SURVEY, worker N
 
-Written 16:25 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 16:48 UTC, 24 December 2026. DRAFT, made while the survey runs.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
+## Main result
+
+**One link between two sectors: S9 1-1 fast (313, 693), z 9.9, and S35 2-3 fast (1375, 540), z 11.3.** The place was written and pushed at 16:17 UTC, before Sector 35 was loaded at 16:23. One orbit fits both (chi2 0.9 for 3 degrees of freedom): 25.1 au from the Sun, tilt about 108 degrees, V about 21.7. No known object was found so far. It is a link from TESS images only and is not confirmed from the ground. Details and open checks are in `NOTES-N.md`.
+
 ## Fields done
 
-**Part C: 6 CCD-sectors, 807 square degrees** summed over sectors, 805 square degrees of different sky (from the pointing in the images). Another 4 second-epoch fields, 538 square degrees, are counted apart, because they were chosen for peaks already seen.
+**Part C: 6 CCD-sectors, 807 square degrees** summed over sectors, 805 square degrees of different sky (from the pointing in the images). Another 5 second-epoch fields, 672 square degrees, are counted apart, because they were chosen for peaks already seen.
 
 Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of planted objects of V 20.5 in three speed groups (6 to 10, 10 to 14, 14 to 18 px/day; slow: 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "50% limit" is the V at which half of the planted objects are found: the full blind test of Sector 22 camera 1 CCD 4 scaled by that S/N. It is an estimate, not a blind test in each field. "Known" counts listed objects brighter than V 22 that were on the CCD for more than 14 days, and how many came out at z 7.5 or more.
 
@@ -38,10 +42,12 @@ Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of pla
 | S47 1-4 | slow | 5:1 | 3:0 | 2:0 | 2:0 | 2:0 | 18 / 27 / 31 | 21.5 / 21.8 / 21.8 | 2 of 2 | no |
 | S45 4-2 | slow | 50:45 | 9:6 | 1:1 | 1:0 | 1:0 | 18 / 37 | 21.6 / 22.2 | 1 of 1 | no |
 | S43 4-2 | slow | 52:69 | 14:23 | 4:10 | 1:3 | 0:0 | 16 / 35 | 21.5 / 22.1 | 0 of 27 | no |
+| S35 2-3 | fast | 64:66 | 4:9 | 1:0 | 1:0 | 1:0 | 31 / 35 / 39 | 22.1 / 22.1 / 22.2 | 0 of 1 | no |
+| S35 2-3 | slow | 9:9 | 2:0 | 1:0 | 0:0 | 0:0 | 18 / 29 / 39 | 21.6 / 21.9 / 22.0 | 0 of 0 | no |
 
-**1 to 6 px/day, 4 fields:** 195:202 at 6.5, 55:52 at 7, 12:17 at 7.5, 4:4 at 8, 3:0 at 9. Median 50% limits 21.53 / 21.82 / 21.79. Known objects found 3 of 32.
+**1 to 6 px/day, 5 fields:** 204:211 at 6.5, 57:52 at 7, 13:17 at 7.5, 4:4 at 8, 3:0 at 9. Median 50% limits 21.55 / 21.86 / 21.91. Known objects found 3 of 32.
 
-**6 to 18 px/day, 1 field:** 26:9 at 6.5, 8:0 at 7, 4:0 at 7.5, 3:0 at 8, 2:0 at 9. Median 50% limits 22.06 / 22.07 / 22.16. Known objects found 2 of 2.
+**6 to 18 px/day, 2 fields:** 90:75 at 6.5, 12:9 at 7, 5:0 at 7.5, 4:0 at 8, 3:0 at 9. Median 50% limits 22.09 / 22.11 / 22.19. Known objects found 2 of 3.
 
 ## Forward peaks with z of 7.5 or more and no known object in the pipeline's own list
 
@@ -51,9 +57,10 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | S37 1-2 | fast | 375.5, 1525.5 | 2319.939 | 197.3142 -30.5116 | -12.22, -0.99 | 12.3 | 17.8 | 23.4 | 21.6 | 0.93 | **Second sector of the S11 1-4 fast peak (z 27.0)**, in the box written before loading; the lead found it too and follows it up. Joint orbit backward, i 151 deg. No known object (session K) |
 | S20 1-1 | slow | 331.0, 364.0 | 1855.699 | 127.0036 47.4984 | 4.60, 0.20 | 4.6 | 30.7 | 12.3 | 22.1 | 0.88 | **Known: P9c0002** (SkyDex, December 2026). Its published place at BTJD 1855.71 is 0.1 px from this track (session K, 13:36 UTC). Found blind here. Not our find |
+| S35 2-3 | fast | 1375.1, 540.1 | 2267.487 | 147.6752 -22.1004 | 8.37, 2.02 | 8.6 | 22.5 | 11.3 | 22.4 | 0.89 | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade |
 | S20 1-1 | slow | 534.1, 725.0 | 1855.699 | 124.6108 45.9931 | 3.81, 0.14 | 3.8 | 36.2 | 10.6 | 22.5 | 0.92 | Star-like, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1"/day toward 287 deg. Session K: no firm match (weak: GCT0463). **MIT found TESS TNO-3 on this CCD (38.6 au), and this path fits 36.2 au, so it is probably that object**; the paper gives no position |
 | S34 1-4 | slow | 1145.5, 1993.6 | 2241.444 | 118.3475 3.3039 | 3.56, 0.20 | 3.6 | 42.8 | 10.0 | 22.5 | 0.69 | **Fits one orbit with S7 1-4 slow (336, 1813)** z 11.3 (session P: r 42.4, a 43.6, e 0.03, i 26.0), in the box written before loading. **Very probably TESS TNO-8** of Han et al. 2026 (a 43.9, e 0.10, i 25.9, r 42.2), so already published |
-| S9 1-1 | fast | 313.4, 692.8 | 1556.047 | 152.5241 -16.2913 | -7.93, -1.90 | 8.2 | 22.1 | 9.9 | 22.6 | 0.90 | **Star-like, steady growth, equal in both orbits (S/N 7.0 and 7.0), all eight segments positive.** RA 152.5241, Dec -16.2913, 158.6"/day toward 285 deg. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path |
+| S9 1-1 | fast | 313.4, 692.8 | 1556.047 | 152.5241 -16.2913 | -7.93, -1.90 | 8.2 | 22.1 | 9.9 | 22.6 | 0.90 | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path |
 | S5 1-1 | slow | 697.3, 1203.0 | 1450.994 | 59.8223 -2.9527 | -4.80, 0.19 | 4.8 | 31.0 | 8.8 | 22.7 | 0.94 | **Star-like, all eight segments positive and even (chi2 2 for 7), growth steady through the sector.** For session K and the linker |
 | S47 1-4 | fast | 1282.7, 1127.3 | 2593.379 | 126.7345 31.7540 | -16.67, -0.54 | 16.7 | 5.6 | 8.6 | 22.4 | 0.95 | Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K |
 | S43 4-2 | slow | 425.3, 67.1 | 2486.545 | 75.5490 20.6421 | 0.98, -0.67 | 1.2 | 20.3 | 8.5 | 22.6 | 0.86 | Probably chance or star residue: 4 forward against 10 reversed here |
@@ -65,6 +72,7 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S37 1-2 | fast | 610.1, 1333.2 | 2319.939 | 198.2809 -32.0676 | -16.39, -5.01 | 17.1 | 9.0 | 7.8 | 22.5 | 0.83 | Probable artefact: smeared, two of six parts carry it |
 | S43 4-2 | slow | 434.3, 660.1 | 2486.545 | 79.0716 20.8202 | 1.48, -1.81 | 2.3 | 21.1 | 7.8 | 22.8 | 0.87 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S8 1-2 | fast | 494.5, 1452.2 | 1529.709 | 144.1533 -8.7986 | -15.93, -4.91 | 16.7 | 7.4 | 7.8 | 22.7 | 0.92 | Star-like, growth in both orbits, no star residue seen. But a reversed peak of 7.5 in this field looks the same. For session K and the linker |
+| S35 2-3 | slow | 869.4, 1272.7 | 2267.495 | 149.1207 -27.0589 | 2.74, 0.20 | 2.7 | 55.3 | 7.7 | 22.5 | 0.90 | Uneven: most growth in two steps, stretched along the column. Probably chance |
 | S43 4-3 | slow | 1323.4, 479.2 | 2486.544 | 97.9581 19.2364 | -0.14, -2.52 | 2.5 | 20.7 | 7.7 | 22.1 | 0.91 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S9 1-1 | fast | 596.4, 1829.7 | 1556.047 | 156.8372 -11.1852 | -17.94, -3.01 | 18.2 | 7.1 | 7.7 | 21.5 | 0.83 | Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px |
 | S47 1-4 | fast | 284.1, 685.9 | 2593.379 | 119.4747 30.6404 | -12.77, 0.55 | 12.8 | 6.9 | 7.7 | 22.5 | 0.92 | Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance |
@@ -133,6 +141,7 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S43 4-2 | slow | (438741) 2008 TG116 | 21.9 | 5.6 | 5.1 | no peak |
 | S43 4-2 | slow | (651732) 2013 EZ75 | 21.9 | 4.5 | 5.1 | no peak |
 | S43 4-2 | slow | (637566) 2015 HU152 | 21.9 | 4.9 | 5.0 | no peak |
+| S35 2-3 | fast | C/2023 C2 (ATLAS) | 20.9 | 13.7 | 11.6 | no peak |
 
 ## Reversed peaks with z of 7.5 or more
 
@@ -161,7 +170,7 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 
 ## Claimed but not finished
 
-S35 2-3.
+S32 1-1.
 
 ## Problems
 
