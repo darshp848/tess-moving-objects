@@ -12,7 +12,13 @@ w = known.wcs_of(known.field(sec, cam, ccd)); tn = np.linspace(t[0], t[-1], 60);
 for i, q in enumerate(P):
     u = link.model(q, D.F, D.o0, D.t0, tn, ob, link.PT[0], link.PP, link.MASS); x, y = known.sky2pix(w, np.degrees(np.arctan2(u[:, 1], u[:, 0])) % 360, np.degrees(np.arcsin(u[:, 2] / np.linalg.norm(u, axis=1)))); X[i] = CubicSpline(tn, np.c_[x, y])(t)
 np.save(sys.argv[7] + '.path.npy', X[:1]); print('path of the best orbit, start mid end', X[0][[0, len(t) // 2, -1]].round(1).tolist(), 'spread at mid', np.ptp(X[:, len(t) // 2], 0).round(1), flush=True)
-I = Z['cube'].astype('f8'); I[~np.isfinite(I)] = 0; d = I - np.median(I, 0); n, ny, nx = d.shape
+I = Z['cube'].astype('f8'); I[~np.isfinite(I)] = 0
+INJ = [tuple(map(float, v.split(','))) for v in os.environ.get('INJECT', '').split() if v]      # "dy,flux dy,flux": sources beside the path, put into the raw strip
+for dy, fl in INJ:
+    for k, (x, y) in enumerate(X[0] + [0, dy]):
+        ix, iy = int(round(x)) - c0, int(round(y)) - r0
+        if 3 <= ix < I.shape[2] - 3 and 3 <= iy < I.shape[1] - 3: oy, ox = np.mgrid[-3:4, -3:4]; I[k, iy - 3:iy + 4, ix - 3:ix + 4] += fl * np.exp(-((ox + ix + c0 - x) ** 2 + (oy + iy + r0 - y) ** 2) / (2 * .85 ** 2)) / (2 * np.pi * .85 ** 2)
+d = I - np.median(I, 0); n, ny, nx = d.shape
 for a in range(0, nx, 128): d[:, :, a:a + 128] -= np.median(d[:, :, a:a + 128], 2, keepdims=True)      # row background in blocks
 E = np.zeros_like(d); V = np.ones_like(d) * 1e9
 for a in range(0, nx, 100):                                 # spline and component model per block; clipped, so one moving source hardly enters
@@ -25,6 +31,7 @@ W = 1 / V; N_ = correlate1d(correlate1d(E * W, g, 1), g, 2); D_ = correlate1d(co
 def sums(X):
     m, k = X.shape[:2]; q = [np.tile(np.arange(k), m), (X[..., 1] - r0).ravel(), (X[..., 0] - c0).ravel()]; a, b = (np.stack([map_coordinates(M[i], [X[:, i, 1] - r0, X[:, i, 0] - c0], order=1, cval=0) for i in range(k)], 1) for M in (N_, D_)); return a, b
 def sn(X): a, b = sums(X); return a.sum(1) / np.sqrt(np.maximum(b.sum(1), 1e-9))
+for dy, fl in INJ: a, b = sums(X[:1] + [0, dy]); print('INJECTED', dy, 'px, flux', fl, '-> raw S/N', round(float(a.sum() / math.sqrt(b.sum())), 2), 'measured flux', round(float(a.sum() / b.sum()), 2), flush=True)
 raw = sn(X); rng = np.random.default_rng(1); nul = []
 for k in range(40): dy = rng.choice([-1, 1]) * rng.uniform(6, 30); nul.append(sn(X[::3] + [0, dy]))
 back = sn(X[:, ::-1]); sc = 1.4826 * np.median(abs(np.concatenate(nul) - np.median(np.concatenate(nul)))); i = raw.argmax(); a, b = sums(X[[i]]); sg = [round(float(a[0][s].sum() / math.sqrt(max(b[0][s].sum(), 1e-9)) / sc), 1) for s in np.array_split(np.arange(len(t)), 8)]
