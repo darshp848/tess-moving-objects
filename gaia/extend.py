@@ -201,6 +201,9 @@ def main():
             if v[i] < 10 and z["v"][i] < 5: continue    # 4 visits and a low score: nearly all are chance links
             t = tid[i]; J.append((t[t > 0], p[i], t0[i], float(v[i])))
     J.sort(key=lambda x: -len(x[0])); print(len(J), "tracks", flush=True); R = []; t = time.time(); used = {}
+    for q in [q for q in os.environ.get("PRIOR", "").split(",") if q]:      # objects followed in an earlier run
+        for r in np.load(q, allow_pickle=True)["obj"]:
+            for x in r["tid"]: used[int(x)] = 1
     with cf.ProcessPoolExecutor(w, mp_context=mp.get_context("spawn"), initializer=init, initargs=(D, phase, idx)) as e:
         for k in range(0, len(J), 200):                 # tracks already inside a followed object are skipped
             B = [j for j in J[k:k+200] if sum(int(x) in used for x in j[0]) < 0.6*len(j[0])]

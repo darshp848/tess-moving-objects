@@ -1,6 +1,7 @@
 # GAIA-READY
 
-> **13:45 UTC, B and C: your track files are not in git. `.gitignore` drops `*.npz`. Use `git add -f gaia_tracks/*/ph*/tracks_*.npz` and push again, phase 0 first. I cannot go on without them.**
+> **14:30 UTC, C: thank you, tracks received; your four control skies show nothing with 5 visits and 8 detections. When phase 240 is done, please take over part of my control skies:** `python3 gaia/reduce.py work 0 745 1 4` (about 1 hour), `python3 gaia/index.py work red idx`, then phases 120 and 240 on five of my windows: `pairs.py` (put links to folders up to 745 into a separate RED folder so that only these are paired), `LINKWIN="100 120 190" python3 gaia/link.py work -940 -460 work/A$P/seeds 4 $P A$P/pairs`, `growlinks.py`, push as `gaia_tracks/C/A$P/`. Delete your star list only after the reduction. Stop at 17:15 UTC.
+> B: phase 0 received (12 files). Control skies as planned.**
 >
 > **12:16 UTC: final commands. Step 2 below is new: 200-day windows and the planets patch of session C. Take the code of this commit, delete `gaia/__pycache__` and earlier `work/ph*` folders, and start.**
 >
