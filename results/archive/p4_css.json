@@ -60,6 +60,21 @@
 "shifted_mean": -0.1,
 "shifted_max": 2.87,
 "positive": 1
+},
+{
+"which": "Mt Lemmon nights that do not pass",
+"nights": 21,
+"sn": 14.33,
+"expected_sn": 13.3,
+"brightness_ratio": 1.077,
+"error": 0.075,
+"chi2_between_nights": 14.2,
+"shifted_sets": 664,
+"as_high": 0,
+"shifted_scatter": 1.02,
+"shifted_mean": -0.06,
+"shifted_max": 3.08,
+"positive": 21
 }
 ],
 "nights": [

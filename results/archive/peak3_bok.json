@@ -1,0 +1,560 @@
+[
+{
+"object": "peak3",
+"night": "2025-03-21",
+"key": [
+2460755,
+"catalina_bokneosurvey",
+"n19192"
+],
+"state": "ok",
+"n": 4,
+"other_nights": [
+"2025-03-23",
+"2026-05-31"
+],
+"n_other": 8,
+"sn": 118.23,
+"sn_exact": 34.49,
+"dE": -1.0,
+"dN": 0.0,
+"G": 18.96,
+"noise_scale": 1.67,
+"best_width": 2.0,
+"other_sn_exact": 27.86,
+"other_sn_at_best": 169.44,
+"if_fixed_other_sn": 425.4,
+"star_near": true,
+"controls": 1000,
+"controls_ge5": 10,
+"controls_as_high": 0,
+"control_max": 8.8,
+"sn_without_best": 118.23,
+"fwhm": 1.73,
+"single_images": [
+{
+"image": "v00.25mar21.v00_20250321_2a_n19192_01_0001.arch",
+"utc": "2025-03-21 11:46:55.342",
+"jd_mid": 2460755.9909183104,
+"ra": 205.48602658442118,
+"dec": 20.018974742991162,
+"dE": -1.0,
+"dN": 0.0,
+"sn": 85.0,
+"noise_scale": 1.31,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 19.25,
+"fwhm": 1.62,
+"err": 0.013
+},
+{
+"image": "v00.25mar21.v00_20250321_2a_n19192_01_0002.arch",
+"utc": "2025-03-21 11:55:00.287",
+"jd_mid": 2460755.9965310995,
+"ra": 205.4859255399033,
+"dec": 20.019033981061177,
+"dE": -1.0,
+"dN": 0.0,
+"sn": 117.5,
+"noise_scale": 1.46,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 18.69,
+"fwhm": 1.66,
+"err": 0.01
+},
+{
+"image": "v00.25mar21.v00_20250321_2a_n19192_01_0003.arch",
+"utc": "2025-03-21 12:03:10.102",
+"jd_mid": 2460756.0022002547,
+"ra": 205.48582351930074,
+"dec": 20.019093793052537,
+"dE": -1.0,
+"dN": 0.0,
+"sn": 217.5,
+"noise_scale": 1.38,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 18.02,
+"fwhm": 1.79,
+"err": 0.008
+},
+{
+"image": "v00.25mar21.v00_20250321_2a_n19192_01_0004.arch",
+"utc": "2025-03-21 12:11:14.936",
+"jd_mid": 2460756.007811759,
+"ra": 205.48572257622737,
+"dec": 20.019152976559376,
+"dE": -1.0,
+"dN": 0.0,
+"sn": 318.7,
+"noise_scale": 1.43,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 17.58,
+"fwhm": 1.79,
+"err": 0.008
+}
+],
+"time_test": "right",
+"asteroids_found": 1,
+"asteroids_tried": 1,
+"panstarrs": {
+"g": {
+"at_place": 9.5,
+"max_1arcsec": 50.9,
+"if_fixed": 6.0,
+"masked": false
+},
+"i": {
+"at_place": 8.4,
+"max_1arcsec": 34.0,
+"if_fixed": 10.0,
+"masked": false
+},
+"r": {
+"at_place": 10.9,
+"max_1arcsec": 53.0,
+"if_fixed": 9.6,
+"masked": false
+}
+},
+"why": [
+"c: star near",
+"c: light there on other nights",
+"c: Pan-STARRS stack",
+"d: width 2.0"
+],
+"verdict": "not counted",
+"motion": {
+"measured_arcsec_per_h": [
+-2.54,
+1.58
+],
+"error": 0.03,
+"predicted": [
+-2.54,
+1.58
+],
+"chi2_moving_as_predicted": 0.0,
+"chi2_standing_still": 7923.8,
+"numbers": 6
+}
+},
+{
+"object": "peak3",
+"night": "2025-03-23",
+"key": [
+2460757,
+"catalina_bokneosurvey",
+"n19192"
+],
+"state": "ok",
+"n": 4,
+"other_nights": [
+"2025-03-21",
+"2026-05-31"
+],
+"n_other": 8,
+"sn": 19.99,
+"sn_exact": 19.91,
+"dE": -0.045,
+"dN": 0.062,
+"G": 21.94,
+"noise_scale": 1.4,
+"best_width": 1.0,
+"other_sn_exact": -0.93,
+"other_sn_at_best": -0.94,
+"if_fixed_other_sn": 20.4,
+"star_near": false,
+"controls": 1000,
+"controls_ge5": 7,
+"controls_as_high": 0,
+"control_max": 7.1,
+"sn_without_best": 16.65,
+"fwhm": 1.06,
+"single_images": [
+{
+"image": "v00.25mar23.v00_20250323_2a_n19192_01_0001.arch",
+"utc": "2025-03-23 10:39:15.106",
+"jd_mid": 2460757.9439248377,
+"ra": 205.45131179140552,
+"dec": 20.03949628303282,
+"dE": -0.052,
+"dN": 0.09,
+"sn": 11.6,
+"noise_scale": 1.2,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 21.89,
+"fwhm": 1.07,
+"err": 0.057
+},
+{
+"image": "v00.25mar23.v00_20250323_2a_n19192_01_0002.arch",
+"utc": "2025-03-23 10:50:41.086",
+"jd_mid": 2460757.9518644214,
+"ra": 205.45115957276914,
+"dec": 20.03951350206063,
+"dE": -0.072,
+"dN": -0.143,
+"sn": 11.9,
+"noise_scale": 1.33,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 21.82,
+"fwhm": 1.05,
+"err": 0.054
+},
+{
+"image": "v00.25mar23.v00_20250323_2a_n19192_01_0003.arch",
+"utc": "2025-03-23 10:58:45.247",
+"jd_mid": 2460757.9574681367,
+"ra": 205.45105712768492,
+"dec": 20.039650540795353,
+"dE": -0.07,
+"dN": 0.142,
+"sn": 10.0,
+"noise_scale": 1.29,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 22.05,
+"fwhm": 1.11,
+"err": 0.069
+},
+{
+"image": "v00.25mar23.v00_20250323_2a_n19192_01_0004.arch",
+"utc": "2025-03-23 11:06:50.006",
+"jd_mid": 2460757.963078773,
+"ra": 205.45097989206866,
+"dec": 20.039695073517215,
+"dE": 0.019,
+"dN": 0.094,
+"sn": 10.7,
+"noise_scale": 1.28,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 21.96,
+"fwhm": 1.05,
+"err": 0.061
+}
+],
+"time_test": "right",
+"asteroids_found": 2,
+"asteroids_tried": 2,
+"panstarrs": {
+"g": {
+"at_place": 0.9,
+"max_1arcsec": 2.1,
+"if_fixed": 5.2,
+"masked": false
+},
+"i": {
+"at_place": 0.9,
+"max_1arcsec": 1.6,
+"if_fixed": 9.6,
+"masked": false
+},
+"r": {
+"at_place": 0.7,
+"max_1arcsec": 1.8,
+"if_fixed": 10.2,
+"masked": false
+}
+},
+"why": [],
+"verdict": "PASS",
+"motion": {
+"measured_arcsec_per_h": [
+-2.46,
+1.68
+],
+"error": 0.17,
+"predicted": [
+-2.6,
+1.55
+],
+"chi2_moving_as_predicted": 16.6,
+"chi2_standing_still": 307.9,
+"numbers": 6
+}
+},
+{
+"object": "peak3",
+"night": "2026-01-14",
+"key": [
+2461054,
+"catalina_bokneosurvey",
+"n18195"
+],
+"state": "ok",
+"n": 4,
+"other_nights": [
+"2026-05-31"
+],
+"n_other": 4,
+"sn": 11.36,
+"sn_exact": 11.31,
+"dE": 0.25,
+"dN": -0.106,
+"G": 22.15,
+"noise_scale": 1.62,
+"best_width": 1.0,
+"other_sn_exact": 0.67,
+"other_sn_at_best": 0.84,
+"if_fixed_other_sn": 9.3,
+"star_near": false,
+"controls": 1000,
+"controls_ge5": 25,
+"controls_as_high": 3,
+"control_max": 14.5,
+"sn_without_best": 9.28,
+"fwhm": 1.91,
+"single_images": [
+{
+"image": "v00.26jan14.v00_20260114_2a_n18195_01_0001.arch",
+"utc": "2026-01-14 11:41:47.928",
+"jd_mid": 2461054.9873602777,
+"ra": 207.292881242926,
+"dec": 18.58237682228996,
+"dE": 0.055,
+"dN": -0.053,
+"sn": 4.8,
+"noise_scale": 1.55,
+"controls_as_high": 8,
+"controls": 1000,
+"G": 22.31,
+"fwhm": 2.01,
+"err": 0.254
+},
+{
+"image": "v00.26jan14.v00_20260114_2a_n18195_01_0002.arch",
+"utc": "2026-01-14 11:49:51.884",
+"jd_mid": 2461054.9929616204,
+"ra": 207.292969979468,
+"dec": 18.582319103566594,
+"dE": 0.25,
+"dN": -0.453,
+"sn": 7.8,
+"noise_scale": 1.4,
+"controls_as_high": 4,
+"controls": 1000,
+"G": 22.04,
+"fwhm": 1.75,
+"err": 0.138
+},
+{
+"image": "v00.26jan14.v00_20260114_2a_n18195_01_0003.arch",
+"utc": "2026-01-14 11:57:54.718",
+"jd_mid": 2461054.998549977,
+"ra": 207.2929209108099,
+"dec": 18.582521766965666,
+"dE": -0.025,
+"dN": 0.085,
+"sn": 5.8,
+"noise_scale": 1.45,
+"controls_as_high": 8,
+"controls": 1000,
+"G": 22.25,
+"fwhm": 1.87,
+"err": 0.199
+},
+{
+"image": "v00.26jan14.v00_20260114_2a_n18195_01_0004.arch",
+"utc": "2026-01-14 12:05:57.283",
+"jd_mid": 2461055.00413522,
+"ra": 207.2930328494852,
+"dec": 18.582573997284566,
+"dE": 0.25,
+"dN": 0.081,
+"sn": 7.7,
+"noise_scale": 1.38,
+"controls_as_high": 3,
+"controls": 1000,
+"G": 21.96,
+"fwhm": 1.96,
+"err": 0.156
+}
+],
+"time_test": "right",
+"asteroids_found": 4,
+"asteroids_tried": 4,
+"panstarrs": {
+"g": {
+"at_place": -0.3,
+"max_1arcsec": 0.8,
+"if_fixed": 6.0,
+"masked": false
+},
+"i": {
+"at_place": -1.3,
+"max_1arcsec": 0.1,
+"if_fixed": 9.9,
+"masked": false
+},
+"r": {
+"at_place": 0.7,
+"max_1arcsec": 1.3,
+"if_fixed": 9.9,
+"masked": false
+}
+},
+"why": [
+"b: 25 of 1000"
+],
+"verdict": "not counted",
+"motion": {
+"measured_arcsec_per_h": [
+0.95,
+2.62
+],
+"error": 0.63,
+"predicted": [
+0.8,
+1.43
+],
+"chi2_moving_as_predicted": 10.3,
+"chi2_standing_still": 26.5,
+"numbers": 6
+}
+},
+{
+"object": "peak3",
+"night": "2026-05-31",
+"key": [
+2461191,
+"catalina_bokneosurvey",
+"n19192"
+],
+"state": "ok",
+"n": 4,
+"other_nights": [
+"2025-03-21",
+"2025-03-23"
+],
+"n_other": 8,
+"sn": 6.37,
+"sn_exact": 6.16,
+"dE": -0.363,
+"dN": 0.011,
+"G": 21.97,
+"noise_scale": 1.5,
+"best_width": 1.0,
+"other_sn_exact": -0.5,
+"other_sn_at_best": -0.47,
+"if_fixed_other_sn": 36.1,
+"star_near": false,
+"controls": 1000,
+"controls_ge5": 0,
+"controls_as_high": 0,
+"control_max": 4.8,
+"sn_without_best": 4.24,
+"fwhm": 1.92,
+"single_images": [
+{
+"image": "v00.26may31.v00_20260531_2a_n19192_01_0001.arch",
+"utc": "2026-05-31 07:12:11.293",
+"jd_mid": 2461191.800130706,
+"ra": 205.51553761472064,
+"dec": 19.632900482773678,
+"dE": -0.031,
+"dN": 0.25,
+"sn": 3.8,
+"noise_scale": 1.3,
+"controls_as_high": 3,
+"controls": 1000,
+"G": 22.04,
+"fwhm": 1.77,
+"err": 0.286
+},
+{
+"image": "v00.26may31.v00_20260531_2a_n19192_01_0002.arch",
+"utc": "2026-05-31 07:20:13.718",
+"jd_mid": 2461191.805714329,
+"ra": 205.51537203028866,
+"dec": 19.63284088699669,
+"dE": -0.322,
+"dN": 0.121,
+"sn": 5.6,
+"noise_scale": 1.43,
+"controls_as_high": 0,
+"controls": 1000,
+"G": 21.47,
+"fwhm": 1.83,
+"err": 0.202
+},
+{
+"image": "v00.26may31.v00_20260531_2a_n19192_01_0003.arch",
+"utc": "2026-05-31 07:28:14.824",
+"jd_mid": 2461191.811282685,
+"ra": 205.51529897110686,
+"dec": 19.63252270618358,
+"dE": -0.301,
+"dN": -0.939,
+"sn": 1.9,
+"noise_scale": 1.48,
+"controls_as_high": 106,
+"controls": 1000,
+"G": 22.51,
+"fwhm": 2.01,
+"err": 0.641
+},
+{
+"image": "v00.26may31.v00_20260531_2a_n19192_01_0004.arch",
+"utc": "2026-05-31 07:36:17.699",
+"jd_mid": 2461191.8168715164,
+"ra": 205.5150130803784,
+"dec": 19.632759619223574,
+"dE": -1.0,
+"dN": 0.0,
+"sn": 3.0,
+"noise_scale": 1.53,
+"controls_as_high": 7,
+"controls": 1000,
+"G": 21.87,
+"fwhm": 2.07,
+"err": 0.428
+}
+],
+"time_test": "right",
+"asteroids_found": 1,
+"asteroids_tried": 1,
+"panstarrs": {
+"g": {
+"at_place": 0.1,
+"max_1arcsec": 0.6,
+"if_fixed": 6.3,
+"masked": false
+},
+"i": {
+"at_place": -1.6,
+"max_1arcsec": 0.3,
+"if_fixed": 11.3,
+"masked": false
+},
+"r": {
+"at_place": -1.4,
+"max_1arcsec": 0.2,
+"if_fixed": 11.4,
+"masked": false
+}
+},
+"why": [],
+"verdict": "PASS",
+"motion": {
+"measured_arcsec_per_h": [
+-4.25,
+-1.75
+],
+"error": 1.24,
+"predicted": [
+-2.01,
+-0.64
+],
+"chi2_moving_as_predicted": 6.5,
+"chi2_standing_still": 16.2,
+"numbers": 6
+}
+}
+]

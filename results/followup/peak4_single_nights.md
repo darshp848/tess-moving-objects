@@ -138,11 +138,11 @@ Session R asked JPL's identification service at four dates: none within 2'. SkyB
 <!-- css start -->
 ## Mt Lemmon survey images, 2019 to 2026 (added 24 December 2026, evening)
 
-Images of the Catalina Sky Survey (1.5 m telescope G96, no filter, four images of 30 s a night), from the public CATCH service of the NASA Planetary Data System. Rule, places and changes were pushed before the pixels (`results/archive/RULES.txt`, 15:55 UTC and later). The program was first tested on five known distant objects (gate passed, `css_known.json`).
+Images of the Catalina Sky Survey (1.5 m telescope G96, no filter, four images of 30 s a night), from the public CATCH service of the NASA Planetary Data System. Rule and predicted places were pushed before the pixels (`results/archive/RULES.txt`, 15:55 UTC). Later changes stand there with their times and reasons. The program was first tested on five known distant objects (gate passed, `css_known.json`).
 
 - **All usable Mt Lemmon nights, added at the exact predicted place, no search:** 24 nights, S/N **16.7** where 14.6 is expected, 1.15 ± 0.07 of the expected light, 24 of 24 positive; 0 of 664 shifted sets do as well, highest 3.0, scatter 1.02.
 
-- **The nights that do not pass alone:** 21 nights, S/N **14.3** where 13.3 is expected, 1.08 ± 0.07 of the expected light, 21 of 21 positive; 0 of 664 shifted sets do as well, highest 3.1, scatter 1.02.
+- **The Mt Lemmon nights that do not pass alone:** 21 nights, S/N **14.3** where 13.3 is expected, 1.08 ± 0.07 of the expected light, 21 of 21 positive; 0 of 664 shifted sets do as well, highest 3.1, scatter 1.02.
 - The object was measured on 36 nights. 12 of them do not count: 7 a star too close, 5 fixed light at the place.
 - Not measured: 2020-12-18 (fewer than 4 images of other nights).
 
@@ -160,5 +160,5 @@ All nights: S/N / expected S/N. Star: a star is too close or fixed light is ther
 
 Errors hold the fit error and a floor of 0.2" (1 sigma, each axis). The floor was set after the fact: with it the scatter around the orbits is as expected for all three objects.
 
-The file dates of some months are wrong by one day in the archive. They were corrected with the date in the file name and proven with known asteroids (`RULES.txt`, changes 2 and 3).
+The archive list gives some months a time that is wrong by one day. The right time (header keyword MJD) was used, and proven with known asteroids (`RULES.txt`, changes 2 and 3 and the correction).
 <!-- css end -->

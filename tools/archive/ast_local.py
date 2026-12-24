@@ -8,7 +8,7 @@ for nm in sys.argv[2:]:
     N += [(nm, k, sorted(L, key=lambda v: v['jd_mid'])) for k, L in sorted(G.items()) if len(L) >= 2]
 import os; FC = '/tmp/claude-0/s/710951617327/scratchpad/fov.json'; CA = json.load(open(FC)) if os.path.exists(FC) else {}
 if os.environ.get('NEED'):     # only nights with a corrected date or without a "right" so far
-    import glob; OK = {(d['object'], tuple(d['key'])) for f in glob.glob(R + 'cssok*_*.json') for d in json.load(open(f)) if d['state'] == 'right'}; N = [(nm, k, L) for nm, k, L in N if (nm, k) not in OK]
+    import glob; OK = {(d['object'], tuple(d['key'])) for f in glob.glob(R + 'cssok*_*.json') for d in json.load(open(f)) if d['state'] == 'right'}; N = [(nm, k, L) for nm, k, L in N if (nm, k) not in OK and os.environ.get('SRC', '') in k[1]]
 def fov(x):
     nm, k, L = x; a, b = L[0], L[-1]; ja, jb = sorted((a.get('jd_header', a['jd_mid']), b.get('jd_header', b['jd_mid'])))
     if a['product'] in CA and b['product'] in CA: return CA[a['product']], CA[b['product']]

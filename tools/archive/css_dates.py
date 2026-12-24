@@ -1,4 +1,4 @@
-"""Mt Lemmon files whose header time is one day off: the file name has the UT date. Corrects jd_mid and the predicted place in results/archive/NAME_catch.json (keeps jd_header). python css_dates.py NAME [NAME ...]"""
+"""Mt Lemmon images whose time in the CATCH list (and in the header keyword DATE-MID) is one day off. The file name and the header keywords MJD and DATE-OBS are right. Corrects jd_mid and the predicted place in results/archive/NAME_catch.json (keeps the wrong list time as jd_header). python css_dates.py NAME [NAME ...]"""
 import sys, json, numpy as np, eph, collections; from datetime import datetime; from astropy.time import Time
 R = '../../results/archive/'; CF = dict(s17='s17_orbit8.json', p4='peak4_orbit3.json', peak3='peak3_orbit.json')
 def fix(jd, product):

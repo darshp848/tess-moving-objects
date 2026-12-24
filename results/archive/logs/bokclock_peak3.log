@@ -1,0 +1,14 @@
+{'object': 'peak3', 'night': '2025-03-21', 'key': [2460755, 'catalina_bokneosurvey', 'n19192'], 'used': '2025-03-21 11:46:55', 'sidereal_time_from_used': np.str_('16:17:31'), 'header': {'MJD': '60755.49091831', 'DATE-OBS': '2025-03-21T11:46:40.092', 'TIME-OBS': '11.0', 'ST': '16', 'EXPTIME': '30.0'}, 'skybot': 6, 'found': 1, 'tried': 2, 'state': 'unclear'}
+     {'name': '2008 VT59', 'V': 20.8, 'err': 0.015, 'moved': 18.5, 'found': True, 'first_last': [(0.0, 0.0, 31.5, 20.55), (0.0, 0.0, 26.7, 20.73)]}
+     {'name': '2021 JJ71', 'V': 22.4, 'err': 0.038, 'moved': 12.7, 'found': False, 'first_last': [(-1.25, -1.25, 3.2, 22.78), (-0.5, 0.25, 3.9, 22.55)]}
+{'object': 'peak3', 'night': '2025-03-23', 'key': [2460757, 'catalina_bokneosurvey', 'n19192'], 'used': '2025-03-23 10:39:15', 'sidereal_time_from_used': np.str_('15:17:33'), 'header': {'MJD': '60757.44392484', 'DATE-OBS': '2025-03-23T10:38:59.856', 'TIME-OBS': '10.0', 'ST': '15', 'EXPTIME': '30.0'}, 'skybot': 7, 'found': 3, 'tried': 3, 'state': 'right'}
+     {'name': '2025 EY9', 'V': 21.4, 'err': 0.061, 'moved': 31.7, 'found': True, 'first_last': [(0.0, 0.25, 10.4, 21.98), (0.0, 0.0, 13.7, 21.69)]}
+     {'name': '2010 GK62', 'V': 21.8, 'err': 0.161, 'moved': 15.0, 'found': True, 'first_last': [(0.25, 0.0, 9.9, 22.08), (0.0, 0.0, 12.5, 21.83)]}
+     {'name': '2021 JJ71', 'V': 22.4, 'err': 0.038, 'moved': 14.8, 'found': True, 'first_last': [(0.0, -0.25, 5.5, 22.68), (0.25, 0.0, 6.0, 22.56)]}
+{'object': 'peak3', 'night': '2026-01-14', 'key': [2461054, 'catalina_bokneosurvey', 'n18195'], 'used': '2026-01-14 11:41:47', 'sidereal_time_from_used': np.str_('11:51:13'), 'header': {'MJD': '61054.48736028', 'DATE-OBS': '2026-01-14', 'TIME-OBS': '11.0', 'ST': '11', 'EXPTIME': '30.0'}, 'skybot': 17, 'found': 4, 'tried': 4, 'state': 'right'}
+     {'name': '1994 LT', 'V': 19.5, 'err': 0.016, 'moved': 19.2, 'found': True, 'first_last': [(0.0, 0.0, 52.6, 19.86), (0.0, 0.0, 49.4, 19.92)]}
+     {'name': '2000 GB123', 'V': 20.2, 'err': 0.013, 'moved': 19.0, 'found': True, 'first_last': [(0.0, 0.0, 62.5, 19.63), (0.0, 0.0, 59.7, 19.68)]}
+     {'name': '2016 HJ3', 'V': 21.9, 'err': 0.017, 'moved': 19.3, 'found': True, 'first_last': [(0.0, 0.0, 13.3, 21.27), (-0.25, 0.0, 11.4, 21.44)]}
+     {'name': '2014 YK71', 'V': 22.1, 'err': 0.008, 'moved': 23.8, 'found': True, 'first_last': [(0.0, 0.0, 8.3, 21.86), (-0.25, -0.25, 9.9, 21.67)]}
+{'object': 'peak3', 'night': '2026-05-31', 'key': [2461191, 'catalina_bokneosurvey', 'n19192'], 'used': '2026-05-31 07:12:11', 'sidereal_time_from_used': np.str_('16:21:01'), 'header': {'MJD': '61191.30013071', 'DATE-OBS': '2026-05-31', 'TIME-OBS': '7.0', 'ST': '16', 'EXPTIME': '30.0'}, 'skybot': 8, 'found': 1, 'tried': 1, 'state': 'right'}
+     {'name': '2016 NK31', 'V': 21.3, 'err': 0.034, 'moved': 6.6, 'found': True, 'first_last': [(0.0, 0.0, 7.2, 21.16), (-0.25, -0.25, 7.9, 21.05)]}

@@ -1,0 +1,30 @@
+[
+{
+"object": "peak3",
+"key": [
+2460757,
+"catalina_bokneosurvey",
+"n19192"
+],
+"night": "2025-03-23",
+"second_try": true,
+"asteroids": [],
+"found": 0,
+"tried": 0,
+"state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2461191,
+"catalina_bokneosurvey",
+"n19192"
+],
+"night": "2026-05-31",
+"second_try": true,
+"asteroids": [],
+"found": 0,
+"tried": 0,
+"state": "unclear"
+}
+]

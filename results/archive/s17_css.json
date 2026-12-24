@@ -75,6 +75,21 @@
 "shifted_mean": -0.03,
 "shifted_max": 19.71,
 "positive": 4
+},
+{
+"which": "Mt Lemmon nights that do not pass",
+"nights": 37,
+"sn": 20.8,
+"expected_sn": 22.8,
+"brightness_ratio": 0.913,
+"error": 0.044,
+"chi2_between_nights": 32.5,
+"shifted_sets": 548,
+"as_high": 0,
+"shifted_scatter": 1.1,
+"shifted_mean": 0.06,
+"shifted_max": 6.41,
+"positive": 37
 }
 ],
 "nights": [
@@ -4459,7 +4474,7 @@
 "n_listed": 18,
 "sn_expected": 1.12,
 "time_label": "unclear",
-"asteroids_found": "0 of 0",
+"asteroids_found": "0 of 1",
 "date_corrected": false,
 "wrong_time": false,
 "in_sum": false,

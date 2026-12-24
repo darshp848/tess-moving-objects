@@ -545,5 +545,817 @@
 "found": 1,
 "tried": 3,
 "state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2460717,
+"catalina_lemmon",
+"n18090"
+],
+"night": "2025-02-11",
+"second_try": true,
+"asteroids": [
+{
+"num": "81826",
+"V": 18.9,
+"moved": 11.2,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+8.4,
+19.15
+],
+[
+0.0,
+0.0,
+12.0,
+18.76
+]
+]
+},
+{
+"num": "52440",
+"V": 19.8,
+"moved": 6.4,
+"found": false,
+"first_last": [
+[
+0.0,
+-0.5,
+4.0,
+20.01
+],
+[
+0.5,
+0.0,
+2.7,
+20.43
+]
+]
+},
+{
+"num": "G0271",
+"V": 20.0,
+"moved": 4.2,
+"found": false,
+"first_last": [
+[
+-1.0,
+-1.5,
+2.6,
+20.75
+],
+[
+-0.5,
+0.0,
+5.6,
+19.92
+]
+]
+},
+{
+"num": "S7479",
+"V": 20.2,
+"moved": 4.6,
+"found": false,
+"first_last": [
+[
+0.0,
+-0.5,
+3.2,
+20.49
+],
+[
+0.0,
+0.0,
+5.8,
+19.85
+]
+]
+},
+{
+"num": "i3138",
+"V": 20.6,
+"moved": 17.0,
+"found": false,
+"first_last": [
+[
+0.0,
+0.0,
+4.2,
+19.99
+],
+[
+1.0,
+0.0,
+2.9,
+20.39
+]
+]
+}
+],
+"found": 1,
+"tried": 5,
+"state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2460755,
+"catalina_bokneosurvey",
+"n19192"
+],
+"night": "2025-03-21",
+"second_try": true,
+"asteroids": [
+{
+"num": "q8624",
+"V": 20.5,
+"moved": 18.5,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+31.4,
+20.55
+],
+[
+0.0,
+0.0,
+26.7,
+20.73
+]
+]
+}
+],
+"found": 1,
+"tried": 1,
+"state": "right"
+},
+{
+"object": "peak3",
+"key": [
+2460757,
+"catalina_bokneosurvey",
+"n19192"
+],
+"night": "2025-03-23",
+"second_try": true,
+"asteroids": [],
+"found": 0,
+"tried": 0,
+"state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2460762,
+"catalina_lemmon",
+"u5f07o"
+],
+"night": "2025-03-28",
+"second_try": true,
+"asteroids": [
+{
+"num": "g7297",
+"V": 19.7,
+"moved": 4.3,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+5.9,
+19.78
+],
+[
+-0.5,
+-0.5,
+6.2,
+19.74
+]
+]
+}
+],
+"found": 1,
+"tried": 1,
+"state": "right"
+},
+{
+"object": "peak3",
+"key": [
+2460827,
+"catalina_lemmon",
+"n20088"
+],
+"night": "2025-06-01",
+"second_try": true,
+"asteroids": [
+{
+"num": "33794",
+"V": 17.6,
+"moved": 7.8,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+49.5,
+18.03
+],
+[
+0.0,
+0.0,
+60.9,
+17.81
+]
+]
+},
+{
+"num": "A2997",
+"V": 20.0,
+"moved": 9.5,
+"found": true,
+"first_last": [
+[
+-0.5,
+0.0,
+9.6,
+19.97
+],
+[
+0.0,
+0.0,
+9.8,
+19.95
+]
+]
+},
+{
+"num": "r7689",
+"V": 20.5,
+"moved": 21.5,
+"found": false,
+"first_last": [
+[
+0.0,
+0.0,
+7.2,
+20.17
+],
+[
+0.0,
+-0.5,
+4.3,
+20.74
+]
+]
+},
+{
+"num": "d9642",
+"V": 21.0,
+"moved": 9.1,
+"found": false,
+"first_last": [
+[
+0.0,
+0.0,
+5.1,
+20.54
+],
+[
+0.5,
+-0.5,
+3.7,
+20.87
+]
+]
+},
+{
+"num": "c9246",
+"V": 21.2,
+"moved": 6.0,
+"found": false,
+"first_last": [
+[
+0.0,
+0.5,
+3.2,
+21.04
+],
+[
+0.0,
+-1.5,
+2.6,
+21.27
+]
+]
+}
+],
+"found": 2,
+"tried": 5,
+"state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2460835,
+"catalina_lemmon",
+"n20088"
+],
+"night": "2025-06-09",
+"second_try": true,
+"asteroids": [
+{
+"num": "P9776",
+"V": 21.1,
+"moved": 9.8,
+"found": false,
+"first_last": [
+[
+1.5,
+1.0,
+2.0,
+20.85
+],
+[
+0.0,
+0.0,
+3.0,
+20.43
+]
+]
+}
+],
+"found": 0,
+"tried": 1,
+"state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2461054,
+"catalina_bokneosurvey",
+"n18195"
+],
+"night": "2026-01-14",
+"second_try": true,
+"asteroids": [
+{
+"num": "39618",
+"V": 19.3,
+"moved": 19.2,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+52.5,
+19.86
+],
+[
+0.0,
+0.0,
+49.4,
+19.92
+]
+]
+},
+{
+"num": "D8357",
+"V": 20.1,
+"moved": 19.0,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+62.5,
+19.63
+],
+[
+0.0,
+0.0,
+59.8,
+19.68
+]
+]
+}
+],
+"found": 2,
+"tried": 2,
+"state": "right"
+},
+{
+"object": "peak3",
+"key": [
+2461093,
+"catalina_lemmon",
+"n18090"
+],
+"night": "2026-02-22",
+"second_try": true,
+"asteroids": [
+{
+"num": "01362",
+"V": 17.7,
+"moved": 7.6,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+41.3,
+17.81
+],
+[
+0.0,
+0.0,
+38.4,
+17.88
+]
+]
+},
+{
+"num": "77017",
+"V": 18.7,
+"moved": 13.6,
+"found": false,
+"first_last": [
+[
+-1.0,
+0.5,
+-7.0,
+29.5
+],
+[
+1.5,
+-1.5,
+27.4,
+18.05
+]
+]
+},
+{
+"num": "C4849",
+"V": 20.4,
+"moved": 6.9,
+"found": true,
+"first_last": [
+[
+0.0,
+-0.5,
+5.2,
+19.9
+],
+[
+1.0,
+0.0,
+5.1,
+19.94
+]
+]
+},
+{
+"num": "t4885",
+"V": 20.6,
+"moved": 21.9,
+"found": false,
+"first_last": [
+[
+0.5,
+0.5,
+3.4,
+20.49
+],
+[
+-0.5,
+1.5,
+2.0,
+21.01
+]
+]
+},
+{
+"num": "U1318",
+"V": 20.7,
+"moved": 10.0,
+"found": false,
+"first_last": [
+[
+-0.5,
+0.0,
+2.9,
+20.63
+],
+[
+0.5,
+-0.5,
+4.4,
+20.15
+]
+]
+}
+],
+"found": 2,
+"tried": 5,
+"state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2461100,
+"catalina_lemmon",
+"n18090"
+],
+"night": "2026-03-01",
+"second_try": true,
+"asteroids": [
+{
+"num": "01362",
+"V": 17.7,
+"moved": 8.5,
+"found": true,
+"first_last": [
+[
+0.0,
+0.0,
+14.0,
+17.62
+],
+[
+0.0,
+0.0,
+13.4,
+17.67
+]
+]
+},
+{
+"num": "77017",
+"V": 18.6,
+"moved": 14.6,
+"found": false,
+"first_last": [
+[
+-1.0,
+1.5,
+2.7,
+19.5
+],
+[
+0.0,
+-1.0,
+4.4,
+18.96
+]
+]
+},
+{
+"num": "h1534",
+"V": 20.0,
+"moved": 7.3,
+"found": false,
+"first_last": [
+[
+1.0,
+-0.5,
+3.0,
+19.29
+],
+[
+1.5,
+1.5,
+3.3,
+19.19
+]
+]
+},
+{
+"num": "Y9405",
+"V": 20.5,
+"moved": 8.0,
+"found": false,
+"first_last": [
+[
+0.0,
+1.0,
+1.4,
+20.2
+],
+[
+0.5,
+-0.5,
+3.3,
+19.25
+]
+]
+},
+{
+"num": "~0hkf",
+"V": 21.0,
+"moved": 10.1,
+"found": false,
+"first_last": [
+[
+0.0,
+-1.5,
+0.8,
+20.81
+],
+[
+1.5,
+-1.5,
+1.1,
+20.48
+]
+]
+}
+],
+"found": 1,
+"tried": 5,
+"state": "unclear"
+},
+{
+"object": "peak3",
+"key": [
+2461191,
+"catalina_bokneosurvey",
+"n19192"
+],
+"night": "2026-05-31",
+"second_try": true,
+"asteroids": [],
+"found": 0,
+"tried": 0,
+"state": "unclear"
+},
+{
+"object": "s17",
+"key": [
+2455356,
+"spacewatch",
+""
+],
+"night": "2010-06-09",
+"second_try": true,
+"asteroids": [],
+"found": 0,
+"tried": 0,
+"state": "unclear"
+},
+{
+"object": "s17",
+"key": [
+2459195,
+"catalina_lemmon",
+"n18007"
+],
+"night": "2020-12-12",
+"second_try": true,
+"asteroids": [
+{
+"num": "H2156",
+"V": 19.0,
+"moved": 8.0,
+"found": true,
+"first_last": [
+[
+-0.5,
+-0.5,
+6.3,
+18.92
+],
+[
+1.0,
+-0.5,
+5.5,
+19.06
+]
+]
+},
+{
+"num": "69165",
+"V": 19.4,
+"moved": 7.5,
+"found": false,
+"first_last": [
+[
+-0.5,
+0.0,
+4.0,
+19.42
+],
+[
+1.0,
+-0.5,
+5.6,
+19.05
+]
+]
+},
+{
+"num": "V6158",
+"V": 19.6,
+"moved": 4.1,
+"found": false,
+"first_last": [
+[
+-1.5,
+-1.0,
+1.6,
+20.47
+],
+[
+-0.5,
+-0.5,
+2.3,
+20.04
+]
+]
+},
+{
+"num": "a5179",
+"V": 19.6,
+"moved": 11.3,
+"found": false,
+"first_last": [
+[
+0.0,
+0.5,
+2.9,
+19.79
+],
+[
+0.0,
+-0.5,
+3.8,
+19.53
+]
+]
+},
+{
+"num": "M3432",
+"V": 19.6,
+"moved": 4.0,
+"found": false,
+"first_last": [
+[
+0.0,
+0.0,
+1.7,
+20.43
+],
+[
+-0.5,
+0.0,
+3.3,
+19.71
+]
+]
+}
+],
+"found": 1,
+"tried": 5,
+"state": "unclear"
+},
+{
+"object": "s17",
+"key": [
+2461018,
+"catalina_lemmon",
+"u25l12"
+],
+"night": "2025-12-09",
+"second_try": true,
+"asteroids": [
+{
+"num": "o9297",
+"V": 20.8,
+"moved": 7.8,
+"found": false,
+"first_last": [
+[
+1.5,
+1.5,
+0.6,
+21.51
+],
+[
+-1.5,
+-1.5,
+2.2,
+20.0
+]
+]
+}
+],
+"found": 0,
+"tried": 1,
+"state": "unclear"
 }
 ]
