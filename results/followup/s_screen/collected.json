@@ -35,9 +35,14 @@
   "fit 0-13 d: 6 images, S/N 3.3, depth r 21.0 | 13-25: 228 images, S/N 17.7, shifted max 39.1, depth r 23.4, fair miss"
  ],
  [
+  "s0009_1_3_x1667_y1818",
+  "no decision: predicted region too wide (too few images near the TESS date)",
+  "fit 0-13 d: 4 images, S/N 5.7, depth r 21.2 | 13-25: 1 images, skipped"
+ ],
+ [
   "s0009_1_3_x767_y1801",
-  "running or no result",
-  ""
+  "no decision: predicted region too wide (too few images near the TESS date)",
+  "fit 0-13 d: 3 images, S/N 3.0, depth r 20.3 | 13-25: 2 images, skipped"
  ],
  [
   "s0021_1_3_slow_x868_y426",
@@ -48,6 +53,16 @@
   "s0028_1_3_slow_x1894_y170",
   "no decision: predicted region too wide (too few images near the TESS date)",
   "fit 0-13 d: 3 images, S/N 3.9, depth r 20.8 | 13-25: 9 images, skipped | 25-45: 9 images, skipped"
+ ],
+ [
+  "s0030_1_3_x565_y1536",
+  "not seen",
+  "fit 0-13 d: 61 images, S/N 5.3, depth r 22.7 | 13-25: 28 images, S/N 3.6, shifted max 5.0, depth r 21.9, too shallow"
+ ],
+ [
+  "s0033_1_3_x746_y486",
+  "not seen",
+  "fit 0-13 d: 43 images, S/N 8.9, depth r 22.6 | 13-25: 17 images, S/N 3.6, shifted max 4.5, depth r 22.2, fair miss"
  ],
  [
   "s0033_1_4_x1253_y335",

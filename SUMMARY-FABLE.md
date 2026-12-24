@@ -1,6 +1,6 @@
 # Summary, session F (follow-up), 24 December 2026
 
-Final as of 18:45 UTC (first version 17:44; a second identity sweep and the ZTF screen may add lines until 19:30). One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
+Final, 19:13 UTC (first version 17:44, second 18:45; all runs of this session have ended). One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
 
 | Object | Verdict | Reason | Not checked |
 |---|---|---|---|
@@ -18,13 +18,13 @@ Final as of 18:45 UTC (first version 17:44; a second identity sweep and the ZTF 
 | S34 1-2 slow (653, 1673), z 8.5; S7 1-2 fast (303, 888), z 8.8 | **Already known, very probably**: 2026 EN130 and 2026 EC176 (Rubin, MPC) | Joint orbits: MPC rms 0.10" each (0.09", 0.08" alone), TESS within 7.7" and 8.4"; controls fail (one for EC176 only just) | No ground image |
 | S34 1-3 fast (1343, 1128), z 8.5 | **Already known**: 2026 EH139, second sector | Same joint test passes (10.0"), so the S7 1-3 identity above no longer needs "very probably" | |
 | S35 1-4 slow (243, 1733), z 7.6 | **Peak; ZTF counts against it** | ZTF screen: 72 images near the date reach r 22.9 and show nothing (S/N 3.8, noise level); the next 23 images reach r 22.6 and show 2.8. By the rule written first this is a fair miss; the rule also says a miss is weak evidence | Other seasons, DECam |
-| S21 1-3 slow (868, 426) z 11.2; S6 1-2 slow (1123, 1111) z 8.2; S4 1-3 slow (1870, 317) z 8.8; S7 1-3 slow (1666, 1977) z 8.2; S28 1-3 slow (1894, 170) z 10.9; S37 1-4 slow (1519, 1331) z 8.4 and (1840, 1796) z 7.6; S7 1-4 slow (184, 1538) z 7.6; fast: S3 1-2 (1001, 1442) z 10.4, S6 1-4 (960, 1072) z 10.0, S33 1-4 (1253, 335) z 9.5 | **Peak, no decision** (ZTF screen) | Too few or too shallow ZTF images near the TESS date for the screen to decide. S21 1-3: first fit S/N 7.0 at depth r 23.1, next usable shell 3.1; a source of the TESS brightness would give far more, which counts against it (my reading, not a test written first). Control 2021 CK46 could not be run. `results/followup/ztf_screen_F.md` | Other ZTF seasons, DECam. Not finished: five fast peaks of the list |
+| S21 1-3 slow (868, 426) z 11.2; S6 1-2 slow (1123, 1111) z 8.2; S4 1-3 slow (1870, 317) z 8.8; S7 1-3 slow (1666, 1977) z 8.2; S28 1-3 slow (1894, 170) z 10.9; S37 1-4 slow (1519, 1331) z 8.4 and (1840, 1796) z 7.6; S7 1-4 slow (184, 1538) z 7.6; fast: S3 1-2 (1001, 1442) z 10.4, S6 1-4 (960, 1072) z 10.0, S33 1-4 (1253, 335) z 9.5, S33 1-3 (746, 486) z 8.4, S30 1-3 (565, 1536) z 8.2, S9 1-3 (767, 1801) and (1667, 1818), S36 1-4 (792, 792) | **Peak, no decision** (ZTF screen) | Too few or too shallow ZTF images near the TESS date for the screen to decide. S21 1-3: first fit S/N 7.0 at depth r 23.1, next usable shell 3.1; a source of the TESS brightness would give far more, which counts against it (my reading, not a test written first). Control 2021 CK46 could not be run. `results/followup/ztf_screen_F.md` | Other ZTF seasons, DECam. Two of these have since been settled by worker D with other data (S6 1-4 (960, 1072): seen from the ground; S33 1-3 (746, 486): 2026 GW20): the screen's "no decision" does not speak against them |
 
 ## Counts
 - Confirmed from the ground, no match in the lists checked: **2** (S17 1-3 slow; S7 1-4 slow (783.8, 1741.8)). Both were also found or measured by other sessions (worker B, session A, worker E, session R). "No match" means: not in the lists named in each record on 24 December 2026.
 - Already known: **10 objects in 15 peaks** (with the second sweep: 2025 VS38 = MIT Candidate-5 in S2 1-1 and S29 1-1, 2026 EN130, 2026 EC176, and 2026 EH139 again in S34 1-3). First sweep and follow-up, 7 objects in 10 peaks: 2026 XB1 = GCT0204 (S3 1-3 and S30 1-3), TESS TNO-8 (S7 1-4, and the blind S34 1-4 peak), 2026 ES136 (S7 1-3 and S34 1-3), 2026 EH139 (S7 1-3 fast), 2025 NA550 (S1 1-4), 2026 ER137 (S10 1-4), 2026 GZ20 (S34 1-3). For NA550, ER137, GZ20 and ES136 the survey's check had only a weak or near match; the joint orbits (and for GZ20 the ZTF orbit) settle them. EH139, NA550 and ER137 carry "very probably".
 - Not this object: 2026 WM7 = GCT0044 for the S17 peak; 38 other weak pairs.
-- No decision: eleven peaks of the ZTF screen; one more (S35 1-4) has a fair miss against it. Dropped outright: none by this session.
+- No decision: sixteen peaks of the ZTF screen; one more (S35 1-4) has a fair miss against it. Dropped outright: none by this session.
 - Second sweep: 43 pairs, the four matches above, the rest fail or are void (arcs of 1 to 2 days pass the shifted controls too, so they decide nothing).
 
 ## For the lead and the reviewer

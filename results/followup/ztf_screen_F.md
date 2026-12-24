@@ -1,6 +1,6 @@
 # ZTF screen of unresolved single-sector peaks (session F)
 
-State 18:45 UTC, 24 December 2026. Rule: `ztf_screen_rules_F.txt` (pushed 15:38:25 UTC, before any image). Code `code_F/fz.py` in screen mode, driver `code_F/screen_drive.py`. Logs and numbers: `s_screen/`.
+State 19:13 UTC, final, 24 December 2026. Rule: `ztf_screen_rules_F.txt` (pushed 15:38:25 UTC, before any image). Code `code_F/fz.py` in screen mode, driver `code_F/screen_drive.py`. Logs and numbers: `s_screen/`.
 Method: fit orbits to ZTF difference images within 13 days of the TESS date, then test each later shell of time on its own images at the predicted places against 300 shifted places.
 
 | Peak | ZTF images in the first 13 days, depth (5 sigma, r) | What came out | Verdict by the rule |
@@ -19,7 +19,12 @@ Method: fit orbits to ZTF difference images within 13 days of the TESS date, the
 | S3 1-2 fast (1001, 1442), z 10.4 | 25, 21.8 | Shell 13-25: 24 images, S/N 3.6, highest shifted place 4.5, depth 22.6 | not seen; first fit too shallow: **no decision** |
 | S6 1-4 fast (960, 1072), z 10.0 | 10, 21.5 | next shell 9 images | **no decision**: too few images |
 | S33 1-4 fast (1253, 335), z 9.5 | 62, 22.8 | First fit S/N 5.8; the predicted region for the next shell was too wide for the program (fast peak, wide start errors) | **no decision** |
-| S36 1-4 fast (792, 792); S9 1-3 fast (767, 1801) and (1667, 1818); S33 1-3 fast (746, 486); S30 1-3 fast (565, 1536) | | | **not finished** by 18:45 UTC |
+| S33 1-3 fast (746, 486), z 8.4 | 43, 22.6 | First fit S/N 8.9. Shell 13-25: 17 images, S/N 3.6, highest shifted place 4.5, depth 22.2 | not seen in the test shell; too shallow: **no decision** by this screen. Worker D has since identified the peak as 2026 GW20 with ground support (`s33_1_3_746_486.md` on `survey-d`); the first-fit 8.9 here agrees with a real source but was not a test |
+| S30 1-3 fast (565, 1536), z 8.2 | 61, about 22.6 | First fit S/N 5.3 (noise level for the wide fast start). Shell 13-25: 28 images, S/N 3.6, highest shifted place 5.0, depth 21.9 | not seen; too shallow: **no decision** |
+| S9 1-3 fast (767, 1801), z 9.1, and (1667, 1818), z 8.4 | 3 and 4, 20.3 and 21.2 | | **no decision**: too few images |
+| S36 1-4 fast (792, 792), z 10.9 | 15, 21.8 | IRSA did not answer for the next shell; run stopped by the program | **not run to the end** |
+
+All runs of the list have ended (19:13 UTC).
 
 ## What this says
 - The screen works where ZTF has about 50 or more images within 13 days of the TESS date: it found the S17 object, the control 2011 LZ28 and 2026 GZ20 there. In January fields at low declination and in southern fields ZTF has too few images near the date, and the screen decides nothing. A deeper start (all images of the season on the TESS orbit cloud at once, as worker E and the lead do) is the better tool there.
