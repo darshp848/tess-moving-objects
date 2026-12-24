@@ -1,0 +1,45 @@
+field,peak,z,designation,branch,n_mpc,arc_days,mpc_rms_alone,mpc_rms_joint,tess_max_arcsec,result
+s0017_1_3_slow,x956 y1607,8.6,2026 WM7,survey-b,,,,,,different (24.4 deg away; s0017_1_3_955_1606_F.md)
+s0028_1_3_slow,x1894 y170,10.9,2004 LZ32,survey-b,7,62,0.09,2.29,95.4,different
+s0028_1_3_slow,x1894 y170,10.9,2025 MW350,survey-b,21,51,0.12,44.14,500.0,different
+s0028_1_3_slow,x1894 y170,10.9,2025 MR351,survey-b,34,38,0.1,14.05,47.5,different
+s0028_1_3_slow,x1894 y170,10.9,2025 MU400,survey-b,12,38,0.11,31.56,147.0,different
+s0028_1_3_slow,x1894 y170,10.9,2025 MS442,survey-b,7,38,0.19,114.7,1041.2,different
+s0028_1_3_slow,x1894 y170,10.9,2025 NP552,survey-b,11,16,0.11,17.69,182.9,different
+s0028_1_3_slow,x1894 y170,10.9,2025 OE344,survey-b,18,29,0.13,2.71,339.9,different
+s0003_1_3_slow,x374 y1776,8.4,2022 QY7,survey-c,,,,,,different (subagent record s0003_1_3_374_1776.md; the peak is 2026 XB1)
+s0010_1_4_slow,x1273 y1886,7.7,2026 ER137,survey-c,32,33,0.05,0.05,10.9,SAME
+s0010_1_4_slow,x1273 y1886,7.7,2026 DF89,survey-c,10,74,0.06,36.09,267.7,different
+s0010_1_4_slow,x1273 y1886,7.7,2026 DN89,survey-c,11,74,0.03,38.83,204.2,different
+s0010_1_4_slow,x1273 y1886,7.7,2026 FU37,survey-c,11,76,0.07,13.04,745.7,different
+s0010_1_4_slow,x1273 y1886,7.7,2026 GH21,survey-c,21,96,0.09,8.12,545.7,different
+s0010_1_4_slow,x1273 y1886,7.7,2026 GR130,survey-c,11,86,0.09,5.19,351.8,different
+s0030_1_3_slow,x267 y105,8.2,2007 TC418,survey-c,9,42,0.09,19.27,364.8,different
+s0001_1_4_slow,x950 y1504,8.9,2025 NH548,survey-d,13,27,0.14,0.73,147.7,different
+s0001_1_4_slow,x950 y1504,8.9,2025 OA344,survey-d,20,57,0.13,2.45,397.2,different
+s0001_1_4_slow,x308 y1154,8.7,2025 MY395,survey-d,16,47,0.08,4.95,233.8,different
+s0001_1_4_slow,x308 y1154,8.7,2025 NH548,survey-d,13,27,0.14,0.3,51.2,different
+s0001_1_4_slow,x308 y1154,8.7,2025 NL548,survey-d,12,21,0.13,54.41,620.7,different
+s0001_1_4_slow,x308 y1154,8.7,2025 NA550,survey-d,13,34,0.08,0.09,9.1,SAME
+s0001_1_4_slow,x308 y1154,8.7,2025 OL345,survey-d,14,41,0.08,11.89,1072.1,different
+s0007_1_3,x1910 y1125,10.6,2026 EH139,survey-d,34,97,0.11,0.12,10.0,SAME (s0007_1_3_1910_1125.md)
+s0007_1_3_slow,x921 y1774,9.6,2026 ES136,survey-d,14,39,0.04,0.04,3.4,SAME (s0007_1_3_921_1774.md)
+s0007_1_3_slow,x921 y1774,9.6,2025 YZ24,survey-d,15,116,0.12,0.59,86.4,different
+s0007_1_3_slow,x921 y1774,9.6,2026 EX124,survey-d,38,23,0.09,8.07,746.3,different
+s0007_1_3_slow,x921 y1774,9.6,2026 EW178,survey-d,11,77,0.06,4.33,104.0,different
+s0007_1_3_slow,x921 y1774,9.6,2026 GM21,survey-d,13,55,0.06,11.48,1048.3,different
+s0007_1_3_slow,x1666 y1977,8.2,2025 XA26,survey-d,11,64,0.14,12.82,538.5,different
+s0007_1_3_slow,x1666 y1977,8.2,2026 ES136,survey-d,14,39,0.04,2.67,276.1,different
+s0038_1_3,x-1 y1345,7.8,2010 EU65,survey-d,57,3698,0.39,0.41,96.5,different
+s0038_1_4_slow,x1231 y1320,8.3,2026 HH17,survey-d,15,83,0.12,4.49,61.5,different
+s0038_1_4_slow,x1231 y1320,8.3,2026 HB20,survey-d,16,71,0.05,66.24,993.9,different
+s0007_1_4_slow,x336 y1813,11.3,2016 CG438,survey-e,12,22,0.19,62.01,966.5,different
+s0007_1_4_slow,x336 y1813,11.3,2025 XA26,survey-e,11,64,0.14,3.36,170.6,different
+s0007_1_4_slow,x336 y1813,11.3,2026 EN123,survey-e,29,24,0.07,6.14,230.2,different
+s0007_1_4_slow,x784 y1742,8.4,2025 XA26,survey-e,11,64,0.14,1.09,33.5,different
+s0007_1_4_slow,x784 y1742,8.4,2015 BQ646,survey-e,17,11,0.13,11.93,99.6,different
+s0007_1_4_slow,x184 y1538,7.6,2015 VY227,survey-e,16,65,0.12,188.87,3769.8,different
+s0007_1_4_slow,x184 y1538,7.6,2017 BO239,survey-e,19,39,0.11,15.84,1939.9,different
+s0013_1_3_slow,x869 y1928,8.7,2025 NA550,survey-e,13,34,0.08,7.36,355.0,different
+s0013_1_3_slow,x995 y1995,8.7,2025 NA550,survey-e,13,34,0.08,6.37,297.9,different
+s0032_1_3,x1499 y546,12.1,2014 EN105,survey-e,,,,,,"not decided: 3-day arc of 2014, fit did not converge in 400 s"
