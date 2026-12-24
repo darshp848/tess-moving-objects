@@ -74,3 +74,40 @@ RULE 3 for DECam images of 2017, written before any pixel of 2017 at these place
  The sources already found lie at chi2 0.94 and 1.38 (2 dof). This check was made after the sources were found, not before.
  S3 plus ground, without S30, predicts the S30 track: chi2 1.4 for 4 numbers (loose: spread 280 sigma along the path).
  Joint fit of both tracks and three images: chi2 2.3 for 14 numbers, r 30.93, a 39.1 +- 0.5, e 0.30, i 15.635.
+
+2026-12-24 12:15:56 UTC. RULE 4 for DECam images of 2017, written before any pixel at these places was looked at.
+ Orbit: both TESS tracks, 19 Oct z, 30 Nov r and g (fit_all0). Predicted places (image, MJD mid, RA, Dec, covariance E,N in arcsec^2):
+  c4d_180921_083548 58382.35872 25.87598 -6.25655 cov 0.26 0.16 0.15 sd 0.5 0.4
+  c4d_170914_090248 58010.37747 23.91507 -7.14081 cov 367.03 116.14 38.24 sd 19.2 6.2
+  c4d_170918_084653 58014.36641 23.83453 -7.18843 cov 377.33 121.66 40.69 sd 19.4 6.4
+  c4d_171030_045329 58056.20433 22.83438 -7.59665 cov 505.14 172.39 60.05 sd 22.5 7.7
+  c4d_171030_045528 58056.20571 22.83434 -7.59666 cov 505.15 172.39 60.05 sd 22.5 7.7
+  c4d_151227_023318 57383.10698 17.90473 -9.35300 cov 11073.16 3676.28 1228.86 sd 105.2 35.1
+ Same test a) to d) as rule 1, 95% ellipse, at least 3 images of other nights. Depth needed g 24.1, r 23.3, i 22.9, z 22.6.
+ Order: 18 Sep 2017 r first (the whole region is on a chip). A passing source gives a joint orbit; it must have chi2 p > 0.01 with all data.
+ Then 14 Sep i, 30 Oct i and z are tested at the new, smaller region, which is written here with a time before each look.
+ Expected: r 21.7 to 22.5, i 21.3 to 22.2, z 21.2 to 22.2, g 22.3 to 23.1.
+ Pass: at least one more night has a passing source on the joint orbit, and no deep enough image has an empty place on good pixels.
+ Control: 50 shifted places per image.
+ 21 Sep 2018 i: the predicted place is at the masked edge of the chip (within about 1 arcsec), so it is not a test.
+
+2026-12-24 12:17:38 UTC. RESULT 4a, 18 Sep 2017 r (depth 23.50, counts; whole region on good pixels): NO source passes. Control 0 of 50.
+ Of two sources in the ellipse one is a faint fixed one. The other, 23.835792 -7.187553, S/N 25.6, r 21.73, width 1.04, chi2 1.81, has no
+ Legacy catalog source within 3.3 arcsec, but fails item c: one other-night image reads 14.2 there (mean of 12 images -0.6).
+ By the rule this is a FAIL. The reason for the 14.2 is looked at next; the rule is not changed for this image.
+
+2026-12-24 12:20:13 UTC. WHY 4a FAILED: the 14.2 comes from a cosmic-ray trail (one raw pixel at 1753 over 303, noise 9) 1.4 arcsec from the place in
+ c4d_151116_031324. The raw pixels at the place itself are empty there, and 19 other viewer images read at most 2.5. The image of 18 Sep 2017
+ still counts as a FAIL of rule 1c. It is used as a trial position only, and images not yet looked at decide.
+RULE 5, written before any pixel of these images at these places was looked at. Joint fit with the 18 Sep 2017 trial position:
+** all + 18 Sep 2017 chi2 4.04 for 16 numbers {'r': '30.9297 +- 0.0010', 'a': '39.2730 +- 0.0786', 'e': '0.3054 +- 0.0027', 'q': '27.2789 +- 0.0532', 'i': '15.6343 +- 0.0003'}
+  c4d_170914_090248 i 58010.37747 23.916304 -7.139945 cov 0.011 0.001 0.011 sd 0.10 0.10
+  c4d_171030_045329 i 58056.20433 22.835882 -7.595704 cov 0.167 0.066 0.035 sd 0.41 0.19
+  c4d_171030_045528 z 58056.20571 22.835848 -7.595713 cov 0.167 0.066 0.035 sd 0.41 0.19
+  c4d_151227_023318 z 57383.10698 17.912284 -9.349392 cov 37.477 13.532 4.954 sd 6.12 2.23
+  c4d_180921_083548 i 58382.35872 25.875932 -6.256507 cov 0.040 0.014 0.008 sd 0.20 0.09
+ Test: 14 Sep 2017 i, 30 Oct 2017 i and z. Items a), b), d) as rule 1 at these places (95% ellipse, 0.2 arcsec added).
+ Item c) as rule 1, and next to it c'): S/N < 3.5 within 1 pixel (0.27 arcsec) of the source centre in each other-night image.
+ Both results are reported. c' is the test that a cosmic ray 1.4 arcsec away cannot spoil; it holds for all images from now on.
+ Depth needed i 22.9, z 22.6. Image off the chip or on masked pixels = no test. Pass and fail as in rule 4:
+ if 30 Oct i or z is deep enough and the place is empty, the 18 Sep 2017 position is wrong. If it holds a passing source, 2017 is confirmed.

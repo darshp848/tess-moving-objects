@@ -4,7 +4,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 22,1,3,slow,rev,1593.9,1175.0,1912.92,167.5373,18.9968,2.11,0.07,67.3,8.4,20.8,nothing known,reversed track
 3,1,3,fast,fwd,669.2,194.7,1395.71,20.2403,0.9804,13.94,0.94,10.8,21.1,20.3,MATCH C/2012 F3 (PANSTARRS) V 20.7,
 3,1,3,fast,fwd,831.5,1438.3,1395.71,22.388,-5.7022,7.19,-0.62,17.9,14.3,22.0,MATCH (670321) 2013 NT33 V 21.4,
-3,1,3,fast,fwd,315.1,432.0,1395.71,22.5995,0.5529,17.84,-3.47,12.4,9.8,22.1,nothing known,"UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au)"
+3,1,3,fast,fwd,315.1,432.0,1395.71,22.5995,0.5529,17.84,-3.47,12.4,9.8,22.1,nothing known,"NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md"
 3,1,3,slow,fwd,751.5,1161.7,1395.72,22.131,-4.0796,2.81,-0.08,58.4,23.4,21.5,MATCH (303775) 2005 QU182 V 21.0,
 3,1,3,slow,fwd,536.6,2030.5,1395.72,25.3821,-8.1097,4.05,0.18,32.8,21.8,21.6,MATCH (523629) 2008 SP266 V 21.3,
 3,1,3,slow,fwd,1668.8,1466.3,1395.72,17.9927,-7.8056,3.9,-0.32,33.8,21.1,21.6,MATCH (523735) 2014 QX441 V 21.2,
@@ -23,7 +23,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 4,1,3,slow,fwd,1248.7,636.0,1423.9,43.8233,6.8259,3.8,0.04,53.9,36.4,20.6,MATCH (144897) 2004 UX10 V 20.3,
 4,1,3,slow,fwd,943.3,1399.6,1423.9,46.912,3.2235,3.87,0.16,41.1,12.6,22.1,MATCH (145474) 2005 SA278 V 21.9,
 4,1,3,slow,fwd,1323.6,542.0,1423.9,43.2388,7.1975,3.66,0.1,36.8,11.2,22.1,MATCH (26308) 1998 SM165 V 21.9,
-4,1,3,slow,fwd,1870.5,316.8,1423.9,39.8202,7.4306,5.09,0.73,37.5,8.8,21.2,nothing known,
+4,1,3,slow,fwd,1870.5,316.8,1423.9,39.8202,7.4306,5.09,0.73,37.5,8.8,21.2,nothing known,"ARTEFACT, probable: broad smear, uneven growth, star residue in the parts, V 21.2 at only z 8.8"
 4,1,3,slow,fwd,350.9,300.5,1423.9,48.0564,10.0203,4.65,-0.14,28.6,8.7,22.2,MATCH (523618) 2007 RT15 V 21.9,
 4,1,3,slow,fwd,1786.5,1092.0,1423.9,41.689,3.4098,3.5,-0.19,53.3,7.7,22.7,MATCH 2016 SP56 V 22.7,
 4,1,3,slow,fwd,1564.0,1807.2,1423.9,44.2462,-0.1414,3.5,0.06,56.6,7.7,22.8,MATCH (674546) 2015 PF312 V 22.4,

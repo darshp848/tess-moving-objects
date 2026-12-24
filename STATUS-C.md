@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 12:16 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 12:20 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -10,9 +10,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
-| S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au) |
+| S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
 | S3 1-3 | slow | 373.7, 1776.3 | 25.5864, -6.4019 at 1395.72 | 4.62, -0.01 | 31.0 | 8.4 | 22.4 | LINKED CANDIDATE with S30 1-3 slow (48.2, 1740.5) z 7.07, rule written before loading. chi2 0.4 for 3, r 31.1 au, a 40.1, e 0.31, i 15.6. Expected chance links 0.04. See results/followup/s0003_374_1776.md |
-| S4 1-3 | slow | 1870.5, 316.8 | 39.8202, 7.4306 at 1423.9 | 5.09, 0.73 | 37.5 | 8.8 | 21.2 |  |
 | S30 1-3 | fast | 793.7, 1341.5 | 25.0414, -4.0257 at 2129.21 | 9.71, -1.9 | 12.0 | 11.6 | 22.2 | UNEXPLAINED. Point-like, steady growth in both orbits, odd and even bins alike, no star residue. Follow-up started |
 
 ## Problem at 11:07 UTC
@@ -52,7 +51,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S22 1-3 | slow | rev | 1593.9, 1175.0 | 2.11, 0.07 | 8.4 | 20.8 | nothing known | reversed track |
 | S3 1-3 | fast | fwd | 669.2, 194.7 | 13.94, 0.94 | 21.1 | 20.3 | MATCH C/2012 F3 (PANSTARRS) V 20.7 |  |
 | S3 1-3 | fast | fwd | 831.5, 1438.3 | 7.19, -0.62 | 14.3 | 22.0 | MATCH (670321) 2013 NT33 V 21.4 |  |
-| S3 1-3 | fast | fwd | 315.1, 432.0 | 17.84, -3.47 | 9.8 | 22.1 | nothing known | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au) |
+| S3 1-3 | fast | fwd | 315.1, 432.0 | 17.84, -3.47 | 9.8 | 22.1 | nothing known | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
 | S3 1-3 | slow | fwd | 751.5, 1161.7 | 2.81, -0.08 | 23.4 | 21.5 | MATCH (303775) 2005 QU182 V 21.0 |  |
 | S3 1-3 | slow | fwd | 536.6, 2030.5 | 4.05, 0.18 | 21.8 | 21.6 | MATCH (523629) 2008 SP266 V 21.3 |  |
 | S3 1-3 | slow | fwd | 1668.8, 1466.3 | 3.9, -0.32 | 21.1 | 21.6 | MATCH (523735) 2014 QX441 V 21.2 |  |
@@ -71,7 +70,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S4 1-3 | slow | fwd | 1248.7, 636.0 | 3.8, 0.04 | 36.4 | 20.6 | MATCH (144897) 2004 UX10 V 20.3 |  |
 | S4 1-3 | slow | fwd | 943.3, 1399.6 | 3.87, 0.16 | 12.6 | 22.1 | MATCH (145474) 2005 SA278 V 21.9 |  |
 | S4 1-3 | slow | fwd | 1323.6, 542.0 | 3.66, 0.1 | 11.2 | 22.1 | MATCH (26308) 1998 SM165 V 21.9 |  |
-| S4 1-3 | slow | fwd | 1870.5, 316.8 | 5.09, 0.73 | 8.8 | 21.2 | nothing known |  |
+| S4 1-3 | slow | fwd | 1870.5, 316.8 | 5.09, 0.73 | 8.8 | 21.2 | nothing known | ARTEFACT, probable: broad smear, uneven growth, star residue in the parts, V 21.2 at only z 8.8 |
 | S4 1-3 | slow | fwd | 350.9, 300.5 | 4.65, -0.14 | 8.7 | 22.2 | MATCH (523618) 2007 RT15 V 21.9 |  |
 | S4 1-3 | slow | fwd | 1786.5, 1092.0 | 3.5, -0.19 | 7.7 | 22.7 | MATCH 2016 SP56 V 22.7 |  |
 | S4 1-3 | slow | fwd | 1564.0, 1807.2 | 3.5, 0.06 | 7.7 | 22.8 | MATCH (674546) 2015 PF312 V 22.4 |  |

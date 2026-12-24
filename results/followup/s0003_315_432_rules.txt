@@ -11,3 +11,5 @@ PASS for an image: a source with S/N >= 5 inside the 95% region, S/N < 3.5 at th
 PASS for the peak: A and B both pass, and one bound orbit fits the TESS track and both places (chi2 probability > 0.01). Then a third night (DECam i 2018-11-15, HSC z 2018-11-15, CFHT u 2018-09-08 to 11) is predicted with the refit orbit and tested under the same rule, with its place written here first.
 CONTROL: the same test at 50 shifted places in each image; for the pair, the whole chain (A, B and one orbit) with the TESS track shifted to 50 other places.
 FAIL: if A or B is deep enough and holds no candidate in the 99% region. Strength: the share of artificial sources of z 21.4 to 22.4 on orbits of the cloud that the same code finds.
+
+Thu Dec 24 12:17:56 UTC 2026 RESULT under the rules above: image A no pass, image B no pass. The third-night step was not run, because there is no place to refit. After the result, and so not part of the rule: image differences in the same filter (diff.py), a search for fuzzy sources (ext.py), known asteroids in both images (known_in.py), and a look at one star-like source just outside the region of image B (near.py).
