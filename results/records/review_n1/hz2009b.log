@@ -1,0 +1,54 @@
+two-body: 1.5 to 4.0 deg 4512 ; of these V < 24.3: 4372
+100 done, 29 s
+200 done, 59 s
+300 done, 83 s
+400 done, 105 s
+500 done, 131 s
+600 done, 155 s
+700 done, 188 s
+800 done, 211 s
+900 done, 235 s
+1000 done, 267 s
+1100 done, 293 s
+1200 done, 315 s
+1300 done, 330 s
+1400 done, 357 s
+1500 done, 378 s
+1600 done, 399 s
+1700 done, 417 s
+1800 done, 435 s
+1900 done, 461 s
+2000 done, 479 s
+2100 done, 511 s
+2200 done, 533 s
+2300 done, 568 s
+2400 done, 577 s
+2500 done, 603 s
+2600 done, 646 s
+2700 done, 675 s
+2800 done, 699 s
+2900 done, 719 s
+3000 done, 762 s
+3100 done, 777 s
+3200 done, 819 s
+3300 done, 860 s
+3400 done, 874 s
+3500 done, 914 s
+3600 done, 932 s
+3700 done, 951 s
+3800 done, 978 s
+3900 done, 1005 s
+4000 done, 1037 s
+4100 done, 1063 s
+4200 done, 1089 s
+4300 done, 1127 s
+Horizons places: 4372 ; no answer: 0 []
+within 120 arcsec of the CFHT source: []
+nearest five:
+   (368848) 2006 EF60           389 arcsec (+36 E +387 N), rate -7.6 -4.9 arcsec/h, V 21.6; two-body place was 2.80 deg off
+   2015 HK415                   397 arcsec (+319 E +237 N), rate -6.8 -5.0 arcsec/h, V 24.1; two-body place was 1.82 deg off
+   (20359) 1998 JR              437 arcsec (-429 E +87 N), rate -3.8 -5.9 arcsec/h, V 19.5; two-body place was 2.60 deg off
+   2026 TM165                   532 arcsec (+150 E -511 N), rate -7.1 +0.3 arcsec/h, V 22.5; two-body place was 3.59 deg off
+   2020 UB72                    760 arcsec (-756 E -76 N), rate -5.1 -13.3 arcsec/h, V 23.1; two-body place was 2.12 deg off
+two-body error for this set (Horizons distance minus two-body distance): median 1897 arcsec, 95% 10627 arcsec, max 572205 arcsec
+slower than 6 arcsec/h within 30 arcmin: [('(52786) 1998 QP42', 1510, -0.6, -5.7, 20.047), ('2025 OE777', 1612, -3.8, -2.9, 23.202)]
