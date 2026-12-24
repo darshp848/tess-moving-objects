@@ -1,0 +1,9 @@
+**Honest orbit errors for objects with little data.** Our orbit files give formal errors from a least-squares fit. At least one is known to be too small (A3), another (A11) misses a 2014 position by 4 arcsec, and A9 rests on two short tracks two years apart with e = 1.00.
+
+Read about methods that map ALL orbits allowed by the data instead of one best fit, for example statistical and systematic ranging (Virtanen, Muinonen and others), Markov-chain ranging, the short-arc work of Abhijeet et al. 2026 (arXiv 2609.26770), and how error floors or correlated errors are treated for positions from one night or one catalogue. Search for newer work too.
+
+Implement a small sampler of heliocentric orbits (two-body motion is enough if you show the size of the error; planets if you can do it cheaply) that takes positions, times, errors and the observer's place, and returns samples of a, e, i, q and of the predicted sky place at a later date. It must allow unbound orbits, use a stated prior, and allow a shared position error for measurements of one night or one telescope.
+
+Known-answer tests: made-up orbits, bound and unbound, observed like A9 (two TESS tracks of about 25 days, two years apart, about 8 points each, 0.2 to 0.3 pixel, 21 arcsec per pixel) and like A3 or A11. Report how often the true orbit lies inside the 68% and 95% regions over at least 50 made-up cases, for the formal fit and for your sampler.
+
+Then apply it to the real positions, if the JSON files hold positions, times and observer places (A9: `origin/lead:results/followup/s11peak_orbit.json`, `origin/fable-s11:review-s11/`; A3, A11: search their JSON files). Questions to answer with a number: What is the probability that A9 is bound, for two different priors? How far off can its predicted place in Sectors 100 and 101 be? By what factor should the formal errors of A3 and A11 grow? If a file lacks what you need, say exactly what is missing.
