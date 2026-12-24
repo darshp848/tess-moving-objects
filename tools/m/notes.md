@@ -21,6 +21,7 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | Peak | Field | Share on the CCD | x | y | px/day |
 |---|---|---|---|---|---|
 | S1 1-1 fast (1338, 471) z 9.0 | **S28 1-1** (part B, I run it next) | 81% | 663 to 2047 | 893 to 1095 | about 7.9 |
+| **S1 1-2 slow (81, 1340) z 16.0** (box added 15:45 UTC, while S28 1-1 was still loading) | **S28 1-1** | 90% | 1192 to 2047 | 1268 to 1313 | about 3.6 |
 | S13 1-2 slow (73, 1988) z 11.7 | **S67 1-4** | 90% | 92 to 2047 | 1447 to 1633 | about 4.1 |
 | | S94 1-4 | 66% | 0 to 1962 | 1186 to 1484 | about 3.6 |
 | | S27 1-1 | 36% | 0 to 233 | 2009 to 2047 | about 4.6 |
