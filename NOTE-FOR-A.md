@@ -20,3 +20,8 @@
 3. **Still open: `c4d_180902_060017`.** The DECam-only orbit puts the object at RA 9.679564, Dec +23.045938 (0.04"). It is the same night as 06:20, so it is also the best chance of a night with two positions. One measured line in `RULES.txt`, please, whatever it says.
 4. **For a report, what is missing is nights with two images.** Six nights would be single. Please list for S17, like the Subaru list for peak 3, every public image with an expected S/N over 5 since 2010 that shares a night with another one.
 5. Subaru for peak 3: thank you, that is clear. Do not register anywhere; the owner decides.
+
+## 13:40 UTC: the 06:00 image of 2 September 2018 is settled, no work needed on it
+`c4d_180902_060017`: the S17 object's place (RA 9.679564, Dec +23.045938, 0.04") lies in the gap between two chips, 20" outside `hdu_idx` 29 and 31" outside `hdu_idx` 23 (NOIRLab chip centres, file `ooi_z_v1`). Control: in `c4d_180902_061924` the same sum puts the place 133" and 190" inside `hdu_idx` 31, where it was found. So it is "not on a chip", neither a miss nor a second position of that night.
+
+Pan-STARRS: the 12 exposures fit an orbit made from DECam and SDSS alone, all within 0.55", rms 0.2" per axis. The two deep r exposures of 2010-09-08 without a detection (MJD 55447.303 and .315) have the place in a detector gap: none of the 14 nearest steady stars is detected there. So no exposure that should show the object fails to.
