@@ -1,6 +1,6 @@
 # Summary, session F (follow-up), 24 December 2026
 
-Updated 15:46 UTC. One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
+Updated 16:45 UTC. One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
 
 | Object | Verdict | Reason | Not checked |
 |---|---|---|---|
@@ -13,3 +13,6 @@ Updated 15:46 UTC. One line per object. Nothing was sent to anyone. "No match" n
 | S1 1-4 slow (308, 1154), z 8.7 (worker D's field) | **Already known, very probably**: 2025 NA550 (Rubin, MPC) | One orbit through its 13 MPC positions (34 days, 2025) and the TESS track: MPC rms 0.08 to 0.09", TESS within 9.1"; shifted-track controls fail. `results/followup/identity_sweep_F.md` | No ground image. Residual trend of 0.7"/day not tested |
 | S10 1-4 slow (1273, 1886), z 7.7 (worker C's field) | **Already known, very probably**: 2026 ER137 (Rubin, MPC) | Same test: 32 MPC positions (33 days, 2026), rms 0.05" alone and joint, TESS within 10.9"; controls fail | as above |
 | 38 other pairs of unexplained peak and short-arc object (16 peaks in all) | no identity | Joint orbits fail clearly. One undecided: S32 1-3 fast (1499, 546) against 2014 EN105 (3-day arc) | see `identity_sweep_F.md` |
+| S34 1-3 slow (1133, 642), z 8.5 (worker C's field) | **Seen in ZTF; very probably already known: 2026 GZ20** (Rubin, MPC). Final word when the season fits are in | ZTF screen (rule first): first fit 59 images S/N 7.4, then four shells of new images pass (S/N 6.5, 6.1, 7.2, 6.3); 305 images of the 2020-21 season S/N 14.7, a 39.0, e 0.25, i 13.92, r 31.5 au, r mag 22.4. That one-season orbit, with no MPC data, lies 25" from the 11 MPC positions of 2026 GZ20 five years later (prediction error 54 x 4"). Joint orbit of the TESS track and the MPC positions also fits | Other seasons still running (IRSA slow). The written identity rule (10" or 3 sigma) is not yet met across the path (13", 3.1 sigma) |
+| ZTF screen of other unresolved single-sector peaks (`results/followup/ztf_screen_rules_F.txt`) | S21 1-3 slow (868, 426) z 11.2: **no decision** (first fit S/N 7.0 on 102 images, but the next shell with enough images, 28, shows S/N 3.1 and is 0.1 mag too shallow to count as a miss). S4 1-3 slow (1870, 317) z 8.8: **no decision**, 32 images near the date, then too few. Control 2021 CK46: **could not be run** (11 images near the date) | The screen needs about 50 ZTF images within 13 days of the TESS date. Where it had them (S17, 2011 LZ28, S34 1-3) it found the object | The rest of the list (7 slow, 8 fast peaks) was not reached or is still running: IRSA answered only part of the requests from 15:39 UTC |
+
