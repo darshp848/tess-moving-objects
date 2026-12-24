@@ -1,0 +1,5 @@
+from fit2 import *
+R=[r for r in json.load(open(D+'out/cenF.json')) if '170924' not in r['image']]; A=[(r['mjd'],'decam',float(r['ra']),float(r['dec']),float(np.hypot(r['err'],.1))) for r in R]
+F=Joint(add=A,shift=20000.); p,c,cov=solve(F); X=F.state(draws(F,p,cov,n=600)); print('S1 + ground, S29 shift free: chi2 %.1f'%c,{k:(round(float(np.median(v)),3),round(float(v.std()),3)) for k,v in elements(X).items()})
+j=json.load(open(D+'out/track29.json')); k=20; t=j['btjd'][k]+2457000-2400000.5; a,d=sky(X,[t],'geo'); cd=np.cos(np.radians(j['dec'][k])); e=(a[:,0]-j['ra'][k])*cd*3600; n=(d[:,0]-j['dec'][k])*3600; print('S29 middle, predicted minus B track (geocentre, arcsec): E %.0f sd %.0f, N %.0f sd %.0f'%(np.median(e),e.std(),np.median(n),n.std())); x=np.load(D+'out/cloudG2.npz')['X']; a,d=sky(x[:1],[t],'geo'); print('orbit G2 minus B track: E %.0f N %.0f'%((a[0,0]-j['ra'][k])*cd*3600,(d[0,0]-j['dec'][k])*3600))
+import ephem; print('TESS is up to %.4f au from the geocentre: parallax up to %.0f arcsec'%(.0025,.0025/11.7*206265))

@@ -98,3 +98,5 @@ ENTRY 17:35 UTC. Result of TEST F and rule for TEST G, written before the measur
 
 ENTRY 17:36 UTC. TEST G1 is NOT passed. 19 Sep 2017 g: the place falls on the chip edge, not testable. 28 Jun 2019 g: one source of S/N 18 inside the region is absent on three other nights, but it is 1.6 pixels wide where stars are 6.7 pixels wide: a cosmic ray (it was already in the first list as odd width). About 0.09 such sources are expected per region by chance, so p < 0.01 is missed as well.
  Change to the control of TEST G2, before G2 is run: the places of one night fall on other chips on most other nights, so they cannot be dealt round. Instead each image gets its own random shift, E up to +-60 and N up to +-20 arcsec (wrong motion), 200 times.
+
+ENTRY 17:47 UTC. TEST G2 passed: 44.8 at the found offset, next offset 15.0, highest of 200 wrong-motion controls 22.2. TEST G3 passed: 9 of 10 places are empty on two or more other nights. Status by the rule: linked candidate. TEST S was not run: with orbit G2 the place is on no DR10 chip on those nights.
