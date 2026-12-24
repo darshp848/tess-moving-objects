@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 15:53 UTC, 24 December 2026. Running: S28 1-1.
+Updated 16:00 UTC, 24 December 2026. Last field: s0028_1_1, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -110,9 +110,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0013_1_2 | 1 to 6 | 3:3 | 2:1 | 2:0 | 1:0 | 13 23 29 |  | 2 |
 | s0001_1_2 | 6 to 18 | 80:70 | 11:8 | 3:2 | 2:0 | 27 34 37 |  | 10 |
 | s0001_1_2 | 1 to 6 | 12:6 | 4:0 | 4:0 | 2:0 | 16 25 31 |  | 2 |
+| s0028_1_1 | 6 to 18 | 67:45 | 9:5 | 3:1 | 1:0 | 32 39 42 |  | 14 |
+| s0028_1_1 | 1 to 6 | 6:4 | 4:0 | 3:0 | 2:0 | 17 31 38 |  | 2 |
 
-Total 6 to 18 px/day, 12 fields: 665:441 at 6.5, 101:48 at 7, 35:5 at 7.5, 25:0 at 8.
-Total 1 to 6 px/day, 12 fields: 87:53 at 6.5, 39:10 at 7, 27:0 at 7.5, 21:0 at 8.
+Total 6 to 18 px/day, 13 fields: 732:486 at 6.5, 110:53 at 7, 38:6 at 7.5, 26:0 at 8.
+Total 1 to 6 px/day, 13 fields: 93:57 at 6.5, 43:10 at 7, 30:0 at 7.5, 23:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -186,3 +188,10 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0001_1_2 | 1 to 6 | fwd | 682.3, 604.2 | 1339.254 | -5.79, 1.60 | 22.8 | 10.1 | 22.2 | 0.90 | 8/8 |  |
 | s0001_1_2 | 1 to 6 | fwd | 1690.6, 639.4 | 1339.254 | -2.17, -0.24 | 71.6 | 7.9 | 20.9 | 0.82 | 4/5 |  |
 | s0001_1_2 | 1 to 6 | fwd | 1611.5, 1785.8 | 1339.254 | -5.43, -0.37 | 24.3 | 7.8 | 22.6 | 0.85 | 8/8 |  |
+| s0028_1_1 | 6 to 18 | fwd | 1127.5, 1789.4 | 2074.485 | -15.40, 3.19 | 13.6 | 8.2 | 20.9 | 0.84 | 5/6 |  |
+| s0028_1_1 | 6 to 18 | fwd | 691.5, 1151.1 | 2074.485 | -8.59, -1.49 | 23.6 | 7.8 | 21.2 | 0.85 | 5/5 |  |
+| s0028_1_1 | 6 to 18 | fwd | 922.1, 20.9 | 2074.485 | -17.11, -0.13 | 6.8 | 7.8 | 22.6 | 0.96 | 6/7 |  |
+| s0028_1_1 | 6 to 18 | rev | 1694.9, 1054.1 | 2074.485 | 13.08, 2.58 | 8.4 | 7.6 | 22.7 | 0.93 | 6/7 |  |
+| s0028_1_1 | 1 to 6 | fwd | 526.5, 1089.4 | 2074.500 | -5.28, -0.41 | 26.7 | 18.1 | 21.5 | 0.93 | 7/7 |  |
+| s0028_1_1 | 1 to 6 | fwd | 1947.2, 1298.5 | 2074.500 | -3.36, -0.01 | 47.0 | 12.4 | 22.3 | 0.81 | 7/7 |  |
+| s0028_1_1 | 1 to 6 | fwd | 47.2, 122.0 | 2074.500 | -3.42, 0.02 | 46.4 | 7.5 | 22.2 | 0.88 | 6/6 |  |
