@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 13:10 UTC, 24 Dec 2026.
+Updated 13:24 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -12,17 +12,20 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | Field | Fast counts | Known, fast | Depth | Slow counts | Known, slow | Depth |
 |---|---|---|---|---|---|---|
 | 0012_1_4 | 26/20, 4/1, **2/0** | (471155) 2010 GF65 V 20.9 z 14.4 | 21 | 5/4, 4/1, **4/0** | (47932) 2000 GN171 V 20.9 z 15.0; (471155) 2010 GF65 V 20.9 z 13.0; 2013 JW63 V 21.5 z 6.8; 2002 GN32 V 21.5 not found; (523706) 2014 HF200 V 21.5 z 8.4 | 14 |
+| 0019_1_3 | 20/18, 5/3, **4/0** | (503273) 2015 PN291 V 20.0 not found; (523746) 2014 UT114 V 20.7 z 31.5; (248835) 2006 SX368 V 21.6 z 9.2; (679995) 2022 YM7 V 22.2 z 7.8 | 30 | 8/1, 4/0, **4/0** | (470443) 2007 XV50 V 21.4 z 13.9; 2018 PO175 V 22.0 z 10.7 | 21 |
 
-Total fast, 1 fields, forward/reversed: z 6.5 26/20, z 7.0 4/1, z 7.5 2/0.
+Total fast, 2 fields, forward/reversed: z 6.5 46/38, z 7.0 9/4, z 7.5 6/0.
 
-Total slow, 1 fields, forward/reversed: z 6.5 5/4, z 7.0 4/1, z 7.5 4/0.
+Total slow, 2 fields, forward/reversed: z 6.5 13/5, z 7.0 8/1, z 7.5 8/0.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
 | Field | Range | Search | x | y | BTJD | vx | vy | Delta au | z | V | shape | Known (search/known.py) | Picture |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 0012_1_4 | fast | fwd | 529.3 | 703.4 | 1639.32 | 9.73 | 3.60 | 13.8 | 9.8 | 21.6 | 0.93 | - |  |
-| 0012_1_4 | slow | fwd | 917.3 | 1765.0 | 1639.32 | 4.61 | -0.18 | 33.1 | 8.7 | 22.0 | 0.90 | - |  |
+| 0012_1_4 | fast | fwd | 529.3 | 703.4 | 1639.32 | 9.73 | 3.60 | 13.8 | 9.8 | 21.6 | 0.93 | - | Clean point source, odd and even bins agree, growth in both orbits with a pause in the middle; weak in part 1 and 4 of 6 |
+| 0012_1_4 | slow | fwd | 917.3 | 1765.0 | 1639.32 | 4.61 | -0.18 | 33.1 | 8.7 | 22.0 | 0.90 | - | Clean point source, odd and even bins agree, growth in both orbits |
+| 0019_1_3 | fast | fwd | 435.3 | 644.9 | 1828.63 | -15.86 | -0.39 | 8.4 | 8.9 | 21.2 | 0.87 | - |  |
+| 0019_1_3 | slow | fwd | 53.1 | 262.4 | 1828.64 | -3.29 | -0.08 | 64.6 | 10.3 | 22.0 | 0.85 | - |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -32,3 +35,9 @@ Total slow, 1 fields, forward/reversed: z 6.5 5/4, z 7.0 4/1, z 7.5 4/0.
 | 0012_1_4 | slow | fwd | 1336.5 | 228.2 | 1639.32 | 4.86 | 0.09 | 30.0 | 15.0 | 21.1 | 0.85 | (47932) 2000 GN171 V 20.9, 0.1 px |  |
 | 0012_1_4 | slow | fwd | 756.0 | 1094.7 | 1639.32 | 5.69 | 0.07 | 22.4 | 13.0 | 21.3 | 0.80 | (471155) 2010 GF65 V 20.9, 0.2 px |  |
 | 0012_1_4 | slow | fwd | 1665.6 | 148.8 | 1639.32 | 3.93 | 0.01 | 35.7 | 8.4 | 21.7 | 0.87 | (523706) 2014 HF200 V 21.5, 0.2 px |  |
+| 0019_1_3 | fast | fwd | 1419.9 | 1553.3 | 1828.63 | -8.02 | -0.47 | 16.2 | 31.5 | 21.2 | 0.91 | (523746) 2014 UT114 V 20.7, 0.1 px |  |
+| 0019_1_3 | fast | fwd | 1699.0 | 2044.2 | 1828.63 | -8.77 | -1.60 | 12.9 | 9.2 | 22.2 | 0.92 | (248835) 2006 SX368 V 21.6, 0.5 px |  |
+| 0019_1_3 | fast | fwd | 45.6 | 728.0 | 1828.63 | -10.56 | 0.75 | 12.0 | 7.8 | 22.3 | 0.86 | (679995) 2022 YM7 V 22.2, 0.1 px |  |
+| 0019_1_3 | slow | fwd | 1942.7 | 712.1 | 1828.64 | -3.26 | 0.19 | 42.4 | 13.9 | 21.8 | 0.78 | (470443) 2007 XV50 V 21.4, 0.1 px |  |
+| 0019_1_3 | slow | fwd | 1387.9 | 1997.0 | 1828.64 | -3.66 | -0.09 | 36.3 | 10.7 | 22.4 | 0.70 | 2018 PO175 V 22.0, 0.1 px |  |
+| 0019_1_3 | slow | fwd | 1456.4 | 1119.8 | 1828.64 | -4.54 | 0.35 | 32.8 | 7.5 | 22.6 | 0.87 | (681280) 2004 VV130 V 22.6, 0.1 px |  |
