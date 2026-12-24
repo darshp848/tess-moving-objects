@@ -1,20 +1,15 @@
-"""Known objects near each single night (SkyBoT, IMCCE). python skybot.py s17|p4 RADIUS_ARCSEC OUT.json"""
-import sys, json, requests, time, numpy as np
-from concurrent.futures import ThreadPoolExecutor
-nm, rad, out = sys.argv[1], float(sys.argv[2]), sys.argv[3]; P = json.load(open(f'../../results/archive/{nm}_positions.json'))
-def one(p):
-    for k in range(4):
+"""Known objects within 0.05 deg (180 arcsec) of each single night, SkyBoT (IMCCE). An empty reply (204) means none. python skybot.py s17|p4 OUT"""
+import sys, json, requests, time
+nm, out = sys.argv[1:3]; R = []
+for p in json.load(open(f'../../results/archive/{nm}_positions.json')):
+    if not p.get('use', True): continue
+    r = dict(image=p['image'], jd=p['jd_mid'])
+    for k in range(6):
         try:
-            r = requests.get('https://ssp.imcce.fr/webservices/skybot/api/conesearch.php', params={'-ep': f"{p['jd_mid']:.6f}", '-ra': f"{p['ra']:.6f}", '-dec': f"{p['dec']:.6f}", '-rd': rad / 3600, '-mime': 'json', '-output': 'basic', '-observer': p['site'], '-filter': 0,}, timeout=90)
-            if r.status_code == 200:
-                try: v = r.json()
-                except ValueError: v = r.text.strip()[:200]
-                return dict(image=p['image'], site=p['site'], jd=p['jd_mid'], found=v)
-            e = r.status_code, r.text[:100]
-        except requests.RequestException as x: e = type(x).__name__
-        time.sleep(3 + 3 * k)
-    return dict(image=p['image'], error=str(e))
-with ThreadPoolExecutor(2) as ex: R = list(ex.map(one, P))
-json.dump(R, open(out, 'w'), indent=0)
-for r in R:
-    f = r.get("found") or []; print(r['image'], r.get('error', ''), f if isinstance(f, str) else [(v.get('Name'), v.get('Mv') or v.get('VMag (mag)'), v.get('d') or v.get('d (arcsec)')) for v in f][:4])
+            z = requests.get('https://ssp.imcce.fr/webservices/skybot/api/conesearch.php', params={'-ep': p['jd_mid'], '-ra': p['ra'], '-dec': p['dec'], '-rd': .05, '-mime': 'json', '-observer': p['site'], '-output': 'basic', '-filter': 0}, timeout=60)
+            if z.status_code == 204: r['found'] = []; r.pop('error', None); break
+            if z.ok and z.text.strip().startswith('['): r['found'] = [{a: v.get(a) for a in ('Num', 'Name', 'VMag (mag)', 'd (arcsec)', 'Err (arcsec)')} for v in z.json()]; r.pop('error', None); break
+            r['error'] = f'{z.status_code} {z.text[:100]}'
+        except (requests.RequestException, ValueError) as e: r['error'] = type(e).__name__
+        time.sleep(3 + 2 * k)
+    R.append(r); json.dump(R, open(out, 'w'), indent=0); print(r['image'], r.get('error', ''), r.get('found'), flush=True)

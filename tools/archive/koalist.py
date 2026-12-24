@@ -13,7 +13,7 @@ def q(s):
 Y = [(a, a + 365) for a in range(2451545, 2461399, 365)]
 for t in ('koa_lris', 'koa_deimos', 'koa_esi', 'koa_nirc2', 'koa_mosfire', 'koa_nirspec'):
     def one(y):
-        r, d = at(np.arange(y[0] - 5, y[1] + 6, 10.)); iso = lambda v: Time(v, format='jd').iso[:10]; s = q(f"select koaid,koaimtyp,date_obs,ut,elaptime,ra,dec from {t} where ra between {r.min()-.3:.3f} and {r.max()+.3:.3f} and dec between {d.min()-.3:.3f} and {d.max()+.3:.3f} and date_obs between '{iso(y[0])}' and '{iso(y[1])}'"); return s if s.startswith('ERR') else list(csv.DictReader(io.StringIO(s)))
+        r, d = at(np.arange(y[0] - 5, y[1] + 6, 10.)); r = np.unwrap(np.radians(r)); a0, d0 = np.degrees(r.mean()) % 360, d.mean(); w = float(np.hypot((np.degrees(r) - np.degrees(r.mean())) * np.cos(np.radians(d0)), d - d0).max()) + .4; s = q(f"select koaid,koaimtyp,date_obs,ut,elaptime,ra,dec from {t} where contains(point('J2000',ra,dec),circle('J2000',{a0:.3f},{d0:.3f},{w:.2f}))=1"); return s if s.startswith('ERR') else list(csv.DictReader(io.StringIO(s)))
     with ThreadPoolExecutor(3) as ex: R = list(ex.map(one, Y))
     bad = [r for r in R if isinstance(r, str)]; L = [v for r in R if not isinstance(r, str) for v in r]; K = []
     for v in L:

@@ -2,7 +2,7 @@
 
 Session A, 24 December 2026. Private. Nothing was sent to anyone.
 
-**Result: 7 nights reach the limit by themselves: 5 in Pan-STARRS (2010 to 2013) and 2 in ZTF (2018, 2022). All are weak, S/N 5.1 to 6.2, and all are stacks of 2 to 6 images of one night. One orbit fits them** (chi2 8.7 for 14 numbers). No single image reaches the limit by itself (highest 4.8).
+**Result: 7 nights reach the limit by themselves: 5 in Pan-STARRS (2010 to 2013) and 2 in ZTF (2018, 2022). All are weak, S/N 5.1 to 6.2, and all are stacks of 2 to 6 images of one night. One orbit fits them** (chi2 8.7 for 14 numbers). No single image counts by itself (see below).
 
 ![single nights](peak4_single_nights.png)
 
@@ -39,6 +39,9 @@ RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 si
 | 2013-11-28 | 10:36:21.7 | Pan-STARRS g+r, 6 images | F51 | 62.799325 | +38.638610 | 0.09, 0.12 | 6.2 | mixed filters | +0.06, -0.00 |
 | 2018-09-09 | 11:37:03.2 | ZTF g+r, 4 images | I41 | 75.784530 | +39.363615 | 0.26, 0.27 | 5.9 | not measured | +0.04, +0.21 |
 | 2022-11-23 | 08:18:32.6 | ZTF g+r, 5 images | I41 | 84.304506 | +39.683035 | 0.31, 0.31 | 5.2 | not measured | +0.32, -0.41 |
+
+### Single images
+All 42 usable Pan-STARRS images were also measured alone. One reaches the limit (2013-01-01 07:12:47, r, S/N 5.4). It does not count: 112 of 2100 empty places (5%) do the same in this crowded field when only one image is used, 6 of 50 in that image. The two images of 2010-10-31 show the star of r 19.0. In ZTF the highest single image has S/N 4.8.
 
 ### Image names
 
