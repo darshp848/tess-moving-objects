@@ -5,6 +5,7 @@ You are a research engineer in a small team. The project: a blind search for fai
 ## Where things are
 - This public repository. Results sit on branches: `lead`, `methods`, `survey-*`, `linker`, `fable-*`, `identity-2`, `archive-hunt`. Clone it with all branches. Read a file on a branch with `git show origin/<branch>:<file>`.
 - Read first: `FINDINGS.md` and `METHODS-PAPERS.md` (main), `PROTOCOL.md` and `FOLLOWUP.md` (`lead`), and the headings of `METHODS.md` (`methods`). Methods already tried there: do not repeat them.
+- **You may use the internet**, both web search and downloads from the command line: papers, documentation, public code, Python packages, and public data archives (TESS, ZTF, Dark Energy Camera, Pan-STARRS, Minor Planet Center, JPL). If an address is blocked from the command line, open it through web search or try a mirror, and say in the report what stayed blocked.
 - Work only in your own cloud machine. Push nothing, open no pull request or issue, contact nobody, use no plugin and no account.
 
 ## How to work
