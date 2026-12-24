@@ -26,7 +26,7 @@ ZMIN = 7.0
 OUT = ROOT / 'results' / 'known-desk'
 FIELD = re.compile(r'^results/(part-[\w-]+)/s(\d{4})_(\d)_(\d)(_slow)?\.json$')
 TOL_PX = 3.
-LISTS = 'MPCORB 2026-12-23; JPL comets 12-24; supp(SkyDex 12-24,Giorgi,DTN,P9c0002,JPL-only); MPC ITF 12-24; Han+2026 CCDs; JPL sb_ident (unmatched z>=8, see note)'
+LISTS = 'L1'        # the lists and their dates are in KNOWN-DIFF.md
 now = lambda: datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
 
 
@@ -178,6 +178,10 @@ def main(D):
     OUT.mkdir(parents=True, exist_ok=True)
     peaks, heads = collect()
     cf = OUT / 'checks.json'; done = json.loads(cf.read_text()) if cf.exists() else {}
+    xf = OUT / 'checks_cut.json'
+    if xf.exists():
+        try: done = dict(json.loads(xf.read_text()), **done)
+        except json.JSONDecodeError: pass                      # being written
     K = Known(D); new = 0; t0 = time.time(); last = t0; errors = []
     todo = [(f, m, h) for (f, m), L in peaks.items() for h in L]
     todo.sort(key=lambda a: (not a[2].get('good'), a[0] not in ('s0011_1_4', 's0002_1_3'), -a[2]['z']))
@@ -263,8 +267,11 @@ def main(D):
                          note='; '.join(notes), found_on=' '.join(h['src']), lists=LISTS, checked=c['checked']))
         diffs.append((rows[-1], h))
     rows.sort(key=lambda r: (not r['passed_cuts'], r['how_sure'] != 'none', -r['z']))
-    with open(ROOT / 'KNOWN.csv', 'w') as fh:
-        w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+    for name_, good_ in (('KNOWN.csv', 1), ('KNOWN-CUT.csv', 0)):
+        with open(ROOT / name_, 'w') as fh:
+            w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader()
+            for r in rows:
+                if r['passed_cuts'] == good_: w.writerow(r if good_ else dict(r, note=r['note'][:120], basis=r['basis'][:80]))
     write_diff(diffs, heads)
     n = {s: sum(r['how_sure'] == s and r['passed_cuts'] == 1 for r in rows) for s in ('match', 'weak', 'none')}
     print('ROUND', now(), 'fields', len(peaks), 'peaks', len(rows), 'new', new, 'passed-cuts', n, 'errors', len(errors), 'heads', heads)

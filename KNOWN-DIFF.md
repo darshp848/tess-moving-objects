@@ -32,7 +32,9 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 - 2026-12-24 13:04 UTC | s0007_1_4 slow (335.8, 1813.4) z 11.34: desk MATCH TESS TNO-8 (Han 2026) ( px); worker's files: 2016 CG438 [tool-d WEAK], 2025 XA26 [tool-d WEAK], 2026 EN123 [tool-d WEAK], 2015 BL641 [tool-d WEAK].
 - 2026-12-24 12:59 UTC | s0002_1_3 fast (1826.3, 156.5) z 11.63: desk says weak P/2012 B1 (PANSTARRS) (3.5 px, NEAR: max 4.6 px over sector); worker's files name P/2012 B1 (PANSTARRS) [search.known], P/2012 B1 (PANSTARRS) [tool-d NEAR].
 
-## Lists searched, with their dates (all fetched 24 December 2026)
+## Lists searched (code L1 in the `lists` column), with their dates, all fetched 24 December 2026
+
+`KNOWN.csv` holds the forward peaks with z >= 7 that passed the workers' cuts. `KNOWN-CUT.csv` holds those the cuts rejected (mostly star and asteroid residue), with shortened notes.
 
 | List | Date or version | What is compared |
 |---|---|---|

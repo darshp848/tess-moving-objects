@@ -1,4 +1,6 @@
-## Lists searched, with their dates (all fetched 24 December 2026)
+## Lists searched (code L1 in the `lists` column), with their dates, all fetched 24 December 2026
+
+`KNOWN.csv` holds the forward peaks with z >= 7 that passed the workers' cuts. `KNOWN-CUT.csv` holds those the cuts rejected (mostly star and asteroid residue), with shortened notes.
 
 | List | Date or version | What is compared |
 |---|---|---|
