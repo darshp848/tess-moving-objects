@@ -82,14 +82,18 @@ def key_btjd(key):
         + (H + (M + S / 60) / 60) / 24 + 69.184 / 86400
 
 
+LAST = 111
+
+
 def sector_days():
-    """{sector: [day prefixes]} for Sectors 1-55."""
-    f = CACHE / 'sector_days.json'
-    if not f.exists():
+    """{sector: [day prefixes]} for Sectors 1 to LAST that are in the bucket."""
+    f = CACHE / 'sector_days.json'; r = json.loads(f.read_text()) if f.exists() else {}
+    todo = [s for s in range(1, LAST + 1) if str(s) not in r]
+    if todo:
         def one(s): return [d for y in ls(f'tess/public/ffi/s{s:04}/', '/') for d in ls(y, '/')]
-        with ThreadPoolExecutor(8) as p: r = dict(zip(range(1, 56), p.map(one, range(1, 56))))
-        CACHE.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(r))
-    return {int(k): v for k, v in json.loads(f.read_text()).items()}
+        with ThreadPoolExecutor(8) as p: r.update(zip(map(str, todo), p.map(one, todo)))
+        CACHE.mkdir(parents=True, exist_ok=True); t = f.with_suffix(f'.tmp{os.getpid()}'); t.write_text(json.dumps(r)); t.rename(f)
+    return {int(k): v for k, v in r.items() if v}
 
 
 def day_btjd(prefix):
@@ -130,7 +134,7 @@ def field(sector, cam, ccd):
     k, h = best
     keep = 'NAXIS|CTYPE|CUNIT|CRVAL|CRPIX|CD\\d_|PC\\d_|CDELT|A_|B_|AP_|BP_|A_ORDER|WCSAXES|RADESYS|EQUINOX|DQUALITY|TSTART|TSTOP'
     H = {c: h[c] for c in h if re.match(keep, c) and h[c] is not None}
-    exp = 0.0208 if sector <= 26 else 0.0069
+    exp = 0.0208 if sector <= 26 else 0.0069 if sector <= 55 else 0.0023
     o = dict(key=k, t0=key_btjd(a), t1=key_btjd(b) + exp, header=H)
     f.write_text(json.dumps(o)); return o
 
@@ -345,7 +349,7 @@ def states(sector, log=print):
     f = CACHE / f'state_s{sector:04}.npy'
     if f.exists(): return np.load(f, mmap_mode='r')
     T = mids(); first = (sector - 1) // 13 * 13 + 1
-    secs = [s for s in range(first, min(first + 13, 56))]
+    secs = [s for s in range(first, min(first + 13, LAST + 1)) if s in mids()]
     o = load_orbits(); n = len(o['jd']); t0 = time.time()
     log(f'integrating {n} orbits to sectors {secs[0]}-{secs[-1]}', flush=True)
     out = np.zeros((len(secs), 6, n), 'f4'); jd = o['jd']; tj = np.array([T[s] for s in secs]); C = coef()

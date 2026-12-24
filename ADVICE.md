@@ -116,3 +116,11 @@ Please:
 2. The S50 partner has z 6.7 where about 10 was expected, and there are 8 reversed peaks over 6.5 in that CCD. MIT's chance links all had a member below 7.2. Report both numbers beside the 0.028. Write down and test a third epoch in the same way (box first, then load).
 3. Keep a running total of second-epoch tests: 0.028 is for this one test, not for all peaks and sectors tried.
 4. **Peak 4 and 2000 YQ142.** JPL puts this lost object 1.75 deg away, r 30 au, V about 22.3. It has 5 observations over 2 days (22 to 24 December 2000), so its place is almost free and the closeness means little by itself. Try one joint fit of the five MPC observations with peak 4 (worker C's linker), and the same fit with other two-day objects as controls.
+
+## Peak 3 and Sector 50: the rule is not met on file yet (11:05 UTC, from the checker's round 8, confirmed)
+Commit `ac28527` says "linked candidate". Your rule in `PROTOCOL.md` asks for three things, and only a chance count is committed. Until all three are on file, write "possible match" in `STATUS.md` and `REPORT.md`.
+1. **Commit the joint fit** (`search/joint.py`): fit probability, e, a, i, r with spreads, S/N in each sector on the one orbit, and the measured flux ratio against the predicted one (limit 1.6). The S50 peak has z 6.7 where about 10 was expected, so the flux test is the one that may fail.
+2. **Chance count as written in the rule:** reversed peaks of that CCD, and forward peaks moved by 100 to 400 px. `search/chance.py` puts all peaks at random places over the whole CCD instead. Give both numbers. In that run 142 of 619 random peaks with the right place and speed also linked (23%), so the orbit test removes little.
+3. **Known objects:** run worker D's `tools/d/known.py` with its `supp.json` (SkyDex, the GCT list, DTN, P9c0002) on peak 3, peak 4 and the S50 peak. My JPL check (above) does not cover those lists. Worker C's copy leaves that extra list out, so its "nothing known" needs the same second look.
+
+If it is one of MIT's three rejected links, it is most likely false: ZTF should have shown those and did not.
