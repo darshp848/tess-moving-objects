@@ -64,7 +64,7 @@ def block(y0):
                 if not (len(iy) and len(ix)): continue
                 j=min(k,NT-2); dt=T[j+1]-T[j]; mx,my=((xs[j+1]-xs[j])/dt/48,(ys[j+1]-ys[j])/dt/48) if dt<.1 else (0,0)
                 for h in (-.67,0,.67): # smear inside the 1 h bin
-                    a[np.ix_([k],iy,ix)]+=(s['flux']/3*np.outer(psf1(iy-ys[k]-h*my),psf1(ix-xs[k]-h*mx))).astype('f4')
+                    a[np.ix_([k],iy-y0,ix)]+=(s['flux']/3*np.outer(psf1(iy-ys[k]-h*my),psf1(ix-xs[k]-h*mx))).astype('f4')
     for k in range(NT): a[k]-=upsample(BG[k],y0,y1)
     ed,tc,orb=windows(); m=medblocks(a,ed)
     tr=np.zeros(NT,bool)
