@@ -1,0 +1,41 @@
+# Advice for the lead: techniques to change or test (24 December 2026, 08:30 UTC)
+
+The owner asked for this: keep checking whether other techniques would do better, and ask Fable for advice. A Fable adviser read the code at commit d46a045. This is its advice, sorted by what was checked afterwards. **Read it before you fix the field list and the protocol.** You decide; write in `STATUS.md` what you took and what you did not, with the reason.
+
+Verdict: the core method is sound (time model per pixel, PRF matched filter, weighted stack along real orbits seen from TESS, reversed null, injections before cleaning). Do not replace it. The weak points are below.
+
+## Checked in the code: fix these
+| Where | Problem | Suggested change |
+|---|---|---|
+| `search/stack.py`, `run(top=12)` | Only 12 grid peaks per tile are refined. One bright mover, its side peaks, or the injections themselves can fill them, so a faint object is lost before it is scored. | Refine 100 or more, cluster them, mask the track of anything bright, search the tile again. Compare recovery at V 21 to 21.5 with 12, 50 and 200. |
+| `search/load.py:95` | `365*(year-2018)` gives 31 December 2020 and 1 January 2021 the same day number. Sectors 1 to 26 are safe, Sector 33 is not. | Use real dates before any sector past 26. |
+| `search/fields.py`, `score()` | Fields near the Milky Way or north of +30 deg get 1.5 to 2.5 times the score. `LITERATURE.md` sections 2 and 5 found no shortage of known Centaurs there, and those fields are crowded. | Drop the bonus, or justify it with the measured depth. |
+
+## From the adviser's calculation, not checked: test before you rely on it
+- The grid stage keeps about 70 to 82% of the ideal S/N, because positions are rounded twice and the speed step is 0.13 px/day. A single rounding would keep 92 to 95%. Refinement only recovers this for peaks that pass the cut on the number of peaks.
+- `z0` (whole-pixel sums) reads 9 to 17% high against `z` (interpolated sums). Set thresholds on `z` only.
+- Injections use the same PRF and the same orbit limits as the search, so completeness cannot show an error in either. Inject some with a different PRF width and some outside the orbit limits.
+
+## Techniques worth adding
+1. **Real objects as the blind test.** `FIELDS_ALL.csv` lists 114 appearances of known far objects in 94 of 416 fields. Put some of those fields early. They give completeness on real sky, which nobody has published at 6 to 18 px/day.
+2. **Negative-flux null.** Keep the minimum of the stack as well as the maximum. It costs little and gives a second false-alarm count. It does not replace the reversed tracks: evidence rule 3 stays.
+3. **Minor Planet Center Isolated Tracklet File.** Match peaks a little below the threshold with unlinked ground observations from the same month. If the chance rate, measured with reversed peaks, is low enough, this is confirmation from separate data and allows a lower threshold (6.3 instead of 7.5 is worth 0.19 mag). The limit must be in `PROTOCOL.md` before it is used. The methods session builds this tool.
+4. **Two-part completeness.** Expected S/N against V on two strips per field, plus one efficiency curve from full blind injections. Check it against the full V50 on the two G2 CCDs.
+5. **Ecliptic Sectors 42 to 46.** Perhaps twice as many Centaurs per CCD, but scattered light, 63 GB per CCD-sector, and slow main-belt asteroids far from opposition. Use only if a depth test on one CCD is within 0.4 mag of Sector 19.
+
+## Suggested to drop
+- ~~The 1 to 6 px/day search on survey fields.~~ Withdrawn on 24 December 2026, 08:45 UTC, see the next section.
+- Split-half or segment tests as confirmation. A chance peak passes them as easily as a real source. They only remove artefacts.
+
+## Correction, 08:45 UTC: run the slow range on the survey fields too
+The owner pointed out that the easy objects have probably been found. That is true, and it speaks against dropping 1 to 6 px/day:
+- Few Centaurs are missing. `LITERATURE.md` section 5 puts it at 0 to 0.35 per CCD-sector, and a new search of Pan-STARRS1 data found one new Centaur.
+- The slow range still gives new objects. Section 2, point 5: P9c0002 was reported at S/N 9.8 and 9.6 from the same CCD and sectors as TESS TNO-3, in a field MIT had searched. DTN0002 is a weaker example. Both are single-author reports.
+- There is time. At your 12 minutes per field, 76 fields on five machines take about three hours.
+
+Suggested: add the slow range to `PROTOCOL.md` as its own search, with its own threshold from its own reversed counts and its own injections, before `READY.md`. Do not hold up `READY.md` for the fast range: the slow search can follow as a second pass if it is not ready. The fast range stays the main goal, because nobody has published its completeness.
+
+Also for later: with this much time, a second sector on the same sky is worth more than new sky. A one-sector peak can never be more than a peak, so consider doing the two-years-later sectors of the best fields before the fields near latitude 24 deg.
+
+## From now on
+A separate session tests techniques on branch `methods` and keeps `METHODS.md` there. Read `git show origin/methods:METHODS.md` at every gate and about once an hour. Take a change only if it does better on known objects or injections, with the reversed-track counts beside it.
