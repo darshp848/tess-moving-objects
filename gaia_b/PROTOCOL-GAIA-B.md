@@ -30,3 +30,11 @@ If a box gives more than 400,000 pairs, only detections brighter than the G limi
 A link that matches no known object is reported to A by number only, with its counts, until A's rules have been applied to it.
 
 **24 December 2026, 12:45 UTC.** R2 and R3 are run with pair-and-pair seeds only: the pair-and-single seeds need more than 30 minutes per field here and the survey share needs the processor. In R1 they added nothing to the accepted links. R2 is cut at G 19.3 (265,026 pairs); at 19.5 it has 1.3 million. R1 and R3 go to G 21. R1 has been named already (23 accepted, 23 known); R2 and R3 have not.
+
+**24 December 2026, 16:10 UTC. Extra boxes with my own linker, before any of them was looked at.**
+Why: the two linkers miss different known objects, so a second search adds something where ground surveys saw least (session C: RA 13h to 20h, south).
+Input: A's reduced files, folders 580 to 1530. Pair-and-pair seeds, version 2. Ecliptic boxes, in this order (longitude; latitude):
+S1 260 to 280; -22 to -10. S2 240 to 260; -22 to -10. S3 280 to 300; -22 to -10. S4 220 to 240; -22 to -10. N1 240 to 260; +2 to +14. N2 260 to 280; +4 to +16. N3 220 to 240; +2 to +14. S5 200 to 220; -22 to -10.
+G limit: the faintest of 21, 20.6, 20.3, 20, 19.5, 19 that gives at most 250,000 pairs. Stop starting boxes at 17:20 UTC.
+Rule for a link to count: 5 visits, 8 detections, chi2 per degree of freedom below 1.8, bound, 5.5 to 30 au. The 4-visit rule is used only to count known objects.
+A link that counts and matches no JPL body or moon is checked by Gaia's tag, then handed to A by transit ids.
