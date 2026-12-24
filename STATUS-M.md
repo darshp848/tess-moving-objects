@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 15:15 UTC, 24 December 2026. Running: S13 1-2.
+Updated 15:27 UTC, 24 December 2026. Last field: s0013_1_2, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -24,7 +24,7 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | Field | x, y | z | What |
 |---|---|---|---|
 | S9 1-2 fast | 544.8, 1746.2 | 7.9 | Unmatched, point-like (0.94), all segments positive, 18.5 px/day, V about 22.8. z below 8.5 at this speed, and (880) Herba (V 17) crosses the path for half a day: weak. RA 168.1690 Dec -16.7418 at BTJD 1556.042, -332.2 and +146.2 arcsec/day. One sector: a peak |
-| S9 1-2 fast | 1601.7, 1569.4 | 7.7 | Smeared along the columns' direction of motion, dark on both sides, odd bins 6.6 and even bins 2.8: star residue, drop |
+| S9 1-2 fast | 1601.7, 1569.4 | 7.7 | Smeared along the direction of motion, dark on both sides, odd bins 6.6 and even bins 2.8: star residue, drop |
 | **S18 1-2 fast** | 170.5, 2029.1 | 9.6 | **Unmatched**, point-like (0.82), seen in both orbits, odd and even bins alike. 7.8 px/day, 17.9 au in the single-sector fit, V about 22.5. RA 42.4587 Dec 35.5897 at BTJD 1802.854, -149.3 and -54.5 arcsec/day. A faint star lies on the path near x 190 and leaves a dark spot in part 2. No comet within 2 deg, no body beyond 3.5 au within 12 arcmin, crossing asteroids 0.1 of z. In reach of ZTF and Pan-STARRS1. One sector: a peak, for P and G |
 | S18 1-2 fast | 477.9, 1287.9 | 8.7 | Unmatched, point-like (0.95), 18.5 px/day, V about 22.4. An asteroid trail in part 5 gives about 1 of z; the rest grows steadily. RA 38.4901 Dec 39.0643 at BTJD 1802.854, -376.3 and -52.6 arcsec/day. One sector: a peak, weaker than its z says |
 | **S1 1-1 fast** | 1338.5, 470.8 | 9.0 | **Unmatched, clean**: point-like (0.84), steady growth over the whole sector, no catalogued asteroid on the path. 7.3 px/day, 18.7 au in the single-sector fit, V about 22.8. RA 323.2101 Dec -43.5391 at BTJD 1339.250, -159.3 and -43.6 arcsec/day. No known body beyond 3.5 au within 12 arcmin, no comet within 2 deg. One sector: a peak, for P and G |
@@ -79,9 +79,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0018_1_2 | 1 to 6 | 5:4 | 1:1 | 0:0 | 0:0 | 17 30 36 |  | 2 |
 | s0009_1_2 | 6 to 18 | 66:45 | 9:5 | 2:0 | 0:0 | 36 42 45 |  | 9 |
 | s0009_1_2 | 1 to 6 | 9:4 | 3:1 | 2:0 | 1:0 | 23 36 43 |  | 2 |
+| s0013_1_2 | 6 to 18 | 34:25 | 6:6 | 2:0 | 1:0 | 27 32 34 |  | 10 |
+| s0013_1_2 | 1 to 6 | 3:3 | 2:1 | 2:0 | 1:0 | 13 23 29 |  | 2 |
 
-Total 6 to 18 px/day, 10 fields: 551:346 at 6.5, 84:34 at 7, 30:3 at 7.5, 22:0 at 8.
-Total 1 to 6 px/day, 10 fields: 72:44 at 6.5, 33:9 at 7, 21:0 at 7.5, 18:0 at 8.
+Total 6 to 18 px/day, 11 fields: 585:371 at 6.5, 90:40 at 7, 32:3 at 7.5, 23:0 at 8.
+Total 1 to 6 px/day, 11 fields: 75:47 at 6.5, 35:10 at 7, 23:0 at 7.5, 19:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -142,3 +144,7 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0009_1_2 | 6 to 18 | fwd | 544.8, 1746.2 | 1556.042 | -18.52, 0.08 | 4.8 | 7.9 | 22.8 | 0.94 | 8/8 |  |
 | s0009_1_2 | 1 to 6 | fwd | 93.3, 503.6 | 1556.046 | -3.49, 0.01 | 42.4 | 15.9 | 22.0 | 0.75 | 7/7 | (673087) 2015 AJ281 |
 | s0009_1_2 | 1 to 6 | fwd | 1753.5, 2022.7 | 1556.046 | -3.45, -0.04 | 40.9 | 7.8 | 22.8 | 0.88 | 7/8 | 2014 FX71 |
+| s0013_1_2 | 6 to 18 | fwd | 147.1, 1118.5 | 1668.151 | -9.93, -0.69 | 12.0 | 13.2 | 21.9 | 0.93 | 7/7 | (328884) 2010 LJ109 |
+| s0013_1_2 | 6 to 18 | fwd | 978.1, 1541.5 | 1668.151 | -7.86, 0.20 | 13.4 | 7.6 | 22.6 | 0.84 | 6/7 |  |
+| s0013_1_2 | 1 to 6 | fwd | 73.4, 1988.4 | 1668.179 | -3.84, 0.28 | 32.1 | 11.7 | 22.0 | 0.84 | 7/7 |  |
+| s0013_1_2 | 1 to 6 | fwd | 362.8, 2043.3 | 1668.179 | -5.40, 0.23 | 26.8 | 7.8 | 21.8 | 0.72 | 6/6 |  |
