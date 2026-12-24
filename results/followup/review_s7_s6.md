@@ -71,7 +71,7 @@ At this time I had my orbit fits of both objects (sections 1a, 3a) and no pixel 
 
 Times are the clock of this machine. Code, logs and pictures: `/home/user/review7/` (`orb.py` orbit, `fitgen.py`, `p*_fit.py`, `tess.py`, `explist.py`, `cover.py`, `meas.py`, `pair.py`, `ztf.py`, `known.py`, `known_old.py`, `sbid.py`; `p2_cutouts.png`, `p1_cutouts.png`, `pairs.png`, `p1_2017_others.png`).
 
-Two departures from the rules above, both made without knowing the outcome at the target: (1) the first run of `meas.py` also asked for the shape clause at the shifted places; the rule says R1 + R2 only, so I ran it again as written and give those numbers. (2) My shape measure (second moments) is poor below S/N 9; it fails several faint sources that look like points in the picture. I did not change the rule. Such exposures do not count.
+Two departures from the rules above, both made without knowing the outcome at the target: (1) the first run of `meas.py` also asked for the shape clause at the shifted places; the rule says R1 + R2 only, so I ran it again as written and give those numbers. (2) My shape measure (second moments) is poor below S/N 9; it fails several faint sources that look like points in the picture. I did not change the rule. Such exposures do not count. (3) ZTF: the rule names objects 1 and 3; I used it for object 2 as well, as announced in its block. For time, object 3 got one unused season and object 1 one unused season of at most 110 images, chosen by listed depth before any stack was made. The control map has 30,720 shifted places, not 300. (4) A slip in my code put the day-before and day-after places a few pixels off in the first ZTF run; corrected and run again. (5) Leave-one-night-out places are given as misses in the orbit sections, not as separate predicted tables.
 
 ## Object 2: S7 1-4 slow (784, 1742), A5 (written 15:42 UTC)
 
@@ -129,14 +129,15 @@ Two departures from the rules above, both made without knowing the outcome at th
 
 | Images | Number | S/N at the exact place | Highest shifted place | Sky place one day before / after |
 |---|---|---|---|---|
-| all | 284 | **17.8**, and the highest pixel within 5 arcsec is the exact place | 5.1 | 1.9 / 0.7 |
-| season 2021-22 | 63 | 7.6 | 4.2 | 2.2 / 0.3 |
-| 2022-23 | 46 | 7.4 | 4.3 | 0.3 / -1.2 |
-| 2023-24 | 46 | 9.5 | 4.3 | 1.4 / 0.3 |
-| 2024-25 | 95 | 8.9 | 4.4 | 0.8 / 2.1 |
-| 2025-26 | 34 | 6.1 | 5.0 | -0.6 / -0.4 |
+| all | 284 | **17.8**, and the highest pixel within 5 arcsec is the exact place | 5.1 | 1.1 / 0.2 |
+| season 2021-22 | 63 | 7.6 | 4.2 | 1.2 / 0.2 |
+| 2022-23 | 46 | 7.4 | 4.3 | 0.1 / -1.0 |
+| 2023-24 | 46 | 9.5 | 4.3 | 0.5 / 0.7 |
+| 2024-25 | 95 | 8.9 | 4.4 | 0.5 / 0.3 |
+| 2025-26 | 34 | 6.1 | 5.0 | 0.0 / 0.1 |
 
-  This passes my ZTF rule in the whole and in four of five seasons (2025-26 has 6.1 where 7 is asked). 83% of the images are positive at the place, the best single image has S/N 4.1. r 22.30 (S/N 15), g 22.78 (S/N 10), zero points as listed, no colour terms; E has r 22.13, g 22.67. Nothing stays at the sky place of the day before or after, so it is not a fixed source. **This is the cleanest test in the record: images taken up to 3.6 years after the last position in the fit, on a third data set, with no freedom.**
+  (The day-before and day-after columns were first measured a few pixels off through a slip in my code; the values here are from the corrected run. The S/N columns did not change.)
+  This passes my ZTF rule in the whole and in four of five seasons (2025-26 has 6.1 where 7 is asked). 83% of the images are positive at the place, the best single image has S/N 4.1. r 22.30 (S/N 15), g 22.78 (S/N 10), zero points as listed, no colour terms; E has r 22.13, g 22.67. Nothing stays at the sky place of the day before or after, so it is not a fixed source. **This is the cleanest test in the record: images that no fit and no earlier test used, taken up to about three years after the last position in my fit, with no freedom.**
 
 ### 2c. Rules before results, and number of tries
 - **Session F, DECam rule T8:** in commit `3048a5c` (13:30:12). Result in `348fbf9` (13:58:13). The rule is in git before the result. Provable. One try. The places came from worker E's ZTF orbit, so this was a test of that orbit, not a blind find; F says so.
@@ -150,6 +151,7 @@ Two departures from the rules above, both made without knowing the outcome at th
 - **JPL sb_ident** (geocentre, 0.25 deg half width): 2020-02-03: 4 bodies, nearest 565 arcsec. 2023-01-28: 3 bodies, nearest 426 arcsec. 2016-03-03: no answer in several tries.
 - **MPC isolated tracklets, file fetched at 15:31 UTC today** (7.56 million observations since 2010): none within 90 arcsec of the path.
 - **SkyDex lists** (clone of 10:11 UTC today): GCT list (509), isolated-tracklet links (186), Giorgi table (2,230), `supp.json` (30,731 orbits): none with matching i, a, e and node. Nearest in i and a have nodes 50 to 170 deg away.
+- Giorgi's 2,194 places at their epochs: nearest 11.7 deg from my orbit.
 - Not checked: SkyBoT (by instruction), MPEC texts, embargoed lists, lists without orbits, Han's unpublished field list.
 
 ### 2e. Verdict, what stays unchecked, sentences to correct
@@ -189,4 +191,119 @@ DECam CCDs from the Data Lab (the viewer has none). Places from my fit, so a sec
 - Both sources are plain point sources in the picture (`pairs.png`), 180 arcsec apart, each absent in the other night. The mask carries flag 7 at both, as worker D found.
 - The second night fails my chance clause: lone one-night peaks of S/N 5 or more are common in this deep image of a crowded field (4% of random places). My clause did not ask for the brightness of the target (S/N 19) or for the pair. Their rule did (pair on one orbit, 0 of 400 with the shape test, 7 of 400 without). I report the fail as written and do not think it is a real doubt.
 - My S/N values are about half of theirs (24 and 19 against 47 and 44). My noise is the robust scatter of the filtered image, which is high in a crowded field. Magnitudes agree (21.97 and 21.86 against 21.91 and 21.88). My aperture values differ by 0.27 mag between the nights against 0.11 from the matched filter; the source is trailed by 0.9 arcsec, so I do not trust the aperture value.
-- **Nights measured in images by anyone here: two. The third night is another survey's tracklet.** I could not add a third.
+- **ZTF images their fit did not use, on their published state vector, nothing refitted.** Season September 2021 to June 2022 (their images end in April 2021; I took one season to save time). IRSA lists 86 images, 69 with depth 19.5 or more, 66 cutouts came, 54 used on 21 nights. **S/N 8.3 at the exact place; the highest pixel within 5 arcsec is the exact place; highest of 30,720 shifted places 4.5.** Sky place of the day before and after: 1.5 and 0.8. 88% of the images positive, best single image 2.8. r 22.26 (S/N 8.3, 31 images); g and i too few. This passes my ZTF rule. Their orbit predicts images taken a year after its last ZTF image.
+- **Nights measured in images by anyone here: two. The third night is another survey's tracklet.** ZTF shows it only in sums. I could not add a third night.
+
+### 3c. Rules before results, and number of tries
+From `git log` of the record on `survey-d` (rule and result headings in each commit):
+- **DECam rule 3** (typed 12:38, changed 12:42): first commit `ab4ef58` (12:56:00), which already holds the first result, "nothing at the target". Not provable. That result was wrong (mask). The two flagged patches were seen before the corrected run (13:12), which then failed its own chance limit (7 of 400). It passed at 13:15 after the shape test was put into the code. So: **three runs, one rule, the pass came after a look**. `OBJECTS.md` says this; the status line of the record does not.
+- **ZTF rule 2, blind test B:** rule in `f121956` (12:30:46), result reported 14:11 (`e3eb952`). Provable. The primary window was switched to +-45 days at 12:42, as the rule allowed, before the target was looked at (typed only).
+- **ZTF rule 4, test A:** rule and result in one commit (`da4f2f2`, 13:30:01). Typed only.
+- **ZTF rule 5, tests C, D, E:** rule in `da4f2f2` (13:30:01); results in `6920c61` (13:52) and `5289a0b` (14:10). Provable. These are sums of 40 to 160 images, not nights.
+- **Tracklet rule 7:** in `61d61dc` (13:53:22), result in `5289a0b` (14:10:58). The same paragraph says the tracklet was already known to lie 9 arcsec from the nearest of 300 orbits. So the rule was written after a first look at the match.
+- **S33 1-3:** the place is in `3f498d8` (14:24:02) and the result in `3b31df7` 37 seconds later, but the peak list itself was pushed at 14:10:58 (`5289a0b`). Git cannot show that the list was not read first. This does not matter: the list came from a blind run, and my ground-only orbit lands on the peak.
+- Tries in all: ZTF first look (nothing), S33 1-4 (no match, wrong CCD), DECam three runs, ZTF tests A, B, C, D, E (all pass), tracklet, S33 1-3. Two known-object controls were started and dropped.
+- By the letter of `FOLLOWUP.md` ("two nights that passed a rule written before looking"): the two DECam nights passed a rule that was written first by its own text, not by git, and on the third run. The tracklet night is not ours. The provable passes are ZTF sums. So the status needs the caveat in the verdict line.
+
+### 3d. Already published?
+- **Measured by others: yes.** MPC isolated tracklet C1M76NP (V00, 2025-12-19, four positions, G 22.0 to 22.1) lies 0.1 to 0.2 arcsec from my orbit. It is the only isolated tracklet within 90 arcsec of the path since 2010 (7.56 million observations). **It is still in the file fetched at 15:31 UTC today**, so the MPC had not linked it by then. The name does not occur in the SkyDex clone of 10:11 UTC (15,046 text files, and the 186 isolated-tracklet links).
+- **Han et al. 2026, their frame** (barycentric, JD 2460000.5): a 20.375, e 0.3507, i 18.939, q 13.229, r 13.23. Nothing like it: their search covers 1 to 6 px/day, this object moves at 9.5. Candidate-1 has i 18.6 but r 34.6 au. Candidate-6 (S6 1-3 and S45 2-4, r 52.1 au, i 12.1) shares a sector and a later CCD with this object and is a different body.
+- **MPC orbit file of 15:02 UTC today:** no orbit with i within 1 deg, a within 8%, e within 0.08 and node within 8 deg. My orbit at the last-observation date of each of 9,816 distant orbits: nearest 1.5 deg (2021 DK18). Short-arc objects of 2026: nearest 6.1 deg. 71,721 short-arc orbits with a below 5.5 au last seen in 2025 or 2026 (in case a short arc was given a small orbit): nearest 0.81 deg. Nothing to refit.
+- **JPL sb_ident:** 2019-01-11: 10 bodies, nearest 193 arcsec (2022 RW100). 2021-01-05: 12 bodies, nearest 188 arcsec. 2025-12-19: 20 bodies, nearest 169 arcsec. No match.
+- **GCT (509), SkyDex links (186), Giorgi (2,230), `supp.json` (30,731):** none with i within 1.5 deg and a within 12%. GCT0392 (a 19.83, e 0.327, i 20.75, node 45) and GCT0583 are different orbits.
+- Giorgi's 2,194 places at their epochs: nearest 11.6 deg.
+- Not checked: SkyBoT, MPEC texts, embargoed lists, the MPC's own unpublished links. I did not ask the MPC whether C1M76NP has a pending identification; that is the owner's decision.
+
+### 3e. Verdict, what stays unchecked, sentences to correct
+- The object exists and the orbit is right: two DECam nights with bright point sources that move as predicted, a tracklet of another telescope seven years later within 0.2 arcsec, blind TESS peaks in two sectors within 0.2 px of a ground-only orbit, and ZTF sums in four seasons, one of them tested here on unused images.
+- **Wording.** "Confirmed from the ground" needs two nights that passed a rule written before looking. The two DECam nights are the only nights measured here. Their rule is not in git before its first result, the first result was a false "nothing", the patches were seen before the corrected run, and the pass came on the third run. I would keep the status and add in the same line: "DECam rule typed before the look but not committed before it; passed on the third run, after the mask was corrected". If the owner reads the rule strictly, the honest status is "linked candidate (two TESS sectors, blind) with ground support", which is still a strong one.
+- Unchecked: a third night in single images (Subaru HSC January 2018 and December 2019, DECam December 2019, Pan-STARRS1 were not tried by anyone); ZTF seasons after June 2022; Sector 46 1-4 and 45 2-4; whether the Kitt Peak survey has more nights of it that are not in the isolated-tracklet file; a known-object control through the same ZTF steps.
+- Sentences to correct:
+  1. Task text and `OBJECTS.md` "Rule before the look ... S33 1-3 place (`3f498d8` 14:24:02, result 37 seconds later)": add that the peak list was already pushed at 14:10:58 (`5289a0b`). The claim "written before the list was read below 7.5" rests on the worker's word.
+  2. Record, status line: "Three ZTF sets and the tracklet were predicted before they were used": for the tracklet, add that it had been seen 9 arcsec from the orbits before rule 7 was written.
+  3. Record: "DECam ... S/N 47 and 44": my noise gives 24 and 19. Say how the noise was measured.
+  4. `OBJECTS.md` "Orbit ... formal errors, too small": keep. The six ground positions alone give a to 0.03 au.
+  5. `OBJECTS.md` "Nights alone: 3": say "2 measured here, 1 by another survey".
+  6. "Others have it? YES" is right and should stay prominent: any report must name C1M76NP, and the MPC files must be read again on that day.
+
+## Object 1: S7 1-3 slow (1666, 1977), A4 (written 15:49 UTC)
+
+**Verdict: "confirmed from the ground" stands on three nights of autumn 2018. The magnitude jump of January 2019 is real in my measurement at about 3 sigma, has no dull cause that I can find, and stays unexplained. Not found in any list.**
+
+### 1a. Orbit
+- My fit to their eleven positions (nine nights, 2015 to 2024), no TESS, no ZTF: chi2 8.0 for 22 numbers and 6 parameters; the same value as theirs. Largest residual 0.36 arcsec (13 November 2017, g).
+- Heliocentric, JD 2458503.67: a 41.601 +- 0.003, e 0.1276, i 18.473, node 237.467, peri 181.43, q 36.291, r 38.797. Same as theirs.
+- Leave one night out (predicted minus observed, arcsec; 1 sigma region): 2015-01-10 +0.10, +0.04 (0.14 x 0.09); 2015-03-08 -0.16, -0.06 (0.20 x 0.10); 2017-11-13 +0.09, +0.16 and +0.40, -0.04 (0.06 x 0.05); 2018-10-17 -0.06, -0.09 and +0.13, +0.06; 2018-11-03 -0.17, +0.03; 2018-11-04 -0.07, -0.18; 2019-01-27 +0.05, 0.00; 2019-01-28 +0.03, +0.07; 2024-01-30 +2.47, -1.00 (1.75 x 0.15). Their "0.02 to 0.4, 2024: 2.7" is right. The 2024 miss lies mostly along the long axis of the region by their account (0.30 of the 95% radius); I did not project it myself.
+- **Without the two January 2019 nights:** chi2 7.2 for 18 numbers, same elements (a 41.603). The two January places lie 0.12 and 0.11 arcsec from that orbit. So both January sources are on the orbit, whatever their brightness.
+- **TESS S7 1-3 from the ground-only orbit:** (1666.05, 1977.16); blind peak (1665.99, 1976.85); difference +0.06, +0.31 px. Track ends agree to 0.4 px. Agrees.
+- No second sector. My orbit puts it at (208.5, 2041.7) in S34 1-4, 6 px from the top edge (theirs 208.3, 2041.6), and at (347.5, 1837.4) in S61 1-4 (theirs 347.4, 1837.4). S61 1-4 is on no branch that I found. **That is the open test that would cost least.**
+
+### 1b. Pixels
+Viewer images (ten exposures, all on nights of their table), my rule; then the January 2019 pair from the Data Lab.
+
+| Exposure | S/N at place | Off (arcsec) | Other nights, highest (images) | Shifted 50 | Width | By my rule |
+|---|---|---|---|---|---|---|
+| 2015-01-10 z, 66 s | 5.8 | 0.17 | 1.9 (5) | 1 | 0.46 | no: R4; 18 px from a CCD edge |
+| 2017-11-13 r, 46 s | 7.9 | 0.12 | 8.0 (7) | 0 | 1.28 | no: R2 |
+| 2017-11-13 g, 126 s | 4.7 | 0.16 | 8.0 (7) | 0 | 1.47 | no: R1, R2 |
+| 2017-11-13 g, 125 s | 5.8 | 0.36 | 8.7 (7) | 0 | 1.15 | no: R2 |
+| **2018-10-17 g, 200 s** | 6.4 | 0.21 | 3.3 (8) | 0 | 1.03 | **passes** |
+| **2018-10-17 z, 162 s** | 8.6 | 0.26 | 1.9 (8) | 0 | 1.27 | **passes** |
+| **2018-11-03 z, 141 s** | 14.0 | 0.22 | 2.2 (12) | 0 | 0.92 | **passes** |
+| **2018-11-04 r, 71 s** | 14.1 | 0.23 | 1.6 (12) | 0 | 0.89 | **passes** |
+| 2024-01-30 z, 94 s | 4.7 | 0.10 | 2.1 (8) | 5 | not measurable | no: R1, R3 |
+| 2024-01-30 z, 95 s | 4.1 | 0.04 | 2.1 (8) | 0 | 0.94 | no: R1 |
+
+- **Three nights pass my rule from the viewer pixels: 17 October, 3 November and 4 November 2018.** These are the three nights of their rule 3, which they took from a catalogue. So the pixels back the catalogue. With 28 January 2019 from the pair below, four nights pass.
+- 2017-11-13: a faint point is at the place in r. The other-night values of 5 to 9 come from four z images in which the place lies in the halo and bleed trail of a bright star (`p1_2017_others.png`); no point source is there. Their record calls this a CCD edge; in the images I loaded it is a bright star. Either way my rule, written before the look, fails this night, as their first rule did. It should not be counted.
+- 2015-01-10: the DR11 layer of the viewer has five images of other nights at this place (their record says one exposure only, which is true of DR10). Highest S/N there 1.9. So the fixed-source test that they could not do passes. The source itself is faint and 18 px from a CCD edge.
+- 2024-01-30: S/N 4.7 and 4.1 in the two exposures (theirs 4.2 and 4.1, sum 5.8). Neither reaches 5 alone. It is seen only in the sum.
+- **January 2019 pair.** Places from my orbit without these nights.
+
+| Night | S/N at the exact place | Off (arcsec) | Other night, same sky place | Width | Mask, edge, neighbour | i, aperture | i, matched filter | Depth (5 sigma) |
+|---|---|---|---|---|---|---|---|---|
+| 27 Jan, 120 s, seeing 1.6 arcsec | 4.6 | 0.13 | -0.8 | 0.97 | clean; 718 px from the edge; nothing above 2.8 within 3 arcsec | 22.53 +- 0.25 | 22.63 | 22.57 |
+| 28 Jan, 114 s, seeing 1.3 arcsec | 11.3 | 0.00 | -0.2 | 0.96 | clean; 507 px; nothing above 3.5 | 21.82 +- 0.11 | 21.96 | 22.85 |
+
+  - **Jump, tied to 92 stars measured in both images with the same aperture rule: 0.86 +- 0.27 mag, 3.2 sigma.** By my rule (over 3 sigma and over 0.5 mag) it is real, narrowly.
+  - The same 92 stars give equal counts in both nights (difference 0.001 mag, scatter 0.015), while the two header zero points differ by 0.152 mag. So magnitudes taken from the headers understate the jump by 0.15. Their "0.87 to 1.04" brackets my value.
+  - The dull causes are out: no masked pixel, no edge, no neighbour, nothing at either sky place in the other night (the 27 January image shows -0.2 sigma at the sky place of 28 January, so a fixed source there is fainter than about i 23.1 at 3 sigma). At that limit a blend could still add up to 0.4 mag, so this pair alone does not fully exclude it; their record says the Legacy catalogue has no source within 3.6 arcsec.
+  - 27 January fails R1 (S/N 4.6). 28 January passes R1, R2, R4 and the shifted places (0 of 50).
+  - What could explain it, not tested by anyone: a rotation light curve of 0.6 mag or more (known for a few elongated or double bodies), or a 3 sigma fluctuation among about a dozen measurements. With r 22.5 and a usual colour, i should be about 22.2: the first night is 0.4 fainter (1.4 sigma) and the second 0.3 brighter (3 sigma). A test exists: the scatter of the 515 single ZTF fluxes about their mean, and the z magnitudes of 17 October and 3 November 2018 against each other. I did not do it.
+
+### 1c. Rules before results, and number of tries
+From `git log` of the record on `survey-d`:
+- **Rule 2 (January pair):** typed 12:39, in `ab4ef58` (12:56:00); result (12:57) in `9d3e337` (13:07:58). Provable. **It failed.**
+- **Rule 3 (autumn 2018, three nights):** typed 13:01, in `9d3e337` (13:07:58); result (13:21) in `da4f2f2` (13:30:01). Provable. Passed, one combination tried, 0 of 300 moved regions. This is what carries the status.
+- **Rule 4** and its first results: one commit (`da4f2f2`). Typed only.
+- **"Other nights" test loosened at 13:39** after seeing that it blocked 17 October 2018 (g) and 13 November 2017. The record says so. With my rule, written without that knowledge, 17 October g passes (other nights 3.3 at most in the DR11 images I used) and 13 November 2017 fails. So the loosening is needed only for 2017, and 2017 should not count.
+- **Rules 6 and 7.1 (March and January 2015):** rules and results share commits (`6920c61`, `61d61dc`). Typed only. March 2015 failed (29 of 188 shifted ellipses).
+- **Rule 7.2 (ZTF, 515 images):** rule in `61d61dc` (13:53:22), result (14:14) in `491af25` (14:23:10). Provable. Passed.
+- **Rule 8 (January 2024):** rule and result in one commit (`5289a0b`, 14:10:58). Typed only.
+- **Time labels were changed afterwards.** In the last commit (`491af25`, 14:23:10) seven headings carry an earlier time than in the commits made at the time: "Start" 12:33 to 12:30; rule 1 12:34 to 12:30; rule 2 change 12:57 to 12:55; rule 4 13:23 to 13:22; other-nights change 13:40 to 13:39; rule 6 13:41 to 13:40; rule 7 13:54 to 13:52; Sector 61 rule 14:10 to 14:08. For rule 7 the first version read "written 13:54" above "Rule 7.1, result (13:53)", in a commit stamped 13:53:22. After the change the rule reads earlier than its result. The shifts are 1 to 4 minutes and touch no provable pass, but typed times in this record cannot be used as evidence of order. Only the commits can.
+- Tries in all: ZTF near the sector (nothing, no power), January pair (fail), autumn 2018 (pass), November 2017 (not counted), ZTF 17 images (borderline, not counted), March 2015 (fail), CFHT 2022 (too shallow), January 2015 (source; fixed-source test weak), January 2024 (pass in the sum), ZTF 515 images (pass). Eleven tests, three clean passes.
+
+### 1d. Already published? Not found
+- **Han et al. 2026, their frame** (barycentric, JD 2460000.5): a 41.754, e 0.1307, i 18.449, q 36.30, r 39.29. No TNO of theirs is near (nearest TNO-9: a 39.22, e 0.239, i 16.70, r 31.2). **Candidate-1 has i 18.6** but r 34.6 au in 2025 to 2026, where this object is at 39.4 au and cannot come inside its perihelion of 36.3. Han gives no a, e or place for the candidates, so distance and tilt are the only test. Not the same on distance.
+- **MPC orbit file of 15:02 UTC today, by elements** (i within 1 deg, a within 8%, e within 0.08, node within 8 deg): six orbits. 2003 UE292 (29-day arc, 2003), 2010 TA192, 2017 ED58 (42 days), 2026 DB72, 2026 GJ25 (40 days), 2003 LE7 (1 day). None has the same perihelion direction and mean anomaly. **By place:** my orbit run to each one's last observation: 2003 UE292 48 deg away, 2003 LE7 134 deg; the others are covered by the run over 9,816 orbits, nearest 1.3 deg ((654190) 2014 YY49). Short-arc objects of 2026: nearest 5.3 deg (2026 EW130). Small-orbit short arcs of 2025 and 2026: nearest 0.89 deg. Nothing to refit. Not 2025 XA26 (5.9 deg away at its last observation).
+- **JPL sb_ident:** 2018-11-03: 7 bodies, nearest 84 arcsec ((581707) 2015 KT88, a numbered asteroid). 2019-01-28: 5 bodies, nearest 360 arcsec. 2024-01-30: 8 bodies, nearest 322 arcsec. No match.
+- **MPC isolated tracklets (15:31 UTC today):** none within 90 arcsec of the path since 2010.
+- **Lists by elements:** this is a common kind of orbit, so loose windows give many names (GCT: over 30 with i within 1.5 deg and a within 12%; `supp.json`: 182). None agrees in a, i, node and perihelion together. Nearest in node: GCT0127 (a 45.79, i 17.96, node 255.0), GCT0422 (a 43.23, i 18.96, node 251.5, peri 59.9), Giorgi NSC0117 = (472271) 2014 UM33 (a 43.04, i 17.37, node 236.6, peri 268.0). Giorgi NSC0015 has i 18.4715 against my 18.4726, but its node is 46 deg away; it is (836927) 2012 VR128 at RA 26. SkyDex links (186): Q020 (node 291.7), no.
+- **Lists by place:** recent MPC orbits with a similar plane, each at its own last observation: 2026 EZ123 33 deg from my object, 2026 BV17 29 deg, 2026 GJ25 38 deg, 2026 DB72 57 deg, 2025 MN394 124 deg, 2017 ED58 15 deg, 2010 TA192 90 deg. Giorgi's 2,194 places at their epochs: nearest 5.4 deg (2012 UE185). No match.
+- Not checked: SkyBoT, MPEC texts, embargoed lists. The GCT list gives no places, so it was compared by elements only.
+ZTFP1
+
+### 1e. Verdict, what stays unchecked, sentences to correct
+- **"Confirmed from the ground" stands.** Three nights (17 October, 3 and 4 November 2018) passed a rule that git holds before the result, and the same three pass my rule from the pixels, as does 28 January 2019. One orbit fits nine nights with chi2 8.0 for 16 degrees of freedom and lands 0.3 px from the blind TESS peak.
+- **The magnitude jump is not explained and is not an artefact that I can find.** 0.86 +- 0.27 mag in a day, 3.2 sigma, tied to stars. Both sources are on the orbit to 0.13 arcsec. It does not put the object in doubt: the orbit holds without both nights. It may mean a large light curve, which would matter for any follow-up exposure time.
+- **Overstated:** "Nights alone: 9". At S/N 5 or more in a single exposure I get six nights (2015-01-10, 2017-11-13, 2018-10-17, 2018-11-03, 2018-11-04, 2019-01-28). 27 January 2019 is 4.6 in my measurement (5.1 in theirs). 30 January 2024 is 4.7 and 4.1, seen only in the sum. I did not measure 8 March 2015 (sum of three). Of the six, 2015 and 2017 fail a clause of my rule.
+- One sector of TESS only. So in TESS terms it is a peak; the weight is all on the ground.
+- Unchecked by me: the March 2015 images; a light-curve test; Sector 61 1-4 (rule written by them, not run); CFHT and Pan-STARRS1; deep catalogues at the 2018 places (the other-night images stand in).
+- Sentences to correct:
+  1. `OBJECTS.md` A4 "Nights alone: 9. 9 DECam nights, 11 positions; 2 of the nights only as the sum": three nights are below S/N 5 in single exposures or seen only in sums (2015-03-08, 2019-01-27 at 4.6 to 5.1, 2024-01-30).
+  2. "Nights that pass a rule by the letter: 4 (... 30 Jan 2024)": the 2024 rule and its result came in one commit, and the pass is the sum of two exposures at 5.8. Provable passes: three nights.
+  3. Record, change of 13:39: "images whose CCD ends there". In the images I loaded the false signal at the 2017 place is the halo and bleed trail of a bright star. The effect is the same; the words should match the images.
+  4. Record, rule 7.1: "this field has only one exposure in the Legacy viewer". The `ls-dr11` layer has five images of other nights there; the fixed-source test passes (1.9 at most).
+  5. Record: the two sets of i magnitudes for January 2019 (21.59 and 22.63 in the log, 21.98 and 22.85 in the table) should be reconciled. Mine: 21.82 and 22.53 (aperture), 21.96 and 22.63 (matched filter). The header zero points of the two nights disagree with the stars by 0.15 mag.
+  6. Record: restore the time labels of the first commits, or say that they were adjusted (1c).
+  7. `OBJECTS.md` "Failures: ... 0.87 to 1.04 mag apart in one day, NOT explained": keep, and add "confirmed by the review at 0.86 +- 0.27; no image defect found".
