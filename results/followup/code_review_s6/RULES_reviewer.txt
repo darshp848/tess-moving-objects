@@ -1,0 +1,35 @@
+Reviewer rules, written 2026-12-24 14:28 UTC, before any orbit of mine exists and before any ZTF list or pixel after April 2021 was seen by me.
+
+Orbit: fitted by my own code to 6 positions only: DECam 11 and 12 Jan 2019 (my own measurement if it agrees with D's within 0.15", else I say so) and the 4 positions of tracklet C1M76NP. No TESS, no ZTF.
+
+P1 (TESS S6 1-4): orbit must pass within 1.0 px of (959.9, 1071.9) at mid-sector. Not blind (the number is known to me).
+P2 (TESS S33 1-3): within 1.0 px of (1412.2, 168.7). Not blind.
+P3 (ZTF, season Sep 2021 to Apr 2022, not used by worker D; if IRSA has fewer than 30 usable images there, season Sep 2022 to Apr 2023 instead, and I say so):
+  - all scimrefdiffimg images from IRSA at the predicted places, infobits < 33554432, seeing < 4", limiting mag > 19.5.
+  - one fixed orbit. Per image: PSF-matched (Gaussian of the header seeing) flux and noise at the predicted place; noise from the robust scatter of the same filter output in the cutout. Stack = inverse-variance sum; an image with |S/N| > 6 anywhere within 3" is dropped (star residue), the same at the target and at control places.
+  - statistic: highest stack S/N over common shifts within 1.5" of the track (0.5" grid).
+  - controls: the same statistic at 200 places shifted by 20" to 90" (fixed seed 7), same images.
+  - PASS: target S/N >= 5 and above every control (p < 1/201), and r magnitude between 21.5 and 22.6.
+  - FAIL: S/N < 3 with a stack depth (5 sigma) of r 22.6 or deeper. Between: undecided.
+P4 (DECam VR 21 Feb 2017 and 31 Dec 2015 at the Jan 2019 places): nothing with S/N >= 4 within 1.0" of either Jan 2019 place. A source there means a fixed source, and the DECam pair fails.
+P5 (ZTF p values): same code as P3, run on one season that D used (Sep 2020 to Apr 2021) with my orbit, to see the null distribution on one fixed orbit.
+
+Change, 14:35 UTC, before any ZTF list or pixel of the test season was read. Reason: my orbit from the 6 positions alone leaves a line of allowed orbits (1 sigma: a +-0.067 au; about +-140" along one line on the sky in early 2022, +-5 px in TESS S33). A single fixed orbit is not possible without using TESS or ZTF.
+  - P2 as written (within 1.0 px) cannot be judged from 6 positions; I report the difference in sigma and say that P2 as written was a badly set rule.
+  - P3 now: a one-parameter family of orbits (distance at the DECam epoch fixed on a grid from -3 to +3 sigma, the other 5 numbers refitted to the 6 positions). Statistic: highest stack S/N over the family (steps of about 0.7" on the sky) and over cross shifts of -1.5" to 1.5". Controls: the whole family shifted across the line by 15" to 100" (both sides, 200 places, seed 7), same images, same statistic. PASS: target S/N >= 6, above every control, r magnitude 21.5 to 22.6.
+  - P6 (new, follows from P3 only if P3 passes): the family member that ZTF picks gives one orbit. It must then (a) pass TESS S33 1-3 within 1.0 px of (1412.2, 168.7), (b) have a within 0.01 au of D's 20.276 (D's formal error is 0.001; mine from the ZTF pick will be about 0.005). ZTF of the test season and TESS S33 share nothing, and D's orbit used neither.
+
+Note, 14:44 UTC, after the image list of the test season was read (74 images, 68 usable, median limit 20.2) and before any pixel: the stack will reach about r 22.5 (5 sigma), so S/N of about 7 is expected, and the search over the line costs trials. P3 stays as written. P3b, added now: the season Sep 2022 to Apr 2023, same rule, as a second test of its own. P3c: both seasons together with one family member (same statistic and controls). If P3 is undecided, P3c decides.
+(Times in this file were first typed from memory and were 1 to 3 minutes late; corrected at 14:46 from the command log. The order of events is unchanged.)
+
+Fault in my code, found 14:55 UTC after the first stacks were run. Cutouts at the edge of a CCD quadrant are padded with a constant near -2000 to -9000 counts, not with NaN. My noise estimate took the padding as sky, so 1 to 4 padded images got 70 to 90% of the weight in each stack. First (faulty) numbers, kept for the record: 2021-22 S/N 8.63 (controls max 5.37), 2022-23 S/N 13.32 (4.92), both 15.68 (5.81), 2020-21 S/N 7.89 (5.27); all at family value 0.446 to 0.450.
+Correction, the only change: pixels with |counts| > 1000 are treated as missing (difference images have noise of 5 to 30 counts). Rule, statistic, controls, seeds unchanged. All stacks run again. I report the largest weight of one image for each stack.
+
+P7, Pan-STARRS1 warps 2010 to 2014, written 15:09 UTC before any warp list beyond one test line of the file-name service, and before any pixel. Time-boxed: if not done by 15:45 I report it as not done.
+  - Orbit: my family near value 0.448 (DECam + tracklet + ZTF 2021-23). Nothing from PS1, TESS or D's ZTF.
+  - Warps of filters g, r, i, z from the STScI file-name service at the daily places, cut-outs 240" wide from fitscut. Pixel values made linear with the header BOFFSET/BSOFTEN. Matched filter of FWHM 1.2". Scaled to a common zero point with the header zero point and exposure time. Inverse-variance stack. Samples with |S/N| > 6 within 3 pixels in one image are dropped (stars), same everywhere. No difference imaging, so fixed sources add noise to target and controls alike.
+  - Target window: family value 0.448 +- 0.028 (about +-12" along the line), cross shift +-3". Statistic: highest stack S/N in the window.
+  - Controls: all windows of the same size in the plane family value 0.448 +- 0.25 by cross shift +-40", except the target window and its 8 neighbours.
+  - PASS: target >= 5.5 and above every control window. FAIL: target < 4.0 with at least 60 usable warps in r, i, z. Else undecided. Expected from D's magnitudes: r about 22.8, i about 22.3 in 2012, single warps reach about 21.8 and 21.5, so S/N of 6 to 10 if 12 warps per filter exist.
+
+P7 result, 15:14 UTC: 59 warps listed, 46 used. Target window S/N 6.17 at family value 0.443, cross 0.0". 108 control windows: median 2.82, max 4.48. PASS. The file-name service gave fewer than 60 warps, so a FAIL could not have been declared under the rule. fitscut refused warps (HTTP 400), so whole sky cells were fetched and cut locally; the rule's method is otherwise unchanged.
