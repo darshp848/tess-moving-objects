@@ -8,3 +8,4 @@ psf {"z_max": 12.289542198181152, "xi": -49.256, "eta": -8.122, "u": 49.91800600
 sensitivity psf mean z gain for a source of the expected brightness 106.38969932869077 min 94.96262618899345
 sensitivity 2.0 mean z gain for a source of the expected brightness 9.682233533511559 min 8.521419048309326
 sensitivity 5.0 mean z gain for a source of the expected brightness 805180626266.993 min 2.9681660775049412e-15
+sensitivity 10.0 mean z gain for a source of the expected brightness 1.684997939815131 min 0.3124147355556507
