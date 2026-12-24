@@ -239,6 +239,14 @@ def main(D):
             d_ = best['d']; path = 'path only' in how
             k_ = sum(v['sure'] == 'weak' and v['cls'] != 'NEAR' and kind(v) == path and v['d'] is not None and v['d'] <= max(d_, 1) for v in C)
             chance = f'{k_} of {nc} moved tracks had a weak entry of this kind within {max(d_, 1):.1f} px'
+        for q in csv.DictReader(open(ROOT / 'tools' / 'k' / 'identified.csv')):
+            if q['field'] != f or np.hypot(h['x'] - float(q['x']), h['y'] - float(q['y'])) > 5: continue
+            if sure == 'match' and q['sure'] != 'match': continue
+            own = sure == 'match' and name == q['name']
+            if not own:
+                notes.append(f'desk own test: {sure}' + (f' {name} ({how})' if name else ''))
+                sure, name, how, chance = q['sure'], q['name'], 'identified by another session: ' + q['basis'], 'not calibrated'
+                best = None
         rows.append(dict(field=f, range=m, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), passed_cuts=int(bool(h.get('good'))),
                          best_match=name, distance_px='' if not best or best['d'] is None else round(best['d'], 1),
                          speed_diff_px_day='' if not best or best['dv'] is None else round(best['dv'], 2), how_sure=sure, basis=how, chance=chance,
@@ -280,6 +288,8 @@ def write_diff(diffs, heads):
         said = ', '.join(f'{n} [{how}]' for how, n in worker if n) or ('nothing (tool D run)' if ran_d else 'nothing (search.known field list only)')
         if r['how_sure'] == 'match' and not any(mine in n or n in mine for n in names if n):
             line = f"desk MATCH {r['best_match']} ({r['distance_px']} px); worker's files: {said}."
+        elif r['basis'].startswith('identified by another'):
+            line = None
         elif r['how_sure'] != 'match' and any(how in ('search.known', 'tool-d MATCH') for how, n in worker) and ('tool-d NEAR', r['best_match']) not in worker:
             line = f"desk says {r['how_sure']}" + (f" {r['best_match']} ({r['distance_px']} px, {r['basis']})" if r['best_match'] else '') + f"; worker's files name {said}."
         elif r['how_sure'] == 'weak' and not names and r['basis'].startswith(('NEAR', 'same CCD')):
