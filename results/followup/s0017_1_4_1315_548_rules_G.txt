@@ -40,3 +40,9 @@ PREDICTION TEST IN THE 2020 SEASON, fixed now, before any 2020 image list or pix
  PASS: S/N >= 5 and p < 0.01 (no control as high, or at most 1 of 200). Then the best orbit's offset along the line and its r magnitude are reported, and the wording becomes "confirmed from the ground by stacked ZTF images of two seasons (one telescope, no single image shows it)".
  FAIL: no pass although the stack's 5-sigma depth at the nominal place is r 22.8 or deeper: the object is not on this orbit in December 2020 or is at least 0.5 mag fainter than expected. If the depth is shallower than 22.8, the test says nothing and I say so.
  Either way the 2019 result stays what it is: one season of ZTF and one TESS sector = linked candidate.
+
+Thu Dec 24 13:53:57 UTC 2026 AMENDMENT to the 2020 test, before any 2020 pixel was read (the run was stopped while it computed orbits; only the image list was seen): IRSA lists only 20 images for MJD 59180 to 59210
+ (one of ten list blocks gave no answer), which cannot reach r 22.8. The window is widened to MJD 59130 to 59260 (elongation above 110 deg; 4.5 to 4.9 au from Earth). Everything else as written:
+ 1000 orbits (errors x 1.5) inside +-330 arcsec, highest S/N over orbits against 200 rigid shifts, pass = S/N >= 5 and p < 0.01, depth needed r 22.8 at the nominal place.
+ Away from opposition the object was up to 0.5 mag fainter in 2019, so the expected mean r is about 22.3 to 22.8.
+ Day +45 to +75 of 2019: only 6 usable images in my list (depth r 20.9): says nothing.
