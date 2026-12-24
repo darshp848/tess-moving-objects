@@ -1,0 +1,77 @@
+{
+ "s0019_1_2": {
+  "objects_on_chip": 2110,
+  "track_first": [
+   761.4,
+   798.1
+  ],
+  "track_last": [
+   933.7,
+   817.7
+  ],
+  "rad1.5_unmasked_only_dose0": 0.03645077010393982,
+  "rad1.5_unmasked_only_top": [
+   {
+    "name": "2018 FE80",
+    "V": 20.57,
+    "rate": 63.4,
+    "days": 0.039
+   }
+  ],
+  "rad1.5_unmasked_only_dose100": 0.0,
+  "rad1.5_unmasked_only_dose-100": 0.0,
+  "rad1.5_unmasked_only_dose200": 0.0,
+  "rad1.5_unmasked_only_dose-200": 0.0,
+  "rad3_all_dose0": 0.07828868666308036,
+  "rad3_all_top": [
+   {
+    "name": "2018 FE80",
+    "V": 20.57,
+    "rate": 63.4,
+    "days": 0.083
+   }
+  ],
+  "rad3_all_dose100": 0.0,
+  "rad3_all_dose-100": 0.0,
+  "rad3_all_dose200": 0.0,
+  "rad3_all_dose-200": 0.0,
+  "catalogued_object_staying_within_10px": []
+ },
+ "s0059_1_1": {
+  "objects_on_chip": 1961,
+  "track_first": [
+   527.6,
+   2000.2
+  ],
+  "track_last": [
+   717.6,
+   2022.1
+  ],
+  "rad1.5_unmasked_only_dose0": 0.0,
+  "rad1.5_unmasked_only_top": [],
+  "rad1.5_unmasked_only_dose100": 0.0,
+  "rad1.5_unmasked_only_dose-100": 0.0,
+  "rad1.5_unmasked_only_dose200": 0.0,
+  "rad1.5_unmasked_only_dose-200": 0.0,
+  "rad3_all_dose0": 6.960135366404962,
+  "rad3_all_top": [
+   {
+    "name": "(53233) 1999 CO117",
+    "V": 16.44,
+    "rate": 39.0,
+    "days": 0.164
+   },
+   {
+    "name": "2018 AB62",
+    "V": 22.11,
+    "rate": 36.0,
+    "days": 0.143
+   }
+  ],
+  "rad3_all_dose100": 0.0,
+  "rad3_all_dose-100": 0.3074713650338526,
+  "rad3_all_dose200": 0.0,
+  "rad3_all_dose-200": 2.5063646783357525,
+  "catalogued_object_staying_within_10px": []
+ }
+}

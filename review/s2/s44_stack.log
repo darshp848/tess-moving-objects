@@ -1,0 +1,19 @@
+bins 514 used 496 pixel noise 0.2650812566280365 e/s per 1 h bin; star pixels masked: 1%
+path shape check, a 8.70 and 8.80 minus the centre after removing the mean shift, rms px: [[0.61, 0.15], [0.55, 0.16]]
+my path (trimmed px): start 420.2 1653.5, end 373.9 1295.6; distance from TESS 6.55 au
+lead minus my path: at start +12.8 -3.5, at end +14.1 -2.6 px
+map: 81 x 401 shifts, 100% covered; maximum 9.8 at shift x +0 y -107; distance from the lead-track shift (+13.5, -3.0): 104.8 px
+second highest place: 9.5 at +9 -158; number of places above 5 away from the maximum: 453
+highest value within 3 px of the lead-track shift: 7.1
+reversed time order: maximum 11.8 at -36 +172; at the forward maximum place -0.2
+  quarter 1 (BTJD 2500.2 to 2505.5): S/N at the maximum place 0.4; highest within 2 px 0.8
+  quarter 2 (BTJD 2505.6 to 2513.7): S/N at the maximum place 12.8; highest within 2 px 12.8
+  quarter 3 (BTJD 2513.7 to 2519.0): S/N at the maximum place 0.9; highest within 2 px 1.7
+  quarter 4 (BTJD 2519.1 to 2524.4): S/N at the maximum place 0.9; highest within 2 px 2.0
+amplitude at maximum 0.0782 e/s per px -> flux about 0.35 e/s (Sector 2: 1.03 e/s at 6.44 au from TESS)
+  injected 0.5 e/s at a shifted place: S/N 5.6
+  injected 1.0 e/s at a shifted place: S/N 12.1
+  injected 1.0 e/s at a shifted place: S/N 12.1
+part-limited map (8 parts, each cut at +-4): maximum 8.8 at shift +14 -3, 0.5 px from the lead-track shift; second (6 px away) 4.1; places above 5: 9
+within 3 px of the lead-track shift: 8.8 at +14 -3; its eight parts: [3.9, 2.5, 5.7, 0.7, 7.4, 6.3, 4.0, 3.9]; rank of that value in the whole map: 1 of 32481
+reversed, part-limited: maximum 4.6

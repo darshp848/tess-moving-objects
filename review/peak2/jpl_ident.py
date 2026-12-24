@@ -3,7 +3,7 @@ import json, time, numpy as np, requests, eph
 from astropy.time import Time
 J = json.load(open('orbit_theirs.json')); O = eph.Orbit(J['barycentric_icrf_state_au_auday'], J['epoch_jd_tdb'], 2458200, 2461500)
 S = requests.Session(); S.headers['User-Agent'] = 'astro-research-client/1.0'; out = []
-for ts in ('2019-12-11T06:00:00', '2021-12-01T08:00:00', '2024-11-11T09:00:00', '2026-12-24T06:00:00'):
+for ts in ('2019-12-11T06:00:00', '2022-12-10T08:00:00', '2025-12-21T11:00:00', '2026-12-24T06:00:00'):
     jd = np.array([Time(ts, scale='utc').jd]); tdb, ob = eph.observer(jd); ra, de, _ = O.seen(tdb, ob); ra, de = ra[0], de[0]
     h = ra / 15; rs = '%02d-%02d-%05.2f' % (int(h), int(h * 60 % 60), h * 3600 % 60); ds = '%02d-%02d-%04.1f' % (int(de), int(de * 60 % 60), de * 3600 % 60)
     for kind in ('a', 'c'):

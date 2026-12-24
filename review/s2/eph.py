@@ -16,7 +16,8 @@ def vectors(cmd,jd0,jd1,step='1d',center='500@0'):
                START_TIME=f"'JD{jd0:.6f}'",STOP_TIME=f"'JD{jd1:.6f}'",STEP_SIZE=f"'{step}'",VEC_TABLE="'2'",CSV_FORMAT="'YES'",
                REF_PLANE="'FRAME'",REF_SYSTEM="'ICRF'",OUT_UNITS="'AU-D'",VEC_CORR="'NONE'",TIME_TYPE="'TDB'")
         for i in range(6):
-            r=requests.get('https://ssd.jpl.nasa.gov/api/horizons.api',params=q,timeout=90,headers={'User-Agent':'python-requests'}).text
+            try: r=requests.get('https://ssd.jpl.nasa.gov/api/horizons.api',params=q,timeout=90,headers={'User-Agent':'python-requests'}).text
+            except requests.RequestException as e: r=str(e)
             if '$$SOE' in r: break
             time.sleep(3*(i+1))
         else: raise RuntimeError(r[-800:])
