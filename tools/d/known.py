@@ -110,6 +110,7 @@ class Known:
                 w = m[j] < 3
                 out.append(s.row('CROSS', i[b[j]], V[b[j]], om[b[j]], min_px=round(float(m[j].min()), 2), btjd=round(float(t[m[j].argmin()]), 2), days_within_3px=round(float(w.sum()*.1), 1)))
         out += s.weak(tr, P[2], seen)
+        out = [o for o in out if not (o['cls'] in ('WEAK', 'REPORTED') and o['V'] > 24)]      # 2 mag below the TESS limit
         out.sort(key=lambda r: ['MATCH', 'NEAR', 'WEAK', 'REPORTED', 'CROSS'].index(r['cls']))
         return dict(id=tr.id, rate_px=round(float(tr.rate), 3), pa=round(float(tr.pa), 1), btjd=[tr.t0, tr.t1], objects=out,
                     itf=s.tracklets(tr), planets=s.planets(tr))
@@ -119,6 +120,8 @@ class Known:
         yrs = np.abs(z['ep'][idx]-jd)/365.25
         Un = np.array([int(u) if u.isdigit() else -1 for u in z['U'][idx]])
         lim = np.where(Un >= 0, np.array(RUN)[Un]*np.maximum(yrs, 3)/10*3/3600, 30.)     # degrees, 3 x runoff
+        com = s.z['kind'][idx] == 'C'       # comets carry no U code: use the length of the observed arc
+        lim = np.where(com, [1. if s.long[n] else 30. for n in idx], lim)
         lim = np.minimum(lim, 30.); keep = (lim*3600 > 30)
         idx, lim = idx[keep], lim[keep]; S0 = S[idx]
         out = [s.row('WEAK', idx[h['j']], s.mag(h['o'][None], idx[[h['j']]], tr.tm)[0], h['o'], **h['info']) for h in s.slide(tr, p, S0, lim) if idx[h['j']] not in seen]
@@ -132,6 +135,14 @@ class Known:
             for h in s.slide(tr, p, St[w], lim[w], 81 if lim[w[0]] < 100 else 3001):
                 c, o = rec[w[h['j']]], h['o']; V = (c['H'] or np.nan)+5*np.log10(o[3]*o[4])
                 out.append(dict(cls='REPORTED', name=c['name'], designation=c['mpc'], V=round(float(V), 1), r=round(float(o[4]), 2), a=c['a'], src=c['src'], anomaly_known=c['M'] is not None, **h['info']))
+        return out
+    @functools.cached_property
+    def long(s):
+        from datetime import date
+        out = np.zeros(len(s.z['q']), bool)
+        for n in np.flatnonzero(s.z['kind'] == 'C'):
+            try: a, b = s.z['arc'][n].split('..'); out[n] = (date.fromisoformat(b)-date.fromisoformat(a)).days > 60
+            except ValueError: pass
         return out
     @functools.cached_property
     def supp(s):
