@@ -95,7 +95,7 @@ class Model:
 
 
 def hit_path(F, h, sign=1):
-    T = F.tile(int(np.clip(h['x'], 0, 2047)) // 256 * 256, int(np.clip(h['y'], 0, 2047)) // 256 * 256)
+    T = F.tile_of(h)
     return sign * T.path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]
 
 

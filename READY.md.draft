@@ -11,6 +11,6 @@ Go-ahead for survey workers.
 ```
 
   Run it in the background with a log. It takes about 10 to 13 minutes. If it dies, give the same command again: finished steps are kept. It deletes its big files at the end. Results go to `results/part-PART/`.
-- **Fields and order:** `FIELDS.csv`, column `part`, by `order`. Extra fields: rule at the end of `PROTOCOL.md`, section "Field order".
+- **Fields and order:** `FIELDS.csv`, column `part`, and the rule in `PROTOCOL.md`, "Field order" (it replaces the order in `tasks/worker.md` where they differ). Sectors 27 to 39 load in about 10 to 15 minutes each (65 GB).
 - **Check before your first field:** `python -m search.field 19 1 2 check`. Expected: Bienor at about x 1724, y 1309, z @@BIENOR@@. Counts and depth should agree with `results/part-gates/s0019_1_2.json` (same code, same seeds).
 - Each field runs the fast range (6 to 18 px/day) and then the slow range (1 to 6) from the same loaded cube, and writes one JSON for each.

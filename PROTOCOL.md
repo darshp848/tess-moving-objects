@@ -17,7 +17,7 @@ With 8 equal time segments, using those that hold over 3% of the weight:
 - at least 4 segments used, and at most one of them negative;
 - chi-square of the segments about a constant source at most 3.5 per degree of freedom plus 4 (looser for bright sources);
 - S/N without the best segment at least 0.65 of the full S/N.
-Two peaks that share a path within 6 px at two or more of nine times count once.
+Tracks that refinement moved out of the speed range or to an unbound path are dropped and counted (`nout`). Duplicates are removed after the cuts: two peaks that share a path within 6 px at two or more of nine times count once, and a peak that passes the cuts is never removed by one that fails them.
 
 ## Thresholds
 - **Follow-up list: z >= 7.5 after cuts.** Most entries near 7.5 are expected to be false. Every one gets a known-object check and a picture.
@@ -27,7 +27,7 @@ Two peaks that share a path within 6 px at two or more of nine times count once.
 - The reversed search is a fair null for noise and star residuals. It is not one for real moving objects: faint asteroids move the forward way and add only to the forward count. The known-object check has to carry that part.
 
 ## Completeness
-- Full blind test: 400 injections into the binned images before star subtraction, random bound orbits off the grid, 6 to 18 px/day, sub-pixel positions, MAST PRF at the true pixel phase, smeared over each bin. Counted as found if the blind search returns a peak within 3 px and 0.35 px/day at z >= 7.5 after cuts.
+- Full blind test: 400 injections into the binned images before star subtraction, random bound orbits off the grid, 6 to 18 px/day, sub-pixel positions, MAST PRF at the true pixel phase, smeared over each bin. Counted as found if the final list (after cuts and removal of duplicates) holds a peak within 3 px and 0.35 px/day at z >= 7.5. All injections on the CCD at mid-sector count; the figure for tracks that stay on the CCD at least 70% of the time is given separately.
 - Every survey field: 700 injections at V = 20.5 in the images, cleaned in two strips, S/N measured along the true track (`depth.py`). This scales the full blind test to the field.
 - Reported by speed (6 to 10, 10 to 14, 14 to 18 px/day), because slow objects lose more to the star subtraction.
 - It covers objects that are on the CCD at mid-sector. Objects that enter later or leave earlier are neither searched nor counted.
@@ -43,13 +43,17 @@ Two peaks that share a path within 6 px at two or more of nine times count once.
 A peak in one sector stays "a peak". It becomes a "linked candidate" only with a second sector or ground images. Chance: the expected number of false peaks per field at z >= 7.5 is taken from the reversed searches of the whole survey.
 
 ## Field order
-`FIELDS.csv`: camera 1 only, 20 ecliptic-pointed sectors of 1 to 26, 76 CCD-sectors (80 less the four gate fields). First the CCDs near ecliptic latitude 12 deg, then those near 24 deg, sparse star fields first. No bonus for the Milky Way or the north, because the literature check found no shortage of known Centaurs there.
-**Extra fields** when a part is finished: the same CCDs of the southern pass two years later, Sectors 27 to 39, camera 1, CCD 3 and 4 then 1 and 2, sector order. Worker pairs take them as B: odd sectors, C: even sectors.
+`FIELDS.csv`, 128 CCD-sectors of camera 1, in four groups: (1) ecliptic latitude about 12 deg, Sectors 1 to 23; (2) the same southern CCDs two years later, Sectors 27 to 39, because a peak in one sector stays a peak without a second epoch; (3) latitude about 24 deg, Sectors 1 to 23; (4) latitude 24 deg, two years later. Inside a group: sparse star fields first. No bonus for the Milky Way or the north. The coordinates given for Sectors 27 to 39 are those of the sector 26 earlier and are only close.
+- Part A: one machine. Parts B and C: two machines each, from both ends **of each group**: B and C go first to last, D and E last to first inside the group, and move to the next group only when the group is finished.
+- A pair that has finished its part takes part A from the last field to the first.
+- No fields outside this list.
 
 ## Slow range, 1 to 6 px/day
 The same code with 3 h bins, splines of 9 days, 16 components, 20 to 160 au (`mode slow`). It has its own reversed counts and its own list. It is a second pass after the fast range and does not hold it up. Same threshold until its gate counts say otherwise.
 
 ## Changes from version 1
 - Noise scale by speed, refinement at constant mean velocity, every grid peak over 6.0 refined, search edges widened to 5.6 and 18.4 px/day and 4.5 au: all from the G4 review, before any survey field.
+- Bins with wide tails in a block (more than 1% of filtered pixels beyond 4 sigma) are dropped there: scattered light at orbit ends put single bins of S/N 9 into tracks.
+- Cuts before removal of duplicates; tracks outside the range dropped; completeness from the final list (second outside review).
 - Splines 1 to 2 days: injections of V 20.5 (S/N at 6 to 10, 10 to 14, 14 to 18 px/day): S19 1-2 25.1, 32.7, 36.3 became 27.0, 32.5, 34.9; S23 1-2 25.1, 34.1, 37.8 became 32.5, 39.7, 41.4.
 - Sky positions: the SIP reference pixel was not moved with the trimmed columns (up to 4 px near the edges). Found by workers C and E.
