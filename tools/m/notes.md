@@ -16,6 +16,17 @@ State and 100 sample orbits: `results/part-b/pair_s0009_1_3_s0036_1_2_orbit.json
 
 A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the speed within 0.5 px/day (P's rule). The round of 14:37 UTC on `linker` was made before this field was pushed. I take S64 2-4 only if `NEXT-FIELDS.md` names it and nobody has it.
 
+**Boxes for my open peaks, written 15:30 UTC, no data of these sectors looked at** (`tools/p/ahead.py` of session P, unchanged: 500 bound orbits that fit the single-sector line; shares of 30% and up):
+
+| Peak | Field | Share on the CCD | x | y | px/day |
+|---|---|---|---|---|---|
+| S1 1-1 fast (1338, 471) z 9.0 | **S28 1-1** (part B, I run it next) | 81% | 663 to 2047 | 893 to 1095 | about 7.9 |
+| S13 1-2 slow (73, 1988) z 11.7 | **S67 1-4** | 90% | 92 to 2047 | 1447 to 1633 | about 4.1 |
+| | S94 1-4 | 66% | 0 to 1962 | 1186 to 1484 | about 3.6 |
+| | S27 1-1 | 36% | 0 to 233 | 2009 to 2047 | about 4.6 |
+| S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
+| | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
+
 ## Peaks worth a look
 | Field | x, y | z | What |
 |---|---|---|---|
