@@ -1,0 +1,5 @@
+S19 1-2 over 7.5 {'no cuts': 170, 'present': 170, 'weighted': 170, 'lost by present': 0, 'of these back': 0, 'lost by weighted': 0, 'reversed present': 1, 'reversed weighted': 1} speeds of the lost []
+S19 1-2 over 6.5 {'no cuts': 212, 'present': 211, 'weighted': 211, 'lost by present': 1, 'of these back': 0, 'lost by weighted': 0, 'reversed present': 24, 'reversed weighted': 26} speeds of the lost [2.0]
+S23 1-2 over 7.5 {'no cuts': 204, 'present': 192, 'weighted': 197, 'lost by present': 12, 'of these back': 5, 'lost by weighted': 0, 'reversed present': 0, 'reversed weighted': 0} speeds of the lost [4.3, 1.4, 3.0, 4.2, 1.5, 2.7, 5.1, 2.2, 4.3, 2.8, 3.9, 2.8]
+S23 1-2 over 6.5 {'no cuts': 243, 'present': 229, 'weighted': 235, 'lost by present': 14, 'of these back': 6, 'lost by weighted': 0, 'reversed present': 20, 'reversed weighted': 27} speeds of the lost [4.3, 1.4, 3.0, 4.2, 1.5, 2.7, 5.1, 1.8, 2.2, 4.3, 2.8, 3.5, 3.9, 2.8]
+{7.5: [374, 362, 367, 12, 5, 0, 1, 1], 6.5: [455, 440, 446, 15, 6, 0, 44, 53]}
