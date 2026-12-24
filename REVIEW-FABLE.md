@@ -2,6 +2,12 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
+## 15:03 UTC. Sector 2 source in Sector 43: my own strip gives no decision
+**Tested.** The same strip test as for Sector 44, in Sector 43 camera 2 CCD 1, where the lead's test had been changed after a first look (it then gave S/N 7.85 at x 1545.2, y 57.1 at mid-sector). Rule R4 and its one statistic written before any Sector 43 pixel (`review/s2/rules.txt`, `s43_stack.log`).
+**Came out.** Within 4 px of the lead's place my map holds 0.8. The highest place of the whole map is 5.1, 8.8 px away along the motion (next highest 4.7; time-reversed 3.5). The object moves 9 px a day here, so one day's difference between the lead's "mid-sector" time and mine would put that maximum on the lead's source; the record does not give the time. An injected source of the Sector 44 brightness (0.6 e/s) gives only 5.5 in my strip: the object is off the chip in the first days and close to the edge afterwards.
+**Follows.** No decision from my side: not a confirmation of the lead's Sector 43 signal and not a contradiction. The three-year link rests, in my own checks, on Sector 44 alone. The lead should write the reference time next to every pixel place it quotes.
+**Not checked.** The lead's Sector 43 cube and its asteroid mask.
+
 ## 14:38 UTC. Sector 2 source three years later: my own Sector 44 strip shows it at the lead's place (after a "no decision" by my first rule)
 **Tested.** The lead reports the Sector 2 source again in Sector 44 (October 2021, camera 1 CCD 4) at S/N 12.5 on one orbit (a 8.80, e 0.178, i 12.44). Its state vector is not in the repository, so I built my own path: my Sector 2 track with the lead's three elements as a prior, carried to 2021 with my own code; then my own strip of 3,079 Sector 44 frames in 1 h bins, my own cleaning, and one summed image in which every pixel is one rigid shift of the path (81 by 401 shifts). Rule R3 written before any Sector 44 pixel (`review/s2/rules.txt`). A DECam search near the 2018 dates was also tried (rule R2).
 **Came out.**

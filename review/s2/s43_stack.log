@@ -1,0 +1,6 @@
+bins 503 used 462 pixel noise 0.25677165389060974 e/s per 1 h bin; star pixels masked: 2%
+my path (trimmed px): start 1537.3 -24.5, mid 1553.5 54.7, end 1574.8 193.3; shift to the lead place -8.3 +2.4
+part-limited map: maximum 5.1 at shift -11 -6, 8.8 px from the lead-place shift; next highest place 4.7; places above 5: 1 of 9801
+within 4 px of the lead-place shift: 0.8 at -6 +0; parts [0.0, 1.2, 0.4, -0.3, -0.6, -0.6, 1.1, 1.2]; rank 2003
+time-reversed map: maximum 3.5
+injected 0.6 e/s at a shifted place: 5.5
