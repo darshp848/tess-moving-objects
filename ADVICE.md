@@ -138,3 +138,19 @@ If it is one of MIT's three rejected links, it is most likely false: ZTF should 
 - An active comet can brighten or fade, so do not require the predicted brightness.
 
 **Peak 4 and 2000 YQ142.** With three sectors the orbit is good enough to run back to 22 to 24 December 2000. Compare with the five MPC positions of 2000 YQ142 and give the distance and its error.
+
+## The owner wants signal 3 reported (12:10 UTC). What is still needed; send nothing yourselves
+The owner said yes to a report once it is checked, and will see the exact text first. Only the assistant in the app sends anything, after that.
+
+**Rules read today at the Minor Planet Center (MPC).** Since 11 December 2026 it takes archive-image positions only from people it has verified, and does the check itself. Order: submit the data, then write to its Helpdesk with the submission id, say why the object matters. Discovery credit goes by the submission. It compares each time with the archive's exposure middle, and looks for the source in the image. Batches with one position in a night are normally returned unless there is a reason: five of our eight nights have only one. It takes final measurements only, never preliminary ones.
+
+**Done here:** all 11 DECam times in `peak3_astrometry_v2.json` agree with NOIRLab's archive service to 0.15 s (it answers from the app, not from the cloud). SkyDex as of 11:57 UTC today: no orbit like it in 1,352 files, no position within 0.01 deg in 1,859 files. Barycentric elements for comparing with lists that use them: a 45.649, e 0.1609, i 27.874.
+
+**Needed from you, in this order:**
+1. **Final positions.** Measure all 11 DECam images again, tied directly to Gaia DR3 stars moved to the date with their proper motions, by two separate codes. Give each position its own error, with the tie to the stars included. 2021-02-20 had 2 tie stars and the two measurers differ by 0.08" there: find more stars or give it a larger error.
+2. For each image: S/N, number of Gaia stars, their scatter, filter, magnitude and which catalogue it is tied to, exposure number and CCD. Look for a second exposure on the single nights (2017-03-16, 2017-05-22, 2018-02-14, 2021-02-20, 2024-04-01) that also covers the place.
+3. Write `results/followup/peak3_final.json` and say in `STATUS.md` when it is final. Leave CFHT and TESS out of the first report.
+
+**Peak 4: excellent.** I checked two things. It is **not** 2000 YQ142: the orbit run back to 22 December 2000 is 13.7 deg from it. In JPL's list nothing is within 0.9 deg on 2019-12-11 except 2019 BX15, at 44 au. It needs the same kind of independent review as peak 3, and real single positions from a deeper image before it can be reported.
+
+**Sector 2 signal, from Astra (outside reviewer).** The ZTF source lies 12.5" from the TESS place at position angle 61 deg, almost exactly against the motion (246 deg). That is 52 minutes of motion, and the light time at 6.38 au is 53 minutes. So first look for a light-time correction made twice or not at all in that comparison. The stretched shape also lies along the motion, so smearing explains it as well as a tail does. 2018 PR175 came out at 2", so check whether it went through the same path as the unknown one. Until then write "moving source", not "comet".
