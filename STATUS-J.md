@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 15:48 UTC, 24 Dec 2026.
+Updated 15:53 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -40,11 +40,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0018_1_1 | 52/49, 8/9, **1/1** | (860375) 2014 AD17 V 20.0 not found; 2020 VF1 V 20.2 z 40.9 | 25 | 3/3, 1/0, **0/0** | none | 17 |
 | 0020_1_2 | 58/38, 6/3, **1/0** | none | 37 | 9/2, 4/0, **3/0** | 2018 RH138 V 21.9 z 9.2 | 30 |
 | 0039_1_1 | 41/38, 4/3, **0/0** | none | 19 | 21/12, 10/3, **3/2** | 2011 HP83 V 20.8 z 6.6; 2011 HO60 V 21.9 z 7.3 | 13 |
-| 0039_1_2 | not done | | | not done | | |
+| 0039_1_2 | 34/58, 6/3, **0/0** | none | 20 | 17/12, 5/2, **2/0** | 2026 ED138 V 19.6 z 32.2; 2026 GS28 V 21.6 not found; 2026 HA23 V 21.8 not found | 15 |
 
-Total fast, 9 fields, forward/reversed: z 6.5 319/254, z 7.0 48/28, z 7.5 16/1.
+Total fast, 10 fields, forward/reversed: z 6.5 353/312, z 7.0 54/31, z 7.5 16/1.
 
-Total slow, 9 fields, forward/reversed: z 6.5 78/33, z 7.0 37/7, z 7.5 24/2.
+Total slow, 10 fields, forward/reversed: z 6.5 95/45, z 7.0 42/9, z 7.5 26/2.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -67,6 +67,7 @@ Total slow, 9 fields, forward/reversed: z 6.5 78/33, z 7.0 37/7, z 7.5 24/2.
 | 0039_1_1 | slow | fwd | 1259.7 | -0.1 | 2375.78 | -1.67 | 0.05 | 88.9 | 8.0 | 21.3 | 0.86 | - | not yet | On pixel row 0: edge residue |
 | 0039_1_1 | slow | rev | 1292.7 | 7.5 | 2375.78 | 3.83 | -0.33 | 51.2 | 7.6 | 20.8 | 0.85 | - | - |  |
 | 0039_1_1 | slow | rev | 1433.6 | 2.9 | 2375.78 | 3.17 | -0.12 | 54.2 | 8.1 | 21.0 | 0.87 | - | - |  |
+| 0039_1_2 | slow | fwd | 2039.1 | 579.6 | 2375.78 | -1.92 | 0.24 | 81.5 | 8.6 | 22.1 | 0.85 | - | not yet |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -98,3 +99,4 @@ Total slow, 9 fields, forward/reversed: z 6.5 78/33, z 7.0 37/7, z 7.5 24/2.
 | 0027_1_3 | slow | fwd | 2006.5 | 371.2 | 2048.48 | 4.10 | -0.08 | 32.0 | 13.1 | 21.8 | 0.83 | (671593) 2014 NT86 V 21.4, 0.4 px | match (671593) 2014 NT86, 0.8 px (Jupiter 8.83 deg; Saturn 8.19 deg; Pluto 7.45 deg; also: GCT0382 (weak, 10.8 px), 2025 OX343 (weak, 5.9 px), 2025 MC402 (weak, 7.4 px)) |  |
 | 0018_1_1 | fast | fwd | 1314.6 | 1686.1 | 1802.85 | 13.51 | 4.61 | 9.3 | 40.9 | 20.6 | 0.98 | 2020 VF1 V 20.2, 0.1 px | match 2020 VF1, 0.9 px |  |
 | 0020_1_2 | slow | fwd | 1397.9 | 1248.9 | 1855.70 | 3.90 | -0.26 | 39.3 | 9.2 | 22.6 | 0.95 | 2018 RH138 V 21.9, 0.2 px | match 2018 RH138, 0.3 px (also: NSC0006 (weak, 9.0 px), GCT0389 (weak, 13.2 px)) |  |
+| 0039_1_2 | slow | fwd | 1286.0 | 1563.1 | 2375.78 | -3.15 | 0.12 | 56.9 | 32.2 | 20.4 | 0.79 | 2026 ED138 V 19.6, 0.1 px | not yet |  |
