@@ -5,7 +5,7 @@
  "F_json": 0.676100216923736,
  "ends_miss": 0.020560071558520576,
  "tracks": 32,
- "G1": "no flag, not all covered",
+ "G1": "pass",
  "not_covered": [],
  "largest_frac_above_300F": 0.0173,
  "brightest_median": {
@@ -38,19 +38,29 @@
   "frac_above_300F": 0.0173,
   "status": "ok"
  },
- "G2": "not testable",
+ "G2": "pass",
  "own": {
-  "null_spread": NaN,
+  "null_spread": 1.1,
   "frames": 3449,
-  "total": null,
+  "total": {
+   "bins": 578,
+   "flux": 0.588,
+   "err": 0.035,
+   "sn": 17.0
+  },
   "sides": {
    "A": {
     "bins": 240,
     "flux": 0.529,
-    "err": NaN,
-    "sn": NaN
+    "err": 0.053,
+    "sn": 10.0
    },
-   "B": null
+   "B": {
+    "bins": 338,
+    "flux": 0.633,
+    "err": 0.046,
+    "sn": 13.8
+   }
   }
  },
  "all": [

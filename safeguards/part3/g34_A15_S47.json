@@ -1,0 +1,646 @@
+{
+ "name": "A15_S47",
+ "sector": 47,
+ "ccd": 2,
+ "camera_centre": [
+  119.13459866919449,
+  39.09494638960568
+ ],
+ "corner_spread_deg": 0.4679770308108193,
+ "n_bodies": 33,
+ "not_covered": [],
+ "G3": "flag",
+ "G4": "no flag",
+ "bodies": [
+  {
+   "name": "Mercury",
+   "V": -0.8,
+   "cam_radius_deg": [
+    180.0,
+    180.0
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "Venus",
+   "V": -4.8,
+   "cam_radius_deg": [
+    180.0,
+    180.0
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "Moon",
+   "V": -12.1,
+   "cam_radius_deg": [
+    2.2,
+    1360317.5
+   ],
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 1,
+     "frac_time": 0.01,
+     "x": [
+      1201,
+      89
+     ],
+     "y": [
+      2039,
+      1457
+     ],
+     "min_row_dist": 609.7,
+     "closest_px": 613.2,
+     "hours_flagged": 0
+    },
+    {
+     "ccd": 3,
+     "frac_time": 0.02,
+     "x": [
+      146,
+      2029
+     ],
+     "y": [
+      670,
+      1644
+     ],
+     "min_row_dist": 0.9,
+     "closest_px": 9.3,
+     "hours_flagged": 1
+    },
+    {
+     "ccd": 4,
+     "frac_time": 0.01,
+     "x": [
+      7,
+      569
+     ],
+     "y": [
+      1720,
+      2015
+     ],
+     "min_row_dist": 872.8,
+     "closest_px": 873.0,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": true
+  },
+  {
+   "name": "Earth",
+   "V": -19.6,
+   "cam_radius_deg": [
+    25.3,
+    13110.4
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "Mars",
+   "V": 1.4,
+   "cam_radius_deg": [
+    180.0,
+    180.0
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "Jupiter",
+   "V": -2.1,
+   "cam_radius_deg": [
+    180.0,
+    180.0
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "Saturn",
+   "V": 0.7,
+   "cam_radius_deg": [
+    180.0,
+    180.0
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "Uranus",
+   "V": 5.7,
+   "cam_radius_deg": [
+    196.6,
+    198.3
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "Neptune",
+   "V": 7.8,
+   "cam_radius_deg": [
+    180.0,
+    180.0
+   ],
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "22 Kalliope (A852 WA)",
+   "V": 10.4,
+   "cam_radius_deg": [
+    16.8,
+    21.8
+   ],
+   "reflect_sep_mid_deg": 25.19,
+   "reflect_dv_mid_pxday": 34.6,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "61 Danae (A860 RC)",
+   "V": 12.4,
+   "cam_radius_deg": [
+    6.3,
+    11.7
+   ],
+   "reflect_sep_mid_deg": 17.49,
+   "reflect_dv_mid_pxday": 38.0,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 2,
+     "frac_time": 1.0,
+     "x": [
+      949,
+      1948
+     ],
+     "y": [
+      1726,
+      2016
+     ],
+     "min_row_dist": 885.6,
+     "closest_px": 886.1,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "62 Erato (A860 RD)",
+   "V": 12.7,
+   "cam_radius_deg": [
+    19.1,
+    20.6
+   ],
+   "reflect_sep_mid_deg": 12.12,
+   "reflect_dv_mid_pxday": 38.1,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "68 Leto (A861 HB)",
+   "V": 11.3,
+   "cam_radius_deg": [
+    8.0,
+    12.7
+   ],
+   "reflect_sep_mid_deg": 1.6,
+   "reflect_dv_mid_pxday": 39.5,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 4,
+     "frac_time": 1.0,
+     "x": [
+      1757,
+      707
+     ],
+     "y": [
+      899,
+      962
+     ],
+     "min_row_dist": 58.6,
+     "closest_px": 85.8,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "126 Velleda (A872 VA)",
+   "V": 12.3,
+   "cam_radius_deg": [
+    22.0,
+    27.5
+   ],
+   "reflect_sep_mid_deg": 27.97,
+   "reflect_dv_mid_pxday": 37.3,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "138 Tolosa (A874 KA)",
+   "V": 12.7,
+   "cam_radius_deg": [
+    16.4,
+    20.3
+   ],
+   "reflect_sep_mid_deg": 18.73,
+   "reflect_dv_mid_pxday": 41.7,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "161 Athor (A876 HA)",
+   "V": 13.1,
+   "cam_radius_deg": [
+    9.8,
+    16.1
+   ],
+   "reflect_sep_mid_deg": 7.15,
+   "reflect_dv_mid_pxday": 42.9,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 4,
+     "frac_time": 0.47,
+     "x": [
+      2047,
+      1464
+     ],
+     "y": [
+      1416,
+      1380
+     ],
+     "min_row_dist": 519.2,
+     "closest_px": 520.6,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "187 Lamberta (A878 GB)",
+   "V": 12.0,
+   "cam_radius_deg": [
+    14.8,
+    20.6
+   ],
+   "reflect_sep_mid_deg": 13.44,
+   "reflect_dv_mid_pxday": 37.5,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "207 Hedda (A879 UA)",
+   "V": 13.0,
+   "cam_radius_deg": [
+    18.8,
+    24.6
+   ],
+   "reflect_sep_mid_deg": 25.07,
+   "reflect_dv_mid_pxday": 39.6,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "351 Yrsa (A892 YA)",
+   "V": 11.9,
+   "cam_radius_deg": [
+    14.6,
+    15.9
+   ],
+   "reflect_sep_mid_deg": 11.14,
+   "reflect_dv_mid_pxday": 41.6,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "410 Chloris (A896 AC)",
+   "V": 13.0,
+   "cam_radius_deg": [
+    19.9,
+    23.1
+   ],
+   "reflect_sep_mid_deg": 21.89,
+   "reflect_dv_mid_pxday": 40.3,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "446 Aeternitas (A899 UB)",
+   "V": 13.3,
+   "cam_radius_deg": [
+    3.2,
+    5.2
+   ],
+   "reflect_sep_mid_deg": 6.73,
+   "reflect_dv_mid_pxday": 38.1,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 3,
+     "frac_time": 0.31,
+     "x": [
+      2047,
+      1737
+     ],
+     "y": [
+      1563,
+      1547
+     ],
+     "min_row_dist": 686.6,
+     "closest_px": 706.8,
+     "hours_flagged": 0
+    },
+    {
+     "ccd": 4,
+     "frac_time": 0.58,
+     "x": [
+      576,
+      0
+     ],
+     "y": [
+      1484,
+      1556
+     ],
+     "min_row_dist": 643.6,
+     "closest_px": 644.9,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "517 Edith (A903 SK)",
+   "V": 13.1,
+   "cam_radius_deg": [
+    26.1,
+    30.5
+   ],
+   "reflect_sep_mid_deg": 29.71,
+   "reflect_dv_mid_pxday": 32.0,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "550 Senta (A904 WB)",
+   "V": 13.4,
+   "cam_radius_deg": [
+    26.2,
+    31.7
+   ],
+   "reflect_sep_mid_deg": 29.25,
+   "reflect_dv_mid_pxday": 42.3,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "554 Peraga (A905 AE)",
+   "V": 11.2,
+   "cam_radius_deg": [
+    20.4,
+    25.3
+   ],
+   "reflect_sep_mid_deg": 23.37,
+   "reflect_dv_mid_pxday": 35.8,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "579 Sidonia (A905 VK)",
+   "V": 12.7,
+   "cam_radius_deg": [
+    19.4,
+    25.1
+   ],
+   "reflect_sep_mid_deg": 15.5,
+   "reflect_dv_mid_pxday": 38.3,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "618 Elfriede (A906 UM)",
+   "V": 13.0,
+   "cam_radius_deg": [
+    17.9,
+    19.1
+   ],
+   "reflect_sep_mid_deg": 13.72,
+   "reflect_dv_mid_pxday": 40.3,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "751 Faina (A913 HE)",
+   "V": 12.4,
+   "cam_radius_deg": [
+    2.5,
+    6.5
+   ],
+   "reflect_sep_mid_deg": 6.42,
+   "reflect_dv_mid_pxday": 44.9,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 3,
+     "frac_time": 0.25,
+     "x": [
+      2047,
+      1768
+     ],
+     "y": [
+      1682,
+      1729
+     ],
+     "min_row_dist": 830.5,
+     "closest_px": 830.5,
+     "hours_flagged": 0
+    },
+    {
+     "ccd": 4,
+     "frac_time": 0.66,
+     "x": [
+      757,
+      1
+     ],
+     "y": [
+      1352,
+      1651
+     ],
+     "min_row_dist": 511.8,
+     "closest_px": 530.5,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "762 Pulcova (A913 RD)",
+   "V": 12.3,
+   "cam_radius_deg": [
+    12.0,
+    16.0
+   ],
+   "reflect_sep_mid_deg": 12.51,
+   "reflect_dv_mid_pxday": 38.5,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 3,
+     "frac_time": 0.24,
+     "x": [
+      1747,
+      1508
+     ],
+     "y": [
+      69,
+      0
+     ],
+     "min_row_dist": 771.1,
+     "closest_px": 778.3,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "778 Theobalda (A914 BG)",
+   "V": 12.9,
+   "cam_radius_deg": [
+    6.7,
+    9.1
+   ],
+   "reflect_sep_mid_deg": 5.53,
+   "reflect_dv_mid_pxday": 38.1,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 3,
+     "frac_time": 0.33,
+     "x": [
+      2047,
+      1721
+     ],
+     "y": [
+      801,
+      597
+     ],
+     "min_row_dist": 48.1,
+     "closest_px": 49.3,
+     "hours_flagged": 0
+    },
+    {
+     "ccd": 4,
+     "frac_time": 0.55,
+     "x": [
+      529,
+      0
+     ],
+     "y": [
+      1097,
+      860
+     ],
+     "min_row_dist": 13.2,
+     "closest_px": 25.1,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "925 Alphonsina (A920 AA)",
+   "V": 11.7,
+   "cam_radius_deg": [
+    10.7,
+    16.9
+   ],
+   "reflect_sep_mid_deg": 11.77,
+   "reflect_dv_mid_pxday": 50.1,
+   "G4_flag": false,
+   "on_ccd": [
+    {
+     "ccd": 3,
+     "frac_time": 0.39,
+     "x": [
+      1985,
+      1499
+     ],
+     "y": [
+      269,
+      0
+     ],
+     "min_row_dist": 571.5,
+     "closest_px": 573.2,
+     "hours_flagged": 0
+    }
+   ],
+   "G3_flag": false
+  },
+  {
+   "name": "268 Adorea (A887 LA)",
+   "V": 12.3,
+   "cam_radius_deg": [
+    19.9,
+    22.9
+   ],
+   "reflect_sep_mid_deg": 12.12,
+   "reflect_dv_mid_pxday": 37.7,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "830 Petropolitana (A917 YD)",
+   "V": 13.4,
+   "cam_radius_deg": [
+    14.5,
+    15.3
+   ],
+   "reflect_sep_mid_deg": 7.71,
+   "reflect_dv_mid_pxday": 35.7,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  },
+  {
+   "name": "235 Carolina (A883 WA)",
+   "V": 13.3,
+   "cam_radius_deg": [
+    23.4,
+    29.0
+   ],
+   "reflect_sep_mid_deg": 20.01,
+   "reflect_dv_mid_pxday": 37.9,
+   "G4_flag": false,
+   "on_ccd": [],
+   "G3_flag": false
+  }
+ ]
+}

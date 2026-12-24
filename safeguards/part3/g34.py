@@ -3,7 +3,10 @@ from common import *
 import itertools
 from astropy.coordinates import SkyCoord
 from astropy.time import Time
-name = sys.argv[1]; P = Path_(name); sec, own = P.sec, P.ccd; W = {c: wcs(sec, c) for c in (1, 2, 3, 4)}
+name = sys.argv[1]
+if name == 'A8_S44': from s44 import P44; P = P44()
+else: P = Path_(name)
+sec, own = P.sec, P.ccd; W = {c: wcs(sec, c) for c in (1, 2, 3, 4)}
 corn = {c: W[c].all_pix2world([[0, 0], [2047, 0], [0, 2047], [2047, 2047]], 0) for c in W}; best = None
 for combo in itertools.product(range(4), repeat=4):
     pts = SkyCoord([corn[c + 1][k][0] for c, k in enumerate(combo)], [corn[c + 1][k][1] for c, k in enumerate(combo)], unit='deg'); v = pts.cartesian.xyz.value.mean(1)
