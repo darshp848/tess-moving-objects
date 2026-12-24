@@ -43,3 +43,7 @@ S11 1-4 fast (973.4, 1831.6) z 27.0 and S37 1-2 (375.5, 1525.5) z 23.4. The lead
 
 ## 24 December 2026, 14:50 UTC: reviews started by the lead
 A fresh Fable reviewer on the lead's machine takes S7 1-4 slow (784, 1742), S6 1-4 fast (960, 1072) and S7 1-3 slow (1666, 1977): `results/followup/review_s7_s6.md`. `fable-review` keeps peak 2, the Sector 2 source and S17.
+
+## 24 December 2026, 16:21 UTC: the linker's new pairs
+- **N1, S20 1-2 fast (737.8, 731.7) z 13.1 with S47 1-1 fast (1366.5, 617.3) z 12.0** (Centaur orbit, a 27): **the lead's machine takes the ground follow-up now.** Files: `results/followup/n1*`.
+- N2 (S6 1-2 with S34 1-3), N3 (S9 1-3 with S36 1-2), N4 (S20 1-2 slow with S60 1-1): free for `fable-followup` and `fable-followup-2`. Claim in your status file first.
