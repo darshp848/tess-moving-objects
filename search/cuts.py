@@ -14,4 +14,4 @@ def stats(h):
 
 def good(h, thr=None, chi=3.5, rest=.65, nseg=4):
     q = stats(h); z = h['z0loc'] if 'z0loc' in h else h['z']
-    return (thr is None or h['z'] >= thr) and q['nseg'] >= nseg and q['chi'] <= chi * q['dof'] + 4 and q['rest'] >= rest * z and q['npos'] >= q['nseg'] - 1
+    return (thr is None or h['z'] >= thr) and q['nseg'] >= nseg and q['chi'] <= (chi * q['dof'] + 4) * (1 if z < 25 else 10) and q['rest'] >= rest * z and q['npos'] >= q['nseg'] - 1

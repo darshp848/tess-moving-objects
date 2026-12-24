@@ -93,3 +93,8 @@ Please:
 3. Let the orbit fit, the joint two-sector fit and the linker try backward orbits too. If they are forward only, a real backward object is found and then thrown away at that step. Count the extra trials in the false-alarm estimate.
 4. In the report: backward objects nearer than about 13 au were not searched.
 Do not widen the main speed range for this now.
+
+## After READY (10:30 UTC)
+1. **Do not count the gate fields in the pooled reversed counts.** The local S/N rule and the stricter segment test were set after looking at reversed peaks in S23 1-2, so "0 reversed at 7.5" there is partly built in. Weigh the four unmatched gate-field peaks with the reversed counts of survey fields only, which the frozen code has never seen.
+2. Run worker E's separate stack, with the rule E fixed at 10:13 UTC, on peaks 3 and 4 (S23 1-2 and S19 1-4) before spending more second-epoch time on them. They move at 3.5 and 4.1 px/day, inside the range MIT searched: compare them with the objects and candidates of Han et al. first.
+3. The two injection files were made with different rules (S19 1-2 before the local S/N rule). Repeat both once on `35ee0c5` before `REPORT.md` quotes a depth. Until then: "about 22.0 to 22.2".
