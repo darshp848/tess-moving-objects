@@ -21,3 +21,4 @@ SECTOR 21 cam 1 CCD 1 (searched already) holds 86% of the orbits in February 202
 RULE 2, written before any image at that place was loaded: ZTF difference images +-32 d around MJD 58884 (winter 2020, much deeper), with the orbit cloud of THAT S21 track,
  errors 5 arcsec and 0.8 arcsec/day. Same code. Pass p < 0.01 and S/N >= 5. Test if r 22.4 is found in half of the cases. If it passes, one orbit for both sectors and ZTF
  is fitted and must predict Bok images of 2016 to 2018. If it fails, the S21 link is dropped.
+ 17:29 UTC: a first run took the wrong S21 peak (1440, 1291), because the saved list holds only z 6.5 and more. It was stopped, no result seen. Run again with the right one.

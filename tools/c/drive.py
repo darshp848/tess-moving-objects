@@ -28,7 +28,8 @@ for r in rows:
             except sp.TimeoutExpired: print('CHECK TIMEOUT',q.name,flush=True)
         q.rename(q.with_suffix('.done'))
     git('fetch','-q','origin',check=False)
-    if k in claimed(git('show','origin/survey-e:CLAIMS-E.csv',check=False)):print('skip, claimed by E',k,flush=True);continue
+    who=[b for b in 'bdehjmnpqrstuvw' if any(l.startswith('%d,%d,%d,'%k) for l in git('show',f'origin/survey-{b}:CLAIMS-{b.upper()}.csv',check=False).split('\n'))]
+    if who or ('s%04d_%d_%d.json'%k) in git('ls-tree','-r','origin/lead','--name-only','results',check=False):print('skip, claimed by',who,k,flush=True);continue
     if k not in claimed(C.read_text()):
         with open(C,'a') as f:f.write('%d,%d,%d,'%k+now().strftime('%Y-%m-%dT%H:%M')+'\n')
         push('Claim '+name,'CLAIMS-C.csv')

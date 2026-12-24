@@ -165,5 +165,5 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 34,1,2,slow,fwd,653.3,1672.7,2241.44,128.4936,-2.3804,-3.91,0.33,40.9,8.5,22.9,NEAR 2026 EN130 V 22.1; WEAK 2026 EJ122 V 23.7; WEAK 2026 EB123 V 24.0; WEAK 2026 EC130 V 24.0; WEAK 2015 DS248 V 23.8; REPORTED GCT0610 V 23.7,"Probably 2026 EN130: 12 px from its predicted place, same speed and direction, 39-day arc"
 34,1,2,slow,rev,1854.1,1016.0,2241.44,134.2275,-7.5551,3.05,0.09,47.6,7.6,22.9,nothing known,
 34,1,1,fast,fwd,1034.2,968.6,2241.41,117.4189,-3.8494,-5.68,-0.53,26.0,7.8,22.8,MATCH 2026 AS33 V 22.5,
-34,1,1,slow,fwd,828.9,1784.1,2241.44,117.3656,1.0155,-3.87,-0.12,42.3,10.2,22.3,WEAK 2016 EE391 V 23.5; WEAK 2025 YX24 V 23.3; WEAK 2026 EW138 V 23.7; REPORTED GCT0202 V 23.4; REPORTED GCT0349 V 21.7,
+34,1,1,slow,fwd,828.9,1784.1,2241.44,117.3656,1.0155,-3.87,-0.12,42.3,10.2,22.3,WEAK 2016 EE391 V 23.5; WEAK 2025 YX24 V 23.3; WEAK 2026 EW138 V 23.7; REPORTED GCT0202 V 23.4; REPORTED GCT0349 V 21.7,"REAL AND ALREADY KNOWN: GCT0349 (Cerati, SkyDex; listed as submitted to the MPC). Links with S7 1-1 slow (1428.3, 1933.5) z 16.7: chi2 1.5 for 3; a 57.7, e 0.354, i 21.95, node 239.7, perihelion 231.7 against 58.6, 0.364, 21.93, 239.5, 230.0 in the list"
 34,1,1,slow,rev,456.4,626.7,2241.44,113.8428,-4.8751,2.66,-0.12,55.9,7.9,22.6,nothing known,

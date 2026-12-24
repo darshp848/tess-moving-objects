@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 17:26 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 17:28 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -23,7 +23,6 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
 | S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
 | S48 1-2 | slow | 629.7, 1664.7 | 148.449, 34.6179 at 2622.0 | 3.86, -0.09 | 39.3 | 8.7 | 22.7 | UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2 |
-| S34 1-1 | slow | 828.9, 1784.1 | 117.3656, 1.0155 at 2241.44 | -3.87, -0.12 | 42.3 | 10.2 | 22.3 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -259,7 +258,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S34 1-2 | slow | fwd | 653.3, 1672.7 | -3.91, 0.33 | 8.5 | 22.9 | NEAR 2026 EN130 V 22.1; WEAK 2026 EJ122 V 23.7; WEAK 2026 EB123 V 24.0; WEAK 2026 EC130 V 24.0; WEAK 2015 DS248 V 23.8; REPORTED GCT0610 V 23.7 | Probably 2026 EN130: 12 px from its predicted place, same speed and direction, 39-day arc |
 | S34 1-2 | slow | rev | 1854.1, 1016.0 | 3.05, 0.09 | 7.6 | 22.9 | nothing known |  |
 | S34 1-1 | fast | fwd | 1034.2, 968.6 | -5.68, -0.53 | 7.8 | 22.8 | MATCH 2026 AS33 V 22.5 |  |
-| S34 1-1 | slow | fwd | 828.9, 1784.1 | -3.87, -0.12 | 10.2 | 22.3 | WEAK 2016 EE391 V 23.5; WEAK 2025 YX24 V 23.3; WEAK 2026 EW138 V 23.7; REPORTED GCT0202 V 23.4; REPORTED GCT0349 V 21.7 |  |
+| S34 1-1 | slow | fwd | 828.9, 1784.1 | -3.87, -0.12 | 10.2 | 22.3 | WEAK 2016 EE391 V 23.5; WEAK 2025 YX24 V 23.3; WEAK 2026 EW138 V 23.7; REPORTED GCT0202 V 23.4; REPORTED GCT0349 V 21.7 | REAL AND ALREADY KNOWN: GCT0349 (Cerati, SkyDex; listed as submitted to the MPC). Links with S7 1-1 slow (1428.3, 1933.5) z 16.7: chi2 1.5 for 3; a 57.7, e 0.354, i 21.95, node 239.7, perihelion 231.7 against 58.6, 0.364, 21.93, 239.5, 230.0 in the list |
 | S34 1-1 | slow | rev | 456.4, 626.7 | 2.66, -0.12 | 7.9 | 22.6 | nothing known |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found

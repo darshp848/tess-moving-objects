@@ -43,7 +43,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
-"""+'\n'.join(f"| S{p[0]} {p[1]}-{p[2]} | {p[3]} | {p[5]}, {p[6]} | {p[8]}, {p[9]} at {p[7]} | {p[10]}, {p[11]} | {p[12]} | {p[13]} | {p[14]} | {p[16]} |" for p in pk if p[4]=='fwd' and 'MATCH' not in p[15] and 'ARTEFACT' not in p[16])+f"""
+"""+'\n'.join(f"| S{p[0]} {p[1]}-{p[2]} | {p[3]} | {p[5]}, {p[6]} | {p[8]}, {p[9]} at {p[7]} | {p[10]}, {p[11]} | {p[12]} | {p[13]} | {p[14]} | {p[16]} |" for p in pk if p[4]=='fwd' and 'MATCH' not in p[15] and 'ARTEFACT' not in p[16] and not any(w in p[16] for w in ('ALREADY KNOWN','Probably','probably that')))+f"""
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -59,7 +59,7 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
-Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC isolated tracklets. Its extra list of recently reported objects without a designation is not included here.
+Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC isolated tracklets. Its extra list of recently reported objects (SkyDex, GCT, Giorgi) was added at 12:50 UTC; fields S22 1-3, S9 1-4, S4 1-3 and S4 1-4 are being checked again with it.
 
 | Field | Range | Direction | x, y | vx, vy | z | V | Known object | Note |
 |---|---|---|---|---|---|---|---|---|
