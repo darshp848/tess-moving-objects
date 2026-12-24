@@ -25,4 +25,4 @@ Heliocentric, JD 2458941.25 TDB. Fit B: 0.02 arcsec on both axes of all places, 
 Error of the place on the sky in April 2027: 0.13 arcsec east, 0.09 north (0.07 before).
 
 **What it means.** The orbit moves by less than 0.2 of its old error. The status of A1 does not change. The larger errors should be quoted.
-**Not tested.** The real size of both effects on these chips; the air above the telescope (10 to 30 mas in 30 s in the paper); the two sums of errors for one night. The errors are still those of a fit.
+**Not tested.** The real size of both effects on these chips; the air above the telescope (10 to 30 mas in 30 s in the paper). The errors are still those of a fit.
