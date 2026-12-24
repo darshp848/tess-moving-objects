@@ -9,5 +9,8 @@
  "0027_1_3 fast fwd 1533 1955": "Small point source, weak in single parts, steady growth; close to the threshold",
  "0020_1_2 fast fwd 738 732": "Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list",
  "0020_1_2 slow fwd 683 334": "Clean point source, odd and even bins agree, straight growth in both orbits",
- "0020_1_2 slow fwd 435 353": "Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6)"
+ "0020_1_2 slow fwd 435 353": "Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6)",
+ "0039_1_1 slow fwd 523 -1": "On pixel row 0: edge residue",
+ "0039_1_1 slow fwd 1198 1": "On pixel row 0: edge residue",
+ "0039_1_1 slow fwd 1260 -0": "On pixel row 0: edge residue"
 }

@@ -8,6 +8,8 @@ Updated 15:14 UTC, 24 Dec 2026.
 - S27 1-3: the first try stopped when a request for TESS's position was reset (start of the search, after load and cleaning had finished). The second try went on from the finished steps with the same command.
 - **14:48 UTC, order changed:** S39 1-1 and 1-2 (part A, group 4) are moved to the front. Session P's boxes for my S12 1-4 fast peak (529, 703), z 9.8, lie on them: 48% of the orbits on 1-1 (x 1235 to 2014, y 706 to 1131), 47% on 1-2 (x 16 to 1199, y 685 to 1153), 10.0 to 11.9 px/day. The boxes were written at 13:58 UTC (`BOXES.csv` on `linker`), before either field was loaded. A match needs z >= 6.5 inside the box widened by 15 px, the speed within 0.5 px/day, and one orbit for both.
 - Session K found nothing for that peak. For the two slow peaks it lists only weak entries (S12 1-4: GCT0301, 2.7 px; S19 1-3: GCT0438, 12.9 px). Such entries turn up near shifted tracks too, so these are not matches.
+- **Second-sector test of S12 1-4 fast (529, 703), part 1, 15:13 UTC: no match on S39 1-1.** One peak lies in the box with the right speed: (1606.6, 840.3), z 6.55, velocity (-10.08, -2.67). No single orbit fits both (chi-square 783 for 3 degrees of freedom, `tools/j/pair.py` with worker C's linker), and its own distance, 9.8 au, does not agree either. None of the 41 forward peaks of z >= 6.5 on that CCD links. This covers 48% of the orbits; S39 1-2 (47%) follows. The expected S/N there was only about 8, so a miss is weak evidence.
+- S39 1-1, slow range: all three forward peaks over 7.5 (and most of the weaker ones) lie on pixel row 0. This is an effect of the CCD edge, not three objects.
 
 ## For sessions F, G and K: open peaks of this part (15:00 UTC)
 | Field | x, y | z | Why |
@@ -57,9 +59,9 @@ Total slow, 9 fields, forward/reversed: z 6.5 78/33, z 7.0 37/7, z 7.5 24/2.
 | 0020_1_2 | fast | fwd | 737.8 | 731.7 | 1855.67 | 8.58 | -0.35 | 14.7 | 13.1 | 22.2 | 0.87 | - | none | Clean point source in all six parts, odd and even bins agree, straight growth in both orbits. Best peak of this list |
 | 0020_1_2 | slow | fwd | 682.8 | 333.8 | 1855.70 | 5.04 | 0.69 | 28.0 | 9.7 | 22.5 | 0.96 | - | none | Clean point source, odd and even bins agree, straight growth in both orbits |
 | 0020_1_2 | slow | fwd | 435.5 | 352.7 | 1855.70 | 3.31 | -0.07 | 52.5 | 8.5 | 22.7 | 0.93 | - | weak GCT0346, 2.4 px | Point source, seen weakly in all six parts, straight growth; even bins stronger than odd (5.8 against 3.6) |
-| 0039_1_1 | slow | fwd | 523.0 | -0.7 | 2375.78 | -4.70 | 0.30 | 27.1 | 8.9 | 20.9 | 0.81 | - | not yet |  |
-| 0039_1_1 | slow | fwd | 1197.7 | 0.8 | 2375.78 | -2.67 | -0.11 | 73.6 | 9.3 | 20.7 | 0.93 | - | not yet |  |
-| 0039_1_1 | slow | fwd | 1259.7 | -0.1 | 2375.78 | -1.67 | 0.05 | 88.9 | 8.0 | 21.3 | 0.86 | - | not yet |  |
+| 0039_1_1 | slow | fwd | 523.0 | -0.7 | 2375.78 | -4.70 | 0.30 | 27.1 | 8.9 | 20.9 | 0.81 | - | not yet | On pixel row 0: edge residue |
+| 0039_1_1 | slow | fwd | 1197.7 | 0.8 | 2375.78 | -2.67 | -0.11 | 73.6 | 9.3 | 20.7 | 0.93 | - | not yet | On pixel row 0: edge residue |
+| 0039_1_1 | slow | fwd | 1259.7 | -0.1 | 2375.78 | -1.67 | 0.05 | 88.9 | 8.0 | 21.3 | 0.86 | - | not yet | On pixel row 0: edge residue |
 | 0039_1_1 | slow | rev | 1292.7 | 7.5 | 2375.78 | 3.83 | -0.33 | 51.2 | 7.6 | 20.8 | 0.85 | - | - |  |
 | 0039_1_1 | slow | rev | 1433.6 | 2.9 | 2375.78 | 3.17 | -0.12 | 54.2 | 8.1 | 21.0 | 0.87 | - | - |  |
 
