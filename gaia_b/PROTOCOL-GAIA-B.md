@@ -28,3 +28,5 @@ Input: A's reduced files, folders 580 to 1530 only. Linker: version 2, same acce
 R1 232 to 252; -10 to +2. R2 262 to 274; -8 to +4 (the densest part). R3 282 to 302; -10 to +4.
 If a box gives more than 400,000 pairs, only detections brighter than the G limit that brings it below that number are used, and the limit is reported.
 A link that matches no known object is reported to A by number only, with its counts, until A's rules have been applied to it.
+
+**24 December 2026, 12:45 UTC.** R2 and R3 are run with pair-and-pair seeds only: the pair-and-single seeds need more than 30 minutes per field here and the survey share needs the processor. In R1 they added nothing to the accepted links. R2 is cut at G 19.3 (265,026 pairs); at 19.5 it has 1.3 million. R1 and R3 go to G 21. R1 has been named already (23 accepted, 23 known); R2 and R3 have not.
