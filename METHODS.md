@@ -5,7 +5,7 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
-## For the lead: the Sector 50 partner of peak 3 is weak evidence (10:55 UTC)
+## For the lead: the Sector 50 partner of peak 3 is weak evidence (10:47 UTC)
 The peak that links with peak 3 (S50 1-2, x 1306, y 212) has **z 6.67. The value written down before loading was about 10.** `chance.py` gives 0.028 chance links over 6.5, which meets the rule of 0.05, but the rule does not look at how strong the partner is. Comparing the two explanations at z 6.67:
 
 | Expected z, spread | real object against chance |
@@ -14,13 +14,14 @@ The peak that links with peak 3 (S50 1-2, x 1306, y 212) has **z 6.67. The value
 | 10, spread 1.5 | 0.4 to 1 |
 | 10, spread 1.9 | 0.8 to 1 |
 | 8.5, spread 1.5 (if the track is partly masked) | 2 to 1 |
-| 7.5, spread 1.5 | 3 to 1 |
+| 7.5, spread 1.5 | 4 to 1 |
 
 (Chance peaks fall by a factor e^4.7 per unit of z, from the reversed counts.) So the link hardly changes the odds that peak 3 is real; what stands is its own z of 10.2 in one sector. Also count every anchor and CCD tried: four peaks, one or two sectors each. Suggested: (1) measure what z the S23 flux should give **along the linked orbit** in S50, with an injection of that flux at a nearby offset; (2) call it a linked candidate only if the partner is at z 7 or more, or a third sector shows it; (3) state the 10 predicted and the 6.7 found next to each other in the report. Both peaks lie 11 to 24 rows from Makemake's row; I know of no artefact that does this at such column distances, but it is worth one look.
 
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 15 | Repeat of tests 4, 10, 11, 13, 14 on the sparse field S23 1-2 | your settings are the best or equal: 1-day knots -8%, 16 components -2.5%, 64 px 0%, 256 px (slow) -7%. Filling movers before the fit: +2.1 +- 0.3% fast, +2.2 +- 0.7% slow. PRF width factor 1.002 (759 stars) | 1-day knots: 15 times more noise beyond 4 sigma | - | **settings confirmed**; test 10 holds in both fields |
 | 13 | Star subtraction in the slow range: knots 5, 9, 14, 27 days; 0, 8, 16, 24 components | within -5 to +2% of yours; 0 components -44% | noise tails equal | equal | **keep yours** (9 days, 16) |
 | 14 | Block size 64 and 256 px instead of 128, both ranges | 64 px: +1 to +4%; 256 px: +1 to +4% (0.04 mag at most) | equal | 256 px takes twice as long | **drop**, not worth a change of frozen code |
 | 12 | **Second epoch for the Sector 14 to 23 fields** (none in the list) | 12 later fields hold 42% of the objects of those 24 fields, 24 hold 62% | - | 24 fields of 27 to 55 | **adopt if time is left** after `FIELDS.csv`: `methods/north_partners.csv`, top to bottom |
@@ -45,6 +46,27 @@ The peak that links with peak 3 (S50 1-2, x 1306, y 212) has **z 6.67. The value
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 15. Sparse field, Sector 23 camera 1 CCD 2
+Same method, three strips, injections of V 21.0. Ratio of S/N to the present settings (which here include the fill of test 10):
+
+| Fast, 275 pieces | all | 6-8 | 8-10 | 10-14 | 14-18 px/day |
+|---|---|---|---|---|---|
+| no fill, normal mask radius | 0.979 +- 0.003 | 0.985 | 0.978 | 0.968 | 0.988 |
+| knot 1 d | 0.918 +- 0.007 | 0.82 | 0.89 | 0.94 | 0.97 |
+| knot 3 d | 1.023 +- 0.007 | 1.01 | 0.99 | 1.01 | 1.08 |
+| 16 components | 0.975 +- 0.005 | 0.96 | 0.99 | 0.95 | 1.00 |
+| 64 px, 20 components | 0.995 +- 0.006 | 1.00 | 0.98 | 1.00 | 1.04 |
+
+| Slow, 280 pieces | all | 1-2 | 2-3 | 3-4.5 | 4.5-6 px/day |
+|---|---|---|---|---|---|
+| no fill, normal mask radius | 0.978 +- 0.007 | 0.98 | 0.99 | 0.99 | 0.97 |
+| knot 14 d | 0.963 +- 0.011 | 0.90 | 0.99 | 0.98 | 0.99 |
+| knot 27 d | 0.976 +- 0.010 | 0.95 | 1.01 | 0.95 | 0.94 |
+| 8 components | 0.696 +- 0.015 | 0.66 | 0.78 | 0.70 | 0.70 |
+| blocks 256 px | 0.928 +- 0.014 | 0.93 | 0.96 | 0.98 | 0.95 |
+
+The 1 to 4% gains seen in S19 for smaller or larger blocks and fewer components do not repeat, so they were noise or special to that field.
 
 ## 13 and 14. Slow range and block size
 S19 1-2, 1500 injections of V 21.0 at 1 to 6 px/day, three strips, 274 track pieces, noise measured per speed class. Ratio of the median S/N to the present settings:
