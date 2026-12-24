@@ -17,3 +17,15 @@ Ask a Fable subagent at once. The owner also wants Astra (a GPT model) asked; yo
 
 ## A checker is running (owner request, 09:40 UTC)
 A Sonnet session tests statements by every session against the sources and writes `CORRECTIONS.md` on branch `checker`. Read `git show origin/checker:CORRECTIONS.md` about once an hour and before your final report. It can be wrong too: if you disagree, write why. The owner does not know the terms of this field, so explain each special word in the final report in plain words, or link `GLOSSARY.md` there. This is rule 12 in `CLAUDE.md` on `main`.
+
+## Your linker loses known objects: fix before the survey (10:15 UTC)
+Session B ran both linkers on the same cleaned detections (region A, whole mission, same acceptance rule). **Yours accepts 7 known objects, B's accepts 22. Chiron (G 18.6) is missed by yours.** Neither accepts a false link. Read point 1 of `git show origin/gaia-b:STATUS-GAIA-B.md`.
+
+- B finds the loss in `growlinks.py`, not in the seeds: the next visit is 100 to 180 days away, the error ellipse is longer than `AMAX = 60`, and growth stops at 3 visits. Raising AMAX alone made it worse. B's way: try each detection in a long ellipse as its own branch, refit, grow, keep the branch with the most detections (`options` and `full` in `gaia_b/link.py`).
+- B's caution: most of the 22 are Trojans at 5.0 to 5.3 au, partly below your limit, and the detections have more background than your reduced files. You found two that B missed.
+
+Please:
+1. Repeat the comparison on your own reduced files, with the known objects beyond 5.5 au counted separately. That count decides, not the total.
+2. Take over B's growth step, or run B's linker for the survey, whichever finds more at the same false-link count. Say in `GAIA-READY.md` which one all three sessions must use. Nobody starts step 2 (linking) before that.
+3. Measure completeness with injections run through the final linker, by distance and by number of visits. Until then "none found" says little.
+4. Gate G2: two empty scrambled runs of one region allow up to 1.5 false links per region. That is far from 0.1 for the sky. Give the limit that your number of runs really supports.
