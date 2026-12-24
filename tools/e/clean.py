@@ -9,7 +9,8 @@ from astropy.io import fits
 from astropy.wcs import WCS
 from concurrent.futures import ProcessPoolExecutor
 warnings.filterwarnings('ignore')
-DIR=sys.argv[1]; NY=NX=2048; NPC=8; SN=400.; SD=1000.; CLIP=8.
+DIR=sys.argv[1]; NY=NX=2048; ROWS=tuple(map(int,os.environ.get('ROWS','0,2048').split(',')))   # clean only these CCD rows (whole blocks of 128)
+NPC=8; SN=400.; SD=1000.; CLIP=8.
 meta=json.load(open(DIR+'/bins.json')); T=np.array([b['t'] for b in meta['bins']]); NT=len(T)
 raw=np.memmap(DIR+'/cube.f4','f4','r',shape=(NT,NY,NX))
 INJ=json.load(open(sys.argv[2])) if len(sys.argv)>2 else None
@@ -121,9 +122,9 @@ if __name__=='__main__':
     medblocks(np.zeros((9,2,2),'f4'),np.array([[0,9]]))
     os.environ['OPENBLAS_NUM_THREADS']='1'
     with ProcessPoolExecutor(3) as ex:
-        for y in ex.map(block,range(0,NY,128) if not RES else []): print('rows',y,round(time.time()-t0),flush=True)
+        for y in ex.map(block,[y for y in range(0,NY,128) if y<ROWS[1] and y+128>ROWS[0]] if not RES else []): print('rows',y,round(time.time()-t0),flush=True)
     yy,xx=np.mgrid[0:NG,0:NG]; wd=g.wcs_pix2world(np.c_[xx.ravel(),yy.ravel()],0); xy=w.all_world2pix(wd,0,quiet=True); MAP=np.array([xy[:,1],xy[:,0]])
-    B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=B[::40].astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
+    B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=B[::40,max(ROWS[0],0)//128*128:ROWS[1]].astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
     print('project; one-bin noise of a point source (e-/s)',1/np.sqrt(DREF),flush=True)
     with open(DIR+f'/nd{TAG}.i2','wb') as f: f.truncate(2*2*NT*NG*NG)
     with ProcessPoolExecutor(4) as ex: list(ex.map(project,range(NT),chunksize=8))

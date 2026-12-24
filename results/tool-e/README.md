@@ -46,3 +46,16 @@ Improved code: 3.5 day median windows and cubic interpolation. On 55 injections 
 Both codes use the same pixels, so a high E value removes faults of one code. It does not remove chance alignments of real noise, and it is not a second detection.
 
 **Rule for survey peaks, fixed 24 Dec 2026, 10:13 UTC, before any survey field:** E S/N of 6.0 or more, with no quarter holding more than 60% of the summed quarter S/N, is "supported by the separate code". Below 6.0 is "not supported". The 6.0 comes from the 12 reversed peaks above. Injections at T 21.0 to 21.4 (V about 21.7 to 22.0) pass 6.0 in 9 of 12 cases, and at T 21.4 to 21.8 in 3 of 11, so "not supported" does not rule out a faint object.
+
+## Peak 1 again with the improved code (10:32 UTC)
+
+These replace the Sector 19 camera 1 CCD 1 numbers above; the JSON files and pictures in this folder are the new ones.
+
+| Peak | Lead S/N (first version) | E S/N | E reversed |
+|---|---|---|---|
+| 2007 RG283 (known) | 31.1 | 32.2 | 2.7 |
+| 1840, 1507 (peak 1) | 10.5 | 7.0 | 3.1 |
+| 433, 210 | 7.6 | 6.8 | 3.9 |
+| 1658, 1805 | 7.0 | 5.0 | 3.0 |
+
+Peak 1 passes the 6.0 rule, but so does the weaker peak at 433, 210. My code therefore does not set peak 1 clearly apart from peaks near the lead's threshold. Parallax test: best distance 5 au, S/N 10.7 (not divided) with TESS's orbit in the path, 7.8 without it at that distance, 6.1 at infinite distance.
