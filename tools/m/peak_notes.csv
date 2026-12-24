@@ -64,16 +64,16 @@ s0096_1_1,slow,651,"**A18, linked candidate in four sectors** (S28 1-1 (526, 108
 s0096_1_1,fast,1905,at the threshold; reversed peaks reach 7.25 here. One sector,open
 s0095_1_2,slow,1748,"TNO-4 of Han et al. 2026, fourth sector, in the box written before",known
 s0095_1_2,slow,1749,"TNO-4 of Han et al. 2026, fourth sector, in the box written before",known
-s0095_1_2,fast,145,"unmatched, clean and steady point source, leaves the CCD at x = 0; 15 px/day. One sector",open
-s0095_1_2,fast,1518,"unmatched, point-like; odd 7.3, even 4.8. One sector",open
-s0095_1_2,fast,1519,"unmatched, point-like; odd 7.3, even 4.8. One sector",open
+s0095_1_2,fast,145,"**pair G, linked candidate in two sectors** (S95 1-2 (145, 1177), S106 1-2 (906, 146)): 7.8 au, a 10.7, e 0.28, i 27.5; not checked from the ground. `results/followup/m_pairGH.md`",open
+s0095_1_2,fast,1518,"**pair H, linked candidate in two sectors** (S95 1-2 (1518, 1557), S106 1-2 (1963, 364)): 9.8 au, a 16.7, e 0.42, i 21.6; not checked from the ground. `results/followup/m_pairGH.md`",open
+s0095_1_2,fast,1519,"**pair H, linked candidate in two sectors** (S95 1-2 (1518, 1557), S106 1-2 (1963, 364)): 9.8 au, a 16.7, e 0.42, i 21.6; not checked from the ground. `results/followup/m_pairGH.md`",open
 s0106_1_2,slow,692,"**A18, linked candidate in four sectors**, in the box written before (x 694, y 760, 4.2 px/day)",open
 s0106_1_2,slow,693,"**A18, linked candidate in four sectors**, in the box written before (x 694, y 760, 4.2 px/day)",open
 s0106_1_2,fast,2036,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1426,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,777,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1299,not looked at one by one: crowded with asteroid trails,open
-s0106_1_2,fast,905,"not looked at closely; an orbit fits it and S95 1-2 fast (145, 1177) (7.8 au), 1 of 31 tried: weak",open
+s0106_1_2,fast,905,"**pair G, linked candidate in two sectors** (S95 1-2 (145, 1177), S106 1-2 (906, 146)): 7.8 au, a 10.7, e 0.28, i 27.5; not checked from the ground. `results/followup/m_pairGH.md`",open
 s0106_1_2,fast,1430,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1153,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1240,not looked at one by one: crowded with asteroid trails,open
@@ -89,12 +89,12 @@ s0106_1_2,fast,1267,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,314,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1011,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,313,not looked at one by one: crowded with asteroid trails,open
-s0106_1_2,fast,1963,not looked at one by one: crowded with asteroid trails,open
+s0106_1_2,fast,1963,"**pair H, linked candidate in two sectors** (S95 1-2 (1518, 1557), S106 1-2 (1963, 364)): 9.8 au, a 16.7, e 0.42, i 21.6; not checked from the ground. `results/followup/m_pairGH.md`",open
 s0106_1_2,fast,2037,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1427,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,778,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1300,not looked at one by one: crowded with asteroid trails,open
-s0106_1_2,fast,906,"not looked at closely; an orbit fits it and S95 1-2 fast (145, 1177) (7.8 au), 1 of 31 tried: weak",open
+s0106_1_2,fast,906,"**pair G, linked candidate in two sectors** (S95 1-2 (145, 1177), S106 1-2 (906, 146)): 7.8 au, a 10.7, e 0.28, i 27.5; not checked from the ground. `results/followup/m_pairGH.md`",open
 s0106_1_2,fast,1431,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1154,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1241,not looked at one by one: crowded with asteroid trails,open
@@ -109,4 +109,4 @@ s0106_1_2,fast,1620,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1268,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,315,not looked at one by one: crowded with asteroid trails,open
 s0106_1_2,fast,1012,not looked at one by one: crowded with asteroid trails,open
-s0106_1_2,fast,1964,not looked at one by one: crowded with asteroid trails,open
+s0106_1_2,fast,1964,"**pair H, linked candidate in two sectors** (S95 1-2 (1518, 1557), S106 1-2 (1963, 364)): 9.8 au, a 16.7, e 0.42, i 21.6; not checked from the ground. `results/followup/m_pairGH.md`",open

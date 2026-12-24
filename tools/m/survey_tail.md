@@ -22,11 +22,12 @@
 - Several ground images of pair E were looked at twice, first with other regions, so the later looks are not fully blind. The helper's first test for spread-out light and its difference test were faulty; both are marked so in `m_pairE.md`.
 - Between 17:15 and 17:23 UTC the machine ran out of memory and one process was killed. It belonged to the helper for pair E and had used 5.1 GB. The search went on and no result file is incomplete.
 
-- S106 1-2, fast range: 18 forward and 4 reversed peaks of z 7.5 or more. Most lie near bright asteroids and move the way asteroids do. They were not looked at one by one. In the large boxes of the two S95 fast peaks one peak each fits an orbit: (906, 146) z 8.7 for S95 (145, 1177), and (1963, 364) z 7.4 for S95 (1518, 1557), out of 31 and 19 tried. With so many peaks this is weak.
+- S106 1-2, fast range: 18 forward and 4 reversed peaks of z 7.5 or more. Most lie near bright asteroids and move the way asteroids do. They were not looked at one by one. I first called the two links with S95 (pairs G and H) weak for this reason. Pictures and a measured chance rate did not support that word, and it was withdrawn at 19:01 UTC.
 
 ## What was not checked
 - Completeness was not measured in these fields. The limits are scaled from one full blind test in Sector 22 camera 1 CCD 4.
 - The full known-object check, with objects announced since November 2026, is session K's work (`KNOWN.csv` on `known-desk`). I compared my peaks with its list of 18:35 UTC, and used the pipeline's list and the nearest comets and distant bodies myself. Weak matches there are named in the table or are not clear.
+- Pairs G and H: no ground image, no test for crossing asteroids, camera copies or map errors. Session K has not seen them.
 - Ground images were looked at only for A24, A20 and A18. Many listed exposures were not opened. The places of A24 and A20 were measured twice, by two helpers of this session. A18 has no place from the ground.
 - I made no test for a copy made inside the camera. Session `safeguards` did (`SAFEGUARDS.md` on its branch): no copy found for A18 (S28, S68) and A20 (S1, S29; one brief flag in S29). It also finds that an e near 1, as for A18, is typical of chance links and rare among true ones. That was written before the third sector of A18 was known to it, as far as its text shows. A24 and S96 1-1 were not tested for copies.
 - The errors of the TESS sky map are not in the joint orbits. For A18 they matter most. No TESS peak was stacked with separate code, except S27 1-4 fast (80, 1174).
