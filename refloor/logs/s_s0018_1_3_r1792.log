@@ -6,3 +6,6 @@
 15s search slow tiles 8/8 top {1: 6.0, -1: 7.1}
 s0018_1_3_r1792 real 46 s {'6.0': {'fwd': {'6.5': 1, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 1, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 1, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 1, '7.5': 0, '8': 0}}}
   BOX A11 {'6.0': [{'x': 867.16, 'y': 1973.48, 'vx': -4.04, 'vy': -0.11, 'delta': 32.14, 'z': np.float32(9.02), 'z0': 9.03, 'good': True, 'known': []}], '5.0': [{'x': 867.16, 'y': 1973.48, 'vx': -4.04, 'vy': -0.11, 'delta': 32.14, 'z': np.float32(9.02), 'z0': 9.03, 'good': True, 'known': []}]}
+  PLACE {'dir': 'place', 'who': 'A11', 'x': 867.1, 'y': 1973.5, 'base': 9.36, 'fixed': 10.12, 'raw_base': 10.24, 'raw_fixed': 12.84, 'controls': 300, 'unit_base': 1.114, 'unit_fixed': 1.278, 'sens': 18.66, 'sens_copies': 18.13, 'flux': 0.5422, 'flux_err': 0.0536, 'best_control_fixed': 2.57}
+  rescored 3 tracks 10 s
+FINISHED s0018_1_3_r1792 55 s 18:05:37

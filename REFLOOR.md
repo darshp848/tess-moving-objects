@@ -24,7 +24,7 @@ Interim state of 18:05 UTC, 24 December 2026. Work goes on; rules and predicted 
 | Field | Object or first peak | Predicted place (share of orbits) | Blind, floor 5.0 | Planted objects found over 6.5, floor 5.0 and 6.0 | Forced: fixed (base) |
 |---|---|---|---|---|---|
 | S2 1-1 | C48 | x 916 to 1846, y 833 to 910 (100%) | nothing | 62 and 61 of 64, median z 8.9 at V 22.1 | - |
-| S18 1-3, rows 1792 to 2048 | A11 | 867, 1974 | (867.2, 1973.5) z 9.02 | - | - |
+| S18 1-3, rows 1792 to 2048 | A11 | 867, 1974 | (867.2, 1973.5) z 9.02 | - | 10.12 (9.36); planted ? (?); highest of 300 copies 2.57 |
 | S19 1-4 | 2003 UP292 | 70, 843 | nothing | - | - |
 | S19 1-4 | A3 | 72, 1900 | (71.9, 1900.3) z 9.84 | - | 10.36 (10.19); planted ? (?); highest of 300 copies 3.05 |
 | S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | 64 and 64 of 64, median z 13.0 at V 21.6 | - |
