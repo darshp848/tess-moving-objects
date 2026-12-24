@@ -39,6 +39,8 @@ S28 1-1 slow (526.5, 1089.4), V about 21.5, and S68 1-2 slow (629.8, 922.7), V a
 - **Doubts.** The fit sits at the limit that the method allows, so two different objects, or an error in one track, are possible. An outward path with a perihelion near 23 au and e near 1 is unusual, which asks for more proof, not less. No ghost test and no ground image yet.
 - **Known objects:** none in the MPC file of 23 December near either place; none of the 3,117 reported orbits in session D's list has this plane, except three Kuiper belt objects 0.7 to 1.6 deg away in plane with other distances; no comet of the JPL list within 7 deg of the S68 place at a like speed; JPL's own search finds nothing within 0.12 deg of the S28 place. Han et al. 2026 list no such object. Session K has not checked the pair.
 
+**Claim, 16:47 UTC: worker M takes the ground follow-up of pair E** (files `results/followup/m_pairE*`). Sessions F, G and the lead: please leave it, or say so here if you already have it.
+
 **Deciding test, rule as before (forward slow peak of z 6.5 or more, box widened by 15 px, speed within 0.5 px/day).** An object of this brightness should reach z of about 15 or more.
 
 | Sector | Orbits on the CCD | x (95%) | y (95%) | px/day |
