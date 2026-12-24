@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 17:15 UTC, 24 Dec 2026.
+Updated 17:26 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -23,6 +23,9 @@ Updated 17:15 UTC, 24 Dec 2026.
 - 16:49 UTC: next field S44 2-3, a second-epoch run for S19 1-3 slow (53, 262), z 10.3, about 65 au. Session P's box of 13:58 UTC holds 100% of its orbits: x 902 to 972, y 64 to 752, 2.1 to 2.6 px/day. Same match rule as before.
 - **S44 2-3 (second epoch, on the ecliptic): fast range abandoned at 17:15 UTC.** The search ended, but it left 15,084 forward and 8,666 reversed raw peaks from bright main-belt asteroids, and removing the duplicates would have used up the time left. No fast result exists for it. The slow range, which holds the box, is run on the same cube with the pipeline's own option `slow`.
 - **Known objects that were missed, all my fields, V < 21.5** (checked 17:10 UTC): in the fast range near-Earth asteroids at 1.4 to 1.6 au (2021 LN8, 2015 TP237, 2020 OM92, 2014 AD17), which the grid does not hold (it starts at 4.5 au), and objects on the CCD for part of the sector (2015 PN291, 2006 VA, 2020 KY7, C/2020 S4). C/2024 C2 in S47 1-2 (V 21.0 by the list) was not found; not explained. In the slow range: **(28978) Ixion, V 19.4, in S39 1-3 was missed.** It ran 90 to 200 px from Alnasl (gamma Sgr, V 3.0), which lies just off the CCD edge, so that corner is probably blind. 2011 HP83 (V 20.7) had z 6.6 in S39 1-1 and nothing in S12 1-1; 2013 JW63 z 6.8 and 2002 GN32 nothing in S12 1-4 (both V 21.5). These are crowded, shallow fields. 2004 XA192 was on S47 1-2 for five days only.
+- **S19 1-3 slow (53, 262), z 10.3: no match on S44 2-3** (17:25 UTC, `tools/j/pair_s19_s44.py`, on the peak lists before duplicate removal and local scaling). One peak lies in the box with the right speed: (956.6, 692.3), z 8.3, 69 au by its own path against 65 au in S19. No single orbit fits both: chi-square 19.8 for 3 degrees of freedom, probability 0.0002, below the fixed limit of 0.001, and the joint orbit would need 49 au. By the rule it is not a link. The box held 100% of the orbits, but the field is on the ecliptic and full of asteroids (20 distinct forward and 8 reversed peaks over 7.5 before local scaling), so its loss there may be larger than its depth says. This counts against the peak.
+- S44 2-3, slow range: the final list was not made either. Duplicate removal was still running after 9 minutes, and I stopped it at 17:27 UTC once the box was answered. The raw slow peaks (z >= 6.5, before duplicate removal and local scaling) are in `results/part-a/checks-j/s0044_2_3_raw/`. The field counts as not done.
+- 17:27 UTC: S98 1-4 started, a second-epoch field for session P's boxes of S32 1-3 slow (731, 552) z 13.6, fast (1044, 563) z 9.5 and (836, 557) z 10.3, written at 14:39 UTC and later.
 
 ## For the lead and sessions F, G, K and Q: linked peaks of S20 1-2 (16:35 UTC)
 Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No ground work done here, nobody has claimed it.
@@ -35,7 +38,7 @@ Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No 
 
 Known objects: nothing in JPL's database has the orbit of A or B; session K found nothing at the S20 places. Not compared yet: the lists of recent reports against the joint orbits.
 
-Other open peaks: S12 1-4 fast (529.3, 703.4) z 9.8, not found again in S39 1-1 and 1-2 (95% of its orbits); S12 1-4 slow (917.3, 1765.0) z 8.7, not found in S39 1-4 (66% of its orbits); S19 1-3 slow (53.1, 262.4) z 10.3.
+Other open peaks: S12 1-4 fast (529.3, 703.4) z 9.8, not found again in S39 1-1 and 1-2 (95% of its orbits); S12 1-4 slow (917.3, 1765.0) z 8.7, not found in S39 1-4 (66% of its orbits); S19 1-3 slow (53.1, 262.4) z 10.3, not found again in S44 2-3 (100% of its orbits).
 
 
 ## Fields
@@ -57,6 +60,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0047_1_2 | 42/42, 4/4, **0/2** | C/2024 C2 (PANSTARRS) V 21.0 not found | 39 | 11/3, 4/0, **2/0** | (230965) 2004 XA192 V 19.7 not found | 31 |
 | 0033_1_1 | 71/61, 7/8, **3/0** | C/2011 KP36 (Spacewatch) V 20.1 z 32.2 | 35 | 13/8, 8/1, **5/0** | (547893) 2010 WN75 V 21.6 z 16.5; 2012 VB116 V 22.0 z 10.4; (523764) 2014 WC510 V 22.1 z 9.4; (523761) 2014 WU509 V 22.1 z 10.1; 2012 YF12 V 22.3 z 7.7 | 30 |
 | 0044_2_3 | not done | | | not done | | |
+| 0098_1_4 | not done | | | not done | | |
 
 Total fast, 13 fields, forward/reversed: z 6.5 530/448, z 7.0 79/47, z 7.5 22/4.
 
