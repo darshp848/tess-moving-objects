@@ -7,7 +7,7 @@ position error is compared with the best S/N in same-sized regions elsewhere in 
 """
 import argparse, concurrent.futures as cf, io, json, math, os, re, sys, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from archives import get, search_motion, orbit_from_motion, family, ephem, jpl_radec
+from archives import get, exposures, search_motion, orbit_from_motion, family, ephem, jpl_radec
 from astropy.io import fits
 from astropy.wcs import WCS
 from scipy.ndimage import map_coordinates, uniform_filter
@@ -32,6 +32,8 @@ def load(x, ra, dec, half):
     s = 10 ** (.4 * (h.header['MAGZP'] - ZP0 - NZ.get(x['filt'], 0))); w = np.where(bad, 0, 1 / sd ** 2); d = np.where(bad, 0, d - med)
     k = psf[::-1, ::-1]
     psi = s * fftconvolve(d * w, k, 'same'); phi = s * s * np.clip(fftconvolve(w, k * k, 'same'), 0, None)
+    m5 = ZP0 - 2.5 * math.log10(5 / math.sqrt(max(np.median(phi[~bad]), 1e-9)))
+    if not 17.5 < m5 < 21.7: raise ValueError(f'image depth {m5:.1f} not credible (blank fill or cloud)')
     e = phi < .3 * np.median(phi[~bad]); psi[e] = 0; phi[e] = 0          # image edges and masked places
     n = np.arange(-half, half + 1.); E, N = np.meshgrid(n, n)
     X, Y = WCS(h.header).world_to_pixel_values(ra + E / 3600 / math.cos(math.radians(dec)), dec + N / 3600)
@@ -56,14 +58,20 @@ def stack(psi, phi, sx, sy, pad):
     return sn, bt
 
 
-def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 60.), clip=8., verbose=True):
+def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 60.), clip=8., fine=None, verbose=True):
     """epos: position error radius (arcsec). evel: velocity error (arcsec/day, each axis)."""
-    rows, fam = search_motion(ra, dec, mjd, rate, pa, None, days)
+    if fine is None:
+        rows, _ = search_motion(ra, dec, mjd, rate, pa, None, days)
+        fine = family(ra, dec, mjd, rate, pa, np.geomspace(rlim[0], rlim[1], 400))
+    else:                                      # orbits supplied by the caller (peak_check.py): list of (distance, elements)
+        rows = {}
+        for i in np.unique(np.linspace(0, len(fine) - 1, 5).astype(int)):
+            for x in exposures(fine[i][1], mjd - days, mjd + days): rows.setdefault((x['archive'], x['image']), x)
+        rows = sorted(rows.values(), key=lambda x: x['mjd'])
     rows = [x for x in rows if x['archive'] == 'ztf']
     if len(rows) < 3: return dict(n=len(rows), note='fewer than 3 images')
     t = np.array([x['mjd'] for x in rows])
     # distances so close together that neighbours differ by at most 2 arcsec in any image
-    fine = [f for f in family(ra, dec, mjd, rate, pa, np.geomspace(rlim[0], rlim[1], 400))]
     if not fine: return dict(n=len(rows), note='no bound orbit in the distance range')
     Q = np.array([ephem(el, t)[:2] for _, el in fine]); mid = len(fine) // 2; R, D = Q[mid]; cd = np.cos(np.radians(D))
     xy = np.stack([((Q[:, 0] - R + 180) % 360 - 180) * cd, Q[:, 1] - D], 1) * 3600; dist = [0]
@@ -89,7 +97,10 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
     if len(ok) < 3: return dict(n=len(ok), note='fewer than 3 usable images')
     psi, phi = (np.array([z[i][k] for i in ok]) for k in (0, 1))
     # a source at one sky place in many images is a star residual, not the target: clip single images
-    s1 = psi / np.sqrt(np.maximum(phi, 1e-12)); norm = 1.4826 * np.median(abs(s1), axis=(1, 2)); norm[norm == 0] = 1
+    s1 = psi / np.sqrt(np.maximum(phi, 1e-12)); cov = (phi > 0).mean((1, 2))
+    norm = np.array([1.4826 * np.median(abs(q[p > 0])) if c > .2 else 0 for q, p, c in zip(s1, phi, cov)])
+    good = norm > .3; phi[~good] = 0; psi[~good] = 0; norm = np.maximum(norm, 1)             # images that barely touch the area
+    if good.sum() < 3: return dict(n=int(good.sum()), note='fewer than 3 usable images')
     phi /= (norm ** 2)[:, None, None]; psi /= (norm ** 2)[:, None, None]; s1 /= norm[:, None, None]
     m = abs(s1) > clip; psi[m] = 0; phi[m] = 0
     sn, bt = stack(psi, phi, sx[:, ok], sy[:, ok], pad)
@@ -105,7 +116,10 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
     on = next(b for b in best if b[0]); off = np.array([b[1] for b in best if not b[0]])
     T = tr[bt[on[2], on[3]]]; F = sum(psi[f, on[2] + pad + sy[bt[on[2], on[3]], ok[f]], on[3] + pad + sx[bt[on[2], on[3]], ok[f]]] for f in range(len(ok)))
     W = sum(phi[f, on[2] + pad + sy[bt[on[2], on[3]], ok[f]], on[3] + pad + sx[bt[on[2], on[3]], ok[f]]] for f in range(len(ok)))
-    return dict(n=len(ok), sn=round(on[1], 1), off_max=round(float(off.max()), 1), off_med=round(float(np.median(off)), 1), n_off=len(off),
+    k = bt[on[2], on[3]]; use = [f for f in range(len(ok)) if good[f]]; E = sx[k, ok] + on[3] - c; N = sy[k, ok] + on[2] - c
+    track = [[round(rows[ok[f]]['mjd'], 5), round(float(R[ok[f]] + E[f] / 3600 / math.cos(math.radians(D[ok[f]]))), 5), round(float(D[ok[f]] + N[f] / 3600), 5),
+              round(float(s1[f, on[2] + pad + sy[k, ok[f]], on[3] + pad + sx[k, ok[f]]]), 1)] for f in use]       # MJD, RA, Dec, S/N per image
+    return dict(n=int(good.sum()), track=track, sn=round(on[1], 1), off_max=round(float(off.max()), 1), off_med=round(float(np.median(off)), 1), n_off=len(off),
                 dx=int(on[3] - c), dy=int(on[2] - c), dvx=round(float(T[1]), 2), dvy=round(float(T[2]), 2), r=round(float(fine[dist[T[0]]][0]), 1), trials=len(tr), ndist=len(dist),
                 rmag=round(ZP0 - 2.5 * math.log10(float(F / W)), 2) if F > 0 else None, lim5=round(ZP0 - 2.5 * math.log10(5 / math.sqrt(W)), 2))
 
