@@ -4,7 +4,7 @@ import csv, json, subprocess, shutil, sys, time, re
 from datetime import datetime, timezone
 from pathlib import Path
 REPO = Path('/home/user/tess-moving-objects'); RUN = Path('/home/user/run'); LOG = Path('/home/user/data/logs'); LOG.mkdir(exist_ok=True)
-COMMIT = '35ee0c5'
+COMMIT = '0af6b87'
 TRAIL = "\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01T1ZLN9eiKMLtjpSh5xw4Pw"
 now = lambda: datetime.now(timezone.utc)
 def sh(c, **k): return subprocess.run(c, shell=True, cwd=REPO, capture_output=True, text=True, **k)
