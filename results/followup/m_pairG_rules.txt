@@ -1,0 +1,14 @@
+Pair G: S95 1-2 fast (145.2, 1176.6) z 11.9 + S106 1-2 fast (905.75, 146.42) z 8.7. Two second-epoch sectors, 2025 and 2026.
+Joint TESS orbit (from the Sun, JD 2460894.5): r 7.82, a 10.72 +- 0.09, e 0.280 +- 0.010, i 27.48, node 86.4, q 7.71; chi-square 0.5 for 3.
+Search of the MPC's file of isolated tracklets (public download, fetched 18:54 UTC). Written 18:55 UTC, before any line of the file was compared with this orbit.
+
+Orbits: 1000 draws from the joint fit (5 arcsec per track, session P's code), seen from the centre of the Earth.
+Step 1, July 2024 to today, where the orbit is well known. A tracklet (same id, 2 or more places within 1 day) is a hit when
+  (a) its middle place is within 30 arcsec of one of the 1000 orbits at its own time,
+  (b) its motion is within 1.0 arcsec per hour of that orbit in both axes, or within 1.5 arcsec over the length of the tracklet if that is larger,
+  (c) its magnitude, if given, is between 20.5 and 24.5.
+  Control: the same with the whole set of orbits turned by 20 steps on the sky (1 to 6 degrees along right ascension, both sides). 
+  "Match" needs one hit, 0.05 or fewer hits per control step on average, and one orbit through both TESS tracks and the tracklet with probability above 0.001.
+Step 2, 2010 to June 2024, where the orbit is less well known: same hits, but a match needs tracklets of two different nights on one orbit, and the control must give such a pair in at most 1 of 20 steps.
+No hit: says little, because the file holds only what others reported and could not link.
+Known objects: JPL's service at the S95 and S106 places and JPL's database by orbit were asked before (nothing).
