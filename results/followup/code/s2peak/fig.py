@@ -1,0 +1,10 @@
+import numpy as np,pickle; import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; from scipy.ndimage import gaussian_filter
+M=np.load('maps.npz'); fig,ax=plt.subplots(2,3,figsize=(13,8.6)); ax=ax.ravel()
+P=[('2018 Aug 22-Sep 22','ZTF 2018 Aug-Sep, 54 images\n(used for the orbit)'),('2019 Jun-Dec','ZTF 2019, 66 images\n(rule failed by 0.1)'),('2020 Jul-Dec','ZTF 2020, 99 images (rule passed)'),('2021 Aug-Dec','ZTF 2021, 67 images (rule passed)')]
+for a,(k,t) in zip(ax,P): z=M[k+'3'][25:126,25:126]; im=a.imshow(z,origin='lower',extent=(-50.5,50.5,-50.5,50.5),vmin=-3,vmax=8,cmap='gray_r'); a.set_title(t,fontsize=10); a.set_xlabel('arcsec east'); a.set_ylabel('arcsec north')
+z=np.load('im44.npy'); a=ax[4]; a.imshow(z,origin='lower',extent=(-15.5,15.5,-15.5,15.5),vmin=-3,vmax=12,cmap='gray_r'); a.set_title('TESS Sector 44, Oct 2021 (rule passed)\nS/N at the best track; 1 px = 21"',fontsize=10); a.set_xlabel('pixel x'); a.set_ylabel('pixel y')
+out,n=pickle.load(open('cfl2.pkl','rb')); S=np.median([o[1]*10**(-.4*(o[2]-30)) for o in out],0); v=gaussian_filter(S,1.5); s=1.48*np.median(abs(v-np.median(v))); a=ax[5]; a.imshow(v-np.median(v),origin='lower',extent=(-14,14,-14,14),vmin=-3*s,vmax=14*s,cmap='gray_r'); a.set_title('CFHT r, 11 Aug 2019, 4 x 60 s\nlooked at without a rule',fontsize=10); a.annotate('fixed star r 22.37',(1.2,2.8),(4,6),arrowprops=dict(arrowstyle='-',color='tab:blue'),color='tab:blue',fontsize=9); a.annotate('second source',(1,1.2),(3.5,-3.5),arrowprops=dict(arrowstyle='-',color='tab:red'),color='tab:red',fontsize=9); a.set_xlabel('arcsec east'); a.set_ylabel('arcsec north')
+for a in ax: 
+    for d in ((1,0),(-1,0),(0,1),(0,-1)):
+        L=a.get_xlim()[1]; a.plot([d[0]*L*.18,d[0]*L*.32],[d[1]*L*.18,d[1]*L*.32],color='tab:orange',lw=1.2)
+fig.suptitle('Sector 2 source: stacks along its orbit. ZTF and TESS panels show S/N (ZTF smoothed with sigma 3"). Orange marks: predicted place.',fontsize=11); plt.tight_layout(); plt.savefig('/home/user/tess-moving-objects/results/followup/s2peak.png',dpi=75)

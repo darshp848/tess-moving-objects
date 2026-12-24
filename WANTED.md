@@ -10,4 +10,4 @@
 | 2 | c4d_200202_082532 | 2020-02-02 08:25 | r 30 | 209.69678, -30.81184 |
 | 3 | c4d_180523_045310, c4d_180523_045458, c4d_180523_045645 | 2018-05-23 04:53 to 04:56 | i 78 | 218.24392, -29.08672 |
 
-Any other public DECam exposure of 60 s or more with one of these places inside the field would also help (place good to about 10 arcsec): 2018-04-10 220.79, -29.61 and any date from March to July 2018, 2019, 2020 or 2021: ask for the place of that date.
+Any other public DECam exposure of 60 s or more that holds the place of its date would also help. Places (good to 8 arcsec): 2018-03-15 223.9631 -29.7224; 2018-04-10 222.0361 -29.6920; 2018-06-15 216.4847 -28.6130; 2018-08-10 214.2619 -27.7108; 2019-06-10 208.6581 -29.2660; 2020-04-01 206.1334 -30.9392; 2020-06-01 201.3793 -29.5446; 2021-05-15 195.1226 -29.7157.
