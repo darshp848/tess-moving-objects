@@ -101,7 +101,7 @@ Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2
 - 28 of the objects are beyond 6.2 au, from Echeclus to 2003 OP32 at 42 au.
 - Sycorax (Uranus, G 20.7) and Leda (Jupiter, G 20.3) show that moons enter this search. They are not in small-body lists.
 - One control sky with none accepted means fewer than 3 false links for the band at 95%, no more.
-- **Compared with A:** 636 of my 688 objects are also in A's tracks for this share, 52 are not. Of the 52, 44 are in A's whole-mission table. A has 490 in this share that I do not have, mostly from the sky outside the band, box edges and fainter pairs in dense fields.
+- **Compared with A:** 636 of my 688 objects are also in A's tracks for this share, 52 are not. Of the 52, 44 are in A's whole-mission table. A has 490 in this share that I do not have. The sky outside the band, box edges and my G cuts must account for part of them; I did not count how many.
 - Dense boxes were cut at a brighter G: longitude 240, latitude -22: G 20.3; longitude 260, latitude -22: G 19.5; longitude 280, latitude -10: G 20.6; longitude 240, latitude -10: G 20.3; longitude 260, latitude -10: G 19; longitude 240, latitude 2: G 20.6; longitude 280, latitude 14: G 20.3; longitude 260, latitude 14: G 20.6; longitude 260, latitude 2: G 20.3; longitude 280, latitude 2: G 20.6 (lower corner of each box). Faint objects there were not searched by me.
 - Objects that cross a box edge can fall below 4 visits in each box. I did not measure this loss.
 
@@ -138,7 +138,7 @@ Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2
 
 ## Not done or not checked
 - My linker was not run on the sky outside the band, and not on the log outside folders 580 to 1530. Its completeness on this share was not measured; A's 2,000 synthetic objects measure A's search.
-- After the band run I still did not look at links with fewer than 4 visits.
+- Links with fewer than 4 visits were not looked at.
 - `extend.py` and A's full rules were not run by me; A ran them.
 - Names come from JPL's list (a above 3.7 au, or e above 0.98; 1,184 bodies with unusable far orbits left out), Gaia's own tags and 39 moons and planets. I did not check the Minor Planet Center's lists of new or isolated objects. No unknown track made that necessary.
 - The logs in `gaia_tracks/B/ph0` are empty because the last command was started twice; the track files are complete. The pair and seed counts above were counted from the files.
