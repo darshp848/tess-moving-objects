@@ -436,5 +436,9921 @@
    "W_min": 7365.3,
    "verdict": "pass"
   }
- ]
+ ],
+ "fakes_width60": {
+  "rates": {
+   "2769988000201399168": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 1,
+       "n": 70,
+       "pct": 1.43,
+       "lo": 0.25,
+       "hi": 7.66
+      },
+      "interesting": {
+       "k": 0,
+       "n": 36,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 9.64
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 17,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 18.43
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 70,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 5.2
+      }
+     },
+     "E": {
+      "all": {
+       "k": 47,
+       "n": 70,
+       "pct": 67.14,
+       "lo": 55.5,
+       "hi": 77.0
+      },
+      "interesting": {
+       "k": 13,
+       "n": 36,
+       "pct": 36.11,
+       "lo": 22.48,
+       "hi": 52.43
+      },
+      "interesting_good_fit": {
+       "k": 11,
+       "n": 17,
+       "pct": 64.71,
+       "lo": 41.3,
+       "hi": 82.69
+      },
+      "pass_interesting_good_of_all": {
+       "k": 11,
+       "n": 70,
+       "pct": 15.71,
+       "lo": 9.01,
+       "hi": 25.99
+      }
+     },
+     "T": {
+      "all": {
+       "k": 44,
+       "n": 70,
+       "pct": 62.86,
+       "lo": 51.15,
+       "hi": 73.23
+      },
+      "interesting": {
+       "k": 10,
+       "n": 36,
+       "pct": 27.78,
+       "lo": 15.85,
+       "hi": 43.99
+      },
+      "interesting_good_fit": {
+       "k": 10,
+       "n": 17,
+       "pct": 58.82,
+       "lo": 36.01,
+       "hi": 78.39
+      },
+      "pass_interesting_good_of_all": {
+       "k": 10,
+       "n": 70,
+       "pct": 14.29,
+       "lo": 7.95,
+       "hi": 24.34
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 12.3
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 5,
+       "n": 70,
+       "pct": 7.14,
+       "lo": 3.09,
+       "hi": 15.66
+      },
+      "interesting": {
+       "k": 1,
+       "n": 38,
+       "pct": 2.63,
+       "lo": 0.47,
+       "hi": 13.5
+      },
+      "interesting_good_fit": {
+       "k": 1,
+       "n": 19,
+       "pct": 5.26,
+       "lo": 0.94,
+       "hi": 24.64
+      },
+      "pass_interesting_good_of_all": {
+       "k": 1,
+       "n": 70,
+       "pct": 1.43,
+       "lo": 0.25,
+       "hi": 7.66
+      }
+     },
+     "E": {
+      "all": {
+       "k": 47,
+       "n": 70,
+       "pct": 67.14,
+       "lo": 55.5,
+       "hi": 77.0
+      },
+      "interesting": {
+       "k": 15,
+       "n": 38,
+       "pct": 39.47,
+       "lo": 25.6,
+       "hi": 55.28
+      },
+      "interesting_good_fit": {
+       "k": 13,
+       "n": 19,
+       "pct": 68.42,
+       "lo": 46.01,
+       "hi": 84.64
+      },
+      "pass_interesting_good_of_all": {
+       "k": 13,
+       "n": 70,
+       "pct": 18.57,
+       "lo": 11.19,
+       "hi": 29.23
+      }
+     },
+     "T": {
+      "all": {
+       "k": 46,
+       "n": 70,
+       "pct": 65.71,
+       "lo": 54.04,
+       "hi": 75.75
+      },
+      "interesting": {
+       "k": 14,
+       "n": 38,
+       "pct": 36.84,
+       "lo": 23.38,
+       "hi": 52.72
+      },
+      "interesting_good_fit": {
+       "k": 14,
+       "n": 19,
+       "pct": 73.68,
+       "lo": 51.21,
+       "hi": 88.19
+      },
+      "pass_interesting_good_of_all": {
+       "k": 14,
+       "n": 70,
+       "pct": 20.0,
+       "lo": 12.3,
+       "hi": 30.82
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 18.0
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 15,
+       "n": 70,
+       "pct": 21.43,
+       "lo": 13.44,
+       "hi": 32.39
+      },
+      "interesting": {
+       "k": 6,
+       "n": 43,
+       "pct": 13.95,
+       "lo": 6.56,
+       "hi": 27.26
+      },
+      "interesting_good_fit": {
+       "k": 1,
+       "n": 13,
+       "pct": 7.69,
+       "lo": 1.37,
+       "hi": 33.31
+      },
+      "pass_interesting_good_of_all": {
+       "k": 1,
+       "n": 70,
+       "pct": 1.43,
+       "lo": 0.25,
+       "hi": 7.66
+      }
+     },
+     "E": {
+      "all": {
+       "k": 51,
+       "n": 70,
+       "pct": 72.86,
+       "lo": 61.46,
+       "hi": 81.88
+      },
+      "interesting": {
+       "k": 24,
+       "n": 43,
+       "pct": 55.81,
+       "lo": 41.11,
+       "hi": 69.57
+      },
+      "interesting_good_fit": {
+       "k": 13,
+       "n": 13,
+       "pct": 100.0,
+       "lo": 77.19,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 13,
+       "n": 70,
+       "pct": 18.57,
+       "lo": 11.19,
+       "hi": 29.23
+      }
+     },
+     "T": {
+      "all": {
+       "k": 40,
+       "n": 70,
+       "pct": 57.14,
+       "lo": 45.48,
+       "hi": 68.06
+      },
+      "interesting": {
+       "k": 13,
+       "n": 43,
+       "pct": 30.23,
+       "lo": 18.6,
+       "hi": 45.11
+      },
+      "interesting_good_fit": {
+       "k": 12,
+       "n": 13,
+       "pct": 92.31,
+       "lo": 66.69,
+       "hi": 98.63
+      },
+      "pass_interesting_good_of_all": {
+       "k": 12,
+       "n": 70,
+       "pct": 17.14,
+       "lo": 10.09,
+       "hi": 27.62
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 50.1
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 21,
+       "n": 210,
+       "pct": 10.0,
+       "lo": 6.63,
+       "hi": 14.8
+      },
+      "interesting": {
+       "k": 7,
+       "n": 117,
+       "pct": 5.98,
+       "lo": 2.93,
+       "hi": 11.84
+      },
+      "interesting_good_fit": {
+       "k": 2,
+       "n": 49,
+       "pct": 4.08,
+       "lo": 1.13,
+       "hi": 13.71
+      },
+      "pass_interesting_good_of_all": {
+       "k": 2,
+       "n": 210,
+       "pct": 0.95,
+       "lo": 0.26,
+       "hi": 3.41
+      }
+     },
+     "E": {
+      "all": {
+       "k": 145,
+       "n": 210,
+       "pct": 69.05,
+       "lo": 62.5,
+       "hi": 74.91
+      },
+      "interesting": {
+       "k": 52,
+       "n": 117,
+       "pct": 44.44,
+       "lo": 35.76,
+       "hi": 53.48
+      },
+      "interesting_good_fit": {
+       "k": 37,
+       "n": 49,
+       "pct": 75.51,
+       "lo": 61.91,
+       "hi": 85.4
+      },
+      "pass_interesting_good_of_all": {
+       "k": 37,
+       "n": 210,
+       "pct": 17.62,
+       "lo": 13.06,
+       "hi": 23.34
+      }
+     },
+     "T": {
+      "all": {
+       "k": 130,
+       "n": 210,
+       "pct": 61.9,
+       "lo": 55.18,
+       "hi": 68.2
+      },
+      "interesting": {
+       "k": 37,
+       "n": 117,
+       "pct": 31.62,
+       "lo": 23.9,
+       "hi": 40.52
+      },
+      "interesting_good_fit": {
+       "k": 36,
+       "n": 49,
+       "pct": 73.47,
+       "lo": 59.74,
+       "hi": 83.79
+      },
+      "pass_interesting_good_of_all": {
+       "k": 36,
+       "n": 210,
+       "pct": 17.14,
+       "lo": 12.65,
+       "hi": 22.82
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "max_main": 50.1
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    }
+   },
+   "3613605854438077568": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 4,
+       "n": 70,
+       "pct": 5.71,
+       "lo": 2.24,
+       "hi": 13.79
+      },
+      "interesting": {
+       "k": 1,
+       "n": 41,
+       "pct": 2.44,
+       "lo": 0.43,
+       "hi": 12.6
+      },
+      "interesting_good_fit": {
+       "k": 1,
+       "n": 19,
+       "pct": 5.26,
+       "lo": 0.94,
+       "hi": 24.64
+      },
+      "pass_interesting_good_of_all": {
+       "k": 1,
+       "n": 70,
+       "pct": 1.43,
+       "lo": 0.25,
+       "hi": 7.66
+      }
+     },
+     "E": {
+      "all": {
+       "k": 43,
+       "n": 70,
+       "pct": 61.43,
+       "lo": 49.72,
+       "hi": 71.95
+      },
+      "interesting": {
+       "k": 14,
+       "n": 41,
+       "pct": 34.15,
+       "lo": 21.56,
+       "hi": 49.45
+      },
+      "interesting_good_fit": {
+       "k": 14,
+       "n": 19,
+       "pct": 73.68,
+       "lo": 51.21,
+       "hi": 88.19
+      },
+      "pass_interesting_good_of_all": {
+       "k": 14,
+       "n": 70,
+       "pct": 20.0,
+       "lo": 12.3,
+       "hi": 30.82
+      }
+     },
+     "T": {
+      "all": {
+       "k": 44,
+       "n": 70,
+       "pct": 62.86,
+       "lo": 51.15,
+       "hi": 73.23
+      },
+      "interesting": {
+       "k": 15,
+       "n": 41,
+       "pct": 36.59,
+       "lo": 23.59,
+       "hi": 51.88
+      },
+      "interesting_good_fit": {
+       "k": 15,
+       "n": 19,
+       "pct": 78.95,
+       "lo": 56.67,
+       "hi": 91.49
+      },
+      "pass_interesting_good_of_all": {
+       "k": 15,
+       "n": 70,
+       "pct": 21.43,
+       "lo": 13.44,
+       "hi": 32.39
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 16.9
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 3,
+       "n": 70,
+       "pct": 4.29,
+       "lo": 1.47,
+       "hi": 11.86
+      },
+      "interesting": {
+       "k": 1,
+       "n": 38,
+       "pct": 2.63,
+       "lo": 0.47,
+       "hi": 13.5
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 22,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 14.87
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 70,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 5.2
+      }
+     },
+     "E": {
+      "all": {
+       "k": 51,
+       "n": 70,
+       "pct": 72.86,
+       "lo": 61.46,
+       "hi": 81.88
+      },
+      "interesting": {
+       "k": 19,
+       "n": 38,
+       "pct": 50.0,
+       "lo": 34.85,
+       "hi": 65.15
+      },
+      "interesting_good_fit": {
+       "k": 18,
+       "n": 22,
+       "pct": 81.82,
+       "lo": 61.48,
+       "hi": 92.69
+      },
+      "pass_interesting_good_of_all": {
+       "k": 18,
+       "n": 70,
+       "pct": 25.71,
+       "lo": 16.93,
+       "hi": 37.03
+      }
+     },
+     "T": {
+      "all": {
+       "k": 46,
+       "n": 70,
+       "pct": 65.71,
+       "lo": 54.04,
+       "hi": 75.75
+      },
+      "interesting": {
+       "k": 14,
+       "n": 38,
+       "pct": 36.84,
+       "lo": 23.38,
+       "hi": 52.72
+      },
+      "interesting_good_fit": {
+       "k": 14,
+       "n": 22,
+       "pct": 63.64,
+       "lo": 42.95,
+       "hi": 80.27
+      },
+      "pass_interesting_good_of_all": {
+       "k": 14,
+       "n": 70,
+       "pct": 20.0,
+       "lo": 12.3,
+       "hi": 30.82
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 33.8
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 12,
+       "n": 70,
+       "pct": 17.14,
+       "lo": 10.09,
+       "hi": 27.62
+      },
+      "interesting": {
+       "k": 1,
+       "n": 29,
+       "pct": 3.45,
+       "lo": 0.61,
+       "hi": 17.18
+      },
+      "interesting_good_fit": {
+       "k": 1,
+       "n": 12,
+       "pct": 8.33,
+       "lo": 1.49,
+       "hi": 35.39
+      },
+      "pass_interesting_good_of_all": {
+       "k": 1,
+       "n": 70,
+       "pct": 1.43,
+       "lo": 0.25,
+       "hi": 7.66
+      }
+     },
+     "E": {
+      "all": {
+       "k": 52,
+       "n": 70,
+       "pct": 74.29,
+       "lo": 62.97,
+       "hi": 83.07
+      },
+      "interesting": {
+       "k": 12,
+       "n": 29,
+       "pct": 41.38,
+       "lo": 25.51,
+       "hi": 59.26
+      },
+      "interesting_good_fit": {
+       "k": 9,
+       "n": 12,
+       "pct": 75.0,
+       "lo": 46.77,
+       "hi": 91.11
+      },
+      "pass_interesting_good_of_all": {
+       "k": 9,
+       "n": 70,
+       "pct": 12.86,
+       "lo": 6.91,
+       "hi": 22.66
+      }
+     },
+     "T": {
+      "all": {
+       "k": 51,
+       "n": 70,
+       "pct": 72.86,
+       "lo": 61.46,
+       "hi": 81.88
+      },
+      "interesting": {
+       "k": 12,
+       "n": 29,
+       "pct": 41.38,
+       "lo": 25.51,
+       "hi": 59.26
+      },
+      "interesting_good_fit": {
+       "k": 11,
+       "n": 12,
+       "pct": 91.67,
+       "lo": 64.61,
+       "hi": 98.51
+      },
+      "pass_interesting_good_of_all": {
+       "k": 11,
+       "n": 70,
+       "pct": 15.71,
+       "lo": 9.01,
+       "hi": 25.99
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 17.6
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 19,
+       "n": 210,
+       "pct": 9.05,
+       "lo": 5.87,
+       "hi": 13.7
+      },
+      "interesting": {
+       "k": 3,
+       "n": 108,
+       "pct": 2.78,
+       "lo": 0.95,
+       "hi": 7.85
+      },
+      "interesting_good_fit": {
+       "k": 2,
+       "n": 53,
+       "pct": 3.77,
+       "lo": 1.04,
+       "hi": 12.75
+      },
+      "pass_interesting_good_of_all": {
+       "k": 2,
+       "n": 210,
+       "pct": 0.95,
+       "lo": 0.26,
+       "hi": 3.41
+      }
+     },
+     "E": {
+      "all": {
+       "k": 146,
+       "n": 210,
+       "pct": 69.52,
+       "lo": 62.99,
+       "hi": 75.35
+      },
+      "interesting": {
+       "k": 45,
+       "n": 108,
+       "pct": 41.67,
+       "lo": 32.81,
+       "hi": 51.09
+      },
+      "interesting_good_fit": {
+       "k": 41,
+       "n": 53,
+       "pct": 77.36,
+       "lo": 64.47,
+       "hi": 86.55
+      },
+      "pass_interesting_good_of_all": {
+       "k": 41,
+       "n": 210,
+       "pct": 19.52,
+       "lo": 14.73,
+       "hi": 25.41
+      }
+     },
+     "T": {
+      "all": {
+       "k": 141,
+       "n": 210,
+       "pct": 67.14,
+       "lo": 60.53,
+       "hi": 73.14
+      },
+      "interesting": {
+       "k": 41,
+       "n": 108,
+       "pct": 37.96,
+       "lo": 29.37,
+       "hi": 47.38
+      },
+      "interesting_good_fit": {
+       "k": 40,
+       "n": 53,
+       "pct": 75.47,
+       "lo": 62.43,
+       "hi": 85.07
+      },
+      "pass_interesting_good_of_all": {
+       "k": 40,
+       "n": 210,
+       "pct": 19.05,
+       "lo": 14.31,
+       "hi": 24.9
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "max_main": 33.8
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    }
+   },
+   "1627721240008525184": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 14,
+       "n": 70,
+       "pct": 20.0,
+       "lo": 12.3,
+       "hi": 30.82
+      },
+      "interesting": {
+       "k": 6,
+       "n": 43,
+       "pct": 13.95,
+       "lo": 6.56,
+       "hi": 27.26
+      },
+      "interesting_good_fit": {
+       "k": 1,
+       "n": 26,
+       "pct": 3.85,
+       "lo": 0.68,
+       "hi": 18.89
+      },
+      "pass_interesting_good_of_all": {
+       "k": 1,
+       "n": 70,
+       "pct": 1.43,
+       "lo": 0.25,
+       "hi": 7.66
+      }
+     },
+     "E": {
+      "all": {
+       "k": 53,
+       "n": 70,
+       "pct": 75.71,
+       "lo": 64.5,
+       "hi": 84.25
+      },
+      "interesting": {
+       "k": 26,
+       "n": 43,
+       "pct": 60.47,
+       "lo": 45.58,
+       "hi": 73.63
+      },
+      "interesting_good_fit": {
+       "k": 19,
+       "n": 26,
+       "pct": 73.08,
+       "lo": 53.92,
+       "hi": 86.3
+      },
+      "pass_interesting_good_of_all": {
+       "k": 19,
+       "n": 70,
+       "pct": 27.14,
+       "lo": 18.12,
+       "hi": 38.54
+      }
+     },
+     "T": {
+      "all": {
+       "k": 46,
+       "n": 70,
+       "pct": 65.71,
+       "lo": 54.04,
+       "hi": 75.75
+      },
+      "interesting": {
+       "k": 19,
+       "n": 43,
+       "pct": 44.19,
+       "lo": 30.43,
+       "hi": 58.89
+      },
+      "interesting_good_fit": {
+       "k": 18,
+       "n": 26,
+       "pct": 69.23,
+       "lo": 50.01,
+       "hi": 83.5
+      },
+      "pass_interesting_good_of_all": {
+       "k": 18,
+       "n": 70,
+       "pct": 25.71,
+       "lo": 16.93,
+       "hi": 37.03
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 60.2
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 7,
+       "n": 70,
+       "pct": 10.0,
+       "lo": 4.93,
+       "hi": 19.23
+      },
+      "interesting": {
+       "k": 3,
+       "n": 47,
+       "pct": 6.38,
+       "lo": 2.19,
+       "hi": 17.16
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 21,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 15.46
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 70,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 5.2
+      }
+     },
+     "E": {
+      "all": {
+       "k": 48,
+       "n": 70,
+       "pct": 68.57,
+       "lo": 56.97,
+       "hi": 78.24
+      },
+      "interesting": {
+       "k": 25,
+       "n": 47,
+       "pct": 53.19,
+       "lo": 39.23,
+       "hi": 66.67
+      },
+      "interesting_good_fit": {
+       "k": 18,
+       "n": 21,
+       "pct": 85.71,
+       "lo": 65.36,
+       "hi": 95.02
+      },
+      "pass_interesting_good_of_all": {
+       "k": 18,
+       "n": 70,
+       "pct": 25.71,
+       "lo": 16.93,
+       "hi": 37.03
+      }
+     },
+     "T": {
+      "all": {
+       "k": 41,
+       "n": 70,
+       "pct": 58.57,
+       "lo": 46.88,
+       "hi": 69.37
+      },
+      "interesting": {
+       "k": 18,
+       "n": 47,
+       "pct": 38.3,
+       "lo": 25.79,
+       "hi": 52.57
+      },
+      "interesting_good_fit": {
+       "k": 17,
+       "n": 21,
+       "pct": 80.95,
+       "lo": 60.0,
+       "hi": 92.33
+      },
+      "pass_interesting_good_of_all": {
+       "k": 17,
+       "n": 70,
+       "pct": 24.29,
+       "lo": 15.75,
+       "hi": 35.5
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 60.3
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 31,
+       "n": 70,
+       "pct": 44.29,
+       "lo": 33.25,
+       "hi": 55.92
+      },
+      "interesting": {
+       "k": 22,
+       "n": 46,
+       "pct": 47.83,
+       "lo": 34.12,
+       "hi": 61.86
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 18,
+       "pct": 33.33,
+       "lo": 16.28,
+       "hi": 56.25
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 70,
+       "pct": 8.57,
+       "lo": 3.99,
+       "hi": 17.47
+      }
+     },
+     "E": {
+      "all": {
+       "k": 60,
+       "n": 70,
+       "pct": 85.71,
+       "lo": 75.66,
+       "hi": 92.05
+      },
+      "interesting": {
+       "k": 36,
+       "n": 46,
+       "pct": 78.26,
+       "lo": 64.43,
+       "hi": 87.74
+      },
+      "interesting_good_fit": {
+       "k": 16,
+       "n": 18,
+       "pct": 88.89,
+       "lo": 67.2,
+       "hi": 96.9
+      },
+      "pass_interesting_good_of_all": {
+       "k": 16,
+       "n": 70,
+       "pct": 22.86,
+       "lo": 14.59,
+       "hi": 33.95
+      }
+     },
+     "T": {
+      "all": {
+       "k": 36,
+       "n": 70,
+       "pct": 51.43,
+       "lo": 39.95,
+       "hi": 62.75
+      },
+      "interesting": {
+       "k": 15,
+       "n": 46,
+       "pct": 32.61,
+       "lo": 20.87,
+       "hi": 47.03
+      },
+      "interesting_good_fit": {
+       "k": 12,
+       "n": 18,
+       "pct": 66.67,
+       "lo": 43.75,
+       "hi": 83.72
+      },
+      "pass_interesting_good_of_all": {
+       "k": 12,
+       "n": 70,
+       "pct": 17.14,
+       "lo": 10.09,
+       "hi": 27.62
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 70,
+      "pct": 2.86,
+      "lo": 0.79,
+      "hi": 9.83
+     },
+     "max_main": 306.1
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 52,
+       "n": 210,
+       "pct": 24.76,
+       "lo": 19.41,
+       "hi": 31.02
+      },
+      "interesting": {
+       "k": 31,
+       "n": 136,
+       "pct": 22.79,
+       "lo": 16.55,
+       "hi": 30.53
+      },
+      "interesting_good_fit": {
+       "k": 7,
+       "n": 65,
+       "pct": 10.77,
+       "lo": 5.32,
+       "hi": 20.6
+      },
+      "pass_interesting_good_of_all": {
+       "k": 7,
+       "n": 210,
+       "pct": 3.33,
+       "lo": 1.62,
+       "hi": 6.72
+      }
+     },
+     "E": {
+      "all": {
+       "k": 161,
+       "n": 210,
+       "pct": 76.67,
+       "lo": 70.5,
+       "hi": 81.88
+      },
+      "interesting": {
+       "k": 87,
+       "n": 136,
+       "pct": 63.97,
+       "lo": 55.62,
+       "hi": 71.55
+      },
+      "interesting_good_fit": {
+       "k": 53,
+       "n": 65,
+       "pct": 81.54,
+       "lo": 70.45,
+       "hi": 89.11
+      },
+      "pass_interesting_good_of_all": {
+       "k": 53,
+       "n": 210,
+       "pct": 25.24,
+       "lo": 19.84,
+       "hi": 31.52
+      }
+     },
+     "T": {
+      "all": {
+       "k": 123,
+       "n": 210,
+       "pct": 58.57,
+       "lo": 51.81,
+       "hi": 65.02
+      },
+      "interesting": {
+       "k": 52,
+       "n": 136,
+       "pct": 38.24,
+       "lo": 30.5,
+       "hi": 46.62
+      },
+      "interesting_good_fit": {
+       "k": 47,
+       "n": 65,
+       "pct": 72.31,
+       "lo": 60.42,
+       "hi": 81.71
+      },
+      "pass_interesting_good_of_all": {
+       "k": 47,
+       "n": 210,
+       "pct": 22.38,
+       "lo": 17.27,
+       "hi": 28.49
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 210,
+      "pct": 0.95,
+      "lo": 0.26,
+      "hi": 3.41
+     },
+     "max_main": 306.1
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    }
+   },
+   "4557113343632888704": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 3,
+       "n": 70,
+       "pct": 4.29,
+       "lo": 1.47,
+       "hi": 11.86
+      },
+      "interesting": {
+       "k": 0,
+       "n": 54,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 6.64
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 10,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 27.75
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 70,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 5.2
+      }
+     },
+     "E": {
+      "all": {
+       "k": 23,
+       "n": 70,
+       "pct": 32.86,
+       "lo": 23.0,
+       "hi": 44.5
+      },
+      "interesting": {
+       "k": 7,
+       "n": 54,
+       "pct": 12.96,
+       "lo": 6.42,
+       "hi": 24.42
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 10,
+       "pct": 60.0,
+       "lo": 31.27,
+       "hi": 83.18
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 70,
+       "pct": 8.57,
+       "lo": 3.99,
+       "hi": 17.47
+      }
+     },
+     "T": {
+      "all": {
+       "k": 21,
+       "n": 70,
+       "pct": 30.0,
+       "lo": 20.54,
+       "hi": 41.54
+      },
+      "interesting": {
+       "k": 5,
+       "n": 54,
+       "pct": 9.26,
+       "lo": 4.02,
+       "hi": 19.91
+      },
+      "interesting_good_fit": {
+       "k": 5,
+       "n": 10,
+       "pct": 50.0,
+       "lo": 23.66,
+       "hi": 76.34
+      },
+      "pass_interesting_good_of_all": {
+       "k": 5,
+       "n": 70,
+       "pct": 7.14,
+       "lo": 3.09,
+       "hi": 15.66
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 13.5
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 7,
+       "n": 70,
+       "pct": 10.0,
+       "lo": 4.93,
+       "hi": 19.23
+      },
+      "interesting": {
+       "k": 1,
+       "n": 49,
+       "pct": 2.04,
+       "lo": 0.36,
+       "hi": 10.69
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 12,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 24.25
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 70,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 5.2
+      }
+     },
+     "E": {
+      "all": {
+       "k": 31,
+       "n": 70,
+       "pct": 44.29,
+       "lo": 33.25,
+       "hi": 55.92
+      },
+      "interesting": {
+       "k": 10,
+       "n": 49,
+       "pct": 20.41,
+       "lo": 11.48,
+       "hi": 33.64
+      },
+      "interesting_good_fit": {
+       "k": 8,
+       "n": 12,
+       "pct": 66.67,
+       "lo": 39.06,
+       "hi": 86.19
+      },
+      "pass_interesting_good_of_all": {
+       "k": 8,
+       "n": 70,
+       "pct": 11.43,
+       "lo": 5.91,
+       "hi": 20.96
+      }
+     },
+     "T": {
+      "all": {
+       "k": 30,
+       "n": 70,
+       "pct": 42.86,
+       "lo": 31.94,
+       "hi": 54.52
+      },
+      "interesting": {
+       "k": 9,
+       "n": 49,
+       "pct": 18.37,
+       "lo": 9.98,
+       "hi": 31.36
+      },
+      "interesting_good_fit": {
+       "k": 9,
+       "n": 12,
+       "pct": 75.0,
+       "lo": 46.77,
+       "hi": 91.11
+      },
+      "pass_interesting_good_of_all": {
+       "k": 9,
+       "n": 70,
+       "pct": 12.86,
+       "lo": 6.91,
+       "hi": 22.66
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 17.8
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 5,
+       "n": 70,
+       "pct": 7.14,
+       "lo": 3.09,
+       "hi": 15.66
+      },
+      "interesting": {
+       "k": 3,
+       "n": 55,
+       "pct": 5.45,
+       "lo": 1.87,
+       "hi": 14.85
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 3,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 56.15
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 70,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 5.2
+      }
+     },
+     "E": {
+      "all": {
+       "k": 16,
+       "n": 70,
+       "pct": 22.86,
+       "lo": 14.59,
+       "hi": 33.95
+      },
+      "interesting": {
+       "k": 6,
+       "n": 55,
+       "pct": 10.91,
+       "lo": 5.1,
+       "hi": 21.83
+      },
+      "interesting_good_fit": {
+       "k": 3,
+       "n": 3,
+       "pct": 100.0,
+       "lo": 43.85,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 3,
+       "n": 70,
+       "pct": 4.29,
+       "lo": 1.47,
+       "hi": 11.86
+      }
+     },
+     "T": {
+      "all": {
+       "k": 11,
+       "n": 70,
+       "pct": 15.71,
+       "lo": 9.01,
+       "hi": 25.99
+      },
+      "interesting": {
+       "k": 1,
+       "n": 55,
+       "pct": 1.82,
+       "lo": 0.32,
+       "hi": 9.61
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 3,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 56.15
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 70,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 5.2
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 70,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 5.2
+     },
+     "max_main": 70.6
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 15,
+       "n": 210,
+       "pct": 7.14,
+       "lo": 4.38,
+       "hi": 11.45
+      },
+      "interesting": {
+       "k": 4,
+       "n": 158,
+       "pct": 2.53,
+       "lo": 0.99,
+       "hi": 6.33
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 25,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 13.32
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 210,
+       "pct": 0.0,
+       "lo": 0.0,
+       "hi": 1.8
+      }
+     },
+     "E": {
+      "all": {
+       "k": 70,
+       "n": 210,
+       "pct": 33.33,
+       "lo": 27.31,
+       "hi": 39.96
+      },
+      "interesting": {
+       "k": 23,
+       "n": 158,
+       "pct": 14.56,
+       "lo": 9.9,
+       "hi": 20.9
+      },
+      "interesting_good_fit": {
+       "k": 17,
+       "n": 25,
+       "pct": 68.0,
+       "lo": 48.41,
+       "hi": 82.8
+      },
+      "pass_interesting_good_of_all": {
+       "k": 17,
+       "n": 210,
+       "pct": 8.1,
+       "lo": 5.12,
+       "hi": 12.58
+      }
+     },
+     "T": {
+      "all": {
+       "k": 62,
+       "n": 210,
+       "pct": 29.52,
+       "lo": 23.77,
+       "hi": 36.02
+      },
+      "interesting": {
+       "k": 15,
+       "n": 158,
+       "pct": 9.49,
+       "lo": 5.84,
+       "hi": 15.07
+      },
+      "interesting_good_fit": {
+       "k": 14,
+       "n": 25,
+       "pct": 56.0,
+       "lo": 37.07,
+       "hi": 73.33
+      },
+      "pass_interesting_good_of_all": {
+       "k": 14,
+       "n": 210,
+       "pct": 6.67,
+       "lo": 4.01,
+       "hi": 10.88
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "max_main": 70.6
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    }
+   },
+   "all": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 22,
+       "n": 280,
+       "pct": 7.86,
+       "lo": 5.25,
+       "hi": 11.61
+      },
+      "interesting": {
+       "k": 7,
+       "n": 174,
+       "pct": 4.02,
+       "lo": 1.96,
+       "hi": 8.07
+      },
+      "interesting_good_fit": {
+       "k": 2,
+       "n": 72,
+       "pct": 2.78,
+       "lo": 0.77,
+       "hi": 9.57
+      },
+      "pass_interesting_good_of_all": {
+       "k": 2,
+       "n": 280,
+       "pct": 0.71,
+       "lo": 0.2,
+       "hi": 2.57
+      }
+     },
+     "E": {
+      "all": {
+       "k": 166,
+       "n": 280,
+       "pct": 59.29,
+       "lo": 53.44,
+       "hi": 64.88
+      },
+      "interesting": {
+       "k": 60,
+       "n": 174,
+       "pct": 34.48,
+       "lo": 27.82,
+       "hi": 41.81
+      },
+      "interesting_good_fit": {
+       "k": 50,
+       "n": 72,
+       "pct": 69.44,
+       "lo": 58.05,
+       "hi": 78.87
+      },
+      "pass_interesting_good_of_all": {
+       "k": 50,
+       "n": 280,
+       "pct": 17.86,
+       "lo": 13.82,
+       "hi": 22.77
+      }
+     },
+     "T": {
+      "all": {
+       "k": 155,
+       "n": 280,
+       "pct": 55.36,
+       "lo": 49.5,
+       "hi": 61.07
+      },
+      "interesting": {
+       "k": 49,
+       "n": 174,
+       "pct": 28.16,
+       "lo": 22.01,
+       "hi": 35.26
+      },
+      "interesting_good_fit": {
+       "k": 48,
+       "n": 72,
+       "pct": 66.67,
+       "lo": 55.18,
+       "hi": 76.47
+      },
+      "pass_interesting_good_of_all": {
+       "k": 48,
+       "n": 280,
+       "pct": 17.14,
+       "lo": 13.18,
+       "hi": 21.99
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 280,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.35
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 280,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.35
+     },
+     "max_main": 60.2
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 22,
+       "n": 280,
+       "pct": 7.86,
+       "lo": 5.25,
+       "hi": 11.61
+      },
+      "interesting": {
+       "k": 6,
+       "n": 172,
+       "pct": 3.49,
+       "lo": 1.61,
+       "hi": 7.4
+      },
+      "interesting_good_fit": {
+       "k": 1,
+       "n": 74,
+       "pct": 1.35,
+       "lo": 0.24,
+       "hi": 7.27
+      },
+      "pass_interesting_good_of_all": {
+       "k": 1,
+       "n": 280,
+       "pct": 0.36,
+       "lo": 0.06,
+       "hi": 1.99
+      }
+     },
+     "E": {
+      "all": {
+       "k": 177,
+       "n": 280,
+       "pct": 63.21,
+       "lo": 57.42,
+       "hi": 68.65
+      },
+      "interesting": {
+       "k": 69,
+       "n": 172,
+       "pct": 40.12,
+       "lo": 33.08,
+       "hi": 47.58
+      },
+      "interesting_good_fit": {
+       "k": 57,
+       "n": 74,
+       "pct": 77.03,
+       "lo": 66.25,
+       "hi": 85.13
+      },
+      "pass_interesting_good_of_all": {
+       "k": 57,
+       "n": 280,
+       "pct": 20.36,
+       "lo": 16.06,
+       "hi": 25.46
+      }
+     },
+     "T": {
+      "all": {
+       "k": 163,
+       "n": 280,
+       "pct": 58.21,
+       "lo": 52.36,
+       "hi": 63.84
+      },
+      "interesting": {
+       "k": 55,
+       "n": 172,
+       "pct": 31.98,
+       "lo": 25.47,
+       "hi": 39.28
+      },
+      "interesting_good_fit": {
+       "k": 54,
+       "n": 74,
+       "pct": 72.97,
+       "lo": 61.91,
+       "hi": 81.77
+      },
+      "pass_interesting_good_of_all": {
+       "k": 54,
+       "n": 280,
+       "pct": 19.29,
+       "lo": 15.09,
+       "hi": 24.31
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 280,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.35
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 280,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.35
+     },
+     "max_main": 60.3
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 63,
+       "n": 280,
+       "pct": 22.5,
+       "lo": 18.0,
+       "hi": 27.74
+      },
+      "interesting": {
+       "k": 32,
+       "n": 173,
+       "pct": 18.5,
+       "lo": 13.42,
+       "hi": 24.94
+      },
+      "interesting_good_fit": {
+       "k": 8,
+       "n": 46,
+       "pct": 17.39,
+       "lo": 9.09,
+       "hi": 30.72
+      },
+      "pass_interesting_good_of_all": {
+       "k": 8,
+       "n": 280,
+       "pct": 2.86,
+       "lo": 1.45,
+       "hi": 5.54
+      }
+     },
+     "E": {
+      "all": {
+       "k": 179,
+       "n": 280,
+       "pct": 63.93,
+       "lo": 58.15,
+       "hi": 69.33
+      },
+      "interesting": {
+       "k": 78,
+       "n": 173,
+       "pct": 45.09,
+       "lo": 37.86,
+       "hi": 52.53
+      },
+      "interesting_good_fit": {
+       "k": 41,
+       "n": 46,
+       "pct": 89.13,
+       "lo": 76.96,
+       "hi": 95.27
+      },
+      "pass_interesting_good_of_all": {
+       "k": 41,
+       "n": 280,
+       "pct": 14.64,
+       "lo": 10.98,
+       "hi": 19.26
+      }
+     },
+     "T": {
+      "all": {
+       "k": 138,
+       "n": 280,
+       "pct": 49.29,
+       "lo": 43.48,
+       "hi": 55.11
+      },
+      "interesting": {
+       "k": 41,
+       "n": 173,
+       "pct": 23.7,
+       "lo": 17.98,
+       "hi": 30.56
+      },
+      "interesting_good_fit": {
+       "k": 35,
+       "n": 46,
+       "pct": 76.09,
+       "lo": 62.06,
+       "hi": 86.09
+      },
+      "pass_interesting_good_of_all": {
+       "k": 35,
+       "n": 280,
+       "pct": 12.5,
+       "lo": 9.13,
+       "hi": 16.89
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 280,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.35
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 280,
+      "pct": 0.71,
+      "lo": 0.2,
+      "hi": 2.57
+     },
+     "max_main": 306.1
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 107,
+       "n": 840,
+       "pct": 12.74,
+       "lo": 10.65,
+       "hi": 15.16
+      },
+      "interesting": {
+       "k": 45,
+       "n": 519,
+       "pct": 8.67,
+       "lo": 6.54,
+       "hi": 11.41
+      },
+      "interesting_good_fit": {
+       "k": 11,
+       "n": 192,
+       "pct": 5.73,
+       "lo": 3.23,
+       "hi": 9.97
+      },
+      "pass_interesting_good_of_all": {
+       "k": 11,
+       "n": 840,
+       "pct": 1.31,
+       "lo": 0.73,
+       "hi": 2.33
+      }
+     },
+     "E": {
+      "all": {
+       "k": 522,
+       "n": 840,
+       "pct": 62.14,
+       "lo": 58.81,
+       "hi": 65.36
+      },
+      "interesting": {
+       "k": 207,
+       "n": 519,
+       "pct": 39.88,
+       "lo": 35.76,
+       "hi": 44.16
+      },
+      "interesting_good_fit": {
+       "k": 148,
+       "n": 192,
+       "pct": 77.08,
+       "lo": 70.64,
+       "hi": 82.46
+      },
+      "pass_interesting_good_of_all": {
+       "k": 148,
+       "n": 840,
+       "pct": 17.62,
+       "lo": 15.19,
+       "hi": 20.34
+      }
+     },
+     "T": {
+      "all": {
+       "k": 456,
+       "n": 840,
+       "pct": 54.29,
+       "lo": 50.9,
+       "hi": 57.63
+      },
+      "interesting": {
+       "k": 145,
+       "n": 519,
+       "pct": 27.94,
+       "lo": 24.25,
+       "hi": 31.95
+      },
+      "interesting_good_fit": {
+       "k": 137,
+       "n": 192,
+       "pct": 71.35,
+       "lo": 64.59,
+       "hi": 77.28
+      },
+      "pass_interesting_good_of_all": {
+       "k": 137,
+       "n": 840,
+       "pct": 16.31,
+       "lo": 13.97,
+       "hi": 18.96
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 840,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.46
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 840,
+      "pct": 0.24,
+      "lo": 0.07,
+      "hi": 0.86
+     },
+     "max_main": 306.1
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting": {
+       "k": 0,
+       "n": 0
+      },
+      "interesting_good_fit": {
+       "k": 0,
+       "n": 0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 0,
+       "n": 0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 0
+     },
+     "max_main": 0
+    }
+   }
+  },
+  "pair_grid": [
+   {
+    "sep": [
+     20,
+     50
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 99,
+    "interesting": 5,
+    "interesting_pass": {
+     "k": 0,
+     "n": 99,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 3.74
+    },
+    "interesting_good_fit_pass": {
+     "k": 0,
+     "n": 99,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 3.74
+    },
+    "max_main": 19.6
+   },
+   {
+    "sep": [
+     20,
+     50
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 85,
+    "interesting": 17,
+    "interesting_pass": {
+     "k": 4,
+     "n": 85,
+     "pct": 4.71,
+     "lo": 1.84,
+     "hi": 11.48
+    },
+    "interesting_good_fit_pass": {
+     "k": 4,
+     "n": 85,
+     "pct": 4.71,
+     "lo": 1.84,
+     "hi": 11.48
+    },
+    "max_main": 18.0
+   },
+   {
+    "sep": [
+     20,
+     50
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 62,
+    "interesting": 9,
+    "interesting_pass": {
+     "k": 1,
+     "n": 62,
+     "pct": 1.61,
+     "lo": 0.29,
+     "hi": 8.59
+    },
+    "interesting_good_fit_pass": {
+     "k": 0,
+     "n": 62,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 5.83
+    },
+    "max_main": 19.6
+   },
+   {
+    "sep": [
+     50,
+     100
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 63,
+    "interesting": 18,
+    "interesting_pass": {
+     "k": 0,
+     "n": 63,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 5.75
+    },
+    "interesting_good_fit_pass": {
+     "k": 0,
+     "n": 63,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 5.75
+    },
+    "max_main": 12.6
+   },
+   {
+    "sep": [
+     50,
+     100
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 63,
+    "interesting": 44,
+    "interesting_pass": {
+     "k": 4,
+     "n": 63,
+     "pct": 6.35,
+     "lo": 2.5,
+     "hi": 15.22
+    },
+    "interesting_good_fit_pass": {
+     "k": 2,
+     "n": 63,
+     "pct": 3.17,
+     "lo": 0.87,
+     "hi": 10.86
+    },
+    "max_main": 28.1
+   },
+   {
+    "sep": [
+     50,
+     100
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 41,
+    "interesting": 20,
+    "interesting_pass": {
+     "k": 1,
+     "n": 41,
+     "pct": 2.44,
+     "lo": 0.43,
+     "hi": 12.6
+    },
+    "interesting_good_fit_pass": {
+     "k": 0,
+     "n": 41,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 8.57
+    },
+    "max_main": 70.6
+   },
+   {
+    "sep": [
+     100,
+     200
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 58,
+    "interesting": 51,
+    "interesting_pass": {
+     "k": 2,
+     "n": 58,
+     "pct": 3.45,
+     "lo": 0.95,
+     "hi": 11.73
+    },
+    "interesting_good_fit_pass": {
+     "k": 2,
+     "n": 58,
+     "pct": 3.45,
+     "lo": 0.95,
+     "hi": 11.73
+    },
+    "max_main": 11.4
+   },
+   {
+    "sep": [
+     100,
+     200
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 55,
+    "interesting": 55,
+    "interesting_pass": {
+     "k": 3,
+     "n": 55,
+     "pct": 5.45,
+     "lo": 1.87,
+     "hi": 14.85
+    },
+    "interesting_good_fit_pass": {
+     "k": 1,
+     "n": 55,
+     "pct": 1.82,
+     "lo": 0.32,
+     "hi": 9.61
+    },
+    "max_main": 26.1
+   },
+   {
+    "sep": [
+     100,
+     200
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 39,
+    "interesting": 37,
+    "interesting_pass": {
+     "k": 5,
+     "n": 39,
+     "pct": 12.82,
+     "lo": 5.6,
+     "hi": 26.71
+    },
+    "interesting_good_fit_pass": {
+     "k": 0,
+     "n": 39,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 8.97
+    },
+    "max_main": 167.6
+   },
+   {
+    "sep": [
+     200,
+     600
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 107,
+    "interesting": 97,
+    "interesting_pass": {
+     "k": 8,
+     "n": 107,
+     "pct": 7.48,
+     "lo": 3.84,
+     "hi": 14.06
+    },
+    "interesting_good_fit_pass": {
+     "k": 2,
+     "n": 107,
+     "pct": 1.87,
+     "lo": 0.51,
+     "hi": 6.56
+    },
+    "max_main": 60.3
+   },
+   {
+    "sep": [
+     200,
+     600
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 100,
+    "interesting": 99,
+    "interesting_pass": {
+     "k": 11,
+     "n": 100,
+     "pct": 11.0,
+     "lo": 6.25,
+     "hi": 18.63
+    },
+    "interesting_good_fit_pass": {
+     "k": 0,
+     "n": 100,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 3.7
+    },
+    "max_main": 306.1
+   },
+   {
+    "sep": [
+     200,
+     600
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 68,
+    "interesting": 67,
+    "interesting_pass": {
+     "k": 6,
+     "n": 68,
+     "pct": 8.82,
+     "lo": 4.11,
+     "hi": 17.94
+    },
+    "interesting_good_fit_pass": {
+     "k": 0,
+     "n": 68,
+     "pct": 0.0,
+     "lo": 0.0,
+     "hi": 5.35
+    },
+    "max_main": 68.9
+   }
+  ],
+  "reach_own_score": {
+   "1627721240008525184": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "reach_score": {
+      "k": 2,
+      "n": 210,
+      "pct": 0.95,
+      "lo": 0.26,
+      "hi": 3.41
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    }
+   },
+   "2063403654534294784": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    }
+   },
+   "2769988000201399168": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    }
+   },
+   "3613605854438077568": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    }
+   },
+   "4557113343632888704": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 210,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.8
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    }
+   },
+   "6101159755902291968": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 0
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 0
+     }
+    }
+   }
+  }
+ },
+ "fakes": {
+  "rates": {
+   "6101159755902291968": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 45,
+       "n": 200,
+       "pct": 22.5,
+       "lo": 17.26,
+       "hi": 28.77
+      },
+      "interesting": {
+       "k": 7,
+       "n": 7,
+       "pct": 100.0,
+       "lo": 64.57,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 7,
+       "n": 7,
+       "pct": 100.0,
+       "lo": 64.57,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 7,
+       "n": 200,
+       "pct": 3.5,
+       "lo": 1.71,
+       "hi": 7.05
+      }
+     },
+     "E": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 7,
+       "n": 7,
+       "pct": 100.0,
+       "lo": 64.57,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 7,
+       "n": 7,
+       "pct": 100.0,
+       "lo": 64.57,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 7,
+       "n": 200,
+       "pct": 3.5,
+       "lo": 1.71,
+       "hi": 7.05
+      }
+     },
+     "T": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 7,
+       "n": 7,
+       "pct": 100.0,
+       "lo": 64.57,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 7,
+       "n": 7,
+       "pct": 100.0,
+       "lo": 64.57,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 7,
+       "n": 200,
+       "pct": 3.5,
+       "lo": 1.71,
+       "hi": 7.05
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "max_main": 32.0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 10,
+       "n": 300,
+       "pct": 3.33,
+       "lo": 1.82,
+       "hi": 6.03
+      },
+      "interesting": {
+       "k": 4,
+       "n": 253,
+       "pct": 1.58,
+       "lo": 0.62,
+       "hi": 3.99
+      },
+      "interesting_good_fit": {
+       "k": 1,
+       "n": 49,
+       "pct": 2.04,
+       "lo": 0.36,
+       "hi": 10.69
+      },
+      "pass_interesting_good_of_all": {
+       "k": 1,
+       "n": 300,
+       "pct": 0.33,
+       "lo": 0.06,
+       "hi": 1.86
+      }
+     },
+     "E": {
+      "all": {
+       "k": 83,
+       "n": 300,
+       "pct": 27.67,
+       "lo": 22.91,
+       "hi": 32.99
+      },
+      "interesting": {
+       "k": 36,
+       "n": 253,
+       "pct": 14.23,
+       "lo": 10.46,
+       "hi": 19.07
+      },
+      "interesting_good_fit": {
+       "k": 32,
+       "n": 49,
+       "pct": 65.31,
+       "lo": 51.31,
+       "hi": 77.08
+      },
+      "pass_interesting_good_of_all": {
+       "k": 32,
+       "n": 300,
+       "pct": 10.67,
+       "lo": 7.66,
+       "hi": 14.67
+      }
+     },
+     "T": {
+      "all": {
+       "k": 76,
+       "n": 300,
+       "pct": 25.33,
+       "lo": 20.74,
+       "hi": 30.55
+      },
+      "interesting": {
+       "k": 30,
+       "n": 253,
+       "pct": 11.86,
+       "lo": 8.43,
+       "hi": 16.42
+      },
+      "interesting_good_fit": {
+       "k": 30,
+       "n": 49,
+       "pct": 61.22,
+       "lo": 47.25,
+       "hi": 73.57
+      },
+      "pass_interesting_good_of_all": {
+       "k": 30,
+       "n": 300,
+       "pct": 10.0,
+       "lo": 7.09,
+       "hi": 13.92
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 18.1
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 10,
+       "n": 300,
+       "pct": 3.33,
+       "lo": 1.82,
+       "hi": 6.03
+      },
+      "interesting": {
+       "k": 7,
+       "n": 265,
+       "pct": 2.64,
+       "lo": 1.29,
+       "hi": 5.35
+      },
+      "interesting_good_fit": {
+       "k": 5,
+       "n": 56,
+       "pct": 8.93,
+       "lo": 3.87,
+       "hi": 19.26
+      },
+      "pass_interesting_good_of_all": {
+       "k": 5,
+       "n": 300,
+       "pct": 1.67,
+       "lo": 0.71,
+       "hi": 3.84
+      }
+     },
+     "E": {
+      "all": {
+       "k": 78,
+       "n": 300,
+       "pct": 26.0,
+       "lo": 21.36,
+       "hi": 31.24
+      },
+      "interesting": {
+       "k": 43,
+       "n": 265,
+       "pct": 16.23,
+       "lo": 12.28,
+       "hi": 21.14
+      },
+      "interesting_good_fit": {
+       "k": 40,
+       "n": 56,
+       "pct": 71.43,
+       "lo": 58.52,
+       "hi": 81.58
+      },
+      "pass_interesting_good_of_all": {
+       "k": 40,
+       "n": 300,
+       "pct": 13.33,
+       "lo": 9.95,
+       "hi": 17.65
+      }
+     },
+     "T": {
+      "all": {
+       "k": 70,
+       "n": 300,
+       "pct": 23.33,
+       "lo": 18.9,
+       "hi": 28.44
+      },
+      "interesting": {
+       "k": 35,
+       "n": 265,
+       "pct": 13.21,
+       "lo": 9.65,
+       "hi": 17.81
+      },
+      "interesting_good_fit": {
+       "k": 34,
+       "n": 56,
+       "pct": 60.71,
+       "lo": 47.63,
+       "hi": 72.42
+      },
+      "pass_interesting_good_of_all": {
+       "k": 34,
+       "n": 300,
+       "pct": 11.33,
+       "lo": 8.22,
+       "hi": 15.42
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 18.4
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 80,
+       "n": 300,
+       "pct": 26.67,
+       "lo": 21.98,
+       "hi": 31.94
+      },
+      "interesting": {
+       "k": 74,
+       "n": 252,
+       "pct": 29.37,
+       "lo": 24.09,
+       "hi": 35.26
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 12,
+       "pct": 50.0,
+       "lo": 25.38,
+       "hi": 74.62
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 300,
+       "pct": 2.0,
+       "lo": 0.92,
+       "hi": 4.29
+      }
+     },
+     "E": {
+      "all": {
+       "k": 112,
+       "n": 300,
+       "pct": 37.33,
+       "lo": 32.05,
+       "hi": 42.93
+      },
+      "interesting": {
+       "k": 94,
+       "n": 252,
+       "pct": 37.3,
+       "lo": 31.56,
+       "hi": 43.42
+      },
+      "interesting_good_fit": {
+       "k": 11,
+       "n": 12,
+       "pct": 91.67,
+       "lo": 64.61,
+       "hi": 98.51
+      },
+      "pass_interesting_good_of_all": {
+       "k": 11,
+       "n": 300,
+       "pct": 3.67,
+       "lo": 2.06,
+       "hi": 6.45
+      }
+     },
+     "T": {
+      "all": {
+       "k": 30,
+       "n": 300,
+       "pct": 10.0,
+       "lo": 7.09,
+       "hi": 13.92
+      },
+      "interesting": {
+       "k": 13,
+       "n": 252,
+       "pct": 5.16,
+       "lo": 3.04,
+       "hi": 8.62
+      },
+      "interesting_good_fit": {
+       "k": 7,
+       "n": 12,
+       "pct": 58.33,
+       "lo": 31.95,
+       "hi": 80.67
+      },
+      "pass_interesting_good_of_all": {
+       "k": 7,
+       "n": 300,
+       "pct": 2.33,
+       "lo": 1.13,
+       "hi": 4.74
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 300,
+      "pct": 0.67,
+      "lo": 0.18,
+      "hi": 2.4
+     },
+     "max_main": 123.4
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 100,
+       "n": 900,
+       "pct": 11.11,
+       "lo": 9.22,
+       "hi": 13.33
+      },
+      "interesting": {
+       "k": 85,
+       "n": 770,
+       "pct": 11.04,
+       "lo": 9.02,
+       "hi": 13.45
+      },
+      "interesting_good_fit": {
+       "k": 12,
+       "n": 117,
+       "pct": 10.26,
+       "lo": 5.96,
+       "hi": 17.07
+      },
+      "pass_interesting_good_of_all": {
+       "k": 12,
+       "n": 900,
+       "pct": 1.33,
+       "lo": 0.76,
+       "hi": 2.32
+      }
+     },
+     "E": {
+      "all": {
+       "k": 273,
+       "n": 900,
+       "pct": 30.33,
+       "lo": 27.42,
+       "hi": 33.42
+      },
+      "interesting": {
+       "k": 173,
+       "n": 770,
+       "pct": 22.47,
+       "lo": 19.66,
+       "hi": 25.55
+      },
+      "interesting_good_fit": {
+       "k": 83,
+       "n": 117,
+       "pct": 70.94,
+       "lo": 62.15,
+       "hi": 78.4
+      },
+      "pass_interesting_good_of_all": {
+       "k": 83,
+       "n": 900,
+       "pct": 9.22,
+       "lo": 7.5,
+       "hi": 11.29
+      }
+     },
+     "T": {
+      "all": {
+       "k": 176,
+       "n": 900,
+       "pct": 19.56,
+       "lo": 17.1,
+       "hi": 22.27
+      },
+      "interesting": {
+       "k": 78,
+       "n": 770,
+       "pct": 10.13,
+       "lo": 8.19,
+       "hi": 12.46
+      },
+      "interesting_good_fit": {
+       "k": 71,
+       "n": 117,
+       "pct": 60.68,
+       "lo": 51.63,
+       "hi": 69.06
+      },
+      "pass_interesting_good_of_all": {
+       "k": 71,
+       "n": 900,
+       "pct": 7.89,
+       "lo": 6.3,
+       "hi": 9.83
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 900,
+      "pct": 0.22,
+      "lo": 0.06,
+      "hi": 0.81
+     },
+     "max_main": 123.4
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "max_main": 7779.7
+    }
+   },
+   "1627721240008525184": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 79,
+       "n": 200,
+       "pct": 39.5,
+       "lo": 32.98,
+       "hi": 46.41
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "E": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "T": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "max_main": 24.3
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 64,
+       "n": 300,
+       "pct": 21.33,
+       "lo": 17.08,
+       "hi": 26.32
+      },
+      "interesting": {
+       "k": 43,
+       "n": 210,
+       "pct": 20.48,
+       "lo": 15.57,
+       "hi": 26.44
+      },
+      "interesting_good_fit": {
+       "k": 15,
+       "n": 125,
+       "pct": 12.0,
+       "lo": 7.41,
+       "hi": 18.86
+      },
+      "pass_interesting_good_of_all": {
+       "k": 15,
+       "n": 300,
+       "pct": 5.0,
+       "lo": 3.05,
+       "hi": 8.08
+      }
+     },
+     "E": {
+      "all": {
+       "k": 224,
+       "n": 300,
+       "pct": 74.67,
+       "lo": 69.45,
+       "hi": 79.26
+      },
+      "interesting": {
+       "k": 135,
+       "n": 210,
+       "pct": 64.29,
+       "lo": 57.6,
+       "hi": 70.46
+      },
+      "interesting_good_fit": {
+       "k": 99,
+       "n": 125,
+       "pct": 79.2,
+       "lo": 71.27,
+       "hi": 85.39
+      },
+      "pass_interesting_good_of_all": {
+       "k": 99,
+       "n": 300,
+       "pct": 33.0,
+       "lo": 27.92,
+       "hi": 38.51
+      }
+     },
+     "T": {
+      "all": {
+       "k": 199,
+       "n": 300,
+       "pct": 66.33,
+       "lo": 60.81,
+       "hi": 71.44
+      },
+      "interesting": {
+       "k": 110,
+       "n": 210,
+       "pct": 52.38,
+       "lo": 45.64,
+       "hi": 59.03
+      },
+      "interesting_good_fit": {
+       "k": 97,
+       "n": 125,
+       "pct": 77.6,
+       "lo": 69.53,
+       "hi": 84.02
+      },
+      "pass_interesting_good_of_all": {
+       "k": 97,
+       "n": 300,
+       "pct": 32.33,
+       "lo": 27.29,
+       "hi": 37.82
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 300,
+      "pct": 0.67,
+      "lo": 0.18,
+      "hi": 2.4
+     },
+     "max_main": 103.3
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 81,
+       "n": 300,
+       "pct": 27.0,
+       "lo": 22.29,
+       "hi": 32.29
+      },
+      "interesting": {
+       "k": 52,
+       "n": 214,
+       "pct": 24.3,
+       "lo": 19.04,
+       "hi": 30.47
+      },
+      "interesting_good_fit": {
+       "k": 12,
+       "n": 101,
+       "pct": 11.88,
+       "lo": 6.93,
+       "hi": 19.63
+      },
+      "pass_interesting_good_of_all": {
+       "k": 12,
+       "n": 300,
+       "pct": 4.0,
+       "lo": 2.3,
+       "hi": 6.86
+      }
+     },
+     "E": {
+      "all": {
+       "k": 232,
+       "n": 300,
+       "pct": 77.33,
+       "lo": 72.27,
+       "hi": 81.71
+      },
+      "interesting": {
+       "k": 146,
+       "n": 214,
+       "pct": 68.22,
+       "lo": 61.71,
+       "hi": 74.09
+      },
+      "interesting_good_fit": {
+       "k": 85,
+       "n": 101,
+       "pct": 84.16,
+       "lo": 75.81,
+       "hi": 90.01
+      },
+      "pass_interesting_good_of_all": {
+       "k": 85,
+       "n": 300,
+       "pct": 28.33,
+       "lo": 23.53,
+       "hi": 33.68
+      }
+     },
+     "T": {
+      "all": {
+       "k": 191,
+       "n": 300,
+       "pct": 63.67,
+       "lo": 58.08,
+       "hi": 68.9
+      },
+      "interesting": {
+       "k": 105,
+       "n": 214,
+       "pct": 49.07,
+       "lo": 42.44,
+       "hi": 55.72
+      },
+      "interesting_good_fit": {
+       "k": 83,
+       "n": 101,
+       "pct": 82.18,
+       "lo": 73.58,
+       "hi": 88.42
+      },
+      "pass_interesting_good_of_all": {
+       "k": 83,
+       "n": 300,
+       "pct": 27.67,
+       "lo": 22.91,
+       "hi": 32.99
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 300,
+      "pct": 0.67,
+      "lo": 0.18,
+      "hi": 2.4
+     },
+     "max_main": 106.5
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 118,
+       "n": 300,
+       "pct": 39.33,
+       "lo": 33.97,
+       "hi": 44.96
+      },
+      "interesting": {
+       "k": 104,
+       "n": 209,
+       "pct": 49.76,
+       "lo": 43.05,
+       "hi": 56.48
+      },
+      "interesting_good_fit": {
+       "k": 32,
+       "n": 75,
+       "pct": 42.67,
+       "lo": 32.1,
+       "hi": 53.95
+      },
+      "pass_interesting_good_of_all": {
+       "k": 32,
+       "n": 300,
+       "pct": 10.67,
+       "lo": 7.66,
+       "hi": 14.67
+      }
+     },
+     "E": {
+      "all": {
+       "k": 268,
+       "n": 300,
+       "pct": 89.33,
+       "lo": 85.33,
+       "hi": 92.34
+      },
+      "interesting": {
+       "k": 178,
+       "n": 209,
+       "pct": 85.17,
+       "lo": 79.72,
+       "hi": 89.35
+      },
+      "interesting_good_fit": {
+       "k": 70,
+       "n": 75,
+       "pct": 93.33,
+       "lo": 85.32,
+       "hi": 97.12
+      },
+      "pass_interesting_good_of_all": {
+       "k": 70,
+       "n": 300,
+       "pct": 23.33,
+       "lo": 18.9,
+       "hi": 28.44
+      }
+     },
+     "T": {
+      "all": {
+       "k": 159,
+       "n": 300,
+       "pct": 53.0,
+       "lo": 47.35,
+       "hi": 58.57
+      },
+      "interesting": {
+       "k": 71,
+       "n": 209,
+       "pct": 33.97,
+       "lo": 27.89,
+       "hi": 40.63
+      },
+      "interesting_good_fit": {
+       "k": 52,
+       "n": 75,
+       "pct": 69.33,
+       "lo": 58.17,
+       "hi": 78.61
+      },
+      "pass_interesting_good_of_all": {
+       "k": 52,
+       "n": 300,
+       "pct": 17.33,
+       "lo": 13.47,
+       "hi": 22.02
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 2,
+      "n": 300,
+      "pct": 0.67,
+      "lo": 0.18,
+      "hi": 2.4
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 21,
+      "n": 300,
+      "pct": 7.0,
+      "lo": 4.62,
+      "hi": 10.46
+     },
+     "max_main": 622.7
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 263,
+       "n": 900,
+       "pct": 29.22,
+       "lo": 26.34,
+       "hi": 32.28
+      },
+      "interesting": {
+       "k": 199,
+       "n": 633,
+       "pct": 31.44,
+       "lo": 27.94,
+       "hi": 35.16
+      },
+      "interesting_good_fit": {
+       "k": 59,
+       "n": 301,
+       "pct": 19.6,
+       "lo": 15.51,
+       "hi": 24.46
+      },
+      "pass_interesting_good_of_all": {
+       "k": 59,
+       "n": 900,
+       "pct": 6.56,
+       "lo": 5.12,
+       "hi": 8.36
+      }
+     },
+     "E": {
+      "all": {
+       "k": 724,
+       "n": 900,
+       "pct": 80.44,
+       "lo": 77.73,
+       "hi": 82.9
+      },
+      "interesting": {
+       "k": 459,
+       "n": 633,
+       "pct": 72.51,
+       "lo": 68.91,
+       "hi": 75.85
+      },
+      "interesting_good_fit": {
+       "k": 254,
+       "n": 301,
+       "pct": 84.39,
+       "lo": 79.85,
+       "hi": 88.05
+      },
+      "pass_interesting_good_of_all": {
+       "k": 254,
+       "n": 900,
+       "pct": 28.22,
+       "lo": 25.38,
+       "hi": 31.25
+      }
+     },
+     "T": {
+      "all": {
+       "k": 549,
+       "n": 900,
+       "pct": 61.0,
+       "lo": 57.77,
+       "hi": 64.13
+      },
+      "interesting": {
+       "k": 286,
+       "n": 633,
+       "pct": 45.18,
+       "lo": 41.35,
+       "hi": 49.08
+      },
+      "interesting_good_fit": {
+       "k": 232,
+       "n": 301,
+       "pct": 77.08,
+       "lo": 72.0,
+       "hi": 81.47
+      },
+      "pass_interesting_good_of_all": {
+       "k": 232,
+       "n": 900,
+       "pct": 25.78,
+       "lo": 23.03,
+       "hi": 28.73
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 2,
+      "n": 900,
+      "pct": 0.22,
+      "lo": 0.06,
+      "hi": 0.81
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 25,
+      "n": 900,
+      "pct": 2.78,
+      "lo": 1.89,
+      "hi": 4.07
+     },
+     "max_main": 622.7
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 97,
+       "n": 97,
+       "pct": 100.0,
+       "lo": 96.19,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 97,
+       "n": 100,
+       "pct": 97.0,
+       "lo": 91.55,
+       "hi": 98.97
+      }
+     },
+     "E": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 97,
+       "n": 97,
+       "pct": 100.0,
+       "lo": 96.19,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 97,
+       "n": 100,
+       "pct": 97.0,
+       "lo": 91.55,
+       "hi": 98.97
+      }
+     },
+     "T": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 97,
+       "n": 97,
+       "pct": 100.0,
+       "lo": 96.19,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 97,
+       "n": 100,
+       "pct": 97.0,
+       "lo": 91.55,
+       "hi": 98.97
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 20,
+      "n": 100,
+      "pct": 20.0,
+      "lo": 13.34,
+      "hi": 28.88
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 21,
+      "n": 100,
+      "pct": 21.0,
+      "lo": 14.17,
+      "hi": 29.98
+     },
+     "max_main": 124.4
+    }
+   },
+   "2769988000201399168": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 31,
+       "n": 200,
+       "pct": 15.5,
+       "lo": 11.14,
+       "hi": 21.16
+      },
+      "interesting": {
+       "k": 4,
+       "n": 6,
+       "pct": 66.67,
+       "lo": 30.0,
+       "hi": 90.32
+      },
+      "interesting_good_fit": {
+       "k": 4,
+       "n": 6,
+       "pct": 66.67,
+       "lo": 30.0,
+       "hi": 90.32
+      },
+      "pass_interesting_good_of_all": {
+       "k": 4,
+       "n": 200,
+       "pct": 2.0,
+       "lo": 0.78,
+       "hi": 5.03
+      }
+     },
+     "E": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "T": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "max_main": 20.3
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 25,
+       "n": 300,
+       "pct": 8.33,
+       "lo": 5.71,
+       "hi": 12.01
+      },
+      "interesting": {
+       "k": 6,
+       "n": 178,
+       "pct": 3.37,
+       "lo": 1.55,
+       "hi": 7.16
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 88,
+       "pct": 6.82,
+       "lo": 3.16,
+       "hi": 14.09
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 300,
+       "pct": 2.0,
+       "lo": 0.92,
+       "hi": 4.29
+      }
+     },
+     "E": {
+      "all": {
+       "k": 198,
+       "n": 300,
+       "pct": 66.0,
+       "lo": 60.47,
+       "hi": 71.13
+      },
+      "interesting": {
+       "k": 76,
+       "n": 178,
+       "pct": 42.7,
+       "lo": 35.66,
+       "hi": 50.04
+      },
+      "interesting_good_fit": {
+       "k": 73,
+       "n": 88,
+       "pct": 82.95,
+       "lo": 73.76,
+       "hi": 89.39
+      },
+      "pass_interesting_good_of_all": {
+       "k": 73,
+       "n": 300,
+       "pct": 24.33,
+       "lo": 19.82,
+       "hi": 29.49
+      }
+     },
+     "T": {
+      "all": {
+       "k": 193,
+       "n": 300,
+       "pct": 64.33,
+       "lo": 58.76,
+       "hi": 69.54
+      },
+      "interesting": {
+       "k": 71,
+       "n": 178,
+       "pct": 39.89,
+       "lo": 32.98,
+       "hi": 47.22
+      },
+      "interesting_good_fit": {
+       "k": 69,
+       "n": 88,
+       "pct": 78.41,
+       "lo": 68.72,
+       "hi": 85.72
+      },
+      "pass_interesting_good_of_all": {
+       "k": 69,
+       "n": 300,
+       "pct": 23.0,
+       "lo": 18.6,
+       "hi": 28.09
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 19.3
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 21,
+       "n": 300,
+       "pct": 7.0,
+       "lo": 4.62,
+       "hi": 10.46
+      },
+      "interesting": {
+       "k": 6,
+       "n": 170,
+       "pct": 3.53,
+       "lo": 1.63,
+       "hi": 7.49
+      },
+      "interesting_good_fit": {
+       "k": 3,
+       "n": 84,
+       "pct": 3.57,
+       "lo": 1.22,
+       "hi": 9.98
+      },
+      "pass_interesting_good_of_all": {
+       "k": 3,
+       "n": 300,
+       "pct": 1.0,
+       "lo": 0.34,
+       "hi": 2.9
+      }
+     },
+     "E": {
+      "all": {
+       "k": 199,
+       "n": 300,
+       "pct": 66.33,
+       "lo": 60.81,
+       "hi": 71.44
+      },
+      "interesting": {
+       "k": 69,
+       "n": 170,
+       "pct": 40.59,
+       "lo": 33.49,
+       "hi": 48.1
+      },
+      "interesting_good_fit": {
+       "k": 66,
+       "n": 84,
+       "pct": 78.57,
+       "lo": 68.65,
+       "hi": 85.99
+      },
+      "pass_interesting_good_of_all": {
+       "k": 66,
+       "n": 300,
+       "pct": 22.0,
+       "lo": 17.68,
+       "hi": 27.03
+      }
+     },
+     "T": {
+      "all": {
+       "k": 193,
+       "n": 300,
+       "pct": 64.33,
+       "lo": 58.76,
+       "hi": 69.54
+      },
+      "interesting": {
+       "k": 63,
+       "n": 170,
+       "pct": 37.06,
+       "lo": 30.16,
+       "hi": 44.53
+      },
+      "interesting_good_fit": {
+       "k": 61,
+       "n": 84,
+       "pct": 72.62,
+       "lo": 62.25,
+       "hi": 81.01
+      },
+      "pass_interesting_good_of_all": {
+       "k": 61,
+       "n": 300,
+       "pct": 20.33,
+       "lo": 16.17,
+       "hi": 25.25
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 31.7
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 75,
+       "n": 300,
+       "pct": 25.0,
+       "lo": 20.44,
+       "hi": 30.2
+      },
+      "interesting": {
+       "k": 36,
+       "n": 168,
+       "pct": 21.43,
+       "lo": 15.9,
+       "hi": 28.24
+      },
+      "interesting_good_fit": {
+       "k": 16,
+       "n": 54,
+       "pct": 29.63,
+       "lo": 19.14,
+       "hi": 42.83
+      },
+      "pass_interesting_good_of_all": {
+       "k": 16,
+       "n": 300,
+       "pct": 5.33,
+       "lo": 3.31,
+       "hi": 8.49
+      }
+     },
+     "E": {
+      "all": {
+       "k": 218,
+       "n": 300,
+       "pct": 72.67,
+       "lo": 67.36,
+       "hi": 77.4
+      },
+      "interesting": {
+       "k": 95,
+       "n": 168,
+       "pct": 56.55,
+       "lo": 48.99,
+       "hi": 63.81
+      },
+      "interesting_good_fit": {
+       "k": 48,
+       "n": 54,
+       "pct": 88.89,
+       "lo": 77.81,
+       "hi": 94.81
+      },
+      "pass_interesting_good_of_all": {
+       "k": 48,
+       "n": 300,
+       "pct": 16.0,
+       "lo": 12.29,
+       "hi": 20.57
+      }
+     },
+     "T": {
+      "all": {
+       "k": 175,
+       "n": 300,
+       "pct": 58.33,
+       "lo": 52.68,
+       "hi": 63.77
+      },
+      "interesting": {
+       "k": 56,
+       "n": 168,
+       "pct": 33.33,
+       "lo": 26.65,
+       "hi": 40.76
+      },
+      "interesting_good_fit": {
+       "k": 45,
+       "n": 54,
+       "pct": 83.33,
+       "lo": 71.26,
+       "hi": 90.98
+      },
+      "pass_interesting_good_of_all": {
+       "k": 45,
+       "n": 300,
+       "pct": 15.0,
+       "lo": 11.4,
+       "hi": 19.48
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 1,
+      "n": 300,
+      "pct": 0.33,
+      "lo": 0.06,
+      "hi": 1.86
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 300,
+      "pct": 0.67,
+      "lo": 0.18,
+      "hi": 2.4
+     },
+     "max_main": 163.3
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 121,
+       "n": 900,
+       "pct": 13.44,
+       "lo": 11.37,
+       "hi": 15.83
+      },
+      "interesting": {
+       "k": 48,
+       "n": 516,
+       "pct": 9.3,
+       "lo": 7.09,
+       "hi": 12.12
+      },
+      "interesting_good_fit": {
+       "k": 25,
+       "n": 226,
+       "pct": 11.06,
+       "lo": 7.61,
+       "hi": 15.82
+      },
+      "pass_interesting_good_of_all": {
+       "k": 25,
+       "n": 900,
+       "pct": 2.78,
+       "lo": 1.89,
+       "hi": 4.07
+      }
+     },
+     "E": {
+      "all": {
+       "k": 615,
+       "n": 900,
+       "pct": 68.33,
+       "lo": 65.22,
+       "hi": 71.29
+      },
+      "interesting": {
+       "k": 240,
+       "n": 516,
+       "pct": 46.51,
+       "lo": 42.25,
+       "hi": 50.83
+      },
+      "interesting_good_fit": {
+       "k": 187,
+       "n": 226,
+       "pct": 82.74,
+       "lo": 77.28,
+       "hi": 87.11
+      },
+      "pass_interesting_good_of_all": {
+       "k": 187,
+       "n": 900,
+       "pct": 20.78,
+       "lo": 18.25,
+       "hi": 23.55
+      }
+     },
+     "T": {
+      "all": {
+       "k": 561,
+       "n": 900,
+       "pct": 62.33,
+       "lo": 59.12,
+       "hi": 65.44
+      },
+      "interesting": {
+       "k": 190,
+       "n": 516,
+       "pct": 36.82,
+       "lo": 32.77,
+       "hi": 41.07
+      },
+      "interesting_good_fit": {
+       "k": 175,
+       "n": 226,
+       "pct": 77.43,
+       "lo": 71.55,
+       "hi": 82.4
+      },
+      "pass_interesting_good_of_all": {
+       "k": 175,
+       "n": 900,
+       "pct": 19.44,
+       "lo": 16.99,
+       "hi": 22.16
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 1,
+      "n": 900,
+      "pct": 0.11,
+      "lo": 0.02,
+      "hi": 0.63
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 900,
+      "pct": 0.22,
+      "lo": 0.06,
+      "hi": 0.81
+     },
+     "max_main": 163.3
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 96,
+       "n": 96,
+       "pct": 100.0,
+       "lo": 96.15,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 96,
+       "n": 100,
+       "pct": 96.0,
+       "lo": 90.16,
+       "hi": 98.43
+      }
+     },
+     "E": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 96,
+       "n": 96,
+       "pct": 100.0,
+       "lo": 96.15,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 96,
+       "n": 100,
+       "pct": 96.0,
+       "lo": 90.16,
+       "hi": 98.43
+      }
+     },
+     "T": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 96,
+       "n": 96,
+       "pct": 100.0,
+       "lo": 96.15,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 96,
+       "n": 100,
+       "pct": 96.0,
+       "lo": 90.16,
+       "hi": 98.43
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 96,
+      "n": 100,
+      "pct": 96.0,
+      "lo": 90.16,
+      "hi": 98.43
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "max_main": 547.6
+    }
+   },
+   "3613605854438077568": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 27,
+       "n": 200,
+       "pct": 13.5,
+       "lo": 9.45,
+       "hi": 18.93
+      },
+      "interesting": {
+       "k": 2,
+       "n": 6,
+       "pct": 33.33,
+       "lo": 9.68,
+       "hi": 70.0
+      },
+      "interesting_good_fit": {
+       "k": 2,
+       "n": 6,
+       "pct": 33.33,
+       "lo": 9.68,
+       "hi": 70.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 2,
+       "n": 200,
+       "pct": 1.0,
+       "lo": 0.27,
+       "hi": 3.57
+      }
+     },
+     "E": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "T": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "max_main": 19.0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 19,
+       "n": 300,
+       "pct": 6.33,
+       "lo": 4.09,
+       "hi": 9.68
+      },
+      "interesting": {
+       "k": 8,
+       "n": 175,
+       "pct": 4.57,
+       "lo": 2.33,
+       "hi": 8.76
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 101,
+       "pct": 5.94,
+       "lo": 2.75,
+       "hi": 12.36
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 300,
+       "pct": 2.0,
+       "lo": 0.92,
+       "hi": 4.29
+      }
+     },
+     "E": {
+      "all": {
+       "k": 207,
+       "n": 300,
+       "pct": 69.0,
+       "lo": 63.55,
+       "hi": 73.97
+      },
+      "interesting": {
+       "k": 82,
+       "n": 175,
+       "pct": 46.86,
+       "lo": 39.61,
+       "hi": 54.24
+      },
+      "interesting_good_fit": {
+       "k": 80,
+       "n": 101,
+       "pct": 79.21,
+       "lo": 70.3,
+       "hi": 85.98
+      },
+      "pass_interesting_good_of_all": {
+       "k": 80,
+       "n": 300,
+       "pct": 26.67,
+       "lo": 21.98,
+       "hi": 31.94
+      }
+     },
+     "T": {
+      "all": {
+       "k": 203,
+       "n": 300,
+       "pct": 67.67,
+       "lo": 62.18,
+       "hi": 72.71
+      },
+      "interesting": {
+       "k": 78,
+       "n": 175,
+       "pct": 44.57,
+       "lo": 37.4,
+       "hi": 51.97
+      },
+      "interesting_good_fit": {
+       "k": 78,
+       "n": 101,
+       "pct": 77.23,
+       "lo": 68.14,
+       "hi": 84.32
+      },
+      "pass_interesting_good_of_all": {
+       "k": 78,
+       "n": 300,
+       "pct": 26.0,
+       "lo": 21.36,
+       "hi": 31.24
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 24.8
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 19,
+       "n": 300,
+       "pct": 6.33,
+       "lo": 4.09,
+       "hi": 9.68
+      },
+      "interesting": {
+       "k": 6,
+       "n": 171,
+       "pct": 3.51,
+       "lo": 1.62,
+       "hi": 7.44
+      },
+      "interesting_good_fit": {
+       "k": 5,
+       "n": 92,
+       "pct": 5.43,
+       "lo": 2.34,
+       "hi": 12.1
+      },
+      "pass_interesting_good_of_all": {
+       "k": 5,
+       "n": 300,
+       "pct": 1.67,
+       "lo": 0.71,
+       "hi": 3.84
+      }
+     },
+     "E": {
+      "all": {
+       "k": 205,
+       "n": 300,
+       "pct": 68.33,
+       "lo": 62.87,
+       "hi": 73.34
+      },
+      "interesting": {
+       "k": 76,
+       "n": 171,
+       "pct": 44.44,
+       "lo": 37.2,
+       "hi": 51.93
+      },
+      "interesting_good_fit": {
+       "k": 73,
+       "n": 92,
+       "pct": 79.35,
+       "lo": 69.98,
+       "hi": 86.36
+      },
+      "pass_interesting_good_of_all": {
+       "k": 73,
+       "n": 300,
+       "pct": 24.33,
+       "lo": 19.82,
+       "hi": 29.49
+      }
+     },
+     "T": {
+      "all": {
+       "k": 206,
+       "n": 300,
+       "pct": 68.67,
+       "lo": 63.21,
+       "hi": 73.65
+      },
+      "interesting": {
+       "k": 77,
+       "n": 171,
+       "pct": 45.03,
+       "lo": 37.76,
+       "hi": 52.51
+      },
+      "interesting_good_fit": {
+       "k": 73,
+       "n": 92,
+       "pct": 79.35,
+       "lo": 69.98,
+       "hi": 86.36
+      },
+      "pass_interesting_good_of_all": {
+       "k": 73,
+       "n": 300,
+       "pct": 24.33,
+       "lo": 19.82,
+       "hi": 29.49
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 35.6
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 61,
+       "n": 300,
+       "pct": 20.33,
+       "lo": 16.17,
+       "hi": 25.25
+      },
+      "interesting": {
+       "k": 26,
+       "n": 172,
+       "pct": 15.12,
+       "lo": 10.53,
+       "hi": 21.23
+      },
+      "interesting_good_fit": {
+       "k": 9,
+       "n": 57,
+       "pct": 15.79,
+       "lo": 8.54,
+       "hi": 27.36
+      },
+      "pass_interesting_good_of_all": {
+       "k": 9,
+       "n": 300,
+       "pct": 3.0,
+       "lo": 1.59,
+       "hi": 5.6
+      }
+     },
+     "E": {
+      "all": {
+       "k": 217,
+       "n": 300,
+       "pct": 72.33,
+       "lo": 67.01,
+       "hi": 77.09
+      },
+      "interesting": {
+       "k": 95,
+       "n": 172,
+       "pct": 55.23,
+       "lo": 47.77,
+       "hi": 62.47
+      },
+      "interesting_good_fit": {
+       "k": 53,
+       "n": 57,
+       "pct": 92.98,
+       "lo": 83.3,
+       "hi": 97.24
+      },
+      "pass_interesting_good_of_all": {
+       "k": 53,
+       "n": 300,
+       "pct": 17.67,
+       "lo": 13.77,
+       "hi": 22.38
+      }
+     },
+     "T": {
+      "all": {
+       "k": 168,
+       "n": 300,
+       "pct": 56.0,
+       "lo": 50.34,
+       "hi": 61.51
+      },
+      "interesting": {
+       "k": 49,
+       "n": 172,
+       "pct": 28.49,
+       "lo": 22.27,
+       "hi": 35.65
+      },
+      "interesting_good_fit": {
+       "k": 43,
+       "n": 57,
+       "pct": 75.44,
+       "lo": 62.9,
+       "hi": 84.77
+      },
+      "pass_interesting_good_of_all": {
+       "k": 43,
+       "n": 300,
+       "pct": 14.33,
+       "lo": 10.82,
+       "hi": 18.75
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 1,
+      "n": 300,
+      "pct": 0.33,
+      "lo": 0.06,
+      "hi": 1.86
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 1,
+      "n": 300,
+      "pct": 0.33,
+      "lo": 0.06,
+      "hi": 1.86
+     },
+     "max_main": 299.8
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 99,
+       "n": 900,
+       "pct": 11.0,
+       "lo": 9.12,
+       "hi": 13.21
+      },
+      "interesting": {
+       "k": 40,
+       "n": 518,
+       "pct": 7.72,
+       "lo": 5.72,
+       "hi": 10.34
+      },
+      "interesting_good_fit": {
+       "k": 20,
+       "n": 250,
+       "pct": 8.0,
+       "lo": 5.24,
+       "hi": 12.03
+      },
+      "pass_interesting_good_of_all": {
+       "k": 20,
+       "n": 900,
+       "pct": 2.22,
+       "lo": 1.44,
+       "hi": 3.41
+      }
+     },
+     "E": {
+      "all": {
+       "k": 629,
+       "n": 900,
+       "pct": 69.89,
+       "lo": 66.81,
+       "hi": 72.8
+      },
+      "interesting": {
+       "k": 253,
+       "n": 518,
+       "pct": 48.84,
+       "lo": 44.56,
+       "hi": 53.14
+      },
+      "interesting_good_fit": {
+       "k": 206,
+       "n": 250,
+       "pct": 82.4,
+       "lo": 77.2,
+       "hi": 86.62
+      },
+      "pass_interesting_good_of_all": {
+       "k": 206,
+       "n": 900,
+       "pct": 22.89,
+       "lo": 20.26,
+       "hi": 25.75
+      }
+     },
+     "T": {
+      "all": {
+       "k": 577,
+       "n": 900,
+       "pct": 64.11,
+       "lo": 60.92,
+       "hi": 67.18
+      },
+      "interesting": {
+       "k": 204,
+       "n": 518,
+       "pct": 39.38,
+       "lo": 35.27,
+       "hi": 43.65
+      },
+      "interesting_good_fit": {
+       "k": 194,
+       "n": 250,
+       "pct": 77.6,
+       "lo": 72.04,
+       "hi": 82.33
+      },
+      "pass_interesting_good_of_all": {
+       "k": 194,
+       "n": 900,
+       "pct": 21.56,
+       "lo": 18.99,
+       "hi": 24.36
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 1,
+      "n": 900,
+      "pct": 0.11,
+      "lo": 0.02,
+      "hi": 0.63
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 1,
+      "n": 900,
+      "pct": 0.11,
+      "lo": 0.02,
+      "hi": 0.63
+     },
+     "max_main": 299.8
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 91,
+       "n": 91,
+       "pct": 100.0,
+       "lo": 95.95,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 91,
+       "n": 100,
+       "pct": 91.0,
+       "lo": 83.77,
+       "hi": 95.19
+      }
+     },
+     "E": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 91,
+       "n": 91,
+       "pct": 100.0,
+       "lo": 95.95,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 91,
+       "n": 100,
+       "pct": 91.0,
+       "lo": 83.77,
+       "hi": 95.19
+      }
+     },
+     "T": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 91,
+       "n": 91,
+       "pct": 100.0,
+       "lo": 95.95,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 91,
+       "n": 100,
+       "pct": 91.0,
+       "lo": 83.77,
+       "hi": 95.19
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 91,
+      "n": 100,
+      "pct": 91.0,
+      "lo": 83.77,
+      "hi": 95.19
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "max_main": 630.1
+    }
+   },
+   "2063403654534294784": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 60,
+       "n": 200,
+       "pct": 30.0,
+       "lo": 24.07,
+       "hi": 36.68
+      },
+      "interesting": {
+       "k": 12,
+       "n": 12,
+       "pct": 100.0,
+       "lo": 75.75,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 12,
+       "n": 12,
+       "pct": 100.0,
+       "lo": 75.75,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 12,
+       "n": 200,
+       "pct": 6.0,
+       "lo": 3.47,
+       "hi": 10.19
+      }
+     },
+     "E": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 12,
+       "n": 12,
+       "pct": 100.0,
+       "lo": 75.75,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 12,
+       "n": 12,
+       "pct": 100.0,
+       "lo": 75.75,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 12,
+       "n": 200,
+       "pct": 6.0,
+       "lo": 3.47,
+       "hi": 10.19
+      }
+     },
+     "T": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 12,
+       "n": 12,
+       "pct": 100.0,
+       "lo": 75.75,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 12,
+       "n": 12,
+       "pct": 100.0,
+       "lo": 75.75,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 12,
+       "n": 200,
+       "pct": 6.0,
+       "lo": 3.47,
+       "hi": 10.19
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "max_main": 26.7
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 47,
+       "n": 300,
+       "pct": 15.67,
+       "lo": 11.99,
+       "hi": 20.21
+      },
+      "interesting": {
+       "k": 31,
+       "n": 212,
+       "pct": 14.62,
+       "lo": 10.5,
+       "hi": 20.01
+      },
+      "interesting_good_fit": {
+       "k": 7,
+       "n": 39,
+       "pct": 17.95,
+       "lo": 8.98,
+       "hi": 32.67
+      },
+      "pass_interesting_good_of_all": {
+       "k": 7,
+       "n": 300,
+       "pct": 2.33,
+       "lo": 1.13,
+       "hi": 4.74
+      }
+     },
+     "E": {
+      "all": {
+       "k": 148,
+       "n": 300,
+       "pct": 49.33,
+       "lo": 43.72,
+       "hi": 54.96
+      },
+      "interesting": {
+       "k": 60,
+       "n": 212,
+       "pct": 28.3,
+       "lo": 22.67,
+       "hi": 34.71
+      },
+      "interesting_good_fit": {
+       "k": 26,
+       "n": 39,
+       "pct": 66.67,
+       "lo": 50.98,
+       "hi": 79.37
+      },
+      "pass_interesting_good_of_all": {
+       "k": 26,
+       "n": 300,
+       "pct": 8.67,
+       "lo": 5.98,
+       "hi": 12.4
+      }
+     },
+     "T": {
+      "all": {
+       "k": 123,
+       "n": 300,
+       "pct": 41.0,
+       "lo": 35.58,
+       "hi": 46.65
+      },
+      "interesting": {
+       "k": 35,
+       "n": 212,
+       "pct": 16.51,
+       "lo": 12.12,
+       "hi": 22.09
+      },
+      "interesting_good_fit": {
+       "k": 23,
+       "n": 39,
+       "pct": 58.97,
+       "lo": 43.42,
+       "hi": 72.92
+      },
+      "pass_interesting_good_of_all": {
+       "k": 23,
+       "n": 300,
+       "pct": 7.67,
+       "lo": 5.16,
+       "hi": 11.24
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 67.8
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 34,
+       "n": 300,
+       "pct": 11.33,
+       "lo": 8.22,
+       "hi": 15.42
+      },
+      "interesting": {
+       "k": 25,
+       "n": 228,
+       "pct": 10.96,
+       "lo": 7.54,
+       "hi": 15.69
+      },
+      "interesting_good_fit": {
+       "k": 4,
+       "n": 43,
+       "pct": 9.3,
+       "lo": 3.68,
+       "hi": 21.6
+      },
+      "pass_interesting_good_of_all": {
+       "k": 4,
+       "n": 300,
+       "pct": 1.33,
+       "lo": 0.52,
+       "hi": 3.38
+      }
+     },
+     "E": {
+      "all": {
+       "k": 134,
+       "n": 300,
+       "pct": 44.67,
+       "lo": 39.14,
+       "hi": 50.32
+      },
+      "interesting": {
+       "k": 63,
+       "n": 228,
+       "pct": 27.63,
+       "lo": 22.23,
+       "hi": 33.77
+      },
+      "interesting_good_fit": {
+       "k": 30,
+       "n": 43,
+       "pct": 69.77,
+       "lo": 54.89,
+       "hi": 81.4
+      },
+      "pass_interesting_good_of_all": {
+       "k": 30,
+       "n": 300,
+       "pct": 10.0,
+       "lo": 7.09,
+       "hi": 13.92
+      }
+     },
+     "T": {
+      "all": {
+       "k": 114,
+       "n": 300,
+       "pct": 38.0,
+       "lo": 32.69,
+       "hi": 43.61
+      },
+      "interesting": {
+       "k": 44,
+       "n": 228,
+       "pct": 19.3,
+       "lo": 14.7,
+       "hi": 24.91
+      },
+      "interesting_good_fit": {
+       "k": 29,
+       "n": 43,
+       "pct": 67.44,
+       "lo": 52.52,
+       "hi": 79.51
+      },
+      "pass_interesting_good_of_all": {
+       "k": 29,
+       "n": 300,
+       "pct": 9.67,
+       "lo": 6.81,
+       "hi": 13.54
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 300,
+      "pct": 0.67,
+      "lo": 0.18,
+      "hi": 2.4
+     },
+     "max_main": 121.6
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 77,
+       "n": 300,
+       "pct": 25.67,
+       "lo": 21.05,
+       "hi": 30.9
+      },
+      "interesting": {
+       "k": 61,
+       "n": 222,
+       "pct": 27.48,
+       "lo": 22.03,
+       "hi": 33.7
+      },
+      "interesting_good_fit": {
+       "k": 14,
+       "n": 27,
+       "pct": 51.85,
+       "lo": 33.99,
+       "hi": 69.26
+      },
+      "pass_interesting_good_of_all": {
+       "k": 14,
+       "n": 300,
+       "pct": 4.67,
+       "lo": 2.8,
+       "hi": 7.68
+      }
+     },
+     "E": {
+      "all": {
+       "k": 171,
+       "n": 300,
+       "pct": 57.0,
+       "lo": 51.34,
+       "hi": 62.48
+      },
+      "interesting": {
+       "k": 106,
+       "n": 222,
+       "pct": 47.75,
+       "lo": 41.27,
+       "hi": 54.3
+      },
+      "interesting_good_fit": {
+       "k": 27,
+       "n": 27,
+       "pct": 100.0,
+       "lo": 87.54,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 27,
+       "n": 300,
+       "pct": 9.0,
+       "lo": 6.26,
+       "hi": 12.78
+      }
+     },
+     "T": {
+      "all": {
+       "k": 84,
+       "n": 300,
+       "pct": 28.0,
+       "lo": 23.22,
+       "hi": 33.33
+      },
+      "interesting": {
+       "k": 29,
+       "n": 222,
+       "pct": 13.06,
+       "lo": 9.25,
+       "hi": 18.13
+      },
+      "interesting_good_fit": {
+       "k": 16,
+       "n": 27,
+       "pct": 59.26,
+       "lo": 40.73,
+       "hi": 75.49
+      },
+      "pass_interesting_good_of_all": {
+       "k": 16,
+       "n": 300,
+       "pct": 5.33,
+       "lo": 3.31,
+       "hi": 8.49
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 3,
+      "n": 300,
+      "pct": 1.0,
+      "lo": 0.34,
+      "hi": 2.9
+     },
+     "max_main": 332.7
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 158,
+       "n": 900,
+       "pct": 17.56,
+       "lo": 15.21,
+       "hi": 20.18
+      },
+      "interesting": {
+       "k": 117,
+       "n": 662,
+       "pct": 17.67,
+       "lo": 14.96,
+       "hi": 20.76
+      },
+      "interesting_good_fit": {
+       "k": 25,
+       "n": 109,
+       "pct": 22.94,
+       "lo": 16.05,
+       "hi": 31.67
+      },
+      "pass_interesting_good_of_all": {
+       "k": 25,
+       "n": 900,
+       "pct": 2.78,
+       "lo": 1.89,
+       "hi": 4.07
+      }
+     },
+     "E": {
+      "all": {
+       "k": 453,
+       "n": 900,
+       "pct": 50.33,
+       "lo": 47.07,
+       "hi": 53.59
+      },
+      "interesting": {
+       "k": 229,
+       "n": 662,
+       "pct": 34.59,
+       "lo": 31.07,
+       "hi": 38.3
+      },
+      "interesting_good_fit": {
+       "k": 83,
+       "n": 109,
+       "pct": 76.15,
+       "lo": 67.34,
+       "hi": 83.17
+      },
+      "pass_interesting_good_of_all": {
+       "k": 83,
+       "n": 900,
+       "pct": 9.22,
+       "lo": 7.5,
+       "hi": 11.29
+      }
+     },
+     "T": {
+      "all": {
+       "k": 321,
+       "n": 900,
+       "pct": 35.67,
+       "lo": 32.6,
+       "hi": 38.85
+      },
+      "interesting": {
+       "k": 108,
+       "n": 662,
+       "pct": 16.31,
+       "lo": 13.7,
+       "hi": 19.32
+      },
+      "interesting_good_fit": {
+       "k": 68,
+       "n": 109,
+       "pct": 62.39,
+       "lo": 53.02,
+       "hi": 70.91
+      },
+      "pass_interesting_good_of_all": {
+       "k": 68,
+       "n": 900,
+       "pct": 7.56,
+       "lo": 6.0,
+       "hi": 9.47
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 5,
+      "n": 900,
+      "pct": 0.56,
+      "lo": 0.24,
+      "hi": 1.29
+     },
+     "max_main": 332.7
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "max_main": 300.7
+    }
+   },
+   "4557113343632888704": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 78,
+       "n": 200,
+       "pct": 39.0,
+       "lo": 32.51,
+       "hi": 45.91
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "E": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "T": {
+      "all": {
+       "k": 200,
+       "n": 200,
+       "pct": 100.0,
+       "lo": 98.12,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 6,
+       "pct": 100.0,
+       "lo": 60.97,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 200,
+       "pct": 3.0,
+       "lo": 1.38,
+       "hi": 6.39
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "max_main": 22.1
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 18,
+       "n": 300,
+       "pct": 6.0,
+       "lo": 3.83,
+       "hi": 9.28
+      },
+      "interesting": {
+       "k": 15,
+       "n": 251,
+       "pct": 5.98,
+       "lo": 3.65,
+       "hi": 9.62
+      },
+      "interesting_good_fit": {
+       "k": 2,
+       "n": 38,
+       "pct": 5.26,
+       "lo": 1.46,
+       "hi": 17.29
+      },
+      "pass_interesting_good_of_all": {
+       "k": 2,
+       "n": 300,
+       "pct": 0.67,
+       "lo": 0.18,
+       "hi": 2.4
+      }
+     },
+     "E": {
+      "all": {
+       "k": 88,
+       "n": 300,
+       "pct": 29.33,
+       "lo": 24.47,
+       "hi": 34.72
+      },
+      "interesting": {
+       "k": 39,
+       "n": 251,
+       "pct": 15.54,
+       "lo": 11.58,
+       "hi": 20.54
+      },
+      "interesting_good_fit": {
+       "k": 22,
+       "n": 38,
+       "pct": 57.89,
+       "lo": 42.19,
+       "hi": 72.15
+      },
+      "pass_interesting_good_of_all": {
+       "k": 22,
+       "n": 300,
+       "pct": 7.33,
+       "lo": 4.89,
+       "hi": 10.85
+      }
+     },
+     "T": {
+      "all": {
+       "k": 79,
+       "n": 300,
+       "pct": 26.33,
+       "lo": 21.67,
+       "hi": 31.59
+      },
+      "interesting": {
+       "k": 30,
+       "n": 251,
+       "pct": 11.95,
+       "lo": 8.5,
+       "hi": 16.55
+      },
+      "interesting_good_fit": {
+       "k": 21,
+       "n": 38,
+       "pct": 55.26,
+       "lo": 39.71,
+       "hi": 69.85
+      },
+      "pass_interesting_good_of_all": {
+       "k": 21,
+       "n": 300,
+       "pct": 7.0,
+       "lo": 4.62,
+       "hi": 10.46
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 63.3
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 27,
+       "n": 300,
+       "pct": 9.0,
+       "lo": 6.26,
+       "hi": 12.78
+      },
+      "interesting": {
+       "k": 16,
+       "n": 244,
+       "pct": 6.56,
+       "lo": 4.08,
+       "hi": 10.39
+      },
+      "interesting_good_fit": {
+       "k": 5,
+       "n": 40,
+       "pct": 12.5,
+       "lo": 5.46,
+       "hi": 26.11
+      },
+      "pass_interesting_good_of_all": {
+       "k": 5,
+       "n": 300,
+       "pct": 1.67,
+       "lo": 0.71,
+       "hi": 3.84
+      }
+     },
+     "E": {
+      "all": {
+       "k": 96,
+       "n": 300,
+       "pct": 32.0,
+       "lo": 26.98,
+       "hi": 37.48
+      },
+      "interesting": {
+       "k": 40,
+       "n": 244,
+       "pct": 16.39,
+       "lo": 12.28,
+       "hi": 21.55
+      },
+      "interesting_good_fit": {
+       "k": 17,
+       "n": 40,
+       "pct": 42.5,
+       "lo": 28.51,
+       "hi": 57.81
+      },
+      "pass_interesting_good_of_all": {
+       "k": 17,
+       "n": 300,
+       "pct": 5.67,
+       "lo": 3.57,
+       "hi": 8.89
+      }
+     },
+     "T": {
+      "all": {
+       "k": 83,
+       "n": 300,
+       "pct": 27.67,
+       "lo": 22.91,
+       "hi": 32.99
+      },
+      "interesting": {
+       "k": 27,
+       "n": 244,
+       "pct": 11.07,
+       "lo": 7.72,
+       "hi": 15.62
+      },
+      "interesting_good_fit": {
+       "k": 17,
+       "n": 40,
+       "pct": 42.5,
+       "lo": 28.51,
+       "hi": 57.81
+      },
+      "pass_interesting_good_of_all": {
+       "k": 17,
+       "n": 300,
+       "pct": 5.67,
+       "lo": 3.57,
+       "hi": 8.89
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "max_main": 77.0
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 42,
+       "n": 300,
+       "pct": 14.0,
+       "lo": 10.53,
+       "hi": 18.38
+      },
+      "interesting": {
+       "k": 35,
+       "n": 244,
+       "pct": 14.34,
+       "lo": 10.5,
+       "hi": 19.3
+      },
+      "interesting_good_fit": {
+       "k": 4,
+       "n": 11,
+       "pct": 36.36,
+       "lo": 15.17,
+       "hi": 64.62
+      },
+      "pass_interesting_good_of_all": {
+       "k": 4,
+       "n": 300,
+       "pct": 1.33,
+       "lo": 0.52,
+       "hi": 3.38
+      }
+     },
+     "E": {
+      "all": {
+       "k": 92,
+       "n": 300,
+       "pct": 30.67,
+       "lo": 25.72,
+       "hi": 36.1
+      },
+      "interesting": {
+       "k": 59,
+       "n": 244,
+       "pct": 24.18,
+       "lo": 19.23,
+       "hi": 29.93
+      },
+      "interesting_good_fit": {
+       "k": 8,
+       "n": 11,
+       "pct": 72.73,
+       "lo": 43.43,
+       "hi": 90.25
+      },
+      "pass_interesting_good_of_all": {
+       "k": 8,
+       "n": 300,
+       "pct": 2.67,
+       "lo": 1.36,
+       "hi": 5.17
+      }
+     },
+     "T": {
+      "all": {
+       "k": 46,
+       "n": 300,
+       "pct": 15.33,
+       "lo": 11.7,
+       "hi": 19.85
+      },
+      "interesting": {
+       "k": 21,
+       "n": 244,
+       "pct": 8.61,
+       "lo": 5.7,
+       "hi": 12.8
+      },
+      "interesting_good_fit": {
+       "k": 6,
+       "n": 11,
+       "pct": 54.55,
+       "lo": 28.01,
+       "hi": 78.73
+      },
+      "pass_interesting_good_of_all": {
+       "k": 6,
+       "n": 300,
+       "pct": 2.0,
+       "lo": 0.92,
+       "hi": 4.29
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 300,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.26
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 1,
+      "n": 300,
+      "pct": 0.33,
+      "lo": 0.06,
+      "hi": 1.86
+     },
+     "max_main": 114.9
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 87,
+       "n": 900,
+       "pct": 9.67,
+       "lo": 7.9,
+       "hi": 11.77
+      },
+      "interesting": {
+       "k": 66,
+       "n": 739,
+       "pct": 8.93,
+       "lo": 7.08,
+       "hi": 11.21
+      },
+      "interesting_good_fit": {
+       "k": 11,
+       "n": 89,
+       "pct": 12.36,
+       "lo": 7.04,
+       "hi": 20.79
+      },
+      "pass_interesting_good_of_all": {
+       "k": 11,
+       "n": 900,
+       "pct": 1.22,
+       "lo": 0.68,
+       "hi": 2.18
+      }
+     },
+     "E": {
+      "all": {
+       "k": 276,
+       "n": 900,
+       "pct": 30.67,
+       "lo": 27.74,
+       "hi": 33.76
+      },
+      "interesting": {
+       "k": 138,
+       "n": 739,
+       "pct": 18.67,
+       "lo": 16.03,
+       "hi": 21.64
+      },
+      "interesting_good_fit": {
+       "k": 47,
+       "n": 89,
+       "pct": 52.81,
+       "lo": 42.54,
+       "hi": 62.85
+      },
+      "pass_interesting_good_of_all": {
+       "k": 47,
+       "n": 900,
+       "pct": 5.22,
+       "lo": 3.95,
+       "hi": 6.88
+      }
+     },
+     "T": {
+      "all": {
+       "k": 208,
+       "n": 900,
+       "pct": 23.11,
+       "lo": 20.47,
+       "hi": 25.98
+      },
+      "interesting": {
+       "k": 78,
+       "n": 739,
+       "pct": 10.55,
+       "lo": 8.54,
+       "hi": 12.98
+      },
+      "interesting_good_fit": {
+       "k": 44,
+       "n": 89,
+       "pct": 49.44,
+       "lo": 39.29,
+       "hi": 59.63
+      },
+      "pass_interesting_good_of_all": {
+       "k": 44,
+       "n": 900,
+       "pct": 4.89,
+       "lo": 3.66,
+       "hi": 6.5
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 1,
+      "n": 900,
+      "pct": 0.11,
+      "lo": 0.02,
+      "hi": 0.63
+     },
+     "max_main": 114.9
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "E": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "T": {
+      "all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 100,
+       "n": 100,
+       "pct": 100.0,
+       "lo": 96.3,
+       "hi": 100.0
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 100,
+      "n": 100,
+      "pct": 100.0,
+      "lo": 96.3,
+      "hi": 100.0
+     },
+     "max_main": 719.2
+    }
+   },
+   "all": {
+    "single": {
+     "main": {
+      "all": {
+       "k": 320,
+       "n": 1200,
+       "pct": 26.67,
+       "lo": 24.24,
+       "hi": 29.24
+      },
+      "interesting": {
+       "k": 37,
+       "n": 43,
+       "pct": 86.05,
+       "lo": 72.74,
+       "hi": 93.44
+      },
+      "interesting_good_fit": {
+       "k": 37,
+       "n": 43,
+       "pct": 86.05,
+       "lo": 72.74,
+       "hi": 93.44
+      },
+      "pass_interesting_good_of_all": {
+       "k": 37,
+       "n": 1200,
+       "pct": 3.08,
+       "lo": 2.25,
+       "hi": 4.22
+      }
+     },
+     "E": {
+      "all": {
+       "k": 1200,
+       "n": 1200,
+       "pct": 100.0,
+       "lo": 99.68,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 43,
+       "n": 43,
+       "pct": 100.0,
+       "lo": 91.8,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 43,
+       "n": 43,
+       "pct": 100.0,
+       "lo": 91.8,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 43,
+       "n": 1200,
+       "pct": 3.58,
+       "lo": 2.67,
+       "hi": 4.79
+      }
+     },
+     "T": {
+      "all": {
+       "k": 1200,
+       "n": 1200,
+       "pct": 100.0,
+       "lo": 99.68,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 43,
+       "n": 43,
+       "pct": 100.0,
+       "lo": 91.8,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 43,
+       "n": 43,
+       "pct": 100.0,
+       "lo": 91.8,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 43,
+       "n": 1200,
+       "pct": 3.58,
+       "lo": 2.67,
+       "hi": 4.79
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 1200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.32
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 0,
+      "n": 1200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.32
+     },
+     "max_main": 32.0
+    },
+    "pair_still": {
+     "main": {
+      "all": {
+       "k": 183,
+       "n": 1800,
+       "pct": 10.17,
+       "lo": 8.85,
+       "hi": 11.65
+      },
+      "interesting": {
+       "k": 107,
+       "n": 1279,
+       "pct": 8.37,
+       "lo": 6.97,
+       "hi": 10.01
+      },
+      "interesting_good_fit": {
+       "k": 37,
+       "n": 440,
+       "pct": 8.41,
+       "lo": 6.16,
+       "hi": 11.38
+      },
+      "pass_interesting_good_of_all": {
+       "k": 37,
+       "n": 1800,
+       "pct": 2.06,
+       "lo": 1.49,
+       "hi": 2.82
+      }
+     },
+     "E": {
+      "all": {
+       "k": 948,
+       "n": 1800,
+       "pct": 52.67,
+       "lo": 50.36,
+       "hi": 54.97
+      },
+      "interesting": {
+       "k": 428,
+       "n": 1279,
+       "pct": 33.46,
+       "lo": 30.93,
+       "hi": 36.1
+      },
+      "interesting_good_fit": {
+       "k": 332,
+       "n": 440,
+       "pct": 75.45,
+       "lo": 71.22,
+       "hi": 79.24
+      },
+      "pass_interesting_good_of_all": {
+       "k": 332,
+       "n": 1800,
+       "pct": 18.44,
+       "lo": 16.72,
+       "hi": 20.3
+      }
+     },
+     "T": {
+      "all": {
+       "k": 873,
+       "n": 1800,
+       "pct": 48.5,
+       "lo": 46.2,
+       "hi": 50.81
+      },
+      "interesting": {
+       "k": 354,
+       "n": 1279,
+       "pct": 27.68,
+       "lo": 25.3,
+       "hi": 30.19
+      },
+      "interesting_good_fit": {
+       "k": 318,
+       "n": 440,
+       "pct": 72.27,
+       "lo": 67.91,
+       "hi": 76.25
+      },
+      "pass_interesting_good_of_all": {
+       "k": 318,
+       "n": 1800,
+       "pct": 17.67,
+       "lo": 15.97,
+       "hi": 19.5
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 1800,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.21
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 2,
+      "n": 1800,
+      "pct": 0.11,
+      "lo": 0.03,
+      "hi": 0.4
+     },
+     "max_main": 103.3
+    },
+    "pair_slow": {
+     "main": {
+      "all": {
+       "k": 192,
+       "n": 1800,
+       "pct": 10.67,
+       "lo": 9.32,
+       "hi": 12.18
+      },
+      "interesting": {
+       "k": 112,
+       "n": 1292,
+       "pct": 8.67,
+       "lo": 7.25,
+       "hi": 10.33
+      },
+      "interesting_good_fit": {
+       "k": 34,
+       "n": 416,
+       "pct": 8.17,
+       "lo": 5.91,
+       "hi": 11.2
+      },
+      "pass_interesting_good_of_all": {
+       "k": 34,
+       "n": 1800,
+       "pct": 1.89,
+       "lo": 1.35,
+       "hi": 2.63
+      }
+     },
+     "E": {
+      "all": {
+       "k": 944,
+       "n": 1800,
+       "pct": 52.44,
+       "lo": 50.13,
+       "hi": 54.74
+      },
+      "interesting": {
+       "k": 437,
+       "n": 1292,
+       "pct": 33.82,
+       "lo": 31.3,
+       "hi": 36.45
+      },
+      "interesting_good_fit": {
+       "k": 311,
+       "n": 416,
+       "pct": 74.76,
+       "lo": 70.37,
+       "hi": 78.69
+      },
+      "pass_interesting_good_of_all": {
+       "k": 311,
+       "n": 1800,
+       "pct": 17.28,
+       "lo": 15.6,
+       "hi": 19.09
+      }
+     },
+     "T": {
+      "all": {
+       "k": 857,
+       "n": 1800,
+       "pct": 47.61,
+       "lo": 45.31,
+       "hi": 49.92
+      },
+      "interesting": {
+       "k": 351,
+       "n": 1292,
+       "pct": 27.17,
+       "lo": 24.81,
+       "hi": 29.66
+      },
+      "interesting_good_fit": {
+       "k": 297,
+       "n": 416,
+       "pct": 71.39,
+       "lo": 66.87,
+       "hi": 75.53
+      },
+      "pass_interesting_good_of_all": {
+       "k": 297,
+       "n": 1800,
+       "pct": 16.5,
+       "lo": 14.86,
+       "hi": 18.29
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 0,
+      "n": 1800,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.21
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 4,
+      "n": 1800,
+      "pct": 0.22,
+      "lo": 0.09,
+      "hi": 0.57
+     },
+     "max_main": 121.6
+    },
+    "pair_fast": {
+     "main": {
+      "all": {
+       "k": 453,
+       "n": 1800,
+       "pct": 25.17,
+       "lo": 23.22,
+       "hi": 27.22
+      },
+      "interesting": {
+       "k": 336,
+       "n": 1267,
+       "pct": 26.52,
+       "lo": 24.16,
+       "hi": 29.02
+      },
+      "interesting_good_fit": {
+       "k": 81,
+       "n": 236,
+       "pct": 34.32,
+       "lo": 28.56,
+       "hi": 40.59
+      },
+      "pass_interesting_good_of_all": {
+       "k": 81,
+       "n": 1800,
+       "pct": 4.5,
+       "lo": 3.64,
+       "hi": 5.56
+      }
+     },
+     "E": {
+      "all": {
+       "k": 1078,
+       "n": 1800,
+       "pct": 59.89,
+       "lo": 57.61,
+       "hi": 62.13
+      },
+      "interesting": {
+       "k": 627,
+       "n": 1267,
+       "pct": 49.49,
+       "lo": 46.74,
+       "hi": 52.24
+      },
+      "interesting_good_fit": {
+       "k": 217,
+       "n": 236,
+       "pct": 91.95,
+       "lo": 87.77,
+       "hi": 94.79
+      },
+      "pass_interesting_good_of_all": {
+       "k": 217,
+       "n": 1800,
+       "pct": 12.06,
+       "lo": 10.63,
+       "hi": 13.64
+      }
+     },
+     "T": {
+      "all": {
+       "k": 662,
+       "n": 1800,
+       "pct": 36.78,
+       "lo": 34.58,
+       "hi": 39.03
+      },
+      "interesting": {
+       "k": 239,
+       "n": 1267,
+       "pct": 18.86,
+       "lo": 16.8,
+       "hi": 21.11
+      },
+      "interesting_good_fit": {
+       "k": 169,
+       "n": 236,
+       "pct": 71.61,
+       "lo": 65.55,
+       "hi": 76.98
+      },
+      "pass_interesting_good_of_all": {
+       "k": 169,
+       "n": 1800,
+       "pct": 9.39,
+       "lo": 8.13,
+       "hi": 10.82
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 4,
+      "n": 1800,
+      "pct": 0.22,
+      "lo": 0.09,
+      "hi": 0.57
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 30,
+      "n": 1800,
+      "pct": 1.67,
+      "lo": 1.17,
+      "hi": 2.37
+     },
+     "max_main": 622.7
+    },
+    "pair_all": {
+     "main": {
+      "all": {
+       "k": 828,
+       "n": 5400,
+       "pct": 15.33,
+       "lo": 14.4,
+       "hi": 16.32
+      },
+      "interesting": {
+       "k": 555,
+       "n": 3838,
+       "pct": 14.46,
+       "lo": 13.38,
+       "hi": 15.61
+      },
+      "interesting_good_fit": {
+       "k": 152,
+       "n": 1092,
+       "pct": 13.92,
+       "lo": 11.99,
+       "hi": 16.1
+      },
+      "pass_interesting_good_of_all": {
+       "k": 152,
+       "n": 5400,
+       "pct": 2.81,
+       "lo": 2.41,
+       "hi": 3.29
+      }
+     },
+     "E": {
+      "all": {
+       "k": 2970,
+       "n": 5400,
+       "pct": 55.0,
+       "lo": 53.67,
+       "hi": 56.32
+      },
+      "interesting": {
+       "k": 1492,
+       "n": 3838,
+       "pct": 38.87,
+       "lo": 37.34,
+       "hi": 40.43
+      },
+      "interesting_good_fit": {
+       "k": 860,
+       "n": 1092,
+       "pct": 78.75,
+       "lo": 76.23,
+       "hi": 81.08
+      },
+      "pass_interesting_good_of_all": {
+       "k": 860,
+       "n": 5400,
+       "pct": 15.93,
+       "lo": 14.97,
+       "hi": 16.93
+      }
+     },
+     "T": {
+      "all": {
+       "k": 2392,
+       "n": 5400,
+       "pct": 44.3,
+       "lo": 42.98,
+       "hi": 45.62
+      },
+      "interesting": {
+       "k": 944,
+       "n": 3838,
+       "pct": 24.6,
+       "lo": 23.26,
+       "hi": 25.98
+      },
+      "interesting_good_fit": {
+       "k": 784,
+       "n": 1092,
+       "pct": 71.79,
+       "lo": 69.05,
+       "hi": 74.38
+      },
+      "pass_interesting_good_of_all": {
+       "k": 784,
+       "n": 5400,
+       "pct": 14.52,
+       "lo": 13.6,
+       "hi": 15.48
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 4,
+      "n": 5400,
+      "pct": 0.07,
+      "lo": 0.03,
+      "hi": 0.19
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 36,
+      "n": 5400,
+      "pct": 0.67,
+      "lo": 0.48,
+      "hi": 0.92
+     },
+     "max_main": 622.7
+    },
+    "dark": {
+     "main": {
+      "all": {
+       "k": 600,
+       "n": 600,
+       "pct": 100.0,
+       "lo": 99.36,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 600,
+       "n": 600,
+       "pct": 100.0,
+       "lo": 99.36,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 584,
+       "n": 584,
+       "pct": 100.0,
+       "lo": 99.35,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 584,
+       "n": 600,
+       "pct": 97.33,
+       "lo": 95.71,
+       "hi": 98.35
+      }
+     },
+     "E": {
+      "all": {
+       "k": 600,
+       "n": 600,
+       "pct": 100.0,
+       "lo": 99.36,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 600,
+       "n": 600,
+       "pct": 100.0,
+       "lo": 99.36,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 584,
+       "n": 584,
+       "pct": 100.0,
+       "lo": 99.35,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 584,
+       "n": 600,
+       "pct": 97.33,
+       "lo": 95.71,
+       "hi": 98.35
+      }
+     },
+     "T": {
+      "all": {
+       "k": 600,
+       "n": 600,
+       "pct": 100.0,
+       "lo": 99.36,
+       "hi": 100.0
+      },
+      "interesting": {
+       "k": 600,
+       "n": 600,
+       "pct": 100.0,
+       "lo": 99.36,
+       "hi": 100.0
+      },
+      "interesting_good_fit": {
+       "k": 584,
+       "n": 584,
+       "pct": 100.0,
+       "lo": 99.35,
+       "hi": 100.0
+      },
+      "pass_interesting_good_of_all": {
+       "k": 584,
+       "n": 600,
+       "pct": 97.33,
+       "lo": 95.71,
+       "hi": 98.35
+      }
+     },
+     "score_ge_90_good_fit_of_all": {
+      "k": 507,
+      "n": 600,
+      "pct": 84.5,
+      "lo": 81.39,
+      "hi": 87.18
+     },
+     "score_ge_90_any_fit_of_all": {
+      "k": 521,
+      "n": 600,
+      "pct": 86.83,
+      "lo": 83.89,
+      "hi": 89.31
+     },
+     "max_main": 7779.7
+    }
+   }
+  },
+  "pair_grid": [
+   {
+    "sep": [
+     20,
+     50
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 600,
+    "interesting": 100,
+    "interesting_pass": {
+     "k": 28,
+     "n": 600,
+     "pct": 4.67,
+     "lo": 3.25,
+     "hi": 6.66
+    },
+    "interesting_good_fit_pass": {
+     "k": 25,
+     "n": 600,
+     "pct": 4.17,
+     "lo": 2.84,
+     "hi": 6.08
+    },
+    "max_main": 59.6
+   },
+   {
+    "sep": [
+     20,
+     50
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 512,
+    "interesting": 155,
+    "interesting_pass": {
+     "k": 21,
+     "n": 512,
+     "pct": 4.1,
+     "lo": 2.7,
+     "hi": 6.19
+    },
+    "interesting_good_fit_pass": {
+     "k": 15,
+     "n": 512,
+     "pct": 2.93,
+     "lo": 1.78,
+     "hi": 4.78
+    },
+    "max_main": 85.1
+   },
+   {
+    "sep": [
+     20,
+     50
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 340,
+    "interesting": 74,
+    "interesting_pass": {
+     "k": 30,
+     "n": 340,
+     "pct": 8.82,
+     "lo": 6.25,
+     "hi": 12.32
+    },
+    "interesting_good_fit_pass": {
+     "k": 18,
+     "n": 340,
+     "pct": 5.29,
+     "lo": 3.37,
+     "hi": 8.21
+    },
+    "max_main": 87.2
+   },
+   {
+    "sep": [
+     50,
+     100
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 430,
+    "interesting": 274,
+    "interesting_pass": {
+     "k": 29,
+     "n": 430,
+     "pct": 6.74,
+     "lo": 4.74,
+     "hi": 9.52
+    },
+    "interesting_good_fit_pass": {
+     "k": 14,
+     "n": 430,
+     "pct": 3.26,
+     "lo": 1.95,
+     "hi": 5.39
+    },
+    "max_main": 76.6
+   },
+   {
+    "sep": [
+     50,
+     100
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 388,
+    "interesting": 338,
+    "interesting_pass": {
+     "k": 31,
+     "n": 388,
+     "pct": 7.99,
+     "lo": 5.69,
+     "hi": 11.12
+    },
+    "interesting_good_fit_pass": {
+     "k": 9,
+     "n": 388,
+     "pct": 2.32,
+     "lo": 1.23,
+     "hi": 4.35
+    },
+    "max_main": 303.4
+   },
+   {
+    "sep": [
+     50,
+     100
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 272,
+    "interesting": 212,
+    "interesting_pass": {
+     "k": 36,
+     "n": 272,
+     "pct": 13.24,
+     "lo": 9.72,
+     "hi": 17.78
+    },
+    "interesting_good_fit_pass": {
+     "k": 9,
+     "n": 272,
+     "pct": 3.31,
+     "lo": 1.75,
+     "hi": 6.17
+    },
+    "max_main": 332.7
+   },
+   {
+    "sep": [
+     100,
+     200
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 394,
+    "interesting": 379,
+    "interesting_pass": {
+     "k": 24,
+     "n": 394,
+     "pct": 6.09,
+     "lo": 4.13,
+     "hi": 8.9
+    },
+    "interesting_good_fit_pass": {
+     "k": 13,
+     "n": 394,
+     "pct": 3.3,
+     "lo": 1.94,
+     "hi": 5.56
+    },
+    "max_main": 88.0
+   },
+   {
+    "sep": [
+     100,
+     200
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 416,
+    "interesting": 415,
+    "interesting_pass": {
+     "k": 21,
+     "n": 416,
+     "pct": 5.05,
+     "lo": 3.33,
+     "hi": 7.59
+    },
+    "interesting_good_fit_pass": {
+     "k": 2,
+     "n": 416,
+     "pct": 0.48,
+     "lo": 0.13,
+     "hi": 1.74
+    },
+    "max_main": 622.7
+   },
+   {
+    "sep": [
+     100,
+     200
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 288,
+    "interesting": 287,
+    "interesting_pass": {
+     "k": 26,
+     "n": 288,
+     "pct": 9.03,
+     "lo": 6.24,
+     "hi": 12.9
+    },
+    "interesting_good_fit_pass": {
+     "k": 1,
+     "n": 288,
+     "pct": 0.35,
+     "lo": 0.06,
+     "hi": 1.94
+    },
+    "max_main": 241.9
+   },
+   {
+    "sep": [
+     200,
+     600
+    ],
+    "ratio": [
+     0.02,
+     0.1
+    ],
+    "n": 720,
+    "interesting": 623,
+    "interesting_pass": {
+     "k": 117,
+     "n": 720,
+     "pct": 16.25,
+     "lo": 13.74,
+     "hi": 19.12
+    },
+    "interesting_good_fit_pass": {
+     "k": 40,
+     "n": 720,
+     "pct": 5.56,
+     "lo": 4.11,
+     "hi": 7.48
+    },
+    "max_main": 114.9
+   },
+   {
+    "sep": [
+     200,
+     600
+    ],
+    "ratio": [
+     0.1,
+     0.4
+    ],
+    "n": 618,
+    "interesting": 577,
+    "interesting_pass": {
+     "k": 127,
+     "n": 618,
+     "pct": 20.55,
+     "lo": 17.55,
+     "hi": 23.91
+    },
+    "interesting_good_fit_pass": {
+     "k": 5,
+     "n": 618,
+     "pct": 0.81,
+     "lo": 0.35,
+     "hi": 1.88
+    },
+    "max_main": 121.6
+   },
+   {
+    "sep": [
+     200,
+     600
+    ],
+    "ratio": [
+     0.4,
+     1.01
+    ],
+    "n": 422,
+    "interesting": 404,
+    "interesting_pass": {
+     "k": 65,
+     "n": 422,
+     "pct": 15.4,
+     "lo": 12.27,
+     "hi": 19.16
+    },
+    "interesting_good_fit_pass": {
+     "k": 1,
+     "n": 422,
+     "pct": 0.24,
+     "lo": 0.04,
+     "hi": 1.33
+    },
+    "max_main": 136.8
+   }
+  ],
+  "reach_own_score": {
+   "1627721240008525184": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 2,
+      "n": 900,
+      "pct": 0.22,
+      "lo": 0.06,
+      "hi": 0.81
+     },
+     "reach_score": {
+      "k": 24,
+      "n": 900,
+      "pct": 2.67,
+      "lo": 1.8,
+      "hi": 3.94
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 20,
+      "n": 100,
+      "pct": 20.0,
+      "lo": 13.34,
+      "hi": 28.88
+     },
+     "reach_score": {
+      "k": 20,
+      "n": 100,
+      "pct": 20.0,
+      "lo": 13.34,
+      "hi": 28.88
+     }
+    }
+   },
+   "2063403654534294784": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "reach_score": {
+      "k": 1,
+      "n": 900,
+      "pct": 0.11,
+      "lo": 0.02,
+      "hi": 0.63
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 39,
+      "n": 100,
+      "pct": 39.0,
+      "lo": 30.02,
+      "hi": 48.8
+     },
+     "reach_score": {
+      "k": 39,
+      "n": 100,
+      "pct": 39.0,
+      "lo": 30.02,
+      "hi": 48.8
+     }
+    }
+   },
+   "2769988000201399168": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 67,
+      "n": 100,
+      "pct": 67.0,
+      "lo": 57.31,
+      "hi": 75.44
+     },
+     "reach_score": {
+      "k": 67,
+      "n": 100,
+      "pct": 67.0,
+      "lo": 57.31,
+      "hi": 75.44
+     }
+    }
+   },
+   "3613605854438077568": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 66,
+      "n": 100,
+      "pct": 66.0,
+      "lo": 56.28,
+      "hi": 74.54
+     },
+     "reach_score": {
+      "k": 66,
+      "n": 100,
+      "pct": 66.0,
+      "lo": 56.28,
+      "hi": 74.54
+     }
+    }
+   },
+   "4557113343632888704": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 38,
+      "n": 100,
+      "pct": 38.0,
+      "lo": 29.1,
+      "hi": 47.79
+     },
+     "reach_score": {
+      "k": 38,
+      "n": 100,
+      "pct": 38.0,
+      "lo": 29.1,
+      "hi": 47.79
+     }
+    }
+   },
+   "6101159755902291968": {
+    "single": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 200,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 1.88
+     }
+    },
+    "pair": {
+     "reach_score_and_good_fit": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     },
+     "reach_score": {
+      "k": 0,
+      "n": 900,
+      "pct": 0.0,
+      "lo": 0.0,
+      "hi": 0.43
+     }
+    },
+    "dark": {
+     "reach_score_and_good_fit": {
+      "k": 34,
+      "n": 100,
+      "pct": 34.0,
+      "lo": 25.46,
+      "hi": 43.72
+     },
+     "reach_score": {
+      "k": 34,
+      "n": 100,
+      "pct": 34.0,
+      "lo": 25.46,
+      "hi": 43.72
+     }
+    }
+   }
+  }
+ },
+ "left_over_share_of_pair_shift": {
+  "up to 200 mas": {
+   "3,5,7": 0.004,
+   "2 to 7": 0.004,
+   "3,5,7,9,11": 0.0
+  },
+  "up to 600 mas": {
+   "3,5,7": 0.185,
+   "2 to 7": 0.158,
+   "3,5,7,9,11": 0.027
+  },
+  "up to 50 mas": {
+   "3,5,7": 0.0,
+   "2 to 7": 0.0,
+   "3,5,7,9,11": 0.0
+  },
+  "up to 100 mas": {
+   "3,5,7": 0.0,
+   "2 to 7": 0.0,
+   "3,5,7,9,11": 0.0
+  }
+ },
+ "pair_model_fit_extra_check": [
+  {
+   "id": "1627721240008525184",
+   "orbit_chi2": 63.4,
+   "pair_chi2": 213.3,
+   "pair_red_chi2": 3.88,
+   "orbit_better_by_BIC": 117.0,
+   "sep_mas": 75.7,
+   "motion_mas_yr": 48.6,
+   "ratio": 0.1937,
+   "selfcheck_red_chi2": 0.97
+  },
+  {
+   "id": "2063403654534294784",
+   "orbit_chi2": 107.6,
+   "pair_chi2": 1077.3,
+   "pair_red_chi2": 14.56,
+   "orbit_better_by_BIC": 639.9,
+   "sep_mas": 48.1,
+   "motion_mas_yr": 53.6,
+   "ratio": 0.0951,
+   "selfcheck_red_chi2": 0.8
+  },
+  {
+   "id": "2769988000201399168",
+   "orbit_chi2": 48.1,
+   "pair_chi2": 213.1,
+   "pair_red_chi2": 4.84,
+   "orbit_better_by_BIC": 136.1,
+   "sep_mas": 79.0,
+   "motion_mas_yr": 73.1,
+   "ratio": 0.1343,
+   "selfcheck_red_chi2": 0.97
+  },
+  {
+   "id": "3613605854438077568",
+   "orbit_chi2": 70.4,
+   "pair_chi2": 586.6,
+   "pair_red_chi2": 12.48,
+   "orbit_better_by_BIC": 321.7,
+   "sep_mas": 39.6,
+   "motion_mas_yr": 43.8,
+   "ratio": 0.3492,
+   "selfcheck_red_chi2": 0.85
+  },
+  {
+   "id": "4557113343632888704",
+   "orbit_chi2": 133.5,
+   "pair_chi2": 1996.5,
+   "pair_red_chi2": 15.01,
+   "orbit_better_by_BIC": 1817.7,
+   "sep_mas": 117.4,
+   "motion_mas_yr": 62.9,
+   "ratio": 0.0597,
+   "selfcheck_red_chi2": 0.8
+  },
+  {
+   "id": "6101159755902291968",
+   "orbit_chi2": 59.0,
+   "pair_chi2": 9171.2,
+   "pair_red_chi2": 155.44,
+   "orbit_better_by_BIC": 8800.3,
+   "sep_mas": 40.2,
+   "motion_mas_yr": 33.3,
+   "ratio": 0.7103,
+   "selfcheck_red_chi2": 0.77
+  }
+ ],
+ "catalogue_hint": [
+  {
+   "source_id": "5098635773927579904",
+   "phot_g_mean_mag": 16.10233,
+   "bp_rp": 1.7738657,
+   "parallax": 2.6213825168142963,
+   "ruwe": 5.5494027,
+   "ipd_gof_harmonic_amplitude": 0.13248597,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 103,
+    "n_with_value": 103,
+    "median": 0.06720563,
+    "p16_p84": [
+     0.03383238048,
+     0.13476150039999987
+    ],
+    "share_at_or_above_star": 0.1650485436893204,
+    "share_at_or_below_star": 0.8349514563106796,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.941747572815534
+   },
+   "disturbed": {
+    "n": 35,
+    "n_with_value": 35,
+    "median": 2.2142172,
+    "p16_p84": [
+     1.264444652,
+     3.1780118839999996
+    ],
+    "share_at_or_above_star": 0.9714285714285714,
+    "share_at_or_below_star": 0.02857142857142857,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.7142857142857143
+   }
+  },
+  {
+   "source_id": "1555858435622996864",
+   "phot_g_mean_mag": 16.227304,
+   "bp_rp": 1.3530207,
+   "parallax": 1.5443915263506725,
+   "ruwe": 4.2656436,
+   "ipd_gof_harmonic_amplitude": 0.090792984,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 251,
+    "n_with_value": 251,
+    "median": 0.060365625,
+    "p16_p84": [
+     0.029285487,
+     0.108213514
+    ],
+    "share_at_or_above_star": 0.26693227091633465,
+    "share_at_or_below_star": 0.7330677290836654,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9760956175298805
+   },
+   "disturbed": {
+    "n": 93,
+    "n_with_value": 93,
+    "median": 2.0835054,
+    "p16_p84": [
+     1.228449568,
+     2.861686256
+    ],
+    "share_at_or_above_star": 0.989247311827957,
+    "share_at_or_below_star": 0.010752688172043012,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.6451612903225806
+   }
+  },
+  {
+   "source_id": "833357383526148864",
+   "phot_g_mean_mag": 17.673199,
+   "bp_rp": 1.5641766,
+   "parallax": 1.7910337271377548,
+   "ruwe": 2.5860279,
+   "ipd_gof_harmonic_amplitude": 0.14121693,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 3,
+    "n_with_value": 3,
+    "median": 1.1504353,
+    "p16_p84": [
+     0.3934882952,
+     1.693404352
+    ],
+    "share_at_or_above_star": 0.6666666666666666,
+    "share_at_or_below_star": 0.3333333333333333,
+    "multi_peak_median": 3.0,
+    "multi_peak_share_0_or_1": 0.3333333333333333
+   },
+   "disturbed": {
+    "n": 117,
+    "n_with_value": 117,
+    "median": 2.2139184,
+    "p16_p84": [
+     1.0261430519999999,
+     3.3425924399999998
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 19.0,
+    "multi_peak_share_0_or_1": 0.19658119658119658
+   }
+  },
+  {
+   "source_id": "1627721240008525184",
+   "phot_g_mean_mag": 17.893934,
+   "bp_rp": 2.1192265,
+   "parallax": 1.2571469718707426,
+   "ruwe": 2.5830998,
+   "ipd_gof_harmonic_amplitude": 0.059591644,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 681,
+    "n_with_value": 681,
+    "median": 0.06510648,
+    "p16_p84": [
+     0.030748008599999998,
+     0.14304938599999997
+    ],
+    "share_at_or_above_star": 0.5506607929515418,
+    "share_at_or_below_star": 0.44933920704845814,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9691629955947136
+   },
+   "disturbed": {
+    "n": 169,
+    "n_with_value": 169,
+    "median": 1.7525558,
+    "p16_p84": [
+     1.014765844,
+     2.6248077999999997
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 1.0,
+    "multi_peak_share_0_or_1": 0.5443786982248521
+   }
+  },
+  {
+   "source_id": "6122571984637038720",
+   "phot_g_mean_mag": 16.857014,
+   "bp_rp": 1.6922626,
+   "parallax": 0.8584261492400153,
+   "ruwe": 3.9789598,
+   "ipd_gof_harmonic_amplitude": 0.12157385,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 417,
+    "n_with_value": 417,
+    "median": 0.08130194,
+    "p16_p84": [
+     0.0387171656,
+     0.3068184404
+    ],
+    "share_at_or_above_star": 0.34772182254196643,
+    "share_at_or_below_star": 0.6522781774580336,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9544364508393285
+   },
+   "disturbed": {
+    "n": 235,
+    "n_with_value": 235,
+    "median": 2.17084,
+    "p16_p84": [
+     1.2912938760000001,
+     3.03780984
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.723404255319149
+   }
+  },
+  {
+   "source_id": "6101159755902291968",
+   "phot_g_mean_mag": 12.810742,
+   "bp_rp": 0.9388428,
+   "parallax": 1.4081473736642476,
+   "ruwe": null,
+   "ipd_gof_harmonic_amplitude": null,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 91,
+    "n_with_value": 91,
+    "median": 0.14641578,
+    "p16_p84": [
+     0.0388822352,
+     0.44024972199999995
+    ],
+    "share_at_or_above_star": null,
+    "share_at_or_below_star": null,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.978021978021978
+   },
+   "disturbed": {
+    "n": 159,
+    "n_with_value": 159,
+    "median": 1.1309876,
+    "p16_p84": [
+     0.2105601888,
+     1.94345176
+    ],
+    "share_at_or_above_star": null,
+    "share_at_or_below_star": null,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.6289308176100629
+   }
+  },
+  {
+   "source_id": "6849842748239227008",
+   "phot_g_mean_mag": 18.041567,
+   "bp_rp": 2.2199059,
+   "parallax": 3.468747805769067,
+   "ruwe": 2.1878743,
+   "ipd_gof_harmonic_amplitude": 0.06277271,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 8,
+    "n_with_value": 8,
+    "median": 0.054033355,
+    "p16_p84": [
+     0.03789576104,
+     0.12590073599999999
+    ],
+    "share_at_or_above_star": 0.375,
+    "share_at_or_below_star": 0.625,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.875
+   },
+   "disturbed": {
+    "n": 31,
+    "n_with_value": 31,
+    "median": 1.7726439,
+    "p16_p84": [
+     0.7556315,
+     2.62027722
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 13.0,
+    "multi_peak_share_0_or_1": 0.22580645161290322
+   }
+  },
+  {
+   "source_id": "4557113343632888704",
+   "phot_g_mean_mag": 15.847731,
+   "bp_rp": 0.918602,
+   "parallax": 0.9655727480999999,
+   "ruwe": 2.9391344,
+   "ipd_gof_harmonic_amplitude": 0.065804936,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 388,
+    "n_with_value": 388,
+    "median": 0.064036185,
+    "p16_p84": [
+     0.0299908766,
+     0.1428306504
+    ],
+    "share_at_or_above_star": 0.48711340206185566,
+    "share_at_or_below_star": 0.5128865979381443,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9639175257731959
+   },
+   "disturbed": {
+    "n": 108,
+    "n_with_value": 108,
+    "median": 2.1175276,
+    "p16_p84": [
+     1.2552119480000001,
+     3.0944393800000003
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.6574074074074074
+   }
+  },
+  {
+   "source_id": "2063403654534294784",
+   "phot_g_mean_mag": 16.41716,
+   "bp_rp": 1.3681955,
+   "parallax": 1.1717502370164379,
+   "ruwe": 3.4415288,
+   "ipd_gof_harmonic_amplitude": 0.10824795,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 661,
+    "n_with_value": 661,
+    "median": 0.06389486,
+    "p16_p84": [
+     0.0296904298,
+     0.13681397399999998
+    ],
+    "share_at_or_above_star": 0.21633888048411498,
+    "share_at_or_below_star": 0.783661119515885,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9697428139183056
+   },
+   "disturbed": {
+    "n": 219,
+    "n_with_value": 219,
+    "median": 2.1038582,
+    "p16_p84": [
+     1.222863344,
+     2.81646488
+    ],
+    "share_at_or_above_star": 0.9954337899543378,
+    "share_at_or_below_star": 0.0045662100456621,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.6666666666666666
+   }
+  },
+  {
+   "source_id": "1708536306722167424",
+   "phot_g_mean_mag": 18.399761,
+   "bp_rp": 1.9985008,
+   "parallax": 1.827072286974335,
+   "ruwe": 1.5285784,
+   "ipd_gof_harmonic_amplitude": 0.015102861,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 68,
+    "n_with_value": 68,
+    "median": 0.0782194,
+    "p16_p84": [
+     0.03794552904,
+     0.19841367120000003
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.8088235294117647
+   },
+   "disturbed": {
+    "n": 150,
+    "n_with_value": 150,
+    "median": 1.85007725,
+    "p16_p84": [
+     0.8870590516,
+     2.7738549679999998
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 5.0,
+    "multi_peak_share_0_or_1": 0.37333333333333335
+   }
+  },
+  {
+   "source_id": "569056434844861440",
+   "phot_g_mean_mag": 18.668701,
+   "bp_rp": 2.317543,
+   "parallax": 1.9511596995610792,
+   "ruwe": 1.432575,
+   "ipd_gof_harmonic_amplitude": 0.12074946,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 340,
+    "n_with_value": 340,
+    "median": 0.061419768,
+    "p16_p84": [
+     0.027295538640000002,
+     0.14053501359999998
+    ],
+    "share_at_or_above_star": 0.21176470588235294,
+    "share_at_or_below_star": 0.788235294117647,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9352941176470588
+   },
+   "disturbed": {
+    "n": 122,
+    "n_with_value": 122,
+    "median": 1.72961675,
+    "p16_p84": [
+     1.064798272,
+     2.791639264
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 6.0,
+    "multi_peak_share_0_or_1": 0.3442622950819672
+   }
+  },
+  {
+   "source_id": "3613605854438077568",
+   "phot_g_mean_mag": 17.356796,
+   "bp_rp": 2.3801632,
+   "parallax": 2.741625534709523,
+   "ruwe": 4.0630383,
+   "ipd_gof_harmonic_amplitude": 0.24187785,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 192,
+    "n_with_value": 192,
+    "median": 0.06514439,
+    "p16_p84": [
+     0.03282327924,
+     0.1341665104
+    ],
+    "share_at_or_above_star": 0.07291666666666667,
+    "share_at_or_below_star": 0.9270833333333334,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.96875
+   },
+   "disturbed": {
+    "n": 66,
+    "n_with_value": 66,
+    "median": 2.34784295,
+    "p16_p84": [
+     1.54090816,
+     3.66240092
+    ],
+    "share_at_or_above_star": 0.9848484848484849,
+    "share_at_or_below_star": 0.015151515151515152,
+    "multi_peak_median": 1.0,
+    "multi_peak_share_0_or_1": 0.5909090909090909
+   }
+  },
+  {
+   "source_id": "4762746409139644800",
+   "phot_g_mean_mag": 18.951208,
+   "bp_rp": 2.8778381,
+   "parallax": 3.080721315533033,
+   "ruwe": 1.9315169,
+   "ipd_gof_harmonic_amplitude": 0.015356139,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 261,
+    "n_with_value": 261,
+    "median": 0.0626054,
+    "p16_p84": [
+     0.0273137458,
+     0.114761238
+    ],
+    "share_at_or_above_star": 0.946360153256705,
+    "share_at_or_below_star": 0.05363984674329502,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9846743295019157
+   },
+   "disturbed": {
+    "n": 40,
+    "n_with_value": 40,
+    "median": 1.6254677000000002,
+    "p16_p84": [
+     1.138026092,
+     2.1174189759999997
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 3.0,
+    "multi_peak_share_0_or_1": 0.475
+   }
+  },
+  {
+   "source_id": "2769988000201399168",
+   "phot_g_mean_mag": 17.488867,
+   "bp_rp": 1.8420773,
+   "parallax": 2.2417857639022536,
+   "ruwe": 3.121114,
+   "ipd_gof_harmonic_amplitude": 0.14878352,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 15,
+    "n_with_value": 15,
+    "median": 0.11152163,
+    "p16_p84": [
+     0.031149035560000003,
+     0.532904564
+    ],
+    "share_at_or_above_star": 0.4,
+    "share_at_or_below_star": 0.6,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.7333333333333333
+   },
+   "disturbed": {
+    "n": 93,
+    "n_with_value": 93,
+    "median": 2.0719297,
+    "p16_p84": [
+     1.118971296,
+     3.546894856
+    ],
+    "share_at_or_above_star": 0.989247311827957,
+    "share_at_or_below_star": 0.010752688172043012,
+    "multi_peak_median": 13.0,
+    "multi_peak_share_0_or_1": 0.3010752688172043
+   }
+  },
+  {
+   "source_id": "6479177729040887424",
+   "phot_g_mean_mag": 16.841007,
+   "bp_rp": 1.9419155,
+   "parallax": 1.980560186651183,
+   "ruwe": 2.9671035,
+   "ipd_gof_harmonic_amplitude": 0.1504023,
+   "ipd_frac_multi_peak": 1.0,
+   "calm": {
+    "n": 290,
+    "n_with_value": 290,
+    "median": 0.064514303,
+    "p16_p84": [
+     0.0297977756,
+     0.13812787159999995
+    ],
+    "share_at_or_above_star": 0.13793103448275862,
+    "share_at_or_below_star": 0.8620689655172413,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9758620689655172
+   },
+   "disturbed": {
+    "n": 103,
+    "n_with_value": 103,
+    "median": 2.0210114,
+    "p16_p84": [
+     1.161127376,
+     2.719617736
+    ],
+    "share_at_or_above_star": 0.9902912621359223,
+    "share_at_or_below_star": 0.009708737864077669,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.6407766990291263
+   }
+  },
+  {
+   "source_id": "3720802809307364736",
+   "phot_g_mean_mag": 16.119116,
+   "bp_rp": 1.0174408,
+   "parallax": 1.0963812992322568,
+   "ruwe": 3.753035,
+   "ipd_gof_harmonic_amplitude": 0.080415495,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 277,
+    "n_with_value": 277,
+    "median": 0.060959216,
+    "p16_p84": [
+     0.02930996472,
+     0.148087756
+    ],
+    "share_at_or_above_star": 0.35379061371841153,
+    "share_at_or_below_star": 0.6462093862815884,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9747292418772563
+   },
+   "disturbed": {
+    "n": 81,
+    "n_with_value": 81,
+    "median": 1.9697219,
+    "p16_p84": [
+     1.2489664800000002,
+     2.93526364
+    ],
+    "share_at_or_above_star": 1.0,
+    "share_at_or_below_star": 0.0,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.6666666666666666
+   }
+  },
+  {
+   "source_id": "3650696298653138432",
+   "phot_g_mean_mag": 16.934273,
+   "bp_rp": 1.890008,
+   "parallax": 2.1413533061596968,
+   "ruwe": 4.378038,
+   "ipd_gof_harmonic_amplitude": 0.15153171,
+   "ipd_frac_multi_peak": 0.0,
+   "calm": {
+    "n": 197,
+    "n_with_value": 197,
+    "median": 0.062324196,
+    "p16_p84": [
+     0.02762753668,
+     0.12559674519999997
+    ],
+    "share_at_or_above_star": 0.1116751269035533,
+    "share_at_or_below_star": 0.8883248730964467,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.9796954314720813
+   },
+   "disturbed": {
+    "n": 74,
+    "n_with_value": 74,
+    "median": 2.05909575,
+    "p16_p84": [
+     1.182516264,
+     2.793389624
+    ],
+    "share_at_or_above_star": 0.9864864864864865,
+    "share_at_or_below_star": 0.013513513513513514,
+    "multi_peak_median": 0.0,
+    "multi_peak_share_0_or_1": 0.5945945945945946
+   }
+  }
+ ],
+ "independent_rerun": {
+  "1627721240008525184": {
+   "star": "1627721240008525184",
+   "N": 65,
+   "rows": 101,
+   "span": 5.062545020085281,
+   "W": {
+    "chi2": 62.67756043008672,
+    "P": 186.23163078432776,
+    "e": 0.9353531368247787,
+    "Tp": -0.5979257638690562,
+    "chi2dof": 1.182595479812957,
+    "a0": 60.77666053937577,
+    "inc": 124.80479920011967,
+    "plx": 2.254706989202578,
+    "chi2_check_orbitpy": 62.67756043008743,
+    "kepler_diff": 7.054995613802037e-15
+   },
+   "P": {
+    "chi2": 63.413819825898095,
+    "P": 14.99999999996626,
+    "e": 0.6536524896814216,
+    "chi2dof": 1.1964871665263792,
+    "a0": 10.63562505374062,
+    "plx": 2.256721346650429
+   },
+   "S_chi2": 460.28327541499283,
+   "J_chi2": 159.37232096956262,
+   "S_npar": 11,
+   "J_npar": 15,
+   "cond": [
+    4.6396032447319335,
+    36.614049972018464
+   ],
+   "single": 3260.180989092497,
+   "accel": 421.02843548679135,
+   "jerk": 185.52323434049185,
+   "W_bic_S": 332.0400848569492,
+   "W_bic_J": 94.28802747175544,
+   "W_bic_S_k1": 393.43132771501047,
+   "W_bic_J_k1": 109.21792234916282,
+   "maxabs_resid_sigma": 2.7781794119104344,
+   "top3_chi2_share": 0.23178444192800504,
+   "lag1": -0.037732901022240174,
+   "n_within_0p1P_of_Tp": 65,
+   "dt_nearest_periastron": 0.06907443510328903,
+   "median_sigma": 0.35359584443089076,
+   "multipeak": 0,
+   "blended": 0,
+   "excess_noise": 2.6282136,
+   "de": [
+    [
+     775.5652778672506,
+     0.25003108046844735,
+     0.0977456697802414
+    ],
+    [
+     62.67756068876179,
+     186.23068665216564,
+     0.9353531515959457
+    ],
+    [
+     62.67756069324514,
+     186.3451511590608,
+     0.935378810540873
+    ]
+   ],
+   "alternatives": [
+    [
+     62.67756043008672,
+     186.23163078432776,
+     0.9353531368247787,
+     -0.5979257638690562
+    ],
+    [
+     62.67756043019247,
+     186.2016387181873,
+     0.9353462085870655,
+     -0.5979258511880863
+    ],
+    [
+     62.67756043047534,
+     186.1836077031604,
+     0.9353420707717658,
+     -0.5979266199978109
+    ],
+    [
+     62.677560430589224,
+     186.2665816794742,
+     0.9353611980962909,
+     -0.5979235489204557
+    ],
+    [
+     62.67756043064228,
+     186.26478729160647,
+     0.9353608206371918,
+     -0.5979234537978803
+    ],
+    [
+     62.67756043147506,
+     186.28433888827288,
+     0.9353653344179964,
+     -0.5979218001547044
+    ]
+   ],
+   "secs": 7.180773496627808,
+   "program": {
+    "transits": 65,
+    "orbit_chi2": 63.4,
+    "single_plus_scan": {
+     "chi2": 460.3,
+     "orbit_better_by_BIC": 327.5
+    },
+    "jerk_plus_scan": {
+     "chi2": 159.4,
+     "orbit_better_by_BIC": 92.7
+    }
+   },
+   "P_min": 92.7,
+   "W_min": 94.28802747175544,
+   "W_chi2dof_above_2": false,
+   "verdict": "pass",
+   "verdict_without_chi2dof_clause": "pass"
+  },
+  "2063403654534294784": {
+   "star": "2063403654534294784",
+   "N": 84,
+   "rows": 96,
+   "span": 4.916226722322335,
+   "W": {
+    "chi2": 103.59769657923107,
+    "P": 220.10740946936454,
+    "e": 0.9602544698566475,
+    "Tp": -0.41984802989884284,
+    "chi2dof": 1.438856896933765,
+    "a0": 36.06772850504039,
+    "inc": 141.25043810215556,
+    "plx": 1.1797439671082428,
+    "chi2_check_orbitpy": 103.59769657923218,
+    "kepler_diff": 1.2629732389327075e-14
+   },
+   "P": {
+    "chi2": 107.61547847025793,
+    "P": 14.999999999999993,
+    "e": 0.7326051592010253,
+    "chi2dof": 1.4946594231980268,
+    "a0": 6.24727456929626,
+    "plx": 1.177127389479671
+   },
+   "S_chi2": 5066.0221302665,
+   "J_chi2": 435.42513972199737,
+   "S_npar": 11,
+   "J_npar": 15,
+   "cond": [
+    3.207828778304164,
+    12.183922249788452
+   ],
+   "single": 8744.410711337317,
+   "accel": 1960.8216750100605,
+   "jerk": 757.085055617878,
+   "W_bic_S": 3444.435046277813,
+   "W_bic_J": 243.91124497568353,
+   "W_bic_S_k1": 4957.993616888426,
+   "W_bic_J_k1": 345.11989353929624,
+   "maxabs_resid_sigma": 2.509991673608896,
+   "top3_chi2_share": 0.160964432678959,
+   "lag1": 0.006815294932817338,
+   "n_within_0p1P_of_Tp": 84,
+   "dt_nearest_periastron": 0.024672017979014527,
+   "median_sigma": 0.1545466296188991,
+   "multipeak": 0,
+   "blended": 0,
+   "excess_noise": 1.627301,
+   "de": [
+    [
+     2017.3377006757646,
+     0.13181053220654565,
+     0.9797133419147557
+    ],
+    [
+     103.59802367111479,
+     206.31892462291253,
+     0.9585081208802866
+    ],
+    [
+     103.59788707812731,
+     207.3608395811191,
+     0.9586000705075087
+    ]
+   ],
+   "alternatives": [
+    [
+     103.59769657923107,
+     220.10740946936454,
+     0.9602544698566475,
+     -0.41984802989884284
+    ],
+    [
+     103.59769657938185,
+     220.10900271623285,
+     0.9602546393592077,
+     -0.4198479005232239
+    ],
+    [
+     103.59769657955282,
+     220.11438919028188,
+     0.9602553201921524,
+     -0.4198476080100543
+    ],
+    [
+     103.59769657985507,
+     220.08504155422105,
+     0.9602517287625467,
+     -0.419848432623484
+    ],
+    [
+     103.59769658030703,
+     220.14743190237033,
+     0.960259355007513,
+     -0.41984721825024585
+    ],
+    [
+     103.59769658052394,
+     220.07448927546773,
+     0.9602504432790463,
+     -0.41984856617254435
+    ]
+   ],
+   "secs": 8.852660655975342,
+   "program": {
+    "transits": 84,
+    "orbit_chi2": 107.6,
+    "single_plus_scan": {
+     "chi2": 5066.0,
+     "orbit_better_by_BIC": 3313.0
+    },
+    "jerk_plus_scan": {
+     "chi2": 435.4,
+     "orbit_better_by_BIC": 232.6
+    }
+   },
+   "P_min": 232.6,
+   "W_min": 243.91124497568353,
+   "W_chi2dof_above_2": false,
+   "verdict": "pass",
+   "verdict_without_chi2dof_clause": "pass"
+  },
+  "2769988000201399168": {
+   "star": "2769988000201399168",
+   "N": 54,
+   "rows": 72,
+   "span": 5.065206295119424,
+   "W": {
+    "chi2": 43.686609114857276,
+    "P": 299.99999999989683,
+    "e": 0.9769573554923775,
+    "Tp": -0.4748632811744139,
+    "chi2dof": 1.0401573598775542,
+    "a0": 84.9652827653246,
+    "inc": 101.45758917616178,
+    "plx": 2.225929682194154,
+    "chi2_check_orbitpy": 43.68660911485839,
+    "kepler_diff": 1.3095455899817369e-14
+   },
+   "P": {
+    "chi2": 48.102893145840014,
+    "P": 14.999999999924114,
+    "e": 0.7791948048075849,
+    "chi2dof": 1.1453069796628574,
+    "a0": 11.564607528267148,
+    "plx": 2.238525212527347
+   },
+   "S_chi2": 3578.753815729151,
+   "J_chi2": 459.94108732533863,
+   "S_npar": 11,
+   "J_npar": 15,
+   "cond": [
+    277.42567091395017,
+    353.65929160463827
+   ],
+   "single": 5241.911831508218,
+   "accel": 631.6416884026888,
+   "jerk": 570.605457196121,
+   "W_bic_S": 3394.5998670003933,
+   "W_bic_J": 412.1510918351349,
+   "W_bic_S_k1": 3531.0782225677294,
+   "W_bic_J_k1": 428.22143035017416,
+   "maxabs_resid_sigma": 2.376481175965295,
+   "top3_chi2_share": 0.30788888097795514,
+   "lag1": -0.03231253651665579,
+   "n_within_0p1P_of_Tp": 54,
+   "dt_nearest_periastron": 0.009518100292211784,
+   "median_sigma": 0.2763090640735334,
+   "multipeak": 0,
+   "blended": 0,
+   "excess_noise": 2.5121253,
+   "de": [
+    [
+     1360.7453694179667,
+     0.14979844972874398,
+     0.9899999888781603
+    ],
+    [
+     43.68663647133599,
+     299.9902523859613,
+     0.9769391024658547
+    ],
+    [
+     43.686708539986284,
+     299.9733177989056,
+     0.9769742447990876
+    ]
+   ],
+   "alternatives": [
+    [
+     43.686609114857276,
+     299.99999999989683,
+     0.9769573554923775,
+     -0.4748632811744139
+    ],
+    [
+     43.68660911485805,
+     299.99999999999807,
+     0.9769573490898593,
+     -0.47486337120630284
+    ],
+    [
+     43.686609114860396,
+     299.99999999947426,
+     0.9769573546990217,
+     -0.4748632578544891
+    ],
+    [
+     43.68660911486168,
+     299.99999999999943,
+     0.976957357617068,
+     -0.47486335518720924
+    ],
+    [
+     43.68660911486282,
+     299.9999999999813,
+     0.9769573642142245,
+     -0.4748632556313187
+    ],
+    [
+     43.686609114863266,
+     299.9999999987372,
+     0.9769573633497735,
+     -0.47486327387066585
+    ]
+   ],
+   "secs": 6.824179649353027,
+   "program": {
+    "transits": 54,
+    "orbit_chi2": 48.1,
+    "single_plus_scan": {
+     "chi2": 3578.8,
+     "orbit_better_by_BIC": 3078.7
+    },
+    "jerk_plus_scan": {
+     "chi2": 459.9,
+     "orbit_better_by_BIC": 371.6
+    }
+   },
+   "P_min": 371.6,
+   "W_min": 412.1510918351349,
+   "W_chi2dof_above_2": false,
+   "verdict": "pass",
+   "verdict_without_chi2dof_clause": "pass"
+  },
+  "3613605854438077568": {
+   "star": "3613605854438077568",
+   "N": 57,
+   "rows": 68,
+   "span": 4.983287077552632,
+   "W": {
+    "chi2": 54.9771388747239,
+    "P": 288.4081378049194,
+    "e": 0.9979999999999999,
+    "Tp": -0.7093965241750677,
+    "chi2dof": 1.2217141972160865,
+    "a0": 121.18739801672088,
+    "inc": 50.40070736932078,
+    "plx": 2.8289153649633616,
+    "chi2_check_orbitpy": 54.97713887472514,
+    "kepler_diff": 9.886596812732933e-15
+   },
+   "P": {
+    "chi2": 70.43919111498566,
+    "P": 14.999999999999993,
+    "e": 0.8431009397301984,
+    "chi2dof": 1.5653153581107924,
+    "a0": 14.044406821913979,
+    "plx": 2.870137874449795
+   },
+   "S_chi2": 8058.523294237044,
+   "J_chi2": 642.6733922604886,
+   "S_npar": 11,
+   "J_npar": 15,
+   "cond": [
+    294.49523984830364,
+    366.154577802306
+   ],
+   "single": 9280.997025900173,
+   "accel": 2049.435057837122,
+   "jerk": 743.4784726006543,
+   "W_bic_S": 6547.035894691831,
+   "W_bic_J": 493.1714914672101,
+   "W_bic_S_k1": 7999.503104094485,
+   "W_bic_J_k1": 599.8254071892684,
+   "maxabs_resid_sigma": 2.58867495437304,
+   "top3_chi2_share": 0.2837759182702039,
+   "lag1": -0.2221479057033626,
+   "n_within_0p1P_of_Tp": 57,
+   "dt_nearest_periastron": 0.24982302228829667,
+   "median_sigma": 0.2600970887555713,
+   "multipeak": 0,
+   "blended": 0,
+   "excess_noise": 2.895886,
+   "de": [
+    [
+     2357.2815228402796,
+     0.1529825859599913,
+     0.740960682319428
+    ],
+    [
+     54.97713996232778,
+     288.46916297613086,
+     0.9979999997105456
+    ],
+    [
+     54.977140178496484,
+     288.3784375303876,
+     0.997999999903459
+    ]
+   ],
+   "alternatives": [
+    [
+     54.9771388747239,
+     288.4081378049194,
+     0.9979999999999999,
+     -0.7093965241750677
+    ],
+    [
+     54.97713887579057,
+     288.38836304382664,
+     0.9979999999999999,
+     -0.7093971033050843
+    ],
+    [
+     54.977138877496664,
+     288.3777180014432,
+     0.9979999999999996,
+     -0.7093974249481152
+    ],
+    [
+     54.977138890651126,
+     288.3382114551532,
+     0.997999999999963,
+     -0.7093982768349086
+    ],
+    [
+     54.9771389195828,
+     288.51980137900114,
+     0.9979999999999845,
+     -0.7093939558134105
+    ],
+    [
+     54.97713892076656,
+     288.52130502566973,
+     0.9979999999999996,
+     -0.7093938648242151
+    ]
+   ],
+   "secs": 6.282958269119263,
+   "program": {
+    "transits": 57,
+    "orbit_chi2": 70.4,
+    "single_plus_scan": {
+     "chi2": 8058.5,
+     "orbit_better_by_BIC": 5099.1
+    },
+    "jerk_plus_scan": {
+     "chi2": 642.7,
+     "orbit_better_by_BIC": 377.7
+    }
+   },
+   "P_min": 377.7,
+   "W_min": 493.1714914672101,
+   "W_chi2dof_above_2": false,
+   "verdict": "pass",
+   "verdict_without_chi2dof_clause": "pass"
+  },
+  "4557113343632888704": {
+   "star": "4557113343632888704",
+   "N": 143,
+   "rows": 164,
+   "span": 5.056513747321105,
+   "W": {
+    "chi2": 128.79509910226685,
+    "P": 147.8518402251601,
+    "e": 0.9237599832996911,
+    "Tp": 0.45929757053061937,
+    "chi2dof": 0.9831686954371515,
+    "a0": 24.496913438548848,
+    "inc": 137.29584751792962,
+    "plx": 0.8861726052080573,
+    "chi2_check_orbitpy": 128.79509910227074,
+    "kepler_diff": 1.2326296129725315e-14
+   },
+   "P": {
+    "chi2": 133.53372796057735,
+    "P": 14.999999999999993,
+    "e": 0.6488479801272841,
+    "chi2dof": 1.0193414348135676,
+    "a0": 4.489563819574482,
+    "plx": 0.8840134418789978
+   },
+   "S_chi2": 6365.0830861439235,
+   "J_chi2": 722.2803153008125,
+   "S_npar": 11,
+   "J_npar": 15,
+   "cond": [
+    2.6363571216125954,
+    7.958038044254276
+   ],
+   "single": 10709.639606596606,
+   "accel": 3104.633083262555,
+   "jerk": 953.309215235634,
+   "W_bic_S": 6231.325142411397,
+   "W_bic_J": 608.3737500893254,
+   "W_bic_S_k1": 6231.325142411397,
+   "W_bic_J_k1": 608.3737500893254,
+   "maxabs_resid_sigma": 2.662393192683874,
+   "top3_chi2_share": 0.13816302991641372,
+   "lag1": -0.10776362719294871,
+   "n_within_0p1P_of_Tp": 143,
+   "dt_nearest_periastron": 0.04853590954365927,
+   "median_sigma": 0.11584461974842891,
+   "multipeak": 0,
+   "blended": 0,
+   "excess_noise": 1.0079836,
+   "de": [
+    [
+     5310.21833893226,
+     0.2478877444645651,
+     0.9899999877800492
+    ],
+    [
+     128.79629908507377,
+     132.16340141584615,
+     0.9178584990983647
+    ],
+    [
+     128.79519632485972,
+     143.26660259403542,
+     0.9221393586290283
+    ]
+   ],
+   "alternatives": [
+    [
+     128.79509910226685,
+     147.8518402251601,
+     0.9237599832996911,
+     0.45929757053061937
+    ],
+    [
+     128.79509910230124,
+     147.85247511860436,
+     0.9237601906056455,
+     0.45929751453837203
+    ],
+    [
+     128.79509910234785,
+     147.8451422852988,
+     0.9237576972316356,
+     0.45929790677751836
+    ],
+    [
+     128.79509910238048,
+     147.85526582168654,
+     0.9237611613360699,
+     0.45929731505632354
+    ],
+    [
+     128.79509910246813,
+     147.8511574512562,
+     0.9237597933855184,
+     0.4592974067807294
+    ],
+    [
+     128.7950991025617,
+     147.8436871253554,
+     0.9237572165122363,
+     0.45929773050535
+    ]
+   ],
+   "secs": 14.21773886680603,
+   "program": {
+    "transits": 143,
+    "orbit_chi2": 133.5,
+    "single_plus_scan": {
+     "chi2": 6365.1,
+     "orbit_better_by_BIC": 6108.3
+    },
+    "jerk_plus_scan": {
+     "chi2": 722.3,
+     "orbit_better_by_BIC": 592.5
+    }
+   },
+   "P_min": 592.5,
+   "W_min": 608.3737500893254,
+   "W_chi2dof_above_2": false,
+   "verdict": "pass",
+   "verdict_without_chi2dof_clause": "pass"
+  },
+  "6101159755902291968": {
+   "star": "6101159755902291968",
+   "N": 69,
+   "rows": 75,
+   "span": 4.998767216952501,
+   "W": {
+    "chi2": 58.963509343561654,
+    "P": 6.805428359331833,
+    "e": 0.6946647181709255,
+    "Tp": 2.326885660426924,
+    "chi2dof": 1.034447532343187,
+    "a0": 4.338430485780534,
+    "inc": 15.3486427714495,
+    "plx": 1.410700684564041,
+    "chi2_check_orbitpy": 58.9635093435641,
+    "kepler_diff": 2.346126122155141e-15
+   },
+   "P": {
+    "chi2": 58.9635093435621,
+    "P": 6.805428410095288,
+    "e": 0.6946647150755505,
+    "chi2dof": 1.0344475323431948,
+    "a0": 4.338430551364922,
+    "plx": 1.410700686125755
+   },
+   "S_chi2": 111702.70905993001,
+   "J_chi2": 7664.824231171799,
+   "S_npar": 11,
+   "J_npar": 15,
+   "cond": [
+    100.37869007606213,
+    129.23190925403924
+   ],
+   "single": 140288.10652058196,
+   "accel": 36219.35416163634,
+   "jerk": 9114.933032674535,
+   "W_bic_S": 107921.72836130249,
+   "W_bic_J": 7365.284721252197,
+   "W_bic_S_k1": 111639.51144408186,
+   "W_bic_J_k1": 7618.563041342029,
+   "maxabs_resid_sigma": 2.900432022048817,
+   "top3_chi2_share": 0.32416839465003305,
+   "lag1": -0.09710886628300007,
+   "n_within_0p1P_of_Tp": 30,
+   "dt_nearest_periastron": 0.06312214502612745,
+   "median_sigma": 0.032619427669215904,
+   "multipeak": 0,
+   "blended": 0,
+   "excess_noise": 1.4978608,
+   "de": [
+    [
+     30999.04161089567,
+     0.28461012511694617,
+     0.9899999979370087
+    ],
+    [
+     58.963524505408714,
+     6.805410457360124,
+     0.6946647825678132
+    ],
+    [
+     58.96352451413986,
+     6.805405648915497,
+     0.6946650594682507
+    ]
+   ],
+   "alternatives": [
+    [
+     58.963509343561654,
+     6.805428359331833,
+     0.6946647181709255,
+     2.326885660426924
+    ],
+    [
+     58.963509343561974,
+     6.8054283094078025,
+     0.6946647226233361,
+     2.3268856558151927
+    ],
+    [
+     58.9635093435621,
+     6.805428296524403,
+     0.694664719216397,
+     2.326885659923818
+    ],
+    [
+     58.963509343562265,
+     6.805428202478153,
+     0.6946647237121424,
+     2.3268856545553764
+    ],
+    [
+     58.963509343562414,
+     6.8054281850668366,
+     0.6946647222385743,
+     2.3268856575260792
+    ],
+    [
+     58.96350934356257,
+     6.805428165505442,
+     0.6946647244098929,
+     2.326885654176014
+    ]
+   ],
+   "secs": 8.389094591140747,
+   "program": {
+    "transits": 69,
+    "orbit_chi2": 59.0,
+    "single_plus_scan": {
+     "chi2": 111702.7,
+     "orbit_better_by_BIC": 107921.7
+    },
+    "jerk_plus_scan": {
+     "chi2": 7664.8,
+     "orbit_better_by_BIC": 7365.3
+    }
+   },
+   "P_min": 7365.3,
+   "W_min": 7365.284721252197,
+   "W_chi2dof_above_2": false,
+   "verdict": "pass",
+   "verdict_without_chi2dof_clause": "pass"
+  }
+ },
+ "source_commit_skydex": "1cd6f5400fcfe6f679eb7fbe82f0278b3ce2eb19"
 }

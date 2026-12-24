@@ -6,7 +6,7 @@ import numpy as np
 def wil(k, n, z=1.96):
     if n == 0: return dict(k=0, n=0)
     p = k / n; c = (p + z*z/2/n) / (1 + z*z/n); h = z * np.sqrt(p*(1-p)/n + z*z/4/n/n) / (1 + z*z/n)
-    return dict(k=int(k), n=int(n), pct=round(100*p, 2), lo=round(100*max(0, c-h), 2), hi=round(100*min(1, c+h), 2))
+    return dict(k=int(k), n=int(n), pct=round(100*p, 2), lo=round(100*float(max(0, c-h)), 2), hi=round(100*float(min(1, c+h)), 2))
 
 
 R = {}
@@ -36,8 +36,17 @@ for a, b in ((20, 50), (50, 100), (100, 200), (200, 600)):
         z = [x for x in P if a <= x["rho"] < b and c <= x["f"] < e]
         grid.append(dict(sep=[a, b], ratio=[c, e], n=len(z), interesting=sum(x["plain_jerk"] >= 10 for x in z), interesting_pass=wil(sum(x["main"] >= 10 and x["plain_jerk"] >= 10 for x in z), len(z)),
                          interesting_good_fit_pass=wil(sum(x["main"] >= 10 and x["plain_jerk"] >= 10 and x["red"] < 1.5 for x in z), len(z)), max_main=round(max([x["main"] for x in z], default=0), 1)))
-res = json.load(open(sys.argv[2])); key = sys.argv[3] if len(sys.argv) > 3 else "fakes"
-res[key] = dict(rates=out, pair_grid=grid); json.dump(res, open(sys.argv[2], "w"), indent=1)
+res = json.load(open(sys.argv[2])); reach = {}
+for r in res["six_stars"]:      # fakes with this star's own times and errors that do as well as the star itself
+    z = [x for x in R.get(r["id"], [])]; g = {}
+    for kind in ("single", "pair", "dark"):
+        a = [x for x in z if x["kind"].startswith(kind)]
+        lim = max(1.5, r["P"]["red_chi2"])
+        g[kind] = dict(reach_score_and_good_fit=wil(sum(x["main"] >= r["P_min"] and x["plain"] >= 10 and x["red"] <= lim for x in a), len(a)), reach_score=wil(sum(x["main"] >= r["P_min"] and x["plain"] >= 10 for x in a), len(a)))
+    reach[r["id"]] = g
+key = sys.argv[3] if len(sys.argv) > 3 else "fakes"
+res[key] = dict(rates=out, pair_grid=grid, reach_own_score=reach); json.dump(res, open(sys.argv[2], "w"), indent=1)
 for k in ("single", "pair_still", "pair_slow", "pair_fast", "pair_all", "dark"):
     a = out["all"][k]; print(k, {t: {n: tuple(m.values()) for n, m in a[t].items()} for t in ("main", "E", "T")}, a["score_ge_90_good_fit_of_all"], a["score_ge_90_any_fit_of_all"], a["max_main"])
+for i, g in reach.items(): print(i, {k: {n: tuple(v.values()) for n, v in m.items()} for k, m in g.items()})
 for g in grid: print(g["sep"], g["ratio"], g["n"], g["interesting"], tuple(g["interesting_pass"].values()), tuple(g["interesting_good_fit_pass"].values()), g["max_main"])
