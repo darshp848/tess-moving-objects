@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 14:53 UTC, 24 December 2026. Running: S18 1-2.
+Updated 15:02 UTC, 24 December 2026. Last field: s0018_1_2, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -69,9 +69,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0036_1_2 | 1 to 6 | 8:4 | 3:0 | 2:0 | 2:0 | 22 38 43 |  | 2 |
 | s0001_1_1 | 6 to 18 | 95:72 | 17:8 | 7:0 | 5:0 | 35 41 44 |  | 10 |
 | s0001_1_1 | 1 to 6 | 5:9 | 0:2 | 0:0 | 0:0 | 20 34 44 |  | 2 |
+| s0018_1_2 | 6 to 18 | 72:33 | 9:3 | 4:0 | 4:0 | 30 35 39 |  | 8 |
+| s0018_1_2 | 1 to 6 | 5:4 | 1:1 | 0:0 | 0:0 | 17 30 36 |  | 2 |
 
-Total 6 to 18 px/day, 8 fields: 413:268 at 6.5, 66:26 at 7, 24:3 at 7.5, 18:0 at 8.
-Total 1 to 6 px/day, 8 fields: 58:36 at 6.5, 29:7 at 7, 19:0 at 7.5, 17:0 at 8.
+Total 6 to 18 px/day, 9 fields: 485:301 at 6.5, 75:29 at 7, 28:3 at 7.5, 22:0 at 8.
+Total 1 to 6 px/day, 9 fields: 63:40 at 6.5, 30:8 at 7, 19:0 at 7.5, 17:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -124,3 +126,7 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0001_1_1 | 6 to 18 | fwd | 809.7, 795.5 | 1339.250 | -17.76, -2.36 | 5.2 | 8.2 | 22.6 | 0.89 | 8/8 |  |
 | s0001_1_1 | 6 to 18 | fwd | 1539.8, 334.6 | 1339.250 | -10.23, 2.49 | 12.2 | 7.9 | 22.8 | 0.90 | 8/8 |  |
 | s0001_1_1 | 6 to 18 | fwd | 818.1, 1633.8 | 1339.250 | -15.18, 4.46 | 4.9 | 7.5 | 22.7 | 0.89 | 8/8 |  |
+| s0018_1_2 | 6 to 18 | fwd | 303.1, 986.8 | 1802.854 | 14.83, 0.70 | 12.6 | 20.9 | 20.9 | 0.93 | 8/8 | C/2013 US10 (Catalina) |
+| s0018_1_2 | 6 to 18 | fwd | 419.8, 625.9 | 1802.854 | 17.45, -1.87 | 5.5 | 11.2 | 22.0 | 0.96 | 8/8 | 2019 TL8 |
+| s0018_1_2 | 6 to 18 | fwd | 170.5, 2029.1 | 1802.854 | 7.74, 0.38 | 17.9 | 9.6 | 22.5 | 0.82 | 8/8 |  |
+| s0018_1_2 | 6 to 18 | fwd | 477.9, 1287.9 | 1802.854 | 18.15, -3.71 | 8.2 | 8.7 | 22.4 | 0.95 | 8/8 |  |
