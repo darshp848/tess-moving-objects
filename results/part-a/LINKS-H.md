@@ -19,6 +19,20 @@
 
 **How found.** I took my seven best unmatched peaks after seeing their pictures and ran session P's code, unchanged, against all 299 lists of other sectors on all branches (`tools/h/link_mine.py`, 17:50 UTC). Three links came back, two of them the same pair 1 (fast and slow list). The other five peaks link to nothing. Control: S37 1-2 (375, 1525) was tried the same way and gave back its known partner S11 1-4 (973, 1832) and nothing else.
 
-**Trials.** c1 is for one pair of lists. The number for all lists together is being measured and will stand here.
+**Orbit elements** (heliocentric, J2000 ecliptic, two-body at the epoch; 95% range in brackets; `tools/h/orbit_elements.py`):
+- Pair 1, JD 2458582.5: a 53.8 (47.6 to 68.6), e 0.631 (0.57 to 0.73), i 24.65 (24.63 to 24.68), node 269.04 (268.80 to 269.26), closest approach 19.8 au (18.8 to 20.6), 21.45 au from the Sun.
+- Pair 2, JD 2458668.5: a 46 (42 to 174), e 0.31 (0.16 to 0.90), i 24.36 (24.19 to 24.54), node 328.1 (327.7 to 328.6), 35.9 au from the Sun (35.5 to 36.3).
+
+**Compared with 1,545 JPL objects** with a over 15 au and i 21 to 29 deg (query of 17:52 UTC). Nearest planes: pair 1, 2026 FH34 at 0.27 deg, but on those dates it was 17 deg away and at 38 au, so it is another object. Pair 2, 2025 QR242 at 0.59 deg, 48 deg away and at 45 au: another object. 2015 KG176 has its node at 49 deg and 2026 GS28 a tilt outside 21 to 29 deg, so neither is pair 2. The lists of recent reports without a designation were checked by session K peak by peak, not by me with the joint orbit.
+
+**Trials, all lists together (17:58 UTC, `tools/h/chance_all.py`).** Every peak of all 299 lists was moved to 60 random places on its CCD and tried again with the same test. Links per trial round:
+| Peak | Links by chance in 60 rounds | Expected per search of all lists |
+|---|---|---|
+| S10 1-1 (630, 773) | 1 | 0.017 |
+| S37 1-1 (1216, 995) | 1 | 0.017 |
+| S27 1-1 (120, 2026) | 0 | under 0.05 (95%) |
+| S13 1-2 (73, 1988) | 0 | under 0.05 (95%) |
+
+I tried seven peaks of my own, not one. In 4 rounds for all seven there was no chance link. So of the order of 0.1 chance links or fewer are expected for my whole attempt, and two were found. The two ways of counting differ (c1 above gives 0.03 for one list, this gives 0.017 for all); the higher number is the careful one.
 
 **Next step.** A third sector or ground images, with the place written down first. Not done by me.
