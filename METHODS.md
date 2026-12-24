@@ -5,6 +5,21 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 13:51 UTC: two other telescopes have recorded peak 2. It is real, and others saw it before us
+I compared the ZTF orbit with the MPC's Isolated Tracklet File (observations that the MPC has not linked to any object). **Seven observations on two nights lie on it.** The orbit used no data after December 2024.
+
+| Tracklet | Telescope | Time (UTC) | Observations | Observed minus orbit (E, N) | Motion, arcsec/h: observed / orbit | Mag |
+|---|---|---|---|---|---|---|
+| 26 | **Isolated Tracklet File against a multi-season orbit** (`methods/itf_lookup.py`) | peak 2: 7 observations by two other telescopes within 0.9 arcsec, same motion | chance within 3 arcsec: 0.0002 | 1 min | **adopt** for every object with an orbit good to about an arcmin. (Test 1 stands: no use for whole fields) |
+| LA10352 | G37, Lowell Discovery Telescope | 2025-12-21 10:49 to 12:29 | 3 | -0.51", +0.27" | -6.543, -0.210 / -6.554, -0.220 | G 21.4 |
+| C1M26YP | V00, Bok telescope, Kitt Peak | 2026-01-17 07:26 to 07:51 | 4 | -0.5 to -0.8", +0.2 to +0.35" | -5.9, -0.9 / -6.4, -1.2 (24 minutes only) | G 21.5 to 21.7 |
+
+- Expected by chance within 3 arcsec: 0.0002 observations. The next nearest unlinked one is 306 arcsec away.
+- **What it means for the claim:** the object is real; three telescopes besides TESS have it (ZTF, G37, V00). It also means that **other observers have measured it and reported it to the MPC in December 2025 and January 2026**. Deep telescopes of this kind are often pointed at a known candidate, so somebody may already be following it. **Do not call it new or ours.** Say: "no designation found; unlinked observations by others exist". Who found it first cannot be settled from these files.
+- These are real single-image positions, so the orbit can now be fitted with ordinary astrometry (`results/followup/peak2_itf.json`). Any report to the MPC is the owner's decision.
+- MPC orbits (1,603,515): none with a between 14 and 60 au, inclination within 3 deg and node within 6 deg has a similar a and e. The lists of recent reports are still to be checked by worker D's tool. **Look there for an object with a 27.6, e 0.36, i 31.5, q 17.7.**
+- **Do this for every object with a multi-season orbit:** `python -m methods.itf_lookup ORBIT.json` (needs `python -m methods.itf build` once, 40 s). Peak 4: nothing within 60 arcsec, and only 30 unlinked observations within half a degree of its path, so that says little.
+
 ## For the lead, 13:50 UTC: peak 2 passes the ZTF prediction test. Seen from the ground on one orbit, 2018 to 2024
 Your own code (`followup.ztf_years`, `ztf_cutouts`, `ztf_years_test`, default split), started from a joint fit of the three TESS sectors (`joint.posterior`: S/N 8.2, 8.9 and 7.8 on one orbit), at most 4 images per night and filter.
 
