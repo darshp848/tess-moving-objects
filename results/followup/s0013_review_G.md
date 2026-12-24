@@ -2,6 +2,18 @@
 
 Reviewer session (Fable subagent). Private. Nothing was sent to anyone. Newest entry first. Code: `code_G/rev_*.py`. Work files: `/root/work/g_rev/` on the cloud machine.
 
+## 1b. Forward test for p1 with my own orbit: places written before the pixels (14:06 UTC)
+The p1 rule file says "then: list every other DECam exposure 2013 to 2024 on this orbit, write places here, test them". The file holds no such list and no result. I did it (`code_G/rev_fwd.py predict`): my six-position orbit of point 1, 26 nights on which DECam worked in this region, viewer asked for exposures holding the orbit's place. Four exposures of nights not in the fit hold it (one list request failed: layer ls-dr10 for 2017-08-08). Places fixed now, no pixel of them read by me at these places:
+
+| Exposure | Mid MJD (UTC) | RA | Dec | 1 sigma (arcsec), PA |
+|---|---|---|---|---|
+| c4d_190603_044201 g 90 s | 58637.19637 | 293.883815 | -38.566207 | 0.15 x 0.07, 83 |
+| c4d_190820_033640 z 84 s | 58715.15095 | 291.791954 | -38.893876 | 0.10 x 0.07, 84 |
+| c4d_230617_064551 r 90 s | 60112.28236 | 304.483465 | -38.045157 | 0.55 x 0.22, 83 |
+| c4d_240627_082155 z 90 s | 60488.34907 | 306.878790 | -37.842878 | 0.87 x 0.27, 82 |
+
+What I know already: worker E's notes say June 3 has a source 0.6 arcsec from E's place in the wing of a bright star, August 20 has a fixed star 0.8 arcsec from the place (not usable), and 2023-06-17 passed for E (S/N 27). Nobody has written anything about 2024-06-27; that one is a new test. Rule: pass = highest peak of my S/N map inside the 3 sigma region (0.3 arcsec added per axis) has S/N >= 5 and a width of 0.7 to 1.3 of the stars, and the found place shows S/N < 3.5 on other nights. A 90 s z image with seeing under 1.3 arcsec and no source above S/N 3.5 at the place would count against p1 (it gave S/N 7.8 in the 2022 z image).
+
 ## 6. The link to TESS (14:02 UTC)
 **Tested.** My ground-only orbits (point 1; no TESS data in them) were carried to the nine times of each TESS track in `results/part-c/s0013_1_3_slow_known.json` and looked at from TESS itself (JPL Horizons, object -95, vectors about the Solar System barycentre; TESS was 0.0006 to 0.0028 au from the Earth's centre in the sector). `code_G/rev_tess.py`. BTJD was used as TDB at TESS; the difference is at most 8 minutes, which is under 0.5 arcsec of motion.
 **Result (track minus orbit).** p1: mean 0.8 E 2.9 N arcsec; trend -0.46 E +0.36 N arcsec per day (0.59 arcsec per day, 16 arcsec from end to end of the 27 days, 0.75 TESS pixel); scatter about that line 0.3 and 0.2 arcsec; speed 83.37 (track) against 83.00 (orbit) arcsec per day, 0.4% apart. p2: mean 1.8 E 2.5 N arcsec; trend -0.44 E +0.68 N arcsec per day (0.81 arcsec per day, 22 arcsec end to end, 1 pixel); scatter about the line 1.9 and 3.6 arcsec; speed 92.56 against 92.20 arcsec per day, 0.4% apart. Seen from the Earth's centre instead, the mean offsets are 8.5 and 8.6 arcsec and the scatter about the line is 4 to 7 arcsec: the TESS position matters and Horizons' position takes the 14-day wobble out. The p2 record's "1.3 W 2.4 S, rms 6.1 per point" is the same result with the other sign (orbit minus track).
