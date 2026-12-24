@@ -8,7 +8,7 @@
 Posterior. Six parameters at the reference time: position, apparent angular velocity, ln(distance), radial speed /
 distance. log L = z^2 / 2 (z > 0), z = S/N summed along the two-body path seen from TESS with light time. This is the
 likelihood maximised over a constant flux. It treats the peak as real: it says which orbits fit, never whether there is
-an object. The chain is kept on the peak (z above half of the best). Prior: uniform in velocity inside the escape sphere (e < 1), flat in ln(distance) from 0.8 to 100 au. No
+an object. The chain is kept on the peak (z above half of the best). Prior: uniform in velocity inside the escape sphere (e < 1), flat in ln(distance) from 0.8 to 300 au. No
 preference for low inclination or for circular orbits. The prior decides most of what one sector cannot measure
 (radial speed), so the long-range regions depend on it.
 
@@ -20,7 +20,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from . import geom, known
 GM = known.GMS; C = known.CLIGHT; DEG = 180 / np.pi
-DMIN, DMAX = .8, 100.
+DMIN, DMAX = .8, 300.
 ZCAP = 30.      # above this S/N the likelihood is flattened: leftover position errors of some 0.05 px then dominate
 _days = known.sector_days
 
@@ -139,7 +139,7 @@ def posterior(F, hit, n=400, walkers=128, steps=1500, seed=0, sign=1, log=print)
         return out, z
     soft = 1.
     # starts: many distances and radial speeds, each fitted to the found path
-    ld = np.repeat(np.log(np.geomspace(1, 60, 60)), 15); vr = np.tile(np.linspace(-.9, .9, 15), 60); d = np.exp(ld)
+    ld = np.repeat(np.log(np.geomspace(1, 200, 75)), 15); vr = np.tile(np.linspace(-.9, .9, 15), 75); d = np.exp(ld)
     p, miss = M.match(Q, ld, vr * np.sqrt(2 * GM / np.linalg.norm(M.R0 + d[:, None] * M.n, axis=1)) / d)
     l, z = lp(p); w = np.where(np.isfinite(l), l, -1e9); w = np.exp((w - w.max()) / 4); k = rng.choice(len(p), walkers, p=w / w.sum())
     sc = np.array([3e-5, 3e-5, 1.5e-6, 1.5e-6, .02, 1e-5]); P = p[k] + rng.normal(size=(walkers, 6)) * sc; l, z = lp(P)

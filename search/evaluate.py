@@ -5,7 +5,7 @@ from .stack import Field
 
 
 def run(d, mode, thr=7.5):
-    I = json.load(open(f'{d}/inj_{mode}.json')); F = Field(d, mode); P = json.load(open(f'{d}/peaks_{mode}_inj_fwd.json')); H = [h for h in report.dedupe(F, P, 1, 6.0) if h['good']]
+    I = json.load(open(f'{d}/inj_{mode}.json')); F = Field(d, mode); P = json.load(open(f'{d}/peaks_{mode}_inj_fwd.json')); H = [h for h in report.localise(F, report.dedupe(F, P, 1, 6.0), 1) if h['good']]
     z = inject.match(I, {'all': dict(hits=H)}, mode, 0.); raw = inject.match(I, P, mode, 0.)
     V, R, fr = [np.array([o[k] for o in I]) for k in ('V', 'rate', 'frac')]; ok = z >= thr; out = dict(n=len(I), thr=thr, table=[], by_rate=[])
     print(f'{len(P)} tiles, {len(I)} injections on the CCD at mid-sector, all of them counted. z >= {thr} after cuts and duplicate removal')

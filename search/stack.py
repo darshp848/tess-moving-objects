@@ -102,7 +102,9 @@ def refine(F, tile, p, sign, xy, dv):
     q0 = tile.reflex(np.log(p[0:1]))[0]; cur = np.r_[np.array(xy, float) + sign * J @ q0[:2], p[1] / p[0] * pxrad + q0[2], p[2] / p[0] * pxrad + q0[3], np.log(p[0])]
     step = np.array([.5, .5, dv * .5, dv * .5, .08]); lim = np.log([F.cfg['delta'][0] * .85, F.cfg['delta'][1] * 1.2])
     def ev(C):
-        dl, va, vb, o = model(C); X, Y = tile.paths(dl, va, vb); return score(F, sign * X + o[:, :1], sign * Y + o[:, 1:])
+        dl, va, vb, o = model(C); X, Y = tile.paths(dl, va, vb); a, b, z = score(F, sign * X + o[:, :1], sign * Y + o[:, 1:])
+        rh = np.linalg.norm(tile.R0 + dl[:, None] * tile.n, axis=1); sp = np.hypot(C[:, 2], C[:, 3]); lo, hi = F.cfg['rate']      # stay bound and inside the speed range
+        return a, b, np.where((va**2 + vb**2 > 1.95 * geom.GM / rh) | (sp < lo - .15) | (sp > hi + .15), -9., z)
     a, b, z = ev(cur[None]); best = z[0]; seg = (a[0], b[0])
     for it in range(24):
         C = np.array([cur + s * step * np.eye(5)[i] for i in range(5) for s in (-1, 1)]); C[:, 4] = np.clip(C[:, 4], *lim)
@@ -129,7 +131,7 @@ def one_tile(F, x0, y0, sign, par, T, ng, top):
         if z < 5.5: continue
         # refinement may walk out of the searched range or to an unbound path: such tracks are counted and dropped
         if va * va + vb * vb > 2 * geom.GM / rh or not lo - .2 <= sp <= hi + .2: nout += 1; continue
-        hits.append(dict(tx=int(x0), ty=int(y0), x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
+        hits.append(dict(tx=int(x0), ty=int(y0), u=round(u, 4), x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
                          seg=[round(float(f / np.sqrt(max(w, 1e-3)) / u), 2) for f, w in zip(a, b)], segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
     hits.sort(key=lambda h: -h['z'])
     return dict(mean=m, sd=[round(float(sd(v)), 3) for v in np.linspace(*F.cfg['rate'], 5)], ntrack=len(par), nshape=ng, dmin=dmin, npeak=npk, nout=nout, hits=hits)
