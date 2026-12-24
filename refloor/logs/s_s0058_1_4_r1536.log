@@ -2,3 +2,9 @@
   Horizons done, 9 s
   own orbit minus JPL, px: median 0.002, 90% 0.014, over 1 px: []
   3611 objects, 1.20 MB, 11 s: /home/user/tess-moving-objects/known/s0058_c1_ccd4.json
+11s search slow tiles 4/8 top {1: 6.1, -1: 6.3}
+15s search slow tiles 8/8 top {1: 26.1, -1: 9.4}
+s0058_1_4_r1536 real 55 s {'6.0': {'fwd': {'6.5': 2, '7': 2, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 3, '7': 3, '7.5': 2, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}}
+  BOX A11 {'6.0': [{'x': 195.63, 'y': 1620.7, 'vx': -3.98, 'vy': -0.04, 'delta': 34.98, 'z': 15.12, 'z0': 11.52, 'good': True, 'known': []}], '5.0': [{'x': 195.63, 'y': 1620.7, 'vx': -3.98, 'vy': -0.04, 'delta': 34.98, 'z': 15.12, 'z0': 11.52, 'good': True, 'known': []}]}
+  PLACE {'dir': 'place', 'who': 'A11', 'x': 195.7, 'y': 1620.7, 'base': 14.67, 'fixed': 16.15, 'raw_base': 15.01, 'raw_fixed': 18.38, 'controls': 300, 'unit_base': 1.031, 'unit_fixed': 1.133, 'sens': 25.41, 'sens_copies': 25.43, 'flux': 0.6355, 'flux_err': 0.0394, 'best_control_fixed': 2.76}
+  rescored 4 tracks 11 s

@@ -1,6 +1,8 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 17:58 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 17:59 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+
+**A11 has a second TESS sector.** S58 1-4, blind, z 15.1 at (195.6, 1620.7). Its ZTF orbit, which used no TESS data of that sector, gave (195.7, 1620.7); the place was pushed at 17:24, before loading. Both floors find it, so this is not an effect of the repair: nobody had searched that field. (Not checked yet: the picture, and a second code.)
 
 | Field | Floor | Forward over 6.5 / 7 / 7.5 | Reversed over 6.5 / 7 / 7.5 | Known objects over 6.5 |
 |---|---|---|---|---|
@@ -8,6 +10,8 @@ Interim state of 17:58 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S19 1-4 | 5.0 | 7 / 5 / 5 | 3 / 0 / 0 | 4 |
 | S20 1-1 | 6.0 | 10 / 5 / 3 | 5 / 0 / 0 | 1 |
 | S20 1-1 | 5.0 | 10 / 5 / 3 | 6 / 0 / 0 | 1 |
+| S58 1-4, rows 1536 to 1792 | 6.0 | 2 / 2 / 1 | 0 / 0 / 0 | 0 |
+| S58 1-4, rows 1536 to 1792 | 5.0 | 3 / 3 / 2 | 0 / 0 / 0 | 0 |
 | S59 1-4, rows 1536 to 1792 | 6.0 | 2 / 1 / 1 | 1 / 0 / 0 | 1 |
 | S59 1-4, rows 1536 to 1792 | 5.0 | 2 / 1 / 1 | 1 / 0 / 0 | 1 |
 | S61 1-4, rows 1792 to 2048 | 6.0 | 3 / 1 / 1 | 0 / 0 / 0 | 0 |
@@ -19,11 +23,13 @@ Interim state of 17:58 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S19 1-4 | A3 | 72, 1900 | (71.9, 1900.3) z 9.84 | - | 10.36 (10.19); planted ? (?); highest of 300 copies 3.05 |
 | S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | 64 and 64 of 64, median z 13.0 at V 21.6 | - |
 | S20 1-1 | A13 | 1120, 1824 | (1120.4, 1823.7) z 7.30 | 58 and 56 of 64, median z 8.0 at V 22.2 | 7.3 (7.41); planted ? (?); highest of 300 copies 2.91 |
+| S58 1-4, rows 1536 to 1792 | A11 | 196, 1621 | (195.6, 1620.7) z 15.12 | - | 16.15 (14.67); planted ? (?); highest of 300 copies 2.76 |
 | S59 1-4, rows 1536 to 1792 | A3 | 1203, 1565 | (1203.1, 1565.2) z 6.22 | 59 and 59 of 63, median z 11.9 at V 21.2 | 8.82 (7.48); planted ? (?); highest of 40 copies 3.61 |
 | S61 1-4, rows 1792 to 2048 | A4 | 347, 1837 | (347.8, 1837.3) z 6.90 | 26 and 26 of 32, median z 7.9 at V 22.0 | 7.68 (7.51); planted 9.7 (9.6); highest of 300 copies 2.39 |
 | S61 1-4, rows 1792 to 2048 | A5 | 1960, 1877 | (1959.8, 1876.6) z 6.46 | 31 and 31 of 32, median z 11.1 at V 21.8 | 6.44 (6.21); planted 12.6 (11.8); highest of 300 copies 3.58 |
 
 
 **Known answer, S19 1-2: repeated.** 400 planted objects. True z 6.5 to 7.5: 42 of 46 found with floor 5.0, 33 of 46 with 6.0. 7.5 to 8.5: 39 and 34 of 41. Reversed places over 6.5: 24 and 21; over 7.5: 1 and 1. These are the numbers of session `methods` (test 36).
+**Second known answer, S19 1-4: failed.** 2003 UP292 (true z 6.8 to 7.2 by session `methods`) is not in the list with floor 5.0 either.
 
-"Forced" is the S/N summed along a path that was known before. It is not a blind detection.
+"Forced" is the S/N summed along a path that was known before. It is not a blind detection. The planted brightness of A3, A4, A5, A11 and A2 comes from the mean depth of the first field and is probably too high; see the entry of 17:59 in the rules.
