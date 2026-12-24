@@ -11,3 +11,6 @@ Other points:
 - Keep visits that cross the edge of a daily file.
 - G = 21 - g_mag/64. Check the time conversion against a known object.
 - Before the full log, run one sparse and one crowded region from start to end. B's page index makes that quick. Go on only if the pilot passes.
+
+## When you are stuck (owner's request, 09:25 UTC)
+Ask a Fable subagent at once. The owner also wants Astra (a GPT model) asked; you cannot reach it from the cloud. Write `QUESTION-FOR-ASTRA.md` at the top of your own branch with the question, the numbers, what you tried and which files to read, push it, and go on with other work. The answer comes back as `ANSWER-FROM-ASTRA.md` on the same branch if the owner's app is open. Check any advice against the code or data before acting on it. This is rule 11 in `CLAUDE.md` on `main`, for every session.
