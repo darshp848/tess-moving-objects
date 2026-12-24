@@ -82,3 +82,36 @@ VERDICT WORDS
  "linked candidate" (not confirmed): anything in between, with the reason.
  "already known (by whom)": if a catalog object fits the orbit and the places.
 Any change of these rules is a new dated entry below that says why.
+
+2026-12-24 12:51:31 UTC. RESULT A (Fit A, no refit; code dF.py, tgt_decam.py; numbers in s0003_1_3_374_1776_decam_F.json).
+ Change of measure, made when the first output came back and before any pass or fail was decided on it: most CCD headers in the viewer have
+ no MAGZERO, so depth and magnitude now use a zero point from Legacy Surveys DR10 stars on the same chip (zpcal.py, 19 to 25 stars).
+ c4d_170914_090248 i: the predicted place is in the gap between two chips (the chip starts about 10 arcsec north). NO TEST.
+ c4d_180921_083548 i: the predicted place is on masked pixels at the chip edge (0% of the ellipse on good pixels). NO TEST. (C found the same.)
+ c4d_151227_023318 z (151 s, depth z 22.57: counts): ONE source in the ellipse, and it passes a) to f):
+    RA 17.912605 Dec -9.349278, 1.39 E and 0.55 N of the prediction (sd 6.1 x 2.2), chi2 0.06, S/N 11.2, z 21.70, width 1.02 of the stars,
+    other nights at most 1.6 (10 images of 2018 to 2020), no catalog source within 15 arcsec. Control 1: 0 of 50 shifted places. PASS.
+ c4d_171030_045329 i (depth i 23.03: counts): one source in the ellipse, 0.08 E, 0.12 N (sd 0.45 x 0.22), chi2 0.16, S/N 19.7, i 21.54, width 1.06,
+    other nights at most 2.8 (10 images). Items a, b, c, d, f pass. Item e FAILS: a DR10 catalog source lies 0.02 arcsec away. Control 1: 0/50.
+ c4d_171030_045528 z (depth z 22.68: counts): one source in the ellipse, 0.13 E, 0.12 N, chi2 0.18, S/N 16.2, z 21.41, width 0.98,
+    other nights at most 2.8 (10 images). Items a, b, c, d, f pass. Item e FAILS: the same catalog source, 0.09 arcsec away. Control 1: 0/50.
+ STRICT COUNT BY RULE F-1: one night passes (27 Dec 2015). 30 Oct 2017 fails item e in both bands. No image that counts shows an empty place.
+
+ WHY ITEM e FAILED ON 30 OCT 2017 (looked up after the fail; ls_dr10.tractor at NOIRLab Data Lab, brick 0227m075, objid 3805):
+ the catalog source is type PSF with i 21.56 at S/N 22 from ONE i exposure (nobs_i = 1: that is this very exposure), z S/N 2.1 from 5
+ exposures with the outlier bit set (anymask_z 2048), g S/N 0.6 and r S/N 0.1 from 4 exposures each. So the catalog entry is the single-night
+ source itself, not a fixed source: DR10 made its catalog from these exposures, and with one i exposure nothing could reject a moving object.
+ The control object 2016 SE56 has no catalog entry at its place in the i exposures tested (nearest 4.1 and 3.6 arcsec).
+ RULE F-2 (change of item e, made AFTER seeing the fail; both counts are reported everywhere):
+  e') a DR10 catalog source within 1.0 arcsec rejects the source only if the catalog has S/N >= 5 there in a band that has at least one
+      exposure of another night. Item c (other nights, pixels) is unchanged and remains the test for a fixed source.
+ COUNT BY RULE F-2: two nights pass (27 Dec 2015 z; 30 Oct 2017 i and z). The verdict text will give both counts.
+ Control 2 so far (2016 SE56 at the JPL place, covariance [25 0 4]): r c4d_181129_043507 S/N 34.8; i c4d_181115_021834 S/N 21.0;
+  i c4d_171123_023651 S/N 20.3: each passes a) to e), offsets from JPL at most 0.10 arcsec, 0/50 shifted places. z images still running.
+
+ FIT B, as section B asks, written before any ZTF pixel was loaded: Fit A + my position of 27 Dec 2015 (57383.10502, 17.912605, -9.349278, 0.15 arcsec).
+  chi2 3.40 for 18 numbers. a 39.2876 +- 0.0079, e 0.3059 +- 0.0004, i 15.6343, q 27.269, node 99.6544, peri 341.225 +- 0.047, M 326.660 (epoch JD 2458396.5 TDB).
+  The 30 Oct 2017 positions are NOT in Fit B; it predicts them to -0.01, 0.07 (i) and 0.05, 0.08 arcsec (z), predicted sd 0.17 x 0.11.
+  ZTF family (section B) = Fit B along the longest axis of its covariance. State vector and covariance: s0003_1_3_374_1776_orbit_F.json.
+ Not blind any more: an orbit from the 7 ground positions alone (5 nights, 2015 to 2018) has chi2 1.20 for 14 numbers and passes both TESS tracks
+  within 1.0 sigma in each of the 8 track numbers.
