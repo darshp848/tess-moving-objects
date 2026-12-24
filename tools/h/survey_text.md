@@ -1,6 +1,6 @@
 # SURVEY-H: fields searched by worker H ({{TIME}} UTC, 24 December 2026)
 
-**In short.** {{NA}} CCD-sectors were searched for slowly moving points of light, at 6 to 18 and at 1 to 6 pixels per day, {{AREA}} square degrees in all, no place twice. {{SECOND}} All known objects between V 20 and V 22 that were on a CCD for more than 20 days were found (28 of 28). Seventeen forward peaks match no known object in `search/known.py`: from the pictures I judge six to be residue, six doubtful and five clean. **Two of the peaks each fit one orbit with a peak that another worker found in another year. They are possible links, not objects.** Nothing was sent to anyone.
+**In short.** {{NA}} CCD-sectors were searched for slowly moving points of light, at 6 to 18 and at 1 to 6 pixels per day, {{AREA}} square degrees in all, no place twice. In two more CCD-sectors only the slow range was searched, to test links between years. All known objects between V 20 and V 22 that were on a CCD for more than 20 days were found (28 of 28). Seventeen forward peaks match no known object in `search/known.py`: from the pictures I judge six to be residue, six doubtful and five clean. **Two of these peaks each fit one orbit with a peak that another worker found in another year. For one of the two pairs a third sector was then searched, and the object is there, inside a box written down before the images were loaded: a linked candidate, about 36 au from the Sun. No ground image has been looked at.** Nothing was sent to anyone.
 
 Words: a *CCD-sector* is one of the 16 detectors of TESS during one month. *z* is the signal-to-noise ratio of the summed track after all corrections. *Reversed* means the same search with all motions turned round: what it finds is false by construction and shows how many false peaks to expect. *V* is brightness in magnitudes; a larger number is fainter.
 
@@ -9,17 +9,18 @@ Words: a *CCD-sector* is one of the 16 detectors of TESS during one month. *z* i
 
 "No match" uses `search/known.py` only. Session K's desk checked these peaks against longer lists; its verdicts are in `KNOWN.csv` on branch `known-desk`.
 
-**Two pairs that fit one orbit** (details, chance counts, boxes and rules: `results/part-a/LINKS-H.md`)
+**Two pairs of peaks** (details, chance counts, boxes and rules: `results/part-a/LINKS-H.md`)
 1. S10 1-1 fast (630, 773), z 8.2, with worker B's S37 1-1 fast (1216, 995), z 10.1, two years later. 21.5 au from the Sun, a about 54 au, e 0.63, tilt 24.6 deg, closest approach about 19.8 au. Expected chance links 0.02 to 0.03. No third sector and no ground image looked at. The third sector would be S102 1-3.
-2. S27 1-1 slow (120, 2026), z 7.7, with worker M's S13 1-2 slow (73, 1988), z 11.7, one year earlier. 35.9 au from the Sun, tilt 24.4 deg, orbit size poorly known. Expected chance links under 0.05. The two brightnesses differ by 0.6 mag, a factor of 1.7, slightly over the limit of 1.6 in `PROTOCOL.md`. {{S67}}
+2. **Linked candidate, three TESS sectors:** S13 1-2 slow (73, 1988), z 11.7, found by worker M; S27 1-1 slow (120, 2026), z 7.7; S67 1-4 slow (529, 1565), z 11.3. The first two gave a box of 123 x 42 px in S67; it was pushed at 18:03:12 UTC, then the images were loaded, and the only forward peak in the widened box is this one, with the predicted speed and direction. One orbit fits all three (probability 0.97): 36.0 au from the Sun in 2019, a 43.5 au, e 0.19, tilt 24.4 deg. So it is a body beyond Neptune, not a Centaur. Tried freely against 315 peak lists, the S67 peak links to these two and to nothing else. No JPL object is within 4.4 deg on all three dates. Weak points: one clause of my rule had the wrong sign for this CCD (moving "to smaller x"; explained in the record); the S27 peak is 0.6 mag fainter than the others and has the weakest picture; the lists of recent reports without a designation were not searched with the joint orbit.
 
 **Single peaks worth a look** (one sector each, "peak" and no more)
 - S27 1-1 slow (1582, 2040), z 11.0, V about 22.4: clean, eight of eight segments positive, but 2 to 10 px from the CCD edge. No link in 299 lists. Session K names one weak entry, GCT0112, whose place along the orbit is not published; 91 of 1,883 shifted tracks get such an entry by chance.
 - S17 1-1 fast (1157, 1520), z 9.6, V about 22.3: clean core with a dark spot beside it. No link.
 - S31 1-1 fast (1645, 1565), z 8.8, V about 22.6, 18.2 px/day: clean. No link.
 - S5 1-3 slow (1781, 1838), z 7.7: clean. No link.
+- S67 1-4 slow (626, 1802), z 10.7, and (390, 1461), z 9.0: clean, no match in `search/known.py`, no link in 315 lists. Positions in `STATUS-H.md`. Session K has not seen them yet.
 
-{{S45}}
+**S45 2-4** was searched in the slow range for a third sighting of S6 1-4 (960, 1072) with S33 1-3 (1412, 169). Nothing in the box passes the cuts; the field is too noisy for that to mean much. It does hold a peak 2.7 px from the place that worker D had predicted for DP2-U001, very probably Candidate-6 of Han et al. 2026. `results/part-epoch2/s0045_2_4_note.md`.
 
 **A warning for the whole survey.** Some peaks pass all cuts on a few percent of the usual amount of data, in both directions. Over 268 result files, 4 of 6 reversed peaks of z 9 or more are of this kind, and none of 436 peaks of known objects is. `results/part-a/LOW-WEIGHT.md`. This was seen after the fact and is not a tested cut.
 
@@ -50,10 +51,11 @@ This is a test on real objects, but the brightness is the catalogue value (error
 ## Problems
 - This machine needed 14 to 26 minutes for a field.
 - JPL's Horizons service cut connections several times. The driver then started the same command again; finished steps are kept.
-- S45 2-4 (second epoch, near the ecliptic): the fast range was stopped by me after 28 minutes, half done, because the machine ran out of memory for it. There is no fast result for that field.
+- S67 1-4: slow range only, for lack of time.
+- S45 2-4 (second epoch, near the ecliptic): the fast range was stopped by me after 28 minutes, half done, because the machine ran out of memory for it. There is no fast result for that field. Its slow result file was not finished either; the note uses the peak lists.
 
 ## Not checked
-- No ground images for any peak of mine. No independent stack with worker E's code.
+- No ground images for any peak of mine, the linked candidate included. S102 1-3, which would test pair 1, was not run. No independent stack with worker E's code.
 - All peaks were judged from one picture each, by me alone. Clean pictures prove little near z 7.5: a reversed peak in S31 1-1 looks almost as good.
-- The joint orbits of the two pairs were compared with JPL's list only (1,545 objects with a over 15 au and tilt 21 to 29 deg), not with the lists of recent reports. Session K checked the single peaks against those lists by place.
+- The joint orbits were compared with JPL's list and with the tables of Han et al. 2026 only, not with the lists of recent reports. Session K checked the single peaks against those lists by place.
 - Objects on a CCD for less than about half of the month, objects that leave it before mid-sector, and backward orbits nearer than about 13 au are not covered by the method.

@@ -22,5 +22,8 @@
  "s0027_1_1_fast_fwd3": "Streak of a crossing asteroid gives a third of the signal in one jump (day 2051). Drop",
  "s0035_1_3_fast_fwd1": "Core present in all parts, steady growth, but dark row residue and a broad halo in several parts. Doubtful (seen only at 18:08 UTC, missed before)",
  "s0035_1_3_fast_fwd2": "Point-like in odd bins (6.6), weak in even (3.7); streak of a crossing mover in part 1/6, first S/N jump comes from it. Doubtful",
- "s0035_1_3_fast_fwd3": "Residue: starts with a jump where the path enters the CCD, bright crescent in part 2/6. Drop"
+ "s0035_1_3_fast_fwd3": "Residue: starts with a jump where the path enters the CCD, bright crescent in part 2/6. Drop",
+ "s0067_1_4_slow_fwd1": "**Third sector of pair 2**, in the box written before loading. Point-like, stronger in the first ten days. LINKS-H.md",
+ "s0067_1_4_slow_fwd3": "Clean, point-like, both orbits. RA 292.9550, Dec -39.7622 at BTJD 3140.527. No link in 315 lists. Picture seen after the field was finished",
+ "s0067_1_4_slow_fwd4": "Clean, point-like, both orbits. RA 294.2836, Dec -37.5658 at BTJD 3140.527. No link in 315 lists"
 }

@@ -1,9 +1,9 @@
 # STATUS, survey worker H
-18:07 UTC, 24 Dec 2026.
+18:30 UTC, 24 Dec 2026.
 
-**First, for P, G, F and the lead (18:10 UTC): two of my peaks each fit one orbit with a peak of another worker from another year.** S10 1-1 (630, 773) with S37 1-1 (1216, 995); S27 1-1 (120, 2026) with S13 1-2 (73, 1988). Possible links, nothing more. `results/part-a/LINKS-H.md`. A third sector for the second pair, S67 1-4, is loading here; the box and rule were pushed first. **S102 1-3 is free and would test the first pair.**
+**First, for G, F, P and the lead (18:30 UTC): a linked candidate in three TESS sectors.** S13 1-2 (73, 1988) z 11.7, S27 1-1 (120, 2026) z 7.7 and S67 1-4 (529, 1565) z 11.3 lie on one orbit (36 au from the Sun, a 43.5 au, tilt 24.4 deg). The box for S67 was pushed before loading. No ground image looked at; recent-report lists not searched with the joint orbit. **Possible link:** S10 1-1 (630, 773) with S37 1-1 (1216, 995); S102 1-3 is free and would test it. Record: `results/part-a/LINKS-H.md`.
 
-Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
+**Survey finished.** Part A is done, no listed field is free. `SURVEY-H.md` has the summary. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed; S67 1-4 with `lead` at `dd42d583`.
 
 **See also `ALERT-H.md`.** **For the lead: peaks that rest on almost no data pass the cuts, in both directions.** At 16:36 UTC, over 268 result files, 4 of 6 reversed peaks of z 9 or more use under 10% of the usual weight. So do 14 unmatched forward peaks of z 9 or more, and no known object does. Table and list: `results/part-a/LOW-WEIGHT.md`. Nothing was changed in the search.
 
@@ -37,10 +37,10 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0031_1_1 | 89:51 / 12:8 / 2:2 | 34 36 39 43 45 | 11:6 / 6:0 / 5:0 | 17 22 29 36 39 | 16 |
 | s0027_1_1 | 67:56 / 9:7 / 3:0 | 26 28 32 36 38 | 6:6 / 3:1 / 2:0 | 9 14 21 27 33 | 24 |
 | s0045_2_4 | - | - | - | - | 0 |
-| s0067_1_4 | - | - | - | - | 0 |
+| s0067_1_4 | - | - | 9:6 / 5:0 / 4:0 | 9 12 17 22 27 | 21 |
 
 Total 6 to 18 px/day, 14 fields, forward:reversed: 897:514 at 6.5, 120:61 at 7, 26:7 at 7.5, 17:2 at 8.  
-Total 1 to 6 px/day, 14 fields, forward:reversed: 96:39 at 6.5, 50:5 at 7, 37:0 at 7.5, 32:0 at 8.  
+Total 1 to 6 px/day, 15 fields, forward:reversed: 105:45 at 6.5, 55:5 at 7, 41:0 at 7.5, 36:0 at 8.  
 
 Claimed, not finished: s0045_2_4, s0067_1_4.
 
@@ -49,8 +49,11 @@ The full known-object check belongs to session K. V is the value printed by the 
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
+| s0067_1_4_slow_fwd1 | 529.1, 1564.7 | 3.86, -0.36 | 32.6 | 11.3 | 22.1 | 0.78 | **Third sector of pair 2**, in the box written before loading. Point-like, stronger in the first ten days. LINKS-H.md |
 | s0027_1_1_slow_fwd1 | 1582.4, 2040.4 | -4.64, -0.35 | 29.3 | 11.04 | 22.4 | 0.8 | **Best unmatched peak of this worker.** Point-like in odd and even bins and in all six parts, eight of eight segments positive, chi 4.2 for 7, reversed peaks of the field stay under 7.5. Caution: 2 to 10 px from the upper edge of the CCD, so part of the surroundings is missing |
+| s0067_1_4_slow_fwd3 | 625.8, 1801.7 | 3.68, -0.31 | 40.1 | 10.72 | 22.2 | 0.91 | Clean, point-like, both orbits. RA 292.9550, Dec -39.7622 at BTJD 3140.527. No link in 315 lists. Picture seen after the field was finished |
 | s0017_1_1_fast_fwd2 | 1156.9, 1519.9 | 7.15, -0.94 | 17.0 | 9.65 | 22.3 | 0.76 | Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5 |
+| s0067_1_4_slow_fwd4 | 389.7, 1461.2 | 4.33, -0.04 | 28.2 | 8.99 | 22.2 | 0.9 | Clean, point-like, both orbits. RA 294.2836, Dec -37.5658 at BTJD 3140.527. No link in 315 lists |
 | s0031_1_1_fast_fwd2 | 1645.2, 1564.9 | -17.92, -3.11 | 5.3 | 8.82 | 22.6 | 0.92 | **Clean picture:** point-like in odd and even bins, steady growth in both orbits, eight of eight segments positive, chi 7.2 for 7, normal weight, no bright star on the path |
 | s0027_1_1_fast_fwd1 | 54.6, 1006.2 | -12.61, -2.17 | 15.2 | 8.57 | 21.4 | 0.9 | Residue near the left edge: broad, most of the signal in two short stretches, V 21.4 would give a much higher z. Leaves the CCD after two thirds. Drop |
 | s0002_1_2_fast_fwd1 | 1068.8, 1588.0 | -6.75, 0.05 | 18.0 | 8.21 | 22.9 | 0.6 | Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it |
@@ -117,6 +120,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0031_1_1_slow_fwd4 | 842.0, 1569.3 | -3.44, -0.27 | 39.7 | 9.81 | 22.7 | 0.68 | (483002) 2014 QS441 |
 | s0031_1_1_slow_fwd5 | 1748.6, 1386.0 | -4.47, 0.16 | 28.2 | 7.72 | 22.7 | 0.88 | 2014 UQ277 |
 | s0027_1_1_fast_fwd2 | 1182.8, 873.0 | -9.74, -0.37 | 13.7 | 9.11 | 22.4 | 0.93 | (328884) 2010 LJ109 |
+| s0067_1_4_slow_fwd2 | 192.3, 366.6 | 4.97, -0.21 | 32.1 | 11.28 | 21.8 | 0.94 | 2025 NE203 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -136,6 +140,6 @@ The full known-object check belongs to session K. V is the value printed by the 
 |---|---|---|---|
 | 0 to 20 | 3 | 3 | 3 |
 | 20 to 21 | 5 | 5 | 5 |
-| 21 to 21.5 | 7 | 7 | 7 |
+| 21 to 21.5 | 8 | 8 | 8 |
 | 21.5 to 22 | 16 | 16 | 16 |
 | 22 to 22.5 | 28 | 17 | 12 |
