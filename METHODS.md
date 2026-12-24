@@ -19,6 +19,10 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
 
+**Test 6, negative-flux null** (written 09:35). Same cube as test 2, cleaned with your current version, searched forward and reversed, then again with the sign of the flux changed. Useful as a second null if its counts over 6.5 and 7 agree with the reversed counts within Poisson errors. If it gives more, it shows troughs left by star subtraction and is worth looking at; it never replaces the reversed count.
+
+**Test 7, injections the search was not built for** (written 09:35). S19 1-2, V 20.5 to 21.5 (clearly above the limit), 200 normal orbits, 150 moving west around the Sun, 150 with a radial speed of 0.6 to 1.0 of escape speed, 100 at 2.5 to 4.4 au from TESS. A class that is recovered 10 percentage points less often than the normal ones must be named as a limit in the report. PRF width (x 0.85, 1.15, 1.3) and rotation (0.3 and 0.8 mag peak to peak) are measured as S/N on the true track. A loss over 5% must be in the error of the completeness.
+
 ## 5. Faster grid search
 The sums were limited by memory, not arithmetic. Three changes, no change in what is computed:
 - The map is only used above `FLOOR` = 6. The variance sum and the score are now computed only where the numerator can reach the floor with the smallest allowed variance. Below the floor the map stays 0.
