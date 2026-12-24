@@ -30,3 +30,12 @@ NOTE 15:47 UTC. IRSA answered only part of the requests from 15:39 on. Two thing
  (2) an old driver was still running with the old listing. Its run of S34 1-3 (1133, 642) used a list with 2 of 4 time blocks unanswered in the shell 13-25:
      S/N 4.84 at the predicted places (limit 5), highest of 300 shifted places 4.13. By the rule this is "not PASS", but the list was incomplete, so the run is void and is
      made again with the full list. Both numbers will be reported. Log kept in s_screen/invalid_s0034_1_3_1133_642_log.txt.
+
+16:27 UTC. First screen results: S34 1-3 slow (1133, 642), z 8.5, full list: first fit 59 images S/N 7.4; shells 13-25 (56 images, S/N 6.5, highest shifted place 3.3)
+and 25-45 (41 images, S/N 6.1, highest 4.1) PASS: "seen in ZTF". The run goes on through the seasons.
+Identity, calculation: of its three weak matches, 2026 GZ20 (11 MPC positions of 5 to 12 April 2026, station X05, 7-day arc) fits one orbit with the TESS track
+(MPC rms 0.068 alone, 0.080 joint; TESS within 9.0 arcsec; shifted-track controls fail); 2026 DU90 does not fit.
+RULE for the deciding identity test, written before the season fits exist: the orbit fitted to ZTF images only (no MPC position, whatever seasons have passed by then) is
+evaluated at the 11 MPC positions of 2026 GZ20 (five years after the fit epoch). SAME OBJECT if every position lies within 10 arcsec of the best orbit, or within 3 sigma of the
+chain if that is larger; DIFFERENT if they lie more than 2 arcmin away; between the two, undecided. If same: verdict "already known: 2026 GZ20 (Rubin, MPC)", and the ZTF
+seasons then serve as ground confirmation of the TESS peak, not as a find.

@@ -3,7 +3,7 @@
 import sys, json, math, os, pickle, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '../../../tools/b'))
 import archives as A, arc, fz
-A.SITES.update({'W84': (-30.1691, -70.8065, 2207.), '645': (32.7797, -105.8198, 2788.), 'F51': (20.7071, -156.2559, 3052.)})
+A.SITES.update({'X05': (-30.2446, -70.7494, 2663.), 'W84': (-30.1691, -70.8065, 2207.), '645': (32.7797, -105.8198, 2788.), 'F51': (20.7071, -156.2559, 3052.)})
 o = json.load(open(sys.argv[1])); P = fz.Path(o); d = pickle.load(open(sys.argv[2], 'rb')); ch, zc = d['chain'], d['z']; P.set_ref(ch[int(zc.argmax())], 55000, 61440)
 rng = np.random.default_rng(5); q = np.r_[ch[[int(zc.argmax())]], ch[rng.choice(len(ch), min(800, len(ch)), replace=False)]]; out = []
 for r in json.load(open(sys.argv[3])):
