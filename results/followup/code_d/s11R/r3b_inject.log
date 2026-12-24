@@ -1,0 +1,12 @@
+images [('c4d_190427_062432', 'r', 23.36), ('c4d_190427_063350', 'z', 22.89)] grid points 8984
+  older image c4d_140329_043336 scale 0.3089 scatter 0.023 stars 123 depth 24.11 cover 0.29
+  older image c4d_140718_035012 scale 1.1801 scatter 0.028 stars 217 depth 23.21 cover 0.53
+  older image c4d_150607_035616 scale 0.4217 scatter 0.023 stars 80 depth 23.09 cover 0.19
+  older image c4d_170215_070142 scale 0.5307 scatter 0.028 stars 112 depth 22.71 cover 0.26
+  older image c4d_170215_074527 scale 0.4889 scatter 0.026 stars 201 depth 22.75 cover 0.49
+expected S/N for V 22 [24.2 20.6]
+V 21.5 found 94 of 100 missed because {'not detected in both': 2, 'width': 4}
+V 22.0 found 96 of 100 missed because {'not detected in both': 2, 'width': 2}
+V 22.3 found 93 of 100 missed because {'not detected in both': 4, 'width': 3}
+V 22.6 found 84 of 100 missed because {'width': 7, 'not detected in both': 9}
+V 23.0 found 68 of 100 missed because {'not detected in both': 26, 'width': 6}

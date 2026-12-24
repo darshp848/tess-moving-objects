@@ -16,3 +16,31 @@ tracklet 260000 of 397556 candidates 1752 864 s
 tracklet 280000 of 397556 candidates 1773 920 s
 tracklet 320000 of 397556 candidates 2219 1020 s
 tracklet 340000 of 397556 candidates 2220 1078 s
+tracklet 360000 of 397556 candidates 2337 1129 s
+tracklet 380000 of 397556 candidates 2359 1199 s
+tracklets with a motion 365323 preselected at the true place 60 at 50 moved places 2322
+fit 0 of 2382 0 s
+fit 200 of 2382 26 s
+fit 400 of 2382 53 s
+fit 600 of 2382 80 s
+fit 800 of 2382 108 s
+fit 1000 of 2382 135 s
+fit 1200 of 2382 162 s
+fit 1400 of 2382 188 s
+fit 1600 of 2382 219 s
+fit 1800 of 2382 244 s
+fit 2000 of 2382 270 s
+fit 2200 of 2382 296 s
+fit A within 60 d true place 0 mean of 50 moved places 0.0
+fit B 60 to 400 d true place 0 mean of 50 moved places 0.02
+fit B beyond 400 d true place 15 mean of 50 moved places 10.32
+fit and magnitude A within 60 d true place 0 mean of 50 moved places 0.0
+fit and magnitude B 60 to 400 d true place 0 mean of 50 moved places 0.0
+fit and magnitude B beyond 400 d true place 7 mean of 50 moved places 5.26
+{'shift': 0, 'name': 'XGB4362', 'site': 'G96', 'date': '2016 04 04', 'day': np.float64(-1127.639), 'n': 4, 'dt_h': 0.37, 'rate': 9.67, 'mag': 21.9, 'pred': 22.15, 'chi2': 0.82, 'delta': 5.814, 'near': 126.2, 'dw': 0.93, 'a': 8.243, 'e': 0.214, 'i': 19.173, 'q': 6.481, 'node': 336.627, 'peri': 211.377, 'r': 6.764}
+{'shift': 0, 'name': 'XGB40DA', 'site': 'G96', 'date': '2016 04 04', 'day': np.float64(-1127.658), 'n': 4, 'dt_h': 0.38, 'rate': 8.88, 'mag': 21.7, 'pred': 22.4, 'chi2': 3.19, 'delta': 5.724, 'near': 314.8, 'dw': 1.9, 'a': 8.32, 'e': 0.203, 'i': 19.001, 'q': 6.632, 'node': 335.387, 'peri': 237.16, 'r': 6.674}
+{'shift': 0, 'name': 'C0U6GC5', 'site': 'V00', 'date': '2024 10 24', 'day': np.float64(1997.404), 'n': 4, 'dt_h': 0.4, 'rate': 8.81, 'mag': 22.4, 'pred': 22.91, 'chi2': 0.51, 'delta': 5.585, 'near': 417.8, 'dw': 0.68, 'a': 9.111, 'e': 0.33, 'i': 18.652, 'q': 6.101, 'node': 332.277, 'peri': 298.728, 'r': 6.535}
+{'shift': 0, 'name': 'RL025ZY', 'site': 'X05', 'date': '2025 07 19', 'day': np.float64(2265.4), 'n': 2, 'dt_h': 0.2, 'rate': 5.53, 'mag': 22.8, 'pred': 23.58, 'chi2': 3.6, 'delta': 5.799, 'near': 359.5, 'dw': 3.87, 'a': 8.278, 'e': 0.217, 'i': 19.154, 'q': 6.479, 'node': 336.517, 'peri': 212.754, 'r': 6.749}
+{'shift': 0, 'name': 'RL025ZY', 'site': 'X05', 'date': '2025 07 22', 'day': np.float64(2268.401), 'n': 3, 'dt_h': 1.68, 'rate': 9.54, 'mag': 22.4, 'pred': 23.55, 'chi2': 6.45, 'delta': 5.805, 'near': 592.8, 'dw': 0.54, 'a': 8.264, 'e': 0.215, 'i': 19.168, 'q': 6.485, 'node': 336.62, 'peri': 212.516, 'r': 6.755}
+{'shift': 0, 'name': 'RL00bMa', 'site': 'X05', 'date': '2025 07 24', 'day': np.float64(2270.437), 'n': 2, 'dt_h': 0.5, 'rate': 7.98, 'mag': 23.4, 'pred': 23.53, 'chi2': 1.57, 'delta': 5.604, 'near': 123.0, 'dw': 1.06, 'a': 8.618, 'e': 0.24, 'i': 18.844, 'q': 6.547, 'node': 334.373, 'peri': 247.627, 'r': 6.554}
+{'shift': 0, 'name': 'P22dnSa', 'site': 'F52', 'date': '2025 08 23', 'day': np.float64(2300.629), 'n': 3, 'dt_h': 0.58, 'rate': 9.65, 'mag': 22.6, 'pred': 22.89, 'chi2': 6.53, 'delta': 5.845, 'near': 524.2, 'dw': 1.85, 'a': 8.408, 'e': 0.272, 'i': 18.919, 'q': 6.121, 'node': 333.94, 'peri': 311.851, 'r': 6.795}
