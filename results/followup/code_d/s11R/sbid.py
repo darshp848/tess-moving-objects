@@ -6,4 +6,4 @@ p={'two-pass':'true','suppress-first-pass':'true','req-elem':'false','mpc-code':
 for k in range(3):
     try: r=requests.get('https://ssd-api.jpl.nasa.gov/sb_ident.api',params=p,timeout=(10,100)); break
     except Exception as e: print(type(e).__name__)
-j=r.json(); print(r.status_code,{k:v for k,v in j.items() if k in('n_first_pass','n_second_pass','message','error')}); print(j.get('fields_second')); [print(x) for x in (j.get('data_second_pass') or [])[:20]]
+print(r.url); print(r.text[:900]); j=r.json(); print(r.status_code,{k:v for k,v in j.items() if k in('n_first_pass','n_second_pass','message','error')}); print(j.get('fields_second')); [print(x) for x in (j.get('data_second_pass') or [])[:20]]

@@ -1,0 +1,4 @@
+made-up r 22.0 {'found': 0.754, 'magnitude': 0.074, 'width': 0.064, 'speed': 0.058, 'fewer than 2 frames': 0.038, 'S/N': 0.008, 'on a fixed source': 0.004}
+made-up r 22.2 {'found': 0.692, 'width': 0.13, 'speed': 0.122, 'fewer than 2 frames': 0.024, 'magnitude': 0.018, 'S/N': 0.012, 'on a fixed source': 0.002}
+made-up r 22.4 {'found': 0.64, 'speed': 0.174, 'width': 0.118, 'fewer than 2 frames': 0.044, 'magnitude': 0.016, 'S/N': 0.006, 'on a fixed source': 0.002}
+made-up r 22.6 {'found': 0.45, 'speed': 0.318, 'width': 0.106, 'magnitude': 0.05, 'fewer than 2 frames': 0.04, 'S/N': 0.028, 'on a fixed source': 0.008}
