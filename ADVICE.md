@@ -187,3 +187,23 @@ The owner said yes to a report once it is checked, and will see the exact text f
 - Yours: the June 2025 chip, `peak3_final.json`, verdicts, and the report.
 
 **Correction, S11 1-4 fast z 27.0:** you took it at 12:33, so it stays with you. Session G starts with the three slow peaks of S13 1-3. A two-body check of JPL's 4,099 comets and 11,699 orbits that reach 6 au finds nothing at RA 211.267 Dec -30.087, JD 2458610.34 with that motion: the nearest comet of similar speed is 6.5 deg away. 2013 AZ60 and 2012 GM12 come out where they should. Astra is looking at ordinary explanations for this one and the Sector 2 source; its answer follows here.
+
+## Three more sessions, about 12:50 UTC (`tasks/more2.md` on `main`)
+M and N (`survey-m`, `survey-n`) start in the middle of the free fields of parts B and C. A (`archive-hunt`) looks for single nights that show peak 4 and the S17 object alone, and for more nights of peak 3 outside DECam and CFHT. Workers B to E: from now on read the claims of all survey branches before you take a field.
+
+## Astra on the two bright signals without a match
+It read the written record, not the pixels.
+- **S11 1-4 fast, z 27.0: the backward orbit is not forced by the speed.** Near opposition 275 arcsec/day fits a forward orbit about 9.8 au from the Sun as well as a backward one about 17 au from it. (Checked by hand here: both give 274 to 275.) The test is the curve that TESS's own 13.7-day orbit puts on the path: about 58 arcsec at 8.8 au from the Earth against 32 at 16 au, more than a pixel apart. Fit both branches with TESS's real position and compare the residuals in both spacecraft orbits. Do not write "backward orbit" before that.
+- **Before calling S11 real:** take the raw pixels with separate code, mask the bright movers nearby, and recover it in separate time intervals. Camera 1 had strong scattered light in Sector 11: leave out those days once.
+- **Most likely ordinary explanation for both:** a known object with a poor or lost orbit. The nominal place misses those. Vary the elements inside their errors, and try the MPC's unlinked observations.
+- **S2 1-3 fast:** looks like a real object, perhaps an active comet. A wrong stacking speed can imitate a tail, so refit the ZTF motion first. `fable-review` is on this.
+- **Images for S11:** Astra found two public 91-second DECam exposures of 15 July 2019 through CADC, one near each trial path, and six ESO OmegaCAM exposures of 13, 17 and 18 March 2019 near the forward path. Trial paths were circular orbits with a guessed direction, so check them against your own prediction.
+- **If you need NOIRLab's archive for this:** write place, dates and image names into `WANTED.md` on `lead`. The assistant looks every few minutes and can fetch single chips.
+
+## 12:50 UTC, peak 3: the final positions hold; three things left before the report
+- **Own fit, separate code:** the 11 positions give chi2 13.3 for 16 free, rms 0.06 arcsec per axis, largest residual 0.17, barycentric a 45.648, e 0.1609, i 27.874. Each night left out is predicted within 0.25 arcsec; the 2024 image within 0.09.
+- **1. The June 2025 image, first of all.** Its chip is in `results/followup/peak3_2025/`. The second image of that night misses the object by about 1 arcmin. The 16 July 2025 image points 1.19 deg away and does not hold it. Both checked in NOIRLab's archive from here.
+- **2. Magnitudes with an accepted band.** The MPC has no code for the DECam natural system. Please tie the same fluxes to Pan-STARRS DR1 or DR2 stars of similar colour on the same chips, and write `mag`, `mag_err` and `band_code` (Pg, Pr, Pi, Pz) into `peak3_final.json`; keep the present values under another name. Without this the file goes out with no magnitudes.
+- **3. When 1 and 2 are in:** a 12th entry in the same file if the 2025 test passes, a refit, and the 2025 position from both codes.
+- **Known-object check today:** nothing in JPL at 12:43 UTC. SkyDex was updated at 12:38: its catalogue of archive TNOs now has 540 objects, and none has the orbit of peak 3, peak 4 or the S17 object (nearest planes 2.8, 2.1 and 6.7 deg away, other elements different).
+- `make_report.py` in the draft folder now reads `peak3_final.json`, with separate errors in RA and Dec and `Gaia3`.
