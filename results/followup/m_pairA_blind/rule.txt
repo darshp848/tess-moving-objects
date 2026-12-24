@@ -1,0 +1,18 @@
+RULE, written 2026-12-24 18:16:29 UTC, before any place of any set was looked at or measured.
+(So far done: list of exposures, start of the download. No pixel at a set place seen.)
+
+The rule of m_s1bright_blind/rule.txt is kept: same tie, star shape, flux maps, fixed-light subtraction, masks,
+statistics A (point-like) and B (5 arcsec aperture), backgrounds (24 other sets -> 15 other sets, 4000 paths moved,
+4000 scrambled) and pass conditions a, b, c. A is the main statistic.
+WHAT DIFFERS
+ - 14 images, July 2014 to July 2023. At least 8 of 14 must be unmasked (was 6 of 10).
+ - Up to 6 other-night exposures per field (was 8), to save time. If fewer than 2 other nights exist in the band, other bands are added.
+ - The two 2023 exposures, their other nights and star catalogue come from DR11 (not in DR10).
+ - The free-peak background of the last test is now part of the rule: a set that passes must also beat the largest of
+   4000 trials in which every image takes its own best peak within 3 arcsec.
+ - Limit a: fewer than 1 in 1000 trials (0.05 / 16 sets / 2 statistics = 0.0016, kept at 0.001).
+CONTROL. One path of my own (seed 24), 8 arcsec or more from every set, with planted stars of S/N 6 per image in the raw
+ pixels and an error up to 1.5 arcsec per axis, must pass a and c. Extra: 30 paths at S/N 3 and 4, point-like.
+If time is short, images are dropped by seeing before the sets are measured, and that is said.
+CONTROL DONE 18:24:39 UTC: control path found (A 20.3). Limits fixed: A 5.63, B 5.79, free-peak 11.76. Sets measured after this line.
+SETS MEASURED 18:24:40 UTC
