@@ -32,10 +32,7 @@ s0001_1_2,fast,90,"**unmatched so far, V about 20.1; bright enough that others s
 s0001_1_2,slow,682,"**unmatched so far; a faint one-sided streak moves with it: comet or instrument, not decided.** One sector",open
 s0001_1_2,fast,682,"same source as in the slow range (682, 604)",open
 s0001_1_2,fast,683,"same source as in the slow range (682, 604)",open
-s0001_1_2,fast,848,"point-like, but most of the signal comes after BTJD 1345: weak",open
 s0001_1_2,slow,1691,"straylight edge, two parts only: drop",drop
-s0028_1_1,slow,526,"**unmatched so far, clean point source, both orbits.** One sector",open
-s0028_1_1,slow,527,"**unmatched so far, clean point source, both orbits.** One sector",open
 s0028_1_1,slow,47,"straylight around it, at the threshold. One sector",open
 s0028_1_1,fast,1127,"asteroid streaks in two parts",drop
 s0028_1_1,fast,1128,"asteroid streaks in two parts",drop
@@ -48,3 +45,6 @@ s0028_1_1,slow,1947,"**TESS TNO-4 (Han et al. 2026)**, probably GCT0112 of SkyDe
 s0001_1_2,slow,1611,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; second sector S28 1-2 (2039, 1543)",known
 s0001_1_2,slow,1612,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; second sector S28 1-2 (2039, 1543)",known
 s0028_1_2,slow,2039,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; found in the box written for S1 1-2 (1612, 1786)",known
+s0028_1_1,slow,526,"**unmatched, clean point source, but not seen in S1 1-1, where 99% of its bound orbits fall and about z 15 was expected.** One sector",open
+s0028_1_1,slow,527,"**unmatched, clean point source, but not seen in S1 1-1, where 99% of its bound orbits fall and about z 15 was expected.** One sector",open
+s0001_1_2,fast,848,"most of the signal after BTJD 1345; 81% of its orbits fall on S28 1-2, nothing there fits: weak",open
