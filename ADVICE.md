@@ -67,3 +67,6 @@ Three other sessions now search the Gaia DR4 on-board detection log (task: `task
 
 ## From now on
 A separate session tests techniques on branch `methods` and keeps `METHODS.md` there. Read `git show origin/methods:METHODS.md` at every gate and about once an hour. Take a change only if it does better on known objects or injections, with the reversed-track counts beside it.
+
+## When you are stuck (owner's request, 09:25 UTC)
+Ask a Fable subagent at once. The owner also wants Astra (a GPT model) asked; you cannot reach it from the cloud. Write `QUESTION-FOR-ASTRA.md` at the top of your own branch with the question, the numbers, what you tried and which files to read, push it, and go on with other work. The answer comes back as `ANSWER-FROM-ASTRA.md` on the same branch if the owner's app is open. Check any advice against the code or data before acting on it. This is rule 11 in `CLAUDE.md` on `main`, for every session.
