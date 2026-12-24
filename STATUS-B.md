@@ -1,6 +1,6 @@
 # STATUS, survey worker B (24 Dec 2026)
 
-Updated 12:01 UTC. Go-ahead read at 10:19. Known-object check passed, part B is running first to last.
+Updated 12:12 UTC. Go-ahead read at 10:19. Known-object check passed, part B is running first to last.
 
 **For the lead, 11:40 UTC: Sector 2 camera 1 CCD 3, x 1545.5, y 1356.0, vx 15.60, vy -0.77, delta 6.38, z 28.7.** Matches no known object so far, shows the parallax of TESS's orbit, and **a ZTF stack of the same weeks shows an extended source with the same motion, like a comet with a tail** (picture: `results/part-b/s0002_1_3_x1545_ztf.png`). Linked candidate, taken over by the lead. Details and open checks: `results/part-b/s0002_1_3_peak_x1545.md`.
 
@@ -81,6 +81,21 @@ Totals, forward:reversed. 6 to 18 px/day: 176:107 at 6.5, 40:12 at 7, 17:3 at 7.
 
 Totals, forward:reversed. 6 to 18 px/day: 208:120 at 6.5, 44:12 at 7, 18:3 at 7.5, 13:2 at 8. 1 to 6 px/day: 35:10 at 6.5, 20:1 at 7, 15:1 at 7.5, 13:1 at 8.
 
+### Results so far
+7 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
+
+| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
+|---|---|---|---|---|
+| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
+| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
+| s0008_1_3 | 31:18 / 7:1 / 1:0 | 26 29 32 35 38 | 6:1 / 4:0 / 3:0 | 14 19 27 33 34 |
+| s0009_1_3 | 40:19 / 10:2 / 5:1 | 28 30 34 37 40 | 10:0 / 5:0 / 3:0 | 17 23 30 36 41 |
+| s0017_1_3 | 32:13 / 4:0 / 1:0 | 20 23 26 29 31 | 5:2 / 4:0 / 2:0 | 8 11 16 21 26 |
+| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
+| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
+
+Totals, forward:reversed. 6 to 18 px/day: 239:138 at 6.5, 51:13 at 7, 19:3 at 7.5, 14:2 at 8. 1 to 6 px/day: 41:11 at 6.5, 24:1 at 7, 18:1 at 7.5, 16:1 at 8.
+
 ### Peaks at z 7.5 or more, after cuts
 | Field | Range | Direction | z | x | y | vx | vy | delta | V | RA, Dec mid-sector | Known-object check | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -103,6 +118,10 @@ Totals, forward:reversed. 6 to 18 px/day: 208:120 at 6.5, 44:12 at 7, 18:3 at 7.
 | s0003_1_4 | slow | fwd | 15.5 | 643.6 | 1891.7 | 3.54 | 0.09 | 36.4 | 21.9 | 12.7515 -12.7397 | MATCH (523617) 2007 PS45 V 21.6; WEAK 2022 QU62 V 23.3; WEAK 2025 VL39 V 23.6 |  |
 | s0003_1_4 | slow | fwd | 12.3 | 1598.9 | 788.8 | 3.81 | 0.25 | 35.6 | 21.9 | 5.2637 -8.9350 | MATCH (653589) 2014 QW441 V 21.1; WEAK 2000 QK226 V 23.6 |  |
 | s0003_1_4 | slow | fwd | 12.1 | 1759.5 | 1229.5 | 2.95 | -0.12 | 50.1 | 21.9 | 5.3026 -11.6031 | MATCH (523639) 2010 RE64 V 21.5; WEAK 2025 VH39 V 23.6; WEAK 2006 QV180 V 23.1 |  |
+| s0008_1_3 | fast | fwd | 23.3 | 816.6 | 1215.3 | 8.84 | 0.32 | 14.6 | 21.5 | 151.0779 -1.7385 | MATCH (523740) 2014 TV85 V 21.0 |  |
+| s0008_1_3 | slow | fwd | 56.5 | 1243.1 | 1501.2 | 3.31 | 0.20 | 41.1 | 20.6 | 148.2456 -2.4961 | MATCH (55565) Aya V 20.0; WEAK 2015 DD249 V 23.3; WEAK 2016 EE391 V 23.7 |  |
+| s0008_1_3 | slow | fwd | 14.3 | 869.5 | 1239.8 | 3.20 | 0.11 | 43.7 | 22.0 | 150.7502 -1.7718 | MATCH (523681) 2014 BV64 V 21.5; WEAK 2017 BO239 V 23.4; WEAK 2026 EO123 V 22.8 |  |
+| s0008_1_3 | slow | fwd | 8.8 | 285.2 | 227.4 | 3.63 | 0.18 | 47.0 | 22.3 | 155.5052 +2.4930 | MATCH (535027) 2014 WY509 V 22.3; WEAK 2015 DK249 V 23.8; WEAK 2016 EW397 V 23.1 |  |
 | s0009_1_3 | fast | fwd | 9.1 | 767.2 | 1800.8 | 11.11 | -2.44 | 16.4 | 21.1 | 173.7640 -14.8562 | nothing known | artefact: smeared, S/N comes from the last two days |
 | s0009_1_3 | fast | fwd | 8.4 | 1667.5 | 1818.4 | 9.14 | 2.18 | 15.0 | 22.8 | 168.7645 -12.9430 | nothing known |  |
 | s0009_1_3 | fast | fwd | 8.0 | 713.6 | 1812.1 | 13.02 | -2.87 | 15.8 | 21.0 | 174.0314 -15.0310 | nothing known | artefact: smeared, jumps late in the sector |
@@ -112,9 +131,9 @@ Totals, forward:reversed. 6 to 18 px/day: 208:120 at 6.5, 44:12 at 7, 18:3 at 7.
 | s0009_1_3 | slow | fwd | 14.3 | 1656.4 | 2025.4 | 3.53 | -0.22 | 37.6 | 22.2 | 168.3353 -14.0878 | MATCH (559181) 2015 BX518 V 21.7; WEAK 2016 FZ59 V 23.9; WEAK 2026 BS17 V 23.8 |  |
 | s0009_1_3 | slow | fwd | 11.9 | 568.2 | 557.1 | 4.26 | 0.06 | 47.2 | 22.2 | 177.3990 -8.6653 | MATCH (559178) 2015 BM518 V 21.9; WEAK 2016 FD59 V 23.1; WEAK 2026 DE93 V 23.8 |  |
 | s0009_1_3 | slow | fwd | 8.0 | 1576.6 | 946.4 | 5.52 | -0.01 | 23.4 | 22.5 | 171.2535 -8.4723 | MATCH 2015 BH518 V 22.2; WEAK 2016 AG402 V 23.6; WEAK 2026 EY177 V 22.9 |  |
-| s0017_1_3 | fast | fwd | 8.4 | 540.2 | 964.6 | -14.89 | -5.72 | 7.1 | 22.3 | 11.5481 +17.1916 | nothing known |  |
+| s0017_1_3 | fast | fwd | 8.4 | 540.2 | 964.6 | -14.89 | -5.72 | 7.1 | 22.3 | 11.5481 +17.1916 | nothing known | artefact: smeared, S/N comes from the last days |
 | s0017_1_3 | slow | fwd | 9.3 | 951.2 | 1199.8 | -4.62 | 0.03 | 31.6 | 22.1 | 13.1413 +19.3630 | MATCH (523652) 2011 LZ28 V 21.9 |  |
-| s0017_1_3 | slow | fwd | 8.6 | 955.9 | 1606.6 | -6.19 | -1.11 | 24.1 | 22.2 | 12.0667 +21.4858 | WEAK 2026 WM7 V 21.2 |  |
+| s0017_1_3 | slow | fwd | 8.6 | 955.9 | 1606.6 | -6.19 | -1.11 | 24.1 | 22.2 | 12.0667 +21.4858 | WEAK 2026 WM7 V 21.2 | clean point source, steady growth. Follow-up: results/followup/s0017_1_3_955_1606.md |
 | s0021_1_4 | fast | fwd | 27.0 | 153.2 | 1617.9 | -17.70 | -5.25 | 6.5 | 21.1 | 143.9421 +30.3477 | MATCH (750120) 2014 RE12 V 21.0 |  |
 | s0021_1_4 | fast | fwd | 8.6 | 62.0 | 840.5 | -14.40 | -3.64 | 9.4 | 21.8 | 141.6829 +26.2632 | NEAR C/2012 K8 (Lemmon) V 23.0 |  |
 | s0021_1_4 | slow | fwd | 10.4 | 22.2 | 1984.1 | -3.61 | 0.32 | 37.4 | 22.3 | 143.9436 +32.6334 | MATCH (530955) 2011 YN79 V 22.1 |  |
@@ -126,16 +145,22 @@ Totals, forward:reversed. 6 to 18 px/day: 208:120 at 6.5, 44:12 at 7, 18:3 at 7.
 | Field | Range | Object | V | px/day | r (au) | z found |
 |---|---|---|---|---|---|---|
 | s0023_1_3 | fast | C/2014 B1 (Schwartz) | 17.9 | 11.2 | 10.9 | 11.4 |
+| s0008_1_3 | fast | (371912) 2008 DG55 | 19.2 | 14.7 | 1.8 | no |
+| s0008_1_3 | fast | 2008 EO100 | 19.6 | 11.8 | 1.5 | no |
+| s0008_1_3 | slow | (55565) Aya | 20.0 | 3.3 | 45.4 | 56.5 |
 | s0003_1_4 | fast | C/2012 LP26 (Palomar) | 20.4 | 12.4 | 9.9 | 32.9 |
 | s0017_1_3 | fast | 2019 TL1 | 20.7 | 15.0 | 1.5 | no |
 | s0002_1_3 | fast | (606653) 2018 RR2 | 20.8 | 17.6 | 7.9 | 25.8 |
 | s0023_1_3 | fast | C/2022 JK5 (PANSTARRS) | 20.9 | 15.0 | 9.5 | no |
+| s0008_1_3 | fast | C/2006 S3 (LONEOS) | 20.9 | 13.0 | 16.6 | no |
 | s0021_1_4 | fast | (750120) 2014 RE12 | 21.0 | 18.3 | 7.2 | 27.0 |
+| s0008_1_3 | fast | (523740) 2014 TV85 | 21.1 | 8.8 | 14.8 | 23.3 |
 | s0003_1_4 | slow | (305543) 2008 QY40 | 21.1 | 3.8 | 36.9 | 23.3 |
 | s0003_1_4 | slow | (653589) 2014 QW441 | 21.1 | 3.8 | 39.7 | 12.3 |
 | s0023_1_3 | slow | (493480) 2014 YZ49 | 21.3 | 3.8 | 39.5 | 10.1 |
 | s0017_1_3 | fast | 2019 RK1 | 21.4 | 13.0 | 1.5 | no |
 | s0003_1_4 | slow | (523639) 2010 RE64 | 21.5 | 2.9 | 51.9 | 12.1 |
+| s0008_1_3 | slow | (523681) 2014 BV64 | 21.5 | 3.2 | 47.4 | 14.3 |
 | s0003_1_4 | slow | (523617) 2007 PS45 | 21.6 | 3.5 | 40.4 | 15.5 |
 | s0017_1_3 | slow | (19308) 1996 TO66 | 21.6 | 3.2 | 47.5 | 7.1 |
 | s0002_1_3 | slow | (686073) 2010 PT66 | 21.7 | 3.7 | 38.3 | 15.9 |
@@ -148,6 +173,7 @@ Totals, forward:reversed. 6 to 18 px/day: 208:120 at 6.5, 44:12 at 7, 18:3 at 7.
 | s0002_1_3 | fast | 2019 TG3 | 21.9 | 11.6 | 10.2 | 13.0 |
 | s0009_1_3 | slow | (559178) 2015 BM518 | 21.9 | 4.2 | 35.3 | 11.9 |
 | s0021_1_4 | slow | (469306) 1999 CD158 | 21.9 | 3.3 | 46.4 | 10.2 |
+| s0008_1_3 | slow | (531017) 2012 BA155 | 22.0 | 3.8 | 39.0 | no |
 | s0009_1_3 | fast | C/2022 F1 (ATLAS) | 22.0 | 16.3 | 10.2 | no |
 | s0002_1_3 | slow | 2025 NZ550 | 22.0 | 3.7 | 41.3 | no |
 | s0021_1_4 | slow | (530955) 2011 YN79 | 22.1 | 3.6 | 39.4 | 10.4 |
@@ -156,6 +182,8 @@ Totals, forward:reversed. 6 to 18 px/day: 208:120 at 6.5, 44:12 at 7, 18:3 at 7.
 | s0009_1_3 | slow | 2015 BH518 | 22.2 | 5.5 | 25.4 | 8.0 |
 | s0002_1_3 | fast | C/2021 S4 (Tsuchinshan) | 22.3 | 10.3 | 13.4 | no |
 | s0021_1_4 | fast | (353222) 2009 YD7 | 22.3 | 8.6 | 16.5 | 7.1 |
+| s0008_1_3 | fast | (523754) 2014 WX508 | 22.3 | 9.8 | 13.2 | 7.1 |
+| s0008_1_3 | slow | (535027) 2014 WY509 | 22.3 | 3.6 | 43.8 | 8.8 |
 | s0009_1_3 | slow | (564160) 2016 FR59 | 22.3 | 4.1 | 36.7 | no |
 | s0009_1_3 | slow | 2026 FY35 | 22.3 | 3.0 | 50.1 | no |
 | s0009_1_3 | slow | 2013 FH28 | 22.3 | 3.7 | 41.0 | no |
