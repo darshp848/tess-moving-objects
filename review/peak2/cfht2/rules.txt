@@ -36,3 +36,14 @@ F. Orbit: one orbit through all my positions plus the seven MPC unlinked positio
    assumed for those). Acceptable if chi-square probability > 0.001. Blended positions are fitted with their own (larger) errors;
    the fit is also run without them.
 G. Comparison with the other agent: disagreement = more than 2 combined sigma in either axis.
+
+Addendum 2026-12-24T16:39:38Z, still before any pixel (only FITS headers of one file were printed):
+- 2008-10-26 has three exposures inside 20 minutes, so rule B cannot be tested inside my list. Two exposures of other nights from the
+  list in predictions.json are fetched at the SAME sky place (14.0900 +41.8400) as reference images only: 1038243p (2008-10-24) and
+  1038922p (2008-11-02). They are used to (a) test absence and (b) give the sky places of fixed stars near the object. The object is
+  not measured in them.
+- Reference images for the other nights: 2009-09-20 <-> 2009-09-21 (each night is the other's reference); 2009-09-22 uses 2009-09-21
+  and its own other exposure 64 minutes away.
+- Fixed stars: a source with S/N >= 5 in a reference image within 5 arcsec of the object's place is a fixed star. If one lies within
+  3.5 arcsec of the object, object and star are fitted together and the position is marked "blended".
+- Centroid errors come from the fit covariance, scaled by sqrt(reduced chi-square) when that is above 1. No injections this time (time limit).
