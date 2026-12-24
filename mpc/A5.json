@@ -1,0 +1,806 @@
+{
+ "object": "A5",
+ "trkSub": "TMOA05",
+ "written_utc": "2026-12-24T21:34:47Z",
+ "status": "prepared only; nothing was sent to anyone; no astronomer has checked this",
+ "orbit": {
+  "elements": {
+   "a": 47.611943,
+   "e": 0.065968,
+   "i": 30.858719,
+   "q": 44.471059,
+   "node": 267.002237,
+   "peri": 263.983671,
+   "M": -46.744003,
+   "Tp_jd": 2474084.642033,
+   "r": 45.57725
+  },
+  "formal_errors": {
+   "a": 0.0014,
+   "e": 2.4e-05,
+   "i": 6.2e-05,
+   "q": 0.0009,
+   "node": 7.7e-05,
+   "peri": 0.017,
+   "M": 0.016,
+   "Tp_jd": 4.8,
+   "r": 0.0003
+  },
+  "epoch_jd_tdb": 2458503.629405514,
+  "scale": "heliocentric, J2000 ecliptic; positions alone, no TESS",
+  "rms_arcsec": 0.062,
+  "chi2": 16.6,
+  "dof": 22,
+  "arc": [
+   "2016-03-03",
+   "2023-01-28"
+  ],
+  "barycentric_icrf_state_au_aud": [
+   -18.332364895115294,
+   41.470084236273664,
+   4.698163231212805,
+   -0.0019272993089843066,
+   -0.0008146966669479685,
+   -0.0015546679653417402
+  ],
+  "H_no_phase_term": {
+   "g": 5.86,
+   "r": 5.48,
+   "z": 5.26
+  },
+  "nights_left_out": {
+   "160303": {
+    "offsets": [
+     [
+      -0.153,
+      0.107
+     ],
+     [
+      -0.13,
+      0.11
+     ]
+    ],
+    "orbit_error": [
+     0.205,
+     0.144
+    ]
+   },
+   "190222": {
+    "offsets": [
+     [
+      -0.027,
+      0.006
+     ],
+     [
+      0.038,
+      -0.066
+     ]
+    ],
+    "orbit_error": [
+     0.016,
+     0.015
+    ]
+   },
+   "191211": {
+    "offsets": [
+     [
+      0.005,
+      -0.076
+     ],
+     [
+      -0.064,
+      0.015
+     ]
+    ],
+    "orbit_error": [
+     0.071,
+     0.019
+    ]
+   },
+   "200131": {
+    "offsets": [
+     [
+      -0.232,
+      -0.076
+     ],
+     [
+      0.151,
+      0.062
+     ]
+    ],
+    "orbit_error": [
+     0.016,
+     0.012
+    ]
+   },
+   "200203": {
+    "offsets": [
+     [
+      -0.008,
+      -0.024
+     ],
+     [
+      0.016,
+      0.026
+     ]
+    ],
+    "orbit_error": [
+     0.018,
+     0.014
+    ]
+   },
+   "200317": {
+    "offsets": [
+     [
+      -0.005,
+      -0.004
+     ],
+     [
+      -0.025,
+      0.072
+     ]
+    ],
+    "orbit_error": [
+     0.029,
+     0.019
+    ]
+   },
+   "230123": {
+    "offsets": [
+     [
+      -0.022,
+      0.025
+     ]
+    ],
+    "orbit_error": [
+     0.047,
+     0.03
+    ]
+   },
+   "230128": {
+    "offsets": [
+     [
+      0.023,
+      -0.039
+     ]
+    ],
+    "orbit_error": [
+     0.043,
+     0.028
+    ]
+   }
+  }
+ },
+ "positions": [
+  {
+   "image": "c4d_160303_024959",
+   "stn": "W84",
+   "utc_mid": "2016-03-03T02:47:52.908Z",
+   "ra_deg": 110.0576366,
+   "dec_deg": 7.9088638,
+   "rms_ra": 0.035,
+   "rms_dec": 0.031,
+   "sn": 28.6,
+   "mag": null,
+   "mag_err": null,
+   "band": null,
+   "exptime_s": 150.0,
+   "program": "2016A-0189",
+   "expnum": 522442,
+   "n_gaia": 603,
+   "code2_dra": -0.002,
+   "code2_ddec": -0.007,
+   "res_ra": -0.011,
+   "res_dec": 0.001,
+   "filter": "VR",
+   "chip": "decam-522442-N2",
+   "width_ratio": 0.97,
+   "chi2": 1.2,
+   "edge_px": 490,
+   "centroid_err": [
+    0.028,
+    0.024
+   ],
+   "tie_err": [
+    0.0008,
+    0.0009
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.009,
+    0.011
+   ],
+   "mag_ps1_stars": null
+  },
+  {
+   "image": "c4d_160303_025255",
+   "stn": "W84",
+   "utc_mid": "2016-03-03T02:50:51.471Z",
+   "ra_deg": 110.0576207,
+   "dec_deg": 7.9088731,
+   "rms_ra": 0.036,
+   "rms_dec": 0.034,
+   "sn": 24.3,
+   "mag": null,
+   "mag_err": null,
+   "band": null,
+   "exptime_s": 150.0,
+   "program": "2016A-0189",
+   "expnum": 522443,
+   "n_gaia": 619,
+   "code2_dra": 0.0,
+   "code2_ddec": -0.008,
+   "res_ra": 0.012,
+   "res_dec": 0.004,
+   "filter": "VR",
+   "chip": "decam-522443-N2",
+   "width_ratio": 0.97,
+   "chi2": 1.31,
+   "edge_px": 262,
+   "centroid_err": [
+    0.03,
+    0.028
+   ],
+   "tie_err": [
+    0.0009,
+    0.0009
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.01,
+    0.011
+   ],
+   "mag_ps1_stars": null
+  },
+  {
+   "image": "c4d_190222_032247",
+   "stn": "W84",
+   "utc_mid": "2019-02-22T03:23:22.283Z",
+   "ra_deg": 113.1181298,
+   "dec_deg": 5.7167387,
+   "rms_ra": 0.05,
+   "rms_dec": 0.05,
+   "sn": 9.1,
+   "mag": 21.79,
+   "mag_err": 0.12,
+   "band": "z",
+   "exptime_s": 70.0,
+   "program": "2019A-0272",
+   "expnum": 826071,
+   "n_gaia": 645,
+   "code2_dra": -0.002,
+   "code2_ddec": -0.0,
+   "res_ra": -0.03,
+   "res_dec": 0.012,
+   "filter": "z",
+   "chip": "decam-826071-S16",
+   "width_ratio": 0.77,
+   "chi2": 1.04,
+   "edge_px": 721,
+   "centroid_err": [
+    0.045,
+    0.046
+   ],
+   "tie_err": [
+    0.0007,
+    0.0007
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.007,
+    0.009
+   ],
+   "mag_ps1_stars": 160
+  },
+  {
+   "image": "c4d_190222_033433",
+   "stn": "W84",
+   "utc_mid": "2019-02-22T03:35:08.005Z",
+   "ra_deg": 113.1180312,
+   "dec_deg": 5.7167559,
+   "rms_ra": 0.049,
+   "rms_dec": 0.044,
+   "sn": 10.1,
+   "mag": 21.83,
+   "mag_err": 0.1,
+   "band": "z",
+   "exptime_s": 70.0,
+   "program": "2019A-0272",
+   "expnum": 826078,
+   "n_gaia": 649,
+   "code2_dra": 0.012,
+   "code2_ddec": 0.009,
+   "res_ra": 0.036,
+   "res_dec": -0.06,
+   "filter": "z",
+   "chip": "decam-826078-N27",
+   "width_ratio": 0.92,
+   "chi2": 1.13,
+   "edge_px": 184,
+   "centroid_err": [
+    0.045,
+    0.04
+   ],
+   "tie_err": [
+    0.0009,
+    0.0009
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.009,
+    0.008
+   ],
+   "mag_ps1_stars": 132
+  },
+  {
+   "image": "c4d_191211_083330",
+   "stn": "W84",
+   "utc_mid": "2019-12-11T08:35:43.699Z",
+   "ra_deg": 115.4069783,
+   "dec_deg": 4.8741764,
+   "rms_ra": 0.055,
+   "rms_dec": 0.056,
+   "sn": 11.6,
+   "mag": 21.81,
+   "mag_err": 0.09,
+   "band": "z",
+   "exptime_s": 266.0,
+   "program": "2019B-0323",
+   "expnum": 916347,
+   "n_gaia": 419,
+   "code2_dra": -0.003,
+   "code2_ddec": -0.004,
+   "res_ra": 0.02,
+   "res_dec": -0.076,
+   "filter": "z",
+   "chip": "decam-916347-N14",
+   "width_ratio": 1.18,
+   "chi2": 1.0,
+   "edge_px": 433,
+   "centroid_err": [
+    0.051,
+    0.053
+   ],
+   "tie_err": [
+    0.001,
+    0.001
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.007,
+    0.008
+   ],
+   "mag_ps1_stars": 84
+  },
+  {
+   "image": "c4d_191211_083824",
+   "stn": "W84",
+   "utc_mid": "2019-12-11T08:40:03.770Z",
+   "ra_deg": 115.4069116,
+   "dec_deg": 4.874194,
+   "rms_ra": 0.06,
+   "rms_dec": 0.058,
+   "sn": 9.5,
+   "mag": 21.8,
+   "mag_err": 0.11,
+   "band": "z",
+   "exptime_s": 198.0,
+   "program": "2019B-0323",
+   "expnum": 916348,
+   "n_gaia": 493,
+   "code2_dra": -0.007,
+   "code2_ddec": 0.002,
+   "res_ra": -0.049,
+   "res_dec": 0.016,
+   "filter": "z",
+   "chip": "decam-916348-S19",
+   "width_ratio": 1.0,
+   "chi2": 1.01,
+   "edge_px": 109,
+   "centroid_err": [
+    0.057,
+    0.055
+   ],
+   "tie_err": [
+    0.001,
+    0.001
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.008,
+    0.009
+   ],
+   "mag_ps1_stars": 113
+  },
+  {
+   "image": "c4d_200131_040102",
+   "stn": "W84",
+   "utc_mid": "2020-01-31T04:01:17.869Z",
+   "ra_deg": 114.465232,
+   "dec_deg": 4.9013213,
+   "rms_ra": 0.118,
+   "rms_dec": 0.119,
+   "sn": 5.8,
+   "mag": 22.68,
+   "mag_err": 0.17,
+   "band": "g",
+   "exptime_s": 30.0,
+   "program": "2019B-0323",
+   "expnum": 928195,
+   "n_gaia": 448,
+   "code2_dra": 0.016,
+   "code2_ddec": 0.001,
+   "res_ra": -0.231,
+   "res_dec": -0.076,
+   "filter": "g",
+   "chip": "decam-928195-N23",
+   "width_ratio": 1.23,
+   "chi2": 0.93,
+   "edge_px": 909,
+   "centroid_err": [
+    0.116,
+    0.117
+   ],
+   "tie_err": [
+    0.0009,
+    0.0012
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.02,
+    0.024
+   ],
+   "mag_ps1_stars": 134
+  },
+  {
+   "image": "c4d_200131_040201",
+   "stn": "W84",
+   "utc_mid": "2020-01-31T04:02:18.510Z",
+   "ra_deg": 114.4653254,
+   "dec_deg": 4.9013621,
+   "rms_ra": 0.118,
+   "rms_dec": 0.121,
+   "sn": 6.5,
+   "mag": 22.51,
+   "mag_err": 0.15,
+   "band": "g",
+   "exptime_s": 35.0,
+   "program": "2019B-0323",
+   "expnum": 928196,
+   "n_gaia": 422,
+   "code2_dra": 0.017,
+   "code2_ddec": -0.0,
+   "res_ra": 0.152,
+   "res_dec": 0.062,
+   "filter": "g",
+   "chip": "decam-928196-S4",
+   "width_ratio": 2.6,
+   "chi2": 1.02,
+   "edge_px": 591,
+   "centroid_err": [
+    0.116,
+    0.119
+   ],
+   "tie_err": [
+    0.0021,
+    0.0019
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.023,
+    0.025
+   ],
+   "mag_ps1_stars": 135
+  },
+  {
+   "image": "c4d_200203_055720",
+   "stn": "W84",
+   "utc_mid": "2020-02-03T05:57:35.342Z",
+   "ra_deg": 114.4088869,
+   "dec_deg": 4.9119041,
+   "rms_ra": 0.057,
+   "rms_dec": 0.061,
+   "sn": 9.5,
+   "mag": 22.29,
+   "mag_err": 0.11,
+   "band": "g",
+   "exptime_s": 30.0,
+   "program": "2020A-0399",
+   "expnum": 929465,
+   "n_gaia": 496,
+   "code2_dra": 0.006,
+   "code2_ddec": -0.006,
+   "res_ra": -0.009,
+   "res_dec": -0.026,
+   "filter": "g",
+   "chip": "decam-929465-S21",
+   "width_ratio": 1.11,
+   "chi2": 0.92,
+   "edge_px": 213,
+   "centroid_err": [
+    0.054,
+    0.057
+   ],
+   "tie_err": [
+    0.0011,
+    0.0011
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.012,
+    0.015
+   ],
+   "mag_ps1_stars": 155
+  },
+  {
+   "image": "c4d_200203_055819",
+   "stn": "W84",
+   "utc_mid": "2020-02-03T05:58:34.661Z",
+   "ra_deg": 114.408881,
+   "dec_deg": 4.9119204,
+   "rms_ra": 0.034,
+   "rms_dec": 0.034,
+   "sn": 14.1,
+   "mag": 21.87,
+   "mag_err": 0.07,
+   "band": "r",
+   "exptime_s": 30.0,
+   "program": "2020A-0399",
+   "expnum": 929466,
+   "n_gaia": 582,
+   "code2_dra": 0.001,
+   "code2_ddec": 0.001,
+   "res_ra": 0.014,
+   "res_dec": 0.024,
+   "filter": "r",
+   "chip": "decam-929466-N23",
+   "width_ratio": 0.95,
+   "chi2": 0.9,
+   "edge_px": 959,
+   "centroid_err": [
+    0.027,
+    0.028
+   ],
+   "tie_err": [
+    0.0006,
+    0.0006
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.011,
+    0.012
+   ],
+   "mag_ps1_stars": 165
+  },
+  {
+   "image": "c4d_200317_031814",
+   "stn": "W84",
+   "utc_mid": "2020-03-17T03:18:53.671Z",
+   "ra_deg": 113.83997,
+   "dec_deg": 5.1123399,
+   "rms_ra": 0.032,
+   "rms_dec": 0.033,
+   "sn": 18.8,
+   "mag": 22.09,
+   "mag_err": 0.06,
+   "band": "r",
+   "exptime_s": 79.0,
+   "program": "2020A-0399",
+   "expnum": 943708,
+   "n_gaia": 612,
+   "code2_dra": 0.006,
+   "code2_ddec": -0.004,
+   "res_ra": 0.009,
+   "res_dec": -0.017,
+   "filter": "r",
+   "chip": "decam-943708-N24",
+   "width_ratio": 1.04,
+   "chi2": 0.88,
+   "edge_px": 784,
+   "centroid_err": [
+    0.025,
+    0.026
+   ],
+   "tie_err": [
+    0.0006,
+    0.0006
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.01,
+    0.007
+   ],
+   "mag_ps1_stars": 166
+  },
+  {
+   "image": "c4d_200317_032001",
+   "stn": "W84",
+   "utc_mid": "2020-03-17T03:20:35.529Z",
+   "ra_deg": 113.8399559,
+   "dec_deg": 5.1123671,
+   "rms_ra": 0.035,
+   "rms_dec": 0.035,
+   "sn": 18.2,
+   "mag": 22.09,
+   "mag_err": 0.06,
+   "band": "r",
+   "exptime_s": 69.0,
+   "program": "2020A-0399",
+   "expnum": 943709,
+   "n_gaia": 620,
+   "code2_dra": 0.006,
+   "code2_ddec": -0.006,
+   "res_ra": -0.011,
+   "res_dec": 0.059,
+   "filter": "r",
+   "chip": "decam-943709-S8",
+   "width_ratio": 0.92,
+   "chi2": 0.91,
+   "edge_px": 34,
+   "centroid_err": [
+    0.029,
+    0.028
+   ],
+   "tie_err": [
+    0.001,
+    0.001
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.012,
+    0.01
+   ],
+   "mag_ps1_stars": 165
+  },
+  {
+   "image": "c4d_230123_064701",
+   "stn": "W84",
+   "utc_mid": "2023-01-23T06:47:46.498Z",
+   "ra_deg": 117.5560771,
+   "dec_deg": 2.6802549,
+   "rms_ra": 0.039,
+   "rms_dec": 0.039,
+   "sn": 17.1,
+   "mag": 22.4,
+   "mag_err": 0.06,
+   "band": "g",
+   "exptime_s": 90.0,
+   "program": "2019A-0305",
+   "expnum": 1166496,
+   "n_gaia": 475,
+   "code2_dra": 0.016,
+   "code2_ddec": -0.017,
+   "res_ra": -0.009,
+   "res_dec": 0.013,
+   "filter": "g",
+   "chip": "decam-1166496-N3",
+   "width_ratio": 0.99,
+   "chi2": 0.99,
+   "edge_px": 324,
+   "centroid_err": [
+    0.034,
+    0.034
+   ],
+   "tie_err": [
+    0.0011,
+    0.0014
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.013,
+    0.016
+   ],
+   "mag_ps1_stars": 129
+  },
+  {
+   "image": "c4d_230128_062242",
+   "stn": "W84",
+   "utc_mid": "2023-01-28T06:23:27.133Z",
+   "ra_deg": 117.4606007,
+   "dec_deg": 2.6952236,
+   "rms_ra": 0.042,
+   "rms_dec": 0.044,
+   "sn": 14.6,
+   "mag": 22.32,
+   "mag_err": 0.07,
+   "band": "g",
+   "exptime_s": 90.0,
+   "program": "2019A-0305",
+   "expnum": 1167887,
+   "n_gaia": 445,
+   "code2_dra": -0.0,
+   "code2_ddec": -0.005,
+   "res_ra": 0.011,
+   "res_dec": -0.025,
+   "filter": "g",
+   "chip": "decam-1167887-N11",
+   "width_ratio": 0.98,
+   "chi2": 0.93,
+   "edge_px": 61,
+   "centroid_err": [
+    0.037,
+    0.039
+   ],
+   "tie_err": [
+    0.0012,
+    0.0012
+   ],
+   "floor": 0.02,
+   "gaia_scatter": [
+    0.012,
+    0.013
+   ],
+   "mag_ps1_stars": 141
+  }
+ ],
+ "excluded": [
+  {
+   "image": "c4d_191113_083749",
+   "reason": "R5: the source is 11 px from the chip edge, inside the band of flagged edge pixels. A source is visible, not measurable."
+  },
+  {
+   "image": "c4d_150308_025451",
+   "reason": "R3: only one other night (2016-03-03, raw VR image) could be opened at this sky place; it is empty there (S/N 1.3 where a fixed source would give 15). The rule asks for two nights. All other rules pass.",
+   "measured": {
+    "utc_mid": "2015-03-08T02:52:48.660",
+    "ra_deg": 109.0335502,
+    "dec_deg": 8.6329118,
+    "rms_ra": 0.042,
+    "rms_dec": 0.042,
+    "sn": 17.1,
+    "expnum": 419326,
+    "program": "2015A-0371",
+    "offset_from_orbit": [
+     0.029,
+     0.039
+    ],
+    "orbit_error": [
+     0.032,
+     0.028
+    ],
+    "code2": [
+     0.012,
+     -0.009
+    ]
+   }
+  },
+  {
+   "image": "c4d_150308_025752",
+   "reason": "R3: only one other night (2016-03-03, raw VR image) could be opened at this sky place; it is empty there (S/N 1.3 where a fixed source would give 15). The rule asks for two nights. All other rules pass.",
+   "measured": {
+    "utc_mid": "2015-03-08T02:55:47.353",
+    "ra_deg": 109.0335348,
+    "dec_deg": 8.63291,
+    "rms_ra": 0.046,
+    "rms_dec": 0.047,
+    "sn": 16.0,
+    "expnum": 419327,
+    "program": "2015A-0371",
+    "offset_from_orbit": [
+     0.041,
+     0.004
+    ],
+    "orbit_error": [
+     0.032,
+     0.028
+    ],
+    "code2": [
+     0.008,
+     -0.012
+    ]
+   }
+  },
+  {
+   "image": "ZTF, seasons 2018 to 2025",
+   "reason": "sums of many images; no single image reaches S/N 5"
+  },
+  {
+   "image": "Mt Lemmon (G96, I52), 45 nights 2020 to 2026",
+   "reason": "sums of about four images a night; single images not reported"
+  },
+  {
+   "image": "TESS sectors 7, 34, 61",
+   "reason": "sums over weeks; compared with the orbit, not reported"
+  }
+ ]
+}

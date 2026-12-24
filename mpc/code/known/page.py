@@ -5,7 +5,7 @@ LIKE={'A5':'None.','A11':'Three, and none is it: (181868) 1999 CG119 (a 49.8, pe
 for k in ('A5','A11','A24'):
     ld=lambda m:json.load(open(S+f'known/{m}_{k}.json')) if os.path.exists(S+f'known/{m}_{k}.json') else []
     J,Y=ld('jpl'),ld('sky'); L=[f'# {k}: is it a known object?','',f'Checked on 24 December 2026, {now} UTC, by session mpc-2. Path: orbit of the earlier sessions (`mpc/code/known/path.py`), Sun and planets, light time. An empty search does not show that nobody else has it.','']
-    FA=ld('far'); n=sum(isinstance(r.get('far'),list) or r.get('far')=='0' for r in FA); L+=[f'**Result: no match.** JPL answered for {n} of {len(FA)} nights.','',
+    FA=ld('far'); n=sum(isinstance(r.get('far'),list) or r.get('far')=='0' for r in FA); L+=[f'**Result: no match.** JPL answered for {n} of {len({r['night'] for r in FA+Y})} nights.','',
     '| List | How | Result |','|---|---|---|',
     f'| MPC orbit file (1,603,986 orbits) and daily update (31,128), both read today, newest observation 24 December 2026 | like elements: a within 12%, e 0.12, i 1.5 degrees, node 5 degrees | {LIKE[k]} |',
     f"| The same, 10,254 orbits beyond 6 au | place by two-body motion on six dates, 2015 to 2026 | nearest on any date: {min(O[k]['nearest'],key=lambda q:q[1])[1]} degrees ({min(O[k]['nearest'],key=lambda q:q[1])[2]}), another orbit |",
