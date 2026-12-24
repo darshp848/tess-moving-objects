@@ -19,6 +19,7 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 | The object called signal 3, peak 3 or A1 | branch `lead`, `results/followup/peak3_final.md`; test on known asteroids: branch `asteroid-control`, `results/checks/asteroid_control.md` |
 | Rules written before looking, and every later change | branch `lead`, `PROTOCOL.md` and `FOLLOWUP.md` |
 | What was wrong and was corrected | branch `checker`, `CORRECTIONS.md`; word list in `GLOSSARY.md` |
+| Checks that are repeated all the time, and who does them | `CHECKS.md`; branches `checks` and `checker` |
 | Second readings by other AI sessions | branch `fable-review`, `REVIEW-FABLE.md` |
 | Objects that others already knew | branch `known-desk`, `KNOWN-DIFF.md` |
 | Links between satellite sectors | branch `linker`, `LINKS.md` |
