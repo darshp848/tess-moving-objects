@@ -4,7 +4,7 @@ REFS=['c4d_150204_080728_ooi_-N3','c4d_150204_081026_ooi_-N3','c4d_210411_064943
 FW=1.48; SG=FW/2.355
 def refs():
     out=[]
-    for r in REFS: out.append(Im(r,crop=None))
+    for r in REFS: m=Im(r,crop=None); m.sn=m.sn.astype(np.float32); m.d=m.a=m.bad=m.sd=None; out.append(m)
     return out
 def cat(F,S,R,why=None):
     ok=np.isfinite(F); w=np.where(ok,1/S**2,0); ws=w.sum(0); T=np.where(ok,F*w,0).sum(0)/np.maximum(ws,1e-12); E=1/np.sqrt(np.maximum(ws,1e-12)); n=ok.sum(0); sn=np.where(n>=3,T/E,-9.)
@@ -31,10 +31,10 @@ def cat(F,S,R,why=None):
     return g,out
 def chi(e,n): return iC[0,0]*(e-mu[0])**2+2*iC[0,1]*(e-mu[0])*(n-mu[1])+iC[1,1]*(n-mu[1])**2
 if __name__=='__main__':
-    Z=np.load(D+'vst_maps.npz'); F,S=Z['F'],Z['S']; R=refs(); m_=sys.argv[1]
+    Z=np.load(D+'vst_maps.npz'); m_=sys.argv[1]; F,S=(None,None) if m_=='inject' else (Z['F'],Z['S']); R=refs()
     if m_=='inject':
         rng=np.random.default_rng(8)
-        for mg in (22.0,22.3,22.6):
+        for mg in ((22.0,22.3,22.6) if len(sys.argv)<4 else [float(sys.argv[3])]):
             j=rng.choice(EN[0].shape[1],200,replace=False); d=chi(*EN[0][:,j]); j=j[d<9.21][:150]; e,n=EN[0][:,j]; keep=[0]
             for q in range(1,len(j)):
                 if np.hypot(e[q]-e[keep],n[q]-n[keep]).min()>9: keep.append(q)
