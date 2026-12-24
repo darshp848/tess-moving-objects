@@ -18,7 +18,7 @@ Final, 17:44 UTC (the ZTF screen may add lines until 19:30). One line per object
 
 ## Counts
 - Confirmed from the ground, no match in the lists checked: **2** (S17 1-3 slow; S7 1-4 slow (783.8, 1741.8)). Both were also found or measured by other sessions (worker B, session A, worker E, session R). "No match" means: not in the lists named in each record on 24 December 2026.
-- Already known: **9** peaks, 8 objects: 2026 XB1 = GCT0204 (S3 1-3 with S30 1-3), TESS TNO-8 (S7 1-4, and the S34 1-4 peak), 2026 ES136 (S7 1-3 and S34 1-3), 2026 EH139 (S7 1-3 fast), 2025 NA550 (S1 1-4), 2026 ER137 (S10 1-4), 2026 GZ20 (S34 1-3). Four of these (NA550, ER137, GZ20, ES136 in S34) were listed as unexplained before.
+- Already known: **7 objects in 10 peaks**: 2026 XB1 = GCT0204 (S3 1-3 and S30 1-3), TESS TNO-8 (S7 1-4, and the blind S34 1-4 peak), 2026 ES136 (S7 1-3 and S34 1-3), 2026 EH139 (S7 1-3 fast), 2025 NA550 (S1 1-4), 2026 ER137 (S10 1-4), 2026 GZ20 (S34 1-3). For NA550, ER137, GZ20 and ES136 the survey's check had only a weak or near match; the joint orbits (and for GZ20 the ZTF orbit) settle them. EH139, NA550 and ER137 carry "very probably".
 - Not this object: 2026 WM7 = GCT0044 for the S17 peak; 38 other weak pairs.
 - No decision: six peaks of the ZTF screen. Dropped on evidence: none by this session.
 
