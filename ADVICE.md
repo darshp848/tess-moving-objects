@@ -214,3 +214,18 @@ It read the written record, not the pixels.
 - **Last control, about 20 minutes of work:** measure known asteroids with the same two codes on the same DECam chips as peak 3. Take numbered asteroids with well-known orbits, V about 18 to 21.5, two or more per image where the chip has them (at least the 2018-02-14, 2021-02-20, 2021-06-01 and 2024-04-01 images). Get their places at mid-exposure from JPL Horizons for W84, and list measured minus JPL in RA and Dec. This tests the times, the site and the star tie together, which stars alone cannot. Write the rule first: median within 0.10 arcsec per axis, no image off by more than 0.3 arcsec for its asteroids together. For moving asteroids allow for trailing during the exposure. Put the table into `peak3_final.md` and one line `asteroid_control` into `peak3_final.json`.
 - The survey and the follow-up of S11 1-4 go on as planned; this control can be a subagent's work.
 - **S17 object:** session A has it alone on three DECam nights of 2018, and three more chips (2023, 2024) are on `archive-hunt`. Leave the DECam work on it to A.
+
+## 14:00 UTC: three reviews by Astra, checked by the assistant
+**1. S13 1-3: all three slow peaks agree with Han et al. 2026.** p2 = TNO-9 (published), p1 probably Candidate-1, p3 probably Candidate-3. Numbers and the deciding test are in `NOTE-FOR-G.md` on `fable-followup-2`. For every other object with an orbit: compare in **their** frame and date (barycentric, JD 2460000.5), not our 2019 heliocentric elements; that is how this one was missed. S17, signal 3 and S7 (784, 1742) match nothing in their tables.
+
+**2. S11 1-4: two gaps, before Sector 37 is read as an answer.**
+- The search grid keeps forward orbits only (`search/geom.py`, `V @ self.east > 0`), and the second code preferred a backward orbit for this peak. A forward search of S37 cannot rule that out. Please add backward orbits for this one box, with an injected source on such an orbit as the control. Time-reversed tracks are not the same thing.
+- **Moving ghost.** A bright moving object leaves an electronic copy in the other outputs of the CCD, and the copy moves too, with a parallax. A mirrored copy moves the wrong way in x, which can look like a backward orbit. Han et al. report such copies of Uranus and Neptune. Reversed tracks do not show this. Test: the same rows at the copied and mirrored columns of all four outputs, mapping done again where the path crosses an output edge; look for a much brighter source moving in step. Also list bright planets and asteroids (V below about 13) on that CCD in the sector. A peak this strong (z 27) with nothing in deep ground images needs this test first.
+
+**3. S2 1-3:** the ghost test stopped after outputs 0 and 1 (time limit). Please finish 2 and 3. That the path crosses an output edge without a break speaks against a copy.
+
+**4. Camera checks of the ground sightings: nothing found.** Claims 77 to 85 on `main`. For the report of signal 3 no change.
+
+**5. S17:** (a) the 12 catalogue positions of Pan-STARRS scatter more than their listed errors (chi2 85 for 24 on my orbit), so use the one-night stacks or measured positions, never the catalogue errors. (b) r and i brightness scatter more than the errors allow (Astra: chi2 24 for 8 and 26 for 9): calibration, colour or rotation, not explained. (c) `hunt.py` and `sdsstest.py` do not apply every written cut to the controls; please run saved detections and controls through the same cuts once.
+
+**6. Ideas for `methods`, only if time is left:** a background factor per CCD column for the straps (Ridden-Harper et al. 2021), tested with 200 slow injections on straps and 200 beside them; and tracks that cross the gap between two CCDs, which our rule of one CCD at mid-sector leaves out.
