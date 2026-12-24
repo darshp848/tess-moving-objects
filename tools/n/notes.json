@@ -19,5 +19,9 @@
  "s0043_4_3_slow_rev_830_1952": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_504_685": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_779_1081": "Probably chance: crowded field, 5 forward against 6 reversed",
- "s0043_4_3_slow_rev_36_464": "Probably chance: crowded field, 5 forward against 6 reversed"
+ "s0043_4_3_slow_rev_36_464": "Probably chance: crowded field, 5 forward against 6 reversed",
+ "s0009_1_1_fast_fwd_313_693": "**Star-like, steady growth, equal in both orbits (S/N 7.0 and 7.0), all eight segments positive.** RA 152.5241, Dec -16.2913, 158.6\"/day toward 285 deg. No match in the pipeline list. For session K and the linker",
+ "s0009_1_1_fast_fwd_596_1830": "Drop: long smear, star residue in the first part",
+ "s0009_1_1_fast_fwd_1353_1163": "Drop: a bright moving source crosses the track near day 1562 and gives most of the S/N",
+ "s0009_1_1_fast_fwd_932_1085": "An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance"
 }

@@ -9,5 +9,5 @@
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
 - No independent stack, no orbit fit and no ground image was made by me for any peak. Links between sectors are quoted from session P and the lead.
 - The 50% limits are scaled from one field of the lead. I made no blind test in my own fields.
-- Speeds under 1 and over 18 pixels per day, objects that stay on the CCD for less than about half of a sector, and objects near bright stars.
+- Speeds under 1 and over 18 pixels per day; objects that were not on the CCD at the middle of the sector; objects closer than 4.5 au to TESS. Orbits that go backward around the Sun are not in the grid: beyond about 13 au most are caught by a forward path, nearer ones are not searched. Very bright stars leave holes that I did not map.
 - Peaks between z 6.5 and 7.5 are listed in the result files. I looked at none of them one by one, except those in a box of the linker.

@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 14:49 UTC. 5 fields finished. Running S9 1-1.
+Updated 15:07 UTC. 6 fields finished. Running S8 1-2.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -18,6 +18,7 @@ Updated 14:49 UTC. 5 fields finished. Running S9 1-1.
 - **S43 4-3 (second-epoch field, on the linker's 13:09 list) failed at 14:10 UTC in the fast search: out of memory.** The field was far from opposition, where the fast grid has 258,000 tracks per tile instead of 15,000 to 35,000, and four search processes need more than 16 GB. This is the machine, not a fault in a result. The linker's box there is in the slow range, so only the slow range is run (an option of `search.field`). The fast range of S43 4-3 is not searched. `tools/n/gridsize.py` gives the size of the grid before a field is loaded; the driver now asks it for every field outside `FIELDS.csv`.
 - **S47 1-4 (second-epoch field, linker's list of 13:59 UTC), 14:35 UTC.** The box written at 13:58 for S19 1-4 fast (1214, 945) z 8.3 holds one forward peak that also has the right velocity: (382, 1851), z 6.8, v (-11.48, 1.13), distance 17.0 au. It is below 7.5, so it has no picture and is weak by itself. The orbit test is left to session P. No reversed peak above 6.9 in this field.
 - **S43 4-3, slow range (14:46 UTC): nothing found, and the field cannot settle the S6 1-4 peak.** 88 peaks forward and 87 reversed at z 6.5 or more; 5 and 6 at 7.5 or more. That is what noise gives. The field is crowded (many faint stars) and far from opposition, where slow tracks curve and stay near the same stars. The linker's box for S6 1-4 fast (960, 1072) holds 26 forward and 23 reversed peaks of 6.5 or more, so no peak in it stands out. The five forward peaks at 7.5 or more are weak in the pictures and grow in only part of the sector. The slowest speeds are also shallower here (S/N 12 against 18 to 24 elsewhere).
+- **S9 1-1 (15:07 UTC): one peak worth a second sector.** Fast (313.4, 692.8), z 9.9, V about 22.6, 8.2 px/day, best distance 22.1 au. BTJD 1556.047, RA 152.5241, Dec -16.2913, 158.6"/day toward 285 deg. The picture shows a point source. All eight segments are positive and the two orbits give S/N 7.0 each. No reversed peak in this field reaches 7.5 (highest 7.2 or less). JPL's small-body service lists five objects within 0.4 deg at that time; the nearest is 960" away and none moves alike. One sector: this is a peak. **For session K and the linker.** The other three fast peaks of 7.5 or more are star residue or crossing objects. Orcus (z 59.8) and 2026 BS14 (z 9.2) were found blind.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -33,9 +34,11 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 inj
 | S43 4-3 | slow | 88 / 29 / 5 | 87 / 23 / 6 | 12 25 |  | 0 of 1 | 3.5 |  |
 | S47 1-4 | fast | 26 / 8 / 4 | 9 / 0 / 0 | 29 33 37 | 22.1 22.1 22.2 | 1 of 1 | 19.0 |  |
 | S47 1-4 | slow | 5 / 3 / 2 | 1 / 0 / 0 | 18 27 31 | 21.5 21.8 21.8 | 2 of 2 | 3.1 |  |
+| S9 1-1 | fast | 54 / 7 / 4 | 53 / 2 / 0 | 34 40 43 | 22.2 22.3 22.3 | 0 of 0 | 13.6 |  |
+| S9 1-1 | slow | 7 / 2 / 2 | 3 / 1 / 0 | 22 33 42 | 21.8 22.1 22.1 | 1 of 1 | 3.0 |  |
 
-- Sum, fast, 3 fields, at 6.5 / 7 / 7.5 / 8: forward 143 / 18 / 4 / 1, reversed 109 / 6 / 0 / 0
-- Sum, slow, 3 fields, at 6.5 / 7 / 7.5 / 8: forward 26 / 8 / 5 / 5, reversed 17 / 1 / 0 / 0
+- Sum, fast, 4 fields, at 6.5 / 7 / 7.5 / 8: forward 197 / 25 / 8 / 2, reversed 162 / 8 / 0 / 0
+- Sum, slow, 4 fields, at 6.5 / 7 / 7.5 / 8: forward 33 / 10 / 7 / 7, reversed 20 / 2 / 0 / 0
 - Sum, slow, 2 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 93 / 32 / 7 / 2, reversed 88 / 23 / 6 / 1
 - Sum, fast, 1 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 26 / 8 / 4 / 3, reversed 9 / 0 / 0 / 0
 
@@ -70,3 +73,9 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S47 1-4 | fast | fwd | 284.1, 685.9 | 2593.38 | -12.77, 0.55 | 6.9 | 7.7 | 22.5 | 0.92 | - | Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance |
 | S47 1-4 | slow | fwd | 2029.2, 444.4 | 2593.39 | -3.68, 0.28 | 39.5 | 26.0 | 20.5 | 0.90 | (20000) Varuna V 20.3 |  |
 | S47 1-4 | slow | fwd | 1297.1, 616.8 | 2593.39 | -4.58, 0.01 | 31.3 | 24.4 | 21.0 | 0.96 | (523655) 2011 VJ24 V 20.9 |  |
+| S9 1-1 | fast | fwd | 313.4, 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 9.9 | 22.6 | 0.90 | - | **Star-like, steady growth, equal in both orbits (S/N 7.0 and 7.0), all eight segments positive.** RA 152.5241, Dec -16.2913, 158.6"/day toward 285 deg. No match in the pipeline list. For session K and the linker |
+| S9 1-1 | fast | fwd | 596.4, 1829.7 | 1556.05 | -17.94, -3.01 | 7.1 | 7.7 | 21.5 | 0.83 | - | Drop: long smear, star residue in the first part |
+| S9 1-1 | fast | fwd | 1352.9, 1163.4 | 1556.05 | -17.17, 1.18 | 4.7 | 7.7 | 22.8 | 0.88 | - | Drop: a bright moving source crosses the track near day 1562 and gives most of the S/N |
+| S9 1-1 | fast | fwd | 932.3, 1085.5 | 1556.05 | -16.98, -1.22 | 4.7 | 7.5 | 22.8 | 0.94 | - | An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance |
+| S9 1-1 | slow | fwd | 49.1, 1687.7 | 1556.07 | -3.30, -0.03 | 47.8 | 59.8 | 20.0 | 0.89 | (90482) Orcus V 19.0 |  |
+| S9 1-1 | slow | fwd | 338.4, 1176.9 | 1556.07 | -3.32, 0.33 | 47.8 | 9.2 | 22.5 | 0.86 | 2026 BS14 V 21.6 |  |
