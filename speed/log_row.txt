@@ -1,0 +1,137 @@
+START 22 1 4 1798136221
+1798136366 loaded s0022_1_4 626 bins 144s
+1798136367 known asteroids masked: 601
+1798136391 clean fast row 0 24s
+1798136392 clean fast row 128 25s
+1798136392 clean fast row 256 25s
+1798136392 clean fast row 384 25s
+1798136416 clean fast row 512 49s
+1798136416 clean fast row 640 49s
+1798136417 clean fast row 768 50s
+1798136418 clean fast row 896 51s
+1798136443 clean fast row 1024 76s
+1798136443 clean fast row 1152 77s
+1798136444 clean fast row 1280 77s
+1798136445 clean fast row 1408 78s
+1798136469 clean fast row 1536 102s
+1798136469 clean fast row 1664 103s
+1798136471 clean fast row 1792 104s
+1798136471 clean fast row 1920 104s
+1798136596 FIELD s0022_1_4 fwd {'6.5': 28, '6.75': 7, '7': 4, '7.25': 1, '7.5': 1, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 20, '6.75': 4, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [24.33, 27.38, 30.93, 33.68, 36.13] time {'load': 144, 'known': 0, 'clean': 104, 'search': 100, 'depth': 20, 'report': 5}
+1798136596   PEAK z 16.0 x 577.6 y 86.3 v -7.43 -0.64 V 21.6 shape 0.81 [{'name': '(559176) 2015 BE518', 'V': 21.05, 'sep': 0.1}]
+1798136596   KNOWN {'name': '(559176) 2015 BE518', 'V': 21.05, 'rate': 7.45, 'r': 18.326, 'x': 578.1, 'y': 86.2, 'on_chip': [1899.31, 1926.56], 'z': 15.968909811794463}
+1798136596   KNOWN {'name': '(548141) 2010 CD270', 'V': 22.08, 'rate': 5.75, 'r': 25.202, 'x': 1676.5, 'y': 1786.3, 'on_chip': [1899.31, 1926.56], 'z': None}
+1798136596   KNOWN {'name': '2012 DS85', 'V': 22.25, 'rate': 7.44, 'r': 18.817, 'x': 345.7, 'y': 892.4, 'on_chip': [1899.31, 1926.56], 'z': None}
+1798136596 known asteroids masked: 601
+1798136604 clean slow row 0 7s
+1798136604 clean slow row 128 7s
+1798136604 clean slow row 256 7s
+1798136604 clean slow row 384 7s
+1798136608 clean slow row 512 12s
+1798136608 clean slow row 640 12s
+1798136610 clean slow row 768 14s
+1798136610 clean slow row 896 14s
+1798136613 clean slow row 1024 16s
+1798136613 clean slow row 1152 17s
+1798136614 clean slow row 1280 18s
+1798136615 clean slow row 1408 18s
+1798136617 clean slow row 1536 21s
+1798136618 clean slow row 1664 22s
+1798136619 clean slow row 1792 23s
+1798136619 clean slow row 1920 23s
+1798136646 FIELD s0022_1_4 fwd {'6.5': 4, '6.75': 3, '7': 3, '7.25': 2, '7.5': 2, '7.75': 2, '8': 2, '9': 2} rev {'6.5': 0, '6.75': 0, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [10.46, 15.67, 24.34, 27.11, 33.47] time {'load': 0, 'known': 0, 'clean': 23, 'search': 14, 'depth': 11, 'report': 2}
+1798136646   PEAK z 13.9 x 1275.9 y 1744.7 v -3.47 -0.02 V 21.9 shape 0.91 [{'name': '(523780) 2015 AN281', 'V': 21.52, 'sep': 0.1}]
+1798136646   PEAK z 9.1 x 1323.6 y 1250.1 v -5.55 -0.52 V 22.2 shape 0.98 [{'name': '(685903) 2010 DF106', 'V': 22.2, 'sep': 0.0}]
+1798136646   KNOWN {'name': '(523780) 2015 AN281', 'V': 21.52, 'rate': 3.46, 'r': 43.118, 'x': 1276.2, 'y': 1744.4, 'on_chip': [1899.31, 1926.56], 'z': 13.858648421690424}
+1798136646   KNOWN {'name': '(548141) 2010 CD270', 'V': 22.08, 'rate': 5.75, 'r': 25.202, 'x': 1676.5, 'y': 1786.3, 'on_chip': [1899.31, 1926.56], 'z': np.float32(6.298343)}
+1798136646   KNOWN {'name': '(685903) 2010 DF106', 'V': 22.2, 'rate': 5.56, 'r': 26.108, 'x': 1323.8, 'y': 1249.6, 'on_chip': [1899.31, 1926.56], 'z': 9.135989471384512}
+1798136646   KNOWN {'name': '(487581) 2015 BE519', 'V': 22.34, 'rate': 3.27, 'r': 47.288, 'x': 548.0, 'y': 133.2, 'on_chip': [1899.31, 1926.56], 'z': None}
+END 22 1 4 1798136650
+START 19 1 2 1798136650
+1798136651 known asteroids masked: 148
+1798136671 clean fast row 0 20s
+1798136671 clean fast row 128 20s
+1798136671 clean fast row 256 20s
+1798136671 clean fast row 384 20s
+1798136687 clean fast row 512 36s
+1798136689 clean fast row 640 38s
+1798136689 clean fast row 768 38s
+1798136689 clean fast row 896 38s
+1798136705 clean fast row 1024 54s
+1798136707 clean fast row 1152 56s
+1798136708 clean fast row 1280 57s
+1798136709 clean fast row 1408 58s
+1798136725 clean fast row 1536 74s
+1798136727 clean fast row 1664 76s
+1798136728 clean fast row 1792 77s
+1798136729 clean fast row 1920 78s
+1798136878 FIELD s0019_1_2 fwd {'6.5': 55, '6.75': 19, '7': 6, '7.25': 3, '7.5': 3, '7.75': 3, '8': 3, '9': 3} rev {'6.5': 34, '6.75': 11, '7': 7, '7.25': 3, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [24.4, 26.53, 30.11, 32.01, 34.6] time {'load': 0, 'known': 0, 'clean': 78, 'search': 124, 'depth': 20, 'report': 6}
+1798136878   PEAK z 47.4 x 1724.3 y 1308.8 v 9.47 0.19 V 19.6 shape 0.94 [{'name': '(54598) Bienor', 'V': 19.17, 'sep': 0.2}]
+1798136878   PEAK z 9.9 x 1455.1 y 1370.9 v 6.85 -1.11 V 22.4 shape 0.84 [{'name': '(613619) 2006 UX184', 'V': 22.0, 'sep': 0.1}]
+1798136878   PEAK z 9.1 x 848.3 y 803.2 v 6.89 0.80 V 22.6 shape 0.69 []
+1798136878   KNOWN {'name': '(54598) Bienor', 'V': 19.17, 'rate': 9.46, 'r': 14.484, 'x': 1724.9, 'y': 1309.9, 'on_chip': [1816.08, 1841.33], 'z': np.float32(47.383816)}
+1798136878   KNOWN {'name': '(613619) 2006 UX184', 'V': 22.0, 'rate': 6.91, 'r': 20.646, 'x': 1455.4, 'y': 1371.6, 'on_chip': [1816.08, 1841.33], 'z': 9.925577406819011}
+1798136878 known asteroids masked: 148
+1798136883 clean slow row 0 5s
+1798136883 clean slow row 128 5s
+1798136883 clean slow row 256 5s
+1798136883 clean slow row 384 5s
+1798136886 clean slow row 512 7s
+1798136886 clean slow row 640 7s
+1798136886 clean slow row 768 7s
+1798136887 clean slow row 896 8s
+1798136890 clean slow row 1024 11s
+1798136890 clean slow row 1152 11s
+1798136890 clean slow row 1280 11s
+1798136890 clean slow row 1408 12s
+1798136893 clean slow row 1536 15s
+1798136893 clean slow row 1664 15s
+1798136894 clean slow row 1792 16s
+1798136894 clean slow row 1920 16s
+1798136918 FIELD s0019_1_2 fwd {'6.5': 13, '6.75': 5, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} rev {'6.5': 11, '6.75': 6, '7': 2, '7.25': 2, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [11.35, 16.32, 23.88, 29.11, 33.08] time {'load': 0, 'known': 0, 'clean': 16, 'search': 12, 'depth': 12, 'report': 1}
+END 19 1 2 1798136922
+START 23 1 2 1798136922
+1798136923 known asteroids masked: 169
+1798136942 clean fast row 0 19s
+1798136942 clean fast row 128 19s
+1798136942 clean fast row 256 19s
+1798136942 clean fast row 384 19s
+1798136963 clean fast row 512 40s
+1798136963 clean fast row 640 40s
+1798136964 clean fast row 768 41s
+1798136964 clean fast row 896 42s
+1798136982 clean fast row 1024 59s
+1798136983 clean fast row 1152 60s
+1798136983 clean fast row 1280 60s
+1798136983 clean fast row 1408 60s
+1798137000 clean fast row 1536 77s
+1798137001 clean fast row 1664 78s
+1798137001 clean fast row 1792 78s
+1798137001 clean fast row 1920 78s
+1798137130 FIELD s0023_1_2 fwd {'6.5': 66, '6.75': 26, '7': 12, '7.25': 8, '7.5': 2, '7.75': 1, '8': 1, '9': 0} rev {'6.5': 72, '6.75': 20, '7': 8, '7.25': 2, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [27.4, 32.55, 37.51, 41.15, 43.53] time {'load': 0, 'known': 0, 'clean': 78, 'search': 103, 'depth': 19, 'report': 6}
+1798137130   PEAK z 8.0 x 1110.7 y 1511.9 v 16.06 -1.55 V 22.5 shape 0.93 []
+1798137130   PEAK z 7.6 x 1070.1 y 1473.3 v 15.78 2.63 V 22.6 shape 0.83 []
+1798137130   KNOWN {'name': '2020 FO7', 'V': 21.32, 'rate': 13.76, 'r': 1.578, 'x': 2024.7, 'y': 1214.1, 'on_chip': [1928.1, 1931.35], 'z': None}
+1798137130   KNOWN {'name': '(433873) 2015 BQ311', 'V': 21.64, 'rate': 15.4, 'r': 8.557, 'x': 122.0, 'y': 591.4, 'on_chip': [1939.6, 1955.1], 'z': None}
+1798137130 known asteroids masked: 169
+1798137134 clean slow row 0 4s
+1798137135 clean slow row 128 5s
+1798137135 clean slow row 256 5s
+1798137135 clean slow row 384 5s
+1798137138 clean slow row 512 8s
+1798137140 clean slow row 640 10s
+1798137140 clean slow row 768 10s
+1798137140 clean slow row 896 10s
+1798137142 clean slow row 1024 12s
+1798137144 clean slow row 1152 14s
+1798137144 clean slow row 1280 14s
+1798137146 clean slow row 1408 16s
+1798137146 clean slow row 1536 16s
+1798137148 clean slow row 1664 18s
+1798137148 clean slow row 1792 18s
+1798137150 clean slow row 1920 20s
+1798137179 FIELD s0023_1_2 fwd {'6.5': 13, '6.75': 3, '7': 2, '7.25': 2, '7.5': 2, '7.75': 2, '8': 1, '9': 1} rev {'6.5': 7, '6.75': 2, '7': 1, '7.25': 1, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [11.21, 15.65, 24.59, 29.69, 33.87] time {'load': 0, 'known': 0, 'clean': 20, 'search': 15, 'depth': 12, 'report': 2}
+1798137179   PEAK z 10.2 x 729.4 y 253.2 v 3.50 -0.06 V 22.5 shape 0.97 []
+1798137179   PEAK z 8.0 x 996.6 y 452.7 v 2.85 -0.56 V 22.4 shape 0.92 []
+1798137179   KNOWN {'name': '(136472) Makemake', 'V': 17.03, 'rate': 2.94, 'r': 52.579, 'x': 1008.2, 'y': 230.0, 'on_chip': [1928.1, 1955.1], 'z': 106.49050243163248}
+END 23 1 2 1798137183
