@@ -1,0 +1,23 @@
+"""Keck images near the path (list only, KOA). python koalist.py ORBIT.json"""
+import sys, json, requests, numpy as np, eph, collections, io, csv, time; from astropy.time import Time; from concurrent.futures import ThreadPoolExecutor
+o = json.load(open(sys.argv[1])); F = eph.integrate(np.array(o['state']), o['epoch'], 2451500, 2461420); G = np.arange(2451545., 2461399., 20.); at = lambda j: [np.ravel(v) for v in eph.sky(F, np.atleast_1d(j), '568')]
+def q(s):
+    for k in range(4):
+        try:
+            z = requests.get('https://koa.ipac.caltech.edu/TAP/sync', params=dict(query=s, format='csv'), timeout=90)
+            if z.ok: return z.text
+            e = z.text[:160]
+        except requests.RequestException as x: e = type(x).__name__
+        time.sleep(1 + k)
+    return 'ERR ' + e
+Y = [(a, a + 365) for a in range(2451545, 2461399, 365)]
+for t in ('koa_lris', 'koa_deimos', 'koa_esi', 'koa_nirc2', 'koa_mosfire', 'koa_nirspec'):
+    def one(y):
+        r, d = at(np.arange(y[0] - 5, y[1] + 6, 10.)); iso = lambda v: Time(v, format='jd').iso[:10]; s = q(f"select koaid,koaimtyp,date_obs,ut,elaptime,ra,dec from {t} where ra between {r.min()-.3:.3f} and {r.max()+.3:.3f} and dec between {d.min()-.3:.3f} and {d.max()+.3:.3f} and date_obs between '{iso(y[0])}' and '{iso(y[1])}'"); return s if s.startswith('ERR') else list(csv.DictReader(io.StringIO(s)))
+    with ThreadPoolExecutor(3) as ex: R = list(ex.map(one, Y))
+    bad = [r for r in R if isinstance(r, str)]; L = [v for r in R if not isinstance(r, str) for v in r]; K = []
+    for v in L:
+        try: j = Time(v['date_obs'][:10] + 'T' + v['ut']).jd; r, d = (float(x[0]) for x in at(j)); s = np.hypot((float(v['ra']) - r) * np.cos(np.radians(d)), float(v['dec']) - d)
+        except Exception: continue
+        if s < .25: K.append((v['koaid'], v['koaimtyp'], v['date_obs'][:10], v['elaptime'], round(s, 3)))
+    print(t, 'years', len(Y), 'failed', len(bad), bad[:1], 'frames in the box', len(L), 'near the place', len(K), K[:12], flush=True)

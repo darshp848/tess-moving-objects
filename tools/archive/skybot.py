@@ -17,4 +17,4 @@ def one(p):
 with ThreadPoolExecutor(2) as ex: R = list(ex.map(one, P))
 json.dump(R, open(out, 'w'), indent=0)
 for r in R:
-    f = r.get('found'); print(r['image'], r.get('error', ''), f if isinstance(f, str) else [(v.get('Name'), v.get('Mv') or v.get('VMag (mag)'), v.get('d') or v.get('d (arcsec)')) for v in f][:4])
+    f = r.get("found") or []; print(r['image'], r.get('error', ''), f if isinstance(f, str) else [(v.get('Name'), v.get('Mv') or v.get('VMag (mag)'), v.get('d') or v.get('d (arcsec)')) for v in f][:4])
