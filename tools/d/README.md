@@ -45,7 +45,7 @@ Repeated at 09:35 UTC with the corrected sky positions (lead commit 71595ea): sa
 ## Rebuild (about 4 minutes)
 `build.py`, `tess_ephem.py`, `itf_build.py`, then `supplement.py DATADIR SKYDEX_CLONE`. Downloads needed in DATADIR: `mpc/` (MPCORB.DAT.gz, DAILY.DAT, Distant.txt, itf.txt.gz), `jpl/` (de440s.bsp, comets.json), `supp/` (Table_S1_catalogue.csv).
 
-## Second check, for objects that have an orbit: `lastobs.py` (24 December 2026, 16:00 UTC)
+## Second check, for objects that have an orbit: `lastobs.py` (24 December 2026, 15:52 UTC)
 `known.py` moves catalog orbits to the TESS date. For a 7-day arc that can be wrong by many degrees and by the shape of the orbit, so the WEAK class misses it. Example: the S33 1-3 peak (746, 486) is 2026 GW20, whose catalog orbit was 16 deg away on the TESS date. `known.py` listed nothing.
 `lastobs.py` turns it round: our orbit is moved to the date of the last observation of each of 27,599 objects beyond Jupiter in the MPC file, where even a short arc gives the right place.
 - Control: the orbit of the S33 1-3 peak finds 2026 GW20 at 0.000 deg.
