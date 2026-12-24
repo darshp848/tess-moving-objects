@@ -1,6 +1,6 @@
 # Objects and peaks of the blind search
 
-State of all branches at 18:13 UTC, 24 December 2026. One row per object. Same content in `OBJECTS.csv`.
+State of all branches at 18:33 UTC, 24 December 2026. One row per object. Same content in `OBJECTS.csv`.
 
 **Who made this.** AI sessions (Claude and GPT models) did the search, the checks, the reviews and this list. No astronomer has checked any of it. "Review" below always means a review by another AI session.
 **What was sent.** The owner sent 11 positions of A1 to the Minor Planet Center on 24 December 2026, 15:36 UTC. No answer yet. Nothing else has been sent to anyone. This repository is public since the afternoon of that day.
@@ -10,10 +10,10 @@ State of all branches at 18:13 UTC, 24 December 2026. One row per object. Same c
 
 | Group | Count |
 |---|---|
-| A. No identification, followed beyond one sector | 29 |
-| - confirmed from the ground | 13 (A1, A2, A4, A5, A7, A13, A14, A19, A24, A26, A27, A28, A29) |
-| - confirmed by stacked images only | 4 (A3, A6, A11, A21) |
-| - linked candidate | 11 (A8, A9, A10, A12, A15, A16, A17, A18, A20, A23, A30) |
+| A. No identification, followed beyond one sector | 31 |
+| - confirmed from the ground | 14 (A1, A2, A4, A5, A7, A11, A13, A14, A19, A24, A26, A27, A28, A29) |
+| - confirmed by stacked images only | 3 (A3, A6, A21) |
+| - linked candidate | 13 (A8, A9, A10, A12, A15, A16, A17, A18, A20, A23, A30, A31, A32) |
 | - peak with a second-sector match, not graded | 1 (A25) |
 | B. Already reported by others, missed by the main catalogue match | 38 |
 | C. One-sector peaks of z 8 or more, still open | 64 |
@@ -35,37 +35,39 @@ Five of the objects in A have been measured by others too, as unlinked observati
 | A1 | S23 1-2 slow (729.4, 253.2) | confirmed from the ground | five of 8 DECam nights have one image; order of the DECam rules not provable; Bok rule changed after a look | 10.2 | S23, S50 | 27 | 45.6870, 0.16362, 27.87784, 38.212 | trans-Neptunian | nothing found | two AI |
 | A2 | S17 1-3 slow (955.9, 1606.6) | confirmed from the ground | brightness differs by up to 0.5 mag between surveys, not explained | 8.6 | S17, S43 | 33 | 33.280, 0.3642, 38.720, 21.16 | trans-Neptunian (a is over 30.07 au). It crosses Neptune's orbit. Not a Centaur by this definition. | nothing found | two AI, in part |
 | A3 | S19 1-4 slow (71.9, 1900.3) | confirmed by stacked images only | no single image counts; ten weak one-night sums; blind miss in S59 | 9.8 | S19, S73; S59 weak | 10 | 39.18, 0.103, 16.80, 35.14 | trans-Neptunian, in the 3:2 resonance with Neptune in 21 of 21 test orbits (session A) | nothing found | two AI |
-| A4 | S7 1-3 slow (1666.0, 1976.8) | confirmed from the ground | one blind TESS sector; brightness jump of 0.86 +- 0.27 mag in a day, not explained | 8.2 | S7; S61 missed by the rule | 6 | 41.601, 0.1276, 18.473, 36.291 | trans-Neptunian | nothing found | two AI |
-| A5 | S7 1-4 slow (783.8, 1741.8) | confirmed from the ground | only three nights pass every clause; worker E's first two rule versions and a blind control failed | 8.4 | S7, S34, S61 (6.8) | 8 | 47.611, 0.0660, 30.859, 44.47 | trans-Neptunian | nothing found | three AI |
+| A4 | S7 1-3 slow (1666.0, 1976.8) | confirmed from the ground | brightness jump of 0.86 +- 0.27 mag in a day, not explained | 8.2 | S7; S61, S88 (6.9) | 6 | 41.601, 0.1276, 18.473, 36.291 | trans-Neptunian | nothing found | two AI |
+| A5 | S7 1-4 slow (783.8, 1741.8) | confirmed from the ground | only three DECam nights pass every clause; a blind control failed | 8.4 | S7, S34, S61 (6.8) | 16 | 47.611, 0.0660, 30.859, 44.47 | trans-Neptunian | nothing found | three AI |
 | A6 | S6 1-4 fast (959.9, 1071.9) | confirmed by stacked images only | real, but measured by others too; the rule of its two DECam nights is not provably older than the result, and they passed on the third run | 10.0 | S6, S46, S33 (6.7) | 2, plus 1 by others | 20.276, 0.348, 18.956, 13.213 | Centaur | YES | two AI |
 | A7 | S19 1-2 fast (848.3, 803.2) | confirmed from the ground | CFHT rule and result in one commit; measured by others too | 9.1 | S19, S73; S59 forced | 3, plus 2 by others | 27.56, 0.357, 31.51, 17.73 | Centaur | YES | three AI |
 | A8 | S2 1-3 fast (1545.5, 1356.0) | linked candidate | no single night passes; TESS and ZTF place it about 11 arcsec apart and TESS sees about a magnitude more light | 28.7 | S2; S43, S44 targeted | 0 | 8.796, 0.1770, 12.445, 7.239 | Centaur | nothing found | three AI |
 | A9 | S11 1-4 fast (973.4, 1831.6) | linked candidate | 2026 sighting disputed (5.1 or 4.3); one ground night; no ground image as bright as TESS | 27.0 | S11, S37; S100+S101 disputed | 1 | not measured, 1.000, 151.40, 16.73 | backward orbit, near-parabolic | nothing found | two AI |
 | A10 | S17 1-4 fast (1315.5, 548.4) | linked candidate | no second sector, no single night; fainter than expected away from opposition | 8.7 | S17 | 0 | 42.86, 0.8821, 7.472, 5.055 | comet-like, q just under 5.2 au | nothing found | no |
-| A11 | S18 1-3 slow (867.1, 1973.5) | confirmed by stacked images only | three DECam nights agree, but their rule was borrowed from another object | 9.6 | S18, S58 | 3 | 54.321, 0.3548, 16.885, 35.045 | trans-Neptunian | nothing found | two AI |
+| A11 | S18 1-3 slow (867.1, 1973.5) | confirmed from the ground | Mt Lemmon nights rest on one program; DECam rule was borrowed | 9.6 | S18, S58, S85 | 16 | 54.321, 0.3548, 16.885, 35.045 | trans-Neptunian | nothing found | two AI |
 | A12 | S1 1-3 fast (676.8, 1697.3) | linked candidate | rests on one night by another survey; nothing measured here | 9.1 | S1 | 1 (by others) | 14.7, 0.52, 29.0, 7.0 | Centaur (if the link holds) | YES | no |
-| A13 | S20 1-1 slow (1120.4, 1823.7) | confirmed from the ground | only four of nine nights passed the wide blind rule; first planned ZTF test failed | 7.3 | S20 (7.3), S47 | 9 | 68.790, 0.53521, 19.1078, 31.973 | trans-Neptunian | nothing found | two AI |
-| A14 | S20 1-2 fast (737.8, 731.7) | confirmed from the ground | BASS nights not re-measured by the reviewer; two of eleven tests failed | 13.1 | S20, S47 | 5 | 26.828, 0.4456, 24.885, 14.874 | Centaur | nothing found | one AI |
+| A13 | S20 1-1 slow (1120.4, 1823.7) | confirmed from the ground | only four of nine nights passed the wide blind rule; first planned ZTF test failed | 7.3 | S20 (7.3), S47 | 12 | 68.790, 0.53521, 19.1078, 31.973 | trans-Neptunian | nothing found | two AI |
+| A14 | S20 1-2 fast (737.8, 731.7) | confirmed from the ground | BASS nights not re-measured by the reviewer; two of eleven tests failed | 13.1 | S20, S47 | 13 | 26.828, 0.4456, 24.885, 14.874 | Centaur | nothing found | one AI |
 | A15 | S20 1-2 slow (682.8, 333.8) | linked candidate | TESS only; no ground image looked at | 9.7 | S20, S60, S47 | 0 | 62, 0.56, 38.5, 27.7 | trans-Neptunian | nothing found | no |
 | A16 | S9 1-3 fast (1667.5, 1818.4) | linked candidate | TESS only; no ground image; ZTF support is weak | 8.5 | S9, S36, S64 | 0 | 20.69, 0.350, 45.9, 13.45 | Centaur | nothing found | one AI, in part |
 | A17 | S6 1-2 fast (203.4, 1338.8) | linked candidate | two weak TESS peaks at 15 px/day; ground support was found with hindsight | 8.5 | S6, S34; S45 forced | 1 (with hindsight) | 12.2, 0.37, 19.8, 7.7 | Centaur | YES, if the link holds | one AI, in part |
-| A18 | S28 1-1 slow (526.5, 1089.4) | linked candidate | DECam images that should show a star-like object show none | 18.1 | S28, S68, S96 | 0 | not measured, 0.987, 27.07, 22.83 | near-parabolic | nothing found | no |
-| A19 | S9 1-1 fast (313.4, 692.8) | confirmed from the ground | one night predicted beforehand; first DECam pass was void; not reviewed | 9.9 | S9, S35, S62 | 3 | 257, 0.922, 108.23, 20.07 | trans-Neptunian by a | nothing found | no |
+| A18 | S28 1-1 slow (526.5, 1089.4) | linked candidate | eleven DECam images that should show a star-like object show none | 18.1 | S28, S68, S96 | 0 | not measured, 0.987, 27.07, 22.83 | near-parabolic | nothing found | no |
+| A19 | S9 1-1 fast (313.4, 692.8) | confirmed from the ground | first DECam pass was void; no other session reviewed it | 9.9 | S9, S35, S62 | 3 | 257, 0.922, 108.23, 20.07 | trans-Neptunian by a | nothing found | no |
 | A20 | S1 1-2 fast (89.7, 635.1) | linked candidate | no point source in DECam where one should be; rules passed only after seeing | 33.1 | S1, S29 | 0 | 25.020, 0.5193, 27.817, 12.027 | Centaur by a and q | nothing found | one AI, in part |
 | A21 | S6 1-2 slow (548.0, 1259.1) | confirmed by stacked images only | sums only, at the second try; one TESS sector; not reviewed | 11.6 | S6 | 0 | 40.855, 0.1107, 32.663, 36.33 | trans-Neptunian | nothing found | no |
 | A22 | S3 1-2 fast (1000.6, 1441.9) | **Moved to B32** | very probably GCT0085, reported by G. Cerati | 10.4 | | | | | | |
 | A23 | S2 1-1 slow (582.6, 791.5) | linked candidate | two different real objects may link by chance; TESS only | 7.9 | S2 (7.9), S29 (6.7) | 0 | 55, 0.44, 26.9, - | trans-Neptunian | nothing found | no |
-| A24 | S1 1-1 fast (1338.5, 470.8) | confirmed from the ground | one session only, within an hour; not reviewed; three nights fail | 9.0 | S1, S28, S69 | 11 | 22.208, 0.3309, 30.130, 14.859 | Centaur | nothing found | no |
+| A24 | S1 1-1 fast (1338.5, 470.8) | confirmed from the ground | one session only; no other session reviewed it | 9.0 | S1, S28, S69 | 11 | 22.210, 0.3310, 30.130, 14.859 | Centaur | nothing found | no |
 | A25 | S1 1-2 slow (682.3, 604.2) | peak with a second-sector match | 0.07 to 0.12 chance pairs expected; the match fails the speed limit | 10.1 | S1, S28 (7.2) | 0 | not measured, near 1, 56, - | not known | nothing found | no |
 | A26 | S28 1-3 fast (1479.7, 1957.5) | confirmed from the ground | three of six nights failed or gave no decision at first | 14.9 | S28 | 5, plus 1 by others | 150.9, 0.9044, 41.37, 14.418 | trans-Neptunian by a | YES | one AI |
 | A27 | S3 1-1 slow (2022.9, 1983.5) | confirmed from the ground | one TESS sector; order of the later rules rests on typed times | 11.7 | S3 | 10 | 66.208, 0.4687, 22.679, 35.179 | trans-Neptunian | nothing found | one AI |
 | A28 | S21 1-1 slow (1333.9, 1213.3) | confirmed from the ground | measured by others in 2026; one TESS sector | 10.7 | S21 | 5, plus 1 by others | 39.25, 0.269, 22.408, 28.69 | trans-Neptunian, near the 3:2 resonance with Neptune (not computed) | YES | one AI |
 | A29 | S32 1-2 fast (814.7, 1533.2) | confirmed from the ground | hours old; weak second TESS peak; the review corrects the claimed order of rules | 8.3 | S32, S5 (6.8) | 3 | 17.58, 0.340, 46.68, 11.60 | Centaur | nothing found | one AI |
 | A30 | S11 1-2 fast (223.9, 1537.9) | linked candidate | one ground night of two images 9 minutes apart; no second night | 10.5 | S11 | 1 | 8.80, 0.27, 18.83, 6.45 | Centaur | nothing found | no |
+| A31 | S13 1-2 slow (73.4, 1988.4) | linked candidate | no ground image; weak middle peak; brightness uneven | 11.7 | S13, S27 (7.7), S67 | 0 | 43.5, 0.19, 24.41, 35.3 | trans-Neptunian | nothing found | no |
+| A32 | S10 1-1 fast (630.0, 773.1) | linked candidate | DECam pair has a chance of 0.2; its follow-up test failed | 8.2 | S10, S37 | 0 | 54.6, 0.64, 24.66, 19.67 | trans-Neptunian by a | nothing found | no |
 
 ## Links between TESS sectors
 
-**Read this first. Many of the links in the linker's list are chance, perhaps more than half.** In the newest round (LINKS.md, 17:23 UTC) 144 links pass its limit of 0.01, where scrambled lists, which hold no real pair, give 92. In the round before it was 77 against 46 to 55. The second control, from reversed lists (104 to 109), cannot be used: reversed pairs always got the best possible score, a fault found by GPT-6.3 Astra. So a good fit of two peaks is not proof. Only a third sector or a ground image at a place written before makes a link count.
+**Read this first. Many of the links in the linker's list are chance, perhaps more than half.** In the newest round (LINKS.md, 18:05 UTC) 99 links pass its limit of 0.01, where shuffled or reversed lists give 38 to 57. In the round of 17:23 it was 144 against 92 to 109, with a fault in the reversed count that GPT-6.3 Astra found. So a good fit of two peaks is not proof. Only a third sector or a ground image at a place written before makes a link count.
 **Fast range.** At 14 px/day and more the reversed counts are not a fair measure. Shuffled data give about 1.2 false forward peaks per field over z 7.5, some of them up to z 14 (session R).
 
 | | Peaks | Fit | What decides so far |
@@ -82,10 +84,10 @@ Five of the objects in A have been measured by others too, as unlinked observati
 | A24 (pair A) | S1 9.0, S28 8.1, S69 8.8 | chi2 4.3 for 7 | ground nights |
 | A25 (pair B) | S1 10.1, S28 7.2 | speed outside the rule | nothing |
 | A29 | S32 8.3, S5 6.8 | one orbit | ground nights |
-| C30 | S13 1-2 11.7, S27 1-1 7.7 | probability 0.85; brightness off | nothing |
+| A31 | S13 11.7, S27 7.7, S67 11.3 | chi2 1.8 for 7 | third sector in a box written before |
+| A32 | S10 8.2, S37 10.1 | probability 0.26 | a DECam pair that fits; a further test failed |
 | C50 | S20 8.5, S47 7.8 | 0.066 by chance | nothing |
 | C55 | S11 1-1 7.2, S38 1-1 8.2 | T 1.1 | no match in a third sector (weak test) |
-| C58 | S10 1-1 8.2, S37 1-1 10.1 | probability 0.26 | nothing |
 | not listed | S38 1-3 slow (1092, 1090) 7.5, S65 1-3 (1371, 1118) 7.8 | possible, r 30.8 au | below z 8, nothing |
 
 
@@ -97,29 +99,30 @@ Five of the objects in A have been measured by others too, as unlinked observati
 4. **A7.** Session R (fable-review): confirmed from the ground, three CFHT nights, measured again by two other codes. STATUS of the lead: linked candidate. The edition of 16:55 said stacked images only, because the CFHT rule and its result came in one commit. Now confirmed, by the same measure as A1, A5, A28 and A29.
 5. **A6.** The lead and both reviews keep "confirmed, with a caveat". Here: stacked images only, because one of its two DECam nights fails the reviewer's own rule. The ZTF seasons pass.
 6. **A3.** Three Mt Lemmon nights pass alone by a rule pushed first (archive-hunt), which would meet the word "confirmed from the ground". They are weak (5.2 to 5.4), and a second code keeps only one of them without reserve. Session R still says "linked candidate". FINDINGS.md: real, high confidence. Here: stacked images only.
-7. **A11 and A21.** Worker E writes "confirmed from the ground". For A11 the DECam rule was borrowed (Astra: not proven). For A21 there are only sums, after a failed first try.
-8. **A19.** `STATUS-N.md` says "TESS only, not confirmed from the ground". Worker E has three DECam nights, minutes older. The two had not read each other.
-9. **A24.** FINDINGS.md (17:55) names one ground night. `m_pairA_rules.txt` (survey-m, 17:53) has eleven that pass.
-10. **A4, Sector 61.** By the rule a miss. The linker and refloor find a peak of 6.9 to 7.2 at the place with other settings. The reviews count different fourth nights.
-11. **A20.** Safeguards and the linker rest on the strength of two TESS peaks. Worker M and session R find no point source in DECam. The faint core of 2017 passed only rules written after it was seen.
-12. **A22.** Worker B and SURVEY-B.md list it as without a match. The earlier-discovery search names it GCT0085. It is now B32.
-13. **B2, B3.** Session G: identity shown. Session R: very probable, no positions in print.
-14. **B9, B17.** Session F: very probable. Session Q: not decided.
-15. **B22.** GCT0112 was named for it by two sessions; Astra finds it 116 deg away.
-16. **Brightness.** A1, A2, A3, A5, A7, A14 and A27 have values that differ by 0.2 to 0.5 mag between surveys, sessions or years.
+7. **A21.** Worker E writes "confirmed from the ground". There are only sums, after a failed first try.
+8. **A11.** The edition of 16:55 said stacked images only, because the DECam rule was borrowed (Astra: not proven). Since 18:26 thirteen Mt Lemmon nights pass alone by a rule pushed first (archive-hunt, one program). Now confirmed. `REPORT.md` (18:29) still says that no single night passed.
+9. **A20.** Session R: two peaks, one body not shown. The linker and workers B and M: linked.
+10. **A24.** FINDINGS.md (17:55) names one ground night. `m_pairA.md` (survey-m, 18:13) has eleven that pass.
+11. **A4, Sector 61.** By the rule a miss. The linker and refloor find a peak of 6.9 to 7.2 at the place with other settings, and refloor one of 6.95 in S88. The reviews count different fourth nights.
+12. **A20.** Safeguards and the linker rest on the strength of two TESS peaks. Worker M and session R find no point source in DECam. The faint core of 2017 passed only rules written after it was seen.
+13. **A22.** Worker B and SURVEY-B.md list it as without a match. The earlier-discovery search names it GCT0085. It is now B32.
+14. **B2, B3.** Session G: identity shown. Session R: very probable, no positions in print.
+15. **B9, B17.** Session F: very probable. Session Q: not decided.
+16. **B22.** GCT0112 was named for it by two sessions; Astra finds it 116 deg away.
+17. **Brightness.** A1, A2, A3, A5, A7, A14 and A27 have values that differ by 0.2 to 0.5 mag between surveys, sessions or years.
 
 ## Missing checks that matter most
 
 1. **A19 and A24:** a review by a session that has not seen the work. Both rest on one session each and are about an hour old.
-2. **A24:** compare the ground orbit with the MPC isolated tracklets and all lists; name the frame of its orbit.
-3. **A11:** a DECam rule of its own, and a second look at the S58 peak.
+2. **Mt Lemmon nights of A5, A11, A13 and A14:** a second code. A11 depends on them.
+3. **A32:** a night that shows it alone; S102 1-3.
 4. **A18:** the test for a spread-out source, then a deep image.
-5. **A15, A16, A17, A23, A25:** no ground image taken from a place predicted in advance.
+5. **A15, A16, A17, A23, A25, A31:** no ground image taken from a place predicted in advance.
 6. **A8, A10:** the images that would decide (HSC) need an account. That is the owner's decision.
 7. **A4:** the jump of 0.9 mag in January 2019.
 8. **A6, A7, A12, A26, A28:** read the newest MPC files again on the day of any report. Others have measured these.
 9. **C28 and the strong peaks C68 to C72:** known-object checks and pictures.
-10. **Two safeguards of Han et al.:** leaving out each night is done for A8, A14 and A21 only; camera copies are not tested for A16, A17, A19, A23 to A25.
+10. **Two safeguards of Han et al.:** leaving out each night is done for A8, A14 and A21 only; camera copies are not tested for A16, A17, A19, A23 to A25, A31 and A32.
 11. **An astronomer** has looked at none of this.
 
 
@@ -175,8 +178,8 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 ### A4. S7 1-3 slow (1666.0, 1976.8), S7 1-3 object
 
-- **Status:** confirmed from the ground. Main doubt: one blind TESS sector; brightness jump of 0.86 +- 0.27 mag in a day, not explained.
-- **TESS:** S7 z 8.2 blind. S61 1-4: no peak of z 6.5 at the predicted place in the survey search, a miss by the rule; with finer steps (refloor, place known, not in the first plan) a blind peak of 6.9 at (347.8, 1837.3), 0.5 px from the place. S34 1-4: at the CCD edge, no test.
+- **Status:** confirmed from the ground. Main doubt: brightness jump of 0.86 +- 0.27 mag in a day, not explained.
+- **TESS:** S7 z 8.2 blind. S61 1-4: no peak of z 6.5 at the predicted place in the survey search, a miss by the rule; with finer steps (refloor) a blind peak of 6.9, 0.4 px from the place. S88 1-3: a blind peak of 6.95, 1.1 px from the place (refloor). Both are just over 6.5 and under the survey limit.
 - **Ground:** DECam 15 images; ZTF 515 images of 2018 to 2023 (S/N 27.9).
 - **Nights alone:** 6. At S/N 5 or more in a single exposure by the review: 2015-01-10, 2017-11-13, 2018-10-17, 2018-11-03, 2018-11-04, 2019-01-28. 2015-03-08 and 2024-01-30 show it only as a sum of 2 or 3 images; 2019-01-27 gives 4.6 to 5.1. Provable passes: the three nights of autumn 2018. The review's own rule passes these and 28 January 2019. Years: 2015 to 2024.
 - **Rule before the look:** Provable: rule 2 (ab4ef58 12:56; the test FAILED); rule 3, autumn 2018 (9d3e337 13:07, result da4f2f2 13:30): pass; rule 7, ZTF (61d61dc 13:53, result 491af25 14:23): pass. Typed in file only: rule 8 (January 2024) and rule 5. Seven typed times in the record were moved by 1 to 4 minutes later on, so only commits count.
@@ -191,10 +194,10 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 ### A5. S7 1-4 slow (783.8, 1741.8), second S7 1-4 object
 
-- **Status:** confirmed from the ground. Main doubt: only three nights pass every clause; worker E's first two rule versions and a blind control failed.
+- **Status:** confirmed from the ground. Main doubt: only three DECam nights pass every clause; a blind control failed.
 - **TESS:** S7 z 8.4 blind. S34 1-4 (1666.9, 1962.4) z 8.2 blind, at the place of worker E's ZTF orbit pushed at 13:21, before the result at 13:39. S61 1-4 (1960.0, 1876.7) z 6.8 blind (6.5 with finer steps), under the survey limit of 7.5, 1.2 px from the place written before.
-- **Ground:** DECam 8 nights (2 from the NSC catalogue only); ZTF: E 217 images; F three seasons on a DECam orbit; the review 284 images that nobody had used, S/N 17.8, nothing fitted.
-- **Nights alone:** 8. Single DECam exposures. Session F: 3 nights pass every clause (2016-03-03 from a catalogue, 2020-02-03, 2020-03-17). The review's own rule passes 2019-12-11, 2020-02-03 and 2020-03-17. The others fail a clause, mostly depth. Years: 2015 to 2023.
+- **Ground:** DECam 8 nights (2 from the NSC catalogue only); ZTF: E 217 images; F three seasons on a DECam orbit; the review 284 images that nobody had used, S/N 17.8, nothing fitted. Mt Lemmon: 22 nights at places predicted before, S/N 21.2 where 19.9 is expected, positive on all 22.
+- **Nights alone:** 16. Single DECam exposures. Session F: 3 nights pass every clause (2016-03-03 from a catalogue, 2020-02-03, 2020-03-17). The review's own rule passes 2019-12-11, 2020-02-03 and 2020-03-17. The others fail a clause, mostly depth. Mt Lemmon: 8 nights of 2020 to 2023 pass alone. One program only; no second code has checked these nights. Years: 2015 to 2023.
 - **Rule before the look:** Provable: DECam rule T8 (3048a5c 13:30, result 348fbf9 13:58); ZTF seasons on the DECam orbit (T6c, 4a2ae6b 13:34); worker E's third rule (20a0343 12:32, result 999bb9c 13:09); the S34 place (968883b 13:21).
 - **Orbit:** a 47.611 +- 0.005 au; e 0.0660 +- 0.0001; i 30.859 deg; q 44.47 au; r 45.577 au. JD 2458503.63 TDB, heliocentric, DECam alone 2015 to 2023; formal errors.
 - **Class:** trans-Neptunian
@@ -203,7 +206,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 - **Measured or reported by others:** nothing found
 - **Independent review:** Yes, three AI reviews: review_s7_s6.md on lead ("stands"), session R (ten images on six nights, "confirmed"), and one of worker E's side.
 - **Failures and contradictions:** E's first two rule versions failed; the third passed. E's blind control (2021 CK46) failed. 2019-12-11: F found S/N 3.8 on another night, the review at most 0.7. 2023-01-28: F S/N 15.3, the review 7.1. Not resolved. The warning of session R about false peaks beside it is withdrawn by session R (16:42).
-- **Files (branch: file):** fable-followup: results/followup/s0007_1_4_784_1742.md, s0007_1_4_336_1813_rules_F.txt; survey-e: s0007_784_1742.md; survey-n: STATUS-N.md, results/part-c/s0034_1_4_slow.json
+- **Files (branch: file):** fable-followup: results/followup/s0007_1_4_784_1742.md, s0007_1_4_336_1813_rules_F.txt; survey-e: s0007_784_1742.md; survey-n: STATUS-N.md, results/part-c/s0034_1_4_slow.json; archive-hunt: results/followup/extra_mt_lemmon.md
 
 ### A6. S6 1-4 fast (959.9, 1071.9), S6 1-4 object
 
@@ -287,19 +290,19 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 ### A11. S18 1-3 slow (867.1, 1973.5), S18 1-3 source
 
-- **Status:** confirmed by stacked images only. Main doubt: three DECam nights agree, but their rule was borrowed from another object.
-- **TESS:** S18 z 9.6 blind. S58 1-4 (195.6, 1620.7) z 15.1 blind, 0.1 px from the place that the ZTF orbit gave, pushed before loading (refloor, 17:24; result 17:59). No picture or second code yet for S58.
-- **Ground:** ZTF, three seasons 2019 to 2022, S/N 34.0; four forward tests pass (9.8, 16.5, 17.8, 13.6; controls 4.4 at most). DECam 2018-10-02, 11-03 and 11-04, S/N 12 to 17, within 0.5 arcsec of the place, not in the fit. An unused ZTF season in the review: S/N 15.9.
-- **Nights alone:** 3. DECam single exposures. A fourth, 2014-08-13, lies 4 arcsec off: probable only. Years: 2014 to 2022.
-- **Rule before the look:** Provable: ZTF rule (4128157 13:00; results 13:59 to 14:23). The DECam rule was written at 13:12 for two other peaks and used here without a new entry. The rule names days 111 to 470 and 471 to 840; the images lie in days 200 to 470 and 560 to 840. S58 place: provable (0c2afbf 17:24).
+- **Status:** confirmed from the ground. Main doubt: Mt Lemmon nights rest on one program; DECam rule was borrowed.
+- **TESS:** S18 z 9.6 blind. S58 1-4 (195.6, 1620.7) z 15.1 and S85 1-4 (1471.1, 1564.6) z 8.0, both blind and within 0.7 px of places from the ground orbit (refloor; the S58 place was pushed before loading).
+- **Ground:** ZTF, three seasons 2019 to 2022, S/N 34.0; four forward tests pass (9.8, 16.5, 17.8, 13.6; controls 4.4 at most). DECam 2018-10-02, 11-03 and 11-04, S/N 12 to 17, within 0.5 arcsec of the place, not in the fit. An unused ZTF season in the review: S/N 15.9. Mt Lemmon: 32 nights at places predicted before, S/N 27.0 where 23.9 is expected, positive on all 32.
+- **Nights alone:** 16. DECam single exposures. A fourth, 2014-08-13, lies 4 arcsec off: probable only. Mt Lemmon: 13 nights of 2020 to 2024 pass alone by a rule pushed first. One program only; no second code has checked these nights. Years: 2014 to 2024.
+- **Rule before the look:** Provable: ZTF rule (4128157 13:00; results 13:59 to 14:23). The DECam rule was written at 13:12 for two other peaks and used here without a new entry. The rule names days 111 to 470 and 471 to 840; the images lie in days 200 to 470 and 560 to 840. S58 place: provable (0c2afbf 17:24). Mt Lemmon: provable (2e46954 17:57 and later places, results 6ae1484 18:26).
 - **Orbit:** a 54.321 +- 0.002 au; e 0.3548; i 16.885 deg; q 35.045 au; r 35.44 au. JD 2458802.654 TDB, heliocentric, ZTF; formal errors, too small.
 - **Class:** trans-Neptunian
 - **Magnitude:** ZTF r 22.20, g 22.93, i 21.65 (no colour terms). V about 22.5.
 - **Known-object checks:** 24 Dec: MPC orbit file by elements and place, 3,152 reported orbits, OrbitSift, Giorgi, JPL in 2025 and 2026, MPC isolated tracklets, Han et al. GCT0287 and GCT0301 excluded. No match. Not checked: SkyBoT, embargoed lists, MPECs.
 - **Measured or reported by others:** nothing found
 - **Independent review:** Yes, AI: a reviewer of worker E's side ("stands"); GPT-6.3 Astra: ZTF holds, two nights under a rule of their own are not proven.
-- **Failures and contradictions:** The stages add up to 476 images, the text says 486; not explained. Control 2014 WB509 passes (three stages); the second control was not run. The ZTF orbit lies 0.2 to 0.4 arcsec west of the DECam places. Worker E writes "confirmed from the ground".
-- **Files (branch: file):** survey-e: results/followup/s0018_867_1974.md, s0018_1_3_rules.txt, review_e.md; main: assistant/reviews-by-gpt/cloud-review-of-newest-results.md; refloor: REFLOOR.md
+- **Failures and contradictions:** The stages add up to 476 images, the text says 486; not explained. Control 2014 WB509 passes (three stages); the second control was not run. The ZTF orbit lies 0.2 to 0.4 arcsec west of the DECam places. Worker E writes "confirmed from the ground". By the letter one of 686 shifted sets is as high for the Mt Lemmon sum; it lies on a bright source. The ZTF orbit is about 3.5 arcsec off by January 2026.
+- **Files (branch: file):** survey-e: results/followup/s0018_867_1974.md, s0018_1_3_rules.txt, review_e.md; main: assistant/reviews-by-gpt/cloud-review-of-newest-results.md; refloor: REFLOOR.md; archive-hunt: results/followup/extra_mt_lemmon.md
 
 ### A12. S1 1-3 fast (676.8, 1697.3), S1 1-3 source
 
@@ -321,8 +324,8 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 - **Status:** confirmed from the ground. Main doubt: only four of nine nights passed the wide blind rule; first planned ZTF test failed.
 - **TESS:** S20 z 7.3 blind, below the survey limit of 7.5. S47 1-1 slow (1704.9, 1823.1) z 8.3 blind. Joint orbit chi2 0.6 for 3. Found among 120 pairs after both lists existed; pairs this good are expected many times over the whole survey (linker). The ground carries the case.
-- **Ground:** ZTF: three of four windows pass (S/N 12.3, 10.3, 18.5; 0 of 2,000 shifted searches as good). Single images: Mosaic3 z, 90Prime r, CFHT r; 12 exposures, S/N 7 to 40.
-- **Nights alone:** 9. 24 Nov 2015, 26 Jan, 4 and 13 Feb 2016, 3 and 14 Feb, 20 Mar, 23 and 24 Nov 2017. Four nights passed the wide, blind rule (Astra: six images on four nights pass a blind rule of its own); the others pass at places worked out from these. 26 January 2016 is the weakest. Years: 2015 to 2022.
+- **Ground:** ZTF: three of four windows pass (S/N 12.3, 10.3, 18.5; 0 of 2,000 shifted searches as good). Single images: Mosaic3 z, 90Prime r, CFHT r; 12 exposures, S/N 7 to 40. Mt Lemmon: 30 nights at places predicted before, S/N 16.1 where 17.9 is expected, positive on all 30.
+- **Nights alone:** 12. 24 Nov 2015, 26 Jan, 4 and 13 Feb 2016, 3 and 14 Feb, 20 Mar, 23 and 24 Nov 2017. Four nights passed the wide, blind rule (Astra: six images on four nights pass a blind rule of its own); the others pass at places worked out from these. 26 January 2016 is the weakest. Mt Lemmon: 3 nights of 2020 to 2024 pass alone. One program only; no second code has checked these nights. Years: 2015 to 2024.
 - **Rule before the look:** Provable: ZTF rule (72bddd4 15:34; two more windows 8f37022 15:46, before any S/N); single nights (c3f33bf 16:02, result 3a4a20f 16:22; 5b24425 16:26, result 7728295 16:28); CFHT (7728295 16:28, result b8e4602 16:34).
 - **Orbit:** a 68.790 +- 0.005 with ZTF; 68.755 +- 0.039 from the ground positions alone; 69.4 barycentric au; e 0.53521 +- 0.00004; i 19.1078 deg; q 31.973 +- 0.001 au; r 37.576 au. JD 2458855.5, heliocentric; formal errors.
 - **Class:** trans-Neptunian
@@ -331,14 +334,14 @@ Five of the objects in A have been measured by others too, as unlinked observati
 - **Measured or reported by others:** nothing found
 - **Independent review:** Yes, two: a second AI session with its own code ("holds with limits"), and GPT-6.3 Astra, blind, all 12 places within 0.11 arcsec ("stands with corrections"). No astronomer.
 - **Failures and contradictions:** ZTF season 2 (2021-22), part of the rule as first planned, fails: 13 images, S/N 3.9; two known objects fail it too. Window 3a was run once with half its images missing. The CFHT star tie was changed after a look; the verdicts do not depend on it. The quoted errors of the orbit are too small; those of the ground positions alone are eight times larger.
-- **Files (branch: file):** identity-2: IDENTITY-2.md, identity2/RULES-A13.md, RULES-A13-SINGLE.md, identity2/results/A13_orbit_final.json; linker: STATUS-P.md
+- **Files (branch: file):** identity-2: IDENTITY-2.md, identity2/RULES-A13.md, RULES-A13-SINGLE.md, identity2/results/A13_orbit_final.json; linker: STATUS-P.md; archive-hunt: results/followup/extra_mt_lemmon.md
 
 ### A14. S20 1-2 fast (737.8, 731.7), N1, link A of worker J; second peak was C3
 
 - **Status:** confirmed from the ground. Main doubt: BASS nights not re-measured by the reviewer; two of eleven tests failed.
 - **TESS:** S20 z 13.1 blind. S47 1-1 fast (1366.5, 617.3) z 12.0 blind. Joint orbit chi2 0.6 for 3. No third sector holds it. No camera copy found (safeguards).
-- **Ground:** Single nights: CFHT r and z 13 and 14 December 2009 (S/N 44 and 51 in r); BASS r 12, 13 and 14 December 2018 (S/N 16.6, 11.8, 16.6). ZTF: nine windows of 2018 to 2024, eight pass (S/N 8.7 to 21.7), one fails (9 images). CFHT u of December 2020: 6.0 and 3.9, not passed.
-- **Nights alone:** 5. 2009-12-13, 2009-12-14, 2018-12-12, 2018-12-13, 2018-12-14. Years: 2009 to 2024.
+- **Ground:** Single nights: CFHT r and z 13 and 14 December 2009 (S/N 44 and 51 in r); BASS r 12, 13 and 14 December 2018 (S/N 16.6, 11.8, 16.6). ZTF: nine windows of 2018 to 2024, eight pass (S/N 8.7 to 21.7), one fails (9 images). CFHT u of December 2020: 6.0 and 3.9, not passed. Mt Lemmon: 42 nights at places predicted before, S/N 22.9 where 24.1 is expected, positive on 41.
+- **Nights alone:** 13. 2009-12-13, 2009-12-14, 2018-12-12, 2018-12-13, 2018-12-14. Mt Lemmon: 8 nights of 2021 to 2026 pass alone. One program only; no second code has checked these nights. Years: 2009 to 2026.
 - **Rule before the look:** Provable for every test, by 8 seconds to minutes (53381e5 16:23, 1480b6e 16:36, 198f292 16:40, 2601158 16:48, 88d7b79 16:57, 8e784b5 17:04); the reviewer checked the order.
 - **Orbit:** a 26.828 +- 0.001 (formal; TESS and CFHT without ZTF give 27.12 +- 0.15) au; e 0.4456; i 24.885 deg; q 14.874 au; r 14.875 au. JD 2458855.0 TDB, heliocentric; formal errors.
 - **Class:** Centaur
@@ -347,7 +350,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 - **Measured or reported by others:** nothing found
 - **Independent review:** Yes, a second AI session (n1_review.md, "I could not break it"): own CFHT measurement, own orbit fit, one ZTF season. BASS nights and seven ZTF seasons not repeated. No astronomer.
 - **Failures and contradictions:** Z2 (2022) fails: 9 images only. C1 (CFHT u 2020) fails: 4 of 50 shifted places pass (2 allowed). The Z5 set was larger than its rule says. First ZTF sum falls to 7.7 without its best night; five later sums hold.
-- **Files (branch: file):** lead: results/followup/n1.md, n1_review.md, n1_rules.txt, n1_orbit.json; safeguards: SAFEGUARDS.md
+- **Files (branch: file):** lead: results/followup/n1.md, n1_review.md, n1_rules.txt, n1_orbit.json; safeguards: SAFEGUARDS.md; archive-hunt: results/followup/extra_mt_lemmon.md
 
 ### A15. S20 1-2 slow (682.8, 333.8), N4, link B of worker J
 
@@ -399,9 +402,9 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 ### A18. S28 1-1 slow (526.5, 1089.4), pair E of worker M
 
-- **Status:** linked candidate (three sectors). Main doubt: DECam images that should show a star-like object show none.
+- **Status:** linked candidate (three sectors). Main doubt: eleven DECam images that should show a star-like object show none.
 - **TESS:** S28 z 18.1 blind. S68 1-2 slow (629.8, 922.7) z 20.2 blind. S96 1-1 slow (651.1, 732.9) z 11.1 blind, in a box pushed before loading. One orbit for three sectors: chi2 7.5 for 7. No camera copy found in S28 and S68 (safeguards).
-- **Ground:** DECam 19 November 2021 (z limit 22.7): no star-like source at the place; five other nights show none either, some too shallow. This counts against it as a star-like object.
+- **Ground:** DECam 19 November 2021 (z limit 22.7): no star-like source at the place; five other nights show none either, some too shallow. This counts against it as a star-like object. In all, eleven images of eight nights, 2017 to 2021, none passes; a star-like object of V 21.6 would be missed with a chance of 2 to 4%.
 - **Nights alone:** 0. - Years: 2020, 2023, 2025.
 - **Rule before the look:** Provable: the S96 place (aa3a994 16:47, loaded 17:07, result 20cc961 17:35); the DECam rules (9ca07c0 17:02): NOT passed.
 - **Orbit:** a not measured; about 800 or more (barycentric, 95%) au; e 0.987 +- 0.008 (barycentric); i 27.07 deg; q 22.83 +- 0.04 (barycentric) au; r 24.17 au. August 2020, three TESS lines; frame as marked.
@@ -415,7 +418,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 ### A19. S9 1-1 fast (313.4, 692.8), pair of workers N and E
 
-- **Status:** confirmed from the ground. Main doubt: one night predicted beforehand; first DECam pass was void; not reviewed.
+- **Status:** confirmed from the ground. Main doubt: first DECam pass was void; no other session reviewed it.
 - **TESS:** S9 z 9.9 blind. S35 2-3 fast (1375.1, 540.1) z 11.3 and S62 2-4 fast (371.2, 1676.5) z 16.6, both blind and at places pushed before loading. One orbit for three sectors: chi2 1.0 for 7.
 - **Ground:** DECam r 28 January 2019 (S/N 15.8), r 29 January, two images (13.3, 12.9), i 16 February 2019 (12.6). ZTF has too few images.
 - **Nights alone:** 3. 28 and 29 January 2019 found inside the TESS region; 16 February predicted from them to 2.5 arcsec and found 1.6 arcsec off; 1 of 50 shifted places passes. Years: 2019 to 2023.
@@ -426,14 +429,14 @@ Five of the objects in A have been measured by others too, as unlinked observati
 - **Known-object checks:** 24 Dec: MPC orbits, 3,152 reported orbits, JPL comets, JPL by place, MPC isolated tracklets, 13,392 distant objects by place on seven dates. No match. Not checked: SkyBoT, embargoed lists, MPECs.
 - **Measured or reported by others:** nothing found
 - **Independent review:** No.
-- **Failures and contradictions:** The first DECam pass found nothing because a mask hid bright moving sources; a weak trace at the February place had been printed then, so that night is not wholly blind. The control object lies 4 arcsec off its JPL place on all nights. The STATUS of worker N still says "not confirmed from the ground" (written before E's result was known). The orbit has not been fitted to TESS and DECam of all sectors together.
+- **Failures and contradictions:** The first DECam pass found nothing because a mask hid bright moving sources; a weak trace at the February place had been printed then, so that night is not wholly blind. The control object lies 4 arcsec off its JPL place on all nights. Worker N's orbit from TESS alone, pushed before N knew of E's places, passes 6 to 7 arcsec from them: a third of a pixel, 2.3 times its error in Dec.
 - **Files (branch: file):** survey-e: results/followup/s0009_313_693.md, s0009_1_1_rules.txt; survey-n: STATUS-N.md
 
 ### A20. S1 1-2 fast (89.7, 635.1), bright pair, workers M and B
 
 - **Status:** linked candidate (two sectors). Main doubt: no point source in DECam where one should be; rules passed only after seeing.
-- **TESS:** S1 z 33.1 blind. S29 1-1 fast (874.7, -0.7) z 30.2 blind, on the edge of the CCD. Joint orbit chi2 0.4 for 3. 1 of 250 random places links. S97 1-2 (2025): not there at the expected brightness; S/N 5.5 at about a quarter of it, no decision. No camera copy found (safeguards).
-- **Ground:** DECam: no point source as bright as in TESS in 2017 and 2019. A faint core with light spread to one side moves along the orbit on ten images of seven nights, 8 September to 17 October 2017.
+- **TESS:** S1 z 33.1 blind. S29 1-1 fast (874.7, -0.7) z 30.2 blind, on the edge of the CCD. Joint orbit chi2 0.4 for 3. 1 of 250 random places links. S97 1-2 (2025): not there at the expected brightness; S/N 5.5 at about a quarter of it, no decision. No camera copy found (safeguards). S29 camera 2 CCD 4 shows the same source at z 32.8 (session R), so it is real on the sky.
+- **Ground:** DECam: no point source as bright as in TESS in 2017 and 2019. A faint core with light spread to one side moves along the orbit on ten images of seven nights, 8 September to 17 October 2017. A second helper with its own code picked the true path out of 25, so the faint source is real; its link with the TESS peaks is not shown.
 - **Nights alone:** 0. The seven nights of 2017 were seen before a rule existed; the rule written afterwards was not passed. Years: 2017 to 2020.
 - **Rule before the look:** Not passed or not testable: worker B's box for S1, the SkyMapper rule, the DECam rules of 17:11 and test G1. Passed after a look: the chance test and the fixed-source test (G2, G3).
 - **Orbit:** a 25.020 +- 0.009 au; e 0.5193; i 27.817 deg; q 12.027 au; r 12.213 au. JD 2458337, barycentric as named in m_s1bright.md; TESS and nine ground places.
@@ -458,7 +461,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 - **Known-object checks:** 24 Dec, with the final orbit: 1.6 million MPC orbits, 3,152 reported orbits, JPL by place on five dates, MPC isolated tracklets within 1,000 days, Han et al. 2006 QC181, GCT0219 and GCT0156 excluded. No match. Not checked: embargoed lists, MPECs.
 - **Measured or reported by others:** nothing found
 - **Independent review:** No.
-- **Failures and contradictions:** The first run failed with S/N 4.0. Worker E writes "confirmed from the ground"; no single night has been seen. Control 2010 XT58 is found by the dense search; no forward test was made for it.
+- **Failures and contradictions:** The first run failed with S/N 4.0. Worker E writes "confirmed from the ground"; no single night has been seen. Control 2010 XT58 is found by the dense search; no forward test was made for it. Mt Lemmon: undecided, one usable night.
 - **Files (branch: file):** survey-e: results/followup/s0006_548_1259.md, s0006_1_2_rules.txt; safeguards: SAFEGUARDS.md
 
 ### A22. S3 1-2 fast (1000.6, 1441.9)
@@ -483,19 +486,19 @@ Moved to B32: very probably GCT0085, reported by G. Cerati. Not counted here. Th
 
 ### A24. S1 1-1 fast (1338.5, 470.8), pair A of worker M; N5 of the linker
 
-- **Status:** confirmed from the ground. Main doubt: one session only, within an hour; not reviewed; three nights fail.
+- **Status:** confirmed from the ground. Main doubt: one session only; no other session reviewed it.
 - **TESS:** S1 z 9.0 blind. S28 1-2 fast (126.7, 1046.1) z 8.1 blind, in a box pushed first. S69 1-4 fast (1066.2, 1675.2) z 8.8 blind, in a box pushed first (be82210 16:23, loaded 16:43). One orbit: chi2 4.3 for 7.
 - **Ground:** DECam single images, S/N 7.7 to 18.6, each within 0.7 arcsec of its place.
 - **Nights alone:** 11. Passed: 18 July 2014, 11 September 2015, 22 September 2016, 27 September and 16 October 2017, 15 September, 22 October and 9 November 2018, 25 November 2020, 17 and 31 July 2023. The night of 15 September 2018 was the first; the others were predicted from it and TESS. Failed: 8 November 2018 (passes after a rule change), 18 November 2021, 2 July 2022. Years: 2014 to 2023.
 - **Rule before the look:** Provable: rules (6b30211 17:15, before any pixel); places before each batch of images (8d8cb12 17:18, 0f9e042 17:22, 4d9a9c4 17:33, 7126f40 17:41, result fe88189 17:53).
-- **Orbit:** a 22.208 +- 0.003 au; e 0.3309; i 30.130 deg; q 14.859 au; r 18.424 au. August 2018, TESS and 11 ground places; formal errors. The file does not say whether the frame is heliocentric or barycentric.
+- **Orbit:** a 22.210 +- 0.002 au; e 0.3310; i 30.130 deg; q 14.859 au; r 18.424 au. August 2018, heliocentric, TESS and 14 DECam images; formal errors.
 - **Class:** Centaur
 - **Magnitude:** DECam r 22.3, g 23.4 (2018); TESS V 22.8.
 - **Known-object checks:** 24 Dec: session K at all three TESS places, 3,117 reported orbits, JPL by place in S68 and S69, earlier-discovery search. No match. NSC0300 has a like plane but is 90 deg away (Astra). MPC isolated tracklets along the ground orbit: not on file.
 - **Measured or reported by others:** nothing found
-- **Independent review:** No.
+- **Independent review:** No other session. A second helper of the same session with other code picked the true path out of 16 and got the same places within 0.06 arcsec. No astronomer.
 - **Failures and contradictions:** The rule on flagged pixels was changed after the look at 8 November 2018; that night counts as failed. The images of July 2023 needed another star list for the brightness. The FINDINGS of 17:55 still names one night.
-- **Files (branch: file):** survey-m: results/followup/m_pairA_rules.txt, STATUS-M.md; linker: STATUS-P.md
+- **Files (branch: file):** survey-m: results/followup/m_pairA.md, m_pairA_rules.txt, m_pairA_orbit.json, m_pairA_blind/; linker: STATUS-P.md
 
 ### A25. S1 1-2 slow (682.3, 604.2), pair B of worker M
 
@@ -593,6 +596,38 @@ Moved to B32: very probably GCT0085, reported by G. Cerati. Not counted here. Th
 - **Failures and contradictions:** DECam 15 February 2019 does not decide. The rule for fixed sources was changed twice before the look.
 - **Files (branch: file):** survey-d: results/followup/s11_1_2_R.md
 
+### A31. S13 1-2 slow (73.4, 1988.4), pair 2 of worker H; was C30
+
+- **Status:** linked candidate (three sectors). Main doubt: no ground image; weak middle peak; brightness uneven.
+- **TESS:** S13 z 11.7 blind. S27 1-1 slow (119.6, 2026.1) z 7.7 blind. S67 1-4 slow (529.1, 1564.7) z 11.3 blind, in a box pushed before loading. One orbit: chi2 1.8 for 7.
+- **Ground:** none
+- **Nights alone:** 0. - Years: 2019, 2020, 2023.
+- **Rule before the look:** Provable: the S67 box (0083425c 18:03, result 8fd2e9b 18:28). One clause of the rule had the wrong sign for the direction; the orbit gives the direction found.
+- **Orbit:** a 43.5 (42.4 to 44.7) au; e 0.19; i 24.41 deg; q 35.3 au; r 35.95 au. 2019, heliocentric, three TESS lines.
+- **Class:** trans-Neptunian
+- **Magnitude:** TESS V 21.3, 21.9, 21.2: the middle one 0.6 mag fainter.
+- **Known-object checks:** 24 Dec: 9,704 JPL objects by place on three dates, session K peak by peak, Han et al. No match. The lists of recent reports were not compared with the joint orbit.
+- **Measured or reported by others:** nothing found
+- **Independent review:** No.
+- **Failures and contradictions:** A wrong peak passes the orbit test in 18 of 400 places; the box and the test together give about 0.002 by chance.
+- **Files (branch: file):** survey-h: results/part-a/LINKS-H.md
+
+### A32. S10 1-1 fast (630.0, 773.1), pair 1 of worker H; was C58
+
+- **Status:** linked candidate (two sectors and one DECam pair). Main doubt: DECam pair has a chance of 0.2; its follow-up test failed.
+- **TESS:** S10 z 8.2 blind. S37 1-1 fast (1215.6, 994.7) z 10.1 blind. One orbit, probability 0.26.
+- **Ground:** DECam: sources of 1 and 2 March 2021 that fit the orbit; the two TESS tracks alone put the object within 5.6 arcsec of both. A third image, predicted from them, was not passed.
+- **Nights alone:** 0. The pair counts only together; by itself it is expected by chance 0.2 times. Years: 2019, 2021.
+- **Rule before the look:** Provable: rule and places (52bc798 18:19, 7647bb3 18:26, 4b62f62 18:26, 4028757 18:28); the narrow box for S10 was written before E opened that list.
+- **Orbit:** a 54.6 (48.0 to 63.7) au; e 0.64; i 24.66 deg; q 19.67 au; r 20.7 au. 2021, heliocentric; two TESS lines and the DECam pair.
+- **Class:** trans-Neptunian by a; perihelion 19.7 au
+- **Magnitude:** TESS V 22.6 (S37).
+- **Known-object checks:** 24 Dec: JPL objects by place on two dates, session K. No match.
+- **Measured or reported by others:** nothing found
+- **Independent review:** No.
+- **Failures and contradictions:** S102 1-3 would test it.
+- **Files (branch: file):** survey-e: results/followup/s0037_1_1_rules.txt; survey-h: results/part-a/LINKS-H.md
+
 ## B. Peaks that are objects reported by others
 
 The search found them blind, but the main catalogue match did not name them. The finds belong to the people named.
@@ -648,7 +683,7 @@ A peak is not an object. In the fast range from about 14 px/day on, roughly 1.2 
 | C2 | S28 1-3 fast (194.3, 1343.6) | 12.2 | Clean point source, 17.9 px/day. DECam search by session G: no decision, coverage too small. Session K: no match. | survey-b |
 | C3 | S47 1-1 fast (1366.5, 617.3) | 12.0 | **Moved to A14.** | linker |
 | C4 | S19 1-1 fast (1839.7, 1506.5) | 11.2 | Peak 1. Second program gives only 6.7 to 7.0. ZTF does not decide. No good second sector. | lead, methods, survey-b |
-| C5 | S36 1-4 fast (792.1, 791.9) | 10.9 | Clean point source. No match in six lists. ZTF excludes r 22.0 and brighter on the orbits allowed; one narrow pass, four later tests failed. A test in S63 1-2 is running (worker C). | survey-c |
+| C5 | S36 1-4 fast (792.1, 791.9) | 10.9 | Clean point source; seen by a second code. No match in six lists. ZTF: one narrow pass, four later tests failed. Not found in S63 1-2, which held 64% of its orbits: counts moderately against it. | survey-c |
 | C6 | S19 1-3 slow (53.1, 262.4) | 10.3 | Point source in most parts; the path crosses a star near the CCD edge. No match in S86 (weak test) nor in S44 2-3 (worker J). | survey-j |
 | C7 | S12 1-4 fast (529.3, 703.4) | 9.8 | Clean point source. No match in S39 1-1 and 1-2, which held 95% of its orbits: counts mildly against it. | survey-j |
 | C8 | S38 1-3 fast (1649.6, 1521.6) | 8.8 | **Moved to D35.** | survey-d |
@@ -658,7 +693,7 @@ A peak is not an object. In the fast range from about 14 px/day on, roughly 1.2 
 | C12 | S9 1-3 fast (1741.6, 287.3) | 8.5 | Appears only in the rerun with the deeper asteroid mask. Session K: no match. Not vetted. | lead (part-masktest) |
 | C13 | S43 1-2 fast (1047.2, 1450.1) | 8.4 | 18.2 px/day, below z 8.5: the asteroid warning applies. Not vetted. | lead (part-epoch2) |
 | C14 | S33 1-3 fast (746.0, 485.9) | 8.4 | **Moved to B19.** | survey-d |
-| C15 | S38 1-4 slow (1231.4, 1319.6) | 8.3 | Clean, but no match in S11 1-4, which held 96% of its orbits: counts against it. | survey-d |
+| C15 | S38 1-4 slow (1231.4, 1319.6) | 8.3 | Clean, but no match in S11 1-4, which held 95% of its orbits, with either search setting: counts against it. | survey-d |
 | C16 | S19 1-4 fast (1213.5, 945.0) | 8.3 | Low weight (17% of the usual). S47 1-4 (382, 1851) S/N 6.8 lies in the box: weak. Faint asteroid light on its path. Probably false. | lead, methods |
 | C17 | S8 1-1 fast (1863.2, 1172.3) | 8.1 | Clean, 15.4 px/day. In reach of ZTF, not tried. | survey-m |
 | C18 | S7 1-4 fast (301.0, 25.1) | 8.1 | Second program 2.3. Two deep DECam nights show nothing: counts against it. A weak link to S73 1-4 is at chance level. | survey-e, fable-followup-2, linker |
@@ -673,7 +708,7 @@ A peak is not an object. In the fast range from about 14 px/day on, roughly 1.2 
 | C27 | S7 1-4 fast (1659.2, 1290.0) | 8.0 | 17.2 px/day; the asteroid warning applies. Four deep VR images would decide; not reachable. | survey-e, fable-followup-2 |
 | C28 | S35 1-1 fast (1835.2, 672.8) | 35.0 | V about 20.7, stretched in TESS. ZTF images of the same weeks show spread-out light at the same moving place (S/N 6.8, elsewhere 3.7 at most; looked at without a rule). Probably an active comet, about 18 au. No match at MPC or JPL. | survey-b |
 | C29 | S3 1-1 slow (2022.9, 1983.5) | 11.7 | **Moved to A27.** | survey-c |
-| C30 | S13 1-2 slow (73.4, 1988.4) | 11.7 | Clean. A possible link with S27 1-1 slow (119.6, 2026.1) z 7.7, 35.9 au, but the brightness differs by more than the rule allows. S67 1-4 is being run. Weak idea 2026 GS28. | survey-m |
+| C30 | S13 1-2 slow (73.4, 1988.4) | 11.7 | **Moved to A31.** | survey-m |
 | C31 | S21 1-1 slow (1333.9, 1213.3) | 10.7 | **Moved to A28.** | survey-c |
 | C32 | S11 1-2 fast (223.9, 1537.9) | 10.5 | **Moved to A30.** | survey-d |
 | C33 | S48 1-2 fast (1976.8, 1036.2) | 10.2 | Asteroid (292) Ludovica, V 13.9, crosses the path: probably its residue. | survey-c |
@@ -690,7 +725,7 @@ A peak is not an object. In the fast range from about 14 px/day on, roughly 1.2 
 | C44 | S31 1-1 fast (1645.2, 1564.9) | 8.8 | Clean picture, 18.2 px/day, 5.3 au from the Earth. The false-peak warning applies. | survey-h |
 | C45 | S46 1-4 fast (1286.7, 1464.7) | 8.7 | Same field as C39. | survey-d |
 | C46 | S18 1-2 fast (477.9, 1287.9) | 8.7 | 18.5 px/day; the false-peak warning applies. | survey-m |
-| C47 | S48 1-2 slow (629.7, 1664.7) | 8.7 | Weak ideas NSC0004 and GCT0389. | survey-c |
+| C47 | S48 1-2 slow (629.7, 1664.7) | 8.7 | Weak ideas NSC0004 and GCT0389. No match in S21 1-1, which held 91% of its orbits (refloor): counts against it. | survey-c |
 | C48 | S29 1-1 slow (984.0, 527.7) | 8.6 | Weak idea NSC0689. No match in S2 1-1, which held all its orbits (refloor): counts against it. | survey-b |
 | C49 | S60 1-1 slow (221.3, 665.3) | 8.5 | No match in S20 1-1, which held all its orbits, with either search setting (refloor): counts against it. | chip-gap |
 | C50 | S20 1-2 slow (435.5, 352.7) | 8.5 | A weak link to S47 1-2 (1208.2, 258.5) S/N 7.8, 0.066 expected by chance. Weak idea GCT0346. | survey-j, linker |
@@ -701,7 +736,7 @@ A peak is not an object. In the fast range from about 14 px/day on, roughly 1.2 
 | C55 | S38 1-1 slow (1887.8, 1399.4) | 8.2 | A possible link with S11 1-1 (1893.9, 1620.4) S/N 7.2; no match in S65 1-1 (weak test). Weak idea 2025 JK12. | survey-d |
 | C56 | S3 1-1 slow (1311.0, 1565.8) | 8.2 | Doubtful: one faint DECam source on two nights of September 2018 moves as TESS asks, but looks double, and S30 1-1 shows nothing in the box that holds all its orbits. Weak ideas 2026 GJ131, GCT0128. | survey-c |
 | C57 | S2 1-2 fast (1068.8, 1588.0) | 8.2 | Weak. | survey-h |
-| C58 | S10 1-1 fast (630.0, 773.1) | 8.2 | A possible link with S37 1-1 fast (1215.6, 994.7) z 10.1, 21.4 au (worker H). No third sector yet; S102 1-3 would test it. | survey-h |
+| C58 | S10 1-1 fast (630.0, 773.1) | 8.2 | **Moved to A32.** | survey-h |
 | C59 | S86 1-3 fast (191.7, 1421.2) | 8.1 | 18.4 px/day, asteroid (30594) crosses: probably false. | lead |
 | C60 | S5 1-1 slow (415.7, 979.7) | 8.1 | **Moved to B36.** | survey-n |
 | C61 | S6 1-1 fast (661.3, 1824.6) | 8.1 | ZTF does not decide. No link in S33 1-1 or 1-2. | survey-e |
@@ -722,6 +757,8 @@ A peak is not an object. In the fast range from about 14 px/day on, roughly 1.2 
 | C76 | S69 1-4 slow (588.3, 2001.5) | 8.4 | Weak idea 2025 VE39. Not vetted. | survey-m |
 | C77 | S32 1-2 slow (365.0, 1019.4) | 8.2 | At the slow edge of the range, 1.5 px/day. Not followed up. | survey-d |
 | C78 | S71 2-4 slow (2020.5, 1025.0) | 8.1 | Near the CCD edge. Not vetted. | lead |
+| C79 | S67 1-4 slow (625.8, 1801.7) | 10.7 | Clean, point-like, both orbits. No link in 315 lists. Not checked by session K. | survey-h |
+| C80 | S67 1-4 slow (389.7, 1461.2) | 9.0 | Clean, point-like, both orbits. No link in 315 lists. Not checked by session K. | survey-h |
 
 ## D. Peaks tested and rejected (z 8 or more)
 
@@ -788,7 +825,7 @@ Most were rejected from the picture alone, by the worker who ran the field. D11,
 ## How this list was made
 
 - Read: the STATUS files, follow-up records, rules files, reviews, `ADVICE.md` and `FINDINGS.md` on main and `CORRECTIONS.md` on checker, on all branches. The claims "rule first" were compared with `git log`.
-- C and D come from the result files (JSON) of all branches: forward peaks that pass the cuts, z 8.0 or more, with no name from the pipeline's list. Every such peak is in A, B, C or D, or is a further sector of one. S2 1-3 slow (1622.7, 1511.5) has z 7.97 and is kept because it was tested. B also holds objects below z 8 that were identified by hand.
+- C and D come from the result files (JSON) of all branches: forward peaks that pass the cuts, z 8.0 or more, with no name from the pipeline's list. Every such peak is in A, B, C or D, or is a further sector of one. S2 1-3 slow (1622.7, 1511.5) has z 7.97 and is kept because it was tested. Left out on purpose: 17 unmatched fast peaks of S44 1-1, a test chip in a cloud of Jupiter Trojans; the six strongest are catalogued objects (WIDER.md), the others were not examined. B also holds objects below z 8 that were identified by hand.
 - Numbers of the editions of 14:38 and 16:55 UTC are kept; rows that moved stay as pointers. The CSV has one more column than the 14:38 edition, `main_doubt`.
 - **For reviewers who work blind:** this page holds results of other sessions. Read it after your own verdict.
 - **Not done here:** no image was opened, no orbit was fitted, no outside list was searched again. A mistake in a primary file is a mistake here. Names in B without a number of tests were taken from the branch named.
