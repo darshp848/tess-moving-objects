@@ -20,6 +20,16 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; 13 single-image positions of our own on CFHT nights of 2008 and 2009 (rule first); seven unlinked positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others in 2025-26; a Centaur orbit |
 
+## 17:40 UTC. The two bright fast peaks (S1 1-2, S29 1-1): DECam search gives no decision
+**Tested** (measurement agent, `review/bright2/README.md`; rule 16:58 before any exposure list): Legacy Surveys exposure lists along both tracks from 20 days before to 20 days after each sector (518 places, four lists each); then, as an extension written before pixels, the one-body orbit from the six TESS places carried to DECam exposures listed by CADC for other dates.
+**Came out.**
+- No DECam exposure lies on either track in the right weeks. By the rule: no decision for both.
+- The six TESS places of the two peaks fit one orbit (chi-square 5.6 for 12 numbers, 6 parameters; a 24.3, e 0.50, i 27.8, q 12.2 au). A lead, not a link.
+- On that orbit: 2018-10-22 z, the predicted place falls into a gap between chips (no decision). 2019-06-28 g: nothing found in the 86% of the 3 sigma region that is on chips, to g 22.1 at S/N 20, where the body would be S/N 50 or more. That leans against the one-body orbit as fitted; it says nothing about whether either peak is real. 2017 and 2025 exposures: the orbit is too loose (800 arcsec) or the images were not searched.
+- Two "candidates" of the first 2019 run were cosmic-ray tracks (the mask had not been used); found and voided by the agent itself.
+**Follows.** Still two **peaks**. Whether they are one body is open. A third TESS sector or the neighbouring chips can decide; that test is running in this session. The DECam exposures of 2017 and 2025 sit at an archive host that does not answer from this machine.
+**Not checked.** 23 of 26 DECam exposures of 2017 and all 20 of 2025; each peak on its own orbit outside its sector; SkyMapper; the TESS pixels.
+
 ## 17:05 UTC. Peak 2, CFHT images: a second measurement agrees to 0.004 arcsec; which of the 13 positions are safe
 **Tested** (second agent, `review/peak2/cfht2/README.md`, `compare.md`): the same 13 exposures from rounded places only, rule at 16:38 before pixels, own file closed at 16:58 before the first agent's numbers were opened. Own star matching, own quadratic tie to Gaia (96 to 166 stars, rms 0.007 to 0.025 arcsec), own multi-source fits, and a second estimator (empirical star image instead of a Gaussian).
 **Came out.**

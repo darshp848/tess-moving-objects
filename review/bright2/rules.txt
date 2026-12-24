@@ -25,3 +25,29 @@ FAIL for a track: at least two images on different nights that reach S/N 20 for 
 NO DECISION otherwise (no exposure, circle partly off the chip, too shallow).
 If found: Gaia DR3 tie at the date, header times, one orbit through my positions, then the other sector's track
 (same body if within the TESS place error of 20 arcsec plus the orbit error, and rate within 0.3 px/day), then JPL sb_ident.
+
+----------------------------------------------------------------------------------------------------------------------
+EXTENSION, written 2026-12-24T17:07:05Z, after the exposure lists and before any pixel.
+What happened: the viewer lists no DECam exposure within 3 hours on either track from 20 days before to 20 days after the
+sectors (518 places x 4 lists, no failed request). By the rule above both tracks are NO DECISION from the viewer.
+What I add: (a) my own orbit fit to the six TESS places as ONE body (tessorbit.py; TESS position from Horizons; 20 arcsec per place):
+chi-square 5.6 for 12 numbers and 6 parameters; a 24.3, e 0.50, i 27.8, q 12.2 au (heliocentric). (b) CADC SSOIS, asked with these
+elements for 2012-09 to 2026-12, lists DECam exposures on the orbit on 2018-10-22 (1, z), 2019-06-28 (1, g) and 2017-06 to 2017-10 (23).
+(c) Predicted places and formal error ellipses seen from Cerro Tololo (ext_predict.py, ext_predictions.json):
+2018-10-22 02:36 z: 325.8462 -40.7842, 1-sigma 48 x 11 arcsec (long axis PA 89); 2019-06-28 07:02 g: 344.3470 -36.6824, 259 x 16 (PA 71);
+2017: 770 to 840 x 16 to 29 arcsec (PA 91 to 98).
+
+Order and rule (each step's place is fixed before its pixels are read):
+ E1. 2018-10-22 z. Search region: the 3-sigma ellipse (144 x 33 arcsec half-axes) widened by 20 arcsec in every direction.
+     Candidate = star-like source (width 0.7 to 1.5 of the stars'), S/N >= 20, z between 19.0 and 21.3, no Gaia DR3 source within
+     1.5 arcsec, forced S/N < 3.5 at that sky place in at least one image of another night. Exactly one candidate = "found on
+     2018-10-22"; none, with the whole region on good pixels = the one-body orbit fails there; more than one = no decision.
+ E2. If E1 finds one: refit the orbit with that position added (0.2 arcsec) to the six TESS places; chi-square must stay
+     acceptable (p > 0.01). Then predict 2019-06-28 g: region = new 3-sigma ellipse widened by 5 arcsec (not smaller than
+     10 arcsec radius). Same candidate rule with g between 19.6 and 22.0. One candidate there = second night.
+ E3. Refit with both; predict the 2017 exposures the same way (3-sigma widened by 5 arcsec); same rule per image, and within a night
+     the motion between exposures must match the prediction to 15%.
+ "Confirmed from the ground" = sources on at least two nights passing this rule AND one orbit through my ground positions alone or
+ with the TESS places with chi-square p > 0.01. That would also say the two TESS peaks are one body, because the orbit used to find
+ the images is the one-body orbit: place within 20 arcsec and rate within 0.3 px/day in both sectors, tested with the ground orbit.
+ If E1 fails or cannot be reached (image not served), I say so and stop there, apart from the 2019 image under the E1 rule with its own ellipse.
