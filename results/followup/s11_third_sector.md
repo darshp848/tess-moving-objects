@@ -46,8 +46,11 @@ If set 1 misses and at least 18 of 20 sources of V 22.5 pass, the TESS object is
 
 ### What this means
 - The Sector 11 object is now a **linked candidate in three TESS epochs (2019, 2021, 2026)**. The third was a test with the rule pushed first.
-- The faint DECam source of 23 May 2018 lies on that orbit, so it is very probably the same object. It is still **one** ground night that passed a rule. "Confirmed from the ground" needs a second one. 15 February 2019 fits but passed no rule written before the look.
+- The faint DECam source of 23 May 2018 lies on that orbit, so it may well be the same object (but see the archive nights below). It is still **one** ground night that passed a rule. "Confirmed from the ground" needs a second one. 15 February 2019 fits but passed no rule written before the look.
 - Faint in ground images, bright in TESS, and fading fast: this fits light that is mostly spread out, as from dust. We have not seen that dust directly.
+
+### The archive nights again (rule 14 in `s11peak_rules.txt`, pushed 16:46 UTC before the run)
+All 13 other DECam and VST nights were summed along one common orbit each. **Not passed:** S/N 6.3, p 0.006 where 0.005 was needed, and only a third of the S/N expected from 23 May 2018. No single night passes at the place that the others give (24 August 2016: 0.2 where 7.6 is expected). So there is still one ground night only. This weakens the tie between that night's source and the TESS object, or the compact part of its light changes a lot. We cannot tell which.
 
 ### Not checked
 The 2026 sectors with a second code (the review session has written its own rule for this). Asteroids fainter than the catalogue used. Sector 90. The size of the source in 2026.
