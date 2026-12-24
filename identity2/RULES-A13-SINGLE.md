@@ -30,3 +30,14 @@ The list has nine exposures on eight nights (the rule text says eight exposures)
 | 26 Jan 2016 | a fixed star of z 19.8 lies in the region: does not pass |
 | 6 Feb 2016 | not deep enough (18% of planted sources found): does not count |
 | 3 Feb 2017 | a bright fixed source lies in the region: does not pass |
+
+## Orbit from the four passes, and rule for the second look, 16:26 UTC, before the second look
+One orbit fits the four nights with ZTF and TESS: residuals 0.10, 0.03, 0.04 and 0.03 arcsec, chi-square 0.7 for 8 numbers (errors 0.1 arcsec or more), prior 2.4 for 6. a 68.77 +- 0.02, e 0.5350 +- 0.0002, i 19.108, node 27.358, q 31.976 +- 0.002, r 37.576 au (Jan 2020, heliocentric; `results/A13_ground4.json`).
+The other exposures are measured again at the new places, same code and clauses, with a search region of 0.6 arcsec around the place (the first region was up to 28 x 6 arcsec). A pass now is a detection at a place known beforehand to 0.1 arcsec. The offsets of the first look at 24 Nov 2015 (second exposure) were seen before this was written, so that exposure is **not blind** and will be marked so.
+```
+   mosaic 151124084104-CCD3-z 2015-11-24 118.1 s k4m_151124_084104_ooi_zd_ls9.fits.fz 109.74253 +41.37836 [0.1, 0.1]
+   mosaic 151124084729-CCD1-z 2015-11-24 118.1 s k4m_151124_084729_ooi_zd_ls9.fits.fz 109.74245 +41.37840 [0.1, 0.1]
+   mosaic 64234-CCD2-z 2016-01-26 86.1 s k4m_160126_063207_ooi_zd_ls9.fits.fz 108.12675 +41.66668 [0.1, 0.1]
+   90prime 74240061-CCD3-g 2016-02-06 231.6 s ksb_160206_045351_ooi_g_ls9.fits.fz 107.84846 +41.65605 [0.1, 0.1]
+   mosaic 3106316-CCD1-z 2017-02-03 250.1 s k4m_170203_051656_ooi_zd_ls9.fits.fz 110.16309 +41.55193 [0.1, 0.0]
+```

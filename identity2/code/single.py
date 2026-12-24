@@ -72,6 +72,7 @@ def run(hits, J, times, d, nshift=200, seed=5):
         return IM[h['ccd']]
     with ThreadPoolExecutor(4) as p: list(p.map(lambda h: image(h['ccd'], h['layer'], d), hits))
     for h in hits:
+        IM.clear()
         try: I = im(h)
         except Exception as e: out.append({**h, 'error': repr(e)[:200]}); continue
         z, zs, nz = zp(I, h['filt']); o = peak(I, h['ra'], h['dec'], h['sig']); m0 = DEEP[h['filt']]; R = {**h, 'seeing': round(I['s'] * 2.355 * I['px'], 2), 'tie': I['tie'], 'zp_scatter': round(zs, 3), 'peak': o}
