@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 14:26 UTC, 24 December 2026. Running: S36 1-2.
+Updated 14:32 UTC, 24 December 2026. Running: S36 1-2.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -10,8 +10,8 @@ Updated 14:26 UTC, 24 December 2026. Running: S36 1-2.
 | Field | x, y | z | What |
 |---|---|---|---|
 | **S8 1-1 fast** | 1863.2, 1172.3 | 8.1 | **Unmatched, clean picture**: point-like (0.92), all segments positive, steady growth. 15.4 px/day, V about 22.6. RA 139.1531 Dec -8.8099 at BTJD 1529.709, -11.6 and +4.4 arcsec/h. No catalogued asteroid crosses the path (test of `review/reversed`, 3 px). In reach of ZTF. One sector: a peak, for session G |
-| **S34 1-3 slow** | 1133.3, 641.7 | 8.5 | **Probably 2026 GZ20** (arc 7 days). The peak lies 0.1 arcmin off that object's path, 110 days along it; distance 28.1 au here, 28.3 there; motion 7% slower. Found with `tools/m/shortarc.py`, 14:26 UTC. RA 132.5600 Dec 7.8537 at BTJD 2241.444. For session K |
-| S34 1-3 fast and slow | 1343.0, 1127.7 | 8.5, 7.6 | 2026 EH139 (arc 97 days): 2.2 arcmin from its computed place, the same motion. The pipeline's list matches within 5 px and so missed it |
+| **S34 1-3 slow** | 1133.3, 641.7 | 8.5 | **Is 2026 GZ20, a known object** (MPC arc 7 days, April 2026). It lies 0.1 arcmin off that orbit's path, 46 arcmin along it. One orbit fits the 11 MPC positions (rms 0.08 arcsec, 0.07 without TESS) and the TESS track (worst 9 arcsec); three moved controls fail. Session F's `ident.py` and its rule, unchanged; `results/part-b/ident/` |
+| S34 1-3 fast and slow | 1343.0, 1127.7 | 8.5, 7.6 | **Is 2026 EH139, a known object** (arc 97 days), 2.2 arcmin from its computed place. Same test: MPC rms 0.115 arcsec (0.113 without TESS), TESS within 10 arcsec, controls fail |
 | S34 1-3 fast | 286.4, 1828.9 | 8.1 | Clean point, steady growth, 15.4 px/day, V about 22.6. z below 8.5 at this speed: the asteroid-crossing warning applies (the crossing test gives 0.6 of z). RA 135.6025 Dec 0.0384 at BTJD 2241.414. One sector: a peak |
 | S34 1-3 fast | 1074.7, 8.7 | 9.1 | Star residue at the CCD's edge, two parts give all of it: drop |
 | S34 1-3 fast | 101.7, 1446.0 | 7.5 | Smeared, residue beside it in part 5: drop |
@@ -26,6 +26,7 @@ Updated 14:26 UTC, 24 December 2026. Running: S36 1-2.
 - **S28 1-4 against the boxes of the linking desk (z of 6.5 and up).** S1 1-4 slow (308, 1154) z 8.7, all allowed orbits on this CCD: **nothing in the box**, which counts against that peak. S1 1-4 slow (950, 1504) z 8.9: one peak in the box, (950, 1470), z 6.7, 4.42 px/day (0.2 below the box's speeds); the joint orbit decides. S1 1-4 fast (1123, 1221): two peaks of z 6.8 and 7.2 in a large box, as chance gives.
 - S28 1-4: the first try stopped on a dropped connection to JPL Horizons; the second resumed from the saved steps.
 - **S34 1-3 against three boxes of the linking desk** (S8 1-4 fast (1532, 1060), S7 1-3 fast (377, 1842), S7 1-4 fast (1712, 1679)): no peak of 7.5 in any of them. Peaks of 6.5 to 7.1: 5, 9 and 3, in large boxes, as chance gives.
+- `tools/m/shortarc.py` moves one-opposition objects along their own orbits and lists those that pass a peak. On my fields it named the two objects above and nothing for the other unmatched peaks. On session K's table of 13:17 UTC (406 peaks) and worker N's list it gave no match for a peak that K had left without one. Session K's own matcher does the same kind of shift.
 
 ## Fields
 Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects: median at 6 to 10, 10 to 14, 14 to 18 px/day (fast range) or at 1 to 2.7, 2.7 to 4.3, 4.3 to 6 (slow range).
