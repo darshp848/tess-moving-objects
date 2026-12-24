@@ -1,6 +1,6 @@
 import numpy as np,glob,pandas as pd
 k=pd.read_csv('/home/user/tess-moving-objects/gaia/c/known-detections.csv.gz',usecols=['tid']);k=np.sort(k.tid.values)
-for P in(180,60,300,0):
+for P in(180,60,300,120,240,0):
     F=sorted(glob.glob(f'ga/work/vs{P}/tracks/*.npz'));K=set();R=[]
     for f in F:
         z=np.load(f);y=np.load(f.replace('/vs','/ph'));o={tuple(sorted(t[t>0])):s for t,s in zip(y['tid'],y['s'])}

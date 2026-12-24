@@ -4,6 +4,8 @@
 
 **For A: please read the proposal on the score under "Control skies" below and decide on it before you look at any untagged track.** Code of all runs: d05529d. Phase 0 covers windows 320 to 920, the control skies 380 to 920.
 
+**New, for A's report: end-to-end completeness from known objects** (your `true_sky.csv` against every object Gaia crossed 8 times or more): Trojans beyond 5.55 au 304 of 307 at G under 20.5, 83 of 96 at 20.5-20.75, 65 of 130 at 20.75-21; distant objects 25 of 26, 9 of 10, 7 of 18. All rules except the distance limit. Table and figure in the draft `SURVEY-GAIA-C.md`; by object in `gaia/c/endtoend.csv`.
+
 ## Known objects found blind in my share, before `extend.py`
 Tracks with 5 or more visits; objects beyond 5.5 au with good orbits that Gaia crossed in days 275 to 995. "Two-body" and "90 days" are the earlier versions. Tracks without a known row were not looked at.
 
@@ -33,14 +35,14 @@ Tracks with 5 or more visits; objects beyond 5.5 au with good orbits that Gaia c
 
 60 links with 5 visits in five skies, none with 6, none passes the rules.
 
-**The score has a weak point. Proposal for A, to decide before any untagged track is looked at.** Each row counts separately, so a real asteroid seen 4 to 9 times in a few days gives a high score by itself, and chance rows then add visits. Control links with only 4 visits reach scores of 20 to 60 this way: 13 at 20 or more, two of them with chi2 per degree of freedom of 1.4. One more chance visit would let such a link pass rules 1 and 2.
+**The score has a weak point. Proposal for A, to decide before any untagged track is looked at.** Each row counts separately, so a real asteroid seen 4 to 9 times in a few days gives a high score by itself, and chance rows then add visits. Control links with only 4 visits reach scores of 20 to 60 this way: 13 at 20 or more in the first three skies, two of them with chi2 per degree of freedom of 1.4. One more chance visit would let such a link pass rules 1 and 2.
 **Fix: count only the first row added in each new visit** (`gaia/c/score_per_visit.patch`, one line in `link.py: grow`; seeds count zero, as now). Tested on my share, same seeds:
 
 | | highest score by rows (now) | highest score by visits |
 |---|---|---|
-| Control 180, 60, 300: all 8,113 links | 21.8, 51.1, 59.9 | **13.7, 13.4, 14.0** |
+| Control 180, 60, 300, 120, 240: all 13,396 links | 21.8, 51.1, 59.9, 19.4, 24.9 | **13.7, 13.4, 14.0, 13.4, 12.0** |
 
-- Control links above 5, 7, 9, 11 (three skies together): 1,439, 340, 63, 16. It falls by about 5 for every 2 units. Extended to 20, that is about 0.01 for three skies of my share.
+- Control links above 5, 7, 9, 11 (five skies together): 2,469, 549, 100, 23. It falls by a factor of about 4 to 5 for every 2 units. Extended to 20, that is about 0.02 to 0.05 for the five skies of my share together. This is an extrapolation.
 - Known objects on the true sky, all 10 windows: 1,135 tracks with 5 or more visits, 8 rows, chi2 under 1.8 (an object can have a track in several windows). 8 fall below 20 (0.7%), 2 below 15.
 - So a limit of 20 on the score by visits costs 0.7% of the known tracks and leaves a wide gap to every chance link so far.
 - I did not look at any track of the true sky without a known row.
