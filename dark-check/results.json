@@ -1,0 +1,440 @@
+{
+ "warning": "No astronomer has checked this. Pass does not prove a dark companion; fail does not prove a pair.",
+ "known_answers": {
+  "5098635773927579904": [
+   72,
+   87.7,
+   7714.9,
+   712.5
+  ],
+  "4762746409139644800": [
+   73,
+   55.6,
+   140.1,
+   48.2
+  ],
+  "3650696298653138432": [
+   51,
+   51.4,
+   3219.3,
+   359.5
+  ],
+  "columns": "transits, orbit chi2, BIC vs single+scan, BIC vs jerk+scan; every number equal to the published one"
+ },
+ "six_stars": [
+  {
+   "id": "1627721240008525184",
+   "transits": 65,
+   "P": {
+    "chi2": 63.41,
+    "red_chi2": 1.196,
+    "period_yr": 15.0,
+    "ecc": 0.6537,
+    "Tp": 14.336,
+    "scan357": {
+     "single_chi2": 460.3,
+     "single_dBIC": 327.5,
+     "jerk_chi2": 159.4,
+     "jerk_dBIC": 92.7
+    },
+    "E_2to7": {
+     "single_chi2": 442.3,
+     "single_dBIC": 337.6,
+     "jerk_chi2": 152.8,
+     "jerk_dBIC": 112.3
+    },
+    "T_357_time": {
+     "single_chi2": 341.1,
+     "single_dBIC": 252.9,
+     "jerk_chi2": 88.0,
+     "jerk_dBIC": 58.1
+    },
+    "no_scan": {
+     "single_chi2": 3260.2,
+     "single_dBIC": 2642.6,
+     "jerk_chi2": 185.5,
+     "jerk_dBIC": 89.5
+    }
+   },
+   "W": {
+    "chi2": 62.68,
+    "red_chi2": 1.183,
+    "period_yr": 186.243,
+    "ecc": 0.9354,
+    "Tp": -0.598,
+    "scan357": {
+     "single_chi2": 460.3,
+     "single_dBIC": 332.0,
+     "jerk_chi2": 159.4,
+     "jerk_dBIC": 94.3
+    },
+    "E_2to7": {
+     "single_chi2": 442.3,
+     "single_dBIC": 341.9,
+     "jerk_chi2": 152.8,
+     "jerk_dBIC": 113.8
+    },
+    "T_357_time": {
+     "single_chi2": 341.1,
+     "single_dBIC": 256.3,
+     "jerk_chi2": 88.0,
+     "jerk_dBIC": 59.0
+    },
+    "no_scan": {
+     "single_chi2": 3260.2,
+     "single_dBIC": 2674.6,
+     "jerk_chi2": 185.5,
+     "jerk_dBIC": 91.4
+    }
+   },
+   "P_min": 92.7,
+   "W_min": 94.3,
+   "verdict": "pass"
+  },
+  {
+   "id": "2063403654534294784",
+   "transits": 84,
+   "P": {
+    "chi2": 107.62,
+    "red_chi2": 1.495,
+    "period_yr": 15.0,
+    "ecc": 0.7326,
+    "Tp": 14.52,
+    "scan357": {
+     "single_chi2": 5066.0,
+     "single_dBIC": 3313.0,
+     "jerk_chi2": 435.4,
+     "jerk_dBIC": 232.6
+    },
+    "E_2to7": {
+     "single_chi2": 4166.6,
+     "single_dBIC": 2737.8,
+     "jerk_chi2": 321.4,
+     "jerk_dBIC": 182.9
+    },
+    "T_357_time": {
+     "single_chi2": 3564.6,
+     "single_dBIC": 2335.0,
+     "jerk_chi2": 171.6,
+     "jerk_dBIC": 82.7
+    },
+    "no_scan": {
+     "single_chi2": 8744.4,
+     "single_dBIC": 5747.4,
+     "jerk_chi2": 757.1,
+     "jerk_dBIC": 421.2
+    }
+   },
+   "W": {
+    "chi2": 103.6,
+    "red_chi2": 1.439,
+    "period_yr": 220.11,
+    "ecc": 0.9603,
+    "Tp": -0.42,
+    "scan357": {
+     "single_chi2": 5066.0,
+     "single_dBIC": 3444.4,
+     "jerk_chi2": 435.4,
+     "jerk_dBIC": 243.9
+    },
+    "E_2to7": {
+     "single_chi2": 4166.6,
+     "single_dBIC": 2845.9,
+     "jerk_chi2": 321.4,
+     "jerk_dBIC": 191.3
+    },
+    "T_357_time": {
+     "single_chi2": 3564.6,
+     "single_dBIC": 2427.5,
+     "jerk_chi2": 171.6,
+     "jerk_dBIC": 87.1
+    },
+    "no_scan": {
+     "single_chi2": 8744.4,
+     "single_dBIC": 5974.3,
+     "jerk_chi2": 757.1,
+     "jerk_dBIC": 440.9
+    }
+   },
+   "P_min": 232.6,
+   "W_min": 243.9,
+   "verdict": "pass"
+  },
+  {
+   "id": "2769988000201399168",
+   "transits": 54,
+   "P": {
+    "chi2": 48.1,
+    "red_chi2": 1.145,
+    "period_yr": 15.0,
+    "ecc": 0.7792,
+    "Tp": 14.526,
+    "scan357": {
+     "single_chi2": 3578.8,
+     "single_dBIC": 3078.7,
+     "jerk_chi2": 459.9,
+     "jerk_dBIC": 371.6
+    },
+    "E_2to7": {
+     "single_chi2": 1876.1,
+     "single_dBIC": 1616.1,
+     "jerk_chi2": 410.7,
+     "jerk_dBIC": 352.5
+    },
+    "T_357_time": {
+     "single_chi2": 3181.9,
+     "single_dBIC": 2756.2,
+     "jerk_chi2": 263.8,
+     "jerk_dBIC": 224.2
+    },
+    "no_scan": {
+     "single_chi2": 5241.9,
+     "single_dBIC": 4506.9,
+     "jerk_chi2": 570.6,
+     "jerk_dBIC": 444.2
+    }
+   },
+   "W": {
+    "chi2": 43.69,
+    "red_chi2": 1.04,
+    "period_yr": 300.0,
+    "ecc": 0.977,
+    "Tp": -0.475,
+    "scan357": {
+     "single_chi2": 3578.8,
+     "single_dBIC": 3394.6,
+     "jerk_chi2": 459.9,
+     "jerk_dBIC": 412.2
+    },
+    "E_2to7": {
+     "single_chi2": 1876.1,
+     "single_dBIC": 1781.7,
+     "jerk_chi2": 410.7,
+     "jerk_dBIC": 388.7
+    },
+    "T_357_time": {
+     "single_chi2": 3181.9,
+     "single_dBIC": 3037.0,
+     "jerk_chi2": 263.8,
+     "jerk_dBIC": 247.5
+    },
+    "no_scan": {
+     "single_chi2": 5241.9,
+     "single_dBIC": 4969.6,
+     "jerk_chi2": 570.6,
+     "jerk_dBIC": 494.6
+    }
+   },
+   "P_min": 371.6,
+   "W_min": 412.2,
+   "verdict": "pass"
+  },
+  {
+   "id": "3613605854438077568",
+   "transits": 57,
+   "P": {
+    "chi2": 70.44,
+    "red_chi2": 1.565,
+    "period_yr": 15.0,
+    "ecc": 0.8431,
+    "Tp": 14.208,
+    "scan357": {
+     "single_chi2": 8058.5,
+     "single_dBIC": 5099.1,
+     "jerk_chi2": 642.7,
+     "jerk_dBIC": 377.7
+    },
+    "E_2to7": {
+     "single_chi2": 3973.5,
+     "single_dBIC": 2513.7,
+     "jerk_chi2": 392.4,
+     "jerk_dBIC": 242.1
+    },
+    "T_357_time": {
+     "single_chi2": 4958.9,
+     "single_dBIC": 3143.2,
+     "jerk_chi2": 400.0,
+     "jerk_dBIC": 246.9
+    },
+    "no_scan": {
+     "single_chi2": 9281.0,
+     "single_dBIC": 5855.9,
+     "jerk_chi2": 743.5,
+     "jerk_dBIC": 417.8
+    }
+   },
+   "W": {
+    "chi2": 54.98,
+    "red_chi2": 1.222,
+    "period_yr": 288.322,
+    "ecc": 0.998,
+    "Tp": -0.709,
+    "scan357": {
+     "single_chi2": 8058.5,
+     "single_dBIC": 6547.0,
+     "jerk_chi2": 642.7,
+     "jerk_dBIC": 493.2
+    },
+    "E_2to7": {
+     "single_chi2": 3973.5,
+     "single_dBIC": 3227.6,
+     "jerk_chi2": 392.4,
+     "jerk_dBIC": 312.6
+    },
+    "T_357_time": {
+     "single_chi2": 4958.9,
+     "single_dBIC": 4034.2,
+     "jerk_chi2": 400.0,
+     "jerk_dBIC": 318.8
+    },
+    "no_scan": {
+     "single_chi2": 9281.0,
+     "single_dBIC": 7523.4,
+     "jerk_chi2": 743.5,
+     "jerk_dBIC": 551.4
+    }
+   },
+   "P_min": 377.7,
+   "W_min": 493.2,
+   "verdict": "pass"
+  },
+  {
+   "id": "4557113343632888704",
+   "transits": 143,
+   "P": {
+    "chi2": 133.53,
+    "red_chi2": 1.019,
+    "period_yr": 15.0,
+    "ecc": 0.6488,
+    "Tp": 0.524,
+    "scan357": {
+     "single_chi2": 6365.1,
+     "single_dBIC": 6108.3,
+     "jerk_chi2": 722.3,
+     "jerk_dBIC": 592.5
+    },
+    "E_2to7": {
+     "single_chi2": 6163.6,
+     "single_dBIC": 5940.4,
+     "jerk_chi2": 665.3,
+     "jerk_dBIC": 566.3
+    },
+    "T_357_time": {
+     "single_chi2": 5384.0,
+     "single_dBIC": 5175.6,
+     "jerk_chi2": 643.3,
+     "jerk_dBIC": 544.7
+    },
+    "no_scan": {
+     "single_chi2": 10709.6,
+     "single_dBIC": 10340.7,
+     "jerk_chi2": 953.3,
+     "jerk_dBIC": 789.3
+    }
+   },
+   "W": {
+    "chi2": 128.8,
+    "red_chi2": 0.983,
+    "period_yr": 147.846,
+    "ecc": 0.9238,
+    "Tp": 0.459,
+    "scan357": {
+     "single_chi2": 6365.1,
+     "single_dBIC": 6231.3,
+     "jerk_chi2": 722.3,
+     "jerk_dBIC": 608.4
+    },
+    "E_2to7": {
+     "single_chi2": 6163.6,
+     "single_dBIC": 6059.6,
+     "jerk_chi2": 665.3,
+     "jerk_dBIC": 581.1
+    },
+    "T_357_time": {
+     "single_chi2": 5384.0,
+     "single_dBIC": 5280.0,
+     "jerk_chi2": 643.3,
+     "jerk_dBIC": 559.2
+    },
+    "no_scan": {
+     "single_chi2": 10709.6,
+     "single_dBIC": 10546.1,
+     "jerk_chi2": 953.3,
+     "jerk_dBIC": 809.6
+    }
+   },
+   "P_min": 592.5,
+   "W_min": 608.4,
+   "verdict": "pass"
+  },
+  {
+   "id": "6101159755902291968",
+   "transits": 69,
+   "P": {
+    "chi2": 58.96,
+    "red_chi2": 1.034,
+    "period_yr": 6.805,
+    "ecc": 0.6947,
+    "Tp": 2.327,
+    "scan357": {
+     "single_chi2": 111702.7,
+     "single_dBIC": 107921.7,
+     "jerk_chi2": 7664.8,
+     "jerk_dBIC": 7365.3
+    },
+    "E_2to7": {
+     "single_chi2": 84375.1,
+     "single_dBIC": 81529.5,
+     "jerk_chi2": 2818.2,
+     "jerk_dBIC": 2705.5
+    },
+    "T_357_time": {
+     "single_chi2": 37123.3,
+     "single_dBIC": 35851.2,
+     "jerk_chi2": 3143.0,
+     "jerk_dBIC": 3019.5
+    },
+    "no_scan": {
+     "single_chi2": 140288.1,
+     "single_dBIC": 135529.8,
+     "jerk_chi2": 9114.9,
+     "jerk_dBIC": 8741.7
+    }
+   },
+   "W": {
+    "chi2": 58.96,
+    "red_chi2": 1.034,
+    "period_yr": 6.805,
+    "ecc": 0.6947,
+    "Tp": 2.327,
+    "scan357": {
+     "single_chi2": 111702.7,
+     "single_dBIC": 107921.7,
+     "jerk_chi2": 7664.8,
+     "jerk_dBIC": 7365.3
+    },
+    "E_2to7": {
+     "single_chi2": 84375.1,
+     "single_dBIC": 81529.5,
+     "jerk_chi2": 2818.2,
+     "jerk_dBIC": 2705.5
+    },
+    "T_357_time": {
+     "single_chi2": 37123.3,
+     "single_dBIC": 35851.2,
+     "jerk_chi2": 3143.0,
+     "jerk_dBIC": 3019.5
+    },
+    "no_scan": {
+     "single_chi2": 140288.1,
+     "single_dBIC": 135529.8,
+     "jerk_chi2": 9114.9,
+     "jerk_dBIC": 8741.7
+    }
+   },
+   "P_min": 7365.3,
+   "W_min": 7365.3,
+   "verdict": "pass"
+  }
+ ]
+}
