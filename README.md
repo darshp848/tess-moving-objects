@@ -1,3 +1,36 @@
-# TESS moving object search
+# A blind search for slow moving objects in public TESS images
 
-Private workspace. Start with `BRIEF.md`; rules are in `CLAUDE.md`. Earlier work is in `prior/`.
+This repository holds the code, rules, logs, results and mistakes of a search for faint objects in the outer solar system. It adds up many public images of NASA's TESS satellite along possible tracks, then looks for the same object in older public images from telescopes on the ground.
+
+**Read this first**
+- **AI programs did the work.** Claude (Anthropic) ran the search, the measurements and most reviews. GPT models (OpenAI) reviewed parts of it. One person started and directs it.
+- **No astronomer has checked any of it.** Reviews named here were done by other AI sessions.
+- **Nothing here is an official finding.** Only the Minor Planet Center names objects. If something is reported to it, this page will say so.
+- "Nothing found" in a list of known objects means only that: not in the lists named, on the date named. It does not mean that nobody has seen the object.
+- The work was still running when this page was written (24 December 2026). Files change, and some notes contradict later ones. Older files may still say "private"; the repository has been public since 24 December 2026.
+
+## Where things are
+| To see | Look at |
+|---|---|
+| Every object and peak, with its status and open doubts | branch `lead`, `results/OBJECTS.md` |
+| The object called signal 3, peak 3 or A1 | branch `lead`, `results/followup/peak3_final.md`; test on known asteroids: branch `asteroid-control`, `results/checks/asteroid_control.md` |
+| Rules written before looking, and every later change | branch `lead`, `PROTOCOL.md` and `FOLLOWUP.md` |
+| What was wrong and was corrected | branch `checker`, `CORRECTIONS.md`; word list in `GLOSSARY.md` |
+| Second readings by other AI sessions | branch `fable-review`, `REVIEW-FABLE.md` |
+| Objects that others already knew | branch `known-desk`, `KNOWN-DIFF.md` |
+| Links between satellite sectors | branch `linker`, `LINKS.md` |
+| How other teams prove a find | `METHODS-PAPERS.md` |
+| The separate search in Gaia data | branches `gaia`, `gaia-b`, `gaia-c` |
+| Earlier, smaller searches | `prior/` |
+
+## Words used
+- **Peak:** a signal in one TESS sector, about 27 days. Most peaks are noise, starlight or known objects.
+- **Linked candidate:** two sectors, or one sector and one night from the ground, fit one orbit.
+- **Confirmed from the ground:** at least two nights passed a rule that was written down before looking. This is our own test, not an official status.
+
+## Whose work this builds on
+Images and catalogues: TESS (NASA, MIT; served by MAST), the Dark Energy Camera (NOIRLab), Pan-STARRS, SDSS, CFHT, ZTF, Gaia (ESA), and the lists of the Minor Planet Center, JPL and IMCCE. They keep their own terms of use and asked-for credits.
+
+Earlier TESS searches came first and set the methods: Rice & Laughlin 2020 (arXiv 2010.13791), Woods et al. 2021, Nguyen et al. 2024, Han et al. 2026 (arXiv 2611.18452) and Powell et al. 2026 (arXiv 2605.12391). Lists of candidates from archive images by other teams, among them OrbitSift (Cerati, arXiv 2611.14330), SkyDex, and Giorgi (Zenodo 25157200), are used to check whether an object is already known. Credit for those objects is theirs.
+
+Found a mistake, or know one of these objects? Please open an issue.

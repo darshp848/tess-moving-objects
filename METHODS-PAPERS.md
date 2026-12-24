@@ -1,6 +1,6 @@
 # Methods from papers, checked against the papers (24 December 2026, 14:55 UTC)
 
-Collected by the assistant while reading work with Texas A&M authors and its neighbours. Each number below was read in the paper itself. Use what helps; nothing here changes a rule that is already written.
+Collected by the assistant while reading papers near this work. Each number below was read in the paper itself. Use what helps; nothing here changes a rule that is already written.
 
 ## Positions and times from DECam
 - **Color shift by the atmosphere** (Bernstein et al. 2017, arXiv 1703.01679, Eq. 21, Table 3): shift = K x (color difference in g-i) x tan(zenith angle), towards the zenith. K in mas per mag: g 45.0, r 8.4, i 3.2, z 1.4, Y 1.1. Exposures of 30 s carry 10 to 30 mas of turbulence; it falls with the root of the exposure time.
