@@ -1,6 +1,6 @@
 # Peak 3 (S23 1-2): nights that show it alone, outside DECam and CFHT
 
-Session A, 24 December 2026. Nothing was sent to anyone. The full report with all checks and failures is `results/archive/peak3/RESULTS.md`. This page holds the positions.
+Session A, 24 December 2026. The measurements were made by AI agents; no astronomer has reviewed them. The owner sent the 11 DECam positions of this object to the Minor Planet Center on 24 December 2026, no answer yet. **The six nights on this page were not sent.** The full report with all checks and failures is `results/archive/peak3/RESULTS.md`. This page holds the positions.
 
 **Result: six nights pass a rule that was pushed before any pixel was read: SDSS 2004-12-15 and five Pan-STARRS nights from 2010 to 2014.** One orbit fits them and the 11 DECam positions (chi2 19.7; the DECam positions alone give 12.8; 12 numbers were added). The arc now runs from December 2004 to April 2024.
 
@@ -42,8 +42,17 @@ PS1 image names (skycell.filter.MJD_seconds):
 ## Subaru
 Subaru images show the place and are deep enough (S/N about 25 in 2018, 15 in 2025), but they need an account. None was made. Exact frames: `results/archive/peak3/WANTED-subaru.md`.
 
+## Other archives asked later the same day
+- **Isaac Newton WFC:** nine R images of 90 s from 11 and 12 May 2014, but the place is 19.6' to 20.3' north of the centre of a field 34' wide. Just outside. Images of 17 February 2011 miss it in the same way.
+- **Kiso Schmidt KWFC, 2013-02-11:** 13 i images of 300 s hold the place, with an expected S/N of about 1 each, so about 4 together. Pixels not asked for.
+- **Subaru Suprime-Cam** (2000 to 2017): none. **Rubin alerts of 2026:** no data within 1 deg of the path.
+- **OrbitSift** (Cerati 2026, arXiv 2611.14330): the nearest of 11,018 published positions is 0.20 deg away (GCT0319), so not this object.
+
+## Where to point in 2027
+`results/archive/peak3_finding_2027.csv`: place, motion, error, brightness, angle to sun and moon every 5 days (seen from Hawaii).
+
 ## Limits
 - 2011-03-25 passes narrowly (width 0.61 of the stars; the limit is 0.60).
 - SDSS is a catalogue entry tied again to Gaia. Its frames could not be fetched.
 - Las Cumbres 2020-06-12 (S/N 3.9) and ESO WFI 2016-04-07 (S/N 4.8) stay below the limit.
-- SkyBoT lists no known object within 194" on the six nights.
+- SkyBoT was asked again with a circle of 0.6 deg around each of the six nights (`peak3/skybot_wide.json`): the circles held 9, 6, 4, 7, 3 and 6 known objects, so the service did look. None is within 180". The nearest is 2015 MY43 (V 22.2), 194" away on 2014-05-05.

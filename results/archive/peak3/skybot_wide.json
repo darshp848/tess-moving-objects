@@ -72,9 +72,15 @@
 {
 "image": "2014-05-05",
 "jd": 2456782.777002315,
-"error": "ConnectionError",
-"n_in_0p6deg": null,
-"within_180arcsec": null,
-"nearest": null
+"error": "",
+"n_in_0p6deg": 6,
+"within_180arcsec": [],
+"nearest": {
+"Num": null,
+"Name": "2015 MY43",
+"VMag (mag)": 22.2,
+"d (arcsec)": 194.364,
+"Err (arcsec)": 1.235
+}
 }
 ]

@@ -2,3 +2,5 @@
 2010-02-21  known objects in 0.6 deg: 6 within 180": [] nearest: ('2004 AX6', 427.53, 20.4)
 2011-03-25  known objects in 0.6 deg: 4 within 180": [] nearest: ('2007 MV1', 474.981, 20.6)
 2012-03-14  known objects in 0.6 deg: 7 within 180": [] nearest: ('2014 TT88', 295.609, 20)
+2012-04-01  known objects in 0.6 deg: 3 within 180": [] nearest: ('2017 JC5', 925.636, 21.3)
+2014-05-05 ConnectionError known objects in 0.6 deg: None within 180": None nearest: None

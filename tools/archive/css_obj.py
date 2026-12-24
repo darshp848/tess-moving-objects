@@ -12,10 +12,13 @@ if sys.argv[2] == 'places':
         g.write('night,source,field,images,exposure_s,middle_utc,ra_deg,dec_deg,error_axis1_arcsec,error_axis2_arcsec,motion_E_arcsec_h,motion_N_arcsec_h,G_expected,search_radius_arcsec\n')
         for k, p in zip(K, P): X = N[k]; g.write(f"{Time(k[0] + .7, format='jd').iso[:10]},{k[1]},{k[2]},{len(X)},{X[0]['exp']:.0f},{Time(p['jd'], format='jd').iso[:19]},{p['ra']:.5f},{p['dec']:.5f},{p['axes'][0]:.2f},{p['axes'][1]:.2f},{p['rateE']:.2f},{p['rateN']:.2f},{G(p['jd']):.2f},{rad}\n")
     print(nm, 'nights', len(K), 'images', sum(len(N[k]) for k in K)); sys.exit()
-import css; k0, n0 = int(sys.argv[2]), int(sys.argv[3]); out = R + f'css_{nm}_{k0}of{n0}.json'; D = json.load(open(out)) if os.path.exists(out) else []; done = {(d['key'][0], d['key'][1], d['key'][2]) for d in D}; W = '/tmp/claude-0/s/710951617327/scratchpad/css/'
+import css; k0, n0 = int(sys.argv[2]), int(sys.argv[3]); out = R + f'css_{nm}_{k0}of{n0}.json'; D = json.load(open(out)) if os.path.exists(out) else []; import glob; done = {tuple(d['key']) for g_ in glob.glob(R + f'css_{nm}_*of*.json') for d in json.load(open(g_)) if d['state'] == 'ok'}; D = [d for d in D if d['state'] == 'ok']; W = '/tmp/claude-0/s/710951617327/scratchpad/css/'
 def wh(J): a, d = eph.sky(F, np.asarray(J), '568')[:2]; return np.ravel(a), np.ravel(d)
+LB = {tuple(d['key']): d['state'] for g_ in glob.glob(R + f'cssok_{nm}_*.json') for d in json.load(open(g_))}; K = [k for k in K if LB.get(k) != 'wrong'] + [k for k in K if LB.get(k) == 'wrong']     # nights with a wrong time label last
 for i, k in enumerate(K):
-    if i % n0 != k0 or k in done: continue
+    if k in done: continue
+    try: os.close(os.open(W + f'claim_{nm}_{k[0]}_{k[1]}_{k[2]}', os.O_CREAT | os.O_EXCL))     # another process has this night
+    except FileExistsError: continue
     X = N[k]; t = time.time()
     try: r = css.night(X, [(v['ra'], v['dec']) for v in X], wh, src=k[1], rad=rad, refs=k[1] == 'catalina_lemmon', save=W + f'ctl_{nm}_{k[0]}_{k[1]}_{k[2]}.npz')
     except Exception as e: r = dict(state='program error ' + repr(e)[:150])

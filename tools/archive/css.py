@@ -2,12 +2,16 @@
 Every flux is a fit of the star shape at a fixed place of the sky. The light that is always there is measured the same way in images of other nights and subtracted."""
 import os, io, sys, json, time, hashlib, warnings, numpy as np, requests, meas; from astropy.io import fits; from astropy.wcs import WCS; from astropy.time import Time; from scipy.optimize import least_squares; from scipy.ndimage import median_filter; from concurrent.futures import ThreadPoolExecutor
 warnings.filterwarnings('ignore'); DIR = '/tmp/claude-0/s/710951617327/scratchpad/css/'; os.makedirs(DIR, exist_ok=True); H = 6; oy, ox = np.mgrid[-H:H + 1, -H:H + 1]; SUB = (np.arange(3) - 1) / 3.
+import threading; _loc = threading.local()
+def sess():
+    if not hasattr(_loc, 's'): _loc.s = requests.Session()
+    return _loc.s
 def fetch(url, ra, de, size=10.):
     f = DIR + hashlib.md5(f'{url}{ra:.4f}{de:.4f}{size}'.encode()).hexdigest()[:16] + '.fits'
     if os.path.exists(f): return f
     for k in range(5):
         try:
-            z = requests.get(url, params=dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', size=f'{size:.2f}arcmin', format='fits'), timeout=90)
+            z = sess().get(url, params=dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', size=f'{size:.2f}arcmin', format='fits'), timeout=90)
             if z.ok and z.content[:6] == b'SIMPLE': open(f + '.p', 'wb').write(z.content); os.replace(f + '.p', f); return f
         except requests.RequestException: pass
         time.sleep(2 + 3 * k)
@@ -54,10 +58,20 @@ class Img:
         ra, de = np.ravel(ra), np.ravel(de); X, Y = s.w.all_world2pix(ra, de, 0); X, Y = X + s.dx, Y + s.dy; u, v = np.round(X).astype(int), np.round(Y).astype(int); ny, nx = s.a.shape; ok = (u > H) & (u < nx - H - 1) & (v > H) & (v < ny - H - 1); u, v = np.where(ok, u, H), np.where(ok, v, H); X, Y = np.where(ok, X, u), np.where(ok, Y, v); I = (v[:, None, None] + oy, u[:, None, None] + ox); q = s.d[I]; b = s.bad[I]; p = s.p.copy(); p[0] *= wide
         P = psf(ox[None] - (X - u)[:, None, None], oy[None] - (Y - v)[:, None, None], p) if len(X) < 60 else s.table(wide, X - u, Y - v); W = ~b / s.sd ** 2; n = (P * P * W).sum((1, 2)); f = (P * q * W).sum((1, 2)) / np.maximum(n, 1e-30); full = (P * ~b).sum((1, 2)) / P.sum((1, 2)); k = 10 ** (.4 * (22 - s.zp)) if False else 10 ** (-.4 * (s.zp - 22)); f, e = f * k, k / np.sqrt(np.maximum(n, 1e-30)); return np.where(ok & (full > .8), f, np.nan), np.where(ok & (full > .8), e, np.nan)
 _g = {}
+def gaia(ra, de, r=.15):
+    f = f'{DIR}../gaia_{ra:.3f}_{de:+.3f}_{r}.npy'
+    if os.path.exists(f): return np.load(f)
+    for k in range(3):     # same table (Gaia DR3, I/355/gaiadr3) at the Harvard copy of VizieR: 3 s instead of up to 50 s
+        try:
+            z = sess().get(f'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/355/gaiadr3&-c={ra:.4f}{de:+.4f}&-c.rm={r*60:.1f}&-out=RA_ICRS,DE_ICRS,pmRA,pmDE,Gmag,BP-RP,RUWE&-out.max=50000&Gmag=%3C21', timeout=40); a = np.array([[float(x) if x.strip() else np.nan for x in l.split('\t')] for l in z.text.splitlines() if l[:1].isdigit() and l.count('\t') == 6])
+            if len(a) > 3: a = a[np.isfinite(a[:, 2])]; np.save(f, a); return a
+        except (requests.RequestException, ValueError): pass
+        time.sleep(2)
+    return meas.gaia(ra, de, r)
 def GA(r, d):
     for (a, b), v in _g.items():
         if np.hypot((a - r) * np.cos(np.radians(d)), b - d) < .03: return v
-    _g[(r, d)] = v = meas.gaia(round(r, 2), round(d, 2), .15); return v
+    _g[(r, d)] = v = gaia(round(r, 2), round(d, 2)); return v
 def listing(ra, de, a, b, src='catalina_lemmon', rad=.5):
     for k in range(5):
         try:
@@ -67,8 +81,9 @@ def listing(ra, de, a, b, src='catalina_lemmon', rad=.5):
         time.sleep(2 + 3 * k)
     return []
 NT = int(os.environ.get('CSS_THREADS', 2))
+_ex = ThreadPoolExecutor(NT)
 def loadall(L, ra, de, n=NT):
-    with ThreadPoolExecutor(n) as ex: F = list(ex.map(lambda v: fetch(v['cutout'], ra, de), L))
+    for ex in (_ex,): F = list(ex.map(lambda v: fetch(v['cutout'], ra, de), L))
     out = []
     for f, v in zip(F, L):
         if f is None: continue
