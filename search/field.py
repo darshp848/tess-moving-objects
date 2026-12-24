@@ -24,15 +24,15 @@ def tidy(sec, cam, ccd):
 def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True, nxt=None):
     name = f's{sec:04}_{cam}_{ccd}'; out = ROOT / 'results' / f'part-{part}'; out.mkdir(parents=True, exist_ok=True); f = out / (name + ('' if mode == 'fast' else '_' + mode) + '.json')
     if f.exists(): print('already done', f); return json.load(open(f))
+    t0 = time.time()
+    if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)      # a load of this field that is under way
     free = shutil.disk_usage(ROOT).free / 1e9
     if free < 17 and not (ROOT / 'data' / name / 'cube.npy').exists(): raise SystemExit(f'only {free:.0f} GB free, a field needs 17')
-    t0 = time.time()
-    if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)
     side = fast.known_aside(sec, cam, ccd) if fast.on('load') else None      # the list of known objects is made while the frames load
     d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); a = time.time()
     if side: side.wait()
     K = load_known(sec, cam, ccd); T['known'] = time.time() - a
-    if nxt and fast.on('ahead') and shutil.disk_usage(ROOT).free / 1e9 > 25: fast.ahead(*nxt)
+    if nxt and fast.on('ahead') and shutil.disk_usage(ROOT).free / 1e9 > 16: fast.ahead(*nxt)
     a = time.time()
     if not (d / f't_{mode}.json').exists(): clean.run(d, mode)
     T['clean'] = time.time() - a; a = time.time(); stack.run(d, mode); T['search'] = time.time() - a; a = time.time()

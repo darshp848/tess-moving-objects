@@ -2,6 +2,7 @@
 python -m speed.planted make DIR          400 fast + 400 slow objects into one cube (cube_inj.npy), V 20.5 to 22.7
 python -m speed.planted run DIR OUT.json  clean, search forward, cuts, duplicates: z of every object from the final list
 Run it from the root of the version that is tested (the unchanged one: a checkout of origin/lead with this file copied in)."""
+import search          # first: it sets one BLAS thread per process
 import json, os, sys, time, numpy as np
 from pathlib import Path
 from search import clean, inject, report, stack
