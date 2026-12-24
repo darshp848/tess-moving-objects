@@ -35,6 +35,7 @@ Pictures: `m_s1bright_places.png` (red circle: 5 arcsec round the TEST F place; 
 a 25.020 +- 0.009 au, e 0.5193 +- 0.0002, i 27.817 +- 0.002, node 77.491 +- 0.007, argument of perihelion 224.95 +- 0.13 deg, q 12.027 +- 0.002 au, distance 12.213 au on 7 August 2018. chi2 51 for 46 to 48 degrees of freedom.
 - In this fit the Sector 29 track is off by about 35 arcsec (1.7 TESS pixels). It was allowed a free shift of 30 arcsec, because it runs along the chip edge.
 - Sector 1 plus the ground places alone, without Sector 29, predict the Sector 29 track to 72 arcsec, 2.4 sigma along the uncertain direction (chi2 5.4 for 2). That agrees, but not tightly.
+- The ground places alone (39 days, only a broad range of distance and radial speed taken from Sector 1) lead to the middle of Sector 1, ten months later, within 124 arcsec; the error there is 108 x 16 arcsec (chi2 5.6 for 2, about 1 in 16 by chance). That agrees, but not tightly. The search region came from the TESS orbit, so this is not a fully separate proof.
 - Leaving out one night at a time predicts that night to 0.1 to 1.1 arcsec (24 September: 1.7).
 - The code agrees with JPL Horizons to 0.01 arcsec for Chariklo and Bienor on nine dates.
 
@@ -63,7 +64,7 @@ In June 2019 no real source was seen. A core of g 23.6 would have given S/N 6, o
 - Han et al. 2026 table: only the first rows were read, none near.
 
 ## Control
-Not finished when this version was written (17:48 UTC): JPL lists no asteroid brighter than V 22 on the first two chips tried.
+JPL (as seen from the telescope) lists 14 known asteroids brighter than V 21.8 in the box round c4d_170923_005413 (r). Four that fall on DR10 chips were opened. All four are in the source list of the same code, 0.1 to 0.3 arcsec from the JPL place: 398640 (S/N 143), 468594 (61), 824867 (56), 846051 (24). Two of these places also show something of S/N 7.6 and 9.0 on the one other night looked at, one is empty, one was not measurable. Two more on chips were not opened. The control covers times, places and point sources on one image. It does not cover spread-out sources, and SkyMapper had no control.
 
 ## Not checked
 - `astroarchive.noirlab.edu` is blocked (connection reset), so the full list of DECam exposures and the images outside DR10 were not seen. These are the best place for a clean test: the orbit gives the place to about 0.1 arcsec in autumn 2017 and 3 x 12 arcsec in June 2019.
