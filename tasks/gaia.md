@@ -11,7 +11,7 @@ Gaia DR4 (December 2026) contains the log of everything its camera detected on b
 | J. Gao, github.com/Gaojiapeng/Gaia_DR4_TNO_search | 30 to 150 au, G 17.5 to 21 | 39 known, 1 new. Known objects found: 17/17 at G < 20, 15/21 at 20 to 20.5, 7/53 at 20.5 to 21 |
 | J. West-Roberts, skydex finding `gaia-dr4-euclid-planet-nine-exclusion` | read it for the exact range; all tracks found were at 38 to 96 au | 23 known, none new. Half-depth G 20.45 |
 | N. V. Sharma, zenodo.org/records/25401351 | 25 to 150 au, crowded tiles | none new |
-| H. Waikar, zenodo.org/records/25075023 | not public (embargo) | same new object as Gao |
+| H. Waikar, zenodo.org/records/25074023 | not public (embargo) | same new object as Gao |
 | R. Flanagan, zenodo.org/records/25143870 | Gaia's own list of unmatched moving objects | 40 known asteroids; 97% of the entries do not behave like asteroids |
 
 We found no search of this log at 5 to 25 au. Check that again before you start (Waikar's paper, Zenodo, arXiv, GitHub, skydex), and write down what you read and when. Never write "first".
@@ -19,7 +19,7 @@ We found no search of this log at 5 to 25 au. Check that again before you start 
 Gao's repository has no licence. Read it for ideas, credit it, and do not copy its code.
 
 ## The data
-- Table `gaiadr4.onboard_detection_af_xp`: about 134 billion rows. Columns: `transit_id` (holds time, field of view, CCD row), `ra_low_precision`, `dec_low_precision`, `g_mag`, flags. Positions are good to about 0.05 to 0.18 arcsec.
+- Table `gaiadr4.onboard_detection_af_xp`: about 155 billion rows (DR4 documentation 22.1.18; Gao counted 134 billion). Columns: `transit_id` (holds time, field of view, CCD row), `ra_low_precision`, `dec_low_precision`, `g_mag`, flags. Positions are good to about 0.05 to 0.18 arcsec.
 - Bulk files: listing at `https://gaia-dr4.eu-1.cdn77-storage.com/?list-type=2&prefix=Gaia/gdr4/Auxiliary/OnboardDetectionAfXp/`, download from `https://cdn.gea.esac.esa.int/`. 7,671 files, 1.81 TB, parquet, **split by time: each folder holds 4 spacecraft revolutions, one day**. So days can be shared between machines, and only the needed columns have to be read.
 - Single places can be queried without a download: `https://gea.esac.esa.int/tap-server/tap/sync` (ADQL, `ra_low_precision` and `dec_low_precision` are indexed).
 - Known objects and their orbits: MPCORB and JPL. Gaia's position: JPL Horizons, target -139479.

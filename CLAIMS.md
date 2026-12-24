@@ -1,0 +1,25 @@
+# What the owner has been told
+
+The owner does not work in this field and cannot spot mistakes in it. The checker session (`tasks/checker.md`) tests these statements. New ones are added at the end with a time. "Doubt" says where the writer is least sure.
+
+## 24 December 2026, up to 09:35 UTC
+| # | Statement | Doubt |
+|---|---|---|
+| 1 | Centaurs are icy bodies between Jupiter and Neptune; the search looks at about 7 to 22 au, or 5.5 to 30 au for Gaia. | definition of a Centaur; whether 5.5 au is a fair inner limit |
+| 2 | Single TESS images reach about magnitude 19. Adding a month of images reaches about 22. | |
+| 3 | Big ground surveys have covered most of the sky. A recent new search of Pan-STARRS1 data found one new Centaur. | which paper, and whether "one" is right |
+| 4 | Less than one undiscovered Centaur is expected in every three fields we search (0 to 0.35 per field, magnitude under 21.5). | the estimate is our own |
+| 5 | Most Centaurs as bright as magnitude 20.5 are already known. | no source was given |
+| 6 | MIT searched TESS for slower, farther objects (1 to 6 pixels per day) and found eleven new ones and eight candidates. | |
+| 7 | An object was reported this month in a field MIT had already searched (P9c0002). Single-author report. | |
+| 8 | Our first test found 98% of planted objects at V 21.0 to 21.25, 84% at 21.5 to 21.75, 50% at 21.75 to 22.0 and 28% at 22.0 to 22.25, in one field on which the method was tuned. That is about as deep as MIT at slower speeds, though measured differently. | the comparison with MIT |
+| 9 | We found no published wide-area blind TESS search below the single-image limit that reports how complete it is at 6 to 18 pixels per day. Nguyen 2024 included these speeds on one small area. Powell 2026 used a neural network with no speed limit. Woods 2021 reached magnitude 19. | newer papers |
+| 10 | Gaia's release of December 2026 has a log of nearly everything its camera detected on board, 2014 to 2020, also what matches no known star. | |
+| 11 | Gaia's log reaches about magnitude 20.5; Gaia covers the whole sky, and it is strong in the Milky Way, where ground surveys are weakest. | the last part for Centaurs |
+| 12 | Others searched the log at 30 to 150 au (Gao, one new object), 25 to 150 au (Sharma, none) and beyond about 25 au (West-Roberts, none). **Session A has since read West-Roberts: 38 to 1,550 au.** | corrected to the owner at 09:40 |
+| 13 | "I found no search closer than 25 au." **Session A has since found that the Gaia team's own processing reaches part of that range (up to about 27 au) within single visits.** | corrected to the owner at 09:40 |
+| 14 | Gaia looks 45 to 135 degrees from the Sun, so an object's apparent motion there is smaller than at the point opposite the Sun. | |
+| 15 | To show fewer than 0.1 false objects per sky, about 30 empty trial skies are needed; five only show fewer than 0.6. | |
+| 16 | An unexplained signal at magnitude about 22 in one month of images fits an orbit about 12 au from the Sun on average. Most signals like that turn out to be false. It could be a camera artifact. | "most": is there a published rate? |
+| 17 | Seen from different places on Earth, an object 6 au away shifts by up to about 1.5 arcseconds. | |
+| 18 | A TESS detection in one month can never be more than a hint; it needs a second month or a ground image. | common practice? |
