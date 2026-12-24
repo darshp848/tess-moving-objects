@@ -7,3 +7,4 @@ time_utc,session,object,task
 2026-12-24T15:33,R,S7 1-4 slow (783.8 1741.8),blind own DECam measurement of the claim by session F and worker E
 2026-12-24T15:33,R,S13 1-3 slow p3 (1527.8 1959.3),blind own DECam measurement of session G claim; identity with Candidate-3
 2026-12-24T16:06,R,Peak 2 CFHT 2008 and 2009 images,blind single-image measurement for own positions
+2026-12-24T16:58,R,S1 1-2 fast (89.7 635.1) z 33.1 and S29 1-1 fast (874.7 -0.7) z 30.2,DECam search along both tracks; possible single body

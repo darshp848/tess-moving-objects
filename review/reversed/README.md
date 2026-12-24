@@ -377,3 +377,79 @@ The false class reaches about z 14 in the fast range: the highest reversed peak 
 - **S17 1-4 fast, z 8.7 (16.5 px/day):** not far enough by z alone, and it is in the fast band; it stands only on the ZTF stack of one season.
 
 Not checked in this addition: no pixels; the states are copied from the summaries named, not tested; worker notes are matched by text; sectors of 10-minute and 200-second cadence have no shuffle measurement; the 56 fields without worker D's tool.
+
+---
+
+# Addition, 16:40 to 16:55 UTC: the two fast peaks above z 30 without follow-up
+
+Asked by the session lead. From the result files and catalogues only; no image was loaded. Scripts: `twopeaks.py` -> `twopeaks.json`, `link2.py` -> `link2.json`, JPL answers in `sbident_twopeaks.json`.
+
+## Verdicts
+
+- **S1 1-2 (89.7, 635.1), z 33.1: an unexplained bright mover that deserves follow-up now.** Not a known object in the MPC file or at JPL, not residue by the numbers on file, not an edge effect (it leaves the chip, it does not run along the edge).
+- **S29 1-1 (874.7, -0.7), z 30.2: an unexplained bright mover that deserves follow-up now.** Same result. It runs along the bottom rows of the chip and dips off it in the middle of the sector, but its numbers are those of a steady point source, and the edge rows do not make such peaks in this pipeline (below).
+- **They may be one body.** Same speed (9.7 and 9.6 px/day), same distance (11.7 and 12.3 au from TESS), same brightness (V about 20.1 and 20.5), 25 months apart. A crude two-body test (no fit) finds a bound orbit that carries the Sector 1 track to within 0.04 to 0.08 deg of the Sector 29 track at its start, middle and end. This is a lead, not a link: see the limits below. The linker session should fit it properly.
+
+## Numbers
+
+| | S1 1-2 | S29 1-1 |
+|---|---|---|
+| z after / before local scaling | 33.1 / 84.1 | 30.2 / 52.5 |
+| speed, best distance from TESS | 9.69 px/day, 11.7 au | 9.55 px/day, 12.3 au |
+| V from the summed flux (pipeline) | 20.1 | 20.5 |
+| S/N in 8 segments | 31.0, 31.6, 30.9, 34.7, 33.3, 36.1, 23.9, 0 | 23.1, 28.1, 20.3, 2.5, 11.8, 23.5, 20.1, 5.6 |
+| weight in 8 segments | 81, 74, 79, 73, 75, 83, 45, 0 | 62, 57, 47, 2, 10, 49, 52, 21 |
+| on the chip | 83% of the sector (BTJD 1325.3 to 1348.3), then off at x < 0 | 75% (my parabola through start, middle, end); off the bottom edge around mid-sector |
+| point-source shape, odd / even bins, first / last half | 0.93; 34.8 / 35.9; 38.1 / 32.4 | 0.95; 33.4 / 32.4; 36.3 / 29.3 |
+| crossing dose, faint asteroids within 1.5 px (shifted paths) | 0.00 (0, 0.04, 0, 0) | 0.00 (0.05, 0.01, 0, 0) |
+| asteroid brighter than V 17 within 6 px | none | none |
+| planets (deg from the track) | Mars 25, Neptune 38, Saturn 50, Jupiter 93 | Neptune 31, Saturn 51, Mars 53, Jupiter 57 |
+| ecliptic longitude, latitude | 316.7, -26.5 | 338.5, -29.8 |
+| worker D's tool on the field | not run | run: no object |
+
+The segments follow the weights in both. A steady source with the z before local scaling would show 33.6, 32.0, 33.2, 31.9, 32.2, 33.9, 25.0, 0 in S1 1-2 (seen: 31.0, 31.6, 30.9, 34.7, 33.3, 36.1, 23.9, 0) and 23.9, 22.8, 20.7, 4.5, 9.4, 21.3, 21.9, 13.8 in S29 1-1 (seen: 23.1, 28.1, 20.3, 2.5, 11.8, 23.5, 20.1, 5.6; the last segment is low). Neither peak has one dominant segment (strongest share 17% and 23%).
+
+## (1) MPC file, along the whole track (`twopeaks.py`)
+
+MPC orbit file of 24 December 2026 plus the JPL comet list the survey loader reads (3,574 comets), every object on the chip, distance to the peak's path at every 6 hours:
+- S1 1-2: no object stays near the path. Smallest median distance over the sector: 102 px (2014 SR404, V 23.9, 44 au, 3.3 px/day). No object is within 5 px for more than 0.25 day (one V 23.8 main-belt asteroid). Nothing in the field moves at 5 to 15 px/day brighter than V 21.4.
+- S29 1-1: smallest median distance 82 px ((709354) 2013 AS49, V 20.8, a Trojan at 25.5 px/day). No object within 5 px at any time.
+So neither is a catalogued object, and neither is a faster or slower known object followed for part of the sector.
+
+## (2) JPL sb_ident (today; geocentre; box of 0.5 deg half-width; start, middle and end of each track)
+
+- S1 1-2: 4 to 9 asteroids per box after the second pass, nearest 535 to 1153 arcsec away, all at 30 to 41 px/day except 2014 SR404 (823 arcsec away, 3.1 px/day, V 23.9). **No comet in any box.**
+- S29 1-1: 6 to 8 asteroids per box, nearest 658 to 870 arcsec away, at 31 to 56 px/day; the slowest in a box are the Trojans (5254) Ulysses (V 16.3, 20.3 px/day, 1405 arcsec away) and 2013 AS49 (19.9 px/day, 1418 arcsec). **No comet in any box.**
+The box covers the TESS parallax (at 12 au at most 45 arcsec).
+
+## (3) Edges
+
+Fast range, all 120 fields, peaks that pass the cuts and whose path (start, middle or end) comes within 5 px of a chip edge or leaves the chip:
+- Reversed: 541 peaks from z 6.5; 13 at z >= 7.5, 3 at z >= 9, **none at 15 or more**; the highest is 13.3 (S2 1-2, chip corner).
+- Forward: 57 at z >= 7.5 and 10 at z >= 15. Of the 16 forward ones at z >= 12, eleven are known objects found blind (comets C/2016 X1, C/2012 K1, C/2014 F3; Centaurs Thereus, 2013 XZ8, 2018 RR2 and others), three are cases already on the lists (S20 1-4 residue of Sylvia, S27 1-4 streak, S28 1-3 at 12.2), and two are these peaks.
+- Peaks at the edges that **fail** the cuts reach z of several hundred in both directions (forward 47 and reversed 12 at z >= 15 among those touching an edge). That is what the edge rows produce here: strong tracks that the segment and chi-square cuts throw out. Both peaks pass those cuts (chi-square 1.5 and 14.4 for 7).
+So an edge artefact at z 30 that passes the cuts has no example in the reversed searches of 120 fields. The S29 1-1 track at rows 10 to -1 still needs a look at the image; a bright-star bleed or a strap along row 0 is the one thing I cannot rule out from the files. **Not checked.**
+
+## (4) Sky tracks (as seen from TESS; from the ground up to 45 arcsec different; places good to about 20 arcsec)
+
+| | UTC | RA (deg) | Dec (deg) |
+|---|---|---|---|
+| S1 1-2 start | 2018-07-25 19:30 | 330.2579 | -40.3450 |
+| S1 1-2 middle | 2018-08-08 18:00 | 329.4109 | -40.7916 |
+| S1 1-2 end on chip | 2018-08-17 19:30 | 328.8121 | -41.0207 |
+| S29 1-1 start | 2020-08-26 17:39 | 354.0596 | -35.2861 |
+| S29 1-1 middle | 2020-09-08 20:12 | 353.2955 | -35.6046 |
+| S29 1-1 end | 2020-09-21 17:39 | 352.4972 | -35.8047 |
+
+**Both lie south of Dec -28** (-40 to -41 and -35 to -36), so ZTF cannot see them. DECam, SkyMapper and VST archives can. At V 20 to 20.5 a single DECam exposure would show it. After 17 August 2018 the first one moves off CCD 2 at x < 0; the neighbouring CCD of Sector 1 may hold the rest of its track.
+
+## The possible link (`link2.py`)
+
+What was done: the sky places at the start and end of the Sector 1 track, every pair of distances from 6 to 30 au, the resulting two-body orbit about the Sun carried 762 days, compared with the three places of the Sector 29 track.
+- Best bound orbit: misses of 0.036, 0.050 and 0.079 deg at start, middle and end (7 to 14 px); distance from TESS in Sector 1 11.1 au (the survey fit says 11.7), predicted distance in Sector 29 12.6 au (survey fit 12.3), predicted rate 8.7 px/day (measured on the same three places 9.05). Rough elements: a about 38 au, e about 0.7, i about 28 deg, 12 au from the Sun in 2018. Do not quote these; the method is crude.
+- Limits: two free numbers are set against a place on the sky, so a hit in position alone is cheap. Controls with the Sector 29 place moved by 5 and 10 deg in RA: best misses 0.27, 2.0, 3.2 and 4.2 deg; so the hit is better than the controls, but one control comes close. The growth of the miss along the Sector 29 track (0.04 to 0.08 deg) means the predicted motion is not quite the measured one. No error bars were made.
+- If it is one body: V 20.1 at 12 au gives H about 9.3, a body of several tens of km or an active one. That such a body is in no list on 24 December 2026 is surprising and is itself a reason for care: check the MPC's recent circulars and the isolated tracklet file (worker D's tool, not run on S1 1-2) before anything else. Its light may be spread out, as for the Sector 11 object; the pipeline's shape number (0.93, 0.95) says point-like at TESS resolution, worker M notes a stretched image with dark lobes for the Sector 1 peak.
+
+## Not checked
+
+The pixels of either peak; bright stars, bleed columns or straps along the S29 path; worker D's tool on S1 1-2 (recent reports, isolated tracklets); a proper orbit fit of the pair; any ground archive; whether the neighbouring CCD of Sector 1 or other sectors hold the same source.

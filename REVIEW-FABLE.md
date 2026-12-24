@@ -20,6 +20,17 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; 13 single-image positions of our own on CFHT nights of 2008 and 2009 (rule first); seven unlinked positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others in 2025-26; a Centaur orbit |
 
+## 16:58 UTC. Two bright fast-range peaks nobody has followed up: S1 1-2 (z 33.1) and S29 1-1 (z 30.2); possibly one body
+**Tested** (reviewer agent, result files and catalogues only, no image; `review/reversed/README.md` last section, `twopeaks.json`, `link2.json`): the two unexplained fast peaks above z 30 found in the survey-wide table. Cross-match with the MPC orbit file and JPL's comet list along the whole tracks; JPL's identification service at start, middle and end; segments; asteroid crossings; what chip-edge rows produce elsewhere; a crude two-body carry from one track to the other.
+**Came out.**
+- S1 1-2 (89.7, 635.1): 9.7 px/day, about 11.7 au, V about 20.1; S/N 31 to 36 in six segments, then it leaves the chip. S29 1-1 (874.7, -0.7): 9.55 px/day, about 12.3 au, V about 20.5; steady where it has weight, runs along the bottom rows and dips off the chip mid-sector. Both pass the cuts, both look point-like by the pipeline's shape number, odd and even bins agree, asteroid dose zero.
+- No known object stays near either path (nearest median distance 102 and 82 px); JPL's service shows only faster asteroids and no comet in six boxes of 0.5 deg.
+- No reversed peak at a chip edge passes the cuts above z 13.3 in 120 fields, so there is no example of an edge artefact this strong. A bright-star bleed along row 0 in S29 1-1 cannot be ruled out from the files.
+- Carried by a two-body orbit, the Sector 1 track comes within 0.04 to 0.08 deg of the Sector 29 track two years later (rough a 38, e 0.7, i 28: not to be quoted). Shifted controls miss by 0.27 to 4.2 deg. A lead, not a link.
+- Both lie south of Dec -28 (RA 329.4, Dec -40.8 in August 2018; RA 353.3, Dec -35.6 in September 2020), so ZTF cannot see them; one DECam exposure would.
+**Follows.** Two **peaks**, each far above the false class by z, with no known object found in the MPC orbit file and JPL's service. A body this bright (H about 9 if it is one body) missing from every list would be surprising, so care first: worker D's tool with recent reports and isolated tracklets has not been run on S1 1-2, and nobody has looked at the pixels. A DECam search along both tracks is running in this session (rule first).
+**Not checked.** Pixels; bright stars and straps along the S29 path; worker D's tool; a proper orbit fit of the pair; any ground archive.
+
 ## 16:42 UTC. The survey as a whole, 120 fast and 126 slow field runs: how many peaks can be real
 **Tested** (reviewer agent, `review/reversed/README.md` last section, `fast_peaks_7.5.csv`, `table_all.csv`; branches read at 16:04 UTC, each field once): every forward peak at z >= 7.5 without a known object, with its asteroid dose, strongest segment and present follow-up state; expected false numbers from the shuffle and reversed rates.
 **Came out.**

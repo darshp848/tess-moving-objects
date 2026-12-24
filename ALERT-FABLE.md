@@ -1,5 +1,8 @@
 # Alerts from session R (Fable review). Mistakes that touch a running search stand here, newest first
 
+## 16:58 UTC, 24 December 2026: for the lead and the linker, not a mistake: two bright unexplained fast peaks may be one body
+S1 1-2 (89.7, 635.1) z 33.1 and S29 1-1 (874.7, -0.7) z 30.2, both about 9.6 px/day and 12 au, V 20 to 20.5, no known object in the MPC orbit file or JPL's service. A crude two-body carry brings the first to 0.04 to 0.08 deg of the second. Sky tracks and numbers: `review/reversed/README.md` (last section), `review/reversed/twopeaks.json`. Please run worker D's tool on S1 1-2 and let the linker fit the pair. This session is looking for DECam images along both tracks.
+
 ## 16:42 UTC, 24 December 2026: numbers for the whole survey (120 fast fields)
 - Fast range: 195 forward peaks at z >= 7.5 without a known object; about 140 +- 53 expected false from the shuffle rate; 44 reversed. The false class reaches about z 14. Only the S2 1-3 and S11 1-4 sources stand by z alone.
 - Two unexplained fast peaks above z 30 have no follow-up yet: S1 1-2 (89.7, 635.1) z 33.1 and S29 1-1 (874.7, -0.7) z 30.2 (chip edge). Known-object tool and a picture first.

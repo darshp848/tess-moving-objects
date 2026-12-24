@@ -82,19 +82,39 @@ class Exposure:
         dx = det['x'][None, :] - px[near][:, None]; dy = det['y'][None, :] - py[near][:, None]
         m = (abs(dx) < 260) & (abs(dy) < 260)
         Hh, xe, ye = np.histogram2d(dx[m], dy[m], bins=104, range=[[-260, 260], [-260, 260]])
-        Hs = gaussian_filter(Hh, 0.7); i, j = np.unravel_index(Hs.argmax(), Hs.shape); ox, oy = xe[i] + 2.5, ye[j] + 2.5
-        mm = m & (abs(dx - ox) < 8) & (abs(dy - oy) < 8); ox, oy = float(np.median(dx[mm])), float(np.median(dy[mm]))
-        self.hdr_offset_px = [ox, oy]; self.hist_peak = [float(Hh.max()), float(np.median(Hh[Hh > 0])) if (Hh > 0).any() else 0.0]
-        # --- iterate: linear map header-pixel -> detected pixel from matched pairs, growing radius
-        A = np.array([[1, 0, ox], [0, 1, oy]], float)     # x_det = A[0] . (px, py, 1)
-        for rad_as, tol in ((240, 6.0), (330, 4.0), (330, 2.5), (330, 2.0)):
-            sel = np.where((np.hypot(xi, eta) < rad_as))[0]
-            qx = A[0, 0] * px[sel] + A[0, 1] * py[sel] + A[0, 2]; qy = A[1, 0] * px[sel] + A[1, 1] * py[sel] + A[1, 2]
-            d2 = np.hypot(det['x'][None, :] - qx[:, None], det['y'][None, :] - qy[:, None]); k = d2.argmin(1); ok = d2[np.arange(len(sel)), k] < tol
-            if ok.sum() < 8: break
-            M = np.c_[px[sel][ok], py[sel][ok], np.ones(ok.sum())]
-            A = np.array([np.linalg.lstsq(M, det['x'][k[ok]], rcond=None)[0], np.linalg.lstsq(M, det['y'][k[ok]], rcond=None)[0]])
-        pairs = [(int(s), int(kk)) for s, kk, o in zip(sel, k, ok) if o]
+        Hs = gaussian_filter(Hh, 0.7)
+        p0 = self.wcs.all_world2pix(self.ra0, self.de0, 0); cx0, cy0 = float(p0[0]), float(p0[1])
+        un, vn = (px - cx0) / 1000.0, (py - cy0) / 1000.0
+        def grow(ox, oy):
+            qx, qy = px + ox, py + oy; order = 1
+            # header pixel -> detected pixel: linear first, then quadratic, with a growing radius and a shrinking tolerance
+            for rad_as, order, tol in ((240, 1, 6.0), (240, 1, 4.0), (330, 1, 4.0), (330, 2, 3.0), (420, 2, 3.0), (420, 2, 2.5), (420, 2, 2.0), (420, 2, 2.0)):
+                sel = np.where((np.hypot(xi, eta) < rad_as) & (qx > 5) & (qx < nx - 5) & (qy > 5) & (qy < ny - 5))[0]
+                d2 = np.hypot(det['x'][None, :] - qx[sel][:, None], det['y'][None, :] - qy[sel][:, None]); k = d2.argmin(1); ok = d2[np.arange(len(sel)), k] < tol
+                if ok.sum() < 10: break
+                M = poly_design(un[sel][ok], vn[sel][ok], order); Mall = poly_design(un, vn, order)
+                tx, ty = det['x'][k[ok]], det['y'][k[ok]]; good = np.ones(len(tx), bool)
+                for _ in range(4):          # robust: pairs far from the fitted map (chance matches) are dropped and the map refitted
+                    ax_ = np.linalg.lstsq(M[good], tx[good], rcond=None)[0]; ay_ = np.linalg.lstsq(M[good], ty[good], rcond=None)[0]
+                    rr_ = np.hypot(M @ ax_ - tx, M @ ay_ - ty); lim = max(0.4, 3 * 1.48 * np.median(rr_[good])); g2 = rr_ < lim
+                    if g2.sum() < 10 or (g2 == good).all(): break
+                    good = g2
+                qx = Mall @ ax_; qy = Mall @ ay_
+            sel = np.where((np.hypot(xi, eta) < 420) & (qx > 5) & (qx < nx - 5) & (qy > 5) & (qy < ny - 5))[0]
+            d2 = np.hypot(det['x'][None, :] - qx[sel][:, None], det['y'][None, :] - qy[sel][:, None]); k = d2.argmin(1); ok = d2[np.arange(len(sel)), k] < 2.0
+            pairs = [(int(s_), int(kk)) for s_, kk, o in zip(sel, k, ok) if o]
+            return pairs, qx, qy, order, len(sel), (ox, oy)
+        # the three highest peaks of the offset histogram are each tried; the one that ends with the most matched stars is kept
+        tries = []; Hc = Hs.copy()
+        for _ in range(3):
+            i, j = np.unravel_index(Hc.argmax(), Hc.shape); ox, oy = xe[i] + 2.5, ye[j] + 2.5
+            mm = m & (abs(dx - ox) < 8) & (abs(dy - oy) < 8)
+            if mm.sum() >= 5: tries.append(grow(float(np.median(dx[mm])), float(np.median(dy[mm]))))
+            Hc[max(0, i - 3):i + 4, max(0, j - 3):j + 4] = 0
+        pairs, qx, qy, order, nreach, (ox, oy) = max(tries, key=lambda t: len(t[0]))
+        self.hdr_offset_px = [ox, oy]; self.hist_peak = [float(Hh.max()), float(len(tries))]
+        sel = np.arange(nreach)
+        self.n_gaia_in_reach = int(len(sel))
         # --- PSF width from bright clean stars
         sig0 = 0.75 / PX / 2.355; sigs = []
         iso = lambda q: (np.hypot(det['x'] - det['x'][q], det['y'] - det['y'][q]) < 14).sum() == 1
@@ -115,17 +135,23 @@ class Exposure:
         self.sxi, self.seta = xi[si], eta[si]; self.sgerr = np.hypot(gera[si], gede[si]) / np.sqrt(2); self.sG = g['phot_g_mean_mag'][si]; self.scol = g['bp_rp'][si]
         self.gaia_dt = float(dt)
         # reference pixel: the rounded place through the linear map
-        p0 = self.wcs.all_world2pix(self.ra0, self.de0, 0); self.x0 = float(A[0, 0] * p0[0] + A[0, 1] * p0[1] + A[0, 2]); self.y0 = float(A[1, 0] * p0[0] + A[1, 1] * p0[1] + A[1, 2])
+        M0 = poly_design(np.array([0.0]), np.array([0.0]), order); iq = int(np.argmin(np.hypot(xi, eta)))   # reference pixel: the rounded place through the last pixel map
+        self.x0 = float(qx[iq] - (px[iq] - cx0)); self.y0 = float(qy[iq] - (py[iq] - cy0))
+        self.tie_radius_as = 300.0 if (np.hypot(self.sxi, self.seta) < 300).sum() >= 60 else 420.0     # 5 arcmin; 7 arcmin if fewer than 60 stars
         self.fits = {o: self._polyfit(o) for o in (1, 2, 3)}
+        f2 = self.fits[2]; fin = np.isfinite(self.scol) & f2['keep']       # colour (differential refraction) trend of the tie residuals
+        self.colour_slope = [float(np.polyfit(self.scol[fin], f2['rx'][fin], 1)[0]), float(np.polyfit(self.scol[fin], f2['ry'][fin], 1)[0])] if fin.sum() > 10 else [0.0, 0.0]
+        self.star_colour_median = float(np.median(self.scol[fin])) if fin.any() else None; self.airmass = float(self.P.get('AIRMASS', np.nan))
         if verbose:
             f2 = self.fits[2]
-            print('%s %s %s mid MJD %.6f exptime %.1f  hdr offset px %.1f %.1f (= %.1f arcsec)  hist peak %d  psf fwhm %.2f arcsec  stars %d, quadratic tie n %d rms %.3f %.3f arcsec, err at object %.3f' % (
-                self.obs, self.chip, self.band, self.mid_mjd, self.exptime, *self.hdr_offset_px, np.hypot(*self.hdr_offset_px) * PX, self.hist_peak[0], self.sig * 2.355 * PX, len(self.sx), f2['n'], f2['rmsx'], f2['rmsy'], f2['err0']), flush=True)
+            print('%s %s %s mid MJD %.6f exptime %.1f  hdr offset px %.1f %.1f (= %.1f arcsec)  hist peak %d  psf fwhm %.2f arcsec  stars %d (radius %.0f arcmin), quadratic tie n %d rms %.3f %.3f arcsec, err at object %.3f' % (
+                self.obs, self.chip, self.band, self.mid_mjd, self.exptime, *self.hdr_offset_px, np.hypot(*self.hdr_offset_px) * PX, self.hist_peak[0], self.sig * 2.355 * PX, len(self.sx), self.tie_radius_as / 60, f2['n'], f2['rmsx'], f2['rmsy'], f2['err0']), flush=True)
 
     def _polyfit(self, order):
         u = (self.sx - self.x0) * PX / 60; v = (self.sy - self.y0) * PX / 60          # arcmin
         Am = poly_design(u, v, order); cen = np.hypot(self.sex, self.sey) / np.sqrt(2) * PX
-        keep = np.ones(len(u), bool); floor = 0.01
+        rad = np.hypot(self.sxi, self.seta); inr = rad < self.tie_radius_as
+        keep = inr.copy(); floor = 0.01
         for it in range(15):
             s2 = cen ** 2 + self.sgerr ** 2 + floor ** 2; w = 1 / s2
             Aw = Am[keep] * w[keep, None]; N = Aw.T @ Am[keep]; Ni = np.linalg.inv(N)
@@ -137,6 +163,7 @@ class Exposure:
             rr = np.hypot(rx, ry)
             new = rr < (max(0.3, 3 * 1.48 * np.median(rr[keep])) if it < 2 else 3.0 * np.sqrt(2 * s2))
             if (new == keep).all() and not grow: break
+            new &= inr
             if new.sum() >= npar + 6: keep = new
         return dict(order=order, cx=cx, cy=cy, Ni=Ni * max(1.0, chi2), n=int(keep.sum()), rmsx=float(np.sqrt((rx[keep] ** 2).mean())), rmsy=float(np.sqrt((ry[keep] ** 2).mean())), floor=float(floor),
                     chi2r=float(chi2), err0=float(np.sqrt(Ni[0, 0] * max(1.0, chi2))), keep=keep, rx=rx, ry=ry, rmax=float(np.hypot(self.sxi, self.seta)[keep].max() / 60))
