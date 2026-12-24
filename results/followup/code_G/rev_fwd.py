@@ -1,16 +1,18 @@
 """Reviewer: forward test for p1 with my own orbit (fit to the six listed positions): find every DECam exposure in the Legacy Surveys viewer
 that holds the orbit's place on nights not used in the fit, write place and error (step 'predict'), and only then read pixels (step 'measure').
-Usage: rev_fwd.py predict fit.json out.json | rev_fwd.py measure out.json stampdir"""
+Usage: rev_fwd.py predict fit.json out.json [p2] | rev_fwd.py measure out.json stampdir [p2]"""
 import sys, json, os, numpy as np; sys.path.insert(0, __file__.rsplit('/', 1)[0])
 T0 = 2458668.5
 NIGHTS = ['140512', '170808', '190517', '190603', '190607', '190609', '190623', '190731', '190809', '190820', '190822', '191022', '191116', '201010', '210426', '210921', '210922', '220919', '220903', '220910', '230617', '230623', '230715', '230813', '230901', '240627']
-USED = ['180713', '190606', '190808', '191005', '221009']
+NIGHTS2 = ['140512', '140627', '150901', '170808', '180713', '180722', '180723', '190603', '190607', '190609', '190731', '190808', '190809', '190822', '191022', '191116', '201010', '210426', '210922', '220903', '220910', '220919', '230617', '230623', '230715', '230813', '230901']
+OBJ = 'p2' if sys.argv[-1] == 'p2' else 'p1'
+if OBJ == 'p2': NIGHTS = NIGHTS2
 def mjd_of(name, exptime):
     from astropy.time import Time
     d, h = name[4:10], name[11:17]; return Time('20%s-%s-%sT%s:%s:%s' % (d[:2], d[2:4], d[4:], h[:2], h[2:4], h[4:]), scale='utc').mjd + exptime / 2 / 86400
 if sys.argv[1] == 'predict':
     import rev_nb as N; from rev_list import lst
-    F = json.load(open(sys.argv[2]))['p1']; y = np.array(F['state']); cov = np.array(F['cov']); out = {}
+    F = json.load(open(sys.argv[2]))[OBJ]; y = np.array(F['state']); cov = np.array(F['cov']); out = {}
     def place(t):
         jd, O = N.ctio([t]); c = N.radec(y, T0, jd, O)[0]; J = np.zeros((2, 6))
         for i in range(6):
@@ -29,7 +31,7 @@ else:
     import rev_pix as X; from rev_list import lst
     D = json.load(open(sys.argv[2])); out = sys.argv[3]; R = {}
     for e, v in sorted(D.items()):
-        ra, de = v['ra'], v['dec']; d = X.stamp(v['layer'], v['ccd'], ra, de, 'fwd_' + e, out)
+        ra, de = v['ra'], v['dec']; d = X.stamp(v['layer'], v['ccd'], ra, de, 'fwd_' + OBJ + '_' + e, out)
         if d is None: print(e, 'no stamp (place off the chip or no image)'); continue
         sig = float(d['sig']); M = d['M']; Mi = np.linalg.inv(M); sc = abs(np.linalg.det(M))**.5; S, q, bad = X.snmap(d['s'], sig); iy, ix = np.indices(S.shape)
         EN = np.einsum('ij,jkl->ikl', M, np.array([ix - float(d['x']), iy - float(d['y'])])); P = np.array(v['P']) + np.eye(2) * 0.3**2; Pi = np.linalg.inv(P); chi = np.einsum('ikl,ij,jkl->kl', EN, Pi, EN)
@@ -46,9 +48,9 @@ else:
             ra2 = ra + off[0] / 3600 / np.cos(np.radians(de)); de2 = de + off[1] / 3600; E = lst(ra2, de2); n = 0
             for e2, v2 in sorted(E.items(), key=lambda z: (z[1]['band'] != v['band'], z[0])):
                 if e2[4:10] == e[4:10] or n >= 5: continue
-                d2 = X.stamp(v2['layer'], v2['ccd'], ra2, de2, 'fwd_' + e + '_oth_' + e2, out)
+                d2 = X.stamp(v2['layer'], v2['ccd'], ra2, de2, 'fwd_' + OBJ + '_' + e + '_oth_' + e2, out)
                 if d2 is None: continue
                 s2 = float(d2['sig']) if np.isfinite(d2['sig']) else sig; S2, q2, b2 = X.snmap(d2['s'], s2); sc2 = abs(np.linalg.det(d2['M']))**.5; jy, jx = np.indices(S2.shape); m2 = np.hypot(jx - float(d2['x']), jy - float(d2['y'])) * sc2 < 0.6
                 if m2.any(): res['others'].append((e2, v2['band'], float(S2[m2].max()))); n += 1
             print('      found place on other nights:', ' '.join('%s %s %.1f' % (a[4:10], b, c) for a, b, c in res['others']), flush=True)
-        R[e] = res; json.dump(R, open(out + '/fwd.json', 'w'), indent=1)
+        R[e] = res; json.dump(R, open(out + ('/fwd.json' if OBJ == 'p1' else '/fwd_p2.json'), 'w'), indent=1)
