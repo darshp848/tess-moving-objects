@@ -1,0 +1,18 @@
+Thu Dec 24 12:52:59 UTC 2026 Session G (fork for p2). Peak S13 1-3 slow p2 (994.7, 1995.3), z 8.7.
+Rule: results/followup/s0013_1_3_rules_G.txt (E's rule of 12:08:57 UTC and points a to d). Predicted places: E's lines "p2 ..." in s0013_s0011_rules_e.txt
+(reproduced to the last digit by my run of code_e/predict_images.py). Seen so far: NSC DR2 source lists near these places through code_e/link_ground.py
+(no star-like single detection in the ellipse; 0623 z and 0731 r are not in NSC DR2). No pixel seen.
+Fixed now, before any pixel, for the pixel work through the Legacy Surveys viewer:
+ 1. Images: c4d_190623_085732 z, c4d_190731_022852 r, c4d_190606_084903 g, c4d_190603_044201 g, c4d_190808_005533 i. Order of looking: as listed.
+ 2. S/N map: image minus median, smoothed with a Gaussian of the stars' width (code_e/pix.snmap with the measured seeing), divided by the robust scatter of the smoothed map
+    in the cutout (cutout at least 3 sigma of the ellipse + 60 px).
+ 3. Depth of an image: 5 times the noise of a star-shaped sum (Gaussian weights, stars' width), turned into a magnitude with a zero point from stars
+    of the same CCD against a public catalogue (NSC DR2 mean magnitudes or the header zero point if it agrees). An image counts if it reaches g 23.3, r 22.6, i 22.3, z 22.0.
+    Masked share inside the 95% ellipse is given; an image with more than 30% of the ellipse masked or under a bright star's wing does not count as "empty".
+ 4. Step 1 candidate: local peak of the S/N map >= 5 inside the 95% ellipse (chi2 < 5.99 with the cloud covariance + 2 arcsec per axis as in E's lines),
+    S/N < 3.5 within 0.6 arcsec in every other-night image (at least 2), fitted width within 30% of the stars' width, not a cosmic ray (not narrower than 70%).
+ 5. Step 2: candidates on two different nights that fit one bound orbit with the TESS track, chi2 probability > 0.01 (0.2 arcsec ground, 12 arcsec per TESS point).
+    Chance rate: the same steps 1 and 2 with the cloud centre moved by 40 offsets of 80 to 250 arcsec (same offset in all images).
+ 6. Expected brightness from TESS (V about 22.2, up to 0.4 fainter; solar to red): g 22.5 to 23.3, r 21.9 to 22.6, i 21.6 to 22.3, z 21.4 to 22.2.
+    A step-1 source much brighter than this range (more than 1 mag) in a counting image is reported but does not pass by itself.
+ 7. Verdicts: as in points (a) to (d) of s0013_1_3_rules_G.txt. With two or more counting images and no step-2 pass: dropped, depth stated.
