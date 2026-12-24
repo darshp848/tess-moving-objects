@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 13:21 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 13:23 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -50,12 +50,12 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0013_1_3 | slow | 868.5 | 1928.2 | 1668.93 | 4.06 | 0.15 | 33.4 | 8.7 | WEAK 2025 NA550 | 5.2 no |
 | 0013_1_3 | slow | 994.7 | 1995.3 | 1668.93 | 4.48 | -0.03 | 36.2 | 8.7 | WEAK 2025 NA550, REPORTED GCT0436, CROSS (38270) Wettzell | 7.1 yes |
 | 0013_1_3 | slow | 1527.8 | 1959.3 | 1668.93 | 4.59 | 0.37 | 29.6 | 7.8 | REPORTED GCT0409 | 7.0 yes |
-| 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32 | -1.69 | 20.9 | 8.1 | nothing | not run |
-| 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03 | 2.53 | 5.3 | 8.0 | nothing | not run |
-| 0007_1_4 | fast | 1711.7 | 1679.4 | 1503.87 | 14.41 | -0.37 | 8.3 | 7.6 | CROSS (3202) Graff | not run |
-| 0007_1_4 | slow | 335.8 | 1813.4 | 1503.89 | 3.52 | 0.19 | 38.0 | 11.3 | WEAK 2016 CG438, WEAK 2025 XA26, WEAK 2026 EN123 | not run |
-| 0007_1_4 | slow | 783.8 | 1741.8 | 1503.89 | 3.34 | 0.24 | 41.1 | 8.4 | WEAK 2025 XA26, WEAK 2026 EO130, WEAK 2015 BQ646 | not run |
-| 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | WEAK 2015 VY227, WEAK 2017 BO239, WEAK 2026 AY33 | not run |
+| 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32 | -1.69 | 20.9 | 8.1 | nothing | 2.3 no |
+| 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03 | 2.53 | 5.3 | 8.0 | nothing | 5.8 no |
+| 0007_1_4 | fast | 1711.7 | 1679.4 | 1503.87 | 14.41 | -0.37 | 8.3 | 7.6 | CROSS (3202) Graff | 2.6 no |
+| 0007_1_4 | slow | 335.8 | 1813.4 | 1503.89 | 3.52 | 0.19 | 38.0 | 11.3 | WEAK 2016 CG438, WEAK 2025 XA26, WEAK 2026 EN123 | 7.8 yes |
+| 0007_1_4 | slow | 783.8 | 1741.8 | 1503.89 | 3.34 | 0.24 | 41.1 | 8.4 | WEAK 2025 XA26, WEAK 2026 EO130, WEAK 2015 BQ646 | 6.0 no |
+| 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | WEAK 2015 VY227, WEAK 2017 BO239, WEAK 2026 AY33 | 4.7 no |
 | 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | not run |
 | 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | not run |
 | 0020_1_4 | fast | 2037.6 | 731.5 | 1855.67 | -16.28 | 3.04 | 12.2 | 12.6 | CROSS (87) Sylvia | not run |
