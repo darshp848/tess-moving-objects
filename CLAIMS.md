@@ -61,3 +61,9 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 | 30 | For Centaurs, what limits blink-out observations is knowing where to stand (orbit accuracy) and too few observers along the path, more than the camera. Rubin will improve the orbits. | how much is still missing after Rubin |
 | 31 | Gaia's on-board log may sharpen the orbits of faint known Centaurs that Gaia's official asteroid tables leave out. Untested idea; sent to Gaia session C. | whether any such objects exist |
 | 32 | New recovery test, all planted objects counted: half are found at about magnitude 22.0 and 22.15 in two fields, about 95% at 21.5 to 21.75, and 21% and 51% at 22.0 to 22.25 (`results/gates/injection_s0019_1_2_fast.txt`, `injection_s0023_1_2_fast.txt` on `lead`). Forward orbits only. | the same fields were used to set the cuts; the local S/N rule came in after false peaks were seen in one of them; were both files made with the final rules? |
+
+## Corrected to the owner, 10:15 UTC, after the checker's rounds 3 to 5
+- **#16** the 12 au and the stretched shape are not measured at all; only "about 6 au now, if real" has support.
+- **#22** "too fast" holds only for nearly fully backward orbits; backward orbits in general are not searched on purpose, and recovery is not measured.
+- **#25** the full Data Preview 2 has been live since 15 December 2026, images included; it needs data rights and an account.
+- **#29** the $15 million design times known asteroids to look for the pull of an unseen planet, not to find new objects; RECON, 64 volunteer stations, already exists.
