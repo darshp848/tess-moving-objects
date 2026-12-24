@@ -2,6 +2,8 @@
 
 Newest first. Compared with the machine-readable files only (the `known` field and `_known.json`). A weak candidate is not a match. No verdict on what is real. Differences from prose in STATUS files are at the end, by hand.
 
+- 2026-12-24 18:12 UTC | s0069_1_1 slow (1929.7, 1678.6) z 7.58: desk has a weak candidate TESS TNO-11 (tilt 22, dist 23.9) (same CCD and sector, distance and tilt agree; no position published; where several peaks of a field agree, at most one can be it); worker's files: nothing (search.known field list only).
+- 2026-12-24 18:12 UTC | s0069_1_1 slow (1719.6, 1410.6) z 8.15: desk has a weak candidate 2025 VS38 (NEAR: max 14.4 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 17:16 UTC | s0032_1_1 slow (559.6, 330.4) z 8.01: desk MATCH NSC0685 (1.4 px); worker's files: nothing (search.known field list only).
 - 2026-12-24 17:15 UTC | s0032_1_1 slow (645.9, 515.0) z 8.93: desk MATCH NSC0499 (1.1 px); worker's files: nothing (search.known field list only).
 - 2026-12-24 17:15 UTC | s0047_1_1 slow (830.6, 576.2) z 10.12: desk MATCH P9c0002 ( px); worker's files: nothing (search.known field list only).
@@ -20,6 +22,7 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 - 2026-12-24 15:47 UTC | s0001_1_2 slow (80.8, 1340.2) z 15.95: desk has a weak candidate TESS TNO-4 (tilt 23, dist 41.3) (same CCD and sector, distance and tilt agree; no position published); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:04 UTC | s0018_1_2 fast (170.5, 2029.1) z 9.62: desk MATCH 167P/CINEOS (0.6 px); worker's files: nothing (search.known field list only).
 - 2026-12-24 14:31 UTC | s0034_1_3 slow (1343.2, 1127.5) z 7.56: desk has a weak candidate 2026 EH139 (NEAR: max 6.6 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 14:30 UTC | s0033_1_3 fast (746.0, 485.9) z 8.36: desk MATCH 2026 GW20 ( px); worker's files: nothing (tool D run).
 - 2026-12-24 14:30 UTC | s0034_1_3 fast (1343.0, 1127.7) z 8.54: desk has a weak candidate 2026 EH139 (NEAR: max 6.8 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 14:30 UTC | s0034_1_3 slow (1602.1, 1601.4) z 12.69: desk says weak 2026 ES136 (4.3 px, NEAR: max 4.6 px over sector); worker's files name 2026 ES136 [search.known].
 - 2026-12-24 14:07 UTC | s0039_1_4 fast (1292.0, 144.1) z 8.34: desk MATCH 2025 MT437 ( px); worker's files: nothing (tool D run).

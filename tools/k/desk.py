@@ -207,6 +207,13 @@ def main(D):
     rows, diffs = [], []
     of = OUT / 'outside.json'; outside = json.loads(of.read_text()) if of.exists() else dict(ident={}, horizons={})
     matched = {}
+    SA = {}
+    for q in sorted(OUT.glob('shortarc_peaks*.json')):
+        try: SA.update(json.loads(q.read_text()))
+        except json.JSONDecodeError: pass
+    mv = OUT / 'shortarc_moved.json'; MV = list(json.loads(mv.read_text()).values()) if mv.exists() else []
+    long_ = lambda v: next((x for x in v['best'] if x['arc_days'] >= 5), None)
+    n_mv = sum(bool(long_(v)) and long_(v)['chi2'] < 2 for v in MV)
     rp = OUT / 'reverse.json'; R_ = json.loads(rp.read_text()) if rp.exists() else {}; rev = R_.get('nearest', {}); han = R_.get('han', {})
     cp = OUT / 'control.json'; C = list(json.loads(cp.read_text()).values()) if cp.exists() else []
     nc = len(C); n_weak = sum(v['sure'] == 'weak' and v['cls'] != 'NEAR' for v in C); n_near = sum(v['sure'] == 'match' or v['cls'] == 'NEAR' for v in C)
@@ -275,6 +282,16 @@ def main(D):
                 if lab in han:
                     e_ = han[lab]; nh = e_['nearest_han']
                     notes.append(f"Han 2026 elements (same frame and date): {'agrees with ' + ', '.join(e_['agrees']) if e_['agrees'] else 'no entry agrees'}; nearest {nh['name']}, tilt differs {nh['di_deg']} deg, a by {100 * nh['da_frac']:.0f}%")
+        sa = SA.get(kk)
+        if sa and sure != 'match':
+            x = long_(sa)
+            if x and x['chi2'] < 10:
+                notes.append(f"short-arc joint fit: {x['name']} (arc {x['arc_days']} d) joins the track with chi2 {x['chi2']} for 8")
+                if x['chi2'] < 2 and not how.startswith(('NEAR', 'same CCD', 'identified')):
+                    if name and name != x['name']: notes.append(f'also a chance-level entry: {name} ({how})')
+                    sure, name, how, best = 'weak', x['name'], f"one orbit joins the track and the places of this {x['arc_days']}-day-arc object (chi2 {x['chi2']})", None
+                    chance = f'{n_mv} of {len(MV)} moved tracks had a fit this good with an arc of 5 days or more'
+            else: notes.append('short-arc joint fit: no one-opposition object with arc of 5 days or more fits (chi2 < 10)')
         rows.append(dict(field=f, range=m, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), passed_cuts=int(bool(h.get('good'))),
                          best_match=name, distance_px='' if not best or best['d'] is None else round(best['d'], 1),
                          speed_diff_px_day='' if not best or best['dv'] is None else round(best['dv'], 2), how_sure=sure, basis=how, chance=chance,
