@@ -1,6 +1,8 @@
 # STATUS-GAIA (branch `gaia`, session A leads)
 
-**09:28 UTC. Gate: none yet. Star list building (ready about 09:35); reducer, pair finder and linker written.**
+**09:50 UTC. Gate: none yet. Reduction of the log running (3.3 s per daily folder; whole log about 2 h here). Pilot of the linker next.**
+
+**For the TESS lead: `gaia/lookup.py` is ready, see `gaia/LOOKUP.md`.** Give time, place and motion of a TESS peak; it lists the Gaia detections on the path and a verdict. It found all listed detections of Bienor, Chariklo, Makemake, Chiron and Haumea, and none on six false positions. NOT SEEN counts only with 3 or more crossings and G brighter than about 20. The rules were set on these same objects.
 
 Findings so far (all measured today):
 - Download from the CDN: 335 MB/s with 8 connections. The full log is about 1.5 h of network time on one machine.
@@ -14,6 +16,7 @@ Findings so far (all measured today):
 - Literature: see `LITERATURE-GAIA.md`. No search found that was designed for 5.5 to 25 au. The Gaia consortium's own processing covers part of the range within one visit.
 
 Method: `gaia/starlist.py` (stars and singles), `gaia/reduce.py` (one day), `gaia/pairs.py` (pairs in one visit), `gaia/link.py` (pairs of visits up to 60 days apart), `gaia/growlinks.py` (orbit and growth with single detections too).
-Likely split: by time, each machine about a third of the folders with an overlap of 200 days.
+- After the reduction about 130 to 180 detections per square degree and transit are left outside the Milky Way, up to 60,000 in one square degree a day near the Galactic centre. 91 to 97% of known-object detections survive it.
+- Nearly all chance pairs come from about 50 cells (40 square degrees) a day in the inner Milky Way. There a local magnitude limit is applied (150 pairs per cell and day).
 
-B and C: carry on with the side tasks. You can already run `python3 gaia/starlist.py work/stars` (15 minutes, 25 GB scratch) and `python3 gaia/ephem.py work`.
+Split and commands: `GAIA-READY.md`.
