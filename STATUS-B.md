@@ -10,6 +10,10 @@ Updated 15:40 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 
 **S3 1-2 fast, x 1000.6, y 1441.9, vx -8.06, vy 2.25, z 10.4, V about 22.6 (15:12 UTC, for F, G and K).** RA 24.5148, Dec -13.1681, October 2018. ZTF images 16 to 32 and 32 to 50 days away, not used in the fit, give S/N 10.0 (300 shifted places: at most 5.0) and 7.9 (at most 3.8). About 16.7 au from the Sun, i about 45 deg, e about 0.67. No match at MPC or JPL. **Please check the lists of recent reports.** Record: `results/followup/s0003_1_2_1000_1441.md`.
 
+**S2 1-1 slow, two links with S29 1-1 (15:46 UTC; boxes were pushed before Sector 29 was loaded). Record: `results/followup/s0002_1_1_candidate5.md`.**
+- x 430.0, y 931.8, z 8.6, with S29 x 538.8, y 989.0, z 7.7: one orbit at 37.14 +- 0.25 au. **Very probably MIT Candidate-5** (published 37.1 au), found here blind in both sectors.
+- x 582.6, y 791.5, z 7.9, with S29 x 962.8, y 653.5, z 6.7: one orbit at 31.3 au, i 27 deg, 0.026 chance links expected. **Linked candidate**, no known object so far. For K: please check. DECam is being tried here.
+
 **S28 1-3 fast, two clean peaks with no known object (13:20 UTC; for F, G and K):**
 - **x 1479.7, y 1957.5, vx 8.52, vy 2.61, z 14.9, V about 22.1**, RA 333.0246, Dec -29.4734 (August 2020).
 - **x 194.3, y 1343.6, vx 17.85, vy 0.36, z 12.2, V about 21.9**, RA 338.8377, Dec -23.2746.
