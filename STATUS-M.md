@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 13:46 UTC, 24 December 2026. Last field: s0028_1_4, done.
+Updated 13:46 UTC, 24 December 2026. Running: s0017_1_2.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -16,6 +16,7 @@ Updated 13:46 UTC, 24 December 2026. Last field: s0028_1_4, done.
 | S27 1-4 fast | 386.0, 51.5 | 7.8 | 15.7 px/day, z below 8.5: the asteroid-crossing warning in `ALERT-FABLE.md` applies |
 | S27 1-4 fast | 1897.5, 1285.1 | 7.6 | At the threshold, uneven segments: probably chance |
 
+- **S28 1-4 against the boxes of the linking desk (z of 6.5 and up).** S1 1-4 slow (308, 1154) z 8.7, all allowed orbits on this CCD: **nothing in the box**, which counts against that peak. S1 1-4 slow (950, 1504) z 8.9: one peak in the box, (950, 1470), z 6.7, 4.42 px/day (0.2 below the box's speeds); the joint orbit decides. S1 1-4 fast (1123, 1221): two peaks of z 6.8 and 7.2 in a large box, as chance gives.
 - S28 1-4: the first try stopped on a dropped connection to JPL Horizons; the second resumed from the saved steps.
 
 ## Fields

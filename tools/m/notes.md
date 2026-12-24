@@ -12,4 +12,5 @@
 | S27 1-4 fast | 386.0, 51.5 | 7.8 | 15.7 px/day, z below 8.5: the asteroid-crossing warning in `ALERT-FABLE.md` applies |
 | S27 1-4 fast | 1897.5, 1285.1 | 7.6 | At the threshold, uneven segments: probably chance |
 
+- **S28 1-4 against the boxes of the linking desk (z of 6.5 and up).** S1 1-4 slow (308, 1154) z 8.7, all allowed orbits on this CCD: **nothing in the box**, which counts against that peak. S1 1-4 slow (950, 1504) z 8.9: one peak in the box, (950, 1470), z 6.7, 4.42 px/day (0.2 below the box's speeds); the joint orbit decides. S1 1-4 fast (1123, 1221): two peaks of z 6.8 and 7.2 in a large box, as chance gives.
 - S28 1-4: the first try stopped on a dropped connection to JPL Horizons; the second resumed from the saved steps.
