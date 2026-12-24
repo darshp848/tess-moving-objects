@@ -1,6 +1,6 @@
 # Summary, session F (follow-up), 24 December 2026
 
-Updated 17:14 UTC. One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
+Final, 17:44 UTC (the ZTF screen may add lines until 19:30). One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
 
 | Object | Verdict | Reason | Not checked |
 |---|---|---|---|
@@ -14,5 +14,20 @@ Updated 17:14 UTC. One line per object. Nothing was sent to anyone. "No match" n
 | S10 1-4 slow (1273, 1886), z 7.7 (worker C's field) | **Already known, very probably**: 2026 ER137 (Rubin, MPC) | Same test: 32 MPC positions (33 days, 2026), rms 0.05" alone and joint, TESS within 10.9"; controls fail | as above |
 | 38 other pairs of unexplained peak and short-arc object (16 peaks in all) | no identity | Joint orbits fail clearly. One undecided: S32 1-3 fast (1499, 546) against 2014 EN105 (3-day arc) | see `identity_sweep_F.md` |
 | S34 1-3 slow (1133, 642), z 8.5 (worker C's field) | **Already known**: 2026 GZ20 (Rubin, MPC). Also confirmed from the ground in ZTF | ZTF screen (rule first): first fit 59 images S/N 7.4; four shells of new images pass (S/N 6.1 to 7.2); the seasons 2019-20 (340 images, S/N 14.0) and 2021-22 (90 images, S/N 7.3) are predicted from the 2020-21 fit and pass. The orbit from those ZTF stacks alone (a 39.08, e 0.254, i 13.92, r 31.5 au) lies 1.5" from all 11 MPC positions of 2026 GZ20, 5.2 years later. `results/followup/s0034_1_3_1133_642.md` | Later seasons; single nights; no control object in this field |
-| ZTF screen of other unresolved single-sector peaks (`results/followup/ztf_screen_rules_F.txt`) | S21 1-3 slow (868, 426) z 11.2: **no decision** (first fit S/N 7.0 on 102 images, but the next shell with enough images, 28, shows S/N 3.1 and is 0.1 mag too shallow to count as a miss). S4 1-3 slow (1870, 317) z 8.8: **no decision**, 32 images near the date, then too few. Control 2021 CK46: **could not be run** (11 images near the date) | The screen needs about 50 ZTF images within 13 days of the TESS date. Where it had them (S17, 2011 LZ28, S34 1-3) it found the object | The rest of the list (7 slow, 8 fast peaks) was not reached or is still running: IRSA answered only part of the requests from 15:39 UTC |
+| S21 1-3 slow (868, 426) z 11.2; S6 1-2 slow (1123, 1111) z 8.2; S4 1-3 slow (1870, 317) z 8.8; S7 1-3 slow (1666, 1977) z 8.2; S28 1-3 slow (1894, 170) z 10.9; S37 1-4 slow (1519, 1331) z 8.4 | **Peak, no decision** (ZTF screen) | Too few or too shallow ZTF images near the TESS date for the screen to decide. S21 1-3: first fit S/N 7.0 at depth r 23.1, next usable shell 3.1; a source of the TESS brightness would give far more, which counts against it (my reading, not a test written first). Control 2021 CK46 could not be run. `results/followup/ztf_screen_F.md` | Other ZTF seasons, DECam. Not reached: S35 1-4 (243, 1733), S37 1-4 (1840, 1796), S7 1-4 (184, 1538) and eight fast peaks |
 
+## Counts
+- Confirmed from the ground, no match in the lists checked: **2** (S17 1-3 slow; S7 1-4 slow (783.8, 1741.8)). Both were also found or measured by other sessions (worker B, session A, worker E, session R). "No match" means: not in the lists named in each record on 24 December 2026.
+- Already known: **9** peaks, 8 objects: 2026 XB1 = GCT0204 (S3 1-3 with S30 1-3), TESS TNO-8 (S7 1-4, and the S34 1-4 peak), 2026 ES136 (S7 1-3 and S34 1-3), 2026 EH139 (S7 1-3 fast), 2025 NA550 (S1 1-4), 2026 ER137 (S10 1-4), 2026 GZ20 (S34 1-3). Four of these (NA550, ER137, GZ20, ES136 in S34) were listed as unexplained before.
+- Not this object: 2026 WM7 = GCT0044 for the S17 peak; 38 other weak pairs.
+- No decision: six peaks of the ZTF screen. Dropped on evidence: none by this session.
+
+## For the lead and the reviewer
+1. **Short-arc Rubin objects explain several "unexplained" slow peaks.** The survey's known-object check calls them WEAK because their 2025/2026 arcs of 7 to 97 days run back badly. `code_F/ident.py` (one orbit through the MPC positions and the TESS track) settles each pair in about a minute. Run it on every new slow peak with a WEAK match before it is called unexplained.
+2. **Track rates.** In four of five joint fits the TESS places drift against the orbit by 0.6 to 0.7 arcsec/day in declination (0.03 px/day), three times with the same sign. It is within the rate error of a z 8 to 10 track, but the repeat looks like a small bias in the tracks of the known-object tool. Not followed up.
+3. **Errors from stacked-image fits are too small**, by a factor of 5 to 10 across the path (S17: chain 0.03 to 0.2", true offsets 0.3 to 1.5" against session A's positions). Use measured single-night positions for any orbit that is quoted.
+4. The S17 object has a 33.3 au: not a Centaur by the usual definitions.
+5. Rules changed after a first look, all dated in the rule files: S17 amendments 1 and 2 (memory, sampler; both before the images concerned gave a number); the S3 subagent changed one catalog clause after a fail and says so; the S7 1-4 subagent amended its ZTF test before the other seasons were listed.
+
+## Not done by this session
+No TESS pixel was loaded. No report, message or submission was made. Hosts that failed: `astroarchive.noirlab.edu` (blocked, not worked around); IRSA answered only in part from 15:39 UTC.

@@ -1,0 +1,6 @@
+17:40:52     0s 22313 starting orbits
+17:42:30    98s shell 0 to 13 d: listed 0 before, 3 after
+17:42:43   112s   usable [0, 3] half-width of predicted places [0.0, 19.1]
+17:42:44   112s   best starting orbit S/N 3.6
+17:42:47   116s   FIT all 3 images: S/N 3.9, r 21.02, orbit {"a": [20.317, 33.93, 131.105], "e": [0.388, 0.818, 0.974], "i": [8.702, 42.207, 164.671], "node": [92.252, 134.14, 166.958], "peri": [13.865, 103.433, 319.462], "M": [24.739, 155.133, 345.506], "r": [27.692, 33.329, 38.073], "delta": [26.686, 32.323, 37.068]}
+17:44:30   218s shell 13 to 25 d: listed 7 before, 2 after

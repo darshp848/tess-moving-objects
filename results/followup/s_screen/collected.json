@@ -10,13 +10,33 @@
   "fit 0-13 d: 32 images, S/N 4.4, depth r 22.5 | 13-25: 3 images, skipped"
  ],
  [
+  "s0006_1_2_slow_x1123_y1111",
+  "not seen",
+  "fit 0-13 d: 15 images, S/N 5.2, depth r 21.9 | 13-25: 6 images, skipped | 25-45: 30 images, S/N 4.0, shifted max 4.9, depth r 22.2, fair miss"
+ ],
+ [
+  "s0007_1_3_slow_x1666_y1977",
+  "no decision: predicted region too wide (too few images near the TESS date)",
+  "fit 0-13 d: 2 images, S/N 3.2, depth r 20.3 | 13-25: 11 images, skipped | 25-45: 14 images, skipped"
+ ],
+ [
   "s0021_1_3_slow_x868_y426",
   "not seen",
   "fit 0-13 d: 102 images, S/N 7.0, depth r 23.1 | 13-25: 11 images, skipped | 25-45: 28 images, S/N 3.1, shifted max 4.5, depth r 22.5, too shallow"
  ],
  [
+  "s0028_1_3_slow_x1894_y170",
+  "running",
+  "fit 0-13 d: 3 images, S/N 3.9, depth r 20.8"
+ ],
+ [
   "s0034_1_3_slow_x1133_y642",
   "running",
-  "fit 0-13 d: 59 images, S/N 7.4, depth r 22.9 | 13-25: 56 images, S/N 6.5, shifted max 3.3, depth r 22.7, PASS | 25-45: 41 images, S/N 6.1, shifted max 4.1, depth r 22.3, PASS | 45-75: 74 images, S/N 7.2, shifted max 4.9, depth r 22.8, PASS | 75-130: 75 images, S/N 6.3, shifted max 4.3, depth r 22.8, PASS"
+  "fit 0-13 d: 59 images, S/N 7.4, depth r 22.9 | 13-25: 56 images, S/N 6.5, shifted max 3.3, depth r 22.7, PASS | 25-45: 41 images, S/N 6.1, shifted max 4.1, depth r 22.3, PASS | 45-75: 74 images, S/N 7.2, shifted max 4.9, depth r 22.8, PASS | 75-130: 75 images, S/N 6.3, shifted max 4.3, depth r 22.8, PASS | 130-500 before: 340 images, S/N 14.0, shifted max 5.5, depth r 23.6, PASS | 130-500 after: 90 images, S/N 7.3, shifted max 4.7, depth r 22.8, PASS"
+ ],
+ [
+  "s0037_1_4_slow_x1519_y1331",
+  "running",
+  "fit 0-13 d: 18 images, S/N 3.8, depth r 22.0"
  ]
 ]
