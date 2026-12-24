@@ -56,10 +56,12 @@ Worker J found N1 and N4 at the same time by a separate route, with the same orb
 | A6 | S6 1-4 fast (959.9, 1071.9); S46 1-4 fast (720.6, 975.5) z 11.4 | a 20.1, e 0.34, i 19.0 | The confirmed Centaur; S46 lies in the box written at 14:41 UTC (x 713 to 733, y 939 to 1001), after worker D had claimed the field |
 | **N7** | S11 1-1 slow (1893.9, 1620.4) z 7.2; S38 1-1 slow (1887.8, 1399.4) z 8.2 | r 27.9, a 39.8, e 0.32, i 24.2; T 1.1 | Possible link. Session K has only weak ideas (2026 EQ145, 2025 JK12, both more than 30 px off). **Deciding test: S65 1-1, x 1859 to 1947, y 1465 to 1481, 4.8 px/day, claimed here at 17:28 UTC, box pushed before loading.** Pass: z >= 6.5 in the box widened by 15 px and one orbit for three sectors |
 
+**N7, result (18:06 UTC): no match.** S65 1-1 slow (`results/part-p/s0065_1_1_slow.json`) has no peak of z 6.5 or more in the box widened by 15 px, and the list before the cuts has nothing there at the right speed either (one z 5.6 peak 21 px off with 2.9 px/day). **The miss is weak evidence:** at V 22.05, expected from the first two peaks, this field gives a z of only about 6.7. N7 stays "possible link" and gets no support.
+
 ## MIT Candidate-5 in a third TESS sector (18:01 UTC)
 Worker J searched S69 1-1. Its slow list holds **(1719.6, 1410.6), z 8.2, 3.80 px/day**, inside the box pushed here at 17:28 UTC from Sectors 2 and 29 (x 1698 to 1799, y 1407 to 1420, 3.9 px/day; J claimed the field at 17:28:04, the box went up at 17:28:19, before the frames had been loaded).
-- One orbit for S2, S29 and S69: chi-square 3.6 for 7 (0.82); every place within 2 arcsec; r 36.96 +- 0.11 au in 2018, **a 44.0, e 0.16, i 24.05, q 36.8 au**. Expected V in S69 22.1; found at the depth where that gives about this z.
-- Chance: 6 forward peaks of z 6.5 or more on the CCD, so 0.002 for one inside the box as written (0.009 for the box widened by 15 px), before speed and orbit.
+- One orbit for S2, S29 and S69: chi-square 3.6 for 7 (0.82); every place within 2 arcsec; r 36.96 +- 0.11 au in 2018, **a 44.0, e 0.16, i 24.05, q 36.8 au**. Expected V in S69: 22.1.
+- Chance: 6 forward peaks of z 6.5 or more on the CCD, so 0.002 for one inside the box as written (0.008 for the box widened by 15 px), before speed and orbit.
 - Han et al. 2026 list Sectors 2 and 29 only and could not confirm it from the ground (`LITERATURE.md`). **The find is theirs. What is added here: both their signals recovered blind with other code, and a third sector that they do not list, five years after the first.** It is still seen by TESS only.
 - Orbit and places by date: `results/part-linker/orbits.json` and `ephem_MIT5.csv`. Further boxes from S2 and S69: S96 1-2 x 877 to 915, y 1450 to 1454; S107 1-4 x 191 to 245, y 1186 to 1223.
 
