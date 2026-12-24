@@ -71,20 +71,6 @@
 "sn_expected": 3.65
 },
 {
-"state": "fewer than 4 images of other nights",
-"n": 4,
-"nref": 0,
-"key": [
-2459200,
-"catalina_lemmon",
-"n38029"
-],
-"night": "2020-12-17",
-"G_exp": 22.34,
-"exp": 30.0,
-"n_listed": 4
-},
-{
 "state": "ok",
 "n": 4,
 "nref": 14,
@@ -367,5 +353,75 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 3.66
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 11,
+"utc": "2023-02-10 04:27:05.4",
+"jd_mid": 2459985.685479407,
+"sn": 2.87,
+"dE": -0.119,
+"dN": 0.475,
+"G": 22.42,
+"G_err": 0.38,
+"sn_exact": 2.71,
+"flux_exact": 0.6421380818872097,
+"err_exact": 0.23680933114853342,
+"static_sn": -0.07,
+"static_flux": -0.018193157618815497,
+"star_near": false,
+"noise_scale": 0.9,
+"zero": 0.1,
+"fwhm": 2.27,
+"m5_images": [
+21.31,
+21.3,
+21.23,
+21.36
+],
+"images": [
+"g96_20230210_2b_n38030_01_0001.arch",
+"g96_20230210_2b_n38030_01_0002.arch",
+"g96_20230210_2b_n38030_01_0003.arch",
+"g96_20230210_2b_n38030_01_0004.arch"
+],
+"per_image": [
+1.26,
+1.11,
+1.76,
+2.85
+],
+"best_width": 0.5,
+"sn_without_best": 2.63,
+"widths": [
+3.4,
+3.22,
+3.05,
+2.87,
+2.63,
+2.28,
+1.73
+],
+"controls": 1000,
+"controls_ge5": 11,
+"controls_as_high": 31,
+"control_max": 16.41,
+"pos_err": 0.52,
+"refs": [
+"20221125",
+"20230304",
+"20230408"
+],
+"key": [
+2459985,
+"catalina_lemmon",
+"n38030"
+],
+"night": "2023-02-10",
+"G_exp": 22.36,
+"exp": 30.0,
+"n_listed": 4,
+"sn_expected": 3.03
 }
 ]
