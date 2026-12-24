@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/tess-moving-objects/refloor/link_box.py", line 29, in <module>
+    if __name__ == '__main__': [main(n) for n in sys.argv[1:]]
+                                ~~~~^^^
+  File "/home/user/tess-moving-objects/refloor/link_box.py", line 14, in main
+    J1 = C[b['first'], 'slow']['json']; h1 = min(J1['peaks']['fwd'], key=lambda h: np.hypot(h['x'] - b['first_xy'][0], h['y'] - b['first_xy'][1])); a = lite.Lite(J1, 'slow').track(h1)
+           ~^^^^^^^^^
+KeyError: 'first'

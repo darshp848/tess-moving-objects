@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:44 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:45 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second and a third TESS sector.** Blind, both floors:
 
@@ -34,6 +34,8 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S17 1-3, rows 1536 to 1792 | 5.0 | 2 / 1 / 1 | 1 / 0 / 0 | 0 |
 | S18 1-3, rows 1792 to 2048 | 6.0 | 1 / 1 / 1 | 1 / 1 / 0 | 0 |
 | S18 1-3, rows 1792 to 2048 | 5.0 | 1 / 1 / 1 | 1 / 1 / 0 | 0 |
+| S19 1-4, rows 768 to 1024 | 6.0 | 0 / 0 / 0 | 1 / 0 / 0 | 0 |
+| S19 1-4, rows 768 to 1024 | 5.0 | 1 / 1 / 0 | 1 / 0 / 0 | 1, new: (757460) 2003 UP292 (V 21.9, z 7.2, 0.1 px off) |
 | S19 1-4 | 6.0 | 6 / 5 / 5 | 3 / 0 / 0 | 4 |
 | S19 1-4 | 5.0 | 7 / 5 / 5 | 3 / 0 / 0 | 4 |
 | S20 1-1 | 6.0 | 10 / 5 / 3 | 5 / 0 / 0 | 1 |
@@ -66,6 +68,7 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S8 1-1, rows 512 to 768 | C36 | x 1715 to 2045, y 563 to 621 (41%) | nothing | 60 and 59 of 63, median z 9.4 at V 21.7 | - |
 | S8 1-2, rows 512 to 768 | C36 | x 19 to 382, y 538 to 608 (44%) | nothing | 59 and 58 of 63, median z 9.7 at V 21.7 | - |
 | S11 1-4 | C15 | x 55 to 1362, y 977 to 1067 (95%) | nothing | 22 and 18 of 64, median z 5.9 at V 22.0 | - |
+| S19 1-4, rows 768 to 1024 | 2003 UP292 | 70, 843 | (70.5, 843.5) z 7.18 NEW with 5.0 = (757460) 2003 UP292 | - | - |
 | S19 1-4 | 2003 UP292 | 70, 843 | nothing | - | - |
 | S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | 64 and 64 of 64, median z 13.0 at V 21.6 | - |
 | S21 1-1 | C47 | x 1161 to 2011, y 1682 to 1756 (91%) | nothing | 61 and 61 of 64, median z 9.7 at V 22.0 | - |
