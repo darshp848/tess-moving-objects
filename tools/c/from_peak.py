@@ -2,7 +2,8 @@
 
 From a folder that holds `search/`:  python .../tools/c/from_peak.py FIELD_DIR MODE THRESHOLD > tracks.json
 Forward peaks only. The path is the one the search summed; it is reduced to a line because distance and speed
-trade off inside one sector. Errors are assumptions, not measured per peak: 6 arcsec and 1 arcsec/day.
+trade off inside one sector. Errors (position arcsec, rate arcsec/day): 5 and 1.0 below z 7.5, 4 and 0.8 above,
+from 338 recovered injections in S19 1-2 (measure_errors.py). They cover 68% of cases with some margin.
 """
 import json, sys
 from pathlib import Path
@@ -21,7 +22,8 @@ class Small:
         self.tref = float((self.t[0] + self.t[-1]) / 2)
 
 
-def convert(F, h, sigma=(6.0, 1.0)):
+def convert(F, h, sigma=None):
+    sigma = sigma or ((5.0, 1.0) if h["z"] < 7.5 else (4.0, 0.8))
     from search import geom
     T = geom.Tile(F.w, h["x"], h["y"], F.t, F.obs, F.tref)
     q = T.path(h["delta"], h["va"], h["vb"]) + [h["x"], h["y"]]

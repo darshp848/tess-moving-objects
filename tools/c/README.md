@@ -63,6 +63,21 @@ pairs tried, and ask for a third sector or a ground image.
 **4. Prediction (`test_predict.py`).** Input positions at 5 arcsec. From one sector to the next the cloud is
 0.03 x 0.01 deg and holds the truth. Over years it is 9 to 36 deg long, too wide to search without a second track.
 
+**5. Errors of pipeline tracks (`measure_errors.py`).** 500 injections (V 20.5 to 22.5) in S19 1-2, commit 940a6c3; 338 matched
+among those on the CCD at least 70% of the time. Recovered minus true, per axis:
+
+| z | n | position, arcsec: 68%, 95% | rate, arcsec/day: 68%, 95% |
+|---|---|---|---|
+| 6 to 7.5 | 21 | 3.7, 10.3 | 0.87, 1.91 |
+| 7.5 to 9 | 36 | 2.7, 5.9 | 0.55, 1.32 |
+| 9 to 12 | 49 | 1.9, 5.2 | 0.59, 1.64 |
+| 12 to 20 | 120 | 1.6, 3.0 | 0.52, 1.29 |
+| 20 to 60 | 112 | 1.3, 2.6 | 0.58, 1.64 |
+
+Matches further off than 5 px or 0.8 px/day were not counted, so the tails are cut there.
+`from_peak.py` turns pipeline peaks into tracks and uses 5 arcsec and 1.0 arcsec/day below z 7.5, 4 and 0.8 above.
+The Bienor peak of S19 1-2 links with JPL positions in Sectors 60 and 86; the other nine peaks above z 7.4 do not.
+
 ## Limits
 - Errors must be honest. Errors that are too small lose right pairs, as the Chiron test showed.
 - The simulated errors are Gaussian with no outliers. Real faint tracks will do worse.
