@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 16:17 UTC. 9 fields finished. Running S5 1-1.
+Updated 16:25 UTC. 10 fields finished. Running S35 2-3.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -32,6 +32,10 @@ Updated 16:17 UTC. 9 fields finished. Running S5 1-1.
 - **No more far-from-opposition fields from me.** Three took 52 minutes and only their slow range could be run. From here I go through `ORDER-N.csv`, and take a linker field only if it is in a normal position.
 - **S35 2-3, written 16:17 UTC before the field is loaded: second sector for my S9 1-1 fast (313, 693), z 9.9.** Session P's box (`BOXES.csv`, 16:10 UTC): 95% of the bound orbits are on this CCD; x 158 to 1456, y 388 to 726 along a band 1324 x 280 px; vx 7.4 to 9.1, vy 1.3 to 2.1 px/day; expected chance links under 0.05. A match needs z 6.5 or more, the box widened by 15 px, the speed within 0.5 px/day, and one orbit for both. Session K found no known object for the peak (15:09 UTC). The fast grid has 31,000 to 38,000 tracks per tile, so both ranges can run.
 - **Links that session P reports for my peaks (16:09 UTC), both "possible link", not settled:** S20 1-1 slow (1120, 1824) z 7.3 with S47 1-1 slow (1705, 1823) z 8.3, r 37.3 au, i 19.1 deg, handed to K, F and G. S8 1-2 fast (1052, 70) z 7.6 with S35 1-3 fast (1513, 1605) z 6.6, r 15.0 au, i 75 deg.
+- **S5 1-1 (16:25 UTC): two slow peaks worth a second sector.** The slow range has 6 forward and no reversed peaks at 7.5 or more. Four are listed objects found blind: 2010 VW11 (z 29.5), 2003 UZ117 (24.3), 2014 WF510 (16.6) and 2010 VK201 (14.4). These are all the listed objects brighter than V 22 there, and one a little fainter. The other two, at BTJD 1450.994:
+  - (697.3, 1203.0), z 8.8, V about 22.7, 4.8 px/day, best distance 31.0 au. RA 59.8223, Dec -2.9527, 97.8"/day toward 263 deg. JPL's small-body service lists nothing with a like motion among the objects it gives within 0.4 deg.
+  - (415.7, 979.7), z 8.1, V about 22.7, 4.05 px/day, best distance 36.1 au. RA 58.4912, Dec -4.4325, 80.7"/day toward 262 deg. JPL did not answer in time, so this one is not checked there.
+  Both look like point sources and grow evenly in both orbits. One sector each: peaks. **For session K and the linker.** The fast range has nothing at 7.5 forward (highest 7.2) and one reversed peak at 8.0, from a crossing object.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -53,9 +57,11 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 inj
 | S8 1-2 | slow | 9 / 3 / 2 | 8 / 2 / 1 | 18 31 39 | 21.6 22.0 22.0 | 1 of 1 | 2.4 |  |
 | S45 4-2 | slow | 50 / 9 / 1 | 45 / 6 / 1 | 18 37 |  | 1 of 1 | 11.5 |  |
 | S43 4-2 | slow | 52 / 14 / 4 | 69 / 23 / 10 | 16 35 |  | 0 of 20 | 11.1 |  |
+| S5 1-1 | fast | 43 / 1 / 0 | 42 / 7 / 1 | 39 45 47 | 22.4 22.4 22.4 | 0 of 0 | 15.1 |  |
+| S5 1-1 | slow | 8 / 6 / 6 | 3 / 0 / 0 | 26 38 48 | 22.0 22.2 22.3 | 2 of 2 | 3.2 |  |
 
-- Sum, fast, 5 fields, at 6.5 / 7 / 7.5 / 8: forward 240 / 35 / 13 / 4, reversed 210 / 12 / 1 / 0
-- Sum, slow, 5 fields, at 6.5 / 7 / 7.5 / 8: forward 42 / 13 / 9 / 9, reversed 28 / 4 / 1 / 0
+- Sum, fast, 6 fields, at 6.5 / 7 / 7.5 / 8: forward 283 / 36 / 13 / 4, reversed 252 / 19 / 2 / 0
+- Sum, slow, 6 fields, at 6.5 / 7 / 7.5 / 8: forward 50 / 19 / 15 / 15, reversed 31 / 4 / 1 / 0
 - Sum, slow, 4 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 195 / 55 / 12 / 4, reversed 202 / 52 / 17 / 4
 - Sum, fast, 1 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 26 / 8 / 4 / 3, reversed 9 / 0 / 0 / 0
 
@@ -121,3 +127,10 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S43 4-2 | slow | rev | 1059.4, 2017.7 | 2486.55 | -1.03, 0.22 | 25.7 | 7.7 | 22.5 | 0.89 | - | Probably chance or star residue: 4 forward against 10 reversed here |
 | S43 4-2 | slow | rev | 232.6, 205.6 | 2486.55 | -2.31, 2.95 | 20.0 | 7.5 | 22.2 | 0.91 | - | Probably chance or star residue: 4 forward against 10 reversed here |
 | S43 4-2 | slow | rev | 1026.4, 672.5 | 2486.55 | -1.05, 2.35 | 26.9 | 7.5 | 22.5 | 0.86 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S5 1-1 | fast | rev | 236.4, 1113.7 | 1451.00 | 9.82, 1.46 | 12.9 | 8.0 | 21.9 | 0.93 | - | Broad light from a crossing object in one part |
+| S5 1-1 | slow | fwd | 1728.2, 282.8 | 1450.99 | -3.96, 0.03 | 35.2 | 29.5 | 21.3 | 0.96 | (471210) 2010 VW11 V 21.1 |  |
+| S5 1-1 | slow | fwd | 1912.9, 1943.6 | 1450.99 | -3.77, -0.20 | 37.3 | 24.3 | 21.7 | 0.89 | (416400) 2003 UZ117 V 21.1 |  |
+| S5 1-1 | slow | fwd | 1414.4, 1831.1 | 1450.99 | -4.56, -0.28 | 30.4 | 16.6 | 22.1 | 0.94 | (523766) 2014 WF510 V 22.0 |  |
+| S5 1-1 | slow | fwd | 587.6, 109.9 | 1450.99 | -3.28, -0.02 | 50.2 | 14.4 | 22.3 | 0.91 | (523645) 2010 VK201 V 21.7 |  |
+| S5 1-1 | slow | fwd | 697.3, 1203.0 | 1450.99 | -4.80, 0.19 | 31.0 | 8.8 | 22.7 | 0.94 | - | **Star-like, all eight segments positive and even (chi2 2 for 7), growth steady through the sector.** For session K and the linker |
+| S5 1-1 | slow | fwd | 415.7, 979.7 | 1450.99 | -4.05, 0.01 | 36.1 | 8.1 | 22.7 | 0.90 | - | **Star-like, all eight segments positive, growth steady.** A star trail lies 10 px away in one part. For session K and the linker |
