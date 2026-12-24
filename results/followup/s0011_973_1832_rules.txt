@@ -20,3 +20,4 @@ Step 2, pass: step-1 sources on at least two of the three nights (15 Feb g, 27 F
 Chance rate: the same two steps with the cloud moved by 40 offsets of 150 to 500 arcsec, the same in all images.
 Control C must pass the same steps and land on 2013 AZ60 as JPL gives it.
 Fail: at least two nights deep enough and no pass, while C passes, means no counterpart as bright as TESS suggests on an orbit of these clouds.
+Thu Dec 24 13:53:00 UTC 2026 CHANGE to step 1 for the two z images of 15 July (after an injection test, not after a candidate): a star of about 3rd magnitude lights up these CCDs; with the first background method only 5% and 45% of injected V 21.3 sources were recovered. New: background from a 44 pixel median, local noise, star shape taken from catalogued stars. All pair tests with z are repeated.
