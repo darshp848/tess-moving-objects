@@ -1,0 +1,8 @@
+Thu Dec 24 12:52:48 UTC 2026 Session G (fork for p3). Peak S13 1-3 slow (1527.8, 1959.3), z 7.9.
+Known before any pixel: NSC DR2 catalogue pair c4d_190601_074252 g (289.28393 -39.35578, g 23.14, S/N 11) and c4d_190607_075633 g (289.12791 -39.42021, g 23.55, S/N 5),
+chi2 0.5 with the TESS track, 0 of 40 shifted clouds give a pair. No pixel seen.
+Step 1 now (E's rule of 12:08 unchanged): at each of the two NSC places, S/N >= 5 in the smoothed image, < 3.5 within 0.6 arcsec in every image of another night (at least 2), star-like (width within 30% of stars), not a cosmic ray.
+Also every peak S/N >= 5 inside E's 95% ellipse of each June g image (places in s0013_s0011_rules_e.txt) is listed, with its other-night value.
+Next test, fixed now: orbit from TESS + the two June positions only; predicted place in c4d_190731_022250 and c4d_190731_023052 (r) is written here before those pixels are read.
+Pass there = S/N >= 5 inside the 95% ellipse (0.2 arcsec added) in at least one of the two, and S/N >= 3.5 at the same place (0.6 arcsec, motion 8 min is < 0.3 arcsec) in the other, < 3.5 on other nights, star-like. 50 shifted places as control.
+Expected r 22.3 to 23.0 (g 23.1 to 23.5, g-r 0.4 to 1.0). The image counts only if its 5 sigma depth is r 22.6 or deeper (E's limit); if the source is r > 22.6 by the June g magnitudes the image may be too shallow and that is then said, not counted as a fail.
