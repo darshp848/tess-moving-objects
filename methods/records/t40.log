@@ -1,0 +1,55 @@
+6s frames 12/1155
+14s frames 108/1155
+22s frames 204/1155
+30s frames 300/1155
+38s frames 396/1155
+46s frames 492/1155
+54s frames 587/1155
+62s frames 683/1155
+70s frames 779/1155
+77s frames 875/1155
+84s frames 971/1155
+92s frames 1066/1155
+99s frames 1155/1155
+loaded s0019_1_2 579 bins 99s
+same injections True
+known asteroids masked: 148
+clean slow row 0 11s
+clean slow row 128 11s
+clean slow row 256 11s
+clean slow row 384 11s
+clean slow row 512 18s
+clean slow row 640 18s
+clean slow row 768 18s
+clean slow row 896 19s
+clean slow row 1024 25s
+clean slow row 1152 26s
+clean slow row 1280 27s
+clean slow row 1408 28s
+clean slow row 1536 34s
+clean slow row 1664 35s
+clean slow row 1792 37s
+clean slow row 1920 37s
+data/s0019_1_2 slow top 2 bins out: cut that loses 1% of 210 injections: 0.879 | removed: reversed 4 of 23, reversed 7+ 3 of 7, forward unexplained or known 3 of 30 | medians inj 0.938 rev 0.913
+data/s0019_1_2 slow top 4 bins out: cut that loses 1% of 210 injections: 0.810 | removed: reversed 6 of 23, reversed 7+ 3 of 7, forward unexplained or known 6 of 30 | medians inj 0.883 rev 0.841
+same injections True
+known asteroids masked: 148
+clean fast row 0 34s
+clean fast row 128 37s
+clean fast row 256 37s
+clean fast row 384 37s
+clean fast row 512 68s
+clean fast row 640 69s
+clean fast row 768 70s
+clean fast row 896 70s
+clean fast row 1024 102s
+clean fast row 1152 102s
+clean fast row 1280 102s
+clean fast row 1408 103s
+clean fast row 1536 133s
+clean fast row 1664 135s
+clean fast row 1792 135s
+clean fast row 1920 135s
+data/s0019_1_2 fast top 2 bins out: cut that loses 1% of 224 injections: 0.931 | removed: reversed 8 of 73, reversed 7+ 2 of 13, forward unexplained or known 13 of 96 | medians inj 0.963 rev 0.949
+data/s0019_1_2 fast top 4 bins out: cut that loses 1% of 224 injections: 0.892 | removed: reversed 12 of 73, reversed 7+ 2 of 13, forward unexplained or known 21 of 96 | medians inj 0.931 rev 0.907
+done
