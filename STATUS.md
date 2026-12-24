@@ -1,16 +1,19 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 12:40 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
+Updated 12:55 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
 
 ## Where things stand
 | Object | State |
 |---|---|
-| Peak 3 (S23 1-2) | Confirmed from the ground: 11 DECam images, 8 nights, 2017 to 2024, independent review passed. 45.7 au orbit, 42 au away, V about 22.7. Final positions are being measured again with two codes |
+| Peak 3 (S23 1-2) | Confirmed from the ground: 11 DECam images, 8 nights, 2017 to 2024, independent review passed. 45.7 au orbit, 42 au away, V about 22.7. **The final positions are ready:** `results/followup/peak3_final.json` and `peak3_final.md`, 11 DECam images, two separate codes, tied to Gaia DR3, one orbit fits all (chi-square 12.8 for 16 degrees of freedom). The draft report still holds old numbers; its star-catalog code should be Gaia DR3. Two images of 2025-06-01 (c4d_250601_032153, c4d_250601_032758) would add a two-image night; this machine cannot fetch them |
 | Peak 4 (S19 1-4) | Confirmed from the ground by stacked ZTF images; independent review passed (704 images, S/N 33; 104 images from after 2024, never fitted, S/N 11). On one orbit in three TESS sectors. 39.2 au orbit, 35 au away, V 22.6 to 22.9. No single night shows it, so there are no positions that could be reported yet |
 | S17 1-3 slow (955, 1606) | Linked candidate: passes worker B's ZTF test |
 | S2 1-3 fast (1545, 1356), z 28.7 | Moving source seen in TESS and probably in ZTF; no known object found so far; follow-up running |
 | S6 1-3 slow (102, 665) | Already reported by others (SkyDex DP2-U001) and very probably MIT Candidate-6 (worker D). Not our find |
 | Peaks 1 and 2 (S19) | One sector only. ZTF shows nothing; for peak 1 that counts mildly against it, for peak 2 the images are too shallow |
+| S11 1-4 fast (973, 1832), z 27 | Bright moving source, about V 20.8, possibly on a backward orbit near 16 au. No known object at its place so far; follow-up running |
+| S3 1-3 slow (374, 1776) | Worker C: a match in Sector 30, linked candidate |
+| S3 1-3 fast (315, 432) z 9.8; S2 1-3 slow (1623, 1512) z 8.0 | Not seen in ground images deep enough to show them: most likely false alarms |
 | Others | See `results/CANDIDATES.csv` and the workers' `STATUS-<X>.md` |
 
 None of these matches a known object in the lists named in each record, except where stated. That does not mean nobody has found them. **Nothing has been sent to anyone.**
