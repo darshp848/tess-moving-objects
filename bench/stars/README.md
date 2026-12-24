@@ -16,6 +16,8 @@ Every method got the same images, with and without the same planted fakes, and g
 
 **Extra tests, not part of the comparison set in the rules:** `tglc+ours`, `tessreduce+ours`, `scene+ours`: the first program, then our cleaning on its output.
 
+Fields: Sector 10 camera 1 chip 4 (`s0010_1_4`, ordinary) and Sector 13 camera 1 chip 3 (`s0013_1_3`, crowded).
+
 ## Result
 
 **s0010_1_4**, x 256 to 768, y 1024 to 1536, 59 fakes
@@ -34,12 +36,30 @@ Every method got the same images, with and without the same planted fakes, and g
 
 Known objects, in this order: 2015 BL518 (V 22.2), 2026 FL37 (V 22.45), 2026 DO69 (V 22.47).
 
+**s0013_1_3**, x 1408 to 1920, y 256 to 768, 51 fakes
+
+| Method | Noise, e/s | Light left | Median S/N | V 20 | 21 | 22 | 22.5 | Median S/N over ours (95%) | Median of single ratios (95%, n) | Known objects, S/N |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ours | 0.96 | 0.44 | 5.6 | 20.4 | 7.7 | 3.6 | 2.0 | 1 | 1 | -1.8, -0.8, -0.1, 1.5 |
+| tglc | 2.79 | 0.93 | 2.2 | 6.5 | 2.2 | 1.0 | 0.7 | 0.39 (0.22 to 0.57) | 0.28 (0.20 to 0.32, 29) | -0.2, -1.0, 0.2, -1.6 |
+| tglc+ours | 0.90 | 0.42 | 5.2 | 21.8 | 8.4 | 3.4 | 2.3 | 0.93 (0.80 to 1.29) | 1.07 (1.00 to 1.11, 29) | -1.8, -0.3, 1.0, 1.4 |
+
+Known objects, in this order: 2025 NU191 (V 21.77), 2025 MY348 (V 22.06), 2025 MT394 (V 22.17), 2025 NX189 (V 22.4).
+
 Noise: scatter over time of a typical pixel after the star-shaped filter, in e/s. Light left: cleaned with fakes minus cleaned without, projected on the true place and shape, over what was put in. S/N: along the true track, divided by the scatter of 400 random moves of the same track. A ratio above 1 means better than ours. The two ratios treat the same objects in two ways: ratio of the medians (the one in our rules), and median of each object's own ratio (objects that ours sees at S/N 4 or more).
 
 ## How to read it
 - TESSreduce and TGLC keep far more of the light of a slow object than we do (about 0.9 against 0.44). But they leave slow changes of the star images in the pixels: over days these add up along a track. So the S/N along the track is lower.
 - Neither program was made for this. TESSreduce is for sudden events, TGLC for light curves of stars.
 - Our cleaning loses about half of the light of a slow object; at 1 to 2.5 px a day about two thirds (ordinary field).
+
+## Extra test: TGLC first, then our cleaning
+**This was not in the rules.** It was picked out of three combinations after their numbers in the ordinary field were seen.
+- Ordinary field: median S/N 7% higher (3 to 27%). Crowded field: 7% lower, with a wide range (20% lower to 29% higher). The rule asks for not more than 5% lower there, so **the rule is not met on these fakes**. The other view, the median of single ratios, gives 10% (6 to 14) and 7% (0 to 11) higher.
+- New fakes: see "Fresh fakes" below.
+- `star_model.py` holds it in a form that the search can call: `remove_stars(X, x, y, tmag, strap)` takes the 3 h means of one block with 11 px of margin and the star places, and gives the block back without stars. It needs only numpy and scipy. TGLC's MIT notice is in the file. `test_star_model.py` takes under a minute; on a real block the result equals the package's to 0.0005 e/s (99.9% of the pixels tested).
+- Processor time, measured on a busy machine, one core: 42 s per block (5,700 stars) and 57 s (139,000 stars). For a whole chip of 256 blocks this is about 3 and 4 core hours. No idle core was available. Our cleaning takes under 1 s per block.
+Fresh fakes: running, not finished.
 
 ## Settings
 **All:** 3 h bins, the same bins as our slow search; blocks of 128 px; region fixed before results from a timing test and by the number of known objects and fakes in it (known objects first).

@@ -1,6 +1,6 @@
 # Review of the search comparison (KBMOD and a TESS program)
 
-24 December 2026, 23:14 to 23:20 UTC. By an AI session that did not build the comparison. No astronomer has checked it. Nothing was sent.
+24 December 2026, 23:14 to 23:31 UTC. By an AI session that did not build the comparison. No astronomer has checked it. Nothing was sent.
 Read: `bench/search/`, `/opt/b/search` (not changed), KBMOD's own documents and source. My tests: `/opt/b/review/s/k1.py`, `k2.py`, `k3.py`.
 The README had no results text yet. Still running then, so not reviewed: KBMOD on simple difference images, on straight lines, and with a finer speed step.
 "n" is the number of reversed signals allowed over the limit; the rules file uses n = 2. "Found" means planted objects of V 21 to 22.5, 180 per field.
@@ -54,4 +54,4 @@ Our list divides each S/N by a noise factor measured on random tracks, for each 
 - **Reversed search** on images without fakes, done in the same way for both.
 
 ## Not checked
-The replacement of KBMOD's inner loop (`kbcore.c`) on real images: the authors' check on made-up images looks sound, the one on a real tile was still in the queue. KBMOD on a graphics card. Images made finer than one TESS pixel before the search, which would cut KBMOD's rounding loss. Whether a noise factor from random tracks could be built into KBMOD's variance.
+The finished runs of the finer step and of straight lines. The replacement of KBMOD's inner loop (`kbcore.c`) on real images: the authors' check on made-up images looks sound, the one on a real tile was still in the queue. KBMOD on a graphics card. Images made finer than one TESS pixel before the search, which would cut KBMOD's rounding loss. Whether a noise factor from random tracks could be built into KBMOD's variance.

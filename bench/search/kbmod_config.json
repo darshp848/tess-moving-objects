@@ -1,0 +1,3 @@
+{"lh_level": 4.5, "sigmaG_filter": true, "sigmaG_lims": [25, 75], "clip_negative": false, "results_per_pixel": 8, "near_dup_thresh": 10,
+ "do_clustering": true, "cluster_type": "nn_start_end", "cluster_eps": 20.0, "max_results": 100000,
+ "stamp_type": null, "coadds": [], "save_all_stamps": false, "generate_psi_phi": true, "compute_ra_dec": false}
