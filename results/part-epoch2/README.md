@@ -10,3 +10,6 @@
 | S38 1-3 fast (1650, 1522), z 8.8 | S65 1-3 | **No match** at z >= 6.5 in the linker's box (99% of allowed orbits, x 87 to 1508, y 1819 to 1994, 7.0 to 8.3 px/day; box written 13:59 UTC, searched 14:54). Counts against the peak. |
 | S12 1-4 slow (917, 1765), z 8.7 | S65 1-3 | No match in the box (59% of orbits). An unidentified peak of z 7.8 at (1371, 1119), 4.7 px/day, lies 76 px outside it: for the linker to judge. |
 | Several from S19 and S18 | S59 1-2 | No unidentified fast peak over 7.5. One slow peak z 7.8 at (369, 336), 2.5 px/day. For the linker. |
+| S34 1-4 slow (1145, 1994), z 10.0 | S61 1-4 | **A peak in the box**: x 1369.1, y 1881.3, 3.6 px/day, z 10.2, no known object from `known.py` (box of the linker, 13:59 UTC or later round: x 1230 to 2030, y 1847 to 1916, 3.4 to 3.8 px/day). The only unidentified slow peak over 7.5 on this CCD. Joint orbit and identity: linker and known-desk. |
+| S7 1-4 (784, 1742) with S34 | S61 1-4 | Predicted place x 1944 to 1977, y 1869 to 1884: nothing in the blind list at z >= 6.5 there. A forced sum was not made here. |
+| S20 1-1 | S60 1-1 | Two unidentified slow peaks, z 8.9 at (1181, 1404) and z 8.5 at (221, 665), not in the boxes written for the S20 peaks. |
