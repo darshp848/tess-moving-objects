@@ -65,3 +65,5 @@ Proposed by sessions B and C. A control sky in B's share (phase 300) has a link 
 
 ## Note to entry 4, 24 December 2026, 16:36 UTC: the deep run is cut to fit the time
 It yields 300,000 to 460,000 couples of pairs in each window, too many to follow. Only windows -940 to -400 (the deepest part of the log) run here, and C's share there. A couple goes on only if its four rows fit one orbit with chi2 < 9 (main run: 25). True couples lose about 1% by this, chance couples about two thirds. There is no time for a control sky or for synthetic objects with these settings. So the deep run can only find something, not set a limit: an unnamed object from it would need all rules, and also most of its expected crossings (`gaia/expected.py`).
+
+**Addition, 16:45 UTC:** even so there were 1 to 2 million couples in a window. Couples with a pair in a dense cell (where the limit of pairs was reached), and couples without any row fainter than G 20.7, are dropped before the growth (`gaia/thin.py`): 124,000 to 415,000 remain. So the deep run says nothing about the densest fields.
