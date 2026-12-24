@@ -1,0 +1,8 @@
+c4d_190604_083501 g MJD 58638.3582 RA 325.310147 Dec -24.151846 formal 1 sigma 9.39 x 2.64 arcsec, long axis PA 26; test region 1 sigma 28.18 x 7.93
+c4d_190604_083700 g MJD 58638.3596 RA 325.310148 Dec -24.151885 formal 1 sigma 9.39 x 2.64 arcsec, long axis PA 26; test region 1 sigma 28.18 x 7.93
+c4d_190626_045307 g MJD 58660.2041 RA 325.081798 Dec -24.826237 formal 1 sigma 7.60 x 2.23 arcsec, long axis PA 32; test region 1 sigma 22.80 x 6.70
+c4d_190626_045904 g MJD 58660.2082 RA 325.081706 Dec -24.826375 formal 1 sigma 7.60 x 2.23 arcsec, long axis PA 32; test region 1 sigma 22.80 x 6.70
+c4d_190626_080747 i MJD 58660.3393 RA 325.078724 Dec -24.830790 formal 1 sigma 7.59 x 2.23 arcsec, long axis PA 32; test region 1 sigma 22.76 x 6.70
+c4d_210718_082326 i MJD 59413.3501 RA 343.592541 Dec -30.596305 formal 1 sigma 43.59 x 1.04 arcsec, long axis PA 89; test region 1 sigma 130.77 x 3.12
+c4d_211118_012636 z MJD 59536.0607 RA 339.817098 Dec -32.618993 formal 1 sigma 40.69 x 0.44 arcsec, long axis PA 102; test region 1 sigma 122.07 x 1.50
+c4d_221029_035140 r MJD 59881.1614 RA 348.964507 Dec -34.250538 formal 1 sigma 111.81 x 0.62 arcsec, long axis PA 98; test region 1 sigma 335.44 x 1.85
