@@ -1,15 +1,25 @@
-"""Draft of the two texts for the Minor Planet Center (nothing is sent). Positions from the cloud run's corrected file, times from
-NOIRLab's archive. Placeholders in square brackets are for the owner. Run again when the final positions are in."""
-import json, os
+"""Draft of the data file for the Minor Planet Center (nothing is sent). Positions from the cloud run's file, times from NOIRLab's archive.
+Draft 3, checked against the MPC's pages and the submission schema on 24 December 2026:
+- the owner's name is the first argument and is never stored in the repository; no email in this file (the MPC may publish it as it is);
+- "TNO" is chosen under "Unusual object?" on the web form, so the words "NEW TNO" stand nowhere in the file;
+- note Z left out: the MPC restricts it to F51, F52, G96, I41 and 703, and this is W84;
+- plain g, r, i, z are retired bands. Magnitudes go in only when the final file gives `band_code` (Pg, Pr, Pi, Pz, measured against Pan-STARRS);
+- the observers section is optional and three headers give no initials, so it is left out; proposal and exposure number are in the remarks;
+- comment lines hold at most 100 characters; an empty permID column comes first, as in the official samples."""
+import json, os, sys
 from datetime import datetime, timedelta
-S = os.path.dirname(os.path.abspath(__file__)); J = json.load(open(S + '/peak3_v2.json')); I = json.load(open(S + '/decam_ids.json')); N = json.load(open(S + '/decam_names.json')) if os.path.exists(S + '/decam_names.json') else {}
-W = sorted((o for o in J['observations'] if o['obscode'] == 'W84'), key=lambda o: o['mjd_mid_utc']); f = lambda s: datetime.fromisoformat(s.replace('Z', ''))
-who = sorted({p.strip() for v in N.values() for p in v['OBSERVER'].replace(' and ', ',').split(',') if p.strip()}); rows = []; worst = 0
+S = os.path.dirname(os.path.abspath(__file__)); src = next(p for p in ('peak3_final.json', 'peak3_v2.json') if os.path.exists(S + '/' + p))
+J = json.load(open(S + '/' + src)); I = json.load(open(S + '/decam_ids.json')); me = sys.argv[1] if len(sys.argv) > 1 else '[FIRST INITIAL. LAST NAME]'
+W = sorted((o for o in J['observations'] if o['obscode'] == 'W84'), key=lambda o: o['mjd_mid_utc']); f = lambda s: datetime.fromisoformat(s.replace('Z', '')); rows = []; worst = 0
+nights = [o['utc_mid'][:10] for o in W]; single = sum(nights.count(n) == 1 for n in set(nights))
 for o in W:
-    t = f(I[o['image']]['dateobs_center']); worst = max(worst, abs((t - f(o['utc_mid'])).total_seconds())); s = (t + timedelta(microseconds=500)).strftime('%Y-%m-%dT%H:%M:%S.%f')[:-3] + 'Z'; e = max(o['sigma_arcsec'], .10 if '210220' in o['image'] else 0)
-    rows.append(f"TMO0003|{o['image']}|CCD|W84|{s}|{o['ra_deg']:.6f}|{o['dec_deg']:+.6f}|{e:.2f}|{e:.2f}|Gaia3E|{o['mag']:.2f}|{o['mag_err']:.2f}|{o['filter']}|{o['exptime_s']:.0f}|Z|{I[o['image']]['proposal']} expnum {int(I[o['image']]['original_filename'][-16:-8])}")
-psv = '\n'.join(['# version=2022', '# observatory', '! mpcCode W84', '! name Cerro Tololo-DECam', '# submitter', '! name [FIRST INITIAL. LAST NAME]', '# observers', *(['! name ' + p for p in who] if len(N) == 11 else ['! name [names from the image headers, being collected]']),
-                 '# measurers', '! name [FIRST INITIAL. LAST NAME]', '# telescope', '! name Blanco 4m', '! design Reflector', '! aperture 4.0', '! detector CCD', '! pixelScale 0.263', '# comment', '! line NEW TNO. Archival DECam images from the NOIRLab Astro Data Archive, 8 nights, 2017 to 2024.',
-                 '! line One orbit fits all positions. Times are mid-exposure. First seen in TESS images (Sectors 23 and 50).', '! line Five nights have one position because no other archive image of those nights was found to hold the object.', '! line Search and measurements were made with AI tools (Claude) and checked by separate code.',
-                 'trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|exp|notes|remarks', *rows]) + '\n'
-open(S + '/signal3_mpc_draft.psv', 'w', encoding='utf-8', newline='\n').write(psv); print(psv); print('largest time difference between cloud file and archive:', round(worst, 3), 's; names from', len(N), 'headers')
+    t = f(I[o['image']]['dateobs_center']); worst = max(worst, abs((t - f(o['utc_mid'])).total_seconds())); s = (t + timedelta(microseconds=500)).strftime('%Y-%m-%dT%H:%M:%S.%f')[:-3] + 'Z'
+    e = max(o['sigma_arcsec'], .10 if '210220' in o['image'] else 0); ph = f"{o['mag']:.2f}|{o['mag_err']:.2f}|{o['band_code']}" if o.get('band_code') else '||'
+    rows.append(f"|TMO0003|{o['image']}|CCD|W84|{s}|{o['ra_deg']:.6f}|{o['dec_deg']:+.6f}|{e:.2f}|{e:.2f}|{o.get('astcat', 'Gaia3E')}|{ph}|{o['exptime_s']:.0f}|{I[o['image']]['proposal']} expnum {int(I[o['image']]['original_filename'][-16:-8])}")
+C = [f'Archival DECam images, NOIRLab Astro Data Archive, {len(set(nights))} nights, {nights[0][:4]} to {nights[-1][:4]}.', 'One orbit fits all positions. Times are mid-exposure.', 'First seen in TESS images (Sectors 23 and 50).',
+     f'{single} nights have a single position: these are archival images and cannot be repeated.', 'Search, measurements and checks were done with AI tools (Claude).']
+assert max(map(len, C)) <= 100
+psv = '\n'.join(['# version=2022', '# observatory', '! mpcCode W84', '! name Cerro Tololo-DECam', '# submitter', '! name ' + me, '# measurers', '! name ' + me, '# telescope', '! name Blanco 4m', '! design Reflector', '! aperture 4.0',
+                 '! detector CCD', '! pixelScale 0.263', '# comment', *('! line ' + c for c in C), 'permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|exp|remarks', *rows]) + '\n'
+assert all(r.count('|') == 15 for r in rows)
+open(S + '/signal3_mpc_draft.psv', 'w', encoding='utf-8', newline='\n').write(psv); print(psv); print(src, len(rows), 'positions; single nights', single, '; largest time difference between cloud file and archive:', round(worst, 3), 's')

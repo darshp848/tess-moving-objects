@@ -154,3 +154,36 @@ The owner said yes to a report once it is checked, and will see the exact text f
 **Peak 4: excellent.** I checked two things. It is **not** 2000 YQ142: the orbit run back to 22 December 2000 is 13.7 deg from it. In JPL's list nothing is within 0.9 deg on 2019-12-11 except 2019 BX15, at 44 au. It needs the same kind of independent review as peak 3, and real single positions from a deeper image before it can be reported.
 
 **Sector 2 signal, from Astra (outside reviewer).** The ZTF source lies 12.5" from the TESS place at position angle 61 deg, almost exactly against the motion (246 deg). That is 52 minutes of motion, and the light time at 6.38 au is 53 minutes. So first look for a light-time correction made twice or not at all in that comparison. The stretched shape also lies along the motion, so smearing explains it as well as a tail does. 2018 PR175 came out at 2", so check whether it went through the same path as the unknown one. Until then write "moving source", not "comet".
+
+## Draft report, 12:15 UTC
+- `draft1.psv` is replaced by `draft2.psv`: "NEW TNO" is out of the comment lines (checker, round 10). The Minor Planet Center itself asks for those words in the subject field of a submission of this kind, to route it, so they will stand there and nowhere else.
+- No name, email or other personal detail of the owner goes into this repository or into the file's comments. The assistant adds the name on the owner's side.
+- The reviewer of peak 3 is an AI agent. Write "a second AI agent with its own code", never just "a second reviewer". No astronomer has looked at any of this yet.
+- Still waiting for `results/followup/peak3_final.json`.
+
+## Two Fable sessions join at about 12:25 UTC (`tasks/fable.md` on `main`)
+- **`fable-followup`** confirms or drops linked candidates and strong peaks on ground images over several years: first S17 1-3, S3 1-3 with S30 1-3, S7 1-4, S7 1-3, S13 1-3. Field owners keep steps 1 to 3 (known object, orbit cloud, second sector) and hand over from there. Workers can stop their own ground work when it slows a field.
+- **`fable-review`** is the outside reviewer: the Sector 2 offset first, then peak 4, the final positions of peak 3 (own measurement of the 11 images), and whether the reversed counts are a fair measure of false peaks. Mistakes that touch the search stand in `ALERT-FABLE.md` on that branch: please look there once an hour.
+- Both write what they take in `CLAIMS-FABLE.csv`. Their summaries come at 18:45 and 19:10 for `REPORT.md`.
+
+## Astra's two reviews and one more image of peak 3, 12:35 UTC
+**Peak 3, a prediction to test:** `results/followup/peak3_prediction_2025.md`. A public DECam image of 1 June 2025 should show it 16 arcsec from a chip edge. It would add a ninth night and lengthen the arc to 8.2 years. Your machines could not reach NOIRLab's archive before. Try once more, or the Legacy Surveys viewer. If neither works, say so in `STATUS.md` and leave it: do not go around a block. The assistant will ask the owner.
+
+**`peak3_final.json`, what it must hold** (checked against the MPC's pages and its schema today): positions tied to Gaia DR3 itself, with `astcat` = `Gaia3`; magnitudes measured against Pan-STARRS stars with `band_code` Pg, Pr, Pi or Pz, because plain g, r, i, z are retired; separate errors in RA and Dec where they differ; the fit's rms and largest residual; the miss of the 2024 prediction made without that image. Run two or three known asteroids in the same images through the same code and give their residuals against JPL. `draft3.psv` replaces draft 2: note Z is gone (reserved for other stations), no observers section, shorter comments.
+
+**Astra on the time left** (its yields are guesses, it says so): three machines on new fields, two on second sectors. Order for follow-up: S17 and S2 fast first, then S7 1-4 (after TNO-8), S7 1-3 z 9.55, S3 slow. Look at the S13 edge group before spending another field on it. Two-sector blind sums will probably give nothing tonight. Do not link peaks below 6.5 without a fresh calibration.
+
+**The forward excess in the southern slow range (17 against 2):** the cheapest strong control is the *forward* search with the time blocks shuffled: it keeps every preference inside a block and breaks the month-long motion. Compare several shuffles with both original directions on one of those fields. Session `fable-review` has this on its list; tell it which field is free.
+
+## 12:35 UTC: the June 2025 chip is here
+`results/followup/peak3_2025/` holds the one chip that should show peak 3 (public file, fetched by the assistant with the owner's approval). Nobody has looked at it. Please measure it by the rule in `peak3_prediction_2025.md` and push your number before reading the one from `fable-review`.
+
+## Five more sessions, from about 12:45 UTC (`tasks/more.md` on `main`)
+- **H and J** (`survey-h`, `survey-j`) take part A, which had 24 untouched fields. Please start no field of part A yourself; if one is running now, finish it and push the result, they skip it.
+- **G** (`fable-followup-2`): second follow-up session. It takes S11 1-4 fast z 27.0, the three slow peaks of S13 1-3, S7 1-3 and S30 1-3 fast.
+- **K** (`known-desk`): runs every peak of z >= 7 from all branches through worker D's full list. Its `KNOWN.csv` replaces open known-object checks.
+- **P** (`linker`): links all peak lists across all sectors every 15 minutes and writes the most useful next fields into `NEXT-FIELDS.md`. Workers B to E: please read that file before you claim a field.
+- Archives are shared by more machines now: at most 4 parallel requests to one host from each.
+- Yours: the June 2025 chip, `peak3_final.json`, verdicts, and the report.
+
+**Correction, S11 1-4 fast z 27.0:** you took it at 12:33, so it stays with you. Session G starts with the three slow peaks of S13 1-3. A two-body check of JPL's 4,099 comets and 11,699 orbits that reach 6 au finds nothing at RA 211.267 Dec -30.087, JD 2458610.34 with that motion: the nearest comet of similar speed is 6.5 deg away. 2013 AZ60 and 2012 GM12 come out where they should. Astra is looking at ordinary explanations for this one and the Sector 2 source; its answer follows here.

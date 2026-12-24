@@ -1,6 +1,19 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 12:00 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) starts.**
+Updated 12:40 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
+
+## Where things stand
+| Object | State |
+|---|---|
+| Peak 3 (S23 1-2) | Confirmed from the ground: 11 DECam images, 8 nights, 2017 to 2024, independent review passed. 45.7 au orbit, 42 au away, V about 22.7. Final positions are being measured again with two codes |
+| Peak 4 (S19 1-4) | Confirmed from the ground by stacked ZTF images; independent review passed (704 images, S/N 33; 104 images from after 2024, never fitted, S/N 11). On one orbit in three TESS sectors. 39.2 au orbit, 35 au away, V 22.6 to 22.9. No single night shows it, so there are no positions that could be reported yet |
+| S17 1-3 slow (955, 1606) | Linked candidate: passes worker B's ZTF test |
+| S2 1-3 fast (1545, 1356), z 28.7 | Moving source seen in TESS and probably in ZTF; no known object found so far; follow-up running |
+| S6 1-3 slow (102, 665) | Already reported by others (SkyDex DP2-U001) and very probably MIT Candidate-6 (worker D). Not our find |
+| Peaks 1 and 2 (S19) | One sector only. ZTF shows nothing; for peak 1 that counts mildly against it, for peak 2 the images are too shallow |
+| Others | See `results/CANDIDATES.csv` and the workers' `STATUS-<X>.md` |
+
+None of these matches a known object in the lists named in each record, except where stated. That does not mean nobody has found them. **Nothing has been sent to anyone.**
 
 ## Gate results (all blind: coordinates not used by the search)
 | Gate | Result |
@@ -13,14 +26,14 @@ Updated 12:00 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) start
 
 "z" is the signal-to-noise ratio of the summed track.
 
-## Completeness (z >= 7.5 after cuts, 400 injections each)
-Correction, 11:50 UTC: the two fast-range rows used peak lists made just before the last change of the refinement (the run picked up existing files). They are being measured again on S22 1-4. The slow-range rows are not affected.
-| Field | Range | 50% at V | Brightest objects found |
+## Completeness, final code (S22 1-4; z >= 7.5 after cuts and duplicate removal)
+| Range | Injected | 50% at V | Brightest found |
 |---|---|---|---|
-| S23 1-2, sparse | 6 to 18 px/day | 22.15 (22.1 / 22.3 / 22.2 by speed) | 96% |
-| S19 1-2, crowded | 6 to 18 | 21.98 (21.9 / 22.1 / 22.1) | 99% |
-| S23 1-2 | 1 to 6 | 21.84 with the old segment test, new test finds more bright ones | 92% with the new test |
-| S19 1-2 | 1 to 6 | 21.67 (21.5 below 2.7 px/day, 21.9 above) | 89% |
+| 6 to 18 px/day | 400 | 22.03 (22.0 / 22.1 / 22.1 by speed) | 97% |
+| 1 to 6 px/day | 400 | 21.59 (21.4 below 2.7 px/day, 21.8 above) | 93% |
+| 6 to 18, backward orbits 12 to 21 au from TESS | 200 | deeper than 22.0 (88% found at 21.75 to 22) | 97% |
+
+V assumes V - T = 0.65. For red objects (V - T about 1.2) the limits are about 0.5 mag fainter in V. Earlier gate runs: 22.15 (sparse S23 1-2) and 21.98 (crowded S19 1-2), made with peak lists from just before the last change of the refinement.
 
 ## Peaks that match no known object (gate fields)
 | | Where | Speed px/day | z | State |
@@ -36,7 +49,7 @@ Correction, 11:50 UTC: the two fast-range rows used peak lists made just before 
 150 backward orbits as injections, then part A of `FIELDS.csv`, with pauses for second-epoch sectors.
 
 ## Hosts and machine (G0)
-4 vCPU with AVX-512, 15 GB RAM, about 60 GB disk. TESS bucket 124 MB/s. One 30-minute CCD-sector: load 1.7 min, clean 2.5, search both ways 3.5, slow range 2. All hosts in the brief answer except astroarchive.noirlab.edu (no answer).
+4 vCPU with AVX-512, 15 GB RAM, about 60 GB disk. TESS bucket 124 MB/s. One 30-minute CCD-sector: load 1.7 min, clean 2.5, search both ways 3.5, slow range 2. All hosts in the brief answer except astroarchive.noirlab.edu (resets connections). SkyBoT (ssp.imcce.fr, vo.imcce.fr) now refuses this machine with 403, so it is not used any more. MPChecker refuses requests from outside its form.
 
 ## ADVICE.md
 All points marked "fix before READY" are in. Not taken: a prior on orbits (small gain, more freedom). Bright-mover masking and the Isolated Tracklet File were dropped after tests on `methods`. Backward orbits: wording corrected, extra injections to come.

@@ -2,7 +2,16 @@
 
 24 December 2026, about 12:00 UTC. Private. Nothing was submitted or sent to anyone.
 
-**Status: confirmed from the ground.** One orbit fits three TESS sectors (S/N 9.6, 8.2 and 5.8) and 497 ZTF difference images from September 2018 to December 2024 (summed S/N 29). An orbit fitted to the images up to March 2021 predicted the later ones, up to 3.8 years ahead, and they show the source (S/N 17; 200 shifted places reach 3.5 at most). No catalog or list checked below holds this object. That does not show that nobody has found it. No independent review has been done yet.
+**Corrections after the independent review (`peak4_review.md`, 12:35 UTC)**
+- Best wording: **confirmed from the ground by stacked ZTF images; no single night shows it, and only one ground telescope was used.**
+- The reviewer stacked 704 images with separate code on the orbit as published, nothing refitted: S/N 33 at the exact place (highest of 30,720 shifted places 5.4). The 383 images not used here give 21.4; 104 images from after 2024, never fitted by anyone, give 11.0.
+- "S/N 17.0" for the predicted images below is the best value within 1.5" of the path; at the exact place it was 11.4. That fit also used a weak pull from TESS, including Sector 73.
+- Brightness: the reviewer gets r 22.61, g 23.19, so V is between 22.6 and 22.9.
+- The formal errors are too small: after 2024 the source sits 0.25 to 0.5" west of the prediction. The text says a +- 0.01, the JSON 0.003.
+- "Season C" in the rules (images after 2021) was used as the prediction test and not reported as a separate season test.
+- Known objects: JPL's position search on four dates 2019 to 2026 shows nothing within 159". 19,785 distant MPC orbits, the GCT, SkyDex and Giorgi lists hold no match. SkyBoT refuses this machine (403).
+
+**Status: confirmed from the ground.** One orbit fits three TESS sectors (S/N 9.6, 8.2 and 5.8) and 497 ZTF difference images from September 2018 to December 2024 (summed S/N 29). An orbit fitted to the images up to March 2021 predicted the later ones, up to 3.8 years ahead, and they show the source (S/N 17; 200 shifted places reach 3.5 at most). No catalog or list checked below holds this object. That does not show that nobody has found it. An independent review was done later, see above.
 
 ## Orbit
 From the ZTF images, with a weak pull from TESS. Heliocentric, J2000 ecliptic, epoch JD 2458828.434 TDB. Errors are formal.
