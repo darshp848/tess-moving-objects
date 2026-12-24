@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 14:08 UTC, 24 December 2026. Running: s0034_1_3.
+Updated 14:20 UTC, 24 December 2026. Last field: s0034_1_3, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -36,9 +36,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0017_1_2 | 1 to 6 | 3:6 | 1:0 | 1:0 | 1:0 | 16 29 35 |  | 2 |
 | s0008_1_1 | 6 to 18 | 42:43 | 4:1 | 1:0 | 1:0 | 32 36 41 |  | 6 |
 | s0008_1_1 | 1 to 6 | 9:8 | 1:2 | 1:0 | 1:0 | 20 31 37 |  | 1 |
+| s0034_1_3 | 6 to 18 | 32:20 | 10:4 | 5:1 | 4:0 | 33 38 42 |  | 11 |
+| s0034_1_3 | 1 to 6 | 11:0 | 7:0 | 6:0 | 4:0 | 21 30 37 |  | 2 |
 
-Total 6 to 18 px/day, 5 fields: 243:139 at 6.5, 35:12 at 7, 11:2 at 7.5, 8:0 at 8.
-Total 1 to 6 px/day, 5 fields: 34:23 at 6.5, 19:5 at 7, 11:0 at 7.5, 11:0 at 8.
+Total 6 to 18 px/day, 6 fields: 275:159 at 6.5, 45:16 at 7, 16:3 at 7.5, 12:0 at 8.
+Total 1 to 6 px/day, 6 fields: 45:23 at 6.5, 26:5 at 7, 17:0 at 7.5, 15:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -69,3 +71,15 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0017_1_2 | 1 to 6 | fwd | 44.6, 766.2 | 1777.193 | 3.11, -0.01 | 43.7 | 30.2 | 21.1 | 0.86 | 7/7 | (202421) 2005 UQ513 |
 | s0008_1_1 | 6 to 18 | fwd | 1863.2, 1172.3 | 1529.709 | -15.42, 0.59 | 5.9 | 8.1 | 22.6 | 0.92 | 6/6 |  |
 | s0008_1_1 | 1 to 6 | fwd | 692.0, 1360.4 | 1529.712 | -4.05, 0.25 | 33.5 | 18.2 | 21.7 | 0.88 | 6/6 | (523773) 2014 XS40 |
+| s0034_1_3 | 6 to 18 | fwd | 1074.7, 8.7 | 2241.414 | 17.85, -2.42 | 6.3 | 9.1 | 20.8 | 0.86 | 5/5 |  |
+| s0034_1_3 | 6 to 18 | fwd | 1343.0, 1127.7 | 2241.414 | 6.42, 0.01 | 21.5 | 8.5 | 22.7 | 0.88 | 8/8 |  |
+| s0034_1_3 | 6 to 18 | fwd | 569.0, 247.2 | 2241.414 | 10.51, -0.51 | 10.3 | 8.1 | 22.7 | 0.71 | 8/8 | 2021 CP5 |
+| s0034_1_3 | 6 to 18 | fwd | 286.4, 1828.9 | 2241.414 | 15.25, -2.00 | 6.8 | 8.1 | 22.6 | 0.81 | 8/8 |  |
+| s0034_1_3 | 6 to 18 | fwd | 101.7, 1446.0 | 2241.414 | 10.50, -2.07 | 10.2 | 7.5 | 22.4 | 0.87 | 7/7 |  |
+| s0034_1_3 | 6 to 18 | rev | 220.5, 17.4 | 2241.414 | -16.13, 3.69 | 7.3 | 7.6 | 21.8 | 0.90 | 5/6 |  |
+| s0034_1_3 | 1 to 6 | fwd | 1602.1, 1601.4 | 2241.444 | 3.73, -0.19 | 35.4 | 12.7 | 22.3 | 0.88 | 8/8 | 2026 ES136 |
+| s0034_1_3 | 1 to 6 | fwd | 1087.6, 1508.6 | 2241.444 | 3.33, 0.17 | 48.2 | 12.3 | 22.4 | 0.88 | 8/8 | (670857) 2014 BD70 |
+| s0034_1_3 | 1 to 6 | fwd | 1413.4, 861.0 | 2241.444 | 4.11, 0.04 | 34.3 | 10.9 | 22.3 | 0.77 | 8/8 | (672947) 2014 YD50 |
+| s0034_1_3 | 1 to 6 | fwd | 1133.3, 641.7 | 2241.444 | 4.63, 0.23 | 28.1 | 8.5 | 22.7 | 0.88 | 8/8 |  |
+| s0034_1_3 | 1 to 6 | fwd | 1099.2, 1942.0 | 2241.444 | 3.80, -0.10 | 52.2 | 7.7 | 23.0 | 0.89 | 8/8 | 2026 AV33 |
+| s0034_1_3 | 1 to 6 | fwd | 1343.2, 1127.5 | 2241.444 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 | 0.92 | 8/8 |  |
