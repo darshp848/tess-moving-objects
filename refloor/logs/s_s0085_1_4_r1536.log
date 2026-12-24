@@ -1,0 +1,6 @@
+7s search slow tiles 4/8 top {1: 7.3, -1: 5.8}
+9s search slow tiles 8/8 top {1: 7.2, -1: 6.0}
+s0085_1_4_r1536 real 27 s {'6.0': {'fwd': {'6.5': 2, '7': 2, '7.5': 1, '8': 1}, 'rev': {'6.5': 2, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 2, '7': 2, '7.5': 1, '8': 1}, 'rev': {'6.5': 2, '7': 0, '7.5': 0, '8': 0}}}
+  BOX A11 {'6.0': [{'x': 1471.06, 'y': 1564.59, 'vx': -4.11, 'vy': -0.0, 'delta': 38.64, 'z': 8.04, 'z0': 8.08, 'good': True, 'known': []}], '5.0': [{'x': 1471.06, 'y': 1564.59, 'vx': -4.11, 'vy': -0.0, 'delta': 38.64, 'z': 8.04, 'z0': 8.08, 'good': True, 'known': []}]}
+  PLACE {'dir': 'place', 'who': 'A11', 'x': 1471.0, 'y': 1564.4, 'base': 8.89, 'fixed': 9.45, 'raw_base': 8.73, 'raw_fixed': 11.17, 'controls': 300, 'unit_base': 0.987, 'unit_fixed': 1.183, 'sens': 18.56, 'sens_copies': 17.11, 'flux': 0.5092, 'flux_err': 0.0539, 'best_control_fixed': 2.47}
+  rescored 5 tracks 8 s
