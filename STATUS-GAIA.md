@@ -1,8 +1,10 @@
 # STATUS-GAIA (branch `gaia`, session A leads)
 
-**14:45 UTC. FIRST FULL RESULT, true sky, whole mission (`gaia_results/true_sky.csv`): 534 objects at 5.5 to 30 au pass all rules, and all 534 are known.** Without the distance rule 1,752 pass, and all 1,752 are known bodies (1,593 match a JPL orbit, the other 159 carry Gaia's own tag, mostly main-belt objects outside the comparison list). No unlisted object so far.
-- 40 of the 534 are not Trojans, among them Chariklo (36 visits), Chiron (28), Bienor (32), Echeclus (32), 2008 YB3 (52), 2009 YF7 (35), 2013 LU28 (37), Huya (28), C/2014 R3. The faintest have a mean on-board G of 20.6.
-- 291 followed links match nothing known. All of them fail the rules, and by a wide margin: best score 13.4 where 20 is asked.
+**15:05 UTC. Full result, true sky, whole mission (`gaia_results/true_sky.csv`): 534 objects at 5.5 to 30 au pass all rules, and all 534 are known.** Without the distance rule 1,752 pass, and all 1,752 are known bodies. No unlisted object so far.
+- **Known objects found blind (G from JPL, orbits good enough to predict 2014 to 2020; `gaia_results/known_recovery.csv`):** distant objects 21 of 21 at G < 20.5, 9 of 10 at 20.5-20.75, 6 of 16 at 20.75-21. Trojans reaching 5.5 au: 506 of 514 at G < 20.5, 162 of 186 at 20.5-20.75, 88 of 229 at 20.75-21. Active comets: 3 of 45 brighter than 20.25; the search does not cover them.
+- Correction: the best score of an unnamed link is 25.3, not 13.4 (that was only among links with chi2 < 1.8). No unnamed link has 5 visits, 8 detections and chi2 < 1.8 together. See `PROTOCOL-GAIA.md` entry 4 for a weak point of the score.
+- New check with the scan law: of all crossings inside its arc, a passing object has a median of 82% in its link (54% when fainter than G 20.3), an unnamed link 24%.
+- Running: a deeper search (pairs to G 20.95, 7 to 31 au), 2,000 synthetic objects, control skies on A's and B's shares.
 - C's control skies 180, 60, 300, 120: 13,693 links, 70 with 5 visits, none passes. Mine and B's are running. Then completeness from 2,000 synthetic objects through all steps.
 - The whole log was reduced here: 1,997 folders, 154.76 billion rows, 153.51 billion with a place, 13.83 billion without a star within 0.5", 1.42 billion of these with a single entry, 1.047 billion kept.
 

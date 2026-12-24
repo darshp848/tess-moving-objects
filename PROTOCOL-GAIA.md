@@ -41,7 +41,7 @@ Why: a Fable review found that synthetic rows were judged against too low a back
 
 **Note to entry 3, 14:20 UTC, before any track of the final run was looked at:** `extend.py` takes only links with 5 or more visits in their window, or with 4 visits and a score of at least 10. Links with 4 visits and less are nearly all chance (thousands on each sky) and would take hours to follow. The same cut holds for the control skies and the synthetic objects, so its cost is in the completeness.
 
-## Entry 4, 24 December 2026, 15:06 UTC (after the first full result; before the deep run)
+## Entry 4, 24 December 2026, 14:56 UTC (after the first full result; before the deep run)
 **Correction to the first full result (`STATUS-GAIA.md`, 14:45).** "Best score of an unnamed link 13.4" holds only for links with chi2 < 1.8. Among all 291 unnamed links the best score is 25.3 (4 visits, chi2 2.9). What separates is the combination: no unnamed link has 5 visits, 8 detections and chi2 < 1.8 together, at any score. Links of a real asteroid visit with chance rows exist (Big-Ben/69263: 4 of 9 rows tagged, chi2 1.84 where 1.8 is the limit, score 23.6). They were kept out by chi2 by a small margin. Session C found the reason: the score counts each row, so one visit with many real rows scores high by itself. The rules are not changed now, because the results have been seen. Any accepted link without a name will have to pass one more test: a score of 20 when only the first row of each added visit counts.
 
 **Deep run.** Same steps and rules, whole mission, true sky and control sky 180 degrees, with:
