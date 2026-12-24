@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:06 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:07 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second TESS sector.** S58 1-4, blind, z 15.1 at (195.6, 1620.7). Its ZTF orbit, which used no TESS data of that sector, gave (195.7, 1620.7); the place was pushed at 17:24, before loading. Both floors find it, so this is not an effect of the repair: nobody had searched that field. (Not checked yet: the picture, and a second code.)
 
@@ -10,6 +10,8 @@ Interim state of 18:06 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S2 1-1 | 5.0 | 10 / 4 / 2 | 5 / 1 / 1 | 0 |
 | S7 1-3, rows 1792 to 2048 | 6.0 | 2 / 1 / 1 | 1 / 0 / 0 | 0 |
 | S7 1-3, rows 1792 to 2048 | 5.0 | 2 / 1 / 1 | 1 / 0 / 0 | 0 |
+| S7 1-4, rows 1536 to 1792 | 6.0 | 2 / 2 / 2 | 1 / 0 / 0 | 0 |
+| S7 1-4, rows 1536 to 1792 | 5.0 | 2 / 2 / 2 | 1 / 0 / 0 | 0 |
 | S18 1-3, rows 1792 to 2048 | 6.0 | 1 / 1 / 1 | 1 / 1 / 0 | 0 |
 | S18 1-3, rows 1792 to 2048 | 5.0 | 1 / 1 / 1 | 1 / 1 / 0 | 0 |
 | S19 1-4 | 6.0 | 6 / 5 / 5 | 3 / 0 / 0 | 4 |
@@ -27,6 +29,7 @@ Interim state of 18:06 UTC, 24 December 2026. Work goes on; rules and predicted 
 |---|---|---|---|---|---|
 | S2 1-1 | C48 | x 916 to 1846, y 833 to 910 (100%) | nothing | 62 and 61 of 64, median z 8.9 at V 22.1 | - |
 | S7 1-3, rows 1792 to 2048 | A4 | 1666, 1977 | (1666.0, 1976.8) z 8.34 | - | 8.94 (8.7); planted ? (?); highest of 300 copies 3.35 |
+| S7 1-4, rows 1536 to 1792 | A5 | 784, 1742 | (783.8, 1741.7) z 8.27 | - | 10.89 (9.22); planted ? (?); highest of 300 copies 3.09 |
 | S18 1-3, rows 1792 to 2048 | A11 | 867, 1974 | (867.2, 1973.5) z 9.02 | - | 10.12 (9.36); planted ? (?); highest of 300 copies 2.57 |
 | S19 1-4 | 2003 UP292 | 70, 843 | nothing | - | - |
 | S19 1-4 | A3 | 72, 1900 | (71.9, 1900.3) z 9.84 | - | 10.36 (10.19); planted ? (?); highest of 300 copies 3.05 |
