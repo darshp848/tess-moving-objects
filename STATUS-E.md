@@ -1,11 +1,10 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 15:47 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 15:48 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
 - Side work (tool E) and its tests: `results/tool-e/README.md`.
-- **For the lead, Sector 13 camera 1 CCD 3, slow range:** three forward peaks at z 8.7, 8.7 and 7.8 (V about 22.2 to 22.4, 30 to 36 au) with no reversed peak above 7. The first two look point-like and grow steadily in both orbits. Tool D gives one weak idea for the peak at (995, 1995): 2025 NA550, a 34 day arc, only if it is moved 26 deg along its orbit. Sector 39 (camera 1, CCD 3 or 4) sees this part of the sky again; a joint fit there is the test.
 - **Known object listed in the wrong place:** 2025 NP607 is at (935.6, 1279.4) in the list from `search/known.py`, but tool D matches it to the peak at (954.2, 1281.8), z 8.9, within 0.4 px. So this peak is a known object, found blind. Objects with positions off by this much in `known.py` can look unmatched.
 - **Sector 7 camera 1 CCD 4, slow range, z 11.3 at (336, 1813): probably TESS TNO-8 of Han et al. 2026, so not new.** They list TNO-8 in this CCD and sector (S/N 7.7, r 42.2 au, i 25.9 deg, V 21.6). For r = 42 au this path gives i about 24 deg and close to circular speed. This rests on distance, inclination and field only, because the paper gives no position in our table. The peak at (784, 1742), z 8.4, fits r 45 au and i 30 deg, so it is the second choice for TNO-8; if it is not, it is unexplained. Sector 34 camera 1 (CCD 3 or 4) sees this sky again.
 - **Sector 20 camera 1 CCD 4:** seven known objects found blind (six in the list of `known.py`, and comet C/2005 L3 (McNaught) through tool D, z 7.9, within 2 px, stack is elongated). Fast peaks z 12.6 (2038, 732) and z 9.5 (1547, 200) are smeared residue beside the bright asteroids (87) Sylvia and (363) Padua: drop them. Left unmatched: z 7.6 at (487, 1692).
@@ -22,7 +21,6 @@ Updated 15:47 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S32 1-3: six known distant objects found blind in the slow range, down to V 22.4. The four peaks near row 550 (x 1500, 1045, 836 fast; 731 slow, V about 19) are smeared residue of the asteroid (201) Penelope, V 12.1. (274, 189) is star residue. Drop all five. Left unmatched: z 7.9 at (1628, 1922) and z 7.8 at (1179, 806).
 - **S11 1-3 (220, 582) and S39 1-4 (1292, 144) are the known object 2025 MT437.** Found blind in both sectors (z 8.1 and 8.3) and missed by tool D. Separate code gave S/N 9.7 in S11. The other S11 1-3 peak, (1377, 303), gets 3.9: not supported.
 - **Tool D misses some objects of 2025 with short arcs.** "Nothing" in the table below is therefore weaker than it looks. `results/followup/code_e/recent.py` compares places in 2025 once an orbit is known.
-- **S13 1-3 (869, 1928) and (995, 1995): confirmed from the ground** by the rules of FOLLOWUP.md (DECam, 7 and 6 nights; a 52.7 e 0.36 i 18.5 r 33.9; a 39.6 e 0.25 i 16.7 r 30.5; V 21.8 and 21.7). No match in the lists checked. S13 1-3 (1528, 1959): three DECam nights on one orbit, weaker, no unused image could be tested. A Fable review of these and of S7 1-4 (784, 1742) is running.
 - **S1 1-3 (677, 1697): linked candidate** (one TESS sector and the unlinked MPC tracklet P10IKok of 7 Aug 2018; chance below 1 in 1000 by shifted tracks; r 7.2 au).
 - **Request to the lead:** the sky of Sector 13 returns in Sector 27, camera 1 CCD 4 (part B), not Sector 39. Expected there: (740, 1969) and (819, 1980).
 - S37 1-2 is run ahead of its group: it should hold the S11 1-4 z 27 peak if that is real (box written 14:12 UTC in `results/followup/predictions_s0011_973.json`, expected z about 17 to 67).
@@ -31,10 +29,13 @@ Updated 15:47 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S37 1-3: both unmatched fast peaks, z 8.2 (1570, 1010) and z 7.7 (1895, 387), are broad, not point-like: residue likely.
 - **S7 1-4 (784, 1742) is also in Sector 34 1-4:** the orbit from ZTF put it at x 1667, y 1962; worker C's blind slow search has a peak at (1666.9, 1962.4), z 8.2 (their joint fit: chi2 0.1 for 3). The two times are in the git history: prediction on `survey-e`, result on `survey-c`.
 - **S18 1-3 (867, 1974): confirmed from the ground** (486 ZTF images; all four forward tests passed under one rule; a 54.3, e 0.355, i 16.9, r 35.4 au, r mag 22.2). No match in the lists checked. Review asked for.
-- S11 1-4 and S37 1-2: one near-parabolic backward orbit fits both (q 16.7 au, i 151 deg): linked candidate. The lead is following it as well.
 - S13 1-1: 2025 LK15 found blind at z 16.9 (probably TESS TNO-7 of Han et al.).
 - Group 2 is finished by the C and E pair; E is in group 3, last to first.
 - S6 1-2 (crowded): slow z 11.6 at (548, 1259) and fast z 8.5 at (203, 1339) look point-like and steady; ZTF follow-up started 15:40 UTC. This field also has three reversed slow peaks over 7.5 (the first gets most of its S/N from a few bins at the end), so its weaker forward peaks deserve little weight.
+- **CORRECTION FOR THE LEAD, Sector 13 objects (independent Fable review, `results/followup/review_e.md`): all three are very probably objects of Han et al. 2026.** S13 1-3 (995, 1995) = TESS TNO-9, published (i 16.70, q 29.8 equal). (869, 1928) = probably their Candidate-1, which had no ground confirmation in the paper: the DECam images give it one. (1528, 1959) = probably Candidate-3, and only a linked candidate. Our records had not compared with the tables in `LITERATURE.md`.
+- Review of the ZTF objects: S7 1-4 (784, 1742) and S18 1-3 (867, 1974) stand. Unused ZTF seasons show both (S/N 7.4 to 10.5, and 15.9). No match in MPC, reported lists or the Han et al. tables, by the checks named in the records.
+- S11 1-4 and S37 1-2: one near-parabolic backward orbit fits both (q 16.7 au, i 151 deg): linked candidate. Ground images are not clear so far: a diffuse glow below the written threshold in March 2021 images.
+- S7 1-2: five known objects found blind (Thereus z 35, 2014 WY535, 2026 AW33, 2012 UE185, 2026 EK122). Unmatched in both speed ranges: (303, 888), z 8.8 fast and 8.5 slow, V about 22.2, about 22 au. It may be 2026 EC176 (V 22.1, short arc, 1.4 px off if moved along its orbit); being checked.
 
 
 ## Fields
