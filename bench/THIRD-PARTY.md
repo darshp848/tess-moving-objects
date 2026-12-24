@@ -12,3 +12,8 @@
 | ASSIST, REBOUND | PyPI, inside layup | as installed by layup | GPL-3 | used by layup only; nothing copied | Holman et al. 2023; Rein & Liu 2012 |
 | JPL Horizons, JPL Small-Body Database | ssd.jpl.nasa.gov | asked 24 December 2026 | public service | outside answer | NASA/JPL |
 | Observation lists | data.minorplanetcenter.net | asked 24 December 2026 | public service | positions of known objects | Minor Planet Center and the observers |
+| SExtractor | conda-forge, github.com/astromatic/sextractor | 2.29.0 | GPL-3 | positions benchmark, separate program; `bench/positions/outside.py` calls it | Bertin & Arnouts 1996 |
+| PSFEx | conda-forge, github.com/astromatic/psfex | 3.24.2 | GPL-3 | the same | Bertin 2011 |
+| SCAMP | conda-forge, github.com/astromatic/scamp | 2.15.0 | GPL-3 | the same | Bertin 2006 |
+| Legacy Surveys viewer, DR10 lists | legacysurvey.org | read 24 December 2026 | public service | single camera chips | Dey et al. 2019 |
+| Gaia DR3 | gea.esac.esa.int | read 24 December 2026 | public service | star places | ESA/Gaia/DPAC |
