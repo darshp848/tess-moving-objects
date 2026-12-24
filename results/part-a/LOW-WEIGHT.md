@@ -20,6 +20,8 @@
 
 **Why it passes (likely, not proven).** The test "at least 4 segments hold over 3% of the weight each" is relative to the track's own total. A track that runs almost wholly over pixels with next to no weight (saturated stars, CCD edge, dropped blocks) can meet it. S/N is then made from a few remaining, badly behaved pixels.
 
+**One case explained by another worker.** Four of the listed peaks (S32 1-3, weights 1.6 to 3.7) lie along the path of the asteroid (201) Penelope, V 12.1. Worker E had already dropped them for that reason (`STATUS-E.md`), before and without this count.
+
 **Limits.** The classes were chosen after looking at the peaks, so this is a description and not a tested cut. The edges 5, 10, 20 and 50% are round numbers. The same object seen in two sectors counts twice. A real object that is on the CCD for a short time also has low weight; no such object is among the known ones found so far.
 
 **Suggestion.** Before follow-up time is spent on a peak, look at its share. Leave out peaks under 10% in both directions when the pooled forward and reversed counts are compared, and say so. The list below is made again with `python -I tools/h/lowweight.py`.
