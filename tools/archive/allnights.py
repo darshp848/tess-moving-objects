@@ -11,7 +11,7 @@ for l in open(R + 'followup/peak3_single_nights.md'):
     c = [x.strip() for x in l.split('|')]
     if len(c) == 13 and re.match(r'20\d\d-', c[1]): e = c[7].split(', '); O.append(('peak 3', c[1] + ' ' + c[2], c[9], 'SDSS' if c[9] == '645' else 'Pan-STARRS', '', '', c[5], c[6], e[0], e[1], c[4], 'threshold' if c[1] == '2011-03-25' else 'holds'))
 OFF = {('s17', '2020-11-11'), ('p4', '2024-11-12'), ('peak3', '2020-04-19')}     # S/N holds in the second code, but the brightness is 2.3 to 2.7 sigma off there
-SECOND = {('s17', '2020-10-23'): 6.7, ('s17', '2020-11-11'): 5.6, ('s17', '2021-09-16'): 5.2, ('s17', '2023-12-04'): 5.5, ('p4', '2023-09-22'): 4.3, ('p4', '2024-10-25'): 5.9, ('p4', '2024-11-12'): 5.8, ('peak3', '2020-04-19'): 7.9, ('peak3', '2020-05-18'): 7.2, ('peak3', '2021-04-05'): 7.2, ('peak3', '2021-04-18'): 5.8}     # best S/N in the circle, independent code (check_css/CHECK.md)
+SECOND = {('s17', '2020-10-23'): 6.7, ('s17', '2020-11-11'): 5.6, ('s17', '2021-09-16'): 5.2, ('s17', '2023-12-04'): 5.5, ('p4', '2023-09-22'): 4.3, ('p4', '2024-10-25'): 5.9, ('p4', '2024-11-12'): 5.8, ('peak3', '2020-04-19'): 7.9, ('peak3', '2020-05-18'): 7.2, ('peak3', '2021-04-05'): 7.2, ('peak3', '2021-04-18'): 5.8, ('peak3', '2020-01-04'): 5.4, ('peak3', '2026-04-12'): 5.2, ('peak3', '2021-06-01'): 4.6}     # best S/N in the circle, independent code (check_css/CHECK.md); the last three at the exact place, no circle (ROUND6.md)
 import os
 for n, nm in (('s17', 'S17 object'), ('p4', 'peak 4'), ('peak3', 'peak 3')):
     if not os.path.exists(R + f'archive/{n}_css_positions.json'): continue

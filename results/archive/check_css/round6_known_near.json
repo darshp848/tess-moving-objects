@@ -1,0 +1,94 @@
+{
+ "2020-01-04": "answered: nothing within 720 arcsec",
+ "2020-06-05": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2021 LN50",
+    24.1,
+    687.713
+   ]
+  ]
+ },
+ "2021-01-14": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2010 KO118",
+    23.0,
+    541.668
+   ]
+  ]
+ },
+ "2021-06-01": "answered: nothing within 720 arcsec",
+ "2022-02-15": "answered: nothing within 720 arcsec",
+ "2022-04-12": "answered: nothing within 720 arcsec",
+ "2023-04-02": "answered: nothing within 720 arcsec",
+ "2023-05-27": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2002 CE147",
+    19.5,
+    589.946
+   ]
+  ]
+ },
+ "2024-04-18": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2022 XS9",
+    21.5,
+    662.169
+   ]
+  ]
+ },
+ "2024-06-18": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2025 MD166",
+    22.5,
+    567.982
+   ]
+  ]
+ },
+ "2025-02-11": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2020 JT15",
+    22.1,
+    527.805
+   ]
+  ]
+ },
+ "2025-04-08": "answered: nothing within 720 arcsec",
+ "2025-06-01": "answered: nothing within 720 arcsec",
+ "2026-02-22": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2009 BK155",
+    21.0,
+    232.464
+   ],
+   [
+    "2013 EE89",
+    20.7,
+    684.121
+   ]
+  ]
+ },
+ "2026-04-12": {
+  "radius_arcsec": 720,
+  "name_V_distance_arcsec": [
+   [
+    "2011 QT104",
+    22.5,
+    691.801
+   ]
+  ]
+ }
+}

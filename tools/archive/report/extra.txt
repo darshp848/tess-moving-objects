@@ -1,6 +1,8 @@
 ## FINDINGS: lines on `main` that can be changed
-Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` already holds this session's results for A1, A2 and A3, and nothing in these three lines is wrong as far as this session can tell. These additions are possible:
-- **FINDINGS, A3, "agrees with Pan-STARRS sums".** Can add: "13 Pan-STARRS nights not used in the orbit add up to S/N 12.1 where 11.1 is expected; an orbit without any ZTF data is the same".
-- **FINDINGS, A2, "23.5 au".** That is its distance in 2019; it is 26.2 au now.
-- **FINDINGS, A2 and A3, the note that the second check is not in the repository.** It is there now: `results/archive/check_css/CHECK.md`. On fewer nights it gets S/N 19.9 for A2 (19 nights) and 13.5 for A3 (11 nights). Both hold. It does not accept every single night: A2 on 2020-11-11 and A3 on 2024-11-12 miss its own brightness rule. (Point C10 on branch `checks` says the same.)
+Asked for by the owner's note of 15:33 UTC. Compared with the version of `FINDINGS.md` of 19:12 UTC. As far as this session can tell, no line about these objects is wrong for the time it describes. These are out of date now:
+- **FINDINGS, A5, "16 nights, 2015 to 2023".** Right text: "21 nights, 2015 to 2026" (8 DECam nights as before, and 13 Mt Lemmon nights instead of 8).
+- **FINDINGS, A11, "16 nights, 2014 to 2024".** Right text: "19 nights, 2018 to 2024" (3 DECam nights of 2018, and 16 Mt Lemmon nights instead of 13). The DECam night of 2014 is called "probable only" in `OBJECTS.md` and is not in the count, so the years start in 2018.
+- **FINDINGS, weak point 6, "separate code repeated only part of them".** Can be made exact: "Separate code measured 13 nights of A5, 7 of A11, 13 of A13 and 11 of A14 and sees each object in the sum (S/N 12 to 13), but only 1, 4, 2 and 1 of these nights reach S/N 5 there."
+- **FINDINGS, A1.** Can add: "Separate code also sees it in the sum of 15 other Mt Lemmon nights: S/N 11.7 where 11.4 is expected."
+- **FINDINGS, A2 and A3** need no change from this session. The second code measured 19 Mt Lemmon nights of A2 (S/N 19.9) and 11 of A3 (13.5). It finds the brightness off on A2 2020-11-11 and A3 2024-11-12.
 - The level of trust is for the lead to decide, not for this session.
