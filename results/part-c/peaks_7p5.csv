@@ -105,6 +105,6 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 34,1,3,slow,fwd,1133.3,641.7,2241.44,132.5608,7.8535,4.63,0.23,28.1,8.5,22.7,WEAK 2026 DU90 V 22.7; WEAK 2026 GZ20 V 22.0; WEAK 2026 GN24 V 22.9,"Probably 2026 GZ20: 7-day arc in April 2026; moved along its orbit it passes within 0.9 px at the same speed (4.62 and 4.63 px/day), V 22.0. Not proven by a joint fit"
 34,1,3,slow,fwd,1099.2,1942.0,2241.44,130.9774,0.5242,3.8,-0.1,52.2,7.7,23.0,MATCH 2026 AV33 V 22.6,
 34,1,3,slow,fwd,1343.2,1127.5,2241.44,130.7321,5.4722,6.44,0.01,22.0,7.6,22.6,NEAR 2026 EH139 V 22.3; REPORTED GCT0147 V 22.9,Same as the fast peak: probably 2026 EH139
-34,1,4,fast,fwd,667.0,423.2,2241.41,123.246,11.434,14.4,3.64,13.6,7.5,22.0,nothing known,
-34,1,4,slow,fwd,1145.5,1993.6,2241.44,118.3481,3.3038,3.56,0.2,42.8,10.0,22.5,WEAK 2026 ES136 V 21.9,
-34,1,4,slow,fwd,1666.9,1962.4,2241.44,115.5124,4.1601,3.42,0.24,54.4,8.2,22.6,WEAK 2026 EE126 V 23.9; WEAK 2026 EO130 V 23.7; REPORTED GCT0385 V 23.4,
+34,1,4,fast,fwd,667.0,423.2,2241.41,123.246,11.434,14.4,3.64,13.6,7.5,22.0,nothing known,"ARTEFACT: horizontal smear, uneven growth, z at the threshold"
+34,1,4,slow,fwd,1145.5,1993.6,2241.44,118.3481,3.3038,3.56,0.2,42.8,10.0,22.5,WEAK 2026 ES136 V 21.9,"LINKED CANDIDATE with S7 1-4 slow (335.8, 1813.4) z 11.3: chi2 0.4 for 3, r 42.4 au, a 43.6, e 0.03, i 26.0. With session fable-followup"
+34,1,4,slow,fwd,1666.9,1962.4,2241.44,115.5124,4.1601,3.42,0.24,54.4,8.2,22.6,WEAK 2026 EE126 V 23.9; WEAK 2026 EO130 V 23.7; REPORTED GCT0385 V 23.4,"LINKED CANDIDATE with S7 1-4 slow (783.8, 1741.8) z 8.4: chi2 0.1 for 3, r 45.4 au, a 47.0, e 0.05, i 30.9. With session fable-followup"

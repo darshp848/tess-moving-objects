@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 14:54 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 14:56 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -13,9 +13,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started |
 | S34 1-3 | fast | 286.4, 1828.9 | 135.6025, 0.0384 at 2241.41 | 15.25, -2.0 | 6.8 | 8.1 | 22.6 | OPEN, weak: point-like and steady, but z 8.1 at 15.4 px/day, where the Fable review finds that most forward peaks of this strength are made by crossing asteroids. No follow-up unless more evidence |
 | S34 1-3 | slow | 1343.2, 1127.5 | 130.7321, 5.4722 at 2241.44 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 | Same as the fast peak: probably 2026 EH139 |
-| S34 1-4 | fast | 667.0, 423.2 | 123.246, 11.434 at 2241.41 | 14.4, 3.64 | 13.6 | 7.5 | 22.0 |  |
-| S34 1-4 | slow | 1145.5, 1993.6 | 118.3481, 3.3038 at 2241.44 | 3.56, 0.2 | 42.8 | 10.0 | 22.5 |  |
-| S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 |  |
+| S34 1-4 | slow | 1145.5, 1993.6 | 118.3481, 3.3038 at 2241.44 | 3.56, 0.2 | 42.8 | 10.0 | 22.5 | LINKED CANDIDATE with S7 1-4 slow (335.8, 1813.4) z 11.3: chi2 0.4 for 3, r 42.4 au, a 43.6, e 0.03, i 26.0. With session fable-followup |
+| S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | LINKED CANDIDATE with S7 1-4 slow (783.8, 1741.8) z 8.4: chi2 0.1 for 3, r 45.4 au, a 47.0, e 0.05, i 30.9. With session fable-followup |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -175,9 +174,9 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S34 1-3 | slow | fwd | 1133.3, 641.7 | 4.63, 0.23 | 8.5 | 22.7 | WEAK 2026 DU90 V 22.7; WEAK 2026 GZ20 V 22.0; WEAK 2026 GN24 V 22.9 | Probably 2026 GZ20: 7-day arc in April 2026; moved along its orbit it passes within 0.9 px at the same speed (4.62 and 4.63 px/day), V 22.0. Not proven by a joint fit |
 | S34 1-3 | slow | fwd | 1099.2, 1942.0 | 3.8, -0.1 | 7.7 | 23.0 | MATCH 2026 AV33 V 22.6 |  |
 | S34 1-3 | slow | fwd | 1343.2, 1127.5 | 6.44, 0.01 | 7.6 | 22.6 | NEAR 2026 EH139 V 22.3; REPORTED GCT0147 V 22.9 | Same as the fast peak: probably 2026 EH139 |
-| S34 1-4 | fast | fwd | 667.0, 423.2 | 14.4, 3.64 | 7.5 | 22.0 | nothing known |  |
-| S34 1-4 | slow | fwd | 1145.5, 1993.6 | 3.56, 0.2 | 10.0 | 22.5 | WEAK 2026 ES136 V 21.9 |  |
-| S34 1-4 | slow | fwd | 1666.9, 1962.4 | 3.42, 0.24 | 8.2 | 22.6 | WEAK 2026 EE126 V 23.9; WEAK 2026 EO130 V 23.7; REPORTED GCT0385 V 23.4 |  |
+| S34 1-4 | fast | fwd | 667.0, 423.2 | 14.4, 3.64 | 7.5 | 22.0 | nothing known | ARTEFACT: horizontal smear, uneven growth, z at the threshold |
+| S34 1-4 | slow | fwd | 1145.5, 1993.6 | 3.56, 0.2 | 10.0 | 22.5 | WEAK 2026 ES136 V 21.9 | LINKED CANDIDATE with S7 1-4 slow (335.8, 1813.4) z 11.3: chi2 0.4 for 3, r 42.4 au, a 43.6, e 0.03, i 26.0. With session fable-followup |
+| S34 1-4 | slow | fwd | 1666.9, 1962.4 | 3.42, 0.24 | 8.2 | 22.6 | WEAK 2026 EE126 V 23.9; WEAK 2026 EO130 V 23.7; REPORTED GCT0385 V 23.4 | LINKED CANDIDATE with S7 1-4 slow (783.8, 1741.8) z 8.4: chi2 0.1 for 3, r 45.4 au, a 47.0, e 0.05, i 30.9. With session fable-followup |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
