@@ -1,0 +1,17 @@
+7s search slow tiles 4/16 top {1: 6.3, -1: 5.9}
+14s search slow tiles 8/16 top {1: 6.4, -1: 6.4}
+17s search slow tiles 12/16 top {1: 5.8, -1: 6.6}
+21s search slow tiles 16/16 top {1: 5.9, -1: 6.0}
+s0029_1_1_r512 real 54 s {'6.0': {'fwd': {'6.5': 3, '7': 2, '7.5': 2, '8': 2}, 'rev': {'6.5': 1, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 3, '7': 2, '7.5': 2, '8': 2}, 'rev': {'6.5': 1, '7': 0, '7.5': 0, '8': 0}}}
+  BOX A23 {'6.0': [{'x': 962.72, 'y': 653.4, 'vx': -4.42, 'vy': -0.15, 'delta': 28.61, 'z': 6.82, 'z0': 6.18, 'good': True, 'known': []}], '5.0': [{'x': 962.72, 'y': 653.4, 'vx': -4.42, 'vy': -0.15, 'delta': 28.61, 'z': 6.82, 'z0': 6.18, 'good': True, 'known': []}]}
+  BOX S2_430 {'6.0': [{'x': 538.76, 'y': 988.92, 'vx': -3.93, 'vy': 0.16, 'delta': 33.1, 'z': 8.45, 'z0': 8.17, 'good': True, 'known': []}], '5.0': [{'x': 538.76, 'y': 988.92, 'vx': -3.93, 'vy': 0.16, 'delta': 33.1, 'z': 8.45, 'z0': 8.17, 'good': True, 'known': []}]}
+  rescored 4 tracks 6 s
+5s search slow_p tiles 4/16 top {1: 8.3}
+8s search slow_p tiles 8/16 top {1: 8.8}
+9s search slow_p tiles 12/16 top {1: 9.2}
+11s search slow_p tiles 16/16 top {1: 8.4}
+  PLANTS {'who': 'A23', 'V': 22.41, 'n': 64, 'found_6.5_floor6': 13, 'found_7.5_floor6': 3, 'found_6.5_floor5': 15, 'found_7.5_floor5': 3, 'z_quartiles': [0.0, 2.8, 6.5]}
+  PLANTS {'who': 'S2_430', 'V': 22.19, 'n': 64, 'found_6.5_floor6': 42, 'found_7.5_floor6': 20, 'found_6.5_floor5': 43, 'found_7.5_floor5': 20, 'z_quartiles': [6.2, 7.1, 7.9]}
+  PLANTS FORCED {'who': 'A23', 'n': 22, 'base_quartiles': [5.7, 7.1, 8.7], 'fixed_quartiles': [7.8, 9.1, 11.6], 'gain_mag': 0.27, 'flux_ratio_quartiles': [0.9, 0.97, 1.1]}
+  PLANTS FORCED {'who': 'S2_430', 'n': 21, 'base_quartiles': [6.3, 8.0, 11.2], 'fixed_quartiles': [7.7, 9.1, 11.4], 'gain_mag': 0.14, 'flux_ratio_quartiles': [0.94, 0.99, 1.07]}
+FINISHED s0029_1_1_r512 133 s 18:36:41

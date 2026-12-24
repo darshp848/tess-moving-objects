@@ -1,0 +1,4 @@
+s0029_1_1_r512 {'who': 'A23', 'x': 962.7, 'y': 653.4, 'z': 6.82, 'z0': 6.18, 'speed': 4.42, 'delta1': 34.0, 'delta2': 28.6, 'known': [], 'verdict': 'LINK', 'chi2': 0.137, 'prob': 0.987, 'r': 31.318, 'a': 55.386, 'e': 0.441, 'i': 26.912, 'q': 30.954}
+s0029_1_1_r512 CHANCE {'who': 'A23', 'box_share_of_area': 0.0997, 'peaks_with_the_speed': 3, 'tried': 120, 'linked': 40, 'expected_links': 0.0997}
+s0029_1_1_r512 {'who': 'S2_430', 'x': 538.8, 'y': 988.9, 'z': 8.45, 'z0': 8.17, 'speed': 3.94, 'delta1': 37.0, 'delta2': 33.1, 'known': [], 'verdict': 'LINK', 'chi2': 1.446, 'prob': 0.695, 'r': 37.136, 'a': 46.873, 'e': 0.296, 'i': 24.066, 'q': 32.996}
+s0029_1_1_r512 CHANCE {'who': 'S2_430', 'box_share_of_area': 0.0602, 'peaks_with_the_speed': 3, 'tried': 120, 'linked': 37, 'expected_links': 0.0557}
