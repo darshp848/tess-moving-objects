@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 14:05 UTC, 24 December 2026. Last field: s0008_1_1, done.
+Updated 14:08 UTC, 24 December 2026. Running: s0034_1_3.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -9,32 +9,33 @@ Updated 14:05 UTC, 24 December 2026. Last field: s0008_1_1, done.
 ## Peaks worth a look
 | Field | x, y | z | What |
 |---|---|---|---|
+| **S8 1-1 fast** | 1863.2, 1172.3 | 8.1 | **Unmatched, clean picture**: point-like (0.92), all segments positive, steady growth. 15.4 px/day, V about 22.6. RA 139.1531 Dec -8.8099 at BTJD 1529.709, -11.6 and +4.4 arcsec/h. No catalogued asteroid crosses the path (test of `review/reversed`, 3 px). In reach of ZTF. One sector: a peak, for session G |
 | S27 1-4 slow | 819.6, 1979.6 | 12.5 | Inside the box the linking desk wrote before the field was loaded, for S13 1-3 (869, 1928). That object is **probably Candidate-1 of Han et al. 2026** (`NOTE-FOR-G.md` on `fable-followup-2`): not our find. Point-like, steady growth |
 | S27 1-4 slow | 740.1, 1969.5 | 10.6 | On the ground orbit of the second S13 1-3 object, says session P. That object **is TNO-9 of Han et al. 2026**: a recovery |
 | S27 1-4 fast | 80.4, 1173.7 | 13.7 | **Probably a streak along the detector columns, not an object**: `results/part-b/s0027_1_4_x80_y1174.md` |
 | S27 1-4 fast | 262.3, 326.7 | 8.3 | Smeared star residue: drop |
 | S27 1-4 fast | 386.0, 51.5 | 7.8 | 15.7 px/day, z below 8.5: the asteroid-crossing warning in `ALERT-FABLE.md` applies |
 | S27 1-4 fast | 1897.5, 1285.1 | 7.6 | At the threshold, uneven segments: probably chance |
-| S17 1-2 fast | 422.8, 1614.7 | 7.6 | An asteroid trail crosses the path in part 5 and gives most of the S/N: drop |
+| S17 1-2 fast | 422.8, 1614.7 | 7.6 | An asteroid trail crosses the path in part 5 and gives most of the S/N; crossing test: 2.8 of the 7.6 from three known asteroids. Drop |
 
 - **S28 1-4 against the boxes of the linking desk (z of 6.5 and up).** S1 1-4 slow (308, 1154) z 8.7, all allowed orbits on this CCD: **nothing in the box**, which counts against that peak. S1 1-4 slow (950, 1504) z 8.9: one peak in the box, (950, 1470), z 6.7, 4.42 px/day (0.2 below the box's speeds); the joint orbit decides. S1 1-4 fast (1123, 1221): two peaks of z 6.8 and 7.2 in a large box, as chance gives.
 - S28 1-4: the first try stopped on a dropped connection to JPL Horizons; the second resumed from the saved steps.
 
 ## Fields
-Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects in five speed bins, slow to fast.
+Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects: median at 6 to 10, 10 to 14, 14 to 18 px/day (fast range) or at 1 to 2.7, 2.7 to 4.3, 4.3 to 6 (slow range).
 
 | Field | px/day | 6.5 | 7 | 7.5 | 8 | Depth | Noisy | min |
 |---|---|---|---|---|---|---|---|---|
-| s0005_1_2 | 6 to 18 | 78:31 | 10:3 | 2:0 | 2:0 | 31 35 41 44 48 |  | 11 |
-| s0005_1_2 | 1 to 6 | 11:8 | 9:2 | 5:0 | 5:0 | 16 23 31 40 47 |  | 2 |
-| s0027_1_4 | 6 to 18 | 36:23 | 10:4 | 5:1 | 3:0 | 18 21 25 27 30 |  | 11 |
-| s0027_1_4 | 1 to 6 | 6:1 | 4:1 | 3:0 | 3:0 | 7 11 16 22 28 |  | 2 |
-| s0028_1_4 | 6 to 18 | 29:6 | 4:0 | 1:0 | 1:0 | 23 26 29 33 35 |  | 5 |
-| s0028_1_4 | 1 to 6 | 5:0 | 4:0 | 1:0 | 1:0 | 9 14 22 30 33 |  | 2 |
-| s0017_1_2 | 6 to 18 | 58:36 | 7:4 | 2:1 | 1:0 | 26 30 33 36 38 |  | 8 |
-| s0017_1_2 | 1 to 6 | 3:6 | 1:0 | 1:0 | 1:0 | 9 15 21 31 35 |  | 2 |
-| s0008_1_1 | 6 to 18 | 42:43 | 4:1 | 1:0 | 1:0 | 29 33 36 40 42 |  | 6 |
-| s0008_1_1 | 1 to 6 | 9:8 | 1:2 | 1:0 | 1:0 | 14 21 28 34 40 |  | 1 |
+| s0005_1_2 | 6 to 18 | 78:31 | 10:3 | 2:0 | 2:0 | 35 41 46 |  | 11 |
+| s0005_1_2 | 1 to 6 | 11:8 | 9:2 | 5:0 | 5:0 | 23 36 47 |  | 2 |
+| s0027_1_4 | 6 to 18 | 36:23 | 10:4 | 5:1 | 3:0 | 21 26 28 |  | 11 |
+| s0027_1_4 | 1 to 6 | 6:1 | 4:1 | 3:0 | 3:0 | 13 21 28 |  | 2 |
+| s0028_1_4 | 6 to 18 | 29:6 | 4:0 | 1:0 | 1:0 | 25 30 33 |  | 5 |
+| s0028_1_4 | 1 to 6 | 5:0 | 4:0 | 1:0 | 1:0 | 15 29 33 |  | 2 |
+| s0017_1_2 | 6 to 18 | 58:36 | 7:4 | 2:1 | 1:0 | 28 34 36 |  | 8 |
+| s0017_1_2 | 1 to 6 | 3:6 | 1:0 | 1:0 | 1:0 | 16 29 35 |  | 2 |
+| s0008_1_1 | 6 to 18 | 42:43 | 4:1 | 1:0 | 1:0 | 32 36 41 |  | 6 |
+| s0008_1_1 | 1 to 6 | 9:8 | 1:2 | 1:0 | 1:0 | 20 31 37 |  | 1 |
 
 Total 6 to 18 px/day, 5 fields: 243:139 at 6.5, 35:12 at 7, 11:2 at 7.5, 8:0 at 8.
 Total 1 to 6 px/day, 5 fields: 34:23 at 6.5, 19:5 at 7, 11:0 at 7.5, 11:0 at 8.
@@ -46,7 +47,7 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | s0005_1_2 | 6 to 18 | fwd | 1342.6, 1496.9 | 1450.985 | -15.52, -0.39 | 7.5 | 14.4 | 18.6 | 0.92 | 8/8 | C/2011 KP36 (Spacewatch) |
 | s0005_1_2 | 6 to 18 | fwd | 564.5, 497.1 | 1450.985 | -6.40, -0.20 | 19.8 | 24.5 | 21.7 | 0.86 | 8/8 | (600217) 2011 QY100 |
-| s0005_1_2 | 1 to 6 | fwd | 861.4, 1579.3 | 1450.985 | -3.44, 0.16 | 39.7 | 55.4 | 20.3 | 0.91 | 8/8 | (229762) G!kun||'homdima |
+| s0005_1_2 | 1 to 6 | fwd | 861.4, 1579.3 | 1450.985 | -3.44, 0.16 | 39.7 | 55.4 | 20.3 | 0.91 | 8/8 | (229762) G!kun\|\|'homdima |
 | s0005_1_2 | 1 to 6 | fwd | 1719.2, 1164.6 | 1450.985 | -5.03, -0.02 | 28.0 | 27.7 | 21.3 | 0.94 | 8/8 | (523644) 2010 VX11 |
 | s0005_1_2 | 1 to 6 | fwd | 564.5, 497.0 | 1450.985 | -6.40, -0.19 | 19.4 | 24.5 | 21.3 | 0.98 | 7/7 | (600217) 2011 QY100 |
 | s0005_1_2 | 1 to 6 | fwd | 338.5, 1850.8 | 1450.985 | -3.37, 0.12 | 46.4 | 12.9 | 22.4 | 0.94 | 8/8 | (535020) 2014 WG509 |
