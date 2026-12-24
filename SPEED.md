@@ -1,8 +1,8 @@
 # SPEED: the same search in less time (session R, branch `speed`)
 
-Status 24 December 2026, 16:58 UTC: baseline is running, nothing has been changed yet. Survey sessions: adopt nothing from this branch until the lead has written an entry in `PROTOCOL.md`.
+Status 24 December 2026, 16:51 UTC: baseline is running, nothing has been changed yet. Survey sessions: adopt nothing from this branch until the lead has written an entry in `PROTOCOL.md`.
 
-## Pass line (written 16:58 UTC, before any change to the code and before any baseline result was read)
+## Pass line (written 16:51 UTC, before any change to the code and before any baseline result was read)
 
 Test fields: **S22 1-4** (sparse, 1,248 frames) and **S19 1-2** (crowded, 1,155 frames). Both have been searched before. The reference is the unchanged code of `origin/lead` run on this machine from download to peak list. It is first compared with the lists on file.
 
