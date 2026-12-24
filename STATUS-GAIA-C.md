@@ -20,6 +20,10 @@ Tracks with 5 or more visits; objects beyond 5.5 au with good orbits that Gaia c
 - Purity: 219 tracks of objects that stay beyond 5.4 au, no row that is not the object's own.
 - This is one third of the mission. The whole mission gives an object about three chances.
 
+## Control skies, my share, before `extend.py` (13:14 UTC; counts in `gaia_tracks/C/control.txt`)
+- 180 degrees: 1,942 links with 4 visits, 16 with 5, none with 6. 60 degrees: 2,598, 9, none. No link with 5 visits has 8 rows. Best score with 5 visits: 13.7. None passes the rules. The true sky gives most known objects 8 to 11 visits.
+- **A weak point of the score, for A to consider before any untagged track is looked at.** Rows of one visit count separately. So a real asteroid seen 4 to 9 times in a few days gives a high score by itself, and chance rows then add visits. Control links with 4 visits reach scores of 18 to 51 this way (5 cases, chi2 per degree of freedom 2.7 to 3.5, so rule 2 rejects them). In the true sky such a link would need 5 visits and chi2 under 1.8. Suggestion: also give each accepted object its score with only the best row of each visit counted, and look twice at objects where one or two visits hold most of the rows.
+
 ## Detection curve, final (known objects, full mission)
 687 objects (mostly Trojans), 32,112 transits away from CCD edges. Figure: `gaia/c/detection-curve.png`. Each object's G minus V is fixed from its detections at V under 20.3, then the same object is followed when fainter. **The versions pushed before 10:50 UTC were wrong** (forced sharp edge, plateau too low); a Fable review found it.
 
