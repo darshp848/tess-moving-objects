@@ -26,3 +26,4 @@ s0022_1_3,19,0,5,,5,0,1,,1,0,0,,39,13,23,mainbelt:9 hilda:4
 s0022_1_4,23,0,4,,6,1,2,distant:1,6,2,3,mainbelt:2,52,24,32,mainbelt:12 hilda:10 distant:2
 s0023_1_2,4,1,1,distant:1,7,0,1,,5,1,1,trojan:1,60,10,27,mainbelt:8 hilda:1 trojan:1
 s0023_1_3,18,1,2,distant:1,6,2,2,mainbelt:1 distant:1,5,1,4,trojan:1,73,23,41,mainbelt:10 hilda:5 trojan:8
+s0030_1_3,60,4,6,distant:4,8,0,2,,13,5,10,trojan:5,359,206,327,mainbelt:13 hilda:13 trojan:180

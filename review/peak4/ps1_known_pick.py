@@ -3,7 +3,7 @@ import json, time, re, numpy as np, requests
 from concurrent.futures import ThreadPoolExecutor
 W = '/home/user/work-r/peak4/'; J = json.load(open(W + 't/tno.json')); S = requests.Session(); S.headers['User-Agent'] = 'astro-research-client/1.0'
 def one(r):
-    q = dict(format='text', COMMAND=f"'DES={r[0]};'", OBJ_DATA="'NO'", MAKE_EPHEM="'YES'", EPHEM_TYPE="'OBSERVER'", CENTER="'F51'", START_TIME="'2010-06-01'", STOP_TIME="'2014-12-01'", STEP_SIZE="'90d'", QUANTITIES="'1,9,23,33'", ANG_FORMAT="'DEG'", CSV_FORMAT="'YES'")
+    q = dict(format='text', COMMAND=f"'{r[0]};'", OBJ_DATA="'NO'", MAKE_EPHEM="'YES'", EPHEM_TYPE="'OBSERVER'", CENTER="'F51'", START_TIME="'2010-06-01'", STOP_TIME="'2014-12-01'", STEP_SIZE="'90d'", QUANTITIES="'1,9,23,33'", ANG_FORMAT="'DEG'", CSV_FORMAT="'YES'")
     for k in range(4):
         try:
             t = S.get('https://ssd.jpl.nasa.gov/api/horizons.api', params=q, timeout=(10, 60)).text

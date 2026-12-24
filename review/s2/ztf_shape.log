@@ -2,3 +2,11 @@ mid-sector: r 7.42 au, delta 6.44 au, elongation 166.0 deg, phase 1.88 deg; moti
 source: peak S/N 8.2 at +10 E +1 N; rms axes 2.7 x 1.0 arcsec; long axis PA 67; above half maximum 34 sq arcsec
 point-source magnitude at the peak: r 22.26
   injected r 22.26 at (+0,+75): peak S/N 7.8 at +0,+0; axes 1.4 x 0.8; PA 152; half-max area 16
+  injected r 22.26 at (+0,-75): peak S/N 6.0 at +0,+0; axes 1.0 x 0.8; PA 138; half-max area 11
+  injected r 22.26 at (+75,+0): peak S/N 6.8 at +0,+0; axes 1.1 x 1.0; PA 74; half-max area 16
+injected: half-max area median 16 (max 16); long axis median 1.1 (max 1.4). Source: area 34, long axis 2.7
+extra smoothing FWHM  0": S/N at ZTF peak 7.9, at my TESS place -0.1; maximum within 30" 7.9 at +10 E +1 N; largest beyond 45" 4.5
+extra smoothing FWHM  4": S/N at ZTF peak 8.1, at my TESS place 1.9; maximum within 30" 8.2 at +9 E +1 N; largest beyond 45" 4.3
+extra smoothing FWHM  8": S/N at ZTF peak 6.9, at my TESS place 3.8; maximum within 30" 7.4 at +8 E +1 N; largest beyond 45" 3.8
+extra smoothing FWHM 14": S/N at ZTF peak 5.9, at my TESS place 4.9; maximum within 30" 6.4 at +7 E +0 N; largest beyond 45" 4.7
+extra smoothing FWHM 24": S/N at ZTF peak 4.8, at my TESS place 4.9; maximum within 30" 5.4 at +4 E -4 N; largest beyond 45" 4.8

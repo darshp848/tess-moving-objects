@@ -1,0 +1,264 @@
+{
+ "19": {
+  "frames": [
+   {
+    "key": "tess2019333122924-s0019-1-4-0164-s_ffic.fits",
+    "btjd_mid": 1817.0369718731,
+    "barycorr_d": 0.005349556,
+    "barycorr_s": 462.20163840000004,
+    "my_roemer_s": 463.24819798345004,
+    "ts": 1817.0316223170998,
+    "x": 119.01065904574955,
+    "y": 1899.455072927875,
+    "shift_px_if_btjd_used": 0.021571908343879394,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2019339122924-s0019-1-4-0164-s_ffic.fits",
+    "btjd_mid": 1823.037123051884,
+    "barycorr_d": 0.0055032531,
+    "barycorr_s": 475.48106784,
+    "my_roemer_s": 471.6849456025848,
+    "ts": 1823.031619798784,
+    "x": 94.4362984348785,
+    "y": 1900.645637998021,
+    "shift_px_if_btjd_used": 0.02270223470918619,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2019345172924-s0019-1-4-0164-s_ffic.fits",
+    "btjd_mid": 1829.245534316626,
+    "barycorr_d": 0.0055837901,
+    "barycorr_s": 482.43946464000004,
+    "my_roemer_s": 473.70656126249565,
+    "ts": 1829.239950526526,
+    "x": 69.63747687454097,
+    "y": 1900.1320976932059,
+    "shift_px_if_btjd_used": 0.022408454843872265,
+    "dquality": 2048,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2019351122924-s0019-1-4-0164-s_ffic.fits",
+    "btjd_mid": 1835.0372335791844,
+    "barycorr_d": 0.0056188167,
+    "barycorr_s": 485.46576288,
+    "my_roemer_s": 471.67999509301893,
+    "ts": 1835.0316147624844,
+    "x": 45.59811543412218,
+    "y": 1899.5927889225786,
+    "shift_px_if_btjd_used": 0.023309777998550694,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2019356122924-s0019-1-4-0164-s_ffic.fits",
+    "btjd_mid": 1840.037196578557,
+    "barycorr_d": 0.0055839145,
+    "barycorr_s": 482.45021280000003,
+    "my_roemer_s": 464.35814216003985,
+    "ts": 1840.031612664057,
+    "x": 25.26241595612717,
+    "y": 1897.8722706741316,
+    "shift_px_if_btjd_used": 0.022085624904350717,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   }
+  ],
+  "peak": [
+   71.9,
+   1900.3
+  ],
+  "closest_px": 0.14620431660906733,
+  "closest_time_btjd_sc": 1828.6244174596886,
+  "sector_first_last_mid": [
+   1817.0316223170998,
+   1840.031612664057
+  ],
+  "at_their_time": {
+   "t": 1828.6332,
+   "x": 71.85931071813684,
+   "y": 1900.4453838303452,
+   "dx": -0.040689281863166116,
+   "dy": 0.14538383034528124
+  },
+  "speed_px_day": 4.062655201947749
+ },
+ "59": {
+  "frames": [
+   {
+    "key": "tess2022332120202-s0059-1-4-0248-s_ffic.fits",
+    "btjd_mid": 2912.008626339515,
+    "barycorr_d": 0.0052717114,
+    "barycorr_s": 455.47586496,
+    "my_roemer_s": 445.2905531611263,
+    "ts": 2912.003354628115,
+    "x": 1250.7053071576681,
+    "y": 1563.8121143861956,
+    "shift_px_if_btjd_used": 0.020529480937702668,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2022338120522-s0059-1-4-0248-s_ffic.fits",
+    "btjd_mid": 2918.011097160655,
+    "barycorr_d": 0.0054304651,
+    "barycorr_s": 469.19218464,
+    "my_roemer_s": 460.27215181455585,
+    "ts": 2918.005666695555,
+    "x": 1226.23251056176,
+    "y": 1565.3805019473511,
+    "shift_px_if_btjd_used": 0.02281975301077512,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2022344124202-s0059-1-4-0248-s_ffic.fits",
+    "btjd_mid": 2924.0366277416006,
+    "barycorr_d": 0.005500841,
+    "barycorr_s": 475.2726624,
+    "my_roemer_s": 467.54978542557893,
+    "ts": 2924.0311269006006,
+    "x": 1201.2508644309664,
+    "y": 1565.2789330281057,
+    "shift_px_if_btjd_used": 0.021308776962730487,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2022350092841-s0059-1-4-0248-s_ffic.fits",
+    "btjd_mid": 2929.90240407036,
+    "barycorr_d": 0.0055391137,
+    "barycorr_s": 478.57942368,
+    "my_roemer_s": 471.7487017056019,
+    "ts": 2929.89686495666,
+    "x": 1176.7336104974695,
+    "y": 1565.4800484991501,
+    "shift_px_if_btjd_used": 0.023875841361461047,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2022356120201-s0059-1-4-0248-s_ffic.fits",
+    "btjd_mid": 2936.0088379841773,
+    "barycorr_d": 0.0054943408,
+    "barycorr_s": 474.71104512,
+    "my_roemer_s": 468.77165987278926,
+    "ts": 2936.0033436433773,
+    "x": 1150.6216831821146,
+    "y": 1563.5042240934401,
+    "shift_px_if_btjd_used": 0.022659715428411,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   }
+  ],
+  "peak": [
+   1202.7,
+   1565.3
+  ],
+  "closest_px": 0.3502034482946724,
+  "closest_time_btjd_sc": 2923.694349248889,
+  "sector_first_last_mid": [
+   2912.003354628115,
+   2936.0033436433773
+  ],
+  "speed_px_day": 4.1578546732668675
+ },
+ "73": {
+  "frames": [
+   {
+    "key": "tess2023343120147-s0073-1-3-0268-s_ffic.fits",
+    "btjd_mid": 3288.0086799485707,
+    "barycorr_d": 0.005497254,
+    "barycorr_s": 474.9627456,
+    "my_roemer_s": 462.6577004498782,
+    "ts": 3288.0031826945706,
+    "x": 1964.1532906170623,
+    "y": 1536.3721036842292,
+    "shift_px_if_btjd_used": 0.021489991930153243,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2023349120147-s0073-1-3-0268-s_ffic.fits",
+    "btjd_mid": 3294.008703837264,
+    "barycorr_d": 0.0055238828,
+    "barycorr_s": 477.26347392,
+    "my_roemer_s": 469.8282812753772,
+    "ts": 3294.003179954464,
+    "x": 1939.7382993041883,
+    "y": 1537.4945273310584,
+    "shift_px_if_btjd_used": 0.023198732637954068,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2023355120147-s0073-1-3-0268-s_ffic.fits",
+    "btjd_mid": 3300.0086367339504,
+    "barycorr_d": 0.0054595196,
+    "barycorr_s": 471.70249343999996,
+    "my_roemer_s": 469.0684779283947,
+    "ts": 3300.00317721435,
+    "x": 1914.7912274027162,
+    "y": 1537.0041292029475,
+    "shift_px_if_btjd_used": 0.021185732647816223,
+    "dquality": 2048,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2023361201507-s0073-1-3-0268-s_ffic.fits",
+    "btjd_mid": 3306.3511203300754,
+    "barycorr_d": 0.0053534196,
+    "barycorr_s": 462.53545344,
+    "my_roemer_s": 464.5384725585962,
+    "ts": 3306.3457669104755,
+    "x": 1889.2440579554054,
+    "y": 1536.6779602392621,
+    "shift_px_if_btjd_used": 0.022171296549951897,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   },
+   {
+    "key": "tess2024002120146-s0073-1-3-0268-s_ffic.fits",
+    "btjd_mid": 3312.0083560294843,
+    "barycorr_d": 0.0051842951,
+    "barycorr_s": 447.92309664,
+    "my_roemer_s": 454.0478899956771,
+    "ts": 3312.003171734384,
+    "x": 1865.9679375126198,
+    "y": 1534.3025111422596,
+    "shift_px_if_btjd_used": 0.02034770093033197,
+    "dquality": 0,
+    "timesys": "TDB",
+    "timeref": "SOLARSYSTEM"
+   }
+  ],
+  "peak": [
+   1917.7,
+   1536.9
+  ],
+  "closest_px": 0.4995296852213196,
+  "closest_time_btjd_sc": 3299.347677453957,
+  "sector_first_last_mid": [
+   3288.0031826945706,
+   3312.003171734384
+  ],
+  "speed_px_day": 4.092032023731459
+ }
+}

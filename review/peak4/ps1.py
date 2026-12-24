@@ -42,7 +42,7 @@ def lin(h, d):
 def horizons(des, mjd):
     out = []
     for k in range(0, len(mjd), 40):
-        q = dict(format='text', COMMAND=f"'DES={des};'", OBJ_DATA="'NO'", MAKE_EPHEM="'YES'", EPHEM_TYPE="'OBSERVER'", CENTER="'F51'", TLIST="'" + ' '.join('%.6f' % (m + 2400000.5) for m in mjd[k:k + 40]) + "'", QUANTITIES="'1,9'", ANG_FORMAT="'DEG'", CSV_FORMAT="'YES'")
+        q = dict(format='text', COMMAND=f"'{des};'", OBJ_DATA="'NO'", MAKE_EPHEM="'YES'", EPHEM_TYPE="'OBSERVER'", CENTER="'F51'", TLIST="'" + ' '.join('%.6f' % (m + 2400000.5) for m in mjd[k:k + 40]) + "'", QUANTITIES="'1,9'", ANG_FORMAT="'DEG'", CSV_FORMAT="'YES'")
         for i in range(5):
             try:
                 t = S.get('https://ssd.jpl.nasa.gov/api/horizons.api', params=q, timeout=(10, 90)).text
@@ -137,9 +137,49 @@ if __name__ == '__main__':
     if cmd == 'get':
         c = {}; os.makedirs(P + 'raw/', exist_ok=True)
         st_ = sorted({x['file'].split('.wrp.')[0] + f".stk.{x['filt']}.unconv.fits" for x in L}); print('stacks', len(st_), flush=True)
-        with ThreadPoolExecutor(3) as ex: print('stacks fetched', sum(ex.map(lambda p: fetch(p, P + 'raw/' + p.split('/')[-1]), st_)), flush=True)
+        with ThreadPoolExecutor(2) as ex: print('stacks fetched', sum(ex.map(lambda p: fetch(p, P + 'raw/' + p.split('/')[-1]), st_)), flush=True)
         with ThreadPoolExecutor(3) as ex:
             for i, st in enumerate(ex.map(lambda i: process(L[i], ra[i], de[i], target), range(len(L)))):
                 c[st] = c.get(st, 0) + 1
                 if i % 10 == 0: print(time.strftime('%H:%M:%S'), i, c, flush=True)
         print('done', c); json.dump(dict(L=L, ra=ra.tolist(), de=de.tolist(), V=V.tolist()), open(W + f'ps1_places_{target}.json', 'w'))
+    if cmd == 'stack':
+        Pl = json.load(open(W + f'ps1_places_{target}.json')); L = Pl['L']; ra, de = np.array(Pl['ra']), np.array(Pl['de']); Zs = []; keep = []
+        for i, x in enumerate(L):
+            f = P + f"{target}_{x['file'].split('/')[-1]}.npz"
+            if not os.path.exists(f): continue
+            z = dict(np.load(f))
+            if 'fail' in z or not .5 <= float(z['n']) <= 2.: continue
+            Zs.append(z); keep.append(i)
+        keep = np.array(keep); ra, de = ra[keep], de[keep]; L = [L[i] for i in keep]; n = len(L); filt = np.array([x['filt'] for x in L]); mjd = np.array([x['mjd'] for x in L]) + 20 / 86400
+        rng = np.random.default_rng(7)
+        if target == 'peak4':
+            J = json.load(open('orbit_ztf_all.json')); s = np.array(J['state']); T = np.array(J['T']); Cy = np.array(J['cov_y']); tdb, ob = eph.observer(mjd + 2400000.5, HALEAKALA)
+            def sky(st):
+                O = eph.Orbit(st, J['epoch_jd_tdb'], tdb.min() - 5, tdb.max() + 5); return O.seen(tdb, ob)[:2]
+            A = np.stack([np.c_[eph.off(*sky(s + T[:, k] * .2), ra, de)] / .2 for k in range(6)], 2)          # n,2,6 arcsec per unit y
+            Y = np.r_[np.zeros((1, 6)), rng.normal(size=(2000, 6)) @ np.linalg.cholesky(9 * Cy).T]; OFF = np.einsum('nik,dk->nid', A, Y)      # n,2,draws
+            print('draws: rms offset per warp, arcsec: median %.1f max %.1f; largest single offset %.1f' % (np.median(OFF.std(2)), OFF.std(2).max(), abs(OFF).max()))
+            RM = 22.27
+        else:
+            OFF = np.zeros((n, 2, 1)); V = np.array(Pl['V'])[keep]; RM = float(np.median(V)) - .5
+        dis = [(0., 0.)]
+        while len(dis) < 241:
+            o = rng.uniform(-100, 100, 2)
+            if 20 <= np.hypot(*o) <= 100: dis.append(tuple(o))
+        dis = np.array(dis); nd = OFF.shape[2]; a = np.zeros((len(dis), nd)); b = np.zeros((len(dis), nd)); per = []
+        for i in range(n):
+            E = OFF[i, 0][None, :] + dis[:, 0:1]; N = OFF[i, 1][None, :] + dis[:, 1:2]; c = np.cos(np.radians(de[i])); p, q = read(Zs[i], ra[i] + E / 3600 / c, de[i] + N / 3600, filt[i]); a += p; b += q; per.append((p[0], q[0]))
+        SN = a / np.sqrt(np.maximum(b, 1e-9)); F = 10 ** (-.4 * (RM - 25)); per = np.array(per)        # n,2,draws
+        used = (per[:, 1, 0] > 0); best = SN[0].argmax(); ctl = SN[1:].max(1); ctl0 = SN[1:, 0]
+        res = dict(target=target, warps_listed=len(Pl['L']), warps_processed=int(n), warps_with_valid_place=int(used.sum()), by_filter={f: int((used & (filt == f)).sum()) for f in COL}, assumed_r=RM,
+                   expected_sn_exact=float(F * np.sqrt(b[0, 0])), sn_exact=float(SN[0, 0]), mag_r_exact=float(25 - 2.5 * np.log10(max(a[0, 0] / max(b[0, 0], 1e-9), 1e-9))), best_sn_over_draws=float(SN[0, best]), best_draw=int(best), best_offsets_arcsec_median=[float(np.median(OFF[:, 0, best])), float(np.median(OFF[:, 1, best]))],
+                   expected_sn_best=float(F * np.sqrt(b[0, best])), controls=dict(n=int(len(ctl)), best_over_draws_median=float(np.median(ctl)), p95=float(np.percentile(ctl, 95)), max=float(ctl.max()), n_ge=int((ctl >= SN[0, best]).sum()), exact_mean=float(ctl0.mean()), exact_sd=float(ctl0.std()), exact_max=float(ctl0.max()), exact_n_ge=int((ctl0 >= SN[0, 0]).sum())),
+                   depth_5sigma_r_per_warp_median=float(np.median(25 - 2.5 * np.log10(5 / np.sqrt(per[used, 1, 0])))), nights=len({int(m - .4) for m in mjd[used]}), mjd_range=[float(mjd[used].min()), float(mjd[used].max())] if used.any() else None)
+        nb = {}
+        for i in np.where(per[:, 1, best] > 0)[0]: k = int(mjd[i] - .4); nb.setdefault(k, [0., 0., 0]); nb[k][0] += per[i, 0, best]; nb[k][1] += per[i, 1, best]; nb[k][2] += 1
+        res['per_night_at_best'] = {str(k): [round(v[0] / np.sqrt(v[1]), 2), v[2]] for k, v in sorted(nb.items())}
+        for f in COL:
+            m = (filt == f) & (per[:, 1, best] > 0)
+            if m.any(): res['sn_' + f] = float(per[m, 0, best].sum() / np.sqrt(per[m, 1, best].sum()))
+        print(json.dumps(res, indent=1)); json.dump(res, open(f't7_ps1_{target}.json', 'w'), indent=1)

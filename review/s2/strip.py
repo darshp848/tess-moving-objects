@@ -2,8 +2,9 @@
 Reads only the header block and the needed rows of each file by HTTP Range. Reviewer's code, not the pipeline's."""
 import requests, re, io, sys, json, time, threading, numpy as np
 from concurrent.futures import ThreadPoolExecutor
-B='https://stpubdata.s3.amazonaws.com/'; OUT='/home/user/work-r/s2/'
-Y0,Y1=1300,1412; X0,X1=1200+44,1900+44      # full-frame 0-based rows and columns
+import os
+B='https://stpubdata.s3.amazonaws.com/'; OUT=os.environ.get('RDIR','/home/user/work-r/s2/')
+Y0=int(os.environ.get('RY0',1300)); Y1=Y0+int(os.environ.get('RH',112)); X0=int(os.environ.get('RX0',1200))+44; X1=X0+700      # full-frame 0-based rows and columns
 tls=threading.local()
 def get(url,**k):
     if not hasattr(tls,'s'): tls.s=requests.Session(); tls.s.headers['User-Agent']='python-requests'

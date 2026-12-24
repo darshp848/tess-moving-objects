@@ -1,0 +1,27 @@
+2026-12-24 13:18:16 UTC. REVIEW R, RULE FOR THE PIXEL TEST (test 3) of S3 1-3 slow (373.7, 1776.3) = claimed 2026 XB1 / GCT0204.
+Written before I downloaded or looked at any DECam pixel. Known to me now: worker C's and agent F's reported positions, S/N and magnitudes,
+and my own orbit results of tests 1 and 2 (no pixels). Only exposure lists (text) will be read before the pixels.
+
+Images, one per night, own code (review/s3/t3_pixels.py), Legacy Surveys viewer CCD images (layer ls-dr10):
+ first   c4d_151227_023318 z, c4d_171030_045329 i, c4d_181130_040106 r   (the three nights of the claim)
+ then, if time allows   c4d_170918_084653 r, c4d_181019_042521 z
+Place tested = the RA, Dec that worker C reported for that image (results/followup/s0003_374_1776_orbit.json on survey-c).
+
+PASS for one image, all of:
+ a) PRESENT: the image smoothed with a Gaussian of the seeing has a local peak with S/N >= 5 within 1.0 arcsec of the reported place.
+    Noise = 1.4826 x median absolute deviation of the smoothed map in a box of +-150 px, bad pixels (mask or non-finite) left out.
+ b) SAME PLACE: my fitted centre (2-D Gaussian on unsmoothed pixels, CCD WCS as served) is within 0.35 arcsec of the reported place.
+ c) STAR-LIKE: fitted Gaussian width between 0.70 and 1.40 of the median width of at least 8 other sources with S/N 30 to 500 in the same box.
+ d) ABSENT ON ANOTHER NIGHT: in one image of another night that covers the same sky place on good pixels, the smoothed S/N within
+    1.0 arcsec of the place is < 3.0. The other image counts only if the source would have S/N >= 7 there. That is worked out from
+    the flux ratio of at least 5 stars common to both boxes (same band first; if no same-band image is deep enough, another band,
+    then the flux ratio is still taken from common stars, which assumes a star-like colour: said in the result).
+    Choice of the other image: from the viewer exposure list, same band, longest exposure, then nearest in time but at least 5 days away;
+    if it does not count (too shallow or masked), the next one, up to 4 tries. The choice is made from the list, before its pixels.
+ FAIL: a deep enough image with a) false, or b), c) or d) false.
+ NO TEST: place on masked pixels, or no other-night image that counts in 4 tries (then a, b, c are reported and d is "not tested").
+TIME CHECK (test 2): exposure middle = header MJD-OBS + EXPTIME/2 (the DES convention adds 0.53 s; ignored). Worker C's mid-time must
+ agree within 5 s. A larger difference is a mistake to report, with its size in arcsec at the object's rate.
+VERDICT WORDS: "re-measured on N nights" for N nights with a pass. The claim "confirmed from the ground" needs two or more nights passing
+ here (the project rule: two or more nights on one orbit) plus the orbit test (test 1 B and test 2) holding.
+No rule change after seeing pixels without a new dated entry below that says why.

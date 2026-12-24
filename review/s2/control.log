@@ -1,0 +1,27 @@
+blank frames dropped: 14
+start from the pipeline track: d 6.76, rms 0.9 arcsec
+it 0 used 12 d 7.210+-0.134 chi2 65.6
+it 1 used 12 d 7.221+-0.050 chi2 69.1
+it 2 used 9 d 6.847+-0.145 chi2 8.3
+it 3 used 9 d 6.820+-0.083 chi2 6.9
+it 4 used 9 d 6.810+-0.083 chi2 6.7
+it 5 used 9 d 6.811+-0.166 chi2 6.8
+  seg  0 t=1355.04 S/N  0.0 dx -3.00+-252545101818385.56 dy -3.00+-252545101818385.62 sig 1.00 LEFT OUT
+  seg  1 t=1356.92 S/N  4.8 dx +0.01+-0.23 dy -0.10+-0.22 sig 0.72 
+  seg  2 t=1358.81 S/N 10.2 dx -0.01+-0.13 dy +0.01+-0.13 sig 0.95 
+  seg  3 t=1360.66 S/N  9.9 dx +0.40+-0.15 dy +0.60+-0.15 sig 1.02 LEFT OUT
+  seg  4 t=1362.51 S/N  7.4 dx +0.15+-0.15 dy +0.07+-0.15 sig 0.74 
+  seg  5 t=1364.36 S/N  5.9 dx -0.45+-0.21 dy -0.21+-0.21 sig 0.89 LEFT OUT
+  seg  6 t=1366.20 S/N 12.8 dx +1.76+-0.21 dy -1.19+-0.21 sig 1.86 LEFT OUT
+  seg  7 t=1369.47 S/N  7.8 dx -0.13+-0.13 dy -0.20+-0.13 sig 0.66 
+  seg  8 t=1371.37 S/N  8.3 dx -0.26+-0.13 dy +0.16+-0.14 sig 0.79 
+  seg  9 t=1373.22 S/N 10.1 dx +0.13+-0.12 dy -0.10+-0.12 sig 0.86 
+  seg 10 t=1375.07 S/N  8.9 dx -0.01+-0.12 dy +0.12+-0.12 sig 0.71 
+  seg 11 t=1376.91 S/N 10.0 dx +0.09+-0.12 dy -0.01+-0.12 sig 0.84 
+  seg 12 t=1378.74 S/N  4.8 dx -0.04+-0.23 dy -0.02+-0.23 sig 0.76 
+  seg 13 t=1380.57 S/N  4.1 dx +0.36+-0.24 dy -0.53+-0.15 sig 0.53 LEFT OUT
+from TESS, frame times : mine minus JPL, arcsec E: [ 5.3  2.1  0.  -1.  -1.2 -1.4 -0.1  2.4  6.2] N: [ 2.4  1.6  1.2  0.7 -0.  -1.1 -1.5 -1.7 -2.2] JPL dist 6.882
+from Palomar, days [-15.7 -11.7  -7.7  -3.7   0.3   4.3   8.3  12.3  16.3]
+  mine minus JPL, arcsec E: [ 6.9  3.6  1.  -0.8 -1.4 -0.8  1.2  4.7  9.9]
+  N: [ 2.9  2.1  1.2  0.4 -0.4 -1.1 -1.7 -2.2 -2.6]
+  motion 353 arcsec/day at PA 269; mine minus JPL along the motion: [-7.  -3.6 -1.   0.8  1.4  0.9 -1.2 -4.7 -9.8] across: [-2.8 -2.  -1.2 -0.4  0.4  1.1  1.7  2.2  2.7]

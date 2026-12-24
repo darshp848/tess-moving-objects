@@ -82,3 +82,4 @@ one warp at RA 150, Dec +30 (unrelated sky) to learn the file format.
   and the best S/N is below the 95th percentile of the controls. Otherwise no decision.
 - If PASS: per-night sums at the best draw are reported, but a night counts as a single-night position only if its own
   S/N >= 5 (not expected: one warp gives about 2 to 3).
+2026-12-24 13:15:47 UTC. Depth-check object fixed before any of its pixels: 666184 (2009 YS26), JPL V 22.38 in 2010-2014, galactic latitude +11.6 (peak 4 then: about -10): the first of 102 candidates sorted by |b| (ps1_known_pick.py). Assumed r = V - 0.5. Peak 4 warps are downloaded and filtered (53 of 79 usable regions) but not stacked or looked at.

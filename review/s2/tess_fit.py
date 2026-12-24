@@ -5,7 +5,8 @@ from astropy.wcs import WCS
 from scipy.optimize import least_squares,curve_fit
 from scipy.ndimage import map_coordinates
 sys.path.insert(0,'/home/user/tess-moving-objects/review/s2'); import eph
-D='/home/user/work-r/s2/'; Y0=1300; X0=1244
+import os
+D=os.environ.get('RDIR','/home/user/work-r/s2/'); Y0=int(os.environ.get('RY0',1300)); X0=int(os.environ.get('RX0',1200))+44
 m=json.load(open(D+'meta_keep.json')); res=np.load(D+'res.npy'); sd=np.load(D+'sd.npy'); fs=np.load(D+'fs.npy')
 print('blank frames dropped:',int((fs<0.05).sum())); fs[fs<0.05]=np.inf
 btjd=np.array([(float(x['TSTART'])+float(x['TSTOP']))/2 for x in m]); bc=np.array([float(x['BARYCORR']) for x in m])
