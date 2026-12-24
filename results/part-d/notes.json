@@ -23,5 +23,6 @@
  "s0038_1_3_fast_fwd_291_1434": "at the threshold; star residue in parts 4 to 6",
  "s0038_1_3_fast_fwd_-1_1345": "2010 EU65 probably (NEAR), at the CCD edge",
  "s0038_1_4_fast_fwd_1022_1328": "star residue: long streaks in parts 2 and 5",
- "s0038_1_4_slow_fwd_1231_1320": "unexplained point source; no match in S11 1-4 (96% of orbits): results/followup/s38_1_4_1231_1320.md"
+ "s0038_1_4_slow_fwd_1231_1320": "unexplained point source; no match in S11 1-4 (96% of orbits): results/followup/s38_1_4_1231_1320.md",
+ "s0033_1_3_fast_fwd_746_486": "unexplained; clean point source, steady growth, r about 17.6 au; no match in S6 1-3 (60% of orbits); S46 1-4 (94%) is run next: results/followup/s33_1_3_746_486.md"
 }
