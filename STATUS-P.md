@@ -43,6 +43,9 @@ Worker N searched S37 1-2 after its box was written here (13:02 UTC). The S37 1-
 
 Pass: a forward peak with z >= 7.5 inside the box widened by 30 px (15 px as usual, doubled because an orbit just over the bound limit is not in the cloud), speed within 0.5 px/day, and one orbit for all three sectors (fit probability over 0.001). This desk runs S100 1-2 itself after S47 1-1; S101 1-4 is free.
 
+**14:56 UTC, S100 1-2: the blind test fails so far.** The search has finished the rows of the box. No peak of z 7.5 or more lies in it. The nearest is z 6.0 at (1042.3, 212.6), 9.84 px/day, inside the box and the speed range but under the limit. S100 looks along the ecliptic and is full of bright slow asteroids (peaks up to z 166), so the depth at this place has to be measured before the miss says anything.
+**Rule for a forced sum, written now, before it is made:** sum the cleaned S100 images along the paths of 400 orbits of the joint fit, places within 3 px of each path. Give the best S/N, the flux against the flux in S11 and S37, and the sensitivity there. The control is the same sum moved by 40 to 400 px, 400 times. It counts as seen if S/N >= 5 and at most 1% of the controls reach it. If the expected S/N is under 7, a miss says nothing.
+
 ## For the lead and session G, 13:34 UTC: both S13 1-3 slow peaks come back in Sector 27
 Worker M searched S27 1-4 after its boxes were written here (13:02 UTC; claimed by M at 13:13). `tools/p/pair.py`, all 18 pairs of S13 1-3 slow (z >= 7.5) with S27 1-4 slow (z >= 6.5) tried, two link:
 
