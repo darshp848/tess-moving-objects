@@ -3,7 +3,7 @@ import sys; from q import *
 from scipy.optimize import least_squares
 REF=['c4d_140329_043336','c4d_140718_035012','c4d_150607_035616','c4d_170215_070142','c4d_170215_074527']
 WF={'r':21.65,'z':21.35}        # expected magnitude for V 22, V-r 0.35, r-z 0.3
-I=load(); R=[Im(r) for r in REF]; h,S=pickle.load(open(D0/'orbit.pkl','rb')); C=f.Cloud(S,20000,-30,10,h=1.); MID=[C.middle(m.t,'decam')[:2] for m in I]; E0,N0=f.offsets(C.at(I[0].t,'decam'),*MID[0])
+I=load(); R=[Im(r) for r in REF]; h,S=pickle.load(open(D0/'orbit.pkl','rb')); C=f.Cloud(S,20000,-15,3,h=1.); MID=[C.middle(m.t,'decam')[:2] for m in I]; E0,N0=f.offsets(C.at(I[0].t,'decam'),*MID[0])
 k=(E0-E0.mean())**2+(N0-N0.mean())**2; keep=k<np.percentile(k,99.5); g=np.arange(-20,20.1,.25); gx,gy=np.meshgrid(g,g); from scipy.spatial import cKDTree; ins=cKDTree(np.c_[E0[keep],N0[keep]]).query(np.c_[gx.ravel(),gy.ravel()])[0]<.6; GE,GN=gx.ravel()[ins],gy.ravel()[ins]
 print('images',[(m.ref,m.filt,round(m.depth,2)) for m in I],'reference FWHM "',[round(m.fw*PX,2) for m in R],'grid points',len(GE),'area arcsec2',round(len(GE)/16),flush=True)
 DR=[(a,b) for a in (-.5,-.25,0,.25,.5) for b in (-.5,-.25,0,.25,.5) if a*a+b*b<=.26]
@@ -56,9 +56,9 @@ def search(IM,sh=(0.,0.)):
 def places(n,seed,rmin=45):
     rng=np.random.default_rng(seed); L=[]
     while len(L)<n:
-        s=(rng.uniform(-420,420),rng.uniform(-420,420))
+        s=(rng.uniform(-240,240),rng.uniform(-240,240))
         if np.hypot(*s)<rmin: continue
-        if all((lambda x,y:60<x<m.a.shape[1]-60 and 60<y<m.a.shape[0]-60)(*map(float,m.w.all_world2pix(*sky(i,0,0,s),0))) for i,m in enumerate(I)): L.append(s)
+        if all((lambda x,y:60<x<m.a.shape[1]-60 and 60<y<m.a.shape[0]-60)(*map(float,m.w.all_world2pix(*sky(i,0,0,s),0))) for i,m in enumerate(I)) and sum((lambda x,y:60<x<m.a.shape[1]-60 and 60<y<m.a.shape[0]-60)(*map(float,m.w.all_world2pix(*sky(1,0,0,s),0))) for m in R)>=3: L.append(s)
     return L
 if __name__=='__main__':
     m_=sys.argv[1]

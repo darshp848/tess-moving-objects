@@ -8,9 +8,12 @@ import warnings; warnings.filterwarnings('ignore')
 D0=Path('/home/user/data/fu/s0011_1_2_fast_224_1538'); D=D0/'dec'; PX=.263
 class Im:
     """One CCD: background removed, S/N map with a Gaussian of the measured star width. Mask code 7 (moving) is kept."""
-    def __init__(s,ref,filt=None,add=None,width=None):
+    def __init__(s,ref,filt=None,add=None,width=None,crop=(219.0074,-37.5357,1150)):
         p=sorted(D.glob(ref+'_ooi_*.fits'))[0]; h=fits.open(p)[0]; s.ref=ref; s.h=h.header; s.d=h.data.astype(float); q=fits.open(str(p).replace('_ooi_','_ood_'))[0].data; s.w=WCS(h.header); s.zp=h.header.get('MAGZERO',0.); s.exp=h.header.get('EXPTIME',0.); s.filt=h.header.get('FILTER','?')[0]
-        s.t=h.header.get('MJD-OBS',0.)+s.exp/2/86400; s.bad=~np.isfinite(s.d)|((q>0)&(q!=7)); s.fw=width or s.star(s.d,s.bad); s.s=s.fw/2.355; s.add=[]; s.build(add)
+        s.t=h.header.get('MJD-OBS',0.)+s.exp/2/86400; s.bad=~np.isfinite(s.d)|((q>0)&(q!=7)); s.fw=width or s.star(s.d,s.bad)
+        if crop: X,Y=map(int,s.w.all_world2pix(crop[0],crop[1],0)); r=crop[2]; x0,y0=max(X-r,0),max(Y-r,0); s.d=s.d[y0:Y+r,x0:X+r].copy(); s.bad=s.bad[y0:Y+r,x0:X+r].copy(); s.w.wcs.crpix=s.w.wcs.crpix-[x0,y0]
+        q=None; h=None
+        s.h=None; s.s=s.fw/2.355; s.add=[]; s.build(add)
     @staticmethod
     def star(d,bad):
         a=d-np.nanmedian(d); G=gaussian_filter(np.where(bad,0,a),1.5); n=1.48*np.median(np.abs(G)); p=np.argwhere((G==maximum_filter(G,15))&(G>40*n)&(G<400*n)); w=[]
