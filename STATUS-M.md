@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 14:44 UTC, 24 December 2026. Running: S1 1-1.
+Updated 14:48 UTC, 24 December 2026. Running: S1 1-1.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -15,6 +15,8 @@ Updated 14:44 UTC, 24 December 2026. Running: S1 1-1.
 | S100 3-4 | 100% | 990 (969 to 1009) | 1531 (1341 to 1692) | 10.9 |
 | S102 2-4 | 100% | 1918 (1814 to 2007) | 1169 (1009 to 1354) | 10.1 |
 | S99 4-1 | 96% | 1113 (1044 to 1191) | 1907 (1771 to 2067) | 12.8 |
+
+State and 100 sample orbits: `results/part-b/pair_s0009_1_3_s0036_1_2_orbit.json` (node 339.37 +- 0.01, i 45.91 +- 0.01 deg). In the MPC orbit file of 23 December no orbit with a above 6 au has its pole within 3.5 deg of this one (14:48 UTC).
 
 A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the speed within 0.5 px/day (P's rule). The round of 14:37 UTC on `linker` was made before this field was pushed. I take S64 2-4 only if `NEXT-FIELDS.md` names it and nobody has it.
 
