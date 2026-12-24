@@ -483,7 +483,7 @@ def build(sector, cam, ccd, use_horizons=True, log=print):
                  delta_au=round(float(d1[h]), 3), rate_px_day=round(rate, 2), vx=round(float(cx[0]), 3), vy=round(float(cy[0]), 3),
                  btjd_mid=round(float(tc), 3), x=round(float(cx[1]), 1), y=round(float(cy[1]), 1), bend_px=round(float(dev), 2),
                  on_chip=[round(float(tb[i[0]]), 2), round(float(tb[i[-1]]), 2)], src=src, **extra)
-        if rate < TRACK_RATE or mv < 19:
+        if rate < TRACK_RATE or mv < float(os.environ.get('TESS_TRACK_V', '19')):
             sel = np.unique(np.r_[i[0], np.arange(i[0], i[-1] + 1, 4), i[-1]]); sel = sel[np.isfinite(xx[sel])]
             z['track'] = [[round(float(tb[e]), 3), round(float(xx[e]), 2), round(float(yy[e]), 2)] for e in sel]
         else:                                   # keep files small

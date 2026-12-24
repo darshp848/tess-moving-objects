@@ -53,7 +53,7 @@ def block(X, t, cfg, tn):
 def asteroids(meta):
     from .known import load_known
     K = load_known(meta['sector'], meta['cam'], meta['ccd'])
-    return [(o['V'], np.array(o['track'], float)) for o in K if o['V'] < 19 and o['rate_px_day'] > 20 and len(o.get('track', [])) > 1]
+    return [(o['V'], np.array(o['track'], float)) for o in K if o['V'] < float(__import__('os').environ.get('TESS_MASK_V', '19')) and o['rate_px_day'] > 20 and len(o.get('track', [])) > 1]
 
 
 def movers(meta, t, hours, ya, H, W, grow=4.):
