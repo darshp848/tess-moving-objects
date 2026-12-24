@@ -40,3 +40,7 @@ Tests G1 to G4 as in `review-s11/RULES.md` on branch `fable-s11`, with these det
 - Same places, same code as `results/followup/code/peak3_final/final.py` (branch `lead`). First the published orbit must come back. Then 0.02 arcsec added in quadrature to both axes of all 11 places, and 0.03 arcsec more along the detector x axis for the three places near a chip edge (x = 63 and 72 on 14 March 2018, x = 125 on 1 June 2021). The detector x axis is turned to the sky with the frame's own WCS; it is not assumed to be east.
 - Reported: chi-square, each element with old and new error, shift of each element in old errors, residuals. Known answer: 200 simulated sets with the new errors, refitted; the true a, e, i must lie within the quoted 1 sigma in 60 to 76% of them.
 - Nothing is sent to anybody.
+
+## Added 17:23 UTC, before the first refit of part 4 and before any count of part 1
+- Part 4: the saved places show a FOURTH image near a chip edge: 1 April 2024, x = 1970 of 2048, 78 px from the high-x edge (the task and the reader name three). So two fits: (A) as written, three edge places; (B) four edge places, and the edge shift of the two images of 14 March 2018, which lie on the same chip 9 px apart, counted as one common shift instead of two free ones. B is the fairer one and is the one to quote; A is given for the record.
+- Part 1, L1: the linker's quick fit starts from its orbit grid over all distances (no use of the distance inside the sector). L2 uses that distance, as the linker does.
