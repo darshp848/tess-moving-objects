@@ -1,0 +1,312 @@
+{
+ "object": "A1",
+ "frame": "heliocentric, ecliptic and equinox J2000",
+ "a_au": 45.6869154,
+ "e": 0.1636162,
+ "i_deg": 27.8778421,
+ "node_deg": 98.6449933,
+ "peri_deg": 159.5796829,
+ "M0_deg": 306.2432619,
+ "n_deg_per_day": 0.0031916578,
+ "epoch_jd_tdb": 2458941.25,
+ "formal_sigma": {
+  "a": 0.00106,
+  "e": 2.36e-05,
+  "i": 4.61e-06,
+  "q": 0.000965,
+  "node": 0.000151,
+  "peri": 0.00605,
+  "M": 0.0051,
+  "Tp_jd": 1.08,
+  "r": 0.000214
+ },
+ "source": {
+  "file": "results/followup/peak3_final.json, branch lead: orbit.elements_heliocentric (same orbit, more digits)",
+  "line_in_peak3_final_md": "| Around the Sun | 45.6869 | 0.16362 | 27.87784 | 38.2118 | 98.6450 | 159.580 | -53.757 |",
+  "line_columns": "a (au), e, i, q (au), node, peri, M (deg)",
+  "epoch_line": "Epoch JD 2458941.25 TDB, ecliptic J2000.",
+  "M_note": "The source gives M = -53.7567381; 360 was added.",
+  "n_note": "n = sqrt(GM_Sun / a^3), GM_Sun from the orbit code (DE440), computed here"
+ },
+ "check": {
+  "what": "measured minus computed place, arcsec, East and North, seen from W84 with light time",
+  "full_model": {
+   "how": "elements turned into a state at the epoch, then Sun, planets, Moon and Pluto from DE440s, as in the source",
+   "rms_arcsec": 0.083,
+   "largest_arcsec": 0.167,
+   "chi2": 13.11,
+   "numbers": 22
+  },
+  "two_body": {
+   "how": "the elements alone, a fixed ellipse around the Sun, no planets",
+   "rms_arcsec": 23.328,
+   "largest_arcsec": 45.914
+  },
+  "places": [
+   {
+    "image": "c4d_170316_070319",
+    "utc_mid": "2017-03-16T07:00:53.353",
+    "measured": [
+     194.7307108,
+     24.7093856
+    ],
+    "computed_full": [
+     194.7307214,
+     24.7093784
+    ],
+    "diff_full": [
+     -0.035,
+     0.026
+    ],
+    "diff_two_body": [
+     -24.525,
+     16.12
+    ],
+    "diff_in_source": [
+     -0.028,
+     0.023
+    ]
+   },
+   {
+    "image": "c4d_170329_051349",
+    "utc_mid": "2017-03-29T05:12:05.254",
+    "measured": [
+     194.4789054,
+     24.828033
+    ],
+    "computed_full": [
+     194.4788546,
+     24.828038
+    ],
+    "diff_full": [
+     0.166,
+     -0.018
+    ],
+    "diff_two_body": [
+     -23.93,
+     15.662
+    ],
+    "diff_in_source": [
+     0.173,
+     -0.021
+    ]
+   },
+   {
+    "image": "c4d_170329_051504",
+    "utc_mid": "2017-03-29T05:13:50.601",
+    "measured": [
+     194.4788057,
+     24.8280315
+    ],
+    "computed_full": [
+     194.4788297,
+     24.8280477
+    ],
+    "diff_full": [
+     -0.078,
+     -0.058
+    ],
+    "diff_two_body": [
+     -24.175,
+     15.621
+    ],
+    "diff_in_source": [
+     -0.072,
+     -0.061
+    ]
+   },
+   {
+    "image": "c4d_170522_013310",
+    "utc_mid": "2017-05-22T01:31:06.980",
+    "measured": [
+     193.5107269,
+     24.9319493
+    ],
+    "computed_full": [
+     193.5106861,
+     24.9319568
+    ],
+    "diff_full": [
+     0.133,
+     -0.027
+    ],
+    "diff_two_body": [
+     -22.04,
+     13.806
+    ],
+    "diff_in_source": [
+     0.14,
+     -0.03
+    ]
+   },
+   {
+    "image": "c4d_180214_080406",
+    "utc_mid": "2018-02-14T08:04:36.885",
+    "measured": [
+     196.5537455,
+     23.8041642
+    ],
+    "computed_full": [
+     196.5537454,
+     23.8041566
+    ],
+    "diff_full": [
+     0.0,
+     0.027
+    ],
+    "diff_two_body": [
+     -13.066,
+     7.66
+    ],
+    "diff_in_source": [
+     0.007,
+     0.024
+    ]
+   },
+   {
+    "image": "c4d_180314_062626",
+    "utc_mid": "2018-03-14T06:26:55.114",
+    "measured": [
+     196.1403812,
+     24.1435264
+    ],
+    "computed_full": [
+     196.1403541,
+     24.1435103
+    ],
+    "diff_full": [
+     0.089,
+     0.058
+    ],
+    "diff_two_body": [
+     -12.242,
+     7.125
+    ],
+    "diff_in_source": [
+     0.096,
+     0.055
+    ]
+   },
+   {
+    "image": "c4d_180314_062753",
+    "utc_mid": "2018-03-14T06:29:06.104",
+    "measured": [
+     196.1403167,
+     24.1435155
+    ],
+    "computed_full": [
+     196.1403261,
+     24.1435266
+    ],
+    "diff_full": [
+     -0.031,
+     -0.04
+    ],
+    "diff_two_body": [
+     -12.362,
+     7.027
+    ],
+    "diff_in_source": [
+     -0.024,
+     -0.043
+    ]
+   },
+   {
+    "image": "c4d_210220_090216",
+    "utc_mid": "2021-02-20T09:02:53.641",
+    "measured": [
+     200.5376837,
+     22.1665864
+    ],
+    "computed_full": [
+     200.5376832,
+     22.166585
+    ],
+    "diff_full": [
+     0.002,
+     0.005
+    ],
+    "diff_two_body": [
+     -2.891,
+     1.03
+    ],
+    "diff_in_source": [
+     0.008,
+     0.002
+    ]
+   },
+   {
+    "image": "c4d_210601_010217",
+    "utc_mid": "2021-06-01T01:03:52.836",
+    "measured": [
+     198.8009275,
+     22.6974046
+    ],
+    "computed_full": [
+     198.8009341,
+     22.6974068
+    ],
+    "diff_full": [
+     -0.022,
+     -0.008
+    ],
+    "diff_two_body": [
+     -4.877,
+     1.51
+    ],
+    "diff_in_source": [
+     -0.015,
+     -0.011
+    ]
+   },
+   {
+    "image": "c4d_210601_010557",
+    "utc_mid": "2021-06-01T01:07:32.712",
+    "measured": [
+     198.8008904,
+     22.6973819
+    ],
+    "computed_full": [
+     198.8009039,
+     22.6973922
+    ],
+    "diff_full": [
+     -0.045,
+     -0.037
+    ],
+    "diff_two_body": [
+     -4.9,
+     1.48
+    ],
+    "diff_in_source": [
+     -0.038,
+     -0.04
+    ]
+   },
+   {
+    "image": "c4d_240401_041621",
+    "utc_mid": "2024-04-01T04:17:06.138",
+    "measured": [
+     203.9334246,
+     20.7709538
+    ],
+    "computed_full": [
+     203.9334262,
+     20.7709514
+    ],
+    "diff_full": [
+     -0.005,
+     0.009
+    ],
+    "diff_two_body": [
+     -45.843,
+     2.546
+    ],
+    "diff_in_source": [
+     0.001,
+     0.005
+    ]
+   }
+  ]
+ }
+}

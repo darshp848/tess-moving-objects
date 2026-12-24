@@ -1,0 +1,15 @@
+{
+ "a1_20210220.webp": "The black line that ends about 2 arcsec from the object is a cosmic-ray trail in the raw image. The object is the round source at the crosshair.",
+ "a1_20210220_empty.webp": "Nothing at the crosshair. The short black streak at the upper left is a cosmic ray.",
+ "a1_20170316.webp": "The thin light line across the top is a detector defect.",
+ "a1_20170329.webp": "The weakest of the A1 frames (S/N 10.5): visible, but faint.",
+ "a1_20240401.webp": "The sky map in the image header is about 0.3 arcsec off here; the object lies that far from the crosshair.",
+ "a11_20181103_empty.webp": "Other filter (g; the object frame is r): no r image of another night covers the place. The object itself is in this image elsewhere, at S/N 11.7 (s0018_867_1974.md).",
+ "a5_20200317_empty.webp": "The object itself is in this exposure on another chip, at S/N 17.6, so the image is deep enough.",
+ "a13_20171123.webp": "The small black dots at the lower right are cosmic rays or hot pixels.",
+ "a13_20171123_empty.webp": "Other telescope (Bok, V00), and much less deep than the object frame. The CFHT image of 24 November 2017 was not used because a cosmic ray hit lies 0.6 arcsec from the crosshair there.",
+ "a14_20181214.webp": "Clearest image with a good sky map of its own. The CFHT images of 2009 are deeper (S/N 44 and 51 for five images added), but their header sky map is about 20 arcsec off.",
+ "a24_20230717.webp": "The striped band below the object is a detector defect.",
+ "a32_20210301.webp": "Images of 2024 with S/N up to 46 are listed in assistant/reviews-by-gpt/cloud-a32.md, but the archive that holds them (astroarchive.noirlab.edu) did not answer from this machine.",
+ "a32_20210301_empty.webp": "The next night. The object itself is in this exposure elsewhere, at S/N 12."
+}

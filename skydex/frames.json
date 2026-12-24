@@ -1,0 +1,808 @@
+{
+ "made_with": "skydex/code/make.py",
+ "orientation": "North up, East left",
+ "size_px": [
+  512,
+  512
+ ],
+ "crosshair": "[x, y] from the top left, 0 to 1",
+ "grey_scale": "dark sources on light sky; linear from sky -2 (white) to sky +8 (black) times the noise per pixel of that image; the same rule for every frame",
+ "resampling": "cubic spline to 0.0469 arcsec per pixel; no masking, no other smoothing, no retouching",
+ "sn": "from the notes named in \"source\"; the \"simple\" values in \"check\" come from one Gaussian window of 1.2 arcsec and are usually higher",
+ "status": "No astronomer has checked these objects. None has an official designation that we know of.",
+ "frames": [
+  {
+   "file": "assets/a1_20170316.webp",
+   "object": "A1",
+   "role": "object",
+   "archive_image": "c4d_170316_070319_ooi_z_ls9 [N5]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-630796-N5 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2017-03-16T07:00:53.353Z",
+   "filter": "z",
+   "exptime_s": 195.0,
+   "sn": 14.5,
+   "ra_deg": 194.7307108,
+   "dec_deg": 24.7093856,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.03,
+     0.05
+    ],
+    "simple_sn_at_crosshair": 15.0,
+    "highest_simple_sn_within_1p5_arcsec": 15.1,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26300,
+   "note": "The thin light line across the top is a detector defect."
+  },
+  {
+   "file": "assets/a1_20170329.webp",
+   "object": "A1",
+   "role": "object",
+   "archive_image": "c4d_170329_051504_ooi_r_ls9 [N6]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-634868-N6 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2017-03-29T05:13:50.601Z",
+   "filter": "r",
+   "exptime_s": 46.0,
+   "sn": 10.5,
+   "ra_deg": 194.4788057,
+   "dec_deg": 24.8280315,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.04,
+     0.02
+    ],
+    "simple_sn_at_crosshair": 14.3,
+    "highest_simple_sn_within_1p5_arcsec": 14.3,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 25876,
+   "note": "The weakest of the A1 frames (S/N 10.5): visible, but faint."
+  },
+  {
+   "file": "assets/a1_20180214.webp",
+   "object": "A1",
+   "role": "object",
+   "archive_image": "c4d_180214_080406_ooi_r_ls9 [S4]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-721226-S4 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2018-02-14T08:04:36.885Z",
+   "filter": "r",
+   "exptime_s": 61.0,
+   "sn": 14.7,
+   "ra_deg": 196.5537455,
+   "dec_deg": 23.8041642,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.04,
+     -0.0
+    ],
+    "simple_sn_at_crosshair": 16.6,
+    "highest_simple_sn_within_1p5_arcsec": 16.6,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26122
+  },
+  {
+   "file": "assets/a1_20210220.webp",
+   "object": "A1",
+   "role": "object",
+   "archive_image": "c4d_210220_090216_ooi_i_v1 [N21]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-966793-N21 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2021-02-20T09:02:53.641Z",
+   "filter": "i",
+   "exptime_s": 75.0,
+   "sn": 20.4,
+   "ra_deg": 200.5376837,
+   "dec_deg": 22.1665864,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.4,
+     1.92
+    ],
+    "simple_sn_at_crosshair": 24.4,
+    "highest_simple_sn_within_1p5_arcsec": 30.7,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 27060,
+   "note": "The black line that ends about 2 arcsec from the object is a cosmic-ray trail in the raw image. The object is the round source at the crosshair."
+  },
+  {
+   "file": "assets/a1_20210220_empty.webp",
+   "object": "A1",
+   "role": "empty",
+   "archive_image": "c4d_210325_061841_ooi_i_v1 [S15]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-977061-S15 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2021-03-25T06:19:47.855Z",
+   "filter": "i",
+   "exptime_s": 132.0,
+   "sn": null,
+   "ra_deg": 200.5376837,
+   "dec_deg": 22.1665864,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": 0.4,
+    "highest_simple_sn_within_1p5_arcsec": 1.2,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 17.5,
+    "stars_used": 40
+   },
+   "bytes": 26726,
+   "empty_partner_of": "assets/a1_20210220.webp",
+   "note": "Nothing at the crosshair. The short black streak at the upper left is a cosmic ray."
+  },
+  {
+   "file": "assets/a1_20210601.webp",
+   "object": "A1",
+   "role": "object",
+   "archive_image": "c4d_210601_010217_ooi_i_v1 [N18]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-1003721-N18 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2021-06-01T01:03:52.836Z",
+   "filter": "i",
+   "exptime_s": 190.0,
+   "sn": 15.6,
+   "ra_deg": 198.8009275,
+   "dec_deg": 22.6974046,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.08,
+     0.1
+    ],
+    "simple_sn_at_crosshair": 19.2,
+    "highest_simple_sn_within_1p5_arcsec": 19.5,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 25824
+  },
+  {
+   "file": "assets/a1_20210601_empty.webp",
+   "object": "A1",
+   "role": "empty",
+   "archive_image": "c4d_210402_063836_ooi_i_v1 [S24]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-980061-S24 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2021-04-02T06:39:51.290Z",
+   "filter": "i",
+   "exptime_s": 150.0,
+   "sn": null,
+   "ra_deg": 198.8009275,
+   "dec_deg": 22.6974046,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": -0.3,
+    "highest_simple_sn_within_1p5_arcsec": 1.6,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 16.4,
+    "stars_used": 23
+   },
+   "bytes": 26556,
+   "empty_partner_of": "assets/a1_20210601.webp"
+  },
+  {
+   "file": "assets/a1_20240401.webp",
+   "object": "A1",
+   "role": "object",
+   "archive_image": "c4d_240401_041621 [N21]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr11/decam-1285454-N21 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2024-04-01T04:17:06.138Z",
+   "filter": "i",
+   "exptime_s": 90.0,
+   "sn": 16.3,
+   "ra_deg": 203.9334246,
+   "dec_deg": 20.7709538,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "assistant/report/signal3_positions.psv (main); results/followup/peak3_final.md (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.21,
+     0.17
+    ],
+    "simple_sn_at_crosshair": 18.4,
+    "highest_simple_sn_within_1p5_arcsec": 19.5,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26236,
+   "note": "The sky map in the image header is about 0.3 arcsec off here; the object lies that far from the crosshair."
+  },
+  {
+   "file": "assets/a2_20181013.webp",
+   "object": "A2",
+   "role": "object",
+   "archive_image": "c4d_181013_032906_ooi_r_ls9 [N19]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-783054-N19 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2018-10-13T03:30:02.747Z",
+   "filter": "r",
+   "exptime_s": 112.0,
+   "sn": 20.5,
+   "ra_deg": 8.389091,
+   "dec_deg": 22.408308,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0017_1_3_955_1606_single_nights.md (archive-hunt)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     -0.01,
+     0.09
+    ],
+    "simple_sn_at_crosshair": 20.0,
+    "highest_simple_sn_within_1p5_arcsec": 20.1,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 25870
+  },
+  {
+   "file": "assets/a2_20181013_empty.webp",
+   "object": "A2",
+   "role": "empty",
+   "archive_image": "c4d_170915_054536_ooi_r_ls9 [S30]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-677759-S30 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2017-09-15T05:46:49.175Z",
+   "filter": "r",
+   "exptime_s": 146.0,
+   "sn": null,
+   "ra_deg": 8.389091,
+   "dec_deg": 22.408308,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0017_1_3_955_1606_single_nights.md (archive-hunt)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": 1.7,
+    "highest_simple_sn_within_1p5_arcsec": 1.8,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 18.2,
+    "stars_used": 40
+   },
+   "bytes": 26496,
+   "empty_partner_of": "assets/a2_20181013.webp"
+  },
+  {
+   "file": "assets/a5_20200317.webp",
+   "object": "A5",
+   "role": "object",
+   "archive_image": "c4d_200317_031814_ooi_r_v1 [N24]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr11/decam-943708-N24 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2020-03-17T03:18:53.671Z",
+   "filter": "r",
+   "exptime_s": 79.0,
+   "sn": 19.3,
+   "ra_deg": 113.839974,
+   "dec_deg": 5.112343,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0007_1_4_784_1742.md (fable-followup)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.02,
+     0.01
+    ],
+    "simple_sn_at_crosshair": 25.2,
+    "highest_simple_sn_within_1p5_arcsec": 25.2,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26222
+  },
+  {
+   "file": "assets/a5_20200317_empty.webp",
+   "object": "A5",
+   "role": "empty",
+   "archive_image": "c4d_200203_055819_ooi_r_v1 [N16]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr11/decam-929466-N16 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2020-02-03T05:58:34.661Z",
+   "filter": "r",
+   "exptime_s": 30.0,
+   "sn": null,
+   "ra_deg": 113.839974,
+   "dec_deg": 5.112343,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0007_1_4_784_1742.md (fable-followup)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": -1.7,
+    "highest_simple_sn_within_1p5_arcsec": 1.7,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 18.3,
+    "stars_used": 40
+   },
+   "bytes": 25902,
+   "empty_partner_of": "assets/a5_20200317.webp",
+   "note": "The object itself is in this exposure on another chip, at S/N 17.6, so the image is deep enough."
+  },
+  {
+   "file": "assets/a11_20181103.webp",
+   "object": "A11",
+   "role": "object",
+   "archive_image": "c4d_181103_042924_ooi_r_ls9 [S23]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-790272-S23 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2018-11-03T04:30:10.321Z",
+   "filter": "r",
+   "exptime_s": 91.0,
+   "sn": 16.9,
+   "ra_deg": 34.29851,
+   "dec_deg": 31.97801,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0018_867_1974.md (survey-e)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.11,
+     -0.08
+    ],
+    "simple_sn_at_crosshair": 18.4,
+    "highest_simple_sn_within_1p5_arcsec": 18.7,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26540
+  },
+  {
+   "file": "assets/a11_20181103_empty.webp",
+   "object": "A11",
+   "role": "empty",
+   "archive_image": "c4d_181104_043623_ooi_g_ls9 [S23]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-790582-S23 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2018-11-04T04:38:03.203Z",
+   "filter": "g",
+   "exptime_s": 200.0,
+   "sn": null,
+   "ra_deg": 34.29851,
+   "dec_deg": 31.97801,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0018_867_1974.md (survey-e)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": 0.8,
+    "highest_simple_sn_within_1p5_arcsec": 1.3,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 8.6,
+    "stars_used": 40
+   },
+   "bytes": 26462,
+   "empty_partner_of": "assets/a11_20181103.webp",
+   "note": "Other filter (g; the object frame is r): no r image of another night covers the place. The object itself is in this image elsewhere, at S/N 11.7 (s0018_867_1974.md)."
+  },
+  {
+   "file": "assets/a13_20171123.webp",
+   "object": "A13",
+   "role": "object",
+   "archive_image": "2229465p.fits.fz [ccd22]",
+   "archive": "CADC, CFHT MegaCam",
+   "station": "T14",
+   "utc_mid": "2017-11-23T11:43:12.382Z",
+   "filter": "r",
+   "exptime_s": 300.146,
+   "sn": 36.9,
+   "ra_deg": 114.288967,
+   "dec_deg": 41.0344828,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "identity2/results/A13_cfht.json (identity-2)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.15,
+     0.08
+    ],
+    "simple_sn_at_crosshair": 52.5,
+    "highest_simple_sn_within_1p5_arcsec": 54.5,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 35796,
+   "note": "The small black dots at the lower right are cosmic rays or hot pixels."
+  },
+  {
+   "file": "assets/a13_20171123_empty.webp",
+   "object": "A13",
+   "role": "empty",
+   "archive_image": "ksb_170214_052048_ooi_r_ls9 [CCD1]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr9-north/90prime-77980087-CCD1 (calibrated single CCD)",
+   "station": "V00",
+   "utc_mid": "2017-02-14T05:22:53.700Z",
+   "filter": "r",
+   "exptime_s": 250.0,
+   "sn": null,
+   "ra_deg": 114.288967,
+   "dec_deg": 41.0344828,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "identity2/results/A13_cfht.json (identity-2)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": -1.2,
+    "highest_simple_sn_within_1p5_arcsec": 0.6,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 10.0,
+    "stars_used": 40
+   },
+   "bytes": 15044,
+   "empty_partner_of": "assets/a13_20171123.webp",
+   "note": "Other telescope (Bok, V00), and much less deep than the object frame. The CFHT image of 24 November 2017 was not used because a cosmic ray hit lies 0.6 arcsec from the crosshair there."
+  },
+  {
+   "file": "assets/a14_20181214.webp",
+   "object": "A14",
+   "role": "object",
+   "archive_image": "ksb_181214_061717_ooi_r_ls9 [CCD3]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr9-north/90prime-84660056-CCD3 (calibrated single CCD)",
+   "station": "V00",
+   "utc_mid": "2018-12-14T06:18:48.431Z",
+   "filter": "r",
+   "exptime_s": 181.8,
+   "sn": 16.6,
+   "ra_deg": 94.573309,
+   "dec_deg": 48.04837,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/n1_orbit.json (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.06,
+     -0.02
+    ],
+    "simple_sn_at_crosshair": 21.8,
+    "highest_simple_sn_within_1p5_arcsec": 21.8,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 15332,
+   "note": "Clearest image with a good sky map of its own. The CFHT images of 2009 are deeper (S/N 44 and 51 for five images added), but their header sky map is about 20 arcsec off."
+  },
+  {
+   "file": "assets/a14_20181214_empty.webp",
+   "object": "A14",
+   "role": "empty",
+   "archive_image": "ksb_181212_094433_ooi_r_ls9 [CCD3]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr9-north/90prime-84640022-CCD3 (calibrated single CCD)",
+   "station": "V00",
+   "utc_mid": "2018-12-12T09:46:38.342Z",
+   "filter": "r",
+   "exptime_s": 250.0,
+   "sn": null,
+   "ra_deg": 94.573309,
+   "dec_deg": 48.04837,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/n1_orbit.json (lead)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": -0.4,
+    "highest_simple_sn_within_1p5_arcsec": 0.1,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 22.4,
+    "stars_used": 40
+   },
+   "bytes": 15384,
+   "empty_partner_of": "assets/a14_20181214.webp"
+  },
+  {
+   "file": "assets/a19_20180312.webp",
+   "object": "A19",
+   "role": "object",
+   "archive_image": "c4d_180312_062843_ooi_r_ls9 [S1]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-729421-S1 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2018-03-12T06:29:28.486Z",
+   "filter": "r",
+   "exptime_s": 90.0,
+   "sn": 21.7,
+   "ra_deg": 155.10368,
+   "dec_deg": -13.68705,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/review_e2.md (survey-e)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.02,
+     0.01
+    ],
+    "simple_sn_at_crosshair": 25.1,
+    "highest_simple_sn_within_1p5_arcsec": 25.1,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26398
+  },
+  {
+   "file": "assets/a19_20180312_empty.webp",
+   "object": "A19",
+   "role": "empty",
+   "archive_image": "c4d_190129_024330_ooi_r_ls9 [S16]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-817033-S16 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2019-01-29T02:43:45.431Z",
+   "filter": "r",
+   "exptime_s": 30.0,
+   "sn": null,
+   "ra_deg": 155.10368,
+   "dec_deg": -13.68705,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/review_e2.md (survey-e)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": -0.6,
+    "highest_simple_sn_within_1p5_arcsec": 1.9,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 18.8,
+    "stars_used": 40
+   },
+   "bytes": 26054,
+   "empty_partner_of": "assets/a19_20180312.webp"
+  },
+  {
+   "file": "assets/a24_20230717.webp",
+   "object": "A24",
+   "role": "object",
+   "archive_image": "c4d_230717_093022_ooi_r_v1 [N15]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr11/decam-1222544-N15 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2023-07-17T09:31:07.507Z",
+   "filter": "r",
+   "exptime_s": 90.0,
+   "sn": 18.6,
+   "ra_deg": 348.718389,
+   "dec_deg": -23.483786,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/m_pairA.md (survey-m)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     -0.12,
+     0.14
+    ],
+    "simple_sn_at_crosshair": 19.8,
+    "highest_simple_sn_within_1p5_arcsec": 20.4,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 25448,
+   "note": "The striped band below the object is a detector defect."
+  },
+  {
+   "file": "assets/a24_20230717_empty.webp",
+   "object": "A24",
+   "role": "empty",
+   "archive_image": "c4d_231115_044145_ooi_r_ls11 [N14]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr11/decam-1254623-N14 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2023-11-15T04:42:25.973Z",
+   "filter": "r",
+   "exptime_s": 81.0,
+   "sn": null,
+   "ra_deg": 348.718389,
+   "dec_deg": -23.483786,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/m_pairA.md (survey-m)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": -0.4,
+    "highest_simple_sn_within_1p5_arcsec": 2.2,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 13.4,
+    "stars_used": 40
+   },
+   "bytes": 25910,
+   "empty_partner_of": "assets/a24_20230717.webp"
+  },
+  {
+   "file": "assets/a27_20161002.webp",
+   "object": "A27",
+   "role": "object",
+   "archive_image": "c4d_161002_043951_ooi_r_ls9 [S25]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-579897-S25 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2016-10-02T04:38:18.855Z",
+   "filter": "r",
+   "exptime_s": 90.0,
+   "sn": 28.0,
+   "ra_deg": 13.704563,
+   "dec_deg": -15.461952,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0003_1_1_2023_1984_ground.md (survey-c)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     -0.01,
+     0.02
+    ],
+    "simple_sn_at_crosshair": 34.6,
+    "highest_simple_sn_within_1p5_arcsec": 34.5,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26228
+  },
+  {
+   "file": "assets/a27_20161002_empty.webp",
+   "object": "A27",
+   "role": "empty",
+   "archive_image": "c4d_180907_054648_ooi_r_ls9 [S23]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-770090-S23 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2018-09-07T05:47:08.307Z",
+   "filter": "r",
+   "exptime_s": 40.0,
+   "sn": null,
+   "ra_deg": 13.704563,
+   "dec_deg": -15.461952,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0003_1_1_2023_1984_ground.md (survey-c)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": 0.8,
+    "highest_simple_sn_within_1p5_arcsec": 3.2,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 36.7,
+    "stars_used": 40
+   },
+   "bytes": 26160,
+   "empty_partner_of": "assets/a27_20161002.webp"
+  },
+  {
+   "file": "assets/a32_20210301.webp",
+   "object": "A32",
+   "role": "object",
+   "archive_image": "c4d_210301_080100_ooi_i_v1 [N18]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-970178-N18 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2021-03-01T08:03:22.100Z",
+   "filter": "i",
+   "exptime_s": 284.0,
+   "sn": 22,
+   "ra_deg": 189.34166,
+   "dec_deg": -30.4475,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0037_1216_995.md (survey-e)",
+   "check": {
+    "source_offset_E_N_arcsec": [
+     0.04,
+     -0.05
+    ],
+    "simple_sn_at_crosshair": 25.1,
+    "highest_simple_sn_within_1p5_arcsec": 25.2,
+    "off_chip_fraction": 0.0
+   },
+   "bytes": 26052,
+   "note": "Images of 2024 with S/N up to 46 are listed in assistant/reviews-by-gpt/cloud-a32.md, but the archive that holds them (astroarchive.noirlab.edu) did not answer from this machine."
+  },
+  {
+   "file": "assets/a32_20210301_empty.webp",
+   "object": "A32",
+   "role": "empty",
+   "archive_image": "c4d_210302_063613_ooi_i_v1 [S23]",
+   "archive": "Legacy Surveys viewer, image-data/ls-dr10/decam-970416-S23 (calibrated single CCD)",
+   "station": "W84",
+   "utc_mid": "2021-03-02T06:37:10.178Z",
+   "filter": "i",
+   "exptime_s": 114.0,
+   "sn": null,
+   "ra_deg": 189.34166,
+   "dec_deg": -30.4475,
+   "crosshair": [
+    0.5,
+    0.5
+   ],
+   "width_arcsec": 24.0,
+   "source": "results/followup/s0037_1216_995.md (survey-e)",
+   "check": {
+    "source_offset_E_N_arcsec": null,
+    "simple_sn_at_crosshair": -0.7,
+    "highest_simple_sn_within_1p5_arcsec": 1.4,
+    "off_chip_fraction": 0.0,
+    "simple_sn_object_would_have": 14.3,
+    "stars_used": 40
+   },
+   "bytes": 26012,
+   "empty_partner_of": "assets/a32_20210301.webp",
+   "note": "The next night. The object itself is in this exposure elsewhere, at S/N 12."
+  }
+ ]
+}
