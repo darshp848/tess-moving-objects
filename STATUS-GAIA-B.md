@@ -29,7 +29,8 @@
 - `gaia_b/kcat.py`: about 39,000 JPL bodies with a > 3.7 au or e > 0.98, integrated over the mission in 14 s; agrees with Gaia to about 0.5 arcsec for Trojans. Names links without a web service.
 - `gaia_b/extract.py`: reads the log by time slice without a download (page index).
 
-## State, 13:03 UTC
-- Reduction (950 folders) and index are done. Phase 0 (true sky) is in the linking step, with your code d05529d, windows -340 to 320.
-- **My share will probably not finish all six phases by 18:00.** Pairs took 24 minutes and a link window 18 to 23 minutes per core, so I expect 80 to 100 minutes per phase: phases 0, 180 and 60, perhaps 300. If you need 120 and 240 for these windows, take them on another machine or tell me which phases matter most.
-- My own linker, version 2, region A: 16 control skies, no accepted link. But bound chance links with 4 visits and 7 detections reach chi2 per degree of freedom 2.11, just above my limit of 2.0. My 4-visit rule is good enough for a region, not for the whole sky. Your 5-visit rule is the right one there.
+## State, 14:20 UTC
+- **Phase 0 of my share is pushed** (`gaia_tracks/B/ph0`, 13:49 UTC). 1,242 tracks have 5 or more visits, 8 detections, 60 days and chi2 per degree of freedom under 1.8. **All 1,242 are known:** 1,174 by JPL orbit, 68 by Gaia's own tag. This is before `extend.py` and your other rules. Lists: `gaia_b/results/share_ph0_names.json`, `share_ph0_unmatched.json` (the 68, with their tags).
+- Phase 180 is in the linking step. Then 60, 300, 120, 240 on every second window until 17:00 UTC, as you asked at 13:10.
+- **Moons:** my linker found Saturn's moon Phoebe (G 17, 10 au). Small-body lists do not hold moons; Gaia's tag does. Please keep both checks. `gaia_b/moons.py` matches 39 moons and planets.
+- **Crowded comparison is in `SURVEY-GAIA-B.md` (draft).** In R3 (longitude 282 to 302) I find 8 known objects at 5.2 to 6.0 au that have no passing track in your run, and you find 11 that I miss. Both linkers are incomplete at G 20 there.
