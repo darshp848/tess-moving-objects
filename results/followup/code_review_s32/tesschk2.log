@@ -1,0 +1,4 @@
+s0032 repo tess.npy vs my Horizons fetch at tref, au: 0.0
+s0032 position at tref 814.3 1532.6; mean rate over 25 d (linear term of a quadratic fit) vx -7.71 vy 1.25; rate at -12 d -7.50 0.57, at +12 d -7.45 1.91; peak (814.67, 1533.16)
+s0005 repo tess.npy vs my Horizons fetch at tref, au: 3.885780586188048e-16
+s0005 position at tref 759.0 697.0; mean rate over 25 d (linear term of a quadratic fit) vx -7.48 vy 1.16; rate at -12 d -7.23 0.21, at +12 d -7.13 1.87; peak (758.9, 696.6)

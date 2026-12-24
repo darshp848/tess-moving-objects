@@ -1,0 +1,4 @@
+{"window": [-480.0, -300.0], "orbit": "orbitF.pkl", "listed": 87, "used": 87, "filters": {"zg": 36, "zr": 51}, "nights": 43, "orbits": 45, "spread": 0.9, "places": 420, "median": 0.49, "top": [2.62, 3.0, 3.16], "depth5": 22.96} 15 dropped 19 s
+  injected r 22.3 {'median_sn': 6.8, 'found': 1.0} 27 s
+  injected r 22.5 {'median_sn': 5.7, 'found': 1.0} 36 s
+36 s

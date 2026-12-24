@@ -1,0 +1,2 @@
+s0032 tref BTJD 2187.240: TESS peak x 814.7 y 1533.2 vx -7.71 vy 1.26 z 8.3 | DECam-only orbit: x 814.3+-0.8 y 1532.6+-1.2 vx -7.32+-0.01 vy 1.25+-0.01 | RA 77.5604 Dec 1.6432 dist from TESS 18.989 au | miss dx -0.4 dy -0.6 px = 15"
+s0005 tref BTJD 1450.985: TESS peak x 758.9 y 696.6 vx -7.47 vy 1.13 z 6.8 | DECam-only orbit: x 759.0+-0.1 y 697.0+-0.0 vx -7.07+-0.00 vy 0.69+-0.00 | RA 73.0161 Dec -3.7058 dist from TESS 19.794 au | miss dx +0.1 dy +0.4 px = 8"

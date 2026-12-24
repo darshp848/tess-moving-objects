@@ -1,0 +1,16 @@
+== 1 Nov 2018 z 250 s a_181101a.fits (274, 274) {'DETPOS': 'N27', 'CCDNUM': '58', 'MJD-OBS': '58423.25559116', 'EXPTIME': '250.0', 'FILTER': 'z DECam SDSS c0004 926', 'MAGZERO': '30.645', 'FWHM': '3.861524', 'DATE-OBS': '2018-11-01T06:08:03.07'} sky sigma 38.55
+  claimed place pix 136.9 136.4; peak within 3": smoothed S/N 12.5, aperture(r=4px) S/N 11.3, centroid RA 74.091768 Dec -3.547199, minus claim E -0.02" N +0.01", moment FWHM 5.5 px, mag(if MAGZERO per s) 27.74
+  aperture S/N exactly at claimed place 11.3
+  peaks over 5 sigma (smoothed) in cutout: 18; moment FWHM of 6 brighter compact ones: median 5.0 px (3.4 3.7 4.5 5.5 5.6 5.7)
+== 15 Sep 2019 z 212 s a_190915.fits (274, 275) {'DETPOS': 'N12', 'CCDNUM': '43', 'MJD-OBS': '58741.3677527', 'EXPTIME': '212.0', 'FILTER': 'z DECam SDSS c0004 926', 'MAGZERO': '30.658', 'FWHM': '5.76316', 'DATE-OBS': '2019-09-15T08:49:33.83'} sky sigma 33.75
+  claimed place pix 136.8 136.6; peak within 3": smoothed S/N 6.7, aperture(r=4px) S/N 6.5, centroid RA 77.205641 Dec -0.394378, minus claim E +0.11" N +0.16", moment FWHM 5.9 px, mag(if MAGZERO per s) 28.32
+  aperture S/N exactly at claimed place 7.1
+  peaks over 5 sigma (smoothed) in cutout: 15; moment FWHM of 5 brighter compact ones: median 5.7 px (5.4 5.5 5.7 6.1 6.6)
+== 9 Oct 2019 r 50 s a_191009.fits (275, 276) {'DETPOS': 'N25', 'CCDNUM': '56', 'MJD-OBS': '58765.37389923', 'EXPTIME': '50.0', 'FILTER': 'r DECam SDSS c0002 641', 'MAGZERO': '29.566', 'FWHM': '4.053423', 'DATE-OBS': '2019-10-09T08:58:24.89'} sky sigma 7.71
+  claimed place pix 137.5 137.3; peak within 3": smoothed S/N 11.7, aperture(r=4px) S/N 10.6, centroid RA 77.029150 Dec -0.696345, minus claim E -0.02" N -0.01", moment FWHM 5.4 px, mag(if MAGZERO per s) 26.73
+  aperture S/N exactly at claimed place 10.2
+  peaks over 5 sigma (smoothed) in cutout: 9; moment FWHM of 1 brighter compact ones: median 5.0 px (5.0)
+== OTHER NIGHT 22 Feb 2019 z at the 9 Oct place a_191009_other190222.fits (275, 276) {'DETPOS': 'N25', 'CCDNUM': '56', 'MJD-OBS': '58536.07138117', 'EXPTIME': '94.0', 'FILTER': 'z DECam SDSS c0004 926', 'MAGZERO': '30.171', 'FWHM': '4.706843', 'DATE-OBS': '2019-02-22T01:42:47.33'} sky sigma 19.94
+  claimed place pix 137.4 136.8; peak within 3": smoothed S/N 2.1, aperture(r=4px) S/N 1.5, centroid RA 77.028717 Dec -0.695818, minus claim E -1.58" N +1.88", moment FWHM 6.8 px, mag(if MAGZERO per s) 29.14
+  aperture S/N exactly at claimed place -0.8
+  peaks over 5 sigma (smoothed) in cutout: 8; moment FWHM of 0 brighter compact ones: median nan px ()

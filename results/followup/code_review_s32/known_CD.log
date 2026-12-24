@@ -1,0 +1,11 @@
+reviewer orbit: {'a': 17.5725, 'e': 0.3438, 'i': 46.6828, 'node': 96.6801, 'peri': 101.5932, 'q': 11.5306, 'r': 20.7126}
+C. supp.json: 3117 rows, 3117 usable. Rows with i within 3 deg and a 12 to 25 au: 0. Nearest three:
+    {'name': 'GCT0423', 'mpc': '', 'a': 23.135, 'e': 0.3488, 'i': 37.082, 'node': 92.061, 'src': 'SkyDex gct-archive-407-tnos'}
+    {'name': 'GCT0083', 'mpc': '', 'a': 29.293, 'e': 0.4842, 'i': 30.237, 'node': 95.423, 'src': 'SkyDex gct-archive-407-tnos'}
+    {'name': 'NSC0342', 'mpc': '2014 UU240', 'a': 30.0574, 'e': 0.04854, 'i': 35.7447, 'node': 81.9975, 'src': 'Giorgi Zenodo 25157200'}
+D. sb_ident 181101 {'n_first_pass': 4172, 'n_second_pass': 1} fields ['Object name', 'Astrometric RA (hh:mm:ss)', 'Astrometric Dec (dd mm\'ss")', 'Dist. from center RA (")', 'Dist. from center Dec (")', 'Dist. from center Norm (")', 'Visual magnitude (V)', 'RA rate ("/h)', 'Dec rate ("/h)']
+    ['238388 (2004 DZ51)', '04:55:53.19', '-03 31\'03.0"', '-432.', '107.', '444.8', '22.3', '-1.868E+01', '-1.259E+01']
+D. sb_ident 190915 {'n_first_pass': 3480, 'n_second_pass': 1} fields ['Object name', 'Astrometric RA (hh:mm:ss)', 'Astrometric Dec (dd mm\'ss")', 'Dist. from center RA (")', 'Dist. from center Dec (")', 'Dist. from center Norm (")', 'Visual magnitude (V)', 'RA rate ("/h)', 'Dec rate ("/h)']
+    ['(2019 TN32)', '05:08:50.00', '-00 32\'24.3"', '9.68', '-525.', '524.6', '21.9', '3.204E+01', '9.634E+00']
+D. sb_ident 191009 {'n_first_pass': 3317, 'n_second_pass': 1} fields ['Object name', 'Astrometric RA (hh:mm:ss)', 'Astrometric Dec (dd mm\'ss")', 'Dist. from center RA (")', 'Dist. from center Dec (")', 'Dist. from center Norm (")', 'Visual magnitude (V)', 'RA rate ("/h)', 'Dec rate ("/h)']
+    ['(2016 CV409)', '05:08:03.42', '-00 49\'44.7"', '-53.7', '-478.', '480.9', '23.6', '7.212E+00', '-1.134E+01']

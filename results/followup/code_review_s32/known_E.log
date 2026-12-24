@@ -1,0 +1,13 @@
+reviewer orbit: {'a': 17.5725, 'e': 0.3438, 'i': 46.6828, 'node': 96.6801, 'peri': 101.5932, 'q': 11.5306, 'r': 20.7126}
+E. isolated-tracklet detections since July 2018 in the wide box RA 55-125, Dec -15..35: 536075 dates 2018-08-12 to 2026-12-22
+   spread of the orbit (1 sigma): 2019-01 1", 2020-12 9", 2022-11 73", 2024-10 203", 2026-09 398"
+   detections within max(6", 3 sigma) of the orbit: 3. Within 10 arcmin: 3. Expected by chance (each detection within 10 arcmin, weighted by the area ratio): 3.179
+     432.4" (tol 618")       IUe0294 ZC2024 11 29.37614 05 56 35.12 +13 41 50.7          22.6 GV     F52
+     434.3" (tol 618")       IUe0294 ZC2024 11 29.38689 05 56 34.67 +13 41 49.4          22.4 GV     F52
+     438.6" (tol 618")       IUe0294 ZC2024 11 29.40847 05 56 33.72 +13 41 46.7          22.5 GV     F52
+     637.9" (tol 610")       P223Sw7  C2024 12 21.36086205 52 53.173+13 53 22.28         22.40wX     F52
+     644.2" (tol 610")       P223Sw7  C2024 12 21.34990205 52 53.842+13 53 23.32         22.03wX     F52
+     650.4" (tol 610")       P223Sw7  C2024 12 21.33898305 52 54.499+13 53 24.48         22.11wX     F52
+     842.6" (tol 610")       P223StM  C2024 12 21.32622705 52 18.261+13 44 07.11         21.86wX     F52
+     844.7" (tol 610")       P223StM  C2024 12 21.34800105 52 17.168+13 44 04.97         21.75wX     F52
+   detections within 1 deg of the orbit, by year (shows where surveys looked): {'2022': 32, '2021': 13, '2025': 26, '2024': 51, '2019': 32, '2023': 26}

@@ -1,0 +1,17 @@
+reviewer orbit: {'a': 17.5725, 'e': 0.3438, 'i': 46.6828, 'node': 96.6801, 'peri': 101.5932, 'q': 11.5306, 'r': 20.7126}
+MPCORB orbits read: 1603515 file date line count ok
+A. MPCORB orbits with i within 3 deg, node within 5 deg, a 8 to 40 au: 1
+    2014 VC41 last 20181126 a 37.92 e 0.240 i 46.48 node 97.81 peri 315.85
+   nearest five by a scaled distance in (a, e, i, node):
+    2023 UV10 last 20251125 a 19.34 e 0.378 i 36.51 node 87.59
+    (533559) 2014 JG80 last 20250719 a 21.22 e 0.290 i 32.83 node 94.62
+    (567070) 2019 GB19 last 20250530 a 19.34 e 0.359 i 31.52 node 104.68
+    (349933) 2009 YF7 last 20260807 a 12.03 e 0.461 i 31.04 node 97.48
+    2015 GB90 last 20160731 a 8.38 e 0.384 i 38.68 node 99.50
+B. DECam 1 Nov 2018: ours RA 74.0917 Dec -3.5473 (spread 0.2"). Nearest MPCORB orbits (two-body): (238388) 2004 DZ51 last 20260127 0.053 deg, 3.5 au; (587989) 2007 EJ39 last 20261006 0.104 deg, 1.9 au; (540073) 2017 OW17 last 20260225 0.125 deg, 2.0 au. Orbits farther than 8 au within 2 deg: (600217) 2011 QY100 last 20260216 1.59 deg 19.0 au
+B. TESS S5: ours RA 72.9710 Dec -3.7070 (spread 0.6"). Nearest MPCORB orbits (two-body): (165709) 2001 PD67 last 20260410 0.070 deg, 1.9 au; (301455) 2009 DW112 last 20260321 0.125 deg, 2.7 au; (345533) 2006 QL9 last 20260309 0.284 deg, 2.1 au. Orbits farther than 8 au within 2 deg: (600217) 2011 QY100 last 20260216 1.60 deg 18.9 au
+B. DECam 15 Sep 2019: ours RA 77.2056 Dec -0.3944 (spread 0.2"). Nearest MPCORB orbits (two-body): 2019 TN32 last 20260526 0.148 deg, 1.7 au; 2019 TA70 last 20200104 0.279 deg, 1.4 au; (738221) 2016 LZ3 last 20261217 0.354 deg, 3.2 au. Orbits farther than 8 au within 2 deg: none
+B. DECam 9 Oct 2019: ours RA 77.0292 Dec -0.6964 (spread 0.2"). Nearest MPCORB orbits (two-body): 2024 RX168 last 20260422 0.264 deg, 1.2 au; 2019 UY27 last 20260113 0.313 deg, 2.2 au; 2021 GC213 last 20210608 0.322 deg, 2.0 au. Orbits farther than 8 au within 2 deg: none
+B. TESS S32: ours RA 77.5591 Dec 1.6466 (spread 9.4"). Nearest MPCORB orbits (two-body): (464370) 2016 AP172 last 20261219 0.050 deg, 2.0 au; (819794) 2014 NA2 last 20251216 0.106 deg, 1.0 au; (779349) 2011 SF31 last 20260309 0.186 deg, 1.3 au. Orbits farther than 8 au within 2 deg: none
+B. 2023-11-01: ours RA 87.1214 Dec 10.5526 (spread 130.0"). Nearest MPCORB orbits (two-body): 2026 PO9 last 20260814 0.095 deg, 2.3 au; 2021 LJ46 last 20260612 0.097 deg, 2.3 au; (480114) 2015 FJ75 last 20260511 0.131 deg, 3.2 au. Orbits farther than 8 au within 2 deg: (182223) 2000 YC2 last 20200218 1.53 deg 44.9 au; (599752) 2010 VQ11 last 20260204 0.69 deg 40.5 au; 2015 KQ402 last 20150524 1.67 deg 8.5 au; 2003 UM292 last 20031121 1.44 deg 37.8 au
+B. 2026-12-24: ours RA 95.1645 Dec 20.9998 (spread 434.0"). Nearest MPCORB orbits (two-body): 2025 OW818 last 20250827 0.026 deg, 1.8 au; (145388) 2005 NP24 last 20260117 0.061 deg, 1.6 au; (376539) 2012 TT146 last 20260205 0.090 deg, 4.5 au. Orbits farther than 8 au within 2 deg: (506439) 2000 YB2 last 20260111 0.65 deg 38.2 au; (666182) 2009 YG19 last 20221226 1.95 deg 36.4 au; 2000 SL331 last 20000924 1.31 deg 38.3 au; 2015 PJ311 last 20170922 1.44 deg 17.9 au; 2015 RF277 last 20170128 1.95 deg 17.6 au; 2002 VA95 last 20021113 1.99 deg 40.3 au; 2003 WS184 last 20031124 1.48 deg 41.1 au

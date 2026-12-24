@@ -1,0 +1,6 @@
+mid MJD 58423.366290 predicted by DECam-only orbit RA 74.088009 Dec -3.548275 (helper predicted 74.088112 -3.548234)
+== 1 Nov 2018 z 86 s second image a_181101b.fits (274, 175) {'DETPOS': 'S9', 'CCDNUM': '20', 'MJD-OBS': '58423.36579237', 'EXPTIME': '86.0', 'FILTER': 'z DECam SDSS c0004 926', 'MAGZERO': '29.724', 'FWHM': '3.248083', 'DATE-OBS': '2018-11-01T08:46:44.46'} sky sigma 23.61
+  claimed place pix 36.0 136.3; peak within 3": smoothed S/N 5.8, aperture(r=4px) S/N 3.7, centroid RA 74.088007 Dec -3.548296, minus claim E -0.01" N -0.07", moment FWHM 6.1 px, mag(if MAGZERO per s) 27.39
+  aperture S/N exactly at claimed place 4.0
+  peaks over 5 sigma (smoothed) in cutout: 10; moment FWHM of 3 brighter compact ones: median 4.2 px (4.1 4.2 5.2)
+site term on this night: 0.265"

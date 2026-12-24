@@ -8,7 +8,7 @@ import archives as A
 h, S = pickle.load(open(D0 / sys.argv[1], 'rb')); lo, hi, st = map(float, sys.argv[2:5]); C = f.Cloud(S, 400, lo - 30, hi + 30, h=8.); m0 = C.T0 - 2400000.5
 def one(d):
     ra, de, L, W = C.middle(m0 + d, 'decam')
-    try: t = A.get('https://datalab.noirlab.edu/sia/calibrated_all', dict(POS=f'{ra:.6f},{de:.6f}', SIZE='0.03'), timeout=100).text
+    try: t = A.get('https://datalab.noirlab.edu/sia/calibrated_all', dict(POS=f'{ra:.6f},{de:.6f}', SIZE='0.08'), timeout=100).text
     except Exception as e: return d, None
     o = {}; print(d, round(ra, 3), round(de, 3), len(t), t.count('siaRef'), flush=True) if '-v' in sys.argv else None
     for ref, e in set(re.findall(r'siaRef=([\w.-]+?)\.fits[\w.]*&(?:amp;)?extn=(\d+)', t)):
