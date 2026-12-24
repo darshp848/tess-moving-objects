@@ -1,0 +1,80 @@
+[
+{
+"image": "2004-12-15",
+"jd": 2453354.960787037,
+"error": "",
+"n_in_0p6deg": 9,
+"within_180arcsec": [],
+"nearest": {
+"Num": null,
+"Name": "2022 UZ169",
+"VMag (mag)": 23.3,
+"d (arcsec)": 640.777,
+"Err (arcsec)": 20186.65
+}
+},
+{
+"image": "2010-02-21",
+"jd": 2455249.1167129627,
+"error": "",
+"n_in_0p6deg": 6,
+"within_180arcsec": [],
+"nearest": {
+"Num": 416532,
+"Name": "2004 AX6",
+"VMag (mag)": 20.4,
+"d (arcsec)": 427.53,
+"Err (arcsec)": 0.282
+}
+},
+{
+"image": "2011-03-25",
+"jd": 2455645.981400463,
+"error": "",
+"n_in_0p6deg": 4,
+"within_180arcsec": [],
+"nearest": {
+"Num": 428348,
+"Name": "2007 MV1",
+"VMag (mag)": 20.6,
+"d (arcsec)": 474.981,
+"Err (arcsec)": 0.363
+}
+},
+{
+"image": "2012-03-14",
+"jd": 2456000.8916435186,
+"error": "",
+"n_in_0p6deg": 7,
+"within_180arcsec": [],
+"nearest": {
+"Num": null,
+"Name": "2014 TT88",
+"VMag (mag)": 20,
+"d (arcsec)": 295.609,
+"Err (arcsec)": 2.636
+}
+},
+{
+"image": "2012-04-01",
+"jd": 2456018.9895717595,
+"error": "",
+"n_in_0p6deg": 3,
+"within_180arcsec": [],
+"nearest": {
+"Num": null,
+"Name": "2017 JC5",
+"VMag (mag)": 21.3,
+"d (arcsec)": 925.636,
+"Err (arcsec)": 0.837
+}
+},
+{
+"image": "2014-05-05",
+"jd": 2456782.777002315,
+"error": "ConnectionError",
+"n_in_0p6deg": null,
+"within_180arcsec": null,
+"nearest": null
+}
+]
