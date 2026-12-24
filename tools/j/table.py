@@ -30,6 +30,6 @@ for l in (R / 'CLAIMS-J.csv').read_text().splitlines()[1:]:
 print('## Fields\nCounts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the median S/N of injections at V = 20.5. Known objects: V < 22, or found at z 7 or more.\n')
 print('| Field | Fast counts | Known, fast | Depth | Slow counts | Known, slow | Depth |\n|---|---|---|---|---|---|---|'); print('\n'.join(F))
 for m, T in tot.items(): print(f'\nTotal {m}, {T[6]} fields, forward/reversed: z 6.5 {T[0]}/{T[1]}, z 7.0 {T[2]}/{T[3]}, z 7.5 {T[4]}/{T[5]}.')
-H = '| Field | Range | Search | x | y | BTJD | vx | vy | Delta au | z | V | shape | Known (search/known.py) | Session K's list | Picture |\n|' + '---|' * 15
+H = '| Field | Range | Search | x | y | BTJD | vx | vy | Delta au | z | V | shape | Known (search/known.py) | List of session K | Picture |\n|' + '---|' * 15
 print('\n## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks\n'); print(H); print('\n'.join(p[2] for p in P if not p[0]))
 print('\n## Peaks at z >= 7.5 matched to a known object by `search/known.py`\n'); print(H); print('\n'.join(p[2] for p in P if p[0]))
