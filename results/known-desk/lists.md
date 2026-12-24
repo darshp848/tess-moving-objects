@@ -15,6 +15,10 @@
 | Reverse test | MPCORB one-opposition objects, 4,949 with a > 5.5 au | our ground orbits run to each object's last-observation day. Control: our S3 1-3 orbit lands 0.6 arcsec from 2026 XB1 |
 | Identified by other sessions | `tools/k/identified.csv` | their ground orbits; marked "identified by another session", not re-tested here |
 
+**Short-arc joint fit** (`tools/k/shortarc.py`, built 17:35 UTC): one orbit through five places of the TESS track and two places of a one-opposition catalog object where it was observed. Known answers: 2025 MT437 in S11 and S39 (chi2 0.1, 1.0) and 2026 GW20 in S33 (0.7), next candidate 81 or more. On moved tracks a fit with chi2 < 2 and an arc of 5 days or more still happens a few percent of the time, so a hit alone is "weak".
+
+**Reports added after the first fetch:** SkyDex commit 3d0ff33 (24 Dec 17:24 UTC). Its 7 new orbits were compared with all 1,387 unmatched peaks of that moment: no hit (`results/known-desk/newreports.json`).
+
 ## How to read "how sure"
 
 - **match**: within 3 px over the sector at the object's own place, or a published position within 3 px, or another session's orbit (said so in `basis`).
@@ -25,7 +29,8 @@
 76 known objects from JPL positions: all with good orbits MATCH, Bienor MATCH; one poor-orbit TNO only NEAR and a few poor orbits only WEAK. TESS TNO-5 = 2026 XZ5 within 1.2 px; P9c0002, DTN0001, DTN0002 found.
 
 ## Not checked
-- **Short-arc objects of 2025 and 2026 for one-sector peaks.** Their catalog orbits can be degrees wrong in the TESS year (2025 MT437: 2.3 deg). Only peaks with a ground orbit got the reverse test. "none" is weaker for this reason.
+- **Short-arc objects.** Their catalog orbits can be degrees wrong in the TESS year (2025 MT437: 2.3 deg). The short-arc joint fit (below) covers only the peaks it reached, only one-opposition objects with a > 5.5 au, and is weak for arcs under 5 days. "none" is weaker for this reason.
+- **Cut peaks** (`KNOWN-CUT.csv`): those checked late were tested for MATCH and NEAR only (note says so); those marked "not checked" were not reached.
 - Objects with no published orbit; embargoed lists (two by Ajmera); MPEC texts; lists published after 12:38 UTC on 24 December unless a later line says so.
 - Han et al. print no node, perihelion direction or positions, so their 19 objects cannot be tested against a one-sector track.
 - SkyBoT: not used. The service did not answer this machine (one try); the lead reports that it refused theirs.

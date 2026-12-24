@@ -59,6 +59,10 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 | Reverse test | MPCORB one-opposition objects, 4,949 with a > 5.5 au | our ground orbits run to each object's last-observation day. Control: our S3 1-3 orbit lands 0.6 arcsec from 2026 XB1 |
 | Identified by other sessions | `tools/k/identified.csv` | their ground orbits; marked "identified by another session", not re-tested here |
 
+**Short-arc joint fit** (`tools/k/shortarc.py`, built 17:35 UTC): one orbit through five places of the TESS track and two places of a one-opposition catalog object where it was observed. Known answers: 2025 MT437 in S11 and S39 (chi2 0.1, 1.0) and 2026 GW20 in S33 (0.7), next candidate 81 or more. On moved tracks a fit with chi2 < 2 and an arc of 5 days or more still happens a few percent of the time, so a hit alone is "weak".
+
+**Reports added after the first fetch:** SkyDex commit 3d0ff33 (24 Dec 17:24 UTC). Its 7 new orbits were compared with all 1,387 unmatched peaks of that moment: no hit (`results/known-desk/newreports.json`).
+
 ## How to read "how sure"
 
 - **match**: within 3 px over the sector at the object's own place, or a published position within 3 px, or another session's orbit (said so in `basis`).
@@ -69,7 +73,8 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 76 known objects from JPL positions: all with good orbits MATCH, Bienor MATCH; one poor-orbit TNO only NEAR and a few poor orbits only WEAK. TESS TNO-5 = 2026 XZ5 within 1.2 px; P9c0002, DTN0001, DTN0002 found.
 
 ## Not checked
-- **Short-arc objects of 2025 and 2026 for one-sector peaks.** Their catalog orbits can be degrees wrong in the TESS year (2025 MT437: 2.3 deg). Only peaks with a ground orbit got the reverse test. "none" is weaker for this reason.
+- **Short-arc objects.** Their catalog orbits can be degrees wrong in the TESS year (2025 MT437: 2.3 deg). The short-arc joint fit (below) covers only the peaks it reached, only one-opposition objects with a > 5.5 au, and is weak for arcs under 5 days. "none" is weaker for this reason.
+- **Cut peaks** (`KNOWN-CUT.csv`): those checked late were tested for MATCH and NEAR only (note says so); those marked "not checked" were not reached.
 - Objects with no published orbit; embargoed lists (two by Ajmera); MPEC texts; lists published after 12:38 UTC on 24 December unless a later line says so.
 - Han et al. print no node, perihelion direction or positions, so their 19 objects cannot be tested against a one-sector track.
 - SkyBoT: not used. The service did not answer this machine (one try); the lead reports that it refused theirs.
@@ -81,7 +86,7 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 
 **Which result files are read:** `results/part-*/` of `lead`, `linker`, `methods`, `fable-followup`, `fable-followup-2` and `survey-b/c/d/e/h/j/m/n`. Other branches (`speed`, `wider`, `three-sector`, `identity-2`, `chip-gap`, `asteroid-control`, `fable-review`, `fable-s11`, `archive-hunt`) held no field that is missing from those when checked at 17:20 UTC; peaks that only their other code finds are not in the table.
 
-## Differences and remarks against what workers wrote in prose (by hand, about 13:55 UTC)
+## Differences and remarks against what workers wrote in prose (by hand, 13:55 to 18:30 UTC)
 
 - S20 1-1 slow (331.0, 364.0) z 12.3, worker N "not in the pipeline list": desk **match P9c0002**. Its published Sector 20 position is 1 arcsec from the peak (LITERATURE.md, a SkyDex report without designation). Tool D alone calls it weak (no anomaly published).
 - S6 1-3 slow (101.5, 665.3): agrees with worker D, match DP2-U001.
@@ -92,3 +97,8 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 - S10 1-4 slow (1273, 1886), worker C "probably 2026 ER137": desk says weak (NEAR, 6.5 px).
 - S17 1-3 slow (956, 1607), worker B asked for the list of recent reports: nothing within its own place. The only entry is a poor orbit (2026 WM7) 35 px off, which is chance level.
 - S17 1-4 fast (1315, 548), worker B asked the same: no match and no weak entry.
+- S7 1-3 (921, 1774) and S34 1-3 (1602, 1601): desk **match 2026 ES136** for both (one orbit through both tracks and the catalog places, chi2 0.22). The lead and session R wrote "probably"; the S34 peak was not named before by the desk's forward test (NEAR, 4.3 px).
+- S33 1-3 (746, 486) 2026 GW20: the desk's forward test said **none** (7-day arc). Worker D identified it; the desk's short-arc fit agrees. This is the second such miss after 2025 MT437.
+- S30 1-3 (794, 1341) GCT0088 and S20 1-1 (331, 364) P9c0002: the desk's forward test alone gives only weak; other evidence makes them matches (see `basis`).
+- S7 1-4 (784, 1742): the desk's distance-and-tilt rule first gave TESS TNO-8; the lead's ground orbit (i 30.9) shows it is not. Label removed.
+- S7 1-1, S1 1-2, S28 1-1, S2 1-1, S29 1-1 slow peaks near the distance and tilt of TESS TNO-1, TNO-4 and Candidate-5: desk says weak. The lead's list agrees for these (B21, B22, B24).

@@ -222,7 +222,12 @@ def main(D):
         if c and c['cands'] and c['cands'][0]['sure'] == 'match': matched.setdefault(f, []).append((h['x'], h['y'], c['cands'][0]['name'], m))
     for f, m, h in todo:
         kk = key(f, m, h)
-        if kk not in done: continue
+        if kk not in done:
+            if not h.get('good'):
+                rows.append(dict(field=f, range=m, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), passed_cuts=0, best_match='', distance_px='', speed_diff_px_day='',
+                                 how_sure='not checked', basis='', chance='', speed_px_day=round(float(np.hypot(h['vx'], h['vy'])), 2), pa_deg='', delta_fit_au=round(h['delta'], 1),
+                                 ra='', dec='', btjd='', note='', found_on=' '.join(h['src']), lists='', checked=''))
+            continue
         c = done[kk]; best = c['cands'][0] if c['cands'] else None
         sure = best['sure'] if best else 'none'; name = best['name'] if best else ''
         notes = list(c['notes']); how = best['how'] if best else ''
