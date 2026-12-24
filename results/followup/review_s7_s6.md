@@ -39,3 +39,30 @@ My fit to the eleven listed DECam positions (2a). DECam exposures on the Legacy 
 | c4d_230128_062242 | g | 59972.26576 | 117.460606 | +2.695213 |
 
 Places are for the start time in the name; the measurement uses the middle of the exposure (motion under 0.1 arcsec).
+
+### Objects 1 and 3, places and extra rules written before their pixels (15:16 UTC)
+At this time I had my orbit fits of both objects (sections 1a, 3a) and no pixel of either.
+
+**Object 1, the two nights of January 2019** (Data Lab cutout service; the viewer does not serve them). Places from my fit **without** these two nights (nine positions of seven other nights): 27 Jan (MJD 58510.18319) RA 120.666908, Dec +2.812688; 28 Jan (MJD 58511.21041) RA 120.644702, Dec +2.817554. Error of the prediction about 0.1 arcsec.
+- R1 to R4 as above, R2 with the other night as the other-night image.
+- **Jump test.** Aperture photometry (radius 1.5 x seeing, sky from a ring) of the source at the place in both nights, tied to at least 10 stars measured in both cutouts with the same aperture rule. The jump is **real** if the difference exceeds 3 sigma of my errors and 0.5 mag; **not shown** otherwise. I also say whether the 27 January place is touched by a masked pixel, a neighbour within 3 arcsec or a CCD edge, since these are the dull explanations.
+- Other DECam nights of object 1: viewer images, rule as above, places from my fit to all eleven positions (leave-one-night-out misses are 0.03 to 0.4 arcsec, 2.7 arcsec for 2024).
+- ZTF, object 1: images **after June 2023 if IRSA lists any** (theirs end in 2023), else all, on my DECam-only orbit.
+
+**Object 3.** DECam 11 and 12 January 2019 (Data Lab): places from my fit to the six listed positions: RA 86.019704, Dec +11.598424 and RA 85.970535, Dec +11.609578. Both nights are in the fit, so this is a second measurement, not a prediction. R2 uses the other night. ZTF: **their** published state vector, nothing refitted, on images **after April 2021**, which their fit did not use (their list ends 2021-04). Same ZTF rule. A third night measured here does not exist in single images; I say so if that stays true.
+
+### Object 1, viewer exposures and places, before their pixels (15:24 UTC)
+301 list queries along my orbit (14 answered HTTP 500). 10 exposures hold the place at their own time. All ten are nights of their table; the viewer has no DECam image of this object that they did not use.
+
+| Exposure | Band | MJD start | RA | Dec |
+|---|---|---|---|---|
+| c4d_150110_072643 | z | 57032.31022 | 115.040033 | +4.904472 |
+| c4d_171113_055716 | r | 58070.24810 | 120.456690 | +3.416806 |
+| c4d_171113_055831 | g | 58070.24897 | 120.456685 | +3.416800 |
+| c4d_171113_060105 | g | 58070.25075 | 120.456674 | +3.416788 |
+| c4d_181017_073736 | g | 58408.31778 | 121.900931 | +3.108111 |
+| c4d_181017_084624 | z | 58408.36556 | 121.901213 | +3.107666 |
+| c4d_181103_073354 | z | 58425.31521 | 121.943847 | +2.961030 |
+| c4d_181104_061929 | r | 58426.26353 | 121.942597 | +2.953620 |
+| c4d_240130_024411 | z | 60339.11402 | 127.861303 | +0.176445 |
+| c4d_240130_024615 | z | 60339.11545 | 127.861272 | +0.176452 |
