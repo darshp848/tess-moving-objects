@@ -1,0 +1,299 @@
+{
+ "2015": {
+  "image": "c4d_151227_023318",
+  "ccd": "decam-506004-N18",
+  "place": [
+   17.912608,
+   -9.349292
+  ],
+  "header": {
+   "MJD-OBS": "57383.1041435",
+   "DATE-OBS": "2015-12-27T02:29:57.998556",
+   "EXPTIME": "151.0",
+   "FWHM": "4.118818",
+   "FILTER": "z DECam SDSS c0004 9260.0 1520.0",
+   "CTYPE1": "RA---TPV",
+   "EXPNUM": "506004",
+   "TIME-OBS": "02:29:57.998556"
+  },
+  "mjd_mid_header": 57383.10501734259,
+  "claimed_minus_header_s": -0.6,
+  "share_good_at_place": 1.0,
+  "seeing_sigma_px": 1.7489673036093418,
+  "a_sn": 13.4,
+  "a_local_peak": true,
+  "n_stars_width": 38,
+  "my_ra": 17.912604881224826,
+  "my_dec": -9.34927844863952,
+  "b_offset_E_N": [
+   -0.011,
+   0.049
+  ],
+  "b_offset": 0.05,
+  "width_px": 1.58,
+  "c_width_ratio": 0.95,
+  "d_tries": [
+   {
+    "ccd": "decam-768057-N21",
+    "header": {
+     "MJD-OBS": "58363.39050393",
+     "EXPTIME": "83.0",
+     "FILTER": "z DECam SDSS c0004 9260.0 1520.0"
+    },
+    "n_common_stars": 53,
+    "flux_ratio": 0.6,
+    "expected_sn": 12.4,
+    "sn_at_place": 2.36
+   }
+  ],
+  "pass_items": {
+   "a": true,
+   "b": true,
+   "c": true,
+   "d": true
+  },
+  "result": "PASS"
+ },
+ "2017": {
+  "image": "c4d_171030_045329",
+  "ccd": "decam-692416-N31",
+  "place": [
+   22.835894,
+   -7.595677
+  ],
+  "header": {
+   "MJD-OBS": "58056.20381011",
+   "DATE-OBS": "2017-10-30T04:53:29.193650",
+   "EXPTIME": "90.0",
+   "FWHM": "3.486539",
+   "FILTER": "i DECam SDSS c0003 7835.0 1470.0",
+   "CTYPE1": "RA---TPV",
+   "EXPNUM": "692416",
+   "TIME-OBS": "04:53:29.193650"
+  },
+  "mjd_mid_header": 58056.20433094333,
+  "claimed_minus_header_s": -0.1,
+  "share_good_at_place": 1.0,
+  "seeing_sigma_px": 1.480483651804671,
+  "a_sn": 21.3,
+  "a_local_peak": true,
+  "n_stars_width": 15,
+  "my_ra": 22.835900098517442,
+  "my_dec": -7.595674221954666,
+  "b_offset_E_N": [
+   0.022,
+   0.01
+  ],
+  "b_offset": 0.024,
+  "width_px": 1.48,
+  "c_width_ratio": 1.07,
+  "d_tries": [
+   {
+    "ccd": "decam-506001-N7",
+    "header": {
+     "MJD-OBS": "57383.09782723",
+     "EXPTIME": "142.0",
+     "FILTER": "z DECam SDSS c0004 9260.0 1520.0"
+    },
+    "n_common_stars": 2,
+    "note": "fewer than 5 common stars"
+   },
+   {
+    "ccd": "decam-505998-S1",
+    "header": {
+     "MJD-OBS": "57383.09147992",
+     "EXPTIME": "141.0",
+     "FILTER": "z DECam SDSS c0004 9260.0 1520.0"
+    },
+    "n_common_stars": 32,
+    "flux_ratio": 1.41,
+    "expected_sn": 22.5,
+    "sn_at_place": 1.72
+   }
+  ],
+  "pass_items": {
+   "a": true,
+   "b": true,
+   "c": true,
+   "d": true
+  },
+  "result": "PASS"
+ },
+ "2018": {
+  "image": "c4d_181130_040106",
+  "ccd": "decam-797876-S16",
+  "place": [
+   24.264752,
+   -6.738673
+  ],
+  "header": {
+   "MJD-OBS": "58452.16743914",
+   "DATE-OBS": "2018-11-30T04:01:06.741806",
+   "EXPTIME": "90.0",
+   "FWHM": "4.347569",
+   "FILTER": "r DECam SDSS c0002 6415.0 1480.0",
+   "CTYPE1": "RA---TPV",
+   "EXPNUM": "797876",
+   "TIME-OBS": "04:01:06.741806"
+  },
+  "mjd_mid_header": 58452.16795997333,
+  "claimed_minus_header_s": -0.9,
+  "share_good_at_place": 1.0,
+  "seeing_sigma_px": 1.8461014861995755,
+  "a_sn": 31.0,
+  "a_local_peak": true,
+  "n_stars_width": 52,
+  "my_ra": 24.26474958134533,
+  "my_dec": -6.738669299303283,
+  "b_offset_E_N": [
+   -0.009,
+   0.013
+  ],
+  "b_offset": 0.016,
+  "width_px": 1.53,
+  "c_width_ratio": 0.81,
+  "d_tries": [
+   {
+    "ccd": "decam-678984-S30",
+    "header": {
+     "MJD-OBS": "58014.36589868",
+     "EXPTIME": "90.0",
+     "FILTER": "r DECam SDSS c0002 6415.0 1480.0"
+    },
+    "n_common_stars": 96,
+    "flux_ratio": 0.604,
+    "expected_sn": 19.9,
+    "sn_at_place": 0.87
+   }
+  ],
+  "pass_items": {
+   "a": true,
+   "b": true,
+   "c": true,
+   "d": true
+  },
+  "result": "PASS"
+ },
+ "2017sep": {
+  "image": "c4d_170918_084653",
+  "ccd": "decam-678984-S15",
+  "place": [
+   23.835792,
+   -7.187553
+  ],
+  "header": {
+   "MJD-OBS": "58014.36589868",
+   "DATE-OBS": "2017-09-18T08:46:53.646248",
+   "EXPTIME": "90.0",
+   "FWHM": "4.9879",
+   "FILTER": "r DECam SDSS c0002 6415.0 1480.0",
+   "CTYPE1": "RA---TPV",
+   "EXPNUM": "678984",
+   "TIME-OBS": "08:46:53.646248"
+  },
+  "mjd_mid_header": 58014.36641951333,
+  "claimed_minus_header_s": -0.8,
+  "share_good_at_place": 1.0,
+  "seeing_sigma_px": 2.118004246284501,
+  "a_sn": 25.3,
+  "a_local_peak": true,
+  "n_stars_width": 20,
+  "my_ra": 23.83579047672974,
+  "my_dec": -7.18754928502965,
+  "b_offset_E_N": [
+   -0.005,
+   0.013
+  ],
+  "b_offset": 0.014,
+  "width_px": 1.94,
+  "c_width_ratio": 0.92,
+  "d_tries": [
+   {
+    "ccd": "decam-697271-S31",
+    "header": {
+     "MJD-OBS": "58075.11631547",
+     "EXPTIME": "90.0",
+     "FILTER": "r DECam SDSS c0002 6415.0 1480.0"
+    },
+    "n_common_stars": 21,
+    "flux_ratio": 1.346,
+    "expected_sn": 30.5,
+    "sn_at_place": 0.63
+   }
+  ],
+  "pass_items": {
+   "a": true,
+   "b": true,
+   "c": true,
+   "d": true
+  },
+  "result": "PASS"
+ },
+ "2018oct": {
+  "image": "c4d_181019_042521",
+  "ccd": "decam-785020-N14",
+  "place": [
+   25.215138,
+   -6.550192
+  ],
+  "header": {
+   "MJD-OBS": "58410.18427228",
+   "DATE-OBS": "2018-10-19T04:25:21.125199",
+   "EXPTIME": "90.0",
+   "FWHM": "5.074955",
+   "FILTER": "z DECam SDSS c0004 9260.0 1520.0",
+   "CTYPE1": "RA---TPV",
+   "EXPNUM": "785020",
+   "TIME-OBS": "04:25:21.125199"
+  },
+  "mjd_mid_header": 58410.18479311333,
+  "claimed_minus_header_s": -0.3,
+  "share_good_at_place": 1.0,
+  "seeing_sigma_px": 2.1549702760084926,
+  "a_sn": 8.6,
+  "a_local_peak": true,
+  "n_stars_width": 22,
+  "my_ra": 25.215138914706444,
+  "my_dec": -6.55019000989411,
+  "b_offset_E_N": [
+   0.003,
+   0.007
+  ],
+  "b_offset": 0.008,
+  "width_px": 1.71,
+  "c_width_ratio": 0.7,
+  "d_tries": [
+   {
+    "ccd": "decam-698772-S22",
+    "header": {
+     "MJD-OBS": "58080.10058366",
+     "EXPTIME": "90.0",
+     "FILTER": "z DECam SDSS c0004 9260.0 1520.0"
+    },
+    "n_common_stars": 50,
+    "flux_ratio": 1.593,
+    "expected_sn": 8.4,
+    "sn_at_place": 1.09
+   }
+  ],
+  "pass_items": {
+   "a": true,
+   "b": true,
+   "c": true,
+   "d": true
+  },
+  "result": "PASS"
+ },
+ "extra_cosmic_ray_image": {
+  "ccd": "decam-493530-S2",
+  "sn_within_1p0": null,
+  "sn_within_0p3": {
+   "sn": -0.6888951666700471,
+   "iy": 499,
+   "ix": 500,
+   "local_peak": false,
+   "G": -1.2025510524035907
+  },
+  "sn_within_2p0": null
+ }
+}

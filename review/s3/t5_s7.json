@@ -1,0 +1,162 @@
+{
+ "frame": "tess/public/ffi/s0007/2019/019/1-3/tess2019019115936-s0007-1-3-0131-s_ffic.fits",
+ "jd_frame": 2458503.0109231696,
+ "jd_tdb_spacecraft_used": 2458503.75,
+ "date_read_utc": "2026-12-24 13:25:44.271",
+ "2026 ES136": {
+  "n_mpc": 14,
+  "mpc_span_days": 38.8,
+  "peak_px": [
+   921.4,
+   1774.2
+  ],
+  "peak_sky": [
+   125.29325690010933,
+   3.0745847074770007
+  ],
+  "jpl_orbit": {
+   "peak_minus_orbit_E_N_arcsec": [
+    169.3,
+    24.3
+   ],
+   "px": [
+    -7.81,
+    -2.8
+   ],
+   "orbit_rate_px_day": [
+    3.577,
+    -0.084
+   ],
+   "orbit_speed_px_day": 3.578
+  },
+  "a_mpc_only": {
+   "mpc_rms_arcsec": 0.039,
+   "a": 53.14527063805033,
+   "peak_minus_orbit_E_N_arcsec": [
+    179.4,
+    28.3
+   ],
+   "px": [
+    -8.24,
+    -3.09
+   ],
+   "dist_px": 8.8,
+   "pred_sd_major_minor_arcsec": [
+    2236.5,
+    97.1
+   ],
+   "chi2_2dof": 0.01
+  },
+  "b_joint": {
+   "mpc_rms_arcsec": 0.039,
+   "tess_resid_E_N_arcsec": [
+    -0.0,
+    0.6
+   ],
+   "chi2": 1.1,
+   "n_numbers": 30,
+   "a": 53.14,
+   "e": 0.275
+  },
+  "c_control_21arcmin_north": {
+   "mpc_rms_arcsec": 0.467,
+   "tess_resid_E_N_arcsec": [
+    -10.9,
+    125.4
+   ],
+   "chi2": 170.2,
+   "n_numbers": 30,
+   "a": 63.14,
+   "e": 0.433
+  },
+  "c_control_21arcmin_east": {
+   "mpc_rms_arcsec": 0.069,
+   "tess_resid_E_N_arcsec": [
+    1.8,
+    -12.8
+   ],
+   "chi2": 3.5,
+   "n_numbers": 30,
+   "a": 54.64,
+   "e": 0.314
+  }
+ },
+ "2026 EH139": {
+  "n_mpc": 34,
+  "mpc_span_days": 96.8,
+  "peak_px": [
+   1910.4,
+   1125.2
+  ],
+  "peak_sky": [
+   120.39070627959725,
+   7.952927232937459
+  ],
+  "jpl_orbit": {
+   "peak_minus_orbit_E_N_arcsec": [
+    272.1,
+    -55.2
+   ],
+   "px": [
+    -13.2,
+    -0.03
+   ],
+   "orbit_rate_px_day": [
+    6.161,
+    0.259
+   ],
+   "orbit_speed_px_day": 6.167
+  },
+  "a_mpc_only": {
+   "mpc_rms_arcsec": 0.111,
+   "a": 64.99194781264544,
+   "peak_minus_orbit_E_N_arcsec": [
+    265.3,
+    -53.8
+   ],
+   "px": [
+    -12.88,
+    -0.03
+   ],
+   "dist_px": 12.88,
+   "pred_sd_major_minor_arcsec": [
+    432.4,
+    6.3
+   ],
+   "chi2_2dof": 0.39
+  },
+  "b_joint": {
+   "mpc_rms_arcsec": 0.112,
+   "tess_resid_E_N_arcsec": [
+    1.3,
+    0.1
+   ],
+   "chi2": 21.3,
+   "n_numbers": 70,
+   "a": 64.15,
+   "e": 0.71
+  },
+  "c_control_21arcmin_north": {
+   "mpc_rms_arcsec": 0.229,
+   "tess_resid_E_N_arcsec": [
+    237.3,
+    1159.0
+   ],
+   "chi2": 1644.1,
+   "n_numbers": 70,
+   "a": 64.75,
+   "e": 0.713
+  },
+  "c_control_21arcmin_east": {
+   "mpc_rms_arcsec": 0.146,
+   "tess_resid_E_N_arcsec": [
+    56.2,
+    236.3
+   ],
+   "chi2": 101.6,
+   "n_numbers": 70,
+   "a": 60.61,
+   "e": 0.688
+  }
+ }
+}

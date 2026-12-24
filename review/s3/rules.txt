@@ -25,3 +25,19 @@ TIME CHECK (test 2): exposure middle = header MJD-OBS + EXPTIME/2 (the DES conve
 VERDICT WORDS: "re-measured on N nights" for N nights with a pass. The claim "confirmed from the ground" needs two or more nights passing
  here (the project rule: two or more nights on one orbit) plus the orbit test (test 1 B and test 2) holding.
 No rule change after seeing pixels without a new dated entry below that says why.
+
+2026-12-24 13:19:30 UTC. AMENDMENT 1, still before any pixel (only the exposure lists were read). A box of +-150 px (80 arcsec) may hold too few stars.
+ Stars for item c (width) and item d (flux ratio) are taken from a box of +-500 px around the place; S/N 15 to 500 for the flux ratio. Noise stays +-150 px.
+ Other-night images chosen from the lists by the written order (CCD name, band, exposure s, date):
+  place of 27 Dec 2015 z : decam-768057-N21 z 83 (2018-09-02); then decam-793098-N21 r 200 (2018-11-11); decam-901814-N18 i 90; decam-956624-N15 i 90
+  place of 30 Oct 2017 i : no other i image is listed. decam-506001-N7 z 142 (2015-12-27, place 21 px from the chip edge); decam-505998-S1 z 141 (2015-12-27);
+                           decam-696356-N31 r 90 (2017-11-15); decam-696357-N31 g 90 (2017-11-15)
+  place of 30 Nov 2018 r : decam-678984-S30 r 90 (2017-09-18); decam-587046-S11 r 90 (2016-10-28); decam-493530-S16 r 90; decam-484900-N3 r 90
+ Times read from the lists (text): the viewer gives the exposure start as MJD. These are compared with worker C's mid-times in test 2.
+
+2026-12-24 13:20:53 UTC. RESULT of the first three images (t3_pixels.json): 27 Dec 2015 z PASS, 30 Oct 2017 i PASS, 30 Nov 2018 r PASS. No rule change.
+AMENDMENT 2, before any pixel of the two extra images. Other-night images by the written order, from the lists:
+  place of 18 Sep 2017 r (decam-678984-S15): decam-697271-S31 r 90 (2017-11-18, 24 px from the edge); decam-587046-N10 r 90 (2016-10-28);
+                           decam-797876-N2 r 90 (2018-11-30); decam-493530-S2 r 90 (2015-11-16: the image where worker C found a cosmic ray 1.4 arcsec away)
+  place of 19 Oct 2018 z (decam-785020-N14): decam-698772-S22 z 90 (2017-11-23); decam-677391-S2 z 90 (2017-09-14); decam-590590-N21 z 90; decam-495356-N14 z 90
+ Extra look outside the rule, reported apart: S/N at the 18 Sep 2017 place in decam-493530-S2 within 1.0 and within 0.3 arcsec.

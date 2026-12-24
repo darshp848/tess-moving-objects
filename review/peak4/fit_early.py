@@ -13,6 +13,8 @@ J0 = json.load(open('../../results/followup/peak4_orbit.json')); s0 = np.array(J
 tdb, ob = eph.observer(meta[:, 0]); ra0, de0 = meta[:, 1], meta[:, 2]
 def offs(s):
     O = eph.Orbit(s, ep, tdb.min() - 5, tdb.max() + 5); ra, de, _ = O.seen(tdb, ob); return np.c_[eph.off(ra, de, ra0, de0)]      # n,2
+if src == 'ctl':           # displaced control: the stamp centres stand in for the orbit
+    _raw = offs; _c = _raw(s0); offs = lambda s: _raw(s) - _c
 e0 = offs(s0); print('images', n, 'days', round(meta[:, 0].min() - 2400000.5), 'to', round(meta[:, 0].max() - 2400000.5), 'final orbit vs stamp centres, max arcsec', abs(e0).max(), flush=True)
 d = np.r_[[1e-4] * 3, [1e-7] * 3]; Jc = np.stack([(offs(s0 + d[k] * np.eye(6)[k]) - e0) / d[k] for k in range(6)], 2)       # n,2,6
 U, S, Vt = np.linalg.svd(Jc.reshape(2 * n, 6), full_matrices=False); T = Vt.T / S * np.sqrt(2 * n)      # state change per unit y; 1 unit = 1" rms

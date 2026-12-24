@@ -51,6 +51,7 @@ def fetch(x,ra,dec):
     if p is None: return None
     psf=fits.open(io.BytesIO(p.content))[0].data.astype(float)
     np.savez_compressed(f,d=h.data.astype('f4'),psf=psf,h=h.header.tostring()); return h.data.astype('f4'),psf,h.header
+CLIP=5.
 CF={'zg':0.5,'zr':0.,'zi':-0.2}
 def filt(d,psf,h,x,ra,dec,inj=None):
     """psi, phi on a 1 arcsec grid of offsets (east, north) from (ra, dec). Flux unit: r-band ZP 25."""
@@ -62,7 +63,7 @@ def filt(d,psf,h,x,ra,dec,inj=None):
     if not np.isfinite(sd) or sd<=0 or bad.mean()>.5: return None
     bad|=abs(d-med)>30*sd; d=np.where(bad,0,d-med)/s; var=(sd/s)**2; wt=(~bad)/var
     k=psf[::-1,::-1]; psi=fftconvolve(d*wt,k,'same'); phi=np.clip(fftconvolve(wt,k*k,'same'),0,None)
-    s1=psi/np.sqrt(np.maximum(phi,1e-30)); hot=binary_dilation(abs(s1)>5,iterations=3)|(phi<.5*np.median(phi))     # single-image outliers: star residue, cosmic rays, edges
+    s1=psi/np.sqrt(np.maximum(phi,1e-30)); hot=binary_dilation(abs(s1)>CLIP,iterations=3)|(phi<.5*np.median(phi))     # single-image outliers: star residue, cosmic rays, edges
     psi[hot]=0; phi[hot]=0
     g=np.arange(-HALF,HALF+1.); E,N=np.meshgrid(g,g)
     X,Y=w.all_world2pix(ra+E/3600/np.cos(np.radians(dec)),dec+N/3600,0)
@@ -80,6 +81,7 @@ def run(orb,rows,inj=None,tag='nom',verbose=True):
         except Exception as e: return f'{type(e).__name__}: {e}'[:80]
     with ThreadPoolExecutor(6) as ex: out=list(ex.map(one,range(len(rows))))
     ok=[i for i,o in enumerate(out) if not isinstance(o,str) and 18.5<o[2]<22.5]
+    if verbose: print('depths of the rest:',sorted(round(float(o[2]),1) for o in out if not isinstance(o,str) and not 18.5<o[2]<22.5)[:60])
     if verbose:
         print(len(rows),'listed',len(ok),'used; failures:',{o for o in out if isinstance(o,str)},'too shallow or odd:',sum(1 for o in out if not isinstance(o,str))-len(ok),flush=True)
     return ok,[out[i] for i in ok],jd,ra,dec,dist

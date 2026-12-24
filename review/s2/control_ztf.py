@@ -12,6 +12,7 @@ class J:
     def ground(self,jd_utc,site=SITE):
         jd_utc=np.atleast_1d(jd_utc); t=eph.utc2tdb(jd_utc); ob=S.earth(t)[:,:3]+eph.site_offset(jd_utc,*site); return eph.observe(lambda x: jpl(np.atleast_1d(x)),t,ob)
 jo=J(); rows=image_list(jo,jd0,jd1); print(len(rows),'images listed',flush=True)
+ztf.CLIP=15.
 ok,P,jd,ra,dec,dist=run(jo,rows); t=jd[ok]
 def mom(m,cx,cy,r=22):
     y,x=np.mgrid[-r:r+1,-r:r+1]; q=m[cy-r:cy+r+1,cx-r:cx+r+1].copy(); k=np.unravel_index(q.argmax(),q.shape); pk=q[k]; L,_=label(q>0.5*pk); q=np.where(L==L[k],q,0); s=q.sum(); mx=(q*x).sum()/s; my=(q*y).sum()/s

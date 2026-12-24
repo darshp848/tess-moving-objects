@@ -67,6 +67,7 @@ def list_known(des):
         return i, []
     with ThreadPoolExecutor(4) as ex:
         for i, L in ex.map(one, range(len(D))):
+            if i % 50 == 0: print(time.strftime('%H:%M:%S'), 'listing', i, len(D), len(out), flush=True)
             for l in L:
                 if abs(float(l[5]) - D[i]) <= 2.01: out[l[8]] = dict(projcell=int(l[0]), subcell=int(l[1]), filt=l[4], mjd=float(l[5]), type=l[6], file=l[7])
     out = sorted(out.values(), key=lambda x: x['mjd']); json.dump(out, open(fn, 'w')); return out

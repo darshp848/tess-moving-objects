@@ -1,0 +1,10 @@
+93 images listed
+depths of the rest: [17.4, 18.1, 23.2, 23.2, 23.2, 23.4, 23.4, 23.5, 23.5, 23.6, 23.6, 23.6, 23.7, 23.8, 23.9, 23.9, 23.9, 23.9, 23.9, 24.0, 24.0, 24.0, 24.0, 24.0, 24.0, 24.0, 24.1, 24.1, 24.1, 24.1, 24.1, 24.1, 24.1, 24.1, 24.1, 24.2, 24.2, 24.2, 24.2, 24.3, 24.3, 24.3, 24.3, 24.4, 24.4, 24.4, 24.6, 24.7]
+93 listed 28 used; failures: {'no cutout'} too shallow or odd: 48
+2018 RR2 at JPL places: max S/N within 25" = 7.7 at +0" E +0" N (dist 0.0", PA 0); r mag 20.47; S/N at prediction 7.7; controls: max 8.4, median 3.6, n 48
+   shape: axes 0.8 x 0.8 arcsec, long axis PA 34, half-max area 9 sq arcsec
+my TESS-chain path minus JPL at the image times: E -1.4 to 7.1 (mean 1.6), N -1.6 to 3.0 (mean 0.7)
+2018 RR2 on my TESS-chain path: max S/N within 25" = 6.0 at -5" E -3" N (dist 5.8", PA 239); r mag 20.74; S/N at prediction 1.4; controls: max 8.4, median 3.5, n 48
+   shape: axes 0.8 x 0.7 arcsec, long axis PA 42, half-max area 8 sq arcsec
+  my path, before mid-sector (17): max S/N within 25" = 6.0 at -5" E -3" N (dist 5.8", PA 239); r mag 20.74; S/N at prediction 1.4; controls: max 5.0, median 3.5, n 48
+  my path, after mid-sector (11): max S/N within 25" = 0.0 at +0" E -25" N (dist 25.0", PA 180); r mag 99.00; S/N at prediction 0.0; controls: max 8.7, median 0.0, n 48

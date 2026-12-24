@@ -13,7 +13,10 @@ import sys, json, numpy as np
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import asteroids as A
-OUT = Path('/home/user/work-r/reversed/cross'); OUT.mkdir(exist_ok=True); RAD = 1.5; SHIFTS = (0, 100, -100, 200, -200)
+import os
+# second pass (z >= 7.5 only): CROSS_RAD=3 CROSS_ALL=1 CROSS_ZMIN=7.5 CROSS_OUT=cross3 also counts the masked bright asteroids and a wider radius
+RAD = float(os.environ.get('CROSS_RAD', 1.5)); ALL = bool(os.environ.get('CROSS_ALL')); ZMIN = float(os.environ.get('CROSS_ZMIN', 6.5)); SHIFTS = (0, 100, -100, 200, -200)
+OUT = Path('/home/user/work-r/reversed') / os.environ.get('CROSS_OUT', 'cross'); OUT.mkdir(exist_ok=True)
 
 
 def time_inside(a, b, rad):
@@ -24,11 +27,13 @@ def time_inside(a, b, rad):
 
 
 def run(sec, cam, ccd, peaks):
-    name = f's{sec:04}_{cam}_{ccd}'; O = A.objects(sec, cam, ccd); t, X, Y = O['t'], O['X'], O['Y']; dt = t[1] - t[0]; ob = O['obj']
+    name = f's{sec:04}_{cam}_{ccd}'
+    if not any(p['field'] == name and p['mode'] == 'fast' and p['good'] and p['z'] >= ZMIN for p in peaks): return
+    O = A.objects(sec, cam, ccd); t, X, Y = O['t'], O['X'], O['Y']; dt = t[1] - t[0]; ob = O['obj']
     j = np.array([o['j'] for o in ob]); V = np.array([o['V'] for o in ob]); rate = np.array([o['rate'] for o in ob])
-    use = (V < 22.5) & ~((V < 19) & (rate > 20)); j, V, rate = j[use], V[use], rate[use]; Xs, Ys = X[:, j], Y[:, j]; fl = 10 ** (-.4 * (V - 20.5)); res = []
+    use = (V < 22.5) & (ALL | ~((V < 19) & (rate > 20))); j, V, rate = j[use], V[use], rate[use]; Xs, Ys = X[:, j], Y[:, j]; fl = 10 ** (-.4 * (V - 20.5)); res = []
     for p in peaks:
-        if p['field'] != name or p['mode'] != 'fast' or not p['good'] or p['z'] < 6.5: continue
+        if p['field'] != name or p['mode'] != 'fast' or not p['good'] or p['z'] < ZMIN: continue
         q = A.peak_path(p, t, t[0], t[-1]); r = dict(dir=p['dir'], x=p['x'], y=p['y'], z=p['z'], speed=float(np.hypot(p['vx'], p['vy'])), is_known=p['is_known'])
         for sh in SHIFTS:
             rx, ry = Xs - q[:, :1], Ys - q[:, 1:] - sh; d = np.hypot(rx, ry); c = np.where(np.nanmin(d, 0) < 25)[0]
