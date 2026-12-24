@@ -79,6 +79,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0009_1_1 | 54/53, 7/2, **4/0** | - | 38 | 7/3, 2/1, **2/0** | Orcus V 19.0 z 59.8; 2026 BS14 V 21.6 z 9.2; 2024 GF30 V 21.7 not found | 30 |
 | 0005_1_1 | 43/42, 1/7, **0/1** | - | 43 | 8/3, 6/0, **6/0** | 2010 VW11 V 21.1 z 29.5; 2003 UZ117 V 21.1 z 24.3; 2010 VK201 V 21.7 z 14.4; 2014 WF510 V 22.0 z 16.6 | 34 |
 | 0038_1_2 | 85/67, 11/8, **2/1** | 2021 NJ4 V 21.5 not found | 28 | 17/7, 3/0, **1/0** | - | 21 |
+| 0033_1_1 | not done | not done |
 
 Totals at z >= 7.5, known objects included: fast 62 forward, 7 reversed; slow 73 forward, 7 reversed.
 
@@ -148,5 +149,5 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0009_1_1 | fast | 932.3 | 1085.5 | 1556.05 | -16.98 | -1.22 | 4.7 | 7.5 | nothing | not run |
 | 0005_1_1 | slow | 697.3 | 1203.0 | 1450.99 | -4.80 | 0.19 | 31.0 | 8.8 | REPORTED GCT0028, REPORTED GCT0045 | not run |
 | 0005_1_1 | slow | 415.7 | 979.7 | 1450.99 | -4.05 | 0.01 | 36.1 | 8.1 | REPORTED GCT0264 | not run |
-| 0038_1_2 | fast | 480.0 | 436.8 | 2347.21 | -16.89 | -0.30 | 4.9 | 8.0 | not run | not run |
-| 0038_1_2 | slow | 901.6 | 1743.2 | 2347.24 | -3.42 | -0.27 | 40.5 | 10.0 | not run | not run |
+| 0038_1_2 | fast | 480.0 | 436.8 | 2347.21 | -16.89 | -0.30 | 4.9 | 8.0 | nothing | not run |
+| 0038_1_2 | slow | 901.6 | 1743.2 | 2347.24 | -3.42 | -0.27 | 40.5 | 10.0 | WEAK 2025 JJ12, WEAK 2026 GQ26, WEAK 2026 GP28 | not run |
