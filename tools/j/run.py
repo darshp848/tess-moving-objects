@@ -49,7 +49,7 @@ while n and now() < END and not Path('/home/user/stop').exists():
     if not q: print('queue empty', flush=True); break
     f = q[0]; n -= 1; name = 's%04d_%d_%d' % f; t0 = now(); C = R / 'CLAIMS-J.csv'
     if not C.exists(): C.write_text('sector,cam,ccd,part,claimed_utc\n')
-    pt = next(r['part'] for r in csv.DictReader(open(R / 'FIELDS.csv')) if (int(r['sector']), int(r['cam']), int(r['ccd'])) == f)
+    pt = next((r['part'] for r in csv.DictReader(open(R / 'FIELDS.csv')) if (int(r['sector']), int(r['cam']), int(r['ccd'])) == f), 'epoch2')      # not in FIELDS.csv: second-epoch run
     with C.open('a') as o: o.write('%d,%d,%d,%s,%s\n' % (*f, pt, t0.strftime('%Y-%m-%dT%H:%M:%SZ')))
     push(['CLAIMS-J.csv'], 'Claim S%d %d-%d (worker J)' % f); print(now().strftime('%H:%M'), 'START', name, flush=True)
     for k in range(2):
