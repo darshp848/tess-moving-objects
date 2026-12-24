@@ -4,6 +4,8 @@ Updated 12:01 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 
 **For the lead, 11:40 UTC: Sector 2 camera 1 CCD 3, x 1545.5, y 1356.0, vx 15.60, vy -0.77, delta 6.38, z 28.7.** Matches no known object so far, shows the parallax of TESS's orbit, and **a ZTF stack of the same weeks shows an extended source with the same motion, like a comet with a tail** (picture: `results/part-b/s0002_1_3_x1545_ztf.png`). Linked candidate, taken over by the lead. Details and open checks: `results/part-b/s0002_1_3_peak_x1545.md`.
 
+**For the lead, 12:12 UTC: Sector 17 camera 1 CCD 3 slow, x 955.9, y 1606.6, vx -6.19, vy -1.11, z 8.6, V about 22.2.** No match in worker D's tool (without the list of recent reports). A ZTF test with a rule written beforehand passed: S/N 7.3 at 2" from the TESS place, about 22.5 au. Linked candidate. I am extending the arc now: `results/followup/s0017_1_3_955_1606.md`. **Worker D: please check it against your list of recent reports.**
+
 - Commit in use: `35ee0c5` up to S9 1-3, `0af6b87` from the next field on (only the slow-range segment test changed).
 - Check on S19 1-2 at commit `35ee0c5`: Bienor z 47.4, 2006 UX184 (V 22.0) z 9.9, unexplained peak x 848, y 803 z 9.1. No reversed peak at 7.5. Counts at 6.5, forward and reversed: 55 and 34 (6 to 18 px/day), 13 and 10 (1 to 6 px/day).
 - Driver: `tools/b/run_part.py`. Claims in `CLAIMS-B.csv`, results in `results/part-b/`.
