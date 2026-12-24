@@ -27,4 +27,8 @@ The lists: season 1 has 393 images, 100 after the cuts (33 nights). **Season 2 h
 ## Result of window 3a, 15:58 UTC
 - **S/N 10.3 (86 images, 45 to 130 days before and after mid-sector), 0 of 2,000 shifted bundles as good (best 5.0, median 2.0): passes.** The orbits came from season 1 and the TESS lines only. r 22.4 and g 22.9 there.
 - A slip: the test was first run while 49 of the 89 images were still missing (S/N 5.4, 0 of 2,000; `results/A13_predict_3a_partial_look.json`). Nothing was changed because of that look; the code now refuses incomplete windows. The result above is the full window.
-- Orbit from seasons 1 and 3a: a 69.6 +- 0.7, e 0.543 +- 0.007, i 19.108, node 27.37, q 31.8 +- 0.15 au, r 37.58 au. Used next, frozen, for 3b (394 listed, 294 images), whose pixels were not opened before this line was pushed.
+- Orbit from seasons 1 and 3a: a 69.6 +- 0.7, e 0.543 +- 0.007, i 19.108, node 27.37, q 31.8 +- 0.15 au, r 37.58 au. Used next, frozen, for 3b (397 listed, 294 images). Their download started seconds before this line was pushed; no S/N was computed before it.
+
+## Result of window 3b, 16:02 UTC
+- **S/N 18.5 (254 images, 232 to 480 days after mid-sector), 0 of 2,000 shifted bundles as good (best 5.8, median 3.3): passes.** The orbits came from season 1, 3a and the TESS lines.
+- All three windows together: S/N 24.6, 437 images. a 68.94 +- 0.19, e 0.537 +- 0.002, i 19.108, node 27.36, q 31.94 +- 0.04, r 37.58 au (Jan 2020; heliocentric, formal errors). r 22.4, g 23.2, i 22.2 (season 3b, no colour terms).

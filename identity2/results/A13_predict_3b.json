@@ -1,0 +1,71 @@
+{
+ "name": "A13",
+ "window": "3b",
+ "prior": "frozen13",
+ "images": 254,
+ "dropped": {
+  "ValueError('image depth 24.3 not credibl": 1,
+  "noise 1.88": 1,
+  "noise 1.78": 1,
+  "noise 1.92": 2,
+  "noise 1.71": 1,
+  "mostly empty": 7,
+  "ValueError('image depth 23.6 not credibl": 2,
+  "ValueError('image depth 23.7 not credibl": 5,
+  "noise 1.87": 1,
+  "ValueError('image depth 23.8 not credibl": 1,
+  "ValueError('image depth 24.0 not credibl": 1,
+  "ValueError('image depth 23.9 not credibl": 1,
+  "ValueError('image depth 23.3 not credibl": 1,
+  "noise 1.99": 1,
+  "noise 2.22": 1,
+  "noise 2.86": 1,
+  "noise 1.66": 1,
+  "noise 1.77": 2,
+  "noise 1.84": 1,
+  "noise 1.67": 1,
+  "noise 2.04": 1,
+  "ValueError('image depth 23.1 not credibl": 1,
+  "noise 2.05": 1,
+  "noise 2.67": 1,
+  "noise 2.10": 1,
+  "noise 1.61": 1,
+  "noise 2.26": 1
+ },
+ "days": [
+  232,
+  480
+ ],
+ "bundle_width_arcsec": [
+  11.399999618530273,
+  7.0
+ ],
+ "sn": 18.49,
+ "best_orbit_only": 16.13,
+ "shifted_median": 3.3,
+ "shifted_max": 5.78,
+ "as_good": 0,
+ "of": 2000,
+ "passes": true,
+ "mags_of_best": {
+  "zg": [
+   107,
+   8.3,
+   23.21
+  ],
+  "zr": [
+   134,
+   16.2,
+   22.41
+  ],
+  "zi": [
+   13,
+   4.0,
+   22.12
+  ],
+  "expected_sn": {
+   "22.0": 29.1,
+   "22.5": 18.3
+  }
+ }
+}
