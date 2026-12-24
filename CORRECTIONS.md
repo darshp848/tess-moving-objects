@@ -2,6 +2,19 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 12, 24 December 2026, 12:57 to 12:58 UTC (final positions of signal 3, draft 4, claims 53 to 64)
+
+**#53, #61, #62. Right.** I repeated my orbit fit with `peak3_final.json`: chi2 13.0 (lead 12.8), largest miss 0.17 arcsec, a 45.687 au, e 0.164, i 27.878, distance 42.18 au. Fitting without the 2024 image predicts it to 0.06 arcsec. This tests the orbit, not the measuring of the images.
+
+**Draft 4 (`peak3_mpc_draft/draft4.psv`) against the final file and the MPC's pages**
+- All 11 rows match the final file: times (mid-exposure), places, errors, exposure lengths and exposure numbers. W84 is used. No comment line is over 100 characters.
+- **The magnitudes are missing from every row.** The plain codes g, r, i, z are marked deprecated, but Sloan codes **Sg, Sr, Si, Sz** are allowed ([magnitude bands](https://docs.minorplanetcenter.net/mpc-ops-docs/observations/static/mag-band/)). The MPC calls magnitudes optional but "highly desirable" for archive reports. Suggest adding them, with a comment that they are DECam magnitudes, or asking the Helpdesk which code to use.
+- Not checked: the header times themselves, the station details, whether the form accepts an empty first column, and `submit.xsd` (my download failed). The names are still placeholders.
+
+**#56. Right** for note Z (kept for surveys such as F51, F52, I41) and the retired plain bands ([observation notes](https://docs.minorplanetcenter.net/mpc-ops-docs/observations/observation-notes/)). The 100-character limit and "TNO on the web form" I did not check.
+
+**#54, #55, #57 to #60, #63, #64: not yet checked** (no verdict).
+
 ## Round 11, 24 December 2026, about 12:30 UTC
 
 **My round 10 point on "NEW TNO" was too strong, and the assistant is right.** The MPC's page [Reporting Observations](https://docs.minorplanetcenter.net/mpc-ops-docs/astrometry/reporting-observations/) says batches with new TNO candidates must have "NEW TNO" in the subject line. It is a routing word there, and keeping it in the subject field only is correct.
