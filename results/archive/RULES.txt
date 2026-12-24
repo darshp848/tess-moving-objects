@@ -104,3 +104,19 @@ STAGE 4, written 13:16:30 UTC, before any pixel of these files was opened: three
 2009-10-18 03:57 645 RA 327.62382 Dec +24.28336  1 sigma 11.71 x 0.21" PA 85  motion -1.63 E -4.57 N "/h
 2009-11-10 01:18 645 RA 327.57248 Dec +23.59908  1 sigma 11.50 x 0.21" PA 84  motion +0.88 E -4.28 N "/h
 2006-05-27 08:45 645 RA 316.89645 Dec +23.38878  1 sigma 17.63 x 0.25" PA 81  motion -0.67 E +3.92 N "/h
+
+  2024-11-09 result (13:19:38 UTC): one source passes, RA 28.79284 Dec +16.60838, E -0.7" N +0.2" from the place (chi2 0.5), S/N 17.4, i 22.04 +- 0.11, nothing above 2.0 on 11 images of other nights, shifted places 0 of 50.
+  2024-09-08: no decision. The image was taken through thick cloud: its stars are 4.9 mag too faint (that is what MAGZERO 25.37 means), 5 sigma depth 18.4.
+  Refit s17_orbit4.json. Places for the next steps (CFHT u 2016 to 2018, Pan-STARRS 2010 to 2014, SDSS 2006 and 2009), before those pixels or lists:
+2020-10-23 08:12 T09 RA 15.71775 Dec +20.59103  1 sigma 0.18 x 0.03" PA 106  motion -4.49 E -3.06 N "/h
+2018-07-19 14:24 568 RA 10.34653 Dec +23.08821  1 sigma 0.08 x 0.04" PA 84  motion -0.21 E +1.01 N "/h
+2018-01-15 05:00 568 RA 3.69546 Dec +21.16313  1 sigma 0.17 x 0.07" PA 69  motion +3.50 E -1.44 N "/h
+2016-11-01 08:00 568 RA 359.58474 Dec +23.22163  1 sigma 0.38 x 0.07" PA 95  motion -3.27 E -3.89 N "/h
+2014-08-13 08:00 W84 RA 353.27329 Dec +25.56797  1 sigma 0.95 x 0.07" PA 98  motion -3.74 E -0.48 N "/h
+2013-09-24 07:00 F51 RA 347.29494 Dec +25.32277  1 sigma 1.36 x 0.08" PA 94  motion -4.58 E -3.30 N "/h
+2012-12-01 05:00 F51 RA 341.70770 Dec +23.58750  1 sigma 1.73 x 0.13" PA 88  motion +1.56 E -3.66 N "/h
+2011-09-19 07:00 F51 RA 337.97237 Dec +25.58474  1 sigma 2.27 x 0.10" PA 90  motion -4.50 E -3.39 N "/h
+2010-08-15 12:00 F51 RA 334.31597 Dec +26.00373  1 sigma 2.76 x 0.10" PA 89  motion -4.82 E -1.26 N "/h
+2009-10-18 03:57 645 RA 327.61905 Dec +24.28295  1 sigma 3.36 x 0.13" PA 84  motion -1.63 E -4.57 N "/h
+2009-11-10 01:18 645 RA 327.56781 Dec +23.59862  1 sigma 3.31 x 0.15" PA 84  motion +0.88 E -4.28 N "/h
+2006-05-27 08:45 645 RA 316.88936 Dec +23.38771  1 sigma 5.02 x 0.14" PA 81  motion -0.67 E +3.92 N "/h
