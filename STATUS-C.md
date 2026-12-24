@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 11:45 UTC. **Part C is running**, code commit 35ee0c5, order of `FIELDS.csv`.
+Updated 11:45 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -15,6 +15,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
+
+Fields S22 1-3, S3 1-3, S9 1-4 and S4 1-4 ran with 35ee0c5, later ones with 0af6b87. The new slow-range segment test was applied to the saved peaks of those four (`results/part-c/slow_recut_0af6b87.json`). At z >= 7.5 nothing changes in S3 1-3, S9 1-4 and S4 1-4. In S22 1-3 three forward and nine reversed peaks pass only now, making 4 forward and 10 reversed. All twelve lie at x 1605 to 1653, a strip of columns, so they are an artefact. The table below keeps the counts as first run.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injections.

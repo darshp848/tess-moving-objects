@@ -33,7 +33,7 @@ with open(R/'results/part-c/peaks_7p5.csv','w') as f:
 now=dt.datetime.now(dt.timezone.utc).strftime('%H:%M')
 t=f"""# STATUS, survey worker C (24 Dec 2026)
 
-Updated {now} UTC. **Part C is running**, code commit 35ee0c5, order of `FIELDS.csv`.
+Updated {now} UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -43,10 +43,12 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
-"""+'\n'.join(f"| S{p[0]} {p[1]}-{p[2]} | {p[3]} | {p[5]}, {p[6]} | {p[8]}, {p[9]} at {p[7]} | {p[10]}, {p[11]} | {p[12]} | {p[13]} | {p[14]} | {p[16]} |" for p in pk if p[4]=='fwd' and 'MATCH' not in p[15])+f"""
+"""+'\n'.join(f"| S{p[0]} {p[1]}-{p[2]} | {p[3]} | {p[5]}, {p[6]} | {p[8]}, {p[9]} at {p[7]} | {p[10]}, {p[11]} | {p[12]} | {p[13]} | {p[14]} | {p[16]} |" for p in pk if p[4]=='fwd' and 'MATCH' not in p[15] and 'ARTEFACT' not in p[16])+f"""
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
+
+Fields S22 1-3, S3 1-3, S9 1-4 and S4 1-4 ran with 35ee0c5, later ones with 0af6b87. The new slow-range segment test was applied to the saved peaks of those four (`results/part-c/slow_recut_0af6b87.json`). At z >= 7.5 nothing changes in S3 1-3, S9 1-4 and S4 1-4. In S22 1-3 three forward and nine reversed peaks pass only now, making 4 forward and 10 reversed. All twelve lie at x 1605 to 1653, a strip of columns, so they are an artefact. The table below keeps the counts as first run.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injections.
