@@ -19,7 +19,7 @@ def one(i):
         X, Y = WCS(h.header).world_to_pixel_values(ra[i] + E / 3600 / math.cos(math.radians(dec[i])), dec[i] + N / 3600); v = map_coordinates(np.nan_to_num(d, nan=1e9), [Y, X], order=1, cval=1e9) / 1.012 ** 2
         v[abs(v) > 1e6] = np.nan; sd = 1.4826 * np.nanmedian(abs(v)); return (v, sd) if np.isfinite(v).mean() > .5 and sd > 0 else None
     except Exception as e: return None
-with cf.ThreadPoolExecutor(6) as ex: Z = [z for z in ex.map(one, range(len(R))) if z]
+with cf.ThreadPoolExecutor(4) as ex: Z = [z for z in ex.map(one, range(len(R))) if z]
 V = np.array([z[0] for z in Z]); s = np.array([z[1] for z in Z]); k = s < 3 * np.median(s); V, s = V[k], s[k]
 W = 1 / s ** 2; V[abs(V) > 5 * s[:, None, None]] = np.nan; w = np.where(np.isfinite(V), W[:, None, None], 0); S = np.nansum(np.nan_to_num(V) * w, 0) / w.sum(0)
 if len(a) > 12: np.save(a[12], S)

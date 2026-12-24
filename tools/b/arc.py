@@ -60,7 +60,7 @@ class Images:
             psi, phi = v; s1 = psi / np.sqrt(np.maximum(phi, 1e-12)); g = phi > 0
             if g.mean() < .2: return None
             nn = max(1.4826 * np.median(abs(s1[g])), 1); b = abs(s1 / nn) > 6; psi[b] = 0; phi[b] = 0; return psi / nn ** 2, phi / nn ** 2, h
-        with cf.ThreadPoolExecutor(6) as ex: z = list(ex.map(one, range(len(rows))))
+        with cf.ThreadPoolExecutor(4) as ex: z = list(ex.map(one, range(len(rows))))
         k = [i for i in range(len(rows)) if z[i]]; H = max((z[i][2] for i in k), default=1); s.H = H; s.psi, s.phi = (np.stack([np.pad(z[i][j], H - z[i][2]) for i in k]) if k else np.zeros((0, 3, 3), 'f4') for j in (0, 1))
         s.t, s.ob, s.m, s.e, s.q = t[k], ob[k], m[k], e[k], q[k]; s.rows = [rows[i] for i in k]; s.spread = float(np.median(sp)); s.lost = len(rows) - len(k)
     def xy(s, P, p):

@@ -195,7 +195,7 @@ def ztf_irsa(el, start, stop, step=3.):
             except Exception: time.sleep(2 * k + 1)
         miss.append(float(t[i])); return []
     out = {}
-    with cf.ThreadPoolExecutor(6) as ex:
+    with cf.ThreadPoolExecutor(4) as ex:
         for l in ex.map(one, range(len(t))):
             for q in l:
                 if int(q['infobits']) >= 33554432: continue            # unusable by ZTF's own flag

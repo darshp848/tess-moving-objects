@@ -105,7 +105,7 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
     def one(i):
         try: return load(rows[i], R[i], D[i], half, (inject, inj[:, :, i]) if inject else None)
         except Exception as e: return f'{type(e).__name__}: {e}'[:90]
-    with cf.ThreadPoolExecutor(6) as ex: z = list(ex.map(one, range(len(rows))))
+    with cf.ThreadPoolExecutor(4) as ex: z = list(ex.map(one, range(len(rows))))
     ok = [i for i, q in enumerate(z) if not isinstance(q, str)]
     if verbose and len(ok) < len(rows): print('  skipped', len(rows) - len(ok), next(q for q in z if isinstance(q, str)))
     if len(ok) < 3: return dict(n=len(ok), note='fewer than 3 usable images')

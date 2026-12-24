@@ -2,7 +2,7 @@
 """Run the fields of one part in order, one at a time (worker B). Survives restarts: finished fields are skipped.
 usage: run_part.py CODE_DIR PYTHON LETTER PARTNER [CSV]    CODE_DIR = worktree at the commit named in READY.md
 Claims a field and pushes the claim before the run. Skips fields the partner has claimed. No new field after 18:15 UTC."""
-import csv, datetime as dt, json, os, shutil, subprocess, sys, time
+import csv, datetime as dt, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]; CODE, PY, ME, PARTNER = Path(sys.argv[1]), sys.argv[2], sys.argv[3].upper(), sys.argv[4].upper()
 TAIL = '\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01T1ZLNCmooV41UPb32NcZwP'
@@ -19,7 +19,9 @@ def push(paths, msg):
     print('PUSH FAILED', msg, flush=True); return False
 
 
-def claimed(txt): return {tuple(int(r[k]) for k in ('sector', 'cam', 'ccd')) for r in csv.DictReader(txt.splitlines())}
+def claimed(txt):
+    try: return {tuple(int(r[k]) for k in ('sector', 'cam', 'ccd')) for r in csv.DictReader(txt.splitlines())}
+    except (KeyError, ValueError, TypeError): return set()          # a claims file of another kind
 
 
 QUEUE = Path(os.environ.get('QUEUE', CODE / 'queue')); QUEUE.mkdir(exist_ok=True)
@@ -45,8 +47,12 @@ for r in rows:
     if (OUT / f'{name}.json').exists(): continue
     if now().time() >= STOP: print('18:15 reached, no new field', flush=True); break
     if (REPO / 'PAUSE-B').exists(): print('paused', flush=True); break
-    git('fetch', '-q', 'origin'); q = git('show', f'origin/survey-{PARTNER.lower()}:CLAIMS-{PARTNER}.csv')
-    if q.returncode == 0 and k in claimed(q.stdout): print(name, 'claimed by', PARTNER, flush=True); continue
+    git('fetch', '-q', 'origin'); who = None              # claims and results of every other session
+    for br in git('branch', '-r', '--format=%(refname:short)').stdout.split():
+        if br.startswith('origin/survey-') and not br.endswith(f'survey-{ME.lower()}') or br in ('origin/linker', 'origin/lead'):
+            L = git('ls-tree', '-r', '--name-only', br).stdout.split()
+            if any(f.startswith('CLAIMS-') and k in claimed(git('show', f'{br}:{f}').stdout) for f in L if f.startswith('CLAIMS-') and f != f'CLAIMS-{ME}.csv' and '/' not in f) or any(re.search(rf'results/part-[a-z]/{name}\.json$', f) for f in L): who = br; break
+    if who: print(name, 'taken by', who, flush=True); continue
     if k not in claimed(CL.read_text()):
         with open(CL, 'a') as f: f.write(f'{k[0]},{k[1]},{k[2]},{now():%Y-%m-%dT%H:%M}\n')
         push([CL], f'Worker {ME}: claim {name}')
