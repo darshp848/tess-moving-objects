@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 12:03 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 12:05 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -19,9 +19,9 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0013_1_3 | 38/28, 8/5, **4/1** | Amycus V 20.9 z 8.6; 2022 OU15 V 21.9 z 9.6; 2025 NP607 V 21.9 not found | 24 | 14/4, 6/0, **3/0** | 2025 NU191 V 21.8 not found | 16 |
 | 0007_1_4 | 21/15, 4/2, **4/0** | 2013 WV107 V 20.3 z 35.2; 2014 WW508 V 22.3 z 7.1 | 33 | 8/3, 4/1, **4/1** | 2021 CK46 V 22.1 z 7.8 | 25 |
 | 0011_1_3 | 37/27, 7/5, **4/1** | 2010 EU65 V 21.4 z 13.1; 2014 CN23 V 21.7 z 9.6 | 28 | 3/5, 3/0, **2/0** | Goibniu V 19.9 z 43.9; 2004 EW95 V 20.9 z 22.1; 2025 MY349 V 21.8 not found; 2014 GF54 V 22.1 z 7.4 | 21 |
-| 0020_1_4 | not done | not done |
+| 0020_1_4 | 43/21, 10/2, **6/0** | 2005 UN524 V 21.5 z 19.5; 2010 XS58 V 21.8 z 9.0 | 31 | not done |
 
-Totals at z >= 7.5, known objects included: fast 14 forward, 2 reversed; slow 10 forward, 1 reversed.
+Totals at z >= 7.5, known objects included: fast 20 forward, 2 reversed; slow 10 forward, 1 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D here runs without the list of recently reported objects (`supp.json`), so that check is still open. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -42,3 +42,7 @@ One sector each: these are peaks, nothing more. Tool D here runs without the lis
 | 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | WEAK 2015 VY227, WEAK 2017 BO239, WEAK 2026 AY33 | not run |
 | 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | not run |
 | 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | not run |
+| 0020_1_4 | fast | 2037.6 | 731.5 | 1855.67 | -16.28 | 3.04 | 12.2 | 12.6 | not run | not run |
+| 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | not run | not run |
+| 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | not run | not run |
+| 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | not run | not run |
