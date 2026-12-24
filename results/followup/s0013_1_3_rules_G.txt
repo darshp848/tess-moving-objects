@@ -12,3 +12,14 @@ What I add, fixed now:
      After each pass the orbit may be refitted with that image, and this is said.
  (c) Control for (b): one known object of similar brightness in the same field (k4 2022 OU15 or k1 2025 NP607), same code, from its TESS track and 2019 detections only; its other-year places are compared with JPL.
  (d) Fail: two or more images deep enough (E's limits) in the 95% region with no source: the object is not there at the brightness TESS gives. Dropped, with the depth stated.
+
+Thu Dec 24 12:56:34 UTC 2026 p1, session G's own test. State of knowledge: worker E reports p1 sources in DECam on 2019-06-03, 06-06, 08-08, 10-05, 2018-07-13 and 2022-10-09
+(survey-e, s0013_s0011_rules_e.txt). I measured 2019-06-06 g (S/N 19.1), 2019-10-05 i (S/N 12.1) and 2022-10-09 z (S/N 6.0) myself (code_G/p1_measure.py) and took 2019-08-08 from NSC DR2.
+My own n-body fit (code_G/p1_orbit.py, session F's nb.py) of the three 2019 positions + TESS puts the 2022 source 24 arcsec along a 56 x 2 arcsec error line (0.4 sigma along, 0.1 arcsec across).
+I looked at the two 2018-07-13 images once at a place guessed from E's text (290.02243 -38.82770): nothing there (S/N 2). I do not know where E's 2018 source is.
+PREDICTION, fixed now, before I look again: orbit from my four positions (2019-06-06, 08-08, 10-05, 2022-10-09) + TESS, CTIO topocentric, exposure middle taken as name time + 45 s:
+  c4d_180713_035806 g  RA 290.01092 Dec -38.82949
+  c4d_180713_041303 r  RA 290.01061 Dec -38.82953
+  1 sigma 4.2 x 0.1 arcsec, long axis PA 89 deg; I add 0.3 arcsec in quadrature for the astrometry. Motion between the two exposures: 0.9 arcsec west.
+Pass (my rule b): S/N >= 5 inside the 95% ellipse in each image, the r place 0.9 arcsec west of the g place within 0.5 arcsec, S/N < 3.5 at that place on other nights (E reports 3.9 to 4.0 there from a faint fixed source: if I find the same I say so and it counts as "passed with a nearby fixed source"), star-like.
+Then: list every other DECam exposure 2013 to 2024 on this orbit, write places here, test them.
