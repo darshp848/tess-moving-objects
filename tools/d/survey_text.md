@@ -4,8 +4,8 @@
 
 ## Result in short
 - @@NF survey fields and two second-epoch fields (S46 1-4; S46 3-2, slow range only, for the linking desk: no match for its pair).
-- **Two objects without a match in the lists checked are seen on the ground:** S6 1-4 (Centaur-type, 13.9 au; another survey has measured it too, tracklet C1M76NP) and S7 1-3 (trans-Neptunian, 38.8 au). Both passed an independent AI review with corrections.
-- **Two linked candidates:** S11 1-2 fast (Centaur-type, 6.5 au): one sector and one DECam night, with no second night and no review. S32 1-2 fast with S5 1-2 (a 17.6, e 0.34, i 46.7, 19.9 au): @@S32
+- **Three objects without a match in the lists checked are seen on the ground:** S32 1-2 (Centaur-type, 19.9 au, i 46.7; @@S32), S6 1-4 (Centaur-type, 13.9 au; another survey has measured it too, tracklet C1M76NP) and S7 1-3 (trans-Neptunian, 38.8 au). The last two passed an independent AI review with corrections.
+- **One linked candidate:** S11 1-2 fast (Centaur-type if real, 6.5 au): one sector and one DECam night, no second night, no review.
 - **Five peaks turned out to be objects reported by others that the MPC file of 23 December lacks or misplaces:** DP2-U001 (which also fits MIT Candidate-6), GCT0130, NSC0474 = GCT0229, 2026 GW20, and very probably TESS TNO-1.
 - Two clean peaks failed in second sectors that held 95 to 100% of their orbits (S38 1-3, S11 1-2 slow). A clean picture in one sector is not enough.
 

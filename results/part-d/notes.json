@@ -40,7 +40,7 @@
  "s0038_1_2_slow_fwd_902_1743": "NSC0474 = GCT0229 (reported by Giorgi and Cerati, no designation): 0.8 px, same speed, direction and brightness",
  "s0038_1_2_fast_fwd_1194_1848": "comet C/2017 F2 (NEAR), about 2 mag brighter than its catalog value",
  "s0038_1_2_fast_fwd_480_437": "unexplained, z below 8",
- "s0032_1_2_fast_fwd_815_1533": "linked candidate with a z 6.8 peak in S5 1-2, r 19.9 au: results/followup/s32_1_2_815_1533.md",
+ "s0032_1_2_fast_fwd_815_1533": "seen on the ground: S5 1-2, ZTF, three DECam nights on one orbit, r 19.9 au: results/followup/s32_1_2_815_1533.md",
  "s0032_1_2_fast_fwd_730_124": "two bins with S/N over 10 at BTJD 2181 carry it, probably a crossing asteroid; streaks in parts 5 and 6",
  "s0032_1_2_slow_fwd_365_1019": "slow edge of the range, shape 0.75; not followed",
  "s0032_1_2_slow_fwd_1312_783": "residue, asteroid Seppina (V 13.6) crosses",
