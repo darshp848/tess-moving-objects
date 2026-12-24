@@ -31,3 +31,5 @@ clean slow row 1920 96s
 39s search slow tiles 56/64 top {1: 0, -1: 6.1}
 42s search slow tiles 60/64 top {1: 6.1, -1: 6.0}
 44s search slow tiles 64/64 top {1: 6.6, -1: 5.7}
+fwd all >=6 54 pass cuts {6: np.int64(34), 6.25: np.int64(14), 6.5: np.int64(7), 7: np.int64(5), 7.5: np.int64(5)}
+rev all >=6 55 pass cuts {6: np.int64(32), 6.25: np.int64(12), 6.5: np.int64(3), 7: np.int64(0), 7.5: np.int64(0)}

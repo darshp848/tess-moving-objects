@@ -15,3 +15,8 @@ Joint S/N = sum(a_i z_i) / sqrt(sum a_i^2), a_i = S/N of a source of fixed brigh
 - Gain = difference of the magnitudes at 50% found, from a fit of a logistic curve with a free upper level to each; error from 1,000 resamplings of the objects. Under 0.15 mag: the pilot stops there, the real peaks are not opened as a search, and only the known answers are run.
 
 **Known answers.** Peak 4 (S19 (71.9, 1900.3)) and 2010 WD81, the known distant objects seen in all three chips. Both must come back.
+
+## Entry 1b, before any image of Sector 59 or 73 has been cleaned here
+In the first sector alone, planted objects of V 21.5 to 21.75 are found at z >= 6 in only 36% of cases, and none beyond V 22.25. The 50% points of all rules lie at the bright edge of the planned range or beyond it. So 400 more objects of V 20.25 to 21.5 are planted in the same images, 800 in all, with fresh orbits. Nothing else changes.
+The first sector counts in the joint S/N with at most 7 (its real value stays in the test of equal brightness). Without this a strong first-sector peak would pass the joint line with noise in the later sectors.
+Shifts: sideways to anywhere on the chip but at least 128 px, up to 160 px along the track, separately in each later sector.

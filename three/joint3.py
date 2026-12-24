@@ -12,6 +12,7 @@ from scipy.interpolate import CubicSpline
 from search import geom, known, orbit, stack
 from three.plant import Chip, FIELDS, name
 CELL = 16; NN = 27; MU = .15; TV = .13; TP = 3.; CF = 0.2
+CAP = 7.       # the first sector counts at most this much in the joint S/N, so that a strong peak does not pass on its own
 
 
 class Sector:
@@ -22,13 +23,13 @@ class Sector:
         q = s.F.d / f'listmeta_slow{tag}.json'
         if q.exists():
             for o in json.load(open(q)): i = o['y0'] // 256, o['x0'] // 256; s.m[i], s.sd[i], s.dmin[i] = o['m'], o['sd'], o['dmin']
-            s.E = np.load(s.F.d / f'list_slow{tag}.npy'); s.I = np.load(s.F.d / f'listidx_slow{tag}.npy')
+            s.cols = [np.asarray(np.load(s.F.d / f'list_slow{tag}_{c}.npy', mmap_mode='r')) for c in ('x', 'y', 'vx', 'vy', 'z', 'a')]; s.I = np.load(s.F.d / f'listidx_slow{tag}.npy')
         else:
             for k, o in json.load(open(s.F.d / f'peaks_slow{tag}_fwd.json')).items(): x0, y0 = map(int, k.split('_')); i = y0 // 256, x0 // 256; s.m[i], s.sd[i], s.dmin[i] = o['mean'], o['sd'], o['dmin']
 
     def z(s, N, seg=False):
         """N (n, NN, 2) node paths -> S/N and S/N of a 1 e/s source."""
-        X, Y = (N[..., 0] @ s.W.T), (N[..., 1] @ s.W.T); a, b, _ = stack.score(s.F, X, Y); p = N.transpose(0, 2, 1) @ s.mid; v = np.hypot(*(N.transpose(0, 2, 1) @ s.vfit).T); p = np.nan_to_num(p, nan=-1)
+        N = np.where(np.isfinite(N).all((1, 2))[:, None, None], N, -99.); X, Y = (N[..., 0] @ s.W.T), (N[..., 1] @ s.W.T); a, b, _ = stack.score(s.F, X, Y); p = N.transpose(0, 2, 1) @ s.mid; v = np.hypot(*(N.transpose(0, 2, 1) @ s.vfit).T); p = np.nan_to_num(p, nan=-1)
         i, j = [np.clip(p[:, k] // 256, 0, 7).astype(int) for k in (1, 0)]; f = np.clip((v - s.sp[0]) / (s.sp[1] - s.sp[0]), 0, 3.999); k = f.astype(int); f = f - k; u = s.sd[i, j, k] * (1 - f) + s.sd[i, j, k + 1] * f
         w = b.sum(1); g = s.norm[np.clip(p[:, 1] // 128, 0, 15).astype(int), np.clip(p[:, 0] // 128, 0, 15).astype(int)]; ok = (w > s.dmin[i, j]) & (p > 0).all(1) & (p < 2047).all(1)
         z = np.where(ok, (a.sum(1) / np.sqrt(np.maximum(w, 1e-3)) - s.m[i, j]) / u, 0.); A = np.where(ok, np.sqrt(w * g) / u, 0.)
@@ -37,13 +38,17 @@ class Sector:
 
 def table(S, h, nd=100, nv=11):
     """S: the three sectors. h: first-sector peak."""
-    A = S[0]; M = orbit.Model(A.F, h['x'], h['y'], register=False); Q = orbit.hit_path(A.F, h); lo, hi = A.F.cfg['delta']; ld = -np.log(np.linspace(1 / (hi * 1.2), 1 / (lo * .85), nd)); d = np.exp(ld)
-    p0, miss = M.match(Q, ld, np.zeros(nd)); X, V = M.state(p0); u = X - M.R0; u /= np.linalg.norm(u, axis=1)[:, None]; r = np.linalg.norm(X, axis=1); vv = 2 * geom.GM / r; vrad = (V * u).sum(1); vt2 = (V * V).sum(1) - vrad**2
-    ok = vt2 < .97 * vv; f = np.linspace(-.97, .97, nv); vmax = np.sqrt(np.maximum(vv * .97 - vt2, 1e-12)); L = np.repeat(ld, nv); G = ((f[None] * vmax[:, None] - vrad[:, None]) / d[:, None]).ravel(); p, _ = M.match(Q, L, G)
+    A = S[0]; M = orbit.Model(A.F, h['x'], h['y'], register=False); Q = orbit.hit_path(A.F, h); lo, hi = A.F.cfg['delta']; tile = geom.Tile(A.F.w, h['x'], h['y'], A.F.t, A.F.obs, A.F.tref)
+    def at(ld):      # best motion for each distance; escape speed squared; is it a bound forward orbit (10% room for the error of the motion)?
+        p0, _ = M.match(Q, ld, np.zeros(len(ld))); X, V = M.state(p0); u = X - M.R0; u /= np.linalg.norm(u, axis=1)[:, None]; vv = 2 * geom.GM / np.linalg.norm(X, axis=1); vrad = (V * u).sum(1); return vv, vrad, (V * V).sum(1) - vrad**2, V @ tile.east
+    g = -np.log(np.linspace(1 / (hi * 1.2), 1 / (lo * .85), 400)); vv, vrad, vt2, ve = at(g); k = np.where((vt2 < 1.1 * vv) & (ve > -.1 * np.sqrt(vv)))[0]
+    if not len(k): return None
+    ld = -np.log(np.linspace(np.exp(-g[max(k[0] - 1, 0)]), np.exp(-g[min(k[-1] + 1, 399)]), nd)); d = np.exp(ld); vv, vrad, vt2, ve = at(ld); ok = (vt2 < 1.15 * vv) & (ve > -.12 * np.sqrt(vv))
+    f = np.linspace(-.97, .97, nv); vmax = np.sqrt(np.maximum(vv * .97 - vt2, .01 * vv)); L = np.repeat(ld, nv); G = ((f[None] * vmax[:, None] - vrad[:, None]) / d[:, None]).ravel(); p, _ = M.match(Q, L, G)
     J = np.linalg.inv(M.co[1:3] * 100); dm = .05; dp = 1.; E = [p]
     for k, s in ((2, dm), (2, dm), (0, dp), (0, dp)): q = p.copy(); q[:, k:k + 2] += J[(len(E) - 1) % 2] * s; E.append(q)
     B = np.concatenate(E); fr = {a: getattr(M, a) for a in ('R0', 'V0', 'n', 'e', 'q', 't0')}; K = orbit.pack(fr, B, np.zeros(len(B))); ch = [s.chip for s in S[1:]]; orb = orbit.Orbits(K['bary'], K['jd'], A.F.t[0] + 2456990, max(c.t[-1] for c in ch) + 2457010, h=8.)
-    n = len(p); T = dict(ok=ok, d=d, f=f, L=[], h=h, p=p, frame=fr)
+    n = len(p); T = dict(J=J, east=tile.east, ok=ok, d=d, f=f, L=[], h=h, p=p, frame=fr)
     pa = CubicSpline(A.F.t, M.path(B), axis=1)(A.tn)
     for k, s in enumerate(S):
         Y = pa if k == 0 else s.chip.nodes(orb, s.tn); Y = Y.reshape(5, nd, nv, NN, 2); T['L'].append(np.concatenate([Y[:1], (Y[1:3] - Y[:1]) / dm, (Y[3:5] - Y[:1]) / dp]))
@@ -52,7 +57,7 @@ def table(S, h, nd=100, nv=11):
     for ox in (-.6, 0, .6):
         for oy in (-.6, 0, .6):
             N = b[0][:, None] + b[1][:, None] * gx[None, :, None, None] + b[2][:, None] * gy[None, :, None, None] + b[3][:, None] * ox + b[4][:, None] * oy; z, a = A.z(N.reshape(-1, NN, 2)); Z.append(z)
-    q = np.array(Z); sc = h['z'] / h['z0loc'] if 'z0loc' in h else 1.; T['scale'] = sc; T['z19'] = (q.max(0) * sc).reshape(len(ks), 13, 13).astype('f4'); T['a19'] = a.reshape(len(ks), 13, 13).astype('f4') * sc; T['ks'] = 6
+    q = np.array(Z); sc = h['z'] / h['z0loc'] if 'z0loc' in h else 1.; T['scale'] = sc; T['z19'] = (q.max(0) * sc).reshape(len(ks), 13, 13).astype('f4'); T['a19'] = a.reshape(len(ks), 13, 13).astype('f4') * sc; T['ks'] = 6; T['cap'] = min(1., CAP / h['z'])
     # numbers for the scan: place and speed at the later sectors, radial speed made 3 times finer
     fi = np.linspace(-.97, .97, 3 * (nv - 1) + 1); i = np.clip(np.searchsorted(f, fi) - 1, 0, nv - 2); w = (fi - f[i]) / (f[1] - f[0]); up = lambda a: a[:, i] * (1 - w[None, :, None]) + a[:, i + 1] * w[None, :, None]; T['scan'] = []
     for s, Y in zip(S[1:], T['L'][1:]): P = [up(np.tensordot(y, s.mid, (2, 0))) for y in Y[:3]]; v = up(np.tensordot(Y[0], s.vfit, (2, 0))); T['scan'].append([np.ascontiguousarray(np.stack(P, 2)), np.ascontiguousarray(v)])       # P (nd, nv, 3, 2)
@@ -82,7 +87,7 @@ def _cells(P, ok, mu, C):
 
 
 @njit(cache=True, fastmath=True)
-def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, gx, gy, gvx, gvy, gz, ga, I3, o2, o3, mu, tv, tp, zmin, zf, cf, C, top):
+def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, gx, gy, gvx, gvy, gz, ga, I3, o2, o3, mu, tv, tp, zmin, zf, cf, C, top, cap):
     nv = P2.shape[1]; out = np.zeros((top, 8)); nout = 0; npair = 0; hw = (z19.shape[1] - 1) // 2; st = mu / hw
     for c in range(128 * 128):
         if off[c + 1] == off[c]: continue
@@ -113,9 +118,9 @@ def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, 
                             if abs(gx[t] - x3) > tp or abs(gy[t] - y3) > tp or gz[t] < zf: continue
                             dx, dy = gvx[t] - w1, gvy[t] - w2
                             if dx * dx + dy * dy > tv * tv: continue
-                            sa = a1 * a1 + ea[e]**2 + ga[t]**2; zj = (a1 * z1 + ea[e] * ez[e] + ga[t] * gz[t]) / np.sqrt(sa); npair += 1
+                            sa = a1 * a1 + ea[e]**2 + ga[t]**2; zu = (a1 * z1 + ea[e] * ez[e] + ga[t] * gz[t]) / np.sqrt(sa); zj = zu - a1 * z1 * (1 - cap) / np.sqrt(sa); npair += 1
                             if zj < zmin or zj <= best[0]: continue
-                            fl = zj / np.sqrt(sa); c2 = 0.
+                            fl = zu / np.sqrt(sa); c2 = 0.
                             for z, a_ in ((z1, a1), (ez[e], ea[e]), (gz[t], ga[t])): c2 += (z - a_ * fl)**2 / (1 + (cf * a_ * fl)**2)
                             if c2 > 20: continue
                             best[0] = zj; best[1] = i; best[2] = k; best[3] = m; best[4] = n; best[5] = z1; best[6] = ez[e]; best[7] = gz[t]
@@ -139,11 +144,7 @@ def cells(T): return _cells(T['scan'][0][0], T['ok'], MU, CELL)
 def scan(S, T, ce, o2=(0, 0), o3=(0, 0), zmin=7., zf=2.5, top=6):
     """Offsets o2, o3 in cells of 16 px."""
     (P2, V2), (P3, V3) = T['scan']; a, b = S[1].cols, S[2].cols
-    out, n = _scan(*ce, P2, V2, P3, V3, T['z19'], T['a19'], T['ks'], *a, S[1].I, *b, S[2].I, np.array(o2), np.array(o3), MU, TV, TP, zmin, zf, CF, CELL, top); return out[np.argsort(-out[:, 0])], n
-
-
-def cols(s):
-    s.cols = [np.ascontiguousarray(s.E[k]).astype('f4') for k in ('x', 'y', 'vx', 'vy', 'z', 'a')]; s.E = None; return s
+    out, n = _scan(*ce, P2, V2, P3, V3, T['z19'], T['a19'], T['ks'], *a, S[1].I, *b, S[2].I, np.array(o2), np.array(o3), MU, TV, TP, zmin, zf, CF, CELL, top, T['cap']); return out[np.argsort(-out[:, 0])], n
 
 
 def node(T, C, k):
@@ -162,7 +163,7 @@ def refine(S, T, c, o2=(0, 0), o3=(0, 0)):
     def ev(C):
         z, a = [], []
         for k, s in enumerate(S): q, w = s.z(node(T, C, k) + off[k]); sc = T['scale'] if k == 0 else 1.; z.append(q * sc); a.append(w * sc)
-        z, a = np.array(z), np.array(a); zj, c2 = total(z, a); bad = (C[:, 0] < 0) | (C[:, 0] > nd - 1) | (C[:, 1] < 0) | (C[:, 1] > nv - 1) | (np.hypot(C[:, 2], C[:, 3]) > 1.2 * MU) | (np.abs(C[:, 4:]).max(1) > 1.5) | ~ok[np.clip(np.rint(C[:, 0]).astype(int), 0, nd - 1)] | (a == 0).any(0)
+        z, a = np.array(z), np.array(a); zj, c2 = total(z, a); zj = zj - a[0] * z[0] * (1 - T['cap']) / np.sqrt(np.maximum((a * a).sum(0), 1e-9)); bad = (C[:, 0] < 0) | (C[:, 0] > nd - 1) | (C[:, 1] < 0) | (C[:, 1] > nv - 1) | (np.hypot(C[:, 2], C[:, 3]) > 1.2 * MU) | (np.abs(C[:, 4:]).max(1) > 1.5) | ~ok[np.clip(np.rint(C[:, 0]).astype(int), 0, nd - 1)] | (a == 0).any(0)
         return np.where(bad, -9, zj), z, a, c2
     best = None
     for start in ((0., 0.), ):
@@ -174,6 +175,13 @@ def refine(S, T, c, o2=(0, 0), o3=(0, 0)):
             if step[4] < .06: break
         if best is None or b[0] > best[0][0]: best = b, cur
     b, cur = best; return dict(zj=float(b[0]), z=[float(v) for v in b[1]], a=[float(v) for v in b[2]], chi=float(b[3]), par=cur.tolist(), pre=float(c[0]))
+
+
+def bound(T, r):
+    """Energy over that of escape (bound below 1) and forward speed over escape speed, for a refined result."""
+    M = orbit.Model.__new__(orbit.Model); M.__dict__.update(T['frame']); c = r['par']; nd, nv = len(T['d']), len(T['f']); p = T['p'].reshape(nd, nv, 6); i, j = min(int(c[0]), nd - 2), min(int(c[1]), nv - 2); f, g = c[0] - i, c[1] - j
+    q = (1 - f) * ((1 - g) * p[i, j] + g * p[i, j + 1]) + f * ((1 - g) * p[i + 1, j] + g * p[i + 1, j + 1]); q = q.copy(); q[2:4] += T['J'] @ np.array(c[2:4]); X, V = M.state(q[None]); vv = 2 * geom.GM / np.linalg.norm(X); K = orbit.pack(T['frame'], q[None], np.zeros(1))
+    return float((V @ V.T)[0, 0] / vv), float(V[0] @ T['east'] / np.sqrt(vv)), {k: round(float(v[0]), 3) for k, v in K['el'].items()}
 
 
 def _comp(T, cur, ax=0):

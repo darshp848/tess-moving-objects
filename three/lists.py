@@ -1,7 +1,7 @@
 """Loose list of every slow track with S/N >= floor in one cleaned sector: python -m three.lists DIR [TAG] [FLOOR]
 
 Same tiles, paths and noise units as search/stack.py, but every track keeps its own local maxima (the blind search keeps
-only the best track of a pixel). Writes DIR/list_slowTAG.npy, sorted in cells of 16 px."""
+only the best track of a pixel). Writes DIR/list_slowTAG_COLUMN.npy, sorted in cells of 16 px."""
 import sys, ctypes, subprocess, time, json, numpy as np
 from pathlib import Path
 from search import stack, geom, clean
@@ -33,7 +33,7 @@ def run(d, tag='', floor=2.5, procs=4):
         for k, (r, m) in enumerate(p.map(job, J)):
             R.append(r); M.append(m)
             if k % 16 == 15: print(f'list {d.name}{tag} {k+1}/64 {time.time()-t0:.0f}s entries {sum(map(len, R))/1e6:.1f}M', flush=True)
-    R = np.concatenate(R); k = (R['y'] // CELL).astype(int) * 128 + R['x'] // CELL; o = np.argsort(k, kind='stable'); np.save(d / f'list_slow{tag}.npy', R[o]); np.save(d / f'listidx_slow{tag}.npy', np.searchsorted(k[o], np.arange(128 * 128 + 1)))
+    R = np.concatenate(R); k = (R['y'] // CELL).astype(int) * 128 + R['x'] // CELL; o = np.argsort(k, kind='stable'); [np.save(d / f'list_slow{tag}_{c}.npy', R[c][o].astype('f4')) for c in ('x', 'y', 'vx', 'vy', 'z', 'a')]; np.save(d / f'listidx_slow{tag}.npy', np.searchsorted(k[o], np.arange(128 * 128 + 1)))
     json.dump(M, open(d / f'listmeta_slow{tag}.json', 'w')); return len(R)
 
 

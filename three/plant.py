@@ -8,7 +8,7 @@ from scipy.interpolate import CubicSpline
 from search import geom, known, orbit, prf
 from search.load import get_wcs
 from search.inject import VT, ZP
-C = known.CLIGHT; FIELDS = [(19, 1, 4), (59, 1, 4), (73, 1, 3)]; P0 = Path('results/three/planted.json'); MAGS = (21.5, 23.0)
+C = known.CLIGHT; FIELDS = [(19, 1, 4), (59, 1, 4), (73, 1, 3)]; P0 = Path('results/three/planted.json'); MAGS = (21.5, 23.0); EXTRA = (20.25, 21.5)
 name = lambda f: 'data/s%04d_%d_%d' % f
 
 
@@ -47,10 +47,10 @@ def orbits(n=400, seed=11):
             el = orbit.elements(*[z[None] for z in (lambda st, jd: (st[:3] - known.sun_state(jd)[0][0], st[3:] - known.sun_state(jd)[1][0]))(S[k][0], S[k][1])])
             dd = []
             for c in chips: o = orb.seen(c.tref + 2457000, c.O(c.tref)); dd.append([float(o[1][k]), float(o[2][k])])
-            V = float(r.uniform(*MAGS)); Vs = [V + 5 * np.log10(a * b / dd[0][0] / dd[0][1]) for a, b in dd]
+            V = float(r.uniform(*(MAGS if len(out) < n // 2 else EXTRA))); Vs = [V + 5 * np.log10(a * b / dd[0][0] / dd[0][1]) for a, b in dd]
             out.append(dict(state=S[k][0].tolist(), jd=float(S[k][1]), V=V, Vs=[float(v) for v in Vs], delta=S[k][4], r=S[k][5], a=float(el['a'][0]), e=float(el['e'][0]), i=float(el['i'][0]), pos=[[float(v) for v in q[k, 4]] for q in N], vel=[[float(v) for v in geom.linear(np.linspace(c.t[0], c.t[-1], 9), q[k], c.tref)] for c, q in zip(chips, N)]))
         print(len(out), 'of', int(tried), 'on chip share', (ons / tried).round(3), flush=True)
-    P0.parent.mkdir(exist_ok=True, parents=True); json.dump(dict(seed=seed, mags=MAGS, tried=int(tried), share_on_chip=(ons / tried).tolist(), objects=out), open(P0, 'w'))
+    P0.parent.mkdir(exist_ok=True, parents=True); json.dump(dict(seed=seed, mags=[MAGS, EXTRA], tried=int(tried), share_on_chip=(ons / tried).tolist(), objects=out), open(P0, 'w'))
 
 
 def inject(k, hours=1.):
