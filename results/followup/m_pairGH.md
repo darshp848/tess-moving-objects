@@ -1,7 +1,7 @@
 # Pairs G and H: two fast peaks of S95 1-2, each with a partner in S106 1-2
 Written 19:01 UTC, 24 December 2026, by worker M (an AI session). No astronomer has checked it.
 
-**Status: two linked candidates, each in two TESS sectors (2025 and 2026). Not confirmed from the ground.** At 18:43 UTC I had called both links "weak" because S106 1-2 is full of asteroid streaks. I then looked at the pictures and measured the chance rate, and withdrew that word. The rule had been met all along.
+**Status: G is a linked candidate in two TESS sectors (2025 and 2026). H met the same rule, but its second peak is partly asteroid light: a weak link. Neither is confirmed from the ground.** At 18:43 UTC I had called both links "weak" because S106 1-2 is full of asteroid streaks. I then looked at the pictures and measured the chance rate, and withdrew that word. The rule had been met all along.
 
 | | G | H |
 |---|---|---|
@@ -25,6 +25,16 @@ Errors are formal.
 - H: point source in S95 growing steadily (`s0095_1_2_fast_fwd2.png`). In S106 at the threshold, with three of eight parts near zero (it enters the CCD late). This is the weaker of the two.
 - S106 1-2 has 18 forward and 4 reversed fast peaks of z 7.5 or more. Others there are asteroid streaks, such as (1299, 1947).
 
+## Crossing asteroids (reviewer's test from `fable-review`, run 19:02 UTC)
+| Peak | z | z that crossing known asteroids may have added |
+|---|---|---|
+| G, S95 | 11.9 | about 0.4 |
+| G, S106 | 8.7 | 0.0 |
+| H, S95 | 9.9 | about 0.7 |
+| H, S106 | 7.4 | **about 1.3** |
+
+**G holds. H does not hold on this point:** without the asteroid light its S106 peak would be near 6.1, below the rule's 6.5. The box was met as written, but H should be read as a weak link until S107 1-4 is searched. Most of the other strong fast peaks of S106 1-2 gain 2.5 to 10 from asteroids.
+
 ## Known objects, 24 December 2026
 - JPL's service at both places in both sectors: nothing slow enough. JPL's database by tilt, node, size and closest distance: nothing. The nearest for H is (120061) 2003 CO1, with a tilt 1.9 deg off: another object.
 - 3,117 reported orbits and 2,201 of the FMG catalogue: the orbits in a similar plane are all at a of 38 au and more.
@@ -36,6 +46,6 @@ Errors are formal.
 - G: no other TESS field holds it. Ground images from 2025 or 2026 are needed. The orbit is known to 0.07 deg back to January 2025, but only to 0.3 deg in December 2023, where the open DECam images end.
 
 ## Not checked
-Crossing asteroids (the reviewer's test), copies inside the camera, errors of the TESS sky map, a separate stack, any ground image.
+Copies inside the camera, errors of the TESS sky map, a separate stack, any ground image.
 
 Code: `results/followup/code/m_pairGH/`.
