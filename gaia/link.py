@@ -9,6 +9,7 @@ SIG = 0.07 / M.AS                 # position error per axis used in the fits
 DS = 1.3e-3                       # step in 1/r (1/au)
 CELL = 300.0                      # arcsec, position cell of the cluster search
 REACH = 160.0                     # days of growth on each side
+GPAIR = 20.7                      # both members of a pair must be brighter than this (on-board G); growth uses all rows
 def hypotheses():
     H = []
     for s in np.arange(1/31.0, 1/5.3 + DS/2, DS):
@@ -73,33 +74,37 @@ def cluster(S, idx, n, t1, t2, gm, tref, cellr, sg, tolp, tolv, gap, out, nout):
                 out[nout, 0] = I; out[nout, 1] = J; nout += 1
     return nout
 # ---------------------------------------------------------------- growth
-NR = 720; RCELL = 0.25
-_c = np.maximum(np.cos(np.radians(np.arange(NR)*RCELL-90)), np.cos(np.radians(np.arange(1, NR+1)*RCELL-90)))
-NXC = np.maximum(1, np.ceil(360*_c/RCELL)).astype(np.int64); OFC = np.r_[0, np.cumsum(NXC)].astype(np.int64); NC = OFC[-1]
-TB = 0.25
-@nb.njit(cache=True)
-def cellof(ra, dec, NXC, OFC):
-    j = min(719, max(0, int((dec+90)/0.25))); return OFC[j]+min(NXC[j]-1, int((ra % 360)*NXC[j]/360))
-@nb.njit(cache=True)
-def cells(ra, dec, NXC, OFC):
-    o = np.empty(len(ra), np.int64)
-    for i in range(len(ra)): o[i] = cellof(ra[i], dec[i], NXC, OFC)
-    return o
+from cells import NXC, OFC, NC, N1, O1, cellof, cells
 class Det:
-    """All detections of a stretch of time, ordered by time bin and sky cell."""
-    def __init__(s, D, ta, tb, phase=0.0, red="red"):
-        T = []; X = []
-        for f in sorted(glob.glob(f"{D}/{red}/rev?????.npz")):
-            z = np.load(f); tid = z["tid"]
-            if len(tid) == 0: continue
-            e = M.tid_time(tid[[0, -1]])
-            if e[1] < ta or e[0] > tb: continue
-            X.append((tid, z["ra"], z["dec"], z["g"]))
-        s.tid, s.ra, s.dec, g = (np.concatenate(x) for x in zip(*X)); s.g = (g/64.).astype(np.float32); s.t = M.tid_time(s.tid)
-        b = np.floor((s.t-ta)/TB).astype(np.int64); k = b*NC+cells(s.ra.astype(float), s.dec.astype(float), NXC, OFC); o = np.argsort(k, kind="stable")
-        s.tid, s.ra, s.dec, s.g, s.t = s.tid[o], s.ra[o], s.dec[o], s.g[o], s.t[o]; s.key = k[o]
-        s.b0 = np.searchsorted(s.key, np.arange(0, b.max()+2)*NC); s.t0 = ta; s.nb = int(b.max()+1)
-        s.gt = np.arange(ta-1, tb+1.01, TB/2); s.gG = M.gaia_pos(s.gt, phase); s.phase = phase
+    """Main table and an optional second one (synthetic rows). Row numbers of the second start at len(first)."""
+    def __init__(s, D, phase=0.0, idx="idx"):
+        n = idx.split("+"); X = []
+        for q in n:
+            p = f"{D}/{q}/"; X.append([np.memmap(p+"tid.bin", np.int64, "r"), np.memmap(p+"ra.bin", np.float32, "r"), np.memmap(p+"dec.bin", np.float32, "r"), np.memmap(p+"g.bin", np.int16, "r"), np.load(p+"off.npy"), np.load(p+"mask.npy", mmap_mode="r")])
+        if len(X) == 1: X.append([np.zeros(0, np.int64), np.zeros(0, np.float32), np.zeros(0, np.float32), np.zeros(0, np.int16), np.zeros_like(X[0][4]), np.zeros((1, 1), np.uint8)])
+        s.X = [tuple(np.asarray(y) for y in x) for x in X]; s.n0 = len(s.X[0][0])
+        r = np.arange(len(X[0][4])); a = M.tid_time(((r*21600000000000)//204800) << 17); s.rt = a       # time at the start of each revolution
+        s.gt = np.arange(-1045., 985., 0.125); s.gG = M.gaia_pos(s.gt, phase)
+        s.idx1 = [None, None]
+    def rows(s, tid):
+        """Row numbers of transit ids."""
+        rev = ((tid >> 17)*204800)//21600000000000; out = np.full(len(tid), -1, np.int64)
+        for r in np.unique(rev):
+            k = np.flatnonzero(rev == r)
+            for q, x in enumerate(s.X):
+                a, b = x[4][r], x[4][r+1]
+                if a == b: continue
+                v = np.array(x[0][a:b]); o = np.argsort(v); p = np.minimum(np.searchsorted(v[o], tid[k]), b-a-1); hit = v[o[p]] == tid[k]
+                out[k[hit]] = a+o[p[hit]]+(s.n0 if q else 0)
+        return out
+    def tid(s, r): return np.where(r < s.n0, s.X[0][0][np.minimum(r, s.n0-1)], s.X[1][0][np.maximum(0, r-s.n0)] if len(s.X[1][0]) else 0)
+@nb.njit(cache=True, fastmath=True)
+def row(X, Y, n0, r, rt, u):
+    """Unit vector into u; returns time and G."""
+    Z = X if r < n0 else Y; i = r if r < n0 else r-n0
+    k = Z[0][i] >> 17; v = (k*204800)//21600000000000; f = (k*204800-v*21600000000000)/21600e9
+    a = Z[1][i]*(math.pi/180); d = Z[2][i]*(math.pi/180); c = math.cos(d); u[0] = c*math.cos(a); u[1] = c*math.sin(a); u[2] = math.sin(d)
+    return rt[v]+f*(rt[v+1]-rt[v]), 21-Z[3][i]/64.
 @nb.njit(cache=True, fastmath=True)
 def interpG(t, gt0, dt, gG, o):
     x = (t-gt0)/dt; i = min(max(1, int(x)), len(gG)-3); f = x-i
@@ -107,75 +112,91 @@ def interpG(t, gt0, dt, gG, o):
         a = gG[i-1, k]; b = gG[i, k]; c = gG[i+1, k]; d = gG[i+2, k]
         o[k] = b+0.5*f*(c-a+f*(2*a-5*b+4*c-d+f*(3*(b-c)+d-a)))
 @nb.njit(cache=True, fastmath=True)
-def grow(det, nd, p, A, t0, G0, sig, dt, dra, ddec, dg, key, b0, tb0, nbins, gt0, gdt, gG, NXC, OFC, NCt, reach, amax, dens, gate, mem, score):
-    """det: member rows (sorted by time), nd their number. Adds rows on the path. Returns nd, chi2, sum of ln(1/expected)."""
-    AS = 206264.80624709636; o = np.empty(2); o1 = np.empty(2); q = np.empty(6); Gt = np.empty(3); st = np.array([1e-6, 1e-6, 1e-5, 1e-7, 1e-7, 1e-6])
-    U = np.empty((400, 3)); T = np.empty(400); GG = np.empty((400, 3)); d2r = math.pi/180; tot = 0.; chi = 0.
-    def_g = 0.
+def findcell(Z, lo, hi, ce, NXC, OFC):
+    while lo < hi:
+        m = (lo+hi)//2
+        if cellof(Z[1][m], Z[2][m], NXC, OFC) < ce: lo = m+1
+        else: hi = m
+    return lo
+@nb.njit(cache=True, fastmath=True)
+def grow(det, nd, p, A, t0, G0, sig, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O1, reach, amax, gate, cellarea, emax):
+    """det: member rows, nd their number. Adds rows on the predicted path, nearest in time first, with a new fit after
+    each. A row counts only where the error ellipse is expected to hold less than emax chance rows. Returns nd, chi2 and
+    the sum of ln(1/expected chance rows) of the added rows."""
+    AS = 206264.80624709636; o = np.empty(2); o1 = np.empty(2); q = np.empty(6); Gt = np.empty(3); st = np.array([1e-6, 1e-6, 1e-5, 1e-7, 1e-7, 1e-6]); u = np.empty(3)
+    U = np.empty((200, 3)); T = np.empty(200); GG = np.empty((200, 3)); d2r = math.pi/180; tot = 0.; gs = 0.; JC = np.empty((2, 6)); J = np.empty((6, 2)); W = np.empty((2, 3)); wn = -99
     for i in range(nd):
-        r = det[i]; T[i] = dt[r]; c = math.cos(ddec[r]*d2r); U[i, 0] = c*math.cos(dra[r]*d2r); U[i, 1] = c*math.sin(dra[r]*d2r); U[i, 2] = math.sin(ddec[r]*d2r)
-        interpG(T[i], gt0, gdt, gG, Gt); GG[i] = Gt; def_g += dg[r]
+        T[i], g = row(X, Y, n0, det[i], rt, u); U[i] = u; interpG(T[i], gt0, gdt, gG, Gt); GG[i] = Gt; gs += g
     chi, N = M.fit(U[:nd], T[:nd], GG[:nd], p, A, t0, G0, sig, 8)
     if chi > 1e90: return nd, chi, tot
-    tmin = T[0]; tmax = T[0]
-    for i in range(nd): tmin = min(tmin, T[i]); tmax = max(tmax, T[i])
-    ta = tmin; tb = tmax
-    C = np.linalg.inv(N); J = np.empty((6, 2))
-    # order of the time bins: first inside the arc, then outward, nearer side first
-    kl = int(math.floor((tmin-tb0)/0.25)); kh = int(math.floor((tmax-tb0)/0.25)); nin = kh-kl+1; L = kl-1; R = kh+1; cnt = 0; goL = True; goR = True
+    ta = T[:nd].min(); tb = T[:nd].max(); tmin = ta; tmax = tb; C = np.linalg.inv(N); nr = len(rt)-1; two = Y[4][-1] > 0
+    kl = np.searchsorted(rt, tmin, side='right')-1; kh = np.searchsorted(rt, tmax, side='right')-1; nin = kh-kl+1; Lb = kl-1; R = kh+1; cnt = 0; goL = True; goR = True
     while True:
         if cnt < nin: b = kl+cnt; cnt += 1
         else:
-            if tmin-(tb0+L*0.25) > reach or L < 0 or ta-(tb0+L*0.25) > 130: goL = False
-            if (tb0+R*0.25)-tmax > reach or R >= nbins or (tb0+R*0.25)-tb > 130: goR = False
+            if goL and (Lb < 0 or tmin-rt[Lb] > reach or ta-rt[Lb] > 130): goL = False
+            if goR and (R >= nr or rt[R]-tmax > reach or rt[R]-tb > 130): goR = False
             if not goL and not goR: break
-            if goL and (not goR or ta-(tb0+L*0.25) < (tb0+R*0.25)-tb): b = L; L -= 1; left = True
-            else: b = R; R += 1; left = False
-        if b < 0 or b >= nbins or b0[b+1] == b0[b]: continue
-        tc = tb0+(b+0.5)*0.25; interpG(tc, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tc, Gt, o)
+            if goL and (not goR or ta-rt[Lb] < rt[R]-tb): b = Lb; Lb -= 1
+            else: b = R; R += 1
+        if X[4][b+1]-X[4][b]+Y[4][b+1]-Y[4][b] == 0: continue
+        tc = 0.5*(rt[b]+rt[b+1]); w0 = b//16
+        if w0 != wn:                                    # coarse path: straight between places 4 days apart, good to 30 arcsec
+            for k in range(2):
+                tw = rt[b]+(w0*16+k*16-b)*0.25
+                interpG(tw, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tw, Gt, o)
+                for m in range(3): W[k, m] = A[2, m]+o[0]*A[0, m]+o[1]*A[1, m]
+            wn = w0
+        f = (b+0.5)/16-w0; x = W[0, 0]*(1-f)+W[1, 0]*f; y = W[0, 1]*(1-f)+W[1, 1]*f; z = W[0, 2]*(1-f)+W[1, 2]*f; h = math.sqrt(x*x+y*y+z*z)
+        dc = math.asin(z/h)/d2r; rc = (math.atan2(y, x)/d2r) % 360; j = min(179, int(dc+90)); c1 = O1[j]+min(N1[j]-1, int(rc*N1[j]/360))
+        if not (X[5][b, c1 >> 3] >> (c1 & 7)) & 1: continue
+        # exact place and error ellipse at the middle of this revolution
+        interpG(tc, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tc, Gt, o)
+        for k in range(6):
+            q[:] = p; q[k] += st[k]; M.model(q, A, t0, G0, tc, Gt, o1); JC[0, k] = (o1[0]-o[0])/st[k]; JC[1, k] = (o1[1]-o[1])/st[k]
+        s00 = sig*sig; s11 = sig*sig; s01 = 0.
+        for k in range(6):
+            for m in range(6): s00 += JC[0, k]*C[k, m]*JC[0, m]; s11 += JC[1, k]*C[k, m]*JC[1, m]; s01 += JC[0, k]*C[k, m]*JC[1, m]
+        major = math.sqrt(0.5*(s00+s11)+math.sqrt(0.25*(s00-s11)**2+s01**2))*AS
+        if major > amax: continue
         x = A[2, 0]+o[0]*A[0, 0]+o[1]*A[1, 0]; y = A[2, 1]+o[0]*A[0, 1]+o[1]*A[1, 1]; z = A[2, 2]+o[0]*A[0, 2]+o[1]*A[1, 2]
-        h = math.sqrt(x*x+y*y+z*z); x /= h; y /= h; z /= h
-        dc = math.asin(z)/d2r; rc = math.atan2(y, x)/d2r; pad = (150+amax)/3600; cd = max(0.02, math.cos(min(89., abs(dc)+pad)*d2r)); have = False
-        seen0 = -1; seen1 = -1; seen2 = -1; seen3 = -1
-        for w in range(4):
-            de = min(89.999, max(-89.999, dc+(pad if w & 1 else -pad))); ce = cellof(rc+(pad/cd if w & 2 else -pad/cd), de, NXC, OFC)
-            if ce == seen0 or ce == seen1 or ce == seen2: continue
-            if w == 0: seen0 = ce
-            elif w == 1: seen1 = ce
-            elif w == 2: seen2 = ce
-            kk = b*NCt+ce; lo = b0[b]; hi = b0[b+1]
-            while lo < hi:
-                m = (lo+hi)//2
-                if key[m] < kk: lo = m+1
-                else: hi = m
-            r = lo; e = b0[b+1]; gm = def_g/nd
-            while r < e and key[r] == kk:
-                r0 = r; r += 1
-                if abs(dg[r0]-gm) > 0.9: continue
-                c = math.cos(ddec[r0]*d2r); u0 = c*math.cos(dra[r0]*d2r); u1 = c*math.sin(dra[r0]*d2r); u2 = math.sin(ddec[r0]*d2r)
-                if u0*x+u1*y+u2*z < 1-0.5*(pad*1.5*d2r)**2: continue
-                # full test
-                interpG(dt[r0], gt0, gdt, gG, Gt); M.model(p, A, t0, G0, dt[r0], Gt, o)
-                zz = u0*A[2, 0]+u1*A[2, 1]+u2*A[2, 2]; e0 = (u0*A[0, 0]+u1*A[0, 1]+u2*A[0, 2])/zz-o[0]; e1 = (u0*A[1, 0]+u1*A[1, 1]+u2*A[1, 2])/zz-o[1]
-                if e0*e0+e1*e1 > (amax*3/AS)**2: continue
-                dup = False
-                for i in range(nd):
-                    if det[i] == r0 or abs(T[i]-dt[r0]) < 0.02: dup = True
-                if dup: continue
-                for k in range(6):
-                    q[:] = p; q[k] += st[k]; M.model(q, A, t0, G0, dt[r0], Gt, o1); J[k, 0] = (o1[0]-o[0])/st[k]; J[k, 1] = (o1[1]-o[1])/st[k]
-                s00 = sig*sig; s11 = sig*sig; s01 = 0.
-                for k in range(6):
-                    for m in range(6): s00 += J[k, 0]*C[k, m]*J[m, 0]; s11 += J[k, 1]*C[k, m]*J[m, 1]; s01 += J[k, 0]*C[k, m]*J[m, 1]
-                D = s00*s11-s01*s01; mah = (s11*e0*e0-2*s01*e0*e1+s00*e1*e1)/D
-                area = math.pi*gate*math.sqrt(max(D, 0.))*AS*AS; major = math.sqrt(0.5*(s00+s11)+math.sqrt(0.25*(s00-s11)**2+s01**2))*AS
-                if major > amax or mah > gate or nd >= 390: continue
-                det[nd] = r0; T[nd] = dt[r0]; U[nd, 0] = u0; U[nd, 1] = u1; U[nd, 2] = u2; GG[nd] = Gt
-                q[:] = p; c2, N2 = M.fit(U[:nd+1], T[:nd+1], GG[:nd+1], q, A, t0, G0, sig, 5)
-                if c2 > 1e90 or c2-chi > gate+4: continue
-                p[:] = q; chi = c2; N = N2; C = np.linalg.inv(N); def_g += dg[r0]; nd += 1; gm = def_g/nd
-                tot += -math.log(min(1., area*dens)); ta = min(ta, dt[r0]); tb = max(tb, dt[r0]); have = True
-                M.model(p, A, t0, G0, tc, Gt, o)
+        h = math.sqrt(x*x+y*y+z*z); x /= h; y /= h; z /= h; dc = math.asin(z)/d2r; rc = (math.atan2(y, x)/d2r) % 360; pad = (150+4*major)/3600
+        cosp = 1-0.5*(pad*1.42*d2r)**2
+        while True:                                     # take the best row of this revolution, fit again, look again
+            best = gate; br = -1; be = 1.; bt = 0.; bg = 0.
+            for jd in range(max(0, int((dc-pad+90)*4)), min(719, int((dc+pad+90)*4))+1):
+                cd = max(0.01, math.cos(min(89.5, abs(jd*0.25-89.875))*d2r)); dx = min(179.9, pad/cd); c0 = int(math.floor((rc-dx)*NXC[jd]/360)); c2_ = int(math.floor((rc+dx)*NXC[jd]/360)); last = -1
+                if c2_-c0 >= NXC[jd]: c2_ = c0+NXC[jd]-1
+                for cc in range(c0, c2_+1):
+                    ce = OFC[jd]+cc % NXC[jd]
+                    for ds in range(2 if two else 1):
+                        Z = X if ds == 0 else Y; hi = Z[4][b+1]
+                        if Z[4][b] == hi: continue
+                        r = findcell(Z, Z[4][b], hi, ce, NXC, OFC); r1 = r
+                        while r1 < hi and cellof(Z[1][r1], Z[2][r1], NXC, OFC) == ce: r1 += 1
+                        dens = max(r1-r, 1)/cellarea
+                        for r0 in range(r, r1):
+                            rr = r0 if ds == 0 else r0+n0; g = 21-Z[3][r0]/64.
+                            if abs(g-gs/nd) > 0.9 or abs(Z[2][r0]-dc) > pad: continue
+                            tt, g = row(X, Y, n0, rr, rt, u)
+                            if u[0]*x+u[1]*y+u[2]*z < cosp: continue
+                            dup = False
+                            for i in range(nd):
+                                if abs(T[i]-tt) < 0.02: dup = True
+                            if dup: continue
+                            interpG(tt, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tt, Gt, o)
+                            zz = u[0]*A[2, 0]+u[1]*A[2, 1]+u[2]*A[2, 2]; e0 = (u[0]*A[0, 0]+u[1]*A[0, 1]+u[2]*A[0, 2])/zz-o[0]; e1 = (u[0]*A[1, 0]+u[1]*A[1, 1]+u[2]*A[1, 2])/zz-o[1]
+                            D = s00*s11-s01*s01; mah = (s11*e0*e0-2*s01*e0*e1+s00*e1*e1)/D; ex = math.pi*gate*math.sqrt(max(D, 0.))*AS*AS*dens
+                            if mah < best and ex < emax: best = mah; br = rr; be = ex; bt = tt; bg = g
+            if br < 0 or nd >= 190: break
+            det[nd] = br; tt, g = row(X, Y, n0, br, rt, u); T[nd] = tt; U[nd] = u; interpG(tt, gt0, gdt, gG, Gt); GG[nd] = Gt; q[:] = p
+            c2, N2 = M.fit(U[:nd+1], T[:nd+1], GG[:nd+1], q, A, t0, G0, sig, 4)
+            if c2 > 1e90 or c2-chi > gate+4: break
+            p[:] = q; chi = c2; N = N2; C = np.linalg.inv(N); gs += g; nd += 1; wn = -99
+            tot += -math.log(min(1., be)); ta = min(ta, tt); tb = max(tb, tt)
+            s00 = sig*sig; s11 = sig*sig; s01 = 0.
+            for k in range(6):
+                for m in range(6): s00 += JC[0, k]*C[k, m]*JC[0, m]; s11 += JC[1, k]*C[k, m]*JC[1, m]; s01 += JC[0, k]*C[k, m]*JC[1, m]
     return nd, chi, tot
 @nb.njit(cache=True, fastmath=True)
 def srange(u1, u2, G1, G2, dt, sg, S, lo, hi):
@@ -191,13 +212,15 @@ def window(a):
     if os.path.exists(out): return None
     tm = time.time(); Z = []
     for f in sorted(glob.glob(f"{D}/{sub}/rev?????.npz")):
+        day = np.interp(int(f[-9:-4])*21600e9, M._o[:, 0], M._o[:, 1])+M.J2010-M.T0
+        if abs(day-tref) > HALF+3: continue
         z = np.load(f)
         if len(z["a"]) == 0: continue
         e = M.tid_time(z["a"][[0, -1]])
         if max(e) < tref-HALF-2 or min(e) > tref+HALF+2: continue
         Z.append((z["a"], z["b"], z["ra"], z["dec"], z["g"]))
     if not Z: return None
-    a, b, ra, dec, g = (np.concatenate(x) for x in zip(*Z)); t1 = M.tid_time(a); k = abs(t1-tref) < HALF
+    a, b, ra, dec, g = (np.concatenate(x) for x in zip(*Z)); t1 = M.tid_time(a); k = (abs(t1-tref) < HALF) & (g.min(1) >= (21-GPAIR)*64)
     a, b, ra, dec, g, t1 = a[k], b[k], ra[k], dec[k], g[k], t1[k]; t2 = M.tid_time(b); gm = g.mean(1)/64
     u1, u2 = M.unit(ra[:, 0], dec[:, 0]), M.unit(ra[:, 1], dec[:, 1]); G1, G2 = M.gaia_pos(t1, phase), M.gaia_pos(t2, phase); n = len(a)
     lo = np.empty(n); hi = np.empty(n); srange(u1, u2, G1, G2, t2-t1, SIG*1.4142, np.arange(1/31., 1/5.2, 2.6e-3), lo, hi)

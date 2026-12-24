@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M
 SPACING = np.array([[1.7754, 1.7770], [4.2264, 4.2289]]) / 24   # 6 h pairs: 5% of the real ones, most of the false ones
 CAP = 150             # pairs kept in one 0.84 sq deg cell and folder: those with the brightest faint member
+GPAIR = 20.7          # both members brighter than this on-board G; growth in growlinks.py uses all rows
 RMIN, RMAX = 5.3, 31.0; DG = 0.6; TOL = 0.35 / M.AS       # allowance for the two position errors
 RGRID = 1/np.linspace(1/RMIN, 1/RMAX, 25)
 @nb.njit(cache=True, fastmath=True)
@@ -41,11 +42,13 @@ def cap(i, j, ra, dec, g):
     rank = np.arange(len(q)) - np.repeat(st, n); k = rank < CAP; full = n > CAP
     return i[o[k]], j[o[k]], q[st[full]].astype(np.int32), f[o[st[full] + CAP]].astype(np.int16)
 def load(f):
-    z = np.load(f); return z["tid"], z["ra"], z["dec"], z["g"]
+    z = np.load(f); g = z["g"]; k = g >= (21-GPAIR)*64; return z["tid"][k], z["ra"][k], z["dec"][k], g[k]
 def one(a):
     f, nxt, out, phase = a
     if os.path.exists(out): return None
     tid, ra, dec, g = load(f); n1 = len(tid)
+    if n1 == 0:
+        np.savez(out, **{k: np.zeros(0, np.int64) for k in ("a", "b", "capcell", "caplim")}, ra=np.zeros((0, 2)), dec=np.zeros((0, 2)), g=np.zeros((0, 2))); return 0, 0
     if nxt:
         x = load(nxt); k = (x[0] >> 17)*2.048e-4 < (tid[-1] >> 17)*2.048e-4 + 6.1*3600
         tid, ra, dec, g = (np.concatenate([p, q[k]]) for p, q in zip((tid, ra, dec, g), x))

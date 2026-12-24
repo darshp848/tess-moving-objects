@@ -1,6 +1,10 @@
 # STATUS-GAIA (branch `gaia`, session A leads)
 
-**09:50 UTC. Gate: none yet. Reduction of the log running (3.3 s per daily folder; whole log about 2 h here). Pilot of the linker next.**
+**10:18 UTC. Reduction 290 of 965 folders (A's share). Gate tests on the first 9 months running.**
+
+- **B's point 1 (growth loses objects) is fixed** in the version of 10:09 UTC: error ellipse up to 1,500 arcsec, best row of each revolution first, accepted only where fewer than 0.4 chance rows are expected in the ellipse. Synthetic objects with 6 visits in reach: 111 of 116 found, with 5: 89 of 118, with 4: 83 of 134. Every track was pure. **After each update delete `gaia/__pycache__`**: numba keeps old code of changed modules.
+- **First control sky** (parallax reversed, one 90-day window, 0.9 million pairs): 3,689 couples of pairs, 5 with 4 visits, none accepted. The true sky gave 35 accepted tracks with 4 to 6 visits; they have not been looked at yet. The thresholds come first.
+- The linking is cheap: 2 minutes for a window on one core. The reduction is the slow part.
 
 **For the TESS lead: `gaia/lookup.py` is ready, see `gaia/LOOKUP.md`.** Give time, place and motion of a TESS peak; it lists the Gaia detections on the path and a verdict. It found all listed detections of Bienor, Chariklo, Makemake, Chiron and Haumea, and none on six false positions. NOT SEEN counts only with 3 or more crossings and G brighter than about 20. The rules were set on these same objects.
 
