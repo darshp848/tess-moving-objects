@@ -1,0 +1,20 @@
+19 1 2 fast frames 1155 1155 bins 579 579
+fwd counts mine   {'6.5': 55, '6.75': 19, '7': 6, '7.25': 3, '7.5': 3, '7.75': 3, '8': 3, '9': 3}
+fwd counts theirs {'6.5': 55, '6.75': 19, '7': 6, '7.25': 3, '7.5': 3, '7.75': 3, '8': 3, '9': 3} SAME
+rev counts mine   {'6.5': 34, '6.75': 11, '7': 7, '7.25': 3, '7.5': 0, '7.75': 0, '8': 0, '9': 0}
+rev counts theirs {'6.5': 34, '6.75': 11, '7': 7, '7.25': 3, '7.5': 0, '7.75': 0, '8': 0, '9': 0} SAME
+depth [24.4, 26.53, 30.11, 32.01, 34.6] [24.4, 26.53, 30.11, 32.01, 34.6]
+fwd peaks 6.5+ 55 55 matched 55 largest shift px 0 largest dz 0 only mine []
+rev peaks 6.5+ 34 34 matched 34 largest shift px 0 largest dz 0 only mine []
+  z 47.38 x 1724.3 y 1308.8 ['(54598) Bienor']
+  z 9.93 x 1455.1 y 1370.9 ['(613619) 2006 UX184']
+  z 9.14 x 848.3 y 803.2 []
+19 1 2 slow frames 1155 1155 bins 193 193
+fwd counts mine   {'6.5': 13, '6.75': 5, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0}
+fwd counts theirs {'6.5': 13, '6.75': 5, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} SAME
+rev counts mine   {'6.5': 11, '6.75': 6, '7': 2, '7.25': 2, '7.5': 0, '7.75': 0, '8': 0, '9': 0}
+rev counts theirs {'6.5': 11, '6.75': 6, '7': 2, '7.25': 2, '7.5': 0, '7.75': 0, '8': 0, '9': 0} SAME
+depth [11.35, 16.32, 23.88, 29.11, 33.08] [11.35, 16.32, 23.88, 29.11, 33.08]
+fwd peaks 6.5+ 13 13 matched 13 largest shift px 0 largest dz 0 only mine []
+rev peaks 6.5+ 11 11 matched 11 largest shift px 0 largest dz 0 only mine []
+counts agree, survey starts Thu Dec 24 12:55:53 UTC 2026

@@ -1,0 +1,98 @@
+4s frames 4/1155
+8s frames 52/1155
+13s frames 98/1155
+18s frames 150/1155
+23s frames 204/1155
+28s frames 250/1155
+32s frames 302/1155
+40s frames 352/1155
+45s frames 400/1155
+50s frames 454/1155
+55s frames 500/1155
+60s frames 556/1155
+65s frames 601/1155
+71s frames 649/1155
+77s frames 701/1155
+83s frames 747/1155
+89s frames 803/1155
+93s frames 847/1155
+99s frames 909/1155
+102s frames 951/1155
+110s frames 1001/1155
+116s frames 1056/1155
+120s frames 1102/1155
+124s frames 1151/1155
+loaded s0019_1_2 579 bins 125s
+known asteroids masked: 148
+clean fast row 0 42s
+clean fast row 128 45s
+clean fast row 256 45s
+clean fast row 384 47s
+clean fast row 512 85s
+clean fast row 640 85s
+clean fast row 768 85s
+clean fast row 896 90s
+clean fast row 1024 133s
+clean fast row 1152 134s
+clean fast row 1280 134s
+clean fast row 1408 134s
+clean fast row 1536 166s
+clean fast row 1664 178s
+clean fast row 1792 178s
+clean fast row 1920 178s
+18s search fast tiles 4/64 top {1: 7.0, -1: 8.2}
+33s search fast tiles 8/64 top {1: 7.0, -1: 6.4}
+49s search fast tiles 12/64 top {1: 6.8, -1: 7.1}
+60s search fast tiles 16/64 top {1: 6.5, -1: 6.6}
+76s search fast tiles 20/64 top {1: 7.0, -1: 7.2}
+88s search fast tiles 24/64 top {1: 7.8, -1: 7.0}
+104s search fast tiles 28/64 top {1: 6.5, -1: 6.2}
+118s search fast tiles 32/64 top {1: 6.7, -1: 6.4}
+132s search fast tiles 36/64 top {1: 7.1, -1: 6.7}
+144s search fast tiles 40/64 top {1: 6.5, -1: 6.1}
+158s search fast tiles 44/64 top {1: 7.5, -1: 6.1}
+174s search fast tiles 48/64 top {1: 9.9, -1: 7.3}
+186s search fast tiles 52/64 top {1: 7.6, -1: 7.2}
+199s search fast tiles 56/64 top {1: 6.8, -1: 6.2}
+212s search fast tiles 60/64 top {1: 6.1, -1: 6.2}
+224s search fast tiles 64/64 top {1: 6.9, -1: 6.2}
+FIELD s0019_1_2 fwd {'6.5': 55, '6.75': 19, '7': 6, '7.25': 3, '7.5': 3, '7.75': 3, '8': 3, '9': 3} rev {'6.5': 34, '6.75': 11, '7': 7, '7.25': 3, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [24.4, 26.53, 30.11, 32.01, 34.6] time {'load': 125, 'clean': 178, 'search': 225, 'depth': 88}
+  PEAK z 47.4 x 1724.3 y 1308.8 v 9.47 0.19 V 19.6 shape 0.94 [{'name': '(54598) Bienor', 'V': 19.17, 'sep': 0.2}]
+  PEAK z 9.9 x 1455.1 y 1370.9 v 6.85 -1.11 V 22.4 shape 0.84 [{'name': '(613619) 2006 UX184', 'V': 22.0, 'sep': 0.1}]
+  PEAK z 9.1 x 848.3 y 803.2 v 6.89 0.80 V 22.6 shape 0.69 []
+  KNOWN {'name': '(54598) Bienor', 'V': 19.17, 'rate': 9.46, 'r': 14.484, 'x': 1724.9, 'y': 1309.9, 'on_chip': [1816.08, 1841.33], 'z': np.float32(47.383835)}
+  KNOWN {'name': '(613619) 2006 UX184', 'V': 22.0, 'rate': 6.91, 'r': 20.646, 'x': 1455.4, 'y': 1371.6, 'on_chip': [1816.08, 1841.33], 'z': 9.925563209811816}
+known asteroids masked: 148
+clean slow row 0 12s
+clean slow row 128 12s
+clean slow row 256 13s
+clean slow row 384 13s
+clean slow row 512 21s
+clean slow row 640 21s
+clean slow row 768 22s
+clean slow row 896 23s
+clean slow row 1024 30s
+clean slow row 1152 31s
+clean slow row 1280 31s
+clean slow row 1408 34s
+clean slow row 1536 41s
+clean slow row 1664 43s
+clean slow row 1792 43s
+clean slow row 1920 43s
+3s search slow tiles 4/64 top {1: 7.2, -1: 6.4}
+4s search slow tiles 8/64 top {1: 6.8, -1: 6.5}
+6s search slow tiles 12/64 top {1: 0, -1: 6.2}
+7s search slow tiles 16/64 top {1: 7.5, -1: 7.2}
+8s search slow tiles 20/64 top {1: 7.0, -1: 6.9}
+9s search slow tiles 24/64 top {1: 8.1, -1: 6.1}
+10s search slow tiles 28/64 top {1: 6.7, -1: 0}
+12s search slow tiles 32/64 top {1: 5.5, -1: 5.7}
+13s search slow tiles 36/64 top {1: 7.1, -1: 6.8}
+15s search slow tiles 40/64 top {1: 6.1, -1: 6.6}
+16s search slow tiles 44/64 top {1: 6.5, -1: 0}
+17s search slow tiles 48/64 top {1: 6.9, -1: 6.1}
+18s search slow tiles 52/64 top {1: 0, -1: 6.1}
+19s search slow tiles 56/64 top {1: 6.2, -1: 6.2}
+21s search slow tiles 60/64 top {1: 5.9, -1: 6.1}
+22s search slow tiles 64/64 top {1: 6.3, -1: 7.3}
+FIELD s0019_1_2 fwd {'6.5': 13, '6.75': 5, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} rev {'6.5': 11, '6.75': 6, '7': 2, '7.25': 2, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [11.35, 16.32, 23.88, 29.11, 33.08] time {'load': 0, 'clean': 43, 'search': 22, 'depth': 63}

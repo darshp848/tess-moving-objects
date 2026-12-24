@@ -1,0 +1,101 @@
+5s frames 11/3477
+16s frames 149/3477
+29s frames 305/3477
+42s frames 449/3477
+54s frames 599/3477
+69s frames 755/3477
+85s frames 917/3477
+97s frames 1049/3477
+112s frames 1211/3477
+126s frames 1355/3477
+141s frames 1505/3477
+156s frames 1655/3477
+170s frames 1802/3477
+183s frames 1952/3477
+197s frames 2096/3477
+210s frames 2246/3477
+226s frames 2420/3477
+239s frames 2552/3477
+253s frames 2702/3477
+269s frames 2846/3477
+283s frames 3002/3477
+298s frames 3146/3477
+312s frames 3302/3477
+326s frames 3447/3477
+loaded s0036_1_2 581 bins 330s
+  6199 coarse, 1080 near the chip, 20 go to Horizons, 3 s
+  Horizons done, 4 s
+  own orbit minus JPL, px: median 0.005, 90% 0.040, over 1 px: [('2026 GR20', 19.7)]
+  726 objects, 0.21 MB, 5 s: /home/user/run-0af6b87/known/s0036_c1_ccd2.json
+known asteroids masked: 114
+clean fast row 0 52s
+clean fast row 128 57s
+clean fast row 256 58s
+clean fast row 384 58s
+clean fast row 512 102s
+clean fast row 640 105s
+clean fast row 768 105s
+clean fast row 896 106s
+clean fast row 1024 144s
+clean fast row 1152 158s
+clean fast row 1280 158s
+clean fast row 1408 158s
+clean fast row 1536 186s
+clean fast row 1664 195s
+clean fast row 1792 195s
+clean fast row 1920 196s
+15s search fast tiles 4/64 top {1: 6.7, -1: 6.8}
+27s search fast tiles 8/64 top {1: 8.8, -1: 8.2}
+37s search fast tiles 12/64 top {1: 6.6, -1: 6.8}
+49s search fast tiles 16/64 top {1: 6.3, -1: 6.2}
+63s search fast tiles 20/64 top {1: 9.5, -1: 6.6}
+74s search fast tiles 24/64 top {1: 6.1, -1: 6.2}
+85s search fast tiles 28/64 top {1: 6.6, -1: 6.6}
+101s search fast tiles 32/64 top {1: 8.8, -1: 6.4}
+118s search fast tiles 36/64 top {1: 6.5, -1: 6.6}
+136s search fast tiles 40/64 top {1: 6.4, -1: 6.0}
+147s search fast tiles 44/64 top {1: 6.5, -1: 6.7}
+163s search fast tiles 48/64 top {1: 6.7, -1: 6.6}
+175s search fast tiles 52/64 top {1: 6.9, -1: 6.5}
+184s search fast tiles 56/64 top {1: 5.9, -1: 6.0}
+193s search fast tiles 60/64 top {1: 8.0, -1: 6.9}
+203s search fast tiles 64/64 top {1: 6.7, -1: 6.3}
+FIELD s0036_1_2 fwd {'6.5': 43, '6.75': 10, '7': 4, '7.25': 3, '7.5': 1, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 37, '6.75': 4, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [33.37, 36.18, 40.59, 44.55, 46.56] time {'load': 330, 'clean': 196, 'search': 203, 'depth': 88}
+  PEAK z 9.5 x 886.7 y 734.9 v -9.58 -2.45 V 22.6 shape 0.90 []
+known asteroids masked: 114
+clean slow row 0 11s
+clean slow row 128 11s
+clean slow row 256 11s
+clean slow row 384 11s
+clean slow row 512 20s
+clean slow row 640 20s
+clean slow row 768 21s
+clean slow row 896 22s
+clean slow row 1024 30s
+clean slow row 1152 31s
+clean slow row 1280 31s
+clean slow row 1408 34s
+clean slow row 1536 42s
+clean slow row 1664 42s
+clean slow row 1792 43s
+clean slow row 1920 44s
+2s search slow tiles 4/64 top {1: 6.5, -1: 0}
+4s search slow tiles 8/64 top {1: 8.3, -1: 6.6}
+5s search slow tiles 12/64 top {1: 0, -1: 6.0}
+6s search slow tiles 16/64 top {1: 6.0, -1: 6.3}
+7s search slow tiles 20/64 top {1: 6.4, -1: 6.4}
+9s search slow tiles 24/64 top {1: 5.7, -1: 5.9}
+10s search slow tiles 28/64 top {1: 6.7, -1: 6.2}
+11s search slow tiles 32/64 top {1: 0, -1: 0}
+12s search slow tiles 36/64 top {1: 5.8, -1: 0}
+13s search slow tiles 40/64 top {1: 5.7, -1: 6.3}
+14s search slow tiles 44/64 top {1: 6.9, -1: 5.6}
+15s search slow tiles 48/64 top {1: 8.7, -1: 0}
+16s search slow tiles 52/64 top {1: 0, -1: 5.6}
+17s search slow tiles 56/64 top {1: 0, -1: 6.1}
+19s search slow tiles 60/64 top {1: 6.0, -1: 0}
+20s search slow tiles 64/64 top {1: 6.4, -1: 5.7}
+FIELD s0036_1_2 fwd {'6.5': 8, '6.75': 6, '7': 3, '7.25': 2, '7.5': 2, '7.75': 2, '8': 2, '9': 1} rev {'6.5': 4, '6.75': 1, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [14.73, 23.22, 33.99, 39.61, 43.61] time {'load': 0, 'clean': 44, 'search': 20, 'depth': 52}
+  PEAK z 9.2 x 274.2 y 1801.5 v -5.26 -0.37 V 22.6 shape 0.92 []
+  PEAK z 8.7 x 1686.9 y 1488.7 v -3.16 0.03 V 22.6 shape 0.92 [{'name': '2015 DZ250', 'V': 22.5, 'sep': 0.4}]
+  KNOWN {'name': '2026 GR20', 'V': 22.18, 'rate': 5.22, 'r': 27.173, 'x': 288.2, 'y': 1797.1, 'on_chip': [2280.9, 2306.15], 'z': None}

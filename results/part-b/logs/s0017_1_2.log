@@ -1,0 +1,102 @@
+3s frames 2/1130
+8s frames 52/1130
+13s frames 102/1130
+17s frames 150/1130
+22s frames 204/1130
+26s frames 252/1130
+30s frames 302/1130
+36s frames 352/1130
+42s frames 402/1130
+47s frames 452/1130
+52s frames 500/1130
+57s frames 553/1130
+62s frames 601/1130
+66s frames 651/1130
+74s frames 701/1130
+79s frames 753/1130
+83s frames 801/1130
+89s frames 851/1130
+94s frames 901/1130
+98s frames 951/1130
+103s frames 1001/1130
+109s frames 1051/1130
+113s frames 1102/1130
+loaded s0017_1_2 566 bins 116s
+  5994 coarse, 1274 near the chip, 8 go to Horizons, 3 s
+  Horizons done, 16 s
+  own orbit minus JPL, px: median 0.002, 90% 0.327, over 1 px: []
+  827 objects, 0.23 MB, 16 s: /home/user/run-0af6b87/known/s0017_c1_ccd2.json
+known asteroids masked: 136
+clean fast row 0 31s
+clean fast row 128 32s
+clean fast row 256 32s
+clean fast row 384 34s
+clean fast row 512 62s
+clean fast row 640 64s
+clean fast row 768 64s
+clean fast row 896 66s
+clean fast row 1024 92s
+clean fast row 1152 93s
+clean fast row 1280 96s
+clean fast row 1408 96s
+clean fast row 1536 125s
+clean fast row 1664 125s
+clean fast row 1792 128s
+clean fast row 1920 128s
+14s search fast tiles 4/64 top {1: 7.1, -1: 6.3}
+26s search fast tiles 8/64 top {1: 7.0, -1: 6.2}
+38s search fast tiles 12/64 top {1: 6.6, -1: 6.3}
+48s search fast tiles 16/64 top {1: 6.6, -1: 6.9}
+59s search fast tiles 20/64 top {1: 6.8, -1: 6.6}
+69s search fast tiles 24/64 top {1: 6.2, -1: 6.7}
+80s search fast tiles 28/64 top {1: 6.8, -1: 6.5}
+89s search fast tiles 32/64 top {1: 6.5, -1: 6.8}
+101s search fast tiles 36/64 top {1: 6.5, -1: 6.8}
+109s search fast tiles 40/64 top {1: 6.0, -1: 5.9}
+122s search fast tiles 44/64 top {1: 6.9, -1: 18.4}
+134s search fast tiles 48/64 top {1: 6.4, -1: 6.6}
+145s search fast tiles 52/64 top {1: 6.9, -1: 6.7}
+155s search fast tiles 56/64 top {1: 8.4, -1: 6.3}
+168s search fast tiles 60/64 top {1: 7.7, -1: 6.8}
+177s search fast tiles 64/64 top {1: 6.5, -1: 6.4}
+FIELD s0017_1_2 fwd {'6.5': 58, '6.75': 20, '7': 7, '7.25': 3, '7.5': 2, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 36, '6.75': 14, '7': 4, '7.25': 1, '7.5': 1, '7.75': 1, '8': 0, '9': 0} depth S/N(20.5) [26.49, 30.12, 32.88, 35.81, 38.14] time {'load': 116, 'clean': 128, 'search': 177, 'depth': 68}
+  PEAK z 12.3 x 1711.9 y 1167.5 v 8.09 1.34 V 22.1 shape 0.87 [{'name': '2017 SX398', 'V': 21.98, 'sep': 0.1}]
+  PEAK z 7.6 x 422.8 y 1614.7 v 15.42 3.01 V 22.7 shape 0.90 []
+  KNOWN {'name': '(612290) 2001 UC18', 'V': 18.52, 'rate': 16.42, 'r': 1.354, 'x': 351.3, 'y': 1502.8, 'on_chip': [1764.68, 1789.93], 'z': None}
+  KNOWN {'name': '2017 SX398', 'V': 21.98, 'rate': 8.21, 'r': 17.159, 'x': 1713.1, 'y': 1169.2, 'on_chip': [1764.68, 1789.93], 'z': 12.316785575126925}
+known asteroids masked: 136
+clean slow row 0 8s
+clean slow row 128 9s
+clean slow row 256 9s
+clean slow row 384 9s
+clean slow row 512 17s
+clean slow row 640 17s
+clean slow row 768 18s
+clean slow row 896 18s
+clean slow row 1024 25s
+clean slow row 1152 25s
+clean slow row 1280 25s
+clean slow row 1408 27s
+clean slow row 1536 33s
+clean slow row 1664 37s
+clean slow row 1792 37s
+clean slow row 1920 37s
+3s search slow tiles 4/64 top {1: 6.9, -1: 6.1}
+4s search slow tiles 8/64 top {1: 6.4, -1: 6.7}
+6s search slow tiles 12/64 top {1: 5.7, -1: 7.0}
+6s search slow tiles 16/64 top {1: 6.3, -1: 6.9}
+7s search slow tiles 20/64 top {1: 0, -1: 6.6}
+8s search slow tiles 24/64 top {1: 6.7, -1: 6.3}
+9s search slow tiles 28/64 top {1: 6.2, -1: 6.2}
+10s search slow tiles 32/64 top {1: 5.8, -1: 6.0}
+11s search slow tiles 36/64 top {1: 5.6, -1: 0}
+12s search slow tiles 40/64 top {1: 6.1, -1: 6.3}
+13s search slow tiles 44/64 top {1: 0, -1: 5.7}
+14s search slow tiles 48/64 top {1: 0, -1: 0}
+15s search slow tiles 52/64 top {1: 5.9, -1: 6.2}
+16s search slow tiles 56/64 top {1: 6.7, -1: 7.3}
+17s search slow tiles 60/64 top {1: 0, -1: 6.1}
+18s search slow tiles 64/64 top {1: 0, -1: 0}
+FIELD s0017_1_2 fwd {'6.5': 3, '6.75': 1, '7': 1, '7.25': 1, '7.5': 1, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 6, '6.75': 2, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [9.29, 14.82, 21.39, 31.12, 35.0] time {'load': 0, 'clean': 37, 'search': 19, 'depth': 53}
+  PEAK z 30.2 x 44.6 y 766.2 v 3.11 -0.01 V 21.1 shape 0.86 [{'name': '(202421) 2005 UQ513', 'V': 20.78, 'sep': 0.2}]
+  KNOWN {'name': '(202421) 2005 UQ513', 'V': 20.78, 'rate': 3.11, 'r': 47.964, 'x': 45.4, 'y': 766.9, 'on_chip': [1764.68, 1789.93], 'z': 30.150297247280506}

@@ -1,0 +1,248 @@
+6s frames 5/3464
+18s frames 155/3464
+31s frames 305/3464
+46s frames 455/3464
+60s frames 605/3464
+72s frames 749/3464
+87s frames 905/3464
+101s frames 1055/3464
+118s frames 1211/3464
+134s frames 1349/3464
+151s frames 1499/3464
+166s frames 1643/3464
+183s frames 1801/3464
+197s frames 1945/3464
+212s frames 2101/3464
+229s frames 2251/3464
+245s frames 2401/3464
+258s frames 2551/3464
+273s frames 2695/3464
+289s frames 2857/3464
+303s frames 3001/3464
+318s frames 3145/3464
+334s frames 3301/3464
+350s frames 3452/3464
+loaded s0028_1_4 579 bins 350s
+  27928 coarse, 6235 near the chip, 36 go to Horizons, 7 s
+  Horizons done, 10 s
+  own orbit minus JPL, px: median 0.010, 90% 2.008, over 1 px: [('2010 LN68', 6.4), ('2002 CB249', 2.3), ('2025 MU350', 1.7), ('2025 NQ190', 41.9), ('2025 OW342', 6.4)]
+  4273 objects, 1.29 MB, 13 s: /home/user/run-0af6b87/known/s0028_c1_ccd4.json
+known asteroids masked: 819
+clean fast row 0 43s
+clean fast row 128 47s
+clean fast row 256 47s
+clean fast row 384 47s
+clean fast row 512 113s
+clean fast row 640 113s
+clean fast row 768 113s
+clean fast row 896 113s
+clean fast row 1024 156s
+clean fast row 1152 169s
+clean fast row 1280 172s
+clean fast row 1408 172s
+clean fast row 1536 207s
+clean fast row 1664 209s
+clean fast row 1792 214s
+clean fast row 1920 215s
+Traceback (most recent call last):
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 761, in urlopen
+    self._prepare_proxy(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1064, in _prepare_proxy
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connection.py", line 904, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connection.py", line 1106, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/ssl.py", line 471, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/ssl.py", line 1129, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/ssl.py", line 1446, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [Errno 104] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/venv/lib/python3.13/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/util/retry.py", line 519, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 761, in urlopen
+    self._prepare_proxy(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connectionpool.py", line 1064, in _prepare_proxy
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connection.py", line 904, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<14 lines>...
+        assert_fingerprint=self.assert_fingerprint,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/connection.py", line 1106, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+        sock=sock,
+    ...<8 lines>...
+        tls_in_tls=tls_in_tls,
+    )
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+  File "/home/user/venv/lib/python3.13/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/ssl.py", line 471, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/ssl.py", line 1129, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/ssl.py", line 1446, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/run-0af6b87/search/field.py", line 57, in <module>
+    for m in modes: main(*a, part, keep=True, mode=m)
+                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/run-0af6b87/search/field.py", line 31, in main
+    T['clean'] = time.time() - a; a = time.time(); stack.run(d, mode); T['search'] = time.time() - a; a = time.time()
+                                                   ~~~~~~~~~^^^^^^^^^
+  File "/home/user/run-0af6b87/search/stack.py", line 157, in run
+    Field(d, mode, tag)          # makes the observer cache once
+    ~~~~~^^^^^^^^^^^^^^
+  File "/home/user/run-0af6b87/search/stack.py", line 20, in __init__
+    self.obs = geom.observer(np.array([b['btjd'] for b in self.meta['bins']])); self.tref = float((self.t[0] + self.t[-1]) / 2)
+               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/run-0af6b87/search/geom.py", line 25, in observer
+    r = requests.get('https://ssd.jpl.nasa.gov/api/horizons.api', params=q, timeout=60).text
+        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/venv/lib/python3.13/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "/home/user/venv/lib/python3.13/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/venv/lib/python3.13/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/user/venv/lib/python3.13/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/user/venv/lib/python3.13/site-packages/requests/adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+22s search fast tiles 4/64 top {1: 6.8, -1: 0}
+32s search fast tiles 8/64 top {1: 6.6, -1: 6.2}
+43s search fast tiles 12/64 top {1: 6.2, -1: 0}
+54s search fast tiles 16/64 top {1: 6.7, -1: 6.8}
+65s search fast tiles 20/64 top {1: 8.0, -1: 6.7}
+75s search fast tiles 24/64 top {1: 7.3, -1: 6.1}
+87s search fast tiles 28/64 top {1: 7.7, -1: 6.6}
+97s search fast tiles 32/64 top {1: 23.8, -1: 0}
+110s search fast tiles 36/64 top {1: 7.0, -1: 0}
+122s search fast tiles 40/64 top {1: 5.6, -1: 6.7}
+134s search fast tiles 44/64 top {1: 6.6, -1: 5.8}
+145s search fast tiles 48/64 top {1: 30.4, -1: 6.9}
+156s search fast tiles 52/64 top {1: 7.1, -1: 5.8}
+165s search fast tiles 56/64 top {1: 7.1, -1: 6.5}
+177s search fast tiles 60/64 top {1: 10.0, -1: 22.1}
+187s search fast tiles 64/64 top {1: 5.9, -1: 0}
+FIELD s0028_1_4 fwd {'6.5': 29, '6.75': 15, '7': 4, '7.25': 2, '7.5': 1, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 6, '6.75': 0, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [23.19, 25.6, 28.99, 32.56, 34.61] time {'load': 0, 'clean': 0, 'search': 188, 'depth': 101}
+  PEAK z 46.2 x 1785.6 y 1320.5 v 18.39 1.96 V 19.9 shape 0.98 [{'name': '(145627) 2006 RY102', 'V': 19.6, 'sep': 0.1}]
+  KNOWN {'name': '2010 LN68', 'V': 20.13, 'rate': 10.38, 'r': 12.559, 'x': 1111.9, 'y': 913.0, 'on_chip': [2061.84, 2087.34], 'z': None}
+  KNOWN {'name': '2026 SE12', 'V': 21.6, 'rate': 9.45, 'r': 13.445, 'x': 1219.8, 'y': 2043.8, 'on_chip': [2061.84, 2067.34], 'z': None}
+  KNOWN {'name': '2020 PG3', 'V': 22.19, 'rate': 11.4, 'r': 11.385, 'x': 1928.5, 'y': 269.5, 'on_chip': [2061.84, 2082.84], 'z': None}
+known asteroids masked: 819
+clean slow row 0 11s
+clean slow row 128 11s
+clean slow row 256 11s
+clean slow row 384 12s
+clean slow row 512 20s
+clean slow row 640 21s
+clean slow row 768 21s
+clean slow row 896 21s
+clean slow row 1024 29s
+clean slow row 1152 30s
+clean slow row 1280 32s
+clean slow row 1408 32s
+clean slow row 1536 40s
+clean slow row 1664 42s
+clean slow row 1792 43s
+clean slow row 1920 43s
+2s search slow tiles 4/64 top {1: 0, -1: 0}
+3s search slow tiles 8/64 top {1: 7.0, -1: 0}
+4s search slow tiles 12/64 top {1: 0, -1: 0}
+6s search slow tiles 16/64 top {1: 0, -1: 0}
+7s search slow tiles 20/64 top {1: 8.6, -1: 0}
+8s search slow tiles 24/64 top {1: 0, -1: 0}
+9s search slow tiles 28/64 top {1: 0, -1: 0}
+10s search slow tiles 32/64 top {1: 0, -1: 0}
+11s search slow tiles 36/64 top {1: 0, -1: 0}
+12s search slow tiles 40/64 top {1: 0, -1: 0}
+13s search slow tiles 44/64 top {1: 0, -1: 0}
+14s search slow tiles 48/64 top {1: 0, -1: 0}
+15s search slow tiles 52/64 top {1: 6.1, -1: 5.9}
+16s search slow tiles 56/64 top {1: 0, -1: 5.9}
+17s search slow tiles 60/64 top {1: 0, -1: 6.4}
+19s search slow tiles 64/64 top {1: 5.8, -1: 0}
+FIELD s0028_1_4 fwd {'6.5': 5, '6.75': 4, '7': 4, '7.25': 2, '7.5': 1, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 0, '6.75': 0, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [9.31, 14.42, 21.55, 29.97, 33.24] time {'load': 0, 'clean': 43, 'search': 19, 'depth': 68}
+  PEAK z 11.8 x 88.5 y 378.1 v 3.74 0.06 V 22.0 shape 0.82 [{'name': '2010 PU75', 'V': 21.5, 'sep': 0.1}]
+  KNOWN {'name': '2010 PU75', 'V': 21.5, 'rate': 3.74, 'r': 36.347, 'x': 89.1, 'y': 377.5, 'on_chip': [2061.84, 2087.34], 'z': 11.75162476788392}
+  KNOWN {'name': '(523674) 2013 MA12', 'V': 21.84, 'rate': 3.45, 'r': 42.448, 'x': 470.3, 'y': 649.7, 'on_chip': [2061.84, 2087.34], 'z': 7.23221621099652}
+  KNOWN {'name': '2025 NA550', 'V': 22.19, 'rate': 3.59, 'r': 39.955, 'x': 640.0, 'y': 1034.7, 'on_chip': [2061.84, 2087.34], 'z': None}
+  KNOWN {'name': '2025 OT342', 'V': 22.3, 'rate': 3.24, 'r': 45.528, 'x': 182.5, 'y': 209.2, 'on_chip': [2061.84, 2087.34], 'z': None}
+  KNOWN {'name': '2025 NQ190', 'V': 22.45, 'rate': 3.46, 'r': 41.915, 'x': 588.1, 'y': 405.1, 'on_chip': [2061.84, 2087.34], 'z': None}

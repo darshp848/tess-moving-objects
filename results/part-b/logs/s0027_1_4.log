@@ -1,0 +1,123 @@
+6s frames 11/3360
+18s frames 155/3360
+31s frames 311/3360
+45s frames 449/3360
+59s frames 605/3360
+75s frames 749/3360
+89s frames 905/3360
+103s frames 1061/3360
+115s frames 1223/3360
+128s frames 1361/3360
+143s frames 1511/3360
+157s frames 1661/3360
+170s frames 1789/3360
+184s frames 1951/3360
+196s frames 2101/3360
+210s frames 2251/3360
+224s frames 2395/3360
+239s frames 2551/3360
+252s frames 2701/3360
+266s frames 2839/3360
+282s frames 3007/3360
+294s frames 3145/3360
+310s frames 3295/3360
+loaded s0027_1_4 561 bins 317s
+  27487 coarse, 5828 near the chip, 39 go to Horizons, 6 s
+  Horizons done, 8 s
+  own orbit minus JPL, px: median 0.042, 90% 42.340, over 1 px: [('2019 PL99', 15.5), ('2019 PS99', 39.8), ('2025 ME348', 171.6), ('2025 MY348', 2.7), ('2025 NX189', 165.2), ('2025 NY189', 23.7), ('2025 NA190', 48.3), ('2025 NB190', 112.6), ('2025 NJ191', 18.0), ('2025 NQ191', 13.0), ('2025 NU191', 1.9), ('2025 NE203', 1.2)]
+  4012 objects, 1.19 MB, 10 s: /home/user/run-0af6b87/known/s0027_c1_ccd4.json
+known asteroids masked: 747
+clean fast row 0 34s
+clean fast row 128 36s
+clean fast row 256 36s
+clean fast row 384 36s
+clean fast row 512 64s
+clean fast row 640 65s
+clean fast row 768 68s
+clean fast row 896 70s
+clean fast row 1024 95s
+clean fast row 1152 98s
+clean fast row 1280 104s
+clean fast row 1408 106s
+clean fast row 1536 126s
+clean fast row 1664 128s
+clean fast row 1792 132s
+clean fast row 1920 133s
+9s search fast tiles 4/64 top {1: 11.1, -1: 0}
+17s search fast tiles 8/64 top {1: 6.1, -1: 6.5}
+23s search fast tiles 12/64 top {1: 10.4, -1: 6.9}
+31s search fast tiles 16/64 top {1: 0, -1: 0}
+37s search fast tiles 20/64 top {1: 5.9, -1: 0}
+44s search fast tiles 24/64 top {1: 0, -1: 0}
+50s search fast tiles 28/64 top {1: 6.3, -1: 6.8}
+57s search fast tiles 32/64 top {1: 6.0, -1: 6.1}
+66s search fast tiles 36/64 top {1: 5.9, -1: 6.5}
+74s search fast tiles 40/64 top {1: 5.8, -1: 6.3}
+81s search fast tiles 44/64 top {1: 6.5, -1: 6.1}
+87s search fast tiles 48/64 top {1: 7.6, -1: 7.3}
+95s search fast tiles 52/64 top {1: 6.8, -1: 6.7}
+102s search fast tiles 56/64 top {1: 6.6, -1: 6.9}
+110s search fast tiles 60/64 top {1: 6.4, -1: 6.5}
+118s search fast tiles 64/64 top {1: 11.0, -1: 6.5}
+FIELD s0027_1_4 fwd {'6.5': 36, '6.75': 15, '7': 10, '7.25': 6, '7.5': 5, '7.75': 4, '8': 3, '9': 2} rev {'6.5': 23, '6.75': 9, '7': 4, '7.25': 2, '7.5': 1, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [17.65, 21.04, 25.45, 27.32, 30.08] time {'load': 317, 'clean': 133, 'search': 118, 'depth': 69}
+  PEAK z 13.7 x 80.4 y 1173.7 v 11.21 -3.72 V 21.6 shape 0.88 []
+  PEAK z 12.0 x 880.8 y 15.1 v 6.46 -0.49 V 22.0 shape 0.81 [{'name': '(55576) Amycus', 'V': 20.95, 'sep': 0.2}]
+  PEAK z 8.3 x 262.3 y 326.7 v 9.62 3.66 V 20.6 shape 0.85 []
+  PEAK z 7.8 x 386.0 y 51.5 v 15.62 -1.43 V 22.2 shape 0.87 []
+  PEAK z 7.6 x 1897.5 y 1285.1 v 13.64 -0.51 V 21.9 shape 0.88 []
+  KNOWN {'name': '(55576) Amycus', 'V': 20.95, 'rate': 6.47, 'r': 21.934, 'x': 881.0, 'y': 14.3, 'on_chip': [2036.27, 2060.77], 'z': 11.982386640633342}
+  KNOWN {'name': '2020 PR', 'V': 21.06, 'rate': 16.34, 'r': 1.443, 'x': 1108.3, 'y': 636.9, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': 'C/2026 M3 (MASTER)', 'V': 21.19, 'rate': 12.33, 'r': 16.727, 'x': 2036.9, 'y': 1353.8, 'on_chip': [2036.27, 2037.77], 'z': None}
+  KNOWN {'name': '2025 NP607', 'V': 21.73, 'rate': 8.98, 'r': 14.215, 'x': 87.8, 'y': 1195.3, 'on_chip': [2041.02, 2060.77], 'z': None}
+  KNOWN {'name': '2022 OU15', 'V': 21.95, 'rate': 8.81, 'r': 13.374, 'x': 11.7, 'y': 1001.8, 'on_chip': [2058.02, 2060.77], 'z': None}
+  KNOWN {'name': '(330836) Orius', 'V': 22.47, 'rate': 7.31, 'r': 18.63, 'x': 1492.3, 'y': 1761.0, 'on_chip': [2036.27, 2060.77], 'z': None}
+known asteroids masked: 747
+clean slow row 0 8s
+clean slow row 128 9s
+clean slow row 256 9s
+clean slow row 384 9s
+clean slow row 512 17s
+clean slow row 640 17s
+clean slow row 768 18s
+clean slow row 896 18s
+clean slow row 1024 26s
+clean slow row 1152 26s
+clean slow row 1280 27s
+clean slow row 1408 27s
+clean slow row 1536 34s
+clean slow row 1664 35s
+clean slow row 1792 35s
+clean slow row 1920 35s
+2s search slow tiles 4/64 top {1: 12.0, -1: 5.9}
+3s search slow tiles 8/64 top {1: 6.4, -1: 6.0}
+3s search slow tiles 12/64 top {1: 0, -1: 0}
+4s search slow tiles 16/64 top {1: 6.7, -1: 7.1}
+5s search slow tiles 20/64 top {1: 0, -1: 0}
+6s search slow tiles 24/64 top {1: 6.6, -1: 0}
+7s search slow tiles 28/64 top {1: 0, -1: 0}
+7s search slow tiles 32/64 top {1: 6.1, -1: 6.4}
+8s search slow tiles 36/64 top {1: 7.1, -1: 0}
+9s search slow tiles 40/64 top {1: 0, -1: 6.3}
+10s search slow tiles 44/64 top {1: 0, -1: 0}
+11s search slow tiles 48/64 top {1: 0, -1: 6.1}
+11s search slow tiles 52/64 top {1: 5.8, -1: 0}
+12s search slow tiles 56/64 top {1: 6.2, -1: 5.7}
+13s search slow tiles 60/64 top {1: 11.6, -1: 0}
+14s search slow tiles 64/64 top {1: 6.9, -1: 6.4}
+FIELD s0027_1_4 fwd {'6.5': 6, '6.75': 4, '7': 4, '7.25': 3, '7.5': 3, '7.75': 3, '8': 3, '9': 3} rev {'6.5': 1, '6.75': 1, '7': 1, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [7.43, 11.49, 16.0, 22.38, 28.08] time {'load': 0, 'clean': 35, 'search': 14, 'depth': 53}
+  PEAK z 12.5 x 819.6 y 1979.6 v 4.43 -0.10 V 22.0 shape 0.83 []
+  PEAK z 12.0 x 881.0 y 15.3 v 6.44 -0.49 V 21.7 shape 0.93 [{'name': '(55576) Amycus', 'V': 20.95, 'sep': 0.1}]
+  PEAK z 10.6 x 740.1 y 1969.5 v 3.97 0.11 V 22.3 shape 0.82 []
+  KNOWN {'name': '2025 NE203', 'V': 21.49, 'rate': 5.45, 'r': 28.172, 'x': 2045.2, 'y': 752.9, 'on_chip': [2036.27, 2037.02], 'z': None}
+  KNOWN {'name': '2025 NU191', 'V': 21.7, 'rate': 4.81, 'r': 30.39, 'x': 1900.3, 'y': 499.1, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 MY348', 'V': 22.08, 'rate': 4.01, 'r': 36.146, 'x': 1551.9, 'y': 215.5, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 NY189', 'V': 22.14, 'rate': 4.98, 'r': 29.419, 'x': 279.4, 'y': 39.6, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 NH587', 'V': 22.15, 'rate': 4.69, 'r': 30.145, 'x': 592.2, 'y': 581.0, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 MT394', 'V': 22.16, 'rate': 4.53, 'r': 31.62, 'x': 1577.8, 'y': 463.7, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2023 LG7', 'V': 22.23, 'rate': 3.72, 'r': 37.257, 'x': 32.0, 'y': 576.5, 'on_chip': [2043.77, 2060.77], 'z': None}
+  KNOWN {'name': '2025 MO399', 'V': 22.23, 'rate': 3.28, 'r': 45.289, 'x': 892.6, 'y': 3.4, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 NB190', 'V': 22.38, 'rate': 4.17, 'r': 33.844, 'x': 656.5, 'y': 623.6, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 NZ546', 'V': 22.38, 'rate': 4.72, 'r': 30.899, 'x': 1614.7, 'y': 937.9, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 NA190', 'V': 22.4, 'rate': 4.44, 'r': 31.478, 'x': 1013.6, 'y': 205.6, 'on_chip': [2036.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 NQ191', 'V': 22.4, 'rate': 4.33, 'r': 31.474, 'x': 20.7, 'y': 196.8, 'on_chip': [2051.27, 2060.77], 'z': None}
+  KNOWN {'name': '2025 NX189', 'V': 22.44, 'rate': 3.9, 'r': 38.229, 'x': 1823.9, 'y': 400.5, 'on_chip': [2036.27, 2060.77], 'z': None}

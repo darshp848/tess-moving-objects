@@ -1,0 +1,120 @@
+4s frames 12/1196
+8s frames 52/1196
+13s frames 100/1196
+18s frames 152/1196
+24s frames 200/1196
+30s frames 254/1196
+34s frames 302/1196
+42s frames 350/1196
+48s frames 406/1196
+52s frames 452/1196
+57s frames 500/1196
+62s frames 550/1196
+67s frames 600/1196
+73s frames 650/1196
+80s frames 704/1196
+85s frames 748/1196
+90s frames 800/1196
+95s frames 852/1196
+100s frames 900/1196
+104s frames 950/1196
+111s frames 1000/1196
+115s frames 1050/1196
+120s frames 1100/1196
+126s frames 1152/1196
+loaded s0005_1_2 598 bins 131s
+integrating 1507904 orbits to sectors 1-13
+  112179/1507904 orbits, 30 s
+  420403/1507904 orbits, 60 s
+  724531/1507904 orbits, 90 s
+  1075763/1507904 orbits, 120 s
+  1465907/1507904 orbits, 150 s
+  integration took 154 s
+  7735 coarse, 1557 near the chip, 16 go to Horizons, 188 s
+  Horizons done, 190 s
+  own orbit minus JPL, px: median 0.002, 90% 5.084, over 1 px: [('2003 WN193', 87.7), ('2006 SL371', 10.1)]
+  1022 objects, 0.31 MB, 190 s: /home/user/run-0af6b87/known/s0005_c1_ccd2.json
+known asteroids masked: 179
+clean fast row 0 49s
+clean fast row 128 49s
+clean fast row 256 49s
+clean fast row 384 50s
+clean fast row 512 86s
+clean fast row 640 100s
+clean fast row 768 100s
+clean fast row 896 102s
+clean fast row 1024 131s
+clean fast row 1152 148s
+clean fast row 1280 149s
+clean fast row 1408 152s
+clean fast row 1536 173s
+clean fast row 1664 187s
+clean fast row 1792 188s
+clean fast row 1920 190s
+18s search fast tiles 4/64 top {1: 7.4, -1: 6.3}
+31s search fast tiles 8/64 top {1: 6.8, -1: 6.4}
+43s search fast tiles 12/64 top {1: 7.0, -1: 7.2}
+55s search fast tiles 16/64 top {1: 6.0, -1: 6.4}
+67s search fast tiles 20/64 top {1: 6.7, -1: 6.3}
+83s search fast tiles 24/64 top {1: 6.8, -1: 6.5}
+97s search fast tiles 28/64 top {1: 7.2, -1: 6.6}
+111s search fast tiles 32/64 top {1: 5.9, -1: 6.1}
+129s search fast tiles 36/64 top {1: 6.6, -1: 6.5}
+144s search fast tiles 40/64 top {1: 7.0, -1: 6.3}
+159s search fast tiles 44/64 top {1: 6.4, -1: 6.4}
+174s search fast tiles 48/64 top {1: 6.9, -1: 5.8}
+188s search fast tiles 52/64 top {1: 6.7, -1: 6.7}
+207s search fast tiles 56/64 top {1: 5.8, -1: 6.4}
+221s search fast tiles 60/64 top {1: 6.4, -1: 7.2}
+235s search fast tiles 64/64 top {1: 6.9, -1: 6.8}
+FIELD s0005_1_2 fwd {'6.5': 78, '6.75': 32, '7': 10, '7.25': 5, '7.5': 2, '7.75': 2, '8': 2, '9': 2} rev {'6.5': 31, '6.75': 9, '7': 3, '7.25': 2, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [30.92, 35.11, 40.77, 43.99, 47.69] time {'load': 131, 'clean': 190, 'search': 236, 'depth': 88}
+  PEAK z 14.4 x 1342.6 y 1496.9 v -15.52 -0.39 V 18.6 shape 0.92 [{'name': 'C/2011 KP36 (Spacewatch)', 'V': 18.03, 'sep': 0.3}]
+  PEAK z 24.5 x 564.5 y 497.1 v -6.40 -0.20 V 21.7 shape 0.86 [{'name': '(600217) 2011 QY100', 'V': 21.25, 'sep': 0.1}]
+  KNOWN {'name': 'C/2011 KP36 (Spacewatch)', 'V': 18.03, 'rate': 15.51, 'r': 7.942, 'x': 1336.3, 'y': 1501.7, 'on_chip': [1437.97, 1464.48], 'z': np.float32(14.399966)}
+  KNOWN {'name': '(600217) 2011 QY100', 'V': 21.25, 'rate': 6.4, 'r': 19.762, 'x': 562.2, 'y': 499.3, 'on_chip': [1437.97, 1464.47], 'z': 24.476533186822977}
+  KNOWN {'name': 'C/2011 F1 (LINEAR)', 'V': 21.79, 'rate': 10.18, 'r': 16.694, 'x': 655.4, 'y': 1275.8, 'on_chip': [1437.97, 1464.47], 'z': None}
+known asteroids masked: 179
+clean slow row 0 9s
+clean slow row 128 10s
+clean slow row 256 10s
+clean slow row 384 10s
+clean slow row 512 19s
+clean slow row 640 19s
+clean slow row 768 19s
+clean slow row 896 19s
+clean slow row 1024 28s
+clean slow row 1152 30s
+clean slow row 1280 30s
+clean slow row 1408 30s
+clean slow row 1536 38s
+clean slow row 1664 38s
+clean slow row 1792 40s
+clean slow row 1920 40s
+2s search slow tiles 4/64 top {1: 6.0, -1: 5.7}
+4s search slow tiles 8/64 top {1: 6.9, -1: 6.8}
+5s search slow tiles 12/64 top {1: 6.4, -1: 6.9}
+6s search slow tiles 16/64 top {1: 5.8, -1: 6.0}
+8s search slow tiles 20/64 top {1: 6.0, -1: 6.6}
+9s search slow tiles 24/64 top {1: 6.8, -1: 6.1}
+10s search slow tiles 28/64 top {1: 0, -1: 6.1}
+11s search slow tiles 32/64 top {1: 6.2, -1: 6.1}
+12s search slow tiles 36/64 top {1: 0, -1: 6.2}
+13s search slow tiles 40/64 top {1: 6.5, -1: 5.7}
+14s search slow tiles 44/64 top {1: 6.3, -1: 6.1}
+15s search slow tiles 48/64 top {1: 0, -1: 6.0}
+16s search slow tiles 52/64 top {1: 77.3, -1: 0}
+17s search slow tiles 56/64 top {1: 6.4, -1: 6.0}
+18s search slow tiles 60/64 top {1: 5.6, -1: 0}
+18s search slow tiles 64/64 top {1: 5.8, -1: 5.8}
+FIELD s0005_1_2 fwd {'6.5': 11, '6.75': 10, '7': 9, '7.25': 6, '7.5': 5, '7.75': 5, '8': 5, '9': 4} rev {'6.5': 8, '6.75': 5, '7': 2, '7.25': 1, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [16.24, 23.15, 31.26, 39.79, 46.94] time {'load': 0, 'clean': 40, 'search': 19, 'depth': 56}
+  PEAK z 55.4 x 861.4 y 1579.3 v -3.44 0.16 V 20.3 shape 0.91 [{'name': "(229762) G!kun||'homdima", 'V': 19.74, 'sep': 0.0}]
+  PEAK z 27.7 x 1719.2 y 1164.6 v -5.03 -0.02 V 21.3 shape 0.94 [{'name': '(523644) 2010 VX11', 'V': 20.94, 'sep': 0.1}]
+  PEAK z 24.5 x 564.5 y 497.0 v -6.40 -0.19 V 21.3 shape 0.98 [{'name': '(600217) 2011 QY100', 'V': 21.25, 'sep': 0.1}]
+  PEAK z 12.9 x 338.5 y 1850.8 v -3.37 0.12 V 22.4 shape 0.94 [{'name': '(535020) 2014 WG509', 'V': 22.28, 'sep': 0.1}]
+  PEAK z 8.2 x 765.4 y 1965.0 v -4.04 -0.22 V 22.8 shape 0.82 [{'name': '(856771) 2011 VZ24', 'V': 22.49, 'sep': 0.2}]
+  KNOWN {'name': "(229762) G!kun||'homdima", 'V': 19.74, 'rate': 3.44, 'r': 42.169, 'x': 860.1, 'y': 1580.2, 'on_chip': [1437.97, 1464.48], 'z': np.float32(55.382236)}
+  KNOWN {'name': '(523644) 2010 VX11', 'V': 20.94, 'rate': 5.04, 'r': 28.832, 'x': 1717.1, 'y': 1166.0, 'on_chip': [1437.97, 1464.47], 'z': 27.688308431777465}
+  KNOWN {'name': '(600217) 2011 QY100', 'V': 21.25, 'rate': 6.4, 'r': 19.762, 'x': 562.2, 'y': 499.3, 'on_chip': [1437.97, 1464.47], 'z': np.float32(24.542892)}
+  KNOWN {'name': '(535020) 2014 WG509', 'V': 22.28, 'rate': 3.38, 'r': 43.88, 'x': 337.4, 'y': 1851.6, 'on_chip': [1437.97, 1464.48], 'z': 12.91014505215294}
+  KNOWN {'name': '(669535) 2012 XR157', 'V': 22.41, 'rate': 3.83, 'r': 40.593, 'x': 1821.4, 'y': 2034.8, 'on_chip': [1437.97, 1464.48], 'z': None}
+  KNOWN {'name': '(856771) 2011 VZ24', 'V': 22.49, 'rate': 4.06, 'r': 35.475, 'x': 764.2, 'y': 1965.9, 'on_chip': [1437.97, 1464.48], 'z': 8.238945742684926}
