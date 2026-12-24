@@ -13,11 +13,11 @@ Rules: `safeguards/RULES.md` (Part 3) and `RULES-ADDED.md` (written before the p
 | A18 | 28 | pass | 1.7% | 1.01 +- 0.44 (CCD 3 A, copied) | pass (A 0.529 +- 0.053, S/N 10.0, B 0.633 +- 0.046, S/N 13.8) | no flag | no flag | none | no copy found |
 | A18 | 68 | pass | 2.9% | 2.29 +- 0.69 (CCD 4 A, copied) | not testable (no output edge crossed) | no flag | no flag | none | no copy found |
 | A8 | 2 | pass | 1.5% | 0.45 +- 0.14 (CCD 4 B, copied) | pass (C 0.87 +- 0.045, S/N 19.2, D 0.802 +- 0.048, S/N 16.6) | no flag | no flag | none | no copy found |
-| A8 | 44 | not tested | | | not tested | FLAG for hours only: 974 Lioba 12 h | no flag | G1, G2 | incomplete |
-| A14 | 20 | pass | 2.9% | 1.93 +- 0.57 (CCD 3 C, copied) | not testable (no output edge crossed) | FLAG for hours only: 174 Phaedra 13 h, 192 Nausikaa 20 h | no flag | none | no copy found |
-| A14 | 47 | not tested | | | not tested | no flag | no flag | G1, G2 | incomplete |
-| A15 | 20 | not tested | | | not tested | no flag | no flag | G1, G2 | incomplete |
-| A15 | 60 | not tested | | | not tested | no flag | no flag | G1, G2 | incomplete |
+| A8 | 44 | pass | 0.9% | 0.62 +- 0.28 (CCD 3 D, copied) | not testable (no output edge crossed) | FLAG for hours only: 974 Lioba 12 h | no flag | none | no copy found |
+| A14 | 20 | pass | 2.9% | 1.93 +- 0.57 (CCD 3 C, copied) | not testable (no output edge crossed) | FLAG for hours only: 174 Phaedra 13 h, 192 Nausikaa 20 h; flux without these hours 0.4 +- 0.051, with them 0.389 +- 0.046 | no flag | none | no copy found |
+| A14 | 47 | pass | 3.6% | 1.26 +- 0.57 (CCD 2 B, copied) | not testable (no output edge crossed) | no flag | no flag | none | no copy found |
+| A15 | 20 | pass | 4.4% | 2.55 +- 0.99 (CCD 3 A, copied) | not testable (no output edge crossed) | no flag | no flag | none | no copy found |
+| A15 | 60 | pass | 5.2% | 3.19 +- 1.54 (CCD 3 C, mirrored) | not testable (no output edge crossed) | no flag | no flag | none | no copy found |
 | A15 | 47 | not tested | | | not tested | FLAG for hours only: Moon 1 h | no flag | G1, G2 | incomplete |
 <!-- end -->
 
