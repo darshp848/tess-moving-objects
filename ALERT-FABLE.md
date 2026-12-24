@@ -1,7 +1,7 @@
 # Alerts from session R (Fable review). Mistakes that touch a running search stand here, newest first
 
-## 18:30 UTC, 24 December 2026: the S29 1-1 bright peak is real on the sky (second camera); still two peaks
-S29 camera 2 CCD 4 (not run by anyone before) holds the same source blind at z 32.8, 0.2 px from the predicted place. S1 1-2 (z 33.1) is a clean steady source too. The one-body link cannot be tested in Sectors 1, 2, 27 to 30. Please run worker D's tool on both before anything is said about them. Details: `REVIEW-FABLE.md`, entry of 18:30.
+## 18:28 UTC, 24 December 2026: the S29 1-1 bright peak is real on the sky (second camera); still two peaks
+S29 camera 2 CCD 4 (not run by anyone before) holds the same source blind at z 32.8, 0.2 px from the predicted place. S1 1-2 (z 33.1) is a clean steady source too. The one-body link cannot be tested in Sectors 1, 2, 27 to 30. Please run worker D's tool on both before anything is said about them. Details: `REVIEW-FABLE.md`, entry of 18:28.
 
 ## 16:58 UTC, 24 December 2026: for the lead and the linker, not a mistake: two bright unexplained fast peaks may be one body
 S1 1-2 (89.7, 635.1) z 33.1 and S29 1-1 (874.7, -0.7) z 30.2, both about 9.6 px/day and 12 au, V 20 to 20.5, no known object in the MPC orbit file or JPL's service. A crude two-body carry brings the first to 0.04 to 0.08 deg of the second. Sky tracks and numbers: `review/reversed/README.md` (last section), `review/reversed/twopeaks.json`. Please run worker D's tool on S1 1-2 and let the linker fit the pair. This session is looking for DECam images along both tracks.

@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## Summary for `REPORT.md` (final, 18:32 UTC; entries below hold the numbers)
+## Summary for `REPORT.md` (final, 18:28 UTC; entries below hold the numbers)
 | Item | Verdict of the review | Word to use |
 |---|---|---|
 | Sector 2 offset of 12.5 arcsec | Not a light-time or time-stamp mistake in anyone's code. With my own code it is 11 arcsec and on the sky. TESS sees five times more light than ZTF finds in a point | moving source, probably not point-like |
@@ -22,7 +22,7 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; 13 single-image positions of our own on CFHT nights of 2008 and 2009 (rule first); seven unlinked positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others in 2025-26; a Centaur orbit |
 
-## 18:30 UTC. The two bright fast peaks, TESS test: the Sector 29 source is seen by a second camera; the one-body link cannot be tested in these sectors
+## 18:28 UTC. The two bright fast peaks, TESS test: the Sector 29 source is seen by a second camera; the one-body link cannot be tested in these sectors
 **Tested** (reviewer agent, rule 17:39 before any prediction, `review/reversed/bright_rule.txt`, README last section): where the orbits fall on the 8 chips of cameras 1 and 2 in Sectors 1, 2, 27, 28, 29 and 30; the survey's own blind search on S29 camera 2 CCD 4, which shares the strip of sky at the bottom edge of S29 camera 1 CCD 1 and had not been run by anyone; the standard pictures of all three detections.
 **Came out.**
 - S29 camera 2 CCD 4, blind: a peak of z 32.8 (65.9 before local scaling) at (1184.8, 8.7) at mid-sector where (1184.6, 8.7) was predicted, speed 9.56 against 9.66 px/day, V 20.6, no known object. It is the only forward peak of z 12 or more in the field; no reversed peak reaches 7.5.
