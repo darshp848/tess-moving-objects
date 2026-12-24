@@ -31,6 +31,16 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## Pair A passed its test in a third sector (written 17:08 UTC)
+**S69 1-4 fast (1066.2, 1675.2) z 8.8, 8.38 px/day, V about 22.5, no known object.** The box was pushed at 16:23 UTC (commit be82210), before the field was loaded at 16:43 UTC: x 1024 (935 to 1104), y 1661 (1612 to 1702), 8.3 px/day; rule: forward peak of z 6.5 or more, box widened by 15 px, speed within 0.5 px/day. It is the strongest fast peak of that CCD without a known object, point-like, in odd and even bins and both orbits.
+- **One orbit through S1 1-1 (1338, 471) z 9.0, S28 1-2 (127, 1046) z 8.1 and S69 1-4 (1066, 1675) z 8.8:** chi-square 4.3 for 7 degrees of freedom, probability 0.74. r 18.43 +- 0.03 au in August 2018, a 22.27 +- 0.17, e 0.332 +- 0.003, i 30.129, node 7.91, perihelion 14.9 au: a Centaur orbit. Errors are formal ones and may be too small (`results/part-b/three_A_orbit.json`). Each sector left out in turn gives an orbit that fits the other two.
+- **Chance:** 26 forward peaks of z 6.5 and more, box 0.57% of the CCD, 2.5% of all fast peaks of the survey have such a speed: 0.004 chance peaks expected in the box, 0.0001 at z 8. The first two sectors alone were weak evidence.
+- **Known objects:** nothing in the MPC file, JPL comets, session K's lists. NSC0300 of Giorgi (Zenodo 25157200) has a like plane (i 29.89, node 7.72), but its positions of 2018 are 60 degrees and more away: another object. Session K has not checked the joint orbit.
+- **Status: linked candidate in three sectors. Not confirmed from the ground.** The verdict of session P is still to come.
+- Next places: S96 1-3 x 322 (319 to 325), y 679 (678 to 680), 8.4 px/day; S92 4-3 x 97 (95 to 98), y 1079 (1075 to 1082), 7.5 px/day.
+
+**Claim, 17:08 UTC: worker M takes the ground follow-up of pair A** (files `results/followup/m_pairA*`).
+
 ## S1 1-2 fast (90, 635) z 33.1 links with S29 1-1 fast (875, -1) z 30.2 (worker B found the link at 16:00 UTC; I saw it at 16:57 UTC)
 My own fit with session P's code agrees: chi-square 0.43, probability 0.94, r 12.20 +- 0.02 au in July 2018, a 25.0 +- 0.3, e 0.52, i 27.82, node 77.5, perihelion 12.0 au. Order of events: at 15:44 UTC my table for the S1 peak gave S29 1-1 with 11% of the orbits (x 210 to 2052, y -98 to 194, 10.1 px/day), which holds B's peak, but I did not push that table, so it does not count as a prediction. Worker B's own box in S1 was missed (see B's file). **So the link was found after a look and needs a test fixed beforehand.** Worker B runs that test in S97 1-2: `results/followup/s0029_1_1_875_edge.md` on `survey-b`. No catalogued object fits. Not confirmed from the ground. My helper only looks for ground exposures that B's list (Legacy Surveys DR10) does not hold.
 
@@ -69,6 +79,8 @@ Session K's table led to this. The comparison uses the elements and CCDs of Han 
 
 ## Three more pairs of S1 and S28 (written 16:23 UTC, no third sector looked at)
 S28 1-2 was searched from 16:00 to 16:17 UTC. Boxes for it were pushed before that: mine at 15:53 UTC, session P's for pair A at 16:11 UTC. Each box holds one unmatched peak that fits one orbit with the S1 peak. **Pair C is TESS TNO-11, see the correction above.** **These are peaks that fit, not linked candidates: session P has not judged them, and session K has not checked them.** The fast lists hold about 70 peaks of z 6.5 and more per field, so a chance fit is possible there.
+
+(Pair A has since passed in S69 1-4, see above.)
 
 | Pair | S1 peak | S28 1-2 peak | Fit | Doubts |
 |---|---|---|---|---|
