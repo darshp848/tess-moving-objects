@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 13:25 UTC, 24 Dec 2026.
+Updated 13:44 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -13,11 +13,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 |---|---|---|---|---|---|---|
 | 0012_1_4 | 26/20, 4/1, **2/0** | (471155) 2010 GF65 V 20.9 z 14.4 | 21 | 5/4, 4/1, **4/0** | (47932) 2000 GN171 V 20.9 z 15.0; (471155) 2010 GF65 V 20.9 z 13.0; 2013 JW63 V 21.5 z 6.8; 2002 GN32 V 21.5 not found; (523706) 2014 HF200 V 21.5 z 8.4 | 14 |
 | 0019_1_3 | 20/18, 5/3, **4/0** | (503273) 2015 PN291 V 20.0 not found; (523746) 2014 UT114 V 20.7 z 31.5; (248835) 2006 SX368 V 21.6 z 9.2; (679995) 2022 YM7 V 22.2 z 7.8 | 30 | 8/1, 4/0, **4/0** | (470443) 2007 XV50 V 21.4 z 13.9; 2018 PO175 V 22.0 z 10.7 | 21 |
-| 0039_1_3 | not done | | | not done | | |
+| 0039_1_3 | 24/27, 3/4, **1/0** | (440904) 2006 VA V 18.5 not found; (875354) 2003 HM57 V 20.1 z 12.0; 2021 LN8 V 20.3 not found; (463663) 2014 HY123 V 21.6 not found | 14 | 8/6, 2/2, **1/0** | (28978) Ixion V 19.4 not found; 2010 KZ39 V 20.7 z 15.5 | 10 |
 
-Total fast, 2 fields, forward/reversed: z 6.5 46/38, z 7.0 9/4, z 7.5 6/0.
+Total fast, 3 fields, forward/reversed: z 6.5 70/65, z 7.0 12/8, z 7.5 7/0.
 
-Total slow, 2 fields, forward/reversed: z 6.5 13/5, z 7.0 8/1, z 7.5 8/0.
+Total slow, 3 fields, forward/reversed: z 6.5 21/11, z 7.0 10/3, z 7.5 9/0.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -42,3 +42,5 @@ Total slow, 2 fields, forward/reversed: z 6.5 13/5, z 7.0 8/1, z 7.5 8/0.
 | 0019_1_3 | slow | fwd | 1942.7 | 712.1 | 1828.64 | -3.26 | 0.19 | 42.4 | 13.9 | 21.8 | 0.78 | (470443) 2007 XV50 V 21.4, 0.1 px | not yet |  |
 | 0019_1_3 | slow | fwd | 1387.9 | 1997.0 | 1828.64 | -3.66 | -0.09 | 36.3 | 10.7 | 22.4 | 0.70 | 2018 PO175 V 22.0, 0.1 px | not yet |  |
 | 0019_1_3 | slow | fwd | 1456.4 | 1119.8 | 1828.64 | -4.54 | 0.35 | 32.8 | 7.5 | 22.6 | 0.87 | (681280) 2004 VV130 V 22.6, 0.1 px | not yet |  |
+| 0039_1_3 | fast | fwd | 172.2 | 961.9 | 2375.75 | 8.33 | 0.48 | 13.6 | 12.0 | 20.7 | 0.70 | (875354) 2003 HM57 V 20.1, 0.0 px | not yet |  |
+| 0039_1_3 | slow | fwd | 1988.2 | 1193.5 | 2375.78 | 3.16 | 0.22 | 41.1 | 15.5 | 21.4 | 0.73 | 2010 KZ39 V 20.7, 0.1 px | not yet |  |
