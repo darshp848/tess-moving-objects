@@ -1,0 +1,1372 @@
+{
+ "what": "Reviewer (session R) blind measurement of the S7 camera 1 CCD 4 slow peak (783.8, 1741.8) object in the DECam images the Legacy Surveys viewer serves. Written before reading any measurement of sessions A, F or the lead.",
+ "frame": "ICRS, Gaia DR3 reference frame (Gaia-CRF3); astrometric place at mid-exposure as seen from the telescope",
+ "errors": "1 sigma per axis; RA errors are on the sky (RA*cos Dec)",
+ "images": [
+  {
+   "exposure": "c4d_191211_083330",
+   "expnum": 916347,
+   "ccd": "N14",
+   "filter": "z",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2019-12-11T08:35:43.747",
+   "mid_mjd_utc": 58828.35814522095,
+   "exptime_s": 266.0,
+   "header_date_obs": "2019-12-11T08:33:30.698706",
+   "header_openshut": "2019-12-11T08:33:30.747090",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 115.40697622523925,
+   "dec_deg": 4.874173310127185,
+   "err_ra_cosdec_arcsec": 0.05292811565294928,
+   "err_dec_arcsec": 0.052466892861888555,
+   "err_centroid_ra_arcsec": 0.0518094799578474,
+   "err_centroid_dec_arcsec": 0.05193591633145467,
+   "err_tie_ra_arcsec": 0.01082419572390409,
+   "err_tie_dec_arcsec": 0.00744549806211999,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.19754358400594166,
+     0.197543533850423
+    ],
+    "centroid_px_injections": [
+     0.1668291722422623,
+     0.1767029785867885
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.006827710126194201,
+    "tie_model_spread_arcsec": [
+     0.008337189560869464,
+     0.0029200043075339145
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.0003199996690737767,
+     0.0001696398053519495
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.00241668411771512,
+     -0.00128114452278331
+    ],
+    "tie_star_median_bprp": 1.3324127,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 11.14316539169665,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 205,
+   "tie_rms_ra_arcsec": 0.01896827000071826,
+   "tie_rms_dec_arcsec": 0.021043836533251908,
+   "tie_radius_arcmin": 5.981278014455721,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 479,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.0008443958729013804,
+     0.0029189326603784593
+    ],
+    "Ball_quad": [
+     -0.00018670257429297384,
+     0.0012138755216994923
+    ],
+    "A4": [
+     0.0025643982773256363,
+     -0.0017055141938726592
+    ],
+    "A6": [
+     0.003777192625630046,
+     -0.009209592103331943
+    ],
+    "Aall_quad": [
+     -0.014209686588578017,
+     -0.004604020310594592
+    ]
+   },
+   "pixel_xy_0based": [
+    432.87948936215963,
+    1028.0111033443386
+   ],
+   "edge_dist_px": 432.87948936215963,
+   "psf_fwhm_arcsec": 1.1033719988560604,
+   "airmass": 1.32,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 1.092533684240334,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.802675884755997,
+    -0.8160835421321622
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 205.0,
+     "forced_sn": -0.7089630196319062,
+     "max_sn_within_1p5arcsec": 1.0925976396312336,
+     "approx_5sigma_limit_mag": 22.868285468878575
+    },
+    {
+     "filter": "r",
+     "date": "2020-03-17",
+     "exptime": 69.0,
+     "forced_sn": -0.8644485439555931,
+     "max_sn_within_1p5arcsec": 1.8264910309284632,
+     "approx_5sigma_limit_mag": 22.51962781996321
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "exposure": "c4d_191211_083824",
+   "expnum": 916348,
+   "ccd": "S19",
+   "filter": "z",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2019-12-11T08:40:03.827",
+   "mid_mjd_utc": 58828.3611554059,
+   "exptime_s": 198.0,
+   "header_date_obs": "2019-12-11T08:38:24.769813",
+   "header_openshut": "2019-12-11T08:38:24.827070",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 115.40691001682131,
+   "dec_deg": 4.874196434893419,
+   "err_ra_cosdec_arcsec": 0.055681010602971634,
+   "err_dec_arcsec": 0.06148909366926544,
+   "err_centroid_ra_arcsec": 0.053937479685677435,
+   "err_centroid_dec_arcsec": 0.06064792765785535,
+   "err_tie_ra_arcsec": 0.01382473243594153,
+   "err_tie_dec_arcsec": 0.010135951414408206,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.20556745238547605,
+     0.20556748123976953
+    ],
+    "centroid_px_injections": [
+     0.23076238348128186,
+     0.16890564933598398
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.006583243630898564,
+    "tie_model_spread_arcsec": [
+     0.012116338609114563,
+     0.007688030518339452
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.0002421375233212583,
+     0.0001324117631070764
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.0023977050885781383,
+     -0.001311173724066776
+    ],
+    "tie_star_median_bprp": 1.3009872,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 10.186843577818756,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 199,
+   "tie_rms_ra_arcsec": 0.018625673943146754,
+   "tie_rms_dec_arcsec": 0.0176752051710528,
+   "tie_radius_arcmin": 5.98496943770042,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 535,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.0022161613467428405,
+     -0.003537187116009477
+    ],
+    "Ball_quad": [
+     0.0005829730905457572,
+     -0.0008787792221909285
+    ],
+    "A4": [
+     -0.011201945741006494,
+     0.009625434609361605
+    ],
+    "A6": [
+     -0.022951714282177304,
+     0.023327215330581907
+    ],
+    "Aall_quad": [
+     0.017736784879549244,
+     0.00915948663475774
+    ]
+   },
+   "pixel_xy_0based": [
+    108.99559023046739,
+    1842.7870284694918
+   ],
+   "edge_dist_px": 108.99559023046739,
+   "psf_fwhm_arcsec": 1.0294104636762704,
+   "airmass": 1.33,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 1.0541734317790301,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    0.7533263871688143,
+    -0.7328343836917384
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 205.0,
+     "forced_sn": -0.7089630196319062,
+     "max_sn_within_1p5arcsec": 1.0925976396312336,
+     "approx_5sigma_limit_mag": 22.868285468878575
+    },
+    {
+     "filter": "r",
+     "date": "2020-03-17",
+     "exptime": 69.0,
+     "forced_sn": -0.8644485439555931,
+     "max_sn_within_1p5arcsec": 1.8264910309284632,
+     "approx_5sigma_limit_mag": 22.51962781996321
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    }
+   ],
+   "warnings": [
+    "object is 109 px from the CCD edge; tie stars lie on one side only"
+   ]
+  },
+  {
+   "exposure": "c4d_200131_040102",
+   "expnum": 928195,
+   "ccd": "N23",
+   "filter": "g",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2020-01-31T04:01:17.928",
+   "mid_mjd_utc": 58879.167568608565,
+   "exptime_s": 30.0,
+   "header_date_obs": "2020-01-31T04:01:02.868629",
+   "header_openshut": "2020-01-31T04:01:02.927780",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 114.46522217852839,
+   "dec_deg": 4.901310248851941,
+   "err_ra_cosdec_arcsec": 0.12313380254653834,
+   "err_dec_arcsec": 0.1243047199009653,
+   "err_centroid_ra_arcsec": 0.12284314408758908,
+   "err_centroid_dec_arcsec": 0.12267437937444071,
+   "err_tie_ra_arcsec": 0.008455488173117016,
+   "err_tie_dec_arcsec": 0.02006639067578505,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.4669029662478878,
+     0.46690497864167546
+    ],
+    "centroid_px_injections": [
+     0.41150280825219854,
+     0.36889894336650286
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.003310280000058348,
+    "tie_model_spread_arcsec": [
+     0.007529499053374892,
+     0.0161009768081839
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.0006534570127809299,
+     -0.0038359275770902357
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.004621258286853192,
+     -0.02712774024408521
+    ],
+    "tie_star_median_bprp": 1.0585976,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 5.504225371148284,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 397,
+   "tie_rms_ra_arcsec": 0.019932273603934004,
+   "tie_rms_dec_arcsec": 0.0295867111028111,
+   "tie_radius_arcmin": 5.975446385811562,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 669,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.0041721383914663105,
+     -0.003168345793724825
+    ],
+    "Ball_quad": [
+     0.0035029484890348604,
+     -0.0009941566482041253
+    ],
+    "A4": [
+     -0.012388224046015275,
+     0.027691069507795874
+    ],
+    "A6": [
+     -0.03121141232303533,
+     0.04212878251053098
+    ],
+    "Aall_quad": [
+     0.0020835846162845133,
+     -0.003152885124180216
+    ]
+   },
+   "pixel_xy_0based": [
+    1136.0338607334872,
+    2481.610011163004
+   ],
+   "edge_dist_px": 908.9661392665128,
+   "psf_fwhm_arcsec": 1.3076607560817364,
+   "airmass": 1.23,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "too few catalogue stars (0)",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 1.0306771323744846,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -1.3551836685235186,
+    0.756895866990348
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 205.0,
+     "forced_sn": -0.44887627647116973,
+     "max_sn_within_1p5arcsec": 0.6920424455294614,
+     "approx_5sigma_limit_mag": 22.75869387592067
+    },
+    {
+     "filter": "z",
+     "date": "2019-12-11",
+     "exptime": 198.0,
+     "forced_sn": 0.04545194328814032,
+     "max_sn_within_1p5arcsec": 0.025755205509619846,
+     "approx_5sigma_limit_mag": 22.494564541218317
+    },
+    {
+     "filter": "r",
+     "date": "2020-03-17",
+     "exptime": 69.0,
+     "forced_sn": -1.044634700736929,
+     "max_sn_within_1p5arcsec": 1.0399540933228368,
+     "approx_5sigma_limit_mag": 23.705194514591028
+    },
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 67.0,
+     "forced_sn": -1.4233967682747743,
+     "max_sn_within_1p5arcsec": 0.27632030382389616,
+     "approx_5sigma_limit_mag": 22.282989869958854
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "exposure": "c4d_200131_040201",
+   "expnum": 928196,
+   "ccd": "S4",
+   "filter": "g",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2020-01-31T04:02:18.577",
+   "mid_mjd_utc": 58879.16827057176,
+   "exptime_s": 35.0,
+   "header_date_obs": "2020-01-31T04:02:01.009731",
+   "header_openshut": "2020-01-31T04:02:01.077400",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 114.4653215766306,
+   "dec_deg": 4.9013591043490585,
+   "err_ra_cosdec_arcsec": 0.12309548896446244,
+   "err_dec_arcsec": 0.12408024052489312,
+   "err_centroid_ra_arcsec": 0.12286969006363233,
+   "err_centroid_dec_arcsec": 0.12287881561714374,
+   "err_tie_ra_arcsec": 0.007452426924635244,
+   "err_tie_dec_arcsec": 0.017225062009854162,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.46593240819419124,
+     0.46593216757354783
+    ],
+    "centroid_px_injections": [
+     0.46028229658847974,
+     0.45388649868539344
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.005967064174998547,
+    "tie_model_spread_arcsec": [
+     0.0042608916911732655,
+     0.005236295520430844
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.0004979979410493136,
+     -0.005709759467766405
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.003091937342992348,
+     -0.035450384555190104
+    ],
+    "tie_star_median_bprp": 1.0389366,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 6.017715854741499,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 277,
+   "tie_rms_ra_arcsec": 0.023133550755192,
+   "tie_rms_dec_arcsec": 0.031631016316789544,
+   "tie_radius_arcmin": 5.9514620412561765,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 665,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.0021695174485450884,
+     0.0012183587610792301
+    ],
+    "Ball_quad": [
+     -0.0005591243784112661,
+     0.006201855413223711
+    ],
+    "A4": [
+     0.00632975734439343,
+     -0.003111176529202453
+    ],
+    "A6": [
+     0.004695912769733478,
+     -0.0075446703220904965
+    ],
+    "Aall_quad": [
+     0.0037532846817543387,
+     0.005840714200289199
+    ]
+   },
+   "pixel_xy_0based": [
+    625.272966842168,
+    591.0089252921867
+   ],
+   "edge_dist_px": 591.0089252921867,
+   "psf_fwhm_arcsec": 1.401980806193737,
+   "airmass": 1.22,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 0.9346851654244378,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.9986589008530694,
+    0.9327756566122503
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 205.0,
+     "forced_sn": -0.44887627647116973,
+     "max_sn_within_1p5arcsec": 0.6920424455294614,
+     "approx_5sigma_limit_mag": 22.75869387592067
+    },
+    {
+     "filter": "z",
+     "date": "2019-12-11",
+     "exptime": 198.0,
+     "forced_sn": 0.04545194328814032,
+     "max_sn_within_1p5arcsec": 0.025755205509619846,
+     "approx_5sigma_limit_mag": 22.494564541218317
+    },
+    {
+     "filter": "r",
+     "date": "2020-03-17",
+     "exptime": 69.0,
+     "forced_sn": -1.044634700736929,
+     "max_sn_within_1p5arcsec": 1.0399540933228368,
+     "approx_5sigma_limit_mag": 23.705194514591028
+    },
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 67.0,
+     "forced_sn": -1.4233967682747743,
+     "max_sn_within_1p5arcsec": 0.27632030382389616,
+     "approx_5sigma_limit_mag": 22.282989869958854
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "exposure": "c4d_200203_055720",
+   "expnum": 929465,
+   "ccd": "S21",
+   "filter": "g",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2020-02-03T05:57:35.408",
+   "mid_mjd_utc": 58882.248326479166,
+   "exptime_s": 30.0,
+   "header_date_obs": "2020-02-03T05:57:20.341810",
+   "header_openshut": "2020-02-03T05:57:20.407800",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 114.4088884668229,
+   "dec_deg": 4.911908372211868,
+   "err_ra_cosdec_arcsec": 0.05797625786884446,
+   "err_dec_arcsec": 0.06809816658964633,
+   "err_centroid_ra_arcsec": 0.05424346957481883,
+   "err_centroid_dec_arcsec": 0.06464401660346951,
+   "err_tie_ra_arcsec": 0.020466863095268246,
+   "err_tie_dec_arcsec": 0.021412879541098207,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.20597345565855452,
+     0.20597356342586962
+    ],
+    "centroid_px_injections": [
+     0.24582622576751417,
+     0.16481328308615956
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0027455446792923697,
+    "tie_model_spread_arcsec": [
+     0.007974540163595747,
+     0.0072147068310826675
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.004071583509070055,
+     -0.004360802966453963
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.045496111529058844,
+     -0.04872786660916465
+    ],
+    "tie_star_median_bprp": 1.1105070000000001,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 10.181262018766569,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 268,
+   "tie_rms_ra_arcsec": 0.02674497237445683,
+   "tie_rms_dec_arcsec": 0.03093219969159686,
+   "tie_radius_arcmin": 5.9997223511379785,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 691,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.002680412211168185,
+     -0.0038232188678932744
+    ],
+    "Ball_quad": [
+     -4.2144463322716966e-05,
+     0.0016931881049231379
+    ],
+    "A4": [
+     0.013331106805820019,
+     -0.012324966573729057
+    ],
+    "A6": [
+     0.017392687359966425,
+     -0.005302903559467609
+    ],
+    "Aall_quad": [
+     -0.0036138189825218763,
+     0.0011765615042236277
+    ]
+   },
+   "pixel_xy_0based": [
+    1831.8747576334638,
+    3113.2022793934166
+   ],
+   "edge_dist_px": 213.1252423665362,
+   "psf_fwhm_arcsec": 1.053993222348966,
+   "airmass": 1.52,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 0.9606596355753884,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.0413669583268579,
+    -1.049860037276673
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-12-11",
+     "exptime": 198.0,
+     "forced_sn": 0.3141348933214857,
+     "max_sn_within_1p5arcsec": 1.6190549507927334,
+     "approx_5sigma_limit_mag": 22.79217666770616
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 67.0,
+     "forced_sn": -1.4189084757072712,
+     "max_sn_within_1p5arcsec": 1.4155645558437693,
+     "approx_5sigma_limit_mag": 22.29929140592919
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "exposure": "c4d_200203_055819",
+   "expnum": 929466,
+   "ccd": "N23",
+   "filter": "r",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2020-02-03T05:58:34.717",
+   "mid_mjd_utc": 58882.24901293333,
+   "exptime_s": 30.0,
+   "header_date_obs": "2020-02-03T05:58:19.660691",
+   "header_openshut": "2020-02-03T05:58:19.717440",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 114.40888054622289,
+   "dec_deg": 4.911919951745211,
+   "err_ra_cosdec_arcsec": 0.027474539843049768,
+   "err_dec_arcsec": 0.03047582852935385,
+   "err_centroid_ra_arcsec": 0.026167686804383507,
+   "err_centroid_dec_arcsec": 0.026124464417782354,
+   "err_tie_ra_arcsec": 0.008372723982971278,
+   "err_tie_dec_arcsec": 0.01569358096275677,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.09940855149236534,
+     0.09940802262969158
+    ],
+    "centroid_px_injections": [
+     0.09001080455510418,
+     0.09619185031416236
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0007198380044984321,
+    "tie_model_spread_arcsec": [
+     0.0075590609094204,
+     0.014956587515354905
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.00034745758083224554,
+     0.00046271600306136654
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.008776464101325472,
+     -0.01168778755740422
+    ],
+    "tie_star_median_bprp": 1.2395897,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 17.562007742021457,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 453,
+   "tie_rms_ra_arcsec": 0.012388673626091239,
+   "tie_rms_dec_arcsec": 0.017961754985207693,
+   "tie_radius_arcmin": 5.989835414788377,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 734,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.00368123153696799,
+     -0.001488459541221232
+    ],
+    "Ball_quad": [
+     -0.0026552113429406782,
+     0.003628985857417888
+    ],
+    "A4": [
+     -0.012813235303380533,
+     0.025121022989793573
+    ],
+    "A6": [
+     -0.030839437539214767,
+     0.046327235337528805
+    ],
+    "Aall_quad": [
+     -0.00043480947724796037,
+     0.005182971725403718
+    ]
+   },
+   "pixel_xy_0based": [
+    958.9970119273502,
+    1683.6201820398098
+   ],
+   "edge_dist_px": 958.9970119273502,
+   "psf_fwhm_arcsec": 0.8848110324667092,
+   "airmass": 1.57,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 0.9390912212493363,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.06977639952218345,
+    -1.0081737172424
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-12-11",
+     "exptime": 198.0,
+     "forced_sn": 0.3141348933214857,
+     "max_sn_within_1p5arcsec": 1.6190549507927334,
+     "approx_5sigma_limit_mag": 22.79217666770616
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 67.0,
+     "forced_sn": -1.4189084757072712,
+     "max_sn_within_1p5arcsec": 1.4155645558437693,
+     "approx_5sigma_limit_mag": 22.29929140592919
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "exposure": "c4d_200317_031814",
+   "expnum": 943708,
+   "ccd": "N24",
+   "filter": "r",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2020-03-17T03:18:53.745",
+   "mid_mjd_utc": 58925.138122050346,
+   "exptime_s": 79.0,
+   "header_date_obs": "2020-03-17T03:18:14.171105",
+   "header_openshut": "2020-03-17T03:18:14.245150",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 113.83997065195604,
+   "dec_deg": 5.112340392600272,
+   "err_ra_cosdec_arcsec": 0.028282246659034744,
+   "err_dec_arcsec": 0.028095947085515653,
+   "err_centroid_ra_arcsec": 0.025580609814808607,
+   "err_centroid_dec_arcsec": 0.025576024462458248,
+   "err_tie_ra_arcsec": 0.01206307910879306,
+   "err_tie_dec_arcsec": 0.011629669613872648,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.09737387995085864,
+     0.09737385247746522
+    ],
+    "centroid_px_injections": [
+     0.07553178493777978,
+     0.06496623748863385
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.002187732191248812,
+    "tie_model_spread_arcsec": [
+     0.010793511640508383,
+     0.010108743858345199
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.0004291454532152689,
+     -0.00046357838110377075
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.012259599833030828,
+     -0.013243261465304695
+    ],
+    "tie_star_median_bprp": 1.16499515,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 20.38871345675576,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 416,
+   "tie_rms_ra_arcsec": 0.014154503593969449,
+   "tie_rms_dec_arcsec": 0.014410106671686884,
+   "tie_radius_arcmin": 5.9567906211752595,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 698,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.0004095350400734453,
+     0.00046964094693180414
+    ],
+    "Ball_quad": [
+     -0.0011618805967229641,
+     0.0002105809446817375
+    ],
+    "A4": [
+     -0.016738284618666836,
+     0.014638456971383107
+    ],
+    "A6": [
+     -0.03562453028084544,
+     0.022329318362324102
+    ],
+    "Aall_quad": [
+     -0.008244970715826094,
+     0.009603714924111273
+    ]
+   },
+   "pixel_xy_0based": [
+    1260.553742831328,
+    1308.3556698983919
+   ],
+   "edge_dist_px": 784.446257168672,
+   "psf_fwhm_arcsec": 0.9794050804762002,
+   "airmass": 1.65,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 1.015972579646501,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.1052326598461744,
+    0.5054133609803557
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-02-22",
+     "exptime": 70.0,
+     "forced_sn": -0.011318418413593104,
+     "max_sn_within_1p5arcsec": 1.1705638611631983,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-02-22",
+     "exptime": 70.0,
+     "forced_sn": -0.9457741386305106,
+     "max_sn_within_1p5arcsec": 2.250823093977959,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 67.0,
+     "forced_sn": -0.14669304769890237,
+     "max_sn_within_1p5arcsec": 1.1816341114934754,
+     "approx_5sigma_limit_mag": 22.288283668775136
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "exposure": "c4d_200317_032001",
+   "expnum": 943709,
+   "ccd": "S8",
+   "filter": "r",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2020-03-17T03:20:35.585",
+   "mid_mjd_utc": 58925.139300752664,
+   "exptime_s": 69.0,
+   "header_date_obs": "2020-03-17T03:20:01.029369",
+   "header_openshut": "2020-03-17T03:20:01.085030",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 113.83995446552163,
+   "dec_deg": 5.112365549086327,
+   "err_ra_cosdec_arcsec": 0.032055497456349995,
+   "err_dec_arcsec": 0.02574538964053233,
+   "err_centroid_ra_arcsec": 0.025530350880543565,
+   "err_centroid_dec_arcsec": 0.02467097055420818,
+   "err_tie_ra_arcsec": 0.019384429346524224,
+   "err_tie_dec_arcsec": 0.007359911660898,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.08765000201544998,
+     0.08764997735641873
+    ],
+    "centroid_px_injections": [
+     0.09379957784491125,
+     0.09728695182681804
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.003179814036899594,
+    "tie_model_spread_arcsec": [
+     0.018550018462881256,
+     0.005143354706519952
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.00027004158028143927,
+     0.0002441090170760219
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.011583602729939394,
+     -0.010471209188072518
+    ],
+    "tie_star_median_bprp": 1.2233124,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 23.25618269731248,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 257,
+   "tie_rms_ra_arcsec": 0.021033359489157875,
+   "tie_rms_dec_arcsec": 0.020934945111940974,
+   "tie_radius_arcmin": 5.994253481486061,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 738,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.001475812296945724,
+     0.0023638632523415026
+    ],
+    "Ball_quad": [
+     0.008887230969191895,
+     0.00035350716913740143
+    ],
+    "A4": [
+     0.026011348078061845,
+     0.005733880688651993
+    ],
+    "A6": [
+     0.046634381986197126,
+     0.019396119117232047
+    ],
+    "Aall_quad": [
+     0.016635397554066792,
+     0.0068088132476162855
+    ]
+   },
+   "pixel_xy_0based": [
+    34.351090110501225,
+    2747.6560274388994
+   ],
+   "edge_dist_px": 34.351090110501225,
+   "psf_fwhm_arcsec": 1.0198701216152992,
+   "airmass": 1.6,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 0.9126458009437028,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.163272008563536,
+    0.595976710778956
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-02-22",
+     "exptime": 70.0,
+     "forced_sn": -0.011318418413593104,
+     "max_sn_within_1p5arcsec": 1.1705638611631983,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-02-22",
+     "exptime": 70.0,
+     "forced_sn": -0.9457741386305106,
+     "max_sn_within_1p5arcsec": 2.250823093977959,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 67.0,
+     "forced_sn": -0.14669304769890237,
+     "max_sn_within_1p5arcsec": 1.1816341114934754,
+     "approx_5sigma_limit_mag": 22.288283668775136
+    }
+   ],
+   "warnings": [
+    "object is 34 px from the CCD edge; tie stars lie on one side only"
+   ]
+  },
+  {
+   "exposure": "c4d_230123_064701",
+   "expnum": 1166496,
+   "ccd": "N3",
+   "filter": "g",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2023-01-23T06:47:44.663",
+   "mid_mjd_utc": 59967.283155822915,
+   "exptime_s": 90.0,
+   "header_date_obs": "2023-01-23T06:47:01.498386",
+   "header_openshut": "2023-01-23T06:46:59.663100",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 117.5560827180212,
+   "dec_deg": 2.680252179754533,
+   "err_ra_cosdec_arcsec": 0.040048640133500034,
+   "err_dec_arcsec": 0.03906421069016769,
+   "err_centroid_ra_arcsec": 0.03496471008813685,
+   "err_centroid_dec_arcsec": 0.03501190572368167,
+   "err_tie_ra_arcsec": 0.01952850800740116,
+   "err_tie_dec_arcsec": 0.017325675006816844,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.13281956046130658,
+     0.1328211038782299
+    ],
+    "centroid_px_injections": [
+     0.11311862636038825,
+     0.0849114631780958
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.004658092092980947,
+    "tie_model_spread_arcsec": [
+     0.008181039724246596,
+     0.0026594817461930696
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.0030683236496670424,
+     0.0029544398544119914
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.04208033849522487,
+     -0.04051848609612301
+    ],
+    "tie_star_median_bprp": 1.27291585,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 16.723728782061304,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 228,
+   "tie_rms_ra_arcsec": 0.028301615224233856,
+   "tie_rms_dec_arcsec": 0.030377477335660583,
+   "tie_radius_arcmin": 5.988413907689664,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 652,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.0025080393278629773,
+     0.008571818191249747
+    ],
+    "Ball_quad": [
+     0.0010022860940011613,
+     0.0009842084027766873
+    ],
+    "A4": [
+     0.013980682358848398,
+     0.004271982754744386
+    ],
+    "A6": [
+     0.018238866506462555,
+     0.005583598444403037
+    ],
+    "Aall_quad": [
+     0.002079465382221957,
+     0.001414222980322677
+    ]
+   },
+   "pixel_xy_0based": [
+    323.8912148273453,
+    608.4707561572027
+   ],
+   "edge_dist_px": 323.8912148273453,
+   "psf_fwhm_arcsec": 1.144664354533935,
+   "airmass": 1.46,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 0.9042804784439407,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.0621470635388455,
+    -1.252152883681923
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2019-11-13",
+     "exptime": 192.0,
+     "forced_sn": -3.4247642621445924,
+     "max_sn_within_1p5arcsec": 1.6994261943200886,
+     "approx_5sigma_limit_mag": 22.858607005699934
+    },
+    {
+     "filter": "z",
+     "date": "2019-11-14",
+     "exptime": 128.0,
+     "forced_sn": -1.2247858732495143,
+     "max_sn_within_1p5arcsec": 2.759079581536898,
+     "approx_5sigma_limit_mag": 22.46941602675075
+    },
+    {
+     "filter": "r",
+     "date": "2020-01-06",
+     "exptime": 83.0,
+     "forced_sn": -2.414448002876016,
+     "max_sn_within_1p5arcsec": 5.1488204609539245,
+     "approx_5sigma_limit_mag": 22.673679305977792
+    },
+    {
+     "filter": "z",
+     "date": "2015-01-10",
+     "exptime": 65.0,
+     "forced_sn": -2.806225073148247,
+     "max_sn_within_1p5arcsec": 2.277142159487612,
+     "approx_5sigma_limit_mag": null
+    }
+   ],
+   "warnings": [
+    "OPENSHUT minus DATE-OBS = -1.84 s (unusual); mid time uses OPENSHUT"
+   ]
+  },
+  {
+   "exposure": "c4d_230128_062242",
+   "expnum": 1167887,
+   "ccd": "N11",
+   "filter": "g",
+   "source": "Legacy Surveys viewer layer ls-dr11",
+   "mid_utc": "2023-01-28T06:23:23.853",
+   "mid_mjd_utc": 59972.266248300344,
+   "exptime_s": 90.0,
+   "header_date_obs": "2023-01-28T06:22:42.133128",
+   "header_openshut": "2023-01-28T06:22:38.853150",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 117.46060109960737,
+   "dec_deg": 2.695221221486094,
+   "err_ra_cosdec_arcsec": 0.04977117781915533,
+   "err_dec_arcsec": 0.04915023616354105,
+   "err_centroid_ra_arcsec": 0.04650068986685948,
+   "err_centroid_dec_arcsec": 0.04561781186516954,
+   "err_tie_ra_arcsec": 0.017744181677725564,
+   "err_tie_dec_arcsec": 0.018296473856070066,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.12297632081882054,
+     0.12297627161759365
+    ],
+    "centroid_px_injections": [
+     0.1731455730687685,
+     0.17652413347729634
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.008770310081995601,
+    "tie_model_spread_arcsec": [
+     0.007257313831930438,
+     0.005922615390572322
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.002765643907895077,
+     -0.003032623887044183
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.03331856222488562,
+     -0.036534952094414555
+    ],
+    "tie_star_median_bprp": 1.1169939,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 19.777782752353257,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 196,
+   "tie_rms_ra_arcsec": 0.031568375112853084,
+   "tie_rms_dec_arcsec": 0.03732012175107526,
+   "tie_radius_arcmin": 5.957033014025009,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 664,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.007000462911886318,
+     -0.002772392152650127
+    ],
+    "Ball_quad": [
+     -0.0007930316622522248,
+     0.004943373173205146
+    ],
+    "A4": [
+     0.002996915391974724,
+     0.00862787453961289
+    ],
+    "A6": [
+     0.009802426974578607,
+     0.007121048042435518
+    ],
+    "Aall_quad": [
+     0.01218176551577796,
+     0.002520904955183312
+    ]
+   },
+   "pixel_xy_0based": [
+    1306.9614843913482,
+    4031.9488461685164
+   ],
+   "edge_dist_px": 61.05115383148359,
+   "psf_fwhm_arcsec": 1.2347890032611681,
+   "airmass": 1.46,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "not measured: no Legacy Surveys DR10 catalogue coverage at these places (low galactic latitude) and Data Lab was returning errors",
+   "zp_scatter": null,
+   "width_ratio_object_to_stars": 0.9526333602988594,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    0.003954207559787908,
+    -1.36360265006239
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "r",
+     "date": "2020-01-06",
+     "exptime": 83.0,
+     "forced_sn": -0.11605212901007995,
+     "max_sn_within_1p5arcsec": 1.5445063342323289,
+     "approx_5sigma_limit_mag": 22.97939131465084
+    },
+    {
+     "filter": "z",
+     "date": "2015-01-10",
+     "exptime": 65.0,
+     "forced_sn": -0.1960020200287075,
+     "max_sn_within_1p5arcsec": 2.148687835215349,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "r",
+     "date": "2020-02-03",
+     "exptime": 30.0,
+     "forced_sn": 1.3437097094590378,
+     "max_sn_within_1p5arcsec": 2.2920651723751186,
+     "approx_5sigma_limit_mag": 23.669623205492154
+    }
+   ],
+   "warnings": [
+    "OPENSHUT minus DATE-OBS = -3.28 s (unusual); mid time uses OPENSHUT",
+    "object is 61 px from the CCD edge; tie stars lie on one side only"
+   ]
+  }
+ ],
+ "not_found": [
+  {
+   "exposure": "c4d_190222_032247",
+   "filter": "z",
+   "expnum": 826071,
+   "ccd": "S16",
+   "result": "not measured (image not served or fit failed)"
+  },
+  {
+   "exposure": "c4d_190222_033433",
+   "filter": "z",
+   "expnum": 826078,
+   "ccd": "N27",
+   "result": "not measured (image not served or fit failed)"
+  },
+  {
+   "exposure": "c4d_191113_083749",
+   "filter": "z",
+   "expnum": 907302,
+   "ccd": "N25",
+   "mid_utc": "2019-11-13T08:38:50.327",
+   "exptime_s": 122.0,
+   "psf_fwhm_arcsec": 1.0682341481738216,
+   "pred_xy": [
+    7.489776961049569,
+    2395.3291305120756
+   ],
+   "result": "no peak above 3.5 (smoothed map) within 2.5 arcsec",
+   "why": null
+  },
+  {
+   "exposure": "c4d_200106_070419",
+   "filter": "g",
+   "expnum": 925203,
+   "ccd": "S9",
+   "mid_utc": "2020-01-06T07:04:35.057",
+   "exptime_s": 30.0,
+   "psf_fwhm_arcsec": 1.96988100851633,
+   "pred_xy": [
+    499.17414639376995,
+    2128.2845923048017
+   ],
+   "result": "no peak above 3.5 (smoothed map) within 2.5 arcsec",
+   "why": null
+  }
+ ]
+}

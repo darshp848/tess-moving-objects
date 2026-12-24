@@ -121,3 +121,19 @@ Rules before results, and no silent rule change: see `compare.md`, last section.
 `rules.txt`, `find_exposures.py`, `fetch.py`, `measure.py`, `measure_edge.py`, `empty_check.py`, `empty_more.py`, `assemble.py`, `my_positions.json`, `stamps.png`, `orbit.py`, `fit_orbit.py`,
 `my_orbit_p1.json`, `my_orbit_p2.json`, `tess_check.py`, `tess_check.json`, `known.py`, `jpl_ident.json`, `gct_check.json`, `han_check.py`, `han_check.json`, `predict_extra.py`, `compare.py`, `compare.json`, `compare.md`.
 Downloads are under `/home/user/work-r/s13/` (not in the repository).
+
+---
+
+# Addition, 15:32 to 15:57 UTC: p3 (1527.8, 1959.3), and the word for p1 = Candidate-1
+
+Full record: `p3/README.md`. Short form:
+
+- **p3: confirmed from the ground; very probably Candidate-3 of Han et al. 2026.** Not unknown.
+- Blind measurement (`p3/rules.txt`, 15:33 UTC, before any pixel): all six images of G's list on five nights (2019-06-01 g, 06-07 g, 07-31 r, 2022-06-29 g, 2022-10-09 z twice) hold one star-like source inside 2.5 arcsec, S/N 7.1 to 21.2, errors 0.03 to 0.12 arcsec. Same places empty on other nights (25 images, forced S/N -5.0 to +1.5). Mine minus G at most 0.10 arcsec; times to 0.4 s.
+- Orbit from my six positions alone: chi2 8.4 for 6 (p 0.21); a 193.75, e 0.8630, i 21.222, q 26.535, r 27.63 au. Each night left out: all inside 3 sigma; the two 2022 nights miss by 1.5 to 1.7 arcsec along the track (2.7 sigma) when predicted from the rest.
+- TESS Sector 13: 0.21 px from the peak; mean rate difference -0.019, 0.000 px/day. Pass.
+- JPL sb_ident (W84, 2 arcmin, 2019-06-01, 2019-07-31, 2022-10-09; asked 15:42 to 15:46 UTC): nothing.
+- Against Candidate-3 (barycentric, JD 2460000.5): mine a 182.3, e 0.8545, i 21.245, q 26.512; paper 173 +- 23, 0.846 +- 0.019, 21.2, 26.52 +- 0.08; distance 26.5 to 26.7 against 26.6; on S67 1-2, S95 1-1 and S105 1-2 as the paper names.
+- Added check, not blind: 2022-09-10 z (c4d_220910_044242) shows the object at S/N 5.9, 0.08 and -0.15 arcsec from my prediction. G reports S/N about 2 there and calls it mild tension (`s0013_1_3_1528_1959.md` line 38). Not reproduced.
+- **p1 = Candidate-1: "very probably" is the fair word.** G's TESS test (sum along the ground orbit's track in S94 1-3 and S105 1-3; rule pushed 14:37, result 14:59) shows that our object is there at the paper's brightness. It could hardly have failed for a real object with a good orbit, and it cannot show that the paper's detection is at the same place, because the paper prints no positions. The identity rests on inclination, distance, sector, CCD and flux. "Is" should stand only with that said in the same sentence. Same for p3.
+- Mistakes with file and line: `p3/README.md`, Test 5.

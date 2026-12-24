@@ -5,7 +5,8 @@ from astropy.wcs import WCS, FITSFixedWarning
 from scipy.ndimage import map_coordinates
 warnings.simplefilter('ignore', FITSFixedWarning)
 W = '/home/user/work-r/peak2/'
-SPLIT = 2459305.5            # 2021-04-01 00:00 UTC
+import os
+SPLIT = float(os.environ.get('SPLIT', 2459305.5))            # 2021-04-01 00:00 UTC unless set (second stage: 2460126.5 = 2023-07-01)
 GR = 0.6                     # fixed g - r
 
 

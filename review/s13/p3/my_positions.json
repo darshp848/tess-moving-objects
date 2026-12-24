@@ -1,0 +1,952 @@
+{
+ "what": "Reviewer (session R) blind measurement of the Sector 13 camera 1 CCD 3 peak p3 (1527.8, 1959.3) in DECam CCD images. Search centres: places rounded to 2 arcsec (rules.txt). Written before reading the measured positions of sessions G and E.",
+ "frame": "ICRS, Gaia DR3 reference frame; astrometric place at mid-exposure as seen from the telescope",
+ "errors": "1 sigma per axis; RA errors are on the sky (RA*cos Dec)",
+ "not_reached": [],
+ "images": [
+  {
+   "object": "p3",
+   "exposure": "c4d_190601_074252",
+   "expnum": 860520,
+   "ccd": "S18",
+   "filter": "g",
+   "viewer_layer": "ls-dr10",
+   "found": true,
+   "mid_utc": "2019-06-01T07:43:37.181",
+   "mid_mjd_utc": 58635.32195811771,
+   "exptime_s": 90.0,
+   "header_date_obs": "2019-06-01T07:42:52.102679",
+   "header_openshut": "2019-06-01T07:42:52.181370",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 289.28393346165024,
+   "dec_deg": -39.355768699509724,
+   "err_ra_cosdec_arcsec": 0.06282138911477,
+   "err_dec_arcsec": 0.06580240105855141,
+   "err_centroid_ra_arcsec": 0.061595685660211875,
+   "err_centroid_dec_arcsec": 0.065113522639335,
+   "err_tie_ra_arcsec": 0.012349025806018587,
+   "err_tie_dec_arcsec": 0.00949658646921392,
+   "err_edge_extra_arcsec": 0.0,
+   "in_flagged_edge_columns": false,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.23421900249325162,
+     0.2342208285357726
+    ],
+    "centroid_px_injections": [
+     0.24747909072418678,
+     0.22972689523866846
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0015290499417067,
+    "tie_model_spread_arcsec": [
+     0.012224734239439277,
+     0.009296769635247022
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.00025859617733201245,
+     0.0003637393712435628
+    ],
+    "assumed_object_bprp": 1.25
+   },
+   "sn": 11.121229320311217,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "smoothed_peak_sn": 11.099221112216789,
+   "n_tie_stars": 857,
+   "tie_rms_ra_arcsec": 0.01679578962842845,
+   "tie_rms_dec_arcsec": 0.019674955601709586,
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 1446,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.0017181291425696515,
+     0.0003240235344037501
+    ],
+    "Ball_quad": [
+     -0.0006665680141926265,
+     0.00023411831193698163
+    ],
+    "A4": [
+     -0.021075966883636308,
+     -0.015880521806366232
+    ],
+    "A6": [
+     -0.05044987945903062,
+     -0.030074159636228615
+    ],
+    "Aall_quad": [
+     -0.00192137676603988,
+     0.0026540521332663047
+    ]
+   },
+   "pixel_xy_0based": [
+    1153.3176491025285,
+    2158.483229244135
+   ],
+   "edge_dist_px": 891.6823508974715,
+   "psf_fwhm_arcsec": 1.3419691649080938,
+   "airmass": 1.02,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "catalogue query failed: Some errors were detected !\n    Line #4 (got 3 columns instead of 1)",
+   "rounded_place_deg": [
+    289.2839,
+    -39.3556
+   ],
+   "offset_from_rounded_place_arcsec": [
+    0.09314398463344105,
+    -0.6073182349979334
+   ],
+   "same_place_other_nights": [
+    {
+     "expnum": 859066,
+     "ccd": "N25",
+     "filter": "z",
+     "date_obs": "2019-05-17T07:32:33.393490",
+     "exptime": 111.0,
+     "fwhm_arcsec": 0.9538320012,
+     "forced_sn": -1.0568676021647698,
+     "max_smoothed_sn_within_1p5arcsec": 1.6706369075543557,
+     "approx_5sigma_limit_mag": 23.430806040238586,
+     "edge_px": 102.81279873289168
+    },
+    {
+     "expnum": 859064,
+     "ccd": "N25",
+     "filter": "z",
+     "date_obs": "2019-05-17T07:27:30.247339",
+     "exptime": 95.0,
+     "fwhm_arcsec": 0.7857840198,
+     "forced_sn": 0.7315050313197774,
+     "max_smoothed_sn_within_1p5arcsec": 1.857487493125629,
+     "approx_5sigma_limit_mag": 23.65495643720333,
+     "edge_px": 116.39347803954843
+    },
+    {
+     "expnum": 1035396,
+     "ccd": "S18",
+     "filter": "z",
+     "date_obs": "2021-09-21T00:14:25.978480",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.4842149374,
+     "forced_sn": -2.696140356301839,
+     "max_smoothed_sn_within_1p5arcsec": 0.1393523780726966,
+     "approx_5sigma_limit_mag": 22.377086756143875,
+     "edge_px": 928.5250643349364
+    },
+    {
+     "expnum": 1035438,
+     "ccd": "N17",
+     "filter": "z",
+     "date_obs": "2021-09-21T01:41:52.165897",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.3991535454,
+     "forced_sn": -1.0716925658335814,
+     "max_smoothed_sn_within_1p5arcsec": 0.6812598718678957,
+     "approx_5sigma_limit_mag": 22.550130779613024,
+     "edge_px": 184.05933150509918
+    },
+    {
+     "expnum": 1035777,
+     "ccd": "N17",
+     "filter": "z",
+     "date_obs": "2021-09-22T00:10:51.553262",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.3071771076,
+     "forced_sn": -1.1314455911650902,
+     "max_smoothed_sn_within_1p5arcsec": 1.666613570538109,
+     "approx_5sigma_limit_mag": 22.614483299432443,
+     "edge_px": 183.8362922117003
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_190607_075633",
+   "expnum": 863154,
+   "ccd": "N16",
+   "filter": "g",
+   "viewer_layer": "ls-dr10",
+   "found": true,
+   "mid_utc": "2019-06-07T07:57:18.580",
+   "mid_mjd_utc": 58641.33146504121,
+   "exptime_s": 90.0,
+   "header_date_obs": "2019-06-07T07:56:33.467015",
+   "header_openshut": "2019-06-07T07:56:33.579560",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 289.1279014358818,
+   "dec_deg": -39.420226505012636,
+   "err_ra_cosdec_arcsec": 0.11759659174125134,
+   "err_dec_arcsec": 0.11778643099301725,
+   "err_centroid_ra_arcsec": 0.11734930033175271,
+   "err_centroid_dec_arcsec": 0.11650858463549335,
+   "err_tie_ra_arcsec": 0.007622342212643349,
+   "err_tie_dec_arcsec": 0.01730297755609997,
+   "err_edge_extra_arcsec": 0.0,
+   "in_flagged_edge_columns": false,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.44261083860107553,
+     0.4426109006184874
+    ],
+    "centroid_px_injections": [
+     0.3570255240239476,
+     0.4452335219164342
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.00135116889100077,
+    "tie_model_spread_arcsec": [
+     0.0057172988625705115,
+     0.01708361567267023
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.002243491383442039,
+     0.0011045613356159972
+    ],
+    "assumed_object_bprp": 1.25
+   },
+   "sn": 7.109706751512293,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "smoothed_peak_sn": 7.5218550397792985,
+   "n_tie_stars": 761,
+   "tie_rms_ra_arcsec": 0.02346595635871318,
+   "tie_rms_dec_arcsec": 0.02558926656193959,
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 1452,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.0010832319682768776,
+     9.779620313565829e-05
+    ],
+    "Ball_quad": [
+     7.359987537903095e-05,
+     0.0023986621329186164
+    ],
+    "A4": [
+     0.004155764030603752,
+     0.029185114152596725
+    ],
+    "A6": [
+     0.008570893259448492,
+     0.04330041641082971
+    ],
+    "Aall_quad": [
+     -0.00898814370335357,
+     0.0042456218892539255
+    ]
+   },
+   "pixel_xy_0based": [
+    1091.7865132395937,
+    3159.7830657957534
+   ],
+   "edge_dist_px": 933.2169342042466,
+   "psf_fwhm_arcsec": 1.5742122920363402,
+   "airmass": 1.03,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "catalogue query failed: Some errors were detected !\n    Line #4 (got 3 columns instead of 1)",
+   "rounded_place_deg": [
+    289.1278,
+    -39.42
+   ],
+   "offset_from_rounded_place_arcsec": [
+    0.28209663948422947,
+    -0.8154180454823745
+   ],
+   "same_place_other_nights": [
+    {
+     "expnum": 1035396,
+     "ccd": "S18",
+     "filter": "z",
+     "date_obs": "2021-09-21T00:14:25.978480",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.4842149374,
+     "forced_sn": -4.4572958807208165,
+     "max_smoothed_sn_within_1p5arcsec": 0.17122069894167563,
+     "approx_5sigma_limit_mag": 22.321381033937108,
+     "edge_px": 46.486300583333104
+    },
+    {
+     "expnum": 1035438,
+     "ccd": "N16",
+     "filter": "z",
+     "date_obs": "2021-09-21T01:41:52.165897",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.3864983262000001,
+     "forced_sn": -3.4798714195272047,
+     "max_smoothed_sn_within_1p5arcsec": 0.3902915134186653,
+     "approx_5sigma_limit_mag": 22.514964938211303,
+     "edge_px": 942.8266656705073
+    },
+    {
+     "expnum": 1035777,
+     "ccd": "N16",
+     "filter": "z",
+     "date_obs": "2021-09-22T00:10:51.553262",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.3129233207999997,
+     "forced_sn": -2.197031836073701,
+     "max_smoothed_sn_within_1p5arcsec": 0.5617872822313124,
+     "approx_5sigma_limit_mag": 22.60542293750205,
+     "edge_px": 911.4481983555484
+    },
+    {
+     "expnum": 1094334,
+     "ccd": "S18",
+     "filter": "z",
+     "date_obs": "2022-05-11T08:36:11.547889",
+     "exptime": 90.0,
+     "fwhm_arcsec": 0.9212680255999999,
+     "forced_sn": -2.0189411756093154,
+     "max_smoothed_sn_within_1p5arcsec": 0.5722316638479593,
+     "approx_5sigma_limit_mag": 22.949245066930956,
+     "edge_px": 40.98518184772729
+    },
+    {
+     "expnum": 1136086,
+     "ccd": "S13",
+     "filter": "g",
+     "date_obs": "2022-09-19T03:12:36.319732",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.6087340802,
+     "forced_sn": -5.027146425665298,
+     "max_smoothed_sn_within_1p5arcsec": 0.9020012118401602,
+     "approx_5sigma_limit_mag": 22.897152732212703,
+     "edge_px": 525.584469782701
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_190731_023052",
+   "expnum": 880890,
+   "ccd": "S31",
+   "filter": "r",
+   "viewer_layer": "ls-dr10",
+   "found": true,
+   "mid_utc": "2019-07-31T02:31:37.704",
+   "mid_mjd_utc": 58695.10529750382,
+   "exptime_s": 90.0,
+   "header_date_obs": "2019-07-31T02:30:52.647141",
+   "header_openshut": "2019-07-31T02:30:52.704330",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 287.36434068711696,
+   "dec_deg": -39.747085004682226,
+   "err_ra_cosdec_arcsec": 0.02738984809366829,
+   "err_dec_arcsec": 0.027512544709983246,
+   "err_centroid_ra_arcsec": 0.02706909959810811,
+   "err_centroid_dec_arcsec": 0.02549710458445848,
+   "err_tie_ra_arcsec": 0.004179428853554981,
+   "err_tie_dec_arcsec": 0.010336235979698481,
+   "err_edge_extra_arcsec": 0.0,
+   "in_flagged_edge_columns": false,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.0971757676069196,
+     0.09717577483034001
+    ],
+    "centroid_px_injections": [
+     0.058428976650245656,
+     0.10298301517012988
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0016780569822813624,
+    "tie_model_spread_arcsec": [
+     0.003632397931117304,
+     0.010181069937719656
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.0005570081238756508,
+     -0.00027978335826024225
+    ],
+    "assumed_object_bprp": 1.25
+   },
+   "sn": 21.18853956419248,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "smoothed_peak_sn": 19.054941761440062,
+   "n_tie_stars": 798,
+   "tie_rms_ra_arcsec": 0.0180357072043535,
+   "tie_rms_dec_arcsec": 0.018150725837609863,
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 1571,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.0007485232169806156,
+     -0.00011392632757178944
+    ],
+    "Ball_quad": [
+     -0.00011136875278353983,
+     0.0010134587313359589
+    ],
+    "A4": [
+     0.004462373058152679,
+     0.01237197211878538
+    ],
+    "A6": [
+     0.005007196075793531,
+     0.014563775030751458
+    ],
+    "Aall_quad": [
+     0.004433708141131118,
+     0.012524765966759333
+    ]
+   },
+   "pixel_xy_0based": [
+    788.9488683071467,
+    3158.872507022509
+   ],
+   "edge_dist_px": 788.9488683071467,
+   "psf_fwhm_arcsec": 1.0337187340930194,
+   "airmass": 1.03,
+   "mag": 22.081436865538898,
+   "mag_err": 0.051240913118444475,
+   "mag_tied_to": "Legacy Surveys DR10 tractor point-source r magnitudes (DECam system, AB) of 1385 Gaia tie stars with r 17.0-20.8, from Data Lab table ls_dr10.tractor; no colour term",
+   "rounded_place_deg": [
+    287.3644,
+    -39.7472
+   ],
+   "offset_from_rounded_place_arcsec": [
+    -0.16417495862585144,
+    0.41398314398293223
+   ],
+   "same_place_other_nights": [
+    {
+     "expnum": 1000253,
+     "ccd": "S31",
+     "filter": "g",
+     "date_obs": "2021-05-23T10:03:12.236887",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.5927244085999999,
+     "forced_sn": 0.6467084837979126,
+     "max_smoothed_sn_within_1p5arcsec": 1.5017072912713558,
+     "approx_5sigma_limit_mag": 23.04772303281424,
+     "edge_px": 782.6990380174138
+    },
+    {
+     "expnum": 1035436,
+     "ccd": "S10",
+     "filter": "z",
+     "date_obs": "2021-09-21T01:37:35.192760",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.2186336396000002,
+     "forced_sn": -0.356344207298426,
+     "max_smoothed_sn_within_1p5arcsec": 1.4204954717728626,
+     "approx_5sigma_limit_mag": 22.634390875775356,
+     "edge_px": 76.88256834498725
+    },
+    {
+     "expnum": 1094381,
+     "ccd": "S31",
+     "filter": "z",
+     "date_obs": "2022-05-11T10:12:17.046383",
+     "exptime": 90.0,
+     "fwhm_arcsec": 0.9259769688,
+     "forced_sn": 0.24070785689510704,
+     "max_smoothed_sn_within_1p5arcsec": 1.8084213366223012,
+     "approx_5sigma_limit_mag": 22.952740138278706,
+     "edge_px": 776.0084951327026
+    },
+    {
+     "expnum": 1136086,
+     "ccd": "N2",
+     "filter": "g",
+     "date_obs": "2022-09-19T03:12:36.319732",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.6183441898,
+     "forced_sn": -1.43443651654633,
+     "max_smoothed_sn_within_1p5arcsec": 1.2226320066413332,
+     "approx_5sigma_limit_mag": 22.908062814576002,
+     "edge_px": 479.55578961443007
+    },
+    {
+     "expnum": 1221728,
+     "ccd": "N2",
+     "filter": "g",
+     "date_obs": "2023-07-15T03:04:17.800777",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.0281233794,
+     "forced_sn": 1.0681461412630895,
+     "max_smoothed_sn_within_1p5arcsec": 1.198005759335144,
+     "approx_5sigma_limit_mag": 23.741011817865303,
+     "edge_px": 412.0638203360945
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_220629_093412",
+   "expnum": 1110634,
+   "ccd": "S25",
+   "filter": "g",
+   "viewer_layer": "ls-dr11",
+   "found": true,
+   "mid_utc": "2022-06-29T09:34:57.221",
+   "mid_mjd_utc": 59759.399273391784,
+   "exptime_s": 90.0,
+   "header_date_obs": "2022-06-29T09:34:12.178830",
+   "header_openshut": "2022-06-29T09:34:12.221050",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 302.28156092456805,
+   "dec_deg": -39.91673639246868,
+   "err_ra_cosdec_arcsec": 0.06119591091456707,
+   "err_dec_arcsec": 0.05873315281042031,
+   "err_centroid_ra_arcsec": 0.05822230884538098,
+   "err_centroid_dec_arcsec": 0.05811969509830047,
+   "err_tie_ra_arcsec": 0.018844157327317673,
+   "err_tie_dec_arcsec": 0.008466656998648953,
+   "err_edge_extra_arcsec": 0.0,
+   "in_flagged_edge_columns": false,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.22146285998008,
+     0.22146286659667175
+    ],
+    "centroid_px_injections": [
+     0.2135777137361879,
+     0.16459346556189303
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0029169413663184605,
+    "tie_model_spread_arcsec": [
+     0.002789882540969457,
+     0.003500081122688883
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.010359273666747713,
+     -0.004016217711509716
+    ],
+    "assumed_object_bprp": 1.25
+   },
+   "sn": 14.057378839294401,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "smoothed_peak_sn": 14.00901410844919,
+   "n_tie_stars": 347,
+   "tie_rms_ra_arcsec": 0.034581806425885674,
+   "tie_rms_dec_arcsec": 0.023914766119993935,
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 594,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.0016441507186831159,
+     4.053742941323435e-06
+    ],
+    "Ball_quad": [
+     -0.0008276926533355125,
+     0.0012963505469087977
+    ],
+    "A4": [
+     0.004145574895852195,
+     -0.005897562783729882
+    ],
+    "A6": [
+     0.01696535916811685,
+     -0.008993817965574635
+    ],
+    "Aall_quad": [
+     -0.002340826228431547,
+     -0.0005384534034647004
+    ]
+   },
+   "pixel_xy_0based": [
+    759.4068787143572,
+    2346.6205546473343
+   ],
+   "edge_dist_px": 759.4068787143572,
+   "psf_fwhm_arcsec": 1.5644686185690004,
+   "airmass": 1.29,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "catalogue query failed: Some errors were detected !\n    Line #4 (got 3 columns instead of 1)",
+   "rounded_place_deg": [
+    302.2817,
+    -39.9167
+   ],
+   "offset_from_rounded_place_arcsec": [
+    -0.3840039419186111,
+    -0.13101288724612914
+   ],
+   "same_place_other_nights": [
+    {
+     "expnum": 989431,
+     "ccd": "S25",
+     "filter": "i",
+     "date_obs": "2021-04-26T09:30:40.237918",
+     "exptime": 185.0,
+     "fwhm_arcsec": 0.940545229,
+     "forced_sn": -2.3198770875584627,
+     "max_smoothed_sn_within_1p5arcsec": 0.8207164904257856,
+     "approx_5sigma_limit_mag": 23.854848289457816,
+     "edge_px": 692.8010127768775
+    },
+    {
+     "expnum": 874058,
+     "ccd": "S25",
+     "filter": "z",
+     "date_obs": "2019-07-16T06:32:31.616385",
+     "exptime": 100.0,
+     "fwhm_arcsec": 0.8519193046,
+     "forced_sn": 0.11823799117611239,
+     "max_smoothed_sn_within_1p5arcsec": 2.447762322302278,
+     "approx_5sigma_limit_mag": 23.162730234032118,
+     "edge_px": 716.2201636537011
+    },
+    {
+     "expnum": 1035486,
+     "ccd": "N26",
+     "filter": "z",
+     "date_obs": "2021-09-21T03:18:22.299767",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.2637737918,
+     "forced_sn": 1.530958765146682,
+     "max_smoothed_sn_within_1p5arcsec": 1.2315772983049327,
+     "approx_5sigma_limit_mag": 22.76519835034895,
+     "edge_px": 63.33278782781386
+    },
+    {
+     "expnum": 1093931,
+     "ccd": "S19",
+     "filter": "g",
+     "date_obs": "2022-05-10T06:25:06.771208",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.1163010456000002,
+     "forced_sn": 0.6047109176403497,
+     "max_smoothed_sn_within_1p5arcsec": 1.508669274640552,
+     "approx_5sigma_limit_mag": 23.586706014691313,
+     "edge_px": 212.040326415472
+    },
+    {
+     "expnum": 1132570,
+     "ccd": "S19",
+     "filter": "z",
+     "date_obs": "2022-09-10T04:12:34.507502",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.6916061759999999,
+     "forced_sn": -0.2606199703561697,
+     "max_smoothed_sn_within_1p5arcsec": 1.47603711161563,
+     "approx_5sigma_limit_mag": 21.569149640417336,
+     "edge_px": 123.34149600970477
+    }
+   ],
+   "warnings": []
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_221009_024630",
+   "expnum": 1139789,
+   "ccd": "N31",
+   "filter": "z",
+   "viewer_layer": "ls-dr11",
+   "found": true,
+   "mid_utc": "2022-10-09T02:47:15.124",
+   "mid_mjd_utc": 59861.11614726991,
+   "exptime_s": 90.0,
+   "header_date_obs": "2022-10-09T02:46:30.083926",
+   "header_openshut": "2022-10-09T02:46:30.124120",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 299.83965824432954,
+   "dec_deg": -39.928611247945064,
+   "err_ra_cosdec_arcsec": 0.04706360092757341,
+   "err_dec_arcsec": 0.05576529578517005,
+   "err_centroid_ra_arcsec": 0.042754791502293686,
+   "err_centroid_dec_arcsec": 0.05089258380233252,
+   "err_tie_ra_arcsec": 0.01967257827193183,
+   "err_tie_dec_arcsec": 0.02279721754798306,
+   "err_edge_extra_arcsec": 0.0,
+   "in_flagged_edge_columns": false,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.16267876036504594,
+     0.162678778107085
+    ],
+    "centroid_px_injections": [
+     0.19392081105563647,
+     0.1562329021077039
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0032492120290265806,
+    "tie_model_spread_arcsec": [
+     0.019402395474470997,
+     0.022563853306338012
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -4.905612449392375e-07,
+     -3.13838036179218e-05
+    ],
+    "assumed_object_bprp": 1.25
+   },
+   "sn": 12.48551359996087,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "smoothed_peak_sn": 12.044344313460437,
+   "n_tie_stars": 146,
+   "tie_rms_ra_arcsec": 0.01497044238294664,
+   "tie_rms_dec_arcsec": 0.014175630847605437,
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 678,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.005171062918707422,
+     0.0023829151132304105
+    ],
+    "Ball_quad": [
+     0.0020109513373116794,
+     -0.0065513027834640525
+    ],
+    "A4": [
+     -0.0064615603079653154,
+     0.011038476142744003
+    ],
+    "A6": [
+     -0.01101239665719046,
+     0.03859120324420928
+    ],
+    "Aall_quad": [
+     -0.03291752061666871,
+     0.03691361407902605
+    ]
+   },
+   "pixel_xy_0based": [
+    1921.6372878982295,
+    3946.4477302891855
+   ],
+   "edge_dist_px": 123.36271210177051,
+   "psf_fwhm_arcsec": 0.9903918274419272,
+   "airmass": 1.32,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "catalogue query failed: Some errors were detected !\n    Line #4 (got 3 columns instead of 1)",
+   "rounded_place_deg": [
+    299.8394,
+    -39.9283
+   ],
+   "offset_from_rounded_place_arcsec": [
+    0.7129199021156267,
+    -1.120492602228751
+   ],
+   "same_place_other_nights": [
+    {
+     "expnum": 1110628,
+     "ccd": "S26",
+     "filter": "g",
+     "date_obs": "2022-06-29T09:22:19.443174",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.5893599774,
+     "forced_sn": -0.6543499206122785,
+     "max_smoothed_sn_within_1p5arcsec": 1.3545603555784467,
+     "approx_5sigma_limit_mag": 23.047785865107272,
+     "edge_px": 433.4057850276813
+    },
+    {
+     "expnum": 1110629,
+     "ccd": "S9",
+     "filter": "g",
+     "date_obs": "2022-06-29T09:24:17.685486",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.5933486088,
+     "forced_sn": -0.7293568775194423,
+     "max_smoothed_sn_within_1p5arcsec": 0.5135877146327432,
+     "approx_5sigma_limit_mag": 23.12641938286217,
+     "edge_px": 645.2507773889791
+    },
+    {
+     "expnum": 1132585,
+     "ccd": "S26",
+     "filter": "z",
+     "date_obs": "2022-09-10T04:42:42.050429",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.7690939213999997,
+     "forced_sn": -0.6546665680083193,
+     "max_smoothed_sn_within_1p5arcsec": 0.36553596167451247,
+     "approx_5sigma_limit_mag": 21.82215648309952,
+     "edge_px": 402.4161554081602
+    },
+    {
+     "expnum": 1216893,
+     "ccd": "N31",
+     "filter": "r",
+     "date_obs": "2023-06-23T05:40:08.768045",
+     "exptime": 90.0,
+     "fwhm_arcsec": 2.0763947438,
+     "forced_sn": -0.3921538003020365,
+     "max_smoothed_sn_within_1p5arcsec": 0.8319793133950444,
+     "approx_5sigma_limit_mag": 22.760475816252868,
+     "edge_px": 62.33940512047411
+    },
+    {
+     "expnum": 1216894,
+     "ccd": "S26",
+     "filter": "r",
+     "date_obs": "2023-06-23T05:42:07.862425",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.8626929646,
+     "forced_sn": -2.6100340905670776,
+     "max_smoothed_sn_within_1p5arcsec": 0.7376755995721763,
+     "approx_5sigma_limit_mag": 22.95791716206029,
+     "edge_px": 430.7926691949715
+    }
+   ],
+   "warnings": [
+    "object is 123 px from the CCD edge"
+   ]
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_221009_024828",
+   "expnum": 1139790,
+   "ccd": "S26",
+   "filter": "z",
+   "viewer_layer": "ls-dr11",
+   "found": true,
+   "mid_utc": "2022-10-09T02:49:13.175",
+   "mid_mjd_utc": 59861.117513600235,
+   "exptime_s": 90.0,
+   "header_date_obs": "2022-10-09T02:48:28.144188",
+   "header_openshut": "2022-10-09T02:48:28.175060",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 299.83967329308064,
+   "dec_deg": -39.92859772338799,
+   "err_ra_cosdec_arcsec": 0.04405420973076168,
+   "err_dec_arcsec": 0.04818524204334132,
+   "err_centroid_ra_arcsec": 0.043865577213325534,
+   "err_centroid_dec_arcsec": 0.04733928094064657,
+   "err_tie_ra_arcsec": 0.004072410925202968,
+   "err_tie_dec_arcsec": 0.008989439960193552,
+   "err_edge_extra_arcsec": 0.0,
+   "in_flagged_edge_columns": false,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.1666105886023998,
+     0.16661083308072222
+    ],
+    "centroid_px_injections": [
+     0.18040776867037495,
+     0.14419654267349868
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0014448536384376758,
+    "tie_model_spread_arcsec": [
+     0.0037608548179254766,
+     0.008867466397950911
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -5.617516225278603e-06,
+     2.8442464184820476e-06
+    ],
+    "assumed_object_bprp": 1.25
+   },
+   "sn": 11.04433026398345,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "smoothed_peak_sn": 13.05569984438409,
+   "n_tie_stars": 230,
+   "tie_rms_ra_arcsec": 0.013621558574860788,
+   "tie_rms_dec_arcsec": 0.01486694266164444,
+   "gaia_source": "datalab.noirlab.edu TAP, gaia_dr3.gaia_source (copy of Gaia DR3)",
+   "n_gaia_stars_on_ccd": 653,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.000453131178441694,
+     -0.001566616148807043
+    ],
+    "Ball_quad": [
+     -0.00011821767177531572,
+     0.00015814350149412348
+    ],
+    "A4": [
+     -0.005869124775105077,
+     -0.015349442011824976
+    ],
+    "A6": [
+     -0.012591508211395092,
+     -0.013893581888169138
+    ],
+    "Aall_quad": [
+     -0.0028233819863538855,
+     0.0005152683911546774
+    ]
+   },
+   "pixel_xy_0based": [
+    1499.7919522649458,
+    3668.347324897328
+   ],
+   "edge_dist_px": 424.6526751026722,
+   "psf_fwhm_arcsec": 0.91928954861764,
+   "airmass": 1.31,
+   "mag": null,
+   "mag_err": null,
+   "mag_tied_to": "too few catalogue stars (0)",
+   "rounded_place_deg": [
+    299.8394,
+    -39.9283
+   ],
+   "offset_from_rounded_place_arcsec": [
+    0.7544642514935421,
+    -1.0718041967550107
+   ],
+   "same_place_other_nights": [
+    {
+     "expnum": 1110628,
+     "ccd": "S26",
+     "filter": "g",
+     "date_obs": "2022-06-29T09:22:19.443174",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.5893599774,
+     "forced_sn": -0.6543499206122785,
+     "max_smoothed_sn_within_1p5arcsec": 1.3545603555784467,
+     "approx_5sigma_limit_mag": 23.047785865107272,
+     "edge_px": 433.4057850276813
+    },
+    {
+     "expnum": 1110629,
+     "ccd": "S9",
+     "filter": "g",
+     "date_obs": "2022-06-29T09:24:17.685486",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.5933486088,
+     "forced_sn": -0.7293568775194423,
+     "max_smoothed_sn_within_1p5arcsec": 0.5135877146327432,
+     "approx_5sigma_limit_mag": 23.12641938286217,
+     "edge_px": 645.2507773889791
+    },
+    {
+     "expnum": 1132585,
+     "ccd": "S26",
+     "filter": "z",
+     "date_obs": "2022-09-10T04:42:42.050429",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.7690939213999997,
+     "forced_sn": -0.6546665680083193,
+     "max_smoothed_sn_within_1p5arcsec": 0.36553596167451247,
+     "approx_5sigma_limit_mag": 21.82215648309952,
+     "edge_px": 402.4161554081602
+    },
+    {
+     "expnum": 1216893,
+     "ccd": "N31",
+     "filter": "r",
+     "date_obs": "2023-06-23T05:40:08.768045",
+     "exptime": 90.0,
+     "fwhm_arcsec": 2.0763947438,
+     "forced_sn": -0.3921538003020365,
+     "max_smoothed_sn_within_1p5arcsec": 0.8319793133950444,
+     "approx_5sigma_limit_mag": 22.760475816252868,
+     "edge_px": 62.33940512047411
+    },
+    {
+     "expnum": 1216894,
+     "ccd": "S26",
+     "filter": "r",
+     "date_obs": "2023-06-23T05:42:07.862425",
+     "exptime": 90.0,
+     "fwhm_arcsec": 1.8626929646,
+     "forced_sn": -2.6100340905670776,
+     "max_smoothed_sn_within_1p5arcsec": 0.7376755995721763,
+     "approx_5sigma_limit_mag": 22.95791716206029,
+     "edge_px": 430.7926691949715
+    }
+   ],
+   "warnings": []
+  }
+ ]
+}

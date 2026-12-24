@@ -62,7 +62,7 @@ for a in range(6):
         Hs[a, b] = Hs[b, a] = (f(I6[a] + I6[b]) - f(I6[a] - I6[b]) - f(-I6[a] + I6[b]) + f(-I6[a] - I6[b])) / (4 * h * h)
 ev = np.linalg.eigvalsh(-Hs); print('curvature eigenvalues (1/arcsec^2)', ev.round(2))
 Cy = np.linalg.inv(-Hs) if ev.min() > 0 else np.full((6, 6), np.nan); Cs = T @ Cy @ T.T
-el = eph.elements(sb, ep); print('elements', {k: round(float(v), 4) for k, v in el.items()}); print('final-orbit elements', {k: round(float(v), 4) for k, v in J0['elements'].items()})
+el = eph.elements(sb, ep); print('elements', {k: round(float(v), 4) for k, v in el.items()}); print('their elements', J0['elements'])
 json.dump(dict(state=sb.tolist(), epoch_jd_tdb=ep, sn_early=float(zb), n_images=int(n), last_image_jd=float(meta[:, 0].max()), elements={k: float(v) for k, v in el.items()}, cov_state=Cs.tolist(), T=T.tolist(), cov_y=Cy.tolist(),
                y_from_final=(np.linalg.pinv(T) @ (sb - s0)).tolist(), optima=uniq[:10].tolist(), box_arcsec=BOX, random_points=NS, sn_final_orbit_on_early=float(sn(np.zeros(6))[0]),
                note='fit to ZTF images before 2021-04-01 only; no TESS term; made ' + time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())), open(f'orbit_{tag}.json', 'w'), indent=1)

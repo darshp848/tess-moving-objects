@@ -12,11 +12,24 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | S17 1-3 | Five DECam images re-measured blind, agree to 0.03 arcsec, one orbit; the 06:00 image is in a chip gap | confirmed from the ground; not a Centaur by definition (a 33 au) |
 | S3 1-3 slow | Real on five nights; it is 2026 XB1 = GCT0204 | already known |
 | S13 1-3 p2 | Real on 8 nights; it is TESS TNO-9 of Han et al. 2026 | already known |
-| S13 1-3 p1 | Real, extra image predicted and found; probably Han et al.'s Candidate-1 | confirmed from the ground, probably the paper's Candidate-1 |
+| S13 1-3 p1 | Real, extra image predicted and found; very probably Han et al.'s Candidate-1 | confirmed from the ground; already reported as a candidate by others (very probably) |
+| S13 1-3 p3 | Real on five nights (2022 nights weaker); very probably Han et al.'s Candidate-3 | confirmed from the ground; already reported as a candidate by others (very probably) |
 | S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | review running | |
+
+## 15:55 UTC. S13 1-3 slow p3: real on the ground, very probably Candidate-3 of Han et al. 2026. And the word for p1
+**Tested** (reviewer agent, `review/s13/p3/README.md`): session G's claim for p3 (1527.8, 1959.3). Six DECam images on five nights measured blind (rule 15:33 before pixels), own orbit, each night left out, the ground orbit carried to TESS, JPL's service, elements against the paper's Candidate-3 as quoted in the repository. Also how G tested "p1 is Candidate-1".
+**Came out.**
+- All six images hold one star-like source, S/N 7.1 to 21.2, within 0.1 arcsec of G's places; the same places are empty in 25 images of other nights. One orbit: chi-square 8.4 for 6; a 194, e 0.863, i 21.22, q 26.5, 27.6 au. The two 2022 nights are the weak point: each is 1.5 to 1.7 arcsec (2.7 sigma) off when predicted from the others, and G chose the June 2022 night among six candidates.
+- The ground orbit lands 0.21 px from the TESS peak, rate equal to 0.02 px/day. It is the TESS peak.
+- Against Candidate-3: a 182 against 173 +- 23, e 0.8545 against 0.846 +- 0.019, i 21.245 against 21.2, q 26.512 against 26.52 +- 0.08, and the orbit crosses the paper's three named CCDs. Very probably the same.
+- An extra image (2022-09-10 z), not blind: S/N 5.9 at 0.17 arcsec from the prediction, where G reports about 2 and "mild tension". G's line 38 of `s0013_1_3_1528_1959.md` should be looked at again.
+- p1 and Candidate-1: G summed TESS frames of the paper's later sectors on our orbit and found the object (S/N 10.9 and 12.6). A real object was bound to appear on its own track, so this could hardly fail; "identity test passed" overstates it. What carries the identity is inclination, distance, CCDs and brightness together. Fair word for both p1 and p3: **very probably** the paper's candidates, said together with "the paper prints no positions".
+- Order slip: G's rule made the TNO-9 control a condition, but the p1 and p3 verdicts were written before the control ran (it passed later).
+**Follows.** p3: **confirmed from the ground** (three linked nights in 2019, one chosen and one predicted night in 2022), and **already reported as a candidate by others**. If the identities hold, the project has ground images of two TESS-only candidates of Han et al. 2026 (their Candidate-1 and Candidate-3), which that paper did not have. That is the exact claim; "first ground images" needs the search it rests on stated next to it.
+**Not checked.** The paper itself; TESS pixels of the paper's sectors; MPC, SkyDex and other lists for p3; magnitudes; a second telescope.
 
 ## 15:27 UTC. Fix for the fast-range false peaks tested on two fields: masking asteroids removes about half of the surplus, not all
 **Tested** (reviewer agent, rule written 14:22 before the field was loaded, `review/reversed/mask_rule.txt`, README section "Addition"): the survey code on S2 1-3 and S7 1-3 with every catalogued asteroid brighter than V 21.5 masked; forward and reversed counts before and after; two controls; block-shuffled cubes as a second null.

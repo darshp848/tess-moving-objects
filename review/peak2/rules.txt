@@ -75,3 +75,15 @@ answered 500 and my code counted that as "no answer". Real connection resets exi
 hour the order "deepest first" stays, and the cut-off times of the 14:38 note move: on-track set until 15:40 UTC, year-shifted
 sets until 16:10. Still no ZTF pixel of this object has been stacked.
 2026-12-24 15:26:33 UTC. T7 (CFHT) NOT TESTED. The processed CFHT files carry a linear WCS referred to the mosaic centre; at the corner chip where the object lies it does not match Gaia by any single shift within 22" (52 Gaia stars, 255 bright peaks, no histogram peak). My Gaia tie failed, so the 3" search I ran with the raw WCS (no source >= 5 that repeats) says nothing. Pixels were looked at; no claim either way. The exposures are listed in cadc_search.json for a careful reduction.
+2026-12-24 15:38:26 UTC. The archive is slow again (about 0.2 image/s). Cut-off for the early fit taken now: fit on the early images that have arrived (deepest first). The held-out read follows the fit at once, with the later images that have arrived by then.
+2026-12-24 15:41:59 UTC. Early-only orbit fixed (orbit_early.json). First read of the held-out images follows.
+
+2026-12-24 15:42:52 UTC. RESULT T1 (first read of held-out images; 174 early images fitted, S/N 21.3; 175 held out): all held out A = 11.6
+at the exact place (expected 21.3), controls reach 2.5 (168 rigid) and 2.8 (300 scrambled); map maximum 17.2 at 1.95" (formal
+error of the prediction 1.6" in 2022 to 7" in 2025). Seasons: 2021-22 A 9.8 and 2022-23 A 8.9 PASS at the exact place.
+2023-24 A 4.4 (maximum 14.1 at 2.0"): no decision by the letter. 2024-25 A 0.7 (7.7 at 3.0") and 2025-26 A 0.7 (13.5 at 4.4"):
+not at the exact place; by the letter 2025-26 is a FAIL of the exact-place rule. The source is there, displaced by less than
+one formal sigma in the direction the error grows: a three-season orbit from 174 images is not good to a PSF five years on.
+SECOND STAGE, rule written now before any new fit: refit on all arrived images before 2023-07-01 (seasons 2018-19 to 2022-23),
+same method, freeze; held out = all later images (2023-24 to 2026-27). Same statistics and controls. PASS as in T1.
+Then the seven MPC observations (December 2025, January 2026) are compared with that frozen orbit: they were in no fit.

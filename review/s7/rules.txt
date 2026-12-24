@@ -1,0 +1,23 @@
+Rules for the S7 camera 1 CCD 4 slow peak (783.8, 1741.8) on DECam images, reviewer session R.
+Written 2026-12-24T15:32:47Z, before I read any pixel of these images.
+From session F's record (origin/fable-followup, results/followup/s0007_1_4_784_1742_F.json) I took ONLY the list of
+exposures (name, date, filter, exposure time) and the places rounded to 2 arcsec: image_list_rounded.json in this directory
+(50 exposures, 2015 to 2025). I printed the structure of that file, not its measured positions or orbit values.
+Claimed nights: 2016-03-03 (c4d_160303_024959, _025255, VR), 2020-02-03 (c4d_200203_055621 r, _055720 g, _055819 r),
+2020-03-17 (c4d_200317_031814, _032001, r).
+
+PASS for an image, both needed:
+ 1. exactly one star-like source with S/N >= 5 within 2.5 arcsec of the rounded place. S/N = amplitude over its error in my
+    fixed-width Gaussian fit. Star-like = free-width fit within a factor 1.5 of the stars' width.
+ 2. forced photometry at the measured sky place gives S/N < 3.5 in every usable image of another night (at least 1 usable;
+    none usable = "not tested", NO DECISION).
+A claimed NIGHT passes if at least one of its images passes and no image of that night with enough depth contradicts it
+ (a second image of the same night and filter with similar exposure time that shows nothing above S/N 3.5 at the place).
+FAIL for a claimed night: no image has a peak of S/N >= 4 within 2.5 arcsec, or a source of S/N >= 3.5 sits at the place on another night.
+Otherwise NO DECISION, with the reason.
+The other 43 exposures of the list are measured the same way where the Legacy Surveys viewer serves them. They are extra:
+ a detection there is added to the orbit test only if it passes 1 and 2; an empty shallow image decides nothing.
+The orbit (step 2) uses my own positions only. Linking test: one orbit, chi-square probability above 0.01, and each night
+ left out is predicted by the others within 3 combined sigma.
+Step 3 (is it the TESS peak): ground-only orbit seen from TESS in Sector 7; same object if within 1 px in place and
+ 0.3 px/day in mean rate of the peak (783.8, 1741.8) at its reference time. Written before I looked at the peak's rate.

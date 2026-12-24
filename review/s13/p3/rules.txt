@@ -1,0 +1,31 @@
+Session R review of S13 1-3 slow p3 (TESS 1527.8, 1959.3), called "confirmed from the ground on five DECam nights" by session G.
+Rules written 2026-12-24T15:32:19Z, before any DECam pixel of these images was read by me.
+Taken from G's file s0013_1_3_1528_1959_obs.json: only the image labels, the dates (MJD to 0.001 d) and places rounded to 2 arcsec.
+G's measured positions, errors, residuals and orbit are not looked at until my positions and orbit are written.
+(Seen earlier and not used: NOTE-FOR-G.md gives p3 elements carried to 2023, a 201, e 0.869, i 21.24, q 26.31.)
+
+ label              MJD      rounded RA, Dec (deg)
+ 190601_g           58635.322  289.2839 -39.3556   (E's list: c4d_190601_074252)
+ 190607_g           58641.331  289.1278 -39.4200   (E's list: c4d_190607_075633)
+ 190731_r           58695.105  287.3644 -39.7472   (E's list: c4d_190731_023052)
+ 220629_g           59759.399  302.2817 -39.9167
+ 221009_024630_z    59861.116  299.8394 -39.9283
+ 221009_024828_z    59861.118  299.8394 -39.9283
+
+Pass rules (the same as for p1 and p2, ../rules.txt):
+A. Per image: star-like source with S/N >= 5 (amplitude over error, fixed-width Gaussian) within 2.5 arcsec of the rounded place.
+   If several, the highest smoothed S/N is taken and the others are reported. No source = "not found".
+B. At my measured place, forced S/N < 3.5 in at least one image of another night (more than 1 day away). >= 3.5 at similar depth = fixed source, fail.
+C. One orbit through all my positions with chi-square probability > 0.001. Each night left out and predicted from the others:
+   pass if within 3 combined sigma per axis.
+D. TESS: ground-only orbit seen from TESS at the peak's reference time within 1 px of (1527.8158, 1959.2888) and mean rate over the
+   sector within 0.3 px/day of (4.5917, 0.3725) (worker E's field file). Mean rate, as for p1 and p2.
+E. JPL sb_ident, W84, 2 arcmin, three image times.
+A source in flagged edge columns is measured with the flag ignored and 0.30 arcsec added per axis, as for p2.
+Time: header OPENSHUT + EXPTIME/2.
+
+Addendum 2026-12-24T15:43:48Z (after my six positions, orbit and G's record were read): extra check of the 2022-09-10 z images,
+which G reports as "S/N 2.0 to 2.6 and 1.9" at the place (expected about 5). My orbit predicts 300.061648 -40.168213 (c4d_220910_041234)
+and 300.061265 -40.168097 (c4d_220910_044242), error 0.03 arcsec. Forced photometry there gave S/N 1.95 and 6.0 (sept2022.py), seen before this line was written.
+Now the full measurement (same code as the six images) centred on those predicted places. This is not blind and is not counted as a night;
+it is reported whatever comes out. Counted as "seen" only if S/N >= 5 and within 3 combined sigma of the prediction per axis.

@@ -1,0 +1,215 @@
+{
+ "what": "JPL sb_ident API, observer W84, box of 0.0334 deg half-width (2 arcmin), two-pass, asteroids (a) and comets (c), centred on my measured place at my mid-exposure time",
+ "queries": [
+  {
+   "object": "p3",
+   "exposure": "c4d_190601_074252",
+   "time": "2019-06-01_07:43:37",
+   "ra": 289.28393346165024,
+   "dec": -39.355768699509724,
+   "centre_sent": [
+    "19-17-08.14",
+    "M39-21-20.8"
+   ],
+   "kind": "a",
+   "n_first_pass": 6659,
+   "n_second_pass": 0,
+   "fields": [
+    "Object name",
+    "Astrometric RA (hh:mm:ss)",
+    "Astrometric Dec (dd mm'ss\")",
+    "Dist. from center RA (\")",
+    "Dist. from center Dec (\")",
+    "Dist. from center Norm (\")",
+    "Visual magnitude (V)",
+    "RA rate (\"/h)",
+    "Dec rate (\"/h)",
+    "Est. error RA (\")",
+    "Est. error Dec (\")"
+   ],
+   "found": null,
+   "error": null,
+   "text": null,
+   "signature": {
+    "version": "1.1",
+    "source": "NASA/JPL Small-Body Identification API"
+   },
+   "asked": "2026-12-24 15:42:47 UTC"
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_190601_074252",
+   "time": "2019-06-01_07:43:37",
+   "ra": 289.28393346165024,
+   "dec": -39.355768699509724,
+   "centre_sent": [
+    "19-17-08.14",
+    "M39-21-20.8"
+   ],
+   "kind": "c",
+   "n_first_pass": 2602,
+   "n_second_pass": 0,
+   "fields": [
+    "Object name",
+    "Astrometric RA (hh:mm:ss)",
+    "Astrometric Dec (dd mm'ss\")",
+    "Dist. from center RA (\")",
+    "Dist. from center Dec (\")",
+    "Dist. from center Norm (\")",
+    "Visual magnitude (V)",
+    "RA rate (\"/h)",
+    "Dec rate (\"/h)",
+    "Est. error RA (\")",
+    "Est. error Dec (\")"
+   ],
+   "found": null,
+   "error": null,
+   "text": null,
+   "signature": {
+    "version": "1.1",
+    "source": "NASA/JPL Small-Body Identification API"
+   },
+   "asked": "2026-12-24 15:43:03 UTC"
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_190731_023052",
+   "time": "2019-07-31_02:31:37",
+   "ra": 287.36434068711696,
+   "dec": -39.747085004682226,
+   "centre_sent": [
+    "19-09-27.44",
+    "M39-44-49.5"
+   ],
+   "kind": "a",
+   "n_first_pass": 5892,
+   "n_second_pass": 0,
+   "fields": [
+    "Object name",
+    "Astrometric RA (hh:mm:ss)",
+    "Astrometric Dec (dd mm'ss\")",
+    "Dist. from center RA (\")",
+    "Dist. from center Dec (\")",
+    "Dist. from center Norm (\")",
+    "Visual magnitude (V)",
+    "RA rate (\"/h)",
+    "Dec rate (\"/h)",
+    "Est. error RA (\")",
+    "Est. error Dec (\")"
+   ],
+   "found": null,
+   "error": null,
+   "text": null,
+   "signature": {
+    "version": "1.1",
+    "source": "NASA/JPL Small-Body Identification API"
+   },
+   "asked": "2026-12-24 15:44:31 UTC"
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_190731_023052",
+   "time": "2019-07-31_02:31:37",
+   "ra": 287.36434068711696,
+   "dec": -39.747085004682226,
+   "centre_sent": [
+    "19-09-27.44",
+    "M39-44-49.5"
+   ],
+   "kind": "c",
+   "n_first_pass": 2593,
+   "n_second_pass": 0,
+   "fields": [
+    "Object name",
+    "Astrometric RA (hh:mm:ss)",
+    "Astrometric Dec (dd mm'ss\")",
+    "Dist. from center RA (\")",
+    "Dist. from center Dec (\")",
+    "Dist. from center Norm (\")",
+    "Visual magnitude (V)",
+    "RA rate (\"/h)",
+    "Dec rate (\"/h)",
+    "Est. error RA (\")",
+    "Est. error Dec (\")"
+   ],
+   "found": null,
+   "error": null,
+   "text": null,
+   "signature": {
+    "source": "NASA/JPL Small-Body Identification API",
+    "version": "1.1"
+   },
+   "asked": "2026-12-24 15:45:05 UTC"
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_221009_024630",
+   "time": "2022-10-09_02:47:15",
+   "ra": 299.83965824432954,
+   "dec": -39.928611247945064,
+   "centre_sent": [
+    "19-59-21.52",
+    "M39-55-43.0"
+   ],
+   "kind": "a",
+   "n_first_pass": 2413,
+   "n_second_pass": 0,
+   "fields": [
+    "Object name",
+    "Astrometric RA (hh:mm:ss)",
+    "Astrometric Dec (dd mm'ss\")",
+    "Dist. from center RA (\")",
+    "Dist. from center Dec (\")",
+    "Dist. from center Norm (\")",
+    "Visual magnitude (V)",
+    "RA rate (\"/h)",
+    "Dec rate (\"/h)",
+    "Est. error RA (\")",
+    "Est. error Dec (\")"
+   ],
+   "found": null,
+   "error": null,
+   "text": null,
+   "signature": {
+    "version": "1.1",
+    "source": "NASA/JPL Small-Body Identification API"
+   },
+   "asked": "2026-12-24 15:45:44 UTC"
+  },
+  {
+   "object": "p3",
+   "exposure": "c4d_221009_024630",
+   "time": "2022-10-09_02:47:15",
+   "ra": 299.83965824432954,
+   "dec": -39.928611247945064,
+   "centre_sent": [
+    "19-59-21.52",
+    "M39-55-43.0"
+   ],
+   "kind": "c",
+   "n_first_pass": 2655,
+   "n_second_pass": 0,
+   "fields": [
+    "Object name",
+    "Astrometric RA (hh:mm:ss)",
+    "Astrometric Dec (dd mm'ss\")",
+    "Dist. from center RA (\")",
+    "Dist. from center Dec (\")",
+    "Dist. from center Norm (\")",
+    "Visual magnitude (V)",
+    "RA rate (\"/h)",
+    "Dec rate (\"/h)",
+    "Est. error RA (\")",
+    "Est. error Dec (\")"
+   ],
+   "found": null,
+   "error": null,
+   "text": null,
+   "signature": {
+    "source": "NASA/JPL Small-Body Identification API",
+    "version": "1.1"
+   },
+   "asked": "2026-12-24 15:46:12 UTC"
+  }
+ ]
+}
