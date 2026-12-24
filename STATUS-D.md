@@ -1,10 +1,13 @@
 # STATUS, survey worker D
-15:56 UTC, 24 Dec 2026. Survey running.
+16:02 UTC, 24 Dec 2026. Survey running.
 
 - Pipeline commit: `35ee0c5` for S13 1-4, `0af6b87` from S6 1-3 on, in its own worktree. System Python 3.13; nothing in `search/` changed.
 - **Check field S19 1-2: same as the lead's `results/part-gates/s0019_1_2.json`** in all counts, depth and peak positions.
 - Fields: `CLAIMS-D.csv`, `results/part-d/`. All peaks with z >= 7.5: `results/part-d/peaks.csv`.
 - Every peak goes through `tools/d/field_check.py` (known objects, recent reports, MPC tracklets).
+
+## For all sessions: second known-object check
+`tools/d/lastobs.py` compares an orbit with each MPC object at the date of that object's last observation. It finds short-arc objects that all TESS-date checks miss (2026 GW20). **Run for A1 to A9: no match** (`tools/d/README.md`, last section). Please run it on every object that gets an orbit.
 
 ## Peaks worth the lead's attention
 | Field | x, y | vx, vy | delta | z | What |
@@ -12,7 +15,7 @@
 | **S11 1-2 fast** | 223.9, 1537.9 | -16.52, -1.31 | 5.5 | 10.5 | Clean, steady, nothing known. The curve of its path gives r 6.6 +- 0.1 au, a 8.1 to 9.7, i 18.9. No good second sector. Ground archives under way: `results/followup/s11_1_2_two_peaks.md` |
 | **S11 1-2 slow** | 1847.8, 1333.3 | -4.45, -0.26 | 29.1 | 9.6 | Clean, steady, nothing known, r 30 to 43 au. **I run S38 1-2 next** (part C, 100% of its orbits), rule written first |
 | **S6 1-4 fast** | 959.9, 1071.9 | 9.51, -1.34 | 14.8 | 10.0 | **Seen on the ground on one orbit** (DECam 11 and 12 January 2019, ZTF 2018 to 2021, unlinked MPC tracklet C1M76NP of December 2025) **and blind in S33 1-3** (z 6.7, 0.1 px from the orbit) **and S46 1-4** (z 11.4, 1.8 px from a place pushed before loading). a 20.276, e 0.348, i 18.96, r 13.9 au, V about 22.4. No match in the lists checked, but another survey has measured it (the tracklet). **Independent review: stands, with corrections** (`..._review.md`). `results/followup/s6_1_4_960_1072.md` |
-| **S33 1-3 fast** | 746.0, 485.9 | 8.36, -0.15 | 15.1 | 8.4 | Clean point source, steady, r about 17.6 au if real, i probably 9 to 26 deg, nothing known. S6 1-3 (60%) shows no match but is too shallow to count. S46 1-4 (94%) has one peak in the box (z 6.6), but about one is expected by chance there. Archive search under way: `results/followup/s33_1_3_746_486.md` |
+| **S33 1-3 fast** | 746.0, 485.9 | 8.36, -0.15 | 15.1 | 8.4 | **Identified: 2026 GW20** (Rubin, 7-day arc of April 2026, published). Blind also in S46 1-4: (1393.5, 1305.0), z 6.6, 0.3 px from the ground orbit. ZTF supports it. Its catalog orbit was 16 deg off on the TESS date, so every known-object check missed it: `results/followup/s33_1_3_746_486.md` |
 | **S38 1-3 fast** | 1649.6, 1521.6 | 7.00, 0.93 | 15.6 | 8.8 | Clean point source, r about 18.5 au if real, nothing known. **No match in S11 (95% of its orbits) nor in S65 1-3 (lead)**: probably chance: `results/followup/s38_1_3_1650_1522.md` |
 | **S1 1-4 slow** | 950.2, 1504.3 | 4.41, -0.12 | 33.6 | 8.9 | **Identified: GCT0130**, reported by G. Cerati without designation. Its published orbit, fixed at this peak, predicts the blind peak in S28 1-4 (949.6, 1470.5; z 6.7, worker M) to 2.1 px. Not our find. `results/followup/s1_1_4_slow_two_peaks.md` |
 | S38 1-4 slow | 1231.4, 1319.6 | 4.77, 0.35 | 25.9 | 8.3 | Clean point source, nothing known. No match in S11 1-4 (96% of its orbits): `results/followup/s38_1_4_1231_1320.md` |
