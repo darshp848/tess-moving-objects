@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 17:46 UTC, 24 Dec 2026.
+Updated 17:48 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -26,7 +26,7 @@ Updated 17:46 UTC, 24 Dec 2026.
 - **S19 1-3 slow (53, 262), z 10.3: no match on S44 2-3** (17:25 UTC, `tools/j/pair_s19_s44.py`, on the peak lists before duplicate removal and local scaling). One peak lies in the box with the right speed: (956.6, 692.3), z 8.3, 69 au by its own path against 65 au in S19. No single orbit fits both: chi-square 19.8 for 3 degrees of freedom, probability 0.0002, below the fixed limit of 0.001, and the joint orbit would need 49 au. By the rule it is not a link. The box held 100% of the orbits, but the field is on the ecliptic and full of asteroids (20 distinct forward and 8 reversed peaks over 7.5 before local scaling), so its loss there may be larger than its depth says. This counts against the peak.
 - S44 2-3, slow range: the final list was not made either. Duplicate removal was still running after 9 minutes, and I stopped it at 17:27 UTC once the box was answered. The raw slow peaks (z >= 6.5, before duplicate removal and local scaling) are in `results/part-a/checks-j/s0044_2_3_raw/`. The field counts as not done.
 - 17:27 UTC: S98 1-4 started, a second-epoch field for session P's boxes of S32 1-3 slow (731, 552) z 13.6, fast (1044, 563) z 9.5 and (836, 557) z 10.3, written at 14:39 UTC and later.
-- S69 1-1 (second epoch; eight slow boxes on `linker`, and the published TNO-11 as a control at x 1797 to 1931, y 1679 to 1694 from worker M): the first run stopped at 17:45 UTC after loading, because `search/known.py` at `0af6b87` knows sectors up to 55 only. Resumed at 17:47 on the same cube with `search/` of the lead's current commit. There only `known.py`, `load.py` (not used again) and two tools outside the search differ; clean, stack, cuts, report and depth are byte-identical.
+- S69 1-1 (second epoch; eight slow boxes on `linker`, and the published TNO-11 as a control at x 1797 to 1931, y 1679 to 1694 from worker M): the first run stopped at 17:45 UTC after loading, because `search/known.py` at `0af6b87` knows sectors up to 55 only. Resumed at 17:47 on the same cube with `search/` of the lead's current commit. There `known.py` covers later sectors, `load.py` is faster (not used again here), and `clean.py` reads its asteroid mask limit from an environment variable that is not set on this machine, so the limit stays V 19. Stack, cuts, report, depth and the rest are byte-identical. (My first version of this line, pushed 17:48, wrongly called `clean.py` identical.)
 - S98 1-4: I stopped it at 17:27; the lead has claimed it since.
 - **Link A (N1) has been seen from the ground by the lead** (its `STATUS.md`, read 17:47 UTC). I did not check that work.
 
