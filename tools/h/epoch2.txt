@@ -1,4 +1,4 @@
 # from NEXT-FIELDS.md of session P, list of 16:09 UTC; only fields that load in about 22 minutes
 35 2 3
 45 2 4
-44 4 2
+# 44 4 2 taken off at 17:50 UTC: fields near the ecliptic take over 45 minutes here, it could not end before 18:45
