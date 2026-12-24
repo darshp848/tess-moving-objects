@@ -12,7 +12,7 @@ def mag(im, ra, de):
     for s in stars(ra, de):
         try: m = float(s[b + 'mag']); n = int(s['ndet' + b])
         except (ValueError, KeyError): continue
-        if not (16.5 < m < 20.5 and n >= 2): continue
+        if not (16.5 < m < 20.5 and n >= 1): continue
         xs, ys = (np.array(J.w.all_world2pix(float(s['ra']), float(s['dec']), 0)) - [J.x0, J.y0]).astype(float)
         if not (12 < xs < J.s.shape[1] - 12 and 12 < ys < J.s.shape[0] - 12): continue
         r = J.fit(xs, ys)
