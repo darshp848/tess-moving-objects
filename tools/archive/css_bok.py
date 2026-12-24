@@ -1,6 +1,6 @@
 """Bok 2.3 m nights with change 4 of the rule: other Bok nights of the same field say where fixed light is. Nothing is subtracted. Also a place for each single image. python css_bok.py NAME"""
 import sys, json, numpy as np, css, eph; from astropy.time import Time; from scipy.optimize import minimize
-R = '../../results/archive/'; CF = dict(s17=('s17_orbit8.json', 21.94, 23.15 * 22.20), peak3=('peak3_orbit.json', 22.4, 42.18 * 41.5)); nm = sys.argv[1]; f, g0, rd = CF[nm]; o = json.load(open(R + f)); F = eph.integrate(np.array(o['state']), o['epoch'], 2452600, 2461420); N = {}; rad = 1.0
+R = '../../results/archive/'; CF = dict(s17=('s17_orbit8.json', 21.94, 23.15 * 22.20), peak3=('peak3_orbit.json', 22.4, 42.18 * 41.5), a11=('a11_orbit.json', 22.20, 35.44 * 34.6), a21=('a21_orbit.json', 21.95, 41.0 * 40.1), a13=('a13_orbit.json', 22.45, 37.57 * 36.65), a5=('a5_orbit.json', 22.13, 45.55 * 44.6), a4=('a4_orbit.json', 22.45, 38.80 * 37.85)); nm = sys.argv[1]; f, g0, rd = CF[nm]; o = json.load(open(R + f)); F = eph.integrate(np.array(o['state']), o['epoch'], 2452600, 2461420); N = {}; rad = 1.0
 for v in json.load(open(R + f'{nm}_catch.json'))['images']:
     if v['edge_arcsec'] > 12 and v['source'] == 'catalina_bokneosurvey': N.setdefault((int(v['jd_mid'] - .2), v['product'].split('_')[-3]), []).append(v)
 def at(j): a, d = eph.sky(F, np.atleast_1d(j), 'V00')[:2]; return np.ravel(a), np.ravel(d)

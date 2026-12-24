@@ -375,3 +375,4 @@ RULE 17:57:04 UTC, EXTRA: A14 and A11 in the Mt Lemmon images. This is outside t
   Search radius 1.5" for A21 and A5 (ZTF orbits), 1.0" for A13 and A4. Expected G = r: A21 21.95, A13 22.45, A5 22.13, A4 22.45, scaled with distance.
   Not tried: A8 (TESS and ZTF disagree by 11", so no exact place), A9 and A16 (places too uncertain for a test without a search), A26 (far south: Dec about -28 in 2020).
   The places come as NAME_css_places.csv, each pushed before the pixels of that object.
+  A21 places (18:06:27 UTC, before any pixel at A21): a21_css_places.csv, three Mt Lemmon nights (2022-12-19, 2023-01-14, 2024-03-22), no Bok night. Three nights can hardly reach a sum of 5: about 7 is expected if each is an ordinary night.

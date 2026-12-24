@@ -1,0 +1,4 @@
+night,source,field,images,exposure_s,middle_utc,ra_deg,dec_deg,error_axis1_arcsec,error_axis2_arcsec,motion_E_arcsec_h,motion_N_arcsec_h,G_expected,search_radius_arcsec
+2022-12-19,catalina_lemmon,n03046,4,30,2022-12-19 11:58:26,101.48471,2.46875,nan,nan,-3.11,0.18,22.00,1.5
+2023-01-14,catalina_lemmon,n03046,4,30,2023-01-14 07:59:53,100.94272,2.55089,nan,nan,-3.12,0.76,22.00,1.5
+2024-03-22,catalina_lemmon,n03046,4,30,2024-03-22 04:35:24,101.37462,3.60521,nan,nan,-0.13,1.42,22.05,1.5
