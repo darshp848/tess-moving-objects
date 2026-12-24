@@ -69,5 +69,5 @@ def rescore(d, F, paths, nctl=40, seed=4, procs=4):
     for i in range(n):
         w = ctl(O[:, 1], i) > .3 * O[i, 1]; cb, cg = ctl(b, i)[w], ctl(g, i)[w]
         if len(cb) < 12: out.append(None); continue
-        out.append(dict(base=round(float((b[i] - np.median(cb)) / mad(cb)), 2), fixed=round(float((g[i] - np.median(cg)) / mad(cg)), 2), raw_base=round(float(b[i]), 2), raw_fixed=round(float(g[i]), 2), unit_base=round(float(mad(cb)), 3), unit_fixed=round(float(mad(cg)), 3), best_control_fixed=round(float(((cg - np.median(cg)) / mad(cg)).max()), 2)))
+        out.append(dict(base=round(float((b[i] - np.median(cb)) / mad(cb)), 2), fixed=round(float((g[i] - np.median(cg)) / mad(cg)), 2), raw_base=round(float(b[i]), 2), raw_fixed=round(float(g[i]), 2), controls=len(cb), unit_base=round(float(mad(cb)), 3), unit_fixed=round(float(mad(cg)), 3), best_control_fixed=round(float(((cg - np.median(cg)) / mad(cg)).max()), 2)))
     return out

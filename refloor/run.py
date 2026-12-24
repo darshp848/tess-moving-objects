@@ -54,11 +54,11 @@ def plant(d, spec, rows, seed=11):
         rh = np.linalg.norm(T.R0 + dl * T.n); vm = np.sqrt(2 * geom.GM / rh); v = lambda a, c: geom.linear(ts, T.path(dl, a, c, ts, R=Rs), tref); v0 = v(0., 0.); A = np.c_[v(e, 0.) - v0, v(0., e) - v0] / e
         goal = np.array(s['v']) + r.uniform(-.6, .6, 2); va, vb = np.linalg.solve(A, goal - v0)
         if va * va + vb * vb > .95 * vm**2 or not geom.REPORT[MODE][0] - .1 < np.hypot(*goal) < 6.3: continue
-        P = T.path(dl, va, vb, ts, vr=r.normal(0, .15 * vm), R=Rs) + [x, y]; sp = geom.linear(ts, P, tref); V = s['V']; fl = 10 ** (-.4 * (V - inject.VT - inject.ZP)); K0 = prf.model(meta['sector'], meta['cam'], meta['ccd'], x, y); X = P.reshape(len(t), 3, 2); c = np.rint(X[:, 1]).astype(int); K = np.zeros((len(t), 11, 11)); on = 0
+        vrad = r.normal(0, .15 * vm); P = T.path(dl, va, vb, ts, vr=vrad, R=Rs) + [x, y]; sp = geom.linear(ts, P, tref); V = s['V']; fl = 10 ** (-.4 * (V - inject.VT - inject.ZP)); K0 = prf.model(meta['sector'], meta['cam'], meta['ccd'], x, y); X = P.reshape(len(t), 3, 2); c = np.rint(X[:, 1]).astype(int); K = np.zeros((len(t), 11, 11)); on = 0
         for k in range(3): K += prf.stamp(K0, X[:, k, 0] - c[:, 0], X[:, k, 1] - c[:, 1]) / 3
         for i in range(len(t)):
             if 5 <= c[i, 0] < 2043 and 5 <= c[i, 1] < 2043: add.setdefault(b[i]['bin'], []).append((*c[i], (fl * K[i]).astype('f4'))); on += 1
-        out.append(dict(x=x, y=y, vx=float(sp[0]), vy=float(sp[1]), rate=float(np.hypot(*sp)), delta=float(dl), V=V, frac=on / len(t), who=s['who']))
+        out.append(dict(x=x, y=y, vx=float(sp[0]), vy=float(sp[1]), rate=float(np.hypot(*sp)), delta=float(dl), V=V, frac=on / len(t), who=s['who'], va=float(va), vb=float(vb), vr=float(vrad)))
     for i, L in add.items():
         z = np.array(C[i], 'f4')
         for cx, cy, k in L: z[cy - 5:cy + 6, cx - 5:cx + 6] += k
@@ -102,7 +102,9 @@ def main(n):
             for h in sorted([h for h in L5[nm] if h['good']], key=lambda h: -h['z'])[:50]: X.append(s * F.tile_of(h).path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]); lab.append(dict(dir=nm, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), z0loc=round(h.get('z0loc', h['z']), 2), known=[q['name'] for q in h.get('known', [])]))
         for b in j['boxes']:
             if b['source'] == 'ground orbit': X.append(orbit_path(F, b['who'])); lab.append(dict(dir='place', who=b['who'], x=b['x'][0], y=b['y'][0]))
-        if X: res['rescored'] = [dict(q, **(o or {})) for q, o in zip(lab, fixed.rescore(d, F, np.array(X)))]; [print('  PLACE', q, flush=True) for q in res['rescored'] if q['dir'] == 'place']; print('  rescored', len(X), 'tracks', round(time.time() - a), 's', flush=True)
+        if X:
+            k = [i for i, q in enumerate(lab) if q['dir'] == 'place']; m_ = [i for i in range(len(lab)) if i not in k]; res['rescored'] = [dict(lab[i], **(o or {})) for I_, nc in ((k, 300), (m_, 40)) if I_ for i, o in zip(I_, fixed.rescore(d, F, np.array([X[i] for i in I_]), nctl=nc))]
+        if X: [print('  PLACE', q, flush=True) for q in res['rescored'] if q['dir'] == 'place']; print('  rescored', len(X), 'tracks', round(time.time() - a), 's', flush=True)
         json.dump(res, open(f, 'w'), default=float)
     except Exception as e: import traceback; traceback.print_exc(); print('  rescore failed', repr(e), flush=True)
     sp = [dict(who=b['who'], V=b['V'], v=b['v'], delta=b['delta']) for b in j['boxes'] if b.get('V')]
@@ -111,6 +113,16 @@ def main(n):
         Z = {fl: inject.match(I, {'a': dict(hits=[h for h in lists(FP, Q[1], 1, fl, False) if h['good']])}, MODE, 0.) for fl in (6.0, 5.0)}; w = np.array([o['who'] for o in I]); fr = np.array([o['frac'] for o in I])
         for s in sp:
             k = (w == s['who']) & (fr > .6); res['plants'].append(dict(who=s['who'], V=round(s['V'], 2), n=int(k.sum()), **{f'found_{t}_floor{fl:g}': int((Z[fl][k] >= t).sum()) for fl in (6.0, 5.0) for t in (6.5, 7.5)}, z_quartiles=[round(float(q), 1) for q in np.percentile(Z[5.0][k], [25, 50, 75])])); print('  PLANTS', res['plants'][-1], flush=True)
+        try:
+            from refloor import fixed
+            K = [i for i, o in enumerate(I) if o['frac'] > .6]; m2 = FP.meta; tr = (m2['bins'][0]['btjd'] + m2['bins'][-1]['btjd']) / 2; Y = []
+            for i in K:
+                o = I[i]; T = geom.Tile(FP.w, o['x'], o['y'], FP.t, FP.obs, tr); Y.append(T.path(o['delta'], o['va'], o['vb'], vr=o['vr']) + [o['x'], o['y']])
+            fx = fixed.rescore(d, FP, np.array(Y), nctl=20)
+            for i, o in zip(K, fx): I[i].update(base=o['base'] if o else float('nan'), fixed=o['fixed'] if o else float('nan'))
+            for s in sp:
+                q = np.array([[I[i]['base'], I[i]['fixed']] for i in K if I[i]['who'] == s['who']]); g = 2.5 * np.log10(np.median(q[:, 1]) / np.median(q[:, 0])); r_ = dict(who=s['who'], n=len(q), base_quartiles=np.nanpercentile(q[:, 0], [25, 50, 75]).round(1).tolist(), fixed_quartiles=np.nanpercentile(q[:, 1], [25, 50, 75]).round(1).tolist(), gain_mag=round(float(g), 2)); res.setdefault('plants_forced', []).append(r_); print('  PLANTS FORCED', r_, flush=True)
+        except Exception as e: import traceback; traceback.print_exc()
         res['plant_list'] = [dict((a, round(o[a], 2) if a != 'who' else o[a]) for a in o) | dict(z6=round(float(a6), 2), z5=round(float(a5), 2)) for o, a6, a5 in zip(I, Z[6.0], Z[5.0])]
     res['seconds'] = round(time.time() - t0); json.dump(res, open(f, 'w'), default=float); print('FINISHED', n, res['seconds'], 's', time.strftime('%H:%M:%S', time.gmtime()), flush=True)
     if 'keep' not in sys.argv: shutil.rmtree(d)
