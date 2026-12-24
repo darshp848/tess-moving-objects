@@ -1,7 +1,5 @@
-__pycache__/
-*.fits
-*.npy
-*.npz
-*.pdf
 data/
-work/
+known/
+__pycache__/
+*.so
+*.npy

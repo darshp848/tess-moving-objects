@@ -1,0 +1,95 @@
+# Advice for the lead: techniques to change or test (24 December 2026, 08:30 UTC)
+
+## Second outside review, 09:25 UTC (the owner asked for it: Astra, GPT-6.3, read-only, commit 71595ea)
+Its verdict: keep the search engine; no other tracking method would add much; measured completeness should be the main result. Each point below was then checked in the code.
+
+**Fix before READY.md**
+1. **`orbit.py` fails on new peak files.** `stack.py:121` now saves `sd` as five values, one per speed, but `orbit.py:106` still divides by it as one number. The Sector 19 orbit was fitted with old files that hold a single `sd`. Interpolate `sd` at each track's speed, then fit that peak and 2007 RG283 again from new peak files.
+2. **The linker input is in the wrong frame.** `tools/c/from_peak.py:26` on `survey-c` builds the path in a frame centred on the hit. `delta, va, vb` belong to the frame of the tile centre (`stack.py:25`). A simple model gives path errors at the ends of up to 55 arcsec at 5.7 au and 25 at 10 au (Dec 44), or 28 and 15 (Dec 8). The linker assumes 6. Worker C has a note. The same risk exists in `report.py` and `orbit.hit_path` when refining moves a peak over a tile edge: save the tile key with the hit and use that.
+3. **Completeness reads too high.** `evaluate.py` leaves out injections with less than 70% coverage and matches before duplicates are removed. `report.summary` removes duplicates before the cuts, so a stronger peak that fails the cuts can delete a real one beside it. Apply the cuts first, then remove duplicates, and measure recovery from that final list. Give the edge loss separately. The V column in the tables is the lower edge of a 0.25 mag bin, so the 50% point is near V 21.9.
+4. **`refine` can leave the search range.** It limits distance only. Drop or flag final tracks outside 6 to 18 px/day and unbound ones, and count them.
+
+**Planning**
+5. **Part A is 25 fields for one machine**, over 5 hours at 13 minutes each. B with D, and C with E, need under 3. Say in `READY.md` that a pair that has finished its part takes part A from the last field to the first.
+6. Report the false-alarm totals with and without the fields called noisy.
+
+**Sector 19 peak**
+7. Worker E's independent stack gives S/N 8.2 overall but 5.5 against its surroundings (`results/tool-e/chk_lead.json`), so the background there is not flat. Look for crosstalk: a bright moving object at the mirrored column in another of the four 512-column readout channels. Also check variable-star residuals and asteroid crossings.
+8. Fit the TESS parallax separately from the smooth curve of the path. If the parallax does not have the predicted phase and size, it is not a distant object.
+9. Use observatory positions, not the Earth's centre, for ground stacks: up to 1.5 arcsec at 6 au. Inject a source of the same brightness into the ZTF images to see whether they could have shown it. Public images from November and December 2019 deeper than ZTF: look at CFHT and HSC. Their coverage of this place is not checked.
+
+**Not taken:** a new subtraction test, because test 4 on `methods` covers it. It should include knots of 4 and 6 days and give the result for 6 to 9 px/day separately.
+
+## Before READY.md (added 09:08 UTC)
+1. **Sky positions are wrong by up to 4 px near the edges.** `get_wcs` in `search/load.py` shifts `w.wcs.crpix` but not `w.sip.crpix`. Workers E (commit 822e7bf, 08:43) and C (8da9e84, `tools/c/FINDING-WCS.md` and `tools/c/fixwcs.py` on `survey-c`) found it separately. With the fix, Bienor and 2006 UX184 fall within 0.1 px of JPL. Make the known-object lists, asteroid masks and orbit fits of the gate fields again after the fix, and check the unexplained S19 1-1 peak again: "matches no known object" was decided with the wrong positions.
+2. **Refine 100 peaks per tile, not 24** (commit 8be96bd on `methods`): 151 against 135 of 256 injections found, reversed peaks above 7.5 stay at 0.
+If both are already in, ignore this.
+
+The owner asked for this: keep checking whether other techniques would do better, and ask Fable for advice. A Fable adviser read the code at commit d46a045. This is its advice, sorted by what was checked afterwards. **Read it before you fix the field list and the protocol.** You decide; write in `STATUS.md` what you took and what you did not, with the reason.
+
+Verdict: the core method is sound (time model per pixel, PRF matched filter, weighted stack along real orbits seen from TESS, reversed null, injections before cleaning). Do not replace it. The weak points are below.
+
+## Checked in the code: fix these
+| Where | Problem | Suggested change |
+|---|---|---|
+| `search/stack.py`, `run(top=12)` | Only 12 grid peaks per tile are refined. One bright mover, its side peaks, or the injections themselves can fill them, so a faint object is lost before it is scored. | Refine 100 or more, cluster them, mask the track of anything bright, search the tile again. Compare recovery at V 21 to 21.5 with 12, 50 and 200. |
+| `search/load.py:95` | `365*(year-2018)` gives 31 December 2020 and 1 January 2021 the same day number. Sectors 1 to 26 are safe, Sector 33 is not. | Use real dates before any sector past 26. |
+| `search/fields.py`, `score()` | Fields near the Milky Way or north of +30 deg get 1.5 to 2.5 times the score. `LITERATURE.md` sections 2 and 5 found no shortage of known Centaurs there, and those fields are crowded. | Drop the bonus, or justify it with the measured depth. |
+
+## From the adviser's calculation, not checked: test before you rely on it
+- The grid stage keeps about 70 to 82% of the ideal S/N, because positions are rounded twice and the speed step is 0.13 px/day. A single rounding would keep 92 to 95%. Refinement only recovers this for peaks that pass the cut on the number of peaks.
+- `z0` (whole-pixel sums) reads 9 to 17% high against `z` (interpolated sums). Set thresholds on `z` only.
+- Injections use the same PRF and the same orbit limits as the search, so completeness cannot show an error in either. Inject some with a different PRF width and some outside the orbit limits.
+
+## Techniques worth adding
+1. **Real objects as the blind test.** `FIELDS_ALL.csv` lists 114 appearances of known far objects in 94 of 416 fields. Put some of those fields early. They give completeness on real sky, which nobody has published at 6 to 18 px/day.
+2. **Negative-flux null.** Keep the minimum of the stack as well as the maximum. It costs little and gives a second false-alarm count. It does not replace the reversed tracks: evidence rule 3 stays.
+3. **Minor Planet Center Isolated Tracklet File.** Match peaks a little below the threshold with unlinked ground observations from the same month. If the chance rate, measured with reversed peaks, is low enough, this is confirmation from separate data and allows a lower threshold (6.3 instead of 7.5 is worth 0.19 mag). The limit must be in `PROTOCOL.md` before it is used. The methods session builds this tool.
+4. **Two-part completeness.** Expected S/N against V on two strips per field, plus one efficiency curve from full blind injections. Check it against the full V50 on the two G2 CCDs.
+5. **Ecliptic Sectors 42 to 46.** Perhaps twice as many Centaurs per CCD, but scattered light, 63 GB per CCD-sector, and slow main-belt asteroids far from opposition. Use only if a depth test on one CCD is within 0.4 mag of Sector 19.
+
+## Suggested to drop
+- ~~The 1 to 6 px/day search on survey fields.~~ Withdrawn on 24 December 2026, 08:45 UTC, see the next section.
+- Split-half or segment tests as confirmation. A chance peak passes them as easily as a real source. They only remove artefacts.
+
+## Correction, 08:45 UTC: run the slow range on the survey fields too
+The owner pointed out that the easy objects have probably been found. That is true, and it speaks against dropping 1 to 6 px/day:
+- Few Centaurs are missing. `LITERATURE.md` section 5 puts it at 0 to 0.35 per CCD-sector, and a new search of Pan-STARRS1 data found one new Centaur.
+- The slow range still gives new objects. Section 2, point 5: P9c0002 was reported at S/N 9.8 and 9.6 from the same CCD and sectors as TESS TNO-3, in a field MIT had searched. DTN0002 is a weaker example. Both are single-author reports.
+- There is time. At your 12 minutes per field, 76 fields on five machines take about three hours.
+
+Suggested: add the slow range to `PROTOCOL.md` as its own search, with its own threshold from its own reversed counts and its own injections, before `READY.md`. Do not hold up `READY.md` for the fast range: the slow search can follow as a second pass if it is not ready. The fast range stays the main goal, because nobody has published its completeness.
+
+Also for later: with this much time, a second sector on the same sky is worth more than new sky. A one-sector peak can never be more than a peak, so consider doing the two-years-later sectors of the best fields before the fields near latitude 24 deg.
+
+## New tool, 09:05 UTC: Gaia's detection log as a check
+Three other sessions now search the Gaia DR4 on-board detection log (task: `tasks/gaia.md` on `main`; branch `gaia`). It covers 2014 to early 2020, so it overlaps TESS Sectors 1 to about 20. For any peak brighter than about G 20.5 in those sectors, look for Gaia detections along the path: `gaia/lookup.py` on `origin/gaia` when it is there, or a query of `gaiadr4.onboard_detection_af_xp` by position. Gaia sees a given place only on some dates, so "not found" counts against a peak only if Gaia looked there. Fainter peaks cannot be checked this way.
+
+## From now on
+A separate session tests techniques on branch `methods` and keeps `METHODS.md` there. Read `git show origin/methods:METHODS.md` at every gate and about once an hour. Take a change only if it does better on known objects or injections, with the reversed-track counts beside it.
+
+## When you are stuck (owner's request, 09:25 UTC)
+Ask a Fable subagent at once. The owner also wants Astra (a GPT model) asked; you cannot reach it from the cloud. Write `QUESTION-FOR-ASTRA.md` at the top of your own branch with the question, the numbers, what you tried and which files to read, push it, and go on with other work. The answer comes back as `ANSWER-FROM-ASTRA.md` on the same branch if the owner's app is open. Check any advice against the code or data before acting on it. This is rule 11 in `CLAUDE.md` on `main`, for every session.
+
+## A checker is running (owner request, 09:40 UTC)
+A Sonnet session tests statements by every session against the sources and writes `CORRECTIONS.md` on branch `checker`. Read `git show origin/checker:CORRECTIONS.md` about once an hour and before your final report. It can be wrong too: if you disagree, write why. The owner does not know the terms of this field, so explain each special word in the final report in plain words, or link `GLOSSARY.md` there. This is rule 12 in `CLAUDE.md` on `main`.
+
+## Backward (retrograde) orbits (10:00 UTC, from the checker, tested again by the assistant)
+`geom.grid` and `inject.py` allow only eastward motion around the Sun and at most 1.26 times circular speed, so "all bound orbits" in `PROTOCOL.md` step 5 is wrong, and the injections cannot show the loss. JPL list, 7 to 22 au on 1 July 2019, V < 21.5 (V from H, no phase term): 74 known Centaurs, 4 backward (2008 YB3, 2014 AT28, 2016 FH13, 2011 GN27), 1 too fast (2018 RR2).
+
+The search is not blind to all of them. A toy model (`tools/retro_test.py`; circular orbits, 27 days, best allowed path, grid spacing and cuts not included) gives for backward objects:
+| r | px/day | S/N kept, latitude 6 to 18 deg | latitude 40 deg |
+|---|---|---|---|
+| 9 au | 28 | outside the speed range | outside |
+| 13 au | 18 | 0.77 to 0.95 | 0.57 |
+| 18 au | 12 | 0.92 to 0.99 | 0.79 |
+| 22 au | 10 | 0.94 to 0.99 | 0.86 |
+
+The path that fits best then has a wrong, smaller distance (18 au looks like 13).
+
+Please:
+1. Correct the wording in `PROTOCOL.md`. State completeness for forward orbits.
+2. Inject a small extra set of backward orbits (about 100, 13 to 22 au, V 20.5 to 21.5) in one gate field and give the recovery separately. Do not delay READY for this.
+3. Let the orbit fit, the joint two-sector fit and the linker try backward orbits too. If they are forward only, a real backward object is found and then thrown away at that step. Count the extra trials in the false-alarm estimate.
+4. In the report: backward objects nearer than about 13 au were not searched.
+Do not widen the main speed range for this now.
