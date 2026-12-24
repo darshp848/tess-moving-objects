@@ -10,6 +10,13 @@ from astropy.time import Time
 from search import followup as fu, orbit, known
 T = json.load(open(sys.argv[1])); f = link.fit(T); D = link.Data(sorted(T, key=lambda q: q['line']['start'])); p, c, cov = link.lm(D, np.array(f['par'])); rng = np.random.default_rng(0)
 P = p + 1.5 * rng.multivariate_normal(np.zeros(6), cov, 700, method='eigh'); el = [link.elements(D, q) for q in P]; P = P[[e['e'] < 1 and 0 < e['r'] < 200 for e in el]][:400]; print('link', link.verdict(f), {k: round(v, 3) for k, v in f.items() if isinstance(v, float)}, len(P), 'orbits', flush=True)
+import time; _at = fu.legacy_at
+def slow_at(ra, de, layer='ls-dr10'):       # the viewer drops requests when busy: ask again, with pauses
+    for k in range(6):
+        try: return _at(ra, de, layer)
+        except Exception as e: time.sleep(3 + 6 * k); err = e
+    raise err
+fu.legacy_at = slow_at
 class Cloud:
     T0 = D.t0
     def at(s, mjd, site=None):
