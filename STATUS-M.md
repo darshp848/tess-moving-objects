@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 15:14 UTC, 24 December 2026. Last field: s0009_1_2, done.
+Updated 15:15 UTC, 24 December 2026. Running: S13 1-2.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -23,6 +23,8 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 ## Peaks worth a look
 | Field | x, y | z | What |
 |---|---|---|---|
+| S9 1-2 fast | 544.8, 1746.2 | 7.9 | Unmatched, point-like (0.94), all segments positive, 18.5 px/day, V about 22.8. z below 8.5 at this speed, and (880) Herba (V 17) crosses the path for half a day: weak. RA 168.1690 Dec -16.7418 at BTJD 1556.042, -332.2 and +146.2 arcsec/day. One sector: a peak |
+| S9 1-2 fast | 1601.7, 1569.4 | 7.7 | Smeared along the columns' direction of motion, dark on both sides, odd bins 6.6 and even bins 2.8: star residue, drop |
 | **S18 1-2 fast** | 170.5, 2029.1 | 9.6 | **Unmatched**, point-like (0.82), seen in both orbits, odd and even bins alike. 7.8 px/day, 17.9 au in the single-sector fit, V about 22.5. RA 42.4587 Dec 35.5897 at BTJD 1802.854, -149.3 and -54.5 arcsec/day. A faint star lies on the path near x 190 and leaves a dark spot in part 2. No comet within 2 deg, no body beyond 3.5 au within 12 arcmin, crossing asteroids 0.1 of z. In reach of ZTF and Pan-STARRS1. One sector: a peak, for P and G |
 | S18 1-2 fast | 477.9, 1287.9 | 8.7 | Unmatched, point-like (0.95), 18.5 px/day, V about 22.4. An asteroid trail in part 5 gives about 1 of z; the rest grows steadily. RA 38.4901 Dec 39.0643 at BTJD 1802.854, -376.3 and -52.6 arcsec/day. One sector: a peak, weaker than its z says |
 | **S1 1-1 fast** | 1338.5, 470.8 | 9.0 | **Unmatched, clean**: point-like (0.84), steady growth over the whole sector, no catalogued asteroid on the path. 7.3 px/day, 18.7 au in the single-sector fit, V about 22.8. RA 323.2101 Dec -43.5391 at BTJD 1339.250, -159.3 and -43.6 arcsec/day. No known body beyond 3.5 au within 12 arcmin, no comet within 2 deg. One sector: a peak, for P and G |
@@ -49,6 +51,8 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 - S28 1-4: the first try stopped on a dropped connection to JPL Horizons; the second resumed from the saved steps.
 - **S34 1-3 against three boxes of the linking desk** (S8 1-4 fast (1532, 1060), S7 1-3 fast (377, 1842), S7 1-4 fast (1712, 1679)): no peak of 7.5 in any of them. Peaks of 6.5 to 7.1: 5, 9 and 3, in large boxes, as chance gives.
 - `tools/m/shortarc.py` moves one-opposition objects along their own orbits and lists those that pass a peak. On my fields it named the two objects above and nothing for the other unmatched peaks. On session K's table of 13:17 UTC (406 peaks) and worker N's list it gave no match for a peak that K had left without one. Session K's own matcher does the same kind of shift.
+- **S9 1-2 against the linking desk's boxes:** the box of S36 1-2 slow (274, 1802), which is 2026 GR20, holds nothing at z 6.5 or more (V 22.3 there, near the 50% limit). The box of S37 1-3 fast (1895, 387) holds nothing either, with only 7% of the orbits on this CCD.
+- Two "missed known objects" of the status table have no usable orbit: 2011 GN27 (arc 2 days, S9 1-2) and 2010 LN68 (arc 1 day, S28 1-4). Their places in the TESS images are not known, so they say nothing about the search. `tools/m/arcs.json` lists the arcs.
 
 ## Fields
 Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects: median at 6 to 10, 10 to 14, 14 to 18 px/day (fast range) or at 1 to 2.7, 2.7 to 4.3, 4.3 to 6 (slow range).
