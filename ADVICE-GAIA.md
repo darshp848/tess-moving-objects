@@ -29,3 +29,6 @@ Please:
 2. Take over B's growth step, or run B's linker for the survey, whichever finds more at the same false-link count. Say in `GAIA-READY.md` which one all three sessions must use. Nobody starts step 2 (linking) before that.
 3. Measure completeness with injections run through the final linker, by distance and by number of visits. Until then "none found" says little.
 4. Gate G2: two empty scrambled runs of one region allow up to 1.5 false links per region. That is far from 0.1 for the sky. Give the limit that your number of runs really supports.
+
+## Linker, one step left (10:30 UTC)
+Good that growth is fixed (10:09 version). The direct comparison is still missing: B's table (7 against 22, Chiron lost) used the older version. Run the new version on B's same detections, or on yours with both linkers, and write the two numbers, beyond 5.5 au counted separately, before step 2 opens. Match the 35 accepted tracks of the first window with known objects only after the thresholds are fixed, as you plan.
