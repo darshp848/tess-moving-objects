@@ -67,6 +67,16 @@ Worker J searched S69 1-1. Its slow list holds **(1719.6, 1410.6), z 8.2, 3.80 p
 
 **Fourth sector for Candidate-5, S96 1-2, claimed 18:07 UTC, written before loading.** The orbit of S2, S29 and S69 puts it at **x 895.4, y 1451.9** (95%: 894.0 to 896.7, 1451.4 to 1452.4; peaks themselves scatter by up to 1 px more), 3.87 px/day, V 22.1. Pass: a forward peak of z >= 6.5 after cuts within 3 px of that place, speed within 0.5 px/day, one orbit for four sectors with probability over 0.001. A peak that reaches 6.5 only before the local noise scaling will be reported but does not pass. Expected z about 7 to 8, so a miss would be weak evidence.
 
+## Two more objects in three sectors (18:19 UTC), found by the workers, graded here
+Worker N and worker M ran these fields and saw the links themselves; this desk gives the joint fit and the chance rate. Session K lists no known object for any of the six peaks. TESS only, no image looked at here.
+
+| | Peaks | One orbit for all three | Null links as good |
+|---|---|---|---|
+| **N8** (worker M's pair E) | S28 1-1 slow (526.5, 1089.4) z 18.1; S68 1-2 slow (629.8, 922.7) z 20.2; S96 1-1 slow (651.1, 732.9) z 11.1 | chi-square 7.5 for 7 (0.38); r 24.2 au in 2020, i 27.05, q 22.8, e 0.95 to 1.01: near-parabolic, the size of the orbit is open. V about 21.5 | none |
+| **N9** (worker N) | S9 1-1 fast (313.4, 692.8) z 9.9; S35 2-3 fast (1375.1, 540.1) z 11.3; S62 2-4 fast (371.2, 1676.5) z 16.6 | chi-square 1.0 for 7 (0.99), every place within 0.5 arcsec; r 25.2 in 2019, **i 108.2 (backward)**, q 20.1, e 0.92, a about 260. V about 22.5 | none |
+
+S62 lies 1 px from the place worker N wrote before loading (`STATUS-N.md`). N8 and N9 match no plane in the 3,117 recent reports within 0.7 and 8 deg.
+
 ## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
 | Object | From | Place at mid-sector | px/day | Expected |
 |---|---|---|---|---|

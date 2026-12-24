@@ -32,5 +32,11 @@
  "s1-1-2-fast-90-635~s29-1-1-fast-875--1": "N6 in `STATUS-P.md`; worker B has it. Both at a CCD edge.",
  "s11-1-1-slow-1894-1620~s38-1-1-slow-1888-1399": "N7 in `STATUS-P.md`: not found in S65 1-1, but the expected z there was only about 6.7. No support, not excluded.",
  "s2-1-1-slow-430-932~s69-1-1-slow-1720-1411": "**MIT Candidate-5** (Han et al. 2026): third sector S69 1-1 found in the box written before, see `STATUS-P.md`.",
- "s29-1-1-slow-539-989~s69-1-1-slow-1720-1411": "**MIT Candidate-5** (Han et al. 2026): third sector S69 1-1 found in the box written before, see `STATUS-P.md`."
+ "s29-1-1-slow-539-989~s69-1-1-slow-1720-1411": "**MIT Candidate-5** (Han et al. 2026): third sector S69 1-1 found in the box written before, see `STATUS-P.md`.",
+ "s28-1-1-slow-526-1089~s68-1-2-slow-630-923": "**N8 in `STATUS-P.md`: three sectors** (worker M's pair E).",
+ "s28-1-1-slow-526-1089~s96-1-1-slow-651-733": "**N8 in `STATUS-P.md`: three sectors** (worker M's pair E).",
+ "s68-1-2-slow-630-923~s96-1-1-slow-651-733": "**N8 in `STATUS-P.md`: three sectors** (worker M's pair E).",
+ "s9-1-1-fast-313-693~s35-2-3-fast-1375-540": "**N9 in `STATUS-P.md`: three sectors, backward orbit** (worker N).",
+ "s9-1-1-fast-313-693~s62-2-4-fast-371-1676": "**N9 in `STATUS-P.md`: three sectors, backward orbit** (worker N).",
+ "s35-2-3-fast-1375-540~s62-2-4-fast-371-1676": "**N9 in `STATUS-P.md`: three sectors, backward orbit** (worker N)."
 }
