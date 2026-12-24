@@ -18,7 +18,7 @@ Depth is the S/N along the true track of sources planted at V = 20.5, in five sp
 
 {{FIELDS}}
 
-Pipeline commit `35ee0c5` for S23 1-3 to S9 1-3, `0af6b87` for all others. S37 1-1 is from part C (last free field), S29 1-1 was moved forward to test a prediction, S47 1-2 and S43 2-4 are second-epoch runs outside `FIELDS.csv`. The check field S19 1-2 gave the lead's numbers exactly.
+Pipeline commit `35ee0c5` for S23 1-3 to S9 1-3, `0af6b87` for all others. S37 1-1 is from part C (last free field), S29 1-1 was moved forward to test a prediction, S43 2-4 and S42 3-3 are second-epoch runs outside `FIELDS.csv`. The check field S19 1-2 gave the lead's numbers exactly.
 
 ## Completeness
 Not measured here with blind injections. The lead's figures (`PROTOCOL.md`, `STATUS.md`) apply: half of the planted objects found at V 22.0 to 22.15 (fast) and 21.6 to 21.8 (slow). An outside measure from these fields is how many known objects beyond 4.5 au, on the chip for most of the sector, were found at z 7.5 or more:
@@ -32,7 +32,7 @@ Catalog magnitudes can be wrong by 0.3 mag or more. Asteroids at 1.2 to 1.6 au t
 |---|---|---|
 | S17 1-3 slow (956, 1607), z 8.6 | Passed a ZTF rule written beforehand (S/N 7.3). New ZTF images only: S/N 8.9, 7.7, 7.8 against at most 4.2, 3.3, 3.7 at 300 shifted places. 23.5 au, i 38.8, e 0.37, q 21.1. Sector 43 match | `s0017_1_3_955_1606.md` |
 | S17 1-4 fast (1315, 548), z 8.7 | ZTF S/N 17.6, new images 9.3 and 6.5 against at most 6.0 and 3.4. Orbit holds for 85 days: about 5.1 au, i 7.5, e 0.8 to 0.9. **Not seen 46 to 68 days earlier, fainter than expected.** Exact elements not settled | `s0017_1_4_1315_548.md` |
-| S3 1-2 fast (1001, 1442), z 10.4 | First ZTF test too shallow. New images 10.0 and 7.9 against at most 5.0 and 3.8. 16.7 au, i 44.9, e 0.67. The known-object desk has a weak path match with reported object GCT0085, not settled. {{S43}} | `s0003_1_2_1000_1441.md`, `..._tess2.md` |
+| S3 1-2 fast (1001, 1442), z 10.4 | First ZTF test too shallow. New images 10.0 and 7.9 against at most 5.0 and 3.8. 16.7 au, i 44.9, e 0.67. The known-object desk had a weak path match with GCT0085; the lead lists no match on file for this orbit (A22). {{S43}} | `s0003_1_2_1000_1441.md`, `..._tess2.md` |
 | S2 1-1 slow (430, 932) with S29 1-1 (539, 989) | One orbit at 37.1 au, box written before Sector 29 was loaded, 0.016 chance links expected. Very probably MIT Candidate-5 | `s0002_1_1_candidate5.md` |
 | S2 1-1 slow (583, 792) with S29 1-1 (963, 654) | One orbit at 31.3 au, 0.026 chance links expected. The second peak is only z 6.7. Linked candidate | same |
 | S2 1-3 fast (1545, 1356), z 28.7 | Real motion with TESS parallax; spread out in ZTF. With the lead | `results/part-b/s0002_1_3_peak_x1545.md` |
