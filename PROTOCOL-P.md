@@ -39,3 +39,4 @@ Links with c1 >= 0.05 are only counted, not listed one by one, unless a third se
 - c1, c2 and the version 2 verdict stay in the table.
 - 15:11 UTC, correction of the code: where none of the 150,000 random places linked, c3 was set to a fixed tiny number. It is now the value of one hit, for real and null links alike.
 - 15:21 UTC: the column with the version 2 verdict is dropped after the round of 15:12, because its null values took half of the computing time. c1 and c2 stay. The lists of 14:37 and 15:12 with both verdicts are in the git history.
+- 15:52 UTC: the shifted null lists (a2) and (b) now use a fixed random 40% of their links (as if 4 shifts instead of 10), because c3 for all of them would take half an hour a round. Real links and plain reversed links are complete.
