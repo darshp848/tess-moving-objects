@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 12:20 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 12:27 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -24,9 +24,9 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0007_1_4 | 21/15, 4/2, **4/0** | 2013 WV107 V 20.3 z 35.2; 2014 WW508 V 22.3 z 7.1 | 33 | 8/3, 4/1, **4/1** | 2021 CK46 V 22.1 z 7.8 | 25 |
 | 0011_1_3 | 37/27, 7/5, **4/1** | 2010 EU65 V 21.4 z 13.1; 2014 CN23 V 21.7 z 9.6 | 28 | 3/5, 3/0, **2/0** | Goibniu V 19.9 z 43.9; 2004 EW95 V 20.9 z 22.1; 2025 MY349 V 21.8 not found; 2014 GF54 V 22.1 z 7.4 | 21 |
 | 0020_1_4 | 43/21, 10/2, **6/0** | 2005 UN524 V 21.5 z 19.5; 2010 XS58 V 21.8 z 9.0 | 31 | 7/3, 5/1, **4/0** | 2011 VJ24 V 20.9 z 24.3; 2014 WD510 V 21.8 z 12.1; 2014 WQ509 V 22.1 z 7.9; 1998 XY95 V 22.1 z 10.0 | 25 |
-| 0011_1_4 | not done | not done |
+| 0011_1_4 | 37/14, 6/0, **3/0** | 2019 DN V 20.9 not found; 2013 AZ60 V 21.2 z 19.4; 2012 GM12 V 22.3 z 9.4 | 30 | not done |
 
-Totals at z >= 7.5, known objects included: fast 20 forward, 2 reversed; slow 14 forward, 1 reversed.
+Totals at z >= 7.5, known objects included: fast 23 forward, 2 reversed; slow 14 forward, 1 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D here runs without the list of recently reported objects (`supp.json`), so that check is still open. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -51,3 +51,4 @@ One sector each: these are peaks, nothing more. Tool D here runs without the lis
 | 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | CROSS (363) Padua | not run |
 | 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | MATCH C/2005 L3 (McNaught) | not run |
 | 0020_1_4 | fast | 487.0 | 1692.4 | 1855.67 | -7.15 | 1.29 | 16.8 | 7.6 | nothing | not run |
+| 0011_1_4 | fast | 973.4 | 1831.6 | 1610.34 | 13.17 | 1.42 | 15.7 | 27.0 | not run | not run |
