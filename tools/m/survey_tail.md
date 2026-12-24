@@ -17,10 +17,17 @@
 - Three questions to JPL's identification service got no answer in time: S1 1-2 (81, 1340) and (683, 605), S28 1-2 (2039, 1543). For S28 1-2 (127, 1046) only the comet half answered.
 - At 14 px/day and more, crossing main-belt asteroids can lift forward peaks and not reversed ones (`ALERT-FABLE.md`). Reversed counts are then too kind. Peaks there with z below 8.5 are not called strong.
 
+- The slow search of the frozen pipeline is known to lose weak sources: it follows up only grid peaks above 6.0. In a test on `methods`, 33 of 46 planted objects of true S/N 6.5 to 7.5 were found, and 42 with a lower floor. My fields have the old floor.
+- The 50% limits assume one color (V - T = 0.65) for every object. That number was measured on one object. For A24, V from TESS was about 0.4 mag too bright against DECam.
+- Six or more ground images were looked at twice with different regions for pair E, so those looks are not blind.
+- At 17:23 UTC the machine ran out of memory and one process was killed. It was not the search. Which helper it belonged to was not found out; no result file is incomplete.
+
 ## What was not checked
 - Completeness was not measured in these fields. The limits are scaled from one full blind test in Sector 22 camera 1 CCD 4.
 - The full known-object check, with objects announced since November 2026, is left to session K (`KNOWN.csv` on `known-desk`). I used the pipeline's list and the nearest comets and distant bodies.
-- Ground images were looked at only for the three sources named under "Ground images". No peak was stacked with separate code, except S27 1-4 fast (80, 1174).
+- Ground images were looked at only for A24, A20 and A18. Many listed exposures were not opened. The places of A20 were measured twice; for A24 see above; A18 once.
+- No test for a copy made inside the camera was made for A18 or A20. For A20 DECam shows a real source on the orbit.
+- The errors of the TESS sky map are not in the joint orbits. For A18 they matter most. No TESS peak was stacked with separate code, except S27 1-4 fast (80, 1174).
 - Known objects on the CCD for less than 18 days are not in the "Known" column. Missed known objects were named in `STATUS-M.md`, but the reason for each miss was not studied.
 - Linking to other sectors is session P's work. I tested the strongest unmatched peaks only, not all of them.
 - Peaks between z 6.5 and 7.5 were not looked at one by one.

@@ -1,0 +1,6 @@
+{
+ "E_STATE": "DECam does not show a star-like source at its place, see below",
+ "E_SHORT": "does not show",
+ "BLIND_A": "A blind second measurement was still running when this was written.",
+ "GROUND_E": "**The ground images count against it as a star-like object.** No star-like source on six nights of 2017 to 2021. The best image is of 19 November 2021 (z limit 22.7): 87 to 95% of planted stars of z 20.7 to 21.7 were found there, and nothing at the place. Tests for a spread-out source and for larger errors of the TESS sky map were still running when this was written. One DECam night was looked at with the regions of two sectors first; those images are not blind."
+}
