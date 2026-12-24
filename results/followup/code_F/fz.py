@@ -62,9 +62,9 @@ def test(ims, P, q, flux, rng, n=300):
     if not ims: return dict(images=0, verdict='no images')
     R1 = max(i.R1 for i in ims); R2 = max(i.R2 for i in ims); z, a, b = zsum(ims, P, q); j = int(z.argmax()); ph = rng.uniform(0, 2 * np.pi, n); rr = rng.uniform(R1, R2, n)
     null = np.array([zsum(ims, P, q, u * math.cos(v), u * math.sin(v))[0].max() for u, v in zip(rr, ph)]); p = (1 + int((null >= z.max()).sum())) / (n + 1); exp = float(flux * math.sqrt(max(np.median(b), 0)))
-    ok = bool(z.max() >= 5 and p < .01); fair = exp >= 6
+    ok = bool(z.max() >= 5 and p < .01); fair = exp >= 6; lim5 = float(Z.ZP0 - 2.5 * math.log10(5 / math.sqrt(max(np.median(b), 1e-9))))
     return dict(images=int(sum(len(i.t) for i in ims)), sn_best=float(z.max()), sn_median=float(np.median(z)), null_max=float(null.max()), null_median=float(np.median(null)), p=p, expected_sn=exp, R=[R1, R2],
-                halfwidth=float(max(i.spread for i in ims)), verdict='PASS' if ok else ('fair miss' if fair else 'too shallow'), rmag_new=float(Z.ZP0 - 2.5 * math.log10(max(a[j] / max(b[j], 1e-9), 1e-9))))
+                halfwidth=float(max(i.spread for i in ims)), lim5=lim5, verdict='PASS' if ok else ('fair miss' if fair else 'too shallow'), rmag_new=float(Z.ZP0 - 2.5 * math.log10(max(a[j] / max(b[j], 1e-9), 1e-9))))
 
 
 def main():
@@ -104,13 +104,17 @@ def main():
         P.set_ref(mid[0], FIRST_ZTF - 40, maxmjd + 40)
         before, after = rows_for(mid, a, b); log(f'shell {a} to {b} d: listed {len(before)} before, {len(after)} after')
         I = [Images(r_, P, cloud) for r_ in (before, after)]; rec = dict(shell=[a, b], listed=[len(before), len(after)], usable=[len(i.t) for i in I], halfwidth=[i.spread for i in I]); log('  usable', rec['usable'], 'half-width of predicted places', [round(i.spread, 1) for i in I])
-        add = I
+        add = I; SCREEN = os.environ.get('SCREEN') == '1'
+        if SCREEN and ch is not None and a < 130 and sum(len(i.t) for i in I) < 15:
+            rec['note'] = 'fewer than 15 usable images: skipped'; res.append(rec); log('  ' + rec['note']); json.dump(dict(start=o, shells=res), open(f'{out}/fz.json', 'w'), indent=1); continue
         if ch is not None:
             q = ch[rng.choice(len(ch), 3000)]; rec['test_all'] = test(I, P, q, flux, rng); log('  TEST new images only, all:', json.dumps(rec['test_all']))
             if a >= 130 and len(I[0].t) and len(I[1].t):
                 rec['test_before'] = test(I[:1], P, q, flux, rng); rec['test_after'] = test(I[1:], P, q, flux, rng); log('  TEST before:', json.dumps(rec['test_before'])); log('  TEST after:', json.dumps(rec['test_after']))
                 add = [i for i, k in zip(I, ('test_before', 'test_after')) if rec[k]['verdict'] == 'PASS']
             elif rec['test_all']['verdict'] != 'PASS' and a >= 130: add = []
+            if SCREEN and a < 130 and rec['test_all']['verdict'] != 'PASS':
+                rec['note'] = 'screen: shell failed, run stopped'; res.append(rec); log('  ' + rec['note']); json.dump(dict(start=o, shells=res), open(f'{out}/fz.json', 'w'), indent=1); break
         im += [i for i in add if len(i.t)]
         if not add and a >= 130:
             log('  shell not added (test not passed)'); res.append(rec); json.dump(dict(start=o, shells=res), open(f'{out}/fz.json', 'w'), indent=1)
@@ -123,6 +127,7 @@ def main():
         P.set_ref(ch[i], FIRST_ZTF - 40, maxmjd + 40); ch, zc = arc.sample(P, im, ch[rng.choice(len(ch), 6000)], steps=600); i = int(zc.argmax())     # again with the planets taken along the fitted orbit
         if a >= 130: ch, zc = refine(ch, zc); i = int(zc.argmax())
         _, a_, b_ = zsum(im, P, ch[[i]]); flux = float(a_[0] / b_[0]); e = arc.elements(P, ch)
+        rec['lim5_fit'] = float(Z.ZP0 - 2.5 * math.log10(5 / math.sqrt(max(float(b_[0]), 1e-9))))
         rec.update(z_all=float(zc.max()), z_median=float(np.median(zc)), rmag=float(Z.ZP0 - 2.5 * math.log10(max(flux, 1e-9))), elements=e, best=ch[i].tolist(), images_in_fit=int(sum(len(q_.t) for q_ in im))); res.append(rec)
         log(f'  FIT all {rec["images_in_fit"]} images: S/N {zc.max():.1f}, r {rec["rmag"]:.2f}, orbit', json.dumps(e))
         json.dump(dict(start=o, shells=res), open(f'{out}/fz.json', 'w'), indent=1); pickle.dump(dict(start=o, chain=ch, z=zc, shell=[a, b]), open(f'{out}/chain_{b:.0f}.pkl', 'wb'))
