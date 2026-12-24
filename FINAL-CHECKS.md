@@ -42,3 +42,30 @@ Image pixels, `OBJECTS.csv`, the search code. A later version of the report is c
 
 ## B2. `lead: REPORT.md` at 19:09 UTC
 Items 1 to 5 of part B are done. Left: C15 (A19 nights and a) and C16 (A16, A17) in `CHECKS-LOG.md`. Nothing else in the changed lines was found wrong.
+
+## C. `main: FINDINGS.md` at 82bf73e1 (19:17 UTC), checked at about 19:22 UTC
+
+### Should change, worst first
+| # | Where | Problem | Say instead | Evidence |
+|---|---|---|---|---|
+| 1 | "Real, but others have measured them too" | A12 and A17 are candidates, not confirmed; A12 has one TESS sector and nothing measured by us | "A12 and A17 are candidates, not confirmed." | `OBJECTS.md` rows A12, A17 |
+| 2 | "For A1, A5, A7, A28 and A29 the records cannot prove that order" | Incomplete: also A6's camera rule, part of A27; A16 and A17 rest on the other AI's own statement | Add them | `OBJECTS.md` A6, A27; `cloud-a16-ground.md`, `cloud-a17-ground.md` |
+| 3 | A16, "medium to high" | `lead` lists it as a linked candidate; one session; none of 60 planted objects was recovered in its ZTF test | "medium; one GPT session, not repeated" | `OBJECTS.md` A16; `lead: ADVICE.md`; `cloud-a16-ground.md` |
+| 4 | A5 and A3 rows | Disagreements between sessions are not named: A5, 28 January 2023, S/N 15.3 against 7.1; A3, three of the ten weak nights come out under 5 in other measurements | One sentence in each row | `OBJECTS.md` A5, A3 |
+| 5 | A5, A11 | The Mount Lemmon sums fail one clause by the letter; the passing count was chosen afterwards | Say so | `ARCHIVE-HUNT.md` line 136 |
+| 6 | "38 more signals" | A22 is one of the 38 and is named on the line above | "38, A22 among them" | `OBJECTS.md` B32 |
+| 7 | Error budget | Camera 1 only (eight fields), stars not moving objects; "86 to 91" is six lost and seven gained | Add both | `cloud-errors.md` |
+| 8 | "99 pass" and "86 to 91" | Two different pair counts with no word why | Name them | `LINKS.md`; `cloud-errors.md` |
+| 9 | A17, "the one that passed" | It used 2013 and 2014 places, and the night that passed was the third strongest after four tries | Add it | `cloud-a17-ground.md` |
+| 10 | A27, "11 nights" | 10 in the records; the 11th is from GPT alone | "10 nights, an 11th by GPT only" | `OBJECTS.md` A27; `cloud-a27.md` |
+| 11 | A19 | The first camera search failed and was run again after a mask was corrected | Add it | `OBJECTS.md` A19 |
+| 12 | "73 of 79 and 182 of 213" | Comets left out (10 of 16 found), decided after the look | Add it | `REPORT.md` |
+| 13 | "534 objects" (Gaia) | 492 of them are Jupiter Trojans | Add it | `GAIA-REPORT.md` |
+| 14 | Heading "Seen on ground nights" | A21 has no night, A3 only weak sums | "Seen from the ground" | `OBJECTS.md` A3, A21 |
+| 15 | A14, second look "one session" | It repeated 2 of 13 nights | "in part" | `n1_review.md` |
+
+### Holds
+Orbit sizes and distances of all 14 table rows; night counts of A1, A2, A4, A5, A11, A13, A14, A19, A24, A29; A16's dates and image count; the A9, A10, A18 and A20 texts; credit to others for A6, A7, A12, A22, A26, A28.
+
+### Not checked
+The images; the V - T of 0.94; the camera-copy result; the earlier-discovery reports. The survey reports of the single workers (`SURVEY-*.md`, `SUMMARY-FABLE.md`, `REFLOOR.md`, `SPEED.md`, `WIDER.md`, `ARCHIVE-HUNT.md`) were not checked line by line.
