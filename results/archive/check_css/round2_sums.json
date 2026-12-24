@@ -1,0 +1,114 @@
+{
+ "peak3 four G96 nights": {
+  "nights": 4,
+  "A": 1.232,
+  "A_err": 0.091,
+  "sn": 13.6,
+  "sn_expected": 11.04,
+  "shifted_sets": 20000,
+  "sets_as_high": 0,
+  "shifted_mean": 0.0,
+  "shifted_scatter": 1.03,
+  "shifted_max": 5.66,
+  "chi2_nights": 4.0,
+  "chi2_if_A1": 10.5,
+  "mean_sn": 6.83,
+  "n_positive": 4,
+  "list": [
+   "2020-04-19",
+   "2020-05-18",
+   "2021-04-05",
+   "2021-04-18"
+  ]
+ },
+ "peak3 three Bok nights": {
+  "nights": 3,
+  "A": 1.135,
+  "A_err": 0.056,
+  "sn": 20.17,
+  "sn_expected": 17.77,
+  "shifted_sets": 20000,
+  "sets_as_high": 0,
+  "shifted_mean": 0.2,
+  "shifted_scatter": 1.06,
+  "shifted_max": 13.37,
+  "chi2_nights": 0.5,
+  "chi2_if_A1": 6.3,
+  "mean_sn": 10.93,
+  "n_positive": 3,
+  "list": [
+   "2025-03-23",
+   "2026-01-14",
+   "2026-05-31"
+  ]
+ },
+ "peak3 all seven": {
+  "nights": 7,
+  "A": 1.162,
+  "A_err": 0.048,
+  "sn": 24.31,
+  "sn_expected": 20.92,
+  "shifted_sets": 20000,
+  "sets_as_high": 0,
+  "shifted_mean": 0.17,
+  "shifted_scatter": 1.05,
+  "shifted_max": 12.64,
+  "chi2_nights": 5.4,
+  "chi2_if_A1": 16.9,
+  "mean_sn": 8.59,
+  "n_positive": 7,
+  "list": [
+   "2020-04-19",
+   "2020-05-18",
+   "2021-04-05",
+   "2021-04-18",
+   "2025-03-23",
+   "2026-01-14",
+   "2026-05-31"
+  ]
+ },
+ "peak3 without 2025-03-23": {
+  "nights": 6,
+  "A": 1.181,
+  "A_err": 0.065,
+  "sn": 18.18,
+  "sn_expected": 15.4,
+  "shifted_sets": 20000,
+  "sets_as_high": 0,
+  "shifted_mean": 0.14,
+  "shifted_scatter": 1.07,
+  "shifted_max": 15.57,
+  "chi2_nights": 5.2,
+  "chi2_if_A1": 12.9,
+  "mean_sn": 7.33,
+  "n_positive": 6,
+  "list": [
+   "2020-04-19",
+   "2020-05-18",
+   "2021-04-05",
+   "2021-04-18",
+   "2026-01-14",
+   "2026-05-31"
+  ]
+ },
+ "s17 two Bok nights": {
+  "nights": 2,
+  "A": 0.811,
+  "A_err": 0.13,
+  "sn": 6.26,
+  "sn_expected": 7.72,
+  "shifted_sets": 20000,
+  "sets_as_high": 0,
+  "shifted_mean": -0.02,
+  "shifted_scatter": 0.99,
+  "shifted_max": 6.21,
+  "chi2_nights": 0.0,
+  "chi2_if_A1": 2.2,
+  "mean_sn": 4.43,
+  "n_positive": 2,
+  "list": [
+   "2026-01-18",
+   "2026-02-25"
+  ]
+ }
+}

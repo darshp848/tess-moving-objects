@@ -1,0 +1,199 @@
+{
+ "peak3:2025-03-23": {
+  "station": "V00",
+  "radius_arcsec": 1440.0,
+  "name_V_distance_error_class": [
+   [
+    "2021 JJ71",
+    22.4,
+    914.979,
+    0.038,
+    "MB>Middle"
+   ],
+   [
+    "2008 VT59",
+    20.8,
+    928.867,
+    0.015,
+    "Hungaria"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "peak3:2025-03-21": "no answer",
+ "peak3:2026-05-31": {
+  "station": "V00",
+  "radius_arcsec": 1440.0,
+  "name_V_distance_error_class": [
+   [
+    "2021 NE72",
+    24.7,
+    949.718,
+    0.0,
+    "MB>Outer"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "peak3:2026-01-14": {
+  "station": "V00",
+  "radius_arcsec": 540.0,
+  "name_V_distance_error_class": [
+   [
+    "2000 GB123",
+    20.2,
+    480.344,
+    0.01,
+    "Hungaria"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "s17:2026-01-18": {
+  "station": "V00",
+  "radius_arcsec": 1440.0,
+  "name_V_distance_error_class": [
+   [
+    "2002 WL3",
+    21.1,
+    155.185,
+    0.0,
+    "MB>Middle"
+   ],
+   [
+    "1996 PA9",
+    19.7,
+    161.695,
+    0.004,
+    "MB>Inner"
+   ],
+   [
+    "2006 JD87",
+    22.9,
+    262.282,
+    0.008,
+    "MB>Middle"
+   ],
+   [
+    "2015 TL284",
+    23.0,
+    343.983,
+    0.012,
+    "MB>Inner"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "s17:2026-02-25": {
+  "station": "V00",
+  "radius_arcsec": 540.0,
+  "name_V_distance_error_class": [
+   [
+    "1993 FB29",
+    20.6,
+    56.196,
+    0.04,
+    "MB>Inner"
+   ],
+   [
+    "2017 DB126",
+    23.5,
+    145.614,
+    0.01,
+    "MB>Outer"
+   ],
+   [
+    "2003 RA5",
+    20.7,
+    151.095,
+    0.076,
+    "MB>Inner"
+   ],
+   [
+    "2000 UX40",
+    21.4,
+    204.245,
+    0.095,
+    "MB>Middle"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "peak3:2020-04-19": {
+  "station": "G96",
+  "radius_arcsec": 1440.0,
+  "name_V_distance_error_class": [
+   [
+    "2006 VU37",
+    21.3,
+    1303.552,
+    0.069,
+    "MB>Outer"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "peak3:2020-05-18": {
+  "station": "G96",
+  "radius_arcsec": 540.0,
+  "name_V_distance_error_class": [
+   [
+    "2008 PM18",
+    20.1,
+    327.73,
+    0.252,
+    "MB>Middle"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "peak3:2021-04-05": {
+  "station": "G96",
+  "radius_arcsec": 540.0,
+  "name_V_distance_error_class": [
+   [
+    "2010 EO175",
+    21.6,
+    497.116,
+    1.411,
+    "Mars-Crosser"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ },
+ "peak3:2021-04-18": {
+  "station": "G96",
+  "radius_arcsec": 1440.0,
+  "name_V_distance_error_class": [
+   [
+    "2016 MT2",
+    21.5,
+    616.462,
+    0.079,
+    "MB>Outer"
+   ],
+   [
+    "2013 SP24",
+    21.8,
+    918.626,
+    0.177,
+    "MB>Middle"
+   ],
+   [
+    "2014 PL90",
+    22.2,
+    1068.737,
+    0.099,
+    "MB>Middle"
+   ],
+   [
+    "2004 FD137",
+    19.2,
+    1178.304,
+    0.009,
+    "MB>Middle"
+   ]
+  ],
+  "flag": "# Flag: 1"
+ }
+}
