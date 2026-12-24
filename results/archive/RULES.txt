@@ -152,3 +152,9 @@ PAN-STARRS RULE, S17 object, written 13:26:53 UTC. Only the number of catalogue 
 
 PAN-STARRS RESULT, S17 object (13:27:20 UTC): 12 exposures on 6 nights pass (2010-08-16 r r, 2010-08-21 i i i, 2010-09-16 i i, 2011-09-18 r r, 2013-09-23 r r, 2013-10-24 i), S/N 5.4 to 8.4, all within 0.55" of the place.
   Shifted places: 0.01 passes per 87 exposures on average, 1 at most in 300 tries. 2011-09-08 i: a detection 0.3" from the place, S/N 6.9, but another night has a detection within 1": not counted. Table: s17_ps1.json.
+
+MPC ISOLATED TRACKLET FILE, rule written 13:27:33 UTC, before the file was searched.
+  The Minor Planet Center publishes the positions that observers sent and that belong to no known orbit (itf.txt.gz, public, read only; nothing is sent).
+  S17 object: a tracklet matches when every one of its positions lies within 2.0" of the place from s17_orbit5.json at its time and station. Control: the same with all times shifted by +-3, +-6, +-9 ... +-30 days along the orbit's place (20 shifts).
+  Peak 3: the same with results/archive/peak3_orbit.json. Peak 4: the same inside the 95% ellipse of its own orbit fit (written before the search).
+  A match is a position measured by somebody else in single images. It is then tested by a refit: chi2 per position within 3 sigma of the station's usual error (0.2" to 0.5").
