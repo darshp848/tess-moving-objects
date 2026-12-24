@@ -65,6 +65,8 @@ Worker J searched S69 1-1. Its slow list holds **(1719.6, 1410.6), z 8.2, 3.80 p
 - Han et al. 2026 list Sectors 2 and 29 only and could not confirm it from the ground (`LITERATURE.md`). **The find is theirs. What is added here: both their signals recovered blind with other code, and a third sector that they do not list, five years after the first.** It is still seen by TESS only.
 - Orbit and places by date: `results/part-linker/orbits.json` and `ephem_MIT5.csv`. Further boxes from S2 and S69: S96 1-2 x 877 to 915, y 1450 to 1454; S107 1-4 x 191 to 245, y 1186 to 1223.
 
+**Fourth sector for Candidate-5, S96 1-2, claimed 18:07 UTC, written before loading.** The orbit of S2, S29 and S69 puts it at **x 895.4, y 1451.9** (95%: 894.0 to 896.7, 1451.4 to 1452.4; peaks themselves scatter by up to 1 px more), 3.87 px/day, V 22.1. Pass: a forward peak of z >= 6.5 after cuts within 3 px of that place, speed within 0.5 px/day, one orbit for four sectors with probability over 0.001. A peak that reaches 6.5 only before the local noise scaling will be reported but does not pass. Expected z about 7 to 8, so a miss would be weak evidence.
+
 ## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
 | Object | From | Place at mid-sector | px/day | Expected |
 |---|---|---|---|---|
