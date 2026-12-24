@@ -38,3 +38,6 @@ S1 260 to 280; -22 to -10. S2 240 to 260; -22 to -10. S3 280 to 300; -22 to -10.
 G limit: the faintest of 21, 20.6, 20.3, 20, 19.5, 19 that gives at most 250,000 pairs. Stop starting boxes at 17:20 UTC.
 Rule for a link to count: 5 visits, 8 detections, chi2 per degree of freedom below 1.8, bound, 5.5 to 30 au. The 4-visit rule is used only to count known objects.
 A link that counts and matches no JPL body or moon is checked by Gaia's tag, then handed to A by transit ids.
+
+**24 December 2026, 16:47 UTC. Second search of the whole band, before looking.** The eight extra boxes gave 162 accepted links, all known, in 10 minutes. So the same search now runs on every box of 20 degrees in ecliptic longitude (from 0) and 12 degrees in latitude (-22 to -10, -10 to +2, +2 to +14, +14 to +26): 72 boxes, folders 580 to 1530.
+Same linker, same G-limit rule, same rule for a link to count. Order: by latitude band as listed. No new box after 17:35 UTC; what is not reached is listed.
