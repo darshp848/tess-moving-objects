@@ -55,8 +55,8 @@
  "s0032_1_1_fast_fwd_833_1268": "Drop: smeared, gains when something bright crosses",
  "s0032_1_1_fast_fwd_1366_334": "Drop: broad, one part gives most of it",
  "s0032_1_1_fast_fwd_1631_785": "Star-like but uneven, no growth for 8 days",
- "s0032_1_1_slow_fwd_646_515": "**Star-like, steady growth in both orbits.** For session K and the linker",
+ "s0032_1_1_slow_fwd_646_515": "Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false**",
  "s0032_1_1_slow_fwd_696_1275": "**Second sector of S5 1-1 (697, 1203), z 8.8.** One orbit fits both: chi2 2.0 for 3, r 29.8 au, i 22.5 deg (below)",
- "s0032_1_1_slow_fwd_560_330": "Star-like, steady growth; the even bins carry most of it. For session K and the linker",
- "s0032_1_1_slow_fwd_1136_1290": "Star-like, at the threshold; the fast range gives the same track at z 7.2. For session K and the linker"
+ "s0032_1_1_slow_fwd_560_330": "Star-like. S5 1-1 holds all its orbits and has only a peak of z 6.4 in the box, just under the limit: does not count, **open**",
+ "s0032_1_1_slow_fwd_1136_1290": "Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false**"
 }

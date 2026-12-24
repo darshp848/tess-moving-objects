@@ -1,6 +1,6 @@
 # SURVEY, worker N
 
-Written 17:14 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 17:17 UTC, 24 December 2026. DRAFT, made while the survey runs.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
@@ -69,14 +69,14 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S9 1-1 | fast | 313.4, 692.8 | 1556.047 | 152.5241 -16.2913 | -7.93, -1.90 | 8.2 | 22.1 | 9.9 | 22.6 | 0.90 | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path |
 | S32 1-1 (part B) | fast | 833.4, 1267.9 | 2187.240 | 65.3780 -1.4977 | -11.50, 1.88 | 11.7 | 12.8 | 9.1 | 21.4 | 0.87 | Drop: smeared, gains when something bright crosses |
 | S32 1-1 (part B) | fast | 1962.3, 209.2 | 2187.240 | 72.6660 -6.6373 | -13.68, 0.87 | 13.7 | 13.5 | 9.0 | 20.4 | 0.87 | Drop: smeared, gains in two short bursts |
-| S32 1-1 (part B) | slow | 645.9, 515.0 | 2187.251 | 64.9593 -5.8233 | -2.84, 0.14 | 2.8 | 52.3 | 8.9 | 22.9 | 0.84 | **Star-like, steady growth in both orbits.** For session K and the linker |
+| S32 1-1 (part B) | slow | 645.9, 515.0 | 2187.251 | 64.9593 -5.8233 | -2.84, 0.14 | 2.8 | 52.3 | 8.9 | 22.9 | 0.84 | Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false** |
 | S5 1-1 | slow | 697.3, 1203.0 | 1450.994 | 59.8223 -2.9527 | -4.80, 0.19 | 4.8 | 31.0 | 8.8 | 22.7 | 0.94 | **Linked with S32 1-1 slow (696, 1275), z 8.7, in the box written before that field was loaded** (below). Star-like, all eight segments positive and even. No firm known object (session K, 16:29 UTC) |
 | S32 1-1 (part B) | slow | 696.3, 1275.2 | 2187.251 | 64.5996 -1.5515 | -4.85, 0.23 | 4.9 | 28.9 | 8.7 | 22.6 | 0.88 | **Second sector of S5 1-1 (697, 1203), z 8.8.** One orbit fits both: chi2 2.0 for 3, r 29.8 au, i 22.5 deg (below) |
 | S47 1-4 | fast | 1282.7, 1127.3 | 2593.379 | 126.7345 31.7540 | -16.67, -0.54 | 16.7 | 5.6 | 8.6 | 22.4 | 0.95 | Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K |
 | S43 4-2 | slow | 425.3, 67.1 | 2486.545 | 75.5490 20.6421 | 0.98, -0.67 | 1.2 | 20.3 | 8.5 | 22.6 | 0.86 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S34 1-4 | slow | 1666.9, 1962.4 | 2241.444 | 115.5119 4.1602 | 3.42, 0.24 | 3.4 | 54.4 | 8.2 | 22.6 | 0.82 | **Possible link with S7 1-4 slow (784, 1742)** z 8.4 (session P: r 45.4 +- 0.3, a 47.0, e 0.05, i 30.9; c1 0.027), in the box written before loading. No firm known object (session K). RA 115.5119, Dec +4.1602 |
 | S5 1-1 | slow | 415.7, 979.7 | 1450.994 | 58.4912 -4.4325 | -4.05, 0.01 | 4.0 | 36.1 | 8.1 | 22.7 | 0.90 | Star-like, all eight segments positive, growth steady. No firm known object (session K, 16:29 UTC). S32 1-1 holds only 25% of its orbits and shows no fitting peak: open |
-| S32 1-1 (part B) | slow | 559.6, 330.4 | 2187.251 | 64.6400 -6.8738 | -4.00, 0.18 | 4.0 | 40.2 | 8.0 | 22.9 | 0.91 | Star-like, steady growth; the even bins carry most of it. For session K and the linker |
+| S32 1-1 (part B) | slow | 559.6, 330.4 | 2187.251 | 64.6400 -6.8738 | -4.00, 0.18 | 4.0 | 40.2 | 8.0 | 22.9 | 0.91 | Star-like. S5 1-1 holds all its orbits and has only a peak of z 6.4 in the box, just under the limit: does not count, **open** |
 | S43 4-3 | slow | 37.7, 468.4 | 2486.544 | 97.4592 12.1300 | 0.78, -0.49 | 0.9 | 23.2 | 7.9 | 21.7 | 0.78 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 1026.2, 1937.3 | 2486.544 | 89.0671 17.6924 | -1.35, -0.46 | 1.4 | 22.9 | 7.9 | 22.7 | 0.74 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S8 1-2 | fast | 442.9, 536.8 | 1529.709 | 142.0785 -13.6554 | -14.63, 2.28 | 14.8 | 10.2 | 7.8 | 22.4 | 0.89 | Uneven: the first four parts hold broad light beside the track. Weak. For session K |
@@ -96,7 +96,7 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S37 1-2 | fast | 1393.3, 1916.7 | 2319.939 | 204.6534 -30.5044 | -17.01, -1.92 | 17.1 | 4.1 | 7.6 | 22.8 | 0.96 | Weak: growth in steps, two single bins of S/N 9 and 7 |
 | S8 1-2 | fast | 1052.4, 70.1 | 1529.709 | 144.5754 -17.1540 | -11.33, 3.91 | 12.0 | 11.9 | 7.6 | 22.7 | 0.92 | Star-like but weak, growth in both orbits. Session P (16:09 UTC): **possible link** with S35 1-3 fast (1513, 1605) z 6.6 (r 15.0, a 32.6, e 0.58, i 74.9; c1 0.021). Not settled |
 | S34 1-4 | fast | 667.0, 423.2 | 2241.414 | 123.2460 11.4341 | 14.40, 3.64 | 14.9 | 13.6 | 7.5 | 22.0 | 0.86 | Probable artefact: broad smear along the motion, uneven growth |
-| S32 1-1 (part B) | slow | 1135.7, 1290.5 | 2187.251 | 67.0777 -1.1556 | -5.54, -0.80 | 5.6 | 23.2 | 7.5 | 22.8 | 0.90 | Star-like, at the threshold; the fast range gives the same track at z 7.2. For session K and the linker |
+| S32 1-1 (part B) | slow | 1135.7, 1290.5 | 2187.251 | 67.0777 -1.1556 | -5.54, -0.80 | 5.6 | 23.2 | 7.5 | 22.8 | 0.90 | Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false** |
 | S9 1-1 | fast | 932.3, 1085.5 | 1556.047 | 156.7049 -15.9052 | -16.98, -1.22 | 17.0 | 4.7 | 7.5 | 22.8 | 0.94 | An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance |
 | S43 4-3 | slow | 1013.8, 713.2 | 2486.544 | 96.4544 17.5263 | -1.49, -0.31 | 1.5 | 18.0 | 7.5 | 22.7 | 0.83 | Probably chance: crowded field, 5 forward against 6 reversed |
 

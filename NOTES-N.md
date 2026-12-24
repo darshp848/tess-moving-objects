@@ -94,4 +94,10 @@
 **The other slow S5 1-1 peak (416, 980), z 8.1:** no peak of 6.5 or more in its box in S32 1-1. Only 25% of its orbits were on that CCD, so it stays open.
 
 **Other peaks in S32 1-1.** Seven listed objects were found blind (2010 VW11, 2003 UZ117, 2014 WF510, 2009 YE7, 2014 WG509, 2014 YD100, 2014 UY224); 2010 VK201 came out at 7.4. Open slow peaks: (646, 515) z 8.9, (560, 330) z 8.0, (1136, 1290) z 7.5. Open fast peak: (679, 1220) z 10.5, RA 64.5470, Dec -1.8774 at BTJD 2187.240, 367"/day toward 272 deg, about 4 au from TESS. No reversed peak reached 7.5 in either range.
+**The three open slow peaks of S32 1-1 against S5 1-1 (17:16 UTC).** Run back with session P's code, all orbits of (646, 515) and of (560, 330), and 87% of those of (1136, 1290), fall on S5 1-1, which is searched and about as deep. Its list has no peak of 6.5 or more in any of the three boxes (x 1072 to 1715, y 420 to 499; x 666 to 1792, y 197 to 292; x 776 to 1994, y 1876 to 2012). In the list before the cuts, the strongest fitting peaks are:
+- (646, 515), z 8.9: 5.5. **Probably a false peak**, unless a bright star hid it in Sector 5.
+- (560, 330), z 8.0: 6.4 at (1294, 275), v -3.81, -0.22, inside the box but just under the limit of 6.5. By the rule it does not count. **Open.**
+- (1136, 1290), z 7.5: 6.0 at (1521, 1972), speed at the edge of what is allowed. Does not count. Probably false.
+
+So this field gives false forward peaks in the slow range although no reversed one reaches 7.5. The link above rests on the box that was written first, not on the height of its second peak alone.
 

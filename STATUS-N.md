@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 17:14 UTC. 12 fields finished. **Two links between two sectors: S9 1-1 (313, 693) with S35 2-3 (1375, 540), and S5 1-1 slow (697, 1203) with S32 1-1 slow (696, 1275). See the sections below.** Running S62 2-4, the third sector for the first link.
+Updated 17:17 UTC. 12 fields finished. **Two links between two sectors: S9 1-1 (313, 693) with S35 2-3 (1375, 540), and S5 1-1 slow (697, 1203) with S32 1-1 slow (696, 1275). See the sections below.** Running S62 2-4, the third sector for the first link.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -98,6 +98,12 @@ Updated 17:14 UTC. 12 fields finished. **Two links between two sectors: S9 1-1 (
 **The other slow S5 1-1 peak (416, 980), z 8.1:** no peak of 6.5 or more in its box in S32 1-1. Only 25% of its orbits were on that CCD, so it stays open.
 
 **Other peaks in S32 1-1.** Seven listed objects were found blind (2010 VW11, 2003 UZ117, 2014 WF510, 2009 YE7, 2014 WG509, 2014 YD100, 2014 UY224); 2010 VK201 came out at 7.4. Open slow peaks: (646, 515) z 8.9, (560, 330) z 8.0, (1136, 1290) z 7.5. Open fast peak: (679, 1220) z 10.5, RA 64.5470, Dec -1.8774 at BTJD 2187.240, 367"/day toward 272 deg, about 4 au from TESS. No reversed peak reached 7.5 in either range.
+**The three open slow peaks of S32 1-1 against S5 1-1 (17:16 UTC).** Run back with session P's code, all orbits of (646, 515) and of (560, 330), and 87% of those of (1136, 1290), fall on S5 1-1, which is searched and about as deep. Its list has no peak of 6.5 or more in any of the three boxes (x 1072 to 1715, y 420 to 499; x 666 to 1792, y 197 to 292; x 776 to 1994, y 1876 to 2012). In the list before the cuts, the strongest fitting peaks are:
+- (646, 515), z 8.9: 5.5. **Probably a false peak**, unless a bright star hid it in Sector 5.
+- (560, 330), z 8.0: 6.4 at (1294, 275), v -3.81, -0.22, inside the box but just under the limit of 6.5. By the rule it does not count. **Open.**
+- (1136, 1290), z 7.5: 6.0 at (1521, 1972), speed at the edge of what is allowed. Does not count. Probably false.
+
+So this field gives false forward peaks in the slow range although no reversed one reaches 7.5. The link above rests on the box that was written first, not on the height of its second peak alone.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -213,9 +219,9 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S32 1-1 | slow | fwd | 1276.7, 1591.4 | 2187.25 | -4.53, -0.22 | 31.8 | 12.8 | 22.2 | 0.90 | (523766) 2014 WF510 V 22.1 |  |
 | S32 1-1 | slow | fwd | 1591.3, 249.8 | 2187.25 | -3.07, 0.11 | 52.3 | 10.5 | 22.3 | 0.79 | (386723) 2009 YE7 V 21.7 |  |
 | S32 1-1 | slow | fwd | 2036.0, 1933.6 | 2187.25 | -3.39, 0.18 | 55.3 | 9.4 | 22.5 | 0.88 | (535020) 2014 WG509 V 22.3 |  |
-| S32 1-1 | slow | fwd | 645.9, 515.0 | 2187.25 | -2.84, 0.14 | 52.3 | 8.9 | 22.9 | 0.84 | - | **Star-like, steady growth in both orbits.** For session K and the linker |
+| S32 1-1 | slow | fwd | 645.9, 515.0 | 2187.25 | -2.84, 0.14 | 52.3 | 8.9 | 22.9 | 0.84 | - | Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false** |
 | S32 1-1 | slow | fwd | 696.3, 1275.2 | 2187.25 | -4.85, 0.23 | 28.9 | 8.7 | 22.6 | 0.88 | - | **Second sector of S5 1-1 (697, 1203), z 8.8.** One orbit fits both: chi2 2.0 for 3, r 29.8 au, i 22.5 deg (below) |
 | S32 1-1 | slow | fwd | 1687.1, 1124.7 | 2187.25 | -4.97, -0.22 | 34.9 | 8.6 | 22.6 | 0.91 | 2014 YD100 V 22.6 |  |
 | S32 1-1 | slow | fwd | 1380.6, 499.5 | 2187.25 | -6.06, 0.31 | 22.2 | 8.1 | 22.5 | 0.87 | 2014 UY224 V 22.4 |  |
-| S32 1-1 | slow | fwd | 559.6, 330.4 | 2187.25 | -4.00, 0.18 | 40.2 | 8.0 | 22.9 | 0.91 | - | Star-like, steady growth; the even bins carry most of it. For session K and the linker |
-| S32 1-1 | slow | fwd | 1135.7, 1290.5 | 2187.25 | -5.54, -0.80 | 23.2 | 7.5 | 22.8 | 0.90 | - | Star-like, at the threshold; the fast range gives the same track at z 7.2. For session K and the linker |
+| S32 1-1 | slow | fwd | 559.6, 330.4 | 2187.25 | -4.00, 0.18 | 40.2 | 8.0 | 22.9 | 0.91 | - | Star-like. S5 1-1 holds all its orbits and has only a peak of z 6.4 in the box, just under the limit: does not count, **open** |
+| S32 1-1 | slow | fwd | 1135.7, 1290.5 | 2187.25 | -5.54, -0.80 | 23.2 | 7.5 | 22.8 | 0.90 | - | Star-like, but **not seen in S5 1-1, where 87 to 100% of its orbits fall. Probably false** |
