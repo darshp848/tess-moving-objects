@@ -15,7 +15,7 @@ def fo(u,k):
     return r
 for c in C:
     use=c['use']; S={}
-    for n,f in dict(O1=lambda:O[c['id']],O2=lambda:run_o2(use),FO=lambda:fo(use,c['id']),LA=lambda:LL['LA'][c['id']],LK=lambda:LL['LK'][c['id']]).items():
+    for n,f in dict(O1=lambda:O[c['id']],FO=lambda:fo(use,c['id']),LA=lambda:LL['LA'][c['id']],LK=lambda:LL['LK'][c['id']]).items():
         try:
             s=f()
             if s.get('flag'): print(c['id'],n,'flag',s['flag']); continue
@@ -28,4 +28,4 @@ for c in C:
         r[n]=dict(chi2=round(c2,2),n=2*len(use),used=s.get('used'),how=s.get('how','auto'),**{k:round(float(e[k]),6) for k in 'aeiq'},sd={k:float('%.2g'%E[k][1]) for k in 'aeiq'},dist_arcsec=np.hypot(*d.T).round(3).tolist(),sig_major=[round(float(np.sqrt(np.linalg.eigvalsh(v)[1])),3) for v in V],nsig=[round(float(np.sqrt(max(0,z@np.linalg.solve(v+w+1e-8*np.eye(2),z)))),2) for z,v,w in zip(d,V,V0)])
     OUT[c['id']]=r; print(c['id'],'epoch',ep0)
     for n,v in r.items(): print('  ',n,{k:v[k] for k in v if k!='n'})
-    json.dump(OUT,open('res_nine.json','w'),indent=0)
+    json.dump(OUT,open('res_final9.json','w'),indent=0)

@@ -3,6 +3,8 @@ O1 = our mpc/code/orbit.py (branch mpc-1); O2 = our mpc/code/orb.py (branch mpc-
 import os,sys,json,subprocess,shutil,time,numpy as np,csv
 sys.path.insert(0,'/opt/b/orb'); os.chdir('/opt/b/orb'); import o1,o2
 from astropy.time import Time
+_c=json.load(open('/root/.cache/layup/ObsCodes.json')).get('U90')   # Mayall Telescope, from the Minor Planet Center's list
+if _c: o1.STN['U90']=(_c['Longitude'],_c['cos'],_c['sin'])
 # Speed only: planet places from a spline table instead of the DE440s file at each step of O1 (checked: under 1e-5 arcsec).
 from scipy.interpolate import CubicSpline
 _f='/opt/b/orb/k/table.npy'; _t=np.arange(2453000.5,2462000.5,.25)
