@@ -71,6 +71,8 @@
 
 ## A second link: S5 1-1 slow (697, 1203) and S32 1-1 slow (696, 1275) (17:14 UTC)
 
+**Corrected at 17:53 UTC: very probably the reported object GCT0028. See CORRECTION below.**
+
 **For the lead, sessions F, G, K and P.** TESS images only, not confirmed from the ground.
 
 | | Sector 5, camera 1 CCD 1 | Sector 32, camera 1 CCD 1 |
@@ -102,6 +104,8 @@
 So this field gives false forward peaks in the slow range although no reversed one reaches 7.5. The link above rests on the box that was written first, not on the height of its second peak alone.
 
 ## Third sector for the second link: S98 1-2, written before loading (17:39 UTC)
+
+**Dropped at 17:53 UTC, nothing was loaded: the object is GCT0028. See CORRECTION below.**
 
 Rule for the link of S5 1-1 slow (697, 1203) and S32 1-1 slow (696, 1275):
 - **Place in S98 1-2** (session P's code, orbits that fit both sectors, 90% of them on the CCD): x 90 (-46 to 236), y 1638 (1613 to 1664), vx -5.3 to -4.9, vy 0.1 to 0.2 px/day; RA 77.35, Dec 2.14 at BTJD 4017.2.
@@ -141,4 +145,54 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 **4. S32 1-1 slow (1136, 1290), z 7.5,** has no match in session K's lists. It stays unexplained, and Sector 5 speaks against it as written above.
 
 **Last field.** S89 2-1 is next: the second place written at 16:51 UTC for the link of S9 1-1 with S35 2-3 (x 929, 898 to 954; y 978, 902 to 1042; same rule as for S62 2-4: box widened by 30 px, z of 6.5 or more, vx and vy within 0.5 px/day, one bound orbit).
+
+## Third sector: S62 2-4 shows the S9 + S35 object at the place written before loading (18:01 UTC)
+
+**For the lead, sessions F, G, K and P (A19 in the lead's table).** TESS images only. **Not confirmed from the ground.**
+
+**Result by the rule of 16:51 UTC: seen.** The place was pushed at 16:51 (commit 2a6c38d); loading began at 17:10; the search ran from 17:48 to 17:55.
+
+| | Written before | Found (fast range, forward) |
+|---|---|---|
+| x | 370 (363 to 379) | 371.2 |
+| y | 1675 (1655 to 1697) | 1676.5 |
+| vx (px/day) | 8.65 to 8.86 | 8.60 |
+| vy (px/day) | 1.49 to 1.57 | 2.03 |
+| z | about 10 | **16.6** |
+
+- It is the only peak of 7.5 or more in the field. The next forward peak has z 7.4, the highest reversed one is below 7.25. All eight time segments are positive (4.5 to 7.7), odd and even bins agree (10.1 and 9.0), and the picture is point-like (shape 0.94).
+- **vy is 0.46 px/day off, just inside the 0.5 of the rule.** The cause is in my prediction: I took the speed over one day in the middle of the sector, and that includes the motion of TESS around the Earth. Over the whole sector the two older sectors predict 181.8"/day (179.5 to 184.3) westward and 38.3"/day (38.0 to 38.8) northward; found 182.3 and 38.4. I worked this out after seeing the peak.
+- **One orbit fits all three sectors:** chi2 1.04 for 7 degrees of freedom, probability 0.99 (session P's code; its errors of 3 to 4" and 0.3 to 0.5"/day are generous).
+
+| Elements, heliocentric, BTJD 1556.0 | Middle | 95% range |
+|---|---|---|
+| a (au) | 257 | 220 to 307 |
+| e | 0.922 | 0.909 to 0.934 |
+| tilt (deg) | 108.226 | 108.219 to 108.235 |
+| node (deg) | 350.131 | 350.125 to 350.137 |
+| perihelion (deg) | 260.8 | 260.5 to 261.1 |
+| closest approach (au) | 20.07 | 20.00 to 20.14 |
+
+  Against the center of mass (Sun's mass only) a is 244 (211 to 289). Perihelion about September 2030. All drawn orbits are bound.
+- **Brightness.** V 21.85, 21.62 and 21.39 in the three sectors, at 25.2, 23.7 and 22.5 au from the Sun. After taking out the two distances the values are 7.92, 7.95 and 7.95: it brightened by 0.45 mag, as an object that comes nearer should. No phase term; the color V - T = 0.65 is assumed.
+- **Known objects at the Sector 62 place** (RA 140.506, Dec -28.124, BTJD 3001.303): the pipeline's list has none; JPL's nearest is 1,050" away. Session K should check it.
+
+**Places for ground images** (from the centre of the Earth, three-sector orbit, 1 sigma; `tools/n/orbit3.py`):
+
+| Date (UTC, 0 h unless given) | RA (deg) | Dec (deg) | Error |
+|---|---|---|---|
+| 2017-02-16 | 158.4423 | -11.3738 | 14" x 11" |
+| 2018-02-01 | 156.8212 | -13.8844 | 11" x 7" |
+| 2019-03-13 13:01 | 152.5261 | -16.2907 | 4" x 4" |
+| 2020-02-21 | 150.7634 | -19.2279 | 4" x 4" |
+| 2021-02-21 23:35 | 147.6774 | -22.1000 | 3" x 3" |
+| 2022-03-12 | 143.4181 | -24.8827 | 4" x 3" |
+| 2023-02-25 19:16 | 140.4977 | -28.1305 | 3" x 3" |
+| 2024-03-11 | 135.5953 | -31.0198 | 8" x 7" |
+| 2025-03-06 | 131.2888 | -34.2072 | 16" x 13" |
+| 2026-03-01 | 126.4763 | -37.3439 | 27" x 20" |
+| 2026-12-24 | 125.8201 | -40.2565 | 34" x 29" |
+
+  At V about 21.5 to 21.9 and Dec -11 to -40 it is within reach of single DECam images; ZTF covers it down to about Dec -28, so to 2023.
+- **Not checked:** a second code, copies in the camera at the pixel level for this sector, ground images.
 

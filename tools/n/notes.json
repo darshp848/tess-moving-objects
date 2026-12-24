@@ -20,7 +20,7 @@
  "s0043_4_3_slow_rev_504_685": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_779_1081": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_36_464": "Probably chance: crowded field, 5 forward against 6 reversed",
- "s0009_1_1_fast_fwd_313_693": "**Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path",
+ "s0009_1_1_fast_fwd_313_693": "**Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path. **Seen a third time in S62 2-4 (371, 1676), z 16.6**",
  "s0009_1_1_fast_fwd_596_1830": "Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px",
  "s0009_1_1_fast_fwd_1353_1163": "**Drop: asteroid (32451) 2000 SP25, V 19.3, lies on the path for 0.6 days** near day 1562 and gives most of the S/N",
  "s0009_1_1_fast_fwd_932_1085": "An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance",
@@ -48,7 +48,7 @@
  "s0005_1_1_slow_fwd_697_1203": "**Very probably GCT0028, reported by G. Cerati** (named first by worker E). Found again in S32 1-1 (696, 1275) in a box written before loading",
  "s0005_1_1_slow_fwd_416_980": "Star-like. Probably GCT0264, a reported object (worker E, 0.6 px; session K calls it weak)",
  "s0005_1_1_fast_rev_236_1114": "Broad light from a crossing object in one part",
- "s0035_2_3_fast_fwd_1375_540": "**Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade",
+ "s0035_2_3_fast_fwd_1375_540": "**Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade. **Seen a third time in S62 2-4 (371, 1676), z 16.6**",
  "s0035_2_3_slow_fwd_869_1273": "Uneven: most growth in two steps, stretched along the column. Probably chance",
  "s0032_1_1_fast_fwd_679_1220": "**Star-like, steady growth, all parts positive.** Best distance 4.2 au from TESS, so about where the Trojans of Jupiter are. JPL lists 13 or more asteroids within 0.4 deg, none seen with a like motion. Session K (17:15 UTC): nothing known. Crossing asteroids give no more than a tenth of its height. Open",
  "s0032_1_1_fast_fwd_1962_209": "Drop: smeared, gains in two short bursts",
@@ -58,5 +58,6 @@
  "s0032_1_1_slow_fwd_646_515": "**NSC0499, a reported object** at its own place (1.1 px, session K)",
  "s0032_1_1_slow_fwd_696_1275": "**Very probably GCT0028, reported by G. Cerati.** Same object as S5 1-1 (697, 1203); the reported orbit passes 15\" from it (`tools/n/gct28.py`)",
  "s0032_1_1_slow_fwd_560_330": "**NSC0685, a reported object** at its own place (1.4 px, session K)",
- "s0032_1_1_slow_fwd_1136_1290": "Star-like, at the threshold. No match in session K's lists; S5 1-1 holds 87% of its orbits and shows nothing: unexplained"
+ "s0032_1_1_slow_fwd_1136_1290": "Star-like, at the threshold. No match in session K's lists; S5 1-1 holds 87% of its orbits and shows nothing: unexplained",
+ "s0062_2_4_fast_fwd_371_1676": "**Third sector of the S9 1-1 + S35 2-3 link, at the place written before loading** (1 px off). One orbit fits all three: chi2 1.04 for 7"
 }
