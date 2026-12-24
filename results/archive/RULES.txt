@@ -89,3 +89,18 @@ STAGE 4, written 13:16:30 UTC, before any pixel of these files was opened: three
 2023-10-25 03:12:53.9 W84 RA 26.08894 Dec +17.84378  1 sigma 16.64 x 1.49" PA 109  motion -4.59 E -2.63 N "/h
 2024-09-08 08:20:26.1 W84 RA 30.52032 Dec +17.51282  1 sigma 24.48 x 1.70" PA 107  motion -2.77 E -1.45 N "/h
 2024-11-09 02:36:41.8 W84 RA 28.79213 Dec +16.60964  1 sigma 23.70 x 1.76" PA 111  motion -4.34 E -2.57 N "/h
+
+  2023-10-25 result (13:18:21 UTC): one source passes, RA 26.0895 Dec +17.8428, E +2.0" N -3.3" from the place (chi2 2.0), S/N 12.9 (star-shape fit; 7.1 in the plain search), i 21.73 +- 0.09, nothing above 0.5 on 7 images of other nights, shifted places 0 of 50.
+  Refit s17_orbit3.json. Places for 2024 and the other steps, before those pixels:
+2024-09-08 08:20:26.1 W84 RA 30.52133 Dec +17.51161  1 sigma 0.57 x 0.10" PA 97  motion -2.77 E -1.45 N "/h
+2024-11-09 02:36:41.8 W84 RA 28.79305 Dec +16.60832  1 sigma 0.44 x 0.11" PA 115  motion -4.34 E -2.57 N "/h
+2020-10-23 08:12 T09 RA 15.71757 Dec +20.59107  1 sigma 0.50 x 0.04" PA 105  motion -4.49 E -3.06 N "/h
+2016-11-01 08:00 568 RA 359.58524 Dec +23.22158  1 sigma 1.25 x 0.07" PA 96  motion -3.27 E -3.89 N "/h
+2014-08-13 08:00 W84 RA 353.27460 Dec +25.56781  1 sigma 3.22 x 0.11" PA 98  motion -3.74 E -0.48 N "/h
+2013-09-24 07:00 F51 RA 347.29685 Dec +25.32266  1 sigma 4.65 x 0.13" PA 94  motion -4.58 E -3.30 N "/h
+2012-12-01 05:00 F51 RA 341.71012 Dec +23.58755  1 sigma 5.94 x 0.16" PA 89  motion +1.56 E -3.66 N "/h
+2011-09-19 07:00 F51 RA 337.97563 Dec +25.58474  1 sigma 7.89 x 0.17" PA 90  motion -4.50 E -3.39 N "/h
+2010-08-15 12:00 F51 RA 334.31997 Dec +26.00380  1 sigma 9.64 x 0.19" PA 89  motion -4.82 E -1.26 N "/h
+2009-10-18 03:57 645 RA 327.62382 Dec +24.28336  1 sigma 11.71 x 0.21" PA 85  motion -1.63 E -4.57 N "/h
+2009-11-10 01:18 645 RA 327.57248 Dec +23.59908  1 sigma 11.50 x 0.21" PA 84  motion +0.88 E -4.28 N "/h
+2006-05-27 08:45 645 RA 316.89645 Dec +23.38878  1 sigma 17.63 x 0.25" PA 81  motion -0.67 E +3.92 N "/h
