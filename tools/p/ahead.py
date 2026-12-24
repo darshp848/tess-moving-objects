@@ -153,6 +153,7 @@ if __name__ == '__main__':
     for p in R['peaks']:
         if p['dir'] != 'fwd' or p['z'] < 7.5 or p['known'] or p['noisy']: continue
         q = next((v for (f, m, x, y), v in st.items() if f == p['key'][0] and m == p['key'][1] and abs(x - p['x']) < 4 and abs(y - p['y']) < 4), None); p['w'] = float(q['weight']) if q else .8 if p['z'] >= 10 else .6 if p['z'] >= 9 else .4 if p['z'] >= 8 else .15; p['state'] = q['state'] if q else 'open'
+        if not q and p['key'][1] == 'fast' and p['v'] >= 14 and p['z'] < 9: p['w'] /= 3
         if p['kind'] == 'bad' and not q: p['w'] = 0.; p['state'] = 'artefact or residue (field owner)'
         if p['w'] > .05 and not q and re.search(r'Probably \d{4} [A-Z]{2}\d+|is \d{4} [A-Z]{2}\d+|,weak,NEAR|NEAR 20\d\d [A-Z]{2}\d+', p['note'], re.I): p['w'] = .05; p['state'] = 'probably a known object (field owner or session K)'
         O.append(p)
