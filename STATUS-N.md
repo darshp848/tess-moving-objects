@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 15:45 UTC. 8 fields finished. Running S43 4-2, slow range.
+Updated 16:03 UTC. 9 fields finished. Running S5 1-1.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -24,6 +24,12 @@ Updated 15:45 UTC. 8 fields finished. Running S43 4-2, slow range.
 - **S45 4-2, slow range (15:34 UTC): no peak in the box for S35 1-3 fast (299, 255).** The box held 57% of its orbits, so the peak is not settled. No forward or reversed peak of 6.5 or more lies in it. The depth there is S/N 37 at V 20.5 for 2.7 to 4.3 px/day. The only peak over 7.5 is the known Centaur 2016 AE193 (z 19.7, V 21.3). Reversed: one at 7.6.
 - **Asteroids on my fast peaks (15:44 UTC; rule of session R, `ALERT-FABLE.md` of 14:21; code `tools/n/cross.py`, table `results/part-c/cross_n.csv`).** For each fast peak of 7.5 or more I added up the catalogued asteroids to V 22.5 that come within 1.5 px of its path. One peak is explained: S9 1-1 (1353, 1163), by (32451) 2000 SP25. For the others the sum is small (under 0.6 against 1.8), so crossings do not explain them. S9 1-1 (313, 693), z 9.9, has none at all.
 - **How to read fast counts.** Session R and the checker (15:33 UTC) say that reversed tracks give too few false peaks at 14 px/day and more. The rate to quote is about 1.2 false forward peaks per field at z 7.5 or more in the fast range. So a fast peak under about z 9 is not strong, and more forward than reversed peaks does not mean real objects.
+- **S43 4-2, slow range (16:03 UTC): this field is poor and settles nothing firmly.** 52 forward and 69 reversed peaks at 6.5 or more; 4 forward and 10 reversed at 7.5 or more. More than 10 would flag it as noisy, so it is at that limit. None of the 27 listed objects brighter than V 22 came out at 7.5. The three S32 1-3 boxes from the linker's 15:12 list:
+  - fast (836, 557), z 10.3: no peak of 6.5 or more in the box, either way.
+  - fast (1044, 563), z 9.5: no forward peak, two reversed (7.0 and 6.6).
+  - slow (731, 552), z 13.6: two forward peaks, z 6.9 at (1649, 886) and 6.5 at (1616, 770), and one reversed at 7.1. So the forward ones are what chance gives. Session P can test the orbits.
+  Depth is S/N 16 at V 20.5 below 2.7 px/day and 35 above, so an object of V 22 may be missed. **These misses do not rule the three peaks out.**
+- **No more far-from-opposition fields from me.** Three took 52 minutes and only their slow range could be run. From here I go through `ORDER-N.csv`, and take a linker field only if it is in a normal position.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -44,10 +50,11 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 inj
 | S8 1-2 | fast | 43 / 10 / 5 | 48 / 4 / 1 | 31 37 40 | 22.1 22.2 22.2 | 1 of 1 | 11.4 |  |
 | S8 1-2 | slow | 9 / 3 / 2 | 8 / 2 / 1 | 18 31 39 | 21.6 22.0 22.0 | 1 of 1 | 2.4 |  |
 | S45 4-2 | slow | 50 / 9 / 1 | 45 / 6 / 1 | 18 37 |  | 1 of 1 | 11.5 |  |
+| S43 4-2 | slow | 52 / 14 / 4 | 69 / 23 / 10 | 16 35 |  | 0 of 20 | 11.1 |  |
 
 - Sum, fast, 5 fields, at 6.5 / 7 / 7.5 / 8: forward 240 / 35 / 13 / 4, reversed 210 / 12 / 1 / 0
 - Sum, slow, 5 fields, at 6.5 / 7 / 7.5 / 8: forward 42 / 13 / 9 / 9, reversed 28 / 4 / 1 / 0
-- Sum, slow, 3 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 143 / 41 / 8 / 3, reversed 133 / 29 / 7 / 1
+- Sum, slow, 4 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 195 / 55 / 12 / 4, reversed 202 / 52 / 17 / 4
 - Sum, fast, 1 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 26 / 8 / 4 / 3, reversed 9 / 0 / 0 / 0
 
 ## Peaks at z >= 7.5
@@ -98,3 +105,17 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S8 1-2 | slow | rev | 1260.3, 1151.8 | 1529.71 | 3.74, 0.22 | 54.1 | 7.6 | 22.8 | 0.86 | - | Uneven: two single bins of S/N 10 and 6 |
 | S45 4-2 | slow | fwd | 1145.8, 127.9 | 2538.07 | 1.29, 3.31 | 18.1 | 19.7 | 21.7 | 0.84 | (514312) 2016 AE193 V 21.3 |  |
 | S45 4-2 | slow | rev | 339.9, 695.9 | 2538.07 | -1.32, -1.29 | 19.6 | 7.6 | 22.4 | 0.85 | - | Stretched along the detector column, near a bright star |
+| S43 4-2 | slow | fwd | 425.3, 67.1 | 2486.55 | 0.98, -0.67 | 20.3 | 8.5 | 22.6 | 0.86 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | fwd | 159.4, 568.4 | 2486.55 | -1.40, -1.00 | 21.1 | 7.7 | 22.5 | 0.83 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | fwd | 434.3, 660.1 | 2486.55 | 1.48, -1.81 | 21.1 | 7.8 | 22.8 | 0.87 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | fwd | 973.2, 383.6 | 2486.55 | 0.01, -1.43 | 43.0 | 7.6 | 22.3 | 0.88 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 412.0, 35.9 | 2486.55 | 1.00, 1.19 | 29.7 | 8.6 | 22.4 | 0.87 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 1124.0, 2044.2 | 2486.55 | -1.87, -0.02 | 22.0 | 8.2 | 22.0 | 0.83 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 637.6, 1963.3 | 2486.55 | -0.31, 1.03 | 19.5 | 8.2 | 22.5 | 0.79 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 663.2, 620.8 | 2486.55 | -1.57, 0.81 | 20.3 | 8.0 | 22.9 | 0.84 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 133.0, 7.8 | 2486.55 | -0.64, 2.13 | 33.1 | 7.9 | 22.4 | 0.87 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 290.6, 604.0 | 2486.55 | -0.27, 2.49 | 17.7 | 7.8 | 22.8 | 0.84 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 1026.1, 705.1 | 2486.55 | -1.15, 1.59 | 33.7 | 7.8 | 22.6 | 0.79 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 1059.4, 2017.7 | 2486.55 | -1.03, 0.22 | 25.7 | 7.7 | 22.5 | 0.89 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 232.6, 205.6 | 2486.55 | -2.31, 2.95 | 20.0 | 7.5 | 22.2 | 0.91 | - | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | rev | 1026.4, 672.5 | 2486.55 | -1.05, 2.35 | 26.9 | 7.5 | 22.5 | 0.86 | - | Probably chance or star residue: 4 forward against 10 reversed here |

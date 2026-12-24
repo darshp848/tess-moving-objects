@@ -1,12 +1,12 @@
 # SURVEY, worker N
 
-Written 15:45 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 16:03 UTC, 24 December 2026. DRAFT, made while the survey runs.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
 ## Fields done
 
-**Part C: 5 CCD-sectors, 673 square degrees** summed over sectors, 671 square degrees of different sky (from the pointing in the images). Another 3 second-epoch fields, 403 square degrees, are counted apart, because they were chosen for peaks already seen.
+**Part C: 5 CCD-sectors, 673 square degrees** summed over sectors, 671 square degrees of different sky (from the pointing in the images). Another 4 second-epoch fields, 538 square degrees, are counted apart, because they were chosen for peaks already seen.
 
 Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of planted objects of V 20.5 in three speed groups (6 to 10, 10 to 14, 14 to 18 px/day; slow: 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "50% limit" is the V at which half of the planted objects are found: the full blind test of Sector 22 camera 1 CCD 4 scaled by that S/N. It is an estimate, not a blind test in each field. "Known" counts listed objects brighter than V 22 that were on the CCD for more than 14 days, and how many came out at z 7.5 or more.
 
@@ -35,8 +35,9 @@ Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of pla
 | S47 1-4 | fast | 26:9 | 8:0 | 4:0 | 3:0 | 2:0 | 29 / 33 / 37 | 22.1 / 22.1 / 22.2 | 2 of 2 | no |
 | S47 1-4 | slow | 5:1 | 3:0 | 2:0 | 2:0 | 2:0 | 18 / 27 / 31 | 21.5 / 21.8 / 21.8 | 2 of 2 | no |
 | S45 4-2 | slow | 50:45 | 9:6 | 1:1 | 1:0 | 1:0 | 18 / 37 | 21.6 / 22.2 | 1 of 1 | no |
+| S43 4-2 | slow | 52:69 | 14:23 | 4:10 | 1:3 | 0:0 | 16 / 35 | 21.5 / 22.1 | 0 of 27 | no |
 
-**1 to 6 px/day, 3 fields:** 143:133 at 6.5, 41:29 at 7, 8:7 at 7.5, 3:1 at 8, 3:0 at 9. Median 50% limits 21.53 / 21.82 / 21.79. Known objects found 3 of 5.
+**1 to 6 px/day, 4 fields:** 195:202 at 6.5, 55:52 at 7, 12:17 at 7.5, 4:4 at 8, 3:0 at 9. Median 50% limits 21.53 / 21.82 / 21.79. Known objects found 3 of 32.
 
 **6 to 18 px/day, 1 field:** 26:9 at 6.5, 8:0 at 7, 4:0 at 7.5, 3:0 at 8, 2:0 at 9. Median 50% limits 22.06 / 22.07 / 22.16. Known objects found 2 of 2.
 
@@ -52,17 +53,21 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S34 1-4 | slow | 1145.5, 1993.6 | 2241.444 | 118.3475 3.3039 | 3.56, 0.20 | 3.6 | 42.8 | 10.0 | 22.5 | 0.69 | **Fits one orbit with S7 1-4 slow (336, 1813)** z 11.3 (session P: r 42.4, a 43.6, e 0.03, i 26.0), in the box written before loading. **Very probably TESS TNO-8** of Han et al. 2026 (a 43.9, e 0.10, i 25.9, r 42.2), so already published |
 | S9 1-1 | fast | 313.4, 692.8 | 1556.047 | 152.5241 -16.2913 | -7.93, -1.90 | 8.2 | 22.1 | 9.9 | 22.6 | 0.90 | **Star-like, steady growth, equal in both orbits (S/N 7.0 and 7.0), all eight segments positive.** RA 152.5241, Dec -16.2913, 158.6"/day toward 285 deg. No match in the pipeline list. For session K and the linker. No catalogued asteroid to V 22.5 crosses its path |
 | S47 1-4 | fast | 1282.7, 1127.3 | 2593.379 | 126.7345 31.7540 | -16.67, -0.54 | 16.7 | 5.6 | 8.6 | 22.4 | 0.95 | Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K |
+| S43 4-2 | slow | 425.3, 67.1 | 2486.545 | 75.5490 20.6421 | 0.98, -0.67 | 1.2 | 20.3 | 8.5 | 22.6 | 0.86 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S34 1-4 | slow | 1666.9, 1962.4 | 2241.444 | 115.5119 4.1602 | 3.42, 0.24 | 3.4 | 54.4 | 8.2 | 22.6 | 0.82 | **Possible link with S7 1-4 slow (784, 1742)** z 8.4 (session P: r 45.4 +- 0.3, a 47.0, e 0.05, i 30.9; c1 0.027), in the box written before loading. No firm known object (session K). RA 115.5119, Dec +4.1602 |
 | S43 4-3 | slow | 37.7, 468.4 | 2486.544 | 97.4592 12.1300 | 0.78, -0.49 | 0.9 | 23.2 | 7.9 | 21.7 | 0.78 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 1026.2, 1937.3 | 2486.544 | 89.0671 17.6924 | -1.35, -0.46 | 1.4 | 22.9 | 7.9 | 22.7 | 0.74 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S8 1-2 | fast | 442.9, 536.8 | 1529.709 | 142.0785 -13.6554 | -14.63, 2.28 | 14.8 | 10.2 | 7.8 | 22.4 | 0.89 | Uneven: the first four parts hold broad light beside the track. Weak. For session K |
 | S37 1-2 | fast | 610.1, 1333.2 | 2319.939 | 198.2809 -32.0676 | -16.39, -5.01 | 17.1 | 9.0 | 7.8 | 22.5 | 0.83 | Probable artefact: smeared, two of six parts carry it |
+| S43 4-2 | slow | 434.3, 660.1 | 2486.545 | 79.0716 20.8202 | 1.48, -1.81 | 2.3 | 21.1 | 7.8 | 22.8 | 0.87 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S8 1-2 | fast | 494.5, 1452.2 | 1529.709 | 144.1533 -8.7986 | -15.93, -4.91 | 16.7 | 7.4 | 7.8 | 22.7 | 0.92 | Star-like, growth in both orbits, no star residue seen. But a reversed peak of 7.5 in this field looks the same. For session K and the linker |
 | S43 4-3 | slow | 1323.4, 479.2 | 2486.544 | 97.9581 19.2364 | -0.14, -2.52 | 2.5 | 20.7 | 7.7 | 22.1 | 0.91 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S9 1-1 | fast | 596.4, 1829.7 | 1556.047 | 156.8372 -11.1852 | -17.94, -3.01 | 18.2 | 7.1 | 7.7 | 21.5 | 0.83 | Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px |
 | S47 1-4 | fast | 284.1, 685.9 | 2593.379 | 119.4747 30.6404 | -12.77, 0.55 | 12.8 | 6.9 | 7.7 | 22.5 | 0.92 | Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance |
 | S43 4-3 | slow | 52.4, 1319.5 | 2486.544 | 92.6409 12.2273 | -1.19, -1.12 | 1.6 | 17.0 | 7.7 | 22.7 | 0.90 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S9 1-1 | fast | 1352.9, 1163.4 | 1556.047 | 159.1602 -16.5735 | -17.17, 1.18 | 17.2 | 4.7 | 7.7 | 22.8 | 0.88 | **Drop: asteroid (32451) 2000 SP25, V 19.3, lies on the path for 0.6 days** near day 1562 and gives most of the S/N |
+| S43 4-2 | slow | 159.4, 568.4 | 2486.545 | 78.3865 22.3694 | -1.40, -1.00 | 1.7 | 21.1 | 7.7 | 22.5 | 0.83 | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | 973.2, 383.6 | 2486.545 | 77.7009 17.6641 | 0.01, -1.43 | 1.4 | 43.0 | 7.6 | 22.3 | 0.88 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S37 1-2 | fast | 1393.3, 1916.7 | 2319.939 | 204.6534 -30.5044 | -17.01, -1.92 | 17.1 | 4.1 | 7.6 | 22.8 | 0.96 | Weak: growth in steps, two single bins of S/N 9 and 7 |
 | S8 1-2 | fast | 1052.4, 70.1 | 1529.709 | 144.5754 -17.1540 | -11.33, 3.91 | 12.0 | 11.9 | 7.6 | 22.7 | 0.92 | Star-like but weak, growth in both orbits. For session K and the linker |
 | S34 1-4 | fast | 667.0, 423.2 | 2241.414 | 123.2460 11.4341 | 14.40, 3.64 | 14.9 | 13.6 | 7.5 | 22.0 | 0.86 | Probable artefact: broad smear along the motion, uneven growth |
@@ -93,29 +98,66 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S43 4-3 | slow | (463368) Eurytus | 21.2 | 1.9 | 23.2 | no peak |
 | S43 4-3 | slow | P/2015 M2 (PANSTARRS) | 22.0 | 3.7 | 7.9 | no peak |
 | S9 1-1 | slow | 2024 GF30 | 21.7 | 4.2 | 35.3 | no peak |
+| S43 4-2 | slow | (13062) Podarkes | 18.8 | 4.4 | 5.1 | no peak |
+| S43 4-2 | slow | (100475) 1996 TZ36 | 20.4 | 4.9 | 5.1 | no peak |
+| S43 4-2 | slow | (226053) 2002 GD118 | 20.4 | 4.1 | 5.0 | no peak |
+| S43 4-2 | slow | (124021) 2001 FT110 | 20.4 | 5.9 | 3.3 | no peak |
+| S43 4-2 | slow | (72381) 2001 CM10 | 20.5 | 4.0 | 3.5 | no peak |
+| S43 4-2 | slow | (99617) 2002 GF82 | 20.5 | 6.1 | 3.4 | no peak |
+| S43 4-2 | slow | (129207) 2005 ND41 | 20.6 | 5.4 | 5.0 | no peak |
+| S43 4-2 | slow | (141523) 2002 EQ149 | 20.6 | 5.3 | 5.0 | no peak |
+| S43 4-2 | slow | (131390) 2001 KN55 | 20.6 | 5.9 | 3.0 | no peak |
+| S43 4-2 | slow | (117147) 2004 PZ97 | 20.8 | 4.4 | 3.3 | no peak |
+| S43 4-2 | slow | (175471) 2006 QA138 | 20.8 | 6.2 | 5.1 | no peak |
+| S43 4-2 | slow | (195505) 2002 GT179 | 20.9 | 5.8 | 4.9 | no peak |
+| S43 4-2 | slow | (138031) 2000 DK9 | 21.1 | 6.2 | 5.1 | no peak |
+| S43 4-2 | slow | (90075) 2002 VU94 | 21.1 | 6.0 | 3.2 | no peak |
+| S43 4-2 | slow | (188562) 2004 TA118 | 21.1 | 6.3 | 3.2 | no peak |
+| S43 4-2 | slow | (201137) 2002 JJ97 | 21.1 | 6.1 | 2.9 | no peak |
+| S43 4-2 | slow | (315933) 2008 SR275 | 21.1 | 5.1 | 4.9 | no peak |
+| S43 4-2 | slow | (321138) 2008 UY152 | 21.2 | 6.4 | 5.1 | no peak |
+| S43 4-2 | slow | (165634) 2001 FA171 | 21.2 | 4.8 | 3.2 | no peak |
+| S43 4-2 | slow | (196081) 2002 TO84 | 21.4 | 5.5 | 3.7 | no peak |
+| S43 4-2 | slow | (435645) 2008 SY224 | 21.8 | 5.5 | 4.9 | no peak |
+| S43 4-2 | slow | (510519) 2012 BB155 | 21.9 | 5.7 | 5.1 | no peak |
+| S43 4-2 | slow | (589420) 2009 WQ149 | 21.9 | 6.1 | 5.0 | no peak |
+| S43 4-2 | slow | (263080) 2007 RU226 | 21.9 | 5.7 | 5.2 | no peak |
+| S43 4-2 | slow | (438741) 2008 TG116 | 21.9 | 5.6 | 5.1 | no peak |
+| S43 4-2 | slow | (651732) 2013 EZ75 | 21.9 | 4.5 | 5.1 | no peak |
+| S43 4-2 | slow | (637566) 2015 HU152 | 21.9 | 4.9 | 5.0 | no peak |
 
 ## Reversed peaks with z of 7.5 or more
 
 | Field | Range | x, y | BTJD | vx, vy | px/day | delta au | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
+| S43 4-2 | slow | 412.0, 35.9 | 2486.545 | 1.00, 1.19 | 1.6 | 29.7 | 8.6 | 22.4 | 0.87 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S43 4-3 | slow | 1073.1, 669.8 | 2486.544 | 1.12, -0.12 | 1.1 | 17.0 | 8.4 | 22.4 | 0.89 | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-2 | slow | 1124.0, 2044.2 | 2486.545 | -1.87, -0.02 | 1.9 | 22.0 | 8.2 | 22.0 | 0.83 | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | 637.6, 1963.3 | 2486.545 | -0.31, 1.03 | 1.1 | 19.5 | 8.2 | 22.5 | 0.79 | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | 663.2, 620.8 | 2486.545 | -1.57, 0.81 | 1.8 | 20.3 | 8.0 | 22.9 | 0.84 | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | 133.0, 7.8 | 2486.545 | -0.64, 2.13 | 2.2 | 33.1 | 7.9 | 22.4 | 0.87 | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | 290.6, 604.0 | 2486.545 | -0.27, 2.49 | 2.5 | 17.7 | 7.8 | 22.8 | 0.84 | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | 1026.1, 705.1 | 2486.545 | -1.15, 1.59 | 2.0 | 33.7 | 7.8 | 22.6 | 0.79 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S43 4-3 | slow | 1363.6, 421.1 | 2486.544 | 0.14, 2.23 | 2.2 | 20.5 | 7.8 | 22.4 | 0.84 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 830.3, 1951.7 | 2486.544 | 1.82, -0.56 | 1.9 | 18.0 | 7.7 | 22.4 | 0.92 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 504.4, 685.0 | 2486.544 | -0.94, -0.08 | 0.9 | 23.8 | 7.7 | 22.7 | 0.79 | Probably chance: crowded field, 5 forward against 6 reversed |
+| S43 4-2 | slow | 1059.4, 2017.7 | 2486.545 | -1.03, 0.22 | 1.0 | 25.7 | 7.7 | 22.5 | 0.89 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S8 1-2 | slow | 1260.3, 1151.8 | 1529.712 | 3.74, 0.22 | 3.7 | 54.1 | 7.6 | 22.8 | 0.86 | Uneven: two single bins of S/N 10 and 6 |
 | S45 4-2 | slow | 339.9, 695.9 | 2538.067 | -1.32, -1.29 | 1.8 | 19.6 | 7.6 | 22.4 | 0.85 | Stretched along the detector column, near a bright star |
 | S43 4-3 | slow | 779.2, 1080.6 | 2486.544 | 2.74, 0.90 | 2.9 | 22.3 | 7.5 | 22.5 | 0.90 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S8 1-2 | fast | 1703.1, 1758.9 | 1529.709 | 11.32, -2.55 | 11.6 | 9.2 | 7.5 | 22.7 | 0.89 | Looks like a point source with steady growth: what chance can give at this level. Two faint asteroids cross its path for 0.1 days |
+| S43 4-2 | slow | 1026.4, 672.5 | 2486.545 | -1.05, 2.35 | 2.6 | 26.9 | 7.5 | 22.5 | 0.86 | Probably chance or star residue: 4 forward against 10 reversed here |
+| S43 4-2 | slow | 232.6, 205.6 | 2486.545 | -2.31, 2.95 | 3.7 | 20.0 | 7.5 | 22.2 | 0.91 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S43 4-3 | slow | 36.4, 463.8 | 2486.544 | 1.07, 0.82 | 1.3 | 47.0 | 7.5 | 21.8 | 0.80 | Probably chance: crowded field, 5 forward against 6 reversed |
 
 ## Claimed but not finished
 
-S43 4-2.
+S5 1-1.
 
 ## Problems
 
-- **S43 4-3, fast range not searched.** Far from opposition the fast grid there has about 258,000 tracks per tile, ten times the normal number, and the search did not fit in 16 GB. Only the slow range ran (an option of the pipeline).
-- **S43 4-3, slow range, says little.** The field is crowded and gives as many peaks backward as forward. (463368) Eurytus, V 21.2, was not found there. The peak it was meant to test (S6 1-4 fast, 960, 1072) stays open.
+- **S43 4-2, S43 4-3 and S45 4-2: fast range not searched.** Far from opposition the fast grid has up to 270,000 tracks per tile, ten times the normal number, and the search did not fit in 16 GB. Only the slow range ran (an option of the pipeline).
+- **S43 4-2 and S43 4-3 say little in the slow range too.** They give as many peaks backward as forward, or more. In S43 4-2 none of 27 listed objects brighter than V 22 reached z 7.5. The peaks they were meant to test could be missed there. The one from S6 1-4 (960, 1072) was settled elsewhere: worker D has it in Sector 46 (z 11.4) and the lead confirmed it from the ground.
 - My driver leaves out fields of Sectors 56 and later that the linker names. The pipeline's own list of known objects ends at Sector 55, and one such field takes about 45 minutes here.
 
 - **The reversed count is not a fair measure of chance in the fast range.** The review session found that crossing asteroids lift forward tracks at 14 px/day and more, but not reversed ones (`ALERT-FABLE.md` on `fable-review`). Its rate from shuffled images is about 1.2 false forward peaks per field at z 7.5 or more. So the surplus of forward over reversed peaks above must not be read as real objects, and no fast peak under about z 9 is called strong here. In the slow range the reversed count is fair as far as that session tested.

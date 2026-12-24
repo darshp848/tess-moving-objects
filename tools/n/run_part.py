@@ -77,6 +77,7 @@ def nextfield(bad):
     for k in F + w + order():
         if k in bad or (outdir(k) / (name(k) + '_slow.json')).exists(): continue
         if k in T: continue
+        if k not in INLIST and k not in F and modes(k): bad.add(k); say(name(k), 'far from opposition, left out (NOTES-N.md, 16:03)'); continue
         return k
 
 
