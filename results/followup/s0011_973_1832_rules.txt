@@ -118,3 +118,41 @@ Thu Dec 24 15:25:20 UTC 2026 Rule 5, first images. 1 March 2021 i (202 s) and 2 
 RULE 6 (diffuse light, deep images), before any wide-filter map of these images: 1 and 2 March 2021 i, places as in rule 5. Star-like sources masked, background mesh 70 arcsec, filters sigma 2, 3.5, 5 arcsec. Pass: on one orbit of the cloud a sum above 99% of 300 common offsets and S/N >= 3 on both nights. Injected V 21.6 (i 21.25) with sigma 1, 2, 4, 6 arcsec shows the reach.
 Thu Dec 24 15:36:51 UTC 2026 Seen in a plain look at the 2 March 2021 image (smoothed 1.3 arcsec): a faint glow, some 10 arcsec wide, inside the cloud of places and absent on 1 March at the same sky. This look came before the rule 6 score was cleaned (its star mask was too small: injected sources changed nothing). RULE 6b, before the difference images are made: 1 March minus 2 March at the same sky, seeing matched by smoothing, scaled on stars. The object must be a positive glow at its place on 1 March and a negative one 221 arcsec west at its place on 2 March, both on one orbit of the cloud, S/N >= 5 each with a sigma 2 to 5 arcsec filter, compared with 300 offsets.
 Thu Dec 24 15:37:15 UTC 2026 RESULT 6b: 1 March minus 2 March: glow at the place on 2 March (S/N 3.7 to 4.6, about 30 arcsec long east to west) and a weaker one on 1 March (2.9 to 3.5), on one orbit of the cloud; lower of the two 3.0 / 2.9 / 3.5 for filters of 1.2 / 2.5 / 4 arcsec, 300 offsets reach 2.6 / 2.8 / 3.5 at most, p 0.004 / 0.004 / 0.007. The written threshold (5 on each night) is NOT met: fail by the rule, but a reason to look at more images. Places: 1 March RA 200.7298 Dec -31.0572, 2 March RA 200.6678 Dec -31.0566.
+
+Thu Dec 24 15:38:45 UTC 2026
+RULE 7, written before any reference-subtracted map of these nights was made. Orbit: both TESS tracks plus the two glow places of March 2021 (3 and 4 arcsec errors):
+chi2 3.76 [3.8, 3.8, 3.8] {'q': (16.711, 16.624, 16.665, 16.758, 16.799), 'e': (1.002, 0.998, 1.0, 1.005, 1.007), 'i': (151.402, 151.395, 151.398, 151.405, 151.409), 'node': (70.326, 70.314, 70.319, 70.334, 70.34), 'peri': (189.092, 188.266, 188.637, 189.535, 189.935), 'r': (17.508, 17.47, 17.489, 17.528, 17.545)}
+c4d_190215_074213 g RA 217.13490 Dec -30.47836  1 sigma 21.6 x 2.8
+c4d_190227_092325 i RA 216.57419 Dec -30.60048  1 sigma 19.7 x 2.8
+c4d_190715_015919 z RA 207.02786 Dec -28.47888  1 sigma 14.6 x 2.3
+c4d_170406_040158 z RA 230.91689 Dec -28.28266  1 sigma 132.1 x 6.2
+c4d_170406_040556 z RA 230.91668 Dec -28.28266  1 sigma 132.1 x 6.2
+c4d_170407_054933 z RA 230.83409 Dec -28.28148  1 sigma 131.5 x 6.2
+c4d_170407_084505 r RA 230.82451 Dec -28.28131  1 sigma 131.5 x 6.2
+c4d_170407_084635 g RA 230.82442 Dec -28.28131  1 sigma 131.5 x 6.2
+c4d_170407_090227 r RA 230.82357 Dec -28.28129  1 sigma 131.5 x 6.2
+c4d_170407_090356 g RA 230.82347 Dec -28.28129  1 sigma 131.5 x 6.2
+c4d_180523_044748 z RA 218.25306 Dec -29.08447  1 sigma 33.2 x 4.2
+c4d_180523_044935 z RA 218.25295 Dec -29.08445  1 sigma 33.2 x 4.2
+c4d_180523_045122 z RA 218.25285 Dec -29.08442  1 sigma 33.2 x 4.2
+c4d_180523_045310 i RA 218.25274 Dec -29.08440  1 sigma 33.2 x 4.2
+c4d_180523_045458 i RA 218.25263 Dec -29.08437  1 sigma 33.2 x 4.2
+c4d_180523_045645 i RA 218.25253 Dec -29.08435  1 sigma 33.2 x 4.2
+c4d_180523_045832 r RA 218.25243 Dec -29.08432  1 sigma 33.2 x 4.2
+c4d_180523_050003 r RA 218.25234 Dec -29.08430  1 sigma 33.2 x 4.2
+c4d_180523_050134 r RA 218.25225 Dec -29.08428  1 sigma 33.2 x 4.2
+c4d_180523_050305 g RA 218.25217 Dec -29.08426  1 sigma 33.2 x 4.2
+c4d_180523_050426 g RA 218.25209 Dec -29.08424  1 sigma 33.2 x 4.2
+c4d_180523_050547 g RA 218.25201 Dec -29.08422  1 sigma 33.2 x 4.2
+c4d_180713_004850 r RA 214.95822 Dec -28.06497  1 sigma 18.6 x 4.9
+c4d_180713_005044 r RA 214.95816 Dec -28.06494  1 sigma 18.6 x 4.9
+c4d_190814_002000 z RA 206.64929 Dec -28.09261  1 sigma 14.9 x 2.2
+c4d_200202_082433 r RA 209.69462 Dec -30.81139  1 sigma 4.3 x 2.2
+c4d_200202_082532 r RA 209.69460 Dec -30.81140  1 sigma 4.3 x 2.2
+c4d_210725_233551 g RA 192.69727 Dec -27.91834  1 sigma 8.9 x 3.6
+c4d_210725_233651 g RA 192.69727 Dec -27.91833  1 sigma 8.9 x 3.6
+c4d_220628_224403 r RA 186.62999 Dec -27.77617  1 sigma 39.3 x 4.4
+c4d_220629_224629 r RA 186.61335 Dec -27.75280  1 sigma 39.4 x 4.4
+c4d_230416_061739 r RA 183.87736 Dec -29.05886  1 sigma 72.2 x 4.5
+c4d_240115_072224 r RA 183.41616 Dec -28.88542  1 sigma 95.2 x 5.2
+Nights: 15 Feb 2019 g, 27 Feb 2019 i, 23 May 2018 (z, r, g; nine exposures, moved together with the object), 2 Feb 2020 r. Each image minus same-band images of other nights at the same sky (scaled on stars, seeing matched); where none exists the stars are masked only. Filters sigma 1.2, 2.5, 4 arcsec. Statistic: sum of the S/N of the nights on one orbit, over 2000 orbits. Control: 300 common offsets of 20 to 120 arcsec. Pass: p < 0.01 for the best filter (the same choice is made for the controls) and S/N >= 3 on at least two nights on that orbit. Disclosure: the places of 15 and 27 Feb were searched before with other filters (rules 3 and 4: sum 5.7, controls median 5.6). The night of 23 May 2018 and 2 Feb 2020 were not (except a star-like search of two r exposures).

@@ -1,0 +1,7 @@
+record ZTF orbit: {'a': 54.3208, 'e': 0.3548, 'i': 16.8845, 'q': 35.0454, 'node': 304.7744, 'peri': 116.4756, 'M': 352.4585, 'r': 35.4422}
+my 2018 DECam positions minus the record ZTF orbit: E [0.36 0.37 0.56 0.4 ] N [ 0.02 -0.04  0.1  -0.12]
+TESS track minus the record ZTF orbit: E [ 4.3  2.8  1.6  0.9  1.1 -0.1 -0.8 -0.8  0.2] N [-2.2 -1.6 -1.5 -1.6 -1.9 -2.1 -2.6 -3.3 -4.2] max 4.8
+my fit, DECam 2018 + TESS, fresh starts: [(np.float64(4.1), 45), (np.float64(4.1), 28), (np.float64(4.1), 60), (np.float64(4.1), 35)] {'a': 56.3773, 'e': 0.4015, 'i': 16.8896, 'q': 33.7437, 'node': 304.6477, 'peri': 132.4709, 'M': 346.8074, 'r': 35.3472}
+  sigma {'a': 16.1909, 'e': 0.1052, 'i': 0.009, 'q': 2.405, 'node': 0.2204, 'peri': 26.558, 'r': 0.1875}
+2014-08-13 from DECam 2018 + TESS (mine): predicted 27.24446 29.44442, 1 sigma 743.6 x 4.6 arcsec PA 67; 2014 source minus predicted E -332.09 N -145.46; chi2 0.53 (95%: 5.99, 99.7%: 11.8)
+2014 source minus the record ZTF orbit (my integrator): E 4.05 N 1.21

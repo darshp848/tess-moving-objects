@@ -1,0 +1,18 @@
+catalogue bodies compared: 13392 of 1607089
+===== s18
+  JD 2458672.5 r 35.48 au (bary frame): nearest [('2012 UL177', 'dist 1.44 au', 'angle 2.08 deg', 'a 40.9 e 0.12 U 4 arc 2008-2021'), ('2012 UN177', 'dist 1.45 au', 'angle 1.86 deg', 'a 43.5 e 0.16 U 3 arc 2009-2021'), ('2012 UJ177', 'dist 2.62 au', 'angle 3.38 deg', 'a 55.5 e 0.43 U 5 arc 2011-2013')]
+  JD 2459408.5 r 35.30 au (bary frame): nearest [('2012 UN177', 'dist 1.79 au', 'angle 2.34 deg', 'a 43.5 e 0.16 U 3 arc 2009-2021'), ('2012 UL177', 'dist 1.88 au', 'angle 2.79 deg', 'a 40.9 e 0.12 U 4 arc 2008-2021'), ('2011 UR411', 'dist 2.56 au', 'angle 4.13 deg', 'a 62.6 e 0.44 U 5 arc 2011-2015')]
+  JD 2460144.5 r 35.17 au (bary frame): nearest [('2011 UR411', 'dist 1.41 au', 'angle 2.29 deg', 'a 62.6 e 0.44 U 5 arc 2011-2015'), ('2012 UN177', 'dist 2.21 au', 'angle 3.00 deg', 'a 43.5 e 0.16 U 3 arc 2009-2021'), ('2012 UL177', 'dist 2.34 au', 'angle 3.53 deg', 'a 40.9 e 0.12 U 4 arc 2008-2021')]
+  JD 2460848.5 r 35.09 au (bary frame): nearest [('2011 UR411', 'dist 0.68 au', 'angle 1.11 deg', 'a 62.6 e 0.44 U 5 arc 2011-2015'), ('2011 UR412', 'dist 2.30 au', 'angle 3.65 deg', 'a 50.5 e 0.32 U 5 arc 2011-2019'), ('2012 UN177', 'dist 2.64 au', 'angle 3.71 deg', 'a 43.5 e 0.16 U 3 arc 2009-2021')]
+  JD 2461392.5 r 35.05 au (helio frame): nearest [('2011 UR411', 'dist 1.08 au', 'angle 1.77 deg', 'a 62.6 e 0.44 U 5 arc 2011-2015'), ('2011 UR412', 'dist 1.73 au', 'angle 2.65 deg', 'a 50.5 e 0.32 U 5 arc 2011-2019'), ('2011 UU412', 'dist 2.14 au', 'angle 2.32 deg', 'a 39.3 e 0.17 U   arc 36 days')]
+  mine: a 54.26 e 0.354 i 16.88 node 304.79
+   by elements (states as heliocentric) score 1.1 (181868) 1999 CG119 a 49.52 e 0.293 i 16.72 node 304.35 r 37.8 U 5 1999-2021
+   by elements (states as heliocentric) score 1.8 2026 ER137 a 57.35 e 0.357 i 16.96 node 298.97 r 37.0 U 8 33 days
+   by elements (states as heliocentric) score 1.8 2016 FT59 a 59.26 e 0.262 i 16.46 node 300.62 r 43.7 U 9 2 days
+   by elements (states as heliocentric) score 2.0 2025 NA191 a 46.31 e 0.314 i 15.75 node 305.06 r 39.9 U 9 33 days
+   by elements (states as heliocentric) score 2.1 2023 PH5 a 61.58 e 0.417 i 15.39 node 304.29 r 35.9 U 5 2023-2025
+   supp score 1.4 {'name': 'NSC0266', 'mpc': '(181868) 1999 CG119', 'a': 48.88, 'e': 0.271, 'i': 16.6854, 'node': 304.2842, 'peri': 252.3866, 'H': 7.2, 'src': 'Giorgi Zenodo 25157200'}
+   supp score 2.5 {'name': 'HSC0761', 'mpc': '', 'a': 53.91, 'e': 0.4052, 'i': 14.6272, 'node': 301.9294, 'peri': 293.7577, 'H': 8.33, 'src': 'Giorgi Zenodo 25157200'}
+   supp score 2.7 {'name': 'HSC1066', 'mpc': '', 'a': 47.705, 'e': 0.2126, 'i': 16.053, 'node': 298.7305, 'peri': 79.527, 'H': 7.53, 'src': 'Giorgi Zenodo 25157200'}
+   supp score 2.8 {'name': '2025 LV5', 'mpc': '', 'a': 47.76299, 'e': 0.3009552, 'i': 14.500719, 'node': 305.349465, 'peri': 282.581552, 'H': None, 'src': 'SkyDex five-multifacility-detached-outer-tnos-decam-cfht'}
+   supp score 3.0 {'name': 'NSC0585', 'mpc': '(801004) 2014 NA66', 'a': 42.738, 'e': 0.21091, 'i': 16.0962, 'node': 307.4483, 'peri': 355.3788, 'H': 7.31, 'src': 'Giorgi Zenodo 25157200'}

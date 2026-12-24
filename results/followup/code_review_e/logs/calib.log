@@ -1,0 +1,6 @@
+p3 190601g g Gaia zero point 29.937 +- 0.003 (212 stars, scatter 0.04); header 29.371; object: 22.89 (free width) 23.13 (star width); record 23.06
+p3 190607g g Gaia zero point 29.830 +- 0.003 (196 stars, scatter 0.04); header 29.150; object: 23.10 (free width) 23.13 (star width); record 23.06
+p3 190731r r Gaia zero point 29.986 +- 0.002 (230 stars, scatter 0.02); header 30.131; object: 22.18 (free width) 22.14 (star width); record 22.15
+p1 180713g g Gaia zero point 29.874 +- 0.004 (97 stars, scatter 0.04); header 29.247; object: 22.13 (free width) 22.13 (star width); record 22.04
+p1 190606g g Gaia zero point 29.563 +- 0.006 (68 stars, scatter 0.05); header 29.037; object: 22.06 (free width) 22.12 (star width); record 22.06
+p1 230617r r Gaia zero point 29.794 +- 0.007 (36 stars, scatter 0.04); header 29.995; object: 21.63 (free width) 21.66 (star width); record None

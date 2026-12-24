@@ -7,6 +7,7 @@ SUP = json.load(open('/root/work/kd/supp.json'))
 OBJ = {}
 for k in ('p1', 'p2', 'p3'):
     F = json.load(open(f'/root/work/rev/fit13_{k}.json'))[k]; OBJ[k] = (np.array(F['Xj']), F['jd0'])
+_q = json.load(open('/root/work/rev/s18_myorbit.json')); OBJ['s18'] = (np.array(_q['X']), _q['jd0'])
 OBJ['z2'] = (np.array([-18.33218233717953, 41.469742891541785, 4.698145292554026, -0.0019278209635446544, -0.0008138361205891008, -0.0015545365585637248]), 2458503.629405514)
 w = lambda d: (d + 180) % 360 - 180
 def els(Y):

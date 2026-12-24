@@ -1,0 +1,7 @@
+181002a ls-dr10 decam-779928-S25 band z mid MJD 58393.24578 exp 80.0 tie E 0.00 N 0.05 (20 stars) S/N 14.6 mine 35.083429 32.142208 mine-record E 0.06 N -0.12 width/stars 1.01 mag(header zp) nan depth nan
+181002b ls-dr10 decam-779929-S30 band z mid MJD 58393.24703 exp 81.0 tie E 0.02 N 0.02 (24 stars) S/N 15.6 mine 35.083405 32.142190 mine-record E 0.11 N 0.04 width/stars 0.96 mag(header zp) nan depth nan
+181103 ls-dr10 decam-790272-S23 band r mid MJD 58425.18762 exp 91.0 tie E -0.05 N 0.06 (34 stars) S/N 16.8 mine 34.298563 31.977969 mine-record E 0.16 N -0.15 width/stars 0.85 mag(header zp) nan depth nan
+    other nights (of 8): [('c4d_181002_061504', 'z', 1.0, 0.7, np.float64(nan)), ('c4d_181017_045224', 'z', 0.3, 0.1, np.float64(nan)), ('c4d_181017_052548', 'z', 1.6, 1.3, np.float64(nan))]
+181104 ls-dr10 decam-790582-S23 band g mid MJD 58426.19309 exp 200.0 tie E -0.04 N 0.03 (28 stars) S/N 11.2 mine 34.272704 31.969821 mine-record E 0.17 N -0.03 width/stars 0.91 mag(header zp) nan depth nan
+140813 ls-dr10 decam-347513-N6 band z mid MJD 56882.40878 exp 138.0 tie E -0.00 N -0.00 (31 stars) S/N 14.0 mine 27.138573 29.404011 mine-record E 0.04 N 0.11 width/stars 1.06 mag(header zp) nan depth nan
+    other nights (of 8): [('c4d_180811_090647', 'g', 1.2, 0.4, np.float64(nan)), ('c4d_180811_090903', 'r', 1.5, 0.8, np.float64(nan)), ('c4d_181016_043538', 'z', -0.5, -0.6, np.float64(nan))]

@@ -6,7 +6,7 @@ T = orb.Traj(X, JD0, 2458150., 2461100.)
 def place(mjd):
     p, jd = orb.site_obs(mjd, *PAL); ra, de, r = T.sky(jd, p); return ra[:, 0], de[:, 0], r[:, 0]
 if __name__ == '__main__':
-    step = 6.; m = np.arange(58210., 61040., step); ra, de, _ = place(m); S = requests.Session(); S.headers['User-Agent'] = 'astro-review-client'
+    step = 6.; m = np.arange(float(sys.argv[1]), float(sys.argv[2]), step); ra, de, _ = place(m); S = requests.Session(); S.headers['User-Agent'] = 'astro-review-client'
     def q(k):
         for a in range(4):
             try:
@@ -18,7 +18,7 @@ if __name__ == '__main__':
         print('FAILED', m[k], err, flush=True); return None
     with cf.ThreadPoolExecutor(4) as ex: R = list(ex.map(q, range(len(m))))
     rows = [r for x in R if x for r in x]; bad = [float(m[k]) for k, x in enumerate(R) if x is None]
-    json.dump(dict(rows=rows, failed=bad), open('/root/work/rev/s18_rows.json', 'w')); print(len(rows), 'rows; failed windows', bad)
+    json.dump(dict(rows=rows, failed=bad), open('/root/work/rev/s18_rows_%s.json' % sys.argv[1], 'w')); print(len(rows), 'rows; failed windows', bad)
     mj = np.array([float(r['obsjd']) - 2400000.5 for r in rows]); 
     for a, b in ((58200, 58420), (58420, 58780), (58780, 59150), (59150, 59373.4), (59373.4, 59500), (59500, 59880), (59880, 60240), (60240, 60600), (60600, 61100)):
         s = (mj > a) & (mj <= b); print(a, b, int(s.sum()), {f: sum(1 for r, t in zip(rows, s) if t and r['filtercode'] == f) for f in ('zg', 'zr', 'zi')})
