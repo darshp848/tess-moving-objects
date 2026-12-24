@@ -17,6 +17,8 @@
 
 **Short-arc joint fit** (`tools/k/shortarc.py`, built 17:35 UTC): one orbit through five places of the TESS track and two places of a one-opposition catalog object where it was observed. Known answers: 2025 MT437 in S11 and S39 (chi2 0.1, 1.0) and 2026 GW20 in S33 (0.7), next candidate 81 or more. On moved tracks a fit with chi2 < 2 and an arc of 5 days or more still happens a few percent of the time, so a hit alone is "weak".
 
+Coverage at 19:01 UTC: 1321 of 1424 unmatched peaks that passed the cuts were fitted; 103 were not reached (highest z among them 16.6). Peaks rejected by the cuts were not fitted.
+
 **Reports added after the first fetch:** SkyDex commit 3d0ff33 (24 Dec 17:24 UTC). Its 7 new orbits were compared with all 1,387 unmatched peaks of that moment: no hit (`results/known-desk/newreports.json`).
 
 ## How to read "how sure"

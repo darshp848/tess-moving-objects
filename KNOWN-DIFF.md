@@ -2,6 +2,10 @@
 
 Newest first. Compared with the machine-readable files only (the `known` field and `_known.json`). A weak candidate is not a match. No verdict on what is real. Differences from prose in STATUS files are at the end, by hand.
 
+- 2026-12-24 19:04 UTC | s0106_1_2 fast (1789.0, 1648.4) z 7.05: desk has a weak candidate (358213) 2006 SL206 (NEAR: max 181.7 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 19:01 UTC | s0096_1_2 slow (1620.8, 1537.9) z 7.56: desk has a weak candidate TESS TNO-11 (tilt 22, dist 24.1) (same CCD and sector, distance and tilt agree; no position published; where several peaks of a field agree, at most one can be it); worker's files: nothing (search.known field list only).
+- 2026-12-24 19:01 UTC | s0106_1_2 fast (1072.2, 666.9) z 7.71: desk has a weak candidate 2021 TY30 (NEAR: max 133.6 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 19:01 UTC | s0096_1_2 slow (1728.2, 1502.7) z 9.22: desk has a weak candidate TESS TNO-11 (tilt 22, dist 24.1) (same CCD and sector, distance and tilt agree; no position published; where several peaks of a field agree, at most one can be it); worker's files: nothing (search.known field list only).
 - 2026-12-24 18:12 UTC | s0069_1_1 slow (1929.7, 1678.6) z 7.58: desk has a weak candidate TESS TNO-11 (tilt 22, dist 23.9) (same CCD and sector, distance and tilt agree; no position published; where several peaks of a field agree, at most one can be it); worker's files: nothing (search.known field list only).
 - 2026-12-24 18:12 UTC | s0069_1_1 slow (1719.6, 1410.6) z 8.15: desk has a weak candidate 2025 VS38 (NEAR: max 14.4 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 17:16 UTC | s0032_1_1 slow (559.6, 330.4) z 8.01: desk MATCH NSC0685 (1.4 px); worker's files: nothing (search.known field list only).
@@ -60,6 +64,8 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 | Identified by other sessions | `tools/k/identified.csv` | their ground orbits; marked "identified by another session", not re-tested here |
 
 **Short-arc joint fit** (`tools/k/shortarc.py`, built 17:35 UTC): one orbit through five places of the TESS track and two places of a one-opposition catalog object where it was observed. Known answers: 2025 MT437 in S11 and S39 (chi2 0.1, 1.0) and 2026 GW20 in S33 (0.7), next candidate 81 or more. On moved tracks a fit with chi2 < 2 and an arc of 5 days or more still happens a few percent of the time, so a hit alone is "weak".
+
+Coverage at 19:01 UTC: 1321 of 1424 unmatched peaks that passed the cuts were fitted; 103 were not reached (highest z among them 16.6). Peaks rejected by the cuts were not fitted.
 
 **Reports added after the first fetch:** SkyDex commit 3d0ff33 (24 Dec 17:24 UTC). Its 7 new orbits were compared with all 1,387 unmatched peaks of that moment: no hit (`results/known-desk/newreports.json`).
 

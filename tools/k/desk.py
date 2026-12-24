@@ -277,7 +277,7 @@ def main(D):
             own = sure == 'match' and name == q['name']
             if not own:
                 notes.append(f'desk own test: {sure}' + (f' {name} ({how})' if name else ''))
-                sure, name, how, chance = q['sure'], q['name'], 'identified by another session: ' + q['basis'], 'not calibrated'
+                sure, name, how, chance = q['sure'], q['name'], ('desk joint fit: ' if 'desk, tools/k/twotracks' in q['basis'] else 'identified by another session: ') + q['basis'], 'not calibrated'
                 best = None
         for lab, ff, x_, y_ in REVERSE:
             if ff == f and np.hypot(h['x'] - x_, h['y'] - y_) < 5 and lab in rev:
