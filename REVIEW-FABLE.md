@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## 13:55 UTC. Peak 4: a second outside review could not break it. One wording point
+## 13:51 UTC. Peak 4: a second outside review could not break it. One wording point
 **Tested** (reviewer agent with its own code, `review/peak4/README.md`): an orbit fitted to ZTF images before April 2021 only, with no TESS term, then frozen and summed over the later images with nothing left free; shifted and scrambled controls; the same sky one year earlier and later; motion inside seasons; the time and light-time path; the freedom of the fit; JPL's identification service; Pan-STARRS1 images of 2010 to 2014 at the frozen orbit, with a known object of like brightness first.
 **Came out.**
 - Held-out test: 550 ZTF images from April 2021 to September 2026 at the exact predicted place give S/N 26.0 (24.8 expected); the map maximum is 0.35 arcsec away; 196 shifted and 300 scrambled controls reach 3.1 at most. By filter, by season and by odd and even images it holds (7.0 to 23.9).
