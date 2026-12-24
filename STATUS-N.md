@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 14:46 UTC. 5 fields finished. Running S9 1-1.
+Updated 14:49 UTC. 5 fields finished. Running S9 1-1.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -48,7 +48,7 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S20 1-1 | slow | fwd | 331.0, 364.0 | 1855.70 | 4.60, 0.20 | 30.7 | 12.3 | 22.1 | 0.88 | - | **Known: P9c0002** (SkyDex, December 2026). Its published place at BTJD 1855.71 is 0.1 px from this track (session K, 13:36 UTC). Found blind here. Not our find |
 | S20 1-1 | slow | fwd | 534.1, 725.0 | 1855.70 | 3.81, 0.14 | 36.2 | 10.6 | 22.5 | 0.92 | - | Star-like, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1"/day toward 287 deg. Session K: no firm match (weak: GCT0463). **MIT found TESS TNO-3 on this CCD (38.6 au), and this path fits 36.2 au, so it is probably that object**; the paper gives no position |
 | S34 1-4 | fast | fwd | 667.0, 423.2 | 2241.41 | 14.40, 3.64 | 13.6 | 7.5 | 22.0 | 0.86 | - | Probable artefact: broad smear along the motion, uneven growth |
-| S34 1-4 | slow | fwd | 1145.5, 1993.6 | 2241.44 | 3.56, 0.20 | 42.8 | 10.0 | 22.5 | 0.69 | - |  |
+| S34 1-4 | slow | fwd | 1145.5, 1993.6 | 2241.44 | 3.56, 0.20 | 42.8 | 10.0 | 22.5 | 0.69 | - | **Fits one orbit with S7 1-4 slow (336, 1813)** z 11.3 (session P: r 42.4, a 43.6, e 0.03, i 26.0), in the box written before loading. **Very probably TESS TNO-8** of Han et al. 2026 (a 43.9, e 0.10, i 25.9, r 42.2), so already published |
 | S34 1-4 | slow | fwd | 1666.9, 1962.4 | 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | 0.82 | - | **Possible link with S7 1-4 slow (784, 1742)** z 8.4 (session P: r 45.4 +- 0.3, a 47.0, e 0.05, i 30.9; c1 0.027), in the box written before loading. No firm known object (session K). RA 115.5119, Dec +4.1602 |
 | S37 1-2 | fast | fwd | 375.5, 1525.5 | 2319.94 | -12.22, -0.99 | 17.8 | 23.4 | 21.6 | 0.93 | - | **Second sector of the S11 1-4 fast peak (z 27.0)**, in the box written before loading; the lead found it too and follows it up. Joint orbit backward, i 151 deg. No known object (session K) |
 | S37 1-2 | fast | fwd | 610.1, 1333.2 | 2319.94 | -16.39, -5.01 | 9.0 | 7.8 | 22.5 | 0.83 | - | Probable artefact: smeared, two of six parts carry it |

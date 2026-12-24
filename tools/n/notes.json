@@ -1,7 +1,7 @@
 {
  "s0020_1_1_slow_fwd_331_364": "**Known: P9c0002** (SkyDex, December 2026). Its published place at BTJD 1855.71 is 0.1 px from this track (session K, 13:36 UTC). Found blind here. Not our find",
  "s0020_1_1_slow_fwd_534_725": "Star-like, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1\"/day toward 287 deg. Session K: no firm match (weak: GCT0463). **MIT found TESS TNO-3 on this CCD (38.6 au), and this path fits 36.2 au, so it is probably that object**; the paper gives no position",
- "s0034_1_4_slow_fwd_1146_1994": "**Fits one orbit with S7 1-4 slow (336, 1813)** z 11.3 (session P: r 42.4, a 43.6, e 0.03, i 26.0), in the box written before loading. **Very probably TESS TNO-8** of Han et al. 2026 (a 43.9, e 0.10, i 25.9, r 42.2), so already published",
+ "s0034_1_4_slow_fwd_1145_1994": "**Fits one orbit with S7 1-4 slow (336, 1813)** z 11.3 (session P: r 42.4, a 43.6, e 0.03, i 26.0), in the box written before loading. **Very probably TESS TNO-8** of Han et al. 2026 (a 43.9, e 0.10, i 25.9, r 42.2), so already published",
  "s0034_1_4_slow_fwd_1667_1962": "**Possible link with S7 1-4 slow (784, 1742)** z 8.4 (session P: r 45.4 +- 0.3, a 47.0, e 0.05, i 30.9; c1 0.027), in the box written before loading. No firm known object (session K). RA 115.5119, Dec +4.1602",
  "s0034_1_4_fast_fwd_667_423": "Probable artefact: broad smear along the motion, uneven growth",
  "s0037_1_2_fast_fwd_375_1525": "**Second sector of the S11 1-4 fast peak (z 27.0)**, in the box written before loading; the lead found it too and follows it up. Joint orbit backward, i 151 deg. No known object (session K)",
