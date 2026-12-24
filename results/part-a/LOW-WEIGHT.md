@@ -15,12 +15,12 @@
 | over 50% | 333 | 140 | 32 | 269 / 34 / 0 |
 
 - All four reversed peaks of z >= 9 are in the first two rows. None of the 336 forward peaks with a known object is below 20%.
-- So 14 of the 48 unmatched forward peaks of z >= 9 belong to a class that has only shown false peaks so far.
+- So 13 of the 48 unmatched forward peaks of z >= 9 are in the class under 10%, where every peak that could be judged so far is a reversed one, that is, false.
 - With over half of the usual weight there is no reversed peak of z >= 9.
 
 **Why it passes (likely, not proven).** The test "at least 4 segments hold over 3% of the weight each" is relative to the track's own total. A track that runs almost wholly over pixels with next to no weight (saturated stars, CCD edge, dropped blocks) can meet it. S/N is then made from a few remaining, badly behaved pixels.
 
-**Limits.** The classes were chosen after looking at the peaks, so this is a description and not a tested cut. The edges 5, 10, 20 and 50% are round numbers. The same object seen in two sectors counts twice. A real object that is on the CCD for a short time also has low weight, but a share under 10% is less than the segment test would normally allow for that.
+**Limits.** The classes were chosen after looking at the peaks, so this is a description and not a tested cut. The edges 5, 10, 20 and 50% are round numbers. The same object seen in two sectors counts twice. A real object that is on the CCD for a short time also has low weight; no such object is among the known ones found so far.
 
 **Suggestion.** Before follow-up time is spent on a peak, look at its share. Leave out peaks under 10% in both directions when the pooled forward and reversed counts are compared, and say so. The list below is made again with `python -I tools/h/lowweight.py`.
 
