@@ -79,3 +79,21 @@ ORDER. (1) 15 September 2018, r then i. If more than one source passes, all are 
  (3) If (1) does not pass and the images are deep enough, this counts against the pair. The other nights are then still searched with the regions above; only sources of two or more nights on one orbit with TESS count.
 CONTROL. Known asteroids in the September 2018 exposure from JPL sb_ident: 463651 (V 21.4), 770459 (V 21.7), 2022 LS9 (V 21.8), 2024 SM51 (V 22.4). Those that lie on a CCD must be found by the same code within 1 arcsec of the JPL place.
 WORDS. One night: still "linked candidate". Two or more nights that pass: "confirmed from the ground". Nothing is sent to anyone.
+
+Entry 24 December 2026, 17:18 UTC: 15 September 2018 passed, r (S/N 9.4, 1 of 200 shifted regions) and i (S/N 12.4, 0 of 200). Refit with the TESS tracks. Places predicted BEFORE the next images were opened (arcsec half axes; at least 1):
+TESS + 2 ground places; chi2 2.11 dof 10 prob 0.9954 {'r': '18.4307 +- 0.0131', 'a': '22.2606 +- 0.0931', 'e': '0.3316 +- 0.0015', 'q': '14.8782 +- 0.0320', 'i': '30.1296 +- 0.0017', 'node': '7.9103 +- 0.0062'}
+  TESS residuals in sigma [0.2, -0.56, -0.31, 0.44, -0.3, 0.29, 0.39, 0.11, 0.13, -0.1, -0.06, -0.99]
+  ground residuals E,N arcsec [('180915_045614', -0.03, 0.04), ('180915_045813', 0.03, -0.04)]
+c4d_181108_014019 r RA 320.199996 Dec -42.349507 95% half axes 1.6 x 10.0 arcsec PA 117
+c4d_181109_004631 g RA 320.212328 Dec -42.319212 95% half axes 1.6 x 10.0 arcsec PA 118
+c4d_181022_011515 z RA 320.164201 Dec -42.844572 95% half axes 1.1 x 8.1 arcsec PA 107
+c4d_171017_030900 g RA 314.810492 Dec -45.486278 95% half axes 5.2 x 11.9 arcsec PA 62
+c4d_171016_025115 r RA 314.818335 Dec -45.512889 95% half axes 5.0 x 11.9 arcsec PA 62
+c4d_171016_024917 i RA 314.818348 Dec -45.512925 95% half axes 5.0 x 11.9 arcsec PA 62
+c4d_170927_005316 r RA 315.189195 Dec -45.944998 95% half axes 2.7 x 12.9 arcsec PA 59
+c4d_201125_020500 i RA 330.382571 Dec -35.644292 95% half axes 9.0 x 25.9 arcsec PA 76
+c4d_211118_010444 z RA 334.971517 Dec -32.244063 95% half axes 10.0 x 31.2 arcsec PA 72
+c4d_220702_084144 g RA 344.581716 Dec -27.891515 95% half axes 10.7 x 20.5 arcsec PA 60
+c4d_160922_235552 r RA 309.608826 Dec -48.185319 95% half axes 4.6 x 28.5 arcsec PA 64
+c4d_150911_004233 r RA 304.156501 Dec -50.204920 95% half axes 7.7 x 46.2 arcsec PA 68
+c4d_140718_041043 r RA 301.030772 Dec -51.982565 95% half axes 15.1 x 67.4 arcsec PA 71
