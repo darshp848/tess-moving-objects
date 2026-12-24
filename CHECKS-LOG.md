@@ -4,19 +4,29 @@
 
 ## To correct now
 
-**C1. A personal detail is in the public repository** (row 11). OPEN, partly fixed. A local Windows path holding the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`. `lead` removed it at 17:25 (commit 3c5699e). Still on: archive-hunt, asteroid-control, chip-gap, fable-followup, fable-followup-2, fable-review, fable-s11, identity-2, known-desk, linker, methods, refloor, speed, survey-d (first file only), survey-h, survey-j, survey-m, survey-n, three-sector, wider. Also in old commits of most branches, `lead` included; only a history rewrite and force push removes that, which is the owner's call. Not on `main`.
+**C1. A personal detail is in the public repository** (row 11). OPEN, partly fixed. A local Windows path holding the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`. Removed on `lead`, `asteroid-control`, `fable-s11` and `survey-m`. Still on 17 branches: archive-hunt, chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d (first file only), survey-h, survey-j, survey-n, three-sector, wider. Also in old commits of most branches; only a history rewrite and force push removes that, which is the owner's call. Not on `main`.
 
-**C4. `FINDINGS.md` (17:22), "Search for earlier discoveries"** (rows 5, 13). The page lists A14 to A26 but the search by the three sessions covered A1 to A13 only, and the known-object desk's reverse test covers A1 to A10. Add: "A14 to A26 have not been through this search; each has only the checks of the session that found it."
+**C7. `FINDINGS.md` (17:49), "The search in Gaia data"** (row 13). "A deeper search was still running" is out of date: it finished (`gaia: GAIA-REPORT.md`, 17:36) and added two known objects, nothing unlisted. Replacement for the last sentence: "A deeper search added two known objects and nothing unlisted. Of synthetic objects of G 18.5 to 20.4 it recovers about 92%. The densest Milky Way fields are searched less deeply."
 
-**C5. `FINDINGS.md`, "24 more signals match ... 18 of them are listed in part B"** (row 13). `lead: results/OBJECTS.md` (16:55) has 31 in part B and the report draft says 31. Use one number.
+**C8. `gaia: GAIA-REPORT.md`** (rows 3, 13): see `FINAL-CHECKS.md`, part A. The largest: "fewer than 1.0 false objects a sky (95%)" assumes that three unequal shares have the same false rate.
 
-**C6. `lead: REPORT.md` draft of 17:11** (rows 3, 13; in addition to `checker: FINAL-CHECK.md`, which I do not repeat):
-- "Planted objects were put into the raw images" is wrong. They were added to the hourly averaged, sky-subtracted images, before the stars were removed (`search/inject.py`, `search/load.py` lines 92 to 95; `PROTOCOL.md`, Completeness).
-- The depth table has no errors and does not say that V assumes V - T = 0.65. `FINDINGS.md` now gives V 22.1 from real known objects in both ranges and calls the planted slow value too bright for real objects; the report must say the same.
-- "About 1.2 false forward signals per field" is seven peaks in six shuffles of three fields: give "1.2 +- 0.5".
-- "Real objects tell the same story. RECOVERY": fast objects brighter than V 21 were missed 6 times in 36, slow ones 4 in 63. Do not give only the pooled "one in ten".
+**C9. `gaia: STATUS-GAIA.md` line 12** (row 5). Says Gaia's own table does not list 2013 AZ60. A subagent's query of the Gaia archive finds it in `gaiadr4.sso_source`, as are 2020 VF1 and 2019 UH12; they only lack a tag in the detection log. Replacement: "has no tag in `onboard_sso_af_detection`". (I did not repeat the query.)
 
-**Closed since round 1:** C2 (`lead: STATUS.md` now says the 2026 epoch is disputed and gives both numbers, 53f3d48; the heading of `s11_third_sector.md`, "TESS saw the object a third time", still stands above the later note). C3 (`FINDINGS.md` now covers A14 to A26).
+**C6. `lead: REPORT.md` draft of 17:11**: still the only version. Points in round 2 and in `checker: FINAL-CHECK.md` stand. I check the next version line by line.
+
+**Closed since round 2:** C4 (the search for earlier discoveries of A14 to A26 was made, 17:25 to 17:47, and `FINDINGS.md` says so; it found A22 to be very probably GCT0085 of G. Cerati). C5 (31 signals).
+
+## Round 3, 17:51 UTC
+
+Looked at: pushes from 17:28 to 17:51: `main` (FINDINGS), `gaia` final report, `safeguards`, `refloor`, `archive-hunt`, `survey-m`.
+
+- **Row 3.** The Gaia report's counts and completeness cells were recomputed from its CSV files by a subagent and hold; assumed inputs are listed in `FINAL-CHECKS.md`. `safeguards: SAFEGUARDS.md`: A1's orbit errors grow by 9 to 27% with chip-edge effects, orbit unchanged; A17, A23 and A25 have 0.11 or more chance of being two objects.
+- **Row 4.** No new paper citations checked this round.
+- **Row 5.** A14 to A26 now searched by the lead assistant (one match, A22). I did not repeat that search. Not covered there: unlinked sightings at the MPC, lists held closed until June 2027, most circulars.
+- **Row 6.** Nothing new on the MIT group.
+- **Row 7.** No new use of pre-fix positions seen.
+- **Row 11.** See C1.
+- **Row 13.** See C7 to C9. **To watch, not yet a correction:** (a) `refloor` reports A3 in Sector 59 with a forced S/N of 8.8 (7.5 with the plain template) and a blind peak of 6.2; `FINDINGS.md` says 5.3 and "weak evidence against it". The 8.8 was seen before its rule was written. Once `refloor` writes it up, the A3 row needs a new sentence. (b) `archive-hunt`: Mount Lemmon images give A3 S/N 16.7 over 24 nights (3 nights pass alone) and A1 S/N 24.0 over 30 nights (9 pass alone), a camera that played no part before; its own independent check is still running, and the archive's dates are wrong by a day in some months (the session found and corrected this). Both would raise confidence; neither is on `FINDINGS.md` yet.
 
 ## Round 2, 17:26 UTC
 
