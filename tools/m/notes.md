@@ -19,6 +19,10 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 ## Peaks worth a look
 | Field | x, y | z | What |
 |---|---|---|---|
+| **S1 1-1 fast** | 1338.5, 470.8 | 9.0 | **Unmatched, clean**: point-like (0.84), steady growth over the whole sector, no catalogued asteroid on the path. 7.3 px/day, 18.7 au in the single-sector fit, V about 22.8. RA 323.2101 Dec -43.5391 at BTJD 1339.250, -159.3 and -43.6 arcsec/day. No known body beyond 3.5 au within 12 arcmin, no comet within 2 deg. One sector: a peak, for P and G |
+| **S1 1-1 fast** | 1539.8, 334.6 | 7.9 | **Unmatched, clean**: point-like (0.90), even growth, no catalogued asteroid on the path. 10.5 px/day, 12.2 au, V about 22.8. RA 325.0802 Dec -43.8732 at BTJD 1339.250, -233.6 and -40.6 arcsec/day. No known body near. One sector: a peak |
+| S1 1-1 fast | 809.7, 795.5 | 8.2 | A bright asteroid trail crosses in parts 1 and 2 and gives a jump of 2.5 in S/N in one day: drop. The crossing test gave 0.0, because it skips asteroids that the pipeline had masked |
+| S1 1-1 fast | 818.1, 1633.8 | 7.5 | Two asteroid trails in parts 2 and 3: drop |
 | **S8 1-1 fast** | 1863.2, 1172.3 | 8.1 | **Unmatched, clean picture**: point-like (0.92), all segments positive, steady growth. 15.4 px/day, V about 22.6. RA 139.1531 Dec -8.8099 at BTJD 1529.709, -11.6 and +4.4 arcsec/h. No catalogued asteroid crosses the path (test of `review/reversed`, 3 px). In reach of ZTF. One sector: a peak, for session G |
 | **S36 1-2 fast** | 886.7, 734.9 | 9.5 | **Unmatched, clean**, in the box for S9 1-3 fast (1667, 1818): see the note above this table |
 | S36 1-2 slow | 274.2, 1801.5 | 9.2 | **Is 2026 GR20, a known object** (arc 10 days). One orbit fits its 30 MPC positions (rms 0.09 arcsec, the same without TESS) and the TESS track (worst 6 arcsec); controls fail |
