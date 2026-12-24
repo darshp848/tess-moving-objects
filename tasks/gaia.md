@@ -26,7 +26,7 @@ Gao's repository has no licence. Read it for ideas, credit it, and do not copy i
 - At most 8 connections to one host. Never keep raw files: read, reduce, delete.
 
 ## Why the closer range is different
-The parallax motion is about 148/r arcsec per hour: 27 at 5.5 au, 5 at 30 au. Gaia sees a place twice, 1.8 h and 4.2 h apart, often again after 6 h. So an object moves 10 to 50 arcsec between two looks, and many more chance pairs fit than at 40 au. Three or more detections in one visit, or strict linking between visits, will probably be needed. Main-belt asteroids near their stationary points can look like slow objects: rule them out with the known-object list and the change of rate.
+*Corrected 09:25 UTC, see `ADVICE-GAIA.md` on branch `gaia`.* The parallax motion is at most 148/r arcsec per hour, and it depends on the angle from the Sun. Gaia looks 45 to 135 degrees from the Sun, so it is 0 to 19 at 5.5 au and 0 to 3.5 at 30 au; the object's own motion adds up to 11.5 and 0.9. Use the predicted vector for each time and place, not a speed limit. Gaia sees a place twice, 1.8 h and 4.2 h apart, often again after 6 h. An object can move tens of arcsec between two looks, and many more chance pairs fit than at 40 au. Three or more detections in one visit, or strict linking between visits, will probably be needed. Main-belt asteroids near their stationary points can look like slow objects: rule them out with the known-object list and the change of rate.
 
 ## Session A, in this order
 1. **Fable first.** Before writing the pipeline, give a Fable subagent this file and the numbers and ask it to attack the plan: the false-pair rate at 5.5 to 30 au in empty and crowded fields, the star-removal step, a cheaper route, and the expected number of unknown objects. Ask it again after gate 2 and after any poor result.
@@ -35,7 +35,7 @@ The parallax motion is about 148/r arcsec per hour: 27 at 5.5 au, 5 at 30 au. Ga
 4. **Reducer**: one day in, tracklets out. It removes stars (Gaia source positions, or places seen on several dates), bright-star artefacts and virtual objects, and keeps detections that fit 5.5 to 30 au.
 5. **Gates**, on known objects and without using their positions:
    - G1: known Centaurs and comets at 5.5 to 30 au and G < 20 come out of the reducer and the linker.
-   - G2: at the chosen threshold, at most 0.1 false objects are expected on the whole sky, from at least five control skies (reversed parallax, shuffled dates).
+   - G2: at the chosen threshold, at most 0.1 false objects are expected on the whole sky, from control skies (reversed parallax, shuffled dates). Five empty skies only show fewer than 0.6; 0.1 needs about 30, or a tested model of the chance rate.
    - G3: injected objects, put into the real scan pattern with the real detection rate, give recovery against G, distance and star density.
    Write thresholds to `PROTOCOL-GAIA.md` and commit before looking at any unmatched link.
 6. Push `GAIA-READY.md` with the exact commands and the split of days between A, B and C. Aim for 11:30 UTC.
