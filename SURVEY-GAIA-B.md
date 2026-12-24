@@ -3,7 +3,7 @@
 *Draft, 24 December 2026, 14:15 UTC. Control skies of the share are still running.*
 
 ## Answer
-- **No unknown object so far.** In the true sky of my share (phase 0 of six) every track with 5 or more visits that passes the basic cuts belongs to a known object. A's score, left-out-visit and `extend.py` rules are not applied yet.
+- **No unknown object so far.** In the true sky of my share every track with 5 or more visits that passes the basic cuts belongs to a known object. The five control skies gave none that passes. A applied its full rules to the whole mission: 534 objects at 5.5 to 30 au, all known (`STATUS-GAIA.md` on `gaia`, 15:05 UTC).
 - **My independent linker and A's first linker disagreed clearly.** On the same 400 synthetic objects A's first version found 79, mine 270. A then changed growth and seeds. A's version of 11:03 UTC found 221; with the long seed gaps, now in the survey code, 235. Mine still finds more in that test.
 - **The two still differ on real objects in crowded sky.** Each finds some that the other misses. The survey is therefore not complete even for Trojans at G 20.
 
@@ -100,7 +100,21 @@ Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2
 - These are the tracks before `extend.py`. A applies the full rules to the whole mission.
 - 4-visit tracks were not looked at. Most are chance.
 
+**Control skies** (Gaia's orbit turned about the ecliptic pole). Phase 180 has all 12 windows, the others every second window (6), as A asked at 13:10.
+
+| Phase | windows | links, merged | 5 or more visits | best score with 5+ visits | pass 5 visits, 8 detections, chi2 < 1.8 |
+|---|---|---|---|---|---|
+| 180 | 12 | 9,669 | 117 | 13.2 | 0 |
+| 60 | 6 | 10,572 | 105 | 18.3 | 0 |
+| 300 | 6 | 8,169 | 81 | 60.8 | 0 |
+| 120 | 6 | 8,335 | 104 | 19.3 | 0 |
+| 240 | 6 | 6,967 | 73 | 18.7 | 0 |
+| **True sky** | 12 | 13,145 | | | **1,242, all known** |
+
+- The five control skies together equal three full runs of my share. None in three means fewer than 1.0 per run of the share at 95%. It does not show more than that.
+- The score of 60.8 comes from one asteroid, 2003 FX110: 11 detections in 2.5 days, joined with 3 chance ones. Only chi2 kept it out. After this A made a score that counts each visit once a rule (protocol entry 6).
+
 ## Not done or not checked
-- The control skies of the share are not finished. `extend.py` and A's full rules were not run by me.
+- `extend.py` and A's full rules were not run by me; A ran them.
 - Names come from JPL's list (a above 3.7 au, or e above 0.98; 1,184 bodies with unusable far orbits left out), Gaia's own tags and 39 moons and planets. I did not check the Minor Planet Center's lists of new or isolated objects. No unknown track made that necessary.
 - The logs in `gaia_tracks/B/ph0` are empty because the last command was started twice; the track files are complete. The pair and seed counts above were counted from the files.
