@@ -192,3 +192,22 @@ vst 13 Mar r RA 215.72657 Dec -30.66634  1 sigma 0.24 x 0.18
 vst 17 Mar g RA 215.45270 Dec -30.66864  1 sigma 0.26 x 0.17
 vst 18 Mar g RA 215.38040 Dec -30.66804  1 sigma 0.26 x 0.17
 RULE 8, images NOT used in the fit, places above, before any map of them on this orbit was made: 6 and 7 April 2017 (z z z r g r g), 14 Aug 2019 z, 15 July 2019 z (two), 25 July 2021 g, 1 and 2 March 2021 i, and the VST nights of March 2019. Statistic per night: best S/N with the 1.2 arcsec filter (star width for VST) inside the 95% ellipse with 0.3 arcsec added, reference images subtracted; control: the same region at 300 offsets of 15 to 120 arcsec. A night passes with S/N >= 4 and p < 0.01. The orbit is confirmed by prediction if at least two of these nights pass and no night that is deep enough (expected S/N >= 6 at r 23.0, g 23.6, i 22.7, z 22.5) shows an empty, unmasked place.
+Thu Dec 24 16:02:33 UTC 2026 RULE 8 results: 1 March 2021 S/N 3.3 (p 0.030), 2 March 4.2 (p 0.027), 15 July 2019 z 2.1 (p 0.007), April 2017 z 2.8 (p 0.11), Aug 2019 z 1.1, July 2021 g 0.9 (30 s); April 2017 r, g place masked by stars. No night reaches S/N 4 with p < 0.01, so rule 8 is NOT passed as written; most of these images are too shallow (see report). Remeasured positions (obs2.json): the object moves within the 2018 night as the orbit says (z, r, g thirds). Growth curve of the 2018 stack: flux rises 7 times from 1 to 8 arcsec radius: not a star, a coma.
+ALL chi2 16.3 for 48 numbers, TESS part 10.0 {'q': (16.729, 16.722, 16.725, 16.733, 16.737), 'e': (0.999, 0.998, 0.999, 0.999, 0.999), 'i': (151.406, 151.405, 151.406, 151.407, 151.408), 'node': (70.334, 70.333, 70.333, 70.335, 70.335), 'peri': (189.324, 189.258, 189.287, 189.363, 189.4), 'r': (17.511, 17.508, 17.51, 17.513, 17.514)}
+  ground residuals sigma [[0.9, -0.2], [-0.1, 0.4], [-0.6, -0.1], [-0.0, -1.4], [-1.4, 0.2], [0.9, 0.4]]
+  TESS residuals arcsec S11 [[-3.6, -6.5], [-7.1, -0.8], [-4.8, 1.3], [-6.0, -2.3], [-4.8, -8.2]] S37 [[2.7, 0.0], [-1.2, 0.9], [-4.3, 0.2], [-5.2, -2.0], [-4.8, -5.9]]
+  barycentric ICRF state at JD 2458610.238197804 [-12.94320767940142, -8.087046334102887, -8.578960347423386, -0.003760237245177172, 0.004338516958147073, -0.0009388150749896867]
+  least r 16.72 near JD 2457360 r now 23.41
+   2026-12-24 geocentre RA 169.4599 Dec -25.4437 1 sigma 25 x 2 arcsec
+   2027-04-05 geocentre RA 164.7303 Dec -24.7062 1 sigma 29 x 2 arcsec
+without m18 predicted 1 sigma 2.6 x 1.2; measured minus predicted E -6.69 N 0.72, chi2 7.8 (2 numbers)
+without f19g predicted 1 sigma 0.7 x 0.3; measured minus predicted E -0.20 N 1.47, chi2 2.1 (2 numbers)
+without f19i predicted 1 sigma 0.7 x 0.3; measured minus predicted E 1.87 N -0.60, chi2 4.2 (2 numbers)
+without f20r predicted 1 sigma 1.3 x 0.9; measured minus predicted E -3.14 N -0.41, chi2 7.2 (2 numbers)
+   aperture 1.0 arcsec: flux 256 +- 21 (unmasked 1.00)
+   aperture 1.5 arcsec: flux 481 +- 38 (unmasked 1.00)
+   aperture 2.0 arcsec: flux 644 +- 49 (unmasked 1.00)
+   aperture 3.0 arcsec: flux 903 +- 92 (unmasked 1.00)
+   aperture 4.0 arcsec: flux 1110 +- 134 (unmasked 1.00)
+   aperture 6.0 arcsec: flux 1476 +- 218 (unmasked 1.00)
+   aperture 8.0 arcsec: flux 1820 +- 325 (unmasked 1.00)

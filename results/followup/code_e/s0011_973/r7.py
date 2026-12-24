@@ -32,7 +32,7 @@ def night(f,exps,nd=2000):
     for e,(ra,de) in zip(exps,P):
         L=pix.lst(ra[0],de[0]); v=L.get(e[0]) or next((u for i,u in L.items() if A_(i,e[0])),None)
         if not v: print('   ',e[0],'no pixels'); continue
-        r=diff(v,ra[0],de[0],e[0][4:10],log=e[0])
+        r=diff(v,ra[0],de[0],e[0][4:10],log=e[0]); KEEP.append((e[0],e[2],e[1],r,ra[0],de[0]))
         if r is None: continue
         D=r[0] if D is None else D+r[0]; W=r[1] if W is None else W+r[1]
     w=(W>.5*W.max()); D=np.where(w,D/np.sqrt(np.maximum(W,1)),0); ra,de=P[0]; cd=np.cos(np.radians(de[0])); return [filt(D,w.astype(float),t) for t in TS],(ra-ra[0])*cd*3600,(de-de[0])*3600,ra,de
@@ -49,6 +49,7 @@ def test(NN,name,lo=20,hi=120,n=300):
     while len(ct)<n:
         d,a=g.uniform(lo,hi),g.uniform(0,2*np.pi); ct.append(score(NN,(d*np.cos(a),d*np.sin(a)))[0])
     ct=np.array(ct); print(name,': best sum/sqrt(n) %.1f, filter %.1f, nights %s; controls median %.1f, 99%% %.1f, max %.1f, p %.3f'%(r[0],r[1],r[3],np.median(ct),np.percentile(ct,99),ct.max(),(1+(ct>=r[0]).sum())/(1+n)),'places',[(round(float(x[3][r[2]]),5),round(float(x[4][r[2]]),5)) for x in NN],flush=True); return r
+KEEP=[]
 SETS={'f19g':[('c4d_190215_074213',58529.3215,'g')],'f19i':[('c4d_190227_092325',58541.3918,'i')],'f20r':[t for t in T if t[0]=='c4d_200202_082433'],'m18':[t for t in T if t[0].startswith('c4d_180523')]}
 if __name__=='__main__':
     f=load(sys.argv[1]); names=sys.argv[2].split(','); NN=[]
