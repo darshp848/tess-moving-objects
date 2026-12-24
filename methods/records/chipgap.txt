@@ -1,0 +1,3 @@
+Source of the chip-gap shares: inj_t.json of S19 1-4 (fast, 1500 injected orbits) and inj_t_slow.json of S19 1-2 (slow, 1500), field 'frac' = share of the time on the chip.
+fast 1500 share under 70% 0.066, under 50% 0.003, mean 0.958, median gain in S/N if joined 1.31
+slow 1500 share under 70% 0.014, under 50% 0.000, mean 0.991, median gain 1.29

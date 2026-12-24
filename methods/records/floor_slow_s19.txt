@@ -1,0 +1,1 @@
+floor 6.0, 5.5, 5.0, 4.5, slow range, S19 1-2 (test 36): the peak lists are recomputed by python -m methods.floor_test slow; the terminal output was not saved as a log, the numbers are in METHODS.md
