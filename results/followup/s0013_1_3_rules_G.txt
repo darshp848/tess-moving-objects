@@ -65,3 +65,10 @@ Thu Dec 24 14:40:47 UTC 2026 IDENTITY TEST for p3 = Candidate-3 (same method and
  no shift across it beyond 1 px; the shifted-track null is searched the same way (best of 25 along-track shifts each). Pass = S/N >= 5.5 on that scale, above every null, flux within a factor 1.6 of the paper's.
  Predicted tracks (trimmed px at mid-sector, speed px/day): S67 1-2 (BTJD 3140.5): x 987.1 y 1974.8, v -4.73 -0.27; S95 1-1 (3895.5): x 631.3 y 1819.6, v -4.85 0.00; S105 1-2 (4219.5): x 1794.2 y 1120.3, v -3.66 +1.91.
  The along-track shift found in one sector predicts the others (the same orbit error moves all three the same way in time): reported.
+
+Thu Dec 24 14:59:17 UTC 2026 RESULT, identity test for p1 = Candidate-1 (rule committed at 137a445, 14:37 UTC, before any pixel of these sectors): PASS in both sectors the paper names.
+ S94 cam 1 CCD 3: S/N 10.9 on the predicted track (no freedom), flux 0.33 e/s (paper: S/N 9.7, 0.49 +- 0.05; ratio 1.46), 642 shifted tracks: sd 1.06, highest 3.8, none as high; best place within 2 px: the predicted one. 10,085 frames.
+ S105 cam 1 CCD 3: S/N 12.6, flux 0.37 e/s (paper: 8.5, 0.41 +- 0.05), 480 shifted tracks: sd 0.90, highest 2.8, none as high; best place: the predicted one. 10,078 frames.
+ Note: the S94 strip was read with one data offset for all frames; Sector 105 showed that the header length can differ between frames, so the reader now takes it per frame (S105 was read that way). S94 is read again (s94_p1b); its number is added below if it changes.
+ So p1 is the object Han et al. 2026 list as Candidate-1: same CCDs, same sectors, flux within a factor 1.5, same inclination and distance, on the track of our ground orbit to within half a pixel.
+ What is not shown: their own track positions (not published), so "same object" rests on those five agreements.
