@@ -1,0 +1,22 @@
+  26867 coarse, 5878 near the chip, 41 go to Horizons, 5 s
+  Horizons done, 7 s
+  own orbit minus JPL, px: median 0.003, 90% 0.546, over 1 px: [('2000 FY53', 3.6), ('2005 LC54', 1.0), ('2013 TM288', 1.7)]
+  4141 objects, 1.39 MB, 8 s: /home/user/tess-moving-objects/known/s0039_c1_ccd3.json
+known asteroids masked: 721
+clean slow row 0 15s
+clean slow row 128 15s
+clean slow row 256 15s
+clean slow row 384 15s
+clean slow row 512 32s
+clean slow row 640 32s
+clean slow row 768 32s
+clean slow row 896 33s
+clean slow row 1024 48s
+clean slow row 1152 48s
+clean slow row 1280 50s
+clean slow row 1408 50s
+clean slow row 1536 65s
+clean slow row 1664 65s
+clean slow row 1792 65s
+clean slow row 1920 66s
+IXEND

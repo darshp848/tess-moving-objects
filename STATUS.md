@@ -1,12 +1,17 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 18:29 UTC. **`REPORT.md` is pushed (first full version). The survey has ended on this machine.** Other sessions finish their last fields; numbers in the report are of 18:19 UTC.
+Updated 19:09 UTC. **`REPORT.md` is pushed (final). The survey has ended on this machine.** Other sessions finish their last fields; numbers in the report are of 18:19 UTC.
 
 ## Where things stand
 **Objects: `REPORT.md` (short) and `results/OBJECTS.md` (full list with sources, last edition 18:33 UTC).** 130 survey fields, 4 test fields and 23 second-look fields are pooled in `results/pooled.json`. 11 positions of A1 (peak 3) were sent to the Minor Planet Center by the owner on 24 December 2026; no answer yet. Nothing else was sent.
 
 - **A14 (N1), a Centaur, is confirmed from the ground** on five single nights and was reviewed: `results/followup/n1.md`, `n1_review.md`.
+- A24, a Centaur (eleven nights), and A19, on a backward orbit (five nights, four TESS sectors), were reviewed in the last hour and hold: `results/followup/a24_review.md`, `a19_review.md`.
 - A9 (Sector 11): linked candidate. The 2026 sighting is disputed (5.1 here, 4.3 and "not found" on `fable-s11`): `results/followup/s11_third_sector.md`.
+
+## For the owner to decide
+- Old commits of most branches hold a local path with a first name (session `checks`, item C1). Files on `lead` are clean. Removing it from the history needs a rewrite of the history, which no session has done.
+- Whether to report more objects, after an experienced person has looked.
 
 ## Next steps, if somebody goes on
 1. S98 1-4 for the strong peaks of S32 1-3 (load worked, run broke off; 56 days of images, 31 minutes to load).

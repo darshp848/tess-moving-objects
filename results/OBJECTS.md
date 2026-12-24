@@ -78,7 +78,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 | A16 (N3) | S9 8.5, S36 9.5, S64 13.9 | chi2 0.95 for 7 | third sector in a box written before |
 | A17 (N2) | S6 8.5, S34 8.1, S45 forced 5.1 | T 7.3 | a forced sum; a 2013 sighting found with hindsight |
 | A18 (pair E) | S28 18.1, S68 20.2, S96 11.1 | chi2 7.5 for 7 | third sector in a box written before; DECam counts against it |
-| A19 | S9 9.9, S35 11.3, S62 16.6 | chi2 1.0 for 7 | one AI |
+| A19 | S9 9.9, S35 11.3, S62 16.6, S89 14.7 | chi2 1.0 for 7 (first three) | third and fourth sector at places written before; ground nights |
 | A20 | S1 33.1, S29 30.2 | chi2 0.4 for 3 | strength of both peaks; ground images unclear |
 | A23 | S2 7.9, S29 6.7 | chi2 0.04 for 3 | nothing; 0.6 chance pairs expected |
 | A24 (pair A) | S1 9.0, S28 8.1, S69 8.8 | chi2 4.3 for 7 | ground nights |
