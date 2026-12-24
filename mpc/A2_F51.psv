@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode F51
+! name Pan-STARRS 1, Haleakala
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name Pan-STARRS 1 1.8m
+! design Reflector
+! aperture 1.8
+! detector CCD
+! pixelScale 0.25
+# comment
+! line Archival Pan-STARRS 1 single-epoch warps, MAST, 2010 to 2013.
+! line One orbit fits these and the positions of the other stations (TMOA02).
+! line Times are mid-exposure. First seen in TESS images.
+! line Archival images: single positions of a night cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude); no astronomer has checked them.
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA02|1924.043.wrp.r.55424_41368|CCD|F51|2010-08-16T09:56:02.564Z|334.2839341|+25.9959328|0.089|0.074|Gaia3|21.55|0.14|Pr|PS1_DR2|40|PS1 3PI expnum ps1_07_2563 / 130.3PI.r.E+3 ps1_07_2563 visit 1 (exposure of UTC MJD 55424.41368)
+|TMOA02|1924.043.wrp.r.55424_42331|CCD|F51|2010-08-16T10:09:54.546Z|334.2835975|+25.9957256|0.110|0.117|Gaia3|21.89|0.22|Pr|PS1_DR2|40|PS1 3PI expnum ps1_07_2744 / 130.3PI.r.E+3 ps1_07_2744 visit 2 (exposure of UTC MJD 55424.42331)
+|TMOA02|1924.043.wrp.i.55429_38207|CCD|F51|2010-08-21T09:10:33.700Z|334.1078006|+25.9456819|0.125|0.113|Gaia3|21.05|0.20|Pi|PS1_DR2|45|PS1 3PI expnum ps1_07_2563 / 130.3PI.i.E+3 ps1_07_2563 visit 2 (exposure of UTC MJD 55429.38207)
+|TMOA02|1924.036.wrp.i.55455_25271|CCD|F51|2010-09-16T06:04:17.326Z|333.2077612|+25.4940089|0.119|0.094|Gaia3|21.30|0.17|Pi|PS1_DR2|45|PS1 3PI expnum ps1_06_2369 / 131.3PI.i.W+3 ps1_06_2369 visit 2 (exposure of UTC MJD 55455.25271)
+|TMOA02|1925.045.wrp.r.55822_30269|CCD|F51|2011-09-18T07:16:12.134Z|338.0046915|+25.6070096|0.063|0.074|Gaia3|21.96|0.14|Pr|PS1_DR2|40|PS1 3PI expnum ps1_10_2248 / 144.3PI.00.ANW1.Q1.r ps1_10_2248 visit 1 (exposure of UTC MJD 55822.30269)
+|TMOA02|1925.045.wrp.r.55822_31466|CCD|F51|2011-09-18T07:33:27.668Z|338.0042866|+25.6067781|0.065|0.061|Gaia3|21.98|0.13|Pr|PS1_DR2|40|PS1 3PI expnum ps1_10_2248 / 144.3PI.00.ANW1.Q1.r ps1_10_2248 visit 2 (exposure of UTC MJD 55822.31466)
+|TMOA02|1928.038.wrp.z.56468_54662|CCD|F51|2013-06-25T13:07:38.030Z|349.4798666|+25.5479077|0.092|0.111|Gaia3|21.12|0.20|Pz|PS1_DR2|60|PS1 3PI expnum ps1_15_3099 / 166.3PI.00.E-1.K.z ps1_15_3099 (exposure of UTC MJD 56468.54662)
+|TMOA02|1927.033.wrp.r.56558_29948|CCD|F51|2013-09-23T07:11:35.585Z|347.3279573|+25.3445976|0.068|0.078|Gaia3|21.66|0.16|Pr|PS1_DR2|40|PS1 3PI expnum ps1_14_2995 / 168.3PI.00.ANO1.J.r ps1_14_2995 visit 1 (exposure of UTC MJD 56558.29948)
+|TMOA02|1927.033.wrp.r.56558_31067|CCD|F51|2013-09-23T07:27:42.079Z|347.3275496|+25.3443128|0.076|0.087|Gaia3|21.70|0.18|Pr|PS1_DR2|40|PS1 3PI expnum ps1_14_2995 / 168.3PI.00.ANO1.J.r ps1_14_2995 visit 2 (exposure of UTC MJD 56558.31067)
+|TMOA02|1927.024.wrp.r.56571_26616|CCD|F51|2013-10-06T06:23:36.200Z|346.9184475|+25.0355920|0.161|0.153|Gaia3|21.54|0.20|Pr|PS1_DR2|40|PS1 3PI expnum ps1_15_3277 / 168.3PI.00.ANO1.K.r ps1_15_3277 visit 2 (exposure of UTC MJD 56571.26616)
+|TMOA02|1927.015.wrp.i.56589_23764|CCD|F51|2013-10-24T05:42:34.670Z|346.4675701|+24.5456295|0.133|0.126|Gaia3|21.47|0.19|Pi|PS1_DR2|45|PS1 3PI expnum ps1_15_3277 / 168.3PI.00.ANO1.K.i ps1_15_3277 visit 2 (exposure of UTC MJD 56589.23764)

@@ -1,0 +1,27 @@
+# version=2022
+# observatory
+! mpcCode 645
+! name Apache Point-Sloan Digital Sky Survey
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name SDSS 2.5m
+! design Reflector
+! aperture 2.5
+! detector CCD
+! pixelScale 0.396
+# comment
+! line Archival SDSS imaging frames, DR17, 2009 to 2009.
+! line One orbit fits these and the positions of the other stations (TMOA02).
+! line Times are mid-exposure. First seen in TESS images.
+! line Archival images: single positions of a night cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude); no astronomer has checked them.
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA02|SDSS_8116-3-35-r|CCD|645|2009-10-18T03:55:16.950Z|327.6189638|+24.2829466|0.033|0.031|Gaia3|21.90|0.06|Pr|PS1_DR2|54|SDSS stripe 70 expnum 8116-3-35-r
+|TMOA02|SDSS_8116-3-35-i|CCD|645|2009-10-18T03:56:28.679Z|327.6189579|+24.2829360|0.034|0.031|Gaia3|21.49|0.08|Pi|PS1_DR2|54|SDSS stripe 70 expnum 8116-3-35-i
+|TMOA02|SDSS_8116-3-35-g|CCD|645|2009-10-18T04:00:03.832Z|327.6189319|+24.2828480|0.062|0.060|Gaia3|22.89|0.10|Pg|PS1_DR2|54|SDSS stripe 70 expnum 8116-3-35-g
+|TMOA02|SDSS_8142-1-33-r|CCD|645|2009-11-10T01:16:26.067Z|327.5677035|+23.5985962|0.045|0.056|Gaia3|21.87|0.09|Pr|PS1_DR2|54|SDSS expnum 8142-1-33-r
+|TMOA02|SDSS_8142-1-33-i|CCD|645|2009-11-10T01:17:37.806Z|327.5677301|+23.5985691|0.052|0.055|Gaia3|21.64|0.12|Pi|PS1_DR2|54|SDSS expnum 8142-1-33-i
+|TMOA02|SDSS_8142-1-33-g|CCD|645|2009-11-10T01:21:12.946Z|327.5677216|+23.5984715|0.116|0.145|Gaia3|22.78|0.21|Pg|PS1_DR2|54|SDSS expnum 8142-1-33-g

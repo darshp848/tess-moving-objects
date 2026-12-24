@@ -1,0 +1,63 @@
+A2 21 positions; code 2 minus code 1 (arcsec), flag if over 0.1 or 2 sigma
+   c4d_181013_032906 r [0.002 0.006] sigma [0.  0.1]  S/N 14.5 14.7 dt 0.00 s
+   c4d_181015_015027 z [0.007 0.018] sigma [0.1 0.2]  S/N 11.1 10.1 dt 0.00 s
+   c4d_231025_031208 i [0.025 0.009] sigma [0.3 0.1]  S/N 9.0 7.7 dt 0.00 s
+   c4d_241109_023556 i [0.006 0.001] sigma [0.2 0. ]  S/N 16.5 13.9 dt -0.00 s
+   SDSS run 8116 camcol 3 field 35 band r [-0.004  0.002] sigma [-0.1  0.1]  S/N 17.6 13.1 dt 0.37 s
+   SDSS run 8116 camcol 3 field 35 band i [-0.017 -0.014] sigma [-0.5 -0.5]  S/N 13.8 12.7 dt 0.37 s
+   SDSS run 8116 camcol 3 field 35 band g [-0.006  0.011] sigma [-0.1  0.2]  S/N 10.9 8.7 dt 0.38 s
+   SDSS run 8142 camcol 1 field 33 band r [-0.007 -0.003] sigma [-0.2 -0.1]  S/N 12.1 10.6 dt -0.02 s
+   SDSS run 8142 camcol 1 field 33 band i [ 0.001 -0.006] sigma [ 0.  -0.1]  S/N 9.5 8.6 dt -0.02 s
+   SDSS run 8142 camcol 1 field 33 band g [-0.015  0.017] sigma [-0.1  0.1]  S/N 5.1 4.7 dt -0.01 s
+   1924.043.wrp.r.55424_41368 [-0.002  0.001] sigma [-0.  0.]  S/N 7.6 4.9 dt 0.00 s
+   1924.043.wrp.r.55424_42331 [ 0.01  -0.021] sigma [ 0.1 -0.2]  S/N 5.0 4.5 dt 0.00 s
+   1924.043.wrp.i.55429_38207 [-0.014  0.032] sigma [-0.1  0.3]  S/N 5.5 5.5 dt 0.00 s
+   1924.036.wrp.i.55455_25271 [ 0.011 -0.004] sigma [ 0.1 -0. ]  S/N 6.4 6.1 dt 0.00 s
+   1925.045.wrp.r.55822_30269 [-0.002  0.007] sigma [-0.   0.1]  S/N 8.1 7.0 dt 0.00 s
+   1925.045.wrp.r.55822_31466 [-0.001 -0.002] sigma [-0. -0.]  S/N 8.1 6.1 dt 0.00 s
+   1928.038.wrp.z.56468_54662 [0.004 0.003] sigma [0. 0.]  S/N 5.4 5.5 dt 0.00 s
+   1927.033.wrp.r.56558_29948 [0.006 0.014] sigma [0.1 0.2]  S/N 6.7 5.4 dt 0.00 s
+   1927.033.wrp.r.56558_31067 [-0.015  0.023] sigma [-0.2  0.3]  S/N 6.2 5.5 dt 0.00 s
+   1927.024.wrp.r.56571_26616 [-0.008  0.024] sigma [-0.   0.2]  S/N 5.4 5.7 dt 0.00 s
+   1927.015.wrp.i.56589_23764 [-0.004  0.014] sigma [-0.   0.1]  S/N 5.6 4.5 dt 0.00 s
+orbit: chi2 28.0 for 42 numbers and 6 parameters, probability 0.826; rms 0.081 arcsec per axis; 14 nights, arc 15.06 years; epoch JD 2458855.5 TDB
+heliocentric {'a': (33.30192, 0.00056), 'e': (0.36456, 8.8e-06), 'i': (38.7137, 7.7e-06), 'node': (218.55652, 1.4e-05), 'peri': (105.34478, 0.00068), 'M': (24.31475, 0.0009), 'q': (21.1613, 6.6e-05), 'r': (23.5854, 5.7e-05)}
+barycentric {'a': 33.14505, 'e': 0.3611, 'i': 38.68847, 'node': 218.59503, 'peri': 105.31861, 'M': 24.53762, 'q': 21.17631, 'r': 23.58444}
+   2009-10-18T03:55:16.950Z 645 SDSS run 8116 camcol 3 field 35 band r residual [-0.009 -0.017] sigma [-0.3 -0.6] 
+   2009-10-18T03:56:28.679Z 645 SDSS run 8116 camcol 3 field 35 band i residual [0.004 0.036] sigma [0.1 1.2] 
+   2009-10-18T04:00:03.832Z 645 SDSS run 8116 camcol 3 field 35 band g residual [ 0.016 -0.008] sigma [ 0.3 -0.1] 
+   2009-11-10T01:16:26.067Z 645 SDSS run 8142 camcol 1 field 33 band r residual [-0.027 -0.02 ] sigma [-0.6 -0.4] 
+   2009-11-10T01:17:37.806Z 645 SDSS run 8142 camcol 1 field 33 band i residual [ 0.044 -0.033] sigma [ 0.8 -0.6] 
+   2009-11-10T01:21:12.946Z 645 SDSS run 8142 camcol 1 field 33 band g residual [-0.036 -0.128] sigma [-0.3 -0.9] 
+   2010-08-16T09:56:02.564Z F51 1924.043.wrp.r.55424_41368 residual [0.01  0.171] sigma [0.1 2.3] 
+   2010-08-16T10:09:54.546Z F51 1924.043.wrp.r.55424_42331 residual [ 0.04  -0.272] sigma [ 0.4 -2.3] 
+   2010-08-21T09:10:33.700Z F51 1924.043.wrp.i.55429_38207 residual [ 0.041 -0.125] sigma [ 0.3 -1.1] 
+   2010-09-16T06:04:17.326Z F51 1924.036.wrp.i.55455_25271 residual [ 0.098 -0.002] sigma [ 0.8 -0. ] 
+   2011-09-18T07:16:12.134Z F51 1925.045.wrp.r.55822_30269 residual [-0.032 -0.095] sigma [-0.5 -1.3] 
+   2011-09-18T07:33:27.668Z F51 1925.045.wrp.r.55822_31466 residual [-0.04   0.032] sigma [-0.6  0.5] 
+   2013-06-25T13:07:38.030Z F51 1928.038.wrp.z.56468_54662 residual [-0.038 -0.014] sigma [-0.4 -0.1] 
+   2013-09-23T07:11:35.585Z F51 1927.033.wrp.r.56558_29948 residual [0.066 0.047] sigma [1.  0.6] 
+   2013-09-23T07:27:42.079Z F51 1927.033.wrp.r.56558_31067 residual [-0.023 -0.105] sigma [-0.3 -1.2] 
+   2013-10-06T06:23:36.200Z F51 1927.024.wrp.r.56571_26616 residual [0.093 0.18 ] sigma [0.6 1.2] 
+   2013-10-24T05:42:34.670Z F51 1927.015.wrp.i.56589_23764 residual [-0.1    0.155] sigma [-0.8  1.2] 
+   2018-10-13T03:30:02.747Z W84 c4d_181013_032906 r residual [ 0.001 -0.002] sigma [ 0. -0.] 
+   2018-10-15T01:52:32.671Z W84 c4d_181015_015027 z residual [0.017 0.09 ] sigma [0.2 1. ] 
+   2023-10-25T03:12:53.866Z W84 c4d_231025_031208 i residual [ 0.035 -0.039] sigma [ 0.4 -0.4] 
+   2024-11-09T02:36:41.846Z W84 c4d_241109_023556 i residual [-0.01  -0.007] sigma [-0.3 -0.2] 
+same with the places of code 2: chi2 28.8 {'a': np.float64(33.30182), 'e': np.float64(0.36456), 'i': np.float64(38.7137), 'node': np.float64(218.55653), 'peri': np.float64(105.34465), 'M': np.float64(24.3149), 'q': np.float64(21.16129), 'r': np.float64(23.58539)}
+   without {'night_left_out': '2009-10-18', 'measured_minus_predicted_arcsec': [0.005, 0.047], 'expected_error_arcsec': [0.046, 0.039], 'a': 33.3019, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2009-11-10', 'measured_minus_predicted_arcsec': [-0.039, -0.137], 'expected_error_arcsec': [0.118, 0.147], 'a': 33.3021, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2010-08-16', 'measured_minus_predicted_arcsec': [0.05, -0.265], 'expected_error_arcsec': [0.115, 0.119], 'a': 33.3021, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2010-08-21', 'measured_minus_predicted_arcsec': [0.04, -0.128], 'expected_error_arcsec': [0.129, 0.114], 'a': 33.3019, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2010-09-16', 'measured_minus_predicted_arcsec': [0.101, -0.002], 'expected_error_arcsec': [0.121, 0.095], 'a': 33.302, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2011-09-18', 'measured_minus_predicted_arcsec': [-0.047, -0.1], 'expected_error_arcsec': [0.069, 0.076], 'a': 33.3017, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2013-06-25', 'measured_minus_predicted_arcsec': [-0.048, -0.015], 'expected_error_arcsec': [0.103, 0.112], 'a': 33.3018, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2013-09-23', 'measured_minus_predicted_arcsec': [-0.012, -0.107], 'expected_error_arcsec': [0.083, 0.089], 'a': 33.302, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2013-10-06', 'measured_minus_predicted_arcsec': [0.095, 0.182], 'expected_error_arcsec': [0.164, 0.153], 'a': 33.3019, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2013-10-24', 'measured_minus_predicted_arcsec': [-0.105, 0.157], 'expected_error_arcsec': [0.136, 0.127], 'a': 33.3019, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2018-10-13', 'measured_minus_predicted_arcsec': [0.002, -0.002], 'expected_error_arcsec': [0.081, 0.059], 'a': 33.3019, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2018-10-15', 'measured_minus_predicted_arcsec': [0.019, 0.095], 'expected_error_arcsec': [0.089, 0.094], 'a': 33.3019, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2023-10-25', 'measured_minus_predicted_arcsec': [0.039, -0.043], 'expected_error_arcsec': [0.095, 0.107], 'a': 33.3019, 'e': 0.36456, 'q': 21.1613}
+   without {'night_left_out': '2024-11-09', 'measured_minus_predicted_arcsec': [-0.066, -0.007], 'expected_error_arcsec': [0.107, 0.075], 'a': 33.3018, 'e': 0.36456, 'q': 21.1613}
+H per band (mean, scatter, number), G 0.15: {'r': [8.3, 0.17, 10], 'i': [7.88, 0.16, 7], 'g': [9.33, 0.08, 2], 'z': [7.55, 0.1, 2]}
+TESS (one pixel is 21 arcsec): {'s17-1-3-slow-956-1607': {'TESS_minus_ground_orbit_mean_arcsec': [-1.3, -1.5], 'error_of_ground_orbit_there_arcsec': [0.0, 0.0], 'largest_single_arcsec': 6.3}, 's43-1-2-slow-1753-329': {'TESS_minus_ground_orbit_mean_arcsec': [-4.5, 1.0], 'error_of_ground_orbit_there_arcsec': [0.0, 0.0], 'largest_single_arcsec': 8.3}, 'orbit_with_TESS_added': {'a': [33.3019, 0.0006], 'e': [0.36456, 1e-05], 'q': [21.1613, 0.0001], 'chi2_ground': 28.0, 'TESS_largest_arcsec': 8.3, 'tess_error_used_arcsec': 7.35}}

@@ -1,0 +1,25 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Archival DECam images, NOIRLab / Legacy Surveys, 2018 to 2024.
+! line One orbit fits these and the positions of the other stations (TMOA02).
+! line Times are mid-exposure. First seen in TESS images.
+! line Archival images: single positions of a night cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude); no astronomer has checked them.
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA02|c4d_181013_032906_r|CCD|W84|2018-10-13T03:30:02.747Z|8.3890920|+22.4083085|0.060|0.053|Gaia3|21.88|0.08|Pr|PS1_DR2|112|2014B-0404 expnum 783054
+|TMOA02|c4d_181015_015027_z|CCD|W84|2018-10-15T01:52:32.671Z|8.3267874|+22.3672736|0.074|0.091|Gaia3|21.34|0.10|Pz|PS1_DR2|250|2014B-0404 expnum 783549
+|TMOA02|c4d_231025_031208_i|CCD|W84|2023-10-25T03:12:53.866Z|26.0895392|+17.8427645|0.090|0.103|Gaia3|21.62|0.12|Pi|PS1_DR2|90|2019A-0305 expnum 1250190
+|TMOA02|c4d_241109_023556_i|CCD|W84|2024-11-09T02:36:41.846Z|28.7928917|+16.6083952|0.037|0.036|Gaia3|21.97|0.07|Pi|PS1_DR2|90|2019A-0305 expnum 1339336

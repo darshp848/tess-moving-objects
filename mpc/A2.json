@@ -1,0 +1,2016 @@
+{
+ "object": "A2",
+ "trkSub": "TMOA02",
+ "verdict": "ready with named doubts",
+ "status": "Prepared from archive images by AI sessions; no astronomer has checked it; nothing was sent to the MPC.",
+ "code_difference_notes": "SDSS run 8116: the middle times of the two codes differ by 0.37 s, which moves the object by under 0.001 arcsec; cause not looked for.",
+ "orbit": {
+  "epoch_jd_tdb": 2458855.5,
+  "elements_heliocentric_ecliptic_J2000": {
+   "a": [
+    33.301916,
+    0.000563
+   ],
+   "e": [
+    0.364562,
+    8.79e-06
+   ],
+   "i": [
+    38.713703,
+    7.66e-06
+   ],
+   "node": [
+    218.556522,
+    1.44e-05
+   ],
+   "peri": [
+    105.344777,
+    0.000676
+   ],
+   "M": [
+    24.314745,
+    0.000903
+   ],
+   "q": [
+    21.1613,
+    6.59e-05
+   ],
+   "r": [
+    23.585398,
+    5.69e-05
+   ]
+  },
+  "elements_barycentric": {
+   "a": 33.145053,
+   "e": 0.361102,
+   "i": 38.688473,
+   "node": 218.59503,
+   "peri": 105.318608,
+   "M": 24.537617,
+   "q": 21.17631,
+   "r": 23.584436
+  },
+  "state_barycentric_icrf_au_auday": [
+   21.433294468608803,
+   5.118164545892115,
+   8.404993485736258,
+   0.0002476956792040018,
+   0.003984919166182473,
+   -0.0004968088031042431
+  ],
+  "cov": [
+   [
+    2.71186326523284e-09,
+    7.915612117727916e-10,
+    1.051754153916806e-09,
+    3.5659301396160544e-13,
+    5.843989225378945e-13,
+    5.81415201556774e-14
+   ],
+   [
+    7.915612117727925e-10,
+    2.410227617263618e-10,
+    3.0713993338472436e-10,
+    1.0740720216691399e-13,
+    1.709399126333709e-13,
+    1.8758298282742034e-14
+   ],
+   [
+    1.0517541539168064e-09,
+    3.0713993338472415e-10,
+    4.1536025478775326e-10,
+    1.3743206149931008e-13,
+    2.274423771727187e-13,
+    2.3739455181041194e-14
+   ],
+   [
+    3.5659301396160605e-13,
+    1.0740720216691406e-13,
+    1.3743206149931023e-13,
+    5.1414283816302735e-17,
+    7.489239107922804e-17,
+    9.76993918717209e-18
+   ],
+   [
+    5.843989225378944e-13,
+    1.7093991263337068e-13,
+    2.2744237717271857e-13,
+    7.489239107922789e-17,
+    1.274929731656588e-16,
+    1.1651614806547815e-17
+   ],
+   [
+    5.814152015567775e-14,
+    1.8758298282742116e-14,
+    2.373945518104132e-14,
+    9.769939187172121e-18,
+    1.1651614806547895e-17,
+    2.8489924907532242e-18
+   ]
+  ],
+  "chi2": 28.02,
+  "numbers": 42,
+  "parameters": 6,
+  "probability": 0.8264,
+  "rms_arcsec": 0.0808,
+  "nights": 14,
+  "arc_years": 15.061,
+  "H_by_band_G015": {
+   "r": [
+    8.3,
+    0.17,
+    10
+   ],
+   "i": [
+    7.88,
+    0.16,
+    7
+   ],
+   "g": [
+    9.33,
+    0.08,
+    2
+   ],
+   "z": [
+    7.55,
+    0.1,
+    2
+   ]
+  },
+  "errors": "formal, from the reported position errors",
+  "leave_one_night_out": [
+   {
+    "night_left_out": "2009-10-18",
+    "measured_minus_predicted_arcsec": [
+     0.005,
+     0.047
+    ],
+    "expected_error_arcsec": [
+     0.046,
+     0.039
+    ],
+    "a": 33.3019,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2009-11-10",
+    "measured_minus_predicted_arcsec": [
+     -0.039,
+     -0.137
+    ],
+    "expected_error_arcsec": [
+     0.118,
+     0.147
+    ],
+    "a": 33.3021,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2010-08-16",
+    "measured_minus_predicted_arcsec": [
+     0.05,
+     -0.265
+    ],
+    "expected_error_arcsec": [
+     0.115,
+     0.119
+    ],
+    "a": 33.3021,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2010-08-21",
+    "measured_minus_predicted_arcsec": [
+     0.04,
+     -0.128
+    ],
+    "expected_error_arcsec": [
+     0.129,
+     0.114
+    ],
+    "a": 33.3019,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2010-09-16",
+    "measured_minus_predicted_arcsec": [
+     0.101,
+     -0.002
+    ],
+    "expected_error_arcsec": [
+     0.121,
+     0.095
+    ],
+    "a": 33.302,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2011-09-18",
+    "measured_minus_predicted_arcsec": [
+     -0.047,
+     -0.1
+    ],
+    "expected_error_arcsec": [
+     0.069,
+     0.076
+    ],
+    "a": 33.3017,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2013-06-25",
+    "measured_minus_predicted_arcsec": [
+     -0.048,
+     -0.015
+    ],
+    "expected_error_arcsec": [
+     0.103,
+     0.112
+    ],
+    "a": 33.3018,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2013-09-23",
+    "measured_minus_predicted_arcsec": [
+     -0.012,
+     -0.107
+    ],
+    "expected_error_arcsec": [
+     0.083,
+     0.089
+    ],
+    "a": 33.302,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2013-10-06",
+    "measured_minus_predicted_arcsec": [
+     0.095,
+     0.182
+    ],
+    "expected_error_arcsec": [
+     0.164,
+     0.153
+    ],
+    "a": 33.3019,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2013-10-24",
+    "measured_minus_predicted_arcsec": [
+     -0.105,
+     0.157
+    ],
+    "expected_error_arcsec": [
+     0.136,
+     0.127
+    ],
+    "a": 33.3019,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2018-10-13",
+    "measured_minus_predicted_arcsec": [
+     0.002,
+     -0.002
+    ],
+    "expected_error_arcsec": [
+     0.081,
+     0.059
+    ],
+    "a": 33.3019,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2018-10-15",
+    "measured_minus_predicted_arcsec": [
+     0.019,
+     0.095
+    ],
+    "expected_error_arcsec": [
+     0.089,
+     0.094
+    ],
+    "a": 33.3019,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2023-10-25",
+    "measured_minus_predicted_arcsec": [
+     0.039,
+     -0.043
+    ],
+    "expected_error_arcsec": [
+     0.095,
+     0.107
+    ],
+    "a": 33.3019,
+    "e": 0.36456,
+    "q": 21.1613
+   },
+   {
+    "night_left_out": "2024-11-09",
+    "measured_minus_predicted_arcsec": [
+     -0.066,
+     -0.007
+    ],
+    "expected_error_arcsec": [
+     0.107,
+     0.075
+    ],
+    "a": 33.3018,
+    "e": 0.36456,
+    "q": 21.1613
+   }
+  ],
+  "TESS_check": {
+   "s17-1-3-slow-956-1607": {
+    "TESS_minus_ground_orbit_mean_arcsec": [
+     -1.3,
+     -1.5
+    ],
+    "error_of_ground_orbit_there_arcsec": [
+     0.0,
+     0.0
+    ],
+    "largest_single_arcsec": 6.3
+   },
+   "s43-1-2-slow-1753-329": {
+    "TESS_minus_ground_orbit_mean_arcsec": [
+     -4.5,
+     1.0
+    ],
+    "error_of_ground_orbit_there_arcsec": [
+     0.0,
+     0.0
+    ],
+    "largest_single_arcsec": 8.3
+   },
+   "orbit_with_TESS_added": {
+    "a": [
+     33.3019,
+     0.0006
+    ],
+    "e": [
+     0.36456,
+     1e-05
+    ],
+    "q": [
+     21.1613,
+     0.0001
+    ],
+    "chi2_ground": 28.0,
+    "TESS_largest_arcsec": 8.3,
+    "tess_error_used_arcsec": 7.35
+   }
+  }
+ },
+ "positions": [
+  {
+   "image": "SDSS run 8116 camcol 3 field 35 band r",
+   "stn": "645",
+   "utc_mid": "2009-10-18T03:55:16.950Z",
+   "ra_deg": 327.6189638,
+   "dec_deg": 24.2829466,
+   "rms_ra": 0.033,
+   "rms_dec": 0.031,
+   "sn": 17.6,
+   "mag": 21.903,
+   "mag_err": 0.063,
+   "band": "r",
+   "exptime_s": 53.907456,
+   "program": "SDSS stripe 70",
+   "expnum": "8116-3-35-r",
+   "n_gaia": 460,
+   "centroid": [
+    0.0259,
+    0.0233
+   ],
+   "tie": [
+    0.0009,
+    0.0014
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0041,
+   "code2_ddec": 0.002,
+   "res_ra": -0.0091,
+   "res_dec": -0.017,
+   "note": ""
+  },
+  {
+   "image": "SDSS run 8116 camcol 3 field 35 band i",
+   "stn": "645",
+   "utc_mid": "2009-10-18T03:56:28.679Z",
+   "ra_deg": 327.6189579,
+   "dec_deg": 24.282936,
+   "rms_ra": 0.034,
+   "rms_dec": 0.031,
+   "sn": 13.8,
+   "mag": 21.49,
+   "mag_err": 0.079,
+   "band": "i",
+   "exptime_s": 53.907456,
+   "program": "SDSS stripe 70",
+   "expnum": "8116-3-35-i",
+   "n_gaia": 452,
+   "centroid": [
+    0.028,
+    0.0232
+   ],
+   "tie": [
+    0.001,
+    0.0013
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0165,
+   "code2_ddec": -0.0145,
+   "res_ra": 0.0043,
+   "res_dec": 0.036,
+   "note": ""
+  },
+  {
+   "image": "SDSS run 8116 camcol 3 field 35 band g",
+   "stn": "645",
+   "utc_mid": "2009-10-18T04:00:03.832Z",
+   "ra_deg": 327.6189319,
+   "dec_deg": 24.282848,
+   "rms_ra": 0.062,
+   "rms_dec": 0.06,
+   "sn": 10.9,
+   "mag": 22.886,
+   "mag_err": 0.101,
+   "band": "g",
+   "exptime_s": 53.907456,
+   "program": "SDSS stripe 70",
+   "expnum": "8116-3-35-g",
+   "n_gaia": 428,
+   "centroid": [
+    0.0472,
+    0.0448
+   ],
+   "tie": [
+    0.0018,
+    0.0014
+   ],
+   "floor": 0.04,
+   "code2_dra": -0.0063,
+   "code2_ddec": 0.011,
+   "res_ra": 0.0165,
+   "res_dec": -0.0077,
+   "note": ""
+  },
+  {
+   "image": "SDSS run 8142 camcol 1 field 33 band r",
+   "stn": "645",
+   "utc_mid": "2009-11-10T01:16:26.067Z",
+   "ra_deg": 327.5677035,
+   "dec_deg": 23.5985962,
+   "rms_ra": 0.045,
+   "rms_dec": 0.056,
+   "sn": 12.1,
+   "mag": 21.869,
+   "mag_err": 0.09,
+   "band": "r",
+   "exptime_s": 53.907456,
+   "program": "SDSS",
+   "expnum": "8142-1-33-r",
+   "n_gaia": 442,
+   "centroid": [
+    0.0402,
+    0.0519
+   ],
+   "tie": [
+    0.0012,
+    0.0013
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0071,
+   "code2_ddec": -0.0033,
+   "res_ra": -0.0266,
+   "res_dec": -0.0203,
+   "note": ""
+  },
+  {
+   "image": "SDSS run 8142 camcol 1 field 33 band i",
+   "stn": "645",
+   "utc_mid": "2009-11-10T01:17:37.806Z",
+   "ra_deg": 327.5677301,
+   "dec_deg": 23.5985691,
+   "rms_ra": 0.052,
+   "rms_dec": 0.055,
+   "sn": 9.5,
+   "mag": 21.64,
+   "mag_err": 0.115,
+   "band": "i",
+   "exptime_s": 53.907456,
+   "program": "SDSS",
+   "expnum": "8142-1-33-i",
+   "n_gaia": 449,
+   "centroid": [
+    0.0479,
+    0.0513
+   ],
+   "tie": [
+    0.001,
+    0.0013
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0007,
+   "code2_ddec": -0.0065,
+   "res_ra": 0.0438,
+   "res_dec": -0.0326,
+   "note": ""
+  },
+  {
+   "image": "SDSS run 8142 camcol 1 field 33 band g",
+   "stn": "645",
+   "utc_mid": "2009-11-10T01:21:12.946Z",
+   "ra_deg": 327.5677216,
+   "dec_deg": 23.5984715,
+   "rms_ra": 0.116,
+   "rms_dec": 0.145,
+   "sn": 5.1,
+   "mag": 22.776,
+   "mag_err": 0.214,
+   "band": "g",
+   "exptime_s": 53.907456,
+   "program": "SDSS",
+   "expnum": "8142-1-33-g",
+   "n_gaia": 398,
+   "centroid": [
+    0.1085,
+    0.1395
+   ],
+   "tie": [
+    0.0018,
+    0.003
+   ],
+   "floor": 0.04,
+   "code2_dra": -0.0153,
+   "code2_ddec": 0.0169,
+   "res_ra": -0.0364,
+   "res_dec": -0.1281,
+   "note": ""
+  },
+  {
+   "image": "1924.043.wrp.r.55424_41368",
+   "stn": "F51",
+   "utc_mid": "2010-08-16T09:56:02.564Z",
+   "ra_deg": 334.2839341,
+   "dec_deg": 25.9959328,
+   "rms_ra": 0.089,
+   "rms_dec": 0.074,
+   "sn": 7.6,
+   "mag": 21.545,
+   "mag_err": 0.144,
+   "band": "r",
+   "exptime_s": 40.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_07_2563 / 130.3PI.r.E+3 ps1_07_2563 visit 1 (exposure of UTC MJD 55424.41368)",
+   "n_gaia": 79,
+   "centroid": [
+    0.0867,
+    0.0714
+   ],
+   "tie": [
+    0.0039,
+    0.0035
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0023,
+   "code2_ddec": 0.0007,
+   "res_ra": 0.0099,
+   "res_dec": 0.171,
+   "note": ""
+  },
+  {
+   "image": "1924.043.wrp.r.55424_42331",
+   "stn": "F51",
+   "utc_mid": "2010-08-16T10:09:54.546Z",
+   "ra_deg": 334.2835975,
+   "dec_deg": 25.9957256,
+   "rms_ra": 0.11,
+   "rms_dec": 0.117,
+   "sn": 5.0,
+   "mag": 21.895,
+   "mag_err": 0.217,
+   "band": "r",
+   "exptime_s": 40.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_07_2744 / 130.3PI.r.E+3 ps1_07_2744 visit 2 (exposure of UTC MJD 55424.42331)",
+   "n_gaia": 45,
+   "centroid": [
+    0.108,
+    0.115
+   ],
+   "tie": [
+    0.0025,
+    0.0042
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0099,
+   "code2_ddec": -0.021,
+   "res_ra": 0.0401,
+   "res_dec": -0.272,
+   "note": ""
+  },
+  {
+   "image": "1924.043.wrp.i.55429_38207",
+   "stn": "F51",
+   "utc_mid": "2010-08-21T09:10:33.700Z",
+   "ra_deg": 334.1078006,
+   "dec_deg": 25.9456819,
+   "rms_ra": 0.125,
+   "rms_dec": 0.113,
+   "sn": 5.5,
+   "mag": 21.055,
+   "mag_err": 0.196,
+   "band": "i",
+   "exptime_s": 45.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_07_2563 / 130.3PI.i.E+3 ps1_07_2563 visit 2 (exposure of UTC MJD 55429.38207)",
+   "n_gaia": 79,
+   "centroid": [
+    0.1237,
+    0.1107
+   ],
+   "tie": [
+    0.0038,
+    0.0042
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0136,
+   "code2_ddec": 0.0317,
+   "res_ra": 0.0412,
+   "res_dec": -0.1252,
+   "note": ""
+  },
+  {
+   "image": "1924.036.wrp.i.55455_25271",
+   "stn": "F51",
+   "utc_mid": "2010-09-16T06:04:17.326Z",
+   "ra_deg": 333.2077612,
+   "dec_deg": 25.4940089,
+   "rms_ra": 0.119,
+   "rms_dec": 0.094,
+   "sn": 6.4,
+   "mag": 21.3,
+   "mag_err": 0.171,
+   "band": "i",
+   "exptime_s": 45.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_06_2369 / 131.3PI.i.W+3 ps1_06_2369 visit 2 (exposure of UTC MJD 55455.25271)",
+   "n_gaia": 85,
+   "centroid": [
+    0.1174,
+    0.0915
+   ],
+   "tie": [
+    0.0039,
+    0.0033
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.011,
+   "code2_ddec": -0.004,
+   "res_ra": 0.0978,
+   "res_dec": -0.0023,
+   "note": ""
+  },
+  {
+   "image": "1925.045.wrp.r.55822_30269",
+   "stn": "F51",
+   "utc_mid": "2011-09-18T07:16:12.134Z",
+   "ra_deg": 338.0046915,
+   "dec_deg": 25.6070096,
+   "rms_ra": 0.063,
+   "rms_dec": 0.074,
+   "sn": 8.1,
+   "mag": 21.962,
+   "mag_err": 0.135,
+   "band": "r",
+   "exptime_s": 40.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_10_2248 / 144.3PI.00.ANW1.Q1.r ps1_10_2248 visit 1 (exposure of UTC MJD 55822.30269)",
+   "n_gaia": 74,
+   "centroid": [
+    0.0598,
+    0.0711
+   ],
+   "tie": [
+    0.0046,
+    0.0044
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0015,
+   "code2_ddec": 0.007,
+   "res_ra": -0.0317,
+   "res_dec": -0.0949,
+   "note": ""
+  },
+  {
+   "image": "1925.045.wrp.r.55822_31466",
+   "stn": "F51",
+   "utc_mid": "2011-09-18T07:33:27.668Z",
+   "ra_deg": 338.0042866,
+   "dec_deg": 25.6067781,
+   "rms_ra": 0.065,
+   "rms_dec": 0.061,
+   "sn": 8.1,
+   "mag": 21.979,
+   "mag_err": 0.134,
+   "band": "r",
+   "exptime_s": 40.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_10_2248 / 144.3PI.00.ANW1.Q1.r ps1_10_2248 visit 2 (exposure of UTC MJD 55822.31466)",
+   "n_gaia": 70,
+   "centroid": [
+    0.0615,
+    0.0575
+   ],
+   "tie": [
+    0.0037,
+    0.0044
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0007,
+   "code2_ddec": -0.0021,
+   "res_ra": -0.0404,
+   "res_dec": 0.0321,
+   "note": ""
+  },
+  {
+   "image": "1928.038.wrp.z.56468_54662",
+   "stn": "F51",
+   "utc_mid": "2013-06-25T13:07:38.030Z",
+   "ra_deg": 349.4798666,
+   "dec_deg": 25.5479077,
+   "rms_ra": 0.092,
+   "rms_dec": 0.111,
+   "sn": 5.4,
+   "mag": 21.121,
+   "mag_err": 0.2,
+   "band": "z",
+   "exptime_s": 60.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_15_3099 / 166.3PI.00.E-1.K.z ps1_15_3099 (exposure of UTC MJD 56468.54662)",
+   "n_gaia": 55,
+   "centroid": [
+    0.0899,
+    0.1087
+   ],
+   "tie": [
+    0.0022,
+    0.0027
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0043,
+   "code2_ddec": 0.0027,
+   "res_ra": -0.0379,
+   "res_dec": -0.014,
+   "note": ""
+  },
+  {
+   "image": "1927.033.wrp.r.56558_29948",
+   "stn": "F51",
+   "utc_mid": "2013-09-23T07:11:35.585Z",
+   "ra_deg": 347.3279573,
+   "dec_deg": 25.3445976,
+   "rms_ra": 0.068,
+   "rms_dec": 0.078,
+   "sn": 6.7,
+   "mag": 21.665,
+   "mag_err": 0.163,
+   "band": "r",
+   "exptime_s": 40.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_14_2995 / 168.3PI.00.ANO1.J.r ps1_14_2995 visit 1 (exposure of UTC MJD 56558.29948)",
+   "n_gaia": 53,
+   "centroid": [
+    0.0652,
+    0.0756
+   ],
+   "tie": [
+    0.0044,
+    0.0042
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0055,
+   "code2_ddec": 0.0135,
+   "res_ra": 0.0658,
+   "res_dec": 0.0469,
+   "note": ""
+  },
+  {
+   "image": "1927.033.wrp.r.56558_31067",
+   "stn": "F51",
+   "utc_mid": "2013-09-23T07:27:42.079Z",
+   "ra_deg": 347.3275496,
+   "dec_deg": 25.3443128,
+   "rms_ra": 0.076,
+   "rms_dec": 0.087,
+   "sn": 6.2,
+   "mag": 21.698,
+   "mag_err": 0.177,
+   "band": "r",
+   "exptime_s": 40.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_14_2995 / 168.3PI.00.ANO1.J.r ps1_14_2995 visit 2 (exposure of UTC MJD 56558.31067)",
+   "n_gaia": 53,
+   "centroid": [
+    0.0728,
+    0.0847
+   ],
+   "tie": [
+    0.0034,
+    0.0046
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0146,
+   "code2_ddec": 0.0226,
+   "res_ra": -0.0231,
+   "res_dec": -0.1053,
+   "note": ""
+  },
+  {
+   "image": "1927.024.wrp.r.56571_26616",
+   "stn": "F51",
+   "utc_mid": "2013-10-06T06:23:36.200Z",
+   "ra_deg": 346.9184475,
+   "dec_deg": 25.035592,
+   "rms_ra": 0.161,
+   "rms_dec": 0.153,
+   "sn": 5.4,
+   "mag": 21.536,
+   "mag_err": 0.201,
+   "band": "r",
+   "exptime_s": 40.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_15_3277 / 168.3PI.00.ANO1.K.r ps1_15_3277 visit 2 (exposure of UTC MJD 56571.26616)",
+   "n_gaia": 71,
+   "centroid": [
+    0.1599,
+    0.1512
+   ],
+   "tie": [
+    0.0047,
+    0.0038
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0079,
+   "code2_ddec": 0.0235,
+   "res_ra": 0.0926,
+   "res_dec": 0.1799,
+   "note": ""
+  },
+  {
+   "image": "1927.015.wrp.i.56589_23764",
+   "stn": "F51",
+   "utc_mid": "2013-10-24T05:42:34.670Z",
+   "ra_deg": 346.4675701,
+   "dec_deg": 24.5456295,
+   "rms_ra": 0.133,
+   "rms_dec": 0.126,
+   "sn": 5.6,
+   "mag": 21.467,
+   "mag_err": 0.194,
+   "band": "i",
+   "exptime_s": 45.0,
+   "program": "PS1 3PI",
+   "expnum": "ps1_15_3277 / 168.3PI.00.ANO1.K.i ps1_15_3277 visit 2 (exposure of UTC MJD 56589.23764)",
+   "n_gaia": 63,
+   "centroid": [
+    0.1314,
+    0.1242
+   ],
+   "tie": [
+    0.0036,
+    0.0045
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0042,
+   "code2_ddec": 0.0138,
+   "res_ra": -0.1,
+   "res_dec": 0.155,
+   "note": ""
+  },
+  {
+   "image": "c4d_181013_032906 r",
+   "stn": "W84",
+   "utc_mid": "2018-10-13T03:30:02.747Z",
+   "ra_deg": 8.389092,
+   "dec_deg": 22.4083085,
+   "rms_ra": 0.06,
+   "rms_dec": 0.053,
+   "sn": 14.5,
+   "mag": 21.88,
+   "mag_err": 0.076,
+   "band": "r",
+   "exptime_s": 112.0,
+   "program": "2014B-0404",
+   "expnum": 783054,
+   "n_gaia": 146,
+   "centroid": [
+    0.0565,
+    0.0491
+   ],
+   "tie": [
+    0.0023,
+    0.003
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0016,
+   "code2_ddec": 0.0055,
+   "res_ra": 0.0006,
+   "res_dec": -0.0019,
+   "note": ""
+  },
+  {
+   "image": "c4d_181015_015027 z",
+   "stn": "W84",
+   "utc_mid": "2018-10-15T01:52:32.671Z",
+   "ra_deg": 8.3267874,
+   "dec_deg": 22.3672736,
+   "rms_ra": 0.074,
+   "rms_dec": 0.091,
+   "sn": 11.1,
+   "mag": 21.34,
+   "mag_err": 0.099,
+   "band": "z",
+   "exptime_s": 250.0,
+   "program": "2014B-0404",
+   "expnum": 783549,
+   "n_gaia": 137,
+   "centroid": [
+    0.0711,
+    0.0884
+   ],
+   "tie": [
+    0.0035,
+    0.0035
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0067,
+   "code2_ddec": 0.0176,
+   "res_ra": 0.0169,
+   "res_dec": 0.0901,
+   "note": ""
+  },
+  {
+   "image": "c4d_231025_031208 i",
+   "stn": "W84",
+   "utc_mid": "2023-10-25T03:12:53.866Z",
+   "ra_deg": 26.0895392,
+   "dec_deg": 17.8427645,
+   "rms_ra": 0.09,
+   "rms_dec": 0.103,
+   "sn": 9.0,
+   "mag": 21.617,
+   "mag_err": 0.121,
+   "band": "i",
+   "exptime_s": 90.0,
+   "program": "2019A-0305",
+   "expnum": 1250190,
+   "n_gaia": 107,
+   "centroid": [
+    0.0872,
+    0.1008
+   ],
+   "tie": [
+    0.0048,
+    0.006
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0254,
+   "code2_ddec": 0.0094,
+   "res_ra": 0.0345,
+   "res_dec": -0.0393,
+   "note": ""
+  },
+  {
+   "image": "c4d_241109_023556 i",
+   "stn": "W84",
+   "utc_mid": "2024-11-09T02:36:41.846Z",
+   "ra_deg": 28.7928917,
+   "dec_deg": 16.6083952,
+   "rms_ra": 0.037,
+   "rms_dec": 0.036,
+   "sn": 16.5,
+   "mag": 21.972,
+   "mag_err": 0.069,
+   "band": "i",
+   "exptime_s": 90.0,
+   "program": "2019A-0305",
+   "expnum": 1339336,
+   "n_gaia": 102,
+   "centroid": [
+    0.0306,
+    0.0302
+   ],
+   "tie": [
+    0.0019,
+    0.0034
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0055,
+   "code2_ddec": 0.0008,
+   "res_ra": -0.0098,
+   "res_dec": -0.0072,
+   "note": ""
+  }
+ ],
+ "excluded": [
+  {
+   "image": "c4d_180902_061924 z",
+   "reason": "fails clause 5: 5: {'ok': False, 'edge_px': 506.9, 'masked_pixels_within_1_fwhm': 5, 'mask_bits_seen': None, 'mask_available': True}",
+   "measurement": {
+    "image": "c4d_180902_061924 z",
+    "stn": "W84",
+    "start_utc": "2018-09-02T06:19:24.528Z",
+    "exptime_s": 80.0,
+    "utc_mid": "2018-09-02T06:20:04.528Z",
+    "time_note": "UTC. Header DATE-OBS (UTC start of this exposure) + EXPTIME/2. OPENSHUT within 0.12 s of it. Shutter travel not added (under 1 s, under 0.001 arcsec here).",
+    "ra_deg": 9.679202404860444,
+    "dec_deg": 23.04580663981724,
+    "centroid_ra": 0.04516049209001105,
+    "centroid_dec": 0.0467688680378413,
+    "tie_ra": 0.0021118119819396285,
+    "tie_dec": 0.002451836845939772,
+    "floor": 0.02,
+    "rms_ra": 0.04943611833122636,
+    "rms_dec": 0.05092483207100561,
+    "sn": 14.68,
+    "width_ratio": 1.034,
+    "band": "z",
+    "mag": 21.4,
+    "mag_err": 0.076,
+    "n_phot": 64,
+    "program": "2014B-0404",
+    "expnum": 767967,
+    "n_gaia": 154,
+    "gaia_rms_ra": 0.010416257075909133,
+    "gaia_rms_dec": 0.010895309786634723,
+    "plate_order": 3,
+    "plate_loo_arcsec": {
+     "0": 0.011625116286042816,
+     "1": 0.010492727589987783,
+     "2": 0.010519014666336387,
+     "3": 0.009990243666578556
+    },
+    "edge_px": 506.9,
+    "fwhm_arcsec": 1.104,
+    "chip": "N1",
+    "x": 715.5578596446578,
+    "y": 506.86199084342127,
+    "n_planted": 250,
+    "planted_lost": 0,
+    "archive_url": "https://www.legacysurvey.org/viewer/image-data/ls-dr10/decam-767967-N1/",
+    "other_nights": [
+     {
+      "image": "c4d DECam 783038-S5",
+      "band": "z",
+      "date": "2018-10-13T02:30:41",
+      "sn": 0.7,
+      "expected_sn": 12.7,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 346805-N1",
+      "band": "z",
+      "date": "2014-08-11T09:53:18",
+      "sn": 0.12,
+      "expected_sn": 8.4,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 690490-S5",
+      "band": "z",
+      "date": "2017-10-25T02:53:14",
+      "sn": 1.86,
+      "expected_sn": 16.4,
+      "depth_ok": true
+     }
+    ],
+    "clauses": {
+     "1": {
+      "ok": true,
+      "sn": 14.68,
+      "n_blank": 299,
+      "dist_from_listed_arcsec": 0.025
+     },
+     "2": {
+      "ok": true,
+      "width_ratio": 1.034,
+      "allowed": [
+       0.7,
+       1.4
+      ]
+     },
+     "3": {
+      "ok": true,
+      "clean_deep_nights": 3,
+      "nights_with_light": []
+     },
+     "4": {
+      "ok": true,
+      "in_image_neighbour_flux_ratio": 0.153,
+      "in_image_neighbour_sigma": 2.25,
+      "ps1_stack_sources_within_1p5_fwhm": 0
+     },
+     "5": {
+      "ok": false,
+      "edge_px": 506.9,
+      "masked_pixels_within_1_fwhm": 5,
+      "mask_bits_seen": null,
+      "mask_available": true
+     },
+     "6": {
+      "ok": true,
+      "max_residual_sigma": 1.99
+     }
+    },
+    "note": "",
+    "pass": false
+   }
+  },
+  {
+   "image": "SDSS run 8116 camcol 3 field 35 band z",
+   "reason": "fails clause 1: 1: {'ok': False, 'sn': 4.11, 'n_blank': 300, 'dist_from_listed_arcsec': 0.207}",
+   "measurement": {
+    "image": "SDSS run 8116 camcol 3 field 35 band z",
+    "stn": "645",
+    "start_utc": "2009-10-18T03:58:25.148Z",
+    "exptime_s": 53.907456,
+    "utc_mid": "2009-10-18T03:58:52.102Z",
+    "time_note": "Drift scan. Header TAI = reading of row 0 of this frame of this band. The object row is read C_OBS (26.322 ms) x row later; its light was gathered in the 53.907 s before. Middle = TAI + row x C_OBS - 26.954 s - 34 s (TAI minus UTC, 2009) = passage of the middle of the chip of this band.",
+    "ra_deg": 327.6189478825626,
+    "dec_deg": 24.282932481259238,
+    "centroid_ra": 0.10996632134057462,
+    "centroid_dec": 0.10484422498534898,
+    "tie_ra": 0.001191792151781977,
+    "tie_dec": 0.0014554196749088624,
+    "floor": 0.02,
+    "rms_ra": 0.11177661740145639,
+    "rms_dec": 0.10674469429066995,
+    "sn": 4.11,
+    "width_ratio": 1.119,
+    "band": "z",
+    "mag": null,
+    "mag_err": null,
+    "n_phot": null,
+    "program": "SDSS stripe 70",
+    "expnum": "8116-3-35-z",
+    "n_gaia": 453,
+    "gaia_rms_ra": 0.012718153735738464,
+    "gaia_rms_dec": 0.014561225582219771,
+    "plate_order": 3,
+    "plate_loo_arcsec": {
+     "0": 0.023866561416209388,
+     "1": 0.01982432485714205,
+     "2": 0.01845787159346941,
+     "3": 0.011379141901521398
+    },
+    "edge_px": 431.8,
+    "fwhm_arcsec": 0.593,
+    "chip": "z3",
+    "x": 748.2632861830436,
+    "y": 431.79372160219214,
+    "n_planted": 248,
+    "planted_lost": 2,
+    "archive_url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/8116/3/frame-z-008116-3-0035.fits.bz2",
+    "other_nights": [
+     {
+      "image": "c4d DECam 660945-N28",
+      "band": "r",
+      "date": "2017-07-22T06:28:56",
+      "sn": 3.4,
+      "expected_sn": 24.1,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 763689-N27",
+      "band": "r",
+      "date": "2018-08-10T04:22:36",
+      "sn": -0.04,
+      "expected_sn": 16.2,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 746825-N28",
+      "band": "z",
+      "date": "2018-05-16T10:07:52",
+      "sn": 1.45,
+      "expected_sn": 14.1,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 347455-N27",
+      "band": "z",
+      "date": "2014-08-13T07:03:33",
+      "sn": 1.99,
+      "expected_sn": 12.2,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 767883-N27",
+      "band": "g",
+      "date": "2018-09-02T03:07:53",
+      "sn": 0.4,
+      "expected_sn": 6.6,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 345877-N28",
+      "band": "z",
+      "date": "2014-08-09T04:37:23",
+      "sn": 0.27,
+      "expected_sn": 4.6,
+      "depth_ok": false
+     },
+     {
+      "image": "c4d DECam 349724-N28",
+      "band": "g",
+      "date": "2014-08-19T04:07:26",
+      "sn": 1.4,
+      "expected_sn": 10.2,
+      "depth_ok": true
+     }
+    ],
+    "clauses": {
+     "1": {
+      "ok": false,
+      "sn": 4.11,
+      "n_blank": 300,
+      "dist_from_listed_arcsec": 0.207
+     },
+     "2": {
+      "ok": true,
+      "width_ratio": 1.119,
+      "allowed": [
+       0.35,
+       2.5
+      ]
+     },
+     "3": {
+      "ok": true,
+      "clean_deep_nights": 6,
+      "nights_with_light": []
+     },
+     "4": {
+      "ok": true,
+      "in_image_neighbour_flux_ratio": 0.527,
+      "in_image_neighbour_sigma": 2.16,
+      "ps1_stack_sources_within_1p5_fwhm": 0
+     },
+     "5": {
+      "ok": true,
+      "edge_px": 431.8,
+      "masked_pixels_within_1_fwhm": 0,
+      "mask_bits_seen": null,
+      "mask_available": false
+     },
+     "6": {
+      "ok": true,
+      "max_residual_sigma": 1.55
+     }
+    },
+    "note": "",
+    "pass": false
+   }
+  },
+  {
+   "image": "SDSS run 8142 camcol 1 field 33 band z",
+   "reason": "fails clause 1: 1: {'ok': False, 'sn': 4.17, 'n_blank': 300, 'dist_from_listed_arcsec': 0.321}",
+   "measurement": {
+    "image": "SDSS run 8142 camcol 1 field 33 band z",
+    "stn": "645",
+    "start_utc": "2009-11-10T01:19:34.251Z",
+    "exptime_s": 53.907456,
+    "utc_mid": "2009-11-10T01:20:01.205Z",
+    "time_note": "Drift scan. Header TAI = reading of row 0 of this frame of this band. The object row is read C_OBS (26.322 ms) x row later; its light was gathered in the 53.907 s before. Middle = TAI + row x C_OBS - 26.954 s - 34 s (TAI minus UTC, 2009) = passage of the middle of the chip of this band.",
+    "ra_deg": 327.56776394996126,
+    "dec_deg": 23.598532736344872,
+    "centroid_ra": 0.13253368604650573,
+    "centroid_dec": 0.1481306582434844,
+    "tie_ra": 0.0016833955777505907,
+    "tie_dec": 0.0021841500450788215,
+    "floor": 0.02,
+    "rms_ra": 0.1340448124984512,
+    "rms_dec": 0.14949067670951052,
+    "sn": 4.17,
+    "width_ratio": 0.876,
+    "band": "z",
+    "mag": null,
+    "mag_err": null,
+    "n_phot": null,
+    "program": "SDSS",
+    "expnum": "8142-1-33-z",
+    "n_gaia": 427,
+    "gaia_rms_ra": 0.016948470269848297,
+    "gaia_rms_dec": 0.02300785968410475,
+    "plate_order": 3,
+    "plate_loo_arcsec": {
+     "0": 0.0364798075762191,
+     "1": 0.03491297688830013,
+     "2": 0.022371440559786605,
+     "3": 0.016310349511893415
+    },
+    "edge_px": 462.3,
+    "fwhm_arcsec": 0.988,
+    "chip": "z1",
+    "x": 698.2512653584758,
+    "y": 1025.700632626367,
+    "n_planted": 248,
+    "planted_lost": 2,
+    "archive_url": "https://dr17.sdss.org/sas/dr17/eboss/photoObj/frames/301/8142/1/frame-z-008142-1-0033.fits.bz2",
+    "other_nights": [
+     {
+      "image": "c4d DECam 548393-S7",
+      "band": "r",
+      "date": "2016-06-09T07:06:26",
+      "sn": -0.73,
+      "expected_sn": 16.0,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 347454-S7",
+      "band": "z",
+      "date": "2014-08-13T07:00:43",
+      "sn": 0.75,
+      "expected_sn": 16.0,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 659988-S1",
+      "band": "r",
+      "date": "2017-07-19T04:50:23",
+      "sn": -1.78,
+      "expected_sn": 11.9,
+      "depth_ok": true
+     }
+    ],
+    "clauses": {
+     "1": {
+      "ok": false,
+      "sn": 4.17,
+      "n_blank": 300,
+      "dist_from_listed_arcsec": 0.321
+     },
+     "2": {
+      "ok": true,
+      "width_ratio": 0.876,
+      "allowed": [
+       0.35,
+       2.5
+      ]
+     },
+     "3": {
+      "ok": true,
+      "clean_deep_nights": 3,
+      "nights_with_light": []
+     },
+     "4": {
+      "ok": true,
+      "in_image_neighbour_flux_ratio": 0.269,
+      "in_image_neighbour_sigma": 1.12,
+      "ps1_stack_sources_within_1p5_fwhm": 0
+     },
+     "5": {
+      "ok": true,
+      "edge_px": 462.3,
+      "masked_pixels_within_1_fwhm": 0,
+      "mask_bits_seen": null,
+      "mask_available": false
+     },
+     "6": {
+      "ok": true,
+      "max_residual_sigma": 0.91
+     }
+    },
+    "note": "",
+    "pass": false
+   }
+  },
+  {
+   "image": "1924.043.wrp.i.55429_38061",
+   "reason": "fails clause 1: 1: {'ok': False, 'sn': 4.39, 'n_blank': 299, 'dist_from_listed_arcsec': 0.244}",
+   "measurement": {
+    "image": "1924.043.wrp.i.55429_38061",
+    "stn": "F51",
+    "start_utc": "2010-08-21T09:08:05.128Z",
+    "exptime_s": 45.0,
+    "utc_mid": "2010-08-21T09:08:27.628Z",
+    "time_note": "Header MJD-OBS 55429.3810084 is TAI, start of the exposure (the header does not name the scale). UTC = minus 34 s by the file name, 34/35 s by the leap seconds. Middle = UTC start + EXPTIME/2 (45 s). Decided by asteroids, see 'asteroids' and 'notes'. All input chips (XY03, XY04, XY05...) are of one camera, one exposure: one MJD-OBS, one EXPTIME, no other exposure named in the header.",
+    "ra_deg": 334.1077011468033,
+    "dec_deg": 25.94563226675235,
+    "centroid_ra": 0.1485936480329563,
+    "centroid_dec": 0.13391295250843527,
+    "tie_ra": 0.008437411034521253,
+    "tie_dec": 0.005817392388863497,
+    "floor": 0.02,
+    "rms_ra": 0.1501707765868831,
+    "rms_dec": 0.13552313789066592,
+    "sn": 4.39,
+    "width_ratio": 1.486,
+    "band": "i",
+    "mag": null,
+    "mag_err": null,
+    "n_phot": null,
+    "program": "PS1 3PI",
+    "expnum": "ps1_07_2744 / 130.3PI.i.E+3 ps1_07_2744 visit 2 (exposure of UTC MJD 55429.38061)",
+    "n_gaia": 76,
+    "gaia_rms_ra": 0.025745506447925455,
+    "gaia_rms_dec": 0.01981118801109888,
+    "plate_order": 3,
+    "plate_loo_arcsec": {
+     "0": 0.023410490160604574,
+     "1": 0.022971274836742852,
+     "2": 0.023099222064833162,
+     "3": 0.02293820600897948
+    },
+    "edge_px": 114.4,
+    "fwhm_arcsec": 0.995,
+    "chip": "skycell 1924.043",
+    "x": 5974.5903242707645,
+    "y": 5252.221493117313,
+    "n_planted": 246,
+    "planted_lost": 4,
+    "archive_url": "https://ps1images.stsci.edu/rings.v3.skycell/1924/043/rings.v3.skycell.1924.043.wrp.i.55429_38061.fits",
+    "other_nights": [
+     {
+      "image": "c4d DECam 670364-N18",
+      "band": "r",
+      "date": "2017-08-22T04:57:57",
+      "sn": 1.22,
+      "expected_sn": 21.4,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 768749-N17",
+      "band": "r",
+      "date": "2018-09-04T04:23:40",
+      "sn": 0.15,
+      "expected_sn": 18.0,
+      "depth_ok": true
+     },
+     {
+      "image": "c4d DECam 784202-N17",
+      "band": "z",
+      "date": "2018-10-17T00:55:10",
+      "sn": 0.42,
+      "expected_sn": 10.7,
+      "depth_ok": true
+     }
+    ],
+    "clauses": {
+     "1": {
+      "ok": false,
+      "sn": 4.39,
+      "n_blank": 299,
+      "dist_from_listed_arcsec": 0.244
+     },
+     "2": {
+      "ok": true,
+      "width_ratio": 1.486,
+      "allowed": [
+       0.475,
+       2.5
+      ]
+     },
+     "3": {
+      "ok": true,
+      "clean_deep_nights": 3,
+      "nights_with_light": []
+     },
+     "4": {
+      "ok": true,
+      "in_image_neighbour_flux_ratio": 0.523,
+      "in_image_neighbour_sigma": 2.3,
+      "ps1_stack_sources_within_1p5_fwhm": 0
+     },
+     "5": {
+      "ok": true,
+      "edge_px": 114.4,
+      "masked_pixels_within_1_fwhm": 0,
+      "mask_bits_seen": [
+       0
+      ],
+      "mask_available": true
+     },
+     "6": {
+      "ok": true,
+      "max_residual_sigma": 2.53
+     }
+    },
+    "note": "",
+    "pass": false
+   }
+  }
+ ],
+ "asteroids": [
+  {
+   "image": "SDSS run 8116 camcol 2 field 325 r",
+   "name": "122284 (2000 PO14)",
+   "stn": "645",
+   "band": "r",
+   "utc_mid": "2009-10-18T06:48:18.756Z",
+   "V": 17.904,
+   "dra": -0.0079,
+   "ddec": -0.0006,
+   "err_ra": 0.0204,
+   "err_dec": 0.0205,
+   "rate_arcsec_h": 34.05,
+   "rate_ra": -31.5841,
+   "rate_dec": -12.7281,
+   "time_offset_s": 0.8,
+   "time_offset_err_s": 2.16,
+   "time_error_detectable_s": 6.48,
+   "sn": 574.9,
+   "n_gaia": 161,
+   "exptime_s": 53.907456,
+   "horizons_unc": [
+    "4.792",
+    "0.053",
+    "0.024",
+    ""
+   ],
+   "across_arcsec": 0.0025
+  },
+  {
+   "image": "SDSS run 8116 camcol 4 field 325 r",
+   "name": "218762 (2005 VS120)",
+   "stn": "645",
+   "band": "r",
+   "utc_mid": "2009-10-18T06:48:31.116Z",
+   "V": 18.465,
+   "dra": -0.0005,
+   "ddec": 0.0088,
+   "err_ra": 0.0205,
+   "err_dec": 0.0205,
+   "rate_arcsec_h": 38.92,
+   "rate_ra": -38.8988,
+   "rate_dec": -1.34789,
+   "time_offset_s": 0.01,
+   "time_offset_err_s": 1.9,
+   "time_error_detectable_s": 5.7,
+   "sn": 280.4,
+   "n_gaia": 132,
+   "exptime_s": 53.907456,
+   "horizons_unc": [
+    "4.764",
+    "0.070",
+    "0.046",
+    ""
+   ],
+   "across_arcsec": 0.0088
+  },
+  {
+   "image": "SDSS run 8116 camcol 3 field 325 r",
+   "name": "63195 (2000 YN120)",
+   "stn": "645",
+   "band": "r",
+   "utc_mid": "2009-10-18T06:48:35.368Z",
+   "V": 18.83,
+   "dra": -0.0081,
+   "ddec": -0.0123,
+   "err_ra": 0.0207,
+   "err_dec": 0.021,
+   "rate_arcsec_h": 20.29,
+   "rate_ra": -19.4561,
+   "rate_dec": -5.76398,
+   "time_offset_s": 1.99,
+   "time_offset_err_s": 3.68,
+   "time_error_detectable_s": 11.04,
+   "sn": 214.2,
+   "n_gaia": 128,
+   "exptime_s": 53.907456,
+   "horizons_unc": [
+    "8.043",
+    "0.031",
+    "0.019",
+    ""
+   ],
+   "across_arcsec": -0.0095
+  },
+  {
+   "image": "c4d_180902_061924 z N1",
+   "name": "261573 (2005 WB191)",
+   "stn": "W84",
+   "band": "z",
+   "utc_mid": "2018-09-02T06:20:04.528Z",
+   "V": 20.0,
+   "dra": 0.006,
+   "ddec": 0.0291,
+   "err_ra": 0.0229,
+   "err_dec": 0.0226,
+   "rate_arcsec_h": 16.4,
+   "rate_ra": -16.2005,
+   "rate_dec": 2.569227,
+   "time_offset_s": -0.28,
+   "time_offset_err_s": 5.01,
+   "time_error_detectable_s": 15.04,
+   "sn": 61.5,
+   "n_gaia": 158,
+   "exptime_s": 80.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.094",
+    "0.081",
+    ""
+   ],
+   "across_arcsec": 0.0297
+  },
+  {
+   "image": "c4d_231025_031208 i S30",
+   "name": "331387 (2012 FV3)",
+   "stn": "W84",
+   "band": "i",
+   "utc_mid": "2023-10-25T03:12:53.866Z",
+   "V": 20.376,
+   "dra": 0.0626,
+   "ddec": -0.0279,
+   "err_ra": 0.0312,
+   "err_dec": 0.0335,
+   "rate_arcsec_h": 34.71,
+   "rate_ra": -31.7415,
+   "rate_dec": -14.0345,
+   "time_offset_s": -5.03,
+   "time_offset_err_s": 3.28,
+   "time_error_detectable_s": 9.83,
+   "sn": 30.0,
+   "n_gaia": 107,
+   "exptime_s": 90.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.084",
+    "0.067",
+    ""
+   ],
+   "across_arcsec": -0.0508
+  },
+  {
+   "image": "c4d_241109_023556 i N20",
+   "name": "629640 (2002 VY147)",
+   "stn": "W84",
+   "band": "i",
+   "utc_mid": "2024-11-09T02:36:41.846Z",
+   "V": 19.893,
+   "dra": 0.0131,
+   "ddec": -0.0018,
+   "err_ra": 0.0203,
+   "err_dec": 0.0206,
+   "rate_arcsec_h": 31.09,
+   "rate_ra": -24.4304,
+   "rate_dec": -19.2233,
+   "time_offset_s": -1.08,
+   "time_offset_err_s": 2.37,
+   "time_error_detectable_s": 7.1,
+   "sn": 166.1,
+   "n_gaia": 102,
+   "exptime_s": 90.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.090",
+    "0.071",
+    ""
+   ],
+   "across_arcsec": -0.0095
+  },
+  {
+   "image": "c4d_241109_023556 i N20",
+   "name": "685320 (2009 RW80)",
+   "stn": "W84",
+   "band": "i",
+   "utc_mid": "2024-11-09T02:36:41.846Z",
+   "V": 21.065,
+   "dra": 0.004,
+   "ddec": -0.0064,
+   "err_ra": 0.0236,
+   "err_dec": 0.0242,
+   "rate_arcsec_h": 35.77,
+   "rate_ra": -35.2915,
+   "rate_dec": -5.84158,
+   "time_offset_s": -0.29,
+   "time_offset_err_s": 2.38,
+   "time_error_detectable_s": 7.14,
+   "sn": 43.6,
+   "n_gaia": 103,
+   "exptime_s": 90.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.091",
+    "0.085",
+    ""
+   ],
+   "across_arcsec": -0.007
+  },
+  {
+   "image": "1229.069.wrp.i.55439_47053",
+   "name": "97820 (2000 OZ49)",
+   "stn": "F51",
+   "band": "i",
+   "utc_mid": "2010-08-31T11:17:56.669Z",
+   "V": 17.675,
+   "dra": -0.0059,
+   "ddec": 0.006,
+   "err_ra": 0.0215,
+   "err_dec": 0.0211,
+   "rate_arcsec_h": 37.43,
+   "rate_ra": -30.1069,
+   "rate_dec": -22.2451,
+   "time_offset_s": 0.11,
+   "time_offset_err_s": 2.06,
+   "time_error_detectable_s": 6.17,
+   "sn": 281.8,
+   "n_gaia": 31,
+   "exptime_s": 45.0,
+   "horizons_unc": [
+    "4.499",
+    "0.071",
+    "0.021",
+    ""
+   ],
+   "across_arcsec": 0.0083,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": 0.278,
+    "ddec": 0.216
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": -0.194,
+    "ddec": -0.133
+   }
+  },
+  {
+   "image": "1229.069.wrp.i.55439_47053",
+   "name": "75923 (2000 CL65)",
+   "stn": "F51",
+   "band": "i",
+   "utc_mid": "2010-08-31T11:17:56.669Z",
+   "V": 19.44,
+   "dra": 0.0007,
+   "ddec": 0.0212,
+   "err_ra": 0.0236,
+   "err_dec": 0.0269,
+   "rate_arcsec_h": 34.78,
+   "rate_ra": -33.0304,
+   "rate_dec": -10.8789,
+   "time_offset_s": -0.61,
+   "time_offset_err_s": 2.47,
+   "time_error_detectable_s": 7.41,
+   "sn": 59.4,
+   "n_gaia": 26,
+   "exptime_s": 45.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.012",
+    "0.006",
+    ""
+   ],
+   "across_arcsec": 0.0199,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": 0.313,
+    "ddec": 0.124
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": -0.206,
+    "ddec": -0.047
+   }
+  },
+  {
+   "image": "1229.069.wrp.r.55467_37608",
+   "name": "177769 (2005 JZ145)",
+   "stn": "F51",
+   "band": "r",
+   "utc_mid": "2010-09-28T09:01:53.016Z",
+   "V": 19.912,
+   "dra": 0.0382,
+   "ddec": 0.0166,
+   "err_ra": 0.0468,
+   "err_dec": 0.0496,
+   "rate_arcsec_h": 28.88,
+   "rate_ra": -26.2981,
+   "rate_dec": -11.9453,
+   "time_offset_s": -5.2,
+   "time_offset_err_s": 5.89,
+   "time_error_detectable_s": 17.66,
+   "sn": 17.8,
+   "n_gaia": 28,
+   "exptime_s": 40.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.090",
+    "0.063",
+    ""
+   ],
+   "across_arcsec": -0.0007,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": 0.287,
+    "ddec": 0.129
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": -0.108,
+    "ddec": -0.05
+   }
+  },
+  {
+   "image": "1229.069.wrp.r.56575_34243",
+   "name": "281008 (2006 DU207)",
+   "stn": "F51",
+   "band": "r",
+   "utc_mid": "2013-10-10T08:13:26.482Z",
+   "V": 20.27,
+   "dra": 0.012,
+   "ddec": 0.0036,
+   "err_ra": 0.047,
+   "err_dec": 0.0405,
+   "rate_arcsec_h": 22.99,
+   "rate_ra": -22.8613,
+   "rate_dec": 2.450183,
+   "time_offset_s": -1.78,
+   "time_offset_err_s": 7.34,
+   "time_error_detectable_s": 22.02,
+   "sn": 17.6,
+   "n_gaia": 36,
+   "exptime_s": 40.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.113",
+    "0.100",
+    ""
+   ],
+   "across_arcsec": 0.0049,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": 0.234,
+    "ddec": -0.02
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": -0.115,
+    "ddec": 0.017
+   }
+  },
+  {
+   "image": "1229.069.wrp.i.56586_34512",
+   "name": "100341 (1995 ST44)",
+   "stn": "F51",
+   "band": "i",
+   "utc_mid": "2013-10-21T08:17:20.871Z",
+   "V": 17.91,
+   "dra": 0.0083,
+   "ddec": -0.0024,
+   "err_ra": 0.0205,
+   "err_dec": 0.0203,
+   "rate_arcsec_h": 18.77,
+   "rate_ra": 18.08544,
+   "rate_dec": -5.02119,
+   "time_offset_s": 1.66,
+   "time_offset_err_s": 3.94,
+   "time_error_detectable_s": 11.81,
+   "sn": 297.4,
+   "n_gaia": 34,
+   "exptime_s": 45.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.101",
+    "0.069",
+    ""
+   ],
+   "across_arcsec": 0.0001,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": -0.168,
+    "ddec": 0.046
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": 0.121,
+    "ddec": -0.034
+   }
+  },
+  {
+   "image": "1229.069.wrp.r.56575_34243",
+   "name": "20071 Viareggio (1994 AG)",
+   "stn": "F51",
+   "band": "r",
+   "utc_mid": "2013-10-10T08:13:26.482Z",
+   "V": 18.399,
+   "dra": 0.0153,
+   "ddec": 0.0093,
+   "err_ra": 0.0224,
+   "err_dec": 0.0219,
+   "rate_arcsec_h": 25.06,
+   "rate_ra": -22.3602,
+   "rate_dec": -11.3216,
+   "time_offset_s": -2.57,
+   "time_offset_err_s": 3.2,
+   "time_error_detectable_s": 9.59,
+   "sn": 120.4,
+   "n_gaia": 35,
+   "exptime_s": 40.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.009",
+    "0.004",
+    ""
+   ],
+   "across_arcsec": 0.0014,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": 0.233,
+    "ddec": 0.119
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": -0.109,
+    "ddec": -0.054
+   }
+  },
+  {
+   "image": "1229.069.wrp.i.56586_34512",
+   "name": "27557 (2000 JP55)",
+   "stn": "F51",
+   "band": "i",
+   "utc_mid": "2013-10-21T08:17:20.871Z",
+   "V": 18.801,
+   "dra": -0.0181,
+   "ddec": 0.0043,
+   "err_ra": 0.0209,
+   "err_dec": 0.0213,
+   "rate_arcsec_h": 13.37,
+   "rate_ra": -10.8916,
+   "rate_dec": -7.75831,
+   "time_offset_s": 3.36,
+   "time_offset_err_s": 5.67,
+   "time_error_detectable_s": 17.0,
+   "sn": 104.4,
+   "n_gaia": 37,
+   "exptime_s": 45.0,
+   "horizons_unc": [
+    "7.330",
+    "0.004",
+    "0.001",
+    ""
+   ],
+   "across_arcsec": 0.014,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": 0.088,
+    "ddec": 0.08
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": -0.086,
+    "ddec": -0.044
+   }
+  },
+  {
+   "image": "1229.069.wrp.i.56586_34512",
+   "name": "80738 (2000 CW33)",
+   "stn": "F51",
+   "band": "i",
+   "utc_mid": "2013-10-21T08:17:20.871Z",
+   "V": 19.249,
+   "dra": 0.0032,
+   "ddec": 0.0179,
+   "err_ra": 0.022,
+   "err_dec": 0.0221,
+   "rate_arcsec_h": 14.38,
+   "rate_ra": -13.9832,
+   "rate_dec": -3.34412,
+   "time_offset_s": -1.82,
+   "time_offset_err_s": 5.5,
+   "time_error_detectable_s": 16.51,
+   "sn": 66.9,
+   "n_gaia": 29,
+   "exptime_s": 45.0,
+   "horizons_unc": [
+    "n.a.",
+    "0.006",
+    "0.003",
+    ""
+   ],
+   "across_arcsec": 0.0167,
+   "time_reading_used": "MJD-OBS = TAI start",
+   "if_MJDOBS_were_UTC_start": {
+    "dra": 0.139,
+    "ddec": 0.05
+   },
+   "if_MJDOBS_were_TAI_middle": {
+    "dra": -0.084,
+    "ddec": -0.003
+   }
+  }
+ ]
+}
