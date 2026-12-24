@@ -150,3 +150,11 @@ A further test, written before it is run. Why: TESS adds up light over 21" pixel
  - A source counts if S/N >= 5 at one of these widths inside the region, total brightness within 20.0 to 22.5 (z, i), 20.5 to 22.6 (r), 21.2 to 23.4 (g), and S/N < 3.5 at the same place, width and mask in every image of another night deep enough to show it at S/N 5 (at least 2 images).
  - At most 2 of 50 shifted regions may pass (200 tried, all four widths together). Artificial round sources of FWHM 4" and total brightness i 20.8 and 21.3 (other bands as before) are put in as control.
  - Two nights on one orbit are needed, as before. One night alone means nothing.
+
+Entry 24 December 2026, 18:04 UTC, after the looks at 4 June 2017 (r), 3 July 2017 (g), 7 November 2019 (i, two) and 19 November 2021 (z)
+ Star-like, rule as written: no pass on any of these nights. Spread-out sources: no pass in any of these regions.
+ In the July 2017 g image a spot of g 19.7 lies 9" from the predicted place. It is 0.27 star widths wide and has pixel flag 5 (cosmic ray). It fails brightness and width. Not a source on the sky.
+A further test, written before it is run. Why: the brightness range stops at r 22.1, g 22.9, i and z 22.0. If the TESS brightness is wrong, or the object has an odd colour or varies, it could be fainter. Sources fainter than the range were listed but not tested on other nights.
+ - The same star-like search on the same five exposures with the faint end moved to the 5-sigma limit: r 23.3, g 23.6, i 22.8, z 22.7. Nothing else changes.
+ - Artificial stars at i 22.0, 22.4 and 22.8 (other bands by the same colours).
+ - A pass here is weaker than a pass of the main rule: it needs a brightness that TESS did not give. It would need a second night on one orbit, as before.
