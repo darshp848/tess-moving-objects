@@ -4,15 +4,22 @@
 
 ## To correct now
 
-**No sentence of `FINDINGS.md` (19:52) that I checked is now known to be wrong in a way that matters.** What is left:
+**Nothing that changes a result.** Left open:
 
-**C1, the rest.** The local path with the owner's first name is gone from the newest version of every branch (19:52 and 19:53). It is **still in the old commits** of 21 public branches (commits `dcc0681`, `6b5fa6a` and later copies). Anyone who looks at the history can see it. Removing it needs a history rewrite and a force push on each branch: the owner's decision. The added exposure is small, since the account name is public.
+**C1, the rest.** The local path with the owner's first name is gone from the newest version of every branch (checked again at 20:32). It is **still in the old commits** of 21 public branches. Removing it needs a history rewrite and a force push on each: the owner's decision.
 
-**C8, C9.** `gaia: GAIA-REPORT.md` (unchanged since 17:36) still lacks "no astronomer has checked it" and the other points of `FINAL-CHECKS.md` part A; `gaia: STATUS-GAIA.md` line 12. None changes the result.
+**Closed since round 11:** C8 and C9 (`gaia`, 20:10: report and status corrected). C22 (`REPORT.md`, 20:10, names where `FINDINGS.md` is newer).
 
-**C22. `REPORT.md` (19:25) is older than `FINDINGS.md`** on A16, A17, A19, A21 and A32. `README.md` on `main` says `FINDINGS.md` is the newest, so this is named, not hidden. A reader of the report alone would miss that A32 now has ground nights.
+## Round 12, 20:33 UTC
 
-**Closed since round 10:** C18 (A16 now "medium to high"), C19 (A19, six nights), C20 (A32), C21 (`README.md` and `RESUME.md`), and C1 on the branch tips.
+Looked at: `gaia` report and status (20:10), `lead` report note, `checker` note of 20:07, `main` (20:25: search for earlier finds of A28 to A32).
+
+- **Row 3.** The checker passes on a point of GPT-6.3 Astra: A11's image totals in one record are 486 claimed and 476 summed. `OBJECTS.md` already says so. `FINDINGS.md` does not quote the count.
+- **Row 4.** No new citation.
+- **Row 5.** A28 to A32 have now been searched (`assistant/earlier-discoveries/a28-to-a32.md`): no match, A28 has the unlinked tracklet already known. I did not repeat it. `gaia: STATUS-GAIA.md` now cites my check on Gaia's table: I repeated that query myself at 20:19 (2013 AZ60, 2020 VF1 and 2019 UH12 are in `gaiadr4.sso_source`; 2025 GE is not). It holds.
+- **Row 6, 7.** Nothing new.
+- **Row 11.** Branch tips: no local path, no personal e-mail address. History: C1.
+- **Row 13.** `REPORT.md`, `FINDINGS.md` and `README.md` are consistent about which is newer.
 
 ## Round 11, 20:06 UTC
 
