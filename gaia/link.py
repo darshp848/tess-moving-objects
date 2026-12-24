@@ -8,12 +8,13 @@ HALF, STEP, GAP = (float(x) for x in os.environ.get("LINKWIN", "100 60 190").spl
 SIG = 0.07 / M.AS                 # position error per axis used in the fits
 DS = 1.3e-3                       # step in 1/r (1/au)
 CELL = 300.0                      # arcsec, position cell of the cluster search
+RIN = float(os.environ.get("RIN", 5.3))               # nearest distance searched, au
 RDF = float(os.environ.get("RDF", 0.7))             # largest radial speed searched, in units of escape speed
 REACH = float(os.environ.get("REACH", 400)); GAPMAX = float(os.environ.get("GAPMAX", 260))                     # days of growth on each side
 GPAIR = float(os.environ.get('GPAIR', 20.7))                      # both members of a pair must be brighter than this (on-board G); growth uses all rows
 def hypotheses():
     H = []
-    for s in np.arange(1/31.0, 1/5.3 + DS/2, DS):
+    for s in np.arange(1/31.0, 1/RIN + DS/2, DS):
         r = 1/s; m = RDF*math.sqrt(2*M.GM/r); st = 2*6.5e-4*r*r/HALF; n = max(0, math.ceil(m/st - 0.5))
         for k in range(-n, n+1): H.append((r, k*st if n else 0.0))
     return np.array(H)
