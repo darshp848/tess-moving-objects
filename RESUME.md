@@ -19,3 +19,6 @@ Read `CLAUDE.md`, `BRIEF.md`, `CLAIMS.md` (main), then your branch: its last ten
 
 ## Rules that never lapse
 Nothing goes to the Minor Planet Center, to authors or to anyone else before the owner has seen the final text and said yes to that text. No personal detail in the repository. No word like "discovery", "new" or "first". Credit goes to Han et al. 2026 for everything in their tables.
+
+## 14:12 UTC: limit lifted
+The weekly limit was reset at about 14:10 UTC (0% used). No session needs to stop or to save usage; the old deadline (19:45 UTC today) counts again. The order of importance above still holds, and so does "push after every step".
