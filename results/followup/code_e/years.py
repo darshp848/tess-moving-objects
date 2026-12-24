@@ -43,12 +43,12 @@ def sample(F, use, steps=240, seed=1):
             if len(b): X[b] = X[rng.choice(g, len(b))] + rng.normal(size=(len(b), 6)) * .02; l[b], z[b] = lp(X[b])
         if s >= steps // 2: keep.append(X.copy()); kz.append(np.c_[l, z])
     kz = np.concatenate(kz); X = np.concatenate(keep); return X, kz[:, 0], kz[:, 1]
-def forward(F, use, X):
+def forward(F, use, X, far=False):
     """Highest S/N over the orbits X (first one = best fit), each moved by up to 1.5 arcsec; control: 200 shifts of all."""
-    F.sums(X, use); G = [(a * .75, b * .75) for a in range(-2, 3) for b in range(-2, 3) if np.hypot(a, b) <= 2]; g = lambda o: max(F.sn((o[0] + a, o[1] + b)).max() for a, b in G); s = g((0, 0)); one = max(F.sn(q)[0] for q in G); E, N, _ = F.EN; ext = float(max(np.abs(E).max(), np.abs(N).max())); rng = np.random.default_rng(2); c = []; m = F.H - 4
+    F.sums(X, use); G = [(a * .75, b * .75) for a in range(-2, 3) for b in range(-2, 3) if np.hypot(a, b) <= 2]; g = lambda o: max(F.sn((o[0] + a, o[1] + b)).max() for a, b in G); s = g((0, 0)); one = max(F.sn(q)[0] for q in G); E, N, _ = F.EN; ext = float(max(np.abs(E).max(), np.abs(N).max())); rng = np.random.default_rng(2); c = []; m = F.H - 4; lo = min(6 + ext, .6 * m) if far else 6      # far: controls clear of the bundle (Sector 18 rule)
     while len(c) < 200:
         o = rng.uniform(-m, m, 2)
-        if 6 < np.hypot(*o) < m: c.append(g(o))
+        if lo < np.hypot(*o) < m: c.append(g(o))
     c = np.array(c); return dict(images=int(use.sum()), orbits=len(X), widest_offset_arcsec=round(ext, 1), sn=round(float(s), 2), best_orbit_only=round(float(one), 2), shifted_median=round(float(np.median(c)), 2), shifted_max=round(float(c.max()), 2), p=round(float((1 + (c >= s).sum()) / 201), 4))
 if __name__ == '__main__':
     nm = sys.argv[1]; o = Path(W + 'run/' + nm); h, S = pickle.load(open(o / 'orbit.pkl', 'rb')); have = dict(days=[], images={}); old = np.zeros(0); log = []
@@ -59,7 +59,7 @@ if __name__ == '__main__':
         C = f.Cloud(S, 1500, lo - 40, hi + 40, h=4.); mj0 = C.T0 - 2400000.5; q = {d: C.middle(mj0 + d) for d in (lo, hi)}; half = int(max(30, 45 + 30 * max(max(v[2:]) for v in q.values()))); half = min(half, 110)
         bad = lister(C, lo, hi, have); (o / 'ylist.json').write_text(json.dumps(have)); rows = sorted((r for r in have['images'].values() if lo <= r['day'] <= hi), key=lambda r: r['mjd']); rows = thin(rows)
         D = f.ztf_cutouts(C, rows, o / f'cut_{k}.npz', half=half, minlim=20.0, log=print); F = f.YearFit(S, D); new = np.array([not any(a <= d <= b for a, b in [tuple(map(float, v.split(','))) for v in sys.argv[2:2 + k]]) for d in F.day]); r = dict(window=[lo, hi], region_arcmin={d: [round(x, 2) for x in v[2:]] for d, v in q.items()}, half=half, listed=len(rows), used=len(F.day), no_answer=bad)
-        if k and new.any(): ix = np.r_[S['chain_z'].argmax(), np.random.default_rng(5).choice(len(S['chain']), 399)]; x = np.linalg.solve(F.L, (S['chain'][ix] - F.mu).T).T; r['predicted_new_images'] = forward(F, new, x)
+        if k and new.any(): ix = np.r_[S['chain_z'].argmax(), np.random.default_rng(5).choice(len(S['chain']), 399)]; x = np.linalg.solve(F.L, (S['chain'][ix] - F.mu).T).T; r['predicted_new_images'] = forward(F, new, x, nm.startswith('s18'))
         X, l, z = sample(F, np.ones(len(F.day), bool)); b = l.argmax(); p = F.mu + X @ F.L.T; r['fit'] = dict(sn=round(float(z[b]), 2)); a_, b_ = F.sums(X[b:b + 1], np.ones(len(F.day), bool)); m = F.H - 4; sh = [F.sn((x, y))[0] for x in range(-m, m, 4) for y in range(-m, m, 4) if 8 < np.hypot(x, y) < m]; r['fit'].update(shifted_max=round(float(max(sh)), 2), shifted_n=len(sh)); fl = np.array([v.split('_')[3] for v in F.k])
         r['fit']['mags'] = {c: [int((fl == c).sum()), round(float(a_[fl == c].sum() / np.sqrt(b_[fl == c].sum())), 1), round(float(25 + dict(zg=.5, zr=0., zi=-.2)[c] - 2.5 * np.log10(max(a_[fl == c].sum() / b_[fl == c].sum(), 1e-6))), 2)] for c in sorted(set(fl))}
         g = orbit.pack(F.fr, p, np.zeros(len(p))); r['fit']['elements'] = {c: [round(float(v[b]), 4), round(float(np.median(v)), 4), round(float(v.std()), 4)] for c, v in g['el'].items()}; r['fit']['epoch_jd_tdb'] = float(g['jd'][b]); r['fit']['barycentric_icrf_state'] = g['bary'][b].tolist(); r['seconds'] = round(time.time() - t0); r['when'] = time.ctime()

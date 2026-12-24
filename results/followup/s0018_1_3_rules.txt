@@ -1,0 +1,9 @@
+Thu Dec 24 12:59:56 UTC 2026 RULES for the slow peak of S18 1-3 (x 867.1, y 1973.5), z 9.6, written before any image list or pixel was seen at these places. TESS V estimate 22.4, perhaps 22.0, so r about 21.5 to 22.1.
+Controls in the same field, known objects: (603108) 2014 WB509, V 22.2 (no TESS peak above threshold) and (523750) 2014 US224, V 21.4. Their clouds are made from the JPL track over the sector, blurred by random errors of 3.3" in place and 0.42"/day in rate, and then used exactly like a peak; JPL is not used afterwards. (590218) 2011 UD63 was also suggested and is not used.
+Method: as for S7 1-4 in its last form (code_e/years.py). ZTF difference images, list from IRSA, g r i, at most 8 per night and filter (deepest), listed depth above 20.0, single-image limit S/N 5, bound orbits only. Days are counted from mid-sector.
+Stages, each fitted to all images so far: +-33; +-60; -130 to 110; -130 to 470; -130 to 840.
+Forward test at each new stage: highest S/N over 400 orbits of the fit before, each moved by up to 1.5", on the images new in that stage; control: the same 400 orbits moved together to 200 places, at least 6" outside the bundle where the cutout allows.
+Pass = S/N >= 5 and higher than at all 200 places (p = 0.005).
+CONFIRMED only if the last two forward tests (days 111 to 470 and 471 to 840) both pass. A pass in only one of them, or only in earlier ones, is reported as not confirmed. One try; no other windows.
+Step 1 of the old recipe (90 deepest images, 168 regions) is not used, since it had no power in S7 1-4.
+Identity: the fitted orbit is compared with the MPC and reported lists, with GCT0287 and GCT0301, and with the published TESS TNOs and candidates (same limits as before: 0.5 au in a, 0.02 in e, 0.2 deg in i, 0.5 au in r).
