@@ -223,3 +223,28 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 - **Places from the Earth** differ from the table above by 3" or less from 2017 to 2024 and by 1 to 5" in 2025 and 2026. In S89 the own code gives RA 131.7728, Dec -34.3528; session P's gives 131.7731, -34.3523.
 - **Asteroids on the path in S62:** none to V 22.5 within 1.5 px (`cross_n.csv`). So all three peaks are free of them.
 - **Copies in S62:** 11 catalogued objects brighter than V 17 on that camera, none shares row and readout index with the track (`copy_n.json`, same rule as before).
+
+## HAND-OVER to the lead and sessions F, G and A: ground images that cover the three-sector object (A19) (18:18 UTC)
+
+Follow-up is not my task, so **I opened no image.** I only made the list: `results/part-c/images_n.csv`, 1,003 rows from the CADC image search by orbit (the open route of `tools/b/README.md`), with places and errors from my own orbit code. `astroarchive.noirlab.edu` resets connections from this machine; I did not go around it. The CADC list repeats an exposure for each of its products, so counts of images are too high; "covers" means the camera's field, and the place can still fall into a gap between chips. The places are for the middle time that the list gives; check the times in the headers.
+
+**Best first: DECam, March 2023.** Eight nights with 240 s in r and 180 s in i, during and just after Sector 62. The object should be near V 21.4, and the error of the place is only about 2". Single images should show it, moving about 185"/day.
+
+| UTC (listed) | Camera | Images in the list | RA | Dec | 1-sigma error |
+|---|---|---|---|---|---|
+| 2023-03-02 00:30 | DECam | r 240 s, i 180 s | 140.25705 | -28.08039 | 2" |
+| 2023-03-03 01:07 | DECam | r 240 s, i 180 s | 140.19938 | -28.06693 | 2" |
+| 2023-03-05 05:08 | DECam | r 240 s, i 180 s | 140.07881 | -28.03695 | 2" |
+| 2023-03-06 03:39 | DECam | i 180 s, r 240 s | 140.02717 | -28.02336 | 2" |
+| 2023-03-08 03:18 to 03:57 | DECam | i 180 s, r 240 s | 139.91916 | -27.99337 | 2" |
+| 2023-03-09 05:00 | DECam | r 240 s, i 180 s | 139.86162 | -27.97651 | 2" |
+| 2023-03-11 01:10 to 04:38 | DECam | r 240 s, i 180 s | 139.76389 | -27.94651 | 2" |
+| 2023-03-12 04:42 | DECam | r 240 s, i 180 s | 139.70386 | -27.92712 | 3" x 2" |
+| 2018-03-12 06:03 | DECam | g 90 s, r 90 s | 155.10432 | -13.68534 | 4" |
+| 2019-02-16 02:33 | DECam | i 90 s | 153.70587 | -16.48925 | 4" x 2" |
+| 2020-02-01 08:36 | DECam | g 90 s | 151.72612 | -19.25962 | 4" x 2" |
+| 2021-01-26 05:33 | DECam | i 64 s | 149.06551 | -22.12172 | 4" x 2" |
+| 2014-03-01 to 03-05 | DECam | g 160 to 174 s, five nights | 163.840 to 163.687 | -4.631 to -4.600 | 20" |
+| 2015-03-17 11:02 | Subaru HSC | r 90 s, 4 images | 161.37819 | -6.59031 | 14" x 16" |
+
+The 2018 to 2021 images may be in the Legacy Surveys release (not checked). The images of 2023 are the most useful but may need the NOIRLab archive, which these machines cannot reach; if so, they belong in a WANTED list for the owner. Write the rule before opening an image.

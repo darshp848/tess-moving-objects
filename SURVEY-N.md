@@ -1,12 +1,12 @@
 # SURVEY, worker N
 
-Written 18:09 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 18:18 UTC, 24 December 2026. DRAFT, made while the survey runs.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
 ## Main results
 
-1. **One object in three TESS sectors: S9 1-1 fast (313, 693), z 9.9; S35 2-3 fast (1375, 540), z 11.3; S62 2-4 fast (371, 1676), z 16.6.** Both later places were written and pushed before their fields were loaded; the last peak is 1 px from the written place and is the only one over 7.5 in its field. One orbit fits all three (chi2 1.04 for 7 degrees of freedom), and a second code of my own finds the same one: closest approach 20.1 au, a about 240 au (211 to 289), e 0.92, tilt 108.24 deg, all against the center of mass; V 21.4 to 21.9. Its brightness follows its distance. No known object was found for it so far (session K for the first two sectors, JPL, orbit planes). No catalogued asteroid crosses the three paths, and no copy of a bright catalogued object was found. It is a **linked candidate, TESS only, not confirmed from the ground.**
+1. **One object in three TESS sectors: S9 1-1 fast (313, 693), z 9.9; S35 2-3 fast (1375, 540), z 11.3; S62 2-4 fast (371, 1676), z 16.6.** Both later places were written and pushed before their fields were loaded; the last peak is 1 px from the written place and is the only one over 7.5 in its field. One orbit fits all three (chi2 1.04 for 7 degrees of freedom), and a second code of my own finds the same one: closest approach 20.1 au, a about 240 au (211 to 289), e 0.92, tilt 108.24 deg, all against the center of mass; V 21.4 to 21.9. Its brightness follows its distance. No known object was found for it so far (session K for the first two sectors, JPL, orbit planes). No catalogued asteroid crosses the three paths, and no copy of a bright catalogued object was found. It is a **linked candidate, TESS only, not confirmed from the ground.** Public DECam images of eight nights in March 2023 (180 and 240 s) cover its place to about 2"; I listed them for the follow-up sessions and opened none (`results/part-c/images_n.csv`, table in `NOTES-N.md`).
 2. **A reported object found again in two sectors, blind: S5 1-1 slow (697, 1203), z 8.8, and S32 1-1 slow (696, 1275), z 8.7,** the second in a box written first. Very probably GCT0028 of G. Cerati, at V about 22.2. I first wrote it down as a link without a match; that is corrected in `NOTES-N.md`.
 
 ## Fields done

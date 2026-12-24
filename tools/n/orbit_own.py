@@ -15,7 +15,7 @@ for n, x, y in P:
     r = json.load(open(glob.glob(R + f'part-*/{n}.json')[0])); h = min(r['peaks']['fwd'], key=lambda h: np.hypot(h['x'] - x, h['y'] - y)); w = get_wcs(json.load(open(f'data/small/{n}/meta.json'))); b = json.load(open(f'data/small/{n}/t_fast.json')); b = np.ravel(b['t'] if isinstance(b, dict) else b)
     t = np.array([b.min(), r['tref'], b.max()]) + 2457000; a = w.all_pix2world([h['ends'][0], [h['x'], h['y']], h['ends'][1]], 0); J += t.tolist(); S += a.tolist(); O += ephem.tess(t).tolist()
 J, S, O = map(np.array, (J, S, O)); T0 = J.mean(); u = np.c_[np.cos(np.radians(S[:, 1])) * np.cos(np.radians(S[:, 0])), np.cos(np.radians(S[:, 1])) * np.sin(np.radians(S[:, 0])), np.sin(np.radians(S[:, 1]))]
-E = np.c_[-np.sin(np.radians(S[:, 0])), np.cos(np.radians(S[:, 0])), 0 * S[:, 0]]; N = np.cross(u, E); H = 2.; lo = 2457780.; g = np.arange(lo, 2461500., H / 2)
+E = np.c_[-np.sin(np.radians(S[:, 0])), np.cos(np.radians(S[:, 0])), 0 * S[:, 0]]; N = np.cross(u, E); H = 2.; lo = 2456200. if os.environ.get('N_EPH') else 2457780.; g = np.arange(lo, 2461500., H / 2)
 B = {k: ac.get_body_barycentric(k, at.Time(g, format='jd', scale='tdb')).xyz.to('au').value.T for k in M}; i0 = int(round((T0 - lo) / H)) * 2; T0 = g[i0]
 def acc(p, i): return sum(GM * m * (B[k][i] - p) / np.linalg.norm(B[k][i] - p) ** 3 for k, m in M.items())
 LIM = [J.min() - 12, J.max() + 12]
@@ -56,3 +56,7 @@ def place(z):
     return np.degrees(np.arctan2(q[:, 1], q[:, 0])) % 360, np.degrees(np.arcsin(q[:, 2] / d))
 b0 = place(s); Z = np.array([place(z) for z in D[:40]])
 for i, j in enumerate(jj): print(at.Time(j, format='jd').iso[:16], 'TESS' if i == len(jd) else 'Earth', f'RA {b0[0][i]:.4f} Dec {b0[1][i]:+.4f} +- {np.std(Z[:, 0, i]) * np.cos(np.radians(b0[1][i])) * 3600:.1f}" {np.std(Z[:, 1, i]) * 3600:.1f}"')
+if os.environ.get('N_EPH'):          # daily places from the Earth, 2012 to 2026, for lists of archive images: JD, RA, Dec, 1-sigma errors in arcsec
+    jj = np.arange(2456230.5, 2461410., 1.); ob = ac.get_body_barycentric('earth', at.Time(jj, format='jd', scale='tdb')).xyz.to('au').value.T; c = place(s); Z = np.array([place(z) for z in D[:16]])
+    np.save(os.environ['N_EPH'], np.c_[jj, c[0], c[1], np.std(Z[:, 0], 0) * np.cos(np.radians(c[1])) * 3600, np.std(Z[:, 1], 0) * 3600])
+    np.savez(os.environ['N_EPH'] + '.states.npz', jd=g[::2], X=path(s), sun=B['sun'][::2])
