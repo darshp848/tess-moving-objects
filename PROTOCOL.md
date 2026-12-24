@@ -7,19 +7,21 @@ Version 2, 24 December 2026, 09:20 UTC (version 1: 08:45; the changes follow the
 2. Star subtraction in blocks of 128 x 128 px: each pixel's light curve is fitted with splines of 2 days and the 32 strongest principal components of the block, weighted by the noise of each bin. Bins that a component has locked on to (leverage over 0.5) are dropped. Residuals are clipped at 5 sigma. Pixels with residuals that stay correlated in time get less weight.
 3. Known asteroids with V < 19 moving faster than 20 px/day are cut out.
 4. Matched filter with the TESS PRF, with a variance map.
-5. Search: tiles of 256 px, all bound orbits (transverse speed up to 1.26 times the circular speed) moving eastward around the Sun, 4.5 to 32 au from TESS, with mean rate 5.6 to 18.4 px/day (completeness is stated for 6 to 18). Paths are two-body orbits seen from TESS's own position. Speed step 0.14 px/day; distance steps so that the curve is right to 0.8 px. Two-level sum in integers.
+5. Search: tiles of 256 px. Paths are two-body orbits seen from TESS's own position, 4.5 to 32 au from TESS, mean rate 5.6 to 18.4 px/day (completeness is stated for 6 to 18). Orbits move **forward (eastward) around the Sun**, with a transverse speed up to 1.26 times the circular speed. Backward orbits are not in the grid: beyond about 13 au they are mostly caught by a forward path of a different distance, nearer than that they move faster than 18 px/day and are not searched. Speed step 0.14 px/day; distance steps so that the curve is right to 0.8 px. Two-level sum in integers.
 6. Every local peak of the grid stage with S/N 6.0 or more (at most 250 per tile, strongest first) is refined with interpolated sums over mean position, mean velocity and distance. Radial speed is taken as zero.
 7. S/N `z` = weighted sum over its standard deviation, divided by the measured spread of random tracks in the same tile **at the same speed** (four speed groups, straight-line fit).
 8. The same search with every offset reversed in sign (x and y), same cuts, same threshold.
 
 ## Cuts (fixed)
-With 8 equal time segments, using those that hold over 3% of the weight:
-- at least 4 segments used, and at most one of them negative;
-- chi-square of the segments about a constant source at most 3.5 per degree of freedom plus 4 (looser for bright sources);
-- S/N without the best segment at least 0.65 of the full S/N.
+With 8 equal time segments:
+- at least 4 segments hold over 3% of the weight each, and at most one of those is negative;
+- chi-square of all segments about a constant source at most 3.5 per degree of freedom plus 4 (looser for bright sources);
+- S/N without the segment that adds most at least 0.65 of the full S/N.
+**Local S/N:** for every peak with z >= 6.3 that passes, the stacked surroundings (25 x 25 px along the same path, centre left out) are measured. Where they are rougher than the tile's random tracks by more than 15%, z is divided by the excess. All thresholds refer to this z.
 Tracks that refinement moved out of the speed range or to an unbound path are dropped and counted (`nout`). Duplicates are removed after the cuts: two peaks that share a path within 6 px at two or more of nine times count once, and a peak that passes the cuts is never removed by one that fails them.
 
 ## Thresholds
+Gate counts with the final cuts, z >= 6.5 / 7 / 7.25 / 7.5: S19 1-2 forward 54 / 6 / 3 / 3 and reversed 33 / 8 / 3 / 0 (the three forward ones are Bienor, 2006 UX184 and one unexplained peak); S23 1-2 forward 62 / 11 / 7 / 2 and reversed 67 / 8 / 2 / 0.
 - **Follow-up list: z >= 7.5 after cuts.** Most entries near 7.5 are expected to be false. Every one gets a known-object check and a picture.
 - **Weight as a single-sector peak:** given by the pooled reversed counts of the whole survey at the same z. A forward peak is called "strong" only if the pooled reversed searches have fewer than 0.1 peaks per survey expected at its z (fit of an exponential to the pooled reversed counts from 6.5 up).
 - **Linking list: z >= 6.5 after cuts.** Pairs from two sectors are linked with worker C's tool and its four fixed conditions (fit probability over 0.001, e < 1, 5 to 150 au). Chance rate: the same number of pairs made from reversed peaks, with both velocities turned round, and forward peaks shifted by 100 px. A link counts only if fewer than 0.1 such chance links are expected.
@@ -31,6 +33,7 @@ Tracks that refinement moved out of the speed range or to an unbound path are dr
 - Every survey field: 700 injections at V = 20.5 in the images, cleaned in two strips, S/N measured along the true track (`depth.py`). This scales the full blind test to the field.
 - Reported by speed (6 to 10, 10 to 14, 14 to 18 px/day), because slow objects lose more to the star subtraction.
 - It covers objects that are on the CCD at mid-sector. Objects that enter later or leave earlier are neither searched nor counted.
+- It is for forward orbits. A small extra set of backward orbits is measured separately in one gate field.
 - Injections share the PRF model, the orbit limits and the WCS with the search. Known objects are the only outside check; every field lists the known ones and whether they were found.
 - V - Tmag = 0.65. T = 20.44 gives 1 e/s.
 
@@ -61,5 +64,7 @@ The same code with 3 h bins, splines of 9 days, 16 components, 20 to 160 au (`mo
 - Noise scale by speed, refinement at constant mean velocity, every grid peak over 6.0 refined, search edges widened to 5.6 and 18.4 px/day and 4.5 au: all from the G4 review, before any survey field.
 - Bins with wide tails in a block (more than 1% of filtered pixels beyond 4 sigma, and more than 3 times the usual share of that block) are dropped there: scattered light at orbit ends put single bins of S/N 9 into tracks.
 - Cuts before removal of duplicates; tracks outside the range dropped; completeness from the final list (second outside review).
+- Local S/N and a stricter segment test (10:00 UTC): in S23 1-2 reversed peaks over 7.5 gathered around one bright area (15 before, 0 after; forward 8 before, 2 after). Applied the same way to forward, reversed and injected peaks.
+- Wording on backward orbits corrected (found by the checker).
 - Splines 1 to 2 days: injections of V 20.5 (S/N at 6 to 10, 10 to 14, 14 to 18 px/day): S19 1-2 25.1, 32.7, 36.3 became 27.0, 32.5, 34.9; S23 1-2 25.1, 34.1, 37.8 became 32.5, 39.7, 41.4.
 - Sky positions: the SIP reference pixel was not moved with the trimmed columns (up to 4 px near the edges). Found by workers C and E.

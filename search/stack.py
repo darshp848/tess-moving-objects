@@ -129,7 +129,7 @@ def one_tile(F, x0, y0, sign, par, T, ng, top):
         if z < 5.5: continue
         # refinement may walk out of the searched range or to an unbound path: such tracks are counted and dropped
         if va * va + vb * vb > 2 * geom.GM / rh or not lo - .2 <= sp <= hi + .2: nout += 1; continue
-        hits.append(dict(tx=int(x0), ty=int(y0), x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
+        hits.append(dict(tx=int(x0), ty=int(y0), u=round(u, 4), x=float(x), y=float(y), vx=float(v[0]), vy=float(v[1]), delta=dl, va=va, vb=vb, z0=float(Z[yy[k], xx[k]]), z=z, d=float(b.sum()),
                          seg=[round(float(f / np.sqrt(max(w, 1e-3)) / u), 2) for f, w in zip(a, b)], segd=[round(float(w), 1) for w in b], ends=q[[0, -1]].round(1).tolist()))
     hits.sort(key=lambda h: -h['z'])
     return dict(mean=m, sd=[round(float(sd(v)), 3) for v in np.linspace(*F.cfg['rate'], 5)], ntrack=len(par), nshape=ng, dmin=dmin, npeak=npk, nout=nout, hits=hits)
