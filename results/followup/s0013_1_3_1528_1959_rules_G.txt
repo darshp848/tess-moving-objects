@@ -32,3 +32,6 @@ Thu Dec 24 13:04:40 UTC 2026 PREDICTIONS for unused 2019 images from TESS + 2019
  c4d_191009_002617 MJD 58765.01877 i RA 286.49977 Dec -39.39184 1 sigma 12.7 x 2.3 arcsec PA 64
  c4d_191009_002817 MJD 58765.02016 i RA 286.49979 Dec -39.39183 1 sigma 12.7 x 2.3 arcsec PA 64
  Order: May 17 z (both exposures; pass needs S/N >= 5 in one and >= 3.5 at the same place in the other), then October 5 and 9 i the same way, refit after each pass.
+
+Thu Dec 24 13:08:07 UTC 2026 RESULT 2019-05-17 z: not testable. The predicted place falls 51 pixels (13 arcsec) outside chip N21 of c4d_190517_072730 (the viewer lists the chip, the image does not hold the place); c4d_190517_073233 is not listed there. The automated test printed "S/N 63 at the exact place" and a row of peaks 14 arcsec south: that is the chip edge, not sky. No evidence either way.
+ N-body fit (E's nbody.py, copied as code_G/p3_nbody_e.py) to the same three nights gives the October places within 0.2 arcsec of the two-body ones (286.45678 -39.42810; 286.49981 -39.39181). The written two-body places and ellipses stand for October.
