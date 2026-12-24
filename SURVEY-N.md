@@ -1,12 +1,12 @@
 # SURVEY, worker N
 
-Written 18:03 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 18:09 UTC, 24 December 2026. DRAFT, made while the survey runs.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
 ## Main results
 
-1. **One object in three TESS sectors: S9 1-1 fast (313, 693), z 9.9; S35 2-3 fast (1375, 540), z 11.3; S62 2-4 fast (371, 1676), z 16.6.** Both later places were written and pushed before their fields were loaded; the last peak is 1 px from the written place and is the only one over 7.5 in its field. One orbit fits all three (chi2 1.04 for 7 degrees of freedom): closest approach 20.1 au, a about 257 au (220 to 307), tilt 108.23 deg, V 21.4 to 21.9. Its brightness follows its distance. No known object was found for it so far (session K for the first two sectors, JPL, orbit planes). It is a **linked candidate, TESS only, not confirmed from the ground.**
+1. **One object in three TESS sectors: S9 1-1 fast (313, 693), z 9.9; S35 2-3 fast (1375, 540), z 11.3; S62 2-4 fast (371, 1676), z 16.6.** Both later places were written and pushed before their fields were loaded; the last peak is 1 px from the written place and is the only one over 7.5 in its field. One orbit fits all three (chi2 1.04 for 7 degrees of freedom), and a second code of my own finds the same one: closest approach 20.1 au, a about 240 au (211 to 289), e 0.92, tilt 108.24 deg, all against the center of mass; V 21.4 to 21.9. Its brightness follows its distance. No known object was found for it so far (session K for the first two sectors, JPL, orbit planes). No catalogued asteroid crosses the three paths, and no copy of a bright catalogued object was found. It is a **linked candidate, TESS only, not confirmed from the ground.**
 2. **A reported object found again in two sectors, blind: S5 1-1 slow (697, 1203), z 8.8, and S32 1-1 slow (696, 1275), z 8.7,** the second in a box written first. Very probably GCT0028 of G. Cerati, at V about 22.2. I first wrote it down as a link without a match; that is corrected in `NOTES-N.md`.
 
 ## Fields done
@@ -206,13 +206,17 @@ S89 2-1.
 
 ## Asteroids that cross the fast peaks
 
-`results/part-c/cross_n.csv` lists, for each fast peak of z 7.5 or more, the catalogued asteroids to V 22.5 within 1.5 px of its path (code `tools/n/cross.py`, method of the review session). What they explain is in the notes above.
+`results/part-c/cross_n.csv` lists, for each fast peak of z 7.5 or more, the catalogued asteroids to V 22.5 within 1.5 px of its path (code `tools/n/cross.py`, method of the review session). What they explain is in the notes above. None crosses any of the three peaks of the first object.
+
+## Two kinds of V in this report
+
+The tables give V from the light in the stack, without a correction for light that the star removal takes away; it is about 0.7 mag too faint for fast peaks. The V in "Main results" comes from the S/N of planted objects in the same field. Both assume V - T = 0.65.
 
 ## Not checked
 
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
-- No independent stack was made and no ground image was looked at by me for any peak. The joint orbit of my link was fitted with session P's code, not with a second one. The other links are quoted from session P and the lead.
-- For the link: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that; `safeguards` gives 0.03 to 0.04 for two real objects); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
+- No independent stack was made and no ground image was looked at by me for any peak. The orbit of the three-sector object was fitted with session P's code and with one of my own; both use the same peaks. The other links are quoted from session P and the lead.
+- For the three-sector object: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that; `safeguards` gives 0.03 to 0.04 for two real objects; that was for two sectors, before the third); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
 - The 50% limits are scaled from one field of the lead. I made no blind test in my own fields.
 - Speeds under 1 and over 18 pixels per day; objects that were not on the CCD at the middle of the sector; objects closer than 4.5 au to TESS. Orbits that go backward around the Sun are not in the grid: beyond about 13 au most are caught by a forward path, nearer ones are not searched. Very bright stars leave holes that I did not map.
 - Peaks between z 6.5 and 7.5 are listed in the result files. I looked at none of them one by one, except those in a box of the linker.

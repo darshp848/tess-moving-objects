@@ -8,13 +8,17 @@
 
 ## Asteroids that cross the fast peaks
 
-`results/part-c/cross_n.csv` lists, for each fast peak of z 7.5 or more, the catalogued asteroids to V 22.5 within 1.5 px of its path (code `tools/n/cross.py`, method of the review session). What they explain is in the notes above.
+`results/part-c/cross_n.csv` lists, for each fast peak of z 7.5 or more, the catalogued asteroids to V 22.5 within 1.5 px of its path (code `tools/n/cross.py`, method of the review session). What they explain is in the notes above. None crosses any of the three peaks of the first object.
+
+## Two kinds of V in this report
+
+The tables give V from the light in the stack, without a correction for light that the star removal takes away; it is about 0.7 mag too faint for fast peaks. The V in "Main results" comes from the S/N of planted objects in the same field. Both assume V - T = 0.65.
 
 ## Not checked
 
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
-- No independent stack was made and no ground image was looked at by me for any peak. The joint orbit of my link was fitted with session P's code, not with a second one. The other links are quoted from session P and the lead.
-- For the link: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that; `safeguards` gives 0.03 to 0.04 for two real objects); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
+- No independent stack was made and no ground image was looked at by me for any peak. The orbit of the three-sector object was fitted with session P's code and with one of my own; both use the same peaks. The other links are quoted from session P and the lead.
+- For the three-sector object: how often chance, or two different real objects, would give such a pair (session P and the branch `safeguards` count that; `safeguards` gives 0.03 to 0.04 for two real objects; that was for two sectors, before the third); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`).
 - The 50% limits are scaled from one field of the lead. I made no blind test in my own fields.
 - Speeds under 1 and over 18 pixels per day; objects that were not on the CCD at the middle of the sector; objects closer than 4.5 au to TESS. Orbits that go backward around the Sun are not in the grid: beyond about 13 au most are caught by a forward path, nearer ones are not searched. Very bright stars leave holes that I did not map.
 - Peaks between z 6.5 and 7.5 are listed in the result files. I looked at none of them one by one, except those in a box of the linker.

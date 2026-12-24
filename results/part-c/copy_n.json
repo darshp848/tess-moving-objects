@@ -78,5 +78,25 @@
   "outputs": [
    1
   ]
+ },
+ {
+  "peak": [
+   "s0062_2_4",
+   371.2,
+   1676.5
+  ],
+  "objects_V17": 11,
+  "largest_share": 0.0,
+  "of": [
+   "copy",
+   1,
+   "C/2019 L3 (ATLAS)",
+   14.3
+  ],
+  "flagged": false,
+  "control_largest": 0.0,
+  "outputs": [
+   0
+  ]
  }
 ]

@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 18:03 UTC. 13 fields finished. **The S9 1-1 + S35 2-3 object is seen in a third sector, S62 2-4 (371, 1676), z 16.6, 1 px from the place written before loading. One orbit fits all three: q 20.1 au, tilt 108.2 deg, chi2 1.04 for 7. TESS only. Places for ground images are below.** The second link is the reported object GCT0028. Running the last field, S89 2-1: a fourth sector for the first object.
+Updated 18:09 UTC. 13 fields finished. **The S9 1-1 + S35 2-3 object is seen in a third sector, S62 2-4 (371, 1676), z 16.6, 1 px from the place written before loading. Two orbit codes agree: q 20.1 au, tilt 108.2 deg. TESS only. Places for ground images are below.** The second link is the reported object GCT0028. Running the last field, S89 2-1: a fourth sector for the first object.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -209,6 +209,24 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 - **Seen** means: a forward fast peak with z of 6.5 or more after the cuts, within 6 px of the path at the time that the pipeline uses for the field, vx and vy within 0.5 px/day, and one bound orbit for all four sectors (probability over 0.001). Anything else is a miss and is reported as one.
 - Expected z 15 or more, because it should be a little brighter than in S62.
 - Loading takes about 25 minutes, so the answer comes at about 18:45 UTC, close to the final report. If it is later, I add it to the report afterwards.
+
+## The three-sector orbit with a second code, asteroids and copies (18:09 UTC)
+
+- **Second orbit code** (`tools/n/orbit_own.py`, written by me; it shares only the pipeline's peaks and JPL's table of TESS positions with session P's code). Nine points, three from each track, turned into RA and Dec with the solution in the image headers; Sun and four giant planets; light time. It reaches the same orbit from six starting distances between 10 and 40 au: chi2 9.0 for 12 degrees of freedom with 0.2 px per coordinate, largest miss 5.5" (a quarter of a pixel).
+
+| Against the center of mass | Session P's code | Own code |
+|---|---|---|
+| a (au) | 244 (211 to 289) | 238 (218 to 262) |
+| e | 0.918 (0.905 to 0.930) | 0.916 (0.908 to 0.923) |
+| tilt (deg) | 108.239 (108.231 to 108.248) | 108.239 (108.232 to 108.245) |
+| node (deg) | 350.119 (350.113 to 350.125) | 350.119 (350.115 to 350.123) |
+| perihelion (deg) | 260.80 (260.47 to 261.14) | 260.87 (260.66 to 261.09) |
+| closest approach (au) | 20.08 (20.01 to 20.16) | 20.08 (20.03 to 20.12) |
+
+  Against the Sun alone the elements depend on the date (Jupiter moves the Sun): my heliocentric tilt for February 2021 is 108.30, session P's for March 2019 is 108.23. **Quote the ones against the center of mass.**
+- **Places from the Earth** differ from the table above by 3" or less from 2017 to 2024 and by 1 to 5" in 2025 and 2026. In S89 the own code gives RA 131.7728, Dec -34.3528; session P's gives 131.7731, -34.3523.
+- **Asteroids on the path in S62:** none to V 22.5 within 1.5 px (`cross_n.csv`). So all three peaks are free of them.
+- **Copies in S62:** 11 catalogued objects brighter than V 17 on that camera, none shares row and readout index with the track (`copy_n.json`, same rule as before).
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
