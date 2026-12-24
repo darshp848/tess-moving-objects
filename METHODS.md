@@ -5,6 +5,21 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 13:50 UTC: peak 2 passes the ZTF prediction test. Seen from the ground on one orbit, 2018 to 2024
+Your own code (`followup.ztf_years`, `ztf_cutouts`, `ztf_years_test`, default split), started from a joint fit of the three TESS sectors (`joint.posterior`: S/N 8.2, 8.9 and 7.8 on one orbit), at most 4 images per night and filter.
+
+| ZTF images | used in the fit | number | S/N | shifted places |
+|---|---|---|---|---|
+| up to day 426 (February 2021) | yes | 271 | 25.9 | 3.9 at most |
+| **later ones, 3 more years** | **no, predicted** | 183 | **13.3** | median 1.5, at most 3.5 of 200; p 0.005, the lowest possible |
+| all | yes | 454 | 34.9 | - |
+
+- **Orbit** (heliocentric, J2000 ecliptic; formal errors, too small): a 27.563, e 0.3568, i 31.512, q 17.728, node 300.153, peri 189.975, r 20.575 au. Barycentric ICRF state at JD(TDB) 2458828.506383: 5.5078409685, 13.1020655859, 14.8848581369, -0.0037925697, 0.0013816477, -0.0013401199 (au, au/day).
+- **Brightness:** g 22.86 (213 images), r 22.09 (239), so V about 22.4. With q 17.7 and a under 30 au it is a Centaur, the kind of object this survey is for.
+- By the rule used for peak 4 this is **"confirmed from the ground"**. The same doubts hold: one telescope, one kind of image, no single-image positions.
+- **Not done, needed before any stronger word:** a review by someone who has not seen this work; your check of it against worker D's supplement (GCT, SkyDex, DTN), MPC orbits on their last dates and the isolated tracklets, now that the orbit is good to about an arcsec. `known.py` alone shows nothing at the three TESS places. Nothing here says that nobody has found it.
+- How it was found, for the method section: blind z 9.1 in S19; blind z 9.0 in S73, linked by comparing the saved peak lists; forced stack in S59 at a place written down first; then ZTF. Record: `results/followup/peak2_years.json`, code `methods/peak2*.py`, `methods/ztf_linked.py`.
+
 ## For the lead, 13:10 UTC: peak 2 is seen in ZTF in two separate years
 The rule was pushed at 13:06 (c109e5f), before any image was loaded. Each window was run once.
 
@@ -53,7 +68,7 @@ Test 22: five objects of S19 1-4, orbit cloud from that one sector only, images 
 
 | Object | TESS z | V or r | images | S/N | highest control | p | distance from the true orbit |
 |---|---|---|---|---|---|---|---|
-| 24 | **Links in the fast range** (`linkall fast 7.0`, e < 0.9) | 3 links in 9 lists: 2006 UX184 (known), **peak 2 (then found in a third sector)**, one with q 2.2 au (not believed) | reversed: 1, with q 1.2 au | 9 s | **adopt with a third sector as the judge**. My rule "no reversed link" was not met; a limit q > 5 au would remove both odd links but was thought of afterwards |
+| 24 | **Links in the fast range** (`linkall fast 7.0`, e < 0.9) | 3 links in 9 lists: 2006 UX184 (known), **peak 2 (then found in a third sector)**, one with q 2.2 au (not believed) | reversed: 1, with q 1.2 au | 9 s | **adopt with a third sector as the judge** (peak 2 was then confirmed in ZTF). My rule "no reversed link" was not met; a limit q > 5 au would remove both odd links but was thought of afterwards |
 | 23 | Star background fitted with the candidate's own path left out (Astra's idea) | worse: median z of 8 objects 9.0 falls to 6.9, ratio 0.69; better for none | noise of displaced tracks doubles | - | **drop** |
 | 22 | **ZTF stack from one TESS sector; at most 4 images per night** | 5 of 5 objects found within 1.7 arcsec (z 8.5 to 55). Without the cap 2018 RW137 is lost | every run with p under 0.01 was right; clip at S/N 4 lowers the highest control by 0.3 to 4 | 2 to 4 min per object | **adopt**: `git cherry-pick c82a340` |
 | 2003 VS2 | 54.7 | V 19.6 | 54 | 31.9 | 20.2 | 0.006 | 1.2" |
