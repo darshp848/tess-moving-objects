@@ -1,6 +1,6 @@
 # Safeguards that the search had left out
 
-Branch `safeguards`, 24 December 2026, 18:41 UTC. **All four parts are done; a second look at A10 and A22 is running.** Made by one Claude Opus session with Opus subagents; Fable subagents took a second look at parts 1 and 3 and at A8 and A14. No astronomer has checked it. Nothing was sent to anyone. Rules, pushed before the counts and pixels, with every later change dated: `safeguards/RULES.md` and the files `RULES-ADDED.md`.
+Branch `safeguards`, 24 December 2026, 18:52 UTC. **All four parts are done; a second look at the extra test of A10 is running.** Made by one Claude Opus session with Opus subagents; Fable subagents took a second look at parts 1 and 3 and at A8, A10, A14 and A22. No astronomer has checked it. Nothing was sent to anyone. Rules: `safeguards/RULES.md`, pushed before the counts and pixels, and the files `RULES-ADDED.md`. Later changes are dated and say what had been seen; some additions of part 2a reached the repository only after the runs they cover.
 
 The closest published search (Han et al. 2026, arXiv 2611.18452) guards itself against false objects in three ways that this run had left out or done loosely. They were added here for the objects named in the task.
 
@@ -16,13 +16,14 @@ The closest published search (Han et al. 2026, arXiv 2611.18452) guards itself a
 | A18 | copies in the camera, S28 and S68 | no copy found, no flag | the strength argument may be used. Still a linked candidate | repeats at one row in S68 (one chip searched); ground |
 | A14 | copies in the camera, S20 and S47 | no copy found; brief flags in S20 (two asteroids, 13 and 20 h), flux the same without them | no change | output-edge test |
 | A15 | copies in the camera, S20, S60, S47 | no copy found; a brief flag in S47 (Moon, 1 h) | no change. Its own flux is the weakest here (S/N 6.4 to 8.0 with simpler cleaning) | repeats at one row in S60; ground |
-| **A10** | one night out | days 13 to 25: 9.0 falls to 7.6 without 3 October 2019, which carries 36% of the weight. Days 25 to 45: 6.6. None holds | **Weaker.** Stays a linked candidate; its ZTF support is thin and none of it meets Han's limit | second sector; camera copies |
+| **A10** | one night out | days 13 to 25: 9.0 falls to 7.6 without 3 October 2019, which carries 36% of the weight. Days 25 to 45: 6.6. None holds | **The evidence is thinner than it looked.** None of its test sums meets Han's limit. The drop is what an honest source of this strength would show too. See the next line | second sector; camera copies |
+| **A10** | single nights at places predicted without them (extra test, rule first, not blind) | 22 October 2019: S/N 10.2 (40 images). 23 October: 13.5 (50 images). Place predicted to 0.4 arcsec; 300 shifted sets reach 3.5 at most | **Stronger:** two nights each show it alone. "Linked candidate" is kept here; the lead should judge again after a review | second sector; camera copies; single images by eye |
 | A21 | one night out | three later sums: 9.6, 12.9, 18.6 fall to 8.6, 11.7, 18.1. All hold | keeps "confirmed by stacked images" | its known-object check is still open |
 | A14 | one night out | five later sums hold (lowest 10.8 to 20.3); the first one (8.8) falls to 7.7 | keeps "confirmed by stacked images". The weak first sum gave the orbit for the next ones | |
 | A3 | one night out | later images at the place of an orbit fitted before: 25.0, falls to 24.5. Holds. Four of five seasons hold alone; 2025-26 does not (7.2, 6.7) | keeps "confirmed by stacked images" | older ZTF, Pan-STARRS and LCO sums |
 | A11 | one night out | four later sums: 10.7, 18.0, 19.2, 13.8 fall to 9.7, 17.1, 18.7, 12.9. All hold | no change | |
 | A13 | one night out | two later sums: 10.1 and 19.0 fall to 9.2 and 18.3. Both hold | no change; its case rests on single images | the failed season of 2021-22 |
-| A22 | one night out | days 16 to 32: 10.5, falls to 9.5, holds. Days 32 to 50: 8.8 (published 7.9, so not the same within 10%), falls to 7.94, weak by the rule | stays a linked candidate, with one sum that holds | second sector |
+| A22 | one night out | days 16 to 32: 10.5, falls to 9.5, holds. Days 32 to 50: 8.8 where 7.9 was published, so by the rule "not reproduced"; falls to 7.94 | stays a linked candidate, with one sum that holds | second sector |
 | A9, A14 to A17, A19, A24 | two real objects by chance | under 0.03 expected | no change. For the weak ones false peaks are the main worry, not this | |
 | A1 | larger errors for tree rings and chip edges | orbit moves by less than 0.2 of its old error; errors grow by 9 to 27% | no change; quote the larger errors | true size of both effects on these chips |
 
@@ -41,6 +42,7 @@ The closest published search (Han et al. 2026, arXiv 2611.18452) guards itself a
 - Planted sources went through the same steps. A false source in one night only never held (0 of 99 trials for A11, A13, A21, A22; also caught for A8 and A14; not planted for A3 and A10). An even source at the object's own brightness should always hold, but only 22 of 33 did, all misses in sums near S/N 8 to 10.5. **So "weak" for a short sum is not evidence against the object; it only says the sum is not enough alone.**
 - For A11, A13, A21 and A22 the published sets of orbits were not on file. They were rebuilt from the earlier images, but started near the final orbit, which knows all images. So this is a test of single nights, not a new blind test of the objects. A13 was measured twice, because the first image list was incomplete; so was A3 (first 22.5, "not reproduced", then 25.0 with the full list).
 - The first sum of each object, from which its orbit came, was not judged here for A11, A13, A21 and A22. Removing two nights at once was not tried.
+- **A10, the extra test.** The nightly values showed 22 and 23 October 2019 strong, but on an orbit fitted to them. So the orbit was fitted again without both nights (210 images, S/N 15.1), and both nights passed. The start values partly came from a sum with these nights; a run from the TESS place alone gives the same (10.1 and 13.6). It is not blind, because the two nights had been seen to be strong before the rule was written.
 - Details per sum: `safeguards/part2a/NOTES.md`, `safeguards/part2b/NOTES.md`.
 
 ## Part 3. Copies inside the camera
