@@ -1,14 +1,14 @@
 # Search of Gaia's on-board detection log for objects at 5.5 to 30 au
 
-24 December 2026. Sessions A (lead), B and C. Branches `gaia`, `gaia-b`, `gaia-c`. Nothing was submitted or posted anywhere.
+24 December 2026. Sessions A (lead), B and C. Branches `gaia`, `gaia-b`, `gaia-c`. Nothing was submitted or posted anywhere. AI sessions did the work and wrote this text. **No astronomer has checked it.** Wording corrected after the run (points of branch `checks`, `FINAL-CHECKS.md`, part A); no number was computed again.
 
 ## Answer
 - **No unlisted object was found.** We searched the whole log (July 2014 to January 2020, 154.76 billion rows, whole sky). 534 objects at 5.5 to 30 au pass our rules. All 534 are known.
-- **The search finds nearly all known objects that are bright enough.** Without using names or positions it found all 21 distant objects brighter than about G 20.5 on our list (25 of 26 on session C's list), and 9 of 10 at G 20.5 to 20.75. "Distant" means not a Trojan and not a comet.
+- **The search finds nearly all known objects that are bright enough.** Without using names or positions it found all 21 distant objects brighter than about G 20.5 on our list (25 of 26 on session C's list), and 9 of 10 at G 20.5 to 20.75. These are small numbers: the 95% ranges are about 84 to 100% and 55 to 100%. "Distant" means not a Trojan and not a comet.
 - A deeper run (pairs to G 20.95, beyond 7 au) added two known objects and nothing unlisted.
 - **How complete the null result is:** of 2,000 synthetic objects at 5.5 to 30 au it recovers 92% at G 18.5 to 20.4, 85% at 20.5, 63% at 20.7 and 17% at 20.9. If one rule is dropped (rule 3 below), it is 100%, 91%, 66% and 17%, and still no unlisted object appears.
-- **What it does not cover:** active comets, objects fainter than about G 20.7, and objects with fewer than 5 visits, fewer than 8 detections or an arc under 60 days.
-- **No chance link passed the rules** in control skies that add up to three times the whole mission. That alone shows fewer than 1.0 false objects a sky (95%). A model of the scores gives about 0.03. So our goal of 0.1 rests on the model, not on counts.
+- **What it does not cover:** active comets, objects fainter than about G 20.7, and objects with fewer than 5 visits, fewer than 8 detections or an arc under 60 days. The densest Milky Way fields were not searched deeper, and unlisted objects are most likely there.
+- **No chance link passed the rules** in control skies that add up to three times the whole mission. That alone shows fewer than 1.0 false objects a sky (95%), if the false rate is the same in all shares of the control data, which are uneven and were not all tested equally often. A model of the scores gives about 0.03, uncertain several times either way. So our goal of 0.1 is not shown by counts.
 
 One result shows what the method can do. (2025 GE), a Centaur at 19.7 au designated in 2025, is not in Gaia's own table of solar system objects. The search found it blind: 43 detections in 30 visits, 0.6 arcsec from the JPL orbit. (Ground observations of it, found later, go back to 2010.)
 
@@ -32,7 +32,7 @@ One result shows what the method can do. (2025 GE), a Centaur at 19.7 au designa
 **Rules** (`PROTOCOL-GAIA.md`, entries 1 to 6): 5 visits, 8 detections, 60 days; chi2 per degree of freedom under 1.8 with an error of 0.07" per axis; every visit predicted by a fit without it (rule 3); chance score of 30, and of 25 when counted by visits; 5.5 to 30 au at mid-arc; bound orbit.
 
 ## Known objects, found blind
-Predicted G is JPL's V minus 0.09. Only objects whose orbits can predict 2014 to 2020. Table: `gaia_results/known_recovery.csv`.
+Predicted G is JPL's V minus 0.09. Only objects whose orbits can predict 2014 to 2020. Table: `gaia_results/known_recovery.csv` (made before the last rule; it differs by 1 in two rows, and the table here is right).
 
 | Predicted G | distant objects | Trojans reaching 5.5 au |
 |---|---|---|
@@ -68,7 +68,7 @@ Small groups have their number in brackets. Recovery depends little on distance;
 - **Limits of this test.** The synthetic rows enter after the reduction. The losses before that (detection on board, missing entries, place in the Milky Way) are taken from session C's measurements on 687 known objects. The densest fields near the Galactic centre hold few known objects, so the loss there is poorly known, and the numbers in that column are likely too high.
 - Rule 3 fails 7% of the synthetic objects but 3% of the known ones, because the synthetic position errors have a wide tail.
 - With 92% recovery to G 20.4 under all rules and nothing found, there are fewer than 3.3 unlisted inactive objects (95%) of this kind and brightness, if they resemble the synthetic ones. This is less certain in the densest fields.
-- **A second linker does better in one test.** On the same 400 synthetic objects session B's own linker found 270 and ours 235; the false-alarm rates of the two were not matched. In one crowded field B's found 8 known objects that ours misses, and ours 11 that B's misses.
+- **A second linker does better in one test.** On the same 400 synthetic objects session B's own linker found 270 and ours 235; the false-alarm rates of the two were not matched, and B's had been tuned on that region. In one crowded field B's found 8 known objects that ours misses, and ours 11 that B's misses.
 
 ## False alarms
 A control sky repeats the search with Gaia's orbit turned by 60, 120, 180, 240 or 300 degrees. Everything it links is false.
@@ -94,7 +94,7 @@ Coverage: A's share 180 degrees; B's share 180, and the others on half the windo
 ## Deep run
 Pairs down to G 20.95 (the end of the log) instead of 20.7, from 7 to 31 au, distance rule 7.5 to 30 au, without the densest cells, only links with a row fainter than G 20.7, and with a tighter first fit (chi2 under 9 for four rows). It covers the whole mission; 3.2 million couples of visits were grown for the first two thirds, and session C did the last third. It has no control sky and no completeness of its own, so it can find objects but sets no limit.
 
-It adds two known objects that the main run missed: **(2020 VF1)**, 11 au, G 20.4, whose earliest listed observation from the ground is of 31 December 2019 (Gaia's 16 detections run from December 2018 to January 2020), and 2013 BL76. No unnamed link passes. Three of them have 5 visits, 8 detections and good residuals, but scores of 16 to 20 where 30 is asked, and only 8 of 70, 7 of 21 and 8 of 43 expected detections. All three lie near the Galactic centre: chance links.
+It adds two known objects that the main run missed: **(2020 VF1)**, 11 au, G 20.4, whose earliest listed observation from the ground is of 31 December 2019, an older image found later (discovery observation: 8 November 2020) (Gaia's 16 detections run from December 2018 to January 2020), and 2013 BL76. No unnamed link passes. Three of them have 5 visits, 8 detections and good residuals, but scores of 16 to 20 where 30 is asked, and only 8 of 70, 7 of 21 and 8 of 43 expected detections. All three lie near the Galactic centre: chance links.
 
 ## What we learned about the data
 - **`all_source_astrometry` must not be used as a star list as it is.** It has one entry for each detection without a source: 93 to 99.6% of known-asteroid detections are in it. As a star list it would delete moving objects. As a list of candidates it is the best cleaning step we found.
