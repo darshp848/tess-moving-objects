@@ -22,18 +22,41 @@
      665.26,
      1218.79
     ]
+   },
+   {
+    "name": "454825 (2015 RS118)",
+    "V": 19.605,
+    "chip": "decam-742574-S29",
+    "ra": 172.599492529,
+    "dec": -24.065624537,
+    "d_along": 0.0426,
+    "d_across": -0.0444,
+    "rate_arcsec_per_h": 29.21,
+    "dt_s": 5.25,
+    "dt_err_s": 7.6,
+    "snr": 161.6,
+    "n_gaia": 116,
+    "orbit_1sigma_arcsec": 0.0612,
+    "pixel": [
+     579.82,
+     1240.24
+    ]
    }
   ],
-  "dt_s": 1.55,
-  "dt_err_s": 1.38,
-  "detectable_3sigma_s": 4.1,
+  "dt_s": 1.67,
+  "dt_err_s": 1.87,
+  "detectable_3sigma_s": 5.6,
   "openshut_minus_dateobs_s": 0.043,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.043,
   "exptime_s": 120.0,
   "band": "r",
   "rejected": [],
-  "note": "1 asteroid only"
+  "note": "2 asteroids, reduced chi2 0.23",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 1.36,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": 1.15
  },
  {
   "expnum": 817176,
@@ -80,88 +103,355 @@
    }
   ],
   "dt_s": -0.05,
-  "dt_err_s": 2.05,
-  "detectable_3sigma_s": 6.1,
+  "dt_err_s": 2.42,
+  "detectable_3sigma_s": 7.3,
   "openshut_minus_dateobs_s": 0.167,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.167,
   "exptime_s": 30.0,
   "band": "r",
   "rejected": [],
-  "note": "2 asteroids, reduced chi2 0.14"
+  "note": "2 asteroids, reduced chi2 0.14",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 2.05,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -0.57
  },
  {
   "expnum": 817177,
   "image": "decam-817177-N24",
   "utc_mid": "2019-01-29T05:07:02.314",
-  "asteroids": [],
-  "dt_s": null,
-  "dt_err_s": null,
-  "detectable_3sigma_s": null,
+  "asteroids": [
+   {
+    "name": "491170 (2011 UW)",
+    "V": 21.562,
+    "chip": "decam-817177-N1",
+    "ra": 178.296815193,
+    "dec": -26.704819707,
+    "d_along": -0.011,
+    "d_across": -0.0115,
+    "rate_arcsec_per_h": 8.36,
+    "dt_s": -4.74,
+    "dt_err_s": 15.35,
+    "snr": 30.2,
+    "n_gaia": 118,
+    "orbit_1sigma_arcsec": 0.0296,
+    "pixel": [
+     579.28,
+     3767.52
+    ]
+   },
+   {
+    "name": "596522 (2005 VJ139)",
+    "V": 21.377,
+    "chip": "decam-817177-N24",
+    "ra": 179.885247155,
+    "dec": -27.244105185,
+    "d_along": 0.0182,
+    "d_across": -0.0316,
+    "rate_arcsec_per_h": 9.96,
+    "dt_s": 6.57,
+    "dt_err_s": 12.94,
+    "snr": 34.8,
+    "n_gaia": 118,
+    "orbit_1sigma_arcsec": 0.0329,
+    "pixel": [
+     1164.76,
+     1896.97
+    ]
+   },
+   {
+    "name": "159459 (2000 KB)",
+    "V": 21.281,
+    "chip": "decam-817177-S12",
+    "ra": 179.697775239,
+    "dec": -26.400780154,
+    "d_along": -0.038,
+    "d_across": 0.0096,
+    "rate_arcsec_per_h": 29.59,
+    "dt_s": -4.63,
+    "dt_err_s": 5.12,
+    "snr": 44.4,
+    "n_gaia": 117,
+    "orbit_1sigma_arcsec": 0.0402,
+    "pixel": [
+     874.18,
+     1756.88
+    ]
+   }
+  ],
+  "dt_s": -3.26,
+  "dt_err_s": 4.73,
+  "detectable_3sigma_s": 14.2,
   "openshut_minus_dateobs_s": 0.148,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": 0.148,
   "exptime_s": 30.0,
   "band": "r",
-  "rejected": [],
-  "note": "no usable asteroid measured"
+  "rejected": [
+   {
+    "name": "338310 (2002 VA28)",
+    "chip": "decam-817177-S17",
+    "why": "edge 2065 910"
+   },
+   {
+    "name": "675706 (2016 AS8)",
+    "chip": "decam-817177-S30",
+    "why": "edge 2068 3238"
+   }
+  ],
+  "note": "3 asteroids, reduced chi2 0.33; orbits of these asteroids are only known to 0.02-0.07 arcsec (1 sigma), errors lie mostly along the motion; weak test",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 4.55,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -3.78
  },
  {
   "expnum": 817365,
   "image": "decam-817365-S19",
   "utc_mid": "2019-01-29T09:05:38.585",
-  "asteroids": [],
-  "dt_s": null,
-  "dt_err_s": null,
-  "detectable_3sigma_s": null,
+  "asteroids": [
+   {
+    "name": "22357 (1992 YJ)",
+    "V": 19.63,
+    "chip": "decam-817365-N16",
+    "ra": 178.847139422,
+    "dec": -28.073852922,
+    "d_along": -0.0256,
+    "d_across": 0.0076,
+    "rate_arcsec_per_h": 18.35,
+    "dt_s": -5.02,
+    "dt_err_s": 1.79,
+    "snr": 87.7,
+    "n_gaia": 117,
+    "orbit_1sigma_arcsec": 0.0002,
+    "pixel": [
+     852.78,
+     2844.71
+    ]
+   }
+  ],
+  "dt_s": -5.02,
+  "dt_err_s": 2.21,
+  "detectable_3sigma_s": 6.6,
   "openshut_minus_dateobs_s": 0.147,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.147,
   "exptime_s": 56.0,
   "band": "z",
   "rejected": [],
-  "note": "no usable asteroid measured"
+  "note": "1 asteroid only; 3.1 sigma from the expected +0.5 s with the internal error, 2.5 sigma with the full error",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 1.79,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -5.54
  },
  {
   "expnum": 827105,
   "image": "decam-827105-N13",
   "utc_mid": "2019-02-24T08:02:57.979",
-  "asteroids": [],
-  "dt_s": null,
-  "dt_err_s": null,
-  "detectable_3sigma_s": null,
+  "asteroids": [
+   {
+    "name": "596522 (2005 VJ139)",
+    "V": 20.959,
+    "chip": "decam-827105-N11",
+    "ra": 178.485962874,
+    "dec": -27.370108902,
+    "d_along": -0.0048,
+    "d_across": 0.0492,
+    "rate_arcsec_per_h": 19.51,
+    "dt_s": -0.89,
+    "dt_err_s": 7.58,
+    "snr": 25.9,
+    "n_gaia": 117,
+    "orbit_1sigma_arcsec": 0.0368,
+    "pixel": [
+     1012.41,
+     3717.88
+    ]
+   },
+   {
+    "name": "260100 (2004 NK4)",
+    "V": 19.065,
+    "chip": "decam-827105-N29",
+    "ra": 177.688414297,
+    "dec": -28.001416831,
+    "d_along": -0.0172,
+    "d_across": 0.0275,
+    "rate_arcsec_per_h": 59.43,
+    "dt_s": -1.04,
+    "dt_err_s": 1.76,
+    "snr": 105.6,
+    "n_gaia": 117,
+    "orbit_1sigma_arcsec": 0.0276,
+    "pixel": [
+     684.61,
+     453.47
+    ]
+   },
+   {
+    "name": "585140 (2017 UX43)",
+    "V": 21.018,
+    "chip": "decam-827105-N31",
+    "ra": 178.651962259,
+    "dec": -28.025851184,
+    "d_along": -0.0668,
+    "d_across": 0.0713,
+    "rate_arcsec_per_h": 42.41,
+    "dt_s": -5.67,
+    "dt_err_s": 4.44,
+    "snr": 26.9,
+    "n_gaia": 117,
+    "orbit_1sigma_arcsec": 0.0485,
+    "pixel": [
+     1002.53,
+     3598.62
+    ]
+   }
+  ],
+  "dt_s": -1.63,
+  "dt_err_s": 2.05,
+  "detectable_3sigma_s": 6.2,
   "openshut_minus_dateobs_s": 0.153,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.153,
   "exptime_s": 56.0,
   "band": "z",
-  "rejected": [],
-  "note": "no usable asteroid measured"
+  "rejected": [
+   {
+    "name": "31881 (2000 FL15)",
+    "chip": "decam-827105-S17",
+    "why": "within 35 pixels of the chip edge"
+   },
+   {
+    "name": "530933 (2011 WA159)",
+    "chip": "decam-827105-S20",
+    "why": "edge 1326 4120"
+   },
+   {
+    "name": "384739 (2011 LU12)",
+    "chip": "decam-827105-S21",
+    "why": "edge 2064 -1"
+   }
+  ],
+  "note": "3 asteroids, reduced chi2 0.47; orbits of these asteroids are only known to 0.02-0.07 arcsec (1 sigma), errors lie mostly along the motion",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 1.6,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -2.15
  },
  {
   "expnum": 872542,
   "image": "decam-872542-S8",
   "utc_mid": "2019-07-12T00:04:27.031",
-  "asteroids": [],
-  "dt_s": null,
-  "dt_err_s": null,
-  "detectable_3sigma_s": null,
+  "asteroids": [
+   {
+    "name": "243634 (1999 SH12)",
+    "V": 21.668,
+    "chip": "decam-872542-N26",
+    "ra": 178.076605235,
+    "dec": -26.018544424,
+    "d_along": 0.0215,
+    "d_across": 0.0246,
+    "rate_arcsec_per_h": 24.97,
+    "dt_s": 3.1,
+    "dt_err_s": 5.89,
+    "snr": 15.2,
+    "n_gaia": 114,
+    "orbit_1sigma_arcsec": 0.0022,
+    "pixel": [
+     600.02,
+     3016.63
+    ]
+   },
+   {
+    "name": "248064 (2004 NH31)",
+    "V": 21.994,
+    "chip": "decam-872542-N31",
+    "ra": 178.539325021,
+    "dec": -26.257663846,
+    "d_along": -0.0431,
+    "d_across": 0.0011,
+    "rate_arcsec_per_h": 23.71,
+    "dt_s": -6.55,
+    "dt_err_s": 7.86,
+    "snr": 11.8,
+    "n_gaia": 118,
+    "orbit_1sigma_arcsec": 0.0022,
+    "pixel": [
+     1631.79,
+     2325.54
+    ]
+   }
+  ],
+  "dt_s": -0.37,
+  "dt_err_s": 4.88,
+  "detectable_3sigma_s": 14.6,
   "openshut_minus_dateobs_s": 0.053,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": 0.053,
   "exptime_s": 75.0,
   "band": "z",
-  "rejected": [],
-  "note": "no usable asteroid measured"
+  "rejected": [
+   {
+    "name": "76836 (2000 SB310)",
+    "chip": "decam-872542-S23",
+    "why": "bad fit chi2 8.15"
+   }
+  ],
+  "note": "2 asteroids, reduced chi2 0.97; weak test",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 4.71,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -0.89
  },
  {
   "expnum": 970178,
   "image": "decam-970178-N18",
   "utc_mid": "2021-03-01T08:03:22.099",
-  "asteroids": [],
-  "dt_s": null,
-  "dt_err_s": null,
-  "detectable_3sigma_s": null,
+  "asteroids": [
+   {
+    "name": "83629 (2001 SY316)",
+    "V": 18.776,
+    "chip": "decam-970178-N3",
+    "ra": 188.358289631,
+    "dec": -30.129986231,
+    "d_along": 0.0312,
+    "d_across": 0.0054,
+    "rate_arcsec_per_h": 17.68,
+    "dt_s": 6.36,
+    "dt_err_s": 2.2,
+    "snr": 288.8,
+    "n_gaia": 97,
+    "orbit_1sigma_arcsec": 0.0007,
+    "pixel": [
+     561.51,
+     994.49
+    ]
+   },
+   {
+    "name": "403092 (2008 CA73)",
+    "V": 20.76,
+    "chip": "decam-970178-N9",
+    "ra": 188.256916822,
+    "dec": -30.320026966,
+    "d_along": 0.0155,
+    "d_across": -0.022,
+    "rate_arcsec_per_h": 44.96,
+    "dt_s": 1.24,
+    "dt_err_s": 3.93,
+    "snr": 54.2,
+    "n_gaia": 104,
+    "orbit_1sigma_arcsec": 0.0434,
+    "pixel": [
+     916.22,
+     1938.13
+    ]
+   }
+  ],
+  "dt_s": 5.14,
+  "dt_err_s": 2.53,
+  "detectable_3sigma_s": 7.6,
   "openshut_minus_dateobs_s": 0.148,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.148,
@@ -171,20 +461,14 @@
    {
     "name": "381667 (2009 BT28)",
     "chip": "decam-970178-N15",
-    "why": "bad fit chi2 13.47"
-   },
-   {
-    "name": "83629 (2001 SY316)",
-    "chip": "decam-970178-N3",
-    "why": "bad fit chi2 208.02"
-   },
-   {
-    "name": "403092 (2008 CA73)",
-    "chip": "decam-970178-N9",
-    "why": "bad fit chi2 3.18"
+    "why": "bad fit chi2 4.35"
    }
   ],
-  "note": "no usable asteroid measured"
+  "note": "2 asteroids, reduced chi2 1.29 (error scaled up)",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 2.18,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": 4.62
  },
  {
   "expnum": 970416,
@@ -192,28 +476,66 @@
   "utc_mid": "2021-03-02T06:37:10.177",
   "asteroids": [
    {
+    "name": "841024 (2015 FG192)",
+    "V": 20.761,
+    "chip": "decam-970416-N13",
+    "ra": 189.694326164,
+    "dec": -31.25957247,
+    "d_along": 0.0346,
+    "d_across": -0.0017,
+    "rate_arcsec_per_h": 39.66,
+    "dt_s": 3.14,
+    "dt_err_s": 6.52,
+    "snr": 30.7,
+    "n_gaia": 113,
+    "orbit_1sigma_arcsec": 0.0666,
+    "pixel": [
+     938.81,
+     820.26
+    ]
+   },
+   {
     "name": "381667 (2009 BT28)",
     "V": 20.382,
     "chip": "decam-970416-S14",
     "ra": 188.012108562,
     "dec": -30.572705885,
-    "d_along": 0.0746,
-    "d_across": -0.0253,
+    "d_along": 0.0767,
+    "d_across": -0.0258,
     "rate_arcsec_per_h": 26.12,
-    "dt_s": 10.28,
-    "dt_err_s": 4.96,
+    "dt_s": 10.57,
+    "dt_err_s": 4.95,
     "snr": 46.2,
     "n_gaia": 113,
     "orbit_1sigma_arcsec": 0.0309,
     "pixel": [
-     590.56,
+     590.57,
      2303.51
+    ]
+   },
+   {
+    "name": "352440 (2008 AR28)",
+    "V": 21.02,
+    "chip": "decam-970416-S19",
+    "ra": 189.741300158,
+    "dec": -30.608851012,
+    "d_along": 0.1779,
+    "d_across": -0.058,
+    "rate_arcsec_per_h": 46.58,
+    "dt_s": 13.75,
+    "dt_err_s": 5.03,
+    "snr": 22.4,
+    "n_gaia": 113,
+    "orbit_1sigma_arcsec": 0.0541,
+    "pixel": [
+     1040.12,
+     1418.79
     ]
    }
   ],
-  "dt_s": 10.28,
-  "dt_err_s": 4.96,
-  "detectable_3sigma_s": 14.9,
+  "dt_s": 10.1,
+  "dt_err_s": 3.36,
+  "detectable_3sigma_s": 10.1,
   "openshut_minus_dateobs_s": 0.15,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.15,
@@ -223,7 +545,7 @@
    {
     "name": "228505 (2001 TF21)",
     "chip": "decam-970416-N21",
-    "why": "off>0.15; bad fit chi2 8.35"
+    "why": "bad fit chi2 4.73"
    },
    {
     "name": "403092 (2008 CA73)",
@@ -231,6 +553,10 @@
     "why": "bad fit chi2 3.48"
    }
   ],
-  "note": "1 asteroid only"
+  "note": "3 asteroids, reduced chi2 0.84; orbits of these asteroids are only known to 0.02-0.07 arcsec (1 sigma), errors lie mostly along the motion; weak test; 3.1 sigma from the expected +0.5 s with the internal error, 2.9 sigma with the full error",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 3.1,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": 9.58
  }
 ]

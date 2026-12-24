@@ -1,0 +1,43 @@
+{
+ "orbitsift_files": 128,
+ "skydex_text_files": 16478,
+ "positions_by_source": {
+  "OrbitSift": 11018,
+  "SkyDex": 72477
+ },
+ "positions": 83495,
+ "nearest": [
+  {
+   "sep_deg": 1.181,
+   "jd": 2455609.78,
+   "row": "SkyDex/findings/code/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/pixels.csv 2014 FA70 K14F70A VHS ADP.2014-10-22T14:13:10.043 12 1 325.82 VHS_2PAW"
+  },
+  {
+   "sep_deg": 1.181,
+   "jd": 2455609.78,
+   "row": "SkyDex/findings/code/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/psvs/2014_FA70_W91_ades2022.psv  2014 FA70  CCD W91 2011-02-17T06:40:03.70Z 32.18 150.6562707 -12.3861"
+  },
+  {
+   "sep_deg": 1.384,
+   "jd": 2460790.85,
+   "row": "SkyDex/findings/code/rubin-discoveries-decam-precoveries/psv/archival_positions_ades.psv  2026 GC22 CCD W84 2025-04-25T08:18:33.914Z 212.9114883 -34.8564120 0."
+  },
+  {
+   "sep_deg": 2.508,
+   "jd": 2460801.74,
+   "row": "OrbitSift/anc/2026-12-11T065428.168_0000COdb.psv GCT0354 CCD W84 2025-05-06T05:51:59.641Z 214.2561992 -33.8741039 0.057"
+  },
+  {
+   "sep_deg": 2.508,
+   "jd": 2460801.74,
+   "row": "SkyDex/findings/code/gct-archive-407-tnos/mpc_all_20261210_wave2_part9_part1.psv GCT0354 CCD W84 2025-05-06T05:51:59.641Z 214.2561992 -33.8741039 0.057"
+  },
+  {
+   "sep_deg": 2.508,
+   "jd": 2460801.74,
+   "row": "SkyDex/findings/code/gct-archive-407-tnos/mpc_all_20261210_wave2_part9_part1.psv GCT0354 CCD W84 2025-05-06T05:49:29.408Z 214.2562866 -33.8741525 0.066"
+  }
+ ],
+ "our_image_names_found": [],
+ "control": "planted: a place on our path reads 0.00 arcsec"
+}

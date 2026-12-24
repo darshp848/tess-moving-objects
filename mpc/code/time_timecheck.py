@@ -93,7 +93,7 @@ def chip(n,layer,c,objs):
   dX=(ox[:,None]-x)[(abs(ox[:,None]-x)<25)&(abs(oy[:,None]-y)<25)]; dY=(oy[:,None]-y)[(abs(ox[:,None]-x)<25)&(abs(oy[:,None]-y)<25)]
   cnt=[(np.hypot(dX-u,dY-v)<2).sum() for u,v in zip(dX,dY)]; k=int(np.argmax(cnt)); s_=np.hypot(dX-dX[k],dY-dY[k])<2; sx,sy=np.median(dX[s_]),np.median(dY[s_])
   # PSF shape from bright isolated stars
-  sh=[]
+  sh=[]; pk_=[]
   br=np.argsort(G['phot_g_mean_mag'])
   for i in br:
     ct=cut(im,x[i]+sx,y[i]+sy)
@@ -101,10 +101,13 @@ def chip(n,layer,c,objs):
     if (np.hypot(ox-x[i]-sx,oy-y[i]-sy)<14).sum()!=1: continue
     dd,X,Y=ct; ww=1/np.sqrt(rms**2+np.clip(dd,0,None)/g+(0.02*dd)**2)
     r=least_squares(lambda p:((moff(p[:4],X,Y,p[4:])-dd)*ww).ravel(),[dd.max(),x[i]+sx,y[i]+sy,0,.08,.08,0,2.8],x_scale=[dd.max(),.1,.1,rms,.02,.02,.02,1],bounds=([0,-1e5,-1e5,-1e9,.001,.001,-1,1.3],[1e9,1e5,1e5,1e9,2,2,1,9]))
-    sh.append(r.x[4:]); 
-    if len(sh)>=40: break
+    sh.append(r.x[4:]); pk_.append(dd.max())
+    if len(sh)>=70: break
+    if len(sh)==40:
+      q=np.array(sh); q=2*np.sqrt((2**(1/q[:,3])-1)/np.sqrt(np.clip(q[:,0]*q[:,1]-q[:,2]**2,1e-6,None))); q=q[q>1.5]
+      if len(q) and (q<1.15*np.sort(q)[2 if len(q)>2 else 0]).sum()>=20: break
   if len(sh)<3: return [dict(name=o['name'],chip=c,fail='no psf stars') for o in objs]
-  sh=np.array(sh); fs=2*np.sqrt((2**(1/sh[:,3])-1)/np.sqrt(np.clip(sh[:,0]*sh[:,1]-sh[:,2]**2,1e-6,None))); f0=np.sort(fs[fs>1.5])[max(2,int(.25*(fs>1.5).sum()))]; sh=sh[(fs>1.5)&(fs<1.15*f0)]
+  sh=np.array(sh); fs=2*np.sqrt((2**(1/sh[:,3])-1)/np.sqrt(np.clip(sh[:,0]*sh[:,1]-sh[:,2]**2,1e-6,None))); f0=np.sort(fs[fs>1.5])[max(2,int(.05*(fs>1.5).sum()))]; kk=(fs>1.5)&(fs<1.15*f0); sat=min(sat,1.1*np.array(pk_)[kk].max()) if (fs>1.4*f0).sum()>=5 else sat; sh=sh[kk]
   b=np.median(sh,0); fw=2*np.sqrt((2**(1/b[3])-1)/np.sqrt(b[0]*b[1]-b[2]**2))
   wt=lambda X,Y:[float(v) for v in tp(*w.all_pix2world(X,Y,0),ra0,de0)]
   xi,eta=tp(ra,de,ra0,de0); T=[]; sid=[]
@@ -160,7 +163,7 @@ def pre(l,c):
   except Exception as ex: print('pre',c,repr(ex)[:80],flush=True)
 def good(n):
   pk=[o for o in json.load(open(f'{D}/pk2/{n}.json')) if o['chips']]; g=[o for o in pk if max(o['s3ra'],o['s3de'])<0.05]
-  return (g if len(g)>=3 else pk)[:4]
+  return (g if len(g)>=3 else pk)[:int(os.environ.get('CAP',4))]
 def main(n):
   pk=good(n); by={}
   for o in pk:

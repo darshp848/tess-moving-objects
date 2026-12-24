@@ -44,8 +44,8 @@
    }
   ],
   "dt_s": 1.92,
-  "dt_err_s": 1.03,
-  "detectable_3sigma_s": 3.1,
+  "dt_err_s": 1.65,
+  "detectable_3sigma_s": 5.0,
   "openshut_minus_dateobs_s": -1.546,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": -1.546,
@@ -68,7 +68,11 @@
     "why": "edge -21 405"
    }
   ],
-  "note": "2 asteroids, reduced chi2 0.07; OPENSHUT is 1.55 s before DATE-OBS"
+  "note": "2 asteroids, reduced chi2 0.07; OPENSHUT is 1.55 s before DATE-OBS",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 1.03,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": 1.4
  },
  {
   "expnum": 729409,
@@ -134,8 +138,8 @@
    }
   ],
   "dt_s": 0.39,
-  "dt_err_s": 0.48,
-  "detectable_3sigma_s": 1.4,
+  "dt_err_s": 1.38,
+  "detectable_3sigma_s": 4.1,
   "openshut_minus_dateobs_s": -1.519,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": -1.519,
@@ -153,7 +157,11 @@
     "why": "edge -19 404"
    }
   ],
-  "note": "3 asteroids, reduced chi2 0.44; OPENSHUT is 1.52 s before DATE-OBS"
+  "note": "3 asteroids, reduced chi2 0.44; OPENSHUT is 1.52 s before DATE-OBS",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 0.48,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -0.13
  },
  {
   "expnum": 729420,
@@ -219,15 +227,19 @@
    }
   ],
   "dt_s": 0.66,
-  "dt_err_s": 0.64,
-  "detectable_3sigma_s": 1.9,
+  "dt_err_s": 1.44,
+  "detectable_3sigma_s": 4.3,
   "openshut_minus_dateobs_s": -1.546,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": -1.546,
   "exptime_s": 90.0,
   "band": "g",
   "rejected": [],
-  "note": "3 asteroids, reduced chi2 0.96; OPENSHUT is 1.55 s before DATE-OBS"
+  "note": "3 asteroids, reduced chi2 0.96; OPENSHUT is 1.55 s before DATE-OBS",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 0.64,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": 0.14
  },
  {
   "expnum": 729421,
@@ -293,24 +305,86 @@
    }
   ],
   "dt_s": -0.6,
-  "dt_err_s": 0.59,
-  "detectable_3sigma_s": 1.8,
+  "dt_err_s": 1.42,
+  "detectable_3sigma_s": 4.3,
   "openshut_minus_dateobs_s": -1.539,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": -1.539,
   "exptime_s": 90.0,
   "band": "r",
   "rejected": [],
-  "note": "3 asteroids, reduced chi2 1.89 (error scaled up); OPENSHUT is 1.54 s before DATE-OBS"
+  "note": "3 asteroids, reduced chi2 1.89 (error scaled up); OPENSHUT is 1.54 s before DATE-OBS",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 0.59,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -1.12
  },
  {
   "expnum": 815947,
   "image": "decam-815947-S18",
   "utc_mid": "2019-01-26T08:09:25.466",
-  "asteroids": [],
-  "dt_s": null,
-  "dt_err_s": null,
-  "detectable_3sigma_s": null,
+  "asteroids": [
+   {
+    "name": "707413 (2011 FJ14)",
+    "V": 21.382,
+    "chip": "decam-815947-S21",
+    "ra": 153.599424788,
+    "dec": -16.339839115,
+    "d_along": 0.0378,
+    "d_across": 0.0158,
+    "rate_arcsec_per_h": 27.87,
+    "dt_s": 4.88,
+    "dt_err_s": 8.21,
+    "snr": 13.1,
+    "n_gaia": 113,
+    "orbit_1sigma_arcsec": 0.0343,
+    "pixel": [
+     542.27,
+     179.79
+    ]
+   },
+   {
+    "name": "533470 (2014 HD68)",
+    "V": 21.613,
+    "chip": "decam-815947-S27",
+    "ra": 154.347789492,
+    "dec": -16.163658759,
+    "d_along": -0.0184,
+    "d_across": 0.0171,
+    "rate_arcsec_per_h": 17.84,
+    "dt_s": -3.71,
+    "dt_err_s": 14.93,
+    "snr": 17.3,
+    "n_gaia": 110,
+    "orbit_1sigma_arcsec": 0.0629,
+    "pixel": [
+     367.49,
+     3629.98
+    ]
+   },
+   {
+    "name": "576759 (2012 UB133)",
+    "V": 21.901,
+    "chip": "decam-815947-S5",
+    "ra": 154.309033294,
+    "dec": -16.910690393,
+    "d_along": -0.0654,
+    "d_across": -0.0534,
+    "rate_arcsec_per_h": 23.57,
+    "dt_s": -9.98,
+    "dt_err_s": 10.28,
+    "snr": 12.0,
+    "n_gaia": 119,
+    "orbit_1sigma_arcsec": 0.0378,
+    "pixel": [
+     1587.05,
+     982.24
+    ]
+   }
+  ],
+  "dt_s": -1.34,
+  "dt_err_s": 6.03,
+  "detectable_3sigma_s": 18.1,
   "openshut_minus_dateobs_s": 0.176,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": 0.176,
@@ -323,7 +397,11 @@
     "why": "bad fit chi2 5.43; across offset 0.1439 arcsec"
    }
   ],
-  "note": "no usable asteroid measured"
+  "note": "3 asteroids, reduced chi2 0.65; orbits of these asteroids are only known to 0.02-0.07 arcsec (1 sigma), errors lie mostly along the motion; weak test",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 5.89,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -1.86
  },
  {
   "expnum": 816646,
@@ -389,15 +467,19 @@
    }
   ],
   "dt_s": 0.44,
-  "dt_err_s": 0.84,
-  "detectable_3sigma_s": 2.5,
+  "dt_err_s": 1.54,
+  "detectable_3sigma_s": 4.6,
   "openshut_minus_dateobs_s": 0.146,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": 0.146,
   "exptime_s": 36.0,
   "band": "r",
   "rejected": [],
-  "note": "3 asteroids, reduced chi2 0.61"
+  "note": "3 asteroids, reduced chi2 0.61",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 0.84,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -0.08
  },
  {
   "expnum": 817040,
@@ -444,15 +526,19 @@
    }
   ],
   "dt_s": -4.14,
-  "dt_err_s": 11.73,
-  "detectable_3sigma_s": 35.2,
+  "dt_err_s": 11.8,
+  "detectable_3sigma_s": 35.4,
   "openshut_minus_dateobs_s": 0.146,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.146,
   "exptime_s": 30.0,
   "band": "r",
   "rejected": [],
-  "note": "2 asteroids, reduced chi2 2.48 (error scaled up)"
+  "note": "2 asteroids, reduced chi2 2.48 (error scaled up); orbits of these asteroids are only known to 0.02-0.07 arcsec (1 sigma), errors lie mostly along the motion; weak test",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 11.73,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -4.66
  },
  {
   "expnum": 817041,
@@ -518,15 +604,19 @@
    }
   ],
   "dt_s": 1.21,
-  "dt_err_s": 0.86,
-  "detectable_3sigma_s": 2.6,
+  "dt_err_s": 1.55,
+  "detectable_3sigma_s": 4.6,
   "openshut_minus_dateobs_s": 0.162,
   "mjdend_mid_minus_mid_s": 0.0,
   "openshut_mid_minus_mid_s": 0.162,
   "exptime_s": 30.0,
   "band": "r",
   "rejected": [],
-  "note": "3 asteroids, reduced chi2 0.15"
+  "note": "3 asteroids, reduced chi2 0.15",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 0.86,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": 0.69
  },
  {
   "expnum": 823875,
@@ -592,15 +682,19 @@
    }
   ],
   "dt_s": 1.68,
-  "dt_err_s": 2.32,
-  "detectable_3sigma_s": 7.0,
+  "dt_err_s": 2.65,
+  "detectable_3sigma_s": 8.0,
   "openshut_minus_dateobs_s": 0.155,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": 0.155,
   "exptime_s": 90.0,
   "band": "i",
   "rejected": [],
-  "note": "3 asteroids, reduced chi2 0.03"
+  "note": "3 asteroids, reduced chi2 0.03; orbits of these asteroids are only known to 0.02-0.07 arcsec (1 sigma), errors lie mostly along the motion",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 2.32,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": 1.16
  },
  {
   "expnum": 928666,
@@ -647,8 +741,8 @@
    }
   ],
   "dt_s": 0.13,
-  "dt_err_s": 0.91,
-  "detectable_3sigma_s": 2.7,
+  "dt_err_s": 1.58,
+  "detectable_3sigma_s": 4.7,
   "openshut_minus_dateobs_s": 0.065,
   "mjdend_mid_minus_mid_s": -0.0,
   "openshut_mid_minus_mid_s": 0.065,
@@ -661,6 +755,10 @@
     "why": "off>0.15; bad fit chi2 823.79; across offset -0.3675 arcsec"
    }
   ],
-  "note": "2 asteroids, reduced chi2 0.00"
+  "note": "2 asteroids, reduced chi2 0.00",
+  "shutter_note": "dt_s is against DATE-OBS+EXPTIME/2 with no shutter correction; DES (arXiv 1811.10724 sec 4.4) adds 0.525 s; chip-dependent part up to about 0.5 s not applied",
+  "dt_err_internal_s": 0.91,
+  "frame_common_sigma_s": 1.29,
+  "dt_minus_shutter_0p52_s": -0.39
  }
 ]

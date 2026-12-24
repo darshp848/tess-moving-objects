@@ -1,0 +1,43 @@
+{
+ "orbitsift_files": 128,
+ "skydex_text_files": 16478,
+ "positions_by_source": {
+  "OrbitSift": 11018,
+  "SkyDex": 72477
+ },
+ "positions": 83495,
+ "nearest": [
+  {
+   "sep_deg": 3.212,
+   "jd": 2460928.93,
+   "row": "SkyDex/findings/code/tic-24978854-transit-candidate/archival/ztf_24978854.csv 348113400006652 317442891 2460928.9334936198 60928.428912000003 16.623"
+  },
+  {
+   "sep_deg": 3.212,
+   "jd": 2460928.99,
+   "row": "SkyDex/findings/code/tic-24978854-transit-candidate/archival/ztf_24978854.csv 348213400004648 317448646 2460928.9910546932 60928.486469900003 15.183"
+  },
+  {
+   "sep_deg": 3.213,
+   "jd": 2460926.96,
+   "row": "SkyDex/findings/code/tic-24978854-transit-candidate/archival/ztf_24978854.csv 348213400004648 317246196 2460926.9664379419 60926.4619676 15.1845951 "
+  },
+  {
+   "sep_deg": 3.213,
+   "jd": 2460926.9,
+   "row": "SkyDex/findings/code/tic-24978854-transit-candidate/archival/ztf_24978854.csv 348113400006652 317239767 2460926.9021402169 60926.397673599997 16.558"
+  },
+  {
+   "sep_deg": 3.213,
+   "jd": 2460930.87,
+   "row": "SkyDex/findings/code/tic-24978854-transit-candidate/archival/ztf_24978854.csv 348113400006652 317636995 2460930.8746403074 60930.369953699999 16.625"
+  },
+  {
+   "sep_deg": 3.213,
+   "jd": 2460930.89,
+   "row": "SkyDex/findings/code/tic-24978854-transit-candidate/archival/ztf_24978854.csv 348213400004648 317639217 2460930.8968636901 60930.3921759 15.2054739 "
+  }
+ ],
+ "our_image_names_found": [],
+ "control": "planted: a place on our path reads 0.00 arcsec"
+}
