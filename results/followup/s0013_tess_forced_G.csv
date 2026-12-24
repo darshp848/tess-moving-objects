@@ -1,0 +1,12 @@
+object,sector,cam,ccd,named_in_paper_for_it,sn_on_track,flux_e_s,paper_sn,paper_flux_e_s,shifted_tracks,highest_shifted,best_place_within_2px
+p1,27,1,4,no (before their arc),10.5,0.39,,,642,3.6,predicted
+p2,27,1,4,no (before their arc),12.1,0.46,,,642,2.9,predicted
+p1,67,1,3,no,12.2,0.42,,,642,2.9,predicted
+p1,94,1,3,yes (Candidate-1),10.9,0.33,9.7,0.49,642,3.8,predicted
+p1,105,1,3,yes (Candidate-1),12.6,0.37,8.5,0.41,480,2.8,predicted
+p2,67,1,3,yes (TNO-9),12.7,0.42,8.9,0.57,642,2.8,predicted
+p2,94,1,3,yes (TNO-9),11.0,0.37,9.8,0.47,642,3.2,predicted
+p2,105,1,3,no,11.2,0.37,,,480,4.0,predicted
+p3,67,1,2,yes (Candidate-3),10.6,0.35,7.6,0.46,322,4.0,predicted (zero shift along the track)
+p3,95,1,1,yes (Candidate-3),12.8,0.39,9.2,0.47,322,4.2,predicted (zero shift)
+p3,105,1,2,yes (Candidate-3),11.7,0.35,9.4,0.40,240,3.1,predicted (zero shift)

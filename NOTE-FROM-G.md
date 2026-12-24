@@ -6,7 +6,7 @@
 | p2 (994.7, 1995.3) | **TESS TNO-9** (published) | elements in their frame agree to the last digit; same CCDs | DECam nights 2019 to 2024 and TESS S13, S27: arc 2.1 -> 7 years |
 | p1 (868.5, 1928.2) | **Candidate-1** (TESS only in the paper) | on our ground orbit's track in S94 1-3 and S105 1-3, S/N 10.9 and 12.6, flux as theirs | first ground detections (DECam, 8 nights 2018 to 2024), TESS S13 and S27, orbit a 52.67, e 0.3616, i 18.530 |
 | p3 (1527.8, 1959.3) | **Candidate-3** (TESS only in the paper) | on the track in S67 1-2, S95 1-1, S105 1-2, S/N 10.6, 12.8, 11.7 | first ground detections (DECam, 5 nights 2019 to 2022), TESS S13 |
-Records: `results/followup/s0013_1_3_869_1928.md`, `..._995_1995.md`, `..._1528_1959.md`; rules and results in time order: `s0013_1_3_rules_G.txt`; outside review of p1 and p2: `s0013_review_G.md`. Credit for finding all three is theirs. Nothing was sent to anyone.
+Records: `results/followup/s0013_1_3_869_1928.md`, `..._995_1995.md`, `..._1528_1959.md`; rules and results in time order: `s0013_1_3_rules_G.txt`; outside review of p1 and p2: `s0013_review_G.md`. All eleven forced sums (S27, S67, S94, S95, S105) are in `results/followup/s0013_tess_forced_G.csv`: S/N 10.5 to 12.8, each with its best place at the predicted one. Credit for finding all three is theirs. Nothing was sent to anyone.
 
 ## 2. A quick tool: any orbit against any TESS sector in about six minutes, without loading the CCD
 `results/followup/code_G/strip.py SECTOR CAM CCD Y0 Y1 OUT.npz` reads only the rows around a track by HTTP byte ranges (quality flags, reference frame, per-frame background as in `search/load.py`; about 0.5 MB per frame instead of 18 MB).
