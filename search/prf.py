@@ -1,5 +1,5 @@
 """TESS PRF (MAST model, 13x13 px, 9x oversampled) for a detector position."""
-import re, io, numpy as np, requests
+import re, io, time, numpy as np, requests
 from functools import lru_cache
 from pathlib import Path
 from astropy.io import fits
@@ -18,7 +18,12 @@ def raw(sec, cam, ccd):
         for r in ROWS:
             for c in COLS:
                 n = re.search(rf'href="([^"]*row{r:04}-col{c:04}\.fits)"', idx)[1]
-                out.append(fits.getdata(io.BytesIO(s.get(u + n, timeout=60).content)).astype('f4'))
+                for i in range(6):          # the server sometimes sends an error page with status 200
+                    try: b = s.get(u + n, timeout=60).content; assert b[:6] == b'SIMPLE'; break
+                    except Exception:
+                        if i == 5: raise
+                        time.sleep(1 + 2 * i)
+                out.append(fits.getdata(io.BytesIO(b)).astype('f4'))
         np.save(f, np.array(out).reshape(5, 5, *out[0].shape))
     return np.load(f)
 
