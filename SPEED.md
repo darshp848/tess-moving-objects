@@ -1,11 +1,11 @@
 # SPEED: the same search in less time (session R, branch `speed`)
 
-## For the lead (18:33 UTC, 24 December 2026)
+## For the lead (18:50 UTC, 24 December 2026)
 **A field takes 4.5 minutes instead of 13.6 on the same 4 cores, and the peak lists are the same.** (S19 1-2, inside a row of fields. The first field of a row also waits for its own load.) Nothing changes unless you switch it on. Survey sessions: adopt nothing until the lead has written an entry in `PROTOCOL.md`.
 
 - **To take it:** `git fetch origin speed && git checkout origin/speed -- search` on `lead`. Or `git apply speed/fast.patch`. The patch was checked against `lead` and the survey branches b, d, h, j, m and n (at 18:10 UTC). It does not apply on `survey-c` and `survey-e`: they hold an older `search/load.py` and must merge `lead` first.
 - **Switch:** `TESS_FAST=1` in front of the usual command. Without it the old code runs. `TESS_FAST=load,clean,search,depth,report,ahead` picks parts.
-- **Overlap:** add `next=SECTOR,CAM,CCD` to the command and that field loads while this one is computed. Or put fields in a text file: `TESS_FAST=1 python -m search.chain QUEUE.txt PART`.
+- **Overlap:** add `next=SECTOR,CAM,CCD` to the command and that field loads while this one is computed. Or put fields in a text file: `TESS_FAST=1 python -m search.chain QUEUE.txt PART`. Add `slow` for the slow range alone (about one minute of computing). The queue was tried with three lines, one of them a field that does not exist: it was tried twice, passed over and named at the end.
 - **Same results:** both test fields pass every point of the pass line below.
 - **Connections:** my task allowed 4 to one host, so the new loader uses 4. `TESS_CONN=8` gives the old number, which `CLAUDE.md` allows. I have not run it with 8. For sectors from 27 on it should matter, because the load is then the slowest part.
 - **Memory:** at most 7.6 GB in use, with the next field loading. Do not run a second heavy job beside it.
@@ -59,6 +59,8 @@ Seconds per part of the search are from single tiles, so they are rough. The lit
 
 **A third field, S23 1-2, against its record on file** (no old run on this machine, no planted objects): fast range 501 of 501 peaks equal, depth equal, 261 s for the field with nothing loading beside it. Slow range: the record is older than the change of the slow cuts at 10:50 UTC, so the verdicts differ for 11 peaks and the list after removal of duplicates is not the same. All 93 recorded peaks are in the new raw hits, within 0.0001.
 
+**A field with 10-minute frames, S35 1-1, against the record of survey session B, made on another machine** (18:50 UTC): 166 of 166 peaks equal, both ranges, both directions; depth figures equal. Load 376 s with 4 connections, then 167 s for everything else. The record says 356 s with 8, then 505 s for the steps it lists. On the same field the slow range was also run on this branch with the switch off: 20 of 20 peaks equal, so the old path is unchanged.
+
 Loader on other data: two bins each of S2 1-3, S33 1-3 (10-minute frames) and S61 1-4 (200-second frames) are bit-identical.
 
 ## What failed or brought nothing
@@ -84,10 +86,11 @@ Frames counted for camera 1 CCD 1 in 21 sectors: about 1,200 per CCD in Sectors 
 - These numbers are for loading and searching only. Vetting, follow-up and time between fields come on top. Session V measured about 9 of 39 machine-hours without a running field.
 
 ## What I did not check
-- No full field with 10-minute or 200-second frames was run with the new code, only the loader on single bins. The number of time bins is about the same there, so I expect no difference in the later steps.
+- No full field with 200-second frames was run with the new code, only the loader on two bins. The number of time bins is about the same there, so I expect no difference in the later steps.
+- No planted objects in S23 1-2 and S35 1-1.
 - No completeness by magnitude was fitted. The planted objects were compared one by one instead, which is stricter.
 - Backward orbits, very short sectors and frames with infinite pixels: the last only on made-up data.
-- Another processor. The code needs AVX-512, as before. Rounding, and so the weakest peaks, can differ on another machine. That holds for the old code too.
+- Another processor. The code needs AVX-512, as before. S35 1-1 and its record come from two cloud machines, whose processor types I did not compare. On a different type, rounding and so the weakest peaks could differ. That holds for the old code too.
 - The old code was timed once per field. Times vary by perhaps 10 to 20%: my own small tests ran beside some of the timings of S22 1-4.
 - A run with 8 connections, and two new-code fields at once on one machine.
 - A Fable subagent reviewed the patch (18:05 UTC). Its points on infinite pixels, two loaders for one field, a library that did not follow `stack.c`, and records with the switch off are fixed. It did not run the pipeline.
