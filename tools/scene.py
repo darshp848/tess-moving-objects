@@ -135,7 +135,6 @@ def strips(d, files, plant=True):
         for y0 in ROWS:
             ya, yb = y0 - 4, y0 + BLK + 4; C = np.array(cube[:, ya:yb]).astype('f4')
             for i, q in add.items():
-
                 for cx, cy, k in q:
                     a, b = max(cy - 5, ya), min(cy + 6, yb)
                     if a < b: C[i, a - ya:b - ya, cx - 5:cx + 6] += k[a - cy + 5:b - cy + 5]
