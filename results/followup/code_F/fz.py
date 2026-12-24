@@ -92,7 +92,7 @@ def main():
         if rec0 is not None and (os.path.exists(f_) or 'best' not in rec0):       # finished in an earlier run: take the result, load its images again
             res.append(rec0)
             if os.path.exists(f_):
-                d_ = pickle.load(open(f_, 'rb')); P.set_ref(d_['chain'][int(d_['z'].argmax())], FIRST_ZTF - 40, maxmjd + 40); before, after = rows_for(None, a, b); I = [Images(r_, P, d_['chain'][rng.permutation(len(d_['chain']))]) for r_ in (before, after)]
+                d_ = pickle.load(open(f_, 'rb')); k_ = d_['z'] ** 2 / 2 > d_['z'].max() ** 2 / 2 - 12; d_['chain'], d_['z'] = d_['chain'][k_], d_['z'][k_]; P.set_ref(d_['chain'][int(d_['z'].argmax())], FIRST_ZTF - 40, maxmjd + 40); before, after = rows_for(None, a, b); I = [Images(r_, P, d_['chain'][rng.permutation(len(d_['chain']))]) for r_ in (before, after)]
                 keep = [i for i, k in zip(I, ('test_before', 'test_after')) if len(i.t) and (a < 130 or rec0.get(k, rec0.get('test_all', {})).get('verdict') == 'PASS')]; im += keep; ch, zc = d_['chain'], d_['z']
                 resumed = True; _, a_, b_ = zsum(im, P, ch[[int(zc.argmax())]]); flux = float(a_[0] / b_[0]); log(f'shell {a} to {b}: taken from the earlier run, {sum(len(i.t) for i in keep)} images loaded again')
             continue
