@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 14:32 UTC, 24 Dec 2026.
+Updated 14:44 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -18,10 +18,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0031_1_3 | 19/6, 5/0, **2/0** | (866819) 2015 TP237 V 18.6 not found; 2019 UH12 V 20.2 z 39.4 | 33 | 14/0, 9/0, **8/0** | (47171) Lempo V 19.8 z 45.7; (55637) Uni V 19.9 z 35.2; (144897) 2004 UX10 V 20.4 z 35.0; (341520) Mors-Somnus V 21.4 z 12.7; (145474) 2005 SA278 V 21.9 z 11.1; (523618) 2007 RT15 V 21.9 z 9.0; (26308) 1998 SM165 V 22.0 z 13.9; (613490) 2006 RJ103 V 22.2 z 8.4 | 25 |
 | 0027_1_3 | 40/13, 9/0, **5/0** | 2020 KY7 V 20.2 not found; 2020 OM92 V 20.9 not found; 2024 OZ14 V 21.1 z 18.2; (120061) 2003 CO1 V 21.9 z 8.9; 2022 OU15 V 21.9 not found | 29 | 3/0, 1/0, **1/0** | (671593) 2014 NT86 V 21.4 z 13.1; 2025 MR351 V 22.0 not found | 19 |
 | 0012_1_1 | 39/45, 4/5, **0/0** | C/2014 W2 (PANSTARRS) V 21.8 not found | 18 | 7/5, 2/1, **0/0** | 2011 HP83 V 20.7 not found; 2011 HO60 V 21.9 not found | 10 |
+| 0018_1_1 | 52/49, 8/9, **1/1** | (860375) 2014 AD17 V 20.0 not found; 2020 VF1 V 20.2 z 40.9 | 25 | 3/3, 1/0, **0/0** | none | 17 |
 
-Total fast, 6 fields, forward/reversed: z 6.5 168/129, z 7.0 30/13, z 7.5 14/0.
+Total fast, 7 fields, forward/reversed: z 6.5 220/178, z 7.0 38/22, z 7.5 15/1.
 
-Total slow, 6 fields, forward/reversed: z 6.5 45/16, z 7.0 22/4, z 7.5 18/0.
+Total slow, 7 fields, forward/reversed: z 6.5 48/19, z 7.0 23/4, z 7.5 18/0.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -35,6 +36,7 @@ Total slow, 6 fields, forward/reversed: z 6.5 45/16, z 7.0 22/4, z 7.5 18/0.
 | 0027_1_3 | fast | fwd | 2034.9 | 755.9 | 2048.46 | 7.73 | -0.28 | 18.3 | 9.1 | 19.7 | 0.88 | - | not yet | Residue: almost all of the signal in one step at BTJD 2042 beside a bright streak at the CCD edge |
 | 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | not yet | Stretched along the motion with dark patches beside it in parts 3 and 4: probably residue of bright asteroids or stars |
 | 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | not yet | Small point source, weak in single parts, steady growth; close to the threshold |
+| 0018_1_1 | fast | rev | 123.3 | 1587.3 | 1802.85 | -13.39 | 2.27 | 6.6 | 7.6 | 20.4 | 0.81 | - | - |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -64,3 +66,4 @@ Total slow, 6 fields, forward/reversed: z 6.5 45/16, z 7.0 22/4, z 7.5 18/0.
 | 0027_1_3 | fast | fwd | 1032.8 | 565.8 | 2048.46 | 9.12 | 0.19 | 13.4 | 18.2 | 21.6 | 0.90 | 2024 OZ14 V 21.1, 0.2 px | not yet |  |
 | 0027_1_3 | fast | fwd | 1008.8 | 1531.6 | 2048.46 | 7.33 | 0.53 | 18.1 | 8.9 | 22.6 | 0.78 | (120061) 2003 CO1 V 21.9, 0.1 px | not yet |  |
 | 0027_1_3 | slow | fwd | 2006.5 | 371.2 | 2048.48 | 4.10 | -0.08 | 32.0 | 13.1 | 21.8 | 0.83 | (671593) 2014 NT86 V 21.4, 0.4 px | not yet |  |
+| 0018_1_1 | fast | fwd | 1314.6 | 1686.1 | 1802.85 | 13.51 | 4.61 | 9.3 | 40.9 | 20.6 | 0.98 | 2020 VF1 V 20.2, 0.1 px | not yet |  |
