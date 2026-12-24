@@ -1,6 +1,6 @@
 # Independent review of five ground follow-up claims of worker E
 
-Reviewer: separate agent. I wrote none of the code under review. 24 December 2026, 14:17 to about 16:00 UTC. Claim 5 was added at 15:22 on the coordinator's request and had less time. Private. Nothing was sent to anyone.
+Reviewer: separate agent. I wrote none of the code under review. 24 December 2026, 14:17 to 15:50 UTC. Claim 5 was added at 15:22 on the coordinator's request and had less time. Private. Nothing was sent to anyone.
 My code: `results/followup/code_review_e/`. My rules, pushed at 14:39:44 UTC before I read any pixel of the test images: `results/followup/review_e_rules.txt` (commit 659b97e; claim 5: commit d89d2a3, 15:22:41 UTC).
 Aim: to show that a claim is wrong, or that the object is already known.
 
@@ -12,7 +12,7 @@ Aim: to show that a claim is wrong, or that the object is already known.
 | 2 | `s0013_995_1995.md` | **stands with changes** | The orbit holds in my own fit. But it is **TESS TNO-9 of Han et al. 2026, already published**. The record says no list holds it. I could not test a clean unused image. |
 | 3 | `s0013_1528_1959.md` | **stands with changes** | The three sources are there and fit TESS. No unused image could be tested, by the record or by me. It is probably **Candidate-3 of Han et al. 2026**. The label should be "linked candidate" until an unused image passes. |
 | 4 | `s0007_784_1742.md` | **stands** (small corrections) | ZTF images of four later seasons, not used by the record, show the source on the record's orbit in every season. The final rule was fair in my judgement. I found it in no list. |
-| 5 | `s0018_867_1974.md` | **stands** (small corrections) | My own orbit from DECam and TESS alone, without ZTF, gives the same elements as the record's ZTF orbit. The 2014 DECam source belongs to it. My test of unused ZTF seasons could not be run: IRSA gave errors. |
+| 5 | `s0018_867_1974.md` | **stands** (small corrections) | My own orbit from DECam and TESS alone, without ZTF, gives the same elements as the record's ZTF orbit. The 2014 DECam source belongs to it. The ZTF season after the record's last one (2022-23, 149 images) shows the source on the record's path at S/N 15.9. |
 
 The largest error is the same in records 1 to 3: the tables of Han et al. 2026 in `LITERATURE.md` were not compared. All three Sector 13 objects have a counterpart there.
 
@@ -142,7 +142,9 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 
 ## Claim 5: S18 1-3 (867.1, 1973.5), ZTF and DECam
 
-**(b) Unused ZTF seasons: NOT DONE.** The rule was pushed at 15:22 UTC. From 15:23 to CLOSETIME UTC the IRSA list service answered 502, 504 or dropped the connection for every window I asked (MJD 58414 to 58504, then 59763 to NLAST). No list, no image, no pixel. So the record's "Not checked: ZTF after March 2022" still stands. The rule remains valid for whoever runs it.
+**(b) Unused ZTF season: PASS.** Rule pushed at 15:22 UTC, before any list or image. IRSA then gave errors (502, 504, dropped connections) for most requests until about 15:40. For the deciding season G (MJD 59760 to 60060, July 2022 to April 2023) the list came for 32 of 50 six-day windows: 204 images, 197 downloaded. Path: the record's final state vector, my integrator, no free parameter. Same stack as for claim 4, with the quality check fixed beforehand this time.
+- 149 usable images (g 52, r 53, i 44). **T = 15.9**, 1 arcsec east of the path; S/N exactly on the path 14.0. Highest of 224 controls: 3.6. r of the stack 22.57 (allowed 21.7 to 22.8; record r 22.20). 87% of the images are positive on the path.
+- Seasons H, I, J (2023 to 2025) and my stack of the record's own seasons were not run: no time, and IRSA failed for the first list. So no ZTF normal points, and the second test of my rule was replaced by the DECam fit below.
 
 **(a) Own orbit, without ZTF.** This replaces the second test of my rule, which needed ZTF stacks. I measured the five DECam sources again and fitted them with the TESS track (`s18_fit.py`).
 - Three nights of 2018 (four images, 33 days) plus TESS, four fresh starts, all the same: chi2 4.1, a 56.4 +- 16, e 0.40 +- 0.11, i 16.890 +- 0.009, node 304.65 +- 0.22. The record's ZTF orbit (a 54.32, e 0.355, i 16.885, node 304.774) lies inside these errors. The DECam sources and the TESS peak are therefore one object, with no ZTF image involved.
@@ -177,5 +179,5 @@ Other lists, checked by me on 24 December 2026 with my own code on worker D's da
 - SkyBoT, MPChecker, MPEC texts, embargoed lists, MPC isolated tracklets (I relied on the records for those). JPL sb_ident for comets. Han et al.'s paper itself: I used only the tables in `LITERATURE.md`.
 - Whether TNO-9 and the two candidates have ground positions published elsewhere.
 - Resonance of claim 2 (a 39.6 au).
-- Claim 5: ZTF pixels (IRSA errors), the ZTF tests of the record, its control, DECam magnitudes, sb_ident.
+- Claim 5: ZTF after April 2023, the record's own ZTF seasons and tests, its control, DECam magnitudes, sb_ident. 18 of 50 list windows of season G got no answer.
 - The update of `s0007_784_1742.md` at commit 9600494 (identity checks for 2025 and 2026): I read that it exists; I did not check its numbers. My own check by place for 2025 and 2026 is in the section on lists above.

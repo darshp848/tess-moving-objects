@@ -5,3 +5,6 @@ my fit, DECam 2018 + TESS, fresh starts: [(np.float64(4.1), 45), (np.float64(4.1
   sigma {'a': 16.1909, 'e': 0.1052, 'i': 0.009, 'q': 2.405, 'node': 0.2204, 'peri': 26.558, 'r': 0.1875}
 2014-08-13 from DECam 2018 + TESS (mine): predicted 27.24446 29.44442, 1 sigma 743.6 x 4.6 arcsec PA 67; 2014 source minus predicted E -332.09 N -145.46; chi2 0.53 (95%: 5.99, 99.7%: 11.8)
 2014 source minus the record ZTF orbit (my integrator): E 4.05 N 1.21
+joint fit with the 2014 source: chi2 4.69 (without: 4.10) {'a': 54.3275, 'e': 0.355, 'i': 16.8844, 'q': 35.0424, 'node': 304.776, 'peri': 116.5607, 'M': 352.4218, 'r': 35.4434}
+  sigma {'a': 0.1216, 'e': 0.0022, 'i': 0.0001, 'q': 0.0404, 'node': 0.0023, 'peri': 0.6647}
+  residuals E [ 0.01  0.   -0.09  0.08] -0.0 N [-0.05  0.01 -0.09  0.13] 0.0

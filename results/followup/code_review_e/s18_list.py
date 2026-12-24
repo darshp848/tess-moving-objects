@@ -6,7 +6,7 @@ T = orb.Traj(X, JD0, 2458150., 2461100.)
 def place(mjd):
     p, jd = orb.site_obs(mjd, *PAL); ra, de, r = T.sky(jd, p); return ra[:, 0], de[:, 0], r[:, 0]
 if __name__ == '__main__':
-    step = 6.; m = np.arange(float(sys.argv[1]), float(sys.argv[2]), step); ra, de, _ = place(m); S = requests.Session(); S.headers['User-Agent'] = 'astro-review-client'
+    step = 6.; m = np.arange(float(sys.argv[1]), float(sys.argv[2]), step) if __name__ == '__main__' else None; ra, de, _ = place(m); S = requests.Session(); S.headers['User-Agent'] = 'astro-review-client'
     def q(k):
         for a in range(4):
             try:
