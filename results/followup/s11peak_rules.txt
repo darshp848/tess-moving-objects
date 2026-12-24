@@ -80,3 +80,23 @@ Thu Dec 24 14:45:11 UTC 2026: RESULT 8b, the whole choice of rule 8 (4 sets, 2 w
 RESULT 8c, not covered by a rule: positions of the nine May 2018 frames, see s11peak.md. Orbit motion chi2 21.2 for 16 free numbers, fixed source 149.7.
 Thu Dec 24 14:45:11 UTC 2026: NOTE to rule 12, the July 2018 pixels are still unopened. The rule stays as pushed in f7a9eac. The orbit it names (orbit_g3) is now in s11peak_orbit_rule12.json, because s11peak_orbit.json was replaced by a fit without the February 2019 places. The two predictions differ by 0.4 arcsec. A second reading with the new orbit (RA 214.95292, Dec -28.06752, region 22 x 0.9 arcsec) will be reported next to it, but the verdict uses the first.
 Order in time: the times in this file cannot be proven from git for rules 5 to 8 (pushed with their results). Rules 4 and 12 were pushed before.
+
+Thu Dec 24 15:07:24 UTC 2026: RULE 12c, the changed form of rule 12 for 13 July 2018. (The name 12b was already used for VST.) Read so far: README.md and manifest.json of branch archive-files. No file under files/ has been opened, headers included.
+WHY A CHANGE: c4d_180713_004850 does not cover the place. Two raw frames remain: 004947 (chip 2, S30) and 005044 (chip 1, S29), r, 30 s, middle MJD 58312.034756 and 58312.035413.
+CODE, frozen: code/s11/j12.py, sha256 f8a5e1b34f515037..., run as "j12.py july". Tested on raw frames faked from two May r frames that I had already seen: it returns that source with S/N 10.1, A 0.32 and 0.30, as before.
+CALIBRATION, fixed: overscan of each amplifier, bias, dome flat, amplifier B scaled to the sky of A, illumination frame only if it makes the sky smoother over the whole chip. Header solution tied to DR10 stars, zero point from DR10 r. Checksums must agree. A frame is valid with 20 or more tied stars, rms below 0.3 arcsec, 10 or more zero point stars. Not corrected: crosstalk, non-linearity.
+UNCHANGED: orbit (s11peak_orbit_rule12.json), FWHM 3 arcsec, star masks, place search +-1.6 arcsec, pass limits. CHANGED: two frames, and 2000 shifted copies instead of 300 (makes p more exact, not easier).
+DEPTH: from the noise of the frames, not from the place. Expected S/N for A 0.27 must be 4 or more. My guess from the May r frames is about 6. The share of injected sources found is reported too.
+READING 1 (orbit of rule 12, region 4.3 x 1.1 arcsec) gives the verdict. READING 2 (orbit without the February places, region 22 x 0.9 arcsec) is reported and used only for a fail.
+PASS: reading 1 has p < 0.01, A 0.12 to 0.45, A above its 1 sigma in each frame, the two frames agree within 3 sigma, and the place is empty on other dates: the same measurement in at least 3 DECam r frames of other dates gives a mean A below 0.10 at the found place. A star of mag 18.8 lies 8 arcsec and a source of mag 23.4 lies 2.5 arcsec from the middle (DR10), so this last point matters.
+FAIL, reported as evidence against: calibration valid, depth counts, and reading 1 below S/N 2.5, and reading 2 with p above 0.05.
+NO DECISION: everything else, also if one frame is not valid. A signal in reading 2 only is no pass.
+LIMITS: the frames are 57 s apart, 0.1 arcsec or less of motion, so they cannot show motion. The orbit of rule 12 rests on the May 2018 place and on the February places I no longer accept. A pass is one ground night on a provable rule. It does not by itself make "confirmed from the ground", because rule 8 (May) is not passed.
+CONTROL: known asteroids of V 17 to 21.5 on the two chips, if there are at least 3: 80% or more must be found at S/N 5 or more within 1.5 arcsec of the JPL place (point profile). If not, no decision.
+
+Thu Dec 24 15:07:24 UTC 2026: RULE 13, the other files on that branch.
+(a) 23 May 2018, i, 3 x 78 s (045310, 045458, 045645, hdu56): never opened by me, new light, but the same night and field as the frames of rule 8. "j12.py may": same orbit and profile, place search +-0.8 arcsec, 2000 copies. Pass: p < 0.01, A 0.12 to 0.45, all three frames positive, and the place empty (mean A below 0.10) in DECam i frames of other dates, if there are at least 2 (else r). Fail: expected S/N 4 or more and S/N below 2.5. A pass says that the May source is real and also there in i. It is not a second night.
+(b) 23 May 2018, z and r (6 frames, archive version): already used through the Legacy viewer, so no test. Only to compare places and brightness.
+(c) January and March 2019 frames (VR): they belong to session G and are other fields. I will not open them.
+(d) The nine i, z and r frames together: descriptive only, motion against a fixed source.
+Order: 12c first, then 13.
