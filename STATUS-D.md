@@ -1,5 +1,5 @@
 # STATUS, survey worker D
-15:40 UTC, 24 Dec 2026. Survey running.
+15:24 UTC, 24 Dec 2026. Survey running.
 
 - Pipeline commit: `35ee0c5` for S13 1-4, `0af6b87` from S6 1-3 on, in its own worktree. System Python 3.13; nothing in `search/` changed.
 - **Check field S19 1-2: same as the lead's `results/part-gates/s0019_1_2.json`** in all counts, depth and peak positions.
