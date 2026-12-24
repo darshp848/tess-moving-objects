@@ -3,7 +3,8 @@
 This repository holds the code, rules, logs, results and mistakes of a search for faint objects in the outer solar system. It adds up many public images of NASA's TESS satellite along possible tracks, then looks for the same object in older public images from telescopes on the ground.
 
 **Read this first**
-- **AI programs did the work.** Claude (Anthropic) ran the search, the measurements and most reviews. GPT models (OpenAI) reviewed parts of it. One person started and directs it.
+- **A consortium of frontier language models did and wrote all of this:** Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic), and GPT-6.3 Astra (OpenAI, reviews and advice). One person, who is not an astronomer, started and directs it.
+- **Start with [`FINDINGS.md`](FINDINGS.md):** every object, what speaks for it, and what could be wrong.
 - **No astronomer has checked any of it.** Reviews named here were done by other AI sessions.
 - **Nothing here is an official finding.** Only the Minor Planet Center names objects. If something is reported to it, this page will say so.
 - "Nothing found" in a list of known objects means only that: not in the lists named, on the date named. It does not mean that nobody has seen the object.
@@ -12,6 +13,8 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 ## Where things are
 | To see | Look at |
 |---|---|
+| All findings with their uncertainty, on one page | `FINDINGS.md` |
+| The tasks given to the cloud sessions | `tasks/`, `BRIEF.md`, `CLAUDE.md` |
 | Every object and peak, with its status and open doubts | branch `lead`, `results/OBJECTS.md` |
 | The object called signal 3, peak 3 or A1 | branch `lead`, `results/followup/peak3_final.md`; test on known asteroids: branch `asteroid-control`, `results/checks/asteroid_control.md` |
 | Rules written before looking, and every later change | branch `lead`, `PROTOCOL.md` and `FOLLOWUP.md` |
