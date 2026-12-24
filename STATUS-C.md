@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 14:25 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 14:26 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -13,8 +13,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
 | S10 1-4 | slow | 1273.4, 1886.3 | 182.8969, -19.3955 at 1582.57 | 3.81, 0.01 | 34.1 | 7.7 | 22.8 | 2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object |
 | S30 1-4 | fast | 1725.8, 26.9 | 5.936, -4.1136 at 2129.21 | 17.52, 0.09 | 4.6 | 7.5 | 22.1 | Probably edge glow: at the CCD edge, blotchy parts, z at the threshold |
-| S36 1-4 | fast | 1707.7, 2035.2 | 162.8175, -11.5102 at 2293.46 | 13.81, -2.44 | 6.3 | 11.6 | 20.6 |  |
-| S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 |  |
+| S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -148,8 +147,8 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S28 1-4 | slow | fwd | 88.5, 378.1 | 3.74, 0.06 | 11.8 | 22.0 | MATCH 2010 PU75 V 21.5 |  |
 | S36 1-4 | fast | fwd | 626.4, 583.0 | 8.82, 0.53 | 29.0 | 21.3 | MATCH (543377) 2014 BF70 V 20.9 |  |
 | S36 1-4 | fast | fwd | 1855.0, 1293.2 | 9.0, -0.23 | 23.4 | 21.4 | MATCH (523740) 2014 TV85 V 21.0 |  |
-| S36 1-4 | fast | fwd | 1707.7, 2035.2 | 13.81, -2.44 | 11.6 | 20.6 | CROSS (409) Aspasia V 11.1 |  |
-| S36 1-4 | fast | fwd | 792.1, 791.9 | 11.2, 3.29 | 10.9 | 22.3 | nothing known |  |
+| S36 1-4 | fast | fwd | 1707.7, 2035.2 | 13.81, -2.44 | 11.6 | 20.6 | CROSS (409) Aspasia V 11.1 | ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses |
+| S36 1-4 | fast | fwd | 792.1, 791.9 | 11.2, 3.29 | 10.9 | 22.3 | nothing known | UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started |
 | S36 1-4 | fast | fwd | 138.1, 954.7 | 7.52, -0.52 | 9.4 | 22.5 | MATCH (559177) 2015 BF518 V 22.3 |  |
 | S36 1-4 | fast | rev | 1709.6, 2035.9 | -9.4, 2.8 | 9.3 | 21.2 | CROSS (409) Aspasia V 11.1 |  |
 | S36 1-4 | slow | fwd | 260.3, 1839.0 | 3.56, -0.26 | 16.2 | 22.1 | MATCH (559181) 2015 BX518 V 21.7 |  |

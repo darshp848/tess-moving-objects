@@ -83,8 +83,8 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 28,1,4,slow,fwd,88.5,378.1,2074.5,324.6872,-22.5688,3.74,0.06,39.4,11.8,22.0,MATCH 2010 PU75 V 21.5,
 36,1,4,fast,fwd,626.4,583.0,2293.46,172.1506,-6.6111,8.82,0.53,13.5,29.0,21.3,MATCH (543377) 2014 BF70 V 20.9,
 36,1,4,fast,fwd,1855.0,1293.2,2293.46,164.0121,-7.3721,9.0,-0.23,14.5,23.4,21.4,MATCH (523740) 2014 TV85 V 21.0,
-36,1,4,fast,fwd,1707.7,2035.2,2293.46,162.8175,-11.5102,13.81,-2.44,6.3,11.6,20.6,CROSS (409) Aspasia V 11.1,
-36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,
+36,1,4,fast,fwd,1707.7,2035.2,2293.46,162.8175,-11.5102,13.81,-2.44,6.3,11.6,20.6,CROSS (409) Aspasia V 11.1,"ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses"
+36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,"UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started"
 36,1,4,fast,fwd,138.1,954.7,2293.46,173.8742,-9.6769,7.52,-0.52,17.4,9.4,22.5,MATCH (559177) 2015 BF518 V 22.3,
 36,1,4,fast,rev,1709.6,2035.9,2293.46,162.806,-11.5095,-9.4,2.8,18.8,9.3,21.2,CROSS (409) Aspasia V 11.1,
 36,1,4,slow,fwd,260.3,1839.0,2293.48,171.033,-14.0754,3.56,-0.26,36.8,16.2,22.1,MATCH (559181) 2015 BX518 V 21.7,

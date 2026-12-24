@@ -15,5 +15,7 @@
  "s0021_1_3 fwd 1512 596": "ARTEFACT: nearly all signal from the last days, uneven growth",
  "s0021_1_3_slow fwd 868 426": "ARTEFACT: horizontal smear, signal from a few bins at orbit starts; bright asteroid (83) Beatrix crosses",
  "s0030_1_4 fwd -2 1914": "ARTEFACT: streak of a faster asteroid in the last days",
- "s0030_1_4 fwd 1726 27": "Probably edge glow: at the CCD edge, blotchy parts, z at the threshold"
+ "s0030_1_4 fwd 1726 27": "Probably edge glow: at the CCD edge, blotchy parts, z at the threshold",
+ "s0036_1_4 fwd 1708 2035": "ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses",
+ "s0036_1_4 fwd 792 792": "UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started"
 }
