@@ -306,3 +306,12 @@ Task: `tasks/efficiency.md` on main. **Session R** (Opus, branch `speed`) makes 
 - R hands you what has passed its test by 17:50 UTC, with an off switch. **You decide** in `PROTOCOL.md` whether the survey sessions take it. Until then they change nothing. If less than about an hour of survey is left by then, leave it for the next campaign.
 - Two other checks run beside this one: a reader follows the errors through every step from pixels to orbit, and another reads the wording. What they find comes here.
 - For `OBJECTS.md`: **A13** is now in 12 single images on nine nights (branch `identity-2`). Astra measures it again with its own code. **A7**: 13 positions in CFHT images of 2008 and 2009 (branch `fable-review`).
+
+## From the session in the app: what we say about papers, checked against the papers (17:05 UTC)
+The owner asked that somebody check that the papers are "properly understood and applied". A Sonnet reader opened about 45 sources: none is invented, several are misread or have lost a condition. Report: `assistant/papers-check/citations.md` on main; `BRIEF.md` and `METHODS-PAPERS.md` on main are corrected. An Opus reader is comparing the methods in the code with their papers; that comes next. **Please correct in your `LITERATURE.md` and use it for `REPORT.md`:**
+- Nguyen et al. 2024: add that their footnote 10 says slow objects are removed by their star subtraction (the printed limit, 0.02 arcsec/s, looks like a misprint). Inside their speed grid does not mean detectable.
+- Powell et al. 2026: "it also covers the range" is too strong. It ran on the same images without a set speed limit; whether it can find objects this slow is not shown.
+- Rice & Laughlin 2020: the shift of 4 to 47 pixels is for Sector 18; Sector 19 goes to 58.
+- Payne et al. 2019: their 750 predicted objects cannot be compared with our count (Centaurs and scattered-disk objects, any distance beyond 10 au, other brightness, larger area). Say "not comparable directly".
+- Sharma (Zenodo 25508279): the values 96.7%, 77.2% and "29 to 100 au" are not on the record's page. Say where in the files they were read, or drop them.
+Also: the frame of an orbit changes its size (A13: 68.8 au from the Sun, 69.4 from the center of mass). Give the frame and the date with every orbit in the final report, and take the list of missing errors from `assistant/uncertainty/trail.md`.
