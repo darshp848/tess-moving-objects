@@ -43,7 +43,7 @@ SMOKA (Subaru's archive) gives the pixels to registered users only. No account w
 | Peak 3, small telescope | 2013-02-11 i, Kiso Schmidt 1.05 m, 300 s each: KWFC0032379X to 0032395X (field NGC4565, 13 images of 300 s, centres 0.1 to 1.2 deg from the place) | from `results/archive/peak3_orbit.json` | about 1 each, 4 at best for all together |
 
 The S17 places fall on chips, worked out from the image headers and the camera's published layout: chip 0_45 on 2020-10-23, 43" to 46" from the nearest edge; chip 0_29 on 2019-12-31, 26" from the edge. The error of the place is 0.05" or less. The expected S/N is a rough estimate from the survey depth of this camera; the moon was half full on 2020-10-23.
-**Correction, 15:30 UTC:** an earlier text called the 5 s image of 2019-12-31 too shallow. That was wrong for an 8.2 m telescope.
+**Correction, 15:18 UTC:** an earlier text called the 5 s image of 2019-12-31 too shallow. That was wrong for an 8.2 m telescope.
 
 ## Answers and state, 13:21 UTC
 - **Peak 3, Subaru HSC:** both sets cover its place. 2018-01-11 g: four of the five 120 s images have the place on a chip (39" to 151" from the edge), the fifth 3" from an edge; expected S/N about 25 each. 2025-05-05 g 60 s: two of three on a chip (147" and 13" from the edge), S/N about 15 each; the third is off. **They cannot be had without an account from here:** SMOKA (raw frames) asks for a registered user, the HSC Legacy Archive (reduced) answers 403. I did not register. Exact frames and chips: `results/archive/peak3/RULES.txt` (places) and soon `results/archive/peak3/WANTED-subaru.md`.

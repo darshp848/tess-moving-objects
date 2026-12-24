@@ -295,3 +295,11 @@ PEAK 4, THE NIGHTS THAT DID NOT PASS, TOGETHER (extra check, thought of after th
    - Shifted places that reach 5: 0 to 18 of 1000 a night. What is left there are bright stars and extended things that do not subtract. So the crowded field is better but not clean.
   RESULT of the sum of the nights that did not pass (15:01:47 UTC; p4_ps1_sub_sum.json, diff4sum.py): 13 nights, S/N 12.1 at the exact place, expected 11.1. Brightness 1.09 +- 0.09 of r 22.35. 1 of 1000 shifted places is as high (a star that does not subtract); the others scatter by 1.01.
    Each of the 13 nights gives a positive value, 1.6 to 4.6, near the expected one.
+
+RUBIN OBSERVATORY ALERTS OF 2026 (public stream, asked through an open alert service without an account), rule written 15:19:40 UTC, before any alert was read
+  Object: S17 object only as a real test (RA 30 to 37, Dec +14.7 to +15.7 in 2026, near the ecliptic). Peak 3 (Dec +18 to +20, 27 deg from the ecliptic) and peak 4 (Dec +38) are asked too, but probably lie outside the survey.
+  Places: s17_places_2026.csv, p4_places_2026.csv, peak3_places_2026.csv in results/archive/, one line a day at 04:00 UTC seen from Cerro Pachon (site W84 is used, 10 km away: no difference at this distance). Orbits s17_orbit8.json, peak4_orbit3.json, peak3_orbit.json. Error of the place 0.1" or less (0.3" for peak 4).
+  An alert counts if: it is within 1.0" of the place at its own time (0.3" + 95% ellipse, never less than 1.0"); positive difference flux with S/N 5 or more; no alert at the same place (1.5") on any other night; brightness within 0.7 mag of g 22.9, r 21.9, i 21.55, z 21.35.
+  Expected: S/N 30 or more in a single 30 s visit in g, r or i. So the object should show in every visit that covers it, unless it sits on a star or galaxy.
+  Control: the same question at 200 shifted paths (30" to 300" off) for the same nights.
+  If there are no alerts at all within 0.3 deg of the path, the area was not visited or had no template: "no data", not "not seen".
