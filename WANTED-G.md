@@ -12,3 +12,11 @@ For the lead or the assistant, if single chips can be fetched as for peak 3. Eac
 | | c4d_190307_032329 | 58549.14389 | VR 445 s | 142.13023 | +7.78137 | 19.2 x 12.9 |
 
 Rule if they arrive (fixed now, 24 December 2026, 13:47 UTC): a star-like source with S/N >= 5 inside the 95% ellipse in both exposures of a night, moved between them as the orbit cloud predicts (the shift is computed before looking), and on the second night at the place the same orbit gives; 50 shifted places as control. Nothing there to VR 24: the peak is dropped.
+
+## Subaru HSC frames for the S17 1-4 fast source (need an archive account; none was made)
+Written 14:13 UTC. Rule and predicted places: `results/followup/s0017_1_4_1315_548_rules_G.txt` (pushed before any pixel; nobody has looked).
+
+| Frame | Date | Filter, exposure | RA | Dec | 1 sigma |
+|---|---|---|---|---|---|
+| HSCA19273200 | 2019-11-23 | z 200 s | 26.140973 | +19.994765 | 2.7 x 0.7 arcsec |
+| HSCA19273400 | 2019-11-23 | z 200 s | 26.140807 | +19.994643 | 2.7 x 0.7 arcsec |
