@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:07 UTC, 24 Dec 2026.
+Updated 16:09 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -14,7 +14,7 @@ Updated 16:07 UTC, 24 Dec 2026.
 - **Catalogued asteroids on the paths of my fast peaks** (session R's `review/reversed/crossing.py`, unchanged, radius 3 px, bright ones included; z gained is roughly 1.3 x dose; files in `results/part-a/checks-j/`): S20 1-2 (738, 732) dose 0.06; S12 1-4 (529, 703) dose 0.11: asteroids do not explain these two. S31 1-3 (198, 1107), z 8.1: dose 1.69, so about 2 of its 8.1 can come from asteroids.
 - **S12 1-4 fast (529, 703), part 2, 15:54 UTC: no match on S39 1-2 either.** None of its 34 forward peaks of z >= 6.5 fits one orbit with it (six lie in the box). The two CCDs together hold about 95% of the orbits, and the expected S/N was about 8 to 9 (scaled by depth only, distance not included). This counts mildly against the peak. It stays one peak in one sector.
 - Asteroids on the path, other fast peaks (same check): S27 1-3 (2035, 756) dose 168 and (849, 1077) dose 19: residue of bright asteroids. S27 1-3 (1533, 1955) 1.5 and S19 1-3 (435, 645) 1.1: partly explained.
-- **Boxes for the S20 1-2 peaks, written 16:09 UTC before I looked at any list of those CCDs** (session P's cloud, `tools/j/ahead_j.py`, 95% ranges, files in `results/part-a/checks-j/box_*.json`). Match rule as before: z >= 6.5, box widened by 15 px, speed within 0.5 px/day, one orbit for both.
+- **Boxes for the S20 1-2 peaks, written 16:07 UTC before I looked at any list of those CCDs** (session P's cloud, `tools/j/ahead_j.py`, 95% ranges, files in `results/part-a/checks-j/box_*.json`). Match rule as before: z >= 6.5, box widened by 15 px, speed within 0.5 px/day, one orbit for both.
   - fast (738, 732) z 13.1: S47 1-1 49% (x 745 to 2020, y 537 to 642, 7.2 to 8.9 px/day, already searched by session P); S60 1-1 29% (x 38 to 1543, y 581 to 783, 6.7 to 11.1, already searched by the lead).
   - slow (683, 334) z 9.7: **S47 1-2 87%** (x 799 to 1972, y 748 to 878, 4.5 to 5.2); S60 1-1 51% (x 854 to 2017, y 1302 to 1486), S60 1-2 41%.
   - slow (435, 353) z 8.5: **S47 1-2 100%** (x 1106 to 1974, y 180 to 288, 3.0 to 3.4); S60 1-2 63%, S60 1-1 26% (x 1330 to 2040, y 526 to 634).
@@ -48,11 +48,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0020_1_2 | 58/38, 6/3, **1/0** | none | 37 | 9/2, 4/0, **3/0** | 2018 RH138 V 21.9 z 9.2 | 30 |
 | 0039_1_1 | 41/38, 4/3, **0/0** | none | 19 | 21/12, 10/3, **3/2** | 2011 HP83 V 20.8 z 6.6; 2011 HO60 V 21.9 z 7.3 | 13 |
 | 0039_1_2 | 34/58, 6/3, **0/0** | none | 20 | 17/12, 5/2, **2/0** | 2026 ED138 V 19.6 z 32.2; 2026 GS28 V 21.6 not found; 2026 HA23 V 21.8 not found | 15 |
-| 0031_1_2 | not done | | | not done | | |
+| 0031_1_2 | 64/33, 14/4, **3/1** | C/2020 S4 (PANSTARRS) V 20.4 not found; (418993) 2009 MS9 V 22.3 z 12.4 | 41 | 10/5, 6/2, **6/2** | (120348) 2004 TY364 V 20.3 z 48.2; 2017 OG69 V 21.8 z 9.7; (472262) 2014 QN441 V 22.0 z 14.0; (437360) 2013 TV158 V 22.1 z 11.4 | 34 |
 
-Total fast, 10 fields, forward/reversed: z 6.5 353/312, z 7.0 54/31, z 7.5 16/1.
+Total fast, 11 fields, forward/reversed: z 6.5 417/345, z 7.0 68/35, z 7.5 19/2.
 
-Total slow, 10 fields, forward/reversed: z 6.5 95/45, z 7.0 42/9, z 7.5 26/2.
+Total slow, 11 fields, forward/reversed: z 6.5 105/50, z 7.0 48/11, z 7.5 32/4.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -76,6 +76,11 @@ Total slow, 10 fields, forward/reversed: z 6.5 95/45, z 7.0 42/9, z 7.5 26/2.
 | 0039_1_1 | slow | rev | 1292.7 | 7.5 | 2375.78 | 3.83 | -0.33 | 51.2 | 7.6 | 20.8 | 0.85 | - | - |  |
 | 0039_1_1 | slow | rev | 1433.6 | 2.9 | 2375.78 | 3.17 | -0.12 | 54.2 | 8.1 | 21.0 | 0.87 | - | - |  |
 | 0039_1_2 | slow | fwd | 2039.1 | 579.6 | 2375.78 | -1.92 | 0.24 | 81.5 | 8.6 | 22.1 | 0.85 | - | not yet | At the CCD edge (x 2039), on the CCD for half of the sector, on a bright column streak: residue |
+| 0031_1_2 | fast | fwd | 399.5 | 1802.5 | 2157.24 | -17.01 | -5.95 | 10.8 | 7.5 | 22.8 | 0.84 | - | not yet |  |
+| 0031_1_2 | fast | rev | 277.8 | 745.7 | 2157.24 | 17.10 | -5.45 | 7.0 | 7.6 | 23.0 | 0.80 | - | - |  |
+| 0031_1_2 | slow | fwd | 1091.3 | 2037.1 | 2157.27 | -2.49 | 0.18 | 77.4 | 7.6 | 22.7 | 0.82 | - | not yet |  |
+| 0031_1_2 | slow | rev | 82.0 | 765.8 | 2157.27 | 3.66 | 0.53 | 38.2 | 7.6 | 22.6 | 0.88 | - | - |  |
+| 0031_1_2 | slow | rev | 39.3 | 759.4 | 2157.27 | 5.83 | 1.25 | 22.6 | 8.8 | 22.2 | 0.85 | - | - |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -108,3 +113,10 @@ Total slow, 10 fields, forward/reversed: z 6.5 95/45, z 7.0 42/9, z 7.5 26/2.
 | 0018_1_1 | fast | fwd | 1314.6 | 1686.1 | 1802.85 | 13.51 | 4.61 | 9.3 | 40.9 | 20.6 | 0.98 | 2020 VF1 V 20.2, 0.1 px | match 2020 VF1, 0.9 px |  |
 | 0020_1_2 | slow | fwd | 1397.9 | 1248.9 | 1855.70 | 3.90 | -0.26 | 39.3 | 9.2 | 22.6 | 0.95 | 2018 RH138 V 21.9, 0.2 px | match 2018 RH138, 0.3 px (also: NSC0006 (weak, 9.0 px), GCT0389 (weak, 13.2 px)) |  |
 | 0039_1_2 | slow | fwd | 1286.0 | 1563.1 | 2375.78 | -3.15 | 0.12 | 56.9 | 32.2 | 20.4 | 0.79 | 2026 ED138 V 19.6, 0.1 px | not yet |  |
+| 0031_1_2 | fast | fwd | 1230.9 | 1018.7 | 2157.24 | -9.39 | -2.43 | 17.0 | 12.4 | 22.4 | 0.92 | (418993) 2009 MS9 V 22.3, 0.1 px | not yet |  |
+| 0031_1_2 | fast | fwd | 1028.7 | 1696.4 | 2157.24 | -10.40 | 0.79 | 11.9 | 7.6 | 22.9 | 0.78 | 2024 XA48 V 22.8, 0.2 px | not yet |  |
+| 0031_1_2 | slow | fwd | 408.1 | 827.3 | 2157.27 | -3.79 | -0.01 | 36.2 | 48.2 | 20.6 | 0.91 | (120348) 2004 TY364 V 20.3, 0.1 px | not yet |  |
+| 0031_1_2 | slow | fwd | 216.7 | 1590.6 | 2157.27 | -4.19 | -0.04 | 33.3 | 14.0 | 22.1 | 0.86 | (472262) 2014 QN441 V 22.0, 0.0 px | not yet |  |
+| 0031_1_2 | slow | fwd | 395.6 | 1169.6 | 2157.27 | -3.84 | -0.37 | 34.9 | 11.4 | 22.4 | 0.90 | (437360) 2013 TV158 V 22.1, 0.3 px | not yet |  |
+| 0031_1_2 | slow | fwd | 1468.5 | 676.0 | 2157.27 | -3.99 | -0.00 | 40.9 | 9.7 | 22.6 | 0.85 | 2017 OG69 V 21.8, 0.2 px | not yet |  |
+| 0031_1_2 | slow | fwd | 544.2 | 1253.0 | 2157.27 | -3.71 | -0.24 | 43.4 | 7.7 | 23.0 | 0.98 | (495190) 2012 VS113 V 23.1, 0.1 px | not yet |  |
