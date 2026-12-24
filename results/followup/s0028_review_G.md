@@ -4,12 +4,12 @@ Claim tested (session G, 16:54 UTC, 2026-12-24): the peak is a real object, conf
 Result in one line: the claim holds. I found no mistake that changes it. I found four small mistakes in the wording and numbers (listed under point 5 and in the summary at the end).
 All times UTC from `date -u`. Code: `results/followup/code_G/rev2_*.py`. Numbers: `s0028_rev2_orbit.json`, `s0028_rev2_known.json`, `s0028_rev2_known2.json`. Picture: `s0028_review_G.png`.
 
-## Summary of mistakes and weak points (17:12 UTC)
+## Summary of mistakes and weak points (17:11 UTC)
 - "Perihelion mid 2020" is wrong. The orbit's own mean anomaly (0.46 deg at a 163 au) puts perihelion 2.7 years before the epoch: 2017-12-05 (heliocentric), 2017-12-02 (barycentric). In August 2020 the object was at 15.03 au, moving out.
 - "a 163.4, e 0.9117" are heliocentric values at one date. For an orbit this large they swing with the Sun's motion about the barycentre. Barycentric: a 150.9 au, e 0.9044, q 14.418 au, i 41.37. Quote the barycentric values; q and i are the firm numbers.
 - The rules file says the Pan-STARRS positions got 0.3 arcsec in the final fit. The obs file and the fit file hold 0.7, and chi2 0.574 is reproduced only with 0.7. The orbit does not change in any way that matters (leave-one-out below), but the text and the files disagree.
 - "The final orbit fits [the three after-the-fact sources] to 0.03 arcsec": true for 2019-10-01 (0.03) and 2019-06-26 (0.01); the 2020-11-07 source has 0.10.
-- The "3.7 on one other-night image" for 2019-06-26: with my measure no other-night image exceeds 2.3 at that place. One image (c4d_220702_094100 g) has a NEGATIVE dip of -3.7 there. I did not find out whether the session's 3.7 is that dip taken without sign. If it is, the June 26 source passed its rule.
+- The "3.7 on one other-night image" for 2019-06-26 (17:11 UTC, `rev2_other.py`): the session takes the largest value within 0.6 arcsec of the place. With my measure and the same radius the largest is 2.9, in c4d_230826_032010 z, 0.59 arcsec from the place, at the rim of the circle; at the place itself that image has 1.2. Every other image stays at or below 1.9. So the 3.7 is a noise bump at the rim in one z image, not a source at the place. (One g image, c4d_220702_094100, has a negative dip of -3.7 at the place; that is a different thing and does not enter the session's number.) The miss of the limit is real by the letter and means little.
 - No DECam zero point was used by anyone. Magnitudes are S/N scalings from one known asteroid. I did not calibrate them either.
 - Weak points of the chain that remain true: the first pointer was one of 14 single-night sources; the first two predicted places were several arcsec off because of a two-body tool; the 2021 and 2022 passes used test regions made 3 times wider after that failure (95% areas about 225 and 670 sq arcsec). The orbit tests in point 1 make these harmless, but they belong in any report.
 
@@ -32,7 +32,7 @@ What follows: the session's 0.26 px is reproduced. An orbit made only from groun
 ## 3. Pixels (17:03 UTC)
 Tested: my own measuring code (`rev2_pix.py`: free elliptical Gaussian, the same fit on 100 to 260 stars of the CCD, S/N from PSF-weighted flux over the local pixel scatter) on all five DECam exposures. `pix.py` was used only to list and load CCD images; the image files are the session's cached viewer downloads (same bytes, not downloaded again). In each image I took the brightest peak within 3 arcsec of the place of my orbit, then compared with the file. Then the same sky place in every other-night image.
 Result (S/N; offset from the obs file row; width as a share of the stars' width; axis ratio against stars; largest S/N within 0.37 arcsec on other nights):
-- 2019-06-26 i: S/N 41; 0.01 arcsec; 1.00; 1.21 (stars 1.19); other nights at most 2.3 in 19 images (one image -3.7, see summary).
+- 2019-06-26 i: S/N 41; 0.01 arcsec; 1.00; 1.21 (stars 1.19); other nights at most 2.3 in 19 images (2.9 within the session's 0.6 arcsec radius, see summary).
 - 2019-10-01 i: S/N 38; 0.00; 0.98; 1.12 (1.07); at most 2.7 in 11 images.
 - 2020-11-07 g: S/N 22; 0.05; 0.93; 1.04 (1.05); at most 1.7 in 12 images.
 - 2021-11-18 z: S/N 17; 0.01; 0.92 (star scatter 0.13); 1.19 (1.08); at most 2.3 in 10 images.
