@@ -6,5 +6,7 @@
  "s0034_1_4_fast_fwd_667_423": "Probable artefact: broad smear along the motion, uneven growth",
  "s0037_1_2_fast_fwd_375_1525": "**Inside the box written by session P at 13:02** (before loading) for S11 1-4 fast (973.4, 1831.6) z 27.0; v (-12.22, -0.99) inside vx -19.3 to -11.4, vy -1.5 to -0.4. Star-like, steady growth in both orbits. RA 197.3142, Dec -30.5116, 258.4\"/day toward 288.2 deg",
  "s0037_1_2_fast_fwd_610_1333": "Probable artefact: smeared, two of six parts carry it",
- "s0037_1_2_fast_fwd_1393_1917": "Weak: growth in steps, two single bins of S/N 9 and 7"
+ "s0037_1_2_fast_fwd_1393_1917": "Weak: growth in steps, two single bins of S/N 9 and 7",
+ "s0047_1_4_fast_fwd_1283_1127": "Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K",
+ "s0047_1_4_fast_fwd_284_686": "Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance"
 }
