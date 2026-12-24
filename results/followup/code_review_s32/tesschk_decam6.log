@@ -1,5 +1,2 @@
-Traceback (most recent call last):
-  File "/home/user/tess-moving-objects/results/followup/code_review_s32/tesschk.py", line 21, in <module>
-    F = json.load(open(sys.argv[1]))[0]; S0 = np.array(F['state']); C = np.array(F['cov']) if F.get('cov') else None
-        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
-KeyError: 0
+s0032 tref BTJD 2187.240: TESS peak x 814.7 y 1533.2 vx -7.71 vy 1.26 z 8.3 | DECam-only orbit: x 814.6+-0.0 y 1533.1+-0.1 vx -7.33+-0.00 vy 1.26+-0.00 | RA 77.5620 Dec 1.6467 dist from TESS 18.969 au | miss dx -0.0 dy -0.0 px = 1"
+s0005 tref BTJD 1450.985: TESS peak x 758.9 y 696.6 vx -7.47 vy 1.13 z 6.8 | DECam-only orbit: x 759.0+-0.0 y 697.0+-0.0 vx -7.07+-0.00 vy 0.69+-0.00 | RA 73.0163 Dec -3.7059 dist from TESS 19.799 au | miss dx +0.1 dy +0.4 px = 8"

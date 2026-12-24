@@ -73,11 +73,11 @@ Forward counts contain known objects; reversed ones do not. No field had more th
 | s0001_1_4 slow | 307.8, 1153.9 | 3.51, -0.17 | 36.2 | 8.74 | 22.5 | probably 2025 NA550 (34-day arc), 1.3 px after a shift of 0.19 deg; not seen in S28 1-4, where z near 7 was expected |
 | s0006_1_3 fast | 1056.3, 1391.0 | 16.2, 5.23 | 7.1 | 7.54 | 22.3 | unexplained; point-like (0.86), all six parts positive |
 | s0006_1_3 slow | 101.5, 665.3 | 3.1, -0.04 | 47.4 | 8.02 | 22.3 | agrees with DP2-U001 (SkyDex list) and MIT Candidate-6; see results/followup/s6_1_3_102_665_candidate6.md |
-| s0006_1_4 fast | 959.9, 1071.9 | 9.51, -1.34 | 14.8 | 10.04 | 22.1 | seen on the ground (DECam, ZTF, MPC tracklet C1M76NP) and blind in S33 1-3; under independent review: results/followup/s6_1_4_960_1072.md |
+| s0006_1_4 fast | 959.9, 1071.9 | 9.51, -1.34 | 14.8 | 10.04 | 22.1 | seen on the ground (DECam, ZTF, Pan-STARRS1, MPC tracklet C1M76NP) and blind in S33 1-3 and S46 1-4; review: stands with corrections: results/followup/s6_1_4_960_1072.md |
 | s0007_1_1 slow | 1428.3, 1933.5 | -3.83, -0.17 | 36.8 | 16.67 | 22.0 | very probably TESS TNO-1 (Han et al. 2026): same CCD and sector, r 37.3 au there against 38 to 47 au for our orbits, i 21.9 deg inside our range |
 | s0007_1_3 fast | 1868.2, 338.2 | 15.54, 1.54 | 7.9 | 8.06 | 21.7 | star residue: smeared in parts 3, 5 and 6 |
 | s0007_1_3 fast | 376.6, 1841.8 | 15.86, -0.54 | 10.3 | 7.57 | 22.1 | path crosses asteroid Thusnelda (V 13.3) |
-| s0007_1_3 slow | 1666.0, 1976.8 | 3.77, 0.09 | 53.3 | 8.21 | 22.8 | seen on the ground (DECam 2015 to 2024, ZTF); under independent review: results/followup/s7_1_3_1666_1977.md |
+| s0007_1_3 slow | 1666.0, 1976.8 | 3.77, 0.09 | 53.3 | 8.21 | 22.8 | seen on the ground (DECam 2015 to 2024, ZTF); review: stands with corrections; not seen in S61 1-4: results/followup/s7_1_3_1666_1977.md |
 | s0011_1_2 fast | 223.9, 1537.9 | -16.52, -1.31 | 5.5 | 10.52 | 22.2 | linked candidate: r 6.5 au, one DECam night with the predicted place and motion; no second night: results/followup/s11_1_2_R.md |
 | s0011_1_2 slow | 1847.8, 1333.3 | -4.45, -0.26 | 29.1 | 9.55 | 22.1 | no match in S38 1-2, which held 100% of its orbits at the same depth: probably not real |
 | s0012_1_2 slow | 1317.6, 770.9 | -4.19, 0.25 | 30.3 | 7.97 | 21.3 | star residue: dark patches, nearly all signal at the end |
@@ -86,7 +86,7 @@ Forward counts contain known objects; reversed ones do not. No field had more th
 | s0020_1_3 fast | 940.2, 2007.7 | -15.21, -3.05 | 8.4 | 7.8 | 21.5 | path crosses asteroid Fringilla (V 13.6), at the edge of the CCD |
 | s0020_1_3 fast | 1141.8, 1127.4 | -11.33, 2.21 | 10.1 | 7.68 | 21.7 | star residue: smeared in parts 2 and 5, nothing in part 4 |
 | s0032_1_2 fast | 729.9, 123.5 | -10.11, -2.63 | 11.1 | 8.05 | 22.7 | two bins with S/N over 10 at BTJD 2181 carry it, probably a crossing asteroid; streaks in parts 5 and 6 |
-| s0032_1_2 fast | 814.7, 1533.2 | -7.71, 1.26 | 19.2 | 8.27 | 22.8 | seen on the ground: S5 1-2, ZTF, three DECam nights on one orbit, r 19.9 au: results/followup/s32_1_2_815_1533.md |
+| s0032_1_2 fast | 814.7, 1533.2 | -7.71, 1.26 | 19.2 | 8.27 | 22.8 | seen on the ground: S5 1-2, ZTF, four DECam nights on one orbit, r 19.9 au; review: stands with corrections: results/followup/s32_1_2_815_1533.md |
 | s0032_1_2 fast | 712.5, 1197.9 | -14.83, -3.99 | 5.5 | 7.65 | 22.7 | one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied |
 | s0032_1_2 fast | 781.8, 1179.7 | -15.26, -3.97 | 5.4 | 7.76 | 22.8 | one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied |
 | s0032_1_2 fast | 1209.8, 1069.9 | -17.51, -3.39 | 5.5 | 7.94 | 22.6 | one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied |

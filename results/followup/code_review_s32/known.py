@@ -3,7 +3,7 @@ A elements vs MPCORB; B place of every MPCORB orbit (two-body from its epoch) on
 import json, gzip, sys, numpy as np
 from astropy.time import Time
 from orb import *
-D = '/home/user/data/fu/review_s32/'; F = json.load(open(D + 'orbit_all.json')); S0 = np.array(F['state']); C = np.array(F['cov']); EL = F['el']
+D = '/home/user/data/fu/review_s32/'; import os; F = json.load(open(D + os.environ.get('ORB', 'orbit_all.json'))); S0 = np.array(F['state']); C = np.array(F['cov']); EL = F['el']
 print('reviewer orbit:', {k: round(v, 4) for k, v in EL.items()})
 rng = np.random.default_rng(3); ORB = [Orbit(s, F['jd0'], span=(2458300., 2461500.)) for s in [S0] + list(rng.multivariate_normal(S0, C, 24))]
 def eph(jd):          # geocentric RA, Dec and 1-sigma spread (arcsec) of the clones
