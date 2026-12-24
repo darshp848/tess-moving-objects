@@ -8,6 +8,11 @@ Updated 13:13 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 
 **S17 1-4 fast, x 1315.5, y 548.4, vx -16.52, vy -0.21, z 8.7, V about 22.2 (12:55 UTC, offered to `fable-followup`).** ZTF S/N 17.6 at 3" from the TESS place. Images 13 to 25 and 25 to 45 days away, not used in the fit, give 9.3 (shifted places at most 6.0) and 6.5 (at most 3.4). About 5.1 au from the Sun, i 7.5 deg, e about 0.8 to 0.9. The orbit holds for 85 days. In images 46 to 68 days earlier the object is not seen, fainter than expected, so the exact elements are not settled. No match at MPC or JPL. **Worker D: please check your list of recent reports.** Record: `results/followup/s0017_1_4_1315_548.md`.
 
+**S28 1-3 fast, two clean peaks with no known object (13:20 UTC; for F, G and K):**
+- **x 1479.7, y 1957.5, vx 8.52, vy 2.61, z 14.9, V about 22.1**, RA 333.0246, Dec -29.4734 (August 2020).
+- **x 194.3, y 1343.6, vx 17.85, vy 0.36, z 12.2, V about 21.9**, RA 338.8377, Dec -23.2746.
+ZTF tests are queued here; the sky is low for ZTF. DECam images of 2020 (DELVE) may be the better route.
+
 - S2 1-3 slow, x 1622.7, z 8.0: not seen in ZTF, where 21 of 24 injected sources of r 22.2 are. Probably chance.
 - S9 1-3 fast, x 1667.5, y 1818.4, z 8.4: clean picture. ZTF test pending with a longer image list.
 - Commit in use: `35ee0c5` up to S9 1-3, `0af6b87` from the next field on (only the slow-range segment test changed).
@@ -17,123 +22,6 @@ Updated 13:13 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 - Hosts: astroarchive.noirlab.edu resets connections, IRSA metadata search and Data Lab TAP time out. Other open routes are used.
 
 ## Results so far
-1 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 43:44 at 6.5, 5:2 at 7, 1:0 at 7.5, 1:0 at 8. 1 to 6 px/day: 4:5 at 6.5, 1:0 at 7, 1:0 at 7.5, 1:0 at 8.
-
-### Results so far
-2 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 60:49 at 6.5, 9:4 at 7, 3:1 at 7.5, 2:0 at 8. 1 to 6 px/day: 10:5 at 6.5, 6:0 at 7, 5:0 at 7.5, 5:0 at 8.
-
-### Results so far
-3 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 104:70 at 6.5, 24:7 at 7, 10:2 at 7.5, 8:1 at 8. 1 to 6 px/day: 16:6 at 6.5, 9:1 at 7, 8:1 at 7.5, 7:1 at 8.
-
-### Results so far
-4 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 136:88 at 6.5, 30:10 at 7, 12:2 at 7.5, 10:1 at 8. 1 to 6 px/day: 20:8 at 6.5, 11:1 at 7, 10:1 at 7.5, 9:1 at 8.
-
-### Results so far
-5 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0009_1_3 | 40:19 / 10:2 / 5:1 | 28 30 34 37 40 | 10:0 / 5:0 / 3:0 | 17 23 30 36 41 |
-| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 176:107 at 6.5, 40:12 at 7, 17:3 at 7.5, 12:2 at 8. 1 to 6 px/day: 30:8 at 6.5, 16:1 at 7, 13:1 at 7.5, 11:1 at 8.
-
-### Results so far
-6 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0009_1_3 | 40:19 / 10:2 / 5:1 | 28 30 34 37 40 | 10:0 / 5:0 / 3:0 | 17 23 30 36 41 |
-| s0017_1_3 | 32:13 / 4:0 / 1:0 | 20 23 26 29 31 | 5:2 / 4:0 / 2:0 | 8 11 16 21 26 |
-| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 208:120 at 6.5, 44:12 at 7, 18:3 at 7.5, 13:2 at 8. 1 to 6 px/day: 35:10 at 6.5, 20:1 at 7, 15:1 at 7.5, 13:1 at 8.
-
-### Results so far
-7 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0008_1_3 | 31:18 / 7:1 / 1:0 | 26 29 32 35 38 | 6:1 / 4:0 / 3:0 | 14 19 27 33 34 |
-| s0009_1_3 | 40:19 / 10:2 / 5:1 | 28 30 34 37 40 | 10:0 / 5:0 / 3:0 | 17 23 30 36 41 |
-| s0017_1_3 | 32:13 / 4:0 / 1:0 | 20 23 26 29 31 | 5:2 / 4:0 / 2:0 | 8 11 16 21 26 |
-| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 239:138 at 6.5, 51:13 at 7, 19:3 at 7.5, 14:2 at 8. 1 to 6 px/day: 41:11 at 6.5, 24:1 at 7, 18:1 at 7.5, 16:1 at 8.
-
-### Results so far
-8 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0008_1_3 | 31:18 / 7:1 / 1:0 | 26 29 32 35 38 | 6:1 / 4:0 / 3:0 | 14 19 27 33 34 |
-| s0009_1_3 | 40:19 / 10:2 / 5:1 | 28 30 34 37 40 | 10:0 / 5:0 / 3:0 | 17 23 30 36 41 |
-| s0017_1_3 | 32:13 / 4:0 / 1:0 | 20 23 26 29 31 | 5:2 / 4:0 / 2:0 | 8 11 16 21 26 |
-| s0017_1_4 | 19:15 / 3:1 / 2:0 | 20 22 25 28 30 | 3:0 / 2:0 / 1:0 | 9 11 16 22 27 |
-| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 258:153 at 6.5, 54:14 at 7, 21:3 at 7.5, 15:2 at 8. 1 to 6 px/day: 44:11 at 6.5, 26:1 at 7, 19:1 at 7.5, 17:1 at 8.
-
-### Results so far
-9 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
-
-| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
-|---|---|---|---|---|
-| s0002_1_3 | 44:21 / 15:3 / 7:1 | 29 33 38 40 43 | 6:1 / 3:1 / 3:1 | 15 20 29 35 42 |
-| s0003_1_4 | 17:5 / 4:2 / 2:1 | 26 29 32 35 37 | 6:0 / 5:0 / 4:0 | 14 20 24 30 33 |
-| s0008_1_3 | 31:18 / 7:1 / 1:0 | 26 29 32 35 38 | 6:1 / 4:0 / 3:0 | 14 19 27 33 34 |
-| s0008_1_4 | 40:17 / 9:3 / 5:1 | 25 27 31 35 36 | 12:2 / 7:0 / 6:0 | 10 16 22 27 30 |
-| s0009_1_3 | 40:19 / 10:2 / 5:1 | 28 30 34 37 40 | 10:0 / 5:0 / 3:0 | 17 23 30 36 41 |
-| s0017_1_3 | 32:13 / 4:0 / 1:0 | 20 23 26 29 31 | 5:2 / 4:0 / 2:0 | 8 11 16 21 26 |
-| s0017_1_4 | 19:15 / 3:1 / 2:0 | 20 22 25 28 30 | 3:0 / 2:0 / 1:0 | 9 11 16 22 27 |
-| s0021_1_4 | 32:18 / 6:3 / 2:0 | 27 29 32 35 37 | 4:2 / 2:0 / 2:0 | 13 18 24 29 32 |
-| s0023_1_3 | 43:44 / 5:2 / 1:0 | 27 28 32 35 37 | 4:5 / 1:0 / 1:0 | 12 17 24 28 34 |
-
-Totals, forward:reversed. 6 to 18 px/day: 298:170 at 6.5, 63:17 at 7, 26:4 at 7.5, 18:3 at 8. 1 to 6 px/day: 56:13 at 6.5, 33:1 at 7, 25:1 at 7.5, 22:1 at 8.
-
-### Results so far
 10 fields done. Counts are forward:reversed at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
 
 | Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |
@@ -210,10 +98,10 @@ Totals, forward:reversed. 6 to 18 px/day: 333:185 at 6.5, 74:18 at 7, 29:4 at 7.
 | s0021_1_4 | slow | fwd | 10.2 | 645.4 | 633.6 | -3.33 | 0.25 | 43.2 | 22.3 | 144.7697 +24.0563 | MATCH (469306) 1999 CD158 V 21.9; WEAK 1997 CW29 V 22.8 |  |
 | s0023_1_3 | fast | fwd | 11.4 | 709.4 | 1328.3 | -10.81 | 2.82 | 10.1 | 19.2 | 189.0992 +10.6143 | MATCH C/2014 B1 (Schwartz) V 17.9 |  |
 | s0023_1_3 | slow | fwd | 10.1 | 440.9 | 1451.4 | -3.78 | 0.11 | 49.9 | 22.2 | 187.9260 +11.8387 | MATCH (493480) 2014 YZ49 V 21.3 |  |
-| s0028_1_3 | fast | fwd | 14.9 | 1479.7 | 1957.5 | 8.52 | 2.61 | 14.2 | 22.1 | 333.0246 -29.4734 | nothing known |  |
-| s0028_1_3 | fast | fwd | 12.2 | 194.3 | 1343.6 | 17.85 | 0.36 | 6.0 | 21.9 | 338.8377 -23.2746 | nothing known |  |
-| s0028_1_3 | fast | fwd | 8.0 | 1772.7 | 1860.8 | 12.60 | 2.30 | 10.2 | 22.2 | 330.9499 -29.6043 | nothing known |  |
-| s0028_1_3 | slow | fwd | 10.9 | 1893.5 | 170.4 | 5.13 | 0.14 | 39.8 | 19.3 | 326.3752 -20.7987 | WEAK 2004 LZ32 V 22.4; WEAK 2025 MW350 V 23.0; WEAK 2025 MR351 V 21.9 |  |
+| s0028_1_3 | fast | fwd | 14.9 | 1479.7 | 1957.5 | 8.52 | 2.61 | 14.2 | 22.1 | 333.0246 -29.4734 | nothing known | **clean point source, steady growth, no known object.** ZTF test queued |
+| s0028_1_3 | fast | fwd | 12.2 | 194.3 | 1343.6 | 17.85 | 0.36 | 6.0 | 21.9 | 338.8377 -23.2746 | nothing known | **clean point source, steady growth, no known object.** ZTF test queued |
+| s0028_1_3 | fast | fwd | 8.0 | 1772.7 | 1860.8 | 12.60 | 2.30 | 10.2 | 22.2 | 330.9499 -29.6043 | nothing known | artefact: jumps where bright residue passes |
+| s0028_1_3 | slow | fwd | 10.9 | 1893.5 | 170.4 | 5.13 | 0.14 | 39.8 | 19.3 | 326.3752 -20.7987 | WEAK 2004 LZ32 V 22.4; WEAK 2025 MW350 V 23.0; WEAK 2025 MR351 V 21.9 | artefact: streak along the rows, star residue |
 
 ### Known objects in the speed range on the CCD
 | Field | Range | Object | V | px/day | r (au) | z found |
