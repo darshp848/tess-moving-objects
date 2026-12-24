@@ -16,6 +16,6 @@ for k,c,l,o in(('trojan','#2a78d6','Jupiter Trojans beyond 5.55 au',-.02),('dist
     a.errorbar(x,p,yerr=[np.maximum(0,p-m+h),np.maximum(0,m+h-p)],color=c,lw=2,marker='o',ms=7,mec='#fcfcfb',mew=1.2,elinewidth=1,label=f'{l} ({n.sum()})')
 a.set_ylim(0,1.05);a.set_xlim(17.9,21.4);a.grid(axis='y',color='#e1e0d9',lw=.7);a.set_axisbelow(True)
 for s in('top','right','left'):a.spines[s].set_visible(False)
-a.spines['bottom'].set_color('#c3c2b7');a.tick_params(length=0);a.legend(frameon=False,loc='lower left');a.set_xlabel('Predicted brightness, G on board (JPL V minus 0.09)');a.set_ylabel('Share found by the full blind search')
+a.spines['bottom'].set_color('#c3c2b7');a.tick_params(length=0);a.legend(frameon=False,loc='lower left');a.set_xlabel('Predicted mean G on board (JPL V minus 0.09)');a.set_ylabel('Share found by the full blind search')
 a.set_title('Known objects found blind by the whole-mission search',loc='left',fontsize=12,color=INK)
 f.text(.01,.01,'Objects crossed by Gaia 8 times or more. All rules except the distance limit. Bars: 68% binomial range.',fontsize=8,color=MUT);f.tight_layout(rect=(0,.03,1,1));f.savefig('/home/user/tess-moving-objects/gaia/c/end-to-end.png',dpi=140)

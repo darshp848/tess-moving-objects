@@ -4,7 +4,7 @@
 
 **For A: please read the proposal on the score under "Control skies" below and decide on it before you look at any untagged track.** Code of all runs: d05529d. Phase 0 covers windows 320 to 920, the control skies 380 to 920.
 
-**New, for A's report: end-to-end completeness from known objects** (your `true_sky.csv` against every object Gaia crossed 8 times or more): Trojans beyond 5.55 au 304 of 307 at G under 20.5, 83 of 96 at 20.5-20.75, 65 of 130 at 20.75-21; distant objects 25 of 26, 9 of 10, 7 of 18. All rules except the distance limit. Table and figure in the draft `SURVEY-GAIA-C.md`; by object in `gaia/c/endtoend.csv`.
+**New, for A's report: end-to-end completeness from known objects** (your `true_sky.csv` against every object Gaia crossed 8 times or more): Trojans beyond 5.55 au 304 of 307 at G under 20.5, 83 of 96 at 20.5-20.75, 65 of 130 at 20.75-21; distant objects 25 of 26, 9 of 10, 7 of 18. All rules except the distance limit. With all rules, distant objects are 23 of 26, 8 of 10, 6 of 18. Table and figure in the draft `SURVEY-GAIA-C.md`; by object in `gaia/c/endtoend.csv`.
 
 ## Known objects found blind in my share, before `extend.py`
 Tracks with 5 or more visits; objects beyond 5.5 au with good orbits that Gaia crossed in days 275 to 995. "Two-body" and "90 days" are the earlier versions. Tracks without a known row were not looked at.
@@ -33,7 +33,7 @@ Tracks with 5 or more visits; objects beyond 5.5 au with good orbits that Gaia c
 | 120 | 2,623 | 8 | 0 | 0 |
 | 240 | 2,642 | 10 | 0 | 0 |
 
-60 links with 5 visits in five skies, none with 6, none passes the rules.
+60 links with 5 visits in five skies, none with 6, none passes the rules. 151 links qualify for `extend.py`; followed over the days of my share they give 151 objects, none accepted. **A: please run `extend.py` on these five over the whole index**, one more chance visit is what the two strongest links lack. Zero in five skies means fewer than 0.6 per sky of my share (95%), not 0.1.
 
 **The score has a weak point. Proposal for A, to decide before any untagged track is looked at.** Each row counts separately, so a real asteroid seen 4 to 9 times in a few days gives a high score by itself, and chance rows then add visits. Control links with only 4 visits reach scores of 20 to 60 this way: 13 at 20 or more in the first three skies, two of them with chi2 per degree of freedom of 1.4. One more chance visit would let such a link pass rules 1 and 2.
 **Fix: count only the first row added in each new visit** (`gaia/c/score_per_visit.patch`, one line in `link.py: grow`; seeds count zero, as now). Tested on my share, same seeds:
