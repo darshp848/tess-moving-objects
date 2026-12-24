@@ -36,3 +36,24 @@ Thu Dec 24 16:11:53 UTC 2026 H1 cannot be tested on other DECam nights (error re
  H1 and the three tracklet positions (0.3 arcsec each, TESS 12 arcsec per point): chi2 probability > 0.01; (3) chance: the number of isolated tracklets in the same file within the same distance (in units of the error region)
  of 200 places shifted along RA by 0.3 to 3 deg at the same date, with a rate inside the same tolerance. If (1) to (3) pass, the three-epoch orbit predicts the viewer nights; places written here before pixels.
  If (1) fails, the tracklet is another object and H1 stays an untested pointer.
+
+Thu Dec 24 16:17:13 UTC 2026 RESULT of the tracklet test (code_G/itf_chance.py, s28_h1.py): ALL THREE PARTS PASS.
+ (1) Motion of P10RD3k: E -4.49, N -2.84 arcsec/h; the H1 orbit predicts -4.42, -2.53 for that hour. Its magnitude (w 21.6 to 21.8) fits H1 (about V 21.8).
+ (2) One bound orbit through the TESS track, H1 and the three tracklet positions: chi2 0.45 for 26 numbers; tracklet residuals at most 0.17 arcsec. Change from the rule, made before the fit and for a stated reason:
+     the tracklet positions got 0.7 arcsec instead of 0.3, because worker E's fit code takes the observer at Cerro Tololo and Pan-STARRS is on Haleakala (up to 0.6 arcsec at 14 au).
+     Orbit: a 157, e 0.908, i 41.31, q 14.46 au, node 124.98, peri 181.67, r 15.0 au in August 2020 (a and e from a 14-month arc: not settled; q and i are).
+ (3) Chance: 133,726 tracklets in RA 20h to 23h, Dec -40 to -15 since 2010; 51 move as the orbit does at their date; the real path has 1 match (this one, 182 arcsec off the two-epoch orbit);
+     200 shifted paths have 2 matches within 600 arcsec in all: about 0.01 per path.
+ Known-object checks on the three-epoch orbit: MPC Distant.txt (nothing within 1 deg on six dates except two TNOs at 35 and 63 au), SkyDex/GCT and Giorgi orbits and positions (none), JPL by elements
+ (q 12.5 to 16.5, i 38 to 45: five objects; the MPC positions of all five are tens of degrees from our orbit). JPL by place: running. Han et al. 2026 searched 1 to 6 px/day only; this object moves 9 px/day.
+ PREDICTIONS from the three-epoch orbit (CTIO, exposure middles from CADC), written before any pixel or source list at these places is read:
+   c4d_191001_012700 i  MJD 58757.0609  RA 321.27098 Dec -27.57326   1 sigma 0.9 x 0.6 arcsec
+   c4d_191001_014057 i  MJD 58757.0706  RA 321.27075 Dec -27.57337   1 sigma 0.9 x 0.6   (0.73 arcsec W, 0.40 S of the first, 14 minutes later)
+   c4d_190626_045307 g, 045904 g, 080747 i  MJD 58660.20 to .34  RA 325.08054 -24.82658, 325.08045 -24.82672, 325.07747 -24.83114   1 sigma 15.6 x 3.0
+   c4d_190604_083501 g, 083700 g  MJD 58638.358  RA 325.30874 Dec -24.15225   1 sigma 19.4 x 3.6
+   c4d_210718_082326 i  RA 343.58843 Dec -30.59684  88 x 1.7;  c4d_211118_012636 z  RA 339.81489 Dec -32.61870  84 x 0.6;  c4d_221029_035140 r  RA 348.95826 Dec -34.24987  229 x 0.9
+ RULE: 2019-10-01 first. Pass = a star-like source with S/N >= 5 inside the 95% ellipse (0.3 arcsec added) in each of the two exposures that covers the place, the second shifted from the first as predicted within 0.5 arcsec,
+ S/N < 3.5 there on other nights (at least 2 images), 50 shifted places as control. Expected about i 21.3 (S/N 10 to 20 in 90 s).
+ A pass makes two ground nights that passed rules written first (the tracklet of 2019-09-19 and 2019-10-01), on one orbit with the TESS peak and H1: "confirmed from the ground".
+ A deep, covered, empty place on 2019-10-01 breaks the three-epoch orbit: then the tracklet match was chance and d1 goes back to "peak".
+ Then June 2019 (refit after October), then 2021 and 2022, same rule.
