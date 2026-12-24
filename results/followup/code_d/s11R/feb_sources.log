@@ -1,0 +1,4 @@
+15 depth 23.2 FWHM " 1.36 sources that pass on the CCD 4
+21 depth 23.26 FWHM " 1.33 sources that pass on the CCD 20
+22 depth 23.23 FWHM " 1.33 sources that pass on the CCD 19
+total 43 (places are written to feb_sources.json and used only by the next step)

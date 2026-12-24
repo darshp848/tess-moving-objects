@@ -1,5 +1,5 @@
 # STATUS, survey worker D
-16:40 UTC, 24 Dec 2026. Survey running.
+17:13 UTC, 24 Dec 2026. All fields of part B are done or claimed; none is free. Follow-up and report.
 
 - Pipeline commit: `35ee0c5` for S13 1-4, `0af6b87` from S6 1-3 on, in its own worktree. System Python 3.13; nothing in `search/` changed.
 - **Check field S19 1-2: same as the lead's `results/part-gates/s0019_1_2.json`** in all counts, depth and peak positions.
@@ -12,7 +12,8 @@
 ## Peaks worth the lead's attention
 | Field | x, y | vx, vy | delta | z | What |
 |---|---|---|---|---|---|
-| **S11 1-2 fast** | 223.9, 1537.9 | -16.52, -1.31 | 5.5 | 10.5 | Clean, steady, nothing known. The curve of its path gives r 6.6 +- 0.1 au, a 8.1 to 9.7, i 18.9. No good second sector. Ground archives under way: `results/followup/s11_1_2_two_peaks.md` |
+| **S11 1-2 fast** | 223.9, 1537.9 | -16.52, -1.31 | 5.5 | 10.5 | r 6.5 au, a about 8.8, e 0.27, i 18.8. Nothing known. **One DECam night (27 April 2019, r and z) shows a source with the predicted motion**, 0 of 200 shifted places pass. VST images of June 2019 show nothing but would have found only half. A lead, not a confirmation: `results/followup/s11_1_2_R.md` |
+| **S32 1-2 fast** | 814.7, 1533.2 | -7.71, 1.26 | 19.2 | 8.3 | Nothing known. **S5 1-2 has a z 6.8 peak at (758.9, 696.6) with the place and motion one orbit asks for** (a about 19, e 0.4, i 46.8, r 19.9 au). Joint fit and ZTF search under way: `results/followup/s32_1_2_815_1533.md` |
 | S11 1-2 slow | 1847.8, 1333.3 | -4.45, -0.26 | 29.1 | 9.6 | **No match in S38 1-2**, which held 100% of its orbits at the same depth: probably not real |
 | S38 1-2 slow | 901.6, 1743.2 | -3.42, -0.27 | 40.5 | 10.0 | NSC0474 = GCT0229, reported by F. Giorgi and G. Cerati without designation: 0.8 px, same speed, direction, brightness. Not our find |
 | S38 1-1 slow | 1887.8, 1399.4 | -4.85, -0.30 | 26.0 | 8.2 | Nothing known that fits. Steady, shape 0.77. No follow-up done |

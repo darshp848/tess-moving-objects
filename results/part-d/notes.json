@@ -39,5 +39,17 @@
  "s0038_1_1_fast_fwd_1187_1874": "at the threshold",
  "s0038_1_2_slow_fwd_902_1743": "NSC0474 = GCT0229 (reported by Giorgi and Cerati, no designation): 0.8 px, same speed, direction and brightness",
  "s0038_1_2_fast_fwd_1194_1848": "comet C/2017 F2 (NEAR), about 2 mag brighter than its catalog value",
- "s0038_1_2_fast_fwd_480_437": "unexplained, z below 8"
+ "s0038_1_2_fast_fwd_480_437": "unexplained, z below 8",
+ "s0032_1_2_fast_fwd_815_1533": "clean, r about 19.9 au; matches a z 6.8 peak in S5 1-2 in place and motion: results/followup/s32_1_2_815_1533.md",
+ "s0032_1_2_fast_fwd_730_124": "two bins with S/N over 10 at BTJD 2181 carry it, probably a crossing asteroid; streaks in parts 5 and 6",
+ "s0032_1_2_slow_fwd_365_1019": "slow edge of the range, shape 0.75; not followed",
+ "s0032_1_2_slow_fwd_1312_783": "residue, asteroid Seppina (V 13.6) crosses",
+ "s0032_1_2_slow_fwd_893_19": "slow edge of the range, near the CCD edge; at the threshold",
+ "s0032_1_2_slow_fwd_1389_1790": "at the threshold, shape 0.67",
+ "s0032_1_2_fast_fwd_1237_771": "at the threshold; one of six peaks with nearly the same direction and speed: probably a common disturbance",
+ "s0032_1_2_fast_fwd_712_1198": "one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied",
+ "s0032_1_2_fast_fwd_782_1180": "one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied",
+ "s0032_1_2_fast_fwd_1210_1070": "one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied",
+ "s0032_1_2_fast_fwd_1181_1078": "one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied",
+ "s0032_1_2_fast_fwd_1165_1081": "one of six peaks with nearly the same direction and speed (14 to 17 px/day toward 245 to 252 deg): probably a common disturbance, not studied"
 }
