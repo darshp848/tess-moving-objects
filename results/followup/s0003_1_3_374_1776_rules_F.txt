@@ -1,0 +1,84 @@
+2026-12-24 12:39:36 UTC. RULES F-1 for the ground follow-up of the linked candidate S3 1-3 slow (373.7, 1776.3) + S30 1-3 (48.2, 1740.5).
+Session F subagent, branch fable-followup. Written before I opened any pixel at a predicted place of this object.
+
+WHAT I KNEW WHEN WRITING THIS
+ - Worker C's files on survey-c up to commit 4dfbc89 (12:20 UTC): both TESS tracks, and C's DECam results:
+   19 Oct 2018 z (S/N 8.0, z 21.83, image 0.26 mag shallower than C's rule asked), 30 Nov 2018 r and g (S/N 27.8 and 19.5, r 22.09, g 22.69;
+   C's control: 15 and 10 of 50 shifted places also hold a passing source), 18 Sep 2017 r (S/N 25.6, r 21.73; FAILED C's rule item c
+   because of a cosmic ray 1.4 arcsec away in one other-night image; C keeps it as a trial position only).
+ - C's rule 5 (14 Sep and 30 Oct 2017) had no published result at that time. C may look at those images in parallel. I have not seen a result.
+ - Pixels I have opened so far: only the control object 2016 SE56 in c4d_181129_043507 (8 deg away), to build the code.
+ - Lists read (no pixels): Legacy Surveys viewer exposure lists (DR10 and DR11 layers) every 2 days along the path, 2012 to 2024;
+   ZTF list from IRSA and CADC CAOM list were still running.
+
+ORBITS (own code results/followup/code_F_s3/orbF.py: n-body with Sun and four giant planets, DE440s, TESS's own position from JPL Horizons,
+ topocentric for ground images, light time). It reproduces C's numbers.
+ Fit A0 = both TESS tracks + 19 Oct 2018 z + 30 Nov 2018 r, g: chi2 2.31 for 14 numbers; a 39.13 +- 0.50, e 0.299 +- 0.022, i 15.635, r 30.92 au.
+ Fit A  = A0 + trial position of 18 Sep 2017 r:               chi2 3.34 for 16 numbers; a 39.270 +- 0.078, e 0.3053 +- 0.0027, i 15.6342, r 30.929 au.
+ Ground positions in the fits (C's, 0.15 arcsec each): 58410.18479 25.215138 -6.550192 | 58452.16795 24.264752 -6.738673 | 58452.16932 24.264724 -6.738670 |
+ 58014.36641 23.835792 -7.187553.
+
+A. DECam SINGLE EXPOSURES (Legacy Surveys viewer, CCD image and mask; code dF.py)
+ The viewer lists only these exposures on the path (DR10 and DR11, 3378 list queries, none unanswered). Nothing after 2018 is listed.
+ Predicted places, topocentric, mid-exposure (image, band, MJD mid, RA, Dec, covariance E,N in arcsec^2 [EE EN NN]):
+  Fit A:
+   c4d_151227_023318 z 57383.10502 17.912213 -9.349430 [37.704 13.507 5.003]   (sd 6.1 x 2.2)
+   c4d_170914_090248 i 58010.37747 23.916305 -7.139945 [0.023 0.000 0.023]
+   c4d_171030_045329 i 58056.20433 22.835878 -7.595707 [0.199 0.074 0.049]
+   c4d_171030_045528 z 58056.20571 22.835844 -7.595716 [0.199 0.074 0.049]
+   c4d_180921_083548 i 58382.35872 25.875933 -6.256512 [0.072 0.024 0.015]   (C says: at the masked chip edge)
+  Fit A0 (used only in the fallback below):
+   c4d_151227_023318 z 17.903815 -9.353334 [12305.7 4210.3 1456.7] | c4d_170914_090248 i 23.914898 -7.140870 [403.6 136.6 49.1]
+   c4d_170918_084653 r 23.834362 -7.188495 [415.0 142.9 52.0] | c4d_171030_045329 i 22.834177 -7.596719 [557.6 199.9 74.0]
+   c4d_171030_045528 z 22.834143 -7.596727 [557.6 199.9 74.0]
+ Expected brightness: r 22.1, g 22.7, z 21.8 (C's values), i 21.95 (between r and z).
+ An image COUNTS only if its 5 sigma point-source depth at the place (my measure: smoothed-map noise and the Community Pipeline zero point
+ MAGZERO) is r 22.7, g 23.3, i 22.5, z 22.4 or deeper, and at least 90% of the 95% ellipse is on good pixels.
+ PASS for a source in one exposure, all of:
+  a) S/N >= 5 in the image smoothed with the seeing (masked pixels left out; noise = robust scatter of the smoothed cutout);
+  b) inside the 95% ellipse: chi2 (2 dof) < 5.99 with the covariance above plus 0.2 arcsec per axis;
+  c) S/N < 3.5 within 0.6 arcsec of the source centre in every image of another night at that sky place (up to 10, same band first,
+     then longest exposure; at least 3 are needed);
+  d) star-like: fitted Gaussian width 0.70 to 1.40 of the median of bright sources (S/N 40 to 600) on the same chip;
+  e) no Legacy Surveys DR10 catalog source within 1.0 arcsec;
+  f) magnitude within 0.7 mag of the expected value for the band.
+ Order: Fit A, images 14 Sep 2017 i, 30 Oct 2017 i and z, 27 Dec 2015 z, 21 Sep 2018 i. No refit between them: no freedom.
+ Fallback, only if neither night of 2017 passes with Fit A although an image counts: the trial position of 18 Sep 2017 is taken as wrong,
+  and all 2017 images (also 18 Sep r) are tested with Fit A0. That is a second trial with large regions and is reported as such.
+ Also run, NOT blind and not counted as a test: my code on the four exposures already in the fit, to get my own positions and magnitudes.
+ Control 1: the same test at 50 shifted places in the same cutout; the number of places with a passing source is given for each image.
+ Control 2: known object (883538) 2016 SE56 (JPL V 22.1 to 22.2, r about 31 au, 8 deg away, same survey) at its JPL Horizons place (site W84)
+  in DES exposures of the same bands (r, i, z, at least one each), run with the same function and a covariance [25 0 4] arcsec^2.
+  It must pass a) to e) in images that count. If it does not, a miss of the target in that band counts for nothing.
+  First run (code building, before this file): c4d_181129_043507 r: found, S/N 34.8, r 21.86, 0.04 and -0.10 arcsec from JPL, others at most 1.3; 0/50.
+
+B. ZTF DIFFERENCE IMAGES (IRSA scimrefdiffimg, list from IRSA itself; matched filter with the image PSF, as tools/b/ztf_stack.load)
+ Images: all listed g, r, i with maglimit >= 20.0 and infobits < 33554432; dropped if the cutout is mostly blank or its noise scale is outside
+ 0.6 to 1.6; pixels above 8 sigma are cut; no image may carry more than 5% of the weight (15% if fewer than 30 images). g and i are scaled to r
+ with g-r 0.5 and r-i 0.2. Split fixed now: FIRST PART = images before MJD 59400 (seasons 2018-19, 2019-20, 2020-21),
+ SECOND PART = images from MJD 59400 on (2021-22 and later).
+ Orbit family: the best DECam orbit at that time (Fit A, or Fit A plus every DECam position that passed section A; written here with a time
+ before the ZTF pixels are stacked) moved along the longest axis of its covariance, -3 to +3 sigma, in steps that move the place by at most
+ 1 arcsec in any image. For each family member the summed S/N is the highest value over rigid offsets within 1.5 arcsec (0.5 arcsec grid).
+  B1: FIRST PART. Statistic = highest S/N of the family. Control: the same family at 200 places shifted rigidly by 8 to 40 arcsec.
+      Pass: S/N >= 5 and p < 0.01.
+  B2 (DECIDING TEST): the family member that is best in the FIRST PART, with its error from the S/N surface (drop of S/N^2 by 1 = 1 sigma),
+      predicts the SECOND PART. Statistic = highest S/N over that member -2.5 to +2.5 sigma and offsets within 1.5 arcsec, in images that were
+      not used to choose it. Control: the same at 200 shifted places. Pass: S/N >= 5 and p < 0.01.
+  If B1 fails, B2 is still run with the DECam family alone (-3 to +3 sigma) and reported; it then counts as one test, not two.
+ Control 3: 2016 SE56 at its JPL Horizons places (site I41) with the same code, fixed orbit, offsets within 1.5 arcsec, 200 shifted places,
+  same split in time. It must give S/N >= 5 and p < 0.01 in a part, or a miss of the target in that part counts for nothing.
+ Control 4: sources of r 22.1 added to the target's own matched-filter maps along the family orbit at 25 shifted places: share recovered at
+  S/N >= 5 and p < 0.01 is given.
+
+C. OTHER ARCHIVES: CADC CAOM (CFHT, Subaru, Gemini, Pan-STARRS and others) is listed along the path. Any image found there gets its own dated
+ rule in this file before its pixels are opened. NOIRLab astroarchive.noirlab.edu is blocked by the network settings (connection reset): not used.
+
+VERDICT WORDS
+ "confirmed from the ground": at least two nights in two different seasons, outside the images used in the fit, pass section A; or one such
+   night passes and B2 passes; or B1 and B2 both pass. And no image that counts shows an empty place on good pixels.
+ "dropped": an image that counts (control 2 passed in that band) shows nothing at the Fit A place and nothing passes in the fallback,
+   and B1 and B2 fail while controls 3 and 4 show the stack was deep enough.
+ "linked candidate" (not confirmed): anything in between, with the reason.
+ "already known (by whom)": if a catalog object fits the orbit and the places.
+Any change of these rules is a new dated entry below that says why.
