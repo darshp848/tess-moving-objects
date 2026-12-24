@@ -1,0 +1,389 @@
+[
+{
+"object": "a14",
+"night": "2020-01-18",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2020-01-18",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2020-09-16",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.8,
+"date_obs": "2020-09-16",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2020-10-05",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.7,
+"date_obs": "2020-10-05",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2020-10-19",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.5,
+"date_obs": "2020-10-19",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2020-11-21",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 16.2,
+"date_obs": "2020-11-21",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2021-01-14",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.7,
+"date_obs": "2021-01-14",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2021-03-04",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2021-03-04",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2021-11-03",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.0,
+"date_obs": "2021-11-03",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2021-11-13",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.5,
+"date_obs": "2021-11-13",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2022-01-11",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2022-01-11",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2022-02-20",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.6,
+"date_obs": "2022-02-20",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2022-03-25",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.7,
+"date_obs": "2022-03-25",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2022-04-08",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.5,
+"date_obs": "2022-04-08",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2022-04-21",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 16.2,
+"date_obs": "2022-04-21",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2022-06-04",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.2,
+"date_obs": "2022-06-04",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2022-11-25",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.9,
+"date_obs": "2022-11-25",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2023-02-01",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.7,
+"date_obs": "2023-02-01",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2023-02-10",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.8,
+"date_obs": "2023-02-10",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2023-04-10",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.4,
+"date_obs": "2023-04-10",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2023-04-24",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.9,
+"date_obs": "2023-04-24",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2023-11-02",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.6,
+"date_obs": "2023-11-02",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2023-12-18",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 16.5,
+"date_obs": "2023-12-18",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2024-02-17",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.4,
+"date_obs": "2024-02-17",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2024-03-11",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.6,
+"date_obs": "2024-03-11",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2024-04-15",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.0,
+"date_obs": "2024-04-15",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2024-04-26",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 16.0,
+"date_obs": "2024-04-26",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2024-11-12",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.9,
+"date_obs": "2024-11-12",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2024-12-10",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.8,
+"date_obs": "2024-12-10",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-01-21",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.8,
+"date_obs": "2025-01-21",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-02-25",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.9,
+"date_obs": "2025-02-25",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-03-20",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.7,
+"date_obs": "2025-03-20",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-04-18",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2025-04-18",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-05-01",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.8,
+"date_obs": "2025-05-01",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-05-10",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 15.6,
+"date_obs": "2025-05-10",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-11-04",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2025-11-04",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2025-12-17",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.8,
+"date_obs": "2025-12-17",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2026-01-21",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 4.4,
+"date_obs": "2026-01-21",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2026-01-30",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2026-01-30",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2026-02-15",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.0,
+"date_obs": "2026-02-15",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2026-02-25",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 11.9,
+"date_obs": "2026-02-25",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2026-03-18",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 6.0,
+"date_obs": "2026-03-18",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2026-04-17",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 16.5,
+"date_obs": "2026-04-17",
+"date_agrees": true
+},
+{
+"object": "a14",
+"night": "2026-05-10",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 15.9,
+"date_obs": "2026-05-10",
+"date_agrees": true
+}
+]
