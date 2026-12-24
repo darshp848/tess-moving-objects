@@ -1,5 +1,5 @@
 ## FINDINGS: lines on `main` that can be changed
-Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` already holds this session's results for A1, A2 and A3, and nothing in these three lines is wrong as far as this session can tell. Two additions are possible:
+Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` already holds this session's results for A1, A2 and A3, and nothing in these three lines is wrong as far as this session can tell. These additions are possible:
 - **FINDINGS, A3, "agrees with Pan-STARRS sums".** Can add: "13 Pan-STARRS nights not used in the orbit add up to S/N 12.1 where 11.1 is expected; an orbit without any ZTF data is the same".
 - **FINDINGS, A2, "23.5 au".** That is its distance in 2019; it is 26.2 au now.
 - **FINDINGS, A2 and A3, the note that the second check is not in the repository.** It is there now: `results/archive/check_css/CHECK.md`. On fewer nights it gets S/N 19.9 for A2 (19 nights) and 13.5 for A3 (11 nights). Both hold. It does not accept every single night: A2 on 2020-11-11 and A3 on 2024-11-12 miss its own brightness rule. (Point C10 on branch `checks` says the same.)

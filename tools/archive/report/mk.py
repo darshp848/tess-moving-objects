@@ -122,7 +122,7 @@ Lists cover 2000 to 2026 along each orbit unless a line says otherwise. "Shallow
 - The first run of the star match failed for eight Las Cumbres frames (see above).
 
 ## The positions
-RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 sigma. "Holds": passes in every check of this session. "Threshold": passes the rule, but another measurement puts it just below, or it passes a cut narrowly. "Weak": one-night ZTF stack, chosen as the best of many nights. "One code": measured only with this session's program. "Holds (changed rule)": S/N 5 or more in two codes, but it passes only with the change of the rule made after its first reading.
+RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 sigma. "Holds": passes in every check of this session. "Holds, brightness off": S/N 5 or more in two codes, but the second code finds it 2.3 to 2.7 sigma brighter or fainter than expected, outside its own limit. "Threshold": passes the rule, but another measurement puts it just below, or it passes a cut narrowly. "Weak": one-night ZTF stack, chosen as the best of many nights. "One code": measured only with this session's program. "Holds (changed rule)": S/N 5 or more in two codes, but it passes only with the change of the rule made after its first reading.
 
 {T}'''
 open('/home/user/tess-moving-objects/ARCHIVE-HUNT.md','w').write(s)

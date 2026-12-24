@@ -1,6 +1,6 @@
 # Archive hunt: nights that show each object alone
 
-Session A, branch `archive-hunt`, 24 December 2026, written 19:09 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
+Session A, branch `archive-hunt`, 24 December 2026, written 19:10 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
 In `FINDINGS.md` on `main` these are A2 (S17 object), A3 (peak 4) and A1 (peak 3).
 All measurements and checks here were made by AI agents. No astronomer has reviewed them.
 
@@ -144,7 +144,7 @@ Not part of this session's task. Time was left, and the advice of 17:55 UTC on `
 - Not tried: A8 (TESS and ZTF disagree by 11"), A9 and A16 (places not known well enough for a sum without a search), A26 (too far south).
 
 ## FINDINGS: lines on `main` that can be changed
-Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` already holds this session's results for A1, A2 and A3, and nothing in these three lines is wrong as far as this session can tell. Two additions are possible:
+Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` already holds this session's results for A1, A2 and A3, and nothing in these three lines is wrong as far as this session can tell. These additions are possible:
 - **FINDINGS, A3, "agrees with Pan-STARRS sums".** Can add: "13 Pan-STARRS nights not used in the orbit add up to S/N 12.1 where 11.1 is expected; an orbit without any ZTF data is the same".
 - **FINDINGS, A2, "23.5 au".** That is its distance in 2019; it is 26.2 au now.
 - **FINDINGS, A2 and A3, the note that the second check is not in the repository.** It is there now: `results/archive/check_css/CHECK.md`. On fewer nights it gets S/N 19.9 for A2 (19 nights) and 13.5 for A3 (11 nights). Both hold. It does not accept every single night: A2 on 2020-11-11 and A3 on 2024-11-12 miss its own brightness rule. (Point C10 on branch `checks` says the same.)
@@ -172,13 +172,13 @@ Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` a
 - SkyBoT sometimes answers "nothing" or names a wrong object. One such answer put 2022 UD86 130" from the S17 object on 2018-10-13; JPL has it 60 deg away. All nights were asked again with a circle wide enough to always hold known asteroids.
 - One entry in `RULES.txt` about the CFHT images had a wrong time. It is corrected there.
 - The first run of the star match failed for eight Las Cumbres frames (see above).
-
 - The first count of shifted sets dropped every shifted place that had no value on one single night, so it rested on 281 to 695 places instead of 1000. Counted again, the three objects still have none as high.
 - The date fix for Mt Lemmon images skipped the 1.0 m telescope beside the main one. Two nights of A11 were first read one day off; the header clock showed it.
+- Three Mt Lemmon nights were graded "holds" although the second code finds their brightness off (S17 object 2020-11-11, peak 4 2024-11-12, peak 3 2020-04-19). They have had their own grade since 19:10 UTC.
 - The A11 places of 2023 to 2026 would have been 1" to 3" off with the first orbit. The growing offset in the nights already read showed it, and the later places were made again before those nights were read.
 
 ## The positions
-RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 sigma. "Holds": passes in every check of this session. "Threshold": passes the rule, but another measurement puts it just below, or it passes a cut narrowly. "Weak": one-night ZTF stack, chosen as the best of many nights. "One code": measured only with this session's program. "Holds (changed rule)": S/N 5 or more in two codes, but it passes only with the change of the rule made after its first reading.
+RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 sigma. "Holds": passes in every check of this session. "Holds, brightness off": S/N 5 or more in two codes, but the second code finds it 2.3 to 2.7 sigma brighter or fainter than expected, outside its own limit. "Threshold": passes the rule, but another measurement puts it just below, or it passes a cut narrowly. "Weak": one-night ZTF stack, chosen as the best of many nights. "One code": measured only with this session's program. "Holds (changed rule)": S/N 5 or more in two codes, but it passes only with the change of the rule made after its first reading.
 
 ### S17 object
 
@@ -210,7 +210,7 @@ RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 si
 | 2019-10-03 07:27:31.1 | I41 | ZTF r, 4 images | 12.630890 | +21.826860 | 0.23, 0.24 | 5.7 | weak |
 | 2019-10-04 08:31:19.4 | I41 | ZTF gr, 6 images | 12.596677 | +21.808247 | 0.30, 0.30 | 5.3 | weak |
 | 2020-10-23 05:32:58.4 | G96 | Mt Lemmon no filter, 4 images | 15.721155 | +20.593286 | 0.26, 0.26 | 6.9 | holds |
-| 2020-11-11 04:48:59.4 | G96 | Mt Lemmon no filter, 4 images | 15.174318 | +20.192908 | 0.30, 0.30 | 5.3 | holds |
+| 2020-11-11 04:48:59.4 | G96 | Mt Lemmon no filter, 4 images | 15.174318 | +20.192908 | 0.30, 0.30 | 5.3 | holds, brightness off |
 | 2021-09-16 08:29:31.2 | G96 | Mt Lemmon no filter, 4 images | 20.480756 | +20.322883 | 0.37, 0.37 | 5.3 | holds |
 | 2022-01-06 02:27:16.4 | G96 | Mt Lemmon no filter, 4 images | 18.116712 | +18.399254 | 0.30, 0.30 | 5.6 | one code |
 | 2023-09-16 08:08:36.9 | G96 | Mt Lemmon no filter, 4 images | 27.222624 | +18.422281 | 0.28, 0.28 | 6.3 | one code |
@@ -231,7 +231,7 @@ RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 si
 | 2022-11-23 08:18:32.6 | I41 | ZTF gr, 5 images | 84.304506 | +39.683035 | 0.31, 0.31 | 5.2 | weak |
 | 2023-09-22 11:29:25.3 | G96 | Mt Lemmon no filter, 4 images | 87.501679 | +39.210137 | 0.37, 0.37 | 5.2 | threshold |
 | 2024-10-25 08:52:00.3 | G96 | Mt Lemmon no filter, 4 images | 89.700412 | +39.242831 | 0.30, 0.30 | 5.4 | holds |
-| 2024-11-12 07:59:52.9 | G96 | Mt Lemmon no filter, 4 images | 89.369685 | +39.335350 | 0.35, 0.35 | 5.3 | holds |
+| 2024-11-12 07:59:52.9 | G96 | Mt Lemmon no filter, 4 images | 89.369685 | +39.335350 | 0.35, 0.35 | 5.3 | holds, brightness off |
 
 ### peak 3
 
@@ -244,7 +244,7 @@ RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 si
 | 2012-04-01 11:44:59 | F51 | Pan-STARRS  | 187.540964 | +27.311611 | 0.05, 0.06 | 9.7 | holds |
 | 2014-05-05 06:38:53 | F51 | Pan-STARRS  | 189.662954 | +26.469901 | 0.08, 0.07 | 8.1 | holds |
 | 2020-01-04 12:47:28.8 | G96 | Mt Lemmon no filter, 4 images | 199.326312 | +22.187955 | 0.32, 0.32 | 5.7 | one code |
-| 2020-04-19 06:43:45.5 | G96 | Mt Lemmon no filter, 4 images | 198.150285 | +23.304582 | 0.27, 0.27 | 7.6 | holds |
+| 2020-04-19 06:43:45.5 | G96 | Mt Lemmon no filter, 4 images | 198.150285 | +23.304582 | 0.27, 0.27 | 7.6 | holds, brightness off |
 | 2020-05-18 06:42:06.5 | G96 | Mt Lemmon no filter, 4 images | 197.631520 | +23.324252 | 0.26, 0.26 | 7.0 | holds |
 | 2020-06-13 05:58:28.3 | G96 | Mt Lemmon no filter, 4 images | 197.343205 | +23.172857 | 0.30, 0.30 | 5.7 | one code |
 | 2020-12-23 13:09:33.7 | G96 | Mt Lemmon no filter, 4 images | 200.541299 | +21.516575 | 0.36, 0.36 | 5.1 | one code |
