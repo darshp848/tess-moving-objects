@@ -1,0 +1,18 @@
+integrating 1507904 orbits to sectors 53-65
+  431667/1507904 orbits, 30 s
+  1186355/1507904 orbits, 60 s
+  integration took 76 s
+  21854 coarse, 5427 near the chip, 35 go to Horizons, 103 s
+  Horizons done, 116 s
+  own orbit minus JPL, px: median 0.006, 90% 86.347, over 1 px: [('2004 UE10', 2.7), ('2003 UF292', 112.4), ('2004 VW75', 629.6), ('2015 AB309', 1.9), ('2015 HF384', 47.3), ('2019 QO113', 514.4), ('2019 RY78', 157.3), ('2024 XC48', 1.4), ('2026 AE28', 30.6)]
+  3907 objects, 1.31 MB, 117 s: /home/user/tess-moving-objects/known/s0059_c1_ccd4.json
+7s search slow tiles 4/8 top {1: 6.1, -1: 5.5}
+11s search slow tiles 8/8 top {1: 7.4, -1: 8.6}
+s0059_1_4_r1536 real 203 s {'6.0': {'fwd': {'6.5': 2, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 2, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 0, '7.5': 0, '8': 0}}}
+  BOX A3 {'6.0': [{'x': 1203.09, 'y': 1565.18, 'vx': -4.17, 'vy': 0.01, 'delta': 48.92, 'z': 6.22, 'z0': 6.22, 'good': True, 'known': []}], '5.0': [{'x': 1203.09, 'y': 1565.18, 'vx': -4.17, 'vy': 0.01, 'delta': 48.92, 'z': 6.22, 'z0': 6.22, 'good': True, 'known': []}]}
+  PLACE {'dir': 'place', 'who': 'A3', 'x': 1203.4, 'y': 1565.2, 'base': 7.48, 'fixed': 8.82, 'raw_base': 6.21, 'raw_fixed': 8.09, 'unit_base': 0.853, 'unit_fixed': 0.921, 'best_control_fixed': 3.61}
+  rescored 4 tracks 49 s
+4s search slow_p tiles 4/8 top {1: 15.5}
+6s search slow_p tiles 8/8 top {1: 13.3}
+  PLANTS {'who': 'A3', 'V': 21.25, 'n': 63, 'found_6.5_floor6': 59, 'found_7.5_floor6': 59, 'found_6.5_floor5': 59, 'found_7.5_floor5': 59, 'z_quartiles': [10.8, 11.9, 12.9]}
+FINISHED s0059_1_4_r1536 341 s 17:37:25

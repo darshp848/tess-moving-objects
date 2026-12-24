@@ -99,11 +99,11 @@ def main(n):
         from refloor import fixed
         a = time.time(); L5 = res['lists']['5.0']['peaks']; X = []; lab = []
         for s, nm in ((1, 'fwd'), (-1, 'rev')):
-            for h in sorted([h for h in L5[nm] if h['good']], key=lambda h: -h['z'])[:50]: X.append(s * F.tile_of(h).path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]); lab.append(dict(dir=nm, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), z0loc=round(h.get('z0loc', h['z']), 2), known=[q['name'] for q in h.get('known', [])]))
+            for h in sorted([h for h in L5[nm] if h['good']], key=lambda h: -h['z'])[:20]: X.append(s * F.tile_of(h).path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]); lab.append(dict(dir=nm, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), z0loc=round(h.get('z0loc', h['z']), 2), known=[q['name'] for q in h.get('known', [])]))
         for b in j['boxes']:
             if b['source'] == 'ground orbit': X.append(orbit_path(F, b['who'])); lab.append(dict(dir='place', who=b['who'], x=b['x'][0], y=b['y'][0]))
         if X:
-            k = [i for i, q in enumerate(lab) if q['dir'] == 'place']; m_ = [i for i in range(len(lab)) if i not in k]; res['rescored'] = [dict(lab[i], **(o or {})) for I_, nc in ((k, 300), (m_, 40)) if I_ for i, o in zip(I_, fixed.rescore(d, F, np.array([X[i] for i in I_]), nctl=nc))]
+            k = [i for i, q in enumerate(lab) if q['dir'] == 'place']; m_ = [i for i in range(len(lab)) if i not in k]; res['rescored'] = [dict(lab[i], **(o or {})) for I_, nc in ((k, 300), (m_, 24)) if I_ for i, o in zip(I_, fixed.rescore(d, F, np.array([X[i] for i in I_]), nctl=nc))]
         if X: [print('  PLACE', q, flush=True) for q in res['rescored'] if q['dir'] == 'place']; print('  rescored', len(X), 'tracks', round(time.time() - a), 's', flush=True)
         json.dump(res, open(f, 'w'), default=float)
     except Exception as e: import traceback; traceback.print_exc(); print('  rescore failed', repr(e), flush=True)
