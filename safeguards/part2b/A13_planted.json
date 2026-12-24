@@ -1,0 +1,577 @@
+{
+ "object": "A13",
+ "made": "2026-12-24 18:38 UTC",
+ "what": "sources put into the raw difference images with their own PSF; same set, same removal",
+ "tests": [
+  {
+   "window": "3a",
+   "kind": "a",
+   "place_arcsec_E_N": [
+    11.9,
+    -51.8
+   ],
+   "r_mag": 22.42,
+   "night": "all",
+   "sn": 9.71,
+   "lowest_F": 8.36,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 8.36,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.1948
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3a",
+   "kind": "a",
+   "place_arcsec_E_N": [
+    1.7,
+    44.0
+   ],
+   "r_mag": 22.42,
+   "night": "all",
+   "sn": 7.51,
+   "lowest_F": 6.88,
+   "lowest_F_night": "2019-09-30",
+   "lowest_R": 6.88,
+   "most_signal": {
+    "night": "2019-09-30",
+    "signal_share": 0.109
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3a",
+   "kind": "a",
+   "place_arcsec_E_N": [
+    -44.3,
+    45.1
+   ],
+   "r_mag": 22.42,
+   "night": "all",
+   "sn": 8.6,
+   "lowest_F": 7.66,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 7.66,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.172
+   },
+   "verdict": "Weak"
+  },
+  {
+   "window": "3a",
+   "kind": "a, cubic interpolation of the PSF",
+   "place_arcsec_E_N": [
+    11.9,
+    -51.8
+   ],
+   "r_mag": 22.42,
+   "night": "all",
+   "sn": 10.36,
+   "lowest_F": 8.96,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 8.96,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.1906
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3a",
+   "kind": "a, cubic interpolation of the PSF",
+   "place_arcsec_E_N": [
+    1.7,
+    44.0
+   ],
+   "r_mag": 22.42,
+   "night": "all",
+   "sn": 8.08,
+   "lowest_F": 7.43,
+   "lowest_F_night": "2019-09-30",
+   "lowest_R": 7.43,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.1088
+   },
+   "verdict": "Weak"
+  },
+  {
+   "window": "3a",
+   "kind": "a, cubic interpolation of the PSF",
+   "place_arcsec_E_N": [
+    -44.3,
+    45.1
+   ],
+   "r_mag": 22.42,
+   "night": "all",
+   "sn": 9.11,
+   "lowest_F": 8.13,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 8.13,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.1703
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3a",
+   "kind": "b",
+   "place_arcsec_E_N": [
+    11.9,
+    -51.8
+   ],
+   "r_mag": 20.38,
+   "night": "2020-02-24",
+   "sn": 2.68,
+   "lowest_F": 2.12,
+   "lowest_F_night": "2019-10-03",
+   "lowest_R": 2.28,
+   "most_signal": {
+    "night": "2019-10-03",
+    "signal_share": 0.2383
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3a",
+   "kind": "b",
+   "place_arcsec_E_N": [
+    1.7,
+    44.0
+   ],
+   "r_mag": 20.38,
+   "night": "2020-02-24",
+   "sn": 1.74,
+   "lowest_F": 0.74,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 1.09,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.5818
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3a",
+   "kind": "b",
+   "place_arcsec_E_N": [
+    -44.3,
+    45.1
+   ],
+   "r_mag": 20.38,
+   "night": "2020-02-24",
+   "sn": 2.89,
+   "lowest_F": 2.04,
+   "lowest_F_night": "2019-10-03",
+   "lowest_R": 2.22,
+   "most_signal": {
+    "night": "2019-10-03",
+    "signal_share": 0.3231
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3a",
+   "kind": "b without the single-image limit",
+   "place_arcsec_E_N": [
+    11.9,
+    -51.8
+   ],
+   "r_mag": 20.38,
+   "night": "2020-02-24",
+   "sn": 8.07,
+   "lowest_F": 2.48,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 2.58,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.7075
+   },
+   "verdict": "Weak"
+  },
+  {
+   "window": "3a",
+   "kind": "b without the single-image limit",
+   "place_arcsec_E_N": [
+    1.7,
+    44.0
+   ],
+   "r_mag": 20.38,
+   "night": "2020-02-24",
+   "sn": 6.25,
+   "lowest_F": 0.95,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 1.09,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.8568
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3a",
+   "kind": "b without the single-image limit",
+   "place_arcsec_E_N": [
+    -44.3,
+    45.1
+   ],
+   "r_mag": 20.38,
+   "night": "2020-02-24",
+   "sn": 8.0,
+   "lowest_F": 2.89,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 2.89,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.6587
+   },
+   "verdict": "Weak"
+  },
+  {
+   "window": "3a",
+   "kind": "b without the single-image limit, scaled again",
+   "place_arcsec_E_N": [
+    11.9,
+    -51.8
+   ],
+   "r_mag": 20.17,
+   "night": "2020-02-24",
+   "sn": 8.65,
+   "lowest_F": 2.48,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 2.58,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.7261
+   },
+   "verdict": "Weak"
+  },
+  {
+   "window": "3a",
+   "kind": "b without the single-image limit, scaled again",
+   "place_arcsec_E_N": [
+    1.7,
+    44.0
+   ],
+   "r_mag": 20.17,
+   "night": "2020-02-24",
+   "sn": 6.95,
+   "lowest_F": 0.95,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 1.09,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.8705
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3a",
+   "kind": "b without the single-image limit, scaled again",
+   "place_arcsec_E_N": [
+    -44.3,
+    45.1
+   ],
+   "r_mag": 20.17,
+   "night": "2020-02-24",
+   "sn": 8.58,
+   "lowest_F": 2.89,
+   "lowest_F_night": "2020-02-24",
+   "lowest_R": 2.89,
+   "most_signal": {
+    "night": "2020-02-24",
+    "signal_share": 0.6803
+   },
+   "verdict": "Weak"
+  },
+  {
+   "window": "3b",
+   "kind": "a",
+   "place_arcsec_E_N": [
+    3.0,
+    -55.3
+   ],
+   "r_mag": 22.46,
+   "night": "all",
+   "sn": 15.91,
+   "lowest_F": 15.44,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 15.44,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.0502
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3b",
+   "kind": "a",
+   "place_arcsec_E_N": [
+    30.7,
+    33.0
+   ],
+   "r_mag": 22.46,
+   "night": "all",
+   "sn": 16.77,
+   "lowest_F": 16.31,
+   "lowest_F_night": "2020-11-10",
+   "lowest_R": 16.31,
+   "most_signal": {
+    "night": "2021-02-19",
+    "signal_share": 0.0412
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3b",
+   "kind": "a",
+   "place_arcsec_E_N": [
+    48.9,
+    -51.6
+   ],
+   "r_mag": 22.46,
+   "night": "all",
+   "sn": 16.84,
+   "lowest_F": 16.24,
+   "lowest_F_night": "2020-10-21",
+   "lowest_R": 16.24,
+   "most_signal": {
+    "night": "2020-10-21",
+    "signal_share": 0.0531
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3b",
+   "kind": "a, cubic interpolation of the PSF",
+   "place_arcsec_E_N": [
+    3.0,
+    -55.3
+   ],
+   "r_mag": 22.46,
+   "night": "all",
+   "sn": 17.09,
+   "lowest_F": 16.59,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 16.59,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.0499
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3b",
+   "kind": "a, cubic interpolation of the PSF",
+   "place_arcsec_E_N": [
+    30.7,
+    33.0
+   ],
+   "r_mag": 22.46,
+   "night": "all",
+   "sn": 17.99,
+   "lowest_F": 17.53,
+   "lowest_F_night": "2020-11-10",
+   "lowest_R": 17.53,
+   "most_signal": {
+    "night": "2021-02-19",
+    "signal_share": 0.0406
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3b",
+   "kind": "a, cubic interpolation of the PSF",
+   "place_arcsec_E_N": [
+    48.9,
+    -51.6
+   ],
+   "r_mag": 22.46,
+   "night": "all",
+   "sn": 17.92,
+   "lowest_F": 17.3,
+   "lowest_F_night": "2020-10-21",
+   "lowest_R": 17.3,
+   "most_signal": {
+    "night": "2020-10-21",
+    "signal_share": 0.0521
+   },
+   "verdict": "Holds"
+  },
+  {
+   "window": "3b",
+   "kind": "b",
+   "place_arcsec_E_N": [
+    3.0,
+    -55.3
+   ],
+   "r_mag": 19.78,
+   "night": "2021-02-12",
+   "sn": 1.98,
+   "lowest_F": 1.68,
+   "lowest_F_night": "2020-10-15",
+   "lowest_R": 1.68,
+   "most_signal": {
+    "night": "2020-10-15",
+    "signal_share": 0.1628
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b",
+   "place_arcsec_E_N": [
+    30.7,
+    33.0
+   ],
+   "r_mag": 19.78,
+   "night": "2021-02-12",
+   "sn": 2.14,
+   "lowest_F": 1.44,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 1.81,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.3318
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b",
+   "place_arcsec_E_N": [
+    48.9,
+    -51.6
+   ],
+   "r_mag": 19.78,
+   "night": "2021-02-12",
+   "sn": 3.07,
+   "lowest_F": 2.44,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 2.59,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.213
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b without the single-image limit",
+   "place_arcsec_E_N": [
+    3.0,
+    -55.3
+   ],
+   "r_mag": 19.78,
+   "night": "2021-02-12",
+   "sn": 5.26,
+   "lowest_F": 0.68,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 1.8,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.8715
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b without the single-image limit",
+   "place_arcsec_E_N": [
+    30.7,
+    33.0
+   ],
+   "r_mag": 19.78,
+   "night": "2021-02-12",
+   "sn": 5.49,
+   "lowest_F": 1.83,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 1.83,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.6704
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b without the single-image limit",
+   "place_arcsec_E_N": [
+    48.9,
+    -51.6
+   ],
+   "r_mag": 19.78,
+   "night": "2021-02-12",
+   "sn": 6.61,
+   "lowest_F": 2.64,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 2.9,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.6051
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b without the single-image limit, scaled again",
+   "place_arcsec_E_N": [
+    3.0,
+    -55.3
+   ],
+   "r_mag": 19.3,
+   "night": "2021-02-12",
+   "sn": 6.66,
+   "lowest_F": 0.68,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 1.8,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.8983
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b without the single-image limit, scaled again",
+   "place_arcsec_E_N": [
+    30.7,
+    33.0
+   ],
+   "r_mag": 19.3,
+   "night": "2021-02-12",
+   "sn": 6.85,
+   "lowest_F": 1.39,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 1.83,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.7998
+   },
+   "verdict": "Below the floor"
+  },
+  {
+   "window": "3b",
+   "kind": "b without the single-image limit, scaled again",
+   "place_arcsec_E_N": [
+    48.9,
+    -51.6
+   ],
+   "r_mag": 19.3,
+   "night": "2021-02-12",
+   "sn": 8.01,
+   "lowest_F": 2.64,
+   "lowest_F_night": "2021-02-12",
+   "lowest_R": 2.9,
+   "most_signal": {
+    "night": "2021-02-12",
+    "signal_share": 0.6737
+   },
+   "verdict": "Weak"
+  }
+ ]
+}

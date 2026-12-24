@@ -1,0 +1,5131 @@
+{
+ "object": "A13",
+ "orbit_from": "identity-2 A13_frozen_all.json (ZTF windows 1, 3a, 3b and the TESS lines)",
+ "made": "2026-12-24 18:36 UTC",
+ "images_missing": 10,
+ "dropped": {
+  "1": {
+   "listed": 105,
+   "why": {
+    "mostly empty": 5,
+    "not fetched": 1
+   }
+  },
+  "3a": {
+   "listed": 87,
+   "why": {
+    "noise scale off": 5,
+    "mostly empty": 2
+   }
+  },
+  "3b": {
+   "listed": 306,
+   "why": {
+    "ValueError: image depth 23.8 not credible (bl": 2,
+    "ValueError: image depth 24.1 not credible (bl": 2,
+    "ValueError: image depth 24.2 not credible (bl": 4,
+    "ValueError: image depth 24.6 not credible (bl": 1,
+    "ValueError: image depth 24.5 not credible (bl": 3,
+    "ValueError: image depth 23.6 not credible (bl": 1,
+    "ValueError: image depth 24.3 not credible (bl": 6,
+    "mostly empty": 5,
+    "ValueError: image depth 24.4 not credible (bl": 6,
+    "ValueError: image depth 24.7 not credible (bl": 1,
+    "ValueError: image depth 23.2 not credible (bl": 1,
+    "ValueError: image depth 23.5 not credible (bl": 2,
+    "noise scale off": 8,
+    "not fetched": 9,
+    "ValueError: image depth 24.0 not credible (bl": 3,
+    "ValueError: image depth 23.7 not credible (bl": 1,
+    "ValueError: image depth 24.9 not credible (bl": 2,
+    "ValueError: image depth 23.1 not credible (bl": 3,
+    "ValueError: image depth 24.8 not credible (bl": 1
+   }
+  }
+ },
+ "windows": {
+  "1": {
+   "days": [
+    [
+     -45,
+     45
+    ]
+   ],
+   "published_sn": 12.28,
+   "published_images": 97,
+   "P_published_final_orbit_no_search": {
+    "sn": 13.31,
+    "r_mag": 22.53,
+    "images": 99,
+    "nights": 34,
+    "lowest_F": 12.28,
+    "lowest_F_night": "2019-12-29",
+    "lowest_R": null,
+    "heaviest": {
+     "night": "2020-01-05",
+     "weight_share": 0.1416
+    },
+    "most_signal": {
+     "night": "2020-01-01",
+     "signal_share": 0.1359
+    },
+    "per_night": [
+     {
+      "night": "2019-12-10",
+      "images": 1,
+      "weight_share": 0.0024,
+      "signal_share": 0.0144,
+      "sn_night_alone": 3.9,
+      "F": 13.13
+     },
+     {
+      "night": "2019-12-18",
+      "images": 1,
+      "weight_share": 0.0036,
+      "signal_share": 0.0058,
+      "sn_night_alone": 1.28,
+      "F": 13.25
+     },
+     {
+      "night": "2019-12-19",
+      "images": 4,
+      "weight_share": 0.0313,
+      "signal_share": 0.0424,
+      "sn_night_alone": 3.19,
+      "F": 12.95
+     },
+     {
+      "night": "2019-12-20",
+      "images": 9,
+      "weight_share": 0.0984,
+      "signal_share": 0.0875,
+      "sn_night_alone": 3.71,
+      "F": 12.79
+     },
+     {
+      "night": "2019-12-21",
+      "images": 4,
+      "weight_share": 0.0208,
+      "signal_share": 0.0132,
+      "sn_night_alone": 1.22,
+      "F": 13.27
+     },
+     {
+      "night": "2019-12-29",
+      "images": 8,
+      "weight_share": 0.116,
+      "signal_share": 0.1324,
+      "sn_night_alone": 5.17,
+      "F": 12.28
+     },
+     {
+      "night": "2020-01-01",
+      "images": 8,
+      "weight_share": 0.1356,
+      "signal_share": 0.1359,
+      "sn_night_alone": 4.91,
+      "F": 12.37
+     },
+     {
+      "night": "2020-01-02",
+      "images": 2,
+      "weight_share": 0.0049,
+      "signal_share": 0.01,
+      "sn_night_alone": 1.9,
+      "F": 13.21
+     },
+     {
+      "night": "2020-01-03",
+      "images": 8,
+      "weight_share": 0.0739,
+      "signal_share": 0.0886,
+      "sn_night_alone": 4.34,
+      "F": 12.6
+     },
+     {
+      "night": "2020-01-04",
+      "images": 1,
+      "weight_share": 0.0185,
+      "signal_share": 0.0074,
+      "sn_night_alone": 0.72,
+      "F": 13.33
+     },
+     {
+      "night": "2020-01-05",
+      "images": 8,
+      "weight_share": 0.1416,
+      "signal_share": 0.1085,
+      "sn_night_alone": 3.84,
+      "F": 12.8
+     },
+     {
+      "night": "2020-01-06",
+      "images": 1,
+      "weight_share": 0.0016,
+      "signal_share": -0.0015,
+      "sn_night_alone": -0.51,
+      "F": 13.34
+     },
+     {
+      "night": "2020-01-13",
+      "images": 1,
+      "weight_share": 0.0013,
+      "signal_share": 0.0039,
+      "sn_night_alone": 1.43,
+      "F": 13.26
+     },
+     {
+      "night": "2020-01-14",
+      "images": 2,
+      "weight_share": 0.0114,
+      "signal_share": 0.0076,
+      "sn_night_alone": 0.95,
+      "F": 13.28
+     },
+     {
+      "night": "2020-01-16",
+      "images": 1,
+      "weight_share": 0.0199,
+      "signal_share": 0.0062,
+      "sn_night_alone": 0.58,
+      "F": 13.36
+     },
+     {
+      "night": "2020-01-19",
+      "images": 1,
+      "weight_share": 0.0136,
+      "signal_share": 0.0227,
+      "sn_night_alone": 2.59,
+      "F": 13.09
+     },
+     {
+      "night": "2020-01-23",
+      "images": 1,
+      "weight_share": 0.0099,
+      "signal_share": 0.0074,
+      "sn_night_alone": 0.99,
+      "F": 13.27
+     },
+     {
+      "night": "2020-01-25",
+      "images": 1,
+      "weight_share": 0.0143,
+      "signal_share": 0.0209,
+      "sn_night_alone": 2.33,
+      "F": 13.12
+     },
+     {
+      "night": "2020-01-26",
+      "images": 1,
+      "weight_share": 0.0061,
+      "signal_share": 0.0002,
+      "sn_night_alone": 0.03,
+      "F": 13.35
+     },
+     {
+      "night": "2020-01-27",
+      "images": 1,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 13.31
+     },
+     {
+      "night": "2020-01-28",
+      "images": 2,
+      "weight_share": 0.017,
+      "signal_share": 0.008,
+      "sn_night_alone": 0.82,
+      "F": 13.31
+     },
+     {
+      "night": "2020-01-29",
+      "images": 2,
+      "weight_share": 0.0034,
+      "signal_share": -0.0007,
+      "sn_night_alone": -0.15,
+      "F": 13.34
+     },
+     {
+      "night": "2020-01-30",
+      "images": 3,
+      "weight_share": 0.0089,
+      "signal_share": 0.022,
+      "sn_night_alone": 3.12,
+      "F": 13.07
+     },
+     {
+      "night": "2020-01-31",
+      "images": 5,
+      "weight_share": 0.0091,
+      "signal_share": 0.0166,
+      "sn_night_alone": 2.31,
+      "F": 13.15
+     },
+     {
+      "night": "2020-02-02",
+      "images": 2,
+      "weight_share": 0.0056,
+      "signal_share": 0.0115,
+      "sn_night_alone": 2.04,
+      "F": 13.19
+     },
+     {
+      "night": "2020-02-12",
+      "images": 2,
+      "weight_share": 0.0149,
+      "signal_share": 0.0206,
+      "sn_night_alone": 2.25,
+      "F": 13.13
+     },
+     {
+      "night": "2020-02-13",
+      "images": 2,
+      "weight_share": 0.0152,
+      "signal_share": 0.0181,
+      "sn_night_alone": 1.95,
+      "F": 13.17
+     },
+     {
+      "night": "2020-02-14",
+      "images": 2,
+      "weight_share": 0.0297,
+      "signal_share": 0.0053,
+      "sn_night_alone": 0.41,
+      "F": 13.44
+     },
+     {
+      "night": "2020-02-15",
+      "images": 3,
+      "weight_share": 0.0442,
+      "signal_share": 0.0409,
+      "sn_night_alone": 2.59,
+      "F": 13.05
+     },
+     {
+      "night": "2020-02-16",
+      "images": 3,
+      "weight_share": 0.0311,
+      "signal_share": 0.0215,
+      "sn_night_alone": 1.62,
+      "F": 13.23
+     },
+     {
+      "night": "2020-02-17",
+      "images": 1,
+      "weight_share": 0.0097,
+      "signal_share": 0.0163,
+      "sn_night_alone": 2.2,
+      "F": 13.15
+     },
+     {
+      "night": "2020-02-19",
+      "images": 4,
+      "weight_share": 0.0543,
+      "signal_share": 0.0774,
+      "sn_night_alone": 4.42,
+      "F": 12.62
+     },
+     {
+      "night": "2020-02-20",
+      "images": 2,
+      "weight_share": 0.0265,
+      "signal_share": 0.0298,
+      "sn_night_alone": 2.43,
+      "F": 13.09
+     },
+     {
+      "night": "2020-02-21",
+      "images": 2,
+      "weight_share": 0.0054,
+      "signal_share": -0.0007,
+      "sn_night_alone": -0.12,
+      "F": 13.35
+     }
+    ]
+   },
+   "P2_orbit_with_single_image_nights_no_search": {
+    "sn": 12.83,
+    "r_mag": 22.57,
+    "images": 99,
+    "nights": 34,
+    "lowest_F": 11.82,
+    "lowest_F_night": "2019-12-29",
+    "lowest_R": null,
+    "heaviest": {
+     "night": "2020-01-05",
+     "weight_share": 0.1415
+    },
+    "most_signal": {
+     "night": "2020-01-01",
+     "signal_share": 0.1353
+    },
+    "per_night": [
+     {
+      "night": "2019-12-10",
+      "images": 1,
+      "weight_share": 0.0024,
+      "signal_share": 0.0146,
+      "sn_night_alone": 3.79,
+      "F": 12.66
+     },
+     {
+      "night": "2019-12-18",
+      "images": 1,
+      "weight_share": 0.0036,
+      "signal_share": 0.0056,
+      "sn_night_alone": 1.2,
+      "F": 12.78
+     },
+     {
+      "night": "2019-12-19",
+      "images": 4,
+      "weight_share": 0.0313,
+      "signal_share": 0.0412,
+      "sn_night_alone": 2.99,
+      "F": 12.5
+     },
+     {
+      "night": "2019-12-20",
+      "images": 9,
+      "weight_share": 0.0984,
+      "signal_share": 0.0852,
+      "sn_night_alone": 3.48,
+      "F": 12.36
+     },
+     {
+      "night": "2019-12-21",
+      "images": 4,
+      "weight_share": 0.0208,
+      "signal_share": 0.0141,
+      "sn_night_alone": 1.25,
+      "F": 12.78
+     },
+     {
+      "night": "2019-12-29",
+      "images": 8,
+      "weight_share": 0.1152,
+      "signal_share": 0.1335,
+      "sn_night_alone": 5.05,
+      "F": 11.82
+     },
+     {
+      "night": "2020-01-01",
+      "images": 8,
+      "weight_share": 0.1355,
+      "signal_share": 0.1353,
+      "sn_night_alone": 4.71,
+      "F": 11.93
+     },
+     {
+      "night": "2020-01-02",
+      "images": 2,
+      "weight_share": 0.0049,
+      "signal_share": 0.0101,
+      "sn_night_alone": 1.84,
+      "F": 12.73
+     },
+     {
+      "night": "2020-01-03",
+      "images": 8,
+      "weight_share": 0.0739,
+      "signal_share": 0.0901,
+      "sn_night_alone": 4.25,
+      "F": 12.13
+     },
+     {
+      "night": "2020-01-04",
+      "images": 1,
+      "weight_share": 0.0185,
+      "signal_share": 0.0089,
+      "sn_night_alone": 0.84,
+      "F": 12.84
+     },
+     {
+      "night": "2020-01-05",
+      "images": 8,
+      "weight_share": 0.1415,
+      "signal_share": 0.1058,
+      "sn_night_alone": 3.61,
+      "F": 12.38
+     },
+     {
+      "night": "2020-01-06",
+      "images": 1,
+      "weight_share": 0.0016,
+      "signal_share": -0.0017,
+      "sn_night_alone": -0.53,
+      "F": 12.86
+     },
+     {
+      "night": "2020-01-13",
+      "images": 1,
+      "weight_share": 0.0013,
+      "signal_share": 0.004,
+      "sn_night_alone": 1.43,
+      "F": 12.79
+     },
+     {
+      "night": "2020-01-14",
+      "images": 2,
+      "weight_share": 0.0114,
+      "signal_share": 0.0074,
+      "sn_night_alone": 0.89,
+      "F": 12.81
+     },
+     {
+      "night": "2020-01-16",
+      "images": 1,
+      "weight_share": 0.0198,
+      "signal_share": 0.0069,
+      "sn_night_alone": 0.63,
+      "F": 12.87
+     },
+     {
+      "night": "2020-01-19",
+      "images": 1,
+      "weight_share": 0.0136,
+      "signal_share": 0.0234,
+      "sn_night_alone": 2.57,
+      "F": 12.62
+     },
+     {
+      "night": "2020-01-23",
+      "images": 1,
+      "weight_share": 0.0097,
+      "signal_share": 0.0071,
+      "sn_night_alone": 0.93,
+      "F": 12.8
+     },
+     {
+      "night": "2020-01-25",
+      "images": 1,
+      "weight_share": 0.0143,
+      "signal_share": 0.021,
+      "sn_night_alone": 2.26,
+      "F": 12.65
+     },
+     {
+      "night": "2020-01-26",
+      "images": 1,
+      "weight_share": 0.0061,
+      "signal_share": -0.0005,
+      "sn_night_alone": -0.08,
+      "F": 12.88
+     },
+     {
+      "night": "2020-01-27",
+      "images": 1,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 12.83
+     },
+     {
+      "night": "2020-01-28",
+      "images": 2,
+      "weight_share": 0.017,
+      "signal_share": 0.0089,
+      "sn_night_alone": 0.88,
+      "F": 12.83
+     },
+     {
+      "night": "2020-01-29",
+      "images": 2,
+      "weight_share": 0.0038,
+      "signal_share": -0.0006,
+      "sn_night_alone": -0.12,
+      "F": 12.86
+     },
+     {
+      "night": "2020-01-30",
+      "images": 3,
+      "weight_share": 0.0089,
+      "signal_share": 0.0239,
+      "sn_night_alone": 3.26,
+      "F": 12.58
+     },
+     {
+      "night": "2020-01-31",
+      "images": 5,
+      "weight_share": 0.0091,
+      "signal_share": 0.0164,
+      "sn_night_alone": 2.2,
+      "F": 12.68
+     },
+     {
+      "night": "2020-02-02",
+      "images": 2,
+      "weight_share": 0.0056,
+      "signal_share": 0.0107,
+      "sn_night_alone": 1.84,
+      "F": 12.73
+     },
+     {
+      "night": "2020-02-12",
+      "images": 2,
+      "weight_share": 0.0151,
+      "signal_share": 0.0215,
+      "sn_night_alone": 2.24,
+      "F": 12.65
+     },
+     {
+      "night": "2020-02-13",
+      "images": 2,
+      "weight_share": 0.0151,
+      "signal_share": 0.019,
+      "sn_night_alone": 1.98,
+      "F": 12.68
+     },
+     {
+      "night": "2020-02-14",
+      "images": 2,
+      "weight_share": 0.0297,
+      "signal_share": 0.006,
+      "sn_night_alone": 0.45,
+      "F": 12.95
+     },
+     {
+      "night": "2020-02-15",
+      "images": 3,
+      "weight_share": 0.0442,
+      "signal_share": 0.0414,
+      "sn_night_alone": 2.53,
+      "F": 12.58
+     },
+     {
+      "night": "2020-02-16",
+      "images": 3,
+      "weight_share": 0.0311,
+      "signal_share": 0.0218,
+      "sn_night_alone": 1.59,
+      "F": 12.75
+     },
+     {
+      "night": "2020-02-17",
+      "images": 1,
+      "weight_share": 0.01,
+      "signal_share": 0.0168,
+      "sn_night_alone": 2.16,
+      "F": 12.68
+     },
+     {
+      "night": "2020-02-19",
+      "images": 4,
+      "weight_share": 0.0544,
+      "signal_share": 0.0743,
+      "sn_night_alone": 4.09,
+      "F": 12.21
+     },
+     {
+      "night": "2020-02-20",
+      "images": 2,
+      "weight_share": 0.0265,
+      "signal_share": 0.0287,
+      "sn_night_alone": 2.26,
+      "F": 12.63
+     },
+     {
+      "night": "2020-02-21",
+      "images": 2,
+      "weight_share": 0.0055,
+      "signal_share": -0.0009,
+      "sn_night_alone": -0.16,
+      "F": 12.88
+     }
+    ]
+   },
+   "P2_offset_arcsec_from_P": [
+    0.11,
+    0.11
+   ],
+   "fit_after": {
+    "sn": 13.25,
+    "elements": {
+     "a": 69.0664,
+     "e": 0.5373,
+     "i": 19.1076,
+     "q": 31.9566,
+     "node": 27.3519,
+     "peri": 139.9676,
+     "r": 37.5718
+    }
+   }
+  },
+  "3a": {
+   "days": [
+    [
+     -130,
+     -45
+    ],
+    [
+     45,
+     130
+    ]
+   ],
+   "published_sn": 10.31,
+   "published_images": 86,
+   "P_published_final_orbit_no_search": {
+    "sn": 10.35,
+    "r_mag": 22.39,
+    "images": 80,
+    "nights": 36,
+    "lowest_F": 9.41,
+    "lowest_F_night": "2020-02-24",
+    "lowest_R": null,
+    "heaviest": {
+     "night": "2020-02-24",
+     "weight_share": 0.1358
+    },
+    "most_signal": {
+     "night": "2020-02-24",
+     "signal_share": 0.1553
+    },
+    "per_night": [
+     {
+      "night": "2019-08-31",
+      "images": 2,
+      "weight_share": 0.0152,
+      "signal_share": 0.0013,
+      "sn_night_alone": 0.11,
+      "F": 10.42
+     },
+     {
+      "night": "2019-09-10",
+      "images": 2,
+      "weight_share": 0.0187,
+      "signal_share": 0.0203,
+      "sn_night_alone": 1.53,
+      "F": 10.24
+     },
+     {
+      "night": "2019-09-22",
+      "images": 4,
+      "weight_share": 0.0221,
+      "signal_share": 0.0374,
+      "sn_night_alone": 2.61,
+      "F": 10.08
+     },
+     {
+      "night": "2019-09-25",
+      "images": 2,
+      "weight_share": 0.0164,
+      "signal_share": 0.025,
+      "sn_night_alone": 2.02,
+      "F": 10.18
+     },
+     {
+      "night": "2019-09-30",
+      "images": 4,
+      "weight_share": 0.0601,
+      "signal_share": 0.0266,
+      "sn_night_alone": 1.12,
+      "F": 10.4
+     },
+     {
+      "night": "2019-10-01",
+      "images": 4,
+      "weight_share": 0.0466,
+      "signal_share": 0.0564,
+      "sn_night_alone": 2.7,
+      "F": 10.01
+     },
+     {
+      "night": "2019-10-02",
+      "images": 2,
+      "weight_share": 0.0242,
+      "signal_share": 0.0358,
+      "sn_night_alone": 2.38,
+      "F": 10.11
+     },
+     {
+      "night": "2019-10-03",
+      "images": 4,
+      "weight_share": 0.0686,
+      "signal_share": 0.049,
+      "sn_night_alone": 1.94,
+      "F": 10.2
+     },
+     {
+      "night": "2019-10-05",
+      "images": 2,
+      "weight_share": 0.0443,
+      "signal_share": 0.0357,
+      "sn_night_alone": 1.76,
+      "F": 10.21
+     },
+     {
+      "night": "2019-10-07",
+      "images": 3,
+      "weight_share": 0.0479,
+      "signal_share": 0.0105,
+      "sn_night_alone": 0.5,
+      "F": 10.5
+     },
+     {
+      "night": "2019-10-10",
+      "images": 2,
+      "weight_share": 0.0053,
+      "signal_share": 0.0006,
+      "sn_night_alone": 0.08,
+      "F": 10.38
+     },
+     {
+      "night": "2019-10-13",
+      "images": 1,
+      "weight_share": 0.0067,
+      "signal_share": 0.0188,
+      "sn_night_alone": 2.38,
+      "F": 10.19
+     },
+     {
+      "night": "2019-10-16",
+      "images": 2,
+      "weight_share": 0.016,
+      "signal_share": 0.0154,
+      "sn_night_alone": 1.27,
+      "F": 10.28
+     },
+     {
+      "night": "2019-10-22",
+      "images": 3,
+      "weight_share": 0.0074,
+      "signal_share": -0.0005,
+      "sn_night_alone": -0.06,
+      "F": 10.4
+     },
+     {
+      "night": "2019-10-23",
+      "images": 3,
+      "weight_share": 0.0276,
+      "signal_share": 0.0355,
+      "sn_night_alone": 2.21,
+      "F": 10.13
+     },
+     {
+      "night": "2019-10-25",
+      "images": 1,
+      "weight_share": 0.0034,
+      "signal_share": 0.0001,
+      "sn_night_alone": 0.01,
+      "F": 10.37
+     },
+     {
+      "night": "2019-10-27",
+      "images": 1,
+      "weight_share": 0.0065,
+      "signal_share": -0.0038,
+      "sn_night_alone": -0.49,
+      "F": 10.43
+     },
+     {
+      "night": "2019-10-28",
+      "images": 1,
+      "weight_share": 0.0057,
+      "signal_share": -0.0004,
+      "sn_night_alone": -0.06,
+      "F": 10.39
+     },
+     {
+      "night": "2019-10-29",
+      "images": 2,
+      "weight_share": 0.039,
+      "signal_share": 0.034,
+      "sn_night_alone": 1.78,
+      "F": 10.2
+     },
+     {
+      "night": "2019-11-01",
+      "images": 2,
+      "weight_share": 0.0209,
+      "signal_share": 0.0241,
+      "sn_night_alone": 1.72,
+      "F": 10.21
+     },
+     {
+      "night": "2019-11-02",
+      "images": 1,
+      "weight_share": 0.015,
+      "signal_share": 0.0115,
+      "sn_night_alone": 0.97,
+      "F": 10.31
+     },
+     {
+      "night": "2019-11-04",
+      "images": 3,
+      "weight_share": 0.0664,
+      "signal_share": 0.051,
+      "sn_night_alone": 2.05,
+      "F": 10.17
+     },
+     {
+      "night": "2019-11-06",
+      "images": 1,
+      "weight_share": 0.0177,
+      "signal_share": 0.036,
+      "sn_night_alone": 2.8,
+      "F": 10.07
+     },
+     {
+      "night": "2019-11-07",
+      "images": 1,
+      "weight_share": 0.024,
+      "signal_share": 0.0554,
+      "sn_night_alone": 3.7,
+      "F": 9.9
+     },
+     {
+      "night": "2019-11-12",
+      "images": 1,
+      "weight_share": 0.0051,
+      "signal_share": 0.0042,
+      "sn_night_alone": 0.61,
+      "F": 10.34
+     },
+     {
+      "night": "2019-11-13",
+      "images": 2,
+      "weight_share": 0.0116,
+      "signal_share": 0.0237,
+      "sn_night_alone": 2.28,
+      "F": 10.17
+     },
+     {
+      "night": "2020-02-21",
+      "images": 2,
+      "weight_share": 0.0101,
+      "signal_share": 0.0312,
+      "sn_night_alone": 3.22,
+      "F": 10.08
+     },
+     {
+      "night": "2020-02-24",
+      "images": 5,
+      "weight_share": 0.1358,
+      "signal_share": 0.1553,
+      "sn_night_alone": 4.36,
+      "F": 9.41
+     },
+     {
+      "night": "2020-02-25",
+      "images": 2,
+      "weight_share": 0.048,
+      "signal_share": 0.0303,
+      "sn_night_alone": 1.43,
+      "F": 10.29
+     },
+     {
+      "night": "2020-02-26",
+      "images": 2,
+      "weight_share": 0.0216,
+      "signal_share": 0.0312,
+      "sn_night_alone": 2.2,
+      "F": 10.14
+     },
+     {
+      "night": "2020-02-27",
+      "images": 4,
+      "weight_share": 0.0497,
+      "signal_share": 0.0582,
+      "sn_night_alone": 2.7,
+      "F": 10.0
+     },
+     {
+      "night": "2020-03-04",
+      "images": 4,
+      "weight_share": 0.0294,
+      "signal_share": 0.0358,
+      "sn_night_alone": 2.17,
+      "F": 10.13
+     },
+     {
+      "night": "2020-03-07",
+      "images": 1,
+      "weight_share": 0.0056,
+      "signal_share": 0.0229,
+      "sn_night_alone": 3.17,
+      "F": 10.15
+     },
+     {
+      "night": "2020-03-30",
+      "images": 1,
+      "weight_share": 0.021,
+      "signal_share": -0.0045,
+      "sn_night_alone": -0.32,
+      "F": 10.51
+     },
+     {
+      "night": "2020-03-31",
+      "images": 2,
+      "weight_share": 0.0274,
+      "signal_share": 0.0208,
+      "sn_night_alone": 1.3,
+      "F": 10.28
+     },
+     {
+      "night": "2020-05-04",
+      "images": 1,
+      "weight_share": 0.0092,
+      "signal_share": 0.0154,
+      "sn_night_alone": 1.66,
+      "F": 10.24
+     }
+    ]
+   },
+   "P2_orbit_with_single_image_nights_no_search": {
+    "sn": 10.09,
+    "r_mag": 22.41,
+    "images": 80,
+    "nights": 36,
+    "lowest_F": 9.21,
+    "lowest_F_night": "2020-02-24",
+    "lowest_R": null,
+    "heaviest": {
+     "night": "2020-02-24",
+     "weight_share": 0.1357
+    },
+    "most_signal": {
+     "night": "2020-02-24",
+     "signal_share": 0.1515
+    },
+    "per_night": [
+     {
+      "night": "2019-08-31",
+      "images": 2,
+      "weight_share": 0.0152,
+      "signal_share": 0.0014,
+      "sn_night_alone": 0.12,
+      "F": 10.15
+     },
+     {
+      "night": "2019-09-10",
+      "images": 2,
+      "weight_share": 0.0187,
+      "signal_share": 0.0203,
+      "sn_night_alone": 1.49,
+      "F": 9.98
+     },
+     {
+      "night": "2019-09-22",
+      "images": 4,
+      "weight_share": 0.0221,
+      "signal_share": 0.0363,
+      "sn_night_alone": 2.46,
+      "F": 9.83
+     },
+     {
+      "night": "2019-09-25",
+      "images": 2,
+      "weight_share": 0.0164,
+      "signal_share": 0.0244,
+      "sn_night_alone": 1.92,
+      "F": 9.92
+     },
+     {
+      "night": "2019-09-30",
+      "images": 4,
+      "weight_share": 0.0602,
+      "signal_share": 0.026,
+      "sn_night_alone": 1.07,
+      "F": 10.14
+     },
+     {
+      "night": "2019-10-01",
+      "images": 4,
+      "weight_share": 0.0466,
+      "signal_share": 0.0578,
+      "sn_night_alone": 2.7,
+      "F": 9.73
+     },
+     {
+      "night": "2019-10-02",
+      "images": 2,
+      "weight_share": 0.0242,
+      "signal_share": 0.0354,
+      "sn_night_alone": 2.29,
+      "F": 9.85
+     },
+     {
+      "night": "2019-10-03",
+      "images": 4,
+      "weight_share": 0.0687,
+      "signal_share": 0.0486,
+      "sn_night_alone": 1.87,
+      "F": 9.95
+     },
+     {
+      "night": "2019-10-05",
+      "images": 2,
+      "weight_share": 0.0443,
+      "signal_share": 0.0349,
+      "sn_night_alone": 1.67,
+      "F": 9.96
+     },
+     {
+      "night": "2019-10-07",
+      "images": 3,
+      "weight_share": 0.0478,
+      "signal_share": 0.0125,
+      "sn_night_alone": 0.58,
+      "F": 10.21
+     },
+     {
+      "night": "2019-10-10",
+      "images": 2,
+      "weight_share": 0.0052,
+      "signal_share": 0.0007,
+      "sn_night_alone": 0.09,
+      "F": 10.11
+     },
+     {
+      "night": "2019-10-13",
+      "images": 1,
+      "weight_share": 0.0067,
+      "signal_share": 0.0189,
+      "sn_night_alone": 2.33,
+      "F": 9.93
+     },
+     {
+      "night": "2019-10-16",
+      "images": 2,
+      "weight_share": 0.0159,
+      "signal_share": 0.0157,
+      "sn_night_alone": 1.25,
+      "F": 10.01
+     },
+     {
+      "night": "2019-10-22",
+      "images": 3,
+      "weight_share": 0.0074,
+      "signal_share": -0.0001,
+      "sn_night_alone": -0.01,
+      "F": 10.13
+     },
+     {
+      "night": "2019-10-23",
+      "images": 3,
+      "weight_share": 0.0276,
+      "signal_share": 0.0369,
+      "sn_night_alone": 2.24,
+      "F": 9.85
+     },
+     {
+      "night": "2019-10-25",
+      "images": 1,
+      "weight_share": 0.0034,
+      "signal_share": 0.0001,
+      "sn_night_alone": 0.02,
+      "F": 10.1
+     },
+     {
+      "night": "2019-10-27",
+      "images": 1,
+      "weight_share": 0.0065,
+      "signal_share": -0.0032,
+      "sn_night_alone": -0.4,
+      "F": 10.15
+     },
+     {
+      "night": "2019-10-28",
+      "images": 1,
+      "weight_share": 0.0057,
+      "signal_share": -0.0006,
+      "sn_night_alone": -0.08,
+      "F": 10.12
+     },
+     {
+      "night": "2019-10-29",
+      "images": 2,
+      "weight_share": 0.039,
+      "signal_share": 0.036,
+      "sn_night_alone": 1.84,
+      "F": 9.92
+     },
+     {
+      "night": "2019-11-01",
+      "images": 2,
+      "weight_share": 0.021,
+      "signal_share": 0.0235,
+      "sn_night_alone": 1.63,
+      "F": 9.96
+     },
+     {
+      "night": "2019-11-02",
+      "images": 1,
+      "weight_share": 0.0149,
+      "signal_share": 0.0105,
+      "sn_night_alone": 0.87,
+      "F": 10.06
+     },
+     {
+      "night": "2019-11-04",
+      "images": 3,
+      "weight_share": 0.0663,
+      "signal_share": 0.0475,
+      "sn_night_alone": 1.86,
+      "F": 9.94
+     },
+     {
+      "night": "2019-11-06",
+      "images": 1,
+      "weight_share": 0.0177,
+      "signal_share": 0.0373,
+      "sn_night_alone": 2.83,
+      "F": 9.8
+     },
+     {
+      "night": "2019-11-07",
+      "images": 1,
+      "weight_share": 0.024,
+      "signal_share": 0.0547,
+      "sn_night_alone": 3.56,
+      "F": 9.65
+     },
+     {
+      "night": "2019-11-12",
+      "images": 1,
+      "weight_share": 0.0051,
+      "signal_share": 0.0043,
+      "sn_night_alone": 0.61,
+      "F": 10.07
+     },
+     {
+      "night": "2019-11-13",
+      "images": 2,
+      "weight_share": 0.0116,
+      "signal_share": 0.0231,
+      "sn_night_alone": 2.17,
+      "F": 9.91
+     },
+     {
+      "night": "2020-02-21",
+      "images": 2,
+      "weight_share": 0.01,
+      "signal_share": 0.0323,
+      "sn_night_alone": 3.26,
+      "F": 9.81
+     },
+     {
+      "night": "2020-02-24",
+      "images": 5,
+      "weight_share": 0.1357,
+      "signal_share": 0.1515,
+      "sn_night_alone": 4.15,
+      "F": 9.21
+     },
+     {
+      "night": "2020-02-25",
+      "images": 2,
+      "weight_share": 0.0481,
+      "signal_share": 0.0313,
+      "sn_night_alone": 1.44,
+      "F": 10.02
+     },
+     {
+      "night": "2020-02-26",
+      "images": 2,
+      "weight_share": 0.0216,
+      "signal_share": 0.0327,
+      "sn_night_alone": 2.25,
+      "F": 9.87
+     },
+     {
+      "night": "2020-02-27",
+      "images": 4,
+      "weight_share": 0.0496,
+      "signal_share": 0.0572,
+      "sn_night_alone": 2.59,
+      "F": 9.76
+     },
+     {
+      "night": "2020-03-04",
+      "images": 4,
+      "weight_share": 0.0294,
+      "signal_share": 0.0355,
+      "sn_night_alone": 2.09,
+      "F": 9.88
+     },
+     {
+      "night": "2020-03-07",
+      "images": 1,
+      "weight_share": 0.0056,
+      "signal_share": 0.0229,
+      "sn_night_alone": 3.1,
+      "F": 9.88
+     },
+     {
+      "night": "2020-03-30",
+      "images": 1,
+      "weight_share": 0.021,
+      "signal_share": -0.0049,
+      "sn_night_alone": -0.34,
+      "F": 10.25
+     },
+     {
+      "night": "2020-03-31",
+      "images": 2,
+      "weight_share": 0.0274,
+      "signal_share": 0.0224,
+      "sn_night_alone": 1.37,
+      "F": 10.0
+     },
+     {
+      "night": "2020-05-04",
+      "images": 1,
+      "weight_share": 0.0092,
+      "signal_share": 0.0159,
+      "sn_night_alone": 1.67,
+      "F": 9.97
+     }
+    ]
+   },
+   "P2_offset_arcsec_from_P": [
+    0.14,
+    0.1
+   ],
+   "set": {
+    "orbits": 400,
+    "shifts": 1,
+    "shift_radius_arcsec": 0.0,
+    "extent95_arcsec_smallest_and_largest": [
+     1.23,
+     29.96
+    ],
+    "from_windows": [
+     "1"
+    ]
+   },
+   "search": {
+    "sn": 10.08,
+    "r_mag": 22.42,
+    "images": 80,
+    "nights": 36,
+    "lowest_F": 9.15,
+    "lowest_F_night": "2020-02-24",
+    "lowest_R": 9.16,
+    "heaviest": {
+     "night": "2020-02-24",
+     "weight_share": 0.1358
+    },
+    "most_signal": {
+     "night": "2020-02-24",
+     "signal_share": 0.156
+    },
+    "per_night": [
+     {
+      "night": "2019-08-31",
+      "images": 2,
+      "weight_share": 0.0152,
+      "signal_share": 0.0012,
+      "sn_night_alone": 0.1,
+      "F": 10.15,
+      "R": 10.15
+     },
+     {
+      "night": "2019-09-10",
+      "images": 2,
+      "weight_share": 0.0187,
+      "signal_share": 0.0208,
+      "sn_night_alone": 1.53,
+      "F": 9.97,
+      "R": 9.97
+     },
+     {
+      "night": "2019-09-22",
+      "images": 4,
+      "weight_share": 0.022,
+      "signal_share": 0.0378,
+      "sn_night_alone": 2.57,
+      "F": 9.81,
+      "R": 9.81
+     },
+     {
+      "night": "2019-09-25",
+      "images": 2,
+      "weight_share": 0.0164,
+      "signal_share": 0.0256,
+      "sn_night_alone": 2.02,
+      "F": 9.91,
+      "R": 9.91
+     },
+     {
+      "night": "2019-09-30",
+      "images": 4,
+      "weight_share": 0.06,
+      "signal_share": 0.0271,
+      "sn_night_alone": 1.11,
+      "F": 10.12,
+      "R": 10.12
+     },
+     {
+      "night": "2019-10-01",
+      "images": 4,
+      "weight_share": 0.0465,
+      "signal_share": 0.0585,
+      "sn_night_alone": 2.74,
+      "F": 9.72,
+      "R": 9.72
+     },
+     {
+      "night": "2019-10-02",
+      "images": 2,
+      "weight_share": 0.0242,
+      "signal_share": 0.0353,
+      "sn_night_alone": 2.28,
+      "F": 9.85,
+      "R": 9.85
+     },
+     {
+      "night": "2019-10-03",
+      "images": 4,
+      "weight_share": 0.0686,
+      "signal_share": 0.0471,
+      "sn_night_alone": 1.81,
+      "F": 9.96,
+      "R": 9.96
+     },
+     {
+      "night": "2019-10-05",
+      "images": 2,
+      "weight_share": 0.0442,
+      "signal_share": 0.0383,
+      "sn_night_alone": 1.84,
+      "F": 9.92,
+      "R": 9.92
+     },
+     {
+      "night": "2019-10-07",
+      "images": 3,
+      "weight_share": 0.0479,
+      "signal_share": 0.0104,
+      "sn_night_alone": 0.48,
+      "F": 10.22,
+      "R": 10.22
+     },
+     {
+      "night": "2019-10-10",
+      "images": 2,
+      "weight_share": 0.0057,
+      "signal_share": 0.0016,
+      "sn_night_alone": 0.21,
+      "F": 10.1,
+      "R": 10.1
+     },
+     {
+      "night": "2019-10-13",
+      "images": 1,
+      "weight_share": 0.0067,
+      "signal_share": 0.0189,
+      "sn_night_alone": 2.33,
+      "F": 9.93,
+      "R": 9.93
+     },
+     {
+      "night": "2019-10-16",
+      "images": 2,
+      "weight_share": 0.016,
+      "signal_share": 0.0144,
+      "sn_night_alone": 1.15,
+      "F": 10.02,
+      "R": 10.02
+     },
+     {
+      "night": "2019-10-22",
+      "images": 3,
+      "weight_share": 0.0074,
+      "signal_share": -0.0,
+      "sn_night_alone": -0.0,
+      "F": 10.12,
+      "R": 10.12
+     },
+     {
+      "night": "2019-10-23",
+      "images": 3,
+      "weight_share": 0.0276,
+      "signal_share": 0.0373,
+      "sn_night_alone": 2.26,
+      "F": 9.84,
+      "R": 9.84
+     },
+     {
+      "night": "2019-10-25",
+      "images": 1,
+      "weight_share": 0.0034,
+      "signal_share": 0.0001,
+      "sn_night_alone": 0.02,
+      "F": 10.1,
+      "R": 10.1
+     },
+     {
+      "night": "2019-10-27",
+      "images": 1,
+      "weight_share": 0.0065,
+      "signal_share": -0.004,
+      "sn_night_alone": -0.5,
+      "F": 10.16,
+      "R": 10.16
+     },
+     {
+      "night": "2019-10-28",
+      "images": 1,
+      "weight_share": 0.0057,
+      "signal_share": -0.0008,
+      "sn_night_alone": -0.11,
+      "F": 10.12,
+      "R": 10.12
+     },
+     {
+      "night": "2019-10-29",
+      "images": 2,
+      "weight_share": 0.039,
+      "signal_share": 0.0331,
+      "sn_night_alone": 1.69,
+      "F": 9.95,
+      "R": 9.95
+     },
+     {
+      "night": "2019-11-01",
+      "images": 2,
+      "weight_share": 0.0205,
+      "signal_share": 0.0231,
+      "sn_night_alone": 1.63,
+      "F": 9.95,
+      "R": 9.95
+     },
+     {
+      "night": "2019-11-02",
+      "images": 1,
+      "weight_share": 0.015,
+      "signal_share": 0.0112,
+      "sn_night_alone": 0.92,
+      "F": 10.05,
+      "R": 10.05
+     },
+     {
+      "night": "2019-11-04",
+      "images": 3,
+      "weight_share": 0.0663,
+      "signal_share": 0.05,
+      "sn_night_alone": 1.96,
+      "F": 9.91,
+      "R": 9.91
+     },
+     {
+      "night": "2019-11-06",
+      "images": 1,
+      "weight_share": 0.0176,
+      "signal_share": 0.0362,
+      "sn_night_alone": 2.75,
+      "F": 9.8,
+      "R": 9.8
+     },
+     {
+      "night": "2019-11-07",
+      "images": 1,
+      "weight_share": 0.024,
+      "signal_share": 0.0542,
+      "sn_night_alone": 3.53,
+      "F": 9.65,
+      "R": 9.65
+     },
+     {
+      "night": "2019-11-12",
+      "images": 1,
+      "weight_share": 0.0051,
+      "signal_share": 0.0051,
+      "sn_night_alone": 0.72,
+      "F": 10.06,
+      "R": 10.06
+     },
+     {
+      "night": "2019-11-13",
+      "images": 2,
+      "weight_share": 0.0116,
+      "signal_share": 0.0227,
+      "sn_night_alone": 2.13,
+      "F": 9.91,
+      "R": 9.91
+     },
+     {
+      "night": "2020-02-21",
+      "images": 2,
+      "weight_share": 0.0107,
+      "signal_share": 0.0323,
+      "sn_night_alone": 3.15,
+      "F": 9.81,
+      "R": 9.81
+     },
+     {
+      "night": "2020-02-24",
+      "images": 5,
+      "weight_share": 0.1358,
+      "signal_share": 0.156,
+      "sn_night_alone": 4.27,
+      "F": 9.15,
+      "R": 9.16
+     },
+     {
+      "night": "2020-02-25",
+      "images": 2,
+      "weight_share": 0.048,
+      "signal_share": 0.0307,
+      "sn_night_alone": 1.41,
+      "F": 10.02,
+      "R": 10.02
+     },
+     {
+      "night": "2020-02-26",
+      "images": 2,
+      "weight_share": 0.0216,
+      "signal_share": 0.0313,
+      "sn_night_alone": 2.15,
+      "F": 9.87,
+      "R": 9.87
+     },
+     {
+      "night": "2020-02-27",
+      "images": 4,
+      "weight_share": 0.0497,
+      "signal_share": 0.0595,
+      "sn_night_alone": 2.69,
+      "F": 9.73,
+      "R": 9.73
+     },
+     {
+      "night": "2020-03-04",
+      "images": 4,
+      "weight_share": 0.0294,
+      "signal_share": 0.0372,
+      "sn_night_alone": 2.19,
+      "F": 9.85,
+      "R": 9.85
+     },
+     {
+      "night": "2020-03-07",
+      "images": 1,
+      "weight_share": 0.0056,
+      "signal_share": 0.0225,
+      "sn_night_alone": 3.04,
+      "F": 9.88,
+      "R": 9.88
+     },
+     {
+      "night": "2020-03-30",
+      "images": 1,
+      "weight_share": 0.021,
+      "signal_share": -0.0058,
+      "sn_night_alone": -0.41,
+      "F": 10.25,
+      "R": 10.25
+     },
+     {
+      "night": "2020-03-31",
+      "images": 2,
+      "weight_share": 0.0273,
+      "signal_share": 0.0179,
+      "sn_night_alone": 1.09,
+      "F": 10.04,
+      "R": 10.04
+     },
+     {
+      "night": "2020-05-04",
+      "images": 1,
+      "weight_share": 0.0093,
+      "signal_share": 0.0132,
+      "sn_night_alone": 1.39,
+      "F": 10.0,
+      "R": 10.0
+     }
+    ]
+   },
+   "back_within_10_percent": true,
+   "displaced": {
+    "n": 500,
+    "highest": 4.29,
+    "median": 2.05,
+    "as_good": 0
+   },
+   "verdict": "Holds",
+   "fit_after": {
+    "sn": 16.76,
+    "elements": {
+     "a": 68.9568,
+     "e": 0.5369,
+     "i": 19.1079,
+     "q": 31.9366,
+     "node": 27.3598,
+     "peri": 140.1049,
+     "r": 37.5767
+    }
+   }
+  },
+  "3b": {
+   "days": [
+    [
+     200,
+     480
+    ]
+   ],
+   "published_sn": 18.49,
+   "published_images": 254,
+   "P_published_final_orbit_no_search": {
+    "sn": 19.38,
+    "r_mag": 22.44,
+    "images": 245,
+    "nights": 85,
+    "lowest_F": 18.73,
+    "lowest_F_night": "2021-02-12",
+    "lowest_R": null,
+    "heaviest": {
+     "night": "2021-02-12",
+     "weight_share": 0.0401
+    },
+    "most_signal": {
+     "night": "2021-02-12",
+     "signal_share": 0.0528
+    },
+    "per_night": [
+     {
+      "night": "2020-08-26",
+      "images": 2,
+      "weight_share": 0.004,
+      "signal_share": 0.0098,
+      "sn_night_alone": 2.99,
+      "F": 19.23
+     },
+     {
+      "night": "2020-08-28",
+      "images": 1,
+      "weight_share": 0.002,
+      "signal_share": 0.0005,
+      "sn_night_alone": 0.21,
+      "F": 19.39
+     },
+     {
+      "night": "2020-08-30",
+      "images": 4,
+      "weight_share": 0.0153,
+      "signal_share": 0.0079,
+      "sn_night_alone": 1.23,
+      "F": 19.37
+     },
+     {
+      "night": "2020-09-29",
+      "images": 2,
+      "weight_share": 0.0068,
+      "signal_share": 0.0046,
+      "sn_night_alone": 1.07,
+      "F": 19.35
+     },
+     {
+      "night": "2020-09-30",
+      "images": 1,
+      "weight_share": 0.0013,
+      "signal_share": -0.0005,
+      "sn_night_alone": -0.27,
+      "F": 19.4
+     },
+     {
+      "night": "2020-10-02",
+      "images": 1,
+      "weight_share": 0.0009,
+      "signal_share": 0.0014,
+      "sn_night_alone": 0.89,
+      "F": 19.36
+     },
+     {
+      "night": "2020-10-03",
+      "images": 1,
+      "weight_share": 0.0023,
+      "signal_share": 0.0031,
+      "sn_night_alone": 1.24,
+      "F": 19.34
+     },
+     {
+      "night": "2020-10-04",
+      "images": 3,
+      "weight_share": 0.0048,
+      "signal_share": 0.0033,
+      "sn_night_alone": 0.93,
+      "F": 19.36
+     },
+     {
+      "night": "2020-10-06",
+      "images": 2,
+      "weight_share": 0.0046,
+      "signal_share": 0.0057,
+      "sn_night_alone": 1.63,
+      "F": 19.31
+     },
+     {
+      "night": "2020-10-07",
+      "images": 1,
+      "weight_share": 0.0035,
+      "signal_share": 0.0031,
+      "sn_night_alone": 1.01,
+      "F": 19.35
+     },
+     {
+      "night": "2020-10-08",
+      "images": 4,
+      "weight_share": 0.0085,
+      "signal_share": 0.0042,
+      "sn_night_alone": 0.88,
+      "F": 19.38
+     },
+     {
+      "night": "2020-10-12",
+      "images": 2,
+      "weight_share": 0.0012,
+      "signal_share": 0.0037,
+      "sn_night_alone": 2.08,
+      "F": 19.32
+     },
+     {
+      "night": "2020-10-13",
+      "images": 4,
+      "weight_share": 0.0128,
+      "signal_share": 0.0103,
+      "sn_night_alone": 1.76,
+      "F": 19.3
+     },
+     {
+      "night": "2020-10-14",
+      "images": 2,
+      "weight_share": 0.0129,
+      "signal_share": 0.0132,
+      "sn_night_alone": 2.26,
+      "F": 19.25
+     },
+     {
+      "night": "2020-10-15",
+      "images": 4,
+      "weight_share": 0.0263,
+      "signal_share": 0.02,
+      "sn_night_alone": 2.38,
+      "F": 19.25
+     },
+     {
+      "night": "2020-10-17",
+      "images": 4,
+      "weight_share": 0.0173,
+      "signal_share": 0.0187,
+      "sn_night_alone": 2.76,
+      "F": 19.18
+     },
+     {
+      "night": "2020-10-18",
+      "images": 3,
+      "weight_share": 0.0089,
+      "signal_share": 0.0092,
+      "sn_night_alone": 1.89,
+      "F": 19.29
+     },
+     {
+      "night": "2020-10-19",
+      "images": 4,
+      "weight_share": 0.0323,
+      "signal_share": 0.0298,
+      "sn_night_alone": 3.21,
+      "F": 19.11
+     },
+     {
+      "night": "2020-10-20",
+      "images": 1,
+      "weight_share": 0.0108,
+      "signal_share": 0.0196,
+      "sn_night_alone": 3.64,
+      "F": 19.1
+     },
+     {
+      "night": "2020-10-21",
+      "images": 4,
+      "weight_share": 0.0359,
+      "signal_share": 0.0175,
+      "sn_night_alone": 1.79,
+      "F": 19.39
+     },
+     {
+      "night": "2020-10-22",
+      "images": 2,
+      "weight_share": 0.0175,
+      "signal_share": 0.0213,
+      "sn_night_alone": 3.13,
+      "F": 19.13
+     },
+     {
+      "night": "2020-10-23",
+      "images": 4,
+      "weight_share": 0.0335,
+      "signal_share": 0.0167,
+      "sn_night_alone": 1.77,
+      "F": 19.38
+     },
+     {
+      "night": "2020-10-27",
+      "images": 2,
+      "weight_share": 0.007,
+      "signal_share": -0.0001,
+      "sn_night_alone": -0.02,
+      "F": 19.45
+     },
+     {
+      "night": "2020-10-28",
+      "images": 4,
+      "weight_share": 0.0193,
+      "signal_share": 0.0167,
+      "sn_night_alone": 2.34,
+      "F": 19.24
+     },
+     {
+      "night": "2020-10-29",
+      "images": 2,
+      "weight_share": 0.0071,
+      "signal_share": 0.0123,
+      "sn_night_alone": 2.83,
+      "F": 19.21
+     },
+     {
+      "night": "2020-10-30",
+      "images": 4,
+      "weight_share": 0.0023,
+      "signal_share": 0.0033,
+      "sn_night_alone": 1.34,
+      "F": 19.34
+     },
+     {
+      "night": "2020-11-02",
+      "images": 4,
+      "weight_share": 0.0084,
+      "signal_share": 0.0051,
+      "sn_night_alone": 1.07,
+      "F": 19.36
+     },
+     {
+      "night": "2020-11-03",
+      "images": 1,
+      "weight_share": 0.0032,
+      "signal_share": 0.0107,
+      "sn_night_alone": 3.67,
+      "F": 19.2
+     },
+     {
+      "night": "2020-11-04",
+      "images": 3,
+      "weight_share": 0.0031,
+      "signal_share": 0.004,
+      "sn_night_alone": 1.39,
+      "F": 19.33
+     },
+     {
+      "night": "2020-11-10",
+      "images": 6,
+      "weight_share": 0.0102,
+      "signal_share": 0.0122,
+      "sn_night_alone": 2.34,
+      "F": 19.24
+     },
+     {
+      "night": "2020-11-12",
+      "images": 4,
+      "weight_share": 0.0346,
+      "signal_share": 0.0488,
+      "sn_night_alone": 5.08,
+      "F": 18.76
+     },
+     {
+      "night": "2020-11-13",
+      "images": 2,
+      "weight_share": 0.0145,
+      "signal_share": 0.0085,
+      "sn_night_alone": 1.36,
+      "F": 19.35
+     },
+     {
+      "night": "2020-11-14",
+      "images": 2,
+      "weight_share": 0.0087,
+      "signal_share": 0.005,
+      "sn_night_alone": 1.04,
+      "F": 19.37
+     },
+     {
+      "night": "2020-11-15",
+      "images": 4,
+      "weight_share": 0.0206,
+      "signal_share": 0.0194,
+      "sn_night_alone": 2.62,
+      "F": 19.2
+     },
+     {
+      "night": "2020-11-16",
+      "images": 4,
+      "weight_share": 0.0146,
+      "signal_share": 0.0228,
+      "sn_night_alone": 3.65,
+      "F": 19.08
+     },
+     {
+      "night": "2020-11-17",
+      "images": 4,
+      "weight_share": 0.0259,
+      "signal_share": 0.0274,
+      "sn_night_alone": 3.29,
+      "F": 19.1
+     },
+     {
+      "night": "2020-11-20",
+      "images": 2,
+      "weight_share": 0.0109,
+      "signal_share": 0.0045,
+      "sn_night_alone": 0.84,
+      "F": 19.4
+     },
+     {
+      "night": "2020-11-23",
+      "images": 2,
+      "weight_share": 0.0153,
+      "signal_share": 0.0186,
+      "sn_night_alone": 2.91,
+      "F": 19.16
+     },
+     {
+      "night": "2020-11-26",
+      "images": 2,
+      "weight_share": 0.01,
+      "signal_share": 0.0184,
+      "sn_night_alone": 3.57,
+      "F": 19.12
+     },
+     {
+      "night": "2020-11-28",
+      "images": 4,
+      "weight_share": 0.0104,
+      "signal_share": 0.0064,
+      "sn_night_alone": 1.22,
+      "F": 19.35
+     },
+     {
+      "night": "2020-11-29",
+      "images": 1,
+      "weight_share": 0.0018,
+      "signal_share": 0.0015,
+      "sn_night_alone": 0.66,
+      "F": 19.37
+     },
+     {
+      "night": "2020-12-01",
+      "images": 1,
+      "weight_share": 0.0016,
+      "signal_share": -0.0002,
+      "sn_night_alone": -0.09,
+      "F": 19.4
+     },
+     {
+      "night": "2020-12-02",
+      "images": 1,
+      "weight_share": 0.0017,
+      "signal_share": 0.0033,
+      "sn_night_alone": 1.56,
+      "F": 19.33
+     },
+     {
+      "night": "2020-12-05",
+      "images": 5,
+      "weight_share": 0.007,
+      "signal_share": 0.0098,
+      "sn_night_alone": 2.27,
+      "F": 19.25
+     },
+     {
+      "night": "2020-12-07",
+      "images": 2,
+      "weight_share": 0.0034,
+      "signal_share": 0.0002,
+      "sn_night_alone": 0.07,
+      "F": 19.41
+     },
+     {
+      "night": "2020-12-10",
+      "images": 1,
+      "weight_share": 0.0083,
+      "signal_share": 0.0126,
+      "sn_night_alone": 2.67,
+      "F": 19.21
+     },
+     {
+      "night": "2020-12-11",
+      "images": 2,
+      "weight_share": 0.0074,
+      "signal_share": 0.0103,
+      "sn_night_alone": 2.33,
+      "F": 19.25
+     },
+     {
+      "night": "2020-12-12",
+      "images": 2,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 19.38
+     },
+     {
+      "night": "2021-02-03",
+      "images": 3,
+      "weight_share": 0.0094,
+      "signal_share": 0.0219,
+      "sn_night_alone": 4.37,
+      "F": 19.04
+     },
+     {
+      "night": "2021-02-04",
+      "images": 2,
+      "weight_share": 0.0043,
+      "signal_share": 0.0078,
+      "sn_night_alone": 2.31,
+      "F": 19.27
+     },
+     {
+      "night": "2021-02-05",
+      "images": 2,
+      "weight_share": 0.0072,
+      "signal_share": 0.0052,
+      "sn_night_alone": 1.19,
+      "F": 19.35
+     },
+     {
+      "night": "2021-02-06",
+      "images": 5,
+      "weight_share": 0.0256,
+      "signal_share": 0.0294,
+      "sn_night_alone": 3.56,
+      "F": 19.05
+     },
+     {
+      "night": "2021-02-07",
+      "images": 6,
+      "weight_share": 0.0345,
+      "signal_share": 0.0366,
+      "sn_night_alone": 3.82,
+      "F": 19.0
+     },
+     {
+      "night": "2021-02-08",
+      "images": 5,
+      "weight_share": 0.0242,
+      "signal_share": 0.0199,
+      "sn_night_alone": 2.49,
+      "F": 19.22
+     },
+     {
+      "night": "2021-02-09",
+      "images": 6,
+      "weight_share": 0.0398,
+      "signal_share": 0.0494,
+      "sn_night_alone": 4.79,
+      "F": 18.8
+     },
+     {
+      "night": "2021-02-10",
+      "images": 2,
+      "weight_share": 0.0105,
+      "signal_share": 0.0068,
+      "sn_night_alone": 1.28,
+      "F": 19.35
+     },
+     {
+      "night": "2021-02-11",
+      "images": 5,
+      "weight_share": 0.0399,
+      "signal_share": 0.0443,
+      "sn_night_alone": 4.3,
+      "F": 18.9
+     },
+     {
+      "night": "2021-02-12",
+      "images": 3,
+      "weight_share": 0.0401,
+      "signal_share": 0.0528,
+      "sn_night_alone": 5.11,
+      "F": 18.73
+     },
+     {
+      "night": "2021-02-15",
+      "images": 5,
+      "weight_share": 0.014,
+      "signal_share": 0.0047,
+      "sn_night_alone": 0.77,
+      "F": 19.42
+     },
+     {
+      "night": "2021-02-17",
+      "images": 5,
+      "weight_share": 0.0203,
+      "signal_share": 0.0157,
+      "sn_night_alone": 2.13,
+      "F": 19.27
+     },
+     {
+      "night": "2021-02-18",
+      "images": 5,
+      "weight_share": 0.01,
+      "signal_share": 0.01,
+      "sn_night_alone": 1.95,
+      "F": 19.28
+     },
+     {
+      "night": "2021-02-19",
+      "images": 7,
+      "weight_share": 0.0315,
+      "signal_share": 0.0206,
+      "sn_night_alone": 2.25,
+      "F": 19.28
+     },
+     {
+      "night": "2021-02-20",
+      "images": 6,
+      "weight_share": 0.0201,
+      "signal_share": 0.0203,
+      "sn_night_alone": 2.77,
+      "F": 19.18
+     },
+     {
+      "night": "2021-02-21",
+      "images": 1,
+      "weight_share": 0.0007,
+      "signal_share": 0.0018,
+      "sn_night_alone": 1.29,
+      "F": 19.35
+     },
+     {
+      "night": "2021-02-22",
+      "images": 4,
+      "weight_share": 0.0034,
+      "signal_share": 0.0059,
+      "sn_night_alone": 1.94,
+      "F": 19.3
+     },
+     {
+      "night": "2021-02-23",
+      "images": 3,
+      "weight_share": 0.0035,
+      "signal_share": 0.0053,
+      "sn_night_alone": 1.72,
+      "F": 19.31
+     },
+     {
+      "night": "2021-03-02",
+      "images": 1,
+      "weight_share": 0.001,
+      "signal_share": 0.0025,
+      "sn_night_alone": 1.47,
+      "F": 19.34
+     },
+     {
+      "night": "2021-03-03",
+      "images": 5,
+      "weight_share": 0.0142,
+      "signal_share": 0.0139,
+      "sn_night_alone": 2.27,
+      "F": 19.24
+     },
+     {
+      "night": "2021-03-05",
+      "images": 2,
+      "weight_share": 0.0022,
+      "signal_share": 0.004,
+      "sn_night_alone": 1.64,
+      "F": 19.32
+     },
+     {
+      "night": "2021-03-30",
+      "images": 1,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 19.38
+     },
+     {
+      "night": "2021-04-02",
+      "images": 1,
+      "weight_share": 0.0029,
+      "signal_share": 0.0041,
+      "sn_night_alone": 1.48,
+      "F": 19.33
+     },
+     {
+      "night": "2021-04-03",
+      "images": 1,
+      "weight_share": 0.0018,
+      "signal_share": 0.0029,
+      "sn_night_alone": 1.31,
+      "F": 19.34
+     },
+     {
+      "night": "2021-04-04",
+      "images": 1,
+      "weight_share": 0.0055,
+      "signal_share": 0.0092,
+      "sn_night_alone": 2.41,
+      "F": 19.25
+     },
+     {
+      "night": "2021-04-06",
+      "images": 1,
+      "weight_share": 0.006,
+      "signal_share": 0.005,
+      "sn_night_alone": 1.25,
+      "F": 19.34
+     },
+     {
+      "night": "2021-04-08",
+      "images": 2,
+      "weight_share": 0.0099,
+      "signal_share": 0.0073,
+      "sn_night_alone": 1.43,
+      "F": 19.33
+     },
+     {
+      "night": "2021-04-09",
+      "images": 2,
+      "weight_share": 0.005,
+      "signal_share": 0.0038,
+      "sn_night_alone": 1.06,
+      "F": 19.35
+     },
+     {
+      "night": "2021-04-10",
+      "images": 3,
+      "weight_share": 0.0167,
+      "signal_share": 0.0136,
+      "sn_night_alone": 2.04,
+      "F": 19.28
+     },
+     {
+      "night": "2021-04-12",
+      "images": 5,
+      "weight_share": 0.0211,
+      "signal_share": 0.0243,
+      "sn_night_alone": 3.23,
+      "F": 19.11
+     },
+     {
+      "night": "2021-04-13",
+      "images": 2,
+      "weight_share": 0.0135,
+      "signal_share": 0.0124,
+      "sn_night_alone": 2.06,
+      "F": 19.27
+     },
+     {
+      "night": "2021-04-15",
+      "images": 4,
+      "weight_share": 0.0138,
+      "signal_share": 0.0157,
+      "sn_night_alone": 2.58,
+      "F": 19.21
+     },
+     {
+      "night": "2021-04-17",
+      "images": 3,
+      "weight_share": 0.0096,
+      "signal_share": 0.0094,
+      "sn_night_alone": 1.86,
+      "F": 19.29
+     },
+     {
+      "night": "2021-04-19",
+      "images": 1,
+      "weight_share": 0.0021,
+      "signal_share": 0.0024,
+      "sn_night_alone": 1.01,
+      "F": 19.35
+     },
+     {
+      "night": "2021-04-21",
+      "images": 4,
+      "weight_share": 0.0057,
+      "signal_share": 0.0026,
+      "sn_night_alone": 0.68,
+      "F": 19.38
+     },
+     {
+      "night": "2021-04-25",
+      "images": 2,
+      "weight_share": 0.003,
+      "signal_share": 0.0001,
+      "sn_night_alone": 0.04,
+      "F": 19.4
+     },
+     {
+      "night": "2021-05-01",
+      "images": 2,
+      "weight_share": 0.0063,
+      "signal_share": 0.0043,
+      "sn_night_alone": 1.04,
+      "F": 19.36
+     }
+    ]
+   },
+   "P2_orbit_with_single_image_nights_no_search": {
+    "sn": 18.85,
+    "r_mag": 22.47,
+    "images": 245,
+    "nights": 85,
+    "lowest_F": 18.21,
+    "lowest_F_night": "2021-02-12",
+    "lowest_R": null,
+    "heaviest": {
+     "night": "2021-02-12",
+     "weight_share": 0.0402
+    },
+    "most_signal": {
+     "night": "2021-02-12",
+     "signal_share": 0.0533
+    },
+    "per_night": [
+     {
+      "night": "2020-08-26",
+      "images": 2,
+      "weight_share": 0.004,
+      "signal_share": 0.0099,
+      "sn_night_alone": 2.94,
+      "F": 18.7
+     },
+     {
+      "night": "2020-08-28",
+      "images": 1,
+      "weight_share": 0.002,
+      "signal_share": 0.0005,
+      "sn_night_alone": 0.2,
+      "F": 18.85
+     },
+     {
+      "night": "2020-08-30",
+      "images": 4,
+      "weight_share": 0.0153,
+      "signal_share": 0.0081,
+      "sn_night_alone": 1.24,
+      "F": 18.84
+     },
+     {
+      "night": "2020-09-29",
+      "images": 2,
+      "weight_share": 0.0068,
+      "signal_share": 0.0048,
+      "sn_night_alone": 1.09,
+      "F": 18.82
+     },
+     {
+      "night": "2020-09-30",
+      "images": 1,
+      "weight_share": 0.0013,
+      "signal_share": -0.0005,
+      "sn_night_alone": -0.26,
+      "F": 18.87
+     },
+     {
+      "night": "2020-10-02",
+      "images": 1,
+      "weight_share": 0.0009,
+      "signal_share": 0.0014,
+      "sn_night_alone": 0.89,
+      "F": 18.83
+     },
+     {
+      "night": "2020-10-03",
+      "images": 1,
+      "weight_share": 0.0023,
+      "signal_share": 0.0031,
+      "sn_night_alone": 1.23,
+      "F": 18.81
+     },
+     {
+      "night": "2020-10-04",
+      "images": 3,
+      "weight_share": 0.0048,
+      "signal_share": 0.0034,
+      "sn_night_alone": 0.92,
+      "F": 18.83
+     },
+     {
+      "night": "2020-10-06",
+      "images": 2,
+      "weight_share": 0.0046,
+      "signal_share": 0.0057,
+      "sn_night_alone": 1.59,
+      "F": 18.78
+     },
+     {
+      "night": "2020-10-07",
+      "images": 1,
+      "weight_share": 0.0034,
+      "signal_share": 0.0031,
+      "sn_night_alone": 0.99,
+      "F": 18.82
+     },
+     {
+      "night": "2020-10-08",
+      "images": 4,
+      "weight_share": 0.0085,
+      "signal_share": 0.0043,
+      "sn_night_alone": 0.87,
+      "F": 18.85
+     },
+     {
+      "night": "2020-10-12",
+      "images": 2,
+      "weight_share": 0.0012,
+      "signal_share": 0.0037,
+      "sn_night_alone": 2.07,
+      "F": 18.79
+     },
+     {
+      "night": "2020-10-13",
+      "images": 4,
+      "weight_share": 0.0128,
+      "signal_share": 0.0106,
+      "sn_night_alone": 1.76,
+      "F": 18.77
+     },
+     {
+      "night": "2020-10-14",
+      "images": 2,
+      "weight_share": 0.0129,
+      "signal_share": 0.0134,
+      "sn_night_alone": 2.22,
+      "F": 18.71
+     },
+     {
+      "night": "2020-10-15",
+      "images": 4,
+      "weight_share": 0.0263,
+      "signal_share": 0.0201,
+      "sn_night_alone": 2.34,
+      "F": 18.71
+     },
+     {
+      "night": "2020-10-17",
+      "images": 4,
+      "weight_share": 0.0173,
+      "signal_share": 0.019,
+      "sn_night_alone": 2.72,
+      "F": 18.65
+     },
+     {
+      "night": "2020-10-18",
+      "images": 3,
+      "weight_share": 0.0089,
+      "signal_share": 0.0096,
+      "sn_night_alone": 1.91,
+      "F": 18.75
+     },
+     {
+      "night": "2020-10-19",
+      "images": 4,
+      "weight_share": 0.0323,
+      "signal_share": 0.0297,
+      "sn_night_alone": 3.12,
+      "F": 18.59
+     },
+     {
+      "night": "2020-10-20",
+      "images": 1,
+      "weight_share": 0.0108,
+      "signal_share": 0.0197,
+      "sn_night_alone": 3.56,
+      "F": 18.58
+     },
+     {
+      "night": "2020-10-21",
+      "images": 4,
+      "weight_share": 0.0359,
+      "signal_share": 0.0175,
+      "sn_night_alone": 1.74,
+      "F": 18.86
+     },
+     {
+      "night": "2020-10-22",
+      "images": 2,
+      "weight_share": 0.0175,
+      "signal_share": 0.0214,
+      "sn_night_alone": 3.06,
+      "F": 18.6
+     },
+     {
+      "night": "2020-10-23",
+      "images": 4,
+      "weight_share": 0.0335,
+      "signal_share": 0.0171,
+      "sn_night_alone": 1.77,
+      "F": 18.84
+     },
+     {
+      "night": "2020-10-27",
+      "images": 2,
+      "weight_share": 0.007,
+      "signal_share": 0.0001,
+      "sn_night_alone": 0.03,
+      "F": 18.91
+     },
+     {
+      "night": "2020-10-28",
+      "images": 4,
+      "weight_share": 0.0193,
+      "signal_share": 0.0171,
+      "sn_night_alone": 2.32,
+      "F": 18.7
+     },
+     {
+      "night": "2020-10-29",
+      "images": 2,
+      "weight_share": 0.0071,
+      "signal_share": 0.0124,
+      "sn_night_alone": 2.78,
+      "F": 18.68
+     },
+     {
+      "night": "2020-10-30",
+      "images": 4,
+      "weight_share": 0.0023,
+      "signal_share": 0.0033,
+      "sn_night_alone": 1.3,
+      "F": 18.8
+     },
+     {
+      "night": "2020-11-02",
+      "images": 4,
+      "weight_share": 0.0083,
+      "signal_share": 0.0052,
+      "sn_night_alone": 1.07,
+      "F": 18.83
+     },
+     {
+      "night": "2020-11-03",
+      "images": 1,
+      "weight_share": 0.0032,
+      "signal_share": 0.0108,
+      "sn_night_alone": 3.63,
+      "F": 18.67
+     },
+     {
+      "night": "2020-11-04",
+      "images": 3,
+      "weight_share": 0.0031,
+      "signal_share": 0.004,
+      "sn_night_alone": 1.34,
+      "F": 18.8
+     },
+     {
+      "night": "2020-11-10",
+      "images": 6,
+      "weight_share": 0.0103,
+      "signal_share": 0.0123,
+      "sn_night_alone": 2.29,
+      "F": 18.71
+     },
+     {
+      "night": "2020-11-12",
+      "images": 4,
+      "weight_share": 0.0346,
+      "signal_share": 0.0495,
+      "sn_night_alone": 5.01,
+      "F": 18.23
+     },
+     {
+      "night": "2020-11-13",
+      "images": 2,
+      "weight_share": 0.0145,
+      "signal_share": 0.0089,
+      "sn_night_alone": 1.4,
+      "F": 18.81
+     },
+     {
+      "night": "2020-11-14",
+      "images": 2,
+      "weight_share": 0.0087,
+      "signal_share": 0.0051,
+      "sn_night_alone": 1.04,
+      "F": 18.83
+     },
+     {
+      "night": "2020-11-15",
+      "images": 4,
+      "weight_share": 0.0206,
+      "signal_share": 0.0193,
+      "sn_night_alone": 2.53,
+      "F": 18.68
+     },
+     {
+      "night": "2020-11-16",
+      "images": 4,
+      "weight_share": 0.0146,
+      "signal_share": 0.0232,
+      "sn_night_alone": 3.61,
+      "F": 18.54
+     },
+     {
+      "night": "2020-11-17",
+      "images": 4,
+      "weight_share": 0.0259,
+      "signal_share": 0.0276,
+      "sn_night_alone": 3.23,
+      "F": 18.57
+     },
+     {
+      "night": "2020-11-20",
+      "images": 2,
+      "weight_share": 0.0109,
+      "signal_share": 0.0046,
+      "sn_night_alone": 0.83,
+      "F": 18.86
+     },
+     {
+      "night": "2020-11-23",
+      "images": 2,
+      "weight_share": 0.0153,
+      "signal_share": 0.0183,
+      "sn_night_alone": 2.79,
+      "F": 18.64
+     },
+     {
+      "night": "2020-11-26",
+      "images": 2,
+      "weight_share": 0.01,
+      "signal_share": 0.0187,
+      "sn_night_alone": 3.53,
+      "F": 18.59
+     },
+     {
+      "night": "2020-11-28",
+      "images": 4,
+      "weight_share": 0.0104,
+      "signal_share": 0.0067,
+      "sn_night_alone": 1.23,
+      "F": 18.82
+     },
+     {
+      "night": "2020-11-29",
+      "images": 1,
+      "weight_share": 0.0018,
+      "signal_share": 0.0016,
+      "sn_night_alone": 0.69,
+      "F": 18.83
+     },
+     {
+      "night": "2020-12-01",
+      "images": 1,
+      "weight_share": 0.0016,
+      "signal_share": -0.0001,
+      "sn_night_alone": -0.04,
+      "F": 18.86
+     },
+     {
+      "night": "2020-12-02",
+      "images": 1,
+      "weight_share": 0.0017,
+      "signal_share": 0.0032,
+      "sn_night_alone": 1.5,
+      "F": 18.8
+     },
+     {
+      "night": "2020-12-05",
+      "images": 5,
+      "weight_share": 0.007,
+      "signal_share": 0.0096,
+      "sn_night_alone": 2.16,
+      "F": 18.73
+     },
+     {
+      "night": "2020-12-07",
+      "images": 2,
+      "weight_share": 0.0034,
+      "signal_share": 0.0001,
+      "sn_night_alone": 0.05,
+      "F": 18.87
+     },
+     {
+      "night": "2020-12-10",
+      "images": 1,
+      "weight_share": 0.0083,
+      "signal_share": 0.0124,
+      "sn_night_alone": 2.56,
+      "F": 18.69
+     },
+     {
+      "night": "2020-12-11",
+      "images": 2,
+      "weight_share": 0.0074,
+      "signal_share": 0.0106,
+      "sn_night_alone": 2.32,
+      "F": 18.72
+     },
+     {
+      "night": "2020-12-12",
+      "images": 2,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 18.85
+     },
+     {
+      "night": "2021-02-03",
+      "images": 3,
+      "weight_share": 0.0094,
+      "signal_share": 0.0216,
+      "sn_night_alone": 4.19,
+      "F": 18.53
+     },
+     {
+      "night": "2021-02-04",
+      "images": 2,
+      "weight_share": 0.0043,
+      "signal_share": 0.0078,
+      "sn_night_alone": 2.24,
+      "F": 18.74
+     },
+     {
+      "night": "2021-02-05",
+      "images": 2,
+      "weight_share": 0.0072,
+      "signal_share": 0.0052,
+      "sn_night_alone": 1.16,
+      "F": 18.81
+     },
+     {
+      "night": "2021-02-06",
+      "images": 5,
+      "weight_share": 0.0256,
+      "signal_share": 0.0298,
+      "sn_night_alone": 3.52,
+      "F": 18.52
+     },
+     {
+      "night": "2021-02-07",
+      "images": 6,
+      "weight_share": 0.0345,
+      "signal_share": 0.035,
+      "sn_night_alone": 3.55,
+      "F": 18.51
+     },
+     {
+      "night": "2021-02-08",
+      "images": 5,
+      "weight_share": 0.0242,
+      "signal_share": 0.0198,
+      "sn_night_alone": 2.4,
+      "F": 18.7
+     },
+     {
+      "night": "2021-02-09",
+      "images": 6,
+      "weight_share": 0.0398,
+      "signal_share": 0.0486,
+      "sn_night_alone": 4.59,
+      "F": 18.3
+     },
+     {
+      "night": "2021-02-10",
+      "images": 2,
+      "weight_share": 0.0105,
+      "signal_share": 0.0069,
+      "sn_night_alone": 1.26,
+      "F": 18.81
+     },
+     {
+      "night": "2021-02-11",
+      "images": 5,
+      "weight_share": 0.04,
+      "signal_share": 0.0422,
+      "sn_night_alone": 3.98,
+      "F": 18.42
+     },
+     {
+      "night": "2021-02-12",
+      "images": 3,
+      "weight_share": 0.0402,
+      "signal_share": 0.0533,
+      "sn_night_alone": 5.01,
+      "F": 18.21
+     },
+     {
+      "night": "2021-02-15",
+      "images": 5,
+      "weight_share": 0.014,
+      "signal_share": 0.0042,
+      "sn_night_alone": 0.67,
+      "F": 18.9
+     },
+     {
+      "night": "2021-02-17",
+      "images": 5,
+      "weight_share": 0.0203,
+      "signal_share": 0.0161,
+      "sn_night_alone": 2.13,
+      "F": 18.73
+     },
+     {
+      "night": "2021-02-18",
+      "images": 5,
+      "weight_share": 0.0099,
+      "signal_share": 0.0097,
+      "sn_night_alone": 1.82,
+      "F": 18.76
+     },
+     {
+      "night": "2021-02-19",
+      "images": 7,
+      "weight_share": 0.0315,
+      "signal_share": 0.0206,
+      "sn_night_alone": 2.19,
+      "F": 18.76
+     },
+     {
+      "night": "2021-02-20",
+      "images": 6,
+      "weight_share": 0.0201,
+      "signal_share": 0.02,
+      "sn_night_alone": 2.66,
+      "F": 18.66
+     },
+     {
+      "night": "2021-02-21",
+      "images": 1,
+      "weight_share": 0.0007,
+      "signal_share": 0.0018,
+      "sn_night_alone": 1.3,
+      "F": 18.82
+     },
+     {
+      "night": "2021-02-22",
+      "images": 4,
+      "weight_share": 0.0034,
+      "signal_share": 0.0059,
+      "sn_night_alone": 1.9,
+      "F": 18.77
+     },
+     {
+      "night": "2021-02-23",
+      "images": 3,
+      "weight_share": 0.0035,
+      "signal_share": 0.0054,
+      "sn_night_alone": 1.71,
+      "F": 18.78
+     },
+     {
+      "night": "2021-03-02",
+      "images": 1,
+      "weight_share": 0.001,
+      "signal_share": 0.0026,
+      "sn_night_alone": 1.53,
+      "F": 18.81
+     },
+     {
+      "night": "2021-03-03",
+      "images": 5,
+      "weight_share": 0.0142,
+      "signal_share": 0.0138,
+      "sn_night_alone": 2.18,
+      "F": 18.72
+     },
+     {
+      "night": "2021-03-05",
+      "images": 2,
+      "weight_share": 0.0022,
+      "signal_share": 0.004,
+      "sn_night_alone": 1.59,
+      "F": 18.79
+     },
+     {
+      "night": "2021-03-30",
+      "images": 1,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 18.85
+     },
+     {
+      "night": "2021-04-02",
+      "images": 1,
+      "weight_share": 0.0029,
+      "signal_share": 0.0044,
+      "sn_night_alone": 1.53,
+      "F": 18.79
+     },
+     {
+      "night": "2021-04-03",
+      "images": 1,
+      "weight_share": 0.0018,
+      "signal_share": 0.0029,
+      "sn_night_alone": 1.28,
+      "F": 18.81
+     },
+     {
+      "night": "2021-04-04",
+      "images": 1,
+      "weight_share": 0.0055,
+      "signal_share": 0.0092,
+      "sn_night_alone": 2.35,
+      "F": 18.72
+     },
+     {
+      "night": "2021-04-06",
+      "images": 1,
+      "weight_share": 0.006,
+      "signal_share": 0.006,
+      "sn_night_alone": 1.47,
+      "F": 18.79
+     },
+     {
+      "night": "2021-04-08",
+      "images": 2,
+      "weight_share": 0.0099,
+      "signal_share": 0.0077,
+      "sn_night_alone": 1.46,
+      "F": 18.79
+     },
+     {
+      "night": "2021-04-09",
+      "images": 2,
+      "weight_share": 0.005,
+      "signal_share": 0.0034,
+      "sn_night_alone": 0.91,
+      "F": 18.83
+     },
+     {
+      "night": "2021-04-10",
+      "images": 3,
+      "weight_share": 0.0167,
+      "signal_share": 0.0138,
+      "sn_night_alone": 2.01,
+      "F": 18.74
+     },
+     {
+      "night": "2021-04-12",
+      "images": 5,
+      "weight_share": 0.0211,
+      "signal_share": 0.0233,
+      "sn_night_alone": 3.02,
+      "F": 18.6
+     },
+     {
+      "night": "2021-04-13",
+      "images": 2,
+      "weight_share": 0.0136,
+      "signal_share": 0.0116,
+      "sn_night_alone": 1.88,
+      "F": 18.75
+     },
+     {
+      "night": "2021-04-15",
+      "images": 4,
+      "weight_share": 0.0138,
+      "signal_share": 0.0144,
+      "sn_night_alone": 2.31,
+      "F": 18.7
+     },
+     {
+      "night": "2021-04-17",
+      "images": 3,
+      "weight_share": 0.0095,
+      "signal_share": 0.0097,
+      "sn_night_alone": 1.87,
+      "F": 18.75
+     },
+     {
+      "night": "2021-04-19",
+      "images": 1,
+      "weight_share": 0.0021,
+      "signal_share": 0.0026,
+      "sn_night_alone": 1.05,
+      "F": 18.82
+     },
+     {
+      "night": "2021-04-21",
+      "images": 4,
+      "weight_share": 0.0057,
+      "signal_share": 0.0024,
+      "sn_night_alone": 0.6,
+      "F": 18.85
+     },
+     {
+      "night": "2021-04-25",
+      "images": 2,
+      "weight_share": 0.003,
+      "signal_share": 0.0001,
+      "sn_night_alone": 0.03,
+      "F": 18.87
+     },
+     {
+      "night": "2021-05-01",
+      "images": 2,
+      "weight_share": 0.0063,
+      "signal_share": 0.0041,
+      "sn_night_alone": 0.98,
+      "F": 18.83
+     }
+    ]
+   },
+   "P2_offset_arcsec_from_P": [
+    0.14,
+    0.14
+   ],
+   "set": {
+    "orbits": 400,
+    "shifts": 1,
+    "shift_radius_arcsec": 0.0,
+    "extent95_arcsec_smallest_and_largest": [
+     5.03,
+     7.59
+    ],
+    "from_windows": [
+     "1",
+     "3a"
+    ]
+   },
+   "search": {
+    "sn": 18.99,
+    "r_mag": 22.46,
+    "images": 245,
+    "nights": 85,
+    "lowest_F": 18.34,
+    "lowest_F_night": "2021-02-12",
+    "lowest_R": 18.34,
+    "heaviest": {
+     "night": "2021-02-12",
+     "weight_share": 0.0402
+    },
+    "most_signal": {
+     "night": "2021-02-12",
+     "signal_share": 0.054
+    },
+    "per_night": [
+     {
+      "night": "2020-08-26",
+      "images": 2,
+      "weight_share": 0.004,
+      "signal_share": 0.0093,
+      "sn_night_alone": 2.8,
+      "F": 18.86,
+      "R": 18.86
+     },
+     {
+      "night": "2020-08-28",
+      "images": 1,
+      "weight_share": 0.002,
+      "signal_share": 0.0006,
+      "sn_night_alone": 0.27,
+      "F": 19.0,
+      "R": 19.0
+     },
+     {
+      "night": "2020-08-30",
+      "images": 4,
+      "weight_share": 0.0154,
+      "signal_share": 0.008,
+      "sn_night_alone": 1.23,
+      "F": 18.99,
+      "R": 18.99
+     },
+     {
+      "night": "2020-09-29",
+      "images": 2,
+      "weight_share": 0.0068,
+      "signal_share": 0.0044,
+      "sn_night_alone": 1.02,
+      "F": 18.97,
+      "R": 18.97
+     },
+     {
+      "night": "2020-09-30",
+      "images": 1,
+      "weight_share": 0.0012,
+      "signal_share": -0.0005,
+      "sn_night_alone": -0.25,
+      "F": 19.01,
+      "R": 19.01
+     },
+     {
+      "night": "2020-10-02",
+      "images": 1,
+      "weight_share": 0.0009,
+      "signal_share": 0.0014,
+      "sn_night_alone": 0.87,
+      "F": 18.98,
+      "R": 18.98
+     },
+     {
+      "night": "2020-10-03",
+      "images": 1,
+      "weight_share": 0.0023,
+      "signal_share": 0.0031,
+      "sn_night_alone": 1.21,
+      "F": 18.96,
+      "R": 18.96
+     },
+     {
+      "night": "2020-10-04",
+      "images": 3,
+      "weight_share": 0.0048,
+      "signal_share": 0.0033,
+      "sn_night_alone": 0.9,
+      "F": 18.98,
+      "R": 18.98
+     },
+     {
+      "night": "2020-10-06",
+      "images": 2,
+      "weight_share": 0.0046,
+      "signal_share": 0.0058,
+      "sn_night_alone": 1.64,
+      "F": 18.93,
+      "R": 18.93
+     },
+     {
+      "night": "2020-10-07",
+      "images": 1,
+      "weight_share": 0.0035,
+      "signal_share": 0.003,
+      "sn_night_alone": 0.96,
+      "F": 18.97,
+      "R": 18.97
+     },
+     {
+      "night": "2020-10-08",
+      "images": 4,
+      "weight_share": 0.0085,
+      "signal_share": 0.004,
+      "sn_night_alone": 0.83,
+      "F": 19.0,
+      "R": 19.0
+     },
+     {
+      "night": "2020-10-12",
+      "images": 2,
+      "weight_share": 0.0012,
+      "signal_share": 0.0037,
+      "sn_night_alone": 2.05,
+      "F": 18.94,
+      "R": 18.94
+     },
+     {
+      "night": "2020-10-13",
+      "images": 4,
+      "weight_share": 0.0128,
+      "signal_share": 0.0102,
+      "sn_night_alone": 1.71,
+      "F": 18.92,
+      "R": 18.92
+     },
+     {
+      "night": "2020-10-14",
+      "images": 2,
+      "weight_share": 0.0129,
+      "signal_share": 0.0134,
+      "sn_night_alone": 2.24,
+      "F": 18.86,
+      "R": 18.86
+     },
+     {
+      "night": "2020-10-15",
+      "images": 4,
+      "weight_share": 0.0264,
+      "signal_share": 0.0203,
+      "sn_night_alone": 2.38,
+      "F": 18.86,
+      "R": 18.86
+     },
+     {
+      "night": "2020-10-17",
+      "images": 4,
+      "weight_share": 0.0173,
+      "signal_share": 0.0188,
+      "sn_night_alone": 2.72,
+      "F": 18.8,
+      "R": 18.8
+     },
+     {
+      "night": "2020-10-18",
+      "images": 3,
+      "weight_share": 0.009,
+      "signal_share": 0.009,
+      "sn_night_alone": 1.81,
+      "F": 18.91,
+      "R": 18.91
+     },
+     {
+      "night": "2020-10-19",
+      "images": 4,
+      "weight_share": 0.0323,
+      "signal_share": 0.0304,
+      "sn_night_alone": 3.22,
+      "F": 18.72,
+      "R": 18.72
+     },
+     {
+      "night": "2020-10-20",
+      "images": 1,
+      "weight_share": 0.0108,
+      "signal_share": 0.0195,
+      "sn_night_alone": 3.55,
+      "F": 18.73,
+      "R": 18.73
+     },
+     {
+      "night": "2020-10-21",
+      "images": 4,
+      "weight_share": 0.0359,
+      "signal_share": 0.0175,
+      "sn_night_alone": 1.75,
+      "F": 19.01,
+      "R": 19.01
+     },
+     {
+      "night": "2020-10-22",
+      "images": 2,
+      "weight_share": 0.0174,
+      "signal_share": 0.0215,
+      "sn_night_alone": 3.1,
+      "F": 18.75,
+      "R": 18.75
+     },
+     {
+      "night": "2020-10-23",
+      "images": 4,
+      "weight_share": 0.0335,
+      "signal_share": 0.0164,
+      "sn_night_alone": 1.7,
+      "F": 19.0,
+      "R": 19.0
+     },
+     {
+      "night": "2020-10-27",
+      "images": 2,
+      "weight_share": 0.007,
+      "signal_share": -0.0002,
+      "sn_night_alone": -0.06,
+      "F": 19.07,
+      "R": 19.07
+     },
+     {
+      "night": "2020-10-28",
+      "images": 4,
+      "weight_share": 0.0193,
+      "signal_share": 0.017,
+      "sn_night_alone": 2.32,
+      "F": 18.85,
+      "R": 18.85
+     },
+     {
+      "night": "2020-10-29",
+      "images": 2,
+      "weight_share": 0.0071,
+      "signal_share": 0.0126,
+      "sn_night_alone": 2.84,
+      "F": 18.82,
+      "R": 18.82
+     },
+     {
+      "night": "2020-10-30",
+      "images": 4,
+      "weight_share": 0.0023,
+      "signal_share": 0.0033,
+      "sn_night_alone": 1.32,
+      "F": 18.95,
+      "R": 18.95
+     },
+     {
+      "night": "2020-11-02",
+      "images": 4,
+      "weight_share": 0.0084,
+      "signal_share": 0.0048,
+      "sn_night_alone": 0.99,
+      "F": 18.98,
+      "R": 18.98
+     },
+     {
+      "night": "2020-11-03",
+      "images": 1,
+      "weight_share": 0.0032,
+      "signal_share": 0.0106,
+      "sn_night_alone": 3.58,
+      "F": 18.82,
+      "R": 18.82
+     },
+     {
+      "night": "2020-11-04",
+      "images": 3,
+      "weight_share": 0.0031,
+      "signal_share": 0.0041,
+      "sn_night_alone": 1.41,
+      "F": 18.95,
+      "R": 18.95
+     },
+     {
+      "night": "2020-11-10",
+      "images": 6,
+      "weight_share": 0.0102,
+      "signal_share": 0.0124,
+      "sn_night_alone": 2.32,
+      "F": 18.86,
+      "R": 18.86
+     },
+     {
+      "night": "2020-11-12",
+      "images": 4,
+      "weight_share": 0.0346,
+      "signal_share": 0.0489,
+      "sn_night_alone": 4.99,
+      "F": 18.39,
+      "R": 18.39
+     },
+     {
+      "night": "2020-11-13",
+      "images": 2,
+      "weight_share": 0.0145,
+      "signal_share": 0.0083,
+      "sn_night_alone": 1.31,
+      "F": 18.98,
+      "R": 18.98
+     },
+     {
+      "night": "2020-11-14",
+      "images": 2,
+      "weight_share": 0.0087,
+      "signal_share": 0.0052,
+      "sn_night_alone": 1.06,
+      "F": 18.98,
+      "R": 18.98
+     },
+     {
+      "night": "2020-11-15",
+      "images": 4,
+      "weight_share": 0.0206,
+      "signal_share": 0.0195,
+      "sn_night_alone": 2.59,
+      "F": 18.82,
+      "R": 18.82
+     },
+     {
+      "night": "2020-11-16",
+      "images": 4,
+      "weight_share": 0.0146,
+      "signal_share": 0.023,
+      "sn_night_alone": 3.61,
+      "F": 18.69,
+      "R": 18.69
+     },
+     {
+      "night": "2020-11-17",
+      "images": 4,
+      "weight_share": 0.0259,
+      "signal_share": 0.0279,
+      "sn_night_alone": 3.29,
+      "F": 18.71,
+      "R": 18.71
+     },
+     {
+      "night": "2020-11-20",
+      "images": 2,
+      "weight_share": 0.0109,
+      "signal_share": 0.0046,
+      "sn_night_alone": 0.84,
+      "F": 19.01,
+      "R": 19.01
+     },
+     {
+      "night": "2020-11-23",
+      "images": 2,
+      "weight_share": 0.0153,
+      "signal_share": 0.0187,
+      "sn_night_alone": 2.88,
+      "F": 18.78,
+      "R": 18.78
+     },
+     {
+      "night": "2020-11-26",
+      "images": 2,
+      "weight_share": 0.01,
+      "signal_share": 0.0184,
+      "sn_night_alone": 3.51,
+      "F": 18.74,
+      "R": 18.74
+     },
+     {
+      "night": "2020-11-28",
+      "images": 4,
+      "weight_share": 0.0104,
+      "signal_share": 0.0066,
+      "sn_night_alone": 1.24,
+      "F": 18.97,
+      "R": 18.97
+     },
+     {
+      "night": "2020-11-29",
+      "images": 1,
+      "weight_share": 0.0018,
+      "signal_share": 0.0014,
+      "sn_night_alone": 0.64,
+      "F": 18.98,
+      "R": 18.98
+     },
+     {
+      "night": "2020-12-01",
+      "images": 1,
+      "weight_share": 0.0016,
+      "signal_share": -0.0002,
+      "sn_night_alone": -0.1,
+      "F": 19.01,
+      "R": 19.01
+     },
+     {
+      "night": "2020-12-02",
+      "images": 1,
+      "weight_share": 0.0017,
+      "signal_share": 0.0033,
+      "sn_night_alone": 1.52,
+      "F": 18.95,
+      "R": 18.95
+     },
+     {
+      "night": "2020-12-05",
+      "images": 5,
+      "weight_share": 0.007,
+      "signal_share": 0.0101,
+      "sn_night_alone": 2.29,
+      "F": 18.87,
+      "R": 18.87
+     },
+     {
+      "night": "2020-12-07",
+      "images": 2,
+      "weight_share": 0.0034,
+      "signal_share": 0.0003,
+      "sn_night_alone": 0.1,
+      "F": 19.02,
+      "R": 19.02
+     },
+     {
+      "night": "2020-12-10",
+      "images": 1,
+      "weight_share": 0.0083,
+      "signal_share": 0.0127,
+      "sn_night_alone": 2.64,
+      "F": 18.83,
+      "R": 18.83
+     },
+     {
+      "night": "2020-12-11",
+      "images": 2,
+      "weight_share": 0.0074,
+      "signal_share": 0.0105,
+      "sn_night_alone": 2.32,
+      "F": 18.86,
+      "R": 18.86
+     },
+     {
+      "night": "2020-12-12",
+      "images": 2,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 18.99,
+      "R": 18.99
+     },
+     {
+      "night": "2021-02-03",
+      "images": 3,
+      "weight_share": 0.0094,
+      "signal_share": 0.0219,
+      "sn_night_alone": 4.29,
+      "F": 18.67,
+      "R": 18.67
+     },
+     {
+      "night": "2021-02-04",
+      "images": 2,
+      "weight_share": 0.0043,
+      "signal_share": 0.0079,
+      "sn_night_alone": 2.29,
+      "F": 18.88,
+      "R": 18.88
+     },
+     {
+      "night": "2021-02-05",
+      "images": 2,
+      "weight_share": 0.0072,
+      "signal_share": 0.0054,
+      "sn_night_alone": 1.22,
+      "F": 18.96,
+      "R": 18.96
+     },
+     {
+      "night": "2021-02-06",
+      "images": 5,
+      "weight_share": 0.0256,
+      "signal_share": 0.0298,
+      "sn_night_alone": 3.54,
+      "F": 18.67,
+      "R": 18.67
+     },
+     {
+      "night": "2021-02-07",
+      "images": 6,
+      "weight_share": 0.0345,
+      "signal_share": 0.0363,
+      "sn_night_alone": 3.71,
+      "F": 18.63,
+      "R": 18.63
+     },
+     {
+      "night": "2021-02-08",
+      "images": 5,
+      "weight_share": 0.0242,
+      "signal_share": 0.0197,
+      "sn_night_alone": 2.41,
+      "F": 18.85,
+      "R": 18.85
+     },
+     {
+      "night": "2021-02-09",
+      "images": 6,
+      "weight_share": 0.0398,
+      "signal_share": 0.0487,
+      "sn_night_alone": 4.64,
+      "F": 18.44,
+      "R": 18.44
+     },
+     {
+      "night": "2021-02-10",
+      "images": 2,
+      "weight_share": 0.0105,
+      "signal_share": 0.0064,
+      "sn_night_alone": 1.19,
+      "F": 18.97,
+      "R": 18.97
+     },
+     {
+      "night": "2021-02-11",
+      "images": 5,
+      "weight_share": 0.04,
+      "signal_share": 0.0439,
+      "sn_night_alone": 4.17,
+      "F": 18.53,
+      "R": 18.53
+     },
+     {
+      "night": "2021-02-12",
+      "images": 3,
+      "weight_share": 0.0402,
+      "signal_share": 0.054,
+      "sn_night_alone": 5.12,
+      "F": 18.34,
+      "R": 18.34
+     },
+     {
+      "night": "2021-02-15",
+      "images": 5,
+      "weight_share": 0.014,
+      "signal_share": 0.0046,
+      "sn_night_alone": 0.73,
+      "F": 19.04,
+      "R": 19.04
+     },
+     {
+      "night": "2021-02-17",
+      "images": 5,
+      "weight_share": 0.0203,
+      "signal_share": 0.0158,
+      "sn_night_alone": 2.1,
+      "F": 18.89,
+      "R": 18.89
+     },
+     {
+      "night": "2021-02-18",
+      "images": 5,
+      "weight_share": 0.01,
+      "signal_share": 0.0094,
+      "sn_night_alone": 1.79,
+      "F": 18.91,
+      "R": 18.91
+     },
+     {
+      "night": "2021-02-19",
+      "images": 7,
+      "weight_share": 0.0315,
+      "signal_share": 0.0208,
+      "sn_night_alone": 2.23,
+      "F": 18.9,
+      "R": 18.9
+     },
+     {
+      "night": "2021-02-20",
+      "images": 6,
+      "weight_share": 0.0201,
+      "signal_share": 0.0192,
+      "sn_night_alone": 2.57,
+      "F": 18.82,
+      "R": 18.82
+     },
+     {
+      "night": "2021-02-21",
+      "images": 1,
+      "weight_share": 0.0007,
+      "signal_share": 0.0017,
+      "sn_night_alone": 1.24,
+      "F": 18.97,
+      "R": 18.97
+     },
+     {
+      "night": "2021-02-22",
+      "images": 4,
+      "weight_share": 0.0034,
+      "signal_share": 0.0056,
+      "sn_night_alone": 1.84,
+      "F": 18.92,
+      "R": 18.92
+     },
+     {
+      "night": "2021-02-23",
+      "images": 3,
+      "weight_share": 0.0035,
+      "signal_share": 0.0054,
+      "sn_night_alone": 1.72,
+      "F": 18.93,
+      "R": 18.93
+     },
+     {
+      "night": "2021-03-02",
+      "images": 1,
+      "weight_share": 0.001,
+      "signal_share": 0.0026,
+      "sn_night_alone": 1.52,
+      "F": 18.96,
+      "R": 18.96
+     },
+     {
+      "night": "2021-03-03",
+      "images": 5,
+      "weight_share": 0.0142,
+      "signal_share": 0.0135,
+      "sn_night_alone": 2.15,
+      "F": 18.87,
+      "R": 18.87
+     },
+     {
+      "night": "2021-03-05",
+      "images": 2,
+      "weight_share": 0.0022,
+      "signal_share": 0.0039,
+      "sn_night_alone": 1.56,
+      "F": 18.94,
+      "R": 18.94
+     },
+     {
+      "night": "2021-03-30",
+      "images": 1,
+      "weight_share": 0.0,
+      "signal_share": 0.0,
+      "sn_night_alone": 0.0,
+      "F": 18.99,
+      "R": 18.99
+     },
+     {
+      "night": "2021-04-02",
+      "images": 1,
+      "weight_share": 0.0029,
+      "signal_share": 0.0043,
+      "sn_night_alone": 1.52,
+      "F": 18.94,
+      "R": 18.94
+     },
+     {
+      "night": "2021-04-03",
+      "images": 1,
+      "weight_share": 0.0018,
+      "signal_share": 0.0028,
+      "sn_night_alone": 1.27,
+      "F": 18.96,
+      "R": 18.96
+     },
+     {
+      "night": "2021-04-04",
+      "images": 1,
+      "weight_share": 0.0055,
+      "signal_share": 0.0094,
+      "sn_night_alone": 2.41,
+      "F": 18.87,
+      "R": 18.87
+     },
+     {
+      "night": "2021-04-06",
+      "images": 1,
+      "weight_share": 0.006,
+      "signal_share": 0.0055,
+      "sn_night_alone": 1.35,
+      "F": 18.95,
+      "R": 18.95
+     },
+     {
+      "night": "2021-04-08",
+      "images": 2,
+      "weight_share": 0.0099,
+      "signal_share": 0.0077,
+      "sn_night_alone": 1.47,
+      "F": 18.94,
+      "R": 18.94
+     },
+     {
+      "night": "2021-04-09",
+      "images": 2,
+      "weight_share": 0.005,
+      "signal_share": 0.0036,
+      "sn_night_alone": 0.98,
+      "F": 18.97,
+      "R": 18.97
+     },
+     {
+      "night": "2021-04-10",
+      "images": 3,
+      "weight_share": 0.0167,
+      "signal_share": 0.0139,
+      "sn_night_alone": 2.04,
+      "F": 18.89,
+      "R": 18.89
+     },
+     {
+      "night": "2021-04-12",
+      "images": 5,
+      "weight_share": 0.0211,
+      "signal_share": 0.0238,
+      "sn_night_alone": 3.12,
+      "F": 18.74,
+      "R": 18.74
+     },
+     {
+      "night": "2021-04-13",
+      "images": 2,
+      "weight_share": 0.0136,
+      "signal_share": 0.0114,
+      "sn_night_alone": 1.86,
+      "F": 18.91,
+      "R": 18.91
+     },
+     {
+      "night": "2021-04-15",
+      "images": 4,
+      "weight_share": 0.0138,
+      "signal_share": 0.0156,
+      "sn_night_alone": 2.53,
+      "F": 18.83,
+      "R": 18.83
+     },
+     {
+      "night": "2021-04-17",
+      "images": 3,
+      "weight_share": 0.0096,
+      "signal_share": 0.0098,
+      "sn_night_alone": 1.9,
+      "F": 18.9,
+      "R": 18.9
+     },
+     {
+      "night": "2021-04-19",
+      "images": 1,
+      "weight_share": 0.0021,
+      "signal_share": 0.0025,
+      "sn_night_alone": 1.01,
+      "F": 18.97,
+      "R": 18.97
+     },
+     {
+      "night": "2021-04-21",
+      "images": 4,
+      "weight_share": 0.0057,
+      "signal_share": 0.0024,
+      "sn_night_alone": 0.61,
+      "F": 19.0,
+      "R": 19.0
+     },
+     {
+      "night": "2021-04-25",
+      "images": 2,
+      "weight_share": 0.003,
+      "signal_share": -0.0003,
+      "sn_night_alone": -0.09,
+      "F": 19.03,
+      "R": 19.03
+     },
+     {
+      "night": "2021-05-01",
+      "images": 2,
+      "weight_share": 0.0063,
+      "signal_share": 0.004,
+      "sn_night_alone": 0.96,
+      "F": 18.98,
+      "R": 18.98
+     }
+    ]
+   },
+   "back_within_10_percent": true,
+   "displaced": {
+    "n": 500,
+    "highest": 5.08,
+    "median": 2.78,
+    "as_good": 0
+   },
+   "verdict": "Holds"
+  }
+ },
+ "all_windows_published_final_orbit_no_search": {
+  "sn": 25.66,
+  "r_mag": 22.46,
+  "images": 424,
+  "nights": 154,
+  "lowest_F": 25.13,
+  "lowest_F_night": "2019-12-29",
+  "lowest_R": null,
+  "heaviest": {
+   "night": "2020-01-05",
+   "weight_share": 0.0434
+  },
+  "most_signal": {
+   "night": "2020-01-01",
+   "signal_share": 0.039
+  },
+  "per_night": [
+   {
+    "night": "2019-08-31",
+    "images": 2,
+    "weight_share": 0.0022,
+    "signal_share": 0.0002,
+    "sn_night_alone": 0.11,
+    "F": 25.68
+   },
+   {
+    "night": "2019-09-10",
+    "images": 2,
+    "weight_share": 0.0027,
+    "signal_share": 0.0031,
+    "sn_night_alone": 1.53,
+    "F": 25.61
+   },
+   {
+    "night": "2019-09-22",
+    "images": 4,
+    "weight_share": 0.0031,
+    "signal_share": 0.0057,
+    "sn_night_alone": 2.61,
+    "F": 25.55
+   },
+   {
+    "night": "2019-09-25",
+    "images": 2,
+    "weight_share": 0.0023,
+    "signal_share": 0.0038,
+    "sn_night_alone": 2.02,
+    "F": 25.59
+   },
+   {
+    "night": "2019-09-30",
+    "images": 4,
+    "weight_share": 0.0086,
+    "signal_share": 0.0041,
+    "sn_night_alone": 1.12,
+    "F": 25.67
+   },
+   {
+    "night": "2019-10-01",
+    "images": 4,
+    "weight_share": 0.0066,
+    "signal_share": 0.0086,
+    "sn_night_alone": 2.7,
+    "F": 25.52
+   },
+   {
+    "night": "2019-10-02",
+    "images": 2,
+    "weight_share": 0.0034,
+    "signal_share": 0.0055,
+    "sn_night_alone": 2.38,
+    "F": 25.56
+   },
+   {
+    "night": "2019-10-03",
+    "images": 4,
+    "weight_share": 0.0098,
+    "signal_share": 0.0075,
+    "sn_night_alone": 1.94,
+    "F": 25.59
+   },
+   {
+    "night": "2019-10-05",
+    "images": 2,
+    "weight_share": 0.0063,
+    "signal_share": 0.0054,
+    "sn_night_alone": 1.76,
+    "F": 25.6
+   },
+   {
+    "night": "2019-10-07",
+    "images": 3,
+    "weight_share": 0.0068,
+    "signal_share": 0.0016,
+    "sn_night_alone": 0.5,
+    "F": 25.71
+   },
+   {
+    "night": "2019-10-10",
+    "images": 2,
+    "weight_share": 0.0008,
+    "signal_share": 0.0001,
+    "sn_night_alone": 0.08,
+    "F": 25.67
+   },
+   {
+    "night": "2019-10-13",
+    "images": 1,
+    "weight_share": 0.001,
+    "signal_share": 0.0029,
+    "sn_night_alone": 2.38,
+    "F": 25.6
+   },
+   {
+    "night": "2019-10-16",
+    "images": 2,
+    "weight_share": 0.0023,
+    "signal_share": 0.0024,
+    "sn_night_alone": 1.27,
+    "F": 25.63
+   },
+   {
+    "night": "2019-10-22",
+    "images": 3,
+    "weight_share": 0.0011,
+    "signal_share": -0.0001,
+    "sn_night_alone": -0.06,
+    "F": 25.67
+   },
+   {
+    "night": "2019-10-23",
+    "images": 3,
+    "weight_share": 0.0039,
+    "signal_share": 0.0054,
+    "sn_night_alone": 2.21,
+    "F": 25.57
+   },
+   {
+    "night": "2019-10-25",
+    "images": 1,
+    "weight_share": 0.0005,
+    "signal_share": 0.0,
+    "sn_night_alone": 0.01,
+    "F": 25.67
+   },
+   {
+    "night": "2019-10-27",
+    "images": 1,
+    "weight_share": 0.0009,
+    "signal_share": -0.0006,
+    "sn_night_alone": -0.49,
+    "F": 25.69
+   },
+   {
+    "night": "2019-10-28",
+    "images": 1,
+    "weight_share": 0.0008,
+    "signal_share": -0.0001,
+    "sn_night_alone": -0.06,
+    "F": 25.67
+   },
+   {
+    "night": "2019-10-29",
+    "images": 2,
+    "weight_share": 0.0055,
+    "signal_share": 0.0052,
+    "sn_night_alone": 1.78,
+    "F": 25.6
+   },
+   {
+    "night": "2019-11-01",
+    "images": 2,
+    "weight_share": 0.003,
+    "signal_share": 0.0037,
+    "sn_night_alone": 1.72,
+    "F": 25.6
+   },
+   {
+    "night": "2019-11-02",
+    "images": 1,
+    "weight_share": 0.0021,
+    "signal_share": 0.0018,
+    "sn_night_alone": 0.97,
+    "F": 25.64
+   },
+   {
+    "night": "2019-11-04",
+    "images": 3,
+    "weight_share": 0.0094,
+    "signal_share": 0.0078,
+    "sn_night_alone": 2.05,
+    "F": 25.58
+   },
+   {
+    "night": "2019-11-06",
+    "images": 1,
+    "weight_share": 0.0025,
+    "signal_share": 0.0055,
+    "sn_night_alone": 2.8,
+    "F": 25.55
+   },
+   {
+    "night": "2019-11-07",
+    "images": 1,
+    "weight_share": 0.0034,
+    "signal_share": 0.0084,
+    "sn_night_alone": 3.7,
+    "F": 25.49
+   },
+   {
+    "night": "2019-11-12",
+    "images": 1,
+    "weight_share": 0.0007,
+    "signal_share": 0.0006,
+    "sn_night_alone": 0.61,
+    "F": 25.65
+   },
+   {
+    "night": "2019-11-13",
+    "images": 2,
+    "weight_share": 0.0017,
+    "signal_share": 0.0036,
+    "sn_night_alone": 2.28,
+    "F": 25.59
+   },
+   {
+    "night": "2019-12-10",
+    "images": 1,
+    "weight_share": 0.0007,
+    "signal_share": 0.0041,
+    "sn_night_alone": 3.9,
+    "F": 25.56
+   },
+   {
+    "night": "2019-12-18",
+    "images": 1,
+    "weight_share": 0.0011,
+    "signal_share": 0.0017,
+    "sn_night_alone": 1.28,
+    "F": 25.63
+   },
+   {
+    "night": "2019-12-19",
+    "images": 4,
+    "weight_share": 0.0096,
+    "signal_share": 0.0122,
+    "sn_night_alone": 3.19,
+    "F": 25.47
+   },
+   {
+    "night": "2019-12-20",
+    "images": 9,
+    "weight_share": 0.0301,
+    "signal_share": 0.0251,
+    "sn_night_alone": 3.71,
+    "F": 25.4
+   },
+   {
+    "night": "2019-12-21",
+    "images": 4,
+    "weight_share": 0.0064,
+    "signal_share": 0.0038,
+    "sn_night_alone": 1.22,
+    "F": 25.64
+   },
+   {
+    "night": "2019-12-29",
+    "images": 8,
+    "weight_share": 0.0355,
+    "signal_share": 0.038,
+    "sn_night_alone": 5.17,
+    "F": 25.13
+   },
+   {
+    "night": "2020-01-01",
+    "images": 8,
+    "weight_share": 0.0415,
+    "signal_share": 0.039,
+    "sn_night_alone": 4.91,
+    "F": 25.19
+   },
+   {
+    "night": "2020-01-02",
+    "images": 2,
+    "weight_share": 0.0015,
+    "signal_share": 0.0029,
+    "sn_night_alone": 1.9,
+    "F": 25.6
+   },
+   {
+    "night": "2020-01-03",
+    "images": 8,
+    "weight_share": 0.0226,
+    "signal_share": 0.0254,
+    "sn_night_alone": 4.34,
+    "F": 25.29
+   },
+   {
+    "night": "2020-01-04",
+    "images": 1,
+    "weight_share": 0.0057,
+    "signal_share": 0.0021,
+    "sn_night_alone": 0.72,
+    "F": 25.68
+   },
+   {
+    "night": "2020-01-05",
+    "images": 8,
+    "weight_share": 0.0434,
+    "signal_share": 0.0311,
+    "sn_night_alone": 3.84,
+    "F": 25.42
+   },
+   {
+    "night": "2020-01-06",
+    "images": 1,
+    "weight_share": 0.0005,
+    "signal_share": -0.0004,
+    "sn_night_alone": -0.51,
+    "F": 25.68
+   },
+   {
+    "night": "2020-01-13",
+    "images": 1,
+    "weight_share": 0.0004,
+    "signal_share": 0.0011,
+    "sn_night_alone": 1.43,
+    "F": 25.64
+   },
+   {
+    "night": "2020-01-14",
+    "images": 2,
+    "weight_share": 0.0035,
+    "signal_share": 0.0022,
+    "sn_night_alone": 0.95,
+    "F": 25.65
+   },
+   {
+    "night": "2020-01-16",
+    "images": 1,
+    "weight_share": 0.0061,
+    "signal_share": 0.0018,
+    "sn_night_alone": 0.58,
+    "F": 25.69
+   },
+   {
+    "night": "2020-01-19",
+    "images": 1,
+    "weight_share": 0.0042,
+    "signal_share": 0.0065,
+    "sn_night_alone": 2.59,
+    "F": 25.55
+   },
+   {
+    "night": "2020-01-23",
+    "images": 1,
+    "weight_share": 0.003,
+    "signal_share": 0.0021,
+    "sn_night_alone": 0.99,
+    "F": 25.64
+   },
+   {
+    "night": "2020-01-25",
+    "images": 1,
+    "weight_share": 0.0044,
+    "signal_share": 0.006,
+    "sn_night_alone": 2.33,
+    "F": 25.56
+   },
+   {
+    "night": "2020-01-26",
+    "images": 1,
+    "weight_share": 0.0019,
+    "signal_share": 0.0,
+    "sn_night_alone": 0.03,
+    "F": 25.68
+   },
+   {
+    "night": "2020-01-27",
+    "images": 1,
+    "weight_share": 0.0,
+    "signal_share": 0.0,
+    "sn_night_alone": 0.0,
+    "F": 25.66
+   },
+   {
+    "night": "2020-01-28",
+    "images": 2,
+    "weight_share": 0.0052,
+    "signal_share": 0.0023,
+    "sn_night_alone": 0.82,
+    "F": 25.67
+   },
+   {
+    "night": "2020-01-29",
+    "images": 2,
+    "weight_share": 0.001,
+    "signal_share": -0.0002,
+    "sn_night_alone": -0.15,
+    "F": 25.68
+   },
+   {
+    "night": "2020-01-30",
+    "images": 3,
+    "weight_share": 0.0027,
+    "signal_share": 0.0063,
+    "sn_night_alone": 3.12,
+    "F": 25.53
+   },
+   {
+    "night": "2020-01-31",
+    "images": 5,
+    "weight_share": 0.0028,
+    "signal_share": 0.0048,
+    "sn_night_alone": 2.31,
+    "F": 25.57
+   },
+   {
+    "night": "2020-02-02",
+    "images": 2,
+    "weight_share": 0.0017,
+    "signal_share": 0.0033,
+    "sn_night_alone": 2.04,
+    "F": 25.6
+   },
+   {
+    "night": "2020-02-12",
+    "images": 2,
+    "weight_share": 0.0046,
+    "signal_share": 0.0059,
+    "sn_night_alone": 2.25,
+    "F": 25.57
+   },
+   {
+    "night": "2020-02-13",
+    "images": 2,
+    "weight_share": 0.0046,
+    "signal_share": 0.0052,
+    "sn_night_alone": 1.95,
+    "F": 25.59
+   },
+   {
+    "night": "2020-02-14",
+    "images": 2,
+    "weight_share": 0.0091,
+    "signal_share": 0.0015,
+    "sn_night_alone": 0.41,
+    "F": 25.74
+   },
+   {
+    "night": "2020-02-15",
+    "images": 3,
+    "weight_share": 0.0135,
+    "signal_share": 0.0117,
+    "sn_night_alone": 2.59,
+    "F": 25.53
+   },
+   {
+    "night": "2020-02-16",
+    "images": 3,
+    "weight_share": 0.0095,
+    "signal_share": 0.0062,
+    "sn_night_alone": 1.62,
+    "F": 25.62
+   },
+   {
+    "night": "2020-02-17",
+    "images": 1,
+    "weight_share": 0.003,
+    "signal_share": 0.0047,
+    "sn_night_alone": 2.2,
+    "F": 25.58
+   },
+   {
+    "night": "2020-02-19",
+    "images": 4,
+    "weight_share": 0.0166,
+    "signal_share": 0.0222,
+    "sn_night_alone": 4.42,
+    "F": 25.3
+   },
+   {
+    "night": "2020-02-20",
+    "images": 2,
+    "weight_share": 0.0081,
+    "signal_share": 0.0085,
+    "sn_night_alone": 2.43,
+    "F": 25.54
+   },
+   {
+    "night": "2020-02-21",
+    "images": 4,
+    "weight_share": 0.0031,
+    "signal_share": 0.0046,
+    "sn_night_alone": 2.1,
+    "F": 25.58
+   },
+   {
+    "night": "2020-02-24",
+    "images": 5,
+    "weight_share": 0.0193,
+    "signal_share": 0.0236,
+    "sn_night_alone": 4.36,
+    "F": 25.3
+   },
+   {
+    "night": "2020-02-25",
+    "images": 2,
+    "weight_share": 0.0068,
+    "signal_share": 0.0046,
+    "sn_night_alone": 1.43,
+    "F": 25.63
+   },
+   {
+    "night": "2020-02-26",
+    "images": 2,
+    "weight_share": 0.0031,
+    "signal_share": 0.0047,
+    "sn_night_alone": 2.2,
+    "F": 25.58
+   },
+   {
+    "night": "2020-02-27",
+    "images": 4,
+    "weight_share": 0.0071,
+    "signal_share": 0.0089,
+    "sn_night_alone": 2.7,
+    "F": 25.52
+   },
+   {
+    "night": "2020-03-04",
+    "images": 4,
+    "weight_share": 0.0042,
+    "signal_share": 0.0055,
+    "sn_night_alone": 2.17,
+    "F": 25.57
+   },
+   {
+    "night": "2020-03-07",
+    "images": 1,
+    "weight_share": 0.0008,
+    "signal_share": 0.0035,
+    "sn_night_alone": 3.17,
+    "F": 25.58
+   },
+   {
+    "night": "2020-03-30",
+    "images": 1,
+    "weight_share": 0.003,
+    "signal_share": -0.0007,
+    "sn_night_alone": -0.32,
+    "F": 25.72
+   },
+   {
+    "night": "2020-03-31",
+    "images": 2,
+    "weight_share": 0.0039,
+    "signal_share": 0.0032,
+    "sn_night_alone": 1.3,
+    "F": 25.63
+   },
+   {
+    "night": "2020-05-04",
+    "images": 1,
+    "weight_share": 0.0013,
+    "signal_share": 0.0023,
+    "sn_night_alone": 1.66,
+    "F": 25.62
+   },
+   {
+    "night": "2020-08-26",
+    "images": 2,
+    "weight_share": 0.0022,
+    "signal_share": 0.0055,
+    "sn_night_alone": 2.99,
+    "F": 25.55
+   },
+   {
+    "night": "2020-08-28",
+    "images": 1,
+    "weight_share": 0.0011,
+    "signal_share": 0.0003,
+    "sn_night_alone": 0.21,
+    "F": 25.67
+   },
+   {
+    "night": "2020-08-30",
+    "images": 4,
+    "weight_share": 0.0085,
+    "signal_share": 0.0044,
+    "sn_night_alone": 1.23,
+    "F": 25.65
+   },
+   {
+    "night": "2020-09-29",
+    "images": 2,
+    "weight_share": 0.0038,
+    "signal_share": 0.0026,
+    "sn_night_alone": 1.07,
+    "F": 25.64
+   },
+   {
+    "night": "2020-09-30",
+    "images": 1,
+    "weight_share": 0.0007,
+    "signal_share": -0.0003,
+    "sn_night_alone": -0.27,
+    "F": 25.68
+   },
+   {
+    "night": "2020-10-02",
+    "images": 1,
+    "weight_share": 0.0005,
+    "signal_share": 0.0008,
+    "sn_night_alone": 0.89,
+    "F": 25.65
+   },
+   {
+    "night": "2020-10-03",
+    "images": 1,
+    "weight_share": 0.0013,
+    "signal_share": 0.0017,
+    "sn_night_alone": 1.24,
+    "F": 25.63
+   },
+   {
+    "night": "2020-10-04",
+    "images": 3,
+    "weight_share": 0.0027,
+    "signal_share": 0.0019,
+    "sn_night_alone": 0.93,
+    "F": 25.65
+   },
+   {
+    "night": "2020-10-06",
+    "images": 2,
+    "weight_share": 0.0025,
+    "signal_share": 0.0032,
+    "sn_night_alone": 1.63,
+    "F": 25.61
+   },
+   {
+    "night": "2020-10-07",
+    "images": 1,
+    "weight_share": 0.0019,
+    "signal_share": 0.0017,
+    "sn_night_alone": 1.01,
+    "F": 25.64
+   },
+   {
+    "night": "2020-10-08",
+    "images": 4,
+    "weight_share": 0.0047,
+    "signal_share": 0.0023,
+    "sn_night_alone": 0.88,
+    "F": 25.66
+   },
+   {
+    "night": "2020-10-12",
+    "images": 2,
+    "weight_share": 0.0006,
+    "signal_share": 0.0021,
+    "sn_night_alone": 2.08,
+    "F": 25.61
+   },
+   {
+    "night": "2020-10-13",
+    "images": 4,
+    "weight_share": 0.0071,
+    "signal_share": 0.0058,
+    "sn_night_alone": 1.76,
+    "F": 25.6
+   },
+   {
+    "night": "2020-10-14",
+    "images": 2,
+    "weight_share": 0.0071,
+    "signal_share": 0.0074,
+    "sn_night_alone": 2.26,
+    "F": 25.56
+   },
+   {
+    "night": "2020-10-15",
+    "images": 4,
+    "weight_share": 0.0145,
+    "signal_share": 0.0112,
+    "sn_night_alone": 2.38,
+    "F": 25.56
+   },
+   {
+    "night": "2020-10-17",
+    "images": 4,
+    "weight_share": 0.0095,
+    "signal_share": 0.0105,
+    "sn_night_alone": 2.76,
+    "F": 25.51
+   },
+   {
+    "night": "2020-10-18",
+    "images": 3,
+    "weight_share": 0.0049,
+    "signal_share": 0.0052,
+    "sn_night_alone": 1.89,
+    "F": 25.59
+   },
+   {
+    "night": "2020-10-19",
+    "images": 4,
+    "weight_share": 0.0178,
+    "signal_share": 0.0167,
+    "sn_night_alone": 3.21,
+    "F": 25.46
+   },
+   {
+    "night": "2020-10-20",
+    "images": 1,
+    "weight_share": 0.006,
+    "signal_share": 0.011,
+    "sn_night_alone": 3.64,
+    "F": 25.45
+   },
+   {
+    "night": "2020-10-21",
+    "images": 4,
+    "weight_share": 0.0198,
+    "signal_share": 0.0098,
+    "sn_night_alone": 1.79,
+    "F": 25.66
+   },
+   {
+    "night": "2020-10-22",
+    "images": 2,
+    "weight_share": 0.0096,
+    "signal_share": 0.012,
+    "sn_night_alone": 3.13,
+    "F": 25.48
+   },
+   {
+    "night": "2020-10-23",
+    "images": 4,
+    "weight_share": 0.0185,
+    "signal_share": 0.0094,
+    "sn_night_alone": 1.77,
+    "F": 25.66
+   },
+   {
+    "night": "2020-10-27",
+    "images": 2,
+    "weight_share": 0.0038,
+    "signal_share": -0.0,
+    "sn_night_alone": -0.02,
+    "F": 25.71
+   },
+   {
+    "night": "2020-10-28",
+    "images": 4,
+    "weight_share": 0.0106,
+    "signal_share": 0.0094,
+    "sn_night_alone": 2.34,
+    "F": 25.55
+   },
+   {
+    "night": "2020-10-29",
+    "images": 2,
+    "weight_share": 0.0039,
+    "signal_share": 0.0069,
+    "sn_night_alone": 2.83,
+    "F": 25.53
+   },
+   {
+    "night": "2020-10-30",
+    "images": 4,
+    "weight_share": 0.0013,
+    "signal_share": 0.0018,
+    "sn_night_alone": 1.34,
+    "F": 25.63
+   },
+   {
+    "night": "2020-11-02",
+    "images": 4,
+    "weight_share": 0.0046,
+    "signal_share": 0.0028,
+    "sn_night_alone": 1.07,
+    "F": 25.65
+   },
+   {
+    "night": "2020-11-03",
+    "images": 1,
+    "weight_share": 0.0017,
+    "signal_share": 0.006,
+    "sn_night_alone": 3.67,
+    "F": 25.53
+   },
+   {
+    "night": "2020-11-04",
+    "images": 3,
+    "weight_share": 0.0017,
+    "signal_share": 0.0022,
+    "sn_night_alone": 1.39,
+    "F": 25.62
+   },
+   {
+    "night": "2020-11-10",
+    "images": 6,
+    "weight_share": 0.0056,
+    "signal_share": 0.0068,
+    "sn_night_alone": 2.34,
+    "F": 25.56
+   },
+   {
+    "night": "2020-11-12",
+    "images": 4,
+    "weight_share": 0.0191,
+    "signal_share": 0.0273,
+    "sn_night_alone": 5.08,
+    "F": 25.2
+   },
+   {
+    "night": "2020-11-13",
+    "images": 2,
+    "weight_share": 0.008,
+    "signal_share": 0.0047,
+    "sn_night_alone": 1.36,
+    "F": 25.64
+   },
+   {
+    "night": "2020-11-14",
+    "images": 2,
+    "weight_share": 0.0048,
+    "signal_share": 0.0028,
+    "sn_night_alone": 1.04,
+    "F": 25.65
+   },
+   {
+    "night": "2020-11-15",
+    "images": 4,
+    "weight_share": 0.0114,
+    "signal_share": 0.0109,
+    "sn_night_alone": 2.62,
+    "F": 25.53
+   },
+   {
+    "night": "2020-11-16",
+    "images": 4,
+    "weight_share": 0.0081,
+    "signal_share": 0.0128,
+    "sn_night_alone": 3.65,
+    "F": 25.43
+   },
+   {
+    "night": "2020-11-17",
+    "images": 4,
+    "weight_share": 0.0143,
+    "signal_share": 0.0153,
+    "sn_night_alone": 3.29,
+    "F": 25.45
+   },
+   {
+    "night": "2020-11-20",
+    "images": 2,
+    "weight_share": 0.006,
+    "signal_share": 0.0025,
+    "sn_night_alone": 0.84,
+    "F": 25.67
+   },
+   {
+    "night": "2020-11-23",
+    "images": 2,
+    "weight_share": 0.0084,
+    "signal_share": 0.0104,
+    "sn_night_alone": 2.91,
+    "F": 25.5
+   },
+   {
+    "night": "2020-11-26",
+    "images": 2,
+    "weight_share": 0.0055,
+    "signal_share": 0.0103,
+    "sn_night_alone": 3.57,
+    "F": 25.46
+   },
+   {
+    "night": "2020-11-28",
+    "images": 4,
+    "weight_share": 0.0057,
+    "signal_share": 0.0036,
+    "sn_night_alone": 1.22,
+    "F": 25.64
+   },
+   {
+    "night": "2020-11-29",
+    "images": 1,
+    "weight_share": 0.001,
+    "signal_share": 0.0008,
+    "sn_night_alone": 0.66,
+    "F": 25.65
+   },
+   {
+    "night": "2020-12-01",
+    "images": 1,
+    "weight_share": 0.0009,
+    "signal_share": -0.0001,
+    "sn_night_alone": -0.09,
+    "F": 25.67
+   },
+   {
+    "night": "2020-12-02",
+    "images": 1,
+    "weight_share": 0.0009,
+    "signal_share": 0.0018,
+    "sn_night_alone": 1.56,
+    "F": 25.62
+   },
+   {
+    "night": "2020-12-05",
+    "images": 5,
+    "weight_share": 0.0039,
+    "signal_share": 0.0055,
+    "sn_night_alone": 2.27,
+    "F": 25.57
+   },
+   {
+    "night": "2020-12-07",
+    "images": 2,
+    "weight_share": 0.0018,
+    "signal_share": 0.0001,
+    "sn_night_alone": 0.07,
+    "F": 25.68
+   },
+   {
+    "night": "2020-12-10",
+    "images": 1,
+    "weight_share": 0.0046,
+    "signal_share": 0.0071,
+    "sn_night_alone": 2.67,
+    "F": 25.54
+   },
+   {
+    "night": "2020-12-11",
+    "images": 2,
+    "weight_share": 0.0041,
+    "signal_share": 0.0058,
+    "sn_night_alone": 2.33,
+    "F": 25.56
+   },
+   {
+    "night": "2020-12-12",
+    "images": 2,
+    "weight_share": 0.0,
+    "signal_share": 0.0,
+    "sn_night_alone": 0.0,
+    "F": 25.66
+   },
+   {
+    "night": "2021-02-03",
+    "images": 3,
+    "weight_share": 0.0052,
+    "signal_share": 0.0123,
+    "sn_night_alone": 4.37,
+    "F": 25.41
+   },
+   {
+    "night": "2021-02-04",
+    "images": 2,
+    "weight_share": 0.0024,
+    "signal_share": 0.0044,
+    "sn_night_alone": 2.31,
+    "F": 25.58
+   },
+   {
+    "night": "2021-02-05",
+    "images": 2,
+    "weight_share": 0.0039,
+    "signal_share": 0.0029,
+    "sn_night_alone": 1.19,
+    "F": 25.63
+   },
+   {
+    "night": "2021-02-06",
+    "images": 5,
+    "weight_share": 0.0141,
+    "signal_share": 0.0165,
+    "sn_night_alone": 3.56,
+    "F": 25.42
+   },
+   {
+    "night": "2021-02-07",
+    "images": 6,
+    "weight_share": 0.019,
+    "signal_share": 0.0205,
+    "sn_night_alone": 3.82,
+    "F": 25.38
+   },
+   {
+    "night": "2021-02-08",
+    "images": 5,
+    "weight_share": 0.0133,
+    "signal_share": 0.0112,
+    "sn_night_alone": 2.49,
+    "F": 25.54
+   },
+   {
+    "night": "2021-02-09",
+    "images": 6,
+    "weight_share": 0.022,
+    "signal_share": 0.0277,
+    "sn_night_alone": 4.79,
+    "F": 25.23
+   },
+   {
+    "night": "2021-02-10",
+    "images": 2,
+    "weight_share": 0.0058,
+    "signal_share": 0.0038,
+    "sn_night_alone": 1.28,
+    "F": 25.64
+   },
+   {
+    "night": "2021-02-11",
+    "images": 5,
+    "weight_share": 0.022,
+    "signal_share": 0.0249,
+    "sn_night_alone": 4.3,
+    "F": 25.3
+   },
+   {
+    "night": "2021-02-12",
+    "images": 3,
+    "weight_share": 0.0221,
+    "signal_share": 0.0296,
+    "sn_night_alone": 5.11,
+    "F": 25.18
+   },
+   {
+    "night": "2021-02-15",
+    "images": 5,
+    "weight_share": 0.0077,
+    "signal_share": 0.0026,
+    "sn_night_alone": 0.77,
+    "F": 25.69
+   },
+   {
+    "night": "2021-02-17",
+    "images": 5,
+    "weight_share": 0.0112,
+    "signal_share": 0.0088,
+    "sn_night_alone": 2.13,
+    "F": 25.58
+   },
+   {
+    "night": "2021-02-18",
+    "images": 5,
+    "weight_share": 0.0055,
+    "signal_share": 0.0056,
+    "sn_night_alone": 1.95,
+    "F": 25.59
+   },
+   {
+    "night": "2021-02-19",
+    "images": 7,
+    "weight_share": 0.0174,
+    "signal_share": 0.0115,
+    "sn_night_alone": 2.25,
+    "F": 25.59
+   },
+   {
+    "night": "2021-02-20",
+    "images": 6,
+    "weight_share": 0.0111,
+    "signal_share": 0.0114,
+    "sn_night_alone": 2.77,
+    "F": 25.51
+   },
+   {
+    "night": "2021-02-21",
+    "images": 1,
+    "weight_share": 0.0004,
+    "signal_share": 0.001,
+    "sn_night_alone": 1.29,
+    "F": 25.64
+   },
+   {
+    "night": "2021-02-22",
+    "images": 4,
+    "weight_share": 0.0019,
+    "signal_share": 0.0033,
+    "sn_night_alone": 1.94,
+    "F": 25.6
+   },
+   {
+    "night": "2021-02-23",
+    "images": 3,
+    "weight_share": 0.0019,
+    "signal_share": 0.003,
+    "sn_night_alone": 1.72,
+    "F": 25.61
+   },
+   {
+    "night": "2021-03-02",
+    "images": 1,
+    "weight_share": 0.0006,
+    "signal_share": 0.0014,
+    "sn_night_alone": 1.47,
+    "F": 25.63
+   },
+   {
+    "night": "2021-03-03",
+    "images": 5,
+    "weight_share": 0.0078,
+    "signal_share": 0.0078,
+    "sn_night_alone": 2.27,
+    "F": 25.56
+   },
+   {
+    "night": "2021-03-05",
+    "images": 2,
+    "weight_share": 0.0012,
+    "signal_share": 0.0022,
+    "sn_night_alone": 1.64,
+    "F": 25.62
+   },
+   {
+    "night": "2021-03-30",
+    "images": 1,
+    "weight_share": 0.0,
+    "signal_share": 0.0,
+    "sn_night_alone": 0.0,
+    "F": 25.66
+   },
+   {
+    "night": "2021-04-02",
+    "images": 1,
+    "weight_share": 0.0016,
+    "signal_share": 0.0023,
+    "sn_night_alone": 1.48,
+    "F": 25.62
+   },
+   {
+    "night": "2021-04-03",
+    "images": 1,
+    "weight_share": 0.001,
+    "signal_share": 0.0016,
+    "sn_night_alone": 1.31,
+    "F": 25.63
+   },
+   {
+    "night": "2021-04-04",
+    "images": 1,
+    "weight_share": 0.003,
+    "signal_share": 0.0052,
+    "sn_night_alone": 2.41,
+    "F": 25.57
+   },
+   {
+    "night": "2021-04-06",
+    "images": 1,
+    "weight_share": 0.0033,
+    "signal_share": 0.0028,
+    "sn_night_alone": 1.25,
+    "F": 25.63
+   },
+   {
+    "night": "2021-04-08",
+    "images": 2,
+    "weight_share": 0.0054,
+    "signal_share": 0.0041,
+    "sn_night_alone": 1.43,
+    "F": 25.62
+   },
+   {
+    "night": "2021-04-09",
+    "images": 2,
+    "weight_share": 0.0027,
+    "signal_share": 0.0022,
+    "sn_night_alone": 1.06,
+    "F": 25.64
+   },
+   {
+    "night": "2021-04-10",
+    "images": 3,
+    "weight_share": 0.0092,
+    "signal_share": 0.0076,
+    "sn_night_alone": 2.04,
+    "F": 25.58
+   },
+   {
+    "night": "2021-04-12",
+    "images": 5,
+    "weight_share": 0.0116,
+    "signal_share": 0.0136,
+    "sn_night_alone": 3.23,
+    "F": 25.46
+   },
+   {
+    "night": "2021-04-13",
+    "images": 2,
+    "weight_share": 0.0075,
+    "signal_share": 0.0069,
+    "sn_night_alone": 2.06,
+    "F": 25.58
+   },
+   {
+    "night": "2021-04-15",
+    "images": 4,
+    "weight_share": 0.0076,
+    "signal_share": 0.0088,
+    "sn_night_alone": 2.58,
+    "F": 25.53
+   },
+   {
+    "night": "2021-04-17",
+    "images": 3,
+    "weight_share": 0.0053,
+    "signal_share": 0.0053,
+    "sn_night_alone": 1.86,
+    "F": 25.59
+   },
+   {
+    "night": "2021-04-19",
+    "images": 1,
+    "weight_share": 0.0012,
+    "signal_share": 0.0013,
+    "sn_night_alone": 1.01,
+    "F": 25.64
+   },
+   {
+    "night": "2021-04-21",
+    "images": 4,
+    "weight_share": 0.0031,
+    "signal_share": 0.0015,
+    "sn_night_alone": 0.68,
+    "F": 25.66
+   },
+   {
+    "night": "2021-04-25",
+    "images": 2,
+    "weight_share": 0.0017,
+    "signal_share": 0.0001,
+    "sn_night_alone": 0.04,
+    "F": 25.68
+   },
+   {
+    "night": "2021-05-01",
+    "images": 2,
+    "weight_share": 0.0035,
+    "signal_share": 0.0024,
+    "sn_night_alone": 1.04,
+    "F": 25.64
+   }
+  ]
+ }
+}

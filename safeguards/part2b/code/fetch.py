@@ -23,7 +23,7 @@ def listing(name):
     if os.path.exists(fn): return json.load(open(fn))
     A22 = name == 'A22'; step = 3. if A22 else 8.; w = [x for v in o['windows'].values() for x in v]; lo, hi = min(a for a, _ in w), max(b for _, b in w)
     d = np.unique(np.concatenate([np.arange(a + step / 2, b + step / 2, step) for a, b in w])) if A22 or name == 'A13' else np.arange(lo + 4, hi + 4, 8.)
-    d = d[(d + o['mj0']) > 58190]; ra, de = places(name, o['mj0'] + d); s = np.array([(known.sun_state(j)[0][0] - known.eph()[0, 3].compute(j) / known.AU) for j in o['mj0'] + 2400000.5 + d]); up = (known.sky2unit(ra, de).reshape(3, -1).T if known.sky2unit(ra, de).shape[0] == 3 else known.sky2unit(ra, de)); up = (up * s).sum(1) / np.linalg.norm(s, axis=1) < np.cos(np.deg2rad(70)); q = [(a, b, c) for a, b, c, u_ in zip(d, ra, de, up) if u_ or A22]
+    d = d[(d + o['mj0']) > 58190]; ra, de = places(name, o['mj0'] + d); s = np.array([(known.sun_state(j)[0][0] - known.eph()[0, 3].compute(j) / known.AU) for j in o['mj0'] + 2400000.5 + d]); up = (known.sky2unit(ra, de).reshape(3, -1).T if known.sky2unit(ra, de).shape[0] == 3 else known.sky2unit(ra, de)); up = (up * s).sum(1) / np.linalg.norm(s, axis=1) < np.cos(np.deg2rad(70)); q = [(a, b, c) for a, b, c, u_ in zip(d, ra, de, up) if u_ or A22 or name == 'A13']
     def one(a):
         c = Path(DL + f'lists/q_{name}_{a[0]:.1f}.csv'); t = o['mj0'] + a[0] + 2400000.5
         if not c.exists(): c.write_bytes(get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', dict(POS=f'{a[1]:.5f},{a[2]:.5f}', ct='csv', WHERE=f'obsjd>{t - step / 2 - .01:.4f} AND obsjd<{t + step / 2 + .01:.4f}')))

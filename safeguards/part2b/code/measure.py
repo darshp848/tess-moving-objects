@@ -11,7 +11,7 @@ src = open(DL + 'ref/years.py').read(); ns = dict(np=np, orbit=orbit); exec(comp
 cur = threading.local(); Z.get = lambda url, *a, **k: types.SimpleNamespace(content=(cur.r['psf'] if 'psf' in url else cur.r['diff']).tobytes())
 
 
-CLIP = [True]
+CLIP = [True]; SH = Z.shift
 def one(r, inj=None):
     c = DL + f"raw/{name}_{r['image']}.npz"
     if not os.path.exists(c): return 'not fetched'
@@ -145,13 +145,13 @@ for w, (ch, rw) in sets.items():
     for r in rw: by.setdefault(int(r['t']), []).append(r)
     hv = q0['heaviest']['night']; from astropy.time import Time; hk = next(k for k in by if Time(float(k), format='mjd').iso[:10] == hv)
     W = q0['per_night']; wsh = q0['heaviest']['weight_share']; full = q0['sn']; ma = q0['r_mag']
-    for kind in ('a', 'b', 'b without the single-image limit', 'b without the single-image limit, scaled again'):
-        CLIP[0] = len(kind) == 1
+    for kind in ('a', 'a, cubic interpolation of the PSF', 'b', 'b without the single-image limit', 'b without the single-image limit, scaled again'):
+        CLIP[0] = 'without' not in kind; Z.shift = (lambda x, d, order: SH(x, d, order=3)) if 'cubic' in kind else SH
         # (b): S/N = flux * share * sqrt(total weight) = 9; the even source of flux f0 has S/N full = f0 * sqrt(total weight)
-        mag = ma if kind == 'a' else ma - 2.5 * np.log10(9 / full / wsh) if 'again' not in kind else mag - 2.5 * np.log10(9 / max(np.mean([t['sn'] for t in res['tests'][-3:]]), 1))
-        inj = [(mag, off) if kind == 'a' or int(r['t']) == hk else None for r in rw]; ct = cutouts(rw, inj); ok = [i for i, c in enumerate(ct) if not isinstance(c, str)]; r2, c2 = [rw[i] for i in ok], [ct[i] for i in ok]
+        mag = ma if kind[0] == 'a' else ma - 2.5 * np.log10(9 / full / wsh) if 'again' not in kind else mag - 2.5 * np.log10(9 / max(np.mean([t['sn'] for t in res['tests'][-3:]]), 1))
+        inj = [(mag, off) if kind[0] == 'a' or int(r['t']) == hk else None for r in rw]; ct = cutouts(rw, inj); ok = [i for i, c in enumerate(ct) if not isinstance(c, str)]; r2, c2 = [rw[i] for i in ok], [ct[i] for i in ok]
         if name == 'A13': c2 = cap(c2)
         FF = dict(frame=fr, t0=fr['t0'], chain=ch, chain_z=np.zeros(len(ch))); F = fit(FF, r2, c2); F.sums(np.linalg.solve(F.L, (ch - F.mu).T).T, np.ones(len(r2), bool)); clear = main['windows'][w]['displaced']['highest']; ext = main['windows'][w]['set']['extent95_arcsec_smallest_and_largest'][1]
         for d in pl:
-            q = search(F, r2, d); v = verdict(q, clear, ext / 2); res['tests'].append(dict(window=w, kind=kind, place_arcsec_E_N=[round(float(x), 1) for x in d], r_mag=round(float(mag), 2), night=hv if kind != 'a' else 'all', sn=q['sn'], lowest_F=q['lowest_F'], lowest_F_night=q['lowest_F_night'], lowest_R=q['lowest_R'], most_signal=q['most_signal'], verdict=v)); say(name, w, res['tests'][-1])
+            q = search(F, r2, d); v = verdict(q, clear, ext / 2); res['tests'].append(dict(window=w, kind=kind, place_arcsec_E_N=[round(float(x), 1) for x in d], r_mag=round(float(mag), 2), night=hv if kind[0] != 'a' else 'all', sn=q['sn'], lowest_F=q['lowest_F'], lowest_F_night=q['lowest_F_night'], lowest_R=q['lowest_R'], most_signal=q['most_signal'], verdict=v)); say(name, w, res['tests'][-1])
         json.dump(res, open(fn, 'w'), indent=1)

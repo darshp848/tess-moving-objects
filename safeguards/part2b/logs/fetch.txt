@@ -1,0 +1,129 @@
+    54s A21 list 10 / 82 101
+   111s A21 list 20 / 82 118
+   166s A21 list 30 / 82 153
+   181s A21 list 40 / 82 337
+   208s A21 list 50 / 82 522
+   230s A21 list 60 / 82 591
+   276s A21 list 70 / 82 708
+   313s A21 list 80 / 82 747
+   324s A21 listed 755 kept 309 {'seed': 39, 'F1': 44, 'F2': 66, 'F3': 160}
+   435s A21 cutouts 25 / 309 had, new, failed [0, 25, 0]
+   435s A21 cutouts 50 / 309 had, new, failed [0, 50, 0]
+   520s A21 cutouts 75 / 309 had, new, failed [0, 75, 0]
+   778s A21 cutouts 100 / 309 had, new, failed [0, 100, 0]
+     8s A21 cutouts 125 / 309 had, new, failed [124, 0, 1] {503: (5, 0.1)}
+     8s A21 finished; failed 1
+    31s A22 list 10 / 35 63
+    71s A22 list 20 / 35 102
+    99s A22 list 30 / 35 108
+   112s A22 listed 121 kept 121 {'seed': 31, 'F1': 43, 'F2': 47}
+   320s A22 cutouts 25 / 121 had, new, failed [0, 14, 11] {503: (16, 0.1), 'ReadTimeout': (63, 9.2), 'ok': (176, 3.0)}
+   376s A22 cutouts 100 / 121 had, new, failed [0, 85, 15] {503: (3, 0.1), 'ReadTimeout': (15, 11.0), 'ok': (32, 0.7)}
+   493s A22 finished; failed 23
+   555s A11 list 10 / 84 158
+   568s A11 list 20 / 84 303
+   585s A11 list 30 / 84 407
+   174s A22 cutouts 25 / 121 had, new, failed [14, 0, 11] {'ReadTimeout': (57, 9.5), 'ok': (5, 7.8), 503: (13, 0.1)}
+   263s A22 cutouts 100 / 121 had, new, failed [85, 1, 14] {'ReadTimeout': (28, 9.8), 'ok': (3, 11.6)}
+    78s A22 cutouts 25 / 121 had, new, failed [14, 11, 0] {'ok': (24, 10.3), 'ReadTimeout': (5, 6.3), 503: (3, 0.2)}
+    78s A22 cutouts 50 / 121 had, new, failed [38, 12, 0] {'ok': (1, 8.9)}
+    97s A22 cutouts 100 / 121 had, new, failed [86, 14, 0] {'ok': (6, 11.2)}
+   136s A22 finished; failed 0
+   136s A21 cutouts 25 / 309 had, new, failed [25, 0, 0] {'ok': (13, 10.0)}
+   192s A21 cutouts 125 / 309 had, new, failed [124, 0, 1] {500: (5, 9.8)}
+   192s A21 finished; failed 1
+   192s A22 finished; failed 0
+     1s A11 list 10 / 84 158
+     1s A11 list 20 / 84 303
+     1s A11 list 30 / 84 407
+    30s A11 list 40 / 84 497
+    46s A11 list 50 / 84 560
+    83s A11 list 60 / 84 620
+   104s A11 list 70 / 84 681
+   157s A11 list 80 / 84 693
+   179s A11 listed 704 kept 559 {'seed': 79, 'F1': 67, 'F2': 179, 'F3': 150, 'F4': 84}
+   189s A11 cutouts 25 / 559 had, new, failed [0, 25, 0] {'ReadTimeout': (2, 6.2), 'ok': (96, 7.3)}
+   194s A11 cutouts 50 / 559 had, new, failed [0, 50, 0] {'ok': (49, 0.4)}
+   269s A11 cutouts 75 / 559 had, new, failed [0, 74, 1] {'ok': (54, 5.2), 503: (10, 0.1)}
+   314s A11 cutouts 100 / 559 had, new, failed [0, 98, 2] {'ok': (104, 1.5), 503: (2, 0.1)}
+   331s A11 cutouts 125 / 559 had, new, failed [0, 123, 2] {'ok': (41, 1.6), 500: (10, 0.2)}
+   333s A11 cutouts 150 / 559 had, new, failed [0, 146, 4] {'ok': (13, 1.6)}
+   359s A11 cutouts 175 / 559 had, new, failed [0, 171, 4] {'ok': (41, 2.5)}
+   402s A11 cutouts 200 / 559 had, new, failed [0, 196, 4] {'ok': (50, 3.3)}
+   459s A11 cutouts 225 / 559 had, new, failed [0, 221, 4] {'ok': (77, 3.0)}
+   473s A11 cutouts 250 / 559 had, new, failed [0, 246, 4] {'ok': (22, 2.1)}
+   493s A11 cutouts 275 / 559 had, new, failed [0, 271, 4] {'ok': (49, 1.9), 503: (5, 0.1)}
+   497s A11 cutouts 300 / 559 had, new, failed [0, 296, 4] {'ok': (41, 0.4)}
+   503s A11 cutouts 325 / 559 had, new, failed [0, 321, 4] {'ok': (51, 0.4)}
+   538s A11 cutouts 350 / 559 had, new, failed [0, 346, 4] {'ok': (49, 2.9)}
+   572s A11 cutouts 375 / 559 had, new, failed [0, 371, 4] {'ok': (56, 2.1)}
+   621s A11 cutouts 400 / 559 had, new, failed [0, 396, 4] {'ok': (50, 4.1)}
+   640s A11 cutouts 425 / 559 had, new, failed [0, 420, 5] {'ok': (81, 0.9), 500: (5, 0.3)}
+   642s A11 cutouts 450 / 559 had, new, failed [0, 445, 5] {'ok': (15, 0.7)}
+   647s A11 cutouts 475 / 559 had, new, failed [0, 470, 5] {'ok': (48, 0.4)}
+   653s A11 cutouts 500 / 559 had, new, failed [0, 495, 5] {'ok': (50, 0.4)}
+   658s A11 cutouts 525 / 559 had, new, failed [0, 520, 5] {'ok': (50, 0.4)}
+   663s A11 cutouts 550 / 559 had, new, failed [0, 545, 5] {'ok': (48, 0.4)}
+   675s A11 finished; failed 5
+   702s A13 list 10 / 56 80
+   718s A13 list 20 / 56 489
+   765s A13 list 30 / 56 530
+   777s A13 list 40 / 56 711
+   809s A13 list 50 / 56 852
+   814s A13 listed 900 kept 479 {'1': 105, '3a': 76, '3b': 298}
+   843s A13 cutouts 25 / 479 had, new, failed [0, 24, 1] {'ok': (126, 4.9), 'ReadTimeout': (9, 6.3), 503: (8, 0.1)}
+   864s A13 cutouts 50 / 479 had, new, failed [0, 47, 3] {'ok': (47, 1.7), 503: (8, 0.1)}
+   878s A13 cutouts 75 / 479 had, new, failed [0, 72, 3] {'ok': (61, 0.9)}
+   888s A13 cutouts 100 / 479 had, new, failed [0, 97, 3] {'ok': (36, 1.1)}
+   895s A13 cutouts 125 / 479 had, new, failed [0, 122, 3] {'ok': (52, 0.5)}
+   905s A13 cutouts 150 / 479 had, new, failed [0, 146, 4] {'ok': (60, 0.5), 500: (5, 0.3), 503: (2, 0.1)}
+   911s A13 cutouts 175 / 479 had, new, failed [0, 170, 5] {'ok': (44, 0.5), 503: (3, 0.1)}
+   931s A13 cutouts 200 / 479 had, new, failed [0, 193, 7] {'ok': (44, 1.4), 503: (15, 0.1)}
+   945s A13 cutouts 225 / 479 had, new, failed [0, 217, 8] {'ok': (47, 0.7), 503: (10, 0.1)}
+   961s A13 cutouts 250 / 479 had, new, failed [0, 241, 9] {'ok': (44, 1.3), 503: (9, 0.1)}
+   968s A13 cutouts 275 / 479 had, new, failed [0, 266, 9] {'ok': (49, 0.6)}
+   975s A13 cutouts 300 / 479 had, new, failed [0, 291, 9] {'ok': (47, 0.6)}
+  1002s A13 cutouts 325 / 479 had, new, failed [0, 307, 18] {'ok': (58, 0.5), 500: (40, 0.2), 503: (7, 0.1)}
+  1005s A13 cutouts 350 / 479 had, new, failed [0, 332, 18] {'ok': (24, 0.6)}
+  1011s A13 cutouts 375 / 479 had, new, failed [0, 357, 18] {'ok': (53, 0.4)}
+  1017s A13 cutouts 400 / 479 had, new, failed [0, 382, 18] {'ok': (47, 0.6)}
+  1024s A13 cutouts 425 / 479 had, new, failed [0, 407, 18] {'ok': (52, 0.5)}
+  1028s A13 cutouts 450 / 479 had, new, failed [0, 432, 18] {'ok': (49, 0.4)}
+  1035s A13 cutouts 475 / 479 had, new, failed [0, 457, 18] {'ok': (51, 0.5)}
+  1036s A13 finished; failed 18
+  1036s A11 cutouts 25 / 559 had, new, failed [25, 0, 0] {'ok': (6, 0.5)}
+  1086s A11 cutouts 150 / 559 had, new, failed [148, 0, 2] {'ReadTimeout': (5, 6.3), 500: (31, 0.3)}
+  1086s A11 finished; failed 3
+  1087s A13 cutouts 25 / 479 had, new, failed [24, 1, 0] {'ok': (2, 0.6)}
+  1121s A13 cutouts 50 / 479 had, new, failed [47, 3, 0] {'ok': (14, 1.3), 500: (22, 0.3), 'ReadTimeout': (8, 6.3)}
+  1148s A13 cutouts 150 / 479 had, new, failed [146, 3, 1] {500: (36, 0.3)}
+     8s A13 list 10 / 69 97
+     8s A13 list 20 / 69 460
+     8s A13 list 30 / 69 534
+    52s A13 list 40 / 69 566
+    52s A13 list 50 / 69 702
+    52s A13 list 60 / 69 823
+    52s A13 listed 950 kept 498 {'1': 105, '3a': 87, '3b': 306}
+    62s A13 cutouts 25 / 498 had, new, failed [15, 10, 0] {'ReadTimeout': (3, 6.2), 500: (4, 0.2), 'ok': (43, 4.8)}
+    67s A13 cutouts 150 / 498 had, new, failed [139, 10, 1] {500: (5, 0.3), 'ok': (7, 1.5)}
+    67s A13 cutouts 200 / 498 had, new, failed [180, 19, 1] {'ok': (1, 0.8)}
+    91s A13 cutouts 350 / 498 had, new, failed [321, 19, 10] {500: (41, 0.3)}
+    91s A13 finished; failed 10
+   100s A11 cutouts 150 / 559 had, new, failed [148, 0, 2] {500: (15, 0.3)}
+   100s A11 finished; failed 3
+   113s A21 cutouts 125 / 309 had, new, failed [124, 0, 1] {500: (5, 1.1)}
+   113s A21 finished; failed 1
+   151s A13 cutouts 150 / 498 had, new, failed [149, 0, 1] {500: (34, 0.3), 'ReadTimeout': (6, 6.3)}
+   230s A13 cutouts 350 / 498 had, new, failed [340, 0, 10] {500: (80, 0.3)}
+   230s A13 finished; failed 10
+   273s A11 cutouts 150 / 559 had, new, failed [148, 0, 2] {'ReadTimeout': (3, 6.3), 500: (33, 0.3)}
+   274s A11 finished; failed 3
+   318s A21 cutouts 125 / 309 had, new, failed [124, 0, 1] {500: (12, 0.9)}
+   318s A21 finished; failed 1
+   368s A13 cutouts 150 / 498 had, new, failed [149, 0, 1] {'ReadTimeout': (9, 6.3), 500: (39, 0.3), 503: (3, 0.1)}
+   441s A13 cutouts 350 / 498 had, new, failed [340, 0, 10] {500: (69, 0.2)}
+   441s A13 finished; failed 10
+   478s A11 cutouts 150 / 559 had, new, failed [148, 0, 2] {500: (36, 0.3)}
+   479s A11 finished; failed 3
+   525s A21 cutouts 125 / 309 had, new, failed [124, 0, 1] {500: (12, 1.1)}
+   525s A21 finished; failed 1

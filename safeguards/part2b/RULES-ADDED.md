@@ -14,3 +14,8 @@
 24 December 2026, 17:26 UTC. Two additions, still before any S/N (only image lists are arriving).
 - The set follows each published test: A21 and A11 400 orbits with shifts up to 1.5 arcsec and 200 displaced sets; A22 3,000 orbits, no shifts, 300 displaced sets at 15 to 60 arcsec; A13 400 orbits, no shifts, 500 displaced sets at 25 to 95 arcsec (published: 2,000 at 25 to 170; the cutouts here are smaller).
 - The published cuts mask every pixel beyond 5 sigma (A22: 6 sigma) in a single image. A false source in one night may be removed by that limit alone. So planted test (b) is run twice: with the limit, as published, and without it, scaled to a full sum of about 9. The second one tests the removal of nights.
+
+24 December 2026, 18:25 UTC. After a look at the planted tests of A21, A22 and A11 and the first run of A13. Three entries.
+- The even planted sources (a) come back 10 to 20% fainter in S/N than the objects themselves, at every sum. Suspected cause: the published loader moves the PSF by a fraction of a pixel with linear interpolation, which blurs it. So (a) is run a second time with cubic interpolation, same places, same flux. Both are reported. The first result is not taken back.
+- A13: my image list left out days with less than 70 deg to the Sun; the published list did not. 22 images were missing and window 3a had 68 images against 86. The list is made again without that limit and A13 is measured again. First run, for the record: 3a S/N 9.37, lowest 8.38; 3b 18.87, lowest 18.24 (18 images not fetched).
+- A few images got no answer at the first look (A21 1, A11 3). If they arrive, the object is measured again and the change is given.
