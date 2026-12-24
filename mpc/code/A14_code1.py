@@ -19,7 +19,7 @@ C13 = list(range(1147808, 1147818)); C14 = list(range(1148015, 1148025))
 CX = [1149811, 1149812, 1149815, 1149816, 1158821, 1158822, 1158823]
 BOK = {'ksb_181212_094433': '90prime-84640022-CCD3', 'ksb_181213_075822': '90prime-84650074-CCD3',
        'ksb_181214_061717': '90prime-84660056-CCD3'}
-PLACE = {}
+PLACE = {}; EXT = {}
 for i in C13: PLACE[str(i)] = (28.9812, 16.7436, '2009-12-13T06:36')
 for i in C14: PLACE[str(i)] = (28.9576, 16.7378, '2009-12-14T05:28')
 PLACE['ksb_181212_094433'] = (94.7059, 48.0272, None)
@@ -57,9 +57,10 @@ def load(fid):
         f['hardmask'] = mask
         f['x0'], f['y0'], f['nx'], f['ny'] = 0, 0, d.shape[1], d.shape[0]
     else:
-        hd = fits.open(W+'cfht/%s.fits' % fid); h0, h1 = hd[0].header, hd['ccd35'].header
-        d = hd['ccd35'].data.astype(float)
-        f.update(gain=float(h1['GAIN']), chip='ccd35', stn='T14', band=h0['FILTER'], start=h0['DATE-OBS']+'T'+h0['UTC-OBS'].strip().zfill(11),
+        ext = EXT.get(fid, 'ccd35')      # EXT: other chips, only for the asteroid test
+        hd = fits.open(W+'cfht/%s.fits' % fid); h0, h1 = hd[0].header, hd[ext].header
+        d = hd[ext].data.astype(float)
+        f.update(gain=float(h1['GAIN']), chip=ext, stn='T14', band=h0['FILTER'], start=h0['DATE-OBS']+'T'+h0['UTC-OBS'].strip().zfill(11),
                  exp=float(h0['EXPTIME']), program=h0['RUNID'].strip(), expnum=str(h0['EXPNUM']), scale=0.187,
                  url='https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/%sp.fits.fz&CIRCLE=28.97 16.74 0.09' % fid, order=(1, 2))
         mask = ~np.isfinite(d) | (d <= 1) | (d > 0.9*h1.get('SATURATE', 65535))
@@ -266,7 +267,7 @@ def prepare(fid):
     hl, _ = sep.flux_radius(dd, ob['x'], ob['y'], np.full(len(ob), 12/f['scale']/2.5*0.5), 0.5, mask=f['mask'], normflux=ob['flux'])
     ny, nx = dd.shape
     gx, gy = f['wcs'].all_world2pix(G['ra'], G['dec'], 0)
-    if not bok:   # first guess of the affine part of the header's error, from the stars of 1148019 (same chip); refined per frame below
+    if f['chip'] == 'ccd35':   # first guess of the affine part of the header's error, from the stars of 1148019 (same chip); refined per frame below
         gx, gy = MX[0]+MX[1]*gx+MX[2]*gy, MY[0]+MY[1]*gx+MY[2]*gy
     near = (gx > -200) & (gx < nx+200) & (gy > -200) & (gy < ny+200)
     sel = near & (G['g'] < 20.9)
@@ -449,3 +450,198 @@ if __name__ == '__main__':
             print(fid, {k: (round(v, 3) if isinstance(v, float) else v) for k, v in o.items() if k in ('fwhm', 'n_gaia', 'order', 'rmsx', 'rmsy', 'off_e', 'off_n', 'sn', 'width', 'cr_max', 'edge_px', 'second', 'mag', 'error', 'nmask', 'votes')}, flush=True)
         except Exception as ex:
             import traceback; traceback.print_exc(); print(fid, 'ERROR', ex, flush=True)
+
+
+# --- helper scripts, kept here as text: empty-place test, asteroid test (roids.py), json writer (assemble.py) ---
+# ===== other.py =====
+#| import sys,json,pickle; sys.path.insert(0,'/home/user/tess-moving-objects/mpc/code')
+#| import A14_code1 as M, __main__
+#| __main__.PSF=M.PSF
+#| import numpy as np
+#| W=M.W; mode=sys.argv[1]
+#| if mode=='bok': tgt=list(M.BOK); oth={k:k[4:10] for k in M.BOK}
+#| else:
+#|     b=mode
+#|     z={'z':(range(1147808,1147813),range(1148020,1148025),(1149810,1149811,1149812,1149813),()),'r':(range(1147813,1147818),range(1148015,1148020),(1149815,1149816),(1158821,1158822,1158823))}[b]
+#|     nn=('2009-12-13','2009-12-14','2009-12-19','2010-01-08'); oth={str(i):n for n,g in zip(nn,z) for i in g}; tgt=[str(i) for g in z[:2] for i in g]
+#| T={t:json.load(open(W+f'out/{t}.json')) for t in tgt}; res={t:[] for t in tgt}
+#| for o,n in oth.items():
+#|     f=pickle.load(open(W+f'out/{o}.pkl','rb')); zo=f.get('zp') or {}
+#|     for t in tgt:
+#|         if 'ra' not in T[t] or oth[t]==n: continue
+#|         e=M.empty(f,T[t]['ra'],T[t]['dec']); zt=T[t]['zp'] or {}
+#|         e.update(image=o,date=n)
+#|         if e['on_chip'] and zo.get('zp') and zt.get('zp'):
+#|             e['sn_object_would_have']=T[t]['flux']*10**(.4*(zo['zp']-zt['zp']))/e['sd']; e['depth_ok']=bool(e['sn_object_would_have']>=5)
+#|         res[t].append(e)
+#| json.dump(res,open(W+f'out/other_{mode}.js','w'),indent=1,default=float)
+#| for t in tgt: print(t,[(e['image'][-7:],round(e.get('sn_max',-9),1),round(e.get('sn0',-9),1),round(e.get('sn_object_would_have',-1),1), round(e['edge']),round(e.get('width') or 0,2)) for e in res[t]])
+# ===== roids.py =====
+#| import sys,json,os; sys.path.insert(0,'/home/user/tess-moving-objects/mpc/code')
+#| import A14_code1 as M, numpy as np, pickle, __main__
+#| from astropy.io import fits
+#| from astropy.time import Time
+#| __main__.PSF=M.PSF; W=M.W
+#| hz=json.load(open(W+'cat/hz.json')); out=[]
+#| def one(f,ra,dec,rE,rN,name,image,su,V,rad_as=1.5):
+#|     S=f['st']; t=M.tie(S[:,0],S[:,1],S[:,2],S[:,3],S[:,4],f['orders'],*np.median(S[:,:2],0)); X,Y=M.tan(ra,dec,f['r0'],f['d0'])
+#|     x,y=[v[0] for v in M.invert(t,X,Y,*np.median(S[:,:2],0))]; l=f['lim']; edge=min(x-l[0],l[1]-x,y-l[2],l[3]-y)
+#|     if edge<15: print(image,name,'off chip',round(edge)); return
+#|     rad=max(1.5*f['fwhm'],4); g=np.arange(-rad_as,rad_as+.01,f['scale'])/f['scale']
+#|     b=max((M.forced(f,f['psf'],x+a,y+c,rad),x+a,y+c) for a in g for c in g)
+#|     q=M.fitstar(f,f['psf'],b[1],b[2],rad,flat=False); qw=M.fitstar(f,f['psf'],b[1],b[2],rad,width=True)
+#|     bl=M.blanks(f,x,y,150); sd=M.scatter(np.array([M.forced(f,f['psf'],a,c,rad) for a,c in bl]))[0]
+#|     t=M.tie(S[:,0],S[:,1],S[:,2],S[:,3],S[:,4],f['orders'],q['x'],q['y']); dE,dN=t['X']-float(X),t['Y']-float(Y)
+#|     sn=q['flux']/sd; e=np.sqrt((f['fwhm']*f['scale']/2.35/sn*1.2)**2+.02**2+t['sx']**2); r=np.hypot(rE,rN)/3600
+#|     al=(dE*rE+dN*rN)/3600/r; es=np.hypot(e,0) ; dt=al/r
+#|     o=dict(image=image,name=name,stn=f['stn'],chip=f['chip'],utc_mid=f['mid'].isot+'Z',V_jpl=V,dra=round(dE,4),ddec=round(dN,4),err_arcsec=round(float(e),4),jpl_3sigma_ra_dec=su,sn=round(float(sn),1),width_ratio=round(qw['w'],2),n_gaia=t['n'],
+#|       rate_arcsec_h=round(r*3600,2),time_offset_s=round(float(dt),1),time_error_detectable_s=round(float(np.hypot(3*e,(max(su) if su[0] else 0))/r),1),time_error_detectable_without_jpl_error_s=round(float(3*e/r),1))
+#|     if any(a['image']==image and a['name']==name for a in out): return
+#|     o={k:(float(v) if isinstance(v,np.floating) else v) for k,v in o.items()}
+#|     out.append(o); print(o,flush=True)
+#| def f_(s):
+#|     try: return float(s)
+#|     except: return None
+#| want=sys.argv[1]
+#| for k,h in hz.items():
+#|     for i,r in zip(h['ids'],h['rows']):
+#|         ra,dec,rE,rN,V=map(float,r[3:8]); su=[f_(r[-3]),f_(r[-2])]
+#|         if h['stn']=='V00' and want=='bok':
+#|             c=W+f'out/{i}.pkl'
+#|             if i not in globals().setdefault('F',{}): F.clear(); 
+#|             F.setdefault(i,None)
+#|             globals().setdefault('J',[]).append((i,ra,dec,rE,rN,k,su,V))
+#|         if h['stn']=='T14' and want=='cfht':
+#|             for tag in 'bcd':
+#|                 fn=W+f'cfht/{i}@{tag}.fits'
+#|                 if not os.path.exists(fn): continue
+#|                 for x in fits.open(fn)[1:]:
+#|                     w=M.WCS(x.header); a,b=w.all_world2pix(ra,dec,0)
+#|                     if not(-120<a<x.shape[1]+120 and -120<b<x.shape[0]+120): continue
+#|                     fid=f'{i}@{tag}'; M.EXT[fid]=x.name
+#|                     try: f=M.prepare(fid); one(f,ra,dec,rE,rN,k.strip(';'),i,su,V)
+#|                     except Exception as e: print(fid,x.name,k,'failed',repr(e)[:100])
+#| if want=='bok':
+#|     for i in sorted({j[0] for j in J}):
+#|         f=pickle.load(open(W+f'out/{i}.pkl','rb'))
+#|         for j in J:
+#|             if j[0]==i: one(f,*j[1:5],j[5].strip(';').replace('DES=',''),i,j[6],j[7],4 if 'DES' in j[5] else 1.5)
+#| json.dump(out,open(W+f'out/ast_{want}.js','w'),indent=1)
+# ===== hz.py =====
+#| import requests,json
+#| from concurrent.futures import ThreadPoolExecutor
+#| from astropy.time import Time
+#| W='/tmp/w/A14_c1/'
+#| def hz(a):
+#|     name,stn,jds=a
+#|     q=dict(format='json',COMMAND="'%s'"%name,OBJ_DATA='NO',MAKE_EPHEM='YES',EPHEM_TYPE='OBSERVER',CENTER="'%s@399'"%stn,TLIST="'"+"' '".join('%.8f'%j for j in jds)+"'",TLIST_TYPE='JD',TIME_TYPE='UT',QUANTITIES="'1,3,9,36'",ANG_FORMAT='DEG',CSV_FORMAT='YES',EXTRA_PREC='YES')
+#|     for k in range(3):
+#|         try: t=requests.get('https://ssd.jpl.nasa.gov/api/horizons.api',params=q,timeout=60).json().get('result',''); break
+#|         except Exception as e: t=repr(e)
+#|     if '$$SOE' not in t: return name,stn,t[:300]
+#|     return name,stn,[[c.strip() for c in l.split(',')] for l in t.split('$$SOE')[1].split('$$EOE')[0].strip().split('\n')]
+#| if __name__=='__main__':
+#|     P={p['image'].split()[-1] if p['stn']=='T14' else p['image'].split()[0]:p for p in json.load(open('/home/user/tess-moving-objects/mpc/work/A14_code1.json'))['positions']}
+#|     jd=lambda ids:[Time(P[i]['utc_mid'][:-1],scale='utc').jd for i in ids]
+#|     B=[k for k in P if k.startswith('ksb')]; C=['1147813','1147817','1148015','1148019']
+#|     J=[(n+';','V00',jd(B)) for n in ('148632','641167','436248','833191')]+[('DES=2009 BX207;','V00',jd(B)),('DES=2020 FX48;','V00',jd(B))]+[(n+';','T14',jd(C)) for n in ('20359','368848','275406','645079','336791')]
+#|     out={}
+#|     for n,s,r in ThreadPoolExecutor(3).map(hz,J):
+#|         print(n,s); out[n]=dict(stn=s,ids=B if s=='V00' else C,rows=r)
+#|         for x in r if isinstance(r,list) else [r]: print('   ',x)
+#|     json.dump(out,open(W+'cat/hz.json','w'))
+# ===== assemble.py =====
+#| import json,os,sys,datetime
+#| from astropy.io import fits
+#| from astropy.time import Time
+#| W='/tmp/w/A14_c1/'; R='/home/user/tess-moving-objects/mpc/work/A14_code1.json'
+#| csv={l.split(',')[0]:(float(l.split(',')[4]),float(l.split(',')[5])) if 0 else l for l in open('/tmp/w/A14_c1/cat/cadc_a.csv').read().split('\n')[1:] if l}
+#| cadc={}
+#| for l in open(W+'cat/cadc_a.csv').read().split('\n')[1:]:
+#|     c=l.rsplit(',',9)
+#|     if len(c)>9: cadc[l.split(',')[0]]=(float(l.split(',')[-5]),float(l.split(',')[-4]),float(l.split(',')[-3]))
+#| oth={}
+#| for m in ('r','z','bok'):
+#|     p=W+f'out/other_{m}.js'
+#|     if os.path.exists(p): oth.update(json.load(open(p)))
+#| bok={'ksb_181212_094433':'2018-12-12T09:44:33.341846','ksb_181213_075822':'2018-12-13T07:58:22.249146','ksb_181214_061717':'2018-12-14T06:17:17.530804'}
+#| ids=[str(i) for i in list(range(1147808,1147818))+list(range(1148015,1148025))]+list(bok)
+#| pos=[];exc=[];r3=lambda v:round(float(v),3)
+#| for i in ids:
+#|     p=W+f'out/{i}.json'
+#|     if not os.path.exists(p): exc.append(dict(image=i,reason='not measured yet')); continue
+#|     o=json.load(open(p)); fw=o['fwhm']; sc=.187 if o['stn']=='T14' else .4535; name=('CFHT MegaCam '+i) if o['stn']=='T14' else i+' r'
+#|     if 'ra' not in o: exc.append(dict(image=name,reason=o.get('error'))); continue
+#|     ot=[dict(e,date='2018-12-'+e['date'][4:]) if len(e['date'])==6 else e for e in oth.get(i,[])]; lst=[];nights={}
+#|     for e in ot:
+#|         if not e['on_chip'] or e['edge']<10: lst.append(dict(image=e['image'],date=e['date'],sn=None,depth_ok=False,note='place is %.0f px from the chip edge, not used'%e['edge'])); continue
+#|         q=dict(image=e['image'],date=e['date'],sn=round(e['sn_max'],2),sn_at_exact_place=round(e['sn0'],2),sn_object_would_have=round(e.get('sn_object_would_have',0),1) or None,depth_ok=e.get('depth_ok',False))
+#|         if e['sn_max']>=3.5: q['note']='single-pixel spike, width %.2f of the star shape: cosmic ray, frame not used'%e['width'] if e['width']<.45 else 'SOURCE? width %.2f'%e['width']
+#|         lst.append(q)
+#|         n=nights.setdefault(e['date'],[]); n.append((q['depth_ok'],e['sn_max'],e['width']))
+#|     empty=[n for n,v in nights.items() if any(a and s<3.5 for a,s,w in v) and not any(s>=3.5 and w>=.45 for a,s,w in v)]
+#|     need=max(3*fw/sc,10); lo,hi=(.7,1.4)
+#|     if o['sn']<8: lo,hi=min(lo,o['plant_w'][0]),max(hi,o['plant_w'][2])
+#|     s2=o['second']/o['second_err']
+#|     c={'1':dict(ok=o['sn']>=5,sn=round(o['sn'],2),n_blank=o['n_blank'],offset_from_listed_place_arcsec=[r3(o['off_e']),r3(o['off_n'])]),
+#|        '2':dict(ok=lo<=o['width']<=hi,width_ratio=r3(o['width']),allowed=[r3(lo),r3(hi)],planted_95=[r3(o['plant_w'][0]),r3(o['plant_w'][2])]),
+#|        '3':dict(ok=len(empty)>=2,empty_nights=empty,catalogue_only=False),
+#|        '4':dict(ok=not(o['second']>.1 and s2>=3.5),largest_second_source_fraction=r3(o['second']),its_sn=round(s2,2),note='highest forced flux 0.6 to 1.5 FWHM from the centre after the fit is taken out; called a source from S/N 3.5 on'),
+#|        '5':dict(ok=o['edge_px']>=need and o['nmask']==0,edge_px=round(o['edge_px'],1),needed_px=round(need,1),masked_px_inside_1fwhm=o['nmask']),
+#|        '6':dict(ok=o['cr_max']<=5,largest_residual_sigma=round(o['cr_max'],2))}
+#|     ok=all(v['ok'] for v in c.values()); mid=Time(o['mid'],scale='utc')
+#|     if o['stn']=='T14':
+#|         a=cadc[i]; h=fits.getheader(W+f'cfht/{i}.fits'); wr=(Time(h['DATE'],scale='utc')-Time(o['start'],scale='utc')).sec
+#|         d=((a[0]+a[1])/2-o['mjd_mid'])*86400
+#|         tn='header UTC-OBS (comment: start of observation) + EXPTIME/2; CADC time bounds give the same middle within %.2f s; file written %.0f s after the start, i.e. %.0f s after start+exposure, so the start is that of this exposure; shutter blade times are 0 in the header, no correction made'%(abs(d),wr,wr-o['exptime'])
+#|     else:
+#|         tn='header DATE-OBS (comment: UTC shutter opened) + EXPTIME/2; the Legacy viewer lists start %s; difference %.3f s; dark time %.1f s'%(bok[i],(Time(bok[i],scale='utc')-Time(o['start'],scale='utc')).sec,float(o['shutter'][3] or 0))
+#|     z=o['zp'] or {}
+#|     mag=o['mag']
+#|     note=[]
+#|     if s2>=3 and c['4']['ok']: note.append('leftover flux beside the source at S/N %.1f, under the limit of 3.5'%s2)
+#|     if o['stn']=='T14' and mag is None: note.append('only %s PS1 stars, no magnitude (raw value %.2f)'%(z.get('n'),z.get('mag_raw') or 0))
+#|     if o['stn']=='V00': note.append('program field in the header reads NOTBASS')
+#|     e=dict(image=name,stn=o['stn'],start_utc=o['start']+'Z',exptime_s=o['exptime'],utc_mid=mid.isot+'Z',time_note=tn,ra_deg=o['ra'],dec_deg=o['dec'],centroid_ra=o['cen'][0],centroid_dec=o['cen'][1],tie_ra=o['tie'][0],tie_dec=o['tie'][1],floor=o['floor'],rms_ra=o['rms'][0],rms_dec=o['rms'][1],sn=round(o['sn'],2),width_ratio=r3(o['width']),band={'z':'z','r':'r','b':'r'}[o['band'][0]],filter=o['band'],mag=mag and r3(mag),mag_err=o['mag_err'] and r3(o['mag_err']),n_phot=z.get('n'),program=o['program'].strip(),expnum=o['expnum'],n_gaia=o['n_gaia'],gaia_rms_ra=o['rmsx'],gaia_rms_dec=o['rmsy'],plate_order=o['order'],loo_arcsec=o['loo'],edge_px=round(o['edge_px'],1),fwhm_arcsec=r3(fw),chip=o['chip'],archive_url=o['url'],other_nights=lst,clauses=c,**{'pass':ok},note='; '.join(note))
+#|     if o['n_gaia']<15: e['pass']=ok=False; note.append('n')
+#|     pos.append(e)
+#|     if not ok: exc.append(dict(image=name,reason='; '.join('clause %s: %s'%(k,{a:b for a,b in v.items() if a!='ok'}) for k,v in c.items() if not v['ok'])))
+#| old=json.load(open(R)) if os.path.exists(R) else {}
+#| ast=json.load(open(W+'out/ast.js')) if os.path.exists(W+'out/ast.js') else []
+#| notes=json.load(open(W+'out/notes.js')) if os.path.exists(W+'out/notes.js') else []
+#| json.dump(dict(object='A14',code='mpc/code/A14_code1.py',written_utc=datetime.datetime.now(datetime.UTC).isoformat()[:19]+'Z',positions=pos,excluded=exc,asteroids=ast,notes=notes),open(R,'w'),indent=1)
+#| for e in pos: print(e['image'],e['utc_mid'],'%.7f %.7f'%(e['ra_deg'],e['dec_deg']),round(e['rms_ra'],3),round(e['rms_dec'],3),e['sn'],e['mag'],e['mag_err'],e['n_phot'],e['pass'],e['clauses']['3']['empty_nights'],e['note'][:60])
+#| print(exc); print(pos[0]['time_note']); print(pos[-1]['time_note']); print([p['time_note'].split('file written')[1][:50] for p in pos if p['stn']=='T14'])
+# ===== stamps.py =====
+#| import sys,json,pickle; sys.path.insert(0,'/home/user/tess-moving-objects/mpc/code')
+#| import A14_code1 as M, __main__, numpy as np
+#| __main__.PSF=M.PSF
+#| import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+#| W=M.W; ids=[str(i) for i in list(range(1147808,1147818))+list(range(1148015,1148025))]+list(M.BOK)
+#| F={}
+#| T={i:json.load(open(W+f'out/{i}.json')) for i in ids}
+#| def get(i):
+#|     f=pickle.load(open(W+f'out/{i}.pkl','rb'))
+#|     return f
+#| def cut(f,ra,dec,h):
+#|     X,Y=M.tan(ra,dec,f['r0'],f['d0']); n=61; g=np.linspace(-h,h,n); gx,gy=np.meshgrid(-g,g)   # east left, north up
+#|     s=np.median(f['st'][:,:2],0); x0,y0=[v[0] for v in M.invert(f['t'],X,Y,*s)]
+#|     xx,yy=M.invert(f['t'],(X+gx).ravel(),(Y+gy).ravel(),x0,y0)
+#|     d=np.where(f['mask'],np.nan,f['data'])/f['rms']
+#|     from scipy.ndimage import map_coordinates
+#|     return map_coordinates(d,[yy,xx],order=0,cval=np.nan).reshape(n,n)
+#| fig,ax=plt.subplots(8,6,figsize=(10.5,14.4)); ax=ax.ravel(); k=0
+#| emp={}
+#| for i in ids:
+#|     f=get(i); t=T[i]; h=5 if t['stn']=='T14' else 14
+#|     im=cut(f,t['ra'],t['dec'],h); a=ax[k]; k+=1; a.imshow(im,origin='lower',cmap='gray_r',vmin=-3,vmax=10,extent=(h,-h,-h,h))
+#|     a.set_title(f"{i.replace('ksb_','')} {t['band'][:1] if t['stn']=='T14' else 'r'} S/N {t['sn']:.0f}",fontsize=7.5); a.plot([1.2*h/5,2.4*h/5],[0,0],'r',lw=.8); a.plot([0,0],[1.2*h/5,2.4*h/5],'r',lw=.8)
+#| E1=[('1147813','1148019'),('1147813','1149815'),('1147813','1158822'),('1147809','1148020'),('1147809','1149811'),('1148017','1147813'),('1148017','1147814'),('1148017','1149815'),('1148017','1158821'),('1148022','1147812'),('1148022','1149810'),('1148022','1149811'),('1148022','1149812')]
+#| B=list(M.BOK); E1+=[(B[0],B[1]),(B[0],B[2]),(B[1],B[0]),(B[1],B[2]),(B[2],B[0]),(B[2],B[1])]
+#| for i,o in E1:
+#|     f=get(o); t=T[i]; h=5 if t['stn']=='T14' else 14; a=ax[k]; k+=1
+#|     a.imshow(cut(f,t['ra'],t['dec'],h),origin='lower',cmap='gray_r',vmin=-3,vmax=10,extent=(h,-h,-h,h)); a.set_title(f"place of {i.replace('ksb_','')}\nin {o.replace('ksb_','')}",fontsize=7); a.plot(0,0,'o',mfc='none',mec='r',ms=14,lw=.5)
+#| for a in ax: a.set_xticks([]); a.set_yticks([])
+#| for a in ax[k:]: a.axis('off')
+#| fig.suptitle('A14, single frames, north up, east left. CFHT boxes 10 arcsec, Bok 28 arcsec. Scale -3 to 10 sigma per pixel.\nTop 23: the source. Rest (circle): the same sky place on another night.',fontsize=9)
+#| plt.tight_layout(rect=(0,0,1,.965)); plt.savefig('/home/user/tess-moving-objects/mpc/work/A14_stamps.png',dpi=95)

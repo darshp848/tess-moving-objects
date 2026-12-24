@@ -19,7 +19,7 @@ say(OBJ, len(P), 'positions; code 2 minus code 1 (arcsec), flag if over 0.1 or 2
 for p in A['positions']:
     if 'd2' in p: d = p['d2']; s = np.array([p['rms_ra'], p['rms_dec']]); say('  ', p['image'], np.round(d, 3), 'sigma', np.round(d / s, 1), '***' if (abs(d) > .1).any() or (abs(d / s) > 2).any() else '', 'S/N', round(p['sn'], 1), round(p['c2']['sn'], 1), 'dt %.2f s' % ((Time(p['c2']['utc_mid'].rstrip('Z')) - Time(p['utc_mid'].rstrip('Z'))).sec))
     elif p['pass']: say('  ', p['image'], 'NO CODE 2')
-jd, O = observer(utc, stn); ep = float(np.round((jd.min() + jd.max()) / 2) + .5); x0 = move(np.array(START['x']), START['ep'], ep); x, C, r, c = fit(x0, ep, jd, O, ra, de, sig); n = 2 * len(P); pr = float(X2.sf(c, n - 6)); E = elerr(x, C, ep); EB = elerr(x, C, ep, bary=True); rms = float(np.sqrt((r**2).mean())); S = sky(x, ep, jd, O)[0]
+jd, O = observer(utc, stn); ep = 2458855.5; x0 = move(np.array(START['x']), START['ep'], ep); x, C, r, c = fit(x0, ep, jd, O, ra, de, sig); n = 2 * len(P); pr = float(X2.sf(c, n - 6)); E = elerr(x, C, ep); EB = elerr(x, C, ep, bary=True); rms = float(np.sqrt((r**2).mean())); S = sky(x, ep, jd, O)[0]
 nights = [int(np.floor(Time(u.rstrip('Z')).jd - (.0 if s in ('W84', 'V00', '695', '645') else .3) + .0)) for u, s in zip(utc, stn)]; N = sorted(set(nights)); arc = (jd.max() - jd.min()) / 365.25
 say(f'orbit: chi2 {c:.1f} for {n} numbers and 6 parameters, probability {pr:.3f}; rms {rms:.3f} arcsec per axis; {len(N)} nights, arc {arc:.2f} years; epoch JD {ep} TDB'); say('heliocentric', {k: (round(v[0], 5), float('%.2g' % v[1])) for k, v in E.items()}); say('barycentric', {k: round(v[0], 5) for k, v in EB.items()})
 for p, q, s in zip(P, r, sig): say('  ', p['utc_mid'], p['stn'], p['image'], 'residual', np.round(q, 3), 'sigma', np.round(q / s, 1), '*** over 3 sigma' if (abs(q / s) > 3).any() else '')
@@ -35,16 +35,21 @@ for k, p in enumerate(P):
     if p.get('mag') is None: continue
     y = f(jd[k] - S[k, 2] / CL)[0, :3]; rh = np.linalg.norm(y - sun[k]); D = S[k, 2]; al = np.arccos(np.clip((y - sun[k]) @ (y - O[k]) / rh / D, -1, 1)); t = np.tan(al / 2); ph = -2.5 * np.log10(.85 * np.exp(-3.33 * t**.63) + .15 * np.exp(-1.87 * t**1.22)); H.setdefault(p['band'], []).append(p['mag'] - 5 * np.log10(rh * D) - ph)
 H = {b: [round(float(np.mean(v)), 2), round(float(np.std(v)), 2), len(v)] for b, v in H.items()}; say('H per band (mean, scatter, number), G 0.15:', H)
-# TESS
+# TESS: compared with the ground orbit (error of the orbit at that date included), then added to it
 T = {}
 try:
-    tr = json.load(open('/tmp/w/tracks.json')); import requests
-    if OBJ in tr['groups']:
+    TT, TO, TR, TD, TS, TN = [], [], [], [], [], []
+    if OBJ == 'A14':                                                                                  # TESS-only orbit of 24 December (n1_orbit0), sampled at five dates per sector as it was made
+        q = json.load(open('/tmp/w/tessorb_A14.json')); G = {'S20 1-2': 2458855.0, 'S47 1-1': 2459593.0}
+        for g, m0 in G.items(): t = m0 + np.linspace(-11, 11, 5); o = np.array([(K[0, 3].compute(j) + K[3, 399].compute(j)) / AU for j in t]); s_ = sky(np.array(q['x']), q['ep'], t, o)[0]; TT += list(t); TO += list(o); TR += list(s_[:, 0]); TD += list(s_[:, 1]); TS += [11.6] * 5; TN += [g] * 5
+    else:
+        import requests; tr = json.load(open('/tmp/w/tracks.json'))
         for g in tr['groups'][OBJ]:
-            q = tr['tracks'][g]; t = np.array(q['t']); v = requests.get('https://ssd.jpl.nasa.gov/api/horizons.api', params=dict(format='json', COMMAND="'-95'", CENTER="'500@0'", EPHEM_TYPE="'VECTORS'", REF_PLANE="'FRAME'", OUT_UNITS="'AU-D'", VEC_TABLE="'1'", CSV_FORMAT="'YES'", TLIST="'" + ' '.join('%.6f' % j for j in t) + "'", TIME_TYPE="'TDB'", OBJ_DATA="'NO'"), timeout=40).json()['result']; o = np.array([[float(z) for z in l.split(',')[2:5]] for l in v.split('$$SOE')[1].split('$$EOE')[0].strip().split('\n')]); s = sky(x, ep, t, o)[0]; d = diff(q['ra'], q['dec'], s[:, 0], s[:, 1]); T[g] = dict(mean_offset_arcsec=[round(float(z), 1) for z in d.mean(0)], largest_arcsec=round(float(np.hypot(*d.T).max()), 1))
-    elif os.path.exists('/tmp/w/tessorb_%s.json' % OBJ):
-        q = json.load(open('/tmp/w/tessorb_%s.json' % OBJ)); xt, Ct, et = np.array(q['x']), np.array(q['C']), q['ep']; t = np.array([2458855., 2459593.]); o = np.array([(K[0, 3].compute(j) + K[3, 399].compute(j)) / AU for j in t]); s, U = predict(xt, Ct, et, t, o); m = sky(x, ep, t, o)[0]; d = diff(s[:, 0], s[:, 1], m[:, 0], m[:, 1]); dx = move(x, ep, et) - xt; T = dict(TESS_only_orbit_minus_ground_orbit_arcsec_at_S20_S47=[[round(float(z), 1) for z in u] for u in d], chi2_of_difference_6_parameters=round(float((dx / SC) @ np.linalg.pinv(Ct / np.outer(SC, SC), rcond=1e-14) @ (dx / SC)), 1))
-except Exception as e: T = {'error': type(e).__name__}
+            q = tr['tracks'][g]; t = np.array(q['t']); v = requests.get('https://ssd.jpl.nasa.gov/api/horizons.api', params=dict(format='json', COMMAND="'-95'", CENTER="'500@0'", EPHEM_TYPE="'VECTORS'", REF_PLANE="'FRAME'", OUT_UNITS="'AU-D'", VEC_TABLE="'1'", CSV_FORMAT="'YES'", TLIST="'" + ' '.join('%.6f' % j for j in t) + "'", TIME_TYPE="'TDB'", OBJ_DATA="'NO'"), timeout=40).json()['result']; o = np.array([[float(z) for z in l.split(',')[2:5]] for l in v.split('$$SOE')[1].split('$$EOE')[0].strip().split('\n')]); TT += list(t); TO += list(o); TR += list(q['ra']); TD += list(q['dec']); TS += [7.35 * (len(t) / 2)**.5] * len(t); TN += [g] * len(t)
+    TT, TO, TR, TD, TS, TN = map(np.array, (TT, TO, TR, TD, TS, TN)); M, U = predict(x, C, ep, TT, TO); d = diff(TR, TD, M[:, 0], M[:, 1])
+    for g in dict.fromkeys(TN): k = TN == g; T[str(g)] = dict(TESS_minus_ground_orbit_mean_arcsec=[round(float(z), 1) for z in d[k].mean(0)], error_of_ground_orbit_there_arcsec=[round(float(z), 1) for z in np.sqrt(np.mean([np.diag(U[i]) for i in np.flatnonzero(k)], 0))], largest_single_arcsec=round(float(np.hypot(*d[k].T).max()), 1))
+    o_ = np.argsort(np.r_[jd, TT]); x3, C3, r3, c3 = fit(x, ep, np.r_[jd, TT], np.vstack([O, TO]), np.r_[ra, TR], np.r_[de, TD], np.vstack([sig, np.c_[TS, TS]])); e3 = elerr(x3, C3, ep); rg = r3[:len(jd)]; T['orbit_with_TESS_added'] = dict(a=[round(e3['a'][0], 4), round(e3['a'][1], 4)], e=[round(e3['e'][0], 5), round(e3['e'][1], 5)], q=[round(e3['q'][0], 4), round(e3['q'][1], 4)], chi2_ground=round(float(((rg / sig)**2).sum()), 1), TESS_largest_arcsec=round(float(np.hypot(*r3[len(jd):].T).max()), 1), tess_error_used_arcsec=7.35)
+except Exception as e: T['error'] = type(e).__name__ + str(e)[:80]
 say('TESS (one pixel is 21 arcsec):', T)
 MODE = {'645': 'TDI'}; trk = 'TM' + 'OA%02d' % int(OBJ[1:]); f2 = lambda v: None if v is None else round(float(v), 4)
 J = {'object': OBJ, 'trkSub': trk, 'verdict': extra.get('_verdict'), 'status': 'Prepared from archive images by AI sessions; no astronomer has checked it; nothing was sent to the MPC.', 'orbit': {'epoch_jd_tdb': ep, 'elements_heliocentric_ecliptic_J2000': {k: [round(v[0], 6), float('%.3g' % v[1])] for k, v in E.items()}, 'elements_barycentric': {k: round(v[0], 6) for k, v in EB.items()}, 'state_barycentric_icrf_au_auday': [float(v) for v in x], 'cov': C.tolist(), 'chi2': round(c, 2), 'numbers': n, 'parameters': 6, 'probability': round(pr, 4), 'rms_arcsec': round(rms, 4), 'nights': len(N), 'arc_years': round(arc, 3), 'H_by_band_G015': H, 'errors': 'formal, from the reported position errors', 'leave_one_night_out': loo, 'TESS_check': T},

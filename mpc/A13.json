@@ -1,0 +1,1153 @@
+{
+ "object": "A13",
+ "trkSub": "TMOA13",
+ "verdict": "ready with named doubts",
+ "status": "Prepared from archive images by AI sessions; no astronomer has checked it; nothing was sent to the MPC.",
+ "orbit": {
+  "epoch_jd_tdb": 2458855.5,
+  "elements_heliocentric_ecliptic_J2000": {
+   "a": [
+    68.757335,
+    0.0333
+   ],
+   "e": [
+    0.534907,
+    0.000317
+   ],
+   "i": [
+    19.1078,
+    3.02e-05
+   ],
+   "node": [
+    27.357292,
+    0.000545
+   ],
+   "peri": [
+    139.955302,
+    0.0193
+   ],
+   "M": [
+    344.225388,
+    0.0105
+   ],
+   "q": [
+    31.978533,
+    0.00642
+   ],
+   "r": [
+    37.576821,
+    0.000898
+   ]
+  },
+  "elements_barycentric": {
+   "a": 69.399145,
+   "e": 0.538167,
+   "i": 19.102856,
+   "node": 27.330335,
+   "peri": 139.514295,
+   "M": 344.56305,
+   "q": 32.050786,
+   "r": 37.584702
+  },
+  "state_barycentric_icrf_au_auday": [
+   -13.276869147224941,
+   25.365021589342465,
+   24.35056917084128,
+   -0.0025894269553315167,
+   -0.001892386536862418,
+   -0.0011007495362122363
+  ],
+  "cov": [
+   [
+    7.129952730792738e-08,
+    -1.709953771551333e-07,
+    -1.621230153530622e-07,
+    6.183275215239994e-11,
+    -1.5352206917600165e-10,
+    -1.4511221732610844e-10
+   ],
+   [
+    -1.7099537715526783e-07,
+    4.1562543579987707e-07,
+    3.9359561358551295e-07,
+    -1.5323371772296275e-10,
+    3.8621571042849776e-10,
+    3.6460138026842627e-10
+   ],
+   [
+    -1.6212301535318008e-07,
+    3.9359561358548977e-07,
+    3.7287248984476126e-07,
+    -1.448875330108279e-10,
+    3.6471206108203025e-10,
+    3.444421113599014e-10
+   ],
+   [
+    6.183275215252951e-11,
+    -1.5323371772315706e-10,
+    -1.4488753301102044e-10,
+    5.843290320659767e-14,
+    -1.5019609149168772e-13,
+    -1.4158193295384466e-13
+   ],
+   [
+    -1.53522069176463e-10,
+    3.8621571042931496e-10,
+    3.6471206108282585e-10,
+    -1.5019609149180856e-13,
+    3.916460880423593e-13,
+    3.6875202154866e-13
+   ],
+   [
+    -1.4511221732653514e-10,
+    3.646013802691764e-10,
+    3.444421113606321e-10,
+    -1.415819329539508e-13,
+    3.6875202154863996e-13,
+    3.4734618604256845e-13
+   ]
+  ],
+  "chi2": 11.04,
+  "numbers": 20,
+  "parameters": 6,
+  "probability": 0.6828,
+  "rms_arcsec": 0.0459,
+  "nights": 7,
+  "arc_years": 2.002,
+  "H_by_band_G015": {
+   "z": [
+    5.99,
+    0.1,
+    3
+   ],
+   "r": [
+    6.45,
+    0.19,
+    7
+   ]
+  },
+  "errors": "formal, from the reported position errors",
+  "leave_one_night_out": [
+   {
+    "night_left_out": "2015-11-24",
+    "measured_minus_predicted_arcsec": [
+     0.564,
+     -0.113
+    ],
+    "expected_error_arcsec": [
+     0.825,
+     0.172
+    ],
+    "a": 68.9059,
+    "e": 0.53614,
+    "q": 31.9626
+   },
+   {
+    "night_left_out": "2016-02-04",
+    "measured_minus_predicted_arcsec": [
+     -0.055,
+     0.003
+    ],
+    "expected_error_arcsec": [
+     0.133,
+     0.105
+    ],
+    "a": 68.763,
+    "e": 0.53496,
+    "q": 31.9776
+   },
+   {
+    "night_left_out": "2016-02-13",
+    "measured_minus_predicted_arcsec": [
+     0.061,
+     -0.047
+    ],
+    "expected_error_arcsec": [
+     0.143,
+     0.08
+    ],
+    "a": 68.7366,
+    "e": 0.53472,
+    "q": 31.982
+   },
+   {
+    "night_left_out": "2017-02-03",
+    "measured_minus_predicted_arcsec": [
+     -0.114,
+     0.058
+    ],
+    "expected_error_arcsec": [
+     0.118,
+     0.08
+    ],
+    "a": 68.7388,
+    "e": 0.53472,
+    "q": 31.983
+   },
+   {
+    "night_left_out": "2017-02-14",
+    "measured_minus_predicted_arcsec": [
+     0.139,
+     0.047
+    ],
+    "expected_error_arcsec": [
+     0.126,
+     0.067
+    ],
+    "a": 68.7799,
+    "e": 0.53514,
+    "q": 31.973
+   },
+   {
+    "night_left_out": "2017-11-23",
+    "measured_minus_predicted_arcsec": [
+     -0.008,
+     -0.066
+    ],
+    "expected_error_arcsec": [
+     0.038,
+     0.036
+    ],
+    "a": 68.7587,
+    "e": 0.53492,
+    "q": 31.9782
+   },
+   {
+    "night_left_out": "2017-11-24",
+    "measured_minus_predicted_arcsec": [
+     0.01,
+     -0.006
+    ],
+    "expected_error_arcsec": [
+     0.027,
+     0.026
+    ],
+    "a": 68.7567,
+    "e": 0.5349,
+    "q": 31.9787
+   }
+  ],
+  "TESS_check": {
+   "s20-1-1-slow-1120-1824": {
+    "TESS_minus_ground_orbit_mean_arcsec": [
+     2.1,
+     -4.2
+    ],
+    "error_of_ground_orbit_there_arcsec": [
+     0.4,
+     0.1
+    ],
+    "largest_single_arcsec": 9.8
+   },
+   "s47-1-1-slow-1705-1823": {
+    "TESS_minus_ground_orbit_mean_arcsec": [
+     3.1,
+     0.6
+    ],
+    "error_of_ground_orbit_there_arcsec": [
+     1.3,
+     0.3
+    ],
+    "largest_single_arcsec": 5.9
+   },
+   "orbit_with_TESS_added": {
+    "a": [
+     68.763,
+     0.0322
+    ],
+    "e": [
+     0.53496,
+     0.00031
+    ],
+    "q": [
+     31.9774,
+     0.0062
+    ],
+    "chi2_ground": 11.1,
+    "TESS_largest_arcsec": 9.7,
+    "tess_error_used_arcsec": 7.35
+   }
+  }
+ },
+ "positions": [
+  {
+   "image": "mosaic 151124084104-CCD3-z",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:42:03.052Z",
+   "ra_deg": 109.7424845,
+   "dec_deg": 41.3783654,
+   "rms_ra": 0.112,
+   "rms_dec": 0.137,
+   "sn": 6.2,
+   "mag": 22.024,
+   "mag_err": 0.176,
+   "band": "z",
+   "exptime_s": 118.104,
+   "program": "2015B-2001",
+   "expnum": "kp4m.20151124T084104",
+   "n_gaia": 399,
+   "centroid": [
+    0.1105,
+    0.1353
+   ],
+   "tie": [
+    0.0022,
+    0.0024
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.052,
+   "code2_ddec": 0.0228,
+   "res_ra": -0.1232,
+   "res_dec": -0.0625,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1096p415/1099p415): nearest source 15.14 arcsec away (r 23.72, z 22.65); its 5-sigma depth near there g 24.43, r 23.89, z 23.5, so no source within 1.5 arcsec to that depth"
+  },
+  {
+   "image": "mosaic 151124084729-CCD1-z",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:48:28.052Z",
+   "ra_deg": 109.7424548,
+   "dec_deg": 41.3784193,
+   "rms_ra": 0.036,
+   "rms_dec": 0.034,
+   "sn": 13.7,
+   "mag": 21.944,
+   "mag_err": 0.082,
+   "band": "z",
+   "exptime_s": 118.105,
+   "program": "2015B-2001",
+   "expnum": "kp4m.20151124T084729",
+   "n_gaia": 416,
+   "centroid": [
+    0.0295,
+    0.0274
+   ],
+   "tie": [
+    0.0016,
+    0.0014
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0004,
+   "code2_ddec": -0.0048,
+   "res_ra": 0.0129,
+   "res_dec": 0.001,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1096p415/1099p415): nearest source 15.24 arcsec away (r 23.32, z 22.91); its 5-sigma depth near there g 24.43, r 23.89, z 23.5, so no source within 1.5 arcsec to that depth"
+  },
+  {
+   "image": "90prime 74220080-CCD3-r",
+   "stn": "V00",
+   "utc_mid": "2016-02-04T05:04:56.475Z",
+   "ra_deg": 107.8968029,
+   "dec_deg": 41.6594615,
+   "rms_ra": 0.117,
+   "rms_dec": 0.101,
+   "sn": 8.4,
+   "mag": 22.082,
+   "mag_err": 0.131,
+   "band": "r",
+   "exptime_s": 154.2,
+   "program": "2015A-0801",
+   "expnum": "ksb160204050339",
+   "n_gaia": 1611,
+   "centroid": [
+    0.1152,
+    0.099
+   ],
+   "tie": [
+    0.0007,
+    0.0008
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0151,
+   "code2_ddec": 0.0088,
+   "res_ra": -0.0426,
+   "res_dec": 0.0009,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1080p417): nearest source 3.7 arcsec away (r 23.36, z 23.21); its 5-sigma depth near there g 24.28, r 23.74, z 23.62, so no source within 1.5 arcsec to that depth"
+  },
+  {
+   "image": "90prime 74310048-CCD2-r",
+   "stn": "V00",
+   "utc_mid": "2016-02-13T04:05:43.005Z",
+   "ra_deg": 107.6898372,
+   "dec_deg": 41.6392328,
+   "rms_ra": 0.071,
+   "rms_dec": 0.073,
+   "sn": 8.7,
+   "mag": 22.72,
+   "mag_err": 0.127,
+   "band": "r",
+   "exptime_s": 133.4,
+   "program": "2015A-0801",
+   "expnum": "ksb160213040436",
+   "n_gaia": 1647,
+   "centroid": [
+    0.0678,
+    0.0703
+   ],
+   "tie": [
+    0.0006,
+    0.0008
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0115,
+   "code2_ddec": -0.0008,
+   "res_ra": 0.0117,
+   "res_dec": -0.0348,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1076p417): nearest source 7.66 arcsec away (r 21.27, z 18.86); its 5-sigma depth near there g 24.29, r 23.71, z 23.38, so no source within 1.5 arcsec to that depth; deep empty nights: 2016-02-04 (reaches r 22.67), 2017-03-25 (r 22.56) and the others in other bands. 'Deep enough' is judged with the object at r 22.45 (CFHT gives 22.46-22.48); with this image's own r 22.72 the two r images would reach only S/N 4.8 and 4.3. The catalogue has nothing within 1.5 arcsec to r 23.71, 1 mag fainter than 22.7, so it can stand in as well"
+  },
+  {
+   "image": "mosaic 3106316-CCD1-z",
+   "stn": "695",
+   "utc_mid": "2017-02-03T05:19:01.053Z",
+   "ra_deg": 110.1630568,
+   "dec_deg": 41.5519569,
+   "rms_ra": 0.088,
+   "rms_dec": 0.079,
+   "sn": 6.2,
+   "mag": 22.087,
+   "mag_err": 0.178,
+   "band": "z",
+   "exptime_s": 250.106,
+   "program": "2016A-0453",
+   "expnum": "3106316",
+   "n_gaia": 391,
+   "centroid": [
+    0.0859,
+    0.076
+   ],
+   "tie": [
+    0.0013,
+    0.0014
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0115,
+   "code2_ddec": -0.0129,
+   "res_ra": -0.0604,
+   "res_dec": 0.0503,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1102p415): nearest source 6.63 arcsec away (r 21.74, z 21.39); its 5-sigma depth near there g 24.04, r 23.8, z 23.63, so no source within 1.5 arcsec to that depth"
+  },
+  {
+   "image": "90prime 77980077-CCD4-r",
+   "stn": "V00",
+   "utc_mid": "2017-02-14T04:35:19.377Z",
+   "ra_deg": 109.9042087,
+   "dec_deg": 41.5309039,
+   "rms_ra": 0.084,
+   "rms_dec": 0.065,
+   "sn": 7.5,
+   "mag": 22.443,
+   "mag_err": 0.146,
+   "band": "r",
+   "exptime_s": 230.16,
+   "program": "BASS",
+   "expnum": "ksb170214043324",
+   "n_gaia": 1349,
+   "centroid": [
+    0.0818,
+    0.0619
+   ],
+   "tie": [
+    0.0006,
+    0.0008
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.025,
+   "code2_ddec": 0.0092,
+   "res_ra": 0.068,
+   "res_dec": 0.0525,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1099p415): nearest source 4.99 arcsec away (r 21.96, z 21.51); its 5-sigma depth near there g 24.45, r 23.84, z 23.56, so no source within 1.5 arcsec to that depth"
+  },
+  {
+   "image": "cfht 2229463-ccd22-r",
+   "stn": "T14",
+   "utc_mid": "2017-11-23T11:38:36.498Z",
+   "ra_deg": 114.2890098,
+   "dec_deg": 41.0344591,
+   "rms_ra": 0.031,
+   "rms_dec": 0.031,
+   "sn": 13.3,
+   "mag": 22.601,
+   "mag_err": 0.084,
+   "band": "r",
+   "exptime_s": 30.1100006,
+   "program": "17BP99",
+   "expnum": "2229463",
+   "n_gaia": 80,
+   "centroid": [
+    0.0233,
+    0.0242
+   ],
+   "tie": [
+    0.0023,
+    0.0029
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0068,
+   "code2_ddec": 0.0063,
+   "res_ra": -0.0181,
+   "res_dec": 0.0367,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1141p410/1144p410): nearest source 4.19 arcsec away (r 24.37, z 23.33); its 5-sigma depth near there g 24.53, r 23.79, z 23.37, so no source within 1.5 arcsec to that depth; clause 3: the S/N 15-18 peak 0.73-0.80 arcsec away in 2229723-ccd28 (24 Nov 2017) is a cosmic-ray hit: width 0.16 of the stars (narrowest of the chip's Gaia stars 0.99), one pixel holds 36% of the flux (star: 8%), 39 sigma next to 7.6 sigma and then nothing. With A13 removed that place has S/N -1.3, -0.8 and 1.1 in the three 23 Nov images, the last reaching r 24.9 (5 sigma), and is empty on the other nights listed. The tie of ccd28 is good (68 stars, leave-one-out 0.004 arcsec). Raw CFHT images have no mask. 24 Nov is not counted as an empty night"
+  },
+  {
+   "image": "cfht 2229464-ccd22-r",
+   "stn": "T14",
+   "utc_mid": "2017-11-23T11:39:48.252Z",
+   "ra_deg": 114.2890031,
+   "dec_deg": 41.0344384,
+   "rms_ra": 0.031,
+   "rms_dec": 0.03,
+   "sn": 14.7,
+   "mag": 22.341,
+   "mag_err": 0.077,
+   "band": "r",
+   "exptime_s": 30.1189995,
+   "program": "17BP99",
+   "expnum": "2229464",
+   "n_gaia": 80,
+   "centroid": [
+    0.0233,
+    0.0222
+   ],
+   "tie": [
+    0.002,
+    0.0023
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.0024,
+   "code2_ddec": -0.0037,
+   "res_ra": -0.0003,
+   "res_dec": -0.0646,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1141p410/1144p410): nearest source 4.26 arcsec away (r 24.37, z 23.33); its 5-sigma depth near there g 24.53, r 23.79, z 23.37, so no source within 1.5 arcsec to that depth; clause 3: the S/N 15-18 peak 0.73-0.80 arcsec away in 2229723-ccd28 (24 Nov 2017) is a cosmic-ray hit: width 0.16 of the stars (narrowest of the chip's Gaia stars 0.99), one pixel holds 36% of the flux (star: 8%), 39 sigma next to 7.6 sigma and then nothing. With A13 removed that place has S/N -1.3, -0.8 and 1.1 in the three 23 Nov images, the last reaching r 24.9 (5 sigma), and is empty on the other nights listed. The tie of ccd28 is good (68 stars, leave-one-out 0.004 arcsec). Raw CFHT images have no mask. 24 Nov is not counted as an empty night"
+  },
+  {
+   "image": "cfht 2229465-ccd22-r",
+   "stn": "T14",
+   "utc_mid": "2017-11-23T11:43:14.770Z",
+   "ra_deg": 114.2889655,
+   "dec_deg": 41.0344817,
+   "rms_ra": 0.021,
+   "rms_dec": 0.021,
+   "sn": 47.6,
+   "mag": 22.482,
+   "mag_err": 0.032,
+   "band": "r",
+   "exptime_s": 300.146,
+   "program": "17BP99",
+   "expnum": "2229465",
+   "n_gaia": 59,
+   "centroid": [
+    0.0067,
+    0.0077
+   ],
+   "tie": [
+    0.0018,
+    0.0012
+   ],
+   "floor": 0.02,
+   "code2_dra": -0.002,
+   "code2_ddec": -0.0002,
+   "res_ra": 0.0014,
+   "res_dec": 0.0145,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1141p410/1144p410): nearest source 4.23 arcsec away (r 24.37, z 23.33); its 5-sigma depth near there g 24.53, r 23.79, z 23.37, so no source within 1.5 arcsec to that depth; clause 3: the S/N 15-18 peak 0.73-0.80 arcsec away in 2229723-ccd28 (24 Nov 2017) is a cosmic-ray hit: width 0.16 of the stars (narrowest of the chip's Gaia stars 0.99), one pixel holds 36% of the flux (star: 8%), 39 sigma next to 7.6 sigma and then nothing. With A13 removed that place has S/N -1.3, -0.8 and 1.1 in the three 23 Nov images, the last reaching r 24.9 (5 sigma), and is empty on the other nights listed. The tie of ccd28 is good (68 stars, leave-one-out 0.004 arcsec). Raw CFHT images have no mask. 24 Nov is not counted as an empty night"
+  },
+  {
+   "image": "cfht 2229723-ccd28-r",
+   "stn": "T14",
+   "utc_mid": "2017-11-24T13:33:53.451Z",
+   "ra_deg": 114.2718876,
+   "dec_deg": 41.0439293,
+   "rms_ra": 0.022,
+   "rms_dec": 0.021,
+   "sn": 30.9,
+   "mag": 22.456,
+   "mag_err": 0.041,
+   "band": "r",
+   "exptime_s": 132.1759949,
+   "program": "17BP99",
+   "expnum": "2229723",
+   "n_gaia": 68,
+   "centroid": [
+    0.0088,
+    0.0075
+   ],
+   "tie": [
+    0.0007,
+    0.0014
+   ],
+   "floor": 0.02,
+   "code2_dra": 0.0009,
+   "code2_ddec": 0.0031,
+   "res_ra": 0.0069,
+   "res_dec": -0.0038,
+   "note": "; catalogue check (Legacy Surveys DR9 north, tractor brick 1141p410/1144p410): nearest source 5.85 arcsec away (r 22.08, z 21.74); its 5-sigma depth near there g 24.53, r 23.79, z 23.37, so no source within 1.5 arcsec to that depth"
+  }
+ ],
+ "excluded": [
+  {
+   "image": "mosaic 64234-CCD2-z",
+   "reason": "fails clause 2; catalogue check (Legacy Surveys DR9 north, tractor brick 1080p417/1083p417): nearest source 7.91 arcsec away (r 22.32, z 21.01); its 5-sigma depth near there g 24.53, r 23.89, z 23.73, so no source within 1.5 arcsec to that depth; the S/N 5.0 peak 0.86 arcsec away on 2016-02-13 is one pixel of 4.6 sigma (width 0.49 of the stars, no neighbour over 3 sigma): noise or a cosmic ray, not a fixed source; not counted as an empty night. Clause 2 is what fails: width 0.54, 0.3% of planted copies are as narrow; two pixels of 5.5 and 5.3 sigma; not masked in the archive's dq image. Cosmic ray not excluded; clause 2: {\"ok\": false, \"width_ratio\": 0.538, \"limits\": [0.64, 1.51], \"planted_95\": [0.64, 1.51]}"
+  },
+  {
+   "image": "90prime 78320043-CCD1-r",
+   "reason": "fails clause 2; catalogue check (Legacy Surveys DR9 north, tractor brick 1092p412/1095p412): nearest source 3.51 arcsec away (r 23.35, z 22.52); its 5-sigma depth near there g 24.32, r 23.85, z 23.49, so no source within 1.5 arcsec to that depth; width 1.45 (limit 1.40 at S/N 9.45); 0.3% of planted copies as wide. All other clauses hold; clause 2: {\"ok\": false, \"width_ratio\": 1.451, \"limits\": [0.7, 1.4], \"planted_95\": [0.71, 1.35]}"
+  },
+  {
+   "image": "90prime 74240061-CCD3-g",
+   "reason": "fails clause 2, 4; a bright fixed star about 4 arcsec away (blend); 5-sigma depth g 23.03, found place 0.69 arcsec from the listed one: no trust in this peak; clause 2: {\"ok\": false, \"width_ratio\": 2.124, \"limits\": [0.53, 1.95], \"planted_95\": [0.53, 1.95]}; clause 4: {\"ok\": false, \"largest_flux_fraction\": 7.823, \"its_sn\": 46.18, \"note\": \"star shape removed, then forced fits at 0.8-1.5 FWHM; counted as a source from S/N 3.5; fraction under 0.1 not testable at this depth (3.5 sigma = 0.58 of the flux), see other nights\"}"
+  }
+ ],
+ "asteroids": [
+  {
+   "image": "90prime-74310048-CCD1",
+   "name": "43659",
+   "stn": "V00",
+   "utc_mid": "2016-02-13T04:05:43.005Z",
+   "V": 16.675,
+   "dra": -0.013,
+   "ddec": 0.004,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.002,
+    0.001
+   ],
+   "rate_arcsec_h": 37.4,
+   "along_track": 0.008,
+   "time_offset_s": 0.8,
+   "time_error_detectable_s": 5.8,
+   "sn": 1721.0,
+   "width_ratio": 1.27,
+   "n_gaia": 1576,
+   "nearest_gaia_star_arcsec": 13.6,
+   "trail_arcsec": 1.39,
+   "trail_fit_dra": -0.011,
+   "trail_fit_ddec": -0.018,
+   "trail_fit_along": -0.014,
+   "trail_fit_across": -0.016,
+   "trail_fit_time_offset_s": -1.3
+  },
+  {
+   "image": "90prime-77980077-CCD1",
+   "name": "79672",
+   "stn": "V00",
+   "utc_mid": "2017-02-14T04:35:19.377Z",
+   "V": 19.6,
+   "dra": 0.011,
+   "ddec": 0.003,
+   "error_arcsec": 0.021,
+   "horizons_error_ra_dec": [
+    0.003,
+    0.001
+   ],
+   "rate_arcsec_h": 23.69,
+   "along_track": -0.011,
+   "time_offset_s": -1.6,
+   "time_error_detectable_s": 9.5,
+   "sn": 146.5,
+   "width_ratio": 1.0,
+   "n_gaia": 464,
+   "nearest_gaia_star_arcsec": 24.4,
+   "trail_arcsec": 1.51,
+   "trail_fit_dra": 0.002,
+   "trail_fit_ddec": -0.005,
+   "trail_fit_along": 0.001,
+   "trail_fit_across": -0.005,
+   "trail_fit_time_offset_s": 0.2
+  },
+  {
+   "image": "90prime-77980077-CCD2",
+   "name": "167188",
+   "stn": "V00",
+   "utc_mid": "2017-02-14T04:35:19.377Z",
+   "V": 19.657,
+   "dra": 0.016,
+   "ddec": 0.015,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.004,
+    0.002
+   ],
+   "rate_arcsec_h": 18.98,
+   "along_track": -0.02,
+   "time_offset_s": -3.8,
+   "time_error_detectable_s": 11.7,
+   "sn": 221.5,
+   "width_ratio": 0.96,
+   "n_gaia": 1227,
+   "nearest_gaia_star_arcsec": 20.3,
+   "trail_arcsec": 1.21,
+   "trail_fit_dra": 0.006,
+   "trail_fit_ddec": 0.009,
+   "trail_fit_along": -0.008,
+   "trail_fit_across": 0.006,
+   "trail_fit_time_offset_s": -1.6
+  },
+  {
+   "image": "90prime-77980077-CCD3",
+   "name": "77254",
+   "stn": "V00",
+   "utc_mid": "2017-02-14T04:35:19.377Z",
+   "V": 19.321,
+   "dra": -0.003,
+   "ddec": -0.014,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.003,
+    0.001
+   ],
+   "rate_arcsec_h": 23.32,
+   "along_track": 0.01,
+   "time_offset_s": 1.6,
+   "time_error_detectable_s": 9.6,
+   "sn": 162.4,
+   "width_ratio": 1.01,
+   "n_gaia": 758,
+   "nearest_gaia_star_arcsec": 194.2,
+   "trail_arcsec": 1.49,
+   "trail_fit_dra": -0.023,
+   "trail_fit_ddec": -0.027,
+   "trail_fit_along": 0.034,
+   "trail_fit_across": -0.009,
+   "trail_fit_time_offset_s": 5.3
+  },
+  {
+   "image": "90prime-77980077-CCD3",
+   "name": "72740",
+   "stn": "V00",
+   "utc_mid": "2017-02-14T04:35:19.377Z",
+   "V": 19.458,
+   "dra": 0.013,
+   "ddec": -0.031,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.002,
+    0.001
+   ],
+   "rate_arcsec_h": 21.51,
+   "along_track": 0.004,
+   "time_offset_s": 0.7,
+   "time_error_detectable_s": 10.3,
+   "sn": 181.3,
+   "width_ratio": 1.03,
+   "n_gaia": 756,
+   "nearest_gaia_star_arcsec": 348.8,
+   "trail_arcsec": 1.38,
+   "trail_fit_dra": -0.001,
+   "trail_fit_ddec": -0.041,
+   "trail_fit_along": 0.021,
+   "trail_fit_across": -0.035,
+   "trail_fit_time_offset_s": 3.5
+  },
+  {
+   "image": "90prime-74220080-CCD3",
+   "name": "217730",
+   "stn": "V00",
+   "utc_mid": "2016-02-04T05:04:56.475Z",
+   "V": 19.938,
+   "dra": -0.02,
+   "ddec": -0.011,
+   "error_arcsec": 0.026,
+   "horizons_error_ra_dec": [
+    0.007,
+    0.002
+   ],
+   "rate_arcsec_h": 26.46,
+   "along_track": 0.023,
+   "time_offset_s": 3.1,
+   "time_error_detectable_s": 11.0,
+   "sn": 66.5,
+   "width_ratio": 1.15,
+   "n_gaia": 1673,
+   "nearest_gaia_star_arcsec": 7.8,
+   "trail_arcsec": 1.13,
+   "trail_fit_dra": -0.015,
+   "trail_fit_ddec": -0.011,
+   "trail_fit_along": 0.019,
+   "trail_fit_across": -0.002,
+   "trail_fit_time_offset_s": 2.5
+  },
+  {
+   "image": "90prime-74220080-CCD3",
+   "name": "273224",
+   "stn": "V00",
+   "utc_mid": "2016-02-04T05:04:56.475Z",
+   "V": 20.144,
+   "dra": -0.003,
+   "ddec": 0.063,
+   "error_arcsec": 0.036,
+   "horizons_error_ra_dec": [
+    0.091,
+    0.079
+   ],
+   "rate_arcsec_h": 24.3,
+   "along_track": 0.01,
+   "time_offset_s": 1.5,
+   "time_error_detectable_s": 43.5,
+   "sn": 37.3,
+   "width_ratio": 1.17,
+   "n_gaia": 1675,
+   "nearest_gaia_star_arcsec": 11.8,
+   "trail_arcsec": 1.04
+  },
+  {
+   "image": "90prime-78320043-CCD1",
+   "name": "19726",
+   "stn": "V00",
+   "utc_mid": "2017-03-20T03:00:35.055Z",
+   "V": 18.45,
+   "dra": 0.011,
+   "ddec": -0.029,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.001,
+    0.0
+   ],
+   "rate_arcsec_h": 19.3,
+   "along_track": 0.031,
+   "time_offset_s": 5.8,
+   "time_error_detectable_s": 11.2,
+   "sn": 353.2,
+   "width_ratio": 1.06,
+   "n_gaia": 1479,
+   "nearest_gaia_star_arcsec": 26.7,
+   "trail_arcsec": 0.59
+  },
+  {
+   "image": "90prime-78320043-CCD1",
+   "name": "10239",
+   "stn": "V00",
+   "utc_mid": "2017-03-20T03:00:35.055Z",
+   "V": 18.941,
+   "dra": 0.003,
+   "ddec": 0.024,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.001,
+    0.001
+   ],
+   "rate_arcsec_h": 13.46,
+   "along_track": -0.022,
+   "time_offset_s": -5.9,
+   "time_error_detectable_s": 16.2,
+   "sn": 272.6,
+   "width_ratio": 1.03,
+   "n_gaia": 1474,
+   "nearest_gaia_star_arcsec": 3.7,
+   "trail_arcsec": 0.41
+  },
+  {
+   "image": "mosaic-151124084104-CCD3",
+   "name": "283512",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:42:03.052Z",
+   "V": 20.496,
+   "dra": -0.02,
+   "ddec": 0.046,
+   "error_arcsec": 0.026,
+   "horizons_error_ra_dec": [
+    0.003,
+    0.003
+   ],
+   "rate_arcsec_h": 12.68,
+   "along_track": 0.046,
+   "time_offset_s": 13.1,
+   "time_error_detectable_s": 22.3,
+   "sn": 47.5,
+   "width_ratio": 1.06,
+   "n_gaia": 477,
+   "nearest_gaia_star_arcsec": 11.1,
+   "trail_arcsec": 0.42,
+   "trail_fit_dra": -0.017,
+   "trail_fit_ddec": 0.046,
+   "trail_fit_along": 0.044,
+   "trail_fit_across": 0.023,
+   "trail_fit_time_offset_s": 12.4
+  },
+  {
+   "image": "cfht-2229463_184210-ccd09",
+   "name": "184210",
+   "stn": "T14",
+   "utc_mid": "2017-11-23T11:38:36.498Z",
+   "V": 20.884,
+   "dra": -0.016,
+   "ddec": -0.007,
+   "error_arcsec": 0.021,
+   "horizons_error_ra_dec": [
+    0.012,
+    0.004
+   ],
+   "rate_arcsec_h": 15.6,
+   "along_track": 0.004,
+   "time_offset_s": 1.0,
+   "time_error_detectable_s": 16.8,
+   "sn": 52.3,
+   "width_ratio": 0.98,
+   "n_gaia": 45,
+   "nearest_gaia_star_arcsec": 12.2,
+   "trail_arcsec": 0.13
+  },
+  {
+   "image": "cfht-2229464_184210-ccd09",
+   "name": "184210",
+   "stn": "T14",
+   "utc_mid": "2017-11-23T11:39:48.252Z",
+   "V": 20.884,
+   "dra": -0.017,
+   "ddec": -0.015,
+   "error_arcsec": 0.022,
+   "horizons_error_ra_dec": [
+    0.012,
+    0.004
+   ],
+   "rate_arcsec_h": 15.6,
+   "along_track": -0.002,
+   "time_offset_s": -0.5,
+   "time_error_detectable_s": 17.2,
+   "sn": 45.1,
+   "width_ratio": 1.01,
+   "n_gaia": 45,
+   "nearest_gaia_star_arcsec": 12.5,
+   "trail_arcsec": 0.13
+  },
+  {
+   "image": "cfht-2229465_184210-ccd09",
+   "name": "184210",
+   "stn": "T14",
+   "utc_mid": "2017-11-23T11:43:14.770Z",
+   "V": 20.884,
+   "dra": 0.04,
+   "ddec": -0.079,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.012,
+    0.004
+   ],
+   "rate_arcsec_h": 15.6,
+   "along_track": -0.087,
+   "time_offset_s": -20.2,
+   "time_error_detectable_s": 16.4,
+   "sn": 89.9,
+   "width_ratio": 1.43,
+   "n_gaia": 25,
+   "nearest_gaia_star_arcsec": 13.2,
+   "trail_arcsec": 1.3,
+   "trail_fit_dra": 0.007,
+   "trail_fit_ddec": -0.035,
+   "trail_fit_along": -0.033,
+   "trail_fit_across": -0.016,
+   "trail_fit_time_offset_s": -7.5
+  },
+  {
+   "image": "cfht-2229465_261225-ccd23",
+   "name": "261225",
+   "stn": "T14",
+   "utc_mid": "2017-11-23T11:43:14.770Z",
+   "V": 21.338,
+   "dra": 0.065,
+   "ddec": -0.087,
+   "error_arcsec": 0.021,
+   "horizons_error_ra_dec": [
+    0.085,
+    0.082
+   ],
+   "rate_arcsec_h": 18.68,
+   "along_track": -0.108,
+   "time_offset_s": -20.8,
+   "time_error_detectable_s": 50.6,
+   "sn": 70.5,
+   "width_ratio": 1.62,
+   "n_gaia": 48,
+   "nearest_gaia_star_arcsec": 17.6,
+   "trail_arcsec": 1.56,
+   "trail_fit_dra": 0.034,
+   "trail_fit_ddec": -0.026,
+   "trail_fit_along": -0.039,
+   "trail_fit_across": 0.018,
+   "trail_fit_time_offset_s": -7.6
+  },
+  {
+   "image": "cfht-2229723_1282-ccd24",
+   "name": "1282",
+   "stn": "T14",
+   "utc_mid": "2017-11-24T13:33:53.451Z",
+   "V": 14.958,
+   "dra": -0.028,
+   "ddec": 0.372,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.002,
+    0.001
+   ],
+   "rate_arcsec_h": 12.05,
+   "along_track": 0.217,
+   "time_offset_s": 64.7,
+   "time_error_detectable_s": 18.0,
+   "sn": 10393.6,
+   "width_ratio": 2.23,
+   "n_gaia": 50,
+   "nearest_gaia_star_arcsec": 14.8,
+   "trail_arcsec": 0.44
+  },
+  {
+   "image": "cfht-2229723_401801-ccd03",
+   "name": "401801",
+   "stn": "T14",
+   "utc_mid": "2017-11-24T13:33:53.451Z",
+   "V": 20.689,
+   "dra": 0.033,
+   "ddec": 0.017,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.132,
+    0.113
+   ],
+   "rate_arcsec_h": 36.78,
+   "along_track": 0.016,
+   "time_offset_s": 1.6,
+   "time_error_detectable_s": 39.2,
+   "sn": 122.5,
+   "width_ratio": 1.71,
+   "n_gaia": 21,
+   "nearest_gaia_star_arcsec": 9.0,
+   "trail_arcsec": 1.35,
+   "trail_fit_dra": 0.031,
+   "trail_fit_ddec": 0.018,
+   "trail_fit_along": 0.017,
+   "trail_fit_across": 0.031,
+   "trail_fit_time_offset_s": 1.7
+  },
+  {
+   "image": "mosaic-151124084104-CCD2",
+   "name": "100448",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:42:03.052Z",
+   "V": 18.76,
+   "dra": -0.037,
+   "ddec": 0.053,
+   "error_arcsec": 0.02,
+   "horizons_error_ra_dec": [
+    0.003,
+    0.002
+   ],
+   "rate_arcsec_h": 16.99,
+   "along_track": 0.063,
+   "time_offset_s": 13.4,
+   "time_error_detectable_s": 13.0,
+   "sn": 223.7,
+   "width_ratio": 1.07,
+   "n_gaia": 484,
+   "nearest_gaia_star_arcsec": 38.7,
+   "trail_arcsec": 0.56,
+   "trail_fit_dra": -0.032,
+   "trail_fit_ddec": 0.057,
+   "trail_fit_along": 0.066,
+   "trail_fit_across": -0.004,
+   "trail_fit_time_offset_s": 13.9
+  },
+  {
+   "image": "mosaic-151124084104-CCD2",
+   "name": "136542",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:42:03.052Z",
+   "V": 19.605,
+   "dra": -0.041,
+   "ddec": -0.009,
+   "error_arcsec": 0.021,
+   "horizons_error_ra_dec": [
+    0.079,
+    0.073
+   ],
+   "rate_arcsec_h": 18.6,
+   "along_track": 0.027,
+   "time_offset_s": 5.2,
+   "time_error_detectable_s": 47.5,
+   "sn": 87.4,
+   "width_ratio": 1.07,
+   "n_gaia": 484,
+   "nearest_gaia_star_arcsec": 20.6,
+   "trail_arcsec": 0.61,
+   "trail_fit_dra": -0.034,
+   "trail_fit_ddec": -0.009,
+   "trail_fit_along": 0.021,
+   "trail_fit_across": -0.028,
+   "trail_fit_time_offset_s": 4.2
+  },
+  {
+   "image": "mosaic-151124084104-CCD1",
+   "name": "411707",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:42:03.052Z",
+   "V": 19.7,
+   "dra": -0.015,
+   "ddec": 0.013,
+   "error_arcsec": 0.022,
+   "horizons_error_ra_dec": [
+    0.1,
+    0.091
+   ],
+   "rate_arcsec_h": 9.61,
+   "along_track": 0.017,
+   "time_offset_s": 6.4,
+   "time_error_detectable_s": 115.1,
+   "sn": 73.6,
+   "width_ratio": 1.08,
+   "n_gaia": 444,
+   "nearest_gaia_star_arcsec": 9.6,
+   "trail_arcsec": 0.32
+  },
+  {
+   "image": "mosaic-151124084104-CCD3",
+   "name": "418343",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:42:03.052Z",
+   "V": 21.346,
+   "dra": 0.027,
+   "ddec": 0.022,
+   "error_arcsec": 0.046,
+   "horizons_error_ra_dec": [
+    0.144,
+    0.116
+   ],
+   "rate_arcsec_h": 16.26,
+   "along_track": 0.003,
+   "time_offset_s": 0.7,
+   "time_error_detectable_s": 100.4,
+   "sn": 19.1,
+   "width_ratio": 1.1,
+   "n_gaia": 479,
+   "nearest_gaia_star_arcsec": 18.7,
+   "trail_arcsec": 0.53,
+   "trail_fit_dra": 0.029,
+   "trail_fit_ddec": 0.023,
+   "trail_fit_along": 0.002,
+   "trail_fit_across": 0.037,
+   "trail_fit_time_offset_s": 0.5
+  },
+  {
+   "image": "mosaic-151124084729-CCD1",
+   "name": "418343",
+   "stn": "695",
+   "utc_mid": "2015-11-24T08:48:28.052Z",
+   "V": 21.346,
+   "dra": 0.015,
+   "ddec": 0.106,
+   "error_arcsec": 0.024,
+   "horizons_error_ra_dec": [
+    0.144,
+    0.116
+   ],
+   "rate_arcsec_h": 16.26,
+   "along_track": 0.079,
+   "time_offset_s": 17.4,
+   "time_error_detectable_s": 97.0,
+   "sn": 29.8,
+   "width_ratio": 1.12,
+   "n_gaia": 419,
+   "nearest_gaia_star_arcsec": 18.2,
+   "trail_arcsec": 0.53,
+   "trail_fit_dra": 0.014,
+   "trail_fit_ddec": 0.107,
+   "trail_fit_along": 0.08,
+   "trail_fit_across": 0.073,
+   "trail_fit_time_offset_s": 17.7
+  }
+ ]
+}

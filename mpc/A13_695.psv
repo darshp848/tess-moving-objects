@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode 695
+! name Kitt Peak
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name Mayall 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.26
+# comment
+! line Archival Mosaic3 images (MzLS), Legacy Surveys, 2015 to 2017.
+! line One orbit fits these and the positions of the other stations (TMOA13).
+! line Times are mid-exposure. First seen in TESS images.
+! line Archival images: single positions of a night cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude); no astronomer has checked them.
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA13|mosaic_151124084104-CCD3-z|CCD|695|2015-11-24T08:42:03.052Z|109.7424845|+41.3783654|0.112|0.137|Gaia3|22.02|0.18|Pz|PS1_DR2|118|2015B-2001 expnum kp4m.20151124T084104
+|TMOA13|mosaic_151124084729-CCD1-z|CCD|695|2015-11-24T08:48:28.052Z|109.7424548|+41.3784193|0.036|0.034|Gaia3|21.94|0.08|Pz|PS1_DR2|118|2015B-2001 expnum kp4m.20151124T084729
+|TMOA13|mosaic_3106316-CCD1-z|CCD|695|2017-02-03T05:19:01.053Z|110.1630568|+41.5519569|0.088|0.079|Gaia3|22.09|0.18|Pz|PS1_DR2|250|2016A-0453 expnum 3106316

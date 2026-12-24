@@ -75,8 +75,8 @@ def gaia(ra, de, rad):
              f"where 1=contains(point(ra,dec),circle({ra},{de},{rad})) and pmra is not null and phot_g_mean_mag<20.9")
         subprocess.run(['curl', '-s', '-m', '90', '-A', 'generic-client', 'https://gea.esac.esa.int/tap-server/tap/sync', '--data-urlencode',
                         'REQUEST=doQuery', '--data-urlencode', 'LANG=ADQL', '--data-urlencode', 'FORMAT=csv', '--data-urlencode', 'QUERY=' + q, '-o', fn], check=True)
+    if not open(fn).readline().startswith('source_id'): os.remove(fn); raise IOError('Gaia archive gave an error, run again')
     d = np.genfromtxt(fn, delimiter=',', names=True)
-    if d.size < 5: os.remove(fn); raise IOError('gaia')
     return d
 
 _eph = None

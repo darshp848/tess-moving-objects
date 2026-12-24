@@ -208,6 +208,13 @@ def measure(k):
         p=place(lx,ly); q=tan(ra0,dec0,r0,d0); lx+=0; jx=np.array(sky(lx+1,ly))-np.array(sky(lx,ly)); jy=np.array(sky(lx,ly+1))-np.array(sky(lx,ly))
         dl=np.linalg.solve(np.c_[jx,jy],[q[0]-p[0],q[1]-p[1]]); lx+=dl[0]; ly+=dl[1]
     J=np.c_[jx,jy]
+    # wings of brighter neighbours (at least 1.5 FWHM away) are taken off with the same star shape
+    dn=np.hypot(obj['x']-lx,obj['y']-ly); nbs=[i for i in np.where((dn<R+R0)&(dn>max(1.5*fwhm,1.5/sc)))[0]]; removed=[]
+    for i in sorted(nbs,key=lambda i:-obj['flux'][i]):
+        q=fitpos(im,bad,rms,g,psf,obj['x'][i],obj['y'][i],R)
+        s_=stamp(im,q['x'],q['y'],R0) if q and q['f']>0 else None
+        if s_ is None: continue
+        im[s_[2][0,0]:s_[2][-1,0]+1,s_[1][0,0]:s_[1][0,-1]+1]-=q['f']*psf(s_[1]-q['x'],s_[2]-q['y']); removed.append([float(dn[i]*sc),float(q['f'])])
     r=search(im,bad,rms,g,psf,lx,ly,R,1.5/sc)
     out=dict(k=k,image=row['image'],utc_mid=utc,mjd_mid=mjd,exptime=exp,fwhm_arcsec=fwhm*sc,pixscale=float(sc),n_psf=len(c),candidates=cand,pick=pick)
     # blank places and planted copies
@@ -234,6 +241,11 @@ def measure(k):
             off.append(J@[a_['x']-x,a_['y']-y]); b_=fitpos(im,bad,rms,g,psf,a_['x'],a_['y'],R,width=True); wr.append(b_['w'] if b_ else np.nan)
         im[sl]=sv
     off=np.array(off); ce=[float(max(mad(off[:,j]),np.std(off[np.abs(off[:,j])<4*mad(off[:,j]),j]))) for j in (0,1)]
+    altm=[]
+    for z in cand:
+        se=np.ones(len(Xk),bool) if z['region']==0 else rk<=z['region']/1000
+        cc=np.linalg.lstsq(terms(Xk[se],Yk[se],z['order']),Dk[se],rcond=None)[0]; v=(terms(np.array([(r['x']-x0)/1000]),np.array([(r['y']-y0)/1000]),z['order'])@cc)[0]
+        z['pos']=[float(t) for t in v]
     px,py,te=place(r['x'],r['y']); ra,dec=untan(px,py,r0,d0)
     # checks
     d=r['d']; model=r['f']*psf(r['xx']-r['x'],r['yy']-r['y'])+r['b']; rad=np.hypot(r['xx']-r['x'],r['yy']-r['y'])
@@ -250,6 +262,9 @@ def measure(k):
         TT=cKDTree(np.c_[u[:,0]*np.cos(dec*D2R),u[:,1]]); dq,iq=TT.query(np.c_[st[:,2]*np.cos(dec*D2R),st[:,3]],distance_upper_bound=.6/3600)
         m=np.isfinite(dq); z=u[iq[m],2]+2.5*np.log10(st[m,5]); zz=np.median(z); z=z[np.abs(z-zz)<3*mad(z)+.02]
         if len(z)>=8 and sn>0: mag=float(np.median(z)-2.5*np.log10(r['f'])); out.update(mag_err=float(1.0857/sn),zp_scatter=float(np.std(z)),n_ps1=len(z))
+    v0=pick['pos']
+    for z in cand: z['shift_from_chosen']=[z['pos'][0]-v0[0],z['pos'][1]-v0[1]]
+    out['neighbours_removed']=removed; out['object_flux']=float(r['f'])
     sep_=np.array(tan(ra,dec,ra0,dec0))
     out.update(ra_deg=float(ra),dec_deg=float(dec),centroid_ra=ce[0],centroid_dec=ce[1],tie_ra=float(te[0]),tie_dec=float(te[1]),sn=float(sn),width_ratio=float(fw_['w']),
       width_copies_95=[float(v) for v in np.nanpercentile(wr,[2.5,97.5])],n_gaia=int(sel.sum()),gaia_rms_ra=float(s[0]),gaia_rms_dec=float(s[1]),mag=mag,band=band,
@@ -277,12 +292,14 @@ def join():
         nr=[z for z in o['neighbours'] if z[0]<1.5*o['fwhm_arcsec']]
         if nr: n.append(f"check clause 4: detections within 1.5 FWHM {nr}")
         if hypot(*o['offset_from_listed'])>1.4: n.append('source sits at the edge of the 1.5 arcsec search circle')
+        if o['neighbours_removed']: n.append(f"wings of {len(o['neighbours_removed'])} neighbour(s) taken off, nearest {min(z[0] for z in o['neighbours_removed']):.1f} arcsec")
         r={a:o[a] for a in keys}; r['ra_deg']=round(r['ra_deg'],8); r['dec_deg']=round(r['dec_deg'],8)
         for a in keys[4:]:
             if isinstance(r[a],float): r[a]=round(r[a],4)
-        r['note']='; '.join(n) if n else 'clauses 1, 2, 5, 6 hold in this code; no detected neighbour within 1.5 FWHM; clause 3 not tested here'
+        flag=any(('fails' in t or 'check' in t or 'under 15' in t) for t in n)
+        r['note']='; '.join(n+([] if flag else ['clauses 1, 2, 5, 6 hold in this code; no detected neighbour within 1.5 FWHM']))+'; clause 3 not tested here'
         r['tie_model']=dict(order=o['pick']['order'],region_pix=o['pick']['region'],loo=[round(o['pick']['loo_ra'],4),round(o['pick']['loo_dec'],4)])
-        r['candidates']=[dict(order=z['order'],region_pix=z['region'],n=z['n'],loo_total=round(z['tot'],4)) for z in o['candidates']]
+        r['candidates']=[dict(order=z['order'],region_pix=z['region'],n=z['n'],loo_total=round(z['tot'],4),shift_from_chosen=[round(t,4) for t in z['shift_from_chosen']]) for z in o['candidates']]
         for a in ('exptime','fwhm_arcsec','copies','copies_lost','copies_bias','n_blank','width_copies_95','max_excess_sigma','edge_pix','offset_from_listed','ps1_nearest','mag_err','zp_scatter','n_ps1'): r[a]=o.get(a)
         pos.append(r)
     json.dump(dict(object='A13',positions=pos,not_measured=non,remark='Errors are centroid (planted copies) and tie only; the floor of RULES.md is not added. RA errors include cos Dec. Places are relative to Gaia DR3 carried to the date.'),open(f'{REPO}/mpc/work/A13_code2.json','w'),indent=1)

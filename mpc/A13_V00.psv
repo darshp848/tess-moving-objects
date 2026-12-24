@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode V00
+! name Kitt Peak-Bok
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name Bok 2.3m
+! design Reflector
+! aperture 2.3
+! detector CCD
+! pixelScale 0.454
+# comment
+! line Archival 90Prime images (BASS), Legacy Surveys, 2016 to 2017.
+! line One orbit fits these and the positions of the other stations (TMOA13).
+! line Times are mid-exposure. First seen in TESS images.
+! line Archival images: single positions of a night cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude); no astronomer has checked them.
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA13|90prime_74220080-CCD3-r|CCD|V00|2016-02-04T05:04:56.475Z|107.8968029|+41.6594615|0.117|0.101|Gaia3|22.08|0.13|Pr|PS1_DR2|154|2015A-0801 expnum ksb160204050339
+|TMOA13|90prime_74310048-CCD2-r|CCD|V00|2016-02-13T04:05:43.005Z|107.6898372|+41.6392328|0.071|0.073|Gaia3|22.72|0.13|Pr|PS1_DR2|133|2015A-0801 expnum ksb160213040436
+|TMOA13|90prime_77980077-CCD4-r|CCD|V00|2017-02-14T04:35:19.377Z|109.9042087|+41.5309039|0.084|0.065|Gaia3|22.44|0.15|Pr|PS1_DR2|230|BASS expnum ksb170214043324
