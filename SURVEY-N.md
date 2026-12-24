@@ -1,12 +1,12 @@
 # SURVEY, worker N
 
-Written 15:07 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 15:22 UTC, 24 December 2026. DRAFT, made while the survey runs.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
 ## Fields done
 
-**Part C: 4 CCD-sectors, 538 square degrees** summed over sectors, 538 square degrees of different sky (from the pointing in the images). Another 2 second-epoch fields, 269 square degrees, are counted apart, because they were chosen for peaks already seen.
+**Part C: 5 CCD-sectors, 673 square degrees** summed over sectors, 671 square degrees of different sky (from the pointing in the images). Another 2 second-epoch fields, 269 square degrees, are counted apart, because they were chosen for peaks already seen.
 
 Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of planted objects of V 20.5 in three speed groups (6 to 10, 10 to 14, 14 to 18 px/day; slow: 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "50% limit" is the V at which half of the planted objects are found: the full blind test of Sector 22 camera 1 CCD 4 scaled by that S/N. It is an estimate, not a blind test in each field. "Known" counts listed objects brighter than V 22 that were on the CCD for more than 14 days, and how many came out at z 7.5 or more.
 
@@ -20,10 +20,12 @@ Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of pla
 | S37 1-2 | slow | 10:11 | 0:0 | 0:0 | 0:0 | 0:0 | 22 / 34 / 41 | 21.8 / 22.1 / 22.1 | 0 of 0 | no |
 | S9 1-1 | fast | 54:53 | 7:2 | 4:0 | 1:0 | 1:0 | 34 / 40 / 43 | 22.2 / 22.3 / 22.3 | 0 of 0 | no |
 | S9 1-1 | slow | 7:3 | 2:1 | 2:0 | 2:0 | 2:0 | 22 / 33 / 42 | 21.8 / 22.1 / 22.1 | 2 of 3 | no |
+| S8 1-2 | fast | 43:48 | 10:4 | 5:1 | 2:0 | 1:0 | 31 / 37 / 40 | 22.1 / 22.2 / 22.2 | 1 of 1 | no |
+| S8 1-2 | slow | 9:8 | 3:2 | 2:1 | 2:0 | 2:0 | 18 / 31 / 39 | 21.6 / 22.0 / 22.0 | 1 of 1 | no |
 
-**6 to 18 px/day, 4 fields:** 197:162 at 6.5, 25:8 at 7, 8:0 at 7.5, 2:0 at 8, 2:0 at 9. Median 50% limits 22.21 / 22.28 / 22.34. Known objects found 0 of 0.
+**6 to 18 px/day, 5 fields:** 240:210 at 6.5, 35:12 at 7, 13:1 at 7.5, 4:0 at 8, 3:0 at 9. Median 50% limits 22.20 / 22.27 / 22.33. Known objects found 1 of 1.
 
-**1 to 6 px/day, 4 fields:** 33:20 at 6.5, 10:2 at 7, 7:0 at 7.5, 7:0 at 8, 6:0 at 9. Median 50% limits 21.78 / 22.06 / 22.11. Known objects found 3 of 4.
+**1 to 6 px/day, 5 fields:** 42:28 at 6.5, 13:4 at 7, 9:1 at 7.5, 9:0 at 8, 8:0 at 9. Median 50% limits 21.78 / 22.06 / 22.10. Known objects found 4 of 5.
 
 ### Second-epoch fields
 
@@ -52,13 +54,16 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S34 1-4 | slow | 1666.9, 1962.4 | 2241.444 | 115.5119 4.1602 | 3.42, 0.24 | 3.4 | 54.4 | 8.2 | 22.6 | 0.82 | **Possible link with S7 1-4 slow (784, 1742)** z 8.4 (session P: r 45.4 +- 0.3, a 47.0, e 0.05, i 30.9; c1 0.027), in the box written before loading. No firm known object (session K). RA 115.5119, Dec +4.1602 |
 | S43 4-3 | slow | 37.7, 468.4 | 2486.544 | 97.4592 12.1300 | 0.78, -0.49 | 0.9 | 23.2 | 7.9 | 21.7 | 0.78 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 1026.2, 1937.3 | 2486.544 | 89.0671 17.6924 | -1.35, -0.46 | 1.4 | 22.9 | 7.9 | 22.7 | 0.74 | Probably chance: crowded field, 5 forward against 6 reversed |
+| S8 1-2 | fast | 442.9, 536.8 | 1529.709 | 142.0785 -13.6554 | -14.63, 2.28 | 14.8 | 10.2 | 7.8 | 22.4 | 0.89 | Uneven: the first four parts hold broad light beside the track. Weak. For session K |
 | S37 1-2 | fast | 610.1, 1333.2 | 2319.939 | 198.2809 -32.0676 | -16.39, -5.01 | 17.1 | 9.0 | 7.8 | 22.5 | 0.83 | Probable artefact: smeared, two of six parts carry it |
+| S8 1-2 | fast | 494.5, 1452.2 | 1529.709 | 144.1533 -8.7986 | -15.93, -4.91 | 16.7 | 7.4 | 7.8 | 22.7 | 0.92 | Star-like, growth in both orbits, no star residue seen. But a reversed peak of 7.5 in this field looks the same. For session K and the linker |
 | S43 4-3 | slow | 1323.4, 479.2 | 2486.544 | 97.9581 19.2364 | -0.14, -2.52 | 2.5 | 20.7 | 7.7 | 22.1 | 0.91 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S9 1-1 | fast | 596.4, 1829.7 | 1556.047 | 156.8372 -11.1852 | -17.94, -3.01 | 18.2 | 7.1 | 7.7 | 21.5 | 0.83 | Drop: long smear, star residue in the first part |
 | S47 1-4 | fast | 284.1, 685.9 | 2593.379 | 119.4747 30.6404 | -12.77, 0.55 | 12.8 | 6.9 | 7.7 | 22.5 | 0.92 | Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance |
 | S43 4-3 | slow | 52.4, 1319.5 | 2486.544 | 92.6409 12.2273 | -1.19, -1.12 | 1.6 | 17.0 | 7.7 | 22.7 | 0.90 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S9 1-1 | fast | 1352.9, 1163.4 | 1556.047 | 159.1602 -16.5735 | -17.17, 1.18 | 17.2 | 4.7 | 7.7 | 22.8 | 0.88 | Drop: a bright moving source crosses the track near day 1562 and gives most of the S/N |
 | S37 1-2 | fast | 1393.3, 1916.7 | 2319.939 | 204.6534 -30.5044 | -17.01, -1.92 | 17.1 | 4.1 | 7.6 | 22.8 | 0.96 | Weak: growth in steps, two single bins of S/N 9 and 7 |
+| S8 1-2 | fast | 1052.4, 70.1 | 1529.709 | 144.5754 -17.1540 | -11.33, 3.91 | 12.0 | 11.9 | 7.6 | 22.7 | 0.92 | Star-like but weak, growth in both orbits. For session K and the linker |
 | S34 1-4 | fast | 667.0, 423.2 | 2241.414 | 123.2460 11.4341 | 14.40, 3.64 | 14.9 | 13.6 | 7.5 | 22.0 | 0.86 | Probable artefact: broad smear along the motion, uneven growth |
 | S9 1-1 | fast | 932.3, 1085.5 | 1556.047 | 156.7049 -15.9052 | -16.98, -1.22 | 17.0 | 4.7 | 7.5 | 22.8 | 0.94 | An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance |
 | S43 4-3 | slow | 1013.8, 713.2 | 2486.544 | 96.4544 17.5263 | -1.49, -0.31 | 1.5 | 18.0 | 7.5 | 22.7 | 0.83 | Probably chance: crowded field, 5 forward against 6 reversed |
@@ -68,12 +73,16 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | Field | Range | x, y | BTJD | RA, Dec (deg) | vx, vy | px/day | delta au | z | V | shape | Object |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | S9 1-1 | slow | 49.1, 1687.7 | 1556.067 | 153.7074 -10.5693 | -3.30, -0.03 | 3.3 | 47.8 | 59.8 | 20.0 | 0.89 | (90482) Orcus |
+| S8 1-2 | fast | 1893.8, 1002.0 | 1529.709 | 150.9968 -13.6603 | -13.81, -1.67 | 13.9 | 8.2 | 55.3 | 19.6 | 0.98 | (459865) 2013 XZ8 |
 | S20 1-1 | slow | 1536.9, 529.8 | 1855.699 | 116.9804 48.6707 | 4.20, 0.44 | 4.2 | 33.1 | 52.8 | 20.1 | 0.94 | (230965) 2004 XA192 |
+| S8 1-2 | slow | 113.3, 1302.8 | 1529.712 | 141.7283 -8.8944 | -3.89, -0.23 | 3.9 | 38.1 | 29.5 | 21.3 | 0.85 | (555632) 2014 BZ57 |
 | S47 1-4 | slow | 2029.2, 444.4 | 2593.390 | 129.9134 27.0476 | -3.68, 0.28 | 3.7 | 39.5 | 26.0 | 20.5 | 0.90 | (20000) Varuna |
 | S47 1-4 | slow | 1297.1, 616.8 | 2593.390 | 125.8639 28.9712 | -4.58, 0.01 | 4.6 | 31.3 | 24.4 | 21.0 | 0.96 | (523655) 2011 VJ24 |
 | S47 1-4 | fast | 613.2, 1733.1 | 2593.379 | 123.3757 36.1137 | -8.72, 0.31 | 8.7 | 14.5 | 22.5 | 21.7 | 0.90 | (449097) 2012 UT68 |
+| S8 1-2 | slow | 1259.2, 674.5 | 1529.712 | 146.9038 -14.3690 | -3.63, 0.02 | 3.6 | 40.1 | 10.7 | 22.4 | 0.89 | (543376) 2014 BE70 |
 | S47 1-4 | fast | 1404.8, 885.9 | 2593.379 | 127.0408 30.2640 | -7.97, 0.69 | 8.0 | 16.5 | 9.3 | 22.4 | 0.62 | (797068) 2010 XS58 |
 | S9 1-1 | slow | 338.4, 1176.9 | 1556.067 | 153.8656 -13.9097 | -3.32, 0.33 | 3.3 | 47.8 | 9.2 | 22.5 | 0.86 | 2026 BS14 |
+| S8 1-2 | fast | 224.8, 1757.3 | 1529.709 | 143.2383 -6.5996 | -7.81, -0.56 | 7.8 | 16.1 | 8.3 | 22.8 | 0.64 | (559239) 2015 BF568 |
 
 ## Listed objects brighter than V 22 that were missed
 
@@ -91,12 +100,14 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S43 4-3 | slow | 1363.6, 421.1 | 2486.544 | 0.14, 2.23 | 2.2 | 20.5 | 7.8 | 22.4 | 0.84 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 830.3, 1951.7 | 2486.544 | 1.82, -0.56 | 1.9 | 18.0 | 7.7 | 22.4 | 0.92 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S43 4-3 | slow | 504.4, 685.0 | 2486.544 | -0.94, -0.08 | 0.9 | 23.8 | 7.7 | 22.7 | 0.79 | Probably chance: crowded field, 5 forward against 6 reversed |
+| S8 1-2 | slow | 1260.3, 1151.8 | 1529.712 | 3.74, 0.22 | 3.7 | 54.1 | 7.6 | 22.8 | 0.86 | Uneven: two single bins of S/N 10 and 6 |
 | S43 4-3 | slow | 779.2, 1080.6 | 2486.544 | 2.74, 0.90 | 2.9 | 22.3 | 7.5 | 22.5 | 0.90 | Probably chance: crowded field, 5 forward against 6 reversed |
+| S8 1-2 | fast | 1703.1, 1758.9 | 1529.709 | 11.32, -2.55 | 11.6 | 9.2 | 7.5 | 22.7 | 0.89 | Looks like a point source with steady growth: what chance can give at this level |
 | S43 4-3 | slow | 36.4, 463.8 | 2486.544 | 1.07, 0.82 | 1.3 | 47.0 | 7.5 | 21.8 | 0.80 | Probably chance: crowded field, 5 forward against 6 reversed |
 
 ## Claimed but not finished
 
-S8 1-2.
+S45 4-2.
 
 ## Problems
 
