@@ -405,3 +405,4 @@ CORRECTION, shifted sets (18:39:14 UTC): css_report.py drops a shifted place whe
   S17 object 0 (5.9), peak 4 0 (3.0), peak 3 0 (7.5), A14 0 (22.5), A13 0 (11.7), A11 1 (49.6), A5 1 (164.6).
   Without places where one night holds more than 15 sigma (after the fact): 0 for all seven, highest 3.6, 3.0, 3.4, 3.2, 3.0, 3.4, 3.5.
   So by the letter of the rule A11 and A5 fail the clause "no shifted set as high"; the sets come from bright sources on one night each (2021-12-01 and 2020-01-27). The S/N values do not change.
+AFTER THE FINAL FILE (18:39:57 UTC): the run goes on to 19:45 UTC, so the 18 nights of A5 that were left, the last night of A11 (2026-02-13) and A4 are read now, at the places already pushed, with the same rule. Clause on shifted sets: counted with css_shift_all.py, both counts given. Reading stops at 19:08 UTC at the latest. Whatever comes out is added with its time, also if it speaks against the objects.
