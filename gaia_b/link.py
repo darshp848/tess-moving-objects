@@ -249,8 +249,8 @@ def full(s,k,idx,n,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,cov,maxarea,area2,gapmax,dept
             x=fit(s1,k,i1,n+1,U,R,jd,pos,gm,tp0,3,c1)
             if not x<7.*(2*n-3): continue
             n1=grow(s1,k,i1,n+1,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,c1,maxarea,None,gapmax,st)
-            if n1>bn+1 or (n1==bn+1 and bn==n and z==0): bn=n1;bs=s1;bi=i1;bc=c1
-        if bn==n: break
+            if n1>bn: bn=n1;bs=s1;bi=i1;bc=c1
+        if bn==n or (bn==n+1 and z>0): break      # a lone extra detection is only trusted as the first step
         s[:]=bs;idx[:]=bi;cov[:]=bc;n=bn
     return n
 @nb.njit(parallel=True,cache=True)
@@ -264,14 +264,14 @@ def run(A,Bk,I,J,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,maxarea,area2,gapmax,depth):
         for z in range(3): s[z]+=s[3+z]*(tp0+2.*k-tm)
         c=fit(s,k,idx,4,U,R,jd,pos,gm,tp0,4,cov); chi4[q]=c
         r=np.sqrt(s[0]**2+s[1]**2+s[2]**2)
-        if not c<16. or r<5.2 or r>31. or (s[3]**2+s[4]**2+s[5]**2)>2.05*MU/r: continue
+        if not c<16. or r<5.2 or r>31. or (s[3]**2+s[4]**2+s[5]**2)>3.*MU/r: continue
         n=full(s,k,idx,4,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,cov,maxarea,area2,gapmax,depth)
         chi[q]=fit(s,k,idx,n,U,R,jd,pos,gm,tp0,2,cov); nn[q]=n; S[q]=s; KK[q]=k
         for a in range(n): IDX[q,a]=idx[a]
     return IDX,nn,chi,S,KK,chi4
 def nvis(jd,ix):
     t=np.sort(jd[ix]); return 1+int((np.diff(t)>3).sum())
-def link(d,ti,tj,pl,rev=False,Tmin=4.,Tmax=100.,cmax=14.,dg=40,maxarea=2500.,area2=150000.,gapmax=250.,depth=5,verbose=True,limit=None):
+def link(d,ti,tj,pl,rev=False,Tmin=4.,Tmax=250.,cmax=14.,dg=40,maxarea=2500.,area2=150000.,gapmax=250.,depth=5,verbose=True,limit=None):
     t0=time.time(); U0,R0=frame(d,rev); jd0=d['jd']; b=np.degrees(np.arcsin(U0[:,2])); cs,ce=crossings(jd0)
     o=np.concatenate([s+np.argsort(b[s:e]) for s,e in zip(cs,ce)]); inv=np.empty(len(o),np.int64); inv[o]=np.arange(len(o))
     U=np.ascontiguousarray(U0[o]);R=np.ascontiguousarray(R0[o]);jd=jd0[o];g=d['g'][o].astype(np.float64);Bl=b[o]; ct=np.array([np.median(jd[s:e]) for s,e in zip(cs,ce)])

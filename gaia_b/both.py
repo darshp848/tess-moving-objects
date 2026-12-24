@@ -9,8 +9,9 @@ def merge(F):
         if len(s&used)>0.34*len(s): continue
         used|=s;out.append(f)
     return out
-def ok(f): return f[1]>=4 and f[0]>=7 and f[2]<2
-def weak(f): return f[1]==3 and f[0]>=8 and f[2]<1
+def bound(f): return 1/f[4]>-0.02     # unbound orbits out, near-parabolic comets stay
+def ok(f): return f[1]>=4 and f[0]>=7 and f[2]<2 and bound(f)
+def weak(f): return f[1]==3 and f[0]>=8 and f[2]<1 and bound(f)
 def both(d,i,j,pl,rev=False,verbose=False,**k):
     a=link(d,i,j,pl,rev,verbose=verbose);b=link1(d,i,j,pl,rev,verbose=verbose);return merge(a+b),a,b
 if __name__=='__main__':

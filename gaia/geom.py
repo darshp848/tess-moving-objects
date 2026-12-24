@@ -10,12 +10,17 @@ def tid_time(tid):
     """transit_id to TDB days from T0."""
     tcb = np.interp((np.asarray(tid, np.int64) >> 17) * 204800.0, _o[:, 0], _o[:, 1]) + J2010
     return tcb - (1.550519768e-8 * (tcb - 2443144.5003725)) - T0
-def gaia_pos(t, sign=1.0):
-    """Barycentric place of Gaia. sign=-1 gives the reversed-parallax control sky (Gaia mirrored through the Sun)."""
+_e = np.radians(23.4392911); _E = np.array([[1, 0, 0], [0, np.cos(_e), np.sin(_e)], [0, -np.sin(_e), np.cos(_e)]])     # equator to ecliptic
+def turn(phase):
+    c, s = np.cos(np.radians(phase)), np.sin(np.radians(phase))
+    return _E.T @ np.array([[c, -s, 0], [s, c, 0], [0, 0, 1]]) @ _E
+def gaia_pos(t, phase=0.0):
+    """Barycentric place of Gaia. A phase in degrees gives a control sky: Gaia's orbit turned about the ecliptic pole.
+    180 is the reversed parallax. Detections, dates, scan pattern and clustering stay the same."""
     jd = np.asarray(t) + T0; i = np.clip(np.searchsorted(_g[:, 0], jd) - 1, 0, len(_g) - 2)
     h = _g[i + 1, 0] - _g[i, 0]; s = ((jd - _g[i, 0]) / h)[..., None]; h = h[..., None]
     p = (2*s**3-3*s**2+1)*_g[i, 1:4] + (s**3-2*s**2+s)*h*_g[i, 4:7] + (3*s**2-2*s**3)*_g[i+1, 1:4] + (s**3-s**2)*h*_g[i+1, 4:7]
-    return sign * p
+    return p if phase == 0 else p @ turn(phase).T
 def unit(ra, dec):
     a, d = np.radians(np.asarray(ra, float)), np.radians(np.asarray(dec, float))
     return np.stack([np.cos(d)*np.cos(a), np.cos(d)*np.sin(a), np.sin(d)], -1)

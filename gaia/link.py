@@ -1,6 +1,6 @@
 """Link pairs of different visits (gap 0.5 to 60 days) under a grid of distances and radial speeds, fit an orbit,
 then grow each link with every detection (also single ones) that falls on the predicted path.
-usage: link.py DIR T1 T2 OUT [WORKERS] [SIGN] [PAIRSUB]   window centres from T1 to T2 (days from T0), step 30"""
+usage: link.py DIR T1 T2 OUT [WORKERS] [PHASE] [PAIRSUB]   window centres from T1 to T2 (days from T0), step 30"""
 import sys, os, numpy as np, numba as nb, math, glob, time, pickle, concurrent.futures as cf, multiprocessing as mp
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M
@@ -33,36 +33,41 @@ def states(u1, u2, G1, G2, t1, t2, r0, rd, tref, slo, shi, idx, S):
             X[k] = 0.5*(pa+pb); V[k] = (pb-pa)/dt; v2 += V[k]**2
         r = 0.5*(ra+rb)
         if v2 > 2*M.GM/r*1.02 + (2e-5*r)**2: continue
-        tau = -0.5*(a+b); g = M.grav(X, V, tau); q = 0.
-        for k in range(3): S[n, k] = X[k]+V[k]*tau+g[k]; q += S[n, k]**2
-        # velocity at tref
-        q = math.sqrt(q); f = -M.GM*tau/(0.5*(q+r))**3
-        for k in range(3):
-            S[n, 3+k] = (V[k]+f*0.5*(X[k]+S[n, k]))/q; S[n, k] /= q
+        # f and g series, good to under 1 arcsec for 45 days beyond 5 au
+        tau = -0.5*(a+b); r3 = 1/(r*r*r); m = M.GM*r3*tau; vr = X[0]*V[0]+X[1]*V[1]+X[2]*V[2]; q = 0.
+        e = vr/(r*r); f = 1-0.5*m*tau+0.5*m*tau*tau*e; g = tau-m*tau*tau/6; fd = -m+1.5*m*tau*e; gd = 1-0.5*m*tau
+        for k in range(3): S[n, k] = f*X[k]+g*V[k]; S[n, 3+k] = fd*X[k]+gd*V[k]; q += S[n, k]**2
+        q = 1/math.sqrt(q)
+        for k in range(6): S[n, k] *= q
         idx[n] = i; n += 1
     return n
 @nb.njit(cache=True, fastmath=True)
 def cluster(S, idx, n, t1, t2, gm, tref, cellr, sg, tolp, tolv, gap, out, nout):
     """Pairs of pairs that agree in place and velocity. Appends index couples to out."""
-    ky = np.empty(n, np.int64); NB = 1 << 20
+    dvmax = (3.5*1.4143*sg/0.0739+tolv)**2            # loosest case: two 1.775 h pairs
+    ky = np.empty(n, np.int64); NB = 1 << 20; nr = int(math.pi/cellr)+3; ct = np.empty(nr); al = np.empty(n)
+    for i in range(nr): ct[i] = max(1e-3, math.cos((i+0.5)*cellr-1.5707963267948966))/cellr
     for i in range(n):
-        d = math.asin(min(1., max(-1., S[i, 2]))); iy = int((d+1.5707963267948966)/cellr); c = max(1e-3, math.cos((iy+0.5)*cellr-1.5707963267948966))
-        a = math.atan2(S[i, 1], S[i, 0])+math.pi; ky[i] = iy*NB+int(a*c/cellr)
-    o = np.argsort(ky); ks = ky[o]
+        iy = int((math.asin(min(1., max(-1., S[i, 2])))+1.5707963267948966)/cellr); al[i] = math.atan2(S[i, 1], S[i, 0])+math.pi
+        ky[i] = iy*NB+int(al[i]*ct[iy])
+    o = np.argsort(ky); ks = ky[o]; nx = 0
     for p in range(n):
-        i = o[p]; I = idx[i]; ti = 0.5*(t1[I]+t2[I]); si = sg/(t2[I]-t1[I])
-        iy = ky[i]//NB; d = math.asin(min(1., max(-1., S[i, 2]))); a = math.atan2(S[i, 1], S[i, 0])+math.pi
-        for dy in range(-1, 2):
-            c = max(1e-3, math.cos((iy+dy+0.5)*cellr-1.5707963267948966)); ix = int(a*c/cellr); base = (iy+dy)*NB
-            lo = np.searchsorted(ks, base+ix-1); 
-            while lo < n and ks[lo] <= base+ix+1:
-                j = o[lo]; lo += 1; J = idx[j]
-                if J <= I: continue
-                tj = 0.5*(t1[J]+t2[J]); dt = abs(ti-tj)
+        i = o[p]; iy = ks[p]//NB; k0 = ks[p]+1; k1 = (iy+1)*NB+int(al[i]*ct[iy+1])
+        while nx < n and ks[nx] < k1-1: nx += 1
+        for half in range(2):
+            lo = p+1 if half == 0 else nx; top = k0 if half == 0 else k1+1
+            while lo < n and ks[lo] <= top:
+                j = o[lo]; lo += 1; dv = 0.
+                for k in range(3): dv += (S[i, 3+k]-S[j, 3+k])**2
+                if dv > dvmax: continue
+                I = idx[i]; J = idx[j]
+                if J < I: I, J = J, I
+                ti = 0.5*(t1[I]+t2[I]); tj = 0.5*(t1[J]+t2[J]); dt = abs(ti-tj)
                 if dt < 0.5 or dt > gap or abs(gm[I]-gm[J]) > 0.8: continue
-                sj = sg/(t2[J]-t1[J]); dv = 0.; dp = 0.
-                for k in range(3): dv += (S[i, 3+k]-S[j, 3+k])**2; dp += (S[i, k]-S[j, k])**2
+                si = sg/(t2[I]-t1[I]); sj = sg/(t2[J]-t1[J])
                 if dv > (3.5*math.sqrt(si*si+sj*sj)+tolv)**2: continue
+                dp = 0.
+                for k in range(3): dp += (S[i, k]-S[j, k])**2
                 if dp > (3.5*math.sqrt((si*(ti-tref))**2+(sj*(tj-tref))**2)+tolp)**2: continue
                 if nout >= len(out): return nout
                 out[nout, 0] = I; out[nout, 1] = J; nout += 1
@@ -82,7 +87,7 @@ def cells(ra, dec, NXC, OFC):
     return o
 class Det:
     """All detections of a stretch of time, ordered by time bin and sky cell."""
-    def __init__(s, D, ta, tb, sign=1.0, red="red"):
+    def __init__(s, D, ta, tb, phase=0.0, red="red"):
         T = []; X = []
         for f in sorted(glob.glob(f"{D}/{red}/rev?????.npz")):
             z = np.load(f); tid = z["tid"]
@@ -94,7 +99,7 @@ class Det:
         b = np.floor((s.t-ta)/TB).astype(np.int64); k = b*NC+cells(s.ra.astype(float), s.dec.astype(float), NXC, OFC); o = np.argsort(k, kind="stable")
         s.tid, s.ra, s.dec, s.g, s.t = s.tid[o], s.ra[o], s.dec[o], s.g[o], s.t[o]; s.key = k[o]
         s.b0 = np.searchsorted(s.key, np.arange(0, b.max()+2)*NC); s.t0 = ta; s.nb = int(b.max()+1)
-        s.gt = np.arange(ta-1, tb+1.01, TB/2); s.gG = M.gaia_pos(s.gt, sign); s.sign = sign
+        s.gt = np.arange(ta-1, tb+1.01, TB/2); s.gG = M.gaia_pos(s.gt, phase); s.phase = phase
 @nb.njit(cache=True, fastmath=True)
 def interpG(t, gt0, dt, gG, o):
     x = (t-gt0)/dt; i = min(max(1, int(x)), len(gG)-3); f = x-i
@@ -182,7 +187,7 @@ def srange(u1, u2, G1, G2, dt, sg, S, lo, hi):
             if math.sqrt(v)/dt[i] < math.sqrt(2*M.GM/r)*1.03+4*sg*r/dt[i]+8e-4:       # 8e-4: room for a changing distance
                 lo[i] = min(lo[i], s-3e-3); hi[i] = max(hi[i], s+3e-3)
 def window(a):
-    tref, D, sign, sub, out, red = a
+    tref, D, phase, sub, out, red = a
     if os.path.exists(out): return None
     tm = time.time(); Z = []
     for f in sorted(glob.glob(f"{D}/{sub}/rev?????.npz")):
@@ -194,7 +199,7 @@ def window(a):
     if not Z: return None
     a, b, ra, dec, g = (np.concatenate(x) for x in zip(*Z)); t1 = M.tid_time(a); k = abs(t1-tref) < HALF
     a, b, ra, dec, g, t1 = a[k], b[k], ra[k], dec[k], g[k], t1[k]; t2 = M.tid_time(b); gm = g.mean(1)/64
-    u1, u2 = M.unit(ra[:, 0], dec[:, 0]), M.unit(ra[:, 1], dec[:, 1]); G1, G2 = M.gaia_pos(t1, sign), M.gaia_pos(t2, sign); n = len(a)
+    u1, u2 = M.unit(ra[:, 0], dec[:, 0]), M.unit(ra[:, 1], dec[:, 1]); G1, G2 = M.gaia_pos(t1, phase), M.gaia_pos(t2, phase); n = len(a)
     lo = np.empty(n); hi = np.empty(n); srange(u1, u2, G1, G2, t2-t1, SIG*1.4142, np.arange(1/31., 1/5.2, 2.6e-3), lo, hi)
     S = np.empty((n, 6)); idx = np.empty(n, np.int64); buf = np.empty((5_000_000, 2), np.int64); K = np.zeros(0, np.int64); HH = np.zeros(0, np.int32); H = hypotheses(); surv = 0
     for h, (r, rd) in enumerate(H):
@@ -210,8 +215,8 @@ def window(a):
     np.savez(out + ".tmp.npz", **seeds); os.replace(out + ".tmp.npz", out); return info
 def main():
     D = sys.argv[1]; T1, T2 = float(sys.argv[2]), float(sys.argv[3]); O = sys.argv[4]; w = int(sys.argv[5]) if len(sys.argv) > 5 else 4
-    sign = float(sys.argv[6]) if len(sys.argv) > 6 else 1.0; sub = sys.argv[7] if len(sys.argv) > 7 else "pairs"; red = sys.argv[8] if len(sys.argv) > 8 else "red"
-    os.makedirs(O, exist_ok=True); J = [(t, D, sign, sub, f"{O}/seeds_{int(t):+05d}.npz", red) for t in np.arange(T1, T2+0.1, STEP)]
+    phase = float(sys.argv[6]) if len(sys.argv) > 6 else 0.0; sub = sys.argv[7] if len(sys.argv) > 7 else "pairs"; red = sys.argv[8] if len(sys.argv) > 8 else "red"
+    os.makedirs(O, exist_ok=True); J = [(t, D, phase, sub, f"{O}/seeds_{int(t):+05d}.npz", red) for t in np.arange(T1, T2+0.1, STEP)]
     with cf.ProcessPoolExecutor(w, mp_context=mp.get_context("spawn")) as e:
         for r in e.map(window, J): print(r, flush=True)
 if __name__ == "__main__": main()

@@ -32,7 +32,7 @@ def solve1(i1,j1,k,U,R,jd,qs,out):
     for q in range(3):
         out[q]=Ra[q]+qa*ua[q]; out[3+q]=(R[k,q]+qb*U[k,q]-out[q])/T-a[q]*T/2; v2+=out[3+q]**2; vr+=out[3+q]*out[q]/r
     vt=np.sqrt(max(v2-vr*vr,0.)); ve=np.sqrt(2.05*MU/r)
-    if r+3*sa<5.4 or r-3*sa>30.5 or sa>0.5*r: return False
+    if r+3*sa<5.4 or r-3*sa>30.5: return False
     if vt>ve*(1+3*sa/r) or abs(vr)>0.8*ve+3*sd/abs(T): return False
     return True
 @nb.njit(parallel=True,cache=True)
@@ -78,7 +78,7 @@ def run1(A,Kk,I,J,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,maxarea,area1,area2,gap1,gapma
         ta=.5*(jd[idx[0]]+jd[idx[1]]);k=int(round(((ta+jd[idx[2]])/2-tp0)/2));cov=np.zeros((6,6));dt=tp0+2.*k-ta;r=np.sqrt(s[0]**2+s[1]**2+s[2]**2)
         for z in range(3): x=s[z];s[z]+=s[3+z]*dt-MU*x/r**3*dt*dt/2;s[3+z]-=MU*x/r**3*dt
         c=fit(s,k,idx,3,U,R,jd,pos,gm,tp0,3,cov); r=np.sqrt(s[0]**2+s[1]**2+s[2]**2)
-        if not c<9. or r<5.3 or r>31. or (s[3]**2+s[4]**2+s[5]**2)>2.05*MU/r: continue
+        if not c<9. or r<5.3 or r>31. or (s[3]**2+s[4]**2+s[5]**2)>3.*MU/r: continue
         # one more single within gap1 days in a small ellipse, else stop
         n=full(s,k,idx,3,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,cov,maxarea,area1,gap1,1)
         if n<5: continue
@@ -87,17 +87,18 @@ def run1(A,Kk,I,J,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,maxarea,area1,area2,gap1,gapma
         chi[q]=fit(s,k,idx,n,U,R,jd,pos,gm,tp0,2,cov);nn[q]=n;S[q]=s;KK[q]=k
         for a in range(n): IDX[q,a]=idx[a]
     return IDX,nn,chi,S,KK
-def link1(d,ti,tj,pl,rev=False,TM=36.,dg=32,maxarea=2500.,area1=20000.,area2=100000.,gap1=60.,gapmax=250.,depth=4,verbose=True,sub=1):
+def link1(d,ti,tj,pl,rev=False,TM=100.,dg=32,maxarea=2500.,area1=20000.,area2=100000.,gap1=60.,gapmax=250.,depth=4,verbose=True,sub=1):
     t0=time.time();U0,R0=frame(d,rev);jd0=d['jd'];b=np.degrees(np.arcsin(U0[:,2]));cs,ce=crossings(jd0)
     o=np.concatenate([s+np.argsort(b[s:e]) for s,e in zip(cs,ce)]);inv=np.empty(len(o),np.int64);inv[o]=np.arange(len(o))
     U=np.ascontiguousarray(U0[o]);R=np.ascontiguousarray(R0[o]);jd=jd0[o];g=d['g'][o].astype(np.float64);Bl=b[o];L=np.degrees(np.arctan2(U[:,1],U[:,0]));ct=np.array([np.median(jd[s:e]) for s,e in zip(cs,ce)])
     I=inv[ti][::sub];J=inv[tj][::sub];pos=np.ascontiguousarray(pl['pos']);gm=pl['gm'];tp0=float(pl['t0'])
     cap=300;cnt,K=seeds1(I,J,U,R,jd,g,Bl,L,cs,ce,ct,TM,dg,cap,QG);c=np.minimum(cnt,cap)
     if verbose: print('pairs',len(I),'seeds',cnt.sum(),'cap hit',(cnt>cap).sum(),round(time.time()-t0),'s',flush=True)
-    A=np.repeat(np.arange(len(I)),c);Kk=np.concatenate([K[a,:m] for a,m in enumerate(c) if m]).astype(np.int64);res=[];CH=50000
+    A=np.repeat(np.arange(len(I)),c);Kk=np.concatenate([K[a,:m] for a,m in enumerate(c) if m] or [np.zeros(0,int)]).astype(np.int64);res=[];CH=50000
     for x in range(0,len(A),CH):
         r=run1(A[x:x+CH],Kk[x:x+CH],I,J,U,R,jd,g,Bl,cs,ce,ct,pos,gm,tp0,maxarea,area1,area2,gap1,gapmax,depth);k=r[1]>=6;res.append([z[k] for z in r])
         if verbose and (x//CH)%4==0: print(' grown',x+CH,'of',len(A),'kept',sum(len(z[1]) for z in res),round(time.time()-t0),'s',flush=True)
+    if not res: return []
     IDX,n,chi,Sx,KK=[np.concatenate([z[q] for z in res]) for q in range(5)]
     vis=np.array([nvis(jd,IDX[a,:int(n[a])]) for a in range(len(n))],int);order=np.lexsort((chi/np.maximum(2*n-6,1),-n,-vis));used=np.zeros(len(jd),bool);final=[]
     for a in order:
