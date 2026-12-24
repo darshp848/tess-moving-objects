@@ -1,6 +1,6 @@
 # Review of the "Sector 11 object" by Fable, from scratch
 
-Branch `fable-s11`, 24 December 2026. Code, rules and numbers: `review-s11/`. Rules with pass lines: `review-s11/RULES.md` (each part was pushed before the pixels it concerns were looked at; the commit times show it).
+Branch `fable-s11`, 24 December 2026. Code, rules and numbers: `review-s11/`. Rules with pass lines: `review-s11/RULES.md` (each part was pushed before the pixels it concerns were looked at, and the commit times show it; the few checks made afterwards, or with knowledge of the lead's result, are marked as such).
 
 ## Verdict: NOT BROKEN. Also not confirmed.
 
@@ -154,6 +154,7 @@ So on three more nights there is no point source of the TESS brightness on my or
 - It is the strongest unmasked peak in the whole cutout: 7.2, the next anywhere is 4.0. The region of my rule (B) (orbit from TESS and 23 May 2018, 3 sigma, no February data) covers 5.5% of the cutout, and the peak is in it: 4.1 arcsec along the line and 0.2 arcsec across from the prediction, 0.6 sigma.
 - Its brightness is what the 23 May source predicts (expected 0.26, found 0.34 +- 0.04).
 - Chance: none of 1000 shifted regions reaches it, but they overlap; only about 18 are independent, so by counting I can say p below about 0.05 and no more. My rule asked for below 0.01. And I knew the lead's place when I ran it. **So: a second night that fits, not a second night that passes.**
+- The same orbit carried to 2021 does not find it again: in the i frame of 2 March 2021 the predicted place (+-1.4 arcsec) holds 0.9 sigma where 3.2 was expected if the body kept its 2018 brightness law and i equals r; the best pixel within 4.5 arcsec is 3.3 sigma (chance 0.18). In the g frame of 25 July 2021 the expected S/N is 2.3, so it says nothing. One weak miss; it does not decide anything.
 - Conditional fits (not part of the verdict): TESS + May: chi-square 10.9 for 26. TESS + February alone predicts the May source to 8.8 arcsec along and 0.4 across. TESS + both: chi-square 12.0 for 28, e 0.9988 +- 0.0003, q 16.734 +- 0.004 au, 1/a (barycentric) +0.000025 +- 0.000018 per au. If both sources are the body, the orbit is very slightly bound; I say nothing beyond that.
 
 Not checked: the six frames of `WANTED-S11.md` (among them 1 March 2021, i, 202 s, the deepest); DECam frames before December 2017 and after October 2021; frames between the 2-day steps; the three i frames of 23 May 2018 the lead used (not in the list I had); Pan-STARRS1 (the path is at its southern limit; single-epoch depth near 21.8 is no deeper than the TESS brightness and far short of r 23.3); ZTF and SkyMapper (too shallow); NOIRLab Data Lab catalogues (the service returned database errors); the raw NOIRLab copies of the frames.
