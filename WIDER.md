@@ -9,7 +9,7 @@
 1. The bright "missed" known objects are mostly catalogue orbits from a few days of data, not search failures. Flag such orbits in the known-object check, and do not read "no known object at this place" as clearing a peak against them.
 2. Ixion is explained: galactic bulge. Not a bug.
 
-First version 17:03 UTC, 24 December 2026. Still running: one ecliptic chip as a test (pass line pushed 17:02, commit 3676e1e). M = measured here or from the run's records, P = from a paper, G = guessed.
+First version 17:03, updated 17:50 UTC, 24 December 2026. M = measured here or from the run's records, P = from a paper, G = guessed.
 
 ## Proposals, best first
 
@@ -17,11 +17,11 @@ First version 17:03 UTC, 24 December 2026. Still running: one ecliptic chip as a
 |---|---|---|---|---|---|---|
 | 1 | Field driver that never idles and reads all branches' claims | Up to about 11 of 39 machine-hours back: 9.0 idle + 2.4 duplicate (M), about 30% more fields (G, if all of it were recoverable) | 1 to 2 h (G) | Low. Memory: checks beside a field killed 5 runs (M) | `lost_time.md` | lead |
 | 2 | Compare every new peak with published element tables and short-arc orbits **before** ground work | Up to about 9 session-hours a run went on objects others had published (estimate from commit times, maybe off by 2) | 1 h (G) | Low | `lost_time.md` | lead, checker |
-| 3 | Flag catalogue orbits from one opposition in the known-object check and recovery figures | Recovery to V 22 read correctly: 73 of 79 fast (92%) and 182 of 213 slow (85%) for sound orbits, against 0 of 5 and 3 of 21 for one-season orbits (M) | under 1 h (G) | None for the search | `recovery_by_orbit.json`, `misses.json` | lead |
+| 3 | Flag catalogue orbits from one opposition in the known-object check and recovery figures | Recovery to V 22 read correctly: 73 of 79 fast (92%) and 182 of 213 slow (85%) for sound orbits, against 0 of 5 and 3 of 21 for one-season orbits (M). Checked on 22 records pushed later, rule written first: 34 of 42 against 1 of 10, **passed** (M) | under 1 h (G) | None for the search | `recovery_by_orbit.json`, `misses.json`, `PLAN.md` | lead |
 | 4 | Search the ecliptic strip, Sectors 42 to 44, camera 1 (11 fields) | About 1 new object, 0.1 to 0.6 per machine-hour (G, scaled from known orbits (M) and the survey's new-to-known ratio) | about 3 machine-hours (G) | Main-belt asteroids far from opposition add forward peaks that reversed tracks do not show | `unsearched.md`; test below | survey workers |
 | 5 | Classifier for peaks of z 6.5 to 7.5 (reversed = false, planted = true; test on unseen fields) | At most the known objects now under the line: +29 of 390 slow, +4 of 125 fast, sound orbits, V to 22.5 (M). Elsewhere 500 times fewer false candidates for 0.2 mag (P, Fraser 2024, 2407.21142 §3.3); do not expect that here | 1 to 3 h (G) | Learns the planted objects, not real ones | `misses.json`, `literature.md` | methods |
 | 6 | State depth place by place, not one median per field; bulge fields need their own limit | Honest limits. Near Ixion planted copies reach S/N 9.6 where the field median predicts about 28 (M) | 1 to 2 h (G) | None | details below | lead |
-| 7 | Honest orbit errors: fit the known links as if unknown and scale the formal errors | Fewer lost follow-ups and wrong links. In a simulation by GPT-6.3 Astra, regions meant to hold the truth 95% of the time held it in 70 and 35 of 120 (from `assistant/reviews-by-gpt/cloud-orbit-errors.md`, not rerun) | 20 min to 2 h (G) | Few objects, mostly bright | that review | any |
+| 7 | Replace `methods/linktool` with the newer `tools/c` copy | Predicted places 1.6 to 1.7 times closer to truth: median 26, 120, 486 arcsec at 1, 3, 7 years against 42, 205, 818 (M, 96 known objects) | 10 min (G) | Links made by `linkall` could change: run it again | `orbit_errors.md` | methods |
 | 8 | Brightness from planted copies beside each object, at its own speed | Error from about 0.4 mag (M, methods test 16) to about 0.15 (G) | 1 to 5 min per object (G) | Colour may dominate | Ixion run shows copies are quick (M) | follow-up |
 | 9 | ZTF stacks of single nights with many exposures | Can give the "one night shows it alone" that several objects lack. V 22.2 at 50% per night (P, Jongma 2026, 2611.16046 §2) | 0.5 to 1 h (G) | Needs about 40 exposures in a night, rare (G) | `literature.md` | follow-up |
 | 10 | A wider kernel for comae, tried first on saved candidates | Might explain S2 1-3 and S11 1-4, which look spread out; might open distant active objects (G) | 1 to 2 h plus a field reload (G) | Star residue may gain as much | untested idea | methods |
@@ -61,11 +61,11 @@ Of the last row, three entries are 2013 QQ95, whose orbit ends in 2013 and is po
 `results/wider/literature.md`. Nothing found clearly beats the core method on a 4-core machine.
 
 ### 5. Accuracy of the objects in hand
-In order of value: orbit errors (proposal 7), brightness from planted copies (8), single-night ground images (9), and the flux correction already on `methods` (test 16) applied to every listed V.
+**Orbit errors, tested** (`results/wider/orbit_errors.md`, rule written first): **failed**, narrowly and in the opposite direction from what was expected. For orbits from two TESS peaks about two years apart the formal errors are too large, not too small (81% of test offsets inside the fitted region, 55 to 80% allowed). So do not enlarge them for such pairs; do not shrink them either. This says nothing about orbits that use ground places, where `OBJECTS.md` and the review by GPT-6.3 Astra find errors too small. Then, in order of value: brightness from planted copies (8), single-night ground images (9), and the flux correction already on `methods` (test 16) applied to every listed V.
 
 ## Not checked
 - The other helpers' numbers were not rechecked by a second pass, except where a number above is marked M from my own scripts.
 - The loss figures come from commit times. CPU use of idle machines is not in git.
 - Ixion is one object. Other bright misses were not loaded.
 - Orbit quality was read from today's MPC file; the run's own known lists were not rebuilt.
-- Proposals 5, 7, 8, 9 and 10 were not tested.
+- Proposals 5, 8, 9 and 10 were not tested.
