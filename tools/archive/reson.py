@@ -1,0 +1,11 @@
+"""Does the object librate in a resonance with Neptune? 21 orbits drawn from the fit, 200,000 years, Sun and four giant planets. python reson.py ORBIT p q OUT   (p:q, Neptune makes p turns while the object makes q)"""
+import sys, json, numpy as np, rebound, eph, fit
+f, p, q, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]; o = json.load(open(f)); t0 = o['epoch']; S = fit.draw(np.array(o['state']), np.array(o['cov']) * 9, 21, seed=2); ob = 0.4090926006005829; Rx = np.array([[1, 0, 0], [0, np.cos(ob), np.sin(ob)], [0, -np.sin(ob), np.cos(ob)]]); s = rebound.Simulation(); s.G = eph.GM; M = {10: 1 + 1 / 332946.05 * 1.0123 + 1 / 408523.7 + 1 / 6023600 + 1 / 3098708, 5: 1 / 1047.348644, 6: 1 / 3497.9018, 7: 1 / 22902.944, 8: 1 / 19412.259}
+t = eph.utc2tdb(t0) if False else t0
+for b in (10, 5, 6, 7, 8): x, v = Rx @ np.ravel(eph.body(b, t)), Rx @ np.ravel(eph.bodyv(b, t))[-3:]; s.add(m=M[b], x=x[0], y=x[1], z=x[2], vx=v[0], vy=v[1], vz=v[2])
+for c in S: x, v = Rx @ c[:3], Rx @ c[3:]; s.add(m=0, x=x[0], y=x[1], z=x[2], vx=v[0], vy=v[1], vz=v[2])
+s.N_active = 5; s.move_to_com(); s.integrator = 'whfast'; s.dt = 150.; Y = 365.25; T = np.arange(0, 200000, 100.); ph = np.empty((len(T), len(S))); A = np.empty_like(ph)
+for i, y in enumerate(T):
+    s.integrate(y * Y, exact_finish_time=0); com = s.com(0, 5) if False else s.com(); n = s.particles[4].orbit(primary=com)
+    for k in range(len(S)): e = s.particles[5 + k].orbit(primary=com); A[i, k] = e.a; ph[i, k] = np.degrees(p * e.l - q * n.l - (p - q) * e.pomega) % 360
+c = np.array([np.degrees(np.angle(np.exp(1j * np.radians(ph[:, k])).mean())) % 360 for k in range(len(S))]); d = (ph - c + 180) % 360 - 180; amp = np.abs(d).max(0); print(f, f'{p}:{q}', 'mean a %.3f to %.3f au' % (A.mean(0).min(), A.mean(0).max()), 'start a (barycentric) %.3f' % A[0, 0], '; angle centre', np.round(c[:5]), 'largest swing per orbit (deg): min %.0f median %.0f max %.0f' % (amp.min(), np.median(amp), amp.max()), '; librating in', int((amp < 170).sum()), 'of', len(S)); json.dump(dict(resonance=f'{p}:{q}', years=200000, clones=len(S), centre=c.tolist(), swing=amp.tolist(), librating=int((amp < 170).sum()), mean_a=A.mean(0).tolist()), open(out, 'w'))

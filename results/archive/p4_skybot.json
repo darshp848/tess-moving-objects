@@ -1,84 +1,116 @@
 [
 {
 "image": "ps1-night-55507-g",
-"error": "ConnectionError"
+"jd": 2455508.0387564586,
+"error": "",
+"n_in_0p6deg": 21,
+"within_180arcsec": [],
+"nearest": {
+"Num": null,
+"Name": "2016 HB37",
+"VMag (mag)": 22.9,
+"d (arcsec)": 310.18,
+"Err (arcsec)": 12.521
+}
 },
 {
 "image": "ps1-night-55857-r",
-"error": "ConnectionError"
+"jd": 2455858.094035454,
+"error": "",
+"n_in_0p6deg": 23,
+"within_180arcsec": [],
+"nearest": {
+"Num": 7165,
+"Name": "Pendleton",
+"VMag (mag)": 17.9,
+"d (arcsec)": 765.388,
+"Err (arcsec)": 0.025
+}
 },
 {
 "image": "ps1-night-56292-i",
-"site": "F51",
 "jd": 2456292.9058799436,
-"found": {
-"flag": -1,
-"ticket": 188546730799795402,
-"status": 200,
-"message": "SkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n"
+"error": "",
+"n_in_0p6deg": 29,
+"within_180arcsec": [],
+"nearest": {
+"Num": null,
+"Name": "2017 QA218",
+"VMag (mag)": 21.8,
+"d (arcsec)": 220.144,
+"Err (arcsec)": 1.502
 }
 },
 {
 "image": "ps1-night-56293-gr",
-"site": "F51",
 "jd": 2456293.790587769,
-"found": [
+"error": "",
+"n_in_0p6deg": 29,
+"within_180arcsec": [
 {
+"Num": null,
 "Name": "2017 QA218",
-"RA (hms)": "03 58 21.7739",
-"DEC (dms)": "+38 00 56.548",
-"Class": "MB>Outer",
 "VMag (mag)": 21.8,
-"Err (arcsec)": 1.502,
-"d (arcsec)": 125.127,
-"dRA (arcsec/h)": -15.7478,
-"dDEC (arcsec/h)": -9.5301,
-"dg (ua)": 1.98057665202,
-"dh (ua)": 2.81412977031,
-"ssodnet": {
-"quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2017 QA218\" AND type:(Asteroid OR Dwarf Planet)",
-"ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2017_QA218"
+"d (arcsec)": 125.126,
+"Err (arcsec)": 1.502
 }
+],
+"nearest": {
+"Num": null,
+"Name": "2017 QA218",
+"VMag (mag)": 21.8,
+"d (arcsec)": 125.126,
+"Err (arcsec)": 1.502
 }
-]
 },
 {
 "image": "ps1-night-56624-gr",
-"error": "(204, '')"
+"jd": 2456624.9419179815,
+"error": "",
+"n_in_0p6deg": 24,
+"within_180arcsec": [],
+"nearest": {
+"Num": 155441,
+"Name": "1998 FP10",
+"VMag (mag)": 20.3,
+"d (arcsec)": 327.542,
+"Err (arcsec)": 0.853
+}
 },
 {
 "image": "ztf-night-2458370-gr",
-"site": "I41",
 "jd": 2458370.9840653185,
-"found": {
-"flag": -1,
-"ticket": 188546735751932502,
-"status": 200,
-"message": "SkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n"
+"error": "",
+"n_in_0p6deg": 24,
+"within_180arcsec": [],
+"nearest": {
+"Num": null,
+"Name": "2023 QH130",
+"VMag (mag)": 24,
+"d (arcsec)": 847.285,
+"Err (arcsec)": 14087.75
 }
 },
 {
 "image": "ztf-night-2459906-gr",
-"site": "I41",
 "jd": 2459906.8462117333,
-"found": [
+"error": "",
+"n_in_0p6deg": 29,
+"within_180arcsec": [
 {
+"Num": null,
 "Name": "2010 RP217",
-"RA (hms)": "05 37 27.5570",
-"DEC (dms)": "+39 40 46.275",
-"Class": "MB>Outer",
 "VMag (mag)": 22.4,
-"Err (arcsec)": 0.081,
-"d (arcsec)": 167.585,
-"dRA (arcsec/h)": -26.8994,
-"dDEC (arcsec/h)": -1.2411,
-"dg (ua)": 2.63520835722,
-"dh (ua)": 3.52915111951,
-"ssodnet": {
-"quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2010 RP217\" AND type:(Asteroid OR Dwarf Planet)",
-"ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2010_RP217"
+"d (arcsec)": 167.584,
+"Err (arcsec)": 0.081
 }
+],
+"nearest": {
+"Num": null,
+"Name": "2010 RP217",
+"VMag (mag)": 22.4,
+"d (arcsec)": 167.584,
+"Err (arcsec)": 0.081
 }
-]
 }
 ]

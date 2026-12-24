@@ -1,6 +1,6 @@
 # Peak 3 (S23 1-2): nights that show it alone, outside DECam and CFHT
 
-Session A, 24 December 2026. Private. Nothing was sent to anyone. The full report with all checks and failures is `results/archive/peak3/RESULTS.md`. This page holds the positions.
+Session A, 24 December 2026. Nothing was sent to anyone. The full report with all checks and failures is `results/archive/peak3/RESULTS.md`. This page holds the positions.
 
 **Result: six nights pass a rule that was pushed before any pixel was read: SDSS 2004-12-15 and five Pan-STARRS nights from 2010 to 2014.** One orbit fits them and the 11 DECam positions (chi2 19.7; the DECam positions alone give 12.8; 12 numbers were added). The arc now runs from December 2004 to April 2024.
 

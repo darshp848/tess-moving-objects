@@ -1,6 +1,6 @@
 # Peak 4 (S19 1-4): nights that show it alone
 
-Session A, 24 December 2026. Private. Nothing was sent to anyone.
+Session A, 24 December 2026. Nothing was sent to anyone. The measurements were made by AI agents; no astronomer has reviewed them.
 
 **Result: 7 nights reach the limit by themselves in session A's first measurement: 5 in Pan-STARRS (2010 to 2013) and 2 in ZTF (2018, 2022). All are weak, S/N 5.1 to 6.2, and all are stacks of 2 to 6 images of one night. Three of them hold in all three measurements made in this session: 2010-11-07, 2011-10-23 and 2013-11-28.** Session R's code passes only the first of the three by itself (table below). One orbit fits all seven (chi2 8.7 for 14 numbers). No single image counts by itself.
 
@@ -33,7 +33,7 @@ Safest for a report to the Minor Planet Center, if the owner ever wants one: 201
 - Rule and places were pushed before any pixel was read (`results/archive/RULES.txt`): S/N 5 or more, star-like, inside the 95% ellipse, no fixed source at S/N 3.5.
 - Pan-STARRS: 31 nights have images at the place; 13 of them have no usable pixel there. ZTF: 33 nights stacked, chosen from the image list alone (expected S/N 2 or more); 32 have the place on good pixels. All 32 together: S/N 14.9, 0.94 of the light of a star of r 22.35.
 - Deep Pan-STARRS stacks at the seven places: S/N 2.6 or less; a fixed source would give 5.5 to 12.
-- One change after the first run: the star list had been placed at the middle of the night only, and 30 of 600 empty places passed on 2013-11-28. Stars are now placed at the time of each image (3 of 600). The five nights that pass did not change.
+- **One change after the fact.** The star list had been placed at the middle of the night only, and 30 of 600 empty places passed on 2013-11-28. Stars are now placed at the time of each image (3 of 600). The five nights that pass did not change.
 
 ## Positions
 RA and Dec are J2000 (ICRS), tied to Gaia DR3 moved to the date. Errors are 1 sigma, east and north. Time is the weighted middle of the stack in UTC, from the image headers.
@@ -97,11 +97,32 @@ ZTF nights stacked: 33, with the place on good pixels: 32, S/N 5 or more: 2. S/N
 ## Orbit
 Heliocentric elements at JD 2458828.43 (10 December 2019), n-body fit of the ZTF arc 2018 to 2026 (session R) and the seven nights: a 39.18 au, e 0.103, i 16.80 deg, node 335.63, argument of perihelion 122.9, distance from the Sun then 35.34 au. State and covariance: `results/archive/peak4_orbit3.json`. The orbit is not independent of the ZTF stacks. The Pan-STARRS nights were predicted by the ZTF orbit alone and lie 0.1" to 0.5" from their places.
 
+### Do the Pan-STARRS nights and ZTF agree? (after the fact)
+- The five Pan-STARRS nights alone, without any ZTF data, give one orbit: chi2 3.6 for 10 numbers and 6 free elements, a 39.184 ± 0.004 au. ZTF alone (1134 images, 2018 to 2026) gives 39.188 ± 0.011 au.
+- That Pan-STARRS orbit puts the object 2.2" from the ZTF path in 2018 and 8.4" in 2026. Its own error there is 2.2" and 9.0" along the path, 0.3" and 0.7" across it. chi2 is 1.1 to 1.3 for 2 numbers.
+- The nights were looked for near the ZTF path, so part of this agreement is built in. The search ellipses had half axes of 4.4" to 8.0" by 1.3" to 1.6", and the five peaks lie within 0.45" of the ZTF path. Random places in those ellipses fit one orbit as well in 54 of 200,000 trials (`p4_ps1_chance.json`).
+- With the three firm nights only there are six numbers for six elements. Then the prediction is loose (34" along the path in 2018) and agrees at chi2 2.1 for 2.
+- One choice changed at a time (`orbit_changes.json`): without Pan-STARRS a 39.187, without ZTF 39.184, without the two threshold nights 39.189, times moved by 7 s 39.184, places moved by 0.1" 39.184 (all ± 0.003 to 0.005 au). Nothing moves a by more than 1.5 sigma.
+
+### Resonance with Neptune
+On this orbit peak 4 goes round the Sun twice while Neptune goes round three times, as Pluto does. 21 orbits drawn from the fit, with errors three times as large, were followed for 200,000 years with the Sun and the four giant planets. All 21 stay in the 3:2 resonance: the resonance angle swings by 16 to 32 deg around 182 deg. The same program gives Pluto a swing of 82 deg around 179 deg, as it should (`p4_resonance.json`, `tools/archive/reson.py`). This rests on the orbit, so on the ZTF stacks and the seven nights.
+
 ## Las Cumbres 1 m series, December 2021 to January 2022
-58 images in the i filter, 1 m telescopes, eight nights. No single block of images passes (highest S/N 3.5). The whole series gives S/N 7.9, but one block (McDonald, 3 January 2022) holds star light that is not explained. Without McDonald, Tenerife alone gives S/N 5.1 where 5.1 was expected, 0.15" from the place; 3 of 400 empty places do as well. This is a stack over several nights, so it gives no position the Minor Planet Center would take. It supports the orbit in between.
+58 images in the i filter, 1 m telescopes, eight nights. This is a stack over several nights, so it gives no position the Minor Planet Center would take. No single block of images passes (highest S/N 3.5).
+
+| Which frames | Used | S/N | Expected | Empty places as high | When chosen |
+|---|---|---|---|---|---|
+| All (the test as written before the pixels) | 52 | **7.9** | 5.2 | 0 of 200, 1 of 400 | before: pass |
+| Without frames whose place holds star light | 32 | 7.7 | 5.1 | 2 of 400 | after the fact |
+| Tenerife only, without McDonald | 22 | **5.1** | 5.1 | 3 of 400 | after the fact |
+
+One McDonald block (3 January 2022) holds star light that is not explained, so 7.9 is too high to be the object alone. The Tenerife number is the one session A trusts, but it was chosen after the numbers were seen. Another change came after a first run: the star match of eight frames was repaired and three frames with few stars were left out. The S/N of the whole series before that repair was not kept.
 
 ## Known objects
-Session R asked JPL's identification service at four dates: none within 2'. SkyBoT was asked for all seven nights with a radius of 180" (`p4_skybot.json`): the nearest are 2017 QA218 (V 21.8), 125" away on 2013-01-01, and 2010 RP217 (V 22.4), 168" away on 2022-11-23. Nothing at the place. The orbits of Han et al. 2026 (arXiv 2611.18452) do not match. Their TNO-9 has nearly the same a (39.2 au) and i (16.7 deg), but it is 31 au away with e 0.24, and was seen in another part of the sky.
+Session R asked JPL's identification service at four dates: none within 2'. SkyBoT was asked for all seven nights (`p4_skybot.json`; each circle of 0.6 deg held 21 to 29 known objects, so the service answered properly): within 180" only 2017 QA218 (V 21.8), 125" away on 2013-01-01, and 2010 RP217 (V 22.4), 168" away on 2022-11-23. Nothing at the place. The orbits of Han et al. 2026 (arXiv 2611.18452) do not match. Their TNO-9 has nearly the same a (39.2 au) and i (16.7 deg), but it is 31 au away with e 0.24, and was seen in another part of the sky. None of the 11,018 positions published by OrbitSift (Cerati 2026, arXiv 2611.14330) lies within 16 deg of the path. No Rubin alert of 2026 lies within 1 deg of the path: that area has no data, so this says nothing.
+
+## Where to point in 2027
+`results/archive/p4_finding_2027.csv`: place, motion, error, brightness, angle to sun and moon every 5 days (seen from Hawaii). On 1 January 2027, 0 h UTC: RA 06:10:55.8, Dec +38:55:44, moving 3.5" an hour to the west, r about 22.3, error 0.3". It is well placed until March and again from October.
 
 ## Not settled
 - 2010-10-31: the object was 1.4" from a star of r 19.0. With the stars subtracted S/N 4.0: below the limit.

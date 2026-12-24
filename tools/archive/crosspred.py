@@ -1,0 +1,9 @@
+"""Peak 4: orbit from the Pan-STARRS single nights alone (no ZTF); where does it put the object in 2018 to 2026, against the ZTF orbit (1134 images, no Pan-STARRS)? python crosspred.py OUT"""
+import json, sys, numpy as np, eph, fit, places; from astropy.time import Time
+R = '../../results/archive/'; o = json.load(open(R + 'peak4_orbit.json')); P = [p for p in json.load(open(R + 'p4_positions.json')) if p.get('use', True) and p['site'] == 'F51']; ob = lambda p: dict(jd=p['jd_mid'], ra=p['ra'], dec=p['dec'], se=float(np.hypot(p['sig'][0], .02)), sn=float(np.hypot(p['sig'][1], .02)), site=p['site'], tag=p['image']); out = {}
+for nm, A in (('five nights', [ob(p) for p in P]), ('three firm nights', [ob(p) for p in P if not any(k in p['image'] for k in ('56292', '56293'))])):
+    S, C, c2, r = fit.fit(json.load(open(R + 'peak4_orbit3.json'))['state'], o['epoch'], A, it=10); q = dict(state=S.tolist(), cov=C.tolist(), epoch=o['epoch']); e = eph.elements(S, o['epoch']); print(nm, 'chi2 %.1f for %d numbers, 6 free' % (c2, 2 * len(A)), {k: round(float(v), 4) for k, v in e.items()}); out[nm] = dict(chi2=c2, orbit=q, test=[])
+    J = [Time(t).jd for t in ('2018-09-09T11:37', '2019-12-10T00:00', '2021-12-29T00:00', '2022-11-23T08:18', '2024-12-01T00:00', '2026-03-01T00:00')]
+    for j, a, b in zip(J, places.places(q, [(j, 'I41') for j in J], n=300), places.places(o, [(j, 'I41') for j in J], n=300)):
+        v = np.array([(b['ra'] - a['ra']) * np.cos(np.radians(a['dec'])), b['dec'] - a['dec']]) * 3600; K = np.array(a['cov']) + np.array(b['cov']); c = float(v @ np.linalg.inv(K) @ v); out[nm]['test'].append(dict(utc=Time(j, format='jd').iso[:10], dE=float(v[0]), dN=float(v[1]), axes=[float(x) for x in a['axes']], chi2=c)); print('  ', Time(j, format='jd').iso[:10], 'ZTF orbit minus Pan-STARRS orbit: E %+.2f" N %+.2f"; error of the Pan-STARRS prediction %.2f x %.2f"; chi2 %.1f for 2' % (*v, *a['axes'], c))
+json.dump(out, open(sys.argv[1], 'w'), indent=0)
