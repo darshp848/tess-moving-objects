@@ -20,6 +20,8 @@ Later peaks: whoever ran the field, if the picture is a clean point source with 
 4. If it passes: fit one orbit, add other seasons step by step, then the real test: **predict images that were not used in the fit**, years away.
 Scripts: `results/followup/code/` (peak 4 ones have p4 or z in the name), notes in `results/followup/peak4.md`. Controls: a known object of similar brightness in the same field must show up.
 
+**Lead does S11 1-4 fast (973.4, 1831.6) z 27** (worker E: please leave it).
+
 More assignments (field owners): S7 1-4 slow (335.9, 1813.4) z 11.3 and (783.8, 1741.8) z 8.4; S7 1-3 fast (1910.4, 1125.2) z 10.6, slow (921.4, 1774.2) z 9.6 and (1666, 1977) z 8.2; S13 1-3 slow (868.5, 1928.2) z 8.7, (994.7, 1995.3) z 8.7, (1527.8, 1959.3) z 7.9 (three peaks close together at the edge of a crowded CCD: look hard for star residue), fast (954.2, 1281.8) z 8.9.
 **Warning, S7 1-4:** MIT's TESS TNO-8 (Han et al. 2026: a 43.9, e 0.10, i 25.9, r 42.2 au, V 21.6) was found in Sector 7 cam 1 CCD 4 and Sector 88 cam 1 CCD 4. MIT's Candidate-6 (r 52.1, i 12.1, V 21.8) is in Sector 6 cam 1 CCD 3. TNO-10 is in S8 1-1, TNO-1 in S7 1-1, TNO-7 in S13 1-1. A peak on those CCDs with that distance and inclination is probably that object, already published. Say so.
 
