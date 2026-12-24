@@ -45,3 +45,6 @@ Before any real search of the added boundaries. The first five copies of S8 hold
 
 ## Entry of 17:43 UTC, 24 December 2026: second group of added boundaries
 The nine are done: both named known objects came back, nothing else passed. Written before any image of the next ones is loaded: S1, S18, S5, S20, S7, chips 3 and 4, in this order, as far as time allows (last real search to start by 18:40 UTC). Same rules; the starting line for this group is 8.25, and moves up in steps of 0.25 if the shuffled copies of the group expect 0.1 or more at it. `gap/crossers.py` lists no catalogued crossing object brighter than V 21.8 in them. S35 and S36 do hold one each and are not run, because they take three times as long to load.
+
+## Entry of 18:30 UTC, 24 December 2026: line for the second group, before its real search
+25 shuffled copies (5 each of S1, S18, S5, S20, S7): 48 crossing peaks with z 6.5 or more, the strongest 8.32 (S7). Expected at 8.25: 0.2 by count, 0.028 by the fit; at 8.5: 0 and 0.012. The rule takes the larger number, so **the line for this group is z 8.5**. Numbers: `results/chip-gap/false_added2.json`.

@@ -43,7 +43,7 @@ def false(fields):
     res['table'] = np.c_[E, S, X].round(4).tolist(); ok = [e for e, a, b in zip(E, S, X) if e >= 8 and max(a, b) < .1]; res['line'] = float(ok[0]) if ok else None; print('LINE', res['line']); json.dump(res, open(OUT / 'false_pilot.json', 'w'), indent=1, default=list); return res
 
 
-def false_added(secs):
+def false_added(secs, name='false_added'):
     """Added boundaries: pooled exponential fit, expected number summed over all of them (5 copies each)."""
     E = np.arange(6.5, 10.01, .25); Z = []; res = {}
     for s in secs:
@@ -51,10 +51,10 @@ def false_added(secs):
         assert len(P) == 5; Z.append(z); res[s] = dict(copies=5, n=len(z), top=np.sort(z)[::-1][:4].round(2).tolist(), reversed_n=len(rv), reversed_top=np.round(rv[:3], 2).tolist()); print(s, res[s])
     z = np.concatenate(Z); lam = 1 / (z - 6.5).mean(); T = [[float(e), round((z >= e).sum() / 5, 3), round(len(z) / 5 * float(np.exp(-lam * (e - 6.5))), 4)] for e in E]; print('slope', round(lam, 2), '| line, sum by count, sum by fit')
     for t in T: print(*t)
-    res['slope'] = float(lam); res['table'] = T; res['line'] = next((t[0] for t in T if t[0] >= 8 and max(t[1:]) < .1), None); print('LINE', res['line']); json.dump(res, open(OUT / 'false_added.json', 'w'), indent=1); return res
+    res['slope'] = float(lam); res['table'] = T; res['line'] = next((t[0] for t in T if t[0] >= 8 and max(t[1:]) < .1), None); print('LINE', res['line']); json.dump(res, open(OUT / f'{name}.json', 'w'), indent=1); return res
 
 
 if __name__ == '__main__':
-    if sys.argv[1] == 'added': false_added(list(map(int, sys.argv[2:])))
+    if sys.argv[1][:5] == 'added': false_added(list(map(int, sys.argv[2:])), 'false_' + sys.argv[1])
     elif sys.argv[1] == 'false': false(sys.argv[2:])
     else: main(float(sys.argv[1]), sys.argv[2:])
