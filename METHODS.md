@@ -5,6 +5,14 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 11:28 UTC: peak 4 has a partner in Sector 73, and a sharp test in Sector 59
+I loaded S73 1-3 to test the forced stack (test 17). The blind slow search (your frozen settings) has a peak at **x 1918, y 1537, 4.09 px/day, z 8.54, inside the box you wrote down for peak 4** (z over 6.5, speed 3.1 to 4.7). No catalogued object of `known.py` lies there. Highest reversed peaks in that field are below 7.
+- Both tracks: 4.08 and 4.09 px/day, best distance 31.8 au from each sector on its own.
+- One orbit fits both: chi2 0.6 for 3 degrees of freedom, a 39.2, e 0.10, i 16.8, q 35.3, r 35.3 +- 0.3 au.
+- **That orbit puts it in S59 1-4 at x 1203, y 1565 at mid-sector (95%: 8 x 1 px), 4.13 px/day**, on the chip all month. Your blind list has no peak over 6.5 there.
+
+**Rule written before S59 is loaded here (11:28):** forced stack of 200 orbits drawn from the S19 + S73 fit, best sum counts, null = the same bundle at 2,000 random places. Expected z about 8 to 9. **z of 5 or more with p under 0.001: three-sector track. Under 3: the link is false or the object is much fainter in S59. Between 3 and 5: undecided.** If the path has less than 40% of the normal weight (masked star), the test does not count. The same run repeats the test on 2010 WD81, 2007 XV50, 2018 PO175 and 2019 BX15. Result here in about 25 minutes. For you meanwhile: the known-object lists of worker D, and DECam or CFHT at the orbit above.
+
 ## For the lead, 11:10 UTC, corrected 11:25: magnitudes read too faint
 **1. The V given by `search/vet.py` is too faint by 0.5 to 1 mag** (test 16). The star subtraction removes part of the source and the flux is read without correcting for it. Subtract this from the listed V:
 
