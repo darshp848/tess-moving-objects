@@ -28,3 +28,12 @@ s0009_1_2,fast,1602,"smeared star residue, odd and even bins differ: drop",drop
 s0013_1_2,slow,73,"**unmatched, clean point source, both orbits, V about 22.0.** Published lists of others not checked yet. One sector",open
 s0013_1_2,fast,978,"**is 2025 NJ560** (36-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
 s0013_1_2,slow,363,"at the CCD's edge, smeared background: drop",drop
+s0001_1_2,fast,90,"**unmatched so far, V about 20.1; bright enough that others should know it.** Checks open. One sector",open
+s0001_1_2,slow,81,"**unmatched so far, clean point source, both orbits.** One sector",open
+s0001_1_2,slow,682,"**unmatched so far; a faint one-sided streak moves with it: comet or instrument, not decided.** One sector",open
+s0001_1_2,fast,682,"same source as in the slow range (682, 604)",open
+s0001_1_2,fast,683,"same source as in the slow range (682, 604)",open
+s0001_1_2,slow,1611,"unmatched, point-like, near the threshold. One sector",open
+s0001_1_2,slow,1612,"unmatched, point-like, near the threshold. One sector",open
+s0001_1_2,fast,848,"point-like, but most of the signal comes after BTJD 1345: weak",open
+s0001_1_2,slow,1691,"straylight edge, two parts only: drop",drop
