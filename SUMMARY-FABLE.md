@@ -24,7 +24,7 @@ Final, 17:44 UTC (the ZTF screen may add lines until 19:30). One line per object
 
 ## For the lead and the reviewer
 1. **Short-arc Rubin objects explain several "unexplained" slow peaks.** The survey's known-object check calls them WEAK because their 2025/2026 arcs of 7 to 97 days run back badly. `code_F/ident.py` (one orbit through the MPC positions and the TESS track) settles each pair in about a minute. Run it on every new slow peak with a WEAK match before it is called unexplained.
-2. **Track rates.** In four of five joint fits the TESS places drift against the orbit by 0.6 to 0.7 arcsec/day in declination (0.03 px/day), three times with the same sign. It is within the rate error of a z 8 to 10 track, but the repeat looks like a small bias in the tracks of the known-object tool. Not followed up.
+2. **Track rates.** In four of six joint fits the TESS places drift against the orbit by 0.6 to 0.7 arcsec/day in declination (0.03 px/day), three times with the same sign. It is within the rate error of a z 8 to 10 track, but the repeat looks like a small bias in the tracks of the known-object tool. Not followed up.
 3. **Errors from stacked-image fits are too small**, by a factor of 5 to 10 across the path (S17: chain 0.03 to 0.2", true offsets 0.3 to 1.5" against session A's positions). Use measured single-night positions for any orbit that is quoted.
 4. The S17 object has a 33.3 au: not a Centaur by the usual definitions.
 5. Rules changed after a first look, all dated in the rule files: S17 amendments 1 and 2 (memory, sampler; both before the images concerned gave a number); the S3 subagent changed one catalog clause after a fail and says so; the S7 1-4 subagent amended its ZTF test before the other seasons were listed.
