@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:23 UTC, 24 Dec 2026.
+Updated 16:31 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -49,11 +49,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0039_1_1 | 41/38, 4/3, **0/0** | none | 19 | 21/12, 10/3, **3/2** | 2011 HP83 V 20.8 z 6.6; 2011 HO60 V 21.9 z 7.3 | 13 |
 | 0039_1_2 | 34/58, 6/3, **0/0** | none | 20 | 17/12, 5/2, **2/0** | 2026 ED138 V 19.6 z 32.2; 2026 GS28 V 21.6 not found; 2026 HA23 V 21.8 not found | 15 |
 | 0031_1_2 | 64/33, 14/4, **3/1** | C/2020 S4 (PANSTARRS) V 20.4 not found; (418993) 2009 MS9 V 22.3 z 12.4 | 41 | 10/5, 6/2, **6/2** | (120348) 2004 TY364 V 20.3 z 48.2; 2017 OG69 V 21.8 z 9.7; (472262) 2014 QN441 V 22.0 z 14.0; (437360) 2013 TV158 V 22.1 z 11.4 | 34 |
-| 0047_1_2 | not done | | | not done | | |
+| 0047_1_2 | 42/42, 4/4, **0/2** | C/2024 C2 (PANSTARRS) V 21.0 not found | 39 | 11/3, 4/0, **2/0** | (230965) 2004 XA192 V 19.7 not found | 31 |
 
-Total fast, 11 fields, forward/reversed: z 6.5 417/345, z 7.0 68/35, z 7.5 19/2.
+Total fast, 12 fields, forward/reversed: z 6.5 459/387, z 7.0 72/39, z 7.5 19/4.
 
-Total slow, 11 fields, forward/reversed: z 6.5 105/50, z 7.0 48/11, z 7.5 32/4.
+Total slow, 12 fields, forward/reversed: z 6.5 116/53, z 7.0 52/11, z 7.5 34/4.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -82,6 +82,10 @@ Total slow, 11 fields, forward/reversed: z 6.5 105/50, z 7.0 48/11, z 7.5 32/4.
 | 0031_1_2 | slow | fwd | 1091.3 | 2037.1 | 2157.27 | -2.49 | 0.18 | 77.4 | 7.6 | 22.7 | 0.82 | - | not yet |  |
 | 0031_1_2 | slow | rev | 82.0 | 765.8 | 2157.27 | 3.66 | 0.53 | 38.2 | 7.6 | 22.6 | 0.88 | - | - |  |
 | 0031_1_2 | slow | rev | 39.3 | 759.4 | 2157.27 | 5.83 | 1.25 | 22.6 | 8.8 | 22.2 | 0.85 | - | - |  |
+| 0047_1_2 | fast | rev | 959.5 | 351.2 | 2593.38 | -18.31 | -0.36 | 10.9 | 7.8 | 22.6 | 0.95 | - | - |  |
+| 0047_1_2 | fast | rev | 1532.2 | 875.8 | 2593.38 | -14.56 | 1.62 | 10.8 | 7.5 | 22.6 | 0.93 | - | - |  |
+| 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | not yet |  |
+| 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | not yet |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
