@@ -1,22 +1,25 @@
-s0027_1_4,fast,80,"probably a streak along the detector columns, not an object: `results/part-b/s0027_1_4_x80_y1174.md`"
-s0027_1_4,fast,262,smeared star residue: drop
-s0027_1_4,fast,386,"above 14 px/day and z below 8.5: may be lifted by crossing asteroids (`ALERT-FABLE.md`)"
-s0027_1_4,fast,1897,"at the threshold, uneven segments: probably chance"
-s0027_1_4,fast,1898,"at the threshold, uneven segments: probably chance"
-s0027_1_4,slow,820,"probably Candidate-1 of Han et al. 2026, second sector of the S13 1-3 object (869, 1928): not our find"
-s0027_1_4,slow,740,"TNO-9 of Han et al. 2026, second sector of the S13 1-3 object (995, 1995): a recovery"
-s0017_1_2,fast,423,an asteroid trail in part 5 gives most of the S/N: drop
-s0008_1_1,fast,1863,"**unmatched, clean point source, steady growth; no known asteroid crosses its path.** One sector"
-s0034_1_3,slow,1133,"**is 2026 GZ20** (7-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)"
-s0034_1_3,fast,1343,"**is 2026 EH139** (97-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)"
-s0034_1_3,slow,1343,"**is 2026 EH139** (97-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)"
-s0034_1_3,fast,286,"clean point source, steady growth; above 14 px/day and z below 8.5, so the asteroid warning applies"
-s0034_1_3,fast,1075,star residue at the CCD's edge: drop
-s0034_1_3,fast,102,"smeared, star residue: drop"
-s0036_1_2,fast,887,"**unmatched, clean point source, steady growth; in the box written beforehand for S9 1-3 fast (1667, 1818) z 8.4.** One bound orbit fits both peaks (chi2 0.36, r 15.8 au, a 20.6, e 0.35, i 45.9): linked candidate, verdict with session P"
-s0036_1_2,slow,274,"**is 2026 GR20** (10-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)"
-s0001_1_1,fast,1338,"**unmatched, clean point source, steady growth, no asteroid on the path.** One sector"
-s0001_1_1,fast,1339,"**unmatched, clean point source, steady growth, no asteroid on the path.** One sector"
-s0001_1_1,fast,1540,"**unmatched, clean point source, even growth, no asteroid on the path.** One sector"
-s0001_1_1,fast,810,bright asteroid trail in parts 1 and 2: drop
-s0001_1_1,fast,818,two asteroid trails: drop
+s0027_1_4,fast,80,"probably a streak along the detector columns, not an object: `results/part-b/s0027_1_4_x80_y1174.md`",drop
+s0027_1_4,fast,262,smeared star residue: drop,drop
+s0027_1_4,fast,386,above 14 px/day and z below 8.5: may be lifted by crossing asteroids (`ALERT-FABLE.md`),open
+s0027_1_4,fast,1897,"at the threshold, uneven segments: probably chance",drop
+s0027_1_4,fast,1898,"at the threshold, uneven segments: probably chance",drop
+s0027_1_4,slow,820,"probably Candidate-1 of Han et al. 2026, second sector of the S13 1-3 object (869, 1928): not our find",known
+s0027_1_4,slow,740,"TNO-9 of Han et al. 2026, second sector of the S13 1-3 object (995, 1995): a recovery",known
+s0017_1_2,fast,423,an asteroid trail in part 5 gives most of the S/N: drop,drop
+s0008_1_1,fast,1863,"**unmatched, clean point source, steady growth; no known asteroid crosses its path.** One sector",open
+s0034_1_3,slow,1133,"**is 2026 GZ20** (7-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
+s0034_1_3,fast,1343,"**is 2026 EH139** (97-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
+s0034_1_3,slow,1343,"**is 2026 EH139** (97-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
+s0034_1_3,fast,286,"clean point source, steady growth; above 14 px/day and z below 8.5, so the asteroid warning applies",open
+s0034_1_3,fast,1075,star residue at the CCD's edge: drop,drop
+s0034_1_3,fast,102,"smeared, star residue: drop",drop
+s0036_1_2,fast,887,"**unmatched, clean point source, steady growth; in the box written beforehand for S9 1-3 fast (1667, 1818) z 8.4.** One bound orbit fits both peaks (chi2 0.36, r 15.8 au, a 20.6, e 0.35, i 45.9): linked candidate, verdict with session P",open
+s0036_1_2,slow,274,"**is 2026 GR20** (10-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
+s0001_1_1,fast,1338,"**unmatched, clean point source, steady growth, no asteroid on the path.** One sector",open
+s0001_1_1,fast,1339,"**unmatched, clean point source, steady growth, no asteroid on the path.** One sector",open
+s0001_1_1,fast,1540,"**unmatched, clean point source, even growth, no asteroid on the path.** One sector",open
+s0001_1_1,fast,810,bright asteroid trail in parts 1 and 2: drop,drop
+s0001_1_1,fast,818,two asteroid trails: drop,drop
+s0018_1_2,fast,170,"**unmatched, point-like, seen in both orbits**; a faint star on the path. One sector",open
+s0018_1_2,fast,171,"**unmatched, point-like, seen in both orbits**; a faint star on the path. One sector",open
+s0018_1_2,fast,478,"unmatched, point-like; an asteroid trail in part 5 gives about 1 of z. One sector",open

@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 15:02 UTC, 24 December 2026. Last field: s0018_1_2, done.
+Updated 15:03 UTC, 24 December 2026. Running: S9 1-2.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -23,6 +23,8 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 ## Peaks worth a look
 | Field | x, y | z | What |
 |---|---|---|---|
+| **S18 1-2 fast** | 170.5, 2029.1 | 9.6 | **Unmatched**, point-like (0.82), seen in both orbits, odd and even bins alike. 7.8 px/day, 17.9 au in the single-sector fit, V about 22.5. RA 42.4587 Dec 35.5897 at BTJD 1802.854, -149.3 and -54.5 arcsec/day. A faint star lies on the path near x 190 and leaves a dark spot in part 2. No comet within 2 deg, no body beyond 3.5 au within 12 arcmin, crossing asteroids 0.1 of z. In reach of ZTF and Pan-STARRS1. One sector: a peak, for P and G |
+| S18 1-2 fast | 477.9, 1287.9 | 8.7 | Unmatched, point-like (0.95), 18.5 px/day, V about 22.4. An asteroid trail in part 5 gives about 1 of z; the rest grows steadily. RA 38.4901 Dec 39.0643 at BTJD 1802.854, -376.3 and -52.6 arcsec/day. One sector: a peak, weaker than its z says |
 | **S1 1-1 fast** | 1338.5, 470.8 | 9.0 | **Unmatched, clean**: point-like (0.84), steady growth over the whole sector, no catalogued asteroid on the path. 7.3 px/day, 18.7 au in the single-sector fit, V about 22.8. RA 323.2101 Dec -43.5391 at BTJD 1339.250, -159.3 and -43.6 arcsec/day. No known body beyond 3.5 au within 12 arcmin, no comet within 2 deg. One sector: a peak, for P and G |
 | **S1 1-1 fast** | 1539.8, 334.6 | 7.9 | **Unmatched, clean**: point-like (0.90), even growth, no catalogued asteroid on the path. 10.5 px/day, 12.2 au, V about 22.8. RA 325.0802 Dec -43.8732 at BTJD 1339.250, -233.6 and -40.6 arcsec/day. No known body near. One sector: a peak |
 | S1 1-1 fast | 809.7, 795.5 | 8.2 | A bright asteroid trail crosses in parts 1 and 2 and gives a jump of 2.5 in S/N in one day: drop. The crossing test gave 0.0, because it skips asteroids that the pipeline had masked |
