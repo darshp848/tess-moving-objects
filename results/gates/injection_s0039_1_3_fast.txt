@@ -1,0 +1,17 @@
+64 tiles, 400 injections on the CCD at mid-sector, all of them counted. z >= 7.5 after cuts and duplicate removal
+V from  to     n  found | n and found with at least 70% of the time on the CCD | any peak at 6 or more
+20.50 20.75   31  0.90 |   28 0.96 | 0.94
+20.75 21.00   22  0.91 |   22 0.91 | 0.91
+21.00 21.25   21  0.38 |   21 0.38 | 0.48
+21.25 21.50   32  0.34 |   30 0.37 | 0.44
+21.50 21.75   24  0.08 |   21 0.10 | 0.08
+21.75 22.00   21  0.00 |   20 0.00 | 0.00
+22.00 22.25   30  0.00 |   26 0.00 | 0.03
+22.25 22.50   25  0.00 |   24 0.00 | 0.00
+22.50 22.75   28  0.00 |   24 0.00 | 0.00
+22.75 23.00   16  0.00 |   15 0.00 | 0.00
+V50 (50% of all), ceiling: all (21.16, 0.99)  tracks on chip 70% or more (21.18, 1.0)
+  6.0 to 10.0 px/day: n 193, V50 21.08, ceiling 0.99
+  10.0 to 14.0 px/day: n 121, V50 21.18, ceiling 1.0
+  14.0 to 18.0 px/day: n 86, V50 21.25, ceiling 1.0
+
