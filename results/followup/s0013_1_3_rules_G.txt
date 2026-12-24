@@ -41,3 +41,19 @@ Thu Dec 24 13:52:48 UTC 2026 RESULT, second TESS sector (prediction committed at
  The list holds 6 forward and 4 reversed slow peaks at z >= 6.5 on the whole CCD. Reversed list: no pass. 200 shifted places each: 0 pass. Expected chance per object: 6 x pi x 1.5^2 / 2048^2 = 1e-5 before the speed cut.
  Worker M's known-object list for the CCD names neither place. The linking desk (session P) had written a box for p1 before the field was loaded; the peak at 819.6 lies in it, the p1 peak itself is the one at 740.1.
  So each object is now: blind TESS peak in Sector 13 (2019), blind TESS peak in Sector 27 (2020), and DECam single exposures over 4 to 5 years, all on one orbit fitted to the ground positions.
+
+Thu Dec 24 14:37:31 UTC 2026 IDENTITY TEST against Han et al. 2026 (arXiv 2611.18452), asked for in NOTE-FOR-G.md (13:54 UTC). Session G.
+ What I know: the paper's Tables 1 to 3 (read through alphaXiv today): TESS TNO-9 in S67 cam 1 CCD 3 (S/N 8.9, 0.57 +- 0.07 e/s) and S94 1-3 (9.8, 0.47 +- 0.06);
+ Candidate-1 in S94 1-3 (9.7, 0.49 +- 0.05 e/s) and S105 1-3 (8.5, 0.41 +- 0.05). No positions are printed. Our ground orbits carried to their frame agree in elements (see the records),
+ and fall on those CCDs. No TESS pixel of Sectors 67, 94 or 105 has been read by me.
+ METHOD (new, tested first on a known answer): code_G/strip.py reads only the image rows around the predicted track from the public SPOC frames (byte ranges; quality flags, reference frame and
+ per-frame background as in search/load.py); code_G/forced.py cleans the strip with the survey's own search/clean.py block() and sums along the track that the GROUND orbit predicts, seen from TESS, no freedom.
+ Known answer: Sector 27 cam 1 CCD 4, where the blind search has both objects (z 10.6 and 12.45): forced S/N 10.5 (p1, 0.39 e/s) and 12.1 (p2, 0.46 e/s); 642 shifted tracks each: sd 0.92 and 1.00, highest 3.6 and 2.9.
+ Orbits: p1 from eight DECam positions 2018 to 2023 (s0013_1_3_869_1928_fit8_G.json; a 52.674, e 0.3616, i 18.530; predicted error 0.4 arcsec in 2025, 0.7 in 2026). p2 from the fork's eight nights 2019 to 2024.
+ PREDICTED TRACKS (trimmed 0-based px at mid-sector, speed px/day):
+   p1  S94 1-3 (BTJD 3869.5): x 288.6 y 1996.9, v +4.11 +0.07      p1  S105 1-3 (4219.5): x 673.5 y 1888.0, v +2.94 -1.94      p1  S67 1-3 (3140.5): x 1337.2 y 1865.1, v +3.95 +0.09
+   p2  S67 1-3 (3140.5): x 1277.6 y 1691.7, v +4.39 -0.08       p2  S94 1-3 (3869.5): x 130.5 y 1700.9, v +4.58 -0.09       p2  S105 1-3 (4219.5): x 283.1 y 1760.2, v +3.10 -2.31
+ RULE: "on the track" = S/N on the predicted track >= 5 (the raw S/N; the shifted tracks must have sd below 1.3, else S/N is divided by that sd), none of the shifted tracks as high,
+ and the best place within 2 px no more than 1 px away. Identity with the paper's object = on the track in each sector the paper names for it, with a flux within a factor 1.6 of the paper's flux.
+ p2 = TNO-9 is the control (S67 1-3 and S94 1-3). p1 = Candidate-1 is the test (S94 1-3 and S105 1-3). p1 in S67 1-3 and p2 in S105 1-3 are sectors the paper does NOT name for them: reported, no rule.
+ If p1 is not on the track in a sector the paper names (and the control is): p1 is real (ground images) but the identity with Candidate-1 is not supported. Either way the result is reported.
