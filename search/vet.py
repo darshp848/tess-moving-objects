@@ -8,7 +8,7 @@ R = 12
 
 
 def stamps(F, h, sign=1):
-    T = F.tile(int(np.clip(h['x'], 0, 2047)) // 256 * 256, int(np.clip(h['y'], 0, 2047)) // 256 * 256)
+    T = F.tile_of(h)
     q = sign * T.path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]; n = 2 * R + 1; N = np.zeros((len(F.t), n, n), 'f4'); D = np.zeros_like(N)
     for k, (x, y) in enumerate(q):
         ix, iy = int(np.floor(x)), int(np.floor(y)); u, v = x - ix, y - iy

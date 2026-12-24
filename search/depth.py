@@ -24,7 +24,7 @@ def run(d, mode='fast', rows=(512, 1408), nin=700, V=20.5, seed=7, procs=2):
             Q[:, ~i] = -99; a, w = direct(F.N, F.D, Q[:, :, 0], Q[:, :, 1], F.g, 8, clean.UN, clean.UD)
             if w[0].sum() < 20: continue
             z = a.sum(1) / np.sqrt(np.maximum(w.sum(1), 1)); out.append((o['rate'], z[0] / np.sqrt(i.mean()))); n0 += list(z[1:][w[1:].sum(1) > 40])
-    n0 = np.array(n0); sd = 1.4826 * np.median(abs(n0 - np.median(n0))); A = np.array(out); A[:, 1] /= sd; lo, hi = geom.RANGES[mode]['rate']; e = np.linspace(lo, hi, 4)
+    n0 = np.array(n0); sd = 1.4826 * np.median(abs(n0 - np.median(n0))); A = np.array(out); A[:, 1] /= sd; lo, hi = geom.REPORT[mode]; e = np.linspace(lo, hi, 4)
     res = dict(V=V, n=len(A), noise=float(sd), sn=np.percentile(A[:, 1], [10, 25, 50, 75, 90]).round(2).tolist(),
                by_rate=[[round(float(a), 1), round(float(c), 1), round(float(np.median(A[(A[:, 0] >= a) & (A[:, 0] < c), 1])), 2)] for a, c in zip(e, e[1:]) if ((A[:, 0] >= a) & (A[:, 0] < c)).any()],
                all=A.round(2).tolist())

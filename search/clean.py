@@ -11,7 +11,7 @@ from scipy.interpolate import BSpline
 from . import prf
 from .clib import corr, crms
 UN, UD = 10., 24.
-CFG = dict(fast=dict(hours=1, npc=32, knot=1.0, clip=5., red=6), slow=dict(hours=3, npc=16, knot=9.0, clip=5., red=8))
+CFG = dict(fast=dict(hours=1, npc=32, knot=2.0, clip=5., red=6), slow=dict(hours=3, npc=16, knot=9.0, clip=5., red=8))
 BLK = 128
 
 
@@ -95,6 +95,8 @@ def work(a):
         n = corr(R[:, :, xa:xb], K)
         v = corr(IV[:, :, xa:xb], K * K)
         n = n[:, y0 - ya:y0 - ya + cy, x0 - xa:x0 - xa + BLK]; v = v[:, y0 - ya:y0 - ya + cy, x0 - xa:x0 - xa + BLK]
+        # bins whose filtered residuals have wide tails in this block (scattered light, pointing) are dropped
+        bad = (np.abs(n[:, ::2, ::2]) > 4 * np.sqrt(np.maximum(v[:, ::2, ::2], 1e-9))).mean((1, 2)) > .01; n[bad] = 0; v[bad] = 0
         g = float(np.median(v)); norm[y0 // BLK, x0 // BLK] = g
         N[:, y0:y0 + cy, x0:x0 + BLK] = np.rint(np.clip(n / np.sqrt(g) * UN, -127, 127)).astype('i1')
         D[:, y0:y0 + cy, x0:x0 + BLK] = np.rint(np.clip(v / g * UD, 0, 127)).astype('i1')

@@ -8,7 +8,7 @@
 Posterior. Six parameters at the reference time: position, apparent angular velocity, ln(distance), radial speed /
 distance. log L = z^2 / 2 (z > 0), z = S/N summed along the two-body path seen from TESS with light time. This is the
 likelihood maximised over a constant flux. It treats the peak as real: it says which orbits fit, never whether there is
-an object. Prior: uniform in velocity inside the escape sphere (e < 1), flat in ln(distance) from 0.8 to 100 au. No
+an object. The chain is kept on the peak (z above half of the best). Prior: uniform in velocity inside the escape sphere (e < 1), flat in ln(distance) from 0.8 to 100 au. No
 preference for low inclination or for circular orbits. The prior decides most of what one sector cannot measure
 (radial speed), so the long-range regions depend on it.
 
@@ -21,6 +21,7 @@ import numpy as np
 from . import geom, known
 GM = known.GMS; C = known.CLIGHT; DEG = 180 / np.pi
 DMIN, DMAX = .8, 100.
+ZCAP = 30.      # above this S/N the likelihood is flattened: leftover position errors of some 0.05 px then dominate
 _days = known.sector_days
 
 
@@ -38,14 +39,33 @@ def sector_days():
 known.sector_days = sector_days       # field(), mids() and tess() look the name up at call time
 
 
+def drift(meta, x, y, n=15):
+    """(time, dx, dy): how far a fixed star near pixel (x, y) moves against the reference frame of the cube, from the
+    WCS that SPOC fitted to n single frames. Differential velocity aberration moves stars by some tenths of a pixel in a
+    sector and load.py does not register the frames."""
+    from . import load
+    s, c, k = meta['sector'], meta['cam'], meta['ccd']; f = known.CACHE / f'wcs_s{s:04}_{c}_{k}.json'
+    if not f.exists():
+        K = load.frames(s, c, k); K = [K[int(j)] for j in np.linspace(5, len(K) - 6, 2 * n)]; H = []
+        def one(q):
+            h = known.header1(known.get(known.S3 + q, headers={'Range': 'bytes=0-287999'}).content)
+            return None if h is None or h.get('DQUALITY', 0) or 'SIP' not in str(h.get('CTYPE1')) else [(h['TSTART'] + h['TSTOP']) / 2, h.tostring(sep='\n')]
+        with ThreadPoolExecutor(6) as p: H = [h for h in p.map(one, K) if h]
+        f.write_text(json.dumps(H))
+    w0 = load.get_wcs(meta); sky = w0.all_pix2world([[x, y]], 0); H = json.loads(f.read_text())
+    return np.array([[t, *(load.get_wcs(dict(wcs=h)).all_world2pix(sky, 0)[0] - [x, y])] for t, h in H])
+
+
 # ------------------------------------------------------------------ path of a bound orbit across one sector
 class Model:
     """Pixel paths of many orbits over one sector, around pixel (x, y)."""
 
-    def __init__(self, F, x, y):
+    def __init__(self, F, x, y, register=True):
         self.F = F; T = geom.Tile(F.w, x, y, F.t, F.obs, F.tref); self.co, self.n, self.e, self.q = T.co, T.n, T.e, T.q; self.c = np.array([x, y]); self.fiterr = T.fiterr
         O = known.tess(F.meta['sector']); s = lambda t: known.sun_state(np.atleast_1d(t) + 2457000)
         ts = F.t - O(F.t) @ self.n / C; self.t0 = float(F.tref - O(F.tref) @ self.n / C)
+        self.drift = np.zeros((len(F.t), 2))
+        if register: d = drift(F.meta, x, y); self.drift = np.c_[[np.polyval(np.polyfit(d[:, 0] - F.tref, d[:, i], 3), F.t - F.tref) for i in (1, 2)]].T
         self.dt = ts - self.t0; self.R = O(ts) - s(ts)[0]; self.R0 = O(self.t0) - s(self.t0)[0][0]; self.V0 = O(self.t0, 1) - s(self.t0)[1][0]
 
     def state(self, p):
@@ -64,7 +84,7 @@ class Model:
         return D
 
     def path(self, p):
-        D = self.sky(p); z = D @ self.n; return geom.Tile.basis(D @ self.e / z, D @ self.q / z) @ self.co + self.c
+        D = self.sky(p); z = D @ self.n; return geom.Tile.basis(D @ self.e / z, D @ self.q / z) @ self.co + self.c + self.drift
 
     def match(self, Q, ld, gd):
         """Orbit with given ln(delta), vr/delta whose path follows the pixel path Q (T, 2)."""
@@ -75,7 +95,7 @@ class Model:
 
 
 def hit_path(F, h, sign=1):
-    T = F.tile(int(np.clip(h['x'], 0, 2047)) // 256 * 256, int(np.clip(h['y'], 0, 2047)) // 256 * 256)
+    T = F.tile_of(h)
     return sign * T.path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]
 
 
@@ -87,9 +107,12 @@ def zscore(F, Q, norm):
 
 
 def tile_norm(F, h):
-    """Mean, spread and least weight of the S/N in the tile, as the search used them."""
-    f = F.d / f'peaks_{F.mode}_fwd.json'; k = f"{int(h['x'])//256*256}_{int(h['y'])//256*256}"; J = json.load(open(f)) if f.exists() else {}
-    return (J[k]['mean'], J[k]['sd'], J[k]['dmin']) if k in J else (0., .8, 1.)
+    """Mean, spread at the speed of the hit, and least weight of the S/N in its tile, as the search used them."""
+    f = F.d / f'peaks_{F.mode}_fwd.json'; J = json.load(open(f)) if f.exists() else {}; x, y = (h['tx'], h['ty']) if 'tx' in h else [int(np.clip(h[c], 0, 2047)) // 256 * 256 for c in 'xy']; q = J.get(f'{x}_{y}')
+    if q is None: return 0., .8, 1.
+    sd = q['sd']
+    if np.ndim(sd): sd = float(np.interp(np.hypot(*geom.linear(F.t, hit_path(F, h), F.tref)), np.linspace(*F.cfg['rate'], len(sd)), sd))
+    return q['mean'], sd, q['dmin']
 
 
 def elements(X, V):
@@ -106,14 +129,15 @@ def pack(fr, q, z):
     return dict(p=q, z=z, jd=jd, helio=np.c_[X, V], bary=np.c_[X + s, V + sv], delta=dl, el=elements(X, V))
 
 
-def posterior(F, hit, n=400, walkers=128, steps=3000, seed=0, sign=1, log=print):
+def posterior(F, hit, n=400, walkers=128, steps=1500, seed=0, sign=1, log=print):
     rng = np.random.default_rng(seed); M = Model(F, hit['x'], hit['y']); norm = tile_norm(F, hit); Q = hit_path(F, hit, sign); t0 = time.time()
 
     def lp(p):
         d = np.exp(p[:, 4]); X, V = M.state(p); r = np.linalg.norm(X, axis=1); vv = (V * V).sum(1); ve = np.sqrt(2 * GM / r)
         ok = (d > DMIN) & (d < DMAX) & (vv < ve**2) & (np.abs(p[:, :2]).max(1) < .003); z = np.zeros(len(p)); out = np.full(len(p), -np.inf)
-        if ok.any(): z[ok] = zscore(F, M.path(p[ok]), norm); out[ok] = np.maximum(z[ok], 0)**2 / 2 + 3 * np.log(d[ok] / ve[ok])
+        if ok.any(): z[ok] = zscore(F, M.path(p[ok]), norm); out[ok] = np.maximum(z[ok], 0)**2 / 2 * soft + 3 * np.log(d[ok] / ve[ok])
         return out, z
+    soft = 1.
     # starts: many distances and radial speeds, each fitted to the found path
     ld = np.repeat(np.log(np.geomspace(1, 60, 60)), 15); vr = np.tile(np.linspace(-.9, .9, 15), 60); d = np.exp(ld)
     p, miss = M.match(Q, ld, vr * np.sqrt(2 * GM / np.linalg.norm(M.R0 + d[:, None] * M.n, axis=1)) / d)
@@ -124,14 +148,21 @@ def posterior(F, hit, n=400, walkers=128, steps=3000, seed=0, sign=1, log=print)
         if not b.any(): break
         P[b] = p[rng.choice(len(p), b.sum(), p=w / w.sum())] + rng.normal(size=(b.sum(), 6)) * sc; l[b], z[b] = lp(P[b])
     ch = np.empty((steps, walkers, 6)); zz = np.empty((steps, walkers)); ll = zz.copy(); acc = 0; half = walkers // 2
+    floor = 0.
     for s in range(steps):
+        if s < steps // 3 and s % 100 == 99:       # burn-in only: walkers lost in empty sky restart from good ones
+            floor = .5 * max(z.max(), 0); soft = min(1., (ZCAP / max(z.max(), 1.))**2); l, z = lp(P); g = np.where(l > l.max() - 25)[0]
+            for _ in range(20):
+                b = np.where(~np.isfinite(l) | (z < floor) | (l < l.max() - 40))[0]
+                if not len(b): break
+                P[b] = P[rng.choice(g, len(b))] + .1 * rng.normal(size=(len(b), 6)) * sc; l[b], z[b] = lp(P[b])
         for a, b in ((slice(0, half), slice(half, None)), (slice(half, None), slice(0, half))):
             A, B = P[a], P[b]; m = len(A)
             if s % 5 == 4:                         # differential step, helps along curved ridges
                 j = np.argsort(rng.random((m, len(B))), 1)[:, :2]; N = A + rng.choice([1., .7, .35], (m, 1)) * (B[j[:, 0]] - B[j[:, 1]]); lq = 0.
             else:
                 g = (rng.random(m) + 1)**2 / 2; o = B[rng.integers(len(B), size=m)]; N = o + g[:, None] * (A - o); lq = 5 * np.log(g)
-            nl, nz = lp(N); y = np.log(rng.random(m)) < nl + lq - l[a]; P[a] = np.where(y[:, None], N, A); l[a] = np.where(y, nl, l[a]); z[a] = np.where(y, nz, z[a]); acc += y.mean() / 2
+            nl, nz = lp(N); nl = np.where(nz < floor, -np.inf, nl); y = np.log(rng.random(m)) < nl + lq - l[a]; P[a] = np.where(y[:, None], N, A); l[a] = np.where(y, nl, l[a]); z[a] = np.where(y, nz, z[a]); acc += y.mean() / 2
         ch[s], zz[s], ll[s] = P, z, l
         if s % 1000 == 999: log(f'  step {s+1} acceptance {acc/(s+1):.2f} median z {np.median(z):.2f} {time.time()-t0:.0f} s', flush=True)
     burn = steps // 3; c = ch[burn:]; T, W, _ = c.shape
