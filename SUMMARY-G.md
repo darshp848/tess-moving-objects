@@ -1,10 +1,14 @@
 # SUMMARY-G: second follow-up session (branch `fable-followup-2`)
 
-Updated 24 December 2026, 13:08 UTC. Nothing was sent to anyone. One line per object taken.
+Updated 24 December 2026, 13:47 UTC. Nothing was sent to anyone. One line per object taken.
 
 | Object | Verdict | Reason | Not checked |
 |---|---|---|---|
 | S11 1-4 fast (973.4, 1831.6) z 27.0 | not taken | `tasks/more.md` leaves it to the lead (taken there 12:33 UTC) | all |
 | S13 1-3 slow p1 (868.5, 1928.2) z 8.7 | **confirmed from the ground**; no known object found | Worker E found it in DECam (2018, 2019, 2022). Own measurement of 5 images (S/N 6 to 25), own n-body orbit, own prediction of 2018-07-13 written before looking: found 0.2 to 0.3 arcsec from the place. a 52.7, e 0.36, i 18.5, r 33.9 au. No match in MPC Distant.txt, JPL sb_ident, SkyDex/GCT, MPC isolated tracklets. `results/followup/s0013_1_3_869_1928.md` | Giorgi table, embargoed lists, session K's list; Gaia-tied positions; own magnitudes |
-| S13 1-3 slow p2 (994.7, 1995.3) z 8.7 | running | | |
+| S13 1-3 slow p2 (994.7, 1995.3) z 8.7 | **confirmed from the ground**; no known object found | Point source in single DECam exposures on 8 nights, 2019-05-17 to 2024-06-27 (S/N 7 to 24, empty on other nights). Orbit from 2019 alone predicted 2021 and 2022; after a refit 2024 was found 1.0 arcsec from a 2.8 x 0.4 arcsec place. a 39.62, e 0.247, i 16.70, r 30.5 au, z 21.2 to 21.5. Worker E found it first on 2019 nights; own programs agree with E to 0.03 arcsec. No match in MPC Distant.txt, SkyDex/GCT orbits and positions, MPC isolated tracklets, 2025 NA550. `results/followup/s0013_1_3_995_1995.md` | JPL sb_ident by place; Giorgi table, embargoed lists; images outside the Legacy viewer; motion inside a night; a second telescope |
 | S13 1-3 slow p3 (1527.8, 1959.3) z 7.9 | running | | |
+| S30 1-3 fast (793.7, 1341.5) z 11.6 | **already known**: GCT0088 (G. Cerati, SkyDex), found by worker C at 13:08 | Claimed 13:08, released 13:18 without work. My own check gives the same: GCT0088 passes 66 and 71 arcsec from both ends of the TESS track, the only one of 1,551 SkyDex orbits | all else is worker C's |
+| S17 1-4 fast (1315.5, 548.4) z 8.7 | running (fork) | | |
+| Batch b1 to b8 (eight unclaimed z 8 peaks, S1, S2, S7, S8, S9) | all stay **peak**; none confirmed, none firmly dropped | NSC DR2 two-night screen with a control (2018 PR175 found on six nights after one dated rule change). b1 S7 1-4 (301, 25) and b3 S7 1-3 (1868, 338): deep nights show no counterpart, which counts against them. b2 S7 1-4 (1659, 1290) and b5 S8 1-4 (424, 187): deep VR images exist but cannot be reached from here (`WANTED-G.md`). `results/followup/batch_screen_G.md` | pixels for b1; VR images; b4, b6, b8 have no usable DECam data |
+| All forward peaks z >= 7.5 on all survey branches (177) | check only | Against 1,551 SkyDex/GCT orbits with the place along the orbit free: finds GCT0088 and GCT0204; no further match among the 47 peaks without a known object. `results/followup/skydex_check_G.csv` | loose tolerance; Giorgi table not included |

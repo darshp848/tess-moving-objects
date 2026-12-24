@@ -1,6 +1,6 @@
 # Batch screen of eight unclaimed z 8 peaks on public DECam source lists (session G)
 
-24 December 2026, 13:55 UTC. Private. Nothing was sent to anyone. Rules: `batch_rules_G.txt` (written before any source list; one dated change after the control failed). Predicted places: `batch_pred_G.txt`.
+24 December 2026, 13:47 UTC. Private. Nothing was sent to anyone. Rules: `batch_rules_G.txt` (written before any source list; one dated change after the control failed). Predicted places: `batch_pred_G.txt`.
 
 **What this is:** a quick screen, not a full follow-up. For each peak: orbit cloud from the TESS track, DECam exposures within 40 days of mid-sector (CADC SSOIS), single-night detections in NSC DR2 inside the 95% ellipse on two nights that fit one bound orbit with the TESS track; the same at 40 shifted places as chance rate.
 

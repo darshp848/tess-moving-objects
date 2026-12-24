@@ -11,4 +11,4 @@ For the lead or the assistant, if single chips can be fetched as for peak 3. Eac
 | b5 = S8 1-4 fast (424.4, 186.5) z 8.0 | c4d_190306_034706 | 58548.15997 | VR 390 s | 142.18577 | +7.75037 | 17.2 x 12.2 |
 | | c4d_190307_032329 | 58549.14389 | VR 445 s | 142.13023 | +7.78137 | 19.2 x 12.9 |
 
-Rule if they arrive (fixed now, 24 December 2026, 13:55 UTC): a star-like source with S/N >= 5 inside the 95% ellipse in both exposures of a night, moved between them as the track says (b2: 3.4 arcsec west in 8.7 and 10.9 minutes... to be computed from the cloud before looking), and on the second night at the place the same orbit gives; 50 shifted places as control. Nothing there to VR 24: the peak is dropped.
+Rule if they arrive (fixed now, 24 December 2026, 13:47 UTC): a star-like source with S/N >= 5 inside the 95% ellipse in both exposures of a night, moved between them as the orbit cloud predicts (the shift is computed before looking), and on the second night at the place the same orbit gives; 50 shifted places as control. Nothing there to VR 24: the peak is dropped.
