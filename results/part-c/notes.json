@@ -49,7 +49,7 @@
  "s0004_1_2 fwd 252 2003": "OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up",
  "s0004_1_2 fwd 708 190": "OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up",
  "s0048_1_2 fwd 1977 1036": "ARTEFACT: smear at the CCD edge, low weight, asteroid (292) Ludovica crosses",
- "s0048_1_2_slow fwd 630 1665": "UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2",
+ "s0048_1_2_slow fwd 630 1665": "OPEN. Compact, steady. NSC0004 is excluded by its elements. ZTF is too shallow in that season (no test). S21 1-1 holds 86% of its orbits and shows no peak of z 6.5 or more that links, which counts mildly against it. See results/followup/s0048_630_1665_ground.md",
  "s0034_1_2_slow fwd 653 1673": "Probably 2026 EN130: 12 px from its predicted place, same speed and direction, 39-day arc",
  "s0034_1_1_slow fwd 829 1784": "REAL AND ALREADY KNOWN: GCT0349 (Cerati, SkyDex; listed as submitted to the MPC). Links with S7 1-1 slow (1428.3, 1933.5) z 16.7: chi2 1.5 for 3; a 57.7, e 0.354, i 21.95, node 239.7, perihelion 231.7 against 58.6, 0.364, 21.93, 239.5, 230.0 in the list"
 }

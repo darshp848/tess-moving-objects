@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 17:28 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 17:37 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -22,7 +22,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8 |
 | S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
 | S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
-| S48 1-2 | slow | 629.7, 1664.7 | 148.449, 34.6179 at 2622.0 | 3.86, -0.09 | 39.3 | 8.7 | 22.7 | UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2 |
+| S48 1-2 | slow | 629.7, 1664.7 | 148.449, 34.6179 at 2622.0 | 3.86, -0.09 | 39.3 | 8.7 | 22.7 | OPEN. Compact, steady. NSC0004 is excluded by its elements. ZTF is too shallow in that season (no test). S21 1-1 holds 86% of its orbits and shows no peak of z 6.5 or more that links, which counts mildly against it. See results/followup/s0048_630_1665_ground.md |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -82,6 +82,8 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S34 1-2 | slow | 13 / 6 / 5 | 6 / 2 / 1 | 33.55 |  |
 | S34 1-1 | fast | 40 / 4 / 1 | 45 / 6 / 0 | 35.46 |  |
 | S34 1-1 | slow | 6 / 2 / 1 | 8 / 3 / 1 | 28.04 |  |
+| S63 1-2 | fast | not finished | | | |
+| S63 1-2 | slow | not finished | | | |
 
 - Sum, fast: forward 939 / 173 / 51, reversed 589 / 50 / 7
 - Sum, slow: forward 200 / 129 / 105, reversed 59 / 16 / 5
@@ -247,7 +249,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S48 1-2 | slow | fwd | 1792.0, 775.0 | 4.24, -0.47 | 14.7 | 21.8 | MATCH (523774) 2014 XV40 V 21.6 |  |
 | S48 1-2 | slow | fwd | 569.6, 2000.1 | 3.61, -0.28 | 12.5 | 22.4 | MATCH (530955) 2011 YN79 V 22.1 |  |
 | S48 1-2 | slow | fwd | 614.2, 404.6 | 3.77, -0.43 | 9.8 | 22.5 | MATCH (535230) 2014 YH50 V 22.3 |  |
-| S48 1-2 | slow | fwd | 629.7, 1664.7 | 3.86, -0.09 | 8.7 | 22.7 | REPORTED NSC0004 V 22.3; REPORTED GCT0389 V 23.5 | UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2 |
+| S48 1-2 | slow | fwd | 629.7, 1664.7 | 3.86, -0.09 | 8.7 | 22.7 | REPORTED NSC0004 V 22.3; REPORTED GCT0389 V 23.5 | OPEN. Compact, steady. NSC0004 is excluded by its elements. ZTF is too shallow in that season (no test). S21 1-1 holds 86% of its orbits and shows no peak of z 6.5 or more that links, which counts mildly against it. See results/followup/s0048_630_1665_ground.md |
 | S36 1-1 | slow | fwd | 1578.3, 530.0 | -3.5, 0.03 | 23.7 | 21.6 | MATCH (673087) 2015 AJ281 V 21.2 |  |
 | S36 1-1 | slow | fwd | 1629.4, 275.4 | -3.91, -0.26 | 8.9 | 22.5 | MATCH 2014 FA70 V 21.9 |  |
 | S34 1-2 | fast | fwd | 1929.7, 1923.0 | -12.23, -2.15 | 42.3 | 20.7 | MATCH (511130) 2013 WV107 V 20.3 |  |
