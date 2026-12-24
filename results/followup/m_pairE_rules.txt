@@ -35,3 +35,9 @@ One orbit for all: chi-square probability above 0.001 with TESS errors 5" and 0.
 Words: one night on the orbit of two TESS peaks is "linked candidate" at most. "Confirmed from the ground" needs at least two nights that pass this rule. A third TESS sector is searched separately and is not used here.
 Control: the known asteroids 308610 (V 21.4), 838074 (V 21.5) or 674675 (V 21.8), whichever lie on the CCDs of A, must be found by the same code at the place given by JPL. If none lies on a CCD, artificial stars are the only control, and this will be said.
 Further images (2013 to 2019) only after a pass, with regions written in a dated entry below before looking.
+
+Entry 24 December 2026, 17:04 UTC, before the region of A was looked at (only stars of image A were measured: FWHM 1.14", 5-sigma limit i 22.8, so A is deep enough)
+- Correction: the second test object of the predictor check is 95626 (2002 GZ32), not "Rhipeus".
+- Pixel flags of the pipeline: 1, 2, 3, 4 and 8 (bad, saturated, bleed, streak) are masked. 5 (cosmic ray), 6 (low weight) and 7 (seen in one exposure of a set) are kept, because a moving object can carry 5 or 7;
+  a source on flag 5 must have a fitted width of at least 0.8 times that of stars.
+- "Deep enough" for an image of another band uses g - r 0.6, r - i 0.2, r - z 0.3.
