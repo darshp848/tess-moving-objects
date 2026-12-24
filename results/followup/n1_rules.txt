@@ -1,0 +1,9 @@
+Thu Dec 24 16:23:06 UTC 2026 N1. Rules fixed before any ZTF image list or pixel at these places was seen by me. Orbit: results/followup/n1_orbit0.json, two TESS peaks only, 1 sigma 7.35 arcsec for each TESS position (chi2 0.4 for 14 numbers).
+ Expected: V about 21.5, so r about 21.0 and about S/N 3 in one good ZTF image; tens of images are needed.
+RULE Z1 (2020 window). ZTF difference images, list from IRSA, days -32 to +32 around JD 2458855.67, g r i, listed depth 20.0 or better, bad-quality flag removed, at most 4 images per night and filter, at most 90 images (deepest first). Matched filter with each image's own PSF, 1 arcsec cutouts; a cutout with a noise scale outside 0.6 to 1.6 or more than 70% blank is dropped; no image may carry more than 15% of the weight.
+ Statistic: best summed S/N over 3000 orbits drawn from the covariance of n1_orbit0. Controls: the same 3000 paths moved as a block to 120 places (11 x 11 grid, step 30 arcsec, centre left out).
+ PASS: S/N >= 6.0 and above all 120 controls (p <= 0.0083), and first and second half of the images (by date) each >= 3.0 on that same orbit.
+RULE Z2 (2022 window). The same, days -32 to +32 around JD 2459593.38, from the same orbit file, no refit to Z1. It shares no image with Z1.
+RULE Z3 (one orbit). One orbit fitted to both windows together must give at least 90% of the S/N of each window's own best (so sqrt-sum is not lost), and its chi2 against the two TESS tracks must stay under 24 (14 numbers).
+CONTROL: a known distant object of V 21 to 21.8 near the same place and dates goes through the same code, with the N1 cloud of offsets laid on its JPL path; it must pass Z1 (or Z2). The best r magnitude should agree with JPL within 0.5.
+If Z1 and Z2 pass: refit, write the places for other seasons and for single deep images here, commit, then look.
