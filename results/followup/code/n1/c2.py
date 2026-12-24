@@ -1,20 +1,21 @@
 """Rule C2: CFHT r frames of 13 and 14 December 2009. c2.py WORK"""
-from frame import *; from scipy.ndimage import map_coordinates, maximum_filter
+from tie import *; from scipy.ndimage import map_coordinates, maximum_filter
 W=sys.argv[1]; of=R+'n1_orbit3.json'; NI={13:[1147813,1147814,1147815,1147816,1147817],14:[1148015,1148016,1148017,1148018,1148019]}; LAY='ls-dr10'; ST=.2; HW=125.; g=np.arange(-HW,HW+ST/2,ST); GE,GN=np.meshgrid(g,g); cen=(28.9634,16.7347)
 FR={}
 for n,ids in NI.items():
     for i in ids:
-        H=fits.open(f'{W}/cfht/{i}.fits'); hd=H[0].header; mj=hd['MJD-OBS']+hd['EXPTIME']/2/86400; zp=hd['PHOT_C']+hd['PHOT_K']*(hd['AIRMASS']-1)+2.5*np.log10(hd['EXPTIME']); ch=[]; G=gaia(*cen,.07,W,LAY); G=G[G['Gmag']<22.5]
+        H=fits.open(f'{W}/cfht/{i}.fits'); hd=H[0].header; mj=hd['MJD-OBS']+hd['EXPTIME']/2/86400; zp=hd['PHOT_C']+hd['PHOT_K']*(hd['AIRMASS']-1)+2.5*np.log10(hd['EXPTIME']); ch=[]; cat=refs(*cen,420,LAY,W)
         for x in H[1:]:
             if x.data is None or min(x.data.shape)<60: continue
-            A=x.data.astype(float); w=WCS(x.header); st=stars(A,w,G,mj); 
-            m=np.median(st[:,:2],0) if len(st)>=3 else None; bad=~np.isfinite(A)|(A<=0); A=np.where(bad,np.nan,A-np.median(A[~bad])); ch.append((x.name,A,w,m,st))
-        k=max(range(len(ch)),key=lambda q:len(ch[q][4])); sig=np.median(np.concatenate([q[4][:,2] for q in ch])); FR[i]=dict(night=n,mjd=mj,zp=zp,sig=sig*.186,ch=ch); print(i,hd['FILTER'],Time(mj,format='mjd').iso[:19],'fwhm %.2f'%(sig*.186*2.355),'chips',[(q[0],len(q[4]),None if q[3] is None else q[3].round(2).tolist(),(1.48*np.median(abs(q[4][:,:2]-q[3]),0)).round(2).tolist() if len(q[4])>2 else None) for q in ch],flush=True)
+            A=x.data.astype(float); w=WCS(x.header); t=tie(A,w,cat)
+            if t is None: print(i,x.name,'no tie'); continue
+            y0=int(A.shape[0]); bad=~np.isfinite(A)|(A<=100); D=np.where(bad,np.nan,t['d']); ch.append((x.name,D,w,t))
+        sig=max(ch,key=lambda q:q[3]['n'])[3]['sig']; FR[i]=dict(night=n,mjd=mj,zp=zp,sig=sig*.187,ch=ch); print(i,hd['FILTER'],Time(mj,format='mjd').iso[:19],'fwhm %.2f'%(sig*.187*2.355),'chips',[(q[0],q[3]['n'],round(q[3]['rms'],2)) for q in ch],flush=True)
 def onto(f,ra0,de0):
     """Frame on the E, N grid centred at ra0, de0, flux scaled to zero point 30."""
     ra=ra0+GE/3600/np.cos(np.radians(de0)); de=de0+GN/3600; o=np.full(GE.shape,np.nan)
-    for _,A,w,m,_s in f['ch']:
-        X,Y=w.all_world2pix(ra,de,0); m=m if m is not None else np.zeros(2); X,Y=X+m[0],Y+m[1]; ok=(X>1)&(X<A.shape[1]-2)&(Y>1)&(Y<A.shape[0]-2)
+    for _,A,w,t in f['ch']:
+        X,Y=w.all_world2pix(ra,de,0); X,Y=t['f'](X,Y); ok=(X>1)&(X<A.shape[1]-2)&(Y>1)&(Y<A.shape[0]-2)
         if ok.any(): v=map_coordinates(np.nan_to_num(A,nan=-1e9),[Y[ok],X[ok]],order=1); v[v<-1e4]=np.nan; o[ok]=v
     med=np.nanmedian(o); return (o-med)*10**(.4*(30-f['zp']))
 def sn_map(I,sig):
