@@ -1,0 +1,9 @@
+  sky roughness without, with illumination frame 0.0234 0.0232
+c4d_180713_004947_ori_hdu35.fits.fz mjd 58312.034756 stars tied 31 rms arcsec [0.08 0.14] votes (27, 3) zero point stars 60 sky 23.27 sigma of A 0.372 valid True
+  sky roughness without, with illumination frame 0.0068 0.007
+c4d_180713_005044_ori_hdu34.fits.fz mjd 58312.035413 stars tied 28 rms arcsec [0.09 0.09] votes (23, 3) zero point stars 55 sky 23.33 sigma of A 0.349 valid True
+expected S/N at A 0.27: 1.1 -> depth does NOT count
+reading 1, orbit named in rule 12 | S/N 13.1 | copies 2000 median 1.8 99% 24.8 | p 0.0555 | injected at A 0.27 found 0.02 | calibration valid True
+   A 3.33 +- 0.25 per frame [(0.53, 0.37), (5.79, 0.35)] place in frame 1 214.95206 -28.06813 from region centre -2.5 -1.8
+reading 2, orbit without the February places | S/N 14.7 | copies 2000 median 5.0 99% 25.7 | p 0.1514 | injected at A 0.27 found 0.02 | calibration valid True
+   A 3.73 +- 0.25 per frame [(5.26, 0.37), (2.38, 0.35)] place in frame 1 214.95519 -28.06784 from region centre 7.5 -0.8

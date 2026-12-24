@@ -1,8 +1,8 @@
 # S11 cam1 ccd4 peak (x 973.4, y 1831.6)
 
-24 December 2026, about 14:45 UTC. Private. Nothing was submitted or sent to anyone.
+24 December 2026, about 15:15 UTC. Private. Nothing was submitted or sent to anyone.
 
-**Status: linked candidate. Not confirmed from the ground.** Two TESS sectors hold strong moving signals that fit one object on a backward, nearly parabolic orbit; bound or not is open. The images of 23 May 2018 show a source at a place the orbit allows, and it moves as the orbit says. No ground night has passed a rule that can be proven to be older than the look. The clean test (13 July 2018, rule 12, pushed in f7a9eac) waits for three DECam chips.
+**Status: linked candidate. Not confirmed from the ground.** Two TESS sectors hold strong moving signals that fit one object on a backward, nearly parabolic orbit; bound or not is open. The images of 23 May 2018 show a source at a place the orbit allows, and it moves as the orbit says. One ground night, 23 May 2018, now passes a rule that was pushed before the pixels were opened (rule 13, three i frames). The test on a second night, 13 July 2018 (rule 12c), gives no decision: the frames are too shallow. Two such nights are needed for "confirmed from the ground".
 
 No list checked below holds this object. That does not show that nobody has found it.
 
@@ -64,7 +64,7 @@ A = light in units of what TESS sees (V 20.8, solar colours).
 
 - **Moving or fixed?** chi2 for 18 numbers: moving with the orbit 21.2, fixed source 149.7, reversed 552.6. Measured motion -11.1 +- 1.0, +1.7 +- 1.0"/h; orbit -11.2, +3.0.
 - **Reference taken off.** 18 frames of 2014, 2017 and April to 2 May 2018, no May 23 data: nothing at the place (g -0.04 +- 0.02, r 0.00 +- 0.01, z -0.02 +- 0.03; the source has A 0.2 to 0.3). S/N 18.2 after subtraction; 456 shifted places reach 4.7. This number does not include the search over the region.
-- **Honest chance number for rule 8.** All four sets and both widths on 1,000 shifted copies: smallest p 0.015, and 8% of the shifted trials do as well. **So rule 8 is not passed.** My first value, p 0.00997, came from 300 copies. Bright stars fill the tail of these controls. The motion was not part of the rule.
+- **Honest chance number for rule 8.** All four sets and both widths on 1,000 shifted copies: smallest p 0.015, and 8% of the shifted trials do as well. **So rule 8 is not passed** (rule 13 below is a separate test on new frames). My first value, p 0.00997, came from 300 copies. Bright stars fill the tail of these controls. The motion was not part of the rule.
 - **Shape.** A 0.11 as a point, 0.45 at FWHM 5", 0.73 at 10".
 - With the orbit from TESS alone the place is 1.1 sigma from the prediction, in a region 128" x 10".
 
@@ -97,6 +97,18 @@ One pass in 13 nights at the lowest possible p happens by chance in about 4% of 
 
 **Order in time.** Rules 4 and 12 were pushed before their pixels were opened. Rules 5 to 8 were pushed together with their results; that they came first cannot be proven from git. The 5" profile was chosen after the February and March misses, the 3" profile after May 2018, the wider masks after March 2021.
 
+## Tests with rules pushed first (24 December, rules in b775213 at 15:07:42 UTC)
+| Test | Opened | Result | Verdict |
+|---|---|---|---|
+| Rule 12c: 13 July 2018, two raw r frames of 30 s | 15:07:50 | expected S/N 1.1, needed 4 | **no decision** |
+| Rule 13a: 23 May 2018, three i frames of 78 s | 15:09:45 | S/N 13.7, expected 11.1; p 0.0005; A 0.33 +- 0.02, per frame 0.36, 0.34, 0.28 | **passes** |
+
+- **July.** Calibration is valid, but the stars give only about 17% of the light per second that they give in May, so cloud is likely. I had guessed an expected S/N of 6; that was wrong. The code printed S/N 13.1 (p 0.06), which comes from the mag 18.8 star 8" away: A is 0.5 in one frame and 5.8 in the other. This says nothing for or against the object.
+- **May, i.** The place is empty in three i frames of other dates (mean A 0.003 +- 0.024). Injected sources of A 0.27 were found in 95% of tries.
+- **What the May pass means.** The source is real, it is there in a third band, and it moves. It is the same night and field as before, and the place tested came from that night's own z, r and g frames. So it is not a second night and does not test the orbit over years.
+- **Motion, i, z and r together** (archive versions, nine frames): chi2 for 18 numbers 18.5 with the orbit, 124.8 fixed, 423.6 reversed. The archive and Legacy versions of z and r agree within 0.1".
+- **Is it the TESS object?** With TESS alone it lies 1.1 sigma from the prediction, in a region 128" x 10", and moves as predicted. If there were as many as 30 unknown objects per square degree with this motion, one would fall in that region by chance in about 0.3% of cases. This is a rough estimate with an assumed density.
+
 ## Known-object checks
 - JPL by position, asteroids and comets, 0.4 deg, seven dates April 2017 to December 2026: nothing near with this motion.
 - JPL (4,099) and MPC comet orbits: none with this plane and q; largest q in the MPC files 14.1 au.
@@ -106,6 +118,6 @@ One pass in 13 nights at the lowest possible p happens by chance in about 4% of 
 - Planets: Jupiter 46 deg away, others farther, so no moon.
 
 ## Not checked
-DECam 13 July 2018 (unopened). ZTF: no difference images here. Tracklets in 2018 and 2021. Pan-STARRS1 2010 to 2014 and SkyMapper 2017 and 2018 (not opened). SkyBoT, embargoed lists, MPEC texts. Colours: solar assumed. The independent review was not read.
+A second ground night deep enough for a decision: none found in the public lists so far. ZTF: no difference images here. Tracklets in 2018 and 2021. Pan-STARRS1 2010 to 2014 and SkyMapper 2017 and 2018 (not opened). SkyBoT, embargoed lists, MPEC texts. Colours: solar assumed. The independent review was not read.
 
 Picture: `s11peak.png`. Rules and results in order: `s11peak_rules.txt`. Scripts: `code/s11/`.
