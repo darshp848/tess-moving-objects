@@ -19,3 +19,12 @@ s0020_1_1 real 141 s {'6.0': {'fwd': {'6.5': 10, '7': 5, '7.5': 3, '8': 3}, 'rev
   BOX A13 {'6.0': [{'x': 1120.36, 'y': 1823.73, 'vx': 3.85, 'vy': -0.04, 'delta': 35.88, 'z': 7.3, 'z0': 6.67, 'good': True, 'known': []}], '5.0': [{'x': 1120.36, 'y': 1823.73, 'vx': 3.85, 'vy': -0.04, 'delta': 35.88, 'z': 7.3, 'z0': 6.67, 'good': True, 'known': []}]}
   PLACE {'dir': 'place', 'who': 'A13', 'x': 1120.4, 'y': 1823.6, 'base': 7.41, 'fixed': 7.3, 'raw_base': 6.4, 'raw_fixed': 7.32, 'controls': 300, 'unit_base': 0.871, 'unit_fixed': 1.005, 'sens': 25.24, 'sens_copies': 26.65, 'flux': 0.2892, 'flux_err': 0.0396, 'best_control_fixed': 2.91}
   rescored 1 tracks 5 s
+3s search slow_p tiles 4/16 top {1: 14.4}
+6s search slow_p tiles 8/16 top {1: 15.6}
+8s search slow_p tiles 12/16 top {1: 9.0}
+11s search slow_p tiles 16/16 top {1: 9.6}
+  PLANTS {'who': 'C49', 'V': 21.57, 'n': 64, 'found_6.5_floor6': 64, 'found_7.5_floor6': 64, 'found_6.5_floor5': 64, 'found_7.5_floor5': 64, 'z_quartiles': [12.4, 13.0, 13.8]}
+  PLANTS {'who': 'A13', 'V': 22.16, 'n': 64, 'found_6.5_floor6': 56, 'found_7.5_floor6': 44, 'found_6.5_floor5': 58, 'found_7.5_floor5': 44, 'z_quartiles': [7.2, 8.0, 8.8]}
+  PLANTS FORCED {'who': 'C49', 'n': 32, 'base_quartiles': [13.4, 15.8, 19.7], 'fixed_quartiles': [12.8, 15.4, 18.6], 'gain_mag': -0.02, 'flux_ratio_quartiles': [0.96, 0.99, 1.04]}
+  PLANTS FORCED {'who': 'A13', 'n': 0, 'base_quartiles': nan, 'fixed_quartiles': nan, 'gain_mag': nan, 'flux_ratio_quartiles': nan}
+FINISHED s0020_1_1 285 s 17:54:40

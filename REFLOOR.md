@@ -1,23 +1,7 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 17:54 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 17:55 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
-| Field | Floor | Forward over 6.5 / 7 / 7.5 | Reversed over 6.5 / 7 / 7.5 | Known objects over 6.5 |
-|---|---|---|---|---|
-| S20 1-1 | 6.0 | 10 / 5 / 3 | 5 / 0 / 0 | 1 |
-| S20 1-1 | 5.0 | 10 / 5 / 3 | 6 / 0 / 0 | 1 |
-| S59 1-4, rows 1536 to 1792 | 6.0 | 2 / 1 / 1 | 1 / 0 / 0 | 1 |
-| S59 1-4, rows 1536 to 1792 | 5.0 | 2 / 1 / 1 | 1 / 0 / 0 | 1 |
-| S61 1-4, rows 1792 to 2048 | 6.0 | 3 / 1 / 1 | 0 / 0 / 0 | 0 |
-| S61 1-4, rows 1792 to 2048 | 5.0 | 3 / 1 / 1 | 0 / 0 / 0 | 0 |
-
-| Field | Object or first peak | Predicted place (share of orbits) | Blind, floor 5.0 | Planted objects found over 6.5, floor 5.0 and 6.0 | Forced: fixed (base) |
-|---|---|---|---|---|---|
-| S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | - | - |
-| S20 1-1 | A13 | 1120, 1824 | (1120.4, 1823.7) z 7.30 | - | 7.3 (7.41); planted ? (?); highest of 300 copies 2.91 |
-| S59 1-4, rows 1536 to 1792 | A3 | 1203, 1565 | (1203.1, 1565.2) z 6.22 | 59 and 59 of 63, median z 11.9 at V 21.2 | 8.82 (7.48); planted ? (?); highest of 40 copies 3.61 |
-| S61 1-4, rows 1792 to 2048 | A4 | 347, 1837 | (347.8, 1837.3) z 6.90 | 26 and 26 of 32, median z 7.9 at V 22.0 | 7.68 (7.51); planted 9.7 (9.6); highest of 300 copies 2.39 |
-| S61 1-4, rows 1792 to 2048 | A5 | 1960, 1877 | (1959.8, 1876.6) z 6.46 | 31 and 31 of 32, median z 11.1 at V 21.8 | 6.44 (6.21); planted 12.6 (11.8); highest of 300 copies 3.58 |
 
 
 **Known answer, S19 1-2: repeated.** 400 planted objects. True z 6.5 to 7.5: 42 of 46 found with floor 5.0, 33 of 46 with 6.0. 7.5 to 8.5: 39 and 34 of 41. Reversed places over 6.5: 24 and 21; over 7.5: 1 and 1. These are the numbers of session `methods` (test 36).
