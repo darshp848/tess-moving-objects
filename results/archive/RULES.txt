@@ -249,3 +249,4 @@ TWO PAN-STARRS NIGHTS MISSED BEFORE, written 14:34:56 UTC, before their pixels w
   Peak 4: rings.v3.skycell.2097.057.wrp.i.55873_56315 i 45 s, about MJD 55873.5638: RA 58.85916 Dec +37.97849, 1 sigma 0.06 x 0.06"
   Peak 4: rings.v3.skycell.2097.057.wrp.i.55873_57649 i 45 s, about MJD 55873.5772: RA 58.85877 Dec +37.97846, 1 sigma 0.06 x 0.06"
   Rule, star tie, star veto, width and fixed-place test as for the other nights. 400 shifted places. Both results are reported, whatever they are.
+RESULT (14:36:53 UTC): S17 object 2009-07-07: both images are masked at the place: no decision. Peak 4 2011-11-08: the place is 1.6" from the edge of the tile and the neighbouring tile has no image of that night: no decision.
