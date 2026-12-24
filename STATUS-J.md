@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:55 UTC, 24 Dec 2026.
+Updated 17:15 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -21,6 +21,8 @@ Updated 16:55 UTC, 24 Dec 2026.
   - S47 1-2 is free. I run it next as a second-epoch field (`FOLLOWUP.md`, step 3).
 - S12 1-4 slow (917, 1765), z 8.7: no match in S39 1-4 (worker E's list; 66% of the orbits, box of 13:58 UTC, tested 16:38 UTC with session P's `pair.py`). As a control, the same run links 2000 GN171 and 2010 GF65 with themselves between S12 1-4 and S39 1-4.
 - 16:49 UTC: next field S44 2-3, a second-epoch run for S19 1-3 slow (53, 262), z 10.3, about 65 au. Session P's box of 13:58 UTC holds 100% of its orbits: x 902 to 972, y 64 to 752, 2.1 to 2.6 px/day. Same match rule as before.
+- **S44 2-3 (second epoch, on the ecliptic): fast range abandoned at 17:15 UTC.** The search ended, but it left 15,084 forward and 8,666 reversed raw peaks from bright main-belt asteroids, and removing the duplicates would have used up the time left. No fast result exists for it. The slow range, which holds the box, is run on the same cube with the pipeline's own option `slow`.
+- **Known objects that were missed, all my fields, V < 21.5** (checked 17:10 UTC): in the fast range near-Earth asteroids at 1.4 to 1.6 au (2021 LN8, 2015 TP237, 2020 OM92, 2014 AD17), which the grid does not hold (it starts at 4.5 au), and objects on the CCD for part of the sector (2015 PN291, 2006 VA, 2020 KY7, C/2020 S4). C/2024 C2 in S47 1-2 (V 21.0 by the list) was not found; not explained. In the slow range: **(28978) Ixion, V 19.4, in S39 1-3 was missed.** It ran 90 to 200 px from Alnasl (gamma Sgr, V 3.0), which lies just off the CCD edge, so that corner is probably blind. 2011 HP83 (V 20.7) had z 6.6 in S39 1-1 and nothing in S12 1-1; 2013 JW63 z 6.8 and 2002 GN32 nothing in S12 1-4 (both V 21.5). These are crowded, shallow fields. 2004 XA192 was on S47 1-2 for five days only.
 
 ## For the lead and sessions F, G, K and Q: linked peaks of S20 1-2 (16:35 UTC)
 Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No ground work done here, nobody has claimed it.
@@ -89,10 +91,10 @@ Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
 | 0031_1_2 | slow | rev | 39.3 | 759.4 | 2157.27 | 5.83 | 1.25 | 22.6 | 8.8 | 22.2 | 0.85 | - | - |  |
 | 0047_1_2 | fast | rev | 959.5 | 351.2 | 2593.38 | -18.31 | -0.36 | 10.9 | 7.8 | 22.6 | 0.95 | - | - |  |
 | 0047_1_2 | fast | rev | 1532.2 | 875.8 | 2593.38 | -14.56 | 1.62 | 10.8 | 7.5 | 22.6 | 0.93 | - | - |  |
-| 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | not yet | Clean point source, both orbits, odd and even agree. Link B, at the predicted place |
-| 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | not yet | Small point source, odd bins stronger than even. Possible link C |
-| 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | not yet | Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27) |
-| 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | not yet | Small point source close to the threshold, uneven growth |
+| 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | none (JPL sb_ident: nothing within 0.06 deg box) | Clean point source, both orbits, odd and even agree. Link B, at the predicted place |
+| 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | weak GCT0229, 13.2 px | Small point source, odd bins stronger than even. Possible link C |
+| 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | none (JPL sb_ident: nearest 749360 (2014 HO171) at 120 arcsec (more than 3 px)) | Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27) |
+| 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | none | Small point source close to the threshold, uneven growth |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -132,9 +134,9 @@ Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
 | 0031_1_2 | slow | fwd | 395.6 | 1169.6 | 2157.27 | -3.84 | -0.37 | 34.9 | 11.4 | 22.4 | 0.90 | (437360) 2013 TV158 V 22.1, 0.3 px | match (437360) 2013 TV158, 0.3 px (also: GCT0350 (weak, 0.5 px), NSC0661 (weak, 0.7 px), HSC0024 (weak, 0.7 px)) |  |
 | 0031_1_2 | slow | fwd | 1468.5 | 676.0 | 2157.27 | -3.99 | -0.00 | 40.9 | 9.7 | 22.6 | 0.85 | 2017 OG69 V 21.8, 0.2 px | match 2017 OG69, 0.7 px (also: NSC0484 (weak, 0.4 px)) |  |
 | 0031_1_2 | slow | fwd | 544.2 | 1253.0 | 2157.27 | -3.71 | -0.24 | 43.4 | 7.7 | 23.0 | 0.98 | (495190) 2012 VS113 V 23.1, 0.1 px | match (495190) 2012 VS113, 0.8 px (also: NSC0553 (weak, 0.8 px), NSC0778 (weak, 0.8 px), GCT0106 (weak, 6.3 px)) |  |
-| 0033_1_1 | fast | fwd | 2036.5 | 1769.1 | 2214.66 | -11.70 | 0.63 | 13.6 | 32.2 | 19.2 | 0.95 | C/2011 KP36 (Spacewatch) V 20.1, 0.4 px | not yet |  |
-| 0033_1_1 | slow | fwd | 266.0 | 284.5 | 2214.68 | -4.17 | 0.12 | 34.7 | 16.5 | 21.9 | 0.89 | (547893) 2010 WN75 V 21.6, 0.2 px | not yet |  |
-| 0033_1_1 | slow | fwd | 1497.0 | 1757.9 | 2214.68 | -4.68 | -0.00 | 27.2 | 9.4 | 22.4 | 0.80 | (523764) 2014 WC510 V 22.1, 0.1 px | not yet |  |
-| 0033_1_1 | slow | fwd | 343.2 | 1175.7 | 2214.68 | -3.26 | -0.05 | 53.3 | 10.4 | 22.5 | 0.68 | 2012 VB116 V 22.0, 0.1 px | not yet |  |
-| 0033_1_1 | slow | fwd | 241.8 | 1790.6 | 2214.68 | -3.76 | -0.02 | 53.0 | 10.1 | 22.5 | 0.85 | (523761) 2014 WU509 V 22.1, 0.3 px | not yet |  |
-| 0033_1_1 | slow | fwd | 975.9 | 749.4 | 2214.68 | -3.61 | 0.15 | 39.7 | 7.7 | 22.6 | 0.83 | 2012 YF12 V 22.3, 0.1 px | not yet |  |
+| 0033_1_1 | fast | fwd | 2036.5 | 1769.1 | 2214.66 | -11.70 | 0.63 | 13.6 | 32.2 | 19.2 | 0.95 | C/2011 KP36 (Spacewatch) V 20.1, 0.4 px | weak C/2011 KP36 (Spacewatch), 0.3 px (JPL Horizons for C/2011 KP36 (Spacewatch): 0.1 to 3.6 px; JPL sb_ident: nearest C/2011 KP36 (Spacewatch) at 7 arcsec (within 3 px; motion not compared)) |  |
+| 0033_1_1 | slow | fwd | 266.0 | 284.5 | 2214.68 | -4.17 | 0.12 | 34.7 | 16.5 | 21.9 | 0.89 | (547893) 2010 WN75 V 21.6, 0.2 px | match (547893) 2010 WN75, 0.2 px |  |
+| 0033_1_1 | slow | fwd | 1497.0 | 1757.9 | 2214.68 | -4.68 | -0.00 | 27.2 | 9.4 | 22.4 | 0.80 | (523764) 2014 WC510 V 22.1, 0.1 px | match (523764) 2014 WC510, 0.6 px |  |
+| 0033_1_1 | slow | fwd | 343.2 | 1175.7 | 2214.68 | -3.26 | -0.05 | 53.3 | 10.4 | 22.5 | 0.68 | 2012 VB116 V 22.0, 0.1 px | match 2012 VB116, 0.3 px (also: 2006 SL371 (weak, 20.1 px)) |  |
+| 0033_1_1 | slow | fwd | 241.8 | 1790.6 | 2214.68 | -3.76 | -0.02 | 53.0 | 10.1 | 22.5 | 0.85 | (523761) 2014 WU509 V 22.1, 0.3 px | match (523761) 2014 WU509, 0.4 px (also: GCT0019 (weak, 0.4 px), 2004 VM78 (weak, 7.5 px)) |  |
+| 0033_1_1 | slow | fwd | 975.9 | 749.4 | 2214.68 | -3.61 | 0.15 | 39.7 | 7.7 | 22.6 | 0.83 | 2012 YF12 V 22.3, 0.1 px | match 2012 YF12, 0.8 px |  |
