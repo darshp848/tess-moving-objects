@@ -25,7 +25,7 @@ for d, _, fs in os.walk(root):
                 L = [l for l in h if not l.startswith(('#', '!'))]
             if not L: continue
             sep = '|' if lf.endswith('.psv') else ','; hd = [c.strip().lower() for c in L[0].split(sep)]
-            tc = next((i for i, c in enumerate(hd) if c in ('obstime', 'obs_time', 'mjd', 'jd', 'mjd_utc', 'time', 'date_obs', 'epoch_mjd', 'mjd_mid', 'jd_utc', 'obs_mjd')), None); rc = next((i for i, c in enumerate(hd) if c in ('ra', 'ra_deg', 'radeg', 'ra_j2000')), None); dc = next((i for i, c in enumerate(hd) if c in ('dec', 'dec_deg', 'decdeg', 'dec_j2000')), None)
+            tc = next((i for i, c in enumerate(hd) if c in ('obstime', 'obs_time', 'mjd', 'jd', 'mjd_utc', 'time', 'date_obs', 'epoch_mjd', 'mjd_mid', 'jd_utc', 'obs_mjd', 'mjd_mid_utc')), None); rc = next((i for i, c in enumerate(hd) if c in ('ra', 'ra_deg', 'radeg', 'ra_j2000')), None); dc = next((i for i, c in enumerate(hd) if c in ('dec', 'dec_deg', 'decdeg', 'dec_j2000')), None)
             if None in (tc, rc, dc): continue
             nf += 1
             for l in L[1:]:
