@@ -33,3 +33,10 @@ c4d_190712_000349 z 58676.0033 RA 177.24423 Dec -25.10410 1 sigma 15.5 x 4.3 pix
 c4d_210725_233250 g 59420.9817 RA 187.33102 Dec -28.06034 1 sigma 17.8 x 6.6 pixels
 Deciding night: 29 Jan 2019, two r exposures of 30 s, 61 s apart. Pass: a star-like source of S/N >= 5 inside the 95% region in BOTH exposures at the same place within 0.6 arcsec, below 3.5 there on other nights, at most 2 of 50 shifted places pass, and one orbit with everything (chi2 p > 0.01). If two sources do this, none counts. Then the refitted orbit is tested on 24 Feb 2019 z, 12 July 2019 z, 5 May 2018 r and 25 July 2021 g in the same way (one exposure each; a miss counts only where a source of V 22.4 is clearly within reach). "Confirmed" if the deciding night passes.
 Thu Dec 24 18:39:18 UTC 2026 RESULT RULE 4, deciding night 29 Jan 2019: PASS. Both r exposures hold one star-like source, and only one, at the same place: RA 179.84176 Dec -27.20112 (S/N 15) and RA 179.84175 Dec -27.20113 (S/N 18), 5.3 E 1.5 S arcsec from the predicted place (chi2 0.1). At most 1.7 there in five images of 2015. Shifted places: 0 of 50 in the first exposure, 5 of 50 in the second, so 0 of 50 in both. Next: refit, then the other images.
+Thu Dec 24 18:40:43 UTC 2026 Refit with 29 Jan 2019 and places for the other unused images, before looking:
+REFIT chi2 8.6 for 44 numbers {'a': (53.71, 52.45, 54.78), 'e': (0.63, 0.62, 0.64), 'i': (24.66, 24.65, 24.66), 'q': (19.74, 19.6, 19.89), 'node': (268.99, 268.96, 269.02), 'peri': (317.4, 315.49, 318.92), 'r': (20.69, 20.66, 20.72)} ground residuals sigma [[0.6, -0.0], [-0.8, 0.1], [0.0, -0.0], [-0.0, 0.0]]
+STATE barycentric ICRF, JD 2459319.8198288414 [-17.88888033824705, -2.6893763433852187, -10.053113269487755, 0.00210584218702772, -0.004257374227708842, -0.00075206668646603]
+PLACE c4d_190224_080229 z RA 179.18211 Dec -27.32824 1 sigma 1.12 x 0.44
+PLACE c4d_180505_025518 r RA 172.37707 Dec -24.51807 1 sigma 33.89 x 0.34
+PLACE c4d_190712_000349 z RA 177.24439 Dec -25.10332 1 sigma 4.44 x 1.25
+PLACE c4d_210725_233250 g RA 187.33004 Dec -28.06102 1 sigma 7.04 x 1.97
