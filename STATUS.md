@@ -15,7 +15,7 @@ Updated 14:50 UTC. **Survey (G5) running on five machines, follow-up (G6) in par
 | S6 1-4 (960, 1072), a Centaur | Confirmed: a 20.3, e 0.35, i 19.0, q 13.2. Others have measured it too (unlinked tracklets at the MPC) |
 | Peak 2, S19 1-2 (848, 803), a Centaur | Linked candidate: three TESS sectors, ZTF sums in two years, no single night. a 27.6, e 0.36, i 31.5, q 17.7. Unlinked tracklets by others exist |
 | S2 1-3 (1545, 1356), z 28.7, a Centaur-type orbit | Linked candidate: S2 blind, S43, then a clean test in S44 passed (S/N 12.5), ZTF 2021 passed. Failed: CFHT August 2019 (no point source to r about 24.5), ZTF 2018 outside September, ZTF 2019. The light seems spread out. a 8.8, e 0.18, i 12.4 |
-| S11 1-4 (973, 1832), z 27 | Linked candidate: S11 and S37 (z 23.4). Backward orbit, i 151, q 16.7 au, e near 1; spread-out source on one DECam night at the edge of the rule; one deep image shows less than expected. A clean test on unopened images is set up. Independent review running |
+| S11 1-4 (973, 1832), z 27 | Linked candidate: S11 and S37 (z 23.4). Backward orbit, i 151, q 16.7 au, e near 1; spread-out source moving as predicted on one DECam night (23 May 2018; three frames opened after the rule was pushed: S/N 13.7, 0 of 2,000 shifted copies as high). July 2018: too shallow, no decision. August 2016: unexplained miss. A second night is needed. Independent review running |
 | S17 1-4 (1315, 548), S18 1-3 (867, 1973), S1 1-3 (677, 1697), S20 1-1 (1120, 1824) | Weaker, see the list |
 | Peak 1, S19 1-1 (1840, 1507), z 11.2 | One sector only. ZTF does not decide |
 
