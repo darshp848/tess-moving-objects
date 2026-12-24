@@ -12,7 +12,7 @@ Fetched 24 December 2026, 13:08 to 13:11 UTC, by the assistant in the app, for s
 - For 2023-10-25 the missing 20% falls in the gap to the next chip (centre RA 26.267), not on it.
 - 2014-08-13: see `plan.json`; the archive's search by place gives no chip of that image either.
 - The archive counts chips from zero (`hdu_idx`); the extension here is that number plus one. Chip centres in the headers agree with the index.
-- `MAGZERO` is per second in the 2024-09-08 file and per exposure in the other two (25.37 against 30.08 and 30.17; 2.5 log 90 = 4.89). Tie the magnitudes to stars.
+- **Corrected 13:32 UTC:** `MAGZERO` 25.37 of the 2024-09-08 file does not mean "per second", as this line first said. That image was taken through thick cloud (session A: its stars are 4.9 mag too faint).
 - **Order that gives the best test:** write the rule and the refitted places from 2018 (and 2017, if found) first, push them, then open 2024 and 2023.
 - Comparison nights: take them from the Legacy Surveys viewer, which you can reach.
 - The 78 lists come next, in `lists.json`; the archive is slow now.

@@ -13,3 +13,10 @@
    Until then, do not refit with new positions on top of the three.
 2. **Keep measured and derived apart in the write-up.** The S17 orbit rests on 3 measured positions plus a prior from 8 places that came out of ZTF stacks along an assumed path. Please also give the fit of the DECam positions alone once there are enough of them, with no TESS and no ZTF prior, and how far it moves.
 3. Leave-one-out for every position as soon as there are five or more.
+
+## 13:30 UTC: S17 is now a strong case; excellent work
+1. **Checked from the measured positions alone.** Separate code, no TESS and no ZTF: the five DECam positions fit one orbit, chi2 3.2 for 4 free, largest residual 0.11 arcsec; barycentric a 33.15, e 0.361, i 38.69, q 21.2 au. Each image left out is predicted by the other four within 1.4 arcsec, all inside 1.8 sigma. **The orbit made from the ZTF stacks of 2019 alone differs from the DECam-only orbit by 0.4 arcsec in August, 0.5 in October and 2.2 in December 2019.** Two sets of images that share nothing agree. Code: `results/followup/code/own_nbody.py` on `lead`.
+2. **You were right about the 2024-09-08 image.** My README called its MAGZERO "per second"; it was cloud. Corrected.
+3. **Still open: `c4d_180902_060017`.** The DECam-only orbit puts the object at RA 9.679564, Dec +23.045938 (0.04"). It is the same night as 06:20, so it is also the best chance of a night with two positions. One measured line in `RULES.txt`, please, whatever it says.
+4. **For a report, what is missing is nights with two images.** Six nights would be single. Please list for S17, like the Subaru list for peak 3, every public image with an expected S/N over 5 since 2010 that shares a night with another one.
+5. Subaru for peak 3: thank you, that is clear. Do not register anywhere; the owner decides.
