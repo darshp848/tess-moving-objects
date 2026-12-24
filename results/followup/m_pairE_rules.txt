@@ -1,0 +1,37 @@
+RULES FOR THE GROUND IMAGES OF PAIR E, written 24 December 2026, 17:02 UTC, before any ground image pixel was opened
+Helper of worker M. Source: S28 1-1 slow (526.5, 1089.4) z 18.1 and S68 1-2 slow (629.8, 922.7) z 20.2. Two TESS peaks that one orbit fits. Nothing here is a claim.
+
+Orbit cloud (TESS only). 2000 orbits from Metropolis chains through both tracks, seen from TESS, Sun and 8 planets of DE440s.
+TESS errors set to 5 arcsec in place and 0.5 arcsec/day in motion. No wall at e = 1; energy up to 1.10 times escape is allowed.
+r in August 2020 24.04 (23.79 to 24.31) au, e 1.05 (0.95 to 1.16), i 27.07 (27.03 to 27.11), node 76.35 (76.16 to 76.53). 80% of the cloud is unbound.
+Predictor check: returns both TESS tracks within 0.5"; agrees with JPL Horizons for Chariklo, Rhipeus and Haumea seen from DECam, 2013 to 2025, better than 0.001".
+
+Exposures (DECam, 90 s each, pixels open in the Legacy Surveys viewer). Mid-exposure time, middle of the cloud, 1-sigma short x long, position angle of the long axis.
+The 95% region is the ellipse with chi-square < 5.99, about 2.45 times these sigmas.
+ A  c4d_201125_012857 i  JD 2459178.56230  RA 319.95738 Dec -39.37155  13.3" x 20.6"   PA 87   motion +3.26, +2.99 "/h
+ B  c4d_211119_004953 z  JD 2459537.53517  RA 325.03806 Dec -39.12433   6.7" x 103.1"  PA 83   motion +2.02, +2.91 "/h
+ C  c4d_210922_040702 z  JD 2459479.67208  RA 325.33678 Dec -39.81632   3.6" x 100.3"  PA 83   motion -3.02, +0.42 "/h
+ D  c4d_191107_012713 i  JD 2458794.56110  RA 314.00792 Dec -39.84329   6.8" x 208.2"  PA 93   motion +2.08, +2.53 "/h
+ E  c4d_191107_015141 i  JD 2458794.57808  RA 314.00822 Dec -39.84300   as D, 24 minutes later, same night as D
+Listed by CADC but not reachable so far (the NOIRLab archive resets the connection): c4d_230719_055800 g and c4d_230722_052438 g (July 2023), c4d_210722_051035 z,
+c4d_210818_031430 i, c4d_240823_082224 and _082827 i, and 10 s images of December 2025 and January 2026.
+JPL sb_ident for A (V < 23.5, 0.9 deg half width): 21 known objects in the field, the nearest one 1242" from the predicted place.
+
+Expected brightness: V 21.5 +- 0.4 in August 2020, so i and z 20.0 to 22.0, r 20.5 to 22.1, g 21.2 to 22.9.
+Depth: an image counts only if its 5-sigma limit for a star at the predicted place is i 22.5, z 22.2, r 22.7, g 23.3 or deeper.
+
+An image passes if all of these hold:
+ 1. a source of S/N >= 5 (matched filter) inside the 95% region, in the magnitude range above;
+ 2. S/N < 3.5 at the same sky place (within 0.6") in every image of another night that is deep enough to show a source of that brightness at S/N 5; at least 2 such images;
+    and no source within 1" in the Legacy Surveys DR10 catalog that is brighter than 1 mag below the found source;
+ 3. star-like: fitted width 0.7 to 1.4 times the width of stars in that image, not a cosmic ray, not on a flagged pixel, no bleed trail;
+ 4. at most 2 of 50 (or more) shifted regions of the same size and shape, placed within 5' and off the real region, hold a source that passes 1 to 3.
+If more than one source passes 1 to 3 in one region, all are reported and none is chosen by looks: the other nights decide.
+
+Order. First A alone. If A passes: refit one orbit with the found place (error 0.3") and the two TESS tracks, write the new predicted places of B, C, D, E, then look at them with the same rule and the new 95% ellipse (at least 1" half width).
+If A does not pass: this counts against the pair down to the brightness at which at least 80% of artificial stars put into the region are found again. B to E are then still looked at with the regions above, and only a source that passes in two nights on one orbit with TESS counts.
+One orbit for all: chi-square probability above 0.001 with TESS errors 5" and 0.5"/day and ground errors 0.3".
+
+Words: one night on the orbit of two TESS peaks is "linked candidate" at most. "Confirmed from the ground" needs at least two nights that pass this rule. A third TESS sector is searched separately and is not used here.
+Control: the known asteroids 308610 (V 21.4), 838074 (V 21.5) or 674675 (V 21.8), whichever lie on the CCDs of A, must be found by the same code at the place given by JPL. If none lies on a CCD, artificial stars are the only control, and this will be said.
+Further images (2013 to 2019) only after a pass, with regions written in a dated entry below before looking.
