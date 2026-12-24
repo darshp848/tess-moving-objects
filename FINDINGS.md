@@ -1,10 +1,17 @@
 # Findings and how uncertain they are
 
-State of 24 December 2026, about 16:00 UTC. The search was still running, so branches may hold newer results. Main source: `results/OBJECTS.md` on branch `lead`, a snapshot of 14:38 UTC. Newer: A4 to A6 `results/followup/review_s7_s6.md` and A8 `results/followup/s2peak.md` (branch `lead`), A9 `REVIEW-S11-FABLE.md` (branch `fable-s11`), A11 `results/followup/s0018_867_1974.md` (branch `survey-e`).
+State of 24 December 2026, 16:11 UTC. The search was still running, so branches may hold newer results. Main source: `results/OBJECTS.md` on branch `lead`, a snapshot of 14:38 UTC. Newer: A4 to A6 `results/followup/review_s7_s6.md` and A8 `results/followup/s2peak.md` (branch `lead`), A9 `REVIEW-S11-FABLE.md` (branch `fable-s11`), A11 `results/followup/s0018_867_1974.md` (branch `survey-e`), A13 `identity2/RULES-A13.md` (branch `identity-2`).
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI, reviews and advice). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots. GPT-6.3 Astra checked this page against the records and its corrections are in.
 
 **What none of this is.** None of A1 to A13 has an official number or name from the Minor Planet Center, as far as we know. Eleven positions of A1 were sent to it on 24 December 2026 at 15:36 UTC, with a request for review; there was no answer yet when this was written. Nothing else was sent. "No match found" means only: not in the lists we checked, on 24 December 2026. Lists under embargo and the newest circulars were not fully checked. Any of these objects may already be known.
+
+## What was searched
+- About 118 fields so far. A field is one TESS camera chip during one sector, about 12 by 12 degrees and about 25 days.
+- Speeds of 1 to 18 TESS pixels a day (a pixel is 21 arcsec), on paths of forward orbits. **Backward orbits were not searched on purpose**; a forward path can still pick some up, as with A9.
+- Depth, measured with planted objects in one field: half of them are found at about V 22.0 in the fast range (6 to 18 pixels a day) and V 21.6 in the slow range (1 to 6). Crowded star fields are worse.
+- So "nothing else found" says little about fainter objects, backward orbits, slower or faster ones, and the parts of the sky not in the list `results/part-*` on the `survey-*` branches.
+- The goal was Centaurs, bodies between Jupiter and Neptune. Of the objects below, A6, A7, A8 and A12 have such orbits. Others had already measured A6, A7 and A12.
 
 ## Objects without an identification
 "Confirmed" is our own word: at least two nights passed a rule. It is not an official status. Distances and orbits are in au (1 au is the distance from the Earth to the Sun).
@@ -23,7 +30,7 @@ State of 24 December 2026, about 16:00 UTC. The search was still running, so bra
 | A9 (Sector 11) | Backward, nearly open orbit; closest to the Sun at about 16.7 au | Very strong in two TESS sectors, two years apart; a second session finds both again and gets the same orbit | **The deciding test failed:** TESS should have seen it again in early 2026 (Sectors 100 and 101) and nothing stands at the predicted place. Every search for a point-like source on the ground failed too. It survives only if its light was mostly spread out and then faded fast, which nobody has shown. The second session's verdict: undecided | Real light in TESS in 2019 and 2021: high. What it is: **low** |
 | A10 (Sector 17, chip 4) | Comet-like orbit, 42.9 au, closest 5.1 au | One TESS sector, ZTF sums of one season | No second sector, no single night, missing in part of the season, no blind review | Low |
 | A12 (Sector 1) | Orbit 14.7 au, rough | One TESS sector; four positions by Pan-STARRS on one night | **Pan-STARRS measured it first.** The link rests on one night | Low |
-| A13 (Sectors 20 and 47) | Orbit somewhere between 52 and 142 au | Two TESS sectors | Below our own limit in the first one. No ground image. Across the whole search, 4 to 14 links this good are expected by chance. It has the orbit plane of HSC0857 (Giorgi), but not its listed distance and brightness: open | Low |
+| A13 (Sectors 20 and 47) | 37.6 au; orbit about 69 au, closest 31.9 au | Two TESS sectors; sums of ZTF images from winter 2019/20; the orbit from these predicted two later sets of images, S/N 10.3 and 18.5, with none of 2,000 shifted places as good | **No single image shows it.** One of the planned tests, in winter 2021/22, was not passed: too few images, and two known objects failed it too. Not reviewed; the tests are minutes old. It has nearly the orbit plane of HSC0857 (Giorgi), but not its listed distance and brightness: open | **Medium** |
 
 ## Already reported by others
 18 more signals match, or probably match, objects that other people had already reported, for example TNO-3, TNO-8 and TNO-9 of Han et al. 2026, 2026 XB1 (Cerati), P9c0002 (SkyDex) and 2026 EH139 (Rubin). The finds are theirs. The list is in part B of `results/OBJECTS.md`. That our search finds them blind is a test of the method, nothing more.
@@ -33,7 +40,7 @@ State of 24 December 2026, about 16:00 UTC. The search was still running, so bra
 - 34 strong signals were tested and rejected.
 
 ## The search in Gaia data
-534 objects at 5.5 to 30 au passed all rules on the true sky, and **all 534 were already known**. No unlisted object so far. A deeper search was still running. (`STATUS-GAIA.md` on branch `gaia`.)
+534 objects at 5.5 to 30 au passed all rules on the true sky, and **all 534 were already known**. No unlisted object so far, and that holds only down to about magnitude G 20.5 to 20.75: of the known distant objects it found 21 of 21 brighter than 20.5, but only 6 of 16 between 20.75 and 21. A deeper search was still running. (`STATUS-GAIA.md` on branch `gaia`.)
 
 ## Weak points of the whole search
 1. **Rules and looks.** Some rules were pushed together with their results, so nobody can prove which came first. `results/OBJECTS.md` says which.

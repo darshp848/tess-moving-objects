@@ -32,7 +32,7 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 ## Words used
 - **Peak:** a signal in one TESS sector, about 27 days. Most peaks are noise, starlight or known objects.
 - **Linked candidate:** two sectors, or one sector and one night from the ground, fit one orbit.
-- **Confirmed from the ground:** at least two nights passed a rule that was written down before looking. This is our own test, not an official status.
+- **Confirmed from the ground:** at least two nights passed a rule that was meant to be written down before looking. For some objects the records cannot prove that order, and for A3 the passes rest on sums of many nights. This is our own test, not an official status.
 
 ## Whose work this builds on
 Images and catalogues: TESS (NASA, MIT; served by MAST), the Dark Energy Camera (NOIRLab), Pan-STARRS, SDSS, CFHT, ZTF, Gaia (ESA), and the lists of the Minor Planet Center, JPL and IMCCE. They keep their own terms of use and asked-for credits.
