@@ -10,6 +10,7 @@ I compared the ZTF orbit with the MPC's Isolated Tracklet File (observations tha
 
 | Tracklet | Telescope | Time (UTC) | Observations | Observed minus orbit (E, N) | Motion, arcsec/h: observed / orbit | Mag |
 |---|---|---|---|---|---|---|
+| 28 | **How many one-sector peaks are real?** Gate fields, ZTF test of all unexplained peaks | z over 9: 4 peaks, 3 real, 1 open. **z 7.5 to 8.6: 9 peaks, none seen, 5 of them false, 4 undecided** | at least 5 false, where the reversed counts predict 2.6 (1.2 to 5.7) | 4 min per peak | **change the wording**: z 7.5 is a list limit, not evidence. Follow up from the top down, z 9 first |
 | 27 | **Download only the rows that matter** for a second or third sector (`methods/strip.py`) | same path, summed S/N against the full CCD: 0.998, 1.03, 1.04 | - | Sector 59 (200 s frames): 6.5 min for the first strip of a sector, 4.5 min for each further one, against about 20. Sector 19 (30 min frames): 50 and 40 s against 110 | **adopt** for follow-up; also saves disk (0.9 GB, not 5) |
 | 26 | **Isolated Tracklet File against a multi-season orbit** (`methods/itf_lookup.py`) | peak 2: 7 observations by two other telescopes within 0.9 arcsec, same motion | chance within 3 arcsec: 0.0002 | 1 min | **adopt** for every object with an orbit good to about an arcmin. (Test 1 stands: no use for whole fields) |
 | LA10352 | G37, Lowell Discovery Telescope | 2025-12-21 10:49 to 12:29 | 3 | -0.51", +0.27" | -6.543, -0.210 / -6.554, -0.220 | G 21.4 |
@@ -199,6 +200,25 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 28. Reliability of one-sector peaks
+All 13 forward peaks of the four gate fields with z of 7.5 or more and no known object. Peaks 2, 3 and 4 are real. Peak 1 (z 11.2) is open. The other nine, ZTF difference images around the sector, clip 4, at most 4 images per night and filter:
+
+| Peak | z | V corrected | window | images | S/N, highest control | p | injected r 21.5 / 22.0 found | verdict |
+|---|---|---|---|---|---|---|---|---|
+| S19 1-1 slow (845, 1228) | 7.6 | 21.9 | 32 d | 71 | 6.0, 6.8 | 0.28 | 100% / 100% | false |
+| S23 1-2 slow (997, 453) | 8.0 | 21.5 | 32 d | 76 | 6.0, 7.1 | 0.49 | 100% / 100% | false |
+| S23 1-2 fast (1111, 1512) | 8.0 | 22.1 | 32 d | 52 | 6.0, 7.0 | 0.10 | 100% / 100% | false |
+| S19 1-4 fast (1214, 945) | 8.3 | 20.6 | 14 d | 14 | 4.8, 5.8 | 0.41 | 100% / 32% | false |
+| S19 1-4 fast (160, 410) | 7.6 | 21.1 | 14 d | 14 | 4.2, 5.8 | 0.69 | 72% / 8% | probably false |
+| S19 1-1 fast (1593, 499) | 7.7 | 22.1 | 14 d | 23 | 5.3, 6.2 | 0.12 | 92% / 12% | undecided |
+| S23 1-2 fast (1070, 1473) | 7.6 | 22.1 | 14 d | 8 | 3.8, 5.2 | 0.82 | 88% / 32% | undecided |
+| S19 1-1 slow (594, 1749) | 8.6 | 21.6 | 32 d | 32 | 5.4, 7.4 | 0.46 | 48% / 4% | undecided |
+| S19 1-1 slow (407, 1862) | 7.6 | 21.8 | 32 d | 7 | 5.1, 6.5 | 0.44 | 4% / 0% | no test |
+
+- r is taken as about V - 0.2 to V - 0.5, so "false" means that a source as bright as the TESS peak would have been found in nearly every trial. It assumes that the corrected TESS brightness is right within about 0.4 mag.
+- The gap between the groups is wide: nothing real between 7.5 and 8.6, three of four real over 9. Four fields are few; known objects with z 7.5 to 8.6 do exist (2018 RW137 at 8.5).
+- So the reversed counts are too kind to forward peaks (see also test 19). Of the 27 open one-sector peaks with z over 8 in your list, I expect most of those under 9 to be false.
 
 ## 27. Strip loader
 `python -m methods.strip SECTOR CAM CCD Y0 Y1 DIR`, then `strip.clean_strip(DIR, 'slow')` (or `'fast'`) and the forced stack or `stack.run(DIR, mode, only=[tiles inside the strip])`. Rows are widened to blocks of 128 plus 32 for the background, so the star subtraction is the same code on the same blocks; the background fit at the strip's edge differs a little, which explains the 3 to 4%. The first strip of a sector reads the header of every frame and saves time, quality flag and data offset; later strips of the same sector use that table (times differ between CCDs by seconds only). My rule asked for a factor 4 in time: met with the table (4.4), not for the first strip (3). The blind search inside a strip was not tested.
@@ -393,7 +413,7 @@ Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e und
 
 **Test 17, forced stack in a third sector** (written 11:10, idea from the third Fable round). Take known objects as if unknown: use only their blind peaks in two sectors, fit one orbit, draw 200 orbits from the fit, and read the best S/N along those paths in a third sector. Null: the same bundle of paths at 2,000 random offsets on the same CCD, and reversed. Keep it if at least 4 of 5 known objects are recovered with 70% or more of the z on their catalogue orbit and within 2 px, and if the null gives z of 4 or more in under 1% of cases.
 
-**Test 28, how many one-sector peaks are real?** (written 14:15, before any of these peaks was looked at in ZTF here). All peaks of the four gate fields with z of 7.5 or more after cuts, no known object, not yet settled: fast S19 1-1 (1593, 499), S19 1-4 (1214, 945) and (160, 410), S23 1-2 (1111, 1512) and (1070, 1473); slow S19 1-1 (594, 1749), (407, 1862), (845, 1228), S23 1-2 (997, 453). Each: orbit cloud from its sector, ZTF within 32 days, `followup.ztf_stack` with clip 4, sources of r 21.5 and 22.0 injected for the depth. p under 0.01: "seen in ZTF", to be tested on another season. Otherwise "not seen", with the share of injected sources found beside it. With nine tests, 0.05 false passes are expected.
+**Test 28, how many one-sector peaks are real?** (written 14:15, before any of these peaks was looked at in ZTF here). All peaks of the four gate fields with z of 7.5 or more after cuts, no known object, not yet settled: fast S19 1-1 (1593, 499), S19 1-4 (1214, 945) and (160, 410), S23 1-2 (1111, 1512) and (1070, 1473); slow S19 1-1 (594, 1749), (407, 1862), (845, 1228), S23 1-2 (997, 453). Each: orbit cloud from its sector, ZTF within 32 days, `followup.ztf_stack` with clip 4, sources of r 21.5 and 22.0 injected for the depth. p under 0.01: "seen in ZTF", to be tested on another season. Otherwise "not seen", with the share of injected sources found beside it. With nine tests, 0.05 false passes are expected. *Changed 14:38: for the four fast peaks whose region is over 300 arcsec at 32 days the tool gives no answer; they are run once with 14 days.*
 
 **Test 27, download only the rows that matter** (written 13:52). For a second sector the region of a peak is a strip along the rows. Fetch the header and only the needed rows of every frame (two HTTP range requests, at most 8 at a time), then the same binning, background, star subtraction and forced stack. Test on S59 1-4 with rows around 2010 WD81 and peak 4, for which the full-CCD values are known here (z 14.1 and 5.3), and S73 1-3 (z 10.6 for 2010 WD81). Keep it if z agrees within 5% and the time from nothing to z is at least 4 times shorter than the 17 to 20 minutes of the full CCD.
 
