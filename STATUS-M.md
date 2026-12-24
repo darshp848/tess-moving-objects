@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 18:35 UTC, 24 December 2026. S106 1-2 (second epoch) is running; no new field after it
+Updated 18:41 UTC, 24 December 2026. Last field: s0106_1_2 (second epoch), done.
 
 ## The main points (17:52 UTC); details below, each with its doubts
 - **Pair A = A24 (N5 of session P): confirmed from the ground** (18:15 UTC). Three TESS sectors, then 14 DECam images on 11 nights, July 2014 to July 2023, by the rule pushed at 17:15 UTC before any pixel; every night after the first was predicted first. A Centaur orbit: a 22.210, e 0.331, i 30.13, q 14.86 au (from the Sun, August 2018); r 22.3 to 23.0. My own fit with other code gives the same orbit. No match in the lists searched on 24 December 2026; that does not show that nobody has it. Doubts: four more images hold a source at the place but fail the rule; no other session has reviewed it. A blind second measurement by another helper with other code passed: true path picked out of 16, places the same within 0.06 arcsec. `results/followup/m_pairA.md`, `m_pairA_blind/`.
