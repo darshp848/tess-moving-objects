@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 13:57 UTC, 24 December 2026. Running: s0008_1_1.
+Updated 14:05 UTC, 24 December 2026. Last field: s0008_1_1, done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -33,9 +33,11 @@ Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" 
 | s0028_1_4 | 1 to 6 | 5:0 | 4:0 | 1:0 | 1:0 | 9 14 22 30 33 |  | 2 |
 | s0017_1_2 | 6 to 18 | 58:36 | 7:4 | 2:1 | 1:0 | 26 30 33 36 38 |  | 8 |
 | s0017_1_2 | 1 to 6 | 3:6 | 1:0 | 1:0 | 1:0 | 9 15 21 31 35 |  | 2 |
+| s0008_1_1 | 6 to 18 | 42:43 | 4:1 | 1:0 | 1:0 | 29 33 36 40 42 |  | 6 |
+| s0008_1_1 | 1 to 6 | 9:8 | 1:2 | 1:0 | 1:0 | 14 21 28 34 40 |  | 1 |
 
-Total 6 to 18 px/day, 4 fields: 201:96 at 6.5, 31:11 at 7, 10:2 at 7.5, 7:0 at 8.
-Total 1 to 6 px/day, 4 fields: 25:15 at 6.5, 18:3 at 7, 10:0 at 7.5, 10:0 at 8.
+Total 6 to 18 px/day, 5 fields: 243:139 at 6.5, 35:12 at 7, 11:2 at 7.5, 8:0 at 8.
+Total 1 to 6 px/day, 5 fields: 34:23 at 6.5, 19:5 at 7, 11:0 at 7.5, 11:0 at 8.
 
 ## All peaks with z of at least 7.5 after cuts
 Position is at BTJD "time". The last column is the pipeline's own check against MPC orbits and JPL comets; the full check belongs to session K.
@@ -64,3 +66,5 @@ Position is at BTJD "time". The last column is the pipeline's own check against 
 | s0017_1_2 | 6 to 18 | fwd | 422.8, 1614.7 | 1777.193 | 15.42, 3.01 | 8.6 | 7.6 | 22.7 | 0.90 | 7/7 |  |
 | s0017_1_2 | 6 to 18 | rev | 375.5, 1511.7 | 1777.193 | -16.55, 6.55 | 7.8 | 7.9 | 22.6 | 0.86 | 7/7 |  |
 | s0017_1_2 | 1 to 6 | fwd | 44.6, 766.2 | 1777.193 | 3.11, -0.01 | 43.7 | 30.2 | 21.1 | 0.86 | 7/7 | (202421) 2005 UQ513 |
+| s0008_1_1 | 6 to 18 | fwd | 1863.2, 1172.3 | 1529.709 | -15.42, 0.59 | 5.9 | 8.1 | 22.6 | 0.92 | 6/6 |  |
+| s0008_1_1 | 1 to 6 | fwd | 692.0, 1360.4 | 1529.712 | -4.05, 0.25 | 33.5 | 18.2 | 21.7 | 0.88 | 6/6 | (523773) 2014 XS40 |
