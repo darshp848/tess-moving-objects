@@ -7,3 +7,9 @@ s0027_1_4,slow,820,"probably Candidate-1 of Han et al. 2026, second sector of th
 s0027_1_4,slow,740,"TNO-9 of Han et al. 2026, second sector of the S13 1-3 object (995, 1995): a recovery"
 s0017_1_2,fast,423,an asteroid trail in part 5 gives most of the S/N: drop
 s0008_1_1,fast,1863,"**unmatched, clean point source, steady growth; no known asteroid crosses its path.** One sector"
+s0034_1_3,slow,1133,"**probably 2026 GZ20** (7-day arc): 0.1 arcmin off its path, 110 days along it, same distance"
+s0034_1_3,fast,1343,"2026 EH139 (97-day arc), 2.2 arcmin from its computed place, same motion"
+s0034_1_3,slow,1343,"2026 EH139 (97-day arc), 2.2 arcmin from its computed place, same motion"
+s0034_1_3,fast,286,"clean point source, steady growth; above 14 px/day and z below 8.5, so the asteroid warning applies"
+s0034_1_3,fast,1075,star residue at the CCD's edge: drop
+s0034_1_3,fast,102,"smeared, star residue: drop"
