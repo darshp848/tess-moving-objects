@@ -488,7 +488,7 @@ Moved to B32: very probably GCT0085, reported by G. Cerati. Not counted here. Th
 
 - **Status:** confirmed from the ground. Main doubt: none found by the review; the ground-only orbit passes all three blind TESS peaks within about 0.4 px.
 - **TESS:** S1 z 9.0 blind. S28 1-2 fast (126.7, 1046.1) z 8.1 blind, in a box pushed first. S69 1-4 fast (1066.2, 1675.2) z 8.8 blind, in a box pushed first (be82210 16:23, loaded 16:43). One orbit: chi2 4.3 for 7.
-- **Ground:** DECam single images, S/N 7.7 to 18.6, each within 0.7 arcsec of its place.
+- **Ground:** DECam single images, S/N 7.7 to 18.6 (reviewer 5.9 to 17.4), each within 0.7 arcsec of its place.
 - **Nights alone:** 11. Passed: 18 July 2014, 11 September 2015, 22 September 2016, 27 September and 16 October 2017, 15 September, 22 October and 9 November 2018, 25 November 2020, 17 and 31 July 2023. The night of 15 September 2018 was the first; the others were predicted from it and TESS. Failed: 8 November 2018 (passes after a rule change), 18 November 2021, 2 July 2022. Years: 2014 to 2023.
 - **Rule before the look:** Provable: rules (6b30211 17:15, before any pixel); places before each batch of images (8d8cb12 17:18, 0f9e042 17:22, 4d9a9c4 17:33, 7126f40 17:41, result fe88189 17:53).
 - **Orbit:** a 22.210 +- 0.002 au; e 0.3310; i 30.130 deg; q 14.859 au; r 18.424 au. August 2018, heliocentric, TESS and 14 DECam images; formal errors.
