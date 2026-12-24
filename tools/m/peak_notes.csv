@@ -25,3 +25,6 @@ s0018_1_2,fast,171,"**unmatched, point-like, seen in both orbits**; a faint star
 s0018_1_2,fast,478,"unmatched, point-like; an asteroid trail in part 5 gives about 1 of z. One sector",open
 s0009_1_2,fast,545,"unmatched, point-like; above 14 px/day and z below 8.5, and (880) Herba crosses its path: weak. One sector",open
 s0009_1_2,fast,1602,"smeared star residue, odd and even bins differ: drop",drop
+s0013_1_2,slow,73,"**unmatched, clean point source, both orbits, V about 22.0.** Published lists of others not checked yet. One sector",open
+s0013_1_2,fast,978,"**is 2025 NJ560** (36-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
+s0013_1_2,slow,363,"at the CCD's edge, smeared background: drop",drop
