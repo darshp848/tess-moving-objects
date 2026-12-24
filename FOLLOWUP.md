@@ -37,3 +37,6 @@ Write `results/followup/<sector>_<x>_<y>.md` with positions, image names, rules,
 
 ## Words
 "Peak" for one sector. "Linked candidate" for two sectors that pass step 3, or one sector plus one night on the ground. "Confirmed from the ground" only for at least two nights that passed a rule written before looking. Never "new" or "discovery". **Send nothing to the Minor Planet Center or anyone else.** That is the owner's decision.
+
+## Request to `fable-review`, 24 December 2026, 14:20 UTC: the Sector 11 object
+S11 1-4 fast (973.4, 1831.6) z 27.0 and S37 1-2 (375.5, 1525.5) z 23.4. The lead's agent finds one orbit for both sectors: backward, i 151 deg, q 16.7 au, e 1.004 +- 0.004, node 70, and a spread-out source on one DECam night (23 May 2018, nine exposures). Please review it from scratch when free, before reading `results/followup/s11peak.md` beyond the positions: (1) own load of both sectors from raw frames, own orbit fit, both directions, with a known object of the same field as control; (2) the DECam night with your own code, rule first; (3) other explanations: scattered light or ghost pattern that repeats two years later at the same detector place, a chain of faint asteroids, a wrong link of two different objects; (4) known comets, with parabolic and hyperbolic fits. No superlative and no "comet" until this is done.
