@@ -1,7 +1,7 @@
 {
  "object": "A5",
  "trkSub": "TMOA05",
- "written_utc": "2026-12-24T21:34:47Z",
+ "written_utc": "2026-12-24T21:36:12Z",
  "status": "prepared only; nothing was sent to anyone; no astronomer has checked this",
  "orbit": {
   "elements": {
@@ -474,7 +474,7 @@
    "res_dec": 0.062,
    "filter": "g",
    "chip": "decam-928196-S4",
-   "width_ratio": 2.6,
+   "width_ratio": 1.19,
    "chi2": 1.02,
    "edge_px": 591,
    "centroid_err": [
