@@ -1,0 +1,14 @@
+image,stn,archive,approx_utc,ra_approx,dec_approx,note
+mosaic 151124084104-CCD3-z,695,"Legacy Surveys viewer, ls-dr9-north, image-data",2015-11-24 08:42,109.7425,+41.3784,
+mosaic 151124084729-CCD1-z,695,"Legacy Surveys viewer, ls-dr9-north, image-data",2015-11-24 08:48,109.7425,+41.3784,
+mosaic 64234-CCD2-z,695,"Legacy Surveys viewer, ls-dr9-north, image-data",2016-01-26 06:32,108.1267,+41.6667,
+90prime 74220080-CCD3-r,V00,"Legacy Surveys viewer, ls-dr9-north, image-data",2016-02-04 05:04,107.8968,+41.6595,
+90prime 74310048-CCD2-r,V00,"Legacy Surveys viewer, ls-dr9-north, image-data",2016-02-13 04:05,107.6898,+41.6392,
+mosaic 3106316-CCD1-z,695,"Legacy Surveys viewer, ls-dr9-north, image-data",2017-02-03 05:19,110.1630,+41.5519,
+90prime 77980077-CCD4-r,V00,"Legacy Surveys viewer, ls-dr9-north, image-data",2017-02-14 04:35,109.9042,+41.5309,
+90prime 78320043-CCD1-r,V00,"Legacy Surveys viewer, ls-dr9-north, image-data",2017-03-20 03:00,109.4300,+41.3546,
+cfht 2229463-ccd22-r,T14,CADC,2017-11-23 11:38,114.2890,+41.0345,
+cfht 2229464-ccd22-r,T14,CADC,2017-11-23 11:39,114.2890,+41.0344,
+cfht 2229465-ccd22-r,T14,CADC,2017-11-23 11:43,114.2890,+41.0345,
+cfht 2229723-ccd28-r,T14,CADC,2017-11-24 13:33,114.2719,+41.0439,
+90prime 74240061-CCD3-g,V00,"Legacy Surveys viewer, ls-dr9-north, image-data",2016-02-06 04:55,107.8485,+41.6561,claimed as not deep enough; measure and say so

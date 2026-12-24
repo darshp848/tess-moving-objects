@@ -1,0 +1,20 @@
+image,stn,archive,approx_utc,ra_approx,dec_approx,note
+SDSS run 8116 camcol 3 field 35 (g r i z; each band is its own 54 s exposure),645,data.sdss.org DR17 frame-<band>-*.fits.bz2 (dr17.sdss.org/sas),2009-10-18 03:55,327.6190,+24.2829,drift scan
+SDSS run 8142 camcol 1 field 33 (g r i z; each band is its own 54 s exposure),645,data.sdss.org DR17 frame-<band>-*.fits.bz2 (dr17.sdss.org/sas),2009-11-10 01:16,327.5677,+23.5986,drift scan
+1924.043.wrp.r.55424_41368,F51,"ps1images.stsci.edu, single-epoch warp",2010-08-16 09:56,334.2839,+25.9959,warp
+1924.043.wrp.r.55424_42331,F51,"ps1images.stsci.edu, single-epoch warp",2010-08-16 10:10,334.2836,+25.9957,warp
+1924.043.wrp.i.55429_38061,F51,"ps1images.stsci.edu, single-epoch warp",2010-08-21 09:09,334.1077,+25.9457,warp
+1924.043.wrp.i.55429_38207,F51,"ps1images.stsci.edu, single-epoch warp",2010-08-21 09:11,334.1078,+25.9457,warp
+1924.036.wrp.i.55455_25271,F51,"ps1images.stsci.edu, single-epoch warp",2010-09-16 06:04,333.2077,+25.4940,warp
+1925.045.wrp.r.55822_30269,F51,"ps1images.stsci.edu, single-epoch warp",2011-09-18 07:16,338.0047,+25.6070,warp
+1925.045.wrp.r.55822_31466,F51,"ps1images.stsci.edu, single-epoch warp",2011-09-18 07:34,338.0043,+25.6068,warp
+1928.038.wrp.z.56468_54662,F51,"ps1images.stsci.edu, single-epoch warp",2013-06-25 13:08,349.4799,+25.5479,warp
+1927.033.wrp.r.56558_29948,F51,"ps1images.stsci.edu, single-epoch warp",2013-09-23 07:12,347.3279,+25.3446,warp
+1927.033.wrp.r.56558_31067,F51,"ps1images.stsci.edu, single-epoch warp",2013-09-23 07:28,347.3275,+25.3443,warp
+1927.024.wrp.r.56571_26616,F51,"ps1images.stsci.edu, single-epoch warp",2013-10-06 06:24,346.9184,+25.0356,warp
+1927.015.wrp.i.56589_23764,F51,"ps1images.stsci.edu, single-epoch warp",2013-10-24 05:43,346.4676,+24.5456,warp
+c4d_180902_061924 z,W84,Legacy Surveys viewer single CCD (ls-dr10 / dr11) or NOIRLab,2018-09-02 06:20,9.6792,+23.0458,
+c4d_181013_032906 r,W84,Legacy Surveys viewer single CCD (ls-dr10 / dr11) or NOIRLab,2018-10-13 03:30,8.3891,+22.4083,
+c4d_181015_015027 z,W84,Legacy Surveys viewer single CCD (ls-dr10 / dr11) or NOIRLab,2018-10-15 01:52,8.3268,+22.3673,
+c4d_231025_031208 i,W84,Legacy Surveys viewer single CCD (ls-dr10 / dr11) or NOIRLab,2023-10-25 03:12,26.0895,+17.8428,
+c4d_241109_023556 i,W84,Legacy Surveys viewer single CCD (ls-dr10 / dr11) or NOIRLab,2024-11-09 02:36,28.7929,+16.6084,
