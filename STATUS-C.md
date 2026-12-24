@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 12:12 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 12:16 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -12,6 +12,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 |---|---|---|---|---|---|---|---|---|
 | S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au) |
 | S3 1-3 | slow | 373.7, 1776.3 | 25.5864, -6.4019 at 1395.72 | 4.62, -0.01 | 31.0 | 8.4 | 22.4 | LINKED CANDIDATE with S30 1-3 slow (48.2, 1740.5) z 7.07, rule written before loading. chi2 0.4 for 3, r 31.1 au, a 40.1, e 0.31, i 15.6. Expected chance links 0.04. See results/followup/s0003_374_1776.md |
+| S4 1-3 | slow | 1870.5, 316.8 | 39.8202, 7.4306 at 1423.9 | 5.09, 0.73 | 37.5 | 8.8 | 21.2 |  |
 | S30 1-3 | fast | 793.7, 1341.5 | 25.0414, -4.0257 at 2129.21 | 9.71, -1.9 | 12.0 | 11.6 | 22.2 | UNEXPLAINED. Point-like, steady growth in both orbits, odd and even bins alike, no star residue. Follow-up started |
 
 ## Problem at 11:07 UTC
@@ -30,15 +31,15 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S3 1-3 | slow | 9 / 6 / 6 | 1 / 1 / 1 | 26.68 |  |
 | S4 1-4 | fast | 25 / 4 / 0 | 14 / 0 / 0 | 30.14 |  |
 | S4 1-4 | slow | 8 / 5 / 4 | 1 / 0 / 0 | 23.31 |  |
-| S4 1-3 | fast | not finished | | | |
-| S4 1-3 | slow | not finished | | | |
+| S4 1-3 | fast | 25 / 3 / 2 | 14 / 1 / 0 | 31.79 |  |
+| S4 1-3 | slow | 15 / 12 / 9 | 1 / 0 / 0 | 22.8 |  |
 | S9 1-4 | fast | 32 / 10 / 2 | 21 / 2 / 1 | 34.35 |  |
 | S9 1-4 | slow | 7 / 6 / 6 | 0 / 0 / 0 | 25.31 |  |
 | S30 1-3 | fast | 47 / 14 / 2 | 16 / 2 / 0 | 29.34 |  |
 | S30 1-3 | slow | 10 / 9 / 7 | 2 / 0 / 0 | 21.04 |  |
 
-- Sum, fast: forward 149 / 38 / 7, reversed 87 / 9 / 2
-- Sum, slow: forward 38 / 28 / 24, reversed 11 / 4 / 2
+- Sum, fast: forward 174 / 41 / 9, reversed 101 / 10 / 2
+- Sum, slow: forward 53 / 40 / 33, reversed 12 / 4 / 2
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -63,6 +64,17 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S4 1-4 | slow | fwd | 253.0, 705.1 | 4.21, -0.06 | 10.3 | 22.0 | MATCH (669235) 2012 TC324 V 22.0 |  |
 | S4 1-4 | slow | fwd | 136.1, 2027.5 | 3.88, -0.35 | 9.8 | 22.6 | MATCH (534073) 2014 QL441 V 22.2 |  |
 | S4 1-4 | slow | fwd | 1432.1, 1875.4 | 4.5, 0.34 | 8.9 | 22.4 | MATCH (883538) 2016 SE56 V 22.1 |  |
+| S4 1-3 | fast | fwd | 927.5, 1158.7 | 13.13, -2.02 | 23.5 | 21.3 | MATCH (332685) 2009 HH36 V 20.9 |  |
+| S4 1-3 | fast | fwd | 966.1, 1052.1 | 10.96, 3.45 | 17.6 | 21.7 | MATCH (418993) 2009 MS9 V 21.5 |  |
+| S4 1-3 | slow | fwd | 1714.6, 239.7 | 4.68, -0.12 | 49.1 | 20.0 | MATCH (47171) Lempo V 19.8 |  |
+| S4 1-3 | slow | fwd | 1047.2, 185.1 | 3.79, 0.24 | 46.7 | 20.3 | MATCH (55637) Uni V 19.9 |  |
+| S4 1-3 | slow | fwd | 1248.7, 636.0 | 3.8, 0.04 | 36.4 | 20.6 | MATCH (144897) 2004 UX10 V 20.3 |  |
+| S4 1-3 | slow | fwd | 943.3, 1399.6 | 3.87, 0.16 | 12.6 | 22.1 | MATCH (145474) 2005 SA278 V 21.9 |  |
+| S4 1-3 | slow | fwd | 1323.6, 542.0 | 3.66, 0.1 | 11.2 | 22.1 | MATCH (26308) 1998 SM165 V 21.9 |  |
+| S4 1-3 | slow | fwd | 1870.5, 316.8 | 5.09, 0.73 | 8.8 | 21.2 | nothing known |  |
+| S4 1-3 | slow | fwd | 350.9, 300.5 | 4.65, -0.14 | 8.7 | 22.2 | MATCH (523618) 2007 RT15 V 21.9 |  |
+| S4 1-3 | slow | fwd | 1786.5, 1092.0 | 3.5, -0.19 | 7.7 | 22.7 | MATCH 2016 SP56 V 22.7 |  |
+| S4 1-3 | slow | fwd | 1564.0, 1807.2 | 3.5, 0.06 | 7.7 | 22.8 | MATCH (674546) 2015 PF312 V 22.4 |  |
 | S9 1-4 | fast | fwd | 699.8, 810.0 | 12.43, -1.81 | 9.9 | 20.2 | CROSS (85) Io V 12.4 | ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place |
 | S9 1-4 | fast | fwd | 877.9, 1298.2 | 7.51, -0.49 | 10.5 | 22.6 | MATCH (559177) 2015 BF518 V 22.4 |  |
 | S9 1-4 | fast | rev | 673.5, 811.1 | -10.22, 1.5 | 8.6 | 19.9 | CROSS (85) Io V 12.4 | reversed track; residue of (85) Io |
@@ -107,6 +119,18 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S4 1-4 | slow | (883538) 2016 SE56 | 22.1 | 4.5 | 1432, 1874 | 8.9 |
 | S4 1-4 | slow | (534073) 2014 QL441 | 22.2 | 3.9 | 137, 2026 | 9.8 |
 | S4 1-4 | slow | 2014 QC442 | 22.4 | 3.7 | 1662, 24 | no |
+| S4 1-3 | fast | (250162) 2002 TY57 | 18.6 | 15.2 | 258, 1301 | no |
+| S4 1-3 | fast | (332685) 2009 HH36 | 20.9 | 13.3 | 931, 1156 | 23.5 |
+| S4 1-3 | fast | (418993) 2009 MS9 | 21.5 | 11.5 | 968, 1050 | 17.6 |
+| S4 1-3 | slow | (47171) Lempo | 19.8 | 4.7 | 1715, 239 | 49.1 |
+| S4 1-3 | slow | (55637) Uni | 19.9 | 3.8 | 1048, 184 | 46.7 |
+| S4 1-3 | slow | (144897) 2004 UX10 | 20.3 | 3.8 | 1249, 636 | 36.4 |
+| S4 1-3 | slow | (523618) 2007 RT15 | 21.9 | 4.6 | 352, 300 | 8.7 |
+| S4 1-3 | slow | (26308) 1998 SM165 | 21.9 | 3.7 | 1324, 542 | 11.2 |
+| S4 1-3 | slow | (145474) 2005 SA278 | 21.9 | 3.9 | 944, 1399 | 12.6 |
+| S4 1-3 | slow | (613490) 2006 RJ103 | 22.2 | 4.9 | 883, 408 | 7.0 |
+| S4 1-3 | slow | (525729) 2005 RQ43 | 22.4 | 4.0 | 188, 86 | 7.5 |
+| S4 1-3 | slow | (674546) 2015 PF312 | 22.4 | 3.5 | 1564, 1807 | 7.7 |
 | S9 1-4 | fast | (543377) 2014 BF70 | 21.5 | 8.2 | 2044, 124 | no |
 | S9 1-4 | fast | (559177) 2015 BF518 | 22.4 | 7.5 | 875, 1297 | 10.5 |
 | S9 1-4 | slow | (523671) 2013 FZ27 | 21.1 | 3.2 | 1407, 1142 | 21.5 |
