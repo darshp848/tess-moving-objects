@@ -5,6 +5,19 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 13:10 UTC: peak 2 is seen in ZTF in two separate years
+The rule was pushed at 13:06 (c109e5f), before any image was loaded. Each window was run once.
+
+| Window (32 days either side) | images, nights | S/N | highest of 168 controls | p | r mag |
+|---|---|---|---|---|---|
+| December 2019 (S19) | 22, 9 | 5.65 | 5.77 | 0.012, fails | 21.6 |
+| December 2022 (S59) | 18, 14 | **9.2** | 8.2 | **0.006, passes** | 21.7 |
+| December 2023 (S73) | 11, 8 | **6.9** | 6.9 | **0.006, passes** | 21.55 |
+
+- **Two of three pass: the rule is met.** 0.006 is the lowest value this test can give. The three magnitudes agree within 0.15.
+- The margins over the controls are small in two windows, and all of this is one telescope. The stricter test comes next: one orbit fitted to part of the ZTF seasons must predict the others (`followup.ztf_years_test`, as for peak 4). Until then: "linked candidate in three sectors, seen in ZTF stacks of two years".
+- Still open and more urgent for you: the known-object lists of worker D and the MPC tracklets.
+
 ## For the lead, 13:06 UTC: ZTF rule for peak 2, written before any image list or pixel was loaded here
 - The blind search of S59 1-1 did find it: z 7.89 at x 621.7, y 2007.0, 7.3 px/day. The cuts rejected it (one segment at -4.1). So it was seen blind in three sectors.
 - **Rule.** Orbits: 400 draws from the three-sector fit. Three windows that share no images: 32 days either side of mid-sector of S19 (December 2019), S59 (December 2022) and S73 (December 2023). Best S/N within 10 arcsec of the allowed tracks, at most 4 images per night and filter, 90 images at most, against 168 equal regions nearby; statistic with single images clipped at S/N 4 (c82a340). **Pass: p under 0.01 in at least two of the three windows.** One window: "possible". None: not seen; the image depth then says whether that means anything (r about 21.4 to 22.2 expected).
