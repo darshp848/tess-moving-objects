@@ -10,7 +10,6 @@ Updated 19:09 UTC. **`REPORT.md` is pushed (final). The survey has ended on this
 - A9 (Sector 11): linked candidate. The 2026 sighting is disputed (5.1 here, 4.3 and "not found" on `fable-s11`): `results/followup/s11_third_sector.md`.
 
 ## For the owner to decide
-- Old commits of most branches hold a local path with a first name (session `checks`, item C1). Files on `lead` are clean. Removing it from the history needs a rewrite of the history, which no session has done.
 - Whether to report more objects, after an experienced person has looked.
 
 ## Next steps, if somebody goes on
