@@ -36,6 +36,7 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 - **One orbit through S28 1-1 (526, 1089) z 18.1, S68 1-2 (630, 923) z 20.2 and S96 1-1 (651, 733) z 11.1:** chi-square 7.5 for 7 degrees of freedom, probability 0.38. Heliocentric elements at JD 2459074.5 (August 2020): r 24.167 +- 0.030 au, perihelion 22.82 +- 0.03 au, i 27.050, node 76.253. **The size is not measured:** e 0.992 +- 0.007 sits at the bound limit of the code, so a is anything above about 700 au by the formal errors, and unbound orbits were not tried. Formal errors only (`results/part-b/three_E_orbit.json`). Each sector left out in turn gives an orbit that fits the other two.
 - **Chance:** 3 forward slow peaks of z 6.5 or more on the CCD, widened box 57 x 32 px, 0.04% of it: 0.001 expected in the box at any speed.
 - **Known objects:** nothing in the MPC file, 3,117 reported orbits, JPL comets, Han et al. 2026. JPL's service was asked near the S28 place only. Session K has not checked the joint orbit.
+- JPL's identification service (17:41 UTC; box of +-0.1 deg, asteroids to V 23.5 and comets) lists nothing at the S68 place and nothing at the S96 place. Control: the known 2014 MJ70 in S69 1-4 is returned 7.6 arcsec from its TESS place.
 - **Status: linked candidate in three sectors (2020, 2023, 2025). Not confirmed from the ground.** The first DECam image looked at (rules in `results/followup/m_pairE_rules.txt`) gave no pass, with 72 to 76% of planted stars found. The new orbit makes the regions small; that test goes on.
 - Next place: S106 1-2 x 694 (693 to 695), y 760 (759 to 761), 4.2 px/day.
 
@@ -47,6 +48,7 @@ Session P found at 17:12 UTC that its tool gave the speed of the middle day, not
 - **One orbit through S1 1-1 (1338, 471) z 9.0, S28 1-2 (127, 1046) z 8.1 and S69 1-4 (1066, 1675) z 8.8:** chi-square 4.3 for 7 degrees of freedom, probability 0.74. r 18.43 +- 0.03 au in August 2018, a 22.27 +- 0.17, e 0.332 +- 0.003, i 30.129, node 7.91, perihelion 14.9 au: a Centaur orbit. Errors are formal ones and may be too small (`results/part-b/three_A_orbit.json`). Each sector left out in turn gives an orbit that fits the other two.
 - **Chance:** 26 forward peaks of z 6.5 and more, box 0.57% of the CCD, 2.5% of all fast peaks of the survey have such a speed: 0.004 chance peaks expected in the box, 0.0001 at z 8. The first two sectors alone were weak evidence.
 - **Known objects:** nothing in the MPC file, JPL comets, session K's lists. NSC0300 of Giorgi (Zenodo 25157200) has a like plane (i 29.89, node 7.72), but its positions of 2018 are 60 degrees and more away: another object. Session K has not checked the joint orbit.
+- JPL's identification service (17:41 UTC, same box and control) lists one asteroid near the S69 place, a fast one, and no slow object.
 - **Status: linked candidate in three sectors. Not confirmed from the ground.** The verdict of session P is still to come.
 - Next places: S96 1-3 x 322 (319 to 325), y 679 (678 to 680), 8.4 px/day; S92 4-3 x 97 (95 to 98), y 1079 (1075 to 1082), 7.5 px/day.
 
