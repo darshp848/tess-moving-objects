@@ -105,7 +105,7 @@ Test 22: five objects of S19 1-4, orbit cloud from that one sector only, images 
 | **peak 4** | 9.8 | r 22.3 | 62 | 7.5 | 6.7 | 0.006 | 1.7" |
 | 2018 RW137 | 8.5 | V 21.5 | 38 | 7.6 | 7.2 (6.4 with the clip) | 0.006 | 1.4" |
 
-- **5 of 5, but only the three bright ones (z 16 and more) are untouched tests of the limit per night.** It was added after peak 4 and 2018 RW137 had been run (peak 4 passed without it too). These two pass by only 0.8 and 0.5 to 1.2 over the highest control. *Corrected 15:15: I first wrote that "ZTF first" holds from z 8.5. It is shown for bright objects and likely at z 8.5 to 10. Peak 2 (z 9.1, 22 images) missed the line in its own S19 window (p 0.012).* Test 33 checks this. Every run with p under 0.01 was at the right place (within 2.1", random halves included).
+- **5 of 5, but only the three bright ones (z 16 and more) are untouched tests of the limit per night.** It was added after peak 4 and 2018 RW137 had been run (peak 4 passed without it too). These two pass by only 0.8 and 0.5 to 1.2 over the highest control. *Corrected 15:15: I first wrote that "ZTF first" holds from z 8.5. It is shown for bright objects and likely at z 8.5 to 10. Peak 2 (z 9.1, 22 images) missed the line in its own S19 window (p 0.012).* Test 33 checked this: slow objects down to r 21.9 are found, r 22 and fainter are not. Every run with p under 0.01 was at the right place (within 2.1", random halves included).
 - **It is at its limit there.** With half of the images (as if 0.38 mag fainter) peak 4 passes in 1 of 5 random halves (3 of 5 with the clip) and 2018 RW137 in 0 of 5 (1 of 5). With a quarter almost never. So for z under about 8, or fewer than 40 images, a non-detection means nothing: use a second TESS sector.
 - Runs with p between 0.01 and 0.05 were mostly at a wrong place. Do not use them as support.
 
@@ -180,6 +180,8 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 34 | **False links to expect** when all lists are linked (peaks put at random places, same speeds) | - | slow over 6.5, ten fields: **0.4** (up to 0.6); fast over 7.0, nine lists: 0.07 (up to 0.2) | 3 to 6 min | give this number with every table of links. My "no false link" was luck as much as method. Links with fit probability over 0.05 and e under 0.6 are 6 times cleaner (0.07) and still hold all twelve known links but none with a larger e |
+| 33 | **Known faint objects through the one-sector ZTF test** (10 cases, z 7.6 to 12.1) | 5 right within 1.3 arcsec, 1 found 7 arcsec from a catalogue place that is itself that uncertain (2026 XE3), 4 not found | no pass at a place without an object | 5 min each | **works to r of about 21.9 for slow objects, even with 12 to 37 images; not at r 22 and fainter, not for a fast object with a 200 arcsec region** |
 | 32 | **Segment test weighted by the light in each segment**, slow range (`methods/wcut.py`) | S23 1-2: 215 against 208 injections kept, none lost; S19 1-2: 189 and 189 | reversed over 7.5 in six fields: 20 and 20; over 6.5: 98 and 107 | can be applied to the saved results | **promising, not validated**: my rule asked for half of the lost objects back on unseen data, and the unseen field had only one, which stayed lost. For a look: `python -m methods.rescue 'results/part-*/s*_slow.json'`** lists what it brings back |
 | 31 | Ceiling of the slow search | blind search returns 211 of 216 (S23 1-2) and 186 of 194 (S19 1-2) reachable injections. Cuts lose 8 more in S23, 0 in S19 | - | 3 min | grid and refinement are fine; the losses are all under 2.7 px/day |
 | 30 | **Blind search inside a strip** (`methods.strip slow DIR`) | all three peaks over 7 of the full CCD found again within 0.2 px; peak 4 found blind at 6.6 | highest reversed 7.3 (6.6 in the full list) | 5 min against 25 for S56 and later | **adopt** for second epochs |
@@ -239,6 +241,29 @@ Each rule was pushed before its run started, usually in the same command as the 
 - Reason: in a slow track one or two of the eight segments often hold only 1 to 8% of the weight, because the track sits on a masked star. Such a segment can be 5 sigma off and spoil the chi-square. The weighted test multiplies each term by min(1, 8 x its share).
 - The test was designed on the S23 losses. The other field had only one object to bring back, so the gain is shown on one field only; the false alarms were measured on six other fields.
 - An error on the way: my first run for S19 compared with the peaks of S23 (same file name) and gave nonsense (23 of 171). It was seen at once and run again.
+
+## 33. ZTF from one sector, on known faint objects
+Frozen procedure of test 28, list of objects pushed first. The region comes from the one TESS track; the JPL orbit only scores.
+
+| Object | TESS sector, z | images, nights | S/N, highest control | p | distance from JPL | S/N and r at the JPL place | |
+|---|---|---|---|---|---|---|---|
+| 2007 XV50 | S59, 12.1 | 20, 12 | 11.9, 7.5 | 0.006 | 1.1" | 13.4, r 21.4 | right |
+| 2007 XV50 | S73, 11.5 | 12, 6 | 8.8, 6.9 | 0.006 | 1.1" | 12.3, 21.2 | right |
+| 2018 PO175 | S59, 11.1 | 37, 17 | 8.4, 6.0 | 0.006 | 1.3" | 10.1, 21.9 | right |
+| Chaos | S73, 11.4 | 4, 4 | 7.9, 6.3 | 0.006 | 1.0" | 10.8, 20.8 | right |
+| Xewioso | S73, 8.5 | 20, 9 | 10.6, 7.3 | 0.006 | 1.1" | 12.8, 21.4 | right |
+| 2026 XE3 | S19, 9.9 | 36, 13 | 8.8, 8.7 | 0.006 | 6.3" | 1.4 | see below |
+| 2019 BX15 | S59, 9.2 | 20, 11 | 6.3, 6.5 | 0.012 | 1.0" | 6.5, 22.0 | just missed |
+| 2019 BX15 | S73, 7.6 | 10, 6 | 5.4, 6.6 | 0.10 | 4.8" | 3.5, 22.4 | not found |
+| 2018 RW137 | S73, 10.6 | 8, 4 | 4.6, 5.6 | 0.14 | 25" | 6.3, 21.7 | not found |
+| 2006 UX184, fast | S19, 9.9 | 32, 15 | 5.6, 7.0 | 0.27 | 17" | 3.8, 21.9 | not found |
+
+- 2026 XE3: its catalogue orbit rests on 33 observations of 2025 and 2026. Stacked on that orbit's motion there is one source of S/N 9.4, 7 arcsec west of the listed place. So the stack found the object, and the orbit is off six years earlier. By the written rule it is not "right".
+- **My rule cannot be decided as written:** it spoke of objects with 40 images or more, and none of the ten has that many. What the table does show: an object of r 21.9 or brighter with 12 images or more was found in 5 of 5 slow cases (6 of 6 with 2026 XE3). So a slow peak that should be of r 21.9 or brighter and is not seen in 70 images is very probably false; the two "false" verdicts of test 28 stand on that and on their own injected sources.
+- A fast object has a large region (200 arcsec here) and many trial tracks. For fast one-sector peaks a missing ZTF signal says little, unless r is under about 21.5.
+
+## 34. False links
+Every unexplained peak of both lists was put at a random place of its CCD with its own speed, and `linkall` was run: 15 sets for the slow lists (23 links), 10 for the fast ones (3 links). The sets hold twice the noise peaks of a real list, so the number of pairs is four times larger; the table gives a quarter. Of the 23 slow false links 9 have a fit probability over 0.05, 4 of those e under 0.6. All real slow links so far have a probability over 0.35, and e under 0.6. This cut was found after the fact, so use it to rank links, not to reject them. For the whole survey the expected number grows with the number of field pairs; run `python -m methods.falselinks` on its lists.
 
 ## 28. Reliability of one-sector peaks
 All 13 forward peaks of the four gate fields with z of 7.5 or more and no known object. Peaks 2, 3 and 4 are real. Peak 1 (z 11.2) is open. The other nine, ZTF difference images around the sector, clip 4, at most 4 images per night and filter:
