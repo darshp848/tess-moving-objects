@@ -39,4 +39,17 @@ DTN0002 49.60 .423 33.95 227.17 287.21 6.5""".splitlines():
     if not any(o['name'] == n for o in out): out.append(dict(name=n, mpc='', a=a, e=e, i=i, node=no, peri=w, M=None, epoch=None, H=H, src='LITERATURE.md on lead'))
 # circular stand-in where the perihelion is not given
 out.append(dict(name='DTN0001', mpc='', a=42.0, e=.001, i=41.56, node=343.2, peri=0., M=None, epoch=None, H=4.2, src='LITERATURE.md on lead (perihelion not given, circle used)'))
+# objects that JPL lists and the MPC orbit file does not (first days after discovery; A/ objects)
+import re, requests, numpy as np
+have = set()
+for n in np.load(D/'objects.npz')['name']: have |= {str(n), re.sub(r'^\(\d+\) ', '', str(n))} | set(re.findall(r'^\((\d+)\)', str(n)))
+k = 0
+for cl in ('CEN', 'TNO', 'TJN', 'JFc', 'HYA', 'PAA', 'AST'):
+    J = requests.get('https://ssd-api.jpl.nasa.gov/sbdb_query.api', timeout=120, params={'fields': 'pdes,prefix,epoch,e,a,i,om,w,ma,H', 'sb-class': cl, 'sb-kind': 'a', 'full-prec': 'true'}).json()
+    for r in J.get('data', []):
+        if r[0] in have or None in r[2:9]: continue
+        ep, e, a, i, om, w, ma = map(float, r[2:9])
+        if e >= 1 or a < 0: continue
+        out.append(dict(name=(r[1]+'/' if r[1] else '')+r[0], mpc=r[0], a=a, e=e, i=i, node=om, peri=w, M=ma, epoch=ep, H=float(r[9]) if r[9] else None, src='JPL only')); k += 1
+print(k, 'JPL only', [o['name'] for o in out if o['src'] == 'JPL only'][:60])
 json.dump(out, open(D/'supp.json', 'w')); print(len(out), 'orbits,', sum(o['M'] is None for o in out), 'without anomaly; rows skipped for missing elements', skip)

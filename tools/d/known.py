@@ -46,7 +46,7 @@ class Track:
         else:
             t = np.array(d['btjd'], float); U = vec(np.array(d['ra'], float), np.array(d['dec'], float))
             s.t0, s.t1 = t.min(), t.max(); tm = (s.t0+s.t1)/2
-            if len(t) >= 6:
+            if len(np.unique(t)) >= 4:
                 from scipy.interpolate import CubicSpline
                 o = np.argsort(t); k = np.unique(t[o], return_index=True)[1]; c = CubicSpline(t[o][k], U[o][k])
                 s.f = lambda x: (lambda w: w/np.linalg.norm(w, axis=1, keepdims=True))(c(np.atleast_1d(x)))
@@ -56,6 +56,7 @@ class Track:
         s.tm = (s.t0+s.t1)/2; s.rate, s.pa = motion(*s.f([s.tm-1, s.tm+1]), 2.)
 
 class Known:
+    loose = (1., 8.)          # px/day and degrees, for along-orbit fits
     def __init__(s, D):
         s.D = D = Path(D); z = np.load(D/'objects.npz'); s.z = {k: z[k] for k in z.files}
         s.S = np.load(D/'states.npy', mmap_mode='r'); s.T = np.load(D/'tess.npy')
@@ -63,7 +64,9 @@ class Known:
         s.spk = SPK.open(str(D/'jpl/de440s.bsp')); s.itf = dict(np.load(D/'itf.npz')) if (D/'itf.npz').exists() else None
         q, a = s.z['q'], s.z['a']; s.dist = np.flatnonzero((q > 4) | (((a > 4.6) | (a < 0)) & (s.z['kind'] == 'C')) | (a > 5.5))
         s._g = {}
+    @functools.lru_cache(100000)
     def sun(s, jd): return s.spk[0, 10].compute(jd)/149597870.7
+    @functools.lru_cache(100000)
     def obs(s, jd): return np.array([np.interp(jd, s.T[:, 0], s.T[:, k]) for k in (1, 2, 3)])
     def grid(s, jd):
         k = int(np.argmin(np.abs(s.z['tj']-jd)))
@@ -158,10 +161,10 @@ class Known:
             for f in (-.67, -.33, .33, .67):
                 sh = np.clip(c0+f*step, -T[j], T[j]); d = ang(at(j, sh, tr.tm)[:, :3], p); b = d < best[j]; best[j[b]] = d[b]; bs[j[b]] = sh[b]
             step = step/2.2
-        j = j[best[j]*3600/PX < 15]
+        j = j[best[j]*3600/PX < np.where((lim[j] >= 5) & ~full[j], 60, 15)]     # wide for one-month arcs
         if not len(j): return out
         o = at(j, bs[j], tr.tm); ra, pa = motion(at(j, bs[j], tr.tm-1)[:, :3], at(j, bs[j], tr.tm+1)[:, :3], 2.); dp = np.abs((pa-tr.pa+180)%360-180)
-        for n in np.flatnonzero((np.abs(ra-tr.rate) < 1) & (dp < 8)):
+        for n in np.flatnonzero((np.abs(ra-tr.rate) < s.loose[0]) & (dp < s.loose[1])):
             out.append(dict(j=int(j[n]), o=o[n], info=dict(shift_deg=round(float(bs[j[n]]*w[j[n]]), 3), allowed_deg=round(float(lim[j[n]]), 3), off_px=round(float(best[j[n]]*3600/PX), 1), rate=round(float(ra[n]), 2), pa=round(float(pa[n]), 1))))
         return out
     def tracklets(s, tr):
@@ -226,8 +229,9 @@ def skybot(tr, rad=.03):
         ra, dec = radec(tr.f([t])[0])
         for k in range(4):
             try:
-                r = requests.get('https://ssp.imcce.fr/webservices/skybot/api/conesearch.php', timeout=60, params={'-ep': t+2457000-69.2/86400, '-ra': float(ra), '-dec': float(dec), '-rd': rad, '-mime': 'text', '-output': 'object', '-loc': 'C57', '-filter': 0})
-                if r.ok and ('Flag' in r.text or 'No solar' in r.text): 
+                r = requests.get('https://ssp.imcce.fr/webservices/skybot/api/conesearch.php', timeout=20, params={'-ep': t+2457000-69.2/86400, '-ra': float(ra), '-dec': float(dec), '-rd': rad, '-mime': 'text', '-output': 'object', '-loc': 'C57', '-filter': 0})
+                if r.status_code == 204: break          # empty field
+                if r.ok and '# Flag: 1' in r.text:
                     for l in r.text.splitlines():
                         c = [x.strip() for x in l.split('|')]
                         if len(c) >= 8 and not l.startswith('#'): out.setdefault(c[1], []).append(dict(btjd=round(t, 1), sep_px=round(float(c[7])/PX, 1), V=c[5], cls=c[4]))

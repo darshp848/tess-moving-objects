@@ -12,7 +12,7 @@ def stumpff(z):
         s = np.sqrt(-z); return (1-np.cosh(s))/z, (np.sinh(s)-s)/(-z*s)
     return .5-z/24+z*z/720-z**3/40320, 1/6-z/120+z*z/5040-z**3/362880
 
-@nb.njit(cache=True)
+@nb.njit(cache=True, error_model='numpy')
 def drift(y, dt):
     """Two-body step about the Sun, universal variables, in place."""
     r0 = np.sqrt(y[0]**2+y[1]**2+y[2]**2)
@@ -27,8 +27,8 @@ def drift(y, dt):
         F = u*x*x*c+(1-a*r0)*x**3*s+r0*x-k*dt
         d = u*x*(1-z*s)+(1-a*r0)*x*x*c+r0
         dd = u*(1-z*c)+(1-a*r0)*x*(1-z*s)
-        q = 4*np.sqrt(abs(4*d*d-5*F*dd))      # Laguerre, n=5
-        dx = 5*F/(d+q/4) if d > 0 else 5*F/(d-q/4)
+        q = np.sqrt(abs(16*d*d-20*F*dd))      # Laguerre, n=5
+        dx = 5*F/(d+q) if d > 0 else 5*F/(d-q)
         x -= dx
         if abs(dx) < 1e-13*(1+abs(x)): break
     z = a*x*x
@@ -53,7 +53,7 @@ def kick(y, P, gm, h):
         ax += gm[j]*(dx*d-px*p); ay += gm[j]*(dy*d-py*p); az += gm[j]*(dz*d-pz*p)
     y[3] += h*ax; y[4] += h*ay; y[5] += h*az
 
-@nb.njit(parallel=True, cache=True)
+@nb.njit(parallel=True, cache=True, error_model='numpy')
 def propagate(Y, t0, grid0, step, T, gm, targets, sub):
     """Drift-kick-drift from each object's own epoch t0 to grid day-indices targets (descending
     index into T). T[i] = planet positions at grid0+i*0.5 day. sub[i] = step in days (1 or 4).
@@ -81,7 +81,7 @@ def propagate(Y, t0, grid0, step, T, gm, targets, sub):
                     out[kk, i] = y; kk += sgn
     return out
 
-@nb.njit(parallel=True, cache=True)
+@nb.njit(parallel=True, cache=True, error_model='numpy')
 def observe(S, dt, sun, obs):
     """S: heliocentric states at reference time; dt: days from it; sun, obs barycentric at t.
     Returns astrometric unit vector (3), delta, r. Light time included."""
@@ -114,7 +114,7 @@ def elements_to_state(q, e, inc, node, peri, dtp):
     R = np.array([[1, 0, 0], [0, c, -s], [0, s, c]])
     return np.concatenate([Y[:, :3]@R.T, Y[:, 3:]@R.T], 1)
 
-@nb.njit(parallel=True, cache=True)
+@nb.njit(parallel=True, cache=True, error_model='numpy')
 def _drift_all(Y, d):
     for i in nb.prange(len(Y)):
         drift(Y[i], d[i])
