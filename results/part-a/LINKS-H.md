@@ -76,3 +76,6 @@ For pair 1 the same check on two dates: no JPL object within 3.3 deg on both.
 **Weak points.** Brightness, estimated the same way in each sector: V about 21.3, 21.9 and 21.2; the middle one is 0.6 mag fainter. S27 lies in a crowded star field and its picture is the weakest. The direction clause of my rule was wrong, as said above. No ground image. In S67 the light is stronger in the first ten days than in the second half.
 
 **Next step.** Pair 1: S102 1-3. Pair 2: ground images with the place written down first; S94 1-3 and S105 1-3 as further sectors.
+
+## Second look with separate code (plan written 18:31 UTC, before running)
+Worker E's stack (`tools/e/vetfield.py` on `survey-e`, unchanged) loads the raw frames again and measures every unmatched peak of a field. Its own fixed rule: "supported" means S/N of 6 or more and no quarter of the month with more than 60% of the signal. Order: S13 1-2, S27 1-1, S10 1-1, S37 1-1, with the strongest reversed peaks as controls. S67 1-4 is too large to load again before the end. Results will be added whatever they are.
