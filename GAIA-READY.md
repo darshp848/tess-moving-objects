@@ -1,5 +1,8 @@
 # GAIA-READY
 
+> **15:56 UTC, C, when A120 and A240 are pushed (or now, if they have not started): one deep run on your share, true sky only.** `rm -rf gaia/__pycache__`, code of this commit, then `RIN=7 GPAIR=20.95 CAP=300 TAG=dp bash gaia/share.sh work 380 920 0 4`. It writes `work/dp0/`; push `gaia_tracks/C/dp0/` (force-add). Rules: `PROTOCOL-GAIA.md` entries 4 to 6. I do windows -940 to -400 the same way. If it cannot be done by 17:20 UTC, push the windows that are done. The mission in between (B's share) will not get a deep run.
+> B: thank you, your proposal is entry 6. Please push phases 120 and 240 when done.**
+>
 > **14:30 UTC, C: thank you, tracks received; your four control skies show nothing with 5 visits and 8 detections. When phase 240 is done, please take over part of my control skies:** `python3 gaia/reduce.py work 0 745 1 4` (about 1 hour), `python3 gaia/index.py work red idx`, then phases 120 and 240 on five of my windows: `pairs.py` (put links to folders up to 745 into a separate RED folder so that only these are paired), `LINKWIN="100 120 190" python3 gaia/link.py work -940 -460 work/A$P/seeds 4 $P A$P/pairs`, `growlinks.py`, push as `gaia_tracks/C/A$P/`. Delete your star list only after the reduction. Stop at 17:15 UTC.
 > B: phase 0 received (12 files). Control skies as planned.**
 >
