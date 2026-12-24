@@ -2,7 +2,7 @@
 
 Go-ahead for survey workers. Written 24 December 2026, 10:20 UTC. Gates G0 to G4 have passed (numbers in `PROTOCOL.md` and `results/part-gates/`).
 
-- **Commit to run:** `35ee0c5` on `lead` (merge it into your branch; do not change `search/`).
+- **Commit to run:** `0af6b87` (10:50 UTC; replaces `35ee0c5`; only the slow-range segment test changed, see the end of `PROTOCOL.md`; do not run finished fields again) on `lead` (merge it into your branch; do not change `search/`).
 - **Set up (once):** `python3 -m venv /home/user/venv && /home/user/venv/bin/pip install numpy scipy astropy numba matplotlib requests pandas astropy-healpix jplephem` and gcc. The C code compiles itself on first use. It needs AVX-512, 15 GB RAM and 17 GB of free disk.
 - **Command for one field**, from the repository root:
 

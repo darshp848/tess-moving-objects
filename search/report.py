@@ -16,7 +16,7 @@ def tracks_of(F, H, sign):
 
 def dedupe(F, peaks, sign, zmin):
     """Peaks that pass the cuts go first, so that a stronger peak that fails them cannot remove a good one."""
-    sp = np.linspace(*F.cfg['rate'], 5); H = sorted([dict(dict(u=float(np.interp(np.hypot(h['vx'], h['vy']), sp, v['sd']))), **{q: w for q, w in h.items()}, tile=k, good=bool(cuts.good(h)), **cuts.stats(h)) for k, v in peaks.items() for h in v['hits'] if h['z'] >= zmin], key=lambda h: (not h['good'], -h['z']))
+    sp = np.linspace(*F.cfg['rate'], 5); H = sorted([dict(dict(u=float(np.interp(np.hypot(h['vx'], h['vy']), sp, v['sd']))), **{q: w for q, w in h.items()}, tile=k, good=bool(cuts.good(h, mode=F.mode)), **cuts.stats(h)) for k, v in peaks.items() for h in v['hits'] if h['z'] >= zmin], key=lambda h: (not h['good'], -h['z']))
     X = tracks_of(F, H, sign); keep = []
     for i, h in enumerate(H):
         if any((np.hypot(*(X[i] - X[j]).T) < 6).sum() >= 2 for j in keep): continue    # shares part of a stronger track

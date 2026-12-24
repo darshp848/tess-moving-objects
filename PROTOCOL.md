@@ -61,7 +61,8 @@ Peak 1 = S19 1-1 (1840, 1507). Peak 2 = S19 1-2 (848, 803). Predictions from the
 Rule: the standard search runs on the whole CCD. All forward peaks with z >= 6.5 after cuts that lie in the region holding the central 99% of allowed orbits (position, and speed within 0.5 px/day of an allowed orbit there) go to a joint orbit fit of both sectors. The chance rate is measured with the reversed peaks of the same CCD and with forward peaks moved by 100 to 400 px. The result is a "linked candidate" only if the joint fit is acceptable (probability over 0.001, bound, flux ratio within a factor 1.6 of the prediction) and fewer than 0.05 chance links are expected.
 
 ## Slow range, 1 to 6 px/day
-The same code with 3 h bins, splines of 9 days, 16 components, 20 to 160 au (`mode slow`). It has its own reversed counts and its own list. It is a second pass after the fast range and does not hold it up. Same threshold until its gate counts say otherwise.
+The same code with 3 h bins, splines of 9 days, 16 components, 20 to 160 au (`mode slow`). It has its own reversed counts and its own list. It is a second pass after the fast range and does not hold it up. Threshold 7.5, from its own gate counts: no reversed peak at 7.5 or more after cuts in S23 1-2, S19 1-1, S19 1-4 and S50 1-2.
+Injections (S23 1-2, 400): the search saw 90 to 98% of objects brighter than V 21.5, but the segment test of the fast range rejected about a quarter of them. Below 2.7 px/day the depth is worse (50% near V 21.5) than at 2.7 to 6 px/day (V 22.1).
 
 ## Changes from version 1
 - Noise scale by speed, refinement at constant mean velocity, every grid peak over 6.0 refined, search edges widened to 5.6 and 18.4 px/day and 4.5 au: all from the G4 review, before any survey field.
@@ -72,3 +73,4 @@ The same code with 3 h bins, splines of 9 days, 16 components, 20 to 160 au (`mo
 - Wording on backward orbits corrected (found by the checker).
 - Splines 1 to 2 days: injections of V 20.5 (S/N at 6 to 10, 10 to 14, 14 to 18 px/day): S19 1-2 25.1, 32.7, 36.3 became 27.0, 32.5, 34.9; S23 1-2 25.1, 34.1, 37.8 became 32.5, 39.7, 41.4.
 - Sky positions: the SIP reference pixel was not moved with the trimmed columns (up to 4 px near the edges). Found by workers C and E.
+- **10:50 UTC, slow range only:** the chi-square of the segments allows each segment a 30% model error (`cuts.good`, mode slow). Recovery of V 20.5 to 21 rises from 68% to 92%, 21 to 21.5 from 81% to 88%, fainter unchanged; the number of passing peaks at 7.5 is unchanged, forward and reversed, in the four slow fields run so far (S23 1-2, S19 1-1, S19 1-4, S50 1-2). Fields already run need no new search: apply the new test to the peaks in their JSON files (all with z >= 6.5 are there, with segments). Peaks that pass only now have no local scaling and are marked so.

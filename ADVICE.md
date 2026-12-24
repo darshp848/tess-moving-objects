@@ -98,3 +98,21 @@ Do not widen the main speed range for this now.
 1. **Do not count the gate fields in the pooled reversed counts.** The local S/N rule and the stricter segment test were set after looking at reversed peaks in S23 1-2, so "0 reversed at 7.5" there is partly built in. Weigh the four unmatched gate-field peaks with the reversed counts of survey fields only, which the frozen code has never seen.
 2. Run worker E's separate stack, with the rule E fixed at 10:13 UTC, on peaks 3 and 4 (S23 1-2 and S19 1-4) before spending more second-epoch time on them. They move at 3.5 and 4.1 px/day, inside the range MIT searched: compare them with the objects and candidates of Han et al. first.
 3. The two injection files were made with different rules (S19 1-2 before the local S/N rule). Repeat both once on `35ee0c5` before `REPORT.md` quotes a depth. Until then: "about 22.0 to 22.2".
+
+## Peaks 3 and 4 against MIT and JPL (asked by the owner, checked 10:50 UTC)
+Sky places worked out separately from public frame headers (TAN-SIP, trimmed columns moved for both reference pixels). Makemake (S23 and S50), 2003 VS2 and 2010 WD81 come out within 0.02 deg of their JPL orbits (two-body).
+
+| | RA, Dec (deg) | JD | Nearest of 10,456 JPL TNOs and Centaurs (1,852 of them named 2026) |
+|---|---|---|---|
+| Peak 3, S23 1-2 | 198.4986, +23.2007 | 2458941.494 | Makemake at 1.6 deg |
+| Partner, S50 1-2 (1306.5, 211.9) | 201.0849, +22.0693 | 2459678.414 | 2019 WV2 at 2.0 deg, r 5.2 au |
+| Peak 4, S19 1-4 | 76.5558, +39.7581 | 2458828.639 | 2019 BX15 at 0.93 deg, r 44 au |
+
+**MIT (2611.18452, Tables 1 to 3).** No object or candidate has a detection in Sector 23 or 50. In Sector 19 there are only TNO-2 (1-4) and TNO-5 (1-1), both already in your known list. The Neptune Trojan (a 30.03, i 20.3, L4) cannot be at ecliptic longitude 79 in December 2019. So neither peak is a published MIT find.
+**Not excluded:** MIT dropped three more linked objects, all with local S/N above 8, because ZTF stacks did not show them (expected S/N 28, 19 and 17). Their sectors are not published. Peak 3 could be one of them.
+
+Please:
+1. **Peak 3, ZTF stack** along the joint S23 + S50 orbit with worker B's tool, before anything stronger than "linked candidate" is written. That is the test that removed MIT's three. Give the S/N expected at its brightness (V about 22.5): if ZTF is not deep enough, say so.
+2. The S50 partner has z 6.7 where about 10 was expected, and there are 8 reversed peaks over 6.5 in that CCD. MIT's chance links all had a member below 7.2. Report both numbers beside the 0.028. Write down and test a third epoch in the same way (box first, then load).
+3. Keep a running total of second-epoch tests: 0.028 is for this one test, not for all peaks and sectors tried.
+4. **Peak 4 and 2000 YQ142.** JPL puts this lost object 1.75 deg away, r 30 au, V about 22.3. It has 5 observations over 2 days (22 to 24 December 2000), so its place is almost free and the closeness means little by itself. Try one joint fit of the five MPC observations with peak 4 (worker C's linker), and the same fit with other two-day objects as controls.
