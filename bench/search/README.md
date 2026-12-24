@@ -13,6 +13,7 @@
 | KBMOD with sigma-G switched off, its better setting here | **no difference shown** (+6.1, under 10) | ours better by the letter (+14.4), but mostly because of one corner; without it +6.1, **no difference shown** |
 | KBMOD, sigma-G off, ranked with our noise factor | **no difference shown** (0.0) | **no difference shown** (-1.7) |
 
+- Taking the factor out of our final ranking alone costs us only 4 faint objects in the ordinary field and 8 in the crowded one, because the factor has already steered our search and its floor by then. So the clean test is the other way round: KBMOD's list with the factor put in.
 - So: keep the noise factor. It is no evidence that KBMOD's search is weaker.
 - Nothing in KBMOD was found that would improve ours. Its sigma-G filter did not help when added to our list, also not in the field held out for that test.
 
@@ -62,10 +63,14 @@ Larger n are not shown. Our list stops at a floor and holds only 11 and 13 rever
 |---|---|---|
 | default, straight lines on images not corrected for the Earth's motion | 65 (ours +12.8, 5.8 to 21.3) | 4 (ours +18.3, 7.6 to 23.7) |
 | default, speed step 0.07 in place of 0.10 px/day | 72 (ours +8.9, 3.9 to 14.2) | not run |
-| sigma-G off, speed step 0.07 | FINE | not run |
-| default, simple difference images | DIFF | not run (disk space) |
+| sigma-G off, speed step 0.07 | 74 (ours +7.8, 2.5 to 11.9; at V 22 +15.0, 5.7 to 25.0) | not run |
+| default, simple difference images | 5 (ours +46.1, 39.0 to 54.2) | not run (disk space) |
 
-The correction for the Earth's motion helps KBMOD a little here (69 against 65). So does the finer step (72 against 69), at twice the cost.
+KBMOD holds a few more with the correction for the Earth's motion (69 against 65) and with the finer step (72 against 69, twice the cost). These small steps were not tested for chance. With sigma-G off the finer step brings nothing (74 against 77).
+
+**The "no difference shown" against KBMOD without sigma-G is a close call.** With the finer step the rule would be met at V 22 (+15.0). We keep the verdict on the setting that is better for KBMOD.
+
+The last row tests the star removal, not the search. The simple images are the 3 hour mean minus the median of each pixel over the sector, with the pixel's own scatter as error and bright stars masked. Star residue gives reversed signals up to likelihood 24. Difference images made with care (matched star shapes, as in KBMOD's papers) were not tried.
 
 ## S/N of the same objects
 Raw S/N (before any noise factor) over the S/N summed along the true path, medians of the objects found, V 20 / 21: ours 1.00 / 1.01 (ordinary), 1.01 / 1.04 (crowded). KBMOD without sigma-G 0.91 / 0.93 and 0.95 / 0.97. KBMOD default 0.90 / 0.90 and 0.94 / 0.95. KBMOD rounds to whole pixels and to the speed grid; we refine between them. At V 22 the medians are drawn up by the choice of the lucky ones, so they are not given here.
@@ -128,7 +133,7 @@ Written new from the paper (Smotherman et al. 2021), defaults 25 to 75 and 2 sig
 ## Limits of this test
 - Two chips, one slow range. Planted objects share the star shape, the orbit limits and the WCS with our search. Many reached positions 10 px from another fake, which costs both programs a few.
 - The variance given to KBMOD is ours, and it is off by a factor that changes over the chip and with speed. A user with a better variance would lose less. One factor per tile without the speed did not close the gap (71 faint found in the ordinary field), so the speed matters: star removal eats the noise of slow tracks too.
-- Not checked: KBMOD on a graphics card, on finer pixels, with its neural network, with masks made by hand, and the fast range.
+- Not checked: the reversed KBMOD search on the cube with fakes (planned, not run); KBMOD on a graphics card, on finer pixels, with its neural network, with masks made by hand, and the fast range.
 
 ## Files
 `verdict.py` main table; `compare.py` lists and matching; `kbrun.py`, `kbcore.c`, `kbmod_config.json`, `run_kbmod.sh` KBMOD; `test_core.py` test of `kbcore.c` (seconds); `own_check.py`; `hybrid.py` KBMOD lists with parts of ours; `sigmag.py`; `losses.py`; `ours_run.py`, `ours_cost.py`; `prep.py`, `pickregion.py` data; `ts_*` the TypeScript program; `collect.py` writes `results.json`. Large files stayed in `/opt/b`.
