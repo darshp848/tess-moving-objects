@@ -1,16 +1,16 @@
 # Session C: what Gaia's log holds of known objects, and my share of the search
 
-24 December 2026. Branch `gaia-c`. Status: draft of 15:12 UTC, corrected after a Fable review; two control skies on part of A's share are still to run
+24 December 2026. Branch `gaia-c`. Status: complete at 17:09 UTC, corrected after a Fable review; one or two more control skies may still be added
 
 ## Answer
 - **My share of the days holds no unlisted object as far as session A's rules decide it.** I ran the linking for the last third of the mission (JD 2458220 to 2458820). A applied the rules on the whole mission: 534 objects at 5.5 to 30 au pass, all 534 are known (A's list of 14:43 UTC). I did not look at tracks without a known name.
 - **The search finds nearly every known object that is bright enough.** Of known objects beyond 5.5 au that Gaia crossed 8 times or more, it finds 23 of 26 distant objects brighter than predicted G 20.5 with all rules, and 25 of 26 without the distance limit (95% range 80 to 100%). Of Trojans it finds 304 of 307 without the distance limit. The share falls to half near a predicted G of 20.85.
-- **No chance link passed the rules** in the five control skies of my share. A control sky repeats the search with a wrong parallax, so that whatever it finds is false. Zero in five skies shows fewer than 0.6 false objects per sky of this share (95%), so about 2 for the whole mission if the rest behaves the same. **It does not show the goal of 0.1.** Other evidence (the score by visits, below) points to a much lower rate, but that is an extrapolation.
+- **No chance link passed the rules** in the five control skies of my share. A control sky repeats the search with a wrong parallax, so that whatever it finds is false. Zero in five skies shows fewer than 0.6 false objects per sky of this share (95%), so about 2 for the whole mission if the rest behaves the same. **It does not show the goal of 0.1.** A counts all control skies of the three sessions together and has raised its limits since (`PROTOCOL-GAIA.md`, entries 5 and 6). By the score by visits (below) the rate should be much lower, but that is an extrapolation.
 
 "Distant objects" here are Centaurs and other bodies at 5.5 to 30 au that are neither comets nor Jupiter Trojans. "G" is the brightness measured on board; larger is fainter. A "visit" is a group of passes within a day.
 
 ## Completeness of the whole search, from known objects
-Accepted by all of A's rules except the distance limit, which cuts Trojans near 5.5 au. Figure: `gaia/c/end-to-end.png`. Table by object: `gaia/c/endtoend.csv`.
+Accepted by all of A's rules of entry 2 except the distance limit, which cuts Trojans near 5.5 au. By A's count the stricter limits of entries 5 and 6 remove none of the 534 accepted objects, but 11 of the 1,752 that pass without the distance limit; I did not redo the table. Figure: `gaia/c/end-to-end.png`. Table by object: `gaia/c/endtoend.csv`.
 
 | Predicted mean G (JPL V - 0.09) | Trojans beyond 5.55 au | distant objects |
 |---|---|---|
@@ -29,7 +29,7 @@ Accepted by all of A's rules except the distance limit, which cuts Trojans near 
 - With the limit of 5.5 to 30 au applied, four more distant objects drop out, because they are near the limits: Kondojiro, 2014 QA43, 2010 TY53 and 2014 RE12.
 - Milky Way: for Trojans with more than 60% of their crossings at Galactic latitude under 15 degrees, 21 of 21 were found to G 20.5, 6 of 9 at 20.5-20.75 and 3 of 10 at 20.75-21.
 
-**This is not a fully independent test.** The linker was improved while looking at which known Trojans it lost. And known objects have good orbits and many detections. The synthetic objects that A runs are the second measure.
+**This is not a fully independent test.** The linker was improved while looking at which known Trojans it lost. And known objects have good orbits and many detections. The second measure is A's run of 2,000 synthetic objects through all steps and all rules (`gaia_results/completeness.txt` on branch `gaia`, 16:25 UTC): found 93% at G under 20.4 (1,410 of 1,514), 85% at 20.4-20.6 (121 of 143) and 63% at 20.6-20.8 (81 of 128), 5.6 to 29.5 au. They use the detection curve below. The two measures agree within their errors: with all rules, 23 of 26 known distant objects (88%) under G 20.5.
 
 **Do known objects have an advantage in the data?** Nearly all test objects are in Gaia's own list of solar system objects, and an unlisted one would not be. Seven known objects outside that list were compared: 227 of their 234 clean rows have the "single" entry that the search needs (97.0%), against 95.6% expected at the same place and brightness. So no advantage was seen, in a small sample.
 
@@ -49,13 +49,14 @@ Accepted by all of A's rules except the distance limit, which cuts Trojans near 
 | Reduction, folders 1150 to 1997 | 341 million rows kept |
 | Phase 0 (true sky), windows 320 to 920 | 11 windows; tracks in `gaia_tracks/C/ph0` |
 | Control skies 180, 60, 300, 120, 240, windows 380 to 920 | 13,396 links: 13,336 with 4 visits, 60 with 5, none with 6. All with 5 visits have 7 detections; the rules ask for 8. 151 links qualified for `extend.py`. I followed them over the days of my share only: none accepted. The same over the whole mission is A's step |
-| Control skies on A's share | running |
+| Deep run, true sky, windows 380 to 920: pairs to G 20.95, distances 7 to 31 au (code b7eac54, no thinning) | 10 windows; tracks in `gaia_tracks/C/dp0`. Known objects beyond 7 au with a clean track of 5 or more visits: 23, against 22 in the main run. The new one is 2020 VF1 (G 20.5, 12.5 au). No control sky was run with these settings, so this run can find something but sets no limit. A judges its tracks |
+| Control skies on A's share | phase 120 on five windows (-940 to -460) running |
 
 Code: commit d05529d of branch `gaia`. Purity: on 219 tracks of known objects that stay beyond 5.4 au, every row belongs to the object.
 
 ## Found on the way
 1. **The growth step left out the planets.** A Trojan drifts off the simple path by 10 to 20 arcsec in 4 to 6 months, so the next visit was refused. With the planets, blind recovery of Trojans under G 20.5 in my share rose from 171 to 243 of 340, with the same seeds. A took over the patch.
-2. **The score can be raised by one rich visit.** A real asteroid seen many times in a day gets a high score by itself, and chance rows then add visits. If only the first row of each visit counts, the highest score in five control skies is 14.0 (without that change 59.9); known objects have a median of 99, and 0.7% of their tracks fall below 20. A uses this as an extra test for any unnamed link.
+2. **The score can be raised by one rich visit.** A real asteroid seen many times in a day gets a high score by itself, and chance rows then add visits. If only the first row of each visit counts, the highest score in five control skies is 14.0 (without that change 59.9); known objects have a median of 99, and 0.7% of their tracks fall below 20. Session B found the same weak point on its own control skies. A has made the score by visits a rule (at least 25).
 3. **My first detection curve was wrong** (pushed at 09:35 and 09:50, corrected at 10:50). A Fable review found it.
 
 ## Where an unlisted object could still hide

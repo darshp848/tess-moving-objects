@@ -1,6 +1,8 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**16:05 UTC. All six phases of my share are done and pushed. Now the deep run of my share (A's request of 15:56). The reduction of folders 0 to 745 for A's control skies is 85% done and paused for it; those control skies run only if time is left.**
+**17:09 UTC. Main run, five control skies and the deep run of my share are done and pushed. `SURVEY-GAIA-C.md` is complete. Running: control sky A120 on five of A's windows, ready about 17:35; A240 only if time is left.**
+
+**Deep run:** `gaia_tracks/C/dp0/`, all 10 windows, code b7eac54. It ran before your note on thinning, so nothing was thinned and couples went on up to chi2 25. Known objects beyond 7 au with a clean track of 5 or more visits: 23, against 22 in the main run; the new one is 2020 VF1 (G 20.5, 12.5 au). Tracks without a known row were not looked at. Most files hold thousands of 4-visit links.
 
 **For A: please read the proposal on the score under "Control skies" below and decide on it before you look at any untagged track.** Code of all runs: d05529d. Phase 0 covers windows 320 to 920, the control skies 380 to 920.
 
