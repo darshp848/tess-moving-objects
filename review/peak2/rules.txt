@@ -52,3 +52,26 @@ below the 95th percentile of the controls. Otherwise no decision; and if the wei
 2026-12-24 14:57:26 UTC. T6 orbit choice made now, before any Pan-STARRS pixel: no ZTF image has arrived, so the second case of the rule holds: orbit_theirs.json frozen, one common rigid offset of at most 4" (0.5" grid, 197 offsets + the exact place).
 2026-12-24 15:05:35 UTC. Pan-STARRS regions are filtered; first stack of peak 2 now (RMAG=22.9 ps1.py stack peak4; 'peak4' is only the file tag of the copied code).
 2026-12-24 15:05:57 UTC. RESULT T6: exact place 5.79 (weights predict 8.6 for r 22.9; 24 warps, 17 nights); best within 4" 5.97 at 0.5" west. Controls with the same freedom (240): highest 5.44 with the stated statistic (5.92 plain sum); at the exact place highest 3.1 (4.1 plain). PASS by the rule, by a small margin for the best-offset statistic.
+
+2026-12-24 15:11:40 UTC. RULE T7, CFHT MegaPrime single images (found by cadc_search.py from names and times only; no pixel read).
+Candidates: 2008-10-26 (MJD 54765.28, 3 x 450 s i), 2009-09-19 (55094.41, 2 x 450 s g), 2009-09-20 (55095.35-55095.43, 3 g + 3 i,
+450 s), 2009-09-21 (55096.41-.46, 45 s g and i, too short). The place is 0.50 to 0.55 deg from the field centre, so it may be off the mosaic.
+Expected: the object at 25 au, r about 23.1, g about 23.9, i about 22.8; a 450 s MegaPrime image reaches about 25 in g and 24 in i:
+S/N 10 to 25 per image if the place is on a chip.
+Orbit: orbit_theirs.json frozen, carried back 9 years (Pan-STARRS 2010-14 agreed within 0.5"). Site Maunakea. Time = MJD-OBS + EXPTIME/2.
+Region: 3" radius round the predicted place (orbit error plus up to about 1" of image astrometry; a Gaia tie is made if time allows).
+Detection in one image: matched-filter peak S/N >= 5 inside the region.
+A NIGHT PASSES (single-night position) if: (i) at least two images of the night each have a peak >= 5 in the region, and the
+peaks' offsets from the predicted places agree within 0.7"; (ii) at the same sky place, the images of another night (same
+filter if there is one, else any) show S/N < 3 although they are as deep (the object moves about 100" per day; a star or
+galaxy stays); (iii) the same test at >= 100 places displaced by 20" to 60" in the same images passes for fewer than 1% of them.
+If the place is off the chips or the cutouts cannot be fetched: not tested, and I say so.
+
+2026-12-24 15:21:44 UTC. CORRECTION of my two notes above (14:38 and 14:53): IRSA was not down. My copied downloader still read the PEAK 4
+orbit (an absolute path that my path change missed), so it asked for cutouts at places outside the images; the server
+answered 500 and my code counted that as "no answer". Real connection resets exist but are a minority. Fixed at this time
+(dl.py now reads review/peak2/orbit_theirs.json); all earlier cutout files were deleted, none was ever used. The image list
+(getlist.py) and everything else used the right orbit (elements and places were printed and checked). Because of the lost
+hour the order "deepest first" stays, and the cut-off times of the 14:38 note move: on-track set until 15:40 UTC, year-shifted
+sets until 16:10. Still no ZTF pixel of this object has been stacked.
+2026-12-24 15:26:33 UTC. T7 (CFHT) NOT TESTED. The processed CFHT files carry a linear WCS referred to the mosaic centre; at the corner chip where the object lies it does not match Gaia by any single shift within 22" (52 Gaia stars, 255 bright peaks, no histogram peak). My Gaia tie failed, so the 3" search I ran with the raw WCS (no source >= 5 that repeats) says nothing. Pixels were looked at; no claim either way. The exposures are listed in cadc_search.json for a careful reduction.

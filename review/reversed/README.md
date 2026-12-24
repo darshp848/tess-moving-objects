@@ -188,3 +188,62 @@ First design, kept for the record in `shuffle_s0007_1_4_first_design.json`: bloc
 - `shuffle.py` -> `shuffle_s0007_1_4.json` (and `..._first_design.json`); `maskrun.py` -> `mask_s0007_1_4.json`; `doubles.py` -> `doubles.csv`.
 - Outside the repository, `/home/user/work-r/reversed/`: MPC orbit file and cache, JSON exports of the branches, the peak list (`peaks.json`), crossing results, logs.
 - The field run wrote `known/s0007_c1_ccd4.json` (in `.gitignore`). `data/s0007_1_4/` was removed after the run.
+
+---
+
+# Addition, 14:22 to 15:25 UTC: mask test on two fields with a clear surplus
+
+Asked by the session lead after the report above. Rule written first: `mask_rule.txt` (14:22 UTC, before S2 1-3 was loaded). Driver `maskfield.py`, summary `maskfield_summary.py`, results `maskfield_s0002_1_3.json` and `maskfield_s0007_1_3.json`. Fast range only, 3 cores.
+
+## Verdict under the rule: NOT working as a full fix. About half of the surplus goes away.
+
+- Masking every catalogued asteroid brighter than V 21.5 removes **55% of the forward surplus** at z >= 6.5 and 14 px/day and more (two fields together: forward minus reversed 38 before, 17 after). The forward count there falls from 60 to 34, the reversed one from 22 to 17. The forward count stays above the reversed one by more than the Poisson error in both fields, so condition (a) fails.
+- The controls survive: the S2 source keeps z 28.7 to 28.4 (-1%); 2018 RR2 goes from 25.8 to 27.5 (+6%; before local scaling 29.2 and 29.2).
+- The enlarged masks around bright asteroids do harm as I built them (zeroing after the matched filter): new peaks appear along the trail of a bright asteroid. In S2 1-3 the forward count at z >= 7.5 rose from 1 to 6, and 3 of the 5 new peaks lie on the trail of (237) Coelestina (V 12.9, 20 px mask). Reason, seen in the numbers: the local-S/N scaling (`search/report.py`, `localise()`, line 27) measures the roughness of the stacked surroundings; zeroed pixels look smooth, so the scaling no longer pulls these peaks down (their z equals the value before scaling).
+- **The second null agrees with the first report:** in block-shuffled cubes of both fields the forward search at 14 px/day and more finds as many peaks as in the real data or more (S2 1-3: 36 and 47 against 30; S7 1-3: 33 against 30), while the reversed search finds 10 to 12, as in the real data. So the whole forward count at these speeds needs no real object, and the shuffled forward search, not the reversed one, measures the false rate.
+
+## Counts
+
+Peaks that pass the cuts; forward peaks named by `search/known.py` left out. Each cell: below 14 px/day / 14 px/day and more.
+My "before" runs reproduce the workers' files (S2 1-3: the same 44 forward and 21 reversed peaks as worker B, to two decimals in z; S7 1-3: 34 and 20 as worker D).
+
+**S2 1-3** (6,324 objects masked, 8.5% of the pixels per bin)
+
+| Run | forward z >= 6.5 | reversed z >= 6.5 | forward z >= 7.5 | reversed z >= 7.5 |
+|---|---|---|---|---|
+| before | 8 / 30 | 11 / 10 | 0 / 1 | 1 / 0 |
+| after, rule mask (V < 21.5, bright radii enlarged) | 14 / 16 | 8 / 8 | 3 / 3 | 2 / 1 |
+| after, faint only (V 15 to 21.5; post hoc) | 9 / 15 | 6 / 8 | 0 / 3 | 1 / 0 |
+| shuffle 1 (no mask) | 12 / 36 | 5 / 12 | 3 / 0 | 1 / 0 |
+| shuffle 2 (no mask) | 14 / 47 | 9 / 10 | 1 / 1 | 2 / 0 |
+
+Controls: source at (1545.5, 1356.0): z 28.66 before, 28.39 after (both masks). (606653) 2018 RR2: 25.81 before, 27.46 after (before local scaling: 29.21 and 29.16). The other known objects of the field: P/2012 B1 11.6 to 11.7, 2018 PR175 11.0 to 14.5 (before scaling 14.2 to 14.7), 2020 RR5 13.9 to 13.4, 2019 TG3 13.0 to 12.6, 2012 RQ22 7.8 to 8.1.
+Rule: (a) after masking F = 16, R = 8 at 14 px/day and more; difference 8, Poisson error 4.9: **fails**. (b) reversed, all speeds: 21 to 16, -24%: **fails** the 10% line, but the change is 5 with a Poisson error of 6, so this is not evidence of a change. (c) both controls within 10%: **passes**. Surplus at 14 px/day and more: 20 before, 8 after: **60% went away**.
+
+**S7 1-3** (4,786 objects masked, 6.4% of the pixels per bin; no asteroid brighter than V 13 here)
+
+| Run | forward z >= 6.5 | reversed z >= 6.5 | forward z >= 7.5 | reversed z >= 7.5 |
+|---|---|---|---|---|
+| before | 4 / 30 | 8 / 12 | 1 / 2 | 1 / 0 |
+| after, rule mask | 8 / 18 | 12 / 9 | 2 / 1 | 0 / 0 |
+| after, faint only (post hoc) | 7 / 17 | 8 / 8 | 1 / 0 | 0 / 0 |
+| shuffle 1 (no mask) | 10 / 33 | 16 / 12 | 0 / 0 | 0 / 0 |
+
+Control (not named in the rule; the only strong source of the field): the peak at (1910.4, 1125.2), which worker D ties to 2026 EH139: z 10.58 before, 10.03 after (-5%). `search/known.py` does not name it, so it is inside the forward counts below 14 px/day in every row.
+Rule: (a) F = 18, R = 9; difference 9, Poisson error 5.2: **fails**. (b) reversed 20 to 21, +5%: passes. (c) control -5%: passes. Surplus 18 before, 9 after: **50% went away**. The two forward peaks at z >= 7.5 and 14 px/day and more that the workers called star residue and a crossing of Thusnelda are gone after the faint-only mask and one is left after the rule mask.
+
+**Both fields together, z >= 6.5, 14 px/day and more:** forward 60, reversed 22 before; 34 and 17 after the rule mask (surplus 38 to 17, 55% gone); 32 and 16 after the faint-only mask (surplus 38 to 16, 58% gone). After masking almost all peaks are different ones (S2 1-3: 6 of 38 forward and 3 of 21 reversed peaks stay in place), so the before and after counts are nearly independent samples: the forward drop is 26 +- 10, the reversed drop 5 +- 6.
+
+## What this shows and what it does not
+
+- Shown: taking out catalogued asteroid light lowers the forward count at high speed by about 43% (60 to 34) and leaves the reversed count unchanged within its error. That is the direct test the first report lacked, and it agrees with the crossing statistics there (about two thirds of the surplus sat on a catalogued crossing).
+- Not shown: that masking to V 21.5 makes forward equal reversed. About half of the surplus is left (34 against 17, 2.4 times the Poisson error). I did not test where it comes from. Candidates: asteroids of V 21.5 to 23 (catalogued ones to V 22.5 were in the crossing test but not in the mask), uncatalogued ones, and light beyond the 4.5 px mask radius.
+- The post hoc split (mask without the enlarged bright radii) gives the same reduction at 14 px/day and more and avoids the trail peaks. It was chosen after seeing the first result, so it is a description, not a test.
+- One peak to note in S2 1-3: (1522, 1089), 17.7 px/day, z 7.35 before, 8.07 and 7.85 after the two masks. It is the only unexplained peak that stays in place and grows. One sector, still a peak; it should get the usual checks.
+- Not done: S9 1-3; injections with the mask (the loss of depth from 6 to 9% masked pixels is not measured; the known objects lose or gain a few percent); masking inside `search/clean.py` before the star subtraction, which is where a real fix belongs; a `localise()` that ignores masked pixels.
+
+## Advice
+
+1. For the fast range, state the false rate from **forward searches of block-shuffled cubes**. In the three fields tried (S7 1-4, S2 1-3, S7 1-3; six shuffles) it gives 26 to 61 forward peaks per field at z >= 6.5 where the reversed search gives 11 to 28, and at z >= 7.5 seven forward peaks in six shuffles (1.2 per field) against three reversed (0.5 per field). It overstates somewhat (it joins pieces of bright trails).
+2. Do not adopt the mask of this test as it is. If asteroids are masked, mask them in `clean.py`, keep the bright radii as a separate change, and make the local-S/N measure skip pixels without weight. Then repeat this test with injections.
+3. The statements of the first report stand: fast forward peaks near the threshold at 14 px/day and more are not supported by the reversed count.

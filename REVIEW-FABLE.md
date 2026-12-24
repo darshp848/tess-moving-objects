@@ -15,8 +15,19 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | S13 1-3 p1 | Real, extra image predicted and found; probably Han et al.'s Candidate-1 | confirmed from the ground, probably the paper's Candidate-1 |
 | S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
-| Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false | do not quote reversed counts as the false-alarm rate there |
+| Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | review running | |
+
+## 15:30 UTC. Fix for the fast-range false peaks tested on two fields: masking asteroids removes about half of the surplus, not all
+**Tested** (reviewer agent, rule written 14:22 before the field was loaded, `review/reversed/mask_rule.txt`, README section "Addition"): the survey code on S2 1-3 and S7 1-3 with every catalogued asteroid brighter than V 21.5 masked; forward and reversed counts before and after; two controls; block-shuffled cubes as a second null.
+**Came out.**
+- Both fields, z >= 6.5, 14 px/day and more: forward 60 against reversed 22 before; 34 against 17 after. The forward count falls by 26 +- 10, the reversed by 5 +- 6. By the rule this is not a pass: forward stays above reversed by more than the counting error in both fields.
+- Controls survive: the Sector 2 source z 28.66 to 28.39; 2018 RR2 25.8 to 27.5; 2026 EH139 in S7 1-3 10.6 to 10.0.
+- Shuffled cubes (nothing real can add up), forward at 14 px/day and more: 36 and 47 in S2 1-3 against 30 in the real data; 33 against 30 in S7 1-3. Reversed: 10 to 12, as in the real data. Over three fields and six shuffles, z >= 7.5: seven false forward peaks (1.2 per field) against three reversed (0.5 per field).
+- The enlarged masks for bright asteroids did harm as built: new peaks appear on the trail of (237) Coelestina, because the local S/N scaling seems to read blanked pixels as quiet sky (`search/report.py` line 27). Not to be adopted as it is.
+- One peak to note: S2 1-3 (1522, 1089), 17.7 px/day, z 7.35 before, 8.07 and 7.85 after the masks: the only unexplained one that stays in place and grows. Still a peak.
+**Follows.** The cause named in the alert is confirmed in direction (asteroid light), and it is only part of it; fainter or uncatalogued asteroids and light beyond the mask radius are candidates for the rest. For the report: in the fast range at 14 px/day and more the false-alarm rate comes from shuffled-cube searches (about 1.2 false peaks per field at z >= 7.5), not from reversed counts. The survey code should not be changed today on this evidence.
+**Not checked.** Injections with the mask (depth loss from 6 to 9% masked pixels); where the remaining surplus comes from; S9 1-3; worker D's tool on the new peaks.
 
 ## 14:51 UTC. Sector 2 source in Sector 43: my own strip gives no decision
 **Tested.** The same strip test as for Sector 44, in Sector 43 camera 2 CCD 1, where the lead's test had been changed after a first look (it then gave S/N 7.85 at x 1545.2, y 57.1 at mid-sector). Rule R4 and its one statistic written before any Sector 43 pixel (`review/s2/rules.txt`, `s43_stack.log`).

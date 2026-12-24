@@ -6,7 +6,7 @@ from astropy.io import fits
 from scipy.signal import fftconvolve
 from scipy.ndimage import binary_dilation
 W = '/home/user/work-r/peak2/'; os.makedirs(W + 'cut', exist_ok=True)
-J = json.load(open('/home/user/tess-moving-objects/results/followup/peak4_orbit.json'))
+J = json.load(open('/home/user/tess-moving-objects/review/peak2/orbit_theirs.json'))
 O = eph.Orbit(J['barycentric_icrf_state_au_auday'], J['epoch_jd_tdb'], 2457700, 2461900)
 S = requests.Session(); S.headers['User-Agent'] = 'astro-research-client/1.0'
 SH = {'on': 0., 'yr-1': 365.25, 'yr+1': -365.25}      # date whose place is used = image date + SH
