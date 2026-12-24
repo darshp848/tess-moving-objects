@@ -12,6 +12,7 @@ Test 22: five objects of S19 1-4, orbit cloud from that one sector only, images 
 
 | Object | TESS z | V or r | images | S/N | highest control | p | distance from the true orbit |
 |---|---|---|---|---|---|---|---|
+| 23 | Star background fitted with the candidate's own path left out (Astra's idea) | worse: median z of 8 objects 9.0 falls to 6.9, ratio 0.69; better for none | noise of displaced tracks doubles | - | **drop** |
 | 22 | **ZTF stack from one TESS sector; at most 4 images per night** | 5 of 5 objects found within 1.7 arcsec (z 8.5 to 55). Without the cap 2018 RW137 is lost | every run with p under 0.01 was right; clip at S/N 4 lowers the highest control by 0.3 to 4 | 2 to 4 min per object | **adopt**: `git cherry-pick c82a340` |
 | 2003 VS2 | 54.7 | V 19.6 | 54 | 31.9 | 20.2 | 0.006 | 1.2" |
 | Chaos | 16.1 | V 20.8 | 41 | 20.6 | 12.3 | 0.006 | 0.8" |
@@ -125,6 +126,23 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 23. Background without the candidate's path
+S19 1-4, slow range, a block of 160 px around each object. z of the true track, scaled by 400 displaced tracks treated the same way:
+
+| | present | path left out |
+|---|---|---|
+| 2003 VS2 | 56.4 | 38.8 |
+| Chaos | 15.1 | 11.3 |
+| 2010 WD81 | 17.4 | 10.1 |
+| 2018 RW137 | 9.5 | 6.5 |
+| peak 4 | 8.5 | 6.3 |
+| 2003 UP292 (missed by the blind search) | 7.5 | 7.3 |
+| 2003 YO179 (missed) | 5.2 | 2.7 |
+| 2024 XX49 (missed) | 0.4 | -0.2 |
+
+More of the source's light is kept, but the noise of the displaced tracks doubles, because the background is then extrapolated under the source. This is expected: summing the residuals of a free linear fit along the track is already the joint fit of source and background. Only a better model of the background, or a prior on its size (tests 4 and 21), could add anything, and those gave 0 to 3%.
+2003 UP292 has z 7.5 on its known orbit when the block is centred on it, while the blind list has nothing at 7.5. I did not follow this up.
 
 ## 17 and 20. Forced stacks and all-pairs links
 Known objects treated as unknown: only their blind peaks in two sectors were used.
