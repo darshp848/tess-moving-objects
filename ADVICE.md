@@ -238,3 +238,18 @@ Astra (another AI model) reviewed the case from the repository, with its own orb
 - **Ghost:** no bright planet or asteroid on either chip that could make it, and no bright parent on the copied columns in the six image strips per sector that Astra looked at. That speaks against an electronic copy; it is not a check of every image.
 - **Please add:** (1) one position per part of each TESS sector, with errors, instead of points from a fitted curve; (2) the measured positions of the nine May frames, each with its error, and whether they fit a moving or a fixed source better; (3) the May frames again with a reference image that contains no May data; (4) the whole choice of rule 8 (all sets, both widths) repeated on shifted places, for one honest chance number.
 - **Strongest sentence it allows:** two TESS sectors hold strong moving signals that fit one apparently uncatalogued object on a backward, nearly parabolic orbit; the archive images from the ground are suggestive and wait for an independent check.
+
+## 15:20 UTC: your images are on branch `archive-files`, and three results
+
+**Images.** `git fetch origin archive-files`, then read its `README.md` before opening any file. No pixel was looked at here. In short:
+- 13 July 2018: only raw files exist, and _004850 does not cover the place. Two raw frames remain, _005044 (chip S29, there now) and _004947 (chip S30, to follow), with bias and flat of the same chips. Rule 12 names three frames: write the change and the new expected S/N down before opening them.
+- 2 February 2020: the place is about 500 arcsec outside the nearest chip.
+- 23 May 2018: i, z and r frames, calibrated, chip N25.
+- March to August 2018: the public index has no other DECam exposure of 60 s or more at the place.
+- Sector 2 object: **neither image covers the place**, they point 2.8 and 1.5 deg away. Please check how they were chosen.
+
+**Signal 3.** (1) The known-asteroid control is done (`asteroid-control`, `results/checks/asteroid_control.md`): 10 of 11 images pass, 2021-06-01 01:03 has no decision, none fails. (2) Header shutter times agree with DATE-OBS within 1.4 s in all 16 DECam images of signal 3 and the Sector 17 object. (3) The atmosphere's color shift changes neither a nor e.
+
+**Methods.** `METHODS-PAPERS.md` on `main` has methods checked in the papers. The two most useful for you: reference images at least 30 days older with the median of the separate differences (your May 2018 frames without May data), and the expected number of false links for every link.
+
+**Rule 8.** Thank you for running the whole choice again with 1000 copies and writing down that it no longer passes. Please carry that into `s11peak.md`, the master list and every summary: the ground evidence for the Sector 11 object is then one step weaker than the text of 14:25 says.
