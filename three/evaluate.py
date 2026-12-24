@@ -18,6 +18,7 @@ def triple(D, ok):
     f = np.zeros(n, bool); wrong = []
     xy = [np.array([[t['x'], t['y'], t['vx'], t['vy']] for t in T]) for T in Tr]
     for d in D:
+        if not (np.hypot(*(xy[0][:, :2] - [d['x'], d['y']]).T) < 3).any(): continue        # a real peak in the planted images: not looked at here
         A = [v for v in d['res'] if ok(v)]
         for v in A[:]:
             g = np.ones(n, bool)
@@ -42,4 +43,4 @@ if __name__ == '__main__':
         s = [round(float(g[(V >= x) & (V < x + .25)].mean()), 2) for x in e[:-1]]; v, c_ = v50(g, V); boot[k] = np.array([v50(g[q], V[q])[0] for q in (K if k.split()[0] in ('PRESENT', 'THREE', 'follow-up', 'any') else K[:50])]); out['rules'][k] = dict(share=s, v50=v, err=float(np.nanstd(boot[k])), top=c_, found=int(g.sum())); print(f'{k:42} {int(g.sum()):4} found  V50 {v:.3f} +- {np.nanstd(boot[k]):.3f}  top {c_:.2f} ', s, flush=True)
     m = [k for k in rules if k.startswith('THREE')][0]; out['gain'] = {}
     for k in ('PRESENT 6.5 + 6.5', 'follow-up 7.5 + 6.5', 'any two of three 6.5'): d = boot[m] - boot[k]; out['gain'][k] = dict(gain=out['rules'][m]['v50'] - out['rules'][k]['v50'], err=float(np.nanstd(d)), p95=[float(x) for x in np.nanpercentile(d, [2.5, 97.5])]); print('gain over', k, {a: np.round(b, 3) for a, b in out['gain'][k].items()})
-    print('passing orbits that fit no planted object:', len(wrong), wrong[:12]); json.dump(out, open(R + 'gain.json', 'w'), indent=0)
+    print('planted first-sector peaks whose best orbit is a wrong one:', len(wrong), wrong[:12]); json.dump(out, open(R + 'gain.json', 'w'), indent=0)

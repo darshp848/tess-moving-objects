@@ -65,4 +65,7 @@ if __name__ == '__main__':
         if tag: stack.run(d, 'slow', (1,), tag=tag)
     elif m == 'null': n, s = int(sys.argv[2]), int(sys.argv[3]); B = 50; go('', [(h, list(range(s + a, s + min(a + B, n))), 8.2) for a in range(0, n, B) for h in peaks('')], f'null_{s}.json')
     elif m == 'plant': go('_inj', [(h, [None], 8.2) for h in peaks('_inj')], 'plant.json')
+    elif m == 'plantdeep':      # first-sector peaks of z 5.0 to 6.0 that belong to a planted object (all others are left out)
+        T = json.load(open(R / 'truth_s0019.json')); done = peaks('_inj'); H = [h for h in json.load(open('data/deep/summary_inj.json'))['fwd'] if h['good'] and h['z'] >= 5 and any(np.hypot(h['x'] - t['x'], h['y'] - t['y']) < 3 and np.hypot(h['vx'] - t['vx'], h['vy'] - t['vy']) < .35 for t in T) and not any(np.hypot(h['x'] - q['x'], h['y'] - q['y']) < 1.5 for q in done)]
+        print(len(H), 'peaks', flush=True); go('_inj', [(h, [None], 8.2) for h in H], 'plantdeep.json')
     elif m == 'real': assert 'Entry 2' in open('THREE-SECTOR-RULES.md').read(); go('', [(h, [None], 8.2) for h in peaks('')], 'real.json')
