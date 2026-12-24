@@ -4,7 +4,7 @@ usage: link.py DIR T1 T2 OUT [WORKERS] [PHASE] [PAIRSUB]   window centres from T
 import sys, os, numpy as np, numba as nb, math, glob, time, pickle, concurrent.futures as cf, multiprocessing as mp
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M
-HALF, STEP, GAP = 45.0, 30.0, 60.0
+HALF, STEP, GAP = (float(x) for x in os.environ.get("LINKWIN", "45 30 60").split())
 SIG = 0.07 / M.AS                 # position error per axis used in the fits
 DS = 1.3e-3                       # step in 1/r (1/au)
 CELL = 300.0                      # arcsec, position cell of the cluster search
