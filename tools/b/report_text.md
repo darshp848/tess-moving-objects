@@ -2,9 +2,9 @@
 
 ## Answer first
 - {{NFIELDS}} CCD-sectors searched forward and reversed at 6 to 18 and 1 to 6 px/day, {{AREA}} square degrees counted per sector (second epochs look at partly the same sky). Claimed but not finished: {{NOTDONE}} (a second-epoch run outside `FIELDS.csv`; slow asteroids filled the list and the last step did not end, see `s0003_1_2_1000_1441_tess2.md`). Part B has no fields left.
-- The search found {{NKNOWN}} known objects without being told where they were.
+- Peaks at z 7.5 or more that match known objects: {{NKNOWN}} (objects seen in two sectors or both ranges count each time). The search was not told where they are.
 - **Three objects with no match in the lists checked were then seen in ZTF images that had not been used to fit their orbits:** S17 1-3 (956, 1607), S17 1-4 (1315, 548), S3 1-2 (1001, 1442). The orbit of the first also hits the lead's blind peak in Sector 43 within 1 px. The lead lists it as confirmed.
-- **Two sources look like active comets:** S2 1-3 (1545, 1356), followed up by the lead, and S35 1-1 (1835, 673). ZTF stacks show spread-out light at the same moving place.
+- **Two sources look like active comets:** S2 1-3 (1545, 1356), followed up by the lead, and S35 1-1 (1835, 673). ZTF stacks of the same weeks show spread-out light at the same moving place. For the first, the lead reports that later tests partly failed (CFHT 2019, ZTF 2019).
 - **MIT Candidate-5 was very probably found again**, blind, in Sectors 2 and 29, at 37.14 +- 0.25 au (published 37.1 au). Its orbit was not known here.
 - "No match" means not in the lists named in each record. It does not mean nobody has found them. This session sent nothing to anyone.
 
