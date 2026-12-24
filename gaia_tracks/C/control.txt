@@ -1,3 +1,4 @@
+phase 120: links {4: 2623, 5: 8} | best score by visits {4: 19.4, 5: 13.4} | 5+ visits and 8+ rows 0 | pass score 20 0 | links with score over 5,8,11,14 [555, 56, 6, 1]
 phase 180: links {4: 1942, 5: 16} | best score by visits {4: 21.8, 5: 13.7} | 5+ visits and 8+ rows 0 | pass score 20 0 | links with score over 5,8,11,14 [292, 43, 7, 1]
 phase 300: links {4: 3531, 5: 17} | best score by visits {4: 59.9, 5: 12.2} | 5+ visits and 8+ rows 0 | pass score 20 0 | links with score over 5,8,11,14 [690, 97, 29, 13]
 phase 60: links {4: 2598, 5: 9} | best score by visits {4: 51.1, 5: 13.4} | 5+ visits and 8+ rows 0 | pass score 20 0 | links with score over 5,8,11,14 [486, 57, 13, 4]
