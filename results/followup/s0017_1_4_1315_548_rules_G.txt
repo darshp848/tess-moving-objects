@@ -1,0 +1,17 @@
+Thu Dec 24 13:23:23 UTC 2026 Session G (fork), S17 1-4 fast source (1315.5, 548.4). Worker B's record on survey-b is the starting point.
+Known-object checks done so far with B's orbit (window 0 to 45 d, turned into an n-body state, code_G/s17_state.py): MPC isolated tracklets (file of 12:27 UTC today):
+none within 60 arcsec of the path (nearest 289 arcsec, P10U8Ws, a different motion). SkyDex positions: none within 0.5 deg. No pixel of any image has been read by me.
+CADC SSOIS lists on this orbit, August 2019 to February 2020, apart from ZTF: two Subaru HSC z exposures of 200 s on 2019-11-23 (day +34.6, inside the span where B's orbit holds),
+one HSC r2 exposure of 5 s (2020-01-23, too short and outside the span), two LCO 0.4 m exposures of 14 s (too shallow), 169 ESA test-telescope exposures of 30 s (too shallow).
+PREDICTION for the two HSC z images, fixed now, before any HSC pixel or catalogue at that place is read. Topocentric Mauna Kea, n-body from B's orbit, SSOIS mid-times:
+  HSCA19273200  MJD 58811.330949  RA 26.140889 Dec +19.994840
+  HSCA19273400  MJD 58811.333773  RA 26.140723 Dec +19.994718
+  B's four window fits (two-body) spread over 5.7 arcsec in RA and 0.6 arcsec in Dec at this time. Motion between the two exposures: 0.56 arcsec W, 0.44 arcsec S.
+  Expected brightness: r 22.0 (B), so z about 21.5 to 22.0; a 200 s HSC z image should show it at S/N well above 20.
+RULE. Pass = in each exposure a source with S/N >= 10 within 10 arcsec of the predicted place; the second minus the first position equals the predicted motion within 0.4 arcsec
+(a fixed star fails this, a cosmic ray is in one exposure only); no source at either place in a catalogue of fixed sources (Pan-STARRS1 or Legacy Surveys) to the depth it reaches.
+Control: number of other sources within 60 arcsec that also move by the predicted vector within 0.4 arcsec between the exposures (expected 0).
+If the place falls in a chip gap or off the field in an exposure, that exposure does not count and I say so.
+Shape, fixed now: Gaussian width of the source against the median width of stars in the same chip. Within 25%: "star-like, no coma seen at this depth". Wider than 1.25 times in both exposures: "extended", reported as such, not called a comet.
+Fail = both exposures cover the place, are deep enough (5 sigma z 23 or deeper) and show no moving source within 10 arcsec: B's orbit or B's source is wrong at day +35.
+The HSC positions then go into my own n-body fit with ZTF window positions (step 2); the HSC images were not used by B, so a pass is a prediction test 35 days from mid-sector, in another telescope.
