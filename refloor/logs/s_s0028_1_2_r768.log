@@ -1,0 +1,17 @@
+5s search slow tiles 4/16 top {1: 5.7, -1: 6.1}
+9s search slow tiles 8/16 top {1: 5.9, -1: 5.8}
+13s search slow tiles 12/16 top {1: 5.7, -1: 5.9}
+15s search slow tiles 16/16 top {1: 5.8, -1: 6.2}
+s0028_1_2_r768 real 35 s {'6.0': {'fwd': {'6.5': 1, '7': 0, '7.5': 0, '8': 0}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 2, '7': 1, '7.5': 0, '8': 0}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}}
+  BOX C34 {'6.0': [], '5.0': [{'x': 1357.31, 'y': 1073.56, 'vx': -3.3, 'vy': -0.37, 'delta': 48.27, 'z': 6.0, 'z0': 5.7, 'good': True, 'known': []}]}
+  BOX S2_430 {'6.0': [], '5.0': []}
+  rescored 2 tracks 3 s
+3s search slow_p tiles 4/16 top {1: 9.8}
+4s search slow_p tiles 8/16 top {1: 10.7}
+6s search slow_p tiles 12/16 top {1: 7.4}
+7s search slow_p tiles 16/16 top {1: 7.5}
+  PLANTS {'who': 'C34', 'V': 21.81, 'n': 64, 'found_6.5_floor6': 55, 'found_7.5_floor6': 44, 'found_6.5_floor5': 57, 'found_7.5_floor5': 44, 'z_quartiles': [7.2, 8.2, 9.2]}
+  PLANTS {'who': 'S2_430', 'V': 22.19, 'n': 64, 'found_6.5_floor6': 26, 'found_7.5_floor6': 3, 'found_6.5_floor5': 30, 'found_7.5_floor5': 3, 'z_quartiles': [0.0, 6.3, 7.1]}
+  PLANTS FORCED {'who': 'C34', 'n': 22, 'base_quartiles': [7.0, 8.7, 10.9], 'fixed_quartiles': [8.2, 10.2, 12.4], 'gain_mag': 0.18, 'flux_ratio_quartiles': [0.99, 1.05, 1.1]}
+  PLANTS FORCED {'who': 'S2_430', 'n': 21, 'base_quartiles': [5.0, 7.2, 11.5], 'fixed_quartiles': [6.5, 7.8, 10.3], 'gain_mag': 0.09, 'flux_ratio_quartiles': [0.86, 0.98, 1.06]}
+FINISHED s0028_1_2_r768 104 s 18:18:07

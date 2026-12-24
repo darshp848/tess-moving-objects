@@ -1,0 +1,2 @@
+s0028_1_2_r768 CHANCE {'who': 'C34', 'box_share_of_area': 0.1374, 'peaks_with_the_speed': 2, 'tried': 80, 'linked': 40, 'expected_links': 0.1374}
+s0028_1_2_r768 CHANCE {'who': 'S2_430', 'box_share_of_area': 0.0586, 'peaks_with_the_speed': 1, 'tried': 40, 'linked': 29, 'expected_links': 0.0425}
