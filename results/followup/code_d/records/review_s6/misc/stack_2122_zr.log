@@ -1,0 +1,8 @@
+20 images
+40 images
+images used 44 by filter {'zr': 44}
+stack 5-sigma depth (flux scale of each filter, mixed) 22.9
+TARGET band |perp|<=1.5": max S/N 8.16 at lambda 0.446 perp 0.0 mag there (all filters mixed) 22.23
+200 control bands: median 3.67 max 5.28 number >= target 0
+non-overlapping bands ( 50 ): median 3.71 max 5.28 sorted top 5 [4.09 4.1  4.12 4.28 5.28]
+whole map outside |perp|<10: max 5.28  rms 0.918

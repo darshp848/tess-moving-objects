@@ -1,0 +1,13 @@
+20 of 245 ok 16 failed 0
+40 of 245 ok 34 failed 2
+60 of 245 ok 54 failed 2
+80 of 245 ok 72 failed 2
+100 of 245 ok 88 failed 5
+120 of 245 ok 108 failed 5
+140 of 245 ok 124 failed 5
+160 of 245 ok 143 failed 6
+180 of 245 ok 161 failed 6
+200 of 245 ok 180 failed 7
+220 of 245 ok 194 failed 7
+240 of 245 ok 214 failed 7
+done 245 ok 218 skipped 20 failed 7 ['ztf_20201018468866_000564_zi_c01_o_q4', 'ztf_20201018487639_001560_zi_c11_o_q3', 'ztf_20201114457153_000564_zi_c01_o_q4', 'ztf_20201129326898_000564_zi_c01_o_q4', 'ztf_20201129347396_001560_zi_c12_o_q4']

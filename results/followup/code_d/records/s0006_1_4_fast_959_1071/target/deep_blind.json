@@ -1,0 +1,61 @@
+{
+ "images": 57,
+ "depth5": 22.797243118286133,
+ "near_tracks": 34331,
+ "controls": 200,
+ "control_percentiles_50_90_99_100": [
+  6.74,
+  7.52,
+  7.95,
+  8.01
+ ],
+ "dropped": [
+  [
+   "20181112398588",
+   "noise scale 1.79"
+  ],
+  [
+   "20181112456192",
+   "noise scale 1.79"
+  ],
+  [
+   "20181113387431",
+   "noise scale 1.65"
+  ],
+  [
+   "20181121318542",
+   "mostly blank"
+  ],
+  [
+   "20181121398785",
+   "mostly blank"
+  ],
+  [
+   "20181203339433",
+   "mostly blank"
+  ],
+  [
+   "20181213249919",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018"
+  ],
+  [
+   "20190112227569",
+   "noise scale 1.78"
+  ]
+ ],
+ "injected": {
+  "21.6": {
+   "median_sn": 14.3,
+   "found": 1.0
+  },
+  "21.9": {
+   "median_sn": 10.2,
+   "found": 0.69
+  },
+  "22.2": {
+   "median_sn": 7.2,
+   "found": 0.31
+  }
+ },
+ "seconds": 605
+}

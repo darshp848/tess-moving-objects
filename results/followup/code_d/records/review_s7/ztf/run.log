@@ -1,0 +1,80 @@
+B listed 265
+maglimit>=20.3 and infobits 0: 108
+14:41:19 B 0 of 108 kept 1
+gave up ci/2023/1025/482512/ztf_20231025482512_000414_zg_c14_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2023/1105/498900/ztf_20231105498900_000414_zr_c14_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2023/1111/494965/ztf_20231111494965_000414_zr_c14_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2023/1114/481840/ztf_20231114481840_000414_zr_c14_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2023/1213/459722/ztf_20231213459722_000414_zg_c14_o_q3_scimrefdiffimg.fits.fz ReadTimeout
+14:43:35 B 40 of 108 kept 36
+gave up ci/2024/0112/499850/ztf_20240112499850_000414_zg_c15_o_q4_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2024/0117/367894/ztf_20240117367894_000414_zg_c15_o_q4_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2024/0211/280220/ztf_20240211280220_000414_zr_c15_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+14:46:13 B 80 of 108 kept 70
+gave up ci/2024/0213/364468/ztf_20240213364468_000414_zg_c15_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2024/0215/221331/ztf_20240215221331_000414_zr_c15_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+done B 90
+gave up https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci ReadTimeout
+gave up https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci ReadTimeout
+A listed 554
+maglimit>=20.3 and infobits 0: 332
+14:53:29 A 0 of 332 kept 0
+gave up ci/2019/1101/503241/ztf_20191101503241_000464_zg_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/446319/ztf_20191107446319_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1101/524722/ztf_20191101524722_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/451285/ztf_20191107451285_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+14:57:31 A 40 of 332 kept 36
+gave up ci/2019/1107/454896/ztf_20191107454896_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/455787/ztf_20191107455787_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/459398/ztf_20191107459398_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/467986/ztf_20191107467986_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+14:59:47 A 80 of 332 kept 72
+gave up ci/2019/1107/472951/ztf_20191107472951_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/484687/ztf_20191107484687_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/485139/ztf_20191107485139_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+15:01:44 A 120 of 332 kept 109
+gave up ci/2019/1107/490556/ztf_20191107490556_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2019/1107/495532/ztf_20191107495532_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+15:03:56 A 160 of 332 kept 147
+15:05:26 A 200 of 332 kept 187
+gave up ci/2020/0102/309352/ztf_20200102309352_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+15:07:09 A 240 of 332 kept 226
+gave up ci/2020/0104/330718/ztf_20200104330718_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0104/343194/ztf_20200104343194_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0104/383970/ztf_20200104383970_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0104/399965/ztf_20200104399965_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+15:09:27 A 280 of 332 kept 262
+gave up ci/2020/0224/253044/ztf_20200224253044_000464_zg_c04_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0415/189699/ztf_20200415189699_000464_zr_c08_o_q4_scimrefdiffimg.fits.fz ReadTimeout
+15:11:24 A 320 of 332 kept 299
+gave up ci/2020/0417/190046/ztf_20200417190046_000464_zg_c08_o_q4_scimrefdiffimg.fits.fz ReadTimeout
+done A 309
+C listed 234
+maglimit>=20.3 and infobits 0: 74
+15:11:56 C 0 of 74 kept 0
+15:13:42 C 40 of 74 kept 28
+gave up ci/2025/0220/357546/ztf_20250220357546_000414_zg_c14_o_q3_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2025/0224/350116/ztf_20250224350116_000414_zr_c14_o_q3_scimrefdiffimg.fits.fz ReadTimeout
+done C 58
+D listed 123
+maglimit>=20.3 and infobits 0: 47
+15:15:47 D 0 of 47 kept 1
+15:17:41 D 40 of 47 kept 33
+gave up ci/2026/0407/175174/ztf_20260407175174_000414_zr_c14_o_q4_scimrefdiffimg.fits.fz ReadTimeout
+done D 38
+dTimeout
+15:10:51 A 120 of 332 kept 116
+gave up ci/2019/1107/500486/ztf_20191107500486_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+15:12:12 A 160 of 332 kept 155
+gave up ci/2019/1107/526227/ztf_20191107526227_000464_zr_c03_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+15:14:06 A 200 of 332 kept 194
+15:14:52 A 240 of 332 kept 234
+gave up ci/2020/0104/333958/ztf_20200104333958_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0104/343194/ztf_20200104343194_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0104/410694/ztf_20200104410694_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+15:17:29 A 280 of 332 kept 271
+gave up ci/2020/0119/339873/ztf_20200119339873_000464_zr_c03_o_q2_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0215/191505/ztf_20200215191505_000464_zg_c04_o_q1_scimrefdiffimg.fits.fz ReadTimeout
+gave up ci/2020/0415/159653/ztf_20200415159653_000464_zg_c08_o_q4_scimrefdiffimg.fits.fz ReadTimeout
+15:19:40 A 320 of 332 kept 307
+done A 318

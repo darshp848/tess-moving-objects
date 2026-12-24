@@ -1,0 +1,7 @@
+  ZTF list 0/26, 4 images
+  ZTF list 20/26, 214 images
+list 560.0 900.0 238 no answer []
+  cutouts 100/197
+images 160 of 238 depth5 23.64
+spread of the orbits, 99.5%, arcsec 8.8 shifts up to 60.0
+{"images": 160, "days": [639.8, 842.5], "sn": 20.4, "offset": [-1.5, 0.0], "shifted_median": 2.89, "shifted_max": 11.69, "p": 0.0033, "positive_share": 0.91, "largest_weight": 0.021, "mags": {"zg": [69, 22.73, 9.1], "zi": [13, 21.54, 7.3], "zr": [78, 21.99, 16.9]}, "best_single": 4.6}

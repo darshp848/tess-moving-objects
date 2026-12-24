@@ -1,0 +1,3 @@
+family values [0.125, 0.25, 0.375, 0.5, 0.625, 0.75]
+query days 543
+59 warps Counter({'r': 18, 'z': 16, 'g': 13, 'i': 12}) nights 25 years Counter({2013: 19, 2011: 16, 2010: 12, 2012: 10, 2014: 2})

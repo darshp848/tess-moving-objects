@@ -1,0 +1,5 @@
+orbits on usable pixels: night 1 0.862 night 2 0.905 both 0.791 neither 0.024
+n1 nearest one-night sources to the middle of the region: [(27, -77, np.float64(12.2), np.float64(23.0)), (-48, -99, np.float64(14.7), np.float64(22.8)), (111, -6, np.float64(13.6), np.float64(23.2)), (-86, -84, np.float64(33.5), np.float64(22.3)), (38, 116, np.float64(5.2), np.float64(24.0)), (-89, -85, np.float64(61.8), np.float64(21.6))]
+n2 nearest one-night sources to the middle of the region: [(2, 57, np.float64(9.9), np.float64(23.6)), (0, 59, np.float64(9.1), np.float64(23.6)), (-4, 62, np.float64(16.2), np.float64(22.9)), (110, -18, np.float64(7.4), np.float64(23.8)), (114, -20, np.float64(9.4), np.float64(23.6)), (117, -22, np.float64(9.9), np.float64(23.6))]
+at the target, mag 22.0 n 54 night 1 0.94 night 2 0.93 both 0.87 at least one 1.0
+at the target, mag 23.0 n 54 night 1 0.87 night 2 0.87 both 0.78 at least one 0.96

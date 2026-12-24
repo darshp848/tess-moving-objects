@@ -1,0 +1,12 @@
+usable share 0.869 difference sources, night 1, night 2: 222 336 depth of the difference about 24.28
+shifted places with at least one pair: 7 of 400
+night 1 share of the region with usable pixels 0.901
+  one-night source E,N -26.7 -8.2 to nearest orbit 0.1 S/N 11.3 mag 23.48 ra dec 86.004899 11.593399 xy 1631.3 2158.1
+  one-night source E,N -11.4 14.2 to nearest orbit 0.1 S/N 20.2 mag 22.83 ra dec 86.009243 11.599622 xy 1546.4 2216.9
+  one-night source E,N 25.4 9.9 to nearest orbit 0.2 S/N 46.8 mag 21.91 ra dec 86.019691 11.598425 xy 1563.4 2357.4
+  one-night source E,N 46.1 26.1 to nearest orbit 1.0 S/N 8.9 mag 23.68 ra dec 86.025549 11.602924 xy 1502.1 2436.4
+  one-night source E,N 47.9 26.6 to nearest orbit 0.8 S/N 7.6 mag 23.87 ra dec 86.026052 11.603062 xy 1500.3 2443.2
+night 2 share of the region with usable pixels 0.934
+  one-night source E,N 29.4 12.0 to nearest orbit 0.0 S/N 43.9 mag 21.88 ra dec 85.970527 11.609588 xy 1407.8 1696.6
+TARGET pairs: 1 one-night sources in the boxes [6, 3]
+  PAIR residual 0.37 [(86.019691, 11.598425, 46.8, 21.91), (85.970527, 11.609588, 43.9, 21.88)]

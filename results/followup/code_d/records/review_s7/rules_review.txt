@@ -1,0 +1,19 @@
+Reviewer rules, written 14:32 UTC 24 Dec 2026, before any ZTF pixel, any ZTF image list, or any DECam pixel not named in the worker's report was opened by me.
+Orbit for all predictions: my own fit (code/rorb.py) to the 11 DECam places of the worker's json. No ZTF data in it.
+
+R-A. ZTF, seasons the worker did not use (after day 1500 = after 28 Feb 2023): season 2023-24 (1 Sep 2023 to 31 May 2024), 2024-25, 2025-26 if IRSA lists public images.
+  Images: scimrefdiffimg, list from IRSA, g r i, maglimit >= 20.3, infobits 0. Per image: difference cutout, smoothed with a Gaussian of the listed seeing,
+  value at the predicted place divided by the robust scatter of the smoothed cutout = z_i. Weight w_i = (flux for mag 22.5 from magzp) / scatter_i, capped at 5 times the median weight.
+  Statistic: S = sum(w_i z_i) / sqrt(sum(w_i^2)) at the exact predicted place. No search over orbits or offsets.
+  Control: the same sum at 400 rigid offsets, 10" to 45" from the track (inside the same cutouts).
+  PASS for the primary test (all three seasons together): S >= 4.0 and S higher than all 400 controls (p < 0.0025). Each season is also reported alone; a season alone does not decide.
+  If S < 2 and a made-up source of r 22.5 added at an offset track gives S >= 4, this counts against the object.
+R-B. ZTF, the block the worker's result rests on (day 200 to 560): same statistic with my code. Reported: S, the controls, S without nights of 6 or more images,
+  and the map of S around the track. A real object gives a point at offset (0,0) within 1", width like the seeing, in both halves of the nights.
+  If the peak of the map lies more than 1.5" from (0,0), or S without the dense nights is below 4, I call the ZTF evidence not shown.
+R-C. DECam exposures in the Legacy viewer layers ls-dr10 / ls-dr11 on dates the worker did not use (found by scanning the track): 
+  forced aperture (radius 0.75 FWHM) S/N, best of the place and 8 points 0.26" around it. A detection needs S/N >= 4.5, fewer than 1% of 500 random clean places in the cutout as high,
+  and S/N < 3 at that place in images of other nights. Images where the worker's source list or pixels were used do not count as new.
+  An image counts as a miss only if a made-up star of the brightness seen in the 2018 images of the same band would give S/N >= 6.
+R-D. Subset orbit: fit only 17 Oct 2018 to 28 Jan 2019 (6 places) and predict the other 5; also 2017-2019 -> 2015 and 2024. Report along-track and cross-track misses in arcsec and in sigma.
+  The object claim fails if any cross-track miss exceeds 3.5 sigma, or the joint chi2 probability of all 11 places is below 0.001.

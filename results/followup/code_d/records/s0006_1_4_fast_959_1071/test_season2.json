@@ -1,0 +1,30 @@
+{
+ "images": 91,
+ "days": [
+  260.8,
+  462.5
+ ],
+ "sn": 11.14,
+ "offset": [
+  0.0,
+  0.0
+ ],
+ "shifted_median": 3.62,
+ "shifted_max": 8.6,
+ "p": 0.0033,
+ "positive_share": 0.86,
+ "largest_weight": 0.034,
+ "mags": {
+  "zg": [
+   51,
+   22.92,
+   5.9
+  ],
+  "zr": [
+   40,
+   22.13,
+   9.5
+  ]
+ },
+ "best_single": 3.6
+}

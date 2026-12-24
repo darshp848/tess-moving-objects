@@ -5,6 +5,7 @@
 ## Sources, downloaded 24 December 2026
 - Minor Planet Center `MPCORB.DAT` of 23 December 2026: 1,603,515 orbits, 367,249 of them with an orbit reference from MPEC 2026-V to 2026-Y. `DAILY.DAT` and `Distant.txt` add nothing to it.
 - JPL comets: 3,574 with an epoch within 60 years of 2021.
+- Credit for `supp.json.gz`: SkyDex contributors (github.com/macrogrants/skydex, CC BY 4.0), with the GCT list of G. Cerati; F. Giorgi, Zenodo 25157200 (CC BY 4.0); JPL SBDB. Columns were renamed and rows merged; nothing else was changed.
 - `supp.json` (a copy is in `supp.json.gz`), 3,117 orbits reported recently, many without a designation: SkyDex (with the GCT list), Giorgi (Zenodo 25157200), DTN0001, DTN0002, P9c0002, and 24 objects that JPL lists and the MPC file lacks. For 688 of them the place along the orbit was not published, so the whole orbit is compared with the track.
 - MPC isolated tracklets, July 2018 to October 2021: 500,825 tracklets.
 - Moons of the outer planets, from JPL Horizons, when a track is within 6 deg of the planet.

@@ -1,0 +1,63 @@
+{
+ "window": [
+  -32.0,
+  32.0
+ ],
+ "listed": 19,
+ "used": 17,
+ "filters": {
+  "zg": 9,
+  "zr": 8,
+  "zi": 0
+ },
+ "pad": 91,
+ "tracks": 193,
+ "kept_sn": [
+  0.92,
+  0.95
+ ],
+ "cloud_at_mid": [
+  5.3
+ ],
+ "controls": 288,
+ "off_median": 4.78,
+ "off_top": [
+  8.09,
+  8.21,
+  8.25
+ ],
+ "depth5": 21.73,
+ "dropped": [
+  [
+   "20181229478993",
+   "https://irsa.ipac.caltech.edu/"
+  ],
+  [
+   "20190128170683",
+   "noise scale 1.95"
+  ]
+ ],
+ "injected": {
+  "21.0": {
+   "median_sn": 9.0,
+   "found": 0.76
+  },
+  "21.3": {
+   "median_sn": 7.3,
+   "found": 0.04
+  },
+  "21.6": {
+   "median_sn": 6.2,
+   "found": 0.04
+  },
+  "21.9": {
+   "median_sn": 5.0,
+   "found": 0.0
+  },
+  "22.2": {
+   "median_sn": 5.0,
+   "found": 0.0
+  }
+ },
+ "seconds": 106
+}

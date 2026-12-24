@@ -1,0 +1,53 @@
+{
+ "window": [
+  -32.0,
+  32.0
+ ],
+ "listed": 33,
+ "used": 31,
+ "filters": {
+  "zg": 13,
+  "zr": 18,
+  "zi": 0
+ },
+ "pad": 283,
+ "tracks": 7339,
+ "controls": 360,
+ "off_median": 5.5,
+ "off_max": 7.06,
+ "off_second": 6.82,
+ "depth5": 22.28,
+ "dropped": [
+  [
+   "20181203339433",
+   "mostly blank"
+  ],
+  [
+   "20181213249919",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1213/249919/ztf_201"
+  ]
+ ],
+ "injected": {
+  "21.0": {
+   "median_sn": 16.7,
+   "found": 1.0
+  },
+  "21.3": {
+   "median_sn": 12.9,
+   "found": 1.0
+  },
+  "21.6": {
+   "median_sn": 10.0,
+   "found": 1.0
+  },
+  "21.9": {
+   "median_sn": 7.8,
+   "found": 0.88
+  },
+  "22.2": {
+   "median_sn": 6.8,
+   "found": 0.52
+  }
+ },
+ "seconds": 147
+}

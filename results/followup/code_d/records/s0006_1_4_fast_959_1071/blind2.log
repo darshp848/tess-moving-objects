@@ -1,0 +1,26 @@
+images 16 pad 60 1 s
+  orbits 20000 tracks 8872
+  orbits 40000 tracks 12622
+  orbits 60000 tracks 15193
+  orbits 80000 tracks 17111
+  orbits 100000 tracks 18707
+  orbits 120000 tracks 19984
+tracks 19953 share of S/N kept for fresh orbits, 5/50 %: [0.78 0.88] 6 s
+{"window": [-16.5, 16.8], "listed": 19, "used": 16, "filters": {"zg": 9, "zr": 7, "zi": 0}, "pad": 60, "tracks": 19953, "kept_sn": [0.78, 0.88], "cloud_at_mid": [7.7], "controls": 288, "off_median": 5.31, "off_top": [6.9, 7.28, 7.35], "depth5": 21.99, "dropped": [["20181213249919", "https://irsa.ipac.caltech.edu/"], ["20190110209826", "noise scale 1.62"], ["20190112227569", "noise scale 1.85"]]}
+  injected 21.3 {'median_sn': 8.5, 'found': 0.88} 89 s
+  injected 21.6 {'median_sn': 7.1, 'found': 0.4} 99 s
+  injected 21.9 {'median_sn': 6.1, 'found': 0.0} 111 s
+  injected 22.2 {'median_sn': 5.2, 'found': 0.0} 121 s
+images 19 pad 99 44 s
+  orbits 20000 tracks 13866
+  orbits 40000 tracks 22429
+  orbits 60000 tracks 28971
+  orbits 80000 tracks 34180
+  orbits 100000 tracks 38639
+  orbits 120000 tracks 42514
+tracks 42494 share of S/N kept for fresh orbits, 5/50 %: [0.7  0.87] 48 s
+{"window": [-24.0, 16.8], "listed": 22, "used": 19, "filters": {"zg": 10, "zr": 9, "zi": 0}, "pad": 99, "tracks": 42494, "kept_sn": [0.7, 0.87], "cloud_at_mid": [7.7], "controls": 288, "off_median": 5.7, "off_top": [7.24, 7.33, 7.39], "depth5": 22.14, "dropped": [["20181203339433", "mostly blank"], ["20181213249919", "https://irsa.ipac.caltech.edu/"], ["20190112227569", "noise scale 1.77"]]}
+  injected 21.3 {'median_sn': 9.7, 'found': 0.96} 201 s
+  injected 21.6 {'median_sn': 7.7, 'found': 0.68} 221 s
+  injected 21.9 {'median_sn': 6.3, 'found': 0.08} 244 s
+  injected 22.2 {'median_sn': 5.6, 'found': 0.04} 267 s

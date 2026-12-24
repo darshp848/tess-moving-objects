@@ -1,0 +1,55 @@
+images 17 pad 91 1 s
+  orbits 20000 tracks 140
+  orbits 40000 tracks 167
+  orbits 60000 tracks 180
+  orbits 80000 tracks 186
+  orbits 100000 tracks 190
+  orbits 120000 tracks 194
+tracks 193 share of S/N kept for fresh orbits, 5/50 %: [0.92 0.95] 7 s
+{"window": [-32.0, 32.0], "listed": 19, "used": 17, "filters": {"zg": 9, "zr": 8, "zi": 0}, "pad": 91, "tracks": 193, "kept_sn": [0.92, 0.95], "cloud_at_mid": [5.3], "controls": 288, "off_median": 4.78, "off_top": [8.09, 8.21, 8.25], "depth5": 21.73, "dropped": [["20181229478993", "https://irsa.ipac.caltech.edu/"], ["20190128170683", "noise scale 1.95"]], "sn": 4.24, "p": 0.8547, "offset": [11, -3], "r_mag": 21.94, "per_image": [["20181220401748", "zr", -30.99, 0.0, 0.0], ["20181220495972", "zg", -30.89, 0.0, 0.0], ["20181223515694", "zg", -27.87, 0.0, 0.0], ["20190112261551", "zg", -8.13, 0.5, 0.059], ["20190123456262", "zg", 3.07, -1.8, 0.004], ["20190126234387", "zg", 5.85, 0.9, 0.016], ["20190126289282", "zr", 5.9, 0.6, 0.019], ["20190209227986", "zr", 19.84, 3.0, 0.156], ["20190209228449", "zr", 19.84, -0.7, 0.155], ["20190209234919", "zg", 19.85, 0.8, 0.127], ["20190209235382", "zg", 19.85, 2.6, 0.145], ["20190212226447", "zr", 22.84, 2.0, 0.133], ["20190212227813", "zr", 22.84, 2.0, 0.154], ["20190220227361", "zr", 30.84, 0.6, 0.017], ["20190220234132", "zg", 30.85, -0.1, 0.003], ["20190220251794", "zg", 30.86, 0.4, 0.006], ["20190220315174", "zr", 30.93, 2.7, 0.007]], "track_xy": [[332, 332, 339, 355, 353, 353, 353, 356, 356, 356, 356, 358, 358, 370, 370, 370, 370], [363, 362, 356, 337, 343, 346, 346, 370, 370, 370, 370, 377, 377, 399, 399, 399, 399]]}
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs2.py", line 72, in <module>
+    if __name__ == '__main__': main()
+                               ~~~~^^
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs2.py", line 26, in main
+    if a.known: S = known_cloud(S, a.known)
+                    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs.py", line 28, in known_cloud
+    fr = S['frame']; T = 2457000 + fr['t0']; b = state(des, T); s, sv = [z[0] for z in known.sun_state(T)]; R0, V0 = fr['R0'], fr['V0']
+                                                 ~~~~~^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs.py", line 23, in state
+    return np.array([float(v) for v in t.split('$$SOE')[1].split('$$EOE')[0].split(',')[2:8]])
+                                       ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs2.py", line 72, in <module>
+    if __name__ == '__main__': main()
+                               ~~~~^^
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs2.py", line 26, in main
+    if a.known: S = known_cloud(S, a.known)
+                    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs.py", line 28, in known_cloud
+    fr = S['frame']; T = 2457000 + fr['t0']; b = state(des, T); s, sv = [z[0] for z in known.sun_state(T)]; R0, V0 = fr['R0'], fr['V0']
+                                                 ~~~~~^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_d/s7/zs.py", line 23, in state
+    return np.array([float(v) for v in t.split('$$SOE')[1].split('$$EOE')[0].split(',')[2:8]])
+                                       ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+images 4 pad 18 1 s
+  orbits 20000 tracks 110
+  orbits 40000 tracks 122
+  orbits 60000 tracks 133
+  orbits 80000 tracks 142
+  orbits 100000 tracks 148
+  orbits 120000 tracks 151
+tracks 151 share of S/N kept for fresh orbits, 5/50 %: [0.82 0.93] 6 s
+{"window": [-16.0, 16.0], "listed": 5, "used": 4, "filters": {"zg": 3, "zr": 1, "zi": 0}, "pad": 18, "tracks": 151, "kept_sn": [0.82, 0.93], "cloud_at_mid": [5.3], "controls": 288, "off_median": 3.81, "off_top": [9.39, 9.62, 9.65], "depth5": 20.59, "dropped": [["20190128170683", "noise scale 1.80"]], "sn": 3.66, "p": 0.5675, "offset": [-10, -9], "r_mag": 21.0, "per_image": [["20190112261551", "zg", -8.13, 2.4, 0.37], ["20190123456262", "zg", 3.07, 0.5, 0.033], ["20190126234387", "zg", 5.85, 0.5, 0.217], ["20190126289282", "zr", 5.9, 3.0, 0.38]], "track_xy": [[256, 261, 263, 263], [266, 259, 258, 258]]}
+images 22 pad 143 1 s
+  orbits 20000 tracks 1563
+  orbits 40000 tracks 1920
+  orbits 60000 tracks 2136
+  orbits 80000 tracks 2296
+  orbits 100000 tracks 2410
+  orbits 120000 tracks 2522
+tracks 2517 share of S/N kept for fresh orbits, 5/50 %: [0.81 0.91] 5 s
+{"window": [-45.0, 45.0], "listed": 24, "used": 22, "filters": {"zg": 10, "zr": 12, "zi": 0}, "pad": 143, "tracks": 2517, "kept_sn": [0.81, 0.91], "cloud_at_mid": [5.3], "controls": 288, "off_median": 5.62, "off_top": [7.92, 7.96, 8.4], "depth5": 21.98, "dropped": [["20181229478993", "noise scale 1.66"], ["20190128170683", "noise scale 1.82"]], "sn": 5.23, "p": 0.782, "offset": [-4, 7], "r_mag": 22.1, "per_image": [["20181213485312", "zr", -37.9, 1.2, 0.081], ["20181213528924", "zg", -37.86, 2.6, 0.052], ["20181216477639", "zr", -34.91, 0.8, 0.073], ["20181220401748", "zr", -30.99, -0.2, 0.043], ["20181220495972", "zg", -30.89, 1.3, 0.015], ["20181223515694", "zg", -27.87, 0.5, 0.004], ["20190112261551", "zg", -8.13, -0.1, 0.031], ["20190123456262", "zg", 3.07, -0.3, 0.002], ["20190126234387", "zg", 5.85, 2.5, 0.007], ["20190126289282", "zr", 5.9, 1.4, 0.01], ["20190209227986", "zr", 19.84, 1.4, 0.087], ["20190209228449", "zr", 19.84, 1.9, 0.095], ["20190209234919", "zg", 19.85, 1.0, 0.057], ["20190209235382", "zg", 19.85, 2.6, 0.086], ["20190212226447", "zr", 22.84, 1.7, 0.064], ["20190212227813", "zr", 22.84, 0.6, 0.077], ["20190220227361", "zr", 30.84, 0.3, 0.007], ["20190220234132", "zg", 30.85, 1.0, 0.001], ["20190220251794", "zg", 30.86, 1.6, 0.003], ["20190220315174", "zr", 30.93, 1.3, 0.003], ["20190226257859", "zr", 36.87, 2.1, 0.091], ["20190305190799", "zr", 43.8, 0.5, 0.11]], "track_xy": [[334, 335, 349, 365, 365, 374, 394, 390, 389, 389, 396, 396, 396, 396, 401, 401, 424, 424, 424, 424, 452, 498], [488, 488, 472, 454, 454, 442, 401, 405, 409, 409, 441, 441, 441, 441, 451, 451, 481, 481, 481, 481, 506, 538]]}

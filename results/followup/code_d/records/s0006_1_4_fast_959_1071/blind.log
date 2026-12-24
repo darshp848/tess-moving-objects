@@ -1,0 +1,12 @@
+  image 0/19
+  image 10/19
+{"window": [-16.5, 16.8], "listed": 19, "used": 16, "filters": {"zg": 9, "zr": 7, "zi": 0}, "pad": 60, "tracks": 7326, "controls": 360, "off_median": 5.03, "off_max": 6.8, "off_second": 6.75, "depth5": 22.06, "dropped": [["20181213249919", "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1213/249919/ztf_201"], ["20190110209826", "noise scale 1.63"], ["20190112227569", "noise scale 1.98"]], "injected": {"21.0": {"median_sn": 12.9, "found": 1.0}, "21.3": {"median_sn": 9.9, "found": 1.0}, "21.6": {"median_sn": 8.4, "found": 0.84}, "21.9": {"median_sn": 6.0, "found": 0.2}, "22.2": {"median_sn": 5.4, "found": 0.0}}, "seconds": 100}
+  image 0/22
+  image 10/22
+  image 20/22
+{"window": [-24.0, 16.8], "listed": 22, "used": 18, "filters": {"zg": 9, "zr": 9, "zi": 0}, "pad": 99, "tracks": 7331, "controls": 360, "off_median": 5.14, "off_max": 6.64, "off_second": 6.51, "depth5": 22.18, "dropped": [["20181203339433", "mostly blank"], ["20181213249919", "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1213/249919/ztf_201"], ["20190110209826", "noise scale 1.64"], ["20190112227569", "noise scale 1.89"]], "injected": {"21.0": {"median_sn": 14.6, "found": 1.0}, "21.3": {"median_sn": 11.6, "found": 1.0}, "21.6": {"median_sn": 8.8, "found": 1.0}, "21.9": {"median_sn": 6.7, "found": 0.6}, "22.2": {"median_sn": 5.3, "found": 0.16}}, "seconds": 106}
+  image 0/33
+  image 10/33
+  image 20/33
+  image 30/33
+{"window": [-32.0, 32.0], "listed": 33, "used": 31, "filters": {"zg": 13, "zr": 18, "zi": 0}, "pad": 283, "tracks": 7339, "controls": 360, "off_median": 5.5, "off_max": 7.06, "off_second": 6.82, "depth5": 22.28, "dropped": [["20181203339433", "mostly blank"], ["20181213249919", "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1213/249919/ztf_201"]], "injected": {"21.0": {"median_sn": 16.7, "found": 1.0}, "21.3": {"median_sn": 12.9, "found": 1.0}, "21.6": {"median_sn": 10.0, "found": 1.0}, "21.9": {"median_sn": 7.8, "found": 0.88}, "22.2": {"median_sn": 6.8, "found": 0.52}}, "seconds": 147}
