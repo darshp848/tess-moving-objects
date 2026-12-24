@@ -1,6 +1,6 @@
 # Findings and how uncertain they are
 
-State of 24 December 2026, 15:55 UTC. The search was still running, so branches may hold newer results. Source for every line: `results/OBJECTS.md` on branch `lead`, unless another file is named.
+State of 24 December 2026, 15:30 UTC. The search was still running, so branches may hold newer results. Source for every line: `results/OBJECTS.md` on branch `lead`, unless another file is named.
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI, reviews and advice). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots. GPT-6.3 Astra checked this page against the records and its corrections are in.
 
