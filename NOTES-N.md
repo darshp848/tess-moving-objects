@@ -1,0 +1,4 @@
+- Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
+- Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
+- Nothing heavy runs beside a field: workers C and E lost fields to a full memory that way.
+- Results go to `results/part-c/`. Known-object checks belong to session K, follow-up to F, G and the lead.
