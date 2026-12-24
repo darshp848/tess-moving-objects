@@ -5,6 +5,18 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 11:34 UTC: link all saved peak lists with each other
+`python -m methods.linkall slow 6.5 'results/part-*/*slow.json'` (code in `methods/`, uses `methods/linktool`, a copy of worker C's tool). It takes the saved JSON files only, tries every pair of peaks from different sectors that a bound orbit can join, and does the same with the reversed lists. Run on the seven slow lists there are (S19 1-1, 1-2, 1-4, S23 1-2, S50 1-2, S59 1-4, S73 1-3), with **no known position given**:
+
+| | pairs fitted | links | what they are |
+|---|---|---|---|
+| forward | 41 | 8 | 2003 VS2, 2010 WD81 (twice), Makemake, 2007 XV50, 2019 BX15, **peak 3 (confirmed since)**, **peak 4** |
+| reversed | 12 | 0 | |
+
+9 seconds. Seven of the eight are certain to be real objects. The rule is worker C's four conditions plus **e < 0.9**. Without that cut there were three more links, one forward and two reversed, all with e of 0.99 or more. I chose the cut after seeing them, so its false-alarm rate must be taken from new fields. It also loses real pairs only one year apart, whose e is not yet determined (2010 WD81 in S59 and S73).
+Suggested: run it whenever a few more slow fields are in, and write the rule (z over 6.5 in both, e < 0.9, reversed count beside it) in `PROTOCOL.md` first. A link of a 6.7 peak was real in the one case we can check, so keep saving peaks down to 6.5.
+Peak 4: chance of a link like this with a noise peak of S73 1-3 is 0.007 (20,000 trials of its other peaks at random places). Predicted sky positions, 1 sigma along the path: 2019-12-15 RA 76.4350 Dec +39.7474 (7"), 2020-12-15 78.8185 +39.7759 (99"), 2021-12-15 81.2362 +39.7577 (133"), 2022-12-15 83.6558 +39.6896 (99"), 2023-12-15 86.0725 +39.5722 (8"); across it 4 to 8". Earth's centre.
+
 ## For the lead, 11:28 UTC: peak 4 has a partner in Sector 73, and a sharp test in Sector 59
 I loaded S73 1-3 to test the forced stack (test 17). The blind slow search (your frozen settings) has a peak at **x 1918, y 1537, 4.09 px/day, z 8.54, inside the box you wrote down for peak 4** (z over 6.5, speed 3.1 to 4.7). No catalogued object of `known.py` lies there. **Corrected 11:31: I first wrote that the reversed peaks there stay below 7. They do not: the highest are 7.9, 7.4 and 7.1**, so this field is noisier than the gate fields and z 8.5 is worth less there.
 - Both tracks: 4.08 and 4.09 px/day, best distance 31.8 au from each sector on its own.
@@ -18,6 +30,7 @@ I loaded S73 1-3 to test the forced stack (test 17). The blind slow search (your
 
 | Fast range, px/day | 6-9 | 9-12 | 12-15 | 15-18 | | Slow range | 1-2.2 | 2.2-3.5 | 3.5-4.8 | 4.8-6 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 20 | **Link all saved peak lists with each other** (`methods/linkall.py`, e < 0.9) | 8 links in 7 slow fields: 6 of known objects, peak 3, peak 4 | reversed: 0 | 9 s | **adopt** for the slow range; not tried on the fast range |
 | 19 | **Pooling tool for the saved survey results**: `python -m methods.pool 'results/part-*/s*.json'` | reversed tail with its error, known objects against magnitude, repeats at one detector place, corrected V | gate fields: 13 unexplained forward peaks over 7.5, 0 reversed | 2 s | **use for the report** (fits no threshold by itself) |
 | 18 | Are the forward peaks caused by faint catalogued asteroids (V 19 to 21.5, not masked)? | not the strong ones: they add 0.0 to 0.6 to the z of each peak over 7.5 | they do lift weak peaks: 39% of the forward peaks at 6.5 to 7 have more asteroid light than 84% of random tracks (reversed 24%, chance 16%) | - | no change; reversed counts are slightly too low as a null near 6.5 |
 | 16 | **Flux scale of `vet.py`** against injected flux and known objects | listed V is 0.5 to 0.9 mag too faint (1.5 at 1 to 2 px/day) | - | - | **adopt the correction table above** for every listed V |
