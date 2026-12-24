@@ -20,14 +20,15 @@
  "s0043_4_3_slow_rev_504_685": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_779_1081": "Probably chance: crowded field, 5 forward against 6 reversed",
  "s0043_4_3_slow_rev_36_464": "Probably chance: crowded field, 5 forward against 6 reversed",
- "s0009_1_1_fast_fwd_313_693": "**Star-like, steady growth, equal in both orbits (S/N 7.0 and 7.0), all eight segments positive.** RA 152.5241, Dec -16.2913, 158.6\"/day toward 285 deg. No match in the pipeline list. For session K and the linker",
- "s0009_1_1_fast_fwd_596_1830": "Drop: long smear, star residue in the first part",
- "s0009_1_1_fast_fwd_1353_1163": "Drop: a bright moving source crosses the track near day 1562 and gives most of the S/N",
+ "s0009_1_1_fast_fwd_313_693": "**Star-like, steady growth, equal in both orbits (S/N 7.0 and 7.0), all eight segments positive.** RA 152.5241, Dec -16.2913, 158.6\"/day toward 285 deg. No match in the pipeline list. For session K and the linker. No catalogued asteroid to V 22.5 crosses its path",
+ "s0009_1_1_fast_fwd_596_1830": "Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px",
+ "s0009_1_1_fast_fwd_1353_1163": "**Drop: asteroid (32451) 2000 SP25, V 19.3, lies on the path for 0.6 days** near day 1562 and gives most of the S/N",
  "s0009_1_1_fast_fwd_932_1085": "An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance",
  "s0008_1_2_fast_fwd_443_537": "Uneven: the first four parts hold broad light beside the track. Weak. For session K",
  "s0008_1_2_fast_fwd_495_1452": "Star-like, growth in both orbits, no star residue seen. But a reversed peak of 7.5 in this field looks the same. For session K and the linker",
  "s0008_1_2_fast_fwd_494_1452": "Star-like, growth in both orbits, no star residue seen. But a reversed peak of 7.5 in this field looks the same. For session K and the linker",
  "s0008_1_2_fast_fwd_1052_70": "Star-like but weak, growth in both orbits. For session K and the linker",
- "s0008_1_2_fast_rev_1703_1759": "Looks like a point source with steady growth: what chance can give at this level",
- "s0008_1_2_slow_rev_1260_1152": "Uneven: two single bins of S/N 10 and 6"
+ "s0008_1_2_fast_rev_1703_1759": "Looks like a point source with steady growth: what chance can give at this level. Two faint asteroids cross its path for 0.1 days",
+ "s0008_1_2_slow_rev_1260_1152": "Uneven: two single bins of S/N 10 and 6",
+ "s0045_4_2_slow_rev_340_696": "Stretched along the detector column, near a bright star"
 }

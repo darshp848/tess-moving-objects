@@ -4,6 +4,12 @@
 - **S43 4-3, slow range, says little.** The field is crowded and gives as many peaks backward as forward. (463368) Eurytus, V 21.2, was not found there. The peak it was meant to test (S6 1-4 fast, 960, 1072) stays open.
 - My driver leaves out fields of Sectors 56 and later that the linker names. The pipeline's own list of known objects ends at Sector 55, and one such field takes about 45 minutes here.
 
+- **The reversed count is not a fair measure of chance in the fast range.** The review session found that crossing asteroids lift forward tracks at 14 px/day and more, but not reversed ones (`ALERT-FABLE.md` on `fable-review`). Its rate from shuffled images is about 1.2 false forward peaks per field at z 7.5 or more. So the surplus of forward over reversed peaks above must not be read as real objects, and no fast peak under about z 9 is called strong here. In the slow range the reversed count is fair as far as that session tested.
+
+## Asteroids that cross the fast peaks
+
+`results/part-c/cross_n.csv` lists, for each fast peak of z 7.5 or more, the catalogued asteroids to V 22.5 within 1.5 px of its path (code `tools/n/cross.py`, method of the review session). What they explain is in the notes above.
+
 ## Not checked
 
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
