@@ -183,6 +183,31 @@ def exposures(el, start, stop):
     return out
 
 
+def ztf_irsa(el, start, stop, step=3.):
+    """ZTF exposures from IRSA itself, one query per time block at the predicted place. CADC misses some."""
+    t = np.arange(start + step / 2, stop, step); ra, dec, _ = ephem(el, t, 'ztf'); miss = []
+    def one(i):
+        for k in range(4):
+            try:
+                x = get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', dict(POS=f'{ra[i]:.5f},{dec[i]:.5f}', ct='csv',
+                        WHERE=f'obsjd>{t[i] - step / 2 + 2400000.5:.4f} AND obsjd<{t[i] + step / 2 + 2400000.5:.4f}'), timeout=30, tries=1).text
+                return list(csv.DictReader(io.StringIO(x)))
+            except Exception: time.sleep(2 * k + 1)
+        miss.append(float(t[i])); return []
+    out = {}
+    with cf.ThreadPoolExecutor(6) as ex:
+        for l in ex.map(one, range(len(t))):
+            for q in l:
+                if int(q['infobits']) >= 33554432: continue            # unusable by ZTF's own flag
+                n = f"ztf_{q['filefracday']}_{int(q['field']):06d}_{q['filtercode']}_c{int(q['ccdid']):02d}_{q['imgtypecode']}_q{q['qid']}_sciimg"
+                out[n] = dict(archive='ztf', image=n, mjd=float(q['obsjd']) - 2400000.5 + float(q['exptime']) / 172800, filt=q['filtercode'], exptime=float(q['exptime']), maglim=float(q['maglimit']))
+    if miss: print(f'  IRSA gave no answer for {len(miss)} of {len(t)} time blocks', flush=True)
+    r = sorted(out.values(), key=lambda q: q['mjd'])
+    if r:
+        for q, a, d in zip(r, *ephem(el, [q['mjd'] for q in r], 'ztf')[:2]): q.update(ra=float(a), dec=float(d))
+    return r
+
+
 def exposures_known(name, start, stop, step=800.):
     """Known object: osculating elements per time block, then positions from Horizons."""
     n = max(1, math.ceil((stop - start) / step)); e = np.linspace(start, stop, n + 1)

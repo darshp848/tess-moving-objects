@@ -7,7 +7,7 @@ position error is compared with the best S/N in same-sized regions elsewhere in 
 """
 import argparse, concurrent.futures as cf, io, json, math, os, re, sys, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from archives import get, exposures, search_motion, orbit_from_motion, family, ephem, jpl_radec
+from archives import get, ztf_irsa, search_motion, orbit_from_motion, family, ephem, jpl_radec
 from astropy.io import fits
 from astropy.wcs import WCS
 from scipy.ndimage import map_coordinates, shift, uniform_filter
@@ -69,10 +69,9 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
         rows, _ = search_motion(ra, dec, mjd, rate, pa, None, days)
         fine = family(ra, dec, mjd, rate, pa, np.geomspace(rlim[0], rlim[1], 400))
     else:                                      # orbits supplied by the caller (peak_check.py): list of (distance, elements)
-        rows = {}
-        for i in np.unique(np.linspace(0, len(fine) - 1, 5).astype(int)):
-            for x in exposures(fine[i][1], mjd - days, mjd + days): rows.setdefault((x['archive'], x['image']), x)
-        rows = sorted(rows.values(), key=lambda x: x['mjd'])
+        import hashlib, pickle; CACHE = os.path.join(os.path.expanduser("~"), ".cache", "ztflist"); os.makedirs(CACHE, exist_ok=True); key = f"{CACHE}/{hashlib.md5(json.dumps([fine[len(fine) // 2][1], days], sort_keys=True, default=float).encode()).hexdigest()}.pkl"
+        if os.path.exists(key): rows = pickle.load(open(key, 'rb'))
+        else: rows = ztf_irsa(fine[len(fine) // 2][1], mjd - days, mjd + days); pickle.dump(rows, open(key, 'wb'))
     rows = [x for x in rows if x['archive'] == 'ztf']
     rows = [x for x in rows if abs(x['mjd'] - mjd) >= gap][skip[0]::skip[1]]
     if len(rows) < 3: return dict(n=len(rows), note='fewer than 3 images')
