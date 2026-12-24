@@ -1,0 +1,8 @@
+import det,pix,numpy as np; from scipy.ndimage import gaussian_filter,maximum_filter,median_filter,uniform_filter,zoom; from scipy.spatial import cKDTree
+def prep(a):
+    a=np.array(a,float); bad=~np.isfinite(a)|(a<=0)|(a>45000); ny,nx=a.shape; B=np.median(np.where(bad,np.nanmedian(a),a)[:ny//4*4,:nx//4*4].reshape(ny//4,4,nx//4,4).swapaxes(1,2).reshape(ny//4,nx//4,16),-1); m=median_filter(B,11); M=zoom(m,4,order=1); M=np.pad(M,((0,ny-M.shape[0]),(0,nx-M.shape[1])),mode='edge'); return np.where(bad,0,a-M),bad
+def detect(y,cc,smin=5.,F=None,a=None,sg=None):
+    A,w,hd=pix.ccd(y,cc); a,bad=prep(A if a is None else a); sg=sg or pix.seeing(np.nan_to_num(np.array(A,float))); G=gaussian_filter(a,sg)
+    b=64; ny,nx=G.shape; n=np.array([[1.48*np.median(abs(G[i:i+b:3,j:j+b:3]-np.median(G[i:i+b:3,j:j+b:3]))) for j in range(0,nx-b//2,b)] for i in range(0,ny-b//2,b)]); n=np.maximum(median_filter(n,3),1e-3); sd=np.kron(n,np.ones((b,b))); sd=np.pad(sd,((0,max(0,ny-sd.shape[0])),(0,max(0,nx-sd.shape[1]))),mode='edge')[:ny,:nx]; H=gaussian_filter(a,sg/2)/sd; H2=gaussian_filter(a,sg*1.6)/sd; G=G/sd
+    pk=(G==maximum_filter(G,5))&(G>=smin); r,k=np.where(pk); R,De=w.all_pix2world(k,r,0); sh=H[r,k]/G[r,k]; wd=H2[r,k]/G[r,k]; cd=np.cos(np.radians(De.mean())); near=cKDTree(np.c_[F[:,0]*cd,F[:,1]]).query(np.c_[R*cd,De])[0]*3600 if F is not None else np.full(len(R),99.); s=G[r,k]; st=(s>20)&(s<200)&(near<.5)
+    return dict(ra=R,dec=De,sn=s,flux=s*sd[r,k],sharp=sh/np.median(sh[st]),wide=wd/np.median(wd[st]),mask=uniform_filter(bad.astype(float),9)[r,k],sig=sg,x=k,y=r,sd=sd[r,k],near=near,nst=int(st.sum()),sdmap=n)

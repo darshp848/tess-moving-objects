@@ -42,3 +42,31 @@ fwd OMEGA.2019-03-18T09:20:17.177 g RA 215.27550 Dec -30.51376 axes 185.9 x 124.
 fwd OMEGA.2019-03-18T09:21:51.417 g RA 215.27543 Dec -30.51377 axes 185.9 x 124.1
 Processing: overscan and a sky flat made from the image itself, positions and magnitudes tied to NOIRLab Source Catalog stars. A night counts if injected sources of V 21.3 (r 21.0, g 21.8) are recovered in at least 60% of the places of the cloud.
 Step 1: S/N >= 5 in one exposure and >= 4 in the other of the pair within 1 arcsec, star-like, no NSC DR2 object of other nights within 1 arcsec; magnitude r 20.2 to 21.8, g 20.8 to 22.6. Step 2, pass: such sources on at least two nights that fit one bound orbit with the TESS track (chi2 p > 0.01, 0.3 arcsec per position, 8 arcsec per TESS point), then S/N >= 5 at the predicted place on the third night or in a DECam image of February, unless a star or gap is there. Chance rate: 40 shifted clouds. The forward cloud gets the same test.
+
+Thu Dec 24 14:56:01 UTC 2026
+JOINT FIT of S11 (973.4, 1831.6) z 27.0 and S37 1-2 (375.5, 1525.5) z 23.4, N-body, 8 arcsec per path point (18 points), e not limited:
+sigma 8.0 chi2 2.92 for 36 numbers, 6 parameters, p 1.000 starts [2.9, 2.9, 2.9, 2.9]
+   value, 2.5, 16, 84, 97.5%: {'q': (16.712, 16.612, 16.66, 16.757, 16.806), 'e': (1.004, 0.989, 0.996, 1.013, 1.022), 'i': (151.403, 151.391, 151.397, 151.408, 151.414), 'node': (70.328, 70.309, 70.319, 70.337, 70.347), 'peri': (189.071, 187.949, 188.522, 189.574, 190.071), 'r': (17.512, 17.472, 17.492, 17.533, 17.551)}
+   rms residual arcsec per axis [1.3 2.9]
+   r, distance from TESS: S11 17.51 16.55, S37 18.60 17.66 predicted flux ratio S37/S11 0.77; measured 0.599/0.855 = 0.70; vr 0.0000 au/yr
+sigma 4.0 chi2 11.68 for 36 numbers, 6 parameters, p 0.999 starts [11.7, 11.7, 11.7, 11.7]
+   value, 2.5, 16, 84, 97.5%: {'q': (16.712, 16.662, 16.686, 16.735, 16.759), 'e': (1.004, 0.997, 1.0, 1.009, 1.013), 'i': (151.403, 151.397, 151.4, 151.406, 151.408), 'node': (70.328, 70.319, 70.323, 70.332, 70.337), 'peri': (189.071, 188.506, 188.796, 189.322, 189.571), 'r': (17.512, 17.492, 17.502, 17.522, 17.531)}
+   rms residual arcsec per axis [1.3 2.9]
+   r, distance from TESS: S11 17.51 16.55, S37 18.60 17.66 predicted flux ratio S37/S11 0.77; measured 0.599/0.855 = 0.70; vr 0.0000 au/yr
+peaks with z>=6.5 forward 76 in the box 1
+peaks with z>=6.5 reversed 45 in the box 2
+the S37 track moved to 60 random places in a 5.4 x 2.6 deg field: 2 give a joint orbit with p>0.001 and e<1.02
+So the two tracks fit one orbit that is parabolic within the error. The cloud of rule 1 had e < 1 as a hard limit, so this orbit lay on its edge.
+Disclosure: while testing rule 1 a star-like single-night source of 27 Feb 2019 (i 20.9, RA 216.59559 Dec -30.60713) was noted; it failed rule 1 with chi2 10.7 for the limit e < 1. It is therefore not blind for the places below, and its passing would not count as an independent image.
+RULE 3, places from the two TESS tracks only, computed before comparing them with any pixel or source list:
+c4d_190215_074213 58529.3215 g RA 217.13427 Dec -30.47826  1 sigma 21.66 x 3.13 arcsec
+c4d_190227_092325 58541.3918 i RA 216.57357 Dec -30.60036  1 sigma 19.64 x 3.10 arcsec
+c4d_190715_015718 58679.0820 z RA 207.02839 Dec -28.47922  1 sigma 14.56 x 3.43 arcsec
+c4d_190715_015919 58679.0833 z RA 207.02835 Dec -28.47919  1 sigma 14.56 x 3.43 arcsec
+OMEGA.2019-03-13T09:23:37.586 58555.3917 r RA 215.72918 Dec -30.66552  1 sigma 16.60 x 3.03 arcsec
+OMEGA.2019-03-13T09:25:06.717 58555.3927 r RA 215.72911 Dec -30.66552  1 sigma 16.60 x 3.03 arcsec
+OMEGA.2019-03-17T08:53:22.629 58559.3707 g RA 215.45524 Dec -30.66783  1 sigma 15.61 x 3.01 arcsec
+OMEGA.2019-03-17T08:54:56.729 58559.3718 g RA 215.45516 Dec -30.66783  1 sigma 15.61 x 3.01 arcsec
+OMEGA.2019-03-18T09:20:17.177 58560.3894 g RA 215.38292 Dec -30.66724  1 sigma 15.35 x 3.00 arcsec
+OMEGA.2019-03-18T09:21:51.417 58560.3905 g RA 215.38284 Dec -30.66724  1 sigma 15.35 x 3.00 arcsec
+Pass for an image: a source with S/N >= 5 inside the 95% ellipse (chi2 < 5.99, 0.2 arcsec added), S/N < 3.5 at that place on other nights, star-like or slightly wider. One orbit for all (chi2 p > 0.01). 50 shifted places. Images: an image counts if it is deep enough for V 21.7 and the place is on good pixels, not on a star. The pair of nights that passes gives 'confirmed from the ground' only if at least two nights other than 27 Feb i pass.
