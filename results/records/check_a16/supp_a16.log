@@ -1,0 +1,8 @@
+orbits 30731 [('JPL only', 27638), ('Giorgi Zenodo 25157200', 2201), ('SkyDex gct-archive-407-tnos', 509), ('SkyDex sky-hunt-itf-links-2026-12', 92), ('SkyDex archival-tnos-matched-to-rubin-designations', 61), ('SkyDex sfjc-archival-tnos', 33), ('SkyDex sfjc-archival-tno-precoveries', 16), ('SkyDex thirteen-multi-opp-archival-tno-locks-cfht-decam', 13), ('SkyDex orphan-ward-outer-solar-system-links', 12), ('SkyDex eleven-multi-opp-archival-tno-locks-cfht-decam', 11), ('SkyDex seven-eso-paranal-kids-dr5-multi-opposition-tno-locks', 7), ('SkyDex seven-live-rubin-and-archival-tno-discoveries-dec-2026', 7)]
+same plane: i within 2 deg, node within 8 deg: 2
+     {'name': '2026 GH134', 'a': 156.7085987, 'e': 0.7843221, 'i': 45.65363, 'node': 344.35208, 'peri': 239.65163, 'M': 358.20243, 'epoch': 2461200.5, 'src': 'JPL only'}
+     {'name': '2020 QF118', 'a': 5.15053012698111, 'e': 0.0168359748444115, 'i': 45.36390710184881, 'node': 342.7980910256545, 'peri': 121.5620888617214, 'M': 65.68773927837363, 'epoch': 2461200.5, 'src': 'JPL only'}
+a 17-28, e 0.20-0.46, i 25-35: 1
+     {'name': '2015 DQ249', 'a': 25.03877681360558, 'e': 0.2719727709023906, 'i': 41.90855476896812, 'node': 175.050500697914, 'peri': 338.5632091111702, 'M': 359.7616544961322, 'epoch': 2457073.5, 'src': 'JPL only'}
+q within 1.5 au of 13.44 and i within 5 deg: 0
+i within 0.5 and node within 2 deg: []

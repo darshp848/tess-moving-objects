@@ -1,20 +1,20 @@
 # Report: a blind search of TESS images for slow objects beyond Jupiter
 
-24 December 2026, 19:09 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
+24 December 2026, 19:24 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
 
 ## Answer
-The search works. It finds known distant objects without being told where they are, and objects that match no list we checked.
+The search works. It finds known distant objects blind, and objects that match no list we checked.
 
-- **Centaur A14**, a body between Jupiter and Neptune, the kind we set out to find. Thirteen single nights between 2009 and 2026, on three telescopes, show it. A second AI session measured two of them again and could not break it.
-- **Centaur A24:** eleven nights between 2014 and 2023. A second session found it again, also in 23 unused images.
-- Two more Centaurs passed: A16 in the last hour, and A29, which is weaker.
+- **Centaur A14**, a body between Jupiter and Neptune, the goal of this search. Thirteen nights, 2009 to 2026, on three telescopes show it. A second session repeated two and could not break it.
+- **Centaur A24:** eleven nights, 2014 to 2023. A second session found it again, also in 23 unused images.
+- Two more Centaurs passed in the last hours: A16 and the weaker A29.
 - Eight objects beyond Neptune also passed and match no list.
-- Many other signals are only candidates, and many of those are false.
+- Many other signals are only candidates. Many are false.
 
 "No match" means: not in the lists we read on 24 December 2026. Others may know them. "Confirmed" is our own word: at least two nights on the ground passed a rule. The owner sent 11 positions of A1 to the Minor Planet Center; there is no answer yet. Nothing else was sent.
 
 ## What was searched
-A field is one TESS camera chip (12 by 12 degrees) in one sector (about 27 days). We searched 130 fields, plus 4 test fields and 23 fields for second looks (some in one speed range only), at 6 to 18 pixels per day (fast) and 1 to 6 (slow). A pixel is 21 arcsec. List: `results/checks/fields_done.json`.
+A field is one TESS camera chip (12 by 12 degrees) in one sector (about 27 days). We searched 130 fields, plus 4 test fields and 23 fields for second looks (some in one speed range only), at 6 to 18 pixels per day (fast) and 1 to 6 (slow). List: `results/checks/fields_done.json`.
 
 Stars and bright known asteroids were removed. Then the images were added up along millions of possible orbits. The strength z of a signal is its light divided by the noise. The limit z 7.5 was set before the survey. No position of a known object was used to find anything.
 
@@ -41,7 +41,7 @@ The same search was run along paths reversed in time, where no real object can a
 | Fast, 14 and more | 158 | 26 | 18 |
 
 - **Slow:** the reversed count is a fair measure of chance.
-- **Fast, 14 pixels per day and more:** it is not, because faint asteroids lift the forward count. Shuffled images give 1.2 +- 0.4 false signals per field over the whole fast range. So most unexplained fast signals near the limit are probably false.
+- **Fast, 14 pixels per day and more:** it is not, because faint asteroids lift the forward count. Shuffled images give 1.2 +- 0.4 false signals per field over the whole fast range. So most unexplained fast signals are probably false.
 - The slow search was changed after two known objects had failed in it, and once more after the survey began. Finished fields were judged again. Fields were counted with the code version of their run.
 
 ## Objects without a match
@@ -50,7 +50,7 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 | Object | Kind; a, q (au) | Seen from the ground | Main doubt | Reviewed |
 |---|---|---|---|---|
 | **A14** | Centaur; 26.8, 14.9 | 13 nights, 2009 to 2026 | two tests failed; 8 nights rest on one program | yes |
-| A24 | Centaur; 22.2, 14.9 | 11 nights | three more nights failed their rule, but show it | yes |
+| A24 | Centaur; 22.2, 14.9 | 11 nights | three more nights failed their rule | yes |
 | A16 | Centaur; 20.6, 13.4 | 8 nights by GPT-6.3 Astra; 2 repeated here | the other six not repeated | in part |
 | A29 | Centaur; 17.6, 11.6 | 3 nights | weak second TESS peak; order of rules | yes |
 | A1 | beyond Neptune; 45.7, 38.2 | 27 nights, 2004 to 2026 | order of some rules not provable | yes |
@@ -59,14 +59,12 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 | A5 | same; 47.6, 44.5 | 16 nights | only three camera nights pass every clause | yes |
 | A13 | same; 68.8, 32.0 | 12 nights | only four of the first nine pass the blind rule | yes |
 | A11 | same; 54.3, 35.0 | 16 nights | 13 nights rest on one program | in part |
-| A19 | tilted backward (108 degrees); about 260, 20.1 | 3 nights by a written rule, 2 more seen by the reviewer, 2018 and 2019 | third night not fully blind | yes |
+| A19 | tilted backward (108 degrees); about 260, 20.1 | 3 nights by rule, 2 more seen | third night not fully blind | yes |
 | A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
 | A3, A21 | beyond Neptune | sums of many images only | no single image shows them | A21 no |
-| A8, A9, A10, A15, A17, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, not blind) | **candidates only** | partly |
+| A8 to A10, A15, A17, A18, A20, A23, A30 to A32 | mixed | at most one night (A10: two, not blind) | **candidates only** | partly |
 
-A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. A25 is too weak to judge. For A18 and A20, camera images that should show a point of light show none.
-
-**A17:** one GPT-6.3 Astra session also reports several ground nights. No Claude session has measured them.
+A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. GPT-6.3 Astra reports ground nights for A17; nobody has repeated them. A25 is too weak to judge. For A18 and A20, camera images that should show a point of light show none.
 
 Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between two sectors are often chance:** 99 pass our limit where shuffled or reversed lists give 38 to 57. Only a third sector or a ground image gives them weight.
 
@@ -95,4 +93,4 @@ Han et al. covered 1 to 6 pixels per day in 572 fields. Nguyen et al. 2024 inclu
 3. One deep image now would help most for A9 and A8.
 4. Handle faint asteroids and crowded fields better before searching more.
 
-To repeat a field: `READY.md`. Rules: `PROTOCOL.md`. Corrections: branch `checker`.
+How to repeat a field: `READY.md`. Rules: `PROTOCOL.md`.

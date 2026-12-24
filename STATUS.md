@@ -1,6 +1,6 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 19:09 UTC. **`REPORT.md` is pushed (final). The survey has ended on this machine.** Other sessions finish their last fields; numbers in the report are of 18:19 UTC.
+Updated 19:25 UTC.
 
 ## Where things stand
 **Objects: `REPORT.md` (short) and `results/OBJECTS.md` (full list with sources, last edition 18:33 UTC).** 130 survey fields, 4 test fields and 23 second-look fields are pooled in `results/pooled.json`. 11 positions of A1 (peak 3) were sent to the Minor Planet Center by the owner on 24 December 2026; no answer yet. Nothing else was sent.

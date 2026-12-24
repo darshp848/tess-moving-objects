@@ -1,0 +1,51 @@
+MPCORB orbits read 1603986 in 5 s newest last-observation date 20261224
+(1a) elements a 17.2-27.2, e 0.18-0.48, i 24.1-36.1: 1
+    a 24.96 e 0.269 i 42.03 node 175.0 peri 338.6 M 359.7 H 11.0  K15DO9Q | 2015 DQ249 | obs 23 opp 1 arc 7 days | last 20150224
+(1b) same orbit plane (i within 1 deg, node within 5 deg of 30.13, 7.91), a > 8: 1
+    a 156.71 e 0.784 i 45.65 node 344.4 peri 239.7 M 358.2 H 8.0  K26GD4H | 2026 GH134 | obs 16 opp 1 arc 60 days | last 20260608
+(1c) two-body places of all MPCORB orbits against A16 (orbit A, geocentre):
+  2017-01-30 A16 at RA 166.2133 Dec -1.7651 delta 16.07: any orbit within 0.5 deg: 74; orbits with a > 6 au within 3 deg: 22
+      sep 0.025 deg  a 2.68 e 0.148 i 14.5 delta 1.5 H 17.8  K17BL1N | 2017 BN211 | obs 67 opp 7 arc 2004-2026 | last 20260418  (epoch gap 9 yr)
+      sep 0.044 deg  a 2.85 e 0.019 i 5.1 delta 2.0 H 16.7  a5625 | (365625) 2010 UR54 | obs 281 opp 15 arc 2004-2026 | last 20260206  (epoch gap 9 yr)
+      sep 0.059 deg  a 3.17 e 0.251 i 14.3 delta 3.0 H 15.9  n2157 | (492157) 2013 PL19 | obs 239 opp 11 arc 2002-2026 | last 20261119  (epoch gap 9 yr)
+      sep 0.101 deg  a 3.09 e 0.059 i 8.7 delta 2.3 H 17.7  K22B79L | 2022 BL79 | obs 39 opp 5 arc 2011-2026 | last 20261212  (epoch gap 9 yr)
+      sep 0.119 deg  a 3.05 e 0.122 i 7.6 delta 2.4 H 17.4  K12G07T | 2012 GT7 | obs 40 opp 6 arc 2012-2024 | last 20240905  (epoch gap 9 yr)
+      sep 0.128 deg  a 2.75 e 0.237 i 6.1 delta 2.4 H 18.3  K10RG9F | 2010 RF169 | obs 89 opp 6 arc 2001-2024 | last 20241204  (epoch gap 9 yr)
+      sep 0.128 deg  a 3.06 e 0.154 i 11.8 delta 1.8 H 16.6  m5961 | (485961) 2012 HF62 | obs 254 opp 10 arc 2012-2025 | last 20251122  (epoch gap 9 yr)
+      sep 0.131 deg  a 2.72 e 0.601 i 11.4 delta 2.1 H 20.5  K11Q09G | 2011 QG9 | obs 171 opp 3 arc 2002-2021 | last 20210103  (epoch gap 9 yr)
+      sep 0.135 deg  a 2.64 e 0.147 i 4.8 delta 1.7 H 16.1  D6326 | (136326) 2004 BS89 | obs 972 opp 18 arc 1998-2026 | last 20260409  (epoch gap 9 yr)
+      sep 0.139 deg  a 2.39 e 0.122 i 5.9 delta 1.6 H 18.2  ~05h5 | (641891) 2004 TD187 | obs 192 opp 9 arc 2004-2026 | last 20261106  (epoch gap 9 yr)
+      sep 0.144 deg  a 2.57 e 0.438 i 5.2 delta 2.4 H 20.3  K22SY6O | 2022 SO346 | obs 51 opp 2 arc 2022-2026 | last 20261018  (epoch gap 9 yr)
+      sep 0.146 deg  a 2.59 e 0.107 i 13.9 delta 1.6 H 18.1  ~0cAj | (766737) 2014 OW425 | obs 90 opp 9 arc 1996-2025 | last 20250202  (epoch gap 9 yr)
+  2019-02-14 A16 at RA 170.2572 Dec -13.0513 delta 15.04: any orbit within 0.5 deg: 19; orbits with a > 6 au within 3 deg: 17
+      sep 0.107 deg  a 2.37 e 0.278 i 10.9 delta 1.9 H 19.6  K20S93X | 2020 SX93 | obs 19 opp 1 arc 27 days | last 20201023  (epoch gap 7 yr)
+      sep 0.152 deg  a 2.54 e 0.115 i 14.4 delta 1.9 H 16.6  r2997 | (532997) 2013 YJ155 | obs 225 opp 11 arc 2007-2026 | last 20261218  (epoch gap 7 yr)
+      sep 0.184 deg  a 3.17 e 0.247 i 16.5 delta 3.1 H 16.0  O8469 | (248469) 2005 US78 | obs 415 opp 13 arc 1999-2026 | last 20260619  (epoch gap 7 yr)
+      sep 0.226 deg  a 2.79 e 0.126 i 11.5 delta 1.8 H 17.4  ~0FG1 | (678653) 2017 UD93 | obs 138 opp 13 arc 2000-2026 | last 20261209  (epoch gap 7 yr)
+      sep 0.227 deg  a 3.22 e 0.102 i 14.9 delta 2.3 H 17.2  K15OJ0Q | 2015 OQ190 | obs 30 opp 3 arc 2015-2025 | last 20250302  (epoch gap 7 yr)
+      sep 0.241 deg  a 2.74 e 0.157 i 24.6 delta 2.2 H 16.2  q7016 | (527016) 2007 RO204 | obs 583 opp 11 arc 2007-2026 | last 20261216  (epoch gap 7 yr)
+      sep 0.245 deg  a 3.21 e 0.190 i 15.5 delta 1.9 H 17.8  K23W53U | 2023 WU53 | obs 18 opp 3 arc 2017-2025 | last 20250329  (epoch gap 7 yr)
+      sep 0.294 deg  a 1.99 e 0.567 i 10.0 delta 1.4 H 26.1  K22K00J | 2022 KJ | obs 55 opp 1 arc 4 days | last 20220525  (epoch gap 7 yr)
+      sep 0.321 deg  a 2.59 e 0.163 i 11.1 delta 1.8 H 18.4  K12T61Y | 2012 TY61 | obs 44 opp 4 arc 2012-2024 | last 20240615  (epoch gap 7 yr)
+      sep 0.325 deg  a 2.53 e 0.133 i 12.4 delta 1.9 H 16.1  M2618 | (222618) 2001 XZ79 | obs 1033 opp 17 arc 2001-2026 | last 20261218  (epoch gap 7 yr)
+      sep 0.366 deg  a 3.07 e 0.323 i 14.4 delta 3.0 H 17.6  K16L70A | 2016 LA70 | obs 47 opp 4 arc 2011-2022 | last 20221217  (epoch gap 7 yr)
+      sep 0.371 deg  a 2.51 e 0.260 i 8.8 delta 1.1 H 18.3  K15FJ1G | 2015 FG191 | obs 72 opp 7 arc 2011-2026 | last 20261217  (epoch gap 7 yr)
+  2021-03-15 A16 at RA 174.3624 Dec -25.7293 delta 14.06: any orbit within 0.5 deg: 2; orbits with a > 6 au within 3 deg: 7
+      sep 0.349 deg  a 3.16 e 0.198 i 18.5 delta 2.4 H 17.0  K17Sb1K | 2017 SK371 | obs 25 opp 3 arc 2011-2023 | last 20231205  (epoch gap 5 yr)
+      sep 0.474 deg  a 3.21 e 0.080 i 31.9 delta 2.0 H 15.4  n8993 | (498993) 2009 BZ175 | obs 365 opp 12 arc 2009-2026 | last 20260415  (epoch gap 5 yr)
+      sep 0.791 deg  a 42.71 e 0.139 i 26.5 delta 38.6 H 7.6  K26F34W | 2026 FW34 | obs 30 opp 1 arc 37 days | last 20260422  (epoch gap 5 yr)
+      sep 1.656 deg  a 42.53 e 0.099 i 23.7 delta 37.4 H 8.1  K26F37F | 2026 FF37 | obs 18 opp 1 arc 64 days | last 20260519  (epoch gap 5 yr)
+      sep 2.151 deg  a 58.39 e 0.100 i 84.3 delta 52.0 H 6.9  K24C30C | 2024 CC30 | obs 14 opp 1 arc 7 days | last 20240214  (epoch gap 5 yr)
+      sep 2.230 deg  a 45.60 e 0.081 i 29.3 delta 43.3 H 6.2  K26EE0Y | 2026 EY140 | obs 19 opp 1 arc 97 days | last 20260615  (epoch gap 5 yr)
+      sep 2.681 deg  a 137.10 e 0.708 i 37.7 delta 39.1 H 7.2  K26F35C | 2026 FC35 | obs 30 opp 1 arc 84 days | last 20260608  (epoch gap 5 yr)
+      sep 2.865 deg  a 51.72 e 0.324 i 35.2 delta 34.1 H 7.7  K26EE0Z | 2026 EZ140 | obs 24 opp 1 arc 98 days | last 20260608  (epoch gap 5 yr)
+      sep 2.902 deg  a 43.37 e 0.117 i 24.2 delta 37.5 H 8.0  K26F37G | 2026 FG37 | obs 28 opp 1 arc 84 days | last 20260608  (epoch gap 5 yr)
+  2023-04-16 A16 at RA 180.0312 Dec -39.3557 delta 13.37: any orbit within 0.5 deg: 2; orbits with a > 6 au within 3 deg: 2
+      sep 0.327 deg  a 1.90 e 0.072 i 19.1 delta 0.9 H 19.2  K18N81C | 2018 NC81 | obs 43 opp 5 arc 2018-2024 | last 20241226  (epoch gap 3 yr)
+      sep 0.349 deg  a 1.95 e 0.067 i 18.0 delta 1.0 H 19.3  K18N48C | 2018 NC48 | obs 21 opp 3 arc 2015-2024 | last 20241222  (epoch gap 3 yr)
+      sep 2.135 deg  a 27.15 e 0.924 i 143.8 delta 24.2 H 16.3  K10O01R | 2010 OR1 | obs 149 opp 1 arc 232 days | last 20100915  (epoch gap 3 yr)
+      sep 2.300 deg  a 43.46 e 0.133 i 33.0 delta 36.8 H 7.4  K26F47C | 2026 FC47 | obs 13 opp 1 arc 57 days | last 20260526  (epoch gap 3 yr)
+  2026-12-24 A16 at RA 217.6354 Dec -60.3725 delta 14.05: any orbit within 0.5 deg: 1; orbits with a > 6 au within 3 deg: 0
+      sep 0.388 deg  a 1.82 e 0.089 i 62.0 delta 2.1 H 19.0  K18X06C | 2018 XC6 | obs 75 opp 3 arc 2010-2024 | last 20240103  (epoch gap 1 yr)
+(2) ITF: A16 path Dec -60.7 to 55.6 in 2000-2026
+    ITF lines 8922938 newest date 2026 12 23 ; in the Dec range and 2000-2026: 8805911 ; within 90 arcsec of A16 at their own time: 0

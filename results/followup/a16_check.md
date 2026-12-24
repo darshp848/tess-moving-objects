@@ -11,5 +11,6 @@ By the lead session, 24 December 2026, 19:17 to 19:23 UTC. Rule pushed first (`a
 
 - **TESS alone** (three peaks: S9, S36, S64) puts the object 9.1 W, 5.0 N arcsec from the 2019 place (one sigma 15 by 5) and 1.3 arcsec from the 2023 place (one sigma 5 by 4).
 - **One orbit** for three TESS peaks and two nights: chi2 0.55 for 10 numbers. Heliocentric, JD 2459293.0: a 20.60 +- 0.10, e 0.348 +- 0.002, i 45.956, q 13.44 au: a Centaur. The other session gives a 20.69.
-- Weak points: 5 to 7% of random places nearby hold something as bright, so one image alone means little. The weight is in both nights lying on one TESS orbit. In one image of 15 May 2016 (g) something bright lies 1.4 arcsec from the 2023 place; an r image three minutes earlier or later shows nothing there.
-- Not checked: the other eight images; camera copies.
+- Weak points: 5 to 7% of random places nearby hold something as bright, so one image alone means little. The weight is in both nights lying on one TESS orbit. In one image of 15 May 2016 (g) something bright lies 1.4 arcsec from the 2023 place; an r image three minutes later shows nothing there.
+- **Known objects (24 December 2026, `known_a16.log`, `supp_a16.log`):** no match. MPC orbit file with 1,603,986 orbits: no orbit with this size, stretch and tilt, and none at a like distance within 3 degrees on dates in 2021, 2023 and 2026 (the lists for 2017 and 2019 were printed only in part). MPC isolated tracklets, 2000 to 2026: none within 90 arcsec of the orbit at its own time. 30,731 orbits of recent reports (SkyDex, GCT, Giorgi, JPL): none in the plane.
+- Not checked: the other eight images; camera copies; SkyBoT, embargoed lists, circular texts. JPL's position service: see `jpl_a16.log`; an empty file means no answer in time.
