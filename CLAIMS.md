@@ -98,3 +98,12 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 | 45 | It is in none of the lists checked (JPL, Minor Planet Center, the recent amateur lists, MIT's paper). That does not prove nobody has it. | |
 | 46 | Signal 4 was found in a second month and shows weakly in a third. It has not been seen from the ground. | |
 | 47 | A strong signal in Sector 2 (2018) matches no comet in JPL's list and looks like a comet with a tail in ZTF images, about 7.4 au from the Sun. One month only, and the shape was judged without a rule set first. | everything |
+
+## 12:10 UTC, reporting signal 3
+| # | Statement | Doubt |
+|---|---|---|
+| 48 | Since 11 December 2026 the Minor Planet Center takes archive-image positions only from people it has verified. The data go in first, then a message to its Helpdesk. It can decline or take months. Credit goes by the submission. | read on its own pages today |
+| 49 | Corrects #46: signal 4 is confirmed by stacked ground images (ZTF, 2018 to 2024) that follow one orbit, with no outside review yet. It has no single-image positions, so it cannot be reported yet. | `results/followup/peak4.md` |
+| 50 | Corrects #39: signal 4 is not 2000 YQ142; they were 13.7 degrees apart in December 2000. | |
+| 51 | Corrects #47: the "tail" of the Sector 2 signal may be a timing mistake. The offset is 52 minutes of its motion, close to the 53 minutes light takes to reach us from there. It is a moving source, not known to be a comet. | |
+| 52 | The 11 image times now agree with the observatory's archive to 0.15 s, and signal 3 is in none of SkyDex's public files as of 11:57 UTC. | |
