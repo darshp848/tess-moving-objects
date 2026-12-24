@@ -82,3 +82,10 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 | 37 | MIT threw out three more objects and does not say where they were, so signal 3 could be one of them. | |
 | 38 | Signal 3 now has a match in a second month (Sector 50), where the search was told in advance where to look. The match is weaker than predicted (6.7 against about 10). The run puts the chance of a coincidence at about 3% for this one test. It is a candidate, not a discovery. | whether 0.028 is worked out fairly (`search/chance.py`) |
 | 39 | Signal 4 might be 2000 YQ142, seen for only two days in December 2000; a weak lead. | |
+
+## 11:05 UTC, corrected after the checker's round 8
+| # | Statement | Doubt |
+|---|---|---|
+| 40 | Corrects #38: signal 3 has a *possible match* in a second month, still being tested. The project's own rule for calling it a candidate is not met yet: no committed fit of one orbit to both months, and the 3% was worked out in another way than the rule says. | |
+| 41 | Adds to #37: if signal 3 is one of MIT's three rejects, it is most likely a false signal, because ground images should have shown those and did not. | |
+| 42 | Adds to #36: the check did not cover recent amateur lists (GCT, SkyDex). The cloud run is asked to check them. | |
