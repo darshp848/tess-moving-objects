@@ -1,6 +1,8 @@
 ## How it was done
 - Pipeline commit `0af6b87`, as `READY.md` names it, in its own worktree. No threshold and nothing in `search/` was changed.
-- Fields: the free ones of part B from the middle outwards. The order (`tools/m/order.json`) was written at 12:44 UTC, before any field was loaded. A free field of `FIELDS.csv` that the linking desk named in `NEXT-FIELDS.md` went first, also when it was in part C. Those fields were picked because a peak from another sector should show up there, so they are not a random sample.
+- Fields: the free ones of part B from the middle outwards. The order (`tools/m/order.json`) was written at 12:44 UTC, before any field was loaded. A free field of `FIELDS.csv` that the linking desk named in `NEXT-FIELDS.md` went first, also when it was in part C. Those fields were picked because a peak from another sector should show up there, so they are not a random sample. S28 1-1 was moved forward (15:30 UTC) and S28 1-2 was added from part C (15:53 UTC) for the same reason: peaks of my own S1 fields should show up there.
+- Second-epoch fields (sectors after 55) were each run to test one box. They ran at commit `e71511d`. It differs from `0af6b87` only in the loader and in the list of known objects (compared with `git diff`). They are listed apart and are not in the survey counts.
+- Joint orbits come from session P's code (branch `linker`). Formal errors only. Session `uncertainty` found that errors of the TESS sky map are partly assumed, so the true errors may be larger.
 - Known answer first: Sector 19 camera 1 CCD 2 gave the lead's result to the last digit in both speed ranges (12:55 UTC).
 - For every unmatched peak of z 7.5 or more: the picture was looked at, comets within 2 degrees and bodies beyond 3.5 au within 12 arcmin were listed, and for fast peaks the reviewer's test for crossing asteroids was run.
 
@@ -8,13 +10,18 @@
 - S28 1-4 failed once, when JPL Horizons dropped a connection while I had a second query open. The second try went on from the saved steps. I sent no JPL query beside a running field after that.
 - S27 1-4 fast (80, 1174): I first took the steady speed ratio to Saturn as proof of stray light. Control objects show the same steadiness, so it proves nothing. The note was corrected. What remains is a separate stack of the raw rows that shows a band along the columns. The cause is not known.
 - The five `depth.sn` numbers in the result files are percentiles, not speed groups. My first status page had this wrong. The limits here use the medians by speed.
+- S1 1-1 fast (1338, 471): I first pushed that no fast peak of S28 1-1 joins it, although that test had been cut off by its time limit. I then tested all 67 fast peaks one by one. None fits. The note was corrected at 16:14 UTC.
+- Two pairs were first noted as unmatched. Both are published objects (TNO-4 and TNO-11 of Han et al. 2026). Corrected at 16:33 UTC.
+- S28 1-1 slow (526, 1089): I first counted its absence in S1 1-1 against it. The joint orbit with S68 puts it off that CCD. Corrected at 16:47 UTC.
+- Some marks were first stamped with an estimated time and were corrected from the machine's clock.
+- Three questions to JPL's identification service got no answer in time: S1 1-2 (81, 1340) and (683, 605), S28 1-2 (2039, 1543). For S28 1-2 (127, 1046) only the comet half answered.
 - At 14 px/day and more, crossing main-belt asteroids can lift forward peaks and not reversed ones (`ALERT-FABLE.md`). Reversed counts are then too kind. Peaks there with z below 8.5 are not called strong.
 
 ## What was not checked
 - Completeness was not measured in these fields. The limits are scaled from one full blind test in Sector 22 camera 1 CCD 4.
 - The full known-object check, with objects announced since November 2026, is left to session K (`KNOWN.csv` on `known-desk`). I used the pipeline's list and the nearest comets and distant bodies.
-- No ground images were looked at. No peak was stacked with separate code, except S27 1-4 fast (80, 1174).
+- Ground images were looked at only for the three sources named under "Ground images". No peak was stacked with separate code, except S27 1-4 fast (80, 1174).
 - Known objects on the CCD for less than 18 days are not in the "Known" column. Missed known objects were named in `STATUS-M.md`, but the reason for each miss was not studied.
-- Linking to other sectors is left to session P. I only listed peaks inside boxes written beforehand.
+- Linking to other sectors is session P's work. I tested the strongest unmatched peaks only, not all of them.
 - Peaks between z 6.5 and 7.5 were not looked at one by one.
 - The rest of part B that is not in the table was not searched by me. `CLAIMS-*.csv` on the other branches say who did which field.

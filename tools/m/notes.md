@@ -31,6 +31,9 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## Speeds of my boxes corrected (17:15 UTC, while S96 1-1 was still loading)
+Session P found at 17:12 UTC that its tool gave the speed of the middle day, not the mean over the sector that the search measures. My boxes came from that tool. Places do not change. New speeds with P's corrected code: **pair E: S96 1-1 5.0 px/day (was 4.6), S106 1-2 4.2 (was 3.9)**; pair A: S69 1-4 8.5 (was 8.3; the peak has 8.38), S96 1-3 9.1 (was 8.4), S92 4-3 7.1. The rule for S96 1-1 is unchanged otherwise: forward peak of z 6.5 or more in x 654 (640 to 667), y 733 (732 to 734), widened by 15 px, speed within 0.5 px/day of 5.0, and one orbit fits all three sectors (probability above 0.001). If only the old speed fits, I will say so.
+
 ## Pair A passed its test in a third sector (written 17:08 UTC)
 **S69 1-4 fast (1066.2, 1675.2) z 8.8, 8.38 px/day, V about 22.5, no known object.** The box was pushed at 16:23 UTC (commit be82210), before the field was loaded at 16:43 UTC: x 1024 (935 to 1104), y 1661 (1612 to 1702), 8.3 px/day; rule: forward peak of z 6.5 or more, box widened by 15 px, speed within 0.5 px/day. It is the strongest fast peak of that CCD without a known object, point-like, in odd and even bins and both orbits.
 - **One orbit through S1 1-1 (1338, 471) z 9.0, S28 1-2 (127, 1046) z 8.1 and S69 1-4 (1066, 1675) z 8.8:** chi-square 4.3 for 7 degrees of freedom, probability 0.74. r 18.43 +- 0.03 au in August 2018, a 22.27 +- 0.17, e 0.332 +- 0.003, i 30.129, node 7.91, perihelion 14.9 au: a Centaur orbit. Errors are formal ones and may be too small (`results/part-b/three_A_orbit.json`). Each sector left out in turn gives an orbit that fits the other two.
