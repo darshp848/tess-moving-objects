@@ -1,0 +1,28 @@
+sets 500.0 segments test True
+8.0   3017  per pilot 6.0340  upper 95% 6.2179
+8.1   2506  per pilot 5.0120  upper 95% 5.1798
+8.2   2007  per pilot 4.0140  upper 95% 4.1645
+8.3   1573  per pilot 3.1460  upper 95% 3.2796
+8.4   1234  per pilot 2.4680  upper 95% 2.5867
+8.5    945  per pilot 1.8900  upper 95% 1.9943
+8.6    704  per pilot 1.4080  upper 95% 1.4985
+8.7    504  per pilot 1.0080  upper 95% 1.0850
+8.8    375  per pilot 0.7500  upper 95% 0.8169
+8.9    264  per pilot 0.5280  upper 95% 0.5847
+9.0    188  per pilot 0.3760  upper 95% 0.4243
+9.1    145  per pilot 0.2900  upper 95% 0.3329
+9.2    106  per pilot 0.2120  upper 95% 0.2491
+9.3     83  per pilot 0.1660  upper 95% 0.1992
+9.4     70  per pilot 0.1400  upper 95% 0.1708
+9.5     61  per pilot 0.1220  upper 95% 0.1510
+9.6     49  per pilot 0.0980  upper 95% 0.1243
+9.7     40  per pilot 0.0800  upper 95% 0.1041
+9.8     31  per pilot 0.0620  upper 95% 0.0837
+9.9     24  per pilot 0.0480  upper 95% 0.0675
+10.0     21  per pilot 0.0420  upper 95% 0.0605
+10.1     19  per pilot 0.0380  upper 95% 0.0558
+10.2     18  per pilot 0.0360  upper 95% 0.0534
+10.3     16  per pilot 0.0320  upper 95% 0.0486
+10.4     13  per pilot 0.0260  upper 95% 0.0413
+10.5     12  per pilot 0.0240  upper 95% 0.0389
+peaks with most at 9: [((72, 1900), 50), ((193, 1311), 17), ((93, 1804), 17), ((245, 1538), 16), ((128, 1999), 16), ((113, 1185), 16), ((162, 761), 13), ((386, 1734), 9)]

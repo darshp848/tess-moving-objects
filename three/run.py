@@ -79,4 +79,6 @@ if __name__ == '__main__':
         for h in full:
             if h['good'] and h['z'] >= 6 and any(np.hypot(h['x'] - t['x'], h['y'] - t['y']) < 3 and np.hypot(h['vx'] - t['vx'], h['vy'] - t['vy']) < .35 for t in T): H.append(h)
         print(len(H), 'peaks', flush=True); go('_inj', [(h, [None], 8.2) for h in H], f'start_{sys.argv[2]}.json', (k,) + tuple(i for i in range(3) if i != k))
+    elif m == 'known':      # the two known answers only: peak 4 and 2010 WD81
+        assert 'Entry 2' in open('THREE-SECTOR-RULES.md').read(); go('', [(h, [None], 8.2) for h in peaks('') if min(np.hypot(h['x'] - 71.9, h['y'] - 1900.3), np.hypot(h['x'] - 385.9, h['y'] - 1734.0)) < 2], 'known.json')
     elif m == 'real': assert 'Entry 2' in open('THREE-SECTOR-RULES.md').read(); go('', [(h, [None], 8.2) for h in peaks('')], 'real.json')
