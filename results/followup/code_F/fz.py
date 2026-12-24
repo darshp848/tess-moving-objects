@@ -12,6 +12,35 @@ SHELLS = [(0, 13), (13, 25), (25, 45), (45, 75), (75, 130), (130, 500), (500, 87
 FIRST_ZTF = 58178.          # March 2018
 
 
+def irsa_list(el, start, stop, step=3.):
+    """As archives.ztf_irsa, with more patience (4 at a time, 7 tries, waits up to 40 s) and a stop if over 20% of the time blocks stay unanswered."""
+    import csv, io
+    t = np.arange(start + step / 2, stop, step)
+    if not len(t): return []
+    ra, dec, _ = A.ephem(el, t, 'ztf'); miss = []
+    def one(i):
+        for k in range(7):
+            try:
+                x = A.get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', dict(POS=f'{ra[i]:.5f},{dec[i]:.5f}', ct='csv', WHERE=f'obsjd>{t[i] - step / 2 + 2400000.5:.4f} AND obsjd<{t[i] + step / 2 + 2400000.5:.4f}'), timeout=40, tries=1).text
+                if x.lstrip().startswith('<'): raise IOError('html answer')
+                return list(csv.DictReader(io.StringIO(x)))
+            except Exception: time.sleep(min(40, 3 * 2 ** k))
+        miss.append(float(t[i])); return []
+    out = {}
+    with cf.ThreadPoolExecutor(4) as ex:
+        for l in ex.map(one, range(len(t))):
+            for q in l:
+                if int(q['infobits']) >= 33554432: continue
+                n = f"ztf_{q['filefracday']}_{int(q['field']):06d}_{q['filtercode']}_c{int(q['ccdid']):02d}_{q['imgtypecode']}_q{q['qid']}_sciimg"
+                out[n] = dict(archive='ztf', image=n, mjd=float(q['obsjd']) - 2400000.5 + float(q['exptime']) / 172800, filt=q['filtercode'], exptime=float(q['exptime']), maglim=float(q['maglimit']))
+    if miss: print(f'  IRSA gave no answer for {len(miss)} of {len(t)} time blocks', flush=True)
+    if len(miss) > .2 * len(t): raise IOError(f'IRSA unanswered for {len(miss)} of {len(t)} blocks: stop, run again later')
+    r = sorted(out.values(), key=lambda q: q['mjd'])
+    if r:
+        for q, a, d in zip(r, *A.ephem(el, [q['mjd'] for q in r], 'ztf')[:2]): q.update(ra=float(a), dec=float(d))
+    return r
+
+
 class Path(arc.Path):
     grid = None
     def set_ref(s, p, lo, hi):
@@ -76,8 +105,8 @@ def main():
     def rows_for(mid, a, b):
         f = f'{out}/list_{a:.0f}_{b:.0f}.pkl'
         if os.path.exists(f): return pickle.load(open(f, 'rb'))
-        lo, hi = max(P.t0 - b, FIRST_ZTF), P.t0 - a; before = A.ztf_irsa(el(mid), lo, hi) if hi > lo and a > 0 else []
-        after = A.ztf_irsa(el(mid), P.t0 + a, min(P.t0 + b, maxmjd)) if a > 0 else A.ztf_irsa(el(mid), P.t0 - b, P.t0 + b)
+        lo, hi = max(P.t0 - b, FIRST_ZTF), P.t0 - a; before = irsa_list(el(mid), lo, hi) if hi > lo and a > 0 else []
+        after = irsa_list(el(mid), P.t0 + a, min(P.t0 + b, maxmjd)) if a > 0 else irsa_list(el(mid), P.t0 - b, P.t0 + b)
         r_ = (before, after); pickle.dump(r_, open(f, 'wb')); return r_
     def refine(ch, zc):
         """Amendment 2: drop walkers that have not arrived (S/N^2/2 more than 12 below the best), sample again, cut again."""
@@ -99,7 +128,7 @@ def main():
         if resumed and a >= 500:
             resumed = False; ch, zc = refine(ch, zc); e = arc.elements(P, ch); res[-1]['refit_cleaned'] = dict(z_all=float(zc.max()), elements=e, best=ch[int(zc.argmax())].tolist(), kept=len(ch)); log('  cleaned chain of the last finished shell:', len(ch), 'orbits, S/N', round(float(zc.max()), 1), json.dumps(e))
             json.dump(dict(start=o, shells=res), open(f'{out}/fz.json', 'w'), indent=1); pickle.dump(dict(start=o, chain=ch, z=zc, shell=res[-1]['shell'], cleaned=True), open(f'{out}/chain_{res[-1]["shell"][1]:.0f}_cleaned.pkl', 'wb'))
-        if ch is None: mid = np.median(s, 0)[None]; mid[0, 4] = math.log(o['dist']); mid[0, 5] = 0; cloud = s
+        if ch is None: mid = s[[int(np.argmin(np.abs(s[:, 4] - np.median(s[:, 4])) + 1e3 * np.abs(s[:, 5]) + np.hypot(s[:, 0] - o.get('p0', [0, 0])[0], s[:, 1] - o.get('p0', [0, 0])[1]) * 1e-3))]]; cloud = s      # a bound starting orbit near the middle (only used to list images)
         else: mid = ch[[int(zc.argmax())]]; cloud = ch[rng.permutation(len(ch))]
         P.set_ref(mid[0], FIRST_ZTF - 40, maxmjd + 40)
         before, after = rows_for(mid, a, b); log(f'shell {a} to {b} d: listed {len(before)} before, {len(after)} after')

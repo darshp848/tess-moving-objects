@@ -23,6 +23,6 @@ def run(job):
     if os.path.exists(d + '/finished'): return n
     env = dict(os.environ, OPENBLAS_NUM_THREADS='1', NUMBA_NUM_THREADS='1', SCREEN='1')
     with open(d + '/log.txt', 'a') as L: r = subprocess.run(['/home/user/venv/bin/python', '-u', '/home/user/tess-moving-objects/results/followup/code_F/fz.py', d + '/start.json', d + '/out'], stdout=L, stderr=subprocess.STDOUT, env=env)
-    open(d + '/finished', 'w').write(str(r.returncode)); print('finished', n, r.returncode, flush=True); return n
-with cf.ThreadPoolExecutor(2) as ex: list(ex.map(run, jobs))
+    if r.returncode == 0: open(d + '/finished', 'w').write('0'); print('finished', n, r.returncode, flush=True); return n
+with cf.ThreadPoolExecutor(1) as ex: list(ex.map(run, jobs))
 print('ALL DONE', flush=True)
