@@ -86,7 +86,7 @@ Orbit C and its places for 12 March 2018 and 26 January 2019 were pushed at 19:0
 - So 12 March 2018 rests on one CCD and two exposures 2 minutes apart; the object moves 0.2 arcsec in that time, so the pair does not show motion by itself. The empty place on three other nights does.
 - **Fit G, ground only (7 places, 5 nights, 12 March 2018 to 16 February 2019, no TESS): chi2 1.2 for 14 numbers, residuals at most 0.06 arcsec.** A start moved by 0.05 au gives the same orbit. It puts the object at the three TESS peaks, none in the fit: S9 peak minus orbit -0.2, -0.1 px (scatter under 0.1); S35 +0.3, +0.4 px (0.3 x 0.8); S62 +0.4, +1.2 px (1.1 x 3.0). Elements from the ground alone: a 259 +- 16, e 0.922 +- 0.005, i 108.226, node 350.132, q 20.11 +- 0.05.
 - **Fit H, all ground and three peaks: a 265.0 +- 1.4, e 0.9242 +- 0.0004, i 108.2262 +- 0.0012, node 350.1319, argument of perihelion 260.70, q 20.092 +- 0.003, r 25.226 au** (heliocentric, ecliptic J2000, osculating at JD 2458530.5). The errors are formal.
-- `extra.py` (a scan of the viewer every 2 days along the path, November to May, 2017 to 2023) was still listing at the deadline. It was stopped without a result. So 2020 to 2023 were not searched.
+- `extra.py` (a scan of the viewer every 2 days along the path, November to May, 2017 to 2023) was still listing after 17 minutes. I stopped it at 19:16 UTC without a result. So 2020 to 2023 were not searched.
 - Reversed tracks, from the field files (rule 3): peaks of z 8 or more, forward against reversed: S9 1-1 1 against 0, S35 2-3 1 against 0, S62 2-4 1 against 0. Highest reversed peak 7.1, 7.5, 7.2.
 
 ## Sentences to correct
