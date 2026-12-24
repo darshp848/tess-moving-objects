@@ -7,7 +7,7 @@ import sys, json, time, os, numpy as np
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from multiprocessing import get_context
-R = Path('results/three'); W = {}; J_ = [(19, 1, 4), (59, 1, 4), (73, 1, 3)]
+R = Path('results/three'); W = {}; TOP = 30; J_ = [(19, 1, 4), (59, 1, 4), (73, 1, 3)]
 
 
 def init(tag, order=(0, 1, 2)):
@@ -34,11 +34,11 @@ def one(a):
         o2, o3 = (0, 0), (0, 0)
         if s is not None:       # sideways shift anywhere on the chip but at least 128 px, up to 160 px along the track; separately for each sector
             r = np.random.default_rng([s, int(h['x']), int(h['y'])]); o2, o3 = [(int(r.integers(-10, 11)), int(r.choice([q for q in range(-128, 129) if abs(q) >= 8 and 100 < y + 16 * q < 1948]))) for y in (y2, y3)]
-        c, np_ = J.scan(S, T, ce, o2, o3, zmin=zmin, top=30 if s is not None else 120); n.append(int(np_))
+        c, np_ = J.scan(S, T, ce, o2, o3, zmin=zmin, top=TOP); n.append(int(np_))
         for q in c:
             v = J.refine(S, T, q, o2, o3)
             if v['zj'] < 7.8 or min(v['z'][1:]) < 2.5: continue
-            v = judge(S, T, v, o2, o3); v['set'] = s; v['places'] = J.describe(S, T, v)['places']; v['delta'] = J.describe(S, T, v)['delta']; out.append(v)
+            v = judge(S, T, v, o2, o3); v['set'] = s; v['o'] = [list(o2), list(o3)]; v['places'] = J.describe(S, T, v)['places']; v['delta'] = J.describe(S, T, v)['delta']; out.append(v)
     return dict(x=h['x'], y=h['y'], z=h['z'], pairs=float(np.mean(n)), reach=int((np.diff(ce[0][0]) > 0).sum()), res=out, seconds=time.time() - t0)
 
 
@@ -64,7 +64,11 @@ if __name__ == '__main__':
         lists.run(d, tag)
         if tag: stack.run(d, 'slow', (1,), tag=tag)
     elif m == 'null': n, s = int(sys.argv[2]), int(sys.argv[3]); B = 50; go('', [(h, list(range(s + a, s + min(a + B, n))), 8.2) for a in range(0, n, B) for h in peaks('')], f'null_{s}.json')
-    elif m == 'plant': go('_inj', [(h, [None], 8.2) for h in peaks('_inj')], 'plant.json')
+    elif m == 'nullstart':      # shifted sets for the start from a later sector: SEC FROM TO
+        sec, a0, a1 = map(int, sys.argv[2:5]); k = {59: 1, 73: 2}[sec]; H = [h for h in json.load(open(f'data/realfull_s{sec:04d}.json')) if h['good'] and h['z'] >= 6]; print(len(H), 'peaks', flush=True)
+        go('', [(h, list(range(a, min(a + 50, a1))), 8.2) for a in range(a0, a1, 50) for h in H], f'null_s{sec}_{a0}.json', (k,) + tuple(i for i in range(3) if i != k))
+    elif m == 'plant':      # real peaks in the planted images are left out
+        T = json.load(open(R / 'truth_s0019.json')); go('_inj', [(h, [None], 8.2) for h in peaks('_inj') if any(np.hypot(h['x'] - t['x'], h['y'] - t['y']) < 3 and np.hypot(h['vx'] - t['vx'], h['vy'] - t['vy']) < .35 for t in T)], 'plant.json')
     elif m == 'plantdeep':      # first-sector peaks of z 5.0 to 6.0 that belong to a planted object (all others are left out)
         T = json.load(open(R / 'truth_s0019.json')); done = peaks('_inj'); H = [h for h in json.load(open('data/deep/summary_inj.json'))['fwd'] if h['good'] and h['z'] >= 5 and any(np.hypot(h['x'] - t['x'], h['y'] - t['y']) < 3 and np.hypot(h['vx'] - t['vx'], h['vy'] - t['vy']) < .35 for t in T) and not any(np.hypot(h['x'] - q['x'], h['y'] - q['y']) < 1.5 for q in done)]
         print(len(H), 'peaks', flush=True); go('_inj', [(h, [None], 8.2) for h in H], 'plantdeep.json')
