@@ -1,0 +1,37 @@
+Session R review of the two Sector 13 camera 1 CCD 3 slow peaks called "confirmed from the ground" by session G.
+Rules written 2026-12-24T13:52:31Z, before any DECam pixel of these images was read by me.
+
+Taken from G's records: only exposure name, filter, approximate date, and a place rounded to 2 arcsec (1/1800 deg).
+After this file is written I do not look at G's or E's measured positions, errors, residuals or orbit elements
+until my own positions and orbits are written (step 4). (The summary elements in my task text were seen; they are not used.)
+
+p1 (TESS 868.5, 1928.2)                       rounded RA, Dec (deg)
+ c4d_180713_035806 g   290.0111 -38.8294   (G's prediction for the g image, rounded; used for both 2018 images)
+ c4d_180713_041303 r   290.0111 -38.8294
+ c4d_190606_084903 g   293.8161 -38.5939
+ c4d_190808_010736 i   292.0856 -38.9039
+ c4d_191005_015224 i   291.3033 -38.6600
+ c4d_221009_024630 z   299.4028 -38.4072
+p2 (TESS 994.7, 1995.3)
+ c4d_190517_073453 z   293.5044 -38.9450
+ c4d_190606_084903 g   293.1033 -39.1300
+ c4d_190623_085732 z   292.6233 -39.2617
+ c4d_190820_033640 z   290.8206 -39.3661
+ c4d_191005_013804 i   290.2956 -39.0428
+ c4d_210921_023423 z   296.3078 -38.3311
+ c4d_221009_024232 z   299.1206 -37.6594
+ c4d_240627_082800 z   307.1178 -36.3711
+
+Pass rules (fixed now):
+A. Per image: a star-like source with S/N >= 5 (amplitude over its error, fixed-width Gaussian fit, width from stars of the same CCD)
+   within 2.5 arcsec of the rounded place. If several, the one with the highest smoothed S/N is taken and the others are reported.
+   An image with no such source is reported as "not found"; it is not replaced by a fainter source.
+B. Empty elsewhere: at my measured place, forced S/N < 3.5 in at least one image of another night (file date more than 1 day away).
+   A place with forced S/N >= 3.5 in another night's image of similar depth is a fixed source and fails.
+C. Orbit: one orbit through all my positions of an object with chi-square probability > 0.001.
+   Leave-one-night-out: each night predicted from the others; pass if every night lies within 3 combined sigma
+   (predicted error and measurement error in quadrature) per axis. One night beyond 3 sigma fails the link for that night.
+D. TESS: my ground-only orbit, seen from TESS at the peak's reference time, must fall within 1 px of the peak place
+   and within 0.3 px/day of its rate (each of vx, vy). Outside either = "the ground object is not shown to be the TESS peak".
+E. Known objects: JPL sb_ident, observer W84, 2 arcmin radius, at three of my image times per object.
+Time: mid-exposure from the image header (shutter open + EXPTIME/2), not from the file name.

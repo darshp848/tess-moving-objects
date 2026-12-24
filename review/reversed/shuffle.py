@@ -2,9 +2,11 @@
 
   TESS_KNOWN_CACHE=/home/user/work-r/reversed/cache python -u -m review.reversed.shuffle SECTOR CAM CCD [nslow] [nfast]
 
-The cleaned cubes N and D (after star subtraction and matched filter) are cut into the 8 equal time segments that the
-cuts use. The segments are put in a new random order (no segment stays in its place); the order of the bins inside a
-segment is kept. A source that moves for a month no longer adds up along its track, but anything that drifts one way
+The cleaned cubes N and D (after star subtraction and matched filter) are cut into 8 blocks with the same number of
+bins. The blocks are put in a new random order (no block stays in its place, no two neighbours stay together); the
+order of the bins inside a block is kept and every bin is used exactly once.
+(First design, kept in <field>_first_design.json: blocks of equal time. Blocks next to the orbit gap have fewer bins, so
+some bins were used twice when such a block was moved to a longer slot. Repeated bins raise the counts; do not use it.) A source that moves for a month no longer adds up along its track, but anything that drifts one way
 inside a few days (star residue with pointing drift, scattered light) is still there. Forward and reversed searches,
 cuts, local S/N and duplicate removal are the survey's own code (search/stack.py, search/report.py), unchanged.
 Results: /home/user/work-r/reversed/shuffle/<field>.json, one entry per run, written after every run (resumable).
@@ -32,10 +34,11 @@ def perm(n, rng):
 
 
 def shuffled(d, mode, tag, seed):
-    F = stack.Field(d, mode); g = F.g; rng = np.random.default_rng(seed); p = perm(stack.NG, rng); src = np.empty(len(g), int)
-    for i in range(stack.NG):
-        a = np.where(g == i)[0]; b = np.where(g == p[i])[0]
-        if len(a): src[a] = b[np.minimum((np.arange(len(a)) * len(b)) // max(len(a), 1), len(b) - 1)] if len(b) else a
+    F = stack.Field(d, mode); T = len(F.t); rng = np.random.default_rng(seed); p = perm(stack.NG, rng); src = np.arange(T)
+    # blocks of equal numbers of bins (not equal time): every bin is used once, none twice. The last T % 8 bins stay in place.
+    n = T // stack.NG
+    for i in range(stack.NG): src[i * n:(i + 1) * n] = np.arange(p[i] * n, (p[i] + 1) * n)
+    assert len(np.unique(src)) == T
     for n in ('N', 'D'):
         A = np.load(d / f'{n}_{mode}.npy', mmap_mode='r'); B = np.lib.format.open_memmap(d / f'{n}_{mode}{tag}.npy', mode='w+', dtype=A.dtype, shape=A.shape)
         for k in range(len(src)): B[k] = A[src[k]]

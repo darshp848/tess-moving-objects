@@ -499,7 +499,40 @@
     0.15138356567452885,
     -0.11099195948247598
    ],
-   "same_place_other_nights": [],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2018-07-25",
+     "exptime": 210.0,
+     "forced_sn": 0.6780492495854803,
+     "max_sn_within_1p5arcsec": 1.773209931957374,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "r",
+     "date": "2017-11-12",
+     "exptime": 95.0,
+     "forced_sn": -0.5206037072012626,
+     "max_sn_within_1p5arcsec": 1.2221094900139198,
+     "approx_5sigma_limit_mag": null
+    }
+   ],
    "warnings": [
     "object is 111 px from the CCD edge; tie stars lie on one side only",
     "local single-chip file without a data-quality mask: only non-finite pixels were treated as bad"
@@ -600,7 +633,40 @@
     -0.03026136806109237,
     -0.019577635116263536
    ],
-   "same_place_other_nights": [],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2019-01-02",
+     "exptime": 175.0,
+     "forced_sn": 0.7594577544291065,
+     "max_sn_within_1p5arcsec": 2.1132482917623623,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2018-10-15",
+     "exptime": 161.0,
+     "forced_sn": -1.5233614114324605,
+     "max_sn_within_1p5arcsec": 0.5972484528556,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2014-08-12",
+     "exptime": 129.0,
+     "forced_sn": -0.1547617375551063,
+     "max_sn_within_1p5arcsec": 0.7522133632169905,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    }
+   ],
    "warnings": [
     "local single-chip file without a data-quality mask: only non-finite pixels were treated as bad"
    ]
