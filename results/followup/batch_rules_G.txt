@@ -38,3 +38,7 @@ Thu Dec 24 17:31:05 UTC 2026 RESULTS of the tracklet test (code_G/itf_cloud.py; 
 
 Thu Dec 24 17:31:41 UTC 2026 S1 1-3 pointer, test fixed before it is computed: orbit from the TESS track + P10IKok only; predicted place, error region and motion at the time of P10BVsf (2017-07-25.43). Support = P10BVsf inside the 95% region
  and its motion within 1 arcsec/h of the prediction; chance = (isolated tracklets with such motion per sq deg in the surrounding 10 x 10 deg at any date within 400 days) x (95% area).
+
+Thu Dec 24 17:32:18 UTC 2026 RESULT, S1 1-3 second tracklet: NO WEIGHT. From the TESS track + P10IKok the place at P10BVsf's date is known only to 1.9 x 0.4 deg (1 sigma; 95% area 13.6 sq deg). P10BVsf lies 2.5 deg from the centre (chi2 4.5, inside) and its motion
+ (-12.98, -9.18 arcsec/h) is within 1 arcsec/h of the prediction (-12.74, -8.60), but 5 of 4,616 isolated tracklets in the surrounding 100 sq deg move like that: 0.68 expected by chance in the region. The good joint fit means nothing by itself:
+ a tracklet with the right motion somewhere in the region can always be fitted. I withdraw the pointer I wrote into NOTE-FROM-G.md at 17:31.
