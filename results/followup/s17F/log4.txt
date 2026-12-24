@@ -1,9 +1,34 @@
-13:57:39     0s 17507 starting orbits
-13:58:21    42s shell 0 to 13: taken from the earlier run, 56 images loaded again
-13:59:44   126s shell 13 to 25: taken from the earlier run, 36 images loaded again
-14:00:27   168s shell 25 to 45: taken from the earlier run, 19 images loaded again
-14:01:47   249s shell 45 to 75: taken from the earlier run, 63 images loaded again
-14:02:55   316s shell 75 to 130: taken from the earlier run, 73 images loaded again
-14:05:11   452s shell 130 to 500: taken from the earlier run, 462 images loaded again
-14:06:11   512s   cleaned chain of the last finished shell: 6746 orbits, S/N 44.0 {"a": [63.104, 63.11, 63.116], "e": [0.557, 0.557, 0.557], "i": [13.479, 13.479, 13.479], "node": [315.209, 315.209, 315.21], "peri": [99.873, 99.882, 99.891], "M": [351.478, 351.479, 351.48], "r": [29.813, 29.813, 29.813], "delta": [28.847, 28.847, 28.847]}
-14:06:11   512s shell 500 to 870 d: listed 2 before, 206 after
+13:57:39     0s 14595 starting orbits
+13:58:21    42s shell 0 to 13: taken from the earlier run, 104 images loaded again
+13:59:44   125s shell 13 to 25: taken from the earlier run, 39 images loaded again
+14:00:55   196s shell 25 to 45: taken from the earlier run, 40 images loaded again
+14:01:11   212s shell 45 to 75: taken from the earlier run, 41 images loaded again
+14:03:09   331s shell 75 to 130: taken from the earlier run, 71 images loaded again
+14:04:52   433s shell 130 to 500: taken from the earlier run, 414 images loaded again
+14:05:54   495s   cleaned chain of the last finished shell: 2180 orbits, S/N 31.0 {"a": [33.285, 33.286, 33.288], "e": [0.364, 0.364, 0.364], "i": [38.72, 38.721, 38.721], "node": [218.552, 218.552, 218.552], "peri": [105.306, 105.313, 105.32], "M": [23.946, 23.947, 23.949], "r": [23.514, 23.514, 23.514], "delta": [22.558, 22.558, 22.558]}
+14:05:54   495s shell 500 to 870 d: listed 6 before, 140 after
+14:06:47   549s   usable [6, 90] half-width of predicted places [0.1, 0.3]
+14:09:02   684s   TEST new images only, all: {"images": 96, "sn_best": 10.699548721313477, "sn_median": 10.49785327911377, "null_max": 2.8938558101654053, "null_median": 0.7329646348953247, "p": 0.0033222591362126247, "expected_sn": 10.168541417890882, "R": [15.0, 60.0], "halfwidth": 0.3219384610562567, "verdict": "PASS", "rmag_new": 22.287403842218218}
+14:11:09   810s   TEST before: {"images": 6, "sn_best": 0.9846415519714355, "sn_median": 0.8909711837768555, "null_max": 2.2546727657318115, "null_median": 0.0689699649810791, "p": 0.11295681063122924, "expected_sn": 1.1970025039878687, "R": [15.0, 60.0], "halfwidth": 0.1013807562449126, "verdict": "too shallow", "rmag_new": 22.555319382369532}
+14:11:09   810s   TEST after: {"images": 90, "sn_best": 10.669279098510742, "sn_median": 10.464590072631836, "null_max": 2.506157398223877, "null_median": 0.6710201501846313, "p": 0.0033222591362126247, "expected_sn": 10.097845021300444, "R": [15.0, 60.0], "halfwidth": 0.3219384610562567, "verdict": "PASS", "rmag_new": 22.282877274888747}
+14:16:10  1111s   FIT all 799 images: S/N 32.7, r 22.33, orbit {"a": [33.283, 33.285, 33.287], "e": [0.364, 0.364, 0.364], "i": [38.72, 38.721, 38.721], "node": [218.552, 218.552, 218.552], "peri": [105.312, 105.316, 105.319], "M": [23.946, 23.948, 23.951], "r": [23.514, 23.514, 23.514], "delta": [22.558, 22.558, 22.558]}
+  IRSA gave no answer for 4 of 123 time blocks
+14:23:19  1540s shell 870 to 1240 d: listed 0 before, 175 after
+14:29:25  1906s   usable [0, 138] half-width of predicted places [0.0, 0.4]
+14:32:26  2087s   TEST new images only, all: {"images": 138, "sn_best": 12.092475891113281, "sn_median": 11.685663223266602, "null_max": 2.8042657375335693, "null_median": 0.49393826723098755, "p": 0.0033222591362126247, "expected_sn": 14.414068243150169, "R": [15.0, 60.0], "halfwidth": 0.3966351206053895, "verdict": "PASS", "rmag_new": 22.518710808403423}
+14:38:13  2434s   FIT all 937 images: S/N 33.8, r 22.39, orbit {"a": [33.282, 33.284, 33.286], "e": [0.364, 0.364, 0.364], "i": [38.721, 38.721, 38.721], "node": [218.552, 218.552, 218.552], "peri": [105.312, 105.315, 105.319], "M": [23.947, 23.949, 23.952], "r": [23.514, 23.514, 23.514], "delta": [22.558, 22.558, 22.558]}
+14:41:06  2607s shell 1240 to 1600 d: listed 0 before, 141 after
+14:41:53  2655s   usable [0, 126] half-width of predicted places [0.0, 0.7]
+14:45:25  2866s   TEST new images only, all: {"images": 126, "sn_best": 10.950214385986328, "sn_median": 10.401859283447266, "null_max": 3.4002137184143066, "null_median": 1.0006003379821777, "p": 0.0033222591362126247, "expected_sn": 11.826204889080469, "R": [15.0, 60.0], "halfwidth": 0.6778852375621089, "verdict": "PASS", "rmag_new": 22.471357591903672}
+14:53:15  3337s   FIT all 1063 images: S/N 35.5, r 22.40, orbit {"a": [33.28, 33.284, 33.286], "e": [0.364, 0.364, 0.364], "i": [38.72, 38.721, 38.721], "node": [218.552, 218.552, 218.552], "peri": [105.309, 105.312, 105.314], "M": [23.949, 23.95, 23.956], "r": [23.514, 23.514, 23.514], "delta": [22.558, 22.558, 22.558]}
+  IRSA gave no answer for 2 of 123 time blocks
+14:55:57  3499s shell 1600 to 1970 d: listed 0 before, 139 after
+14:59:12  3693s   usable [0, 121] half-width of predicted places [0.0, 0.6]
+15:02:31  3892s   TEST new images only, all: {"images": 121, "sn_best": 8.30088996887207, "sn_median": 7.6706719398498535, "null_max": 2.835283041000366, "null_median": 0.5841952562332153, "p": 0.0033222591362126247, "expected_sn": 9.571016658519326, "R": [15.0, 60.0], "halfwidth": 0.5559154234163757, "verdict": "PASS", "rmag_new": 22.551460914538673}
+15:11:15  4416s   FIT all 1184 images: S/N 36.1, r 22.42, orbit {"a": [33.276, 33.278, 33.28], "e": [0.364, 0.364, 0.364], "i": [38.72, 38.721, 38.721], "node": [218.552, 218.552, 218.552], "peri": [105.301, 105.306, 105.307], "M": [23.958, 23.96, 23.965], "r": [23.513, 23.514, 23.514], "delta": [22.557, 22.558, 22.558]}
+  IRSA gave no answer for 7 of 123 time blocks
+15:18:28  4850s shell 1970 to 2340 d: listed 0 before, 190 after
+15:20:20  4961s   usable [0, 177] half-width of predicted places [0.0, 0.5]
+15:26:07  5308s   TEST new images only, all: {"images": 177, "sn_best": 8.82567024230957, "sn_median": 8.82567024230957, "null_max": 3.0459389686584473, "null_median": 0.7745270729064941, "p": 0.0033222591362126247, "expected_sn": 11.144586988919743, "R": [15.0, 60.0], "halfwidth": 0.4758007563864908, "verdict": "PASS", "rmag_new": 22.67112898589926}
+15:36:15  5916s   FIT all 1361 images: S/N 37.2, r 22.43, orbit {"a": [33.287, 33.289, 33.29], "e": [0.364, 0.364, 0.364], "i": [38.72, 38.721, 38.721], "node": [218.552, 218.552, 218.552], "peri": [105.31, 105.315, 105.317], "M": [23.942, 23.943, 23.948], "r": [23.514, 23.514, 23.515], "delta": [22.558, 22.558, 22.558]}
+15:36:15  5916s done
