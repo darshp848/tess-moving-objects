@@ -1,5 +1,5 @@
 # STATUS, survey worker D
-14:28 UTC, 24 Dec 2026. Survey running.
+15:40 UTC, 24 Dec 2026. Survey running.
 
 - Pipeline commit: `35ee0c5` for S13 1-4, `0af6b87` from S6 1-3 on, in its own worktree. System Python 3.13; nothing in `search/` changed.
 - **Check field S19 1-2: same as the lead's `results/part-gates/s0019_1_2.json`** in all counts, depth and peak positions.
@@ -9,13 +9,13 @@
 ## Peaks worth the lead's attention
 | Field | x, y | vx, vy | delta | z | What |
 |---|---|---|---|---|---|
-| **S6 1-4 fast** | 959.9, 1071.9 | 9.51, -1.34 | 14.8 | 10.0 | **Seen on the ground on one orbit** (DECam 11 and 12 January 2019, ZTF 2018 to 2021, unlinked MPC tracklet C1M76NP of December 2025) **and blind in S33 1-3**: peak (1412.2, 168.7), z 6.7, predicted (1412.3, 168.7). a 20.276, e 0.348, i 18.96, r 13.9 au, V about 22.4. No match in the lists checked, but another survey has measured it (the tracklet). Review by Fable under way. `results/followup/s6_1_4_960_1072.md` |
-| **S33 1-3 fast** | 746.0, 485.9 | 8.36, -0.15 | 15.1 | 8.4 | Clean point source, steady, r about 17.6 au if real, i probably 9 to 26 deg, nothing known. S6 1-3 (60%) shows no match but is too shallow to count. **I run S46 1-4 next** (94% of its orbits in a band 35 px wide, not in the field list), rule written first: `results/followup/s33_1_3_746_486.md` |
-| **S38 1-3 fast** | 1649.6, 1521.6 | 7.00, 0.93 | 15.6 | 8.8 | Clean point source, steady, r about 18.5 au if real, nothing known. **No match in S11 1-3 and 1-4 (95% of its orbits, same depth)**, which counts against it: `results/followup/s38_1_3_1650_1522.md` |
+| **S6 1-4 fast** | 959.9, 1071.9 | 9.51, -1.34 | 14.8 | 10.0 | **Seen on the ground on one orbit** (DECam 11 and 12 January 2019, ZTF 2018 to 2021, unlinked MPC tracklet C1M76NP of December 2025) **and blind in S33 1-3** (z 6.7, 0.1 px from the orbit) **and S46 1-4** (z 11.4, 1.8 px from a place pushed before loading). a 20.276, e 0.348, i 18.96, r 13.9 au, V about 22.4. No match in the lists checked, but another survey has measured it (the tracklet). **Independent review: stands, with corrections** (`..._review.md`). `results/followup/s6_1_4_960_1072.md` |
+| **S33 1-3 fast** | 746.0, 485.9 | 8.36, -0.15 | 15.1 | 8.4 | Clean point source, steady, r about 17.6 au if real, i probably 9 to 26 deg, nothing known. S6 1-3 (60%) shows no match but is too shallow to count. S46 1-4 (94%) has one peak in the box (z 6.6), but about one is expected by chance there. Archive search under way: `results/followup/s33_1_3_746_486.md` |
+| **S38 1-3 fast** | 1649.6, 1521.6 | 7.00, 0.93 | 15.6 | 8.8 | Clean point source, r about 18.5 au if real, nothing known. **No match in S11 (95% of its orbits) nor in S65 1-3 (lead)**: probably chance: `results/followup/s38_1_3_1650_1522.md` |
 | **S1 1-4 slow** | 950.2, 1504.3 | 4.41, -0.12 | 33.6 | 8.9 | **Identified: GCT0130**, reported by G. Cerati without designation. Its published orbit, fixed at this peak, predicts the blind peak in S28 1-4 (949.6, 1470.5; z 6.7, worker M) to 2.1 px. Not our find. `results/followup/s1_1_4_slow_two_peaks.md` |
 | S38 1-4 slow | 1231.4, 1319.6 | 4.77, 0.35 | 25.9 | 8.3 | Clean point source, nothing known. No match in S11 1-4 (96% of its orbits): `results/followup/s38_1_4_1231_1320.md` |
 | S1 1-4 slow | 307.8, 1153.9 | 3.51, -0.17 | 36.2 | 8.7 | Probably 2025 NA550 (Rubin, 34-day arc, V 22.3), 1.3 px after a small shift along its orbit. Not seen in S28 1-4, where z near 7 was expected |
-| **S7 1-3 slow** | 1666.0, 1976.8 | 3.77, 0.09 | 53.3 | 8.2 | **Seen on the ground on one orbit** (15 DECam images on 9 nights 2015 to 2024, ZTF). a 41.601, e 0.128, i 18.47, r 38.8 au, V about 22.9. No match in the lists checked. Review by Fable under way. `results/followup/s7_1_3_1666_1977.md` |
+| **S7 1-3 slow** | 1666.0, 1976.8 | 3.77, 0.09 | 53.3 | 8.2 | **Seen on the ground on one orbit** (15 DECam images on 9 nights 2015 to 2024, ZTF). a 41.601, e 0.128, i 18.47, r 38.8 au, V about 22.9. No match in the lists checked. **Independent review: stands, with corrections** (`..._review.md`). `results/followup/s7_1_3_1666_1977.md` |
 | S7 1-3 fast | 1910.4, 1125.2 | 6.61, 0.02 | 18.2 | 10.6 | 2026 EH139 (97-day arc). Offset steady at 13.6 to 14.0 px over the sector, same speed and direction |
 | S7 1-3 slow | 921.4, 1774.2 | 3.79, -0.19 | 37.7 | 9.6 | Probably 2026 ES136 (39-day arc, V 21.9). Offset steady at 8.4 to 8.8 px |
 | S6 1-3 slow | 101.5, 665.3 | 3.10, -0.04 | 47.4 | 8.0 | Blind peak that agrees with DP2-U001, a report from the SkyDex list without a designation (orbit 2013 to 2026, a 47.5 au): 0.2 px from its predicted place, same speed, direction and brightness. **The same orbit falls on both CCDs of MIT Candidate-6 (S6 1-3 and S45 2-4), with its distance and inclination**: `results/followup/s6_1_3_102_665_candidate6.md`. Not our find |
