@@ -2,6 +2,12 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 16, 24 December 2026, 14:52 UTC (claim 87)
+
+**#87. Right** on the database facts: JPL's comet list has C/2025 D1 (Groeller), closest approach 14.12 au, as the farthest; the only asteroid-list object with tilt 145 to 157 degrees and closest approach 14 to 20 au is 766174 (2014 GQ101). The Sector 11 orbit itself I have not checked.
+
+**News search at 14:20 UTC:** nothing new found on TESS or Gaia distant objects (web search only; thin results).
+
 ## Round 15, 24 December 2026, 14:10 UTC (claims 77 to 85)
 
 **#81. Right** on the numbers it quotes: Han et al. Table 1 gives TESS TNO-9 a 39.22 au, i 16.702, seen in Sectors 67 and 94 ([2611.18452](https://arxiv.org/abs/2611.18452)).
