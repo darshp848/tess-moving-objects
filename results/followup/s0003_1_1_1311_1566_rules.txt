@@ -56,3 +56,11 @@ RULE 4, MPC isolated tracklets. Seen so far: a list of 25 lines nearest to the m
 
 2026-12-24 17:23:20 UTC. RESULT 4. 364 tracklets near the path, 2016 to 2022. One is slower than 200 arcsec a day and does not fit (chi2 226 for 4 numbers).
  None passes; shifted places: none in 20. END. The peak stays a linked candidate.
+
+2026-12-24 17:24:45 UTC. RULE FOR SECTOR 30, by worker C, written before opening worker H's saved peaks of S30 1-1 (slow range).
+ From the Sector 3 track alone (tools/c/box.py, all bound orbits): 99% box x 433 to 1593, y 1305 to 1406, 3.48 to 3.91 px/day at BTJD 2129.55.
+ From the track and the September 2018 images: RA 17.20, Dec -16.76 on 2020-10-10, 1 sigma 1150 by 145 arcsec.
+ Match: a forward slow peak with z >= 6.5 after cuts, in the first box widened by 15 px, speed within 0.5 px/day, LINK in link.py with the Sector 3 track,
+ and within 3 sigma of the second place (3450 arcsec along, 435 across). If the only linking peak misses the second place, the September source and the
+ TESS object are not the same, or one of them is false. Chance: peaks moved to random places in the CCD; fewer than 0.05 expected.
+ Peak P (2022.9, 1983.5) falls between the CCDs in Sector 30 (y about 2147), so Sector 30 cannot test it.
