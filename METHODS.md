@@ -5,7 +5,7 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
-## For the lead, 16:38 UTC: peak 2 is now seen alone on a single night. CFHT, September 2009
+## For the lead, 16:31 UTC: peak 2 is now seen alone on a single night. CFHT, September 2009
 The independent review (Fable, own code, rules written before the pixels) is finished: **real; no designation found; others reported it before us.** Files: `results/followup/peak2_review/` (start with `review.md`), picture: `results/followup/peak2_cfht2009.png`.
 
 - **CFHT MegaPrime, 21 September 2009:** a point source in five single exposures (g S/N 33 to 36, i S/N 28 to 30) that moves among fixed stars. 20 September 2009: two more, 1.5 arcsec from a star, measured after subtraction. The place was fixed before the images were opened. The object lies 1.9 arcsec from it on both nights, 2 formal errors along the track, 10 years before the first data used in the orbit. Nothing is at these places on the other night. So the rule in your list ("a night that shows the object alone") is met.
@@ -210,6 +210,7 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 39 | **Separate cleaning for the slowest objects** (1 to 2.2 px/day): 27-day knots, 8 components, 256 px blocks | S23 1-2, 262 pieces, ratio of median S/N: all three together **0.75 +- 0.02**. Alone: knots 1.03 +- 0.02, 8 components 0.72 +- 0.02, 256 px 0.92 +- 0.02 | knots or 256 px alone: about 3 times more random tracks beyond 4 sigma | - | **drop**. The rule asked for 1.15. S19 1-2 not run. The gains of 6 to 11% in test 13 (S19) do not carry over to this field |
 | 38 | **Slow grid floor 5.0 on a second field**, S23 1-2 (sparse) | true z 6.5 to 7.5: 36 of 41 against 25 (+27 points); 7.5 to 8.5: 37 of 44 against 35 | reversed places over 6.5: 20 against 17; over 7.0: 1 and 1; over 7.5: 0 and 0 | +20 s | **confirmed: adopt b01f9ab** |
 | 37 | **Grid floor 5.5 or 5.2 instead of 6.0, fast range** (S19 1-2, 400 injections, same rule as test 36) | true z 6.5 to 7.5: 59 of 68 against 54 (+7 points; the rule asked for +10); 7.5 to 8.5: 40 of 40 against 39; over 8.5: 111 of 112 against 110. 5.2 gives the same as 5.5 | reversed places over 6.5: 73 against 65; over 7.0: 13 and 13; over 7.5: 0 and 0 | +84 s per field (5.5), +188 s (5.2) | **drop**: under the rule. The fast grid keeps 6.0. |
 | 36 | **Grid floor 5.0 instead of 6.0, slow range** | injections of true z 6.5 to 7.5: 42 of 46 against 33; 7.5 to 8.5: 39 of 41 against 34 | reversed over 6.5: 24 against 21; over 7.5: 1 and 1 | +25 s per field | **adopt now**: `git cherry-pick b01f9ab` |

@@ -1,0 +1,10 @@
+present          n 262 median S/N 12.00 by rate 11.20 14.13 | against first: all 1.000+-0.000 by rate 1.000+-0.000 1.000+-0.000 | noise 0.64 0.78 beyond 4: 10.2e-4 -4: 17.3e-4 3: 12.6e-3 | 13s
+knot27           n 262 median S/N 12.38 by rate 11.40 14.00 | against first: all 1.031+-0.022 by rate 1.018+-0.025 0.991+-0.019 | noise 0.70 0.85 beyond 4: 28.6e-4 -4: 17.4e-4 3: 12.6e-3 | 11s
+npc8             n 262 median S/N 8.65 by rate 7.78 9.90 | against first: all 0.721+-0.018 by rate 0.695+-0.021 0.701+-0.017 | noise 1.04 1.18 beyond 4: 14.3e-4 -4: 15.3e-4 3: 13.4e-3 | 13s
+blk256           n 262 median S/N 11.04 by rate 10.17 12.68 | against first: all 0.920+-0.020 by rate 0.908+-0.015 0.897+-0.019 | noise 0.67 0.84 beyond 4: 37.8e-4 -4: 20.4e-4 3: 18.8e-3 | 26s
+all three        n 262 median S/N 9.04 by rate 8.18 10.18 | against first: all 0.753+-0.022 by rate 0.731+-0.022 0.721+-0.019 | noise 1.12 1.26 beyond 4: 7.1e-4 -4: 6.1e-4 3: 9.9e-3 | 23s
+knot27 blk256    n 262 median S/N 11.76 by rate 10.95 13.31 | against first: all 0.980+-0.023 by rate 0.978+-0.019 0.942+-0.022 | noise 0.71 0.86 beyond 4: 38.9e-4 -4: 17.4e-4 3: 14.5e-3 | 24s
+
+real	3m29.205s
+user	5m28.649s
+sys	1m10.417s
