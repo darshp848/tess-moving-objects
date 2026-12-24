@@ -61,7 +61,7 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 | A19 | tilted backward (108 degrees); 257, 20.1 | 3 nights in 2019; 4 TESS sectors | third night not fully blind | yes |
 | A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
 | A3, A21 | beyond Neptune | sums of many images only | no single image shows them | A21 no |
-| A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, no clean pass) | **candidates only** | partly |
+| A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, not blind) | **candidates only** | partly |
 
 A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. A25 is too weak to judge. For A18 and A20, camera images that should show a point of light show none.
 
