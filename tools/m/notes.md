@@ -31,6 +31,14 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## Pair E passed its test in a third sector (written 17:35 UTC)
+**S96 1-1 slow (651.1, 732.9) z 11.1, 4.90 px/day, V about 21.9, no known object.** Box pushed at 16:47 UTC, before the field was loaded at 17:07 UTC: x 654 (640 to 667), y 733 (732 to 734), widened by 15 px; speed 4.6, corrected to 5.0 px/day at 17:15 UTC, before the search (the peak passes with either). It is the only slow peak of z 7.5 or more on that CCD. Point-like, present in odd and even bins and in both orbits; a dark patch beside it is what star subtraction leaves.
+- **One orbit through S28 1-1 (526, 1089) z 18.1, S68 1-2 (630, 923) z 20.2 and S96 1-1 (651, 733) z 11.1:** chi-square 7.5 for 7 degrees of freedom, probability 0.38. Heliocentric elements at JD 2459074.5 (August 2020): r 24.167 +- 0.030 au, perihelion 22.82 +- 0.03 au, i 27.050, node 76.253. **The size is not measured:** e 0.992 +- 0.007 sits at the bound limit of the code, so a is anything above about 700 au by the formal errors, and unbound orbits were not tried. Formal errors only (`results/part-b/three_E_orbit.json`). Each sector left out in turn gives an orbit that fits the other two.
+- **Chance:** 3 forward slow peaks of z 6.5 or more on the CCD, widened box 57 x 32 px, 0.04% of it: 0.001 expected in the box at any speed.
+- **Known objects:** nothing in the MPC file, 3,117 reported orbits, JPL comets, Han et al. 2026. JPL's service was asked near the S28 place only. Session K has not checked the joint orbit.
+- **Status: linked candidate in three sectors (2020, 2023, 2025). Not confirmed from the ground.** The first DECam image looked at (rules in `results/followup/m_pairE_rules.txt`) gave no pass, with 72 to 76% of planted stars found. The new orbit makes the regions small; that test goes on.
+- Next place: S106 1-2 x 694 (693 to 695), y 760 (759 to 761), 4.2 px/day.
+
 ## Speeds of my boxes corrected (17:15 UTC, while S96 1-1 was still loading)
 Session P found at 17:12 UTC that its tool gave the speed of the middle day, not the mean over the sector that the search measures. My boxes came from that tool. Places do not change. New speeds with P's corrected code: **pair E: S96 1-1 5.0 px/day (was 4.6), S106 1-2 4.2 (was 3.9)**; pair A: S69 1-4 8.5 (was 8.3; the peak has 8.38), S96 1-3 9.1 (was 8.4), S92 4-3 7.1. The rule for S96 1-1 is unchanged otherwise: forward peak of z 6.5 or more in x 654 (640 to 667), y 733 (732 to 734), widened by 15 px, speed within 0.5 px/day of 5.0, and one orbit fits all three sectors (probability above 0.001). If only the old speed fits, I will say so.
 

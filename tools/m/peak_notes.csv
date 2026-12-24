@@ -42,10 +42,6 @@ s0001_1_2,slow,1611,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by it
 s0001_1_2,slow,1612,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; second sector S28 1-2 (2039, 1543)",known
 s0028_1_2,slow,2039,"**TESS TNO-11 (Han et al. 2026)** = GCT0331 of SkyDex by its elements; found in the box written for S1 1-2 (1612, 1786)",known
 s0001_1_2,fast,848,"most of the signal after BTJD 1345; 81% of its orbits fall on S28 1-2, nothing there fits: weak",open
-s0028_1_1,slow,526,"**unmatched, clean point source; one orbit, at the edge of being bound, fits it and S68 1-2 slow (630, 923) z 20.2: pair E.** Third sector S96 1-1",open
-s0028_1_1,slow,527,"**unmatched, clean point source; one orbit, at the edge of being bound, fits it and S68 1-2 slow (630, 923) z 20.2: pair E.** Third sector S96 1-1",open
-s0068_1_2,slow,629,"**unmatched; pair E with S28 1-1 (526, 1089)**",open
-s0068_1_2,slow,630,"**unmatched; pair E with S28 1-1 (526, 1089)**",open
 s0068_1_2,slow,664,"TESS TNO-4 (Han et al. 2026), 4 px from the place written before",known
 s0068_1_2,slow,665,"TESS TNO-4 (Han et al. 2026), 4 px from the place written before",known
 s0068_1_2,slow,1076,"unmatched, clean; no partner in S28 1-2 where all of its bound orbits fall",open
@@ -60,3 +56,9 @@ s0069_1_4,fast,1426,"asteroid streaks through the source",drop
 s0069_1_4,fast,349,"point-like but a streak early in the sector lifts it; above 14 px/day: weak",open
 s0069_1_4,slow,588,"unmatched, clean point source. One sector",open
 s0069_1_4,slow,379,"unmatched, odd 5.6 and even 3.2. One sector",open
+s0028_1_1,slow,526,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0028_1_1,slow,527,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0068_1_2,slow,629,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0068_1_2,slow,630,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0096_1_1,slow,651,"**linked candidate E in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0096_1_1,fast,1905,"at the threshold; reversed peaks reach 7.25 here. One sector",open
