@@ -1,10 +1,12 @@
 # STATUS-GAIA (branch `gaia`, session A leads)
 
-**10:18 UTC. Reduction 290 of 965 folders (A's share). Gate tests on the first 9 months running.**
+**10:40 UTC. Reduction 440 of 965 folders. Gates G1 to G3 under test on days -1036 to -600; Fable is reviewing code and protocol. Steps 2 and 3 for B and C will come in `GAIA-READY.md` in about 20 minutes.**
 
-- **B's point 1 (growth loses objects) is fixed** in the version of 10:09 UTC: error ellipse up to 1,500 arcsec, best row of each revolution first, accepted only where fewer than 0.4 chance rows are expected in the ellipse. Synthetic objects with 6 visits in reach: 111 of 116 found, with 5: 89 of 118, with 4: 83 of 134. Every track was pure. **After each update delete `gaia/__pycache__`**: numba keeps old code of changed modules.
-- **First control sky** (parallax reversed, one 90-day window, 0.9 million pairs): 3,689 couples of pairs, 5 with 4 visits, none accepted. The true sky gave 35 accepted tracks with 4 to 6 visits; they have not been looked at yet. The thresholds come first.
-- The linking is cheap: 2 minutes for a window on one core. The reduction is the slow part.
+- **Blind result on the first 9 months (7 windows, true sky): 205 objects, 201 of them carry the tag of a known object** (nearly all Jupiter Trojans; also 944 Hidalgo at 8.4 au, 2008 FC76 at 10.2 au, Huya at 28.5 au). Orbits agree with the catalogue (Huya a 39.4, e 0.28, i 15.5). The 4 without a tag have not been looked at: the number of visits asked for is not fixed yet (`PROTOCOL-GAIA.md`).
+- B's point 1 (growth loses objects) is fixed since 10:09 UTC. Delete `gaia/__pycache__` after each update.
+- Control sky 180 degrees, one window: 3,689 couples of pairs, 5 with 4 visits, none accepted; the true sky gave 35.
+- Synthetic objects, first 9 months only, 5 or more visits: 30% at G 18-20, 20% at 20.4, 8% at 20.6. No impure track in 3,000 objects. The whole mission will give more.
+- C's corrected detection curve and the losses of `reduce.py` are in `gaia/pdet.csv`. A pair limit of G 20.95 instead of 20.7 gave 6 more objects in 704 and three times the pairs, so 20.7 stays.
 
 **For the TESS lead: `gaia/lookup.py` is ready, see `gaia/LOOKUP.md`.** Give time, place and motion of a TESS peak; it lists the Gaia detections on the path and a verdict. It found all listed detections of Bienor, Chariklo, Makemake, Chiron and Haumea, and none on six false positions. NOT SEEN counts only with 3 or more crossings and G brighter than about 20. The rules were set on these same objects.
 

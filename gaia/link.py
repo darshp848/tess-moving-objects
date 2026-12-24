@@ -9,7 +9,7 @@ SIG = 0.07 / M.AS                 # position error per axis used in the fits
 DS = 1.3e-3                       # step in 1/r (1/au)
 CELL = 300.0                      # arcsec, position cell of the cluster search
 REACH = 160.0                     # days of growth on each side
-GPAIR = 20.7                      # both members of a pair must be brighter than this (on-board G); growth uses all rows
+GPAIR = float(os.environ.get('GPAIR', 20.7))                      # both members of a pair must be brighter than this (on-board G); growth uses all rows
 def hypotheses():
     H = []
     for s in np.arange(1/31.0, 1/5.3 + DS/2, DS):

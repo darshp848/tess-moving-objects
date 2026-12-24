@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M
 SPACING = np.array([[1.7754, 1.7770], [4.2264, 4.2289]]) / 24   # 6 h pairs: 5% of the real ones, most of the false ones
 CAP = 150             # pairs kept in one 0.84 sq deg cell and folder: those with the brightest faint member
-GPAIR = 20.7          # both members brighter than this on-board G; growth in growlinks.py uses all rows
+GPAIR = float(os.environ.get('GPAIR', 20.7))          # both members brighter than this on-board G; growth in growlinks.py uses all rows
 RMIN, RMAX = 5.3, 31.0; DG = 0.6; TOL = 0.35 / M.AS       # allowance for the two position errors
 RGRID = 1/np.linspace(1/RMIN, 1/RMAX, 25)
 @nb.njit(cache=True, fastmath=True)
