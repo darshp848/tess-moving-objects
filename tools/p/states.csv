@@ -1,0 +1,20 @@
+field,range,x,y,weight,state
+s0023_1_2,slow,729.4,253.2,0,peak 3 of the lead: confirmed from the ground
+s0019_1_4,slow,71.9,1900.3,0,peak 4 of the lead: confirmed from the ground
+s0073_1_3,slow,1917.7,1536.9,0,peak 4 of the lead: confirmed from the ground
+s0020_1_4,fast,2037.6,731.5,0,residue beside (87) Sylvia (worker E)
+s0020_1_4,fast,1546.8,200.2,0,residue beside (363) Padua (worker E)
+s0009_1_4,fast,699.8,810.0,0,smeared star residue (lead)
+s0020_1_3,fast,1141.8,1127.4,0,star residue (worker D)
+s0006_1_3,slow,101.5,665.3,0,reported by others: SkyDex DP2-U001 (worker D)
+s0007_1_3,slow,921.4,1774.2,0,known: 2026 ES136 (session F)
+s0007_1_3,fast,1910.4,1125.2,0,known: 2026 EH139 (session F)
+s0013_1_3,fast,954.2,1281.8,0,known: 2025 NP607 (worker E)
+s0003_1_3,fast,315.1,432.0,0.05,not seen in deep ground images (worker C)
+s0002_1_3,slow,1622.7,1511.5,0.05,not seen in ZTF (worker B)
+s0002_1_3,fast,1545.4,1356.0,0.5,moving source also in ZTF; follow-up by the lead and fable-review
+s0011_1_4,fast,973.4,1831.6,1,follow-up by the lead
+s0017_1_3,slow,955.9,1606.6,0.5,seen in ZTF at predicted places (worker B); follow-up by session F
+s0003_1_3,slow,373.7,1776.3,0,known: 2026 XB1 = GCT0204 (worker C)
+s0002_1_3,fast,1826.3,156.5,0.2,near comet P/2012 B1 (worker B)
+s0007_1_4,slow,335.8,1813.4,0.5,probably MIT TNO-8 (Han et al. 2026)
