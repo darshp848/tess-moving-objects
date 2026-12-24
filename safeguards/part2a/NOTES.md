@@ -1,0 +1,34 @@
+# Part 2a: one night out, for the ZTF sums of A8, A14, A3 and A10
+
+One Claude Opus subagent of session "safeguards", 24 December 2026. No astronomer has checked this. Nothing was sent to anyone. Rules: `../RULES.md` part 2 and `RULES-ADDED.md`.
+
+**What was done.** Han et al. 2026 take each night out of a summed detection in turn and ask for S/N 8 without it. Our sums had not been tested this way. No values per image were saved, so all images were fetched again from IRSA and measured again with the published loaders, cuts and places. "F" is the sum at the frozen best orbit. "R" is the highest value over the same orbits, searched again. Both are given; F decides.
+
+**How to read the numbers.** The first "found again" value is the highest over a set of orbits (a search), except for A3, where it is a forced sum at the exact place of a frozen orbit. "Holds" is S/N 8 or more without any one night. "Weak" means the full sum passes and the sum with one night less does not. "Below the floor" means that the full sum itself does not pass. "Place known" needs an orbit region of 2 arcsec or less.
+
+| Object | Sum | Images | Nights | Published S/N | Found again | Lowest without one night (night) | R there | Heaviest night: weight | Largest signal share | Region searched (95%) | Highest displaced search, full / without that night | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A8 | 2018 | 54 | 22 | 7.7 (54 images) | 7.47 | **6.55** (2018-09-07) | 6.55 | 17% (2018-09-10) | 17% (2018-09-07) | 5.3 arcsec, 1500 orbits x 169 shifts | 5.04 / 4.99 (48) | Below the floor |
+| A8 | 2021 | 67 | 29 | 6.7 (67 images) | 6.77 | **6.23** (2021-11-03) | 6.24 | 11% (2021-11-03) | 13% (2021-11-03) | 9.8 arcsec, 300 orbits x 25 shifts | 3.48 / 3.87 (48) | Below the floor |
+| A8 | 2020 | 100 | 46 | 8.2 (100 images) | 8.24 | **7.74** (2020-07-24) | 7.74 | 7% (2020-07-24) | 9% (2020-07-24) | 111.3 arcsec, 600 orbits x 25 shifts | 4.42 / 4.19 (48) | Weak |
+| A8 | 2018 wide | 54 | 22 | 8.8 (54 images) | 9.13 | **8.05** (2018-09-10) | 8.05 | 15% (2018-09-10) | 19% (2018-09-10) | 5.3 arcsec, 1500 orbits x 169 shifts | 4.64 / 4.44 (48) | numbers only: filter chosen after a look |
+| A14 | Z1 | 27 | 16 | 8.65 (26 images) | 8.83 | **7.73** (2020-01-16) | 7.9 | 27% (2020-01-16) | 25% (2020-01-16) | 16.5 arcsec, 3000 orbits x 1 shifts | 4.75 / 5.02 (120) | Weak |
+| A14 | Z4a | 63 | 31 | 11.5 (63 images) | 11.53 | **10.76** (2019-11-04) | 10.76 | 9% (2019-11-04) | 11% (2019-11-04) | 15.0 arcsec, 2000 orbits x 1 shifts | 4.56 / 4.36 (120) | Holds |
+
+| Object, sum | Even source: S/N, lowest without one night | Source in one night: S/N, lowest |
+|---|---|---|
+| A8 2018 | 7.94, 7.01 | 10.4, 1.27 |
+| A8 2021 | 6.66, 6.13 | 10.99, 1.56 |
+| A8 2020 | 7.83, 7.23 | 9.37, 0.47 |
+| A8 2018 wide | 7.92, 7.24 | 10.57, 0.97 |
+| A14 Z1 | 7.32, 6.1 | 8.86, 0.99 |
+
+## A8
+- All three sums came back: 7.47 (published 7.7), 6.77 (6.7) and 8.24 (8.2), with the same number of images and the same best shift in 2018.
+- **No sum of A8 holds.** Autumn 2020 is the only one over 8, and it falls to 7.74 without 24 July 2020: "Weak". It is close. The night carries 7% of the weight and 9% of the signal, so no single night makes this sum.
+- September 2018 falls from 7.47 to 6.55, autumn 2021 from 6.77 to 6.23. Both stay above every displaced search (5.0 and 3.9). They are "below the floor" because the full sums are under 8 and the place was not known to 2 arcsec.
+- Autumn 2020 with the published cut: six blank images out. Without this cut the sum is 5.96 and falls to 2.44 without 27 July 2020. That night then carries 78% of the weight. So the result needs the cut. The cut is by depth, not by effect.
+- September 2018 with the wide filter (15 x 2 arcsec) gives 9.13 and still 8.05 without 10 September. This is not a test: the filter was chosen after a look at these images. It is given as information.
+- By the rule, A8 has no sum that carries the words "confirmed by stacked images". It is already a "linked candidate", and stays one.
+- The planted even source at the flux of A8 does not reach 8 without one night either (7.0, 6.1, 7.2). So these sums are too shallow for Han's limit: an honest source of this brightness would fail too. The result is "not strong enough", not "false".
+

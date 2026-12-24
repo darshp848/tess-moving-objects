@@ -287,14 +287,27 @@
   "reproduced": true,
   "verdict": "Below the floor",
   "planted": {
+   "even, measured flux": {
+    "place": [
+     55.4,
+     23.0
+    ],
+    "before": 4.05,
+    "share_of_flux_back": 0.81,
+    "sn": 6.55,
+    "lowest_F": 5.74,
+    "night": "2018-09-10",
+    "verdict": "above 5"
+   },
    "even": {
     "place": [
      55.4,
      23.0
     ],
-    "before": 4.08,
-    "sn": 6.55,
-    "lowest_F": 5.74,
+    "before": 4.05,
+    "share_of_flux_back": 0.81,
+    "sn": 7.94,
+    "lowest_F": 7.01,
     "night": "2018-09-10",
     "verdict": "above 5"
    },
@@ -667,14 +680,27 @@
   "reproduced": true,
   "verdict": "Below the floor",
   "planted": {
+   "even, measured flux": {
+    "place": [
+     -3.7,
+     -120.9
+    ],
+    "before": 2.275,
+    "share_of_flux_back": 0.99,
+    "sn": 6.59,
+    "lowest_F": 6.07,
+    "night": "2021-11-03",
+    "verdict": "above 5"
+   },
    "even": {
     "place": [
      -3.7,
      -120.9
     ],
-    "before": 2.29,
-    "sn": 6.59,
-    "lowest_F": 6.07,
+    "before": 2.275,
+    "share_of_flux_back": 0.99,
+    "sn": 6.66,
+    "lowest_F": 6.13,
     "night": "2021-11-03",
     "verdict": "above 5"
    },
@@ -1213,14 +1239,27 @@
    "ztf_20201013294549_000450_zg_c09_o_q4_sc"
   ],
   "planted": {
+   "even, measured flux": {
+    "place": [
+     -31.7,
+     34.1
+    ],
+    "before": 3.275,
+    "share_of_flux_back": 0.99,
+    "sn": 7.78,
+    "lowest_F": 7.19,
+    "night": "2020-10-14",
+    "verdict": "above 5"
+   },
    "even": {
     "place": [
      -31.7,
      34.1
     ],
-    "before": 3.28,
-    "sn": 7.78,
-    "lowest_F": 7.19,
+    "before": 3.275,
+    "share_of_flux_back": 0.99,
+    "sn": 7.83,
+    "lowest_F": 7.23,
     "night": "2020-10-14",
     "verdict": "above 5"
    },
@@ -1528,15 +1567,28 @@
   "reproduced": true,
   "verdict": "Holds",
   "planted": {
+   "even, measured flux": {
+    "place": [
+     -90.0,
+     0.0
+    ],
+    "before": 2.99,
+    "share_of_flux_back": 0.99,
+    "sn": 7.84,
+    "lowest_F": 7.16,
+    "night": "2018-09-16",
+    "verdict": "above 5"
+   },
    "even": {
     "place": [
      -90.0,
      0.0
     ],
     "before": 2.99,
-    "sn": 7.84,
-    "lowest_F": 7.16,
-    "night": "2018-09-16",
+    "share_of_flux_back": 0.99,
+    "sn": 7.92,
+    "lowest_F": 7.24,
+    "night": "2018-09-10",
     "verdict": "above 5"
    },
    "one night": {
