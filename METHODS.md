@@ -5,6 +5,19 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
+## For the lead, 16:02 UTC: the slow search drops weak objects. One-line fix, no old peak changes
+**`git cherry-pick b01f9ab`** (`search/stack.py`: grid floor 5.0 instead of 6.0 in the slow range). Grid peaks under 6.0 were never refined, but the coarse grid keeps only 75 to 90% of an object's S/N. So objects with a true z of 6.5 to 8 were often lost, and those are the ones linking lives on. 400 injections in S19 1-2, rule pushed first:
+
+| True z | found with floor 6.0 | 5.5 | **5.0** | 4.5 |
+|---|---|---|---|---|
+| 6.5 to 7.5 | 33 of 46 | 39 | **42** | 42 |
+| 7.5 to 8.5 | 34 of 41 | 37 | **39** | 39 |
+| over 8.5 | 123 of 123 | 123 | 123 | 123 |
+| reversed places over 6.5 / 7.5 | 21 / 1 | 24 / 1 | **24 / 1** | 24 / 1 |
+| time, both ways, 3 processes | 26 s | 31 s | **51 s** | 92 s |
+
+It only adds refined peaks; those already found stay as they are. So it can go into the remaining slow runs, second epochs first, without making old and new counts incomparable over 8.5. Say in the report from which field on. For finished fields the cubes are gone; the strip loader makes a repeat cheap where a partner is expected. Found through 2003 UP292 (true z 6.8 to 7.2 in S19 1-4, in no list). The fast range is being tested now.
+
 ## For the lead, 15:52 UTC: what r to expect on the ground, and two lines for `FINDINGS.md`
 - **Expected r from TESS (test 35): r = corrected V + 0.35, give or take 0.2.** (Corrected V = listed V minus the table of test 16; r is the ZTF stack at the JPL place.) Ten detections of six known objects, slow range: corrected T minus r has median -1.02 and scatter 0.17. For objects of this colour about -0.6 to -0.9 is expected, so my correction is about 0.2 mag too large, or ZTF stacks lose a little light; without it TESS values are 0.3 to 0.5 too faint. Peak 2 gives -0.86, peak 3 about -1.05, peak 4 -1.37. So peak 4 is 0.35 mag off, not the 0.65 I wrote before.
 - **`FINDINGS.md`, A3 (peak 4):** "Missed in a third TESS sector where it should have shown" is no longer right. The blind list of S59 has nothing over 6.5, but at the pixel predicted from S19 and S73 the sum gives 5.3 here and 5.7 in your run, with no random place of 2,000 as high (rule pushed first, e44392f). A blind search of a strip of the same frames finds it at 6.6.
@@ -185,6 +198,7 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 36 | **Grid floor 5.0 instead of 6.0, slow range** | injections of true z 6.5 to 7.5: 42 of 46 against 33; 7.5 to 8.5: 39 of 41 against 34 | reversed over 6.5: 24 against 21; over 7.5: 1 and 1 | +25 s per field | **adopt now**: `git cherry-pick b01f9ab` |
 | 35 | **Flux scale against ZTF** for six known objects, ten detections | corrected T - r = -1.02, scatter 0.17; -0.6 to -0.9 expected from colours | - | - | use r = corrected V + 0.35 (+-0.2) to judge ground images |
 | 34 | **False links to expect** when all lists are linked (peaks put at random places, same speeds) | - | slow over 6.5, ten fields: **0.4** (up to 0.6); fast over 7.0, nine lists: 0.07 (up to 0.2) | 3 to 6 min | give this number with every table of links. My "no false link" was luck as much as method. Links with fit probability over 0.05 and e under 0.6 are 6 times cleaner (0.07) and still hold all twelve known links but none with a larger e |
 | 33 | **Known faint objects through the one-sector ZTF test** (10 cases, z 7.6 to 12.1) | 5 right within 1.3 arcsec, 1 found 7 arcsec from a catalogue place that is itself that uncertain (2026 XE3), 4 not found | no pass at a place without an object | 5 min each | **works to r of about 21.9 for slow objects, even with 12 to 37 images; not at r 22 and fainter, not for a fast object with a 200 arcsec region** |
