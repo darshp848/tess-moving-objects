@@ -91,3 +91,19 @@ An AI agent that had no part in this work tried to break it: `LINKS-H-REVIEW.md`
 - **Pair 1: the review says possible link, not more.** It did not have worker E's ground sources and prewritten box (section "Pair 1"). With those I keep "linked candidate"; the lead decides.
 - Its corrections on chance, brightness and segments are made above.
 - **Next test it proposes for pair 2:** S94 1-3 or S105 1-3. Han et al. list two candidates on these CCDs and none with this tilt, so either their search missed it or it is not there.
+
+## Second look with worker E's code: results (19:12 UTC)
+"Supported" means S/N of 6 or more and no quarter with over 60% of the signal, E's own rule, fixed before.
+
+| Peak | z here | E's S/N (local) | Opposite motion | Supported |
+|---|---|---|---|---|
+| S13 1-2 slow (73, 1988), pair 2 | 11.7 | 7.9 (8.4) | 3.5 | yes |
+| S27 1-1 slow (120, 2026), pair 2 | 7.7 | 5.4 (6.2) | 3.0 | **no**, just under the limit |
+| S27 1-1 slow (1582, 2040), single peak | 11.0 | 7.3 (8.6) | 3.0 | yes |
+| S27 1-1 fast (55, 1006) and (1305, 1027), called residue here | 8.6, 7.5 | 1.8, 4.2 | 2.3, 2.7 | no |
+| Known (328884) 2010 LJ109 in S13 and S27 | 13.2, 9.1 | 8.8, 6.5 | 1.9, 2.0 | yes |
+| Twelve strongest reversed peaks of the two fields, false by construction | 6.7 to 7.5 | eleven: 1.1 to 4.5; one: 37 (4.9) | | eleven no, **one yes** |
+
+The one reversed peak that passes (S27 1-1 slow, 1923, 1116) lies in very rough surroundings: its local S/N is only 4.9. So "supported" is not proof, and the local value should be read with it.
+
+E's code gives lower S/N than the main search in general (8.8 for 13.2, 7.9 for 11.7), so 5.4 for a z of 7.7 is about what a real source would give. But the rule was fixed, and by it the S27 peak is **not supported**. What holds it is its place: 0.5 px from where S13 and S67 put it. S67 was not repeated with E's code.

@@ -1,0 +1,27 @@
+18:35 start 13 1 2
+fast fwd {'x': 147.1, 'y': 1118.5, 'vx': -9.93, 'vy': -0.69, 'z': 13.16, 'known': ['(328884) 2010 LJ109'], 'e_sn': 8.81, 'e_local': 9.22, 'quarters_raw': [2.52, 8.9, 6.92, 8.1], 'opposite': 1.86, 'supported': True}
+fast fwd {'x': 978.1, 'y': 1541.5, 'vx': -7.86, 'vy': 0.2, 'z': 7.64, 'known': [], 'e_sn': 6.66, 'e_local': 6.07, 'quarters_raw': [2.64, 5.11, 7.06, 4.69], 'opposite': 4.56, 'supported': True}
+fast rev {'x': 116.5, 'y': 1466.7, 'vx': 14.76, 'vy': 3.38, 'z': 7.32, 'known': [], 'e_sn': 4.48, 'e_local': 4.23, 'quarters_raw': [1.63, 4.35, 2.02, 2.44], 'opposite': 3.21, 'supported': False}
+fast rev {'x': 871.8, 'y': 1775.4, 'vx': 13.43, 'vy': -0.72, 'z': 7.16, 'known': [], 'e_sn': 2.86, 'e_local': 2.32, 'quarters_raw': [4.66, 0.93, 4.63, 0.72], 'opposite': 4.06, 'supported': False}
+fast rev {'x': 1858.0, 'y': 1272.8, 'vx': 14.41, 'vy': 0.11, 'z': 7.11, 'known': [], 'e_sn': 3.56, 'e_local': 3.51, 'quarters_raw': [1.94, 1.26, 2.69, 4.07], 'opposite': 3.23, 'supported': False}
+slow fwd {'x': 73.4, 'y': 1988.4, 'vx': -3.84, 'vy': 0.28, 'z': 11.69, 'known': [], 'e_sn': 7.9, 'e_local': 8.43, 'quarters_raw': [8.79, 4.27, 9.07, 6.15], 'opposite': 3.49, 'supported': True}
+slow fwd {'x': 362.8, 'y': 2043.3, 'vx': -5.4, 'vy': 0.23, 'z': 7.76, 'known': [], 'e_sn': 1.53, 'e_local': 2.35, 'quarters_raw': [-2.44, 5.55, 3.4, 0.36], 'opposite': 1.21, 'supported': False}
+slow rev {'x': 1829.4, 'y': 2046.8, 'vx': 1.6, 'vy': 0.19, 'z': 7.29, 'known': [], 'e_sn': 1.06, 'e_local': 1.14, 'quarters_raw': [0.61, 4.24, -3.12, 2.1], 'opposite': 1.67, 'supported': False}
+slow rev {'x': 84.6, 'y': 1291.5, 'vx': 4.25, 'vy': 0.07, 'z': 6.87, 'known': [], 'e_sn': 2.86, 'e_local': 3.09, 'quarters_raw': [2.03, 2.37, 2.59, 3.46], 'opposite': 2.32, 'supported': False}
+slow rev {'x': 415.6, 'y': 265.0, 'vx': 3.33, 'vy': 0.62, 'z': 6.79, 'known': [], 'e_sn': 3.52, 'e_local': 3.51, 'quarters_raw': [4.2, 3.15, 2.2, 2.96], 'opposite': 1.79, 'supported': False}
+18:50 end 13 1 2
+18:50 start 27 1 1
+fast fwd {'x': 54.6, 'y': 1006.2, 'vx': -12.61, 'vy': -2.17, 'z': 8.57, 'known': [], 'e_sn': 1.8, 'e_local': 1.82, 'quarters_raw': [1.0, 2.7, 1.04, 0.0], 'opposite': 2.3, 'supported': False}
+fast fwd {'x': 1182.8, 'y': 873.0, 'vx': -9.74, 'vy': -0.37, 'z': 9.11, 'known': ['(328884) 2010 LJ109'], 'e_sn': 6.54, 'e_local': 8.92, 'quarters_raw': [4.88, 5.3, 8.18, 2.54], 'opposite': 2.01, 'supported': True}
+fast fwd {'x': 1304.7, 'y': 1026.5, 'vx': -14.95, 'vy': -2.1, 'z': 7.55, 'known': [], 'e_sn': 4.15, 'e_local': 4.02, 'quarters_raw': [2.9, 3.36, 4.1, 2.78], 'opposite': 2.7, 'supported': False}
+fast rev {'x': 1825.3, 'y': 903.7, 'vx': 12.7, 'vy': 1.87, 'z': 6.72, 'known': [], 'e_sn': 3.14, 'e_local': 2.66, 'quarters_raw': [4.24, 2.08, 3.57, 4.83], 'opposite': 2.02, 'supported': False}
+fast rev {'x': 1830.3, 'y': 456.3, 'vx': 16.7, 'vy': -0.92, 'z': 7.15, 'known': [], 'e_sn': 2.9, 'e_local': 2.64, 'quarters_raw': [0.18, 2.08, 2.07, 4.22], 'opposite': 2.64, 'supported': False}
+fast rev {'x': 1830.9, 'y': 41.2, 'vx': 16.5, 'vy': 1.68, 'z': 7.49, 'known': [], 'e_sn': 2.11, 'e_local': 3.44, 'quarters_raw': [1.7, -5.33, 5.52, 6.04], 'opposite': 1.58, 'supported': False}
+slow fwd {'x': 1582.4, 'y': 2040.4, 'vx': -4.64, 'vy': -0.35, 'z': 11.04, 'known': [], 'e_sn': 7.31, 'e_local': 8.56, 'quarters_raw': [6.29, 2.37, 6.4, 9.56], 'opposite': 3.03, 'supported': True}
+slow fwd {'x': 119.6, 'y': 2026.1, 'vx': -4.03, 'vy': 0.32, 'z': 7.68, 'known': [], 'e_sn': 5.4, 'e_local': 6.22, 'quarters_raw': [8.18, 2.68, 4.93, 5.12], 'opposite': 2.98, 'supported': False}
+slow rev {'x': 1923.0, 'y': 1115.7, 'vx': 4.1, 'vy': -0.07, 'z': 7.38, 'known': [], 'e_sn': 37.07, 'e_local': 4.85, 'quarters_raw': [25.3, 41.98, 60.94, 36.28], 'opposite': 3.51, 'supported': True}
+slow rev {'x': 1245.7, 'y': 724.3, 'vx': 5.7, 'vy': 0.04, 'z': 6.81, 'known': [], 'e_sn': 3.08, 'e_local': 3.7, 'quarters_raw': [10.17, 1.74, 1.6, 0.84], 'opposite': 2.03, 'supported': False}
+slow rev {'x': 648.9, 'y': 636.8, 'vx': 3.87, 'vy': -0.22, 'z': 6.69, 'known': [], 'e_sn': 3.7, 'e_local': 2.89, 'quarters_raw': [2.87, 1.36, 2.8, 5.29], 'opposite': 3.16, 'supported': False}
+19:12 end 27 1 1
+too late for 10 1 1
+finished
