@@ -70,3 +70,8 @@ Thu Dec 24 13:18:37 UTC 2026 Result, 2019-08-20 z at MY predicted place: PASS in
  Next: fit with the four nights, then 2019-10-05 i (E has a prediction for it; I make my own), then images of other years that E has not reported:
  2018-07-22 r and i, 2018-07-23 r, 2017-08-08 z (three), 2022-09-03 i, 2022-09-10 z, 2022-10-09 z, 2023-06-17 r, 2023-06-23 r, 2024-06-27 z, 2021-09-21 z (E has a prediction).
  The program code_G/p2_next.py writes each prediction here and pushes it before it reads the pixels. Refits use only passes inside the 95% ellipse.
+
+Thu Dec 24 13:18:44 UTC 2026 Fit to TESS + 4 ground positions (190623, 190606, 190517, 190820): chi2 4.59 for 26 numbers, a 39.581 e 0.2456 i 16.699 q 29.86 r 30.48; largest ground residual 0.010 arcsec.
+ PREDICTIONS from this fit, written and pushed before the pixels of these images are read at these places (0.2 arcsec added; pass = step 1 in the 95% ellipse; second reading: axes doubled):
+  c4d_191005_013804 i mid MJD 58761.06863  RA 290.295630 Dec -39.042775  1 sigma E 0.73 N 1.22 corr 0.22 (axes 1.24 x 0.71 arcsec)
+  c4d_191005_015423 i mid MJD 58761.07996  RA 290.295666 Dec -39.042661  1 sigma E 0.73 N 1.22 corr 0.22 (axes 1.24 x 0.71 arcsec)
