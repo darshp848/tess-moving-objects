@@ -1,0 +1,15 @@
+{
+ "sb_ident_ksb_160211_070222": {
+  "n_first": 18160,
+  "n_second": 0,
+  "rows": [],
+  "err": null
+ },
+ "skybot_ksb_160211_070222": {
+  "fail": "ConnectionError(ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+ },
+ "skybot_ksb_180221_090025": {
+  "status": 200,
+  "text": "# Flag: 1\n# Ticket: 188548186300590510\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 453693 | 2010 WT12 | 09 39 19.9238 | +38 18 57.568 | MB>Outer | 21.1 | 0.084 | 343.044\n"
+ }
+}

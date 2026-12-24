@@ -1,0 +1,14 @@
+2026-12-24 17:38 UTC reviewer rule, written before any Bok or Mosaic-3 pixel was fetched by the reviewer.
+Orbit: state vector and epoch of s0021_1334_1213_orbit.json only, own propagator (eph.py), topocentric Kitt Peak, mid-exposure.
+PASS for an image: a peak with S/N >= 5 within 1.0 arcsec of the place below (Gaia DR3 frame, proper motion applied), star-like (width 0.7 to 1.4 of stars),
+and S/N < 3.5 at that same sky place in the images of other nights. No peak >= 5 within 1 arcsec = FAIL if the image is deep enough (5 sigma limit >= 0.3 mag fainter than the object), else NO TEST.
+Untested by the claim (true tests): ksb_160211_070222, ksb_160216_055141, k4m_160225_070537, ksb_160402_044927 (and 044319). The first three are re-measurements.
+Caveat known before: the state was fitted with the three Bok places, so the first three are not independent of the orbit; the four others are.
+ ksb_180221_090025 g MJD 58170.375893  RA 144.954090 Dec +38.323260  dist 30.036 au  motion 3.87 arcsec/h
+ ksb_170302_080645 g MJD 57814.338586  RA 141.821650 Dec +39.026916  dist 30.319 au  motion 3.50 arcsec/h
+ ksb_160313_052110 r MJD 57460.223556  RA 138.665131 Dec +39.610177  dist 30.660 au  motion 2.93 arcsec/h
+ ksb_160211_070222 g MJD 57429.293921  RA 139.581257 Dec +39.535621  dist 30.455 au  motion 3.96 arcsec/h
+ ksb_160216_055141 r MJD 57434.244841  RA 139.420943 Dec +39.565008  dist 30.471 au  motion 3.86 arcsec/h
+ k4m_160225_070537 z MJD 57443.296100  RA 139.136901 Dec +39.601902  dist 30.518 au  motion 3.60 arcsec/h
+ ksb_160402_044319 r MJD 57480.197144  RA 138.269258 Dec +39.519761  dist 30.900 au  motion 2.04 arcsec/h
+ ksb_160402_044927 r MJD 57480.201408  RA 138.269194 Dec +39.519731  dist 30.900 au  motion 2.04 arcsec/h

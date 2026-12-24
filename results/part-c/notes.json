@@ -43,7 +43,7 @@
  "s0003_1_1_slow fwd 1311 1566": "OPEN, doubtful: one faint DECam source on two nights of Sept 2018 moves as TESS asks (one image passes strictly, looks double), but S30 1-1 shows nothing in the box where all its orbits fall and z near 8 was expected",
  "s0023_1_1 fwd 216 556": "ARTEFACT: star residue, signal only at the two ends",
  "s0023_1_1_slow fwd 1694 330": "ARTEFACT: star residue beside a bright pair",
- "s0021_1_1_slow fwd 1334 1213": "CONFIRMED FROM THE GROUND: Bok images on 3 nights (2016, 2017, 2018) and ZTF sums, rules written before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits; one unlinked MPC tracklet of 24 February 2026 (Bok) lies on the path, so others have measured it. The S48 1-2 miss is explained: the object was 400 px off that CCD. See results/followup/s0021_1334_1213_ground.md",
+ "s0021_1_1_slow fwd 1334 1213": "CONFIRMED FROM THE GROUND: Bok images; ZTF sums. A second AI session finds it on five clean nights (2016 to 2018), two of them in images not tested before. a 39.42, e 0.271, i 22.4, q 28.7, r 30.5 au. No catalogued orbit fits, but others measured it: MPC isolated tracklet C1M26KP of 24 February 2026. See results/followup/s0021_1334_1213_ground.md and _review.md",
  "s0021_1_1_slow fwd 1537 617": "Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8",
  "s0021_1_1 fwd 782 287": "OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up",
  "s0004_1_2 fwd 252 2003": "OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up",
