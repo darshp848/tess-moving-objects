@@ -1,6 +1,14 @@
 # STATUS, survey worker M
 
-Updated 17:34 UTC, 24 December 2026. No free field left in part B.
+Updated 17:42 UTC, 24 December 2026. S95 1-2 (second epoch) is running
+
+## The main points (17:42 UTC); details below, each with its doubts
+- **Pair A = A24:** linked candidate in three TESS sectors (S1, S28, S69), 18.4 au, a 22.3. DECam nights are being measured: `results/followup/m_pairA*`.
+- **Pair E = A18:** linked candidate in three TESS sectors (S28, S68, S96), 24.2 au, perihelion 22.8 au, size not measured. DECam test running: `results/followup/m_pairE*`.
+- **S1 1-2 (90, 635) = A20:** bright in TESS in S1 and S29, but no point source of that brightness in DECam. Not settled: `results/followup/m_s1bright*`.
+- **A16:** my S36 1-2 peak is one of its three sectors (session P).
+- TNO-4, TNO-9, TNO-11 and probably Candidate-1 of Han et al. 2026 were seen again. They are theirs.
+- All 14 ordinary fields are done; every field of `FIELDS.csv` is claimed by somebody (17:36 UTC). Running: S95 1-2 (second epoch).
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -35,6 +43,21 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## **FINDINGS**: lines of `FINDINGS.md` on `main` that my results change (17:41 UTC)
+Numbers of the lead's list (`results/OBJECTS.md`): pair A = **A24**, pair E = **A18**, the bright S1 peak = **A20**, the S9/S36/S64 object = A16.
+1. **A24 line.** Right text: "in **three** TESS sectors, the third (S69 1-4, z 8.8) inside a box written before (`survey-m`, 17:08 UTC). DECam: see `results/followup/m_pairA.md`, with the night of 8 November 2018, which failed the first form of the rule because of a cosmic-ray streak on another night."
+2. **A18 in the A20 line** ("no ground image was looked at"). Right text: "**A18** (24.2 au in 2020, perihelion 22.8 au, size of the orbit not measured) is in **three** TESS sectors, the third (S96 1-1, z 11.1) inside a box written before (`survey-m`, 17:35 UTC). One DECam night was looked at with the older, larger region and gave no pass; it reached 72 to 76% of planted stars. The test with the small region is running (`results/followup/m_pairE.md`)." The tests for a copy inside the camera were not made. A copy would have to follow one orbit around the Sun through three sectors and five years.
+3. **A20 line** stays right for a point source of the TESS brightness. News: `results/followup/m_s1bright_rules.txt`, entries from 17:26 UTC on: a faint compact source with diffuse light on eight nights of 2017, two to three magnitudes fainter than in TESS. It was seen after a look, and several written tests were missed. Not settled.
+
+## Pair E passed its test in a third sector (written 17:35 UTC)
+**S96 1-1 slow (651.1, 732.9) z 11.1, 4.90 px/day, V about 21.9, no known object.** Box pushed at 16:47 UTC, before the field was loaded at 17:07 UTC: x 654 (640 to 667), y 733 (732 to 734), widened by 15 px; speed 4.6, corrected to 5.0 px/day at 17:15 UTC, before the search (the peak passes with either). It is the only slow peak of z 7.5 or more on that CCD. Point-like, present in odd and even bins and in both orbits; a dark patch beside it is what star subtraction leaves.
+- **One orbit through S28 1-1 (526, 1089) z 18.1, S68 1-2 (630, 923) z 20.2 and S96 1-1 (651, 733) z 11.1:** chi-square 7.5 for 7 degrees of freedom, probability 0.38. Heliocentric elements at JD 2459074.5 (August 2020): r 24.167 +- 0.030 au, perihelion 22.82 +- 0.03 au, i 27.050, node 76.253. **The size is not measured:** e 0.992 +- 0.007 sits at the bound limit of the code, so a is anything above about 700 au by the formal errors, and unbound orbits were not tried. Formal errors only (`results/part-b/three_E_orbit.json`). Each sector left out in turn gives an orbit that fits the other two.
+- **Chance:** 3 forward slow peaks of z 6.5 or more on the CCD, widened box 57 x 32 px, 0.04% of it: 0.001 expected in the box at any speed.
+- **Known objects:** nothing in the MPC file, 3,117 reported orbits, JPL comets, Han et al. 2026. JPL's service was asked near the S28 place only. Session K has not checked the joint orbit.
+- JPL's identification service (17:41 UTC; box of +-0.1 deg, asteroids to V 23.5 and comets) lists nothing at the S68 place and nothing at the S96 place. Control: the known 2014 MJ70 in S69 1-4 is returned 7.6 arcsec from its TESS place.
+- **Status: linked candidate in three sectors (2020, 2023, 2025). Not confirmed from the ground.** The first DECam image looked at (rules in `results/followup/m_pairE_rules.txt`) gave no pass, with 72 to 76% of planted stars found. The new orbit makes the regions small; that test goes on.
+- Next place: S106 1-2 x 694 (693 to 695), y 760 (759 to 761), 4.2 px/day.
+
 ## Speeds of my boxes corrected (17:15 UTC, while S96 1-1 was still loading)
 Session P found at 17:12 UTC that its tool gave the speed of the middle day, not the mean over the sector that the search measures. My boxes came from that tool. Places do not change. New speeds with P's corrected code: **pair E: S96 1-1 5.0 px/day (was 4.6), S106 1-2 4.2 (was 3.9)**; pair A: S69 1-4 8.5 (was 8.3; the peak has 8.38), S96 1-3 9.1 (was 8.4), S92 4-3 7.1. The rule for S96 1-1 is unchanged otherwise: forward peak of z 6.5 or more in x 654 (640 to 667), y 733 (732 to 734), widened by 15 px, speed within 0.5 px/day of 5.0, and one orbit fits all three sectors (probability above 0.001). If only the old speed fits, I will say so.
 
@@ -43,6 +66,7 @@ Session P found at 17:12 UTC that its tool gave the speed of the middle day, not
 - **One orbit through S1 1-1 (1338, 471) z 9.0, S28 1-2 (127, 1046) z 8.1 and S69 1-4 (1066, 1675) z 8.8:** chi-square 4.3 for 7 degrees of freedom, probability 0.74. r 18.43 +- 0.03 au in August 2018, a 22.27 +- 0.17, e 0.332 +- 0.003, i 30.129, node 7.91, perihelion 14.9 au: a Centaur orbit. Errors are formal ones and may be too small (`results/part-b/three_A_orbit.json`). Each sector left out in turn gives an orbit that fits the other two.
 - **Chance:** 26 forward peaks of z 6.5 and more, box 0.57% of the CCD, 2.5% of all fast peaks of the survey have such a speed: 0.004 chance peaks expected in the box, 0.0001 at z 8. The first two sectors alone were weak evidence.
 - **Known objects:** nothing in the MPC file, JPL comets, session K's lists. NSC0300 of Giorgi (Zenodo 25157200) has a like plane (i 29.89, node 7.72), but its positions of 2018 are 60 degrees and more away: another object. Session K has not checked the joint orbit.
+- JPL's identification service (17:41 UTC, same box and control) lists one asteroid near the S69 place, a fast one, and no slow object.
 - **Status: linked candidate in three sectors. Not confirmed from the ground.** The verdict of session P is still to come.
 - Next places: S96 1-3 x 322 (319 to 325), y 679 (678 to 680), 8.4 px/day; S92 4-3 x 97 (95 to 98), y 1079 (1075 to 1082), 7.5 px/day.
 

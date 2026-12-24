@@ -1,3 +1,11 @@
+## The main points (17:42 UTC); details below, each with its doubts
+- **Pair A = A24:** linked candidate in three TESS sectors (S1, S28, S69), 18.4 au, a 22.3. DECam nights are being measured: `results/followup/m_pairA*`.
+- **Pair E = A18:** linked candidate in three TESS sectors (S28, S68, S96), 24.2 au, perihelion 22.8 au, size not measured. DECam test running: `results/followup/m_pairE*`.
+- **S1 1-2 (90, 635) = A20:** bright in TESS in S1 and S29, but no point source of that brightness in DECam. Not settled: `results/followup/m_s1bright*`.
+- **A16:** my S36 1-2 peak is one of its three sectors (session P).
+- TNO-4, TNO-9, TNO-11 and probably Candidate-1 of Han et al. 2026 were seen again. They are theirs.
+- All 14 ordinary fields are done; every field of `FIELDS.csv` is claimed by somebody (17:36 UTC). Running: S95 1-2 (second epoch).
+
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
 - Peaks are only listed here. Known-object checks: session K. Follow-up: F, G and the lead.
