@@ -61,10 +61,10 @@ def order(par, h=.14):
 
 
 def stack(F, x0, y0, par, tile, sign, dmin, wt):
-    """Best grid track per pixel. The map holds only values over FLOOR; everything else stays 0."""
+    """Best grid track per pixel. The map holds only values over the floor; everything else stays 0."""
     o = order(par); p = plan(F, tile, par[o], sign); wt = np.ascontiguousarray(wt[o]); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
     r = L.search2(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff')],
-                  x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), FLOOR - 1e-3, ptr(best), ptr(idx), ptr(bd), None)
+                  x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), FLOORS[F.mode] - 1e-3, ptr(best), ptr(idx), ptr(bd), None)
     assert r == 0; idx[idx >= 0] = o[idx[idx >= 0]]
     return best, idx, bd
 
@@ -115,14 +115,15 @@ def refine(F, tile, p, sign, xy, dv):
     dl, va, vb, o = model(cur[None]); return (o[0, 0], o[0, 1], float(dl[0]), float(va[0]), float(vb[0])), float(best), seg
 
 
-FLOOR, CAP = 6.0, 250     # every local grid peak above FLOOR is refined, CAP is a safety limit
+FLOORS = dict(fast=6.0, slow=5.0)     # every local grid peak above it is refined. The grid keeps 75 to 90% of the S/N, so 6.0 lost objects of z 6.5 to 8
+CAP = 800     # safety limit per tile
 
 
 def one_tile(F, x0, y0, sign, par, T, ng, top):
     _, _, _, b = noise(F, T, par, sign, x0, y0, 0., 1600, 5); dmin = float(.25 * np.percentile(b.sum(1), 90))
     m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin); wt = np.ascontiguousarray(1 / sd(np.hypot(par[:, 3], par[:, 4])), 'f4')
     Z, idx, bd = stack(F, x0, y0, par, T, sign, dmin, wt)
-    pk = (Z == maximum_filter(Z, 9)) & (idx >= 0) & (Z >= FLOOR); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx]); npk = len(o); o = o[:top]
+    pk = (Z == maximum_filter(Z, 9)) & (idx >= 0) & (Z >= FLOORS[F.mode]); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx]); npk = len(o); o = o[:top]
     hits = []; nout = 0
     for k in o:
         p = par[idx[yy[k], xx[k]]]; (x, y, dl, va, vb), s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
