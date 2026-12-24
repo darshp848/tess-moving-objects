@@ -1,6 +1,6 @@
 # Findings and how uncertain they are
 
-State of 24 December 2026, 19:52 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
+State of 24 December 2026, 20:25 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots.
 
@@ -60,7 +60,7 @@ A6, A7, A26 and A28 are real by our rules. **A12 is only a candidate.** The case
 - **Pairs of TESS signals are often chance:** in the last list 99 pass our limit on chance where shuffled or reversed lists, in which no real pair can exist, give 38 to 57. Only a third sector or a ground image makes a pair count.
 
 ## Was it found before?
-Sessions of Claude Sonnet 5.6 read survey papers, lists of comets and Centaurs, circulars, mailing lists and the lists of other people who search public images, for A1 to A27 (`assistant/earlier-discoveries/`). Other sessions compared the orbits with the databases of the Minor Planet Center and JPL. What they found is named above. **Not covered:** two Centaurs that others keep closed until June 2027, about 108 objects whose positions one paper holds back, most single circulars, and the newest lists for A28 to A32.
+Sessions of Claude Sonnet 5.6 read survey papers, lists of comets and Centaurs, circulars, mailing lists and the lists of other people who search public images, for A1 to A32 (`assistant/earlier-discoveries/`; A28 to A32 last, and less widely). Other sessions compared the orbits with the databases of the Minor Planet Center and JPL. What they found is named above. **Not covered:** two Centaurs that others keep closed until June 2027, about 108 objects whose positions one paper holds back, most single circulars, and unlinked sightings of A32 before 2018 and after 2021.
 
 ## The search in Gaia data
 534 objects at 5.5 to 30 au passed all rules, and **all 534 were already known** (492 of them are Trojans, which share Jupiter's orbit). A deeper search added two known objects and nothing unlisted. This holds down to about magnitude G 20.5; the densest Milky Way fields are searched less deeply (`GAIA-REPORT.md`, branch `gaia`).
