@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 16:48 UTC, 24 Dec 2026.
+Updated 16:49 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -54,6 +54,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0031_1_2 | 64/33, 14/4, **3/1** | C/2020 S4 (PANSTARRS) V 20.4 not found; (418993) 2009 MS9 V 22.3 z 12.4 | 41 | 10/5, 6/2, **6/2** | (120348) 2004 TY364 V 20.3 z 48.2; 2017 OG69 V 21.8 z 9.7; (472262) 2014 QN441 V 22.0 z 14.0; (437360) 2013 TV158 V 22.1 z 11.4 | 34 |
 | 0047_1_2 | 42/42, 4/4, **0/2** | C/2024 C2 (PANSTARRS) V 21.0 not found | 39 | 11/3, 4/0, **2/0** | (230965) 2004 XA192 V 19.7 not found | 31 |
 | 0033_1_1 | 71/61, 7/8, **3/0** | C/2011 KP36 (Spacewatch) V 20.1 z 32.2 | 35 | 13/8, 8/1, **5/0** | (547893) 2010 WN75 V 21.6 z 16.5; 2012 VB116 V 22.0 z 10.4; (523764) 2014 WC510 V 22.1 z 9.4; (523761) 2014 WU509 V 22.1 z 10.1; 2012 YF12 V 22.3 z 7.7 | 30 |
+| 0044_2_3 | not done | | | not done | | |
 
 Total fast, 13 fields, forward/reversed: z 6.5 530/448, z 7.0 79/47, z 7.5 22/4.
 
@@ -90,8 +91,8 @@ Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
 | 0047_1_2 | fast | rev | 1532.2 | 875.8 | 2593.38 | -14.56 | 1.62 | 10.8 | 7.5 | 22.6 | 0.93 | - | - |  |
 | 0047_1_2 | slow | fwd | 988.6 | 845.9 | 2593.39 | 5.14 | 0.75 | 26.8 | 10.4 | 22.3 | 0.95 | - | not yet | Clean point source, both orbits, odd and even agree. Link B, at the predicted place |
 | 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | not yet | Small point source, odd bins stronger than even. Possible link C |
-| 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | not yet |  |
-| 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | not yet |  |
+| 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | not yet | Residue: long smear along the motion, a third of the signal in one jump at the end of the sector |
+| 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | not yet | Small point source close to the threshold, uneven growth |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 

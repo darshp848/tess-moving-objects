@@ -35,7 +35,7 @@ If nothing is there, the miss is reported as such, with the depth of the field.
 - Joint orbit: chi-square 0.48 for 3 degrees of freedom, r 28.8 +- 0.14 au, a 62.1 au, e 0.55, i 38.5 deg, q 27.7 au.
 - Known objects: session K found none for either peak.
 
-One orbit for two sectors is not a sighting from the ground. Nothing has been sent to anyone.
+One orbit for two sectors is not a sighting from the ground. Nothing about these three was sent to anyone.
 
 ## Orbits and JPL, 16:23 UTC
 Heliocentric, ecliptic J2000, epoch JD 2458855.5, median and spread of 200 draws from the joint fit:

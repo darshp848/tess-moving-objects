@@ -1,0 +1,2 @@
+forward peaks 8 with the right speed 5 box share 0.0609 trials each 60 linked 41 also right distance 41 errors 0  => expected chance links 0.04159 , with distance 0.04159
+reversed peaks 4 with the right speed 4 box share 0.0609 trials each 60 linked 0 also right distance 0 errors 0  => expected chance links 0.0 , with distance 0.0
