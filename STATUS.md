@@ -1,16 +1,17 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 12:55 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
+Updated 13:22 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
 
 ## Where things stand
 | Object | State |
 |---|---|
-| Peak 3 (S23 1-2) | Confirmed from the ground: 11 DECam images, 8 nights, 2017 to 2024, independent review passed. 45.7 au orbit, 42 au away, V about 22.7. **The final positions are ready:** `results/followup/peak3_final.json` and `peak3_final.md`, 11 DECam images, two separate codes, tied to Gaia DR3, one orbit fits all (chi-square 12.8 for 16 degrees of freedom). The draft report still holds old numbers; its star-catalog code should be Gaia DR3. Two images of 2025-06-01 (c4d_250601_032153, c4d_250601_032758) would add a two-image night; this machine cannot fetch them |
+| Peak 3 (S23 1-2) | Confirmed from the ground: 11 DECam images, 8 nights, 2017 to 2024, independent review passed. 45.7 au orbit, 42 au away, V about 22.7. **The final positions are ready:** `results/followup/peak3_final.json` and `peak3_final.md`, 11 DECam images, two separate codes, tied to Gaia DR3, one orbit fits all (chi-square 12.8 for 16 degrees of freedom). The draft report still holds old numbers; its star-catalog code should be Gaia DR3. Pan-STARRS band magnitudes are in. The image of 2025-06-01 gives no decision by its rule: a source 0.3" from the prediction at S/N 4.7 (5 needed), image too shallow for a fail. It stays out |
 | Peak 4 (S19 1-4) | Confirmed from the ground by stacked ZTF images; independent review passed (704 images, S/N 33; 104 images from after 2024, never fitted, S/N 11). On one orbit in three TESS sectors. 39.2 au orbit, 35 au away, V 22.6 to 22.9. No single night shows it, so there are no positions that could be reported yet |
 | S17 1-3 slow (955, 1606) | Linked candidate: passes worker B's ZTF test |
-| S2 1-3 fast (1545, 1356), z 28.7 | Moving source seen in TESS and probably in ZTF; no known object found so far; follow-up running |
 | S6 1-3 slow (102, 665) | Already reported by others (SkyDex DP2-U001) and very probably MIT Candidate-6 (worker D). Not our find |
-| Peaks 1 and 2 (S19) | One sector only. ZTF shows nothing; for peak 1 that counts mildly against it, for peak 2 the images are too shallow |
+| **Peak 2 (S19 1-2), a Centaur orbit, found in the fast range** | Linked candidate in three TESS sectors: S19 z 9.1 and S73 z 9.0 blind, S59 z 8.3 at the predicted pixel (methods session, rule written first). Seen in ZTF stacks of December 2022 and December 2023 (p 0.006 each, the lowest the test can give), not in December 2019 (p 0.012). a 27.6, e 0.36, i 31.5, 20.6 au from the Sun in 2019. Still to do: one orbit must predict other ZTF seasons; recent-report lists |
+| S2 1-3 fast, z 28.7: also a Centaur-type orbit | Signal in Sector 43 three years later on the same orbit (a 8.8, e 0.18, i 12.4, r 7.3 au), but the test was changed after a first try, so a clean third test in Sector 44 decides. Earlier ZTF test on other dates failed |
+| Peak 1 (S19 1-1) | One sector only. ZTF shows nothing, which counts mildly against it |
 | S11 1-4 fast (973, 1832), z 27 | Bright moving source, about V 20.8, possibly on a backward orbit near 16 au. No known object at its place so far; follow-up running |
 | S3 1-3 slow (374, 1776) | Worker C: a match in Sector 30, linked candidate |
 | S3 1-3 fast (315, 432) z 9.8; S2 1-3 slow (1623, 1512) z 8.0 | Not seen in ground images deep enough to show them: most likely false alarms |
