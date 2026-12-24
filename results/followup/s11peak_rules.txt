@@ -18,3 +18,11 @@ LINK: one orbit must fit the TESS positions (error 4" to 6" each) and the source
 TEST: an orbit from TESS plus the first two nights must predict a night not used in the fit, within the 95% ellipse, S/N >= 5, empty on other nights. At least two nights beyond TESS, one of them predicted, gives "confirmed from the ground".
 CONTROL: the same link search with the predicted region moved to 50 other places in the same images. Report how many link.
 Order: smallest regions first (April, March), then February and July. A fail to find a source in an image 1 mag deeper than needed is reported as a miss.
+
+Thu Dec 24 13:19:43 UTC 2026: RESULT 1. Nothing passes rule 1.
+DECam 15 Feb g (5 sigma 23.5) and 27 Feb i (23.3): no star-like source that is absent on other nights, in the expected range or up to 1 mag outside it. 85% and 93% of the orbits lie on good pixels.
+VST-ATLAS source lists 13 Mar r and 18 Mar g: no star-like source without a DR10 counterpart in the region. DECam 15 July and 14 August z are too shallow (5 sigma 20.0 to 20.5) to count.
+Thu Dec 24 13:19:43 UTC 2026: RULE 2, before opening pixels: SkyMapper g 100 s, 2019-06-24 (MJD 58658.44, image 20190624103051-21), region centre RA 207.863 Dec -28.909, 241 x 64 arcsec, widened by 5 arcsec. Pass: S/N >= 5, star-like, no DR10 source brighter than g 23 within 1.5 arcsec. It counts as a miss only if its 5-sigma depth is g 22.2 or deeper. SkyMapper has no image of the place between 23 April and 20 May 2019.
+
+Thu Dec 24 13:21:08 UTC 2026: RESULT 2. SkyMapper 24 June g: 5 sigma 21.45, too shallow to count; nothing in it without a DR10 counterpart.
+Thu Dec 24 13:21:08 UTC 2026: RULE 3 (exploratory, added because rule 1 failed; written before any smoothed image was made). Idea: a comet with a coma 5 to 20 arcsec wide looks like a point in TESS (21 arcsec pixels) but is missed by a star-like filter. Test: mask all DR10 sources and own detections, smooth with Gaussians of 1.5 and 3 arcsec sigma, subtract the same map from images of other nights in the same filter (at least 2). Pass: S/N >= 5 against 200 random places in the same map, inside the region of rule 1 (widened 5 arcsec), on both 15 and 27 February, on one orbit with the TESS track. Total magnitude g 19.5 to 22.5, i 18.5 to 21.5.
