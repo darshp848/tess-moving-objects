@@ -37,3 +37,13 @@ s0001_1_2,slow,1611,"unmatched, point-like, near the threshold. One sector",open
 s0001_1_2,slow,1612,"unmatched, point-like, near the threshold. One sector",open
 s0001_1_2,fast,848,"point-like, but most of the signal comes after BTJD 1345: weak",open
 s0001_1_2,slow,1691,"straylight edge, two parts only: drop",drop
+s0028_1_1,slow,1947,"**in the box written before the search for S1 1-2 slow (81, 1340); one orbit fits both (42.4 au, a 42.0, e 0.05, i 22.7).** Status is with session P; third sector S68 1-2 is next",open
+s0001_1_2,slow,81,"**S28 1-1 slow (1947, 1299) lies in the box written for it; one orbit fits both (42.4 au).** Clean point source. Status is with session P",open
+s0028_1_1,slow,526,"**unmatched so far, clean point source, both orbits.** One sector",open
+s0028_1_1,slow,527,"**unmatched so far, clean point source, both orbits.** One sector",open
+s0028_1_1,slow,47,"straylight around it, at the threshold. One sector",open
+s0028_1_1,fast,1127,"asteroid streaks in two parts",drop
+s0028_1_1,fast,1128,"asteroid streaks in two parts",drop
+s0028_1_1,fast,691,"bright blobs in two parts, no steady source",drop
+s0028_1_1,fast,692,"bright blobs in two parts, no steady source",drop
+s0028_1_1,fast,922,"asteroid trail gives about 1.2 of the z; weak",open
