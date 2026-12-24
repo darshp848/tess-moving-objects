@@ -12,5 +12,5 @@
 - Every sum after the first **holds**: the lowest value without one night is 10.8 or more. In each case the orbit had been fixed on other images (Z4 and Z5 on the orbit of Z1, Z6 on the orbit of Z1 and Z4), so these are tests and not fits.
 - **Z1, the first sum (January 2020), is weak.** It falls from 8.83 to 7.73 without 16 January 2020, or 7.90 if the orbit is searched again. That night carries 27% of the weight. Z1 alone would not meet Han's limit. The orbit used for Z4 and Z5 came from Z1.
 - By the rule A14 keeps "confirmed by stacked images". Its CFHT and BASS single nights (rules C2 and C3) are a separate and stronger kind of evidence; they were not looked at here.
-- The planted even source in Z1 gives 7.3 and falls to 6.1. So Z1 is too shallow for S/N 8 without its best night.
+- The planted even source in Z1 gives 7.3 and falls to 6.1. So Z1 is too shallow for S/N 8 without its best night. In Z6b the planted even source gives 16.8 and keeps 15.7: it holds, as it must. The source planted in one night gives 8.8 and falls to 1.5: it is caught.
 
