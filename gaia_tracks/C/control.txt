@@ -1,0 +1,1 @@
+phase 180: links {4: 1942, 5: 16} | best score by visits {4: 21.8, 5: 13.7} | 5+ visits and 8+ rows 0 | pass score 20 0 | links with score over 5,8,11,14 [292, 43, 7, 1]
