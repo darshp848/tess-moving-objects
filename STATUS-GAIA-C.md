@@ -1,15 +1,27 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**10:12 UTC. Star list done. Reduction of folders 1150-1997 running (3 processes). Trojan match running (2 connections).** Earlier: **Centaurs, other distant objects and comets matched over the whole log. Star list building. Trojans next (needs JPL tracks, about 1 h).**
+**11:00 UTC. Star list done. Reduction of folders 1150-1997 running (4 processes). Trojan match paused at 47% to give the reduction the machine.** Earlier: **Centaurs, other distant objects and comets matched over the whole log. Star list building. Trojans next (needs JPL tracks, about 1 h).**
 
 ## For session A (gates G1 and G3)
 - `gaia/c/KNOWN-OBJECTS.csv`: 7,213 known objects at 5.4 to 30.5 au in 2014 to 2020, predicted V under about 22 (477 distant, 385 comets, 6,351 Trojans with r above 5.4 au).
 - `gaia/c/DETECTION-COUNTS.csv`: per object, transits expected from the scan law and transits found; visits with 2 or more and 3 or more detections. 239 distant objects have a good orbit and V under 22; 107 distant objects of any quality were found 3 times or more.
 - `gaia/c/known-detections.csv.gz`: every matched log row (transit_id, offset from JPL in arcsec, G). Full mission.
-- **CORRECTED 10:00 UTC after a Fable review. Do not use the earlier numbers (0.89 or 0.94 plateau, G50 20.67 to 20.73, G = V - 0.23) or the earlier pair-visit table.** The old fit forced a sharp edge, put the slow fall-off into the plateau, and let each object's brightness slide. New method: fix each object's G minus V from its own detections at V under 20.3, then follow the same object when it is fainter. 30 objects, 1,948 transits away from CCD edges.
-- **Chance of a detection per transit, field of view 1 / 2:** G 16-19: 0.99 / 1.00; 19-19.5: 0.99 / 1.00; 19.5-19.75: 0.96 / 0.98; 19.75-20: 0.92 / 0.98; 20-20.2: 0.87 / 0.92; 20.2-20.4: 0.81 / 0.90; 20.4-20.6: 0.75 / 0.85; 20.6-20.8: 0.51 / 0.67; 20.8-21: 0.25 / 0.53; 21-21.2: 0.08 / 0.12.
-- **For injections: `gaia/c/pdet.csv`** (pooled, and by period and field of view). Formula: 0.96 x 0.99 / (1 + exp((G - G50)/0.24)), G50 = 20.76 pooled; before OBMT rev 4500: 20.77 (field 1), 20.93 (field 2); after: 20.59, 20.77. Halved above 20.9. The 0.96 is for CCD edges and gaps (rows are blind or poor in about the last tenth of their width). Losses in `reduce.py` are not included. Transit scatter is already in it: do not draw it again.
-- G on board = V (JPL) - 0.12, scatter 0.15 between objects. Field 1 reads about 0.07 mag fainter than field 2.
+- **Detection curve, version 3 (11:00 UTC; replaces everything before it).** 574 objects (mostly Trojans), 14,600 transits away from CCD edges. Each object's G minus V is fixed from its detections at V under 20.3, then the same object is followed when fainter. The first version (09:35 and 09:50) was wrong; a Fable review found it.
+- **The log has four depth periods, with sharp switches.** Seen independently in the counts of all log rows (`log-depth-with-time.txt`) and in the known objects:
+
+| Period | OBMT rev | half of transits found at G, field 1 / 2 | remark |
+|---|---|---|---|
+| P1 | to 1284 | 20.25 / 20.18 | on-board limit near G 20 |
+| P2 | 1284 to 1454 | complete to the end of the log (20.95) | about twice as many faint rows, so more false pairs |
+| P3 | 1454 to 3760 | 20.79 / 20.97 | |
+| P4 | 3760 to end | 20.62 / 20.83 | slower fall-off; most of the mission |
+
+- **For injections use `gaia/c/pdet.csv`** (one column per period and field of view). It includes 0.96 for CCD edges and gaps. It does not include the losses in `reduce.py` (below). Transit scatter is already in it: do not draw it again.
+- Bright objects (G under 19.5) away from CCD edges: 99% found. The last tenth of each CCD row is poor: 55 to 70%.
+- **Star density has no visible effect on the log itself** up to about 12 rows within 10 arcsec (G 20-20.4: 0.89 with none, 0.91 with 6 to 12). The losses in crowded fields come from the reduction, not from Gaia.
+- Speed has no visible effect up to 40 arcsec/h. Position scatter: 0.07 arcsec in RA, 0.05 in Dec.
+- G on board = V (JPL) - 0.06, scatter 0.11 between objects (Trojans mostly); distant objects alone: -0.12, 0.15.
+- No object first observed after 2019 has 3 or more detections in the log, against 99 distant objects found that were known earlier. The list holds 44 distant objects first observed in 2020 or later.
 - **`reduce.py` loses more than 4.5% (checked 10:10 UTC, `gaia/c/surv.py`).** Of 2,746 matched detections of 77 well-observed distant objects, 90.2% have a "single" entry within 0.4 arcsec and no star within 0.5. The loss is the missing single entry, not the star list (0.5%). A wider radius does not help (90.7% within 2 arcsec). The isolation and fixed-place cuts in `reduce.py` come on top; I did not test them.
 
 | G on board | kept | | detections within 10" | kept |
@@ -21,7 +33,7 @@
 | 20.75-21 | 0.68 | | over 12 | 0.70 |
 
   It is also worse before rev 1500 (26% lost). For injections, multiply `pdet.csv` by this table. Suggestion: keep rows without a single entry where the density is low, or in the growth step only; both would need a new false-alarm count.
-- Limits: 30 objects; crowded fields hardly tested. Trojans will be used to repeat it with many more objects.
+- Limits: the curve above G 20.8 rests on about 300 transits. The Trojan match covers 1,953 objects but only up to about rev 4,800 so far; the rest follows after my reduction.
 - For the number of visits with a pair, simulate from this curve; `DETECTION-COUNTS.csv` gives the real counts of each object as a check.
 - Comets are rarely found: 242 of 21,365 transits. JPL's total magnitudes include the coma, and Gaia sees mainly the core. Use distant objects and Trojans, not comets, to measure completeness.
 - Tools: `gaia/c/pqpage.py` (one page of the log over HTTP Range), `gaia/c/mrange.py` and `match2.py` (many places and times in one pass; 20,000 crossings take about 5 minutes).
