@@ -23,3 +23,22 @@ The owner does not work in this field and cannot spot mistakes in it. The checke
 | 16 | An unexplained signal at magnitude about 22 in one month of images fits an orbit about 12 au from the Sun on average. Most signals like that turn out to be false. It could be a camera artifact. | "most": is there a published rate? |
 | 17 | Seen from different places on Earth, an object 6 au away shifts by up to about 1.5 arcseconds. | |
 | 18 | A TESS detection in one month can never be more than a hint; it needs a second month or a ground image. | common practice? |
+
+## 09:40 UTC
+| # | Statement | Doubt |
+|---|---|---|
+| 19 | The search found 2006 UX184 (magnitude 22) without being told where it was. That is near the faintest it can see. | |
+| 20 | There are two unexplained signals, each seen in only one month of images. They are hints, not discoveries. | |
+| 21 | Glossary given: a Centaur is an icy body orbiting the Sun between Jupiter and Neptune; TESS images one patch of sky for about a month at a time; Gaia mapped nearly two billion stars; the full Moon is about 1,800 arcseconds across; the naked eye stops near magnitude 6. | |
+
+## Withdrawn or corrected to the owner, 10:00 UTC, after the checker's first two rounds
+- **#8** withdrawn: the recovery percentages are old and read too high. New ones come with the new gate run.
+- **#12** Sharma used another Gaia table, not the on-board log.
+- **#14** wrong: near 45 degrees from the Sun a Centaur can appear to move faster than opposite the Sun; it is slowest near 90 degrees.
+- **#16** misleading: the fit puts the object about 6 au from the Sun now; 12 au is half the length of its stretched orbit. A second code gives S/N 6.7 against about 11.
+- **#17** 1.5 arcseconds is the shift from the Earth's centre; between two places it can approach 2.9.
+
+## 10:00 UTC
+| # | Statement | Doubt |
+|---|---|---|
+| 22 | A few Centaurs orbit the Sun backwards (4 of 74 known bright ones at 7 to 22 au). The TESS search misses those nearer than about 13 au, because they move too fast for it. Farther ones it mostly follows. | our own toy model |
