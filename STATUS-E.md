@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 12:48 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 12:50 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -14,6 +14,8 @@ Updated 12:48 UTC. Running part C, last to first in each group, on commit 35ee0c
 - Slow-range test of 10:50 UTC applied to the five fields run before it (from the JSON files, no local scaling). Peaks that pass only now, z >= 7.5: Sector 13 1-3 forward 2 (z 10.2 at (1370, 104), 9.7 at (1309, 117)) and reversed 4 (z 11.0 at (1332, 126), 8.6 at (1279, 120), 8.1 at (1384, 122), 7.6 at (522, 62)). Five of these six lie in one disturbed patch at x 1279 to 1384, y 104 to 126: residue. Nothing added at 7.5 in the other four fields. The table below keeps the counts of the original run.
 - **FOR THE LEAD, strongest unmatched peak of this part: Sector 11 camera 1 CCD 4, fast range, z 27.0 at (973.4, 1831.6), 13.2 px/day**, RA 211.267 Dec -30.087 at BTJD 1610.34, V about 21. Point source, steady growth in both orbits, no reversed peak above 7 in the field. No match in `known.py`, and none in tool D (without the list of recently reported objects). The refined distance is 15.7 au, which at this speed means a backward orbit (i about 140 to 150 deg); a nearer forward orbit has to be ruled out. One sector so far: a peak. Follow-up started 12:35 UTC.
 - S11 1-4 z 27 peak, separate code (12:50 UTC): S/N 18.8, reversed 4.0 (E scale, forward orbits only in that check). With distance, place and rate free the best undivided S/N is 28.3 at 14 to 17 au, against 25.8 at 10 au, 23.2 at 8.5 au and 21.4 at infinity (spread 1.28). So the separate code also prefers about 15 au and hence a backward orbit. Same photons, so this is no second detection.
+- Tool D was run again on the S11 1-4 z 27 peak with the list of recently reported objects (SkyDex repository, Zenodo 25157200, JPL-only objects; 3,152 orbits): still no match.
+- S7 1-4 (336, 1813): the ZTF follow-up finds it in two seasons on the published orbit of TESS TNO-8 (see `results/followup/s0007_336_1813.md`). Already published by Han et al. 2026.
 
 
 ## Fields
@@ -33,7 +35,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 Totals at z >= 7.5, known objects included: fast 24 forward, 2 reversed; slow 19 forward, 1 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
-One sector each: these are peaks, nothing more. Tool D here runs without the list of recently reported objects (`supp.json`), so that check is still open. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
+One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
 
 | Field | Range | x | y | BTJD | vx | vy | Delta au | z | Tool D | E stack |
 |---|---|---|---|---|---|---|---|---|---|---|

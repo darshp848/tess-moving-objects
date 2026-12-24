@@ -3,6 +3,10 @@ import sys, json, numpy as np, pix, follow_pair as F, link_ground as l
 from known_place import get
 from scipy.ndimage import maximum_filter
 import archives as A
+def pix_width(v, ra, de, sig):
+    a, w, _ = pix.ccd(v[0], v[1]); x, y = map(float, w.all_world2pix(ra, de, 0)); xi, yi = int(round(x)), int(round(y)); q = np.array(a[yi - 6:yi + 7, xi - 6:xi + 7], float)
+    try: return pix.gsig(q - np.median(q)) / sig
+    except Exception: return 0.
 def place(k, obs, mjd):
     if obs: import nbody; P = nbody.where(nbody.nfit(k, obs), [mjd])[0]; return *P[0], P[0][0][0], P[0][1][0]
     import pickle, cloud as c
@@ -23,14 +27,14 @@ def test(k, obs, im, mjd, png=None, extra=None):
             iu, iz = int(round(u)), int(round(z)); yy, xx = np.mgrid[iz - 3:iz + 4, iu - 3:iu + 4]; m = np.hypot(xx - u, yy - z) < 2.3
             if not b2[iz - 3:iz + 4, iu - 3:iu + 4][m].any(): q[3].append(float(g2[iz - 3:iz + 4, iu - 3:iu + 4][m].max()))
     T = [(q[0], q[1], q[2], max(q[3]) if q[3] else np.nan, len(q[3]), q[4], q[5]) for q in T]
-    chi = lambda q, o=(0, 0): np.array([q[0] - o[0], q[1] - o[1]]) @ iv @ np.array([q[0] - o[0], q[1] - o[1]]); tr = [q for q in T if q[4] >= 2 and q[3] < 3.5]; rng = np.random.default_rng(1); n = cn = 0; h = half * .262 * .9; A95 = np.pi * 5.99 * w[0] * w[1]; print('  chance sources of this kind expected in the ellipse %.2f' % (len(tr) * A95 / (2 * half * .262)**2))
+    chi = lambda q, o=(0, 0): np.array([q[0] - o[0], q[1] - o[1]]) @ iv @ np.array([q[0] - o[0], q[1] - o[1]]); tr0 = [q for q in T if q[4] >= 2 and q[3] < 3.5]; W = [pix_width(me[0][1], q[5], q[6], sig) for q in tr0]; print('  absent on other nights %d, star-like %d' % (len(tr0), sum(.7 < z < 1.3 for z in W))); tr = [q for q, z in zip(tr0, W) if .7 < z < 1.3]; rng = np.random.default_rng(1); n = cn = 0; h = half * .262 * .9; A95 = np.pi * 5.99 * w[0] * w[1]; print('  chance sources of this kind expected in the ellipse %.2f' % (len(tr) * A95 / (2 * half * .262)**2))
     for _ in range(3000):
         if n == 50: break
         o = rng.uniform(-h, h, 2)
         if chi(o) < 20: continue
         n += 1; cn += any(chi(q, o) < 5.99 for q in tr)
     print('  star sigma %.2f px, other-night images %d, peaks S/N>=5 %d, absent on other nights %d, shifted places that pass %d/%d' % (sig, no, len(T), len(tr), cn, n))
-    for q in [q for q in sorted(T, key=chi) if chi(q) < 5.99 and not q[3] > 6][:9]: print('    E %.2f N %.2f chi2 %.1f S/N %.1f other nights max %.1f of %d  RA %.6f Dec %.6f' % (q[0], q[1], chi(q), *q[2:]), 'PASS' if chi(q) < 5.99 and q[4] >= 2 and q[3] < 3.5 else '')
+    for q in [q for q in sorted(T, key=chi) if chi(q) < 5.99 and not q[3] > 6][:9]: print('    E %.2f N %.2f chi2 %.1f S/N %.1f other nights max %.1f of %d  RA %.6f Dec %.6f' % (q[0], q[1], chi(q), *q[2:]), 'PASS' if q in tr else '')
     b = [q for q in sorted(tr, key=chi) if chi(q) < 5.99]
     if b:
         from measure import measure
