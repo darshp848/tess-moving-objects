@@ -2,9 +2,10 @@
 
 *Written by an AI session (Claude). No astronomer has checked it. These are additions to `checker: FINAL-CHECK.md`, not repeats. The checks were made with an Opus subagent; no pipeline code was re-run.*
 
-## State at the end (20:33 UTC)
+## State at the end (20:48 UTC)
 - **`lead: REPORT.md` and `main: FINDINGS.md`:** the points of parts B, C and E were taken up. I know of no sentence in them that is wrong in a way that matters. `FINDINGS.md` is the newer of the two, and both say so.
 - **`gaia: GAIA-REPORT.md`:** part A taken up at 20:10. The null result stands.
+- **A32** was added to `FINDINGS.md` as "high" at 20:37; see C23 in `CHECKS-LOG.md`.
 - **Still open:** the owner's first name in a local path remains in the **git history** of 21 public branches (gone from the newest versions). Only the owner can decide on a history rewrite.
 - **What no check here covers:** no person with experience has looked at any image; I did not look at image pixels or re-run the search; the survey reports of single workers were skimmed only; "no match" means only the lists named, on 24 December 2026.
 - The parts below are in the order they were written. Where they differ, this summary holds.

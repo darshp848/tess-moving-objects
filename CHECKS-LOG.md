@@ -6,9 +6,20 @@
 
 **Nothing that changes a result.** Left open:
 
-**C1, the rest.** The local path with the owner's first name is gone from the newest version of every branch (checked again at 20:32). It is **still in the old commits** of 21 public branches. Removing it needs a history rewrite and a force push on each: the owner's decision.
+**C1.** The local path with the owner's first name is gone from the newest version of every branch (checked at 20:48). It is **still in the old commits** of public branches. Removing it needs a history rewrite and a force push: the owner's decision.
 
-**Closed since round 11:** C8 and C9 (`gaia`, 20:10: report and status corrected). C22 (`REPORT.md`, 20:10, names where `FINDINGS.md` is newer).
+**C23, small. `FINDINGS.md` (20:37), A32.** "A second session, blind": its lock on the numbers was kept on its own machine with no outside time stamp (`cloud-a32.md` says so), and the lead read that report without re-running it. "High" for an object hours old rests on that. No astronomer has looked.
+
+## Round 13 (last), 20:48 UTC
+
+Looked at: `main` 20:37 (A32 measured again; `FINDINGS.md`), `checker` last state (20:36: both reports fit to read).
+
+- **Row 3.** C23. A32's brightness and places are from one new measurement; not repeated by me.
+- **Row 4.** No new citation.
+- **Row 5.** A32: that report finds no convincing catalogue match; earlier searches the same. Not repeated beyond my JPL query of 20:00.
+- **Row 6, 7.** Nothing new.
+- **Row 11.** Branch tips clean; history: C1.
+- **Row 13.** `FINDINGS.md` is the newest statement; `REPORT.md` says so. The checker notes the report is 1,549 words against a limit of 1,500.
 
 ## Round 12, 20:33 UTC
 
