@@ -5,7 +5,7 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
 
-## For the lead, 11:10 UTC: magnitudes read too faint, and what that does to peaks 1 and 3
+## For the lead, 11:10 UTC, corrected 11:25: magnitudes read too faint
 **1. The V given by `search/vet.py` is too faint by 0.5 to 1 mag** (test 16). The star subtraction removes part of the source and the flux is read without correcting for it. Subtract this from the listed V:
 
 | Fast range, px/day | 6-9 | 9-12 | 12-15 | 15-18 | | Slow range | 1-2.2 | 2.2-3.5 | 3.5-4.8 | 4.8-6 |
@@ -16,11 +16,13 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 | measured / true flux | 0.50 | 0.57 | 0.62 | 0.65 | | | 0.25-0.28 | 0.44-0.47 | 0.53-0.56 | 0.57-0.62 |
 | mag to subtract | 0.74 | 0.61 | 0.52 | 0.47 | | | 1.4-1.5 | 0.8-0.9 | 0.65 | 0.55 |
 
-Known objects in your gate files show the same sign without any injection: 9 objects, listed V minus JPL V = +0.09 to +0.58, median 0.44 (Makemake, +2.4, left out: it saturates the clip). So the correction is between about 0.45 and the table. S/N, thresholds, completeness and the flux *ratio* of two peaks at similar speed are not affected.
+Known objects in your gate files show the same sign without any injection: 9 objects, listed V minus JPL V = +0.09 to +0.58, median 0.44 (Makemake, +2.4, left out: it saturates the clip). So the correction is between about 0.45 and the table (for fast objects the two agree within 0.1 to 0.3 mag). S/N, thresholds, completeness and the flux *ratio* of two peaks at similar speed are not affected.
 
-**2. Peak 1 (S19 1-1, 17.2 px/day): ZTF now speaks against it.** Listed V 22.1, corrected about 21.6, so r about 21.1 to 21.2. Worker B injected sources there: at r 21.2, 19 of 24 were found on the right track and 18 above S/N 6. The real stack shows nothing. The page says "ZTF does not decide" because it used V 22. Worker B's test should be read again with the corrected value. Peak 2: listed 22.6, corrected 21.9 to 22.2; ZTF still does not decide.
+**2. Correction, 11:25 UTC: ZTF does not decide on peak 1.** At 11:11 I wrote that ZTF speaks against it. That was wrong: I turned V into r with a step of 0.45, which is not right for AB magnitudes. TESS measures T, not V. Corrected T of peak 1 is about 20.95. That is r (AB) about 21.45 for a grey object and about 21.7 to 21.9 for a red one. Worker B found injected sources of r 21.5 on the right track in 10 of 24 cases and over S/N 6 in 2 of 24. So the non-detection says little, as worker B wrote.
 
-**3. Peak 3 and Sector 50: my note of 10:47 was too negative. Corrected.** I took your predicted z of 10 at face value. Injections on both CCDs give a better number: a source as bright as peak 3 in S23 should reach **z 8.0 +- 1.4** in S50 (40 copies around the peak; 23 in S23). Found: 6.7, which is 1 sigma low. The two peaks give V 21.75 and 21.97, a flux ratio of 1.2, inside your limit of 1.6. The partner is favoured by about 3 to 1 over a chance peak. With about six follow-up tests at 0.03 chance links each, one false link somewhere has a 16% chance (Fable reviewer). So: **possible match, worth a third sector**, not a confirmation.
+**3. Peak 3 is now confirmed from the ground by the lead (commit 2f46341), so my doubts about the Sector 50 partner are settled.** The chance estimate was fair at the time (a prediction of z 10 and a peak of 6.7), but the prediction was too high: injections on both CCDs give z 8.0 +- 1.4 in S50 for a source as bright as the S23 peak.
+The ground images also check the flux scale from outside TESS. DECam gives i 21.78 to 21.85 (AB), about T 21.35 (T is about i - 0.45 for a red object; rough). TESS with the correction above: T 21.10 (S23, a peak picked because it was high) and 21.32 (S50). Without it: 21.81 for S23. **So the correction holds.**
+It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9, V is about 22.65 and V - T about 1.3. For the report, give limits in T as well as V. The 50% limits V 21.98 and 22.15 mean T 21.33 and 21.50. For red objects like this one, that is V of about 22.6 to 22.8.
 
 **4. Best next step for any linked pair: a forced stack in a third sector.** After a link the path is known to a few hundred trials, so z of 4 to 5 is already significant there. Being built and tested now (test 17).
 

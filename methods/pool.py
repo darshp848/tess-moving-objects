@@ -38,7 +38,7 @@ def main(files):
         E = [(h, r) for h, r in U if h['z'] >= 7 and (min(h['x'], h['y'], 2047 - h['x'], 2047 - h['y']) < 25)]
         if E: print('   within 25 px of the chip edge, z over 7:', [(key(r), round(h['x']), round(h['y']), round(h['z'], 1)) for h, r in E])
         for h, r in sorted(un, key=lambda q: -q[0]['z']):
-            if h['z'] >= 7.5: v = np.hypot(h['vx'], h['vy']); V = (h.get('vet') or {}).get('V'); print(f"   peak S{r['sector']} {r['cam']}-{r['ccd']} x {h['x']:.0f} y {h['y']:.0f} {v:.1f} px/day z {h['z']:.1f}", f'V listed {V:.1f}, corrected {vfix(V, mode, v):.1f}' if V else '')
+            if h['z'] >= 7.5: v = np.hypot(h['vx'], h['vy']); V = (h.get('vet') or {}).get('V'); print(f"   peak S{r['sector']} {r['cam']}-{r['ccd']} x {h['x']:.0f} y {h['y']:.0f} {v:.1f} px/day z {h['z']:.1f}", f'V listed {V:.1f}, corrected {vfix(V, mode, v):.1f} (T {vfix(V, mode, v)-.65:.1f})' if V else '')
 
 
 if __name__ == '__main__': main([f for a in sys.argv[1:] for f in sorted(glob.glob(a))])
