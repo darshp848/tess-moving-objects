@@ -9,7 +9,7 @@ def get(url, params=None, tries=40):
         if not hasattr(tl, 's'): tl.s = requests.Session()
         q = time.time()
         try:
-            r = tl.s.get(url, params=params, timeout=(6, 12 if 'data' in url else 45), headers=UA)
+            r = tl.s.get(url, params=params, timeout=(6, 45), headers=UA)
             if r.status_code == 404: return None
             if r.ok and len(r.content) > 100: ST.append((time.time() - q, 'ok')); return r.content
             ST.append((time.time() - q, r.status_code))
