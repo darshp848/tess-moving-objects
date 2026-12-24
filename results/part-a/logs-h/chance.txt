@@ -1,0 +1,5 @@
+s10-1-1-fast-630-773 against s0037_1_1 fast: 66 unmatched forward peaks there, 56 reversed. c1 = 0.0442 (counted 8 links in 11 fits); with the reversed peaks 0.0000 (0 in 0)
+s27-1-1-slow-120-2026 against s0013_1_2 slow: 3 unmatched forward peaks there, 3 reversed. c1 = 0.0037 (counted 15 links in 48 fits); with the reversed peaks 0.0000 (0 in 0)
+s37-1-1-fast-1216-995 against s0010_1_1 fast: 86 unmatched forward peaks there, 35 reversed. c1 = 0.0504 (counted 7 links in 15 fits); with the reversed peaks 0.0000 (0 in 11)
+s13-1-2-slow-73-1988 against s0027_1_1 slow: 6 unmatched forward peaks there, 6 reversed. c1 = 0.0015 (counted 3 links in 10 fits); with the reversed peaks 0.0015 (3 in 22)
+ 106)

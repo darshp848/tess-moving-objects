@@ -1,0 +1,4 @@
+s27-1-1-slow-120-2026 z 7.7: expected 0.000 links with all lists together (0 from 60 random places per peak); as good as the real ones or better in T: [(np.float64(4.4), 0.0)]
+s13-1-2-slow-73-1988 z 11.7: expected 0.000 links with all lists together (0 from 60 random places per peak); as good as the real ones or better in T: [(np.float64(4.4), 0.0)]
+s10-1-1-fast-630-773 z 8.2: expected 0.017 links with all lists together (1 from 60 random places per peak); as good as the real ones or better in T: [(np.float64(6.0), np.float64(0.017)), (np.float64(7.2), np.float64(0.017))]
+s37-1-1-fast-1216-995 z 10.1: expected 0.017 links with all lists together (1 from 60 random places per peak); as good as the real ones or better in T: [(np.float64(5.9), np.float64(0.0)), (np.float64(5.5), np.float64(0.0))]

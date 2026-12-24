@@ -1,0 +1,13 @@
+313 lists 15095 peaks
+
+s35-1-3-fast-299-255 z 8.0 known None: 303 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 1 s
+
+s35-1-3-fast-622-1364 z 7.9 known None: 303 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 5 s
+
+s35-1-3-fast-100-280 z 7.8 known None: 303 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 0 s
+
+s2-1-2-fast-135-1969 z 7.7 known None: 305 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 0 s
+
+s10-1-1-fast-1500-1819 z 7.6 known None: 305 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 4 s
+
+s21-1-2-fast-84-61 z 6.8 known None: 305 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 3 s

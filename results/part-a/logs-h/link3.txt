@@ -1,0 +1,9 @@
+316 lists 15564 peaks
+
+s67-1-4-slow-529-1565 z 11.3 known None: 315 lists tried, 2 links, expected by chance 0.00 (0 from 4 shifts), 2 s
+   s13-1-2-slow-73-1988 z 11.7 v 3.85 T 2.0 prob 0.693 r 35.9 a 43.5 e 0.20 i 24.4 q 34.9 dV 0.11 known None
+   s27-1-1-slow-120-2026 z 7.7 v 4.05 T 5.8 prob 0.843 r 36.1 a 43.3 e 0.17 i 24.4 q 35.9 dV 0.7 known None
+
+s67-1-4-slow-626-1802 z 10.7 known None: 315 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 0 s
+
+s67-1-4-slow-390-1461 z 9.0 known None: 315 lists tried, 0 links, expected by chance 0.00 (0 from 4 shifts), 1 s

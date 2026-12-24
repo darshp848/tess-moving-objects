@@ -67,6 +67,12 @@ The standard slow search found one forward peak in the widened box and no revers
 
 **Chance.** Nine peaks on 2048 x 2048 px put about 0.04 in the widened box; with the orbit test that is about 0.002, before the speed is used. This is a rough estimate, made after the look.
 
-**Weak points.** Brightness, estimated the same way in each sector: V about 21.3, 21.9 and 21.2; the middle one is 0.6 mag fainter. S27 lies in a crowded star field and its picture is the weakest. The signs of the direction clause above. No ground image. In S67 the light is stronger in the first ten days than in the second half.
+**Free search (18:30 UTC).** The S67 peak was tried against all 315 lists of other sectors without telling the code what to expect. It links to exactly two peaks: S13 1-2 (73, 1988) and S27 1-1 (120, 2026).
+
+**Known objects, with the three-sector orbit** (a 42.4 to 44.7, e 0.17 to 0.20, i 24.39 to 24.43, node 327.97 to 328.06; 95%). Places of 9,704 JPL objects with a of 15 au or more and closest approach of 4 au or more, two-body motion, on all three dates (`tools/h/place_check.py`): none within 4.4 deg on all three. Nearest is 2025 LK15 (likely TESS TNO-7), a different tilt. Han et al. 2026: none of their 11 objects and 8 candidates has this tilt, distance and these CCDs; the nearest in tilt and distance is Candidate-5 (24.0 deg, 36.9 au), but it was in S2 1-1 and S29 1-1, where this object was not. Session K found only weak entries for the S13 and S27 peaks. **Not checked:** the recent reports without a designation (SkyDex, GCT and others) against the joint orbit, and the MPC's isolated tracklets. Do that before any ground work. "No match" means no match in these lists on 24 December 2026.
+
+For pair 1 the same check on two dates: no JPL object within 3.3 deg on both.
+
+**Weak points.** Brightness, estimated the same way in each sector: V about 21.3, 21.9 and 21.2; the middle one is 0.6 mag fainter. S27 lies in a crowded star field and its picture is the weakest. The direction clause of my rule was wrong, as said above. No ground image. In S67 the light is stronger in the first ten days than in the second half.
 
 **Next step.** Pair 1: S102 1-3. Pair 2: ground images with the place written down first; S94 1-3 and S105 1-3 as further sectors.
