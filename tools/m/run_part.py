@@ -85,13 +85,13 @@ def status(state):
             if q not in J: continue
             r = J[q]; c = r['count']; s = r['seconds']; T = tot.setdefault(m, {z: [0, 0] for z in ('6.5', '7', '7.5', '8')})
             for z in T: T[z][0] += c['fwd'][z]; T[z][1] += c['rev'][z]
-            L.append(f"| {n} | {m} | " + ' | '.join(f"{c['fwd'][z]}:{c['rev'][z]}" for z in ('6.5', '7', '7.5', '8')) + f" | {' '.join(f'{v:.0f}' for v in r['depth'].get('sn', []))} | {'yes' if r['noisy'] else ''} | {sum(s.values()) / 60:.0f} |")
+            L.append(f"| {n} | {m} | " + ' | '.join(f"{c['fwd'][z]}:{c['rev'][z]}" for z in ('6.5', '7', '7.5', '8')) + f" | {' '.join(f'{v:.0f}' for v in [q[2] for q in r["depth"].get("by_rate", [])])} | {'yes' if r['noisy'] else ''} | {sum(s.values()) / 60:.0f} |")
             for d in ('fwd', 'rev'):
                 for h in r['peaks'][d]:
                     if h['good'] and h['z'] >= 7.5:
-                        v = h.get('vet', {}); K = ', '.join(o['name'] for o in h.get('known', []))
+                        v = h.get('vet', {}); K = ', '.join(o['name'] for o in h.get('known', [])).replace('|', '\\|')
                         P.append(f"| {n} | {m} | {d} | {h['x']:.1f}, {h['y']:.1f} | {r['tref']:.3f} | {h['vx']:.2f}, {h['vy']:.2f} | {h['delta']:.1f} | {h['z']:.1f} | {v.get('V', float('nan')):.1f} | {v.get('shape', float('nan')):.2f} | {h.get('npos')}/{h.get('nseg')} | {K} |")
-    S = ['# STATUS, survey worker M', '', f'Updated {now():%H:%M} UTC, 24 December 2026. {state}', '', NOTE.read_text().strip() if NOTE.exists() else '', '', '## Fields', 'Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects in five speed bins, slow to fast.', '',
+    S = ['# STATUS, survey worker M', '', f'Updated {now():%H:%M} UTC, 24 December 2026. {state}', '', NOTE.read_text().strip() if NOTE.exists() else '', '', '## Fields', 'Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects: median at 6 to 10, 10 to 14, 14 to 18 px/day (fast range) or at 1 to 2.7, 2.7 to 4.3, 4.3 to 6 (slow range).', '',
          '| Field | px/day | 6.5 | 7 | 7.5 | 8 | Depth | Noisy | min |', '|---|---|---|---|---|---|---|---|---|', *L, '', *[f"Total {m} px/day, {sum(1 for l in L if f'| {m} |' in l)} fields: " + ', '.join(f'{a}:{b} at {z}' for z, (a, b) in T.items()) + '.' for m, T in tot.items()], '',
          '## All peaks with z of at least 7.5 after cuts', 'Position is at BTJD "time". The last column is the pipeline\'s own check against MPC orbits and JPL comets; the full check belongs to session K.', '', '| Field | px/day | Way | x, y | time | vx, vy | delta | z | V | shape | segments | known |', '|---|---|---|---|---|---|---|---|---|---|---|---|', *P, '']
     ST.write_text('\n'.join(S))
