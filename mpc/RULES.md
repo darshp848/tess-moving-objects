@@ -6,7 +6,7 @@ Written 24 December 2026, 21:05 UTC by the machine's clock, before any pixel was
 
 ## Images
 - Every single exposure named in the older notes. No sums. DECam is W84. CFHT MegaCam is used only for A27 (25 August 2017), with the code taken from the list of the Minor Planet Center.
-- Source of pixels: calibrated DECam chips and their quality masks from the public Legacy Surveys viewer (DR10, else DR11). `astroarchive.noirlab.edu` resets every connection from this machine; it is not worked around. The Data Lab list was asked at 21:07 UTC and holds nothing at these places after 2019. Images that no open route serves are listed under "excluded" with that reason. They are not reported from another session's numbers.
+- Source of pixels: calibrated DECam chips and their quality masks from the public Legacy Surveys viewer (DR10, else DR11). `astroarchive.noirlab.edu` resets every connection from this machine; it is not worked around. The Data Lab list was asked shortly before this file was written and holds nothing at these places after 2019. Images that no open route serves are listed under "excluded" with that reason. They are not reported from another session's numbers.
 
 ## A position is kept only if all of these hold
 1. **S/N at least 5** in the single image: flux of the fitted star shape divided by its error, where the error comes from the scatter of the same fit at blank places on the same chip.
