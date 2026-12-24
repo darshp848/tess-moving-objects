@@ -7,3 +7,5 @@ Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC thi
 S22 1-1: the peak at x 169, y 1449 (z 16.0) matches 2016 FH13, one of the four known backward (retrograde) Centaurs named in `ADVICE.md`. The search only has forward paths, so this is one real case where such an object is still caught.
 
 **For G, K and P (15:42 UTC): S17 1-1 fast, x 1156.9, y 1519.9, vx 7.15, vy -0.94, delta about 17 au, z 9.6, V about 22.3.** No match in `search/known.py`. RA 21.8255, Dec +32.1685 at BTJD 1777.193; RA 22.4245, Dec +32.2584 at 1764.714; RA 21.2349, Dec +32.0158 at 1789.672 (seen from TESS). North enough for ZTF. A peak in one sector, not followed up by me.
+
+**For G, K and P (16:58 UTC): S31 1-1 fast, x 1645.2, y 1564.9, vx -17.92, vy -3.11, delta about 5.3 au, z 8.8, V about 22.6.** Clean picture, no match in `search/known.py`. RA 43.6287, Dec -5.4526 at BTJD 2157.238; RA 44.8195, Dec -4.7563 at 2144.537; RA 42.4001, Dec -5.9695 at 2169.939 (seen from TESS). At this speed (18.2 px/day) it is at the fast end of the search, about where Jupiter Trojans begin. A peak in one sector, not followed up by me.

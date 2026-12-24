@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-16:36 UTC, 24 Dec 2026.
+16:54 UTC, 24 Dec 2026.
 
 Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -10,6 +10,8 @@ Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC thi
 S22 1-1: the peak at x 169, y 1449 (z 16.0) matches 2016 FH13, one of the four known backward (retrograde) Centaurs named in `ADVICE.md`. The search only has forward paths, so this is one real case where such an object is still caught.
 
 **For G, K and P (15:42 UTC): S17 1-1 fast, x 1156.9, y 1519.9, vx 7.15, vy -0.94, delta about 17 au, z 9.6, V about 22.3.** No match in `search/known.py`. RA 21.8255, Dec +32.1685 at BTJD 1777.193; RA 22.4245, Dec +32.2584 at 1764.714; RA 21.2349, Dec +32.0158 at 1789.672 (seen from TESS). North enough for ZTF. A peak in one sector, not followed up by me.
+
+**For G, K and P (16:58 UTC): S31 1-1 fast, x 1645.2, y 1564.9, vx -17.92, vy -3.11, delta about 5.3 au, z 8.8, V about 22.6.** Clean picture, no match in `search/known.py`. RA 43.6287, Dec -5.4526 at BTJD 2157.238; RA 44.8195, Dec -4.7563 at 2144.537; RA 42.4001, Dec -5.9695 at 2169.939 (seen from TESS). At this speed (18.2 px/day) it is at the fast end of the search, about where Jupiter Trojans begin. A peak in one sector, not followed up by me.
 
 ## Fields
 Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
@@ -28,12 +30,13 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0030_1_1 | 66:38 / 8:7 / 2:1 | 29 32 35 40 42 | 5:1 / 4:1 / 1:0 | 13 20 30 34 39 | 21 |
 | s0035_1_2 | 67:44 / 7:1 / 3:0 | 31 33 37 41 42 | 6:4 / 2:2 / 2:0 | 13 22 31 36 43 | 14 |
 | s0030_1_2 | 81:30 / 13:4 / 2:0 | 35 38 43 46 49 | 14:7 / 5:0 / 4:0 | 18 24 33 40 44 | 17 |
-| s0031_1_1 | - | - | - | - | 0 |
+| s0031_1_1 | 89:51 / 12:8 / 2:2 | 34 36 39 43 45 | 11:6 / 6:0 / 5:0 | 17 22 29 36 39 | 16 |
+| s0027_1_1 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 12 fields, forward:reversed: 741:407 at 6.5, 99:46 at 7, 21:5 at 7.5, 13:2 at 8.  
-Total 1 to 6 px/day, 12 fields, forward:reversed: 79:27 at 6.5, 41:4 at 7, 30:0 at 7.5, 27:0 at 8.  
+Total 6 to 18 px/day, 13 fields, forward:reversed: 830:458 at 6.5, 111:54 at 7, 23:7 at 7.5, 15:2 at 8.  
+Total 1 to 6 px/day, 13 fields, forward:reversed: 90:33 at 6.5, 47:4 at 7, 35:0 at 7.5, 31:0 at 8.  
 
-Claimed, not finished: s0031_1_1.
+Claimed, not finished: s0027_1_1.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -41,6 +44,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
 | s0017_1_1_fast_fwd2 | 1156.9, 1519.9 | 7.15, -0.94 | 17.0 | 9.65 | 22.3 | 0.76 | **Best unmatched peak of this worker so far.** Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5 |
+| s0031_1_1_fast_fwd2 | 1645.2, 1564.9 | -17.92, -3.11 | 5.3 | 8.82 | 22.6 | 0.92 | **Clean picture:** point-like in odd and even bins, steady growth in both orbits, eight of eight segments positive, chi 7.2 for 7, normal weight, no bright star on the path |
 | s0002_1_2_fast_fwd1 | 1068.8, 1588.0 | -6.75, 0.05 | 18.0 | 8.21 | 22.9 | 0.6 | Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it |
 | s0010_1_1_fast_fwd2 | 630.0, 773.1 | -6.19, 0.27 | 21.7 | 8.2 | 22.8 | 0.81 | Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5 |
 | s0035_1_3_fast_fwd1 | 298.6, 254.8 | 17.94, 2.22 | 12.5 | 8.0 | 22.3 | 0.93 |  |
@@ -96,6 +100,12 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0030_1_2_slow_fwd2 | 115.9, 1286.4 | -3.72, 0.3 | 38.3 | 13.91 | 22.2 | 0.84 | (834655) 2010 RD188 |
 | s0030_1_2_slow_fwd3 | 497.2, 1225.2 | -3.49, 0.16 | 49.0 | 9.13 | 22.6 | 0.8 | 2014 WA556 |
 | s0030_1_2_slow_fwd4 | 1172.8, 720.3 | -3.65, 0.26 | 54.1 | 8.45 | 22.7 | 0.73 | 2014 SS373 |
+| s0031_1_1_fast_fwd1 | 1151.8, 1055.1 | -7.03, -0.55 | 17.8 | 17.4 | 22.0 | 0.85 | (523734) 2014 QV441 |
+| s0031_1_1_slow_fwd1 | 1018.7, 1294.1 | -5.03, 0.16 | 29.3 | 44.54 | 20.4 | 0.96 | (523643) 2010 TY53 |
+| s0031_1_1_slow_fwd2 | 1018.3, 1976.6 | -5.4, 0.03 | 26.4 | 13.55 | 22.1 | 0.86 | (547375) 2010 PC88 |
+| s0031_1_1_slow_fwd3 | 840.8, 2001.3 | -4.49, -0.37 | 30.9 | 10.55 | 22.4 | 0.89 | (883538) 2016 SE56 |
+| s0031_1_1_slow_fwd4 | 842.0, 1569.3 | -3.44, -0.27 | 39.7 | 9.81 | 22.7 | 0.68 | (483002) 2014 QS441 |
+| s0031_1_1_slow_fwd5 | 1748.6, 1386.0 | -4.47, 0.16 | 28.2 | 7.72 | 22.7 | 0.88 | 2014 UQ277 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -106,13 +116,15 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0002_1_2_fast_rev1 | 1988.5, 1978.8 | 16.9, -4.93 | 5.5 | 13.28 | 19.0 | 0.83 | Residue at the CCD corner near a bright star: half of the signal in a few bins just before the path leaves the CCD, streak shape |
 | s0002_1_2_fast_rev2 | 1953.0, 1988.0 | 12.13, -3.11 | 16.4 | 7.84 | 20.7 | 0.83 | Same corner, residue, streak shape |
 | s0030_1_1_fast_rev1 | 693.2, 557.2 | 16.08, -4.57 | 5.3 | 8.16 | 22.0 | 0.82 | Broad patch 6 px wide in part 5/6: scattered light or star residue. Chi-square 23 for 7, limit 28.5 |
+| s0031_1_1_fast_rev1 | 1494.1, 949.2 | 8.26, -1.22 | 24.8 | 7.78 | 23.1 | 0.75 | Star ghost or scattered light in the second orbit: noisy bins, broad gradients, jumps. Beside a bleeding star |
+| s0031_1_1_fast_rev2 | 1786.4, 1373.0 | 13.59, -0.14 | 7.6 | 7.51 | 22.6 | 0.8 |  |
 
 ## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
 | 0 to 20 | 3 | 3 | 3 |
-| 20 to 21 | 4 | 4 | 4 |
+| 20 to 21 | 5 | 5 | 5 |
 | 21 to 21.5 | 7 | 7 | 7 |
-| 21.5 to 22 | 13 | 13 | 13 |
-| 22 to 22.5 | 22 | 13 | 9 |
+| 21.5 to 22 | 15 | 15 | 15 |
+| 22 to 22.5 | 27 | 17 | 12 |

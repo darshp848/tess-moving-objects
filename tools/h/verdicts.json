@@ -12,5 +12,7 @@
  "s0017_1_1_fast_fwd2": "**Best unmatched peak of this worker so far.** Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5",
  "s0030_1_1_fast_fwd2": "Smeared along the motion, two thirds of the signal from one short stretch (days 2131 to 2133), chi 27 for 7. Residue; drop",
  "s0030_1_1_fast_rev1": "Broad patch 6 px wide in part 5/6: scattered light or star residue. Chi-square 23 for 7, limit 28.5",
- "s0030_1_2_fast_fwd2": "Bright asteroid crossing: more than half of the signal in one jump on day 2123 (streak in part 2/6). Drop"
+ "s0030_1_2_fast_fwd2": "Bright asteroid crossing: more than half of the signal in one jump on day 2123 (streak in part 2/6). Drop",
+ "s0031_1_1_fast_fwd2": "**Clean picture:** point-like in odd and even bins, steady growth in both orbits, eight of eight segments positive, chi 7.2 for 7, normal weight, no bright star on the path",
+ "s0031_1_1_fast_rev1": "Star ghost or scattered light in the second orbit: noisy bins, broad gradients, jumps. Beside a bleeding star"
 }
