@@ -21,7 +21,7 @@ The null result stands.
 
 **Not checked:** the row counts of the reduction, the binary track files, the pipeline code, three of the cited repositories.
 
-## B. `lead: REPORT.md` at b81a1bab (18:33 UTC), checked 18:33 to 18:33 UTC
+## B. `lead: REPORT.md` at b81a1bab (18:33 UTC), checked at about 18:33 UTC
 
 ### Should change
 | # | Sentence | Problem | Say instead | Evidence |
