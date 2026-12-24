@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 15:45 UTC, 24 December 2026. Running: S28 1-1.
+Updated 15:53 UTC, 24 December 2026. Running: S28 1-1.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -26,6 +26,9 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 |---|---|---|---|---|---|
 | S1 1-1 fast (1338, 471) z 9.0 | **S28 1-1** (part B, I run it next) | 81% | 663 to 2047 | 893 to 1095 | about 7.9 |
 | **S1 1-2 slow (81, 1340) z 16.0** (box added 15:45 UTC, while S28 1-1 was still loading) | **S28 1-1** | 90% | 1192 to 2047 | 1268 to 1313 | about 3.6 |
+| **S1 1-2 slow and fast (682, 604) z 10.1** (box written 15:53 UTC, field not loaded) | **S28 1-2** | 91% | 0 to 982 | 1642 to 1775 | about 6.3 |
+| S1 1-2 slow (1612, 1786) z 7.8 (box written 15:53 UTC, field not loaded) | **S28 1-2** | 91% | 393 to 2047 | 1468 to 1565 | about 5.8 |
+| S1 1-2 fast (848, 1539) z 7.6 (box written 15:53 UTC, field not loaded) | **S28 1-2** | 81% | 57 to 2047 | 189 to 751 | about 10.7 |
 | S13 1-2 slow (73, 1988) z 11.7 | **S67 1-4** | 90% | 92 to 2047 | 1447 to 1633 | about 4.1 |
 | | S94 1-4 | 66% | 0 to 1962 | 1186 to 1484 | about 3.6 |
 | | S27 1-1 | 36% | 0 to 233 | 2009 to 2047 | about 4.6 |
@@ -75,6 +78,8 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 - **S9 1-2 against the linking desk's boxes:** the box of S36 1-2 slow (274, 1802), which is 2026 GR20, holds nothing at z 6.5 or more (V 22.3 there, near the 50% limit). The box of S37 1-3 fast (1895, 387) holds nothing either, with only 7% of the orbits on this CCD.
 - Two "missed known objects" of the status table have no usable orbit: 2011 GN27 (arc 2 days, S9 1-2) and 2010 LN68 (arc 1 day, S28 1-4). Their places in the TESS images are not known, so they say nothing about the search. `tools/m/arcs.json` lists the arcs.
 - Are strong unmatched peaks piled up near x 80? Four of mine are (S1 1-2 twice, S13 1-2, S27 1-4). Over all 147 unmatched forward peaks of z 8 and more from all workers the x places are even (7 of 147 below x 128, 9 expected), and known objects are found at x 73 to 96 as well. So this is no sign of an instrument effect.
+- S13 1-2 slow (73, 1988): session K lists one weak entry, 2026 GS28 (U 8, arc 64 days), which would have to be shifted 16.8 deg along its orbit; 67 of 1,145 moved tracks get such an entry by chance. So it stays unexplained.
+- S1 1-2 fast (90, 635) z 33: JPL asked at 15:50 UTC. No comet or far asteroid within 1.9 deg at a fitting speed, and nothing with a rate like the track within 0.3 deg. The motion does not copy Mars (25 deg away), Saturn or Neptune: each fits worse than a straight line. So it is not a planet ghost of the simple kind. Session K's lists are still to be asked.
 
 ## Fields
 Counts are forward:reversed after cuts at z of at least 6.5, 7, 7.5, 8. "Depth" is the S/N of planted V = 20.5 objects: median at 6 to 10, 10 to 14, 14 to 18 px/day (fast range) or at 1 to 2.7, 2.7 to 4.3, 4.3 to 6 (slow range).
