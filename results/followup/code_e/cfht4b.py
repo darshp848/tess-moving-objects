@@ -22,8 +22,14 @@ for q,(i,(r0,d0)) in zip(ax,I.items()):
     for _ in range(5): B=np.c_[np.ones(len(L)),L[:,0]-600,L[:,1]-600]; M=np.linalg.lstsq(B[ok],L[ok,2:4],rcond=None)[0]; e=np.hypot(*(B@M-L[:,2:4]).T); ok=e<max(.15,2.5*np.median(e[ok]))
     # start: 9.1 W 2.4 N of the place
     T=M[1:].T; c=np.linalg.solve(T,np.array([-9.1,2.4])-M[0])+600
-    s=gaussian_filter(a-np.median(a),np.median(L[ok,4])); sd=1.48*np.median(abs(s)); yy,xx=np.indices(a.shape); m=np.hypot(xx-c[0],yy-c[1])<5; k=np.argmax(np.where(m,s,-1e9)); py,px=np.unravel_index(k,a.shape)
-    X=gt(a,int(px),int(py),np.median(L[ok,4])); E=np.array([1,X[0]-600,X[1]-600])@M
-    print(i,'stars',ok.sum(),'rms %.3f'%e[ok].std(),'star sigma %.2f px'%np.median(L[ok,4]),'peak S/N %.1f; fit: E %.2f N %.2f +- %.2f arcsec, sigma %.2f px S/N %.1f'%(s[py,px]/sd,*E,X[4]*.186,X[2],X[3]),'RA %.6f Dec %.6f'%(r0+E[0]/3600/cd,d0+E[1]/3600))
-    q.imshow(gaussian_filter(a,1),vmin=np.median(a)-2*sd*2,vmax=np.median(a)+6*sd*2,cmap='gray',origin='lower'); q.plot(*c,'o',mfc='none',mec='r',ms=14); q.set_xlim(c[0]-50,c[0]+50); q.set_ylim(c[1]-50,c[1]+50); q.set_title(i,fontsize=7); q.set_xticks([]); q.set_yticks([])
+    # the bright star next to it: centre from a fit, then subtract the image turned by 180 degrees about that centre
+    from scipy.ndimage import map_coordinates
+    sg=np.median(L[ok,4]); T=M[1:].T; st=((215.68735562-r0)*cd*3600,(-25.41076982-d0)*3600); c=np.linalg.solve(T,np.array(st)-M[0])+600; X=gf(a,c[0],c[1]); med=np.median(a); yy,xx=np.mgrid[int(X[1])-45:int(X[1])+46,int(X[0])-45:int(X[0])+46]; cut=a[yy,xx]-med; best=None
+    for dx in np.arange(-.6,.61,.1):
+        for dy in np.arange(-.6,.61,.1):
+            r=map_coordinates(a,[2*(X[1]+dy)-yy,2*(X[0]+dx)-xx],order=3)-med; rr=np.hypot(xx-X[0],yy-X[1]); q0=np.sum(((cut-r)**2)[rr<14])
+            if best is None or q0<best[0]: best=(q0,dx,dy,r)
+    D2=cut-best[3]; s=gaussian_filter(D2,sg); no=1.48*np.median(abs(s-np.median(s))); rr=np.hypot(xx-X[0],yy-X[1]); E=lambda x,y: np.array([1,x-600,y-600])@M; pr=np.linalg.solve(T,-M[0])+600; near=(np.hypot(xx-pr[0],yy-pr[1])*.186<20)&(rr>17); k=np.argmax(np.where(near,s,-1e9)); py,px=np.unravel_index(k,s.shape)
+    Z=gt(D2,int(px),int(py),sg); e=E(xx[0,0]+Z[0],yy[0,0]+Z[1]); print(i,'stars',ok.sum(),'star sigma %.2f px; after subtraction: peak S/N %.1f; fit E %.2f N %.2f +- %.2f arcsec S/N %.1f'%(sg,s[py,px]/no,*e,Z[4]*.186,Z[3]),'RA %.6f Dec %.6f'%(r0+e[0]/3600/cd,d0+e[1]/3600),'distance from the star %.1f arcsec'%(np.hypot(xx[0,0]+Z[0]-X[0],yy[0,0]+Z[1]-X[1])*.186))
+    q.imshow(np.hstack([gaussian_filter(cut,1),gaussian_filter(D2,1)]),vmin=-3*no*1.5,vmax=8*no*1.5,cmap='gray',origin='lower'); q.plot(Z[0],Z[1],'o',mfc='none',mec='r',ms=12); q.plot(Z[0]+91,Z[1],'o',mfc='none',mec='r',ms=12); q.set_title(i,fontsize=7); q.set_xticks([]); q.set_yticks([])
 F.tight_layout(); F.savefig('/root/work/fu13/cf4.png',dpi=90)
