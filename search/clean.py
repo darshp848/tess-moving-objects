@@ -56,6 +56,26 @@ def asteroids(meta):
     return [(o['V'], np.array(o['track'], float)) for o in K if o['V'] < 19 and o['rate_px_day'] > 20 and len(o.get('track', [])) > 1]
 
 
+def movers(meta, t, hours, ya, H, W, grow=4.):
+    """Pixels and bins covered by known fast movers (V < 19, over 20 px/day), as a mask (T, H, W). Bright ones (V < 14) have wide wings and comae: 4 times the radius."""
+    M = np.zeros((len(t), H, W), bool); ns = max(1, int(hours)); sub = ((np.arange(ns) + .5) / ns - .5) * hours / 24
+    for V, tr, dt in [(*o, q) for o in asteroids(meta) for q in sub]:
+        x, y = np.interp(t + dt, tr[:, 0], tr[:, 1], np.nan, np.nan), np.interp(t + dt, tr[:, 0], tr[:, 2], np.nan, np.nan)
+        rad = 12 if V < 10 else 8 if V < 13 else 5 if V < 15 else 3.6 if V < 17 else 2.6; rad = rad * grow if V < 14 else rad; m = int(rad)
+        for k in np.where(np.isfinite(x) & (y > ya - rad) & (y < ya + H + rad))[0]:
+            cx, cy = int(round(x[k])), int(round(y[k])); a, b = max(cx - m, 0), min(cx + m + 1, W); c, e = max(cy - m - ya, 0), min(cy + m + 1 - ya, H)
+            if a < b and c < e:
+                yy, xx = np.ogrid[c:e, a:b]; M[k, c:e, a:b] |= (xx - x[k])**2 + (yy + ya - y[k])**2 <= rad * rad
+    return M
+
+
+def fill(F, M, t):
+    """Replace masked values by a straight line in time between the nearest unmasked bins of the same pixel."""
+    for y, x in zip(*np.where(M.any(0))):
+        m = M[:, y, x]
+        if m.mean() < .5: F[m, y, x] = np.interp(t[m], t[~m], F[~m, y, x])
+
+
 def work(a):
     d, y0, mode, tag, bins, srcn = a; tag = tag or ''
     d = Path(d); cfg = CFG[mode]; meta = json.load(open(d / 'meta.json'))
@@ -65,6 +85,8 @@ def work(a):
     C = np.array(cube[:, ya:yb]).astype('f4')[idx]
     F = np.stack([C[g].mean(0) if len(g) > 1 else C[g[0]] for g in bins]); del C
     t = np.array([t0[g].mean() for g in bins]); nz = np.array([np.sqrt((tn[g]**2).sum()) / len(g) for g in bins])
+    M = movers(meta, t, cfg['hours'], ya, *F.shape[1:], cfg.get('grow', 4.))
+    if cfg.get('premask', 1): fill(F, M, t)         # before the fit, so that the components do not learn the mover
     T, H, W = F.shape; R = np.empty_like(F); IV = np.empty_like(F)
     for x0 in range(0, W, BLK):
         X = F[:, :, x0:x0 + BLK]; r, sg, s = block(X.reshape(T, -1), t, cfg, nz); shp = X.shape[1:]
@@ -79,15 +101,7 @@ def work(a):
         r /= np.sqrt(rho); sd = sg[None] * s[:, None, None] * np.sqrt(rho)
         R[:, :, x0:x0 + BLK] = r / sd; IV[:, :, x0:x0 + BLK] = 1 / sd**2
     del F
-    # known fast asteroids (V < 19, over 20 px/day) are cut out of the residuals
-    ns = max(1, int(cfg['hours'])); sub = ((np.arange(ns) + .5) / ns - .5) * cfg['hours'] / 24
-    for V, tr, dt in [(*o, q) for o in asteroids(meta) for q in sub]:
-        x, y = np.interp(t + dt, tr[:, 0], tr[:, 1], np.nan, np.nan), np.interp(t + dt, tr[:, 0], tr[:, 2], np.nan, np.nan)
-        rad = 12 if V < 10 else 8 if V < 13 else 5 if V < 15 else 3.6 if V < 17 else 2.6; m = int(rad)
-        for k in np.where(np.isfinite(x) & (y > ya - rad) & (y < yb + rad))[0]:
-            cx, cy = int(round(x[k])), int(round(y[k])); a, b = max(cx - m, 0), min(cx + m + 1, W); c, e = max(cy - m - ya, 0), min(cy + m + 1 - ya, H)
-            if a < b and c < e:
-                yy, xx = np.ogrid[c:e, a:b]; z = (xx - x[k])**2 + (yy + ya - y[k])**2 <= rad * rad; R[k, c:e, a:b][z] = 0; IV[k, c:e, a:b][z] = 0
+    R[M] = 0; IV[M] = 0
     N = np.lib.format.open_memmap(d / f'N_{mode}{tag}.npy', mode='r+'); D = np.lib.format.open_memmap(d / f'D_{mode}{tag}.npy', mode='r+')
     norm = np.lib.format.open_memmap(d / f'norm_{mode}{tag}.npy', mode='r+')
     sec, cam, ccd = meta['sector'], meta['cam'], meta['ccd']; cy = min(BLK, 2048 - y0)
