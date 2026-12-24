@@ -3,3 +3,4 @@ known/
 __pycache__/
 *.so
 *.npy
+log/
