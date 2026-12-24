@@ -114,7 +114,7 @@ def main(dry):
     if not CL.exists(): CL.write_text('sector,cam,ccd,claimed_utc\n')
     while True:
         C = claims(); O = order(C, F); W = [k for k in wanted(F) if k not in C]; mine = rows(CL.read_text())
-        open_ = [k for k in mine if not (OUT / f'{nm(k)}_slow.json').exists() and k not in bad]       # claimed by M before a restart
+        open_ = [k for k in mine if k in F and not (OUT / f'{nm(k)}_slow.json').exists() and k not in bad]       # claimed by M before a restart
         todo = open_ + [k for k in W + O if k not in C and k not in mine]
         if dry: print('named by linker and free', W, '\nnext', todo[:12], '\nfree of my list', len(todo)); return
         if not todo: say('no free field left in part B'); status('No free field left in part B.'); push([ST], 'Worker M: status'); return
