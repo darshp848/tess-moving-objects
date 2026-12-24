@@ -1,0 +1,84 @@
+{
+ "fast": {
+  "total": 100,
+  "missed": 17,
+  "why": {
+   "1 catalogue orbit from one season": 5,
+   "2 comet (total magnitude, coma)": 6,
+   "4 peak cut by a filter": 1,
+   "5 within 50 px of chip edge": 1,
+   "6 expected S/N under 9 (field median)": 3,
+   "7 expected S/N 9 or more, no peak": 1
+  },
+  "fields": 121,
+  "fwd_rev": {
+   "6.5": [
+    5911,
+    3752
+   ],
+   "7": [
+    1019,
+    376
+   ],
+   "7.5": [
+    323,
+    50
+   ]
+  },
+  "known_multi_listed": {
+   "6.5": [
+    94,
+    125
+   ],
+   "7.0": [
+    93,
+    125
+   ],
+   "7.5": [
+    90,
+    125
+   ]
+  }
+ },
+ "slow": {
+  "total": 234,
+  "missed": 49,
+  "why": {
+   "1 catalogue orbit from one season": 18,
+   "3 peak 6.5-7.5, under the list floor": 8,
+   "4 peak cut by a filter": 3,
+   "5 within 50 px of chip edge": 1,
+   "6 expected S/N under 9 (field median)": 12,
+   "7 expected S/N 9 or more, no peak": 7
+  },
+  "fields": 121,
+  "fwd_rev": {
+   "6.5": [
+    984,
+    484
+   ],
+   "7": [
+    504,
+    93
+   ],
+   "7.5": [
+    387,
+    27
+   ]
+  },
+  "known_multi_listed": {
+   "6.5": [
+    297,
+    390
+   ],
+   "7.0": [
+    287,
+    390
+   ],
+   "7.5": [
+    268,
+    390
+   ]
+  }
+ }
+}
