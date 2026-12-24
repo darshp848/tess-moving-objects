@@ -1,0 +1,36 @@
+== r 13 Dec 2009: found in 5 of 5 frames
+  1147813 ccd35 mjd 55178.26940  off claim +0.43 +0.06  off claim+rate -0.02 -0.05  S/N 23.6 (emp 19.9)  r 22.60  width/stars 0.83 elong 1.05 flag 0
+  1147814 ccd35 mjd 55178.27204  off claim +0.14 +0.01  off claim+rate -0.09 -0.05  S/N 21.7 (emp 18.9)  r 22.68  width/stars 0.74 elong 1.07 flag 0
+  1147815 ccd35 mjd 55178.27472  off claim -0.09 -0.08  off claim+rate -0.09 -0.08  S/N 21.1 (emp nan)  r 22.67  width/stars 0.86 elong 1.10 flag 0
+  1147816 ccd35 mjd 55178.27737  off claim -0.23 -0.06  off claim+rate -0.01 -0.00  S/N 19.5 (emp 14.9)  r 22.60  width/stars 0.85 elong 1.05 flag 0
+  1147817 ccd35 mjd 55178.28002  off claim -0.58 -0.16  off claim+rate -0.13 -0.05  S/N 19.6 (emp 14.8)  r 22.56  width/stars 0.85 elong 1.11 flag 0
+  mean place RA 28.98120 Dec 16.74357 at MJD 55178.27471; offset from claim (moved by rate) -0.07 -0.04 arcsec
+  rate fit -90.4 +- 6.6 E, -19.2 +- 3.7 N arcsec/day (claimed -85, -21); first to last -1.02 -0.22, expected -0.90 -0.22; scatter 0.055 0.031
+  median mag 22.60, sum S/N nan; other night same place: per-frame S/N [0.0, -0.3, nan, 0.1, 0.1] combined nan 5-sigma single-frame limit [23.86, 23.98] nearest detection [6.5, 7.5, 7.6, 7.5, 7.4]
+== r 14 Dec 2009: found in 5 of 5 frames
+  1148015 ccd35 mjd 55179.22248  off claim +0.38 +0.08  off claim+rate -0.07 -0.03  S/N 20.9 (emp 16.5)  r 22.57  width/stars 0.86 elong 1.09 flag 0
+  1148016 ccd35 mjd 55179.22512  off claim +0.11 +0.05  off claim+rate -0.12 -0.01  S/N 22.3 (emp 18.6)  r 22.55  width/stars 0.91 elong 1.14 flag 0
+  1148017 ccd35 mjd 55179.22777  off claim -0.09 -0.05  off claim+rate -0.09 -0.05  S/N 23.9 (emp 20.2)  r 22.56  width/stars 0.87 elong 1.14 flag 0
+  1148018 ccd35 mjd 55179.23042  off claim -0.27 -0.07  off claim+rate -0.04 -0.01  S/N 22.2 (emp 20.4)  r 22.66  width/stars 0.87 elong 1.12 flag 0
+  1148019 ccd35 mjd 55179.23313  off claim -0.54 -0.13  off claim+rate -0.09 -0.02  S/N 26.0 (emp 21.2)  r 22.54  width/stars 0.89 elong 1.11 flag 0
+  mean place RA 28.95754 Dec 16.73777 at MJD 55179.22778; offset from claim (moved by rate) -0.08 -0.02 arcsec
+  rate fit -83.4 +- 3.6 E, -19.8 +- 2.1 N arcsec/day (claimed -85, -21); first to last -0.92 -0.21, expected -0.91 -0.22; scatter 0.030 0.018
+  median mag 22.56, sum S/N 43.5; other night same place: per-frame S/N [0.9, 5.0, -0.2, -1.1, 0.1] combined 2.1 5-sigma single-frame limit [24.09, 24.13] nearest detection [6.5, 0.3, 6.5, 6.5, 6.5]
+== z 13 Dec 2009: found in 4 of 5 frames
+  1147808 ccd35 mjd 55178.25520  off claim +1.69 +0.42  off claim+rate +0.03 +0.01  S/N 8.4 (emp 7.5)  z 22.39  width/stars 0.64 elong 1.53 flag 0
+  1147809 ccd35 mjd 55178.25784  off claim +1.40 +0.36  off claim+rate -0.03 +0.00  S/N 8.3 (emp 7.9)  z 22.41  width/stars 0.65 elong 1.27 flag 0
+   {'frame': '1147810', 'mjd': 55178.260490095876, 'found': False, 'forced_sn': nan}
+  1147811 ccd35 mjd 55178.26314  off claim +1.02 +0.26  off claim+rate +0.04 +0.02  S/N 10.9 (emp 10.6)  z 22.09  width/stars 0.68 elong 1.49 flag 0
+  1147812 ccd35 mjd 55178.26585  off claim +0.72 +0.20  off claim+rate -0.04 +0.01  S/N 9.4 (emp 8.4)  z 22.28  width/stars 0.68 elong 1.22 flag 0
+  mean place RA 28.98157 Dec 16.74367 at MJD 55178.26051; offset from claim (moved by rate) +0.00 +0.01 arcsec
+  rate fit -87.5 +- 5.8 E, -20.6 +- 0.9 N arcsec/day (claimed -85, -21); first to last -0.97 -0.23, expected -0.91 -0.22; scatter 0.048 0.007
+  median mag 22.33, sum S/N 17.4; other night same place: per-frame S/N [-0.6, -1.1, nan, -0.6, 1.1] combined nan 5-sigma single-frame limit [23.21, 23.08] nearest detection [8.1, 6.5, 6.2, 7.7, 6.2]
+== z 14 Dec 2009: found in 5 of 5 frames
+  1148020 ccd35 mjd 55179.23665  off claim -0.86 -0.20  off claim+rate -0.11 -0.01  S/N 13.3 (emp 12.7)  z 22.20  width/stars 0.77 elong 1.20 flag 0
+  1148021 ccd35 mjd 55179.23931  off claim -1.11 -0.29  off claim+rate -0.13 -0.05  S/N 14.3 (emp 12.4)  z 22.09  width/stars 0.87 elong 1.26 flag 0
+  1148022 ccd35 mjd 55179.24195  off claim -1.25 -0.30  off claim+rate -0.05 -0.00  S/N 13.4 (emp 13.3)  z 22.20  width/stars 0.81 elong 1.17 flag 0
+  1148023 ccd35 mjd 55179.24460  off claim -1.54 -0.35  off claim+rate -0.11 +0.00  S/N 13.4 (emp 12.3)  z 22.13  width/stars 0.76 elong 1.06 flag 0
+  1148024 ccd35 mjd 55179.24725  off claim -1.79 -0.40  off claim+rate -0.14 +0.01  S/N 12.6 (emp 11.7)  z 22.32  width/stars 0.75 elong 1.01 flag 0
+  mean place RA 28.95718 Dec 16.73769 at MJD 55179.24195; offset from claim (moved by rate) -0.11 -0.01 arcsec
+  rate fit -86.2 +- 4.6 E, -17.8 +- 2.5 N arcsec/day (claimed -85, -21); first to last -0.93 -0.21, expected -0.90 -0.22; scatter 0.039 0.021
+  median mag 22.20, sum S/N 27.9; other night same place: per-frame S/N [2.4, -0.5, -1.0, 1.3, -1.1] combined 0.5 5-sigma single-frame limit [22.83, 22.91] nearest detection [5.9, 4.8, 5.9, 5.9, 5.9]
