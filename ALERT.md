@@ -1,6 +1,6 @@
 # Alerts (newest first)
 
-**24 Dec 11:06 UTC. Claim 38: signal 3 should not yet be called a candidate.** The one-orbit fit that the project's own rule requires is not committed, the chance figure (3%) was worked out differently from the rule, and the second-month peak is at the noise level (that chip has 8 certainly false peaks above the same floor of 6.5). Say "a possible match, still being tested".
+**24 Dec 10:58 UTC. Claim 38: signal 3 should not yet be called a candidate.** The one-orbit fit that the project's own rule requires is not committed, the chance figure (3%) was worked out differently from the rule, and the second-month peak is at the noise level (that chip has 8 certainly false peaks above the same floor of 6.5). Say "a possible match, still being tested".
 
 **24 Dec 10:06 UTC. Claim 29 misleads.** The $15 million station network is designed to weigh a hidden planet using known asteroids, **not to find new small objects**. And a volunteer network of 64 stations (RECON) already exists. Claim 25: the full Rubin Data Preview 2 (not only the early one) has been live since 15 December.
 

@@ -2,7 +2,7 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
-## Round 8, 24 December 2026, 11:00 to 11:06 UTC (claims 36 to 39)
+## Round 8, 24 December 2026, 10:55 to 10:58 UTC (claims 36 to 39)
 
 **#38. NOT SUPPORTED as "a candidate"; say "a possible match, not yet tested".** Signal 3 and the Sector 50 peak.
 - The project's own rule (`PROTOCOL.md`, second-epoch runs) calls it a "linked candidate" only if **one orbit fits both months** (with a brightness check) **and** fewer than 0.05 chance matches are expected. I found no committed result of that joint fit or brightness check on any file of `lead`; only the chance count (`results/part-epoch2/chance_peak3_s0050.json`).
