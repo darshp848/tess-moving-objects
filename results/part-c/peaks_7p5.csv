@@ -12,6 +12,10 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 3,1,3,slow,fwd,1017.6,1798.1,1395.72,22.2916,-8.0322,3.6,-0.12,37.4,13.2,22.1,MATCH (834635) 2010 RN64 V 21.6,
 3,1,3,slow,fwd,373.7,1776.3,1395.72,25.5864,-6.4019,4.62,-0.01,31.0,8.4,22.4,WEAK 2022 QY7 V 22.5,"UNEXPLAINED. Point-like, steady growth. Worker E's code: same place, S/N 6.6 forward, 3.0 reversed. Allowed distance about 29 to 44 au. 94% of allowed orbits fall on S30 1-3 (field 44, part B). 2022 QY7 needs a 19 deg shift, unlikely"
 3,1,3,slow,rev,1010.8,1537.2,1395.72,21.6871,-6.6386,-5.09,0.95,36.5,7.8,21.8,CROSS (1048) Feodosia V 14.1,reversed track; crosses bright asteroid (1048) Feodosia
+4,1,4,slow,fwd,510.9,1812.8,1423.9,38.0517,-2.2151,4.25,0.09,35.1,17.2,21.8,MATCH (504555) 2008 SO266 V 21.7,
+4,1,4,slow,fwd,253.0,705.1,1423.9,37.4915,4.3631,4.21,-0.06,31.0,10.3,22.0,MATCH (669235) 2012 TC324 V 22.0,
+4,1,4,slow,fwd,136.1,2027.5,1423.9,40.5368,-2.7268,3.88,-0.35,34.5,9.8,22.6,MATCH (534073) 2014 QL441 V 22.2,
+4,1,4,slow,fwd,1432.1,1875.4,1423.9,33.107,-4.214,4.5,0.34,29.4,8.9,22.4,MATCH (883538) 2016 SE56 V 22.1,
 9,1,4,fast,fwd,699.8,810.0,1556.04,164.6497,-4.7964,12.43,-1.81,17.4,9.9,20.2,CROSS (85) Io V 12.4,"ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place"
 9,1,4,fast,fwd,877.9,1298.2,1556.04,162.5292,-6.9317,7.51,-0.49,15.1,10.5,22.6,MATCH (559177) 2015 BF518 V 22.4,
 9,1,4,fast,rev,673.5,811.1,1556.04,164.7864,-4.8619,-10.22,1.5,20.8,8.6,19.9,CROSS (85) Io V 12.4,reversed track; residue of (85) Io

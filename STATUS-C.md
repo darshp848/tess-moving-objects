@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 11:28 UTC. **Part C is running**, code commit 35ee0c5, order of `FIELDS.csv`.
+Updated 11:45 UTC. **Part C is running**, code commit 35ee0c5, order of `FIELDS.csv`.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -10,9 +10,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
-| S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Allowed distance about 5 to 12 au. No sector with a good chance of a second look (best 13%) |
+| S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au) |
 | S3 1-3 | slow | 373.7, 1776.3 | 25.5864, -6.4019 at 1395.72 | 4.62, -0.01 | 31.0 | 8.4 | 22.4 | UNEXPLAINED. Point-like, steady growth. Worker E's code: same place, S/N 6.6 forward, 3.0 reversed. Allowed distance about 29 to 44 au. 94% of allowed orbits fall on S30 1-3 (field 44, part B). 2022 QY7 needs a 19 deg shift, unlikely |
-| S9 1-4 | fast | 699.8, 810.0 | 164.6497, -4.7964 at 1556.04 | 12.43, -1.81 | 17.4 | 9.9 | 20.2 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -26,15 +25,17 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S22 1-3 | slow | 4 / 2 / 1 | 7 / 3 / 1 | 20.78 |  |
 | S3 1-3 | fast | 21 / 6 / 3 | 11 / 2 / 0 | 35.24 |  |
 | S3 1-3 | slow | 9 / 6 / 6 | 1 / 1 / 1 | 26.68 |  |
-| S4 1-4 | fast | not finished | | | |
-| S4 1-4 | slow | not finished | | | |
+| S4 1-4 | fast | 25 / 4 / 0 | 14 / 0 / 0 | 30.14 |  |
+| S4 1-4 | slow | 8 / 5 / 4 | 1 / 0 / 0 | 23.31 |  |
 | S4 1-3 | fast | not finished | | | |
 | S4 1-3 | slow | not finished | | | |
 | S9 1-4 | fast | 32 / 10 / 2 | 21 / 2 / 1 | 34.35 |  |
 | S9 1-4 | slow | 7 / 6 / 6 | 0 / 0 / 0 | 25.31 |  |
+| S30 1-3 | fast | not finished | | | |
+| S30 1-3 | slow | not finished | | | |
 
-- Sum, fast: forward 77 / 20 / 5, reversed 57 / 7 / 2
-- Sum, slow: forward 20 / 14 / 13, reversed 8 / 4 / 2
+- Sum, fast: forward 102 / 24 / 5, reversed 71 / 7 / 2
+- Sum, slow: forward 28 / 19 / 17, reversed 9 / 4 / 2
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -47,7 +48,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S22 1-3 | slow | rev | 1593.9, 1175.0 | 2.11, 0.07 | 8.4 | 20.8 | nothing known | reversed track |
 | S3 1-3 | fast | fwd | 669.2, 194.7 | 13.94, 0.94 | 21.1 | 20.3 | MATCH C/2012 F3 (PANSTARRS) V 20.7 |  |
 | S3 1-3 | fast | fwd | 831.5, 1438.3 | 7.19, -0.62 | 14.3 | 22.0 | MATCH (670321) 2013 NT33 V 21.4 |  |
-| S3 1-3 | fast | fwd | 315.1, 432.0 | 17.84, -3.47 | 9.8 | 22.1 | nothing known | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Allowed distance about 5 to 12 au. No sector with a good chance of a second look (best 13%) |
+| S3 1-3 | fast | fwd | 315.1, 432.0 | 17.84, -3.47 | 9.8 | 22.1 | nothing known | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Worker E's code: S/N 6.9 forward (2 px away), 3.7 reversed; raw S/N by assumed distance 10.9 at 6 au, 11.5 at 7, 13.3 at 10, 14.0 at 14, 12.8 at 30 (divide by 1.7 for local noise). A forward circular orbit at this speed would be at 6.2 au, so a real object would need a backward or very fast orbit. No sector with a good chance of a second look (best 13%, orbits from 5 to 12 au) |
 | S3 1-3 | slow | fwd | 751.5, 1161.7 | 2.81, -0.08 | 23.4 | 21.5 | MATCH (303775) 2005 QU182 V 21.0 |  |
 | S3 1-3 | slow | fwd | 536.6, 2030.5 | 4.05, 0.18 | 21.8 | 21.6 | MATCH (523629) 2008 SP266 V 21.3 |  |
 | S3 1-3 | slow | fwd | 1668.8, 1466.3 | 3.9, -0.32 | 21.1 | 21.6 | MATCH (523735) 2014 QX441 V 21.2 |  |
@@ -55,9 +56,13 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S3 1-3 | slow | fwd | 1017.6, 1798.1 | 3.6, -0.12 | 13.2 | 22.1 | MATCH (834635) 2010 RN64 V 21.6 |  |
 | S3 1-3 | slow | fwd | 373.7, 1776.3 | 4.62, -0.01 | 8.4 | 22.4 | WEAK 2022 QY7 V 22.5 | UNEXPLAINED. Point-like, steady growth. Worker E's code: same place, S/N 6.6 forward, 3.0 reversed. Allowed distance about 29 to 44 au. 94% of allowed orbits fall on S30 1-3 (field 44, part B). 2022 QY7 needs a 19 deg shift, unlikely |
 | S3 1-3 | slow | rev | 1010.8, 1537.2 | -5.09, 0.95 | 7.8 | 21.8 | CROSS (1048) Feodosia V 14.1 | reversed track; crosses bright asteroid (1048) Feodosia |
-| S9 1-4 | fast | fwd | 699.8, 810.0 | 12.43, -1.81 | 9.9 | 20.2 | CROSS (85) Io V 12.4 |  |
+| S4 1-4 | slow | fwd | 510.9, 1812.8 | 4.25, 0.09 | 17.2 | 21.8 | MATCH (504555) 2008 SO266 V 21.7 |  |
+| S4 1-4 | slow | fwd | 253.0, 705.1 | 4.21, -0.06 | 10.3 | 22.0 | MATCH (669235) 2012 TC324 V 22.0 |  |
+| S4 1-4 | slow | fwd | 136.1, 2027.5 | 3.88, -0.35 | 9.8 | 22.6 | MATCH (534073) 2014 QL441 V 22.2 |  |
+| S4 1-4 | slow | fwd | 1432.1, 1875.4 | 4.5, 0.34 | 8.9 | 22.4 | MATCH (883538) 2016 SE56 V 22.1 |  |
+| S9 1-4 | fast | fwd | 699.8, 810.0 | 12.43, -1.81 | 9.9 | 20.2 | CROSS (85) Io V 12.4 | ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place |
 | S9 1-4 | fast | fwd | 877.9, 1298.2 | 7.51, -0.49 | 10.5 | 22.6 | MATCH (559177) 2015 BF518 V 22.4 |  |
-| S9 1-4 | fast | rev | 673.5, 811.1 | -10.22, 1.5 | 8.6 | 19.9 | CROSS (85) Io V 12.4 |  |
+| S9 1-4 | fast | rev | 673.5, 811.1 | -10.22, 1.5 | 8.6 | 19.9 | CROSS (85) Io V 12.4 | reversed track; residue of (85) Io |
 | S9 1-4 | slow | fwd | 1408.4, 1143.2 | 3.18, 0.04 | 21.5 | 21.5 | MATCH (523671) 2013 FZ27 V 21.1 |  |
 | S9 1-4 | slow | fwd | 145.3, 1061.1 | 4.64, -0.03 | 12.3 | 22.2 | MATCH (523771) 2014 XP40 V 21.6 |  |
 | S9 1-4 | slow | fwd | 1139.1, 1757.0 | 3.71, -0.11 | 11.3 | 22.3 | MATCH 2014 XW40 V 22.1 |  |
@@ -83,6 +88,13 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S3 1-3 | slow | (523640) 2010 RO64 | 21.4 | 3.6 | 307, 988 | 19.1 |
 | S3 1-3 | slow | (834635) 2010 RN64 | 21.6 | 3.6 | 1019, 1798 | 13.2 |
 | S3 1-3 | slow | 2014 TB86 | 22.4 | 4.0 | 244, 703 | no |
+| S4 1-4 | fast | 452P/Sheppard-Jewitt | 21.6 | 17.2 | 1171, 244 | no |
+| S4 1-4 | slow | (309239) 2007 RW10 | 21.6 | 5.4 | 2025, 1456 | no |
+| S4 1-4 | slow | (504555) 2008 SO266 | 21.7 | 4.2 | 511, 1812 | 17.2 |
+| S4 1-4 | slow | (669235) 2012 TC324 | 22.0 | 4.2 | 254, 704 | 10.3 |
+| S4 1-4 | slow | (883538) 2016 SE56 | 22.1 | 4.5 | 1432, 1874 | 8.9 |
+| S4 1-4 | slow | (534073) 2014 QL441 | 22.2 | 3.9 | 137, 2026 | 9.8 |
+| S4 1-4 | slow | 2014 QC442 | 22.4 | 3.7 | 1662, 24 | no |
 | S9 1-4 | fast | (543377) 2014 BF70 | 21.5 | 8.2 | 2044, 124 | no |
 | S9 1-4 | fast | (559177) 2015 BF518 | 22.4 | 7.5 | 875, 1297 | 10.5 |
 | S9 1-4 | slow | (523671) 2013 FZ27 | 21.1 | 3.2 | 1407, 1142 | 21.5 |
