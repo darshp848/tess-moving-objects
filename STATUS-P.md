@@ -46,6 +46,14 @@ Pass: a forward peak with z >= 7.5 inside the box widened by 30 px (15 px as usu
 **14:56 UTC, S100 1-2: the blind test fails so far.** The search has finished the rows of the box. No peak of z 7.5 or more lies in it. The nearest is z 6.0 at (1042.3, 212.6), 9.84 px/day, inside the box and the speed range but under the limit. S100 looks along the ecliptic and is full of bright slow asteroids (peaks up to z 166), so the depth at this place has to be measured before the miss says anything.
 **Rule for a forced sum, written now, before it is made:** sum the cleaned S100 images along the paths of 400 orbits of the joint fit, places within 3 px of each path. Give the best S/N, the flux against the flux in S11 and S37, and the sensitivity there. The control is the same sum moved by 40 to 400 px, 400 times. It counts as seen if S/N >= 5 and at most 1% of the controls reach it. If the expected S/N is under 7, a miss says nothing.
 
+**Result, 15:00 UTC: not seen in Sector 100. For the lead and E, please weigh this before S11 1-4 is called confirmed.**
+- Forced sum over the orbit cloud: best S/N 3.2, reached or passed by 33 of 100 shifted controls. Flux 0.11 +- 0.04 e/s.
+- The joint fit was held at the edge of bound orbits. Without that wall it gets better (chi-square 1.5 instead of 5.8, eccentricity 1.004, perihelion 16.71 au, i 151.4; worker E finds the same) and the place moves by only 8 px. Sum along that orbit, 12 px and 0.6 px/day around it: S/N 4.3; twelve controls of the same size give 3.8 to 4.4.
+- **The images are good enough.** 34 known slow objects of V 19.3 to 22.3 on the same CCD, summed the same way, come out at their predicted places with the flux their V calls for (V 21.5: S/N 16 to 26; V 22.2: about 10).
+- A source as bright as in Sectors 11 and 37 (V about 20.8) would give S/N of 35 or more. So at the predicted place the object is fainter than about V 22.8, at least 2 mag below 2019 and 2021.
+- What this can mean: (1) a diffuse, active object that has faded; (2) two signals that are not one object, or not an object, although a chance link of this quality is very unlikely (none of the null links comes near); (3) an orbit wrong by more than 12 px, which the fit does not suggest. This desk cannot decide between them. S101 1-4 comes four weeks later and would most likely repeat this answer, so its box is no longer recommended.
+- Script: `tools/p/forced.py`, `tools/p/forced_free.py`. Checked on the cleaned pixels of the pipeline, not on raw frames.
+
 ## For the lead and session G, 13:34 UTC: both S13 1-3 slow peaks come back in Sector 27
 Worker M searched S27 1-4 after its boxes were written here (13:02 UTC; claimed by M at 13:13). `tools/p/pair.py`, all 18 pairs of S13 1-3 slow (z >= 7.5) with S27 1-4 slow (z >= 6.5) tried, two link:
 
