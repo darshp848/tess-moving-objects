@@ -16,3 +16,6 @@ Fetched 24 December 2026, 13:08 to 13:11 UTC, by the assistant in the app, for s
 - **Order that gives the best test:** write the rule and the refitted places from 2018 (and 2017, if found) first, push them, then open 2024 and 2023.
 - Comparison nights: take them from the Legacy Surveys viewer, which you can reach.
 - The 78 lists come next, in `lists.json`; the archive is slow now.
+
+## The 78 lists (13:15 UTC)
+`lists.json`: one entry per query, in the order of `noirlab_queries.json`: `query` (counted from 0), `object`, `rows`. All 78 were answered. **Two were cut at the archive's limit of 2,000 rows: number 9 (S17) and number 51 (peak 4).** The missing rows follow if the archive gives them. For peak 4 the archive names these instruments: Mosaic and NEWFIRM at the 4 m, the CCD imagers at the 0.9 m and 2.1 m, WHIRC at WIYN; no DECam and no 90Prime. `dateobs_center` is the middle of the exposure; search the archive by `caldat` (evening date), its date filter on `dateobs_center` leaves out images of the last day.
