@@ -20,5 +20,6 @@ for obj, names in PICK.items():
             j = rr.json() if rr is not None and rr.status_code == 200 else dict(error=None if rr is None else rr.status_code, text=None if rr is None else rr.text[:300])
             rec = dict(object=obj, exposure=r['exposure'], time=ts, ra=ra, dec=de, centre_sent=[rs, ds], kind=kind, n_first_pass=j.get('n_first_pass'), n_second_pass=j.get('n_second_pass'), fields=j.get('fields_second') or j.get('fields_first'),
                        found=j.get('data_second_pass'), first_pass=j.get('data_first_pass'), error=j.get('error'), text=j.get('text'), signature=j.get('signature'), asked=time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime()))
+            rec.pop('first_pass')   # thousands of rows; not kept
             out.append(rec); print(obj, ts, kind, rs, ds, {k: rec[k] for k in ('n_first_pass', 'n_second_pass', 'found', 'error', 'text', 'signature')}, flush=True)
             json.dump(out, open(HERE + 'jpl_ident.json', 'w'), indent=1)

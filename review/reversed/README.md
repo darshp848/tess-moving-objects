@@ -1,13 +1,13 @@
 # Is the reversed count a fair measure of the false forward peaks?
 
-Session R (`fable-review`), independent review, 24 December 2026, 12:25 to about 14:45 UTC.
-Status of this file: **first answer (steps 1 to 4 and the slow half of step 5)**. The fast half of the shuffle test and the last crossing numbers are added at the end when they finish.
+Session R (`fable-review`), independent review, 24 December 2026, 12:25 to 14:20 UTC. Final version.
+Inputs: the result files of `origin/lead`, `survey-b`, `survey-c`, `survey-d`, `survey-e` as read at 12:24 UTC (59 field runs).
 
 ## Answer in short
 
-- **Slow range (1 to 6 px/day): yes, fair**, as far as I could test. A shuffle test on one field gives the same number of false peaks forward as reversed. The forward excess there is small and is what real distant objects with poor or no orbits would give.
-- **Fast range (6 to 18 px/day): no, not fair above about 14 px/day.** There is a class of false forward peaks that the reversed search sees much less: **noise peaks lifted over the threshold by faint main-belt asteroids (V 19 to 22) that cross the track.** Asteroids move the same way as forward tracks, so a forward track at 14 to 18 px/day stays on a crossing asteroid about three times longer than a reversed track does. The reversed count then predicts too few false peaks.
-- Size of the effect, all 28 fast field runs, peaks that pass the cuts, known objects removed:
+- **Slow range (1 to 6 px/day): fair, as far as tested.** In a shuffle test on one field the forward search gives no more false peaks than the reversed one. The forward excess after known objects (20 against 6 at z >= 7.5) needs no new kind of false peak: about half of the 20 have since been tied by the workers to real objects or to known objects with short arcs.
+- **Fast range (6 to 18 px/day): not fair.** The reversed count predicts too few false forward peaks, mostly at 14 px/day and more. The cause is asteroid light. Asteroids move the same way as forward tracks, only faster, so a forward track stays on a crossing asteroid about three times longer than a reversed track. That lifts noise peaks over the threshold in the forward search much more often.
+- Numbers, all 28 fast field runs, peaks that pass the cuts, known objects removed:
 
 | | forward, no known object | reversed | excess | Poisson error |
 |---|---|---|---|---|
@@ -17,28 +17,29 @@ Status of this file: **first answer (steps 1 to 4 and the slow half of step 5)**
 | z >= 6.5, below 14 px/day | 359 | 326 | +33 | 26 |
 | z >= 6.5, 14 px/day and more | 509 | 311 | +198 | 29 |
 
-- So: of the 35 unexplained fast forward peaks at z >= 7.5, the reversed count predicts 8 false ones. I think the true number of false ones is much higher, because 21 of the 35 are in the speed band where the asteroid effect acts and where the reversed count (1) is not a valid estimate. Below 14 px/day the picture is 14 forward against 7 reversed, which is consistent with no excess (p = 0.19).
-- This does not say that any single peak is false. The Sector 2 peak at z 28.7 (15.6 px/day) is far above anything this effect can make (it adds a few tenths of z per crossing).
+- **How many of the 35 can be real:** the reversed count says 8 are false and 27 are something else. I think most of the 27 are false too. Reasons: (a) 21 of the 35 are at 14 px/day or more, but only 6 of the 36 known objects found in the same search are (if the 35 had the speeds of the known ones, 21 or more would happen about once in 100 million tries); (b) 9 of the 35 have an asteroid brighter than V 17 within 3 px of the path (0.3 expected by chance): residue of a masked bright asteroid; (c) in the shuffle test, where no real object can add up, the forward search still gives 2.5 times as many peaks as the reversed one, with the same preference for high speed. Below 14 px/day the forward count (14) is not significantly above the reversed one (7).
+- What stays possible as real: peaks well above the threshold, or supported from outside. The Sector 2 peak (z 28.7) is far above anything this effect makes. At z 9 and more, without a bright asteroid on the path, there are seven: S2 1-3 (28.7), S30 1-3 (11.6), S19 1-1 (11.2), S6 1-4 (10.0), S3 1-3 (9.8, which worker C did not find in DECam images), S19 1-2 (9.1) and S9 1-3 at (767, 1801) (9.1, with very uneven segments: -6.9, 6.0, 6.7 in the last three).
+- **A fair null for the fast range** has to keep the asteroid light. Suggestions are under "What to do".
 
 ## 1. What "reversed" does in the code
 
-`search/stack.py`, `plan()` line 42 (`off *= sign; vel *= sign`), `noise()` line 83, `refine()` lines 100 and 105, `one_tile()` line 129: with `sign = -1` **every pixel offset of the track from its place at the reference time is multiplied by -1**. The track list (`par`, from `geom.tracks`) is the same for both signs.
+`search/stack.py`: `plan()` line 42 (`off *= sign; vel *= sign`), `noise()` line 83, `refine()` lines 100 and 105, `one_tile()` line 129. With `sign = -1` **every pixel offset of the track from its place at the reference time is multiplied by -1**. The track list (`par`, from `geom.tracks`) is the same for both signs.
 
-- Mirrored: the mean velocity, and with it the whole curved shape: the reflex (parallax) of Earth's motion and the 13.7-day wiggle of TESS's own orbit are mirrored too. A reversed track is therefore not a possible orbit. It is not a pure time reversal (that would keep the curvature and flip only the odd terms).
-- Not mirrored: the image data, the time order, the cuts, the local S/N, the noise scale (measured again for the reversed tracks of each tile, `one_tile()` lines 122 and 123).
-- Trial counts: equal. The same `par` array is used for both signs, `ntrack` is stored once per tile, and all 59 result files have 64 tiles forward and 64 reversed (`table.csv`, column `ntrack_equal`). In my own run of S7 1-4 (slow): 58,392 tracks each way, grid peaks over 6.0: 101 forward, 91 reversed, tracks dropped by refinement (`nout`): 0 and 0, noise scale equal to 1%.
-- The forward grid holds only orbits that go east round the Sun (`geom.Tile.grid`, line 106). Seen from TESS near opposition these all move west (retrograde) on the sky; reversed tracks all move east.
+- Mirrored: the mean velocity and the whole curved shape. The reflex (parallax) of Earth's motion and the 13.7-day wiggle from TESS's own orbit are mirrored too, so a reversed track is not a possible orbit. It is not a pure time reversal (that would keep the even terms of the curve).
+- Not mirrored: the images, the time order, the cuts, the local S/N. The noise scale is measured again for the reversed tracks of each tile (`one_tile()` lines 122 and 123).
+- Trial counts are equal: the same `par` array for both signs; all 59 result files have 64 tiles each way (`table.csv`, column `ntrack_equal`). In my own run of S7 1-4, slow range: 58,392 tracks each way; grid peaks over 6.0: 101 forward, 91 reversed; tracks dropped by refinement (`nout`): 0 and 0; noise scales equal to 1%.
+- The forward grid holds only orbits that go east round the Sun (`geom.Tile.grid`, line 106). Near opposition all of them move west on the sky; all reversed tracks move east.
 
-**Symmetric under this operation** (so the reversed count measures them): photon and read noise, residue of stars that do not move, variable stars, any residue that drifts by much less than a pixel per day.
-**Not symmetric:** anything that really moves west at 1 to 18 px/day, and anything that moves west faster and is partly followed: real distant objects, side lobes of bright known movers, and light of main-belt asteroids crossing the track. Residue that drifts one way at pixels per day (scattered light) would also be asymmetric; the shuffle test (section 5) looks for that.
+**Symmetric under this operation** (the reversed count measures them): photon and read noise, residue of stars that stay in place, variable stars.
+**Not symmetric:** everything that moves west: real objects in the speed window, side lobes of bright known movers, and the light of faster asteroids that cross a track. Residue that drifts one way by pixels per day would also be asymmetric; the shuffle test looks for it.
 
 ## 2. Table of all finished fields
 
-`table.csv` (built by `collect.py` from the JSON files of `origin/lead`, `survey-b`, `survey-c`, `survey-d`, `survey-e`, read at 12:24 UTC with `git show`): 59 field runs = 28 fast + 31 slow, from 31 CCD-sectors (24 survey fields, 4 gate fields, 3 second-epoch slow runs).
-Columns: ecliptic latitude and longitude of the CCD centre, longitude minus the anti-solar point at mid-sector (`dlon_opp`), solar elongation, galactic latitude; counts of peaks at z >= 7.5 and z >= 6.5, forward and reversed: all saved (`raw`), passing the cuts (`good`), forward ones with a known object (`known`), the rest (`unexpl`). Sectors 30 and above have only approximate centres (`FIELDS.csv`), so their geometry columns are not exact or are empty.
-A forward peak counts as known if `search/known.py` named it, or worker D's tool gives MATCH, NEAR or REPORTED. WEAK (a poor orbit that fits only after a shift along the orbit) and CROSS are not counted as known.
+`table.csv` (`collect.py`): 59 field runs = 28 fast + 31 slow, from 31 CCD-sectors (24 survey fields, 4 gate fields, 3 second-epoch slow runs).
+Columns: ecliptic latitude and longitude of the CCD centre, longitude minus the anti-solar point at mid-sector (`dlon_opp`), solar elongation, galactic latitude; counts at z >= 7.5 and z >= 6.5, forward and reversed: all saved peaks (`raw`), peaks passing the cuts (`good`), forward ones with a known object (`known`), the rest (`unexpl`). For Sectors 30 and above the centres are approximate or missing (`FIELDS.csv`).
+A forward peak counts as known if `search/known.py` named it or worker D's tool gives MATCH, NEAR or REPORTED. WEAK (a short-arc object that fits only after a shift along its orbit) and CROSS are not counted as known.
 
-All survey CCDs are at elongation 166 to 167 deg (ecliptic latitude 11.6 or 11.7 deg north or south, 6 to 7 deg in longitude from the anti-solar point). Three gate fields are at latitude 24 deg, elongation 155 deg.
+All survey CCDs sit at elongation 166 to 167 deg (ecliptic latitude 11.6 or 11.7 deg north or south, 6 to 7 deg in longitude from the anti-solar point). Three gate fields are at latitude 24 deg, elongation 155 deg.
 
 Sums (`excess.py`):
 
@@ -47,112 +48,143 @@ Sums (`excess.py`):
 | fast | all 28 | 7.5 | 71 | 36 | 35 | 8 | +27 +- 6.6 | 0.00004 |
 | fast | all 28 | 6.5 | 906 | 38 | 868 | 637 | +231 +- 39 | 3e-9 |
 | fast | 24 survey | 7.5 | 61 | 33 | 28 | 8 | +20 +- 6.0 | 0.001 |
-| fast | lat 12 (25) | 6.5 | 740 | 35 | 705 | 480 | +225 +- 34 | 7e-11 |
-| fast | lat 24 (3 gates) | 6.5 | 166 | 3 | 163 | 157 | +6 +- 18 | 0.78 |
-| fast | galactic lat under 25 (12) | 6.5 | 356 | 16 | 340 | 285 | +55 +- 25 | 0.03 |
-| fast | galactic lat over 25 (16) | 6.5 | 550 | 22 | 528 | 352 | +176 +- 30 | 3e-9 |
+| fast | latitude 12 (25) | 6.5 | 740 | 35 | 705 | 480 | +225 +- 34 | 7e-11 |
+| fast | latitude 24 (3 gates) | 6.5 | 166 | 3 | 163 | 157 | +6 +- 18 | 0.78 |
+| fast | galactic latitude under 25 (12) | 6.5 | 356 | 16 | 340 | 285 | +55 +- 25 | 0.03 |
+| fast | galactic latitude over 25 (16) | 6.5 | 550 | 22 | 528 | 352 | +176 +- 30 | 3e-9 |
 | slow | all 31 | 7.5 | 100 | 80 | 20 | 6 | +14 +- 5.1 | 0.009 |
 | slow | all 31 | 6.5 | 241 | 97 | 144 | 114 | +30 +- 16 | 0.07 |
 | slow | 24 survey | 7.5 | 77 | 64 | 13 | 5 | +8 +- 4.2 | 0.10 |
 
-Known objects explain most of the raw difference: 36 of 71 fast forward peaks and 80 of 100 slow forward peaks at z >= 7.5 are known objects.
-Per field nothing stands out at z >= 7.5 (counts are too small). At z >= 6.5, 7 of 93 field tests have p < 0.05 and all 7 have forward larger; 6 of the 7 are fast-range runs.
+Known objects explain most of the raw difference: 36 of 71 fast and 80 of 100 slow forward peaks at z >= 7.5 are known objects. After removing them the excess is **not** consistent with zero in the fast range, summed over the latitude-12 fields. It is consistent with zero in the three latitude-24 fields. Per field the counts at 7.5 are too small to say anything; at 6.5, 7 of 93 field tests have p < 0.05, all 7 with forward larger, 6 of them fast.
 
 ## 3. What the excess is
 
-**Fast range.** The excess is not spread over the search space. It sits at high speed and in the fields near the ecliptic:
-- z >= 6.5, 14 px/day and more: forward 509, reversed 311. Below 14 px/day: 359 and 326.
-- z >= 6.5, 14 px/day and more, latitude 12 deg: 433 and 237. Latitude 24 deg (three gate fields only): 76 and 74.
-- It is larger in sparse, deep fields (galactic latitude over 25 deg) than in crowded, shallow ones.
-- z >= 7.5: 21 of the 35 unexplained forward peaks are at 14 px/day or more, against 1 of 8 reversed.
-- Not different between forward and reversed: share of tracks that touch the chip edge (26% and 25% at z >= 7.5; 17% and 15% at 6.5), position relative to the 128-px cleaning blocks (24% and 26% near a border, 23% expected), clumping (31% and 27% have a neighbour within 80 px at z >= 6.5). `clumps.py`.
-- The largest segment's share of the signal is a little higher for forward peaks (median 0.257 against 0.244).
-- Direction: every forward track is retrograde within a few px/day of the ecliptic by construction, so direction cannot separate real from false. Latitude rates of the unexplained fast peaks reach 3 to 6 px/day (`unexplained_7.5.csv`), which a body at 5 to 8 au can have.
+### Fast range
 
-Direct test (`crossing.py`, `cross_summary.py`): for every fast peak I added up the time that catalogued, unmasked asteroids (MPC file of 24 December 2026, V < 22.5) spend within 1.5 px of the peak's path, weighted by flux ("dose", in units of a V = 20.5 source for one day; z gained is about 1.3 times the dose). The control is the same path moved by 100 and 200 px.
-First 8 fields (Sectors 2 to 7), peaks at z >= 6.5 and 14 px/day or more, known objects left out:
-- **forward: 85 of 134 peaks have one asteroid crossing with dose over 0.15; the shifted paths predict 29.5. Excess 55.**
-- reversed: 3 of 66; shifted paths predict 4.2. No excess.
-- The forward-minus-reversed difference in the number of peaks in these fields and speeds is 134 - 66 = 68. So the crossings account for most of it.
-- Shifted forward paths meet such a crossing 22% of the time, shifted reversed paths 8%: the forward search is exposed about three times more, as the relative speeds predict (an asteroid at 35 px/day passes a forward track at 17 px/day with 18 px/day, a reversed one with 52 px/day).
-(Numbers for all 27 fields are in section 7.)
+Where it sits:
+- Speed: z >= 6.5 at 14 px/day and more: forward 509, reversed 311. Below 14: 359 and 326. At 14 px/day and more the forward to reversed ratio grows with z: 309 to 208 at 6.5 to 6.75, 50 to 22 at 7 to 7.25, 19 to 3 at 7.25 to 7.5, 21 to 1 above 7.5.
+- Latitude: 14 px/day and more, latitude 12 deg: 433 and 237. Latitude 24 deg (three gate fields): 76 and 74. Asteroids are much rarer there.
+- Larger in sparse, deep fields than in crowded, shallow ones.
+- The two fields that look into a Trojan cloud have the largest excess at 6.5 (S30 1-3: 47 against 16; S9 1-3: 40 against 19).
+- No difference between forward and reversed in: share of tracks touching the chip edge (26% and 25% at 7.5; 17% and 15% at 6.5), position relative to the 128-px cleaning blocks (24% and 26% near a border, 23% expected), clumping (31% and 27% with a neighbour within 80 px). `clumps.py`.
+- Direction says nothing: the forward grid allows only retrograde motion near the ecliptic. Best distances of the unexplained peaks at 14 px/day and more are 4.6 to 12.5 au, as the speed dictates.
+- Speeds of real objects: of the 36 known objects found at z >= 7.5, 30 are below 14 px/day. Of the 35 unexplained peaks, 14 are.
 
-Why the cuts do not stop it: one crossing adds only 0.2 to 0.7 to z, in one of eight segments. But the number of noise peaks falls by a factor of about 3 for every 0.25 in z (z 6.5 to 6.75: 539 forward; 6.75 to 7: 186; 7 to 7.25: 73), so a small lift for a share of the forward tracks gives many more peaks over a fixed threshold. The noise scale does not absorb it, because it is a median-based spread (`stack.noise()`, line 87), which ignores a tail.
+Test 1, faint asteroids (`crossing.py`, `cross_summary.py`). For every fast peak I added up the time that catalogued asteroids (MPC file of 24 December 2026, V < 22.5, not masked by the cleaning) spend within 1.5 px of the peak's path, weighted by flux: "dose", in units of a V = 20.5 source for one day. A dose of 0.15 is about 0.2 in z. Control: the same path moved by 100 and 200 px. All 28 fields, z >= 6.5, known objects left out:
 
-What this predicts, and what was seen: forward-only false peaks at the fast end, near the ecliptic, more in deep fields. Worker C's S3 1-3 peak (z 9.8, 18.2 px/day) was not seen in two DECam images that were deep enough, "cause not found". It is of this class by speed; I did not test that peak alone.
+| | peaks | with one crossing of dose > 0.15 | expected from shifted paths | excess |
+|---|---|---|---|---|
+| forward, 14 px/day and more | 509 | 232 | 98 | +134 |
+| forward, below 14 px/day | 359 | 110 | 56 | +54 |
+| reversed, 14 px/day and more | 311 | 22 | 22 | 0 |
+| reversed, below 14 px/day | 326 | 41 | 29 | +12 |
 
-**Slow range.** The excess after known objects is 20 against 6 at z >= 7.5 (13 against 5 in the survey fields). Of the 20, the workers' own follow-up has by now tied several to real objects: S19 1-4 (72, 1900) and S23 1-2 (729, 253) are the lead's peaks 4 and 3 (seen from the ground), S17 1-3 (956, 1607) was seen in ZTF by worker B, S3 1-3 (374, 1776) is worker C's linked candidate, S7 1-4 (336, 1813) is probably TESS TNO-8 of Han et al., and 9 of the 20 have a WEAK match (a known object with a short arc that fits after a shift along its orbit). Others were judged residue by the workers (S30 1-3 pair, S4 1-3) or not seen in ZTF (S2 1-3 at 1623, 1512). So the slow excess needs no new class of false peak. No asteroid moves at 1 to 6 px/day in these fields (section 4), and the crossing effect is weak there because the relative speed is 30 px/day or more both ways.
+- So about two thirds of the forward surplus at 14 px/day and more (198 peaks) sit on a catalogued asteroid crossing that a random forward path would not have. Reversed peaks at those speeds show none.
+- Shifted forward paths meet such a crossing 19% of the time (14 px/day and more), shifted reversed paths 7%. The forward search is exposed about three times more, as the relative speeds predict: an asteroid at 35 px/day passes a forward track of 17 px/day at 18 px/day, a reversed one at 52 px/day.
+- Why the cuts do not stop it: one crossing adds a few tenths of z in one of eight segments. The number of noise peaks falls by a factor of about 3 for every 0.25 in z, so a small lift for a fifth of the forward tracks gives many more peaks over a fixed threshold. The noise scale does not absorb it: it is a median-based spread (`stack.noise()`, line 87) and ignores a tail.
+
+Test 2, z >= 7.5 only, bright asteroids included, radius 3 px (`CROSS_RAD=3 CROSS_ALL=1`, `cross3_summary.py`):
+- **An asteroid brighter than V 17 passes within 3 px of the path for 9 of the 35 unexplained forward peaks and for 5 of the 8 reversed peaks.** Shifted paths: 0.3 expected. These are residue of bright asteroids that `clean.py` masks with too small a radius (forward: Sylvia V 12.3, Io 12.4, Tergeste 12.2, Lumen 12.9, Padua 13.0, Thusnelda 13.3, Fringilla 13.6, Graff 16.2, 2001 QQ31 16.8; reversed: Coelestina 12.9, Io 12.4, Muonio 13.5, Josephina 13.8, comet 60P 15.6). Workers C, D and E had flagged most of them as CROSS or residue.
+- Without them: **26 forward against 3 reversed** (14 px/day and more: 14 against 0; below: 12 against 3).
+- Faint asteroids at z >= 7.5: 6 of the 35 forward peaks have a single crossing with dose over 0.3 within 1.5 px (1.8 expected), none of the 8 reversed. One of the 6 is the Sector 2 peak, where a crossing does not matter, and one has a bright asteroid as well. One more peak (S13 1-3, x 1868, y -1) runs along comet 350P/McNaught (V 20.8, 27.5 px/day) for half a day.
+- So at z >= 7.5 I can point to an asteroid for 9 (bright) and about 5 more (faint) of the 35. For the rest the evidence is statistical: the speed pattern and the shuffle test.
+
+Test 3, shuffle test, section 5: forward 30 per run against reversed 12 with no real object possible.
+
+### Slow range
+
+After known objects: 20 forward against 6 reversed at z >= 7.5 (13 against 5 in the survey fields); 144 against 114 at 6.5. The 20 move at 2.9 to 6.4 px/day, 23 to 54 au, V 22.2 to 22.8 (three brighter ones, V 20.7 to 21.2, were judged residue by the workers).
+What the workers have found since, for the 20: seen from the ground or in ZTF: S19 1-4 (72, 1900), S23 1-2 (729, 253), S17 1-3 (956, 1607); linked to a second sector: S3 1-3 (374, 1776); probably TESS TNO-8 of Han et al.: S7 1-4 (336, 1813); 9 have a WEAK match with a short-arc object; judged residue or not seen: S30 1-3 pair, S4 1-3, S2 1-3 (1623, 1512). I did not check these verdicts.
+The asteroid effect is weak in this range by calculation: the relative speed is 25 px/day or more for forward and 31 or more for reversed tracks, so the two are exposed nearly alike. I did not run the crossing test for slow peaks.
 
 ## 4. Main-belt asteroids by calculation
 
-`asteroids.py`, all 27 fields of Sectors 2 to 30: MPC orbit file of 24 December 2026 (1.5 million orbits), carried to mid-sector by the survey's loader, then my own two-body paths, TESS position from JPL (-95), pixel positions every 6 hours. Check of the chain: 34 fast and 69 slow peaks that the survey calls known lie within 0.4 to 2 px (median over the sector) of my computed place for the same object.
+`asteroids.py`, 27 fields (Sectors 2 to 30): MPC orbit file of 24 December 2026 (1.5 million orbits), carried to mid-sector by the survey's loader (`search/known.py`, n-body), then my own two-body paths, TESS position from JPL (-95), pixel places every 6 hours. Check of the chain: 34 fast and 69 slow peaks that the survey calls known lie within 0.4 to 2 px (median over the sector) of my place for the same object.
 
 Objects on the CCD for at least half the sector, V < 21.5 (V < 22.5 in brackets), by mean rate (`asteroid_counts.csv`):
-- **1 to 6 px/day: 0 to 4 (0 to 9) per field, all distant objects** (beyond Jupiter). No main-belt asteroid, Hilda or Trojan.
-- **6 to 18 px/day: 0 to 2 (1 to 6) per field**: Centaurs, and in 8 fields one near-Earth or Mars-crossing asteroid passing through the window. No Hilda, no Trojan.
-- 18 to 22 px/day: 0 to 2, except S9 1-3 (11 objects, 9 of them Trojans), S9 1-4 (4 Trojans) and S30 1-3 (5). These fields look into a Trojan cloud.
-- 22 to 32 px/day: 1 to 206 per field, Hildas and outer main belt; Trojans in S9 1-3 (76), S9 1-4 (30) and S30 1-3 (180). The two fields with the most Trojans just above the window, S30 1-3 and S9 1-3, have the largest fast excess at z >= 6.5 (47 forward against 16 reversed, and 40 against 19). A Trojan at 20 to 25 px/day passes a forward track at 17 px/day slowly, so it lifts it for longer than a main-belt asteroid does.
+- **1 to 6 px/day: 0 to 4 (0 to 9) per field, all beyond Jupiter.** No main-belt asteroid, Hilda or Trojan.
+- **6 to 18 px/day: 0 to 2 (1 to 6) per field:** Centaurs and comets, and in 8 fields one near-Earth or Mars-crossing asteroid. No Hilda, no Trojan.
+- 18 to 22 px/day: 0 to 2, except S9 1-3 (11 objects, 9 of them Trojans), S9 1-4 (4 Trojans) and S30 1-3 (5).
+- 22 to 32 px/day: 1 to 206 per field: Hildas and outer main belt; Trojans in S9 1-3 (76), S9 1-4 (30) and S30 1-3 (180).
 
-So the brief's worry about main-belt asteroids near a stationary point does not apply: at elongation 155 to 167 deg nothing in the main belt is near a turning point. The slowest group is Hildas at 22 px/day and more.
+So the worry about main-belt asteroids near a turning point does not apply to these fields: at elongation 155 to 167 deg nothing in the main belt is near one. The slowest groups are Trojans (from about 19 px/day) and Hildas (from 22).
 
-Cross-match with generous tolerance (same object: median distance under 10 px over the sector; or part of the track: within 5 px for 1.5 days or more and velocity within 4 px/day), all saved peaks at z >= 6.5:
-- **One forward peak that passes the cuts is a known object that the survey did not name: S9 1-3 slow, (633.2, 1959.9), z 6.97 = 2026 DB72** (V 22.6, 38.3 au, median distance 1.0 px). It is below 7.0, where worker D's tool is not run, and `search/known.py` did not match it.
-- S9 1-3 fast, (1307, 323), z 6.61, 16.2 px/day: follows comet 60P/Tsuchinshan 2 (V 15.6, 31 px/day) for 2.3 days. Residue of the comet. The reversed peak of z 9.3 at (1363, 319) is flagged with the same comet by worker D.
-- No unexplained forward peak at z >= 7.5 is a catalogued asteroid or follows one.
-- Among peaks that **fail** the cuts, 24 fast forward peaks at z >= 7.5 follow part of a known mover's track (side lobes), against none reversed. The cuts remove them, so they are in no count.
+Cross-match with generous tolerance (same object: median distance under 10 px over the sector; part of a track: within 5 px for 1.5 days or more, velocity within 4 px/day), all saved peaks from z 6.5 (`asteroid_matches.csv`):
+- **One forward peak that passes the cuts is a known object the survey did not name: S9 1-3 slow, (633.2, 1959.9), z 6.97 = 2026 DB72** (V 22.6, 38.3 au, median distance 1.0 px).
+- S9 1-3 fast, (1307, 323), z 6.61, 16.2 px/day: runs along comet 60P/Tsuchinshan 2 (V 15.6, 31 px/day) for 2.3 days. Residue of the comet.
+- No unexplained forward peak at z >= 7.5 is a catalogued object or follows one for 1.5 days.
+- Among peaks that **fail** the cuts, 24 fast forward peaks at z >= 7.5 follow part of a known mover's track (side lobes); no reversed one does. The cuts remove them, so they are in no count.
 
 ## 5. Shuffle test on one field (Sector 7 camera 1 CCD 4)
 
-`shuffle.py`. Full run of the survey code from the archive images; then the cleaned cubes are cut into the 8 time segments, the segments are put in a random new order (none in its place, no two neighbours kept together), and the same forward and reversed searches run again. Real month-long motion no longer adds up; a drift inside a few days would.
-My unshuffled run gives the same peaks as worker E's file to two decimals (plus one forward peak at z 6.56 that passes only the newer slow cut; E ran the older commit).
+`shuffle.py`, results in `shuffle_s0007_1_4.json`. Full run of the survey code from the archive images. Then the cleaned cubes are cut into 8 blocks with equal numbers of bins, the blocks are put in a random new order (none in its place, no two neighbours kept together), and the same forward and reversed searches and cuts run again. A source moving for a month no longer adds up. Anything that moves one way for a few days is still there.
+My unshuffled run gives worker E's peaks to two decimals (fast: 21 forward and 15 reversed at 6.5, the same; slow: one more forward peak at z 6.56, which passes only the newer slow cut; E ran the older commit).
 
-Slow range, peaks passing the cuts at z >= 6.5 / 7.0 / 7.5:
+Peaks passing the cuts at z >= 6.5 / 7.0 / 7.5:
 
-| Run | forward | reversed |
-|---|---|---|
-| original | 9 / 4 / 4 (one is known) | 3 / 1 / 1 |
-| shuffle 1 | 4 / 3 / 2 | 7 / 3 / 3 |
-| shuffle 2 | 3 / 2 / 0 | 5 / 0 / 0 |
-| shuffle 3 | 5 / 1 / 0 | 4 / 1 / 0 |
-| shuffle 4 | 0 / 0 / 0 | 2 / 1 / 1 |
-| shuffle 5 | 2 / 2 / 1 | 2 / 0 / 0 |
-| shuffle 6 | 7 / 3 / 2 | 0 / 0 / 0 |
-| mean of 6 shuffles | 3.5 / 1.8 / 0.8 | 3.3 / 0.8 / 0.7 |
+| Run | slow forward | slow reversed | fast forward (of these at 14 px/day and more) | fast reversed (same) |
+|---|---|---|---|---|
+| original | 9 / 4 / 4, one known | 3 / 1 / 1 | 21 / 4 / 4, one known (9) | 15 / 2 / 0 (10) |
+| shuffle 1 | 4 / 3 / 1 | 4 / 2 / 2 | 35 / 3 / 1 (24) | 11 / 1 / 0 (3) |
+| shuffle 2 | 3 / 1 / 1 | 5 / 2 / 1 | 30 / 3 / 0 (12) | 12 / 0 / 0 (6) |
+| shuffle 3 | 6 / 1 / 1 | 5 / 2 / 2 | 26 / 3 / 1 (16) | 14 / 2 / 0 (6) |
+| shuffle 4 | 4 / 0 / 0 | 7 / 4 / 4 | | |
+| shuffle 5 | 2 / 1 / 1 | 8 / 3 / 3 | | |
+| shuffle 6 | 6 / 3 / 2 | 7 / 2 / 2 | | |
+| mean of shuffles | 4.2 / 1.5 / 1.0 | 6.0 / 2.5 / 2.3 | 30.3 / 3.0 / 0.7 | 12.3 / 1.0 / 0 |
 
-- Shuffled forward (3.5 per run at 6.5) equals shuffled reversed (3.3) and the original reversed (3). **In the slow range of this field the reversed count is a fair estimate of the false forward peaks.**
-- The original forward count (9, one known) is above that: about 5 more than expected at 6.5, and 3 unexplained at 7.5 where 0.8 are expected (chance of 3 or more: 5%).
-- False peaks do reach 7.5 to 8.6 in single shuffles, forward and reversed. One spot, (58, 371), gives a peak in the original reversed run (8.0), in shuffle 1 forward (8.1) and in shuffle 4 reversed (8.6): residue that stays in place. So "no reversed peak over 7.5 in this field" is not a safe statement about one field; use the pooled rate.
-- The shuffles still hold pieces of real bright objects, so they can only overstate the false rate.
+**Slow range.** Shuffled forward (4.2 per run at 6.5) is not above shuffled reversed (6.0) or the original reversed count (3). Nothing in this field prefers the forward direction once month-long motion is broken. The original forward count (9, one known) is higher: about 4 more than the shuffles give at 6.5, and 3 unexplained at 7.5 where the shuffles give 1.0 forward.
+- The shuffles overstate the false rate. Their peaks gather on the path of one bright asteroid across the chip (y 290 to 380; the spot (58, 371) of the original reversed peak belongs to it) and at the chip edge. Shuffling brings pieces of such a trail together that the real time order keeps apart.
+- One point for worker E: the shuffles give reversed peaks of z 8.5 and 8.1 at (845, 1740) and (809, 1741), close to the forward peak (784, 1742), z 8.4, that E lists as "second choice for TNO-8". A place that gives peaks in shuffled data may hold residue. That peak needs a look at the star image before it is used. The peak at (336, 1813), z 11.3, has no such companion.
 
-Fast range: see section 7.
+**Fast range.** Shuffled forward: 91 peaks in three runs; shuffled reversed: 37. With no real object able to add up, the forward search still finds 2.5 times as many peaks as the reversed one, and 52 of the 91 are at 14 px/day and more against 15 of 37. None of the shuffled forward peaks lies on the track of the one bright known object of the field, and 7 of 91 lie on the bright asteroid's trail. **So the forward surplus of the fast range is made by something that moves forward for hours to days and is not an object in the window: asteroid light.** The original forward count of this field (21, one known) is below the shuffled forward mean (30), so it needs no real object at all.
+- The shuffle overstates here too (pieces of trails), so 30 is an upper estimate of the false forward rate at 6.5 in this field, and 12 to 15 (reversed) is a lower one.
+- At z >= 7.5 the shuffles give 2 forward peaks in three runs (0.7 per run) and no reversed one; the original has 3 unexplained forward peaks.
+
+First design, kept for the record in `shuffle_s0007_1_4_first_design.json`: blocks of equal time. Blocks beside the orbit gap have fewer bins, so some bins were used twice, which raised all counts (fast shuffle: 48 forward, 25 reversed). Not used.
+
+**Mask test** (`maskrun.py`, `mask_s0007_1_4.json`): same field, fast range, every catalogued asteroid brighter than V 21.5 and faster than 18.5 px/day set to zero within 4.5 px (4,856 objects, 6.2% of the pixels per bin), then the same search. Forward 18 / 5 / 4, reversed 22 / 5 / 2 (before: 21 / 4 / 4 and 15 / 2 / 0). **This says little:** this field had no forward surplus at 14 px/day and more to begin with (9 against 10), and the reversed count rose, with new peaks on the bright asteroid's trail (my guess: the local-S/N scaling sees smoother surroundings once pixels are zeroed; not checked). The test should be repeated on a field with a clear surplus (S2 1-3, S7 1-3, S9 1-3) before masking is adopted as a fix.
 
 ## 6. Other checks
 
-- **Threshold fixed beforehand:** yes. z >= 7.5 is in the first committed `PROTOCOL.md` (3b8663f, 08:41 UTC). The first survey field files were committed from 10:49 UTC. The cuts changed after 08:41 (local S/N at 10:02, bound orbits at 10:14, slow segment test at 10:46), all before or during the first survey fields, and each is written in the protocol.
-- **Injections:** `search/inject.py` puts in forward orbits only (line 22; `backward=True` exists for a separate test). Recovery is counted with the forward search. Nothing in the injection results tests whether noise is the same forward and reversed, so they say nothing on this question. The asteroid effect lifts noise peaks; it does not change the recovery of real sources.
+- **Threshold fixed beforehand:** yes. z >= 7.5 is in the first committed `PROTOCOL.md` (3b8663f, 08:41 UTC); the first survey field files were committed from 10:49 UTC. Cuts changed after 08:41 (local S/N 10:02, bound orbits 10:14, slow segment test 10:46); each is recorded in the protocol, and the last one reached some fields only as a recut (mistake 4).
+- **Injections:** `search/inject.py` puts in forward orbits only (line 22; `backward=True` is for a separate test), and recovery is counted in the forward search. They do not test whether noise behaves alike in both directions, so they say nothing on this question.
+- **Double archive files** (asked by the session lead): mistake 5.
 
-## Mistakes and weak points found
+## Mistakes and weak points, with file and line
 
-1. **`PROTOCOL.md`, "Thresholds", last line** ("The reversed search is a fair null for noise and star residuals ... faint asteroids move the forward way and add only to the forward count. The known-object check has to carry that part"). The known-object check cannot carry it. It finds objects in the speed window. The excess comes from asteroids faster than the window that only cross a track for a few hours and lift a noise peak; `tools/d` reports a crossing only for V < 17 (class CROSS), and the ones that matter are V 19 to 22. Consequence: the rule two lines above (a forward peak is "strong" if the pooled reversed counts expect fewer than 0.1 at its z) is too generous for the fast range at 14 px/day and more.
-2. **`search/clean.py` line 56** masks known asteroids only if V < 19 (and faster than 20 px/day). Asteroids of V 19 to 21.5 stay in the cube. One at V 19.5 has about 3.5 sigma per bin and pixel, below the 5 sigma clip (line 14, `clip=5.`). This is the source of the effect. A fix to test: mask to V 21 or 21.5 (their paths are known to a pixel), or count a peak only after the bins within 2 px of any catalogued asteroid are left out of its sum.
-3. **`search/known.py` line 508** (`match`, `tol_px=6, tol_v=0.5`, position at the reference time only) missed 2026 DB72 on a z 6.97 slow peak in S9 1-3; worker D's tool, which would find it, is run only from z 7.0 (`tools/d/field_check.py` line 18, default `zmin = 7.`). Worker E reports the same kind of miss (2025 NP607). For the linking list (z >= 6.5) the known-object check is therefore incomplete.
-4. **Mixed code versions in the pooled slow counts.** Fields run at 35ee0c5 keep the old slow segment test in their JSON `good` flags; later ones use 0af6b87. With the current test applied to all saved peaks (`recut.py`; the peaks that pass only now have no local S/N scaling) the slow counts at z >= 7.5 become forward 106 (stored: 100) and **reversed 19 (stored: 6)**. The 13 added reversed peaks are in S22 1-3 (9) and S13 1-3 (4), in the patches the workers describe as residue. S22 1-3 slow then has 10 reversed peaks at 7.5, one short of the `noisy` flag. `results/pooled.json` and any statement of the pooled slow reversed rate should say which rule was used; the fair way is to run those fields again or apply the local scaling to the added peaks.
-5. **Double archive files in Sector 2** (reported by the session lead, confirmed): `search/load.py`, `frames()`, line 52, takes every key ending in `ffic.fits`. For S2 1-3 the archive lists 1543 keys, 298 of them a second copy of an exposure (names one second apart, 13 to 19 September 2018, days 21.2 to 27.4 of the sector); the field JSON says `frames: 1543`. **Among the 31 CCD-sectors surveyed so far only Sector 2 has doubles** (`doubles.py`, `doubles.csv`, keys listed only). Effect, from the code: both copies are averaged into the same 1 h bin (`one_bin`, line 95: `acc / m`), so the bin holds the same photons as a bin of two frames. Its noise is not assumed from the frame count: `load.py` line 96 stores the median single-frame noise (no division by the number of frames), and `clean.block()` (lines 47 to 49) then measures the spread of every bin from its own residuals and rescales it. `stack.noise()` measures the z unit from random tracks. So the doubles **do not change the weights or the z scale**; the last 6 days are neither over- nor under-weighted beyond what their real noise gives. What is wrong is only the frame count in the JSON and `meta.json`. Not checked on pixels: whether the two copies differ enough (different pipeline versions) to matter; an average of the two is harmless either way.
-6. **`search/report.py` line 46**: known objects are matched for forward peaks only. A reversed peak on the residue of a bright mover is not flagged by the lead's code (worker D's tool does flag CROSS for both).
+1. **`PROTOCOL.md`, section "Thresholds", last bullet** ("The reversed search is a fair null for noise and star residuals ... faint asteroids move the forward way and add only to the forward count. The known-object check has to carry that part"). The known-object check cannot carry it: it finds objects inside the speed window. The surplus comes from asteroids faster than the window that cross a track for a few hours. `tools/d` reports a crossing only for V < 17 (class CROSS); the ones that make the bulk are V 19 to 22. Consequence: the rule in the same section, "a forward peak is strong only if the pooled reversed searches expect fewer than 0.1 peaks at its z", understates the false rate in the fast range, by a factor that grows with z (about 1.5 at 6.5, 6 at 7.25 to 7.5, at 14 px/day and more).
+2. **`search/clean.py` line 56** masks known asteroids only if V < 19 (and faster than 20 px/day). Asteroids of V 19 to 21.5 stay in the cube; one of V 19.5 has about 3.5 sigma per bin and pixel, under the 5 sigma clip (line 14, `clip=5.`). This is the source of the faint-asteroid effect.
+3. **`search/clean.py` line 86**, mask radius: 12 px for V < 10, 8 px for V < 13, 5 px for V < 15, 3.6 px for V < 17, 2.6 px fainter. Too small for the bright ones: 9 of 35 unexplained forward and 5 of 8 reversed fast peaks at z >= 7.5 lie within 3 px of the path of an asteroid brighter than V 17; eleven of the fourteen asteroids are V 12.2 to 13.8. So most reversed peaks at 7.5 are asteroid residue as well, and the reversed count is not a count of noise peaks.
+4. **Mixed code versions in the pooled slow counts.** Fields run at 35ee0c5 keep the old slow segment test in their JSON `good` flags; later fields use 0af6b87. With the current test (`search/cuts.py` line 17) applied to all saved peaks (`recut.py`; peaks that pass only now have no local S/N scaling) the slow counts at z >= 7.5 become forward 106 (stored: 100) and **reversed 19 (stored: 6)**. The 13 added reversed peaks are in S22 1-3 (9) and S13 1-3 (4), in the patches workers C and E call residue. S22 1-3 slow then has 10 reversed peaks at 7.5, one short of the `noisy` flag. `results/pooled.json` should say which rule each field used; the clean way is to rerun those fields or apply the local scaling to the added peaks.
+5. **Double archive files, Sector 2** (found by the session lead, confirmed here). `search/load.py`, `frames()`, line 52, takes every key ending in `ffic.fits`. For S2 1-3 the archive lists 1543 keys; 298 are a second copy of an exposure (names one second apart, days 21.2 to 27.4 of the sector), and the field JSON says `frames: 1543`. **Of the 31 CCD-sectors searched so far only Sector 2 has doubles** (`doubles.py`, `doubles.csv`; keys listed, no images read). Effect, from the code: both copies are averaged into the same 1 h bin (`one_bin`, line 95, `acc / m`), so the bin holds the photons of two frames. The noise of a bin is not derived from the number of frames: line 96 stores the median single-frame noise without dividing by the count; `clean.block()` (lines 47 to 49) then measures each bin's spread from its own residuals and rescales it; `stack.noise()` sets the z unit from random tracks. So the doubles **do not change the weights or the z scale**, and they add no false peaks in either direction. Wrong is only the frame count in `meta.json` and the field JSON. Not checked on pixels: how much the two copies differ.
+6. **`search/known.py` line 508** (`match`: 6 px and 0.5 px/day at the reference time) missed 2026 DB72 on a z 6.97 slow peak in S9 1-3. Worker D's tool, which would find it, runs only from z 7.0 (`tools/d/field_check.py` line 18, default `zmin = 7.`). Worker E reports the same kind of miss (2025 NP607). The known-object check of the linking list (z 6.5 to 7) is therefore incomplete.
+7. **`search/report.py` line 46**: known objects are matched for forward peaks only, so the lead's code does not flag a reversed peak on the residue of a bright mover (worker D's tool does).
+8. **The shuffle test is not a clean null either** (my own tool): it keeps asteroid light, which is wanted, but it also joins pieces of bright trails. Treat its counts as upper estimates.
+
+## What to do (suggestions, not done here)
+
+- For the fast range, estimate false forward peaks from **forward searches of block-shuffled cubes** (three or more shuffles per field, about 4 minutes each once the cube is cleaned), not from the reversed count. Report both.
+- Raise the mask radius for asteroids brighter than V 15, and test masking down to V 21 on a field with a clear surplus. Compare forward, reversed and injection recovery before and after.
+- Until then: treat fast forward peaks below about z 9 at 14 px/day and more as not supported by the reversed count, and run `crossing.py` (or worker D's tool with the CROSS limit at V 21.5) on every candidate.
 
 ## What was not checked
 
-- The crossing test uses catalogued asteroids only. Unknown ones fainter than about V 21.5 add to the same effect and are not counted. I did not rerun a field with the asteroids masked, which would be the direct proof and the test of the fix.
-- Scattered light and pointing drift in the fast range: covered only by the fast shuffle test on one field (section 7).
-- Latitude 24 deg rests on three gate fields, which were used for tuning.
-- Hildas and Trojans fainter than the catalogue; Trojan fields other than Sector 9.
-- No image of any peak was looked at by me. The workers' verdicts quoted above are theirs.
-- `ANSWER-FROM-ASTRA.md`: none asked for. `CORRECTIONS.md` on `checker` read at 12:24 UTC (round 10); nothing there bears on this question except round 9 (corner peaks fail the cuts both ways), which agrees with my edge numbers.
-- Sectors 30, 50, 59, 73: geometry columns are approximate or empty.
+- No image of any peak was looked at. Worker verdicts quoted above are theirs.
+- The crossing test uses catalogued asteroids only, within 1.5 px (3 px in the second pass). Fainter and uncatalogued ones are not counted.
+- The mask test was run on one field without a surplus; the fix is not proven.
+- Shuffle test: one field (galactic latitude 14 deg), three fast and six slow shuffles. Not repeated on a sparse field or at latitude 24 deg.
+- Latitude 24 deg rests on the three gate fields, which were used for tuning.
+- Scattered light and pointing drift were not tested apart from asteroids. In the slow range the shuffle shows no forward preference, which argues against them there. In the fast range the crossing result is tied to catalogued asteroid positions, which scattered light cannot imitate; a further forward-moving residue beside it is not excluded.
+- The slow-range crossing test was not run.
+- The geometry columns of Sectors 30, 50, 59 and 73.
+- `CORRECTIONS.md` on `checker` was read at 12:24 UTC (round 10) and at 14:20 UTC (round 15); nothing in rounds 11 to 15 is about the reversed counts. Its round 9 (corner peaks fail the cuts in both directions) agrees with the edge numbers here.
 
 ## Files
 
-- `collect.py` -> `table.csv` (and the peak list outside the repository); `excess.py` (sums and Poisson tests); `unexplained.py` -> `unexplained_7.5.csv`; `clumps.py`; `recut.py`.
-- `asteroids.py`, `ast_summary.py` -> `asteroid_counts.csv`, `asteroid_matches.csv`; `crossing.py`, `cross_summary.py`.
-- `shuffle.py` -> `shuffle_s0007_1_4.json`; `doubles.py` -> `doubles.csv`.
-- Downloads and intermediate files: `/home/user/work-r/reversed/` (MPC orbit file, JSON exports, logs). The field run wrote `data/s0007_1_4/` and `known/s0007_c1_ccd4.json` inside the repository tree; both paths are in `.gitignore`.
+- `collect.py` -> `table.csv`; `excess.py` (sums, Poisson tests, speed split); `unexplained.py` -> `unexplained_7.5.csv`; `clumps.py`; `recut.py`.
+- `asteroids.py`, `ast_summary.py` -> `asteroid_counts.csv`, `asteroid_matches.csv`; `crossing.py`, `cross_summary.py`, `cross3_summary.py`.
+- `shuffle.py` -> `shuffle_s0007_1_4.json` (and `..._first_design.json`); `maskrun.py` -> `mask_s0007_1_4.json`; `doubles.py` -> `doubles.csv`.
+- Outside the repository, `/home/user/work-r/reversed/`: MPC orbit file and cache, JSON exports of the branches, the peak list (`peaks.json`), crossing results, logs.
+- The field run wrote `known/s0007_c1_ccd4.json` (in `.gitignore`). `data/s0007_1_4/` was removed after the run.

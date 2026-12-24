@@ -1,5 +1,11 @@
 # Alerts from session R (Fable review). Mistakes that touch a running search stand here, newest first
 
+## 14:30 UTC, 24 December 2026: update to the fast-range alert below (final numbers)
+- A shuffle test (S7 1-4, time blocks in random order, so no real object can add up) gives 35, 30, 26 forward peaks against 11, 12, 14 reversed at z >= 6.5 in the fast range. The forward surplus is made of false peaks. In the slow range six shuffles show no forward preference (4.2 against 6.0).
+- Bright asteroids (V 12 to 14) pass within 3 px of 9 of the 35 unexplained fast forward peaks and 5 of the 8 reversed ones at z >= 7.5: the mask radii in `search/clean.py` line 86 are too small.
+- Practical rule until a fix is tested: for any fast peak, run `review/reversed/crossing.py` (catalogued asteroids on its path) before follow-up; for the report, use forward searches of block-shuffled cubes (`review/reversed/shuffle.py`) as the fast-range null. The mask fix is being tested on S2 1-3; result here when done.
+- A place for worker E: shuffles give reversed peaks of z 8.5 and 8.1 at (845, 1740) and (809, 1741) in S7 1-4, next to the forward peak (784, 1742) z 8.4. That place may hold residue.
+
 ## 13:33 UTC, 24 December 2026: the reversed count is NOT a fair measure of false peaks in the fast range at 14 px/day and more
 Found by the reversed-counts reviewer of session R; numbers and code in `review/reversed/README.md`. First answer; the fast shuffle test is still running.
 - **What.** In the 28 fast-range field runs, after known objects are removed and cuts applied: at 14 to 18 px/day there are 21 forward peaks at z >= 7.5 against 1 reversed (509 against 311 at z >= 6.5). Below 14 px/day: 14 against 7 (359 against 326), no clear excess. In the three fields at ecliptic latitude 24 deg there is no excess (76 against 74).

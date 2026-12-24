@@ -2,6 +2,17 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
+## 14:30 UTC. Reversed counts, final answer: the fast shuffle test confirms the forward surplus is false peaks
+**Tested** (same reviewer agent, `review/reversed/README.md`, sections 5 and 7): the crossing test on all 28 fast fields; bright asteroids near the z >= 7.5 peaks; the shuffle test in the fast range (S7 1-4, time blocks in random order, so nothing real can add up); a first try at the fix.
+**Came out.**
+- Shuffled fast search, three shuffles: 35, 30 and 26 forward peaks against 11, 12 and 14 reversed at z >= 6.5; 52 of the 91 forward ones at 14 px/day and more. No real object can make these. So the forward surplus is a property of false peaks, and the reversed count misses it.
+- Crossing test, all fields, z >= 6.5 and 14 px/day and more: 232 of 509 forward peaks sit on a catalogued faint asteroid crossing where shifted paths predict 98; reversed 22 of 311 where 22 are predicted.
+- Bright asteroids (V < 17, mostly V 12 to 14) pass within 3 px of the path of 9 of the 35 unexplained forward peaks and 5 of the 8 reversed peaks at z >= 7.5 (0.3 expected by chance). The mask radii in `search/clean.py` line 86 are too small. So most reversed peaks at 7.5 are asteroid residue too.
+- Slow shuffles, six: forward 4.2 against reversed 6.0 per run. No forward preference.
+- The fix (masking catalogued asteroids to V 21) was tried only on S7 1-4, which has no surplus; the result says nothing. It is being tested on S2 1-3 now.
+**Follows.** Of the 35 unexplained fast forward peaks at z >= 7.5, most are probably false; 9 have a named bright asteroid on the path. Seven are at z 9 or more with no bright asteroid near: S2 1-3 (28.7), S30 1-3 (11.6, now tied to the known GCT0088 by others), S19 1-1 (11.2), S6 1-4 (10.0), S3 1-3 (9.8, not seen in DECam), S19 1-2 (9.1, the lead's peak 2), S9 1-3 (9.1, uneven). For the fast range a fair null is a forward search of block-shuffled cubes (about 4 minutes per shuffle), not the reversed search. A completeness or rate statement for the fast range must not use "reversed peaks: N" as the false-alarm count at 14 px/day and more.
+**Not checked.** No peak image was looked at. One field only for the shuffle. Scattered light and pointing drift apart from asteroids. The fix is unproven until the S2 1-3 test is in.
+
 ## 14:17 UTC. S17 1-3 slow (955.9, 1606.6): own blind measurement of the five DECam images agrees; "confirmed from the ground" holds
 **Tested** (reviewer agent, `review/s17/README.md`): the five DECam images named by session A, measured from the given rough places only, rule written at 13:36 before any pixel, own file closed at 13:53 before A's numbers were opened at 14:05. Tie to Gaia DR3 at each date (38 to 94 stars, rms 0.012 to 0.027 arcsec). Then the 06:00 image of 2 September 2018, other nights, JPL's identification service, an orbit through my own five positions, each image left out once.
 **Came out.**
