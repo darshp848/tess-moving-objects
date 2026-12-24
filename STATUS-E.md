@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 16:56 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 17:00 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -72,9 +72,9 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0010_1_2 | 81/46, 8/0, **3/0** | - | 39 | 7/1, 3/0, **1/0** | - | 29 |
 | 0008_1_2 | 43/48, 10/4, **5/1** | 2013 XZ8 V 19.1 z 55.3; 2015 BF568 V 22.3 z 8.3 | 36 | 9/8, 3/2, **2/1** | 2014 BZ57 V 20.7 z 29.5; 2014 BE70 V 22.0 z 10.7 | 27 |
 | 0020_1_1 | 55/51, 6/4, **0/0** | - | 40 | 10/5, 5/0, **3/0** | 2004 XA192 V 19.7 z 52.8 | 33 |
-| 0009_1_1 | not done | not done |
+| 0009_1_1 | 54/53, 7/2, **4/0** | - | 38 | not done |
 
-Totals at z >= 7.5, known objects included: fast 56 forward, 5 reversed; slow 64 forward, 7 reversed.
+Totals at z >= 7.5, known objects included: fast 60 forward, 5 reversed; slow 64 forward, 7 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -109,7 +109,7 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0032_1_3 | fast | 273.5 | 188.5 | 2187.24 | 9.07 | 1.11 | 12.8 | 8.2 | nothing | not run |
 | 0032_1_3 | fast | 1628.1 | 1921.7 | 2187.24 | 16.61 | 3.52 | 4.6 | 7.9 | nothing | not run |
 | 0032_1_3 | fast | 1179.0 | 806.3 | 2187.24 | 9.78 | 1.59 | 10.9 | 7.8 | nothing | not run |
-| 0032_1_3 | slow | 730.9 | 552.2 | 2187.25 | 4.29 | 0.18 | 49.2 | 13.6 | not run | not run |
+| 0032_1_3 | slow | 730.9 | 552.2 | 2187.25 | 4.29 | 0.18 | 49.2 | 13.6 | REPORTED 2025 NA562, REPORTED V003, CROSS (201) Penelope | not run |
 | 0032_1_4 | slow | 1985.8 | 15.7 | 2187.25 | 2.09 | 0.12 | 96.6 | 8.3 | not run | not run |
 | 0037_1_3 | fast | 1570.4 | 1009.7 | 2319.94 | 16.23 | -0.26 | 14.0 | 8.2 | not run | not run |
 | 0037_1_3 | fast | 1894.6 | 387.1 | 2319.94 | 16.12 | -1.63 | 8.4 | 7.7 | not run | not run |
@@ -136,3 +136,7 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0008_1_2 | fast | 1052.4 | 70.1 | 1529.71 | -11.33 | 3.91 | 11.9 | 7.6 | not run | not run |
 | 0020_1_1 | slow | 331.0 | 364.0 | 1855.70 | 4.60 | 0.20 | 30.7 | 12.3 | REPORTED P9c0002 | not run |
 | 0020_1_1 | slow | 534.1 | 725.0 | 1855.70 | 3.81 | 0.14 | 36.2 | 10.6 | REPORTED GCT0463 | not run |
+| 0009_1_1 | fast | 313.4 | 692.8 | 1556.05 | -7.93 | -1.90 | 22.1 | 9.9 | not run | not run |
+| 0009_1_1 | fast | 596.4 | 1829.7 | 1556.05 | -17.94 | -3.01 | 7.1 | 7.7 | not run | not run |
+| 0009_1_1 | fast | 1352.9 | 1163.4 | 1556.05 | -17.17 | 1.18 | 4.7 | 7.7 | not run | not run |
+| 0009_1_1 | fast | 932.3 | 1085.5 | 1556.05 | -16.98 | -1.22 | 4.7 | 7.5 | not run | not run |
