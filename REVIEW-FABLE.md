@@ -14,10 +14,21 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | S13 1-3 p2 | Real on 8 nights; it is TESS TNO-9 of Han et al. 2026 | already known |
 | S13 1-3 p1 | Real, extra image predicted and found; very probably Han et al.'s Candidate-1 | confirmed from the ground; already reported as a candidate by others (very probably) |
 | S13 1-3 p3 | Real on five nights (2022 nights weaker); very probably Han et al.'s Candidate-3 | confirmed from the ground; already reported as a candidate by others (very probably) |
+| S7 1-4 (783.8, 1741.8) | Ten images on six nights re-measured blind, one ground-only orbit that lands 0.4 px from the TESS peak; not TNO-8 | confirmed from the ground |
 | S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; seven unlinked single-image positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others; a Centaur orbit |
+
+## 16:06 UTC. S7 1-4 slow (783.8, 1741.8): real on six DECam nights by my own measurement, it is the TESS peak, and it is not TNO-8
+**Tested** (reviewer agent, `review/s7/README.md`): the claim of session F and worker E. Rule 15:32 before any pixel, own file closed 15:48 before F's numbers were opened. Ten DECam images on six nights (2019-12-11 to 2023-01-28), tied to Gaia DR3 at each date; own orbit from ground positions only; each night left out; that orbit carried to TESS; JPL's service; Han et al.'s list.
+**Came out.**
+- Ten images show one star-like source, S/N 5.5 to 23, empty on other nights. One orbit, chi-square 14.65 for 14: a 47.75, e 0.068, i 30.78, 45.5 au. Every night left out is predicted by the others (largest 2.2 sigma, a weak g image).
+- Seen from TESS the ground-only orbit lies 0.40 px from the peak and its rate differs by 0.02 px/day. So the time-shuffled false peaks that the reversed-counts review found 25 to 60 px away do not touch it.
+- Not TNO-8 (a 43.9, i 25.9, 42.2 au): the orbit passes 453 px from that peak. None of Han et al.'s objects has i near 31 at 45.5 au. JPL's service on four dates: nothing. MPC lists were not asked by me.
+- Of the three nights F named, 2020-02-03 and 2020-03-17 pass; 2016-03-03 is a catalogue source, not pixels, and could not be tested (the service returned errors). My positions differ from F's by 0.05 to 0.12 arcsec, inside F's stated 0.25 but several times my errors; F's chi-square (1.67 for 18) has no power with that assumed error; F's orbit includes the TESS track, so "no ZTF image" is true but it is not a ground-only orbit. Worker E's "confirmed" came under the third version of its rule, said openly.
+**Follows.** **Confirmed from the ground** (six nights, single images, one orbit, rule before pixels), and it is the TESS peak. No known object found in JPL's service and the paper's list; what else was searched is in F's and E's records. No person has looked at it.
+**Not checked.** The 2015 and 2016 VR images; magnitudes; E's and F's ZTF sums; MPC lists; the chance of an unrelated object in the searched window.
 
 ## 16:04 UTC. Peak 2 (S19 1-2, the fast-range find): holds up; others have single-image positions of it
 **Tested** (reviewer agent with its own code, `review/peak2/README.md`): ZTF sums at an orbit fitted on early images only (no TESS term, no prior) and then frozen, rule written 14:25 before any pixel; shifted and scrambled controls; the same sky a year apart; the Minor Planet Center's file of unlinked observations; the TESS geometry and the chance of the link; asteroid crossings; JPL's service; Pan-STARRS1 2010 to 2014.
