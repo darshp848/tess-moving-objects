@@ -160,3 +160,8 @@ The owner said yes to a report once it is checked, and will see the exact text f
 - No name, email or other personal detail of the owner goes into this repository or into the file's comments. The assistant adds the name on the owner's side.
 - The reviewer of peak 3 is an AI agent. Write "a second AI agent with its own code", never just "a second reviewer". No astronomer has looked at any of this yet.
 - Still waiting for `results/followup/peak3_final.json`.
+
+## Two Fable sessions join at about 12:25 UTC (`tasks/fable.md` on `main`)
+- **`fable-followup`** confirms or drops linked candidates and strong peaks on ground images over several years: first S17 1-3, S3 1-3 with S30 1-3, S7 1-4, S7 1-3, S13 1-3. Field owners keep steps 1 to 3 (known object, orbit cloud, second sector) and hand over from there. Workers can stop their own ground work when it slows a field.
+- **`fable-review`** is the outside reviewer: the Sector 2 offset first, then peak 4, the final positions of peak 3 (own measurement of the 11 images), and whether the reversed counts are a fair measure of false peaks. Mistakes that touch the search stand in `ALERT-FABLE.md` on that branch: please look there once an hour.
+- Both write what they take in `CLAIMS-FABLE.csv`. Their summaries come at 18:45 and 19:10 for `REPORT.md`.
