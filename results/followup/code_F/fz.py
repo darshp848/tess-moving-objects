@@ -33,7 +33,9 @@ class Images(arc.Images):
         ra, de = np.arctan2(m[:, 1], m[:, 0]), np.arcsin(m[:, 2]); e = np.stack([-np.sin(ra), np.cos(ra), 0 * ra], 1); q = np.cross(m, e)
         sp = np.percentile(np.abs(np.stack([(U * e).sum(2), (U * q).sum(2)])).max(0), 98, axis=0) / AS if len(t) else np.zeros(0)      # amendment 1: 98% of the cloud, not its most distant orbit
         s.spread = float(np.median(sp)) if len(sp) else 0.; s.R1 = max(15., 1.5 * s.spread); s.R2 = max(60., 4 * s.spread); extra = s.R2 + 12
-        H = int(min(sp.max(), 300) + extra) if len(sp) else 1; s.H = H; psi = np.zeros((len(rows), 2 * H + 1, 2 * H + 1), 'f4'); phi = np.zeros_like(psi)
+        H = int(min(sp.max(), 300) + extra) if len(sp) else 1; s.H = H
+        if H > 700: raise MemoryError(f'predicted region too wide: half-width {s.spread:.0f} arcsec')
+         psi = np.zeros((len(rows), 2 * H + 1, 2 * H + 1), 'f4'); phi = np.zeros_like(psi)
         def one(i):
             h = int(min(sp[i], 300) + extra)
             try: v = Z.load(rows[i], math.degrees(ra[i]) % 360, math.degrees(de[i]), h)
@@ -77,6 +79,13 @@ def main():
         lo, hi = max(P.t0 - b, FIRST_ZTF), P.t0 - a; before = A.ztf_irsa(el(mid), lo, hi) if hi > lo and a > 0 else []
         after = A.ztf_irsa(el(mid), P.t0 + a, min(P.t0 + b, maxmjd)) if a > 0 else A.ztf_irsa(el(mid), P.t0 - b, P.t0 + b)
         r_ = (before, after); pickle.dump(r_, open(f, 'wb')); return r_
+    def refine(ch, zc):
+        """Amendment 2: drop walkers that have not arrived (S/N^2/2 more than 12 below the best), sample again, cut again."""
+        for _ in range(2):
+            k = zc ** 2 / 2 > zc.max() ** 2 / 2 - 12; ch, zc = ch[k], zc[k]; P.set_ref(ch[int(zc.argmax())], FIRST_ZTF - 40, maxmjd + 40)
+            if _ == 0: ch, zc = arc.sample(P, im, ch[rng.choice(len(ch), 6000)], steps=600)
+        return ch, zc
+    resumed = False
     old = json.load(open(f'{out}/fz.json'))['shells'] if os.path.exists(f'{out}/fz.json') else []
     for a, b in SHELLS:
         f_ = f'{out}/chain_{b:.0f}.pkl'; rec0 = next((r_ for r_ in old if r_['shell'] == [a, b]), None)
@@ -85,8 +94,11 @@ def main():
             if os.path.exists(f_):
                 d_ = pickle.load(open(f_, 'rb')); P.set_ref(d_['chain'][int(d_['z'].argmax())], FIRST_ZTF - 40, maxmjd + 40); before, after = rows_for(None, a, b); I = [Images(r_, P, d_['chain'][rng.permutation(len(d_['chain']))]) for r_ in (before, after)]
                 keep = [i for i, k in zip(I, ('test_before', 'test_after')) if len(i.t) and (a < 130 or rec0.get(k, rec0.get('test_all', {})).get('verdict') == 'PASS')]; im += keep; ch, zc = d_['chain'], d_['z']
-                _, a_, b_ = zsum(im, P, ch[[int(zc.argmax())]]); flux = float(a_[0] / b_[0]); log(f'shell {a} to {b}: taken from the earlier run, {sum(len(i.t) for i in keep)} images loaded again')
+                resumed = True; _, a_, b_ = zsum(im, P, ch[[int(zc.argmax())]]); flux = float(a_[0] / b_[0]); log(f'shell {a} to {b}: taken from the earlier run, {sum(len(i.t) for i in keep)} images loaded again')
             continue
+        if resumed and a >= 500:
+            resumed = False; ch, zc = refine(ch, zc); e = arc.elements(P, ch); res[-1]['refit_cleaned'] = dict(z_all=float(zc.max()), elements=e, best=ch[int(zc.argmax())].tolist(), kept=len(ch)); log('  cleaned chain of the last finished shell:', len(ch), 'orbits, S/N', round(float(zc.max()), 1), json.dumps(e))
+            json.dump(dict(start=o, shells=res), open(f'{out}/fz.json', 'w'), indent=1); pickle.dump(dict(start=o, chain=ch, z=zc, shell=res[-1]['shell'], cleaned=True), open(f'{out}/chain_{res[-1]["shell"][1]:.0f}_cleaned.pkl', 'wb'))
         if ch is None: mid = np.median(s, 0)[None]; mid[0, 4] = math.log(o['dist']); mid[0, 5] = 0; cloud = s
         else: mid = ch[[int(zc.argmax())]]; cloud = ch[rng.permutation(len(ch))]
         P.set_ref(mid[0], FIRST_ZTF - 40, maxmjd + 40)
@@ -109,6 +121,7 @@ def main():
         else: start = ch[rng.choice(len(ch), 6000)]
         ch, zc = arc.sample(P, im, start); i = int(zc.argmax())
         P.set_ref(ch[i], FIRST_ZTF - 40, maxmjd + 40); ch, zc = arc.sample(P, im, ch[rng.choice(len(ch), 6000)], steps=600); i = int(zc.argmax())     # again with the planets taken along the fitted orbit
+        if a >= 130: ch, zc = refine(ch, zc); i = int(zc.argmax())
         _, a_, b_ = zsum(im, P, ch[[i]]); flux = float(a_[0] / b_[0]); e = arc.elements(P, ch)
         rec.update(z_all=float(zc.max()), z_median=float(np.median(zc)), rmag=float(Z.ZP0 - 2.5 * math.log10(max(flux, 1e-9))), elements=e, best=ch[i].tolist(), images_in_fit=int(sum(len(q_.t) for q_ in im))); res.append(rec)
         log(f'  FIT all {rec["images_in_fit"]} images: S/N {zc.max():.1f}, r {rec["rmag"]:.2f}, orbit', json.dumps(e))
