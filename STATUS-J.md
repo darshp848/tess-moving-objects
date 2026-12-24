@@ -1,10 +1,11 @@
 # STATUS, survey worker J
-Updated 14:16 UTC, 24 Dec 2026.
+Updated 14:17 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
 - **Check field S19 1-2, fast range: identical to the lead's `results/part-gates/s0019_1_2.json`**: all counts, the depth, and all 55 forward and 34 reversed peaks that pass the cuts at z >= 6.5 (12:52 UTC). Slow range: also identical (13 and 11 peaks), 12:55 UTC.
 - All peaks are one-sector peaks. Follow-up is left to sessions F, G and the lead, the known-object check to session K. The column "Picture" is my own look at the picture and is not a verdict.
+- S27 1-3: the first try stopped when a request for TESS's position was reset (start of the search, after load and cleaning had finished). The second try went on from the finished steps with the same command.
 
 ## Fields
 Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the median S/N of injections at V = 20.5. Known objects: V < 22, or found at z 7 or more.
@@ -16,6 +17,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0039_1_3 | 24/27, 3/4, **1/0** | (440904) 2006 VA V 18.5 not found; (875354) 2003 HM57 V 20.1 z 12.0; 2021 LN8 V 20.3 not found; (463663) 2014 HY123 V 21.6 not found | 14 | 8/6, 2/2, **1/0** | (28978) Ixion V 19.4 not found; 2010 KZ39 V 20.7 z 15.5 | 10 |
 | 0031_1_3 | 19/6, 5/0, **2/0** | (866819) 2015 TP237 V 18.6 not found; 2019 UH12 V 20.2 z 39.4 | 33 | 14/0, 9/0, **8/0** | (47171) Lempo V 19.8 z 45.7; (55637) Uni V 19.9 z 35.2; (144897) 2004 UX10 V 20.4 z 35.0; (341520) Mors-Somnus V 21.4 z 12.7; (145474) 2005 SA278 V 21.9 z 11.1; (523618) 2007 RT15 V 21.9 z 9.0; (26308) 1998 SM165 V 22.0 z 13.9; (613490) 2006 RJ103 V 22.2 z 8.4 | 25 |
 | 0027_1_3 | 40/13, 9/0, **5/0** | 2020 KY7 V 20.2 not found; 2020 OM92 V 20.9 not found; 2024 OZ14 V 21.1 z 18.2; (120061) 2003 CO1 V 21.9 z 8.9; 2022 OU15 V 21.9 not found | 29 | 3/0, 1/0, **1/0** | (671593) 2014 NT86 V 21.4 z 13.1; 2025 MR351 V 22.0 not found | 19 |
+| 0012_1_1 | not done | | | not done | | |
 
 Total fast, 5 fields, forward/reversed: z 6.5 129/84, z 7.0 26/8, z 7.5 14/0.
 
@@ -30,9 +32,9 @@ Total slow, 5 fields, forward/reversed: z 6.5 38/11, z 7.0 20/3, z 7.5 18/0.
 | 0019_1_3 | fast | fwd | 435.3 | 644.9 | 1828.63 | -15.86 | -0.39 | 8.4 | 8.9 | 21.2 | 0.87 | - | not yet | Smeared along the motion, most of the signal from two of six parts: probably residue of a bright asteroid or star |
 | 0019_1_3 | slow | fwd | 53.1 | 262.4 | 1828.64 | -3.29 | -0.08 | 64.6 | 10.3 | 22.0 | 0.85 | - | not yet | Point source in most parts, odd and even bins agree, steady growth with a gap in the middle; path crosses a star and starts near x 10 |
 | 0031_1_3 | fast | fwd | 197.8 | 1107.4 | 2157.24 | 13.40 | 3.63 | 15.4 | 8.1 | 21.4 | 0.83 | - | not yet | Broad and stretched along the motion, wider than a star, most signal from the first half: probably residue of bright asteroids |
-| 0027_1_3 | fast | fwd | 2034.9 | 755.9 | 2048.46 | 7.73 | -0.28 | 18.3 | 9.1 | 19.7 | 0.88 | - | not yet |  |
-| 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | not yet |  |
-| 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | not yet |  |
+| 0027_1_3 | fast | fwd | 2034.9 | 755.9 | 2048.46 | 7.73 | -0.28 | 18.3 | 9.1 | 19.7 | 0.88 | - | not yet | Residue: almost all of the signal in one step at BTJD 2042 beside a bright streak at the CCD edge |
+| 0027_1_3 | fast | fwd | 848.9 | 1077.4 | 2048.46 | 17.80 | 1.01 | 4.6 | 7.7 | 22.4 | 0.90 | - | not yet | Stretched along the motion with dark patches beside it in parts 3 and 4: probably residue of bright asteroids or stars |
+| 0027_1_3 | fast | fwd | 1533.4 | 1954.9 | 2048.46 | 12.07 | -4.37 | 8.5 | 7.6 | 22.9 | 0.92 | - | not yet | Small point source, weak in single parts, steady growth; close to the threshold |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
