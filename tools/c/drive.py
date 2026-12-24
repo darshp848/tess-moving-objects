@@ -7,7 +7,7 @@ TR="\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session:
 now=lambda:dt.datetime.now(dt.timezone.utc)
 def git(*a,check=True): return sp.run(['git','-C',str(R),*a],capture_output=True,text=True,check=check,timeout=120).stdout
 def push(msg,*paths):
-    git('add',*paths);sp.run(['git','-C',str(R),'commit','-qm',msg+TR,'--',*paths])
+    sp.run(['git','-C',str(R),'add',*paths]);sp.run(['git','-C',str(R),'commit','-qm',msg+TR,'--',*paths],capture_output=True)
     for k in range(4):
         if sp.run(['git','-C',str(R),'push','-q','origin','survey-c'],timeout=120).returncode==0:return
         time.sleep(2**(k+1))
@@ -20,6 +20,13 @@ for r in rows:
     k=tuple(int(r[x]) for x in('sector','cam','ccd'));name='s%04d_%d_%d'%k;out=R/'results/part-c'/(name+'.json')
     if out.exists():continue
     if now()>=stop or (W/'STOP').exists() or fails>=3:print('STOPPING',now(),fails,flush=True);break
+    # light queue of checks, run alone between two fields
+    for q in sorted((W/'queue').glob('*.sh')):
+        print('CHECK',q.name,now().strftime('%H:%M'),flush=True)
+        with open(q.with_suffix('.log'),'w') as f:
+            try: sp.run(['bash',str(q)],stdout=f,stderr=sp.STDOUT,timeout=1500)
+            except sp.TimeoutExpired: print('CHECK TIMEOUT',q.name,flush=True)
+        q.rename(q.with_suffix('.done'))
     git('fetch','-q','origin',check=False)
     if k in claimed(git('show','origin/survey-e:CLAIMS-E.csv',check=False)):print('skip, claimed by E',k,flush=True);continue
     if k not in claimed(C.read_text()):

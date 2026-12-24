@@ -1,9 +1,20 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 11:04 UTC. **Part C is running**, code commit 35ee0c5, order of `FIELDS.csv`.
+Updated 11:21 UTC. **Part C is running**, code commit 35ee0c5, order of `FIELDS.csv`.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
+
+## Unexplained peaks (forward, z >= 7.5, no known object)
+One sector each. They are peaks, not discoveries. The lead decides on follow-up.
+
+| Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
+|---|---|---|---|---|---|---|---|---|
+| S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Allowed distance about 5 to 12 au. No sector with a good chance of a second look (best 13%) |
+| S3 1-3 | slow | 373.7, 1776.3 | 25.5864, -6.4019 at 1395.72 | 4.62, -0.01 | 31.0 | 8.4 | 22.4 | UNEXPLAINED. Point-like, steady growth. Worker E's code: same place, S/N 6.6 forward, 3.0 reversed. Allowed distance about 29 to 44 au. 94% of allowed orbits fall on S30 1-3 (field 44, part B). 2022 QY7 needs a 19 deg shift, unlikely |
+
+## Problem at 11:07 UTC
+A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injections.
@@ -16,6 +27,10 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S3 1-3 | slow | 9 / 6 / 6 | 1 / 1 / 1 | 26.68 |  |
 | S4 1-4 | fast | not finished | | | |
 | S4 1-4 | slow | not finished | | | |
+| S4 1-3 | fast | not finished | | | |
+| S4 1-3 | slow | not finished | | | |
+| S9 1-4 | fast | not finished | | | |
+| S9 1-4 | slow | not finished | | | |
 
 - Sum, fast: forward 45 / 10 / 3, reversed 36 / 5 / 1
 - Sum, slow: forward 13 / 8 / 7, reversed 8 / 4 / 2
@@ -28,17 +43,17 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 |---|---|---|---|---|---|---|---|---|
 | S22 1-3 | fast | rev | 1532.8, 591.9 | 11.08, 1.17 | 7.7 | 22.7 | nothing known |  |
 | S22 1-3 | slow | fwd | 1919.8, 370.0 | -3.63, -0.0 | 8.9 | 22.3 | MATCH (553893) 2012 BW154 V 21.6 |  |
-| S22 1-3 | slow | rev | 1593.9, 1175.0 | 2.11, 0.07 | 8.4 | 20.8 | nothing known |  |
+| S22 1-3 | slow | rev | 1593.9, 1175.0 | 2.11, 0.07 | 8.4 | 20.8 | nothing known | reversed track |
 | S3 1-3 | fast | fwd | 669.2, 194.7 | 13.94, 0.94 | 21.1 | 20.3 | MATCH C/2012 F3 (PANSTARRS) V 20.7 |  |
 | S3 1-3 | fast | fwd | 831.5, 1438.3 | 7.19, -0.62 | 14.3 | 22.0 | MATCH (670321) 2013 NT33 V 21.4 |  |
-| S3 1-3 | fast | fwd | 315.1, 432.0 | 17.84, -3.47 | 9.8 | 22.1 | nothing known |  |
+| S3 1-3 | fast | fwd | 315.1, 432.0 | 17.84, -3.47 | 9.8 | 22.1 | nothing known | UNEXPLAINED. Point-like, steady growth, no star residue in the picture. Allowed distance about 5 to 12 au. No sector with a good chance of a second look (best 13%) |
 | S3 1-3 | slow | fwd | 751.5, 1161.7 | 2.81, -0.08 | 23.4 | 21.5 | MATCH (303775) 2005 QU182 V 21.0 |  |
 | S3 1-3 | slow | fwd | 536.6, 2030.5 | 4.05, 0.18 | 21.8 | 21.6 | MATCH (523629) 2008 SP266 V 21.3 |  |
 | S3 1-3 | slow | fwd | 1668.8, 1466.3 | 3.9, -0.32 | 21.1 | 21.6 | MATCH (523735) 2014 QX441 V 21.2 |  |
 | S3 1-3 | slow | fwd | 305.5, 988.7 | 3.65, -0.13 | 19.1 | 21.5 | MATCH (523640) 2010 RO64 V 21.4 |  |
 | S3 1-3 | slow | fwd | 1017.6, 1798.1 | 3.6, -0.12 | 13.2 | 22.1 | MATCH (834635) 2010 RN64 V 21.6 |  |
-| S3 1-3 | slow | fwd | 373.7, 1776.3 | 4.62, -0.01 | 8.4 | 22.4 | WEAK 2022 QY7 V 22.5 |  |
-| S3 1-3 | slow | rev | 1010.8, 1537.2 | -5.09, 0.95 | 7.8 | 21.8 | CROSS (1048) Feodosia V 14.1 |  |
+| S3 1-3 | slow | fwd | 373.7, 1776.3 | 4.62, -0.01 | 8.4 | 22.4 | WEAK 2022 QY7 V 22.5 | UNEXPLAINED. Point-like, steady growth. Worker E's code: same place, S/N 6.6 forward, 3.0 reversed. Allowed distance about 29 to 44 au. 94% of allowed orbits fall on S30 1-3 (field 44, part B). 2022 QY7 needs a 19 deg shift, unlikely |
+| S3 1-3 | slow | rev | 1010.8, 1537.2 | -5.09, 0.95 | 7.8 | 21.8 | CROSS (1048) Feodosia V 14.1 | reversed track; crosses bright asteroid (1048) Feodosia |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
