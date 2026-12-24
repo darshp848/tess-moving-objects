@@ -40,8 +40,8 @@ permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|ba
 |TMOA14|CFHT_MegaCam_1148023|CCD|T14|2009-12-14T05:52:13.214Z|28.9570938|+16.7376986|0.029|0.029|Gaia3|22.27|0.09|Pz|PS1_DR2|180|09BT04 expnum 1148023
 |TMOA14|CFHT_MegaCam_1148024|CCD|T14|2009-12-14T05:56:02.307Z|28.9570333|+16.7376861|0.027|0.027|Gaia3|22.37|0.07|Pz|PS1_DR2|180|09BT04 expnum 1148024
 # observatory
-! mpcCode V00
-! name Kitt Peak-Bok
+! mpcCode 695
+! name Kitt Peak
 # submitter
 ! name D. Patel
 # measurers
@@ -55,12 +55,13 @@ permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|ba
 # comment
 ! line Archival 90Prime images (BASS), Legacy Surveys, 3 nights, 2018.
 ! line One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.
+! line Bok 2.3m: V00 is refused before 2019-08-12, so the Kitt Peak code 695 is used.
 ! line First seen in TESS images.
 ! line 3 of 5 nights have a single position: these are archival images and cannot be repeated.
 ! line Search, measurements and checks were done with AI tools (Claude and GPT).
 ! line No astronomer has checked them.
 ! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
 permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
-|TMOA14|ksb_181212_094433_r|CCD|V00|2018-12-12T09:46:38.343Z|94.7058753|+48.0272311|0.047|0.044|Gaia3|21.79|0.06|Pr|PS1_DR2|250|BASS survey expnum BASS_20181211_958be46-r-181212094433_oi
-|TMOA14|ksb_181213_075822_r|CCD|V00|2018-12-13T08:00:27.248Z|94.6399543|+48.0380207|0.082|0.066|Gaia3|21.65|0.07|Pr|PS1_DR2|250|BASS survey expnum BASS_20181212_958bf03-r-181213075822_oi
-|TMOA14|ksb_181214_061717_r|CCD|V00|2018-12-14T06:18:48.437Z|94.5733010|+48.0483681|0.052|0.045|Gaia3|21.68|0.06|Pr|PS1_DR2|182|BASS survey expnum BASS_20181213_958cb65-r-181214061717_oi
+|TMOA14|ksb_181212_094433_r|CCD|695|2018-12-12T09:46:38.343Z|94.7058753|+48.0272311|0.047|0.044|Gaia3|21.79|0.06|Pr|PS1_DR2|250|BASS survey expnum BASS_20181211_958be46-r-181212094433_oi
+|TMOA14|ksb_181213_075822_r|CCD|695|2018-12-13T08:00:27.248Z|94.6399543|+48.0380207|0.082|0.066|Gaia3|21.65|0.07|Pr|PS1_DR2|250|BASS survey expnum BASS_20181212_958bf03-r-181213075822_oi
+|TMOA14|ksb_181214_061717_r|CCD|695|2018-12-14T06:18:48.437Z|94.5733010|+48.0483681|0.052|0.045|Gaia3|21.68|0.06|Pr|PS1_DR2|182|BASS survey expnum BASS_20181213_958cb65-r-181214061717_oi

@@ -8,6 +8,7 @@ BOTH = json.load(open(os.path.join(S, 'astra_mpc', 'both.json'))); E = os.path.j
 COL = 'permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks'
 STN = {'W84': ('Cerro Tololo-DECam', 'Blanco 4m', '4.0', '0.263', 'DECam images, NOIRLab Astro Data Archive'), 'T14': ('Canada-France-Hawaii Telescope, Maunakea', 'CFHT 3.6m', '3.58', '0.187', 'CFHT MegaCam images, CADC archive'),
        'V00': ('Kitt Peak-Bok', 'Bok 2.3m', '2.3', '0.454', '90Prime images (BASS), Legacy Surveys'), 'U90': ('Kitt Peak, Nicholas U. Mayall Telescope', 'Mayall 4m', '4.0', '0.26', 'Mosaic3 images (MzLS), Legacy Surveys'),
+       '695': ('Kitt Peak', 'Bok 2.3m', '2.3', '0.454', '90Prime images (BASS), Legacy Surveys'),
        '645': ('Apache Point-Sloan Digital Sky Survey', 'SDSS 2.5m', '2.5', '0.396', 'SDSS imaging frames, DR17'), 'F51': ('Pan-STARRS 1, Haleakala', 'Pan-STARRS 1 1.8m', '1.8', '0.25', 'Pan-STARRS 1 single-exposure warps, MAST')}
 SEC = {'A2': None, 'A5': '7, 34 and 61', 'A11': '18, 58 and 85', 'A13': None, 'A14': None, 'A19': '9, 35, 62 and 89', 'A24': '1, 28 and 69', 'A27': '3', 'A32': '10 and 37'}
 
@@ -27,6 +28,7 @@ for o, T in BOTH.items():
     for t in T:
         c = list(R[t]); assert c[5] == t
         if c[4] == '695': c[4] = 'U90'
+        elif c[4] == 'V00' and c[5] < '2019-08-12': c[4] = '695'  # the Center refuses V00 before that date (reply of 24 December 2026)
         rows.append(c)
     for x in EXTRA.get(o, []): rows.append(x)
     assert len({r[5] for r in rows}) == len(rows); rows.sort(key=lambda r: r[5]); nights = len({r[5][:10] for r in rows}); by = collections.defaultdict(list)
@@ -38,6 +40,7 @@ for o, T in BOTH.items():
                 f"! line Archival {what}, {len({r[5][:10] for r in q})} nights, {a if a == b else a + ' to ' + b}.".replace(' 1 nights', ' 1 night')]
         if len(by) > 1: out.append(f'! line One orbit fits these and the positions of the other stations ({rows[0][1]}). Times are mid-exposure.')
         else: out.append('! line One orbit fits all positions. Times are mid-exposure.')
+        if s == '695': out.append('! line Bok 2.3m: V00 is refused before 2019-08-12, so the Kitt Peak code 695 is used.')
         out.append('! line First seen in TESS images' + (f' (Sector{"s" if "and" in SEC[o] else ""} {SEC[o]}).' if SEC[o] else '.'))
         if single: out.append(f'! line {single} of {nights} nights have a single position: these are archival images and cannot be repeated.')
         out += ['! line Search, measurements and checks were done with AI tools (Claude and GPT).', '! line No astronomer has checked them.', '! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects', COL] + ['|'.join(r) for r in q]
