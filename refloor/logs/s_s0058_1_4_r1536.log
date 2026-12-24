@@ -1,7 +1,7 @@
   20465 coarse, 5227 near the chip, 24 go to Horizons, 8 s
   Horizons done, 9 s
   own orbit minus JPL, px: median 0.002, 90% 0.014, over 1 px: []
-  3611 objects, 1.20 MB, 11 s: /home/user/tess-moving-objects/known/s0058_c1_ccd4.json
+  3611 objects, 1.20 MB, 11 s: known/s0058_c1_ccd4.json
 11s search slow tiles 4/8 top {1: 6.1, -1: 6.3}
 15s search slow tiles 8/8 top {1: 26.1, -1: 9.4}
 s0058_1_4_r1536 real 55 s {'6.0': {'fwd': {'6.5': 2, '7': 2, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 3, '7': 3, '7.5': 2, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}}

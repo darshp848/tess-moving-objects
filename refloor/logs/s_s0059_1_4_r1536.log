@@ -5,7 +5,7 @@ integrating 1507904 orbits to sectors 53-65
   21854 coarse, 5427 near the chip, 35 go to Horizons, 103 s
   Horizons done, 116 s
   own orbit minus JPL, px: median 0.006, 90% 86.347, over 1 px: [('2004 UE10', 2.7), ('2003 UF292', 112.4), ('2004 VW75', 629.6), ('2015 AB309', 1.9), ('2015 HF384', 47.3), ('2019 QO113', 514.4), ('2019 RY78', 157.3), ('2024 XC48', 1.4), ('2026 AE28', 30.6)]
-  3907 objects, 1.31 MB, 117 s: /home/user/tess-moving-objects/known/s0059_c1_ccd4.json
+  3907 objects, 1.31 MB, 117 s: known/s0059_c1_ccd4.json
 7s search slow tiles 4/8 top {1: 6.1, -1: 5.5}
 11s search slow tiles 8/8 top {1: 7.4, -1: 8.6}
 s0059_1_4_r1536 real 203 s {'6.0': {'fwd': {'6.5': 2, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 2, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 0, '7.5': 0, '8': 0}}}
