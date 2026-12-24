@@ -157,3 +157,38 @@ c4d_230416_061739 r RA 183.87736 Dec -29.05886  1 sigma 72.2 x 4.5
 c4d_240115_072224 r RA 183.41616 Dec -28.88542  1 sigma 95.2 x 5.2
 Nights: 15 Feb 2019 g, 27 Feb 2019 i, 23 May 2018 (z, r, g; nine exposures, moved together with the object), 2 Feb 2020 r. Each image minus same-band images of other nights at the same sky (scaled on stars, seeing matched); where none exists the stars are masked only. Filters sigma 1.2, 2.5, 4 arcsec. Statistic: sum of the S/N of the nights on one orbit, over 2000 orbits. Control: 300 common offsets of 20 to 120 arcsec. Pass: p < 0.01 for the best filter (the same choice is made for the controls) and S/N >= 3 on at least two nights on that orbit. Disclosure: the places of 15 and 27 Feb were searched before with other filters (rules 3 and 4: sum 5.7, controls median 5.6). The night of 23 May 2018 and 2 Feb 2020 were not (except a star-like search of two r exposures).
 Thu Dec 24 15:49:04 UTC 2026 RESULT OF RULE 7: PASS. One night alone: 15 Feb g 5.0 (p 0.013), 27 Feb i 4.4 (0.033), 2 Feb 2020 r 5.7 (0.010), 23 May 2018 (9 exposures) 11.2. On ONE orbit: first three nights 4.4, 4.4, 4.6, sum/sqrt(3) 7.8, 300 offsets reach 5.4, median 3.0, p 0.003 (the floor); leaving out any one night the other two still pass (6.4 to 7.2, p 0.003). All four: 4.2, 2.6, 4.8, 10.6, sum/2 11.1, offsets reach 7.6, p 0.003. Best filter 1.2 arcsec, so mostly compact. Next: positions, refit, prediction of images not used.
+
+Thu Dec 24 15:49:28 UTC 2026
+ORBIT g1 from two TESS tracks and four DECam positions (obs1.json): chi2 26.3 for 44 numbers. The March 2021 glow places are not in this fit.
+m18 RA 218.24438 Dec -29.08673 S/N 11.2 off joint 0.7 0.0 err 0.25
+f19g RA 217.13108 Dec -30.47897 S/N 5.0 off joint 1.4 0.0 err 0.31
+f19i RA 216.57097 Dec -30.60131 S/N 4.5 off joint 2.1 -1.1 err 0.35
+f20r RA 209.69535 Dec -30.81162 S/N 5.7 off joint -1.0 -0.7 err 0.27
+chi2 26.3, TESS part 12.3, 8 ground numbers {'q': (16.731, 16.726, 16.728, 16.733, 16.736), 'e': (0.999, 0.998, 0.999, 0.999, 0.999), 'i': (151.407, 151.406, 151.406, 151.407, 151.408), 'node': (70.334, 70.333, 70.334, 70.335, 70.336), 'peri': (189.352, 189.302, 189.324, 189.381, 189.41), 'r': (17.511, 17.51, 17.51, 17.512, 17.513)}
+ground residuals in sigma [[0.5, 0.6], [0.7, -2.2], [-2.3, 0.9], [1.1, 0.6]]
+c4d_170406_040158 z RA 230.89057 Dec -28.28906  1 sigma 4.41 x 0.49
+c4d_170406_040556 z RA 230.89036 Dec -28.28906  1 sigma 4.41 x 0.49
+c4d_170407_054933 z RA 230.80785 Dec -28.28785  1 sigma 4.38 x 0.49
+c4d_170407_084505 r RA 230.79828 Dec -28.28769  1 sigma 4.38 x 0.49
+c4d_170407_084635 g RA 230.79819 Dec -28.28769  1 sigma 4.38 x 0.49
+c4d_170407_090227 r RA 230.79734 Dec -28.28767  1 sigma 4.38 x 0.49
+c4d_170407_090356 g RA 230.79725 Dec -28.28767  1 sigma 4.38 x 0.49
+c4d_180713_004850 r RA 214.95221 Dec -28.06724  1 sigma 0.89 x 0.20
+c4d_180713_005044 r RA 214.95216 Dec -28.06722  1 sigma 0.89 x 0.20
+c4d_190814_002000 z RA 206.64903 Dec -28.09317  1 sigma 1.16 x 0.17
+c4d_210226_072049 i RA 200.92146 Dec -31.05581  1 sigma 1.57 x 0.48
+c4d_210301_075203 i RA 200.72974 Dec -31.05686  1 sigma 1.59 x 0.48
+c4d_210301_083149 i RA 200.72789 Dec -31.05685  1 sigma 1.59 x 0.48
+c4d_210302_064519 i RA 200.66778 Dec -31.05620  1 sigma 1.60 x 0.48
+c4d_210725_233551 g RA 192.69294 Dec -27.91646  1 sigma 2.86 x 0.66
+c4d_210725_233651 g RA 192.69294 Dec -27.91645  1 sigma 2.86 x 0.66
+c4d_220628_224403 r RA 186.61861 Dec -27.77266  1 sigma 5.74 x 0.80
+c4d_220629_224629 r RA 186.60195 Dec -27.74927  1 sigma 5.74 x 0.80
+c4d_230416_061739 r RA 183.85940 Dec -29.05523  1 sigma 8.44 x 0.89
+c4d_240115_072224 r RA 183.39523 Dec -28.88096  1 sigma 10.05 x 0.97
+c4d_190715_015718 z RA 207.02744 Dec -28.47954  1 sigma 1.23 x 0.17
+c4d_190715_015919 z RA 207.02740 Dec -28.47952  1 sigma 1.23 x 0.17
+vst 13 Mar r RA 215.72657 Dec -30.66634  1 sigma 0.24 x 0.18
+vst 17 Mar g RA 215.45270 Dec -30.66864  1 sigma 0.26 x 0.17
+vst 18 Mar g RA 215.38040 Dec -30.66804  1 sigma 0.26 x 0.17
+RULE 8, images NOT used in the fit, places above, before any map of them on this orbit was made: 6 and 7 April 2017 (z z z r g r g), 14 Aug 2019 z, 15 July 2019 z (two), 25 July 2021 g, 1 and 2 March 2021 i, and the VST nights of March 2019. Statistic per night: best S/N with the 1.2 arcsec filter (star width for VST) inside the 95% ellipse with 0.3 arcsec added, reference images subtracted; control: the same region at 300 offsets of 15 to 120 arcsec. A night passes with S/N >= 4 and p < 0.01. The orbit is confirmed by prediction if at least two of these nights pass and no night that is deep enough (expected S/N >= 6 at r 23.0, g 23.6, i 22.7, z 22.5) shows an empty, unmasked place.

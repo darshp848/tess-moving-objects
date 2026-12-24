@@ -59,7 +59,7 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0013_1_1 | 29/37, 4/8, **0/0** | - | 23 | 9/6, 3/0, **1/0** | 2025 LK15 V 20.7 z 16.9; 2026 HU18 V 21.8 not found | 13 |
 | 0006_1_2 | 69/56, 10/5, **3/0** | - | 28 | 18/18, 2/4, **2/3** | 2010 XT58 V 21.9 not found | 20 |
 | 0007_1_2 | 69/47, 7/2, **2/0** | Thereus V 20.2 z 35.0 | 39 | 12/9, 6/1, **5/0** | 2026 AW33 V 21.7 z 11.6; 2014 WY535 V 21.8 z 13.1; 2026 EK122 V 22.0 z 8.2; 2012 UE185 V 22.1 z 10.6 | 34 |
-| 0011_1_1 | not done | not done |
+| 0011_1_1 | 69/48, 6/8, **0/0** | - | 33 | not done |
 
 Totals at z >= 7.5, known objects included: fast 47 forward, 3 reversed; slow 49 forward, 5 reversed.
 
