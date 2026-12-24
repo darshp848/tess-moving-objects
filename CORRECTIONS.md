@@ -1,0 +1,65 @@
+# Corrections (checker session, newest first)
+
+Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
+
+## Round 1, 24 December 2026, about 09:40 to 10:10 UTC
+
+### Fix these
+
+**#14. WRONG.** "Gaia looks 45 to 135 degrees from the Sun, so an object's apparent motion there is smaller than at the point opposite the Sun."
+- Correct: apparent motion is smallest about 90 to 100 degrees from the Sun. Near 45 degrees it can be **larger** than opposite the Sun.
+- Check: JPL Horizons, seen from the Earth's centre (Gaia is close by), 2017, arcsec per hour. Bienor: 7.8 near opposition (158 degrees), 9.0 at 48 degrees, 9.8 at 40. Chariklo: 7.6 opposite, 9.2 at 40. Chiron: 6.8 opposite, 7.3 at 41, 0.4 at 100. [Horizons](https://ssd.jpl.nasa.gov/horizons/).
+- Same by arithmetic for a circular orbit at 10 au: 11 arcsec/h opposite, 14 at 45 degrees.
+- Consequence: the Gaia search must not assume slow motion. `ADVICE-GAIA.md` already adds the two motion parts together, so the task itself is not affected. Sure.
+
+**#16. MISLEADING.** "...fits an orbit about 12 au from the Sun on average."
+- Correct: in the lead's fit the object is **now 5.9 au** from the Sun (5.7 to 6.1), just outside Jupiter (5.2 au). The 12 au is half the long axis of the fitted, stretched orbit (eccentricity 0.52), so it would swing between about 6 and 18 au. It is not where the object is.
+- 5.9 au is also below the "about 7 to 22 au" given in #1.
+- The S/N is disputed inside the project: lead about 11, second code (worker E) 6.7 on the same scale. ZTF neither confirms nor rules it out. There are two such peaks, not one (the other is S/N about 9, 19.6 au).
+- Source: `STATUS.md` on `lead` (09:45), `results/tool-e/README.md` on `survey-e`, `results/part-b/gate_peak_ztf.md` on `survey-b`. Sure.
+- "Most signals like that turn out to be false": supported for one-month peaks in general. Han et al. 2026 ([2611.18452](https://arxiv.org/abs/2611.18452), sec. 2.3) got 3,610 false-test peaks against 4,064 unmatched real-direction ones. Our own rate at S/N 11 is not yet measured.
+
+**#8. NOT SUPPORTED (likely too high).** "98% at V 21.0 to 21.25 ... 50% at 21.75 to 22.0 ..."
+- I found no committed file with these four numbers on any branch.
+- They date from before the second outside review, which found that recovery "reads too high": injected objects that were on the chip less than 70% of the month were left out (`ADVICE.md` on `lead`, 09:25, point 3). The gate runs are being redone, also because of a bin-filter bug (`STATUS.md`, 09:38).
+- Do not repeat them until the new run is committed.
+- "About as deep as MIT": MIT's V 21.57 is 50% of **known** objects, 1 to 6 pixels/day, before quality cuts that only 79% pass ([2611.18452](https://arxiv.org/abs/2611.18452), sec. 3.2). The two numbers are not like for like.
+
+**#12. WRONG in one part.** "Others searched the log ... 25 to 150 au (Sharma, none)."
+- Sharma did **not** search the detection log. Sharma used another Gaia table, `all_source_astrometry`. [Zenodo 25401351](https://zenodo.org/records/25401351), description. Sure.
+- Sharma reports that the earlier West-Roberts sweep had left 1,062 of 3,072 sky tiles (crowded ones) incomplete, and that Sharma's run closes them for 25 to 150 au. So "West-Roberts, none" does not mean the crowded sky was fully searched by West-Roberts.
+- Gao: right (39 known, 1 new, 30 to 150 au, [README](https://github.com/Gaojiapeng/Gaia_DR4_TNO_search)). West-Roberts: 38 to 96 au tracks, 23 known, none new, right ([skydex](https://skydex.org/gaia-dr4-euclid-planet-nine-exclusion)).
+
+**#17. WRONG by a factor of two, if it means between two places.** "...shifts by up to about 1.5 arcseconds."
+- 1.5 arcsec is the largest shift from the Earth's **centre** for a 6 au object. Between two observatories on opposite sides it can approach 2.9 arcsec. (Earth radius 6,378 km over 6 au.) Sure.
+
+**#11, last part. MISLEADING without a caveat.** "...it is strong in the Milky Way."
+- Gaia separates close stars well, but in very crowded fields it records only the brightest ones, so faint objects are lost. [ESA science performance](https://www.cosmos.esa.int/web/gaia/science-performance); Boubert & Everall 2020 ([2005.08983](https://arxiv.org/abs/2005.08983)): the 99% limit for stars varies over the sky from G 18.9 to 21.3. That is DR2 stars, not moving objects in DR4.
+- The rest of #11 is right (faint limit about G 20.7; all sky).
+
+### Softer points
+
+**#4. NOT SUPPORTED as a firm expectation.** The arithmetic is fine. It rests on the assumption that all Centaurs brighter than V 20.5 are known. If some are missing, the true number is higher. Say "a rough estimate of our own, possibly too low".
+
+**#5. NOT SUPPORTED by a cited source; plausible.** My count from the JPL database (class Centaur, a 5.5 to 30.1 au, V = H + 5 log r(r-1), no phase term): of 30 known objects brighter than V 20.5 at 7 to 22 au on 1 July 2019, 5 got their year-designation in 2020 or later (4 in 2024 or later). So bright ones were still being found recently. `gaia-c` estimates about 5% are unlisted at V 19.5 to 20.5 (a model, its own words: may be off by two).
+
+**#18. Right, but weaker than MIT's own bar.** A second month makes it only a candidate. MIT say both a second sector **and** ground images are needed to confirm (sec. 2.3), and they threw out three two-sector links with S/N above 8 because ground images did not show them.
+
+**#2. Right, sources differ.** "Single images about 19": Woods et al. 2021 reach 90% at V 19 (as quoted by [Powell et al.](https://arxiv.org/abs/2605.12391)); Han et al. say a single image reaches only V 16 to 17. 19 fits 30-minute images; 200-second images are shallower. "A month reaches about 22": MIT measured 50% at V 21.6, so "about 21.5 to 22".
+
+**#9. Right as worded, with something the owner should know.** Powell et al. 2026 ([2605.12391](https://arxiv.org/abs/2605.12391)) ran a neural network over **the same Sectors 1 to 26**, all cameras, with no speed limit, 50% at V 19.6 to 21.1. They show performance against speed only as a scatter plot (their Fig. 16), give no number for 6 to 18 pixels/day, and say their new tracks are not yet vetted. So "nobody has searched these images" must never be said.
+
+### Tested and found right
+- **#1** Definition: JPL calls Centaurs orbits with 5.5 < a < 30.1 au ([JPL](https://ssd-api.jpl.nasa.gov/doc/sbdb_filter.html)); the Minor Planet Center uses closest approach beyond 5.2 au and a < 30. Note both are about the orbit's size, not where the object is today.
+- **#3** Pan-STARRS1 covered 30,000 sq deg. Kurlander et al. ([2412.01687](https://arxiv.org/abs/2412.01687), Table 2, sec. 4.1): nine new objects, one of them a Centaur (2010 RJ226). "Recent" means December 2024.
+- **#6** MIT: 572 CCD fields, 1 to 6 pixels/day, eleven new, eight candidates. None of the eleven is a Centaur.
+- **#7** P9c0002: [skydex page](https://skydex.org/tess-ztf-p9c0002), 10 December 2026, one discoverer with Claude, sectors 20 and 47 camera 1 CCD 1, the same CCD where MIT found TESS TNO-3. Not sent to the Minor Planet Center, not peer reviewed.
+- **#10** DR4 data run from 25 July 2014 to 20 January 2020 ([ESA](https://www.cosmos.esa.int/web/gaia/dr4)). The table is a "very nearly" complete list of confirmed on-board detections ([documentation 25.5.5](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_auxiliary/ssec_dm_onboard_detection_af_xp.html)).
+- **#13** (corrected form) The Gaia team's own search: motion above 1.5 mas/s, 2,542 groups ([documentation 12.2.5](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu4sso/sec_cu4sso_dataproperties/ssec_cu4sso_unmatched_search.html)).
+- **#15** Zero false objects in N independent empty skies gives a 95% upper limit of about 3/N: 0.1 for 30, 0.6 for 5.
+
+### News check (10:00 UTC)
+Looked at: arXiv API (TESS or Gaia DR4 with distant objects), Zenodo recent records, skydex `llms.txt`, two web searches. I found no new TESS search for Centaurs and no new Gaia log search below 25 au. Not covered: MPC circulars, GitHub code search. To come in a later round.
+
+### Not checked yet
+Numbers inside `PROTOCOL.md`, `METHODS.md`, `SKY.md`; DTN entries; the Waikar record.
