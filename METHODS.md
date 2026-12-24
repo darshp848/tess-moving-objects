@@ -5,6 +5,10 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 5 | **Faster grid search**, same sums | none: every peak identical (1411 forward, 406 reversed on 16 tiles; slow range 72 and 93 on 5 tiles) | identical | 16 tiles, both signs, 4 processes: **124 s to 58-65 s** | **adopt**: `git cherry-pick 3b3b8f2` |
+| 5b | Retry when the PRF server sends a bad file (it did once here and killed the run) | none | none | none | **adopt**: `git cherry-pick 62d5a9f` |
+| 4 | Star subtraction: knots 1, 2, 3, 5 days; 16, 24, 32 components; shrinkage per pixel | against your 2 days and 32: all within -1.2% to +2.6% in S/N (0.03 mag) | noise tails equal | equal | **keep yours** (2 days, 32) |
+| 2b | Mask bright movers and search again | at most +3 of 256 (from the ceiling in test 2) | not measured | about +100% | **drop**; stopped after 16 of 63 tiles |
 | 2 | Refine 100 grid peaks per tile (12, 24, 50, 100, 200 compared) | blind recovery at 7.5: 120, 135, 146, 151, 151 of 256. 100 against 24: +16, none lost | reversed peaks over 7: 4, 4, 5, 5, 5; over 7.5: 0 for all | a few seconds per tile | **adopt 100** (commit 8be96bd) |
 | 1 | Isolated Tracklet File matching for whole fields | 0.02 to 0.08 usable slow tracklets per field in the same weeks (rule: at least 1) | not reached | 20 s download, 12 s parse | **drop** as a survey tool |
 
@@ -15,7 +19,35 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
 
+## 5. Faster grid search
+The sums were limited by memory, not arithmetic. Three changes, no change in what is computed:
+- The map is only used above `FLOOR` = 6. The variance sum and the score are now computed only where the numerator can reach the floor with the smallest allowed variance. Below the floor the map stays 0.
+- Level 1 copies the region of a segment into one compact block and sums it in bands of 16 rows. Boxes are per velocity cell (Fable adviser).
+- Inside `stack()` the tracks are taken in velocity order, so neighbours reuse sums that are still in the cache.
+- `Tile.path` is written in nested form: 3.2 s to 1.3 s per tile for the track list, equal to 1e-11 px.
+
+One tile, one sign: 10 to 12 s before, about 4 s now. Checked against `origin/lead` at 71595ea (fast range) and 940a6c3 (slow range). It has not been run on a complete field through `search/field.py`.
+
+Side result: the noise unit of a tile comes from 9000 random tracks. A different draw changes it by 1.6 to 2.0% (1 sigma), which is 0.12 to 0.15 in `z` at the threshold. Peaks between about 7.3 and 7.7 can fall on either side by chance.
+
+## 4. Star subtraction
+325 track pieces of V 21.0 in three strips of 128 rows (S19 1-2). S/N on the true track, with the noise measured per speed class. Ratio to 2-day knots and 32 components:
+
+| Variant | all | 6-8 px/day | 8-10 | 10-14 | 14-18 |
+|---|---|---|---|---|---|
+| knot 1 d | 0.988 +- 0.006 | 0.928 | 0.989 | 1.018 | 0.971 |
+| knot 3 d | 1.014 +- 0.004 | 1.005 | 1.043 | 1.003 | 1.005 |
+| knot 5 d | 1.015 +- 0.006 | 0.969 | 1.048 | 0.995 | 0.995 |
+| 24 components | 1.021 +- 0.005 | 0.993 | 1.032 | 1.030 | 1.024 |
+| 16 components | 1.026 +- 0.005 | 1.041 | 1.058 | 0.992 | 0.987 |
+| shrinkage, 1 d | 0.989 +- 0.006 | 0.974 | 1.000 | 0.983 | 0.982 |
+| shrinkage, 2 d | 1.004 +- 0.005 | 1.009 | 1.019 | 1.003 | 0.972 |
+
+The errors leave out the error of the noise unit itself, 1 to 2%, so none of the gains is secure. The best is worth 0.03 mag. The S/N now changes little with speed (18.4 at 6 to 8, 20.6 at 14 to 18). My first note, that slow objects lose 0.5 mag, was mostly an artefact of one noise unit for all speeds. Your speed-dependent unit removed it.
+
 ## 2. Peaks refined per tile
+*This test used the version before your review fixes (one noise unit, 1-day knots). You now refine every peak over 6 with a limit of 250. That is at least as good; keep it.*
+
 Sector 19 camera 1 CCD 2, 579 bins. 256 injections with V 21 to 22.5 plus 32 of V 18.5 (one in every second tile), all before star subtraction. Bright tiles and others are counted separately. Cuts as in `search/cuts.py`. One search with 200 peaks, then cut by grid rank.
 
 | Peaks refined | all | V 21-21.5 | 21.5-22 | 22-22.5 | tiles with a bright mover | other tiles | distinct reversed peaks > 6.5 / > 7 / > 7.5 |
