@@ -117,3 +117,6 @@ Seen: each sector alone (S100 largest z 3.9, S101 2.9; controls at 0.30 e/s foun
 - Chance: 200 copies with the whole set moved by a random offset of 40 px or more in each sector (the two offsets independent).
 - Controls: ten orbits with a source of 0.20 e/s and ten with 0.15 e/s injected into both sectors before cleaning, at moved places; found = joint number of 5 or more with the right orbit within 2 px in both sectors.
 - FOUND FAINTER: joint number of 5 or more and fewer than 1% of the chance copies reach it. NOT THERE AT 0.20 e/s: at least 8 of 10 controls at 0.20 found and joint number below 5. Otherwise it adds nothing.
+
+### Note (step 5), 2026-12-24 16:13 UTC: 15 February 2019, done after unblinding
+Not a test with a rule written beforehand in this form. The lead reports a faint peak in the g frame of 15 February 2019 at RA 217.13133, Dec -30.47911 and does not accept it (its rule gave p 0.017). I measured my own copy of that frame at that place, with the static sky taken from the DR10 deep coadd (sources masked) and cosmic rays masked by sharpness, in place of the reference frames that failed my registration check. Then I ran the region of amendment 5 (B) (three-epoch orbit, 3 sigma, no February data) with that mask. Both are reported as checks made with knowledge of the lead's place.
