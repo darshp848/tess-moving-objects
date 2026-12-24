@@ -1,0 +1,7 @@
+Copied by hand from the printouts of this session's runs (no log file was kept). 24 December 2026.
+
+ixion_planted.py, about 17:00 UTC:
+planted z/unit [9.5, 5.3, 8.0, 9.0, 6.5, 7.2, 11.8, 9.6, 9.7, 12.7, 10.5, 9.1, 9.7, 10.1, 13.6, 10.9]
+median planted 9.61, same places without 0.29, Ixion itself 6.33
+
+S44 1-1 fast peaks file before it was deleted: 8342 forward hits, 6456 at z 6 or more, 2228 at z 7.5 or more; reversed 652, 288, 15.

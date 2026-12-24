@@ -39,3 +39,6 @@ Pass: on the other half, 55 to 80% of offsets lie within k times the formal erro
 S44 1-1: fast 54 of 84 listed (64%), reversed 4; slow 6 of 6, reversed 0. Pooled with S44 1-3: fast 54 of 84, **failed** both parts of the line; slow 9 of 9 listed, reversed 0 on both chips, **passed**.
 The fast objects of S44 1-1 lie at 4.6 to 5.7 au from the Sun (149 of 150 to V 22 in that range): Jupiter Trojans.
 Run with `run_fast_match.py` for this chip (same matching rule; pictures for the first six peaks only).
+
+## Correction, 18:16 UTC
+The out-of-sample check above is **not valid**: one of its 22 records was S44 1-3, this session's own run, seen before the line was written. Without it there are 9 one-opposition objects, under the minimum of 10: no test.
