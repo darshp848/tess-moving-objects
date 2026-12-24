@@ -47,7 +47,7 @@ def ls(prefix, delim=None):
 
 def frames(sec, cam, ccd):
     days = [d for y in ls(f'tess/public/ffi/s{sec:04}/', '/') for d in ls(y, '/')]
-    with ThreadPoolExecutor(8) as p:
+    with ThreadPoolExecutor(4) as p:
         k = [x for l in p.map(lambda d: ls(f'{d}{cam}-{ccd}/'), days) for x in l]
     return sorted(x for x in k if x.endswith('ffic.fits'))
 
@@ -97,7 +97,7 @@ def one_bin(d, b, ks):
 
 
 def chunk(d, todo):
-    with ThreadPoolExecutor(2) as p: return list(p.map(lambda a: one_bin(d, *a), todo))
+    with ThreadPoolExecutor(1) as p: return list(p.map(lambda a: one_bin(d, *a), todo))
 
 
 def main(sec, cam, ccd, hours=1.0):

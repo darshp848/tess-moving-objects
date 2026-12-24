@@ -222,7 +222,7 @@ def headers(sector, cams=(1, 2, 3, 4), ccds=(1,), log=print):
             except Exception as e: err = e
         log(f'  no header for {sector} {j}: {str(err)[:80]}', flush=True)
     J = [(c, k) for c in cams for k in ccds]
-    with ThreadPoolExecutor(8) as p:
+    with ThreadPoolExecutor(4) as p:
         for j, f in zip(J, p.map(one, J)):
             if f: out[j] = f
     return out

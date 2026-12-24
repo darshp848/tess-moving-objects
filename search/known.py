@@ -91,7 +91,7 @@ def sector_days():
     todo = [s for s in range(1, LAST + 1) if str(s) not in r]
     if todo:
         def one(s): return [d for y in ls(f'tess/public/ffi/s{s:04}/', '/') for d in ls(y, '/')]
-        with ThreadPoolExecutor(8) as p: r.update(zip(map(str, todo), p.map(one, todo)))
+        with ThreadPoolExecutor(4) as p: r.update(zip(map(str, todo), p.map(one, todo)))
         CACHE.mkdir(parents=True, exist_ok=True); t = f.with_suffix(f'.tmp{os.getpid()}'); t.write_text(json.dumps(r)); t.rename(f)
     return {int(k): v for k, v in r.items() if v}
 

@@ -1,0 +1,33 @@
+known asteroids masked: 678
+clean slow row 0 29s
+clean slow row 128 29s
+clean slow row 256 30s
+clean slow row 384 30s
+clean slow row 512 51s
+clean slow row 640 53s
+clean slow row 768 53s
+clean slow row 896 53s
+clean slow row 1024 75s
+clean slow row 1152 75s
+clean slow row 1280 75s
+clean slow row 1408 75s
+clean slow row 1536 95s
+clean slow row 1664 95s
+clean slow row 1792 96s
+clean slow row 1920 96s
+5s search slow tiles 4/64 top {1: 5.7, -1: 5.9}
+10s search slow tiles 8/64 top {1: 7.8, -1: 8.5}
+13s search slow tiles 12/64 top {1: 0, -1: 0}
+15s search slow tiles 16/64 top {1: 0, -1: 5.7}
+17s search slow tiles 20/64 top {1: 5.9, -1: 5.6}
+20s search slow tiles 24/64 top {1: 6.3, -1: 0}
+22s search slow tiles 28/64 top {1: 0, -1: 6.4}
+24s search slow tiles 32/64 top {1: 0, -1: 0}
+26s search slow tiles 36/64 top {1: 5.8, -1: 0}
+29s search slow tiles 40/64 top {1: 6.2, -1: 6.9}
+32s search slow tiles 44/64 top {1: 6.0, -1: 6.6}
+34s search slow tiles 48/64 top {1: 0, -1: 5.7}
+37s search slow tiles 52/64 top {1: 17.8, -1: 6.4}
+39s search slow tiles 56/64 top {1: 0, -1: 6.1}
+42s search slow tiles 60/64 top {1: 6.1, -1: 6.0}
+44s search slow tiles 64/64 top {1: 6.6, -1: 5.7}
