@@ -308,3 +308,25 @@ So the planted scale agrees with the catalogs for fast peaks, and gives values a
 | z | 15 or more | **14.7** |
 
 It is the highest forward peak in the 40 of 64 tiles searched so far; the next one is z 7.4, and the highest reversed one is z 7.7. The cuts, the reference time and the orbit of all four sectors follow. The z is a little lower than the 15 I wrote; the rule asks for 6.5.
+
+## S89 2-1 finished: the fourth sector of A19 (18:57 UTC)
+
+**The rule written at 18:03 UTC is met on every point.**
+
+| | Rule and prediction (18:03 UTC, a71a3a2d, before loading) | Result |
+|---|---|---|
+| Peak | forward, fast, z 6.5 or more after the cuts | z 14.7, passes all cuts |
+| Place at BTJD 3732.54 | 926.5 (925.7 to 927.2), 971.6 (969.9 to 973.3); within 6 px | 926.3, 972.0: **0.5 px off** |
+| Speed (px/day) | -9.22, -2.41; within 0.5 | -9.24, -2.40 |
+| One bound orbit for all four sectors | probability above 0.001 | chi2 1.9 for 11, probability 0.999, bound |
+
+- It is the only forward peak over 7.5 in the field. Counts after cuts, forward and reversed: fast 111 and 116 at 6.5, 18 and 13 at 7, 1 and 1 at 7.5 (the reversed one is z 7.7); slow 18 and 16, 2 and 4, 0 and 0.
+- Picture: like a point source in all six parts, steady growth through the sector. All eight segments positive (3.6 to 6.7), odd and even bins 12.3 and 12.6, first and second half 11.6 and 9.1. Shape 0.90.
+- I wrote "z 15 or more"; 14.7 is a little less.
+- **All four sectors, session P's code:** a 252, e 0.920, tilt 108.23 deg, closest approach 20.07 au (against the Sun, March 2019).
+- **Four sectors and worker E's four DECam places, own code:** chi2 22.4 for 26 degrees of freedom. Against the center of mass, 95% ranges: a 244.4 au (242.3 to 246.4), e 0.918 (0.917 to 0.918), tilt 108.242 deg (108.240 to 108.244), node 350.122 deg, perihelion direction 260.82 deg (260.77 to 260.86), closest approach 20.09 au (20.08 to 20.10). The largest TESS miss is 11.9" (0.6 px). The ranges assume 4.2" for a TESS point, which is my estimate.
+- JPL's list of asteroids near the place did not answer (three timeouts between 18:54 and 18:56 UTC). **Not checked there.**
+
+Places from the Earth, 0 h UTC, with 1-sigma errors: 2025-03-06 RA 131.2906, Dec -34.2051 (2"); 2026-03-01 RA 126.4786, Dec -37.3411 (4" x 3"); **2026-12-24 RA 125.8211, Dec -40.2529 (4" x 5")**. The object is a southern target now, near V 21.3 on the catalog scale.
+
+One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What is still missing: a review by a session that did none of this work, a ground night far from 2019, and a full check of known objects at the S89 place. Nothing was sent to anyone.

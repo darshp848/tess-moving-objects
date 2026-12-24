@@ -7,7 +7,7 @@ import json, sys, numpy as np
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path[:0] = ['/home/user/rev/review/reversed', '/home/user/rev']
 import asteroids as A
-P = [('s0009_1_1', '', 313.4, 692.8), ('s0035_2_3', '', 1375.1, 540.1), ('s0005_1_1', '_slow', 697.3, 1203.0), ('s0032_1_1', '_slow', 696.3, 1275.2), ('s0062_2_4', '', 371.2, 1676.5)]  # S62 added 18:05 UTC, same rule
+P = [('s0009_1_1', '', 313.4, 692.8), ('s0035_2_3', '', 1375.1, 540.1), ('s0005_1_1', '_slow', 697.3, 1203.0), ('s0032_1_1', '_slow', 696.3, 1275.2), ('s0062_2_4', '', 371.2, 1676.5), ('s0089_2_1', '', 926.3, 972.0)]  # S62 added 18:05 UTC, S89 18:58, same rule
 def index(x): o = np.floor(x / 512); s = x - 512 * o; return np.where(o % 2 == 0, s, 511 - s)
 F = R / 'results/part-c/copy_n.json'; out = json.load(open(F)) if F.exists() else []
 for n, m, x, y in P:

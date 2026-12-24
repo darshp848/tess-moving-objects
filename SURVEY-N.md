@@ -1,17 +1,17 @@
 # SURVEY, worker N
 
-Written 18:38 UTC, 24 December 2026. Final version.
+Written 18:57 UTC, 24 December 2026. Final version.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
 ## Main results
 
-1. **One object in three TESS sectors: S9 1-1 fast (313, 693), z 9.9; S35 2-3 fast (1375, 540), z 11.3; S62 2-4 fast (371, 1676), z 16.6.** Both later places were written and pushed before their fields were loaded; the last peak is 1 px from the written place and is the only one over 7.5 in its field. One orbit fits all three (chi2 1.04 for 7 degrees of freedom), and a second code of my own finds the same one: closest approach 20.1 au, a about 240 au (211 to 289), e 0.92, tilt 108.24 deg, all against the center of mass; V 21.4 to 21.9. Its brightness follows its distance. No known object was found for it so far (session K for the first two sectors, JPL, orbit planes). No catalogued asteroid crosses the three paths, and no copy of a bright catalogued object was found. **Worker E found it from the ground** in DECam images of three nights in January and February 2019, by a rule written first (`results/followup/s0009_313_693.md` on `survey-e`; the lead's table: A19, confirmed from the ground). Neither of us had read the other's result. My TESS orbit, pushed before I saw E's four places, passes 6 to 7" from them, a third of a pixel. One orbit fits the three sectors and the four places (chi2 18 for 20): a 245 au (243 to 248), e 0.918, tilt 108.24 deg, closest approach 20.08 au. Weak points: no DECam night was wholly blind (E's words), and no independent session has reviewed it. DECam images of eight nights in March 2023 (180 and 240 s) cover its place to about 2"; I listed them and opened none (`results/part-c/images_n.csv`).
+1. **One object in four TESS sectors: S9 1-1 fast (313, 693), z 9.9; S35 2-3 fast (1375, 540), z 11.3; S62 2-4 fast (371, 1676), z 16.6; S89 2-1 fast (926, 972), z 14.7.** The three later places were written and pushed before their fields were loaded; the last two peaks lie 1 and 0.5 px from the written places, with the predicted speeds. In S35, S62 and S89 it is the only forward fast peak over 7.5. **Worker E found it from the ground** in DECam images of three nights in January and February 2019, by a rule written first (`results/followup/s0009_313_693.md` on `survey-e`; the lead's table: A19, confirmed from the ground). Neither of us had read the other's result. My orbit from three sectors, pushed before I saw E's four places, passes 6 to 7" from them, a third of a pixel. One orbit fits the four sectors (chi2 1.9 for 11) and also the four places (chi2 22 for 26): a 244 au (242 to 246), e 0.918, tilt 108.24 deg, closest approach 20.09 au, all against the center of mass; V 21.8 to 21.4. No known object was found for it (session K for S9, S35 and S62, worker E's lists, orbit planes). Weak points: no DECam night was wholly blind (E's words), no independent session has reviewed it, and JPL did not answer for the S89 place. DECam images of March 2018 and of eight nights in March 2023 cover its place; I listed them and opened none (`results/part-c/images_n.csv`).
 2. **A reported object found again in two sectors, blind: S5 1-1 slow (697, 1203), z 8.8, and S32 1-1 slow (696, 1275), z 8.7,** the second in a box written first. Very probably GCT0028 of G. Cerati, at V about 22.2. I first wrote it down as a link without a match; that is corrected in `NOTES-N.md`.
 
 ## Fields done
 
-**7 CCD-sectors of `FIELDS.csv` (part C, and S32 1-1 of part B), 942 square degrees** summed over sectors, 862 square degrees of different sky (from the pointing in the images). Another 6 second-epoch fields, 807 square degrees, are counted apart, because they were chosen for peaks already seen.
+**7 CCD-sectors of `FIELDS.csv` (part C, and S32 1-1 of part B), 942 square degrees** summed over sectors, 862 square degrees of different sky (from the pointing in the images). Another 7 second-epoch fields, 941 square degrees, are counted apart, because they were chosen for peaks already seen.
 
 Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of planted objects of V 20.5 in three speed groups (6 to 10, 10 to 14, 14 to 18 px/day; slow: 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "50% limit" is the V at which half of the planted objects are found: the full blind test of Sector 22 camera 1 CCD 4 scaled by that S/N. It is an estimate, not a blind test in each field. "Known" counts listed objects brighter than V 22 that were on the CCD for more than 14 days, and how many came out at z 7.5 or more.
 
@@ -49,10 +49,12 @@ Counts are forward:reversed after cuts. "S/N at V 20.5" is the median S/N of pla
 | S35 2-3 | slow | 9:9 | 2:0 | 1:0 | 0:0 | 0:0 | 18 / 29 / 39 | 21.6 / 21.9 / 22.0 | 0 of 0 | no |
 | S62 2-4 | fast | 74:76 | 6:7 | 1:0 | 1:0 | 1:0 | 39 / 44 / 46 | 22.4 / 22.4 / 22.4 | 0 of 0 | no |
 | S62 2-4 | slow | 6:7 | 0:0 | 0:0 | 0:0 | 0:0 | 27 / 40 / 46 | 22.0 / 22.2 / 22.2 | 0 of 0 | no |
+| S89 2-1 | fast | 111:116 | 18:13 | 1:1 | 1:0 | 1:0 | 30 / 36 / 36 | 22.1 / 22.2 / 22.1 | 0 of 0 | no |
+| S89 2-1 | slow | 18:16 | 2:4 | 0:0 | 0:0 | 0:0 | 19 / 31 / 42 | 21.6 / 22.0 / 22.1 | 0 of 0 | no |
 
-**1 to 6 px/day, 6 fields:** 210:218 at 6.5, 57:52 at 7, 13:17 at 7.5, 4:4 at 8, 3:0 at 9. Median 50% limits 21.57 / 21.89 / 22.03. Known objects found 3 of 32.
+**1 to 6 px/day, 7 fields:** 228:234 at 6.5, 59:56 at 7, 13:17 at 7.5, 4:4 at 8, 3:0 at 9. Median 50% limits 21.59 / 21.92 / 22.07. Known objects found 3 of 32.
 
-**6 to 18 px/day, 3 fields:** 164:151 at 6.5, 18:16 at 7, 6:0 at 7.5, 5:0 at 8, 4:0 at 9. Median 50% limits 22.12 / 22.15 / 22.22. Known objects found 2 of 3.
+**6 to 18 px/day, 4 fields:** 275:267 at 6.5, 36:29 at 7, 7:1 at 7.5, 6:0 at 8, 5:0 at 9. Median 50% limits 22.10 / 22.16 / 22.19. Known objects found 2 of 3.
 
 ## Forward peaks with z of 7.5 or more and no known object in the pipeline's own list
 
@@ -61,13 +63,14 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | Field | Range | x, y | BTJD | RA, Dec (deg) | vx, vy | px/day | delta au | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | S37 1-2 | fast | 375.5, 1525.5 | 2319.939 | 197.3142 -30.5116 | -12.22, -0.99 | 12.3 | 17.8 | 23.4 | 21.6 | 0.93 | **Second sector of the S11 1-4 fast peak (z 27.0)**, in the box written before loading; the lead found it too and follows it up. Joint orbit backward, i 151 deg. No known object (session K) |
-| S62 2-4 | fast | 371.2, 1676.5 | 3001.303 | 140.4954 -28.1301 | 8.60, 2.03 | 8.8 | 22.0 | 16.6 | 22.1 | 0.94 | **Third sector of the S9 1-1 + S35 2-3 link, at the place written before loading** (1 px off). One orbit fits all three: chi2 1.04 for 7 **Seen in DECam on three nights of 2019 by worker E.** |
+| S62 2-4 | fast | 371.2, 1676.5 | 3001.303 | 140.4954 -28.1301 | 8.60, 2.03 | 8.8 | 22.0 | 16.6 | 22.1 | 0.94 | **Third sector of the S9 1-1 + S35 2-3 link, at the place written before loading** (1 px off). One orbit fits all three: chi2 1.04 for 7 **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
+| S89 2-1 | fast | 926.3, 972.0 | 3732.544 |   | -9.24, -2.40 | 9.5 | 20.9 | 14.7 | 22.0 | 0.90 | **Fourth sector of the S9 1-1 + S35 2-3 + S62 2-4 object, half a pixel from the place written before loading, with the predicted speed.** All eight segments positive. One orbit fits all four sectors (chi2 1.9 for 11) and worker E's three DECam nights |
 | S20 1-1 | slow | 331.0, 364.0 | 1855.699 | 127.0036 47.4984 | 4.60, 0.20 | 4.6 | 30.7 | 12.3 | 22.1 | 0.88 | **Known: P9c0002** (SkyDex, December 2026). Its published place at BTJD 1855.71 is 0.1 px from this track (session K, 13:36 UTC). Found blind here. Not our find |
-| S35 2-3 | fast | 1375.1, 540.1 | 2267.487 | 147.6752 -22.1004 | 8.37, 2.02 | 8.6 | 22.5 | 11.3 | 22.4 | 0.89 | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** |
+| S35 2-3 | fast | 1375.1, 540.1 | 2267.487 | 147.6752 -22.1004 | 8.37, 2.02 | 8.6 | 22.5 | 11.3 | 22.4 | 0.89 | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
 | S20 1-1 | slow | 534.1, 725.0 | 1855.699 | 124.6108 45.9931 | 3.81, 0.14 | 3.8 | 36.2 | 10.6 | 22.5 | 0.92 | Star-like, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1"/day toward 287 deg. Session K: no firm match (weak: GCT0463). **MIT found TESS TNO-3 on this CCD (38.6 au), and this path fits 36.2 au, so it is probably that object**; the paper gives no position |
 | S32 1-1 (part B) | fast | 678.6, 1219.7 | 2187.240 | 64.5470 -1.8774 | -17.76, 2.89 | 18.0 | 4.2 | 10.5 | 22.4 | 0.86 | **Star-like, steady growth, all parts positive.** Best distance 4.2 au from TESS, so about where the Trojans of Jupiter are. JPL lists 13 or more asteroids within 0.4 deg, none seen with a like motion. Session K (17:15 UTC): nothing known. Crossing asteroids give no more than a tenth of its height. Open |
 | S34 1-4 | slow | 1145.5, 1993.6 | 2241.444 | 118.3475 3.3039 | 3.56, 0.20 | 3.6 | 42.8 | 10.0 | 22.5 | 0.69 | **Fits one orbit with S7 1-4 slow (336, 1813)** z 11.3 (session P: r 42.4, a 43.6, e 0.03, i 26.0), in the box written before loading. **Very probably TESS TNO-8** of Han et al. 2026 (a 43.9, e 0.10, i 25.9, r 42.2), so already published |
-| S9 1-1 | fast | 313.4, 692.8 | 1556.047 | 152.5241 -16.2913 | -7.93, -1.90 | 8.2 | 22.1 | 9.9 | 22.6 | 0.90 | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** |
+| S9 1-1 | fast | 313.4, 692.8 | 1556.047 | 152.5241 -16.2913 | -7.93, -1.90 | 8.2 | 22.1 | 9.9 | 22.6 | 0.90 | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
 | S32 1-1 (part B) | fast | 833.4, 1267.9 | 2187.240 | 65.3780 -1.4977 | -11.50, 1.88 | 11.7 | 12.8 | 9.1 | 21.4 | 0.87 | Drop: smeared, gains when something bright crosses |
 | S32 1-1 (part B) | fast | 1962.3, 209.2 | 2187.240 | 72.6660 -6.6373 | -13.68, 0.87 | 13.7 | 13.5 | 9.0 | 20.4 | 0.87 | Drop: smeared, gains in two short bursts |
 | S32 1-1 (part B) | slow | 645.9, 515.0 | 2187.251 | 64.9593 -5.8233 | -2.84, 0.14 | 2.8 | 52.3 | 8.9 | 22.9 | 0.84 | **NSC0499, a reported object** at its own place (1.1 px, session K) |
@@ -186,6 +189,7 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 | S43 4-2 | slow | 1059.4, 2017.7 | 2486.545 | -1.03, 0.22 | 1.0 | 25.7 | 7.7 | 22.5 | 0.89 | Probably chance or star residue: 4 forward against 10 reversed here |
 | S8 1-2 | slow | 1260.3, 1151.8 | 1529.712 | 3.74, 0.22 | 3.7 | 54.1 | 7.6 | 22.8 | 0.86 | Uneven: two single bins of S/N 10 and 6 |
 | S45 4-2 | slow | 339.9, 695.9 | 2538.067 | -1.32, -1.29 | 1.8 | 19.6 | 7.6 | 22.4 | 0.85 | Stretched along the detector column, near a bright star |
+| S89 2-1 | fast | 1249.6, 259.0 | 3732.544 | 8.93, 2.16 | 9.2 | 12.9 | 7.6 | 22.5 | 0.96 |  |
 | S43 4-3 | slow | 779.2, 1080.6 | 2486.544 | 2.74, 0.90 | 2.9 | 22.3 | 7.5 | 22.5 | 0.90 | Probably chance: crowded field, 5 forward against 6 reversed |
 | S8 1-2 | fast | 1703.1, 1758.9 | 1529.709 | 11.32, -2.55 | 11.6 | 9.2 | 7.5 | 22.7 | 0.89 | Looks like a point source with steady growth: what chance can give at this level. Two faint asteroids cross its path for 0.1 days |
 | S43 4-2 | slow | 1026.4, 672.5 | 2486.545 | -1.05, 2.35 | 2.6 | 26.9 | 7.5 | 22.5 | 0.86 | Probably chance or star residue: 4 forward against 10 reversed here |
@@ -194,7 +198,7 @@ Each is a peak from one sector unless the note says more. V assumes V - T = 0.65
 
 ## Claimed but not finished
 
-S89 2-1.
+None.
 
 ## Problems
 
@@ -212,13 +216,13 @@ S89 2-1.
 
 The tables give V from the light in the stack, without a correction for light that the star removal takes away. The V in "Main results" comes from the S/N of planted objects in the same field. For fast peaks the first is about 0.7 mag fainter. Both assume V - T = 0.65.
 
-**Check on known objects (18:37 UTC, all result files on all branches):** for known objects found blind, V from planted objects minus the listed V is -0.01 mag in the middle for 68 fast matches of z 7.5 to 12 (68% between -0.46 and +0.31), and -0.28 for 172 slow ones (-0.58 to -0.03). Only found objects count, which favors bright moments. So the scale of the planted objects agrees with the catalogs, and the V in the tables is too faint. Worker E's DECam magnitudes of the three-sector object (r 22.1 to 22.4, called rough there) are about 0.6 mag fainter than my V 21.9 would give. In the same DECam images the known object 2026 BS14, listed at V 21.7, has the same S/N (12.5, 16.2, 12.1 against 15.8, 13.3, 12.6), so I trust the catalog scale more.
+**Check on known objects (18:37 UTC, all result files on all branches):** for known objects found blind, V from planted objects minus the listed V is -0.01 mag in the middle for 68 fast matches of z 7.5 to 12 (68% between -0.46 and +0.31), and -0.28 for 172 slow ones (-0.58 to -0.03). Only found objects count, which favors bright moments. So the scale of the planted objects agrees with the catalogs, and the V in the tables is too faint. Worker E's DECam magnitudes of the four-sector object (r 22.1 to 22.4, called rough there) are about 0.6 mag fainter than my V 21.9 would give. In the same DECam images the known object 2026 BS14, listed at V 21.7, has the same S/N (12.5, 16.2, 12.1 against 15.8, 13.3, 12.6), so I trust the catalog scale more.
 
 ## Not checked
 
 - Known objects beyond the pipeline's own list. Session K does that (`KNOWN.csv` on `known-desk`); its answers are in the notes where I have them.
-- No independent stack was made and no ground image was looked at by me for any peak. The orbit of the three-sector object was fitted with session P's code and with one of my own; both use the same peaks. The other links are quoted from session P and the lead.
-- For the three-sector object: the DECam images themselves (I took worker E's four places as they stand and measured nothing again); how often chance would give the TESS links (the ground images make this less important; session P and `safeguards` count it for pairs); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`); the true error of a TESS point (I assumed 4.2").
+- No independent stack was made and no ground image was looked at by me for any peak. The orbit of the four-sector object was fitted with session P's code and with one of my own; both use the same peaks. The other links are quoted from session P and the lead.
+- For the four-sector object: the DECam images themselves (I took worker E's four places as they stand and measured nothing again); how often chance would give the TESS links (the ground images make this less important; session P and `safeguards` count it for pairs); copies of a source inside the camera in the pixels (I tested only the catalogued objects brighter than V 17, `results/part-c/copy_n.json`); the true error of a TESS point (I assumed 4.2").
 - The 50% limits are scaled from one field of the lead. I made no blind test in my own fields.
 - Speeds under 1 and over 18 pixels per day; objects that were not on the CCD at the middle of the sector; objects closer than 4.5 au to TESS. Orbits that go backward around the Sun are not in the grid: beyond about 13 au most are caught by a forward path, nearer ones are not searched. Very bright stars leave holes that I did not map.
 - Peaks between z 6.5 and 7.5 are listed in the result files. I looked at none of them one by one, except those in a box of the linker.

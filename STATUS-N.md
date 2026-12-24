@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 18:45 UTC. 13 fields finished. **FOURTH SECTOR: S89 2-1 (926, 972), z 14.7 before cuts, half a pixel from the place pushed at 18:03 and with the predicted speed.** A19 now has S9, S35, S62 and S89 by me and three DECam nights of 2019 by worker E. Cuts and the orbit of all follow in minutes. SURVEY-N.md is final but for this field.
+Updated 18:57 UTC. 14 fields finished. **SURVEY FINISHED, all fields done. A19 is in a fourth sector: S89 2-1 (926, 972), z 14.7, half a pixel from the place pushed before loading.** S9, S35, S62 and S89 by me, three DECam nights of 2019 by worker E, one orbit for all: closest approach 20.09 au, a 244 au, tilt 108.24 deg. For E, G and A: places for ground images of 2018 and March 2023 under HAND-OVER below. The second link is the reported object GCT0028.
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -313,6 +313,28 @@ So the planted scale agrees with the catalogs for fast peaks, and gives values a
 
 It is the highest forward peak in the 40 of 64 tiles searched so far; the next one is z 7.4, and the highest reversed one is z 7.7. The cuts, the reference time and the orbit of all four sectors follow. The z is a little lower than the 15 I wrote; the rule asks for 6.5.
 
+## S89 2-1 finished: the fourth sector of A19 (18:57 UTC)
+
+**The rule written at 18:03 UTC is met on every point.**
+
+| | Rule and prediction (18:03 UTC, a71a3a2d, before loading) | Result |
+|---|---|---|
+| Peak | forward, fast, z 6.5 or more after the cuts | z 14.7, passes all cuts |
+| Place at BTJD 3732.54 | 926.5 (925.7 to 927.2), 971.6 (969.9 to 973.3); within 6 px | 926.3, 972.0: **0.5 px off** |
+| Speed (px/day) | -9.22, -2.41; within 0.5 | -9.24, -2.40 |
+| One bound orbit for all four sectors | probability above 0.001 | chi2 1.9 for 11, probability 0.999, bound |
+
+- It is the only forward peak over 7.5 in the field. Counts after cuts, forward and reversed: fast 111 and 116 at 6.5, 18 and 13 at 7, 1 and 1 at 7.5 (the reversed one is z 7.7); slow 18 and 16, 2 and 4, 0 and 0.
+- Picture: like a point source in all six parts, steady growth through the sector. All eight segments positive (3.6 to 6.7), odd and even bins 12.3 and 12.6, first and second half 11.6 and 9.1. Shape 0.90.
+- I wrote "z 15 or more"; 14.7 is a little less.
+- **All four sectors, session P's code:** a 252, e 0.920, tilt 108.23 deg, closest approach 20.07 au (against the Sun, March 2019).
+- **Four sectors and worker E's four DECam places, own code:** chi2 22.4 for 26 degrees of freedom. Against the center of mass, 95% ranges: a 244.4 au (242.3 to 246.4), e 0.918 (0.917 to 0.918), tilt 108.242 deg (108.240 to 108.244), node 350.122 deg, perihelion direction 260.82 deg (260.77 to 260.86), closest approach 20.09 au (20.08 to 20.10). The largest TESS miss is 11.9" (0.6 px). The ranges assume 4.2" for a TESS point, which is my estimate.
+- JPL's list of asteroids near the place did not answer (three timeouts between 18:54 and 18:56 UTC). **Not checked there.**
+
+Places from the Earth, 0 h UTC, with 1-sigma errors: 2025-03-06 RA 131.2906, Dec -34.2051 (2"); 2026-03-01 RA 126.4786, Dec -37.3411 (4" x 3"); **2026-12-24 RA 125.8211, Dec -40.2529 (4" x 5")**. The object is a southern target now, near V 21.3 on the catalog scale.
+
+One TESS object in four sectors over six years, each later place written before its field was loaded, and three ground nights found by another session. What is still missing: a review by a session that did none of this work, a ground night far from 2019, and a full check of known objects at the S89 place. Nothing was sent to anyone.
+
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
 
@@ -341,11 +363,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 inj
 | S32 1-1 | slow | 15 / 13 / 11 | 7 / 3 / 0 | 23 35 42 | 21.8 22.1 22.1 | 2 of 2 | 3.0 |  |
 | S62 2-4 | fast | 74 / 6 / 1 | 76 / 7 / 0 | 39 44 46 | 22.4 22.4 22.4 | 0 of 0 | 15.2 |  |
 | S62 2-4 | slow | 6 / 0 / 0 | 7 / 0 / 0 | 27 40 46 | 22.0 22.2 22.2 | 0 of 0 | 3.8 |  |
+| S89 2-1 | fast | 111 / 18 / 1 | 116 / 13 / 1 | 30 36 36 | 22.1 22.2 22.1 | 0 of 0 | 46.8 |  |
+| S89 2-1 | slow | 18 / 2 / 0 | 16 / 4 / 0 | 19 31 42 | 21.6 22.0 22.1 | 0 of 0 | 3.4 |  |
 
 - Sum, fast, 7 fields, at 6.5 / 7 / 7.5 / 8: forward 344 / 51 / 19 / 8, reversed 287 / 22 / 2 / 0
 - Sum, slow, 7 fields, at 6.5 / 7 / 7.5 / 8: forward 65 / 32 / 26 / 25, reversed 38 / 7 / 1 / 0
-- Sum, slow, 6 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 210 / 57 / 13 / 4, reversed 218 / 52 / 17 / 4
-- Sum, fast, 3 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 164 / 18 / 6 / 5, reversed 151 / 16 / 0 / 0
+- Sum, slow, 7 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 228 / 59 / 13 / 4, reversed 234 / 56 / 17 / 4
+- Sum, fast, 4 second-epoch fields (kept out of the pooled counts), at 6.5 / 7 / 7.5 / 8: forward 275 / 36 / 7 / 6, reversed 267 / 29 / 1 / 0
 
 ## Peaks at z >= 7.5
 One sector each: these are peaks. "Known" is the pipeline's own list (`search/known.py`); the full check belongs to session K (`KNOWN.csv` on `known-desk`). V assumes V - T = 0.65.
@@ -378,7 +402,7 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S47 1-4 | fast | fwd | 284.1, 685.9 | 2593.38 | -12.77, 0.55 | 6.9 | 7.7 | 22.5 | 0.92 | - | Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance |
 | S47 1-4 | slow | fwd | 2029.2, 444.4 | 2593.39 | -3.68, 0.28 | 39.5 | 26.0 | 20.5 | 0.90 | (20000) Varuna V 20.3 |  |
 | S47 1-4 | slow | fwd | 1297.1, 616.8 | 2593.39 | -4.58, 0.01 | 31.3 | 24.4 | 21.0 | 0.96 | (523655) 2011 VJ24 V 20.9 |  |
-| S9 1-1 | fast | fwd | 313.4, 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 9.9 | 22.6 | 0.90 | - | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** |
+| S9 1-1 | fast | fwd | 313.4, 692.8 | 1556.05 | -7.93, -1.90 | 22.1 | 9.9 | 22.6 | 0.90 | - | **Linked with S35 2-3 (1375, 540), z 11.3, in the box written before that field was loaded** (below). Star-like, even in both orbits (S/N 7.0 and 7.0), all eight segments positive. No known object (session K, 15:09 UTC). No catalogued asteroid to V 22.5 crosses its path. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
 | S9 1-1 | fast | fwd | 596.4, 1829.7 | 1556.05 | -17.94, -3.01 | 7.1 | 7.7 | 21.5 | 0.83 | - | Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px |
 | S9 1-1 | fast | fwd | 1352.9, 1163.4 | 1556.05 | -17.17, 1.18 | 4.7 | 7.7 | 22.8 | 0.88 | - | **Drop: asteroid (32451) 2000 SP25, V 19.3, lies on the path for 0.6 days** near day 1562 and gives most of the S/N |
 | S9 1-1 | fast | fwd | 932.3, 1085.5 | 1556.05 | -16.98, -1.22 | 4.7 | 7.5 | 22.8 | 0.94 | - | An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance |
@@ -416,7 +440,7 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S5 1-1 | slow | fwd | 587.6, 109.9 | 1450.99 | -3.28, -0.02 | 50.2 | 14.4 | 22.3 | 0.91 | (523645) 2010 VK201 V 21.7 |  |
 | S5 1-1 | slow | fwd | 697.3, 1203.0 | 1450.99 | -4.80, 0.19 | 31.0 | 8.8 | 22.7 | 0.94 | - | **Very probably GCT0028, reported by G. Cerati** (named first by worker E). Found again in S32 1-1 (696, 1275) in a box written before loading |
 | S5 1-1 | slow | fwd | 415.7, 979.7 | 1450.99 | -4.05, 0.01 | 36.1 | 8.1 | 22.7 | 0.90 | - | Star-like. Probably GCT0264, a reported object (worker E, 0.6 px; session K calls it weak) |
-| S35 2-3 | fast | fwd | 1375.1, 540.1 | 2267.49 | 8.37, 2.02 | 22.5 | 11.3 | 22.4 | 0.89 | - | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** |
+| S35 2-3 | fast | fwd | 1375.1, 540.1 | 2267.49 | 8.37, 2.02 | 22.5 | 11.3 | 22.4 | 0.89 | - | **Second sector of S9 1-1 (313, 693), z 9.9.** The only fast peak of 7.5 or more in this field. One orbit fits both: chi2 0.9 for 3, r 25.1 au, i 108 deg. JPL lists nothing with a like motion there. Session P gives the grade. **Seen a third time in S62 2-4 (371, 1676), z 16.6** **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
 | S35 2-3 | slow | fwd | 869.4, 1272.7 | 2267.49 | 2.74, 0.20 | 55.3 | 7.7 | 22.5 | 0.90 | - | Uneven: most growth in two steps, stretched along the column. Probably chance |
 | S32 1-1 | fast | fwd | 678.6, 1219.7 | 2187.24 | -17.76, 2.89 | 4.2 | 10.5 | 22.4 | 0.86 | - | **Star-like, steady growth, all parts positive.** Best distance 4.2 au from TESS, so about where the Trojans of Jupiter are. JPL lists 13 or more asteroids within 0.4 deg, none seen with a like motion. Session K (17:15 UTC): nothing known. Crossing asteroids give no more than a tenth of its height. Open |
 | S32 1-1 | fast | fwd | 1962.3, 209.2 | 2187.24 | -13.68, 0.87 | 13.5 | 9.0 | 20.4 | 0.87 | - | Drop: smeared, gains in two short bursts |
@@ -435,4 +459,6 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S32 1-1 | slow | fwd | 1380.6, 499.5 | 2187.25 | -6.06, 0.31 | 22.2 | 8.1 | 22.5 | 0.87 | 2014 UY224 V 22.4 |  |
 | S32 1-1 | slow | fwd | 559.6, 330.4 | 2187.25 | -4.00, 0.18 | 40.2 | 8.0 | 22.9 | 0.91 | - | **NSC0685, a reported object** at its own place (1.4 px, session K) |
 | S32 1-1 | slow | fwd | 1135.7, 1290.5 | 2187.25 | -5.54, -0.80 | 23.2 | 7.5 | 22.8 | 0.90 | - | Star-like, at the threshold. No match in session K's lists; S5 1-1 holds 87% of its orbits and shows nothing: unexplained |
-| S62 2-4 | fast | fwd | 371.2, 1676.5 | 3001.30 | 8.60, 2.03 | 22.0 | 16.6 | 22.1 | 0.94 | - | **Third sector of the S9 1-1 + S35 2-3 link, at the place written before loading** (1 px off). One orbit fits all three: chi2 1.04 for 7 **Seen in DECam on three nights of 2019 by worker E.** |
+| S62 2-4 | fast | fwd | 371.2, 1676.5 | 3001.30 | 8.60, 2.03 | 22.0 | 16.6 | 22.1 | 0.94 | - | **Third sector of the S9 1-1 + S35 2-3 link, at the place written before loading** (1 px off). One orbit fits all three: chi2 1.04 for 7 **Seen in DECam on three nights of 2019 by worker E.** **Also in S89 2-1 (926, 972), z 14.7.** |
+| S89 2-1 | fast | fwd | 926.3, 972.0 | 3732.54 | -9.24, -2.40 | 20.9 | 14.7 | 22.0 | 0.90 | - | **Fourth sector of the S9 1-1 + S35 2-3 + S62 2-4 object, half a pixel from the place written before loading, with the predicted speed.** All eight segments positive. One orbit fits all four sectors (chi2 1.9 for 11) and worker E's three DECam nights |
+| S89 2-1 | fast | rev | 1249.6, 259.0 | 3732.54 | 8.93, 2.16 | 12.9 | 7.6 | 22.5 | 0.96 | - |  |
