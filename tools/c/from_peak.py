@@ -2,8 +2,8 @@
 
 From a folder that holds `search/`:  python .../tools/c/from_peak.py FIELD_DIR MODE THRESHOLD > tracks.json
 Forward peaks only. The path is the one the search summed; it is reduced to a line because distance and speed
-trade off inside one sector. Errors (position arcsec, rate arcsec/day): 5 and 1.0 below z 7.5, 4 and 0.8 above,
-from 338 recovered injections in S19 1-2 (measure_errors.py). They cover 68% of cases with some margin.
+trade off inside one sector. Errors (position arcsec, rate arcsec/day): 5 and 0.8 below z 7.5, 4 and 0.5 from there to 12,
+3 and 0.3 above, from 387 recovered injections in S19 1-2 (measure_errors.py), with some margin for the star positions.
 """
 import json, sys
 from pathlib import Path
@@ -23,10 +23,13 @@ class Small:
 
 
 def convert(F, h, sigma=None):
-    sigma = sigma or ((5.0, 1.0) if h["z"] < 7.5 else (4.0, 0.8))
+    sigma = sigma or ((5.0, 0.8) if h["z"] < 7.5 else (4.0, 0.5) if h["z"] < 12 else (3.0, 0.3))
     from search import geom
-    T = geom.Tile(F.w, h["x"], h["y"], F.t, F.obs, F.tref)
+    # delta, va, vb are in the frame of the tile that produced the peak; x, y is added afterwards
+    T = geom.Tile(F.w, h["tx"] + 128, h["ty"] + 128, F.t, F.obs, F.tref)
     q = T.path(h["delta"], h["va"], h["vb"]) + [h["x"], h["y"]]
+    if np.abs(q[[0, -1]] - np.array(h["ends"])).max() > 0.1:
+        raise ValueError(f"path does not end where the search says: {q[[0, -1]].round(1).tolist()} and {h['ends']}")
     s = F.w.all_pix2world(q, 0); u = link.unit(s[:, 0], s[:, 1])
     tb = F.t + 2457000.0                                          # barycentre, undone on the next line
     ts = tb - (ephem.tess(tb) * T.n).sum(1) / link.C

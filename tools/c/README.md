@@ -63,20 +63,29 @@ pairs tried, and ask for a third sector or a ground image.
 **4. Prediction (`test_predict.py`).** Input positions at 5 arcsec. From one sector to the next the cloud is
 0.03 x 0.01 deg and holds the truth. Over years it is 9 to 36 deg long, too wide to search without a second track.
 
-**5. Errors of pipeline tracks (`measure_errors.py`).** 500 injections (V 20.5 to 22.5) in S19 1-2, commit 940a6c3; 338 matched
+**5. Errors of pipeline tracks (`measure_errors.py`).** 500 injections (V 20.5 to 22.5) in S19 1-2, commit b485d0f; 387 matched
 among those on the CCD at least 70% of the time. Recovered minus true, per axis:
 
 | z | n | position, arcsec: 68%, 95% | rate, arcsec/day: 68%, 95% |
 |---|---|---|---|
-| 6 to 7.5 | 21 | 3.7, 10.3 | 0.87, 1.91 |
-| 7.5 to 9 | 36 | 2.7, 5.9 | 0.55, 1.32 |
-| 9 to 12 | 49 | 1.9, 5.2 | 0.59, 1.64 |
-| 12 to 20 | 120 | 1.6, 3.0 | 0.52, 1.29 |
-| 20 to 60 | 112 | 1.3, 2.6 | 0.58, 1.64 |
+| 6 to 7.5 | 28 | 4.3, 11.3 | 0.51, 1.61 |
+| 7.5 to 9 | 42 | 2.7, 5.8 | 0.38, 0.78 |
+| 9 to 12 | 66 | 1.9, 3.6 | 0.29, 0.54 |
+| 12 to 20 | 130 | 1.3, 2.9 | 0.19, 0.47 |
+| 20 to 60 | 121 | 0.9, 1.9 | 0.12, 0.25 |
 
-Matches further off than 5 px or 0.8 px/day were not counted, so the tails are cut there.
-`from_peak.py` turns pipeline peaks into tracks and uses 5 arcsec and 1.0 arcsec/day below z 7.5, 4 and 0.8 above.
-The Bienor peak of S19 1-2 links with JPL positions in Sectors 60 and 86; the other nine peaks above z 7.4 do not.
+Matches further off than 5 px or 0.8 px/day were not counted, so the tails are cut there. Below z 7.5 the tails are
+wide: some right pairs will fail the fit. `from_peak.py` uses 5 arcsec and 0.8 arcsec/day below z 7.5, 4 and 0.5 up to 12, 3 and 0.3 above.
+
+**Correction, 10:15 UTC.** Until then `from_peak.py` built the path in the frame of the peak instead of the tile centre
+(`NOTE-FOR-C-frame.md`; the note is right). Rate errors came out near 0.55 arcsec/day at every z. Now every converted
+path is compared with the ends the search saved, and an error is raised over 0.1 px. All 1466 peaks of S19 1-2 pass.
+Against JPL, with the peak off its tile centre by (dx, dy) px:
+
+| Object | dx, dy | position error, arcsec | rate error, arcsec/day |
+|---|---|---|---|
+| Bienor | 60, -99 | 0.1, -1.0 | 0.00, -0.29 |
+| 2006 UX184 | 47, -37 | -2.1, -2.6 | -0.45, -0.41 |
 
 ## Limits
 - Errors must be honest. Errors that are too small lose right pairs, as the Chiron test showed.
