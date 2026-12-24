@@ -1,0 +1,35 @@
+Thu Dec 24 14:39:36 UTC 2026 REVIEW RULES, independent reviewer of worker E's four claims. Written before any pixel or catalogue row of the images named here was read by me. I have seen only exposure lists (names, dates, filters, exposure times), the records, and one used image (DECam 862704-S6, 2019-06-06 g) to learn the file format.
+Orbits: my own code (/root/work/rev/orb.py, copy to be put in results/followup/code_review_e/): Sun, 8 planets and Pluto from DE440s, RK4 4-day steps, light time, topocentric CTIO; TESS position from JPL Horizons. Fit to the record's DECam positions plus the TESS track (12 arcsec per point). For claim 4 the record's final state vector, moved with my integrator, seen from Palomar.
+
+CLAIM 1, S13 1-3 (868.5, 1928.2). Unused image: DECam c4d_240627_082155 z 90 s (Legacy viewer ls-dr11 decam-1306330-N25), mid-exposure MJD 60488.34907.
+ Predicted place RA 306.87878 Dec -37.84293, 1 sigma 0.14 x 0.09 arcsec, PA 79. Expected z 21.5 to 22.0 (record: z 21.77 in 2022).
+ PASS: a star-like source (width within 30% of the stars) with S/N >= 5 within 0.6 arcsec of the place (3 sigma plus 0.2 arcsec for the star tie), and S/N < 3.5 at that place in the Legacy DR10 stacked image or in at least 2 single images of other nights.
+ FAIL: the place is on good pixels, the image reaches z 22.0 at 5 sigma (my own measure on stars), and no peak of S/N >= 3.5 lies within 1.0 arcsec.
+ NO TEST: gap, masked pixels, a fixed source within 1.5 arcsec, or depth short of z 22.0 with no source.
+
+CLAIM 2, S13 1-3 (994.7, 1995.3). No unused DECam image at a clean place is in the viewer (checked by list: 2014, 2015, 2017, 2018, 2022 to 2024 exposures are not served). The only unused one is c4d_190808_005533 i 90 s (ls-dr10 decam-883910-N24), MJD 58703.03910, which the record set aside because a saturated star lies 3 arcsec away.
+ Predicted place RA 291.14772 Dec -39.39506, 1 sigma 0.07 x 0.03 arcsec. Expected i 21.35 (0.4 either way).
+ Method fixed now: subtract the star by turning the image 180 degrees about the star's centre; noise from the scatter of the same measure at 24 places on the ring of equal distance from the star (leaving out bleed columns and the mirror place).
+ PASS: S/N >= 5 on that ring-based noise within 0.5 arcsec of the place, magnitude within 0.5 of i 21.35, and the mirror place does not show an equal negative or positive source.
+ FAIL: the ring noise gives a 5 sigma depth of i 21.6 or deeper and S/N < 3 at the place.
+ NO TEST: place on saturated or bleed pixels, or ring depth short of i 21.6 with no source. I expect "no test" to be likely.
+
+CLAIM 3, S13 1-3 (1527.8, 1959.3). The record has no test of an unused image. Three tries, each counted separately:
+ 3a pixels: c4d_191005_012548 i 90 s (ls-dr10 decam-900655-S14), MJD 58761.06010: RA 286.45740 Dec -39.42794, 1 sigma 10.1 x 1.9 arcsec, PA 63 (major axis towards north-east).
+ 3b pixels: c4d_190517_072730 z 95 s (ls-dr11 decam-859064-N21), MJD 58620.31131: RA 289.58880 Dec -39.18183, 1 sigma 1.05 x 0.70 arcsec, PA 125.
+   The record says these places lie 2 and 13 arcsec off the CCD. I first compute the pixel place from the image WCS. The part of the 95% ellipse that is at least 8 pixels inside the image is searched.
+   Expected i 21.9, z 21.7 (0.5 either way; from g 23.06, r 22.15).
+   PASS: one star-like source S/N >= 5 inside the 95% ellipse (0.2 arcsec added), within the magnitude range, S/N < 3.5 there in the DR10 stack or on other nights. For 3a also: at most 2 of 50 equal ellipses shifted by 60 to 250 arcsec on the same CCD hold such a source.
+   FAIL: the whole 3 sigma ellipse is on good pixels, depth reaches the expected magnitude plus 0.5 at 5 sigma, and nothing of S/N >= 3.5 is in it. Part of the ellipse off the chip and nothing found: NO TEST.
+ 3c catalogue: NOIRLab Source Catalog DR2 single-exposure rows (Data Lab TAP, if it answers) of c4d_190517_073233 z (289.58874 -39.18187, 1.05 x 0.70), c4d_191005_012350 i (286.45739 -39.42795, 10.1 x 1.9), c4d_191009_002617 and 002817 i (286.50047 -39.39165 and 286.50048 -39.39164, 11.1 x 2.0, PA 64).
+   An exposure counts only if it has rows within 60 arcsec of the place (so the place is on a chip). PASS for an exposure: a row inside the 95% ellipse (0.3 arcsec added), magnitude within 0.6 of expected, and no row of another night within 0.7 arcsec of it. For 2019-10-09 both exposures must show it within 0.5 arcsec of each other. FAIL: the exposure covers the place, its faintest rows nearby reach the expected magnitude plus 0.5, and no row is in the 3 sigma ellipse.
+ If none of 3a to 3c can be tested, I say so; the claim then rests on the three used nights only.
+
+CLAIM 4, S7 1-4 (783.8, 1741.8), ZTF. Unused images: every ZTF difference image (IRSA list at the predicted place, g, r, i) after MJD 59373.4 (the record's fit ends at day 870). Seasons: C = MJD 59450 to 59760, D = 59815 to 60125, E = 60180 to 60490, F = 60545 to 60860. The list itself was not yet received when this was written.
+ Predicted path: the record's final state vector (epoch JD 2458503.6294 TDB), my integrator. The record gives errors of 1.8 x 1.5 arcsec in January 2025.
+ My own stack (not the record's code): cutout 150 arcsec; images with listed limiting magnitude < 19.5 or seeing > 4 arcsec dropped; at most 8 per night and filter (deepest by listed limit); each image smoothed with a Gaussian of its listed seeing; noise per image from the robust scatter of the smoothed image; pixels above 5 sigma in a single smoothed image set aside everywhere alike; fluxes to a common zero point with the listed magzp; g fluxes multiplied by 10^(0.4*0.5) to r (record: g - r 0.54); inverse-variance sum along the path. Statistic T = highest S/N within 1.5 arcsec of the path (for seasons E and F within 3 arcsec, because the error grows). Controls: the same T at the 224 places of a square grid of 8 arcsec spacing out to 56 arcsec (centre left out), so no control lies nearer than 8 arcsec.
+ PASS (decides): season C alone has at least 30 usable images, T >= 5, T above all 224 controls, and r of the stack between 21.6 and 22.7 (record: r 22.13).
+ Also reported, same rule: D, E, F and all four together. If C has fewer than 30 images, the first later season with at least 30 takes its place.
+ FAIL: at least 60 usable images in C (or its replacement), T < 3, and a source of r 22.13 put into the same cutouts at 20 clean places is found (T >= 5) at least 15 times.
+ Otherwise NO DECISION.
+ Check of my stack before trust: the same stack on the record's own seasons A and B (MJD 58703 to 59373) must show the source; and I measure the offset of the stack peak per season as normal points for my own orbit fit.
