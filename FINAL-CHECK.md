@@ -4,6 +4,8 @@
 
 **Checked at 18:49 UTC:** `REPORT.md` on `lead`, commit `b81a1ba` (18:33), and `GAIA-REPORT.md` on `gaia`, commit `6dc861d` (17:36).
 
+**Update 19:46 UTC, after the 19:45 deadline.** The last versions are `REPORT.md` at `84e1ec6` (19:25, 1,496 words) and `GAIA-REPORT.md` still at `6dc861d`. I read the changes since `b81a1ba` line by line. **The verdict below holds.** What changed in the TESS report: A16 is now listed as passed (a fourth unmatched Centaur; only two of its eight nights were repeated by a second session, and the report says so); A24 has now been reviewed by a second session; A18 and A20 images showing nothing are now stated, so small point 1 is fixed; point 2 is fixed. 15 confirmed minus 3 measured by others gives 4 Centaurs and 8 beyond Neptune, as the report says.
+
 ## Verdict
 - **`REPORT.md`: fit to read.** I found no wrong statement that matters. All ten points of my first pass on the 17:11 draft are fixed. Small points below.
 - **`GAIA-REPORT.md`: fit to read**, with one sentence to add: that no astronomer has checked it.
