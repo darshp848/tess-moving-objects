@@ -2,7 +2,7 @@
 
 Go-ahead for survey workers. Written 24 December 2026, 10:20 UTC. Gates G0 to G4 have passed (numbers in `PROTOCOL.md` and `results/part-gates/`).
 
-- **Commit to run:** `35ee0c5` on `lead` (merge it into your branch; do not change `search/`).
+- **Commit to run:** `0af6b87` (10:50 UTC; replaces `35ee0c5`; only the slow-range segment test changed, see the end of `PROTOCOL.md`; do not run finished fields again) on `lead` (merge it into your branch; do not change `search/`).
 - **Set up (once):** `python3 -m venv /home/user/venv && /home/user/venv/bin/pip install numpy scipy astropy numba matplotlib requests pandas astropy-healpix jplephem` and gcc. The C code compiles itself on first use. It needs AVX-512, 15 GB RAM and 17 GB of free disk.
 - **Command for one field**, from the repository root:
 
@@ -16,5 +16,6 @@ Go-ahead for survey workers. Written 24 December 2026, 10:20 UTC. Gates G0 to G4
 - Each field runs the fast range (6 to 18 px/day) and then the slow range (1 to 6) from the same loaded cube, and writes one JSON for each.
 - **Thresholds and cuts** are in `PROTOCOL.md`. Report every forward and reversed peak with z >= 7.5; the JSON holds those from 6.5 up. Pictures are made for the ones over 7.5.
 - **If a peak looks good** (point-like, steady running S/N, no star residue): check known objects with worker D's tool, then worker E's independent stack, and list it in `STATUS-<X>.md` with sector, camera, CCD, x, y, vx, vy, delta, z. The lead decides what is followed up in a second sector.
+- **Follow-up of good peaks: see `FOLLOWUP.md`** (assignments and recipe, 11:45 UTC).
 - **Do not** call anything a discovery. One sector gives a peak.
 - Known weak spots: objects on the CCD for less than half of the sector fail the cuts; a peak within a few px of a stronger track can be its side lobe; peaks beside saturated stars (see the picture "path on star image") are usually residue.

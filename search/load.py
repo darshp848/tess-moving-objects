@@ -80,6 +80,26 @@ def expand(g, n=32):
     return r[:, i] * (1 - f) + r[:, i + 1] * f
 
 
+_ref = {}
+
+
+def one_bin(d, b, ks):
+    if d not in _ref: _ref[d] = np.load(Path(d) / 'ref.npy'), np.lib.format.open_memmap(Path(d) / 'cube.tmp.npy', mode='r+')
+    ref, cube = _ref[d]; acc = 0; ts = []; bg = 0; nz = []
+    for key in ks:
+        info, A, _ = grab(key)
+        if A is None: continue
+        D = A - ref; g = smooth_bg(D); D -= expand(g); acc = acc + D; bg = bg + g; ts.append(info['btjd']); nz.append(float(1.4826 * np.median(abs(D[::8, ::8]))))
+    m = len(ts)
+    if not m: return b, None, len(ks)
+    cube[b] = np.clip(acc / m, -6e4, 6e4); g = bg / m
+    return b, dict(bin=b, btjd=float(np.mean(ts)), n=m, bg=float(np.median(g)), bgmax=float(g.max()), noise=float(np.median(nz))), len(ks)
+
+
+def chunk(d, todo):
+    with ThreadPoolExecutor(2) as p: return list(p.map(lambda a: one_bin(d, *a), todo))
+
+
 def main(sec, cam, ccd, hours=1.0):
     d = ROOT / f's{sec:04}_{cam}_{ccd}'; d.mkdir(parents=True, exist_ok=True)
     if (d / 'meta.json').exists(): return d
@@ -95,29 +115,15 @@ def main(sec, cam, ccd, hours=1.0):
     T = np.array([datetime.strptime(re.search(r'tess(\d{13})-', k)[1], '%Y%j%H%M%S').timestamp() / 86400 for k in keys])
     grp = np.floor((T - T[0]) / (hours / 24) + 0.25).astype(int)
     bins = [np.where(grp == g)[0] for g in np.unique(grp)]
-    cube = np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='w+', dtype='f2', shape=(len(bins), 2048, 2048))
-    lock = threading.Lock(); done = [0]; out = [None] * len(bins)
-
-    def one(b):
-        acc = 0; infos = []; bg = 0; nz = []
-        for j in bins[b]:
-            info, A, _ = grab(keys[j]); info.pop('key')
-            info['used'] = A is not None
-            if A is not None:
-                D = A - ref; g = smooth_bg(D); D -= expand(g); acc = acc + D; bg = bg + g
-                nz.append(float(1.4826 * np.median(abs(D[::8, ::8]))))
-            infos.append(info)
-        m = sum(i['used'] for i in infos)
-        if m:
-            cube[b] = np.clip(acc / m, -6e4, 6e4); g = bg / m
-            out[b] = dict(bin=b, btjd=float(np.mean([i['btjd'] for i in infos if i['used']])), n=m,
-                          bg=float(np.median(g)), bgmax=float(g.max()), noise=float(np.median(nz)))
-        with lock:
-            done[0] += len(infos)
-            if b % 25 == 0: print(f'{time.time()-t0:.0f}s frames {done[0]}/{n}', flush=True)
-        return infos
-    with ThreadPoolExecutor(8) as p: infos = list(p.map(one, range(len(bins))))
-    cube.flush(); del cube; (d / 'cube.tmp.npy').rename(d / 'cube.npy')
+    np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='w+', dtype='f2', shape=(len(bins), 2048, 2048)).flush()
+    from multiprocessing import get_context
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+    out = [None] * len(bins); done = 0; W = 4                     # 4 processes with 2 connections each
+    with ProcessPoolExecutor(W, mp_context=get_context('spawn')) as p:
+        for i, f in enumerate(as_completed([p.submit(chunk, str(d), [(b, [keys[j] for j in bins[b]]) for b in range(c, min(c + 6, len(bins)))]) for c in range(0, len(bins), 6)])):
+            for b, o, k in f.result(): out[b] = o; done += k
+            if i % 8 == 0: print(f'{time.time()-t0:.0f}s frames {done}/{n}', flush=True)
+    (d / 'cube.tmp.npy').rename(d / 'cube.npy')
     json.dump(dict(sector=sec, cam=cam, ccd=ccd, hours=hours, frames=n, seconds=time.time() - t0,
                    bins=[o for o in out if o], wcs=wcs.tostring(sep='\n')), open(d / 'meta.json', 'w'))
     print('loaded', d.name, len(bins), 'bins', f'{time.time()-t0:.0f}s', flush=True)

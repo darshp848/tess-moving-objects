@@ -63,7 +63,11 @@ def stack(psi, phi, sx, sy, pad):
     return sn, bt
 
 
+<<<<<<< HEAD
 def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 60.), clip=8., fine=None, inject=None, seed=1, skip=(0, 1), gap=0., verbose=True):
+=======
+def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 60.), clip=8., fine=None, inject=None, seed=1, verbose=True):
+>>>>>>> origin/lead
     """epos: position error radius (arcsec). evel: velocity error (arcsec/day, each axis)."""
     if fine is None:
         rows, _ = search_motion(ra, dec, mjd, rate, pa, None, days)
@@ -74,7 +78,10 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
             for x in exposures(fine[i][1], mjd - days, mjd + days): rows.setdefault((x['archive'], x['image']), x)
         rows = sorted(rows.values(), key=lambda x: x['mjd'])
     rows = [x for x in rows if x['archive'] == 'ztf']
+<<<<<<< HEAD
     rows = [x for x in rows if abs(x['mjd'] - mjd) >= gap][skip[0]::skip[1]]
+=======
+>>>>>>> origin/lead
     if len(rows) < 3: return dict(n=len(rows), note='fewer than 3 images')
     t = np.array([x['mjd'] for x in rows])
     # distances so close together that neighbours differ by at most 2 arcsec in any image

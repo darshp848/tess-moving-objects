@@ -1,6 +1,6 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 10:25 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) starts.**
+Updated 11:35 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) starts.**
 
 ## Gate results (all blind: coordinates not used by the search)
 | Gate | Result |
@@ -13,17 +13,26 @@ Updated 10:25 UTC. **Gates G0 to G4 passed. `READY.md` is out. Survey (G5) start
 
 "z" is the signal-to-noise ratio of the summed track.
 
-## Peaks that match no known object
-One sector each. They are peaks, not discoveries.
-| | Where | Speed px/day | z | Notes |
+## Completeness, final code (z >= 7.5 after cuts, 400 injections each)
+| Field | Range | 50% at V | Brightest objects found |
+|---|---|---|---|
+| S23 1-2, sparse | 6 to 18 px/day | 22.15 (22.1 / 22.3 / 22.2 by speed) | 96% |
+| S19 1-2, crowded | 6 to 18 | 21.98 (21.9 / 22.1 / 22.1) | 99% |
+| S23 1-2 | 1 to 6 | 21.84 with the old segment test, new test finds more bright ones | 92% with the new test |
+| S19 1-2 | 1 to 6 | 21.67 (21.5 below 2.7 px/day, 21.9 above) | 89% |
+
+## Peaks that match no known object (gate fields)
+| | Where | Speed px/day | z | State |
 |---|---|---|---|---|
-| 1 | S19 1-1 (1840, 1507) | 17.2 | about 11 | r 5.9 au if real; ZTF no detection (would show it in 62% of tests); no good second sector |
-| 2 | S19 1-2 (848, 803) | 6.9 | 9.1 | r about 20 au; S73 1-4 and S59 1-1 could show it |
-| 3 | S23 1-2 (729, 253) | 3.5 | 10.2 | about 40 au; follow-up started |
-| 4 | S19 1-4 (72, 1900) | 4.1 | 9.8 | follow-up to come |
+| 1 | S19 1-1 (1840, 1507) | 17.2 | 11.2 | Peak. r 5.9 au if real. ZTF no detection. No good second sector |
+| 2 | S19 1-2 (848, 803) | 6.9 | 9.1 | Peak. r about 20 au. S73 1-4 could show it, large region |
+| 3 | S23 1-2 (729, 253) | 3.5 | 10.2 | **Seen from the ground.** A blind peak in S50 fits the same orbit. The orbit then predicted the places in DECam archive images, and the object is there: 10 images, 7 nights, 2017 to 2021. a 45.69 au, e 0.16, i 27.9 deg, 42 au from the Sun, V about 22.7. No match in the lists checked. Record: `results/followup/peak3.md`. A second reviewer is trying to break it now |
+| 4 | S19 1-4 (72, 1900) | 4.1 | 9.8 | **Linked candidate.** A blind peak in S73 (z 8.5) lies in the box written down before loading and fits one orbit: a 39.2, e 0.10, i 16.8, 35 au; chance about 0.03. But S59 showed no match, which has to be explained. Ground images are being searched |
+
+"No match in the lists checked" does not mean nobody has found it. Nothing has been sent to anyone; reporting needs the owner's yes.
 
 ## This machine now
-Remaining gate runs (S19 1-1 and 1-4 fast, injections for the slow range), then second-epoch sectors for peaks 2 to 4, then part A.
+150 backward orbits as injections, then part A of `FIELDS.csv`, with pauses for second-epoch sectors.
 
 ## Hosts and machine (G0)
 4 vCPU with AVX-512, 15 GB RAM, about 60 GB disk. TESS bucket 124 MB/s. One 30-minute CCD-sector: load 1.7 min, clean 2.5, search both ways 3.5, slow range 2. All hosts in the brief answer except astroarchive.noirlab.edu (no answer).

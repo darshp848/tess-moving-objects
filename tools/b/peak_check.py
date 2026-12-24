@@ -37,9 +37,12 @@ def main():
     p.add_argument('--days', type=float, default=12); p.add_argument('--epos', type=float, default=30); p.add_argument('--evel', type=float, default=1.5)
     p.add_argument('--clip', type=float, default=8., help='drop single-image pixels above this S/N; 4.5 for a target near V 22')
     p.add_argument('--inject', type=float, help='r magnitude: put one source in each control region and report how many are found')
+<<<<<<< HEAD
     p.add_argument('--nmax', type=int, default=40, help='most images to use')
     p.add_argument('--skip', type=int, nargs=2, default=[0, 1], metavar=('K', 'N'), help='use every N-th image starting at K (independent subsets)')
     p.add_argument('--gap', type=float, default=0, help='leave out images within this many days of the reference time')
+=======
+>>>>>>> origin/lead
     p.add_argument('--dist', nargs=2, type=float, default=[4.5, 45]); p.add_argument('--list', action='store_true', help='list exposures of all archives and stop')
     a = p.parse_args(); O, T = orbits(*a.field, *a.peak, *a.dist); m = a.peak[4] + 56999.5
     if not O: sys.exit('no bound orbit')
@@ -47,7 +50,11 @@ def main():
     if a.list:
         for x in exposures(c, m - a.days, m + a.days): print(x)
         return
+<<<<<<< HEAD
     print(json.dumps(ztf_stack.run(ra[0], dec[0], m, 0, 0, a.days, a.epos, a.evel, clip=a.clip, fine=O, inject=a.inject, nmax=a.nmax, skip=a.skip, gap=a.gap)))
+=======
+    print(json.dumps(ztf_stack.run(ra[0], dec[0], m, 0, 0, a.days, a.epos, a.evel, clip=a.clip, fine=O, inject=a.inject)))
+>>>>>>> origin/lead
 
 
 if __name__ == '__main__': main()
