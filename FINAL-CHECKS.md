@@ -75,3 +75,6 @@ The images; the V - T of 0.94; the camera-copy result; the earlier-discovery rep
 
 ## E. The other final reports, 19:48 UTC (skimmed, not line by line)
 See C19 to C21 in `CHECKS-LOG.md`. No wording of "discovery", "new" or "first" that claims more than it should was found in the keyword hits read. No e-mail address, home path or key besides the path of C1.
+
+## F. 20:06 UTC
+`FINDINGS.md` at 9835b28 (19:54) takes up C18 to C21. `REPORT.md` stays at 19:25 and is older than the page (C22). `GAIA-REPORT.md` unchanged.

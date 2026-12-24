@@ -4,17 +4,26 @@
 
 ## To correct now
 
-**C19. `FINDINGS.md`, A19** (row 13). "All nights within one year ... one session" is out of date. A second review (`survey-e: results/followup/review_e2.md`, d2) passed a sixth night, 1 February 2020 (S/N 26.4, rule and place pushed first), and `OBJECTS.md` does not have it either. Say "six nights, March 2018 to February 2020; two AI reviews".
+**No sentence of `FINDINGS.md` (19:52) that I checked is now known to be wrong in a way that matters.** What is left:
 
-**C20. `FINDINGS.md` and `REPORT.md`, A32** (row 13). The page says "its follow-up test failed"; the report has it as a candidate. Later, `survey-e: results/followup/s0037_1216_995.md` (18:45) says "confirmed from the ground": DECam images of five nights, two TESS sectors, the 2018 and 2019 places pushed before the pixels; the July 2021 test failed. One session, no independent review, the images not measured by me. Say: "A32: one session now reports five ground nights and calls it confirmed; not reviewed."
+**C1, the rest.** The local path with the owner's first name is gone from the newest version of every branch (19:52 and 19:53). It is **still in the old commits** of 21 public branches (commits `dcc0681`, `6b5fa6a` and later copies). Anyone who looks at the history can see it. Removing it needs a history rewrite and a force push on each branch: the owner's decision. The added exposure is small, since the account name is public.
 
-**C21. Public side pages** (rows 11, 13): `README.md` on `lead` and most work branches still says "Private workspace." `main: RESUME.md` is from 14:10 and lists finished work as open; add one line "out of date, kept as history". `SURVEY-B.md` lists "objects with no match" one of which is A22 (very probably GCT0085) and one A10 (candidate only). `LINKS.md` rows for A16, A18, A19 are behind.
+**C8, C9.** `gaia: GAIA-REPORT.md` (unchanged since 17:36) still lacks "no astronomer has checked it" and the other points of `FINAL-CHECKS.md` part A; `gaia: STATUS-GAIA.md` line 12. None changes the result.
 
-**C18. `FINDINGS.md`, A16 "high"** (row 3). It rests on two nights whose images were picked by the session that found them (a repeat, not a blind search; the page says so), and by the record 5 to 7% of random places nearby hold something as bright. "Medium to high" would fit the rest of the table better. A judgment, not an error.
+**C22. `REPORT.md` (19:25) is older than `FINDINGS.md`** on A16, A17, A19, A21 and A32. `README.md` on `main` says `FINDINGS.md` is the newest, so this is named, not hidden. A reader of the report alone would miss that A32 now has ground nights.
 
-**C1. A personal detail is public** (row 11): local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`. **The owner or a session on those branches has to remove it; this session may not.**
+**Closed since round 10:** C18 (A16 now "medium to high"), C19 (A19, six nights), C20 (A32), C21 (`README.md` and `RESUME.md`), and C1 on the branch tips.
 
-**C9, C8.** `gaia: STATUS-GAIA.md` line 12 and the points of `GAIA-REPORT.md` in `FINAL-CHECKS.md` part A (report unchanged since 17:36; the null result stands).
+## Round 11, 20:06 UTC
+
+Looked at: `main` (19:49 to 19:54: `FINDINGS.md`, `README.md`, `RESUME.md`, three GPT-6.3 Astra texts), `lead` README, the path removal on 16 branches, `linker` time correction.
+
+- **Row 3.** `linker: orbits.json` had times 1 to 5 hours early (light time); `FINDINGS.md` says so and says no program of ours read it. Not verified by me.
+- **Row 4.** No new citation.
+- **Row 5.** A16, A19 and A32 against JPL's database (size, stretch, tilt, closest approach): no match. A32 has not been through the wider search for earlier discoveries.
+- **Row 6, 7.** Nothing new.
+- **Row 11.** Branch tips clean of the path (checked on all); history not.
+- **Row 13.** `FINDINGS.md` now matches the records for A19, A21, A32 and A16 as far as read. The Astra review of thirteen branches, held back until now, raises S18's image count (476 against 486), which `OBJECTS.md` already notes.
 
 ## Round 10, 19:48 UTC
 
