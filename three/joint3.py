@@ -55,7 +55,7 @@ def table(S, h, nd=100, nv=11):
     f = np.linspace(-.97, .97, nv); vmax = np.sqrt(np.maximum(vv * .97 - vt2, .01 * vv)); L = np.repeat(ld, nv); G = ((f[None] * vmax[:, None] - vrad[:, None]) / d[:, None]).ravel(); p, _ = M.match(Q, L, G)
     J = np.linalg.inv(M.co[1:3] * 100); dm = .05; dp = 1.; E = [p]
     for k, s in ((2, dm), (2, dm), (0, dp), (0, dp)): q = p.copy(); q[:, k:k + 2] += J[(len(E) - 1) % 2] * s; E.append(q)
-    B = np.concatenate(E); fr = {a: getattr(M, a) for a in ('R0', 'V0', 'n', 'e', 'q', 't0')}; K = orbit.pack(fr, B, np.zeros(len(B))); ch = [s.chip for s in S[1:]]; orb = orbit.Orbits(K['bary'], K['jd'], A.F.t[0] + 2456990, max(c.t[-1] for c in ch) + 2457010, h=8.)
+    B = np.concatenate(E); fr = {a: getattr(M, a) for a in ('R0', 'V0', 'n', 'e', 'q', 't0')}; K = orbit.pack(fr, B, np.zeros(len(B))); ch = [s.chip for s in S[1:]]; orb = orbit.Orbits(K['bary'], K['jd'], min(s.F.t[0] for s in S) + 2456990, max(s.F.t[-1] for s in S) + 2457010, h=8.)
     n = len(p); T = dict(J=J, east=tile.east, ok=ok, d=d, f=f, L=[], h=h, p=p, frame=fr)
     pa = CubicSpline(A.F.t, M.path(B), axis=1)(A.tn)
     for k, s in enumerate(S):

@@ -20,3 +20,13 @@ Joint S/N = sum(a_i z_i) / sqrt(sum a_i^2), a_i = S/N of a source of fixed brigh
 In the first sector alone, planted objects of V 21.5 to 21.75 are found at z >= 6 in only 36% of cases, and none beyond V 22.25. The 50% points of all rules lie at the bright edge of the planned range or beyond it. So 400 more objects of V 20.25 to 21.5 are planted in the same images, 800 in all, with fresh orbits. Nothing else changes.
 The first sector counts in the joint S/N with at most 7 (its real value stays in the test of equal brightness). Without this a strong first-sector peak would pass the joint line with noise in the later sectors.
 Shifts: sideways to anywhere on the chip but at least 128 px, up to 160 px along the track, separately in each later sector.
+
+## Entry 3, variant "start from any sector", written before its shifted sets are run
+(Entry 2, the pass line of the pilot itself, follows when its 500 shifted sets are finished.)
+Why: on planted objects the gain of the pilot is small, because every object still needs a peak of 6.0 in one fixed sector. On planted objects only, starting in turn from the peaks of S19, S59 and S73 finds more (first look at a trial line of 9.7: +0.17 mag against the present rule, +0.13 against "any two of three at 6.5"). These numbers were seen before this entry was written.
+- Start lists: peaks with z >= 6.0 that pass the cuts, forward only, from each of the three sectors. For S59 and S73 the survey's grid floor of 6.0 is kept, as for the planted objects.
+- Same joint search, same cuts. Segment test: chi-square of the 8 segments in each of the two other sectors at most (3.5 dof + 4) x (1 + 0.09 z^2 / 8), which allows 30% model error as in the survey's slow range.
+- Line: lowest joint S/N (steps of 0.1) at which all three starts together give an upper 95% limit under 0.1 false ones per pilot. At least 250 shifted sets per start, 500 if time allows.
+- **The real peaks are opened with this variant only if its gain at that line, against the present rule, is 0.15 mag or more.** The gain against "any two of three" is reported next to it.
+- Whatever passes gets the known-object check and is at most a "linked candidate".
+Note: the planted images also hold the real peaks of S19. Their joint results were written to a file by the planted run. The evaluation leaves them out and nobody has looked at them, except that the known object 2010 WD81 was printed once (joint 18.1).

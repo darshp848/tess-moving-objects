@@ -7,12 +7,12 @@ import sys, json, time, os, numpy as np
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from multiprocessing import get_context
-R = Path('results/three'); W = {}
+R = Path('results/three'); W = {}; J_ = [(19, 1, 4), (59, 1, 4), (73, 1, 3)]
 
 
-def init(tag):
+def init(tag, order=(0, 1, 2)):
     from search import clib; clib.L.omp_set_num_threads(1)
-    from three import joint3 as J; W['S'] = [J.Sector(f, tag) for f in J.FIELDS]
+    from three import joint3 as J; W['S'] = [J.Sector(J.FIELDS[k], tag) for k in order]
 
 
 def judge(S, T, r, o2=(0, 0), o3=(0, 0)):
@@ -45,9 +45,9 @@ def one(a):
 def peaks(tag): return [h for h in json.load(open(f'data/s0019_1_4/summary{tag}.json'))['fwd'] if h['good'] and h['z'] >= 6.0]
 
 
-def go(tag, jobs, f):
+def go(tag, jobs, f, order=(0, 1, 2)):
     t0 = time.time(); out = []
-    with ProcessPoolExecutor(4, mp_context=get_context('spawn'), initializer=init, initargs=(tag,)) as p:
+    with ProcessPoolExecutor(4, mp_context=get_context('spawn'), initializer=init, initargs=(tag, order)) as p:
         for i, q in enumerate(as_completed([p.submit(one, j) for j in jobs])):
             out.append(q.result())
             if i % 10 == 9 or i == len(jobs) - 1: print(f'{time.time()-t0:.0f}s {i+1}/{len(jobs)}', flush=True); json.dump(out, open(R / f, 'w'), default=float)
@@ -68,4 +68,11 @@ if __name__ == '__main__':
     elif m == 'plantdeep':      # first-sector peaks of z 5.0 to 6.0 that belong to a planted object (all others are left out)
         T = json.load(open(R / 'truth_s0019.json')); done = peaks('_inj'); H = [h for h in json.load(open('data/deep/summary_inj.json'))['fwd'] if h['good'] and h['z'] >= 5 and any(np.hypot(h['x'] - t['x'], h['y'] - t['y']) < 3 and np.hypot(h['vx'] - t['vx'], h['vy'] - t['vy']) < .35 for t in T) and not any(np.hypot(h['x'] - q['x'], h['y'] - q['y']) < 1.5 for q in done)]
         print(len(H), 'peaks', flush=True); go('_inj', [(h, [None], 8.2) for h in H], 'plantdeep.json')
+    elif m == 'start':      # start from the peaks of a later sector instead; planted objects only
+        k = {59: 1, 73: 2}[int(sys.argv[2])]; T = json.load(open(R / f'truth_s{int(sys.argv[2]):04d}.json')); d = f'data/s{J_[k][0]:04d}_{J_[k][1]}_{J_[k][2]}'; H = []
+        F = set(json.load(open('data/found_first.json'))); T = [t for i, t in enumerate(T) if i not in F]      # objects already found from the first sector are left out
+        full = json.load(open(f'data/blindfull_s{int(sys.argv[2]):04d}.json'))
+        for h in full:
+            if h['good'] and h['z'] >= 6 and any(np.hypot(h['x'] - t['x'], h['y'] - t['y']) < 3 and np.hypot(h['vx'] - t['vx'], h['vy'] - t['vy']) < .35 for t in T): H.append(h)
+        print(len(H), 'peaks', flush=True); go('_inj', [(h, [None], 8.2) for h in H], f'start_{sys.argv[2]}.json', (k,) + tuple(i for i in range(3) if i != k))
     elif m == 'real': assert 'Entry 2' in open('THREE-SECTOR-RULES.md').read(); go('', [(h, [None], 8.2) for h in peaks('')], 'real.json')

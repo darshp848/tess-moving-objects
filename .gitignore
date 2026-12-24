@@ -4,3 +4,6 @@ __pycache__/
 *.so
 *.npy
 log/
+results/three/null_*.json
+results/three/plant*.json
+results/three/start*.json
