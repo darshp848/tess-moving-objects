@@ -1,0 +1,9 @@
+Thu Dec 24 13:22:11 UTC 2026 Session G, batch of unclaimed forward peaks with z about 8 and no known or reported object (tool D on the survey branches; SkyDex orbits by my check, skydex_check_G.csv):
+ b1 S7 1-4 fast (301.0, 25.1) z 8.1; b2 S7 1-4 fast (1659.2, 1290.0) z 8.0; b3 S7 1-3 fast (1868.2, 338.2) z 8.1; b4 S8 1-4 fast (1531.8, 1059.8) z 8.1; b5 S8 1-4 fast (424.4, 186.5) z 8.0;
+ b6 S1 1-4 fast (1122.7, 1220.9) z 8.1; b7 S9 1-3 fast (1667.5, 1818.4) z 8.4; b8 S2 1-3 slow (1622.7, 1511.5) z 8.0. Controls, same code: c1 2012 RQ22 (S2 1-3, z 7.8), c2 2018 PR175 (S2 1-3, z 11.0).
+Rule, fixed before any source list or pixel: worker E's rule of 12:08:57 UTC (s0013_s0011_rules_e.txt) step 1 and step 2 on NSC DR2 single detections in DECam exposures within 40 days of mid-sector:
+ star-like single-night sources with S/N >= 5 inside the 95% ellipse of the orbit cloud on two different nights that fit ONE bound orbit with the TESS track (chi2 p > 0.01);
+ chance rate = the same with the cloud moved to 40 places 80 to 250 arcsec away. Predicted places: code_G/batch.py list -> batch_pred_G.txt, pushed before the NSC lists are read.
+ A pair with a chance share below 0.1 is a pointer only: it then needs pixels (S/N < 3.5 on other nights) and a predicted third image, with the place written first. Nothing is called more than "peak" from this step.
+ No pair: if two or more nights are deep enough (g 23.3, r 22.6, i 22.3, z 22.0 minus what TESS gives) that counts against the peak; otherwise it says nothing. Depths are taken from NSC DR2 (depth95) and stated.
+ This batch is a screen. I chose the peaks by z and by the absence of a claim, before seeing any ground data for them.
