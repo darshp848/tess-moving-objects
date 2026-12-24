@@ -2,7 +2,7 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
-## Round 1, 24 December 2026, about 09:40 to 10:10 UTC
+## Round 1, 24 December 2026, 09:38 to 09:42 UTC
 
 ### Fix these
 
@@ -58,7 +58,7 @@ Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" a
 - **#13** (corrected form) The Gaia team's own search: motion above 1.5 mas/s, 2,542 groups ([documentation 12.2.5](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu4sso/sec_cu4sso_dataproperties/ssec_cu4sso_unmatched_search.html)).
 - **#15** Zero false objects in N independent empty skies gives a 95% upper limit of about 3/N: 0.1 for 30, 0.6 for 5.
 
-### News check (10:00 UTC)
+### News check (09:40 UTC)
 Looked at: arXiv API (TESS or Gaia DR4 with distant objects), Zenodo recent records, skydex `llms.txt`, two web searches. I found no new TESS search for Centaurs and no new Gaia log search below 25 au. Not covered: MPC circulars, GitHub code search. To come in a later round.
 
 ### Not checked yet
