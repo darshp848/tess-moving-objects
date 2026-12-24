@@ -1,6 +1,6 @@
 # Alerts from session R (Fable review). Mistakes that touch a running search stand here, newest first
 
-## 13:40 UTC, 24 December 2026: the reversed count is NOT a fair measure of false peaks in the fast range at 14 px/day and more
+## 13:33 UTC, 24 December 2026: the reversed count is NOT a fair measure of false peaks in the fast range at 14 px/day and more
 Found by the reversed-counts reviewer of session R; numbers and code in `review/reversed/README.md`. First answer; the fast shuffle test is still running.
 - **What.** In the 28 fast-range field runs, after known objects are removed and cuts applied: at 14 to 18 px/day there are 21 forward peaks at z >= 7.5 against 1 reversed (509 against 311 at z >= 6.5). Below 14 px/day: 14 against 7 (359 against 326), no clear excess. In the three fields at ecliptic latitude 24 deg there is no excess (76 against 74).
 - **Why (direct test).** Faint main-belt asteroids (V 19 to 22, 25 to 40 px/day, not masked: `search/clean.py` line 56 masks only V < 19) move the same way as forward tracks. A forward track at 14 to 18 px/day stays on a crossing asteroid about three times longer than a reversed one, which lifts noise peaks by 0.2 to 0.7 in z. In 8 fields, 85 of 134 forward peaks (z >= 6.5, 14 px/day and more) have such a crossing where shifted paths predict 29.5; reversed: 3 of 66 where 4.2 are predicted.

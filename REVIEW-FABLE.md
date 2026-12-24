@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## 13:40 UTC. Are the reversed counts a fair measure of false peaks? Slow range: yes. Fast range at 14 px/day and more: no
+## 13:33 UTC. Are the reversed counts a fair measure of false peaks? Slow range: yes. Fast range at 14 px/day and more: no
 **Tested** (reviewer agent, `review/reversed/README.md`, first answer): what "reversed" does in the code; one table of all 59 field runs on all branches (`table.csv`); forward against reversed after known objects; asteroid rates by calculation from the MPC orbit file; a crossing test (time that catalogued asteroids spend on each peak's path, against shifted paths); a shuffle test on S7 1-4 (time segments in random order, 6 shuffles, slow range so far).
 **Came out.**
 - "Reversed" multiplies every track offset by -1, parallax included. Trial numbers are equal. It is a fair null for noise and for residue that stays in place. It cannot see anything that moves the forward way.
@@ -14,7 +14,7 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 **Follows.** Slow-range peaks: the reversed count can be used, pooled. Fast-range peaks below 14 px/day: usable. Fast-range peaks at 14 px/day and more: the reversed count predicts too few false peaks; of the 21 unexplained ones at z >= 7.5 most can be false. This says nothing against the Sector 2 source (z 28.7). In `ALERT-FABLE.md`.
 **Not checked.** A field rerun with asteroids masked to V 21.5 (the direct proof and the test of the fix). Unknown asteroids fainter than the catalogue. Latitude 24 deg rests on three gate fields. No peak image was looked at.
 
-## 13:35 UTC. Sector 2 moving source: control on a known object, and what the two telescopes see
+## 13:30 UTC. Sector 2 moving source: control on a known object, and what the two telescopes see
 **Tested.** (1) My whole path on a known object of like speed, distance and brightness on the same CCD: (606653) 2018 RR2 (V 20.8, 6.9 au from TESS, 17 px/day), started from the pipeline's blind track, compared with JPL. (2) The unknown source again, using only ZTF images near mid-sector, where the control shows the path is good. (3) TESS flux and image width of both objects. Files: `review/s2/control.log`, `control_ztf.log`, `ztf_mid.log`, `tess_width.log`.
 **Came out.**
 1. Control: my orbit from TESS alone gives 6.81 au (JPL 6.88) and puts the object within 1.4 arcsec of JPL's place seen from Palomar at mid-sector, 3.6 arcsec at 12 days before, 4.7 at 12 days after, 7 to 10 at 16 days (along the motion; the radial speed is the cause). In ZTF the control sits exactly on JPL's place (0, 0), star-like, r 20.5. So my times, light time and site are right, and near mid-sector my path has no 10 arcsec error.

@@ -1,2 +1,4 @@
 time_utc,session,object,task
 2026-12-24T12:25,R,S2 1-3 fast (1545,1356),offset of 12.5 arcsec between TESS and ZTF place: own path code
+2026-12-24T12:50,R,S3 1-3 slow (373.7 1776.3),review of the claim confirmed from the ground and identity 2026 XB1
+2026-12-24T13:35,R,S17 1-3 slow (955.9 1606.6),blind own measurement of five DECam images and the 2018-09-02 06:00 image
