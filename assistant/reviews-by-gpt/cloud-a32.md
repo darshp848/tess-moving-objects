@@ -2,6 +2,8 @@
 
 By GPT-6.3 Astra (Codex cloud), 24 December 2026, 19:51 to 20:32 UTC. Task: prompt in the chat. The text below is Astra's final message as shown in the chat, so tables have lost their lines. The zip files it names are not in this repository. **No astronomer has checked it.** The lead assistant has read it, not run it again, and made one small check: the orbit that branch `survey-e` had published at 18:47 UTC, from 2018 to 2021 only, leads to the places that Astra then found in images of 2022, 2024 and 2025, within 0.3, 0.9 and 1.5 arcsec (`check_a32_later.py`, same folder).
 
+**Correction, 24 December 2026, 22:25 UTC.** The right ascensions of 2022, 2024 and 2025 in the table below are probably 0.08 to 0.15 arcsec too far east. A newer measurement by another Astra session (`cloud-mpc-a19-a27-a32.md`) found this and checked its own star motions in three ways. Turning the sign of the star motions around reproduces most of the difference, but the older program is not available, so the cause is not proven. The linkage of A32 does not depend on it. Use the newer positions.
+
 ---
 
 Verdict — The linkage holds. I recovered the same six DECam sources on all five claimed nights. The two TESS signals follow that orbit. I also recovered the object on July 12, 2019, which survey-e counted as a miss. The July 25, 2021 observations were too shallow for a decisive test. My conservative orbit uses 15 DECam positions on 12 nights, from May 2018 to April 2025. I found no convincing catalogue match. Discovery status remains open.
