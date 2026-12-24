@@ -1,0 +1,199 @@
+{
+ "s0019_1_2|1152,1280,1856": {
+  "base": {
+   "conf": {
+    "npc": 32
+   },
+   "bins": 579,
+   "planted": 276,
+   "median_sn": 18.44,
+   "ratio": 1.0,
+   "err": 0.0,
+   "pair_ratio": 1.0,
+   "pair_err": 0.0,
+   "by_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "by_rate_err": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "noise_unit": [
+    0.758,
+    0.83,
+    0.859,
+    0.904
+   ],
+   "over4_e4": 3.9,
+   "under4_e4": 18.5,
+   "abs3_e3": 6.9,
+   "clean_s": 31,
+   "score_s": 13,
+   "known_n": 175,
+   "known_pair_ratio": 1.0,
+   "known_err": 0.0,
+   "known_distant": {
+    "(54598) Bienor r 14 V 19.17 rows 1280": [
+     115.5,
+     115.5
+    ],
+    "(613619) 2006 UX184 r 21 V 22.0 rows 1280": [
+     8.8,
+     8.8
+    ]
+   }
+  },
+  "g2_32": {
+   "conf": {
+    "npc": 32,
+    "t": "g2"
+   },
+   "bins": 579,
+   "planted": 276,
+   "median_sn": 18.37,
+   "ratio": 0.996,
+   "err": 0.007,
+   "pair_ratio": 0.997,
+   "pair_err": 0.003,
+   "by_rate": [
+    1.011,
+    0.985,
+    0.999,
+    1.009
+   ],
+   "by_rate_err": [
+    0.011,
+    0.012,
+    0.009,
+    0.016
+   ],
+   "noise_unit": [
+    0.731,
+    0.814,
+    0.849,
+    0.892
+   ],
+   "over4_e4": 3.1,
+   "under4_e4": 20.0,
+   "abs3_e3": 7.4,
+   "clean_s": 45,
+   "score_s": 11,
+   "known_n": 175,
+   "known_pair_ratio": 1.006,
+   "known_err": 0.003,
+   "known_distant": {
+    "(54598) Bienor r 14 V 19.17 rows 1280": [
+     115.5,
+     115.8
+    ],
+    "(613619) 2006 UX184 r 21 V 22.0 rows 1280": [
+     8.8,
+     8.8
+    ]
+   }
+  },
+  "g2_16": {
+   "conf": {
+    "npc": 16,
+    "t": "g2"
+   },
+   "bins": 579,
+   "planted": 276,
+   "median_sn": 18.71,
+   "ratio": 1.015,
+   "err": 0.008,
+   "pair_ratio": 1.014,
+   "pair_err": 0.005,
+   "by_rate": [
+    1.041,
+    1.003,
+    1.011,
+    1.006
+   ],
+   "by_rate_err": [
+    0.013,
+    0.017,
+    0.017,
+    0.016
+   ],
+   "noise_unit": [
+    0.808,
+    0.904,
+    0.928,
+    0.961
+   ],
+   "over4_e4": 4.0,
+   "under4_e4": 17.3,
+   "abs3_e3": 6.8,
+   "clean_s": 46,
+   "score_s": 13,
+   "known_n": 175,
+   "known_pair_ratio": 1.004,
+   "known_err": 0.004,
+   "known_distant": {
+    "(54598) Bienor r 14 V 19.17 rows 1280": [
+     115.5,
+     119.9
+    ],
+    "(613619) 2006 UX184 r 21 V 22.0 rows 1280": [
+     8.8,
+     9.8
+    ]
+   }
+  },
+  "drop": {
+   "conf": {
+    "npc": 32,
+    "drop": 0.03
+   },
+   "bins": 561,
+   "planted": 276,
+   "median_sn": 18.72,
+   "ratio": 1.015,
+   "err": 0.007,
+   "pair_ratio": 1.013,
+   "pair_err": 0.003,
+   "by_rate": [
+    1.011,
+    1.018,
+    1.001,
+    1.029
+   ],
+   "by_rate_err": [
+    0.013,
+    0.011,
+    0.009,
+    0.018
+   ],
+   "noise_unit": [
+    0.75,
+    0.818,
+    0.845,
+    0.891
+   ],
+   "over4_e4": 3.8,
+   "under4_e4": 19.5,
+   "abs3_e3": 7.2,
+   "clean_s": 27,
+   "score_s": 9,
+   "known_n": 175,
+   "known_pair_ratio": 1.016,
+   "known_err": 0.004,
+   "known_distant": {
+    "(54598) Bienor r 14 V 19.17 rows 1280": [
+     115.5,
+     119.7
+    ],
+    "(613619) 2006 UX184 r 21 V 22.0 rows 1280": [
+     8.8,
+     9.2
+    ]
+   }
+  }
+ }
+}
