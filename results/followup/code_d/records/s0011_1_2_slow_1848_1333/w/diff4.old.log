@@ -1,0 +1,18 @@
+template FWHM " 1.21 zero point shifts [-4.94, -4.93, -4.93]
+CCD 28 usable share 0.475
+  5-sigma depth of the difference 10/50/90 [22.49 23.41 23.55]
+  residues S/N>5.5 141 basic 54 leads on the CCD 21
+  share of orbits covered 0.296
+CCD 21 usable share 0.409
+  5-sigma depth of the difference 10/50/90 [23.52 23.64 23.74]
+  residues S/N>5.5 142 basic 41 leads on the CCD 14
+  share of orbits covered 0.137
+total share of orbits covered 0.432
+injected g 21.8 found 0.86 {'ok': 92, 'fixed source': 13, 'crowd': 2} mag offset 0.09
+injected g 22.2 found 0.83 {'ok': 89, 'fixed source': 18} mag offset 0.09
+injected g 22.6 found 0.85 {'ok': 91, 'fixed source': 13, 'not detected': 2, 'crowd': 1} mag offset 0.09
+injected g 22.8 found 0.79 {'ok': 84, 'fixed source': 17, 'not detected': 5, 'crowd': 1} mag offset 0.09
+injected g 23.0 found 0.76 {'ok': 81, 'not detected': 15, 'fixed source': 11} mag offset 0.06
+injected g 23.2 found 0.55 {'ok': 59, 'not detected': 40, 'fixed source': 8} mag offset 0.01
+injected g 23.4 found 0.27 {'not detected': 73, 'fixed source': 5, 'ok': 29} mag offset -0.1
+moved regions 108 mean leads 4.69 none in 0.04 max 12.0 per full cover 4.49

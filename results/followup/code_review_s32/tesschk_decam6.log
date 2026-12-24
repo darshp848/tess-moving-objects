@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code_review_s32/tesschk.py", line 21, in <module>
+    F = json.load(open(sys.argv[1]))[0]; S0 = np.array(F['state']); C = np.array(F['cov']) if F.get('cov') else None
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+KeyError: 0

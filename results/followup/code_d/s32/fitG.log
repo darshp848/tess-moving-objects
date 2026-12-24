@@ -1,0 +1,7 @@
+elements {'a': [17.576, 17.579, 17.581], 'e': [0.34, 0.34, 0.341], 'i': [46.681, 46.682, 46.682], 'q': [11.594, 11.596, 11.597], 'node': [96.679, 96.68, 96.681], 'peri': [101.62, 101.645, 101.672], 'r': [19.891, 19.892, 19.892]}
+distance of the best orbit from the TESS orbit, sigma 2.05
+S/N, r of each ZTF set on the best orbit [(8.82, 22.38), (5.32, 22.64), (8.15, 22.43)]
+  position 58423.257 measured minus orbit " -0.02 -0.04
+  position 58741.369 measured minus orbit " 0.04 0.07
+  position 58765.374 measured minus orbit " -0.08 0.04
+142 s

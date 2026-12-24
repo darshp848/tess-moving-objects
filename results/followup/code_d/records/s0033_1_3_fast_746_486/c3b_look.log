@@ -1,0 +1,8 @@
+pixels masked near stars 0.037
+masked over 4.5 sigma 0.0003 nights 12
+images 19 of 32 depth5 22.12 orbits 13300 spread " 75.4 half width across 7.7 shifts to 150.6
+shifted places: median 3.98 99% 5.17 highest 5.36
+injected r 21.9 median S/N 6.0 found 0.78
+injected r 22.15 median S/N 5.1 found 0.42
+injected r 22.4 median S/N 4.3 found 0.2
+TARGET {"images": 19, "sn": 4.43, "p": 0.1561, "shifted_median": 3.98, "shifted_max": 5.36, "offset": [-0.75, 0.0], "r": 22.14, "positive": 0.79, "largest_weight": 0.166, "best_single": 2.9, "bands": {"zg": [12, 22.82, 3.0], "zr": [7, 21.88, 3.4]}}

@@ -1,0 +1,16 @@
+== b_181005a_g.fits S23 2018-10-05T06:55:24 filter g exp 82.0 s, mid MJD 58396.288956, predicted RA 74.770190 Dec -3.213285, cutout 260x146, place at pix 122.7 8.0, 8 px from a CCD edge, seeing 4.6 px, 5-sigma depth 23.95 (needed 23.50)
+   COUNTS: False. S/N at the exact place 9.6; best within 1.0": S/N 9.5 at RA 74.770164 Dec -3.213362, 0.29" from the prediction (E -0.09 N -0.28), width 5.6 px, mag 23.24
+   random places with S/N >= 4 within the radius: 2 of 300
+== b_181005b_r.fits S23 2018-10-05T06:57:15 filter r exp 40.0 s, mid MJD 58396.289989, predicted RA 74.770174 Dec -3.213300, cutout 259x148, place at pix 121.8 10.3, 10 px from a CCD edge, seeing 3.8 px, 5-sigma depth 23.43 (needed 22.90)
+   COUNTS: True. S/N at the exact place 9.1; best within 1.0": S/N 9.3 at RA 74.770131 Dec -3.213387, 0.35" from the prediction (E -0.15 N -0.31), width 5.2 px, mag 22.73
+   random places with S/N >= 4 within the radius: 2 of 300
+== b_181005c_r.fits S16 2018-10-05T07:05:01 filter r exp 43.0 s, mid MJD 58396.295409, predicted RA 74.770086 Dec -3.213376, cutout 120x274, place at pix 136.8 136.7, -18 px from a CCD edge, seeing 3.5 px, 5-sigma depth 23.57 (needed 22.90)
+   place not on this cutout: does not count
+== b_181005d_g.fits S16 2018-10-05T07:06:13 filter g exp 71.0 s, mid MJD 58396.296404, predicted RA 74.770070 Dec -3.213391, cutout 118x274, place at pix 136.4 136.3, -19 px from a CCD edge, seeing 4.1 px, 5-sigma depth 24.02 (needed 23.50)
+   place not on this cutout: does not count
+== b_181007a_r_50.fits N19 2018-10-07T07:04:51 filter r exp 40.0 s, mid MJD 58398.295276, predicted RA 74.737508 Dec -3.241478, cutout 134x275, place at pix -3.5 137.3, -3 px from a CCD edge, seeing 3.1 px, 5-sigma depth 23.64 (needed 22.90)
+   place not on this cutout: does not count
+== b_181007b_g_50.fits N19 2018-10-07T08:06:49 filter g exp 71.0 s, mid MJD 58398.338488, predicted RA 74.736742 Dec -3.242083, cutout 129x275, place at pix -9.4 137.3, -9 px from a CCD edge, seeing 3.9 px, 5-sigma depth 24.13 (needed 23.50)
+   place not on this cutout: does not count
+== b_191008_r.fits S13 2019-10-08T09:05:44 filter r exp 41.0 s, mid MJD 58764.379219, predicted RA 77.045715 Dec -0.684140, cutout 276x33, place at pix 137.5 137.6, -106 px from a CCD edge, seeing 3.9 px, 5-sigma depth 23.46 (needed 22.90)
+   place not on this cutout: does not count

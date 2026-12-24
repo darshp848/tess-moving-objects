@@ -1,0 +1,59 @@
+{
+ "window": [
+  -16.5,
+  16.5
+ ],
+ "listed": 38,
+ "used": 37,
+ "filters": {
+  "zg": 16,
+  "zr": 16,
+  "zi": 5
+ },
+ "pad": 38,
+ "tracks": 134,
+ "kept_sn": [
+  0.83,
+  0.91
+ ],
+ "cloud_at_mid": [
+  9.3
+ ],
+ "controls": 224,
+ "off_median": 4.86,
+ "off_top": [
+  5.99,
+  6.17,
+  6.21
+ ],
+ "depth5": 22.74,
+ "dropped": [
+  [
+   "20210109269155",
+   "404 Client Error: Not Found fo"
+  ]
+ ],
+ "injected": {
+  "21.3": {
+   "median_sn": 15.4,
+   "found": 1.0
+  },
+  "21.6": {
+   "median_sn": 12.5,
+   "found": 1.0
+  },
+  "21.9": {
+   "median_sn": 9.6,
+   "found": 1.0
+  },
+  "22.2": {
+   "median_sn": 7.8,
+   "found": 0.96
+  },
+  "22.5": {
+   "median_sn": 5.5,
+   "found": 0.32
+  }
+ },
+ "seconds": 45
+}

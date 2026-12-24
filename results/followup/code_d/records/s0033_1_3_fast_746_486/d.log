@@ -1,0 +1,5 @@
+pixels masked near stars 0.024
+masked over 4.5 sigma 0.0001 nights 29
+images 43 of 50 depth5 22.8 orbits 11853 spread " 45.6 half width across 5.6 shifts to 80.4
+shifted places: median 3.27 99% 4.2 highest 5.48
+TARGET {"images": 43, "sn": 7.06, "p": 0.0033, "shifted_median": 3.27, "shifted_max": 5.48, "offset": [0.0, 0.75], "r": 22.34, "positive": 0.8, "largest_weight": 0.081, "best_single": 2.7, "bands": {"zg": [17, 23.06, 2.9], "zi": [8, 21.92, 3.9], "zr": [18, 22.34, 5.3]}}

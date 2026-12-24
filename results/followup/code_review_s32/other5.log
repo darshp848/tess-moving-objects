@@ -1,0 +1,12 @@
+== OTHER NIGHT at the 5 Oct 2018 place o_181005_181007r.fits (246, 275) {'DETPOS': 'N19', 'CCDNUM': '50', 'MJD-OBS': '58398.29504496', 'EXPTIME': '40.0', 'FILTER': 'r DECam SDSS c0002 641', 'MAGZERO': '29.411', 'FWHM': '3.110948', 'DATE-OBS': '2018-10-07T07:04:51.88'} sky sigma 5.63
+  claimed place pix 136.6 137.3; peak within 3": smoothed S/N 1.8, aperture(r=4px) S/N 1.6, centroid RA 74.770176 Dec -3.213458, minus claim E +0.10" N -0.30", moment FWHM 6.7 px, mag(if MAGZERO per s) 28.70
+  aperture S/N exactly at claimed place 0.9
+  peaks over 5 sigma (smoothed) in cutout: 14; moment FWHM of 5 brighter compact ones: median 5.3 px (4.5 4.6 5.3 5.3 5.5)
+== OTHER NIGHT at the 5 Oct 2018 place o_181005_181007g.fits (247, 275) {'DETPOS': 'N19', 'CCDNUM': '50', 'MJD-OBS': '58398.3380775', 'EXPTIME': '71.0', 'FILTER': 'g DECam SDSS c0001 472', 'MAGZERO': '29.716', 'FWHM': '3.913251', 'DATE-OBS': '2018-10-07T08:06:49.89'} sky sigma 4.51
+  claimed place pix 136.8 136.8; peak within 3": smoothed S/N 2.3, aperture(r=4px) S/N 1.1, centroid RA 74.770654 Dec -3.213302, minus claim E +1.82" N +0.26", moment FWHM 6.3 px, mag(if MAGZERO per s) 30.31
+  aperture S/N exactly at claimed place 1.4
+  peaks over 5 sigma (smoothed) in cutout: 15; moment FWHM of 3 brighter compact ones: median 5.6 px (5.4 5.6 5.8)
+== OTHER NIGHT at the 5 Oct 2018 place o_181005_181101z.fits (263, 275) {'DETPOS': 'N19', 'CCDNUM': '50', 'MJD-OBS': '58423.25559116', 'EXPTIME': '250.0', 'FILTER': 'z DECam SDSS c0004 926', 'MAGZERO': '30.645', 'FWHM': '4.07437', 'DATE-OBS': '2018-11-01T06:08:03.07'} sky sigma 36.90
+  claimed place pix 137.2 137.4; peak within 3": smoothed S/N 1.9, aperture(r=4px) S/N 1.1, centroid RA 74.770845 Dec -3.213565, minus claim E +2.51" N -0.68", moment FWHM 6.7 px, mag(if MAGZERO per s) 30.29
+  aperture S/N exactly at claimed place -1.0
+  peaks over 5 sigma (smoothed) in cutout: 38; moment FWHM of 7 brighter compact ones: median 5.2 px (4.5 4.7 4.9 5.2 5.6 5.6 5.6)

@@ -4,12 +4,13 @@
 
 ## Result in short
 - @@NF survey fields and two second-epoch fields (S46 1-4; S46 3-2, slow range only, for the linking desk: no match for its pair).
-- **Three objects without a match in the lists checked are seen on the ground:** S32 1-2 (Centaur-type, 19.9 au, i 46.7; @@S32), S6 1-4 (Centaur-type, 13.9 au; another survey has measured it too, tracklet C1M76NP) and S7 1-3 (trans-Neptunian, 38.8 au). The last two passed an independent AI review with corrections.
+- **Three objects without a match in the lists checked are seen on the ground:** S32 1-2 (Centaur-type, a 17.6, i 46.7, 19.9 au; TESS S32 and S5, archive DECam images of four nights, ZTF), S6 1-4 (Centaur-type, 13.9 au; another survey has measured it too, tracklet C1M76NP) and S7 1-3 (trans-Neptunian, 38.8 au). Each passed an independent AI review, with corrections that are in the records. "Seen on the ground" means archive images; nobody has pointed a telescope at them.
 - **One linked candidate:** S11 1-2 fast (Centaur-type if real, 6.5 au): one sector and one DECam night, no second night, no review.
 - **Five peaks turned out to be objects reported by others that the MPC file of 23 December lacks or misplaces:** DP2-U001 (which also fits MIT Candidate-6), GCT0130, NSC0474 = GCT0229, 2026 GW20, and very probably TESS TNO-1.
 - Two clean peaks failed in second sectors that held 95 to 100% of their orbits (S38 1-3, S11 1-2 slow). A clean picture in one sector is not enough.
 
 ## What was searched
+Fields done: the table below. Part B was shared with workers B and M; at 17:08 UTC no field of part A, B or C was free. S28 1-4 was left to M.
 Speed 6 to 18 px/day (fast) and 1 to 6 px/day (slow). Check field S19 1-2: identical to the lead's result. Each CCD covers 143 square degrees; several fields show the same sky two years apart, so the areas must not be added up as different sky.
 
 @@FIELDS
@@ -35,7 +36,7 @@ Forward counts contain known objects; reversed ones do not. No field had more th
 | S6 1-3 (101.5, 665.3) = DP2-U001 | `s6_1_3_102_665_candidate6.md` |
 | S1 1-4, two peaks | `s1_1_4_slow_two_peaks.md` |
 | S38 1-3 and 1-4 | `s38_1_3_1650_1522.md`, `s38_1_4_1231_1320.md` |
-| S32 1-2 (814.7, 1533.2) with S5 1-2 (758.9, 696.6) | `s32_1_2_815_1533.md` |
+| S32 1-2 (814.7, 1533.2) with S5 1-2 (758.9, 696.6) | `s32_1_2_815_1533.md`, `_review.md` |
 
 Code, logs and rules of the helpers and reviewers: `results/followup/code_d/`. Known-object tools: `tools/d/`.
 
@@ -48,6 +49,8 @@ Code, logs and rules of the helpers and reviewers: `results/followup/code_d/`. K
 - Several time stamps in notes were typed by hand and were a few minutes wrong. The commit times count.
 - I downloaded two public CSV files of the SkyDex repository before adding it to the session in the proper way.
 - Hosts: `astroarchive.noirlab.edu` resets connections, the Data Lab often answers 500, SkyBoT failed, `skydex.org` shows a browser check (not tried further).
+
+- For the S32 object the DECam rule and its result came in one commit, so the order cannot be proven for three of its four nights.
 
 ## Not checked
 - Peaks between z 6.5 and 7.5 (saved for the linking desk). Peaks marked "at the threshold" got only a look at the picture or none.

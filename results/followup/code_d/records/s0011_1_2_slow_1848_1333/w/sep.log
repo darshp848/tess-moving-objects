@@ -1,0 +1,26 @@
+decam-1110495-S7 g stars 1630 offset to Gaia "[0.02  0.007] scatter [0.03  0.025] zero point shift -4.74 (0.07) FWHM 1.61" MJD mid 57800.00000 depth [22.45 22.8  22.92]
+decam-1110498-N8 g stars 1661 offset to Gaia "[0.002 0.005] scatter [0.033 0.025] zero point shift -4.81 (0.07) FWHM 1.58" MJD mid 57800.00000 depth [22.65 22.93 23.06]
+decam-1110498-N9 g stars 1005 offset to Gaia "[-0.018 -0.02 ] scatter [0.03  0.025] zero point shift -4.81 (0.07) FWHM 1.51" MJD mid 57800.00000 depth [22.7  23.   23.13]
+decam-1110500-S7 g stars 1675 offset to Gaia "[0.011 0.001] scatter [0.028 0.024] zero point shift -4.72 (0.07) FWHM 1.49" MJD mid 57800.00000 depth [22.61 22.93 23.08]
+decam-1197216-S27 r stars 1791 offset to Gaia "[ 0.025 -0.002] scatter [0.025 0.025] zero point shift -4.97 (0.04) FWHM 0.95" MJD mid 57800.00000 depth [23.36 23.54 23.69]
+decam-1197216-S28 r stars 1892 offset to Gaia "[0.002 0.018] scatter [0.025 0.021] zero point shift -4.97 (0.04) FWHM 0.94" MJD mid 57800.00000 depth [23.33 23.5  23.62]
+decam-1304214-N10 g stars 1829 offset to Gaia "[ 0.013 -0.004] scatter [0.03  0.025] zero point shift -4.93 (0.07) FWHM 1.35" MJD mid 57800.00000 depth [23.24 23.47 23.63]
+decam-1304214-N11 g stars 1432 offset to Gaia "[0.018 0.002] scatter [0.032 0.027] zero point shift -4.92 (0.07) FWHM 1.33" MJD mid 57800.00000 depth [23.25 23.48 23.63]
+decam-417607-S10 r stars 1880 offset to Gaia "[0.012 0.001] scatter [0.012 0.013] zero point shift -5.56 (0.04) FWHM 1.05" MJD mid 57800.00000 depth [22.96 23.14 23.27]
+decam-417607-S11 r stars 1502 offset to Gaia "[ 0.005 -0.001] scatter [0.011 0.013] zero point shift -5.56 (0.04) FWHM 1.03" MJD mid 57800.00000 depth [22.96 23.18 23.3 ]
+decam-417608-S10 r stars 1898 offset to Gaia "[0.017 0.01 ] scatter [0.012 0.012] zero point shift -5.55 (0.04) FWHM 1.06" MJD mid 57800.00000 depth [22.95 23.14 23.26]
+decam-417608-S11 r stars 1393 offset to Gaia "[0.005 0.002] scatter [0.012 0.012] zero point shift -5.55 (0.04) FWHM 1.03" MJD mid 57800.00000 depth [22.96 23.17 23.28]
+decam-620922-N12 z stars 1916 offset to Gaia "[0.014 0.011] scatter [0.008 0.018] zero point shift -4.48 (0.06) FWHM 0.85" MJD mid 57800.00000 depth [22.15 22.3  22.38]
+decam-620922-N13 z stars 1451 offset to Gaia "[-0.012 -0.008] scatter [0.009 0.01 ] zero point shift -4.49 (0.06) FWHM 0.87" MJD mid 57800.00000 depth [22.1  22.28 22.35]
+decam-823992-N12 g stars 1886 offset to Gaia "[0.033 0.028] scatter [0.016 0.018] zero point shift -4.91 (0.07) FWHM 0.89" MJD mid 57800.00000 depth [24.14 24.26 24.35]
+decam-823992-N13 g stars 1452 offset to Gaia "[0.004 0.004] scatter [0.017 0.012] zero point shift -4.92 (0.08) FWHM 0.94" MJD mid 57800.00000 depth [24.06 24.22 24.3 ]
+c4d_190908_001759_%s_60 i stars 1509 offset to Gaia "[0.012 0.006] scatter [0.04  0.024] zero point shift 0.05 (0.06) FWHM 1.63" MJD mid 58734.01301 depth [21.34 21.55 21.73]
+share of the orbits on it 0.449
+sources 5563 enough nights 0.99 lone star-like 8
+injected i 21.0 found 0.71 {'ok': 82, 'not detected': 25, 'fixed source': 9}
+injected i 21.4 found 0.44 {'fixed source': 10, 'ok': 51, 'not detected': 55}
+injected i 21.8 found 0.01 {'not detected': 114, 'ok': 1, 'fixed source': 5}
+injected i 22.0 found 0.0 {'not detected': 116, 'fixed source': 2}
+injected i 22.2 found 0.0 {'not detected': 112, 'fixed source': 7}
+injected i 22.4 found 0.0 {'not detected': 113, 'fixed source': 3}
+injected i 22.6 found 0.0 {'not detected': 114, 'fixed source': 3}

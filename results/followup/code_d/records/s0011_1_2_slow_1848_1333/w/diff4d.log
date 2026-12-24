@@ -1,0 +1,20 @@
+template FWHM " 1.21 zero point shifts [-4.94, -4.93, -4.93]
+CCD 28 usable share 0.448
+  5-sigma depth of the difference 10/50/90 [22.48 23.41 23.54]
+  residues S/N>5.5 104 basic 34 leads on the CCD 8
+  share of orbits covered 0.262
+CCD 21 usable share 0.386
+  5-sigma depth of the difference 10/50/90 [23.52 23.65 23.74]
+  residues S/N>5.5 102 basic 13 leads on the CCD 2
+  share of orbits covered 0.136
+total share of orbits covered 0.398
+injected g 21.8 found 0.87 {'ok': 86, 'fixed source': 13} mag offset 0.08
+injected g 22.2 found 0.88 {'ok': 87, 'fixed source': 12} mag offset 0.08
+injected g 22.6 found 0.78 {'ok': 77, 'fixed source': 20, 'not detected': 1, 'near a bright star': 1} mag offset 0.07
+injected g 22.8 found 0.82 {'ok': 81, 'fixed source': 16, 'not detected': 2} mag offset 0.06
+injected g 23.0 found 0.83 {'ok': 82, 'fixed source': 7, 'not detected': 10} mag offset 0.06
+injected g 23.2 found 0.64 {'ok': 63, 'not detected': 31, 'fixed source': 5} mag offset -0.02
+injected g 23.4 found 0.35 {'not detected': 62, 'ok': 35, 'fixed source': 2} mag offset -0.16
+moved regions 110 mean leads 0.66 none in 0.45 max 5.0 per full cover 0.62
+TARGET leads 1
+  {'k': 21, 'ra': 230.35990502819382, 'de': -40.41951571118373, 'E': -328.16247285097324, 'N': 262.7074397385684, 'sn': 9.304174392066336, 'mag': 22.936862490577244, 'sharp': 0.9316660606625157, 'fixed': 1.1, 'snf': 13.283839740908853, 'code': 0, 'x': 1922, 'y': 2187, 'other': [('417595', 'r', 1803.3), ('417596', 'r', 3760.2), ('1110894', 'g', 1.2)]}

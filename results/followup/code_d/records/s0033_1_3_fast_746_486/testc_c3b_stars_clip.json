@@ -1,0 +1,27 @@
+{
+ "images": 19,
+ "sn": 4.43,
+ "p": 0.1561,
+ "shifted_median": 3.98,
+ "shifted_max": 5.36,
+ "offset": [
+  -0.75,
+  0.0
+ ],
+ "r": 22.14,
+ "positive": 0.79,
+ "largest_weight": 0.166,
+ "best_single": 2.9,
+ "bands": {
+  "zg": [
+   12,
+   22.82,
+   3.0
+  ],
+  "zr": [
+   7,
+   21.88,
+   3.4
+  ]
+ }
+}

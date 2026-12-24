@@ -1,0 +1,9 @@
+Gaia stars 58728
+pixels masked near stars 0.015
+masked over 4.5 sigma 0.0001 nights 15
+images 20 of 40 depth5 22.38 orbits 112 spread " 1.8 half width across 0.2 shifts to 94.2
+shifted places: median 1.63 99% 3.13 highest 3.87
+injected r 21.9 median S/N 7.2 found 1.0
+injected r 22.15 median S/N 5.7 found 1.0
+injected r 22.4 median S/N 4.6 found 0.98
+TARGET {"images": 20, "sn": 5.82, "p": 0.0033, "shifted_median": 1.63, "shifted_max": 3.87, "offset": [0.75, 0.75], "r": 22.14, "positive": 0.89, "largest_weight": 0.118, "best_single": 2.9, "bands": {"zg": [7, 22.89, 2.2], "zi": [2, 21.79, 1.4], "zr": [11, 22.09, 5.3]}}
