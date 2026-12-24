@@ -6,7 +6,7 @@ sys.path[:0] = ['.', 'tools/p', 'tools/c']
 import lite, link_all as A
 from lite import link
 from search import geom
-def main(n, N=3000):
+def main(n, N=600):
     f = f'results/part-refloor/{n}_slow_floor5.json'; R = json.load(open(f)); C = lite.collect(); out = []
     J = dict(R, peaks=R['lists']['5.0']['peaks'], depth={}); L2 = lite.Lite(J, 'slow'); y0, y1 = R['rows']
     for b in R['boxes']:
