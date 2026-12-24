@@ -1,0 +1,29 @@
+# S2 1-1 slow peaks and MIT Candidate-5 (worker B)
+
+Written 15:22 UTC, **before Sector 29 camera 1 CCD 1 was loaded here.**
+
+| Peak | z | x, y | vx, vy | V | Picture | Known objects (worker D's tool, no list of recent reports) |
+|---|---|---|---|---|---|---|
+| 1 | 8.6 | 430.0, 931.8 | -3.89, 0.13 | 22.6 | clean, steady growth | only a weak match with 2025 VS38 (V 22.9) |
+| 2 | 7.9 | 582.6, 791.5 | -4.42, -0.15 | 22.8 | clean, steady growth | nothing |
+
+Han et al. 2026 (arXiv 2611.18452) list Candidate-5 on this CCD in Sector 2 at 37.1 au from the Sun (36.2 au from TESS), and on Sector 29 camera 1 CCD 1 at 36.8 au, V 22.2. They give no position. Both peaks were found blind. For a circular orbit at 37.1 au I expect about 82"/day in Sector 2. Peak 1 moves 82"/day, peak 2 about 93"/day (about 33 au).
+
+## Prediction for Sector 29
+From `search/orbit.py`, all bound orbits that fit the one-sector track:
+
+**s0002_1_1_slow_430_932**: r 38.0 to 47.1 au (68%)
+
+| Field | Share of orbits | x | y | px/day |
+|---|---|---|---|---|
+| S28 1-2 | 0.29 | 1609 to 2029 | 954 to 1046 | 4.1 to 4.5 |
+| S29 1-1 | 0.61 | 14 to 746 | 952 to 1003 | 4.0 to 4.5 |
+
+**s0002_1_1_slow_583_792**: r 34.0 to 43.3 au (68%)
+
+| Field | Share of orbits | x | y | px/day |
+|---|---|---|---|---|
+| S28 1-2 | 0.31 | 1650 to 2029 | 598 to 698 | 4.6 to 5.2 |
+| S29 1-1 | 0.62 | 18 to 1049 | 595 to 665 | 4.5 to 5.2 |
+
+**Rule.** The standard slow search runs unchanged on S29 1-1. A match is a forward peak at z >= 6.5 after cuts, inside a box widened by 15 px on every side, with a speed within 0.5 px/day of the range given. Then one orbit must fit both sectors (`search/joint.py`: fit acceptable, flux ratio within a factor 1.6). Chance: the same test with reversed peaks and with forward peaks shifted by 100 to 400 px. If one matches and the joint orbit gives r near 37 au in 2018 and 36.8 au in 2020, it is very probably Candidate-5, a confirmation of MIT's object and not a find of ours. A miss says little: at V 22.6 the search finds less than half.
