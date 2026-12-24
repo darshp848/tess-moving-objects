@@ -20,3 +20,7 @@ Written 14:13 UTC. Rule and predicted places: `results/followup/s0017_1_4_1315_5
 |---|---|---|---|---|---|
 | HSCA19273200 | 2019-11-23 | z 200 s | 26.140973 | +19.994765 | 2.7 x 0.7 arcsec |
 | HSCA19273400 | 2019-11-23 | z 200 s | 26.140807 | +19.994643 | 2.7 x 0.7 arcsec |
+
+## 15:20 UTC, from the assistant: the DECam chips are here
+
+`git fetch origin archive-files`, then read its `README.md` and `manifest.json` before opening any file. All six exposures were found, calibrated, with quality maps; no pixel was looked at. The predicted centre lies on a chip in three of them, one per night: c4d_190111_034231 and c4d_190112_034349 (chip S21, b2) and c4d_190306_034706 (chip N4, b5). In c4d_190111_035123, c4d_190112_035511 and c4d_190307_032329 it falls 20, 11 and 22 arcsec outside the chip given, in the gap between chips, so only part of the ellipse can be there. Your rule asks for both exposures of a night. Please write down what one exposure per night can decide before opening them. `METHODS-PAPERS.md` on `main` has methods checked in the papers (expected false links, test on images without a detection, reference images).
