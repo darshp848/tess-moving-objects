@@ -11,7 +11,12 @@ from astropy.time import Time
 from astropy.coordinates import EarthLocation
 import astropy.units as u
 from numba import njit
-HALF, GRID, KEEP = 215, 22., 45.
+import re
+from astropy.io import fits
+from astropy.wcs import WCS
+from scipy.ndimage import binary_dilation, map_coordinates, shift, uniform_filter
+from scipy.signal import fftconvolve
+HALF, GRID, KEEP = 215, 20., 45.
 RAW = D0 / 'raw'; RAW.mkdir(exist_ok=True); GET = Z.get
 
 
@@ -28,6 +33,24 @@ def cached(url, params=None, **k):
         fn.with_suffix('.tmp').write_bytes(b); fn.with_suffix('.tmp').rename(fn)
     return types.SimpleNamespace(content=fn.read_bytes())
 Z.get = cached
+
+
+def load(x, ra, dec, half, inj=None):
+    """ztf_stack.load with one change: the fill (constant, far below zero) where the reference image ends is masked first, with 6 pixels around it.
+    There it covers more than half of many cutouts, and the noise and depth of ztf_stack.load came out wrong."""
+    m = re.match(r'(ztf_(\d{4})(\d{4})(\d{6})_.*)_sciimg', x['image']); base = 'https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/%s/%s/%s/%s' % (m[2], m[3], m[4], m[1])
+    F = fits.open(io.BytesIO(cached(base + '_scimrefdiffimg.fits.fz', dict(center=f'{ra:.6f},{dec:.6f}', size=f'{2 * half + 30}arcsec', gzip='false'), timeout=9).content)); h = next(q for q in F if q.data is not None and q.data.ndim == 2); psf = fits.open(io.BytesIO(cached(base + '_diffimgpsf.fits', timeout=9).content))[0].data.astype(float); psf /= psf.sum(); d = h.data.astype(float); bad = ~np.isfinite(d) | (d < -150); bad = binary_dilation(bad, iterations=6)
+    if bad.mean() > .97: raise ValueError('mostly blank')
+    if inj is not None:
+        rm, off = inj; f0 = 10 ** (-.4 * (rm + Z.NZ.get(x['filt'], 0) - h.header['MAGZP'])); H = psf.shape[0] // 2
+        for px, py in zip(*WCS(h.header).world_to_pixel_values(ra + off[:, 0] / 3600 / np.cos(np.radians(dec)), dec + off[:, 1] / 3600)):
+            ix, iy = int(round(float(px))), int(round(float(py)))
+            if H < ix < d.shape[1] - H - 1 and H < iy < d.shape[0] - H - 1: d[iy - H:iy + H + 1, ix - H:ix + H + 1] += f0 * shift(psf, (py - iy, px - ix), order=1)
+    med = np.median(d[~bad]); sd = 1.4826 * np.median(abs(d[~bad] - med)); bad |= abs(d - med) > 40 * sd; q2 = np.where(bad, 0, np.clip(d - med, -5 * sd, 5 * sd)) ** 2; loc = np.sqrt(uniform_filter(q2, 15) / np.maximum(uniform_filter((~bad).astype(float), 15), .1)); sd = np.maximum(sd, loc); s = 10 ** (.4 * (h.header['MAGZP'] - Z.ZP0 - Z.NZ.get(x['filt'], 0))); w = np.where(bad, 0, 1 / sd ** 2); d = np.where(bad, 0, d - med); k = psf[::-1, ::-1]; psi = s * fftconvolve(d * w, k, 'same'); phi = s * s * np.clip(fftconvolve(w, k * k, 'same'), 0, None); m5 = Z.ZP0 - 2.5 * np.log10(5 / np.sqrt(max(np.median(phi[~bad]), 1e-9)))
+    if not 17.5 < m5 < 21.9: raise ValueError(f'image depth {m5:.1f} not credible')
+    e = phi < .3 * np.median(phi[~bad]); psi[e] = 0; phi[e] = 0; n = np.arange(-half, half + 1.); E, N = np.meshgrid(n, n); X, Y = WCS(h.header).world_to_pixel_values(ra + E / 3600 / np.cos(np.radians(dec)), dec + N / 3600)
+    return [map_coordinates(q, [Y, X], order=1, cval=0).astype('f4') for q in (psi, phi)]
+Z.load = load
 
 
 @njit(fastmath=True, cache=True)
@@ -54,12 +77,12 @@ def images(rows, inj=None, log=True):
         try: a, b = Z.load(r, r['ra'], r['dec'], HALF, None if inj is None else (inj[0], inj[1][:, :, i]))
         except Exception as e: return str(e)[:60]
         s = a / np.sqrt(np.maximum(b, 1e-12)); g = b > .3 * np.median(b[b > 0]) if (b > 0).any() else b > 0
-        if g.mean() < .3: return 'mostly blank'
+        if g.mean() < .03: return 'mostly blank'
         n = 1.48 * np.median(np.abs(s[g]))
         if not .6 < n < 1.6: return f'noise scale {n:.2f}'
         m = np.abs(s) > 4.5 * n; return np.where(m, 0, a / n**2).astype('f4'), np.where(m, 0, b / n**2).astype('f4')
     with ThreadPoolExecutor(2) as p: R = list(p.map(one, range(len(rows))))
-    ok = [i for i, q in enumerate(R) if not isinstance(q, str)]; psi, phi = np.array([R[i][0] for i in ok]), np.array([R[i][1] for i in ok]); w = np.array([np.median(q[q > 0]) * (q > 0).mean() for q in phi]); ni = np.array([int(rows[i]['mjd']) for i in ok]); c = np.ones(len(ok))
+    ok = [i for i, q in enumerate(R) if not isinstance(q, str)]; psi, phi = np.array([R[i][0] for i in ok]), np.array([R[i][1] for i in ok]); w = np.array([np.median(q[q > 0]) for q in phi]); ni = np.array([int(rows[i]['mjd']) for i in ok]); c = np.ones(len(ok))
     for _ in range(20):
         t = w * c; c *= np.minimum(1, .1 * t.sum() / t); t = w * c; c *= np.array([min(1, .2 * t.sum() / t[ni == k].sum()) for k in ni])
     psi *= c[:, None, None].astype('f4'); phi *= c[:, None, None].astype('f4'); return psi, phi, ok, [(rows[i]['image'][4:18], q) for i, q in enumerate(R) if isinstance(q, str)]
@@ -98,9 +121,9 @@ def main():
         for _ in range(1500): d = np.minimum(d, ((X - X[k[-1]])**2).sum(1)); k.append(int(d.argmax())) if d.max() > .5 else None
         k = np.unique(k)
     E, N = np.ascontiguousarray(E[:, k]), np.ascontiguousarray(N[:, k]); R = float(np.percentile(np.abs(np.r_[E, N]), 99.5)); lim = HALF - R - a.tol - 3; m = int(lim // GRID); G = np.array([(x * GRID, y * GRID) for x in range(-m, m + 1) for y in range(-m, m + 1) if np.hypot(x, y) * GRID >= KEEP]); tx, ty = moves(a.tol)
-    psi, phi, ok, why = images(rows); E, N, Ei, Ni = E[ok], N[ok], Ei[ok], Ni[ok]; n = len(ok); B = lambda P, F, o: best(P, F, E, N, float(o[0]), float(o[1]), tx, ty)
-    c = np.array([B(psi, phi, o)[0] for o in G]); pv = lambda v: float((1 + (c >= v).sum()) / (1 + len(c))); w = np.median(phi, axis=(1, 2)); fl = np.array([rows[i]['filt'] for i in ok])
-    out = dict(window=[a.d0, a.d1], orbit=a.orbit, listed=len(rows), used=n, filters={k: int((fl == k).sum()) for k in sorted(set(fl))}, nights=len({int(rows[i]['mjd']) for i in ok}), orbits=E.shape[1], spread=round(R, 1), places=len(c), median=round(float(np.median(c)), 2), top=np.sort(c)[-3:].round(2).tolist(), depth5=round(float(25 - 2.5 * np.log10(5 / np.sqrt(w.sum()))), 2), dropped=why); print(json.dumps(out), round(time.time() - T0), 's', flush=True); out['injected'] = {}
+    psi, phi, ok, why = images(rows); mid = [phi[i, HALF + int(round(np.median(N[r]))) - 10:HALF + int(round(np.median(N[r]))) + 11, HALF + int(round(np.median(E[r]))) - 10:HALF + int(round(np.median(E[r]))) + 11].mean() / np.median(phi[i][phi[i] > 0]) for i, r in enumerate(ok)]; g = [r for r, m in zip(ok, mid) if m > .3]; why += [(rows[r]['image'][4:18], 'does not cover the target') for r, m in zip(ok, mid) if m <= .3]; rows, E, N, Ei, Ni = [rows[r] for r in g], E[g], N[g], Ei[g], Ni[g]; psi, phi, ok, _ = images(rows); E, N, Ei, Ni = E[ok], N[ok], Ei[ok], Ni[ok]; n = len(ok); B = lambda P, F, o: best(P, F, E, N, float(o[0]), float(o[1]), tx, ty)
+    jm = np.argmin(((E - np.median(E, 1, keepdims=True))**2 + (N - np.median(N, 1, keepdims=True))**2).sum(0)); wt = np.array([sum(phi[i, int(N[i, jm] + o[1]) + HALF, int(E[i, jm] + o[0]) + HALF] for i in range(n)) for o in np.r_[[(0, 0)], G]]); G = G[wt[1:] > .6 * wt[0]]; c = np.array([B(psi, phi, o)[0] for o in G]); pv = lambda v: float((1 + (c >= v).sum()) / (1 + len(c))); w = np.median(phi, axis=(1, 2)); fl = np.array([rows[i]['filt'] for i in ok])
+    out = dict(window=[a.d0, a.d1], orbit=a.orbit, listed=len(rows), used=n, filters={k: int((fl == k).sum()) for k in sorted(set(fl))}, nights=len({int(rows[i]['mjd']) for i in ok}), orbits=E.shape[1], spread=round(R, 1), places=len(c), median=round(float(np.median(c)), 2), top=np.sort(c)[-3:].round(2).tolist(), depth5=round(float(25 - 2.5 * np.log10(5 / np.sqrt(max(wt[0], 1e-9)))), 2), dropped=why); print(json.dumps({k: v for k, v in out.items() if k != 'dropped'}), len(why), 'dropped', round(time.time() - T0), 's', flush=True); out['injected'] = {}
     for mag in a.inject:                 # one source at every shifted place, in the raw images
         j = rng.integers(Ei.shape[1], size=len(G)); d = rng.uniform(-.75, .75, (len(G), 2)); FE, FN = np.full((len(G), len(rows)), 1e4), np.full((len(G), len(rows)), 1e4); FE[:, ok], FN[:, ok] = (Ei[:, j] + G[:, 0] + d[:, 0]).T, (Ni[:, j] + G[:, 1] + d[:, 1]).T; P, F, ok2, _ = images(rows, (mag, np.stack([FE, FN], 1)))
         if ok2 != ok: print('  other images dropped with sources in', len(ok2)); q = [ok2.index(i) for i in ok if i in ok2]
