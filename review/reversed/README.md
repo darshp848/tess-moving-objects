@@ -270,3 +270,110 @@ What the files say (worker B's `s0002_1_3.json` and `s0002_1_3_known.json`, my c
 What would settle it cheaply, if someone has the S2 1-3 cube again: the standard picture (`vet.picture`) and worker E's independent stack on this track; and the segments after masking. Without those, treat it as it is: a z 7.35 peak (below the follow-up threshold) at 17.7 px/day, in the speed band where the forward search has a surplus of false peaks.
 
 Not checked: the pixels; the star image along the path; the after-mask segments; any other sector or ground archive.
+
+
+---
+
+# Addition, 16:05 to 16:39 UTC: every fast-range forward peak at z >= 7.5 without a known object, all branches
+
+Asked by the session lead for the final report. Branches read at 16:04 UTC (`git fetch`): all that hold field files (lead, survey-b, c, d, e, h, j, m, n, linker and the session branches; each field counted once). `collect.py ... all` -> `table_all.csv` (246 field runs: 120 fast, 126 slow). `peakrows.py` and `survivors.py` -> **`fast_peaks_7.5.csv`, 195 rows**, one per peak, with: field, x, y, speed, z, crossing dose from catalogued faint asteroids within 1.5 px of the path and the mean dose of four shifted paths, the brightest asteroid of V < 17 that passes within 3 px, the share of the signal in the strongest of eight segments, whether worker D's known-object tool was run on the field, the follow-up state, and a worker's note found by text match (automatic; it can pick a wrong line).
+State comes from `results/OBJECTS.md` on lead (14:38 UTC), `STATUS.md` on lead (14:50), `SUMMARY-FABLE.md` (15:46), `SUMMARY-G.md` (15:44) and `REVIEW-S11-FABLE.md` on fable-s11. Words: confirmed, linked, known, not seen, none. "none (rejected: ...)" is a peak that a worker has thrown out as residue; "none (open: ...)" is on the lead's list of open peaks.
+
+"Without a known object" here means: not named by `search/known.py`, and not MATCH, NEAR or REPORTED in worker D's tool **where that tool was run. It was not run on 56 of the 120 fast fields**, so some of the 195 may be objects that only D's wider lists hold.
+
+## The 195 in numbers
+
+| | all | below 14 px/day | 14 px/day and more |
+|---|---|---|---|
+| rows | 195 | 85 | 110 |
+| state confirmed / linked / known | 1 / 6 / 1 | 1 / 3 / 1 | 0 / 3 / 0 |
+| state not seen | 2 | 0 | 2 |
+| rejected by a worker as residue | 26 | 15 | 11 |
+| asteroid brighter than V 17 within 3 px | 27 | 12 | 15 |
+| one faint-asteroid dose over 0.3 on the path | 58 | 16 | 42 |
+| mean dose on the path (shifted paths) | 0.30 (0.16) | 0.19 (0.13) | 0.39 (0.18) |
+| strongest segment holds 35% or more | 38 | 15 | 23 |
+| state none, not rejected, no bright asteroid | 145 | 60 | 85 |
+
+Of the 195, 153 are between z 7.5 and 9, and 97 of those are at 14 px/day or more.
+
+## Rows with z >= 9 (42 of the 195; all rows are in the CSV)
+
+| Field | x, y | px/day | z | dose (shifted) | bright asteroid within 3 px | strongest segment | state |
+|---|---|---|---|---|---|---|---|
+| s0001_1_2 | 89.7, 635.1 | 9.7 | 33.1 | 0.0 (0.01) | none | 0.17 | none |
+| s0029_1_1 | 874.7, -0.7 | 9.6 | 30.2 | 0.0 (0.02) | none | 0.23 | none |
+| s0002_1_3 | 1545.5, 1356.0 | 15.6 | 28.7 | 0.83 (0.17) | none | 0.15 | linked (S2, S43, S44; STATUS lead) |
+| s0011_1_4 | 973.4, 1831.6 | 13.2 | 27.0 | 0.02 (0.11) | none | 0.21 | linked (S11 and S37); review on fable-s11: undecided, not confirmed |
+| s0037_1_2 | 375.5, 1525.5 | 12.3 | 23.4 | 0.0 (0.05) | none | 0.17 | linked (second sector of the S11 1-4 object; same caveat) |
+| s0028_1_3 | 1479.7, 1957.5 | 8.9 | 14.9 | 0.09 (0.06) | none | 0.19 | none (open: Clean point source. No ZTF image. DECam rule by session G pushed 14:11) |
+| s0027_1_4 | 80.4, 1173.7 | 11.8 | 13.7 | 0.0 (0.15) | none | 0.22 | none (rejected: Probably a streak along the detector columns. A source on top of it is) |
+| s0020_1_2 | 737.8, 731.7 | 8.6 | 13.1 | 0.03 (0.03) | none | 0.18 | none |
+| s0036_1_3 | 767.4, 1158.6 | 14.9 | 12.9 | 0.17 (0.1) | none | 0.43 | not seen (rejected: Broad, dark lobes, uneven. Not seen in 16 ZTF images that would show i) |
+| s0020_1_4 | 2037.6, 731.5 | 16.6 | 12.6 | 0.03 (0.23) | (87) Sylvia V 12.3, 0.32 d | 0.39 | none (rejected: Residue of asteroid (87) Sylvia.) |
+| s0028_1_3 | 194.3, 1343.6 | 17.9 | 12.2 | 0.02 (0.2) | none | 0.18 | none (open: Clean point source, 17.9 px/day. DECam rule by session G, no result. S) |
+| s0032_1_3 | 1499.5, 546.3 | 18.4 | 12.1 | 0.07 (0.04) | (201) Penelope V 12.1, 0.34 d | 0.35 | none (rejected: Residue of (201) Penelope.) |
+| s0047_1_1 | 1366.5, 617.3 | 8.5 | 12.0 | 0.11 (0.03) | none | 0.25 | none (open: Not vetted, no picture note, no known-object check on file.) |
+| s0036_1_4 | 1707.7, 2035.2 | 14.0 | 11.6 | 0.24 (0.05) | (409) Aspasia V 11.1, 0.14 d | 0.32 | none (rejected: CCD edge, smear, asteroid (409) Aspasia crosses.) |
+| s0046_1_4 | 720.6, 975.5 | 8.3 | 11.4 | 0.0 (0.33) | none | 0.23 | none |
+| s0019_1_1 | 1839.7, 1506.5 | 17.2 | 11.2 | 0.0 (0.03) | none | 0.17 | none (one sector; ZTF does not decide) |
+| s0036_1_4 | 792.1, 791.9 | 11.7 | 10.9 | 0.21 (0.13) | none | 0.22 | none (open: Clean point source. No match in six lists. Ground search running (work) |
+| s0011_1_2 | 223.9, 1537.9 | 16.6 | 10.5 | 0.0 (0.04) | none | 0.25 | none |
+| s0003_1_2 | 1000.6, 1441.9 | 8.4 | 10.4 | 0.0 (0.02) | none | 0.2 | none |
+| s0032_1_3 | 835.7, 556.9 | 12.3 | 10.3 | 0.37 (0.13) | (201) Penelope V 12.1, 0.11 d | 0.34 | none (rejected: Residue of (201) Penelope.) |
+| s0006_1_4 | 959.9, 1071.9 | 9.6 | 10.0 | 0.15 (0.13) | none | 0.17 | confirmed (STATUS lead) |
+| s0009_1_1 | 313.4, 692.8 | 8.2 | 9.9 | 0.0 (0.02) | none | 0.2 | none |
+| s0009_1_4 | 699.8, 810.0 | 12.6 | 9.9 | 0.06 (0.08) | (85) Io V 12.4, 0.23 d | 0.34 | none (rejected: Residue of asteroid (85) Io.) |
+| s0003_1_3 | 315.1, 432.0 | 18.2 | 9.8 | 0.37 (0.27) | none | 0.21 | not seen (DECam, worker C) |
+| s0012_1_4 | 529.3, 703.4 | 10.4 | 9.8 | 0.0 (0.4) | none | 0.2 | none (open: Clean point source. Session K not run. No follow-up claimed.) |
+| s0001_1_2 | 682.5, 604.6 | 6.0 | 9.7 | 0.1 (0.11) | none | 0.16 | none |
+| s0017_1_1 | 1156.9, 1519.9 | 7.2 | 9.6 | 0.0 (0.04) | none | 0.21 | none |
+| s0018_1_2 | 170.5, 2029.1 | 7.8 | 9.6 | 0.0 (0.02) | none | 0.2 | none |
+| s0020_1_4 | 1546.8, 200.2 | 14.4 | 9.5 | 0.21 (0.29) | (363) Padua V 13.0, 0.20 d | 0.41 | none (rejected: Residue of asteroid (363) Padua.) |
+| s0032_1_3 | 1044.5, 562.7 | 7.9 | 9.5 | 0.08 (0.2) | (201) Penelope V 12.1, 0.17 d | 0.46 | none (rejected: Residue of (201) Penelope.) |
+| s0033_1_4 | 1252.7, 335.0 | 13.9 | 9.5 | 0.3 (0.21) | none | 0.31 | none (rejected: Residue: steps, dark patches, wide.) |
+| s0036_1_2 | 886.7, 734.9 | 9.9 | 9.5 | 0.05 (0.01) | none | 0.19 | none (open: Field finished at 14:36. Not vetted, no known-object check yet.) |
+| s0046_1_4 | 826.4, 1149.0 | 8.8 | 9.3 | 0.54 (0.4) | none | 0.23 | none |
+| s0001_1_3 | 676.8, 1697.3 | 17.0 | 9.1 | 0.0 (0.08) | none | 0.23 | linked (linked candidate (one sector + one night by others)) |
+| s0009_1_3 | 767.2, 1800.8 | 11.4 | 9.1 | 0.54 (0.17) | none | 0.57 | none (rejected: Smeared; the signal comes from the last two days.) |
+| s0019_1_2 | 848.3, 803.2 | 6.9 | 9.1 | 0.03 (0.0) | none | 0.28 | linked (three sectors; STATUS lead) |
+| s0027_1_3 | 2034.9, 755.9 | 7.7 | 9.1 | 0.48 (0.1) | (454) Mathesis V 12.8, 0.14 d | 0.34 | none (rejected: One step beside a bright streak at the CCD edge.) |
+| s0034_1_3 | 1074.7, 8.7 | 18.0 | 9.1 | 0.25 (0.06) | none | 0.35 | none (rejected: Star residue at the CCD edge.) |
+| s0046_1_4 | 677.8, 1736.9 | 17.5 | 9.1 | 1.76 (0.51) | none | 0.23 | none |
+| s0061_1_4 | 2042.7, 1132.9 | 11.8 | 9.1 | 0.17 (0.06) | (732) Tjilaki V 14.1, 0.16 d | 0.35 | none |
+| s0001_1_1 | 1338.5, 470.8 | 7.3 | 9.0 | 0.0 (0.01) | none | 0.17 | none |
+| s0073_1_4 | 417.7, 1790.3 | 7.3 | 9.0 | 0.01 (0.06) | none | 0.24 | none |
+
+Two rows above 15 have had no follow-up on file in the summaries I was told to read: S1 1-2 (89.7, 635.1), z 33.1 (worker M: unmatched, very bright, leaves the chip) and S29 1-1 (874.7, -0.7), z 30.2 (at the chip edge). They need the known-object tool and a picture before anything is said about them.
+
+A correction to my first report: I wrote that the S7 1-4 slow peak at (784, 1742) "may hold residue" because shuffled data gave peaks near it. `SUMMARY-FABLE.md` now lists it as confirmed from the ground (DECam, three nights passing the rule). The shuffle hint was wrong for that peak.
+
+## Two numbers for the report
+
+**(1) Fast range, 120 fields.**
+- Shuffle rate of false forward peaks at z >= 7.5: 7 peaks in 6 shuffles of 3 fields = 1.2 +- 0.4 per field (Poisson error of 7 counts only; three fields cannot show how much it varies from field to field). By speed: 4 below 14 px/day (0.7 +- 0.3 per field), 3 at 14 px/day and more (0.5 +- 0.3).
+- Expected false forward peaks in 120 fields: **140 +- 53** (below 14 px/day: 80 +- 40; 14 px/day and more: 60 +- 35).
+- Found, forward, no known object: **195** (85 below, 110 at 14 px/day and more). The reversed search found 44 (24 and 20).
+- So the shuffle rate accounts for most or all of the 195 within its error; the reversed count accounts for less than a quarter. At 14 px/day and more the count found (110) is above the shuffle expectation (60 +- 35) by 1.4 times its error, which fits a shuffle rate measured on three fields without a Trojan cloud or many bright asteroids.
+- The shuffle rate overstates where a bright asteroid trail is in the field (two of the seven shuffled peaks, z 9.8 and 11.9, sit on one such trail), and it was measured on 30-minute sectors only.
+
+**(2) Slow range, 126 field runs.**
+- Reversed: 44 peaks at z >= 7.5 = 0.35 per field. (Stored flags; fields run before 10:46 UTC still use the older slow cut, see mistake 4 of the first report.)
+- Shuffle: one field only (S7 1-4, six shuffles): 6 forward peaks = 1.0 +- 0.4 per field, and 14 reversed = 2.3 per field. That field has a bright asteroid trail that makes most of them, so I do not take 1.0 as the survey rate.
+- Found, forward, no known object: **86.** Expected false ones: 44 +- 7 from the reversed rate (excess 42 +- 11); up to 126 +- 51 if the one-field shuffle rate held everywhere, which I doubt.
+- The slow range showed no forward preference in the shuffle test, so the reversed rate is the better estimate there: about half of the 86 are expected to be false, about half real or known only to lists not checked. By z: reversed peaks stop at 8.9; 25 of the 86 forward peaks are at z 9 or more.
+
+## Which named fast-range objects stand on z alone
+
+The false class reaches about z 14 in the fast range: the highest reversed peak in 120 fields is 13.3 (five reversed peaks at 9 or more), shuffled forward peaks reach 9.8 and 11.9, and forward peaks rejected by the workers as residue reach 12.1 to 13.7.
+
+- **S2 1-3, z 28.7:** far above the false class by z alone (twice its highest value); 15.6 px/day, no bright asteroid, dose 0.83 from faint crossings that add at most about 1 to z.
+- **S11 1-4, z 27 (and its S37 1-2 peak, z 23.4):** far above the false class by z alone; that makes it a real moving source in each sector, it does not settle what it is (the review on fable-s11 calls it undecided).
+- **S28 1-3, z 14.9 (8.9 px/day):** above every false value seen, but only by about one unit, in a 10-minute sector where no shuffle was run: not far enough by z alone; it has in its favour a speed below 14 px/day, no asteroid on the path (dose 0.09) and even segments (strongest 19%).
+- **S28 1-3, z 12.2 (17.9 px/day):** not far enough by z alone; it is inside the range of rejected artefacts and in the fast band, though with no asteroid on the path (dose 0.02) and even segments (18%).
+- **S19 1-1, z 11.2 (17.2 px/day):** not far enough by z alone, and the weakest of the named ones: fast band, one sector, the second program gives 6.7 to 7.0, ZTF does not decide.
+- **S6 1-4, z 10.0 (9.6 px/day):** not far enough by z alone; it stands on the ground confirmation.
+- **Peak 2, S19 1-2, z 9.1 (6.9 px/day):** not far enough by z alone; it stands on three TESS sectors and the ZTF sums.
+- **S17 1-4 fast, z 8.7 (16.5 px/day):** not far enough by z alone, and it is in the fast band; it stands only on the ZTF stack of one season.
+
+Not checked in this addition: no pixels; the states are copied from the summaries named, not tested; worker notes are matched by text; sectors of 10-minute and 200-second cadence have no shuffle measurement; the 56 fields without worker D's tool.

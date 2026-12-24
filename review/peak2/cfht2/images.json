@@ -1,0 +1,106 @@
+[
+ {
+  "obs": "1038341",
+  "band": "i",
+  "ra": 14.09,
+  "dec": 41.84,
+  "mjd_start_approx": 54765.2788,
+  "exptime": 450
+ },
+ {
+  "obs": "1038342",
+  "band": "i",
+  "ra": 14.09,
+  "dec": 41.84,
+  "mjd_start_approx": 54765.2846,
+  "exptime": 450
+ },
+ {
+  "obs": "1038343",
+  "band": "i",
+  "ra": 14.0894,
+  "dec": 41.8394,
+  "mjd_start_approx": 54765.2904,
+  "exptime": 450
+ },
+ {
+  "obs": "1118978",
+  "band": "g",
+  "ra": 19.0289,
+  "dec": 43.3706,
+  "mjd_start_approx": 55094.4101,
+  "exptime": 450
+ },
+ {
+  "obs": "1118979",
+  "band": "g",
+  "ra": 19.0289,
+  "dec": 43.3706,
+  "mjd_start_approx": 55094.4158,
+  "exptime": 450
+ },
+ {
+  "obs": "1119092",
+  "band": "g",
+  "ra": 18.9939,
+  "dec": 43.3711,
+  "mjd_start_approx": 55095.3483,
+  "exptime": 450
+ },
+ {
+  "obs": "1119093",
+  "band": "g",
+  "ra": 18.9933,
+  "dec": 43.3711,
+  "mjd_start_approx": 55095.354,
+  "exptime": 450
+ },
+ {
+  "obs": "1119094",
+  "band": "g",
+  "ra": 18.9933,
+  "dec": 43.3711,
+  "mjd_start_approx": 55095.3598,
+  "exptime": 450
+ },
+ {
+  "obs": "1119102",
+  "band": "i",
+  "ra": 18.9911,
+  "dec": 43.3711,
+  "mjd_start_approx": 55095.42,
+  "exptime": 450
+ },
+ {
+  "obs": "1119103",
+  "band": "i",
+  "ra": 18.9906,
+  "dec": 43.3711,
+  "mjd_start_approx": 55095.4258,
+  "exptime": 450
+ },
+ {
+  "obs": "1119104",
+  "band": "i",
+  "ra": 18.9906,
+  "dec": 43.3711,
+  "mjd_start_approx": 55095.4316,
+  "exptime": 450
+ },
+ {
+  "obs": "1119414",
+  "band": "g",
+  "ra": 18.9533,
+  "dec": 43.3711,
+  "mjd_start_approx": 55096.4143,
+  "exptime": 45
+ },
+ {
+  "obs": "1119451",
+  "band": "i",
+  "ra": 18.9517,
+  "dec": 43.3711,
+  "mjd_start_approx": 55096.4588,
+  "exptime": 45
+ }
+]

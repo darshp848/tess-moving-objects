@@ -1,0 +1,38 @@
+Session R, second and separate measurement of "peak 2" in CFHT MegaPrime single images. Output of this directory only.
+Rules written 2026-12-24T16:37:28Z, before any CFHT pixel was read by me.
+From review/peak2/cfht/ I read ONLY predictions.json, and from it only the exposure list, band, start time, exposure time and the
+predicted places rounded to 2 arcsec (images.json). Nothing else in that directory is opened until my_positions.json is closed
+(sha256 and time in README.md). The other agent's code is not read; the star tie and centroid are my own (S13 routines reused where they fit).
+
+ exposure  band  rounded RA, Dec (deg)   start MJD   exptime (s)
+ 1038341p  i     14.0900 41.8400       54765.2788  450
+ 1038342p  i     14.0900 41.8400       54765.2846  450
+ 1038343p  i     14.0894 41.8394       54765.2904  450
+ 1118978p  g     19.0289 43.3706       55094.4101  450
+ 1118979p  g     19.0289 43.3706       55094.4158  450
+ 1119092p  g     18.9939 43.3711       55095.3483  450
+ 1119093p  g     18.9933 43.3711       55095.3540  450
+ 1119094p  g     18.9933 43.3711       55095.3598  450
+ 1119102p  i     18.9911 43.3711       55095.4200  450
+ 1119103p  i     18.9906 43.3711       55095.4258  450
+ 1119104p  i     18.9906 43.3711       55095.4316  450
+ 1119414p  g     18.9533 43.3711       55096.4143  45
+ 1119451p  i     18.9517 43.3711       55096.4588  45
+
+Rules (fixed now):
+A. Per exposure: a star-like source with S/N >= 5 (amplitude over its error in a fixed-width Gaussian fit; width from stars of the
+   same chip) within 3 arcsec of the rounded place. If a star lies within 3.5 arcsec of the source, both are fitted together
+   (two Gaussians of the star width, shared background) and the position is marked "blended".
+B. Absent: at my measured sky place, forced S/N < 3.5 in an exposure at least 30 minutes away or of another night (same chip stack
+   of this list; each place is tested in all such exposures that cover it).
+C. Motion: between the first and last exposure of a night the source moves by the predicted amount (about 4.2 arcsec per hour
+   westward in 2009). Pass if my measured motion agrees with the motion of my own fitted orbit within 3 sigma of the measured motion,
+   and its direction is westward. The measured motion per night is given.
+D. Tie: Gaia DR3 moved to the date (proper motion, parallax). Robust matching (the header WCS is known to be off by 19 to 26 arcsec,
+   scale and rotation); at least a quadratic fit, stars within 5 arcmin. Tie error = formal error at the object plus the spread
+   between a quadratic and a cubic fit.
+E. Time: mid-exposure = header MJD-OBS + EXPTIME/2 (keywords named in the output; compared with DATE-OBS/UTC-OBS).
+F. Orbit: one orbit through all my positions plus the seven MPC unlinked positions of ../itf_from_methods.json (0.3 arcsec per axis
+   assumed for those). Acceptable if chi-square probability > 0.001. Blended positions are fitted with their own (larger) errors;
+   the fit is also run without them.
+G. Comparison with the other agent: disagreement = more than 2 combined sigma in either axis.

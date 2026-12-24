@@ -1,5 +1,10 @@
 # Alerts from session R (Fable review). Mistakes that touch a running search stand here, newest first
 
+## 16:42 UTC, 24 December 2026: numbers for the whole survey (120 fast fields)
+- Fast range: 195 forward peaks at z >= 7.5 without a known object; about 140 +- 53 expected false from the shuffle rate; 44 reversed. The false class reaches about z 14. Only the S2 1-3 and S11 1-4 sources stand by z alone.
+- Two unexplained fast peaks above z 30 have no follow-up yet: S1 1-2 (89.7, 635.1) z 33.1 and S29 1-1 (874.7, -0.7) z 30.2 (chip edge). Known-object tool and a picture first.
+- Worker D's known-object tool has not been run on 56 of the 120 fast fields.
+
 ## 15:27 UTC, 24 December 2026: the mask fix was tested and is NOT a full fix; use shuffled cubes as the fast-range null
 - S2 1-3 and S7 1-3 with all catalogued asteroids to V 21.5 masked (rule written first): fast forward peaks at z >= 6.5 and 14 px/day and more fall from 60 to 34, reversed from 22 to 17. About half of the surplus goes, half stays. Controls keep their z (Sector 2 source 28.7 to 28.4).
 - Do not adopt the mask as built: enlarged masks for bright asteroids create new peaks on their trails (local S/N scaling reads blanked pixels as quiet sky, `search/report.py` line 27).
