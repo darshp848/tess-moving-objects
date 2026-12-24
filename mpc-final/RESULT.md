@@ -6,26 +6,26 @@
 
 | Object | Result | Positions | Nights | rms per axis (arcsec) | Chance of chi-square | Largest residual (sigma) | Largest difference between the programs (arcsec) | Main doubt |
 |---|---|---|---|---|---|---|---|---|
-| TMOA02 | **PASS** | 15 | 13 | 0.068 | 0.854 | 2.29 | 0.0001 | Many single, faint positions (Pan-STARRS S/N 5 to 6.5 in part). The two services that list known objects by place gave no answer for four nights. |
-| TMOA05 | **PASS** | 13 | 8 | 0.055 | 0.798 | 1.94 | 0.0000 | The night of 3 March 2016 comes from raw chips and has no asteroid test of its time. |
-| TMOA11 | **PASS** | 7 | 4 | 0.057 | 0.122 | 1.88 | 0.0000 | **The link to the only image of 2014 is hardly tested by the reported positions.** It rests on TESS, which is not in the file. |
-| TMOA13 | **PASS** | 10 | 7 | 0.046 | 0.678 | 2.17 | 0.0000 | Weak image of 24 November 2015 (S/N 6); arc of only two years. |
-| TMOA14 | **PASS** | 21 | 5 | 0.025 | 0.982 | 1.84 | 0.0000 | Only two groups of nights, nine years apart; the link rests mostly on TESS. |
-| TMOA19 | **PASS** | 8 | 6 | 0.041 | 0.371 | 1.79 | 0.0000 | The size of the orbit hangs on the two end nights; one telescope. |
+| TMOA02 | **PASS** | 15 | 13 | 0.068 | 0.854 | 2.29 | 0.0001 | Five of the 15 positions are faint (S/N 5.4 to 6.4), all from resampled Pan-STARRS images. |
+| TMOA05 | **PASS** | 13 | 8 | 0.055 | 0.798 | 1.94 | under 0.0001 | The night of 3 March 2016 comes from raw chips and has no asteroid test of its time. |
+| TMOA11 | **PASS** | 7 | 4 | 0.057 | 0.122 | 1.88 | under 0.0001 | **The link to the only image of 2014 is hardly tested by the reported positions.** It rests on TESS, which is not in the file. |
+| TMOA13 | **PASS** | 10 | 7 | 0.046 | 0.678 | 2.17 | under 0.0001 | Weak image of 24 November 2015 (S/N 6); arc of only two years. |
+| TMOA14 | **PASS** | 21 | 5 | 0.025 | 0.982 | 1.84 | under 0.0001 | Only two groups of nights, nine years apart; the link rests mostly on TESS. |
+| TMOA19 | **PASS** | 8 | 6 | 0.041 | 0.371 | 1.79 | under 0.0001 | The size of the orbit hangs on the two end nights; one telescope. |
 | TMOA24 | **PASS** | 28 | 17 | 0.058 | 0.824 | 1.43 | 0.0001 | 11 of 17 nights have one position; one telescope. |
-| TMOA27 | **PASS** | 17 | 10 | 0.029 | 0.936 | 1.84 | 0.0000 | The CFHT time could be 3.3 s earlier, if the other header field is right (0.002 arcsec). |
-| TMOA32 | **PASS** | 14 | 11 | 0.036 | 0.986 | 1.81 | 0.0000 | Eight of the 14 positions were measured only by GPT sessions, none by Claude. |
+| TMOA27 | **PASS** | 17 | 10 | 0.029 | 0.936 | 1.84 | under 0.0001 | The CFHT time could be 3.3 s earlier, if the other header field is right (0.002 arcsec). |
+| TMOA32 | **PASS** | 14 | 11 | 0.036 | 0.986 | 1.81 | under 0.0001 | Eight of the 14 positions were measured only by GPT sessions, none by Claude. |
 
 - "Nights" counts UTC dates per station. Programs: `tools/splits.py` and layup 1.1.0 (with ASSIST). A PASS means that the file is consistent and one orbit fits it. It does not show that nobody else has the object.
 - TMOA11 has 7 positions and TMOA32 14, after the files changed at 22:52 UTC; both were fitted again. The other seven files did not change.
 
 ## Where I had to judge
-- **TMOA27 and TMOA13, CFHT times.** The rule says header start plus half the exposure. These headers hold two starts. The files use the shutter times, which give a middle 3.2 to 3.3 s later (TMOA27) and about 2.4 s later (TMOA13) than the other start field. The Canadian archive's own start is the earlier field. Both measuring sessions chose the shutter, and the effect is at most 0.002 arcsec. I counted this as no error. Someone who reads the rule as the other field would call it one. **TMOA14** uses the other field, because its shutter fields are 0; its CFHT times may be some seconds early (under 0.01 arcsec).
+- **TMOA27 and TMOA13, CFHT times.** The rule says header start plus half the exposure. These headers hold two starts. The files use the shutter times, which give a middle 3.2 to 3.3 s later (TMOA27) and about 2.4 s later (TMOA13) than the other start field. For TMOA27 the Canadian archive's own start is the earlier field (one query today). For TMOA13 the note says that this field is the start of the sequence, before the shutter opens. Both measuring sessions chose the shutter, and the effect is at most 0.002 arcsec. I counted this as no error. Someone who reads the rule as the other field would call it one. **TMOA14** uses the other field, because its shutter fields are 0; its CFHT times may be some seconds early (under 0.01 arcsec).
 - **layup stopped too early on TMOA14** at first (chi-square 231). Given its own result as a new start, it went to 20.5, the same as `splits.py`. I then gave every object's result back in this way until chi-square stood still. Only TMOA14 changed. layup's second engine found the same orbit for TMOA14 without any start from us.
 - For TMOA32 both engines of layup, and for TMOA14 its first engine, found no first orbit alone. They were started from the `splits.py` orbit made wrong by about 1 percent. For these the second program confirms the fit, less so the search for it.
 
 ## Doubts per object, and does any speak against reporting?
-- **TMOA02:** eight of the 21 positions first measured were weak (S/N under 6.5); some of these are in the file. The Pan-STARRS places come from resampled images. JPL's identification service and SkyBoT did not answer for 10 November 2009, 16 August and 16 September 2010 and 24 October 2013; the orbit lists cover those nights. Not against reporting.
+- **TMOA02:** five of the 15 positions have S/N under 6.5. The Pan-STARRS places come from resampled images. For four nights JPL's identification service and SkyBoT did not answer the Claude session; they did answer the GPT session, with no match (nearest body 135 arcsec). Not against reporting.
 - **TMOA05:** the 2016 time is untested, and a star lies 4 arcsec from those places. Without 2016 the other nights still predict it within 0.19 arcsec. Not against reporting.
 - **TMOA11:** six positions lie within 33 days of 2018; one image of 2014 gives the long arc. From 2018 alone the 2014 place is missed by 634 arcsec, with an error of 2,019 arcsec. A source up to 2.3 degrees off along the path (and 189 arcsec across it) would also have fitted. So the good chi-square says little about this link. GPT's test with three TESS sectors added predicts the 2014 place within 3.8 arcsec, which is real support, but it is not in the file. If the link is wrong, the orbit size is wrong too. **I would not report it yet.** If it is sent, the comment should say that the 2014 position is a single one.
 - **TMOA13:** the two r magnitudes of February 2016 differ by 0.64 (about 3.5 sigma). Two asteroids hint at a Mayall clock error of about 13 s, under 0.01 arcsec here. Not against reporting.
@@ -82,7 +82,7 @@ A second AI session chose TMOA02, TMOA13 and TMOA14 and did not see my numbers. 
 
 ## Not checked
 - I opened no image. NOIRLab's archive resets connections from this machine, and its Data Lab tables timed out.
-- I did not repeat the searches for known objects. "No match" is taken from the notes and GPT reports of today. SkyBoT was not answered for TMOA19, 27 and 32. Unpublished lists and circulars were not searched.
+- I did not repeat the searches for known objects. "No match" is taken from the notes and GPT reports of today. SkyBoT did not answer the Claude session for TMOA19, 27 and 32, but answered the GPT session, with no match. For the later TMOA32 images it refused a test query; JPL, the orbit file and the isolated tracklets were searched for those. Unpublished lists and circulars were not searched.
 - The official ADES tools were not run here.
 
 ## Repeat it
