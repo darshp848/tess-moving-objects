@@ -43,7 +43,14 @@ if 'rebuild' in sys.argv:
     subprocess.run(['bash', str(REPO/'tools/d/rebuild.sh')]); print(f'{now():%H:%M} rebuild ended', flush=True)
 mine = {tuple(map(int, l.split(',')[:3])) for l in f.read_text().splitlines()[1:]}; fail = 0
 (REPO/'results/part-d').mkdir(parents=True, exist_ok=True)
-for s, c, d, p in order():
+def queue():
+    done = set()
+    while True:
+        pf = REPO/'tools/d/priority.txt'; P = [tuple(map(int, l.split()[:3]))+('B',) for l in pf.read_text().splitlines() if l.strip()] if pf.exists() else []
+        q = next((x for x in P+order() if x[:3] not in done), None)
+        if q is None: return
+        done.add(q[:3]); yield q
+for s, c, d, p in queue():
     n = f's{s:04}_{c}_{d}'; k = (s, c, d)
     if (REPO/f'results/part-d/{n}_slow.json').exists() or n in sys.argv[1:]: continue
     if now().strftime('%H%M') >= '1815': print('18:15 reached'); break
