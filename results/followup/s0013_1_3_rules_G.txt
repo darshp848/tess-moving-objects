@@ -72,3 +72,10 @@ Thu Dec 24 14:59:17 UTC 2026 RESULT, identity test for p1 = Candidate-1 (rule co
  Note: the S94 strip was read with one data offset for all frames; Sector 105 showed that the header length can differ between frames, so the reader now takes it per frame (S105 was read that way). S94 is read again (s94_p1b); its number is added below if it changes.
  So p1 is the object Han et al. 2026 list as Candidate-1: same CCDs, same sectors, flux within a factor 1.5, same inclination and distance, on the track of our ground orbit to within half a pixel.
  What is not shown: their own track positions (not published), so "same object" rests on those five agreements.
+
+Thu Dec 24 15:17:22 UTC 2026 RESULT, identity test for p3 = Candidate-3 (rule committed at eaaf1f1 before any pixel of these sectors): PASS in all three sectors the paper names, each with ZERO shift along the track.
+ S67 cam 1 CCD 2: S/N 10.6, flux 0.35 e/s (paper 7.6, 0.46 +- 0.06); best along-track shift 0.0 px, across 0.0; 322 shifted tracks (each with 25 along-track trials): highest 4.0.
+ S95 cam 1 CCD 1: S/N 12.8, flux 0.39 e/s (paper 9.2, 0.47 +- 0.05); shift 0.0, across 0.0; highest of 322 nulls 4.2.
+ S105 cam 1 CCD 2: S/N 11.7, flux 0.35 e/s (paper 9.4, 0.40 +- 0.04); shift 0.0, across 0.0; highest of 240 nulls 3.1.
+ So p3 is the object Han et al. 2026 list as Candidate-3. And the five-night ground orbit (which took the 2022-06-29 source as a hypothesis) predicts TESS in 2023, 2025 and 2026 to within half a pixel
+ with data it never used: that settles the ground detection of p3 too. Fluxes here run 0.75 to 0.9 of the paper's (SPOC frames and a Gaussian profile here, TICA frames there); the same holds for p1.
