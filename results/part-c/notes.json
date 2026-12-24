@@ -42,5 +42,8 @@
  "s0003_1_1_slow fwd 2023 1984": "UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C)",
  "s0003_1_1_slow fwd 1311 1566": "UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C)",
  "s0023_1_1 fwd 216 556": "ARTEFACT: star residue, signal only at the two ends",
- "s0023_1_1_slow fwd 1694 330": "ARTEFACT: star residue beside a bright pair"
+ "s0023_1_1_slow fwd 1694 330": "ARTEFACT: star residue beside a bright pair",
+ "s0021_1_1_slow fwd 1334 1213": "UNEXPLAINED. Clean point source, steady. Second look: S48 1-2 (70% of orbits) runs next, box written first",
+ "s0021_1_1_slow fwd 1537 617": "UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first",
+ "s0021_1_1 fwd 782 287": "OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up"
 }

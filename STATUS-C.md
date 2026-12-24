@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 16:00 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 16:02 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -17,9 +17,9 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S37 1-4 | fast | 944.4, 1089.3 | 193.014, -18.659 at 2319.94 | 16.1, -1.33 | 7.2 | 7.5 | 22.3 | Crossed by asteroid (639) Latona, V 13.1; z at the threshold: not followed |
 | S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 | UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C) |
 | S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 | UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C) |
-| S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 |  |
-| S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 |  |
-| S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 |  |
+| S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
+| S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | UNEXPLAINED. Clean point source, steady. Second look: S48 1-2 (70% of orbits) runs next, box written first |
+| S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -218,13 +218,13 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S23 1-1 | slow | fwd | 1694.5, 330.0 | 2.64, -0.01 | 8.1 | 22.5 | nothing known | ARTEFACT: star residue beside a bright pair |
 | S21 1-1 | fast | fwd | 51.2, 1509.7 | 8.13, 0.25 | 18.6 | 21.5 | MATCH (523753) 2014 WV508 V 21.4 |  |
 | S21 1-1 | fast | fwd | 1140.9, 1163.2 | 6.24, 0.36 | 9.5 | 22.5 | MATCH (666802) 2010 UU110 V 22.2 |  |
-| S21 1-1 | fast | fwd | 781.8, 287.3 | 14.79, -6.36 | 8.0 | 22.6 | nothing known |  |
+| S21 1-1 | fast | fwd | 781.8, 287.3 | 14.79, -6.36 | 8.0 | 22.6 | nothing known | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
 | S21 1-1 | slow | fwd | 1018.6, 1198.0 | 3.83, 0.17 | 30.3 | 21.1 | MATCH (315530) 2008 AP129 V 20.8 |  |
 | S21 1-1 | slow | fwd | 785.7, 1056.7 | 3.44, 0.12 | 25.9 | 21.5 | MATCH (495603) 2015 AM281 V 21.2 |  |
-| S21 1-1 | slow | fwd | 1333.9, 1213.3 | 4.65, -0.06 | 10.7 | 22.4 | nothing known |  |
+| S21 1-1 | slow | fwd | 1333.9, 1213.3 | 4.65, -0.06 | 10.7 | 22.4 | nothing known | UNEXPLAINED. Clean point source, steady. Second look: S48 1-2 (70% of orbits) runs next, box written first |
 | S21 1-1 | slow | fwd | 1141.0, 1163.1 | 6.25, 0.35 | 9.2 | 22.3 | MATCH (666802) 2010 UU110 V 22.2 |  |
 | S21 1-1 | slow | fwd | 2033.0, 738.7 | 3.8, -0.45 | 8.0 | 22.4 | MATCH (535230) 2014 YH50 V 22.3 |  |
-| S21 1-1 | slow | fwd | 1537.1, 617.1 | 3.88, -0.14 | 7.6 | 22.7 | nothing known |  |
+| S21 1-1 | slow | fwd | 1537.1, 617.1 | 3.88, -0.14 | 7.6 | 22.7 | nothing known | UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |

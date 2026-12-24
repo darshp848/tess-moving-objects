@@ -1,0 +1,29 @@
+2026-12-24 15:37:21 UTC. RULE 1 for ground images of peak S3 1-1 slow (1311.0, 1565.8), z 8.2.
+Written before any image pixel for this peak was loaded. So far only exposure lists and chip outlines were read.
+Orbit cloud: straight sky track of Sector 3 with errors 4 arcsec and 0.5 arcsec/day per axis, distance flat in ln(r) 5 to 100 au, radial speed flat,
+all bound orbits, forward and backward. Seen from Cerro Tololo with light time. Mid-times: MJD-OBS of the survey table plus half the exposure.
+DECam images (Legacy Surveys viewers DR10 and DR11) that hold part of the cloud, 1 Aug to 4 Dec 2018. RA Dec, covariance E,N in arcsec^2:
+ c4d_180901_090610 z 80 s  mid 58362.37976  14.57907 -16.58554  cov 554 -333 702  share 0.80  chips decam-767656-N14
+ c4d_180907_054921 r 40 s  mid 58368.24284  14.48438 -16.65761  cov 278 -126 396  share 1.00  chips decam-770092-N14
+ c4d_180907_055029 g 56 s  mid 58368.24373  14.48437 -16.65762  cov 278 -126 396  share 1.00  chips decam-770093-N14
+ c4d_180911_034044 g 94 s  mid 58372.15384  14.41733 -16.70476  cov 177 -56 253  share 1.00  chips decam-771890-N28
+ c4d_180911_034246 r 53 s  mid 58372.15501  14.41731 -16.70477  cov 177 -56 253  share 1.00  chips decam-771891-N28
+Expected brightness: r 22.4 to 23.0, g 22.9 to 23.8, i 22.0 to 22.8, z 21.9 to 22.7 (V 22.7 to 23.2).
+An image counts only at 5 sigma point-source depth (AB) g 24.0, r 23.3, i 23.0, z 22.7 or deeper.
+A source passes in one image if all hold:
+ a) S/N >= 5 in the smoothed image, not within 25 pixels of the chip edge or 4 pixels of a masked pixel;
+ b) inside the 95% region (chi2 < 5.99 for 2 numbers, 0.2 arcsec added);
+ c) S/N < 3.5 within 1 pixel of the place in each of up to 12 images of other nights (at least 3), same band first; mean of them < 3.5.
+    The value within 2 pixels is given as well;
+ d) fitted width 0.75 to 1.35 of the stars in the image.
+The regions are large, so one night alone proves nothing. A chain of passing sources, one per night, must have one orbit with the TESS track
+ (chi2 p > 0.01). Two images of one night must show the same source. "Settled" = at least two passing nights that count, of which at least one
+ was predicted from an orbit that did not use it, with a region where at most 2 of 50 shifted places pass.
+ Later predictions are written here with a time before each look.
+A miss: if an image that counts holds the whole region of a fitted orbit on good pixels free of catalog sources and shows nothing, that orbit is wrong.
+If no chain exists although the images count and cover the cloud, that counts against the peak.
+Control: 50 shifted places per image.
+
+2026-12-24 15:47:27 UTC. CHANGE for speed, all images. A source is called fixed, and fails, if the Legacy DR10 catalog has a source within 1 arcsec with
+ more than half of its flux. The others are compared with up to 8 (not 12) images of other nights. Seen before this change: for the peak (2022.9, 1983.5) one chip
+ (c4d_180911_033735 g, S17, 18% of the cloud, too shallow to count) with no passing source; for the peak (1311.0, 1565.8) nothing.
