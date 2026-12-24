@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-14:14 UTC, 24 Dec 2026.
+14:15 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -14,9 +14,12 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0005_1_3 | 12:15 / 2:0 / 0:0 | 27 31 35 38 41 | 8:1 / 8:0 / 5:0 | 16 22 27 35 39 | 13 |
 | s0029_1_3 | 34:12 / 7:1 / 0:0 | 26 29 32 34 37 | 1:0 / 1:0 / 1:0 | 12 16 23 29 33 | 17 |
 | s0035_1_3 | 44:15 / 6:3 / 3:1 | 26 29 33 36 38 | 6:0 / 5:0 / 5:0 | 12 19 25 32 38 | 14 |
+| s0022_1_1 | - | - | - | - | 0 |
 
 Total 6 to 18 px/day, 4 fields, forward:reversed: 129:55 at 6.5, 22:4 at 7, 5:1 at 7.5, 2:0 at 8.  
 Total 1 to 6 px/day, 4 fields, forward:reversed: 25:2 at 6.5, 20:0 at 7, 16:0 at 7.5, 13:0 at 8.  
+
+Claimed, not finished: s0022_1_1.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -54,7 +57,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
-| s0035_1_3_fast_rev1 | 1669.0, 1451.3 | -15.18, -1.47 | 7.3 | 7.57 | 22.8 | 0.8 |  |
+| s0035_1_3_fast_rev1 | 1669.0, 1451.3 | -15.18, -1.47 | 7.3 | 7.57 | 22.8 | 0.8 | Picture: weak vertical streak beside the track, not quite point-like. Reversed, so false by construction |
 
 ## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
 
