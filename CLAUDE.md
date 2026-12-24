@@ -26,3 +26,4 @@ Private research workspace: a blind search of public TESS images for undiscovere
 7. Never call something new or first because a search found nothing. Say what was searched and on what date.
 8. Report null results and failed checks as plainly as successes. Say what was not checked.
 9. Plain words and short sentences. No superlatives.
+10. Keep asking whether another technique would do better: at every gate, about every two hours in a long run, and after any disappointing result. Ask a Fable subagent for ideas, and test the best one against the current method on known objects or injections. Switch only if it does better at the same false-alarm rate.
