@@ -5,7 +5,7 @@
 # submitter
 ! name [FIRST INITIAL. LAST NAME]
 # observers
-! name [names from the image headers, being collected]
+! name [observers of the 11 images, from their headers]
 # measurers
 ! name [FIRST INITIAL. LAST NAME]
 # telescope
@@ -15,10 +15,10 @@
 ! detector CCD
 ! pixelScale 0.263
 # comment
-! line NEW TNO. Archival DECam images from the NOIRLab Astro Data Archive, 8 nights, 2017 to 2024.
+! line Archival DECam images from the NOIRLab Astro Data Archive, 8 nights, 2017 to 2024.
 ! line One orbit fits all positions. Times are mid-exposure. First seen in TESS images (Sectors 23 and 50).
-! line Five nights have one position because no other archive image of those nights was found to hold the object.
-! line Search and measurements were made with AI tools (Claude) and checked by separate code.
+! line Five nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude).
 trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|exp|notes|remarks
 TMO0003|c4d_170316_070319|CCD|W84|2017-03-16T07:00:53.353Z|194.730710|+24.709382|0.06|0.06|Gaia3E|21.47|0.07|z|195|Z|2014B-0404 expnum 630796
 TMO0003|c4d_170329_051349|CCD|W84|2017-03-29T05:12:05.254Z|194.478908|+24.828043|0.11|0.11|Gaia3E|23.25|0.12|g|108|Z|2014B-0404 expnum 634867

@@ -154,3 +154,9 @@ The owner said yes to a report once it is checked, and will see the exact text f
 **Peak 4: excellent.** I checked two things. It is **not** 2000 YQ142: the orbit run back to 22 December 2000 is 13.7 deg from it. In JPL's list nothing is within 0.9 deg on 2019-12-11 except 2019 BX15, at 44 au. It needs the same kind of independent review as peak 3, and real single positions from a deeper image before it can be reported.
 
 **Sector 2 signal, from Astra (outside reviewer).** The ZTF source lies 12.5" from the TESS place at position angle 61 deg, almost exactly against the motion (246 deg). That is 52 minutes of motion, and the light time at 6.38 au is 53 minutes. So first look for a light-time correction made twice or not at all in that comparison. The stretched shape also lies along the motion, so smearing explains it as well as a tail does. 2018 PR175 came out at 2", so check whether it went through the same path as the unknown one. Until then write "moving source", not "comet".
+
+## Draft report, 12:15 UTC
+- `draft1.psv` is replaced by `draft2.psv`: "NEW TNO" is out of the comment lines (checker, round 10). The Minor Planet Center itself asks for those words in the subject field of a submission of this kind, to route it, so they will stand there and nowhere else.
+- No name, email or other personal detail of the owner goes into this repository or into the file's comments. The assistant adds the name on the owner's side.
+- The reviewer of peak 3 is an AI agent. Write "a second AI agent with its own code", never just "a second reviewer". No astronomer has looked at any of this yet.
+- Still waiting for `results/followup/peak3_final.json`.
