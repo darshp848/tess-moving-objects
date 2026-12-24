@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 16:42 UTC, 24 December 2026. Last field: s0068_1_2 (second epoch), done.
+Updated 16:47 UTC, 24 December 2026. Running: S69 1-4 (second epoch).
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -34,6 +34,25 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | | S27 1-1 | 36% | 0 to 233 | 2009 to 2047 | about 4.6 |
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
+
+## Pair E: S28 1-1 slow z 18.1 and S68 1-2 slow z 20.2, unmatched (written 16:47 UTC, S96 not looked at)
+S28 1-1 slow (526.5, 1089.4), V about 21.5, and S68 1-2 slow (629.8, 922.7), V about 21.6, 4.97 px/day. Both are clean point sources, seen in both orbits and in all parts of their sector where the images are usable. S68 1-2 was loaded to test TNO-4, not this peak.
+
+- **One orbit fits both, at the edge of being bound:** chi-square 5.3, probability 0.15, r 24.16 +- 0.06 au in August 2020 and 25.65 au in August 2023, moving outward, e 0.985 +- 0.015, i 27.05, node 76.25, perihelion about 22.8 au. The size of the orbit is not measured (a at least some hundred au). The distances fitted inside the sectors are 26.7 and 25.5 au from TESS; the orbit gives 23.2 and 24.7.
+- **It explains two blanks.** On ordinary bound orbits, 99% from the S28 peak alone fall on S1 1-1, and 94% from the S68 peak alone fall on S28 1-1 or 1-2. Nothing else there fits either peak. On the joint orbit the object was at RA 309.59, Dec -40.20 in Sector 1, west of the edge of camera 1 CCD 1.
+- **Doubts.** The fit sits at the limit that the method allows, so two different objects, or an error in one track, are possible. An outward path with a perihelion near 23 au and e near 1 is unusual, which asks for more proof, not less. No ghost test and no ground image yet.
+- **Known objects:** none in the MPC file of 23 December near either place; none of the 3,117 reported orbits in session D's list has this plane, except three Kuiper belt objects 0.7 to 1.6 deg away in plane with other distances; no comet of the JPL list within 7 deg of the S68 place at a like speed; JPL's own search finds nothing within 0.12 deg of the S28 place. Han et al. 2026 list no such object. Session K has not checked the pair.
+
+**Deciding test, rule as before (forward slow peak of z 6.5 or more, box widened by 15 px, speed within 0.5 px/day).** An object of this brightness should reach z of about 15 or more.
+
+| Sector | Orbits on the CCD | x (95%) | y (95%) | px/day |
+|---|---|---|---|---|
+| **S96 1-1** (I run it after S69 1-4) | 100% | 654 (640 to 667) | 733 (732 to 734) | 4.6 |
+| S106 1-2 | 100% | 696 (683 to 711) | 756 (736 to 775) | 3.9 |
+
+S95: the object falls between the CCDs or off them. **S68 1-2 slow (1075.8, 1386.7) z 9.9**, also unmatched (3.17 px/day, V about 22.5): all of its bound orbits fall on S28 1-2 (x 324 to 1375, y 1079 to 1184, 3.3 px/day), where nothing of z 6.5 fits; z of 7 to 9 was expected, so this counts against it. Next place: S95 1-2, 97%, x 1359 to 2041, y 1314 to 1389, 3.0 px/day.
+
+**TNO-4 was found again in S68 1-2:** (664.8, 1479.4) z 14.9, 3.39 px/day; written before: x 669 (647 to 694), y 1479 (1476 to 1481), 3.4 px/day. This is the CCD that Han et al. list.
 
 ## Correction, 16:33 UTC: two of my four new pairs are published objects of Han et al. 2026
 Session K's table led to this. The comparison uses the elements and CCDs of Han et al. 2026 (arXiv 2611.18452) as session K typed them (`tools/k/han2026.csv`, `han_elements.csv` on `known-desk`) and the SkyDex list.
@@ -85,7 +104,7 @@ Test in a third sector. Rule: a forward slow peak of z 6.5 or more in this box w
 | S28 1-2 slow | 2038.9, 1543.1 | 7.5 | On the CCD only in the second half of the sector. In my box for S1 1-2 slow (1612, 1786): pair C above. **TESS TNO-11 (Han et al. 2026)** |
 | S28 1-2 slow | 756, 1702 | 7.2 | Below 7.5, no picture. In my box for S1 1-2 slow (682, 604), speed a little lower than written: pair B above. Weak |
 | **S28 1-1 slow** | 1947.2, 1298.5 | 12.4 | Point-like, both orbits. **In the box written before the search for S1 1-2 slow (81, 1340)**, one orbit fits both. **TESS TNO-4 (Han et al. 2026)** |
-| **S28 1-1 slow** | 526.5, 1089.4 | 18.1 | **Unmatched, but it should have been in S1 1-1 and is not** (16:34 UTC): 99% of its bound orbits fall on that CCD (x 113 to 1787, y 1392 to 1489, 5.7 px/day), where an object of this brightness should reach z of about 15; nothing of z 6.3 or more is there, cut peaks included. So it is not a steady distant object on a bound orbit, or the S1 search missed it. Clean point source in both orbits. 5.3 px/day, 27 au in the single-sector fit, V about 21.5. RA 321.1048 Dec -40.0961 at BTJD 2074.500, -108.2 and -41.0 arcsec/day. No partner in S1 1-1 slow or fast (z 6.5 or more). One sector: a peak |
+| **S28 1-1 slow** | 526.5, 1089.4 | 18.1 | **Unmatched, but it should have been in S1 1-1 and is not** (16:34 UTC): 99% of its bound orbits fall on that CCD (x 113 to 1787, y 1392 to 1489, 5.7 px/day), where an object of this brightness should reach z of about 15; nothing of z 6.3 or more is there, cut peaks included. **Changed 16:47 UTC: with the S68 peak the orbit misses that CCD, see pair E.** Clean point source in both orbits. 5.3 px/day, 27 au in the single-sector fit, V about 21.5. RA 321.1048 Dec -40.0961 at BTJD 2074.500, -108.2 and -41.0 arcsec/day. No partner in S1 1-1 slow or fast (z 6.5 or more). One sector: a peak |
 | S28 1-1 slow | 47.2, 122.0 | 7.5 | Straylight around it, weak. One sector: a peak at the threshold |
 | S28 1-1 fast | 1127.5, 1789.4 | 8.2 | Asteroid streaks in two parts, 15.7 px/day, most signal after BTJD 2083: drop |
 | S28 1-1 fast | 691.5, 1151.1 | 7.8 | Bright blobs in two parts, no steady source: drop |
