@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/tess-moving-objects/refloor/link_box.py", line 29, in <module>
+    if __name__ == '__main__': [main(n) for n in sys.argv[1:]]
+                                ~~~~^^^
+  File "/home/user/tess-moving-objects/refloor/link_box.py", line 10, in main
+    f = f'results/part-refloor/{n}_slow_floor5.json'; R = json.load(open(f)); C = lite.collect(); out = []
+                                                                    ~~~~^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/part-refloor/KL_s0010_1_4_slow_floor5.json'
