@@ -1,0 +1,385 @@
+[
+ {
+  "name": "Mercury",
+  "V": -2.255,
+  "delta": 1.2102404260801571,
+  "cam_radius_deg": [
+   180.0,
+   180.0
+  ],
+  "reflect_min_sep_deg": 20.277682435274947,
+  "reflect_sep_mid_deg": 31.417472560916647,
+  "reflect_vdiff_pxday": 387.45586287242685,
+  "direct_min_sep_deg": 18.421244177649324,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Venus",
+  "V": -3.89,
+  "delta": 1.473503586972353,
+  "cam_radius_deg": [
+   180.0,
+   180.0
+  ],
+  "reflect_min_sep_deg": 28.291556938580364,
+  "reflect_sep_mid_deg": 41.785595265493946,
+  "reflect_vdiff_pxday": 221.25671452949524,
+  "direct_min_sep_deg": 19.260249578370733,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Moon",
+  "V": -11.893,
+  "delta": 0.0033845210334780733,
+  "cam_radius_deg": [
+   24.29722914433789,
+   2771.1527653972207
+  ],
+  "reflect_min_sep_deg": 18.601121161027912,
+  "reflect_sep_mid_deg": 77.49658598707245,
+  "reflect_vdiff_pxday": 4897.479228026261,
+  "direct_min_sep_deg": 11.965523903842058,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Earth",
+  "V": -18.905,
+  "delta": 0.00200773159150633,
+  "cam_radius_deg": [
+   12.898433237430151,
+   3462.480792028646
+  ],
+  "reflect_min_sep_deg": 16.918305816416943,
+  "reflect_sep_mid_deg": 113.18022787465083,
+  "reflect_vdiff_pxday": 4776.491795230069,
+  "direct_min_sep_deg": 9.065846742848734,
+  "on_ccd": [
+   {
+    "ccd": 4,
+    "frac_time": 0.027522935779816515,
+    "min_row_dist": 1124.2981734400141,
+    "min_index_dist_at_row10": 9999.0,
+    "flag": false
+   }
+  ],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Mars",
+  "V": 1.546,
+  "delta": 2.274972877231301,
+  "cam_radius_deg": [
+   180.0,
+   180.0
+  ],
+  "reflect_min_sep_deg": 34.04483900431188,
+  "reflect_sep_mid_deg": 45.159807636714824,
+  "reflect_vdiff_pxday": 142.3103143607232,
+  "direct_min_sep_deg": 41.30828734530043,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Jupiter",
+  "V": -2.564,
+  "delta": 4.481836260402416,
+  "cam_radius_deg": [
+   47.95979362820323,
+   51.07029072161243
+  ],
+  "reflect_min_sep_deg": 42.29246652256417,
+  "reflect_sep_mid_deg": 44.8854321520564,
+  "reflect_vdiff_pxday": 46.080323513334406,
+  "direct_min_sep_deg": 54.00348806839757,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Saturn",
+  "V": 0.332,
+  "delta": 9.583219311585841,
+  "cam_radius_deg": [
+   125.94859712647316,
+   127.78394921959486
+  ],
+  "reflect_min_sep_deg": 119.20512264696798,
+  "reflect_sep_mid_deg": 121.70180827505169,
+  "reflect_vdiff_pxday": 46.536902665341536,
+  "direct_min_sep_deg": 132.26993264027956,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Uranus",
+  "V": 5.925,
+  "delta": 20.821655000590685,
+  "cam_radius_deg": [
+   180.0,
+   180.0
+  ],
+  "reflect_min_sep_deg": 28.642284887797622,
+  "reflect_sep_mid_deg": 28.672071951622577,
+  "reflect_vdiff_pxday": 3.2661251462801366,
+  "direct_min_sep_deg": 18.630550781052353,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Neptune",
+  "V": 7.785,
+  "delta": 30.457600210469494,
+  "cam_radius_deg": [
+   180.0,
+   180.0
+  ],
+  "reflect_min_sep_deg": 105.70096674691848,
+  "reflect_sep_mid_deg": 105.7372354045824,
+  "reflect_vdiff_pxday": 1.1597036149063622,
+  "direct_min_sep_deg": 91.24930253871493,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "Pluto",
+  "V": 14.307,
+  "delta": 33.393744417901175,
+  "cam_radius_deg": [
+   141.3840243913039,
+   142.53467810385624
+  ],
+  "reflect_min_sep_deg": 134.55871068898355,
+  "reflect_sep_mid_deg": 136.3427545726085,
+  "reflect_vdiff_pxday": 28.681686334785166,
+  "direct_min_sep_deg": 147.3075417389299,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "19 Fortuna (A852 QA)",
+  "V": 11.084,
+  "delta": 1.81356164601734,
+  "cam_radius_deg": [
+   19.518749545643693,
+   20.363525889052845
+  ],
+  "reflect_min_sep_deg": 20.99560419392891,
+  "reflect_sep_mid_deg": 21.14905714743064,
+  "reflect_vdiff_pxday": 50.94200831635249,
+  "direct_min_sep_deg": 19.399031449720443,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "20 Massalia (A852 SA)",
+  "V": 9.746,
+  "delta": 1.6411160268770013,
+  "cam_radius_deg": [
+   23.964073892903507,
+   28.254644266677584
+  ],
+  "reflect_min_sep_deg": 21.97472131087128,
+  "reflect_sep_mid_deg": 23.74175124265609,
+  "reflect_vdiff_pxday": 66.65059169645454,
+  "direct_min_sep_deg": 27.75628103321305,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "68 Leto (A861 HB)",
+  "V": 10.759,
+  "delta": 1.9407813063711052,
+  "cam_radius_deg": [
+   17.51301916875097,
+   21.488365595212365
+  ],
+  "reflect_min_sep_deg": 17.66170508207444,
+  "reflect_sep_mid_deg": 18.617664954886475,
+  "reflect_vdiff_pxday": 59.93990768093286,
+  "direct_min_sep_deg": 20.15494214330538,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "73 Klytia (A862 GA)",
+  "V": 12.608,
+  "delta": 1.7805144044812364,
+  "cam_radius_deg": [
+   17.738559469141524,
+   20.481161316246776
+  ],
+  "reflect_min_sep_deg": 21.524312195223615,
+  "reflect_sep_mid_deg": 23.937799425686716,
+  "reflect_vdiff_pxday": 51.51203117024422,
+  "direct_min_sep_deg": 14.900300063817424,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "102 Miriam (A868 QA)",
+  "V": 13.413,
+  "delta": 1.990946202728868,
+  "cam_radius_deg": [
+   21.038383160791923,
+   21.436003998949115
+  ],
+  "reflect_min_sep_deg": 22.318352903226515,
+  "reflect_sep_mid_deg": 23.10294555987482,
+  "reflect_vdiff_pxday": 49.38267206922658,
+  "direct_min_sep_deg": 20.54087441271366,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "165 Loreley (A876 PA)",
+  "V": 12.126,
+  "delta": 2.010127171860989,
+  "cam_radius_deg": [
+   2.0519273905575655,
+   5.774192449451708
+  ],
+  "reflect_min_sep_deg": 3.456561501555829,
+  "reflect_sep_mid_deg": 4.629049006047826,
+  "reflect_vdiff_pxday": 41.67327924549033,
+  "direct_min_sep_deg": 7.486377350543014,
+  "on_ccd": [
+   {
+    "ccd": 3,
+    "frac_time": 1.0,
+    "min_row_dist": 11.914844180870205,
+    "min_index_dist_at_row10": 9999.0,
+    "flag": false
+   }
+  ],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "405 Thia (A895 OB)",
+  "V": 10.805,
+  "delta": 1.0092073447909815,
+  "cam_radius_deg": [
+   16.700552654981614,
+   22.12816902755618
+  ],
+  "reflect_min_sep_deg": 21.789333443623494,
+  "reflect_sep_mid_deg": 26.22858283178201,
+  "reflect_vdiff_pxday": 52.83263588752285,
+  "direct_min_sep_deg": 11.791685182149584,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "438 Zeuxo (A898 VG)",
+  "V": 12.947,
+  "delta": 1.412167828861522,
+  "cam_radius_deg": [
+   20.5196224124773,
+   20.92813681140003
+  ],
+  "reflect_min_sep_deg": 23.443479857964203,
+  "reflect_sep_mid_deg": 24.10381701122128,
+  "reflect_vdiff_pxday": 52.94415216436312,
+  "direct_min_sep_deg": 17.686400871706436,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "494 Virtus (A902 TF)",
+  "V": 12.94,
+  "delta": 1.8156268649910687,
+  "cam_radius_deg": [
+   15.944934686673186,
+   18.859628419135532
+  ],
+  "reflect_min_sep_deg": 17.657072691823373,
+  "reflect_sep_mid_deg": 17.785863231633858,
+  "reflect_vdiff_pxday": 50.41641081942904,
+  "direct_min_sep_deg": 17.32266665223009,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "631 Philippina (A907 FD)",
+  "V": 12.085,
+  "delta": 1.7369419504651658,
+  "cam_radius_deg": [
+   15.88402025417376,
+   20.83285200541236
+  ],
+  "reflect_min_sep_deg": 18.77097135570942,
+  "reflect_sep_mid_deg": 22.23628627593189,
+  "reflect_vdiff_pxday": 55.70359619511766,
+  "direct_min_sep_deg": 14.431105523204016,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "665 Sabine (A908 OE)",
+  "V": 12.639,
+  "delta": 1.7966608359396126,
+  "cam_radius_deg": [
+   17.06725809085076,
+   21.647718178255815
+  ],
+  "reflect_min_sep_deg": 21.42636171582929,
+  "reflect_sep_mid_deg": 25.425891547437413,
+  "reflect_vdiff_pxday": 46.94846364198328,
+  "direct_min_sep_deg": 13.397596593813939,
+  "on_ccd": [],
+  "flag_electronic": false,
+  "flag_optical": false
+ },
+ {
+  "name": "690 Wratislavia (A909 UE)",
+  "V": 13.16,
+  "delta": 2.5565114617095883,
+  "cam_radius_deg": [
+   10.922982583094976,
+   11.637218264458795
+  ],
+  "reflect_min_sep_deg": 12.419677659137234,
+  "reflect_sep_mid_deg": 13.753250958509371,
+  "reflect_vdiff_pxday": 43.733524574092485,
+  "direct_min_sep_deg": 11.157652658035596,
+  "on_ccd": [
+   {
+    "ccd": 3,
+    "frac_time": 0.5412844036697247,
+    "min_row_dist": 1518.1370721808664,
+    "min_index_dist_at_row10": 9999.0,
+    "flag": false
+   },
+   {
+    "ccd": 4,
+    "frac_time": 0.3302752293577982,
+    "min_row_dist": 1642.2178140313747,
+    "min_index_dist_at_row10": 9999.0,
+    "flag": false
+   }
+  ],
+  "flag_electronic": false,
+  "flag_optical": false
+ }
+]

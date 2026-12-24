@@ -34,16 +34,17 @@ for ccd in (1, 2, 3, 4):
     done = np.load(rev.D + tag + '_done.npy')
     if not done.all(): print('incomplete', tag); continue
     rr = rev.load_raw(tag, 0, 2136); cube = rev.sky_sub2(rr['cube']); tt = rr['t']
-    assert len(tt) == len(t) and np.abs(tt - t).max() < 0.02, (len(tt), len(t))
+    xbi = np.interp(tt, t, xb); ybi = np.interp(tt, t, yb)
     for o2 in range(4):
         for orient in ('copied', 'mirrored'):
-            xm = mapped_x(xb, o2, orient); ym = yb - rr['y0']
-            if ccd == own and np.nanmedian(np.abs(xm - xb)) < 3: continue
-            f = np.full(len(t), np.nan); raw = np.full(len(t), np.nan)
-            for b in range(len(t)):
+            xm = mapped_x(xbi, o2, orient); ym = ybi - rr['y0']
+            same = (np.abs(xm - xbi) < 6) if ccd == own else np.zeros(len(tt), bool)
+            if same.all(): continue
+            f = np.full(len(tt), np.nan); raw = np.full(len(tt), np.nan)
+            for b in range(len(tt)):
                 xi = int(round(xm[b])); yi = int(round(ym[b]))
-                if not (2 <= yi < cube.shape[1] - 2 and 46 <= xi < 2090): continue
-                lo = max(0, b - 24); hi = min(len(t), b + 25)
+                if same[b] or not (2 <= yi < cube.shape[1] - 2 and 46 <= xi < 2090): continue
+                lo = max(0, b - 24); hi = min(len(tt), b + 25)
                 box = cube[lo:hi, yi - 2:yi + 3, xi - 2:xi + 3]
                 f[b] = (cube[b, yi - 2:yi + 3, xi - 2:xi + 3] - np.median(box, axis=0)).sum(); raw[b] = cube[b, yi - 2:yi + 3, xi - 2:xi + 3].sum()
             g = np.isfinite(f)
