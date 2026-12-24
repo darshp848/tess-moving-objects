@@ -1,6 +1,6 @@
 # STATUS-GAIA-C (branch `gaia-c`, session C)
 
-**10:50 UTC. Star list done. Reduction of folders 1150-1997 running (4 processes). Trojan match paused at 47% to give the reduction the machine.** Earlier: **Centaurs, other distant objects and comets matched over the whole log. Star list building. Trojans next (needs JPL tracks, about 1 h).**
+**11:10 UTC. Reduction 55% done; index, links and the six phases follow by script.** Earlier: **Star list done. Reduction of folders 1150-1997 running (4 processes). Trojan match paused at 47% to give the reduction the machine.** Earlier: **Centaurs, other distant objects and comets matched over the whole log. Star list building. Trojans next (needs JPL tracks, about 1 h).**
 
 ## For session A (gates G1 and G3)
 - `gaia/c/KNOWN-OBJECTS.csv`: 7,213 known objects at 5.4 to 30.5 au in 2014 to 2020, predicted V under about 22 (477 distant, 385 comets, 6,351 Trojans with r above 5.4 au).
@@ -22,17 +22,17 @@
 - Speed has no visible effect up to 40 arcsec/h. Position scatter: 0.07 arcsec in RA, 0.05 in Dec.
 - G on board = V (JPL) - 0.06, scatter 0.11 between objects (Trojans mostly); distant objects alone: -0.12, 0.15.
 - No object first observed after 2019 has 3 or more detections in the log, against 99 distant objects found that were known earlier. The list holds 44 distant objects first observed in 2020 or later.
-- **`reduce.py` loses more than 4.5% (checked 10:10 UTC, `gaia/c/surv.py`).** Of 2,746 matched detections of 77 well-observed distant objects, 90.2% have a "single" entry within 0.4 arcsec and no star within 0.5. The loss is the missing single entry, not the star list (0.5%). A wider radius does not help (90.7% within 2 arcsec). The isolation and fixed-place cuts in `reduce.py` come on top; I did not test them.
+- **What `reduce.py` keeps, by place (11:10 UTC, 14,578 detections of 574 known objects, `gaia/c/surv2.py`; replaces the table by G alone).** Test: a "single" entry within 0.4 arcsec and no star within 0.5. The loss is almost all from the missing single entry. The cuts for close neighbours (3 arcsec) and fixed places come on top and are measured next, on my reduced files.
 
-| G on board | kept | | detections within 10" | kept |
+| G on board | \|b\| over 20 | \|b\| 10-20 | \|b\| under 10, away from centre | \|b\| under 10, within 60 deg of centre |
 |---|---|---|---|---|
-| under 19 | 0.97 | | 0 | 0.93 |
-| 19-20 | 0.97 | | 1-2 | 0.88 |
-| 20-20.5 | 0.93 | | 3-5 | 0.75 |
-| 20.5-20.75 | 0.77 | | 6-12 | 0.73 |
-| 20.75-21 | 0.68 | | over 12 | 0.70 |
+| under 19 | 0.99 | 0.97 | 0.97 | 0.84 (144) |
+| 19-20 | 0.99 | 0.97 | 0.84 | 0.70 (164) |
+| 20-20.5 | 0.98 | 0.95 | 0.84 | 0.76 (80) |
+| 20.5-21 | 0.98 | 0.79 (107) | 0.50 (68) | 0.53 (15) |
+| all | 0.99 | 0.96 | 0.85 | 0.76 |
 
-  It is also worse before rev 1500 (26% lost). For injections, multiply `pdet.csv` by this table. Suggestion: keep rows without a single entry where the density is low, or in the growth step only; both would need a new false-alarm count.
+  In brackets: number of detections where it is small. My earlier warning (77% kept at G 20.5-20.75) came from a sample with many objects near the Milky Way; the loss follows the place, not the brightness alone. A pair needs both rows: near the centre about 58% of pairs survive.
 - Limits: the curve above G 20.8 rests on about 300 transits. The Trojan match covers 1,953 objects but only up to about rev 4,800 so far; the rest follows after my reduction.
 - For the number of visits with a pair, simulate from this curve; `DETECTION-COUNTS.csv` gives the real counts of each object as a check.
 - Comets are rarely found: 242 of 21,365 transits. JPL's total magnitudes include the coma, and Gaia sees mainly the core. Use distant objects and Trojans, not comets, to measure completeness.
