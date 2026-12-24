@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 16:56 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 17:11 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -23,6 +23,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
 | S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
 | S48 1-2 | slow | 629.7, 1664.7 | 148.449, 34.6179 at 2622.0 | 3.86, -0.09 | 39.3 | 8.7 | 22.7 | UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2 |
+| S34 1-2 | slow | 653.3, 1672.7 | 128.4936, -2.3804 at 2241.44 | -3.91, 0.33 | 40.9 | 8.5 | 22.9 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -78,11 +79,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S48 1-2 | slow | 10 / 5 / 4 | 1 / 0 / 0 | 30.49 |  |
 | S36 1-1 | fast | 52 / 1 / 0 | 42 / 2 / 0 | 40.39 |  |
 | S36 1-1 | slow | 9 / 5 / 2 | 4 / 0 / 0 | 33.14 |  |
-| S34 1-2 | fast | not finished | | | |
-| S34 1-2 | slow | not finished | | | |
+| S34 1-2 | fast | 50 / 4 / 1 | 53 / 2 / 0 | 41.21 |  |
+| S34 1-2 | slow | 13 / 6 / 5 | 6 / 2 / 1 | 33.55 |  |
+| S34 1-1 | fast | not finished | | | |
+| S34 1-1 | slow | not finished | | | |
 
-- Sum, fast: forward 849 / 165 / 49, reversed 491 / 42 / 7
-- Sum, slow: forward 181 / 121 / 99, reversed 45 / 11 / 3
+- Sum, fast: forward 899 / 169 / 50, reversed 544 / 44 / 7
+- Sum, slow: forward 194 / 127 / 104, reversed 51 / 13 / 4
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -248,6 +251,13 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S48 1-2 | slow | fwd | 629.7, 1664.7 | 3.86, -0.09 | 8.7 | 22.7 | REPORTED NSC0004 V 22.3; REPORTED GCT0389 V 23.5 | UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2 |
 | S36 1-1 | slow | fwd | 1578.3, 530.0 | -3.5, 0.03 | 23.7 | 21.6 | MATCH (673087) 2015 AJ281 V 21.2 |  |
 | S36 1-1 | slow | fwd | 1629.4, 275.4 | -3.91, -0.26 | 8.9 | 22.5 | MATCH 2014 FA70 V 21.9 |  |
+| S34 1-2 | fast | fwd | 1929.7, 1923.0 | -12.23, -2.15 | 42.3 | 20.7 | MATCH (511130) 2013 WV107 V 20.3 |  |
+| S34 1-2 | slow | fwd | 1183.7, 1276.7 | -4.03, 0.21 | 15.5 | 22.1 | MATCH (692479) 2014 WY535 V 21.8 |  |
+| S34 1-2 | slow | fwd | 1010.7, 1772.5 | -4.09, 0.2 | 13.2 | 22.4 | MATCH 2026 AW33 V 21.7 |  |
+| S34 1-2 | slow | fwd | 710.5, 1761.4 | -3.94, 0.09 | 12.2 | 22.5 | MATCH 2012 UE185 V 22.1 |  |
+| S34 1-2 | slow | fwd | 1602.7, 1693.7 | -3.57, -0.03 | 8.6 | 22.7 | MATCH (544977) 2014 WZ535 V 22.5 |  |
+| S34 1-2 | slow | fwd | 653.3, 1672.7 | -3.91, 0.33 | 8.5 | 22.9 | NEAR 2026 EN130 V 22.1; WEAK 2026 EJ122 V 23.7; WEAK 2026 EB123 V 24.0; WEAK 2026 EC130 V 24.0; WEAK 2015 DS248 V 23.8; REPORTED GCT0610 V 23.7 |  |
+| S34 1-2 | slow | rev | 1854.1, 1016.0 | 3.05, 0.09 | 7.6 | 22.9 | nothing known |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -448,3 +458,10 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S36 1-1 | slow | 2024 GF30 | 21.8 | 4.2 | 1281, 917 | no |
 | S36 1-1 | slow | 2014 FA70 | 21.8 | 3.9 | 1630, 277 | 8.9 |
 | S36 1-1 | slow | 2026 FA36 | 22.4 | 3.6 | 1034, 1891 | 7.0 |
+| S34 1-2 | fast | (511130) 2013 WV107 | 20.3 | 12.5 | 1911, 1922 | 42.3 |
+| S34 1-2 | slow | 2026 AW33 | 21.7 | 4.1 | 1010, 1773 | 13.2 |
+| S34 1-2 | slow | (692479) 2014 WY535 | 21.8 | 4.0 | 1184, 1278 | 15.5 |
+| S34 1-2 | slow | 2026 EK122 | 22.1 | 4.1 | 987, 425 | 6.1 |
+| S34 1-2 | slow | 2026 EN130 | 22.1 | 3.9 | 645, 1665 | no |
+| S34 1-2 | slow | 2012 UE185 | 22.1 | 3.9 | 710, 1762 | 12.2 |
+| S34 1-2 | slow | 2026 EC176 | 22.2 | 5.5 | 192, 949 | no |
