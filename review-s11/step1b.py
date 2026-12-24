@@ -62,4 +62,11 @@ cobj = cog(img); cinj = np.array([cog(rev.shift_add(r, *pos(tb, off))) for off i
 out = dict(sector=sec, star_sigma=[float(sx0), float(sy0)], n_stars=len(sw), obj=obj, inj_sx=[float(ix.mean()), float(ix.std())], inj_sy=[float(iy.mean()), float(iy.std())], inj_flux_recovered_over_injected=[float(ifl.mean() / (5 * F)), float(ifl.std() / (5 * F))],
            obj_flux_gauss=obj['flux'], nsig_x=float((obj['sx'] - ix.mean()) / np.hypot(ix.std(), obj['sx_err'])), nsig_y=float((obj['sy'] - iy.mean()) / np.hypot(iy.std(), obj['sy_err'])),
            cog_obj_r1p5_3_5=cobj, cog_inj_mean=cinj.mean(0).tolist(), cog_inj_std=cinj.std(0).tolist(), ratio_obj_5_over_1p5=cobj[2] / cobj[0], ratio_inj_5_over_1p5=[float((cinj[:, 2] / cinj[:, 0]).mean()), float((cinj[:, 2] / cinj[:, 0]).std())])
+# flux in 12 time pieces: object and injections (do the injections lose flux where the object does?)
+def pieces(xo, yo):
+    n, ins = rev.interp(r['num'], xo, yo, r); dn, _ = rev.interp(r['den'], xo, yo, r); res = []
+    for q in np.array_split(np.where(ins)[0], 12): res.append(float(n[q].sum() / dn[q].sum()))
+    return res
+pobj = pieces(x, y); pinj = np.array([pieces(*pos(tb, off)) for off in offs]) / (5 * F)
+out['pieces_obj_flux'] = pobj; out['pieces_inj_ratio_mean'] = pinj.mean(0).tolist(); out['pieces_inj_ratio_sd'] = pinj.std(0).tolist()
 print(json.dumps(out, indent=1)); json.dump(out, open(f'step1b_s{sec}.json', 'w'), indent=1)
