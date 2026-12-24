@@ -1,0 +1,48 @@
+"""Run one CCD-sector from download to vetted peak list.  python -m search.field SECTOR CAM CCD PART
+
+Writes results/part-PART/sSSSS_C_D.json (counts forward and reversed, depth, all peaks z >= 6.3) and a picture
+for every peak at or above the protocol threshold. Every step is skipped if its output exists, so a run that
+dies can be started again with the same command. The big cubes are deleted at the end.
+"""
+import json, sys, time, shutil, numpy as np, traceback
+from pathlib import Path
+from . import load, clean, stack, report, depth, vet, cuts
+from .known import load_known
+THR = cuts.THR
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
+    name = f's{sec:04}_{cam}_{ccd}'; out = ROOT / 'results' / f'part-{part}'; out.mkdir(parents=True, exist_ok=True); f = out / (name + ('' if mode == 'fast' else '_' + mode) + '.json')
+    if f.exists(): print('already done', f); return json.load(open(f))
+    t0 = time.time(); d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); K = load_known(sec, cam, ccd); a = time.time()
+    if not (d / f't_{mode}.json').exists(): clean.run(d, mode)
+    T['clean'] = time.time() - a; a = time.time(); stack.run(d, mode); T['search'] = time.time() - a; a = time.time()
+    dp = d / f'depth_{mode}.json'
+    if dep and not dp.exists(): json.dump(depth.run(d, mode), open(dp, 'w'))
+    D = json.load(open(dp)) if dep else {}; D.pop('all', None); T['depth'] = time.time() - a
+    R = report.summary(d, mode, zmin=6.0); F = stack.Field(d, mode); cand = []
+    for s, n in ((1, 'fwd'), (-1, 'rev')):
+        for i, h in enumerate([h for h in R[n] if h['good'] and h['z'] >= THR]):
+            v = vet.picture(F, h, out / f'{name}_{mode}_{n}{i+1}.png', s, f'{name} {n}'); h['vet'] = v
+            if s > 0: cand.append(h)
+    count = {n: {str(t): int(sum(h['good'] and h['z'] >= t for h in H)) for t in (6.5, 6.75, 7, 7.25, 7.5, 7.75, 8, 9)} for n, H in R.items()}
+    raw = {n: {str(t): int(sum(h['z'] >= t for h in H)) for t in (7, 7.5, 8)} for n, H in R.items()}
+    truth = [dict(name=o['name'], V=o['V'], rate=o['rate_px_day'], r=o['r_au'], x=o['x'], y=o['y'], on_chip=o['on_chip'],
+                  z=max([h['z'] for h in R['fwd'] if o['name'] in [q['name'] for q in h.get('known', [])]], default=None)) for o in K if o['V'] < 22.5 and stack.geom.RANGES[mode]['rate'][0] <= o['rate_px_day'] <= stack.geom.RANGES[mode]['rate'][1]]
+    m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, count=count, raw=raw, depth=D,
+                           known_in_range=truth, tiles={n: len(json.load(open(d / f'peaks_{mode}_{n}.json'))) for n in ('fwd', 'rev')},
+                           peaks={n: [{k: v for k, v in h.items()} for h in H if h['z'] >= 6.5] for n, H in R.items()})
+    json.dump(res, open(f, 'w'), default=float)
+    print('FIELD', name, 'fwd', count['fwd'], 'rev', count['rev'], 'depth S/N(20.5)', D.get('sn'), 'time', res['seconds'])
+    for h in cand: print('  PEAK', f"z {h['z']:.1f} x {h['x']:.1f} y {h['y']:.1f} v {h['vx']:.2f} {h['vy']:.2f} V {h['vet']['V']:.1f} shape {h['vet']['shape']:.2f}", h.get('known'))
+    for o in truth: print('  KNOWN', o)
+    if not keep:
+        s = ROOT / 'data' / 'small' / name; s.mkdir(parents=True, exist_ok=True)
+        for q in d.iterdir():
+            if q.name.startswith('peaks') or q.suffix == '.json': shutil.copy(q, s)
+        shutil.rmtree(d)
+    return res
+
+
+if __name__ == '__main__': main(*map(int, sys.argv[1:4]), *(sys.argv[4:5] or ['a']), keep='keep' in sys.argv)

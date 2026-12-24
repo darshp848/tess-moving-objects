@@ -118,7 +118,7 @@ def job(a):
     return f'{x0}_{y0}', {s: one_tile(F, x0, y0, s, par, T, ng, top) for s in signs}
 
 
-def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=24, out=None, procs=4):
+def run(d, mode='fast', signs=(1, -1), only=None, tag='', top=60, out=None, procs=4):
     """Resumable: finished tiles are kept in the peaks files."""
     from multiprocessing import get_context
     from concurrent.futures import ProcessPoolExecutor, as_completed
