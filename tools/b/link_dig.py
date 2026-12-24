@@ -25,6 +25,26 @@ class Cloud:
         o = np.array([link.model(q, D.F, D.o0, D.t0, np.array([jd]), ob[None], link.PT[0], link.PP, link.MASS)[0] for q in P]); return (o / np.linalg.norm(o, axis=1)[:, None]).T
     middle = fu.Cloud.middle
 C = Cloud(); m0 = C.T0 - 2400000.5; print('region (RA, Dec, length and width in arcmin) by year', {k: [round(v, 4) for v in C.middle(m0 + k)] for k in (-1400, -700, -300, 0, 400, 750, 1000, 1400)}, flush=True)
-rows, bad, days = fu.legacy_list(C, span=float(sys.argv[4]) if len(sys.argv) > 4 else 1500, log=print); print(len(rows), 'exposures', [(r['image'], round(r['day'])) for r in rows], 'no answer', len(bad), flush=True)
+import concurrent.futures as cf, re, requests
+span = float(sys.argv[4]) if len(sys.argv) > 4 else 1500; days = [d for d in np.arange(-span, span + 1, 5.) if C.middle(m0 + d)[2] < 6]; places = {}
+for d in days: ra, de, _, _ = C.middle(m0 + d); places.setdefault((round(ra, 1), round(de, 1)), []).append((d, ra, de))
+print(len(days), 'dates with a region under 6 arcmin,', len(places), 'places to ask', flush=True)
+def ask(k):
+    ra, de = places[k][0][1:]
+    for n in range(8):
+        try:
+            r = requests.get('https://www.legacysurvey.org/viewer/exposures/', params=dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', layer='ls-dr10'), timeout=(8, 25)); r.raise_for_status()
+            return k, sorted(set(re.findall(r'/viewer/ccd/ls-dr10/([\w-]+)\.xhtml.*?(c4d_\d{6}_\d{6})', r.text)))
+        except Exception: time.sleep(2 + 2 * n)
+    return k, None
+rows, bad = {}, []
+with cf.ThreadPoolExecutor(4) as ex:
+    for k, L in ex.map(ask, places):
+        if L is None: bad.append(k); continue
+        for ccd, ref in L:
+            t = Time(f'20{ref[4:6]}-{ref[6:8]}-{ref[8:10]}T{ref[11:13]}:{ref[13:15]}:{ref[15:17]}').mjd
+            if any(abs(t - m0 - d) <= 3.5 for d, _, _ in places[k]): rows[ref] = dict(archive='legacy', layer='ls-dr10', image=ref, ccd=ccd, mjd=t, day=t - m0)
+rows = sorted(rows.values(), key=lambda r: r['mjd'])
+print(len(rows), 'exposures', [(r['image'], round(r['day'])) for r in rows], 'no answer', len(bad), flush=True)
 json.dump(dict(link=f, rows=rows, no_answer=bad), open(sys.argv[2] + '.list', 'w'), default=str)
 out = fu.dig(C, rows, Path(sys.argv[2] + '_ccd'), log=print); json.dump(dict(link=f, rows=out), open(sys.argv[2], 'w'), indent=1, default=str)
