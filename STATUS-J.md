@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 17:48 UTC, 24 Dec 2026.
+Updated 17:58 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -64,11 +64,11 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0033_1_1 | 71/61, 7/8, **3/0** | C/2011 KP36 (Spacewatch) V 20.1 z 32.2 | 35 | 13/8, 8/1, **5/0** | (547893) 2010 WN75 V 21.6 z 16.5; 2012 VB116 V 22.0 z 10.4; (523764) 2014 WC510 V 22.1 z 9.4; (523761) 2014 WU509 V 22.1 z 10.1; 2012 YF12 V 22.3 z 7.7 | 30 |
 | 0044_2_3 | not done | | | not done | | |
 | 0098_1_4 | not done | | | not done | | |
-| 0069_1_1 | not done | | | not done | | |
+| 0069_1_1 | 35/25, 7/1, **1/0** | 2026 SE12 V 21.8 z 18.6 | 38 | 6/2, 3/0, **3/0** | (523793) 2015 OV79 V 22.0 z 9.8 | 29 |
 
-Total fast, 13 fields, forward/reversed: z 6.5 530/448, z 7.0 79/47, z 7.5 22/4.
+Total fast, 14 fields, forward/reversed: z 6.5 565/473, z 7.0 86/48, z 7.5 23/4.
 
-Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
+Total slow, 14 fields, forward/reversed: z 6.5 135/63, z 7.0 63/12, z 7.5 42/4.
 
 ## Peaks at z >= 7.5 with no match in `search/known.py`, and all reversed peaks
 
@@ -103,6 +103,8 @@ Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
 | 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | weak GCT0229, 13.2 px | Small point source, odd bins stronger than even. Possible link C |
 | 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | none (JPL sb_ident: nearest 749360 (2014 HO171) at 120 arcsec (more than 3 px)) | Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27) |
 | 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | none | Small point source close to the threshold, uneven growth |
+| 0069_1_1 | slow | fwd | 1719.6 | 1410.6 | 3196.29 | -3.79 | 0.22 | 34.8 | 8.2 | 22.7 | 0.85 | - | not yet |  |
+| 0069_1_1 | slow | fwd | 1929.7 | 1678.6 | 3196.29 | -5.27 | 0.03 | 23.0 | 7.6 | 22.7 | 0.64 | - | not yet |  |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 
@@ -148,3 +150,5 @@ Total slow, 13 fields, forward/reversed: z 6.5 129/61, z 7.0 60/12, z 7.5 39/4.
 | 0033_1_1 | slow | fwd | 343.2 | 1175.7 | 2214.68 | -3.26 | -0.05 | 53.3 | 10.4 | 22.5 | 0.68 | 2012 VB116 V 22.0, 0.1 px | match 2012 VB116, 0.3 px (also: 2006 SL371 (weak, 20.1 px)) |  |
 | 0033_1_1 | slow | fwd | 241.8 | 1790.6 | 2214.68 | -3.76 | -0.02 | 53.0 | 10.1 | 22.5 | 0.85 | (523761) 2014 WU509 V 22.1, 0.3 px | match (523761) 2014 WU509, 0.4 px (also: GCT0019 (weak, 0.4 px), 2004 VM78 (weak, 7.5 px)) |  |
 | 0033_1_1 | slow | fwd | 975.9 | 749.4 | 2214.68 | -3.61 | 0.15 | 39.7 | 7.7 | 22.6 | 0.83 | 2012 YF12 V 22.3, 0.1 px | match 2012 YF12, 0.8 px |  |
+| 0069_1_1 | fast | fwd | 1093.5 | 1606.8 | 3196.26 | -8.79 | 0.01 | 12.5 | 18.6 | 21.8 | 0.89 | 2026 SE12 V 21.8, 0.1 px | not yet |  |
+| 0069_1_1 | slow | fwd | 876.0 | 1827.6 | 3196.29 | -3.64 | -0.15 | 36.3 | 9.8 | 22.3 | 0.84 | (523793) 2015 OV79 V 22.0, 0.2 px | not yet |  |
