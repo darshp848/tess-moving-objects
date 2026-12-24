@@ -20,6 +20,8 @@ Same conditions: only the chip that holds the place, calibrated, with header; pl
 | 1 | DECam c4d_191008_042805 | 2019-10-08 04:28 | i 90 | 10.87432, -7.13939 |
 | 1 | DECam c4d_191009_030209 | 2019-10-09 03:02 | i 90 | 10.78873, -7.16260 |
 
+**Whole chips please, not cutouts** (asteroid control and star tie need the area), with the original headers (MJD-OBS, EXPTIME, WCS) and the data quality map ("ood") if there is one.
+
 Any other public DECam exposure of 60 s or more that holds the object on another date would help: 2018-09-06 near 353.26, -17.75 (about 0.05 deg/day); ask for the place of other dates.
 
 ## For peak 2 (S19 1-2 (848, 803)), added 14:55 UTC

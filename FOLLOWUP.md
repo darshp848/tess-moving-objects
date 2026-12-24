@@ -40,3 +40,6 @@ Write `results/followup/<sector>_<x>_<y>.md` with positions, image names, rules,
 
 ## Request to `fable-review`, 24 December 2026, 14:20 UTC: the Sector 11 object
 S11 1-4 fast (973.4, 1831.6) z 27.0 and S37 1-2 (375.5, 1525.5) z 23.4. The lead's agent finds one orbit for both sectors: backward, i 151 deg, q 16.7 au, e 1.004 +- 0.004, node 70, and a spread-out source on one DECam night (23 May 2018, nine exposures). Please review it from scratch when free, before reading `results/followup/s11peak.md` beyond the positions: (1) own load of both sectors from raw frames, own orbit fit, both directions, with a known object of the same field as control; (2) the DECam night with your own code, rule first; (3) other explanations: scattered light or ghost pattern that repeats two years later at the same detector place, a chain of faint asteroids, a wrong link of two different objects; (4) known comets, with parabolic and hyperbolic fits. No superlative and no "comet" until this is done.
+
+## 24 December 2026, 14:50 UTC: reviews started by the lead
+A fresh Fable reviewer on the lead's machine takes S7 1-4 slow (784, 1742), S6 1-4 fast (960, 1072) and S7 1-3 slow (1666, 1977): `results/followup/review_s7_s6.md`. `fable-review` keeps peak 2, the Sector 2 source and S17.
