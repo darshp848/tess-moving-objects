@@ -3,7 +3,7 @@ import sys, json, pickle, re, time, numpy as np, requests, core
 from numba import njit, prange
 from concurrent.futures import ProcessPoolExecutor
 from core import Set, Frame, fit, off, ranging, unit
-W = core.DL.parent / 'work'; (W / 'obs').mkdir(exist_ok=True); PUB = pickle.load(open(W / 'pub.pkl', 'rb'))['pub']; MP = {m[0]: m for m in pickle.load(open(W / 'mpc.pkl', 'rb'))}; TR = json.load(open('../data/tracks.json')); C = dict(np.load('../data/clouds.npz')); GO = json.load(open('../data/ground_orbits.json')); SG, ST = .5, 6.
+W = core.DL.parent / 'work'; (W / 'obs').mkdir(exist_ok=True); PUB = pickle.load(open(W / 'pub.pkl', 'rb'))['pub']; MP = {m[0]: m for m in pickle.load(open(W / 'mpc.pkl', 'rb'))}; TR = json.load(open('../data/tracks.json')); C = dict(np.load('../data/clouds.npz')); GO = json.load(open('../data/ground_orbits.json')); SG, ST = .5, 6.; DEEP = (3000, 15, 300) if '--deep' in sys.argv else (700, 5, 100)        # --deep: more starts and steps for pairs that did not converge
 def mpcobs(des):
     f = W / 'obs' / (re.sub(r'\W', '_', des) + '.txt')
     if not f.exists():
@@ -46,11 +46,11 @@ def pair(a):
         G = Set(d['t'], d['obs'], unit(d['ra'], d['dec']), np.full(n, SG)); T = tess(g); fr = Frame(G); o0 = GO.get(g); st = ranging(G, fr)
         if name in MP: st.append(fr.par(MP[name][9], MP[name][10]))
         X = [(np.array(o0['state']), o0['epoch'])] if o0 else []; Y = C[g]; t0 = float(C[g + '_t0']); j = np.argsort(abs(d['t'] - fr.t0))[0]; tj = d['t'][[0, j, -1]]; oj, uj = d['obs'][[0, j, -1]], G.u[[0, j, -1]]; w = []
-        for y in Y[:700]: D = core.look(y, t0, tj, oj, core.P, core.MASS); D /= np.linalg.norm(D, axis=1)[:, None]; w.append(np.arccos(np.clip((D * uj).sum(1), -1, 1)).max())
-        X += [(Y[i], t0) for i in np.argsort(w)[:5]]; cs = [fr.par(x, t) for x, t in X]
+        for y in Y[:DEEP[0]]: D = core.look(y, t0, tj, oj, core.P, core.MASS); D /= np.linalg.norm(D, axis=1)[:, None]; w.append(np.arccos(np.clip((D * uj).sum(1), -1, 1)).max())
+        X += [(Y[i], t0) for i in np.argsort(w)[:DEEP[1]]]; cs = [fr.par(x, t) for x, t in X]
         al = fit(G, st + cs, fr, 80); q = np.hypot(*off(al[0], G, fr).T); bad = (q > .5) & (q > 3 * np.sqrt(np.mean(q**2)))
         if bad.any() and (~bad).sum() >= 3: G = G.pick(~bad); al = fit(G, [al[0]] + st, fr, 80)
-        S = G + T; jt = fit(S, [al[0]] + cs, fr, 100); m = len(G.t); e = off(jt[0], S, fr); ra = rms(off(al[0], G, fr)); rj = rms(e[:m]); tm = float(np.hypot(*e[m:].T).max()); Xj = core.tostate(jt[0], fr.F, fr.o0)
+        S = G + T; jt = fit(S, [al[0]] + cs, fr, DEEP[2]); m = len(G.t); e = off(jt[0], S, fr); ra = rms(off(al[0], G, fr)); rj = rms(e[:m]); tm = float(np.hypot(*e[m:].T).max()); Xj = core.tostate(jt[0], fr.F, fr.o0)
         R.update(dropped=int(bad.sum()), arc_days=float(np.ptp(G.t)), dates=[float(G.t.min()), float(G.t.max())], rms_alone=ra, rms_joint=rj, tess_max=tm, chi2=float(jt[1]), conv=[bool(al[2]), bool(jt[2])], el={k: round(float(v), 4) for k, v in core.elements(Xj, fr.t0).items()}, el_alone={k: round(float(v), 4) for k, v in core.elements(core.tostate(al[0], fr.F, fr.o0), fr.t0).items()}, state=Xj.tolist(), epoch=fr.t0)
         ok = tm < 21 and rj - ra < .15
         if not ok: R['verdict'] = 'DIFFERENT' if jt[2] else 'NOT DECIDED'; R['why'] = '' if jt[2] else 'no convergence'; return R
@@ -60,7 +60,7 @@ def pair(a):
     except Exception as e: return dict(group=g, name=name, verdict='NOT DECIDED', why='error ' + repr(e)[:200])
 def line(r): return f"{r['group']} {r['name']:18s} n {r.get('n')} arc {r.get('arc_days', 0):.0f} d | rms {r.get('rms_alone', -1):.2f} -> {r.get('rms_joint', -1):.2f}\" | TESS max {r.get('tess_max', -1):.0f}\" | chi2 {r.get('chi2', -1):.1f} | {r['verdict']} {r.get('why', '')} | copies pass {r.get('copies_pass')} as good {r.get('copies_as_good')} | {r.get('el')}"
 if __name__ == '__main__':
-    a = sys.argv[1:]; only = a.pop(a.index('--only') + 1) if '--only' in a else None; a = [x for x in a if x != '--only']; J = json.load(open(a[0])); L = [(g, n, False) for g in (a[2:] or J) for n, _ in J[g]['kept'] if not only or only in n]; print(len(L), 'pairs', flush=True); out = []
+    a = sys.argv[1:]; only = a.pop(a.index('--only') + 1) if '--only' in a else None; a = [x for x in a if x not in ('--only', '--deep')]; J = json.load(open(a[0])); L = [(g, n, False) for g in (a[2:] or J) for n, _ in J[g]['kept'] if not only or only in n]; print(len(L), 'pairs', flush=True); out = []
     with ProcessPoolExecutor(4) as ex:                       # fits first, then the copies one pair at a time on all cores
         for r in ex.map(pair, L): out.append(r); (r['verdict'] != 'DIFFERENT') and print(line(r), flush=True)
     for i, r in enumerate(out):

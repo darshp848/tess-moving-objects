@@ -23,9 +23,9 @@ def _codes():
     for l in open(DL / 'mpc/ObsCodes.html', encoding='latin1'):
         try: _OBS[l[:3]] = (float(l[4:13]), float(l[13:21]), float(l[21:30]))
         except ValueError: pass
+_codes()                                                  # at import: threads must not meet a half-filled table
 def ground(jd_utc, code):
     """Observer positions; None for a code without fixed coordinates."""
-    if not _OBS: _codes()
     if code not in _OBS: return None
     lon, c, s = _OBS[code]; jd = np.atleast_1d(np.asarray(jd_utc, float)); th = 2 * np.pi * (0.7790572732640 + 1.00273781191135448 * (jd - 2451545.0)) + np.radians(lon); R = 6378.137 / AU
     return earth(utc2tdb(jd)) + R * np.stack([c * np.cos(th), c * np.sin(th), np.full(len(jd), s)], 1)
