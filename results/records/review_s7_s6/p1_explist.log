@@ -1,0 +1,3 @@
+queries without answer 0 HTTP 500 (read as no exposure): 14 exposures listed 431
+431 written; by year (array(['14', '15', '16', '17', '18', '19', '20', '21', '23', '24'],
+      dtype='<U2'), array([ 31,  77,  10,   4,  61,  32, 107,  88,  15,   6]))
