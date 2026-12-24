@@ -1,0 +1,399 @@
+{
+ "A20 s0001_1_2": {
+  "ra": 329.3886650500214,
+  "dec": -40.763554109880495,
+  "jd": 2458339.245431938,
+  "rate_arcsec_day": [
+   -174.76437333500934,
+   -100.86822756780158
+  ],
+  "hits": [
+   {
+    "Object name": "370435 (2002 VW69)",
+    "Astrometric RA (hh:mm:ss)": "21:57:16.29",
+    "Astrometric Dec (dd mm'ss\")": "-40 55'17.9\"",
+    "Dist. from center RA (\")": "-193.",
+    "Dist. from center Dec (\")": "-569.",
+    "Dist. from center Norm (\")": "600.9",
+    "Visual magnitude (V)": "20.3",
+    "RA rate (\"/h)": "-2.700E+01",
+    "Dec rate (\"/h)": "-1.129E+01"
+   },
+   {
+    "Object name": "706291 (2009 WM228)",
+    "Astrometric RA (hh:mm:ss)": "21:58:14.30",
+    "Astrometric Dec (dd mm'ss\")": "-40 39'42.5\"",
+    "Dist. from center RA (\")": "466.",
+    "Dist. from center Dec (\")": "366.",
+    "Dist. from center Norm (\")": "593.0",
+    "Visual magnitude (V)": "21.0",
+    "RA rate (\"/h)": "-2.635E+01",
+    "Dec rate (\"/h)": "-1.525E+01"
+   }
+  ],
+  "n_first": {
+   "a": 1910,
+   "c": 1723
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A20 s0029_1_1": {
+  "ra": 353.27953793464354,
+  "dec": -35.58038917982431,
+  "jd": 2459101.337279287,
+  "rate_arcsec_day": [
+   -175.5930456796599,
+   -71.770229821058
+  ],
+  "hits": [],
+  "n_first": {
+   "a": 514,
+   "c": 1720
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A18 s0028_1_1": {
+  "ra": 321.1018368759749,
+  "dec": -40.08565738558704,
+  "jd": 2459074.4945394825,
+  "rate_arcsec_day": [
+   -99.72638440243534,
+   -36.126256324263565
+  ],
+  "hits": [
+   {
+    "Object name": "6107 Osterbrock (1948 AF)",
+    "Astrometric RA (hh:mm:ss)": "21:24:25.30",
+    "Astrometric Dec (dd mm'ss\")": "-40 13'53.8\"",
+    "Dist. from center RA (\")": "9.91",
+    "Dist. from center Dec (\")": "-525.",
+    "Dist. from center Norm (\")": "525.5",
+    "Visual magnitude (V)": "16.7",
+    "RA rate (\"/h)": "-3.607E+01",
+    "Dec rate (\"/h)": "-4.791E+01"
+   }
+  ],
+  "n_first": {
+   "a": 911,
+   "c": 1725
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A18 s0068_1_2": {
+  "ra": 336.694863284778,
+  "dec": -38.04985304312061,
+  "jd": 2460168.379117009,
+  "rate_arcsec_day": [
+   -89.19560202326987,
+   -51.96995471617757
+  ],
+  "hits": [
+   {
+    "Object name": "873421 (2019 NN41)",
+    "Astrometric RA (hh:mm:ss)": "22:27:12.48",
+    "Astrometric Dec (dd mm'ss\")": "-37 54'38.3\"",
+    "Dist. from center RA (\")": "304.",
+    "Dist. from center Dec (\")": "501.",
+    "Dist. from center Norm (\")": "586.3",
+    "Visual magnitude (V)": "21.5",
+    "RA rate (\"/h)": "-3.809E+01",
+    "Dec rate (\"/h)": "-5.870E-01"
+   }
+  ],
+  "n_first": {
+   "a": 195,
+   "c": 1724
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A8 s0002_1_3": {
+  "ra": 353.2317290659828,
+  "dec": -17.728676417530096,
+  "jd": 2458367.813092212,
+  "rate_arcsec_day": [
+   -303.4480380334716,
+   -122.2472491125956
+  ],
+  "hits": [
+   {
+    "Object name": "154385 (2003 AS6)",
+    "Astrometric RA (hh:mm:ss)": "23:32:56.81",
+    "Astrometric Dec (dd mm'ss\")": "-17 35'08.5\"",
+    "Dist. from center RA (\")": "17.1",
+    "Dist. from center Dec (\")": "515.",
+    "Dist. from center Norm (\")": "515.0",
+    "Visual magnitude (V)": "19.5",
+    "RA rate (\"/h)": "-3.442E+01",
+    "Dec rate (\"/h)": "-1.836E+01"
+   },
+   {
+    "Object name": "349686 (2008 WS110)",
+    "Astrometric RA (hh:mm:ss)": "23:33:20.47",
+    "Astrometric Dec (dd mm'ss\")": "-17 47'13.8\"",
+    "Dist. from center RA (\")": "355.",
+    "Dist. from center Dec (\")": "-211.",
+    "Dist. from center Norm (\")": "412.8",
+    "Visual magnitude (V)": "19.8",
+    "RA rate (\"/h)": "-3.474E+01",
+    "Dec rate (\"/h)": "-1.431E+01"
+   },
+   {
+    "Object name": "473513 (2015 XD140)",
+    "Astrometric RA (hh:mm:ss)": "23:33:05.32",
+    "Astrometric Dec (dd mm'ss\")": "-17 41'34.2\"",
+    "Dist. from center RA (\")": "139.",
+    "Dist. from center Dec (\")": "129.",
+    "Dist. from center Norm (\")": "189.4",
+    "Visual magnitude (V)": "21.0",
+    "RA rate (\"/h)": "-3.324E+01",
+    "Dec rate (\"/h)": "-1.585E+01"
+   },
+   {
+    "Object name": "779848 (2012 BZ86)",
+    "Astrometric RA (hh:mm:ss)": "23:32:22.58",
+    "Astrometric Dec (dd mm'ss\")": "-17 49'09.4\"",
+    "Dist. from center RA (\")": "-472.",
+    "Dist. from center Dec (\")": "-326.",
+    "Dist. from center Norm (\")": "573.7",
+    "Visual magnitude (V)": "22.0",
+    "RA rate (\"/h)": "-2.857E+01",
+    "Dec rate (\"/h)": "-2.017E+01"
+   },
+   {
+    "Object name": "(2016 FC22)",
+    "Astrometric RA (hh:mm:ss)": "23:32:22.93",
+    "Astrometric Dec (dd mm'ss\")": "-17 42'45.1\"",
+    "Dist. from center RA (\")": "-467.",
+    "Dist. from center Dec (\")": "58.1",
+    "Dist. from center Norm (\")": "470.6",
+    "Visual magnitude (V)": "21.3",
+    "RA rate (\"/h)": "-2.859E+01",
+    "Dec rate (\"/h)": "-8.135E+00"
+   },
+   {
+    "Object name": "(2016 FH192)",
+    "Astrometric RA (hh:mm:ss)": "23:32:27.72",
+    "Astrometric Dec (dd mm'ss\")": "-17 53'39.1\"",
+    "Dist. from center RA (\")": "-399.",
+    "Dist. from center Dec (\")": "-596.",
+    "Dist. from center Norm (\")": "716.8",
+    "Visual magnitude (V)": "21.8",
+    "RA rate (\"/h)": "-2.970E+01",
+    "Dec rate (\"/h)": "-9.106E+00"
+   },
+   {
+    "Object name": "(2018 NE63)",
+    "Astrometric RA (hh:mm:ss)": "23:32:39.65",
+    "Astrometric Dec (dd mm'ss\")": "-17 52'35.5\"",
+    "Dist. from center RA (\")": "-228.",
+    "Dist. from center Dec (\")": "-532.",
+    "Dist. from center Norm (\")": "579.1",
+    "Visual magnitude (V)": "21.1",
+    "RA rate (\"/h)": "-2.433E+01",
+    "Dec rate (\"/h)": "-1.997E+01"
+   }
+  ],
+  "n_first": {
+   "a": 6461,
+   "c": 1730
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A14 s0020_1_2": {
+  "ra": 104.8930357019369,
+  "dec": 48.70584864879592,
+  "jd": 2458855.6670954777,
+  "rate_arcsec_day": [
+   -175.84476504495453,
+   18.89966287999166
+  ],
+  "hits": [
+   {
+    "Object name": "872784 (2018 UT34)",
+    "Astrometric RA (hh:mm:ss)": "07:00:11.91",
+    "Astrometric Dec (dd mm'ss\")": "+48 41'50.6\"",
+    "Dist. from center RA (\")": "372.",
+    "Dist. from center Dec (\")": "-30.5",
+    "Dist. from center Norm (\")": "373.2",
+    "Visual magnitude (V)": "21.9",
+    "RA rate (\"/h)": "-2.931E+01",
+    "Dec rate (\"/h)": "3.690E+00"
+   },
+   {
+    "Object name": "(2013 TV223)",
+    "Astrometric RA (hh:mm:ss)": "06:59:41.43",
+    "Astrometric Dec (dd mm'ss\")": "+48 39'21.0\"",
+    "Dist. from center RA (\")": "70.2",
+    "Dist. from center Dec (\")": "-180.",
+    "Dist. from center Norm (\")": "193.4",
+    "Visual magnitude (V)": "21.8",
+    "RA rate (\"/h)": "-3.047E+01",
+    "Dec rate (\"/h)": "1.160E+01"
+   },
+   {
+    "Object name": "(2023 OL40)",
+    "Astrometric RA (hh:mm:ss)": "06:58:50.93",
+    "Astrometric Dec (dd mm'ss\")": "+48 41'36.9\"",
+    "Dist. from center RA (\")": "-430.",
+    "Dist. from center Dec (\")": "-44.2",
+    "Dist. from center Norm (\")": "431.9",
+    "Visual magnitude (V)": "22.3",
+    "RA rate (\"/h)": "-3.544E+01",
+    "Dec rate (\"/h)": "-1.350E+01"
+   }
+  ],
+  "n_first": {
+   "a": 933,
+   "c": 1728
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A14 s0047_1_1": {
+  "ra": 127.70996876643953,
+  "dec": 46.33239533773461,
+  "jd": 2459593.373364969,
+  "rate_arcsec_day": [
+   -165.97515921063092,
+   55.0217723685754
+  ],
+  "hits": [
+   {
+    "Object name": "(2025 UL120)",
+    "Astrometric RA (hh:mm:ss)": "08:31:07.33",
+    "Astrometric Dec (dd mm'ss\")": "+46 20'41.1\"",
+    "Dist. from center RA (\")": "175.",
+    "Dist. from center Dec (\")": "44.5",
+    "Dist. from center Norm (\")": "181.0",
+    "Visual magnitude (V)": "21.6",
+    "RA rate (\"/h)": "-2.718E+01",
+    "Dec rate (\"/h)": "2.333E+01"
+   }
+  ],
+  "n_first": {
+   "a": 306,
+   "c": 1723
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A15 s0020_1_2": {
+  "ra": 105.70624721702367,
+  "dec": 50.90928100445729,
+  "jd": 2458855.694502702,
+  "rate_arcsec_day": [
+   -104.25777115044487,
+   -6.114272145640618
+  ],
+  "hits": [],
+  "n_first": {
+   "a": 692,
+   "c": 1729
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A15 s0060_1_1": {
+  "ra": 116.23380740272233,
+  "dec": 45.20657195013245,
+  "jd": 2459949.771470803,
+  "rate_arcsec_day": [
+   -105.23443165177618,
+   9.085456001013604
+  ],
+  "hits": [
+   {
+    "Object name": "326408 (2001 SQ177)",
+    "Astrometric RA (hh:mm:ss)": "07:44:56.00",
+    "Astrometric Dec (dd mm'ss\")": "+45 20'32.8\"",
+    "Dist. from center RA (\")": "-1.20",
+    "Dist. from center Dec (\")": "489.",
+    "Dist. from center Norm (\")": "489.1",
+    "Visual magnitude (V)": "20.0",
+    "RA rate (\"/h)": "-3.426E+01",
+    "Dec rate (\"/h)": "1.255E+01"
+   },
+   {
+    "Object name": "882610 (2016 CF26)",
+    "Astrometric RA (hh:mm:ss)": "07:44:15.75",
+    "Astrometric Dec (dd mm'ss\")": "+45 08'33.9\"",
+    "Dist. from center RA (\")": "-427.",
+    "Dist. from center Dec (\")": "-230.",
+    "Dist. from center Norm (\")": "484.8",
+    "Visual magnitude (V)": "20.4",
+    "RA rate (\"/h)": "-4.510E+01",
+    "Dec rate (\"/h)": "-1.251E+01"
+   },
+   {
+    "Object name": "(2011 SR91)",
+    "Astrometric RA (hh:mm:ss)": "07:45:40.33",
+    "Astrometric Dec (dd mm'ss\")": "+45 06'43.5\"",
+    "Dist. from center RA (\")": "467.",
+    "Dist. from center Dec (\")": "-340.",
+    "Dist. from center Norm (\")": "578.3",
+    "Visual magnitude (V)": "21.5",
+    "RA rate (\"/h)": "-3.085E+01",
+    "Dec rate (\"/h)": "7.400E+00"
+   }
+  ],
+  "n_first": {
+   "a": 279,
+   "c": 1726
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ },
+ "A15 s0047_1_2": {
+  "ra": 112.55645189100483,
+  "dec": 47.24787341466356,
+  "jd": 2459593.3845979534,
+  "rate_arcsec_day": [
+   -106.89729985043535,
+   -3.585417723961382
+  ],
+  "hits": [
+   {
+    "Object name": "(2016 UQ106)",
+    "Astrometric RA (hh:mm:ss)": "07:31:03.10",
+    "Astrometric Dec (dd mm'ss\")": "+47 17'09.8\"",
+    "Dist. from center RA (\")": "505.",
+    "Dist. from center Dec (\")": "137.",
+    "Dist. from center Norm (\")": "522.8",
+    "Visual magnitude (V)": "21.4",
+    "RA rate (\"/h)": "-3.353E+01",
+    "Dec rate (\"/h)": "2.361E+00"
+   }
+  ],
+  "n_first": {
+   "a": 339,
+   "c": 1722
+  },
+  "ok": {
+   "a": true,
+   "c": true
+  }
+ }
+}

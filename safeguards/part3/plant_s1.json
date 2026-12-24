@@ -1,0 +1,79 @@
+{
+ "asteroid": "196 Philomela (A879 JA)",
+ "ccd": 3,
+ "flux": 13439.496428796112,
+ "V": 11.143273542600896,
+ "tests": [
+  {
+   "orient": "copied",
+   "row_shift": 0,
+   "G1_flagged_tracks": [
+    [
+     "C",
+     "copied",
+     0.5125,
+     853.95,
+     1058.6,
+     1.0
+    ],
+    [
+     "D",
+     "copied",
+     0.4906,
+     0.76,
+     1070.0,
+     1.0
+    ]
+   ],
+   "G3_flag": true,
+   "G3_closest_px": 0.0,
+   "expected": "flag",
+   "ok": true
+  },
+  {
+   "orient": "copied",
+   "row_shift": 25,
+   "G1_flagged_tracks": [],
+   "G3_flag": false,
+   "G3_closest_px": 25.0,
+   "expected": "no flag",
+   "ok": true
+  },
+  {
+   "orient": "mirrored",
+   "row_shift": 0,
+   "G1_flagged_tracks": [
+    [
+     "C",
+     "mirrored",
+     0.5125,
+     853.95,
+     1058.6,
+     1.0
+    ],
+    [
+     "D",
+     "mirrored",
+     0.4906,
+     0.76,
+     1070.0,
+     1.0
+    ]
+   ],
+   "G3_flag": true,
+   "G3_closest_px": 0.0,
+   "expected": "flag",
+   "ok": true
+  },
+  {
+   "orient": "mirrored",
+   "row_shift": 25,
+   "G1_flagged_tracks": [],
+   "G3_flag": false,
+   "G3_closest_px": 25.0,
+   "expected": "no flag",
+   "ok": true
+  }
+ ],
+ "ok": true
+}
