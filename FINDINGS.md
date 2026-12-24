@@ -1,6 +1,6 @@
 # Findings and how uncertain they are
 
-State of 24 December 2026, 19:15 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
+State of 24 December 2026, 19:16 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots.
 
@@ -26,8 +26,8 @@ State of 24 December 2026, 19:15 UTC. This page is a summary. The full record of
 | **A1** (signal 3) | 42 au away; orbit 45.7 au | 27 nights, 2004 to 2026: Dark Energy Camera, Bok, Mt Lemmon, Pan-STARRS, SDSS; four single Bok images of 23 March 2025 at S/N 10 to 12 | the order of the first camera rules cannot be proven; the Bok rule was changed after a first reading; second TESS sector below our limit | two sessions; Bok and Mt Lemmon also with separate code | high |
 | **A2** | 23.5 au; orbit 33.3 au | 33 nights, 2009 to 2024, five telescopes; three TESS sectors | brightness differs by up to 0.5 mag between telescopes, not explained | in part | high |
 | **A4** | 38.8 au; orbit 41.6 au | 6 nights, 2015 to 2019 | brightness jumps by almost 1 mag in a day, not explained; several nights failed their rule | two sessions | medium to high |
-| **A5** | 45.6 au; orbit 47.6 au | 16 nights, 2015 to 2023 | only three camera nights pass every condition; a test on a known object failed | three sessions | high |
-| **A11** | 35.4 au; orbit 54.3 au | 16 nights, 2014 to 2024; three TESS sectors | the rule for the camera nights was borrowed from another object | in part | high |
+| **A5** | 45.6 au; orbit 47.6 au | 21 nights, 2015 to 2026 | only three camera nights pass every condition; a test on a known object failed | three sessions | high |
+| **A11** | 35.4 au; orbit 54.3 au | 19 nights, 2018 to 2024; three TESS sectors | the rule for the camera nights was borrowed from another object | in part | high |
 | **A13** | 37.6 au; orbit 68.8 au | 12 nights, 2015 to 2024, single images up to S/N 39 | only four of the first nine nights passed the wide, blind rule; one planned test failed | two sessions, one of them blind | high |
 | **A14**, a Centaur | 14.9 au; orbit 26.8 au | 13 nights, 2009 to 2026, three telescopes, S/N up to 51 | 2 of 11 tests failed | one session | high |
 | **A24**, a Centaur | 18.4 au; orbit 22.2 au | 11 nights, 2014 to 2023; three TESS sectors | three more nights failed their rule, though they show it | one session, which also found it in 23 unused images | high |
@@ -67,7 +67,7 @@ Sessions of Claude Sonnet 5.6 read survey papers, lists of comets and Centaurs, 
 3. **Brightness** is not tied together between telescopes. Differences of 0.3 to 0.5 mag are common.
 4. **Errors are not carried through every step.** Orbit errors come from the fits alone and are mostly too small. GPT-6.3 Astra measured what the TESS sky map adds: half of 3,684 star places are off by more than 1.9 arcsec, one in twenty by more than 4.5, and speeds by about 0.15 arcsec a day, which had been left out. With these errors put in, the list of possible pairs grows from 86 to 91, so little changes there (`cloud-errors.md`, same folder; the full list of gaps is `assistant/uncertainty/trail.md`).
 5. **Methods and papers.** An AI reader compared 16 methods with the papers they come from (`assistant/papers-check/methods.md`) and found no wrong formula in the parts it read, but missing safeguards. They were added afterwards (`SAFEGUARDS.md`, branch `safeguards`): of the six signals tested, none was found to be a copy made inside the camera; A8, A23 and A25 came out weaker. One color had been assumed for all objects (V - T 0.65; for known slow objects it is about 0.94).
-6. **Many ground nights rest on one program.** For A5, A11, A13 and A14 the Mt Lemmon nights were found by one session; separate code repeated only part of them.
+6. **Many ground nights rest on one program.** For A5, A11, A13 and A14 the Mt Lemmon nights were found by one session (`ARCHIVE-HUNT.md`, branch `archive-hunt`, newer than `OBJECTS.md` for A5 and A11). Separate code measured 7 to 13 of these nights for each object and sees every one of them in the sum (S/N 12 to 13), but only 1 to 4 of its nights reach S/N 5 there. For A4 it finds less light than its rule asks, so those nights do not count.
 7. **Mistakes were made and corrected.** A separate session checked many claims, not all: `CORRECTIONS.md` and `FINAL-CHECK.md` on branch `checker`, `CHECKS-LOG.md` on branch `checks`.
 
 **What would help most:** someone who measures such objects for a living looking at A14, A24 and A1, or one deep image of A9.
