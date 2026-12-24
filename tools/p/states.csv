@@ -24,3 +24,9 @@ s0002_1_3,fast,1826.3,156.5,0.2,near comet P/2012 B1 (worker B)
 s0007_1_4,slow,335.8,1813.4,0.5,probably MIT TNO-8 (Han et al. 2026)
 s0019_1_2,fast,848.3,803.2,0.3,"peak 2: three TESS sectors (methods session); follow-up by the lead"
 s0030_1_3,fast,793.7,1341.5,0,"known: GCT0088 (worker C)"
+s0020_1_1,slow,331.0,364.0,0,"known: P9c0002"
+s0020_1_1,slow,534.1,725.0,0,"known, very probably: TESS TNO-3"
+s0047_1_1,slow,830.6,576.2,0,"known: P9c0002"
+s0047_1_1,slow,1179.9,886.4,0,"known, very probably: TESS TNO-3"
+s0047_1_1,slow,1704.9,1823.1,0,"linked with S20 1-1; no third CCD holds it"
+s0037_1_2,fast,375.0,1525.5,0,"linked with S11 1-4; third sector S100 1-2 running"

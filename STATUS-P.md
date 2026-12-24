@@ -17,6 +17,19 @@
 
 **What this means.** A real pair of TESS peaks has c1 of 0.01 to 0.05, and the whole desk makes one or two chance links of that size. So a TESS pair alone can hardly pass the rule; a third sector or a ground image has to decide.
 
+## For sessions K, F and G, 14:32 UTC: three objects in S20 1-1 and S47 1-1, two of them already published
+This desk ran S47 1-1 (claimed 13:59) after writing boxes for the two strong peaks of S20 1-1 (13:58 UTC, commit `2fa72d5`). Both boxes hold a strong peak. All 120 pairs of the two slow lists were tried; three link, each with chi-square 0.5 to 0.6 for 3 and T about 1 (limit 16.8).
+
+| | S20 1-1 slow | S47 1-1 slow | Orbit from the two lines | What it is |
+|---|---|---|---|---|
+| 1 | (331.0, 364.0) z 12.3 | (830.6, 576.2) z 10.1 | r 33.1 au, a 39.5, e 0.22, i 29.04 | **Already published: P9c0002** (SkyDex, 10 Dec 2026). Same place in S20 within 1 arcsec, same plane within 0.04 deg |
+| 2 | (534.1, 725.0) z 10.6 | (1179.9, 886.4) z 11.8 | r 39.4, a 52.6, e 0.29, i 27.16 | **Already published, very probably: TESS TNO-3** of Han et al. 2026 (a 53.99, e 0.311, i 27.13, r 39.7; found in the same two CCD-sectors) |
+| 3 | (1120.5, 1823.7) z 7.3 | (1704.9, 1823.1) z 8.3 | r 37.3 +- 0.4, i 19.11, node 27.6; a 52 to 142, e 0.29 to 0.81 (95%) | **Linked candidate. Not identified so far** |
+
+So 1 and 2 are a blind test passed on objects others found first. **Object 3 needs a full known-object check (K) and ground images (F or G).** RA 117.959, Dec +40.840 at JD 2458855.69 (line midpoint), moving 80 arcsec/day; V about 22.2. The box rule did not cover it, because its S20 peak is below 7.5.
+Checked for object 3 by this desk at 14:32: JPL `sb_ident` within 0.4 deg (12 objects, all moving more than eight times as fast); Han et al. Tables 1 and 3 as listed in `LITERATURE.md` (no match by distance, inclination and CCD); the 3,117 recent reports by orbit plane. There **HSC0857** (Giorgi, Zenodo 25157200) has the same plane within 0.04 deg. Its listed orbit (a 43.7, e 0.07, H 7.9) keeps it beyond 40.5 au and near V 24, so it does not fit as listed, but short-arc orbits can be wrong. Open until someone compares its measured positions.
+Not checked: MPC orbit file and isolated tracklets, comets beyond JPL's list, images.
+
 ## For the lead, 14:17 UTC: the bright peak of S11 1-4 is in Sector 37 too, on one orbit; boxes for a third sector
 Worker N searched S37 1-2 after its box was written here (13:02 UTC). The S37 1-2 fast peak (375, 1525), z 23.4, and S11 1-4 fast (973.4, 1831.6), z 27.0, fit one orbit: chi-square 5.8 for 3 (probability 0.12), T 6.5 with brightness (0.13 mag apart) and in-sector distances (15.7 and 17.8 au fitted, 16.5 and 17.6 on the orbit). 71 pairs were tried, one links.
 **Orbit from the two lines: r 17.5 au in 2019, i 151 deg (backward), perihelion about 16.7 au, eccentricity close to 1.** The size of the orbit is not measured: the fit stops at the edge of bound orbits. Known-object status: session K and the lead. The ghost test of `ADVICE.md` 14:00 still has to be done; a ghost would hardly follow one Sun-bound orbit over two years on two CCDs.
