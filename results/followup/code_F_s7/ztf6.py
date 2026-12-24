@@ -23,12 +23,12 @@ def pal(mjd):
 
 
 class PathFit:
-    def __init__(self, tag='F2'): self.f = pickle.load(open(W + f'fit_p1_{tag}.pkl', 'rb')); self.D = self.f.draw(300, seed=3)
+    def __init__(self, tag='F2'): self.f = pickle.load(open(W + f'fit_p1_{tag}.pkl', 'rb')); self.D = self.f.draw(300, seed=3); self.X = {}
     def __call__(self, mjds):
         """ra, dec, 1-sigma major axis (arcsec) at each UTC MJD seen from Palomar"""
         ob = [pal(m) for m in mjds]; P = self.f.places(np.r_[self.f.x[None], self.D], ob); out = []
         for k in range(len(mjds)):
-            a, d = P[0, k]; cd = np.cos(np.radians(d)); X = np.c_[(P[1:, k, 0] - a) * cd, P[1:, k, 1] - d] * 3600; out.append((float(a), float(d), float(np.sqrt(np.linalg.eigvalsh(np.cov(X.T)).max()))))
+            a, d = P[0, k]; cd = np.cos(np.radians(d)); X = np.c_[(P[1:, k, 0] - a) * cd, P[1:, k, 1] - d] * 3600; out.append((float(a), float(d), float(np.sqrt(np.linalg.eigvalsh(np.cov(X.T)).max())))); self.X[round(float(mjds[k]), 6)] = X.astype('f4')
         return out
 
 
@@ -49,7 +49,8 @@ class PathHorizons:
         return [self.c[round(m, 5)] for m in mjds]
 
 
-def path_of(target): return PathFit() if target == 'p1' else PathHorizons()
+WIDE = float(os.environ.get('WIDE', 1.0))          # largest 1-sigma path error (arcsec) for a date to be used
+def path_of(target): return PathFit(os.environ.get('FITTAG', 'F2')) if target.startswith('p1') else PathHorizons()
 
 
 def lister(target, lo=58200., hi=61000., step=6.):
@@ -59,7 +60,7 @@ def lister(target, lo=58200., hi=61000., step=6.):
     for d, (ra, de, sg) in zip(days, pl):
         s = known.sun_state(d + 2400000.5)[0][0] - known.eph()[0, 3].compute(d + 2400000.5) / known.AU
         if known.sky2unit(ra, de) @ s / np.linalg.norm(s) > np.cos(np.deg2rad(60)): have['days'].append(float(d)); continue           # too close to the Sun
-        if sg >= 1.0: have['skipped_wide'].append(float(d)); continue
+        if sg >= WIDE or (target == 'p1c' and 58740 < d < 58970): have['skipped_wide'].append(float(d)); continue
         todo.append((d, ra, de))
     print('dates to ask', len(todo), 'too wide', len(have['skipped_wide']), flush=True)
     def one(a):
@@ -70,7 +71,7 @@ def lister(target, lo=58200., hi=61000., step=6.):
             except requests.RequestException: pass
             time.sleep(2 + 2 * k)
         return a[0], None
-    with ThreadPoolExecutor(4) as p:
+    with ThreadPoolExecutor(int(os.environ.get('NL', 4))) as p:
         for i, (d, L) in enumerate(p.map(one, todo)):
             if L is None: have['no_answer'].append(float(d)); continue
             have['days'].append(float(d))
@@ -97,10 +98,12 @@ def cut(target):
         n = 1.48 * np.median(np.abs(s[g])); m = np.abs(s) > 5 * n
         if not .6 < n < 1.6: return r, None, 'odd noise %.2f' % n
         return r, (np.array([np.where(m, 0, A / n**2), np.where(m, 0, B / n**2)], 'f4'), np.array([r['mjd'] + r['exptime'] / 172800, ra, de, sg])), ''
-    with ThreadPoolExecutor(5) as p:
+    with ThreadPoolExecutor(int(os.environ.get('NT', 4))) as p:
         for i, (r, q, why) in enumerate(p.map(one, zip(todo, pl))):
             D[r['image']] = np.zeros(1) if q is None else q[0]
-            if q is not None: D['m_' + r['image']] = q[1]
+            if q is not None:
+                D['m_' + r['image']] = q[1]
+                if hasattr(P, 'X'): D['x_' + r['image']] = P.X[round(float(q[1][0]), 6)]
             else: D['w_' + r['image']] = np.array(why)
             if i % 50 == 49: np.savez(fn, **D); print('  cutouts', i + 1, '/', len(todo), time.ctime(), flush=True)
     np.savez(fn, **D); print('done', sum(1 for k in D if k.startswith('m_')), 'usable of', len(rows))
@@ -136,8 +139,38 @@ def evaluate(target, nshift=400, seed=5):
     out['all'], maps['all'] = run(np.arange(len(K)), 'all'); json.dump(out, open(W + f'ztf_{target}_eval.json', 'w'), indent=1); np.savez(W + f'ztf_{target}_maps.npz', **maps); return out
 
 
+def evaluate_c(target, nshift=200, seed=6, minimg=15):
+    """T6c: highest S/N over the drawn orbits (each with rigid moves of up to 1 arcsec), against the same orbits moved together."""
+    D = dict(np.load(W + f'ztf_{target}_cut.npz', allow_pickle=True)); K = sorted(k[2:] for k in D if k.startswith('m_')); M = np.array([D['m_' + k] for k in K]); mjd = M[:, 0]; filt = np.array([k.split('_')[3] for k in K]); seasons = {}
+    for i, m in enumerate(mjd): y = Time(m + 180, format='mjd').datetime.year; seasons.setdefault(f'{y-1}-{str(y)[2:]}', []).append(i)
+    out = dict(target=target, usable=len(K), seasons=[]); rng = np.random.default_rng(seed); c = HALF
+    for s in sorted(seasons):
+        ix = seasons[s]
+        if len(ix) < minimg: out['seasons'].append(dict(label=s, images=len(ix), note='fewer than %d usable images, not tested' % minimg)); continue
+        X = np.array([D['x_' + K[i]] for i in ix]); XI = np.round(X).astype(int); reach = float(np.abs(X).max()); A = np.array([D[K[i]][0] for i in ix], 'f8'); B = np.array([D[K[i]][1] for i in ix], 'f8'); n = np.arange(len(ix))[:, None]
+        def stat(o):
+            best = -9.; bk = None
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    yy = np.clip(c + XI[:, :, 1] + o[1] + dy, 0, 2 * c); xx = np.clip(c + XI[:, :, 0] + o[0] + dx, 0, 2 * c); z = A[n, yy, xx].sum(0) / np.sqrt(np.maximum(B[n, yy, xx].sum(0), 1e-9)); k = int(z.argmax())
+                    if z[k] > best: best = float(z[k]); bk = (k, dx, dy)
+            return best, bk
+        s0, bk = stat((0, 0)); lo = reach + 8; offs = []
+        while len(offs) < nshift:
+            o = rng.integers(-55, 56, 2)
+            if lo <= np.hypot(*o) <= 55 and np.abs(o).max() + reach + 2 < c: offs.append((int(o[0]), int(o[1])))
+        ctl = np.array([stat(o)[0] for o in offs]); e = float(A[:, c, c].sum() / np.sqrt(max(B[:, c, c].sum(), 1e-9))); k = bk[0]; mags = {}
+        for f, zc in (('zg', 0.5), ('zr', 0.), ('zi', -.2)):
+            j = np.array([q for q, i in enumerate(ix) if filt[i] == f], int)
+            if len(j): yy = np.clip(c + XI[j, k, 1] + bk[2], 0, 2 * c); xx = np.clip(c + XI[j, k, 0] + bk[1], 0, 2 * c); a = A[j, yy, xx].sum(); b = B[j, yy, xx].sum(); mags[f] = [int(len(j)), round(float(a / np.sqrt(max(b, 1e-9))), 1), round(float(25 + zc - 2.5 * np.log10(max(a / max(b, 1e-9), 1e-6))), 2)]
+        r = dict(label=s, images=len(ix), mjd=[round(float(mjd[ix].min()), 1), round(float(mjd[ix].max()), 1)], sn=round(s0, 2), sn_on_F2_path_itself=round(e, 2), best_orbit_offset_arcsec=[round(float(np.median(X[:, k, 0])), 1), round(float(np.median(X[:, k, 1])), 1)], widest_offset_arcsec=round(reach, 1), max_path_sigma_arcsec=round(float(M[ix, 3].max()), 2), shifted_n=len(ctl), shift_range_arcsec=[round(lo, 1), 55], shifted_median=round(float(np.median(ctl)), 2), shifted_max=round(float(ctl.max()), 2), p=round(float((1 + (ctl >= s0).sum()) / (len(ctl) + 1)), 4), by_filter_n_sn_mag=mags)
+        r['passes'] = bool(s0 >= 5 and s0 > ctl.max()); out['seasons'].append(r); print(json.dumps(r), flush=True)
+    json.dump(out, open(W + f'ztf_{target}_evalc.json', 'w'), indent=1); return out
+
+
 if __name__ == '__main__':
     cmd, target = sys.argv[1:3]
     if cmd == 'list': lister(target)
     if cmd == 'cut': cut(target)
     if cmd == 'eval': evaluate(target)
+    if cmd == 'evalc': evaluate_c(target)
