@@ -1,0 +1,1243 @@
+{
+ "2018": {
+  "images": 54,
+  "nights": 22,
+  "sn_full": 7.47,
+  "orbits": 1500,
+  "shifts": 169,
+  "best_shift": [
+   6.0,
+   4.0
+  ],
+  "best_orbit": 1260,
+  "region95_arcsec": 5.3,
+  "region95_with_shifts_arcsec": 13.78,
+  "flux": 11.737833291121175,
+  "lowest_F": 6.55,
+  "lowest_F_night": "2018-09-07",
+  "R_there": 6.55,
+  "lowest_R": 6.55,
+  "largest_weight_share": 0.168,
+  "largest_weight_night": "2018-09-10",
+  "largest_signal_share": 0.173,
+  "largest_signal_night": "2018-09-07",
+  "per_night": [
+   {
+    "date": "2018-08-24",
+    "images": 3,
+    "sn": 0.49,
+    "weight_share": 0.0318,
+    "signal_share": 0.0116,
+    "F_without": 7.5,
+    "R_without": 7.5
+   },
+   {
+    "date": "2018-08-26",
+    "images": 1,
+    "sn": -2.33,
+    "weight_share": 0.0026,
+    "signal_share": -0.0158,
+    "F_without": 7.6,
+    "R_without": 7.6
+   },
+   {
+    "date": "2018-08-29",
+    "images": 4,
+    "sn": 0.67,
+    "weight_share": 0.0066,
+    "signal_share": 0.0073,
+    "F_without": 7.44,
+    "R_without": 7.44
+   },
+   {
+    "date": "2018-08-30",
+    "images": 1,
+    "sn": 1.87,
+    "weight_share": 0.0018,
+    "signal_share": 0.0107,
+    "F_without": 7.4,
+    "R_without": 7.4
+   },
+   {
+    "date": "2018-08-31",
+    "images": 2,
+    "sn": 1.19,
+    "weight_share": 0.0169,
+    "signal_share": 0.0206,
+    "F_without": 7.38,
+    "R_without": 7.38
+   },
+   {
+    "date": "2018-09-01",
+    "images": 3,
+    "sn": 1.68,
+    "weight_share": 0.0345,
+    "signal_share": 0.0418,
+    "F_without": 7.28,
+    "R_without": 7.28
+   },
+   {
+    "date": "2018-09-02",
+    "images": 2,
+    "sn": 1.26,
+    "weight_share": 0.0194,
+    "signal_share": 0.0234,
+    "F_without": 7.37,
+    "R_without": 7.37
+   },
+   {
+    "date": "2018-09-04",
+    "images": 2,
+    "sn": 2.38,
+    "weight_share": 0.0503,
+    "signal_share": 0.0716,
+    "F_without": 7.12,
+    "R_without": 7.12
+   },
+   {
+    "date": "2018-09-05",
+    "images": 2,
+    "sn": 2.67,
+    "weight_share": 0.0543,
+    "signal_share": 0.0833,
+    "F_without": 7.04,
+    "R_without": 7.04
+   },
+   {
+    "date": "2018-09-06",
+    "images": 2,
+    "sn": 1.59,
+    "weight_share": 0.0556,
+    "signal_share": 0.0502,
+    "F_without": 7.3,
+    "R_without": 7.3
+   },
+   {
+    "date": "2018-09-07",
+    "images": 3,
+    "sn": 3.88,
+    "weight_share": 0.1107,
+    "signal_share": 0.1727,
+    "F_without": 6.55,
+    "R_without": 6.55
+   },
+   {
+    "date": "2018-09-08",
+    "images": 2,
+    "sn": 2.51,
+    "weight_share": 0.0581,
+    "signal_share": 0.0809,
+    "F_without": 7.07,
+    "R_without": 7.07
+   },
+   {
+    "date": "2018-09-09",
+    "images": 2,
+    "sn": 0.87,
+    "weight_share": 0.0411,
+    "signal_share": 0.0236,
+    "F_without": 7.45,
+    "R_without": 7.45
+   },
+   {
+    "date": "2018-09-10",
+    "images": 4,
+    "sn": 2.35,
+    "weight_share": 0.1676,
+    "signal_share": 0.1289,
+    "F_without": 7.13,
+    "R_without": 7.13
+   },
+   {
+    "date": "2018-09-11",
+    "images": 2,
+    "sn": -0.25,
+    "weight_share": 0.0661,
+    "signal_share": -0.0087,
+    "F_without": 7.8,
+    "R_without": 7.8
+   },
+   {
+    "date": "2018-09-12",
+    "images": 2,
+    "sn": 1.46,
+    "weight_share": 0.0078,
+    "signal_share": 0.0172,
+    "F_without": 7.37,
+    "R_without": 7.37
+   },
+   {
+    "date": "2018-09-16",
+    "images": 4,
+    "sn": 3.89,
+    "weight_share": 0.0942,
+    "signal_share": 0.1596,
+    "F_without": 6.6,
+    "R_without": 6.88
+   },
+   {
+    "date": "2018-09-17",
+    "images": 2,
+    "sn": 1.37,
+    "weight_share": 0.0475,
+    "signal_share": 0.0398,
+    "F_without": 7.35,
+    "R_without": 7.35
+   },
+   {
+    "date": "2018-09-18",
+    "images": 2,
+    "sn": 1.32,
+    "weight_share": 0.0406,
+    "signal_share": 0.0356,
+    "F_without": 7.36,
+    "R_without": 7.36
+   },
+   {
+    "date": "2018-09-19",
+    "images": 3,
+    "sn": 1.15,
+    "weight_share": 0.0761,
+    "signal_share": 0.0427,
+    "F_without": 7.44,
+    "R_without": 7.44
+   },
+   {
+    "date": "2018-09-21",
+    "images": 2,
+    "sn": 0.32,
+    "weight_share": 0.0051,
+    "signal_share": 0.003,
+    "F_without": 7.47,
+    "R_without": 7.47
+   },
+   {
+    "date": "2018-09-22",
+    "images": 4,
+    "sn": -0.01,
+    "weight_share": 0.0115,
+    "signal_share": -0.0001,
+    "F_without": 7.52,
+    "R_without": 7.52
+   }
+  ],
+  "displaced": 48,
+  "displaced_max": 5.04,
+  "displaced_median": 4.05,
+  "displaced_max_without_worst_night": 4.99,
+  "displaced_all": [
+   4.44,
+   4.31,
+   4.38,
+   4.23,
+   3.86,
+   4.86,
+   4.95,
+   4.12,
+   4.91,
+   4.08,
+   4.85,
+   3.87,
+   4.02,
+   3.82,
+   3.37,
+   4.22,
+   4.09,
+   4.32,
+   4.63,
+   4.01,
+   3.92,
+   4.41,
+   3.37,
+   3.73,
+   3.67,
+   4.13,
+   3.89,
+   3.2,
+   5.04,
+   3.72,
+   4.01,
+   3.57,
+   3.29,
+   4.15,
+   3.68,
+   3.75,
+   3.97,
+   4.21,
+   4.27,
+   4.01,
+   4.23,
+   4.75,
+   4.15,
+   3.74,
+   3.39,
+   3.66,
+   4.66,
+   3.94
+  ],
+  "sum": "2018",
+  "searched": "1500 orbits of the TESS-only posterior, each moved by up to 6 arcsec",
+  "filter": "own PSF of each image",
+  "published": {
+   "sn": 7.7,
+   "images": 54,
+   "displaced_max": 4.9
+  },
+  "dropped": {},
+  "reproduced": true,
+  "verdict": "Below the floor",
+  "planted": {
+   "even": {
+    "place": [
+     55.4,
+     23.0
+    ],
+    "before": 4.08,
+    "sn": 6.55,
+    "lowest_F": 5.74,
+    "night": "2018-09-10",
+    "verdict": "above 5"
+   },
+   "one night": {
+    "place": [
+     -60.0,
+     0.0
+    ],
+    "night": "2018-09-10",
+    "images": 4,
+    "single_image_sn": 11.6,
+    "sn": 10.4,
+    "lowest_F": 1.27,
+    "lowest_night": "2018-09-10",
+    "verdict": "Weak or below the floor",
+    "note": "put in after the filter and the clip"
+   }
+  }
+ },
+ "2021": {
+  "images": 67,
+  "nights": 29,
+  "sn_full": 6.77,
+  "orbits": 300,
+  "shifts": 25,
+  "best_shift": [
+   2.0,
+   -1.0
+  ],
+  "best_orbit": 118,
+  "region95_arcsec": 9.78,
+  "region95_with_shifts_arcsec": 12.61,
+  "flux": 0.21876985089869533,
+  "lowest_F": 6.23,
+  "lowest_F_night": "2021-11-03",
+  "R_there": 6.24,
+  "lowest_R": 6.24,
+  "largest_weight_share": 0.111,
+  "largest_weight_night": "2021-11-03",
+  "largest_signal_share": 0.132,
+  "largest_signal_night": "2021-11-03",
+  "per_night": [
+   {
+    "date": "2021-08-23",
+    "images": 2,
+    "sn": -0.33,
+    "weight_share": 0.0021,
+    "signal_share": -0.0022,
+    "F_without": 6.79,
+    "R_without": 6.79
+   },
+   {
+    "date": "2021-08-25",
+    "images": 1,
+    "sn": 1.0,
+    "weight_share": 0.007,
+    "signal_share": 0.0123,
+    "F_without": 6.71,
+    "R_without": 6.71
+   },
+   {
+    "date": "2021-09-02",
+    "images": 2,
+    "sn": 0.92,
+    "weight_share": 0.0526,
+    "signal_share": 0.0311,
+    "F_without": 6.74,
+    "R_without": 6.76
+   },
+   {
+    "date": "2021-09-04",
+    "images": 2,
+    "sn": 0.11,
+    "weight_share": 0.0519,
+    "signal_share": 0.0035,
+    "F_without": 6.93,
+    "R_without": 6.97
+   },
+   {
+    "date": "2021-09-06",
+    "images": 2,
+    "sn": 2.63,
+    "weight_share": 0.0492,
+    "signal_share": 0.0863,
+    "F_without": 6.35,
+    "R_without": 6.37
+   },
+   {
+    "date": "2021-09-08",
+    "images": 2,
+    "sn": 2.74,
+    "weight_share": 0.0477,
+    "signal_share": 0.0883,
+    "F_without": 6.33,
+    "R_without": 6.33
+   },
+   {
+    "date": "2021-09-10",
+    "images": 2,
+    "sn": 1.27,
+    "weight_share": 0.0437,
+    "signal_share": 0.0392,
+    "F_without": 6.65,
+    "R_without": 6.65
+   },
+   {
+    "date": "2021-09-12",
+    "images": 2,
+    "sn": 0.58,
+    "weight_share": 0.0316,
+    "signal_share": 0.0152,
+    "F_without": 6.78,
+    "R_without": 6.78
+   },
+   {
+    "date": "2021-09-14",
+    "images": 2,
+    "sn": 1.6,
+    "weight_share": 0.0328,
+    "signal_share": 0.0428,
+    "F_without": 6.59,
+    "R_without": 6.59
+   },
+   {
+    "date": "2021-09-16",
+    "images": 2,
+    "sn": -1.03,
+    "weight_share": 0.0197,
+    "signal_share": -0.0214,
+    "F_without": 6.99,
+    "R_without": 6.99
+   },
+   {
+    "date": "2021-09-17",
+    "images": 2,
+    "sn": 0.68,
+    "weight_share": 0.0626,
+    "signal_share": 0.0252,
+    "F_without": 6.82,
+    "R_without": 6.82
+   },
+   {
+    "date": "2021-09-21",
+    "images": 1,
+    "sn": 0.94,
+    "weight_share": 0.0046,
+    "signal_share": 0.0094,
+    "F_without": 6.72,
+    "R_without": 6.72
+   },
+   {
+    "date": "2021-09-30",
+    "images": 2,
+    "sn": 1.1,
+    "weight_share": 0.0254,
+    "signal_share": 0.026,
+    "F_without": 6.68,
+    "R_without": 6.68
+   },
+   {
+    "date": "2021-10-02",
+    "images": 2,
+    "sn": -1.6,
+    "weight_share": 0.0335,
+    "signal_share": -0.0433,
+    "F_without": 7.19,
+    "R_without": 7.19
+   },
+   {
+    "date": "2021-10-16",
+    "images": 2,
+    "sn": 0.55,
+    "weight_share": 0.0274,
+    "signal_share": 0.0134,
+    "F_without": 6.77,
+    "R_without": 6.77
+   },
+   {
+    "date": "2021-10-18",
+    "images": 1,
+    "sn": -0.27,
+    "weight_share": 0.0041,
+    "signal_share": -0.0026,
+    "F_without": 6.8,
+    "R_without": 6.8
+   },
+   {
+    "date": "2021-10-24",
+    "images": 1,
+    "sn": 1.02,
+    "weight_share": 0.0003,
+    "signal_share": 0.0026,
+    "F_without": 6.76,
+    "R_without": 6.76
+   },
+   {
+    "date": "2021-10-25",
+    "images": 1,
+    "sn": 1.76,
+    "weight_share": 0.009,
+    "signal_share": 0.0246,
+    "F_without": 6.64,
+    "R_without": 6.64
+   },
+   {
+    "date": "2021-10-30",
+    "images": 1,
+    "sn": 2.54,
+    "weight_share": 0.0225,
+    "signal_share": 0.0562,
+    "F_without": 6.46,
+    "R_without": 6.46
+   },
+   {
+    "date": "2021-11-03",
+    "images": 6,
+    "sn": 2.68,
+    "weight_share": 0.111,
+    "signal_share": 0.132,
+    "F_without": 6.23,
+    "R_without": 6.24
+   },
+   {
+    "date": "2021-11-04",
+    "images": 1,
+    "sn": -0.58,
+    "weight_share": 0.0051,
+    "signal_share": -0.0062,
+    "F_without": 6.83,
+    "R_without": 6.83
+   },
+   {
+    "date": "2021-11-05",
+    "images": 6,
+    "sn": 2.24,
+    "weight_share": 0.1035,
+    "signal_share": 0.1063,
+    "F_without": 6.39,
+    "R_without": 6.44
+   },
+   {
+    "date": "2021-11-07",
+    "images": 6,
+    "sn": 2.62,
+    "weight_share": 0.0907,
+    "signal_share": 0.1166,
+    "F_without": 6.27,
+    "R_without": 6.35
+   },
+   {
+    "date": "2021-11-09",
+    "images": 1,
+    "sn": -0.83,
+    "weight_share": 0.0129,
+    "signal_share": -0.0139,
+    "F_without": 6.91,
+    "R_without": 6.91
+   },
+   {
+    "date": "2021-11-12",
+    "images": 4,
+    "sn": 2.46,
+    "weight_share": 0.0752,
+    "signal_share": 0.0997,
+    "F_without": 6.34,
+    "R_without": 6.34
+   },
+   {
+    "date": "2021-11-13",
+    "images": 2,
+    "sn": 1.06,
+    "weight_share": 0.013,
+    "signal_share": 0.0179,
+    "F_without": 6.69,
+    "R_without": 6.69
+   },
+   {
+    "date": "2021-11-14",
+    "images": 6,
+    "sn": 2.85,
+    "weight_share": 0.0332,
+    "signal_share": 0.0767,
+    "F_without": 6.36,
+    "R_without": 6.42
+   },
+   {
+    "date": "2021-11-24",
+    "images": 1,
+    "sn": 1.81,
+    "weight_share": 0.0143,
+    "signal_share": 0.0319,
+    "F_without": 6.6,
+    "R_without": 6.61
+   },
+   {
+    "date": "2021-12-02",
+    "images": 2,
+    "sn": 1.89,
+    "weight_share": 0.0135,
+    "signal_share": 0.0325,
+    "F_without": 6.6,
+    "R_without": 6.6
+   }
+  ],
+  "displaced": 48,
+  "displaced_max": 3.48,
+  "displaced_median": 2.28,
+  "displaced_max_without_worst_night": 3.87,
+  "displaced_all": [
+   2.4,
+   2.23,
+   2.52,
+   2.39,
+   2.07,
+   1.94,
+   3.36,
+   2.73,
+   1.99,
+   2.66,
+   2.44,
+   1.63,
+   3.48,
+   1.79,
+   1.92,
+   2.44,
+   2.59,
+   1.84,
+   2.94,
+   2.16,
+   2.23,
+   2.16,
+   2.02,
+   1.58,
+   1.22,
+   2.05,
+   2.4,
+   2.61,
+   2.17,
+   1.87,
+   1.68,
+   2.23,
+   2.12,
+   2.65,
+   2.26,
+   1.26,
+   3.21,
+   2.5,
+   1.78,
+   3.05,
+   2.0,
+   2.48,
+   2.29,
+   3.39,
+   2.79,
+   2.75,
+   3.14,
+   2.61
+  ],
+  "sum": "2021",
+  "searched": "300 orbits fitted to TESS S2, S43, S44 and ZTF of Sept 2018, each moved by up to 2 arcsec",
+  "filter": "Gaussian 15 x 2 arcsec",
+  "published": {
+   "sn": 6.7,
+   "images": 67,
+   "displaced_max": 3.5
+  },
+  "dropped": {
+   "404": 6
+  },
+  "reproduced": true,
+  "verdict": "Below the floor",
+  "planted": {
+   "even": {
+    "place": [
+     -3.7,
+     -120.9
+    ],
+    "before": 2.29,
+    "sn": 6.59,
+    "lowest_F": 6.07,
+    "night": "2021-11-03",
+    "verdict": "above 5"
+   },
+   "one night": {
+    "place": [
+     -38.7,
+     98.3
+    ],
+    "night": "2021-11-05",
+    "images": 6,
+    "single_image_sn": 11.3,
+    "sn": 10.99,
+    "lowest_F": 1.56,
+    "lowest_night": "2021-11-05",
+    "verdict": "Weak or below the floor",
+    "note": "put in after the filter and the clip"
+   }
+  }
+ },
+ "2020": {
+  "images": 100,
+  "nights": 46,
+  "sn_full": 8.24,
+  "orbits": 600,
+  "shifts": 25,
+  "best_shift": [
+   -2.0,
+   -2.0
+  ],
+  "best_orbit": 297,
+  "region95_arcsec": 111.33,
+  "region95_with_shifts_arcsec": 114.16,
+  "flux": 0.38698455625427797,
+  "lowest_F": 7.74,
+  "lowest_F_night": "2020-07-24",
+  "R_there": 7.74,
+  "lowest_R": 7.74,
+  "largest_weight_share": 0.068,
+  "largest_weight_night": "2020-07-24",
+  "largest_signal_share": 0.093,
+  "largest_signal_night": "2020-07-24",
+  "per_night": [
+   {
+    "date": "2020-07-22",
+    "images": 4,
+    "sn": 1.77,
+    "weight_share": 0.0652,
+    "signal_share": 0.0548,
+    "F_without": 8.06,
+    "R_without": 8.06
+   },
+   {
+    "date": "2020-07-23",
+    "images": 4,
+    "sn": 1.15,
+    "weight_share": 0.0583,
+    "signal_share": 0.0338,
+    "F_without": 8.21,
+    "R_without": 8.21
+   },
+   {
+    "date": "2020-07-24",
+    "images": 4,
+    "sn": 2.95,
+    "weight_share": 0.0678,
+    "signal_share": 0.0933,
+    "F_without": 7.74,
+    "R_without": 7.74
+   },
+   {
+    "date": "2020-07-25",
+    "images": 3,
+    "sn": 2.08,
+    "weight_share": 0.0413,
+    "signal_share": 0.0512,
+    "F_without": 7.99,
+    "R_without": 7.99
+   },
+   {
+    "date": "2020-07-26",
+    "images": 2,
+    "sn": 0.64,
+    "weight_share": 0.0188,
+    "signal_share": 0.0107,
+    "F_without": 8.23,
+    "R_without": 8.23
+   },
+   {
+    "date": "2020-08-01",
+    "images": 2,
+    "sn": 1.69,
+    "weight_share": 0.0368,
+    "signal_share": 0.0394,
+    "F_without": 8.07,
+    "R_without": 8.07
+   },
+   {
+    "date": "2020-08-02",
+    "images": 2,
+    "sn": 0.9,
+    "weight_share": 0.0049,
+    "signal_share": 0.0077,
+    "F_without": 8.2,
+    "R_without": 8.2
+   },
+   {
+    "date": "2020-08-03",
+    "images": 3,
+    "sn": 1.36,
+    "weight_share": 0.013,
+    "signal_share": 0.0188,
+    "F_without": 8.14,
+    "R_without": 8.14
+   },
+   {
+    "date": "2020-08-05",
+    "images": 2,
+    "sn": 2.59,
+    "weight_share": 0.0077,
+    "signal_share": 0.0276,
+    "F_without": 8.04,
+    "R_without": 8.04
+   },
+   {
+    "date": "2020-08-06",
+    "images": 2,
+    "sn": -0.46,
+    "weight_share": 0.0073,
+    "signal_share": -0.0047,
+    "F_without": 8.31,
+    "R_without": 8.31
+   },
+   {
+    "date": "2020-08-12",
+    "images": 2,
+    "sn": 0.08,
+    "weight_share": 0.0144,
+    "signal_share": 0.0012,
+    "F_without": 8.29,
+    "R_without": 8.29
+   },
+   {
+    "date": "2020-08-14",
+    "images": 1,
+    "sn": 0.34,
+    "weight_share": 0.006,
+    "signal_share": 0.0032,
+    "F_without": 8.24,
+    "R_without": 8.24
+   },
+   {
+    "date": "2020-08-15",
+    "images": 5,
+    "sn": 2.05,
+    "weight_share": 0.0504,
+    "signal_share": 0.0557,
+    "F_without": 7.99,
+    "R_without": 7.99
+   },
+   {
+    "date": "2020-08-16",
+    "images": 1,
+    "sn": 1.35,
+    "weight_share": 0.0195,
+    "signal_share": 0.0229,
+    "F_without": 8.13,
+    "R_without": 8.13
+   },
+   {
+    "date": "2020-08-21",
+    "images": 4,
+    "sn": 1.74,
+    "weight_share": 0.0415,
+    "signal_share": 0.043,
+    "F_without": 8.06,
+    "R_without": 8.06
+   },
+   {
+    "date": "2020-08-23",
+    "images": 3,
+    "sn": 1.14,
+    "weight_share": 0.0275,
+    "signal_share": 0.023,
+    "F_without": 8.16,
+    "R_without": 8.16
+   },
+   {
+    "date": "2020-08-24",
+    "images": 1,
+    "sn": 0.01,
+    "weight_share": 0.011,
+    "signal_share": 0.0002,
+    "F_without": 8.29,
+    "R_without": 8.29
+   },
+   {
+    "date": "2020-08-25",
+    "images": 3,
+    "sn": 1.93,
+    "weight_share": 0.0534,
+    "signal_share": 0.0541,
+    "F_without": 8.01,
+    "R_without": 8.01
+   },
+   {
+    "date": "2020-08-26",
+    "images": 2,
+    "sn": -0.25,
+    "weight_share": 0.0257,
+    "signal_share": -0.0049,
+    "F_without": 8.39,
+    "R_without": 8.39
+   },
+   {
+    "date": "2020-08-29",
+    "images": 2,
+    "sn": 0.5,
+    "weight_share": 0.0267,
+    "signal_share": 0.0099,
+    "F_without": 8.27,
+    "R_without": 8.3
+   },
+   {
+    "date": "2020-08-30",
+    "images": 1,
+    "sn": 0.95,
+    "weight_share": 0.0024,
+    "signal_share": 0.0056,
+    "F_without": 8.2,
+    "R_without": 8.2
+   },
+   {
+    "date": "2020-08-31",
+    "images": 1,
+    "sn": 0.74,
+    "weight_share": 0.0014,
+    "signal_share": 0.0034,
+    "F_without": 8.22,
+    "R_without": 8.22
+   },
+   {
+    "date": "2020-09-01",
+    "images": 1,
+    "sn": 0.55,
+    "weight_share": 0.0012,
+    "signal_share": 0.0023,
+    "F_without": 8.23,
+    "R_without": 8.23
+   },
+   {
+    "date": "2020-09-15",
+    "images": 3,
+    "sn": -1.59,
+    "weight_share": 0.0215,
+    "signal_share": -0.0283,
+    "F_without": 8.57,
+    "R_without": 8.57
+   },
+   {
+    "date": "2020-09-17",
+    "images": 1,
+    "sn": -0.13,
+    "weight_share": 0.0107,
+    "signal_share": -0.0017,
+    "F_without": 8.3,
+    "R_without": 8.3
+   },
+   {
+    "date": "2020-09-18",
+    "images": 2,
+    "sn": 1.34,
+    "weight_share": 0.0195,
+    "signal_share": 0.0227,
+    "F_without": 8.13,
+    "R_without": 8.13
+   },
+   {
+    "date": "2020-10-08",
+    "images": 1,
+    "sn": 0.0,
+    "weight_share": 0.0,
+    "signal_share": 0.0,
+    "F_without": 8.24,
+    "R_without": 8.24
+   },
+   {
+    "date": "2020-10-12",
+    "images": 2,
+    "sn": 1.69,
+    "weight_share": 0.0101,
+    "signal_share": 0.0206,
+    "F_without": 8.11,
+    "R_without": 8.19
+   },
+   {
+    "date": "2020-10-13",
+    "images": 1,
+    "sn": 0.0,
+    "weight_share": 0.0,
+    "signal_share": 0.0,
+    "F_without": 8.24,
+    "R_without": 8.24
+   },
+   {
+    "date": "2020-10-14",
+    "images": 6,
+    "sn": 2.26,
+    "weight_share": 0.0652,
+    "signal_share": 0.0702,
+    "F_without": 7.93,
+    "R_without": 7.93
+   },
+   {
+    "date": "2020-10-15",
+    "images": 2,
+    "sn": 2.06,
+    "weight_share": 0.0156,
+    "signal_share": 0.0312,
+    "F_without": 8.05,
+    "R_without": 8.05
+   },
+   {
+    "date": "2020-10-16",
+    "images": 3,
+    "sn": 1.63,
+    "weight_share": 0.044,
+    "signal_share": 0.0415,
+    "F_without": 8.08,
+    "R_without": 8.08
+   },
+   {
+    "date": "2020-10-17",
+    "images": 2,
+    "sn": 2.95,
+    "weight_share": 0.0139,
+    "signal_share": 0.0423,
+    "F_without": 7.95,
+    "R_without": 7.95
+   },
+   {
+    "date": "2020-10-18",
+    "images": 4,
+    "sn": 1.9,
+    "weight_share": 0.0538,
+    "signal_share": 0.0536,
+    "F_without": 8.02,
+    "R_without": 8.02
+   },
+   {
+    "date": "2020-10-19",
+    "images": 2,
+    "sn": 2.58,
+    "weight_share": 0.0272,
+    "signal_share": 0.0516,
+    "F_without": 7.92,
+    "R_without": 7.92
+   },
+   {
+    "date": "2020-11-03",
+    "images": 1,
+    "sn": 0.13,
+    "weight_share": 0.0001,
+    "signal_share": 0.0002,
+    "F_without": 8.24,
+    "R_without": 8.24
+   },
+   {
+    "date": "2020-11-05",
+    "images": 2,
+    "sn": 0.95,
+    "weight_share": 0.0125,
+    "signal_share": 0.0128,
+    "F_without": 8.19,
+    "R_without": 8.19
+   },
+   {
+    "date": "2020-11-15",
+    "images": 2,
+    "sn": 2.14,
+    "weight_share": 0.0233,
+    "signal_share": 0.0397,
+    "F_without": 8.01,
+    "R_without": 8.01
+   },
+   {
+    "date": "2020-11-17",
+    "images": 1,
+    "sn": 1.77,
+    "weight_share": 0.0095,
+    "signal_share": 0.0209,
+    "F_without": 8.11,
+    "R_without": 8.11
+   },
+   {
+    "date": "2020-12-01",
+    "images": 2,
+    "sn": 2.32,
+    "weight_share": 0.0068,
+    "signal_share": 0.0233,
+    "F_without": 8.08,
+    "R_without": 8.09
+   },
+   {
+    "date": "2020-12-05",
+    "images": 2,
+    "sn": 1.47,
+    "weight_share": 0.0167,
+    "signal_share": 0.023,
+    "F_without": 8.12,
+    "R_without": 8.12
+   },
+   {
+    "date": "2020-12-07",
+    "images": 1,
+    "sn": 0.76,
+    "weight_share": 0.0073,
+    "signal_share": 0.008,
+    "F_without": 8.21,
+    "R_without": 8.21
+   },
+   {
+    "date": "2020-12-15",
+    "images": 1,
+    "sn": -1.14,
+    "weight_share": 0.0072,
+    "signal_share": -0.0117,
+    "F_without": 8.37,
+    "R_without": 8.37
+   },
+   {
+    "date": "2020-12-16",
+    "images": 1,
+    "sn": -0.21,
+    "weight_share": 0.0096,
+    "signal_share": -0.0025,
+    "F_without": 8.3,
+    "R_without": 8.3
+   },
+   {
+    "date": "2020-12-17",
+    "images": 1,
+    "sn": 1.48,
+    "weight_share": 0.0034,
+    "signal_share": 0.0104,
+    "F_without": 8.17,
+    "R_without": 8.17
+   },
+   {
+    "date": "2020-12-19",
+    "images": 2,
+    "sn": 1.17,
+    "weight_share": 0.0198,
+    "signal_share": 0.0201,
+    "F_without": 8.16,
+    "R_without": 8.16
+   }
+  ],
+  "displaced": 48,
+  "displaced_max": 4.42,
+  "displaced_median": 3.27,
+  "displaced_max_without_worst_night": 4.19,
+  "displaced_all": [
+   3.76,
+   4.13,
+   4.04,
+   4.22,
+   4.42,
+   4.22,
+   3.2,
+   3.26,
+   3.15,
+   2.96,
+   3.05,
+   3.14,
+   3.44,
+   3.16,
+   3.02,
+   3.07,
+   3.92,
+   3.79,
+   3.8,
+   3.35,
+   3.28,
+   3.38,
+   3.21,
+   3.29,
+   3.27,
+   3.29,
+   3.01,
+   2.83,
+   3.37,
+   2.89,
+   2.57,
+   2.8,
+   2.94,
+   2.99,
+   3.11,
+   3.03,
+   3.39,
+   3.68,
+   3.75,
+   3.61,
+   2.93,
+   2.96,
+   3.44,
+   3.64,
+   3.59,
+   3.59,
+   3.2,
+   2.89
+  ],
+  "sum": "2020",
+  "searched": "600 orbits of that fit with the ZTF places of 2021, each moved by up to 2 arcsec",
+  "filter": "Gaussian 3 x 3 arcsec",
+  "published": {
+   "sn": 8.2,
+   "images": 100,
+   "displaced_max": 4.4
+  },
+  "dropped": {},
+  "reproduced": true,
+  "verdict": "Weak",
+  "without_the_depth_cut": {
+   "images": 106,
+   "sn_full": 5.96,
+   "lowest_F": 2.44,
+   "lowest_F_night": "2020-07-27",
+   "largest_weight_share": 0.779
+  },
+  "images_cut": [
+   "ztf_20200727420509_000451_zg_c11_o_q2_sc",
+   "ztf_20200727421447_000451_zg_c11_o_q2_sc",
+   "ztf_20200727462882_000451_zr_c11_o_q2_sc",
+   "ztf_20200727463808_000451_zr_c11_o_q2_sc",
+   "ztf_20200912424757_000451_zr_c11_o_q3_sc",
+   "ztf_20201013294549_000450_zg_c09_o_q4_sc"
+  ],
+  "planted": {
+   "even": {
+    "place": [
+     -31.7,
+     34.1
+    ],
+    "before": 3.28,
+    "sn": 7.78,
+    "lowest_F": 7.19,
+    "night": "2020-10-14",
+    "verdict": "above 5"
+   },
+   "one night": {
+    "place": [
+     -10.7,
+     -56.6
+    ],
+    "night": "2020-10-14",
+    "images": 6,
+    "single_image_sn": 13.3,
+    "sn": 9.37,
+    "lowest_F": 0.47,
+    "lowest_night": "2020-10-14",
+    "verdict": "Weak or below the floor",
+    "note": "put in after the filter and the clip"
+   }
+  }
+ }
+}
