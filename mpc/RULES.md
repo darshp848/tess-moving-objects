@@ -42,6 +42,6 @@ Orbit file and daily update of the Minor Planet Center (24 December 2026), the i
 - **Ready with a named doubt:** as above, with a doubt an MPC reader should know.
 - **Not ready:** anything else. If isolated tracklets of others fit: **do not report as unknown**.
 
-## Added on 24 December 2026, 21:31 UTC, after the measurements of A27 (says why)
+## Added on 24 December 2026, 21:30 UTC, after the measurements of A27 (says why)
 - **Color term in the star tie of the three CFHT images.** The rules named refraction only for g and r. In the wide filter gri of MegaCam at airmass 1.47 stars shift by about 0.09 arcsec per magnitude of BP-RP; without a color term they scatter by 0.046 arcsec, with it by 0.009. Both codes, neither knowing of the other, put the term in. The place moves by 0.05 to 0.08 arcsec. No threshold was changed, and no image was kept or lost by this.
 - **CFHT time:** the middle between SHUTOPEN and SHUTCLOS of the header, 3.3 s later than UTC-OBS plus half the exposure. The object moves 0.002 arcsec in that time.

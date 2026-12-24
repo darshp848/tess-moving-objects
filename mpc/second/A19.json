@@ -8,9 +8,9 @@
    "band": "g",
    "utc_mid": "2018-03-12T06:03:43.711",
    "ra_deg": 155.1044727,
-   "dec_deg": -13.6871642,
-   "rms_ra": 0.048,
-   "rms_dec": 0.0465,
+   "dec_deg": -13.6872292,
+   "rms_ra": 0.0555,
+   "rms_dec": 0.0691,
    "err_parts": {
     "centroid": [
      0.0462,
@@ -23,7 +23,12 @@
     "small_scale_floor": [
      0.0125,
      0.0202
-    ]
+    ],
+    "edge_correction": [
+     0.0278,
+     0.0449
+    ],
+    "centroid_dec_through_edge_curve": 0.0483
    },
    "sn": 15.6,
    "x": 2032.853,
@@ -231,7 +236,13 @@
     "openshut_minus_dateobs_s": -1.546,
     "mjdend_minus_dateobs_minus_exptime_s": 0.0
    },
-   "note": ""
+   "note": "On the masked edge columns (code 1, x>=2032). Columns levelled and rescaled by sky ratio. Edge distortion corrected in Dec by -0.234 arcsec from 13 Gaia star measurements at x 2028-2037.5 on 24 chips (none of them on S13 itself). Treat Dec as weaker than the other nights.",
+   "dec_deg_no_edge_correction": -13.6871642,
+   "rms0": [
+    0.048,
+    0.0465
+   ],
+   "edge_correction_dec_arcsec": -0.2341
   },
   {
    "image": "c4d_180312_060456",
@@ -239,9 +250,9 @@
    "band": "r",
    "utc_mid": "2018-03-12T06:05:41.025",
    "ra_deg": 155.1043754,
-   "dec_deg": -13.6871276,
-   "rms_ra": 0.0301,
-   "rms_dec": 0.0315,
+   "dec_deg": -13.6872253,
+   "rms_ra": 0.041,
+   "rms_dec": 0.0614,
    "err_parts": {
     "centroid": [
      0.0281,
@@ -254,7 +265,12 @@
     "small_scale_floor": [
      0.0102,
      0.0133
-    ]
+    ],
+    "edge_correction": [
+     0.0278,
+     0.0485
+    ],
+    "centroid_dec_through_edge_curve": 0.035
    },
    "sn": 19.2,
    "x": 2035.146,
@@ -530,7 +546,13 @@
     "openshut_minus_dateobs_s": -1.519,
     "mjdend_minus_dateobs_minus_exptime_s": 0.0
    },
-   "note": ""
+   "note": "On the masked edge columns (code 1, x>=2032). Columns levelled and rescaled by sky ratio. Edge distortion corrected in Dec by -0.352 arcsec from 13 Gaia star measurements at x 2028-2037.5 on 24 chips (none of them on S13 itself). Treat Dec as weaker than the other nights.",
+   "dec_deg_no_edge_correction": -13.6871276,
+   "rms0": [
+    0.0301,
+    0.0315
+   ],
+   "edge_correction_dec_arcsec": -0.3518
   },
   {
    "image": "c4d_180312_062645",
@@ -624,7 +646,7 @@
     "openshut_minus_dateobs_s": -1.546,
     "mjdend_minus_dateobs_minus_exptime_s": 0.0
    },
-   "note": ""
+   "note": "g band: star residuals in RA depend on colour (about 0.015 arcsec for a colour near BP-RP 0.95, see checks); not applied."
   },
   {
    "image": "c4d_180312_062843",
@@ -1282,7 +1304,7 @@
     "openshut_minus_dateobs_s": 0.065,
     "mjdend_minus_dateobs_minus_exptime_s": -0.0
    },
-   "note": ""
+   "note": "g band: star residuals in RA depend on colour (about 0.015 arcsec for a colour near BP-RP 0.95, see checks); not applied."
   }
  ]
 }
