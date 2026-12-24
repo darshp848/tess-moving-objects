@@ -1,0 +1,8 @@
+{
+"a11": ["**The start orbit drifted, and the later nights follow the corrected one.** The offset to the east grew from 0.2\" in 2021 to 0.8\" at the end of 2022. The orbit fitted to the nights up to 2022 was pushed before the nights of 2023 were read, and the orbit fitted up to 2023 before those of 2024 to 2026. So the place that `survey-e` predicts for January 2026 is about 3.5\" too far west.",
+        "Bok 2.3 m telescope, 23 January 2025, four images of 30 s through thin cloud: S/N 7.0, G 21.8, 0.09\" east and 0.25\" north of the place predicted from the nights up to 2023; single images 4.3, 0.7, 5.1, 4.2. **Not counted:** the peak had been seen in a wide look before this place was made, 15 of 1000 empty places do as well, and no other Bok night shows whether fixed light is there (the Pan-STARRS catalogue lists nothing within 4\").",
+        "Two nights come from the 1.0 m telescope I52 (2021-12-01 and 2021-12-12). Their list time was one day late. At the right date they give S/N 3.8 and 4.4."],
+"a13": ["Bok 2.3 m telescope, 24 February 2025: the place falls in the gap between the detectors. No data.", "The orbit gives every place from 2020 to 2026 and was not changed."],
+"a5": ["The nights to March 2021 were read at the places of the ZTF orbit. For the later nights the orbit was fitted to five DECam places of 2015 to 2023 (branch `fable-followup`) and three places of the ZTF orbit, without any Mt Lemmon night, and pushed first."],
+"a21": ["**Undecided.** Two of the three nights have a star at the place. The start orbit may be off by more than the search radius after 2021."]
+}

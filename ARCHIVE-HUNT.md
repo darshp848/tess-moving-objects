@@ -1,6 +1,6 @@
 # Archive hunt: nights that show each object alone
 
-Session A, branch `archive-hunt`, 24 December 2026, written 17:58 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
+Session A, branch `archive-hunt`, 24 December 2026, written 18:26 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
 In `FINDINGS.md` on `main` these are A2 (S17 object), A3 (peak 4) and A1 (peak 3).
 All measurements and checks here were made by AI agents. No astronomer has reviewed them.
 
@@ -95,7 +95,7 @@ Lists cover 2000 to 2026 along each orbit unless a line says otherwise. "Shallow
 | ESO, raw frames | EFOSC 2026-11-09, 0.49 deg away | WFCAM J H K, 10 s, 2009 and 2012: shallow |
 | Gemini | none | none |
 | Hubble (ESA list) | none within 6' | none within 6' (54 queries, all answered) |
-| Spitzer (seen from Spitzer, 2003 to 2020) | none within 12' (10 of 300 queries failed) | list asked, archive did not answer |
+| Spitzer (seen from Spitzer, 2003 to 2020) | none within 12' (10 of 300 queries failed) | list asked, answers come slowly, not finished |
 | Keck LRIS, DEIMOS, ESI, NIRC2, MOSFIRE, NIRSPEC | none within 5' (all 27 yearly lists answered) | none within 5' (all 27 yearly lists answered) |
 | Isaac Newton WFC; William Herschel ACAM and prime focus | none; nearest frame 0.58 deg | none; nearest frame 0.48 deg |
 | KPNO (NEWFIRM, Mosaic, 90Prime, 2.1 m) | none | NEWFIRM J H Ks, 10 s, 2013-11-20: shallow. 2.1 m 2012-10-02: 0.75 deg away |
@@ -103,7 +103,7 @@ Lists cover 2000 to 2026 along each orbit unless a line says otherwise. "Shallow
 | Mt Lemmon G96 1.5 m, 4 x 30 s a night, no filter (Catalina Sky Survey, 2019 to 2026) | 52 nights hold it, see above | 37 nights hold it, see above |
 | Bok 2.3 m (Catalina, 2025 and 2026) | 2 nights, S/N 5.5 and 7.0 at the place, not counted (see its page) | none |
 | Spacewatch 0.9 m (2003 to 2016) | 2 nights, 2010-06-09 and 2014-05-31 | none |
-| Palomar Transient Factory (PTF, IRSA) | list asked, archive did not answer | the same |
+| Palomar Transient Factory (PTF, IRSA, 2009 to 2017) | list asked, not finished | 3 images of 60 s on 2 nights (2011-01-28, 2014-02-22), all 289 queries answered; too few and too shallow for r 22.35, not read |
 | WISE, Tautenburg, ALMA, small ESA telescopes (0.45 to 1 m) | shallow, or pointed at something else | the same |
 
 **Peak 3 outside DECam and CFHT:** its own table is in `results/archive/peak3/RESULTS.md`. Subaru HSC holds it on 2018-01-11 (g, 120 s) and 2025-05-05 (g, 60 s) with expected S/N of about 25 and 15 (account needed). Added since: no Suprime-Cam image; Isaac Newton WFC has 9 R images of 90 s from May 2014, but the place is 19.6' north of the centre of a 34' field, so just outside; Kiso KWFC has 13 images of 300 s from 2013-02-11 with an expected S/N of about 1 each (pixels not asked for). In the Mt Lemmon images peak 3 gives S/N 27.8 from 49 nights, see above.
@@ -115,13 +115,36 @@ Lists cover 2000 to 2026 along each orbit unless a line says otherwise. "Shallow
 - OrbitSift (Cerati 2026, arXiv 2611.14330v6): none of its 11,018 published positions lies near any of the three. The nearest are 2.1 deg (S17 object), 17 deg (peak 4) and 0.20 deg (peak 3) away.
 - Lists held back by their authors were not seen. So "not in the lists asked on 24 December 2026" is all that can be said.
 
+## Extra: more objects in the Mt Lemmon images
+Not part of this session's task. Time was left, and the advice of 17:55 UTC on `lead` asked for it. Same program and conditions. Rules and places were pushed before the pixels (`RULES.txt`, from 17:57 UTC). **One code only: no second session or program has checked these.** All nights, places and doubts: `results/followup/extra_mt_lemmon.md`.
+
+| Object | Nights measured (counted) | S/N of the sum (expected) | Share of the expected light | Nights with positive light | Shifted sets as high; the same without places on bright sources, and the highest | Nights that pass alone |
+|---|---|---|---|---|---|---|
+| A14 | 44 (42) | 22.9 (24.1) | 0.95 ± 0.04 | 41 of 42 | 0 of 313; 0, highest 2.5 | 8: 2021-01-14, 2021-11-03, 2021-11-13, 2022-02-20, 2023-02-10, 2023-04-10, 2026-02-25, 2026-05-10 |
+| A11 | 39 (32) | 27.0 (23.9) | 1.13 ± 0.04 | 32 of 32 | 1 of 686; 0, highest 3.9 | 13: 2020-01-20, 2021-01-12, 2021-09-15, 2021-10-17, 2021-11-05, 2021-11-28, 2022-01-04, 2022-12-16, 2023-11-03, 2023-12-03, 2023-12-13, 2024-09-05, 2024-09-08 |
+| A13 | 34 (30) | 16.1 (17.9) | 0.90 ± 0.06 | 30 of 30 | 0 of 604; 0, highest 2.8 | 3: 2020-12-19, 2021-02-15, 2024-03-12 |
+| A5 | 29 (22) | 21.2 (19.9) | 1.07 ± 0.05 | 22 of 22 | 1 of 674; 0, highest 3.6 | 8: 2020-01-27, 2020-02-01, 2020-02-16, 2020-10-16, 2020-11-16, 2021-12-02, 2022-11-19, 2023-02-12 |
+| A21 | 3 (1) | 1.3 (3.9) | 0.33 ± 0.25 | 1 of 1 | 46 of 700; 46, highest 2.7 | 0 |
+
+- **What the sum means:** the light at the places predicted by the orbit, added without any search. "Expected" is what the depth of the images and the known brightness give.
+- **By the letter of the rule** ("no shifted set as high") an object fails if one shifted place falls on a bright source on a single night. That happens, so both counts are given. The second one leaves out shifted places on which one night holds more than 15 sigma. This was chosen after the fact.
+- **A11: the orbit of `survey-e` drifts.** By January 2026 its place is about 3.5" too far west. The orbits fitted here in steps (`a11_orbit_step2.json`, `a11_orbit_step3.json`) were pushed before the nights they predict. Use the newest one for any later search.
+- **A11 at the Bok telescope, 23 January 2025:** S/N 7.0 in four images of 30 s, 0.27" from the predicted place. Not counted, because the peak was seen before this place was made and no other Bok night shows the field.
+- **A5:** later places come from DECam places of 2015 to 2023, not from the ZTF orbit, which drifts too.
+- **A21:** undecided, only one usable night.
+- Not tried: A8 (TESS and ZTF disagree by 11"), A9 and A16 (places not known well enough for a sum without a search), A26 (too far south).
+
 ## FINDINGS: lines on `main` that can be changed
-Asked for by the owner's note of 15:33 UTC. The line numbers are those of `FINDINGS.md` at 17:15 UTC.
-- **FINDINGS, A3, "No single image shows it. Seven weak one-night sums, S/N 5.1 to 6.2".** Right text: "No single image shows it. Ten weak one-night sums, S/N 5.1 to 6.2, from three telescopes (Pan-STARRS, ZTF, Mt Lemmon). At places predicted beforehand, 24 Mt Lemmon nights of 2020 to 2026, which played no part in finding it or in its orbit, add up to S/N 16.7 where 14.6 is expected; the highest of 664 shifted sets reaches 3.0. An orbit without any ZTF data is the same." The Sector 59 result stays as it is.
-- **FINDINGS, A3, "agrees with Pan-STARRS sums".** Can add: "13 Pan-STARRS nights not used in the orbit add up to S/N 12.1 where 11.1 is expected".
-- **FINDINGS, A2, "27 single nights, 2009 to 2024, from four surveys".** Right text: "33 single nights, 2009 to 2024, from five surveys; 43 Mt Lemmon nights add up to S/N 24.8". And "23.5 au" is its distance in 2019; it is 26.2 au now.
-- **FINDINGS, A1, "11 Dark Energy Camera images on 8 nights, 2017 to 2024 ... Five of the 8 nights have one image only".** Can add: "On 23 March 2025 the Bok 2.3 m telescope (public images of the Catalina Sky Survey) shows it in each of four single 30 s images, S/N 10 to 12, at the predicted place and moving as predicted. The rule for this camera was changed after the first reading. 49 Mt Lemmon nights of 2020 to 2026 add up to S/N 27.8, and 11 of them pass alone." These places are not in the file that was sent to the Minor Planet Center.
+Asked for by the owner's note of 15:33 UTC. The version of 17:55 UTC on `main` already holds this session's results for A1, A2 and A3, and nothing in these three lines is wrong as far as this session can tell. Two additions are possible:
+- **FINDINGS, A3, "agrees with Pan-STARRS sums".** Can add: "13 Pan-STARRS nights not used in the orbit add up to S/N 12.1 where 11.1 is expected; an orbit without any ZTF data is the same".
+- **FINDINGS, A2, "23.5 au".** That is its distance in 2019; it is 26.2 au now.
 - The level of trust is for the lead to decide, not for this session.
+
+**The extra objects:**
+- **FINDINGS, A11, "One TESS sector only" and the ground part.** Can add: "32 Mt Lemmon nights of 2020 to 2024, which played no part in its first orbit, added at the predicted places, give S/N 27.0 where 23.9 is expected; the light is positive on 32 of 32 nights, and 13 pass alone. One session, one program, not checked by a second." The two further TESS sectors of A11 are the result of branch `refloor`, not of this session.
+- **FINDINGS, A14.** Can add: "42 Mt Lemmon nights of 2020 to 2026, which played no part in its orbit, added at the predicted places, give S/N 22.9 where 24.1 is expected; the light is positive on 41 of 42 nights, and 8 pass alone. One session, one program, not checked by a second."
+- **FINDINGS, A13.** Can add: "30 Mt Lemmon nights of 2020 to 2025, which played no part in its orbit, added at the predicted places, give S/N 16.1 where 17.9 is expected; the light is positive on 30 of 30 nights, and 3 pass alone. One session, one program, not checked by a second."
+- **FINDINGS, A5.** Can add: "22 Mt Lemmon nights of 2019 to 2023, which played no part in its orbit, added at the predicted places, give S/N 21.2 where 19.9 is expected; the light is positive on 22 of 22 nights, and 8 pass alone. One session, one program, not checked by a second."
 
 ## Not checked
 - Subaru pixels. An account is needed, and none was made. Exact frames are in `WANTED.md`.
