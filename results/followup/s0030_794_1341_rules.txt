@@ -1,0 +1,51 @@
+Thu Dec 24 12:32:07 UTC 2026
+RULE 1 for peak S30 1-3 fast (793.7, 1341.5), z 11.6. Written before any ground pixel at the predicted places was looked at.
+Seen so far: exposure lists only (DECam chips of ls_dr11 and raw list, CADC, SSOIS, ZTF list of IRSA), no pixels.
+No DECam, CFHT, HSC or PS1 image holds the path from 59030 to 59250 MJD, except two CFHT r images of 12 Feb 2021 with a region of
+about 1 by 1.5 degrees. So the first test is a stack of ZTF difference images (g, r, i).
+
+ORBITS. All bound orbits (e < 1), forward and backward, distance from TESS flat in ln(r), radial speed flat, that match the sky track of
+Sector 30 with errors 4 arcsec and 0.5 arcsec/day per axis. Distances 10.6 to 20.7 au (99%). Seen from Palomar, with light time.
+Places (whole cloud, position errors included):
+ day -32  2020-09-05 00:00 UTC  RA 26.57259 Dec -3.59717  1 sigma along the long and short axis 131.4 x 20.4 arcsec
+ day -24  2020-09-13 00:00 UTC  RA 26.24028 Dec -3.70639  1 sigma along the long and short axis 62.5 x 14.8 arcsec
+ day -16  2020-09-21 00:00 UTC  RA 25.86477 Dec -3.81750  1 sigma along the long and short axis 19.9 x 9.6 arcsec
+ day -8  2020-09-29 00:00 UTC  RA 25.45508 Dec -3.92603  1 sigma along the long and short axis 7.6 x 5.7 arcsec
+ day +0  2020-10-07 00:00 UTC  RA 25.01949 Dec -4.02724  1 sigma along the long and short axis 10.8 x 4.2 arcsec
+ day +8  2020-10-15 00:00 UTC  RA 24.56811 Dec -4.11692  1 sigma along the long and short axis 6.5 x 5.7 arcsec
+ day +16  2020-10-23 00:00 UTC  RA 24.11088 Dec -4.19083  1 sigma along the long and short axis 17.1 x 10.9 arcsec
+ day +24  2020-10-31 00:00 UTC  RA 23.65994 Dec -4.24538  1 sigma along the long and short axis 42.3 x 20.9 arcsec
+ day +32  2020-11-08 00:00 UTC  RA 23.22539 Dec -4.27741  1 sigma along the long and short axis 80.1 x 35.1 arcsec
+EXPECTED. V 22.2 on our scale, possibly 0.45 mag too bright, so V 22.2 to 22.7 and r about 21.8 to 22.4.
+TEST. Difference images listed by IRSA at the path, matched filter with each image's own PSF, inverse-variance weights. Images with infobits
+>= 33554432, listed limit below 19.0, mostly blank, or an odd noise scale (outside 0.6 to 1.6) are dropped; |S/N| > 8 pixels are masked;
+no image may carry more than 15% of the weight. The search runs over the orbit cloud (distance, radial speed, rate errors) and rigid
+shifts up to 12 arcsec (TESS position error 4 arcsec per axis plus star frame).
+Two runs: days -16 to +16, and days -32 to +32 around 2020-10-07 (MJD 59129.0). The second contains the first.
+PASS (run): the best S/N is higher than in all but at most 0.6% of 168 equal search regions nearby (p < 0.01), and is at least 5.
+DEPTH: a run counts as a test only if artificial sources of r 22.0 put into the images on random orbits of the cloud are found (p < 0.01) in at
+least half of the cases. Sources of r 21.5, 22.0 and 22.4 are tried. If r 22.0 is found in 90% and the peak is not, that counts against it.
+POSITIVE CONTROL: a known object of similar brightness in the same field, same code.
+Because the +-32 d run and the +-16 d run share images, a pass there is one detection, not two.
+NEXT STEP IF IT PASSES. "Confirmed" needs independent data: the orbit refitted on these images must predict other images (another season of
+ZTF, or a deep image) with the place written here first. For single deep images: S/N >= 5 inside the 95% region, S/N < 3.5 at the same place
+in images of other nights, star-like, one orbit for all, 50 shifted control places.
+
+2026-12-24 12:35 UTC. RESULT 1. Both runs pass.
+ -16 to +16 d: 60 images, S/N 10.47, highest of 168 control regions 7.90 (median 5.82), p 0.006, r 22.28, shift from the TESS cloud 4 W 5 S arcsec;
+   r images alone 10.2, g alone 2.8 (g 23.2), odd and even images 7.6 and 7.3, highest single image 4.1.
+   Artificial sources: r 21.5 and 22.0 found in 100%, r 22.4 in 85% (20 each).
+ -32 to +32 d: 74 images, S/N 10.36, highest control 7.33, p 0.006, r 22.35, shift 2 W 4 S. r 22.0 and 22.4 found in 100%.
+
+2026-12-24 12:45 UTC. ONE ORBIT AND RULE 2, written before any image outside -32 to +32 days was loaded.
+ One free orbit through the 74 images with the TESS track (errors as above): S/N 16.8; 300 rigid shifts of 6 to 30 arcsec reach 3.2 at most;
+ TESS chi2 1.4 for 4 numbers. r 13.38 au, a 23.7 +- 0.4, e 0.47, q 12.5, i 29.2, forward. No MPCORB orbit (23 Dec 2026) has its plane within 1.2 deg.
+ (The S/N in the first runs was lower because tracks and shifts were rounded to 1.5 and 1 arcsec.)
+ TEST 2a. ZTF images of days -85 to -32 and +32 to +136, not used in the fit, same image cuts. Statistic: best S/N over 2,000 orbits of the
+  fitted chain (no rigid shift allowed). Control: the same orbits moved rigidly to 200 places 40 to 120 arcsec away. Pass: S/N >= 5 and p < 0.01.
+ TEST 2b. Only if 2a passes: the orbit is refitted with all ZTF images of the season, then CFHT MegaCam 2583273 and 2583274 (r, 180 s each,
+  12 Feb 2021) are looked at. The place and its error will be written here before those pixels are loaded.
+
+2026-12-24 12:50 UTC. RESULT 2a: PASS. 83 images of days -81 to 127, S/N 8.59, 200 shifted places median 3.1, highest 5.1, p 0.005 (lowest possible).
+ 2b CANNOT BE DONE: with the refitted orbit the place on 12 Feb 2021 (22.749 -1.959) is outside the CFHT field. No CFHT pixel was loaded.
+ One orbit through all 166 images of the season: S/N 20.1, 300 rigid shifts reach 3.8 at most. r 13.38 au, a 24.36, e 0.493, i 29.19.

@@ -3,7 +3,7 @@ Adapted from the S3 slow follow-up. States are the six numbers of tools/c/link.p
 import sys,json,numpy as np
 sys.dont_write_bytecode=True
 sys.path[:0]=['/home/user/work/lead','/home/user/tess-moving-objects/tools/c','/home/user/work/fu_s30/lead']
-import link,ephem
+import link,ephem; from search import geom   # taken from the field copy, whatever the current folder is
 from from_peak import Small,convert
 from jplephem.spk import SPK
 from astropy.time import Time; from astropy.coordinates import EarthLocation; import astropy.units as U

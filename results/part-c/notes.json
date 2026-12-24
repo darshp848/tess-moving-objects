@@ -1,11 +1,11 @@
 {
  "s0003_1_3 fwd 315 432": "NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md",
- "s0003_1_3_slow fwd 374 1776": "LINKED CANDIDATE with S30 1-3 slow (48.2, 1740.5) z 7.07, rule written before loading. chi2 0.4 for 3, r 31.1 au, a 40.1, e 0.31, i 15.6. Expected chance links 0.04. See results/followup/s0003_374_1776.md",
+ "s0003_1_3_slow fwd 374 1776": "REAL AND ALREADY KNOWN: 2026 XB1 = GCT0204 (Cerati, SkyDex). Linked blind to S30 1-3, then confirmed on DECam images of 3 nights (2015, 2017, 2018). No more work needed. See results/followup/s0003_374_1776_ground.md",
  "s0003_1_3_slow rev 1011 1537": "reversed track; crosses bright asteroid (1048) Feodosia",
  "s0022_1_3_slow rev 1594 1175": "reversed track",
  "s0009_1_4 fwd 700 810": "ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place",
  "s0009_1_4 rev 674 811": "reversed track; residue of (85) Io",
- "s0030_1_3 fwd 794 1341": "UNEXPLAINED. Point-like, steady growth in both orbits, odd and even bins alike, no star residue. Follow-up started",
+ "s0030_1_3 fwd 794 1341": "UNEXPLAINED. Point-like, steady growth in both orbits. Worker E's code: S/N 10.8 forward, 4.1 reversed, 1 px away; best distance about 12 au, a circular orbit at this speed is at 13.7. Second look: S43 1-1 is running (73% of orbits)",
  "s0030_1_3 fwd 565 1536": "ARTEFACT: almost all the signal comes from the second half; the first half is masked and shows stripes",
  "s0030_1_3_slow fwd 291 125": "ARTEFACT, probable: two peaks 30 px apart on the same strip, V 20.7 at z 7.6 means very low weight",
  "s0030_1_3_slow fwd 267 105": "ARTEFACT, probable: see the peak at 291, 125",

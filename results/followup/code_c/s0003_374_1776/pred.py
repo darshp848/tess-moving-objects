@@ -1,0 +1,1 @@
+import joint,orb,numpy as np; P=np.load(orb.W+'cloudA.npy'); s=orb.sky(P,[orb.obs(m,'decam') for m in (58452.16795,58452.16932)]); print('move r to g arcsec',np.percentile((s[1]-s[0])[0]*3600,[2.5,50,97.5]),np.percentile((s[1]-s[0])[1]*3600,[2.5,50,97.5]))

@@ -111,3 +111,24 @@ RULE 5, written before any pixel of these images at these places was looked at. 
  Both results are reported. c' is the test that a cosmic ray 1.4 arcsec away cannot spoil; it holds for all images from now on.
  Depth needed i 22.9, z 22.6. Image off the chip or on masked pixels = no test. Pass and fail as in rule 4:
  if 30 Oct i or z is deep enough and the place is empty, the 18 Sep 2017 position is wrong. If it holds a passing source, 2017 is confirmed.
+
+2026-12-24 12:25:32 UTC. RESULT 5 (images of 30 Oct 2017; predicted 1 sigma 0.41, 0.19 arcsec):
+ i (depth 23.09, counts): PASS. 22.835894 -7.595677, S/N 21.3, i 21.52, width 1.09, measured minus predicted 0.1, 0.1 arcsec; other nights at most
+   1.9 (9 images), within 1 pixel 1.6. Control 0 of 50.
+ z (depth 22.62, counts): PASS. 22.835884 -7.595683, S/N 14.7, z 21.45, width 0.96, 0.0, 0.1 arcsec; at most 3.0 (9 images), within 1 pixel 2.6. Control 0 of 50.
+ 14 Sep 2017 i: the place falls between chips, no test.
+ So two nights pass the full written rule in images that count (30 Nov 2018 r and g; 30 Oct 2017 i and z), on one orbit.
+ Refit, both TESS tracks and 6 images on 4 nights: chi2 5.7 for 20 numbers. r 30.930, a 39.29 +- 0.03, e 0.306, i 15.634.
+
+2026-12-24 12:29:58 UTC. RULE 6, written before any pixel at this place was looked at. The viewer lists (every night, July to February, 2012 to 2023)
+ hold one more image on the path: c4d_151227_023318 z, MJD 57383.10698, chip decam-506004-N18, predicted 17.912698 -9.349218,
+ covariance 3.234 1.230 0.486 (1 sigma 1.80, 0.70 arcsec). Same test as rule 5, depth z 22.6, expected z 21.2 to 21.8.
+ Leave-one-out: this is a prediction 673 days before the first position used.
+
+2026-12-24 12:34:16 UTC. RESULT 6, 27 Dec 2015 z (depth 22.69, counts): PASS. 17.912608 -9.349292, S/N 13.2, z 21.63, width 1.12, measured minus
+ predicted -0.3, -0.3 arcsec, chi2 0.84; other nights at most 2.4 (11 images). Control 0 of 50.
+
+2026-12-24 12:43:57 UTC. CORRECTIONS AND END.
+ The mid-time of c4d_151227_023318 in rule and result 6 was wrong: 57383.10698 was used, 57383.10501 is right (exposure 151 s, not 90 s).
+ The place moves by 0.2 arcsec or less, inside the 1.8 by 0.7 arcsec region, so the result stands. The later fits use the right time.
+ Known-object check with the refined orbit: this is 2026 XB1 = GCT0204 (G. Cerati). See the .md file. Search ended here.

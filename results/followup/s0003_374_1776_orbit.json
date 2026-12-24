@@ -1,0 +1,101 @@
+{
+ "object": "2026 XB1 = GCT0204",
+ "epoch_jd_tdb": 2458395.5,
+ "note": "osculating at S3 mid-time; fit to 2 TESS tracks, 7 DECam positions 2015-2018 and 13 MPC positions of Dec 2026",
+ "state_bary_icrf_au_aud": [
+  27.856580728082655,
+  13.04383830806777,
+  -3.2667073244810663,
+  -0.0018391003849504621,
+  0.002467333678144181,
+  0.0014750100308238655
+ ],
+ "elements_helio_ecl_J2000": {
+  "epoch": 58395.0,
+  "a": 39.28760402440758,
+  "e": 0.3059138239667525,
+  "i": 15.634313824952024,
+  "node": 99.65364200037713,
+  "peri": 341.2281876709014,
+  "M": 326.65523306145593
+ },
+ "positions": [
+  {
+   "mjd_utc_mid": 57383.10501,
+   "ra": 17.912608,
+   "dec": -9.349292,
+   "sigma_arcsec": 0.08,
+   "site": "decam",
+   "band": "z",
+   "mag_ab": 21.63,
+   "sn": 13.2,
+   "image": "c4d_151227_023318"
+  },
+  {
+   "mjd_utc_mid": 58014.36641,
+   "ra": 23.835792,
+   "dec": -7.187553,
+   "sigma_arcsec": 0.07,
+   "site": "decam",
+   "band": "r",
+   "mag_ab": 21.73,
+   "sn": 25.6,
+   "image": "c4d_170918_084653"
+  },
+  {
+   "mjd_utc_mid": 58056.20433,
+   "ra": 22.835894,
+   "dec": -7.595677,
+   "sigma_arcsec": 0.06,
+   "site": "decam",
+   "band": "i",
+   "mag_ab": 21.52,
+   "sn": 21.3,
+   "image": "c4d_171030_045329"
+  },
+  {
+   "mjd_utc_mid": 58056.20571,
+   "ra": 22.835884,
+   "dec": -7.595683,
+   "sigma_arcsec": 0.07,
+   "site": "decam",
+   "band": "z",
+   "mag_ab": 21.45,
+   "sn": 14.7,
+   "image": "c4d_171030_045528"
+  },
+  {
+   "mjd_utc_mid": 58410.18479,
+   "ra": 25.215138,
+   "dec": -6.550192,
+   "sigma_arcsec": 0.12,
+   "site": "decam",
+   "band": "z",
+   "mag_ab": 21.83,
+   "sn": 8.0,
+   "image": "c4d_181019_042521"
+  },
+  {
+   "mjd_utc_mid": 58452.16795,
+   "ra": 24.264752,
+   "dec": -6.738673,
+   "sigma_arcsec": 0.06,
+   "site": "decam",
+   "band": "r",
+   "mag_ab": 22.09,
+   "sn": 27.8,
+   "image": "c4d_181130_040106"
+  },
+  {
+   "mjd_utc_mid": 58452.16932,
+   "ra": 24.264724,
+   "dec": -6.73867,
+   "sigma_arcsec": 0.07,
+   "site": "decam",
+   "band": "g",
+   "mag_ab": 22.69,
+   "sn": 19.5,
+   "image": "c4d_181130_040304"
+  }
+ ]
+}

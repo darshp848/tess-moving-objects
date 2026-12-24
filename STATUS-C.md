@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 12:20 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 12:49 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -11,8 +11,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
 | S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
-| S3 1-3 | slow | 373.7, 1776.3 | 25.5864, -6.4019 at 1395.72 | 4.62, -0.01 | 31.0 | 8.4 | 22.4 | LINKED CANDIDATE with S30 1-3 slow (48.2, 1740.5) z 7.07, rule written before loading. chi2 0.4 for 3, r 31.1 au, a 40.1, e 0.31, i 15.6. Expected chance links 0.04. See results/followup/s0003_374_1776.md |
-| S30 1-3 | fast | 793.7, 1341.5 | 25.0414, -4.0257 at 2129.21 | 9.71, -1.9 | 12.0 | 11.6 | 22.2 | UNEXPLAINED. Point-like, steady growth in both orbits, odd and even bins alike, no star residue. Follow-up started |
+| S30 1-3 | fast | 793.7, 1341.5 | 25.0414, -4.0257 at 2129.21 | 9.71, -1.9 | 12.0 | 11.6 | 22.2 | UNEXPLAINED. Point-like, steady growth in both orbits. Worker E's code: S/N 10.8 forward, 4.1 reversed, 1 px away; best distance about 12 au, a circular orbit at this speed is at 13.7. Second look: S43 1-1 is running (73% of orbits) |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -36,6 +35,8 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S9 1-4 | slow | 7 / 6 / 6 | 0 / 0 / 0 | 25.31 |  |
 | S30 1-3 | fast | 47 / 14 / 2 | 16 / 2 / 0 | 29.34 |  |
 | S30 1-3 | slow | 10 / 9 / 7 | 2 / 0 / 0 | 21.04 |  |
+| S43 1-1 | fast | not finished | | | |
+| S43 1-1 | slow | not finished | | | |
 
 - Sum, fast: forward 174 / 41 / 9, reversed 101 / 10 / 2
 - Sum, slow: forward 53 / 40 / 33, reversed 12 / 4 / 2
@@ -57,7 +58,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S3 1-3 | slow | fwd | 1668.8, 1466.3 | 3.9, -0.32 | 21.1 | 21.6 | MATCH (523735) 2014 QX441 V 21.2 |  |
 | S3 1-3 | slow | fwd | 305.5, 988.7 | 3.65, -0.13 | 19.1 | 21.5 | MATCH (523640) 2010 RO64 V 21.4 |  |
 | S3 1-3 | slow | fwd | 1017.6, 1798.1 | 3.6, -0.12 | 13.2 | 22.1 | MATCH (834635) 2010 RN64 V 21.6 |  |
-| S3 1-3 | slow | fwd | 373.7, 1776.3 | 4.62, -0.01 | 8.4 | 22.4 | WEAK 2022 QY7 V 22.5 | LINKED CANDIDATE with S30 1-3 slow (48.2, 1740.5) z 7.07, rule written before loading. chi2 0.4 for 3, r 31.1 au, a 40.1, e 0.31, i 15.6. Expected chance links 0.04. See results/followup/s0003_374_1776.md |
+| S3 1-3 | slow | fwd | 373.7, 1776.3 | 4.62, -0.01 | 8.4 | 22.4 | WEAK 2022 QY7 V 22.5 | REAL AND ALREADY KNOWN: 2026 XB1 = GCT0204 (Cerati, SkyDex). Linked blind to S30 1-3, then confirmed on DECam images of 3 nights (2015, 2017, 2018). No more work needed. See results/followup/s0003_374_1776_ground.md |
 | S3 1-3 | slow | rev | 1010.8, 1537.2 | -5.09, 0.95 | 7.8 | 21.8 | CROSS (1048) Feodosia V 14.1 | reversed track; crosses bright asteroid (1048) Feodosia |
 | S4 1-4 | slow | fwd | 510.9, 1812.8 | 4.25, 0.09 | 17.2 | 21.8 | MATCH (504555) 2008 SO266 V 21.7 |  |
 | S4 1-4 | slow | fwd | 253.0, 705.1 | 4.21, -0.06 | 10.3 | 22.0 | MATCH (669235) 2012 TC324 V 22.0 |  |
@@ -83,7 +84,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S9 1-4 | slow | fwd | 1329.5, 1827.6 | 5.09, 0.19 | 10.4 | 22.3 | MATCH (535992) 2015 BF519 V 22.1 |  |
 | S9 1-4 | slow | fwd | 1456.9, 1729.5 | 3.51, 0.01 | 9.1 | 22.5 | MATCH 2015 BQ518 V 22.1 |  |
 | S9 1-4 | slow | fwd | 1004.1, 1324.2 | 2.05, -0.14 | 8.8 | 22.9 | MATCH (532037) Chiminigagua V 22.1 |  |
-| S30 1-3 | fast | fwd | 793.7, 1341.5 | 9.71, -1.9 | 11.6 | 22.2 | nothing known | UNEXPLAINED. Point-like, steady growth in both orbits, odd and even bins alike, no star residue. Follow-up started |
+| S30 1-3 | fast | fwd | 793.7, 1341.5 | 9.71, -1.9 | 11.6 | 22.2 | nothing known | UNEXPLAINED. Point-like, steady growth in both orbits. Worker E's code: S/N 10.8 forward, 4.1 reversed, 1 px away; best distance about 12 au, a circular orbit at this speed is at 13.7. Second look: S43 1-1 is running (73% of orbits) |
 | S30 1-3 | fast | fwd | 565.0, 1535.9 | 7.93, -0.48 | 8.2 | 21.8 | nothing known | ARTEFACT: almost all the signal comes from the second half; the first half is masked and shows stripes |
 | S30 1-3 | slow | fwd | 407.7, 1049.2 | 1.73, -0.11 | 53.0 | 19.9 | MATCH (136199) Eris V 18.6 |  |
 | S30 1-3 | slow | fwd | 916.7, 1112.0 | 2.76, -0.07 | 18.5 | 21.6 | MATCH (303775) 2005 QU182 V 21.1 |  |
