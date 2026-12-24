@@ -1,0 +1,94 @@
+{
+ "name": "GV20",
+ "order": [
+  2,
+  1
+ ],
+ "images": [
+  121,
+  34
+ ],
+ "dropped": [
+  {
+   "mostly empty": 2,
+   "ValueError('image depth 24.3 not credibl": 1,
+   "noise 1.69": 1,
+   "noise 1.61": 1,
+   "ValueError('image depth 24.4 not credibl": 1,
+   "noise 2.10": 1
+  },
+  {
+   "mostly empty": 1
+  }
+ ],
+ "fit": {
+  "sn": 14.37,
+  "shifted_median": 4.28,
+  "shifted_max": 5.79,
+  "as_good": 0,
+  "of": 2000,
+  "passes": true
+ },
+ "best_in_posterior": 14.38,
+ "predict": {
+  "sn": 7.6,
+  "best_orbit_only": 0.75,
+  "shifted_median": 2.24,
+  "shifted_max": 8.19,
+  "as_good": 1,
+  "of": 2000,
+  "bundle_width_arcsec": [
+   20.100000381469727,
+   3.200000047683716
+  ],
+  "passes": true
+ },
+ "mags": [
+  {
+   "zg": [
+    53,
+    6.9,
+    22.86
+   ],
+   "zr": [
+    63,
+    12.5,
+    22.24
+   ],
+   "zi": [
+    5,
+    1.8,
+    21.78
+   ],
+   "expected_sn": {
+    "22.0": 18.4,
+    "22.5": 11.6
+   }
+  },
+  {
+   "zg": [
+    5,
+    0.2,
+    25.3
+   ],
+   "zr": [
+    29,
+    0.7,
+    24.98
+   ],
+   "expected_sn": {
+    "22.0": 11.7,
+    "22.5": 7.4
+   }
+  }
+ ],
+ "elements": {
+  "a": 47.441,
+  "e": 0.328,
+  "i": 10.486,
+  "node": 196.495,
+  "q": 31.889,
+  "r": 31.938
+ },
+ "seconds": 69
+}
