@@ -33,3 +33,7 @@ s0002_1_2_slow_fwd2,2,1,2,slow,fwd,13.81,166.5,1906.8,-3.45,-0.01,3.45,53.0,1367
 s0002_1_2_slow_fwd3,2,1,2,slow,fwd,12.35,1699.2,419.2,-3.82,-0.17,3.82,41.3,1367.828,22.4,0.84,10.5,2010 RN45,
 s0002_1_2_slow_fwd4,2,1,2,slow,fwd,9.27,18.6,1996.4,-3.24,-0.01,3.24,59.0,1367.828,22.7,0.86,2.2,(686081) 2010 QQ7,
 s0021_1_2_slow_fwd1,21,1,2,slow,fwd,15.86,1142.4,1176.2,4.11,-0.48,4.14,32.9,1884.12,22.0,0.92,6.1,(523774) 2014 XV40,
+s0010_1_1_fast_fwd1,10,1,1,fast,fwd,13.14,1891.6,269.2,-13.77,-2.6,14.01,9.6,1582.563,22.1,0.78,12.4,(315898) 2008 QD4,
+s0010_1_1_fast_fwd2,10,1,1,fast,fwd,8.2,630.0,773.1,-6.19,0.27,6.2,21.7,1582.563,22.8,0.81,11.2,,"Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5"
+s0010_1_1_fast_fwd3,10,1,1,fast,fwd,7.77,1923.9,458.3,-14.91,1.32,14.97,11.0,1582.563,22.5,0.93,18.2,,"Light of a crossing bright mover: most of the signal comes in one jump on day 1578, streak in parts 2/6 and 3/6. Drop"
+s0010_1_1_fast_fwd4,10,1,1,fast,fwd,7.57,1499.7,1819.0,-14.03,-2.18,14.2,12.3,1582.563,22.9,0.93,9.2,,"Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful"

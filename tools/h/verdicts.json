@@ -5,5 +5,8 @@
  "s0002_1_2_fast_fwd1": "Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it",
  "s0002_1_2_fast_fwd2": "Point-like but most of the signal comes in two jumps (parts 2/6 and 4/6, top bins near 5 sigma). On the CCD for 5 of 6 parts. Doubtful",
  "s0002_1_2_fast_rev1": "Residue at the CCD corner near a bright star: half of the signal in a few bins just before the path leaves the CCD, streak shape",
- "s0002_1_2_fast_rev2": "Same corner, residue, streak shape"
+ "s0002_1_2_fast_rev2": "Same corner, residue, streak shape",
+ "s0010_1_1_fast_fwd2": "Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5",
+ "s0010_1_1_fast_fwd3": "Light of a crossing bright mover: most of the signal comes in one jump on day 1578, streak in parts 2/6 and 3/6. Drop",
+ "s0010_1_1_fast_fwd4": "Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful"
 }
