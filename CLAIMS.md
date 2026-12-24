@@ -71,6 +71,6 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 ## 10:30 UTC, at the go-ahead of the TESS survey
 | # | Statement | Doubt |
 |---|---|---|
-| 33 | The TESS search passed its tests and the survey of new sky has started. In tests it found eight known distant objects without using their positions (Makemake, 2003 VS2, Chaos, two of MIT's objects and others) and missed three faint ones. | "eight": count them in `STATUS.md`, G1 |
+| 33 | The TESS search passed its tests and the survey of new sky has started. In tests it found nine known distant objects without using their positions (Makemake, 2003 VS2, Chaos, two of MIT's objects, 2018 RW137, 2026 XE3, Bienor, 2006 UX184) and missed three faint ones. The plan has 128 fields on five machines. | how many fields will be finished by 19:45 UTC |
 | 34 | There are now four unexplained signals, each in one month only. A second program supports number 2 and gives weak support to number 1; numbers 3 and 4 have not been through it. | |
 | 35 | About #31: 50 of 56 numbered Centaurs are already in Gaia's official tables, so the occultation idea can help six at most among the numbered ones. | unnumbered ones |
