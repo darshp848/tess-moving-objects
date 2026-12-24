@@ -5,6 +5,7 @@
 ## Answer
 - **No unlisted object was found.** We searched the whole log (July 2014 to January 2020, 154.76 billion rows, whole sky). 534 objects at 5.5 to 30 au pass our rules. All 534 are known.
 - **The search finds nearly all known objects that are bright enough.** Without using names or positions it found all 21 distant objects brighter than about G 20.5 on our list (25 of 26 on session C's list), and 9 of 10 at G 20.5 to 20.75. "Distant" means not a Trojan and not a comet.
+- A deeper run (pairs to G 20.95, beyond 7 au) added two known objects and nothing unlisted.
 - **How complete the null result is:** of 2,000 synthetic objects at 5.5 to 30 au it recovers 92% at G 18.5 to 20.4, 85% at 20.5, 63% at 20.7 and 17% at 20.9. If one rule is dropped (rule 3 below), it is 100%, 91%, 66% and 17%, and still no unlisted object appears.
 - **What it does not cover:** active comets, objects fainter than about G 20.7, and objects with fewer than 5 visits, fewer than 8 detections or an arc under 60 days.
 - **No chance link passed the rules** in control skies that add up to three times the whole mission. That alone shows fewer than 1.0 false objects a sky (95%). A model of the scores gives about 0.03. So our goal of 0.1 rests on the model, not on counts.
@@ -91,9 +92,9 @@ Coverage: A's share 180 degrees; B's share 180, and the others on half the windo
 - Limits were changed after results had been seen (entries 5 and 6). No change removed or added an object at 5.5 to 30 au. At the first limit of 20 no control link passes either (best 19.6).
 
 ## Deep run
-Pairs down to G 20.95 (the end of the log) instead of 20.7, from 7 to 31 au, distance rule 7.5 to 30 au, without the densest cells, only links with a row fainter than G 20.7, and with a tighter first fit (chi2 under 9 for four rows). @@DEEPN@@ It has no control sky and no completeness of its own, so it can find objects but sets no limit.
+Pairs down to G 20.95 (the end of the log) instead of 20.7, from 7 to 31 au, distance rule 7.5 to 30 au, without the densest cells, only links with a row fainter than G 20.7, and with a tighter first fit (chi2 under 9 for four rows). It covers the whole mission; 3.2 million couples of visits were grown for the first two thirds, and session C did the last third. It has no control sky and no completeness of its own, so it can find objects but sets no limit.
 
-It adds two known objects that the main run missed: **(2020 VF1)**, 11 au, G 20.4, whose earliest listed observation from the ground is of 31 December 2019 (Gaia's 16 detections run from December 2018 to January 2020), and 2013 BL76. No unnamed link passes.
+It adds two known objects that the main run missed: **(2020 VF1)**, 11 au, G 20.4, whose earliest listed observation from the ground is of 31 December 2019 (Gaia's 16 detections run from December 2018 to January 2020), and 2013 BL76. No unnamed link passes. Three of them have 5 visits, 8 detections and good residuals, but scores of 16 to 20 where 30 is asked, and only 8 of 70, 7 of 21 and 8 of 43 expected detections. All three lie near the Galactic centre: chance links.
 
 ## What we learned about the data
 - **`all_source_astrometry` must not be used as a star list as it is.** It has one entry for each detection without a source: 93 to 99.6% of known-asteroid detections are in it. As a star list it would delete moving objects. As a list of candidates it is the best cleaning step we found.
@@ -112,6 +113,9 @@ It adds two known objects that the main run missed: **(2020 VF1)**, 11 au, G 20.
 We found no other search of this log aimed at 5 to 30 au (checked 09:05 to 09:16 and 15:57 to 16:01 UTC; full texts, GitHub code and ADS were not all checked; `LITERATURE-GAIA.md`). H. Waikar's paper is under embargo and its range is not public. The Gaia consortium's own processing covers part of the range within one visit. J. Gao's repository (30 to 150 au) was read for ideas; no code was taken. J. West-Roberts, N. V. Sharma and R. Flanagan have published related work.
 
 This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. Orbits: JPL Horizons and Small-Body Database, Minor Planet Center. Code and analysis: Claude (Anthropic), with an outside review by Astra (GPT) asked for by the owner.
+
+## Files
+`PROTOCOL-GAIA.md` (rules and every change, dated), `gaia/` (code), `GAIA-READY.md` (commands), `gaia_results/` (true sky, known objects, synthetic objects, control skies, deep run), `SURVEY-GAIA-B.md` on `gaia-b`, `SURVEY-GAIA-C.md` on `gaia-c`.
 
 ## Next step
 A second look at the inner Milky Way with the raw rows (not only those with a "single" entry), G 19 to 20.5, beyond 7 au. That needs a new reduction of about 3,000 square degrees.

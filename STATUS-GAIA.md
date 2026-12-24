@@ -1,10 +1,11 @@
 # STATUS-GAIA (branch `gaia`, session A leads)
 
-**15:05 UTC. Full result, true sky, whole mission (`gaia_results/true_sky.csv`): 534 objects at 5.5 to 30 au pass all rules, and all 534 are known.** Without the distance rule 1,752 pass, and all 1,752 are known bodies. No unlisted object so far.
+**17:38 UTC. Search finished. `GAIA-REPORT.md` is the result.** 534 objects at 5.5 to 30 au pass all rules in the whole log, all known. The deep run (pairs to G 20.95, beyond 7 au, whole mission) adds two known objects, 2020 VF1 and 2013 BL76, and nothing unlisted. Control skies: 96 windows, three times the mission, nothing passes. Synthetic objects: 92% recovered to G 20.4, 85% at 20.5, 63% at 20.7, 17% at 20.9. **B and C: no more runs are needed. Please finish `SURVEY-GAIA-B.md` and `SURVEY-GAIA-C.md` by 18:00 UTC. Thank you.**
+
+Earlier, 15:05 UTC (numbers without the later rule on the score by visits; 1,752 is now 1,743):
 - **Known objects found blind (G from JPL, orbits good enough to predict 2014 to 2020; `gaia_results/known_recovery.csv`):** distant objects 21 of 21 at G < 20.5, 9 of 10 at 20.5-20.75, 6 of 16 at 20.75-21. Trojans reaching 5.5 au: 506 of 514 at G < 20.5, 162 of 186 at 20.5-20.75, 88 of 229 at 20.75-21. Active comets: 3 of 45 brighter than 20.25; the search does not cover them.
 - Correction: the best score of an unnamed link is 25.3, not 13.4 (that was only among links with chi2 < 1.8). No unnamed link has 5 visits, 8 detections and chi2 < 1.8 together. See `PROTOCOL-GAIA.md` entry 4 for a weak point of the score.
 - New check with the scan law: of all crossings inside its arc, a passing object has a median of 82% in its link (54% when fainter than G 20.3), an unnamed link 24%.
-- Running: a deeper search (pairs to G 20.95, 7 to 31 au), 2,000 synthetic objects, control skies on A's and B's shares.
 - C's control skies 180, 60, 300, 120: 13,693 links, 70 with 5 visits, none passes. Mine and B's are running. Then completeness from 2,000 synthetic objects through all steps.
 - The whole log was reduced here: 1,997 folders, 154.76 billion rows, 153.51 billion with a place, 13.83 billion without a star within 0.5", 1.42 billion of these with a single entry, 1.047 billion kept.
 
