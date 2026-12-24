@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import lite, ahead, notes
 R = json.load(open(sys.argv[1])); notes.label(R['peaks']); A = json.load(open(sys.argv[2])); W = lite.R; P = R['peaks']; N = R['shifts']; now = time.strftime('%H:%M', time.gmtime()); OUT = W / 'results/part-linker'; OUT.mkdir(parents=True, exist_ok=True)
-L = [dict(r, ka=P[r['na']]['known'], kb=P[r['nb']]['known']) for r in R['links']]; L = [r for r in L if not r['noisy']]
+L = [dict(r, ka=P[r['na']]['known'], kb=P[r['nb']]['known']) for r in R['links']]; L = [r for r in L if not r['noisy'] and max(r['za'], r['zb']) >= 7.]
 rg = lambda i, j: '-'.join(sorted((P[i]['key'][1], P[j]['key'][1]))); norm = lambda q: re.sub(r'^\(\d+\)\s*|\s+V\s.*$|\s*=.*$', '', q or '').strip()
 allreal = [r for r in L if r['kind'] == 'real']; good = [r for r in allreal if r['good']]; un = [r for r in good if not (r['ka'] or r['kb'])]; same = [r for r in good if r['ka'] and norm(r['ka']) == norm(r['kb'])]; lost = [r for r in allreal if not r['good'] and r['ka'] and norm(r['ka']) == norm(r['kb'])]; cross = [r for r in good if (r['ka'] or r['kb']) and norm(r['ka']) != norm(r['kb'])]
 own = {(r['na'], r['nb']) for r in allreal}; rev = [r for r in L if r['kind'] == 'rev' and r['good']]; rsh = [r for r in L if r['kind'] == 'revshift']; sh = [r for r in L if r['kind'] == 'shift' and not (r['ka'] or r['kb']) and (r['na'], r['nb']) not in own]
@@ -13,14 +13,14 @@ import zlib
 KEEP = .4; part = lambda r: r.get('ns') == 4 or zlib.crc32(f"{r['A']}{r['B']}{r['chi2']:.4f}".encode()) % 1000 < 1000 * KEEP        # a fixed random part of the shifted null links; N is reduced to match
 sh = [r for r in sh if part(r)]; rsh = [r for r in rsh if part(r)]; N = N * KEEP
 # pairs tried, by range, for the scaling of the reversed lists
-by = defaultdict(Counter)
+by = defaultdict(Counter); st = defaultdict(Counter)
 for i, p in enumerate(P):
-    if not p['noisy'] and not p['known']: by[tuple(p['key']), p['dir']][p['key'][1]] += 1
+    if not p['noisy'] and not p['known']: by[tuple(p['key']), p['dir']][p['key'][1]] += 1; st[tuple(p['key']), p['dir']][p['key'][1]] += p['z'] >= 7.
 pairs = {'fwd': Counter(), 'rev': Counter()}
 for i, t in R['tried'].items():
     p = P[int(i)]
     if p['noisy'] or p['known']: continue
-    for k in t: pairs[p['dir']]['-'.join(sorted((p['key'][1], k[1])))] += sum(by[tuple(k), p['dir']].values())
+    for k in t: pairs[p['dir']]['-'.join(sorted((p['key'][1], k[1])))] += sum((by if p['z'] >= 7. else st)[tuple(k), p['dir']].values())
 scale = {k: pairs['fwd'][k] / max(pairs['rev'][k], 1) for k in pairs['fwd']}
 desk1 = {'a': lambda c: sum(scale[rg(r['na'], r['nb'])] for r in rev if r['c1'] <= c), 'a2': lambda c: sum(scale[rg(r['na'], r['nb'])] for r in rsh if r['c1'] <= c) / N, 'b': lambda c: sum(r['c1'] <= c for r in sh) / N}
 cf = lite.C / 'c2_v2.json'; C2 = json.load(open(cf)) if cf.exists() else {}; sha = {k: v['sha'][:8] for k, v in json.loads(lite.SNAP.read_text()).items()}; kk = lambda q: sha['|'.join(q)]
@@ -75,7 +75,7 @@ F = R['lists']; nf = sum(p['dir'] == 'fwd' for p in P); nk = sum(p['dir'] == 'fw
 row = lambda f: ' / '.join(f'{f(c):.1f}' for c in C); f1 = lambda r: '?' if r['dV'] is None else f"{r['dV']:+.2f}"
 o = [f'# Links between sectors (session P, round of {now} UTC, 24 December 2026)', '', 'Rules: `PROTOCOL-P.md`; version 2 since 13:40 UTC, version 3 (strength of the peaks) since 14:40 UTC. A link is two TESS peaks that one bound orbit can join. It is not a discovery, and "no match" only covers the lists named by the field owners and by session K.', '',
      f"**State:** {len(F)} peak lists from {len({l[0] for l in F})} CCD-sectors; {nf} forward peaks at z >= 6.5 ({nk} of them known or reported objects) and {len(P) - nf} reversed. Lists with more than 10 reversed peaks at 7.5 (`noisy`) count nowhere: {', '.join(f'{l[0]} {l[1]}' for l in F if l[3]) or 'none so far'}. Pairs without a known object: {sum(pairs['fwd'].values())} forward, {sum(pairs['rev'].values())} reversed.", '',
-     '## Links without a known object, c3 below 0.01', '| First peak | Second peak | z | Speed px/day | Orbit from the two lines | T (limit 16.8) | dV | c1 | c2 | c3 | desk (a) / (a2) / (b) | Verdict |', '|---|---|---|---|---|---|---|---|---|---|---|---|']
+     *(W / 'tools/p/head.md').read_text().splitlines(), '## Links without a known object, c3 below 0.01', '| First peak | Second peak | z | Speed px/day | Orbit from the two lines | T (limit 16.8) | dV | c1 | c2 | c3 | desk (a) / (a2) / (b) | Verdict |', '|---|---|---|---|---|---|---|---|---|---|---|---|']
 top = sorted([r for r in un if verdict(r) != 'chance level'], key=lambda r: (r['c3'], -r['za'] - r['zb'])); more = []; near = []
 def line(r): a, b = P[r['na']], P[r['nb']]; return f"| {r['A']} | {r['B']} | {r['za']:.1f}, {r['zb']:.1f} | {a['v']:.2f}, {b['v']:.2f} | r {r['r']:.1f} +- {r['sigma_r']:.1f}, a {r['a']:.1f}, e {r['e']:.2f}, i {r['i']:.1f}, q {r['q']:.1f} | {r['T']:.1f} | {f1(r)} | {r['c1']:.3f} +- {r['c1e']:.3f} | {c2(r):.2f} | {'under 0.00001' if r['c3'] < 1e-5 else format(r['c3'], '.5f')} | {desk['a'](r):.1f} / {desk['a2'](r):.1f} / {desk['b'](r):.1f} | {verdict(r)} |"
 for r in top + near: more.append(f"- {r['A']} with {r['B']}: pictures {png(P[r['na']])}; {png(P[r['nb']])}." + (' ' + S[r['A'], r['B']] if (r['A'], r['B']) in S else ''))
@@ -88,7 +88,7 @@ o += ['', f'Other links without a known object: {len(rest)} with c3 of 0.01 or m
 g = defaultdict(set)
 for r in un: g[r['na']].add(r['nb']); g[r['nb']].add(r['na'])
 tri = {tuple(sorted((i, j, k))) for i in g for j in g[i] for k in g[j] if k in g[i] and len({i, j, k}) == 3}; o += ['', f'Sets of three sectors where every pair links: {len(tri)}' + (': ' + '; '.join(', '.join(P[i]['id'] for i in t) for t in tri) if tri else '') + '.']
-op = [i for i, p in enumerate(P) if p['dir'] == 'fwd' and p['z'] >= 7.5 and not p['known'] and p['kind'] != 'bad']; lk = {i for r in top for i in (r['na'], r['nb'])}; o += ['', '## Not checked here', '- Peaks below z 6.5, and backward orbits nearer than about 13 au, which the search does not cover.', '- Orbits with perihelion under 2 au.', '- The widths of distance and brightness come from injections in one field (S19 1-2) and were widened to cover the known objects.', '- No image was looked at by this desk. The pictures are those of the field owners.', f'- Of {len(op)} open peaks at z >= 7.5 (no known object, not called residue by the owner), {len([i for i in op if i in lk])} are in a link listed above. For most of the others no suitable second sector has been searched yet.']
+op = [i for i, p in enumerate(P) if p['dir'] == 'fwd' and p['z'] >= 7.5 and not p['known'] and p['kind'] != 'bad']; lk = {i for r in top for i in (r['na'], r['nb'])}; o += ['', '## Not checked here', '- Peaks below z 6.5, pairs of two peaks below z 7.0, and backward orbits nearer than about 13 au, which the search does not cover.', '- Orbits with perihelion under 2 au.', '- The widths of distance and brightness come from injections in one field (S19 1-2) and were widened to cover the known objects.', '- No image was looked at by this desk. The pictures are those of the field owners.', f'- Of {len(op)} open peaks at z >= 7.5 (no known object, not called residue by the owner), {len([i for i in op if i in lk])} are in a link listed above. For most of the others no suitable second sector has been searched yet.']
 (W / 'LINKS.md').write_text('\n'.join(o) + '\n'); keep = [dict({k: v for k, v in r.items() if k not in ('par', 'la', 'lb')}, state=dict(par=r['par'], t0=r['t0'])) for r in L if r['kind'] in ('real', 'rev')]; json.dump(dict(time=now, version=2, links=keep, null=dict(n=N, forward=[[r['A'], r['B'], r['c1'], r['T'], r['c3']] for r in sh], reversed=[[r['A'], r['B'], r['c1'], r['T'], r['c3']] for r in rsh])), open(OUT / 'links.json', 'w'), default=float)
 
 # ---------------------------------------------------------------- next fields

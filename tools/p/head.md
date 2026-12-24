@@ -1,0 +1,16 @@
+## Main results
+Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of session K, 3,117 recent reports by orbit, and Han et al. 2026. It does not mean that nobody has found it. Nothing was sent to anyone. All checks were made by AI sessions.
+
+**Pairs that this desk followed to a third sector, no identification so far**
+| | Sectors and z | Orbit | State |
+|---|---|---|---|
+| **N3** | S9 1-3 (8.5), S36 1-2 (9.5), S64 2-4 (13.9) | a 20.7, e 0.35, i 45.9, q 13.5 au, Centaur | Linked candidate, three sectors. S64 lies in a box written before loading. Chi-square 0.95 for 7 |
+| **N4** | S20 1-2 (9.7), S47 1-2 (10.4), S60 1-1 (8.9) | a 63, e 0.57, i 38.5, q 27.3 | Linked candidate, three sectors. S47 lies in a 9 x 7 px box written before it was searched (worker J, who also found the link) |
+| **N5** | S1 1-1 (9.0), S28 1-2 (8.1), S69 1-4 (8.8) | a 22.3, e 0.33, i 30.1, q 14.9, Centaur | Linked candidate, three sectors. The S69 place was not pushed before the look |
+| **N1** | S20 1-2 (13.1), S47 1-1 (12.0) | a 27.1, e 0.45, i 24.9, q 14.9, Centaur | Linked candidate, two sectors. No third CCD holds it for a whole sector |
+| **N2** | S6 1-2 (8.5), S34 1-3 (8.1), S45 4-2 forced (5.1) | a 12.2, e 0.37, i 19.8, q 7.7, Centaur | Linked candidate, two sectors, support in a third |
+
+Orbits and places by date for ground work: `results/part-linker/orbits.json`, `ephem_N1.csv` to `ephem_N5.csv`.
+
+**Links that turned out to be objects of others:** TESS TNO-3, TNO-4, TNO-8, TNO-9, MIT Candidate-5 (seen here in both its sectors with other code) and probably Candidate-1, P9c0002, 2026 XB1, 2025 MT437. **Links confirmed from the ground by other sessions here:** peaks 3 and 4, S17 1-3, S6 1-4, S7 1-4. That so many of the best links are real is the main evidence that the linker works.
+

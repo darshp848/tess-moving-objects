@@ -5,7 +5,7 @@ from multiprocessing import Pool
 import numpy as np
 import lite, desk
 from lite import link, known, git
-ZMIN = 6.5
+ZMIN = 6.5; ZONE = 7.0        # at least one peak of a pair must reach ZONE (PROTOCOL-P, 17:39 UTC)
 
 
 def known_files():
@@ -140,11 +140,13 @@ def job(a):
     S = desk.Src(ta, sec, 4.1 * s_d(ta) + .4)
     for f in todo:
         tried.append(f.key)                                  # tried, also when no orbit can reach this CCD: the forward and reversed pair counts then agree
+        if ta['z'] < ZONE and not any(q['z'] >= ZONE for q in f.pk[ta['dir']]): continue
         if S.reach(f.meta['sector'], f.cen[2]) > 14: continue
         at = near(S, ta, S.at(f.meta['sector'], f.cen))
         if not len(at[0]) or np.abs(at[1][:, :2]).max(1).min() > np.radians(12): continue
         WW = {}
         for tb in f.pk[ta['dir']]:
+            if max(ta['z'], tb['z']) < ZONE: continue
             h = tb['h']; x, y = rng.uniform(0, 2048, (2, 3 * NS)); ok = np.hypot(x - h['x'], y - h['y']) > 100; dx, dy = np.r_[0, x[ok][:NS] - h['x']], np.r_[0, y[ok][:NS] - h['y']]; Y, _ = many(f, h, dx, dy)
             for j, q, good, T, d in pair_fits(S, f, at, lambda j: dict(tb, line=moved(f, tb, dx[j], dy[j])['line']) if j else tb, Y, (tb['line']['sigma_pos'], tb['line']['sigma_rate']), WW):
                 kind = {('fwd', 0): 'real', ('fwd', 1): 'shift', ('rev', 0): 'rev', ('rev', 1): 'revshift'}[ta['dir'], int(j > 0)]
