@@ -1270,5 +1270,14 @@
   ],
   "kind": "light",
   "boxes": []
+ },
+ "DBG19": {
+  "field": [
+   19,
+   1,
+   4
+  ],
+  "kind": "none",
+  "boxes": []
  }
 }

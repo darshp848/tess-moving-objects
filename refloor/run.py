@@ -86,6 +86,7 @@ def inside(h, q):
 def main(n):
     j = J[n]; d = where(n); t0 = time.time(); OUT.mkdir(parents=True, exist_ok=True); f = OUT / f'{n}_slow_floor5.json'
     if f.exists(): print('done', n); return
+    if j.get('kind') == 'none': return
     if j.get('kind') == 'light':
         from refloor import known_light
         known_light.main(d, ROOT / 'refloor' / f'light_{n}.json'); shutil.rmtree(d); return
