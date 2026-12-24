@@ -2,7 +2,9 @@
   python review/reversed/cross_summary.py"""
 import json, glob, numpy as np, pandas as pd
 R = []
-for f in sorted(glob.glob('/home/user/work-r/reversed/cross/*.json')):
+import sys
+DIR = sys.argv[1] if len(sys.argv) > 1 else 'cross'      # 'cross3': radius 3 px, masked bright asteroids included, z >= 7.5 only
+for f in sorted(glob.glob(f'/home/user/work-r/reversed/{DIR}/*.json')):
     d = json.load(open(f))
     for p in d['peaks']: R.append(dict(field=d['field'], **{k: v for k, v in p.items() if k != 'top'}, top=p.get('top')))
 R = pd.DataFrame(R); R = R[~((R.dir == 'fwd') & R.is_known)]; print(R.field.nunique(), 'fields', len(R), 'peaks (z >= 6.5, pass the cuts, forward without known ones)')

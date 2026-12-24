@@ -1,0 +1,24 @@
+Rules for the "S17 1-3 slow" object on DECam images, reviewer session R.
+Written 2026-12-24T13:36:00Z, before I read any pixel of any of these images, and before reading any file of
+origin/archive-hunt, origin/fable-followup (S17) or results/followup/code/own_nbody.py on origin/lead.
+
+A. The five images (2018-09-02 06:20 z, 2018-10-13 03:30 r, 2018-10-15 01:52 z, 2023-10-25 03:12 i, 2024-11-09 02:36 i).
+Places given to me (good to 1-2 arcsec): 9.6792 +23.0458; 8.3891 +22.4083; 8.3268 +22.3673; 26.0895 +17.8428; 28.7929 +16.6084.
+PASS for an image needs both:
+ 1. a star-like source with S/N >= 5 within 2.5 arcsec of the given place. S/N = amplitude over its error in my fixed-width
+    Gaussian fit (the peak 3 measure). Star-like = a free-width Gaussian fit gives a width within a factor 1.5 of the stars' width.
+    If more than one source qualifies, the image is ambiguous: NO DECISION for that image.
+ 2. forced photometry at the measured sky place gives S/N < 3.5 in every usable image of another night (at least 2 images;
+    with fewer than 2 usable, condition 2 is "not tested" and the image is NO DECISION).
+FAIL: no peak with S/N >= 4 within 2.5 arcsec, or a source of S/N >= 3.5 at the place on another night.
+Otherwise NO DECISION, with the reason (masked pixels in the core, chip edge closer than 30 px, fewer than 10 tie stars).
+
+B. The image c4d_180902_060017 (z, 80 s, about 19 min before the first one).
+Place: linear interpolation/extrapolation from my own 06:20 position with the sky motion from an orbit fitted to my own five
+positions (if that fit fails: the given place 9.67956 +23.04594; I will say which was used).
+PASS: a source with S/N >= 5 (same measure) within 1.0 arcsec of that place.
+REAL MISS: copies of the 06:20 source (same flux in catalogue-calibrated units, i.e. scaled by the two images' zero points,
+ this image's PSF width) injected at 40 or more places within 60 arcsec come back with median S/N >= 7, and no peak above 3.5
+ (PSF-smoothed map) lies within 2 arcsec of the place.
+NO DECISION otherwise, with the reason: chip edge (< 30 px), chip gap / off chip, masked pixels, cloud or bad seeing
+ (injected copies below median S/N 7), or a peak between 3.5 and 5.

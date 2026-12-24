@@ -168,18 +168,21 @@ if __name__ == '__main__':
         while len(dis) < 241:
             o = rng.uniform(-100, 100, 2)
             if 20 <= np.hypot(*o) <= 100: dis.append(tuple(o))
-        dis = np.array(dis); nd = OFF.shape[2]; a = np.zeros((len(dis), nd)); b = np.zeros((len(dis), nd)); per = []
+        dis = np.array(dis); nd = OFF.shape[2]; a = np.zeros((len(dis), nd)); b = np.zeros((len(dis), nd)); per = []; a5 = a.copy(); b5 = b.copy(); big = []
         for i in range(n):
-            E = OFF[i, 0][None, :] + dis[:, 0:1]; N = OFF[i, 1][None, :] + dis[:, 1:2]; c = np.cos(np.radians(de[i])); p, q = read(Zs[i], ra[i] + E / 3600 / c, de[i] + N / 3600, filt[i]); a += p; b += q; per.append((p[0], q[0]))
+            E = OFF[i, 0][None, :] + dis[:, 0:1]; N = OFF[i, 1][None, :] + dis[:, 1:2]; c = np.cos(np.radians(de[i])); p, q = read(Zs[i], ra[i] + E / 3600 / c, de[i] + N / 3600, filt[i]); a += p; b += q; per.append((p[0], q[0])); s1 = p / np.sqrt(np.maximum(q, 1e-12)); g5 = abs(s1) <= 5; a5 += p * g5; b5 += q * g5; big.append(((s1[1:, 0] > 5).mean(), (s1[1:, 0] < -5).mean(), float(s1[0, 0])))
         SN = a / np.sqrt(np.maximum(b, 1e-9)); F = 10 ** (-.4 * (RM - 25)); per = np.array(per)        # n,2,draws
         used = (per[:, 1, 0] > 0); best = SN[0].argmax(); ctl = SN[1:].max(1); ctl0 = SN[1:, 0]
         res = dict(target=target, warps_listed=len(Pl['L']), warps_processed=int(n), warps_with_valid_place=int(used.sum()), by_filter={f: int((used & (filt == f)).sum()) for f in COL}, assumed_r=RM,
                    expected_sn_exact=float(F * np.sqrt(b[0, 0])), sn_exact=float(SN[0, 0]), mag_r_exact=float(25 - 2.5 * np.log10(max(a[0, 0] / max(b[0, 0], 1e-9), 1e-9))), best_sn_over_draws=float(SN[0, best]), best_draw=int(best), best_offsets_arcsec_median=[float(np.median(OFF[:, 0, best])), float(np.median(OFF[:, 1, best]))],
                    expected_sn_best=float(F * np.sqrt(b[0, best])), controls=dict(n=int(len(ctl)), best_over_draws_median=float(np.median(ctl)), p95=float(np.percentile(ctl, 95)), max=float(ctl.max()), n_ge=int((ctl >= SN[0, best]).sum()), exact_mean=float(ctl0.mean()), exact_sd=float(ctl0.std()), exact_max=float(ctl0.max()), exact_n_ge=int((ctl0 >= SN[0, 0]).sum())),
                    depth_5sigma_r_per_warp_median=float(np.median(25 - 2.5 * np.log10(5 / np.sqrt(per[used, 1, 0])))), nights=len({int(m - .4) for m in mjd[used]}), mjd_range=[float(mjd[used].min()), float(mjd[used].max())] if used.any() else None)
+        S5 = a5 / np.sqrt(np.maximum(b5, 1e-9)); c5 = S5[1:].max(1); big = np.array(big)
+        res['posthoc_clip5'] = dict(note='NOT in the rule written before: single-warp reads beyond +-5 sigma are left out, at the target and at the controls alike', sn_exact=float(S5[0, 0]), best_over_draws=float(S5[0].max()), controls_exact_mean=float(S5[1:, 0].mean()), controls_exact_sd=float(S5[1:, 0].std()), controls_exact_max=float(S5[1:, 0].max()), controls_best_median=float(np.median(c5)), controls_best_p95=float(np.percentile(c5, 95)), controls_best_max=float(c5.max()), n_ge_best=int((c5 >= S5[0].max()).sum()), n_ge_exact=int((S5[1:, 0] >= S5[0, 0]).sum()),
+                                    share_of_control_reads_above_5=float(big[:, 0].mean()), share_below_minus_5=float(big[:, 1].mean()), single_warp_sn_at_target=[round(float(x), 2) for x in big[:, 2][per[:, 1, 0] > 0]])
         nb = {}
         for i in np.where(per[:, 1, best] > 0)[0]: k = int(mjd[i] - .4); nb.setdefault(k, [0., 0., 0]); nb[k][0] += per[i, 0, best]; nb[k][1] += per[i, 1, best]; nb[k][2] += 1
-        res['per_night_at_best'] = {str(k): [round(v[0] / np.sqrt(v[1]), 2), v[2]] for k, v in sorted(nb.items())}
+        res['per_night_at_best'] = {str(k): [round(float(v[0] / np.sqrt(v[1])), 2), v[2]] for k, v in sorted(nb.items())}
         for f in COL:
             m = (filt == f) & (per[:, 1, best] > 0)
             if m.any(): res['sn_' + f] = float(per[m, 0, best].sum() / np.sqrt(per[m, 1, best].sum()))

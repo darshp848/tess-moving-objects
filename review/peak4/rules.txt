@@ -83,3 +83,21 @@ one warp at RA 150, Dec +30 (unrelated sky) to learn the file format.
 - If PASS: per-night sums at the best draw are reported, but a night counts as a single-night position only if its own
   S/N >= 5 (not expected: one warp gives about 2 to 3).
 2026-12-24 13:15:47 UTC. Depth-check object fixed before any of its pixels: 666184 (2009 YS26), JPL V 22.38 in 2010-2014, galactic latitude +11.6 (peak 4 then: about -10): the first of 102 candidates sorted by |b| (ps1_known_pick.py). Assumed r = V - 0.5. Peak 4 warps are downloaded and filtered (53 of 79 usable regions) but not stacked or looked at.
+2026-12-24 13:40:21 UTC. Depth check on 666184 starts now (ps1.py stack known 666184). Peak 4 not stacked yet.
+2026-12-24 13:40:55 UTC. RESULT depth check: 666184 at its JPL places, nothing fitted: S/N 21.2 with 34 warps on 19 nights (240 shifted places reach 3.3); 0.59 of the S/N expected for r = V - 0.5 = 21.74; measured r-equivalent 22.32. Passes the depth rule (>= 5 and >= 0.5). Now the first stack of peak 4 (ps1.py stack peak4).
+
+2026-12-24 13:42:35 UTC. RESULT Pan-STARRS1, peak 4, by the rule above: best S/N over the draws 13.69 (exact frozen place 13.58, weights predict
+19.3 for r 22.27). Controls, best over the same draws: median 2.6, 95th percentile 8.3, maximum 13.80: ONE of 240 is as high.
+So by the letter of the rule this is NOT a pass ("above every control") and not a fail (above the 95th percentile): NO DECISION.
+At the exact frozen place 0 of 240 controls are as high (highest 10.35). The control tail comes from single warps with star
+residue: 0.2% of single control reads are above 5 sigma. At the target the 35 single-warp values are -0.6 to 5.0.
+Post-hoc, NOT part of the rule: with single-warp reads beyond +-5 sigma left out everywhere, target 12.7 (exact) and 13.7
+(best draw); controls mean 0.16, scatter 0.99, maximum 3.5 (exact) and 4.2 (best draw).
+
+2026-12-24 13:42:35 UTC. RULE T7b, single Pan-STARRS nights. Already seen: nightly sums at the best draw (18 nights, 0.8 to 5.9; two nights at
+5.6 and 5.9). Not seen: nightly maps, centroids, the same sky on other dates. A night counts as a single-night position if,
+at the exact frozen orbit (no draw): (i) nightly S/N >= 5 at the place or within 1.5" of it; (ii) the nightly map maximum
+within +-6" lies within 2.0" of the predicted place (the three orbits differ by up to 2.5" in 2012); (iii) the same sky
+place read in warps of other nights that hold it (object then elsewhere) gives S/N < 3 in their sum, with at least one
+such warp; (iv) no single-warp value above 5 sigma dominates: the night keeps S/N >= 4 without its strongest warp, or it has
+only warps below 5. Chance note to be given with the result: 0.2% of control reads exceed 5 sigma.
