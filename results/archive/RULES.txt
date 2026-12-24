@@ -127,3 +127,18 @@ SDSS RULE, written 13:21:52 UTC, before the catalogue was asked near these place
   Pass: a detection with S/N (psfMag errors of g, r, i, z combined) >= 5 inside the 95% ellipse (0.3" added on each axis), type star or S/N < 8, brightness within 0.7 mag of the expected
   (S17: r 21.9, i 21.6; peak 4: r 22.5), nothing within 1.0" in the Pan-STARRS1 DR2 mean catalogue or in the deep DECam list, and all passing scans fitted by one orbit.
   Control: the same test at 300 places shifted by 10 to 55".
+
+SDSS RESULT, S17 object (13:26:26 UTC): both scans of 2009 pass.
+  2009-10-18 (run 8116): E -0.32" N -0.08" from the place (chi2 0.0), g 22.88 r 21.94 i 21.49 z 21.24, S/N 16 in r, 26 in griz; the shift between the r and g frames (4.8 min apart) is -0.35" N, predicted -0.36".
+  2009-11-10 (run 8142): E -0.34" N -0.13" (chi2 0.1), g 22.86 r 21.87 i 21.64 z 20.84, S/N 13 in r, 19 in griz; r to g shift -0.37" N, predicted -0.34".
+  Nothing in the Pan-STARRS1 mean catalogue within 1". Shifted places that pass: 0 of 300, both scans. 2006-05-27 (run 6177): the place falls outside the camera columns; no other scan of 2000 to 2009 holds it (9963 fields asked).
+  Refit s17_orbit5.json (all seven nights): chi2 4.3 for 14 numbers. Without any ZTF input the seven nights give the same orbit, chi2 4.3; each night left out is predicted within 0.15".
+  Places for the next steps, before those pixels:
+2020-10-23 08:12 T09 RA 15.71774 Dec +20.59102  1 sigma 0.05 x 0.03" PA 99  motion -4.49 E -3.06 N "/h
+2017-07-26 08:43:52 W84 RA 6.38857 Dec +23.86665  1 sigma 0.09 x 0.02" PA 79  motion -1.25 E +0.72 N "/h
+2016-11-01 08:00 568 RA 359.58472 Dec +23.22161  1 sigma 0.04 x 0.03" PA 99  motion -3.27 E -3.89 N "/h
+2014-08-13 07:45 W84 RA 353.27358 Dec +25.56799  1 sigma 0.14 x 0.02" PA 81  motion -3.74 E -0.47 N "/h
+2013-09-24 07:00 F51 RA 347.29493 Dec +25.32275  1 sigma 0.11 x 0.03" PA 82  motion -4.58 E -3.30 N "/h
+2012-12-01 05:00 F51 RA 341.70766 Dec +23.58746  1 sigma 0.07 x 0.03" PA 120  motion +1.56 E -3.66 N "/h
+2011-09-19 07:00 F51 RA 337.97232 Dec +25.58471  1 sigma 0.11 x 0.03" PA 74  motion -4.50 E -3.39 N "/h
+2010-08-15 12:00 F51 RA 334.31592 Dec +26.00371  1 sigma 0.14 x 0.03" PA 67  motion -4.82 E -1.26 N "/h
