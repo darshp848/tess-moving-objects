@@ -250,3 +250,18 @@ TWO PAN-STARRS NIGHTS MISSED BEFORE, written 14:34:56 UTC, before their pixels w
   Peak 4: rings.v3.skycell.2097.057.wrp.i.55873_57649 i 45 s, about MJD 55873.5772: RA 58.85877 Dec +37.97846, 1 sigma 0.06 x 0.06"
   Rule, star tie, star veto, width and fixed-place test as for the other nights. 400 shifted places. Both results are reported, whatever they are.
 RESULT (14:36:53 UTC): S17 object 2009-07-07: both images are masked at the place: no decision. Peak 4 2011-11-08: the place is 1.6" from the edge of the tile and the neighbouring tile has no image of that night: no decision.
+
+CFHT u IMAGES of the S17 object, rule written 14:37:21 UTC, before the pixels were fetched.
+  Nine public MegaCam images in u (80 s each) on five nights: 2016-11-02 (2 images), 2018-01-15 (3), 2018-01-16 (1), 2018-07-19 (1), 2018-08-11 (2). The CaHK image of 2018-12-12 is too shallow and is left out.
+  Places from s17_orbit8.json (errors below 0.1"):
+   2010838p mid about MJD 57694.32737: RA 359.56210 Dec +23.19588
+   2010839p mid about MJD 57694.32887: RA 359.56207 Dec +23.19585
+   2240141p mid about MJD 58133.25828: RA 3.69669 Dec +21.16263
+   2240142p mid about MJD 58133.26044: RA 3.69674 Dec +21.16260
+   2240153p mid about MJD 58133.27652: RA 3.69715 Dec +21.16245
+   2240391p mid about MJD 58134.24845: RA 3.72234 Dec +21.15341
+   2293209p mid about MJD 58318.52596: RA 10.34667 Dec +23.08771
+   2296378p mid about MJD 58341.55337: RA 10.15072 Dec +23.15499
+   2296379p mid about MJD 58341.55477: RA 10.15070 Dec +23.15498
+  Expected: u about 24.3 to 24.6 (g 22.9 and a colour u-g of 1.4 to 1.7). One image reaches 5 sigma near u 23.8, so S/N 2 to 3 per image and 3.5 to 4.5 for 2018-01-15. No night is expected to pass.
+  Test: the one-night stack along the orbit, each image filtered with its own star shape. S/N 5 or more inside the 95% ellipse (0.3" added), star-like, nothing fixed there (other nights of the same set or Pan-STARRS stacks). 400 shifted places. All five nights together are also given (not usable for a position).
