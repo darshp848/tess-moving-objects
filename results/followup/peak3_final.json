@@ -14,7 +14,7 @@
  },
  "position": "plain mean of code A and code B, fixed before the orbit fit",
  "time": "middle of the exposure: header DATE-OBS (= MJD-OBS) plus EXPTIME/2; MJD-END gives the same",
- "mag": "code B, PSF flux; code A aperture value kept as a check",
+ "mag": "code B PSF flux tied to Pan-STARRS1 DR2; mag_decam keeps the DECam-system value",
  "snr": "object flux divided by the scatter of injected copies",
  "colour_assumed": {
   "BP_RP": 1.2,
@@ -45,13 +45,6 @@
     0.013,
     0.013
    ],
-   "mag": 21.39,
-   "mag_err": 0.08,
-   "mag_aperture_codeA": 21.51,
-   "mag_aperture_err": 0.1,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 45,
-   "mag_star_scatter": 0.012,
    "snr": 14.5,
    "fwhm_arcsec": 1.09,
    "n_gaia_codeA": 38,
@@ -94,7 +87,21 @@
    "residual_sigma": [
     -0.68,
     0.55
-   ]
+   ],
+   "mag_decam": 21.39,
+   "mag_decam_err": 0.08,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 45,
+   "mag_decam_star_scatter": 0.012,
+   "mag_decam_aperture_codeA": 21.51,
+   "mag_decam_aperture_err": 0.1,
+   "mag": 21.5,
+   "mag_err": 0.08,
+   "band_code": "Pz",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 12,
+   "mag_star_scatter": 0.057,
+   "mag_check_colour_fit": 21.49
   },
   {
    "image": "c4d_170329_051349",
@@ -120,13 +127,6 @@
     0.015,
     0.021
    ],
-   "mag": 23.28,
-   "mag_err": 0.18,
-   "mag_aperture_codeA": 23.48,
-   "mag_aperture_err": 0.23,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 42,
-   "mag_star_scatter": 0.014,
    "snr": 6.0,
    "fwhm_arcsec": 1.45,
    "n_gaia_codeA": 51,
@@ -169,7 +169,21 @@
    "residual_sigma": [
     1.6,
     -0.22
-   ]
+   ],
+   "mag_decam": 23.28,
+   "mag_decam_err": 0.18,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 42,
+   "mag_decam_star_scatter": 0.014,
+   "mag_decam_aperture_codeA": 23.48,
+   "mag_decam_aperture_err": 0.23,
+   "mag": 23.24,
+   "mag_err": 0.18,
+   "band_code": "Pg",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 11,
+   "mag_star_scatter": 0.018,
+   "mag_check_colour_fit": 23.25
   },
   {
    "image": "c4d_170329_051504",
@@ -195,13 +209,6 @@
     0.013,
     0.013
    ],
-   "mag": 22.29,
-   "mag_err": 0.1,
-   "mag_aperture_codeA": 22.26,
-   "mag_aperture_err": 0.12,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 60,
-   "mag_star_scatter": 0.014,
    "snr": 10.5,
    "fwhm_arcsec": 1.15,
    "n_gaia_codeA": 59,
@@ -244,7 +251,21 @@
    "residual_sigma": [
     -1.41,
     -1.23
-   ]
+   ],
+   "mag_decam": 22.29,
+   "mag_decam_err": 0.1,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 60,
+   "mag_decam_star_scatter": 0.014,
+   "mag_decam_aperture_codeA": 22.26,
+   "mag_decam_aperture_err": 0.12,
+   "mag": 22.45,
+   "mag_err": 0.11,
+   "band_code": "Pr",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 14,
+   "mag_star_scatter": 0.065,
+   "mag_check_colour_fit": 22.43
   },
   {
    "image": "c4d_170522_013310",
@@ -270,13 +291,6 @@
     0.011,
     0.016
    ],
-   "mag": 23.25,
-   "mag_err": 0.14,
-   "mag_aperture_codeA": 23.08,
-   "mag_aperture_err": 0.16,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 41,
-   "mag_star_scatter": 0.008,
    "snr": 7.6,
    "fwhm_arcsec": 1.49,
    "n_gaia_codeA": 52,
@@ -319,7 +333,21 @@
    "residual_sigma": [
     1.49,
     -0.27
-   ]
+   ],
+   "mag_decam": 23.25,
+   "mag_decam_err": 0.14,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 41,
+   "mag_decam_star_scatter": 0.008,
+   "mag_decam_aperture_codeA": 23.08,
+   "mag_decam_aperture_err": 0.16,
+   "mag": 23.22,
+   "mag_err": 0.15,
+   "band_code": "Pg",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 11,
+   "mag_star_scatter": 0.025,
+   "mag_check_colour_fit": 23.22
   },
   {
    "image": "c4d_180214_080406",
@@ -345,13 +373,6 @@
     0.012,
     0.012
    ],
-   "mag": 22.18,
-   "mag_err": 0.08,
-   "mag_aperture_codeA": 22.28,
-   "mag_aperture_err": 0.1,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 71,
-   "mag_star_scatter": 0.013,
    "snr": 14.7,
    "fwhm_arcsec": 1.03,
    "n_gaia_codeA": 66,
@@ -394,7 +415,21 @@
    "residual_sigma": [
     0.22,
     0.7
-   ]
+   ],
+   "mag_decam": 22.18,
+   "mag_decam_err": 0.08,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 71,
+   "mag_decam_star_scatter": 0.013,
+   "mag_decam_aperture_codeA": 22.28,
+   "mag_decam_aperture_err": 0.1,
+   "mag": 22.33,
+   "mag_err": 0.08,
+   "band_code": "Pr",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 17,
+   "mag_star_scatter": 0.068,
+   "mag_check_colour_fit": 22.31
   },
   {
    "image": "c4d_180314_062626",
@@ -420,13 +455,6 @@
     0.014,
     0.021
    ],
-   "mag": 22.39,
-   "mag_err": 0.11,
-   "mag_aperture_codeA": 22.37,
-   "mag_aperture_err": 0.13,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 70,
-   "mag_star_scatter": 0.014,
    "snr": 9.8,
    "fwhm_arcsec": 1.33,
    "n_gaia_codeA": 60,
@@ -469,7 +497,21 @@
    "residual_sigma": [
     1.15,
     0.69
-   ]
+   ],
+   "mag_decam": 22.39,
+   "mag_decam_err": 0.11,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 70,
+   "mag_decam_star_scatter": 0.014,
+   "mag_decam_aperture_codeA": 22.37,
+   "mag_decam_aperture_err": 0.13,
+   "mag": 22.5,
+   "mag_err": 0.11,
+   "band_code": "Pr",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 12,
+   "mag_star_scatter": 0.018,
+   "mag_check_colour_fit": 22.53
   },
   {
    "image": "c4d_180314_062753",
@@ -495,13 +537,6 @@
     0.018,
     0.022
    ],
-   "mag": 23.13,
-   "mag_err": 0.15,
-   "mag_aperture_codeA": 23.23,
-   "mag_aperture_err": 0.18,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 43,
-   "mag_star_scatter": 0.017,
    "snr": 7.5,
    "fwhm_arcsec": 1.59,
    "n_gaia_codeA": 58,
@@ -544,7 +579,21 @@
    "residual_sigma": [
     -0.25,
     -0.43
-   ]
+   ],
+   "mag_decam": 23.13,
+   "mag_decam_err": 0.15,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 43,
+   "mag_decam_star_scatter": 0.017,
+   "mag_decam_aperture_codeA": 23.23,
+   "mag_decam_aperture_err": 0.18,
+   "mag": 23.08,
+   "mag_err": 0.15,
+   "band_code": "Pg",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 10,
+   "mag_star_scatter": 0.017,
+   "mag_check_colour_fit": 23.09
   },
   {
    "image": "c4d_210220_090216",
@@ -570,13 +619,6 @@
     0.011,
     0.011
    ],
-   "mag": 21.76,
-   "mag_err": 0.06,
-   "mag_aperture_codeA": 21.67,
-   "mag_aperture_err": 0.06,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 66,
-   "mag_star_scatter": 0.008,
    "snr": 20.4,
    "fwhm_arcsec": 1.06,
    "n_gaia_codeA": 64,
@@ -619,7 +661,21 @@
    "residual_sigma": [
     0.32,
     0.07
-   ]
+   ],
+   "mag_decam": 21.76,
+   "mag_decam_err": 0.06,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 66,
+   "mag_decam_star_scatter": 0.008,
+   "mag_decam_aperture_codeA": 21.67,
+   "mag_decam_aperture_err": 0.06,
+   "mag": 21.87,
+   "mag_err": 0.06,
+   "band_code": "Pi",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 14,
+   "mag_star_scatter": 0.067,
+   "mag_check_colour_fit": 21.86
   },
   {
    "image": "c4d_210601_010217",
@@ -645,13 +701,6 @@
     0.011,
     0.011
    ],
-   "mag": 21.85,
-   "mag_err": 0.07,
-   "mag_aperture_codeA": 21.79,
-   "mag_aperture_err": 0.08,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 72,
-   "mag_star_scatter": 0.009,
    "snr": 15.6,
    "fwhm_arcsec": 1.3,
    "n_gaia_codeA": 67,
@@ -694,7 +743,21 @@
    "residual_sigma": [
     -0.34,
     -0.23
-   ]
+   ],
+   "mag_decam": 21.85,
+   "mag_decam_err": 0.07,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 72,
+   "mag_decam_star_scatter": 0.009,
+   "mag_decam_aperture_codeA": 21.79,
+   "mag_decam_aperture_err": 0.08,
+   "mag": 21.94,
+   "mag_err": 0.07,
+   "band_code": "Pi",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 17,
+   "mag_star_scatter": 0.046,
+   "mag_check_colour_fit": 21.96
   },
   {
    "image": "c4d_210601_010557",
@@ -720,13 +783,6 @@
     0.013,
     0.013
    ],
-   "mag": 21.75,
-   "mag_err": 0.08,
-   "mag_aperture_codeA": 21.72,
-   "mag_aperture_err": 0.1,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 72,
-   "mag_star_scatter": 0.007,
    "snr": 14.8,
    "fwhm_arcsec": 1.55,
    "n_gaia_codeA": 58,
@@ -769,7 +825,21 @@
    "residual_sigma": [
     -0.62,
     -0.66
-   ]
+   ],
+   "mag_decam": 21.75,
+   "mag_decam_err": 0.08,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 72,
+   "mag_decam_star_scatter": 0.007,
+   "mag_decam_aperture_codeA": 21.72,
+   "mag_decam_aperture_err": 0.1,
+   "mag": 21.87,
+   "mag_err": 0.08,
+   "band_code": "Pi",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 15,
+   "mag_star_scatter": 0.062,
+   "mag_check_colour_fit": 21.86
   },
   {
    "image": "c4d_240401_041621",
@@ -795,13 +865,6 @@
     0.013,
     0.013
    ],
-   "mag": 21.47,
-   "mag_err": 0.07,
-   "mag_aperture_codeA": 21.49,
-   "mag_aperture_err": 0.08,
-   "mag_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
-   "mag_n_stars": 79,
-   "mag_star_scatter": 0.012,
    "snr": 16.3,
    "fwhm_arcsec": 1.23,
    "n_gaia_codeA": 72,
@@ -844,7 +907,21 @@
    "residual_sigma": [
     0.02,
     0.16
-   ]
+   ],
+   "mag_decam": 21.47,
+   "mag_decam_err": 0.07,
+   "mag_decam_system": "AB, DECam natural system, Legacy Surveys DR10 PSF stars",
+   "mag_decam_n_stars": 79,
+   "mag_decam_star_scatter": 0.012,
+   "mag_decam_aperture_codeA": 21.49,
+   "mag_decam_aperture_err": 0.08,
+   "mag": 21.59,
+   "mag_err": 0.07,
+   "band_code": "Pi",
+   "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+   "mag_n_stars": 16,
+   "mag_star_scatter": 0.079,
+   "mag_check_colour_fit": 21.57
   }
  ],
  "orbit": {
@@ -1133,5 +1210,312 @@
    ]
   }
  ],
- "second_exposures": "none covers the place on the five single-image nights; see peak3_final.md"
+ "second_exposures": "none covers the place on the five single-image nights; see peak3_final.md",
+ "magnitudes_updated_utc": "2026-12-24T13:01Z",
+ "image_2025_06_01": {
+  "verdict": "no decision (S/N below 5 by every measure; image too shallow to fail)",
+  "used_in_final_orbit": false,
+  "image": "c4d_250601_032153",
+  "expnum": 1392531,
+  "ccd": "S19",
+  "ccdnum": 18,
+  "obscode": "W84",
+  "filter": "r",
+  "utc_mid": "2025-06-01T03:22:38.091",
+  "mjd_mid_utc": 60827.14071865,
+  "exptime_s": 90,
+  "ra_deg": 204.1614352,
+  "dec_deg": 20.273455,
+  "sigma_ra_cosdec_arcsec": 0.111,
+  "sigma_dec_arcsec": 0.109,
+  "snr_psf_fit": 4.67,
+  "snr_best_within_0p5arcsec": 4.62,
+  "snr_at_rule_place": 4.2,
+  "snr_from_copies": 4.99,
+  "mag_decam": 22.2,
+  "mag_decam_err": 0.22,
+  "limit_5sigma_r_decam": [
+   22.14,
+   22.25
+  ],
+  "fwhm_arcsec": 0.85,
+  "zero_point_loss_mag": 1.3,
+  "n_gaia_codeA": 72,
+  "n_gaia_codeB": 59,
+  "A_minus_B_arcsec": [
+   -0.019,
+   0.01
+  ],
+  "predicted_from_11_images": {
+   "ra_deg": 204.1613443,
+   "dec_deg": 20.2734523,
+   "sigma_E_N_arcsec": [
+    0.047,
+    0.035
+   ]
+  },
+  "measured_minus_predicted_E_N_arcsec": [
+   0.307,
+   0.009
+  ],
+  "in_sigma": [
+   2.55,
+   0.08
+  ],
+  "chance_of_offset": 0.038,
+  "shifted_places": {
+   "n": 50,
+   "at_or_above_5": 0,
+   "at_or_above_4": 0,
+   "largest": 3.9,
+   "further_100_at_or_above_4": 0
+  },
+  "width_px": 1.45,
+  "width_of_copies_95pct_px": [
+   0.81,
+   1.51
+  ],
+  "other_nights": [
+   {
+    "image": "c4d_150417_044919",
+    "chip": "433285-S16",
+    "filter": "g",
+    "exptime": 84.0,
+    "snr_at_place": 0.3,
+    "snr_max_within_0p5arcsec": 0.9
+   },
+   {
+    "image": "c4d_170718_235546",
+    "chip": "659878-S15",
+    "filter": "g",
+    "exptime": 166.0,
+    "snr_at_place": 0.7,
+    "snr_max_within_0p5arcsec": 1.8
+   },
+   {
+    "image": "c4d_180315_074519",
+    "chip": "730546-S14",
+    "filter": "g",
+    "exptime": 160.0,
+    "snr_at_place": 1.0,
+    "snr_max_within_0p5arcsec": 2.8
+   },
+   {
+    "image": "c4d_190305_065132",
+    "chip": "830072-S16",
+    "filter": "g",
+    "exptime": 91.0,
+    "snr_at_place": -1.1,
+    "snr_max_within_0p5arcsec": 0.3
+   },
+   {
+    "image": "c4d_150417_045052",
+    "chip": "433286-S16",
+    "filter": "r",
+    "exptime": 66.0,
+    "snr_at_place": 0.0,
+    "snr_max_within_0p5arcsec": 0.7
+   },
+   {
+    "image": "c4d_170401_060736",
+    "chip": "636008-S15",
+    "filter": "r",
+    "exptime": 56.0,
+    "snr_at_place": -1.0,
+    "snr_max_within_0p5arcsec": 0.2
+   },
+   {
+    "image": "c4d_180316_072542",
+    "chip": "730885-S14",
+    "filter": "r",
+    "exptime": 51.0,
+    "snr_at_place": -0.8,
+    "snr_max_within_0p5arcsec": 0.0
+   },
+   {
+    "image": "c4d_210220_092012",
+    "chip": "966803-S16",
+    "filter": "i",
+    "exptime": 75.0,
+    "snr_at_place": 0.3,
+    "snr_max_within_0p5arcsec": 1.6
+   },
+   {
+    "image": "c4d_150408_051658",
+    "chip": "430430-S16",
+    "filter": "z",
+    "exptime": 93.0,
+    "snr_at_place": 0.6,
+    "snr_max_within_0p5arcsec": 1.2
+   },
+   {
+    "image": "c4d_150412_044238",
+    "chip": "432074-S15",
+    "filter": "z",
+    "exptime": 80.0,
+    "snr_at_place": 0.2,
+    "snr_max_within_0p5arcsec": 1.1
+   },
+   {
+    "image": "c4d_170505_022305",
+    "chip": "647383-S14",
+    "filter": "z",
+    "exptime": 119.0,
+    "snr_at_place": -0.1,
+    "snr_max_within_0p5arcsec": 1.1
+   },
+   {
+    "image": "c4d_190205_090006",
+    "chip": "819925-S14",
+    "filter": "z",
+    "exptime": 188.0,
+    "snr_at_place": -1.0,
+    "snr_max_within_0p5arcsec": 0.3
+   }
+  ],
+  "mag": 22.34,
+  "mag_err": 0.22,
+  "band_code": "Pr",
+  "mag_system": "Pan-STARRS1 (AB), DR2 mean PSF magnitudes, stars with PS1 g-r 0.70 to 1.20 on the same chip",
+  "mag_n_stars": 13,
+  "mag_star_scatter": 0.064,
+  "mag_check_colour_fit": 22.32
+ },
+ "orbit_12_images_test_only": {
+  "elements_heliocentric": {
+   "a": 45.6875473,
+   "e": 0.1636337,
+   "i": 27.877844,
+   "q": 38.2115255,
+   "node": 98.645028,
+   "peri": 159.5793698,
+   "M": -53.7547722,
+   "Tp_jd": 2475783.87,
+   "r": 42.1818695
+  },
+  "formal_sigma": {
+   "a": 0.00103,
+   "e": 2.21e-05,
+   "i": 4.51e-06,
+   "q": 0.000953,
+   "node": 0.000146,
+   "peri": 0.00604,
+   "M": 0.00503,
+   "Tp_jd": 1.07,
+   "r": 0.000212
+  },
+  "barycentric_icrf_state_au_auday": [
+   -36.98352165322994,
+   -12.236408219410729,
+   16.188551060553053,
+   0.0007036090759376406,
+   -0.002369460596347436,
+   -0.0012031438906492458
+  ],
+  "covariance": [
+   [
+    3.5163517950509044e-08,
+    1.2015992845274046e-08,
+    -1.5695994994803812e-08,
+    8.131869263172029e-13,
+    2.6787677172998413e-12,
+    4.707435192008191e-13
+   ],
+   [
+    1.2015992845273884e-08,
+    4.121229850642163e-09,
+    -5.362166547482947e-09,
+    4.1000624321449834e-13,
+    9.625641826492207e-13,
+    1.0245239184645296e-13
+   ],
+   [
+    -1.569599499480388e-08,
+    -5.362166547483042e-09,
+    7.01614723395143e-09,
+    -3.1374408984638335e-13,
+    -1.1786666487413e-12,
+    -2.3221609213250845e-13
+   ],
+   [
+    8.131869263141916e-13,
+    4.1000624321346936e-13,
+    -3.1374408984503424e-13,
+    2.5655184079533183e-15,
+    9.56212402192688e-16,
+    -1.110642585639556e-15
+   ],
+   [
+    2.6787677172986813e-12,
+    9.625641826488346e-13,
+    -1.1786666487407752e-12,
+    9.562124021928909e-16,
+    5.290708773067465e-16,
+    -3.5946812965735146e-16
+   ],
+   [
+    4.707435192021408e-13,
+    1.0245239184691131e-13,
+    -2.32216092133107e-13,
+    -1.110642585639485e-15,
+    -3.594681296572346e-16,
+    5.111668984476606e-16
+   ]
+  ],
+  "epoch_jd_tdb": 2458941.25,
+  "chi2": 19.18,
+  "numbers": 24,
+  "parameters": 6,
+  "p": 0.38,
+  "residual_E_N_arcsec": [
+   [
+    -0.029,
+    0.028
+   ],
+   [
+    0.169,
+    -0.014
+   ],
+   [
+    -0.075,
+    -0.055
+   ],
+   [
+    0.127,
+    -0.022
+   ],
+   [
+    0.015,
+    0.022
+   ],
+   [
+    0.1,
+    0.056
+   ],
+   [
+    -0.02,
+    -0.042
+   ],
+   [
+    0.01,
+    -0.004
+   ],
+   [
+    -0.025,
+    -0.013
+   ],
+   [
+    -0.048,
+    -0.043
+   ],
+   [
+    -0.034,
+    0.011
+   ],
+   [
+    0.253,
+    0.022
+   ]
+  ]
+ }
 }

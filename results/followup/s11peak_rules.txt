@@ -1,0 +1,20 @@
+S11 1-4 peak (x 973.41, y 1831.58). Rules, written before any ground pixel was opened.
+Thu Dec 24 12:57:27 UTC 2026: RULE 1. No image list below had been opened as pixels at this time. Lists: IRSA, CADC SSOIS.
+Finding that changes the plan: IRSA lists no ZTF exposure of these fields before MJD 59240 (January 2021), so there is no ZTF stack for April to July 2019.
+Orbit used: TESS only, backward family (r 15.6 to 17.4 au, i 138 to 151). The forward family is tested by TESS itself: 10-point track, chi2 45 (12 au) to 230 (9 au) against 3.7 backward, 14 numbers.
+Expected brightness: V 20.8 +- 0.5. Allowed: g 20.2 to 22.4, r 19.6 to 21.6, i 19.3 to 21.4, z 19.0 to 21.3, u 20.8 to 24.
+Images and predicted places (centre, 95% region, offsets of its ends, motion):
+DECam 190215 g MJD 58529.3215 RA 217.0835 Dec -30.4225 95% region 12.0 x 4.3 arcmin; E -416..192 N -188..295 arcsec; motion -5.0 -2.1 arcsec/h
+DECam 190227 i MJD 58541.3918 RA 216.5457 Dec -30.5608 95% region 8.2 x 3.4 arcmin; E -278..139 N -133..219 arcsec; motion -6.8 -1.3 arcsec/h
+OmegaCAM 0313 r MJD 58555.3917 RA 215.7191 Dec -30.6415 95% region 4.9 x 2.5 arcmin; E -158..92 N -81..139 arcsec; motion -8.5 -0.4 arcsec/h
+OmegaCAM 0317 g MJD 58559.3707 RA 215.4485 Dec -30.6476 95% region 4.2 x 2.2 arcmin; E -131..81 N -69..120 arcsec; motion -9.0 -0.1 arcsec/h
+OmegaCAM 0318 g MJD 58560.3894 RA 215.3770 Dec -30.6479 95% region 4.0 x 2.1 arcmin; E -125..78 N -66..115 arcsec; motion -9.1 -0.0 arcsec/h
+OmegaCAM 0408 u MJD 58581.3467 RA 213.7373 Dec -30.5425 95% region 1.2 x 0.8 arcmin; E -37..28 N -21..38 arcsec; motion -10.9 1.5 arcsec/h
+DECam 190715 z MJD 58679.082 RA 207.1002 Dec -28.4781 95% region 9.0 x 1.8 arcmin; E -243..295 N -47..63 arcsec; motion -3.4 2.7 arcsec/h
+DECam 190814 z MJD 58709.0148 RA 206.8188 Dec -28.1069 95% region 20.1 x 2.5 arcmin; E -534..667 N -101..103 arcsec; motion 0.7 1.0 arcsec/h
+A source counts in one night if: S/N >= 5, inside the region of the 1500 allowed orbits widened by 3", star-like (width 0.75 to 1.35 of the stars), in the brightness range, and nothing at that place (1" ) in a deep catalog or in images of other nights (S/N < 3.5, at least 2 images).
+Where two exposures of one night exist (OmegaCAM, DECam July), the source must be in both and move as predicted (within 0.4").
+LINK: one orbit must fit the TESS positions (error 4" to 6" each) and the sources of at least two nights with chi2 p > 0.01. That gives "linked", not yet "confirmed".
+TEST: an orbit from TESS plus the first two nights must predict a night not used in the fit, within the 95% ellipse, S/N >= 5, empty on other nights. At least two nights beyond TESS, one of them predicted, gives "confirmed from the ground".
+CONTROL: the same link search with the predicted region moved to 50 other places in the same images. Report how many link.
+Order: smallest regions first (April, March), then February and July. A fail to find a source in an image 1 mag deeper than needed is reported as a miss.
