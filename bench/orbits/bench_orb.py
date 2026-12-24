@@ -33,7 +33,7 @@ def vec(s):
 def rough(s,seed=5):
     "a poor starting orbit: distance and speed off by about 1 percent"
     r=np.random.default_rng(seed); x=s['x'].copy(); x[:3]*=1+r.normal(0,.01); x[3:]*=1+r.normal(0,.01,3); return dict(x=x,ep=s['ep'])
-def run_fo(use,tag='a',start=None):
+def run_fo(use,tag='a',start=None,lim=None):
     H=f'/opt/b/orb/fh_{tag}'; D=f'{H}/.find_orb'
     if not os.path.isdir(D): 
         os.makedirs(D)
@@ -42,8 +42,8 @@ def run_fo(use,tag='a',start=None):
             elif f not in('covar.json','total.json','elements.txt','environ.dat'): shutil.copy('/opt/b/fohome/.find_orb/'+f,D+'/'+f)
     for f in ('covar.json','elements.txt','total.json'):
         if os.path.exists(H+'/out/'+f): os.remove(H+'/out/'+f)
-    os.makedirs(H+'/out',exist_ok=True); E=open('/home/user/bill-gray/find_orb/environ.def').read(); assert '\nPERTURBERS=0' in E; open(D+'/environ.dat','w').write(E.replace('\nPERTURBERS=0','\nPERTURBERS=7fe')); open(D+'/environ.def','w').write(E.replace('\nPERTURBERS=0','\nPERTURBERS=7fe'))
-    open(H+'/in.psv','w').write(psv(use,'TMX0001')); subprocess.run(['/opt/b/fo/find_orb/fo',H+'/in.psv','-O','out','-j']+(['-oTMX0001',vec(start)] if start else []),env=dict(HOME=H,PATH='/usr/bin:/bin'),cwd=H,capture_output=True,timeout=60)
+    os.makedirs(H+'/out',exist_ok=True); E=open('/home/user/bill-gray/find_orb/environ.def').read(); assert '\nPERTURBERS=0' in E; open(D+'/environ.dat','w').write(E.replace('\nPERTURBERS=0','\nPERTURBERS=7fe').replace('REJECTION_LIMIT=3',f'REJECTION_LIMIT={lim or 3}')); open(D+'/environ.def','w').write(E.replace('\nPERTURBERS=0','\nPERTURBERS=7fe'))
+    open(H+'/in.psv','w').write(psv(use,'TMX0001')); subprocess.run(['/opt/b/fo/find_orb/fo',H+'/in.psv','-O','out','-j']+(['-y6'] if lim else [])+(['-oTMX0001',vec(start)] if start else []),env=dict(HOME=H,PATH='/usr/bin:/bin'),cwd=H,capture_output=True,timeout=60)
     q=json.load(open(H+'/out/covar.json')); T=json.load(open(H+'/out/total.json')); T=next(iter(T['objects'].values())); C=np.array(q['covar']); ep=q['epoch']; B=np.zeros((6,6)); B[:3,:3]=RX; B[3:,3:]=RX
     # final state: heliocentric equatorial vector in elements.txt (covar.json holds an earlier step), carried to the covariance's epoch
     L=open(H+'/out/elements.txt').read().splitlines(); i=[k for k,l in enumerate(L) if 'State vector (heliocentric equatorial' in l][0]; e0=float(T['elements']['epoch']); f=lambda l:[float(z) for z in l[1:].split()[:3]]

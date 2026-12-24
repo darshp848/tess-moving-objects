@@ -1,0 +1,302 @@
+{
+ "left_O1": {
+  "in68": 0.647,
+  "in68_range": [
+   0.547,
+   0.74
+  ],
+  "in95": 0.929,
+  "in95_range": [
+   0.884,
+   0.973
+  ],
+  "arcs": 69,
+  "dates": 637,
+  "median_miss": 0.4142,
+  "p90_miss": 7.194
+ },
+ "left_LA": {
+  "in68": 0.647,
+  "in68_range": [
+   0.547,
+   0.74
+  ],
+  "in95": 0.929,
+  "in95_range": [
+   0.884,
+   0.973
+  ],
+  "arcs": 69,
+  "dates": 637,
+  "median_miss": 0.4142,
+  "p90_miss": 7.195
+ },
+ "left_FO": {
+  "in68": 0.898,
+  "in68_range": [
+   0.841,
+   0.949
+  ],
+  "in95": 0.978,
+  "in95_range": [
+   0.948,
+   1.0
+  ],
+  "arcs": 69,
+  "dates": 637,
+  "median_miss": 0.4139,
+  "p90_miss": 7.002
+ },
+ "left_FO_without_its_factor": {
+  "in68": 0.641,
+  "in68_range": [
+   0.542,
+   0.738
+  ],
+  "in95": 0.926,
+  "in95_range": [
+   0.882,
+   0.968
+  ],
+  "arcs": 69,
+  "dates": 637,
+  "median_miss": 0.4139,
+  "p90_miss": 7.002
+ },
+ "left_O2_own_arcs": {
+  "in68": 0.638,
+  "in95": 0.915,
+  "arcs": 23,
+  "dates": 213,
+  "median_miss": 0.3437,
+  "p90_miss": 6.785
+ },
+ "left_LK_own_arcs": {
+  "in68": 0.647,
+  "in95": 0.929,
+  "arcs": 69,
+  "dates": 637,
+  "median_miss": 0.4141,
+  "p90_miss": 7.172
+ },
+ "fut_O1": {
+  "in68": 0.778,
+  "in68_range": [
+   NaN,
+   NaN
+  ],
+  "in95": 1.0,
+  "in95_range": [
+   NaN,
+   NaN
+  ],
+  "arcs": 12,
+  "dates": 36,
+  "median_miss": 18.4454,
+  "p90_miss": 484.809
+ },
+ "fut_LA": {
+  "in68": 0.778,
+  "in68_range": [
+   NaN,
+   NaN
+  ],
+  "in95": 1.0,
+  "in95_range": [
+   NaN,
+   NaN
+  ],
+  "arcs": 12,
+  "dates": 36,
+  "median_miss": 18.4458,
+  "p90_miss": 484.81
+ },
+ "fut_FO": {
+  "in68": 0.833,
+  "in68_range": [
+   NaN,
+   NaN
+  ],
+  "in95": 1.0,
+  "in95_range": [
+   NaN,
+   NaN
+  ],
+  "arcs": 12,
+  "dates": 36,
+  "median_miss": 16.7692,
+  "p90_miss": 482.418
+ },
+ "fut_FO_without_its_factor": {
+  "in68": 0.833,
+  "in68_range": [
+   NaN,
+   NaN
+  ],
+  "in95": 1.0,
+  "in95_range": [
+   NaN,
+   NaN
+  ],
+  "arcs": 12,
+  "dates": 36,
+  "median_miss": 16.7692,
+  "p90_miss": 482.418
+ },
+ "fut_O2_own_arcs": {
+  "in68": 0.833,
+  "in95": 1.0,
+  "arcs": 4,
+  "dates": 12,
+  "median_miss": 56.0331,
+  "p90_miss": 396.837
+ },
+ "fut_LK_own_arcs": {
+  "in68": 0.778,
+  "in95": 1.0,
+  "arcs": 12,
+  "dates": 36,
+  "median_miss": 18.4563,
+  "p90_miss": 486.05
+ },
+ "left_O1_arcL": {
+  "in68": 0.632,
+  "in95": 0.908,
+  "arcs": 18,
+  "dates": 163,
+  "median_miss": 0.0653,
+  "p90_miss": 0.097
+ },
+ "left_LA_arcL": {
+  "in68": 0.632,
+  "in95": 0.908,
+  "arcs": 18,
+  "dates": 163,
+  "median_miss": 0.0653,
+  "p90_miss": 0.097
+ },
+ "left_FO_arcL": {
+  "in68": 0.84,
+  "in95": 0.975,
+  "arcs": 18,
+  "dates": 163,
+  "median_miss": 0.0646,
+  "p90_miss": 0.097
+ },
+ "left_O1_arcM": {
+  "in68": 0.723,
+  "in95": 0.946,
+  "arcs": 24,
+  "dates": 224,
+  "median_miss": 0.3694,
+  "p90_miss": 1.674
+ },
+ "left_LA_arcM": {
+  "in68": 0.723,
+  "in95": 0.946,
+  "arcs": 24,
+  "dates": 224,
+  "median_miss": 0.3694,
+  "p90_miss": 1.674
+ },
+ "left_FO_arcM": {
+  "in68": 0.933,
+  "in95": 1.0,
+  "arcs": 24,
+  "dates": 224,
+  "median_miss": 0.369,
+  "p90_miss": 1.609
+ },
+ "left_O1_arcS": {
+  "in68": 0.588,
+  "in95": 0.928,
+  "arcs": 27,
+  "dates": 250,
+  "median_miss": 3.4824,
+  "p90_miss": 24.167
+ },
+ "left_LA_arcS": {
+  "in68": 0.588,
+  "in95": 0.928,
+  "arcs": 27,
+  "dates": 250,
+  "median_miss": 3.4825,
+  "p90_miss": 24.163
+ },
+ "left_FO_arcS": {
+  "in68": 0.904,
+  "in95": 0.96,
+  "arcs": 27,
+  "dates": 250,
+  "median_miss": 3.5008,
+  "p90_miss": 24.25
+ },
+ "count_O1": {
+  "arcs": 69,
+  "failed": [],
+  "how": {
+   "auto": 69
+  },
+  "redchi2": 0.971
+ },
+ "count_O2": {
+  "arcs": 23,
+  "failed": [],
+  "how": {
+   "auto": 23
+  },
+  "redchi2": 1.093
+ },
+ "count_LA": {
+  "arcs": 69,
+  "failed": [],
+  "how": {
+   "auto": 56,
+   "started": 13
+  },
+  "redchi2": 0.971
+ },
+ "count_LK": {
+  "arcs": 69,
+  "failed": [],
+  "how": {
+   "auto": 54,
+   "started": 15
+  },
+  "redchi2": 0.971
+ },
+ "count_FO": {
+  "arcs": 69,
+  "failed": [],
+  "how": {
+   "started 1.0": 1,
+   "auto": 59,
+   "no outlier cut": 9
+  },
+  "redchi2": 0.972
+ },
+ "paired_miss_O2_over_O1": [
+  1.0,
+  1.0,
+  1.0,
+  23
+ ],
+ "paired_miss_LA_over_O1": [
+  1.0,
+  1.0,
+  1.0004,
+  69
+ ],
+ "paired_miss_LK_over_O1": [
+  1.0,
+  0.9908,
+  1.0028,
+  69
+ ],
+ "paired_miss_FO_over_O1": [
+  1.0064,
+  0.9131,
+  1.0328,
+  69
+ ]
+}

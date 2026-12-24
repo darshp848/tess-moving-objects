@@ -4,26 +4,35 @@ rng=np.random.default_rng(1); out={}
 def ci(k,n): 
     from scipy.stats import beta; return [round(float(beta.ppf(.025,k,n-k+1)) if k else 0,3),round(float(beta.ppf(.975,k+1,n-k)) if k<n else 1,3)]
 for part in sys.argv[1:]:
-    R=json.load(open(f'res_{part}.json')); T={}
+    R=json.load(open(f'res_{part}.json')); T={}; J={r['id']:rng.random((200,2)) for r in R}
+    good=lambda r,n:n in r['res'] and 'fail' not in r['res'][n]
+    base=[r for r in R if all(good(r,n) for n in('O1','LA','FO'))]; des=sorted({r['des'] for r in base}); ix={d:[i for i,r in enumerate(base) if r['des']==d] for d in des}; draws=[np.concatenate([ix[d] for d in rng.choice(des,len(des))]) for _ in range(1000)]
+    def stat(n,which,rows,scale=False):
+        q=[]
+        for r in rows:
+            s=r['res'][n]; u=np.array(r['u']); idx=range(r['nleft']) if which=='left' else range(r['nleft'],len(r['t'])); i=[k for k in idx if part=='c' or max(u[k])<.6]; m=np.array(s['m2'])[i]*(s['S'] if scale else 1); d=np.hypot(*np.array(s['d']).T)[i] if i else np.array([])
+            q.append((m,d))
+        def share(I,lim): w=np.concatenate([q[i][0] for i in I]); return (w<lim).mean()
+        A=range(len(rows)); o={}
+        for nm,l in (('in68',2.2789),('in95',5.9915)):
+            o[nm]=round(float(share(A,l)),3)
+            if rows is base: o[nm+'_range']=np.nanpercentile([share(I,l) for I in draws],[2.5,97.5]).round(3).tolist()
+        D=[np.median(d) for m,d in q if len(d)]; o.update(arcs=len(D),dates=int(sum(len(m) for m,d in q)),median_miss=round(float(np.median(D)),4),p90_miss=round(float(np.percentile(D,90)),3)); return o
+    for w in ('left','fut'):
+        for n in ('O1','LA','FO'): T[f'{w}_{n}']=stat(n,w,base)
+        T[f'{w}_FO_without_its_factor']=stat('FO',w,base,True)
+        for n in ('O2','LK'):
+            z=[r for r in base if good(r,n)]
+            if len(z)>5: T[f'{w}_{n}_own_arcs']=stat(n,w,z)
+    for arc in 'LMS':
+        for n in ('O1','LA','FO'): T[f'left_{n}_arc{arc}']=stat(n,'left',[r for r in base if r['arc']==arc])
     for n in ('O1','O2','LA','LK','FO'):
-        ok=[r for r in R if n in r['res'] and 'fail' not in r['res'][n]]; bad=[(r['id'],r['res'][n]['fail']) for r in R if n in r['res'] and 'fail' in r['res'][n]]
-        if not ok: print(part,n,'none',bad[:3]); continue
-        for lab,sel in dict(left=lambda r:range(r['nleft']),fut=lambda r:range(r['nleft'],len(r['t']))).items():
-            D=[];M=[];W=[]
-            for r in ok:
-                s=r['res'][n]; d=np.hypot(*np.array(s['d']).T); u=np.array(r['u']); i=[k for k in sel(r) if part=='c' or max(u[k])<.6]
-                if not i: continue
-                D.append(np.median(d[i])); m=np.array(s['m2'])[i]; j=rng.choice(len(i)); M.append(m[j]); W.append(m)
-            M=np.array(M); w=np.concatenate(W); k68,k95=int((M<2.2789).sum()),int((M<5.9915).sum()); N=len(M)
-            T[n+'_'+lab]=dict(arcs=N,failed=len(bad),median_miss=round(float(np.median(D)),4),p90=round(float(np.percentile(D,90)),3),in68=round(k68/N,3),ci68=ci(k68,N),in95=round(k95/N,3),ci95=ci(k95,N),all68=round(float((w<2.2789).mean()),3),all95=round(float((w<5.9915).mean()),3))
-        T[n+'_fail']=bad; X=[r['res'][n]['chi2']/(2*r['nobs']-6) for r in ok]; T[n+'_redchi2']=round(float(np.median(X)),3); T[n+'_sec']=round(float(np.median([r['res'][n]['sec'] for r in ok])),1)
-    # paired: miss at left nights, other / O1
+        z=[r for r in R if n in r['res']]; T['count_'+n]=dict(arcs=len(z),failed=[(r['id'],r['res'][n]['fail'][:70]) for r in z if 'fail' in r['res'][n]],how={h:sum(r['res'][n].get('how')==h for r in z) for h in {r['res'][n].get('how') for r in z}},redchi2=round(float(np.median([r['res'][n]['chi2']/(2*r['nobs']-6) for r in z if 'fail' not in r['res'][n]])),3) if z else None)
     for n in ('O2','LA','LK','FO'):
-        q=[(np.median(np.hypot(*np.array(r['res'][n]['d'])[:r['nleft']].T)),np.median(np.hypot(*np.array(r['res']['O1']['d'])[:r['nleft']].T)),r['des']) for r in R if r['nleft'] and all(a in r['res'] and 'fail' not in r['res'][a] for a in ('O1',n))]
-        if len(q)<5: continue
-        a=np.array([x[:2] for x in q]); des=sorted({x[2] for x in q}); ix={d:[i for i,x in enumerate(q) if x[2]==d] for d in des}
-        B=[]
-        for _ in range(2000): I=np.concatenate([ix[d] for d in rng.choice(des,len(des))]); B.append(np.median(a[I,0])/np.median(a[I,1]))
-        T['ratio_'+n+'_over_O1']=[round(float(np.median(a[:,0])/np.median(a[:,1])),4)]+np.percentile(B,[2.5,97.5]).round(4).tolist()+[len(q)]
+        z=[(i,r) for i,r in enumerate(R) if r['nleft'] and good(r,'O1') and good(r,n)]
+        if len(z)<5: continue
+        md=lambda r,n:np.median(np.hypot(*np.array(r['res'][n]['d'])[:r['nleft']].T)); a=np.array([[md(r,n),md(r,'O1')] for i,r in z]); ds=sorted({r['des'] for i,r in z}); iy={d:[k for k,(i,r) in enumerate(z) if r['des']==d] for d in ds}; B=[]
+        for _ in range(2000): I=np.concatenate([iy[d] for d in rng.choice(ds,len(ds))]); B.append(np.median(a[I,0])/np.median(a[I,1]))
+        T['paired_miss_'+n+'_over_O1']=[round(float(np.median(a[:,0])/np.median(a[:,1])),4)]+np.percentile(B,[2.5,97.5]).round(4).tolist()+[len(z)]
     out[part]=T; print(part); [print('  ',k,v) for k,v in T.items()]
-json.dump(out,open('ana.json','w'),indent=1)
+    json.dump(T,open(f'ana_{part}.json','w'),indent=1)

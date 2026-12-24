@@ -1,0 +1,277 @@
+{
+ "left_O1": {
+  "in68": 0.636,
+  "in68_range": [
+   0.592,
+   0.688
+  ],
+  "in95": 0.946,
+  "in95_range": [
+   0.894,
+   0.987
+  ],
+  "arcs": 138,
+  "dates": 1436,
+  "median_miss": 0.2276,
+  "p90_miss": 6.312
+ },
+ "left_LA": {
+  "in68": 0.636,
+  "in68_range": [
+   0.592,
+   0.688
+  ],
+  "in95": 0.946,
+  "in95_range": [
+   0.894,
+   0.989
+  ],
+  "arcs": 138,
+  "dates": 1436,
+  "median_miss": 0.2277,
+  "p90_miss": 6.309
+ },
+ "left_FO": {
+  "in68": 0.841,
+  "in68_range": [
+   0.776,
+   0.9
+  ],
+  "in95": 0.992,
+  "in95_range": [
+   0.974,
+   1.0
+  ],
+  "arcs": 138,
+  "dates": 1436,
+  "median_miss": 0.227,
+  "p90_miss": 6.112
+ },
+ "left_FO_without_its_factor": {
+  "in68": 0.61,
+  "in68_range": [
+   0.559,
+   0.666
+  ],
+  "in95": 0.944,
+  "in95_range": [
+   0.89,
+   0.987
+  ],
+  "arcs": 138,
+  "dates": 1436,
+  "median_miss": 0.227,
+  "p90_miss": 6.112
+ },
+ "left_O2_own_arcs": {
+  "in68": 0.629,
+  "in95": 0.976,
+  "arcs": 17,
+  "dates": 170,
+  "median_miss": 0.314,
+  "p90_miss": 1.362
+ },
+ "fut_O1": {
+  "in68": 0.597,
+  "in68_range": [
+   0.527,
+   0.671
+  ],
+  "in95": 0.947,
+  "in95_range": [
+   0.897,
+   0.988
+  ],
+  "arcs": 138,
+  "dates": 414,
+  "median_miss": 6.0522,
+  "p90_miss": 137.341
+ },
+ "fut_LA": {
+  "in68": 0.597,
+  "in68_range": [
+   0.527,
+   0.671
+  ],
+  "in95": 0.947,
+  "in95_range": [
+   0.897,
+   0.988
+  ],
+  "arcs": 138,
+  "dates": 414,
+  "median_miss": 6.0446,
+  "p90_miss": 136.976
+ },
+ "fut_FO": {
+  "in68": 0.819,
+  "in68_range": [
+   0.738,
+   0.895
+  ],
+  "in95": 0.993,
+  "in95_range": [
+   0.977,
+   1.0
+  ],
+  "arcs": 138,
+  "dates": 414,
+  "median_miss": 5.6467,
+  "p90_miss": 156.365
+ },
+ "fut_FO_without_its_factor": {
+  "in68": 0.582,
+  "in68_range": [
+   0.505,
+   0.667
+  ],
+  "in95": 0.944,
+  "in95_range": [
+   0.896,
+   0.986
+  ],
+  "arcs": 138,
+  "dates": 414,
+  "median_miss": 5.6467,
+  "p90_miss": 156.365
+ },
+ "fut_O2_own_arcs": {
+  "in68": 0.647,
+  "in95": 0.941,
+  "arcs": 17,
+  "dates": 51,
+  "median_miss": 9.6441,
+  "p90_miss": 67.568
+ },
+ "left_O1_arcL": {
+  "in68": 0.628,
+  "in95": 0.952,
+  "arcs": 36,
+  "dates": 352,
+  "median_miss": 0.037,
+  "p90_miss": 0.06
+ },
+ "left_LA_arcL": {
+  "in68": 0.628,
+  "in95": 0.952,
+  "arcs": 36,
+  "dates": 352,
+  "median_miss": 0.037,
+  "p90_miss": 0.06
+ },
+ "left_FO_arcL": {
+  "in68": 0.83,
+  "in95": 0.991,
+  "arcs": 36,
+  "dates": 352,
+  "median_miss": 0.0376,
+  "p90_miss": 0.061
+ },
+ "left_O1_arcM": {
+  "in68": 0.636,
+  "in95": 0.945,
+  "arcs": 48,
+  "dates": 508,
+  "median_miss": 0.2351,
+  "p90_miss": 1.3
+ },
+ "left_LA_arcM": {
+  "in68": 0.636,
+  "in95": 0.947,
+  "arcs": 48,
+  "dates": 508,
+  "median_miss": 0.2353,
+  "p90_miss": 1.299
+ },
+ "left_FO_arcM": {
+  "in68": 0.841,
+  "in95": 0.986,
+  "arcs": 48,
+  "dates": 508,
+  "median_miss": 0.2348,
+  "p90_miss": 1.355
+ },
+ "left_O1_arcS": {
+  "in68": 0.642,
+  "in95": 0.943,
+  "arcs": 54,
+  "dates": 576,
+  "median_miss": 1.889,
+  "p90_miss": 20.83
+ },
+ "left_LA_arcS": {
+  "in68": 0.642,
+  "in95": 0.943,
+  "arcs": 54,
+  "dates": 576,
+  "median_miss": 1.8823,
+  "p90_miss": 20.786
+ },
+ "left_FO_arcS": {
+  "in68": 0.849,
+  "in95": 0.997,
+  "arcs": 54,
+  "dates": 576,
+  "median_miss": 1.9743,
+  "p90_miss": 20.883
+ },
+ "count_O1": {
+  "arcs": 138,
+  "failed": [],
+  "how": {
+   "auto": 138
+  },
+  "redchi2": 0.928
+ },
+ "count_O2": {
+  "arcs": 17,
+  "failed": [],
+  "how": {
+   "auto": 17
+  },
+  "redchi2": 0.859
+ },
+ "count_LA": {
+  "arcs": 138,
+  "failed": [],
+  "how": {
+   "auto": 110,
+   "started": 28
+  },
+  "redchi2": 0.928
+ },
+ "count_LK": {
+  "arcs": 0,
+  "failed": [],
+  "how": {},
+  "redchi2": null
+ },
+ "count_FO": {
+  "arcs": 138,
+  "failed": [],
+  "how": {
+   "no outlier cut": 3,
+   "auto": 134,
+   "started 1.0": 1
+  },
+  "redchi2": 0.929
+ },
+ "paired_miss_O2_over_O1": [
+  1.0,
+  0.9998,
+  1.0001,
+  17
+ ],
+ "paired_miss_LA_over_O1": [
+  1.0002,
+  0.991,
+  1.0071,
+  138
+ ],
+ "paired_miss_FO_over_O1": [
+  0.9975,
+  0.9082,
+  1.0529,
+  138
+ ]
+}

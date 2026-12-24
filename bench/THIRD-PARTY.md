@@ -8,3 +8,7 @@
 | find_orb, with lunar, sat_code, jpl_eph | github.com/Bill-Gray | `dc55f7c`, `110ab53`, `2814ea0`, `a73f25e` | GPL (see each LICENSE) | orbit benchmark, separate program | Bill Gray, Project Pluto |
 | tess-trans-neptune-recoveries | github.com/oklo/tess-trans-neptune-recoveries | `54855df` | none seen | read; run only | repository owner `oklo` |
 | tess-tno-shift-stack | github.com/gastonheinz/tess-tno-shift-stack | `4842ceb` | none seen | read; run only | Gastón Heinz |
+| layup | github.com/Smithsonian/layup, PyPI | 1.1.0 | MIT | orbit benchmark; `bench/orbits/outside_check.py` calls it | M. Holman and others |
+| ASSIST, REBOUND | PyPI, inside layup | as installed by layup | GPL-3 | used by layup only; nothing copied | Holman et al. 2023; Rein & Liu 2012 |
+| JPL Horizons, JPL Small-Body Database | ssd.jpl.nasa.gov | asked 24 December 2026 | public service | outside answer | NASA/JPL |
+| Observation lists | data.minorplanetcenter.net | asked 24 December 2026 | public service | positions of known objects | Minor Planet Center and the observers |
