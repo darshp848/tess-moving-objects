@@ -1,6 +1,6 @@
 # STATUS, survey worker N (24 Dec 2026)
 
-Updated 13:47 UTC. 2 fields finished. Running S37 1-2.
+Updated 13:58 UTC. 3 fields finished. Running S43 4-3 (from the linker's list).
 
 - Fields: part C of `FIELDS.csv`, from the middle of the fields nobody had claimed when I started, then one before, one after, and so on (`ORDER-N.csv`, fixed before the first field). A free field in `NEXT-FIELDS.md` (branch `linker`) goes first.
 - Code: commit `0af6b87`, as `READY.md` names it, in a separate worktree. `search/` is not changed. Driver `tools/n/run_part.py`, tables `tools/n/status.py`.
@@ -14,6 +14,7 @@ Updated 13:47 UTC. 2 fields finished. Running S37 1-2.
 - **For sessions K and G, 13:23 UTC: S20 1-1 slow (331.0, 364.0) z 12.3 and (534.1, 725.0) z 10.6.** Both are star-like, grow steadily in both orbits, and the field has no reversed peak above 7 in the slow range. Not in the pipeline's known-object list. One sector each: peaks. I do no follow-up on them.
 - **For sessions P, F and the lead, 13:43 UTC: S34 1-4 slow shows a peak in both boxes that session P wrote for Sector 7 before this field was loaded** (`BOXES.csv`, 13:02 UTC; I started the field at 13:18). (1145.5, 1993.6) z 10.0 lies in the box of S7 1-4 slow (336, 1813) z 11.3. (1666.9, 1962.4) z 8.2 lies in the box of S7 1-4 slow (784, 1742) z 8.4. No other peak passes 7.5 in the slow list; the highest reversed peak is z 7.1. No peak of z 6.5 or more lies in the box of S7 1-4 slow (184, 1538) z 7.6, which holds all of its allowed orbits, nor in the one of S7 1-3 slow (1666, 1977), which holds 42%. The joint orbit fit has not been done here, so these are matches in place and speed, not yet links. One of the two S7 peaks may be TESS TNO-8 of Han et al. 2026 (note of worker E).
 - The five numbers under `depth.sn` in the result files are the 10, 25, 50, 75 and 90% points of the injected S/N (`search/depth.py`, line 28), not speed bins. The first version of this page had that wrong, and `STATUS-B.md` still does. The table below now uses `by_rate`, the medians by speed.
+- **For the lead and session P, 14:01 UTC: S37 1-2 fast (375.5, 1525.5), z 23.4, V about 21.6, lies in the box that session P wrote at 13:02 for the S11 1-4 fast peak (973.4, 1831.6) z 27.0.** I started the field at 13:40. RA 197.3142, Dec -30.5116 at BTJD 2319.939, 258.4 arcsec/day toward 288.2 deg, distance from TESS 17.8 au in the single-sector fit (no error given). Star-like, grows steadily in both orbits, all 8 segments positive, no reversed peak above 7.5 in the field. The joint orbit fit is the next step.
 
 ## Fields
 Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 injections in three speed bins (6 to 10, 10 to 14, 14 to 18 px/day; slow range 1 to 2.7, 2.7 to 4.3, 4.3 to 6). "V at 50%" scales the lead's full blind test on S22 1-4 to the field by that S/N, as `PROTOCOL.md` says; it is an estimate, not a blind test of this field. "Known" counts listed objects brighter than V 21.5 that are on the CCD for more than 14 days, and how many came out at z >= 7.5.
@@ -24,9 +25,11 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V = 20.5 inj
 | S20 1-1 | slow | 10 / 5 / 3 | 5 / 0 / 0 | 24 36 42 | 21.9 22.1 22.1 | 1 of 1 | 2.6 |  |
 | S34 1-4 | fast | 17 / 5 / 1 | 17 / 0 / 0 | 31 36 39 | 22.1 22.2 22.2 | 0 of 0 | 15.6 |  |
 | S34 1-4 | slow | 6 / 3 / 2 | 1 / 1 / 0 | 19 32 38 | 21.6 22.0 22.0 | 0 of 0 | 2.7 |  |
+| S37 1-2 | fast | 71 / 7 / 3 | 41 / 2 / 0 | 34 41 43 | 22.2 22.3 22.3 | 0 of 0 | 15.4 |  |
+| S37 1-2 | slow | 10 / 0 / 0 | 11 / 0 / 0 | 22 34 41 | 21.8 22.1 22.1 | 0 of 0 | 1.9 |  |
 
-- Sum, fast, 2 fields, at 6.5 / 7 / 7.5 / 8: forward 72 / 11 / 1 / 0, reversed 68 / 4 / 0 / 0
-- Sum, slow, 2 fields, at 6.5 / 7 / 7.5 / 8: forward 16 / 8 / 5 / 5, reversed 6 / 1 / 0 / 0
+- Sum, fast, 3 fields, at 6.5 / 7 / 7.5 / 8: forward 143 / 18 / 4 / 1, reversed 109 / 6 / 0 / 0
+- Sum, slow, 3 fields, at 6.5 / 7 / 7.5 / 8: forward 26 / 8 / 5 / 5, reversed 17 / 1 / 0 / 0
 
 ## Peaks at z >= 7.5
 One sector each: these are peaks. "Known" is the pipeline's own list (`search/known.py`); the full check belongs to session K (`KNOWN.csv` on `known-desk`). V assumes V - T = 0.65.
@@ -39,3 +42,6 @@ One sector each: these are peaks. "Known" is the pipeline's own list (`search/kn
 | S34 1-4 | fast | fwd | 667.0, 423.2 | 2241.41 | 14.40, 3.64 | 13.6 | 7.5 | 22.0 | 0.86 | - | Probable artefact: broad smear along the motion, uneven growth |
 | S34 1-4 | slow | fwd | 1145.5, 1993.6 | 2241.44 | 3.56, 0.20 | 42.8 | 10.0 | 22.5 | 0.69 | - |  |
 | S34 1-4 | slow | fwd | 1666.9, 1962.4 | 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | 0.82 | - | **Inside the box written by session P at 13:02** for S7 1-4 slow (784, 1742) z 8.4, speed 3.43 against 3.1 to 3.4; chance expected 0.004. Star-like, grows in both orbits. RA 115.5119, Dec +4.1602 |
+| S37 1-2 | fast | fwd | 375.5, 1525.5 | 2319.94 | -12.22, -0.99 | 17.8 | 23.4 | 21.6 | 0.93 | - | **Inside the box written by session P at 13:02** (before loading) for S11 1-4 fast (973.4, 1831.6) z 27.0; v (-12.22, -0.99) inside vx -19.3 to -11.4, vy -1.5 to -0.4. Star-like, steady growth in both orbits. RA 197.3142, Dec -30.5116, 258.4"/day toward 288.2 deg |
+| S37 1-2 | fast | fwd | 610.1, 1333.2 | 2319.94 | -16.39, -5.01 | 9.0 | 7.8 | 22.5 | 0.83 | - | Probable artefact: smeared, two of six parts carry it |
+| S37 1-2 | fast | fwd | 1393.3, 1916.7 | 2319.94 | -17.01, -1.92 | 4.1 | 7.6 | 22.8 | 0.96 | - | Weak: growth in steps, two single bins of S/N 9 and 7 |

@@ -3,5 +3,8 @@
  "s0020_1_1_slow_fwd_534_725": "**Clean point source**, grows in both orbits. RA 124.6108, Dec +45.9931, 76.1\"/day toward 287 deg. No JPL object of like speed within 0.4 deg. For session K and G",
  "s0034_1_4_slow_fwd_1146_1994": "**Inside the box written by session P at 13:02** (before loading) for S7 1-4 slow (336, 1813) z 11.3, speed 3.57 against 3.2 to 3.6; chance expected 0.008. Star-like, steady growth. Possibly TESS TNO-8 of Han et al. (worker E). RA 118.3475, Dec +3.3039",
  "s0034_1_4_slow_fwd_1667_1962": "**Inside the box written by session P at 13:02** for S7 1-4 slow (784, 1742) z 8.4, speed 3.43 against 3.1 to 3.4; chance expected 0.004. Star-like, grows in both orbits. RA 115.5119, Dec +4.1602",
- "s0034_1_4_fast_fwd_667_423": "Probable artefact: broad smear along the motion, uneven growth"
+ "s0034_1_4_fast_fwd_667_423": "Probable artefact: broad smear along the motion, uneven growth",
+ "s0037_1_2_fast_fwd_375_1525": "**Inside the box written by session P at 13:02** (before loading) for S11 1-4 fast (973.4, 1831.6) z 27.0; v (-12.22, -0.99) inside vx -19.3 to -11.4, vy -1.5 to -0.4. Star-like, steady growth in both orbits. RA 197.3142, Dec -30.5116, 258.4\"/day toward 288.2 deg",
+ "s0037_1_2_fast_fwd_610_1333": "Probable artefact: smeared, two of six parts carry it",
+ "s0037_1_2_fast_fwd_1393_1917": "Weak: growth in steps, two single bins of S/N 9 and 7"
 }
