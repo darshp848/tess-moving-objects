@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 15:16 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 15:32 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -13,13 +13,12 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started |
 | S34 1-3 | fast | 286.4, 1828.9 | 135.6025, 0.0384 at 2241.41 | 15.25, -2.0 | 6.8 | 8.1 | 22.6 | OPEN, weak: point-like and steady, but z 8.1 at 15.4 px/day, where the Fable review finds that most forward peaks of this strength are made by crossing asteroids. No follow-up unless more evidence |
 | S34 1-3 | slow | 1343.2, 1127.5 | 130.7321, 5.4722 at 2241.44 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 | Same as the fast peak: probably 2026 EH139 |
-| S34 1-4 | slow | 1145.5, 1993.6 | 118.3481, 3.3038 at 2241.44 | 3.56, 0.2 | 42.8 | 10.0 | 22.5 | LINKED CANDIDATE with S7 1-4 slow (335.8, 1813.4) z 11.3: chi2 0.4 for 3, r 42.4 au, a 43.6, e 0.03, i 26.0. With session fable-followup |
-| S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | LINKED CANDIDATE with S7 1-4 slow (783.8, 1741.8) z 8.4: chi2 0.1 for 3, r 45.4 au, a 47.0, e 0.05, i 30.9. With session fable-followup |
-| S37 1-4 | fast | 463.6, 645.0 | 196.7927, -17.4593 at 2319.94 | 12.6, -0.03 | 17.7 | 8.1 | 21.3 |  |
-| S37 1-4 | fast | 477.3, 645.8 | 196.7147, -17.4332 at 2319.94 | 10.53, 0.07 | 20.7 | 7.8 | 21.8 |  |
-| S37 1-4 | fast | 944.4, 1089.3 | 193.014, -18.659 at 2319.94 | 16.1, -1.33 | 7.2 | 7.5 | 22.3 |  |
-| S37 1-4 | slow | 1519.2, 1331.5 | 189.2442, -18.5347 at 2319.97 | 3.99, -0.17 | 51.2 | 8.4 | 21.4 |  |
-| S37 1-4 | slow | 1840.1, 1796.2 | 186.2525, -20.1048 at 2319.97 | 2.35, -0.27 | 64.0 | 7.6 | 22.6 |  |
+| S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | LINKED with S7 1-4 slow (783.8, 1741.8): chi2 0.1 for 3, a 47.0, e 0.05, i 30.9. This is object A5 of the lead's list, confirmed from the ground by session fable-followup (a 47.59, e 0.064, i 30.86) |
+| S37 1-4 | fast | 944.4, 1089.3 | 193.014, -18.659 at 2319.94 | 16.1, -1.33 | 7.2 | 7.5 | 22.3 | Crossed by asteroid (639) Latona, V 13.1; z at the threshold: not followed |
+| S3 1-1 | fast | 828.7, 1432.8 | 11.5949, -18.7129 at 1395.71 | -9.94, 2.08 | 12.5 | 15.4 | 22.0 |  |
+| S3 1-1 | fast | 1085.3, 811.1 | 14.5339, -21.4397 at 1395.71 | -6.56, -1.71 | 26.6 | 7.8 | 21.8 |  |
+| S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 |  |
+| S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -63,11 +62,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S34 1-4 | slow | 6 / 3 / 2 | 1 / 1 / 0 | 27.39 |  |
 | S37 1-4 | fast | 54 / 8 / 6 | 14 / 0 / 0 | 35.21 |  |
 | S37 1-4 | slow | 13 / 11 / 10 | 3 / 1 / 1 | 27.23 |  |
-| S3 1-1 | fast | not finished | | | |
-| S3 1-1 | slow | not finished | | | |
+| S3 1-1 | fast | 64 / 11 / 2 | 38 / 3 / 1 | 39.63 |  |
+| S3 1-1 | slow | 8 / 4 / 3 | 2 / 1 / 0 | 31.24 |  |
+| S23 1-1 | fast | not finished | | | |
+| S23 1-1 | slow | not finished | | | |
 
-- Sum, fast: forward 487 / 117 / 39, reversed 212 / 20 / 5
-- Sum, slow: forward 124 / 94 / 79, reversed 22 / 8 / 3
+- Sum, fast: forward 551 / 128 / 41, reversed 250 / 23 / 6
+- Sum, slow: forward 132 / 98 / 82, reversed 24 / 9 / 3
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -178,29 +179,35 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S34 1-3 | slow | fwd | 1602.1, 1601.4 | 3.73, -0.19 | 12.7 | 22.3 | NEAR 2026 ES136 V 21.9; WEAK 2016 AF402 V 23.9; WEAK 2016 EP398 V 23.9; WEAK 2017 BO239 V 23.2; WEAK 2026 EC124 V 24.0; WEAK 2015 BL641 V 23.6; WEAK 2015 BQ646 V 23.3 | Probably 2026 ES136 (NEAR; short arc). Session fable-followup tied this object to an S7 1-3 peak by a joint orbit |
 | S34 1-3 | slow | fwd | 1087.6, 1508.6 | 3.33, 0.17 | 12.3 | 22.4 | MATCH (670857) 2014 BD70 V 22.0 |  |
 | S34 1-3 | slow | fwd | 1413.4, 861.0 | 4.11, 0.04 | 10.9 | 22.3 | MATCH (672947) 2014 YD50 V 21.8 |  |
-| S34 1-3 | slow | fwd | 1133.3, 641.7 | 4.63, 0.23 | 8.5 | 22.7 | WEAK 2026 DU90 V 22.7; WEAK 2026 GZ20 V 22.0; WEAK 2026 GN24 V 22.9 | Probably 2026 GZ20: 7-day arc in April 2026; moved along its orbit it passes within 0.9 px at the same speed (4.62 and 4.63 px/day), V 22.0. Not proven by a joint fit |
+| S34 1-3 | slow | fwd | 1133.3, 641.7 | 4.63, 0.23 | 8.5 | 22.7 | WEAK 2026 DU90 V 22.7; WEAK 2026 GZ20 V 22.0; WEAK 2026 GN24 V 22.9 | REAL AND ALREADY KNOWN: 2026 GZ20. Worker M fitted 11 MPC places and this track with one orbit |
 | S34 1-3 | slow | fwd | 1099.2, 1942.0 | 3.8, -0.1 | 7.7 | 23.0 | MATCH 2026 AV33 V 22.6 |  |
 | S34 1-3 | slow | fwd | 1343.2, 1127.5 | 6.44, 0.01 | 7.6 | 22.6 | NEAR 2026 EH139 V 22.3; REPORTED GCT0147 V 22.9 | Same as the fast peak: probably 2026 EH139 |
 | S34 1-4 | fast | fwd | 667.0, 423.2 | 14.4, 3.64 | 7.5 | 22.0 | nothing known | ARTEFACT: horizontal smear, uneven growth, z at the threshold |
-| S34 1-4 | slow | fwd | 1145.5, 1993.6 | 3.56, 0.2 | 10.0 | 22.5 | WEAK 2026 ES136 V 21.9 | LINKED CANDIDATE with S7 1-4 slow (335.8, 1813.4) z 11.3: chi2 0.4 for 3, r 42.4 au, a 43.6, e 0.03, i 26.0. With session fable-followup |
-| S34 1-4 | slow | fwd | 1666.9, 1962.4 | 3.42, 0.24 | 8.2 | 22.6 | WEAK 2026 EE126 V 23.9; WEAK 2026 EO130 V 23.7; REPORTED GCT0385 V 23.4 | LINKED CANDIDATE with S7 1-4 slow (783.8, 1741.8) z 8.4: chi2 0.1 for 3, r 45.4 au, a 47.0, e 0.05, i 30.9. With session fable-followup |
+| S34 1-4 | slow | fwd | 1145.5, 1993.6 | 3.56, 0.2 | 10.0 | 22.5 | WEAK 2026 ES136 V 21.9 | REAL AND ALREADY KNOWN: TESS TNO-8 (Han et al. 2026), same object as S7 1-4 slow (335.8, 1813.4). Identified by sessions E and F. My link: chi2 0.4 for 3, r 42.4 au |
+| S34 1-4 | slow | fwd | 1666.9, 1962.4 | 3.42, 0.24 | 8.2 | 22.6 | WEAK 2026 EE126 V 23.9; WEAK 2026 EO130 V 23.7; REPORTED GCT0385 V 23.4 | LINKED with S7 1-4 slow (783.8, 1741.8): chi2 0.1 for 3, a 47.0, e 0.05, i 30.9. This is object A5 of the lead's list, confirmed from the ground by session fable-followup (a 47.59, e 0.064, i 30.86) |
 | S37 1-4 | fast | fwd | 911.3, 83.5 | 7.62, -1.55 | 36.1 | 20.8 | MATCH (523770) 2014 XO40 V 20.4 |  |
 | S37 1-4 | fast | fwd | 1300.8, 1171.2 | 12.47, 3.05 | 20.8 | 21.6 | MATCH (566442) 2018 EZ1 V 21.5 |  |
 | S37 1-4 | fast | fwd | 275.5, 258.4 | 17.64, 3.52 | 16.7 | 21.7 | MATCH (585899) 2020 HM98 V 21.6 |  |
-| S37 1-4 | fast | fwd | 463.6, 645.0 | 12.6, -0.03 | 8.1 | 21.3 | nothing known |  |
-| S37 1-4 | fast | fwd | 477.3, 645.8 | 10.53, 0.07 | 7.8 | 21.8 | nothing known |  |
-| S37 1-4 | fast | fwd | 944.4, 1089.3 | 16.1, -1.33 | 7.5 | 22.3 | CROSS (639) Latona V 13.1 |  |
+| S37 1-4 | fast | fwd | 463.6, 645.0 | 12.6, -0.03 | 8.1 | 21.3 | nothing known | ARTEFACT: two peaks on one row strip, low weight, light and dark blobs in the parts |
+| S37 1-4 | fast | fwd | 477.3, 645.8 | 10.53, 0.07 | 7.8 | 21.8 | nothing known | ARTEFACT: two peaks on one row strip, low weight, light and dark blobs in the parts |
+| S37 1-4 | fast | fwd | 944.4, 1089.3 | 16.1, -1.33 | 7.5 | 22.3 | CROSS (639) Latona V 13.1 | Crossed by asteroid (639) Latona, V 13.1; z at the threshold: not followed |
 | S37 1-4 | slow | fwd | 499.1, 1155.4 | 3.66, -0.19 | 20.3 | 21.6 | MATCH (671087) 2014 FY71 V 21.3 |  |
 | S37 1-4 | slow | fwd | 746.0, 1914.8 | 3.14, 0.18 | 15.9 | 22.2 | MATCH (523693) 2014 FT71 V 21.7 |  |
 | S37 1-4 | slow | fwd | 684.4, 1513.2 | 4.09, 0.07 | 11.1 | 22.4 | MATCH 2015 BL518 V 22.2 |  |
 | S37 1-4 | slow | fwd | 265.2, 1684.8 | 3.85, 0.19 | 10.0 | 22.7 | MATCH 2026 HP17 V 22.3 |  |
 | S37 1-4 | slow | fwd | 490.0, 318.8 | 5.11, -0.13 | 9.1 | 22.4 | MATCH (532027) 2013 EH154 V 22.3 |  |
-| S37 1-4 | slow | fwd | 1519.2, 1331.5 | 3.99, -0.17 | 8.4 | 21.4 | WEAK 2014 FJ70 V 23.8; WEAK 2014 FC71 V 23.1; WEAK 2026 DW91 V 23.2; WEAK 2026 DB92 V 23.7; WEAK 2026 EA131 V 23.8; WEAK 2026 GG22 V 23.6; WEAK 2026 GN22 V 23.4; WEAK 2026 GP22 V 23.5 |  |
+| S37 1-4 | slow | fwd | 1519.2, 1331.5 | 3.99, -0.17 | 8.4 | 21.4 | WEAK 2014 FJ70 V 23.8; WEAK 2014 FC71 V 23.1; WEAK 2026 DW91 V 23.2; WEAK 2026 DB92 V 23.7; WEAK 2026 EA131 V 23.8; WEAK 2026 GG22 V 23.6; WEAK 2026 GN22 V 23.4; WEAK 2026 GP22 V 23.5 | ARTEFACT: star residue, one bin of S/N 14, low weight |
 | S37 1-4 | slow | fwd | 938.0, 121.9 | 3.81, 0.34 | 8.7 | 22.5 | MATCH (535994) 2015 BH519 V 22.2 |  |
 | S37 1-4 | slow | fwd | 1999.1, 1102.7 | 3.53, -0.14 | 8.6 | 22.2 | MATCH (471288) 2011 GM27 V 21.6 |  |
 | S37 1-4 | slow | fwd | 644.6, 798.8 | 3.44, -0.1 | 8.3 | 22.7 | MATCH (472232) 2014 FW71 V 22.3 |  |
-| S37 1-4 | slow | fwd | 1840.1, 1796.2 | 2.35, -0.27 | 7.6 | 22.6 | WEAK 2026 DN89 V 23.0; WEAK 2026 JD12 V 22.3 |  |
+| S37 1-4 | slow | fwd | 1840.1, 1796.2 | 2.35, -0.27 | 7.6 | 22.6 | WEAK 2026 DN89 V 23.0; WEAK 2026 JD12 V 22.3 | ARTEFACT: ring-shaped star residue beside a bright star |
 | S37 1-4 | slow | rev | 385.9, 1936.7 | -3.65, -0.57 | 8.6 | 20.5 | CROSS (174) Phaedra V 11.9 |  |
+| S3 1-1 | fast | fwd | 828.7, 1432.8 | -9.94, 2.08 | 15.4 | 22.0 | REPORTED GCT0088 V 21.5 |  |
+| S3 1-1 | fast | fwd | 1085.3, 811.1 | -6.56, -1.71 | 7.8 | 21.8 | CROSS (387) Aquitania V 11.1 |  |
+| S3 1-1 | fast | rev | 659.7, 550.4 | 15.42, 6.48 | 7.8 | 22.7 | nothing known |  |
+| S3 1-1 | slow | fwd | 1763.3, 411.2 | -3.99, -0.03 | 28.0 | 21.3 | MATCH (523736) 2014 QA442 V 20.7 |  |
+| S3 1-1 | slow | fwd | 2022.9, 1983.5 | -3.75, 0.23 | 11.7 | 22.3 | REPORTED GCT0028 V 22.7 |  |
+| S3 1-1 | slow | fwd | 1311.0, 1565.8 | -3.64, -0.25 | 8.2 | 22.7 | REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -371,3 +378,6 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S37 1-4 | slow | 2026 FL37 | 22.4 | 3.7 | 1106, 1201 | no |
 | S37 1-4 | slow | 2026 ER137 | 22.4 | 3.9 | 1745, 1959 | no |
 | S37 1-4 | slow | 2026 DO69 | 22.5 | 3.6 | 1276, 1392 | no |
+| S3 1-1 | fast | 2018 OO | 21.3 | 10.1 | 391, 829 | no |
+| S3 1-1 | slow | (523736) 2014 QA442 | 20.7 | 4.0 | 1763, 413 | 28.0 |
+| S3 1-1 | slow | 2014 XY40 | 22.3 | 2.8 | 2023, 792 | 6.7 |
