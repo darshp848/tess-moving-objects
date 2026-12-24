@@ -14,8 +14,9 @@ W = sorted((o for o in J['observations'] if o['obscode'] == 'W84'), key=lambda o
 nights = [o['utc_mid'][:10] for o in W]; single = sum(nights.count(n) == 1 for n in set(nights))
 for o in W:
     t = f(I[o['image']]['dateobs_center']); worst = max(worst, abs((t - f(o['utc_mid'])).total_seconds())); s = (t + timedelta(microseconds=500)).strftime('%Y-%m-%dT%H:%M:%S.%f')[:-3] + 'Z'
-    e = max(o['sigma_arcsec'], .10 if '210220' in o['image'] else 0); ph = f"{o['mag']:.2f}|{o['mag_err']:.2f}|{o['band_code']}" if o.get('band_code') else '||'
-    rows.append(f"|TMO0003|{o['image']}|CCD|W84|{s}|{o['ra_deg']:.6f}|{o['dec_deg']:+.6f}|{e:.2f}|{e:.2f}|{o.get('astcat', 'Gaia3E')}|{ph}|{o['exptime_s']:.0f}|{I[o['image']]['proposal']} expnum {int(I[o['image']]['original_filename'][-16:-8])}")
+    er, ed = (o['sigma_ra_cosdec_arcsec'], o['sigma_dec_arcsec']) if 'sigma_dec_arcsec' in o else [max(o['sigma_arcsec'], .10 if '210220' in o['image'] else 0)] * 2
+    ph = f"{o['mag']:.2f}|{o['mag_err']:.2f}|{o['band_code']}" if o.get('band_code') else '||'; cat = 'Gaia3' if 'Gaia DR3' in J.get('frame', '') else 'Gaia3E'
+    rows.append(f"|TMO0003|{o['image']}|CCD|W84|{s}|{o['ra_deg']:.7f}|{o['dec_deg']:+.7f}|{er:.3f}|{ed:.3f}|{cat}|{ph}|{o['exptime_s']:.0f}|{I[o['image']]['proposal']} expnum {int(I[o['image']]['original_filename'][-16:-8])}")
 C = [f'Archival DECam images, NOIRLab Astro Data Archive, {len(set(nights))} nights, {nights[0][:4]} to {nights[-1][:4]}.', 'One orbit fits all positions. Times are mid-exposure.', 'First seen in TESS images (Sectors 23 and 50).',
      f'{single} nights have a single position: these are archival images and cannot be repeated.', 'Search, measurements and checks were done with AI tools (Claude).']
 assert max(map(len, C)) <= 100

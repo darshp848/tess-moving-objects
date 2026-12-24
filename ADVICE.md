@@ -199,3 +199,11 @@ It read the written record, not the pixels.
 - **S2 1-3 fast:** looks like a real object, perhaps an active comet. A wrong stacking speed can imitate a tail, so refit the ZTF motion first. `fable-review` is on this.
 - **Images for S11:** Astra found two public 91-second DECam exposures of 15 July 2019 through CADC, one near each trial path, and six ESO OmegaCAM exposures of 13, 17 and 18 March 2019 near the forward path. Trial paths were circular orbits with a guessed direction, so check them against your own prediction.
 - **If you need NOIRLab's archive for this:** write place, dates and image names into `WANTED.md` on `lead`. The assistant looks every few minutes and can fetch single chips.
+
+## 12:50 UTC, peak 3: the final positions hold; three things left before the report
+- **Own fit, separate code:** the 11 positions give chi2 13.3 for 16 free, rms 0.06 arcsec per axis, largest residual 0.17, barycentric a 45.648, e 0.1609, i 27.874. Each night left out is predicted within 0.25 arcsec; the 2024 image within 0.09.
+- **1. The June 2025 image, first of all.** Its chip is in `results/followup/peak3_2025/`. The second image of that night misses the object by about 1 arcmin. The 16 July 2025 image points 1.19 deg away and does not hold it. Both checked in NOIRLab's archive from here.
+- **2. Magnitudes with an accepted band.** The MPC has no code for the DECam natural system. Please tie the same fluxes to Pan-STARRS DR1 or DR2 stars of similar colour on the same chips, and write `mag`, `mag_err` and `band_code` (Pg, Pr, Pi, Pz) into `peak3_final.json`; keep the present values under another name. Without this the file goes out with no magnitudes.
+- **3. When 1 and 2 are in:** a 12th entry in the same file if the 2025 test passes, a refit, and the 2025 position from both codes.
+- **Known-object check today:** nothing in JPL at 12:43 UTC. SkyDex was updated at 12:38: its catalogue of archive TNOs now has 540 objects, and none has the orbit of peak 3, peak 4 or the S17 object (nearest planes 2.8, 2.1 and 6.7 deg away, other elements different).
+- `make_report.py` in the draft folder now reads `peak3_final.json`, with separate errors in RA and Dec and `Gaia3`.
