@@ -1,0 +1,13 @@
+Thu Dec 24 11:53:41 UTC 2026 RULES for peak S3 1-3 fast (315.1, 432.0), written before any ground pixel or ground source list at the predicted places was looked at. Seen so far: only lists of exposures and their depths, and positions of catalog stars on three TESS frames.
+
+ORBITS. 20,000 bound orbits (forward and backward), distance from TESS log-uniform 4 to 40 au (bound orbits end near 15 au), radial speed free, that match the TESS track. Track errors used: 5 arcsec in position and 0.5 arcsec/day in rate per axis, larger than the measured 2-4 and 0.3-0.5. The track was moved by (+2.1, +3.5) arcsec (E, N) because stars near the path sit 0.18 and 0.12 px from the WCS. Code: code_c/orb.py, region.py.
+
+PLACES (seen from CTIO; region = densest part of the orbit cloud, 2 arcsec smoothing)
+ A  c4d_180922_062639 z 90 s, CCD N9, mid 2018-09-22T06:27:24 UTC: median RA 23.73573 Dec +0.79631; 95% region 3475 sq arcsec (box E -57..37, N -24..28), 99% 4989 sq arcsec. All of the region is on the CCD. Survey depth (5 sigma, point source) z 22.94.
+ B  c4d_181019_054058 z 90 s, CCD N26, mid 2018-10-19T05:41:43 UTC: median RA 21.08623 Dec +0.27173; 95% region 9570 sq arcsec (box E -109..63, N -35..50), 99% 12838. All on the CCD. Depth z 22.59.
+EXPECTED. TESS T about 21.45 (V 22.1 with V-T 0.65), or 21.0 to 21.9 with the calibration doubt; z(AB) about T to T+0.3, so z 21.4 to 22.2. Motion 14.7 arcsec/h: 0.37 arcsec in 90 s, less than the seeing (1.1 to 1.2 arcsec), so the source should look like a star. (The task text gave 1.3 arcsec; that is not right for this rate.) An asteroid of the main belt moves 0.6 to 1.2 arcsec in 90 s, so shape cannot exclude it.
+DEPTH AN IMAGE MUST HAVE: 5 sigma z 22.4 or deeper, checked by adding artificial sources to the image.
+PASS for an image: a source with S/N >= 5 inside the 95% region, S/N < 3.5 at the same place (0.6 arcsec) in every usable image of other nights (at least 5 of them), star-like (width within 25% of the stars).
+PASS for the peak: A and B both pass, and one bound orbit fits the TESS track and both places (chi2 probability > 0.01). Then a third night (DECam i 2018-11-15, HSC z 2018-11-15, CFHT u 2018-09-08 to 11) is predicted with the refit orbit and tested under the same rule, with its place written here first.
+CONTROL: the same test at 50 shifted places in each image; for the pair, the whole chain (A, B and one orbit) with the TESS track shifted to 50 other places.
+FAIL: if A or B is deep enough and holds no candidate in the 99% region. Strength: the share of artificial sources of z 21.4 to 22.4 on orbits of the cloud that the same code finds.
