@@ -703,5 +703,76 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 2.11
+},
+{
+"state": "ok",
+"n": 4,
+"nref": 13,
+"utc": "2026-03-18 04:14:24.0",
+"jd_mid": 2461117.676667223,
+"sn": 1.27,
+"dE": 0.811,
+"dN": -0.584,
+"G": 22.25,
+"G_err": 0.85,
+"sn_exact": 0.52,
+"flux_exact": 0.32677703773283695,
+"err_exact": 0.6260001845306709,
+"static_sn": 1.7,
+"static_flux": 0.1194892106321729,
+"star_near": false,
+"noise_scale": 1.11,
+"zero": -0.05,
+"fwhm": 2.78,
+"m5_images": [
+20.33,
+20.04,
+19.97,
+20.21
+],
+"images": [
+"i52.26mar18.i52_20260318_1c_u6f00d_01_0001.arch",
+"i52.26mar18.i52_20260318_1c_u6f00d_01_0002.arch",
+"i52.26mar18.i52_20260318_1c_u6f00d_01_0003.arch",
+"i52.26mar18.i52_20260318_1c_u6f00d_01_0004.arch"
+],
+"per_image": [
+3.29,
+-0.16,
+1.11,
+-1.68
+],
+"best_width": 0.5,
+"sn_without_best": -0.54,
+"widths": [
+1.51,
+1.46,
+1.37,
+1.27,
+1.15,
+1.05,
+1.04
+],
+"controls": 200,
+"controls_ge5": 0,
+"controls_as_high": 46,
+"control_max": 3.09,
+"pos_err": 1.38,
+"refs": [
+"26apr17.",
+"26feb15.",
+"26jan30.",
+"26mar26."
+],
+"key": [
+2461117,
+"catalina_lemmon",
+"u6f00d"
+],
+"night": "2026-03-18",
+"G_exp": 22.37,
+"exp": 9.0,
+"n_listed": 4,
+"sn_expected": 1.14
 }
 ]
