@@ -1,0 +1,5 @@
+{'tref': np.float64(-940.0), 'pairs': 1701732, 'surv': 1299664967, 'hyp': 1801, 'couples': 36030, 't_link': 432.5}
+{'tref': np.float64(-820.0), 'pairs': 2201238, 'surv': 1739570461, 'hyp': 1801, 'couples': 90795, 't_link': 626.5}
+{'tref': np.float64(-700.0), 'pairs': 2300658, 'surv': 1803098108, 'hyp': 1801, 'couples': 187341, 't_link': 673.4}
+{'tref': np.float64(-580.0), 'pairs': 2550990, 'surv': 1959556711, 'hyp': 1801, 'couples': 154357, 't_link': 731.6}
+{'tref': np.float64(-460.0), 'pairs': 2379883, 'surv': 1898029729, 'hyp': 1801, 'couples': 92739, 't_link': 659.9}
