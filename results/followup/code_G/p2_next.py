@@ -34,7 +34,7 @@ def test(im, mj, a0, d0, C0, extra=.2):
         m = p2_meas.meas(im, x['ra'], x['dec']); print('    PASS source: RA %.6f Dec %.6f (Gaia tie %d stars, dE %.3f dN %.3f), err %.3f, fit S/N %.1f, flux %.0f, width %.2f, band %s' % (m['ra'], m['dec'], m['tie'][3], m['tie'][0], m['tie'][1], m['sig'], m['sn'], m['flux'], m['width_ratio'], m['band'])); x['meas'] = m
     return out
 if __name__ == '__main__':
-    g = json.load(open(sys.argv[1])); prev = json.load(open(sys.argv[2])); ims = sys.argv[3:]; T = {r['im']: r for r in json.load(open(L.W + 'list3.json'))}
+    g = json.load(open(sys.argv[1])); prev = json.load(open(sys.argv[2])); ims = sys.argv[3:]; T = {r['im']: dict(mjd=r['mjd'], filt=r['band']) for r in json.load(open(L.W + 'found5.json'))}; T.update({r['im']: r for r in json.load(open(L.W + 'list3.json'))})   # found5: name time + 45 s (90 s exposures), checked against the CCD page in test()
     F, y, ch, C = Ft.run(g, True, y0=np.array(prev['state'])); el = O.elements(y, Ft.T0); r = F.resid(y); json.dump(dict(state=y.tolist(), t0=Ft.T0, cov=C.tolist(), chi2=ch, el=el), open(sys.argv[1].replace('.json', '_fit.json'), 'w'))
     txt = '\n%s Fit to TESS + %d ground positions (%s): chi2 %.2f for %d numbers, a %.3f e %.4f i %.3f q %.2f r %.2f; largest ground residual %.3f arcsec.\n' % (time.strftime('%a %b %d %H:%M:%S UTC %Y', time.gmtime()), len(g), ', '.join(x[4][4:10] for x in g), ch, 2 * len(F.obs), el['a'], el['e'], el['i'], el['q'], el['r'], abs(r[:len(g)]).max())
     P = O.predict(F, y, C, [T[i]['mjd'] for i in ims]); txt += ' PREDICTIONS from this fit, written and pushed before the pixels of these images are read at these places (0.2 arcsec added; pass = step 1 in the 95% ellipse; second reading: axes doubled):\n'

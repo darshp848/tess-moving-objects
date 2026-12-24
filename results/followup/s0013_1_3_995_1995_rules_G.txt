@@ -107,3 +107,16 @@ Thu Dec 24 13:23:45 UTC 2026 Fit to TESS + 5 ground positions (190623, 190606, 1
   c4d_140627_034207 VR mid MJD 56835.15307  RA 276.415175 Dec -40.284604  1 sigma E 45.33 N 4.50 corr -0.71 (axes 45.45 x 3.16 arcsec)
   c4d_140627_081108 VR mid MJD 56835.33987  RA 276.408589 Dec -40.284888  1 sigma E 45.34 N 4.51 corr -0.71 (axes 45.46 x 3.16 arcsec)
   c4d_140627_081529 VR mid MJD 56835.34288  RA 276.408484 Dec -40.284892  1 sigma E 45.34 N 4.51 corr -0.71 (axes 45.46 x 3.16 arcsec)
+
+Thu Dec 24 13:35:23 UTC 2026 Results of the deciding test (one fit to TESS + five 2019 nights, nothing refitted):
+ In the Legacy Surveys viewer and on the chip: 3 of the 21 listed images. The others are not in the viewer at the place (2018-07-22/23, 2022-09-03, 2022-09-10, 2017-08-08, 2023-06-17, 2023-06-23, 2015, 2014).
+ 2021-09-21 z (c4d_210921_023423): PASS in the 95% ellipse. S/N 8.9 (width 1.09), 7.3 W 1.1 S of the place (chi2 1.04; ellipse 7.4 x 2.2), at most 1.3 on 9 other images, 0 of 50 shifted places.
+   My position (65 Gaia stars): 296.307840 -38.330854, MJD 59478.107735.
+ 2022-10-09 z (c4d_221009_024232): PASS in the 95% ellipse. S/N 10.3 (width 1.03), 13.5 W 2.6 S (chi2 1.46; ellipse 12.9 x 3.1), at most 1.1 on 16 other images, 0 of 50 shifted places.
+   My position (63 Gaia stars): 299.120278 -37.659382, MJD 59861.113399.
+ 2024-06-27 z (c4d_240627_082155): no step-1 source in either ellipse; but the predicted place itself is off the chip cutout (the west part of the ellipse is not on CCD S26), and the two
+   passes above lie west of their predictions by a growing amount. This image does not count as empty and does not count as a pass.
+ So: two nights in years other than 2019 pass (2021, 2022). Point (b) is met.
+ Fit to TESS + seven nights (2019 x5, 2021, 2022; refit said here): chi2 5.47 for 32 numbers; ground residuals at most 0.115 arcsec; a 39.6215, e 0.2471, i 16.6987, q 29.83, r 30.48.
+ A search of the viewer for every exposure that holds the orbit's place at its own time (147 exposures tried) gives 10: the seven above, 2019-08-08 i (saturated star, E), and two of 2024-06-27.
+ Next: 2024-06-27 from the seven-night fit (both exposures), predictions written by the program before the pixels.
