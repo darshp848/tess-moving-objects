@@ -21,3 +21,7 @@
 
 **Thu Dec 24 18:28:58 UTC 2026** (before the second run of A3)
 - For lack of time IRSA was asked again only for the dates MJD 59400 to 59710 and 59765 to 60075, where most images were missing (190 new). The lists of the seasons 2023-24 and 2024-25 stay as in the saved list, so they are not complete.
+
+**Thu Dec 24 18:44:12 UTC 2026** (A10 single nights; the fit is running, no value of either night on it has been seen)
+- The published start values carry an offset (2 arcsec E, 2 arcsec S, error 4 arcsec) that came from the ZTF sum of 198 images, which included 22 and 23 October. The test runs with them, as the rule says. As information only, the fit is also run with offset 0 and an error of 12 arcsec (the TESS place alone).
+- Displaced sets: distance from the largest orbit offset plus 15 arcsec out to the edge of the cutouts, which are made 130 arcsec wider than the orbits. "Region width" is twice the 95% radius.
