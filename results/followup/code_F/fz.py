@@ -30,17 +30,19 @@ class Path(arc.Path):
 class Images(arc.Images):
     def __init__(s, rows, P, cloud):
         t = np.array([r['mjd'] for r in rows]); ob = arc.observer(t); U = P.sky(cloud[:400], t, ob); m = np.median(U, 0); m /= np.linalg.norm(m, axis=1)[:, None]
-        ra, de = np.arctan2(m[:, 1], m[:, 0]), np.arcsin(m[:, 2]); e = np.stack([-np.sin(ra), np.cos(ra), 0 * ra], 1); q = np.cross(m, e); sp = np.abs(np.stack([(U * e).sum(2), (U * q).sum(2)])).max((0, 1)) / AS
-        s.spread = float(np.median(sp)) if len(sp) else 0.; s.R1 = max(15., 1.5 * s.spread); s.R2 = max(60., 4 * min(s.spread, 120.)); extra = s.R2 + 12
+        ra, de = np.arctan2(m[:, 1], m[:, 0]), np.arcsin(m[:, 2]); e = np.stack([-np.sin(ra), np.cos(ra), 0 * ra], 1); q = np.cross(m, e)
+        sp = np.percentile(np.abs(np.stack([(U * e).sum(2), (U * q).sum(2)])).max(0), 98, axis=0) / AS if len(t) else np.zeros(0)      # amendment 1: 98% of the cloud, not its most distant orbit
+        s.spread = float(np.median(sp)) if len(sp) else 0.; s.R1 = max(15., 1.5 * s.spread); s.R2 = max(60., 4 * s.spread); extra = s.R2 + 12
+        H = int(min(sp.max(), 300) + extra) if len(sp) else 1; s.H = H; psi = np.zeros((len(rows), 2 * H + 1, 2 * H + 1), 'f4'); phi = np.zeros_like(psi)
         def one(i):
             h = int(min(sp[i], 300) + extra)
             try: v = Z.load(rows[i], math.degrees(ra[i]) % 360, math.degrees(de[i]), h)
-            except Exception as x: return None
-            psi, phi = v; s1 = psi / np.sqrt(np.maximum(phi, 1e-12)); g = phi > 0
-            if g.mean() < .2: return None
-            nn = max(1.4826 * np.median(abs(s1[g])), 1); b = abs(s1 / nn) > 6; psi[b] = 0; phi[b] = 0; return psi / nn ** 2, phi / nn ** 2, h
+            except Exception as x: return False
+            a, b = v; s1 = a / np.sqrt(np.maximum(b, 1e-12)); g = b > 0
+            if g.mean() < .2: return False
+            nn = max(1.4826 * np.median(abs(s1[g])), 1); bad = abs(s1 / nn) > 6; a[bad] = 0; b[bad] = 0; psi[i, H - h:H + h + 1, H - h:H + h + 1] = a / nn ** 2; phi[i, H - h:H + h + 1, H - h:H + h + 1] = b / nn ** 2; return True
         with cf.ThreadPoolExecutor(6) as ex: z = list(ex.map(one, range(len(rows))))
-        k = [i for i in range(len(rows)) if z[i]]; H = max((z[i][2] for i in k), default=1); s.H = H; s.psi, s.phi = (np.stack([np.pad(z[i][j], H - z[i][2]) for i in k]) if k else np.zeros((0, 3, 3), 'f4') for j in (0, 1))
+        k = [i for i in range(len(rows)) if z[i]]; s.psi, s.phi = (psi[k], phi[k]) if len(k) < len(rows) else (psi, phi)
         s.t, s.ob, s.m, s.e, s.q = t[k], ob[k], m[k], e[k], q[k]; s.rows = [rows[i] for i in k]; s.lost = len(rows) - len(k)
 
 
@@ -75,7 +77,16 @@ def main():
         lo, hi = max(P.t0 - b, FIRST_ZTF), P.t0 - a; before = A.ztf_irsa(el(mid), lo, hi) if hi > lo and a > 0 else []
         after = A.ztf_irsa(el(mid), P.t0 + a, min(P.t0 + b, maxmjd)) if a > 0 else A.ztf_irsa(el(mid), P.t0 - b, P.t0 + b)
         r_ = (before, after); pickle.dump(r_, open(f, 'wb')); return r_
+    old = json.load(open(f'{out}/fz.json'))['shells'] if os.path.exists(f'{out}/fz.json') else []
     for a, b in SHELLS:
+        f_ = f'{out}/chain_{b:.0f}.pkl'; rec0 = next((r_ for r_ in old if r_['shell'] == [a, b]), None)
+        if rec0 is not None and (os.path.exists(f_) or 'best' not in rec0):       # finished in an earlier run: take the result, load its images again
+            res.append(rec0)
+            if os.path.exists(f_):
+                d_ = pickle.load(open(f_, 'rb')); P.set_ref(d_['chain'][int(d_['z'].argmax())], FIRST_ZTF - 40, maxmjd + 40); before, after = rows_for(None, a, b); I = [Images(r_, P, d_['chain'][rng.permutation(len(d_['chain']))]) for r_ in (before, after)]
+                keep = [i for i, k in zip(I, ('test_before', 'test_after')) if len(i.t) and (a < 130 or rec0.get(k, rec0.get('test_all', {})).get('verdict') == 'PASS')]; im += keep; ch, zc = d_['chain'], d_['z']
+                _, a_, b_ = zsum(im, P, ch[[int(zc.argmax())]]); flux = float(a_[0] / b_[0]); log(f'shell {a} to {b}: taken from the earlier run, {sum(len(i.t) for i in keep)} images loaded again')
+            continue
         if ch is None: mid = np.median(s, 0)[None]; mid[0, 4] = math.log(o['dist']); mid[0, 5] = 0; cloud = s
         else: mid = ch[[int(zc.argmax())]]; cloud = ch[rng.permutation(len(ch))]
         P.set_ref(mid[0], FIRST_ZTF - 40, maxmjd + 40)
