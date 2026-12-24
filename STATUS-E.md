@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 14:34 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 14:37 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -44,9 +44,10 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0039_1_4 | 29/20, 9/1, **2/0** | 2010 GF65 V 20.9 z 14.5 | 22 | 5/7, 2/2, **2/1** | 2010 GF65 V 20.9 z 13.2; 2000 GN171 V 20.9 z 17.5; 2013 JW63 V 21.4 not found; 2014 HF200 V 21.5 not found; 2002 GN32 V 21.5 not found | 15 |
 | 0032_1_3 | 39/21, 12/1, **6/0** | - | 30 | 10/4, 7/1, **7/0** | 1996 TL66 V 21.3 z 19.4; 2010 VQ11 V 21.7 z 14.1; 2004 XR190 V 21.9 z 9.7; 2014 UU224 V 21.9 z 11.5; 2007 TG422 V 22.4 z 7.9; 2014 RQ63 V 22.4 z 7.7 | 25 |
 | 0032_1_4 | 19/8, 1/2, **1/1** | 2007 VM301 V 19.0 z 10.0; 2005 RL43 V 21.8 z 14.0 | 33 | not done |
-| 0037_1_3 | 52/18, 11/2, **4/0** | 2013 FN28 V 21.5 z 13.7; 2014 XQ40 V 21.9 z 13.9 | 36 | not done |
+| 0037_1_3 | 52/18, 11/2, **4/0** | 2013 FN28 V 21.5 z 13.7; 2014 XQ40 V 21.9 z 13.9 | 36 | 10/3, 8/1, **8/0** | 2003 FY128 V 20.8 z 22.6; 2013 FN28 V 21.5 z 14.7; 2011 GZ61 V 21.7 z 10.6; 2014 GK65 V 21.7 z 14.9; 2015 GZ89 V 22.0 z 10.2 | 27 |
+| 0037_1_2 | not done | not done |
 
-Totals at z >= 7.5, known objects included: fast 39 forward, 3 reversed; slow 28 forward, 2 reversed.
+Totals at z >= 7.5, known objects included: fast 39 forward, 3 reversed; slow 36 forward, 2 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -84,3 +85,5 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0032_1_3 | slow | 730.9 | 552.2 | 2187.25 | 4.29 | 0.18 | 49.2 | 13.6 | not run | not run |
 | 0037_1_3 | fast | 1570.4 | 1009.7 | 2319.94 | 16.23 | -0.26 | 14.0 | 8.2 | not run | not run |
 | 0037_1_3 | fast | 1894.6 | 387.1 | 2319.94 | 16.12 | -1.63 | 8.4 | 7.7 | not run | not run |
+| 0037_1_3 | slow | 1444.0 | 1010.8 | 2319.97 | 6.31 | -0.14 | 33.0 | 8.9 | not run | not run |
+| 0037_1_3 | slow | 553.5 | 1789.0 | 2319.97 | 4.43 | -0.54 | 29.2 | 7.6 | not run | not run |
