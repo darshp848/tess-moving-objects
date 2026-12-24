@@ -66,12 +66,25 @@ def plant(d, spec, rows, seed=11):
     C.flush(); return out
 
 
+def orbit_path(F, who):
+    """Pixel path of an object with a ground orbit at the bin times (barycentric state, planets, TESS place, light time)."""
+    sys.path[:0] = [str(ROOT / 'tools' / 'c')]; import link, ephem; from search import known
+    G = {**json.load(open(ROOT / 'refloor/ground_orbits.json')), **json.load(open(ROOT / 'refloor/ground_orbits2.json'))}[who]; jd = G['epoch']; x, v = np.array(G['state'][:3]), np.array(G['state'][3:]); t0 = float(np.round(jd - link.PT[0]) + link.PT[0]); i = int(round(t0 - link.PT[0])); q = t0 - jd; a = sum(link.GM * m * (link.PP[i, k] - x) / np.linalg.norm(link.PP[i, k] - x)**3 for k, m in enumerate(link.MASS)); x = x + v * q + a * q * q / 2; v = v + a * q
+    tn = np.linspace(F.t[0], F.t[-1], 9) + 2457000; o = []
+    for t in tn:
+        ob = ephem.tess([t])[0]; lt = 0          # cube times are barycentric; the difference to spacecraft time (up to 8 min) is under 0.03 px here
+        for _ in range(3): D = link.propagate(x, v, t0, np.array([t - lt]), link.PT[0], link.PP, link.MASS)[0, :3] - ob; lt = np.linalg.norm(D) / link.C
+        o.append(np.array(known.sky2pix(F.w, *known.unit2sky((D / np.linalg.norm(D))[:, None])))[:, 0])
+    from scipy.interpolate import CubicSpline
+    return CubicSpline(tn - 2457000, np.array(o))(F.t)
+
+
 def inside(h, q):
     m = q.get('margin', 15); sp = np.hypot(h['vx'], h['vy']); return q['x'][0] - m < h['x'] < q['x'][1] + m and q['y'][0] - m < h['y'] < q['y'][1] + m and q['speed'][0] - .5 < sp < q['speed'][1] + .5
 
 
 def main(n):
-    j = J[n]; d = where(n); t0 = time.time(); OUT.mkdir(parents=True, exist_ok=True); f = OUT / f'{n}.json'
+    j = J[n]; d = where(n); t0 = time.time(); OUT.mkdir(parents=True, exist_ok=True); f = OUT / f'{n}_slow_floor5.json'
     if f.exists(): print('done', n); return
     G = tiles(d, n)
     if not (d / f't_{MODE}.json').exists(): do_clean(d)
@@ -82,6 +95,16 @@ def main(n):
         for b in j['boxes']: b.setdefault('found', {})[str(fl)] = [dict((k, round(h[k], 2)) for k in ('x', 'y', 'vx', 'vy', 'delta', 'z', 'z0')) | dict(good=h['good'], known=[q['name'] for q in h['known']]) for h in L['fwd'] if h['z'] >= 6.0 and inside(h, b)]
     json.dump(res, open(f, 'w'), default=float); print(n, 'real', round(time.time() - t0), 's', {k: v['count'] for k, v in res['lists'].items()}, flush=True)
     for b in j['boxes']: print('  BOX', b['who'], b['found'], flush=True)
+    try:
+        from refloor import fixed
+        a = time.time(); L5 = res['lists']['5.0']['peaks']; X = []; lab = []
+        for s, nm in ((1, 'fwd'), (-1, 'rev')):
+            for h in sorted([h for h in L5[nm] if h['good']], key=lambda h: -h['z'])[:50]: X.append(s * F.tile_of(h).path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]); lab.append(dict(dir=nm, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), z0loc=round(h.get('z0loc', h['z']), 2), known=[q['name'] for q in h.get('known', [])]))
+        for b in j['boxes']:
+            if b['source'] == 'ground orbit': X.append(orbit_path(F, b['who'])); lab.append(dict(dir='place', who=b['who'], x=b['x'][0], y=b['y'][0]))
+        if X: res['rescored'] = [dict(q, **(o or {})) for q, o in zip(lab, fixed.rescore(d, F, np.array(X)))]; [print('  PLACE', q, flush=True) for q in res['rescored'] if q['dir'] == 'place']; print('  rescored', len(X), 'tracks', round(time.time() - a), 's', flush=True)
+        json.dump(res, open(f, 'w'), default=float)
+    except Exception as e: import traceback; traceback.print_exc(); print('  rescore failed', repr(e), flush=True)
     sp = [dict(who=b['who'], V=b['V'], v=b['v'], delta=b['delta']) for b in j['boxes'] if b.get('V')]
     if sp:
         rows = sorted({y for x, y in G}) if m.get('blocks') else sorted({int(np.clip(np.mean(b['y']), 0, 2047)) // 256 * 256 for b in j['boxes'] if b.get('V')}); I = plant(d, sp, rows); lim = m.get('blocks', [0, 2048]); do_clean(d, '_p', rng=(max(lim[0], min(rows) - 128), min(lim[1], max(rows) + 384))); Q = stack.run(d, MODE, signs=(1,), only=[g for g in G if g[1] in rows], tag='_p'); FP = stack.Field(d, MODE, '_p'); res['plants'] = []
