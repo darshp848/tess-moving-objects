@@ -21,16 +21,25 @@ BRANCHES = None
 def branches(): return [b for b in git('branch', '-r', '--format=%(refname:short)').split() if '/' in b and not re.search('gaia|HEAD|/main$|/linker$', b)] + ['HEAD']
 
 
+SNAP = C / 'snap.json'; PINNED = False
+
+
 def collect():
     """{(field, mode): dict(json, src)}; the same file on several branches counts once, a field's owner branch first."""
     out = {}
+    if PINNED:                                               # the lists of the run that is being published, not newer ones
+        out = {tuple(k.split('|')): v for k, v in json.loads(SNAP.read_text()).items()}
+        for o in out.values(): o['json'] = json.loads((C / f"{o['sha']}.json").read_text())
+        return out
+    own = {'a': 'hj', 'b': 'bdm', 'c': 'cen', 'gates': '', 'epoch2': '', 'p': 'p'}
     for b in sorted(branches(), key=lambda b: (b != 'origin/lead', b)):
         for l in git('ls-tree', '-r', b, 'results').splitlines():
             m = NAME.search(l)
             if not m or m[1] == 'check': continue
             k = (m[2], 'slow' if m[3] else 'fast'); sha = l.split()[2]
-            if k in out: out[k]['also'] += [b] if out[k]['sha'] != sha else []; continue
-            out[k] = dict(sha=sha, src=b.replace('origin/', ''), part=m[1], also=[])
+            home = b == 'origin/lead' if not own.get(m[1]) else b[-1] in own[m[1]] and 'survey-' in b
+            if k in out and not (home and not out[k]['home']): out[k]['also'] += [b] if out[k]['sha'] != sha else []; continue
+            out[k] = dict(sha=sha, src=b.replace('origin/', ''), part=m[1], home=home, also=[])
     for k, o in out.items():
         f = C / f"{o['sha']}.json"
         if not f.exists(): f.write_text(git('cat-file', '-p', o['sha']))

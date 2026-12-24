@@ -67,26 +67,34 @@ def setup(L, P):
         if a: f.pk0 = (a[0]['line']['start'], a[0]['line']['stop']); SECT[f.meta['sector']] = f.pk0
 
 
-def init(shifts):
-    global NS
-    NS = shifts; setup(*load())
+NS = 10
 
 
-def pair_fits(S, f, at, cand, Y, sig, dl):
+def pair_fits(S, f, at, cand, Y, sig, WW):
     """Screen rows Y (one sigma pair for all) and fit the ones that pass. cand(i) gives the full track of row i."""
-    W = desk.precision(at, sig); c = desk.chi(at, W, Y); m = c.min(1); out = []
-    for i in np.where(m < desk.LIM)[0]:
-        q = desk.quick(S, cand(i), at[0][np.argsort(c[i])])
-        if link.verdict(q) == 'LINK' and far_ok(S.tr, dict(cand(i), key=f.key, delta=dl), q): out.append((i, q))
-    return out, int((m < desk.LIM).sum())
+    if sig not in WW: WW[sig] = desk.precision(at, sig)
+    c = desk.chi(at, WW[sig], Y); out = []
+    for i in np.where(c.min(1) < desk.LIM)[0]:
+        t = cand(i); q = desk.quick(S, t, at[0][np.argsort(c[i])])
+        if link.verdict(q) == 'LINK': out.append((i, q, *grade(S.tr, t, q)))
+    return out
 
 
-TOL = json.load(open(lite.R / 'tools/p/dist_tol.json')) if (lite.R / 'tools/p/dist_tol.json').exists() else None
+GRADE = 'v2'; CUT = 16.81, 15.09; QMIN = 2.
 
 
-def tol(t):
-    """95% limit of |ln(distance fitted inside the sector / true distance)| from the injections of delta_test.py, by range and z."""
-    r = TOL[t['key'][1]]; return next(v for zmax, v in r if t['z'] < zmax)
+def s_d(t): return (.13 if t['z'] < 7.5 else .09) if t['key'][1] == 'fast' else (.18 if t['z'] < 7.5 else .17)
+def s_v(t): return .15 if t['key'][1] == 'fast' else .21
+
+
+def grade(ta, tb, q):
+    """(passes, T, parts) of PROTOCOL-P version 2."""
+    if link.verdict(q) != 'LINK' or q['q'] < QMIN: return False, None, None
+    d = [np.log(a / t['delta']) / s_d(t) for a, t in zip(dists(ta, tb, q), (ta, tb))]; T = q['chi2'] + d[0]**2 + d[1]**2
+    if T > CUT[0]: return False, T, d
+    v = dmag(ta, tb, q)
+    if v is None: return T <= CUT[1], T, d
+    T += v * v / (s_v(ta)**2 + s_v(tb)**2 + .15**2); return T <= CUT[0], T, d
 
 
 def dists(ta, tb, q):
@@ -97,15 +105,9 @@ def dists(ta, tb, q):
     return o
 
 
-def far_ok(ta, tb, q):
-    """Protocol version 2: the joint orbit must agree with the distance that the curve inside each sector gave."""
-    return TOL is None or all(abs(np.log(d / t['delta'])) < tol(t) for d, t in zip(dists(ta, tb, q), (ta, tb)))
-
-
 def near(S, ta, at):
-    """Grid points whose distance is allowed by A's own curve (with one grid step to spare)."""
-    if TOL is None: return at
-    k = abs(np.log(1 / S.par[at[0], 4] / ta['delta'])) < tol(ta) + .1; return tuple(q[k] for q in at)
+    """Grid points whose distance A's own curve allows (4.1 widths, the most that T lets through, and one grid step)."""
+    k = abs(np.log(1 / S.par[at[0], 4] / ta['delta'])) < 4.1 * s_d(ta) + .1; return tuple(q[k] for q in at)
 
 
 def dmag(ta, tb, q):
@@ -118,40 +120,42 @@ def dmag(ta, tb, q):
     return round((tb['V'] - v[1]) - (ta['V'] - v[0]), 2)
 
 
-def chance1(S, f, rng, n=12000, maxfit=150):
-    """Expected number of links of A with unrelated peaks of this list (PROTOCOL-P c1). Returns c1 and its counts."""
-    B = f.pk['fwd'] + f.pk['rev']
-    if not B: return 0., 0, 0
-    fr = f.cen; at = near(S, S.tr, S.at(f.meta['sector'], fr)); nl = 0.; per = max(1, n // len(B)); tot = 0; nfit = 0; hits = []
+def chance1(S, f, rng, n=12000, maxfit=150, want=10**9):
+    """c1 of PROTOCOL-P version 2: (expected links of A with the unmatched peaks of this list, links counted, places fitted)."""
+    B = [t for t in f.pk[S.tr['dir']] if not t['known']]; at = near(S, S.tr, S.at(f.meta['sector'], f.cen)) if B else ((),); hits = []; tot = 0
     if not len(at[0]): return 0., 0, 0
+    per = max(1, n // len(B))
     for tb in B:
-        h = tb['h']; x, y = rng.uniform(0, 2048, (2, per)); Y, _ = many(f, h, x - h['x'], y - h['y']); tot += per; W = desk.precision(at, (tb['line']['sigma_pos'], tb['line']['sigma_rate'])); c = desk.chi(at, W, Y); m = c.min(1); hits += [(tb, x[i] - h['x'], y[i] - h['y'], at[0][np.argsort(c[i])[:60]]) for i in np.where(m < desk.LIM)[0]]
-    k = rng.permutation(len(hits))[:maxfit]; nl = 0
-    for i in k: q = desk.quick(S, moved(f, *hits[i][:3]), hits[i][3]); nl += link.verdict(q) == 'LINK' and far_ok(S.tr, hits[i][0], q); fr_ = nl / max(len(k), 1) * len(hits) / tot; return fr_ * len(B) / 2, nl, len(k)
+        h = tb['h']; x, y = rng.uniform(0, 2048, (2, per)); Y, _ = many(f, h, x - h['x'], y - h['y']); W = desk.precision(at, (tb['line']['sigma_pos'], tb['line']['sigma_rate'])); c = desk.chi(at, W, Y); hits += [(tb, x[i] - h['x'], y[i] - h['y'], at[0][np.argsort(c[i])[:60]]) for i in np.where(c.min(1) < desk.LIM)[0]]
+    nl = nf = 0
+    for i in rng.permutation(len(hits))[:maxfit]:
+        t = dict(hits[i][0], line=moved(f, *hits[i][:3])['line']); nf += 1; nl += grade(S.tr, t, desk.quick(S, t, hits[i][3]))[0]
+        if nl >= want: break
+    return nl / max(nf, 1) * len(hits) / per, nl, nf
 
 
 def job(a):
     i, todo = a; ta = PP_[i]; todo = [LL[k] for k in todo]; rng = np.random.default_rng([i, len(todo)] + [int(f.sha[:7], 16) for f in todo]); sec = {f.meta['sector']: SECT[f.meta['sector']] for f in todo}; out = []; tried = []
     if not sec: return out, tried
-    S = desk.Src(ta, sec); C1 = {}
-    def rec(kind, f, tb, q, shift=None):
-        if f.key not in C1: C1[f.key] = chance1(S, f, rng, *((40000, 400) if kind in ('real', 'rev') else ()))
-        out.append(dict(kind=kind, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb.get('n', nb), ka=ta['known'], kb=kb, za=ta['z'], zb=tb['z'], c1=C1[f.key][0], c1n=C1[f.key][1:], dV=dmag(ta, dict(tb, V=vb), q), dist=dists(ta, tb, q), noisy=LL[ta['key']].noisy or f.noisy, shift=shift, **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
+    S = desk.Src(ta, sec, 4.1 * s_d(ta) + .4); C1 = {}
     for f in todo:
         at = near(S, ta, S.at(f.meta['sector'], f.cen))
+        tried.append(f.key)                                  # tried, also when no orbit can reach this CCD: the forward and reversed pair counts then agree
         if not len(at[0]) or np.abs(at[1][:, :2]).max(1).min() > np.radians(12): continue
-        d = ta['dir']; tried.append(f.key)
-        for tb in f.pk[d]:
-            nb, kb, vb = tb['n'], tb['known'], tb['V']; sg = (tb['line']['sigma_pos'], tb['line']['sigma_rate']); h = tb['h']
-            a = rng.uniform(0, 2 * np.pi, 6 * NS); r = rng.uniform(100, 400, 6 * NS); dx, dy = r * np.cos(a), r * np.sin(a); ok = (abs(h['x'] + dx - 1024) < 1024) & (abs(h['y'] + dy - 1024) < 1024); dx, dy = np.r_[0, dx[ok][:NS]], np.r_[0, dy[ok][:NS]]
-            Y, _ = many(f, h, dx, dy); L, _ = pair_fits(S, f, at, lambda j: tb if j == 0 else moved(f, tb, dx[j], dy[j]), Y, sg, h['delta'])
-            for j, q in L: rec(('real' if j == 0 else 'shift') if d == 'fwd' else ('rev' if j == 0 else 'revshift'), f, tb, q, int(j))
+        WW = {}
+        for tb in f.pk[ta['dir']]:
+            h = tb['h']; x, y = rng.uniform(0, 2048, (2, 3 * NS)); ok = np.hypot(x - h['x'], y - h['y']) > 100; dx, dy = np.r_[0, x[ok][:NS] - h['x']], np.r_[0, y[ok][:NS] - h['y']]; Y, _ = many(f, h, dx, dy)
+            for j, q, good, T, d in pair_fits(S, f, at, lambda j: dict(tb, line=moved(f, tb, dx[j], dy[j])['line']) if j else tb, Y, (tb['line']['sigma_pos'], tb['line']['sigma_rate']), WW):
+                kind = {('fwd', 0): 'real', ('fwd', 1): 'shift', ('rev', 0): 'rev', ('rev', 1): 'revshift'}[ta['dir'], int(j > 0)]
+                if j and not good: continue
+                if good and f.key not in C1: C1[f.key] = chance1(S, f, rng, *((30000, 200) if not j else ()))
+                out.append(dict(kind=kind, good=bool(good), T=T, dist=d, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb['n'], za=ta['z'], zb=tb['z'], c1=C1[f.key][0] if good else None, dV=dmag(ta, tb, q), **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
     return out, tried
 
 
 def run(procs=4, shifts=10, log=print):
     """Only list pairs that are not in the cache (by content of both files) are computed. Names of known objects are put on afterwards."""
-    t0 = time.time(); L, P = load(); setup(L, P); cf = lite.C / f'pairs{"2" if TOL else ""}_{shifts}.pkl'; C = pickle.load(open(cf, 'rb')) if cf.exists() else {}; jobs = []
+    t0 = time.time(); L, P = load(); setup(L, P); cf = lite.C / f'pairs_{GRADE}_{shifts}.pkl'; C = pickle.load(open(cf, 'rb')) if cf.exists() else {}; jobs = []
     for A in L.values():
         t = A.pk['fwd'] + A.pk['rev']; todo = [B.key for B in L.values() if t and hasattr(B, 'pk0') and B.pk0[0] > A.pk0[1] and (A.sha, B.sha) not in C]
         if todo: jobs += [(q['n'], todo) for q in t]
@@ -161,8 +165,10 @@ def run(procs=4, shifts=10, log=print):
         for k, q in enumerate(f.pk['fwd'] + f.pk['rev']): loc[q['n']] = (f.sha, k)
     for i, td in jobs:
         for k in td: new.setdefault((loc[i][0], L[k].sha), [[], []])
+    lite.SNAP.write_text(json.dumps({'|'.join(k): dict(sha=f.sha, src=f.src, part='', also=[]) for k, f in L.items()}))
     if jobs:
-        with Pool(procs, initializer=init, initargs=(shifts,)) as p:
+        global NS; NS = shifts
+        with Pool(procs) as p:      # forked: the workers share the loaded lists
             for k, ((i, td), (o, t)) in enumerate(zip(jobs, p.imap(job, jobs, chunksize=4))):
                 for r in o: r.update(la=loc[r['na']], lb=loc[r['nb']]); new[r['la'][0], r['lb'][0]][0].append(r)
                 for q in t: new[loc[i][0], L[q].sha][1].append(loc[i][1])

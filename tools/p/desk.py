@@ -16,12 +16,14 @@ LIM = 30.     # worst right pair in test_screen.py: 13.7
 
 
 @njit(cache=True, error_model='numpy')
-def grid(q, F, o0, t0, tA, oA, yA, ts, obs, tg0, P, M, G, FV, sp, sv, vs, xs):
+def grid(q, F, o0, t0, tA, oA, yA, ts, obs, tg0, P, M, G, FV, sp, sv, vs, xs, glo, ghi):
     """p for every grid point fitted to A's line, predictions (point, variant, time, 3), and whether the orbit is bound."""
     ng, nv = G.size, FV.size; n = ng * nv; out = np.full((n, 5, ts.size, 3), np.nan); par = np.zeros((n, 6)); ok = np.zeros(n, np.bool_); h = tA[1] - tA[0]; tm = (tA[0] + tA[1]) / 2 - t0
     for i in range(ng):
         for j in range(nv):
-            c = i * nv + j; p = np.zeros(6); p[4] = G[i]; p[5] = FV[j] * np.sqrt(2 * link_GM * G[i]) * G[i]
+            c = i * nv + j; p = np.zeros(6); p[4] = G[i]; par[c, 4] = G[i]
+            if G[i] < glo or G[i] > ghi: continue
+            p[5] = FV[j] * np.sqrt(2 * link_GM * G[i]) * G[i]
             for it in range(4):
                 u = link.model(p, F, o0, t0, tA, oA, tg0, P, M)
                 for k in range(2):
@@ -44,11 +46,11 @@ link_GM = link.GM
 
 class Src:
     """Track A with its orbit grid carried to the sectors (dict sector -> (start, stop))."""
-    def __init__(self, tr, sect):
+    def __init__(self, tr, sect, lim=None):
         L = tr['line']; self.tr = tr; self.F = link.frame_at(L['ra'], L['dec']); tm = (L['start'] + L['stop']) / 2; self.t0 = float(np.round(tm - PT[0]) + PT[0]); self.o0 = ephem.tess([self.t0])[0]; hl = (L['stop'] - L['start']) / 2
         tA = tm + np.array([-K0, K0]) * hl; r = np.array([L['rate_ra'], L['rate_dec']]) / AS; yA = np.array([-K0, K0])[:, None] * hl * r; self.S = sorted(sect)
         ts = np.concatenate([[sum(sect[s]) / 2 + q * (sect[s][1] - sect[s][0]) / 2 for q in (-K0, K0)] for s in self.S]); k = int(round(self.t0 - PT[0])); self.sp, self.sv = L['sigma_pos'] / AS, L['sigma_rate'] / AS; self.ts = ts
-        self.par, self.ok, self.U = grid(None, self.F, self.o0, self.t0, tA, ephem.tess(tA), yA, ts, ephem.tess(ts), PT[0], PP, MASS, G, FV, self.sp, self.sv, (PP[k + 1, 0] - PP[k - 1, 0]) / 2, PP[k, 0])
+        self.par, self.ok, self.U = grid(None, self.F, self.o0, self.t0, tA, ephem.tess(tA), yA, ts, ephem.tess(ts), PT[0], PP, MASS, G, FV, self.sp, self.sv, (PP[k + 1, 0] - PP[k - 1, 0]) / 2, PP[k, 0], *((0., 9.) if lim is None else (np.exp(-lim) / tr['delta'], np.exp(lim) / tr['delta'])))       # lim: largest |ln(distance / fitted distance)| kept
 
     def at(self, sector, f):
         """Mean and precision matrices of (position, rate) in the tangent plane f of one CCD, for the grid points near it."""

@@ -26,7 +26,9 @@ def about(p):
     s, c, k = map(int, re.findall(r'\d+', p['key'][0])); pat = re.compile(rf'(?<!\d)[sS]?0*{s}[ ,_]+{c}[-,_]{k}(?!\d)'); out = []
     for t, n, b in lines():
         if any(abs(a - p['x']) < .6 and abs(d - p['y']) < .6 for a, d in zip(n, n[1:])) and pat.search(t): out.append(t)
-    txt = ' // '.join(out); kind = 'known' if KNOWN.search(NOT.sub('', txt)) else 'bad' if BAD.search(txt) else ''; return kind, txt
+    txt = ' // '.join(out); kind = 'known' if KNOWN.search(NOT.sub('', txt)) else 'bad' if BAD.search(txt) else ''
+    if kind == 'known' and re.search(r',weak,', txt) and not re.search(r'\bMATCH\b|ALREADY KNOWN|,match,', txt): kind = ''        # session K calls it a weak match only
+    return kind, txt
 
 
 def label(P):
