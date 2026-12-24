@@ -1,0 +1,123 @@
+{
+ "seconds": 726.8778595924377,
+ "cases": [
+  {
+   "gap": "27 d",
+   "kind": "5 points, 6 arcsec",
+   "pair": "right",
+   "n": 200,
+   "linked": 200,
+   "other": {},
+   "median_abs_r_error_au": 0.12039240776695159
+  },
+  {
+   "gap": "27 d",
+   "kind": "5 points, 6 arcsec",
+   "pair": "wrong",
+   "n": 2000,
+   "linked": 0,
+   "other": {
+    "no: bad fit": 2000
+   }
+  },
+  {
+   "gap": "27 d",
+   "kind": "line, 5 arcsec, 0.7 arcsec/d",
+   "pair": "right",
+   "n": 200,
+   "linked": 200,
+   "other": {},
+   "median_abs_r_error_au": 0.2839970930050102
+  },
+  {
+   "gap": "27 d",
+   "kind": "line, 5 arcsec, 0.7 arcsec/d",
+   "pair": "wrong",
+   "n": 2000,
+   "linked": 0,
+   "other": {
+    "no: bad fit": 2000
+   }
+  },
+  {
+   "gap": "2 yr",
+   "kind": "5 points, 6 arcsec",
+   "pair": "right",
+   "n": 200,
+   "linked": 200,
+   "other": {},
+   "median_abs_r_error_au": 0.021137016111768325
+  },
+  {
+   "gap": "2 yr",
+   "kind": "5 points, 6 arcsec",
+   "pair": "wrong",
+   "n": 2000,
+   "linked": 1,
+   "other": {
+    "no: bad fit": 1999
+   }
+  },
+  {
+   "gap": "2 yr",
+   "kind": "line, 5 arcsec, 0.7 arcsec/d",
+   "pair": "right",
+   "n": 200,
+   "linked": 200,
+   "other": {},
+   "median_abs_r_error_au": 0.028498402674193457
+  },
+  {
+   "gap": "2 yr",
+   "kind": "line, 5 arcsec, 0.7 arcsec/d",
+   "pair": "wrong",
+   "n": 2000,
+   "linked": 2,
+   "other": {
+    "no: bad fit": 1998
+   }
+  },
+  {
+   "gap": "5 yr",
+   "kind": "5 points, 6 arcsec",
+   "pair": "right",
+   "n": 200,
+   "linked": 199,
+   "other": {
+    "no: bad fit": 1
+   },
+   "median_abs_r_error_au": 0.017065362011328133
+  },
+  {
+   "gap": "5 yr",
+   "kind": "5 points, 6 arcsec",
+   "pair": "wrong",
+   "n": 2000,
+   "linked": 3,
+   "other": {
+    "no: bad fit": 1997
+   }
+  },
+  {
+   "gap": "5 yr",
+   "kind": "line, 5 arcsec, 0.7 arcsec/d",
+   "pair": "right",
+   "n": 200,
+   "linked": 199,
+   "other": {
+    "no: bad fit": 1
+   },
+   "median_abs_r_error_au": 0.031151731781150716
+  },
+  {
+   "gap": "5 yr",
+   "kind": "line, 5 arcsec, 0.7 arcsec/d",
+   "pair": "wrong",
+   "n": 2000,
+   "linked": 9,
+   "other": {
+    "no: bad fit": 1991
+   }
+  }
+ ]
+}
