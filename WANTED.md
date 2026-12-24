@@ -26,7 +26,7 @@ Same conditions: only the chip that holds the place, calibrated, with header; pl
 | 2 | INT WFC runs 201910220147976301 to 201910220147976901, seven files | 2019-10-23 01:12 to 01:22 | r 71 each | 9.56688 -7.43075 (moves -12.3, -2.0 arcsec/h) | 1.4 x 0.5 | data request form at the ING archive in Cambridge: **needs the owner's yes** |
 | 3 | DECam c4d_130505_073310, 073454, 073640, 073824 (ooi_r) | 2013-05-05 07:33 to 07:38 | r 75 each | 260.32536 -28.10813 | 42 x 1.5 | NOIRLab archive, public |
 
-The three November 2020 HSC images are the best: one night, 20 minutes apart, S/N over 100 for a point of r 22.5. The rule for any of these is written before the files are opened here.
+The three November 2020 HSC images are the best: one night, three images within 20 minutes, S/N over 100 for a point of r 22.5. The rule for any of these is written before the files are opened here.
 
 Any other public DECam exposure of 60 s or more that holds the object on another date would help: 2018-09-06 near 353.26, -17.75 (about 0.05 deg/day); ask for the place of other dates.
 
