@@ -1,0 +1,19 @@
+Second-sector test of the two bright fast peaks: rule written before any prediction was computed
+Written 24 December 2026, 17:39 UTC (machine clock), session R. At this time I have read review/bright2/tess_orbits.json (three orbits: Sector 1 alone, Sector 29 alone, both as one body) and nothing else of review/bright2. No predicted place has been computed and no other field has been looked at for this.
+
+Peaks: P1 = S1 1-2 (89.7, 635.1), z 33.1, 9.69 px/day.  P2 = S29 1-1 (874.7, -0.7), z 30.2, 9.55 px/day.
+
+Step 1, predictions (bright_predict.py). For each of the three orbits, the place on every camera 1 and camera 2 CCD of Sectors 1, 2, 27, 28, 29, 30 at the start, middle and end of the sector, from the SPOC WCS of one frame per CCD (header only) and the JPL position of TESS. Listed: on a chip or not, share of the sector on the chip, mean speed in px/day.
+Error allowed for a place: for the one-body orbit, 60 px (the joint fit leaves residuals up to 34 arcsec = 1.6 px in the two sectors themselves; between and beyond them the orbit is less sure, and no covariance is carried here). For an orbit from one sector alone, carried into a neighbouring CCD of the same sector: 15 px. Carried to another sector: no fixed error, used only to choose where to look.
+
+Step 2, test. A field counts as a test field only if the predicted track is on the chip for at least half the sector.
+Order of use: (i) a field already searched by a worker (all branches): its saved peaks are read; (ii) otherwise the survey's own blind search (search.field code path, fast range) on the one or two best fields, as time allows.
+PASS for a hypothesis (one body; or "P1 continues"; or "P2 continues"): a forward peak that passes the cuts with z >= 12, within the error above of the predicted place at mid-sector, speed within 0.3 px/day of the predicted speed, and no known object named on it.
+FAIL for that hypothesis: the predicted track is on the chip at least half the sector and no forward peak with z >= 6 (saved lists start at 6.5: then "none saved at 6.5 or more") lies within three times the error above of the predicted place.
+Anything else (a peak of z 6.5 to 12 there, or a track mostly off the chip): NO DECISION.
+Controls reported with any pass: reversed peaks of the same field within the same box; forward peaks of z >= 12 in the whole field (how many places could have matched by chance = their number times the box area over the chip area).
+
+Words used at the end: "two separate peaks" (one-body fails or is not tested, each stands alone), "linked candidate" (a pass in a second or third sector on one orbit by this rule), "dropped" (a continuation field that holds the predicted track shows nothing: the peak is then not a body on that orbit, or not a body).
+
+Step 3, pictures. The survey's vet.picture for P1 and P2 if a cube can be loaded in the time; otherwise said as not done.
+Deadline 18:45 UTC. What is not finished is listed as not done.

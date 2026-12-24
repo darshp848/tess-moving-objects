@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## Summary for `REPORT.md` (state 17:40 UTC; entries below hold the numbers)
+## Summary for `REPORT.md` (final, 18:32 UTC; entries below hold the numbers)
 | Item | Verdict of the review | Word to use |
 |---|---|---|
 | Sector 2 offset of 12.5 arcsec | Not a light-time or time-stamp mistake in anyone's code. With my own code it is 11 arcsec and on the sky. TESS sees five times more light than ZTF finds in a point | moving source, probably not point-like |
@@ -16,11 +16,21 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | S13 1-3 p3 | Real on five nights (2022 nights weaker); very probably Han et al.'s Candidate-3 | confirmed from the ground; already reported as a candidate by others (very probably) |
 | S7 1-4 (783.8, 1741.8) | Ten images on six nights re-measured blind, one ground-only orbit that lands 0.4 px from the TESS peak; not TNO-8 | confirmed from the ground |
 | S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
-| S1 1-2 (z 33.1) and S29 1-1 (z 30.2), fast range | Bright, steady, no known object in the MPC orbit file or JPL's service; the six TESS places fit one orbit; DECam search: no decision; one 2019 image leans against the one-body orbit | two peaks (a third TESS sector is being tested) |
+| S1 1-2 (z 33.1) and S29 1-1 (z 30.2), fast range | Bright, steady, no known object in the MPC orbit file or JPL's service; the six TESS places fit one orbit; DECam search: no decision; one 2019 image leans against the one-body orbit. The S29 source was found blind by a second camera (z 32.8), so it is real on the sky | two peaks; one body not shown |
 | Whole survey, fast range | 195 forward peaks without a known object at z >= 7.5 in 120 fields; about 140 +- 53 expected false from shuffled data; false class reaches about z 14 | a fast peak below about z 14 is no evidence without a second sector or ground images |
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
 | Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; 13 single-image positions of our own on CFHT nights of 2008 and 2009 (rule first); seven unlinked positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others in 2025-26; a Centaur orbit |
+
+## 18:30 UTC. The two bright fast peaks, TESS test: the Sector 29 source is seen by a second camera; the one-body link cannot be tested in these sectors
+**Tested** (reviewer agent, rule 17:39 before any prediction, `review/reversed/bright_rule.txt`, README last section): where the orbits fall on the 8 chips of cameras 1 and 2 in Sectors 1, 2, 27, 28, 29 and 30; the survey's own blind search on S29 camera 2 CCD 4, which shares the strip of sky at the bottom edge of S29 camera 1 CCD 1 and had not been run by anyone; the standard pictures of all three detections.
+**Came out.**
+- S29 camera 2 CCD 4, blind: a peak of z 32.8 (65.9 before local scaling) at (1184.8, 8.7) at mid-sector where (1184.6, 8.7) was predicted, speed 9.56 against 9.66 px/day, V 20.6, no known object. It is the only forward peak of z 12 or more in the field; no reversed peak reaches 7.5.
+- So two cameras saw the same moving source in the same weeks. The S29 peak is not an artefact of the chip's bottom rows. This is not a second epoch and makes no link.
+- The one-body orbit falls on no other camera 1 or 2 chip in these six sectors, and the Sector 1 track lands on no neighbouring chip. TESS cannot test the link here.
+- Pictures: all three are clean, steady, compact sources (Sector 1: S/N 29 to 35 in each of the five parts on the chip). The dark lobes along the track are what the star subtraction leaves around a bright mover. A slight one-sided stretch of the core in Sector 1 and on camera 2 was not explained.
+**Follows.** S1 1-2 (z 33.1): one sector, a **peak**, steady, no known object found. S29 (z 30.2 and 32.8 in two cameras): one sector, a **peak**, steady, no known object found, real on the sky. Whether they are one body is open; the 2019 DECam image leans against the orbit as fitted. Bodies of V 20 to 20.6 at about 12 au that are in no list read today call for care before any claim: worker D's tool with recent reports and unlinked observations has not been run on them. Next places to look: later southern TESS cycles, and the DECam exposures of 2017 and 2025 that this machine cannot reach.
+**Not checked.** Sectors beyond 30 and cameras 3 and 4; worker D's tool; the stretch of the core against a star at the same chip place; why the camera 1 signal falls to zero in the last two days.
 
 ## 17:40 UTC. The two bright fast peaks (S1 1-2, S29 1-1): DECam search gives no decision
 **Tested** (measurement agent, `review/bright2/README.md`; rule 16:58 before any exposure list): Legacy Surveys exposure lists along both tracks from 20 days before to 20 days after each sector (518 places, four lists each); then, as an extension written before pixels, the one-body orbit from the six TESS places carried to DECam exposures listed by CADC for other dates.

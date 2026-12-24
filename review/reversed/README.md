@@ -453,3 +453,75 @@ What was done: the sky places at the start and end of the Sector 1 track, every 
 ## Not checked
 
 The pixels of either peak; bright stars, bleed columns or straps along the S29 path; worker D's tool on S1 1-2 (recent reports, isolated tracklets); a proper orbit fit of the pair; any ground archive; whether the neighbouring CCD of Sector 1 or other sectors hold the same source.
+
+---
+
+# Addition, 17:39 to 18:27 UTC: can TESS itself decide on the two bright fast peaks?
+
+Asked by the session lead. Rule first: `bright_rule.txt` (17:39 UTC, before any prediction). Predictions `bright_predict.py` -> `bright_predict.json`. Field runs with the survey's own code `bright_run.py` -> `bright_s0029_2_4.json`, `bright_s0001_1_2.json`, `bright_s0029_1_1.json` and three pictures (`bright_*.png`).
+
+## Verdict, in the project's words
+
+- **Two separate peaks.** No other TESS sector among 1, 2, 27, 28, 29, 30 (cameras 1 and 2) holds the track of the one-body orbit, so TESS cannot test the link in these sectors. It is neither a linked candidate nor dropped.
+- **P2 (S29 1-1) is a real source on the sky, not an artefact of the bottom rows of that chip: camera 2 saw it at the same time.** The strip of sky at the bottom edge of S29 camera 1 CCD 1 is also on S29 camera 2 CCD 4. A blind search of that chip finds one forward peak of z 12 or more in the whole field, **z 32.8 at (1184.8, 8.7), 0.2 px from the predicted place, 9.56 px/day (predicted 9.66), V 20.6 (camera 1: 20.5), no known object.** By the rule this is a pass for "P2 continues". It is the same sector and the same weeks, so it adds no second epoch and does not make a link.
+- **P1 (S1 1-2):** after it leaves the chip at x < 0 it lands on no camera 1 or 2 chip of Sector 1. No test. Its picture shows a steady bright source.
+- Neither is a streak or an edge artefact in the pictures. Both show the dark lobes on either side that the star subtraction leaves around a bright mover.
+
+## Step 1: where the orbits fall (three places: start, middle, end of the sector; px)
+
+Orbits from `review/bright2/tess_orbits.json`; TESS position from JPL (-95); WCS from one SPOC frame per CCD. Checked: all 8 CCDs of cameras 1 and 2 in Sectors 1, 2, 27, 28, 29 and 30. Only these come on a chip:
+
+| Orbit | Field | On chip | px/day | Start | Middle | End |
+|---|---|---|---|---|---|---|
+| one body | S1 1-2 (the peak itself) | 82% | 9.73 | 222, 662 | 90, 634 | -43, 629 |
+| one body | S29 1-1 (the peak itself) | 84% | 9.55 | 1001, 10 | 874, -1 | 752, 10 |
+| one body | **S29 2-4** | 84% | 9.67 | 1059, 1 | 1185, 9 | 1309, -6 |
+| S29 alone | S29 2-4 | 82% | 9.66 | 1059, 1 | 1185, 9 | 1309, -6 |
+| S1 alone | S28 2-3 | 100% | 8.98 | 89, 110 | 199, 133 | 313, 137 |
+| S29 alone | S1 1-2 | 100% | 7.46 | 1550, 258 | 1450, 245 | 1343, 248 |
+
+- The one-body orbit is on no chip of cameras 1 and 2 in Sectors 2, 27, 28 and 30. Cameras 3 and 4 were not computed (they look 30 deg and more further south).
+- The neighbouring CCDs of Sector 1 do not receive the S1 track after it leaves CCD 2.
+- The last two rows carry an orbit from one sector over two years. Such an orbit is not fixed well enough for that (the S29-alone fit is hyperbolic), and the rule gives them no error box. For the record: S1 1-2 has no forward peak of z 12 or more except P1, so nothing strong sits at (1450, 245). S28 2-3 was not run.
+
+## Step 2: the one test field, S29 camera 2 CCD 4
+
+Not run by any worker before (all branches checked at 17:41 UTC). Survey code, fast range, forward and reversed, cuts and local S/N unchanged; 3,635 frames, 10-minute cadence.
+
+| | Predicted (S29 alone; one body) | Found, blind |
+|---|---|---|
+| place at mid-sector | 1184.6, 8.7; 1185.3, 8.9 | **1184.8, 8.7** |
+| first and last place | 1059, 1 and 1309, -6 | 1059.3, 1.3 and 1307.9, -5.5 |
+| speed | 9.66; 9.67 px/day | 9.56 px/day (vx 9.56, vy -0.25) |
+| z after / before local scaling | at least 20 expected | **32.8 / 65.9** |
+| V, shape | 20.5 on camera 1 | 20.6, 0.95 |
+| segments | | 27.8, 30.9, 27.1, 9.1, 20.9, 31.5, 21.5, 0 (weights 75, 70, 73, 24, 54, 75, 57, 0) |
+| best distance | 12.3 au (camera 1 fit) | 12.7 au |
+| known object (`search/known.py`) | | none |
+
+Controls:
+- Forward peaks of z 12 or more in the whole field: one, this one. Forward peaks at z 7.5 or more: two (the other: z 8.7 at (957, 8), 11.2 px/day). Reversed peaks at 7.5 or more: none. Counts at 6.5: 89 forward, 66 reversed.
+- Reversed peaks within 200 px of the place: seven, all between z 6.0 and 6.4; the nearest is 50 px away.
+- Chance: with one peak of z 12 or more in the field and a box of 15 px radius, the chance of a strong peak falling in the box by accident is about 2 in 10,000.
+- The two cameras are separate optics and detectors. A bleed column, a strap, a ghost or a row effect on camera 1 CCD 1 cannot put a moving source at the matching sky place on camera 2 with the same brightness.
+Result by the rule: **PASS for "P2 continues"** (within 15 px: 0.2 px; speed within 0.3 px/day: 0.10; z 32.8; no known object).
+What it does not give: a second epoch. The same body in the same four weeks, seen twice.
+
+## Step 3: the pictures (the survey's `vet.picture`)
+
+- **S1 1-2, P1** (`bright_s0001_1_2_90_635.png`; my rerun gives the same peak as worker M's file, z 33.1): a bright compact source at the centre in the full sum, in odd and even bins and in each of the five sixths of the sector in which it is on the chip (29.7, 29.3, 32.7, 34.5, 28.9); the last sixth is empty because the source has left the chip. Running S/N rises steadily. S/N per bin 2 to 5 throughout, no single strong bins. Dark lobes on both sides along the track, as the cleaning leaves around bright movers. The core has a faint one-sided extension of a few pixels (toward upper left in the stamp). I cannot tell from the picture whether that is the camera's point-spread function at this place, the cleaning, or spread-out light. **A clean, steady source; not a streak; not an edge artefact.**
+- **S29 2-4, P2 on camera 2** (`bright_s0029_2_4_1185_9.png`): the same look: compact core in all, odd, even and every sixth (25.0, 27.3, 15.5, 22.5, 25.8, 6.0; the low ones are where the track is at or below the chip edge), steady rise with a flat stretch while it is off the chip, dark side lobes, slightly elongated core. **A clean, steady source.**
+- **S29 1-1, P2 on camera 1:** see the last lines of this section.
+
+## What stands now
+
+- P1: one sector, z 33.1, steady, no known object in the MPC file or at JPL. Still "a peak".
+- P2: one sector, two cameras, z 30.2 and 32.8, steady, no known object. Still "a peak", but no longer open to the edge-artefact objection.
+- One body: possible by the six TESS places (the measurer's fit: chi-square 5.6 for 12 numbers), not testable with these TESS sectors, and the 2019 DECam image leans against it as fitted. Open.
+- Not done: sectors beyond 30 and cameras 3 and 4 for the one-body orbit (later southern cycles: Sectors 61 to 69 and 87 to 96 would be the next places to predict); S28 2-3; worker D's tool on any of these fields; any error ellipse for the orbits.
+
+**S29 1-1, P2 on camera 1** (`bright_s0029_1_1_875_-1.png`; added 18:27 UTC; my rerun gives the same peak as worker B's file, z 30.2 at (874.7, -0.7), 9.55 px/day, the only forward peak of z 12 or more in the field): a compact, round source in the full sum, in odd and even bins (32.0 and 31.0) and in every sixth (22.6, 25.3, 9.3, 15.0, 20.9, 11.8; the third and fourth are where the track dips below the chip edge). Running S/N rises steadily with a flat stretch while the source is off the chip. Dark side lobes as in the other two pictures. No streak along the rows, no step at the edge. In the last two days the S/N per bin falls to about zero and below; I did not find out why (the end of an orbit, where scattered light is common, is my guess; not checked). **A clean, steady source; not an edge artefact.**
+
+Summary of the three pictures: the same kind of source in all three, bright, compact, steady through the sector, with the side lobes of the star subtraction. Worker M's "stretched image with dark lobes" in Sector 1 is what the picture shows: the lobes are the cleaning; the slight stretch of the core is there in Sector 1 and on camera 2 in Sector 29, less on camera 1. Whether the light is truly spread out needs a comparison with a star or a known object at the same chip place, which was not done.
+
+Machine: the three field directories under `data/` were removed after the runs. Finished 18:27 UTC.
