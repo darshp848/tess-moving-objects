@@ -10,3 +10,13 @@ Thu Dec 24 18:26:45 UTC 2026 Places on other nights: at most 2.1 in six images e
 Thu Dec 24 18:28:46 UTC 2026 (a) RESULT step 3: 25 July 2021 g: one star-like source of S/N 5.0 at the edge of the region (chi2 5.4), but 11 of 50 shifted places pass too: NOT PASSED. The pair stays a linked candidate.
 Thu Dec 24 18:28:46 UTC 2026 Found now: Sector 10 camera 1 CCD 1 was already searched today by the lead (results/records/run-logs/run_s0010_1_1.log on branch lead). I had not seen its peaks when the wide box (18:19) and the narrow box (18:26, x 378 to 796, y about 773 +- 10, vx -6.5 to -6.0, vy 0.2 to 0.3) were written and pushed. Now the lead's peak list is opened and compared with both boxes.
 Thu Dec 24 18:29:21 UTC 2026 S10 1-1 list opened (worker H, survey-h, results/part-a/s0010_1_1.json; H had already noted at 18:10 UTC that this peak and (a) fit one orbit, which I read only now). In the narrow box there is ONE forward peak of z >= 6.5 with the right speed: x 630.0 y 773.1 vx -6.19 vy 0.27, z 8.2. Predicted middle of the box: x 631.6 y 773.1 vx -6.17 vy 0.26. In the wide box of (a) it is also the only one. For (b) no peak lies in the wide box.
+Thu Dec 24 18:29:59 UTC 2026 JOINT FIT, N-body, 10 arcsec per TESS point:
+{'x': 629.950617265041, 'y': 773.1276916598451, 'vx': -6.193266793737963, 'vy': 0.2675545037388112, 'delta': 21.676857293389727, 'z': 8.197342135025185, 'tx': 512, 'ty': 768}
+S10 path ends px [[709.7, 774.9], [554.0, 780.9]] saved [[712.5, 775.0], [551.0, 781.3]] sky [[178.0878, -27.0682], [177.6516, -26.8502], [177.2673, -26.5952]]
+== TESS S10 + S37 only chi2 7.4 for 36 numbers, p 1.000 {'a': (53.18, 47.43, 63.67), 'e': (0.63, 0.57, 0.7), 'i': (24.65, 24.63, 24.67), 'q': (19.83, 19.08, 20.5), 'node': (269.01, 268.83, 269.22), 'peri': (316.31, 306.36, 324.18), 'r': (20.71, 20.58, 20.86)}
+   TESS residuals rms arcsec S37 [1.7 3.4] S10 [4.4 7. ]
+   DECam 59274.3345 measured minus predicted from TESS alone: E 5.3 N -1.9 arcsec, 1 sigma 15.5 x 3.1, chi2 0.1
+   DECam 59275.2757 measured minus predicted from TESS alone: E 5.5 N -2.0 arcsec, 1 sigma 15.3 x 3.1, chi2 0.1
+== TESS S10 + S37 + DECam pair chi2 8.5 for 40 numbers, p 1.000 {'a': (54.6, 47.97, 63.66), 'e': (0.64, 0.58, 0.7), 'i': (24.66, 24.64, 24.67), 'q': (19.67, 19.09, 20.25), 'node': (268.97, 268.82, 269.14), 'peri': (318.2, 309.97, 324.16), 'r': (20.68, 20.61, 20.76)}
+   TESS residuals rms arcsec S37 [2.2 3.1] S10 [3.9 7.3]
+So the S10 and S37 tracks alone, without DECam, put the object within 5.6 arcsec of both DECam sources (1 sigma 15 x 3).
