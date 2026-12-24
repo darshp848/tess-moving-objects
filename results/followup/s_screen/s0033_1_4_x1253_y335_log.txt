@@ -1,0 +1,17 @@
+18:38:38     0s 44367 starting orbits
+18:40:22   104s shell 0 to 13 d: listed 0 before, 62 after
+18:40:43   125s   usable [0, 62] half-width of predicted places [0.0, 43.2]
+18:40:47   130s   best starting orbit S/N 4.2
+18:41:02   144s   FIT all 62 images: S/N 5.8, r 22.65, orbit {"a": [7.142, 9.168, 29.231], "e": [0.727, 0.918, 0.94], "i": [27.778, 87.677, 146.042], "node": [81.584, 92.914, 106.506], "peri": [144.985, 170.082, 213.77], "M": [23.453, 206.712, 273.529], "r": [12.331, 13.818, 15.638], "delta": [11.364, 12.851, 14.671]}
+18:42:24   226s shell 13 to 25 d: listed 5 before, 22 after
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 164, in <module>
+    if __name__ == '__main__': main()
+                               ~~~~^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 135, in main
+    I = [Images(r_, P, cloud) for r_ in (before, after)]; rec = dict(shell=[a, b], listed=[len(before), len(after)], usable=[len(i.t) for i in I], halfwidth=[i.spread for i in I]); log('  usable', rec['usable'], 'half-width of predicted places', [round(i.spread, 1) for i in I])
+         ~~~~~~^^^^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 66, in __init__
+    if H > 700: raise MemoryError(f'predicted region too wide: half-width {s.spread:.0f} arcsec')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+MemoryError: predicted region too wide: half-width 134 arcsec

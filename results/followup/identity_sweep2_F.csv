@@ -1,0 +1,44 @@
+field,peak,z,designation,branch,n_mpc,arc_days,mpc_rms_alone,mpc_rms_joint,tess_max_arcsec,result
+s0002_1_1_slow,x430 y932,8.6,2025 VS38,survey-b,14,11,0.04,0.05,1.8,SAME (but 1 control passes: not decided)
+s0029_1_1_slow,x1954 y1554,8.0,2025 VL47,survey-b,,,,,,no result
+s0029_1_1_slow,x1028 y1056,7.6,2025 VS38,survey-b,14,11,0.04,6.22,309.6,different
+s0029_1_1_slow,x539 y989,7.7,2025 VS38,survey-b,14,11,0.04,0.16,14.1,SAME (but 1 control passes: not decided)
+s0029_1_1_slow,x539 y989,7.7,2025 VL47,survey-b,21,12,0.08,0.46,50.2,different
+s0035_1_1_slow,x1075 y648,9.6,2026 ED122,survey-b,41,26,0.08,13.89,213.9,different
+s0035_1_1_slow,x1075 y648,9.6,2026 EN125,survey-b,17,22,0.1,27.88,175.2,different
+s0035_1_1_slow,x1075 y648,9.6,2026 EX134,survey-b,27,55,0.06,6.38,885.7,different
+s0035_1_1_slow,x1075 y648,9.6,2026 GE21,survey-b,32,82,0.07,7.74,923.7,different
+s0034_1_1_slow,x829 y1784,10.2,2016 EE391,survey-c,17,8,0.11,31.67,440.7,different
+s0034_1_1_slow,x829 y1784,10.2,2025 YX24,survey-c,13,75,0.07,23.35,109.1,different
+s0034_1_2_slow,x653 y1673,8.5,2026 EN130,survey-c,11,39,0.09,0.1,7.7,SAME
+s0034_1_3,x1343 y1128,8.5,2026 EH139,survey-c,34,97,0.11,0.11,10.0,SAME
+s0034_1_3_slow,x1602 y1601,12.7,2026 ES136,survey-c,,,,,,no result
+s0034_1_3_slow,x1602 y1601,12.7,2017 BO239,survey-c,,,,,,no result
+s0034_1_3_slow,x1602 y1601,12.7,2015 BQ646,survey-c,17,11,0.13,5.27,72.9,different
+s0034_1_3_slow,x1133 y642,8.5,2026 DU90,survey-c,,,,,,no result
+s0034_1_3_slow,x1133 y642,8.5,2026 GZ20,survey-c,,,,,,no result
+s0034_1_3_slow,x1133 y642,8.5,2026 GN24,survey-c,10,24,0.08,3.2,61.0,different
+s0034_1_3_slow,x1343 y1128,7.6,2026 EH139,survey-c,,,,,,no result
+s0034_1_4_slow,x1145 y1994,10.0,2026 ES136,survey-c,14,39,0.04,7.81,672.2,different
+s0037_1_4_slow,x1519 y1331,8.4,2014 FC71,survey-c,18,,0.08,569.33,49282.6,different
+s0037_1_4_slow,x1519 y1331,8.4,2026 DW91,survey-c,13,84,0.08,128.86,1580.6,different
+s0037_1_4_slow,x1519 y1331,8.4,2026 GN22,survey-c,11,64,0.1,6.23,334.9,different
+s0037_1_4_slow,x1519 y1331,8.4,2026 GP22,survey-c,12,63,0.09,17.08,967.8,different
+s0037_1_4_slow,x1840 y1796,7.6,2026 DN89,survey-c,11,74,0.03,55.56,769.9,different
+s0037_1_4_slow,x1840 y1796,7.6,2026 JD12,survey-c,19,62,0.04,9.99,961.7,different
+s0007_1_1_slow,x1428 y1934,16.7,2026 AP33,survey-d,15,102,0.1,2.56,436.7,different
+s0007_1_1_slow,x1428 y1934,16.7,2026 AV33,survey-d,11,93,0.05,9.8,547.3,different
+s0007_1_1_slow,x1428 y1934,16.7,2026 ED122,survey-d,41,26,0.08,7.23,426.3,different
+s0007_1_1_slow,x1428 y1934,16.7,2026 EA124,survey-d,25,34,0.1,4.95,450.4,different
+s0011_1_2_slow,x1848 y1333,9.6,2026 FQ35,survey-d,16,28,0.09,103.42,1667.4,different
+s0012_1_2_slow,x1318 y771,8.0,2026 GK28,survey-d,15,58,0.12,3.15,251.6,different
+s0038_1_2_slow,x902 y1743,10.0,2026 GQ26,survey-e,16,82,0.08,102.98,1969.7,different
+s0038_1_2_slow,x902 y1743,10.0,2026 GP28,survey-e,12,73,0.07,19.14,1385.1,different
+s0046_1_4,x659 y1734,8.1,2014 HK537,survey-d,,,,,,no result
+s0046_1_4_slow,x831 y649,7.8,2000 SS331,survey-d,6,1,0.05,0.51,97.6,different
+s0046_1_4_slow,x831 y649,7.8,2026 GZ20,survey-d,,,,,,no result
+s0046_1_4_slow,x53 y528,7.7,2002 AO217,survey-d,6,1,0.1,0.15,9.9,SAME (but 3 control passes: not decided)
+s0046_1_4_slow,x53 y528,7.7,2004 VA76,survey-d,3,2,0.03,0.06,18.9,SAME (but 2 control passes: not decided)
+s0046_1_4_slow,x53 y528,7.7,2002 XF91,survey-d,5,57,0.19,3.63,48.0,different
+s0046_1_4_slow,x53 y528,7.7,2003 YZ179,survey-d,5,113,0.06,151.04,491.2,different
+s0007_1_2,x303 y888,8.8,2026 EC176,survey-e,10,55,0.08,0.1,8.4,SAME

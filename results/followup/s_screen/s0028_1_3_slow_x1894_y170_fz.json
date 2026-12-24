@@ -89,6 +89,44 @@
     5.372434642496557e-05
    ],
    "images_in_fit": 3
+  },
+  {
+   "shell": [
+    13,
+    25
+   ],
+   "listed": [
+    7,
+    2
+   ],
+   "usable": [
+    7,
+    2
+   ],
+   "halfwidth": [
+    63.44024835011699,
+    54.71354579058588
+   ],
+   "note": "fewer than 15 usable images: skipped"
+  },
+  {
+   "shell": [
+    25,
+    45
+   ],
+   "listed": [
+    9,
+    0
+   ],
+   "usable": [
+    9,
+    0
+   ],
+   "halfwidth": [
+    74.4873055634851,
+    0.0
+   ],
+   "note": "fewer than 15 usable images: skipped"
   }
  ]
 }

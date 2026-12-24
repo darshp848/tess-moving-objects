@@ -1,0 +1,20 @@
+18:21:39     0s 21817 starting orbits
+18:22:23    45s shell 0 to 13 d: listed 0 before, 17 after
+18:22:50    71s   usable [0, 15] half-width of predicted places [0.0, 29.1]
+18:22:51    72s   best starting orbit S/N 3.3
+18:22:59    81s   FIT all 15 images: S/N 5.0, r 21.83, orbit {"a": [21.412, 24.855, 74.109], "e": [0.407, 0.489, 0.814], "i": [44.136, 56.954, 94.764], "node": [344.875, 348.479, 355.557], "peri": [159.102, 179.654, 249.779], "M": [5.438, 20.602, 356.348], "r": [12.538, 13.812, 16.662], "delta": [11.56, 12.834, 15.684]}
+  IRSA gave no answer for 1 of 4 time blocks
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 164, in <module>
+    if __name__ == '__main__': main()
+                               ~~~~^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 134, in main
+    before, after = rows_for(mid, a, b); log(f'shell {a} to {b} d: listed {len(before)} before, {len(after)} after')
+                    ~~~~~~~~^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 108, in rows_for
+    lo, hi = max(P.t0 - b, FIRST_ZTF), P.t0 - a; before = irsa_list(el(mid), lo, hi) if hi > lo and a > 0 else []
+                                                          ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/user/tess-moving-objects/results/followup/code_F/fz.py", line 37, in irsa_list
+    if len(miss) > .2 * len(t): raise IOError(f'IRSA unanswered for {len(miss)} of {len(t)} blocks: stop, run again later')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: IRSA unanswered for 1 of 4 blocks: stop, run again later

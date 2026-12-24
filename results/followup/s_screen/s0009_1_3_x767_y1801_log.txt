@@ -1,0 +1,2 @@
+18:43:07     0s 26359 starting orbits
+18:43:32    25s shell 0 to 13 d: listed 0 before, 5 after

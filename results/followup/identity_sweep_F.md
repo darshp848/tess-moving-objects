@@ -37,3 +37,8 @@ Same code and rule. State at 18:08: about half of the pairs done; the list at th
 With this, 2026 EH139 is seen in two TESS sectors (S7 and S34), each fitting its 2026 arc: the "very probably" for it can go.
 
 Fail clearly (so far): S46 1-4 slow (831, 649) is not 2026 GZ20 (25 deg from the ZTF orbit of that object; the fit with its 7-day arc did not converge); S34 1-4 slow (1145, 1994) is not 2026 ES136 (it is TNO-8, see `s0007_1_4_336_1813.md`); S34 1-3 (1133, 642) is not 2026 GN24; S29 1-1 (1028, 1056) is not 2025 VS38; S29 1-1 (539, 989) is not 2025 VL47; and the pairs with 2026 JD12, EX134, AV33, DN89, GK28, 2002 XF91. No result: S46 1-4 fast (659, 1734) against 2014 HK537 (long arc, fit ran out of time).
+
+## Second sweep finished, 18:45 UTC
+43 pairs in `identity_sweep2_F.csv`. Matches: the four of the table above (2025 VS38 with both tracks; 2026 EN130; 2026 EH139; 2026 EC176). All other pairs with a result fail clearly.
+Void, and why: S46 1-4 slow (53, 528) against 2002 AO217 (1-day arc) and 2004 VA76 (2-day arc): the fit "passes", but so do two or three of the three shifted-track controls, so arcs this short decide nothing. The same holds for 2025 VS38 with one track only (one control passes); with both tracks no control passes.
+No result: S29 1-1 slow (1954, 1554) against 2025 VL47 and S46 1-4 fast (659, 1734) against 2014 HK537 (fits ran out of time); S34 1-3 (1602, 1601) against 2017 BO239 (no fit). The pairs with 2026 ES136, GZ20, DU90 in S34 1-3 were run by hand (see above and `s0034_1_3_1133_642.md`).

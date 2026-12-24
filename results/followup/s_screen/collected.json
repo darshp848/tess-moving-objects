@@ -5,6 +5,11 @@
   "fit 0-13 d: 11 images, S/N 4.6, depth r 21.6 | 13-25: 8 images, skipped | 25-45: 12 images, skipped"
  ],
  [
+  "s0003_1_2_x1001_y1442",
+  "not seen",
+  "fit 0-13 d: 25 images, S/N 4.9, depth r 21.8 | 13-25: 24 images, S/N 3.6, shifted max 4.5, depth r 22.6, fair miss"
+ ],
+ [
   "s0004_1_3_slow_x1870_y317",
   "no decision: predicted region too wide (too few images near the TESS date)",
   "fit 0-13 d: 32 images, S/N 4.4, depth r 22.5 | 13-25: 3 images, skipped"
@@ -15,9 +20,24 @@
   "fit 0-13 d: 15 images, S/N 5.2, depth r 21.9 | 13-25: 6 images, skipped | 25-45: 30 images, S/N 4.0, shifted max 4.9, depth r 22.2, fair miss"
  ],
  [
+  "s0006_1_4_x960_y1072",
+  "no decision: predicted region too wide (too few images near the TESS date)",
+  "fit 0-13 d: 10 images, S/N 5.1, depth r 21.5 | 13-25: 9 images, skipped"
+ ],
+ [
   "s0007_1_3_slow_x1666_y1977",
   "no decision: predicted region too wide (too few images near the TESS date)",
   "fit 0-13 d: 2 images, S/N 3.2, depth r 20.3 | 13-25: 11 images, skipped | 25-45: 14 images, skipped"
+ ],
+ [
+  "s0007_1_4_slow_x184_y1538",
+  "not seen",
+  "fit 0-13 d: 6 images, S/N 3.3, depth r 21.0 | 13-25: 228 images, S/N 17.7, shifted max 39.1, depth r 23.4, fair miss"
+ ],
+ [
+  "s0009_1_3_x767_y1801",
+  "running or no result",
+  ""
  ],
  [
   "s0021_1_3_slow_x868_y426",
@@ -26,8 +46,13 @@
  ],
  [
   "s0028_1_3_slow_x1894_y170",
-  "running",
-  "fit 0-13 d: 3 images, S/N 3.9, depth r 20.8"
+  "no decision: predicted region too wide (too few images near the TESS date)",
+  "fit 0-13 d: 3 images, S/N 3.9, depth r 20.8 | 13-25: 9 images, skipped | 25-45: 9 images, skipped"
+ ],
+ [
+  "s0033_1_4_x1253_y335",
+  "no decision: predicted region too wide (too few images near the TESS date)",
+  "fit 0-13 d: 62 images, S/N 5.8, depth r 22.8"
  ],
  [
   "s0034_1_3_slow_x1133_y642",
@@ -35,8 +60,23 @@
   "fit 0-13 d: 59 images, S/N 7.4, depth r 22.9 | 13-25: 56 images, S/N 6.5, shifted max 3.3, depth r 22.7, PASS | 25-45: 41 images, S/N 6.1, shifted max 4.1, depth r 22.3, PASS | 45-75: 74 images, S/N 7.2, shifted max 4.9, depth r 22.8, PASS | 75-130: 75 images, S/N 6.3, shifted max 4.3, depth r 22.8, PASS | 130-500 before: 340 images, S/N 14.0, shifted max 5.5, depth r 23.6, PASS | 130-500 after: 90 images, S/N 7.3, shifted max 4.7, depth r 22.8, PASS"
  ],
  [
+  "s0035_1_4_slow_x243_y1733",
+  "not seen",
+  "fit 0-13 d: 72 images, S/N 3.8, depth r 22.9 | 13-25: 23 images, S/N 2.8, shifted max 5.4, depth r 22.6, too shallow"
+ ],
+ [
+  "s0036_1_4_x792_y792",
+  "running",
+  "fit 0-13 d: 15 images, S/N 5.0, depth r 21.8"
+ ],
+ [
   "s0037_1_4_slow_x1519_y1331",
   "running",
   "fit 0-13 d: 18 images, S/N 3.8, depth r 22.0"
+ ],
+ [
+  "s0037_1_4_slow_x1840_y1796",
+  "not seen",
+  "fit 0-13 d: 13 images, S/N 4.3, depth r 21.7 | 13-25: 16 images, S/N 3.6, shifted max 4.9, depth r 21.8, too shallow"
  ]
 ]

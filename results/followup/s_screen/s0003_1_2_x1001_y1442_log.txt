@@ -1,0 +1,10 @@
+18:27:09     0s 10131 starting orbits
+18:27:33    24s shell 0 to 13 d: listed 0 before, 26 after
+18:28:00    52s   usable [0, 25] half-width of predicted places [0.0, 50.3]
+18:28:01    52s   best starting orbit S/N 3.6
+18:28:11    63s   FIT all 25 images: S/N 4.9, r 21.84, orbit {"a": [33.414, 54.659, 115.829], "e": [0.486, 0.714, 0.835], "i": [54.461, 67.902, 85.797], "node": [18.788, 25.946, 32.612], "peri": [20.957, 37.504, 319.635], "M": [4.802, 350.563, 357.626], "r": [17.851, 19.691, 21.66], "delta": [16.924, 18.764, 20.733]}
+18:30:30   201s shell 13 to 25 d: listed 25 before, 0 after
+18:32:03   294s   usable [24, 0] half-width of predicted places [104.8, 0.0]
+18:32:36   328s   TEST new images only, all: {"images": 24, "sn_best": 3.6312825679779053, "sn_median": 0.3307938277721405, "null_max": 4.511066436767578, "null_median": 3.31386137008667, "p": 0.1760797342192691, "expected_sn": 10.521451710947115, "R": [157.17892040924286, 419.143787757981], "halfwidth": 104.78594693949525, "lim5": 22.645989880525974, "verdict": "fair miss", "rmag_new": 23.016207313181532}
+18:32:36   328s   screen: shell failed, run stopped
+18:32:36   328s done
