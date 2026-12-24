@@ -142,3 +142,10 @@ SDSS RESULT, S17 object (13:26:26 UTC): both scans of 2009 pass.
 2012-12-01 05:00 F51 RA 341.70766 Dec +23.58746  1 sigma 0.07 x 0.03" PA 120  motion +1.56 E -3.66 N "/h
 2011-09-19 07:00 F51 RA 337.97232 Dec +25.58471  1 sigma 0.11 x 0.03" PA 74  motion -4.50 E -3.39 N "/h
 2010-08-15 12:00 F51 RA 334.31592 Dec +26.00371  1 sigma 0.14 x 0.03" PA 67  motion -4.82 E -1.26 N "/h
+
+PAN-STARRS RULE, S17 object, written 13:26:53 UTC. Only the number of catalogue detections per night has been seen, not where they are. It replaces the line search of stage 3, which is no longer needed: the places are now good to 0.15".
+  Catalogue: PS1 DR2 single-exposure detections; time = obsTime of the detection; place from s17_orbit5.json at that time, site F51.
+  Pass for one exposure: a detection with psfFlux / psfFluxErr >= 5 inside chi2 < 5.99 (covariance of the place plus 0.3" on each axis, so about 0.75"), and no PS1 detection of another night within 1.0".
+  A night with two or more such exposures counts twice as strong, but each exposure is a position of its own.
+  Control: the same test at 300 places shifted by 10 to 50" for every exposure. Exposures expected to show it (S/N >= 5 at g 22.9, r 21.9, i 21.6, z 21.3) and that do not are counted.
+  Then nightly stacks of the warps (pixels) for nights with an expected S/N >= 5: main rule.
