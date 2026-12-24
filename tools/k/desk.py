@@ -194,6 +194,7 @@ def main(D):
     rows, diffs = [], []
     of = OUT / 'outside.json'; outside = json.loads(of.read_text()) if of.exists() else dict(ident={}, horizons={})
     matched = {}
+    rp = OUT / 'reverse.json'; rev = json.loads(rp.read_text())['nearest'] if rp.exists() else {}
     cp = OUT / 'control.json'; C = list(json.loads(cp.read_text()).values()) if cp.exists() else []
     nc = len(C); n_weak = sum(v['sure'] == 'weak' and v['cls'] != 'NEAR' for v in C); n_near = sum(v['sure'] == 'match' or v['cls'] == 'NEAR' for v in C)
     for f, m, h in todo:
@@ -247,6 +248,11 @@ def main(D):
                 notes.append(f'desk own test: {sure}' + (f' {name} ({how})' if name else ''))
                 sure, name, how, chance = q['sure'], q['name'], 'identified by another session: ' + q['basis'], 'not calibrated'
                 best = None
+        for lab, ff, x_, y_ in REVERSE:
+            if ff == f and np.hypot(h['x'] - x_, h['y'] - y_) < 5 and lab in rev:
+                v = rev[lab]
+                notes.append('reverse test (our ground orbit run to the last-observation day of 4,949 short-arc catalog objects): ' +
+                             (f"nearest {v[0]['object']} at {v[0]['sep_arcmin']} arcmin, r {v[0]['r_cat']} against ours {v[0]['r_ours']}" if v else 'none within 1 deg'))
         rows.append(dict(field=f, range=m, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), passed_cuts=int(bool(h.get('good'))),
                          best_match=name, distance_px='' if not best or best['d'] is None else round(best['d'], 1),
                          speed_diff_px_day='' if not best or best['dv'] is None else round(best['dv'], 2), how_sure=sure, basis=how, chance=chance,
@@ -267,6 +273,11 @@ def ident_note(ci):
     if not d: return 'JPL sb_ident: nothing within 0.06 deg box'
     F = ci['fields']; i = F.index('Dist. from center Norm (")'); n, dist = min(((r[0], float(r[i])) for r in d), key=lambda v: v[1])
     return f'JPL sb_ident: nearest {n} at {dist:.0f} arcsec' + (' (within 3 px; motion not compared)' if dist < 63 else ' (more than 3 px)')
+
+
+REVERSE = [('S23 1-2 (729,253) peak 3', 's0023_1_2', 729.4, 253.2), ('S17 1-3 (956,1607)', 's0017_1_3', 955.9, 1606.6), ('S19 1-4 (72,1900) peak 4', 's0019_1_4', 71.9, 1900.3),
+           ('S7 1-3 (1666,1977)', 's0007_1_3', 1666.0, 1976.8), ('S6 1-4 (960,1072)', 's0006_1_4', 959.9, 1071.9), ('S19 1-2 (848,803) peak 2', 's0019_1_2', 848.3, 803.2),
+           ('S2 1-3 (1545,1356)', 's0002_1_3', 1545.5, 1356.0), ('S11 1-4 (973,1832)', 's0011_1_4', 973.4, 1831.6), ('S17 1-4 (1315,548)', 's0017_1_4', 1315.5, 548.4)]
 
 
 def norm(s):
