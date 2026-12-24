@@ -26,7 +26,7 @@ def fetch(path, fn):
     for k in range(5):
         try:
             r = S.get(URL + path, timeout=(10, 180))
-            if r.status_code == 200 and r.content[:6] == b'SIMPLE': open(fn, 'wb').write(r.content); return True
+            if r.status_code == 200 and r.content[:6] == b'SIMPLE' and len(r.content) == int(r.headers.get('Content-Length', len(r.content))): open(fn + '.part', 'wb').write(r.content); os.replace(fn + '.part', fn); return True
             if r.status_code == 404: return False
         except requests.RequestException: pass
         time.sleep(3 + 3 * k)
@@ -86,7 +86,7 @@ def process(x, ra, de, tag):
     d = P + 'raw/'; os.makedirs(d, exist_ok=True); wf = d + x['file'].split('/')[-1]; mf = wf.replace('.fits', '.mask.fits'); sp = x['file'].split('.wrp.')[0] + f".stk.{x['filt']}.unconv.fits"; sf = d + sp.split('/')[-1]
     if not (fetch(x['file'], wf) and fetch(x['file'].replace('.fits', '.mask.fits'), mf) and fetch(sp, sf)): np.savez(out, fail='download'); return 'download'
     try:
-        hw = fits.open(wf)[1]; h = hw.header; hm = fits.open(mf)[1]; hs = fits.open(sf)[1]
+        hw = fits.open(wf, memmap=False)[1]; h = hw.header; hm = fits.open(mf, memmap=False)[1]; hs = fits.open(sf, memmap=False)[1]
         # skycell TAN: x = CRPIX - (ra-CRVAL)cos... use exact gnomonic projection
         a0, d0 = np.radians(h['CRVAL1']), np.radians(h['CRVAL2']); a, dd = np.radians(ra), np.radians(de); cosc = np.sin(d0) * np.sin(dd) + np.cos(d0) * np.cos(dd) * np.cos(a - a0)
         xi = np.cos(dd) * np.sin(a - a0) / cosc; eta = (np.cos(d0) * np.sin(dd) - np.sin(d0) * np.cos(dd) * np.cos(a - a0)) / cosc
@@ -135,7 +135,9 @@ if __name__ == '__main__':
     L = [x for x in (json.load(open(W + 'ps1_list.json')) if target == 'peak4' else list_known(des)) if x['type'] == 'warp' and x['filt'] in COL]
     ra, de, V = places(target, L, des); print(target, 'warps in g r i z:', len(L), flush=True)
     if cmd == 'get':
-        c = {}
+        c = {}; os.makedirs(P + 'raw/', exist_ok=True)
+        st_ = sorted({x['file'].split('.wrp.')[0] + f".stk.{x['filt']}.unconv.fits" for x in L}); print('stacks', len(st_), flush=True)
+        with ThreadPoolExecutor(3) as ex: print('stacks fetched', sum(ex.map(lambda p: fetch(p, P + 'raw/' + p.split('/')[-1]), st_)), flush=True)
         with ThreadPoolExecutor(3) as ex:
             for i, st in enumerate(ex.map(lambda i: process(L[i], ra[i], de[i], target), range(len(L)))):
                 c[st] = c.get(st, 0) + 1
