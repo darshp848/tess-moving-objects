@@ -149,11 +149,12 @@ def claims():
 if __name__ == '__main__':
     t0 = time.time(); S = [int(s) for s in known.mids() if s < 200]; headers(S, (1, 2, 3, 4), (1,)); headers(S); print('headers', sum(v is not None for v in H.values()), f'{time.time()-t0:.0f} s', flush=True)
     if sys.argv[1] == '-': sys.exit()
-    import csv, notes; R = json.load(open(sys.argv[1])); notes.label(R['peaks']); st = {(r['field'], r['range'], int(float(r['x'])), int(float(r['y']))): r for r in csv.DictReader(open(lite.R / 'tools/p/states.csv'))}; O = []
+    import csv, notes, re; R = json.load(open(sys.argv[1])); notes.label(R['peaks']); st = {(r['field'], r['range'], int(float(r['x'])), int(float(r['y']))): r for r in csv.DictReader(open(lite.R / 'tools/p/states.csv'))}; O = []
     for p in R['peaks']:
         if p['dir'] != 'fwd' or p['z'] < 7.5 or p['known'] or p['noisy']: continue
         q = next((v for (f, m, x, y), v in st.items() if f == p['key'][0] and m == p['key'][1] and abs(x - p['x']) < 4 and abs(y - p['y']) < 4), None); p['w'] = float(q['weight']) if q else .8 if p['z'] >= 10 else .6 if p['z'] >= 9 else .4 if p['z'] >= 8 else .15; p['state'] = q['state'] if q else 'open'
         if p['kind'] == 'bad' and not q: p['w'] = 0.; p['state'] = 'artefact or residue (field owner)'
+        if p['w'] > .05 and not q and re.search(r'Probably \d{4} [A-Z]{2}\d+|is \d{4} [A-Z]{2}\d+|,weak,NEAR|NEAR 20\d\d [A-Z]{2}\d+', p['note'], re.I): p['w'] = .05; p['state'] = 'probably a known object (field owner or session K)'
         O.append(p)
     with Pool(PROCS) as p: rows = p.map(one, [(dict(q), S if q['w'] > 0 else []) for q in O], chunksize=1)
     print(len(O), 'peaks without a match,', sum(map(len, rows)), 'peak-field rows', f'{time.time()-t0:.0f} s', flush=True)
