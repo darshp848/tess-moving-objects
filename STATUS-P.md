@@ -17,6 +17,19 @@
 
 **What this means.** A real pair of TESS peaks has c1 of 0.01 to 0.05, and the whole desk makes one or two chance links of that size. So a TESS pair alone can hardly pass the rule; a third sector or a ground image has to decide.
 
+## For the lead, 14:17 UTC: the bright peak of S11 1-4 is in Sector 37 too, on one orbit; boxes for a third sector
+Worker N searched S37 1-2 after its box was written here (13:02 UTC). The S37 1-2 fast peak (375, 1525), z 23.4, and S11 1-4 fast (973.4, 1831.6), z 27.0, fit one orbit: chi-square 5.8 for 3 (probability 0.12), T 6.5 with brightness (0.13 mag apart) and in-sector distances (15.7 and 17.8 au fitted, 16.5 and 17.6 on the orbit). 71 pairs were tried, one links.
+**Orbit from the two lines: r 17.5 au in 2019, i 151 deg (backward), perihelion about 16.7 au, eccentricity close to 1.** The size of the orbit is not measured: the fit stops at the edge of bound orbits. Known-object status: session K and the lead. The ghost test of `ADVICE.md` 14:00 still has to be done; a ghost would hardly follow one Sun-bound orbit over two years on two CCDs.
+
+**Rule for a third sector, written before any image of these CCDs was loaded** (`tools/p/third.py`, cloud of the joint fit):
+
+| CCD | x, 95% | y, 95% | speed px/day | Expected z |
+|---|---|---|---|---|
+| **S100 1-2** | 1036 to 1077 | 204 to 240 | 9.4 | about 20, if the brightness and depth are alike |
+| S101 1-4 | 1886 to 1938 | 915 to 944 | 10.8 | about 20 |
+
+Pass: a forward peak with z >= 7.5 inside the box widened by 30 px (15 px as usual, doubled because an orbit just over the bound limit is not in the cloud), speed within 0.5 px/day, and one orbit for all three sectors (fit probability over 0.001). This desk runs S100 1-2 itself after S47 1-1; S101 1-4 is free.
+
 ## For the lead and session G, 13:34 UTC: both S13 1-3 slow peaks come back in Sector 27
 Worker M searched S27 1-4 after its boxes were written here (13:02 UTC; claimed by M at 13:13). `tools/p/pair.py`, all 18 pairs of S13 1-3 slow (z >= 7.5) with S27 1-4 slow (z >= 6.5) tried, two link:
 

@@ -122,7 +122,7 @@ def dmag(ta, tb, q):
 
 def chance1(S, f, rng, n=12000, maxfit=150, want=10**9):
     """c1 of PROTOCOL-P version 2: (expected links of A with the unmatched peaks of this list, links counted, places fitted)."""
-    B = [t for t in f.pk[S.tr['dir']] if not t['known']]; at = near(S, S.tr, S.at(f.meta['sector'], f.cen)) if B else ((),); hits = []; tot = 0
+    B = [t for t in f.pk[S.tr['dir']] if not t['known']] if S.reach(f.meta['sector'], f.cen[2]) < 14 else []; at = near(S, S.tr, S.at(f.meta['sector'], f.cen)) if B else ((),); hits = []; tot = 0
     if not len(at[0]): return 0., 0, 0
     per = max(1, n // len(B))
     for tb in B:
@@ -139,8 +139,9 @@ def job(a):
     if not sec: return out, tried
     S = desk.Src(ta, sec, 4.1 * s_d(ta) + .4); C1 = {}
     for f in todo:
-        at = near(S, ta, S.at(f.meta['sector'], f.cen))
         tried.append(f.key)                                  # tried, also when no orbit can reach this CCD: the forward and reversed pair counts then agree
+        if S.reach(f.meta['sector'], f.cen[2]) > 14: continue
+        at = near(S, ta, S.at(f.meta['sector'], f.cen))
         if not len(at[0]) or np.abs(at[1][:, :2]).max(1).min() > np.radians(12): continue
         WW = {}
         for tb in f.pk[ta['dir']]:
