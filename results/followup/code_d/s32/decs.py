@@ -62,19 +62,20 @@ def zero(im, stars, band):
 C = f.Cloud(S, 3000, -830, 10, h=4.); D = {}; EN = {}
 from zero import catalog                   # Pan-STARRS1 stars: ra, dec, g, r, z
 for n, q in J.items():
-    L = list(q['mine']); st = catalog(n, q['ra'], q['de']); D[n] = [Im(q['mine'][r], q['ra'], q['de']) for r in L]; EN[n] = []
-    for r, im in zip(L, D[n]):
+    L = list(q['mine']); st = catalog(n, q['ra'], q['de']); L = [(r, c) for r in L for c in q['mine'][r]]; D[n] = [Im(c, q['ra'], q['de']) for r, c in L]; EN[n] = []
+    for (r, _), im in zip(L, D[n]):
+        im.ref = r
         im.t = q['t'][r] ; b = q['filt'][r][0]; im.b = b; im.zp = zero(im, st[b], b); im.depth = im.zp[0] - 2.5 * np.log10(5 * im.sd * 4 * np.pi * im.s**2); U = C.at(im.t, 'decam'); EN[n].append(f.offsets(U, q['ra'], q['de'])); print(n, r, im.name, b, 'star width "', round(im.s * 2.355 * .262, 2), 'zero point, stars, scatter', np.round(im.zp, 2), '5-sigma depth', round(im.depth, 2), flush=True)
-    im0 = D[n][0]; oth = []
+    im0 = max(D[n], key=lambda i: np.isfinite(i.sn).sum()); oth = []
     for c, (ref, m) in q['other'].items():
         if m == 0: continue
-        o = Im(c, q['ra'], q['de'])
+        o = Im(c, q['ra'], q['de']); raw.pop(c, None)
         if not o.ok: continue
         o.night = ref[4:10]; b = {'g': 'g', 'r': 'r', 'i': 'r', 'z': 'z', 'Y': 'z'}
         # depth compared with stars seen in both: S/N ratio of common sources
         A, B = im0.sources(30), None; v = o.near(A['ra'], A['de']); g = np.isfinite(v); o.rel = float(np.median(v[g] / A['sn'][g])) if g.sum() > 5 else 0.; oth.append(o)
     q['oth'] = [o for o in oth if o.rel > .6]; print('   other nights that are deep enough (S/N of common stars over 0.6 of ours):', [(o.night, round(o.rel, 2)) for o in q['oth']], 'left out', [(o.night, round(o.rel, 2)) for o in oth if o.rel <= .6], round(time.time() - T0), 's', flush=True)
-    for o in [o for o in oth if o.rel <= .6]: del o
+    raw.clear(); [delattr(o, k) for o in q['oth'] for k in ('d', 'G', 'bad')]; [setattr(o, 'sn', o.sn.astype('f4')) for o in q['oth']]
 raw.clear()
 
 
@@ -82,16 +83,16 @@ def lists(D_):
     """Per night: places of sources that count (offsets in arcsec from the centre at the time of image 1), S/N, magnitude by band."""
     R = {}
     for n, q in J.items():
-        c = np.cos(np.radians(q['de'])); e0, n0 = np.median(EN[n][0][0]), np.median(EN[n][0][1]); P = []
-        for im, (e, nn) in zip(D_[n], EN[n]): s = im.sources(4. if len(D_[n]) > 1 else 5.); P.append(np.c_[(s['ra'] - q['ra']) * c * 3600 - (np.median(e) - e0), (s['de'] - q['de']) * 3600 - (np.median(nn) - n0), s['sn'], im.zp[0] - 2.5 * np.log10(np.maximum(s['fl'], 1e-9))])
-        need = {4: 3, 2: 2, 1: 1}[len(P)]; seen = []; out = []
+        c = np.cos(np.radians(q['de'])); e0, n0 = np.median(EN[n][0][0]), np.median(EN[n][0][1]); P = {}; ref = list(dict.fromkeys(i.ref for i in D_[n])); bd = {i.ref: i.b for i in D_[n]}
+        for im, (e, nn) in zip(D_[n], EN[n]): s = im.sources(4. if len(ref) > 1 else 5.); P.setdefault(im.ref, []).append(np.c_[(s['ra'] - q['ra']) * c * 3600 - (np.median(e) - e0), (s['de'] - q['de']) * 3600 - (np.median(nn) - n0), s['sn'], im.zp[0] - 2.5 * np.log10(np.maximum(s['fl'], 1e-9))])
+        P = [np.concatenate(P[r]) for r in ref]; need = {4: 3, 2: 2, 1: 1}[len(P)]; seen = []; out = []
         for i, p in enumerate(P):
             for x in p:
                 if x[2] < 5 or any(np.hypot(x[0] - y[0], x[1] - y[1]) < 1 for y in seen): continue
                 seen.append(x); hit = [(k, r_[np.hypot(r_[:, 0] - x[0], r_[:, 1] - x[1]).argmin()]) for k, r_ in enumerate(P) if len(r_) and np.hypot(r_[:, 0] - x[0], r_[:, 1] - x[1]).min() < .6]
                 if len(hit) < need: continue
                 m = np.mean([v[:2] for _, v in hit], 0); mg = {}
-                for k, v in hit: mg.setdefault(D_[n][k].b, []).append(v[3])
+                for k, v in hit: mg.setdefault(bd[ref[k]], []).append(v[3])
                 out.append((m[0], m[1], [round(float(v[2]), 1) for _, v in hit], {k: float(np.mean(v)) for k, v in mg.items()}))
         if out:
             ra, de = q['ra'] + np.array([o[0] for o in out]) / 3600 / c, q['de'] + np.array([o[1] for o in out]) / 3600; V = np.array([o.near(ra, de) for o in q['oth']]); nt = np.array([o.night for o in q['oth']]); keep = [i for i in range(len(out)) if len(set(nt[np.isfinite(V[:, i])])) >= 2 and np.nanmax(V[:, i]) < 3.5]

@@ -101,7 +101,6 @@ def moves(R, st=1.5): k = np.arange(-int(R / st), int(R / st) + 1) * st; return 
 def main():
     if sys.argv[1] == 'get':
         L = json.load(open(D0 / sys.argv[2])); S = pickle.load(open(D0 / sys.argv[3], 'rb'))[1]
-        if len(sys.argv) > 5: S = known_cloud(S, sys.argv[5])
         d = [r['day'] for r in L]; C = f.Cloud(S, 500, min(d) - 30, max(d) + 30)
         for r in L: r['t'] = r['mjd'] + r['exptime'] / 2 / 86400; r['ra'], r['dec'], _, _ = C.middle(r['t'], 'ztf')
         json.dump(L, open(D0 / f'rows_{sys.argv[4]}.json', 'w')); T0 = time.time(); bad = {}
@@ -114,7 +113,6 @@ def main():
         print('done', len(L), 'not usable', bad); return
     a = argparse.ArgumentParser(); a.add_argument('run'); a.add_argument('name'); a.add_argument('orbit'); a.add_argument('d0', type=float); a.add_argument('d1', type=float); a.add_argument('--inject', type=float, nargs='*', default=[]); a.add_argument('--look', action='store_true'); a.add_argument('--tol', type=float, default=3.); a.add_argument('--tag', default=''); a.add_argument('--known'); a.add_argument('--thin', type=float, default=1.); a = a.parse_args(); T0 = time.time()
     rows = [r for r in json.load(open(D0 / f'rows_{a.name}.json')) if a.d0 <= r['day'] <= a.d1]; S = pickle.load(open(D0 / a.orbit, 'rb'))[1]
-    if a.known: S = known_cloud(S, a.known)
     ch = np.unique(S['chain'], axis=0); rng = np.random.default_rng(5); ch = ch[rng.permutation(len(ch))][:14600]; E, N = tracks(S, ch, rows); Ei, Ni = E[:, :600], N[:, :600]; E, N = E[:, 600:], N[:, 600:]; k = np.unique(np.rint(np.r_[E, N].T / a.thin), axis=0, return_index=True)[1]
     if len(k) > 1500:                    # leaves one orbit per neighbourhood: farthest-point choice
         X = np.r_[E, N].T.astype('f4') / np.sqrt(len(E)); d = np.full(len(X), 1e9); k = [0]

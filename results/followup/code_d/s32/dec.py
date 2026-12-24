@@ -11,7 +11,7 @@ if __name__ == '__main__':
         for q in (.05, .5, .95):
             i = k[int(q * len(k))]; r, d = x['ra'] + E[i] / 3600 / np.cos(np.radians(x['de'])), x['de'] + N[i] / 3600
             for c, ref in f.legacy_at(r, d, 'ls-dr10'): O.setdefault(c, [ref, 0]); O[c][1] += 1
-        J[n] = dict(mine={ref: c for c, (ref, _) in O.items() if ref in L}, other={c: (ref, m) for c, (ref, m) in O.items() if ref[4:10] != n}, ra=x['ra'], de=x['de'], t={r: X[r]['t'] for r in L}, filt={r: X[r]['filt'] for r in L}, exptime={r: X[r]['exptime'] for r in L}); jobs += [c for c in O]; print(n, J[n]['mine'], 'others', len(J[n]['other']), sorted({v[0][4:10] for v in J[n]['other'].values()}), flush=True)
+        J[n] = dict(mine={r: [c for c, (ref, _) in O.items() if ref == r] for r in L}, other={c: (ref, m) for c, (ref, m) in O.items() if ref[4:10] != n}, ra=x['ra'], de=x['de'], t={r: X[r]['t'] for r in L}, filt={r: X[r]['filt'] for r in L}, exptime={r: X[r]['exptime'] for r in L}); jobs += [c for c in O]; print(n, J[n]['mine'], 'others', len(J[n]['other']), sorted({v[0][4:10] for v in J[n]['other'].values()}), flush=True)
     json.dump(J, open(D0 / 'dec.json', 'w'))
     def one(c):
         for k in range(3):
