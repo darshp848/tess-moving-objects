@@ -24,3 +24,9 @@ SCREEN: the run stops at the first shell inside the first season (13-25, 25-45, 
   - A miss is weaker evidence than a pass in any case: the first fit follows the highest noise place if the object gives less than about S/N 5.5 in 13 days.
   - A shell with fewer than 15 usable images is skipped (not added, not a test).
 Every result is reported, also the nulls. Words: a peak "seen in ZTF" in the first season only is a "linked candidate"; "confirmed from the ground" only by the S17 rule.
+
+NOTE 15:47 UTC. IRSA answered only part of the requests from 15:39 on. Two things followed, both fixed in code pushed at 15:42 (before the result below was seen):
+ (1) a list with unanswered time blocks is no longer used: the program waits and tries again, and stops if over 20% of the blocks stay unanswered;
+ (2) an old driver was still running with the old listing. Its run of S34 1-3 (1133, 642) used a list with 2 of 4 time blocks unanswered in the shell 13-25:
+     S/N 4.84 at the predicted places (limit 5), highest of 300 shifted places 4.13. By the rule this is "not PASS", but the list was incomplete, so the run is void and is
+     made again with the full list. Both numbers will be reported. Log kept in s_screen/invalid_s0034_1_3_1133_642_log.txt.

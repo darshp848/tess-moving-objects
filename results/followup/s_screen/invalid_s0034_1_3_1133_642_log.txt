@@ -1,0 +1,12 @@
+15:40:22     0s 17058 starting orbits
+  IRSA gave no answer for 4 of 9 time blocks
+15:41:26    64s shell 0 to 13 d: listed 0 before, 45 after
+15:42:04   102s   usable [0, 45] half-width of predicted places [0.0, 27.9]
+15:42:06   104s   best starting orbit S/N 5.3
+15:42:20   118s   FIT all 45 images: S/N 6.8, r 22.42, orbit {"a": [23.865, 34.985, 79.683], "e": [0.362, 0.693, 0.903], "i": [13.717, 18.914, 40.023], "node": [271.079, 284.368, 301.468], "peri": [26.127, 93.431, 314.627], "M": [14.608, 120.031, 320.752], "r": [31.327, 33.659, 36.609], "delta": [30.361, 32.693, 35.643]}
+  IRSA gave no answer for 2 of 4 time blocks
+15:43:38   196s shell 13 to 25 d: listed 18 before, 13 after
+15:44:48   266s   usable [18, 13] half-width of predicted places [19.1, 7.5]
+15:45:30   308s   TEST new images only, all: {"images": 31, "sn_best": 4.842462539672852, "sn_median": 1.9632532596588135, "null_max": 4.126096725463867, "null_median": 2.0636088848114014, "p": 0.0033222591362126247, "expected_sn": 4.569786322807831, "R": [28.602212006963672, 76.27256535190313], "halfwidth": 19.06814133797578, "lim5": 22.325730258686317, "verdict": "too shallow", "rmag_new": 22.36035399601282}
+15:45:30   308s   screen: shell failed, run stopped
+15:45:30   308s done
