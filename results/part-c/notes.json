@@ -40,5 +40,7 @@
  "s0003_1_1 fwd 1085 811": "ARTEFACT: residue, low weight, bright asteroid (387) Aquitania crosses",
  "s0003_1_1_slow fwd 2023 1983": "UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C)",
  "s0003_1_1_slow fwd 2023 1984": "UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C)",
- "s0003_1_1_slow fwd 1311 1566": "UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C)"
+ "s0003_1_1_slow fwd 1311 1566": "UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C)",
+ "s0023_1_1 fwd 216 556": "ARTEFACT: star residue, signal only at the two ends",
+ "s0023_1_1_slow fwd 1694 330": "ARTEFACT: star residue beside a bright pair"
 }
