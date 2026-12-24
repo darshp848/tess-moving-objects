@@ -1,14 +1,24 @@
 """Turn a peak of the lead's pipeline (one entry of peaks_*.json) into a straight-line track for link.py.
 
-From the repository root:  python tools/c/from_peak.py FIELD_DIR MODE THRESHOLD > tracks.json
+From a folder that holds `search/`:  python .../tools/c/from_peak.py FIELD_DIR MODE THRESHOLD > tracks.json
 Forward peaks only. The path is the one the search summed; it is reduced to a line because distance and speed
 trade off inside one sector. Errors are assumptions, not measured per peak: 6 arcsec and 1 arcsec/day.
 """
 import json, sys
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, str(Path(__file__).resolve().parents[2])); sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path.cwd())); sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ephem, link
+
+
+class Small:
+    """What is needed of stack.Field after the cubes are gone (meta.json and t_MODE.json are kept)."""
+    def __init__(self, d, mode):
+        from search import geom
+        from search.load import get_wcs
+        self.meta = json.load(open(Path(d) / "meta.json")); self.t = np.array(json.load(open(Path(d) / f"t_{mode}.json")))
+        self.w = get_wcs(self.meta); self.obs = geom.observer(np.array([b["btjd"] for b in self.meta["bins"]]))
+        self.tref = float((self.t[0] + self.t[-1]) / 2)
 
 
 def convert(F, h, sigma=(6.0, 1.0)):
@@ -29,7 +39,6 @@ def convert(F, h, sigma=(6.0, 1.0)):
 
 
 if __name__ == "__main__":
-    from search import stack
     d, mode, thr = sys.argv[1], sys.argv[2], float(sys.argv[3])
-    F = stack.Field(d, mode); P = json.load(open(Path(d) / f"peaks_{mode}_fwd.json"))
+    F = Small(d, mode); P = json.load(open(Path(d) / f"peaks_{mode}_fwd.json"))
     print(json.dumps([convert(F, h) for t in P.values() for h in t["hits"] if h["z"] >= thr], indent=1))
