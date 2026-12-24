@@ -20,11 +20,11 @@ def fetch():
     if r.returncode: print('FETCH FAILED', r.stderr[-300:], flush=True)
 def claimed():
     s = set()
-    for b in 'bcdeh': 
+    for b in 'bcdehmn': 
         for l in git('show', f'origin/survey-{b}:CLAIMS-{b.upper()}.csv', ok=False).splitlines()[1:]:
             p = l.split(',')
             if len(p) > 3: s.add(tuple(map(int, p[:3])))
-    for b in ('lead', *[f'survey-{x}' for x in 'bcdeh']):
+    for b in ('lead', *[f'survey-{x}' for x in 'bcdehmn']):
         for l in git('ls-tree', '-r', '--name-only', f'origin/{b}', 'results/', ok=False).splitlines():
             n = Path(l).name
             if n.startswith('s0') and n.endswith('.json') and n.count('_') == 2: a = n[1:-5].split('_'); s.add(tuple(map(int, a)))
@@ -36,7 +36,7 @@ def queue():
     F = [r for r in csv.DictReader(open(R / 'FIELDS.csv')) if r['part'] == 'A']
     for g in '1234': q += [(int(r['sector']), int(r['cam']), int(r['ccd'])) for r in reversed(F) if r['group'][0] == g]
     x = Path('/home/user/extra.txt'); return q + ([tuple(map(int, l.split())) for l in x.read_text().splitlines() if l.strip()] if x.exists() else [])
-n = int(sys.argv[1]) if len(sys.argv) > 1 else 99
+n = 1  # the shell loop starts this script once per field
 while n and now() < END and not Path('/home/user/stop').exists():
     fetch(); c = claimed(); q = [f for f in queue() if f not in c]
     if not q: print('queue empty', flush=True); break
