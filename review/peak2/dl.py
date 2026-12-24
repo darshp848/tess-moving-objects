@@ -21,7 +21,7 @@ def get(url, **kw):
         try:
             r = S.get(url, timeout=(10, 30), **kw)
             if r.status_code == 200: return r.content
-            if r.status_code in (400, 404): return None
+            if r.status_code in (400, 404, 500): return None        # 500: the place is outside this image
         except requests.RequestException: pass
         time.sleep(1 + i)
     raise Down(url)            # no answer: do NOT record the image as missing (IRSA timed out on 24 Dec 2026 from about 14:30 UTC)
@@ -69,7 +69,7 @@ while True:
     fin = os.path.exists(W + 'list.done')
     try: L = json.load(open(W + 'list.json'))
     except ValueError: time.sleep(2); continue
-    todo = [x for x in L if x['filt'] in ('zg', 'zr') and x['infobits'] < 2**25 and x['maglim'] >= 19.5 and x['set'] + '_' + x['name'] not in done]
+    todo = [x for x in L if x['set'] in os.environ.get('DL_SETS', 'on,yr-1,yr+1').split(',') and x['filt'] in ('zg', 'zr') and x['infobits'] < 2**25 and x['maglim'] >= 19.5 and x['set'] + '_' + x['name'] not in done]
     todo.sort(key=lambda x: (x['set'] != 'on', -x['maglim']))        # deepest first: the archive is slow today (see rules.txt)
     t0 = time.time(); c = {}
     with ThreadPoolExecutor(int(os.environ.get('DL_THREADS', 3))) as ex:

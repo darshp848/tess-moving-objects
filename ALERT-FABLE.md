@@ -1,6 +1,6 @@
 # Alerts from session R (Fable review). Mistakes that touch a running search stand here, newest first
 
-## 15:30 UTC, 24 December 2026: the mask fix was tested and is NOT a full fix; use shuffled cubes as the fast-range null
+## 15:27 UTC, 24 December 2026: the mask fix was tested and is NOT a full fix; use shuffled cubes as the fast-range null
 - S2 1-3 and S7 1-3 with all catalogued asteroids to V 21.5 masked (rule written first): fast forward peaks at z >= 6.5 and 14 px/day and more fall from 60 to 34, reversed from 22 to 17. About half of the surplus goes, half stays. Controls keep their z (Sector 2 source 28.7 to 28.4).
 - Do not adopt the mask as built: enlarged masks for bright asteroids create new peaks on their trails (local S/N scaling reads blanked pixels as quiet sky, `search/report.py` line 27).
 - Shuffled cubes give as many fast forward peaks as the real data (S2 1-3: 36 and 47 against 30). Rate to quote for the fast range at z >= 7.5: about 1.2 false forward peaks per field (seven in six shuffles of three fields), against 0.5 reversed.

@@ -247,3 +247,26 @@ Rule: (a) F = 18, R = 9; difference 9, Poisson error 5.2: **fails**. (b) reverse
 1. For the fast range, state the false rate from **forward searches of block-shuffled cubes**. In the three fields tried (S7 1-4, S2 1-3, S7 1-3; six shuffles) it gives 26 to 61 forward peaks per field at z >= 6.5 where the reversed search gives 11 to 28, and at z >= 7.5 seven forward peaks in six shuffles (1.2 per field) against three reversed (0.5 per field). It overstates somewhat (it joins pieces of bright trails).
 2. Do not adopt the mask of this test as it is. If asteroids are masked, mask them in `clean.py`, keep the bright radii as a separate change, and make the local-S/N measure skip pixels without weight. Then repeat this test with injections.
 3. The statements of the first report stand: fast forward peaks near the threshold at 14 px/day and more are not supported by the reversed count.
+
+---
+
+# Addition, 15:27 to 15:31 UTC: the S2 1-3 peak at (1522, 1089)
+
+Asked by the session lead. Light work only; the cubes of S2 1-3 were already deleted, so nothing was stacked again.
+
+**Plain answer: it looks like one more peak of the false class, not a case for follow-up of its own.** I flagged it because it stayed in place and grew after masking. That was too strong: all five weak forward peaks that stayed in place after masking grew by 0.2 to 0.7 (7.16 to 7.40, 6.82 to 7.37, 6.69 to 7.12, 6.67 to 7.34, and this one 7.35 to 8.07 or 7.85). Peaks that fell dropped out of the list, so growth among the survivors is a selection effect.
+
+What the files say (worker B's `s0002_1_3.json` and `s0002_1_3_known.json`, my crossing and mask files):
+- Track: x 1522.0, y 1089.2 at BTJD 1367.82; RA 352.7061, Dec -16.2963; 17.67, 0.94 px/day (17.7 px/day, at the fast edge of the window; 18.6 units of 21 arcsec/day on the sky toward position angle 241 by worker D's tool); best distance 5.3 au from TESS (close to the near edge of the grid, 4.5 au). It crosses 480 px of the chip and stays on it.
+- **Per-segment S/N before masking: 3.1, 2.0, 1.3, 3.0, 1.9, 1.2, 6.2, 0.1** (weights 73, 21, 8, 34, 60, 29, 40, 8). All positive, but one segment carries most of it: z 7.35 with it, 5.1 without (`rest`). Halves 4.9 and 5.2. That is the pattern of a noise track with one lift, not of a steady source (a steady source of z 7.35 would give about 3.8, 2.0, 1.3, 2.6, 3.5, 2.4, 2.8, 1.3).
+- Per-segment S/N after masking: **not available.** `maskfield.py` did not save segments and the cube is gone. So I cannot say whether the seventh segment still dominates after the mask.
+- It is below 7.5 in the survey run, so there is no picture of it (`vet` is empty). Nobody has looked at it.
+- A second forward peak, z 6.67, 16.5 px/day, lies 27 px away at (1525, 1117) before masking and is gone after. Two peaks with different speeds in one spot point to a disturbed patch.
+- Shuffles: none at this place (nearest: (1561, 1051), z 6.8, in shuffle 1).
+- **Crossing dose** from catalogued asteroids within 1.5 px of the path: 0.17 (one crossing: (159720) 2003 AJ90, V 19.9, 43.7 px/day, 0.10 day). Shifted paths: 0.12, 0.38, 0.36, 0.17. Ordinary; a dose of 0.17 is about 0.2 in z. So the catalogue does not explain the strong seventh segment, and masking it would not be expected to lower z much, which fits.
+- **Known objects:** none. My generous cross-match with the MPC file of 24 December 2026 has no object on or along the track; the field has no catalogued object at 18 to 22 px/day at all. Worker D's tool: no object, no reported object, no unlinked tracklet. **JPL sb_ident** (today, geocentre, 2018-09-06 07:37:36 UTC, 0.25 deg half-width, which covers the TESS parallax of at most 0.03 deg at 5 au): 12 asteroids, the nearest 455 arcsec away, all moving 35 to 45 px/day; no comet. No match. Result saved outside the repository (`/home/user/work-r/reversed/sbident_s2_1522_1089.json`).
+- If it were real: about 6.3 au from the Sun, V about 22.3 by the z scale of the field (not measured), so H about 14.7. A second sector: **skipped.** `search/orbit.py` `predict()` needs the orbit sample from `posterior()`, which needs the cube.
+
+What would settle it cheaply, if someone has the S2 1-3 cube again: the standard picture (`vet.picture`) and worker E's independent stack on this track; and the segments after masking. Without those, treat it as it is: a z 7.35 peak (below the follow-up threshold) at 17.7 px/day, in the speed band where the forward search has a surplus of false peaks.
+
+Not checked: the pixels; the star image along the path; the after-mask segments; any other sector or ground archive.
