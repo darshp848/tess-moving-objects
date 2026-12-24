@@ -2,11 +2,25 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 3, 24 December 2026, 09:54 to 09:58 UTC (claims 19 to 22)
+
+**A correction to my own round 2.** I wrote that the search "cannot find" 2008 YB3 and that retrograde objects are simply missed. Too strong. They are not **looked for**, but a forward path at a wrong distance can follow part of their motion (the lead's toy model, `tools/retro_test.py`).
+
+**#22. Partly right; the reason given is too simple.** "...misses those nearer than about 13 au, because they move too fast..."
+- "Too fast" holds for orbits close to fully backward. It does not hold for tilted ones just past 90 degrees. JPL Horizons from TESS's neighbourhood: 2008 YB3 (inclination 105, 12.6 au) showed 9.6 to 16.7 pixels/day from July 2019 to April 2020, inside the searched speeds, while moving backward.
+- Say: "Backward orbits are not searched on purpose. Some may still be picked up; nearer than about 13 au most that are fully backward move too fast. Recovery has not been measured yet." The toy model uses circular orbits only and ignores the grid and cuts. Sure about the Horizons numbers.
+
+**#19. Right.** JPL gives 2006 UX184 H 8.78, so V about 22 in late 2019. The gate file has z 9.9 against a threshold of 7.5, and injection depth for 6 to 10 pixels/day puts the threshold near V 21.8 to 21.9, so it is near the limit. "Without being told where it was" holds, but in a field used to tune the method. It is not a Centaur by orbit size (a 38 au). Source: `results/part-gates/s0019_1_2.json` on `lead`.
+
+**#20. Right** as of `STATUS.md` 09:45. The gate runs are being redone, so it can change.
+
+**#21. Right.** Gaia DR4: a cleaned list of 2 billion sources (2.8 billion in all), mostly stars ([2612.06191](https://arxiv.org/abs/2612.06191), sec. 3.2). The Moon (about 1,800 to 2,000 arcsec) and naked-eye limit (about magnitude 6) are fine.
+
 ## Round 2, 24 December 2026, 09:43 to 09:48 UTC
 
 **`PROTOCOL.md` on `lead`, step 5: "all bound orbits (transverse speed up to 1.26 times the circular speed) moving eastward". WRONG in the word "all".**
 - A bound orbit can have up to 1.41 times the circular speed. The code (`search/geom.py`, `vmax = sqrt(1.6 GM / r)`, and `V @ east > 0`) leaves out (a) every object going round the Sun backwards (retrograde) and (b) very stretched orbits near their closest point (eccentricity over about 0.6).
-- This matters: in the JPL Centaur list, of 73 known objects brighter than V 21.5 at 7 to 22 au on 1 July 2019, 4 are retrograde (2008 YB3, 2014 AT28, 2016 FH13, 2011 GN27) and 1 is too fast (2018 RR2). About 7% of known ones. 2008 YB3 is on the lead's list of bright test objects and this search cannot find it.
+- This matters: in the JPL Centaur list, of 73 known objects brighter than V 21.5 at 7 to 22 au on 1 July 2019, 4 are retrograde (2008 YB3, 2014 AT28, 2016 FH13, 2011 GN27) and 1 is too fast (2018 RR2). About 7% of known ones. 2008 YB3 is on the lead's list of bright test objects and is not searched for (see round 3).
 - Injections use the same limits, so the completeness figure cannot show this loss.
 - Correct wording: "bound orbits that go round the Sun the same way as the planets, up to 1.26 times circular speed". `REPORT.md` must name retrograde Centaurs as not searched. MIT also searched only forward orbits ([2611.18452](https://arxiv.org/abs/2611.18452), sec. 2.2, inclination up to 60 degrees).
 - Sure about the code and the counts. My counts use two-body motion and no phase term.
