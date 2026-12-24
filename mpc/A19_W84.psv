@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name [submitter]
+# measurers
+! name [submitter]
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Archival DECam images, NOIRLab Astro Data Archive, 6 nights, 2018 to 2020.
+! line One orbit fits all positions. Times are mid-exposure.
+! line Also seen in TESS images (Sectors 9, 35 and 62).
+! line 4 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude, some reviews by GPT).
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA19|c4d_180312_062645|CCD|W84|2018-03-12T06:27:30.371Z|155.1037100|-13.6870864|0.063|0.061|Gaia3|22.70|0.10|Pg|PS1_DR2|90|2018A-0273 expnum 729420
+|TMOA19|c4d_180312_062843|CCD|W84|2018-03-12T06:29:28.487Z|155.1036752|-13.6870530|0.035|0.035|Gaia3|22.13|0.05|Pr|PS1_DR2|90|2018A-0273 expnum 729421
+|TMOA19|c4d_190126_080828|CCD|W84|2019-01-26T08:09:25.466Z|154.6394714|-16.4872387|0.064|0.052|Gaia3|21.71|0.08|Pz|PS1_DR2|113|2018A-0386 expnum 815947
+|TMOA19|c4d_190128_035636|CCD|W84|2019-01-28T03:56:54.357Z|154.5619878|-16.4943113|0.044|0.043|Gaia3|22.02|0.06|Pr|PS1_DR2|36|2018A-0386 expnum 816646
+|TMOA19|c4d_190129_024956|CCD|W84|2019-01-29T02:50:11.805Z|154.5210065|-16.4974474|0.038|0.039|Gaia3|22.20|0.06|Pr|PS1_DR2|30|2018A-0386 expnum 817040
+|TMOA19|c4d_190129_025055|CCD|W84|2019-01-29T02:51:10.529Z|154.5209617|-16.4974333|0.044|0.045|Gaia3|22.23|0.08|Pr|PS1_DR2|30|2018A-0386 expnum 817041
+|TMOA19|c4d_190216_023302|CCD|W84|2019-02-16T02:33:47.416Z|153.7053025|-16.4908088|0.052|0.052|Gaia3|21.87|0.08|Pi|PS1_DR2|90|2019A-0305 expnum 823875
+|TMOA19|c4d_200201_083517|CCD|W84|2020-02-01T08:36:02.165Z|151.7248225|-19.2609359|0.031|0.030|Gaia3|22.45|0.04|Pg|PS1_DR2|90|2019A-0305 expnum 928666
