@@ -2,6 +2,8 @@
 
 24 December 2026, 19:24 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
 
+**Added after the run (24 December 2026, 20:11 UTC): `FINDINGS.md` on `main` is newer than this report.** They differ on A5, A11, A16, A17, A19, A21 and A32. The largest changes: A19 has six ground nights, A21 was seen in seven seasons, and A32, a candidate here, was seen on five ground nights.
+
 ## Answer
 The search works. It finds known distant objects blind, and objects that match no list we checked.
 
