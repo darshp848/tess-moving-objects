@@ -53,3 +53,10 @@ The owner does not work in this field and cannot spot mistakes in it. The checke
 | 27 | OASES used two 28 cm telescopes with commercial cameras for 60 hours and has one possible event. An hour of its data took about 7.7 hours to process in 2024. | newer status |
 | 28 | TAOS II (three 1.3 m telescopes, Mexico) started its survey in September 2025. No reported detections found. | newest talks and papers |
 | 29 | Gomes and Bernstein costed 200 automatic stations at about $15 million, a crude estimate, and say cheaper stations help a lot. No such network was found built. | the most important one to test |
+
+Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camera are what is missing" was wrong. IOTA sells ASTRID, a GPS-timed recorder, for $695 to $745. In the $15 million study the detectors are only 15 to 19% of a station; the telescope, enclosure and site are the rest. Blink-outs by Centaurs and more distant objects last seconds (100 km at 25 km/s: 4 s), so 200 frames per second matter only for km-sized asteroids. The study is mainly about main-belt asteroids.
+
+| # | Statement | Doubt |
+|---|---|---|
+| 30 | For Centaurs, what limits blink-out observations is knowing where to stand (orbit accuracy) and too few observers along the path, more than the camera. Rubin will improve the orbits. | how much is still missing after Rubin |
+| 31 | Gaia's on-board log may sharpen the orbits of faint known Centaurs that Gaia's official asteroid tables leave out. Untested idea; sent to Gaia session C. | whether any such objects exist |
