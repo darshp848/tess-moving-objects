@@ -16,18 +16,18 @@ from types import SimpleNamespace
 from astropy.io import fits
 from search import geom, known, orbit, load, followup as f
 R = '/home/user/tess-moving-objects/results/'
-PK = dict(p1=(335.8, 1813.4, 8.), p2=(783.8, 1741.8, 10.), ck46=(1189.8, 235.8, 10.), s18=(867.1, 1973.5, 10.))      # x, y, SIG
-FD = dict(s18=(18, 1, 3))      # sector, camera, CCD; default S7 1-4
+PK = dict(p1=(335.8, 1813.4, 8.), p2=(783.8, 1741.8, 10.), ck46=(1189.8, 235.8, 10.), s18=(867.1, 1973.5, 10.), q1=(548.0, 1259.1, 8.), q2=(203.4, 1338.8, 10.), q3=(1123.2, 1110.9, 10.))      # x, y, SIG
+FD = dict(s18=(18, 1, 3), q1=(6, 1, 2), q2=(6, 1, 2), q3=(6, 1, 2)); FAST = {'q2'}      # sector, camera, CCD; default S7 1-4
 
-def stub(npt=9, fd=(7, 1, 4)):
-    t = 's%04d_%d_%d' % fd
-    J = json.load(open(R + f'part-c/{t}_slow.json')); h = json.load(open(W + f'cache/hdr_{t}.json'))
+def stub(npt=9, fd=(7, 1, 4), mode='slow'):
+    t = 's%04d_%d_%d' % fd; u = t + '_slow' if mode == 'slow' else t
+    J = json.load(open(R + f'part-c/{u}.json')); h = json.load(open(W + f'cache/hdr_{t}.json'))
     H = fits.Header(); [H.__setitem__(k, v) for k, v in h['header'].items() if v is not None]
-    m = dict(sector=fd[0], cam=fd[1], ccd=fd[2], wcs=H.tostring(sep='\n')); F = SimpleNamespace(meta=m, mode='slow', d=Path('/nonexistent'), w=load.get_wcs(m), tref=J['tref'], cfg=geom.RANGES['slow'])
-    K = json.load(open(R + f'part-c/{t}_slow_known.json'))['fwd'][0]['track']['btjd']; F.t = np.linspace(K[0], K[-1], npt); F.obs = geom.observer(np.array(F.t))
+    m = dict(sector=fd[0], cam=fd[1], ccd=fd[2], wcs=H.tostring(sep='\n')); F = SimpleNamespace(meta=m, mode=mode, d=Path('/nonexistent'), w=load.get_wcs(m), tref=J['tref'], cfg=geom.RANGES[mode])
+    K = json.load(open(R + f'part-c/{u}_known.json'))['fwd'][0]['track']['btjd']; F.t = np.linspace(K[0], K[-1], npt); F.obs = geom.observer(np.array(F.t))
     F.tile = lambda x, y: geom.Tile(F.w, x + 128, y + 128, F.t, F.obs, F.tref); F.tile_of = lambda h: F.tile(h['tx'], h['ty']); return F, J
 
 def cloud(name, steps=3000, n=1000):
-    x, y, sig = PK[name]; F, J = stub(fd=FD.get(name, (7, 1, 4))); h = min(J['peaks']['fwd'], key=lambda q: np.hypot(q['x'] - x, q['y'] - y)); Q = orbit.hit_path(F, h); s = sig / 21
+    x, y, sig = PK[name]; F, J = stub(fd=FD.get(name, (7, 1, 4)), mode='fast' if name in FAST else 'slow'); h = min(J['peaks']['fwd'], key=lambda q: np.hypot(q['x'] - x, q['y'] - y)); Q = orbit.hit_path(F, h); s = sig / 21
     orbit.zscore = lambda F_, P, norm: np.sqrt(np.maximum(h['z']**2 - (((P - Q) / s)**2).sum((-1, -2)), 0)); orbit.tile_norm = lambda *a: (0., 1., 1.)
     S = orbit.posterior(F, h, n=n, steps=steps); S['V'] = h['vet']['V']; return F, h, Q, S
