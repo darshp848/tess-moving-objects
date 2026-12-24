@@ -1,0 +1,87 @@
+{
+ "written_utc": "2026-12-24T17:40:59",
+ "by": "survey worker E follow-up",
+ "peak": "S9 1-1 fast fwd (313.4, 692.8), z 9.9; one sector only: a peak",
+ "model": "bound orbits, 10 arcsec per track point, N-body, seen from TESS; pointings from image headers; x, y at btjd; percentiles 0.5, 50, 99.5",
+ "rule": "match if z >= 6.5, x and y inside the box (tol_px about y_poly_in_x), vx and vy inside their range +-0.5, joint fit with chi2 p > 0.001; chance links expected < 0.05",
+ "boxes": [
+  {
+   "sector": 35,
+   "cam": 2,
+   "ccd": 3,
+   "btjd": 2267.483,
+   "share_on_ccd": 0.956,
+   "x": [
+    -16.69,
+    878.33,
+    1562.02
+   ],
+   "y": [
+    401.11,
+    560.06,
+    800.87
+   ],
+   "y_poly_in_x": [
+    -1.43232e-08,
+    1.51039e-05,
+    -0.1612,
+    709.903
+   ],
+   "tol_px": 130.0,
+   "vx": [
+    7.66,
+    8.3,
+    9.32
+   ],
+   "vy": [
+    1.37,
+    1.69,
+    2.25
+   ],
+   "speed": [
+    7.78,
+    8.46,
+    9.58
+   ]
+  },
+  {
+   "sector": 62,
+   "cam": 2,
+   "ccd": 3,
+   "btjd": 3001.296,
+   "share_on_ccd": 0.565,
+   "x": [
+    18.8,
+    1387.24,
+    2082.58
+   ],
+   "y": [
+    1273.31,
+    1641.97,
+    2091.02
+   ],
+   "y_poly_in_x": [
+    6.20852e-09,
+    -5.00197e-05,
+    -0.0224555,
+    1762.06
+   ],
+   "tol_px": 446.1,
+   "vx": [
+    7.23,
+    8.28,
+    9.77
+   ],
+   "vy": [
+    1.02,
+    1.39,
+    2.01
+   ],
+   "speed": [
+    7.31,
+    8.39,
+    9.97
+   ]
+  }
+ ]
+}
