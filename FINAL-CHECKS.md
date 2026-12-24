@@ -69,3 +69,6 @@ Orbit sizes and distances of all 14 table rows; night counts of A1, A2, A4, A5, 
 
 ### Not checked
 The images; the V - T of 0.94; the camera-copy result; the earlier-discovery reports. The survey reports of the single workers (`SURVEY-*.md`, `SUMMARY-FABLE.md`, `REFLOOR.md`, `SPEED.md`, `WIDER.md`, `ARCHIVE-HUNT.md`) were not checked line by line.
+
+## D. The last versions, 19:47 UTC
+`REPORT.md` at 84e1ec6 and `FINDINGS.md` at 16f1025: points of parts B and C are taken up. The object lists of the two agree (A14, A24, A16, A29; A1, A2, A4, A5, A11, A13, A19, A27). Left: C18 (A16 "high"). `GAIA-REPORT.md` has not changed since part A.

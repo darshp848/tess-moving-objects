@@ -4,17 +4,24 @@
 
 ## To correct now
 
-**C17. `main: FINDINGS.md` (19:16 and 19:17), the page written anew.** Full list: `FINAL-CHECKS.md`, part C. The most important:
-1. A16 sits in the table "Seen on ground nights" with "medium to high". `lead` still lists it as a linked candidate, and the nights come from one GPT session that no one has repeated. Say "medium" and "linked candidate on `lead`".
-2. "38 more signals" counts A22 (B32), which the line above already names. Say "38, A22 among them".
-3. "Real, but others have measured them too" holds A12 and A17, which are only candidates. Say so in that line.
-4. A5 and A11: by the letter of their own rule the Mount Lemmon sums fail one clause; the count that passes was chosen afterwards (`archive-hunt: ARCHIVE-HUNT.md`, line 136). The page does not say this.
+**Nothing found that makes a sentence of the final `REPORT.md` or `FINDINGS.md` wrong in a way that matters.** `FINDINGS.md` (19:25) took up all 15 points of C17. What is left:
 
-**C1. A personal detail is public** (row 11): local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`.
+**C18. `FINDINGS.md`, A16 "high"** (row 3). It rests on two nights whose images were picked by the session that found them (a repeat, not a blind search; the page says so), and by the record 5 to 7% of random places nearby hold something as bright. "Medium to high" would fit the rest of the table better. A judgment, not an error.
 
-**C9, C8** (`gaia` status and report): open.
+**C1. A personal detail is public** (row 11): local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`. **The owner or a session on those branches has to remove it; this session may not.**
 
-**Closed since round 7:** C10, C11, C12 (`FINDINGS.md` was written anew; it now has the comets point only in part, see part C item 12), C15, C16 (`REPORT.md` 19:15).
+**C9, C8.** `gaia: STATUS-GAIA.md` line 12 and the points of `GAIA-REPORT.md` in `FINAL-CHECKS.md` part A (report unchanged since 17:36; the null result stands).
+
+## Round 9, 19:47 UTC
+
+Looked at: `REPORT.md` 19:25 (final, 1,496 words), `FINDINGS.md` 19:25, `checker` final check (19:46), `lead` A16 repeat.
+
+- **Row 3.** See C18. `FINDINGS.md` now names the camera-1 limit of the error budget.
+- **Row 4.** No new citation.
+- **Row 5.** A16 known-object check by `lead`: no match; it says the MPC place lists for 2017 and 2019 were printed only in part. Not repeated by me.
+- **Row 6, 7.** Nothing new.
+- **Row 11.** C1.
+- **Row 13.** Report and page agree on the four unmatched Centaurs and eight objects beyond Neptune. Night counts differ for A5 and A11 (16 in the report, 21 and 19 on the page); the page says it is newer. A subagent is now reading the other final reports.
 
 ## Round 8, 19:22 UTC
 
