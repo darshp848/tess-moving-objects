@@ -121,7 +121,7 @@ def fmap(name):
     if cc is None: _m[name] = None; return None
     a, w, m = cc; s = np.array(a, 'f8'); bad = ~np.isfinite(s) | (s == 0); med = np.nanmedian(s[~bad]) if (~bad).any() else 0.
     bg = median_filter(np.where(bad, med, s)[::4, ::4], 25); s = np.where(bad, 0, s - np.repeat(np.repeat(bg, 4, 0), 4, 1)[:s.shape[0], :s.shape[1]])
-    sig = m['fwhm'] / 2.355; G = gaussian_filter(s, sig); g = G[~bad][::7]; sd = 1.4826 * np.median(np.abs(g - np.median(g))); zp = m['zp'] - 2.5 * np.log10(m['exptime'] or 1) - 0.10
+    sig = m['fwhm'] / 2.355; G = gaussian_filter(s, sig); g = G[~bad][::7]; sd = 1.4826 * np.median(np.abs(g - np.median(g))); zp = m['zp'] - 2.5 * np.log10(m['exptime'] or 1)       # pix3.ccd already takes off 0.10
     _m[name] = dict(sn=((G - np.median(g)) / sd).astype('f4'), im=s.astype('f4'), bad=bad, w=w, zp=float(zp), sd=float(sd), sig=float(sig), d5=float(zp - 2.5 * np.log10(5 * sd * 4 * np.pi * sig**2)), meta=m, x0=0, y0=0)
     pix3._c.clear(); return _m[name]
 

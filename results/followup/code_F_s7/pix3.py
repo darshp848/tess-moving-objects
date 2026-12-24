@@ -44,7 +44,8 @@ def ccd(name):
         b = r.content; open(f, 'wb').write(gzip.decompress(b) if b[:2] == b'\x1f\x8b' else b)
     h = fits.open(f); a = h[-1].data.astype('f4'); p = h[0].header; q = h[-1].header
     if len(_c) > 6: _c.pop(next(iter(_c)))
-    _c[name] = (a, WCS(q), dict(zp=(p.get('MAGZERO') or np.nan) + 2.5 * np.log10(p.get('EXPTIME') or 1), fwhm=float(q.get('FWHM') or 4.5), mjd=float(p.get('MJD-OBS') or 0) + float(p.get('EXPTIME') or 0) / 172800, exptime=p.get('EXPTIME'), filt=str(p.get('FILTER'))[:2].strip()))
+    # the header zero point already holds the exposure time; smap() removes the exposure term again; -0.10 from 183 NSC stars
+    _c[name] = (a, WCS(q), dict(zp=(p.get('MAGZERO') or np.nan) - 0.10 + 2.5 * np.log10(p.get('EXPTIME') or 1), fwhm=float(q.get('FWHM') or 4.5), mjd=float(p.get('MJD-OBS') or 0) + float(p.get('EXPTIME') or 0) / 172800, exptime=p.get('EXPTIME'), filt=str(p.get('FILTER'))[:2].strip()))
     return _c[name]
 
 
@@ -57,7 +58,7 @@ def smap(name, ra, de, half):
     y0, x0 = max(0, y - half), max(0, x - half); s = np.array(a[y0:y + half + 1, x0:x + half + 1], 'f8'); bad = ~np.isfinite(s) | (s == 0); s[bad] = np.nan
     bg = median_filter(np.where(bad, np.nanmedian(s), s)[::4, ::4], 25); s = np.where(bad, 0, s - np.kron(bg, np.ones((4, 4)))[:s.shape[0], :s.shape[1]]) if s.shape[0] % 4 == 0 and s.shape[1] % 4 == 0 else np.where(bad, 0, s - np.repeat(np.repeat(bg, 4, 0), 4, 1)[:s.shape[0], :s.shape[1]])
     sig = m['fwhm'] / 2.355; G = gaussian_filter(s, sig); g = G[~bad]; sd = 1.4826 * np.median(np.abs(g - np.median(g))); yy, xx = np.indices(s.shape); R, D = w.all_pix2world(xx + x0, yy + y0, 0)
-    d5 = m['zp'] - 2.5 * np.log10(5 * sd * 4 * np.pi * sig**2)
+    m = dict(m, zp=m['zp'] - 2.5 * np.log10(m['exptime'] or 1)); d5 = m['zp'] - 2.5 * np.log10(5 * sd * 4 * np.pi * sig**2)
     return dict(sn=(G - np.median(g)) / sd, R=R, D=D, im=s, bad=bad, sd=sd, sig=sig, d5=float(d5), meta=m, x0=x0, y0=y0, w=w)
 
 
