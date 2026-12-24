@@ -1,2 +1,3 @@
 field,mode,dir,x,note
 s0003_1_4,fast,fwd,106.6,"artefact: single bins of S/N 5 to 12 where asteroid (55015), V 16.8, crosses; off the CCD for the first part"
+s0002_1_3,fast,fwd,1545.5,"**strong, no known object**, see s0002_1_3_peak_x1545.md"
