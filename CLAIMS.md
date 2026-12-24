@@ -74,3 +74,11 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 | 33 | The TESS search passed its tests and the survey of new sky has started. In tests it found nine known distant objects without using their positions (Makemake, 2003 VS2, Chaos, two of MIT's objects, 2018 RW137, 2026 XE3, Bienor, 2006 UX184) and missed three faint ones. The plan has 128 fields on five machines. | how many fields will be finished by 19:45 UTC |
 | 34 | There are now four unexplained signals, each in one month only. A second program supports number 2 and gives weak support to number 1; numbers 3 and 4 have not been through it. | |
 | 35 | About #31: 50 of 56 numbered Centaurs are already in Gaia's official tables, so the occultation idea can help six at most among the numbered ones. | unnumbered ones |
+
+## 10:55 UTC, signals 3 and 4 against MIT's finds
+| # | Statement | Doubt |
+|---|---|---|
+| 36 | Neither signal matches any of MIT's eleven objects or eight candidates, or any of the 10,456 distant objects in JPL's list. | poorly known orbits; objects reported elsewhere without positions |
+| 37 | MIT threw out three more objects and does not say where they were, so signal 3 could be one of them. | |
+| 38 | Signal 3 now has a match in a second month (Sector 50), where the search was told in advance where to look. The match is weaker than predicted (6.7 against about 10). The run puts the chance of a coincidence at about 3% for this one test. It is a candidate, not a discovery. | whether 0.028 is worked out fairly (`search/chance.py`) |
+| 39 | Signal 4 might be 2000 YQ142, seen for only two days in December 2000; a weak lead. | |
