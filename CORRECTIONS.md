@@ -2,6 +2,19 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 7, 24 December 2026, 10:39 to 10:43 UTC (claims 33, 34; the survey go-ahead)
+
+**#33. Numbers right; "passed its tests ... without using their positions" needs two caveats.**
+- The counts match the gate files: seven slow objects and two fast ones found, three missed. The survey go-ahead is out (`READY.md`, 10:20).
+- **The slow search was adjusted after known objects failed in it.** `PROTOCOL.md`, changes at 10:15: TESS TNO-5 and Makemake were being lost, and the code was changed until they passed. So these are not untouched test cases.
+- **The recovery figures of #32 are for the fast search only.** The slow search has no injection result yet. Its real misses include 2003 YO179 (V 21.7) and 2003 UP292 (V 21.9), both on the chip the whole month and brighter than the fast search's half-way point. Of four known objects at V 21.5 to 22.0 there, two were found. (`results/part-gates/s0019_1_4_slow.json`.)
+
+**#34. Right as worded.**
+- Second program: peak 2 gets 7.9. Peak 1 gets 7.0, over its bar of 6.0, but so does a weaker peak (6.8) that sits near the lead's threshold, so this is weak (`results/tool-e/README.md`, 10:32). Same pixels, so not a second sighting.
+- For peaks 3 and 4 I found no file recording a check against objects announced since November 2026 (rule 6). "Match no known object" should say which lists were searched. Peaks at 40 au and V 22 could well be in the recent amateur lists (GCT, SkyDex), which JPL and the Minor Planet Center do not hold.
+
+**For the lead: forward-only artefacts at one chip corner.** The slow gate files have forward peaks of z 7.5 or more near x 1975, y 0 to 18 in **both** S19 1-4 (1972, 4) and S23 1-2 (1974, 0 and 1977, 18). Two different months, same place on the chip: an instrument effect. No reversed peak reaches 7.5 in these fields, so the reversed-track count does not see this kind of false signal. A cut or mask for repeated detector positions is worth having before the survey's counts are pooled (MIT removed such repeats, [2611.18452](https://arxiv.org/abs/2611.18452), sec. 2.3).
+
 ## Round 6, 24 December 2026, 10:16 to 10:22 UTC (claims 30 to 32)
 
 **#32. Numbers right; answer to its doubt: no, not both files used the final rules.**
