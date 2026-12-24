@@ -1,0 +1,43 @@
+orbit spacing " 50/90/99% [0.6 2.1 5.5]
+decam-417595-S28 r stars 2109 offset to Gaia "[-0.007  0.009] scatter [0.014 0.021] zero point shift -5.52 (0.05) FWHM 1.10" MJD mid 57800.00000 depth [22.65 22.86 22.98]
+decam-417595-S24 r stars 2091 offset to Gaia "[0.007 0.01 ] scatter [0.016 0.015] zero point shift -5.52 (0.05) FWHM 1.11" MJD mid 57800.00000 depth [22.51 22.81 22.96]
+decam-417595-S23 r stars 2244 offset to Gaia "[ 0.014 -0.003] scatter [0.014 0.014] zero point shift -5.54 (0.04) FWHM 1.09" MJD mid 57800.00000 depth [22.61 22.84 23.  ]
+decam-417596-S28 r stars 2120 offset to Gaia "[-0.008  0.007] scatter [0.015 0.017] zero point shift -5.54 (0.04) FWHM 1.20" MJD mid 57800.00000 depth [22.49 22.71 22.88]
+decam-417596-S24 r stars 2132 offset to Gaia "[0.008 0.006] scatter [0.014 0.016] zero point shift -5.54 (0.04) FWHM 1.20" MJD mid 57800.00000 depth [22.39 22.69 22.85]
+decam-417596-S23 r stars 2215 offset to Gaia "[ 0.012 -0.006] scatter [0.013 0.014] zero point shift -5.54 (0.04) FWHM 1.17" MJD mid 57800.00000 depth [22.42 22.7  22.84]
+decam-620928-S3 z stars 1897 offset to Gaia "[0.013 0.004] scatter [0.014 0.011] zero point shift -4.56 (0.06) FWHM 0.83" MJD mid 57800.00000 depth [22.24 22.35 22.45]
+decam-620928-S4 z stars 2169 offset to Gaia "[-0.008  0.005] scatter [0.01  0.009] zero point shift -4.58 (0.05) FWHM 0.84" MJD mid 57800.00000 depth [22.23 22.36 22.45]
+decam-620928-S10 z stars 2226 offset to Gaia "[ 0.01  -0.005] scatter [0.014 0.01 ] zero point shift -4.56 (0.06) FWHM 0.83" MJD mid 57800.00000 depth [22.27 22.4  22.48]
+decam-620928-S11 z stars 2329 offset to Gaia "[ 0.001 -0.002] scatter [0.01  0.011] zero point shift -4.57 (0.06) FWHM 0.84" MJD mid 57800.00000 depth [22.25 22.38 22.45]
+decam-620928-N4 z stars 2259 offset to Gaia "[-0.014  0.007] scatter [0.01 0.01] zero point shift -4.58 (0.05) FWHM 0.85" MJD mid 57800.00000 depth [22.2  22.37 22.46]
+decam-1110894-S17 g stars 2171 offset to Gaia "[-0.011  0.004] scatter [0.026 0.024] zero point shift -4.94 (0.06) FWHM 1.21" MJD mid 57800.00000 depth [23.26 23.46 23.59]
+decam-1110894-S11 g stars 1641 offset to Gaia "[-0.019  0.007] scatter [0.025 0.021] zero point shift -4.93 (0.06) FWHM 1.19" MJD mid 57800.00000 depth [20.3  22.76 22.77]
+decam-1110894-S18 g stars 2117 offset to Gaia "[-0.006  0.001] scatter [0.029 0.022] zero point shift -4.93 (0.06) FWHM 1.22" MJD mid 57800.00000 depth [23.38 23.57 23.7 ]
+decam-651348-S4 g stars 1684 offset to Gaia "[ 0.011 -0.005] scatter [0.018 0.021] zero point shift -5.01 (0.05) FWHM 1.86" MJD mid 57800.00000 depth [22.17 22.51 22.61]
+decam-651348-S11 g stars 1840 offset to Gaia "[0.031 0.003] scatter [0.02 0.02] zero point shift -5.00 (0.05) FWHM 1.90" MJD mid 57800.00000 depth [22.28 22.59 22.74]
+decam-651348-N4 g stars 1244 offset to Gaia "[ 0.009 -0.023] scatter [0.016 0.016] zero point shift -4.98 (0.05) FWHM 1.82" MJD mid 57800.00000 depth [20.5  21.97 21.97]
+decam-651348-S10 g stars 1810 offset to Gaia "[0.005 0.008] scatter [0.022 0.021] zero point shift -4.99 (0.06) FWHM 1.94" MJD mid 57800.00000 depth [22.35 22.65 22.8 ]
+decam-651348-S3 g stars 1450 offset to Gaia "[-0.007  0.008] scatter [0.024 0.023] zero point shift -5.00 (0.07) FWHM 1.94" MJD mid 57800.00000 depth [22.05 22.56 22.6 ]
+decam-331552-N14 r stars 1973 offset to Gaia "[-0.019 -0.026] scatter [0.026 0.022] zero point shift -5.19 (0.04) FWHM 1.67" MJD mid 57800.00000 depth [21.77 22.14 22.3 ]
+decam-331552-N8 r stars 2077 offset to Gaia "[-0.01  -0.012] scatter [0.031 0.025] zero point shift -5.19 (0.04) FWHM 1.66" MJD mid 57800.00000 depth [21.78 22.13 22.29]
+decam-331662-N14 r stars 1886 offset to Gaia "[0.047 0.015] scatter [0.039 0.03 ] zero point shift -5.15 (0.05) FWHM 1.79" MJD mid 57800.00000 depth [21.54 21.91 22.07]
+decam-331662-N8 r stars 1976 offset to Gaia "[ 0.017 -0.023] scatter [0.053 0.047] zero point shift -5.16 (0.04) FWHM 1.78" MJD mid 57800.00000 depth [21.52 21.92 22.08]
+decam-332445-N8 r stars 2224 offset to Gaia "[-0.002 -0.001] scatter [0.016 0.016] zero point shift -5.27 (0.04) FWHM 1.19" MJD mid 57800.00000 depth [22.97 23.2  23.35]
+decam-332445-N14 r stars 2085 offset to Gaia "[-0.005 -0.006] scatter [0.015 0.015] zero point shift -5.27 (0.04) FWHM 1.21" MJD mid 57800.00000 depth [22.9  23.16 23.34]
+c4d_190216_083251_%s_28 g stars 585 offset to Gaia "[0.02  0.013] scatter [0.023 0.018] zero point shift -0.60 (0.17) FWHM 1.02" MJD mid 58530.35668 depth [23.38 23.71 23.85]
+lone sources dropped for crowding 219
+CCD 28 sources 11802 enough other nights 0.845 lone any 596 lone star-like in range 6 area arcmin2 155 sharp 0.63 1.05
+c4d_190216_083251_%s_21 g stars 565 offset to Gaia "[0.028 0.013] scatter [0.024 0.021] zero point shift -0.58 (0.19) FWHM 1.02" MJD mid 58530.35668 depth [23.8  23.95 24.04]
+lone sources dropped for crowding 0
+CCD 21 sources 11415 enough other nights 0.84 lone any 26 lone star-like in range 2 area arcmin2 156 sharp 0.66 1.06
+c4d_190216_083251_%s_35 g stars 574 offset to Gaia "[0.033 0.02 ] scatter [0.023 0.024] zero point shift -0.58 (0.17) FWHM 1.00" MJD mid 58530.35668 depth [22.24 23.44 23.5 ]
+lone sources dropped for crowding 0
+CCD 35 sources 13222 enough other nights 0.117 lone any 86 lone star-like in range 0 area arcmin2 151 sharp 0.62 1.05
+injected g 22.0 found 0.54 {'magnitude': 6, 'ok': 79, 'fixed source': 32, 'not detected': 10, 'too few nights': 18}
+injected g 22.4 found 0.6 {'fixed source': 21, 'ok': 87, 'crowd of lone sources': 4, 'not detected': 15, 'too few nights': 16, 'magnitude': 3}
+injected g 22.8 found 0.53 {'fixed source': 30, 'not detected': 19, 'ok': 78, 'too few nights': 18, 'magnitude': 3}
+injected g 23.2 found 0.54 {'ok': 79, 'fixed source': 24, 'crowd of lone sources': 3, 'not detected': 19, 'too few nights': 18, 'magnitude': 4}
+injected g 23.4 found 0.47 {'ok': 68, 'fixed source': 20, 'too few nights': 11, 'not detected': 45, 'magnitude': 2}
+injected g 23.6 found 0.43 {'not detected': 61, 'ok': 63, 'too few nights': 7, 'fixed source': 10, 'crowd of lone sources': 1, 'magnitude': 5}
+share of orbits on these CCDs 0.864 ; moved regions with cover > 0.6: 150 leads per region mean 0.99 max 3.0 share with none 0.32 per full cover 1.03
+TARGET leads 0

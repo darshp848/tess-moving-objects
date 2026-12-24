@@ -1,0 +1,18 @@
+orbit spacing " 50/90/99% [0.6 2.1 5.5]
+c4d_190216_083251_%s_28 g stars 585 offset to Gaia "[0.02  0.013] scatter [0.023 0.018] zero point shift -0.60 (0.17) FWHM 1.02" MJD mid 58530.35668 depth [23.38 23.71 23.85]
+lone sources dropped for crowding 288
+CCD 28 sources 11802 enough other nights 0.888 lone any 828 lone star-like in range 4 area arcmin2 155 sharp 0.63 1.05
+c4d_190216_083251_%s_21 g stars 565 offset to Gaia "[0.028 0.013] scatter [0.024 0.021] zero point shift -0.58 (0.19) FWHM 1.02" MJD mid 58530.35668 depth [23.8  23.95 24.04]
+lone sources dropped for crowding 0
+CCD 21 sources 11415 enough other nights 0.88 lone any 27 lone star-like in range 2 area arcmin2 156 sharp 0.66 1.06
+c4d_190216_083251_%s_35 g stars 574 offset to Gaia "[0.033 0.02 ] scatter [0.023 0.024] zero point shift -0.58 (0.17) FWHM 1.00" MJD mid 58530.35668 depth [22.24 23.44 23.5 ]
+lone sources dropped for crowding 0
+CCD 35 sources 13222 enough other nights 0.142 lone any 157 lone star-like in range 0 area arcmin2 151 sharp 0.62 1.05
+injected g 22.0 found 0.58 {'magnitude': 6, 'ok': 84, 'fixed source': 33, 'not detected': 10, 'too few nights': 12}
+injected g 22.4 found 0.6 {'fixed source': 23, 'ok': 87, 'crowd of lone sources': 4, 'not detected': 15, 'too few nights': 14, 'magnitude': 3}
+injected g 22.8 found 0.57 {'fixed source': 31, 'not detected': 19, 'ok': 84, 'too few nights': 11, 'magnitude': 3}
+injected g 23.2 found 0.55 {'ok': 81, 'fixed source': 24, 'crowd of lone sources': 3, 'not detected': 19, 'too few nights': 16, 'magnitude': 4}
+injected g 23.4 found 0.48 {'ok': 70, 'fixed source': 21, 'too few nights': 8, 'not detected': 45, 'magnitude': 2}
+injected g 23.6 found 0.47 {'not detected': 61, 'ok': 69, 'too few nights': 2, 'fixed source': 9, 'crowd of lone sources': 1, 'magnitude': 5}
+share of orbits on these CCDs 0.864 ; moved regions with cover > 0.6: 150 leads per region mean 0.73 max 3.0 share with none 0.45 per full cover 0.75
+TARGET leads 0
