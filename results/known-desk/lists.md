@@ -1,0 +1,32 @@
+## Lists searched, with their dates (all fetched 24 December 2026)
+
+| List | Date or version | What is compared |
+|---|---|---|
+| MPC orbits, MPCORB with DAILY.DAT and Distant.txt | 23 December 2026, 1,603,515 orbits | place seen from TESS over the sector |
+| JPL comets | SBDB query 24 December; 3,574 with an epoch within 60 years of 2021 | same |
+| Recently reported orbits (3,152; many without designation) | SkyDex commit a7feb88 (24 Dec 12:38 UTC, includes the GCT list), Giorgi Zenodo 25157200, DTN0001, DTN0002, P9c0002, 24 objects only JPL lists | same; 719 have no anomaly, so only the orbit's path |
+| Published positions | P9c0002, DTN0001, DTN0002 (`tools/k/positions.csv`) | place at that time |
+| MPC isolated tracklets | July 2018 to October 2021, 500,830 tracklets, file of 24 December | tracklets on the track, in the note column |
+| Han et al. 2026 (arXiv 2611.18452) | Tables 1 to 3 | CCD, sector and distance; a, e, i, q for our orbits (`tools/k/reverse.py`) |
+| JPL Horizons | 24 December | second look at every NEAR candidate |
+| JPL sb_ident | 24 December | outside check of unmatched peaks with z >= 8 that passed the cuts |
+| Reverse test | MPCORB one-opposition objects, 4,949 with a > 5.5 au | our ground orbits run to each object's last-observation day. Control: our S3 1-3 orbit lands 0.6 arcsec from 2026 XB1 |
+| Identified by other sessions | `tools/k/identified.csv` | their ground orbits; marked "identified by another session", not re-tested here |
+
+## How to read "how sure"
+
+- **match**: within 3 px over the sector at the object's own place, or a published position within 3 px, or another session's orbit (said so in `basis`).
+- **weak**: everything less. The `chance` column says how often a track moved 300 and 200 px got an entry like it. A weak entry from a poor or reported orbit is common by chance and is not an identification.
+- **none**: nothing in the lists above. It does not mean nobody has found it.
+
+## Tool tests before use
+76 known objects from JPL positions: all with good orbits MATCH, Bienor MATCH; one poor-orbit TNO only NEAR and a few poor orbits only WEAK. TESS TNO-5 = 2026 XZ5 within 1.2 px; P9c0002, DTN0001, DTN0002 found.
+
+## Not checked
+- **Short-arc objects of 2025 and 2026 for one-sector peaks.** Their catalog orbits can be degrees wrong in the TESS year (2025 MT437: 2.3 deg). Only peaks with a ground orbit got the reverse test. "none" is weaker for this reason.
+- Objects with no published orbit; embargoed lists (two by Ajmera); MPEC texts; lists published after 12:38 UTC on 24 December unless a later line says so.
+- Han et al. print no node, perihelion direction or positions, so their 19 objects cannot be tested against a one-sector track.
+- SkyBoT: not used. The service did not answer this machine (one try); the lead reports that it refused theirs.
+- Comets are moved without non-gravitational forces except for the Horizons check of NEAR cases.
+- Reversed peaks were not put in the table. Differences from workers' prose are by hand and not complete.
+- No verdict on what is real. Nothing was sent to anyone.

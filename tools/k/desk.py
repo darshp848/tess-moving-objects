@@ -315,6 +315,8 @@ def write_diff(diffs, heads):
                  'A weak candidate is not a match. No verdict on what is real. Differences from prose in STATUS files are at the end, by hand.\n\n')
         for k, v in sorted(state.items(), key=lambda a: (a[1]['t'], a[1]['n']), reverse=True):
             fh.write(f"- {v['t']} | {k}: {v['line']}\n")
+        for extra in ('lists.md',):
+            if (OUT / extra).exists(): fh.write('\n' + (OUT / extra).read_text())
         h = OUT / 'diff_hand.md'
         if h.exists(): fh.write('\n' + h.read_text())
 

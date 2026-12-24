@@ -2,6 +2,15 @@
 
 Newest first. Compared with the machine-readable files only (the `known` field and `_known.json`). A weak candidate is not a match. No verdict on what is real. Differences from prose in STATUS files are at the end, by hand.
 
+- 2026-12-24 16:13 UTC | s0028_1_1 slow (1909.3, 677.1) z 7.14: desk has a weak candidate TESS TNO-4 (same CCD and sector and similar distance; no position published); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:51 UTC | s0046_1_4 fast (733.2, 1906.1) z 7.02: desk has a weak candidate 2022 AB64 (NEAR: max 154.0 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:50 UTC | s0046_1_4 fast (650.3, 1662.3) z 7.08: desk has a weak candidate (806962) 2017 BX215 (NEAR: max 120.7 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:50 UTC | s0046_1_4 fast (692.4, 1975.0) z 7.09: desk has a weak candidate 2018 CJ40 (NEAR: max 138.1 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:50 UTC | s0046_1_4 fast (566.1, 1748.9) z 7.13: desk has a weak candidate 2012 TP259 (NEAR: max 99.5 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:50 UTC | s0046_1_4 fast (1763.4, 1793.6) z 7.14: desk has a weak candidate 2009 WU226 (NEAR: max 81.2 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:50 UTC | s0046_1_4 fast (616.3, 1428.2) z 7.15: desk has a weak candidate (237228) 2008 VU59 (NEAR: max 184.9 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:49 UTC | s0046_1_4 fast (645.7, 1922.6) z 7.33: desk has a weak candidate (724589) 2008 CA241 (NEAR: max 154.3 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:48 UTC | s0046_1_4 fast (552.0, 1765.3) z 7.49: desk has a weak candidate 2017 WP82 (NEAR: max 182.4 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:04 UTC | s0018_1_2 fast (170.5, 2029.1) z 9.62: desk MATCH 167P/CINEOS (0.6 px); worker's files: nothing (search.known field list only).
 - 2026-12-24 14:31 UTC | s0034_1_3 slow (1343.2, 1127.5) z 7.56: desk has a weak candidate 2026 EH139 (NEAR: max 6.6 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 14:30 UTC | s0034_1_3 fast (1343.0, 1127.7) z 8.54: desk has a weak candidate 2026 EH139 (NEAR: max 6.8 px over sector); worker's files: nothing (search.known field list only).
@@ -22,6 +31,39 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 - 2026-12-24 13:05 UTC | s0018_1_4 fast (641.0, 1560.5) z 9.44: desk says weak C/2009 F4 (McNaught) (4.9 px, NEAR: max 4.9 px over sector); worker's files name C/2009 F4 (McNaught) [search.known], C/2009 F4 (McNaught) [tool-d NEAR].
 - 2026-12-24 13:04 UTC | s0007_1_4 slow (335.8, 1813.4) z 11.34: desk MATCH TESS TNO-8 (Han 2026) ( px); worker's files: 2016 CG438 [tool-d WEAK], 2025 XA26 [tool-d WEAK], 2026 EN123 [tool-d WEAK], 2015 BL641 [tool-d WEAK].
 - 2026-12-24 12:59 UTC | s0002_1_3 fast (1826.3, 156.5) z 11.63: desk says weak P/2012 B1 (PANSTARRS) (3.5 px, NEAR: max 4.6 px over sector); worker's files name P/2012 B1 (PANSTARRS) [search.known], P/2012 B1 (PANSTARRS) [tool-d NEAR].
+
+## Lists searched, with their dates (all fetched 24 December 2026)
+
+| List | Date or version | What is compared |
+|---|---|---|
+| MPC orbits, MPCORB with DAILY.DAT and Distant.txt | 23 December 2026, 1,603,515 orbits | place seen from TESS over the sector |
+| JPL comets | SBDB query 24 December; 3,574 with an epoch within 60 years of 2021 | same |
+| Recently reported orbits (3,152; many without designation) | SkyDex commit a7feb88 (24 Dec 12:38 UTC, includes the GCT list), Giorgi Zenodo 25157200, DTN0001, DTN0002, P9c0002, 24 objects only JPL lists | same; 719 have no anomaly, so only the orbit's path |
+| Published positions | P9c0002, DTN0001, DTN0002 (`tools/k/positions.csv`) | place at that time |
+| MPC isolated tracklets | July 2018 to October 2021, 500,830 tracklets, file of 24 December | tracklets on the track, in the note column |
+| Han et al. 2026 (arXiv 2611.18452) | Tables 1 to 3 | CCD, sector and distance; a, e, i, q for our orbits (`tools/k/reverse.py`) |
+| JPL Horizons | 24 December | second look at every NEAR candidate |
+| JPL sb_ident | 24 December | outside check of unmatched peaks with z >= 8 that passed the cuts |
+| Reverse test | MPCORB one-opposition objects, 4,949 with a > 5.5 au | our ground orbits run to each object's last-observation day. Control: our S3 1-3 orbit lands 0.6 arcsec from 2026 XB1 |
+| Identified by other sessions | `tools/k/identified.csv` | their ground orbits; marked "identified by another session", not re-tested here |
+
+## How to read "how sure"
+
+- **match**: within 3 px over the sector at the object's own place, or a published position within 3 px, or another session's orbit (said so in `basis`).
+- **weak**: everything less. The `chance` column says how often a track moved 300 and 200 px got an entry like it. A weak entry from a poor or reported orbit is common by chance and is not an identification.
+- **none**: nothing in the lists above. It does not mean nobody has found it.
+
+## Tool tests before use
+76 known objects from JPL positions: all with good orbits MATCH, Bienor MATCH; one poor-orbit TNO only NEAR and a few poor orbits only WEAK. TESS TNO-5 = 2026 XZ5 within 1.2 px; P9c0002, DTN0001, DTN0002 found.
+
+## Not checked
+- **Short-arc objects of 2025 and 2026 for one-sector peaks.** Their catalog orbits can be degrees wrong in the TESS year (2025 MT437: 2.3 deg). Only peaks with a ground orbit got the reverse test. "none" is weaker for this reason.
+- Objects with no published orbit; embargoed lists (two by Ajmera); MPEC texts; lists published after 12:38 UTC on 24 December unless a later line says so.
+- Han et al. print no node, perihelion direction or positions, so their 19 objects cannot be tested against a one-sector track.
+- SkyBoT: not used. The service did not answer this machine (one try); the lead reports that it refused theirs.
+- Comets are moved without non-gravitational forces except for the Horizons check of NEAR cases.
+- Reversed peaks were not put in the table. Differences from workers' prose are by hand and not complete.
+- No verdict on what is real. Nothing was sent to anyone.
 
 ## Differences and remarks against what workers wrote in prose (by hand, about 13:55 UTC)
 
