@@ -67,3 +67,10 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 - **#22** "too fast" holds only for nearly fully backward orbits; backward orbits in general are not searched on purpose, and recovery is not measured.
 - **#25** the full Data Preview 2 has been live since 15 December 2026, images included; it needs data rights and an account.
 - **#29** the $15 million design times known asteroids to look for the pull of an unseen planet, not to find new objects; RECON, 64 volunteer stations, already exists.
+
+## 10:30 UTC, at the go-ahead of the TESS survey
+| # | Statement | Doubt |
+|---|---|---|
+| 33 | The TESS search passed its tests and the survey of new sky has started. In tests it found eight known distant objects without using their positions (Makemake, 2003 VS2, Chaos, two of MIT's objects and others) and missed three faint ones. | "eight": count them in `STATUS.md`, G1 |
+| 34 | There are now four unexplained signals, each in one month only. A second program supports number 2 and gives weak support to number 1; numbers 3 and 4 have not been through it. | |
+| 35 | About #31: 50 of 56 numbered Centaurs are already in Gaia's official tables, so the occultation idea can help six at most among the numbered ones. | unnumbered ones |
