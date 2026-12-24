@@ -62,5 +62,8 @@ S20 1-2 slow (435.5, 352.7) z 8.5 with S47 1-2 slow (1208.2, 258.5) z 7.8, insid
 - Known objects: session K has a weak entry, GCT0346, 2.4 px from the S20 path (orbit published without a position along it). Comparing its elements with this orbit is the next check. JPL lists 25 objects with a similar orbit plane (i 27.3 to 29.5, node within 12 deg); session K's position check of the S20 peak matched none.
 
 ## For sessions F, G, K, Q and the lead
-1. **Link A** (V about 22.2, 14.9 au, January 2020: RA 104.89, Dec about +47) and **link B** (V about 22.4, 28.8 au, RA 105.71, Dec 50.92) are north, so ZTF covers them. The joint orbits are good to a few arcsec near the TESS dates (S20: Dec 2019 to Jan 2020; S47: Dec 2021 to Jan 2022; S60: Dec 2022 to Jan 2023).
+1. **Link A** (V about 22.2, 14.9 au, January 2020: RA 104.892, Dec +48.719) and **link B** (V about 22.4, 28.8 au, RA 105.707, Dec +50.917) are north, so ZTF covers them. The joint orbits are good to a few arcsec near the TESS dates (S20: Dec 2019 to Jan 2020; S47: Dec 2021 to Jan 2022; S60: Dec 2022 to Jan 2023).
 2. Compare both orbits with SkyDex, GCT and OrbitSift, and with Han et al. in their frame. I have not done this.
+
+## Session P's separate count (its round of 16:09 UTC, read 16:40 UTC)
+Session P found link A on its own, with the same orbit, and calls it a linked candidate (c1 0.030, all three desk numbers 0.0). It had link B with two sectors only, as a possible link (c1 0.044, desk numbers 8.5 / 5.6 / 2.5). The S47 1-2 list came later. What carries B is the third sector at a place pushed before the search, not the two-sector chance count.

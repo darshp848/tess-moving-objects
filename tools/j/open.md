@@ -9,5 +9,5 @@ Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No 
 
 Known objects: nothing in JPL's database has the orbit of A or B; session K found nothing at the S20 places. Not compared yet: the lists of recent reports against the joint orbits.
 
-Other open peaks: S12 1-4 fast (529.3, 703.4) z 9.8, not found again in S39 1-1 and 1-2 (95% of its orbits); S12 1-4 slow (917.3, 1765.0) z 8.7; S19 1-3 slow (53.1, 262.4) z 10.3.
+Other open peaks: S12 1-4 fast (529.3, 703.4) z 9.8, not found again in S39 1-1 and 1-2 (95% of its orbits); S12 1-4 slow (917.3, 1765.0) z 8.7, not found in S39 1-4 (66% of its orbits); S19 1-3 slow (53.1, 262.4) z 10.3.
 
