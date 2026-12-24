@@ -22,6 +22,8 @@
 - Several ground images of pair E were looked at twice, first with other regions, so the later looks are not fully blind. The helper's first test for spread-out light and its difference test were faulty; both are marked so in `m_pairE.md`.
 - Between 17:15 and 17:23 UTC the machine ran out of memory and one process was killed. It belonged to the helper for pair E and had used 5.1 GB. The search went on and no result file is incomplete.
 
+- S106 1-2, fast range: 18 forward and 4 reversed peaks of z 7.5 or more. Most lie near bright asteroids and move the way asteroids do. They were not looked at one by one. In the large boxes of the two S95 fast peaks one peak each fits an orbit: (906, 146) z 8.7 for S95 (145, 1177), and (1963, 364) z 7.4 for S95 (1518, 1557), out of 31 and 19 tried. With so many peaks this is weak.
+
 ## What was not checked
 - Completeness was not measured in these fields. The limits are scaled from one full blind test in Sector 22 camera 1 CCD 4.
 - The full known-object check, with objects announced since November 2026, is session K's work (`KNOWN.csv` on `known-desk`). I compared my peaks with its list of 18:35 UTC, and used the pipeline's list and the nearest comets and distant bodies myself. Weak matches there are named in the table or are not clear.

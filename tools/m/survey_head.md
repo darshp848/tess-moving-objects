@@ -7,7 +7,7 @@ Written {NOW} UTC, 24 December 2026, by an AI session. No astronomer has checked
 **What came out, with its status.**
 - **One linked candidate confirmed from the ground: A24** (S1 1-1, S28 1-2, S69 1-4; a Centaur orbit, 18.4 au from the Sun in 2018).
 - **One linked candidate with a real comet-like source on its orbit: A20** (S1 1-2 and worker B's S29 1-1; 12.2 au in 2018). The rules written before the look were not passed.
-- **One linked candidate in three TESS sectors that DECam {E_SHORT}: A18** (S28 1-1, S68 1-2, S96 1-1; 24.2 au in 2020, near-parabolic).
+- **One linked candidate in four TESS sectors, two of them predicted, that DECam {E_SHORT}: A18** (S28 1-1, S68 1-2, S96 1-1, S106 1-2; 24.2 au in 2020, near-parabolic).
 - One sector each of three linked candidates of others: A16 (S36 1-2, session P), A17 (S34 1-3, session P) and A31 (S13 1-2, worker H). The A numbers are those of the lead's list (`results/OBJECTS.md` on `lead`).
 - Objects of other teams seen again: TNO-4 (four sectors), TNO-9, TNO-11 and probably Candidate-1 of Han et al. 2026, comet 167P/CINEOS, and the catalogued objects in the last table.
 - Nothing here is called new. Lists were searched on 24 December 2026 and no match was found; that is all it means.

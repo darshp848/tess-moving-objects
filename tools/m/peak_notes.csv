@@ -56,14 +56,16 @@ s0069_1_4,fast,1426,asteroid streaks through the source,drop
 s0069_1_4,fast,349,point-like but a streak early in the sector lifts it; above 14 px/day: weak,open
 s0069_1_4,slow,588,"unmatched, clean point source; weak idea 2025 VE39 (8-day arc, session K). One sector",open
 s0069_1_4,slow,379,"unmatched, odd 5.6 and even 3.2; weak idea GCT0346 of SkyDex (session K). One sector",open
-s0028_1_1,slow,526,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0028_1_1,slow,527,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0068_1_2,slow,629,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0068_1_2,slow,630,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
-s0096_1_1,slow,651,"**A18, linked candidate in three sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0028_1_1,slow,526,"**A18, linked candidate in four sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733), S106 1-2 (693, 761)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0028_1_1,slow,527,"**A18, linked candidate in four sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733), S106 1-2 (693, 761)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0068_1_2,slow,629,"**A18, linked candidate in four sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733), S106 1-2 (693, 761)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0068_1_2,slow,630,"**A18, linked candidate in four sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733), S106 1-2 (693, 761)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
+s0096_1_1,slow,651,"**A18, linked candidate in four sectors** (S28 1-1 (526, 1089), S68 1-2 (630, 923), S96 1-1 (651, 733), S106 1-2 (693, 761)): 24.2 au, perihelion 22.8, size of the orbit not measured, i 27.05; no known object; not seen from the ground",open
 s0096_1_1,fast,1905,at the threshold; reversed peaks reach 7.25 here. One sector,open
 s0095_1_2,slow,1748,"TNO-4 of Han et al. 2026, fourth sector, in the box written before",known
 s0095_1_2,slow,1749,"TNO-4 of Han et al. 2026, fourth sector, in the box written before",known
 s0095_1_2,fast,145,"unmatched, clean and steady point source, leaves the CCD at x = 0; 15 px/day. One sector",open
 s0095_1_2,fast,1518,"unmatched, point-like; odd 7.3, even 4.8. One sector",open
 s0095_1_2,fast,1519,"unmatched, point-like; odd 7.3, even 4.8. One sector",open
+s0106_1_2,slow,692,"**A18, linked candidate in four sectors**, in the box written before (x 694, y 760, 4.2 px/day)",open
+s0106_1_2,slow,693,"**A18, linked candidate in four sectors**, in the box written before (x 694, y 760, 4.2 px/day)",open
