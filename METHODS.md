@@ -8,6 +8,8 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 7a | Injections with orbits the search was not built for | retrograde 139/149 found (93 +- 2%), high radial speed 149/149, normal 197/200 (98.5 +- 0.9%), V 20.5 to 21.5 | - | - | no change needed. Name the small retrograde loss in the report |
+| 6 | Negative-flux null beside the reversed null | none | disagrees: negative reversed 294 over 6.5 and 9 over 7.5, normal reversed 60 and 0 | doubles the search | **drop** |
 | 8 | **Second epoch: pair Sector n with n+27, not n+26, and test two or three CCDs** | share of a field's fast objects seen again: same CCD 26 sectors later 0% (median); best CCD 31%, best two 52%. Slow objects: 70% and 90% | more pairs to test | geometry only | **adopt**: use `methods/second_epoch.csv` to order the fields |
 | 5 | **Faster grid search**, same sums | none: every peak identical (1411 forward, 406 reversed on 16 tiles; slow range 72 and 93 on 5 tiles) | identical | 16 tiles, both signs, 4 processes: **124 s to 58-65 s** | **adopt**: `git cherry-pick 3b3b8f2` |
 | 5b | Retry when the PRF server sends a bad file (it did once here and killed the run) | none | none | none | **adopt**: `git cherry-pick 62d5a9f` |
@@ -22,6 +24,26 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 7a. Orbits outside the assumptions
+S19 1-2, current version, blind, z >= 7.5 after cuts, tracks at least 70% on the chip. 200 normal orbits; 150 that move west around the Sun; 150 with a radial speed of 0.6 to 1.0 times escape speed (the search assumes zero). All at 6 to 18 px/day.
+- Radial speed does no harm: 149 of 149, S/N at equal brightness 3% lower.
+- Retrograde: 10 of 149 missed, 5 +- 2 points less than normal. The rule for naming a limit was 10 points, so this passes, but it is worth one sentence.
+- Bound objects at 2.5 to 4.4 au never move at 6 to 18 px/day at opposition (0 of 3000 random orbits), so that class was dropped.
+- Side result, errors of recovered positions: at S/N 7 to 12 about 2.6 arcsec (68%) and 4.5 to 6 (95%) per axis; speed 0.3 and 0.6 to 0.9 arcsec/day. The linker assumes 6 and 1, which is safe.
+
+## 6. Negative flux
+Same cube as test 2, cleaned with the current version. Distinct peaks after cuts:
+
+| | > 6 | > 6.5 | > 7 | > 7.5 |
+|---|---|---|---|---|
+| reversed, normal flux | 432 | 60 | 13 | 0 |
+| reversed, negative flux | 1115 | 294 | 61 | 9 |
+| forward, negative flux | 1288 | 388 | 144 | 83 (highest 47) |
+
+The noise is not symmetric. The bright movers in this cube leave troughs along their forward tracks, which explains the last line. Why the negative side is wider on reversed tracks too is not tested; troughs of unmasked asteroids are my guess. Negative flux would therefore overstate the false alarms by about 5 times. Keep the reversed tracks as the only null.
+
+**Current version on the test 2 cube: 170 of 256 found at 7.5** (V 21-21.5: 90/92, 21.5-22: 61/76, 22-22.5: 19/88), reversed 0 over 7.5. The version of 08:45 found 151. The gain comes from your speed-dependent noise unit and 2-day splines.
 
 ## 8. Which later field holds the same objects?
 **Read this before fixing the order of the second-epoch fields.** `FIELDS.csv` lists the second epoch as "the same CCDs, 26 sectors later". The image headers say otherwise (centre of camera 1 CCD 4):

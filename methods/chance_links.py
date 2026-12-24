@@ -39,6 +39,6 @@ def one(p):
 if __name__ == '__main__':
     A, B = [tuple(map(int, a.split(','))) for a in sys.argv[1:3]]; n = int(sys.argv[3]); mode = sys.argv[4]; sg = tuple(map(float, sys.argv[5:7])) or (6., 1.); m = int(np.ceil(np.sqrt(n)))
     a, b = draw(Fake(*A, mode), m, 1, sg), draw(Fake(*B, mode), m, 2, sg); P = [(x, y) for x in a for y in b][:n]; t0 = time.time()
-    with ProcessPoolExecutor(4) as p: R = list(p.map(one, P, chunksize=20))
+    with ProcessPoolExecutor(int(os.environ.get("NP", 4))) as p: R = list(p.map(one, P, chunksize=20))
     L = [r[1] for r in R if r[0] == 'LINK']; import collections
     print(A, B, mode, 'errors', sg, 'pairs', len(P), 'links', len(L), 'rate %.5f' % (len(L) / len(P)), 'of them e<0.7 and i<45:', sum(l['e'] < .7 and l['i'] < 45 for l in L), dict(collections.Counter(r[0] for r in R)), f'{time.time()-t0:.0f} s')
