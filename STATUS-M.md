@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 16:47 UTC, 24 December 2026. Running: S69 1-4 (second epoch).
+Updated 17:07 UTC, 24 December 2026. Last field: s0069_1_4 (second epoch), done.
 
 - Pipeline commit: `0af6b87` in its own worktree, nothing in `search/` changed. Fields: part B, from the middle of the free ones outwards (`tools/m/order.json`, written before any field was loaded). Free fields that the linking desk names go first, also when they are in part C.
 - **Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC).** All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's `results/part-gates/s0019_1_2.json` and `_slow.json`, to the last digit. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at (848, 803) z 9.1, no reversed peak at 7.5.
@@ -35,6 +35,9 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## S1 1-2 fast (90, 635) z 33.1 links with S29 1-1 fast (875, -1) z 30.2 (worker B found the link at 16:00 UTC; I saw it at 16:57 UTC)
+My own fit with session P's code agrees: chi-square 0.43, probability 0.94, r 12.20 +- 0.02 au in July 2018, a 25.0 +- 0.3, e 0.52, i 27.82, node 77.5, perihelion 12.0 au. Order of events: at 15:44 UTC my table for the S1 peak gave S29 1-1 with 11% of the orbits (x 210 to 2052, y -98 to 194, 10.1 px/day), which holds B's peak, but I did not push that table, so it does not count as a prediction. Worker B's own box in S1 was missed (see B's file). **So the link was found after a look and needs a test fixed beforehand.** Worker B runs that test in S97 1-2: `results/followup/s0029_1_1_875_edge.md` on `survey-b`. No catalogued object fits. Not confirmed from the ground. My helper only looks for ground exposures that B's list (Legacy Surveys DR10) does not hold.
+
 ## Pair E: S28 1-1 slow z 18.1 and S68 1-2 slow z 20.2, unmatched (written 16:47 UTC, S96 not looked at)
 S28 1-1 slow (526.5, 1089.4), V about 21.5, and S68 1-2 slow (629.8, 922.7), V about 21.6, 4.97 px/day. Both are clean point sources, seen in both orbits and in all parts of their sector where the images are usable. S68 1-2 was loaded to test TNO-4, not this peak.
 
@@ -42,6 +45,10 @@ S28 1-1 slow (526.5, 1089.4), V about 21.5, and S68 1-2 slow (629.8, 922.7), V a
 - **It explains two blanks.** On ordinary bound orbits, 99% from the S28 peak alone fall on S1 1-1, and 94% from the S68 peak alone fall on S28 1-1 or 1-2. Nothing else there fits either peak. On the joint orbit the object was at RA 309.59, Dec -40.20 in Sector 1, west of the edge of camera 1 CCD 1.
 - **Doubts.** The fit sits at the limit that the method allows, so two different objects, or an error in one track, are possible. An outward path with a perihelion near 23 au and e near 1 is unusual, which asks for more proof, not less. No ghost test and no ground image yet.
 - **Known objects:** none in the MPC file of 23 December near either place; none of the 3,117 reported orbits in session D's list has this plane, except three Kuiper belt objects 0.7 to 1.6 deg away in plane with other distances; no comet of the JPL list within 7 deg of the S68 place at a like speed; JPL's own search finds nothing within 0.12 deg of the S28 place. Han et al. 2026 list no such object. Session K has not checked the pair.
+
+**Claim, 16:48 UTC: worker M also takes the ground follow-up of S1 1-2 fast (90, 635) z 33** (files `results/followup/m_s1bright*`).
+
+**Claim, 16:47 UTC: worker M takes the ground follow-up of pair E** (files `results/followup/m_pairE*`). Sessions F, G and the lead: please leave it, or say so here if you already have it.
 
 **Deciding test, rule as before (forward slow peak of z 6.5 or more, box widened by 15 px, speed within 0.5 px/day).** An object of this brightness should reach z of about 15 or more.
 
