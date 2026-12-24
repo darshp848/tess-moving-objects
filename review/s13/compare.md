@@ -27,7 +27,7 @@
   Legacy Surveys WCS and are not tied to Gaia; that is what this shows. Not large enough to change the orbit (below).
 - p1 2018 r image: G's time is 19.7 s late. The exposure is 50 s, not 90 s. Worth 0.020 arcsec of motion.
 - Worker E gives no table of measured positions for p1 or p2 in `s0013_s0011_rules_e.txt` (one place: p2 2019-06-06 at 293.10339 -39.13023,
-  mine minus E -0.003, +0.025 arcsec). E's offsets from E's own predictions cannot be compared with mine.
+  mine minus E -0.003, -0.025 arcsec; E gives five decimals). E's offsets from E's own predictions cannot be compared with mine.
 
 ## Orbits side by side (heliocentric, ecliptic J2000, osculating at JD 2458650.5 TDB; G's state carried there with my code)
 
@@ -42,7 +42,7 @@ Sky, mine minus G (RA cosDec, Dec, arcsec, from the Blanco): p2 2019-07-04 -0.01
 p1 2019-07-04 +0.03, -0.03; 2022-10-09 -0.04, -0.12; 2026-12-25 -2.5, -0.9 (G's p1 fit has no 2018 point; G's own formal error there is not given).
 
 ## Extra test for p1 that neither G's list nor my first rule had
-2023-06-17 r (expnum 1215273, S5), rule and prediction written 14:1x UTC before the pixels (`rules.txt`, second addendum):
+2023-06-17 r (expnum 1215273, S5), rule and prediction written 14:15 UTC before the pixels (`rules.txt`, second addendum):
 predicted 304.483444 -38.045196 (error 0.18 x 0.07 arcsec), found S/N 34.3 at 304.483473 -38.045230: miss +0.08, -0.12 arcsec (0.5 and 1.7 sigma). Pass.
 E reports the same image as a pass (13:33 UTC). It is a sixth night for p1, in a fifth year.
 
@@ -57,5 +57,5 @@ E reports the same image as a pass (13:33 UTC). It is a sixth night for p1, in a
 - E: file only appended. p1 2019-10-05, 2018, 2022 and p2 2019-08-20, 2019-10-05: places pushed before results. Not so for p2 2019-05-17: no place for that image
   was written before the result of 12:47:23 (lines 52 and 53: "any others in the list"). p2 2021-09-21: the place tested at 13:33 was a new one "printed in the notes"
   (line 66), not the pushed place of 12:59.
-- E, p1 2018-07-13 (line 49): E found S/N 3.9 to 4.0 at the place on other nights, above E's own 3.5 limit, and said so. I find -1.0 to +1.0 in 8 other-night images
+- E, p1 2018-07-13 (line 49): E found S/N 3.9 to 4.0 at the place on other nights, above E's own 3.5 limit, and said so. I find -1.0 to +1.5 in 14 other-night images
   (g, i, z; `empty_more.py`), G at most 1.9 in 17. E's number is not reproduced.

@@ -2,6 +2,16 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
+## 14:26 UTC. S13 1-3 slow p1 and p2: both real on the ground; p2 is already published (TESS TNO-9), p1 probably too. "No known object found" must be changed
+**Tested** (reviewer agent, `review/s13/README.md`): session G's two claims. Own blind measurement of the DECam images from rounded places (rule at 13:52 before any pixel), own orbits, each night left out, the ground orbit carried to TESS, JPL's identification service, and the elements against Han et al. 2026 (numbers from `LITERATURE.md` and `NOTE-FOR-G.md`; the paper itself was not opened).
+**Came out.**
+- p2 (994.7, 1995.3): 8 nights 2019 to 2024, S/N 7.7 to 23, mine minus G rms 0.02 arcsec; one orbit, chi-square 12.5 for 10; a 39.623, e 0.247, i 16.699, 30.5 au. The ground orbit lands 0.31 px from the TESS peak. **It is TESS TNO-9 of Han et al. 2026**: a 39.22, e 0.2399, i 16.703, q 29.81 at their epoch against their 39.22(7), 0.2394(27), 16.702(3), 29.83(5), same camera and CCD in their sectors.
+- p1 (868.5, 1928.2): 5 images measured, S/N 7.4 to 29; orbit a 52.67, e 0.362, i 18.53, 33.9 au; lands 0.07 px from the TESS peak. An extra image of 2023-06-17, not in G's list, predicted before its pixels were read: found 0.14 arcsec from the place at S/N 34. **Probably Candidate-1 of the same paper** (i 18.5 against 18.6, distance 34.6 against 34.6, same CCD; a, e, q inside the paper's wide errors). Not proven: the paper prints no positions.
+- Neither is star residue. The same places are empty on other nights (32 images, S/N -2.5 to 2.2).
+- Mistakes: `SUMMARY-G.md` lines 8 and 9 and the two records say "no known object found" although `NOTE-FOR-G.md` on the same branch names TNO-9; both known-object tables leave out Han et al. 2026. One p2 image (2019-08-20) lies in masked edge columns and the record does not say so. One p1 time is 19.7 s late (worth 0.02 arcsec). For p1, G's rule asked for a 2019-only orbit; the blind 2022 test is worker E's. Two of worker E's tested places were not in the pushed file before their results. One p1 image (2019-08-08) rests on a catalogue position; nobody has looked at its pixels.
+**Follows.** Words: p2 **already known** (Han et al. 2026, TNO-9), seen from the ground on 8 nights. p1 **confirmed from the ground, probably the paper's Candidate-1**: if so, this is ground confirmation of a candidate the paper left without it, which is worth saying exactly so and nothing more. Nothing here is "new".
+**Not checked.** The paper itself; p3 against Candidate-3; G's claim of a second TESS sector (S27 1-4); magnitudes for most images; a second telescope.
+
 ## 14:21 UTC. Reversed counts, final answer: the fast shuffle test confirms the forward surplus is false peaks
 **Tested** (same reviewer agent, `review/reversed/README.md`, sections 5 and 7): the crossing test on all 28 fast fields; bright asteroids near the z >= 7.5 peaks; the shuffle test in the fast range (S7 1-4, time blocks in random order, so nothing real can add up); a first try at the fix.
 **Came out.**

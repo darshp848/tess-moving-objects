@@ -1,0 +1,28 @@
+Mask test: rule written before the run
+Written 24 December 2026, 14:22 UTC (machine clock), session R, before any image of Sector 2 camera 1 CCD 3 was loaded for this test.
+
+What is run (maskfield.py)
+1. S2 1-3 from the archive with the survey code at the commit in this working tree (search/ unchanged): load, clean (fast), forward and reversed search, cuts, local S/N. This is "before". It must agree with worker B's file results/part-b/s0002_1_3.json; if it does not, that is reported first.
+2. "After": in the cleaned cubes (matched-filter numerator N and variance D, 1 h bins) every catalogued object (MPC file of 24 December 2026, places from asteroids.py) that is brighter than V 21.5 and moves faster than 18.5 px/day is set to zero within a radius, at the middle and both ends of each bin:
+     V < 11: 30 px;  11 to 13: 20 px;  13 to 15: 12 px;  15 to 17: 8 px;  17 to 19: 6 px;  19 to 21.5: 4.5 px.
+   Objects inside the search window (18.5 px/day and slower) are not masked. Then the same search, cuts and local S/N.
+   The masking is done after the matched filter, not inside search/clean.py; the radii include the 3 px half-width of the filter.
+3. Second null, if time allows: one or two block shuffles of the unmasked cubes (shuffle.py, equal-count blocks), forward and reversed.
+4. Then the same on S7 1-3 or S9 1-3 if time allows, under the same rule.
+
+What is counted
+Peaks that pass the cuts. Forward peaks named by search/known.py (field `known`) are left out, before and after alike (worker D's tool is not run here). Counts at z >= 6.5 and z >= 7.5, forward and reversed, below 14 px/day and at 14 px/day and more.
+Controls: the z 28.7 source at (1545.5, 1356.0) and the known Centaur (606653) 2018 RR2 at (171.4, 420.4), z 25.8.
+
+Rule (as set by the session lead)
+The fix counts as WORKING if, after masking,
+  (a) the forward count at z >= 6.5 and 14 px/day and more is within Poisson error of the reversed count: |F - R| <= sqrt(F + R);
+  (b) the reversed count at z >= 6.5 (all speeds) changes by less than 10%;
+  (c) each control keeps its z to within 10%.
+Otherwise: NOT WORKING as a full fix, and I give the fraction of the surplus (F - R at z >= 6.5, 14 px/day and more) that went away.
+
+Said beforehand about the rule
+- Before masking, worker B's file has F = 30 and R = 10 at z >= 6.5 and 14 px/day and more (38 and 21 at all speeds, known ones removed by the wider known list). 
+- (b) is tight: a reversed count near 21 has a Poisson error of about 22%, so a change of 3 peaks already breaks 10% by chance. I report the change with its Poisson error and say so if (b) fails only at that level.
+- Masking removes a share of the pixels (reported), so both counts should fall a little. In the S7 1-4 trial the reversed count rose after masking (15 to 22), which I did not understand; if that happens again it is a failure of (b) and a reason not to adopt the mask as it is.
+- One field is one field. The shuffle count is an upper estimate (it joins pieces of asteroid trails).
