@@ -1,0 +1,57 @@
+{
+ "S19 mid 2019-12-11": {
+  "rate_arcsec_per_h": 3.6071324148174058,
+  "barycorr_s": 473.4798410624738,
+  "btjd_as_spacecraft_time_arcsec": 0.47441502458961227,
+  "utc_as_tdb_69s_arcsec": 0.06933661469489763,
+  "start_as_middle_arcsec": 0.9017783728048077,
+  "light_time_min": 286.0612265031566,
+  "no_light_time_arcsec": 3.6201149520386644,
+  "light_time_twice_arcsec": 3.620109197757838,
+  "geocentre_for_site_arcsec": null
+ },
+ "S59 mid 2022-12-10": {
+  "rate_arcsec_per_h": 3.5802088101696183,
+  "barycorr_s": 467.34441434719605,
+  "btjd_as_spacecraft_time_arcsec": 0.4647517733487046,
+  "utc_as_tdb_69s_arcsec": 0.06881565563037698,
+  "start_as_middle_arcsec": 0.8950134048830122,
+  "light_time_min": 285.37403255581,
+  "no_light_time_arcsec": 3.6301070758452423,
+  "light_time_twice_arcsec": 3.630106882513484,
+  "geocentre_for_site_arcsec": null
+ },
+ "S73 mid 2023-12-20": {
+  "rate_arcsec_per_h": 3.6214977404745694,
+  "barycorr_s": 469.9435479077317,
+  "btjd_as_spacecraft_time_arcsec": 0.4727522502509821,
+  "utc_as_tdb_69s_arcsec": 0.06961361564502465,
+  "start_as_middle_arcsec": 0.9053783963892563,
+  "light_time_min": 285.11914931392556,
+  "no_light_time_arcsec": 3.632424132407211,
+  "light_time_twice_arcsec": 3.632425241579991,
+  "geocentre_for_site_arcsec": null
+ },
+ "ZTF 2021-12-01": {
+  "rate_arcsec_per_h": 3.544993215735968,
+  "barycorr_s": 458.4558696296298,
+  "btjd_as_spacecraft_time_arcsec": 0.4513717793285432,
+  "utc_as_tdb_69s_arcsec": 0.06812792764551433,
+  "start_as_middle_arcsec": 0.014767525492779729,
+  "light_time_min": 285.75906954764827,
+  "no_light_time_arcsec": 3.627420980344954,
+  "light_time_twice_arcsec": 3.627419382845928,
+  "geocentre_for_site_arcsec": 0.042180558417829056
+ },
+ "ZTF 2022-09-20 (far from opposition)": {
+  "rate_arcsec_per_h": 1.2231726753194,
+  "barycorr_s": 9.121408786421904,
+  "btjd_as_spacecraft_time_arcsec": 0.003113754483796018,
+  "utc_as_tdb_69s_arcsec": 0.023620763035655357,
+  "start_as_middle_arcsec": 0.005120472193575954,
+  "light_time_min": 292.95447744456925,
+  "no_light_time_arcsec": 3.630356990824128,
+  "light_time_twice_arcsec": 3.6303592381272343,
+  "geocentre_for_site_arcsec": 0.1288144622774544
+ }
+}

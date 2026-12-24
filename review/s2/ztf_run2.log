@@ -1,0 +1,23 @@
+98 images listed
+98 listed 68 used; failures: {'no cutout'} too shallow or odd: 6
+filters {'zg': 28, 'zr': 40, 'zi': 0} nights 26 median 5-sigma depth 20.45 dist 6.40 to 6.45 au
+robust orbit, all images: max S/N within 25" = 6.4 at +8" E +0" N (dist 8.0", PA 90); r mag 22.53; S/N at prediction 1.4; controls: max 5.0, median 3.7, n 48
+global maximum of the whole map: S/N 6.4 at +8 E +0 N ; map rms 0.96
+g only (28): max S/N within 25" = 4.3 at -6" E +19" N (dist 19.9", PA 342); r mag 22.18; S/N at prediction 1.1; controls: max 4.4, median 3.5, n 48
+r only (40): max S/N within 25" = 5.4 at +10" E +2" N (dist 10.2", PA 79); r mag 22.55; S/N at prediction 1.0; controls: max 4.5, median 3.4, n 48
+before mid-sector (29): max S/N within 25" = 4.6 at +10" E +3" N (dist 10.4", PA 73); r mag 22.11; S/N at prediction 0.7; controls: max 4.1, median 3.2, n 48
+after mid-sector (39): max S/N within 25" = 5.4 at -3" E -6" N (dist 6.7", PA 207); r mag 22.55; S/N at prediction 1.2; controls: max 4.8, median 3.5, n 48
+odd images (34): max S/N within 25" = 4.3 at +8" E +0" N (dist 8.0", PA 90); r mag 22.58; S/N at prediction 0.5; controls: max 4.4, median 3.4, n 48
+even images (34): max S/N within 25" = 5.8 at +9" E +2" N (dist 9.2", PA 77); r mag 22.25; S/N at prediction 1.5; controls: max 4.6, median 3.5, n 48
+vr -0.3 vesc: shifts E -30.3 to 1.9, N -22.9 to 5.7 arcsec
+vr -0.3 vesc: max S/N within 25" = 5.9 at +9" E -3" N (dist 9.5", PA 108); r mag 22.61; S/N at prediction 1.2; controls: max 4.4, median 3.6, n 48
+vr 0.3 vesc: shifts E -5.2 to 32.6, N -4.8 to 18.0 arcsec
+vr 0.3 vesc: max S/N within 25" = 5.4 at -1" E -3" N (dist 3.2", PA 198); r mag 22.70; S/N at prediction 0.8; controls: max 5.4, median 3.7, n 48
+worker B path (d 6.38, a 54.8 e 0.92) minus mine: E -20.8 (-67.9 to 0.5), N -12.3 (-29.4 to -3.9) arcsec
+stack on worker B path a 54.8: max S/N within 25" = 6.2 at +11" E +6" N (dist 12.5", PA 61); r mag 22.56; S/N at prediction 2.7; controls: max 4.3, median 3.6, n 48
+worker B path (d 6.38, a 54.8 e 0.92) minus mine: E -20.8 (-67.9 to 0.5), N -12.3 (-29.4 to -3.9) arcsec
+stack on worker B path a 54.8: max S/N within 25" = 6.2 at +11" E +6" N (dist 12.5", PA 61); r mag 22.56; S/N at prediction 2.7; controls: max 4.3, median 3.6, n 48
+worker B path (d 6.38, a 54.3 e 0.92) minus mine: E +20.8 (0.5 to 65.0), N +4.5 (-4.0 to 26.4) arcsec
+stack on worker B path a 54.3: max S/N within 25" = 4.5 at -12" E -19" N (dist 22.5", PA 212); r mag 22.91; S/N at prediction 0.5; controls: max 4.4, median 3.6, n 48
+source: peak S/N 6.4 at +8 E +0 N of its nominal place; region above half maximum: 56 sq arcsec, rms long axis 3.1", short 1.4", long axis at PA 56
+injected point source r 21.0: peak S/N 17.7 at +0 E +0 N of its nominal place; region above half maximum: 13 sq arcsec, rms long axis 1.1", short 0.8", long axis at PA 106

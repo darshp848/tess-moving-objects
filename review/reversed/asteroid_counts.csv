@@ -1,0 +1,9 @@
+field,slow_1-6_all,slow_1-6_V<21.5,slow_1-6_V<22.5,slow_1-6_classes_V<21.5,fast_6-18_all,fast_6-18_V<21.5,fast_6-18_V<22.5,fast_6-18_classes_V<21.5,edge_18-22_all,edge_18-22_V<21.5,edge_18-22_V<22.5,edge_18-22_classes_V<21.5,22-32_all,22-32_V<21.5,22-32_V<22.5,22-32_classes_V<21.5
+s0002_1_3,22,0,2,,14,1,6,distant:1,4,0,0,,105,67,87,mainbelt:54 hilda:12 trojan:1
+s0003_1_3,56,4,6,distant:4,13,2,2,mainbelt:1 distant:1,4,0,2,,64,35,53,mainbelt:21 hilda:13 trojan:1
+s0003_1_4,25,3,7,distant:3,4,1,1,mainbelt:1,1,0,0,,64,41,57,mainbelt:29 hilda:10 cybele:1 distant:1
+s0004_1_3,60,3,9,distant:3,15,2,3,mainbelt:1 distant:1,1,0,0,,38,10,22,mainbelt:3 hilda:7
+s0004_1_4,94,0,5,,9,0,1,,6,2,2,distant:2,50,30,42,mainbelt:17 hilda:13
+s0006_1_3,6,0,3,,11,2,3,mainbelt:1 distant:1,2,0,0,,24,12,17,hilda:12
+s0006_1_4,23,1,7,distant:1,5,1,2,distant:1,4,1,1,trojan:1,54,19,37,mainbelt:2 hilda:16 trojan:1
+s0007_1_3,33,1,8,distant:1,4,0,1,,2,0,0,,26,13,17,mainbelt:2 hilda:11

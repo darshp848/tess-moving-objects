@@ -1,0 +1,14 @@
+98 images listed
+98 listed 68 used; failures: {'no cutout'} too shallow or odd: 6
+filters {'zg': 28, 'zr': 40, 'zi': 0} nights 26 median 5-sigma depth 20.453576252323963
+nominal orbit, all images: max S/N within 25" = 6.5 at +7" E +3" N (dist 7.6", PA 67); r mag 22.50; S/N at prediction 3.8; controls: max 5.0, median 3.6, n 48
+g only (28): max S/N within 25" = 4.1 at -9" E +19" N (dist 21.0", PA 335); r mag 22.24; S/N at prediction 2.5; controls: max 4.4, median 3.4, n 48
+r only (40): max S/N within 25" = 5.7 at +7" E +3" N (dist 7.6", PA 67); r mag 22.50; S/N at prediction 3.0; controls: max 4.3, median 3.4, n 48
+before mid-sector (29): max S/N within 25" = 4.7 at +8" E +5" N (dist 9.4", PA 58); r mag 22.09; S/N at prediction 2.3; controls: max 4.0, median 3.2, n 48
+after mid-sector (39): max S/N within 25" = 5.5 at +3" E -1" N (dist 3.2", PA 108); r mag 22.54; S/N at prediction 3.1; controls: max 4.4, median 3.6, n 48
+odd images (34): max S/N within 25" = 4.3 at +8" E +4" N (dist 8.9", PA 63); r mag 22.57; S/N at prediction 1.7; controls: max 4.3, median 3.3, n 48
+even images (34): max S/N within 25" = 5.1 at +6" E +3" N (dist 6.7", PA 63); r mag 22.38; S/N at prediction 3.7; controls: max 4.3, median 3.5, n 48
+vr -0.3 vesc shift range arcsec -28.618721953669493 3.227929049651214 -19.333712294904615 5.655246837835648
+vr -0.3 vesc: max S/N within 25" = 5.5 at +5" E -1" N (dist 5.1", PA 101); r mag 22.69; S/N at prediction 1.5; controls: max 4.8, median 3.7, n 48
+vr +0.3 vesc shift range arcsec -5.9227754275424305 29.83521785637221 -5.011975535383328 16.01161056885445
+vr +0.3 vesc: max S/N within 25" = 5.8 at +12" E +8" N (dist 14.4", PA 56); r mag 22.62; S/N at prediction 3.4; controls: max 5.3, median 3.5, n 48

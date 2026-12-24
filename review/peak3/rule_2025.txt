@@ -1,0 +1,25 @@
+Rule for the DECam image of 2025-06-01 (exposure 1392531, r, 90 s), reviewer session R.
+Written 2026-12-24T12:48:37Z, before any pixel of this image was read by me.
+I have not read results/followup/peak3_2025/README.md on origin/lead.
+
+Predicted place (my own): from my orbit fitted to my own 11 blind positions (my_orbit.json), my own n-body code,
+at 2025-06-01T03:22:38.09 UTC seen from the Blanco telescope:
+  RA 204.161348  Dec +20.273448   1-sigma from my orbit covariance: 0.053 arcsec (RA*cosDec), 0.041 arcsec (Dec), correlation -0.36.
+If the header gives a mid-exposure time (OPENSHUT + EXPTIME/2) different from this, I shift the place by
+-0.00053 arcsec/s in RA*cosDec and -0.00020 arcsec/s in Dec; nothing else changes.
+Lead's two predictions, for the record: 204.161369 +20.273472 (prediction note) and 204.16134 +20.27345 (peak3_final.json).
+
+Measurement: same code as for the 11 images (measure.py): Gaia DR3 stars moved to the date, own 6-parameter tie,
+fixed-width Gaussian centroid, injections, zero point from Legacy Surveys DR10 point sources in r.
+
+PASS needs all of:
+ 1. the highest peak within 2 arcsec of my predicted place has S/N >= 5 (amplitude over its error, fixed-width Gaussian fit);
+ 2. its measured position minus my predicted place is within 3 combined sigma in each axis
+    (combined = my prediction sigma and my measurement error in quadrature) and within 0.30 arcsec in total;
+ 3. r magnitude between 21.9 and 22.7;
+ 4. forced photometry at the measured sky place in at least 2 images of other nights gives S/N below 3.5 in each.
+FAIL: no peak with S/N >= 4 within 1 arcsec of my predicted place, while injected copies of an r = 22.7 source
+ near that place come back with median S/N >= 5.
+NO DECISION: anything else, including masked pixels inside 1.5 PSF sigma of the place, the place less than 30 px
+ from the chip edge, fewer than 10 tie stars, or the image not being reachable.
+I also report the offset from the lead's two predicted places.
