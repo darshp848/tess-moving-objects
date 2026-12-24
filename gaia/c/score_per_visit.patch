@@ -1,0 +1,15 @@
+--- a/gaia/link.py	2026-12-24 12:14:08.000000000 +0000
++++ a/gaia/link.py	2026-12-24 13:38:26.955875774 +0000
+@@ -204,7 +204,11 @@
+             c2, N2 = M.fit(U[:nd+1], T[:nd+1], GG[:nd+1], q, A, t0, G0, sig, 4)
+             if c2 > 1e90 or c2-chi > gate+4: break
+             p[:] = q; chi = c2; N = N2; C = np.linalg.inv(N); gs += g; nd += 1; wn = -99
+-            tot += -math.log(min(1., be)); ta = min(ta, tt); tb = max(tb, tt)
++            newv = True
++            for i in range(nd-1):
++                if abs(T[i]-tt) < 0.6: newv = False
++            if newv: tot += -math.log(min(1., be))
++            ta = min(ta, tt); tb = max(tb, tt)
+             s00 = sig*sig; s11 = sig*sig; s01 = 0.
+             for k in range(6):
+                 for m in range(6): s00 += JC[0, k]*C[k, m]*JC[0, m]; s11 += JC[1, k]*C[k, m]*JC[1, m]; s01 += JC[0, k]*C[k, m]*JC[1, m]
