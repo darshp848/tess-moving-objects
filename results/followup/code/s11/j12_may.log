@@ -1,0 +1,8 @@
+c4d_180523_045310_ooi_hdu56.fits.fz mjd 58261.204048 stars tied 191 rms arcsec [0.04 0.03] votes (189, 4) zero point stars 96 sky 25.08 sigma of A 0.042 valid True
+c4d_180523_045458_ooi_hdu56.fits.fz mjd 58261.205291 stars tied 190 rms arcsec [0.05 0.04] votes (188, 4) zero point stars 96 sky 25.07 sigma of A 0.042 valid True
+c4d_180523_045645_ooi_hdu56.fits.fz mjd 58261.206536 stars tied 194 rms arcsec [0.04 0.04] votes (193, 4) zero point stars 96 sky 25.07 sigma of A 0.043 valid True
+expected S/N at A 0.27: 11.1 -> depth counts
+reading 1, orbit named in rule 12 | S/N 13.7 | copies 2000 median 1.2 99% 4.9 | p 0.0005 | injected at A 0.27 found 0.95 | calibration valid True
+   A 0.33 +- 0.02 per frame [(0.36, 0.04), (0.34, 0.04), (0.28, 0.04)] place in frame 1 218.24406 -29.08664 from region centre 0.4 0.3
+reading 2, orbit without the February places | S/N 13.7 | copies 2000 median 1.0 99% 4.7 | p 0.0005 | injected at A 0.27 found 0.97 | calibration valid True
+   A 0.33 +- 0.02 per frame [(0.36, 0.04), (0.34, 0.04), (0.28, 0.04)] place in frame 1 218.24402 -29.08667 from region centre 0.2 0.2

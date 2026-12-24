@@ -50,6 +50,8 @@ Rules with times: `s2peak_rules.txt`. "Controls" are the same search at shifted 
 | 10 | ZTF Nov 2018 to 2019 / CFHT, round filter | 4.1 / star halo | 4.0 / 19 | **fail** |
 | 11 | ZTF Jul-Dec 2020, 100 images | 8.2 | 4.4 (48) | **pass**, see below |
 | 12 | ZTF Jun-Dec 2019, better orbit | 4.4 | 3.3 (48) | **fail** by 0.1 |
+| 13 | DECam October 2019 | - | - | not run: images do not cover the place |
+| 14 | VST g, June 2013, 38 x 39 s | 4.3 | 7.0 (21) | no decision |
 
 - **Rule 3.** The first form gave S/N 24 at another place: a bright body crossing the paths. Known asteroids had not been masked. I added the mask and a limit per time part after seeing that. So S43 alone is weak; S44, predicted from it to about one pixel, is the clean test. Five of five injected V 21.7 sources reached 8.8 to 9.9 in S43.
 - **Rule 11.** The first run gave 5.1 against 4.8. Six of 106 images were blank-filled and carried nearly all the weight. They were dropped by their impossible depth, not by their effect on the result. Both halves of 2020 then give 5.9 and 6.1.
@@ -111,7 +113,9 @@ From the CADC list of 2009 to 2025 with the final orbit. The list checks footpri
 | INT WFC r, 7 x 71 s | 2019-10-23 01:12 to 01:24 | 9.56688, -7.43075 | 1.4 x 0.5 | 15 to 20 | 3 to 4 | data request form, not sent; the place is 3.5' east and 8.8' south of the pointing, chip not checked |
 | DECam r, 4 x 75 s | 2014-06-30 07:42 | 272.83125, -31.88306 | 31 x 1.6 | about 10 | 2 | 2 of 4 reachable; bulge field, no template, not tried |
 | DECam r, 2 x 150 s and 4 x 75 s | 2013-05-05 07:28 | 260.32536, -28.10813 | 42 x 1.5 | about 10 | 2 | not reachable |
-| VST g, 38 x 39 s | 2013-06-10 04:59 to 07:08 | 257.29941, -28.31060 | 45 x 1.5 | 8 to 12 | 2 | open; only 20 to 35% of the region is on the chip (rule 14) |
+| VST g, 38 x 39 s | 2013-06-10 04:59 to 07:08 | 257.29941, -28.31060 | 45 x 1.5 | 4 (measured) | - | **done: no decision** (rule 14) |
+
+**Rule 14, VST 2013: no decision.** Best S/N 4.3 where 6.0 was asked; controls reach 7.0. Only 33% of the region was on the chip. Injected sources are found at the limit down to g 23.5, and g about 24 is expected. This says nothing for or against the orbit.
 
 Pan-STARRS1 (about 100 warps, 2009 to 2014, 30 to 50 s) and VISTA (4 s in K) are too shallow.
 
