@@ -2,3 +2,18 @@
   Horizons done, 6 s
   own orbit minus JPL, px: median 0.002, 90% 0.008, over 1 px: []
   2800 objects, 0.78 MB, 7 s: /home/user/tess-moving-objects/known/s0061_c1_ccd4.json
+19s search slow tiles 4/8 top {1: 7.0, -1: 6.2}
+23s search slow tiles 8/8 top {1: 6.8, -1: 5.9}
+s0061_1_4_r1792 real 115 s {'6.0': {'fwd': {'6.5': 3, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 3, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 0, '7': 0, '7.5': 0, '8': 0}}}
+  BOX A4 {'6.0': [{'x': 347.76, 'y': 1837.28, 'vx': 3.72, 'vy': 0.01, 'delta': 35.34, 'z': np.float32(6.9), 'z0': 7.26, 'good': True, 'known': []}], '5.0': [{'x': 347.76, 'y': 1837.28, 'vx': 3.72, 'vy': 0.01, 'delta': 35.34, 'z': np.float32(6.9), 'z0': 7.26, 'good': True, 'known': []}]}
+  BOX A5 {'6.0': [{'x': 1959.85, 'y': 1876.6, 'vx': 3.47, 'vy': 0.18, 'delta': 48.5, 'z': np.float32(6.46), 'z0': 6.19, 'good': True, 'known': []}], '5.0': [{'x': 1959.85, 'y': 1876.6, 'vx': 3.47, 'vy': 0.18, 'delta': 48.5, 'z': np.float32(6.46), 'z0': 6.19, 'good': True, 'known': []}]}
+  PLACE {'dir': 'place', 'who': 'A4', 'x': 347.4, 'y': 1837.3, 'base': 7.51, 'fixed': 7.68, 'raw_base': 6.38, 'raw_fixed': 7.43, 'controls': 300, 'unit_base': 0.847, 'unit_fixed': 0.969, 'best_control_fixed': 2.39}
+  PLACE {'dir': 'place', 'who': 'A5', 'x': 1959.9, 'y': 1876.8, 'base': 6.21, 'fixed': 6.44, 'raw_base': 7.38, 'raw_fixed': 8.42, 'controls': 300, 'unit_base': 1.178, 'unit_fixed': 1.291, 'best_control_fixed': 3.58}
+  rescored 5 tracks 122 s
+8s search slow_p tiles 4/8 top {1: 11.3}
+9s search slow_p tiles 8/8 top {1: 7.4}
+  PLANTS {'who': 'A4', 'V': 22.03, 'n': 32, 'found_6.5_floor6': 26, 'found_7.5_floor6': 22, 'found_6.5_floor5': 26, 'found_7.5_floor5': 22, 'z_quartiles': [7.2, 7.9, 9.3]}
+  PLANTS {'who': 'A5', 'V': 21.75, 'n': 32, 'found_6.5_floor6': 31, 'found_7.5_floor6': 28, 'found_6.5_floor5': 31, 'found_7.5_floor5': 28, 'z_quartiles': [9.5, 11.1, 13.0]}
+  PLANTS FORCED {'who': 'A4', 'n': 32, 'base_quartiles': [7.8, 9.6, 12.1], 'fixed_quartiles': [8.8, 9.7, 11.7], 'gain_mag': 0.01}
+  PLANTS FORCED {'who': 'A5', 'n': 32, 'base_quartiles': [10.1, 11.8, 14.9], 'fixed_quartiles': [11.0, 12.6, 16.8], 'gain_mag': 0.08}
+FINISHED s0061_1_4_r1792 487 s 17:45:35

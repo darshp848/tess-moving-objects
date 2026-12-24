@@ -99,7 +99,7 @@ def main(n):
         from refloor import fixed
         a = time.time(); L5 = res['lists']['5.0']['peaks']; X = []; lab = []
         for s, nm in ((1, 'fwd'), (-1, 'rev')):
-            for h in sorted([h for h in L5[nm] if h['good']], key=lambda h: -h['z'])[:20]: X.append(s * F.tile_of(h).path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]); lab.append(dict(dir=nm, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), z0loc=round(h.get('z0loc', h['z']), 2), known=[q['name'] for q in h.get('known', [])]))
+            for h in sorted([h for h in L5[nm] if h['good']], key=lambda h: -h['z'])[:20 if len(G) < 64 else 8]: X.append(s * F.tile_of(h).path(h['delta'], h['va'], h['vb']) + [h['x'], h['y']]); lab.append(dict(dir=nm, x=round(h['x'], 1), y=round(h['y'], 1), z=round(h['z'], 2), z0loc=round(h.get('z0loc', h['z']), 2), known=[q['name'] for q in h.get('known', [])]))
         for b in j['boxes']:
             if b['source'] == 'ground orbit': X.append(orbit_path(F, b['who'])); lab.append(dict(dir='place', who=b['who'], x=b['x'][0], y=b['y'][0]))
         if X:
@@ -115,13 +115,13 @@ def main(n):
             k = (w == s['who']) & (fr > .6); res['plants'].append(dict(who=s['who'], V=round(s['V'], 2), n=int(k.sum()), **{f'found_{t}_floor{fl:g}': int((Z[fl][k] >= t).sum()) for fl in (6.0, 5.0) for t in (6.5, 7.5)}, z_quartiles=[round(float(q), 1) for q in np.percentile(Z[5.0][k], [25, 50, 75])])); print('  PLANTS', res['plants'][-1], flush=True)
         try:
             from refloor import fixed
-            K = [i for i, o in enumerate(I) if o['frac'] > .6]; m2 = FP.meta; tr = (m2['bins'][0]['btjd'] + m2['bins'][-1]['btjd']) / 2; Y = []
+            K = [i for i, o in enumerate(I) if o['frac'] > .6][::4]; m2 = FP.meta; tr = (m2['bins'][0]['btjd'] + m2['bins'][-1]['btjd']) / 2; Y = []
             for i in K:
                 o = I[i]; T = geom.Tile(FP.w, o['x'], o['y'], FP.t, FP.obs, tr); Y.append(T.path(o['delta'], o['va'], o['vb'], vr=o['vr']) + [o['x'], o['y']])
-            fx = fixed.rescore(d, FP, np.array(Y), nctl=20)
+            fx = fixed.rescore(d, FP, np.array(Y), nctl=16)
             for i, o in zip(K, fx): I[i].update(base=o['base'] if o else float('nan'), fixed=o['fixed'] if o else float('nan'))
             for s in sp:
-                q = np.array([[I[i]['base'], I[i]['fixed']] for i in K if I[i]['who'] == s['who']]); g = 2.5 * np.log10(np.median(q[:, 1]) / np.median(q[:, 0])); r_ = dict(who=s['who'], n=len(q), base_quartiles=np.nanpercentile(q[:, 0], [25, 50, 75]).round(1).tolist(), fixed_quartiles=np.nanpercentile(q[:, 1], [25, 50, 75]).round(1).tolist(), gain_mag=round(float(g), 2)); res.setdefault('plants_forced', []).append(r_); print('  PLANTS FORCED', r_, flush=True)
+                q = np.array([[I[i]['base'], I[i]['fixed']] for i in K if I[i]['who'] == s['who']]).reshape(-1, 2); g = 2.5 * np.log10(np.median(q[:, 1]) / np.median(q[:, 0])); r_ = dict(who=s['who'], n=len(q), base_quartiles=np.nanpercentile(q[:, 0], [25, 50, 75]).round(1).tolist(), fixed_quartiles=np.nanpercentile(q[:, 1], [25, 50, 75]).round(1).tolist(), gain_mag=round(float(g), 2)); res.setdefault('plants_forced', []).append(r_); print('  PLANTS FORCED', r_, flush=True)
         except Exception as e: import traceback; traceback.print_exc()
         res['plant_list'] = [dict((a, round(o[a], 2) if a != 'who' else o[a]) for a in o) | dict(z6=round(float(a6), 2), z5=round(float(a5), 2)) for o, a6, a5 in zip(I, Z[6.0], Z[5.0])]
     res['seconds'] = round(time.time() - t0); json.dump(res, open(f, 'w'), default=float); print('FINISHED', n, res['seconds'], 's', time.strftime('%H:%M:%S', time.gmtime()), flush=True)

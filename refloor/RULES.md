@@ -66,6 +66,6 @@ Task 4 of `tasks/repairs.md`. `refloor/fixed.py` scores a track with a template 
 **One result was seen before this rule: A3 in S59 1-4** at the place of its ground orbit, 8.8 (fixed) and 7.5 (base), 40 displaced copies, highest 3.6. So for A3 this is not a test with a rule written first.
 For all others from now on: 300 displaced copies (10 to 110 px away, same speed). "Light at the known place": fixed S/N of 5 or more and higher than every copy. Expected value: the median of the planted objects of the same field, scored the same way. Under half of that is a contradiction to the object's brightness. Nothing is fitted: the path is that of the ground orbit.
 A forced score is never a blind detection and does not count as a match in the table.
-The 20 best forward (task 4 asks for 50; cut for time, 24 displaced copies each) and reversed peaks of each field are scored again too. That only sorts peaks; no limit is set on it here, and no peak is accepted or dropped by it.
+The 20 best forward (8 for whole CCDs; task 4 asks for 50; cut for time, 24 displaced copies each) and reversed peaks of each field are scored again too. That only sorts peaks; no limit is set on it here, and no peak is accepted or dropped by it.
 
 Added 17:37 UTC, before loading: S19 1-4, whole CCD, as a second known answer. 2003 UP292 is in no list with floor 6.0; `methods` measured a true z of 6.8 to 7.2 for it. Test: is it in the list with floor 5.0, within 5 px of its JPL place? A3 is there too (z 9.8 on file). No objects are planted.

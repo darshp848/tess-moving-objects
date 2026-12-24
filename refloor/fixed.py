@@ -25,10 +25,10 @@ def fit(X, t, cfg, tn):
 
 def row(a):
     """Numerators and variances of all tracks in one row of blocks. Tracks (n, T, 3, 2): three points per bin."""
-    d, y0, mode, bins, TR = a; cfg = clean.CFG[mode]; meta = json.load(open(d + '/meta.json')); t0 = np.array([b['btjd'] for b in meta['bins']]); idx = np.array([b['bin'] for b in meta['bins']]); tn = np.array([b['noise'] for b in meta['bins']]); n = len(TR); out = np.zeros((n, 4))
+    d, y0, mode, bins, TR, xs = a; cfg = clean.CFG[mode]; meta = json.load(open(d + '/meta.json')); t0 = np.array([b['btjd'] for b in meta['bins']]); idx = np.array([b['bin'] for b in meta['bins']]); tn = np.array([b['noise'] for b in meta['bins']]); n = len(TR); out = np.zeros((n, 4))
     ya, yb = max(0, y0 - 4), min(2048, y0 + BLK + 4); on = (TR[..., 1] > y0 - 6) & (TR[..., 1] < y0 + BLK + 6); need = np.where(on.any((1, 2)))[0]
     if not len(need): return out
-    use = {x0: [i for i in need if ((TR[i, ..., 0] > x0 - 6) & (TR[i, ..., 0] < x0 + BLK + 6) & on[i]).any()] for x0 in range(0, 2048, BLK)}; cube = np.load(d + '/cube.npy', mmap_mode='r'); t = np.array([t0[g].mean() for g in bins]); nz = np.array([np.sqrt((tn[g]**2).sum()) / len(g) for g in bins]); T = len(bins); H = yb - ya
+    use = {x0: [i for i in need if ((TR[i, ..., 0] > x0 - 6) & (TR[i, ..., 0] < x0 + BLK + 6) & on[i]).any()] for x0 in xs}; cube = np.load(d + '/cube.npy', mmap_mode='r'); t = np.array([t0[g].mean() for g in bins]); nz = np.array([np.sqrt((tn[g]**2).sum()) / len(g) for g in bins]); T = len(bins); H = yb - ya
     ast = clean.asteroids(meta); ns = max(1, int(cfg['hours'])); sub = ((np.arange(ns) + .5) / ns - .5) * cfg['hours'] / 24; mov = [(V, np.interp(t + q, tr[:, 0], tr[:, 1], np.nan, np.nan), np.interp(t + q, tr[:, 0], tr[:, 2], np.nan, np.nan)) for V, tr in ast for q in sub]
     for x0, I in use.items():
         if not I: continue
@@ -63,7 +63,7 @@ def rescore(d, F, paths, nctl=40, seed=4, procs=4):
             if np.hypot(*s) > 10 and 6 < q[0] < 2041 and lo + 6 < q[1] < hi - 6: o.append(s)
         TR.append(three(p[None] + np.array(o)[:, None], np.repeat(v[i][None], nctl, 0)))
     TR = np.concatenate(TR)
-    with ProcessPoolExecutor(procs) as p: O = sum(p.map(row, [(d, y, F.mode, bins, TR) for y in range(lo, hi, BLK)]))
+    with ProcessPoolExecutor(procs) as p: O = sum(p.map(row, [(d, y, F.mode, bins, TR, range(x, x + 4 * BLK, BLK)) for y in range(lo, hi, BLK) for x in range(0, 2048, 4 * BLK)]))
     b = O[:, 0] / np.sqrt(np.maximum(O[:, 1], 1e-9)); g = O[:, 2] / np.sqrt(np.maximum(O[:, 3], 1e-9)); out = []
     ctl = lambda q, i: q[n + i * nctl:n + (i + 1) * nctl]; mad = lambda q: 1.4826 * np.median(abs(q - np.median(q)))
     for i in range(n):
