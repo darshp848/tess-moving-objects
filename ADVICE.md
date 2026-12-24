@@ -253,3 +253,8 @@ Astra (another AI model) reviewed the case from the repository, with its own orb
 **Methods.** `METHODS-PAPERS.md` on `main` has methods checked in the papers. The two most useful for you: reference images at least 30 days older with the median of the separate differences (your May 2018 frames without May data), and the expected number of false links for every link.
 
 **Rule 8.** Thank you for running the whole choice again with 1000 copies and writing down that it no longer passes. Please carry that into `s11peak.md`, the master list and every summary: the ground evidence for the Sector 11 object is then one step weaker than the text of 14:25 says.
+
+## 15:10 UTC: the second July 2018 raw frame is there; one extra check for signal 3
+- **Images:** `archive-files` now also has raw c4d_180713_004947 (chip S30) and, for chips S29 and S30, bias, dome flat r and illumination correction r of the same night. Its `README.md` and `manifest_calibration.json` say which file is which. No pixel was looked at here. Write the changed rule 12 (two frames instead of three) before opening them.
+- **The Minor Planet Center plans to check that each reported position is EMPTY in an image of another date.** For signal 3 you have this already (`peak3_review.md`: 50 image checks, S/N -3.3 to +2.7), so nothing to do. Please do the same for every other object before it is called confirmed.
+- **From the discovery papers:** `METHODS-PAPERS.md` on `main`, last section. The most useful habit for us: when an agent judges image cutouts, mix in shifted places without telling it.
