@@ -84,7 +84,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 36,1,4,fast,fwd,626.4,583.0,2293.46,172.1506,-6.6111,8.82,0.53,13.5,29.0,21.3,MATCH (543377) 2014 BF70 V 20.9,
 36,1,4,fast,fwd,1855.0,1293.2,2293.46,164.0121,-7.3721,9.0,-0.23,14.5,23.4,21.4,MATCH (523740) 2014 TV85 V 21.0,
 36,1,4,fast,fwd,1707.7,2035.2,2293.46,162.8175,-11.5102,13.81,-2.44,6.3,11.6,20.6,CROSS (409) Aspasia V 11.1,"ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses"
-36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,"UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md. Worker E's stack queued"
+36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,"UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md"
 36,1,4,fast,fwd,138.1,954.7,2293.46,173.8742,-9.6769,7.52,-0.52,17.4,9.4,22.5,MATCH (559177) 2015 BF518 V 22.3,
 36,1,4,fast,rev,1709.6,2035.9,2293.46,162.806,-11.5095,-9.4,2.8,18.8,9.3,21.2,CROSS (409) Aspasia V 11.1,
 36,1,4,slow,fwd,260.3,1839.0,2293.48,171.033,-14.0754,3.56,-0.26,36.8,16.2,22.1,MATCH (559181) 2015 BX518 V 21.7,
@@ -139,19 +139,21 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 21,1,1,fast,fwd,781.8,287.3,1884.11,157.522,39.906,14.79,-6.36,10.0,8.0,22.6,nothing known,"OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up"
 21,1,1,slow,fwd,1018.6,1198.0,1884.12,153.2268,35.8962,3.83,0.17,36.1,30.3,21.1,MATCH (315530) 2008 AP129 V 20.8,
 21,1,1,slow,fwd,785.7,1056.7,1884.12,155.1166,36.0429,3.44,0.12,39.5,25.9,21.5,MATCH (495603) 2015 AM281 V 21.2,
-21,1,1,slow,fwd,1333.9,1213.3,1884.12,151.1405,36.5823,4.65,-0.06,27.3,10.7,22.4,nothing known,"UNEXPLAINED. Clean point source, steady. Second look: S48 1-2 (70% of orbits) runs next, box written first"
+21,1,1,slow,fwd,1333.9,1213.3,1884.12,151.1405,36.5823,4.65,-0.06,27.3,10.7,22.4,nothing known,"UNEXPLAINED, open. Clean point source. NOT found in S48 1-2, which holds 70% of its orbits and should have shown it at z near 10. ZTF test running"
 21,1,1,slow,fwd,1141.0,1163.1,1884.12,152.5431,36.3808,6.25,0.35,22.7,9.2,22.3,MATCH (666802) 2010 UU110 V 22.2,
 21,1,1,slow,fwd,2033.0,738.7,1884.12,147.7097,40.6987,3.8,-0.45,35.7,8.0,22.4,MATCH (535230) 2014 YH50 V 22.3,
-21,1,1,slow,fwd,1537.1,617.1,1884.12,151.5202,40.1931,3.88,-0.14,34.3,7.6,22.7,nothing known,"UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first"
+21,1,1,slow,fwd,1537.1,617.1,1884.12,151.5202,40.1931,3.88,-0.14,34.3,7.6,22.7,nothing known,"Weak (z 7.6). NOT found in S48 1-2, which holds 90% of its orbits; expected z there about 7 to 8"
 4,1,2,fast,fwd,252.4,2003.2,1423.88,43.6742,-2.7311,-14.28,-4.29,6.5,8.0,22.7,CROSS (20320) Eloypena V 16.8,"OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up"
 4,1,2,fast,fwd,708.1,189.7,1423.88,49.5057,-11.7436,-15.55,-5.12,8.9,7.6,22.7,nothing known,"OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up"
 4,1,2,slow,fwd,505.2,851.0,1423.9,47.206,-8.6183,-3.78,0.02,39.3,42.0,20.6,MATCH (120348) 2004 TY364 V 20.3,
 4,1,2,slow,fwd,114.2,1649.1,1423.9,43.5598,-4.9625,-4.2,-0.04,35.4,13.5,22.2,MATCH (472262) 2014 QN441 V 22.0,
 4,1,2,slow,fwd,344.5,1457.3,1423.9,45.2005,-5.5976,-3.83,-0.33,34.7,12.2,22.3,MATCH (437360) 2013 TV158 V 22.1,
 4,1,2,slow,fwd,1526.1,671.0,1423.9,53.0312,-7.6054,-4.03,0.05,35.9,9.7,22.5,MATCH 2017 OG69 V 21.8,
-48,1,2,fast,fwd,1976.8,1036.2,2621.97,140.6654,40.2398,15.42,-1.34,7.2,10.2,20.9,CROSS (292) Ludovica V 13.9,
+48,1,2,fast,fwd,1976.8,1036.2,2621.97,140.6654,40.2398,15.42,-1.34,7.2,10.2,20.9,CROSS (292) Ludovica V 13.9,"ARTEFACT: smear at the CCD edge, low weight, asteroid (292) Ludovica crosses"
 48,1,2,fast,fwd,1267.9,1875.4,2621.97,143.7203,34.6042,6.94,-0.5,18.4,9.8,22.4,MATCH (636872) 2014 YX49 V 22.1,
 48,1,2,slow,fwd,1792.0,775.0,2622.0,142.5133,41.3894,4.24,-0.47,34.7,14.7,21.8,MATCH (523774) 2014 XV40 V 21.6,
 48,1,2,slow,fwd,569.6,2000.1,2622.0,148.0501,32.6508,3.61,-0.28,38.3,12.5,22.4,MATCH (530955) 2011 YN79 V 22.1,
 48,1,2,slow,fwd,614.2,404.6,2622.0,151.8427,41.3325,3.77,-0.43,52.8,9.8,22.5,MATCH (535230) 2014 YH50 V 22.3,
-48,1,2,slow,fwd,629.7,1664.7,2622.0,148.449,34.6179,3.86,-0.09,39.3,8.7,22.7,REPORTED NSC0004 V 22.3; REPORTED GCT0389 V 23.5,
+48,1,2,slow,fwd,629.7,1664.7,2622.0,148.449,34.6179,3.86,-0.09,39.3,8.7,22.7,REPORTED NSC0004 V 22.3; REPORTED GCT0389 V 23.5,"UNEXPLAINED. Compact, steady. NSC0004 (Giorgi list, a 76.2) passes 8 px away at the same speed: to be tested. No partner in S21 1-1 or S21 1-2"
+36,1,1,slow,fwd,1578.3,530.0,2293.48,165.0453,-23.1433,-3.5,0.03,44.8,23.7,21.6,MATCH (673087) 2015 AJ281 V 21.2,
+36,1,1,slow,fwd,1629.4,275.4,2293.48,164.6402,-24.5502,-3.91,-0.26,33.8,8.9,22.5,MATCH 2014 FA70 V 21.9,
