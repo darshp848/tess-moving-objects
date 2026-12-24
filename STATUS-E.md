@@ -50,7 +50,7 @@ Updated 17:57 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S6 1-1 fast (661, 1825): ZTF does not decide it (S/N 3.0 against 4.5 in the forward test; the control object of V 22.0 also failed there). Still a one-sector peak. Boxes for Sector 33 1-1 (41% of the orbits) and 1-2 (54%) were written before either CCD was looked at: `results/followup/predictions_s0006_661.json`.
 - **S6 1-2 slow (548, 1259): confirmed from the ground in ZTF on the second try** (273 images, S/N 26.4; a 40.9, e 0.111, i 32.7, r 41.0 au; r mag 21.95). The first run with the unchanged method failed (8 usable images); the changed search was written down before later images were listed, and the pass limits stayed the same. The last two forward tests gave 13.1 and 18.1 against 4.7 and 4.5 at 200 shifted places. No match in the lists checked. No independent review yet. S6 1-2 fast (203, 1339): not decided. (1123, 1111): not followed up.
 - S38 1-2: slow z 10.0 at (902, 1743) is NSC0474 (reported by Giorgi, Zenodo 25157200; 0.8 px off), not in the MPC file. Fast z 14.0 is comet C/2017 F2 (PANSTARRS).
-- S6 1-1 fast (661, 1825): worker B's S33 1-2 has one passing peak in the box, z 6.6 only, where roughly 0.1 to 0.3 are expected by chance (my estimate); joint fit under way.
+- S6 1-1 fast (661, 1825): **no partner in Sector 33.** The one peak in the box (S33 1-2, z 6.6) fails the joint fit (chi2 173.5), and S33 1-1 has no forward peak in the box. The two CCDs hold 95% of the orbits, so this counts mildly against the peak.
 
 
 ## Fields
