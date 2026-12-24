@@ -149,3 +149,6 @@ PAN-STARRS RULE, S17 object, written 13:26:53 UTC. Only the number of catalogue 
   A night with two or more such exposures counts twice as strong, but each exposure is a position of its own.
   Control: the same test at 300 places shifted by 10 to 50" for every exposure. Exposures expected to show it (S/N >= 5 at g 22.9, r 21.9, i 21.6, z 21.3) and that do not are counted.
   Then nightly stacks of the warps (pixels) for nights with an expected S/N >= 5: main rule.
+
+PAN-STARRS RESULT, S17 object (13:27:20 UTC): 12 exposures on 6 nights pass (2010-08-16 r r, 2010-08-21 i i i, 2010-09-16 i i, 2011-09-18 r r, 2013-09-23 r r, 2013-10-24 i), S/N 5.4 to 8.4, all within 0.55" of the place.
+  Shifted places: 0.01 passes per 87 exposures on average, 1 at most in 300 tries. 2011-09-08 i: a detection 0.3" from the place, S/N 6.9, but another night has a detection within 1": not counted. Table: s17_ps1.json.
