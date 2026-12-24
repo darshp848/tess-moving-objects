@@ -1,5 +1,7 @@
 # RESUME: how to go on if the sessions stopped (written 24 December 2026, 14:10 UTC)
 
+**Out of date, kept as history.** The search ended on 24 December 2026 at 19:45 UTC. Most work listed here as open is done. See `FINDINGS.md`.
+
 The account's weekly limit stood at 99% at 14:08 UTC and resets on 30 December 2026, 13:00 UTC. Sessions may stop at any point. Everything pushed is safe; assume anything not pushed is lost. This file is on `main`, which no session pushes to, so that nobody's last push is rejected.
 
 ## For a session that is still running

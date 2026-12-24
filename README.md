@@ -8,7 +8,7 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 - **No astronomer has checked any of it.** Reviews named here were done by other AI sessions.
 - **Nothing here is an official finding.** Only the Minor Planet Center names objects. **Reported so far:** 11 positions of A1 (signal 3), sent on 24 December 2026 at 15:36 UTC with a request for review. Received is not accepted: the Center had not reviewed them when this was written, and it may decline. Nothing else has been reported.
 - "Nothing found" in a list of known objects means only that: not in the lists named, on the date named. It does not mean that nobody has seen the object.
-- The work was still running when this page was written (24 December 2026). Files change, and some notes contradict later ones. Older files may still say "private"; the repository has been public since 24 December 2026.
+- The search ended on 24 December 2026 at 19:45 UTC. Some notes contradict later ones: where files disagree, `FINDINGS.md` on this branch is the newest. Many older files still say "private"; the repository has been public since 24 December 2026.
 
 ## Where things are
 | To see | Look at |
@@ -26,7 +26,7 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 | How other teams prove a find | `METHODS-PAPERS.md` |
 | The separate search in Gaia data | branches `gaia`, `gaia-b`, `gaia-c` |
 | Follow-up of single objects | the `survey-` branches, `fable-followup` and its variants, `archive-hunt` |
-| Runs that were still going on 24 December | branches `fable-s11` (second review of A9), `identity-2`, `three-sector`, `chip-gap` |
+| Smaller runs of 24 December | branches `fable-s11` (second review of A9), `identity-2` (known or not, and A13), `three-sector`, `chip-gap`, `wider`, `speed`, `refloor`, `safeguards` |
 | Checks made outside the cloud, reviews by GPT, orbit pictures | `assistant/` |
 | Earlier, smaller searches | `prior/` |
 
