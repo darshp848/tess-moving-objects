@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:22 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:25 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second and a third TESS sector.** Blind, both floors:
 
@@ -11,6 +11,8 @@ Interim state of 18:22 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S85 1-4, 2024 | 1471.0, 1564.4 | 1471.1, 1564.6 | 8.0 | see table |
 
 Worker E had written the same two places earlier; I pushed them at 17:24, before loading. The orbit used no TESS data of S58 or S85. Both floors find it, so this is not an effect of the repair: nobody had searched these fields. Not done: a second code, a review.
+
+**A4 is matched in two more sectors, just over the limit of 6.5:** S61 1-4 z 6.90, 0.4 px from its place; S88 1-3 z 6.95, 1.1 px from its place. The forced light is the same in all three sectors within the errors (0.37, -, 0.32 e/s, +- 0.04; not measured in S61). In S61 the older whole-CCD run left the same peak just under 6.5 after the local scaling.
 
 | Field | Floor | Forward over 6.5 / 7 / 7.5 | Reversed over 6.5 / 7 / 7.5 | Known objects over 6.5 |
 |---|---|---|---|---|
@@ -48,6 +50,8 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S61 1-4, rows 1792 to 2048 | 5.0 | 3 / 1 / 1 | 0 / 0 / 0 | 0 |
 | S85 1-4, rows 1536 to 1792 | 6.0 | 2 / 2 / 1 | 2 / 0 / 0 | 0 |
 | S85 1-4, rows 1536 to 1792 | 5.0 | 2 / 2 / 1 | 2 / 0 / 0 | 0 |
+| S88 1-3, rows 1792 to 2048 | 6.0 | 1 / 0 / 0 | 1 / 0 / 0 | 0 |
+| S88 1-3, rows 1792 to 2048 | 5.0 | 1 / 0 / 0 | 1 / 0 / 0 | 0 |
 
 | Field | Object or first peak | Predicted place (share of orbits) | Blind, floor 5.0 | Planted objects found over 6.5, floor 5.0 and 6.0 | Forced: fixed (base) |
 |---|---|---|---|---|---|
@@ -73,6 +77,7 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S61 1-4, rows 1792 to 2048 | A4 | 347, 1837 | (347.8, 1837.3) z 6.90 | 26 and 26 of 32, median z 7.9 at V 22.0; with the light of the first sector: median z 6.7, 62% over 6.5 | 7.68 (7.51); planted 9.7 (9.6); highest of 300 copies 2.39 |
 | S61 1-4, rows 1792 to 2048 | A5 | 1960, 1877 | (1959.8, 1876.6) z 6.46 | 31 and 31 of 32, median z 11.1 at V 21.8; with the light of the first sector: median z 10.0, 91% over 6.5 | 6.44 (6.21); planted 12.6 (11.8); highest of 300 copies 3.58 |
 | S85 1-4, rows 1536 to 1792 | A11 | 1471, 1564 | (1471.1, 1564.6) z 8.04 | 60 and 60 of 63, median z 12.3 at V 21.3; with the light of the first sector: median z 8.6, 94% over 6.5 | 9.45 (8.89); planted 13.9 (12.6); highest of 300 copies 2.47; 0.51 +- 0.05 e/s |
+| S88 1-3, rows 1792 to 2048 | A4 | 1694, 1898 | (1692.8, 1898.0) z 6.95 | - | 8.0 (7.25); planted ? (?); highest of 300 copies 3.06; 0.32 +- 0.04 e/s |
 
 
 **Known answer, S19 1-2: repeated.** 400 planted objects. True z 6.5 to 7.5: 42 of 46 found with floor 5.0, 33 of 46 with 6.0. 7.5 to 8.5: 39 and 34 of 41. Reversed places over 6.5: 24 and 21; over 7.5: 1 and 1. These are the numbers of session `methods` (test 36).
