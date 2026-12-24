@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 14:39 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 14:53 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -26,6 +26,9 @@ Updated 14:39 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **S1 1-3 (677, 1697): linked candidate** (one TESS sector and the unlinked MPC tracklet P10IKok of 7 Aug 2018; chance below 1 in 1000 by shifted tracks; r 7.2 au).
 - **Request to the lead:** the sky of Sector 13 returns in Sector 27, camera 1 CCD 4 (part B), not Sector 39. Expected there: (740, 1969) and (819, 1980).
 - S37 1-2 is run ahead of its group: it should hold the S11 1-4 z 27 peak if that is real (box written 14:12 UTC in `results/followup/predictions_s0011_973.json`, expected z about 17 to 67).
+- **FOR THE LEAD: the S11 1-4 z 27 peak has a partner in Sector 37 camera 1 CCD 2: z 23.4 at (375.5, 1525.5), found blind, 14:52 UTC.** The box and speeds were pushed at 14:12 UTC, before that CCD was claimed (14:35). It is the only passing peak, forward or reversed, inside box and speed range; both fits put it near 16 to 18 au on a backward orbit (i about 130 to 150 deg). No match in tool D in either sector. Joint fit, ground images and a fuller known-object check are being made; until the joint fit passes, these are two peaks.
+- S18 1-3 slow (867, 1974): passes both deciding ZTF seasons (`results/followup/s0018_867_1974.md`).
+- S37 1-3: both unmatched fast peaks, z 8.2 (1570, 1010) and z 7.7 (1895, 387), are broad, not point-like: residue likely.
 
 
 ## Fields
@@ -45,9 +48,9 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0032_1_3 | 39/21, 12/1, **6/0** | - | 30 | 10/4, 7/1, **7/0** | 1996 TL66 V 21.3 z 19.4; 2010 VQ11 V 21.7 z 14.1; 2004 XR190 V 21.9 z 9.7; 2014 UU224 V 21.9 z 11.5; 2007 TG422 V 22.4 z 7.9; 2014 RQ63 V 22.4 z 7.7 | 25 |
 | 0032_1_4 | 19/8, 1/2, **1/1** | 2007 VM301 V 19.0 z 10.0; 2005 RL43 V 21.8 z 14.0 | 33 | not done |
 | 0037_1_3 | 52/18, 11/2, **4/0** | 2013 FN28 V 21.5 z 13.7; 2014 XQ40 V 21.9 z 13.9 | 36 | 10/3, 8/1, **8/0** | 2003 FY128 V 20.8 z 22.6; 2013 FN28 V 21.5 z 14.7; 2011 GZ61 V 21.7 z 10.6; 2014 GK65 V 21.7 z 14.9; 2015 GZ89 V 22.0 z 10.2 | 27 |
-| 0037_1_2 | not done | not done |
+| 0037_1_2 | 71/41, 7/2, **3/0** | - | 39 | not done |
 
-Totals at z >= 7.5, known objects included: fast 39 forward, 3 reversed; slow 36 forward, 2 reversed.
+Totals at z >= 7.5, known objects included: fast 42 forward, 3 reversed; slow 36 forward, 2 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -87,3 +90,6 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0037_1_3 | fast | 1894.6 | 387.1 | 2319.94 | 16.12 | -1.63 | 8.4 | 7.7 | not run | not run |
 | 0037_1_3 | slow | 1444.0 | 1010.8 | 2319.97 | 6.31 | -0.14 | 33.0 | 8.9 | not run | not run |
 | 0037_1_3 | slow | 553.5 | 1789.0 | 2319.97 | 4.43 | -0.54 | 29.2 | 7.6 | not run | not run |
+| 0037_1_2 | fast | 375.5 | 1525.5 | 2319.94 | -12.22 | -0.99 | 17.8 | 23.4 | nothing | not run |
+| 0037_1_2 | fast | 610.1 | 1333.2 | 2319.94 | -16.39 | -5.01 | 9.0 | 7.8 | nothing | not run |
+| 0037_1_2 | fast | 1393.3 | 1916.7 | 2319.94 | -17.01 | -1.92 | 4.1 | 7.6 | nothing | not run |
