@@ -38,6 +38,7 @@ def orbits(name):
             print(f'{now():%H:%M} orbit', o.name, r, flush=True)
 
 
+import fcntl; _lock = open(CODE / 'runner.lock', 'w'); fcntl.flock(_lock, fcntl.LOCK_EX)      # a second driver waits for the first
 OUT.mkdir(parents=True, exist_ok=True); fails = 0
 if not CL.exists(): CL.write_text('sector,cam,ccd,claimed_utc\n')
 rows = [r for r in csv.DictReader(open(CODE / FIELDS if not Path(FIELDS).is_absolute() else FIELDS)) if r.get('part', 'B') == 'B']

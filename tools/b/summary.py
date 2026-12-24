@@ -4,7 +4,7 @@ import json, sys, csv, re
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; P = R / 'results' / (sys.argv[1] if len(sys.argv) > 1 else 'part-b')
 notes = {}
-for r in csv.DictReader(open(R / 'tools/b/notes.csv')) if (R / 'tools/b/notes.csv').exists() else []: notes[r['field'], r['mode'], r['dir'], round(float(r['x']))] = r['note']
+for r in csv.DictReader(open(R / 'tools/b/notes.csv')) if (R / 'tools/b/notes.csv').exists() else []: notes[r['field'], r['mode'], r['dir'], float(r['x'])] = r['note']
 F = []; PK = []; KN = []; tot = {m: {n: {k: 0 for k in ('6.5', '7', '7.5', '8')} for n in ('fwd', 'rev')} for m in ('fast', 'slow')}
 def cls(name, mode, n, h):
     f = P / f'{name}{"" if mode == "fast" else "_slow"}_known.json'
@@ -34,6 +34,6 @@ print('| Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth |\n|---|---|---|
 print('\nTotals, forward:reversed. ' + ' '.join(f"{ {'fast': '6 to 18 px/day', 'slow': '1 to 6 px/day'}[m]}: " + ', '.join(f"{tot[m]['fwd'][k]}:{tot[m]['rev'][k]} at {k}" for k in tot[m]['fwd']) + '.' for m in tot))
 print('\n### Peaks at z 7.5 or more, after cuts\n| Field | Range | Direction | z | x | y | vx | vy | delta | V | RA, Dec mid-sector | Known-object check | Note |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|')
 for a, m, n, h, w, ra, dec in PK:
-    v = h.get('vet') or {}; print(f"| {a} | {m} | {n} | {h['z']:.1f} | {h['x']:.1f} | {h['y']:.1f} | {h['vx']:.2f} | {h['vy']:.2f} | {h['delta']:.1f} | {v.get('V', float('nan')):.1f} | {f'{ra:.4f} {dec:+.4f}' if ra else '-'} | {w} | {notes.get((a, m, n, round(h['x'])), '')} |")
+    v = h.get('vet') or {}; print(f"| {a} | {m} | {n} | {h['z']:.1f} | {h['x']:.1f} | {h['y']:.1f} | {h['vx']:.2f} | {h['vy']:.2f} | {h['delta']:.1f} | {v.get('V', float('nan')):.1f} | {f'{ra:.4f} {dec:+.4f}' if ra else '-'} | {w} | {next((t for (f, g, i, x), t in notes.items() if (f, g, i) == (a, m, n) and abs(x - h['x']) < 1.5), '')} |")
 print('\n### Known objects in the speed range on the CCD\n| Field | Range | Object | V | px/day | r (au) | z found |\n|---|---|---|---|---|---|---|')
 for a, m, o in sorted(KN, key=lambda q: q[2]['V']): print(f"| {a} | {m} | {o['name']} | {o['V']:.1f} | {o['rate']:.1f} | {o['r']:.1f} | {'%.1f' % float(o['z']) if o['z'] else 'no'} |")
