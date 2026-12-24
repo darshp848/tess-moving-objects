@@ -14,5 +14,6 @@
  "s0030_1_1_fast_rev1": "Broad patch 6 px wide in part 5/6: scattered light or star residue. Chi-square 23 for 7, limit 28.5",
  "s0030_1_2_fast_fwd2": "Bright asteroid crossing: more than half of the signal in one jump on day 2123 (streak in part 2/6). Drop",
  "s0031_1_1_fast_fwd2": "**Clean picture:** point-like in odd and even bins, steady growth in both orbits, eight of eight segments positive, chi 7.2 for 7, normal weight, no bright star on the path",
- "s0031_1_1_fast_rev1": "Star ghost or scattered light in the second orbit: noisy bins, broad gradients, jumps. Beside a bleeding star"
+ "s0031_1_1_fast_rev1": "Star ghost or scattered light in the second orbit: noisy bins, broad gradients, jumps. Beside a bleeding star",
+ "s0031_1_1_fast_rev2": "Point-like with steady growth, apart from a wide patch in part 5/6. A reversed peak can look almost as good as a real one: a clean picture near 7.5 proves little"
 }

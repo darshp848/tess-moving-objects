@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-16:54 UTC, 24 Dec 2026.
+17:20 UTC, 24 Dec 2026.
 
 Part A is fully claimed (last field started by H 16:02 UTC); since 16:17 UTC this worker takes free fields of parts B and C, middle first. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -31,20 +31,23 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0035_1_2 | 67:44 / 7:1 / 3:0 | 31 33 37 41 42 | 6:4 / 2:2 / 2:0 | 13 22 31 36 43 | 14 |
 | s0030_1_2 | 81:30 / 13:4 / 2:0 | 35 38 43 46 49 | 14:7 / 5:0 / 4:0 | 18 24 33 40 44 | 17 |
 | s0031_1_1 | 89:51 / 12:8 / 2:2 | 34 36 39 43 45 | 11:6 / 6:0 / 5:0 | 17 22 29 36 39 | 16 |
-| s0027_1_1 | - | - | - | - | 0 |
+| s0027_1_1 | 67:56 / 9:7 / 3:0 | 26 28 32 36 38 | 6:6 / 3:1 / 2:0 | 9 14 21 27 33 | 24 |
+| s0045_2_4 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 13 fields, forward:reversed: 830:458 at 6.5, 111:54 at 7, 23:7 at 7.5, 15:2 at 8.  
-Total 1 to 6 px/day, 13 fields, forward:reversed: 90:33 at 6.5, 47:4 at 7, 35:0 at 7.5, 31:0 at 8.  
+Total 6 to 18 px/day, 14 fields, forward:reversed: 897:514 at 6.5, 120:61 at 7, 26:7 at 7.5, 17:2 at 8.  
+Total 1 to 6 px/day, 14 fields, forward:reversed: 96:39 at 6.5, 50:5 at 7, 37:0 at 7.5, 32:0 at 8.  
 
-Claimed, not finished: s0027_1_1.
+Claimed, not finished: s0045_2_4.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
+| s0027_1_1_slow_fwd1 | 1582.4, 2040.4 | -4.64, -0.35 | 29.3 | 11.04 | 22.4 | 0.8 |  |
 | s0017_1_1_fast_fwd2 | 1156.9, 1519.9 | 7.15, -0.94 | 17.0 | 9.65 | 22.3 | 0.76 | **Best unmatched peak of this worker so far.** Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5 |
 | s0031_1_1_fast_fwd2 | 1645.2, 1564.9 | -17.92, -3.11 | 5.3 | 8.82 | 22.6 | 0.92 | **Clean picture:** point-like in odd and even bins, steady growth in both orbits, eight of eight segments positive, chi 7.2 for 7, normal weight, no bright star on the path |
+| s0027_1_1_fast_fwd1 | 54.6, 1006.2 | -12.61, -2.17 | 15.2 | 8.57 | 21.4 | 0.9 |  |
 | s0002_1_2_fast_fwd1 | 1068.8, 1588.0 | -6.75, 0.05 | 18.0 | 8.21 | 22.9 | 0.6 | Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it |
 | s0010_1_1_fast_fwd2 | 630.0, 773.1 | -6.19, 0.27 | 21.7 | 8.2 | 22.8 | 0.81 | Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5 |
 | s0035_1_3_fast_fwd1 | 298.6, 254.8 | 17.94, 2.22 | 12.5 | 8.0 | 22.3 | 0.93 |  |
@@ -54,7 +57,9 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0002_1_2_fast_fwd2 | 134.9, 1968.7 | -16.04, -4.65 | 11.4 | 7.74 | 22.8 | 0.9 | Point-like but most of the signal comes in two jumps (parts 2/6 and 4/6, top bins near 5 sigma). On the CCD for 5 of 6 parts. Doubtful |
 | s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 | Picture clean: point-like, steady growth in all six parts, odd bins stronger than even (5.6, 2.6). Path passes a star near its end. Second epoch in part A: S31 1-3 |
 | s0030_1_1_fast_fwd2 | 138.1, 1370.9 | -13.64, 0.75 | 11.3 | 7.68 | 22.5 | 0.9 | Smeared along the motion, two thirds of the signal from one short stretch (days 2131 to 2133), chi 27 for 7. Residue; drop |
+| s0027_1_1_slow_fwd2 | 119.6, 2026.1 | -4.03, 0.32 | 32.1 | 7.68 | 22.4 | 0.7 |  |
 | s0010_1_1_fast_fwd4 | 1499.7, 1819.0 | -14.03, -2.18 | 12.3 | 7.57 | 22.9 | 0.93 | Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful |
+| s0027_1_1_fast_fwd3 | 1304.7, 1026.5 | -14.95, -2.1 | 7.4 | 7.55 | 22.6 | 0.9 |  |
 | s0030_1_2_fast_fwd2 | 1216.6, 246.2 | -17.21, -5.2 | 4.8 | 7.54 | 22.7 | 0.97 | Bright asteroid crossing: more than half of the signal in one jump on day 2123 (streak in part 2/6). Drop |
 
 ## Forward peaks that match a known object
@@ -106,6 +111,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0031_1_1_slow_fwd3 | 840.8, 2001.3 | -4.49, -0.37 | 30.9 | 10.55 | 22.4 | 0.89 | (883538) 2016 SE56 |
 | s0031_1_1_slow_fwd4 | 842.0, 1569.3 | -3.44, -0.27 | 39.7 | 9.81 | 22.7 | 0.68 | (483002) 2014 QS441 |
 | s0031_1_1_slow_fwd5 | 1748.6, 1386.0 | -4.47, 0.16 | 28.2 | 7.72 | 22.7 | 0.88 | 2014 UQ277 |
+| s0027_1_1_fast_fwd2 | 1182.8, 873.0 | -9.74, -0.37 | 13.7 | 9.11 | 22.4 | 0.93 | (328884) 2010 LJ109 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -117,14 +123,16 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0002_1_2_fast_rev2 | 1953.0, 1988.0 | 12.13, -3.11 | 16.4 | 7.84 | 20.7 | 0.83 | Same corner, residue, streak shape |
 | s0030_1_1_fast_rev1 | 693.2, 557.2 | 16.08, -4.57 | 5.3 | 8.16 | 22.0 | 0.82 | Broad patch 6 px wide in part 5/6: scattered light or star residue. Chi-square 23 for 7, limit 28.5 |
 | s0031_1_1_fast_rev1 | 1494.1, 949.2 | 8.26, -1.22 | 24.8 | 7.78 | 23.1 | 0.75 | Star ghost or scattered light in the second orbit: noisy bins, broad gradients, jumps. Beside a bleeding star |
-| s0031_1_1_fast_rev2 | 1786.4, 1373.0 | 13.59, -0.14 | 7.6 | 7.51 | 22.6 | 0.8 |  |
+| s0031_1_1_fast_rev2 | 1786.4, 1373.0 | 13.59, -0.14 | 7.6 | 7.51 | 22.6 | 0.8 | Point-like with steady growth, apart from a wide patch in part 5/6. A reversed peak can look almost as good as a real one: a clean picture near 7.5 proves little |
 
 ## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
-| 0 to 20 | 3 | 3 | 3 |
+| 0 to 20 | 4 | 3 | 3 |
 | 20 to 21 | 5 | 5 | 5 |
 | 21 to 21.5 | 7 | 7 | 7 |
-| 21.5 to 22 | 15 | 15 | 15 |
-| 22 to 22.5 | 27 | 17 | 12 |
+| 21.5 to 22 | 16 | 16 | 16 |
+| 22 to 22.5 | 28 | 17 | 12 |
+
+Brighter than V 21.5 and not found: s0027_1_1 slow 2024 GQ9 V 19.9.
