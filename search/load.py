@@ -91,8 +91,8 @@ def main(sec, cam, ccd, hours=1.0):
     step = int(round(hours / (24 * (float(mid[2]['TSTOP']) - float(mid[2]['TSTART'])))))
     step = max(step, 1)
     # frames are grouped by their time from the first frame, so gaps do not mix
-    stamp = lambda k: re.search(r'tess(\d{4})(\d{3})(\d\d)(\d\d)(\d\d)-', k).groups()
-    T = np.array([int(b) + int(c) / 24 + int(e) / 1440 + int(f) / 86400 + 365 * (int(a) - 2018) for a, b, c, e, f in map(stamp, keys)])
+    from datetime import datetime
+    T = np.array([datetime.strptime(re.search(r'tess(\d{13})-', k)[1], '%Y%j%H%M%S').timestamp() / 86400 for k in keys])
     grp = np.floor((T - T[0]) / (hours / 24) + 0.25).astype(int)
     bins = [np.where(grp == g)[0] for g in np.unique(grp)]
     cube = np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='w+', dtype='f2', shape=(len(bins), 2048, 2048))
