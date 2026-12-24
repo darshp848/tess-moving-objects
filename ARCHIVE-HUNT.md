@@ -16,7 +16,8 @@ Each object's nights fit one orbit:
 - Peak 3: chi2 19.7 for the 11 DECam positions and the six nights together (12.8 without the six).
 
 **The S17 object no longer depends on stacks of many nights.** It is confirmed from the ground by three cameras. Two codes measured the DECam nights and agree within 0.03".
-**Peak 4 stays the weak case.** Every one of its nights is near the limit. Two were marked down by session R's code, and no image from a larger telescope was found.
+**Peak 4 stays the weak case for single nights.** Every one of its nights is near the limit. Two were marked down by session R's code, and no image from a larger telescope was found.
+**But the object itself is well supported.** The 13 Pan-STARRS nights that did not pass were never used in the orbit. Added at the exact place the orbit gives, with stars subtracted, they reach S/N 12.1 where 11.1 is expected, at 1.09 +- 0.09 of the expected brightness.
 
 ## What makes the S17 case strong
 - An orbit fitted without any DECam image predicts the five DECam places to 0.06" to 0.4".
@@ -27,7 +28,7 @@ Each object's nights fit one orbit:
 - It moves between two images of the same night as the orbit says (four Pan-STARRS nights).
 
 ## What is weak or not settled
-- **Peak 4, night by night.** 2012-12-31 is the weakest: 9 of 600 empty places do as well. 2011-10-23 has S/N 4.7 in session R's code. The two ZTF nights are the best 2 of 32 and read 1.6 to 1.7 times too bright: noise helped them over the line.
+- **Peak 4, night by night.** With the stars subtracted (second method), 2010-11-07, 2011-10-23 and 2013-11-28 hold at S/N 5.3 to 5.6. 2012-12-31 and 2013-01-01 drop to 4.5 and 4.7. 2012-12-31 is the weakest: 9 of 600 empty places do as well. 2011-10-23 has S/N 4.7 in session R's code. The two ZTF nights are the best 2 of 32 and read 1.6 to 1.7 times too bright: noise helped them over the line.
 - **Peak 4, single images.** One Pan-STARRS image reaches S/N 5.4, but 5% of empty places in this crowded field do the same. It is not counted.
 - **Las Cumbres series of peak 4** (58 images, 2021-12-29 to 2022-01-05). The Tenerife part gives S/N 5.1 where 5.1 was expected. One block from McDonald holds star light that is not explained. It is a stack over several nights, so it gives no usable position.
 - **S17 object:** 2010-11-23 fails on width. 2012-11-02 and 2013-09-09 are 1.4 to 1.6 sigma fainter than expected.

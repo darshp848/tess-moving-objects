@@ -286,3 +286,12 @@ PEAK 4, THE NIGHTS THAT DID NOT PASS, TOGETHER (extra check, thought of after th
   How: the star-subtracted maps of the usable Pan-STARRS nights that did not pass are added with the weights expected for r 22.35, each centred on the place from peak4_orbit3.json (which has none of these nights in it).
   Value read at the exact place, no search. The same sum at 1000 shifted places (same shift on all nights).
   Expected: S/N near sqrt(sum of expected S/N squared) and brightness 1.0 if the object is real and r 22.35 is right; 0 if not. It is a stack of many nights, so it gives no position.
+  RESULT of the second method (15:01:47 UTC; p4_ps1_sub.json, diff4.py). 18 of the 31 nights have an image that is not masked at the place; the first method had the same limit.
+   - The five nights that passed: 2010-11-07 S/N 5.6 (7 of 1000 shifted places as high), 2011-10-23 5.3 (5), 2013-11-28 5.4 (5): hold. 2012-12-31 4.5 (19) and 2013-01-01 4.7 (2): hold weakly. None is marked down.
+   - The two methods put the five places within 0.06" of each other. They use the same pixels, so this checks the measuring only.
+   - 2010-10-31: S/N 4.0, 16 of 1000 as high: does not pass.
+   - No other night reaches 5. Highest: 2014-12-03 i 4.6 (8 of 1000), 2014-10-07 z 4.3 (3 of 1000).
+   - No single image reaches 5. Highest: 4.8 on 2014-10-07 z (2 of 1000 reach 5).
+   - Shifted places that reach 5: 0 to 18 of 1000 a night. What is left there are bright stars and extended things that do not subtract. So the crowded field is better but not clean.
+  RESULT of the sum of the nights that did not pass (15:01:47 UTC; p4_ps1_sub_sum.json, diff4sum.py): 13 nights, S/N 12.1 at the exact place, expected 11.1. Brightness 1.09 +- 0.09 of r 22.35. 1 of 1000 shifted places is as high (a star that does not subtract); the others scatter by 1.01.
+   Each of the 13 nights gives a positive value, 1.6 to 4.6, near the expected one.

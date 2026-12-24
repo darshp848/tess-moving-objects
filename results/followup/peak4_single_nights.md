@@ -9,15 +9,19 @@ Session A, 24 December 2026. Private. Nothing was sent to anyone.
 ## How far to trust each night
 The object lies in the Milky Way (galactic latitude -13 to +4), so star light is the main danger. 400 to 600 shifted places were put through each stack.
 
-| Night | Shifted places that pass | Session R, own code | Remark |
-|---|---|---|---|
-| 2010-11-07 | 2 of 600 | pass, S/N 6.0 | |
-| 2011-10-23 | 0 of 600 | 4.7, just below | 11.6" from a star of r 15.5 |
-| 2012-12-31 | 9 of 600 | S/N 5.4 with the next night, fails its extra rule | the weakest: 1.5% of empty places do as well |
-| 2013-01-01 | 0 of 600 | same as above | |
-| 2013-11-28 | 3 of 600 | 3.4 and 4.2 in two parts | |
-| 2018-09-09 | 0 of 400 | not measured | about 1.7 times brighter than expected: noise helped |
-| 2022-11-23 | 0 of 400 | not measured | about 1.6 times brighter than expected: noise helped |
+| Night | Shifted places that pass | Session R, own code | Stars subtracted: S/N (shifted places as high) | Remark |
+|---|---|---|---|---|
+| 2010-11-07 | 2 of 600 | pass, S/N 6.0 | 5.6 (7 of 1000) | |
+| 2011-10-23 | 0 of 600 | 4.7, just below | 5.3 (5 of 1000) | 11.6" from a star of r 15.5 |
+| 2012-12-31 | 9 of 600 | S/N 5.4 with the next night, fails its extra rule | 4.5 (19 of 1000) | the weakest: 1.5% of empty places do as well |
+| 2013-01-01 | 0 of 600 | same as above | 4.7 (2 of 1000) | |
+| 2013-11-28 | 3 of 600 | 3.4 and 4.2 in two parts | 5.4 (5 of 1000) | |
+| 2018-09-09 | 0 of 400 | not measured | already a difference image | about 1.7 times brighter than expected: noise helped |
+| 2022-11-23 | 0 of 400 | not measured | already a difference image | about 1.6 times brighter than expected: noise helped |
+
+**Stars subtracted (second method).** The deep Pan-STARRS stack of the same sky was matched to each image and subtracted, and the night stacks were made again. Rule and test came first (513 added copies came back at 0.92 to 1.01 of their brightness). Three nights hold at S/N 5 or more, two hold weakly (4.5, 4.7). The places agree with the first method to 0.06". These are the same pixels, so this checks the measuring and the star light, not the sky.
+
+**The nights that did not pass, added together.** 13 Pan-STARRS nights fell below the limit. They were not used in the orbit. Added at the exact place the orbit gives, with stars subtracted, they reach **S/N 12.1 where 11.1 is expected**, and the brightness is 1.09 ± 0.09 of r 22.35. 1 of 1000 shifted places is as high (a star that does not subtract); the others scatter by 1.0. Each of the 13 is positive (1.6 to 4.6). This sum has no selection in its favour. It was thought of after the single nights were known, and its rule was pushed before it was calculated. It supports the object and its brightness. It gives no position, because it covers many nights.
 
 Safest for a report to the Minor Planet Center, if the owner ever wants one: 2010-11-07, 2011-10-23, 2013-01-01, 2013-11-28. The two ZTF nights are the highest of 32, so their S/N is biased upward. Their positions are still unbiased within the errors.
 
@@ -60,7 +64,7 @@ All 42 usable Pan-STARRS images were also measured alone. One reaches the limit 
 | 2010-09-12 | 0 | | | no usable pixel at the place |
 | 2010-09-13 | 0 | | | no usable pixel at the place |
 | 2010-09-16 z | 2 | 3.8 | 4.9 |  |
-| 2010-10-31 r | 2 | 4.4 | no decision | 1.4" from a star of r 19.0; what is seen is the star |
+| 2010-10-31 r | 2 | 4.4 | no decision; 4.0 with stars subtracted | 1.4" from a star of r 19.0; what is seen in the plain stack is the star |
 | 2010-11-16 | 0 | | | no usable pixel at the place |
 | 2011-02-03 z | 2 | 2.9 | 3.9 |  |
 | 2011-08-18 z | 2 | 2.7 | 3.6 |  |
@@ -96,6 +100,6 @@ Heliocentric elements at JD 2458828.43 (10 December 2019), n-body fit of the ZTF
 Session R asked JPL's identification service at four dates: none within 2'. Other nights: see `ARCHIVE-HUNT.md`.
 
 ## Not settled
-- 2010-10-31: the object was 1.4" from a star of r 19.0. No decision.
+- 2010-10-31: the object was 1.4" from a star of r 19.0. With the stars subtracted S/N 4.0: below the limit.
 - 2014-12-13 and the other nights marked above: no usable pixel.
 - SDSS scanned the region on 2005-12-06; the place was just off the chip.
