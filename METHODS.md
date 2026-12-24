@@ -19,6 +19,7 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 | 5 | **Faster grid search**, same sums | none: every peak identical (1411 forward, 406 reversed on 16 tiles; slow range 72 and 93 on 5 tiles) | identical | 16 tiles, both signs, 4 processes: **124 s to 58-65 s** | **adopt**: `git cherry-pick 3b3b8f2` |
 | 5b | Retry when the PRF server sends a bad file (it did once here and killed the run) | none | none | none | **adopt**: `git cherry-pick 62d5a9f` |
 | 4 | Star subtraction: knots 1, 2, 3, 5 days; 16, 24, 32 components; shrinkage per pixel | against your 2 days and 32: all within -1.2% to +2.6% in S/N (0.03 mag) | noise tails equal | equal | **keep yours** (2 days, 32) |
+| 3 | Finer rounding or speed step in the grid stage | best grid track keeps 0.752 of the ideal S/N now; half-pixel level-1 tables 0.780; one rounding 0.798; no rounding 0.854; speed step 0.11: 0.764 | - | 2 to 4 times more level-1 sums, or 1.6 times more tracks | **drop**: refinement recovers the loss (test 2: 98% of the reachable injections are found) |
 | 2b | Mask bright movers and search again | at most +3 of 256 (from the ceiling in test 2) | not measured | about +100% | **drop**; stopped after 16 of 63 tiles |
 | 2 | Refine 100 grid peaks per tile (12, 24, 50, 100, 200 compared) | blind recovery at 7.5: 120, 135, 146, 151, 151 of 256. 100 against 24: +16, none lost | reversed peaks over 7: 4, 4, 5, 5, 5; over 7.5: 0 for all | a few seconds per tile | **adopt 100** (commit 8be96bd) |
 | 1 | Isolated Tracklet File matching for whole fields | 0.02 to 0.08 usable slow tracklets per field in the same weeks (rule: at least 1) | not reached | 20 s download, 12 s parse | **drop** as a survey tool |
@@ -121,6 +122,8 @@ Objects also move. I moved 4 million synthetic bound orbits (a 6 to 70 au, e und
 
 **Test 9, chance links between noise peaks** (written 09:35, idea from the second Fable round). Worker C measured wrong links with other real-looking orbits. The protocol links peaks down to 6.5, and most of those are noise. I draw noise tracks from the search grid of two paired fields, give them the errors measured on injections at S/N 6.5 to 7.5, and run `tools/c/link.py`. The present rule (under 0.1 chance links) can hold at 6.5 only if the chance per pair is under 0.1 / (number of pairs).
 
+**Test 13, star subtraction in the slow range** (written 10:35). S19 1-2, 1 to 6 px/day, 3 h bins, 1500 injections of V 21.0 before subtraction. Vary knots (now 9 days) and components (now 16), with the noise measured per speed class. Then repeat the best variant on the sparse field S23 1-2. Keep it if the median S/N rises by more than 3 sigma and 5% in some speed class, with no more noise beyond 4 sigma, and confirm with reversed counts.
+
 **Test 12, partners of the northern fields** (written 10:25): geometry only, no threshold.
 
 **Test 6, negative-flux null** (written 09:26). Same cube as test 2, cleaned with your current version, searched forward and reversed, then again with the sign of the flux changed. Useful as a second null if its counts over 6.5 and 7 agree with the reversed counts within Poisson errors. If it gives more, it shows troughs left by star subtraction and is worth looking at; it never replaces the reversed count.
@@ -137,6 +140,22 @@ The sums were limited by memory, not arithmetic. Three changes, no change in wha
 One tile, one sign: 10 to 12 s before, about 4 s now. Checked against `origin/lead` at 71595ea (fast range) and 940a6c3 (slow range). It has not been run on a complete field through `search/field.py`.
 
 Side result: the noise unit of a tile comes from 9000 random tracks. A different draw changes it by 1.6 to 2.0% (1 sigma), which is 0.12 to 0.15 in `z` at the threshold. Peaks between about 7.3 and 7.7 can fall on either side by chance.
+
+## 3. Rounding and grid step
+Calculated without noise from the real shift tables, three tiles, 60 random orbits each (S19 1-2, 6 to 18 px/day). The number is the share of the ideal S/N kept by the best grid track; about a tenth of the loss also remains without rounding because the map is sampled at whole pixels.
+
+| Scheme | tracks per tile | mean | lowest 10% |
+|---|---|---|---|
+| present | 25,657 | 0.752 | 0.705 |
+| level 1 at half-pixel phase | 25,657 | 0.780 | 0.727 |
+| the same at a third of a pixel | 25,657 | 0.788 | 0.732 |
+| positions rounded once | 25,657 | 0.798 | 0.747 |
+| no rounding | 25,657 | 0.854 | 0.788 |
+| speed step 0.11 px/day | 41,519 | 0.764 | 0.721 |
+| 0.11 and half-pixel | 41,519 | 0.791 | 0.749 |
+| 0.18 and half-pixel | 15,567 | 0.760 | 0.694 |
+
+The adviser's 92 to 95% for a single rounding was too optimistic. The step to a blind comparison was skipped: test 2 shows that at most 3 of 153 reachable injections are still lost by the grid.
 
 ## 4. Star subtraction
 325 track pieces of V 21.0 in three strips of 128 rows (S19 1-2). S/N on the true track, with the noise measured per speed class. Ratio to 2-day knots and 32 components:

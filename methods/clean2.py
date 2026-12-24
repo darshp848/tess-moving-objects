@@ -9,6 +9,8 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from search import clean, geom, inject, stack
 from search.clib import direct, crms
+import os
+MODE = os.environ.get('MODE', 'fast'); EDGE = dict(fast=[6, 8, 10, 14, 18.1], slow=[1, 2, 3, 4.5, 6.1])[MODE]; SFX = '' if MODE == 'fast' else '_slow'
 ROWS = (256, 1024, 1664)
 
 
@@ -41,24 +43,24 @@ def block(X, t, cfg, tn):
 
 
 def job(a):
-    d, y, c, tag, bins = a; clean.CFG['fast'].update({k: v for k, v in c.items()})
+    d, y, c, tag, bins = a; clean.CFG[MODE].update({k: v for k, v in c.items()})
     if c.get('mine') or c.get('shrink') or c.get('pcshrink'): clean.block = block
-    clean.work((d, y, 'fast', tag, bins, 'cube_t.npy'))
+    clean.work((d, y, MODE, tag, bins, f'cube_t{SFX}.npy'))
 
 
 def make(d):
-    d = Path(d); L = inject.run(d, 'fast', 1500, seed=21, mags=(21., 21.001), dst='cube_t.npy'); json.dump(L, open(d / 'inj_t.json', 'w'))
+    d = Path(d); L = inject.run(d, MODE, 1500, seed=21, mags=(21., 21.001), dst=f'cube_t{SFX}.npy'); json.dump(L, open(d / f'inj_t{SFX}.json', 'w'))
 
 
 def test(d, confs, seed=3, rows=ROWS):
-    d = Path(d); meta = json.load(open(d / 'meta.json')); bins = clean.groups(meta, 1); b = meta['bins']; inj = json.load(open(d / 'inj_t.json')); tr = (b[0]['btjd'] + b[-1]['btjd']) / 2
-    json.dump([q['btjd'] for q in b], open(d / 't_fast.json', 'w')); keep = {}
+    d = Path(d); meta = json.load(open(d / 'meta.json')); bins = clean.groups(meta, clean.CFG[MODE]['hours']); b = meta['bins']; inj = json.load(open(d / f'inj_t{SFX}.json')); tr = (b[0]['btjd'] + b[-1]['btjd']) / 2
+    json.dump([float(np.mean([b[i]['btjd'] for i in g])) for g in bins], open(d / f't_{MODE}.json', 'w')); keep = {}
     for name, c in confs:
         t0 = time.time(); tag = '_t'
-        for q in 'ND': np.lib.format.open_memmap(d / f'{q}_fast{tag}.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
-        np.lib.format.open_memmap(d / f'norm_fast{tag}.npy', mode='w+', dtype='f4', shape=(16, 16))
+        for q in 'ND': np.lib.format.open_memmap(d / f'{q}_{MODE}{tag}.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
+        np.lib.format.open_memmap(d / f'norm_{MODE}{tag}.npy', mode='w+', dtype='f4', shape=(16, 16))
         with ProcessPoolExecutor(3) as p: list(p.map(job, [(str(d), y, c, tag, bins) for y in rows]))
-        tc = time.time() - t0; F = stack.Field(d, 'fast', tag); r = np.random.default_rng(seed); out = []; n0 = []
+        tc = time.time() - t0; F = stack.Field(d, MODE, tag); r = np.random.default_rng(seed); out = []; n0 = []
         for o in inj:
             T = None
             for y0 in rows:
@@ -68,7 +70,7 @@ def test(d, confs, seed=3, rows=ROWS):
                 if i.mean() < .4: continue
                 Q = q[None] + np.c_[np.r_[0, r.uniform(-300, 300, 40)], np.r_[0, r.uniform(y0 + 2, y0 + 125, 40) - q[i, 1].mean()]][:, None]; Q[:, ~i] = -99
                 a, w = direct(F.N, F.D, Q[..., 0], Q[..., 1], F.g, 8, clean.UN, clean.UD); z = a.sum(1) / np.sqrt(np.maximum(w.sum(1), 1)); out.append((o['rate'], z[0] / np.sqrt(i.mean()), w[0].sum() > 20)); n0 += [(o['rate'], q) for q in z[1:][w[1:].sum(1) > 40]]
-        n0 = np.array(n0); A = np.array(out); e = [6, 8, 10, 14, 18.1]; U = []
+        n0 = np.array(n0); A = np.array(out); e = EDGE; U = []
         for p, q in zip(e, e[1:]):       # noise unit per speed class
             h = (n0[:, 0] >= p) & (n0[:, 0] < q); m = np.median(n0[h, 1]); sd = 1.4826 * np.median(abs(n0[h, 1] - m)); n0[h, 1] = (n0[h, 1] - m) / sd; U.append(sd); h = (A[:, 0] >= p) & (A[:, 0] < q); A[h, 1] = (A[h, 1] - m) / sd
         n0 = n0[:, 1]; k = A[:, 2] > 0; keep[name] = A
