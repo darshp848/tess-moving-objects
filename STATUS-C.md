@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 15:46 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 16:00 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -17,8 +17,9 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S37 1-4 | fast | 944.4, 1089.3 | 193.014, -18.659 at 2319.94 | 16.1, -1.33 | 7.2 | 7.5 | 22.3 | Crossed by asteroid (639) Latona, V 13.1; z at the threshold: not followed |
 | S3 1-1 | slow | 2022.9, 1983.5 | 16.9476, -13.0666 at 1395.72 | -3.75, 0.23 | 34.2 | 11.7 | 22.3 | UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C) |
 | S3 1-1 | slow | 1311.0, 1565.8 | 13.9817, -16.9555 at 1395.72 | -3.64, -0.25 | 35.7 | 8.2 | 22.7 | UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C) |
-| S23 1-1 | fast | 216.3, 555.6 | 212.2763, 15.1302 at 1941.5 | 10.81, -2.0 | 9.3 | 7.8 | 21.9 |  |
-| S23 1-1 | slow | 1694.5, 330.0 | 205.0667, 20.0279 at 1941.49 | 2.64, -0.01 | 52.9 | 8.1 | 22.5 |  |
+| S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 |  |
+| S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 |  |
+| S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -66,11 +67,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S3 1-1 | slow | 8 / 4 / 3 | 2 / 1 / 0 | 31.24 |  |
 | S23 1-1 | fast | 107 / 14 / 1 | 100 / 8 / 1 | 33.15 |  |
 | S23 1-1 | slow | 7 / 1 / 1 | 11 / 2 / 0 | 22.86 |  |
-| S21 1-1 | fast | not finished | | | |
-| S21 1-1 | slow | not finished | | | |
+| S21 1-1 | fast | 49 / 7 / 3 | 39 / 4 / 0 | 38.4 |  |
+| S21 1-1 | slow | 10 / 7 / 6 | 4 / 0 / 0 | 33.29 |  |
+| S4 1-2 | fast | not finished | | | |
+| S4 1-2 | slow | not finished | | | |
 
-- Sum, fast: forward 658 / 142 / 42, reversed 350 / 31 / 7
-- Sum, slow: forward 139 / 99 / 83, reversed 35 / 11 / 3
+- Sum, fast: forward 707 / 149 / 45, reversed 389 / 35 / 7
+- Sum, slow: forward 149 / 106 / 89, reversed 39 / 11 / 3
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -210,9 +213,18 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S3 1-1 | slow | fwd | 1763.3, 411.2 | -3.99, -0.03 | 28.0 | 21.3 | MATCH (523736) 2014 QA442 V 20.7 |  |
 | S3 1-1 | slow | fwd | 2022.9, 1983.5 | -3.75, 0.23 | 11.7 | 22.3 | REPORTED GCT0028 V 22.7 | UNEXPLAINED. Clean point source, on the CCD from BTJD 1389. Ground follow-up started 15:40 UTC (worker C) |
 | S3 1-1 | slow | fwd | 1311.0, 1565.8 | -3.64, -0.25 | 8.2 | 22.7 | REPORTED 2026 GJ131 V 23.1; REPORTED GCT0128 V 23.2 | UNEXPLAINED. Clean point source, steady. Ground follow-up started 15:40 UTC (worker C) |
-| S23 1-1 | fast | fwd | 216.3, 555.6 | 10.81, -2.0 | 7.8 | 21.9 | nothing known |  |
+| S23 1-1 | fast | fwd | 216.3, 555.6 | 10.81, -2.0 | 7.8 | 21.9 | nothing known | ARTEFACT: star residue, signal only at the two ends |
 | S23 1-1 | fast | rev | 487.2, 1555.4 | -11.07, 1.61 | 7.5 | 22.6 | nothing known |  |
-| S23 1-1 | slow | fwd | 1694.5, 330.0 | 2.64, -0.01 | 8.1 | 22.5 | nothing known |  |
+| S23 1-1 | slow | fwd | 1694.5, 330.0 | 2.64, -0.01 | 8.1 | 22.5 | nothing known | ARTEFACT: star residue beside a bright pair |
+| S21 1-1 | fast | fwd | 51.2, 1509.7 | 8.13, 0.25 | 18.6 | 21.5 | MATCH (523753) 2014 WV508 V 21.4 |  |
+| S21 1-1 | fast | fwd | 1140.9, 1163.2 | 6.24, 0.36 | 9.5 | 22.5 | MATCH (666802) 2010 UU110 V 22.2 |  |
+| S21 1-1 | fast | fwd | 781.8, 287.3 | 14.79, -6.36 | 8.0 | 22.6 | nothing known |  |
+| S21 1-1 | slow | fwd | 1018.6, 1198.0 | 3.83, 0.17 | 30.3 | 21.1 | MATCH (315530) 2008 AP129 V 20.8 |  |
+| S21 1-1 | slow | fwd | 785.7, 1056.7 | 3.44, 0.12 | 25.9 | 21.5 | MATCH (495603) 2015 AM281 V 21.2 |  |
+| S21 1-1 | slow | fwd | 1333.9, 1213.3 | 4.65, -0.06 | 10.7 | 22.4 | nothing known |  |
+| S21 1-1 | slow | fwd | 1141.0, 1163.1 | 6.25, 0.35 | 9.2 | 22.3 | MATCH (666802) 2010 UU110 V 22.2 |  |
+| S21 1-1 | slow | fwd | 2033.0, 738.7 | 3.8, -0.45 | 8.0 | 22.4 | MATCH (535230) 2014 YH50 V 22.3 |  |
+| S21 1-1 | slow | fwd | 1537.1, 617.1 | 3.88, -0.14 | 7.6 | 22.7 | nothing known |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -391,3 +403,10 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S23 1-1 | fast | 2023 JX34 | 22.4 | 10.7 | 1326, 1488 | 7.4 |
 | S23 1-1 | slow | 2026 FZ36 | 21.4 | 5.1 | 1409, 1134 | no |
 | S23 1-1 | slow | 2014 HO211 | 22.2 | 4.1 | 188, 717 | 6.3 |
+| S21 1-1 | fast | (523753) 2014 WV508 | 21.3 | 8.3 | 82, 1512 | 18.6 |
+| S21 1-1 | fast | (666802) 2010 UU110 | 22.2 | 6.2 | 1141, 1164 | 9.5 |
+| S21 1-1 | fast | C/2023 U1 (Fuls) | 22.4 | 15.8 | 1985, 463 | no |
+| S21 1-1 | slow | (315530) 2008 AP129 | 20.8 | 3.8 | 1019, 1199 | 30.3 |
+| S21 1-1 | slow | (495603) 2015 AM281 | 21.2 | 3.4 | 786, 1057 | 25.9 |
+| S21 1-1 | slow | (666802) 2010 UU110 | 22.2 | 6.2 | 1141, 1164 | 9.2 |
+| S21 1-1 | slow | (535230) 2014 YH50 | 22.3 | 3.8 | 2014, 741 | 8.0 |
