@@ -23,3 +23,15 @@ Thu Dec 24 17:13:13 UTC 2026 Tracklet test for b1 to b8, fixed before the file i
 
 Thu Dec 24 17:17:07 UTC 2026 The same tracklet test (same rule) for eight strong unexplained peaks of other sessions, as a service; results go to NOTE-FROM-G.md as pointers only, verdicts stay with their owners:
  S2 1-3 fast (1545.5), S11 1-4 fast (973.4), S6 1-4 fast (959.9), S19 1-1 fast (1840), S19 1-2 fast (848.3), S21 1-3 slow (868.4), S38 1-3 fast (1649.6), S1 1-3 fast (676.8). Written before the file is read for them.
+
+Thu Dec 24 17:31:05 UTC 2026 RESULTS of the tracklet test (code_G/itf_cloud.py; known positive: S28 z 14.9 object).
+ b1, b2, b5, b6, b7: no coarse match (8,900 to 94,348 tracklets in each box). b8: the cloud box wraps around RA 0 and the run was not finished: not tested.
+ b3: two coarse matches, both Pan-STARRS tracklets of the same night (P10VPs3, P10VPuB, 342 days after the sector), both "pass" the joint fit. They are two different objects, so at least one pass is chance.
+ b4: two coarse matches (P10VPtz, ZFA51BF), joint orbits with e 0.98 to 0.99. Not believable.
+ Peaks of other sessions: S2 1-3 fast, S6 1-4 fast, S19 1-2 fast, S21 1-3 slow, S38 1-3 fast: no coarse match. S19 1-1 fast: no track file found, not run.
+ S11 1-4 fast z 27.0 (the lead's): one coarse match, P10HQuP (F51, 2018-06-14, 327 days before the sector), joint fit passes with a retrograde orbit (i 143). CONTROL: the same tracklet moved 2 deg in RA still passes
+ (chi2 2.1), moved 4 deg it does not, moved -2 deg it is no coarse match. So a year from a single fast sector this test cannot tell where along a line of degrees the object is: the match has NO weight. Same caution for b3 and b4.
+ S1 1-3 fast z 9.1 (worker E's): two coarse matches. P10IKok (2018-08-07, in the sector, 1 arcsec from the cloud): worker E has it already. New: P10BVsf (F51, 2017-07-25, three positions, w 21.4 to 21.7), 379 days earlier.
+ One two-body orbit through the TESS track and BOTH tracklets: chi2 8.7 for 32 numbers, residuals at most 0.19 arcsec; a about 20, e 0.68, i 28.56, q 6.4, r 7.07 au. With P10IKok alone: i 28.52.
+ No shifted control was run for P10BVsf and the fit is two-body over a year: a pointer for worker E, to be tested with an n-body fit and a predicted image.
+ LESSON: the tracklet test is strong when the orbit is already tight at the tracklet's date (inside or near the sector, or with a ground position), and empty of meaning a year from a single fast sector unless a control says otherwise.
