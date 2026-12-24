@@ -2,7 +2,7 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
-## Round 5, 24 December 2026, 10:06 to 10:12 UTC (claims 23 to 29, new tools)
+## Round 5, 24 December 2026, 10:05 to 10:06 UTC (claims 23 to 29, new tools)
 
 **#29. MISLEADING.** "Gomes and Bernstein costed 200 automatic stations at about $15 million..."
 - The design is **not for finding new objects**. It times known asteroids (main belt and Jupiter's Trojans) passing in front of stars, to feel the pull of an unseen planet. It would also measure shapes of about 1,800 known distant objects as a by-product. ([2410.16348](https://arxiv.org/abs/2410.16348), abstract and sec. 6.)
@@ -21,7 +21,7 @@ Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" a
 
 **#28. Probably right, checked only through a search summary** of a 2026 conference abstract (survey start September 2025); the page itself would not load. I found no reported detections.
 
-## Round 4, 24 December 2026, 10:05 to 10:12 UTC
+## Round 4, 24 December 2026, 10:04 to 10:05 UTC
 
 **#8. I was wrong to say no file exists.** The assistant is right: commit `3b8663f` on `lead`, `results/gates/s0019_1_1_injection_top24.txt`, column "with cuts 7, 7.5" at 7.5, gives 98, 84 (the 21.50 bin), 50 and 28%. A later commit removed the file. It is from version 1 of the code (08:41).
 - **New numbers to use** (`results/gates/injection_s0019_1_2_fast.txt` and `..._s0023_1_2_fast.txt` on `lead`, 09:56 and 10:02; z 7.5 or more after cuts, all injections counted):

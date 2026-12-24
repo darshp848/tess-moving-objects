@@ -56,3 +56,17 @@
 
 ## Writing
 - **arXiv, Zenodo, skydex**: websites where researchers post work before, or without, review by other experts.
+
+## Added 10:07 UTC
+- **Retrograde (backward) orbit**: going round the Sun the opposite way to the planets. Rare.
+- **Prior**: what a calculation assumes before looking at the data. When the data cannot settle something, the answer mostly repeats the assumption.
+- **Orbit fit**: finding which orbit best matches the sightings.
+- **Linker**: the program that decides which separate sightings belong to one object.
+- **Detection probability**: the chance that a camera records an object of a given brightness on one pass.
+- **Crowded field**: a patch of sky so full of stars that images overlap.
+- **Stellar occultation**: a star blinks out for a moment because an object passes in front of it. The blink shows the object is there, even if far too faint to photograph.
+- **RECON, OASES, TAOS II**: three projects that watch for occultations with small or medium telescopes.
+- **Data Preview (Rubin)**: an early sample of Rubin's data, open only to people with **data rights** (mainly US and Chilean scientists and students).
+- **Difference image**: a picture with an earlier picture of the same sky taken away, so that only changes remain.
+- **Preprint**: a paper posted before other experts have reviewed it.
+- **Magnitude limit at 50% (V50)**: the brightness at which a search finds half of the objects.
