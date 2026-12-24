@@ -227,3 +227,10 @@ CONTROL COUNTS: the shifted places of hunt.py, sdsstest.py and ztf1night.py were
 ASTEROID CONTROL for the times and the star tie of the five DECam images of the S17 object, rule written before any of these asteroids was measured.
   Numbered asteroids of V 17 to 21.5 (SkyBoT list) that fall on the same chip as the object, 60 px or more from its edge. Place at mid-exposure from JPL Horizons, astrometric, site W84. Measured with the same code (meas.py). Unmatched or blended ones (S/N below 8, or 1.5" or more from the Horizons place) are listed, not used.
   Pass: median of measured minus Horizons within 0.10" on each axis, and no image off by more than 0.3" for its asteroids together.
+
+SINGLE PAN-STARRS IMAGES, rule written 14:23:38 UTC, before any single warp was measured at the place.
+  Reason: the Minor Planet Center prefers two or more positions per night, each from its own image.
+  Images: every warp of the nights that were stacked (S17 object: 16 nights and the failed ones; peak 4: all), each run alone through night.py with the same star tie, star veto and orbit as its night (s17_orbit5, peak4_orbit: no Pan-STARRS input).
+  Pass: S/N 5 or more, inside the 95% ellipse, width within 40% of the stars (30% from S/N 8). The fixed-place test is the one already made for the night (deep stacks).
+  Expected: S17 object about 5 to 8 on the best nights (2011-09-18, 2013-09-23, 2013-10-06); peak 4: none expected, a pair at S/N 5.1 to 6.2 means 3.5 to 4.5 each.
+  Control: 50 shifted places per image for the S17 object, 100 for peak 4, same cuts except the fixed-place test.
