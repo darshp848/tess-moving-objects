@@ -26,3 +26,11 @@ The first chip had too few bright objects. S44 camera 1 CCD 1 is run the same wa
 ## Out-of-sample check of the bad-orbit finding, written 17:23 UTC, before reading any new record
 My figures come from a snapshot of the records taken about 16:55 UTC. Records pushed to any branch after that (survey or second-epoch fields not in the snapshot) are the test set. Known objects beyond 4.5 au, on the chip 20 days or more, V <= 22.5, comets left out.
 Pass: listed fraction (cuts, z >= 7.5) for one-opposition orbits is under half of that for orbits with two or more oppositions. Fewer than 10 one-opposition objects in the test set: no test.
+
+## Result of the out-of-sample check, 17:23 UTC
+22 records not in the snapshot. Sound orbits: 34 of 42 listed (81%). One-opposition orbits: 1 of 10 (10%). Under half: **passed** (10 one-opposition objects, the minimum).
+
+## Orbit errors against truth, written 17:23 UTC, before any fit
+Objects: known objects with well-fixed orbits (two or more oppositions, U of 2 or less) whose blind peaks (cuts, z >= 7.5) are in two or more sectors in the saved records. For each, fit an orbit to the two TESS peaks alone with the project's own link tool, predict the sky place 1, 3 and 7 years after the later sector, and compare with JPL Horizons. Offset divided by the formal error gives one number per object and time.
+Scale factor k: fitted on every second object (alphabetical), so that 68% of its offsets lie within k times the formal error.
+Pass: on the other half, 55 to 80% of offsets lie within k times the formal error. Fewer than 6 objects in the test half: no test.
