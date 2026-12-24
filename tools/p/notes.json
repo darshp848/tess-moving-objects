@@ -19,5 +19,7 @@
  "s20-1-2-fast-738-732~s47-1-1-fast-1367-617": "**N1 in `STATUS-P.md`. Handed to F and G: ground images.**",
  "s6-1-2-fast-203-1339~s34-1-3-fast-286-1829": "**N2 in `STATUS-P.md`.** Check crossing asteroids first.",
  "s9-1-3-fast-1667-1818~s36-1-2-fast-887-735": "**N3 in `STATUS-P.md`.** Third sector: S64 2-4.",
- "s20-1-2-slow-683-334~s60-1-1-slow-1181-1404": "**N4 in `STATUS-P.md`.** Third sector: S47 1-2, being run by worker J."
+ "s20-1-2-slow-683-334~s60-1-1-slow-1181-1404": "**N4 in `STATUS-P.md`: three sectors.** S47 1-2 shows it at z 10.4, 2 px from the place written before (worker J's field). Handed to F and G.",
+ "s20-1-2-slow-683-334~s47-1-2-slow-989-846": "N4, see `STATUS-P.md`.",
+ "s47-1-2-slow-989-846~s60-1-1-slow-1181-1404": "N4, see `STATUS-P.md`."
 }

@@ -10,7 +10,7 @@ rg = lambda i, j: '-'.join(sorted((P[i]['key'][1], P[j]['key'][1]))); norm = lam
 allreal = [r for r in L if r['kind'] == 'real']; good = [r for r in allreal if r['good']]; un = [r for r in good if not (r['ka'] or r['kb'])]; same = [r for r in good if r['ka'] and norm(r['ka']) == norm(r['kb'])]; lost = [r for r in allreal if not r['good'] and r['ka'] and norm(r['ka']) == norm(r['kb'])]; cross = [r for r in good if (r['ka'] or r['kb']) and norm(r['ka']) != norm(r['kb'])]
 own = {(r['na'], r['nb']) for r in allreal}; rev = [r for r in L if r['kind'] == 'rev' and r['good']]; rsh = [r for r in L if r['kind'] == 'revshift']; sh = [r for r in L if r['kind'] == 'shift' and not (r['ka'] or r['kb']) and (r['na'], r['nb']) not in own]
 import zlib
-KEEP = .4; part = lambda r: zlib.crc32(f"{r['A']}{r['B']}{r['chi2']:.4f}".encode()) % 1000 < 1000 * KEEP        # a fixed random part of the shifted null links; N is reduced to match
+KEEP = .4; part = lambda r: r.get('ns') == 4 or zlib.crc32(f"{r['A']}{r['B']}{r['chi2']:.4f}".encode()) % 1000 < 1000 * KEEP        # a fixed random part of the shifted null links; N is reduced to match
 sh = [r for r in sh if part(r)]; rsh = [r for r in rsh if part(r)]; N = N * KEEP
 # pairs tried, by range, for the scaling of the reversed lists
 by = defaultdict(Counter)

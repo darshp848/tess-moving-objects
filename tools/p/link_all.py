@@ -67,7 +67,7 @@ def setup(L, P):
         if a: f.pk0 = (a[0]['line']['start'], a[0]['line']['stop']); SECT[f.meta['sector']] = f.pk0
 
 
-NS = 10
+NS = 4       # shifts per new pair of lists; pairs computed before 16:24 UTC had 10, of which publish.py uses 40%
 
 
 def pair_fits(S, f, at, cand, Y, sig, WW):
@@ -149,7 +149,7 @@ def job(a):
             for j, q, good, T, d in pair_fits(S, f, at, lambda j: dict(tb, line=moved(f, tb, dx[j], dy[j])['line']) if j else tb, Y, (tb['line']['sigma_pos'], tb['line']['sigma_rate']), WW):
                 kind = {('fwd', 0): 'real', ('fwd', 1): 'shift', ('rev', 0): 'rev', ('rev', 1): 'revshift'}[ta['dir'], int(j > 0)]
                 if j and not good: continue
-                out.append(dict(kind=kind, good=bool(good), T=T, dist=d, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb['n'], za=ta['z'], zb=tb['z'], c1=None, dV=dmag(ta, tb, q), **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
+                out.append(dict(ns=NS, kind=kind, good=bool(good), T=T, dist=d, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb['n'], za=ta['z'], zb=tb['z'], c1=None, dV=dmag(ta, tb, q), **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
     return out, tried
 
 
@@ -167,7 +167,7 @@ def run(procs=4, shifts=10, log=print):
         for k in td: new.setdefault((loc[i][0], L[k].sha), [[], []])
     lite.SNAP.write_text(json.dumps({'|'.join(k): dict(sha=f.sha, src=f.src, part='', also=[]) for k, f in L.items()}))
     if jobs:
-        global NS; NS = shifts
+        pass
         with Pool(procs) as p:      # forked: the workers share the loaded lists
             for k, ((i, td), (o, t)) in enumerate(zip(jobs, p.imap(job, jobs, chunksize=4))):
                 for r in o: r.update(la=loc[r['na']], lb=loc[r['nb']]); new[r['la'][0], r['lb'][0]][0].append(r)
