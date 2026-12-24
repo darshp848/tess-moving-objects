@@ -818,5 +818,465 @@
   "shift_n": 200,
   "c4": true,
   "passes": true
+ },
+ {
+  "ccd": "cfht 2229463-ccd22-r",
+  "layer": "cfht",
+  "filt": "r",
+  "exptime": 30.109999999999996,
+  "mjd": 58080.4849425,
+  "mid": 58080.48511674769,
+  "ra": 114.28900832614767,
+  "dec": 41.03444123483076,
+  "sig": [
+   0.1,
+   0.1
+  ],
+  "seeing": 0.86,
+  "tie": {
+   "n": 56,
+   "scatter": [
+    0.033,
+    0.087
+   ],
+   "shift_arcsec": [
+    -0.135,
+    0.138
+   ]
+  },
+  "zp_scatter": 0.11,
+  "peak": {
+   "sn": 14.69292804301555,
+   "x": 585.0,
+   "y": 1739.0,
+   "val": 20.484695633279195,
+   "blank": 0.0,
+   "width": 0.85,
+   "cx": 584.9312165649612,
+   "cy": 1738.5241594952643,
+   "dE": -0.04,
+   "dN": 0.03,
+   "ra": 114.28900776867548,
+   "dec": 41.03445853754074,
+   "pixels": 20
+  },
+  "expected_sn": 17.1,
+  "planted_found": 0.98,
+  "deep": true,
+  "mag": 22.56,
+  "others": [
+   {
+    "ccd": "90prime 78320055-CCD3-r",
+    "mjd": 57832.143685,
+    "filt": "r",
+    "expected_sn": 10.7,
+    "sn": 0.9
+   },
+   {
+    "ccd": "90prime 77980087-CCD1-r",
+    "mjd": 57798.222786,
+    "filt": "r",
+    "expected_sn": 9.0,
+    "sn": -0.1
+   },
+   {
+    "ccd": "90prime 74320081-CCD4-r",
+    "mjd": 57432.275103,
+    "filt": "r",
+    "expected_sn": 8.0,
+    "sn": 0.5
+   },
+   {
+    "ccd": "90prime 81330104-CCD1-g",
+    "mjd": 58133.26942,
+    "filt": "g",
+    "expected_sn": 6.5,
+    "sn": 0.7
+   },
+   {
+    "ccd": "mosaic 3105992-CCD1-z",
+    "mjd": 57786.24419,
+    "filt": "z",
+    "expected_sn": 11.9,
+    "sn": 0.6
+   },
+   {
+    "ccd": "mosaic 71456-CCD4-z",
+    "mjd": 57446.188229,
+    "filt": "z",
+    "expected_sn": 9.1,
+    "sn": 0.1
+   },
+   {
+    "ccd": "mosaic 70846-CCD4-z",
+    "mjd": 57444.200671,
+    "filt": "z",
+    "expected_sn": 8.5,
+    "sn": 0.6
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 0,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true,
+  "tie_cubic": {
+   "stars": 94,
+   "scatter_arcsec": [
+    0.008,
+    0.009
+   ],
+   "error_arcsec": [
+    0.002,
+    0.002
+   ]
+  }
+ },
+ {
+  "ccd": "cfht 2229464-ccd22-r",
+  "layer": "cfht",
+  "filt": "r",
+  "exptime": 30.119000000000007,
+  "mjd": 58080.4857729,
+  "mid": 58080.48594719976,
+  "ra": 114.28899502709979,
+  "dec": 41.03444850048505,
+  "sig": [
+   0.1,
+   0.1
+  ],
+  "seeing": 0.9,
+  "tie": {
+   "n": 56,
+   "scatter": [
+    0.095,
+    0.11
+   ],
+   "shift_arcsec": [
+    0.069,
+    0.052
+   ]
+  },
+  "zp_scatter": 0.103,
+  "peak": {
+   "sn": 16.771979719791105,
+   "x": 583.0,
+   "y": 1737.0,
+   "val": 22.38909285313782,
+   "blank": 0.0,
+   "width": 0.82,
+   "cx": 582.661058176234,
+   "cy": 1737.0934445753023,
+   "dE": 0.02,
+   "dN": -0.09,
+   "ra": 114.28900458278191,
+   "dec": 41.03443675006635,
+   "pixels": 16
+  },
+  "expected_sn": 16.0,
+  "planted_found": 0.97,
+  "deep": true,
+  "mag": 22.35,
+  "others": [
+   {
+    "ccd": "90prime 78320055-CCD3-r",
+    "mjd": 57832.143685,
+    "filt": "r",
+    "expected_sn": 10.7,
+    "sn": 0.9
+   },
+   {
+    "ccd": "90prime 77980087-CCD1-r",
+    "mjd": 57798.222786,
+    "filt": "r",
+    "expected_sn": 9.0,
+    "sn": -0.1
+   },
+   {
+    "ccd": "90prime 74320081-CCD4-r",
+    "mjd": 57432.275103,
+    "filt": "r",
+    "expected_sn": 8.0,
+    "sn": 0.5
+   },
+   {
+    "ccd": "90prime 81330104-CCD1-g",
+    "mjd": 58133.26942,
+    "filt": "g",
+    "expected_sn": 6.5,
+    "sn": 0.7
+   },
+   {
+    "ccd": "mosaic 3105992-CCD1-z",
+    "mjd": 57786.24419,
+    "filt": "z",
+    "expected_sn": 11.9,
+    "sn": 0.7
+   },
+   {
+    "ccd": "mosaic 71456-CCD4-z",
+    "mjd": 57446.188229,
+    "filt": "z",
+    "expected_sn": 9.1,
+    "sn": 0.1
+   },
+   {
+    "ccd": "mosaic 70846-CCD4-z",
+    "mjd": 57444.200671,
+    "filt": "z",
+    "expected_sn": 8.5,
+    "sn": 0.6
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 0,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true,
+  "tie_cubic": {
+   "stars": 91,
+   "scatter_arcsec": [
+    0.007,
+    0.009
+   ],
+   "error_arcsec": [
+    0.001,
+    0.002
+   ]
+  }
+ },
+ {
+  "ccd": "cfht 2229465-ccd22-r",
+  "layer": "cfht",
+  "filt": "r",
+  "exptime": 300.14600000000013,
+  "mjd": 58080.4866008,
+  "mid": 58080.48833775602,
+  "ra": 114.28895674455471,
+  "dec": 41.0344694100129,
+  "sig": [
+   0.1,
+   0.1
+  ],
+  "seeing": 0.91,
+  "tie": {
+   "n": 55,
+   "scatter": [
+    0.033,
+    0.129
+   ],
+   "shift_arcsec": [
+    -0.183,
+    0.092
+   ]
+  },
+  "zp_scatter": 0.103,
+  "peak": {
+   "sn": 36.94498249261752,
+   "x": 579.0,
+   "y": 1737.0,
+   "val": 206.41029660828153,
+   "blank": 0.0,
+   "width": 0.89,
+   "cx": 579.4599659258821,
+   "cy": 1737.418032360228,
+   "dE": -0.01,
+   "dN": 0.03,
+   "ra": 114.2889670088902,
+   "dec": 41.034482773412925,
+   "pixels": 18
+  },
+  "expected_sn": 37.7,
+  "planted_found": 0.97,
+  "deep": true,
+  "mag": 22.42,
+  "others": [
+   {
+    "ccd": "90prime 78320055-CCD3-r",
+    "mjd": 57832.143685,
+    "filt": "r",
+    "expected_sn": 10.6,
+    "sn": 0.9
+   },
+   {
+    "ccd": "90prime 77980087-CCD1-r",
+    "mjd": 57798.222786,
+    "filt": "r",
+    "expected_sn": 9.0,
+    "sn": -0.1
+   },
+   {
+    "ccd": "90prime 74320081-CCD4-r",
+    "mjd": 57432.275103,
+    "filt": "r",
+    "expected_sn": 8.0,
+    "sn": 0.3
+   },
+   {
+    "ccd": "90prime 81330104-CCD1-g",
+    "mjd": 58133.26942,
+    "filt": "g",
+    "expected_sn": 6.5,
+    "sn": 0.7
+   },
+   {
+    "ccd": "mosaic 3105992-CCD1-z",
+    "mjd": 57786.24419,
+    "filt": "z",
+    "expected_sn": 11.9,
+    "sn": 0.9
+   },
+   {
+    "ccd": "mosaic 71456-CCD4-z",
+    "mjd": 57446.188229,
+    "filt": "z",
+    "expected_sn": 9.1,
+    "sn": 0.1
+   },
+   {
+    "ccd": "mosaic 70846-CCD4-z",
+    "mjd": 57444.200671,
+    "filt": "z",
+    "expected_sn": 8.5,
+    "sn": 0.6
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 3,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true,
+  "tie_cubic": {
+   "stars": 85,
+   "scatter_arcsec": [
+    0.007,
+    0.003
+   ],
+   "error_arcsec": [
+    0.002,
+    0.001
+   ]
+  }
+ },
+ {
+  "ccd": "cfht 2229723-ccd28-r",
+  "layer": "cfht",
+  "filt": "r",
+  "exptime": 132.17600000000004,
+  "mjd": 58081.5644098,
+  "mid": 58081.56517470738,
+  "ra": 114.27188278258163,
+  "dec": 41.04390829837493,
+  "sig": [
+   0.1,
+   0.1
+  ],
+  "seeing": 0.76,
+  "tie": {
+   "n": 59,
+   "scatter": [
+    0.107,
+    0.279
+   ],
+   "shift_arcsec": [
+    -0.012,
+    0.304
+   ]
+  },
+  "zp_scatter": 0.206,
+  "peak": {
+   "sn": 40.107647490043774,
+   "x": 922.0,
+   "y": 1765.0,
+   "val": 134.75026323344022,
+   "blank": 0.0,
+   "width": 0.83,
+   "cx": 922.0758292909633,
+   "cy": 1764.6939187852386,
+   "dE": -0.09,
+   "dN": 0.33,
+   "ra": 114.27188807670854,
+   "dec": 41.04393056442465,
+   "pixels": 15
+  },
+  "expected_sn": 35.8,
+  "planted_found": 0.94,
+  "deep": true,
+  "mag": 22.28,
+  "others": [
+   {
+    "ccd": "90prime 78320055-CCD3-r",
+    "mjd": 57832.143685,
+    "filt": "r",
+    "expected_sn": 11.4,
+    "sn": 1.4
+   },
+   {
+    "ccd": "90prime 77980087-CCD1-r",
+    "mjd": 57798.222786,
+    "filt": "r",
+    "expected_sn": 9.3,
+    "sn": 0.6
+   },
+   {
+    "ccd": "90prime 74320081-CCD4-r",
+    "mjd": 57432.275103,
+    "filt": "r",
+    "expected_sn": 8.8,
+    "sn": -0.2
+   },
+   {
+    "ccd": "90prime 81330104-CCD1-g",
+    "mjd": 58133.26942,
+    "filt": "g",
+    "expected_sn": 6.9,
+    "sn": 1.0
+   },
+   {
+    "ccd": "mosaic 3105992-CCD1-z",
+    "mjd": 57786.24419,
+    "filt": "z",
+    "expected_sn": 11.7,
+    "sn": 1.7
+   },
+   {
+    "ccd": "mosaic 71456-CCD4-z",
+    "mjd": 57446.188229,
+    "filt": "z",
+    "expected_sn": 9.4,
+    "sn": 0.5
+   },
+   {
+    "ccd": "mosaic 70846-CCD4-z",
+    "mjd": 57444.200671,
+    "filt": "z",
+    "expected_sn": 8.6,
+    "sn": 1.2
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 1,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true,
+  "tie_cubic": {
+   "stars": 90,
+   "scatter_arcsec": [
+    0.002,
+    0.005
+   ],
+   "error_arcsec": [
+    0.0,
+    0.001
+   ]
+  }
  }
 ]

@@ -77,3 +77,9 @@ The CADC list has these exposures near the path at the right time (centre within
 2334549 2018-11-15 CaHK.MP9303 200 s 58437.619957 RA 116.70755 Dec +40.71550 1 sigma 0.10 x 0.04"
 ```
 The r exposures of 22 to 24 November 2017 are measured with the same code, the same clauses and a region of 0.6 arcsec. "Empty on other nights" uses the Legacy Surveys exposures of that place. The u and CaHK exposures are not opened: r - u of such an object is about 2 to 3 mag, too faint for 80 to 200 s. A night passes if one of its exposures passes; a deep enough exposure without a source is a miss and is reported.
+
+## Result, CFHT, 16:34 UTC (`results/A13_cfht.json`)
+Four of the eight r exposures hold the place on a CCD; the others miss it (gap or outside the camera). **All four pass:** 23 Nov 2017 S/N 14.7, 16.8 and 36.9 (30, 30 and 300 s), 24 Nov 2017 S/N 40.1. Offsets from the pushed places, one shift per CCD as star tie: at most 0.10 arcsec, except 24 November (0.33 arcsec north). Shifted regions passing: 0, 0, 3 and 1 of 200.
+**A change made after the look:** the star tie of the CFHT frames was one shift, as for the others. On the CCD of 24 November the stars scatter by 0.28 arcsec around that. A linear tie did not cure it (0.34), a cubic one did (0.005 arcsec, 90 stars) and moved the place by 0.27 arcsec onto the orbit. All four CFHT places use the cubic tie. The verdicts "passes" do not depend on it: S/N and region were taken with the first tie. Without CFHT the orbit is the same within its errors.
+
+**Final: twelve places on nine nights, 24 November 2015 to 24 November 2017.** One orbit with ZTF 2019 to 2021 and TESS: chi-square 6.4 for 24 numbers, largest residual 0.11 arcsec (`results/A13_orbit_final.json`).

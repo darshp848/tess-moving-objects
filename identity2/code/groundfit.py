@@ -2,7 +2,7 @@
 import sys, json, numpy as np, core, ztf
 nm, pr, sj, out = sys.argv[1:5]; C = ztf.cloud(nm); f = np.load(ztf.W / f'{nm}_{pr}.npz')['p']; J = [r for r in json.load(open(sj)) if r['ccd'] in sys.argv[5:]]
 mu, Q = f.mean(0), np.cov(f.T); L = np.linalg.cholesky(np.linalg.inv(Q)).T                                             # Gaussian prior from ZTF + TESS
-t = np.array([r['mid'] for r in J]) + 2400000.5; code = ['V00' if 'prime' in r['ccd'] else '695' for r in J]; ob = np.array([core.ground(a, c)[0] for a, c in zip(t, code)]); S = core.Set(core.utc2tdb(t), ob, core.unit(np.array([r['peak']['ra'] for r in J]), np.array([r['peak']['dec'] for r in J])), np.array([max(.1, r['seeing'] / r['peak']['sn'] / 1.5) for r in J]))
+t = np.array([r['mid'] for r in J]) + 2400000.5; code = ['V00' if 'prime' in r['ccd'] else '568' if 'cfht' in r['ccd'] else '695' for r in J]; ob = np.array([core.ground(a, c)[0] for a, c in zip(t, code)]); S = core.Set(core.utc2tdb(t), ob, core.unit(np.array([r['peak']['ra'] for r in J]), np.array([r['peak']['dec'] for r in J])), np.array([max(max(.05, 3 * max(r['tie_cubic']['error_arcsec'])) if 'cfht' in r['ccd'] else .1, r['seeing'] / r['peak']['sn'] / 1.5) for r in J]))
 fr = type('F', (), {})(); fr.F, fr.o0, fr.t0 = C['F'], C['o0'], float(C['t0'])
 def res(p): return np.r_[core.resid(p, fr.F, fr.o0, fr.t0, *S.args()), L @ (p - mu)]
 def solve(p):
