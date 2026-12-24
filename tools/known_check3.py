@@ -2,8 +2,8 @@
 by place on four dates and by orbit. Reuses the tested functions of sky_check2.py. One JPL query, a few seconds of work."""
 import math, sys, time, urllib.error, urllib.parse, urllib.request
 import numpy as np
-S = r'C:\Users\darsh\AppData\Local\Temp\claude\s\946108942251\scratchpad'
-src = open(S + r'\sky_check2.py', encoding='utf-8').read()
+S = '.'
+src = open(S + '/sky_check2.py', encoding='utf-8').read()
 exec(src[:src.index('F = {(23, 1, 2)')])                                    # get, header, sky, sexa, jpl
 a = src.index('import math, time'); exec(src[a:src.index('def narrow(q)')])  # elements, places
 D = elements(); print(len(D), 'JPL objects;', round(time.time() - T0), 's')
