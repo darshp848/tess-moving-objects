@@ -1,0 +1,5 @@
+samples 6
+exposures near the path, not among the four used: 7 ['c4d_180312_060258', 'c4d_180312_060456', 'c4d_180312_062645', 'c4d_180312_062843', 'c4d_190126_080828', 'c4d_190223_050929', 'c4d_190223_054347']
+c4d_180312_062645 decam-729420-S1 g 90.0s fwhm 1.24 | orbit place 155.10380 -13.68710 (1 sigma 3.0 x 0.9 arcsec) | S/N at the place 12.4 | best within 1.5 arcsec: S/N 11.7 at dE -0.30 dN +0.06, mag 22.76 | depth5 23.69 | tie n 13 | bad 0.00 | shape 0.41 | control>=5: 0.070 | catalogue within 3 arcsec []
+c4d_180312_062843 decam-729421-S1 r 90.0s fwhm 1.07 | orbit place 155.10374 -13.68709 (1 sigma 3.0 x 0.9 arcsec) | S/N at the place 23.1 | best within 1.5 arcsec: S/N 20.8 at dE -0.23 dN +0.13, mag 22.08 | depth5 23.63 | tie n 14 | bad 0.00 | shape 0.41 | control>=5: 0.100 | catalogue within 3 arcsec []
+c4d_190126_080828 decam-815947-S18 z 113.0s fwhm 1.13 | orbit place 154.63945 -16.48725 (1 sigma 0.1 x 0.1 arcsec) | S/N at the place 10.4 | best within 1.5 arcsec: S/N 10.1 at dE +0.06 dN +0.03, mag 21.7 | depth5 22.46 | tie n 18 | bad 0.00 | shape 0.43 | control>=5: 0.062 | catalogue within 3 arcsec []

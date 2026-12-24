@@ -50,7 +50,7 @@ Five of the objects in A have been measured by others too, as unlinked observati
 | A16 | S9 1-3 fast (1667.5, 1818.4) | linked candidate | TESS only; no ground image; ZTF support is weak | 8.5 | S9, S36, S64 | 0 | 20.69, 0.350, 45.9, 13.45 | Centaur | nothing found | one AI, in part |
 | A17 | S6 1-2 fast (203.4, 1338.8) | linked candidate | two weak TESS peaks at 15 px/day; ground support was found with hindsight | 8.5 | S6, S34; S45 forced | 1 (with hindsight) | 12.2, 0.37, 19.8, 7.7 | Centaur | YES, if the link holds | one AI, in part |
 | A18 | S28 1-1 slow (526.5, 1089.4) | linked candidate | eleven DECam images that should show a star-like object show none | 18.1 | S28, S68, S96 | 0 | not measured, 0.987, 27.07, 22.83 | near-parabolic | nothing found | no |
-| A19 | S9 1-1 fast (313.4, 692.8) | confirmed from the ground | third night not wholly blind; all ground nights within seven weeks | 9.9 | S9, S35, S62, S89 | 3 | 257, 0.922, 108.23, 20.07 | trans-Neptunian by a | nothing found | one AI |
+| A19 | S9 1-1 fast (313.4, 692.8) | confirmed from the ground | third night not wholly blind; all ground nights within one year | 9.9 | S9, S35, S62, S89 | 5 | 257, 0.922, 108.23, 20.07 | trans-Neptunian by a | nothing found | one AI |
 | A20 | S1 1-2 fast (89.7, 635.1) | linked candidate | no point source in DECam where one should be; rules passed only after seeing | 33.1 | S1, S29 | 0 | 25.020, 0.5193, 27.817, 12.027 | Centaur by a and q | nothing found | one AI, in part |
 | A21 | S6 1-2 slow (548.0, 1259.1) | confirmed by stacked images only | sums only, at the second try; one TESS sector; not reviewed | 11.6 | S6 | 0 | 40.855, 0.1107, 32.663, 36.33 | trans-Neptunian | nothing found | no |
 | A22 | S3 1-2 fast (1000.6, 1441.9) | **Moved to B32** | very probably GCT0085, reported by G. Cerati | 10.4 | | | | | | |
@@ -418,17 +418,17 @@ Five of the objects in A have been measured by others too, as unlinked observati
 
 ### A19. S9 1-1 fast (313.4, 692.8), pair of workers N and E
 
-- **Status:** confirmed from the ground. Main doubt: the third night was not wholly blind; all nights lie within seven weeks of 2019.
+- **Status:** confirmed from the ground. Main doubt: the third night was not wholly blind; all nights lie within one year.
 - **TESS:** S9 z 9.9 blind. S35 2-3 fast (1375.1, 540.1) z 11.3 and S62 2-4 fast (371.2, 1676.5) z 16.6, both blind and at places pushed before loading. One orbit for three sectors: chi2 1.0 for 7. Fourth sector: S89 2-1 z 14.7, 0.5 px from a place written before loading (`survey-n`, 18:57).
 - **Ground:** DECam r 28 January 2019 (S/N 15.8), r 29 January, two images (13.3, 12.9), i 16 February 2019 (12.6). ZTF has too few images.
-- **Nights alone:** 3. 28 and 29 January 2019 found inside the TESS region; 16 February predicted from them to 2.5 arcsec and found 1.6 arcsec off; 1 of 50 shifted places passes. Years: 2019 to 2023.
+- **Nights alone:** 5. The reviewer added 26 January 2019 (z, S/N 10) and 12 March 2018 (r 20.8, g 11.7), 0.1 and 0.3 arcsec from places pushed before the look (no pass rule written). Session's own: 28 and 29 January 2019 found inside the TESS region; 16 February predicted from them to 2.5 arcsec and found 1.6 arcsec off; 1 of 50 shifted places passes. Years: 2019 to 2023.
 - **Rule before the look:** Provable: S35 box (935d972 16:17), S62 place (2a6c38d 16:51, loading 17:10); DECam rule (c4bec20 17:20), place of 16 February (3f5bf2a 17:53, result a3a457a 17:54). The mask was corrected after a first empty pass (a control had failed).
 - **Orbit:** a 257 (220 to 307) au; e 0.922 (0.909 to 0.934); i 108.23 deg; q 20.07 (20.00 to 20.14) au; r 25.1 au. heliocentric, March 2019, three TESS lines; a is about 244 against the center of mass.
 - **Class:** trans-Neptunian by a; backward (retrograde) orbit, perihelion 20.1 au
 - **Magnitude:** DECam r 22.1 to 22.4, i 21.9 (rough); TESS V 22.1 to 22.6 (peak files).
 - **Known-object checks:** 24 Dec: MPC orbits, 3,152 reported orbits, JPL comets, JPL by place, MPC isolated tracklets, 13,392 distant objects by place on seven dates. No match. Not checked: SkyBoT, embargoed lists, MPECs.
 - **Measured or reported by others:** nothing found
-- **Independent review:** Yes, an AI session (`results/followup/a19_review.md`, "I could not break it"): own cutouts and star tie, S/N 11.9 to 17.7, own orbit; ground plus S9 and S35 predict the S62 peak within a pixel; TESS alone predicts the ground places. The place of 16 February was pushed 19 seconds before its result, and the void first pass had already listed that source. No astronomer.
+- **Independent review:** Yes, an AI session (`results/followup/a19_review.md`, "I could not break it"): own cutouts and star tie, S/N 11.9 to 17.7, own orbit; ground plus S9 and S35 predict the S62 peak within a pixel; TESS alone predicts the ground places. Ground alone (7 places, no TESS) gives a 259 +- 16, e 0.922 +- 0.005 and passes the S9, S35 and S62 peaks within 0.2 to 1.2 px. The place of 16 February was pushed 19 seconds before its result, and the void first pass had already listed that source. No astronomer.
 - **Failures and contradictions:** The first DECam pass found nothing because a mask hid bright moving sources; a weak trace at the February place had been printed then, so that night is not wholly blind. The control object lies 4 arcsec off its JPL place on all nights. Worker N's orbit from TESS alone, pushed before N knew of E's places, passes 6 to 7 arcsec from them: a third of a pixel, 2.3 times its error in Dec.
 - **Files (branch: file):** survey-e: results/followup/s0009_313_693.md, s0009_1_1_rules.txt; survey-n: STATUS-N.md
 

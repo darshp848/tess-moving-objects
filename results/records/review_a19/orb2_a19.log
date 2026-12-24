@@ -1,0 +1,30 @@
+--- G: ground only, 7 DECam places, no TESS: chi2 1.19 for 14 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458530.5 TDB: a 259.07178 +- 16.10509, e 0.92238 +- 0.00486, i 108.22619 +- 0.00124, node 350.13185 +- 0.00056, peri 260.63225 +- 0.17899, M 358.99966 +- 0.09007, q 20.10854 +- 0.04500, r 25.22601 +- 0.00117
+  state (barycentric ICRF, au, au/day): [-2.176993746005e+01  1.085007819437e+01 -6.697498089163e+00
+  3.818367579413e-03  1.334035736399e-03 -2.428346212738e-03]
+   c4d_180312_062645 g    residual   +0.03   +0.03 arcsec (error 0.12)
+   c4d_180312_062843 r    residual   -0.03   -0.03 arcsec (error 0.12)
+   c4d_190126_080828 z    residual   -0.05   -0.04 arcsec (error 0.12)
+   c4d_190128_035636 r    residual   -0.01   +0.06 arcsec (error 0.12)
+   c4d_190129_024956 r    residual   +0.03   +0.03 arcsec (error 0.12)
+   c4d_190129_025055 r    residual   +0.03   -0.05 arcsec (error 0.12)
+   c4d_190216_023302 i    residual   -0.01   -0.00 arcsec (error 0.12)
+  perturbed start: chi2 1.19, state shift from G [ 1.504e-07 -7.341e-08  5.578e-08 -6.409e-09  2.964e-09 -1.676e-09]
+--- G at the three TESS peaks (none in the fit):
+   S9 peak (313.4, 692.8) z 9.9 | ground-only orbit at tref: (313.6, 692.9), scatter 1 sigma 0.0 x 0.0 px | peak - orbit -0.2, -0.1 px
+   S35 peak (1375.1, 540.1) z 11.3 | ground-only orbit at tref: (1374.8, 539.6), scatter 1 sigma 0.3 x 0.8 px | peak - orbit +0.3, +0.4 px
+   S62 peak (371.2, 1676.5) z 16.6 | ground-only orbit at tref: (370.8, 1675.3), scatter 1 sigma 1.1 x 3.0 px | peak - orbit +0.4, +1.2 px
+--- H: all ground + three TESS peaks: chi2 3.35 for 20 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458530.5 TDB: a 264.97214 +- 1.37789, e 0.92417 +- 0.00040, i 108.22620 +- 0.00117, node 350.13185 +- 0.00053, peri 260.69945 +- 0.01344, M 359.03278 +- 0.00758, q 20.09164 +- 0.00331, r 25.22585 +- 0.00112
+  state (barycentric ICRF, au, au/day): [-2.176980314578e+01  1.085001483675e+01 -6.697458303385e+00
+  3.823377156840e-03  1.331708146460e-03 -2.426989973477e-03]
+   c4d_180312_062645 g    residual   +0.04   +0.03 arcsec (error 0.12)
+   c4d_180312_062843 r    residual   -0.03   -0.04 arcsec (error 0.12)
+   c4d_190126_080828 z    residual   -0.04   -0.02 arcsec (error 0.12)
+   c4d_190128_035636 r    residual   -0.00   +0.07 arcsec (error 0.12)
+   c4d_190129_024956 r    residual   +0.03   +0.03 arcsec (error 0.12)
+   c4d_190129_025055 r    residual   +0.04   -0.04 arcsec (error 0.12)
+   c4d_190216_023302 i    residual   -0.03   -0.03 arcsec (error 0.12)
+   TESS S9 tref           residual   +5.25   +0.03 arcsec (error 5.00)
+   TESS S35 tref          residual   +4.62   -0.26 arcsec (error 5.00)
+   TESS S62 tref          residual   -1.17   +0.27 arcsec (error 5.00)

@@ -1,6 +1,6 @@
 # Report: a blind search of TESS images for slow objects beyond Jupiter
 
-24 December 2026, 19:03 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
+24 December 2026, 19:09 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
 
 ## Answer
 The search works. It finds known distant objects without being told where they are, and objects that match no list we checked.
@@ -58,7 +58,7 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 | A5 | same; 47.6, 44.5 | 16 nights | only three camera nights pass every clause | yes |
 | A13 | same; 68.8, 32.0 | 12 nights | only four of the first nine pass the blind rule | yes |
 | A11 | same; 54.3, 35.0 | 16 nights | 13 nights rest on one program | in part |
-| A19 | tilted backward (108 degrees); 257, 20.1 | 3 nights in 2019; 4 TESS sectors | third night not fully blind | yes |
+| A19 | tilted backward (108 degrees); 257, 20.1 | 5 nights, 2018 and 2019 | third night not fully blind | yes |
 | A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
 | A3, A21 | beyond Neptune | sums of many images only | no single image shows them | A21 no |
 | A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, not blind) | **candidates only** | partly |
