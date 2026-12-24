@@ -81,3 +81,9 @@
 - **State vector**: an object's position and speed at one moment; enough to work out its whole orbit.
 - **Precovery**: finding an object in pictures taken before anyone knew about it.
 - **Confirmed from the ground** (this project's phrase): seen on one orbit in pictures from another telescope. It is not an official discovery.
+
+## Added for the final reports
+- **Heliocentric**: measured from the Sun. **Barycentric**: measured from the balance point of the whole solar system. For far-off orbits the two give slightly different numbers.
+- **T (TESS magnitude)** and **V - T**: how bright an object looks to TESS, and how that differs from ordinary visual brightness. It depends on the object's color.
+- **Visit** (Gaia report): sightings close together in time, within about half a day.
+- **Control sky** (Gaia report): the same search with Gaia's own path deliberately turned, so that every "find" must be false.

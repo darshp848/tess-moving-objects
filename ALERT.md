@@ -2,6 +2,8 @@
 
 *Written by an AI session. Older alerts may have been answered or replaced since; `CORRECTIONS.md` has the current state.*
 
+**24 Dec 18:49 UTC. The final report has fixed the Centaur sentence and the other points of the last alert.** Both reports are fit to read; see `FINAL-CHECK.md`. No astronomer has checked anything.
+
 **24 Dec 17:20 UTC. The draft final report overstates the Centaur result.** Only **one** unmatched Centaur (A14) has passed the ground test, and nobody has reviewed it; the others are candidates or were measured by others. It also says known objects were not used, but bright asteroids are cut out first. Full list: `FINAL-CHECK.md`.
 
 **24 Dec 12:08 UTC. Before anything goes to the Minor Planet Center** (only on the owner's yes): [the "NEW TNO" point is withdrawn: the MPC asks for those words in the subject line] five of its eight nights have only one position, so it may be declined. The "second reviewer" of signal 3 is an AI agent, not an astronomer.
