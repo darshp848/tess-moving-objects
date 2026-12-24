@@ -1,6 +1,6 @@
 # SUMMARY-G: second follow-up session (branch `fable-followup-2`)
 
-Updated 24 December 2026, 13:20 UTC. Nothing was sent to anyone. One line per object taken.
+Updated 24 December 2026, 13:08 UTC. Nothing was sent to anyone. One line per object taken.
 
 | Object | Verdict | Reason | Not checked |
 |---|---|---|---|
