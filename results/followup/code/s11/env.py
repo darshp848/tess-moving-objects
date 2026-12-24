@@ -8,5 +8,5 @@ geom.ROOT=SC
 from search.clib import L
 L.omp_set_num_threads(1)
 import numpy as np, json, pickle
-D=Path('/dev/shm/s11/s0011_1_4')
+D=SC/'keep/s0011_1_4'
 HIT=json.load(open(SC/'hit.json'))
