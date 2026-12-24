@@ -28,3 +28,11 @@ Thu Dec 24 16:10:11 UTC 2026 RESULT d1 (S28 1-3 fast 1479.7, 1957.5, z 14.9), on
  NEXT, fixed now before any pixel at the new places: orbit from the TESS track + H1 (worker E's fit code, follow_pair.fitset), predicted places and error regions in the other viewer nights; the places are written below before their pixels are read.
  Pass for H1 = on at least one other night a star-like source with S/N >= 5 inside the 95% region, below 3.5 on other nights, no JPL asteroid within 10 arcsec, AND the orbit refitted with it then predicts a further night
  to a region under 200 sq arcsec where a source is found. Chance rate: the same search in regions shifted by 3 to 6 times the ellipse. If no night can test it (regions too large or not covered), d1 stays "peak" with H1 named as a pointer.
+
+Thu Dec 24 16:11:53 UTC 2026 H1 cannot be tested on other DECam nights (error regions of 2 million sq arcsec a year away) nor in TESS Sectors 27, 29, 30 (its place falls on no CCD; code_G check with the H1 orbit).
+ MPC isolated tracklets along the H1 path (code_G/itf_scan.py, file of 12:27 UTC today): one slow tracklet, P10RD3k (Pan-STARRS F51, 3 positions on 2019-09-19, MJD 58745.29 to 58745.31), lies 182 arcsec from
+ the H1 place, where the H1 orbit's 1 sigma region is about 400 x 230 arcsec. Seen so far: only its three positions as printed by the scan.
+ TEST, fixed now before any fit: (1) the tracklet's rate and direction against what the H1 orbit predicts for that hour (pass: both components within 1.5 arcsec/h); (2) one bound orbit through the TESS track,
+ H1 and the three tracklet positions (0.3 arcsec each, TESS 12 arcsec per point): chi2 probability > 0.01; (3) chance: the number of isolated tracklets in the same file within the same distance (in units of the error region)
+ of 200 places shifted along RA by 0.3 to 3 deg at the same date, with a rate inside the same tolerance. If (1) to (3) pass, the three-epoch orbit predicts the viewer nights; places written here before pixels.
+ If (1) fails, the tracklet is another object and H1 stays an untested pointer.
