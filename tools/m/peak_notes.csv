@@ -13,7 +13,7 @@ s0034_1_3,slow,1343,"**is 2026 EH139** (97-day arc): one orbit fits its MPC posi
 s0034_1_3,fast,286,"clean point source, steady growth; above 14 px/day and z below 8.5, so the asteroid warning applies",open
 s0034_1_3,fast,1075,star residue at the CCD's edge: drop,drop
 s0034_1_3,fast,102,"smeared, star residue: drop",drop
-s0036_1_2,fast,887,"**unmatched, clean point source, steady growth; in the box written beforehand for S9 1-3 fast (1667, 1818) z 8.4.** One bound orbit fits both peaks (chi2 0.36, r 15.8 au, a 20.6, e 0.35, i 45.9): linked candidate, verdict with session P",open
+s0036_1_2,fast,887,"**unmatched, clean point source, steady growth; in the box written beforehand for S9 1-3 fast (1667, 1818) z 8.4.** One bound orbit fits both peaks (chi2 0.36, r 15.8 au, a 20.6, e 0.35, i 45.9): session P calls it a "possible link"",open
 s0036_1_2,slow,274,"**is 2026 GR20** (10-day arc): one orbit fits its MPC positions and this track, controls fail (`results/part-b/ident/`)",known
 s0001_1_1,fast,1338,"**unmatched, clean point source, steady growth, no asteroid on the path.** One sector",open
 s0001_1_1,fast,1339,"**unmatched, clean point source, steady growth, no asteroid on the path.** One sector",open
@@ -46,3 +46,5 @@ s0028_1_1,fast,1128,"asteroid streaks in two parts",drop
 s0028_1_1,fast,691,"bright blobs in two parts, no steady source",drop
 s0028_1_1,fast,692,"bright blobs in two parts, no steady source",drop
 s0028_1_1,fast,922,"asteroid trail gives about 1.2 of the z; weak",open
+s0028_1_2,fast,127,"in the box written before the search for S1 1-1 fast (1338, 471) z 9.0; one orbit fits both (18.5 au, a 22.7, i 30.1). Odd and even bins differ (8.2, 4.0). Not judged by session P yet",open
+s0028_1_2,slow,2039,"half a sector on the CCD, at the threshold; in the box written for S1 1-2 slow (1612, 1786), one orbit fits both (24.8 au). Weak, not judged yet",open

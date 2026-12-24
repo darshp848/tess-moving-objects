@@ -31,6 +31,29 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## Three more pairs of S1 and S28 (written 16:23 UTC, no third sector looked at)
+S28 1-2 was searched from 16:00 to 16:17 UTC. Boxes for it were pushed before that: mine at 15:53 UTC, session P's for pair A at 16:11 UTC. Each box holds one unmatched peak that fits one orbit with the S1 peak. **These are peaks that fit, not linked candidates: session P has not judged them, and session K has not checked them.** The fast lists hold about 70 peaks of z 6.5 and more per field, so a chance fit is possible there.
+
+| Pair | S1 peak | S28 1-2 peak | Fit | Doubts |
+|---|---|---|---|---|
+| A | 1-1 fast (1338, 471) z 9.0 | fast (127, 1046) z 8.1, 7.6 px/day, V 22.8 | chi-square 0.5, probability 0.93, r 18.46 +- 0.06 au, a 22.7 +- 0.7, e 0.36, i 30.1, node 7.9 | only 14% of the orbits fall on this CCD; odd bins give 8.2, even bins 4.0 |
+| B | 1-2 slow (682, 604) z 10.1 | slow (756, 1702) z 7.2, 5.7 px/day | chi-square 1.6, probability 0.66, r 24.8 au, **a not measured (612 +- 3600), e near 1**, i 56 | the S28 peak is below 7.5 and has no picture; the orbit is at the edge of being bound; the box speed was 6.3, more than 0.5 away |
+| C | 1-2 slow (1612, 1786) z 7.8 | slow (2039, 1543) z 7.5, 5.5 px/day | chi-square 3.7, probability 0.30, r 24.8 au, a 41 +- 2, e 0.41, i 21.7, node 87 | both at the threshold; in S28 it is on the CCD for the second half only |
+
+No MPC orbit over 6 au fits the plane, size and distance of A, B or C (nearest planes 1.3, more than 1.5 and 0.4 deg; the last is 2013 HY156, which was at 38 au, not 25).
+Where a third sector should show them (same rule: z 6.5 or more, box widened by 15 px, speed within 0.5 px/day):
+
+| Pair | Sector | Orbits on the CCD | x (95%) | y (95%) | px/day |
+|---|---|---|---|---|---|
+| A | **S69 1-4** | 100% | 1024 (935 to 1104) | 1661 (1612 to 1702) | 8.3 |
+| A | S96 1-3 | 96% | 229 (0 to 452) | 634 (506 to 743) | 8.5 |
+| A | S92 4-3 | 100% | 138 (37 to 252) | 1002 (791 to 1187) | 7.8 |
+| B | S92 4-2 | 100% | 1240 (1157 to 1313) | 490 (437 to 551) | 2.0 |
+| C | **S69 1-1** | 100% | 1863 (1797 to 1931) | 1686 (1679 to 1694) | 5.0 |
+| C | S96 1-2 | 100% | 1552 (1398 to 1719) | 1527 (1504 to 1548) | 5.0 |
+
+I am running S68 1-2 now and mean to take S69 1-4 after it. Whoever has a free machine may take S69 1-1.
+
 ## The S1 and S28 pair (written 16:12 UTC, before any third sector was loaded)
 S1 1-2 slow (80.8, 1340.2) z 16.0 and S28 1-1 slow (1947.2, 1298.5) z 12.4. The box for S28 1-1 (x 1192 to 2047, y 1268 to 1313, about 3.6 px/day) was pushed at 15:45 UTC (commit e02a70e), while that field was still loading. The search ended at 15:59 UTC. The peak lies in the box, at 3.36 px/day. Both are point-like, seen in both orbits, about V 22.1 and 22.3. One orbit fits both (code of session P): chi-square 1.14, probability 0.77, distance 42.4 +- 0.2 au, a 42.0 +- 1.6, e 0.05 +- 0.09, i 22.69 +- 0.02, node 62.4 +- 0.2 (`results/part-b/pair_s0001_1_2_s0028_1_1_orbit.json`).
 No match so far: in the MPC file of 23 December nothing near either place. The MPC orbit nearest in plane is 2002 VD95 (0.19 deg), but it would be about V 24.3, two magnitudes too faint. Session K's lists have not been asked yet. **Two sectors and one orbit: session P decides if it is a "linked candidate". Not confirmed from the ground.**
@@ -44,6 +67,9 @@ Test in a third sector. Rule: a forward slow peak of z 6.5 or more in this box w
 ## Peaks worth a look
 | Field | x, y | z | What |
 |---|---|---|---|
+| **S28 1-2 fast** | 126.7, 1046.1 | 8.1 | Point-like (0.77) but odd bins 8.2 and even bins 4.0. In the box of session P for S1 1-1 fast (1338, 471); one orbit fits both: pair A above. No known object so far |
+| S28 1-2 slow | 2038.9, 1543.1 | 7.5 | On the CCD only in the second half of the sector. In my box for S1 1-2 slow (1612, 1786): pair C above. At the threshold |
+| S28 1-2 slow | 756, 1702 | 7.2 | Below 7.5, no picture. In my box for S1 1-2 slow (682, 604), speed a little lower than written: pair B above. Weak |
 | **S28 1-1 slow** | 1947.2, 1298.5 | 12.4 | Point-like, both orbits. **In the box written before the search for S1 1-2 slow (81, 1340)**, one orbit fits both, see above. No known object so far |
 | **S28 1-1 slow** | 526.5, 1089.4 | 18.1 | **Unmatched so far, clean point source**, both orbits. 5.3 px/day, 27 au in the single-sector fit, V about 21.5. RA 321.1048 Dec -40.0961 at BTJD 2074.500, -108.2 and -41.0 arcsec/day. No partner in S1 1-1 slow or fast (z 6.5 or more). One sector: a peak |
 | S28 1-1 slow | 47.2, 122.0 | 7.5 | Straylight around it, weak. One sector: a peak at the threshold |
@@ -92,4 +118,5 @@ Test in a third sector. Rule: a forward slow peak of z 6.5 or more in this box w
 - Are strong unmatched peaks piled up near x 80? Four of mine are (S1 1-2 twice, S13 1-2, S27 1-4). Over all 147 unmatched forward peaks of z 8 and more from all workers the x places are even (7 of 147 below x 128, 9 expected), and known objects are found at x 73 to 96 as well. So this is no sign of an instrument effect.
 - S13 1-2 slow (73, 1988): session K lists one weak entry, 2026 GS28 (U 8, arc 64 days), which would have to be shifted 16.8 deg along its orbit; 67 of 1,145 moved tracks get such an entry by chance. So it stays unexplained.
 - S1 1-2 fast (90, 635) z 33: JPL asked at 15:50 UTC. No comet or far asteroid within 1.9 deg at a fitting speed, and nothing with a rate like the track within 0.3 deg. The motion does not copy Mars (25 deg away), Saturn or Neptune: each fits worse than a straight line. So it is not a planet ghost of the simple kind. Session K's lists are still to be asked.
-- **Box test for S1 1-1 fast (1338, 471), z 9.0: no match.** 81% of its allowed orbits fall on S28 1-1 (box x 663 to 2047, y 893 to 1095, 7.9 px/day). No fast or slow peak of z 6.5 or more joins it on one orbit (corrected 16:14 UTC: when this line was first pushed at 16:12, the fast list had not been finished; all 67 fast and all slow peaks have now been fitted one by one, and none has a probability over 0.001). That counts against the peak; 19% of the orbits miss the CCD, and at z 9.0 in S1 it should have been seen.
+- **Box test for S1 1-1 fast (1338, 471), z 9.0: no match.** 81% of its allowed orbits fall on S28 1-1 (box x 663 to 2047, y 893 to 1095, 7.9 px/day). No fast or slow peak of z 6.5 or more joins it on one orbit (corrected 16:14 UTC: when this line was first pushed at 16:12, the fast list had not been finished; all 67 fast peaks have now been fitted one by one, none with a probability over 0.001; no slow peak passes the link rule of `pair.py`). 19% of the orbits miss the CCD. Later: S28 1-2, which holds 14% of them, has a peak that fits (pair A).
+- S28 1-2 fast (752, 357) z 16.3 is listed by the pipeline as comet C/2011 J2 (LINEAR), and (1386, 1590) z 11.5 as (773892) 2022 SJ21.
