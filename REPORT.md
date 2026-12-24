@@ -1,6 +1,6 @@
 # Report: a blind search of TESS images for slow objects beyond Jupiter
 
-24 December 2026, 18:51 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
+24 December 2026, 19:03 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
 
 ## Answer
 The search works. It finds known distant objects without being told where they are, and objects that match no list we checked.
@@ -18,7 +18,7 @@ A field is one TESS camera chip (12 by 12 degrees) in one sector (about 27 days)
 
 Stars and bright known asteroids were removed. Then the images were added up along millions of possible orbits. The strength z of a signal is its light divided by the noise. The limit z 7.5 was set before the survey. No position of a known object was used to find anything.
 
-Backward orbits were not searched on purpose.
+Backward orbits were not searched on purpose. Some turn up anyway, such as A9 and A19.
 
 ## How deep it goes
 We planted objects in the hourly images before the stars were removed, and searched blind. V is brightness; larger is fainter. These limits assume a usual color (V - T = 0.65).
@@ -41,7 +41,7 @@ The same search was run along paths reversed in time, where no real object can a
 | Fast, 14 and more | 158 | 26 | 18 |
 
 - **Slow:** the reversed count is a fair measure of chance.
-- **Fast, 14 pixels per day and more:** it is not, because faint asteroids lift the forward count. Shuffled images give 1.2 +- 0.5 false signals per field. Most unexplained fast signals just above the limit are probably false. The surplus is not a count of real objects.
+- **Fast, 14 pixels per day and more:** it is not, because faint asteroids lift the forward count. Shuffled images give 1.2 +- 0.4 false signals per field over the whole fast range. So most unexplained fast signals near the limit are probably false.
 - The slow search was changed after two known objects had failed in it, and once more after the survey began. Finished fields were judged again. Fields were counted with the code version of their run.
 
 ## Objects without a match
@@ -52,16 +52,16 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 | **A14** | Centaur; 26.8, 14.9 | 13 nights, 2009 to 2026 | two tests failed; 8 nights rest on one program | yes |
 | A24 | Centaur; 22.2, 14.9 | 11 nights | three more nights failed their rule, but show it | yes |
 | A29 | Centaur; 17.6, 11.6 | 3 nights | weak second TESS peak; order of rules | yes |
-| A1 | beyond Neptune; 45.7, 38.2 | 27 nights, 2004 to 2024 | order of some rules not provable | yes |
+| A1 | beyond Neptune; 45.7, 38.2 | 27 nights, 2004 to 2026 | order of some rules not provable | yes |
 | A2 | same; 33.3, 21.2 | 33 nights | brightness differs by 0.5 mag | in part |
 | A4 | same; 41.6, 36.3 | 6 nights | jump of 0.9 mag in a day | yes |
 | A5 | same; 47.6, 44.5 | 16 nights | only three camera nights pass every clause | yes |
 | A13 | same; 68.8, 32.0 | 12 nights | only four of the first nine pass the blind rule | yes |
 | A11 | same; 54.3, 35.0 | 16 nights | 13 nights rest on one program | in part |
-| A19 | tilted backward (108 degrees); 257, 20.1 | 3 nights | a first pass was void | no |
+| A19 | tilted backward (108 degrees); 257, 20.1 | 3 nights in 2019; 4 TESS sectors | third night not fully blind | yes |
 | A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
 | A3, A21 | beyond Neptune | sums of many images only | no single image shows them | A21 no |
-| A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night | **candidates only** | partly |
+| A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night (A10: two, no clean pass) | **candidates only** | partly |
 
 A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. A25 is too weak to judge. For A18 and A20, camera images that should show a point of light show none.
 
@@ -70,20 +70,20 @@ Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between
 **A9** moves backward on a nearly parabolic orbit. It is strong in 2019 and 2021, but no ground image shows a point as bright as TESS says. In 2026 one of our codes finds a weak signal (5.1, none of 400 shifted copies as high); a second gets 4.3 and calls it not found. We do not know what it is.
 
 ## Found by others first
-38 more signals belong to objects that others had reported. Among them are TNO-8, TNO-9 and very probably several unconfirmed candidates (1, 3, 5 and 6) of Han et al. 2026, 2026 XB1 and GCT0088 (Cerati), P9c0002 (SkyDex) and Rubin objects. The finds are theirs.
+38 more signals belong to objects that others had reported. Among them are TNO-8, TNO-9 and Candidate-5 of Han et al. 2026, very probably their Candidates 1 and 3 and probably 6, 2026 XB1, GCT0088 (Cerati), P9c0002 (SkyDex) and Rubin objects. The finds are theirs.
 
-Others searched these images before. Han et al. covered 1 to 6 pixels per day in 572 fields. Nguyen et al. 2024 included our fast speeds on one chip. Powell et al. 2026 ran a neural network on Sectors 1 to 26. We found no published wide search that says how complete it is at 6 to 18 pixels per day.
+Han et al. covered 1 to 6 pixels per day in 572 fields. Nguyen et al. 2024 included our fast speeds on one chip. Powell et al. 2026 ran a neural network on Sectors 1 to 26. We found no published wide search that says how complete it is at 6 to 18 pixels per day.
 
 ## What could be wrong
-- Some rules were pushed together with their results, so nobody can prove which came first. Some were changed after a failure. `OBJECTS.md` names them.
-- AI reviewers can share our blind spots.
+- Some rules were pushed together with their results, so nobody can prove which came first. Some changed after a failure. `OBJECTS.md` names them.
+- AI reviewers share our blind spots.
 - Brightness differs by 0.3 to 0.5 mag between telescopes.
 - Orbit errors come from the fits alone and are too small, so none are given here.
 - TESS positions can be off by half a pixel.
 
 ## Not checked
 - Embargoed lists, the newest circulars, and SkyBoT, which refuses this machine.
-- Images on NOIRLab's own server, which did not answer, and in Subaru's archive, which needs an account.
+- NOIRLab's own server (no answer) and Subaru's archive (needs an account).
 - 64 open one-sector signals of z 8 or more; most had only a first look.
 
 ## Next steps
@@ -92,4 +92,4 @@ Others searched these images before. Han et al. covered 1 to 6 pixels per day in
 3. One deep image now would help most for A9 and A8.
 4. Handle faint asteroids and crowded fields better before searching more.
 
-To repeat a field: `READY.md`. Rules: `PROTOCOL.md`. Corrections: `CORRECTIONS.md` on branch `checker`.
+To repeat a field: `READY.md`. Rules: `PROTOCOL.md`. Corrections: branch `checker`.
