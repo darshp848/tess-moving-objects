@@ -15,11 +15,11 @@ def sky(xi, eta, ra0=RA0, de0=DE0): return ra0 + xi / 3600 / np.cos(np.radians(d
 def tiles():
     out = [d for d in sorted(glob.glob(DD + 's1600/*/')) + sorted(glob.glob(DD + 't_*/*/'))]
     return out
-def load_exposure(expnum, ccd, shift=(0, 0), ra0=RA0, de0=DE0):
+def load_exposure(expnum, ccd, shift=(0, 0), ra0=RA0, de0=DE0, dirs=None):
     """mosaic of all tiles for one exposure onto the common grid (nearest tile pixel, bilinear). shift: arcsec offset of the grid centre (object motion). returns img (nanomaggies/px of the grid... kept in image counts), ivar, zpt info."""
     img = np.full((N, N), np.nan, 'f4'); wt = np.zeros((N, N), 'f4'); meta = None
     ra, de = sky(XI + shift[0], ETA + shift[1], ra0, de0)
-    for d in tiles():
+    for d in (tiles() if dirs is None else dirs):
         f = d + f'images/decam-{expnum:08d}-{ccd}-sub_ooi_.fits'
         if not os.path.exists(f): continue
         h = fits.open(f); im = h[1].data.astype('f4'); hd = h[1].header; w = WCS(hd)
