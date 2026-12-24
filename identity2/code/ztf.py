@@ -34,7 +34,7 @@ def lister(nm, s):
             except requests.RequestException: pass
             time.sleep(3)
         return d, None
-    with ThreadPoolExecutor(2) as p:
+    with ThreadPoolExecutor(4) as p:
         for d, L in p.map(one, np.concatenate([np.arange(a + 4, b + 4, 8.) for a, b in WIN[s][1]])):
             if L is None: bad.append(float(d)); continue
             for x in L:

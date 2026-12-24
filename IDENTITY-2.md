@@ -1,0 +1,81 @@
+# Session Q: who else has seen our objects, and A13 from the ground
+
+24 December 2026, branch `identity-2`. Private; nothing was sent to anyone. All times are the machine's clock (UTC). "No match" means: not in the lists named here, on this date.
+
+## Answer
+1. **A13 is confirmed from the ground.** It shows alone on nine nights from November 2015 to November 2017 (twelve exposures, S/N 7 to 40) and in ZTF sums of 2019 to 2021 that were predicted before the look. One orbit takes everything: a 68.79 au, e 0.535, i 19.108 deg, q 31.97 au, r about 22.4. No list we have holds it.
+2. **A13 is not HSC0857.** At the dates of Giorgi's own eight positions the two are 85 to 87 deg apart. Only the orbit plane is alike.
+3. **Two unnamed links are objects of others.** L10 (S7 1-3 with S34 1-4) is **2026 GV20**, L21 (S9 1-3 with S36 1-3) is **2026 DB72**, both reported by Rubin (DB72 with DECam positions of 2020). The credit is theirs.
+4. **A2 to A11 and A13: no published object comes within 1.5 deg** of them at its own dates. The only isolated tracklets on their paths are the three already known (A6, A7). A12 stays open against 17 objects, 14 of them only because the fit does not converge.
+5. **The task's own rule for A13 (both TESS seasons in ZTF) was not passed:** season 2 has 13 usable images. The confirmation rests on further windows and on single nights, each with a rule pushed first.
+
+## Part 1. Identity at other people's dates
+Rule: `identity2/RULES-Q.md`, pushed 15:14 before any list was compared.
+
+| List | Objects | Positions |
+|---|---|---|
+| OrbitSift v6 (22 Dec 2026) | 557 names | 11,014 (4 double entries dropped) |
+| Giorgi, Zenodo 25157200, S4 and S5 | 2,201 | 30,887 |
+| MPC, a over 5.5 au, short arc or U 6 to 9 | 5,395 | fetched for the survivors |
+| MPC isolated tracklets, 1951 to 2026 | 2,491,267 tracklets | 8.8 million |
+
+**Known answers.** The orbit code agrees with JPL Horizons to 0.001 arcsec over 10 years. All four matches of session F survive the screen, and the joint fits repeat F's residuals (TESS at most 3, 10, 9 and 11 arcsec). By the stricter rule here, with 1,000 shifted copies, two are SAME (2026 ES136, 2026 EH139). For 2025 NA550 and 2026 ER137, 22 of 1,000 copies fit as well, so they read NOT DECIDED: a 33-day arc bends that easily. The limits were not changed.
+
+**Results**
+
+| Ours | Theirs | MPC rms alone / joint | TESS largest | Copies as good | Verdict |
+|---|---|---|---|---|---|
+| L10: S7 1-3 slow (1811, 807) z 6.7 + S34 1-4 slow (121, 762) z 7.4 | 2026 GV20, 8 positions, 7 days | 0.05 / 0.08" | 19" | 0 of 1,000 (3 pass the limits) | SAME |
+| L21: S9 1-3 slow (633, 1960) z 7.0 + S36 1-3 slow (1311, 1851) z 6.7 | 2026 DB72, 17 positions, 2020 to 2026 | 0.10 / 0.11" | 16" | 0 of 1,000 (0 pass) | SAME |
+
+- **L10** was checked where neither data set had been (`RULES-GV20.md`, pushed first): ZTF 2021 S/N 14.4 (0 of 2,000 shifted searches as good), ZTF 2019 predicted, S/N 7.6 (1 of 2,000). Confirmed in ZTF sums. The orbit becomes a 47.44, e 0.328, i 10.49; the MPC orbit from 7 days (a 39.2, i 16.4) is 5 deg off in 2019, which is why forward checks missed it.
+- **L21:** the MPC orbit alone passes within 15 arcsec of all 18 TESS places. Session `fable-review` had already named the S9 peak, and worker B's file the S36 peak; that the link is this object is added here.
+- Both TESS residuals drift through a sector (up to 27 arcsec from end to end). They are weak peaks, and the limit of 21 arcsec is nearly reached.
+- **Chance:** 198 copies of our links, turned by 1 to 4 deg around the ecliptic, gave 35 screened pairs and no joint fit inside the limits (`results/chance_links.json`). With 33 groups that is under 0.5 chance matches (95%).
+- **The other 24 links of the table have no name:** 21 have nothing in the screen; L01, L03, L08 and L23 had 6 pairs, all DIFFERENT. L08 is probably Candidate-1 of Han et al. (earlier work), which has no printed positions.
+- **A12:** its one-sector cloud is degrees wide at other dates. 150 pairs: 133 DIFFERENT, 17 NOT DECIDED. Fourteen of the 17 have long arcs and perihelia beyond 35 au; A12 is at 7 au, so they are very unlikely, but the rule says undecided. 1999 DG8, 2000 YY142 (1 day each) and 2025 BY2 (27 days) cannot be decided.
+- **Tracklets:** A6 = C1M76NP; A7 = C1M26YP and LA10352. Nothing else; no lead at 1 deg shifts either.
+- **A12, a second tracklet:** P10BVsf (Pan-STARRS, 25 July 2017) also fits TESS alone, but shifted clouds have 0.6 such fits each. No orbit takes TESS, P10IKok and P10BVsf together, so it is a chance neighbour. P10IKok stays the link.
+
+## Part 2. A13 from the ground
+A13 = S20 1-1 slow (1120.4, 1823.7) z 7.3 with S47 1-1 slow (1704.9, 1823.1) z 8.3.
+
+**ZTF difference images** (`identity2/RULES-A13.md`, rule pushed 15:34; pass: S/N 7 in the fit, 5 in a prediction, fewer than 10 of 2,000 shifted searches as good)
+
+| Window | Images | S/N | Shifted: as good, best | Result |
+|---|---|---|---|---|
+| Season 1, +-45 days of S20, fitted | 97 | 12.3 | 0, 11.3 | passes |
+| Season 2, +-45 days of S47, predicted | 13 | 3.9 | 56, 5.6 | **does not pass** |
+| 3a, 45 to 130 days either side of S20, predicted | 86 | 10.3 | 0, 5.0 | passes |
+| 3b, 232 to 480 days after S20, predicted | 254 | 18.5 | 0, 5.8 | passes |
+
+Windows 3a and 3b were added after the image lists showed how thin season 2 is, before any S/N was computed. The controls P9c0002 and TESS TNO-3 pass season 1 (10.2, 14.9) and also fail season 2.
+
+**Single nights** (`identity2/RULES-A13-SINGLE.md`; rules and places pushed before the pixels; pictures `identity2/results/A13_stamps.png`)
+
+| Night | Telescope, filter | S/N | Magnitude | Place known beforehand to | Passes |
+|---|---|---|---|---|---|
+| 24 Nov 2015 | Mosaic3 z, twice | 7.1, 13.4 | 22.05, 22.01 | 0.1" (the second was seen before: not blind) | yes, second look |
+| 26 Jan 2016 | Mosaic3 z | 9.5 | 21.87 | 0.1" | yes, second look |
+| 4 Feb 2016 | 90Prime r | 9.2 | 22.26 | 6 x 1" | yes, 0 of 200 shifted regions |
+| 13 Feb 2016 | 90Prime r | 11.1 | 22.59 | 6 x 1" | yes, 3 of 200 |
+| 3 Feb 2017 | Mosaic3 z | 7.0 | 22.06 | 0.1" | yes, second look |
+| 14 Feb 2017 | 90Prime r | 8.8 | 22.55 | 4 x 1" | yes, 0 of 200 |
+| 20 Mar 2017 | 90Prime r | 10.7 | 22.56 | 4 x 1" | yes, 0 of 200 |
+| 23 Nov 2017 | CFHT r, three times | 14.7, 16.8, 36.9 | 22.56, 22.35, 22.42 | 0.1" | yes |
+| 24 Nov 2017 | CFHT r | 40.1 | 22.28 (zero point +-0.2) | 0.1" | yes |
+
+Every place is empty on other nights in at least two images deep enough to show it. 6 Feb 2016 (g) is not deep enough and does not count. In the first, wide look the nights of 24 Nov 2015, 26 Jan 2016 and 3 Feb 2017 did not pass (too many shifted regions, or a star in the region); they pass at the places predicted from the other four nights.
+
+**Orbit** (`identity2/results/A13_orbit_final.json`, barycentric state vector). Heliocentric, JD 2458855.5: a 68.790 +- 0.005 au, e 0.53521 +- 0.00004, i 19.1078, node 27.358, q 31.973 +- 0.001 au, r 37.576 au. Barycentric: a 69.43, e 0.5385, q 32.05. Twelve places: chi-square 6.4 for 24 numbers, largest residual 0.11 arcsec. Without CFHT the orbit agrees within its errors. Errors are formal. Class: trans-Neptunian, perihelion near 32 au. The barycentric a lies near the 7:2 resonance with Neptune (69.4 au); resonance was not computed.
+**Colours:** g - r about 0.8 (ZTF), r - z about 0.4; from different nights, no colour terms.
+**Known objects with this orbit:** 10,444 MPC orbits with a over 5.5 au (nearest 1.3 deg, another orbit), 2,194 Giorgi orbits (4.1 deg), OrbitSift positions (8.8 deg), all isolated tracklets (none), Han et al. elements (none; Candidate-1 is a southern object).
+**Places for January to June 2027:** `identity2/results/A13_places_2027.md` (0.4 x 0.2 arcsec formal, r about 22.4).
+
+## Slips and limits
+- Window 3a was run once with 49 of 89 images missing (S/N 5.4). Nothing was changed because of it, and the code now refuses incomplete windows.
+- The CFHT star tie was changed after the look, from one shift to a cubic fit. It moves the 24 Nov 2017 place by 0.27 arcsec onto the orbit. The passes used the original tie.
+- Early joint fits ran while child processes shared one open planet file. All were run again after the repair with the same numbers.
+- For a short time 12 requests ran in parallel to IRSA instead of 4; corrected at once.
+- CDS VizieR was down; the Harvard mirror gave the Gaia and Pan-STARRS stars.
+- Not checked: embargoed lists, the 110 held-back OrbitSift objects beyond what session K did, SkyDex pages of today (the site asks for a browser check), MPEC texts, objects announced after the MPC files of 24 December.

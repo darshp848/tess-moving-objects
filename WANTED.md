@@ -32,3 +32,6 @@ Any other public DECam exposure of 60 s or more that holds the object on another
 
 ## For peak 2 (S19 1-2 (848, 803)), added 14:55 UTC
 No single night shows it yet. Any image of 60 s or more on a telescope of 2 m or larger near these places (Earth centre, 0h UT, from the methods session): 2018-12-15 59.9988 +47.9537; 2019-10-15 69.2882 +47.5264; 2019-12-10 66.5403 +47.4474; 2020-12-10 72.8463 +46.4706; 2021-12-10 79.2029 +45.1108; 2022-12-10 85.4701 +43.3472; 2023-12-20 91.0163 +41.1492; 2024-12-20 96.8706 +38.6221.
+
+## Session Q (branch identity-2), 24 December 2026
+Nothing wanted from NOIRLab: the 90Prime and Mosaic3 images of A13 came through the Legacy Surveys viewer, the MegaCam ones through CADC.
