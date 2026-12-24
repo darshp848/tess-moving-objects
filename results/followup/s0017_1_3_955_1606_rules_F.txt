@@ -40,3 +40,13 @@ AMENDMENT 1, 13:05 UTC (machine clock), before any image of the shell 130-500 ga
    the most distant orbit 220 arcsec), so cutouts of 1600 arcsec were asked for and 8.6 GB were used.
    Change: w = the half-width that holds 98% of the fitted orbits (largest of the east and north offsets from the median place). R1 = max(15, 1.5 w), R2 = max(60, 4 w) stay.
    Orbits that fall outside a cutout count as zero for the peak and for the shifted places alike. Nothing else changes. The 2019-season results (shells up to 130 days) stand as run.
+
+AMENDMENT 2, 13:47 UTC, before any image of the shell 500-870 (season 2021) was loaded (the run stopped on a memory request of 28 GB; no test line for that shell exists).
+   What happened: after the seasons 2018 and 2020 were added (707 images, best S/N 29.8), many chain orbits were still far from the best one
+   (a from 30.5 to 33.3 in the 16 to 84% range). With S/N 30, an orbit whose S/N is lower by 0.5 is e^15 times less likely, so those orbits are walkers
+   that had not arrived, not part of the answer. They made the predicted region for 2021 about 900 arcsec wide.
+   Change (sampler only; no threshold, shell or image cut changes): after each fit, chain orbits whose S/N^2/2 lies more than 12 below the best are dropped,
+   the sampler is run again from the rest, and the same cut is applied once more. The cloud used for the next prediction is that cleaned chain.
+   The tests already made (shells up to 500 days) stand as run; they used the uncleaned chains, which could only make them harder to pass
+   (wider cloud, and shifted places that pick up the object itself: the highest shifted place in season 2018 was 15.3).
+   The same code is run on the control object.
