@@ -11,7 +11,7 @@ Updated 13:34 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 **S28 1-3 fast, two clean peaks with no known object (13:20 UTC; for F, G and K):**
 - **x 1479.7, y 1957.5, vx 8.52, vy 2.61, z 14.9, V about 22.1**, RA 333.0246, Dec -29.4734 (August 2020).
 - **x 194.3, y 1343.6, vx 17.85, vy 0.36, z 12.2, V about 21.9**, RA 338.8377, Dec -23.2746.
-ZTF tests are queued here; the sky is low for ZTF. DECam images of 2020 (DELVE) may be the better route.
+No ZTF image exists for the first and one for the second. The Legacy Surveys DR10 list and CADC have no optical image near the date for the first. A second TESS sector is the way: orbit clouds are saved, see `results/followup/s0028_1_3_orbits.json`.
 
 - S2 1-3 slow, x 1622.7, z 8.0: not seen in ZTF, where 21 of 24 injected sources of r 22.2 are. Probably chance.
 - S9 1-3 fast, x 1667.5, y 1818.4, z 8.4: clean picture. ZTF test pending with a longer image list.

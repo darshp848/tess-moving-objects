@@ -4,7 +4,7 @@ S=$1; end=$((SECONDS+$2)); cd "$(dirname "$0")/../.." || exit 1; touch $S/vetted
 while [ $SECONDS -lt $end ]; do
   for n in $(grep -oE 'done s[0-9_]+' $S/part.log | cut -d' ' -f2); do
     grep -qx $n $S/vetted && continue
-    echo "== $n"; grep -A12 "done $n" $S/part.log | grep -E 'FIELD|PEAK' | cut -c1-330; bash tools/b/vet_field.sh $n $S/lead $S/D/tools/d /home/user/tess_cache/D; echo $n >> $S/vetted; new=1
+    echo "== $n"; grep -A12 "done $n" $S/part.log | grep -E 'FIELD' | cut -c1-330; bash tools/b/vet_field.sh $n $S/lead $S/D/tools/d /home/user/tess_cache/D | awk '{split($0,a,"z "); z=a[2]+0} z>=7.5 || /MATCH/' | cut -c1-260; echo $n >> $S/vetted; new=1
   done
   if [ "$new" ]; then
     python3 - "$(date -u +%H:%M)" <<'P'
