@@ -25,8 +25,8 @@ for q,(i,(r0,d0)) in zip(ax,I.items()):
     # the bright star next to it: centre from a fit, then subtract the image turned by 180 degrees about that centre
     from scipy.ndimage import map_coordinates
     sg=np.median(L[ok,4]); T=M[1:].T; st=((215.68735562-r0)*cd*3600,(-25.41076982-d0)*3600); c=np.linalg.solve(T,np.array(st)-M[0])+600; X=gf(a,c[0],c[1]); med=np.median(a); yy,xx=np.mgrid[int(X[1])-45:int(X[1])+46,int(X[0])-45:int(X[0])+46]; cut=a[yy,xx]-med; best=None
-    for dx in np.arange(-.6,.61,.1):
-        for dy in np.arange(-.6,.61,.1):
+    for dx in np.arange(-.6,.61,.2):
+        for dy in np.arange(-.6,.61,.2):
             r=map_coordinates(a,[2*(X[1]+dy)-yy,2*(X[0]+dx)-xx],order=3)-med; rr=np.hypot(xx-X[0],yy-X[1]); q0=np.sum(((cut-r)**2)[rr<14])
             if best is None or q0<best[0]: best=(q0,dx,dy,r)
     D2=cut-best[3]; s=gaussian_filter(D2,sg); no=1.48*np.median(abs(s-np.median(s))); rr=np.hypot(xx-X[0],yy-X[1]); E=lambda x,y: np.array([1,x-600,y-600])@M; pr=np.linalg.solve(T,-M[0])+600; near=(np.hypot(xx-pr[0],yy-pr[1])*.186<20)&(rr>17); k=np.argmax(np.where(near,s,-1e9)); py,px=np.unravel_index(k,s.shape)

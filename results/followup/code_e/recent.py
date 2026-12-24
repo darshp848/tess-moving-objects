@@ -1,0 +1,10 @@
+"""Known objects with short recent arcs: compare places in the years they were observed (2025, 2026), not in the TESS year. Lesson from p4 = 2025 MT437."""
+import sys, json, numpy as np
+sys.path.insert(0, '/root/work/fu13'); import p4w, nbody
+from search import orbit, known
+z = np.load('/root/work/kd/objects.npz'); D = np.load('/root/work/kd/states.npy', mmap_mode='r'); d = np.flatnonzero((z['a'] > 5.5) | (z['a'] < 0))
+for k, o in (('p1', 'p1obs5'), ('p2', 'p2obs6'), ('p3', 'p3obs3'), ('q1', 'q1obs'), ('p4', None)):
+    f = p4w.orb('p4fin') if k == 'p4' else nbody.nfit(k, json.load(open(f'/root/work/fu13/{o}.json'))); S = orbit.pack(f['fr'], nbody.draws(f, 500), np.zeros(1)); O = orbit.Orbits(S['bary'], S['jd'], S['jd'].min() - 3, 2461330)
+    for t in (2458850, 2459400, 2460150, 2460850, 2460880, 2461120, 2461200, 2461300):
+        ob = known.eph()[0, 3].compute(t) / known.AU + known.eph()[3, 399].compute(t) / known.AU; v, dl, r = O.seen(t, ob); ra, de = known.unit2sky(v); cd = np.cos(np.radians(de[0])); W = lambda a: (a - ra[0] + 180) % 360 - 180; X = np.array([W(ra) * cd, de - de[0]]) * 3600; V = np.cov(X) + 100 * np.eye(2); n = int(np.argmin(abs(z['tj'] - t))); Y = np.array(D[n][d], float); dt = t - z['tj'][n]; q = Y[:, :3] + Y[:, 3:] * dt - orbit.GM * Y[:, :3] / np.linalg.norm(Y[:, :3], axis=1)[:, None]**3 * dt**2 / 2; w = q + known.sun_state(t)[0][0] - ob; w = w - Y[:, 3:] * (np.linalg.norm(w, axis=1) / orbit.C)[:, None]; R, E = known.unit2sky((w / np.linalg.norm(w, axis=1)[:, None]).T); x = np.array([W(R) * cd, E - de[0]]) * 3600; c = np.einsum('in,ij,jn->n', x, np.linalg.inv(V), x); rr = np.linalg.norm(q, axis=1); ok = (abs(np.log(rr / r[0])) < .25) & (np.hypot(*x) < 25 * 3600); c = np.where(ok, c, 1e9); j = np.argsort(c)[:3]; e = np.sqrt(np.linalg.eigvalsh(V))
+        print(k, t, 'RA %.3f Dec %.3f err %.0f x %.0f' % (ra[0], de[0], e[1], e[0]), [(str(z['name'][d[i]]), 'chi2 %.0f' % c[i], '%.2f deg' % (np.hypot(*x[:, i]) / 3600), str(z['arc'][d[i]])) for i in j if c[i] < 400])

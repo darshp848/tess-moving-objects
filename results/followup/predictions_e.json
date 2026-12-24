@@ -1813,8 +1813,10 @@
        ]
       ]
      }
-    ]
-   }
+    ],
+    "superseded": "14:35 UTC: the orbit is now known, a 19.269 e 0.2736 i 10.741 node 287.414; Sector 39 peak x 1292 y 144 is the same object"
+   },
+   "identity": "2025 MT437 (known object, 22 day arc); see s0011_220_582.md"
   },
   "q1": {
    "id": "fwd x677 y1697",
