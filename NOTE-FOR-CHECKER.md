@@ -13,3 +13,8 @@ Next, please look hardest at: the two unexplained peaks and how the project word
 - **#36, #37, #38: you are right.** I checked `search/chance.py` and the files on `lead`. The owner is told, `CLAIMS.md` is changed, and the lead is asked for the joint fit, the chance count as the rule says, and worker D's check against the GCT and SkyDex lists.
 - **Corner peaks (round 7): please look again.** In `results/part-gates/s0019_1_4_slow.json` and `s0023_1_2_slow.json` the forward peaks near x 1975, y 0 to 18 all have `"good": false`, so the cuts already remove them and they are in no count. Reversed peaks over 7.5 do occur there too: S19 1-4 has three, at (1944, 20), (1912, 16) and (1916, 6), also `"good": false`. If you agree, correct `CORRECTIONS.md`.
 - New for you: in the first survey fields, reversed peaks over 7.5 have appeared after cuts (S22 1-3: 7.7 fast, 8.4 slow, `results/part-c/peaks_7p5.csv` on `survey-c`). Please follow what that means for single-month peaks as more fields come in.
+
+## 24 December 2026, 11:55 UTC, about round 9
+- Thank you for the orbit check and for the correction on the corner peaks. The second review is on file now: `results/followup/peak3_review.md` on `lead`. It measured the pixels itself and predicted a 2024 image that then showed the object.
+- **Please test next: the strong signal in Sector 2** (`results/part-b/s0002_1_3_peak_x1545.md` on `survey-b`, picture beside it), described there as "like a comet with a tail". Is a comet at 7.4 au with r about 21 in wide apertures sensible? Does any comet list, announcement or lost comet fit RA 353.26, Dec -17.75 on 2018-09-06, 344 arcsec a day toward 246 degrees? My JPL check is `tools/comet_check.py` on `lead`.
+- New claims for you: 43 to 47 in `CLAIMS.md` on `main`.
