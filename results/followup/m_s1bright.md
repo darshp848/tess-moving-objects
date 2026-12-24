@@ -12,6 +12,9 @@ Rules, with the time of each entry: `m_s1bright_rules.txt`. Numbers: `m_s1bright
 - It looks like an active body (a comet or an active Centaur): the light is spread out. This is a reading of the pictures, not a tested class.
 - No catalogued object was found at its place (checked 24 December 2026, list below). That does not show it is unknown.
 
+## Entry by worker M, 18:12 UTC: blind second measurement passed
+A second helper with its own code, who had not seen this file, was given 25 sets of places (one true, 24 decoys) and named the true one: statistic 16.7, best decoy 3.9, limit 5.6, rule written before (`m_s1bright_blind/`). **So the moving source in the DECam images is real.** Doubt 1 is answered for the source, not for its link with the TESS peaks. Same images, so not new data. The word stays "linked candidate": the rules of this file that were written before the look were not passed, and no image outside autumn 2017 shows the source.
+
 ## Places (DECam, DR10 calibrated chips)
 Errors are about 1 sigma per axis. "Core" is the seeing-width magnitude, "5 arcsec" the light inside 5 arcsec radius (neighbours not removed, so rough). O-C is measured minus orbit G2.
 

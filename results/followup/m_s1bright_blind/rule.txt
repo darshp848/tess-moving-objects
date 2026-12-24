@@ -1,0 +1,31 @@
+RULE, written 2026-12-24 17:54:42 UTC, before any place of any set was looked at or measured.
+(So far done: list of exposures, start of the download of the image pieces. No pixel at a set place seen.)
+
+IMAGES. 10 science exposures (DR10 per-CCD). For each, up to 8 exposures of the same band from other dates.
+TIE. Own fit (shift + linear) of every image to DR10 catalogue stars (Gaia positions moved to the date where given).
+FLUX MAPS. Sky removed on a 64 pixel mesh. Star shape measured from stars in each image. PSF-flux map by matched filter.
+FIXED SOURCES. Median of the PSF-flux maps of the other nights, put on the same flux scale, is subtracted.
+  A pixel is masked if the fixed light there would give S/N > 3.5 in the science image, or if it is near a bright star,
+  or has no data. S/N maps are rescaled so that unmasked pixels have robust rms 1.
+STATISTIC A (point-like). For one set and one common shift: S = sum(clip(S/N_i,-2,+6)) / sqrt(n), over the n unmasked images.
+  At least 6 of 10 images must be unmasked. A = largest S over common shifts within 3.0 arcsec (grid 0.25 arcsec).
+STATISTIC B (spread out). The same with S/N of the light in an aperture of 5 arcsec diameter on the
+  science image minus the median of the other nights.
+BACKGROUND. (1) the 24 other sets. (2) whole path moved by random offsets, at least 8 arcsec from every set.
+  (3) each image moved by its own random offset (scrambled), at least 8 arcsec from every set place. At least 2000 trials each.
+PASS. A set passes if, for A or for B, all of these hold:
+  a. fewer than 1 in 1000 trials of (2) and of (3) reach its value (0.05 / 25 sets / 2 statistics);
+  b. it is the largest of the 25 sets;
+  c. at least half of its unmasked images have S/N >= 2 at the common shift.
+  If more than one set satisfies a and c, all are reported and none is called the answer without further checks.
+CONTROL. Two paths of my own, made with random offsets (seed 20) at least 8 arcsec from every set, get planted stars
+  of S/N 6 per image in the raw science pixels before sky removal, with a random constant error up to 2 arcsec per axis
+  and sub-pixel places. Both must pass a and c in the same code. If not, a "none" result has no value.
+  Extra: 40 planted paths at S/N 3, 4, 6 per image, point-like and spread out (FWHM 3 arcsec), for the find rate.
+LATER CHANGES to this rule are written below with time and reason.
+CONTROL RUN DONE 18:06:32 UTC: both control paths found (A 16.5 and 14.6, limit 5.56). Limits fixed: A 5.56, B 5.73. Sets measured after this line.
+SETS MEASURED 18:06:38 UTC. Set 11 meets a, b, c in A and B. No change to the rule.
+ADDED AFTER THE SETS WERE MEASURED (18:11 UTC). The rule and its limits were not changed. Extra tests only:
+  free-peak background (each image takes its own best peak), orbit through the measured places, places again after
+  the fixed light was removed, sector test of the spread-out light. Before the sets were measured the least number of
+  tie stars was lowered from 8 to 5 (seen on the tie only).
