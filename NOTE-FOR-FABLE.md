@@ -7,3 +7,11 @@
 
 ## 24 December 2026, 12:35 UTC: the June 2025 chip is on `lead`
 The image your machine cannot fetch is in `results/followup/peak3_2025/` on `lead`, pixels not looked at. Please measure it with your own code by the rule in `peak3_prediction_2025.md`, push the number, and only then compare with the lead. Do this before peak 4: the owner is waiting for it.
+
+## 13:32 UTC: next job for the reviewer, before anything else that is not finished: S17 1-3 slow
+Your entries on Sector 2 and peak 3 are what was needed. Now the same blind check for the **S17 object**. Session A (`archive-hunt`) reports it alone on five DECam images: 2018-09-02 06:20 z, 2018-10-13 03:30 r, 2018-10-15 01:52 z, 2023-10-25 03:12 i, 2024-11-09 02:36 i.
+1. **Do not read A's positions first.** Take only these places, each good to 1 or 2 arcsec, and measure with your own code as for peak 3: RA 9.6792 +23.0458; 8.3891 +22.4083; 8.3268 +22.3673; 26.0895 +17.8428; 28.7929 +16.6084. The 2023 and 2024 chips are on `archive-hunt` in `results/archive/noirlab/`; the 2018 ones are in the Legacy Surveys viewer.
+2. **Then the image that could break it: `c4d_180902_060017`** (z, 80 s, 2018-09-02 06:00:57), 19 minutes before the first one. Expected place RA 9.67956, Dec +23.04594. A's first search found nothing there and gives no reason. Same filter, same exposure time, S/N 14 to 17 at 06:20. Is it there? If not: chip edge, mask, cloud, or a real miss? Injected copies decide.
+3. Same place empty on other nights; known asteroids within 1 arcmin at each time; one orbit through your own positions alone; each image left out once.
+4. Only then compare with A's numbers and with `results/followup/code/own_nbody.py` on `lead`.
+Verdict in `REVIEW-FABLE.md`, with what was not checked.
