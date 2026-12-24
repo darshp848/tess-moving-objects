@@ -1,0 +1,23 @@
+sector 100 controls measured 237s
+sector 101 controls measured 460s
+injection 0.2 joint 4.83 err px 0.36
+injection 0.2 joint 5.89 err px 0.0
+injection 0.2 joint 6.35 err px 0.24
+injection 0.2 joint 6.03 err px 0.0
+injection 0.2 joint 5.34 err px 1.09
+injection 0.2 joint 4.73 err px 0.0
+injection 0.2 joint 4.65 err px 14.51
+injection 0.2 joint 6.28 err px 0.17
+injection 0.2 joint 7.72 err px 0.0
+injection 0.2 joint 6.27 err px 0.0
+injection 0.15 joint 3.87 err px 1.06
+injection 0.15 joint 5.67 err px 1.95
+injection 0.15 joint 3.42 err px 1.4
+injection 0.15 joint 4.3 err px 0.95
+injection 0.15 joint 4.81 err px 1.47
+injection 0.15 joint 6.02 err px 1.13
+injection 0.15 joint 4.72 err px 1.98
+injection 0.15 joint 6.43 err px 1.41
+injection 0.15 joint 4.66 err px 0.3
+injection 0.15 joint 6.99 err px 0.0
+{'z_joint': 4.256672184921343, 'flux': 0.08257935219876793, 'z100': 3.9131277858565743, 'z101': 2.0803089225646936, 'spreads': {'100': 1.4516469580642852, '101': 1.3467983938182368}, 'chance_share': 0.03, 'chance_max': 5.1530959006797055, 'chance_median': 3.0226988431396196, 'found_020': 7, 'found_015': 4}
