@@ -1,0 +1,56 @@
+load s0100_1_2 16:02:30
+injected 100 target box x 934.1571982886182 1195.3150734807318 y 124.60079661221835 319.1430403472159
+integrating 1507654 orbits to sectors 92-104
+  integration took 29 s
+  4590 coarse, 839 near the chip, 98 go to Horizons, 31 s
+  Horizons done, 34 s
+  own orbit minus JPL, px: median 0.002, 90% 0.009, over 1 px: [('2014 EU240', 490.3)]
+  631 objects, 0.32 MB, 35 s: /home/user/tess-moving-objects/known/s0100_c1_ccd2.json
+known asteroids masked: 54
+clean fast row 0 35s
+clean fast row 128 35s
+clean fast row 256 35s
+clean fast row 384 36s
+clean fast row 512 70s
+clean fast row 640 70s
+clean fast row 768 75s
+clean fast row 896 75s
+clean fast row 1024 99s
+clean fast row 1152 105s
+clean fast row 1280 105s
+clean fast row 1408 107s
+clean fast row 1536 133s
+clean fast row 1664 134s
+clean fast row 1792 140s
+clean fast row 1920 140s
+cleaned s0100_1_2 16:22:07
+load s0101_1_4 16:22:07
+injected 101 target box x 1743.5353545562405 2054.510140723614 y 833.2320767086429 1026.9627983792968
+  5747 coarse, 971 near the chip, 39 go to Horizons, 1 s
+  Horizons done, 4 s
+  own orbit minus JPL, px: median 0.003, 90% 0.144, over 1 px: [('2014 EU240', 460.4)]
+  665 objects, 0.25 MB, 4 s: /home/user/tess-moving-objects/known/s0101_c1_ccd4.json
+known asteroids masked: 98
+clean fast row 0 35s
+clean fast row 128 40s
+clean fast row 256 41s
+clean fast row 384 44s
+clean fast row 512 68s
+clean fast row 640 76s
+clean fast row 768 79s
+clean fast row 896 82s
+clean fast row 1024 105s
+clean fast row 1152 115s
+clean fast row 1280 121s
+clean fast row 1408 123s
+clean fast row 1536 139s
+clean fast row 1664 146s
+clean fast row 1792 152s
+clean fast row 1920 152s
+cleaned s0101_1_4 16:39:09
+Traceback (most recent call last):
+  File "/home/user/tess-moving-objects/results/followup/code/s11/third_test.py", line 10, in <module>
+    J = V1 if MODE == 'v1' else json.load(open(R / 's11_third_orbit.json'))[dict(may='TESS and DECam', feb='TESS, May 2018 and February 2019')[MODE]]; EP = 2458610.238185893
+                                                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'test'
+THIRDEND

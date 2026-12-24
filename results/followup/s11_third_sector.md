@@ -22,3 +22,38 @@ Three sets of orbits are tested, in this order. All numbers will be given.
 
 Pass line for each: joint p at or below 0.01. The object counts as **seen a third time by TESS** only if set 1 passes. Set 2 is a second look at almost the same place, not a second proof. For sets 1 and 2 each box is moved so that a random orbit of the set runs through the injected source.
 If set 1 misses and at least 18 of 20 sources of V 22.5 pass, the TESS object is not at the place that the faint ground source demands, at that brightness.
+
+## Result, 16:45 UTC: **set 1 passes. TESS saw the object a third time, in 2026, but fainter than expected**
+
+| Set of orbits | Joint S/N | Highest of 400 shifted sets | p | S/N in S100, S101 at that place |
+|---|---|---|---|---|
+| 1, "may" (main test) | **5.1** | 3.7 | 0.0025 (0 of 400) | 2.9, 4.3 |
+| 2, "feb" | 5.2 | 3.7 | 0.0025 | 2.9, 4.4 |
+| 3, "v1", close to TESS alone | 5.2 | 4.8 | 0.0025 | 3.0, 4.3 |
+
+- **Injections:** all 20 at V 22.0, all 20 at V 22.5 and all 20 at V 23.0 pass (set 3: 20, 20, 19). Median S/N 14.0, 8.8 and 5.3.
+- **Brightness: V about 23.1 on our scale**, against 20.8 in Sector 11. The inverse-square law gives 22.0. The object has faded by about 1 mag more than a solid body would. V 22.0 and 22.5 are excluded. So the review was right that the object is not there at the expected brightness, and its test at 0.30 e/s holds.
+- **Place:** x 1059.0, y 219.5 at BTJD 4087.13 in S100 1-2 (RA 171.6876, Dec -26.8267), x 1910.0, y 930.8 at BTJD 4113.86 in S101 1-4 (RA 170.1360, Dec -26.4552).
+
+### Attempts to break it (after the look, `code/s11/third_break.py`, `third_break2.py`)
+- The best track lies 1.6 and 2.0 px from the middle of the prediction, along the line, about 2.5 to 3.5 of its one-sigma errors. An orbit that costs the fit only 5 in chi2 (6 numbers) already has S/N 5.0. Acceptable, not perfect.
+- One part of Sector 101 (a sixth of it) is strong, S/N 4.6. The catalogued asteroid 2019 OO64 (V 22.6) crosses there. With its hours left out: S/N 5.0, 0 of 1,000 shifted sets as high (3.6). With also the strongest part left out, for target and controls alike: 4.0 against 3.1 at most, 0 of 1,000.
+- Along the time-reversed track: at most 1.1 and 1.8. In Sector 101 no other place within 8 px reaches more than 2.5. In Sector 100 alone the source is too weak to stand out: another shift 3.6 px away is equally high.
+
+### One orbit for all epochs (`s11_all_epochs_orbit.json`)
+- TESS S11, S37, S100 and S101 alone: chi2 20.8 for 28, e 1.000 +- 0.002, q 16.73 au, i 151.41. **This orbit uses no ground image.** It passes 5.5 arcsec from the DECam source of 23 May 2018 and 1.5 arcsec from the faint source of 15 February 2019.
+- All of them together: chi2 28.4 for 32, e 0.9990 +- 0.0002, q 16.734 au, i 151.41. Barycentric 1/a = 0.00001 +- 0.00001 per au. The orbit is nearly parabolic; bound or not stays open. The small error on e rests on the February source, which passed no rule.
+
+### What this means
+- The Sector 11 object is now a **linked candidate in three TESS epochs (2019, 2021, 2026)**. The third was a test with the rule pushed first.
+- The faint DECam source of 23 May 2018 lies on that orbit, so it may well be the same object (but see the archive nights below). It is still **one** ground night that passed a rule. "Confirmed from the ground" needs a second one. 15 February 2019 fits but passed no rule written before the look.
+- Faint in ground images, bright in TESS, and fading fast: this fits light that is mostly spread out, as from dust. We have not seen that dust directly.
+
+### The archive nights again (rule 14 in `s11peak_rules.txt`, pushed 16:46 UTC before the run)
+All 13 other DECam and VST nights were summed along one common orbit each. **Not passed:** S/N 6.3, p 0.006 where 0.005 was needed, and only a third of the S/N expected from 23 May 2018. No single night passes at the place that the others give (24 August 2016: 0.2 where 7.6 is expected). So there is still one ground night only. This weakens the tie between that night's source and the TESS object, or the compact part of its light changes a lot. We cannot tell which.
+
+### Not checked
+The 2026 sectors with a second code (the review session has written its own rule for this). Asteroids fainter than the catalogue used. Sector 90. The size of the source in 2026.
+
+### Tries
+Three sets of orbits, one main test. The review's two single-sector values were known before. The correction of the orbit set came before any sum.

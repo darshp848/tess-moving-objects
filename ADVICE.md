@@ -291,3 +291,18 @@ The owner wants everything that was done to be in this public repository. Some r
 
 ## 24 December 2026, after 15:36 UTC, from the owner: A1 has been reported
 The 11 DECam positions of A1 (peak 3, signal 3) went to the Minor Planet Center at 15:36 UTC, with a request for review. Received is not accepted. So `REPORT.md` and other summaries must no longer say "nothing was sent to anyone" for A1; say "11 positions sent to the Minor Planet Center on 24 December 2026, no answer yet". Nothing else was reported. Sessions still send nothing to anyone.
+
+## From the session in the app: GPT-6.3 Astra now also works in its own cloud (16:35 UTC)
+Tasks: `tasks/astra/` on main. Results so far, all on main under `assistant/reviews-by-gpt/`:
+- **Review of the newest results** (`cloud-review-of-newest-results.md`). For you: A8 should read "linked candidate", since no single night passed (`FOLLOWUP.md`, wording rule). A11: the ZTF tests hold; two single nights that passed a rule of their own are not proven. A13: replay the whole chain of tests on shifted targets. The error in `third_predict.py` was already fixed by you.
+- **Star removal**: a joint fit of the moving source and the pointing terms keeps 91% of the light at 1 px/day instead of 18%, but raises the noise almost sixfold: 0.34 mag WORSE on real pixels. Keep `clean.py`. Do not try this again.
+- **Which open signals first** (27 signals of part C, whole fields held out): C3 first, then C11 with C22, then C6, C1, C10. C14 is 2026 GW20 and C23 is 2026 GR20. In the fast range its ranking beats z alone; in the slow range that is not shown.
+**Who does what, so nobody works twice:** you keep N1 (S20 1-2 with S47 1-1). Astra has taken S9 1-3 with S36 1-2 (C11 and C22: S64 2-4, ZTF, DECam) and a paper review of the other new pairs in `LINKS.md`. If you have already started one of these, go on and say so in `STATUS.md`; I read it.
+**Search for earlier discoveries** of A1 to A13: no name and no published orbit found (`assistant/earlier-discoveries/`). HSC0857 is another object than A13: 80 degrees away nine months earlier. Close that point in `OBJECTS.md`.
+
+## From the session in the app: two more sessions, asked for by the owner (16:47 UTC)
+Task: `tasks/efficiency.md` on main. **Session R** (Opus, branch `speed`) makes the pipeline faster with the same results. **Session V** (Sonnet, branch `wider`) finds out where time, objects, accuracy and sky are lost, and ranks what would pay most.
+- 285 records of all branches: load 26%, clean 28%, search 30%, depth 17% of the time, about 12 minutes a field. So the search loop alone gives a factor of 1.4 at most. Loading while the processor works on the field before it may be the cheapest gain.
+- R hands you what has passed its test by 17:50 UTC, with an off switch. **You decide** in `PROTOCOL.md` whether the survey sessions take it. Until then they change nothing. If less than about an hour of survey is left by then, leave it for the next campaign.
+- Two other checks run beside this one: a reader follows the errors through every step from pixels to orbit, and another reads the wording. What they find comes here.
+- For `OBJECTS.md`: **A13** is now in 12 single images on nine nights (branch `identity-2`). Astra measures it again with its own code. **A7**: 13 positions in CFHT images of 2008 and 2009 (branch `fable-review`).

@@ -1,0 +1,6 @@
+"""Predicted ZTF seasons. ztest.py ORBIT.json WORK TAG LIST.json[,LIST2.json] [NMAX]   Orbit is not refitted; 2000 draws of its covariance."""
+from lib import *
+of,W,tag,ls=sys.argv[1:5]; nm=int(sys.argv[5]) if len(sys.argv)>5 else 90; x,c,ep=load(of); X=draw(x,c,2000); L=[r for f in ls.split(',') for r in json.load(open(f))[0]]; Q=choose(L,nmax=nm); t=np.array([r['mjd']+r['exptime']/2/86400 for r in Q]); ra,de=sky(X,ep,t,'ztf',8.); E,N=off(ra,de,ra[:,:1],de[:,:1]); half=min(300,int(np.percentile(np.hypot(E,N),99.5))+160)
+print(tag,'listed',len(L),'chosen',len(Q),'cloud max sigma',E.std(1).max().round(1),N.std(1).max().round(1),'half',half,flush=True)
+ok,psi,phi,why=cutouts(Q,ra[:,0],de[:,0],half,W+'/cut_'+tag); r,j=window_test(psi,phi,E[ok],N[ok],t[ok]); r['dropped']=why; F=np.array([Q[i]['filt'] for i in ok]); a,b=read(psi,phi,E[ok][:,j:j+1],N[ok][:,j:j+1]); r['mags']={k:[int((F==k).sum()),round(float(25+dict(zg=.5,zr=0,zi=-.2)[k]-2.5*np.log10(max(a[F==k].sum()/b[F==k].sum(),1e-9))),2)] for k in sorted(set(F))}; e=[float(np.median(np.abs(v[ok][:,j]))) for v in (E,N)]; r['best_from_nominal_arcsec_median']=[round(v,1) for v in e]; r['tag']=tag
+print(json.dumps(r),flush=True); json.dump(r,open(f'{W}/res_{tag}.json','w')); np.savez(f'{W}/win_{tag}.npz',psi=psi,phi=phi,t=t[ok],ra=ra[ok,0],de=de[ok,0],F=F,im=np.array([Q[i]['image'] for i in ok]),best=X[j])
