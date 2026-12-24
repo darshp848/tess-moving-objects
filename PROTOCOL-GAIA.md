@@ -38,3 +38,5 @@ Why: a Fable review found that synthetic rows were judged against too low a back
 - The rules for acceptance stay as in entry 2 (5 visits, 8 detections, 60 days, chi2 < 1.8, score 20, left-out visits within 4.5 standard errors, 5.5 to 30 au, bound). The five control skies decide whether the score limit must go up.
 
 **Note to entry 3, 13:10 UTC:** for lack of time the control skies 60, 120, 240 and 300 run on every second window in the shares of A and B, and on all windows in C's share. Counts are scaled by the number of windows. Control sky 180 runs on all windows. C's first full control sky (10 windows): 1,958 links, 16 with 5 visits, best score of those 13.7, none passes.
+
+**Note to entry 3, 14:20 UTC, before any track of the final run was looked at:** `extend.py` takes only links with 5 or more visits in their window, or with 4 visits and a score of at least 10. Links with 4 visits and less are nearly all chance (thousands on each sky) and would take hours to follow. The same cut holds for the control skies and the synthetic objects, so its cost is in the completeness.

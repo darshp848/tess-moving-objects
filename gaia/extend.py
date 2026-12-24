@@ -197,7 +197,9 @@ def main():
     D, TR, OUT = sys.argv[1:4]; phase = float(sys.argv[4]) if len(sys.argv) > 4 else 0.; idx = sys.argv[5] if len(sys.argv) > 5 else "idx"; w = int(sys.argv[6]) if len(sys.argv) > 6 else 3; J = []; seen = {}
     for f in [f for q in TR.split(",") for f in sorted(glob.glob(q+"/tracks_*.npz"))]:
         z = np.load(f); tid = z["tid"]; n = z["n"]; p = z["p"]; t0 = z["t0"]; v = z["s"]
-        for i in range(len(n)): t = tid[i]; J.append((t[t > 0], p[i], t0[i], float(v[i])))
+        for i in range(len(n)):
+            if v[i] < 10 and z["v"][i] < 5: continue    # 4 visits and a low score: nearly all are chance links
+            t = tid[i]; J.append((t[t > 0], p[i], t0[i], float(v[i])))
     J.sort(key=lambda x: -len(x[0])); print(len(J), "tracks", flush=True); R = []; t = time.time(); used = {}
     with cf.ProcessPoolExecutor(w, mp_context=mp.get_context("spawn"), initializer=init, initargs=(D, phase, idx)) as e:
         for k in range(0, len(J), 200):                 # tracks already inside a followed object are skipped
