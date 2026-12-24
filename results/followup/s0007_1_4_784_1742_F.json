@@ -2852,5 +2852,123 @@
    "dec": 1.2229,
    "r": 45.33
   }
- }
+ },
+ "T6c": {
+  "target": "p2c",
+  "usable": 174,
+  "seasons": [
+   {
+    "label": "2017-18",
+    "images": 5,
+    "note": "fewer than 15 usable images, not tested"
+   },
+   {
+    "label": "2018-19",
+    "images": 56,
+    "mjd": [
+     58379.5,
+     58609.2
+    ],
+    "sn": 10.47,
+    "sn_on_F2_path_itself": 8.97,
+    "best_orbit_offset_arcsec": [
+     -1.7,
+     1.2
+    ],
+    "widest_offset_arcsec": 14.5,
+    "max_path_sigma_arcsec": 4.87,
+    "shifted_n": 200,
+    "shift_range_arcsec": [
+     22.5,
+     55
+    ],
+    "shifted_median": 3.05,
+    "shifted_max": 5.09,
+    "p": 0.005,
+    "by_filter_n_sn_mag": {
+     "zg": [
+      21,
+      5.5,
+      22.55
+     ],
+     "zr": [
+      35,
+      8.9,
+      22.15
+     ]
+    },
+    "passes": true
+   },
+   {
+    "label": "2019-20",
+    "images": 10,
+    "note": "fewer than 15 usable images, not tested"
+   },
+   {
+    "label": "2020-21",
+    "images": 103,
+    "mjd": [
+     59129.5,
+     59292.2
+    ],
+    "sn": 16.27,
+    "sn_on_F2_path_itself": 13.6,
+    "best_orbit_offset_arcsec": [
+     2.1,
+     -1.6
+    ],
+    "widest_offset_arcsec": 17.8,
+    "max_path_sigma_arcsec": 6.18,
+    "shifted_n": 200,
+    "shift_range_arcsec": [
+     25.8,
+     55
+    ],
+    "shifted_median": 3.29,
+    "shifted_max": 5.14,
+    "p": 0.005,
+    "by_filter_n_sn_mag": {
+     "zg": [
+      42,
+      7.3,
+      22.78
+     ],
+     "zr": [
+      54,
+      14.3,
+      22.04
+     ],
+     "zi": [
+      7,
+      3.3,
+      22.23
+     ]
+    },
+    "passes": true
+   }
+  ]
+ },
+ "ztf_splits_on_G_path": {
+  "p2_odd": {
+   "images": 23,
+   "sn": 7.4,
+   "share_positive": 1.0
+  },
+  "p2_even": {
+   "images": 24,
+   "sn": 6.8,
+   "share_positive": 0.96
+  },
+  "p2c_odd": {
+   "images": 87,
+   "sn": 12.6,
+   "share_positive": 0.82
+  },
+  "p2c_even": {
+   "images": 87,
+   "sn": 11.3,
+   "share_positive": 0.87
+  }
+ },
+ "jpl_sb_ident": {}
 }
