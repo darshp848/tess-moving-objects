@@ -279,3 +279,10 @@ PEAK 4 WITH THE STARS SUBTRACTED (second method, same images), rule written 14:4
    - Single images: S/N 5 or more with at most 2 of 1000 shifted places as good.
   Expected S/N: as in p4_ps1_nights.json, 1.6 to 4.7 a night. All 31 nights are reported.
   Test of the method before the object is looked at: copies of the object (r 22.35) added at 100 blank places of the warps of two nights must come back with the right brightness (within 10% on average) and S/N.
+  Method test (14:46:42 UTC): 513 copies in four warps of 2012-11-12 (g) and 2014-01-06 (r) come back at 0.92 to 1.01 of their brightness; scatter 0.94 to 1.10 of the calculated noise: pass. (Two earlier runs of the test had errors in the program: a missing map, and the brightest nearby pixel in place of the true place.)
+
+PEAK 4, THE NIGHTS THAT DID NOT PASS, TOGETHER (extra check, thought of after the second-method results were seen; written 14:58:16 UTC, before it was calculated)
+  Why: the nights that passed were chosen because they were high, so noise helped them. The nights that did not pass have no such help.
+  How: the star-subtracted maps of the usable Pan-STARRS nights that did not pass are added with the weights expected for r 22.35, each centred on the place from peak4_orbit3.json (which has none of these nights in it).
+  Value read at the exact place, no search. The same sum at 1000 shifted places (same shift on all nights).
+  Expected: S/N near sqrt(sum of expected S/N squared) and brightness 1.0 if the object is real and r 22.35 is right; 0 if not. It is a stack of many nights, so it gives no position.
