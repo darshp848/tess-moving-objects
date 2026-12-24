@@ -1,9 +1,10 @@
-"""Pairs of detections of one visit (1.776, 4.228 or 6.004 h apart) that fit a bound object at 5.5 to 30 au.
-usage: pairs.py DIR [WORKERS]  -> DIR/pairs/revNNNNN.npz : a, b (transit ids), index of each in its folder file"""
+"""Pairs of detections of one visit (1.776 or 4.228 h apart) that fit a bound object at 5.5 to 30 au.
+usage: pairs.py DIR [WORKERS] [PHASE] [SUBDIR] [RED]  -> DIR/pairs/revNNNNN.npz : a, b (transit ids), index of each in its folder file"""
 import sys, os, numpy as np, numba as nb, math, concurrent.futures as cf, multiprocessing as mp, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geom as M
-SPACING = np.array([[1.7754, 1.7770], [4.2264, 4.2289], [6.0025, 6.0053]]) / 24
+SPACING = np.array([[1.7754, 1.7770], [4.2264, 4.2289]]) / 24   # 6 h pairs: 5% of the real ones, most of the false ones
+CAP = 150             # pairs kept in one 0.84 sq deg cell and folder: those with the brightest faint member
 RMIN, RMAX = 5.3, 31.0; DG = 0.6; TOL = 0.35 / M.AS       # allowance for the two position errors
 RGRID = 1/np.linspace(1/RMIN, 1/RMAX, 25)
 @nb.njit(cache=True, fastmath=True)
@@ -31,25 +32,36 @@ def find(t, u, g, G, n1, SP, RG, dg, tol):
                 if abs(g[i]-g[j]) > dg: continue
                 if allowed(u[i], u[j], G[i], G[j], t[j]-t[i], RG, tol): ia.append(i); ib.append(j)
     return np.array(ia, np.int64), np.array(ib, np.int64)
+def cap(i, j, ra, dec, g):
+    """Local magnitude limit: at most CAP pairs a cell. Returns the pairs kept, and cells with their limit in raw g."""
+    import healpy as hp
+    if len(i) == 0: return i, j, i, i
+    px = hp.ang2pix(64, ra[i].astype(float), dec[i].astype(float), nest=True, lonlat=True); f = np.minimum(g[i], g[j])
+    o = np.lexsort((-f.astype(int), px)); q = px[o]; st = np.r_[0, np.flatnonzero(np.diff(q)) + 1]; n = np.diff(np.r_[st, len(q)])
+    rank = np.arange(len(q)) - np.repeat(st, n); k = rank < CAP; full = n > CAP
+    return i[o[k]], j[o[k]], q[st[full]].astype(np.int32), f[o[st[full] + CAP]].astype(np.int16)
 def load(f):
     z = np.load(f); return z["tid"], z["ra"], z["dec"], z["g"]
 def one(a):
-    f, nxt, out, sign = a
+    f, nxt, out, phase = a
     if os.path.exists(out): return None
     tid, ra, dec, g = load(f); n1 = len(tid)
     if nxt:
         x = load(nxt); k = (x[0] >> 17)*2.048e-4 < (tid[-1] >> 17)*2.048e-4 + 6.1*3600
         tid, ra, dec, g = (np.concatenate([p, q[k]]) for p, q in zip((tid, ra, dec, g), x))
-    t = M.tid_time(tid); i, j = find(t, M.unit(ra, dec), g/64., M.gaia_pos(t, sign), n1, SPACING, RGRID, DG, TOL)
-    np.savez(out + ".tmp.npz", a=tid[i], b=tid[j], ra=np.c_[ra[i], ra[j]], dec=np.c_[dec[i], dec[j]], g=np.c_[g[i], g[j]]); os.replace(out + ".tmp.npz", out)
+    t = M.tid_time(tid); i, j = find(t, M.unit(ra, dec), g/64., M.gaia_pos(t, phase), n1, SPACING, RGRID, DG, TOL)
+    i, j, cell, lim = cap(i, j, ra, dec, g)
+    np.savez(out + ".tmp.npz", capcell=cell, caplim=lim, a=tid[i], b=tid[j], ra=np.c_[ra[i], ra[j]], dec=np.c_[dec[i], dec[j]], g=np.c_[g[i], g[j]]); os.replace(out + ".tmp.npz", out)
     return n1, len(i)
-def main(D, w=4, sign=1.0, sub="pairs", red="red"):
+def main(D, w=4, phase=0.0, sub="pairs", red="red"):
     F = sorted(glob.glob(f"{D}/{red}/rev?????.npz")); os.makedirs(f"{D}/{sub}", exist_ok=True); n = m = 0
     num = [int(f[-9:-4]) for f in F]
-    J = [(f, F[k+1] if k+1 < len(F) and num[k+1]-num[k] <= 4 else None, f"{D}/{sub}/" + os.path.basename(f), sign) for k, f in enumerate(F)]
+    J = [(f, F[k+1] if k+1 < len(F) and num[k+1]-num[k] <= 4 else None, f"{D}/{sub}/" + os.path.basename(f), phase) for k, f in enumerate(F)]
     with cf.ProcessPoolExecutor(w, mp_context=mp.get_context("spawn")) as e:
         for k, r in enumerate(e.map(one, J, chunksize=2)):
             if r: n += r[0]; m += r[1]
             if k % 100 == 0: print(k, len(J), n, "detections", m, "pairs", flush=True)
     print("done", n, m, flush=True)
-if __name__ == "__main__": main(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 4)
+if __name__ == "__main__":
+    a = sys.argv + [None]*5
+    main(a[1], int(a[2] or 4), float(a[3] or 0), a[4] or "pairs", a[5] or "red")

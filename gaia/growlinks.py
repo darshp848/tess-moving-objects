@@ -1,4 +1,4 @@
-"""Fit and grow the couples found by link.py. usage: growlinks.py DIR SEEDDIR OUT TA TB [WORKERS] [SIGN] [RED]
+"""Fit and grow the couples found by link.py. usage: growlinks.py DIR SEEDDIR OUT TA TB [WORKERS] [PHASE] [RED]
 Takes the seed files with window centre in [TA, TB]; writes OUT/tracks_*.npz (one row for each grown link that keeps
 at least 4 visits) with members, orbit, chi2 and score = sum of ln(1/expected chance detections) of the added rows."""
 import sys, os, numpy as np, numba as nb, glob, time, concurrent.futures as cf, multiprocessing as mp
@@ -41,9 +41,9 @@ def run(R, r0, rd0, dt, dra, ddec, dg, key, b0, tb0, nbins, gt0, gdt, gG, NXC, O
     return k
 _D = {}
 def job(a):
-    f, D, OUT, sign, red, vmin = a; out = f"{OUT}/tracks_{f[-9:-4]}.npz"
+    f, D, OUT, phase, red, vmin = a; out = f"{OUT}/tracks_{f[-9:-4]}.npz"
     if os.path.exists(out): return None
-    t = time.time(); tref = float(f[-9:-4]); d = L.Det(D, tref-L.HALF-L.REACH, tref+L.HALF+L.REACH, sign, red); z = np.load(f); o = np.argsort(d.tid); ts = d.tid[o]
+    t = time.time(); tref = float(f[-9:-4]); d = L.Det(D, tref-L.HALF-L.REACH, tref+L.HALF+L.REACH, phase, red); z = np.load(f); o = np.argsort(d.tid); ts = d.tid[o]
     R = np.stack([o[np.minimum(np.searchsorted(ts, z[k]), len(ts)-1)] for k in ("a1", "b1", "a2", "b2")], 1); n = len(R); nm = min(n, 3_000_000)+1
     O = dict(n=np.zeros(nm, np.int32), v=np.zeros(nm, np.int32), chi=np.zeros(nm), s=np.zeros(nm), p=np.zeros((nm, 6)), t0=np.zeros(nm), m=np.zeros((nm, 60), np.int64), c4=np.zeros(nm)); t1 = time.time()
     k = run(R, z["r"], z["rd"], d.t, d.ra.astype(float), d.dec.astype(float), d.g.astype(float), d.key, d.b0, d.t0, d.nb, d.gt[0], d.gt[1]-d.gt[0], d.gG, L.NXC, L.OFC, L.NC,
@@ -61,8 +61,8 @@ def job(a):
     return dict(tref=tref, seeds=n, det=len(d.t), v3=k, kept=len(keep), v=np.bincount(O["v"]).tolist(), t_load=round(t1-t, 1), t=round(time.time()-t, 1))
 def main():
     D, S, OUT = sys.argv[1:4]; ta, tb = float(sys.argv[4]), float(sys.argv[5]); w = int(sys.argv[6]) if len(sys.argv) > 6 else 3
-    sign = float(sys.argv[7]) if len(sys.argv) > 7 else 1.0; red = sys.argv[8] if len(sys.argv) > 8 else "red"; os.makedirs(OUT, exist_ok=True)
-    J = [(f, D, OUT, sign, red, 4) for f in sorted(glob.glob(S + "/seeds_?????.npz")) if ta <= float(f[-9:-4]) <= tb]
+    phase = float(sys.argv[7]) if len(sys.argv) > 7 else 0.0; red = sys.argv[8] if len(sys.argv) > 8 else "red"; os.makedirs(OUT, exist_ok=True)
+    J = [(f, D, OUT, phase, red, 4) for f in sorted(glob.glob(S + "/seeds_?????.npz")) if ta <= float(f[-9:-4]) <= tb]
     with cf.ProcessPoolExecutor(w, mp_context=mp.get_context("spawn")) as e:
         for r in e.map(job, J): print(r, flush=True)
 if __name__ == "__main__": main()
