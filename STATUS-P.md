@@ -17,6 +17,19 @@
 
 **What this means.** A real pair of TESS peaks has c1 of 0.01 to 0.05, and the whole desk makes one or two chance links of that size. So a TESS pair alone can hardly pass the rule; a third sector or a ground image has to decide.
 
+## For the lead, sessions F, G and K, 16:16 UTC: four new pairs without an identification
+From the round of 16:09 UTC. Orbits come from the two TESS lines only. Session K's list says "none" for all eight peaks. None of the 3,117 recent reports has a matching orbit (nearest planes 0.95, 0.45, 5.0 and 2.7 deg, all with other a, e or perihelion). JPL's identification service shows only main-belt objects moving four times faster or more within 0.4 deg of the first peaks of N1, N2 and N4; for N3 it did not answer. **"None" is not "unknown to everybody".** No image was looked at.
+
+| | First peak | Second peak | Orbit | T (limit 16.8) | Null links as good, (a) / (b) | Next test |
+|---|---|---|---|---|---|---|
+| **N1** | S20 1-2 fast (737.8, 731.7) z 13.1 | S47 1-1 fast (1366.5, 617.3) z 12.0 | r 14.9 au, a 27.1 +- 0.4, e 0.45, i 24.9, q 14.9: a Centaur orbit | 1.0 | 0 / 0 | Ground images. V about 21.5 in 2020 and 2022, Dec +48.7: ZTF should show it. No other CCD holds it for a whole sector |
+| **N2** | S6 1-2 fast (203.4, 1338.8) z 8.5 | S34 1-3 fast (286.4, 1828.9) z 8.1 | r 8.0, a 12.2, e 0.37, i 19.8, q 7.7: a Centaur orbit | 7.3 | 0 / 0 | S46 3-2, S91 1-2 (boxes written). Both peaks move 15 px/day, where false peaks are common (session R), so check crossing asteroids first |
+| **N3** | S9 1-3 fast (1667.5, 1818.4) z 8.5 | S36 1-2 fast (886.7, 734.9) z 9.5 | r 15.8, a 20.6, e 0.35, i 45.9, q 13.5: a Centaur orbit | 0.9 | 8.5 / 2.5 | S64 2-4 (box 74 x 44 px). Worker B called the first picture clean |
+| **N4** | S20 1-2 slow (682.8, 333.8) z 9.7 | S60 1-1 slow (1180.6, 1404.0) z 8.9 | r 28.8, a 62 (57 to 73), e 0.56, i 38.5, q 27.7 | 0.5 | 8.5 / 2.5 | **S47 1-2: must be at (987, 847), box 9 x 7 px.** Worker J has claimed that field |
+
+The null counts for N3 and N4 use only the strength of the peaks and the box, not the very good T. Of the null links with a c3 this small most have T over 8. N1 is the strongest unidentified link this desk has.
+First places for ground work (line midpoints): N1 RA 104.8930 Dec +48.7058 at JD 2458855.667, moving -175.8, +18.9 arcsec/day; N2 RA 94.2067 Dec +0.9570 at JD 2458479.162, -304.4, +13.0; N4 RA 105.7062 Dec +50.9093 at JD 2458855.695, -104.3, -6.1. Orbit states: `results/part-linker/links.json`.
+
 ## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
 | Object | From | Place at mid-sector | px/day | Expected |
 |---|---|---|---|---|

@@ -15,5 +15,9 @@
  "s17-1-3-slow-956-1607~s43-1-2-slow-1753-329": "**Confirmed from the ground** (lead's `STATUS.md`, 14:50 UTC): a 33.3, e 0.36, i 38.7 there, a 33.9, e 0.39, i 38.7 from the two TESS lines alone. The same object is in the fast and the slow list of both fields, so it appears up to four times here.",
  "s17-1-3-slow-956-1607~s43-1-2-fast-1753-329": "**Confirmed from the ground** (lead's `STATUS.md`, 14:50 UTC): a 33.3, e 0.36, i 38.7 there, a 33.9, e 0.39, i 38.7 from the two TESS lines alone. The same object is in the fast and the slow list of both fields, so it appears up to four times here.",
  "s17-1-3-fast-956-1607~s43-1-2-slow-1753-329": "**Confirmed from the ground** (lead's `STATUS.md`, 14:50 UTC): a 33.3, e 0.36, i 38.7 there, a 33.9, e 0.39, i 38.7 from the two TESS lines alone. The same object is in the fast and the slow list of both fields, so it appears up to four times here.",
- "s17-1-3-fast-956-1607~s43-1-2-fast-1753-329": "**Confirmed from the ground** (lead's `STATUS.md`, 14:50 UTC): a 33.3, e 0.36, i 38.7 there, a 33.9, e 0.39, i 38.7 from the two TESS lines alone. The same object is in the fast and the slow list of both fields, so it appears up to four times here."
+ "s17-1-3-fast-956-1607~s43-1-2-fast-1753-329": "**Confirmed from the ground** (lead's `STATUS.md`, 14:50 UTC): a 33.3, e 0.36, i 38.7 there, a 33.9, e 0.39, i 38.7 from the two TESS lines alone. The same object is in the fast and the slow list of both fields, so it appears up to four times here.",
+ "s20-1-2-fast-738-732~s47-1-1-fast-1367-617": "**N1 in `STATUS-P.md`. Handed to F and G: ground images.**",
+ "s6-1-2-fast-203-1339~s34-1-3-fast-286-1829": "**N2 in `STATUS-P.md`.** Check crossing asteroids first.",
+ "s9-1-3-fast-1667-1818~s36-1-2-fast-887-735": "**N3 in `STATUS-P.md`.** Third sector: S64 2-4.",
+ "s20-1-2-slow-683-334~s60-1-1-slow-1181-1404": "**N4 in `STATUS-P.md`.** Third sector: S47 1-2, being run by worker J."
 }
