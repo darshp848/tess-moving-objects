@@ -36,3 +36,6 @@ Injections (800): V 20 to 21.5 found 84.9% joined, 25.9% by the survey's rule.
 
 ## Entry of 16:36 UTC, 24 December 2026: two more boundaries
 The pilot's real search is done (nothing at the line). There is time for S4 and S17, chips 3 and 4, after the seven named above, same rules. Their images are not loaded yet. The false-alarm sum then covers nine added boundaries.
+
+## Entry of 17:01 UTC, 24 December 2026: known objects are cut out of the shuffled copies of S8 and S33
+Before any real search of the added boundaries. The first five copies of S8 hold a crossing peak of z 8.83 at (869, 1412). It lies on the path of the comet C/2006 S3 (S/N 95 along its catalogued path): shuffling puts pieces of one bright moving object together again. That is not a false alarm the real order can make. So the two objects named above as known answers are set to zero within 10 px of their path in the shuffled copies (not in the real data), and the five copies of S8 and S33 are made again with the same block orders. The first results are kept in `results/chip-gap/before_mask/`. Other peaks of these copies stay: 7.98 in S8 and 7.77 in S33 are not on those paths and count as false.

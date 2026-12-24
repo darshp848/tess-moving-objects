@@ -40,6 +40,20 @@ def one_chip(d, tag, which):
     shutil.copy(d / f'norm_fast{tag}.npy', d / f'norm_fast{t2}.npy'); return t2
 
 
+def path_of(d, name):
+    """Catalogued path of one object in v pixels at the bin times (NaN off the chips)."""
+    from search.load import get_wcs
+    F = stack.Field(d, 'fast'); m = F.meta; mb = json.load(open(M.ROOT / f"s{m['sector']:04}_{m['cam']}_{m['ccdb']}" / 'meta.json')); wa, wb = get_wcs(m), get_wcs(mb); out = np.full((len(F.t), 2), np.nan)
+    for k, own in ((m['ccd'], 1), (m['ccdb'], 0)):
+        for z in json.load(open(M.ROOT.parent.parent / 'known' / f"s{m['sector']:04}_c{m['cam']}_ccd{k}.json")):
+            if name not in z['name'] or len(z.get('track', [])) < 2: continue
+            A = np.array(z['track']); q = np.c_[[np.interp(F.t, A[:, 0], A[:, j], np.nan, np.nan) for j in (1, 2)]].T; ok = np.isfinite(q[:, 0]); out[ok] = q[ok] - [M.OX, 0] if own else wa.all_world2pix(wb.all_pix2world(q[ok], 0), 0, quiet=True)
+    return out
+
+
+CUTOUT = {8: 'C/2006 S3', 33: '2008 FC76'}      # known crossing objects, cut out of the shuffled copies only
+
+
 def shuffle(d, tag, seed):
     """Blocks of time in a new order; motion inside a block is kept (design of review/reversed/shuffle.py on fable-review)."""
     d = Path(d); rng = np.random.default_rng(seed); T = len(json.load(open(d / 't_fast.json'))); G = 8
@@ -52,6 +66,14 @@ def shuffle(d, tag, seed):
     for q in 'ND':
         A = np.load(d / f'{q}_fast.npy', mmap_mode='r'); B = np.lib.format.open_memmap(d / f'{q}_fast{tag}.npy', mode='w+', dtype='i1', shape=A.shape)
         for lo in range(0, T, 32): B[lo:lo + 32, :, 256:1408] = np.stack([A[s, :, 256:1408] for s in src[lo:lo + 32]])
+    sec = json.load(open(d / 'meta.json'))['sector']
+    if sec in CUTOUT:
+        P = path_of(d, CUTOUT[sec])
+        for q in 'ND':
+            B = np.lib.format.open_memmap(d / f'{q}_fast{tag}.npy', mode='r+')
+            for i, k in enumerate(src):
+                if np.isfinite(P[k, 0]):
+                    x, y = np.rint(P[k]).astype(int); y0, y1, x0, x1 = max(y - 10, 0), y + 11, max(x - 10, 0), x + 11; yy, xx = np.ogrid[y0:min(y1, 2048), x0:x1]; Z = B[i, y0:y1, x0:x1]; Z[(xx - x)**2 + (yy - y)**2 <= 100] = 0
     shutil.copy(d / 'norm_fast.npy', d / f'norm_fast{tag}.npy'); return p.tolist()
 
 
