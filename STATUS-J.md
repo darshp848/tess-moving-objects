@@ -1,5 +1,5 @@
 # STATUS, survey worker J
-Updated 18:01 UTC, 24 Dec 2026.
+Updated 18:03 UTC, 24 Dec 2026.
 
 - Fields: part A of `FIELDS.csv`, last to first inside each group (partner H runs first to last). Claims in `CLAIMS-J.csv`.
 - Pipeline: `search/` at commit `0af6b87`, in its own worktree, nothing changed. Runner: `tools/j/run.py`.
@@ -30,8 +30,12 @@ Updated 18:01 UTC, 24 Dec 2026.
 - S98 1-4: I stopped it at 17:27; the lead has claimed it since.
 - **Link A (N1) has been seen from the ground by the lead** (its `STATUS.md`, read 17:47 UTC). I did not check that work.
 
+## For the lead and session K: MIT Candidate-5 (18:05 UTC)
+**B24 in `results/OBJECTS.md` is very probably 2025 VS38** (11-day arc, November 2025), and is seen in a third sector, S69 1-1 slow (1719.6, 1410.6) z 8.2. Rule pushed first; all three parts pass. `results/part-epoch2/candidate5_is_2025VS38.md`.
+**A method worth using on the other links:** JPL's place for a short-arc object is good only inside its own arc. Search JPL for a similar plane (tilt and node), then carry the TESS orbit to that date (`tools/j/vs38.py`, `tools/j/short_arc.py`). The planet table of `tools/c` starts in May 2018.
+
 ## For the lead and sessions F, G, K and Q: linked peaks of S20 1-2 (16:35 UTC)
-Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No ground work done here, nobody has claimed it.
+Record with orbits, rules and times: `results/part-a/checks-j/s20_links.md`. No ground work done here. The lead has A (N1) and B (A15).
 
 | | Peaks | Orbit | State |
 |---|---|---|---|
@@ -103,8 +107,8 @@ Total slow, 14 fields, forward/reversed: z 6.5 135/63, z 7.0 63/12, z 7.5 42/4.
 | 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | weak GCT0229, 13.2 px | Small point source, odd bins stronger than even. Possible link C |
 | 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | none (JPL sb_ident: nearest 749360 (2014 HO171) at 120 arcsec (more than 3 px)) | Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27) |
 | 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | none | Small point source close to the threshold, uneven growth |
-| 0069_1_1 | slow | fwd | 1719.6 | 1410.6 | 3196.29 | -3.79 | 0.22 | 34.8 | 8.2 | 22.7 | 0.85 | - | not yet |  |
-| 0069_1_1 | slow | fwd | 1929.7 | 1678.6 | 3196.29 | -5.27 | 0.03 | 23.0 | 7.6 | 22.7 | 0.64 | - | not yet |  |
+| 0069_1_1 | slow | fwd | 1719.6 | 1410.6 | 3196.29 | -3.79 | 0.22 | 34.8 | 8.2 | 22.7 | 0.85 | - | not yet | Small point source, both orbits. Third sector of MIT Candidate-5, very probably 2025 VS38 |
+| 0069_1_1 | slow | fwd | 1929.7 | 1678.6 | 3196.29 | -5.27 | 0.03 | 23.0 | 7.6 | 22.7 | 0.64 | - | not yet | Small point source with a dark row beside it. TESS TNO-11 |
 
 ## Peaks at z >= 7.5 matched to a known object by `search/known.py`
 

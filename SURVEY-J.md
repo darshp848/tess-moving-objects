@@ -1,16 +1,21 @@
 # SURVEY, worker J (24 December 2026)
 
-Written 17:33 UTC. Pipeline `search/` at commit `0af6b87`, unchanged.
+Written 18:03 UTC. Pipeline `search/` at commit `0af6b87`, unchanged.
 
-**In short.** 12 survey fields and one second-epoch field were searched blind, with nothing changed in the pipeline. Two linked candidates came out of Sector 20 camera 1 CCD 2:
+**In short.** 12 survey fields and two second-epoch fields (S47 1-2, S69 1-1) were searched blind, with nothing changed in the search. Results:
+
+1. **Two linked candidates from Sector 20 camera 1 CCD 2.** Record: `results/part-a/checks-j/s20_links.md`.
 
 | | Sectors and z | Orbit (January 2020) | State |
 |---|---|---|---|
-| **B** (A15 in the lead's list) | S20 9.7, S60 8.9, S47 10.4. The S47 place was pushed at 16:17 UTC; the search of that CCD ended at 16:31 with a peak within 2 px of it | a 63, e 0.57, i 38.5, 28.8 au from the Sun, V about 22.4 | Linked candidate, three TESS sectors |
-| **A** (N1) | S20 13.1, S47 12.0 | a 27.0, e 0.45, i 24.9, 14.9 au, V about 22.2 | Linked candidate, two TESS sectors. Session P found the same pair on its own. Ground work: see the lead |
+| **B** (A15 in the lead's list) | S20 9.7, S60 8.9, S47 10.4. The S47 place was pushed at 16:17 UTC; the search of that CCD ended at 16:31 with a peak within 2 px of it | a 63, e 0.57, i 38.5, 28.8 au from the Sun, V about 22.4 | Linked candidate, three TESS sectors, no ground image looked at by me |
+| **A** (N1) | S20 13.1, S47 12.0 | a 27.0, e 0.45, i 24.9, 14.9 au, V about 22.2 | Two TESS sectors. Session P found the same pair on its own. The lead reports it seen from the ground; I did not check that |
 
-A third pair (C: S20 1-2 slow (435.5, 352.7) with S47 1-2 slow (1208.2, 258.5)) is a possible link only: 0.066 chance links expected, over the limit of 0.05, and nothing at its place in S60 1-1.
-A and B match nothing in JPL's database, in session K's lists at the S20 places, or among the 19 objects of Han et al. 2026. That does not mean nobody has found them. I did no ground work and sent nothing to anyone. Record: `results/part-a/checks-j/s20_links.md`.
+2. **MIT Candidate-5 is very probably 2025 VS38**, and is seen in a third TESS sector (S69 1-1, z 8.2, inside a box written before the search). The TESS orbit, fitted without 2025 VS38, gives its place of November 2025 to 25 arcsec (1.2 sigma); no other of 10,455 distant objects at JPL is within a degree. The rule was pushed first. So this candidate, listed without ground confirmation, was seen from the ground in 2025. Credit: Han et al. for the TESS find. Worker B had found it in S2 and S29. Record: `results/part-epoch2/candidate5_is_2025VS38.md`.
+3. **TESS TNO-11** (published) seen again in S69 1-1, at the place worker M had predicted.
+
+A third pair from S20 (C: (435.5, 352.7) with S47 1-2 (1208.2, 258.5), slow) is a possible link only: 0.066 chance links expected, over the limit of 0.05, and nothing at its place in S60 1-1.
+A and B match nothing in JPL's database, in session K's lists at the S20 places, or among the 19 objects of Han et al. 2026. That does not mean nobody has found them. I sent nothing to anyone.
 
 ## Fields, counts, depth
 
@@ -31,12 +36,12 @@ A and B match nothing in JPL's database, in session K's lists at the S20 places,
 | S33 1-1 | C | 3/0 | 22.2 | 5/0 | 21.8 |
 | S44 2-3 | epoch2 | not done |  | not done |  |
 | S98 1-4 | epoch2 | not done |  | not done |  |
-| S69 1-1 | epoch2 | not done |  | not done |  |
+| S69 1-1 | epoch2 | 1/0 | 22.3 | 3/0 | 21.8 |
 
 - **Survey fields, fast: 12 fields**, forward/reversed z 6.5 488/406, z 7 75/43, z 7.5 22/2; of the forward ones at 7.5, 12 match `search/known.py` and 10 do not. Noisy fields: 0. Scaled 50% limit V 21.2 to 22.3, median 22.0. Known objects found at 7.5 or more by V: < 21: 6 of 14, 21 to 21.5: 1 of 1, 21.5 to 22: 2 of 5, 22 to 22.5: 2 of 6.
 - **Survey fields, slow: 12 fields**, forward/reversed z 6.5 118/58, z 7 56/12, z 7.5 37/4; of the forward ones at 7.5, 28 match `search/known.py` and 9 do not. Noisy fields: 0. Scaled 50% limit V 20.6 to 21.9, median 21.3. Known objects found at 7.5 or more by V: < 21: 8 of 11, 21 to 21.5: 3 of 5, 21.5 to 22: 8 of 13, 22 to 22.5: 7 of 24.
-- **Second-epoch fields, fast: 1 field**, forward/reversed z 6.5 42/42, z 7 4/4, z 7.5 0/2; of the forward ones at 7.5, 0 match `search/known.py` and 0 do not. Noisy fields: 0. Scaled 50% limit V 22.3 to 22.3, median 22.3. Known objects found at 7.5 or more by V: < 21: 0 of 1.
-- **Second-epoch fields, slow: 1 field**, forward/reversed z 6.5 11/3, z 7 4/0, z 7.5 2/0; of the forward ones at 7.5, 0 match `search/known.py` and 2 do not. Noisy fields: 0. Scaled 50% limit V 21.8 to 21.8, median 21.8. Known objects found at 7.5 or more by V: < 21: 0 of 1.
+- **Second-epoch fields, fast: 2 fields**, forward/reversed z 6.5 77/67, z 7 11/5, z 7.5 1/2; of the forward ones at 7.5, 1 match `search/known.py` and 0 do not. Noisy fields: 0. Scaled 50% limit V 22.3 to 22.3, median 22.3. Known objects found at 7.5 or more by V: < 21: 0 of 1, 21.5 to 22: 1 of 1.
+- **Second-epoch fields, slow: 2 fields**, forward/reversed z 6.5 17/5, z 7 7/0, z 7.5 5/0; of the forward ones at 7.5, 1 match `search/known.py` and 4 do not. Noisy fields: 0. Scaled 50% limit V 21.8 to 21.8, median 21.8. Known objects found at 7.5 or more by V: < 21: 0 of 1, 22 to 22.5: 1 of 2.
 
 Area: 12 CCDs of about 134 sq deg = about 1608 sq deg of CCD-sectors (12 survey fields; second-epoch fields not counted; overlaps between sectors not removed).
 
@@ -90,6 +95,8 @@ Limits in the table are scaled from the 400 injections of S22 1-4 by each field'
 | 0047_1_2 | slow | fwd | 1208.2 | 258.5 | 2593.39 | 3.34 | -0.08 | 47.1 | 7.8 | 22.8 | 0.91 | - | weak GCT0229, 13.2 px | Small point source, odd bins stronger than even. Possible link C |
 | 0033_1_1 | fast | fwd | 1708.1 | 1489.9 | 2214.66 | -10.89 | 3.18 | 11.8 | 16.5 | 18.3 | 0.84 | - | none (JPL sb_ident: nearest 749360 (2014 HO171) at 120 arcsec (more than 3 px)) | Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27) |
 | 0033_1_1 | fast | fwd | 489.5 | 601.3 | 2214.66 | -13.95 | 2.55 | 8.1 | 7.6 | 22.6 | 0.95 | - | none | Small point source close to the threshold, uneven growth |
+| 0069_1_1 | slow | fwd | 1719.6 | 1410.6 | 3196.29 | -3.79 | 0.22 | 34.8 | 8.2 | 22.7 | 0.85 | - | not yet | Small point source, both orbits. Third sector of MIT Candidate-5, very probably 2025 VS38 |
+| 0069_1_1 | slow | fwd | 1929.7 | 1678.6 | 3196.29 | -5.27 | 0.03 | 23.0 | 7.6 | 22.7 | 0.64 | - | not yet | Small point source with a dark row beside it. TESS TNO-11 |
 
 
 ## Problems
@@ -100,8 +107,13 @@ Limits in the table are scaled from the 400 injections of S22 1-4 by each field'
 - S39 1-1, slow range: three forward peaks over 7.5 and two reversed ones lie on or near pixel row 0. This is an edge effect that the cuts do not remove.
 - I changed the order twice, to reach fields that hold boxes of open peaks sooner. The boxes were written before the fields were loaded, except S47 1-1 and S60 1-1, which others had searched already: there I pushed the box before opening the list.
 
+- S69 1-1 ran with the lead's later `search/` files, because the known-object list of `0af6b87` ends at Sector 55. The search, cuts and report code is byte-identical; `clean.py` differs only in an option that was not used.
+- No field was started after 17:28 UTC. All fields of `FIELDS.csv` were claimed by then, and the second-epoch fields left would have ended after 18:45 or lie on the ecliptic.
+
 ## Not checked
 - No ground images for any peak. No stack with separate code (tool E) for any peak, A and B included.
+- The original observations of 2025 VS38: I used JPL's ephemeris inside its arc.
+- Four short-arc objects with planes like A, B or C: 2011 UU412, 1999 DG8, 2009 JU18, 2009 KT36 (the linker's planet table starts in 2018).
 - The joint orbits of A, B and C against SkyDex, GCT and OrbitSift. For C, session K's weak entry GCT0346 is open.
 - Electronic copies of bright moving objects (ghosts) for A and B. Three sectors on one orbit speak against a copy for B; nothing was tested.
 - Completeness by injection in my own fields, beyond the V = 20.5 depth test.

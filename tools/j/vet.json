@@ -17,5 +17,7 @@
  "0047_1_2 slow fwd 989 846": "Clean point source, both orbits, odd and even agree. Link B, at the predicted place",
  "0047_1_2 slow fwd 1208 258": "Small point source, odd bins stronger than even. Possible link C",
  "0033_1_1 fast fwd 1708 1490": "Long smear along the motion, a third of the signal in one jump at the end of the sector: residue, though no bright catalogued asteroid is on its path (dose 0.27)",
- "0033_1_1 fast fwd 490 601": "Small point source close to the threshold, uneven growth"
+ "0033_1_1 fast fwd 490 601": "Small point source close to the threshold, uneven growth",
+ "0069_1_1 slow fwd 1720 1411": "Small point source, both orbits. Third sector of MIT Candidate-5, very probably 2025 VS38",
+ "0069_1_1 slow fwd 1930 1679": "Small point source with a dark row beside it. TESS TNO-11"
 }

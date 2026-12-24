@@ -6,8 +6,13 @@
 - S39 1-1, slow range: three forward peaks over 7.5 and two reversed ones lie on or near pixel row 0. This is an edge effect that the cuts do not remove.
 - I changed the order twice, to reach fields that hold boxes of open peaks sooner. The boxes were written before the fields were loaded, except S47 1-1 and S60 1-1, which others had searched already: there I pushed the box before opening the list.
 
+- S69 1-1 ran with the lead's later `search/` files, because the known-object list of `0af6b87` ends at Sector 55. The search, cuts and report code is byte-identical; `clean.py` differs only in an option that was not used.
+- No field was started after 17:28 UTC. All fields of `FIELDS.csv` were claimed by then, and the second-epoch fields left would have ended after 18:45 or lie on the ecliptic.
+
 ## Not checked
 - No ground images for any peak. No stack with separate code (tool E) for any peak, A and B included.
+- The original observations of 2025 VS38: I used JPL's ephemeris inside its arc.
+- Four short-arc objects with planes like A, B or C: 2011 UU412, 1999 DG8, 2009 JU18, 2009 KT36 (the linker's planet table starts in 2018).
 - The joint orbits of A, B and C against SkyDex, GCT and OrbitSift. For C, session K's weak entry GCT0346 is open.
 - Electronic copies of bright moving objects (ghosts) for A and B. Three sectors on one orbit speak against a copy for B; nothing was tested.
 - Completeness by injection in my own fields, beyond the V = 20.5 depth test.
