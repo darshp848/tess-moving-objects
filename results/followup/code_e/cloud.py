@@ -8,7 +8,7 @@ sys.path.insert(0, '/home/user/tess-moving-objects')
 from search import orbit, known
 GM, C = orbit.GM, orbit.C
 R = '/home/user/tess-moving-objects/results/part-c/'
-PEAKS = {'p1': ('s0013_1_3_slow', 868.5, 13), 'p2': ('s0013_1_3_slow', 994.7, 13), 'p3': ('s0013_1_3_slow', 1527.8, 13), 'p4': ('s0011_1_3', 220.1, 11)}
+PEAKS = {'p1': ('s0013_1_3_slow', 868.5, 13), 'p2': ('s0013_1_3_slow', 994.7, 13), 'p3': ('s0013_1_3_slow', 1527.8, 13), 'p4': ('s0011_1_3', 220.1, 11), 'q1': ('s0001_1_3', 676.8, 1)}
 SIG = 12.
 
 
