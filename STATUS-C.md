@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 13:24 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 13:39 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -12,8 +12,6 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 |---|---|---|---|---|---|---|---|---|
 | S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
 | S10 1-4 | slow | 1273.4, 1886.3 | 182.8969, -19.3955 at 1582.57 | 3.81, 0.01 | 34.1 | 7.7 | 22.8 | 2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object |
-| S21 1-3 | fast | 1512.4, 596.3 | 136.8259, 26.191 at 1884.11 | -11.8, 0.83 | 7.9 | 7.6 | 21.3 |  |
-| S21 1-3 | slow | 868.4, 425.5 | 132.6407, 26.2757 at 1884.12 | -5.98, -0.3 | 24.2 | 11.2 | 20.1 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -43,11 +41,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S10 1-4 | slow | 9 / 9 / 9 | 0 / 0 / 0 | 24.23 |  |
 | S21 1-3 | fast | 32 / 6 / 3 | 7 / 1 / 0 | 30.86 |  |
 | S21 1-3 | slow | 9 / 7 / 6 | 1 / 1 / 0 | 24.15 |  |
-| S29 1-4 | fast | not finished | | | |
-| S29 1-4 | slow | not finished | | | |
+| S29 1-4 | fast | 41 / 10 / 1 | 10 / 2 / 1 | 29.77 |  |
+| S29 1-4 | slow | 2 / 1 / 1 | 1 / 0 / 0 | 20.67 |  |
+| S30 1-4 | fast | not finished | | | |
+| S30 1-4 | slow | not finished | | | |
 
-- Sum, fast: forward 263 / 62 / 16, reversed 126 / 12 / 2
-- Sum, slow: forward 71 / 56 / 48, reversed 13 / 5 / 2
+- Sum, fast: forward 304 / 72 / 17, reversed 136 / 14 / 3
+- Sum, slow: forward 73 / 57 / 49, reversed 14 / 5 / 2
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -116,13 +116,16 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S10 1-4 | slow | fwd | 232.3, 368.9 | 5.02, -0.11 | 7.6 | 22.5 | MATCH (532027) 2013 EH154 V 22.3 |  |
 | S21 1-3 | fast | fwd | 1785.3, 609.9 | -8.24, -0.38 | 16.0 | 21.6 | MATCH (136204) 2003 WL7 V 20.9 |  |
 | S21 1-3 | fast | fwd | 896.9, 1900.3 | -7.14, 0.58 | 12.2 | 22.2 | MATCH (636872) 2014 YX49 V 21.9 |  |
-| S21 1-3 | fast | fwd | 1512.4, 596.3 | -11.8, 0.83 | 7.6 | 21.3 | nothing known |  |
+| S21 1-3 | fast | fwd | 1512.4, 596.3 | -11.8, 0.83 | 7.6 | 21.3 | nothing known | ARTEFACT: nearly all signal from the last days, uneven growth |
 | S21 1-3 | slow | fwd | 674.0, 1526.3 | -3.54, 0.1 | 14.2 | 21.8 | MATCH (523757) 2014 WH509 V 21.4 |  |
 | S21 1-3 | slow | fwd | 1251.6, 910.6 | -3.79, 0.18 | 13.6 | 22.0 | MATCH (523758) 2014 WJ509 V 21.6 |  |
-| S21 1-3 | slow | fwd | 868.4, 425.5 | -5.98, -0.3 | 11.2 | 20.1 | CROSS (83) Beatrix V 11.6 |  |
+| S21 1-3 | slow | fwd | 868.4, 425.5 | -5.98, -0.3 | 11.2 | 20.1 | CROSS (83) Beatrix V 11.6 | ARTEFACT: horizontal smear, signal from a few bins at orbit starts; bright asteroid (83) Beatrix crosses |
 | S21 1-3 | slow | fwd | 1328.2, 329.6 | -3.93, 0.17 | 10.9 | 22.1 | MATCH (469421) 2001 XD255 V 21.6 |  |
 | S21 1-3 | slow | fwd | 1976.2, 1521.1 | -3.83, 0.15 | 8.0 | 22.5 | MATCH (558224) 2014 YC50 V 22.3 |  |
 | S21 1-3 | slow | fwd | 913.4, 583.0 | -4.04, 0.12 | 7.7 | 22.6 | MATCH 2011 BN170 V 22.2 |  |
+| S29 1-4 | fast | fwd | 576.8, 1278.0 | 16.56, -3.17 | 8.1 | 22.5 | MATCH 2014 HY195 V 22.6 |  |
+| S29 1-4 | fast | rev | 1417.9, 413.2 | -9.73, -1.29 | 7.7 | 21.4 | CROSS (415) Palatia V 12.6 |  |
+| S29 1-4 | slow | fwd | 731.5, 1313.4 | 3.49, -0.04 | 35.2 | 21.0 | MATCH (175113) 2004 PF115 V 20.7 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -213,3 +216,15 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S21 1-3 | slow | (558224) 2014 YC50 | 22.3 | 3.8 | 1976, 1521 | 8.0 |
 | S21 1-3 | slow | (535231) 2014 YJ50 | 22.4 | 4.2 | 1531, 106 | 7.4 |
 | S21 1-3 | slow | (688708) 2012 WD37 | 22.4 | 4.1 | 1132, 1749 | 7.0 |
+| S29 1-4 | fast | 2013 QQ95 | 20.8 | 5.8 | 384, 1050 | no |
+| S29 1-4 | fast | (542889) 2013 MY11 | 22.3 | 5.7 | 1900, 1207 | no |
+| S29 1-4 | fast | 2012 RQ22 | 22.4 | 7.8 | 171, 29 | no |
+| S29 1-4 | slow | (175113) 2004 PF115 | 20.7 | 3.5 | 732, 1313 | 35.2 |
+| S29 1-4 | slow | 2013 QQ95 | 20.8 | 5.8 | 384, 1050 | no |
+| S29 1-4 | slow | (523723) 2014 MY69 | 21.9 | 3.6 | 1038, 96 | 6.8 |
+| S29 1-4 | slow | (523726) 2014 MJ70 | 22.0 | 3.6 | 1681, 1436 | 6.2 |
+| S29 1-4 | slow | (542889) 2013 MY11 | 22.3 | 5.7 | 1900, 1207 | no |
+| S29 1-4 | slow | (469333) 2000 PE30 | 22.3 | 3.6 | 1875, 592 | no |
+| S29 1-4 | slow | (533704) 2014 MZ69 | 22.4 | 3.4 | 20, 298 | no |
+| S29 1-4 | slow | (661333) 2004 PY117 | 22.4 | 4.2 | 21, 1550 | no |
+| S29 1-4 | slow | 2025 NG552 | 22.5 | 3.7 | 1414, 818 | no |
