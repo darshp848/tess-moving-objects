@@ -1,11 +1,15 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:00 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:05 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second TESS sector.** S58 1-4, blind, z 15.1 at (195.6, 1620.7). Its ZTF orbit, which used no TESS data of that sector, gave (195.7, 1620.7); the place was pushed at 17:24, before loading. Both floors find it, so this is not an effect of the repair: nobody had searched that field. (Not checked yet: the picture, and a second code.)
 
 | Field | Floor | Forward over 6.5 / 7 / 7.5 | Reversed over 6.5 / 7 / 7.5 | Known objects over 6.5 |
 |---|---|---|---|---|
+| S2 1-1 | 6.0 | 9 / 4 / 2 | 4 / 1 / 1 | 0 |
+| S2 1-1 | 5.0 | 10 / 4 / 2 | 5 / 1 / 1 | 0 |
+| S18 1-3, rows 1792 to 2048 | 6.0 | 1 / 1 / 1 | 1 / 1 / 0 | 0 |
+| S18 1-3, rows 1792 to 2048 | 5.0 | 1 / 1 / 1 | 1 / 1 / 0 | 0 |
 | S19 1-4 | 6.0 | 6 / 5 / 5 | 3 / 0 / 0 | 4 |
 | S19 1-4 | 5.0 | 7 / 5 / 5 | 3 / 0 / 0 | 4 |
 | S20 1-1 | 6.0 | 10 / 5 / 3 | 5 / 0 / 0 | 1 |
@@ -19,6 +23,8 @@ Interim state of 18:00 UTC, 24 December 2026. Work goes on; rules and predicted 
 
 | Field | Object or first peak | Predicted place (share of orbits) | Blind, floor 5.0 | Planted objects found over 6.5, floor 5.0 and 6.0 | Forced: fixed (base) |
 |---|---|---|---|---|---|
+| S2 1-1 | C48 | x 916 to 1846, y 833 to 910 (100%) | nothing | 62 and 61 of 64, median z 8.9 at V 22.1 | - |
+| S18 1-3, rows 1792 to 2048 | A11 | 867, 1974 | (867.2, 1973.5) z 9.02 | - | - |
 | S19 1-4 | 2003 UP292 | 70, 843 | nothing | - | - |
 | S19 1-4 | A3 | 72, 1900 | (71.9, 1900.3) z 9.84 | - | 10.36 (10.19); planted ? (?); highest of 300 copies 3.05 |
 | S20 1-1 | C49 | x 177 to 1148, y 236 to 350 (100%) | nothing | 64 and 64 of 64, median z 13.0 at V 21.6 | - |

@@ -1,0 +1,8 @@
+  21948 coarse, 5440 near the chip, 17 go to Horizons, 7 s
+  Horizons done, 8 s
+  own orbit minus JPL, px: median 0.002, 90% 0.039, over 1 px: [('2010 RG43', 1.1)]
+  3755 objects, 1.07 MB, 10 s: /home/user/tess-moving-objects/known/s0018_c1_ccd3.json
+11s search slow tiles 4/8 top {1: 9.4, -1: 6.1}
+15s search slow tiles 8/8 top {1: 6.0, -1: 7.1}
+s0018_1_3_r1792 real 46 s {'6.0': {'fwd': {'6.5': 1, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 1, '7.5': 0, '8': 0}}, '5.0': {'fwd': {'6.5': 1, '7': 1, '7.5': 1, '8': 1}, 'rev': {'6.5': 1, '7': 1, '7.5': 0, '8': 0}}}
+  BOX A11 {'6.0': [{'x': 867.16, 'y': 1973.48, 'vx': -4.04, 'vy': -0.11, 'delta': 32.14, 'z': np.float32(9.02), 'z0': 9.03, 'good': True, 'known': []}], '5.0': [{'x': 867.16, 'y': 1973.48, 'vx': -4.04, 'vy': -0.11, 'delta': 32.14, 'z': np.float32(9.02), 'z0': 9.03, 'good': True, 'known': []}]}
