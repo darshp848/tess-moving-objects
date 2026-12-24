@@ -1,0 +1,822 @@
+[
+ {
+  "ccd": "mosaic 151124084104-CCD3-z",
+  "layer": "ls-dr9-north",
+  "filt": "z",
+  "exptime": 118.1,
+  "file": "mosaic/CP/V4.3/CP20151123/k4m_151124_084104_ooi_zd_ls9.fits.fz",
+  "ext": 3,
+  "mjd": 57350.361852,
+  "mid": 57350.36253544907,
+  "ra": 109.74252926751672,
+  "dec": 41.37836180725563,
+  "sig": [
+   0.1,
+   0.1
+  ],
+  "seeing": 1.46,
+  "tie": {
+   "n": 333,
+   "scatter": [
+    0.011,
+    0.014
+   ],
+   "shift_arcsec": [
+    0.039,
+    0.04
+   ]
+  },
+  "zp_scatter": 0.072,
+  "peak": {
+   "sn": 7.149363609175608,
+   "x": 2959.0,
+   "y": 3997.0,
+   "val": 0.6913658811891236,
+   "blank": 0.0,
+   "width": 0.81,
+   "cx": 2958.609293010602,
+   "cy": 3996.5512885606418,
+   "dE": -0.1,
+   "dN": 0.02,
+   "ra": 109.74249120277966,
+   "dec": 41.37836673322198,
+   "pixels": 23
+  },
+  "expected_sn": 7.5,
+  "planted_found": 0.81,
+  "deep": true,
+  "mag": 22.05,
+  "others": [
+   {
+    "ccd": "mosaic 72112-CCD1-z",
+    "mjd": 57448.162477,
+    "filt": "z",
+    "expected_sn": 9.2,
+    "sn": 1.5
+   },
+   {
+    "ccd": "mosaic 109853-CCD2-z",
+    "mjd": 57807.204039,
+    "filt": "z",
+    "expected_sn": 6.2,
+    "sn": 0.8
+   },
+   {
+    "ccd": "90prime 74220084-CCD1-r",
+    "mjd": 57422.220738,
+    "filt": "r",
+    "expected_sn": 10.3,
+    "sn": -0.4
+   },
+   {
+    "ccd": "90prime 74230027-CCD1-g",
+    "mjd": 57423.180271,
+    "filt": "g",
+    "expected_sn": 4.1,
+    "sn": 0.5
+   },
+   {
+    "ccd": "90prime 77980077-CCD4-r",
+    "mjd": 57798.189865,
+    "filt": "r",
+    "expected_sn": 10.4,
+    "sn": 1.1
+   },
+   {
+    "ccd": "90prime 78320043-CCD1-r",
+    "mjd": 57832.124766,
+    "filt": "r",
+    "expected_sn": 12.2,
+    "sn": 0.6
+   },
+   {
+    "ccd": "90prime 81310075-CCD1-g",
+    "mjd": 58131.307977,
+    "filt": "g",
+    "expected_sn": 6.4,
+    "sn": 0.6
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 1,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ },
+ {
+  "ccd": "mosaic 151124084729-CCD1-z",
+  "layer": "ls-dr9-north",
+  "filt": "z",
+  "exptime": 118.1,
+  "file": "mosaic/CP/V4.3/CP20151123/k4m_151124_084729_ooi_zd_ls9.fits.fz",
+  "ext": 1,
+  "mjd": 57350.366308,
+  "mid": 57350.36699144907,
+  "ra": 109.74244919235323,
+  "dec": 41.37839815604744,
+  "sig": [
+   0.1,
+   0.1
+  ],
+  "seeing": 0.88,
+  "tie": {
+   "n": 307,
+   "scatter": [
+    0.007,
+    0.008
+   ],
+   "shift_arcsec": [
+    0.007,
+    -0.0
+   ]
+  },
+  "zp_scatter": 0.09,
+  "peak": {
+   "sn": 13.412662350517634,
+   "x": 2960.0,
+   "y": 304.0,
+   "val": 2.0049864407116957,
+   "blank": 0.0,
+   "width": 0.77,
+   "cx": 2960.1497336160164,
+   "cy": 303.69202377985204,
+   "dE": 0.03,
+   "dN": 0.07,
+   "ra": 109.74246037512044,
+   "dec": 41.378416588102745,
+   "pixels": 11
+  },
+  "expected_sn": 13.6,
+  "planted_found": 0.91,
+  "deep": true,
+  "mag": 22.01,
+  "others": [
+   {
+    "ccd": "mosaic 72112-CCD1-z",
+    "mjd": 57448.162477,
+    "filt": "z",
+    "expected_sn": 9.2,
+    "sn": 1.5
+   },
+   {
+    "ccd": "mosaic 109853-CCD2-z",
+    "mjd": 57807.204039,
+    "filt": "z",
+    "expected_sn": 6.2,
+    "sn": 0.8
+   },
+   {
+    "ccd": "90prime 74220084-CCD1-r",
+    "mjd": 57422.220738,
+    "filt": "r",
+    "expected_sn": 10.3,
+    "sn": -0.4
+   },
+   {
+    "ccd": "90prime 74230027-CCD1-g",
+    "mjd": 57423.180271,
+    "filt": "g",
+    "expected_sn": 4.2,
+    "sn": 0.5
+   },
+   {
+    "ccd": "90prime 77980077-CCD4-r",
+    "mjd": 57798.189865,
+    "filt": "r",
+    "expected_sn": 10.4,
+    "sn": 1.1
+   },
+   {
+    "ccd": "90prime 78320043-CCD1-r",
+    "mjd": 57832.124766,
+    "filt": "r",
+    "expected_sn": 12.2,
+    "sn": 0.6
+   },
+   {
+    "ccd": "90prime 81310075-CCD1-g",
+    "mjd": 58131.307977,
+    "filt": "g",
+    "expected_sn": 6.4,
+    "sn": 0.6
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 2,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ },
+ {
+  "ccd": "mosaic 64234-CCD2-z",
+  "layer": "ls-dr9-north",
+  "filt": "z",
+  "exptime": 86.1,
+  "file": "mosaic/CP/V4.3/CP20160125/k4m_160126_063207_ooi_zd_ls9.fits.fz",
+  "ext": 2,
+  "mjd": 57413.272303,
+  "mid": 57413.27280126388,
+  "ra": 108.12674678647517,
+  "dec": 41.66668102504321,
+  "sig": [
+   0.1,
+   0.1
+  ],
+  "seeing": 1.22,
+  "tie": {
+   "n": 350,
+   "scatter": [
+    0.008,
+    0.01
+   ],
+   "shift_arcsec": [
+    0.02,
+    0.001
+   ]
+  },
+  "zp_scatter": 0.065,
+  "peak": {
+   "sn": 9.497933948934627,
+   "x": 1384.0,
+   "y": 2619.0,
+   "val": 1.3669486073413886,
+   "blank": 0.0,
+   "width": 0.82,
+   "cx": 1383.9579190828388,
+   "cy": 2619.0933399644896,
+   "dE": -0.01,
+   "dN": 0.07,
+   "ra": 108.12674174461843,
+   "dec": 41.66669966420025,
+   "pixels": 14
+  },
+  "expected_sn": 8.4,
+  "planted_found": 0.91,
+  "deep": true,
+  "mag": 21.87,
+  "others": [
+   {
+    "ccd": "mosaic 68227-CCD1-z",
+    "mjd": 57430.198125,
+    "filt": "z",
+    "expected_sn": 11.4,
+    "sn": 1.5
+   },
+   {
+    "ccd": "mosaic 62925-CCD3-z",
+    "mjd": 57370.388912,
+    "filt": "z",
+    "expected_sn": 13.5,
+    "sn": 3.2
+   },
+   {
+    "ccd": "mosaic 3106309-CCD3-z",
+    "mjd": 57787.199606,
+    "filt": "z",
+    "expected_sn": 8.3,
+    "sn": 1.5
+   },
+   {
+    "ccd": "mosaic 154460-CCD3-z",
+    "mjd": 58124.220856,
+    "filt": "z",
+    "expected_sn": 9.2,
+    "sn": 2.7
+   },
+   {
+    "ccd": "mosaic 154461-CCD1-z",
+    "mjd": 58124.222303,
+    "filt": "z",
+    "expected_sn": 7.3,
+    "sn": 1.7
+   },
+   {
+    "ccd": "90prime 74220080-CCD3-r",
+    "mjd": 57422.210872,
+    "filt": "r",
+    "expected_sn": 8.1,
+    "sn": 1.0
+   },
+   {
+    "ccd": "90prime 74240061-CCD3-g",
+    "mjd": 57424.204068,
+    "filt": "g",
+    "expected_sn": 5.6,
+    "sn": 1.9
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 0,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ },
+ {
+  "ccd": "90prime 74220080-CCD3-r",
+  "layer": "ls-dr9-north",
+  "filt": "r",
+  "exptime": 154.2,
+  "file": "90prime/CP/V2.3/CP20160203/ksb_160204_050339_ooi_r_ls9.fits.fz",
+  "ext": 3,
+  "mjd": 57422.210872,
+  "mid": 57422.21176436111,
+  "ra": 107.89914312700066,
+  "dec": 41.6591331426712,
+  "sig": [
+   6.2,
+   0.8
+  ],
+  "seeing": 2.09,
+  "tie": {
+   "n": 390,
+   "scatter": [
+    0.011,
+    0.009
+   ],
+   "shift_arcsec": [
+    -0.032,
+    0.022
+   ]
+  },
+  "zp_scatter": 0.06,
+  "peak": {
+   "sn": 9.178102648319717,
+   "x": 873.0,
+   "y": 1503.0,
+   "val": 0.4123753055564787,
+   "blank": 0.0,
+   "width": 0.86,
+   "cx": 872.947519988113,
+   "cy": 1503.2023699573388,
+   "dE": -6.35,
+   "dN": 1.18,
+   "ra": 107.89678401060742,
+   "dec": 41.65946097395102,
+   "pixels": 21
+  },
+  "expected_sn": 8.1,
+  "planted_found": 0.82,
+  "deep": true,
+  "mag": 22.26,
+  "others": [
+   {
+    "ccd": "90prime 74310048-CCD2-r",
+    "mjd": 57431.169865,
+    "filt": "r",
+    "expected_sn": 13.5,
+    "sn": -0.6
+   },
+   {
+    "ccd": "90prime 78370034-CCD2-r",
+    "mjd": 57837.14195,
+    "filt": "r",
+    "expected_sn": 7.6,
+    "sn": -0.1
+   },
+   {
+    "ccd": "90prime 74240061-CCD3-g",
+    "mjd": 57424.204068,
+    "filt": "g",
+    "expected_sn": 5.3,
+    "sn": 0.3
+   },
+   {
+    "ccd": "90prime 74280085-CCD2-g",
+    "mjd": 57428.177648,
+    "filt": "g",
+    "expected_sn": 6.9,
+    "sn": 2.2
+   },
+   {
+    "ccd": "mosaic 68226-CCD2-z",
+    "mjd": 57430.196794,
+    "filt": "z",
+    "expected_sn": 11.7,
+    "sn": 1.5
+   },
+   {
+    "ccd": "mosaic 64234-CCD2-z",
+    "mjd": 57413.272303,
+    "filt": "z",
+    "expected_sn": 8.2,
+    "sn": 1.0
+   },
+   {
+    "ccd": "mosaic 64233-CCD4-z",
+    "mjd": 57413.27088,
+    "filt": "z",
+    "expected_sn": 8.8,
+    "sn": 3.1
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 0,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ },
+ {
+  "ccd": "90prime 74310048-CCD2-r",
+  "layer": "ls-dr9-north",
+  "filt": "r",
+  "exptime": 133.4,
+  "file": "90prime/CP/V2.3/CP20160212/ksb_160213_040436_ooi_r_ls9.fits.fz",
+  "ext": 2,
+  "mjd": 57431.169865,
+  "mid": 57431.17063699074,
+  "ra": 107.6921816432871,
+  "dec": 41.63892516662631,
+  "sig": [
+   6.2,
+   0.7
+  ],
+  "seeing": 1.31,
+  "tie": {
+   "n": 393,
+   "scatter": [
+    0.008,
+    0.007
+   ],
+   "shift_arcsec": [
+    -0.032,
+    -0.009
+   ]
+  },
+  "zp_scatter": 0.06,
+  "peak": {
+   "sn": 11.135350231722125,
+   "x": 791.0,
+   "y": 2839.0,
+   "val": 0.807071388884294,
+   "blank": 0.0,
+   "width": 0.98,
+   "cx": 790.7591713051979,
+   "cy": 2838.708612590608,
+   "dE": -6.31,
+   "dN": 1.08,
+   "ra": 107.68983622574379,
+   "dec": 41.63922390223603,
+   "pixels": 19
+  },
+  "expected_sn": 13.2,
+  "planted_found": 0.78,
+  "deep": true,
+  "mag": 22.59,
+  "others": [
+   {
+    "ccd": "90prime 74220080-CCD3-r",
+    "mjd": 57422.210872,
+    "filt": "r",
+    "expected_sn": 8.1,
+    "sn": 1.6
+   },
+   {
+    "ccd": "90prime 78370034-CCD4-r",
+    "mjd": 57837.14195,
+    "filt": "r",
+    "expected_sn": 7.5,
+    "sn": 0.6
+   },
+   {
+    "ccd": "90prime 74280085-CCD4-g",
+    "mjd": 57428.177648,
+    "filt": "g",
+    "expected_sn": 6.7,
+    "sn": -0.5
+   },
+   {
+    "ccd": "90prime 74240061-CCD3-g",
+    "mjd": 57424.204068,
+    "filt": "g",
+    "expected_sn": 5.3,
+    "sn": 1.4
+   },
+   {
+    "ccd": "mosaic 64233-CCD4-z",
+    "mjd": 57413.27088,
+    "filt": "z",
+    "expected_sn": 9.2,
+    "sn": 2.3
+   },
+   {
+    "ccd": "mosaic 62924-CCD4-z",
+    "mjd": 57370.387292,
+    "filt": "z",
+    "expected_sn": 13.1,
+    "sn": 1.3
+   },
+   {
+    "ccd": "mosaic 3106309-CCD1-z",
+    "mjd": 57787.199606,
+    "filt": "z",
+    "expected_sn": 8.2,
+    "sn": 1.8
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 3,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ },
+ {
+  "ccd": "mosaic 3106316-CCD1-z",
+  "layer": "ls-dr9-north",
+  "filt": "z",
+  "exptime": 250.1,
+  "file": "mosaic/CP/V4.3/CP20170202/k4m_170203_051656_ooi_zd_ls9.fits.fz",
+  "ext": 1,
+  "mjd": 57787.220093,
+  "mid": 57787.22154033797,
+  "ra": 110.1630939709601,
+  "dec": 41.551934935127164,
+  "sig": [
+   0.1,
+   0.0
+  ],
+  "seeing": 1.08,
+  "tie": {
+   "n": 314,
+   "scatter": [
+    0.007,
+    0.007
+   ],
+   "shift_arcsec": [
+    0.017,
+    -0.006
+   ]
+  },
+  "zp_scatter": 0.079,
+  "peak": {
+   "sn": 7.043988512764673,
+   "x": 1378.0,
+   "y": 3679.0,
+   "val": 0.6983298384752804,
+   "blank": 0.0,
+   "width": 0.84,
+   "cx": 1378.1372904663656,
+   "cy": 3678.9903089005975,
+   "dE": -0.12,
+   "dN": 0.05,
+   "ra": 110.16304863207024,
+   "dec": 41.55194918607743,
+   "pixels": 18
+  },
+  "expected_sn": 7.4,
+  "planted_found": 0.9,
+  "deep": true,
+  "mag": 22.06,
+  "others": [
+   {
+    "ccd": "mosaic 137696-CCD1-z",
+    "mjd": 57997.473808,
+    "filt": "z",
+    "expected_sn": 8.8,
+    "sn": 1.7
+   },
+   {
+    "ccd": "mosaic 62928-CCD2-z",
+    "mjd": 57370.393877,
+    "filt": "z",
+    "expected_sn": 12.0,
+    "sn": 1.2
+   },
+   {
+    "ccd": "mosaic 151124084729-CCD4-z",
+    "mjd": 57350.366308,
+    "filt": "z",
+    "expected_sn": 14.7,
+    "sn": 1.2
+   },
+   {
+    "ccd": "90prime 74230027-CCD1-g",
+    "mjd": 57423.180271,
+    "filt": "g",
+    "expected_sn": 3.9,
+    "sn": 11.5
+   },
+   {
+    "ccd": "90prime 74220088-CCD3-r",
+    "mjd": 57422.230333,
+    "filt": "r",
+    "expected_sn": 8.9,
+    "sn": 3.3
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 0,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ },
+ {
+  "ccd": "90prime 77980077-CCD4-r",
+  "layer": "ls-dr9-north",
+  "filt": "r",
+  "exptime": 230.2,
+  "file": "90prime/CP/V2.3/CP20170213/ksb_170214_043324_ooi_r_ls9.fits.fz",
+  "ext": 4,
+  "mjd": 57798.189865,
+  "mid": 57798.191197175925,
+  "ra": 109.9056613857404,
+  "dec": 41.53063316871595,
+  "sig": [
+   4.0,
+   0.6
+  ],
+  "seeing": 1.53,
+  "tie": {
+   "n": 392,
+   "scatter": [
+    0.018,
+    0.016
+   ],
+   "shift_arcsec": [
+    -0.11,
+    -0.05
+   ]
+  },
+  "zp_scatter": 0.078,
+  "peak": {
+   "sn": 8.757291031826812,
+   "x": 1670.0,
+   "y": 1362.0,
+   "val": 0.6795005857326307,
+   "blank": 0.0,
+   "width": 0.8,
+   "cx": 1670.1351998735436,
+   "cy": 1362.4651484608178,
+   "dE": -3.95,
+   "dN": 0.94,
+   "ra": 109.9041969040576,
+   "dec": 41.53089299176659,
+   "pixels": 17
+  },
+  "expected_sn": 10.1,
+  "planted_found": 0.8,
+  "deep": true,
+  "mag": 22.55,
+  "others": [
+   {
+    "ccd": "90prime 74220084-CCD1-r",
+    "mjd": 57422.220738,
+    "filt": "r",
+    "expected_sn": 10.0,
+    "sn": 0.5
+   },
+   {
+    "ccd": "mosaic 3106316-CCD1-z",
+    "mjd": 57787.220093,
+    "filt": "z",
+    "expected_sn": 7.4,
+    "sn": 0.6
+   },
+   {
+    "ccd": "mosaic 137696-CCD1-z",
+    "mjd": 57997.473808,
+    "filt": "z",
+    "expected_sn": 9.0,
+    "sn": 0.3
+   },
+   {
+    "ccd": "90prime 81330101-CCD4-g",
+    "mjd": 58133.263721,
+    "filt": "g",
+    "expected_sn": 9.7,
+    "sn": 0.3
+   },
+   {
+    "ccd": "mosaic 72112-CCD3-z",
+    "mjd": 57448.162477,
+    "filt": "z",
+    "expected_sn": 9.2,
+    "sn": 1.8
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 0,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ },
+ {
+  "ccd": "90prime 78320043-CCD1-r",
+  "layer": "ls-dr9-north",
+  "filt": "r",
+  "exptime": 110.5,
+  "file": "90prime/CP/V2.3/CP20170319/ksb_170320_025939_ooi_r_ls9.fits.fz",
+  "ext": 1,
+  "mjd": 57832.124766,
+  "mid": 57832.125405467596,
+  "ra": 109.43150836375881,
+  "dec": 41.35442077103968,
+  "sig": [
+   4.0,
+   0.5
+  ],
+  "seeing": 1.32,
+  "tie": {
+   "n": 397,
+   "scatter": [
+    0.012,
+    0.006
+   ],
+   "shift_arcsec": [
+    -0.033,
+    0.001
+   ]
+  },
+  "zp_scatter": 0.06,
+  "peak": {
+   "sn": 10.700317997267854,
+   "x": 1277.0,
+   "y": 2805.0,
+   "val": 0.8093658708112812,
+   "blank": 0.0,
+   "width": 1.04,
+   "cx": 1276.6666693201903,
+   "cy": 2804.595555912207,
+   "dE": -3.99,
+   "dN": 0.71,
+   "ra": 109.4300309134625,
+   "dec": 41.3546190169874,
+   "pixels": 13
+  },
+  "expected_sn": 12.4,
+  "planted_found": 0.92,
+  "deep": true,
+  "mag": 22.56,
+  "others": [
+   {
+    "ccd": "90prime 74310052-CCD2-r",
+    "mjd": 57431.178183,
+    "filt": "r",
+    "expected_sn": 9.8,
+    "sn": 2.3
+   },
+   {
+    "ccd": "90prime 74220084-CCD3-r",
+    "mjd": 57422.220738,
+    "filt": "r",
+    "expected_sn": 11.8,
+    "sn": 0.8
+   },
+   {
+    "ccd": "mosaic 3105971-CCD4-z",
+    "mjd": 57786.214039,
+    "filt": "z",
+    "expected_sn": 13.4,
+    "sn": 2.8
+   },
+   {
+    "ccd": "90prime 81310075-CCD1-g",
+    "mjd": 58131.307977,
+    "filt": "g",
+    "expected_sn": 6.8,
+    "sn": 1.6
+   },
+   {
+    "ccd": "90prime 81330075-CCD2-g",
+    "mjd": 58133.210954,
+    "filt": "g",
+    "expected_sn": 8.1,
+    "sn": 2.5
+   },
+   {
+    "ccd": "mosaic 74734-CCD3-z",
+    "mjd": 57458.13338,
+    "filt": "z",
+    "expected_sn": 8.6,
+    "sn": 1.1
+   },
+   {
+    "ccd": "mosaic 72112-CCD1-z",
+    "mjd": 57448.162477,
+    "filt": "z",
+    "expected_sn": 9.2,
+    "sn": 1.0
+   }
+  ],
+  "c1": true,
+  "c2": true,
+  "c3": true,
+  "shift_pass": 0,
+  "shift_n": 200,
+  "c4": true,
+  "passes": true
+ }
+]

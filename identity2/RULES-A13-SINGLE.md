@@ -41,3 +41,39 @@ The other exposures are measured again at the new places, same code and clauses,
    90prime 74240061-CCD3-g 2016-02-06 231.6 s ksb_160206_045351_ooi_g_ls9.fits.fz 107.84846 +41.65605 [0.1, 0.1]
    mosaic 3106316-CCD1-z 2017-02-03 250.1 s k4m_170203_051656_ooi_zd_ls9.fits.fz 110.16309 +41.55193 [0.1, 0.0]
 ```
+
+## Result of the second look, 16:28 UTC (`results/A13_second_look.json`)
+| Exposure | S/N | Offset from the place written before, E and N, arcsec | Shifted regions passing | Verdict |
+|---|---|---|---|---|
+| 24 Nov 2015 08:41 z | 7.1 | -0.10, +0.02 | 1/200 | passes |
+| 24 Nov 2015 08:47 z | 13.4 | +0.03, +0.07 | 2/200 | passes (not blind) |
+| 26 Jan 2016 z | 9.5 | -0.01, +0.07 | 0/200 | passes |
+| 6 Feb 2016 g | - | - | - | not deep enough (24%), does not count |
+| 3 Feb 2017 z | 7.0 | -0.12, +0.05 | 0/200 | passes |
+
+With the first look: **eight places on seven nights, November 2015 to March 2017.** One orbit takes all of them with ZTF and TESS: largest residual 0.09 arcsec, chi-square 2.7 for 16 numbers. a 68.776 +- 0.014, e 0.5351 +- 0.0001, i 19.108, node 27.358, q 31.975 +- 0.002 au (`results/A13_ground8.json`).
+
+## Rule for CFHT MegaCam, 16:28 UTC, before any of these images was fetched
+The CADC list has these exposures near the path at the right time (centre within the camera; some may miss it by a gap):
+```
+2228737 2017-11-17 u.MP9302 80 s 58074.486184 RA 114.37344 Dec +40.98114 1 sigma 0.11 x 0.03"
+2228768 2017-11-17 CaHK.MP9303 200 s 58074.578748 RA 114.37223 Dec +40.98196 1 sigma 0.11 x 0.03"
+2228769 2017-11-17 CaHK.MP9303 200 s 58074.581612 RA 114.37220 Dec +40.98199 1 sigma 0.11 x 0.03"
+2228779 2017-11-17 u.MP9302 80 s 58074.608737 RA 114.37185 Dec +40.98223 1 sigma 0.11 x 0.03"
+2229185 2017-11-22 r.MP9602 153 s 58079.513710 RA 114.30389 Dec +41.02588 1 sigma 0.11 x 0.03"
+2229186 2017-11-22 r.MP9602 147 s 58079.515928 RA 114.30385 Dec +41.02590 1 sigma 0.11 x 0.03"
+2229193 2017-11-22 r.MP9602 131 s 58079.530543 RA 114.30363 Dec +41.02603 1 sigma 0.11 x 0.03"
+2229463 2017-11-23 r.MP9602 30 s 58080.485117 RA 114.28901 Dec +41.03444 1 sigma 0.11 x 0.03"
+2229464 2017-11-23 r.MP9602 30 s 58080.485947 RA 114.28900 Dec +41.03445 1 sigma 0.11 x 0.03"
+2229465 2017-11-23 r.MP9602 300 s 58080.488338 RA 114.28896 Dec +41.03447 1 sigma 0.11 x 0.03"
+2229709 2017-11-24 r.MP9602 163 s 58081.479498 RA 114.27329 Dec +41.04317 1 sigma 0.11 x 0.03"
+2229716 2017-11-24 r.MP9602 137 s 58081.550442 RA 114.27212 Dec +41.04378 1 sigma 0.11 x 0.03"
+2229723 2017-11-24 r.MP9602 132 s 58081.565175 RA 114.27188 Dec +41.04391 1 sigma 0.11 x 0.03"
+2229724 2017-11-24 r.MP9602 121 s 58081.567122 RA 114.27185 Dec +41.04393 1 sigma 0.11 x 0.03"
+2240458 2018-01-16 u.MP9302 80 s 58134.389035 RA 112.96311 Dec +41.37663 1 sigma 0.08 x 0.03"
+2240964 2018-01-18 u.MP9302 80 s 58136.388354 RA 112.90574 Dec +41.38164 1 sigma 0.08 x 0.03"
+2241150 2018-01-19 u.MP9302 80 s 58137.386432 RA 112.87720 Dec +41.38388 1 sigma 0.08 x 0.03"
+2334145 2018-11-13 CaHK.MP9303 200 s 58435.626906 RA 116.72700 Dec +40.69719 1 sigma 0.10 x 0.04"
+2334549 2018-11-15 CaHK.MP9303 200 s 58437.619957 RA 116.70755 Dec +40.71550 1 sigma 0.10 x 0.04"
+```
+The r exposures of 22 to 24 November 2017 are measured with the same code, the same clauses and a region of 0.6 arcsec. "Empty on other nights" uses the Legacy Surveys exposures of that place. The u and CaHK exposures are not opened: r - u of such an object is about 2 to 3 mag, too faint for 80 to 200 s. A night passes if one of its exposures passes; a deep enough exposure without a source is a miss and is reported.

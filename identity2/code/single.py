@@ -6,7 +6,7 @@ from astropy.io import fits
 from astropy.wcs import WCS
 from scipy.ndimage import gaussian_filter, maximum_filter
 from onchip_lib import inside
-warnings.filterwarnings('ignore'); SES = requests.Session(); DEEP = dict(r=22.4, g=23.2, z=22.0)
+PAD = float(__import__("os").environ.get("PAD", 1.)); warnings.filterwarnings('ignore'); SES = requests.Session(); DEEP = dict(r=22.4, g=23.2, z=22.0)
 def get(u, p=None, n=6):
     for k in range(n):
         try:
@@ -49,7 +49,7 @@ def local(I, x, y, half):
 def zp(I, filt):
     P = I['P']; k = dict(g=2, r=3, z=4)[filt]; x, y = I['w'].all_world2pix(P[:, 0], P[:, 1], 0); x += I['sh'][0]; y += I['sh'][1]; ny, nx = I['F'].shape; ok = (x > 30) & (x < nx - 30) & (y > 30) & (y < ny - 30) & (P[:, k] > 17.5) & (P[:, k] < 20); v = [P[i, k] + 2.5 * np.log10(I['F'][int(round(y[i])), int(round(x[i]))]) for i in np.where(ok)[0] if I['F'][int(round(y[i])), int(round(x[i]))] > 0]; return float(np.median(v)), float(1.48 * np.median(abs(np.array(v) - np.median(v)))), len(v)
 def region(I, ra, de, sig):
-    x, y = I['w'].all_world2pix([ra], [de], 0); return float(x[0] + I['sh'][0]), float(y[0] + I['sh'][1]), 2.45 * sig[0] + 1, 2.45 * sig[1] + 1
+    x, y = I['w'].all_world2pix([ra], [de], 0); return float(x[0] + I['sh'][0]), float(y[0] + I['sh'][1]), 2.45 * sig[0] + PAD, 2.45 * sig[1] + PAD
 def sky(I, xx, yy, ra, de):
     r, d = I['w'].all_pix2world(np.ravel(xx) - I['sh'][0], np.ravel(yy) - I['sh'][1], 0); return ((r - ra) * np.cos(np.radians(de)) * 3600).reshape(np.shape(xx)), ((d - de) * 3600).reshape(np.shape(xx))
 def peak(I, ra, de, sig):
