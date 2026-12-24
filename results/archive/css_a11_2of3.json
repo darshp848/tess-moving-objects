@@ -802,5 +802,18 @@
 "exp": 30.0,
 "n_listed": 4,
 "sn_expected": 3.06
+},
+{
+"state": "program error ValueError('Input values did not match the format class jd:\\nTypeError: Input values for jd class must be finite doubles')",
+"place_orbit": "A11 step3",
+"key": [
+2460990,
+"catalina_lemmon",
+"n34020"
+],
+"night": "2025-11-11",
+"G_exp": 22.15,
+"exp": 30.0,
+"n_listed": 4
 }
 ]

@@ -2,3 +2,13 @@
 17:32:28 40 of 289 failed 0 images 0
 17:37:43 80 of 289 failed 0 images 2
 17:44:24 120 of 289 failed 0 images 2
+17:50:36 160 of 289 failed 0 images 2
+17:56:28 200 of 289 failed 0 images 3
+18:02:50 240 of 289 failed 0 images 3
+18:08:23 280 of 289 failed 0 images 3
+p4 PTF images 3 nights 2 failed windows 0 [('2011-01-28', 'R', 2), ('2014-02-22', 'R', 1)]
+18:10:48 0 of 289 failed 0 images 0
+18:16:44 40 of 289 failed 0 images 0
+18:22:26 80 of 289 failed 0 images 37
+18:27:54 120 of 289 failed 0 images 82
+18:34:41 160 of 289 failed 0 images 112
