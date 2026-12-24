@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lite import link, ephem, known
 GM, PT, PP, MASS, AS = link.GM, link.PT, link.PP, link.MASS, link.AS
 NG, NV = 40, 11; G = np.linspace(1 / 4.4, 1 / 140, NG) if 0 else 1 / np.geomspace(4.3, 150, NG); FV = np.linspace(-.95, .95, NV); K0 = np.sqrt(60 / 144)      # two nodes at +-K0 half lengths give the least-squares line of a parabola
+STAGE = 400.
 LIM = 30.     # worst right pair in test_screen.py: 13.7
 
 
@@ -97,7 +98,9 @@ def quick(src, tb, order, ntry=4):
         c = divmod(int(k), NV)
         if any(abs(c[0] - u[0]) < 2 and abs(c[1] - u[1]) < 2 for u in used): continue
         used.append(c); p0 = src.par[k]
-        try: p, c2, cov = fast_lm(D, p0.copy(), 15)
+        try:
+            p, c2, cov = fast_lm(D, p0.copy(), 4)
+            if 5 < c2 < STAGE: p, c2, cov = fast_lm(D, p, 15)          # hopeless pairs stop after four steps (test_stage.py)
         except np.linalg.LinAlgError: continue
         if best is None or c2 < best[1]: best = p, c2, cov
         if best[1] < 5 or len(used) >= ntry: break

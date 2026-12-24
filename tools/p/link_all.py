@@ -137,7 +137,7 @@ def chance1(S, f, rng, n=12000, maxfit=150, want=10**9):
 def job(a):
     i, todo = a; ta = PP_[i]; todo = [LL[k] for k in todo]; rng = np.random.default_rng([i, len(todo)] + [int(f.sha[:7], 16) for f in todo]); sec = {f.meta['sector']: SECT[f.meta['sector']] for f in todo}; out = []; tried = []
     if not sec: return out, tried
-    S = desk.Src(ta, sec, 4.1 * s_d(ta) + .4); C1 = {}
+    S = desk.Src(ta, sec, 4.1 * s_d(ta) + .4)
     for f in todo:
         tried.append(f.key)                                  # tried, also when no orbit can reach this CCD: the forward and reversed pair counts then agree
         if S.reach(f.meta['sector'], f.cen[2]) > 14: continue
@@ -149,8 +149,7 @@ def job(a):
             for j, q, good, T, d in pair_fits(S, f, at, lambda j: dict(tb, line=moved(f, tb, dx[j], dy[j])['line']) if j else tb, Y, (tb['line']['sigma_pos'], tb['line']['sigma_rate']), WW):
                 kind = {('fwd', 0): 'real', ('fwd', 1): 'shift', ('rev', 0): 'rev', ('rev', 1): 'revshift'}[ta['dir'], int(j > 0)]
                 if j and not good: continue
-                if good and f.key not in C1: C1[f.key] = chance1(S, f, rng, *((30000, 200) if not j else ()))
-                out.append(dict(kind=kind, good=bool(good), T=T, dist=d, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb['n'], za=ta['z'], zb=tb['z'], c1=C1[f.key][0] if good else None, dV=dmag(ta, tb, q), **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
+                out.append(dict(kind=kind, good=bool(good), T=T, dist=d, A=ta['id'], B=tb['id'], na=ta['n'], nb=tb['n'], za=ta['z'], zb=tb['z'], c1=None, dV=dmag(ta, tb, q), **{k: q[k] for k in ('chi2', 'dof', 'prob', 'r', 'sigma_r', 'a', 'e', 'i', 'q')}, par=q['par'], t0=q['t0']))
     return out, tried
 
 

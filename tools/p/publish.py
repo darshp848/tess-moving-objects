@@ -46,7 +46,7 @@ def c2(r):
     return tot
 # the same precision for the links of the null lists: with few random places many of them would read zero
 from multiprocessing import Pool
-Z = un + rev + rsh + sh; key = lambda r: (r['na'], tuple(P[r['nb']]['key'])); jobs = list({key(r): r for r in Z}.values()); world()
+Z = un; key = lambda r: (r['na'], tuple(P[r['nb']]['key'])); jobs = list({key(r): r for r in Z}.values()); world()
 with Pool(4) as pool: got = dict(zip(map(key, jobs), pool.map(one_fine, jobs, chunksize=1)))
 for r in Z: r['c1'], r['c1e'] = got[key(r)]
 C2.update({f"{P[r['na']]['dir']} {r['A']} {kk(P[r['na']]['key'])} {kk(P[r['nb']]['key'])}": list(got[key(r)]) for r in jobs}); cf.write_text(json.dumps(C2, default=float))
@@ -54,7 +54,7 @@ fw = [dict(q) for q in P if q['dir'] == 'fwd' and not q['known'] and not q['nois
 for q in fw: q['ecl'] = ahead.pool_rates(q)
 def one_pooled(r):
     a, b = P[r['na']], P[r['nb']]; m = b['key'][1]; s_, c_, k_ = map(int, re.findall(r'\d+', b['key'][0])); return ahead.pooled((dict(a, zmin=b['z'], h=dict(z=a['z'])), (s_, c_, k_), [q for q in fw if q['key'][1] == m], sum(l[1] == m for l in R['lists']), 5))
-Z3 = Z; k3 = lambda r: f"v3 {P[r['na']]['dir']} {r['A']} {r['B']}"; todo3 = list({k3(r): r for r in Z3 if k3(r) not in C2}.values())      # computed once, with the pool of that round
+Z3 = un + rev + rsh + sh; k3 = lambda r: f"v3 {P[r['na']]['dir']} {r['A']} {r['B']}"; todo3 = list({k3(r): r for r in Z3 if k3(r) not in C2}.values())      # computed once, with the pool of that round
 with Pool(4) as pool: C2.update(zip(map(k3, todo3), [list(map(float, q)) for q in pool.map(one_pooled, todo3, chunksize=1)]))
 cf.write_text(json.dumps(C2, default=float)); zs = {m: np.sort([q['z'] for q in fw if q['key'][1] == m]) for m in ('fast', 'slow')}
 nls = Counter(l[1] for l in R['lists'])
@@ -72,9 +72,9 @@ F = R['lists']; nf = sum(p['dir'] == 'fwd' for p in P); nk = sum(p['dir'] == 'fw
 row = lambda f: ' / '.join(f'{f(c):.1f}' for c in C); f1 = lambda r: '?' if r['dV'] is None else f"{r['dV']:+.2f}"
 o = [f'# Links between sectors (session P, round of {now} UTC, 24 December 2026)', '', 'Rules: `PROTOCOL-P.md`; version 2 since 13:40 UTC, version 3 (strength of the peaks) since 14:40 UTC. A link is two TESS peaks that one bound orbit can join. It is not a discovery, and "no match" only covers the lists named by the field owners and by session K.', '',
      f"**State:** {len(F)} peak lists from {len({l[0] for l in F})} CCD-sectors; {nf} forward peaks at z >= 6.5 ({nk} of them known or reported objects) and {len(P) - nf} reversed. Lists with more than 10 reversed peaks at 7.5 (`noisy`) count nowhere: {', '.join(f'{l[0]} {l[1]}' for l in F if l[3]) or 'none so far'}. Pairs without a known object: {sum(pairs['fwd'].values())} forward, {sum(pairs['rev'].values())} reversed.", '',
-     '## Links without a known object, c3 below 0.01', '| First peak | Second peak | z | Speed px/day | Orbit from the two lines | T (limit 16.8) | dV | c1 | c2 | c3 | desk (a) / (a2) / (b) | Verdict | Version 2 said |', '|---|---|---|---|---|---|---|---|---|---|---|---|---|']
+     '## Links without a known object, c3 below 0.01', '| First peak | Second peak | z | Speed px/day | Orbit from the two lines | T (limit 16.8) | dV | c1 | c2 | c3 | desk (a) / (a2) / (b) | Verdict |', '|---|---|---|---|---|---|---|---|---|---|---|---|']
 top = sorted([r for r in un if verdict(r) != 'chance level'], key=lambda r: (r['c3'], -r['za'] - r['zb'])); more = []; near = []
-def line(r): a, b = P[r['na']], P[r['nb']]; return f"| {r['A']} | {r['B']} | {r['za']:.1f}, {r['zb']:.1f} | {a['v']:.2f}, {b['v']:.2f} | r {r['r']:.1f} +- {r['sigma_r']:.1f}, a {r['a']:.1f}, e {r['e']:.2f}, i {r['i']:.1f}, q {r['q']:.1f} | {r['T']:.1f} | {f1(r)} | {r['c1']:.3f} +- {r['c1e']:.3f} | {c2(r):.2f} | {'under 0.00001' if r['c3'] < 1e-5 else format(r['c3'], '.5f')} | {desk['a'](r):.1f} / {desk['a2'](r):.1f} / {desk['b'](r):.1f} | {verdict(r)} | {old2(r)} |"
+def line(r): a, b = P[r['na']], P[r['nb']]; return f"| {r['A']} | {r['B']} | {r['za']:.1f}, {r['zb']:.1f} | {a['v']:.2f}, {b['v']:.2f} | r {r['r']:.1f} +- {r['sigma_r']:.1f}, a {r['a']:.1f}, e {r['e']:.2f}, i {r['i']:.1f}, q {r['q']:.1f} | {r['T']:.1f} | {f1(r)} | {r['c1']:.3f} +- {r['c1e']:.3f} | {c2(r):.2f} | {'under 0.00001' if r['c3'] < 1e-5 else format(r['c3'], '.5f')} | {desk['a'](r):.1f} / {desk['a2'](r):.1f} / {desk['b'](r):.1f} | {verdict(r)} |"
 for r in top + near: more.append(f"- {r['A']} with {r['B']}: pictures {png(P[r['na']])}; {png(P[r['nb']])}." + (' ' + S[r['A'], r['B']] if (r['A'], r['B']) in S else ''))
 o += [line(r) for r in top] + [] + ['', '- **c1**: chance links expected for this first peak with the unmatched peaks of this second list, in practice with the partner itself. **c2**: the same summed over all lists it was tried against. ', '- **c3**: chance links expected in an average list on that CCD with peaks at least as strong as these two. Where no random place linked, the value of one hit is given, which is an upper limit. **desk**: how many links with a c3 this small the null lists give over all pairs tried: (a) reversed lists, (a2) reversed lists at random places, (b) forward lists at random places.', *more]
 rest = [r for r in un if verdict(r) == 'chance level']; o += ['', f"**How to read this table:** {len(top)} links are listed; at this level the null lists give {desk['b'](dict(c3=.01)):.0f} to {desk['a'](dict(c3=.01)):.0f}. So a large part of the table, above all its lower half and the rows with a high T or no dV, is chance. The rows at the top with small T are the ones to follow. Fields without injections (S43 1-2, S59 1-2, S73) have no brightness check."]
@@ -118,4 +118,4 @@ if tb: b = b[:2] + ['**First: a third sector for linked pairs.** The joint orbit
 nf_ = W / 'NEXT-FIELDS.md'; prev = nf_.read_text().split('\n## ', 1)[1] if nf_.exists() and '\n## ' in nf_.read_text() else ''; of = W / 'NEXT-FIELDS-OLD.md'; o0 = of.read_text().split('\n', 2)[2] if of.exists() else ''
 of.write_text('# Old lists of the linking desk, for the record only. Do not take fields from here; see NEXT-FIELDS.md\n\n' + ('## ' + prev.strip() + '\n\n' if prev else '') + o0); dn = sorted(f for f, q in CL.items() if q[1] == 'done')
 nf_.write_text(hd.replace('Newest list first; take the first free field of the newest list. Claim it as usual.', 'One list, always the current one (old ones: `NEXT-FIELDS-OLD.md`). **Before you claim, read the claims of all branches:** S34 1-4 and S37 1-2 were claimed twice.') + '\n' + '\n'.join(b) + '\n\nDone on some branch, do not run again: ' + ', '.join(f'S{f[0]} {f[1]}-{f[2]}' for f in dn) + '.\n'); print(now, 'links listed:', len(top), 'new boxes', nb, 'best', best[:5])
-for r in top: print(r['A'], r['B'], 'c1 %.3f c3 %.6f' % (r['c1'], r['c3']), 'dV', r['dV'], verdict(r))
+for r in top: print(r['A'], r['B'], 'T %.1f' % r['T'], 'c1 %.3f c3 %.6f' % (r['c1'], r['c3']), 'dV', r['dV'], verdict(r))
