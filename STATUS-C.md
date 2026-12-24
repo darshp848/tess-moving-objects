@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 13:12 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 13:24 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -11,8 +11,9 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
 | S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
-| S10 1-4 | fast | 518.9, 1645.3 | 187.7282, -20.0261 at 1582.56 | 14.3, 4.2 | 11.5 | 7.6 | 22.6 |  |
-| S10 1-4 | slow | 1273.4, 1886.3 | 182.8969, -19.3955 at 1582.57 | 3.81, 0.01 | 34.1 | 7.7 | 22.8 |  |
+| S10 1-4 | slow | 1273.4, 1886.3 | 182.8969, -19.3955 at 1582.57 | 3.81, 0.01 | 34.1 | 7.7 | 22.8 | 2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object |
+| S21 1-3 | fast | 1512.4, 596.3 | 136.8259, 26.191 at 1884.11 | -11.8, 0.83 | 7.9 | 7.6 | 21.3 |  |
+| S21 1-3 | slow | 868.4, 425.5 | 132.6407, 26.2757 at 1884.12 | -5.98, -0.3 | 24.2 | 11.2 | 20.1 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -40,11 +41,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S43 1-1 | slow | not finished | | | |
 | S10 1-4 | fast | 57 / 15 / 4 | 18 / 1 / 0 | 32.0 |  |
 | S10 1-4 | slow | 9 / 9 / 9 | 0 / 0 / 0 | 24.23 |  |
-| S21 1-3 | fast | not finished | | | |
-| S21 1-3 | slow | not finished | | | |
+| S21 1-3 | fast | 32 / 6 / 3 | 7 / 1 / 0 | 30.86 |  |
+| S21 1-3 | slow | 9 / 7 / 6 | 1 / 1 / 0 | 24.15 |  |
+| S29 1-4 | fast | not finished | | | |
+| S29 1-4 | slow | not finished | | | |
 
-- Sum, fast: forward 231 / 56 / 13, reversed 119 / 11 / 2
-- Sum, slow: forward 62 / 49 / 42, reversed 12 / 4 / 2
+- Sum, fast: forward 263 / 62 / 16, reversed 126 / 12 / 2
+- Sum, slow: forward 71 / 56 / 48, reversed 13 / 5 / 2
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -89,7 +92,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S9 1-4 | slow | fwd | 1329.5, 1827.6 | 5.09, 0.19 | 10.4 | 22.3 | MATCH (535992) 2015 BF519 V 22.1 |  |
 | S9 1-4 | slow | fwd | 1456.9, 1729.5 | 3.51, 0.01 | 9.1 | 22.5 | MATCH 2015 BQ518 V 22.1 |  |
 | S9 1-4 | slow | fwd | 1004.1, 1324.2 | 2.05, -0.14 | 8.8 | 22.9 | MATCH (532037) Chiminigagua V 22.1 |  |
-| S30 1-3 | fast | fwd | 793.7, 1341.5 | 9.71, -1.9 | 11.6 | 22.2 | REPORTED GCT0088 V 21.8 | MOST LIKELY ALREADY KNOWN: GCT0088 (Cerati, SkyDex; no MPC designation in that list): a 24.16, e 0.489, i 29.2, r 13.3 au. Its orbit, with the place along it left free, gives speed 9.3 px/day (measured 9.6), direction 257.1 deg (257.4), V 21.8, path within 2.9 px. Worker E's code confirms the peak: 10.8 forward, 4.1 reversed |
+| S30 1-3 | fast | fwd | 793.7, 1341.5 | 9.71, -1.9 | 11.6 | 22.2 | REPORTED GCT0088 V 21.8 | REAL AND ALREADY KNOWN: Centaur GCT0088 (Cerati, SkyDex; listed there as not submitted to the MPC). Confirmed in three DECam nights. See results/followup/s0030_794_1341_ground.md |
 | S30 1-3 | fast | fwd | 565.0, 1535.9 | 7.93, -0.48 | 8.2 | 21.8 | nothing known | ARTEFACT: almost all the signal comes from the second half; the first half is masked and shows stripes |
 | S30 1-3 | slow | fwd | 407.7, 1049.2 | 1.73, -0.11 | 53.0 | 19.9 | MATCH (136199) Eris V 18.6 |  |
 | S30 1-3 | slow | fwd | 916.7, 1112.0 | 2.76, -0.07 | 18.5 | 21.6 | MATCH (303775) 2005 QU182 V 21.1 |  |
@@ -101,7 +104,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S10 1-4 | fast | fwd | 1586.4, 1024.7 | 7.28, -1.28 | 30.7 | 21.1 | MATCH (523770) 2014 XO40 V 20.8 |  |
 | S10 1-4 | fast | fwd | 95.8, 535.0 | 6.42, 0.05 | 14.4 | 22.0 | MATCH (748122) 2013 FN28 V 21.5 |  |
 | S10 1-4 | fast | fwd | 432.5, 1448.4 | 6.61, -0.35 | 14.2 | 22.1 | MATCH (558168) 2014 XQ40 V 21.6 |  |
-| S10 1-4 | fast | fwd | 518.9, 1645.3 | 14.3, 4.2 | 7.6 | 22.6 | nothing known |  |
+| S10 1-4 | fast | fwd | 518.9, 1645.3 | 14.3, 4.2 | 7.6 | 22.6 | nothing known | ARTEFACT: a diagonal streak, a faster asteroid crossing the path |
 | S10 1-4 | slow | fwd | 1270.4, 1128.1 | 3.41, -0.08 | 10.8 | 22.1 | MATCH (471288) 2011 GM27 V 21.6 |  |
 | S10 1-4 | slow | fwd | 95.9, 535.1 | 6.43, 0.03 | 12.3 | 21.8 | MATCH (748122) 2013 FN28 V 21.5 |  |
 | S10 1-4 | slow | fwd | 1715.1, 1041.4 | 5.44, -0.82 | 11.3 | 22.0 | MATCH (523787) 2015 DV224 V 21.9 |  |
@@ -109,8 +112,17 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S10 1-4 | slow | fwd | 1443.0, 229.9 | 3.99, 0.4 | 8.6 | 22.5 | MATCH (471150) 2010 FC49 V 21.8 |  |
 | S10 1-4 | slow | fwd | 354.2, 1853.0 | 3.66, 0.24 | 8.4 | 22.8 | MATCH 2010 EQ65 V 22.3 |  |
 | S10 1-4 | slow | fwd | 1033.6, 1911.1 | 3.71, -0.02 | 7.9 | 22.7 | MATCH (560552) 2015 GO50 V 22.2 |  |
-| S10 1-4 | slow | fwd | 1273.4, 1886.3 | 3.81, 0.01 | 7.7 | 22.8 | NEAR 2026 ER137 V 22.7; WEAK 2026 DF89 V 23.2; WEAK 2026 DN89 V 23.0; WEAK 2026 EK132 V 24.0; WEAK 2026 FU37 V 23.4; WEAK 2026 GH21 V 23.0; WEAK 2026 GR130 V 23.5; WEAK 2026 HR21 V 23.9; REPORTED GCT0127 V 23.1; CROSS (12387) Tomokofujiwara V 16.7 |  |
+| S10 1-4 | slow | fwd | 1273.4, 1886.3 | 3.81, 0.01 | 7.7 | 22.8 | NEAR 2026 ER137 V 22.7; WEAK 2026 DF89 V 23.2; WEAK 2026 DN89 V 23.0; WEAK 2026 EK132 V 24.0; WEAK 2026 FU37 V 23.4; WEAK 2026 GH21 V 23.0; WEAK 2026 GR130 V 23.5; WEAK 2026 HR21 V 23.9; REPORTED GCT0127 V 23.1; CROSS (12387) Tomokofujiwara V 16.7 | 2026 ER137 is within 15 px with a similar rate (class NEAR): probably that object |
 | S10 1-4 | slow | fwd | 232.3, 368.9 | 5.02, -0.11 | 7.6 | 22.5 | MATCH (532027) 2013 EH154 V 22.3 |  |
+| S21 1-3 | fast | fwd | 1785.3, 609.9 | -8.24, -0.38 | 16.0 | 21.6 | MATCH (136204) 2003 WL7 V 20.9 |  |
+| S21 1-3 | fast | fwd | 896.9, 1900.3 | -7.14, 0.58 | 12.2 | 22.2 | MATCH (636872) 2014 YX49 V 21.9 |  |
+| S21 1-3 | fast | fwd | 1512.4, 596.3 | -11.8, 0.83 | 7.6 | 21.3 | nothing known |  |
+| S21 1-3 | slow | fwd | 674.0, 1526.3 | -3.54, 0.1 | 14.2 | 21.8 | MATCH (523757) 2014 WH509 V 21.4 |  |
+| S21 1-3 | slow | fwd | 1251.6, 910.6 | -3.79, 0.18 | 13.6 | 22.0 | MATCH (523758) 2014 WJ509 V 21.6 |  |
+| S21 1-3 | slow | fwd | 868.4, 425.5 | -5.98, -0.3 | 11.2 | 20.1 | CROSS (83) Beatrix V 11.6 |  |
+| S21 1-3 | slow | fwd | 1328.2, 329.6 | -3.93, 0.17 | 10.9 | 22.1 | MATCH (469421) 2001 XD255 V 21.6 |  |
+| S21 1-3 | slow | fwd | 1976.2, 1521.1 | -3.83, 0.15 | 8.0 | 22.5 | MATCH (558224) 2014 YC50 V 22.3 |  |
+| S21 1-3 | slow | fwd | 913.4, 583.0 | -4.04, 0.12 | 7.7 | 22.6 | MATCH 2011 BN170 V 22.2 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -191,3 +203,13 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S10 1-4 | slow | 2026 EM122 | 22.4 | 3.8 | 762, 141 | no |
 | S10 1-4 | slow | 2026 FL37 | 22.4 | 3.6 | 679, 1148 | no |
 | S10 1-4 | slow | 2026 DO69 | 22.5 | 3.5 | 619, 1447 | no |
+| S21 1-3 | fast | (136204) 2003 WL7 | 20.9 | 8.2 | 1786, 610 | 16.0 |
+| S21 1-3 | fast | (636872) 2014 YX49 | 21.9 | 7.2 | 898, 1900 | 12.2 |
+| S21 1-3 | fast | C/2021 C5 (PANSTARRS) | 22.2 | 16.9 | 1596, 1634 | no |
+| S21 1-3 | slow | (523757) 2014 WH509 | 21.4 | 3.5 | 674, 1526 | 14.2 |
+| S21 1-3 | slow | (523758) 2014 WJ509 | 21.6 | 3.8 | 1252, 911 | 13.6 |
+| S21 1-3 | slow | (469421) 2001 XD255 | 21.6 | 3.9 | 1328, 330 | 10.9 |
+| S21 1-3 | slow | 2011 BN170 | 22.2 | 4.0 | 914, 583 | 7.7 |
+| S21 1-3 | slow | (558224) 2014 YC50 | 22.3 | 3.8 | 1976, 1521 | 8.0 |
+| S21 1-3 | slow | (535231) 2014 YJ50 | 22.4 | 4.2 | 1531, 106 | 7.4 |
+| S21 1-3 | slow | (688708) 2012 WD37 | 22.4 | 4.1 | 1132, 1749 | 7.0 |
