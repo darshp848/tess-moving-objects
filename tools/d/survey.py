@@ -16,8 +16,10 @@ def push(msg):
     return False
 def claims():
     sh('git fetch -q origin'); C = {}
-    for b, X in (('lead', 'A'), ('survey-b', 'B'), ('survey-c', 'C'), ('survey-e', 'E')):
-        t = sh(f'git show origin/{b}:CLAIMS-{X}.csv')
+    L = sh("for b in $(git for-each-ref --format='%(refname:short)' refs/remotes/origin); do git ls-tree $b --name-only | grep -E '^CLAIMS-.*csv' | sed \"s#^#$b #\"; done").stdout.split('\n')
+    for b, X in {(l.split()[0], l.split()[1]) for l in L if l.strip()}:
+        if X == 'CLAIMS-D.csv': continue
+        t = sh(f'git show {b}:{X}')
         if t.returncode: continue
         for l in t.stdout.splitlines():
             m = re.findall(r'\d+', l.split('T')[0] if False else ','.join(l.split(',')[:3]))
@@ -63,7 +65,7 @@ for s, c, d, p in queue():
         if n in t: print('skip', n, 'done by lead', flush=True); continue
     if k not in mine:
         open(f, 'a').write(f'{s},{c},{d},{p},{now():%Y-%m-%dT%H:%M:%SZ}\n'); push(f'Worker D claims {n}')
-        if k in claims(): print('claimed by both at the same time, B keeps it:', n, flush=True); continue
+        if k in claims(): print('claimed by both at the same time, the other keeps it:', n, flush=True); continue
     print(f'{now():%H:%M} start', n, flush=True); t0 = time.time()
     for tr in range(2):
         with open(LOG/f'{n}.log', 'a') as L: r = subprocess.run([sys.executable, '-u', '-m', 'search.field', str(s), str(c), str(d), 'd', 'keep'], cwd=RUN, stdout=L, stderr=subprocess.STDOUT)

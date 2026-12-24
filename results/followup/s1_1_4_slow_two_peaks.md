@@ -19,3 +19,5 @@ Orbit clouds from Sector 1 alone, all bound orbits, forward and backward (`searc
 - "Linked candidate" only if fewer than 0.05 chance links are expected (`search.chance`).
 - If Q is 2025 NA550, a match has to agree with its orbit too.
 - The whole standard search is run, and the field counts as a survey field.
+
+**13:36:** worker M claimed S28 1-4 at 13:27, after this rule was pushed (13:09 by the server clock). I stopped my own run of it before any search. M's peak lists are used for the test.
