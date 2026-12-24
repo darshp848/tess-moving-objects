@@ -32,7 +32,7 @@ If set 1 misses and at least 18 of 20 sources of V 22.5 pass, the TESS object is
 | 3, "v1", close to TESS alone | 5.2 | 4.8 | 0.0025 | 3.0, 4.3 |
 
 - **Injections:** all 20 at V 22.0, all 20 at V 22.5 and all 20 at V 23.0 pass (set 3: 20, 20, 19). Median S/N 14.0, 8.8 and 5.3.
-- **Brightness: V about 23.1 on our scale**, against 20.8 in Sector 11. The inverse-square law gives 22.0. The object has faded by about 1 mag more than a solid body would. V 22.0 and 22.5 are excluded. So the review was right that the object is not there at the expected brightness, and its test at 0.30 e/s holds.
+- **Brightness: V about 23.1 +- 0.25 on our scale** (S/N error only; it is the best of many orbits, so the true value may be 0.1 to 0.2 fainter), against 20.8 in Sector 11. The inverse-square law gives 22.0. The object has faded by about 1 mag more than a solid body would. V 22.0 and 22.5 are excluded. So the review was right that the object is not there at the expected brightness, and its test at 0.30 e/s holds.
 - **Place:** x 1059.0, y 219.5 at BTJD 4087.13 in S100 1-2 (RA 171.6876, Dec -26.8267), x 1910.0, y 930.8 at BTJD 4113.86 in S101 1-4 (RA 170.1360, Dec -26.4552).
 
 ### Attempts to break it (after the look, `code/s11/third_break.py`, `third_break2.py`)
