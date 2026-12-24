@@ -77,3 +77,4 @@ p4two i0308 243.04988 -29.02867 axes 79.2 x 2.8 PA 91
 p4two r0309 243.05600 -29.03533 axes 79.2 x 2.8 PA 91
 p4two i0309 243.05607 -29.03542 axes 79.2 x 2.8 PA 91
 Rule: r and i of one night are looked at together with the other night. Pass = sources in at least two of the four images on both nights, S/N >= 4.5 each, inside the 95% ellipse, on one orbit (motion between the nights as the orbit says, within 0.6 arcsec, about 30 arcsec) and not at a Gaia, NSC or Legacy source, star-like. Chance rate: the same with the night-to-night motion reversed and with 50 shifted ellipses. An image counts only if its 5 sigma depth is r 21.9 or i 21.6.
+Thu Dec 24 13:58:33 UTC 2026 p4, VST 25 s images: 5 sigma depth r 20.3 and 20.6, i 20.1 and 20.6, far above the limits set (r 21.9, i 21.6). They cannot test the object. No source passed.

@@ -7,3 +7,5 @@ Pass = S/N >= 5 and higher than at all 200 places (p = 0.005).
 CONFIRMED only if the last two forward tests (days 111 to 470 and 471 to 840) both pass. A pass in only one of them, or only in earlier ones, is reported as not confirmed. One try; no other windows.
 Step 1 of the old recipe (90 deepest images, 168 regions) is not used, since it had no power in S7 1-4.
 Identity: the fitted orbit is compared with the MPC and reported lists, with GCT0287 and GCT0301, and with the published TESS TNOs and candidates (same limits as before: 0.5 au in a, 0.02 in e, 0.2 deg in i, 0.5 au in r).
+Thu Dec 24 13:59:43 UTC 2026 RESULTS so far. Orbit from +-33 days (48 images, S/N 9.3): days 33 to 60, 64 new images, S/N 9.8 against at most 4.4: passes. Orbit from +-60 days: rest of the season, 155 new images, S/N 16.5 against at most 4.2: passes. The deciding seasons are still running and not seen.
+CHANGE for lack of time, before either control was run: the controls run only through the first three stages (+-33, +-60, -130 to 110), so they have two forward tests. The control finds the object if the last of them passes and the orbit agrees with JPL.
