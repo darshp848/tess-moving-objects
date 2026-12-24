@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-12:58 UTC, 24 Dec 2026.
+13:19 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -10,9 +10,13 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 
 | Field | 6 to 18 px/day | Depth | 1 to 6 px/day | Depth | Minutes |
 |---|---|---|---|---|---|
+| s0010_1_3 | 39:13 / 7:0 / 2:0 | 27 30 33 37 39 | 10:1 / 6:0 / 5:0 | 12 20 25 31 36 | 9 |
+| s0005_1_3 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 0 fields, forward:reversed: 0:0 at 6.5, 0:0 at 7, 0:0 at 7.5, 0:0 at 8.  
-Total 1 to 6 px/day, 0 fields, forward:reversed: 0:0 at 6.5, 0:0 at 7, 0:0 at 7.5, 0:0 at 8.  
+Total 6 to 18 px/day, 1 fields, forward:reversed: 39:13 at 6.5, 7:0 at 7, 2:0 at 7.5, 2:0 at 8.  
+Total 1 to 6 px/day, 1 fields, forward:reversed: 10:1 at 6.5, 6:0 at 7, 5:0 at 7.5, 4:0 at 8.  
+
+Claimed, not finished: s0005_1_3.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -24,6 +28,13 @@ The full known-object check belongs to session K. V is the value printed by the 
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
+| s0010_1_3_fast_fwd1 | 1664.1, 1422.0 | 12.31, 1.23 | 7.9 | 16.8 | 21.9 | 0.95 | (769015) 2015 GM83 |
+| s0010_1_3_fast_fwd2 | 1699.5, 683.5 | 11.57, -3.04 | 9.4 | 9.35 | 22.3 | 0.88 | 2020 FP7 |
+| s0010_1_3_slow_fwd1 | 361.4, 533.9 | 3.73, 0.18 | 46.8 | 18.3 | 21.3 | 0.88 | (120132) 2003 FY128 |
+| s0010_1_3_slow_fwd2 | 2049.1, 1280.1 | 3.6, -0.27 | 38.3 | 15.7 | 21.7 | 0.88 | (671087) 2014 FY71 |
+| s0010_1_3_slow_fwd3 | 1155.4, 1983.3 | 4.48, -0.14 | 32.0 | 11.0 | 22.3 | 0.94 | (690456) 2014 GK65 |
+| s0010_1_3_slow_fwd4 | 1294.3, 2015.8 | 3.37, 0.13 | 43.7 | 11.67 | 22.4 | 0.89 | 2026 JD12 |
+| s0010_1_3_slow_fwd5 | 1515.5, 1567.7 | 5.24, -0.38 | 23.1 | 7.53 | 22.5 | 0.86 | 2015 GZ89 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -35,7 +46,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
 | 0 to 20 | 0 | 0 | 0 |
-| 20 to 21 | 0 | 0 | 0 |
+| 20 to 21 | 1 | 1 | 1 |
 | 21 to 21.5 | 0 | 0 | 0 |
-| 21.5 to 22 | 0 | 0 | 0 |
-| 22 to 22.5 | 0 | 0 | 0 |
+| 21.5 to 22 | 4 | 4 | 4 |
+| 22 to 22.5 | 4 | 2 | 1 |
