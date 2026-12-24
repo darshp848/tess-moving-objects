@@ -1,0 +1,53 @@
+{
+ "night": 55507,
+ "unique_other_night_warps_read": 51,
+ "sn_sum": -1.1267096996307373,
+ "expected_if_fixed_source_r22p27": 21.952241897583008,
+ "by_filter": {
+  "g": [
+   10,
+   -3.0
+  ],
+  "i": [
+   16,
+   -0.01
+  ],
+  "r": [
+   12,
+   -0.14
+  ],
+  "z": [
+   13,
+   0.32
+  ]
+ },
+ "the_night": {
+  "warps": [
+   {
+    "file": "rings.v3.skycell.2096.031.wrp.g.55507_53244.fits",
+    "mjd_mid": 55507.53267148149,
+    "predicted_ra": 56.6589482411413,
+    "predicted_dec": 37.562296394441915
+   },
+   {
+    "file": "rings.v3.skycell.2096.031.wrp.g.55507_53566.fits",
+    "mjd_mid": 55507.535891481486,
+    "predicted_ra": 56.65885616349529,
+    "predicted_dec": 37.56228764735655
+   },
+   {
+    "file": "rings.v3.skycell.2096.031.wrp.g.55507_54426.fits",
+    "mjd_mid": 55507.54449148149,
+    "predicted_ra": 56.658610310110795,
+    "predicted_dec": 37.562264204752516
+   },
+   {
+    "file": "rings.v3.skycell.2096.031.wrp.g.55507_54794.fits",
+    "mjd_mid": 55507.54817148148,
+    "predicted_ra": 56.65850514019601,
+    "predicted_dec": 37.562254138116174
+   }
+  ],
+  "note": "stack maximum of the night within +-6 arcsec is at offset 0.0, 0.0 (grid 0.25 arcsec) from these predicted places; S/N 5.98; single warps 4.15 and 4.33"
+ }
+}

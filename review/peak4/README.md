@@ -1,6 +1,6 @@
 # Peak 4: second independent review (session R, subagent)
 
-24 December 2026, 12:23 to about 14:30 UTC. Private. Nothing was sent or submitted to anyone. No account or login was used.
+24 December 2026, 12:23 to 13:55 UTC. Private. Nothing was sent or submitted to anyone. No account or login was used.
 All code here is my own (`eph.py`, `lib.py`, `dl.py`, `extract.py`, `analyse.py`, ...). I read their scripts but did not import them.
 Rules and their times are in `rules.txt`. Downloads are in `/home/user/work-r/peak4/` (not in the repository).
 
@@ -8,11 +8,12 @@ Rules and their times are in `rules.txt`. Downloads are in `/home/user/work-r/pe
 
 I tried to break the claim and could not. The source is real, it moves on the claimed orbit, and it is not a fixed sky source or subtraction residue.
 
-- An orbit that I fitted myself to ZTF images **before 1 April 2021 only, with no TESS term and no prior**, predicts the 550 later images (April 2021 to October 2026). Stacked at the exact predicted places, with nothing fitted: **S/N 26.0** (expected 24.8 from their magnitudes). 196 rigidly shifted tracks reach 3.1; 300 scrambled stacks reach 2.5.
+- An orbit that I fitted myself to ZTF images **before 1 April 2021 only, with no TESS term and no prior**, predicts the 550 later images (April 2021 to 2026-09-02). Stacked at the exact predicted places, with nothing fitted: **S/N 26.0** (expected 24.8 from their magnitudes). 196 rigidly shifted tracks reach 3.1; 300 scrambled stacks reach 2.5.
 - The same sky one year earlier and one year later is empty: S/N -0.2 and +0.4, where a source like this would give 37 and 33.
 - My ZTF-only orbit falls on the TESS peaks through my own TESS geometry: 0.15 pixel from the Sector 19 peak at its time, 0.35 and 0.5 pixel from the Sector 59 and 73 places.
-- No timing or light-time mistake in the peak 4 code path. Two real but harmless flaws in their text and test design are listed under "Mistakes".
-- There are still **no single-night positions**. No ZTF night can reach S/N 5 (best expected 3.5). The Pan-STARRS1 test is in section 7.
+- No timing or light-time mistake in the peak 4 code path. The flaws I found in their text and test design do not change the conclusion; they are listed under "Mistakes".
+- Pan-STARRS1 warps of 2010 to 2014, stacked at the places of my frozen ZTF orbit: **S/N 13.6** at the exact place, in four filters, 4 to 9 years before the first ZTF image. A known object of the same brightness gives 21 with the same code. By the letter of my rule the stack is "no decision" (one of 240 displaced controls is as high, from star residue); see the Pan-STARRS section.
+- Single-night positions: ZTF has none and cannot have any (best expected night 3.5). Pan-STARRS1 has **one** night that passes the rule (2010-11-07, S/N 6.0).
 
 Verdict in the repository's words is at the end.
 
@@ -122,11 +123,37 @@ JPL small-body identification, asked on 24 December 2026 at 12:35 to 12:40 UTC, 
 
 **ZTF (`t7_ztf_nights.json`).** For r 22.27 the best night is expected to give S/N 3.5; no night can reach 5, and 15 of 522 nights can reach 3. Seven 7-day bins can reach 5 in expectation. So ZTF cannot give single-night positions for this object. The 23 block stacks of section 3 (S/N 5 to 10 each, 1 to 5 months long, centroids good to 0.2" to 0.4") are the nearest thing; they are sums along the orbit, not single-night positions. No rule for single nights was written before I saw nightly sums, so I claim none.
 
-**Pan-STARRS1 warps, 2009 to 2014.** See the section "Pan-STARRS1" below (rule in `rules.txt`, written before any pixel).
+**Pan-STARRS1 warps, 2010 to 2014.** See the next section: one night passes.
 
 **CFHT and others.** Not searched by me. Their note says CADC holds no CFHT, Subaru or Gemini image of the place.
 
-PANSTARRS_SECTION
+## Pan-STARRS1, 2010 to 2014 (`ps1_list.py`, `ps1.py`, `ps1_nights.py`, `ps1_other.py`, `ps1_map.py`; picture `maps_ps1.png`)
+
+This is the adviser's test: a second telescope, years before the fitted span, a frozen orbit, displaced controls, and a depth check first. The rule was written at 13:08 UTC before any Pan-STARRS pixel at a predicted place (`rules.txt`).
+
+- Orbit: `orbit_ztf_all.json`, my fit to all my ZTF images 2018 to 2026 (S/N 38.1; a 39.188, e 0.1033, i 16.802). No TESS term. Frozen before the Pan-STARRS work. The early-only orbit is 1.3" from it in 2012, their final orbit 2.4".
+- Images: 79 warps in g, r, i, z hold the place (y left out). The cutout service failed ("FITS file not found"), so whole skycell files were fetched. The stack of the same skycell and filter is scaled and subtracted. 53 regions usable; in 35 warps on 18 nights the place itself is usable.
+- **Depth check first:** (666184) 2009 YS26, JPL V 22.2 to 22.4, picked from catalogue numbers before its pixels. At its JPL places, nothing fitted: **S/N 21.2** in 34 warps on 19 nights; 240 shifted places reach 3.3. That is 0.59 of the value expected for r = V - 0.5, and its measured r-equivalent is 22.32, the same as peak 4. The depth rule (>= 5 and >= 0.5) is passed: the method reaches an object this faint.
+
+| Peak 4 in Pan-STARRS1 | Value |
+|---|---|
+| S/N at the exact frozen place, nothing fitted | **13.6** (weights predict 19.3 for r 22.27; ratio 0.70, the known object gave 0.59) |
+| Best S/N over 2,000 allowed orbit draws (the rule's statistic) | 13.7 |
+| Stack maximum within +-6" | at offset 0.0", 0.0" (grid 0.25"); map beyond 3": mean 0.01, scatter 0.97, highest 3.6 |
+| By filter | g 6.6 (8 warps), r 9.1 (13), i 5.0 (3), z 6.3 (11) |
+| Single warps at the place | 35 values from -0.6 to 5.0; 34 positive |
+| 240 displaced controls, exact place | mean 0.43, scatter 1.64, highest 10.4: none as high as 13.6 |
+| 240 displaced controls, best over the same draws | median 2.6, 95th percentile 8.3, highest 13.8: **one is as high** |
+| Post hoc (not in the rule): single reads beyond +-5 sigma left out everywhere | target 12.7 exact, 13.7 best; controls highest 3.5 exact, 4.2 best |
+
+**By the letter of my rule this is "no decision"**: the rule asked for a value above every control, and one control of 240 reaches 13.8. The control tail is made by single warps with star residue (0.2% of single control reads are above 5 sigma; the field is at galactic latitude -10). The target sum has no such warp. With those reads left out on both sides the controls behave (highest 4.2) and the target stays at 13. That robust version was not written in advance, so I give it as support, not as the test. Read plainly: the object is in the Pan-STARRS1 images of 2010 to 2014 at the places the ZTF orbit gives, to within about 0.25", in four filters.
+
+**Single nights (rule T7b, written 13:42 UTC, after I had seen the nightly sums but before maps, centroids and other-night reads).**
+- **One night passes: 2010-11-07 (MJD 55507.53 to 55507.54), two g warps, S/N 4.15 and 4.33, sum 5.98 at the exact place; the highest point of the night's map within +-6" is at offset 0.0", 0.0".** Predicted places: RA 56.65895, Dec +37.56230 (first warp) and 56.65886, +37.56229 (second). The same sky in 51 warps of other nights: S/N -1.1 in sum (a fixed source of this brightness would give about 22); the 10 g warps give -3.0, which is what one expects if the g stack holds a source that was there on one night only.
+- 2012-12-31 (MJD 56292, five warps, S/N 5.4) fails my point (iv): it falls to 2.8 without its strongest warp (5.03).
+- No other night reaches 5 (2.7 to 4.5). In 11 of the 18 nights the highest point of the night's +-6" map lies within 0.6" of the predicted place.
+- Positions: the stack centre gives one normal place for 2010 to 2014 good to about 0.25"; the 2010-11-07 night gives one position good to about 0.3". Neither was put into an orbit fit by me.
+
 
 ## Mistakes found
 
@@ -147,6 +174,16 @@ PANSTARRS_SECTION
 - Relativity and bodies other than the Sun and eight planets in my ephemeris (well below 0.01").
 - ZTF colour terms and phase effects; the magnitudes are on ZTF zero points.
 - CFHT, Subaru, DECam archives.
-- I did not write a rule before looking at nightly ZTF sums, so no nightly value is evidence.
+- I did not write a rule before looking at nightly ZTF sums, so no nightly ZTF value is evidence.
+- Pan-STARRS1: the time scale of MJD-OBS (a 37 s doubt is 0.04"), the photometric scale of my stack-subtracted fluxes (both objects come out at 0.6 to 0.7 of the expected S/N), the y band, and 44 of 79 warps where the place is masked, off the chip or on a star. The Pan-STARRS places were not put into an orbit fit.
+- The single-night rule T7b was written after I had seen the nightly sums (not the maps or the other-night reads). That is a weakness of the one night that passes.
 
-VERDICT_SECTION
+## Verdict
+
+In the repository's words: **linked candidate**, and that by the letter only.
+
+- "Confirmed from the ground" needs at least two nights that passed a rule written before looking. There is **one** such night (Pan-STARRS1, 2010-11-07, S/N 6.0). ZTF has none and cannot have one (best expected night 3.5).
+- Do stacked seasons meet the rule? In my judgment they meet its purpose but not its wording. The purpose is independence and a rule fixed in advance. Five held-out ZTF seasons (S/N 10.2, 15.2, 12.3, 11.6, 7.0) each pass a zero-freedom rule on an orbit that never saw them; the same sky a year apart is empty; a second telescope shows the source 4 to 9 years before the fitted span at S/N 13.6. That is stronger than two 5-sigma nights. But a stack along an orbit is not a night, and the Pan-STARRS stack is "no decision" by the letter of my own rule. If the owner wants the stronger word, it should read "confirmed from the ground in stacked images of two telescopes; one single-night position (S/N 6); no astrometry from single images yet".
+- I found no reason to doubt that the object is real and on this orbit. Whether it is unknown rests on the catalogue checks (JPL by position: nothing within 2' on four dates, 24 December 2026; the rest is the first review's work). Nothing here shows that nobody else has found it.
+- Next step that would settle the wording: one deep image on two nights. The object is near opposition now. Predicted geocentric place from my all-ZTF orbit: 2026-12-25.0 UTC RA 92.94941, Dec +38.93402; 2027-01-15.25 UTC RA 92.30863, Dec +38.89661. Their orbit gives places 0.5" from these. r is 22.25, so a 2 m to 4 m telescope reaches it in minutes. That needs the owner; I asked no one.
+

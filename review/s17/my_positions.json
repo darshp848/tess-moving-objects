@@ -1,0 +1,609 @@
+{
+ "what": "Reviewer (session R) blind measurement of the S17 1-3 slow object in 5 DECam CCD images. Written before reading any measurement of sessions A, F or the lead.",
+ "frame": "ICRS, Gaia DR3 reference frame (Gaia-CRF3); astrometric place at mid-exposure as seen from the telescope",
+ "errors": "1 sigma per axis; RA errors are on the sky (RA*cos Dec)",
+ "images": [
+  {
+   "exposure": "c4d_180902_061924",
+   "expnum": 767967,
+   "ccd": "N1",
+   "filter": "z",
+   "source": "Legacy Surveys viewer layer ls-dr10",
+   "mid_utc": "2018-09-02T06:20:04.411",
+   "mid_mjd_utc": 58363.26393994375,
+   "exptime_s": 80.0,
+   "header_date_obs": "2018-09-02T06:19:24.527550",
+   "header_openshut": "2018-09-02T06:19:24.411140",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 9.679206054952125,
+   "dec_deg": 23.04580793912705,
+   "err_ra_cosdec_arcsec": 0.048516454415427485,
+   "err_dec_arcsec": 0.049613419141827535,
+   "err_centroid_ra_arcsec": 0.04775035252641661,
+   "err_centroid_dec_arcsec": 0.04902020962402348,
+   "err_tie_ra_arcsec": 0.008587792652782906,
+   "err_tie_dec_arcsec": 0.007649209590503769,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.17948861287850398,
+     0.17208619962677196
+    ],
+    "centroid_px_injections": [
+     0.1863755278760391,
+     0.18200957604056384
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.003253051219286744,
+    "tie_model_spread_arcsec": [
+     0.007902630570003474,
+     0.006849624519101675
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.0005737766811857823,
+     -0.0006815809567266109
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     -0.0015553351850628144,
+     0.0018475599971662661
+    ],
+    "tie_star_median_bprp": 1.5689087,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 14.167818706383457,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 61,
+   "tie_rms_ra_arcsec": 0.01274540249015127,
+   "tie_rms_dec_arcsec": 0.014930718474730265,
+   "tie_radius_arcmin": 5.975755671226526,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 164,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.002094455970862546,
+     -0.0017560853379450236
+    ],
+    "Ball_quad": [
+     0.0011493631195237995,
+     -0.004075938690561998
+    ],
+    "A4": [
+     -0.011728005958052092,
+     -0.004167012744460408
+    ],
+    "A6": [
+     -0.010593194021672308,
+     0.0005598298784548206
+    ],
+    "Aall_quad": [
+     -0.006963300255283655,
+     -0.010333189088385097
+    ]
+   },
+   "pixel_xy_0based": [
+    715.5686338378367,
+    506.9112058030449
+   ],
+   "edge_dist_px": 506.9112058030449,
+   "psf_fwhm_arcsec": 1.2186589993593706,
+   "airmass": 1.68,
+   "mag": 21.3084448146165,
+   "mag_err": 0.07663931391170042,
+   "mag_tied_to": "Legacy Surveys DR10 tractor point-source z magnitudes (DECam system, AB) of 130 Gaia tie stars with z 17.0-20.8, from Data Lab table ls_dr10.tractor; no colour term",
+   "zp_scatter": 0.012545127707337613,
+   "width_ratio_object_to_stars": 1.0137783431609215,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    0.020058190328197383,
+    0.028580857386373282
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2018-10-13",
+     "exptime": 210.0,
+     "forced_sn": -1.380148900720065,
+     "max_sn_within_1p5arcsec": 1.624841780513308,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2014-08-11",
+     "exptime": 129.0,
+     "forced_sn": -0.7904005388219852,
+     "max_sn_within_1p5arcsec": 1.1196921391462287,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": null,
+     "date": "",
+     "exptime": null,
+     "forced_sn": null,
+     "max_sn_within_1p5arcsec": null,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2017-10-25",
+     "exptime": 101.0,
+     "forced_sn": -0.14469315627292387,
+     "max_sn_within_1p5arcsec": 1.6543156042710552,
+     "approx_5sigma_limit_mag": 22.72032251031026
+    }
+   ],
+   "warnings": [
+    "OPENSHUT minus DATE-OBS = -0.12 s (unusual); mid time uses OPENSHUT"
+   ]
+  },
+  {
+   "exposure": "c4d_181013_032906",
+   "expnum": 783054,
+   "ccd": "N19",
+   "filter": "r",
+   "source": "Legacy Surveys viewer layer ls-dr10",
+   "mid_utc": "2018-10-13T03:30:02.631",
+   "mid_mjd_utc": 58404.145863786114,
+   "exptime_s": 112.0,
+   "header_date_obs": "2018-10-13T03:29:06.747021",
+   "header_openshut": "2018-10-13T03:29:06.631120",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 8.38909180501254,
+   "dec_deg": 22.4083039240157,
+   "err_ra_cosdec_arcsec": 0.05805199213292408,
+   "err_dec_arcsec": 0.05479915384533611,
+   "err_centroid_ra_arcsec": 0.057725140875391254,
+   "err_centroid_dec_arcsec": 0.05316872501090199,
+   "err_tie_ra_arcsec": 0.00615157715690155,
+   "err_tie_dec_arcsec": 0.01326777837016812,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.20218445620223977,
+     0.2021848617427675
+    ],
+    "centroid_px_injections": [
+     0.19937078682204173,
+     0.22004163278131272
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0025090879708873763,
+    "tie_model_spread_arcsec": [
+     0.005615035994356903,
+     0.006566873108913094
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.00011004976916603638,
+     0.0092946627600407
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.00018773155775134886,
+     -0.0158555672759594
+    ],
+    "tie_star_median_bprp": 1.78620815,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 16.639356758091605,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 94,
+   "tie_rms_ra_arcsec": 0.020702787062519674,
+   "tie_rms_dec_arcsec": 0.02693196855231518,
+   "tie_radius_arcmin": 5.9794103647371495,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 154,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.0019535596065952386,
+     0.004906492760881065
+    ],
+    "Ball_quad": [
+     0.0039435390810234755,
+     0.0035386011944638085
+    ],
+    "A4": [
+     -0.004665496760910862,
+     0.010449165309012187
+    ],
+    "A6": [
+     -0.0230998651302472,
+     -0.0031491867929389628
+    ],
+    "Aall_quad": [
+     0.00756753111286248,
+     -0.0027685218469741812
+    ]
+   },
+   "pixel_xy_0based": [
+    786.9971023113279,
+    2167.202688166383
+   ],
+   "edge_dist_px": 786.9971023113279,
+   "psf_fwhm_arcsec": 1.7368806951527067,
+   "airmass": 1.67,
+   "mag": 21.84146564885725,
+   "mag_err": 0.06526802447286525,
+   "mag_tied_to": "Legacy Surveys DR10 tractor point-source r magnitudes (DECam system, AB) of 121 Gaia tie stars with r 17.0-20.8, from Data Lab table ls_dr10.tractor; no colour term",
+   "zp_scatter": 0.01737133704551482,
+   "width_ratio_object_to_stars": 0.9679229931968792,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.027274285695423072,
+    0.014126456522944864
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2018-10-15",
+     "exptime": 250.0,
+     "forced_sn": -0.9791228913321726,
+     "max_sn_within_1p5arcsec": 0.7708338317707829,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "z",
+     "date": "2018-09-18",
+     "exptime": 149.0,
+     "forced_sn": 1.5987858476999584,
+     "max_sn_within_1p5arcsec": 1.3569110735572887,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "r",
+     "date": "2017-09-15",
+     "exptime": 146.0,
+     "forced_sn": 1.6723131142016514,
+     "max_sn_within_1p5arcsec": 1.635553536848623,
+     "approx_5sigma_limit_mag": 23.23067860559148
+    },
+    {
+     "filter": "z",
+     "date": "2014-08-11",
+     "exptime": 127.0,
+     "forced_sn": 0.49726791933267367,
+     "max_sn_within_1p5arcsec": 1.9667345030199035,
+     "approx_5sigma_limit_mag": null
+    }
+   ],
+   "warnings": [
+    "OPENSHUT minus DATE-OBS = -0.12 s (unusual); mid time uses OPENSHUT",
+    "header says the community-pipeline WCS calibration Failed; my tie does not use its zero point, scale or rotation"
+   ]
+  },
+  {
+   "exposure": "c4d_181015_015027",
+   "expnum": 783549,
+   "ccd": "S30",
+   "filter": "z",
+   "source": "Legacy Surveys viewer layer ls-dr10",
+   "mid_utc": "2018-10-15T01:52:32.551",
+   "mid_mjd_utc": 58406.078154526855,
+   "exptime_s": 250.0,
+   "header_date_obs": "2018-10-15T01:50:27.670809",
+   "header_openshut": "2018-10-15T01:50:27.551120",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 8.326788077304647,
+   "dec_deg": 22.367278155899427,
+   "err_ra_cosdec_arcsec": 0.07797246520540575,
+   "err_dec_arcsec": 0.07765598057813947,
+   "err_centroid_ra_arcsec": 0.07768026123037712,
+   "err_centroid_dec_arcsec": 0.07743950388715573,
+   "err_tie_ra_arcsec": 0.006744060007783115,
+   "err_tie_dec_arcsec": 0.005794355638340386,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.29531329146819363,
+     0.2953137293211696
+    ],
+    "centroid_px_injections": [
+     0.2837924853317122,
+     0.29373488021999833
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.005039449555747931,
+    "tie_model_spread_arcsec": [
+     0.004465552450519025,
+     0.00120363831073858
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.00030800748360455046,
+     0.0020973705857306366
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     -0.0005605034866010174,
+     -0.003816736893009284
+    ],
+    "tie_star_median_bprp": 1.7495193,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 11.397924853459418,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 55,
+   "tie_rms_ra_arcsec": 0.019964075098820293,
+   "tie_rms_dec_arcsec": 0.013187792661481781,
+   "tie_radius_arcmin": 5.959253280936549,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 137,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     0.018481317029749877,
+     0.007638298544065947
+    ],
+    "Ball_quad": [
+     0.004876023232161475,
+     0.002057307015945753
+    ],
+    "A4": [
+     -0.006001563231457909,
+     -0.0003117851832712404
+    ],
+    "A6": [
+     -0.006018394573397595,
+     0.001254163902331129
+    ],
+    "Aall_quad": [
+     -0.00017062322011815697,
+     0.0001285044390897383
+    ]
+   },
+   "pixel_xy_0based": [
+    1082.0829583980913,
+    281.20442150535393
+   ],
+   "edge_dist_px": 281.20442150535393,
+   "psf_fwhm_arcsec": 1.7248806893588449,
+   "airmass": 1.91,
+   "mag": 21.270217399859924,
+   "mag_err": 0.0952625573531309,
+   "mag_tied_to": "Legacy Surveys DR10 tractor point-source z magnitudes (DECam system, AB) of 116 Gaia tie stars with z 17.0-20.8, from Data Lab table ls_dr10.tractor; no colour term",
+   "zp_scatter": 0.013605555097925404,
+   "width_ratio_object_to_stars": 1.1180769597442484,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.03969242512904053,
+    -0.07863876206215537
+   ],
+   "same_place_other_nights": [
+    {
+     "filter": "z",
+     "date": "2018-09-18",
+     "exptime": 149.0,
+     "forced_sn": 0.25433824447200426,
+     "max_sn_within_1p5arcsec": 0.9972814549756353,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "r",
+     "date": "2017-09-15",
+     "exptime": 146.0,
+     "forced_sn": 0.2021221170420803,
+     "max_sn_within_1p5arcsec": 2.0210491622571194,
+     "approx_5sigma_limit_mag": 23.264855003516782
+    },
+    {
+     "filter": "z",
+     "date": "2014-08-11",
+     "exptime": 127.0,
+     "forced_sn": 0.35332734848275177,
+     "max_sn_within_1p5arcsec": 0.705305825426643,
+     "approx_5sigma_limit_mag": null
+    },
+    {
+     "filter": "r",
+     "date": "2018-10-13",
+     "exptime": 112.0,
+     "forced_sn": 0.1332613112863017,
+     "max_sn_within_1p5arcsec": 1.5113457287946128,
+     "approx_5sigma_limit_mag": null
+    }
+   ],
+   "warnings": [
+    "OPENSHUT minus DATE-OBS = -0.12 s (unusual); mid time uses OPENSHUT",
+    "header says the community-pipeline WCS calibration Failed; my tie does not use its zero point, scale or rotation"
+   ]
+  },
+  {
+   "exposure": "c4d_231025_031208",
+   "expnum": 1250190,
+   "ccd": "S30",
+   "filter": "i",
+   "source": "local chip file c4d_231025_031208_ooi_i_v1_ext2.fits.fz",
+   "mid_utc": "2023-10-25T03:12:53.897",
+   "mid_mjd_utc": 60242.1339571419,
+   "exptime_s": 90.0,
+   "header_date_obs": "2023-10-25T03:12:08.866307",
+   "header_openshut": "2023-10-25T03:12:08.897060",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 26.089544175805294,
+   "dec_deg": 17.842769168900144,
+   "err_ra_cosdec_arcsec": 0.09932728946277486,
+   "err_dec_arcsec": 0.10779805073004498,
+   "err_centroid_ra_arcsec": 0.09901086000767606,
+   "err_centroid_dec_arcsec": 0.10717768251677004,
+   "err_tie_ra_arcsec": 0.007922122983281555,
+   "err_tie_dec_arcsec": 0.011548338041977975,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.3764216549015585,
+     0.3764223157202627
+    ],
+    "centroid_px_injections": [
+     0.40871731770840825,
+     0.32941893470423567
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.004145793750419833,
+    "tie_model_spread_arcsec": [
+     0.0060793497985292735,
+     0.00906802785583969
+    ],
+    "colour_shift_not_applied_arcsec": [
+     0.0026114958330329444,
+     0.0051843188850841816
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     -0.00334852792506587,
+     -0.006647468603842011
+    ],
+    "tie_star_median_bprp": 1.9798937,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 7.7052382912778965,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 38,
+   "tie_rms_ra_arcsec": 0.01188224596199971,
+   "tie_rms_dec_arcsec": 0.014285531602732033,
+   "tie_radius_arcmin": 5.791177906842994,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 110,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.006410350461411016,
+     -0.004472138192568309
+    ],
+    "Ball_quad": [
+     -0.00544664240297308,
+     0.00975934097056097
+    ],
+    "A4": [
+     0.0037360870576807026,
+     0.004689985129857632
+    ],
+    "A6": [
+     0.005611344757458065,
+     0.008955972334945272
+    ],
+    "Aall_quad": [
+     0.008200684236708554,
+     0.011377464167594553
+    ]
+   },
+   "pixel_xy_0based": [
+    1173.027268486703,
+    3981.6740869452265
+   ],
+   "edge_dist_px": 111.32591305477354,
+   "psf_fwhm_arcsec": 1.4585274600987137,
+   "airmass": 1.54,
+   "mag": 21.563744059553184,
+   "mag_err": 0.14092738050778167,
+   "mag_tied_to": "Legacy Surveys DR10 tractor point-source i magnitudes (DECam system, AB) of 89 Gaia tie stars with i 17.0-20.8, from Data Lab table ls_dr10.tractor; no colour term; no DR10 i here, so i = z - 0.0136 + 0.3544 (r-z) - 0.0270 (r-z)^2 (locus fitted on the peak 3 fields, scatter 0.016)",
+   "zp_scatter": 0.024142497146476812,
+   "width_ratio_object_to_stars": 0.8165943802558752,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    0.15138356567452885,
+    -0.11099195948247598
+   ],
+   "same_place_other_nights": [],
+   "warnings": [
+    "object is 111 px from the CCD edge; tie stars lie on one side only",
+    "local single-chip file without a data-quality mask: only non-finite pixels were treated as bad"
+   ]
+  },
+  {
+   "exposure": "c4d_241109_023556",
+   "expnum": 1339336,
+   "ccd": "N20",
+   "filter": "i",
+   "source": "local chip file c4d_241109_023556_ooi_i_v1_ext51.fits.fz",
+   "mid_utc": "2024-11-09T02:36:41.876",
+   "mid_mjd_utc": 60623.10881800706,
+   "exptime_s": 90.0,
+   "header_date_obs": "2024-11-09T02:35:56.845625",
+   "header_openshut": "2024-11-09T02:35:56.875810",
+   "time_source": "image primary header: OPENSHUT + EXPTIME/2 (header of the CCD file served by the Legacy Surveys viewer)",
+   "ra_deg": 28.792891228107266,
+   "dec_deg": 16.608394561768023,
+   "err_ra_cosdec_arcsec": 0.03298288784682381,
+   "err_dec_arcsec": 0.0319411055969863,
+   "err_centroid_ra_arcsec": 0.030853423377268558,
+   "err_centroid_dec_arcsec": 0.030880013277473303,
+   "err_tie_ra_arcsec": 0.011659209090636277,
+   "err_tie_dec_arcsec": 0.008164496723062716,
+   "err_parts": {
+    "centroid_px_fit": [
+     0.11750556128675492,
+     0.11750557168057173
+    ],
+    "centroid_px_injections": [
+     0.09547099225711292,
+     0.09447275753367648
+    ],
+    "n_injections": 80,
+    "tie_formal_arcsec": 0.0040290648918215495,
+    "tie_model_spread_arcsec": [
+     0.010913452394119226,
+     0.004052231170941462
+    ],
+    "colour_shift_not_applied_arcsec": [
+     -0.0006444781168192164,
+     0.004850403682887553
+    ],
+    "colour_slope_arcsec_per_mag_bprp": [
+     0.0010752834361840013,
+     -0.008092685543391208
+    ],
+    "tie_star_median_bprp": 1.7993565,
+    "assumed_object_bprp": 1.2
+   },
+   "sn": 15.442863597772543,
+   "sn_note": "amplitude over its error in a fixed-width Gaussian fit",
+   "n_tie_stars": 51,
+   "tie_rms_ra_arcsec": 0.01279350102934733,
+   "tie_rms_dec_arcsec": 0.022926571672164425,
+   "tie_radius_arcmin": 5.99649063105622,
+   "tie_method": "6-parameter linear fit to Gaia DR3 (moved to the image date with proper motion and parallax) of pixel positions passed through the header TPV distortion polynomial; stars within 6 arcmin; 3-sigma clipping",
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "n_gaia_stars_on_ccd": 100,
+   "alt_ties_minus_adopted_arcsec": {
+    "Ball": [
+     -0.003843462074868003,
+     -0.0007497848741877533
+    ],
+    "Ball_quad": [
+     0.001318021066697181,
+     -0.005108355389893404
+    ],
+    "A4": [
+     0.013536050292439017,
+     0.0047560495190168695
+    ],
+    "A6": [
+     0.05138102448360776,
+     -0.0003971712047246001
+    ],
+    "Aall_quad": [
+     0.013128156474708245,
+     -0.0007392094232727686
+    ]
+   },
+   "pixel_xy_0based": [
+    325.5836697229914,
+    1872.422355541092
+   ],
+   "edge_dist_px": 325.5836697229914,
+   "psf_fwhm_arcsec": 0.9069279628352838,
+   "airmass": 1.52,
+   "mag": 21.851472999920727,
+   "mag_err": 0.07034982994510648,
+   "mag_tied_to": "Legacy Surveys DR10 tractor point-source i magnitudes (DECam system, AB) of 84 Gaia tie stars with i 17.0-20.8, from Data Lab table ls_dr10.tractor; no colour term; no DR10 i here, so i = z - 0.0136 + 0.3544 (r-z) - 0.0270 (r-z)^2 (locus fitted on the peak 3 fields, scatter 0.016)",
+   "zp_scatter": 0.023188706084651258,
+   "width_ratio_object_to_stars": 0.9428731316045829,
+   "masked_px_in_core": 0,
+   "n_peaks_in_2p5arcsec": 1,
+   "offset_from_given_place_arcsec": [
+    -0.03026136806109237,
+    -0.019577635116263536
+   ],
+   "same_place_other_nights": [],
+   "warnings": [
+    "local single-chip file without a data-quality mask: only non-finite pixels were treated as bad"
+   ]
+  }
+ ]
+}

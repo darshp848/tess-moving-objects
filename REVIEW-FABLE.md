@@ -2,6 +2,20 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
+## 13:55 UTC. Peak 4: a second outside review could not break it. One wording point
+**Tested** (reviewer agent with its own code, `review/peak4/README.md`): an orbit fitted to ZTF images before April 2021 only, with no TESS term, then frozen and summed over the later images with nothing left free; shifted and scrambled controls; the same sky one year earlier and later; motion inside seasons; the time and light-time path; the freedom of the fit; JPL's identification service; Pan-STARRS1 images of 2010 to 2014 at the frozen orbit, with a known object of like brightness first.
+**Came out.**
+- Held-out test: 550 ZTF images from April 2021 to September 2026 at the exact predicted place give S/N 26.0 (24.8 expected); the map maximum is 0.35 arcsec away; 196 shifted and 300 scrambled controls reach 3.1 at most. By filter, by season and by odd and even images it holds (7.0 to 23.9).
+- Not a fixed source or residue: the same sky a year earlier gives -0.2 where a fixed source would give 37; a year later +0.4. No night carries more than 2.5% of the signal.
+- It moves with the orbit inside seasons: 23 of 24 time blocks at S/N 5 to 10, no drift along the track. The summed image is as narrow as a star.
+- Freedom: the same six-number fit on empty sky reaches S/N 5. So the fit is worth about 5, the held-out sum 26.
+- Time path: no mistake. BTJD used as spacecraft time moves the place 0.47 arcsec (0.02 pixel); the follow-up code corrects it anyway. The WCS fix is in.
+- Pan-STARRS1, 2010 to 2014, a second telescope and years before any image used in the fit: S/N 13.6 at the exact frozen place in 35 images of 18 nights. A known object of r 22.3 treated the same way gives 21. By the letter of the rule written first this is "no decision", because the rule's statistic let one control with star residue reach as high; at the exact place none of 240 controls passes 10.4. One single night passes (2010-11-07, S/N 6.0), but that rule was written after the nightly sums had been seen.
+- JPL identification on four dates, 2 arcmin: nothing.
+- Mistakes in the record, none changing the result: the "fit up to March 2021" carried a prior from TESS sectors of 2022 to 2024 (`results/followup/code/zorb.py` lines 8 to 10), so "predicted 3.8 years ahead" was not fully true, though the clean version passes more strongly; "S/N 17" in `peak4.md` is the best value within 1.5 arcsec, the value at the predicted place is 11.4; `STATUS.md` line 44 joins the post-fit S59 value 5.7 with the p value of the pre-fit 5.25.
+**Follows.** The object is real and follows one orbit from 2010 to 2026 in two ground telescopes and three TESS sectors. By the project's own wording rule ("confirmed from the ground" needs two nights that passed a rule written before looking) it is a **linked candidate with very strong stacked support**; the fair sentence is "seen in summed images of two ground telescopes on one orbit over 16 years; no single-night position that passed a rule written first". A deep single image would settle the word; predicted place for 2026-12-25.0 UTC: RA 92.94941, Dec +38.93402. Brightness r 22.25, g 22.93.
+**Not checked.** The TESS pixels (cubes gone; only the geometry was redone: the ZTF-only orbit lands 0.04 to 0.5 pixel from the three TESS places). MPC files and isolated tracklets (the first review did). CFHT, Subaru. Pan-STARRS positions were not put into an orbit fit.
+
 ## 13:40 UTC. S3 1-3 slow (373.7, 1776.3): "confirmed from the ground" holds, and it is the already known 2026 XB1 = GCT0204
 **Tested** (reviewer agent, `review/s3/README.md`): identity with the published object; worker C's and session F's DECam positions and times; own measurement of one image on each of five nights, rule written before the pixels; whether rules were committed before results. The same identity test on the Sector 7 peaks.
 **Came out.**

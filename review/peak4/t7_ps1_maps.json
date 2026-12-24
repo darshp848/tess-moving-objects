@@ -1,0 +1,42 @@
+{
+ "peak4 all reads": {
+  "warps": 35,
+  "sn_exact": 13.581500878918044,
+  "max": 13.581500878918044,
+  "max_E": 0.0,
+  "max_N": 0.0,
+  "outside_3arcsec_mean": 0.014739316774269852,
+  "outside_3arcsec_sd": 0.9719370191313731,
+  "outside_3arcsec_max": 3.6312830752671443
+ },
+ "peak4 single reads beyond 5 sigma left out (post hoc)": {
+  "warps": 35,
+  "sn_exact": 12.698023397200089,
+  "max": 13.056938537364045,
+  "max_E": 0.0,
+  "max_N": -0.25,
+  "outside_3arcsec_mean": 0.014739316774269852,
+  "outside_3arcsec_sd": 0.9719370191313731,
+  "outside_3arcsec_max": 3.6312830752671443
+ },
+ "known all reads": {
+  "warps": 34,
+  "sn_exact": 21.2263289722536,
+  "max": 21.2263289722536,
+  "max_E": 0.0,
+  "max_N": 0.0,
+  "outside_3arcsec_mean": 0.35252702650195433,
+  "outside_3arcsec_sd": 1.1352636701595613,
+  "outside_3arcsec_max": 3.6133747281937
+ },
+ "known single reads beyond 5 sigma left out (post hoc)": {
+  "warps": 34,
+  "sn_exact": 11.497478297563406,
+  "max": 16.342930139399364,
+  "max_E": 0.25,
+  "max_N": 0.5,
+  "outside_3arcsec_mean": 0.28974656057727327,
+  "outside_3arcsec_sd": 1.0694428844954433,
+  "outside_3arcsec_max": 3.250091815859272
+ }
+}

@@ -101,3 +101,4 @@ within +-6" lies within 2.0" of the predicted place (the three orbits differ by 
 place read in warps of other nights that hold it (object then elsewhere) gives S/N < 3 in their sum, with at least one
 such warp; (iv) no single-warp value above 5 sigma dominates: the night keeps S/N >= 4 without its strongest warp, or it has
 only warps below 5. Chance note to be given with the result: 0.2% of control reads exceed 5 sigma.
+2026-12-24 13:48:57 UTC. RESULT T7b: one night passes all four points: MJD 55507 (2010-11-07, two g warps, 4.15 and 4.33, sum 5.98 at the exact place, map maximum at offset 0.0", same sky on other nights empty: see t7_ps1_other_55507.json). MJD 56292 (5 warps, 5.4) fails point (iv): 2.8 without its strongest warp (5.03). No other night reaches 5.
