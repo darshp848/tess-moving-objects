@@ -1,6 +1,6 @@
 {
- "E_STATE": "DECam does not show a star-like source at its place, see below",
- "E_SHORT": "does not show",
+ "E_STATE": "**Linked candidate in three sectors, not seen from the ground.** DECam counts strongly against a star-like object; a spread-out one is not excluded, see below",
+ "E_SHORT": "does not show (this counts strongly against a star-like object; a spread-out one is not excluded)",
  "BLIND_A": "A blind second measurement was still running when this was written.",
- "GROUND_E": "**The ground images count against it as a star-like object.** No star-like source on six nights of 2017 to 2021. The best image is of 19 November 2021 (z limit 22.7): 87 to 95% of planted stars of z 20.7 to 21.7 were found there, and nothing at the place. Tests for a spread-out source and for larger errors of the TESS sky map were still running when this was written. One DECam night was looked at with the regions of two sectors first; those images are not blind."
+ "GROUND_E": "**not seen from the ground. The images count strongly against a star-like object as bright as in TESS on this orbit; they do not prove that it is absent.** No night passed. The two main looks used wide regions that allow 13 arcsec of error in the TESS sky map in each sector, with the rule pushed before: 19 November 2021 (z) is empty and excludes a star-like object down to V 22.5; 4 June 2017 (r) has no pass and excludes it to about V 22.3. TESS gives about V 21.7 and 21.3 for those dates. The chance to miss such an object in both is about 4%, by the shares of planted stars found and the orbits allowed. **A spread-out source of 10 arcsec is not excluded on either night,** and the orbit is near-parabolic, as for a comet. TESS pixels are 21 arcsec wide and cannot tell the two apart. No match on 24 December 2026 in JPL's service at all three places, the MPC file, 3,117 reported orbits or Han et al. 2026. The best next test: two exposures of 23 August 2024 that could not be reached."
 }
