@@ -40,6 +40,12 @@ A match in S64 2-4 needs z of 6.5 or more, the box widened by 15 px, and the spe
 | S18 1-2 fast (170, 2029) z 9.6 | **S58 1-4** | 61% | 245 to 2047 | 1378 to 1616 | about 7.1 |
 | | S86 1-3 | 44% | 0 to 2047 | 652 to 1524 | about 7.5 |
 
+## Boxes in S106 1-2 for the two fast peaks of S95 1-2 (written 18:04 UTC, field still loading)
+P's `ahead.py`, 500 bound orbits each. Usual rule (z 6.5 or more, 15 px, 0.5 px/day, one orbit).
+- S95 1-2 fast (145, 1177) z 11.9: 54% of the orbits, x -68 to 1092, y -77 to 1107, about 12.8 px/day.
+- S95 1-2 fast (1518, 1557) z 9.9: 61%, x 1116 to 2138, y 159 to 1151, about 9.6 px/day. (S107 1-4 would hold 90%.)
+These boxes are large. A match in one of them alone is weak evidence; the orbit fit has to decide. JPL's service lists nothing slow at the S95 places of either peak (box +-0.12 deg).
+
 ## S95 1-2: TNO-4 in a fourth sector, no match for the S68 peak (written 18:03 UTC)
 - **TNO-4 (Han et al. 2026) as a test of the whole chain.** Box pushed at 16:47 UTC: x 1759 (1705 to 1823), y 1372 (1364 to 1380), 3.3 px/day. Found: slow (1748.5, 1373.7) z 13.4, 3.54 px/day. One orbit fits S1, S28, S68 and S95 (2018 to 2025): chi-square 3.9 for 11, a 41.71 +- 0.31 au, e 0.014 +- 0.005, i 22.693, node 62.46 (from the Sun, August 2018). The paper has a 41.47, e 0.018, i 22.71. **So links made this way give the right orbit for an object that others measured.** One object, not a rate.
 - **S68 1-2 slow (1076, 1387) z 9.9:** 97% of its orbits lie on this CCD (x 1359 to 2041, y 1314 to 1389, 3.0 px/day). The only peak of z 6.5 or more there is TNO-4. It moves 0.54 px/day faster than the box says and belongs to the TNO-4 orbit. So the S68 peak has no partner in S28 1-2 or S95 1-2, where about z 9 was expected. It is probably not a steady distant object.
