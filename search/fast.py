@@ -175,7 +175,7 @@ def slib():
     global _S
     if _S is None:
         _S = lib('fsearch', ('-ffast-math', '-fopenmp')); _S.rates_c.argtypes = [P, ctypes.c_double, I, P, P, P, P]; _S.paths_f.argtypes = [P, I, P, P, P, I, P, P, P, P]; _S.direct_t.argtypes = [P, P, I, I, I, P, P, F, F, P, P]
-        _S.refine_c.argtypes = [P, P, I, P, P, P, I, I, I, P, P, P, P, F, F]; _S.omp_set_num_threads(1)
+        _S.refine_c.argtypes = [P, P, I, P, P, P, I, I, I, P, P, P, P, F, F]; _S.omp_set_num_threads(1); from .clib import L as C0; _S.search3.argtypes = C0.search2.argtypes
         for f in (_S.rates_c, _S.paths_f, _S.direct_t, _S.refine_c): f.restype = None
     return _S
 
