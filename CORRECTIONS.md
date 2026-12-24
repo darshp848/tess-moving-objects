@@ -2,7 +2,7 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
-## Round 7, 24 December 2026, 10:39 to 10:43 UTC (claims 33, 34; the survey go-ahead)
+## Round 7, 24 December 2026, 10:35 to 10:38 UTC (claims 33, 34; the survey go-ahead)
 
 **#33. Numbers right; "passed its tests ... without using their positions" needs two caveats.**
 - The counts match the gate files: seven slow objects and two fast ones found, three missed. The survey go-ahead is out (`READY.md`, 10:20).
