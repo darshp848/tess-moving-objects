@@ -1,0 +1,26 @@
+RULE of session F for a ZTF screen of single-sector peaks that nobody has resolved. Written 24 December 2026 before any ZTF image at these places was requested by session F
+(time: see the commit; the first request follows it).
+
+Why: the season-by-season ZTF sum (code_F/fz.py) found the S17 object (r 22.4) at S/N 7.5 in the first 13 days and 37 over all seasons, and the control 2011 LZ28 the same way.
+It needs one TESS sector only. So it is run on every unexplained slow-range peak north of Dec -24 with z >= 7.5 for which a survey branch holds a sky track, then on fast-range peaks
+below 14 px/day (session R's alert: faster peaks below z 8.5 are mostly false), if time allows.
+
+Slow list (field, peak): S21 1-3 (868, 426); S4 1-3 (1870, 317); S34 1-3 (1133, 642); S37 1-4 (1519, 1331); S6 1-2 (1123, 1111); S7 1-3 (1666, 1977); S28 1-3 (1894, 170);
+S35 1-4 (243, 1733); S37 1-4 (1840, 1796); S7 1-4 (184, 1538). Left out: the two S22 1-2 peaks at 1.2 px/day (15 px apart, beyond 100 au if real: ZTF motion too small for this method).
+Fast list, in this order: S36 1-4 (792, 792); S3 1-2 (1001, 1442); S6 1-4 (960, 1072); S33 1-4 (1253, 335); S9 1-3 (767, 1801); S33 1-3 (746, 486); S9 1-3 (1667, 1818); S30 1-3 (565, 1536).
+Control, run first and the same way: 2021 CK46 (V 22.1, S7 1-4), start from its JPL place and rate at mid-sector blurred by the start errors.
+
+Start values: place = the track at mid-sector; rate = straight-line fit to the nine track places; errors 6 arcsec and 1.0 arcsec/day (slow), 10 arcsec and 2.0 arcsec/day (fast);
+distance seed 140 au divided by the speed in px/day, searched from 0.6 to 1.6 times that. The track is seen from TESS, not from Earth's centre; at mid-sector TESS is within
+0.001 au of Earth, which the place error covers beyond 10 au. For nearer fast peaks this is a known weakness of the screen.
+
+Shells and tests exactly as for S17 (s0017_1_3_955_1606_rules_F.txt with its two amendments): first fit on 0-13 days, then each shell tested on its own images with the earlier
+orbits, 300 shifted places, PASS = S/N >= 5 and p < 0.01.
+SCREEN: the run stops at the first shell inside the first season (13-25, 25-45, 45-75, 75-130 days) whose test is not PASS and that has at least 15 usable images.
+  - "seen in ZTF": the shells 13-25 and 25-45 both pass. The run then goes on through the seasons, and the S17 rule gives the verdict
+    (two seasons outside the fitting season = confirmed from the ground; this plus one TESS sector).
+  - "not seen": a shell fails. This counts against the peak only if the 5-sigma depth of the summed images along the best path is r 22.6 or deeper in the first fit and in the
+    failed shell (depth = 25 - 2.5 log10(5 / root of summed weight), printed by the program). Otherwise "too shallow, no decision".
+  - A miss is weaker evidence than a pass in any case: the first fit follows the highest noise place if the object gives less than about S/N 5.5 in 13 days.
+  - A shell with fewer than 15 usable images is skipped (not added, not a test).
+Every result is reported, also the nulls. Words: a peak "seen in ZTF" in the first season only is a "linked candidate"; "confirmed from the ground" only by the S17 rule.
