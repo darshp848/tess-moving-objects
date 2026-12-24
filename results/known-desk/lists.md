@@ -32,3 +32,5 @@
 - Comets are moved without non-gravitational forces except for the Horizons check of NEAR cases.
 - Reversed peaks were not put in the table. Differences from workers' prose are by hand and not complete.
 - No verdict on what is real. Nothing was sent to anyone.
+
+**"Same CCD and sector" labels for Han et al. objects** (`basis` starts so): the distance from the TESS track is within 25% and the tilt estimated from the track within 5 deg. A slow peak on an unrelated CCD passes this 16 to 21% of the time (559 peaks, measured 16:58 UTC). Treat it as a lead, not an identification. The stronger cases are TNO-1 (S7 1-1, z 16.7), TNO-4 (S1 1-2, z 16.0; S28 1-1, z 12.4), because the peaks are strong and the tilt agrees to 1 deg.

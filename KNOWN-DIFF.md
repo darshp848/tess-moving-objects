@@ -2,7 +2,10 @@
 
 Newest first. Compared with the machine-readable files only (the `known` field and `_known.json`). A weak candidate is not a match. No verdict on what is real. Differences from prose in STATUS files are at the end, by hand.
 
+- 2026-12-24 16:58 UTC | s0036_1_1 slow (1028.3, 1889.9) z 7.01: desk says weak 2026 FA36 (4.6 px, NEAR: max 5.1 px over sector); worker's files name 2026 FA36 [search.known].
+- 2026-12-24 16:55 UTC | s0033_1_1 fast (2036.5, 1769.1) z 32.19: desk says weak C/2011 KP36 (Spacewatch) (0.3 px, NEAR: max 3.6 px over sector); worker's files name C/2011 KP36 (Spacewatch) [search.known].
 - 2026-12-24 16:13 UTC | s0028_1_1 slow (1909.3, 677.1) z 7.14: desk has a weak candidate TESS TNO-4 (same CCD and sector and similar distance; no position published); worker's files: nothing (search.known field list only).
+- 2026-12-24 16:11 UTC | s0028_1_1 slow (1947.2, 1298.5) z 12.43: desk has a weak candidate TESS TNO-4 (tilt 23, dist 41.3) (same CCD and sector, distance and tilt agree; no position published); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:51 UTC | s0046_1_4 fast (733.2, 1906.1) z 7.02: desk has a weak candidate 2022 AB64 (NEAR: max 154.0 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:50 UTC | s0046_1_4 fast (650.3, 1662.3) z 7.08: desk has a weak candidate (806962) 2017 BX215 (NEAR: max 120.7 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:50 UTC | s0046_1_4 fast (692.4, 1975.0) z 7.09: desk has a weak candidate 2018 CJ40 (NEAR: max 138.1 px over sector); worker's files: nothing (search.known field list only).
@@ -11,6 +14,7 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 - 2026-12-24 15:50 UTC | s0046_1_4 fast (616.3, 1428.2) z 7.15: desk has a weak candidate (237228) 2008 VU59 (NEAR: max 184.9 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:49 UTC | s0046_1_4 fast (645.7, 1922.6) z 7.33: desk has a weak candidate (724589) 2008 CA241 (NEAR: max 154.3 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:48 UTC | s0046_1_4 fast (552.0, 1765.3) z 7.49: desk has a weak candidate 2017 WP82 (NEAR: max 182.4 px over sector); worker's files: nothing (search.known field list only).
+- 2026-12-24 15:47 UTC | s0001_1_2 slow (80.8, 1340.2) z 15.95: desk has a weak candidate TESS TNO-4 (tilt 23, dist 41.3) (same CCD and sector, distance and tilt agree; no position published); worker's files: nothing (search.known field list only).
 - 2026-12-24 15:04 UTC | s0018_1_2 fast (170.5, 2029.1) z 9.62: desk MATCH 167P/CINEOS (0.6 px); worker's files: nothing (search.known field list only).
 - 2026-12-24 14:31 UTC | s0034_1_3 slow (1343.2, 1127.5) z 7.56: desk has a weak candidate 2026 EH139 (NEAR: max 6.6 px over sector); worker's files: nothing (search.known field list only).
 - 2026-12-24 14:30 UTC | s0034_1_3 fast (1343.0, 1127.7) z 8.54: desk has a weak candidate 2026 EH139 (NEAR: max 6.8 px over sector); worker's files: nothing (search.known field list only).
@@ -66,6 +70,8 @@ Newest first. Compared with the machine-readable files only (the `known` field a
 - Comets are moved without non-gravitational forces except for the Horizons check of NEAR cases.
 - Reversed peaks were not put in the table. Differences from workers' prose are by hand and not complete.
 - No verdict on what is real. Nothing was sent to anyone.
+
+**"Same CCD and sector" labels for Han et al. objects** (`basis` starts so): the distance from the TESS track is within 25% and the tilt estimated from the track within 5 deg. A slow peak on an unrelated CCD passes this 16 to 21% of the time (559 peaks, measured 16:58 UTC). Treat it as a lead, not an identification. The stronger cases are TNO-1 (S7 1-1, z 16.7), TNO-4 (S1 1-2, z 16.0; S28 1-1, z 12.4), because the peaks are strong and the tilt agrees to 1 deg.
 
 ## Differences and remarks against what workers wrote in prose (by hand, about 13:55 UTC)
 

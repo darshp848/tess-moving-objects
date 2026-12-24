@@ -162,6 +162,15 @@ def check(K, field, mode, h):
     return dict(cands=cands, notes=notes, rate=rate, pa=pa, ra=p['ra'][4], dec=p['dec'][4], btjd=p['btjd'][4], n=len(cands))
 
 
+def tilt(field, h):
+    """Orbit tilt (deg) implied by the track, taking no radial speed. Good to a few degrees for distant objects."""
+    m = field_meta(field); w = load.get_wcs(m); t = np.linspace(m['t0'], m['t1'], 9); obs = geom.observer(np.array([m['t0'], m['t1']]))
+    cx, cy = (h['tx'] + 128, h['ty'] + 128) if 'tx' in h else [int(np.clip(h[k], 0, 2047)) // 256 * 256 + 128 for k in 'xy']
+    T = geom.Tile(w, cx, cy, t, obs, h['tref'])
+    L = np.cross(T.R0 + h['delta'] * T.n, h['va'] * T.e + h['vb'] * T.q); eps = np.radians(23.4393)
+    return float(np.degrees(np.arccos((L @ np.array([0, -np.sin(eps), np.cos(eps)])) / np.linalg.norm(L))))
+
+
 def published(field, h):
     s, c, k = int(field[1:5]), int(field[6]), int(field[8]); out = []
     for r in csv.DictReader(open(ROOT / 'tools' / 'k' / 'han2026.csv')):
@@ -211,11 +220,17 @@ def main(D):
         sure = best['sure'] if best else 'none'; name = best['name'] if best else ''
         notes = list(c['notes']); how = best['how'] if best else ''
         pub = published(f, h)
-        near_pub = [n for n, dl, r, i in pub if (m == 'slow' or r < 35) and abs(h['delta'] / dl - 1) < .25]
+        near_pub = []
+        if pub and m == 'slow' and sure != 'match':
+            it = tilt(f, h); notes.append(f'tilt from this track about {it:.0f} deg')
+            near_pub = [f'{n} (tilt {i:.0f}, dist {dl})' for n, dl, r, i in pub if abs(h['delta'] / dl - 1) < .25 and abs(it - i) < 5]
         if pub and sure != 'match':
-            notes.append('published (Han 2026) on this CCD: ' + ', '.join(f'{n} (dist {dl} au)' for n, dl, r, i in pub))
-            if sure == 'none' and near_pub:
-                sure, name, how = 'weak', ' or '.join(near_pub), 'same CCD and sector and similar distance; no position published'
+            notes.append('published (Han 2026) on this CCD: ' + ', '.join(f'{n} (dist {dl} au, tilt {i:.0f})' for n, dl, r, i in pub))
+            if any(ff == f and np.hypot(h['x'] - x_, h['y'] - y_) < 5 for _, ff, x_, y_ in REVERSE) or (f == 's0007_1_4' and np.hypot(h['x'] - 783.8, h['y'] - 1741.8) < 5):
+                near_pub = []; notes.append('has its own ground orbit that differs from the published objects')
+            if near_pub and (sure == 'none' or not how.startswith('NEAR')):
+                if name: notes.append(f'also a chance-level entry: {name} ({how})')
+                sure, name, how, best = 'weak', ' or '.join(near_pub), 'same CCD and sector, distance and tilt agree; no position published; where several peaks of a field agree, at most one can be it', None
         if len(c['cands']) > 1: notes.append('also: ' + ', '.join(f"{o['name']} ({o['sure']}, {o['d']:.1f} px)" if o['d'] is not None else o['name'] for o in c['cands'][1:4]))
         hz = outside['horizons'].get(kk)
         if hz:
@@ -238,7 +253,7 @@ def main(D):
         kind = lambda v: v['cls'] == 'REPORTED' and 'path only' in v['how']
         if sure == 'none' or not C: chance = ''
         elif how.startswith('published position'): chance = 'not calibrated (published position within 3 px)'
-        elif how.startswith('same CCD'): chance = 'no position to test'
+        elif how.startswith('same CCD'): chance = '16-21% of 559 slow peaks on other CCDs agree this well in distance and tilt'
         elif sure == 'match' or how.startswith('NEAR'): chance = f'{n_near} of {nc} moved tracks'
         else:
             d_ = best['d']; path = 'path only' in how
