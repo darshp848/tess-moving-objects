@@ -90,6 +90,8 @@ ZTF r at the orbit, for a round filter of the given sigma, as if the source were
 | MPC isolated tracklets, 8.9 million observations, those of 2010 to 2026 compared with the final orbit | none inside 60" plus 3 sigma |
 | Planet moons | no planet near in 2018 (worker D's tool) |
 
+**Next test.** Rule 13, for the DECam images of 8 and 9 October 2019, was written before any pixel was read: `s2peak_rules.txt`. Not yet run.
+
 ## Not checked or not possible
 - SkyBoT and the NOIRLab archive reset the connection. The MPC checker page opens, but I did not query it. Embargoed lists and very recent MPECs.
 - **Images worth getting** (exist, pixels not reachable from here); predicted places, 1 sigma about 0.5" x 1.2" for DECam and 0.7" x 2.5" for HSC:
