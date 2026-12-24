@@ -9,8 +9,8 @@ def make():
     S=[J.Sector(FIELDS[0],'_inj')]
     for k,f in ((1,FIELDS[1]),(2,FIELDS[2])):
         s=Fake(); s.f=f; s.chip=Chip(f); s.tn=np.linspace(s.chip.t[0],s.chip.t[-1],J.NN); s.tref=s.chip.tref; x=s.tn-s.tn.mean(); s.vfit=x/(x@x); s.mid=J.CubicSpline(s.tn,np.eye(J.NN))(s.tref); r=np.random.default_rng(k)
-        x=np.array([o['pos'][k] for o in L]); v=np.array([o['vel'][k] for o in L]); n=len(x); x=np.rint(x+r.normal(0,.5,x.shape)); v=v+r.uniform(-.05,.05,v.shape); c=(x[:,1]//16).astype(int)*128+(x[:,0]//16).astype(int); o=np.argsort(c); s.id=o
-        s.cols=[a[o].astype('f4') for a in (x[:,0],x[:,1],v[:,0],v[:,1],10*10**(-.4*(np.array([q['Vs'][k] for q in L])-21.09)),np.full(n,30.))]; s.I=np.searchsorted(c[o],np.arange(128*128+1)); S.append(s)
+        x=np.array([o['pos'][k] for o in L]); v=np.array([o['vel'][k] for o in L]); n=len(x); x=np.rint(x+r.normal(0,.5,x.shape)); v=v+r.uniform(-.05,.05,v.shape); c=((x[:,1]//16).astype(int)*128+(x[:,0]//16).astype(int))*64+np.clip((v[:,0]+6.4)/.2,0,63).astype(int); o=np.argsort(c); s.id=o
+        s.cols=[a[o].astype('f4') for a in (x[:,0],x[:,1],v[:,0],v[:,1],10*10**(-.4*(np.array([q['Vs'][k] for q in L])-21.09)),np.full(n,30.))]; s.I=np.searchsorted(c[o],np.arange(128*128*64+1)); s.ai,s.ac=J._range(s.cols[5],s.I); S.append(s)
     return S
 def one(a):
     from search import clib; clib.L.omp_set_num_threads(1)
@@ -18,7 +18,7 @@ def one(a):
     if 'SS' not in globals(): SS=make()
     i,h=a; T=J.table(SS,h)
     if T is None: return i,h['z'],None,0,0
-    ce=J.cells(T); c,n=J.scan(SS,T,ce,zmin=3.,zf=1.,top=6); p=T['scan'][0][0]; o=L[i]; ok=[]
+    ce=J.cells(T); c,n=J.scan(SS,T,ce,zmin=3.,zf=1.,zs=1.,top=6); p=T['scan'][0][0]; o=L[i]; ok=[]
     for q in c:
         a,b=int(q[1]),int(q[2]); P=[T['scan'][k][0][a,b,0]+q[3]*T['scan'][k][0][a,b,1]+q[4]*T['scan'][k][0][a,b,2] for k in (0,1)]; ok.append(max(np.hypot(*(P[k]-o['pos'][k+1])) for k in (0,1)))
     return i,h['z'],(min(ok) if ok else 99.),len(c),n

@@ -34,12 +34,12 @@ def one(a):
         o2, o3 = (0, 0), (0, 0)
         if s is not None:       # sideways shift anywhere on the chip but at least 128 px, up to 160 px along the track; separately for each sector
             r = np.random.default_rng([s, int(h['x']), int(h['y'])]); o2, o3 = [(int(r.integers(-10, 11)), int(r.choice([q for q in range(-128, 129) if abs(q) >= 8 and 100 < y + 16 * q < 1948]))) for y in (y2, y3)]
-        c, np_ = J.scan(S, T, ce, o2, o3, zmin=zmin); n.append(int(np_))
+        c, np_ = J.scan(S, T, ce, o2, o3, zmin=zmin, top=30 if s is not None else 120); n.append(int(np_))
         for q in c:
             v = J.refine(S, T, q, o2, o3)
-            if v['zj'] < zmin or min(v['z'][1:]) < 2.5: continue
+            if v['zj'] < 7.8 or min(v['z'][1:]) < 2.5: continue
             v = judge(S, T, v, o2, o3); v['set'] = s; v['places'] = J.describe(S, T, v)['places']; v['delta'] = J.describe(S, T, v)['delta']; out.append(v)
-    return dict(x=h['x'], y=h['y'], z=h['z'], pairs=float(np.mean(n)), reach=int((np.diff(ce[0]) > 0).sum()), res=out, seconds=time.time() - t0)
+    return dict(x=h['x'], y=h['y'], z=h['z'], pairs=float(np.mean(n)), reach=int((np.diff(ce[0][0]) > 0).sum()), res=out, seconds=time.time() - t0)
 
 
 def peaks(tag): return [h for h in json.load(open(f'data/s0019_1_4/summary{tag}.json'))['fwd'] if h['good'] and h['z'] >= 6.0]
@@ -63,6 +63,6 @@ if __name__ == '__main__':
         if not (d / 't_slow.json').exists() or not (d / f'N_slow{tag}.npy').exists(): clean.run(d, 'slow', 'cube_inj.npy' if tag else 'cube.npy', 4, tag)
         lists.run(d, tag)
         if tag: stack.run(d, 'slow', (1,), tag=tag)
-    elif m == 'null': n, s = int(sys.argv[2]), int(sys.argv[3]); B = 25; go('', [(h, list(range(s + a, s + min(a + B, n))), 7.) for a in range(0, n, B) for h in peaks('')], f'null_{s}.json')
-    elif m == 'plant': go('_inj', [(h, [None], 6.) for h in peaks('_inj')], 'plant.json')
-    elif m == 'real': assert 'Entry 2' in open('THREE-SECTOR-RULES.md').read(); go('', [(h, [None], 6.) for h in peaks('')], 'real.json')
+    elif m == 'null': n, s = int(sys.argv[2]), int(sys.argv[3]); B = 50; go('', [(h, list(range(s + a, s + min(a + B, n))), 8.2) for a in range(0, n, B) for h in peaks('')], f'null_{s}.json')
+    elif m == 'plant': go('_inj', [(h, [None], 8.2) for h in peaks('_inj')], 'plant.json')
+    elif m == 'real': assert 'Entry 2' in open('THREE-SECTOR-RULES.md').read(); go('', [(h, [None], 8.2) for h in peaks('')], 'real.json')

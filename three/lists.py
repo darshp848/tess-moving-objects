@@ -1,7 +1,7 @@
 """Loose list of every slow track with S/N >= floor in one cleaned sector: python -m three.lists DIR [TAG] [FLOOR]
 
 Same tiles, paths and noise units as search/stack.py, but every track keeps its own local maxima (the blind search keeps
-only the best track of a pixel). Writes DIR/list_slowTAG_COLUMN.npy, sorted in cells of 16 px."""
+only the best track of a pixel). Writes DIR/list_slowTAG_COLUMN.npy, sorted by save()."""
 import sys, ctypes, subprocess, time, json, numpy as np
 from pathlib import Path
 from search import stack, geom, clean
@@ -25,6 +25,13 @@ def job(a):
     return r, dict(x0=x0, y0=y0, m=m, sd=[float(sd(v)) for v in np.linspace(*F.cfg['rate'], 5)], dmin=dmin, ntrack=len(par))
 
 
+def save(d, tag, C):
+    """Order: cell of 16 px, then 64 steps of 0.2 px/day in vx, strongest first."""
+    k = ((C['y'] // CELL).astype(int) * 128 + (C['x'] // CELL).astype(int)) * 64 + np.clip((C['vx'] + 6.4) / .2, 0, 63).astype(int); o = np.lexsort((-C['z'], k))
+    for c in C: np.save(d / f'list_slow{tag}_{c}.npy', C[c][o])
+    np.save(d / f'listidx_slow{tag}.npy', np.searchsorted(k[o], np.arange(128 * 128 * 64 + 1)))
+
+
 def run(d, tag='', floor=2.5, procs=4):
     from multiprocessing import get_context
     from concurrent.futures import ProcessPoolExecutor
@@ -33,7 +40,7 @@ def run(d, tag='', floor=2.5, procs=4):
         for k, (r, m) in enumerate(p.map(job, J)):
             R.append(r); M.append(m)
             if k % 16 == 15: print(f'list {d.name}{tag} {k+1}/64 {time.time()-t0:.0f}s entries {sum(map(len, R))/1e6:.1f}M', flush=True)
-    R = np.concatenate(R); k = (R['y'] // CELL).astype(int) * 128 + R['x'] // CELL; o = np.argsort(k, kind='stable'); [np.save(d / f'list_slow{tag}_{c}.npy', R[c][o].astype('f4')) for c in ('x', 'y', 'vx', 'vy', 'z', 'a')]; np.save(d / f'listidx_slow{tag}.npy', np.searchsorted(k[o], np.arange(128 * 128 + 1)))
+    R = np.concatenate(R); C = {c: R[c].astype('f4') for c in ('x', 'y', 'vx', 'vy', 'z', 'a')}; save(d, tag, C)
     json.dump(M, open(d / f'listmeta_slow{tag}.json', 'w')); return len(R)
 
 

@@ -11,8 +11,16 @@ from numba import njit
 from scipy.interpolate import CubicSpline
 from search import geom, known, orbit, stack
 from three.plant import Chip, FIELDS, name
-CELL = 16; NN = 27; MU = .15; TV = .13; TP = 3.; CF = 0.2
+CELL = 16; NN = 27; NVF = 16; MU = .15; TV = .10; TP = 2.; CF = 0.2
 CAP = 7.       # the first sector counts at most this much in the joint S/N, so that a strong peak does not pass on its own
+
+
+@njit(cache=True)
+def _range(a, I):
+    n = (len(I) - 1) // 64; lo = np.zeros(n, np.float32); hi = lo.copy()
+    for c in range(n):
+        if I[64 * c + 64] > I[64 * c]: q = a[I[64 * c]:I[64 * c + 64]]; lo[c] = q.min(); hi[c] = q.max()
+    return lo, hi
 
 
 class Sector:
@@ -23,7 +31,7 @@ class Sector:
         q = s.F.d / f'listmeta_slow{tag}.json'
         if q.exists():
             for o in json.load(open(q)): i = o['y0'] // 256, o['x0'] // 256; s.m[i], s.sd[i], s.dmin[i] = o['m'], o['sd'], o['dmin']
-            s.cols = [np.asarray(np.load(s.F.d / f'list_slow{tag}_{c}.npy', mmap_mode='r')) for c in ('x', 'y', 'vx', 'vy', 'z', 'a')]; s.I = np.load(s.F.d / f'listidx_slow{tag}.npy')
+            s.cols = [np.asarray(np.load(s.F.d / f'list_slow{tag}_{c}.npy', mmap_mode='r')) for c in ('x', 'y', 'vx', 'vy', 'z', 'a')]; s.I = np.load(s.F.d / f'listidx_slow{tag}.npy'); s.ai, s.ac = _range(s.cols[5], s.I)
         else:
             for k, o in json.load(open(s.F.d / f'peaks_slow{tag}_fwd.json')).items(): x0, y0 = map(int, k.split('_')); i = y0 // 256, x0 // 256; s.m[i], s.sd[i], s.dmin[i] = o['mean'], o['sd'], o['dmin']
 
@@ -58,8 +66,8 @@ def table(S, h, nd=100, nv=11):
         for oy in (-.6, 0, .6):
             N = b[0][:, None] + b[1][:, None] * gx[None, :, None, None] + b[2][:, None] * gy[None, :, None, None] + b[3][:, None] * ox + b[4][:, None] * oy; z, a = A.z(N.reshape(-1, NN, 2)); Z.append(z)
     q = np.array(Z); sc = h['z'] / h['z0loc'] if 'z0loc' in h else 1.; T['scale'] = sc; T['z19'] = (q.max(0) * sc).reshape(len(ks), 13, 13).astype('f4'); T['a19'] = a.reshape(len(ks), 13, 13).astype('f4') * sc; T['ks'] = 6; T['cap'] = min(1., CAP / h['z'])
-    # numbers for the scan: place and speed at the later sectors, radial speed made 3 times finer
-    fi = np.linspace(-.97, .97, 3 * (nv - 1) + 1); i = np.clip(np.searchsorted(f, fi) - 1, 0, nv - 2); w = (fi - f[i]) / (f[1] - f[0]); up = lambda a: a[:, i] * (1 - w[None, :, None]) + a[:, i + 1] * w[None, :, None]; T['scan'] = []
+    # numbers for the scan: place and speed at the later sectors, radial speed on NVF steps
+    fi = np.linspace(-.97, .97, NVF); i = np.clip(np.searchsorted(f, fi) - 1, 0, nv - 2); w = (fi - f[i]) / (f[1] - f[0]); up = lambda a: a[:, i] * (1 - w[None, :, None]) + a[:, i + 1] * w[None, :, None]; T['scan'] = []
     for s, Y in zip(S[1:], T['L'][1:]): P = [up(np.tensordot(y, s.mid, (2, 0))) for y in Y[:3]]; v = up(np.tensordot(Y[0], s.vfit, (2, 0))); T['scan'].append([np.ascontiguousarray(np.stack(P, 2)), np.ascontiguousarray(v)])       # P (nd, nv, 3, 2)
     return T
 
@@ -87,8 +95,8 @@ def _cells(P, ok, mu, C):
 
 
 @njit(cache=True, fastmath=True)
-def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, gx, gy, gvx, gvy, gz, ga, I3, o2, o3, mu, tv, tp, zmin, zf, cf, C, top, cap):
-    nv = P2.shape[1]; out = np.zeros((top, 8)); nout = 0; npair = 0; hw = (z19.shape[1] - 1) // 2; st = mu / hw
+def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, gx, gy, gvx, gvy, gz, ga, I3, ai, ac, o2, o3, mu, tv, tp, zmin, zs, zf, cf, C, top, cap):
+    nv = P2.shape[1]; out = np.zeros((top, 8)); nout = 0; npair = 0; hw = (z19.shape[1] - 1) // 2; st = mu / hw; run = np.zeros((nv * P2.shape[0], 2), np.int64); rf = np.zeros((nv * P2.shape[0], 9)); best = np.zeros(8)
     for c in range(128 * 128):
         if off[c + 1] == off[c]: continue
         # cell c in the frame of the prediction = cell shifted by o2 cells on the chip
@@ -98,10 +106,23 @@ def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, 
         for l in range(off[c], off[c + 1]):
             i, k = lst[l] // nv, lst[l] % nv; a, b = V2[i, k]; vx0 = min(vx0, a); vx1 = max(vx1, a); vy0 = min(vy0, b); vy1 = max(vy1, b)
         g = tv + mu
-        for e in range(I2[q], I2[q + 1]):
-            if ez[e] < zf or evx[e] < vx0 - g or evx[e] > vx1 + g or evy[e] < vy0 - g or evy[e] > vy1 + g: continue
-            X, Y = ex[e] - o2[0] * C, ey[e] - o2[1] * C; best = np.zeros(8)
-            for l in range(off[c], off[c + 1]):
+        l = off[c]; nb = 0        # runs of nodes with the same distance
+        while l < off[c + 1]:
+            i = lst[l] // nv; j = l + 1
+            while j < off[c + 1] and lst[j] // nv == i: j += 1
+            m_ = (l + j - 1) // 2; run[nb, 0] = l; run[nb, 1] = j; k = lst[m_] % nv; a, b = P2[i, k, 1]; cc, d = P2[i, k, 2]; det = a * d - b * cc; rf[nb, 0] = P2[i, k, 0, 0]; rf[nb, 1] = P2[i, k, 0, 1]; rf[nb, 2] = d / det; rf[nb, 3] = -cc / det; rf[nb, 4] = -b / det; rf[nb, 5] = a / det; rf[nb, 6] = V2[i, k, 0]; rf[nb, 7] = V2[i, k, 1]; sp = 0.
+            for t in (l, j - 1):
+                k = lst[t] % nv; ux, uy = P2[i, k, 0, 0] - rf[nb, 0], P2[i, k, 0, 1] - rf[nb, 1]; m, n = -(ux * rf[nb, 2] + uy * rf[nb, 3]), -(ux * rf[nb, 4] + uy * rf[nb, 5]); sp = max(sp, np.hypot(V2[i, k, 0] + m - rf[nb, 6], V2[i, k, 1] + n - rf[nb, 7]))
+            rf[nb, 8] = (tv + sp + .01)**2; nb += 1; l = j
+        for eb in range(max(0, int((vx0 - g + 6.4) / .2)), min(63, int((vx1 + g + 6.4) / .2)) + 1):
+          for e in range(I2[64 * q + eb], I2[64 * q + eb + 1]):
+            if ez[e] < zs: break
+            if evx[e] < vx0 - g or evx[e] > vx1 + g or evy[e] < vy0 - g or evy[e] > vy1 + g: continue
+            X, Y = ex[e] - o2[0] * C, ey[e] - o2[1] * C; best[:] = 0
+            for b_ in range(nb):
+              ux, uy = X - rf[b_, 0], Y - rf[b_, 1]; dx, dy = rf[b_, 6] + ux * rf[b_, 2] + uy * rf[b_, 3] - evx[e], rf[b_, 7] + ux * rf[b_, 4] + uy * rf[b_, 5] - evy[e]
+              if dx * dx + dy * dy > rf[b_, 8]: continue
+              for l in range(run[b_, 0], run[b_, 1]):
                 i, k = lst[l] // nv, lst[l] % nv; ux, uy = X - P2[i, k, 0, 0], Y - P2[i, k, 0, 1]; a, b = P2[i, k, 1]; cc, d = P2[i, k, 2]; det = a * d - b * cc; m = (ux * d - uy * cc) / det; n = (uy * a - ux * b) / det
                 if m * m + n * n > mu * mu: continue
                 dx, dy = V2[i, k, 0] + m - evx[e], V2[i, k, 1] + n - evy[e]
@@ -110,12 +131,14 @@ def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, 
                 if z1 < 3: continue
                 x3 = P3[i, k, 0, 0] + m * P3[i, k, 1, 0] + n * P3[i, k, 2, 0] + o3[0] * C; y3 = P3[i, k, 0, 1] + m * P3[i, k, 1, 1] + n * P3[i, k, 2, 1] + o3[1] * C
                 if not (0 <= x3 < 2047 and 0 <= y3 < 2047): continue
-                w1, w2 = V3[i, k, 0] + m, V3[i, k, 1] + n
+                low = max(zmin, best[0]); w1, w2 = V3[i, k, 0] + m, V3[i, k, 1] + n; fix = a1 * z1 * cap + ea[e] * ez[e]; s12 = a1 * a1 + ea[e]**2; b0 = max(0, int((w1 - tv + 6.4) / .2)); b1 = min(63, int((w1 + tv + 6.4) / .2))
                 for qy in range(max(0, int((y3 - tp) // C)), min(127, int((y3 + tp) // C)) + 1):
                     for qx in range(max(0, int((x3 - tp) // C)), min(127, int((x3 + tp) // C)) + 1):
                         r = qy * 128 + qx
-                        for t in range(I3[r], I3[r + 1]):
-                            if abs(gx[t] - x3) > tp or abs(gy[t] - y3) > tp or gz[t] < zf: continue
+                        for tb in range(b0, b1 + 1):
+                          for t in range(I3[64 * r + tb], I3[64 * r + tb + 1]):
+                            if gz[t] < zf or fix + ac[r] * gz[t] < low * np.sqrt(s12 + ai[r]**2): break         # strongest first: no later entry can reach the line
+                            if abs(gx[t] - x3) > tp or abs(gy[t] - y3) > tp: continue
                             dx, dy = gvx[t] - w1, gvy[t] - w2
                             if dx * dx + dy * dy > tv * tv: continue
                             sa = a1 * a1 + ea[e]**2 + ga[t]**2; zu = (a1 * z1 + ea[e] * ez[e] + ga[t] * gz[t]) / np.sqrt(sa); zj = zu - a1 * z1 * (1 - cap) / np.sqrt(sa); npair += 1
@@ -138,13 +161,21 @@ def _scan(off, lst, P2, V2, P3, V3, z19, a19, ks, ex, ey, evx, evy, ez, ea, I2, 
     return out[:nout], npair
 
 
-def cells(T): return _cells(T['scan'][0][0], T['ok'], MU, CELL)
+def cells(T): return [_cells(p[0], T['ok'], MU, CELL) for p in T['scan']]
 
 
-def scan(S, T, ce, o2=(0, 0), o3=(0, 0), zmin=7., zf=2.5, top=6):
-    """Offsets o2, o3 in cells of 16 px."""
-    (P2, V2), (P3, V3) = T['scan']; a, b = S[1].cols, S[2].cols
-    out, n = _scan(*ce, P2, V2, P3, V3, T['z19'], T['a19'], T['ks'], *a, S[1].I, *b, S[2].I, np.array(o2), np.array(o3), MU, TV, TP, zmin, zf, CF, CELL, top, T['cap']); return out[np.argsort(-out[:, 0])], n
+def scan(S, T, ce, o2=(0, 0), o3=(0, 0), zmin=8.2, zf=2.8, zs=3.4, top=30):
+    """Offsets o2, o3 in cells of 16 px. Two passes: from every entry with S/N zs or more in one later sector to entries of zf or
+    more in the other, and the other way round. A pair with both below zs cannot reach 8.2 with equal weights (first sector capped at 7)."""
+    out, n = [], 0; o = [np.array(o2), np.array(o3)]
+    for a, b in ((0, 1), (1, 0)):
+        (P2, V2), (P3, V3) = T['scan'][a], T['scan'][b]; A, B = S[1 + a], S[1 + b]; r, k = _scan(*ce[a], P2, V2, P3, V3, T['z19'], T['a19'], T['ks'], *A.cols, A.I, *B.cols, B.I, B.ai, B.ac, o[a], o[b], MU, TV, TP, zmin, zs, zf, CF, CELL, top, T['cap']); n += k
+        if a: r[:, [6, 7]] = r[:, [7, 6]]
+        out += list(r)
+    out = np.array(out).reshape(-1, 8); out = out[np.argsort(-out[:, 0])]; keep = []
+    for q in out:      # both passes find the same pairs
+        if not any(abs(q[1] - k[1]) <= 1 and abs(q[2] - k[2]) <= 2 and np.hypot(*(q[3:5] - k[3:5])) < .01 for k in keep): keep.append(q)
+    return np.array(keep).reshape(-1, 8), n
 
 
 def node(T, C, k):
@@ -157,7 +188,7 @@ def total(z, a):
     sa = np.sqrt((a * a).sum(0)); zj = (a * z).sum(0) / np.maximum(sa, 1e-9); f = zj / np.maximum(sa, 1e-9); return zj, ((z - a * f)**2 / (1 + (CF * a * f)**2)).sum(0)
 
 
-def refine(S, T, c, o2=(0, 0), o3=(0, 0)):
+def refine(S, T, c, o2=(0, 0), o3=(0, 0), quit=((3, 6.8), (6, 7.8))):
     """c: one row of scan(). Returns dict with joint S/N, S/N of each sector, chi2 of equal brightness (2 dof)."""
     off = [np.zeros(2), np.array(o2) * CELL, np.array(o3) * CELL]; nd, nv = T['L'][0].shape[1:3]; ok = T['ok']
     def ev(C):
@@ -167,12 +198,12 @@ def refine(S, T, c, o2=(0, 0), o3=(0, 0)):
         return np.where(bad, -9, zj), z, a, c2
     best = None
     for start in ((0., 0.), ):
-        cur = np.array([c[1], c[2] / 3, c[3], c[4], *start]); step = np.array([1., 1., .002, .002, .5, .5]); v, z, a, c2 = ev(cur[None]); b = [v[0], z[:, 0], a[:, 0], c2[0]]
+        cur = np.array([c[1], c[2] * (nv - 1) / (NVF - 1), c[3], c[4], *start]); step = np.array([1., 1., .002, .002, .5, .5]); v, z, a, c2 = ev(cur[None]); b = [v[0], z[:, 0], a[:, 0], c2[0]]
         for it in range(40):
             D = np.concatenate([np.eye(6), [[1, 0, x, y, 0, 0] for x, y in _comp(T, cur)], [[0, 1, x, y, 0, 0] for x, y in _comp(T, cur, 1)]]); C = np.concatenate([cur + D * step_(step, D), cur - D * step_(step, D)]); v, z, a, c2 = ev(C); k = v.argmax()
             if v[k] > b[0] + 1e-3: cur = C[k]; b = [v[k], z[:, k], a[:, k], c2[k]]
             else: step = step / 2
-            if step[4] < .06: break
+            if step[4] < .06 or any(it == i and b[0] < q for i, q in quit): break
         if best is None or b[0] > best[0][0]: best = b, cur
     b, cur = best; return dict(zj=float(b[0]), z=[float(v) for v in b[1]], a=[float(v) for v in b[2]], chi=float(b[3]), par=cur.tolist(), pre=float(c[0]))
 
