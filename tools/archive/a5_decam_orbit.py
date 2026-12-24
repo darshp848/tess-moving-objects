@@ -1,0 +1,14 @@
+"""A5: orbit from five DECam places of 2015 to 2023 (branch fable-followup, s0007_1_4_784_1742_F.json) and three places read off the ZTF start orbit; no Mt Lemmon night. New places for the images from July 2021 on. python a5_decam_orbit.py F.json"""
+import json, sys, numpy as np, eph, fit; from astropy.time import Time; R = '../../results/archive/'; q = json.load(open(sys.argv[1])); g = q['orbit_G']; z = json.load(open(R + 'a5_orbit_start.json')); I = lambda s, e, a=2456900: eph.integrate(np.array(s), e, a, 2461420); FG, FZ = I(g['barycentric_icrf_state'], g['epoch_jd_tdb']), I(z['state'], z['epoch']); at = lambda F, j, s='G96': [float(np.ravel(v)[0]) for v in eph.sky(F, np.array([j]), s)[:2]]; o = []
+for p in g['ground']: o.append(dict(jd=p['mjd_mid_utc'] + 2400000.5, ra=p['ra'], dec=p['dec'], se=.25, sn=.25, site='W84', tag=p['tag']))
+n = q['T8_nsc_nights']['2015-03-08']; o.append(dict(jd=2457089.62105, ra=n['ra'], dec=n['dec'], se=.4, sn=.4, site='W84', tag='DECam 2015-03-08')); u = [v for v in q['unused_places_against_G'] if v['what'].startswith('2023-01-28')][0]; j = u['mjd'] + 2400000.5; a, d = at(FG, j, 'W84'); o.append(dict(jd=j, ra=a + u['dE'] / 3600 / np.cos(np.radians(d)), dec=d + u['dN'] / 3600, se=.3, sn=.3, site='W84', tag='DECam 2023-01-28'))
+for t in ('2019-01-20', '2020-01-15', '2021-02-01'): j = Time(t).jd; a, d = at(FZ, j); o.append(dict(jd=j, ra=a, dec=d, se=.3, sn=.3, site='G96', tag='ZTF ' + t))
+s = np.array(z['state']); S0, C, c2, r = fit.fit(s, z['epoch'], o, prior=(s, np.diag(1 / np.array([.05] * 3 + [5e-5] * 3) ** 2))); E = [eph.elements(x, z['epoch']) for x in fit.draw(S0, C, 300)]; e = eph.elements(S0, z['epoch']); print('chi2 %.1f for %d numbers' % (c2, 2 * len(o)), {k: '%.4f +- %.4f' % (e[k], np.std([x[k] for x in E])) for k in ('a', 'e', 'i', 'q', 'r')}); [print('  ', p['tag'], np.round(v, 2)) for p, v in zip(o, r)]
+new = dict(name='A5', step='DECam', state=S0.tolist(), epoch=z['epoch'], cov=C.tolist(), chi2=c2, nights=[p['tag'] for p in o], source='five DECam places 2015 to 2023 of branch fable-followup and three places of the ZTF start orbit; no Mt Lemmon night'); json.dump(new, open(R + 'a5_orbit.json', 'w'), indent=0); json.dump(new, open(R + 'a5_orbit_decam.json', 'w'), indent=0); F = I(S0, z['epoch']); D = json.load(open(R + 'a5_catch.json')); m = 0
+for v in D['images']:
+    if v['jd_mid'] > 2459396.5: v['ra'], v['dec'] = at(F, v['jd_mid']); m += 1
+json.dump(D, open(R + 'a5_catch.json', 'w'), indent=0); print('images with new places', m); P = json.load(open(R + 'a5_css.json'))['nights']
+print('Mt Lemmon nights already read against this orbit:'); X = []
+for d in P:
+    if d.get('in_sum') and d['sn'] >= 3.5: a, b = at(FZ, d['jd_mid']); a1, b1 = at(F, d['jd_mid']); X.append((d['night'], round((a - a1) * 3600 * np.cos(np.radians(b)) + d['dE'], 2), round((b - b1) * 3600 + d['dN'], 2), round(d['pos_err'], 2)))
+print(X)
