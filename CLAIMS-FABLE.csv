@@ -6,3 +6,4 @@ time_utc,session,object,task
 2026-12-24T14:25,R,Peak 2 (S19 1-2 fast 848 803),outside review: frozen-orbit ZTF season test and TESS geometry
 2026-12-24T15:33,R,S7 1-4 slow (783.8 1741.8),blind own DECam measurement of the claim by session F and worker E
 2026-12-24T15:33,R,S13 1-3 slow p3 (1527.8 1959.3),blind own DECam measurement of session G claim; identity with Candidate-3
+2026-12-24T16:06,R,Peak 2 CFHT 2008 and 2009 images,blind single-image measurement for own positions
