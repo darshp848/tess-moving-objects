@@ -8,5 +8,6 @@
  "s0002_1_2_fast_rev2": "Same corner, residue, streak shape",
  "s0010_1_1_fast_fwd2": "Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5",
  "s0010_1_1_fast_fwd3": "Light of a crossing bright mover: most of the signal comes in one jump on day 1578, streak in parts 2/6 and 3/6. Drop",
- "s0010_1_1_fast_fwd4": "Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful"
+ "s0010_1_1_fast_fwd4": "Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful",
+ "s0017_1_1_fast_fwd2": "**Best unmatched peak of this worker so far.** Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5"
 }

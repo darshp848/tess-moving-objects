@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-15:22 UTC, 24 Dec 2026.
+15:37 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -8,6 +8,8 @@ Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its o
 **Check on S19 1-2 (finished 12:57 UTC): identical to the lead's file.** All counts, both depths and every peak of z 7 or more agree to the printed digits, in both speed ranges. Bienor z 47.4, 2006 UX184 z 9.9, the unexplained peak at x 848, y 803 z 9.1. No reversed peak at 7.5.
 
 S22 1-1: the peak at x 169, y 1449 (z 16.0) matches 2016 FH13, one of the four known backward (retrograde) Centaurs named in `ADVICE.md`. The search only has forward paths, so this is one real case where such an object is still caught.
+
+**For G, K and P (15:42 UTC): S17 1-1 fast, x 1156.9, y 1519.9, vx 7.15, vy -0.94, delta about 17 au, z 9.6, V about 22.3.** No match in `search/known.py`. RA 21.8255, Dec +32.1685 at BTJD 1777.193; RA 22.4245, Dec +32.2584 at 1764.714; RA 21.2349, Dec +32.0158 at 1789.672 (seen from TESS). North enough for ZTF. A peak in one sector, not followed up by me.
 
 ## Fields
 Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V = 20.5 injections in five speed bins, slow to fast.
@@ -22,18 +24,20 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0002_1_2 | 117:55 / 15:10 / 2:2 | 37 41 46 50 54 | 9:7 / 4:1 / 4:0 | 18 26 35 44 51 | 14 |
 | s0021_1_2 | 68:56 / 8:5 / 0:0 | 37 39 43 45 48 | 3:0 / 1:0 / 1:0 | 18 31 36 42 45 | 15 |
 | s0010_1_1 | 87:35 / 14:3 / 4:0 | 30 33 37 41 43 | 4:1 / 1:0 / 0:0 | 15 22 29 37 42 | 13 |
-| s0017_1_1 | - | - | - | - | 0 |
+| s0017_1_1 | 42:32 / 3:2 / 2:0 | 25 28 31 34 37 | 9:4 / 2:0 / 1:0 | 9 12 18 23 27 | 13 |
+| s0030_1_1 | - | - | - | - | 0 |
 
-Total 6 to 18 px/day, 8 fields, forward:reversed: 485:263 at 6.5, 68:32 at 7, 12:4 at 7.5, 6:1 at 8.  
-Total 1 to 6 px/day, 8 fields, forward:reversed: 45:11 at 6.5, 28:1 at 7, 22:0 at 7.5, 19:0 at 8.  
+Total 6 to 18 px/day, 9 fields, forward:reversed: 527:295 at 6.5, 71:34 at 7, 14:4 at 7.5, 8:1 at 8.  
+Total 1 to 6 px/day, 9 fields, forward:reversed: 54:15 at 6.5, 30:1 at 7, 23:0 at 7.5, 20:0 at 8.  
 
-Claimed, not finished: s0017_1_1.
+Claimed, not finished: s0030_1_1.
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
 
 | Peak | x, y | vx, vy | delta | z | V | shape | Note |
 |---|---|---|---|---|---|---|---|
+| s0017_1_1_fast_fwd2 | 1156.9, 1519.9 | 7.15, -0.94 | 17.0 | 9.65 | 22.3 | 0.76 | **Best unmatched peak of this worker so far.** Bright point-like core in parts 1, 2, 4 and 5 of 6, steady growth outside a gap, six of six weighted segments positive, chi 3.1 for 6, normal weight. Dark spot beside the core (shape 0.76). Reversed peaks of the field stay under 7.5 |
 | s0002_1_2_fast_fwd1 | 1068.8, 1588.0 | -6.75, 0.05 | 18.0 | 8.21 | 22.9 | 0.6 | Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it |
 | s0010_1_1_fast_fwd2 | 630.0, 773.1 | -6.19, 0.27 | 21.7 | 8.2 | 22.8 | 0.81 | Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5 |
 | s0035_1_3_fast_fwd1 | 298.6, 254.8 | 17.94, 2.22 | 12.5 | 8.0 | 22.3 | 0.93 |  |
@@ -73,6 +77,8 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0002_1_2_slow_fwd4 | 18.6, 1996.4 | -3.24, -0.01 | 59.0 | 9.27 | 22.7 | 0.86 | (686081) 2010 QQ7 |
 | s0021_1_2_slow_fwd1 | 1142.4, 1176.2 | 4.11, -0.48 | 32.9 | 15.86 | 22.0 | 0.92 | (523774) 2014 XV40 |
 | s0010_1_1_fast_fwd1 | 1891.6, 269.2 | -13.77, -2.6 | 9.6 | 13.14 | 22.1 | 0.78 | (315898) 2008 QD4 |
+| s0017_1_1_fast_fwd1 | 763.7, 1538.7 | 16.61, 4.72 | 6.5 | 10.43 | 21.8 | 0.96 | 2019 UO14 |
+| s0017_1_1_slow_fwd1 | 860.6, 860.4 | 3.52, -0.07 | 38.1 | 39.16 | 20.5 | 0.9 | (55636) 2002 TX300 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -87,8 +93,8 @@ The full known-object check belongs to session K. V is the value printed by the 
 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
-| 0 to 20 | 0 | 0 | 0 |
+| 0 to 20 | 1 | 1 | 1 |
 | 20 to 21 | 2 | 2 | 2 |
 | 21 to 21.5 | 4 | 4 | 4 |
 | 21.5 to 22 | 10 | 10 | 10 |
-| 22 to 22.5 | 18 | 9 | 6 |
+| 22 to 22.5 | 19 | 10 | 7 |
