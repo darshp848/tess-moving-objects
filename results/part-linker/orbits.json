@@ -21,7 +21,7 @@
   "chi2": 0.6,
   "dof": 3,
   "prob": 0.897,
-  "epoch_jd_tdb": 2458855.4191277944,
+  "epoch_jd_tdb": 2458855.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    -2.648454000602758,
@@ -89,7 +89,8 @@
    "i": 24.887,
    "q": 14.8885
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "N2": {
   "peaks": [
@@ -113,7 +114,7 @@
   "chi2": 1.35,
   "dof": 3,
   "prob": 0.716,
-  "epoch_jd_tdb": 2458479.4591281037,
+  "epoch_jd_tdb": 2458479.50001,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    -0.6009468281294245,
@@ -181,7 +182,8 @@
    "i": 19.7846,
    "q": 7.6612
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "N3": {
   "peaks": [
@@ -212,7 +214,7 @@
   "chi2": 0.95,
   "dof": 7,
   "prob": 0.996,
-  "epoch_jd_tdb": 2458556.414125374,
+  "epoch_jd_tdb": 2458556.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    -15.199125605364795,
@@ -280,7 +282,8 @@
    "i": 45.908,
    "q": 13.4507
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "N4": {
   "peaks": [
@@ -311,7 +314,7 @@
   "chi2": 1.8,
   "dof": 7,
   "prob": 0.97,
-  "epoch_jd_tdb": 2458855.3384917,
+  "epoch_jd_tdb": 2458855.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    -5.047613203172996,
@@ -379,7 +382,8 @@
    "i": 38.5364,
    "q": 27.2907
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "N5": {
   "peaks": [
@@ -410,7 +414,7 @@
   "chi2": 4.3,
   "dof": 7,
   "prob": 0.744,
-  "epoch_jd_tdb": 2458339.3987577395,
+  "epoch_jd_tdb": 2458339.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    10.905836954980062,
@@ -478,7 +482,8 @@
    "i": 30.1291,
    "q": 14.8809
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "N8": {
   "peaks": [
@@ -509,7 +514,7 @@
   "chi2": 7.52,
   "dof": 7,
   "prob": 0.377,
-  "epoch_jd_tdb": 2459074.3657315513,
+  "epoch_jd_tdb": 2459074.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    14.616441487889455,
@@ -577,7 +582,8 @@
    "i": 27.0498,
    "q": 22.8232
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "N9": {
   "peaks": [
@@ -615,7 +621,7 @@
   "chi2": 1.91,
   "dof": 11,
   "prob": 0.999,
-  "epoch_jd_tdb": 2458556.3598216567,
+  "epoch_jd_tdb": 2458556.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    -21.652791396870796,
@@ -683,7 +689,8 @@
    "i": 108.2294,
    "q": 20.0712
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "MIT5": {
   "peaks": [
@@ -714,7 +721,7 @@
   "chi2": 3.62,
   "dof": 7,
   "prob": 0.822,
-  "epoch_jd_tdb": 2458367.2917727116,
+  "epoch_jd_tdb": 2458367.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    30.158889396688235,
@@ -782,7 +789,8 @@
    "i": 24.0452,
    "q": 36.7763
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  },
  "A13": {
   "peaks": [
@@ -806,7 +814,7 @@
   "chi2": 0.47,
   "dof": 3,
   "prob": 0.925,
-  "epoch_jd_tdb": 2458855.2897147126,
+  "epoch_jd_tdb": 2458855.5,
   "frame": "barycentric ICRF, au and au/day",
   "state": [
    -13.190644505839982,
@@ -874,6 +882,7 @@
    "i": 19.1123,
    "q": 35.1092
   },
-  "source": "straight lines of TESS peaks only, link.py; 4 giant planets"
+  "source": "straight lines of TESS peaks only, link.py; 4 giant planets",
+  "epoch_note": "corrected 24 December 2026: the first version was early by the light time"
  }
 }
