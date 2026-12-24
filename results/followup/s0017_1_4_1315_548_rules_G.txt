@@ -50,3 +50,4 @@ Thu Dec 24 13:53:57 UTC 2026 AMENDMENT to the 2020 test, before any 2020 pixel w
 Thu Dec 24 14:06:32 UTC 2026 RESULT, 2020 test: 61 images listed, 46 usable, 593 of 1001 orbits inside the cutouts. Best S/N 3.6; 200 shifted sets: median 3.4, highest 4.7; p 0.26. Depth at the nominal place r 22.64 (< 22.8). No detection; by the rule the test says nothing.
  Ordinary-orbit test: no orbit with e <= 0.35 and a 3.5 to 5.3 au exists for the measured sky rate at any distance from 1.5 to 9 au; chi2 13 at 4.144 au, 2,004 at 4.2, 17,595 at 4.0. Excluded (difference far above 25).
  2018 season: list only (58 images, median limit 20.2): too shallow, not run. Record: s0017_1_4_1315_548_G.md.
+Thu Dec 24 14:11:12 UTC 2026 JPL sb_ident, asteroids, 2019-11-12 06:00: nine asteroids in the box, nearest 2019 TL45 at 39 arcsec with another motion (12.4 W, 39.9 S arcsec/h). No match.
