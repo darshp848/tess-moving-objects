@@ -2,3 +2,38 @@ dates to query 477
 25 of 477 failed 0 exposures found 0
 50 of 477 failed 0 exposures found 0
 75 of 477 failed 0 exposures found 9
+100 of 477 failed 0 exposures found 9
+125 of 477 failed 0 exposures found 9
+150 of 477 failed 0 exposures found 11
+175 of 477 failed 0 exposures found 11
+200 of 477 failed 0 exposures found 11
+225 of 477 failed 0 exposures found 13
+250 of 477 failed 0 exposures found 14
+275 of 477 failed 0 exposures found 15
+300 of 477 failed 0 exposures found 15
+325 of 477 failed 0 exposures found 15
+350 of 477 failed 0 exposures found 15
+375 of 477 failed 0 exposures found 15
+400 of 477 failed 0 exposures found 17
+425 of 477 failed 0 exposures found 17
+450 of 477 failed 0 exposures found 17
+475 of 477 failed 0 exposures found 18
+finished; failed queries 0 exposures 18
+58261.19987 z 750142 N25 78.0 xy 1203 390 2018A-0369 99% arcsec 84 17
+58261.201105 z 750143 N25 78.0 xy 1214 280 2018A-0369 99% arcsec 84 17
+58261.202344 z 750144 N25 78.0 xy 1081 391 2018A-0369 99% arcsec 84 17
+58261.207317 r 750148 N25 63.0 xy 1203 408 2018A-0369 99% arcsec 84 17
+58261.208377 r 750149 N25 63.0 xy 1214 304 2018A-0369 99% arcsec 84 17
+58261.209423 r 750150 N25 63.0 xy 1094 420 2018A-0369 99% arcsec 84 17
+58261.210478 g 750151 N25 52.0 xy 1210 410 2018A-0369 99% arcsec 84 17
+58261.211415 g 750152 N25 52.0 xy 1217 313 2018A-0369 99% arcsec 84 17
+58261.21235 g 750153 N25 52.0 xy 1101 415 2018A-0369 99% arcsec 84 17
+58529.320992 g 823604 S26 90.0 xy 1103 2790 2019A-0305 99% arcsec 39 5
+58541.391266 i 828232 N31 90.0 xy 1131 3075 2019A-0305 99% arcsec 35 6
+58679.081467 z 873501 N5 91.0 xy 1900 731 2019A-0272 99% arcsec 23 12
+58679.08286 z 873502 S21 83.0 xy 111 400 2019A-0272 99% arcsec 23 12
+58709.013891 z 886382 N22 150.0 xy 1568 3514 2019B-0323 99% arcsec 23 14
+58881.350386 r 929099 N7 30.0 xy 1145 3732 2020A-0399 99% arcsec 30 4
+59274.32782 i 970176 S3 202.0 xy 1502 2245 2021A-0149 99% arcsec 22 6
+59275.281479 i 970419 N24 109.0 xy 146 1551 2021A-0149 99% arcsec 21 6
+59420.983234 g 1019889 N16 30.0 xy 601 3548 2021A-0149 99% arcsec 34 21
