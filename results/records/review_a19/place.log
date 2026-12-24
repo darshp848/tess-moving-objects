@@ -1,0 +1,37 @@
+MPCORB orbits read 1603986 newest last-observation date 20261224
+(1) two-body places of all MPCORB orbits against A19 (my orbit C, geocentre):
+  2019-01-29 A19 at RA 154.5260 Dec -16.4971 delta 24.52 (1 sigma 0.1 x 0.1 arcsec): any orbit within 0.5 deg: 5; orbits with a > 6 au within 3 deg: 6
+      sep 0.066 deg  a 2.72 e 0.223 i 16.4 delta 1.5 H 18.4  K13TN6N | 2013 TN236 | obs 46 opp 3 arc 2013-2022 | last 20221215
+      sep 0.141 deg  a 1.87 e 0.096 i 23.2 delta 1.2 H 19.1  ~0xJ7 | (847981) 2002 RT289 | obs 99 opp 9 arc 2002-2025 | last 20251110
+      sep 0.276 deg  a 3.14 e 0.225 i 19.7 delta 2.9 H 16.9  K11Um8F | 2011 UF488 | obs 79 opp 5 arc 2005-2022 | last 20221128
+      sep 0.312 deg  a 3.10 e 0.049 i 18.7 delta 2.4 H 14.2  62883 | (62883) 2000 UQ93 | obs 1562 opp 23 arc 1998-2026 | last 20260814
+      sep 0.483 deg  a 2.27 e 0.372 i 22.6 delta 2.3 H 19.5  K10N01H | 2010 NH1 | obs 77 opp 2 arc 2003-2010 | last 20100805
+      sep 0.940 deg  a 55.93 e 0.368 i 31.1 delta 34.8 H 7.0  K26EH7K | 2026 EK177 | obs 13 opp 1 arc 105 days | last 20260613
+      sep 1.576 deg  a 87.81 e 0.628 i 26.9 delta 33.1 H 7.6  K26G21C | 2026 GC21 | obs 31 opp 1 arc 21 days | last 20260425
+      sep 2.000 deg  a 67.20 e 0.404 i 26.4 delta 43.8 H 6.0  K26G23Q | 2026 GQ23 | obs 27 opp 1 arc 46 days | last 20260522
+      sep 2.277 deg  a 44.19 e 0.142 i 53.7 delta 49.4 H 4.9  K26B14S | 2026 BS14 | obs 77 opp 3 arc 2011-2026 | last 20260420
+      sep 2.543 deg  a 106.27 e 0.684 i 27.0 delta 33.6 H 7.8  K26G21E | 2026 GE21 | obs 32 opp 1 arc 82 days | last 20260627
+  2019-03-13 A19 at RA 152.5507 Dec -16.2980 delta 24.29 (1 sigma 0.3 x 0.3 arcsec): any orbit within 0.5 deg: 5; orbits with a > 6 au within 3 deg: 8
+      sep 0.173 deg  a 2.68 e 0.019 i 21.1 delta 1.7 H 17.3  ~0pil | (818819) 2013 YK57 | obs 97 opp 8 arc 2001-2025 | last 20250914
+      sep 0.219 deg  a 1.98 e 0.095 i 17.0 delta 1.2 H 18.1  r8092 | (538092) 2016 BJ14 | obs 320 opp 9 arc 2010-2026 | last 20261219
+      sep 0.259 deg  a 3.08 e 0.210 i 15.8 delta 1.5 H 17.9  K14Hp3N | 2014 HN513 | obs 15 opp 1 arc 4 days | last 20140502
+      sep 0.329 deg  a 2.37 e 0.249 i 24.2 delta 1.6 H 14.2  40717 | (40717) 1999 SC2 | obs 3682 opp 21 arc 1998-2026 | last 20260517
+      sep 0.330 deg  a 55.93 e 0.368 i 31.1 delta 34.7 H 7.0  K26EH7K | 2026 EK177 | obs 13 opp 1 arc 105 days | last 20260613
+      sep 2.331 deg  a 40.40 e 0.114 i 27.2 delta 35.6 H 7.4  K26B18D | 2026 BD18 | obs 12 opp 1 arc 104 days | last 20260502
+      sep 2.487 deg  a 87.81 e 0.628 i 26.9 delta 32.9 H 7.6  K26G21C | 2026 GC21 | obs 31 opp 1 arc 21 days | last 20260425
+      sep 2.616 deg  a 40.75 e 0.115 i 36.8 delta 36.6 H 7.7  K26G21Z | 2026 GZ21 | obs 23 opp 1 arc 46 days | last 20260522
+      sep 2.623 deg  a 106.27 e 0.684 i 27.0 delta 33.5 H 7.8  K26G21E | 2026 GE21 | obs 32 opp 1 arc 82 days | last 20260627
+      sep 2.697 deg  a 44.19 e 0.142 i 53.7 delta 49.3 H 4.9  K26B14S | 2026 BS14 | obs 77 opp 3 arc 2011-2026 | last 20260420
+  2021-02-22 A19 at RA 147.6759 Dec -22.1004 delta 22.93 (1 sigma 3.3 x 1.8 arcsec): any orbit within 0.5 deg: 5; orbits with a > 6 au within 3 deg: 1
+      sep 0.157 deg  a 2.56 e 0.245 i 27.9 delta 2.0 H 17.9  K19O22G | 2019 OG22 | obs 54 opp 4 arc 2003-2024 | last 20241226
+      sep 0.357 deg  a 3.09 e 0.141 i 23.0 delta 2.2 H 17.9  K19U89S | 2019 US89 | obs 16 opp 1 arc 43 days | last 20191204
+      sep 0.467 deg  a 3.08 e 0.199 i 24.4 delta 2.7 H 18.0  K24S72A | 2024 SA72 | obs 23 opp 1 arc 66 days | last 20241204
+      sep 0.470 deg  a 3.11 e 0.156 i 25.1 delta 2.6 H 16.9  K24RJ0M | 2024 RM190 | obs 40 opp 3 arc 2019-2026 | last 20260116
+      sep 0.487 deg  a 3.22 e 0.250 i 27.1 delta 3.1 H 18.5  K24S69G | 2024 SG69 | obs 14 opp 1 arc 35 days | last 20241031
+      sep 1.640 deg  a 70.50 e 0.507 i 31.9 delta 34.2 H 7.0  K26G21J | 2026 GJ21 | obs 43 opp 1 arc 24 days | last 20260430
+  2023-02-27 A19 at RA 140.4283 Dec -28.1166 delta 21.73 (1 sigma 5.2 x 3.9 arcsec): any orbit within 0.5 deg: 1; orbits with a > 6 au within 3 deg: 1
+      sep 0.345 deg  a 1.90 e 0.060 i 20.8 delta 1.0 H 16.5  B5478 | (115478) 2003 UT8 | obs 980 opp 17 arc 1998-2026 | last 20260812
+      sep 1.685 deg  a 17.42 e 0.925 i 71.5 delta 13.6 H 17.8  K17P24Y | 2017 PY24 | obs 65 opp 1 arc 161 days | last 20180115
+  2026-12-24 A19 at RA 125.8220 Dec -40.2507 delta 20.38 (1 sigma 39.0 x 8.3 arcsec): any orbit within 0.5 deg: 0; orbits with a > 6 au within 3 deg: 0
+(2) ITF: A19 path Dec -40.3 to 3.0 in 2010-2026
+    ITF lines 8922938 newest date 2026 12 23 ; in the Dec range and 2010-2026: 4524243 ; within 120 arcsec of A19 at their own time: 0

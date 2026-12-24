@@ -1,0 +1,69 @@
+S9 1-1 tref 1556.047 frames 1543.23 to 1568.46; peak sky at tref-6: 152.7907 -16.3599, +6: 152.2587 -16.2232
+S35 2-3 tref 2267.487 frames 2254.99 to 2279.98; peak sky at tref-6: 147.9871 -22.1412, +6: 147.3595 -22.0599
+S62 2-4 tref 3001.303 frames 2988.44 to 3014.15; peak sky at tref-6: 140.8408 -28.1936, +6: 140.1507 -28.0658
+start grid (ground + S9), best 4: [(np.float64(22.0), np.float64(0.005), 3014), (np.float64(22.0), np.float64(0.004), 3016), (np.float64(22.0), np.float64(0.006), 3018), (np.float64(22.0), np.float64(0.003), 3025)]
+  fit from start r 22.0 rdot +0.005: chi2 10.71, elements {'a': np.float64(-9.896), 'e': np.float64(2.34), 'i': np.float64(112.025), 'node': np.float64(352.143), 'peri': np.float64(278.492), 'M': np.float64(nan), 'q': np.float64(13.263), 'r': np.float64(25.653)}
+  fit from start r 22.0 rdot +0.004: chi2 10.71, elements {'a': np.float64(-9.896), 'e': np.float64(2.34), 'i': np.float64(112.025), 'node': np.float64(352.143), 'peri': np.float64(278.492), 'M': np.float64(nan), 'q': np.float64(13.263), 'r': np.float64(25.653)}
+  fit from start r 22.0 rdot +0.006: chi2 10.71, elements {'a': np.float64(-9.896), 'e': np.float64(2.34), 'i': np.float64(112.025), 'node': np.float64(352.143), 'peri': np.float64(278.492), 'M': np.float64(nan), 'q': np.float64(13.263), 'r': np.float64(25.653)}
+--- A: my DECam places + TESS S9 only: chi2 10.71 for 12 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458530.5 TDB: a -9.89613 +- 3.61037, e 2.34020 +- 0.31494, i 112.02533 +- 1.23174, node 352.14324 +- 0.67045, peri 278.49218 +- 2.30609, M nan +- nan, q 13.26276 +- 1.04258, r 25.65257 +- 0.19262
+  state (barycentric ICRF, au, au/day): [-2.213668383215e+01  1.103131760635e+01 -6.818611961005e+00
+  7.136342719673e-03  1.122095039738e-04 -1.383856152675e-03]
+   c4d_190128_035636 r    residual   -0.19   -0.11 arcsec (error 0.12)
+   c4d_190129_024956 r    residual   +0.10   +0.09 arcsec (error 0.12)
+   c4d_190129_025055 r    residual   +0.10   +0.02 arcsec (error 0.12)
+   c4d_190216_023302 i    residual   -0.02   -0.01 arcsec (error 0.12)
+   TESS S9 tref-6 d       residual  +21.39   +6.03 arcsec (error 10.00)
+   TESS S9 tref+6 d       residual   +4.77   -2.16 arcsec (error 10.00)
+--- A at the other two TESS peaks (not in the fit):
+   S35 peak (1375.1, 540.1) v (+8.37, +2.02) z 11.3 | orbit at tref: (1568.4, 722.6) v (+9.18, +2.02), scatter 1 sigma 50.8 x 39.2 px (100 of 100 draws on chip map) | peak - orbit -193.3, -182.5 px; delta 20.71 au
+   S62 peak (371.2, 1676.5) v (+8.60, +2.03) z 16.6 | orbit at tref: (997.9, 2529.7) v (+11.60, +2.79), scatter 1 sigma 129.5 x 142.0 px (77 of 100 draws on chip map) | peak - orbit -626.7, -853.2 px; delta 17.11 au
+--- B: DECam + S9 + S35: chi2 33.08 for 16 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458530.5 TDB: a 314.04583 +- 12.54721, e 0.93641 +- 0.00263, i 108.24941 +- 0.01223, node 350.14376 +- 0.00634, peri 261.20913 +- 0.18617, M 359.24940 +- 0.04372, q 19.96929 +- 0.04114, r 25.22720 +- 0.00276
+  state (barycentric ICRF, au, au/day): [-2.177095909254e+01  1.085058564933e+01 -6.697836131572e+00
+  3.858787400505e-03  1.315830956921e-03 -2.415150489708e-03]
+   c4d_190128_035636 r    residual   -0.02   +0.05 arcsec (error 0.12)
+   c4d_190129_024956 r    residual   +0.02   +0.01 arcsec (error 0.12)
+   c4d_190129_025055 r    residual   +0.02   -0.06 arcsec (error 0.12)
+   c4d_190216_023302 i    residual   -0.03   -0.00 arcsec (error 0.12)
+   TESS S9 tref-6 d       residual  +37.08  +12.29 arcsec (error 10.00)
+   TESS S9 tref+6 d       residual  +40.25   +8.81 arcsec (error 10.00)
+   TESS S35 tref-6 d      residual   +1.65   -3.54 arcsec (error 10.00)
+   TESS S35 tref+6 d      residual   -1.89   +3.20 arcsec (error 10.00)
+--- B at S62 (not in the fit):
+   S62 peak (371.2, 1676.5) v (+8.60, +2.03) z 16.6 | orbit at tref: (375.3, 1683.6) v (+8.55, +1.48), scatter 1 sigma 0.7 x 1.6 px (100 of 100 draws on chip map) | peak - orbit -4.1, -7.1 px; delta 21.67 au
+--- C: DECam + three TESS peaks: chi2 47.32 for 20 numbers, 6 free
+  heliocentric ecliptic J2000 elements at JD 2458530.5 TDB: a 278.23250 +- 2.20608, e 0.92784 +- 0.00060, i 108.23772 +- 0.00530, node 350.13786 +- 0.00274, peri 260.72959 +- 0.07975, M 359.10190 +- 0.01055, q 20.07818 +- 0.01567, r 25.22834 +- 0.00186
+  state (barycentric ICRF, au, au/day): [-2.177193128344e+01  1.085107092267e+01 -6.698178553935e+00
+  3.831244848121e-03  1.330241402726e-03 -2.425849856493e-03]
+   c4d_190128_035636 r    residual   -0.01   +0.11 arcsec (error 0.12)
+   c4d_190129_024956 r    residual   +0.03   +0.06 arcsec (error 0.12)
+   c4d_190129_025055 r    residual   +0.03   -0.01 arcsec (error 0.12)
+   c4d_190216_023302 i    residual   -0.06   -0.17 arcsec (error 0.12)
+   TESS S9 tref-6 d       residual  +37.15  +11.85 arcsec (error 10.00)
+   TESS S9 tref+6 d       residual  +40.46   +8.17 arcsec (error 10.00)
+   TESS S35 tref-6 d      residual  +18.26   +8.98 arcsec (error 10.00)
+   TESS S35 tref+6 d      residual  +17.40  +15.53 arcsec (error 10.00)
+   TESS S62 tref-6 d      residual   -4.83   -5.76 arcsec (error 10.00)
+   TESS S62 tref+6 d      residual   -9.31   +7.14 arcsec (error 10.00)
+--- D: three TESS peaks only (no ground), chi2 1.54; my DECam places against it:
+   c4d_190128_035636 r    measured - predicted  +34.43 E  +12.02 N arcsec; 1 sigma 21.9 x 7.2 PA 103
+   c4d_190129_024956 r    measured - predicted  +34.46 E  +12.06 N arcsec; 1 sigma 21.5 x 7.2 PA 103
+   c4d_190129_025055 r    measured - predicted  +34.46 E  +12.13 N arcsec; 1 sigma 21.5 x 7.2 PA 103
+   c4d_190216_023302 i    measured - predicted  +35.95 E  +12.00 N arcsec; 1 sigma 13.6 x 7.1 PA 103
+--- E: leave one DECam night out (three TESS peaks kept), predict it
+   c4d_190128_035636 r    left out: measured - predicted  +0.01 E  -0.16 N arcsec; 1 sigma 0.10 x 0.08 PA 130; chi2 rest 46.1
+   c4d_190129_024956 r    left out: measured - predicted  -0.08 E  -0.11 N arcsec; 1 sigma 0.12 x 0.10 PA 128; chi2 rest 46.5
+   c4d_190129_025055 r    left out: measured - predicted  -0.08 E  -0.03 N arcsec; 1 sigma 0.12 x 0.10 PA 128; chi2 rest 46.5
+   c4d_190216_023302 i    left out: measured - predicted  +7.57 E  -0.50 N arcsec; 1 sigma 2.02 x 0.27 PA 102; chi2 rest 19.9
+--- F: orbit C places (CTIO)
+   2018-03-12T03:00 RA 155.11143 Dec -13.68831 delta 25.05 au; 1 sigma 3.2 x 1.2 arcsec PA 51
+   2019-01-26T08:08 RA 154.63950 Dec -16.48723 delta 24.55 au; 1 sigma 0.1 x 0.1 arcsec PA 130
+   2019-02-23T05:09 RA 153.37140 Dec -16.45555 delta 24.33 au; 1 sigma 0.2 x 0.1 arcsec PA 83
+   2019-06-06T23:08 RA 150.58414 Dec -15.19859 delta 25.09 au; 1 sigma 1.1 x 0.6 arcsec PA 3
+   2019-12-15 RA 153.48024 Dec -18.64725 delta 24.44 au; 1 sigma 2.6 x 1.1 arcsec PA 63
+   2020-02-15 RA 151.05929 Dec -19.25649 delta 23.64 au; 1 sigma 2.5 x 1.3 arcsec PA 56
+   2021-02-15 RA 148.03960 Dec -22.14093 delta 22.95 au; 1 sigma 3.8 x 2.5 arcsec PA 67
+   2022-03-01 RA 143.98373 Dec -25.03184 delta 22.28 au; 1 sigma 4.6 x 3.9 arcsec PA 79
+   2023-02-20 RA 140.82149 Dec -28.19245 delta 21.73 au; 1 sigma 7.1 x 5.8 arcsec PA 44
+   2026-12-24 RA 125.76865 Dec -40.27223 delta 20.37 au; 1 sigma 45.3 x 11.9 arcsec PA 47

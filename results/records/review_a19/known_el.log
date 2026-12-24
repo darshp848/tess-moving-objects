@@ -1,0 +1,88 @@
+MPCORB orbits read 1603986 newest last-observation date 20261224
+i within 6 deg of 108.2 and node within 12 deg of 350: 2
+    a 73.18 e 0.7905 q 15.33 i 102.41 node 343.91 peri 272.55 M 11.58  K12R22Q | 2012 RQ22 | obs 28 opp 3 arc 2012-2026 | last 20260630
+    a 490.62 e 0.9721 q 13.66 i 104.73 node 357.17 peri 109.02 M 0.15  K25D51B | 2025 DB51 | obs 38 opp 3 arc 2021-2025 | last 20250504
+backward (i > 90) with q > 8 au: 28
+    a 306.13 e 0.9691 q 9.45 i 140.82 node 136.34 peri 133.17 M 1.04  X6756 | (336756) 2010 NV1 | obs 152 opp 7 arc 2009-2015 | last 20150812
+    a 178.81 e 0.9511 q 8.75 i 125.31 node 276.05 peri 153.17 M 0.30  k8861 | (468861) 2013 LU28 | obs 2453 opp 15 arc 2013-2026 | last 20261221
+    a 35.62 e 0.3326 q 23.77 i 110.28 node 243.87 peri 322.39 M 46.03  l1325 | (471325) Taowu | obs 257 opp 15 arc 2010-2025 | last 20250530
+    a 24.49 e 0.6154 q 9.42 i 93.54 node 176.29 peri 306.47 M 35.92  p8151 | (518151) 2016 FH13 | obs 101 opp 7 arc 2015-2023 | last 20230128
+    a 73.34 e 0.8560 q 10.56 i 144.02 node 350.11 peri 346.00 M 6.10  q3797 | (523797) 2016 NM56 | obs 101 opp 7 arc 2011-2017 | last 20171013
+    a 53.13 e 0.7942 q 10.94 i 161.66 node 144.74 peri 300.72 M 8.86  q3800 | (523800) 2017 KZ31 | obs 166 opp 10 arc 2014-2024 | last 20240311
+    a 41.51 e 0.4909 q 21.13 i 103.44 node 261.05 peri 133.07 M 347.37  q8219 | (528219) 2008 KV42 | obs 60 opp 6 arc 2008-2025 | last 20250527
+    a 268.97 e 0.9573 q 11.48 i 175.98 node 52.80 peri 44.86 M 0.65  w2301 | (582301) 2015 RM306 | obs 263 opp 18 arc 2009-2026 | last 20260709
+    a 81.98 e 0.8385 q 13.24 i 137.88 node 31.03 peri 181.39 M 2.92  w5899 | (585899) 2020 HM98 | obs 187 opp 10 arc 2014-2023 | last 20230319
+    a 1247.27 e 0.9933 q 8.42 i 98.55 node 180.22 peri 166.30 M 0.11  ~0NHL | (709487) 2013 BL76 | obs 152 opp 9 arc 2010-2019 | last 20191207
+    a 437.52 e 0.9654 q 15.15 i 147.32 node 9.81 peri 152.96 M 0.51  ~0c1e | (766174) 2014 GQ101 | obs 139 opp 11 arc 2013-2026 | last 20260415
+    a 449.26 e 0.9633 q 16.48 i 169.27 node 214.41 peri 155.25 M 0.02  ~0dzN | (773721) 2020 YR3 | obs 208 opp 11 arc 2014-2026 | last 20261202
+    a 74.71 e 0.2222 q 58.11 i 174.46 node 167.28 peri 49.28 M 1.42  J99D08L | 1999 DL8 | obs 6 opp 1 arc 35 days | last 19990323
+    a 122.00 e 0.5456 q 55.43 i 175.91 node 9.03 peri 213.15 M 355.11  K03H57N | 2003 HN57 | obs 7 opp 1 arc 34 days | last 20030530
+    a 86.46 e 0.1999 q 69.18 i 165.45 node 241.81 peri 171.25 M 18.66  K03UT2A | 2003 UA292 | obs 4 opp 1 arc 29 days | last 20031120
+    a 15.74 e 0.4044 q 9.37 i 153.92 node 48.58 peri 33.90 M 265.12  K11G27N | 2011 GN27 | obs 11 opp 1 arc 2 days | last 20110404
+    a 21.19 e 0.4738 q 11.15 i 100.34 node 282.62 peri 7.15 M 79.17  K11M04M | 2011 MM4 | obs 142 opp 3 arc 2010-2024 | last 20240109
+    a 73.18 e 0.7905 q 15.33 i 102.41 node 343.91 peri 272.55 M 11.58  K12R22Q | 2012 RQ22 | obs 28 opp 3 arc 2012-2026 | last 20260630
+    a 53.91 e 0.5727 q 23.04 i 138.48 node 342.00 peri 310.56 M 359.20  K14X61U | 2014 XU61 | obs 40 opp 8 arc 2014-2026 | last 20261208
+    a 46.07 e 0.6475 q 16.24 i 174.37 node 2.11 peri 320.98 M 305.24  K15Fu1R | 2015 FR561 | obs 15 opp 1 arc 11 days | last 20150329
+    a 129.15 e 0.5759 q 54.77 i 175.86 node 348.54 peri 200.94 M 354.99  K15Fu5F | 2015 FF565 | obs 13 opp 1 arc 7 days | last 20150325
+    a 199.37 e 0.6236 q 75.04 i 163.31 node 201.68 peri 43.79 M 358.07  K19E06E | 2019 EE6 | obs 7 opp 1 arc 63 days | last 20190507
+    a 39.84 e 0.4585 q 21.57 i 154.95 node 106.48 peri 81.81 M 15.13  K21TG5H | 2021 TH165 | obs 112 opp 11 arc 2015-2026 | last 20260716
+    a 69.70 e 0.7195 q 19.55 i 96.84 node 171.31 peri 185.70 M 358.15  K23S07O | 2023 SO7 | obs 354 opp 9 arc 2018-2026 | last 20261213
+    a 60.18 e 0.8391 q 9.68 i 146.10 node 116.78 peri 208.46 M 358.49  K24L09Y | 2024 LY9 | obs 192 opp 7 arc 2020-2026 | last 20260719
+    a 490.62 e 0.9721 q 13.66 i 104.73 node 357.17 peri 109.02 M 0.15  K25D51B | 2025 DB51 | obs 38 opp 3 arc 2021-2025 | last 20250504
+    a 66.86 e 0.6400 q 24.07 i 142.37 node 138.27 peri 53.29 M 345.90  K26D78S | 2026 DS78 | obs 742 opp 1 arc 84 days | last 20260309
+    a 18.17 e 0.3191 q 12.37 i 168.08 node 102.46 peri 119.93 M 148.62  K26D87C | 2026 DC87 | obs 88 opp 1 arc 85 days | last 20260513
+i 100 to 116, q > 5: 9
+    a 11.59 e 0.4397 q 6.49 i 105.16 node 112.45 peri 330.43 M 139.55  Y2842 | (342842) 2008 YB3 | obs 526 opp 9 arc 2008-2021 | last 20211111
+    a 35.62 e 0.3326 q 23.77 i 110.28 node 243.87 peri 322.39 M 46.03  l1325 | (471325) Taowu | obs 257 opp 15 arc 2010-2025 | last 20250530
+    a 41.51 e 0.4909 q 21.13 i 103.44 node 261.05 peri 133.07 M 347.37  q8219 | (528219) 2008 KV42 | obs 60 opp 6 arc 2008-2025 | last 20250527
+    a 21.19 e 0.4738 q 11.15 i 100.34 node 282.62 peri 7.15 M 79.17  K11M04M | 2011 MM4 | obs 142 opp 3 arc 2010-2024 | last 20240109
+    a 73.18 e 0.7905 q 15.33 i 102.41 node 343.91 peri 272.55 M 11.58  K12R22Q | 2012 RQ22 | obs 28 opp 3 arc 2012-2026 | last 20260630
+    a 13.34 e 0.6071 q 5.24 i 114.32 node 117.76 peri 141.35 M 83.64  K16L00S | 2016 LS | obs 63 opp 2 arc 2015-2016 | last 20160705
+    a 14.59 e 0.6224 q 5.51 i 101.40 node 99.37 peri 89.47 M 59.63  K17N02M | 2017 NM2 | obs 42 opp 2 arc 2015-2017 | last 20170927
+    a 490.62 e 0.9721 q 13.66 i 104.73 node 357.17 peri 109.02 M 0.15  K25D51B | 2025 DB51 | obs 38 opp 3 arc 2021-2025 | last 20250504
+    a 29.12 e 0.8188 q 5.27 i 109.45 node 64.37 peri 185.32 M 3.10  K25K49F | 2025 KF49 | obs 70 opp 1 arc 7 days | last 20250604
+supp.json orbits 30731 [('JPL only', 27638), ('Giorgi Zenodo 25157200', 2201), ('SkyDex gct-archive-407-tnos', 509), ('SkyDex sky-hunt-itf-links-2026-12', 92), ('SkyDex archival-tnos-matched-to-rubin-designations', 61), ('SkyDex sfjc-archival-tnos', 33), ('SkyDex sfjc-archival-tno-precoveries', 16), ('SkyDex thirteen-multi-opp-archival-tno-locks-cfht-decam', 13), ('SkyDex orphan-ward-outer-solar-system-links', 12), ('SkyDex eleven-multi-opp-archival-tno-locks-cfht-decam', 11), ('SkyDex seven-eso-paranal-kids-dr5-multi-opposition-tno-locks', 7), ('SkyDex seven-live-rubin-and-archival-tno-discoveries-dec-2026', 7)]
+i within 6 deg of 108.2 and node within 12 deg of 350: 2
+     {'name': '2012 RQ22', 'a': 73.1842049, 'e': 0.7904782, 'i': 102.41261, 'node': 343.9111, 'peri': 272.54873, 'M': 11.57607, 'epoch': 2461200.5, 'src': 'JPL only'}
+     {'name': '2025 DB51', 'a': 489.8003619518497, 'e': 0.9721019695331093, 'i': 104.7281312334812, 'node': 357.1695336449127, 'peri': 109.0150655785799, 'M': 0.1454929455475066, 'epoch': 2461200.5, 'src': 'JPL only'}
+i > 90: 244
+     {'name': 'NSC0558', 'a': 43.198, 'e': 0.87719, 'i': 114.6526, 'node': 169.885, 'peri': 139.7328, 'M': 332.83586, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0592', 'a': 99.9, 'e': 0.94528, 'i': 108.9654, 'node': 63.25, 'peri': 41.3333, 'M': 11.82821, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0598', 'a': 107.7, 'e': 0.8655, 'i': 153.5081, 'node': 125.7493, 'peri': 90.3876, 'M': 348.3918, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0632', 'a': 25.311, 'e': 0.87798, 'i': 151.151, 'node': 161.9603, 'peri': 178.8994, 'M': 114.49669, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0636', 'a': 39.59, 'e': 0.94756, 'i': 175.4645, 'node': 329.4816, 'peri': 147.4703, 'M': 291.42285, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0641', 'a': 132.84, 'e': 0.57262, 'i': 138.3759, 'node': 227.6351, 'peri': 330.8057, 'M': 5.82413, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0656', 'a': 95.6, 'e': 0.7928, 'i': 163.6436, 'node': 40.3002, 'peri': 1.0353, 'M': 341.49, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0659', 'a': 255.02, 'e': 0.7746, 'i': 172.1975, 'node': 270.5541, 'peri': 74.514, 'M': 358.37392, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0684', 'a': 46.71, 'e': 0.4713, 'i': 164.506, 'node': 26.6554, 'peri': 23.5738, 'M': 103.85145, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0690', 'a': 48.74, 'e': 0.1082, 'i': 162.3796, 'node': 136.5018, 'peri': 122.9286, 'M': 181.93411, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0701', 'a': 31.562, 'e': 0.4892, 'i': 144.6008, 'node': 157.2469, 'peri': 33.9788, 'M': 104.82204, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0705', 'a': 17.176, 'e': 0.85836, 'i': 100.022, 'node': 155.8358, 'peri': 358.8796, 'M': 194.18222, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0706', 'a': 25.995, 'e': 0.56767, 'i': 159.5384, 'node': 235.0868, 'peri': 212.8373, 'M': 126.67417, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0707', 'a': 53.17, 'e': 0.0999, 'i': 176.7493, 'node': 356.1294, 'peri': 266.8888, 'M': 220.90055, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0708', 'a': 24.856, 'e': 0.84026, 'i': 103.963, 'node': 301.7405, 'peri': 161.2255, 'M': 167.40763, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0711', 'a': 80.974, 'e': 0.0498, 'i': 104.4426, 'node': 31.9153, 'peri': 331.6561, 'M': 307.26584, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0712', 'a': 32.63, 'e': 0.97449, 'i': 98.095, 'node': 71.1616, 'peri': 109.1052, 'M': 85.18188, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0714', 'a': 38.23, 'e': 0.97038, 'i': 143.0089, 'node': 158.134, 'peri': 17.7778, 'M': 27.19366, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0717', 'a': 33.84, 'e': 0.98447, 'i': 148.966, 'node': 159.1153, 'peri': 353.1818, 'M': 328.39046, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'NSC0718', 'a': 81.6, 'e': 0.98305, 'i': 99.1451, 'node': 64.654, 'peri': 83.7044, 'M': 348.69649, 'epoch': 2457363.577, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0185', 'a': 23.264, 'e': 0.78462, 'i': 163.1055, 'node': 2.0459, 'peri': 182.5214, 'M': 90.35931, 'epoch': 2457781.822, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0693', 'a': 86.92, 'e': 0.389, 'i': 176.896, 'node': 193.6245, 'peri': 331.5412, 'M': 19.04736, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0785', 'a': 63.2, 'e': 0.2364, 'i': 178.6771, 'node': 311.0333, 'peri': 209.6515, 'M': 308.71395, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0796', 'a': 31.56, 'e': 0.9429, 'i': 146.802, 'node': 182.4041, 'peri': 187.6846, 'M': 124.3666, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0801', 'a': 100.5, 'e': 0.99765, 'i': 95.293, 'node': 181.8586, 'peri': 174.4629, 'M': 351.55766, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0805', 'a': 92.6, 'e': 0.611, 'i': 169.5242, 'node': 185.1771, 'peri': 261.0273, 'M': 34.14632, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0821', 'a': 41.76, 'e': 0.5786, 'i': 123.5225, 'node': 177.3504, 'peri': 148.9097, 'M': 261.92391, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0907', 'a': 43.01, 'e': 0.7229, 'i': 177.8217, 'node': 319.672, 'peri': 289.4331, 'M': 287.06301, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0964', 'a': 42.34, 'e': 0.5308, 'i': 177.1951, 'node': 197.2115, 'peri': 171.0934, 'M': 251.29598, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC0971', 'a': 74.0, 'e': 0.349, 'i': 177.7689, 'node': 214.5921, 'peri': 316.365, 'M': 43.62599, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1009', 'a': 38.86, 'e': 0.90157, 'i': 176.4969, 'node': 172.0788, 'peri': 156.8938, 'M': 298.97485, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1045', 'a': 86.13, 'e': 0.275, 'i': 171.572, 'node': 357.3297, 'peri': 206.0566, 'M': 345.51681, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1046', 'a': 1080.0, 'e': 0.9621, 'i': 178.3972, 'node': 330.4804, 'peri': 216.8886, 'M': 359.57403, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1047', 'a': 790.0, 'e': 0.9601, 'i': 165.4683, 'node': 169.6455, 'peri': 271.8782, 'M': 0.70442, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1051', 'a': 51.84, 'e': 0.118, 'i': 178.548, 'node': 308.4117, 'peri': 351.936, 'M': 127.00964, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1057', 'a': 21.6207, 'e': 0.51958, 'i': 176.7867, 'node': 340.5733, 'peri': 329.1586, 'M': 219.43177, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1058', 'a': 118.6, 'e': 0.9696, 'i': 174.0238, 'node': 358.2405, 'peri': 333.835, 'M': 350.91791, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1062', 'a': 33.3, 'e': 0.855, 'i': 166.504, 'node': 356.3333, 'peri': 6.0866, 'M': 124.97925, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1067', 'a': 37.33, 'e': 0.6148, 'i': 174.4128, 'node': 349.0141, 'peri': 327.3642, 'M': 248.72127, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}
+     {'name': 'HSC1073', 'a': 144.0, 'e': 0.939, 'i': 168.8772, 'node': 200.1912, 'peri': 241.7675, 'M': 7.29191, 'epoch': 2457866.7806, 'src': 'Giorgi Zenodo 25157200'}

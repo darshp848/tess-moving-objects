@@ -1,0 +1,11 @@
+2021-02-22_04:00:00 site 807 place 147.66715 -22.09919 | objects in the 0.5 x 0.5 deg box: 2 | 42 s | {'signature': {'version': '1.1', 'source': 'NASA/JPL Small-Body Identification API'}, 'summary': {'fov-ra-center': '09-50-40.12', 'fov-dec-center': 'M22-05-57.1', 'two-pass': 'true', 'fov-dec-hwidth': '0.25', 'fov-ra-hwidth': '0.25', 'mpc-code': '807', 'suppress-first-pass': 'true', 'obs-time': '202
+   fields ['Object name', 'Astrometric RA (hh:mm:ss)', 'Astrometric Dec (dd mm\'ss")', 'Dist. from center RA (")', 'Dist. from center Dec (")', 'Dist. from center Norm (")', 'Visual magnitude (V)', 'RA rate ("/h)', 'Dec rate ("/h)']
+   nearest: ['(2019 OG22)', '09:51:18.53', '-22 04\'35.9"', '534.', '81.2', '540.1', '22.3', '-3.993E+01', '1.910E+00']
+   nearest: ['(2024 RM190)', '09:51:40.76', '-22 20\'32.4"', '843.', '-875.', '1215.', '22.3', '-2.987E+01', '5.803E+00']
+   slower than 15 arcsec/h: []
+2019-01-28_03:56:54 site 807 place 154.56198 -16.49431 | objects in the 0.5 x 0.5 deg box: 2 | 57 s | {'signature': {'source': 'NASA/JPL Small-Body Identification API', 'version': '1.1'}, 'summary': {'fov-ra-center': '10-18-14.88', 'fov-dec-center': 'M16-29-39.5', 'two-pass': 'true', 'req-elem': 'false', 'obs-time': '2019-01-28 03:56:54', 'suppress-first-pass': 'true', 'mpc-code': '807', 'fov-ra-hwi
+   fields ['Object name', 'Astrometric RA (hh:mm:ss)', 'Astrometric Dec (dd mm\'ss")', 'Dist. from center RA (")', 'Dist. from center Dec (")', 'Dist. from center Norm (")', 'Visual magnitude (V)', 'RA rate ("/h)', 'Dec rate ("/h)']
+   nearest: ['(2011 UF488)', '10:18:46.26', '-16 42\'18.3"', '451.', '-759.', '882.7', '22.8', '-2.213E+01', '-2.718E+00']
+   nearest: ['847981 (2002 RT289)', '10:17:17.09', '-16 36\'20.3"', '-831.', '-401.', '922.6', '22.0', '-2.608E+01', '1.406E+01']
+   slower than 15 arcsec/h: []
+2026-12-24_07:00:00 site 807 place 125.80182 -40.25808 | objects in the 0.5 x 0.5 deg box: None | 101 s | {'signature': {'source': 'NASA/JPL Small-Body Identification API', 'version': '1.1'}, 'summary': {'obs-time': '2026-12-24 07:00:00', 'mpc-code': '807', 'fov-dec-center': 'M40-15-29.1', 'two-pass': 'true', 'suppress-first-pass': 'true', 'req-elem': 'false', 'fov-ra-hwidth': '0.25', 'fov-ra-center': '
