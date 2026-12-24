@@ -9,7 +9,7 @@ from .clib import direct
 
 
 def run(d, mode='fast', rows=(512, 1408), nin=700, V=20.5, seed=7, procs=2):
-    d = Path(d); meta = json.load(open(d / 'meta.json')); from . import fast; quick = fast.on('depth'); inj = inject.run(d, mode, nin, seed=seed, mags=(V, V + 1e-3), stamps=quick); inj, add = inj if quick else (inj, None); bins = clean.groups(meta, clean.CFG[mode]['hours']); b = meta['bins']
+    d = Path(d); meta = json.load(open(d / 'meta.json')); from . import fast; quick = fast.on('depth'); inj = inject.run(d, mode, nin, seed=seed, mags=(V, V + 1e-3), stamps=rows if quick else None); inj, add = inj if quick else (inj, None); bins = clean.groups(meta, clean.CFG[mode]['hours']); b = meta['bins']
     for q in 'ND': np.lib.format.open_memmap(d / f'{q}_{mode}_dep.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
     np.lib.format.open_memmap(d / f'norm_{mode}_dep.npy', mode='w+', dtype='f4', shape=(16, 16))
     if quick: fast.depth_clean(d, mode, add, rows, bins)

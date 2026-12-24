@@ -66,7 +66,7 @@ def stack(F, x0, y0, par, tile, sign, dmin, wt):
     if fast.on('search'): o, p = fast.plan(F, tile, par, sign)
     else: o = order(par); p = plan(F, tile, par[o], sign)
     wt = np.ascontiguousarray(wt[o]); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
-    r = (fast.slib().search3 if fast.on('search') else L.search2)(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff')],
+    r = (fast.slib().search3 if fast.on('search') and len(F.tb) > 4 else L.search2)(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff')],
                   x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), FLOOR - 1e-3, ptr(best), ptr(idx), ptr(bd), None)
     assert r == 0; idx[idx >= 0] = o[idx[idx >= 0]]
     return best, idx, bd

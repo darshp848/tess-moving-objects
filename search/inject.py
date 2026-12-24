@@ -11,8 +11,8 @@ VT = 0.65   # V - Tmag used in the literature for these objects (Han 2026, Walto
 ZP = 20.44
 
 
-def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='cube_inj.npy', backward=False, delta=None, stamps=False):
-    """stamps: do not write a cube, return (objects, {bin: [(x, y, stamp)]})."""
+def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='cube_inj.npy', backward=False, delta=None, stamps=None):
+    """stamps: first rows of the strips (128 rows) that are needed. No cube is written; returns (objects, {bin: [(x, y, stamp)]})."""
     d = Path(d); meta = json.load(open(d / 'meta.json')); w = get_wcs(meta); cfg = geom.RANGES[mode]; r = np.random.default_rng(seed)
     b = meta['bins']; t = np.array([q['btjd'] for q in b]); ib = [q['bin'] for q in b]; tref = (t[0] + t[-1]) / 2; obs = geom.observer(t)
     out = []
@@ -25,13 +25,16 @@ def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='c
         if not geom.REPORT[mode][0] <= sp <= geom.REPORT[mode][1]: continue
         V = r.uniform(*mags); fl = 10 ** (-.4 * (V - VT - ZP)); A = prf.model(meta['sector'], meta['cam'], meta['ccd'], x, y); on = 0
         X = P.reshape(len(t), 3, 2); c = np.rint(X[:, 1]).astype(int); K = np.zeros((len(t), 11, 11))
-        for k in range(3): K += prf.stamp(A, X[:, k, 0] - c[:, 0], X[:, k, 1] - c[:, 1]) / 3
+        q = slice(None) if stamps is None else np.where((c[:, 0] >= 5) & (c[:, 0] < 2043) & np.any([(c[:, 1] > y0 - 11) & (c[:, 1] < y0 + 139) for y0 in stamps], 0))[0]
+        if stamps is None or len(q):
+            for k in range(3): K[q] += prf.stamp(A, X[q, k, 0] - c[q, 0], X[q, k, 1] - c[q, 1]) / 3
         for i in range(len(t)):
             cx, cy = c[i]
             if not (5 <= cx < 2043 and 5 <= cy < 2043): continue
-            add.setdefault(ib[i], []).append((cx, cy, (fl * K[i]).astype('f4'))); on += 1
-        out.append(dict(x=x, y=y, va=float(va), vb=float(vb), vr=float(vr), vx=float(v[0]), vy=float(v[1]), rate=sp, delta=dl, r=float(rh), V=V, frac=on / len(t), lat=T.lat))
-    if stamps: json.dump(out, open(d / f'inj_{mode}.json', 'w')); return out, add
+            on += 1
+            if stamps is None or K[i].any(): add.setdefault(ib[i], []).append((cx, cy, (fl * K[i]).astype('f4')))
+        out.append(dict(x=x, y=y, va=float(va), vb=float(vb), vr=float(vr), vx=float(v[0]), vy=float(v[1]), rate=sp, delta=dl, r=float(rh), V=V, frac=on / len(t), **({} if stamps else dict(lat=T.lat))))
+    if stamps is not None: json.dump(out, open(d / f'inj_{mode}.json', 'w')); return out, add
     shutil.copyfile(d / src, d / dst); C = np.lib.format.open_memmap(d / dst, mode='r+')
     for i, L in add.items():
         z = np.array(C[i], 'f4')

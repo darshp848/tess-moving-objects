@@ -41,8 +41,9 @@ void refine_c(const i8*N,const i8*D,int SZ,const Geo*g,const Ref*f,const int*seg
 void rates_c(const Geo*g,double dl,int m,const double*va,const double*vb,const double*x,double*v){ double X[4096],Y[4096]; for(int j=0;j<m;j++){ path1(g,dl,va[j],vb[j],X,Y); double a=0,b=0; for(int k=0;k<g->T;k++){a+=x[k]*X[k];b+=x[k]*Y[k];} v[2*j]=a; v[2*j+1]=b; } }
 
 /* search2 with a first look in int8. Level 1 is the same (text copied from stack.c). Its sums are also kept as int8, rounded to steps of 2^r; 64 pixels at a
- time are added in level 2, and only where that sum could reach the floor (rounding allowed for) are the int16 sums of search2 made. A segment sum over
- 127 steps is cut at 127: such a pixel can be missed only if one segment is huge and the others are negative, which the cuts reject. */
+ time are added in level 2, and only where that sum could reach the floor (rounding allowed for) are the int16 sums of search2 made. That sum
+ is made in two halves of the segments. Where the largest values of the pieces show that a half could pass 127 steps, the int16 sums are made in any case,
+ so the map is the same as that of search2, always. */
 int search3(const i8*N,const i8*D,int SZ,int nseg,const int*tb,int nl1,const int*l1seg,const i16*ds,const long*dsoff,
   int x0,int y0,int B,int nt,const int*e2,const i16*ex,float un,float ud,float dmin,const float*wt,float floor_,float*best,int*idx,float*bestd,double*tm2){
   double t0=omp_get_wtime(); int*bx=malloc(16L*nl1); long*pos=malloc(sizeof(long)*nl1); long tot=0;
@@ -73,25 +74,27 @@ int search3(const i8*N,const i8*D,int SZ,int nseg,const int*tb,int nl1,const int
         for(;x<w;x+=32){ __m512i v=_mm512_setzero_si512(); for(int k=0;k<nk;k++) v=_mm512_add_epi16(v,_mm512_cvtepu8_epi16(_mm256_loadu_si256((const void*)(p[k]+x)))); _mm512_storeu_si512(O+x,_mm512_sub_epi16(v,bias)); } } }
   } free(C); }
   double t1=omp_get_wtime(); const int RB=8; float fu=sqrtf(ud)/un; float w1=0; for(int j=0;j<nt;j++) if(wt[j]>w1) w1=wt[j];
-  float t0_=floor_/w1*sqrtf(dmin)*un; int r8=0; while(r8<8&&t0_/(2<<r8)>=52) r8++;          /* lowest threshold of any track: 52 to 104 steps */
+  float t0_=floor_/w1*sqrtf(dmin)*un; int r8=0; while(r8<8&&t0_/(2<<r8)>=26) r8++;          /* lowest threshold of any track: 26 to 52 steps */
   static i8*b8=0; static long c8=0; if(tot+256>c8){ free(b8); c8=(long)((tot+256)*1.15); long by=(c8/2097152+1)*2097152; b8=aligned_alloc(2097152,by); if(!b8){c8=0;return -1;} madvise(b8,by,MADV_HUGEPAGE); }
   { __m512i h=_mm512_set1_epi16(r8?1<<(r8-1):0); for(long i=0;i<tot;i+=32) _mm256_storeu_si256((void*)(b8+i),_mm512_cvtsepi16_epi8(_mm512_srai_epi16(_mm512_adds_epi16(_mm512_loadu_si512(SN+i),h),r8))); }
   /* least variance sum in windows of 16 rows x 64 columns that start every 8 rows and 32 columns: any 8 x 32 px piece of a sum lies in one of them */
-  long*mp=malloc(sizeof(long)*nl1); long mt=0; for(int e=0;e<nl1;e++){ mp[e]=mt; mt+=(long)(bx[4*e+2]/32+9)*(bx[4*e+3]/8+2); } i16*MN=aligned_alloc(64,(mt*2/64+2)*64);
-  for(int e=0;e<nl1;e++){ int w=bx[4*e+2],h=bx[4*e+3],nx=w/32,ny=(h+7)/8,sx=nx+9; i16*m=MN+mp[e]; i16 tmp[256*2]; const i16*d=SD+pos[e]; long nn=(long)sx*(h/8+2); for(long k=0;k<nn;k++) m[k]=32767;
-    for(int y=0;y<ny;y++) for(int x=0;x<nx;x++){ __m512i v=_mm512_set1_epi16(32767); for(int r=8*y;r<8*y+8&&r<h;r++) v=_mm512_min_epi16(v,_mm512_loadu_si512(d+(long)r*w+32*x)); _mm512_storeu_si512(tmp,v); i16 a=32767; for(int k=0;k<32;k++) if(tmp[k]<a) a=tmp[k];
-      for(int p=y?y-1:0;p<=y;p++) for(int q=x?x-1:0;q<=x;q++) if(a<m[p*sx+q]) m[p*sx+q]=a; } }
+  long*mp=malloc(sizeof(long)*nl1); long mt=0; for(int e=0;e<nl1;e++){ mp[e]=mt; mt+=(long)(bx[4*e+2]/32+9)*(bx[4*e+3]/8+2); } i16*MN=aligned_alloc(64,(mt*2/64+2)*64),*MX=aligned_alloc(64,(mt*2/64+2)*64);
+  for(int e=0;e<nl1;e++){ int w=bx[4*e+2],h=bx[4*e+3],nx=w/32,ny=(h+7)/8,sx=nx+9; i16*m=MN+mp[e],*mx=MX+mp[e]; i16 tmp[64]; const i16*d=SD+pos[e],*nn_=SN+pos[e]; long nn=(long)sx*(h/8+2); for(long k=0;k<nn;k++){ m[k]=32767; mx[k]=0; }
+    for(int y=0;y<ny;y++) for(int x=0;x<nx;x++){ __m512i v=_mm512_set1_epi16(32767),u=_mm512_setzero_si512(); for(int r=8*y;r<8*y+8&&r<h;r++){ v=_mm512_min_epi16(v,_mm512_loadu_si512(d+(long)r*w+32*x)); u=_mm512_max_epi16(u,_mm512_loadu_si512(nn_+(long)r*w+32*x)); } _mm512_storeu_si512(tmp,v); _mm512_storeu_si512(tmp+32,u); i16 a=32767,c=0; for(int k=0;k<32;k++){ if(tmp[k]<a) a=tmp[k]; if(tmp[32+k]>c) c=tmp[32+k]; } c=(c>>r8)+1;
+      for(int p=y?y-1:0;p<=y;p++) for(int q=x?x-1:0;q<=x;q++) { if(a<m[p*sx+q]) m[p*sx+q]=a; if(c>mx[p*sx+q]) mx[p*sx+q]=c; } } }
   for(int yb=0;yb<B;yb+=RB){ int nr=yb+RB>B?B-yb:RB; long po[64]; int wd[64];
-    for(int j=0;j<nt;j++){ __m128i lb=_mm_setzero_si128();
-      for(int s=0;s<nseg;s++){ int e=e2[(long)j*nseg+s]; const i16*q=ex+2*((long)j*nseg+s); const int*c=bx+4*e; int oy=yb+q[1]-c[1],ox=q[0]-c[0]; po[s]=pos[e]+(long)oy*c[2]+ox; wd[s]=c[2]; __m128i z=_mm_loadu_si128((const void*)(MN+mp[e]+(oy>>3)*(c[2]/32+9)+(ox>>5))); lb=s?_mm_adds_epi16(lb,z):z; }
+    for(int j=0;j<nt;j++){ __m128i lb=_mm_setzero_si128(),h0=lb,h1=lb; const int S2=nseg/2;
+      for(int s=0;s<nseg;s++){ int e=e2[(long)j*nseg+s]; const i16*q=ex+2*((long)j*nseg+s); const int*c=bx+4*e; int oy=yb+q[1]-c[1],ox=q[0]-c[0]; po[s]=pos[e]+(long)oy*c[2]+ox; wd[s]=c[2]; long wi=mp[e]+(oy>>3)*(c[2]/32+9)+(ox>>5); __m128i z=_mm_loadu_si128((const void*)(MN+wi)),z2=_mm_loadu_si128((const void*)(MX+wi)); if(s<S2) h0=_mm_adds_epi16(h0,z2); else h1=_mm_adds_epi16(h1,z2); lb=s?_mm_adds_epi16(lb,z):z; }
       __m256 lw=_mm256_max_ps(_mm256_set1_ps(dmin*ud),_mm256_cvtepi32_ps(_mm256_cvtepi16_epi32(lb))); __m256i ti=_mm256_sub_epi32(_mm256_cvttps_epi32(_mm256_mul_ps(_mm256_set1_ps(floor_/wt[j]*un/sqrtf(ud)*.9999f),_mm256_sqrt_ps(lw))),_mm256_set1_epi32(1));
       ti=_mm256_min_epi32(ti,_mm256_set1_epi32(32766)); int t16[8]; _mm256_storeu_si256((void*)t16,ti); __m512i T8[4]; { int q8=nseg*(r8?1<<(r8-1):0); int a8[8]; for(int k=0;k<8;k++){ int v=((t16[k]-q8)>>r8)-1; a8[k]=v>120?120:v; } for(int k=0;k<4;k++) T8[k]=_mm512_inserti64x4(_mm512_castsi256_si512(_mm256_set1_epi8((i8)a8[2*k])),_mm256_set1_epi8((i8)a8[2*k+1]),1); }
       __m512 F=_mm512_set1_ps(fu*wt[j]),mn=_mm512_set1_ps(dmin*ud),fl=_mm512_set1_ps(floor_); __m512i J=_mm512_set1_epi32(j);
-      for(int r=0;r<nr;r++){ __m512i a0=_mm512_loadu_si512(b8+po[0]+(long)r*wd[0]),a1=_mm512_loadu_si512(b8+po[0]+(long)r*wd[0]+64),a2=_mm512_loadu_si512(b8+po[0]+(long)r*wd[0]+128),a3=_mm512_loadu_si512(b8+po[0]+(long)r*wd[0]+192);
-        for(int s=1;s<nseg;s++){ const i8*p=b8+po[s]+(long)r*wd[s]; a0=_mm512_adds_epi8(a0,_mm512_loadu_si512(p)); a1=_mm512_adds_epi8(a1,_mm512_loadu_si512(p+64)); a2=_mm512_adds_epi8(a2,_mm512_loadu_si512(p+128)); a3=_mm512_adds_epi8(a3,_mm512_loadu_si512(p+192)); }
-        __mmask64 k0=_mm512_cmpgt_epi8_mask(a0,T8[0]),k1=_mm512_cmpgt_epi8_mask(a1,T8[1]),k2=_mm512_cmpgt_epi8_mask(a2,T8[2]),k3=_mm512_cmpgt_epi8_mask(a3,T8[3]); if(!(k0|k1|k2|k3)) continue;
+      int force=_mm_movemask_epi8(_mm_packs_epi16(_mm_cmpgt_epi16(_mm_max_epi16(h0,h1),_mm_set1_epi16(127)),_mm_setzero_si128()));
+      for(int r=0;r<nr;r++){ __m512i a0,a1,a2,a3,c0,c1,c2,c3; int s=0; { const i8*p=b8+po[0]+(long)r*wd[0]; a0=_mm512_loadu_si512(p); a1=_mm512_loadu_si512(p+64); a2=_mm512_loadu_si512(p+128); a3=_mm512_loadu_si512(p+192); }
+        #define ADD4(a0,a1,a2,a3) { const i8*p=b8+po[s]+(long)r*wd[s]; a0=_mm512_adds_epi8(a0,_mm512_loadu_si512(p)); a1=_mm512_adds_epi8(a1,_mm512_loadu_si512(p+64)); a2=_mm512_adds_epi8(a2,_mm512_loadu_si512(p+128)); a3=_mm512_adds_epi8(a3,_mm512_loadu_si512(p+192)); }
+        for(s=1;s<S2;s++) ADD4(a0,a1,a2,a3); { const i8*p=b8+po[s]+(long)r*wd[s]; c0=_mm512_loadu_si512(p); c1=_mm512_loadu_si512(p+64); c2=_mm512_loadu_si512(p+128); c3=_mm512_loadu_si512(p+192); } for(s=S2+1;s<nseg;s++) ADD4(c0,c1,c2,c3);
+        __mmask64 k0=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a0,c0),T8[0]),k1=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a1,c1),T8[1]),k2=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a2,c2),T8[2]),k3=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a3,c3),T8[3]); if(!(k0|k1|k2|k3|force)) continue;
         uint32_t m8[8]={k0,k0>>32,k1,k1>>32,k2,k2>>32,k3,k3>>32};
-        for(int x=0;x<B;x+=32){ if(!m8[x>>5]) continue;
+        for(int x=0;x<B;x+=32){ if(!m8[x>>5]&&!(force>>(x>>5)&1)) continue;
         __m512i v=_mm512_loadu_si512(SN+po[0]+(long)r*wd[0]+x); for(int s=1;s<nseg;s++) v=_mm512_adds_epi16(v,_mm512_loadu_si512(SN+po[s]+(long)r*wd[s]+x));
         __mmask32 any=_mm512_cmpgt_epi16_mask(v,_mm512_set1_epi16((i16)t16[x>>5])); if(!any) continue;
         __m512i u=_mm512_loadu_si512(SD+po[0]+(long)r*wd[0]+x); for(int s=1;s<nseg;s++) u=_mm512_adds_epi16(u,_mm512_loadu_si512(SD+po[s]+(long)r*wd[s]+x));
@@ -100,4 +103,4 @@ int search3(const i8*N,const i8*D,int SZ,int nseg,const int*tb,int nl1,const int
           __m512 z=_mm512_mul_ps(_mm512_mul_ps(a,F),_mm512_rsqrt14_ps(_mm512_max_ps(b,mn))); __m512 o=_mm512_max_ps(_mm512_loadu_ps(best+g),fl);
           __mmask16 m=_mm512_mask_cmp_ps_mask(_mm512_cmp_ps_mask(b,mn,_CMP_GE_OQ),z,o,_CMP_GT_OQ);
           if(m){_mm512_mask_storeu_ps(best+g,m,z); _mm512_mask_storeu_epi32(idx+g,m,J); _mm512_mask_storeu_ps(bestd+g,m,b);} } } } } }
-  if(tm2){tm2[0]=t1-t0;tm2[1]=omp_get_wtime()-t1;} free(pos); free(bx); free(mp); free(MN); return 0; }
+  if(tm2){tm2[0]=t1-t0;tm2[1]=omp_get_wtime()-t1;} free(pos); free(bx); free(mp); free(MN); free(MX); return 0; }

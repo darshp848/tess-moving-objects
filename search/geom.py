@@ -47,9 +47,11 @@ class Tile:
         xi, eta = self.tan(v)
         self.co = np.linalg.lstsq(self.basis(xi, eta), np.c_[X, Y], rcond=None)[0]
         self.fiterr = np.abs(self.basis(xi, eta) @ self.co - np.c_[X, Y]).max()
-        ec = SkyCoord(ra * u.rad, dec * u.rad).barycentrictrueecliptic
         eps = np.deg2rad(23.4393); pole = np.array([0, -np.sin(eps), np.cos(eps)])
-        east = np.cross(pole, self.n); self.east = east / np.linalg.norm(east); self.lat = ec.lat.deg
+        east = np.cross(pole, self.n); self.east = east / np.linalg.norm(east); self.radec = ra, dec
+
+    @property
+    def lat(self): return SkyCoord(self.radec[0] * u.rad, self.radec[1] * u.rad).barycentrictrueecliptic.lat.deg      # slow, and only written to inj files
 
     def tan(self, v):
         z = v @ self.n; return v @ self.e / z, v @ self.q / z
