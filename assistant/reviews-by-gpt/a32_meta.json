@@ -1,0 +1,162 @@
+{
+ "968645": [
+  {
+   "release_date": "2022-08-19",
+   "prod_type": "image",
+   "proposal": "2021A-0149",
+   "proc_type": "raw",
+   "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "dateobs_center": "2021-02-26T05:27:49.244351Z",
+   "archive_filename": "/net/archive/mtn/20210225/ct4m/2021A-0149/c4d_210226_052633_ori.fits.fz",
+   "exposure": 151.0,
+   "file:release_date": "2022-08-19",
+   "file:prod_type": "image",
+   "file:proposal": "2021A-0149",
+   "file:proc_type": "raw",
+   "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "file:dateobs_center": "2021-02-26T05:27:49.244351Z",
+   "file:archive_filename": "/net/archive/mtn/20210225/ct4m/2021A-0149/c4d_210226_052633_ori.fits.fz",
+   "file:exposure": 151.0
+  }
+ ],
+ "1094157": [
+  {
+   "release_date": "2022-05-10",
+   "prod_type": "image",
+   "proposal": "2019A-0305",
+   "proc_type": "raw",
+   "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "dateobs_center": "2022-05-10T23:43:44.607568Z",
+   "archive_filename": "/net/archive/mtn/20220510/ct4m/2019A-0305/c4d_220510_234259_ori.fits.fz",
+   "exposure": 90.0,
+   "file:release_date": "2022-05-10",
+   "file:prod_type": "image",
+   "file:proposal": "2019A-0305",
+   "file:proc_type": "raw",
+   "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "file:dateobs_center": "2022-05-10T23:43:44.607568Z",
+   "file:archive_filename": "/net/archive/mtn/20220510/ct4m/2019A-0305/c4d_220510_234259_ori.fits.fz",
+   "file:exposure": 90.0
+  }
+ ],
+ "1275896": [
+  {
+   "release_date": "2025-02-05",
+   "prod_type": "image",
+   "proposal": "2024A-613294",
+   "proc_type": "raw",
+   "ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+   "dateobs_center": "2024-02-12T06:33:03.864537Z",
+   "archive_filename": "/net/archive/mtn/20240211/ct4m/2024A-613294/c4d_240212_063128_ori.fits.fz",
+   "exposure": 190.0,
+   "file:release_date": "2025-02-05",
+   "file:prod_type": "image",
+   "file:proposal": "2024A-613294",
+   "file:proc_type": "raw",
+   "file:ifilter": "g DECam SDSS c0001 4720.0 1520.0",
+   "file:dateobs_center": "2024-02-12T06:33:03.864537Z",
+   "file:archive_filename": "/net/archive/mtn/20240211/ct4m/2024A-613294/c4d_240212_063128_ori.fits.fz",
+   "file:exposure": 190.0
+  }
+ ],
+ "1277052": [
+  {
+   "release_date": "2025-02-10",
+   "prod_type": "image",
+   "proposal": "2024A-613294",
+   "proc_type": "raw",
+   "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+   "dateobs_center": "2024-02-17T06:48:15.206086Z",
+   "archive_filename": "/net/archive/mtn/20240216/ct4m/2024A-613294/c4d_240217_064635_ori.fits.fz",
+   "exposure": 200.0,
+   "file:release_date": "2025-02-10",
+   "file:prod_type": "image",
+   "file:proposal": "2024A-613294",
+   "file:proc_type": "raw",
+   "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+   "file:dateobs_center": "2024-02-17T06:48:15.206086Z",
+   "file:archive_filename": "/net/archive/mtn/20240216/ct4m/2024A-613294/c4d_240217_064635_ori.fits.fz",
+   "file:exposure": 200.0
+  }
+ ],
+ "1378671": [
+  {
+   "release_date": "2026-04-11",
+   "prod_type": "image",
+   "proposal": "2025A-316276",
+   "proc_type": "raw",
+   "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "dateobs_center": "2025-04-17T09:04:19.877538Z",
+   "archive_filename": "/net/archive/mtn/20250416/ct4m/2025A-316276/c4d_250417_090349_ori.fits.fz",
+   "exposure": 60.0,
+   "file:release_date": "2026-04-11",
+   "file:prod_type": "image",
+   "file:proposal": "2025A-316276",
+   "file:proc_type": "raw",
+   "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "file:dateobs_center": "2025-04-17T09:04:19.877538Z",
+   "file:archive_filename": "/net/archive/mtn/20250416/ct4m/2025A-316276/c4d_250417_090349_ori.fits.fz",
+   "file:exposure": 60.0
+  }
+ ],
+ "1379143": [
+  {
+   "exposure": 120.0,
+   "archive_filename": "/net/archive/mtn/20250417/ct4m/2025A-316276/c4d_250418_090310_ori.fits.fz",
+   "dateobs_center": "2025-04-18T09:04:10.882789Z",
+   "prod_type": "image",
+   "ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "release_date": "2026-04-12",
+   "proposal": "2025A-316276",
+   "proc_type": "raw",
+   "file:exposure": 120.0,
+   "file:archive_filename": "/net/archive/mtn/20250417/ct4m/2025A-316276/c4d_250418_090310_ori.fits.fz",
+   "file:dateobs_center": "2025-04-18T09:04:10.882789Z",
+   "file:prod_type": "image",
+   "file:ifilter": "i DECam SDSS c0003 7835.0 1470.0",
+   "file:release_date": "2026-04-12",
+   "file:proposal": "2025A-316276",
+   "file:proc_type": "raw"
+  }
+ ],
+ "1379148": [
+  {
+   "exposure": 120.0,
+   "archive_filename": "/net/archive/mtn/20250417/ct4m/2025A-316276/c4d_250418_091547_ori.fits.fz",
+   "dateobs_center": "2025-04-18T09:16:47.552007Z",
+   "prod_type": "image",
+   "ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+   "release_date": "2026-04-12",
+   "proposal": "2025A-316276",
+   "proc_type": "raw",
+   "file:exposure": 120.0,
+   "file:archive_filename": "/net/archive/mtn/20250417/ct4m/2025A-316276/c4d_250418_091547_ori.fits.fz",
+   "file:dateobs_center": "2025-04-18T09:16:47.552007Z",
+   "file:prod_type": "image",
+   "file:ifilter": "z DECam SDSS c0004 9260.0 1520.0",
+   "file:release_date": "2026-04-12",
+   "file:proposal": "2025A-316276",
+   "file:proc_type": "raw"
+  }
+ ],
+ "1379134": [
+  {
+   "archive_filename": "/net/archive/mtn/20250417/ct4m/2025A-316276/c4d_250418_084020_ori.fits.fz",
+   "release_date": "2026-04-12",
+   "proposal": "2025A-316276",
+   "ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+   "exposure": 120.0,
+   "prod_type": "image",
+   "dateobs_center": "2025-04-18T08:41:20.070234Z",
+   "proc_type": "raw",
+   "file:archive_filename": "/net/archive/mtn/20250417/ct4m/2025A-316276/c4d_250418_084020_ori.fits.fz",
+   "file:release_date": "2026-04-12",
+   "file:proposal": "2025A-316276",
+   "file:ifilter": "r DECam SDSS c0002 6415.0 1480.0",
+   "file:exposure": 120.0,
+   "file:prod_type": "image",
+   "file:dateobs_center": "2025-04-18T08:41:20.070234Z",
+   "file:proc_type": "raw"
+  }
+ ]
+}
