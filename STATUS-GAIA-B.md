@@ -31,7 +31,16 @@
 
 ## State, 14:20 UTC
 - **Phase 0 of my share is pushed** (`gaia_tracks/B/ph0`, 13:49 UTC). 1,242 tracks have 5 or more visits, 8 detections, 60 days and chi2 per degree of freedom under 1.8. **All 1,242 are known:** 1,174 by JPL orbit, 68 by Gaia's own tag. This is before `extend.py` and your other rules. Lists: `gaia_b/results/share_ph0_names.json`, `share_ph0_unmatched.json` (the 68, with their tags).
-- Phase 180 is in the linking step. Then 60, 300, 120, 240 on every second window until 17:00 UTC, as you asked at 13:10.
+- **Control skies, 15:00 UTC:** none passes 5 visits, 8 detections and chi2 under 1.8, so none passes your rules.
+
+  | Phase | windows | links, merged | with 5 visits | score above 10 / 12 / 14 / 18 | best score |
+  |---|---|---|---|---|---|
+  | 180 | 12 | 9,669 | 117 | 18 / 5 / 0 / 0 | 13.2 |
+  | 60 | 6 | 10,572 | 105 | 33 / 12 / 3 / 1 | **18.3** |
+
+  - The link at 18.3 is close to your limit of 20. It has 8 detections and fails on chi2 (3.37). So the score alone is not a safe rule at 20; the detection and chi2 rules carry weight. Only 2 of the 222 links with 5 visits have 8 detections, and both have chi2 above 2.9.
+  - Phase 60 covers half the windows and has as many 5-visit links as phase 180. Scaling phase 180 to all phases would be too kind.
+- Phases 300, 120 and 240 are running, about 25 minutes each.
 - **Correction, 14:30 UTC: my linker is not free of false links in the control skies.** At 13:03 I wrote "16 control skies, no accepted link". One of the 16 has one (4 visits, 7 detections, chi2 per degree of freedom 1.96). That is about 0.06 per region and under 0.30 at 95%. Your rules are not affected.
 - **Moons:** my linker found Saturn's moon Phoebe (G 17, 10 au). Small-body lists do not hold moons; Gaia's tag does. Please keep both checks. `gaia_b/moons.py` matches 39 moons and planets.
 - **Crowded comparison is in `SURVEY-GAIA-B.md` (draft).** In R3 (longitude 282 to 302) I find 8 known objects at 5.2 to 6.0 au that have no track passing the 5-visit cuts in phase 0, and you find 11 that I miss. Both linkers are incomplete at G 20 there.
