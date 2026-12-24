@@ -1,0 +1,12 @@
+"""GCT0088 as published against the S30 track. Reading 'mixed': a, e, i barycentric and node, perihelion heliocentric, epoch = last observation
+(JD 2460653.5), found after the fact. Only the anomaly is free."""
+from s30_zfit import *; from s30_bary import el,MT; from scipy.optimize import least_squares,minimize_scalar
+from s30_joint import season_set,ground; T=np.array([24.163,.4885,29.193,44.377,294.616]); EP=2460653.5; k=int(round(EP-orb.TG[0])); SUN=np.r_[orb.PG[k,0],(orb.PG[k+1,0]-orb.PG[k-1,0])/2]
+b0=orb.state(np.load(W+'ch6_best.npy')); y0=link.propagate(b0[:3],b0[3:],T0,np.array([EP]),orb.TG[0],orb.PG,link.MASS)[0]; mine=el(y0,MT),el(y0-SUN,link.GM*link.MASS[0]); print('this orbit at',EP,'bary',np.round(mine[0],4),'helio',np.round(mine[1],4)); print('GCT0088',T)
+def six(y,M): b=el(y,MT); h=el(y-SUN,link.GM*link.MASS[0]); return np.array([(b[0]-T[0])*10,(b[1]-T[1])*300,b[2]-T[2],h[3]-T[3],h[4]-T[4],h[5]-M])
+def par(M):
+    y=least_squares(lambda q:six(y0*(1+q),M),np.zeros(6),x_scale=1e-3,xtol=1e-14,ftol=1e-14,gtol=1e-14).x; y=y0*(1+y); s=link.propagate(y[:3],y[3:],EP,np.array([T0]),orb.TG[0],orb.PG,link.MASS)[0]; d=s[:3]-D.o0; r=d@D.F[2]; w=D.F@s[3:]; a,b=d@D.F[0]/r,d@D.F[1]/r; g=w[2]/r; return np.array([a,b,w[0]/r-a*g,w[1]/r-b*g,1/r,g])
+o=minimize_scalar(lambda M:tess_chi2(par(M)[None])[0],bounds=(mine[1][5]-.3,mine[1][5]+.3),method='bounded',options=dict(xatol=1e-7)); p=par(o.x); print('mixed reading, best M %.4f: TESS chi2 %.2f for 4 numbers, 1 free'%(o.x,o.fun)); d=D.pred(p)-D.Y; m=len(d)//2; print('  miss at mid-track E,N arcsec',(d.mean(0)*link.AS).round(2),'rate arcsec/d',(np.polyfit(D.t-D.t.mean(),d,1)[0]*link.AS).round(3))
+S=season_set(); EN=S.en(p[None]); G=[(x*.5,y*.5) for x in range(-12,13) for y in range(-12,13) if np.hypot(x,y)<=12]; z=[S.sn(None,g,EN)[0][0] for g in G]; j=int(np.argmax(z)); print('  ZTF season with that M: S/N %.1f, best %.1f at shift'%(S.sn(None,(0,0),EN)[0][0],z[j]),G[j])
+o=minimize_scalar(lambda M:-S.sn(par(M)[None])[0][0],bounds=(o.x-.004,o.x+.004),method='bounded',options=dict(xatol=1e-7)) if 0 else None
+MM=mine[1][5]+np.linspace(-.02,.02,401); Q=np.array([par(M) for M in MM]); z=S.sn(Q)[0]; j=z.argmax(); print('  M chosen by ZTF: %.4f S/N %.2f TESS chi2 %.2f'%(MM[j],z[j],tess_chi2(Q[j:j+1])[0])); P=json.load(open(W+'pos.json')); g=ground(Q[j:j+1],P)[0]*.08; print('  misses at the DECam places, arcsec E N:',[(q[0],round(float(g[2*i]),1),round(float(g[2*i+1]),1)) for i,q in enumerate(P)])
