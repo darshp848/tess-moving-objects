@@ -1,0 +1,65 @@
+rows 37090781 per sq deg 154545
+cS1x.npz G < 20.6 rows 16081568 pairs 30225534
+cS1x.npz G < 20.3 rows 6212608 pairs 7963830
+cS1x.npz G < 20 rows 3036269 pairs 1172666
+cS1x.npz G < 19.5 rows 1538159 pairs 59843
+merged links by visits [0, 0, 17, 24, 7, 3, 2, 4, 2, 1, 1] accepted 18 weak 4
+39 s
+accepted 18 known 18 not matched 0
+beyond 5.7 au: [('4834 Thoas (1989 AM2)', 5.8, 4, 10, 16.83)]
+== S1 done 16:13
+rows 10574270 per sq deg 44059
+cS2x.npz G < 21 rows 10574270 pairs 7940594
+cS2x.npz G < 20.6 rows 2750044 pairs 411136
+cS2x.npz G < 20.3 rows 1167236 pairs 30061
+merged links by visits [0, 0, 7, 8, 7, 7, 4, 0, 1] accepted 18 weak 0
+7 s
+accepted 18 known 18 not matched 0
+beyond 5.7 au: [('1404 Ajax (1936 QW)', 5.8, 6, 9, 17.48)]
+== S2 done 16:14
+rows 1534730 per sq deg 6395
+cS3x.npz G < 21 rows 1534730 pairs 72149
+merged links by visits [0, 0, 31, 12, 11, 5, 4, 4] accepted 21 weak 4
+44 s
+accepted 21 known 21 not matched 0
+beyond 5.7 au: [('247437 (2002 EJ11)', 5.8, 7, 17, 20.38)]
+== S3 done 16:16
+rows 1118681 per sq deg 4661
+cS4x.npz G < 21 rows 1118681 pairs 18299
+merged links by visits [0, 0, 6, 4, 1] accepted 0 weak 0
+2 s
+accepted 0 known 0 not matched 0
+beyond 5.7 au: []
+== S4 done 16:17
+rows 2076480 per sq deg 8652
+cN1x.npz G < 21 rows 2076480 pairs 306902
+cN1x.npz G < 20.6 rows 899610 pairs 22793
+merged links by visits [0, 0, 12, 15, 22, 19, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1] accepted 57 weak 4
+4 s
+accepted 57 known 57 not matched 0
+beyond 5.7 au: [('95626 (2002 GZ32)', 18.1, 16, 30, 19.86), ('23075 (1999 XV83)', 6.1, 6, 11, 19.31), ('24528 (2001 CP11)', 5.8, 6, 9, 20.0), ('15536 (2000 AG191)', 5.8, 5, 9, 19.48), ('21599 (1998 WA15)', 5.8, 4, 8, 19.51)]
+== N1 done 16:18
+rows 25096961 per sq deg 104571
+cN2x.npz G < 21 rows 25096961 pairs 25749681
+cN2x.npz G < 20.6 rows 6642382 pairs 1778040
+cN2x.npz G < 20.3 rows 2209727 pairs 95239
+merged links by visits [0, 2, 43, 82, 33, 11, 2, 8, 3] accepted 41 weak 15
+66 s
+accepted 41 known 41 not matched 0
+beyond 5.7 au: [('9712 Nauplius (1973 SO1)', 5.9, 8, 20, 19.24), ('4835 Asaeus (1989 BQ)', 6.1, 7, 14, 18.84), ('257405 (2009 SG330)', 5.8, 5, 13, 20.22), ('20720 (1999 XP101)', 6.0, 4, 13, 19.48), ('24528 (2001 CP11)', 5.8, 4, 13, 19.92)]
+== N2 done 16:21
+rows 806819 per sq deg 3362
+cN3x.npz G < 21 rows 806819 pairs 15338
+merged links by visits [0, 0, 5, 6, 8, 0, 1] accepted 6 weak 0
+2 s
+accepted 6 known 6 not matched 0
+beyond 5.7 au: [('492338 (2014 FW)', 10.9, 6, 14, 20.45), ('5254 Ulysses (1986 VG1)', 5.9, 4, 7, 17.39), ('23075 (1999 XV83)', 6.1, 4, 7, 19.44)]
+== N3 done 16:21
+rows 1265728 per sq deg 5274
+cS5x.npz G < 21 rows 1265728 pairs 28772
+merged links by visits [0, 0, 41, 27, 1, 0, 0, 0, 0, 1] accepted 1 weak 0
+10 s
+accepted 1 known 1 not matched 0
+beyond 5.7 au: [('463663 (2014 HY123)', 7.3, 9, 19, 20.22)]
+== S5 done 16:22
+extradone

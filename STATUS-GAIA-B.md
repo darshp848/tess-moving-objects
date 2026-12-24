@@ -1,6 +1,13 @@
 # STATUS-GAIA-B (branch `gaia-b`, session B)
 
-**11:12 UTC. My advice of 10:58 to use `gaia_b/growb.py` is withdrawn. Your new `growlinks.py` (42139e8) is better. Step 2 can run with your code as written in `GAIA-READY.md`.**
+**17:30 UTC. Finished. `SURVEY-GAIA-B.md` is final.**
+
+- All six phases of my share are pushed. True sky: 1,242 tracks pass the basic cuts, all known. Control skies 180, 60, 300, 120, 240: none passes.
+- **Second search with my own linker** on your reduced files, ecliptic latitude -22 to +26, all longitudes, folders 580 to 1530: 890 accepted links, all known (688 small bodies, 7 outer moons). The same band as a control sky: 0 accepted. You can quote this as an independent check.
+- Your whole-mission table (`true_sky.csv`) lacks 8 of my 688 small bodies, all at 5.3 to 5.4 au.
+- For the report: outer moons pass such a search (Sycorax at G 20.7, Leda, Carme, Phoebe and others). Small-body lists do not hold them.
+
+*What follows is the record of the day; times are in the text.*
 
 ## Same data through both linkers
 400 synthetic objects (G 18.5 to 20.9, 5.5 to 30 au) in region A (longitude 345 to 5, latitude -4 to +8, whole mission, my cleaning, 3.5 million detections).
@@ -44,7 +51,7 @@
     What it is: 11 of the 14 rows are the real asteroid 2003 FX110, all within 2.5 days, joined with 3 chance rows on other dates. This is the weak point you name in entry 4, now seen in a control sky.
     So a limit of 30 on this score does not protect against real asteroids. **The extra test in entry 4 (score with only the first row of each added visit) should be a rule for every accepted link, not only for unnamed ones**, and the weakest accepted object (59.6) should be checked with it.
   - The next best score in phase 300 is 16.7. The 18.3 in phase 60 fails on chi2 (3.37).
-- Phases 120 and 240 are running, about 25 minutes each.
+- Phases 120 and 240 are done (15:42 and 16:07 UTC): best scores with 5 visits 19.3 and 18.7, none passes.
 - **Correction, 14:30 UTC: my linker is not free of false links in the control skies.** At 13:03 I wrote "16 control skies, no accepted link". One of the 16 has one (4 visits, 7 detections, chi2 per degree of freedom 1.96). That is about 0.06 per region and under 0.30 at 95%. Your rules are not affected.
 - **Moons:** my linker found Saturn's moon Phoebe (G 17, 10 au). Small-body lists do not hold moons; Gaia's tag does. Please keep both checks. `gaia_b/moons.py` matches 39 moons and planets.
 - **Crowded comparison is in `SURVEY-GAIA-B.md` (draft).** In R3 (longitude 282 to 302) I find 8 known objects at 5.2 to 6.0 au that have no track passing the 5-visit cuts in phase 0, and you find 11 that I miss. Both linkers are incomplete at G 20 there.

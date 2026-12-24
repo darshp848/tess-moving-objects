@@ -1,11 +1,14 @@
 # Session B: independent linker and share of the Gaia survey
 
-*Draft, 24 December 2026, 14:15 UTC. Control skies of the share are still running.*
+*Final, 24 December 2026, 17:35 UTC.*
 
 ## Answer
-- **No unknown object so far.** In the true sky of my share every track with 5 or more visits that passes the basic cuts belongs to a known object. The five control skies gave none that passes. A applied its full rules to the whole mission: 534 objects at 5.5 to 30 au, all known (`STATUS-GAIA.md` on `gaia`, 15:05 UTC).
-- **My independent linker and A's first linker disagreed clearly.** On the same 400 synthetic objects A's first version found 79, mine 270. A then changed growth and seeds. A's version of 11:03 UTC found 221; with the long seed gaps, now in the survey code, 235. Mine still finds more in that test.
-- **The two still differ on real objects in crowded sky.** Each finds some that the other misses. The survey is therefore not complete even for Trojans at G 20.
+- **No unknown object.** Two separate searches of my share, with two different linkers, found only known bodies.
+  - A's code on the whole sky: 1,242 tracks pass the basic cuts, all known.
+  - My own linker on the band at ecliptic latitude -22 to +26 (all longitudes): 890 accepted links, 688 different small bodies and 7 outer moons, all known.
+- **The control skies agree.** None of A's five on this share gives a passing link. My band as a control sky gives 0 accepted links in 72 of 72 boxes.
+- **The first versions of the two linkers disagreed clearly.** On the same 400 synthetic objects A's found 79, mine 270. A then changed growth and seeds; the present settings find 235 in that test.
+- **They now agree well on real objects.** Of my 688 small bodies, A's final whole-mission table lacks 8. All 8 are at 5.3 to 5.4 au, closer than the 5.5 au limit of the search.
 
 ## Side task 1: chance pairs
 Each scan was moved by a random 2 to 5 arcmin, so that real pairs break and chance pairs stay. Four moved skies each.
@@ -80,8 +83,27 @@ Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2
 
 - R2 is not a fair count: I had to cut at G 19.3. Brighter than that A has 17, I have 13, 12 in common.
 - Three of A's tracks in R2 match no JPL body. They have at least 4 visits. By the protocol I did not look them up or check them for tags; none of them passes the 5-visit cuts below without a known name.
-- **In R3, eight objects found by me have no track in phase 0 of this share that passes the 5-visit cuts below:** 2000 AU27, 2002 EJ22, 2002 FW23, 2000 CS140, Laertes, 2008 TX109, 1997 TQ12, 2009 VA81. Seven are at G 20.0 to 20.5. Most lie at 5.2 to 5.5 au, at A's inner edge; 2000 AU27 is at 6.0 au.
+- **In R3, eight objects found by me have no track in phase 0 of this share that passes the 5-visit cuts below** (A's whole-mission table holds five of them)**:** 2000 AU27, 2002 EJ22, 2002 FW23, 2000 CS140, Laertes, 2008 TX109, 1997 TQ12, 2009 VA81. Seven are at G 20.0 to 20.5. Most lie at 5.2 to 5.5 au, at A's inner edge; 2000 AU27 is at 6.0 au.
 - A finds 11 in R3 that I miss.
+
+## Second search of the share: my linker on the ecliptic band
+72 boxes of 20 by 12 degrees, ecliptic latitude -22 to +26, all longitudes, folders 580 to 1530, A's reduced files. Rules and order were committed before the run (16:47 UTC). Pair-and-pair seeds only. Results: `gaia_b/results/band_true.jsonl`, `band_control.jsonl`.
+
+| | true sky | control sky (moved blocks, mirrored orbit) |
+|---|---|---|
+| Boxes | 72 | 72 |
+| Pairs | 2,486,475 | 2,133,023 |
+| Accepted links (4 visits, 7 detections, chi2 < 2, bound) | 890 | 0 |
+| Small bodies | 882 links, 688 objects | 0 |
+| Moons | 8 links: Carme (2), Ananke, Sinope, Leda, Pasiphae, Phoebe, Sycorax | 0 |
+| **Not matched** | **0** | 0 |
+
+- 28 of the objects are beyond 6.2 au, from Echeclus to 2003 OP32 at 42 au.
+- Sycorax (Uranus, G 20.7) and Leda (Jupiter, G 20.3) show that moons enter this search. They are not in small-body lists.
+- One control sky with none accepted means fewer than 3 false links for the band at 95%, no more.
+- **Compared with A:** 636 of my 688 objects are also in A's tracks for this share, 52 are not. Of the 52, 44 are in A's whole-mission table. A has 490 in this share that I do not have, mostly from the sky outside the band, box edges and fainter pairs in dense fields.
+- Dense boxes were cut at a brighter G: longitude 240, latitude -22: G 20.3; longitude 260, latitude -22: G 19.5; longitude 280, latitude -10: G 20.6; longitude 240, latitude -10: G 20.3; longitude 260, latitude -10: G 19; longitude 240, latitude 2: G 20.6; longitude 280, latitude 14: G 20.3; longitude 260, latitude 14: G 20.6; longitude 260, latitude 2: G 20.3; longitude 280, latitude 2: G 20.6 (lower corner of each box). Faint objects there were not searched by me.
+- Objects that cross a box edge can fall below 4 visits in each box. I did not measure this loss.
 
 ## Survey share: folders 580 to 1530, link windows -340 to 320 (12), A's code d05529d
 | Step | Result |
@@ -115,6 +137,8 @@ Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2
 - The score of 60.8 comes from one asteroid, 2003 FX110: 11 detections in 2.5 days, joined with 3 chance ones. Only chi2 kept it out. After this A made a score that counts each visit once a rule (protocol entry 6).
 
 ## Not done or not checked
+- My linker was not run on the sky outside the band, and not on the log outside folders 580 to 1530. Its completeness on this share was not measured; A's 2,000 synthetic objects measure A's search.
+- After the band run I still did not look at links with fewer than 4 visits.
 - `extend.py` and A's full rules were not run by me; A ran them.
 - Names come from JPL's list (a above 3.7 au, or e above 0.98; 1,184 bodies with unusable far orbits left out), Gaia's own tags and 39 moons and planets. I did not check the Minor Planet Center's lists of new or isolated objects. No unknown track made that necessary.
 - The logs in `gaia_tracks/B/ph0` are empty because the last command was started twice; the track files are complete. The pair and seed counts above were counted from the files.
