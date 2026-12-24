@@ -15,7 +15,8 @@ for f in sorted(OUT.glob('*_real.json')):
         sv = []
         for b in br:
             for p in [q for q in subprocess.run(['git', 'ls-tree', '-r', '--name-only', b], capture_output=True, text=True).stdout.split() if q.startswith('results/') and q.endswith(f's{s:04}_1_{c}.json') and 'part-' in q]:
-                for q in json.loads(subprocess.run(['git', 'show', f'{b}:{p}'], capture_output=True, text=True).stdout).get('peaks', {}).get('fwd', []):
+                J = json.loads(subprocess.run(['git', 'show', f'{b}:{p}'], capture_output=True, text=True).stdout)
+                for q in (J.get('peaks', {}).get('fwd', []) if isinstance(J, dict) else []):
                     if np.hypot(q['x'] - x, q['y'] - y) < 8: sv.append(round(q['z'], 1))
         r = dict(sector=s, chip=c, x=round(x, 1), y=round(y, 1), vx=h['vx'], vy=h['vy'], z=round(h['z'], 1), sn=h['chip'], known=kn, survey_z=sorted(set(sv))); out.append(r); print(r)
 json.dump(out, open(OUT / 'one_chip_peaks.json', 'w'), indent=1)
