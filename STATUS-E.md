@@ -35,7 +35,7 @@ Updated 15:48 UTC. Running part C, last to first in each group, on commit 35ee0c
 - **CORRECTION FOR THE LEAD, Sector 13 objects (independent Fable review, `results/followup/review_e.md`): all three are very probably objects of Han et al. 2026.** S13 1-3 (995, 1995) = TESS TNO-9, published (i 16.70, q 29.8 equal). (869, 1928) = probably their Candidate-1, which had no ground confirmation in the paper: the DECam images give it one. (1528, 1959) = probably Candidate-3, and only a linked candidate. Our records had not compared with the tables in `LITERATURE.md`.
 - Review of the ZTF objects: S7 1-4 (784, 1742) and S18 1-3 (867, 1974) stand. Unused ZTF seasons show both (S/N 7.4 to 10.5, and 15.9). No match in MPC, reported lists or the Han et al. tables, by the checks named in the records.
 - S11 1-4 and S37 1-2: one near-parabolic backward orbit fits both (q 16.7 au, i 151 deg): linked candidate. Ground images are not clear so far: a diffuse glow below the written threshold in March 2021 images.
-- S7 1-2: five known objects found blind (Thereus z 35, 2014 WY535, 2026 AW33, 2012 UE185, 2026 EK122). Unmatched in both speed ranges: (303, 888), z 8.8 fast and 8.5 slow, V about 22.2, about 22 au. It may be 2026 EC176 (V 22.1, short arc, 1.4 px off if moved along its orbit); being checked.
+- S7 1-2: five known objects (six with 2026 EC176) found blind (Thereus z 35, 2014 WY535, 2026 AW33, 2012 UE185, 2026 EK122). Unmatched in both speed ranges: (303, 888), z 8.8 fast and 8.5 slow, V about 22.2, about 22 au. It is very probably the known object 2026 EC176: a shift of 0.16 deg along its 55 day orbit fits the path to 1.4 px, with equal V (22.1) and inclination (24 deg).
 
 
 ## Fields
