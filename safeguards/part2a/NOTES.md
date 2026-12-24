@@ -14,6 +14,9 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A8 | 2018 wide | 54 | 22 | 8.8 (54 images) | 9.13 | **8.05** (2018-09-10) | 8.05 | 15% (2018-09-10) | 19% (2018-09-10) | 5.3 arcsec, 1500 orbits x 169 shifts | 4.64 / 4.44 (48) | numbers only: filter chosen after a look |
 | A14 | Z1 | 27 | 16 | 8.65 (26 images) | 8.83 | **7.73** (2020-01-16) | 7.9 | 27% (2020-01-16) | 25% (2020-01-16) | 16.5 arcsec, 3000 orbits x 1 shifts | 4.75 / 5.02 (120) | Weak |
 | A14 | Z4a | 63 | 31 | 11.5 (63 images) | 11.53 | **10.76** (2019-11-04) | 10.76 | 9% (2019-11-04) | 11% (2019-11-04) | 15.0 arcsec, 2000 orbits x 1 shifts | 4.56 / 4.36 (120) | Holds |
+| A14 | Z4b | 61 | 27 | 12.8 (61 images) | 12.84 | **11.57** (2020-02-19) | 11.58 | 12% (2020-02-19) | 16% (2020-02-19) | 4.0 arcsec, 2000 orbits x 1 shifts | 4.55 / 4.19 (120) | Holds |
+| A14 | Z5 | 174 | 56 | 18.8 (179 images) | 18.7 | **17.95** (2021-11-08) | 17.95 | 7% (2021-11-06) | 7% (2021-11-08) | 17.4 arcsec, 2000 orbits x 1 shifts | 4.65 / 5.1 (120) | Holds |
+| A14 | Z6a | 74 | 32 | 21.7 (74 images) | 21.7 | **20.27** (2021-01-18) | 20.27 | 9% (2021-01-18) | 11% (2021-01-18) | 2.4 arcsec, 2000 orbits x 1 shifts | 3.58 / 3.66 (120) | Holds |
 
 | Object, sum | Even source: S/N, lowest without one night | Source in one night: S/N, lowest |
 |---|---|---|
@@ -30,5 +33,12 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 - Autumn 2020 with the published cut: six blank images out. Without this cut the sum is 5.96 and falls to 2.44 without 27 July 2020. That night then carries 78% of the weight. So the result needs the cut. The cut is by depth, not by effect.
 - September 2018 with the wide filter (15 x 2 arcsec) gives 9.13 and still 8.05 without 10 September. This is not a test: the filter was chosen after a look at these images. It is given as information.
 - By the rule, A8 has no sum that carries the words "confirmed by stacked images". It is already a "linked candidate", and stays one.
-- The planted even source at the flux of A8 does not reach 8 without one night either (7.0, 6.1, 7.2). So these sums are too shallow for Han's limit: an honest source of this brightness would fail too. The result is "not strong enough", not "false".
+- The planted even source at the flux of A8 does not reach 8 without one night either (7.0, 6.1, 7.2). So these sums are too shallow for Han's limit: a real source of this brightness can fail too (one trial per sum). The result is "not strong enough", not "false".
+
+## A14 (N1)
+- Every sum came back to within 3%, on nearly the same images (174 of 179 in Z5, 27 against 26 in Z1).
+- Every sum after the first **holds**: the lowest value without one night is 10.8 or more. In each case the orbit had been fixed on other images (Z4 and Z5 on the orbit of Z1, Z6 on the orbit of Z1 and Z4), so these are tests and not fits.
+- **Z1, the first sum (January 2020), is weak.** It falls from 8.83 to 7.73 without 16 January 2020, or 7.90 if the orbit is searched again. That night carries 27% of the weight. Z1 alone would not meet Han's limit. The orbit used for Z4 and Z5 came from Z1.
+- By the rule A14 keeps "confirmed by stacked images". Its CFHT and BASS single nights (rules C2 and C3) are a separate and stronger kind of evidence; they were not looked at here.
+- The planted even source in Z1 gives 7.3 and falls to 6.1. So Z1 is too shallow for S/N 8 without its best night.
 
