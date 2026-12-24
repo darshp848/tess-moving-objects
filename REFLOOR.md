@@ -1,18 +1,14 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:46 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+@@STATE@@ 24 December 2026, 18:49 UTC. One Claude Opus session. A Fable subagent read the code and the main results at 18:30 and its points are in; no astronomer has checked any of it. Rules and predicted places: `refloor/RULES.md`. Nothing was sent to anyone.
 
-**A11 has a second and a third TESS sector.** Blind, both floors:
-
-| Sector | Predicted from its ZTF orbit | Found blind | z | Light |
-|---|---|---|---|---|
-| S18 1-3 (first peak, again) | 867.1, 1973.5 | 867.2, 1973.5 | 9.0 | 0.54 +- 0.05 e/s |
-| S58 1-4, 2022 | 195.7, 1620.7 | 195.6, 1620.7 | 15.1 | 0.64 +- 0.04 e/s |
-| S85 1-4, 2024 | 1471.0, 1564.4 | 1471.1, 1564.6 | 8.0 | see table |
-
-Worker E had written the same two places earlier; I pushed them at 17:24, before loading. The orbit used no TESS data of S58 or S85. Both floors find it, so this is not an effect of the repair: I found no record that anybody had searched these fields. Not done: a second code, a review.
-
-**A4: a peak at its place in two more sectors, just over the limit of 6.5.** S61 1-4 z 6.90 and S88 1-3 z 6.95, each 0.4 px from its place at the same moment (the table gives 1.1 px for S88, because prediction and search use mid-times that differ a little). S61 is not a blind result for me: the older whole-CCD run was known, and there the same peak ended under 6.5. So z moves by about 0.5 between two runs on the same images. Planted objects as faint as A4 are found over 6.5 in 62% (S61) and 45% (S88) of cases, so a match there was partly luck. The forced score is the better evidence: 7.7 and 8.0, where 300 displaced copies reach 2.4 and 3.1. Light 0.37 +- 0.04 e/s in S7 and 0.32 +- 0.04 in S88; not measured in S61.
+## Answer first
+- **The repair does what `methods` said, and it is small.** On the 46 planted objects of true z 6.5 to 7.5 in S19 1-2, floor 5.0 finds 42 and floor 6.0 finds 33. In the fields below: @@POOL@@
+- **None of the second-sector matches here comes from the repair.** Every one is also in the list of floor 6.0. What helped was searching the right field.
+- **A11 now has three TESS sectors:** S58 1-4 at z 15.1 and S85 1-4 at z 8.0, blind, at places pushed before.
+- **A4 has a weak match in S61 1-4 and in S88 1-3** (z 6.9 both).
+- **A3 in S59 is not a real contradiction.** A blind peak of z 6.2 sits 0.3 px from its place; the light measured in S19 leads one to expect about 7.0, not 9.5. The forced score there is 8.8.
+- **A5 stays under 6.5 in S61 (6.46)** where the planted objects say it should pass. The forced score is 6.4. In S88 1-4 it is not found; that field is a weak test.
 
 | Field | Floor | Forward over 6.5 / 7 / 7.5 | Reversed over 6.5 / 7 / 7.5 | Known objects over 6.5 |
 |---|---|---|---|---|
@@ -48,6 +44,8 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S28 1-4, rows 896 to 1536 | 5.0 | 1 / 0 / 0 | 0 / 0 / 0 | 0 |
 | S29 1-1, rows 512 to 1024 | 6.0 | 3 / 2 / 2 | 1 / 0 / 0 | 0 |
 | S29 1-1, rows 512 to 1024 | 5.0 | 3 / 2 / 2 | 1 / 0 / 0 | 0 |
+| S47 1-1, rows 256 to 512 | 6.0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 |
+| S47 1-1, rows 256 to 512 | 5.0 | 0 / 0 / 0 | 0 / 0 / 0 | 0 |
 | S58 1-4, rows 1536 to 1792 | 6.0 | 2 / 2 / 1 | 0 / 0 / 0 | 0 |
 | S58 1-4, rows 1536 to 1792 | 5.0 | 3 / 3 / 2 | 0 / 0 / 0 | 0 |
 | S59 1-4, rows 1536 to 1792 | 6.0 | 2 / 1 / 1 | 1 / 0 / 0 | 1 |
@@ -78,6 +76,7 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S28 1-4, rows 896 to 1536 | S1_308 | x 421 to 1405, y 1021 to 1088 (100%) | nothing. Orbit: -. Chance links 0.0 | 55 and 50 of 64, median z 8.2 at V 21.7 | - |
 | S29 1-1, rows 512 to 1024 | A23 | x 22 to 1029, y 604 to 675 (69%) | (962.7, 653.4) z 6.82. Orbit: (962.7, 653.4) LINK. Chance links 0.0997 | 15 and 13 of 64, median z 2.8 at V 22.4 | - |
 | S29 1-1, rows 512 to 1024 | S2_430 | x 30 to 689, y 952 to 1014 (60%) | (538.8, 988.9) z 8.45. Orbit: (538.8, 988.9) LINK. Chance links 0.0557 | 43 and 42 of 64, median z 7.1 at V 22.2 | - |
+| S47 1-1, rows 256 to 512 | C49 | x 1617 to 1931, y 411 to 454 (100%) | nothing | 58 and 58 of 64, median z 11.9 at V 21.6 | - |
 | S58 1-4, rows 1536 to 1792 | A11 | 196, 1621 | (195.6, 1620.7) z 15.12 | 63 and 63 of 63, median z 16.4 at V 21.4; with the light of the first sector: median z 11.5, 100% over 6.5 | 16.15 (14.67); planted 18.8 (17.5); highest of 300 copies 2.76; 0.64 +- 0.04 e/s |
 | S59 1-4, rows 1536 to 1792 | A3 | 1203, 1565 | (1203.1, 1565.2) z 6.22 | 59 and 59 of 63, median z 11.9 at V 21.2; with the light of the first sector: median z 7.0, 71% over 6.5 | 8.82 (7.48); planted ? (?); highest of 40 copies 3.61 |
 | S61 1-4, rows 1792 to 2048 | A4 | 347, 1837 | (347.8, 1837.3) z 6.90 | 26 and 26 of 32, median z 7.9 at V 22.0; with the light of the first sector: median z 6.7, 62% over 6.5 | 7.68 (7.51); planted 9.7 (9.6); highest of 300 copies 2.39 |
@@ -93,7 +92,49 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 | S20 1-1 | A13 (first peak, again) | 1120, 1824 | (1120.4, 1823.7) z 7.30 | 58 and 56 of 64, median z 8.0 at V 22.2 | 7.3 (7.41); planted ? (?); highest of 300 copies 2.91; 0.29 +- 0.04 e/s |
 
 
-**Known answer, S19 1-2: repeated.** 400 planted objects. True z 6.5 to 7.5: 42 of 46 found with floor 5.0, 33 of 46 with 6.0. 7.5 to 8.5: 39 and 34 of 41. Reversed places over 6.5: 24 and 21; over 7.5: 1 and 1. These are the numbers of session `methods` (test 36).
-**Second known answer, S19 1-4: failed.** 2003 UP292 (true z 6.8 to 7.2 by session `methods`) is not in the list with floor 5.0 either.
+How to read it. "Rows": only a strip of the CCD was loaded; counts belong to that strip. The two floors are two lists of the same run and are never added. "Planted" are objects of the expected speed and brightness put into the same images; the second and first number are floor 5.0 and 6.0. "Forced" is the S/N along a path known before: **not a blind detection**. "Base" uses the plain template, "fixed" the template that went through the same star removal. S2_430 is Candidate-5 of Han et al. (2025 VS38), S1_950 is GCT0130 (G. Cerati), S1_308 is probably 2025 NA550 (Rubin): objects of others, used as tests.
 
-"Forced" is the S/N summed along a path that was known before. It is not a blind detection. The planted brightness of A3, A4, A5, A11 and A2 comes from the mean depth of the first field and is probably too high; see the entry of 17:59 in the rules.
+## A11
+| Sector | Predicted from its ZTF orbit | Found blind | z | Light, e/s | Highest of 300 displaced copies, forced |
+|---|---|---|---|---|---|
+| S18 1-3, 2019 (first peak, again) | 867.1, 1973.5 | 867.2, 1973.5 | 9.0 | 0.54 +- 0.05 | 2.6 (object: 10.1) |
+| S58 1-4, 2022 | 195.7, 1620.7 | 195.6, 1620.7 | 15.1 | 0.64 +- 0.04 | 2.8 (16.2) |
+| S85 1-4, 2024 | 1471.0, 1564.4 | 1471.1, 1564.6 | 8.0 | 0.51 +- 0.05 | 2.5 (9.5) |
+
+The places were pushed at 17:24 and the first result at 18:00. Worker E had written the same two places at 14:56. The orbit is made from ZTF images of 2019 to 2022 with a weak pull from the S18 track; no TESS data of S58 or S85 are in it. The reviewer worked out the places with an orbit code of its own and got the same within 0.2 px, and found no known object there. I found no record that anybody had searched these fields. Not done: a second search code, a new orbit fit with all three sectors, a picture for S58 (its signal is positive in all eight parts of the sector).
+
+## A4, A3, A5
+- **A4.** S61 is not a blind result for me: the older whole-CCD run was known, and there the same peak ended just under 6.5. So z moves by about 0.5 between two runs on the same images. Planted objects as faint as A4 pass 6.5 in 62% (S61) and 45% (S88) of cases, so by my own rule S88 "is no test" and the match was partly luck. The forced scores are the better evidence: 7.7 and 8.0, where 300 displaced copies reach 2.4 and 3.1. Light 0.37 +- 0.04 e/s in S7, 0.32 +- 0.04 in S88, not measured in S61. The place in S88 is off by 0.4 px, not the 1.1 px of the table: prediction and search use slightly different mid-times.
+- **A3.** The forced score in S59 was seen before I had a rule for it. The planted V 21.25 came from the mean depth of S19 1-4, which is 0.6 mag off at the place of A3.
+- **A5.** By the letter this is a miss that counts against it in S61 (6.46, limit 6.5; 91% of the planted objects pass). But a blind peak is 0.2 px from the place, and the forced score passes the rule written before (over 5, over all copies). Its light in S61 is lower than in S7 by an amount I did not measure; the noise at that place is 30% above normal.
+
+## Peaks of the C list: boxes with nothing in them
+- **C48, C49, C47** (100, 100 and 91% of the orbits on the CCD): nothing, and 95 to 100% of the planted objects are found. This counts against them. For all C objects the planted brightness comes from the mean depth and can be wrong by 0.6 mag.
+- **C36:** two CCDs with 41 and 44% of its orbits, nothing, 94% found: counts against it.
+- **C34:** S28 1-2 (100%) and S1 1-2 (62%), nothing over 6.5, 89 and 80% found: counts against it.
+- **C15: the miss in S11 1-4 says nothing.** Only 22 of 64 planted objects are found there. `OBJECTS.md` says that this field "counts against it"; that should be taken back.
+- **A23** in S29 1-1: the same peak as before (now z 6.8). Only 15 of 64 planted objects as faint as A23 are found, so this field could neither confirm nor remove it.
+- **S1_308** is missing in S28 1-4 with both floors, where 55 of 64 planted objects are found.
+
+## Known answers
+- **S19 1-2, repeated exactly:** 42 and 33 of 46; z 7.5 to 8.5: 39 and 34 of 41; reversed places over 6.5: 24 and 21; over 7.5: 1 and 1. All 13 forward and 11 reversed peaks of the list on file came back.
+- **2003 UP292 in S19 1-4:** @@UP@@
+- Low-weight peaks: with floor 5.0 a forward "peak" of z 7.5 appears in S58 at (1610, 1715) with almost no data behind it (1% of the normal weight). It passes the cuts. A least weight after the refinement would remove such cases; not tested.
+
+## Forced score with the "fixed" template (task 4)
+Written anew from the text; the original code is not in the repository. It returns the planted light within 5% (that only shows that it agrees with its own model). @@GAIN@@ So I do not confirm the +0.29 and +0.41 mag. Those are averages over 1 to 3 px/day; most of my objects move at 3 to 5 px/day, so this is not a test of the slowest ones. Only the 20 best peaks of each strip were scored again, not the 50 of every field.
+
+## V - T of known objects (task 5)
+@@VT@@
+The first way (`refloor/colour.py`, from the S/N in the saved lists of all branches) gives 0.92 +- 0.03 (slow, 119 sightings, scatter 0.28) and 1.03 +- 0.03 (fast, 47, scatter 0.16). It is biased: recovered objects lie in the better places of a field. **The second way is the one to use for the slow range.** 0.65 is too small for these objects: a depth quoted with 0.65 is about 0.3 to 0.4 mag too bright in V. The fast range was not measured in the second way.
+
+## For the linking desk
+`results/part-refloor/PEAKS-FLOOR5.csv`: every peak over 6.5 after cuts, forward and reversed, with `in_floor6_list`. The files `*_slow_floor5.json` hold both lists. Their names do not match the pattern that the desk collects, on purpose, so that the floors are not mixed. New over 6.5 with floor 5.0 only:
+
+@@NEW@@
+
+## Not done
+@@NOTDONE@@
+- Predicted speeds are taken over one day at mid-sector, found ones over the whole sector. They can differ by 0.3 px/day from TESS's own motion, inside the limit of 0.5.
+- The scaling with first-sector light uses the distance from TESS only and does not carry the 10% error of the light.
+- For the first two strips (S59, S61) the light was not measured.
