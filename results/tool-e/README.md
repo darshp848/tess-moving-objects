@@ -2,7 +2,7 @@
 
 **Blind test, Sector 19 camera 1 CCD 2.** All 64 tiles, 6 to 18 px/day, forward only, 2 h bins, 0.16 px/day step. The peak list was committed before the JPL track was opened. The highest peak was S/N 79.1 at 9.04 px/day, 28 arcsec from the JPL place of (54598) Bienor. The next peak away from Bienor's track was 7.5. That run used a WCS with a fault (see `NOTE-FOR-LEAD-wcs-bug.md`), which explains most of the offset. It is fixed now; the blind search has not been repeated on the fixed code yet.
 
-**Correction, 09:35 UTC.** The first version of this page gave S/N 8.2 for the peak at x 1840, y 1507. That number was not divided by the measured spread of random tracks nearby (1.23), as the lead's `z` is. On the same scale as the lead's it is **6.7**. `check.py` now gives the divided value as `sn`.
+**Correction, 09:28 UTC.** The first version of this page gave S/N 8.2 for the peak at x 1840, y 1507. That number was not divided by the measured spread of random tracks nearby (1.23), as the lead's `z` is. On the same scale as the lead's it is **6.7**. `check.py` now gives the divided value as `sn`.
 
 **Peaks from the lead's list, Sector 19 camera 1 CCD 1**, checked with the fixed WCS near the lead's position only (not blind). Lead values are from `results/gates/s0019_1_1_fast.txt` (first version of the lead's code).
 
