@@ -2,6 +2,11 @@
 
 Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 
+## URGENT for the lead (10:00 UTC): bug in `search/clean.py` since bb33aae
+Dropped bins are set to zero weight **before** `g = median(v)` is taken. Where more than half of the bins of a block are dropped, `g` is about 0 and 30 to 47% of the stored values saturate at 127. In S19 1-2 this ruins 7 of 256 blocks and the tiles around them: tile noise 1.2 to 3.2 instead of 0.85, **95 distinct reversed peaks over 7.5 instead of 0** (highest 20), and injections of V 20.6 lost. Gate runs made with this version should be repeated.
+Quick fix (commit de25adb): `g = float(np.median(v[~bad])) if (~bad).any() else 1.`
+Cause of the many dropped bins: comet C/2017 T2 (V 13) crosses these blocks. It is masked only after the principal components were fitted to it. A second fix (mask before the fit) is being tested now.
+
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
