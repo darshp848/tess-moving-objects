@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 16:18 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 16:19 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -39,6 +39,7 @@ Updated 16:18 UTC. Running part C, last to first in each group, on commit 35ee0c
 - S6 1-1: six known objects found blind (z 8.1 to 15.3). Unmatched: fast (661, 1825) z 8.1, steady and point-like, ZTF check started 16:15 UTC; slow (622, 1526) z 8.0, gains most of its S/N late and beside a dark patch: weak.
 - S20 1-4: separate code gives 2.7 and 3.8 for the two residue peaks and 4.5 for (487, 1692): none supported.
 - S11 1-1: Dziewanna z 47 and 2010 EL139 z 15.7 found blind.
+- **S11 1-4 / S37 1-2, state 16:25 UTC: linked candidate; worker E does not use "confirmed from the ground" yet.** Both TESS tracks fit one orbit (chi2 2.9 for 36 numbers; q 16.73 au, e 0.999, i 151.4 deg, r 17.5 and 18.6 au; flux ratio 0.70, predicted 0.77). 2 of 60 randomly placed tracks also fit, so the fit alone is not selective; the S/N of 27 and 23 carries the weight. DECam: four nights on the orbit pass one rule (summed S/N 11.1, 300 shifted copies at most 7.6), but the search for a star-like source failed, and both tests on images not used in the fit failed. The light is spread out, as for a distant comet. No match in the lists checked. Details: `results/followup/s0011_973_1832.md`.
 
 
 ## Fields
@@ -64,9 +65,10 @@ Counts are forward/reversed at z 6.5, 7.0 and **7.5** after cuts. Depth is the m
 | 0007_1_2 | 69/47, 7/2, **2/0** | Thereus V 20.2 z 35.0 | 39 | 12/9, 6/1, **5/0** | 2026 AW33 V 21.7 z 11.6; 2014 WY535 V 21.8 z 13.1; 2026 EK122 V 22.0 z 8.2; 2012 UE185 V 22.1 z 10.6 | 34 |
 | 0011_1_1 | 69/48, 6/8, **0/0** | - | 33 | 15/4, 3/1, **2/1** | Dziewanna V 19.7 z 47.1; 2010 EL139 V 21.2 z 15.7 | 25 |
 | 0006_1_1 | 59/53, 6/6, **1/1** | 2010 TH V 22.0 z 6.8 | 33 | 15/16, 7/3, **7/0** | 2010 WN75 V 21.6 z 15.3; 2012 VB116 V 22.0 z 8.9; 2014 WC510 V 22.1 z 8.1; 2014 WU509 V 22.1 z 9.8; 2012 YF12 V 22.3 z 10.5; 2012 XW159 V 22.5 z 9.0 | 24 |
-| 0010_1_2 | 81/46, 8/0, **3/0** | - | 39 | not done |
+| 0010_1_2 | 81/46, 8/0, **3/0** | - | 39 | 7/1, 3/0, **1/0** | - | 29 |
+| 0008_1_2 | not done | not done |
 
-Totals at z >= 7.5, known objects included: fast 51 forward, 4 reversed; slow 58 forward, 6 reversed.
+Totals at z >= 7.5, known objects included: fast 51 forward, 4 reversed; slow 59 forward, 6 reversed.
 
 ## Forward peaks at z >= 7.5 with no match in `search/known.py`
 One sector each: these are peaks, nothing more. Tool D includes 3,152 recently reported orbits (rebuilt here 12:45 UTC) for fields checked after that time. "E stack" is the S/N from my separate code and whether it passes the rule fixed at 10:13 UTC (calibrated on fast tracks only).
@@ -122,3 +124,4 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0010_1_2 | fast | 1435.2 | 1788.0 | 1582.56 | -12.32 | -2.64 | 8.7 | 9.9 | not run | not run |
 | 0010_1_2 | fast | 1476.7 | 1239.0 | 1582.56 | -17.91 | -0.80 | 4.8 | 7.6 | not run | not run |
 | 0010_1_2 | fast | 729.0 | 896.3 | 1582.56 | -17.23 | -0.42 | 4.4 | 7.5 | not run | not run |
+| 0010_1_2 | slow | 82.8 | 630.7 | 1582.56 | -1.67 | -0.16 | 89.7 | 7.6 | not run | not run |
