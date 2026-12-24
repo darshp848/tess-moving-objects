@@ -7,6 +7,7 @@ if not so.exists() or so.stat().st_mtime < (H / 'stack.c').stat().st_mtime:
 L = ctypes.CDLL(str(so)); P = ctypes.c_void_p; I = ctypes.c_int; F = ctypes.c_float
 L.corr.argtypes = [P, I, I, I, P, I, P]
 L.search.argtypes = [P, P, I, I, P, I, P, P, P, P, P, P, P, I, I, I, I, P, P, F, F, F, P, P, P, P]
+L.search2.argtypes = [P, P, I, I, P, I, P, P, P, I, I, I, I, P, P, F, F, F, P, F, P, P, P, P]
 L.direct.argtypes = [P, P, I, I, I, P, P, P, I, F, F, P, P]
 
 
