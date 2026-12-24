@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 17:37 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 17:52 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
