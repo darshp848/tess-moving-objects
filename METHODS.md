@@ -8,6 +8,8 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 11 | Check of the PRF width on 242 real stars (S19 1-2) | model right to 1% (median factor 0.991, by place 0.96 to 1.00) | - | 4 s | completeness is not inflated by the PRF |
+| 7b | Wrong PRF width; rotating sources | width x0.85: +0.17 mag, x1.15: -0.16, x1.3: -0.31. Rotation 0.3 and 0.8 mag peak to peak, 5 to 16 h: below 0.01 mag | - | - | no change needed |
 | 7a | Injections with orbits the search was not built for | retrograde 139/149 found (93 +- 2%), high radial speed 149/149, normal 197/200 (98.5 +- 0.9%), V 20.5 to 21.5 | - | - | no change needed. Name the small retrograde loss in the report |
 | 6 | Negative-flux null beside the reversed null | none | disagrees: negative reversed 294 over 6.5 and 9 over 7.5, normal reversed 60 and 0 | doubles the search | **drop** |
 | 8 | **Second epoch: pair Sector n with n+27, not n+26, and test two or three CCDs** | share of a field's fast objects seen again: same CCD 26 sectors later 0% (median); best CCD 31%, best two 52%. Slow objects: 70% and 90% | more pairs to test | geometry only | **adopt**: use `methods/second_epoch.csv` to order the fields |
@@ -24,6 +26,9 @@ Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
 **Test 3, rounding and grid step** (written 08:40). First by calculation: for random orbits, the share of the ideal S/N that the best grid track keeps, using the real shift tables. Then by blind recovery. Keep a scheme if it recovers more at equal running time and an equal number of reversed peaks.
 
 **Test 4, star subtraction** (written 09:00, idea from the Fable adviser and test 2). 1500 injections of V 21.0 before subtraction, four strips of 128 rows. Vary the spline knots (now 1 day), the number of principal components (now 32), and shrink the spline part per pixel instead of removing it whole. Keep a variant if the median S/N rises by more than 3 sigma with no more noise beyond 4 sigma; then confirm with a blind search and reversed counts before saying "adopt".
+
+## 7b and 11. PRF width and rotation
+The same 1500 orbits at V 21.0, injected with a wider or narrower PRF. The true-track S/N falls about 1% for each 1% of extra width, because the light is spread over more noisy pixels. So the MAST model matters. Test on real stars: 282 isolated, unsaturated stars in one frame, model fitted with a free width. 242 good fits, median factor 0.991, middle half 0.966 to 1.006; 0.96 to 0.97 near the left middle and top. The error on the completeness is therefore under about 0.04 mag, and on the safe side. One frame of one field was tested, so pointing drift inside a bin is not included. Rotation (two maxima per turn) does not matter at a fixed mean flux.
 
 ## 7a. Orbits outside the assumptions
 S19 1-2, current version, blind, z >= 7.5 after cuts, tracks at least 70% on the chip. 200 normal orbits; 150 that move west around the Sun; 150 with a radial speed of 0.6 to 1.0 times escape speed (the search assumes zero). All at 6 to 18 px/day.
