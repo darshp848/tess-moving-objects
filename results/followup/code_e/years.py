@@ -30,7 +30,7 @@ def thin(rows, n=8):
 def sample(F, use, steps=240, seed=1):
     """Ensemble sampling of z^2/2 with a wide prior from the last stage. Returns walkers of the second half and their S/N."""
     rng = np.random.default_rng(seed); keep = []; kz = []
-    def lp(X): a, b = F.sums(X, use); z = a.sum(0) / np.sqrt(np.maximum(b.sum(0), 1e-9)); return np.maximum(z, 0)**2 / 2 - .045 * (X**2).sum(1), z
+    def lp(X): a, b = F.sums(X, use); z = a.sum(0) / np.sqrt(np.maximum(b.sum(0), 1e-9)); e = orbit.pack(F.fr, F.mu + X @ F.L.T, np.zeros(len(X)))['el']['e']; return np.where(e < 1, np.maximum(z, 0)**2 / 2 - .045 * (X**2).sum(1), -1e6), z      # bound orbits only (added 12:49 UTC, after p1)
     X = rng.normal(size=(6000, 6)) * 1.6; l, z = [np.concatenate(v) for v in zip(*[lp(X[k:k + 1000]) for k in range(0, 6000, 1000)])]; k = np.argsort(-l)[:96]; X, l, z = X[k], l[k], z[k]
     for s in range(steps):
         for a, b in ((slice(0, 48), slice(48, None)), (slice(48, None), slice(0, 48))):

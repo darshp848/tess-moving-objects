@@ -4,7 +4,7 @@ from known_place import get
 from scipy.ndimage import maximum_filter
 import archives as A
 def place(k, obs, mjd):
-    if obs: p0, ch, el, g, C, r = get(k, obs); P, S = F.places(k, g, p0, C, [mjd]); return *P[0], P[0][0][0], P[0][1][0]
+    if obs: import nbody; P = nbody.where(nbody.nfit(k, obs), [mjd])[0]; return *P[0], P[0][0][0], P[0][1][0]
     import pickle, cloud as c
     P = c.places(pickle.load(open(l.D + k + '.pkl', 'rb'))[0], [mjd + 2400000.5 + 69.184 / 86400], l.site)[0]; return *P, np.median(P[0]), np.median(P[1])
 def test(k, obs, im, mjd, png=None, extra=None):
@@ -23,12 +23,13 @@ def test(k, obs, im, mjd, png=None, extra=None):
             iu, iz = int(round(u)), int(round(z)); yy, xx = np.mgrid[iz - 3:iz + 4, iu - 3:iu + 4]; m = np.hypot(xx - u, yy - z) < 2.3
             if not b2[iz - 3:iz + 4, iu - 3:iu + 4][m].any(): q[3].append(float(g2[iz - 3:iz + 4, iu - 3:iu + 4][m].max()))
     T = [(q[0], q[1], q[2], max(q[3]) if q[3] else np.nan, len(q[3]), q[4], q[5]) for q in T]
-    chi = lambda q, o=(0, 0): np.array([q[0] - o[0], q[1] - o[1]]) @ iv @ np.array([q[0] - o[0], q[1] - o[1]]); tr = [q for q in T if q[4] >= 2 and q[3] < 3.5]; rng = np.random.default_rng(1); n = cn = 0; h = half * .262 * .9
-    while n < 50:
+    chi = lambda q, o=(0, 0): np.array([q[0] - o[0], q[1] - o[1]]) @ iv @ np.array([q[0] - o[0], q[1] - o[1]]); tr = [q for q in T if q[4] >= 2 and q[3] < 3.5]; rng = np.random.default_rng(1); n = cn = 0; h = half * .262 * .9; A95 = np.pi * 5.99 * w[0] * w[1]; print('  chance sources of this kind expected in the ellipse %.2f' % (len(tr) * A95 / (2 * half * .262)**2))
+    for _ in range(3000):
+        if n == 50: break
         o = rng.uniform(-h, h, 2)
         if chi(o) < 20: continue
         n += 1; cn += any(chi(q, o) < 5.99 for q in tr)
-    print('  star sigma %.2f px, other-night images %d, peaks S/N>=5 %d, absent on other nights %d, shifted places that pass %d/50' % (sig, no, len(T), len(tr), cn))
+    print('  star sigma %.2f px, other-night images %d, peaks S/N>=5 %d, absent on other nights %d, shifted places that pass %d/%d' % (sig, no, len(T), len(tr), cn, n))
     for q in [q for q in sorted(T, key=chi) if chi(q) < 5.99 and not q[3] > 6][:9]: print('    E %.2f N %.2f chi2 %.1f S/N %.1f other nights max %.1f of %d  RA %.6f Dec %.6f' % (q[0], q[1], chi(q), *q[2:]), 'PASS' if chi(q) < 5.99 and q[4] >= 2 and q[3] < 3.5 else '')
     b = [q for q in sorted(tr, key=chi) if chi(q) < 5.99]
     if b:
