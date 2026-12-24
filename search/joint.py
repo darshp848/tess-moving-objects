@@ -37,8 +37,9 @@ def posterior(Fs, hits, S1, n=1000, walkers=64, steps=1500, seed=0, log=print):
         d = np.exp(p[:, 4]); X, V = M.state(p); r = np.linalg.norm(X, axis=1); ve = np.sqrt(2 * orbit.GM / r); ok = (d > orbit.DMIN) & (d < orbit.DMAX) & ((V * V).sum(1) < ve**2) & (np.abs(p[:, :2]).max(1) < .003); z = np.zeros((len(p), 1 + len(far))); out = np.full(len(p), -np.inf)
         if ok.any():
             z[ok, 0] = orbit.zscore(Fs[0], M.path(p[ok]), n1)
-            for j, f in enumerate(far): z[ok, j + 1] = orbit.zscore(f.F, f.path(p[ok]), f.norm)
-            out[ok] = (np.maximum(z[ok], 0)**2 / 2).sum(1) + 3 * np.log(d[ok] / ve[ok])
+            for j, f in enumerate(far):
+                Q, X = f.path(p[ok], True); g = np.hypot(*(X[:, len(f.tn) // 2] - [hits[j + 1]['x'], hits[j + 1]['y']]).T) < 5; z[ok, j + 1] = np.where(g, orbit.zscore(f.F, Q, f.norm), -99.)       # stay on the given peak
+            out[ok] = (np.maximum(z[ok], 0)**2 / 2).sum(1) + 3 * np.log(d[ok] / ve[ok]); out[(z < -50).any(1)] = -np.inf
         return out, z
     # starts: orbits of the first posterior that pass near the other peaks
     ch = S1['chain']; pick = []
