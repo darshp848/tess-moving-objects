@@ -28,7 +28,7 @@ def image(chip):
         else: return None
     f = fits.open(fn); return f
 def gaia(x):
-    fn = W + 'gaia_' + x['chip'] + '.csv'
+    fn = W + 'gaia_' + x.get('tag', '') + x['chip'] + '.csv'
     if not os.path.exists(fn):
         c = np.cos(np.radians(x['dec_pred'])); h = 0.12
         q = ("select source_id,ra,dec,pmra,pmdec,phot_g_mean_mag from gaiadr3.gaia_source where ra between %.5f and %.5f "
@@ -42,7 +42,7 @@ def gaia(x):
     g = np.genfromtxt(fn, delimiter=',', names=True)
     return g
 def lscat(x):
-    fn = W + 'ls_' + x['chip'] + '.fits'
+    fn = W + 'ls_' + x.get('tag', '') + x['chip'] + '.fits'
     if not os.path.exists(fn):
         c = np.cos(np.radians(x['dec_pred'])); h = 0.05
         r = get('https://www.legacysurvey.org/viewer/ls-dr10/cat.fits?ralo=%.5f&rahi=%.5f&declo=%.5f&dechi=%.5f' % (x['ra_pred'] - h / c, x['ra_pred'] + h / c, x['dec_pred'] - h, x['dec_pred'] + h))
@@ -109,7 +109,7 @@ def run(x):
     rr = int(np.ceil(R)); fy, fx = np.mgrid[-rr:rr + 1, -rr:rr + 1]; mf = maximum_filter(sn, footprint=np.hypot(fx, fy) <= R)
     far = d > 4 * R
     out.update(peak_sn=pk, chance_frac=float(np.mean(mf[far] >= pk)), bad_near=int(bad[k].sum()), sky_rms_pix=float(1.4826 * np.median(np.abs(cu[~bad]))))
-    np.save(W + 'stamp_' + x['chip'] + '.npy', a[iy - 30:iy + 31, ix - 30:ix + 31]) if (iy > 30 and ix > 30) else None
+    np.save(W + 'stamp_' + x.get('tag', '') + x['chip'] + '.npy', a[iy - 30:iy + 31, ix - 30:ix + 31]) if (iy > 30 and ix > 30) else None
     r = gfit(a, pxk, pyk, s0=sg); r2 = gfit(a, pxk, pyk, sig=sg)
     if r is None or r2 is None: out['fail'] = 'fit failed at peak'; return out
     mx, my = r2[0], r2[1]                             # fixed-width fit gives the position

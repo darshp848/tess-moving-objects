@@ -1,5 +1,5 @@
 """s21_joint.py OUT : ZTF season S/N surface, TESS track and single Bok and Mosaic-3 positions in one orbit; prediction for the other images."""
-import s21_zfit as Z; from s21_zfit import *; import s21_pl as pl
+import s21_zfit as Z; from s21_zfit import *
 from scipy.optimize import least_squares
 POS=json.load(open(W+'pos.json'))       # list of [image, mjd mid, ra, dec, sigma arcsec]
 def ground(P,pos,wide=0.):

@@ -22,3 +22,6 @@ RULE 2, written before any image at that place was loaded: ZTF difference images
  errors 5 arcsec and 0.8 arcsec/day. Same code. Pass p < 0.01 and S/N >= 5. Test if r 22.4 is found in half of the cases. If it passes, one orbit for both sectors and ZTF
  is fitted and must predict Bok images of 2016 to 2018. If it fails, the S21 link is dropped.
  17:29 UTC: a first run took the wrong S21 peak (1440, 1291), because the saved list holds only z 6.5 and more. It was stopped, no result seen. Run again with the right one.
+
+2026-12-24 17:36 UTC. RESULT 2: FAILS. 111 images of January to March 2020 along the S21 track: S/N 5.95, 168 controls median 6.1, highest 7.5, p 0.68. Artificial r 22.4 found in 100%.
+ The S21 peak of z 5.7 is not a real object of this brightness, so the link is dropped. No Bok image was tested.
