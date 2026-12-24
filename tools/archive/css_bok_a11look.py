@@ -1,0 +1,13 @@
+"""A11 in the Bok images of 2025-01-23: depth, pixels at the place, and a wide map of the moving sum (after the fact, a look only). python css_bok_a11look.py PICTURE.png"""
+import json, sys, numpy as np, css; import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+V = [v for v in json.load(open('../../results/archive/a11_catch.json'))['images'] if 'bok' in v['source']]; M = css.loadall(V, V[0]['ra'], V[0]['dec']); g = np.arange(-20, 20.01, .5); GX, GY = np.meshgrid(g, g); num = den = 0; nf = df = 0
+for m in M:
+    v = min(V, key=lambda q: abs(q['jd_mid'] - m.jd)); x, y = m.w.all_world2pix(v['ra'], v['dec'], 0); i, j = int(x), int(y); a = m.a[j - 40:j + 41, i - 40:i + 41]; print(m.name[-9:-5], 'zp %.2f m5 %.2f fwhm %.2f stars %d' % (m.zp, m.m5, m.p[0] * m.scale, m.nst), 'pixels at place: zero share %.2f' % (m.a[j - 3:j + 4, i - 3:i + 4] <= 0).mean(), 'median %.0f' % np.median(a), 'edge', i, j, m.a.shape, 'tie', np.round(np.array(m.tie) * m.scale, 3))
+    f, s = m.flux(*css.off(v['ra'], v['dec'], GX.ravel(), GY.ravel())); num = num + f / s ** 2; den = den + 1 / s ** 2
+sn = (num / np.sqrt(den)).reshape(GX.shape); fl = (num / den).reshape(GX.shape); print('error of the sum in units of G 22: %.3f, so G 22.2 gives S/N %.1f, G 22.5 %.1f, G 23 %.1f' % (1 / np.sqrt(np.median(den)), 10 ** (-.4 * .2) * np.sqrt(np.median(den)), 10 ** (-.4 * .5) * np.sqrt(np.median(den)), 10 ** (-.4) * np.sqrt(np.median(den))))
+o = np.argsort(-sn.ravel())[:400]; L = []
+for k in o:
+    if sn.ravel()[k] < 4: break
+    if all(np.hypot(GX.ravel()[k] - q[0], GY.ravel()[k] - q[1]) > 3 for q in L): L.append((GX.ravel()[k], GY.ravel()[k], round(float(sn.ravel()[k]), 1), round(22 - 2.5 * np.log10(fl.ravel()[k]), 1)))
+print('peaks within 20 arcsec (E, N, S/N, G):', [tuple(float(x) for x in q) for q in L]); G = M[0].G; d = np.hypot((G[:, 0] - V[0]['ra']) * np.cos(np.radians(V[0]['dec'])), G[:, 1] - V[0]['dec']) * 3600; print('Gaia stars within 25 arcsec', [(round(float(d[k]), 1), round(float(G[k, 4]), 1)) for k in np.where(d < 25)[0]])
+fig, ax = plt.subplots(1, 2, figsize=(9, 4.4)); ax[0].imshow(sn, origin='lower', extent=[-20.25, 20.25, -20.25, 20.25], vmin=-4, vmax=10, cmap='gray'); ax[0].plot(0, 0, 'r+'); ax[0].set_title('moving sum, S/N'); m = M[0]; v = V[0]; x, y = m.w.all_world2pix(v['ra'], v['dec'], 0); i, j = int(x), int(y); ax[1].imshow(m.a[j - 40:j + 41, i - 40:i + 41], origin='lower', cmap='gray', vmin=np.percentile(m.a[j - 40:j + 41, i - 40:i + 41], 2), vmax=np.percentile(m.a[j - 40:j + 41, i - 40:i + 41], 99)); ax[1].plot(40, 40, 'r+'); fig.savefig(sys.argv[1], dpi=75)

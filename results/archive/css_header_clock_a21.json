@@ -1,0 +1,29 @@
+[
+{
+"object": "a21",
+"night": "2022-12-19",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": -0.0,
+"sidereal_used_minus_header_s": 16.5,
+"date_obs": "2022-12-19",
+"date_agrees": true
+},
+{
+"object": "a21",
+"night": "2023-01-14",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.3,
+"date_obs": "2023-01-14",
+"date_agrees": true
+},
+{
+"object": "a21",
+"night": "2024-03-22",
+"source": "catalina_lemmon",
+"used_minus_MJD_s": 0.0,
+"sidereal_used_minus_header_s": 16.5,
+"date_obs": "2024-03-22",
+"date_agrees": true
+}
+]
