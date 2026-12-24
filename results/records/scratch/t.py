@@ -1,0 +1,6 @@
+import pandas as pd; pd.set_option('display.width',260,'display.max_columns',40)
+d=pd.read_csv('/home/user/tess-moving-objects/FIELDS_ALL.csv'); print(len(d),d.isna().sum()[lambda s:s>0].to_dict())
+c='sector cam ccd ra dec ecl_lat min_abs_ecl_lat gal_lat elong n_ffic star_dens_G15 retro_7 retro_10 retro_15 retro_22 mb_min mb_max hilda_4.0 trojan_5.2 known_mb known_hilda known_trojan known_far score rank'.split()
+print(d.sort_values('rank')[c].head(25).to_string()); print(d[((d.sector==19)&(d.cam==1))|((d.sector==23)&(d.cam==1)&(d.ccd==2))][c].to_string())
+print(d.describe()[['elong','n_ffic','scale','retro_7','retro_10','retro_15','retro_22','mb_2.2','mb_3.3','mb_min','hilda_4.0','trojan_5.2','known_mb','known_hilda','known_trojan','known_far']].to_string())
+print(d.groupby('cam')[['ecl_lat','elong','known_mb','known_hilda','known_trojan','known_far']].agg(['min','max']).to_string()); print(d.groupby('sector').n_ffic.agg(['min','max']).T.to_string())

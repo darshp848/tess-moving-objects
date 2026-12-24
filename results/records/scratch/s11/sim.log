@@ -1,0 +1,11 @@
+sim1.fits mjd 58261.20768 stars tied 146 rms arcsec [0.04 0.03] votes (138, 3) zero point stars 78 sky 25.25 sigma of A 0.043 valid True
+sim2.fits mjd 58261.20874 stars tied 146 rms arcsec [0.05 0.04] votes (133, 3) zero point stars 78 sky 25.26 sigma of A 0.044 valid True
+expected S/N at A 0.27: 8.8 -> depth counts
+reading 1, orbit named in rule 12 | S/N 10.1 | copies 2000 median 1.5 99% 5.0 | p 0.0005 | injected at A 0.27 found 0.80 | calibration valid True
+   A 0.31 +- 0.03 per frame [(0.32, 0.04), (0.3, 0.04)] place in frame 1 218.24375 -29.08668 from region centre 0.4 -0.1
+reading 2, orbit without the February places | S/N 10.1 | copies 2000 median 1.3 99% 4.5 | p 0.0005 | injected at A 0.27 found 0.90 | calibration valid True
+   A 0.31 +- 0.03 per frame [(0.32, 0.04), (0.3, 0.04)] place in frame 1 218.24373 -29.0867 from region centre 0.3 -0.1
+
+real	0m37.540s
+user	0m32.033s
+sys	0m3.037s

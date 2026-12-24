@@ -1,0 +1,28 @@
+== c4d_160229_070500 z 80.0 pred 193.63677 25.06064 cov [[0.7, -0.3], [-0.3, 0.2]] exposures listed 11 this one []
+== c4d_170316_070319 z 195.0 pred 194.73078 24.70938 cov [[0.2, -0.1], [-0.1, 0.1]] exposures listed 13 this one [('decam-630796-N5', 'c4d_170316_070319')]
+  other nights 12 peaks S/N>=5: 14 transient: 4 in 95% ellipse (area 2 sq arcsec): 1; shifted places passing: 0/50
+    E -0.3 N 0.1 chi2 0.5 S/N 13.7, others max 2.4 of 12, RA 194.73069 Dec 24.70939
+    E -28.4 N 13.6 chi2 4343.4 S/N 17.1, others max 1.5 of 12, RA 194.72210 Dec 24.71316
+    E -3.1 N 20.4 chi2 7012.2 S/N 319.4, others max 1.6 of 12, RA 194.72984 Dec 24.71503
+    E -20.1 N -17.0 chi2 13698.9 S/N 25.5, others max 1.7 of 12, RA 194.72463 Dec 24.70465
+    all sources inside: [(np.float64(-0.3), np.float64(0.1), np.float64(13.7), np.float64(2.4))]
+== c4d_170328_051413 g 100.0 pred 194.49895 24.81992 cov [[0.2, -0.1], [-0.1, 0.1]] exposures listed 19 this one [('decam-634470-N14', 'c4d_170328_051413')]
+  other nights 18 peaks S/N>=5: 7 transient: 1 in 95% ellipse (area 2 sq arcsec): 0; shifted places passing: 0/50
+    E 38.5 N 4.9 chi2 14381.8 S/N 110.1, others max 1.9 of 17, RA 194.51072 Dec 24.82130
+    all sources inside: [(np.float64(-0.1), np.float64(0.3), np.float64(10.1), np.float64(25.9))]
+== c4d_170329_050743 r 54.0 pred 194.47902 24.82799 cov [[0.2, -0.1], [-0.1, 0.1]] exposures listed 14 this one []
+== c4d_170329_051349 g 108.0 pred 194.47893 24.82803 cov [[0.2, -0.1], [-0.1, 0.1]] exposures listed 14 this one [('decam-634867-N6', 'c4d_170329_051349')]
+  other nights 12 peaks S/N>=5: 17 transient: 3 in 95% ellipse (area 2 sq arcsec): 1; shifted places passing: 0/50
+    E 0.1 N -0.0 chi2 0.0 S/N 7.1, others max 1.4 of 12, RA 194.47895 Dec 24.82802
+    E 4.0 N 33.1 chi2 22803.5 S/N 80.7, others max 2.6 of 11, RA 194.48016 Dec 24.83723
+    E 12.4 N 36.2 chi2 32714.8 S/N 283.2, others max 1.8 of 10, RA 194.48274 Dec 24.83809
+    all sources inside: [(np.float64(0.1), np.float64(-0.0), np.float64(7.1), np.float64(1.4))]
+== c4d_170329_051504 r 46.0 pred 194.47891 24.82803 cov [[0.2, -0.1], [-0.1, 0.1]] exposures listed 14 this one [('decam-634868-N6', 'c4d_170329_051504')]
+  other nights 12 peaks S/N>=5: 10 transient: 2 in 95% ellipse (area 2 sq arcsec): 1; shifted places passing: 0/50
+    E -0.3 N 0.1 chi2 0.5 S/N 12.3, others max 1.4 of 12, RA 194.47881 Dec 24.82807
+    E 3.3 N 23.8 chi2 11924.8 S/N 7.9, others max 1.6 of 11, RA 194.47991 Dec 24.83464
+    all sources inside: [(np.float64(-0.3), np.float64(0.1), np.float64(12.3), np.float64(1.4))]
+== c4d_170522_013310 g 139.0 pred 193.51079 24.93193 cov [[0.4, -0.1], [-0.1, 0.1]] exposures listed 15 this one [('decam-650116-S3', 'c4d_170522_013310')]
+  other nights 14 peaks S/N>=5: 17 transient: 1 in 95% ellipse (area 3 sq arcsec): 1; shifted places passing: 0/50
+    E -0.3 N 0.1 chi2 0.2 S/N 7.6, others max 2.1 of 13, RA 193.51070 Dec 24.93196
+    all sources inside: [(np.float64(-0.3), np.float64(0.1), np.float64(7.6), np.float64(2.1))]

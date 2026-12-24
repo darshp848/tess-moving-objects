@@ -1,0 +1,18 @@
+  26400 of 26400 single-sector orbits pass within 4 px of the other peaks, 1 s
+  step 100 acceptance 0.46 median z [25.57 23.32] 11 s
+  step 200 acceptance 0.45 median z [25.59 23.31] 20 s
+  step 300 acceptance 0.45 median z [25.57 23.32] 30 s
+  step 400 acceptance 0.45 median z [25.59 23.33] 38 s
+  step 500 acceptance 0.45 median z [25.56 23.32] 46 s
+  step 600 acceptance 0.45 median z [25.57 23.33] 53 s
+  step 700 acceptance 0.45 median z [25.57 23.33] 61 s
+  step 800 acceptance 0.45 median z [25.58 23.32] 69 s
+  step 900 acceptance 0.45 median z [25.57 23.32] 78 s
+  step 1000 acceptance 0.45 median z [25.58 23.32] 86 s
+  step 1100 acceptance 0.45 median z [25.58 23.33] 94 s
+  step 1200 acceptance 0.45 median z [25.58 23.33] 102 s
+  step 1300 acceptance 0.45 median z [25.58 23.31] 110 s
+{"a": [-36707.9583, -7521.0983, -3048.1835, -1636.7575, 34276.0921], "e": [0.997, 1.0008, 1.0045, 1.0079, 1.0114], "i": [151.3978, 151.3998, 151.4019, 151.4044, 151.4066], "q": [16.6642, 16.6796, 16.6968, 16.7151, 16.7318], "node": [70.3211, 70.3242, 70.3276, 70.3312, 70.3344], "peri": [188.5623, 188.7354, 188.9294, 189.1423, 189.3355], "r": [17.4931, 17.4988, 17.5054, 17.5123, 17.5189], "delta": [16.5274, 16.5332, 16.5397, 16.5467, 16.5533], "retrograde": 1.0, "z_best": [25.62, 23.37], "z_median": [25.58, 23.32], "autocorr": [49, 49, 48, 44, 45, 47], "acceptance": 0.45, "start_orbits": 26400}
+1/a [-0.00068468 -0.00026717  0.00017777]
+radial speed km/s [2.1235095  2.16853377 2.20940493]
+share bound 0.11821949900883041 best lnL bound 600.5225961262367 unbound 601.3472364441877

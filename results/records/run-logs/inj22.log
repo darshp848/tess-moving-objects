@@ -1,0 +1,48 @@
+118s search fast_inj tiles 64/64 top {1: 15.5}
+V from  to     n  found | n and found with at least 70% of the time on the CCD | any peak at 6 or more
+20.50 20.75   44  0.95 |   41 0.95 | 1.00
+20.75 21.00   39  1.00 |   37 1.00 | 1.00
+21.00 21.25   32  0.97 |   28 0.96 | 0.97
+21.25 21.50   40  0.93 |   39 0.95 | 0.97
+21.50 21.75   41  1.00 |   40 1.00 | 1.00
+21.75 22.00   43  0.72 |   41 0.73 | 0.84
+22.00 22.25   38  0.34 |   33 0.36 | 0.55
+22.25 22.50   42  0.02 |   35 0.03 | 0.17
+22.50 22.75   43  0.02 |   41 0.02 | 0.07
+22.75 23.00   38  0.00 |   30 0.00 | 0.00
+V50 (50% of all), ceiling: all (22.03, 0.97)  tracks on chip 70% or more (22.04, 0.97)
+  6.0 to 10.0 px/day: n 183, V50 21.99, ceiling 0.96
+  10.0 to 14.0 px/day: n 134, V50 22.06, ceiling 0.97
+  14.0 to 18.0 px/day: n 83, V50 22.06, ceiling 1.0
+
+140s search fast_inj tiles 64/64 top {1: 20.4}
+V from  to     n  found | n and found with at least 70% of the time on the CCD | any peak at 6 or more
+20.50 20.75   31  1.00 |   27 1.00 | 1.00
+20.75 21.00   32  0.97 |   27 0.96 | 0.97
+21.00 21.25   34  1.00 |   32 1.00 | 1.00
+21.25 21.50   36  0.94 |   31 0.97 | 1.00
+21.50 21.75   33  0.91 |   31 0.97 | 0.91
+21.75 22.00   34  0.88 |   33 0.91 | 0.94
+V50 (50% of all), ceiling: all (22.43, 0.99)  tracks on chip 70% or more (22.34, 0.99)
+  6.0 to 10.0 px/day: n 21, V50 23.5, ceiling 1.0
+  10.0 to 14.0 px/day: n 115, V50 22.14, ceiling 1.0
+  14.0 to 18.0 px/day: n 64, V50 22.66, ceiling 0.99
+
+14s search slow_inj tiles 64/64 top {1: 19.5}
+V from  to     n  found | n and found with at least 70% of the time on the CCD | any peak at 6 or more
+20.50 20.75   40  0.93 |   40 0.93 | 0.97
+20.75 21.00   32  0.91 |   32 0.91 | 0.97
+21.00 21.25   36  0.89 |   34 0.88 | 0.92
+21.25 21.50   44  0.68 |   43 0.67 | 0.86
+21.50 21.75   44  0.55 |   43 0.56 | 0.66
+21.75 22.00   44  0.16 |   43 0.16 | 0.34
+22.00 22.25   36  0.08 |   36 0.08 | 0.14
+22.25 22.50   52  0.00 |   50 0.00 | 0.04
+22.50 22.75   42  0.00 |   42 0.00 | 0.00
+22.75 23.00   30  0.00 |   30 0.00 | 0.00
+V50 (50% of all), ceiling: all (21.59, 0.93)  tracks on chip 70% or more (21.59, 0.93)
+  1.0 to 2.7 px/day: n 219, V50 21.38, ceiling 0.9
+  2.7 to 4.3 px/day: n 88, V50 21.79, ceiling 1.0
+  4.3 to 6.0 px/day: n 93, V50 21.85, ceiling 1.0
+
+INJEND

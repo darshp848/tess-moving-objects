@@ -1,0 +1,107 @@
+{
+ "rule": "two runs, +-16 d and +-32 d; best S/N within 10 arcsec of the allowed orbits against 168 equal regions nearby; a detection only if p < 0.01 in one run",
+ "16d": {
+  "images": 32,
+  "filters": {
+   "zg": 10,
+   "zr": 22,
+   "zi": 0
+  },
+  "tracks": 7416,
+  "sn": 4.62,
+  "off_median": 5.05,
+  "off_max": 8.2,
+  "p": 0.7278,
+  "offset": [
+   -3,
+   -1
+  ],
+  "r_mag": 22.08,
+  "depth5": 21.98,
+  "dropped": [
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "mostly blank",
+   "mostly blank",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "image depth 22.5 not credible (blank fill or cloud)"
+  ],
+  "injected": {
+   "21.3": {
+    "median_sn": 8.8,
+    "found": 0.64
+   },
+   "21.6": {
+    "median_sn": 7.1,
+    "found": 0.2
+   },
+   "21.9": {
+    "median_sn": 6.0,
+    "found": 0.0
+   },
+   "22.2": {
+    "median_sn": 5.5,
+    "found": 0.0
+   }
+  }
+ },
+ "32d": {
+  "images": 74,
+  "filters": {
+   "zg": 28,
+   "zr": 46,
+   "zi": 0
+  },
+  "tracks": 7476,
+  "sn": 5.8,
+  "off_median": 5.91,
+  "off_max": 7.98,
+  "p": 0.6095,
+  "offset": [
+   -4,
+   6
+  ],
+  "r_mag": 22.22,
+  "depth5": 22.42,
+  "dropped": [
+   "noise scale 2.00",
+   "noise scale 2.05",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2019",
+   "mostly blank",
+   "noise scale 1.62",
+   "image depth 24.0 not credible (blank fill or cloud)",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2020",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2020",
+   "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2020"
+  ],
+  "injected": {
+   "21.3": {
+    "median_sn": 14.7,
+    "found": 1.0
+   },
+   "21.6": {
+    "median_sn": 11.0,
+    "found": 1.0
+   },
+   "21.9": {
+    "median_sn": 8.6,
+    "found": 0.72
+   },
+   "22.2": {
+    "median_sn": 6.6,
+    "found": 0.12
+   }
+  }
+ },
+ "detection": false
+}

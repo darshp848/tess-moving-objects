@@ -1,0 +1,14 @@
+images in the fit 296 days -468 to 464
+random start: best S/N [15.35 14.46 13.54 12.58 11.76]
+  step 40 S/N max 21.74 median 21.54
+  step 80 S/N max 21.76 median 21.64
+  step 120 S/N max 21.76 median 21.66
+  step 160 S/N max 21.75 median 21.64
+  step 200 S/N max 21.76 median 21.66
+  step 240 S/N max 21.75 median 21.64
+elements {'a': '39.187 +- 0.004', 'e': '0.103 +- 0.000', 'i': '16.802 +- 0.000', 'q': '35.147 +- 0.009', 'node': '335.624 +- 0.002', 'peri': '122.664 +- 0.426', 'r': '35.339 +- 0.001'} pull from the TESS median in sigma [ 1.  -2.3 -0.6  0.4 -1.1 -1. ]
+S/N, images, r mag by season {'A': (17.5, 194, 22.44), 'near': (5.6, 17, 22.27), 'B': (11.7, 85, 22.37)} total 21.75
+same orbit moved rigidly, 636 places: max 3.77, sd 0.95
+PREDICTED images 201 days 644 to 1835 spread of the predicted places arcsec 4.12
+  S/N on the fitted orbit 17.04 (exact place 11.43); 200 shifted: median 2.19 max 3.46 p 0.0050
+  by season {'C': (6.1, 29, 22.4), 'D': (10.0, 88, 22.58), 'E': (3.9, 84, 23.57)}

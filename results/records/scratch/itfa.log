@@ -1,0 +1,4 @@
+spread arcsec 2004, 2010, 2015, 2020, 2026 [48, 18, 4, 1, 10]
+ITF observations near the path in RA 11h-14h, Dec 10-40: 170340 within 20 arcsec or the spread: 0
+{'a': np.float64(45.69651607986265), 'e': np.float64(0.1640675615939328), 'i': np.float64(27.877852002954008), 'q': np.float64(38.1987893363989), 'node': np.float64(98.64419618765324), 'peri': np.float64(159.62069095041736), 'r': np.float64(42.1821370140004)}
+MPCORB similar orbits 0

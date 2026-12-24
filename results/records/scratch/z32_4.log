@@ -1,0 +1,45 @@
+{'epoch': 58828.0911, 'a': 11.9266, 'e': 0.5136, 'i': 17.9843, 'node': 349.7724, 'peri': 70.8123, 'M': 5.3709}
+Counter({'ztf': 36})
+ztf 36 Counter({'zr': 23, 'zg': 13}) spread 95% arcsec [5.1, 107.3] mjd [-31.9, -31.9, -31.8, -31.7, -30.8, -30.8, -29.8, -29.8, -28.8, -28.6, -23.8, -22.8, -22.7, -22.6, -13.9, -8.8, -0.9, -0.8, -0.8, 0.1, 0.1, 2.1, 2.2, 3.1, 5.1, 5.1, 5.1, 8.1, 8.3, 9.1, 9.1, 10.1, 18.1, 18.1, 18.1, 18.1]
+pad 188
+loaded 36 failed [] 22 s
+distinct tracks 7470
+ON S/N 6.04 offset arcsec E,N -1 8 mag 22.04 5 sigma limit 22.24 OFF regions 168 max 7.18 median 6.06 p 0.514792899408284
+images used 33 single-image S/N [3.2 3.  2.9 2.6 2.1 2.1 2.  2. ] halves [np.float32(4.83), np.float32(3.64), np.float32(5.21), np.float32(3.4)]
+single images: day, filter, best S/N in region, p, 5-sigma limit (r scale), region arcsec^2
+  -31.86 zg 7.4 p=0.65 lim 19.7 area 57552
+  -31.86 zg 6.3 p=0.91 lim 18.7 area 57552
+  -31.79 zr 8.0 p=0.27 lim 20.6 area 57269
+  -31.68 zr 7.8 p=0.75 lim 20.6 area 56760
+  -30.83 zg 6.3 p=0.66 lim 19.8 area 52007
+  -30.83 zg 7.5 p=0.46 lim 19.4 area 51995
+  -29.85 zr 4.8 p=0.67 lim 20.3 area 46885
+  -29.85 zr 7.8 p=0.57 lim 20.3 area 46885
+  -28.80 zr 6.5 p=0.66 lim 20.0 area 41735
+  -28.59 zg 5.0 p=0.81 lim 19.2 area 40839
+  -23.76 zr 7.2 p=0.10 lim 20.4 area 22524
+  -22.75 zr 7.3 p=0.21 lim 20.9 area 19586
+  -22.74 zr 7.9 p=0.18 lim 20.3 area 19586
+  -22.62 zg 7.3 p=0.39 lim 20.0 area 19195
+  -13.90 zr 3.7 p=0.68 lim 20.8 area 4623
+  -8.83 zr 3.5 p=0.16 lim 20.2 area 1793
+  -0.86 zr 3.6 p=0.27 lim 20.1 area 1172
+  -0.82 zr 2.7 p=0.82 lim 19.9 area 1172
+  -0.82 zr 3.6 p=0.25 lim 19.9 area 1172
+  0.12 zr 2.2 p=0.20 lim 17.6 area 1124
+  0.13 zr 2.4 p=0.85 lim 19.2 area 1124
+  2.10 zg 5.0 p=0.01 lim 19.4 area 1092
+  2.16 zr 3.5 p=0.31 lim 20.3 area 1092
+  3.11 zg 2.8 p=0.84 lim 19.6 area 1037
+  5.08 zg 2.5 p=0.72 lim 19.9 area 1036
+  5.10 zr 3.1 p=0.63 lim 20.4 area 1036
+  5.13 zr 3.0 p=0.65 lim 20.6 area 1025
+  8.11 zg 3.8 p=0.22 lim 20.8 area 1270
+  8.31 zr 3.3 p=0.50 lim 21.0 area 1336
+  9.11 zg 3.1 p=0.39 lim 20.4 area 1541
+  9.13 zr 3.4 p=0.29 lim 20.7 area 1541
+  10.12 zr 3.0 p=0.59 lim 20.0 area 1772
+  18.11 zg 2.9 p=0.97 lim 20.3 area 8553
+  18.11 zg 3.8 p=0.81 lim 20.4 area 8553
+  18.15 zr 4.5 p=0.85 lim 20.9 area 8605
+  18.15 zr 5.0 p=0.67 lim 21.1 area 8605

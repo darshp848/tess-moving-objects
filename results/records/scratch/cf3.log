@@ -1,0 +1,8 @@
+weights {'79': np.float32(0.49), '80': np.float32(0.38), '83': np.float32(0.25), '84': np.float32(0.28), '100': np.float32(0.25), '101': np.float32(0.27), '102': np.float32(0.55), '103': np.float32(0.18)}
+ON best 9.03 per night {'79': np.float32(2.7), '80': np.float32(5.2), '83': np.float32(2.9), '84': np.float32(0.0), '100': np.float32(1.9), '101': np.float32(3.3), '102': np.float32(5.8), '103': np.float32(2.4)} place E,N arcsec per night [(-17.1, -4.5), (-17.1, -4.6), (-17.2, -5.1), (-17.1, -5.2), (-15.5, -7.9), (-15.5, -8.1), (-15.3, -8.3), (-15.2, -8.5)]
+orbit {'a': 45.715, 'e': 0.157, 'i': 27.878, 'q': 38.539, 'node': 98.651, 'peri': 157.652, 'r': 42.191} dist 41.31321717792105
+OFF 200: median 4.9 95% 7.81 max 8.73 p 0.004975124378109453
+peak 80 5.692279815673828 -16.6 -4.6000000000000005 orbits within 1 arcsec there; their S/N on other nights:
+peak 102 5.770156383514404 -15.200000000000001 -8.4 orbits within 1 arcsec there; their S/N on other nights:
+80 n orbits 63 best others [2.9 5.7 2.9 1.6 2.4 3.3 5.8 2.4] best total 9.03
+102 n orbits 49 best others [2.9 5.7 2.9 1.8 2.4 3.3 5.8 2.4] best total 9.03

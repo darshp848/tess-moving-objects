@@ -1,0 +1,1 @@
+import lsq; t=lsq.q('gaia_vst.csv',"SELECT ra,dec,phot_g_mean_mag,pmra,pmdec FROM gaia_dr3.gaia_source WHERE ra BETWEEN 257.17 AND 257.31 AND dec BETWEEN -28.37 AND -28.25 AND phot_g_mean_mag BETWEEN 15 AND 19.5"); print(t.count('\n'))

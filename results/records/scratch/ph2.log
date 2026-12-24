@@ -1,0 +1,10 @@
+c4d_170316_070319 z mag 21.47 +- 0.07 stars 17 zp scatter 0.02 width px obj 1.81 +- 0.19, stars 1.93 (sd 0.02) elongation 1.22 RA 194.730710 Dec 24.709382 centroid err 0.05, frame shift removed -0.08 0.08 px
+c4d_170329_051349 g mag 23.25 +- 0.12 stars 10 zp scatter 0.01 width px obj 2.05 +- 0.39, stars 2.84 (sd 0.04) elongation 1.37 RA 194.478908 Dec 24.828043 centroid err 0.10, frame shift removed -0.08 0.09 px
+c4d_170329_051504 r mag 22.25 +- 0.08 stars 12 zp scatter 0.01 width px obj 2.35 +- 0.27, stars 2.19 (sd 0.03) elongation 1.17 RA 194.478812 Dec 24.828033 centroid err 0.06, frame shift removed 0.04 0.10 px
+c4d_170522_013310 g mag 23.24 +- 0.13 stars 9 zp scatter 0.02 width px obj 3.84 +- 0.71, stars 2.97 (sd 0.06) elongation 1.01 RA 193.510726 Dec 24.931951 centroid err 0.14, frame shift removed -0.08 0.05 px
+c4d_180214_080406 r mag 22.23 +- 0.07 stars 12 zp scatter 0.02 width px obj 1.79 +- 0.19, stars 1.80 (sd 0.01) elongation 1.16 RA 196.553749 Dec 23.804177 centroid err 0.05, frame shift removed 0.10 0.11 px
+c4d_180314_062626 r mag 22.40 +- 0.10 stars 8 zp scatter 0.02 width px obj 2.42 +- 0.36, stars 2.58 (sd 0.04) elongation 1.17 RA 196.140397 Dec 24.143535 centroid err 0.09, frame shift removed 0.08 -0.07 px
+c4d_180314_062753 g mag 23.10 +- 0.12 stars 8 zp scatter 0.01 width px obj 2.79 +- 0.51, stars 3.09 (sd 0.09) elongation 1.44 RA 196.140333 Dec 24.143510 centroid err 0.12, frame shift removed 0.03 -0.07 px
+c4d_210220_090216 i mag 21.78 +- 0.05 stars 20 zp scatter 0.01 width px obj 1.83 +- 0.13, stars 1.74 (sd 0.01) elongation 1.11 RA 200.537691 Dec 22.166594 centroid err 0.03, frame shift removed -0.23 0.19 px
+c4d_210601_010217 i mag 21.85 +- 0.06 stars 20 zp scatter 0.01 width px obj 2.48 +- 0.21, stars 2.52 (sd 0.04) elongation 1.13 RA 198.800931 Dec 22.697414 centroid err 0.05, frame shift removed -0.28 0.22 px
+c4d_210601_010557 i mag 21.76 +- 0.07 stars 16 zp scatter 0.02 width px obj 3.02 +- 0.36, stars 3.06 (sd 0.05) elongation 1.18 RA 198.800893 Dec 22.697386 centroid err 0.08, frame shift removed -0.16 0.26 px

@@ -1,0 +1,10 @@
+night 79 exposures 8 others 10 good area 0.99 region 0.43 sq arcmin, unmasked 0.98; 5 sigma u 25.94; peaks>5 in box 0, in region 0, expected by area 0.00
+night 80 exposures 4 others 14 good area 0.98 region 0.44 sq arcmin, unmasked 0.98; 5 sigma u 25.66; peaks>5 in box 1, in region 1, expected by area 0.04
+    S/N 5.7  dx -16.6 dy -4.6  RA 197.30025 Dec 23.09735 u 25.26 singles [1.600000023841858, 3.4000000953674316, 3.4000000953674316, 4.599999904632568]
+night 83 exposures 3 others 15 good area 0.98 region 0.46 sq arcmin, unmasked 0.99; 5 sigma u 25.20; peaks>5 in box 7, in region 0, expected by area 0.29
+night 84 exposures 3 others 15 good area 0.92 region 0.46 sq arcmin, unmasked 0.95; 5 sigma u 25.32; peaks>5 in box 141, in region 0, expected by area 6.33
+night 100 exposures 3 others 18 good area 0.99 region 0.56 sq arcmin, unmasked 0.99; 5 sigma u 25.18; peaks>5 in box 4, in region 0, expected by area 0.20
+night 101 exposures 5 others 16 good area 0.99 region 0.57 sq arcmin, unmasked 0.99; 5 sigma u 25.29; peaks>5 in box 0, in region 0, expected by area 0.00
+night 102 exposures 10 others 11 good area 0.99 region 0.58 sq arcmin, unmasked 0.97; 5 sigma u 26.05; peaks>5 in box 2, in region 1, expected by area 0.10
+    S/N 5.8  dx -15.2 dy -8.4  RA 197.30815 Dec 22.83683 u 25.43 singles [0.699999988079071, 2.200000047683716, 0.800000011920929, 5.199999809265137, 1.600000023841858, 3.299999952316284, 1.399999976158142, 2.200000047683716, 2.0999999046325684, 3.0]
+night 103 exposures 3 others 18 good area 0.99 region 0.58 sq arcmin, unmasked 0.99; 5 sigma u 24.84; peaks>5 in box 4, in region 0, expected by area 0.21

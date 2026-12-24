@@ -1,0 +1,5 @@
+s0023_1_2 base                         n 59 S/N quartiles [24.25 28.12 32.05] mean 27.97 noise 1.06 tail>5 0.0000 35s
+s0023_1_2 npc=0                        n 59 S/N quartiles [20.24 23.55 26.14] mean 23.18 noise 1.29 tail>5 0.0015 31s
+s0023_1_2 npc=8                        n 59 S/N quartiles [22.17 25.02 28.59] mean 24.98 noise 1.20 tail>5 0.0000 37s
+s0023_1_2 npc=32                       n 59 S/N quartiles [28.54 32.51 38.02] mean 32.93 noise 0.86 tail>5 0.0000 40s
+s0023_1_2 knot=.7                      n 59 S/N quartiles [24.34 29.72 35.2 ] mean 29.54 noise 0.85 tail>5 0.0044 32s

@@ -1,0 +1,3 @@
+ block 0 2s
+i block 0 2s
+injected V 21 amplitude [0.946 0.949 0.945 0.943] object amplitude 0.739 +- 0.045 V (scale V-T .65) 21.27 +- 0.07 quarters flux rel [0.52 1.   0.98 0.66]

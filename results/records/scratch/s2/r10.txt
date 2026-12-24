@@ -1,0 +1,14 @@
+  skip coverage ztf_20181121142697_001335_zr_c 0.25
+  skip coverage ztf_20181205124317_000343_zg_c 0.22
+  skip coverage ztf_20181205125231_000343_zg_c 0.22
+  skip coverage ztf_20181205148380_000343_zr_c 0.23
+  skip coverage ztf_20190628444745_000398_zg_c 0.23
+  skip coverage ztf_20190808499306_000398_zg_c 0.3
+  skip coverage ztf_20190811460694_000398_zg_c 0.3
+  skip coverage ztf_20190817396447_000398_zr_c 0.26
+  skip coverage ztf_20191001322025_000346_zr_c 0.23
+  skip coverage ztf_20191101188148_000345_zg_c 0.23
+  skip coverage ztf_20191101210012_000345_zr_c 0.24
+  skip coverage ztf_20191105174688_000346_zr_c 0.27
+images 67 PA 62.9 58.8
+images 67 offset range from reference 161.0 102.0 S/N 4.12 at 0 2 amp 0.30; controls max 4.00 median 2.93; expected 6.0

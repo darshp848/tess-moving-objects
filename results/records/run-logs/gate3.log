@@ -1,0 +1,85 @@
+  File "<string>", line 2, in <module>
+  File "/home/user/tess-moving-objects/search/field.py", line 38, in main
+  File "/home/user/tess-moving-objects/search/vet.py", line 51, in picture
+  File "/home/user/venv/lib/python3.13/site-packages/matplotlib/figure.py", line 3515, in savefig
+  File "/home/user/venv/lib/python3.13/site-packages/matplotlib/backend_bases.py", line 2289, in print_figure
+    ...<3 lines>...
+  File "/home/user/venv/lib/python3.13/site-packages/matplotlib/backend_bases.py", line 2146, in <lambda>
+  File "/home/user/venv/lib/python3.13/site-packages/matplotlib/backends/backend_agg.py", line 537, in print_png
+  File "/home/user/venv/lib/python3.13/site-packages/matplotlib/backends/backend_agg.py", line 486, in _print_pil
+  File "/home/user/venv/lib/python3.13/site-packages/matplotlib/image.py", line 1729, in imsave
+  File "/home/user/venv/lib/python3.13/site-packages/PIL/Image.py", line 2707, in save
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/tess-moving-objects/results/part-gates/s0019_1_2_fast_fwd1.png'
+-- 19 1 2 fast done 09:44:43
+113s search fast_inj tiles 64/64 top {1: 18.0}
+tee: results/gates/injection_s0019_1_2_fast.txt: No such file or directory
+64 tiles, 400 injections on the CCD at mid-sector, all of them counted. z >= 7.5 after cuts and duplicate removal
+V from  to     n  found | n and found with at least 70% of the time on the CCD | any peak at 6 or more
+20.50 20.75   39  0.95 |   36 0.97 | 1.00
+20.75 21.00   36  1.00 |   34 1.00 | 1.00
+21.00 21.25   39  1.00 |   38 1.00 | 1.00
+21.25 21.50   49  1.00 |   45 1.00 | 1.00
+21.50 21.75   33  0.97 |   32 1.00 | 1.00
+21.75 22.00   33  0.64 |   32 0.66 | 0.82
+22.00 22.25   42  0.21 |   37 0.24 | 0.50
+22.25 22.50   41  0.10 |   39 0.10 | 0.20
+22.50 22.75   44  0.00 |   38 0.00 | 0.05
+22.75 23.00   44  0.00 |   41 0.00 | 0.00
+V50 (50% of all), ceiling: all (21.99, 0.99)  tracks on chip 70% or more (22.01, 0.99)
+  6.0 to 10.0 px/day: n 193, V50 21.89, ceiling 0.99
+  10.0 to 14.0 px/day: n 106, V50 22.14, ceiling 1.0
+  14.0 to 18.0 px/day: n 101, V50 22.06, ceiling 0.97
+missed brighter than 21.25 (x, y, V, px/day, on-chip share, raw z): [(7, 1290, np.float64(20.69), np.float64(6.4), np.float64(0.51), 17.1), (1268, 37, np.float64(20.54), np.float64(17.2), np.float64(0.87), 28.1)]
+FIELD s0023_1_2 fwd {'6.5': 124, '6.75': 68, '7': 33, '7.25': 19, '7.5': 8, '7.75': 5, '8': 1, '9': 0} rev {'6.5': 149, '6.75': 67, '7': 36, '7.25': 25, '7.5': 15, '7.75': 9, '8': 5, '9': 1} depth S/N(20.5) [27.4, 32.55, 37.51, 41.15, 43.53] time {'load': 0, 'clean': 151, 'search': 177, 'depth': 70}
+  PEAK z 8.0 x 1110.7 y 1511.9 v 16.06 -1.55 V 22.5 shape 0.93 []
+  PEAK z 7.9 x 928.6 y 1976.5 v 11.89 -3.58 V 22.6 shape 0.89 []
+  PEAK z 7.9 x 1209.8 y 9.6 v 11.06 0.85 V 22.6 shape 0.83 []
+  PEAK z 7.8 x 1574.7 y 1683.2 v 9.40 0.61 V 22.6 shape 0.86 []
+  PEAK z 7.8 x 991.9 y 1919.7 v 7.37 0.54 V 23.1 shape 0.69 []
+  PEAK z 7.7 x 1631.4 y 1664.2 v 13.50 -3.41 V 22.4 shape 0.83 []
+  PEAK z 7.6 x 1070.1 y 1473.3 v 15.78 2.63 V 22.6 shape 0.83 []
+  PEAK z 7.6 x 931.4 y 1894.5 v 12.60 2.36 V 22.8 shape 0.79 []
+  KNOWN {'name': '2020 FO7', 'V': 21.32, 'rate': 13.76, 'r': 1.578, 'x': 2024.7, 'y': 1214.1, 'on_chip': [1928.1, 1931.35], 'z': None}
+  KNOWN {'name': '(433873) 2015 BQ311', 'V': 21.64, 'rate': 15.4, 'r': 8.557, 'x': 122.0, 'y': 591.4, 'on_chip': [1939.6, 1955.1], 'z': None}
+-- 23 1 2 fast done 09:56:56
+96s search fast_inj tiles 64/64 top {1: 17.2}
+64 tiles, 400 injections on the CCD at mid-sector, all of them counted. z >= 7.5 after cuts and duplicate removal
+V from  to     n  found | n and found with at least 70% of the time on the CCD | any peak at 6 or more
+20.50 20.75   47  0.98 |   43 0.98 | 1.00
+20.75 21.00   35  0.94 |   32 0.94 | 1.00
+21.00 21.25   44  1.00 |   40 1.00 | 1.00
+21.25 21.50   54  0.94 |   53 0.94 | 1.00
+21.50 21.75   41  0.95 |   39 1.00 | 1.00
+21.75 22.00   34  0.82 |   34 0.82 | 0.82
+22.00 22.25   39  0.51 |   37 0.54 | 0.67
+22.25 22.50   39  0.18 |   37 0.16 | 0.36
+22.50 22.75   30  0.03 |   27 0.04 | 0.07
+22.75 23.00   37  0.00 |   36 0.00 | 0.05
+V50 (50% of all), ceiling: all (22.15, 0.96)  tracks on chip 70% or more (22.16, 0.97)
+  6.0 to 10.0 px/day: n 186, V50 22.08, ceiling 0.96
+  10.0 to 14.0 px/day: n 123, V50 22.25, ceiling 0.95
+  14.0 to 18.0 px/day: n 91, V50 22.19, ceiling 1.0
+missed brighter than 21.25 (x, y, V, px/day, on-chip share, raw z): [(1474, 100, 20.59, 6.3, 1.0, 22.4), (726, 1341, 20.89, 11.7, 1.0, 24.6), (1172, 2022, 20.98, 10.8, 0.78, 17.1)]
+FIELD s0023_1_2 fwd {'6.5': 3, '6.75': 1, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} rev {'6.5': 2, '6.75': 0, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [10.41, 14.95, 23.79, 28.96, 33.44] time {'load': 0, 'clean': 39, 'search': 25, 'depth': 46}
+  KNOWN {'name': '(136472) Makemake', 'V': 17.03, 'rate': 2.94, 'r': 52.579, 'x': 1008.2, 'y': 230.0, 'on_chip': [1928.1, 1955.1], 'z': None}
+-- 23 1 2 slow done 10:04:24
+FIELD s0019_1_1 fwd {'6.5': 6, '6.75': 5, '7': 4, '7.25': 4, '7.5': 4, '7.75': 2, '8': 2, '9': 1} rev {'6.5': 4, '6.75': 3, '7': 2, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [12.77, 17.0, 21.78, 28.33, 32.97] time {'load': 0, 'clean': 44, 'search': 43, 'depth': 57}
+  PEAK z 8.7 x 593.6 y 1749.0 v 3.72 -0.57 V 22.3 shape 0.94 []
+  PEAK z 9.9 x 616.9 y 1740.1 v 3.95 0.23 V 22.2 shape 0.83 [{'name': '2026 XE3', 'V': 22.12, 'sep': 0.4}]
+  PEAK z 7.7 x 406.5 y 1862.2 v 3.76 -0.03 V 22.5 shape 0.86 []
+  PEAK z 7.6 x 844.6 y 1227.9 v 4.90 -0.18 V 22.5 shape 0.92 []
+  KNOWN {'name': '2026 XZ5', 'V': 21.45, 'rate': 4.66, 'r': 31.505, 'x': 276.1, 'y': 1027.7, 'on_chip': [1816.08, 1841.33], 'z': None}
+  KNOWN {'name': '2026 XE3', 'V': 22.12, 'rate': 3.97, 'r': 37.714, 'x': 617.2, 'y': 1740.4, 'on_chip': [1816.08, 1841.33], 'z': 9.866546335153977}
+-- 19 1 1 slow done 10:06:54
+FIELD s0019_1_4 fwd {'6.5': 4, '6.75': 3, '7': 3, '7.25': 3, '7.5': 3, '7.75': 3, '8': 3, '9': 2} rev {'6.5': 2, '6.75': 1, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [9.28, 12.88, 18.01, 22.84, 27.03] time {'load': 0, 'clean': 77, 'search': 15, 'depth': 47}
+  PEAK z 47.5 x 685.3 y 710.9 v -4.06 -0.15 V 20.1 shape 0.93 [{'name': '(84922) 2003 VS2', 'V': 19.64, 'sep': 0.0}]
+  PEAK z 17.8 x 385.9 y 1734.0 v -2.63 -0.03 V 21.7 shape 0.84 [{'name': '2010 WD81', 'V': 21.27, 'sep': 0.2}]
+  PEAK z 8.5 x 1314.6 y 1538.5 v -4.21 -0.23 V 22.1 shape 0.81 [{'name': '2018 RW137', 'V': 21.53, 'sep': 0.3}]
+  KNOWN {'name': '(84922) 2003 VS2', 'V': 19.64, 'rate': 4.05, 'r': 36.696, 'x': 684.7, 'y': 710.7, 'on_chip': [1816.08, 1841.33], 'z': np.float32(47.484417)}
+  KNOWN {'name': '(19521) Chaos', 'V': 20.81, 'rate': 3.72, 'r': 41.261, 'x': 1174.5, 'y': 228.7, 'on_chip': [1816.08, 1841.33], 'z': None}
+  KNOWN {'name': '2010 WD81', 'V': 21.27, 'rate': 2.63, 'r': 57.809, 'x': 385.5, 'y': 1734.0, 'on_chip': [1816.08, 1841.33], 'z': 17.774770530259026}
+  KNOWN {'name': '2018 RW137', 'V': 21.53, 'rate': 4.21, 'r': 34.152, 'x': 1313.7, 'y': 1538.4, 'on_chip': [1816.08, 1841.33], 'z': 8.50617780181946}
+  KNOWN {'name': '(143991) 2003 YO179', 'V': 21.65, 'rate': 4.03, 'r': 39.673, 'x': 1944.4, 'y': 358.8, 'on_chip': [1816.08, 1841.33], 'z': None}
+  KNOWN {'name': '(757460) 2003 UP292', 'V': 21.89, 'rate': 4.84, 'r': 28.903, 'x': 69.8, 'y': 843.3, 'on_chip': [1816.08, 1841.33], 'z': None}
+  KNOWN {'name': '2024 XX49', 'V': 22.33, 'rate': 4.55, 'r': 32.083, 'x': 99.0, 'y': 313.0, 'on_chip': [1816.08, 1841.33], 'z': None}
+-- 19 1 4 slow done 10:09:22

@@ -1,0 +1,122 @@
+{
+ "170316_070319": {
+  "mag": 21.5,
+  "mag_err": 0.08,
+  "band_code": "Pz",
+  "ps1_stars": 12,
+  "ps1_star_scatter": 0.057,
+  "check_mag_colour_fit": 21.49,
+  "n_colour_fit": 27,
+  "slope": 0.132
+ },
+ "170329_051349": {
+  "mag": 23.24,
+  "mag_err": 0.18,
+  "band_code": "Pg",
+  "ps1_stars": 11,
+  "ps1_star_scatter": 0.018,
+  "check_mag_colour_fit": 23.25,
+  "n_colour_fit": 32,
+  "slope": -0.014
+ },
+ "170329_051504": {
+  "mag": 22.45,
+  "mag_err": 0.11,
+  "band_code": "Pr",
+  "ps1_stars": 14,
+  "ps1_star_scatter": 0.065,
+  "check_mag_colour_fit": 22.43,
+  "n_colour_fit": 36,
+  "slope": 0.159
+ },
+ "170522_013310": {
+  "mag": 23.22,
+  "mag_err": 0.15,
+  "band_code": "Pg",
+  "ps1_stars": 11,
+  "ps1_star_scatter": 0.025,
+  "check_mag_colour_fit": 23.22,
+  "n_colour_fit": 32,
+  "slope": -0.013
+ },
+ "180214_080406": {
+  "mag": 22.33,
+  "mag_err": 0.08,
+  "band_code": "Pr",
+  "ps1_stars": 17,
+  "ps1_star_scatter": 0.068,
+  "check_mag_colour_fit": 22.31,
+  "n_colour_fit": 38,
+  "slope": 0.149
+ },
+ "180314_062626": {
+  "mag": 22.5,
+  "mag_err": 0.11,
+  "band_code": "Pr",
+  "ps1_stars": 12,
+  "ps1_star_scatter": 0.018,
+  "check_mag_colour_fit": 22.53,
+  "n_colour_fit": 44,
+  "slope": 0.157
+ },
+ "180314_062753": {
+  "mag": 23.08,
+  "mag_err": 0.15,
+  "band_code": "Pg",
+  "ps1_stars": 10,
+  "ps1_star_scatter": 0.017,
+  "check_mag_colour_fit": 23.09,
+  "n_colour_fit": 32,
+  "slope": -0.022
+ },
+ "210220_090216": {
+  "mag": 21.87,
+  "mag_err": 0.06,
+  "band_code": "Pi",
+  "ps1_stars": 14,
+  "ps1_star_scatter": 0.067,
+  "check_mag_colour_fit": 21.86,
+  "n_colour_fit": 33,
+  "slope": 0.112
+ },
+ "210601_010217": {
+  "mag": 21.94,
+  "mag_err": 0.07,
+  "band_code": "Pi",
+  "ps1_stars": 17,
+  "ps1_star_scatter": 0.046,
+  "check_mag_colour_fit": 21.96,
+  "n_colour_fit": 39,
+  "slope": 0.157
+ },
+ "210601_010557": {
+  "mag": 21.87,
+  "mag_err": 0.08,
+  "band_code": "Pi",
+  "ps1_stars": 15,
+  "ps1_star_scatter": 0.062,
+  "check_mag_colour_fit": 21.86,
+  "n_colour_fit": 37,
+  "slope": 0.157
+ },
+ "240401_041621": {
+  "mag": 21.59,
+  "mag_err": 0.07,
+  "band_code": "Pi",
+  "ps1_stars": 16,
+  "ps1_star_scatter": 0.079,
+  "check_mag_colour_fit": 21.57,
+  "n_colour_fit": 33,
+  "slope": 0.177
+ },
+ "250601_032153": {
+  "mag": 22.34,
+  "mag_err": 0.22,
+  "band_code": "Pr",
+  "ps1_stars": 13,
+  "ps1_star_scatter": 0.064,
+  "check_mag_colour_fit": 22.32,
+  "n_colour_fit": 41,
+  "slope": 0.124
+ }
+}

@@ -1,0 +1,1 @@
+B {"images": 78, "filters": {"zg": 35, "zr": 41, "zi": 2}, "tracks": 4975, "sn": 11.29, "off_median": 5.3, "off_max": 10.51, "p": 0.0059, "offset": [-3, -3], "r_mag": 22.35, "depth5": 23.29, "dropped": 12, "injected": {"21.6": {"median_sn": 22.8, "found": 1.0}, "21.9": {"median_sn": 17.6, "found": 1.0}, "22.2": {"median_sn": 13.6, "found": 1.0}}}

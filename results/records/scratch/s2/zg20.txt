@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/s2/ztfget20.py", line 4, in <module>
+    L=[r for r in json.load(open(sys.argv[3])) if r['archive']=='ztf' and lo<=r['day']<=hi]; size=sys.argv[4]
+                            ~~~~^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'z20.json'

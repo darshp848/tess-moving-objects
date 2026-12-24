@@ -1,0 +1,108 @@
+r (39553, 8) mag 5,50,95% [17.3  21.76 23.15] ra 214.68892 215.87312
+g (32684, 8) mag 5,50,95% [17.84 22.52 24.  ] ra 214.69005 215.87392
+u (33689, 8) mag 5,50,95% [18.47 23.25 34.99] ra 213.5549 214.73851
+expected shift r to g [-1058.   -23.] spread [51. 41.]
+r only 1260 g only 272
+r known objects V<22 in the tile 17
+    87319 (2000 QD9) V 19.5 nearest listed source 0.2 arcsec mag 20.14 class -1 other night 8.0
+    336615 (2009 VP2) V 19.5 nearest listed source 1.5 arcsec mag 15.98 class -1 other night 1.5
+    90888 (1997 AB3) V 19.7 nearest listed source 0.1 arcsec mag 20.37 class -1 other night 3.0
+    204003 (2003 UQ7) V 19.9 nearest listed source 0.1 arcsec mag 20.88 class -1 other night 27.3
+    285854 (2001 FH190) V 19.9 nearest listed source 0.0 arcsec mag 20.95 class 1 other night 16.7
+    130130 (1999 XB133) V 20.1 nearest listed source 0.1 arcsec mag 20.54 class -1 other night 9.0
+    595874 (2004 GD11) V 20.1 nearest listed source 0.2 arcsec mag 20.49 class 1 other night 10.4
+    282074 (2000 AP26) V 20.2 nearest listed source 0.2 arcsec mag 20.28 class 1 other night 2.5
+    720206 (2000 CR95) V 20.9 nearest listed source 0.1 arcsec mag 21.37 class -1 other night 14.7
+    386409 (2008 UQ244) V 21.3 nearest listed source 0.1 arcsec mag 21.57 class -1 other night 10.6
+    564921 (2016 UG147) V 21.4 nearest listed source 0.1 arcsec mag 22.14 class -1 other night 16.7
+    714184 (2015 KJ119) V 21.4 nearest listed source 0.1 arcsec mag 22.1 class 1 other night 10.5
+    (2023 CB7) V 21.5 nearest listed source 10.6 arcsec mag 22.55 class -1 other night 11.3
+    (2024 BU27) V 21.5 nearest listed source 0.2 arcsec mag 22.12 class 1 other night 2.9
+    781885 (2013 TZ229) V 21.6 nearest listed source 0.2 arcsec mag 22.33 class -2 other night 9.7
+    (2019 GK103) V 21.6 nearest listed source 0.3 arcsec mag 22.29 class -1 other night 3.6
+    597307 (2007 AB36) V 21.8 nearest listed source 0.2 arcsec mag 22.27 class 1 other night 7.9
+g known objects V<22 in the tile 19
+    90888 (1997 AB3) V 19.6 nearest listed source 0.1 arcsec mag 21.35 class 1 other night 12.4
+    204003 (2003 UQ7) V 19.8 nearest listed source 0.1 arcsec mag 21.46 class -1 other night 3.7
+    595874 (2004 GD11) V 20.0 nearest listed source 0.2 arcsec mag 21.26 class 1 other night 5.1
+    96839 (1999 RW202) V 20.2 nearest listed source 0.1 arcsec mag 21.65 class -1 other night 5.8
+    245688 (2006 BP131) V 20.5 nearest listed source 0.2 arcsec mag 21.85 class 1 other night 5.2
+    720206 (2000 CR95) V 20.8 nearest listed source 0.1 arcsec mag 22.12 class 1 other night 16.0
+    500633 (2012 UK169) V 20.9 nearest listed source 0.1 arcsec mag 22.61 class 1 other night 7.3
+    (2019 CO20) V 20.9 nearest listed source 0.2 arcsec mag 22.38 class -1 other night 3.3
+    641291 (2003 OF) V 21.2 nearest listed source 0.1 arcsec mag 22.36 class 1 other night 6.8
+    564921 (2016 UG147) V 21.3 nearest listed source 0.1 arcsec mag 22.85 class -1 other night 4.7
+    714184 (2015 KJ119) V 21.3 nearest listed source 0.1 arcsec mag 22.73 class 1 other night 5.8
+    (2023 CB7) V 21.4 nearest listed source 4.4 arcsec mag 23.36 class -1 other night 4.5
+    338846 (2003 XD9) V 21.5 nearest listed source 0.4 arcsec mag 22.71 class -1 other night 8.5
+    521531 (2015 OX99) V 21.5 nearest listed source 0.2 arcsec mag 22.8 class 1 other night 9.4
+    (2019 GK103) V 21.5 nearest listed source 0.2 arcsec mag 22.92 class -1 other night 12.1
+    474220 (2000 WM113) V 21.6 nearest listed source 0.3 arcsec mag 22.69 class -1 other night 10.0
+    (2020 PF20) V 21.7 nearest listed source 0.3 arcsec mag 23.18 class 1 other night 14.7
+    (2014 EM326) V 21.8 nearest listed source 0.6 arcsec mag 23.69 class 1 other night 13.8
+    (2018 AB42) V 21.8 nearest listed source 0.4 arcsec mag 23.1 class -1 other night 3.9
+pairs with roughly the expected motion, anywhere in the tile 1319
+  PAIR r [215.15305 -30.60627  21.48104] cls 1.0 offset from region centre [-1750.   126.] g [214.8228  -30.59595  22.20663] cls 1.0 d 35 60 DR10 flux -1.0 -1.0
+  PAIR r [215.05266 -30.3586   22.40957] cls 1.0 offset from region centre [-2060.  1018.] g [214.77518 -30.39646  22.51568] cls 1.0 d 199 -113 DR10 flux -1.0 -1.0
+  PAIR r [215.05266 -30.3586   22.40957] cls 1.0 offset from region centre [-2060.  1018.] g [214.71574 -30.35566  23.22161] cls 1.0 d 15 34 DR10 flux -1.0 -1.0
+  PAIR r [215.0585  -30.35139  22.45538] cls 1.0 offset from region centre [-2042.  1044.] g [214.71574 -30.35566  23.22161] cls 1.0 d -3 8 DR10 flux -1.0 -1.0
+  PAIR r [215.21062 -30.35106  22.28404] cls 1.0 offset from region centre [-1571.  1045.] g [214.85715 -30.34171  22.4368 ] cls 1.0 d -37 57 DR10 flux -1.0 -1.0
+  PAIR r [215.1383  -30.30292  22.3129 ] cls 1.0 offset from region centre [-1795.  1218.] g [214.85715 -30.34171  22.4368 ] cls 1.0 d 187 -117 DR10 flux -1.0 -1.0
+  PAIR r [215.03049 -29.8469   20.82303] cls 1.0 offset from region centre [-2129.  2860.] g [214.70209 -29.8575   22.11682] cls 1.0 d 41 -15 DR10 flux -1.0 -1.0
+  PAIR r [215.36945 -30.80516  21.91697] cls 1.0 offset from region centre [-1079.  -590.] g [215.0284  -30.78571  21.995  ] cls 1.0 d 2 93 DR10 flux -1.0 -1.0
+  PAIR r [215.31023 -30.60351  22.43771] cls 1.0 offset from region centre [-1263.   136.] g [214.98386 -30.64116  23.27459] cls 1.0 d 47 -112 DR10 flux -1.0 -1.0
+  PAIR r [215.39624 -30.60198  22.43646] cls 1.0 offset from region centre [-996.  141.] g [215.03806 -30.58982  23.1839 ] cls 1.0 d -51 67 DR10 flux -1.0 -1.0
+  PAIR r [215.45792 -30.68557  22.1179 ] cls 1.0 offset from region centre [-805. -160.] g [215.12457 -30.67573  22.64902] cls 1.0 d 26 58 DR10 flux -1.0 -1.0
+  PAIR r [215.68066 -30.60832  22.49901] cls 1.0 offset from region centre [-115.  119.] g [215.30786 -30.60936  23.29405] cls 1.0 d -96 19 DR10 flux -1.0 -1.0
+  PAIR r [215.68066 -30.60832  22.49901] cls 1.0 offset from region centre [-115.  119.] g [215.39793 -30.59883  23.14554] cls 1.0 d 183 57 DR10 flux -1.0 -1.0
+  PAIR r [215.68066 -30.60832  22.49901] cls 1.0 offset from region centre [-115.  119.] g [215.34235 -30.58255  23.27263] cls 1.0 d 10 116 DR10 flux -1.0 -1.0
+  PAIR r [215.68137 -30.60677  22.27977] cls 1.0 offset from region centre [-113.  124.] g [215.3851 -30.6462  22.4022] cls 1.0 d 141 -119 DR10 flux -1.0 -1.0
+  PAIR r [215.68137 -30.60677  22.27977] cls 1.0 offset from region centre [-113.  124.] g [215.30786 -30.60936  23.29405] cls 1.0 d -99 14 DR10 flux -1.0 -1.0
+  PAIR r [215.68137 -30.60677  22.27977] cls 1.0 offset from region centre [-113.  124.] g [215.39793 -30.59883  23.14554] cls 1.0 d 181 52 DR10 flux -1.0 -1.0
+  PAIR r [215.68137 -30.60677  22.27977] cls 1.0 offset from region centre [-113.  124.] g [215.34235 -30.58255  23.27263] cls 1.0 d 8 110 DR10 flux -1.0 -1.0
+  PAIR r [215.75072 -30.82579  21.89814] cls 1.0 offset from region centre [ 102. -664.] g [215.36443 -30.7993   22.03324] cls 1.0 d -138 118 DR10 flux -1.0 -1.0
+  PAIR r [215.75072 -30.82579  21.89814] cls 1.0 offset from region centre [ 102. -664.] g [215.45573 -30.8155   22.60803] cls 1.0 d 145 60 DR10 flux -1.0 -1.0
+  PAIR r [215.79028 -30.66593  21.57114] cls -1.0 offset from region centre [224. -89.] g [215.3851 -30.6462  22.4022] cls 1.0 d -197 94 DR10 flux -1.0 -1.0
+  PAIR r [215.87086 -30.60734  22.25345] cls 1.0 offset from region centre [474. 122.] g [215.59248 -30.62276  23.2948 ] cls 1.0 d 196 -32 DR10 flux -1.0 -1.0
+  PAIR r [215.87086 -30.60734  22.25345] cls 1.0 offset from region centre [474. 122.] g [215.59244 -30.62071  22.45146] cls 1.0 d 196 -25 DR10 flux -1.0 -1.0
+  PAIR r [215.3086  -30.60304  21.58809] cls 1.0 offset from region centre [-1268.   138.] g [214.98386 -30.64116  23.27459] cls 1.0 d 53 -114 DR10 flux -1.0 -1.0
+  PAIR r [215.68552 -30.59845  22.49069] cls 1.0 offset from region centre [-100.  154.] g [215.40692 -30.61208  23.27828] cls 1.0 d 195 -26 DR10 flux -1.0 -1.0
+  PAIR r [215.68552 -30.59845  22.49069] cls 1.0 offset from region centre [-100.  154.] g [215.30786 -30.60936  23.29405] cls 1.0 d -111 -16 DR10 flux -1.0 -1.0
+  PAIR r [215.68552 -30.59845  22.49069] cls 1.0 offset from region centre [-100.  154.] g [215.39793 -30.59883  23.14554] cls 1.0 d 168 22 DR10 flux -1.0 -1.0
+  PAIR r [215.68552 -30.59845  22.49069] cls 1.0 offset from region centre [-100.  154.] g [215.34235 -30.58255  23.27263] cls 1.0 d -5 80 DR10 flux -1.0 -1.0
+  PAIR r [215.77293 -30.48771  22.48542] cls -1.0 offset from region centre [170. 553.] g [215.43182 -30.48982  23.28036] cls 1.0 d 2 15 DR10 flux -1.0 -1.0
+  PAIR r [215.39491 -30.17623  20.58981] cls 1.0 offset from region centre [-1000.  1674.] g [215.01447 -30.19705  20.95226] cls 1.0 d -120 -52 DR10 flux -1.0 -1.0
+  PAIR r [215.2796  -30.137    20.64254] cls 1.0 offset from region centre [-1358.  1815.] g [214.99667 -30.12569  21.4601 ] cls 1.0 d 182 64 DR10 flux -1.0 -1.0
+  PAIR r [215.29572 -30.0954   22.45763] cls 1.0 offset from region centre [-1308.  1965.] g [214.97424 -30.0871   23.10799] cls 1.0 d 63 53 DR10 flux -1.0 -1.0
+  PAIR r [215.29572 -30.0954   22.45763] cls 1.0 offset from region centre [-1308.  1965.] g [214.9177  -30.0775   22.62573] cls 1.0 d -112 87 DR10 flux -1.0 -1.0
+  PAIR r [215.501   -30.35666  22.38584] cls 1.0 offset from region centre [-672. 1025.] g [215.17203 -30.35962  23.24359] cls 1.0 d 39 12 DR10 flux -1.0 -1.0
+  PAIR r [215.501   -30.35666  22.38584] cls 1.0 offset from region centre [-672. 1025.] g [215.1726  -30.35664  22.72227] cls 1.0 d 41 23 DR10 flux -1.0 -1.0
+  PAIR r [215.50137 -30.35326  21.70566] cls 1.0 offset from region centre [-671. 1037.] g [215.165   -30.38746  22.12362] cls 1.0 d 16 -100 DR10 flux -1.0 -1.0
+  PAIR r [215.50137 -30.35326  21.70566] cls 1.0 offset from region centre [-671. 1037.] g [215.17203 -30.35962  23.24359] cls 1.0 d 38 0 DR10 flux -1.0 -1.0
+  PAIR r [215.50137 -30.35326  21.70566] cls 1.0 offset from region centre [-671. 1037.] g [215.1726  -30.35664  22.72227] cls 1.0 d 40 11 DR10 flux -1.0 -1.0
+  PAIR r [215.50137 -30.35326  21.70566] cls 1.0 offset from region centre [-671. 1037.] g [215.1372  -30.35466  22.20581] cls 1.0 d -70 18 DR10 flux -1.0 -1.0
+  PAIR r [215.50186 -30.35604  21.71734] cls 1.0 offset from region centre [-669. 1027.] g [215.165   -30.38746  22.12362] cls 1.0 d 15 -90 DR10 flux -1.0 -1.0
+  PAIR r [215.50186 -30.35604  21.71734] cls 1.0 offset from region centre [-669. 1027.] g [215.17203 -30.35962  23.24359] cls 1.0 d 37 10 DR10 flux -1.0 -1.0
+  PAIR r [215.50186 -30.35604  21.71734] cls 1.0 offset from region centre [-669. 1027.] g [215.1726  -30.35664  22.72227] cls 1.0 d 39 21 DR10 flux -1.0 -1.0
+  PAIR r [215.50186 -30.35604  21.71734] cls 1.0 offset from region centre [-669. 1027.] g [215.1372  -30.35466  22.20581] cls 1.0 d -71 28 DR10 flux -1.0 -1.0
+  PAIR r [215.48808 -30.34613  22.23366] cls 1.0 offset from region centre [-712. 1062.] g [215.17203 -30.35962  23.24359] cls 1.0 d 79 -26 DR10 flux -1.0 -1.0
+  PAIR r [215.48808 -30.34613  22.23366] cls 1.0 offset from region centre [-712. 1062.] g [215.1726  -30.35664  22.72227] cls 1.0 d 81 -15 DR10 flux -1.0 -1.0
+  PAIR r [215.80644 -30.3174   22.14106] cls -1.0 offset from region centre [ 274. 1166.] g [215.48679 -30.34589  23.22356] cls 1.0 d 68 -80 DR10 flux -1.0 -1.0
+  PAIR r [215.80644 -30.3174   22.14106] cls -1.0 offset from region centre [ 274. 1166.] g [215.48647 -30.3461   23.16288] cls 1.0 d 67 -80 DR10 flux -1.0 -1.0
+  PAIR r [215.32848 -29.99805  21.1415 ] cls 1.0 offset from region centre [-1206.  2316.] g [214.98976 -30.02065  22.38141] cls -1.0 d 9 -58 DR10 flux -1.0 -1.0
+  PAIR r [215.67564 -29.96912  20.36841] cls -1.0 offset from region centre [-131. 2420.] g [215.33939 -29.94496  21.45243] cls 1.0 d 17 110 DR10 flux -1.0 -1.0
+  PAIR r [215.71861 -29.87538  22.48046] cls 1.0 offset from region centre [2.000e+00 2.757e+03] g [215.42442 -29.88848  22.66394] cls 1.0 d 147 -24 DR10 flux -1.0 -1.0
+  PAIR r [215.71861 -29.87538  22.48046] cls 1.0 offset from region centre [2.000e+00 2.757e+03] g [215.42165 -29.88573  22.58087] cls 1.0 d 139 -14 DR10 flux -1.0 -1.0
+  PAIR r [215.68456 -29.84852  22.38464] cls 1.0 offset from region centre [-103. 2854.] g [215.38594 -29.84728  22.4208 ] cls 1.0 d 133 27 DR10 flux -1.0 -1.0
+  PAIR r [215.85503 -30.07418  21.51458] cls 1.0 offset from region centre [ 425. 2041.] g [215.47252 -30.10682  22.04555] cls 1.0 d -126 -94 DR10 flux -1.0 -1.0
+  PAIR r [215.84843 -30.07112  21.9387 ] cls 1.0 offset from region centre [ 404. 2052.] g [215.47252 -30.10682  22.04555] cls 1.0 d -106 -105 DR10 flux -1.0 -1.0
+  PAIR r [215.85376 -30.06739  20.29813] cls 1.0 offset from region centre [ 421. 2066.] g [215.47252 -30.10682  22.04555] cls 1.0 d -123 -119 DR10 flux -1.0 -1.0
+  PAIR r [215.72385 -29.87     22.45133] cls 1.0 offset from region centre [  18. 2777.] g [215.42442 -29.88848  22.66394] cls 1.0 d 131 -43 DR10 flux -1.0 -1.0
+  PAIR r [215.72385 -29.87     22.45133] cls 1.0 offset from region centre [  18. 2777.] g [215.42165 -29.88573  22.58087] cls 1.0 d 122 -34 DR10 flux -1.0 -1.0
+  PAIR r [215.72105 -29.87489  21.8383 ] cls 1.0 offset from region centre [  10. 2759.] g [215.42442 -29.88848  22.66394] cls 1.0 d 140 -26 DR10 flux -1.0 -1.0
+  PAIR r [215.72105 -29.87489  21.8383 ] cls 1.0 offset from region centre [  10. 2759.] g [215.42165 -29.88573  22.58087] cls 1.0 d 131 -16 DR10 flux -1.0 -1.0
+  PAIR r [215.72244 -29.87484  21.84183] cls 1.0 offset from region centre [  14. 2759.] g [215.42442 -29.88848  22.66394] cls 1.0 d 135 -26 DR10 flux -1.0 -1.0
+  PAIR r [215.72244 -29.87484  21.84183] cls 1.0 offset from region centre [  14. 2759.] g [215.42165 -29.88573  22.58087] cls 1.0 d 127 -16 DR10 flux -1.0 -1.0
+  PAIR r [215.72154 -29.86665  21.62102] cls 1.0 offset from region centre [  11. 2789.] g [215.42442 -29.88848  22.66394] cls 1.0 d 138 -56 DR10 flux -1.0 -1.0
+  PAIR r [215.72154 -29.86665  21.62102] cls 1.0 offset from region centre [  11. 2789.] g [215.42165 -29.88573  22.58087] cls 1.0 d 129 -46 DR10 flux -1.0 -1.0
+  PAIR r [215.72154 -29.86665  21.62102] cls 1.0 offset from region centre [  11. 2789.] g [215.38594 -29.84728  22.4208 ] cls 1.0 d 19 93 DR10 flux -1.0 -1.0

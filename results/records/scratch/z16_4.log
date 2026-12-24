@@ -1,0 +1,27 @@
+{'epoch': 58828.0911, 'a': 11.9266, 'e': 0.5136, 'i': 17.9843, 'node': 349.7724, 'peri': 70.8123, 'M': 5.3709}
+Counter({'ztf': 18})
+ztf 18 Counter({'zr': 13, 'zg': 5}) spread 95% arcsec [5.1, 20.1] mjd [-13.9, -8.8, -0.9, -0.8, -0.8, 0.1, 0.1, 2.1, 2.2, 3.1, 5.1, 5.1, 5.1, 8.1, 8.3, 9.1, 9.1, 10.1]
+pad 38
+loaded 18 failed [] 42 s
+distinct tracks 7419
+ON S/N 4.51 offset arcsec E,N 2 9 mag 22.01 5 sigma limit 21.9 OFF regions 168 max 7.17 median 4.73 p 0.7041420118343196
+images used 17 single-image S/N [2.7 2.6 2.1 2.1 2.1 1.9 1.8 1.7] halves [np.float32(2.33), np.float32(4.34), np.float32(2.19), np.float32(3.95)]
+single images: day, filter, best S/N in region, p, 5-sigma limit (r scale), region arcsec^2
+  -13.90 zr 3.7 p=0.83 lim 20.8 area 4623
+  -8.83 zr 3.7 p=0.27 lim 20.3 area 1793
+  -0.86 zr 3.6 p=0.27 lim 20.1 area 1172
+  -0.82 zr 2.7 p=0.81 lim 19.9 area 1172
+  -0.82 zr 3.5 p=0.35 lim 19.9 area 1172
+  0.12 zr 2.9 p=0.23 lim 18.0 area 1124
+  0.13 zr 2.3 p=0.78 lim 19.2 area 1124
+  2.10 zg 5.0 p=0.02 lim 19.4 area 1092
+  2.16 zr 3.5 p=0.25 lim 20.3 area 1092
+  3.11 zg 2.7 p=0.90 lim 19.6 area 1037
+  5.08 zg 2.6 p=0.64 lim 19.9 area 1036
+  5.10 zr 3.2 p=0.54 lim 20.5 area 1036
+  5.13 zr 3.1 p=0.69 lim 20.6 area 1025
+  8.11 zg 3.7 p=0.21 lim 20.8 area 1270
+  8.31 zr 3.2 p=0.49 lim 21.0 area 1336
+  9.11 zg 3.3 p=0.40 lim 20.4 area 1541
+  9.13 zr 3.6 p=0.30 lim 20.8 area 1541
+  10.12 zr 3.1 p=0.56 lim 20.0 area 1772

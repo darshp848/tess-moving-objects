@@ -1,0 +1,17 @@
+known asteroids masked: 148
+clean fast row 0 51s
+clean fast row 128 57s
+clean fast row 256 58s
+clean fast row 384 58s
+clean fast row 512 115s
+clean fast row 640 117s
+clean fast row 768 120s
+clean fast row 896 120s
+clean fast row 1024 165s
+clean fast row 1152 165s
+clean fast row 1280 168s
+clean fast row 1408 171s
+clean fast row 1536 235s
+clean fast row 1664 235s
+clean fast row 1792 237s
+clean fast row 1920 237s

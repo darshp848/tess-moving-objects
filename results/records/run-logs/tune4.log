@@ -1,0 +1,6 @@
+s0019_1_4 base                         n 63 S/N quartiles [10.72 19.51 26.  ] mean 18.68 noise 0.80 tail>5 0.0065 9s
+s0019_1_4 npc=0                        n 63 S/N quartiles [ 6.87  9.2  11.06] mean 8.74 noise 2.12 tail>5 0.0058 9s
+s0019_1_4 npc=8                        n 63 S/N quartiles [12.1  19.84 23.11] mean 17.76 noise 0.99 tail>5 0.0087 7s
+s0019_1_4 knot=5                       n 63 S/N quartiles [ 9.75 20.04 26.51] mean 18.43 noise 0.74 tail>5 0.0072 8s
+s0019_1_4 knot=5,npc=8                 n 63 S/N quartiles [10.56 18.41 23.54] mean 17.32 noise 0.91 tail>5 0.0130 6s
+s0019_1_4 npc=32                       n 63 S/N quartiles [ 9.6  18.78 24.34] mean 17.59 noise 0.75 tail>5 0.0022 7s

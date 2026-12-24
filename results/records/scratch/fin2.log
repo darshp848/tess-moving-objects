@@ -1,0 +1,17 @@
+2018+2020+2021 without 2017 chi2 3.9 for 16 numbers E [-0.1  -0.06  0.03 -0.07  0.01 -0.01  0.    0.03] N [ 0.2   0.2  -0.01 -0.06  0.11  0.01 -0.03  0.01]
+   {'a': '45.693 +- 0.014', 'e': '0.164 +- 0.001', 'i': '27.878 +- 0.000', 'q': '38.202 +- 0.023', 'node': '98.644 +- 0.001', 'peri': '159.611 +- 0.074', 'r': '42.182 +- 0.001'}
+DECam only chi2 8.7 for 20 numbers E [ 0.03 -0.15  0.11 -0.09  0.01 -0.12 -0.04 -0.01  0.01  0.03] N [ 0.02 -0.02  0.05 -0.01 -0.05 -0.07  0.1   0.02 -0.02  0.03]
+   {'a': '45.688 +- 0.003', 'e': '0.164 +- 0.000', 'i': '27.878 +- 0.000', 'q': '38.211 +- 0.005', 'node': '98.645 +- 0.000', 'peri': '159.582 +- 0.018', 'r': '42.182 +- 0.000'}
+all chi2 9.8 for 24 numbers E [-0.06 -0.03  0.03 -0.15  0.1  -0.09  0.01 -0.12 -0.03 -0.01  0.01  0.03] N [ 0.17  0.18  0.02 -0.02  0.05 -0.01 -0.05 -0.08  0.09  0.01 -0.03  0.02]
+   {'a': '45.688 +- 0.003', 'e': '0.164 +- 0.000', 'i': '27.878 +- 0.000', 'q': '38.211 +- 0.004', 'node': '98.645 +- 0.000', 'peri': '159.579 +- 0.017', 'r': '42.182 +- 0.000'}
+epoch JD TDB 2458941.250089968 barycentric ICRF state [-36.983528253490086, -12.236419485488167, 16.188557437269175, 0.0007036530907574933, -0.002369444968018911, -0.0012031611503817794]
+CFHT u on the final orbit:
+ night 79 S/N at place 2.9, best within 0.4 arcsec 2.9, singles [1.0, 2.30078125, 3.30078125, 2.0, 2.599609375, 0.60009765625, 1.7001953125, 52.90625] template there, sigma 2.4 5-sigma depth / u 26.06
+ night 80 S/N at place 5.7, best within 0.4 arcsec 5.7, singles [2.30078125, 4.1015625, 3.80078125, 4.6015625] template there, sigma 3.3 5-sigma depth / u 25.26
+ night 83 S/N at place 2.5, best within 0.4 arcsec 2.9, singles [1.7998046875, 3.5, 64.875] template there, sigma 2.5 5-sigma depth / u 25.27
+ night 84 S/N at place 0.0, best within 0.4 arcsec 0.0, singles [0.0, 0.0, 0.0] template there, sigma nan 5-sigma depth / u 24.65
+ night 100 S/N at place 1.8, best within 0.4 arcsec 2.1, singles [2.19921875, 3.099609375, 1.0] template there, sigma 2.1 5-sigma depth / u 25.6
+ night 101 S/N at place 3.0, best within 0.4 arcsec 3.3, singles [1.2001953125, 0.89990234375, 1.7998046875, 3.19921875, 2.400390625] template there, sigma 1.7 5-sigma depth / u 25.44
+ night 102 S/N at place 5.0, best within 0.4 arcsec 5.8, singles [1.2001953125, 2.19921875, 1.2998046875, 5.6015625, 2.19921875, 3.900390625, 2.5, 2.80078125, 2.400390625, 3.0] template there, sigma 1.6 5-sigma depth / u 25.43
+ night 103 S/N at place 2.2, best within 0.4 arcsec 2.4, singles [1.2998046875, 1.2998046875, 2.599609375] template there, sigma 2.1 5-sigma depth / u 25.3
+now: 2026-12-24.2 [208.37401098  17.75819244] [0.90959263 0.52562441] 2027-01-15 [208.60942881  17.91974834]
