@@ -10,6 +10,7 @@ from astropy.wcs import WCS
 from concurrent.futures import ProcessPoolExecutor
 warnings.filterwarnings('ignore')
 DIR=sys.argv[1]; NY=NX=2048; ROWS=tuple(map(int,os.environ.get('ROWS','0,2048').split(',')))   # clean only these CCD rows (whole blocks of 128)
+TILES=None if 'TILES' not in os.environ else {tuple(map(int,q.split('_'))) for q in os.environ['TILES'].split(';')}   # clean only these 128 px tiles (y0_x0)
 NPC=8; SN=400.; SD=1000.; CLIP=8.
 meta=json.load(open(DIR+'/bins.json')); T=np.array([b['t'] for b in meta['bins']]); NT=len(T)
 raw=np.memmap(DIR+'/cube.f4','f4','r',shape=(NT,NY,NX))
@@ -37,7 +38,7 @@ def medblocks(a,ed):
     return o
 def orbits():
     g=np.where(np.diff(T)>0.5)[0]+1; return list(zip(np.r_[0,g],np.r_[g,NT]))
-def windows(width=3.5,step=0.5):
+def windows(width=float(os.environ.get('WIN','3.5')),step=0.5):   # days; use WIN=9 for tracks slower than 6 px/day
     ed=[];tc=[];orb=[]
     for k,(a,b) in enumerate(orbits()):
         if b-a<12: continue
@@ -67,7 +68,9 @@ def block(y0):
                 for h in (-.67,0,.67): # smear inside the 1 h bin
                     a[np.ix_([k],iy-y0,ix)]+=(s['flux']/3*np.outer(psf1(iy-ys[k]-h*my),psf1(ix-xs[k]-h*mx))).astype('f4')
     for k in range(NT): a[k]-=upsample(BG[k],y0,y1)
-    ed,tc,orb=windows(); m=medblocks(a,ed)
+    ed,tc,orb=windows(); need=[x for x in range(0,NX,128) if TILES is None or (y0,x) in TILES]
+    m=np.zeros((len(ed),128,NX),'f4')
+    for x in need: m[:,:,x:x+128]=medblocks(a[:,:,x:x+128],ed)
     tr=np.zeros(NT,bool)
     for q in np.unique(orb):
         o=np.where(orb==q)[0]; lo,hi=orbits()[q]; tr[lo:hi]=True
@@ -76,7 +79,7 @@ def block(y0):
             a[k]-=m[o[j]]*(1-u)+m[o[j+1]]*u
     a[~tr]=np.nan
     fw=np.zeros(a.shape,'f4'); ww=np.zeros(a.shape,'f4')
-    for x0 in range(0,NX,128):
+    for x0 in need:
         s=np.ascontiguousarray(a[:,:,x0:x0+128].reshape(NT,-1).T); ok=np.isfinite(s); s[~ok]=0   # [pixel,time] float32
         mad=lambda q:1.4826*np.median(np.abs(q[:,tr]),1).astype('f4')
         def madt(q): return 1.4826*np.median(np.ascontiguousarray(np.abs(q).T),1).astype('f4')
@@ -121,10 +124,10 @@ if __name__=='__main__':
         with open(DIR+f'/{n}{TAG}.f2','wb') as f: f.truncate(NT*NY*NX*2)
     medblocks(np.zeros((9,2,2),'f4'),np.array([[0,9]]))
     os.environ['OPENBLAS_NUM_THREADS']='1'
-    with ProcessPoolExecutor(3) as ex:
-        for y in ex.map(block,[y for y in range(0,NY,128) if y<ROWS[1] and y+128>ROWS[0]] if not RES else []): print('rows',y,round(time.time()-t0),flush=True)
+    with ProcessPoolExecutor(int(os.environ.get('WORKERS','3'))) as ex:   # about 2.6 GB each
+        for y in ex.map(block,[y for y in range(0,NY,128) if y<ROWS[1] and y+128>ROWS[0] and (TILES is None or any(t[0]==y for t in TILES))] if not RES else []): print('rows',y,round(time.time()-t0),flush=True)
     yy,xx=np.mgrid[0:NG,0:NG]; wd=g.wcs_pix2world(np.c_[xx.ravel(),yy.ravel()],0); xy=w.all_world2pix(wd,0,quiet=True); MAP=np.array([xy[:,1],xy[:,0]])
-    B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=B[::40,max(ROWS[0],0)//128*128:ROWS[1]].astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
+    B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=(B[::40,max(ROWS[0],0)//128*128:ROWS[1]] if TILES is None else np.stack([B[::40,y:y+128,x:x+128] for y,x in TILES])).astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
     print('project; one-bin noise of a point source (e-/s)',1/np.sqrt(DREF),flush=True)
     with open(DIR+f'/nd{TAG}.i2','wb') as f: f.truncate(2*2*NT*NG*NG)
     with ProcessPoolExecutor(4) as ex: list(ex.map(project,range(NT),chunksize=8))
