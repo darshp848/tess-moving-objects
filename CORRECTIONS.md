@@ -2,6 +2,18 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 14, 24 December 2026, 13:40 to 13:38 UTC (claims 65 to 76, the Sector 17 object)
+
+**#67 and #71. Orbit confirmed by my own code.** Five DECam and two SDSS positions (`results/archive/s17_positions.json`) fit one orbit to 0.13 arcsec (chi2 4.3): **a 33.3 au, e 0.364, i 38.7, closest approach 21.2 au, now 23.5 au** from the Sun. I did not check the images. #72 and #75 (Pan-STARRS) I did not check.
+
+**What to call it (nobody has claimed this yet, but it is an easy slip).** It is **not a Centaur** by the usual definitions: the JPL and MPC definitions need a semi-major axis under 30 au, and this one is 33 au. It is a body from the region beyond Neptune whose stretched orbit comes inside Neptune's (scattered-disk type). It is currently at a Centaur's distance, which is why the fast or slow search could see it.
+
+**#70. Not checked** (needs an account; none may be made without the owner's yes).
+
+**#74. Consistent with the review branch's note** ("06:00 image is in a chip gap"). I did not check it separately.
+
+**#65, #66, #69, #73, #76:** no verdict.
+
 ## Round 13, 24 December 2026, 13:09 UTC
 
 **#57. Right**, the numbers match `results/followup/peak4_review.md` (33 in 704 images, 21 in 383 unused, 11 in 104 taken after 2024). Two things the review also says: its fluxes are only 0.82 of the first work's (V between 22.6 and 22.9), and the object looks a little wider than a star in the stack, which it puts down to the orbit drifting slightly.
