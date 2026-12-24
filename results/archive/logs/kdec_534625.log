@@ -1,0 +1,2 @@
+534625 images 4 nights/fields 1 V 22.215
+2023-12-03 n25033 V 22.215 {'state': 'ok', 'n': 4, 'nref': 14, 'sn': 4.54, 'sn_exact': 3.15, 'dE': -1.0, 'dN': 0.0, 'G': 21.32, 'static_sn': -1.12, 'star_near': False, 'noise_scale': 0.96, 'zero': -0.1, 'fwhm': 2.32, 'm5_images': [np.float64(20.6), np.float64(20.51), np.float64(20.42), np.float64(20.62)], 'per_image': [2.92, 1.43, 2.54, 2.75], 'best_width': 0.85, 'controls': 1000, 'controls_ge5': 1, 'control_max': 5.43, 'pos_err': 0.34, 'err_exact': 0.4121572766579498, 'flux_exact': 1.2979585115336685} 96 s

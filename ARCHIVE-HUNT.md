@@ -1,15 +1,15 @@
 # Archive hunt: nights that show each object alone
 
-Session A, branch `archive-hunt`, 24 December 2026, written 17:02 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
+Session A, branch `archive-hunt`, 24 December 2026, written 17:33 UTC. This session sent nothing to anyone. The owner sent 11 DECam positions of peak 3 to the Minor Planet Center on 24 December 2026, no answer yet; nothing of the S17 object or peak 4 was sent.
 In `FINDINGS.md` on `main` these are A2 (S17 object), A3 (peak 4) and A1 (peak 3).
 All measurements and checks here were made by AI agents. No astronomer has reviewed them.
 
 ## Answer
 | Object | Nights that show it alone | Best single images | Status |
 |---|---|---|---|
-| **S17 object** (S17 1-3; 955, 1606), r 21.9 in 2018 | **27 nights, 2009 to 2024**: 2 SDSS, 11 Pan-STARRS, 5 DECam, 9 ZTF | S/N 16 (SDSS 2009), 17, 21, 10, 13, 17 (DECam 2018 to 2024). 12 single Pan-STARRS images on 8 nights | Confirmed from the ground by three cameras |
-| **Peak 4** (S19 1-4), r 22.35 | **7 nights, 2010 to 2022, all weak** (S/N 5.1 to 6.2): 5 Pan-STARRS, 2 ZTF. **Three hold in every check of this session** (2010-11-07, 2011-10-23, 2013-11-28) | none, only stacks of one night | The object is well supported. Its single nights are at the limit |
-| **Peak 3** (S23 1-2), r 22.4, outside DECam and CFHT | **6 nights, 2004 to 2014**: 1 SDSS, 5 Pan-STARRS | S/N 12 (SDSS 2004), up to 7.8 in Pan-STARRS. Two or more single images on 3 nights | Confirmed earlier with DECam; now an arc from 2004 |
+| **S17 object** (S17 1-3; 955, 1606), r 21.9 in 2018 | **33 nights, 2009 to 2024**: 2 SDSS, 11 Pan-STARRS, 5 DECam, 9 ZTF, 6 Mt Lemmon | S/N 16 (SDSS 2009), 17, 21, 10, 13, 17 (DECam 2018 to 2024). 12 single Pan-STARRS images on 8 nights | Confirmed from the ground by several cameras |
+| **Peak 4** (S19 1-4), r 22.35 | **10 nights, 2010 to 2024, all weak** (S/N 5.1 to 6.2): 5 Pan-STARRS, 2 ZTF, 3 Mt Lemmon. Three of the first seven hold in every check of this session (2010-11-07, 2011-10-23, 2013-11-28) | none, only stacks of one night | **The object is seen by three cameras.** Its single nights are at the limit |
+| **Peak 3** (S23 1-2), r 22.4, outside DECam and CFHT | **15 nights, 2004 to 2021**: 1 SDSS, 5 Pan-STARRS, 9 Mt Lemmon | S/N 12 (SDSS 2004), up to 7.8 in Pan-STARRS. Two or more single images on 3 nights | Confirmed earlier with DECam; now an arc from 2004 |
 
 No image of peak 4 from a larger telescope was found in any archive that could be asked.
 
@@ -20,11 +20,17 @@ No image of peak 4 from a larger telescope was found in any archive that could b
 | Peak 3 | 11 DECam images and 6 nights | 19.7 / 34 | 45.69 | 0.164 | 27.88 | 42.2 au in 2020, 41.3 au now |
 
 ## Mt Lemmon, Bok and Spacewatch survey images (NASA Planetary Data System, CATCH service)
-**In progress; numbers of this hour.** The rule was pushed first (`RULES.txt`, 15:55 UTC), then tested on five known distant objects, then used.
-- **S17 object**: 14 usable nights so far. The light at the exact predicted places, added without any search, gives **S/N 15.6** where 17.6 is expected (0.89 ± 0.06 of the expected brightness). None of 649 shifted sets does as well (their highest: 5.2). Nights that pass alone so far: 2020-10-23 (S/N 6.9), 2020-11-11 (S/N 5.3), 2021-09-16 (S/N 5.3).
-- **Peak 4**: 8 usable nights so far. The light at the exact predicted places, added without any search, gives **S/N 9.5** where 8.9 is expected (1.06 ± 0.11 of the expected brightness). None of 670 shifted sets does as well (their highest: 4.0). Nights that pass alone so far: 2023-09-22 (S/N 5.2).
+The rule was pushed first (`RULES.txt`, 15:55 UTC), then tested on five known distant objects, then used. One night is four images of 30 s without a filter. A night passes alone at S/N 5 or more inside a circle of 1.0" (1.25" for peak 4), with at most 10 of 1000 empty places as good, nothing fixed at the place on other nights, a star-like width, and S/N 3.5 left without its best image.
+- **S17 object**: 43 usable nights. The light at the exact predicted places, added without any search, gives **S/N 24.8** where 26.3 is expected (0.94 ± 0.04 of the expected brightness; 43 of 43 nights positive). Of 545 shifted sets, none do as well (highest 5.2). **6 nights pass alone:** 2020-10-23 (S/N 6.9), 2020-11-11 (S/N 5.3), 2021-09-16 (S/N 5.3), 2022-01-06 (S/N 5.6), 2023-09-16 (S/N 6.3), 2023-12-04 (S/N 5.4).
+- **Peak 4**: 24 usable nights. The light at the exact predicted places, added without any search, gives **S/N 16.7** where 14.6 is expected (1.15 ± 0.07 of the expected brightness; 24 of 24 nights positive). Of 664 shifted sets, none do as well (highest 3.0). **3 nights pass alone:** 2023-09-22 (S/N 5.2), 2024-10-25 (S/N 5.4), 2024-11-12 (S/N 5.3).
+- **Peak 3**: 30 usable nights. The light at the exact predicted places, added without any search, gives **S/N 24.0** where 20.9 is expected (1.15 ± 0.05 of the expected brightness; 30 of 30 nights positive). Of 692 shifted sets, none do as well (highest 8.5). **9 nights pass alone:** 2020-01-04 (S/N 5.7), 2020-04-19 (S/N 7.6), 2020-05-18 (S/N 7.0), 2020-06-13 (S/N 5.7), 2020-12-23 (S/N 5.1), 2021-03-11 (S/N 5.7), 2021-04-05 (S/N 6.8), 2021-04-18 (S/N 6.3), 2021-06-01 (S/N 5.0).
+- Tables with every night: at the end of the three pages in `results/followup/`.
+- **Known objects first:** outside December 2023 all 6 nights with an expected S/N of 4.5 or more reached S/N 5; 4 of 6 met every condition.
+- An independent check with separate code is running.
 
-**For the other sessions.** This archive is open without an account and gives S/N 3 to 7 per night at V 22 to 22.3, from November 2019 to 2026, over most of the sky north of the far south. `tools/archive/catch.py` makes the list, `css.py` measures. **Take care with the dates:** the header time of some months is wrong by exactly one day (December 2020 and 2024 too early; December 2021 to 2023, March 2020 and mid-March 2024 too late). The date in the file name is right. `css_dates.py` corrects it, and `css_ok.py` checks each night with known asteroids. This was found because four known objects were missing in December 2023; with the corrected date 528381 is back at S/N 5.0.
+**The archive's dates are wrong in some months.** The header time of these Mt Lemmon files is off by exactly one day: December 2020 and December 2024 one day too early; December 2021, 2022 and 2023, 22 March 2020 and 12 and 19 March 2024 one day too late. The date in the file name is right. We found it because known objects were missing in December 2023. Proof: with the header time none of 4 known asteroids on each of 7 nights was at its place; with the corrected date 5 of 5 were on 9 of 10 nights. On the tenth, 2020-12-12, a poor night, it was 1 of 5, so that night does not count. The reason for the fault is not known. `css_dates.py` corrects it. Anyone who uses these files should check this. Every night used here was checked with known asteroids (`css_ok.py`, `css_ok2.py`).
+
+**For the other sessions.** This archive is open without an account and gives S/N 3 to 7 per night at V 22 to 22.3, from November 2019 to 2026. `tools/archive/catch.py` makes the list, `css.py` measures.
 
 ## The pages with all details
 - `results/followup/s0017_1_3_955_1606_single_nights.md`, `peak4_single_nights.md`, `peak3_single_nights.md` (same folder): image names, magnitudes, single images, failures, pictures.
@@ -44,6 +50,7 @@ No image of peak 4 from a larger telescope was found in any archive that could b
 - The nights that do not pass, added at the predicted place, give S/N 7.5 (10 Pan-STARRS nights, 9 positive).
 
 ## What supports peak 4
+- **Mt Lemmon, a camera that played no part in finding it or in its orbit:** S/N 16.7 from 24 nights of 2020 to 2026 at the places predicted before, 1.15 ± 0.07 of the expected light. The highest of 664 shifted sets reaches 3.0.
 - **The nights that did not pass.** 13 Pan-STARRS nights below the limit were never used in the orbit. Added at the exact predicted place, with the stars subtracted, they give **S/N 12.1 where 11.1 is expected**, at 1.09 ± 0.09 of the expected brightness. The independent agent got 12.8 from 14 nights with its own code. The check was thought of after the single nights were known; its rule was pushed before it was calculated.
 - **Pan-STARRS alone gives the same orbit as ZTF alone**: a 39.184 ± 0.004 and 39.188 ± 0.011 au. Random places inside the search regions fit one orbit as well as the five nights do in 54 of 200,000 trials (after the fact).
 - On 2013-11-28 the stack along the motion gives S/N 6.3 and the stack fixed on the sky 2.1.
@@ -89,7 +96,7 @@ Lists cover 2000 to 2026 along each orbit unless a line says otherwise. "Shallow
 | Palomar Transient Factory (PTF, IRSA) | list asked, archive did not answer | the same |
 | WISE, Tautenburg, ALMA, small ESA telescopes (0.45 to 1 m) | shallow, or pointed at something else | the same |
 
-**Peak 3 outside DECam and CFHT:** its own table is in `results/archive/peak3/RESULTS.md`. Subaru HSC holds it on 2018-01-11 (g, 120 s) and 2025-05-05 (g, 60 s) with expected S/N of about 25 and 15 (account needed). Added since: no Suprime-Cam image; Isaac Newton WFC has 9 R images of 90 s from May 2014, but the place is 19.6' north of the centre of a 34' field, so just outside; Kiso KWFC has 13 images of 300 s from 2013-02-11 with an expected S/N of about 1 each (pixels not asked for).
+**Peak 3 outside DECam and CFHT:** its own table is in `results/archive/peak3/RESULTS.md`. Subaru HSC holds it on 2018-01-11 (g, 120 s) and 2025-05-05 (g, 60 s) with expected S/N of about 25 and 15 (account needed). Added since: no Suprime-Cam image; Isaac Newton WFC has 9 R images of 90 s from May 2014, but the place is 19.6' north of the centre of a 34' field, so just outside; Kiso KWFC has 13 images of 300 s from 2013-02-11 with an expected S/N of about 1 each (pixels not asked for). In the Mt Lemmon images peak 3 gives S/N 24.0 from 30 nights, see above.
 
 ## Known objects
 - MPC and JPL lists, the MPC file of isolated tracklets: no object on these orbits.

@@ -7,6 +7,8 @@ for nm in sys.argv[2:]:
         if v['edge_arcsec'] > 12: G.setdefault((int(v['jd_mid'] - .2), v['source'], '' if v['source'] == 'spacewatch' else v['product'].split('_')[-3]), []).append(v)
     N += [(nm, k, sorted(L, key=lambda v: v['jd_mid'])) for k, L in sorted(G.items()) if len(L) >= 2]
 import os; FC = '/tmp/claude-0/s/710951617327/scratchpad/fov.json'; CA = json.load(open(FC)) if os.path.exists(FC) else {}
+if os.environ.get('NEED'):     # only nights with a corrected date or without a "right" so far
+    import glob; OK = {(d['object'], tuple(d['key'])) for f in glob.glob(R + 'cssok*_*.json') for d in json.load(open(f)) if d['state'] == 'right'}; N = [(nm, k, L) for nm, k, L in N if (nm, k) not in OK]
 def fov(x):
     nm, k, L = x; a, b = L[0], L[-1]; ja, jb = sorted((a.get('jd_header', a['jd_mid']), b.get('jd_header', b['jd_mid'])))
     if a['product'] in CA and b['product'] in CA: return CA[a['product']], CA[b['product']]
@@ -16,6 +18,9 @@ def fov(x):
     return None
 with ThreadPoolExecutor(3) as ex: FV = list(ex.map(fov, N))
 json.dump(CA, open(FC, 'w')); print(time.strftime('%H:%M:%S', time.gmtime()), 'nights', len(N), 'corners', sum(f is not None for f in FV), flush=True); E = []
+from functools import lru_cache
+@lru_cache(None)
+def epj(e): return Time(f"{unp(e[0])}{e[1:3]}-{unp(e[3]):02d}-{unp(e[4]):02d}").jd
 unp = lambda c: int(c) if c.isdigit() else ord(c) - 55 if c.isupper() else ord(c) - 61
 for l in gzip.open('/tmp/claude-0/s/710951617327/scratchpad/MPCORB.DAT.gz', 'rt', errors='replace'):
     if len(l) < 160 or not l[8:13].strip().replace('.', '').replace('-', '').isdigit() or l[5:7] != '  ': continue
@@ -23,7 +28,7 @@ for l in gzip.open('/tmp/claude-0/s/710951617327/scratchpad/MPCORB.DAT.gz', 'rt'
     except ValueError: continue
     if H > float(__import__("os").environ.get("HMAX", "16.2")): continue
     e = l[20:25]
-    try: E.append((l[:5], H, Time(f"{unp(e[0])}{e[1:3]}-{unp(e[3]):02d}-{unp(e[4]):02d}").jd, *[float(x) for x in (l[26:35], l[37:46], l[48:57], l[59:68], l[70:79], l[92:103])]))
+    try: E.append((l[:5], H, epj(e), *[float(x) for x in (l[26:35], l[37:46], l[48:57], l[59:68], l[70:79], l[92:103])]))
     except (ValueError, IndexError): continue
 ep = np.array([x[2] for x in E]); u = np.unique(ep, return_counts=True); m = ep == u[0][u[1].argmax()]; E = [x for x, k in zip(E, m) if k]; T0 = float(u[0][u[1].argmax()]); A = np.array([x[1:] for x in E], float); print('asteroids', len(E), 'epoch', T0, flush=True)
 H, _, M, w, om, i, e, a = A.T; M, w, om, i = np.radians([M, w, om, i]); n = np.sqrt(eph.GM / a ** 3); ob = np.radians(84381.448 / 3600); cw, sw, co, so, ci, si = np.cos(w), np.sin(w), np.cos(om), np.sin(om), np.cos(i), np.sin(i)

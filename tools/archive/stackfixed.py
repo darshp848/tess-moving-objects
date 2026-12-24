@@ -1,9 +1,9 @@
-"""Deep Pan-STARRS stack images at the fixed places of all single nights: is a source there? Matched S/N at the place, and what a fixed source as bright as the measured one would give. python stackfixed.py s17|p4 OUT"""
+"""Deep Pan-STARRS stack images at the fixed places of all single nights: is a source there? Matched S/N at the place, and what a fixed source as bright as the measured one would give. python stackfixed.py s17|p4|peak3 OUT [POSITIONS.json]"""
 import sys, json, io, numpy as np, requests, time
 from astropy.io import fits; from astropy.wcs import WCS; from concurrent.futures import ThreadPoolExecutor
 from scipy.ndimage import gaussian_filter, map_coordinates, median_filter
-nm, out = sys.argv[1:3]; P = [p for p in json.load(open(f'../../results/archive/{nm}_positions.json')) if p.get('use', True)]
-B = dict(s17=dict(g=22.87, r=21.94, i=21.55), p4=dict(g=22.95, r=22.35, i=22.1))[nm]
+nm, out = sys.argv[1:3]; P = [p for p in json.load(open(sys.argv[3] if len(sys.argv) > 3 else f'../../results/archive/{nm}_positions.json')) if p.get('use', True)]
+B = dict(s17=dict(g=22.87, r=21.94, i=21.55), p4=dict(g=22.95, r=22.35, i=22.1), peak3=dict(g=23.1, r=22.4, i=22.1))[nm]
 def get(u, p=None):
     for k in range(5):
         try:

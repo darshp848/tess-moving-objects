@@ -9,6 +9,7 @@ O = {}
 for f in glob.glob(R + f'cssok_{nm}_*.json') + glob.glob(R + 'cssok2_*.json'):
     for d in json.load(open(f)):
         if d['object'] == nm and (tuple(d['key']) not in O or O[tuple(d['key'])]['state'] != 'right'): O[tuple(d['key'])] = d
+ST = {(p['image'][:-11], p['image'][-10:]): max(v['at_place'] for v in p['stack'].values()) for p in (json.load(open(R + f'{nm}_css_static.json')) if __import__('os').path.exists(R + f'{nm}_css_static.json') else [])}     # nights without subtraction: the deep Pan-STARRS stack at the place
 T = []; LIST = {}
 for v in json.load(open(R + f'{nm}_catch.json'))['images']: LIST.setdefault((int(v['jd_mid'] - .2), v['source'], '' if v['source'] == 'spacewatch' else v['product'].split('_')[-3]), []).append(v)
 for k in sorted(D):
@@ -17,6 +18,7 @@ for k in sorted(D):
     if d['state'] != 'ok': d['verdict'] = d['state']; T.append(d); continue
     if d['wrong_time']: w.append('read at the wrong header time, empty control')
     elif d['time_label'] != 'right': w.append('f: time label ' + d['time_label'])
+    if (d['key'][1], d['night']) in ST: d['static_sn'] = ST[(d['key'][1], d['night'])]
     if d['star_near'] or abs(d['static_sn']) >= 3.5: w.append('c: ' + ('star near' if d['star_near'] else f"fixed light S/N {d['static_sn']:.1f}"))
     d['in_sum'] = not w
     if d['sn'] < 5: w.append('a: below 5')

@@ -1,0 +1,1 @@
+17:32:04 2025-03-01 catalina_lemmo n18090 ok {'n': 4, 'sn': 4.87, 'sn_expected': 4.17, 'sn_exact': 4.45, 'dE': 0.538, 'dN': -0.205, 'G': 22.17, 'G_exp': 22.33, 'static_sn': 0.05, 'star_near': False, 'fwhm': 2.1, 'per_image': [2.97, 2.78, 3.7, 2.3], 'best_width': 0.85, 'controls': 1000, 'controls_ge5': 0} 114 s

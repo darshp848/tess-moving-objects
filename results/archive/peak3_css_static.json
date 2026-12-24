@@ -1,0 +1,102 @@
+[
+{
+"image": "catalina_bokneosurvey-2025-03-21",
+"ra": 205.48617,
+"dec": 20.01906,
+"stack": {
+"g": {
+"at_place": 9.5,
+"max_1arcsec": 50.9,
+"if_fixed": 6.0,
+"masked": false
+},
+"i": {
+"at_place": 8.4,
+"max_1arcsec": 34.0,
+"if_fixed": 10.0,
+"masked": false
+},
+"r": {
+"at_place": 10.9,
+"max_1arcsec": 53.0,
+"if_fixed": 9.6,
+"masked": false
+}
+}
+},
+{
+"image": "catalina_bokneosurvey-2025-03-23",
+"ra": 205.45114,
+"dec": 20.03958,
+"stack": {
+"g": {
+"at_place": 0.9,
+"max_1arcsec": 2.1,
+"if_fixed": 5.2,
+"masked": false
+},
+"i": {
+"at_place": 0.9,
+"max_1arcsec": 1.6,
+"if_fixed": 9.6,
+"masked": false
+},
+"r": {
+"at_place": 0.7,
+"max_1arcsec": 1.8,
+"if_fixed": 10.2,
+"masked": false
+}
+}
+},
+{
+"image": "catalina_bokneosurvey-2026-01-14",
+"ra": 207.29291,
+"dec": 18.58247,
+"stack": {
+"g": {
+"at_place": -0.3,
+"max_1arcsec": 0.8,
+"if_fixed": 6.0,
+"masked": false
+},
+"i": {
+"at_place": -1.3,
+"max_1arcsec": 0.1,
+"if_fixed": 9.9,
+"masked": false
+},
+"r": {
+"at_place": 0.7,
+"max_1arcsec": 1.3,
+"if_fixed": 9.9,
+"masked": false
+}
+}
+},
+{
+"image": "catalina_bokneosurvey-2026-05-31",
+"ra": 205.51543,
+"dec": 19.6328,
+"stack": {
+"g": {
+"at_place": 0.1,
+"max_1arcsec": 0.6,
+"if_fixed": 6.3,
+"masked": false
+},
+"i": {
+"at_place": -1.6,
+"max_1arcsec": 0.3,
+"if_fixed": 11.3,
+"masked": false
+},
+"r": {
+"at_place": -1.4,
+"max_1arcsec": 0.2,
+"if_fixed": 11.4,
+"masked": false
+}
+}
+}
+]

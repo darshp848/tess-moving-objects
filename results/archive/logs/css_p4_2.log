@@ -1,0 +1,1 @@
+17:24:09 2026-01-06 catalina_lemmo n38033 ok {'n': 4, 'sn': 2.8, 'sn_expected': 1.98, 'sn_exact': 2.68, 'dE': -0.09, 'dN': 0.54, 'G': 21.94, 'G_exp': 22.33, 'static_sn': -0.49, 'star_near': False, 'fwhm': 2.3, 'per_image': [1.4, 1.68, 1.47, 1.61], 'best_width': 1.0, 'controls': 200, 'controls_ge5': 0} 229 s

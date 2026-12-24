@@ -6,12 +6,23 @@ import threading; _loc = threading.local()
 def sess():
     if not hasattr(_loc, 's'): _loc.s = requests.Session()
     return _loc.s
+import fcntl, contextlib
+@contextlib.contextmanager
+def slot(n=3):     # never more than n requests at once from all processes together
+    fs = [open(f'{DIR}slot{i}', 'w') for i in range(n)]; got = None
+    while got is None:
+        for f in fs:
+            try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB); got = f; break
+            except OSError: pass
+        else: time.sleep(.05)
+    try: yield
+    finally: [f.close() for f in fs]
 def fetch(url, ra, de, size=10.):
     f = DIR + hashlib.md5(f'{url}{ra:.4f}{de:.4f}{size}'.encode()).hexdigest()[:16] + '.fits'
     if os.path.exists(f): return f
     for k in range(5):
         try:
-            z = sess().get(url, params=dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', size=f'{size:.2f}arcmin', format='fits'), timeout=90)
+            with slot(): z = sess().get(url, params=dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', size=f'{size:.2f}arcmin', format='fits'), timeout=90)
             if z.ok and z.content[:6] == b'SIMPLE': open(f + '.p', 'wb').write(z.content); os.replace(f + '.p', f); return f
         except requests.RequestException: pass
         time.sleep(2 + 3 * k)
@@ -81,7 +92,7 @@ def listing(ra, de, a, b, src='catalina_lemmon', rad=.5):
         except (requests.RequestException, ValueError, KeyError): pass
         time.sleep(2 + 3 * k)
     return []
-NT = int(os.environ.get('CSS_THREADS', 2))
+NT = int(os.environ.get('CSS_THREADS', 2)); NZ = int(os.environ.get('CSS_NZ', 1000))
 _ex = ThreadPoolExecutor(NT)
 def loadall(L, ra, de, n=NT):
     for ex in (_ex,): F = list(ex.map(lambda v: fetch(v['cutout'], ra, de), L))
@@ -114,8 +125,12 @@ def night(L, P, where, src='catalina_lemmon', nref=14, rad=1.0, step=.25, nc=100
     def stack(e, n, wide=1.):
         f, s, each = comb(M, e, n, pl, wide); b, t, _ = comb(R, e, n, lambda m: (r0, d0), wide) if R else (np.zeros(len(e)), np.zeros(len(e)), 0); return f - b, np.hypot(s, t), each, b, t
     f, s, *_ = stack(CE[ii], CN[ii]); cf, cs = f, s; ns = float(1.4826 * np.nanmedian(abs(f / s - np.nanmedian(f / s)))); z0 = float(np.nanmedian(f / s)); ns = max(ns, .9)
-    E, N = (CE[ii][:, None] + GX).ravel(), (CN[ii][:, None] + GY).ravel(); f, s, *_ = stack(E, N); zc = np.nanmax((f / s).reshape(len(ii), -1), 1) / ns
-    f, s, each, b, t = stack(GX, GY); z = f / s / ns; j = int(np.nanargmax(z)); from scipy.optimize import minimize
+    ig = ii[:NZ]
+    def search(ig): E, N = (CE[ig][:, None] + GX).ravel(), (CN[ig][:, None] + GY).ravel(); f, s, *_ = stack(E, N); return np.nanmax((f / s).reshape(len(ig), -1), 1) / ns
+    zc = search(ig)
+    f, s, each, b, t = stack(GX, GY); z = f / s / ns; j = int(np.nanargmax(z));
+    if z[j] > 4.7 and len(ig) < len(ii): zc = np.r_[zc, search(ii[NZ:])]     # all 1000 places are searched when the night can reach 5
+    from scipy.optimize import minimize
     fun = lambda v: 1e3 if np.hypot(*v) > rad else -float((lambda q: q[0][0] / q[1][0])(stack(np.array([v[0]]), np.array([v[1]])))); q = minimize(fun, [GX[j], GY[j]], method='Nelder-Mead', options=dict(xatol=.01, fatol=1e-4, initial_simplex=[[GX[j], GY[j]], [GX[j] - .12 * (1 if GX[j] > 0 else -1), GY[j]], [GX[j], GY[j] - .12 * (1 if GY[j] > 0 else -1)]])); e, n = q.x; e, n = np.array([e]), np.array([n]); f, s, each, b, t = stack(e, n); f0, s0, *_ = stack(np.array([0.]), np.array([0.])); wd = [.5, .7, .85, 1., 1.2, 1.5, 2.]; zw = [float((lambda q: q[0][0] / q[1][0])(stack(e, n, w))) for w in wd]
     if save: np.savez_compressed(save, f=np.r_[f0, cf].astype(np.float32), e=np.r_[s0, cs].astype(np.float32) * ns, z=zc.astype(np.float32))
-    fw = float(np.median([m.p[0] * m.scale for m in M])); sn = float(f[0] / s[0] / ns); tie = float(np.hypot(*np.mean([m.tie * m.scale for m in M], 0)) / np.sqrt(2)); jm = float(np.average([m.jd for m in M], weights=[1 / m.flux(*off(*pl(m), e, n))[1][0] ** 2 for m in M])); return dict(state='ok', n=len(M), nref=len(R), utc=Time(jm, format='jd').iso[:21], jd_mid=jm, sn=round(sn, 2), dE=round(float(e[0]), 3), dN=round(float(n[0]), 3), G=round(float(22 - 2.5 * np.log10(max(f[0], 1e-6))), 2), G_err=round(float(1.086 / max(sn, .1)), 2), sn_exact=round(float(f0[0] / s0[0] / ns), 2), flux_exact=float(f0[0]), err_exact=float(s0[0] * ns), static_sn=round(own_static, 2), static_flux=float(b[0]), star_near=bool(own_star), noise_scale=round(ns, 2), zero=round(z0, 2), fwhm=round(fw, 2), m5_images=[round(m.m5, 2) for m in M], images=[m.name for m in M], per_image=[round(float((a[0] - b[0]) / a_[0]), 2) for a, a_ in each], best_width=wd[int(np.argmax(zw))], sn_without_best=(lambda q: round(float((sum(x / y ** 2 for x, y in q) / sum(1 / y ** 2 for x, y in q)) * np.sqrt(sum(1 / y ** 2 for x, y in q)) / ns), 2))(sorted([(float(a[0] - b[0]), float(a_[0])) for a, a_ in each], key=lambda v: v[0] / v[1])[:-1]), widths=[round(v / ns, 2) for v in zw], controls=len(ii), controls_ge5=int((zc >= 5).sum()), controls_as_high=int((zc >= sn).sum()), control_max=round(float(np.nanmax(zc)), 2), pos_err=round(float(np.hypot(np.hypot(fw, .68 * np.median([m.scale for m in M])) / 2.355 / max(sn, .1) * 1.414, tie)), 2), refs=sorted({m.name[4:12] for m in R}))
+    fw = float(np.median([m.p[0] * m.scale for m in M])); sn = float(f[0] / s[0] / ns); tie = float(np.hypot(*np.mean([m.tie * m.scale for m in M], 0)) / np.sqrt(2)); jm = float(np.average([m.jd for m in M], weights=[1 / m.flux(*off(*pl(m), e, n))[1][0] ** 2 for m in M])); return dict(state='ok', n=len(M), nref=len(R), utc=Time(jm, format='jd').iso[:21], jd_mid=jm, sn=round(sn, 2), dE=round(float(e[0]), 3), dN=round(float(n[0]), 3), G=round(float(22 - 2.5 * np.log10(max(f[0], 1e-6))), 2), G_err=round(float(1.086 / max(sn, .1)), 2), sn_exact=round(float(f0[0] / s0[0] / ns), 2), flux_exact=float(f0[0]), err_exact=float(s0[0] * ns), static_sn=round(own_static, 2), static_flux=float(b[0]), star_near=bool(own_star), noise_scale=round(ns, 2), zero=round(z0, 2), fwhm=round(fw, 2), m5_images=[round(m.m5, 2) for m in M], images=[m.name for m in M], per_image=[round(float((a[0] - b[0]) / a_[0]), 2) for a, a_ in each], best_width=wd[int(np.argmax(zw))], sn_without_best=(lambda q: round(float((sum(x / y ** 2 for x, y in q) / sum(1 / y ** 2 for x, y in q)) * np.sqrt(sum(1 / y ** 2 for x, y in q)) / ns), 2))(sorted([(float(a[0] - b[0]), float(a_[0])) for a, a_ in each], key=lambda v: v[0] / v[1])[:-1]), widths=[round(v / ns, 2) for v in zw], controls=len(zc), controls_ge5=int((zc >= 5).sum()), controls_as_high=int((zc >= sn).sum()), control_max=round(float(np.nanmax(zc)), 2), pos_err=round(float(np.hypot(np.hypot(fw, .68 * np.median([m.scale for m in M])) / 2.355 / max(sn, .1) * 1.414, tie)), 2), refs=sorted({m.name[4:12] for m in R}))

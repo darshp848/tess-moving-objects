@@ -128,3 +128,31 @@ Session R asked JPL's identification service at four dates: none within 2'. SkyB
 - 2010-10-31: the object was 1.4" from a star of r 19.0. With the stars subtracted S/N 4.0: below the limit.
 - 2014-12-13 and the other nights marked above: no usable pixel.
 - SDSS scanned the region on 2005-12-06; the place was just off the chip.
+
+<!-- css start -->
+## Mt Lemmon survey images, 2019 to 2026 (added 24 December 2026, evening)
+
+Images of the Catalina Sky Survey (1.5 m telescope G96, no filter, four images of 30 s a night), from the public CATCH service of the NASA Planetary Data System. Rule, places and changes were pushed before the pixels (`results/archive/RULES.txt`, 15:55 UTC and later). The program was first tested on five known distant objects (gate passed, `css_known.json`).
+
+- **All usable Mt Lemmon nights, added at the exact predicted place, no search:** 24 nights, S/N **16.7** where 14.6 is expected, 1.15 ± 0.07 of the expected light, 24 of 24 positive; 0 of 664 shifted sets do as well, highest 3.0, scatter 1.02.
+
+- **The nights that do not pass alone:** 21 nights, S/N **14.3** where 13.3 is expected, 1.08 ± 0.07 of the expected light, 21 of 21 positive; 0 of 664 shifted sets do as well, highest 3.1, scatter 1.02.
+- The object was measured on 36 nights. 12 of them do not count: 7 a star too close, 5 fixed light at the place.
+- Not measured: 2020-12-18 (fewer than 4 images of other nights).
+
+**Nights that pass alone** (S/N 5 or more within the small search circle, and all other cuts):
+
+| Middle (UTC) | Station | RA (deg) | Dec (deg) | Error (") | S/N (expected) | S/N at the exact place | Offset E, N (") | G | Single images, S/N | Empty places that reach 5 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2023-09-22 11:29:25 | G96 | 87.50168 | +39.21014 | 0.37 | 5.2 (3.0) | 4.7 | +0.83, -0.26 | 21.8 | 3.0, 4.2, 2.0, 2.7 | 7 of 1000 |
+| 2024-10-25 08:52:00 | G96 | 89.70041 | +39.24283 | 0.30 | 5.4 (4.0) | 5.4 | +0.09, -0.14 | 22.0 | 3.4, 2.2, 3.8, 2.3 | 0 of 1000 |
+| 2024-11-12 07:59:52 | G96 | 89.36968 | +39.33535 | 0.35 | 5.3 (3.1) | 5.2 | -0.05, +0.39 | 21.7 | 2.9, 2.5, 1.7, 3.7 | 1 of 1000 |
+
+All nights: S/N / expected S/N. Star: a star is too close or fixed light is there, not counted.
+
+2020-01-19 3.6/3.6, 2021-11-04 4.0/4.1, 2022-09-23 2.9/4.1, 2022-10-07 3.1/3.4, 2022-11-02 4.3/3.7, 2022-11-25 0.4/1.6, 2023-02-10 2.7/3.0, 2023-03-04 2.6/2.0, 2023-04-08 star, 2023-09-22 4.7/3.0, 2023-10-21 2.2/2.8, 2023-11-22 star, 2023-12-03 star, 2024-03-12 5.0/3.0, 2024-04-21 star (time not proven), 2024-09-30 star, 2024-10-13 4.2/2.5, 2024-10-25 5.4/4.0, 2024-10-26 star, 2024-11-12 5.2/3.1, 2025-01-01 star, 2025-01-05 star, 2025-01-21 0.4/1.5, 2025-02-24 2.9/2.4, 2025-03-19 star, 2025-10-01 3.8/2.9, 2025-10-24 3.0/3.0, 2025-11-04 star, 2025-11-11 2.6/2.5, 2025-12-09 2.5/2.0, 2025-12-15 1.9/1.7, 2025-12-18 4.5/3.4, 2026-01-06 2.7/2.0, 2026-01-21 4.0/3.4, 2026-02-10 star, 2026-03-09 star.
+
+Errors hold the fit error and a floor of 0.2" (1 sigma, each axis). The floor was set after the fact: with it the scatter around the orbits is as expected for all three objects.
+
+The file dates of some months are wrong by one day in the archive. They were corrected with the date in the file name and proven with known asteroids (`RULES.txt`, changes 2 and 3).
+<!-- css end -->
