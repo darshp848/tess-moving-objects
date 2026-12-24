@@ -5,7 +5,7 @@
  "s0022_1_3_slow rev 1594 1175": "reversed track",
  "s0009_1_4 fwd 700 810": "ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place",
  "s0009_1_4 rev 674 811": "reversed track; residue of (85) Io",
- "s0030_1_3 fwd 794 1341": "UNEXPLAINED. Point-like, steady growth in both orbits. Worker E's code: S/N 10.8 forward, 4.1 reversed, 1 px away; best distance about 12 au, a circular orbit at this speed is at 13.7. Second look: S43 1-1 is running (73% of orbits)",
+ "s0030_1_3 fwd 794 1341": "MOST LIKELY ALREADY KNOWN: GCT0088 (Cerati, SkyDex; no MPC designation in that list): a 24.16, e 0.489, i 29.2, r 13.3 au. Its orbit, with the place along it left free, gives speed 9.3 px/day (measured 9.6), direction 257.1 deg (257.4), V 21.8, path within 2.9 px. Worker E's code confirms the peak: 10.8 forward, 4.1 reversed",
  "s0030_1_3 fwd 565 1536": "ARTEFACT: almost all the signal comes from the second half; the first half is masked and shows stripes",
  "s0030_1_3_slow fwd 291 125": "ARTEFACT, probable: two peaks 30 px apart on the same strip, V 20.7 at z 7.6 means very low weight",
  "s0030_1_3_slow fwd 267 105": "ARTEFACT, probable: see the peak at 291, 125",

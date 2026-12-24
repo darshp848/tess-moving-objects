@@ -49,3 +49,32 @@ in images of other nights, star-like, one orbit for all, 50 shifted control plac
 2026-12-24 12:50 UTC. RESULT 2a: PASS. 83 images of days -81 to 127, S/N 8.59, 200 shifted places median 3.1, highest 5.1, p 0.005 (lowest possible).
  2b CANNOT BE DONE: with the refitted orbit the place on 12 Feb 2021 (22.749 -1.959) is outside the CFHT field. No CFHT pixel was loaded.
  One orbit through all 166 images of the season: S/N 20.1, 300 rigid shifts reach 3.8 at most. r 13.38 au, a 24.36, e 0.493, i 29.19.
+
+2026-12-24 12:54 UTC. KNOWN AGAIN, with the fitted orbit against the merged reported-object list (/home/user/work/kd/supp.json, 3152 entries).
+ MATCH: GCT0088 (SkyDex, G. Cerati, gct-archive-407-tnos, catalog.csv; class Centaur, 17 nights from 2014-08-16 to 2024-12-09, column submitted_to_mpc "no").
+            a        e       i       node     peri
+ this peak  24.366   0.493   29.187  44.352   294.11   (ZTF 2020-21 season and TESS, heliocentric, Oct 2020)
+ GCT0088    24.163   0.4885  29.193  44.377   294.616  (epoch and centre not given; no mean anomaly and no positions published)
+ Orbit planes differ by 0.01 deg; the next entry is 2.1 deg away. The match was found AFTER tests 1 and 2a.
+
+2026-12-24 13:04 UTC. RULE 3 for DECam images of 2018 and 2019, written before any of their pixels were loaded (only the viewer list was read).
+ The orbit is the chain fitted to the 2020-21 ZTF season and the TESS track (ch3). The match with GCT0088 was already known; its elements are not used.
+ Images whose chip holds the predicted place (Legacy Surveys DR10 viewer, July 2018 to April 2021), place at mid-exposure, 1 sigma E and N, correlated:
+  c4d_191009_032829 i  18.487092 -11.261210   3.8 x 3.4 arcsec
+  c4d_180911_034408 r  12.929568 -18.357480   11.3 x 12.0
+  c4d_180911_034902 g  12.929384 -18.357550   11.3 x 12.0
+  c4d_180908_040259 g  13.084802 -18.295517   11.2 x 12.0
+  c4d_180901_091721 z  13.412086 -18.146942   11.0 x 11.9
+ Expected: r 21.9 to 22.5, i 21.6 to 22.3, g 22.4 to 23.3, z 21.4 to 22.2. An image counts at 5 sigma depth g 23.8, r 23.0, i 22.7, z 22.4 or deeper.
+ Step 1: the image of 2019-10-09. Pass: a source with S/N >= 5 inside the 95% ellipse (cloud covariance plus 0.2 arcsec per axis), S/N < 3.5
+  within 2 px at that place in every one of up to 12 images of other nights (at least 3) and their mean < 3.5, width 0.75 to 1.35 of the stars.
+ Step 2: refit with that place; write the new places for the four 2018 images here; then the same test there. All must lie on one orbit (chi2 p > 0.01).
+ Control: 50 shifted places on the same chip. Two nights passing = the orbit is confirmed by single deep images. Fail = a deep enough image with the
+  whole ellipse on good pixels and no such source.
+
+2026-12-24 13:06 UTC. STEP 1 IS NOT A TEST: the place on 2019-10-09 lies 40 px off the edge of the chip (none of the ellipse on pixels). No source was judged.
+ File times are exposure starts (MJD-OBS agrees to 1 s); all places below are at start plus half the exposure.
+ CHANGE OF ORDER, before any source of the 2018 images was looked at (only image sizes and headers were read): the season orbit (ch3) is tested directly on
+  c4d_180908_040259 g  13.084744 -18.295541  cov E,N 124.8 126.8 143.5 arcsec^2  all of the ellipse on the chip
+  c4d_180901_091721 z  13.412034 -18.146967  cov 120.4 123.8 142.6               all on the chip
+ with the rule above. Then refit, write the new places, and test 11 Sep r and g (place about 10 px from the chip edge).
