@@ -70,3 +70,7 @@ Session P found link A on its own, with the same orbit, and calls it a linked ca
 
 ## Asteroids on the path of link A
 Session R's `crossing.py`: S20 peak dose 0.06, S47 1-1 peak dose 0.24 (z gained is roughly 1.3 x dose). Catalogued asteroids do not explain either peak.
+
+## Han et al. 2026, checked 17:32 UTC
+Compared with the 11 objects and 8 candidates of arXiv 2611.18452, as session K typed them (`tools/k/han_elements.csv`, `tools/k/han2026.csv` on `known-desk`): elements, distance from the Sun, and CCDs. **None is A, B or C.** Nearest for B: Candidate-4 (a 63, i 37.2), but it was 37.9 and 38.7 au from the Sun on southern CCDs (S67 1-2, S95 1-4), and B was 28.8 au from it in January 2020. On S20 and S47 the paper lists only TNO-3, on camera 1 CCD 1 (i 27.1, 39.5 au). The comparison uses my heliocentric elements of 2020, not the paper's barycentric frame; the inclination and distance hardly depend on that.
+Still open: SkyDex and GCT against the joint orbits, and GCT0346 for link C. I do not have those element lists on this machine.
