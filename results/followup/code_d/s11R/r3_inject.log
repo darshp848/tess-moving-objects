@@ -1,0 +1,2 @@
+images [('c4d_190427_062432', 'r', 23.36), ('c4d_190427_063350', 'z', 22.89)] reference FWHM " [0.94, 1.03, 1.22, 0.94, 0.98] grid points 8984 area arcsec2 562
+expected S/N for V 22 [24.1 20.6]

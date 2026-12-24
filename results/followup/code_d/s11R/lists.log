@@ -1,0 +1,48 @@
+orbit a 8.7 e 0.26 rows 36 
+  check of place: nearest orbit 209.4 arcsec
+orbit a 8.2 e 0.22 rows 34 
+  check of place: nearest orbit 189.8 arcsec
+orbit a 9.5 e 0.34 rows 37 
+  check of place: nearest orbit 221.0 arcsec
+('CTIO-4m/DECam', 'c4d_190427_064909_ori.fits.fz') {'day': -9.549, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_064909_oki_r_v1.fits.fz') {'day': -9.549, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_064909_ooi_r_v1.fits.fz') {'day': -9.549, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_064909_opi_r_v1.fits.fz') {'day': -9.549, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_064909_ooi_r_ls10.fits.fz') {'day': -9.549, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_063350_ori.fits.fz') {'day': -9.56, 'filt': 'z', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_063350_oki_z_v1.fits.fz') {'day': -9.56, 'filt': 'z', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_063350_ooi_z_v1.fits.fz') {'day': -9.56, 'filt': 'z', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_063350_opi_z_v1.fits.fz') {'day': -9.56, 'filt': 'z', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_063350_ooi_z_ls10.fits.fz') {'day': -9.56, 'filt': 'z', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_062432_ori.fits.fz') {'day': -9.566, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_062432_oki_r_v1.fits.fz') {'day': -9.566, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_062432_ooi_r_v1.fits.fz') {'day': -9.566, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_062432_opi_r_v1.fits.fz') {'day': -9.566, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_062432_ooi_r_ls10.fits.fz') {'day': -9.566, 'filt': 'r', 'exp': '40', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_010314_ori.fits.fz') {'day': -9.789, 'filt': 'z', 'exp': '50', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_010314_oki_z_v1.fits.fz') {'day': -9.789, 'filt': 'z', 'exp': '50', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_010314_ooi_z_v1.fits.fz') {'day': -9.789, 'filt': 'z', 'exp': '50', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_010314_opi_z_v1.fits.fz') {'day': -9.789, 'filt': 'z', 'exp': '50', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190427_010314_ooi_z_ls10.fits.fz') {'day': -9.789, 'filt': 'z', 'exp': '50', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190607_025823_ori.fits.fz') {'day': 31.291, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190607_025823_oki_g_v1.fits.fz') {'day': 31.291, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190607_025823_ooi_g_v1.fits.fz') {'day': 31.291, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190607_025823_opi_g_v1.fits.fz') {'day': 31.291, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190607_025823_ooi_g_ls9.fits.fz') {'day': 31.291, 'filt': 'g', 'exp': '90', 'n': 3}
+('ESO-VST/OMEGACAM', 'OMEGA.2019-06-28T02:24:02.046') {'day': 52.267, 'filt': 'R_SDSS', 'exp': '150', 'n': 3}
+('ESO-VST/OMEGACAM', 'OMEGA.2019-06-28T02:27:16.336') {'day': 52.27, 'filt': 'R_SDSS', 'exp': '150', 'n': 3}
+('ESO-VST/OMEGACAM', 'OMEGA.2019-06-28T02:30:30.947') {'day': 52.272, 'filt': 'R_SDSS', 'exp': '150', 'n': 3}
+('ESO-VST/OMEGACAM', 'OMEGA.2019-06-28T02:33:45.388') {'day': 52.274, 'filt': 'R_SDSS', 'exp': '150', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190215_082638_ori.fits.fz') {'day': -80.481, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190215_082638_oki_g_v1.fits.fz') {'day': -80.481, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190215_082638_ooi_g_v1.fits.fz') {'day': -80.481, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190215_082638_opi_g_v1.fits.fz') {'day': -80.481, 'filt': 'g', 'exp': '90', 'n': 3}
+('CTIO-4m/DECam', 'c4d_190215_082638_ooi_g_ls9.fits.fz') {'day': -80.481, 'filt': 'g', 'exp': '90', 'n': 3}
+('LCO/cpt_0m4a_kb84', 'cpt0m407-kb84-20190728-0070-e00') {'day': 82.87, 'filt': 'rp', 'exp': '10', 'n': 1}
+('LCO/cpt_0m4a_kb84', 'cpt0m407-kb84-20190728-0070-e91') {'day': 82.87, 'filt': 'rp', 'exp': '10', 'n': 1}
+('ZTF', 'ztf_20180620214225_000320_zr_c02_o_q4_sciimg') {'day': -320.619, 'filt': 'zr', 'exp': '30', 'n': 1}
+('ZTF', 'ztf_20180620175220_000320_zg_c02_o_q4_sciimg') {'day': -320.658, 'filt': 'zg', 'exp': '30', 'n': 1}
+('ZTF', 'ztf_20180605231262_000320_zg_c02_o_q4_sciimg') {'day': -335.602, 'filt': 'zg', 'exp': '30', 'n': 1}
+no answer []
+viewer exposures at the path, all nights 136 within 60 d in time [np.float64(-9.79), np.float64(-9.69), np.float64(-9.65), np.float64(-9.57), np.float64(-9.56), np.float64(-9.56), np.float64(-9.56), np.float64(-9.55), np.float64(-9.5), np.float64(-9.5), np.float64(30.34), np.float64(30.34), np.float64(31.29), np.float64(31.29), np.float64(33.23), np.float64(33.25), np.float64(33.25), np.float64(33.27), np.float64(33.32)]
+on the object {'c4d_190427_062432': ('decam-850527-S16', np.float64(-9.566)), 'c4d_190427_063350': ('decam-850535-S16', np.float64(-9.56))}
