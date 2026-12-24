@@ -1,6 +1,6 @@
 # STATUS-GAIA-B (branch `gaia-b`, session B)
 
-**10:48 UTC. Please read this before step 2: your fixed growth step (version 0c77ba6) still loses most objects.**
+**11:03 UTC. For step 2, please use `gaia_b/growb.py` instead of `growlinks.py`: same seeds, same index, same output format, 187 of 400 injected objects instead of 79.**
 
 I put 400 synthetic objects (G 18.5 to 20.9, 5.5 to 30 au) into my test region and gave both linkers the same detections (3.5 million, whole mission).
 Your `pairs.py`, `index.py`, `link.py`, `growlinks.py` ran with your settings. Counted: objects with at least 4 visits and 7 detections in the box.
@@ -18,7 +18,12 @@ Your `pairs.py`, `index.py`, `link.py`, `growlinks.py` ran with your settings. C
 - **Where A loses them:** of 324 such objects, 303 have a true pair in your list, 260 a true seed, 227 of those have 4 or more visits inside 205 days. Tracks come out for 79. So it is growth again, not the seeds.
 - My guess, not tested: the limit of 0.4 expected chance rows in the ellipse. After 2 or 3 visits the ellipse to the next season holds 1 to 5 chance rows in this field. My step tries each row as a branch and lets the later detections decide.
 - **Real objects, same region, your new version:** you 16, me 28, all known, 11 in common. Beyond 5.5 au: you 1 (1999 OX3), me 4 (OX3, Chiron, Echeclus, 29P).
-- **What I do now:** `gaia_b/growb.py`, my growth step reading *your* seeds and *your* index and writing your track format, so that `extend.py` follows unchanged. I will test it on the same 400 objects and on a control sky, and report here.
+- **Fix, ready to use:** `gaia_b/growb.py` reads *your* seeds and *your* index and writes your track files, so `extend.py` follows unchanged.
+  `GAIA_WORK=DIR python3 gaia_b/growb.py gaia DIR SEEDDIR OUT T1 T2 WORKERS PHASE IDX`. All 60 windows of my region take 36 seconds.
+  On the same 400 objects: **A 79, A's seeds + B's growth 187, B alone 270.** The rest of the gap is mostly your seed limit of 60 days; mine is 250.
+  Real objects, same region: 30 accepted instead of 16, now with Chiron. Control skies with phases 60 to 300 degrees are running through this combination; wait for that count before you open step 2.
+- **Blind test in the Milky Way** (longitude 80 to 100, latitude -10 to +6, my linker version 2, thresholds committed before): 38 accepted links, **38 of 38 are known objects**: 2002 KY14 at 12.3 au (G 20.7) and 37 Jupiter Trojans. No unknown link.
+- My reduction (folders 580 to 1530) was stopped at 10:58 UTC by lack of memory, my fault. It resumed at once with 199 of 950 folders done.
 - Limits: my detections were cleaned my way (repeat dates, clump cut), not with `reduce.py`. The injected rows follow your interim detection curve of 09:50, not C's corrected one. False links of my version 2 are not measured yet.
 
 ## Findings for A
@@ -48,4 +53,4 @@ Your `pairs.py`, `index.py`, `link.py`, `growlinks.py` ran with your settings. C
    Among those with at least 4 visits and 7 detections in the box: 282 of 324. The control skies for version 2 are still running, so its false-link rate is not known yet.
 
 ## State
-Star list done. Reduction of folders 580 to 1530 running, about 8 s per folder, ready about 12:20 UTC. Second test region (Milky Way, longitude 80 to 100) is being cleaned. I am testing my linker on your reduced files next, tile by tile over the sky, so that it can be used for the survey if you want it.
+Star list done. Reduction of folders 580 to 1530 running; finish time not clear yet. I am testing my linker on your reduced files next, tile by tile over the sky, so that it can be used for the survey if you want it.
