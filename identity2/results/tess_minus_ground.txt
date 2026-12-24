@@ -1,0 +1,16 @@
+A2 s17-1-3-slow-956-1607 z 8.6 mean E -1.3 N -1.5 end minus start E -5.6 N -0.8 largest 6.3
+A2 s43-1-2-slow-1753-329 z 8.0 mean E -4.3 N +1.0 end minus start E +3.5 N +1.5 largest 8.1
+A3 s19-1-4-slow-72-1900 z 9.8 mean E -1.8 N +2.8 end minus start E -0.5 N -8.6 largest 6.1
+A3 s73-1-3-slow-1918-1537 z 8.5 mean E -1.8 N -4.5 end minus start E +5.5 N -8.8 largest 12.8
+A4 s7-1-3-slow-1666-1977 z 8.2 mean E +1.0 N +2.5 end minus start E -0.4 N +7.2 largest 8.1
+A5 s7-1-4-slow-784-1742 z 8.4 mean E -2.5 N -3.4 end minus start E -8.7 N -2.0 largest 6.8
+A5 s34-1-4-slow-1667-1962 z 8.2 mean E +2.0 N -2.2 end minus start E -3.9 N -1.4 largest 6.4
+A6 s6-1-4-fast-960-1072 z 10.0 mean E -0.9 N -0.7 end minus start E -9.2 N +17.0 largest 12.2
+A6 s33-1-3-fast-1412-169 z 6.7 mean E +4.4 N +2.5 end minus start E -3.7 N +10.7 largest 9.2
+A7 s19-1-2-fast-848-803 z 9.1 mean E +1.4 N +0.5 end minus start E -0.0 N -5.5 largest 10.9
+A7 s73-1-4-fast-418-1790 z 9.0 mean E -0.1 N -3.1 end minus start E +8.7 N -10.9 largest 12.5
+A10 s17-1-4-fast-1315-548 z 8.7 mean E +0.3 N +2.7 end minus start E +7.4 N -12.0 largest 9.0
+A11 s18-1-3-slow-867-1974 z 9.6 mean E +1.0 N -2.3 end minus start E -4.1 N -2.0 largest 4.8
+A13 s20-1-1-slow-1120-1824 z 7.3 mean E +1.7 N -4.2 end minus start E -14.5 N -8.5 largest 9.8
+A13 s47-1-1-slow-1705-1823 z 8.3 mean E +1.7 N +0.7 end minus start E +2.2 N -5.3 largest 5.6
+median of 15 tracks [ 0.3 -0.7] spread [2.1 2.5]

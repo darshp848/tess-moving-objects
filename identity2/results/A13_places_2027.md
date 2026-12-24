@@ -1,6 +1,6 @@
 # A13, places from January to June 2027
 
-From `A13_orbit_final.json`, seen from Kitt Peak. Errors are formal and probably too small by a factor of two or more. r about 22.4 to 22.5.
+From `A13_orbit_final.json`, seen from Kitt Peak. Errors are formal and too small: they lean on ZTF. The single-night positions alone give 7 arcsec, 6 arcsec from these places. Search 10 arcsec around. r about 22.4 to 22.5.
 
 | 0h UTC | RA (J2000) | Dec | Motion E, N, arcsec/h | 1 sigma, arcsec | Sun angle | Distance from Earth, au |
 |---|---|---|---|---|---|---|

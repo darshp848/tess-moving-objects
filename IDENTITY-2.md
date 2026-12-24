@@ -7,7 +7,7 @@
 2. **A13 is not HSC0857.** At the dates of Giorgi's own eight positions the two are 85 to 87 deg apart. Only the orbit plane is alike.
 3. **Two unnamed links are objects of others.** L10 (S7 1-3 with S34 1-4) is **2026 GV20**, L21 (S9 1-3 with S36 1-3) is **2026 DB72**, both reported by Rubin (DB72 with DECam positions of 2020). The credit is theirs.
 4. **A2 to A11 and A13: no published object comes within 1.5 deg** of them at its own dates. The only isolated tracklets on their paths are the three already known (A6, A7). A12 stays open against 17 objects, 14 of them only because the fit does not converge.
-5. **The task's own rule for A13 (both TESS seasons in ZTF) was not passed:** season 2 has 13 usable images. The confirmation rests on further windows and on single nights, each with a rule pushed first.
+5. **The task's own rule for A13 (both TESS seasons in ZTF) was not passed:** season 2 has 13 usable images. The confirmation rests on further windows and on single nights, each with a rule pushed first. A second session with its own code finds the same source and orbit.
 
 ## Part 1. Identity at other people's dates
 Rule: `identity2/RULES-Q.md`, pushed 15:14 before any list was compared.
@@ -55,7 +55,7 @@ Windows 3a and 3b were added after the image lists showed how thin season 2 is, 
 
 | Night | Telescope, filter | S/N | Magnitude | Place known beforehand to | Passes |
 |---|---|---|---|---|---|
-| 24 Nov 2015 | Mosaic3 z, twice | 7.1, 13.4 | 22.05, 22.01 | 0.1" (the second was seen before: not blind) | yes, second look |
+| 24 Nov 2015 | Mosaic3 z, twice | 7.1, 13.4 | 22.05, 22.01 | 0.1" (peak seen before: not blind) | yes, second look |
 | 26 Jan 2016 | Mosaic3 z | 9.5 | 21.87 | 0.1" | yes, second look |
 | 4 Feb 2016 | 90Prime r | 9.2 | 22.26 | 6 x 1" | yes, 0 of 200 shifted regions |
 | 13 Feb 2016 | 90Prime r | 11.1 | 22.59 | 6 x 1" | yes, 3 of 200 |
@@ -70,7 +70,18 @@ Every place is empty on other nights in at least two images deep enough to show 
 **Orbit** (`identity2/results/A13_orbit_final.json`, barycentric state vector). Heliocentric, JD 2458855.5: a 68.790 +- 0.005 au, e 0.53521 +- 0.00004, i 19.1078, node 27.358, q 31.973 +- 0.001 au, r 37.576 au. Barycentric: a 69.43, e 0.5385, q 32.05. Twelve places: chi-square 6.4 for 24 numbers, largest residual 0.11 arcsec. Without CFHT the orbit agrees within its errors. Errors are formal. Class: trans-Neptunian, perihelion near 32 au. The barycentric a lies near the 7:2 resonance with Neptune (69.4 au); resonance was not computed.
 **Colours:** g - r about 0.8 (ZTF), r - z about 0.4; from different nights, no colour terms.
 **Known objects with this orbit:** 10,444 MPC orbits with a over 5.5 au (nearest 1.3 deg, another orbit), 2,194 Giorgi orbits (4.1 deg), OrbitSift positions (8.8 deg), all isolated tracklets (none), Han et al. elements (none; Candidate-1 is a southern object).
-**Places for January to June 2027:** `identity2/results/A13_places_2027.md` (0.4 x 0.2 arcsec formal, r about 22.4).
+**Places for January to June 2027:** `identity2/results/A13_places_2027.md` (0.4 x 0.2 arcsec formal; search 10 arcsec around, see the review; r about 22.4).
+
+## Review of A13 by a second session (Fable, own code, 24 December 2026)
+**Verdict: holds with limits.** Code and numbers: `identity2/review/`. It is an AI session like this one; no astronomer has looked.
+- It fetched all twelve exposures itself: S/N 6 to 38 at the stated places, within 0.2 arcsec, star-like, and under S/N 2 there on another night (14 Feb 2017: checked in the catalogue only). All mid-times agree with the headers.
+- **Ground positions alone** (no ZTF, no TESS) give one orbit: a 68.755 +- 0.039, e 0.5349 +- 0.0004, i 19.1078, q 31.980 +- 0.007, rms 0.04 arcsec, equal to the orbit here within 1 sigma. Each night left out is predicted within 0.11 arcsec, 24 Nov 2015 within 0.27 (error 0.37).
+- JPL's position service: no known object other than main-belt asteroids was found within 0.1 deg on two nights; main-belt asteroids were not searched.
+- **Its corrections, accepted:** only four nights passed the wide, blind rule; the other five passed at places pushed beforehand. The 08:41 exposure of 24 Nov 2015 is also not really blind, since the 08:47 peak at the same place had been seen. For 26 Jan 2016 it measures a width of 0.60 of the stars (0.82 here; the rule's floor is 0.7), so that night is the weakest. The 24 Nov 2017 place needs the cubic tie. The errors for 2027 rest on ZTF: the ground positions alone give 7 arcsec and lie 6 arcsec away, so **search 10 arcsec around the 2027 places**.
+- **One point does not hold:** a TESS offset of 15 arcsec north. The places it was given were midpoints of straight lines through a curved path (my mistake). Against the curved tracks A13 is off by 4 and 1 arcsec on average, 9.8 at most.
+- It did not test ZTF, the shifted regions, the planted sources or the brightness.
+
+**TESS places against ground orbits** (`identity2/results/tess_minus_ground.txt`), 15 tracks of nine objects (A2 to A7, A10, A11, A13): median offset +0.3 E, -0.7 N, spread 2.1 and 2.5, largest single place 12.8 arcsec; drifts through a sector up to 17 arcsec are normal. This answers session F's open point about drifts. The limit of 21 arcsec is generous; L10 (19) and L21 (16) lie above anything in this sample, but their peaks are weaker (z 6.7 to 7.4). The ground orbits were partly fitted with TESS, so for some this is not an independent test.
 
 ## Slips and limits
 - Window 3a was run once with 49 of 89 images missing (S/N 5.4). Nothing was changed because of it, and the code now refuses incomplete windows.

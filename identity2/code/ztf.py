@@ -53,7 +53,7 @@ def cut(nm, s, secs=100):
         t = r['mjd'] + r['exptime'] / 2 / 86400; ra, de = centre(C, t); f = d / (r['image'] + '.npz')
         try: a, b = Z.load(r, ra[0], de[0], HALF)
         except Exception as e:
-            net = isinstance(e, (requests.RequestException, OSError)) or 'HTTP' in repr(e); 
+            net = isinstance(e, (requests.RequestException, OSError)) or 'irsa.ipac' in repr(e) or 'HTTP' in repr(e)
             if net and '404' not in repr(e): return 0
             np.savez(f, bad=repr(e)[:200]); return 1
         z = a / np.sqrt(np.maximum(b, 1e-12)); g = b > .3 * np.median(b[b > 0]) if (b > 0).any() else b > 0

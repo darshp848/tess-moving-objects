@@ -8,6 +8,8 @@ for g in sys.argv[1:]:
         n[s] = len(json.load(open(f))['rows'])
     s = max(n, key=n.get); print(g, n, 'season', s, flush=True)
     if n[s] < 15: continue
-    for _ in range(4):
-        if ztf.cut(g, s, 400) == 0: break
+    for _ in range(8):
+        left = ztf.cut(g, s, 400)
+        if left == 0: break
+    if left: print(g, 'given up,', left, 'images missing', flush=True); continue
     (ztf.W / f'{g}_ready.json').write_text(json.dumps(dict(season=int(s), n=n)))

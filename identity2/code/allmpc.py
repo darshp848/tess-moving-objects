@@ -1,7 +1,7 @@
 """One of our orbits against ALL distant MPC orbits (a > 5.5 au, any arc), Giorgi's state vectors, elements in Han et al. and the orbits printed in the OrbitSift paper. allmpc.py A13"""
 import sys, gzip, json, csv, re, subprocess, datetime as dt, numpy as np, core
 g = sys.argv[1]; o = json.load(open('../data/ground_orbits.json'))[g]; X0 = np.array(o['state']); t0 = o['epoch']; el = core.elements(X0, t0); print(g, {k: round(float(v), 4) for k, v in el.items()})
-B = {c: i for i, c in enumerate('0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz')}; D = [2456324.5, 2457432.5, 2458855.5, 2460676.5, 2461390.5]; ob = core.earth(np.array(D)); u = lambda X, t: (lambda d: d / np.linalg.norm(d, axis=1)[:, None])(core.look(X, t, np.array(D), ob, core.P, core.MASS)); me = u(X0, t0); R = []; n = 0
+B = {c: i for i, c in enumerate('0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz')}; D = [2456324.5, 2457432.5, 2458855.5, 2460676.5, 2461390.5]; ob = core.earth(np.array(D)); rd = lambda t: float(np.round(t - core.TG) + core.TG); u = lambda X, t: (lambda d: d / np.linalg.norm(d, axis=1)[:, None])(core.look(np.r_[X[:3] + (rd(t) - t) * X[3:], X[3:]], rd(t), np.array(D), ob, core.P, core.MASS)); me = u(X0, t0); R = []; n = 0
 pole = lambda i, O: np.array([np.sin(np.radians(i)) * np.sin(np.radians(O)), -np.sin(np.radians(i)) * np.cos(np.radians(O)), np.cos(np.radians(i))]); pm = pole(el['i'], el['node'])
 for l in gzip.open(core.DL / 'mpc/MPCORB.DAT.gz', 'rt', encoding='latin1'):
     try: e, a = float(l[70:79]), float(l[92:103])
