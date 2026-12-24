@@ -53,3 +53,89 @@ Two additions, written before doing them. They do not change the rule above.
     (main-belt asteroids move about 1" in 90 s and are a little wider), has no DR10 catalog source within 1", and is absent (S/N < 3.5) in at least 2 deep images of other nights.
     About one unknown asteroid may pass by chance, so a lead alone means nothing. For each lead one orbit is fitted (TESS track and place) and its places in B, C, D, E are written down before looking there.
     It becomes a "linked candidate" only if a second night passes the old rule on that orbit.
+
+Entry 24 December 2026, 17:45 UTC: results so far, then new places from THREE sectors, written before any image is looked at again
+Results with the two-sector regions above (all with the rule of 17:02):
+ A: no pass (22 sources in the region, all seen on other nights). Artificial stars of i 20.5 to 21.5 recovered: 72 to 76%.
+ B: no pass (38 sources). Artificial stars z 20.5 to 21.5: 89 to 94%.      C: no pass (18 sources), too shallow to count.
+ D: no pass (76 sources). E: one source passed, E 187.4" N 0.4", i 20.95. It is the known asteroid 415319 (2013 HZ14), 0.12" from the JPL place; it moves 57"/h between D and E, the orbit needs 3.3"/h.
+ D and E: artificial stars i 20.5 to 21.5 recovered in at least one of the two: 68 to 79%.
+ The strip of the Sector 28 peak alone: only 4 of 53 points of the strip lie on CCDs of A that can be reached; no lead there. Dropped, no longer needed.
+ The difference test of A does not work yet (the subtraction kernel comes out near zero, a fault of my code). No result from it is used.
+ Fault: one of my processes used 5.1 GB at 17:18 UTC and was killed. No other process was harmed. All later runs have a hard limit.
+ The pass count of shifted regions for these images: A 0 of 200, C 11 of 200, B 17 of 200, D 13 of 200 (at most 2 of 50 asked; B is just over that, so a single source there would not have passed).
+
+New orbit cloud. Worker M reports a peak in a third sector, S96 1-1 (651.1, 732.9) z 11.1, inside a box pushed at 16:47 UTC. 2000 orbits through all three tracks, same errors (5", 0.5"/day), energy up to 1.10 times escape:
+ r (August 2020) 24.20 (24.11 to 24.30) au, q 22.86 (22.76 to 22.97), e 1.000 (0.978 to 1.026), i 27.051, node 76.253. Half of the cloud is slightly unbound: the data do not say on which side of 1 e lies.
+Places at mid-exposure. sigma: short x long axis and position angle of the long axis. Region: chi-square < 5.99, with 1" added to each axis in quadrature.
+"open" = pixels reachable in the Legacy Surveys viewer. "no" = listed by CADC, pixels not reachable (the NOIRLab archive resets the connection).
+ exposure            band time  start MJD      RA         Dec        sigma         PA   motion "/h     pixels
+ c4d_140512_093920 z    30s 56789.401375 288.48202 -35.84532  16.2" x  87.2"  108  -1.81 -2.25  no
+ c4d_140512_094020 z    30s 56789.402050 288.48201 -35.84533  16.2" x  87.2"  108  -1.81 -2.25  no
+ c4d_140512_094119 i    30s 56789.402725 288.48200 -35.84534  16.2" x  87.2"  108  -1.81 -2.25  no
+ c4d_140512_094226 r    40s 56789.403399 288.48199 -35.84535  16.2" x  87.2"  108  -1.81 -2.25  no
+ c4d_140512_094355 g    60s 56789.404183 288.48198 -35.84537  16.2" x  87.2"  108  -1.81 -2.25  no
+ c4d_150830_062927 r    30s 57264.269507 290.86847 -38.09356  12.3" x  67.8"  104  -2.49  0.31  no
+ c4d_150830_063021 r    30s 57264.270142 290.86846 -38.09356  12.3" x  67.8"  104  -2.49  0.31  no
+ c4d_170414_081147 z    90s 57857.339883 305.54576 -38.05964  14.6" x  40.6"   88   2.84 -1.98  no
+ c4d_170415_075803 z    90s 57858.330312 305.56967 -38.07257  14.6" x  40.6"   88   2.74 -2.01  open S14
+ c4d_170603_044048 i    90s 57907.193351 305.69959 -38.88666  11.1" x  38.7"   92  -2.10 -2.80  no
+ c4d_170604_044833 i    90s 57908.198733 305.68169 -38.90512  11.1" x  38.6"   92  -2.19 -2.79  no
+ c4d_170604_102648 r    90s 57908.433584 305.67723 -38.90945  11.1" x  38.6"   92  -2.22 -2.72  open N5
+ c4d_170605_052657 z    90s 57909.225412 305.66261 -38.92397  11.0" x  38.5"   93  -2.28 -2.78  open N5
+ c4d_170605_083746 g    90s 57909.357929 305.66000 -38.92641  11.0" x  38.5"   93  -2.31 -2.74  no
+ c4d_170703_095434 g    90s 57937.411256 304.88379 -39.40855   9.4" x  35.7"   96  -4.06 -2.25  open N21
+ c4d_170808_014010 z    90s 57973.067913 303.54443 -39.80915   9.1" x  33.5"   98  -4.33 -0.99  open N24
+ c4d_170808_032311 z    90s 57973.139440 303.54174 -39.80962   9.1" x  33.5"   98  -4.34 -0.96  open N1
+ c4d_170808_070206 z    90s 57973.291486 303.53605 -39.81057   9.1" x  33.5"   98  -4.30 -0.91  open S10
+ c4d_180929_041532 z    90s 58390.177461 308.20773 -40.18690   7.2" x  22.0"   93  -1.22  1.25  no
+ c4d_181019_235721 z    90s 58410.998160 308.18007 -39.96714   6.9" x  22.3"   95   0.82  1.94  no
+ c4d_181027_001400 r    90s 58418.009730 308.25707 -39.87276   6.9" x  22.2"   96   1.55  2.13  no
+ c4d_181028_001506 i    90s 58419.010488 308.27162 -39.85862   6.9" x  22.2"   97   1.65  2.15  no
+ c4d_181028_001706 g    90s 58419.011880 308.27164 -39.85860   6.9" x  22.2"   97   1.65  2.15  no
+ c4d_191107_012713 i    90s 58794.060567 314.08965 -39.84763   5.5" x  16.7"   99   2.04  2.51  open N9
+ c4d_191107_015141 i    90s 58794.077559 314.08995 -39.84735   5.5" x  16.7"   99   2.05  2.51  open N11
+ c4d_201125_012857 i    90s 59178.061781 319.95752 -39.37579   4.2" x  16.3"  105   3.24  2.97  open N25
+ c4d_210722_051035 z   169s 59417.215694 327.33770 -39.30884   3.8" x   7.3"   68  -3.61 -2.59  no
+ c4d_210818_031430 i    90s 59444.135073 326.42463 -39.68391   3.7" x   5.4"   77  -4.18 -1.53  no
+ c4d_210922_040702 z    90s 59479.171557 325.30114 -39.81952   3.6" x  12.8"   80  -3.01  0.42  open N26
+ c4d_211119_004953 z    90s 59537.034651 325.00303 -39.12879   3.5" x  18.5"   97   2.02  2.91  open S18
+ c4d_230719_055800 g    90s 60144.248617 337.36388 -37.65740   3.2" x   8.4"   61  -2.79 -2.84  no
+ c4d_230722_052438 g    90s 60147.225450 337.29376 -37.71298   3.2" x   7.8"   62  -2.96 -2.79  no
+ c4d_240823_082224 i    90s 60545.348889 340.83521 -37.22854   3.5" x   3.9"   81  -3.90 -1.80  no
+ c4d_240823_082827 i    90s 60545.353092 340.83508 -37.22859   3.5" x   3.9"   81  -3.89 -1.80  no
+ c4d_251224_010735 g    10s 61033.046936 343.55249 -35.24434   5.1" x  15.5"  110   2.97  3.49  no
+ c4d_251224_010810 r    10s 61033.047343 343.55250 -35.24433   5.1" x  15.5"  110   2.97  3.49  no
+ c4d_251224_010845 i    10s 61033.047754 343.55251 -35.24432   5.1" x  15.5"  110   2.97  3.49  no
+ c4d_251224_010923 z    10s 61033.048189 343.55252 -35.24431   5.1" x  15.5"  110   2.97  3.49  no
+ c4d_251227_005942 g    10s 61036.041461 343.62879 -35.17503   5.1" x  15.3"  113   3.20  3.52  no
+ c4d_251227_010020 r    10s 61036.041907 343.62881 -35.17502   5.1" x  15.3"  113   3.20  3.52  no
+ c4d_251227_010058 i    10s 61036.042339 343.62882 -35.17501   5.1" x  15.3"  113   3.20  3.52  no
+ c4d_251227_010135 z    10s 61036.042768 343.62883 -35.17500   5.1" x  15.3"  113   3.20  3.52  no
+ c4d_251230_010927 g    10s 61039.048232 343.71099 -35.10489   5.2" x  15.2"  115   3.43  3.55  no
+ c4d_251230_011003 r    10s 61039.048656 343.71100 -35.10488   5.2" x  15.2"  115   3.43  3.55  no
+ c4d_251230_011042 i    10s 61039.049106 343.71102 -35.10487   5.2" x  15.2"  115   3.43  3.55  no
+ c4d_251230_011120 z    10s 61039.049544 343.71103 -35.10486   5.2" x  15.2"  115   3.44  3.55  no
+ c4d_260103_010534 g    10s 61043.045536 343.82850 -35.01112   5.3" x  15.0"  118   3.73  3.57  no
+ c4d_260103_010611 r    10s 61043.045967 343.82851 -35.01111   5.3" x  15.0"  118   3.73  3.57  no
+ c4d_260103_010647 i    10s 61043.046385 343.82852 -35.01110   5.3" x  15.0"  118   3.73  3.57  no
+ c4d_260103_010724 z    10s 61043.046813 343.82854 -35.01109   5.3" x  15.0"  118   3.73  3.57  no
+ c4d_260104_005616 g    10s 61044.039083 343.85912 -34.98774   5.3" x  15.0"  119   3.79  3.57  no
+ c4d_260104_005654 r    10s 61044.039524 343.85913 -34.98773   5.3" x  15.0"  119   3.79  3.57  no
+ c4d_260104_005732 i    10s 61044.039954 343.85915 -34.98772   5.3" x  15.0"  119   3.80  3.57  no
+ c4d_260104_005809 z    10s 61044.040385 343.85916 -34.98771   5.3" x  15.0"  119   3.80  3.57  no
+ c4d_260105_013239 g    10s 61045.064350 343.89129 -34.96360   5.4" x  14.9"  120   3.88  3.57  no
+ c4d_260105_013317 r    10s 61045.064787 343.89130 -34.96359   5.4" x  14.9"  120   3.88  3.57  no
+ c4d_260105_013354 i    10s 61045.065213 343.89132 -34.96358   5.4" x  14.9"  120   3.88  3.57  no
+The viewer was asked every 3 days along the path from January 2016 to January 2025; 2013 to 2015 only through CADC (outside the viewer's area).
+A, B, C, D, E (November 2019 to November 2021) were already looked at with wider regions, so they are not blind. The 2017 images have never been looked at at these places.
+
+Changes to the rule, and why. They hold for all looks from now on:
+ a. The DR10 catalog is not used to reject a source. DR10 and DR11 were made from these same exposures, so the object itself can be in the catalog. A fixed source is recognised only on images of other nights (S/N < 3.5, at least 2 images deep enough).
+    The catalog is used for zero points and places of stars only, and is shown for information.
+ b. Depth needed: g 22.8, r 22.3, i 22.0, z 21.8. Reason: at V 21.4 to 21.6 and usual colours the object has z 20.5 to 21.3, i 20.6 to 21.4, and the regions are now 5 to 20 times smaller. (The limits of the z images, 21.9 to 22.7, were known from their use as comparison images.)
+ c. A night with several exposures passes if the source is in at least two of them, and its places follow the orbit's motion to 0.6".
+ d. Artificial stars are put into every region, and the share of the region lost to bright stars is given.
+The other points stay: S/N >= 5, g 21.2 to 22.9, r 20.5 to 22.1, i and z 20.0 to 22.0, width 0.7 to 1.4 of stars, at most 2 of 50 shifted regions with a passing source (200 are tried).
+Order: 8 August 2017 (z, three exposures over 5.4 hours) first, then B, then June and July 2017 (r, z, g), D and E, C, April 2017, A last (an i 15.8 star lies 8" from its predicted place).
+If one source passes in a night: refit with it and predict the others. If several pass: all are kept, and the orbit decides between nights. If a deep enough image is empty in its region, that counts against the object at that place, and it will be said.
