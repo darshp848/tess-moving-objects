@@ -11,3 +11,7 @@ r s0013_1_3 clean rev straight
 r s0010_1_4 diff_inj fwd corr
 r s0010_1_4 diff rev corr
 echo QUEUE END
+# speed step 0.07 without sigma-G (separate folder name by the variant "nosgfine")
+sed "s/if VAR == 'nosg'/if VAR.startswith('nosg')/" kbrun.py > kbrun_v.py; export KBVAR=nosgfine
+for a in "clean_inj fwd" "clean rev"; do echo "== $a $(date -u +%T)"; /opt/b/kb/bin/python -u kbrun_v.py s0010_1_4 $a corr 2>&1; echo "exit $?"; done
+echo QUEUE END

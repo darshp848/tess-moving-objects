@@ -22,7 +22,7 @@ CFG = json.load(open('/home/user/tess-moving-objects/bench/search/kbmod_config.j
 FAST = os.environ.get('KBFAST', '1') == '1'      # the grid sum by kbcore.c (same lists), everything else KBMOD's own; 0: all of it KBMOD's own
 CUR = {}
 VAR = os.environ.get('KBVAR', '')      # extra runs, named in the file: nosg = without the sigma-G filter, fine = smaller speed step (KBDV)
-if VAR == 'nosg': CFG['sigmaG_filter'] = False
+if VAR.startswith('nosg'): CFG['sigmaG_filter'] = False
 
 
 def fast_module(kb):

@@ -65,7 +65,7 @@ def known(name, tref):
 def main(name):
     R = region(name); I = json.load(open(f'/opt/b/data/{name}/fakes.json')); K = known(name, I['tref']); I = I['fakes']; A = dict(ours=ours(name, R)); V = np.array([o['V'] for o in I])
     for inp in ('clean', 'diff'):
-        for mode in ('corr', 'straight', 'corrnosg', 'corrfine'):
+        for mode in ('corr', 'straight', 'corrnosg', 'corrfine', 'corrnosgfine'):
             q = kb(name, R, inp, mode)
             if 'fwd' in q and 'rev' in q: A[f'kbmod_{inp}_{mode}'] = q
     out = dict(name=name, n_fakes=len(I), known_in_region=len(K), programs={}); Z = {}

@@ -17,3 +17,7 @@
 | SCAMP | conda-forge, github.com/astromatic/scamp | 2.15.0 | GPL-3 | the same | Bertin 2006 |
 | Legacy Surveys viewer, DR10 lists | legacysurvey.org | read 24 December 2026 | public service | single camera chips | Dey et al. 2019 |
 | Gaia DR3 | gea.esac.esa.int | read 24 December 2026 | public service | star places | ESA/Gaia/DPAC |
+| TESSreduce | github.com/CheerfulUser/TESSreduce, PyPI | 2.0.0 | MIT | star removal benchmark; run only | Ridden-Harper et al. |
+| TGLC | PyPI `tglc` | 0.8.1 | MIT | star removal benchmark; `bench/stars/star_model.py` follows its method and carries its notice | Han & Brandt 2023 |
+| pybind11, Eigen | PyPI and the commit KBMOD names | 3.1.0; as named | BSD-3; MPL-2 | to build KBMOD | their authors |
+| `tools/scene.py` | our branch `tools-1` | as of 23:13 UTC | ours, with parts after macrogrants/skydex (MIT) | compared | see `tools/THIRD-PARTY.md` there |

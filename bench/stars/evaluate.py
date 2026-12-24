@@ -70,7 +70,7 @@ if __name__ == '__main__':
         if q['kind'] == 'fake': q['c'], q['K'] = light(F, q['P'])
     res = dict(field=F.d.name, region=dict(y0=int(Y0), x0=int(X0), ny=int(H), nx=int(W), blocks=len(blocks)), n_fakes=sum(q['kind'] == 'fake' for q in use), methods={}, objects=[dict(kind=q['kind'], name=q['name'], V=q['V'], rate=round(q['rate'], 2), on=round(q['on'], 2)) for q in use])
     nat = Path(sys.argv[1]) / 'data' / F.d.name       # check: the weights and filter as our search really uses them
-    if (nat / 'N_slow_inj.npy').exists() and len(np.load(nat / 'N_slow_inj.npy', mmap_mode='r')) == len(F.t3):
+    if 'fresh' not in str(F.d) and (nat / 'N_slow_inj.npy').exists() and len(np.load(nat / 'N_slow_inj.npy', mmap_mode='r')) == len(F.t3):
         g = np.s_[:, Y0:Y0 + H, X0:X0 + W]; N, D = np.load(nat / 'N_slow_inj.npy', mmap_mode='r')[g] / 10., np.load(nat / 'D_slow_inj.npy', mmap_mode='r')[g] / 24.; z = []
         for q in use: a, w = snr(N, D, q['x'], q['y'], q['off']); z.append(a[0] / mad(a[1:][w[1:] > .1 * np.median(w[1:])], 0))
         z = np.array(z); fk = np.array([q['kind'] == 'fake' for q in use]); V = np.array([q['V'] for q in use]); res['ours_native_weights'] = dict(sn_median=round(float(np.median(z[fk])), 3), sn_by_V={str(v): round(float(np.median(z[fk & (V == v)])), 3) for v in np.unique(V[fk])}, known={use[i]['name']: round(float(z[i]), 3) for i in np.where(~fk)[0]}, sn=[round(float(v), 3) for v in z]); print('ours, native weights', res['ours_native_weights']['sn_median'], res['ours_native_weights']['sn_by_V'], res['ours_native_weights']['known'], flush=True)

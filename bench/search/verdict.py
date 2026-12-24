@@ -21,7 +21,7 @@ def lim(z, w, n):
 def main(name, B=5000):
     R = C.region(name); I = json.load(open(f'/opt/b/data/{name}/fakes.json'))['fakes']; V = np.array([o['V'] for o in I]); d = f'/opt/b/ours/data/{name}'; Pf, Pr = [json.load(open(f'{d}/peaks_slow{t}.json')) for t in ('_inj_fwd', '_rev')]
     O = C.ours(name, R); L = {'ours': (O['fwd'], O['rev']), 'ours, not divided by the noise factor': tuple([dict(h, z=h['z'] * h['u']) for h in O[k]] for k in ('fwd', 'rev'))}
-    for m, t in (('corr', 'KBMOD, default (sigma-G on)'), ('corrnosg', 'KBMOD, sigma-G off'), ('corrfine', 'KBMOD, default, speed step 0.07'), ('straight', 'KBMOD, default, straight lines on uncorrected images')):
+    for m, t in (('corr', 'KBMOD, default (sigma-G on)'), ('corrnosg', 'KBMOD, sigma-G off'), ('corrfine', 'KBMOD, default, speed step 0.07'), ('corrnosgfine', 'KBMOD, sigma-G off, speed step 0.07'), ('straight', 'KBMOD, default, straight lines on uncorrected images')):
         q = C.kb(name, R, 'clean', m)
         if 'fwd' in q and 'rev' in q and len(q['fwd_done']) == len(q['rev_done']):
             L[t] = q['fwd'], q['rev']

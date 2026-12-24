@@ -54,7 +54,18 @@ Larger n are not shown. Our list stops at a floor and holds only 11 and 13 rever
 
 **How the ranges are made.** 5,000 draws of the 16 squares of 256 px. The planted objects and the reversed signals of a drawn square come along, and each limit is set anew. Two fields, 16 squares each: the ranges are rough.
 
-**Extra KBMOD runs, ordinary field, default filter, n = 2:** straight lines on images that are not corrected for the Earth's motion: 65 faint (ours minus this +12.8, 5.8 to 21.3). So the correction helps KBMOD a little here (69). Finer speed step and simple difference images: still running when this was written.
+**The rule also looks at V 22 alone.** Ordinary field, KBMOD without sigma-G: ours +10.0 points (0.0 to 21.6). The range touches zero, so the rule is just not met. With our noise factor: -5.0 (-16.0 to 8.3). In the crowded field nobody finds an object of V 22 at n = 2.
+
+**Extra KBMOD runs, n = 2, faint objects**
+
+| Run | Ordinary | Crowded |
+|---|---|---|
+| default, straight lines on images not corrected for the Earth's motion | 65 (ours +12.8, 5.8 to 21.3) | 4 (ours +18.3, 7.6 to 23.7) |
+| default, speed step 0.07 in place of 0.10 px/day | 72 (ours +8.9, 3.9 to 14.2) | not run |
+| sigma-G off, speed step 0.07 | FINE | not run |
+| default, simple difference images | DIFF | not run (disk space) |
+
+The correction for the Earth's motion helps KBMOD a little here (69 against 65). So does the finer step (72 against 69), at twice the cost.
 
 ## S/N of the same objects
 Raw S/N (before any noise factor) over the S/N summed along the true path, medians of the objects found, V 20 / 21: ours 1.00 / 1.01 (ordinary), 1.01 / 1.04 (crowded). KBMOD without sigma-G 0.91 / 0.93 and 0.95 / 0.97. KBMOD default 0.90 / 0.90 and 0.94 / 0.95. KBMOD rounds to whole pixels and to the speed grid; we refine between them. At V 22 the medians are drawn up by the choice of the lucky ones, so they are not given here.
