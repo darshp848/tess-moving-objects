@@ -1,5 +1,37 @@
 # Old lists of the linking desk, for the record only. Do not take fields from here; see NEXT-FIELDS.md
 
+## 16:09 UTC
+
+**First: a third sector for linked pairs.** The joint orbit of two sectors gives a box of a few hundred pixels at most, so one field decides.
+
+| Field | Pair | z | 95% box (search it widened by 30 px) | px/day | State |
+|---|---|---|---|---|---|
+| **S101 1-4** | s11-1-4-fast-973-1832 + s37-1-2-fast-375-1525 | 27.0, 23.4 | x 1886 to 1938, y 915 to 944 (written 14:17) | 10.8 | FREE |
+| **S61 1-4** | s7-1-4-slow-784-1742 + s34-1-4-slow-1667-1962 | 8.4, 8.2 | x 1944 to 1977, y 1869 to 1884 (written 14:41) | 3.4 | HEAD done |
+| **S88 1-4** | s7-1-4-slow-784-1742 + s34-1-4-slow-1667-1962 | 8.4, 8.2 | x 1189 to 1287, y 2011 to 2054 (written 14:41) | 3.6 | FREE |
+| **S46 1-4** | s6-1-4-fast-960-1072 + s33-1-3-fast-1412-169 | 10.0, 6.7 | x 713 to 733, y 939 to 1001 (written 14:41) | 7.4 | survey-d done |
+| **S45 2-4** | s6-1-4-fast-960-1072 + s33-1-3-fast-1412-169 | 10.0, 6.7 | x 768 to 786, y 1792 to 1852 (written 14:41) | 2.9 | FREE |
+| **S44 4-2** | s6-1-4-fast-960-1072 + s33-1-3-fast-1412-169 | 10.0, 6.7 | x 794 to 813, y 61 to 122 (written 14:41) | 3.1 | FREE |
+| **S57 1-4** | s17-1-3-slow-956-1607 + s43-1-2-slow-1753-329 | 8.6, 8.0 | x 1187 to 1205, y 195 to 211 (written 14:41) | 5.8 | FREE |
+| **S70 3-1** | s17-1-3-slow-956-1607 + s43-1-2-slow-1753-329 | 8.6, 8.0 | x 805 to 846, y 986 to 1035 (written 14:41) | 5.0 | FREE |
+
+**Then: a second sector for open peaks.**
+
+| Rank | Field | In `FIELDS.csv` | About min | Value | Peaks it can settle: share of orbits on the CCD, 95% box, speed, expected chance links |
+|---|---|---|---|---|---|
+| 1 | **S47 1-2** | no: second-epoch run | 22 | 1.27 | s20-1-2-slow-683-334 (z 9.7): 85%, x 824 to 2003, y 743 to 877, band 1181 x 103, 4.5 to 5.2 px/day (slow), chance 0.0<br>s20-1-2-fast-738-732 (z 13.1): 44%, x 32 to 1186, y 464 to 585, band 1156 x 89, 6.9 to 9.3 px/day (fast), chance 0.0<br>s20-1-2-slow-435-353 (z 8.5): 100%, x 1106 to 1974, y 179 to 287, band 873 x 70, 3.0 to 3.4 px/day (slow), chance 0.007<br>s60-1-1-slow-1181-1404 (z 8.9): 100%, x 339 to 1058, y 830 to 893, band 721 x 36, 4.7 to 5.0 px/day (slow), chance n/a<br>and 2 more in BOXES.csv |
+| 2 | **S33 1-1** | part C | 22 | 0.84 | s6-1-2-slow-548-1259 (z 11.6): 95%, x 1279 to 1977, y 1425 to 1495, band 700 x 68, 3.2 to 3.6 px/day (slow), chance 0.002<br>s6-1-2-slow-1123-1111 (z 8.2): 17%, x 1897 to 2039, y 1058 to 1121, band 142 x 66, 2.7 to 2.9 px/day (slow), chance 0.0<br>s6-1-2-fast-1867-912 (z 8.0): 30%, x 1694 to 2030, y 1721 to 1904, band 336 x 182, 7.5 to 9.5 px/day (fast), chance 0.0 |
+| 3 | **S71 2-4** | no: second-epoch run | 45 | 1.09 | s32-1-4-slow-1986-16 (z 8.3): 100%, x 1000 to 1104, y 850 to 1313, band 463 x 102, 1.6 to 1.8 px/day (slow), chance 0.0<br>s32-1-3-fast-836-557 (z 10.3): 42%, x 1684 to 1852, y 1414 to 2024, band 610 x 165, 9.2 to 14.3 px/day (fast), chance 0.0<br>s32-1-3-fast-1499-546 (z 12.1): 33%, x 33 to 487, y 42 to 1941, band 1916 x 390, 10.1 to 17.8 px/day (fast), chance 0.0<br>s5-1-4-slow-1481-1197 (z 7.7): 81%, x 241 to 625, y 223 to 1995, band 1772 x 381, 3.4 to 4.5 px/day (slow), chance 0.023<br>and 6 more in BOXES.csv |
+| 4 | **S98 1-4** | no: second-epoch run | 45 | 0.86 | s32-1-3-fast-1044-563 (z 9.5): 63%, x 274 to 2032, y 711 to 986, band 1758 x 263, 6.2 to 12.8 px/day (fast), chance 0.0<br>s32-1-3-slow-731-552 (z 13.6): 39%, x 7 to 505, y 762 to 863, band 497 x 94, 3.9 to 4.9 px/day (slow), chance 0.002<br>s32-1-3-fast-836-557 (z 10.3): 15%, x 512 to 2041, y 959 to 1338, band 1527 x 371, 7.8 to 15.7 px/day (fast), chance 0.0<br>s5-1-3-slow-1781-1838 (z 7.7): 75%, x 99 to 1915, y 733 to 1097, band 1813 x 357, 3.2 to 4.2 px/day (slow), chance 0.046<br>and 3 more in BOXES.csv |
+| 5 | **S35 2-3** | no: second-epoch run | 22 | 0.57 | s9-1-1-fast-313-693 (z 9.9): 95%, x 158 to 1456, y 388 to 726, band 1324 x 280, 7.5 to 9.3 px/day (fast), chance 0.0 |
+| 6 | **S28 1-1** | part B | 22 | 0.49 | s1-1-1-fast-1339-471 (z 9.0): 81%, x 660 to 2017, y 892 to 1095, band 1357 x 190, 7.0 to 9.2 px/day (fast), chance 0.0 |
+| 7 | **S63 1-2** | no: second-epoch run | 45 | 0.64 | s36-1-4-fast-792-792 (z 10.9): 70%, x 125 to 1974, y 639 to 1780, band 1920 x 1065, 10.1 to 14.8 px/day (fast), chance 0.0<br>s9-1-3-fast-1667-1818 (z 8.5): 16%, x 138 to 1881, y 33 to 407, band 1743 x 398, 7.5 to 8.9 px/day (fast), chance 0.0<br>s36-1-2-slow-274-1802 (z 9.2): 26%, x 10 to 837, y 1782 to 1858, band 827 x 69, 5.2 to 6.1 px/day (fast), chance 0.0<br>s10-1-1-fast-630-773 (z 8.2): 12%, x 1247 to 2033, y 1293 to 1601, band 788 x 279, 5.4 to 8.4 px/day (fast), chance n/a<br>and 2 more in BOXES.csv |
+| 8 | **S59 1-1** | no: second-epoch run | 45 | 0.64 | s19-1-1-slow-594-1749 (z 8.6): 79%, x 25 to 646, y 1326 to 1455, band 621 x 132, 3.4 to 3.8 px/day (slow), chance 0.003<br>s19-1-2-fast-848-803 (z 9.1): 65%, x 55 to 1678, y 1792 to 2038, band 1625 x 232, 5.7 to 7.0 px/day (fast), chance 0.0<br>s19-1-1-slow-845-1228 (z 7.6): 53%, x 25 to 1314, y 1188 to 1305, band 1289 x 116, 4.2 to 5.3 px/day (slow), chance 0.0<br>s73-1-4-fast-418-1790 (z 9.0): 100%, x 244 to 1048, y 1953 to 2026, band 804 x 61, 6.6 to 7.4 px/day (fast), chance n/a<br>and 3 more in BOXES.csv |
+| 9 | **S63 2-3** | no: second-epoch run | 45 | 0.62 | s36-1-2-fast-887-735 (z 9.5): 83%, x 32 to 1851, y 503 to 1176, band 1814 x 680, 9.1 to 12.7 px/day (fast), chance 0.0<br>s9-1-3-fast-1667-1818 (z 8.5): 26%, x 196 to 2020, y 39 to 1854, band 2164 x 1879, 8.7 to 13.4 px/day (fast), chance 0.0<br>s10-1-1-fast-1500-1819 (z 7.6): 32%, x 77 to 1990, y 20 to 1857, band 2186 x 1862, 10.2 to 19.4 px/day (fast), chance 0.0 |
+| 10 | **S69 2-4** | no: second-epoch run | 45 | 0.60 | s28-1-3-fast-1480-1957 (z 14.9): 64%, x 59 to 1959, y 19 to 934, band 1920 x 897, 7.6 to 9.4 px/day (fast), chance 0.0<br>s2-1-1-fast-1332-0 (z 7.9): 57%, x 31 to 1968, y 247 to 930, band 1948 x 671, 5.6 to 12.9 px/day (fast), chance 0.0 |
+
+Done on some branch, do not run again: S1 1-1, S1 1-3, S1 1-4, S2 1-1, S2 1-2, S2 1-3, S2 1-4, S3 1-1, S3 1-2, S3 1-3, S3 1-4, S4 1-1, S4 1-3, S4 1-4, S5 1-2, S5 1-3, S5 1-4, S6 1-2, S6 1-3, S6 1-4, S7 1-1, S7 1-2, S7 1-3, S7 1-4, S8 1-1, S8 1-2, S8 1-3, S8 1-4, S9 1-1, S9 1-2, S9 1-3, S9 1-4, S10 1-1, S10 1-3, S10 1-4, S11 1-3, S11 1-4, S12 1-1, S12 1-2, S12 1-3, S12 1-4, S13 1-1, S13 1-2, S13 1-3, S13 1-4, S17 1-1, S17 1-2, S17 1-3, S17 1-4, S18 1-1, S18 1-2, S18 1-3, S18 1-4, S19 1-1, S19 1-2, S19 1-3, S19 1-4, S20 1-1, S20 1-2, S20 1-3, S20 1-4, S21 1-2, S21 1-3, S21 1-4, S22 1-1, S22 1-2, S22 1-3, S22 1-4, S23 1-2, S23 1-3, S23 1-4, S27 1-3, S27 1-4, S28 1-3, S28 1-4, S29 1-3, S29 1-4, S30 1-3, S30 1-4, S31 1-3, S31 1-4, S32 1-3, S32 1-4, S33 1-3, S33 1-4, S34 1-3, S34 1-4, S35 1-3, S35 1-4, S36 1-2, S36 1-3, S36 1-4, S37 1-2, S37 1-3, S37 1-4, S38 1-3, S38 1-4, S39 1-1, S39 1-3, S39 1-4, S43 1-2, S43 4-3, S45 4-2, S46 1-4, S47 1-1, S47 1-4, S50 1-2, S59 1-2, S59 1-4, S60 1-1, S61 1-4, S65 1-3, S73 1-3, S73 1-4.
+
 ## 15:12 UTC
 
 **First: a third sector for linked pairs.** The joint orbit of two sectors gives a box of a few hundred pixels at most, so one field decides.
