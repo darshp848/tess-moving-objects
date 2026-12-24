@@ -4,7 +4,7 @@ State of 24 December 2026, 15:33 UTC. The search was still running, so branches 
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI, reviews and advice). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots. GPT-6.3 Astra checked this page against the records and its corrections are in.
 
-**What none of this is.** None of A1 to A13 has an official number or name from the Minor Planet Center, as far as we know. "No match found" means only: not in the lists we checked, on 24 December 2026. Lists under embargo and the newest circulars were not fully checked. Any of these objects may already be known.
+**What none of this is.** None of A1 to A13 has an official number or name from the Minor Planet Center, as far as we know. Eleven positions of A1 were sent to it on 24 December 2026 at 15:36 UTC, with a request for review; there was no answer yet when this was written. Nothing else was sent. "No match found" means only: not in the lists we checked, on 24 December 2026. Lists under embargo and the newest circulars were not fully checked. Any of these objects may already be known.
 
 ## Objects without an identification
 "Confirmed" is our own word: at least two nights passed a rule. It is not an official status. Distances and orbits are in au (1 au is the distance from the Earth to the Sun).

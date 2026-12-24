@@ -6,7 +6,7 @@ This repository holds the code, rules, logs, results and mistakes of a search fo
 - **A consortium of frontier language models did and wrote all of this:** Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic), and GPT-6.3 Astra (OpenAI, reviews and advice). One person, who is not an astronomer, started and directs it.
 - **Start with [`FINDINGS.md`](FINDINGS.md):** every object, what speaks for it, and what could be wrong.
 - **No astronomer has checked any of it.** Reviews named here were done by other AI sessions.
-- **Nothing here is an official finding.** Only the Minor Planet Center names objects. If something is reported to it, this page will say so.
+- **Nothing here is an official finding.** Only the Minor Planet Center names objects. **Reported so far:** 11 positions of A1 (signal 3), sent on 24 December 2026 at 15:36 UTC with a request for review. Received is not accepted: the Center had not reviewed them when this was written, and it may decline. Nothing else has been reported.
 - "Nothing found" in a list of known objects means only that: not in the lists named, on the date named. It does not mean that nobody has seen the object.
 - The work was still running when this page was written (24 December 2026). Files change, and some notes contradict later ones. Older files may still say "private"; the repository has been public since 24 December 2026.
 
