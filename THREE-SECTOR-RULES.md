@@ -30,3 +30,12 @@ Why: on planted objects the gain of the pilot is small, because every object sti
 - **The real peaks are opened with this variant only if its gain at that line, against the present rule, is 0.15 mag or more.** The gain against "any two of three" is reported next to it.
 - Whatever passes gets the known-object check and is at most a "linked candidate".
 Note: the planted images also hold the real peaks of S19. Their joint results were written to a file by the planted run. The evaluation leaves them out and nobody has looked at them, except that the known object 2010 WD81 was printed once (joint 18.1).
+
+## Entry 2, the pass line of the pilot, from 500 shifted sets of the 34 first-sector peaks, before any real peak is opened at its true place
+- **Joint S/N 9.8 or more** (first sector counted with at most 7), each later sector 3.0 or more, equal-brightness chi-square at most 20.
+- Orbit: energy at most 1.1 of the escape energy and forward speed above -0.05 of the escape speed (room for the error of the motion).
+- Segment test in both later sectors as in Entry 3.
+- Counts: 31 false passes in 500 sets, 0.062 per pilot, upper 95% limit 0.084. At 9.7: 0.080, limit 0.104. The chip is not equally noisy: weighted to the rows of Sector 73 where the real strips lie, 0.074 at 9.8.
+- Each peak refines at most 30 orbits, in the shifted sets, the planted objects and the real run alike. (An independent review found 120 for planted and real peaks; changed, and the planted run repeated.)
+- The segment test and the room in the orbit limits were chosen after looking at shifted sets and planted objects, not at real peaks.
+- What is opened next: only the two known answers, peak 4 and 2010 WD81, unless the gain at 9.8 is 0.15 mag or more.
