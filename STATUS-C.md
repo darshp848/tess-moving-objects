@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 13:08 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 13:12 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -11,6 +11,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
 | S3 1-3 | fast | 315.1, 432.0 | 22.5995, 0.5529 at 1395.71 | 17.84, -3.47 | 12.4 | 9.8 | 22.1 | NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule written before. Probably a false alarm; cause not found. Worker E's code does see it in the TESS images (6.9 forward, 3.7 reversed). See results/followup/s0003_315_432.md |
+| S10 1-4 | fast | 518.9, 1645.3 | 187.7282, -20.0261 at 1582.56 | 14.3, 4.2 | 11.5 | 7.6 | 22.6 |  |
+| S10 1-4 | slow | 1273.4, 1886.3 | 182.8969, -19.3955 at 1582.57 | 3.81, 0.01 | 34.1 | 7.7 | 22.8 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -36,11 +38,13 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S30 1-3 | slow | 10 / 9 / 7 | 2 / 0 / 0 | 21.04 |  |
 | S43 1-1 | fast | not finished | | | |
 | S43 1-1 | slow | not finished | | | |
-| S10 1-4 | fast | not finished | | | |
-| S10 1-4 | slow | not finished | | | |
+| S10 1-4 | fast | 57 / 15 / 4 | 18 / 1 / 0 | 32.0 |  |
+| S10 1-4 | slow | 9 / 9 / 9 | 0 / 0 / 0 | 24.23 |  |
+| S21 1-3 | fast | not finished | | | |
+| S21 1-3 | slow | not finished | | | |
 
-- Sum, fast: forward 174 / 41 / 9, reversed 101 / 10 / 2
-- Sum, slow: forward 53 / 40 / 33, reversed 12 / 4 / 2
+- Sum, fast: forward 231 / 56 / 13, reversed 119 / 11 / 2
+- Sum, slow: forward 62 / 49 / 42, reversed 12 / 4 / 2
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -94,6 +98,19 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S30 1-3 | slow | fwd | 317.4, 865.9 | 3.65, -0.09 | 12.9 | 21.6 | MATCH (523640) 2010 RO64 V 21.4 |  |
 | S30 1-3 | slow | fwd | 290.6, 124.8 | 4.21, -0.32 | 7.6 | 20.7 | REPORTED HSC0017 V 23.8; REPORTED HSC0060 V 23.7; REPORTED GCT0257 V 22.4; REPORTED GCT0436 V 22.8; REPORTED GCT0483 V 23.8; REPORTED GCT0556 V 22.9 | ARTEFACT, probable: two peaks 30 px apart on the same strip, V 20.7 at z 7.6 means very low weight |
 | S30 1-3 | slow | fwd | 267.0, 105.2 | 3.86, -0.32 | 8.2 | 21.0 | WEAK 2007 TC418 V 23.5; REPORTED HSC0017 V 23.8; REPORTED GCT0257 V 22.4 | ARTEFACT, probable: see the peak at 291, 125 |
+| S10 1-4 | fast | fwd | 1586.4, 1024.7 | 7.28, -1.28 | 30.7 | 21.1 | MATCH (523770) 2014 XO40 V 20.8 |  |
+| S10 1-4 | fast | fwd | 95.8, 535.0 | 6.42, 0.05 | 14.4 | 22.0 | MATCH (748122) 2013 FN28 V 21.5 |  |
+| S10 1-4 | fast | fwd | 432.5, 1448.4 | 6.61, -0.35 | 14.2 | 22.1 | MATCH (558168) 2014 XQ40 V 21.6 |  |
+| S10 1-4 | fast | fwd | 518.9, 1645.3 | 14.3, 4.2 | 7.6 | 22.6 | nothing known |  |
+| S10 1-4 | slow | fwd | 1270.4, 1128.1 | 3.41, -0.08 | 10.8 | 22.1 | MATCH (471288) 2011 GM27 V 21.6 |  |
+| S10 1-4 | slow | fwd | 95.9, 535.1 | 6.43, 0.03 | 12.3 | 21.8 | MATCH (748122) 2013 FN28 V 21.5 |  |
+| S10 1-4 | slow | fwd | 1715.1, 1041.4 | 5.44, -0.82 | 11.3 | 22.0 | MATCH (523787) 2015 DV224 V 21.9 |  |
+| S10 1-4 | slow | fwd | 284.0, 1424.2 | 4.12, 0.06 | 9.8 | 22.4 | MATCH 2015 BL518 V 22.2 |  |
+| S10 1-4 | slow | fwd | 1443.0, 229.9 | 3.99, 0.4 | 8.6 | 22.5 | MATCH (471150) 2010 FC49 V 21.8 |  |
+| S10 1-4 | slow | fwd | 354.2, 1853.0 | 3.66, 0.24 | 8.4 | 22.8 | MATCH 2010 EQ65 V 22.3 |  |
+| S10 1-4 | slow | fwd | 1033.6, 1911.1 | 3.71, -0.02 | 7.9 | 22.7 | MATCH (560552) 2015 GO50 V 22.2 |  |
+| S10 1-4 | slow | fwd | 1273.4, 1886.3 | 3.81, 0.01 | 7.7 | 22.8 | NEAR 2026 ER137 V 22.7; WEAK 2026 DF89 V 23.2; WEAK 2026 DN89 V 23.0; WEAK 2026 EK132 V 24.0; WEAK 2026 FU37 V 23.4; WEAK 2026 GH21 V 23.0; WEAK 2026 GR130 V 23.5; WEAK 2026 HR21 V 23.9; REPORTED GCT0127 V 23.1; CROSS (12387) Tomokofujiwara V 16.7 |  |
+| S10 1-4 | slow | fwd | 232.3, 368.9 | 5.02, -0.11 | 7.6 | 22.5 | MATCH (532027) 2013 EH154 V 22.3 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -153,3 +170,24 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S30 1-3 | slow | (523640) 2010 RO64 | 21.4 | 3.7 | 320, 866 | 12.9 |
 | S30 1-3 | slow | (834635) 2010 RN64 | 21.5 | 3.6 | 1043, 1689 | 9.5 |
 | S30 1-3 | slow | 2014 TB86 | 22.4 | 4.0 | 169, 518 | no |
+| S10 1-4 | fast | (523770) 2014 XO40 | 20.8 | 7.4 | 1584, 1023 | 30.7 |
+| S10 1-4 | fast | (748122) 2013 FN28 | 21.5 | 6.4 | 95, 534 | 14.4 |
+| S10 1-4 | fast | (558168) 2014 XQ40 | 21.7 | 6.6 | 431, 1447 | 14.2 |
+| S10 1-4 | fast | 2015 BE568 | 22.3 | 6.7 | 1776, 1066 | no |
+| S10 1-4 | slow | (316179) 2010 EN65 | 21.5 | 5.6 | 2024, 1652 | no |
+| S10 1-4 | slow | (471288) 2011 GM27 | 21.7 | 3.4 | 1270, 1128 | 10.8 |
+| S10 1-4 | slow | (523693) 2014 FT71 | 21.7 | 3.1 | 12, 1763 | no |
+| S10 1-4 | slow | (471150) 2010 FC49 | 21.8 | 4.0 | 1442, 229 | 8.6 |
+| S10 1-4 | slow | (523787) 2015 DV224 | 22.0 | 5.5 | 1714, 1041 | 11.3 |
+| S10 1-4 | slow | 2026 FM34 | 22.1 | 4.2 | 1481, 1226 | no |
+| S10 1-4 | slow | 2015 BL518 | 22.2 | 4.1 | 284, 1424 | 9.8 |
+| S10 1-4 | slow | (560552) 2015 GO50 | 22.2 | 3.7 | 1033, 1910 | 7.9 |
+| S10 1-4 | slow | (472232) 2014 FW71 | 22.3 | 3.5 | 1, 870 | no |
+| S10 1-4 | slow | 2026 EK127 | 22.3 | 4.2 | 1256, 348 | no |
+| S10 1-4 | slow | 2026 ER137 | 22.4 | 3.8 | 1279, 1884 | no |
+| S10 1-4 | slow | 2026 EK124 | 22.4 | 4.2 | 719, 459 | no |
+| S10 1-4 | slow | 2010 EQ65 | 22.4 | 3.7 | 354, 1852 | 8.4 |
+| S10 1-4 | slow | (532027) 2013 EH154 | 22.4 | 5.0 | 232, 368 | 7.6 |
+| S10 1-4 | slow | 2026 EM122 | 22.4 | 3.8 | 762, 141 | no |
+| S10 1-4 | slow | 2026 FL37 | 22.4 | 3.6 | 679, 1148 | no |
+| S10 1-4 | slow | 2026 DO69 | 22.5 | 3.5 | 619, 1447 | no |
