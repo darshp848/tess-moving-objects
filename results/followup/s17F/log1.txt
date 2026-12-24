@@ -1,0 +1,27 @@
+12:28:06     0s 14595 starting orbits
+12:28:42    36s shell 0 to 13 d: listed 0 before, 108 after
+12:29:13    67s   usable [0, 104] half-width of predicted places [0.0, 23.4]
+12:29:16    71s   best starting orbit S/N 5.7
+12:29:43    98s   FIT all 104 images: S/N 7.5, r 22.22, orbit {"a": [30.542, 32.919, 37.724], "e": [0.25, 0.325, 0.467], "i": [37.044, 38.873, 40.09], "node": [217.64, 218.447, 219.751], "peri": [94.17, 119.551, 159.626], "M": [10.867, 22.392, 340.064], "r": [23.25, 23.536, 23.727], "delta": [22.293, 22.58, 22.771]}
+12:31:17   191s shell 13 to 25 d: listed 45 before, 14 after
+12:32:55   289s   usable [27, 11] half-width of predicted places [3.6, 18.1]
+12:33:37   331s   TEST new images only, all: {"images": 38, "sn_best": 9.086409568786621, "sn_median": 6.893889427185059, "null_max": 4.03369140625, "null_median": 2.0747385025024414, "p": 0.0033222591362126247, "expected_sn": 7.451496452943988, "R": [27.1544146577905, 72.41177242077467], "halfwidth": 18.102943105193667, "verdict": "PASS", "rmag_new": 22.007744717497943}
+12:34:17   371s   FIT all 142 images: S/N 11.6, r 22.12, orbit {"a": [31.254, 32.405, 38.612], "e": [0.263, 0.312, 0.467], "i": [37.106, 38.282, 38.875], "node": [218.447, 218.857, 219.705], "peri": [100.838, 119.234, 141.5], "M": [10.368, 16.552, 23.393], "r": [23.232, 23.43, 23.534], "delta": [22.276, 22.474, 22.578]}
+  IRSA gave no answer for 1 of 7 time blocks
+  IRSA gave no answer for 1 of 7 time blocks
+12:36:43   517s shell 25 to 45 d: listed 43 before, 1 after
+12:37:03   537s   usable [39, 1] half-width of predicted places [5.1, 29.2]
+12:37:55   590s   TEST new images only, all: {"images": 40, "sn_best": 6.8510050773620605, "sn_median": 2.9083287715911865, "null_max": 5.416894435882568, "null_median": 1.973515272140503, "p": 0.0033222591362126247, "expected_sn": 8.154960017190964, "R": [43.81109047306097, 116.82957459482927], "halfwidth": 29.207393648707317, "verdict": "PASS", "rmag_new": 22.30657834787373}
+12:38:50   644s   FIT all 182 images: S/N 13.4, r 22.18, orbit {"a": [32.402, 33.145, 34.782], "e": [0.332, 0.36, 0.411], "i": [38.494, 38.68, 38.812], "node": [218.489, 218.58, 218.709], "peri": [100.646, 106.362, 109.803], "M": [22.798, 23.548, 24.059], "r": [23.482, 23.512, 23.534], "delta": [22.526, 22.556, 22.578]}
+12:40:20   735s shell 45 to 75 d: listed 42 before, 2 after
+12:41:09   784s   usable [39, 2] half-width of predicted places [3.8, 24.4]
+12:42:00   834s   TEST new images only, all: {"images": 41, "sn_best": 7.926589488983154, "sn_median": 4.830324172973633, "null_max": 4.043453693389893, "null_median": 1.9339163303375244, "p": 0.0033222591362126247, "expected_sn": 9.76001736973352, "R": [36.6257876390127, 97.6687670373672], "halfwidth": 24.4171917593418, "verdict": "PASS", "rmag_new": 22.408542625234432}
+12:43:20   915s   FIT all 223 images: S/N 15.4, r 22.26, orbit {"a": [32.59, 32.941, 33.496], "e": [0.341, 0.354, 0.372], "i": [38.726, 38.789, 38.834], "node": [218.474, 218.505, 218.548], "peri": [104.152, 106.222, 107.684], "M": [23.987, 24.107, 24.192], "r": [23.518, 23.527, 23.535], "delta": [22.562, 22.571, 22.579]}
+  IRSA gave no answer for 1 of 18 time blocks
+12:45:11  1025s shell 75 to 130 d: listed 38 before, 37 after
+12:46:21  1096s   usable [37, 34] half-width of predicted places [2.1, 17.4]
+12:47:39  1173s   TEST new images only, all: {"images": 71, "sn_best": 7.500495910644531, "sn_median": 3.917766571044922, "null_max": 3.231802463531494, "null_median": 1.6073460578918457, "p": 0.0033222591362126247, "expected_sn": 9.955759561922937, "R": [26.12553005188441, 69.66808013835843], "halfwidth": 17.41702003458961, "verdict": "PASS", "rmag_new": 22.56479425476245}
+12:48:52  1246s   FIT all 294 images: S/N 16.9, r 22.35, orbit {"a": [33.212, 33.286, 33.352], "e": [0.362, 0.364, 0.367], "i": [38.714, 38.719, 38.725], "node": [218.549, 218.553, 218.556], "peri": [105.057, 105.339, 105.671], "M": [23.922, 23.936, 23.949], "r": [23.513, 23.514, 23.515], "delta": [22.557, 22.557, 22.559]}
+  IRSA gave no answer for 3 of 123 time blocks
+  IRSA gave no answer for 2 of 123 time blocks
+12:57:43  1778s shell 130 to 500 d: listed 224 before, 211 after
