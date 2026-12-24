@@ -4,17 +4,27 @@
 
 ## To correct now
 
-**C13. `lead: REPORT.md` (b81a1bab, 18:33)**: the line-by-line list is in `FINAL-CHECKS.md`, part B. The two that matter most: the report says "Backward orbits were not searched on purpose" but lists two backward objects without saying how they were found; and the row of candidates hides that deep images count against A18 and A20.
+**C13. `lead: REPORT.md` (18:51)**, still open from `FINAL-CHECKS.md` part B: (1) "1.2 +- 0.5" should be "1.2 +- 0.4", and it is the rate for the whole fast range, so it applies below 14 pixels a day too; (2) "Backward orbits were not searched on purpose" needs "a forward search can still pick some up, as with A9 and A19"; (3) A1's nights run to 2026, not 2024; (4) Han et al. candidates: 5 is firm (2025 VS38), 1 and 3 very probable, 6 only probable. Item 2 of part B (A18, A20) is **done**.
 
-**C12. `FINDINGS.md`** is now behind `REPORT.md`: A11, A13, A14 and A5 night counts, and the points of round 4 (A8 one night out, the finished A14 review).
+**C12, C10. `FINDINGS.md` (17:55) lags the report and the records** (also the checker's point 4): A24 is given one ground night (now eleven, reviewed); A11, A13, A14, A5 night counts; A8 and A10 after `safeguards`; the second Mount Lemmon check of A2 and A3.
 
-**C10, C11 (`FINDINGS.md`, A2 and A3 second check; comets left out of the depth line)**: open on `FINDINGS.md`; the report has taken up C11.
+**C14. `lead: REPORT.md`, candidate row, and `OBJECTS.md`, A10** (row 13): `safeguards` (18:53) says A10 has two single nights of October 2019 at S/N 10.2 and 13.5 at places predicted without them (rule first, not blind). It keeps "linked candidate" and asks the lead to judge it again. The report has A10 among "at most one night". Either change the row or say why not. Also from `safeguards`: A10's sums do not survive leaving one night out.
 
-**C1. A personal detail is public** (row 11): a local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`. Still on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`.
+**C1. A personal detail is public** (row 11): local Windows path with the owner's first name, line 5 of `tools/known_check3.py` and `tools/yq142_check.py`, on 16 branches (chip-gap, fable-followup, fable-followup-2, fable-review, identity-2, known-desk, linker, methods, refloor, speed, survey-d, survey-h, survey-j, survey-n, three-sector, wider) and in history. Not on `main`.
 
-**C9** (`gaia: STATUS-GAIA.md` line 12), **C8** (`GAIA-REPORT.md`, part A of `FINAL-CHECKS.md`): open.
+**C9** (`gaia: STATUS-GAIA.md` line 12) and **C8** (`GAIA-REPORT.md`): open. The checker also asks for "no astronomer has checked it" there.
 
-**Correction of my own:** round 2 gave the shuffled rate as "1.2 +- 0.5". The source (`fable-review: review/reversed/README.md`) says 1.2 +- 0.4, for the **whole** fast range. `REPORT.md` copied my figure.
+## Round 6, 18:54 UTC
+
+Looked at: pushes from 18:33 to 18:56: `REPORT.md` (18:51), `checker` final check (18:49: both reports "fit to read"), `safeguards` final, `lead` A24 review, `linker`, `refloor`, `archive-hunt`, `survey-m`.
+
+- **Row 3.** See C13 (1). The A24 review states its own limits (errors assumed too large, orbit error right only because of the nine-year span); not carried into the report, which gives no errors at all and says so.
+- **Row 4.** No new paper citation.
+- **Row 5.** The A24 review left one near orbit, NSC0300 of Giorgi (same plane and size), judged "another object". I opened Giorgi's Table S5 (Zenodo 25157200): NSC0300's eight detections of 2014 and 2018 are at RA 28 to 32, Dec +26 to +31; A24's are at RA 320, Dec -42. **The judgment holds.**
+- **Row 6.** `linker` and the report: MIT's Candidate-5 is very probably 2025 VS38. Not repeated by me.
+- **Row 7.** Nothing new.
+- **Row 11.** C1.
+- **Row 13.** The checker finds no wrong statement that matters in either report. I agree on the counts; C13 and C14 are what I would still change.
 
 ## Round 5, 18:33 UTC
 
