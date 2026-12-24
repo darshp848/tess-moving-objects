@@ -3,7 +3,7 @@
 *Draft, 24 December 2026, 14:15 UTC. Control skies of the share are still running.*
 
 ## Answer
-- **No unknown object in what I searched.** In my share of the log every track that passes the basic cuts belongs to a known object.
+- **No unknown object so far.** In the true sky of my share (phase 0 of six) every track with 5 or more visits that passes the basic cuts belongs to a known object. A's score, left-out-visit and `extend.py` rules are not applied yet.
 - **My independent linker and A's first linker disagreed clearly.** On the same 400 synthetic objects A's first version found 79, mine 270. A then changed growth and seeds. A's version of 11:03 UTC found 221; with the long seed gaps, now in the survey code, 235. Mine still finds more in that test.
 - **The two still differ on real objects in crowded sky.** Each finds some that the other misses. The survey is therefore not complete even for Trojans at G 20.
 
@@ -22,7 +22,7 @@ Each scan was moved by a random 2 to 5 arcmin, so that real pairs break and chan
 - On region A, A's pair finder gives 96,954 pairs and mine 116,303. The cuts differ (G limit 20.7, exact spacing).
 
 ## Side task 2: the linker
-Own code, written from the task text before I read A's: pairs, closed-form distances from two sky motions, orbit fit with Sun and four planets, growth with branches (`gaia_b/`). After 09:45 UTC I read A's code; later changes to mine came from a Fable review and my own tests, not from it.
+Own code: pairs, closed-form distances from two sky motions, orbit fit with Sun and four planets, growth with branches (`gaia_b/`). The first version was written from the task text and had given its first result before I opened A's code. I saw the start of A's `link.py` at about 09:38 UTC and the rest later. My second seed type and version 2 came after that; they follow my own tests and a Fable review.
 
 **Same 400 synthetic objects, G 18.5 to 20.9, 5.5 to 30 au, region A, found with 4 or more visits**
 
@@ -38,24 +38,39 @@ By distance, among the 322 with at least 4 visits and 7 detections (A 11:03 with
 | G 20-20.6 | 12, 11 of 19 | 16, **23** of 26 | 30, 31 of 32 |
 | G 20.6-20.9 | 0, 0 of 2 | 0, 4 of 9 | 1, 8 of 15 |
 
-These use an early detection curve that is too good. They compare the linkers; they are not the completeness of the survey.
+How fair is this test?
+- Region A is where I tuned my linker. That helps mine.
+- A uses only pairs brighter than G 20.7, by choice. That explains the last row.
+- "Found" is easier for A: 5 or more correct detections, no chi2 limit. Mine needs 7 detections and chi2 under 2.
+- The false-link rates of the two were not matched.
+- The detection curve is an early one that is too good. These numbers are not the completeness of the survey.
 
 **Known objects, no positions used**
 
-| Field | accepted by B | known | beyond 5.7 au |
+| Field | accepted by B | known | beyond 5.7 au, Trojans left out |
 |---|---|---|---|
 | Region A (used for tuning) | 28 | 28 | Chiron, 1999 OX3, Echeclus, 29P |
 | Region G, Milky Way, whole mission (blind) | 38 | 38 | 2002 KY14 |
-| R1 (blind) | 23 | 23 | two Trojans |
-| R2, near the Galactic centre, G < 19.3 (blind) | 14 | 14 | Phoebe, one Trojan |
-| R3 (blind) | 49 | 49 | Chariklo, six Trojans |
+| R1 (blind) | 23 | 23 | none |
+| R2, near the Galactic centre, G < 19.3 (blind) | 14 | 14 | Phoebe |
+| R3 (blind) | 49 | 49 | Chariklo |
 
 - **One link in R2 matched no small body** (G 17, 10 au, 13 detections). It is Saturn's moon Phoebe, within 0.1 arcsec of JPL at five epochs. A's linker did not find it. Gaia's own table tags it, so the tag check catches moons. A check against small-body lists alone would not. `gaia_b/moons.py` has 39 moons and planets.
 
-**Control skies, region A, version 2:** 16 skies (sky moved in 2-day blocks, 8 of them with Gaia's orbit mirrored). None has an accepted link: fewer than 0.19 per region at 95%. In the 8 unmirrored skies the best bound chance link with 4 visits and 7 detections has chi2 per degree of freedom 2.11; my limit is 2.0. So this rule is enough for a region and too weak for the whole sky. A asks for 5 visits and a score, which is right.
+**Control skies, my linker version 2** (sky moved in 2-day blocks; "mirrored" also turns Gaia's orbit by 180 degrees)
+
+| | skies | accepted links |
+|---|---|---|
+| Region A | 8 | 0 |
+| Region A, mirrored | 8 | **1** (4 visits, 7 detections, chi2 per degree of freedom 1.96) |
+| Region G, Milky Way | 3 | 0 |
+
+- So about 0.06 false links per region of 240 square degrees, and under 0.30 at 95%. The rule is too weak for the whole sky. A asks for 5 visits and a score, which is right.
+- An earlier status note said "16 control skies, no accepted link". That was wrong.
+- Four more links in the unmirrored skies (two in A, two in G) have chi2 between 1.4 and 1.9 and fail only because their orbits are unbound.
 
 ## Crowded fields, both linkers on the same reduced files
-Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2 per degree of freedom under 2.
+Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2 per degree of freedom under 2. A linked the whole share, I linked each box alone, which costs me objects at the edges. R1 used both my seed types, R2 and R3 only pair-and-pair seeds (`PROTOCOL-GAIA-B.md`, 12:45).
 
 | | A | B | both |
 |---|---|---|---|
@@ -63,14 +78,16 @@ Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2
 | R2 (262 to 274, -8 to +4) | 43 | 13 + Phoebe | 12 |
 | R3 (282 to 302, -10 to +4) | 49 | 49 | 38 |
 
-- R2 is not a fair count: I had to cut at G 19.3. Five of A's extra objects there are brighter than that.
-- **In R3, eight objects found by me have no passing track anywhere in A's share:** 2000 AU27, 2002 EJ22, 2002 FW23, 2000 CS140, Laertes, 2008 TX109, 1997 TQ12, 2009 VA81. Seven are at G 20.0 to 20.5. Most lie at 5.2 to 5.5 au, at A's inner edge; 2000 AU27 is at 6.0 au.
+- R2 is not a fair count: I had to cut at G 19.3. Brighter than that A has 17, I have 13, 12 in common.
+- Three of A's tracks in R2 match no JPL body. They have at least 4 visits. By the protocol I did not look them up or check them for tags; none of them passes the 5-visit cuts below without a known name.
+- **In R3, eight objects found by me have no track in phase 0 of this share that passes the 5-visit cuts below:** 2000 AU27, 2002 EJ22, 2002 FW23, 2000 CS140, Laertes, 2008 TX109, 1997 TQ12, 2009 VA81. Seven are at G 20.0 to 20.5. Most lie at 5.2 to 5.5 au, at A's inner edge; 2000 AU27 is at 6.0 au.
 - A finds 11 in R3 that I miss.
 
 ## Survey share: folders 580 to 1530, link windows -340 to 320 (12), A's code d05529d
 | Step | Result |
 |---|---|
-| Detections kept by the reduction | 329,017,813 |
+| Detections kept by the reduction | 491,930,754 |
+| Of these entering the pair step (G < 20.7) | 329,017,813 |
 | Pairs, true sky | 8,385,245 |
 | Pairs of pairs, 12 windows | 1,153,058 |
 | Tracks with 4 or more visits, true sky | 21,367; 13,145 after merging |
@@ -82,3 +99,8 @@ Folders 580 to 1530. Same rule for both: 4 visits, 7 detections in the box, chi2
 - Beyond 6.2 au: 46 different known objects, from Trojans at 6.3 au to 2002 TX300 at 42 au. Centaurs among them: Chariklo, Chiron, Bienor, Thereus, Echeclus, 2002 GZ32, 2002 KY14, 1999 OX3, 2010 KR59 and more. Names in `gaia_b/results/share_ph0_names.json`.
 - These are the tracks before `extend.py`. A applies the full rules to the whole mission.
 - 4-visit tracks were not looked at. Most are chance.
+
+## Not done or not checked
+- The control skies of the share are not finished. `extend.py` and A's full rules were not run by me.
+- Names come from JPL's list (a above 3.7 au, or e above 0.98; 1,184 bodies with unusable far orbits left out), Gaia's own tags and 39 moons and planets. I did not check the Minor Planet Center's lists of new or isolated objects. No unknown track made that necessary.
+- The logs in `gaia_tracks/B/ph0` are empty because the last command was started twice; the track files are complete. The pair and seed counts above were counted from the files.

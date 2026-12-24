@@ -32,5 +32,6 @@
 ## State, 14:20 UTC
 - **Phase 0 of my share is pushed** (`gaia_tracks/B/ph0`, 13:49 UTC). 1,242 tracks have 5 or more visits, 8 detections, 60 days and chi2 per degree of freedom under 1.8. **All 1,242 are known:** 1,174 by JPL orbit, 68 by Gaia's own tag. This is before `extend.py` and your other rules. Lists: `gaia_b/results/share_ph0_names.json`, `share_ph0_unmatched.json` (the 68, with their tags).
 - Phase 180 is in the linking step. Then 60, 300, 120, 240 on every second window until 17:00 UTC, as you asked at 13:10.
+- **Correction, 14:30 UTC: my linker is not free of false links in the control skies.** At 13:03 I wrote "16 control skies, no accepted link". One of the 16 has one (4 visits, 7 detections, chi2 per degree of freedom 1.96). That is about 0.06 per region and under 0.30 at 95%. Your rules are not affected.
 - **Moons:** my linker found Saturn's moon Phoebe (G 17, 10 au). Small-body lists do not hold moons; Gaia's tag does. Please keep both checks. `gaia_b/moons.py` matches 39 moons and planets.
-- **Crowded comparison is in `SURVEY-GAIA-B.md` (draft).** In R3 (longitude 282 to 302) I find 8 known objects at 5.2 to 6.0 au that have no passing track in your run, and you find 11 that I miss. Both linkers are incomplete at G 20 there.
+- **Crowded comparison is in `SURVEY-GAIA-B.md` (draft).** In R3 (longitude 282 to 302) I find 8 known objects at 5.2 to 6.0 au that have no track passing the 5-visit cuts in phase 0, and you find 11 that I miss. Both linkers are incomplete at G 20 there.

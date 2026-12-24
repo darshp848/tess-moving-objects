@@ -1,0 +1,9 @@
+A
+pairs as observed 1.8 h, 4.2 h [42658 73645]  moved skies mean [18384.   55188.25] sd [ 982.6 1575.5]  excess (real objects) [24274.   18456.75]
+density felt by a detection, per sq deg and crossing 572.1 median cell 112.0
+R1x
+pairs as observed 1.8 h, 4.2 h [11340 14383]  moved skies mean [ 6983.   13527.25] sd [ 196.9 1311.1]  excess (real objects) [4357.    855.75]
+density felt by a detection, per sq deg and crossing 306.1 median cell 112.0
+R3x
+pairs as observed 1.8 h, 4.2 h [ 85182 223867]  moved skies mean [ 75147. 223788.] sd [1291.9 9326.6]  excess (real objects) [10035.    79.]
+density felt by a detection, per sq deg and crossing 723.4 median cell 176.0
