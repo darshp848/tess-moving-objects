@@ -1,11 +1,23 @@
 """Cached downloads for part 2a. At most 4 requests at a time per process, timeouts, backoff, generic client name.
-fetch.py runs as ONE process at a time, so the limit holds for the host too."""
+The four slots are shared by all processes of part 2a."""
 import os, re, sys, time, threading, hashlib, requests
 B = '/tmp/claude-0/-home-user-tess-moving-objects/e10fe077-4a75-5228-b0cb-12b4d2989204/scratchpad/'; W = B + 'dl2a/'; RAW = W + 'raw/'
 LEAD = B + 'wt/lead/'
 os.environ['TESS_KNOWN_CACHE'] = W + 'known'
 sys.path[:0] = [LEAD, LEAD + 'tools/b', LEAD + 'results/followup/code/n1']
-UA = {'User-Agent': 'research-script/1.0'}; SEM = threading.BoundedSemaphore(4); tl = threading.local()
+UA = {'User-Agent': 'research-script/1.0'}; tl = threading.local()
+class Slots:
+    """SLOTS in the environment gives a process its share of the slots. Four slots shared by all processes of part 2a (file locks), so that IRSA never gets more than 4 requests at a time from here."""
+    def __enter__(s):
+        import fcntl
+        while True:
+            for i in map(int, os.environ.get('SLOTS', '0,1,2,3').split(',')):
+                f = open(W + f'slot{i}', 'w')
+                try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB); tl.f = f; return
+                except OSError: f.close()
+            time.sleep(.05)
+    def __exit__(s, *a): tl.f.close()
+SEM = Slots()
 class Ans:
     def __init__(s, c): s.content = c; s.text = c.decode('latin1'); s.ok = True; s.status_code = 200
 def get(url, params=None, timeout=40, tries=7, **k):

@@ -18,3 +18,6 @@
 
 **Thu Dec 24 18:22:09 UTC 2026** (after the first run of A3)
 - A3 first run: 397 images, S/N 22.5, where 550 images gave 26.0. That is 13% less, outside the 10% of the rule: "not reproduced" so far. Reason found: my image list for April 2021 to December 2024 came from the first review's saved list, which leaves out many images (39 against 95 in the season 2021-22, 101 against 161 in 2022-23). The list is now asked from IRSA for all of those dates, with no other change, and the sum is run again. Both results are kept (a3_first.json, a3.json).
+
+**Thu Dec 24 18:28:58 UTC 2026** (before the second run of A3)
+- For lack of time IRSA was asked again only for the dates MJD 59400 to 59710 and 59765 to 60075, where most images were missing (190 new). The lists of the seasons 2023-24 and 2024-25 stay as in the saved list, so they are not complete.

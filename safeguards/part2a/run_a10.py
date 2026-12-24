@@ -3,6 +3,10 @@ The orbits of a window are B's chain fitted to the images nearer to mid-sector o
 import net, sys, os, json, time, pickle, numpy as np
 sys.path.insert(0, net.W + 'svb'); import ztf_stack as Z; Z.get = net.get
 import archives as A; A.UA.clear(); A.UA.update(net.UA)
+g0 = A.get
+def g1(*a, **k):
+    with net.SEM: return g0(*a, **k)
+A.get = g1
 import arc, nights
 assert 'svb' in arc.__file__ and 'svb' in Z.__file__
 W = net.W + 'a10/'; os.makedirs(W, exist_ok=True)

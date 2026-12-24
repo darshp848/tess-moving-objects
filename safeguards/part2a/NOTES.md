@@ -18,7 +18,7 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A14 | Z5 | 174 | 56 | 18.8 (179 images) | 18.7 | **17.95** (2021-11-08) | 17.95 | 7% (2021-11-06) | 7% (2021-11-08) | 17.4 arcsec, 2000 orbits x 1 shifts | 4.65 / 5.1 (120) | Holds |
 | A14 | Z6a | 74 | 32 | 21.7 (74 images) | 21.7 | **20.27** (2021-01-18) | 20.27 | 9% (2021-01-18) | 11% (2021-01-18) | 2.4 arcsec, 2000 orbits x 1 shifts | 3.58 / 3.66 (120) | Holds |
 | A14 | Z6b | 72 | 35 | 15.8 (72 images) | 15.84 | **14.84** (2018-09-21) | 14.84 | 9% (2018-09-22) | 9% (2018-09-21) | 4.2 arcsec, 2000 orbits x 1 shifts | 4.12 / 4.13 (120) | Holds |
-| A3 | late | 397 | 219 | 26.0 (550 images) | 22.52 | **22.11** (2022-11-23) | none | 2% (2022-11-23) | 3% (2022-11-23) | exact place, no search | 2.04 / 2.24 (112) | Not reproduced |
+| A3 | late | 529 | 253 | 26.0 (550 images) | 24.96 | **24.52** (2022-08-10) | none | 2% (2022-08-10) | 3% (2022-08-10) | exact place, no search | 2.06 / 2.02 (112) | Holds |
 
 | Object, sum | Even source: S/N, lowest without one night | Source in one night: S/N, lowest |
 |---|---|---|
@@ -28,7 +28,7 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A8 2018 wide | 7.92, 7.24 | 10.57, 0.97 |
 | A14 Z1 | 7.32, 6.1 | 8.86, 0.99 |
 | A14 Z6b | 16.78, 15.65 | 8.81, 1.46 |
-| A3 late | 22.02, 21.67 | not run |
+| A3 late | 23.3, 22.97 | not run |
 
 ## A8
 - All three sums came back: 7.47 (published 7.7), 6.77 (6.7) and 8.24 (8.2), with the same number of images and the same best shift in 2018.
@@ -45,4 +45,13 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 - **Z1, the first sum (January 2020), is weak.** It falls from 8.83 to 7.73 without 16 January 2020, or 7.90 if the orbit is searched again. That night carries 27% of the weight. Z1 alone would not meet Han's limit. The orbit used for Z4 and Z5 came from Z1.
 - By the rule A14 keeps "confirmed by stacked images". Its CFHT and BASS single nights (rules C2 and C3) are a separate and stronger kind of evidence; they were not looked at here.
 - The planted even source in Z1 gives 7.3 and falls to 6.1. So Z1 is too shallow for S/N 8 without its best night. In Z6b the planted even source gives 16.8 and keeps 15.7: it holds, as it must. The source planted in one night gives 8.8 and falls to 1.5: it is caught.
+
+## A3 (peak 4)
+- The images from April 2021 to September 2026 were read at the exact place of an orbit that was fitted to earlier images only. This is a forced sum with no search. S/N 24.96 from 529 images on 253 nights (published: 26.0 from 550). Without any one night it is 24.5 or more. **It holds.**
+- No night carries more than 1.6% of the weight or 2.6% of the signal.
+- Taken alone, four seasons (2021-22 to 2024-25) are also over 8 without any one night: 9.6, 14.6, 10.1 and 10.1. The season 2025-26 is not: 7.18, and 6.70 without 15 January 2026. The published review had 7.0 at the exact place there and 9.0 at 0.8 arcsec beside it. The orbit fitted only to images before April 2021 has drifted by then. The 12 images of autumn 2026 are too few (3.7).
+- First run: "not reproduced" (22.5 from 397 images), because the image list was not complete. The list was completed for two of the four gaps, and the sum came back within 4%. Both files are kept.
+- Not tested: the older ZTF sums of A3 (December 2019, seasons A and B, the 201 later images with a best value within 1.5 arcsec), the fit of all 497 images, the Pan-STARRS and LCO sums. They are no longer the strongest ground for the claim.
+- By the rule A3 keeps "confirmed by stacked images".
+- The planted even source gives 23.3 and keeps 23.0. A source in one night only was not planted in A3.
 

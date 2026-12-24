@@ -14,3 +14,12 @@
 - By the rule A14 keeps "confirmed by stacked images". Its CFHT and BASS single nights (rules C2 and C3) are a separate and stronger kind of evidence; they were not looked at here.
 - The planted even source in Z1 gives 7.3 and falls to 6.1. So Z1 is too shallow for S/N 8 without its best night. In Z6b the planted even source gives 16.8 and keeps 15.7: it holds, as it must. The source planted in one night gives 8.8 and falls to 1.5: it is caught.
 
+## A3 (peak 4)
+- The images from April 2021 to September 2026 were read at the exact place of an orbit that was fitted to earlier images only. This is a forced sum with no search. S/N 24.96 from 529 images on 253 nights (published: 26.0 from 550). Without any one night it is 24.5 or more. **It holds.**
+- No night carries more than 1.6% of the weight or 2.6% of the signal.
+- Taken alone, four seasons (2021-22 to 2024-25) are also over 8 without any one night: 9.6, 14.6, 10.1 and 10.1. The season 2025-26 is not: 7.18, and 6.70 without 15 January 2026. The published review had 7.0 at the exact place there and 9.0 at 0.8 arcsec beside it. The orbit fitted only to images before April 2021 has drifted by then. The 12 images of autumn 2026 are too few (3.7).
+- First run: "not reproduced" (22.5 from 397 images), because the image list was not complete. The list was completed for two of the four gaps, and the sum came back within 4%. Both files are kept.
+- Not tested: the older ZTF sums of A3 (December 2019, seasons A and B, the 201 later images with a best value within 1.5 arcsec), the fit of all 497 images, the Pan-STARRS and LCO sums. They are no longer the strongest ground for the claim.
+- By the rule A3 keeps "confirmed by stacked images".
+- The planted even source gives 23.3 and keeps 23.0. A source in one night only was not planted in A3.
+
