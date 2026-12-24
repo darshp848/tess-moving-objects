@@ -1,6 +1,6 @@
 # Report: a blind search of TESS images for slow objects beyond Jupiter
 
-24 December 2026. **Draft of 17:15 UTC; the final version comes before 19:45.** AI sessions did the work and wrote this text. No astronomer has checked it. Special terms: `GLOSSARY.md` on branch `main`.
+24 December 2026. **Draft of 17:11 UTC; the final version comes before 19:45.** AI sessions did the work and wrote this text. No astronomer has checked it. Special terms: `GLOSSARY.md` on branch `checker`.
 
 ## Answer
 The search works, and it found real objects. Several match no list that we checked, among them bodies of the kind we set out to find: **Centaurs**, which orbit between Jupiter and Neptune. "No match" means only: not in the lists we read on 24 December 2026. Others may know them.
