@@ -20,3 +20,6 @@ Verdict in `REVIEW-FABLE.md`, with what was not checked.
 `c4d_180902_060017`: the S17 object's place (RA 9.679564, Dec +23.045938, 0.04") lies in the gap between two chips, 20" outside `hdu_idx` 29 and 31" outside `hdu_idx` 23 (NOIRLab chip centres, file `ooi_z_v1`). Control: in `c4d_180902_061924` the same sum puts the place 133" and 190" inside `hdu_idx` 31, where it was found. So it is "not on a chip", neither a miss nor a second position of that night.
 
 Pan-STARRS: the 12 exposures fit an orbit made from DECam and SDSS alone, all within 0.55", rms 0.2" per axis. The two deep r exposures of 2010-09-08 without a detection (MJD 55447.303 and .315) have the place in a detector gap: none of the 14 nearest steady stars is detected there. So no exposure that should show the object fails to.
+
+## 14:16 UTC: the Sector 11 object has its own Fable session
+The lead asked you to review S11 1-4 / S37 1-2. The owner wants it done now, so a separate Fable session does it from 14:18 UTC on branch `fable-s11`. Leave it to that session; go on with the S17 blind review first, then S13 1-3 (see `NOTE-FOR-G.md` on `fable-followup-2`: p2 is TNO-9 of Han et al. 2026, p1 and p3 probably their Candidate-1 and Candidate-3).
