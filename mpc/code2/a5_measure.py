@@ -16,6 +16,7 @@ from scipy.spatial import cKDTree
 warnings.filterwarnings('ignore'); sep.set_extract_pixstack(3000000)
 IMG='/tmp/claude-0/-home-user-tess-moving-objects/9f1c2d28-8160-5fbe-9d25-ed8c7c040e80/scratchpad/shared/img/'
 mad=lambda a:1.4826*np.median(np.abs(a-np.median(a)))
+GAIN=4.                                         # electrons per image unit
 H=14                                            # half size of the residual table in pixels
 
 class PSF:
@@ -28,9 +29,9 @@ class PSF:
     def fwhm(s):
         a,b,c,be=s.p; k=2**(1/be)-1; return 2*np.sqrt(k)/(a*b-c*c/4)**.25
 
-def fit(D,V,B,P,x,y,R,G=4.,st=None,nb=(),freest=False,maxmove=4.):
+def fit(D,V,B,P,x,y,R,G=None,st=None,nb=(),freest=False,maxmove=4.):
     """Gauss-Newton fit; nb: neighbors (x,y) fitted together. Returns dict or None."""
-    x0,y0=x,y; n=1+len(nb); pos=np.array([[x,y]]+[list(q) for q in nb],float); sc=1. if st is None else st; F=None
+    G=G or GAIN; x0,y0=x,y; n=1+len(nb); pos=np.array([[x,y]]+[list(q) for q in nb],float); sc=1. if st is None else st; F=None
     ix,iy=int(round(x)),int(round(y)); r=int(np.ceil(R))
     if ix-r<0 or iy-r<0 or ix+r>=D.shape[1] or iy+r>=D.shape[0]:
         if not(0<=ix<D.shape[1] and 0<=iy<D.shape[0]): return None
@@ -62,7 +63,7 @@ def fit(D,V,B,P,x,y,R,G=4.,st=None,nb=(),freest=False,maxmove=4.):
 def build_psf(D,V,B,sx,sy,fw):
     p=np.array([1/(fw*.75)**2*1.2,1/(fw*.75)**2*1.2,0.,3.]); al=[]
     for x,y in zip(sx,sy):                     # Moffat by star, then the median
-        ix,iy=int(round(x)),int(round(y)); r=H-2; Y,X=np.mgrid[iy-r:iy+r+1,ix-r:ix+r+1]; d=D[iy-r:iy+r+1,ix-r:ix+r+1]; g=~B[iy-r:iy+r+1,ix-r:ix+r+1]; w=1/np.sqrt(V[iy-r:iy+r+1,ix-r:ix+r+1]+np.clip(d,0,None)/4); g&=np.isfinite(w)
+        ix,iy=int(round(x)),int(round(y)); r=H-2; Y,X=np.mgrid[iy-r:iy+r+1,ix-r:ix+r+1]; d=D[iy-r:iy+r+1,ix-r:ix+r+1]; g=~B[iy-r:iy+r+1,ix-r:ix+r+1]; w=1/np.sqrt(V[iy-r:iy+r+1,ix-r:ix+r+1]+np.clip(d,0,None)/GAIN); g&=np.isfinite(w)
         def f(q):
             u,v=X-q[0],Y-q[1]; z=1+q[4]*u*u+q[5]*v*v+q[6]*u*v
             return ((q[2]*np.clip(z,1e-3,None)**(-q[7])+q[3]-d)*w)[g]
@@ -102,23 +103,33 @@ def tie(g,wx,wy,ix,iy,ord,seed=None):
     return R,ok,A
 
 def measure(j,out):
-    t0=time.time(); f=[IMG+f"{j['id']}_{k}.fits" for k in('image','dq','iv')]
+    global GAIN
+    GAIN=float(j.get('gain',4.)); t0=time.time(); f=j.get('files') or [IMG+f"{j['id']}_{k}.fits" for k in('image','dq','iv')]
     h=fits.open(f[0]); e=[k for k in range(len(h)) if h[k].data is not None][0]; ph=h[0].header; eh=h[e].header; g0=lambda k:ph.get(k,eh.get(k))
     I=h[e].data.astype(np.float64); dq=[k.data for k in fits.open(f[1]) if k.data is not None][0]; iv=[k.data for k in fits.open(f[2]) if k.data is not None][0].astype(float)
     B=(dq!=0)|(iv<=0)|~np.isfinite(I); I=np.where(np.isfinite(I),I,0); bk=sep.Background(I.copy(order='C'),mask=B,bw=64,bh=64); D=I-bk.back(); V=np.where(iv>0,1/np.where(iv>0,iv,1),0)
     emp=np.where(B,np.nan,D*np.sqrt(np.clip(iv,0,None))); q=emp[::3,::3]; q=q[np.isfinite(q)]; q=q[np.abs(q)<3]; noise=mad(q); V*=max(noise,.5)**2      # weights to the real pixel scatter
     ob=sep.extract(D.copy(order='C'),1.5,err=np.sqrt(np.where(B,1e6,V)),mask=B,minarea=5); W=WCS(eh)
-    dobs=Time(g0('DATE-OBS'),scale='utc'); ex=float(g0('EXPTIME')); mid=dobs+ex/2/86400; m2=(g0('MJD-OBS')+g0('MJD-END'))/2; dt=(m2-mid.mjd)*86400
+    dobs=Time(g0('DATE-OBS'),scale='utc'); ex=float(g0('EXPTIME')); mid=dobs+ex/2/86400; m2=(g0('MJD-OBS')+(g0('MJD-END') or np.nan))/2; dt=(m2-mid.mjd)*86400; ds=(g0('MJD-OBS')-dobs.mjd)*86400
     G=Table.read(j['gaia'],format='ascii.csv'); yr=mid.jyear-2016.; cosd=np.cos(np.radians(np.array(G['dec'])))
     fl=lambda k:np.ma.filled(np.ma.asarray(G[k]).astype(float),np.nan)
     pr,pd=np.nan_to_num(fl('pmra')),np.nan_to_num(fl('pmdec')); gr=fl('ra')+pr*yr/3.6e6/cosd; gd=fl('dec')+pd*yr/3.6e6; gm=fl('phot_g_mean_mag'); gc=fl('bp_rp'); ru=fl('ruwe'); per=np.hypot(fl('pmra_error'),fl('pmdec_error'))*abs(yr)/1e3
     px,py=W.all_world2pix(gr,gd,0,quiet=True); NY,NX=D.shape; on=(px>12)&(px<NX-13)&(py>12)&(py<NY-13)
     # first shift from bright detections
-    tr=cKDTree(np.c_[ob['x'],ob['y']]); b=on&(gm<18.5)&(gm>14.5); dd,ii=tr.query(np.c_[px[b],py[b]],distance_upper_bound=8); k=np.isfinite(dd); sh=[np.median(ob['x'][ii[k]]-px[b][k]),np.median(ob['y'][ii[k]]-py[b][k])]; px=px+sh[0]; py=py+sh[1]
+    tr=cKDTree(np.c_[ob['x'],ob['y']]); b=on&(gm<18.5)&(gm>14.5); dd,ii=tr.query(np.c_[px[b],py[b]],distance_upper_bound=8); k=np.isfinite(dd); sh=[np.median(ob['x'][ii[k]]-px[b][k]),np.median(ob['y'][ii[k]]-py[b][k])]; big=np.zeros(2); lin=None
+    if j.get('files'):                         # rough header solution: offset from the pair histogram, then a linear map
+        b=(gm<18.5)&(gm>14)&(px>-300)&(px<NX+300)&(py>-300)&(py<NY+300); br_=np.argsort(-ob['flux'])[:1500]; dX=(ob['x'][br_][:,None]-px[b][None]).ravel(); dY=(ob['y'][br_][:,None]-py[b][None]).ravel(); hh_,xe,ye=np.histogram2d(dX,dY,bins=np.arange(-300,301,4)); hs=gaussian_filter(hh_,.8); kx,ky=np.unravel_index(hs.argmax(),hs.shape); n_peak=[int(hh_[kx-1:kx+2,ky-1:ky+2].sum()),float(np.median(hh_)*9)]
+        A_=lambda x,y:np.c_[np.ones_like(x),x/1000,y/1000]; lin=np.zeros((3,2)); lin[0]=[xe[kx]+2,ye[ky]+2]
+        for lim in (8,5,3,2,2):
+            u_=px+(A_(px,py)@lin)[:,0]; v_=py+(A_(px,py)@lin)[:,1]; dd,ii=tr.query(np.c_[u_[b],v_[b]],distance_upper_bound=lim); k=np.isfinite(dd); lin=np.linalg.lstsq(A_(px[b][k],py[b][k]),np.c_[ob['x'][ii[k]]-px[b][k],ob['y'][ii[k]]-py[b][k]],rcond=None)[0]
+        print('start map',j['image'],n_peak,int(k.sum()),lin.round(3).tolist(),flush=True); hx,hy=px,py; u_=A_(hx,hy)@lin; px=hx+u_[:,0]; py=hy+u_[:,1]; on=(px>12)&(px<NX-13)&(py>12)&(py<NY-13); sh=list(lin[0])
+    else: px=px+sh[0]; py=py+sh[1]
     tg=cKDTree(np.c_[px,py]); mag=gm
     def isolated(a,rad,dm):
         n=[q for q in tg.query_ball_point([px[a],py[a]],rad) if q!=a]; return all(mag[q]>mag[a]+dm for q in n)
-    ox,oy=[float(q) for q in W.all_world2pix(j['ra'],j['dec'],0,quiet=True)]; ox+=sh[0];oy+=sh[1]
+    ox,oy=[float(q) for q in W.all_world2pix(j['ra'],j['dec'],0,quiet=True)]; 
+    if lin is None: ox+=sh[0];oy+=sh[1]
+    else: u_=A_(np.array([ox]),np.array([oy]))@lin; ox+=float(u_[0,0]); oy+=float(u_[0,1])
     n=dict(image=j['image'],expnum=j['expnum'],ccd=j['ccd'],band=j['filt'])
     fwp=float(eh.get('FWHM',4.5) or 4.5)
     # shape stars
@@ -176,7 +187,7 @@ def measure(j,out):
         t+=1; u=rng.uniform(25,NX-26); v=rng.uniform(25,NY-26); iu,iv_=int(u),int(v); r=int(R+2)
         if B[iv_-r:iv_+r+1,iu-r:iu+r+1].any() or tr.query([u,v])[0]<2.6*fw: continue
         Y,X=np.mgrid[iv_-r:iv_+r+1,iu-r:iu+r+1]; S=D[iv_-r:iv_+r+1,iu-r:iu+r+1]; M=q['flux']*P((X-u).ravel(),(Y-v).ravel()).reshape(X.shape); VV=V[iv_-r:iv_+r+1,iu-r:iu+r+1]
-        z=fit(S+M+rng.normal(size=M.shape)*np.sqrt(np.clip(M,0,None)/4),VV,np.zeros_like(M,bool),P,u-iu+r,v-iv_+r,R)
+        z=fit(S+M+rng.normal(size=M.shape)*np.sqrt(np.clip(M,0,None)/GAIN),VV,np.zeros_like(M,bool),P,u-iu+r,v-iv_+r,R)
         A0=np.array([np.ones(M.size),(M/q['flux']).ravel()]); g_=np.hypot(X-u,Y-v).ravel()<=R; F0.append(np.linalg.lstsq(A0[:,g_].T,S.ravel()[g_],rcond=None)[0][1])
         E.append((z['x']-(u-iu+r),z['y']-(v-iv_+r),z['flux']) if z else (np.nan,)*3)
     E=np.array(E); lost=float(np.isnan(E[:,0]).mean()); E=E[np.isfinite(E[:,0])]; cx,cy=max(mad(E[:,0]),0),max(mad(E[:,1]),0); sx,sy=np.std(E,axis=0)[:2]
@@ -190,7 +201,7 @@ def measure(j,out):
       x=round(float(q['x']),3),y=round(float(q['y']),3),flux=round(float(q['flux']),1),fwhm_px=round(float(fw),2),n_shape_stars=npsf,tie_order=od,color_e=[round(float(Rr[0]['color']),4),round(float(Rr[0]['ecolor']),4)],color_n=[round(float(Rr[1]['color']),4),round(float(Rr[1]['ecolor']),4)],tie_other_orders_mas=alt,
       neighbors=[[round((nn[0]-q['x'])*.27,2),round((nn[1]-q['y'])*.27,2),round(z/q['flux'],2)] for nn,z in zip(q['nbpos'],q['nbflux'])],nearest_gaia=[round(float(dg[gi]*.27),2),round(float(gm[gi]),2)],
       small_aperture_shift_px=[round(float(qs['x']-q['x']),3),round(float(qs['y']-q['y']),3)] if qs else None,no_neighbor_fit_shift_px=[round(float(q2['x']-q['x']),3),round(float(q2['y']-q['y']),3)] if q2 else None,
-      claimed_minus_measured=[round((j['ra']-ra)*3600*np.cos(np.radians(dec)),3),round((j['dec']-dec)*3600,3)],mjd_mid_check_s=round(dt,3),exptime=ex,noise_scale=round(float(noise),3),copies=dict(n=len(E),lost=round(lost,3),rms_px=[round(float(sx),3),round(float(sy),3)],bias_px=[round(float(np.median(E[:,0])),3),round(float(np.median(E[:,1])),3)]),holdout=hr,seconds=round(time.time()-t0))
+      claimed_minus_measured=[round((j['ra']-ra)*3600*np.cos(np.radians(dec)),3),round((j['dec']-dec)*3600,3)],mjd_mid_check_s=round(dt,3) if np.isfinite(dt) else None,mjd_obs_minus_date_obs_s=round(ds,3),initial_shift_px=[round(float(z),2) for z in sh],exptime=ex,noise_scale=round(float(noise),3),copies=dict(n=len(E),lost=round(lost,3),rms_px=[round(float(sx),3),round(float(sy),3)],bias_px=[round(float(np.median(E[:,0])),3),round(float(np.median(E[:,1])),3)]),holdout=hr,seconds=round(time.time()-t0))
     r=17; st=[]
     if r<=ix_<NX-r and r<=iy_<NY-r: st=D[iy_-r:iy_+r+1,ix_-r:ix_+r+1]
     if len(st): np.save(f"{out}/{j['image']}_cut.npy",st)
@@ -201,7 +212,7 @@ if __name__=='__main__':
     for j in J:
         fo=f"{out}/{j['image']}.json"
         if os.path.exists(fo): continue
-        if not all(os.path.exists(IMG+f"{j['id']}_{k}.fits") for k in('image','dq','iv')) or not os.path.exists(j['gaia']): print('waiting',j['image'],flush=True); continue
+        if not all(os.path.exists(q) for q in (j.get('files') or [IMG+f"{j['id']}_{k}.fits" for k in('image','dq','iv')])) or not os.path.exists(j['gaia']): print('waiting',j['image'],flush=True); continue
         try: p,bad=measure(j,out)
         except Exception as x:
             import traceback; traceback.print_exc(); continue
@@ -217,8 +228,13 @@ if __name__=='__main__':
         if p['flags']: no.append('flagged pixels within one stellar width')
         if p['sn']<5: no.append('S/N under 5')
         if p['neighbors']: no.append('neighbors fitted together (dx, dy arcsec in chip axes, flux ratio): '+str(p['neighbors']))
+        if p['image'][:10]=='c4d_160303': no.append('no calibrated file exists for this frame: the overscan and flat step (and mask) was done by the other code and is shared; star tie and fit are independent; start of exposure from DATE-OBS, about 3 min before the time in the file name')
+        if p['image'][:8]=='c4d_1503': no.append('start of exposure from DATE-OBS, about 3 min before the time in the file name')
+        if p['mjd_mid_check_s'] is None: no.append('no MJD-END in the header, so the middle of the exposure is checked with MJD-OBS only')
+        c=max(abs(p['color_e'][0]),abs(p['color_n'][0]))
+        if c>.015: no.append(f'color term: {1e3*p["color_e"][0]:.0f} mas east, {1e3*p["color_n"][0]:.0f} mas north per mag of BP-RP; the object color 1.2 is assumed')
         p['note']='; '.join(no)
     hh=[z for p in P for z in p['holdout']]
-    o=dict(object='A5',written_utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),method='Elliptical Moffat plus residual table from isolated Gaia stars on the chip; inverse-variance fit of x, y, flux, sky; Gaia DR3 tie with proper motion, polynomial correction to the header solution and a color term (BP-RP 1.2 for the object). rms = centroid error (artificial copies or the fit, the larger) and tie error in squares, without a floor.',positions=P,not_measured=N,
+    o=dict(object='A5',written_utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),method='Elliptical Moffat plus residual table from isolated Gaia stars on the chip; inverse-variance fit of x, y, flux, sky; Gaia DR3 tie with proper motion, polynomial correction to the header solution and a color term (BP-RP 1.2 for the object). rms = centroid error (artificial copies or the fit, the larger) and tie error in squares, without a floor.',positions=P,not_measured=N,inputs=[{k:os.path.basename(v) if k=='gaia' else [os.path.basename(z) for z in v] if k=='files' else v for k,v in j.items()} for j in J],
       holdout=dict(n=len(hh),rms_e=float(np.sqrt(np.mean([z['de']**2 for z in hh]))) if hh else None,rms_n=float(np.sqrt(np.mean([z['dn']**2 for z in hh]))) if hh else None,median_fit_err=float(np.median([z['fit_err'] for z in hh])) if hh else None,note='up to 3 Gaia stars per exposure left out of the tie, closest in flux and place; details in each position'))
     json.dump(o,open(sys.argv[3]+'.tmp','w'),indent=1); os.replace(sys.argv[3]+'.tmp',sys.argv[3])

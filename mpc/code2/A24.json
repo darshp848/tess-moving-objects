@@ -1,6 +1,6 @@
 {
  "object": "A24",
- "written_utc": "2026-12-24T21:23:21+00:00",
+ "written_utc": "2026-12-24T21:24:16+00:00",
  "method": "Second, independent measuring code for A24 (DECam single exposures). Own code, written 24 December 2026. Star shape: elliptical Moffat (one shape per chip) plus a residual table (0.5 px grid) from isolated stars; fit of x, y, flux, sky. Tie: header solution, then a polynomial correction to Gaia DR3 at the date, with a BP-RP term if the stars allow it. Errors: rms_ra (east, times cos Dec) and rms_dec are centroid error (larger of up to 160 artificial copies and the fit) and tie error added in squares; the 0.02 arcsec floor of mpc/RULES.md is NOT included. S/N uses the scatter of empty places near the source. Entries need S/N 4 here; the S/N 5 rule is not applied.",
  "positions": [
   {
@@ -218,115 +218,6 @@
    "sec": 33.1
   },
   {
-   "image": "c4d_170925_000239",
-   "expnum": 681090,
-   "ccd": "S9",
-   "band": "r",
-   "exptime": 90.0,
-   "utc_mid": "2017-09-25T00:03:24.226Z",
-   "mjdobs_minus_dateobs_s": -0.0,
-   "mjdend_minus_exptime_s": 0.0,
-   "fwhm_arcsec": 1.13,
-   "n_shape": 81,
-   "shape_chi2": 1.06,
-   "n_gaia": 327,
-   "tie": "poly2+color",
-   "color_e": -0.0011,
-   "color_n": 0.0036,
-   "scatter_e": 0.0195,
-   "scatter_n": 0.0212,
-   "mad_e": 0.0114,
-   "mad_n": 0.0147,
-   "holdout": [
-    {
-     "gaia": "6483394699730402688",
-     "G": 20.75,
-     "sn": 28.1,
-     "dE": 0.0668,
-     "dN": 0.0013,
-     "eE": 0.0306,
-     "eN": 0.0306
-    },
-    {
-     "gaia": "6483394871528204416",
-     "G": 20.02,
-     "sn": 42.1,
-     "dE": -0.0148,
-     "dN": -0.0004,
-     "eE": 0.0203,
-     "eN": 0.0203
-    },
-    {
-     "gaia": "6483394626714967296",
-     "G": 20.32,
-     "sn": 42.2,
-     "dE": 0.0111,
-     "dN": 0.0193,
-     "eE": 0.0203,
-     "eN": 0.0202
-    },
-    {
-     "gaia": "6483394832873395200",
-     "G": 19.59,
-     "sn": 56.0,
-     "dE": 0.0104,
-     "dN": 0.0064,
-     "eE": 0.0152,
-     "eN": 0.0151
-    },
-    {
-     "gaia": "6483394356132749312",
-     "G": 20.65,
-     "sn": 33.7,
-     "dE": -0.0063,
-     "dN": -0.013,
-     "eE": 0.0255,
-     "eN": 0.0254
-    },
-    {
-     "gaia": "6483395077687262336",
-     "G": 20.82,
-     "sn": 22.7,
-     "dE": 0.0276,
-     "dN": -0.0628,
-     "eE": 0.038,
-     "eN": 0.0382
-    }
-   ],
-   "noise_over_iv": 1.003,
-   "edge_px": 396.5,
-   "gaia_nearest": [
-    31.92,
-    15.54
-   ],
-   "ra_deg": 315.2532677,
-   "dec_deg": -45.9821472,
-   "rms_ra": 0.2205,
-   "rms_dec": 0.1974,
-   "centroid_e": 0.2205,
-   "centroid_n": 0.1974,
-   "copies_e": 0.2205,
-   "copies_n": 0.1974,
-   "fit_e": 0.1825,
-   "fit_n": 0.1821,
-   "tie_e": 0.0015,
-   "tie_n": 0.0017,
-   "n_copies": 158,
-   "sn": 4.57,
-   "width_ratio": 1.5,
-   "width_err": 0.49,
-   "chi2": 1.036,
-   "x": 1648.539,
-   "y": 927.41,
-   "off_e": 0.325,
-   "off_n": -0.558,
-   "flags": [
-    "neighbour 0.9\" flux ratio 2.7"
-   ],
-   "note": "",
-   "sec": 63.5
-  },
-  {
    "image": "c4d_170926_235846",
    "expnum": 681904,
    "ccd": "S9",
@@ -541,115 +432,6 @@
    "sec": 9.6
   },
   {
-   "image": "c4d_170912_023321",
-   "expnum": 676774,
-   "ccd": "S3",
-   "band": "g",
-   "exptime": 90.0,
-   "utc_mid": "2017-09-12T02:34:06.719Z",
-   "mjdobs_minus_dateobs_s": 0.0,
-   "mjdend_minus_exptime_s": 0.0,
-   "fwhm_arcsec": 1.48,
-   "n_shape": 89,
-   "shape_chi2": 1.07,
-   "n_gaia": 286,
-   "tie": "poly2+color",
-   "color_e": 0.0038,
-   "color_n": 0.011,
-   "scatter_e": 0.0178,
-   "scatter_n": 0.0191,
-   "mad_e": 0.0137,
-   "mad_n": 0.0161,
-   "holdout": [
-    {
-     "gaia": "6483192595749460736",
-     "G": 20.62,
-     "sn": 37.2,
-     "dE": -0.0513,
-     "dN": -0.0231,
-     "eE": 0.0213,
-     "eN": 0.022
-    },
-    {
-     "gaia": "6483204411204231424",
-     "G": 20.28,
-     "sn": 54.8,
-     "dE": -0.0173,
-     "dN": 0.0049,
-     "eE": 0.0142,
-     "eN": 0.0147
-    },
-    {
-     "gaia": "6483204376844490880",
-     "G": 20.39,
-     "sn": 33.8,
-     "dE": -0.0086,
-     "dN": 0.008,
-     "eE": 0.0235,
-     "eN": 0.0243
-    },
-    {
-     "gaia": "6483198673127906048",
-     "G": 20.63,
-     "sn": 57.7,
-     "dE": 0.0155,
-     "dN": -0.0185,
-     "eE": 0.0137,
-     "eN": 0.0142
-    },
-    {
-     "gaia": "6483192557094472832",
-     "G": 19.35,
-     "sn": 50.8,
-     "dE": 0.0241,
-     "dN": 0.0395,
-     "eE": 0.0154,
-     "eN": 0.0159
-    },
-    {
-     "gaia": "6483198814861770112",
-     "G": 20.6,
-     "sn": 23.1,
-     "dE": -0.0263,
-     "dN": -0.021,
-     "eE": 0.0343,
-     "eN": 0.0356
-    }
-   ],
-   "noise_over_iv": 1.024,
-   "edge_px": 65.7,
-   "gaia_nearest": [
-    18.79,
-    19.39
-   ],
-   "ra_deg": 315.7476504,
-   "dec_deg": -46.1738505,
-   "rms_ra": 0.1094,
-   "rms_dec": 0.1167,
-   "centroid_e": 0.1094,
-   "centroid_n": 0.1166,
-   "copies_e": 0.1052,
-   "copies_n": 0.1148,
-   "fit_e": 0.1094,
-   "fit_n": 0.1166,
-   "tie_e": 0.003,
-   "tie_n": 0.0034,
-   "n_copies": 160,
-   "sn": 7.13,
-   "width_ratio": 1.38,
-   "width_err": 0.17,
-   "chi2": 1.171,
-   "x": 1979.266,
-   "y": 3490.214,
-   "off_e": -0.121,
-   "off_n": -0.212,
-   "flags": [
-    "neighbour 2.1\" flux ratio 1.2"
-   ],
-   "note": "",
-   "sec": 14.1
-  },
-  {
    "image": "c4d_170908_011010",
    "expnum": 675548,
    "ccd": "S17",
@@ -860,7 +642,7 @@
    "off_e": 0.055,
    "off_n": 0.005,
    "flags": [],
-   "note": "",
+   "note": "another source 1.8 arcsec away (south-west), 1.5 times the flux of the object. A two-source fit moves the object by only 0.014 arcsec east, 0.015 north. This source is the reason for chi2 1.49. Rule R4 needs a look at deeper images",
    "sec": 11.2
   },
   {
@@ -1950,6 +1732,222 @@
    "sec": 30.5
   },
   {
+   "image": "c4d_140718_040824",
+   "expnum": 338271,
+   "ccd": "N26",
+   "band": "g",
+   "exptime": 40.0,
+   "utc_mid": "2014-07-18T04:07:12.647Z",
+   "mjdobs_minus_dateobs_s": -0.0,
+   "mjdend_minus_exptime_s": 0.0,
+   "fwhm_arcsec": 1.08,
+   "n_shape": 88,
+   "shape_chi2": 0.99,
+   "n_gaia": 516,
+   "tie": "poly2+color",
+   "color_e": -0.0082,
+   "color_n": 0.0228,
+   "scatter_e": 0.0165,
+   "scatter_n": 0.0183,
+   "mad_e": 0.0133,
+   "mad_n": 0.0134,
+   "holdout": [
+    {
+     "gaia": "6665808931526360704",
+     "G": 20.5,
+     "sn": 39.6,
+     "dE": 0.0028,
+     "dN": -0.0151,
+     "eE": 0.0132,
+     "eN": 0.0151
+    },
+    {
+     "gaia": "6665808897164217984",
+     "G": 18.93,
+     "sn": 57.5,
+     "dE": 0.0319,
+     "dN": 0.0127,
+     "eE": 0.0088,
+     "eN": 0.0101
+    },
+    {
+     "gaia": "6665808729659408128",
+     "G": 20.13,
+     "sn": 53.6,
+     "dE": 0.023,
+     "dN": -0.0042,
+     "eE": 0.0096,
+     "eN": 0.0112
+    },
+    {
+     "gaia": "6665807870665947520",
+     "G": 20.3,
+     "sn": 26.8,
+     "dE": 0.0205,
+     "dN": 0.0687,
+     "eE": 0.0194,
+     "eN": 0.0225
+    },
+    {
+     "gaia": "6665808897164463488",
+     "G": 20.34,
+     "sn": 44.2,
+     "dE": 0.0108,
+     "dN": -0.0231,
+     "eE": 0.0116,
+     "eN": 0.0133
+    },
+    {
+     "gaia": "6665808897164462848",
+     "G": 20.54,
+     "sn": 45.3,
+     "dE": 0.0011,
+     "dN": 0.0106,
+     "eE": 0.0115,
+     "eN": 0.0134
+    }
+   ],
+   "noise_over_iv": 0.978,
+   "edge_px": 582.3,
+   "gaia_nearest": [
+    7.62,
+    20.97
+   ],
+   "ra_deg": 301.0356151,
+   "dec_deg": -51.9821107,
+   "rms_ra": 0.1319,
+   "rms_dec": 0.1348,
+   "centroid_e": 0.1319,
+   "centroid_n": 0.1348,
+   "copies_e": 0.1319,
+   "copies_n": 0.1348,
+   "fit_e": 0.1164,
+   "fit_n": 0.1333,
+   "tie_e": 0.0009,
+   "tie_n": 0.001,
+   "n_copies": 160,
+   "sn": 4.47,
+   "width_ratio": 1.12,
+   "width_err": 0.23,
+   "chi2": 1.058,
+   "x": 1462.725,
+   "y": 2065.339,
+   "off_e": -0.145,
+   "off_n": -0.239,
+   "flags": [
+    "neighbour 3.1\" flux ratio 0.3"
+   ],
+   "note": "S/N under 5",
+   "sec": 31.3
+  },
+  {
+   "image": "c4d_140718_040717",
+   "expnum": 338270,
+   "ccd": "N26",
+   "band": "g",
+   "exptime": 40.0,
+   "utc_mid": "2014-07-18T04:06:03.788Z",
+   "mjdobs_minus_dateobs_s": -0.0,
+   "mjdend_minus_exptime_s": 0.0,
+   "fwhm_arcsec": 1.11,
+   "n_shape": 88,
+   "shape_chi2": 0.95,
+   "n_gaia": 504,
+   "tie": "poly2+color",
+   "color_e": -0.0051,
+   "color_n": 0.0249,
+   "scatter_e": 0.0168,
+   "scatter_n": 0.0192,
+   "mad_e": 0.0114,
+   "mad_n": 0.0132,
+   "holdout": [
+    {
+     "gaia": "6665808931526360704",
+     "G": 20.5,
+     "sn": 38.8,
+     "dE": 0.0075,
+     "dN": -0.0058,
+     "eE": 0.0141,
+     "eN": 0.0158
+    },
+    {
+     "gaia": "6665808897164217984",
+     "G": 18.93,
+     "sn": 56.2,
+     "dE": 0.0026,
+     "dN": 0.0034,
+     "eE": 0.0093,
+     "eN": 0.0106
+    },
+    {
+     "gaia": "6665808729659408128",
+     "G": 20.13,
+     "sn": 53.6,
+     "dE": -0.0176,
+     "dN": 0.0193,
+     "eE": 0.0098,
+     "eN": 0.0113
+    },
+    {
+     "gaia": "6665807870665947520",
+     "G": 20.3,
+     "sn": 28.5,
+     "dE": 0.006,
+     "dN": -0.0119,
+     "eE": 0.019,
+     "eN": 0.0217
+    },
+    {
+     "gaia": "6665808897164463488",
+     "G": 20.34,
+     "sn": 45.1,
+     "dE": 0.005,
+     "dN": 0.0049,
+     "eE": 0.0118,
+     "eN": 0.0135
+    },
+    {
+     "gaia": "6665808897164462848",
+     "G": 20.54,
+     "sn": 45.7,
+     "dE": 0.0007,
+     "dN": -0.0115,
+     "eE": 0.0117,
+     "eN": 0.0134
+    }
+   ],
+   "noise_over_iv": 0.979,
+   "edge_px": 797.3,
+   "gaia_nearest": [
+    7.95,
+    20.97
+   ],
+   "ra_deg": 301.0357625,
+   "dec_deg": -51.9820789,
+   "rms_ra": 0.1302,
+   "rms_dec": 0.1219,
+   "centroid_e": 0.1302,
+   "centroid_n": 0.1219,
+   "copies_e": 0.1302,
+   "copies_n": 0.1219,
+   "fit_e": 0.1016,
+   "fit_n": 0.1168,
+   "tie_e": 0.0009,
+   "tie_n": 0.001,
+   "n_copies": 160,
+   "sn": 5.07,
+   "width_ratio": 0.72,
+   "width_err": 0.11,
+   "chi2": 0.98,
+   "x": 1247.717,
+   "y": 2171.499,
+   "off_e": 0.07,
+   "off_n": -0.143,
+   "flags": [],
+   "note": "",
+   "sec": 20.1
+  },
+  {
    "image": "c4d_220702_084144",
    "expnum": 1111855,
    "ccd": "S17",
@@ -2162,7 +2160,7 @@
    "flags": [
     "neighbour 0.4\" flux ratio 1.3; 3.1\" flux ratio 1.5"
    ],
-   "note": "",
+   "note": "the 0.4 arcsec neighbour in the flags is the detection of the object itself: no other detection lies nearer. A two-source fit finds at most weak light 1.4 arcsec north, 0.3 of the flux (chi2 lower by 13 for 4 parameters); it moves the place by 0.01 arcsec",
    "sec": 29.7
   },
   {
@@ -3810,6 +3808,120 @@
  ],
  "not_measured": [
   {
+   "image": "c4d_170925_000239",
+   "reason": "no clear point source: best S/N 4.6, 0.65 arcsec from the claimed place, width 1.5, on wide faint light with a detection 0.9 arcsec away",
+   "detail": {
+    "image": "c4d_170925_000239",
+    "expnum": 681090,
+    "ccd": "S9",
+    "band": "r",
+    "exptime": 90.0,
+    "utc_mid": "2017-09-25T00:03:24.226Z",
+    "mjdobs_minus_dateobs_s": -0.0,
+    "mjdend_minus_exptime_s": 0.0,
+    "fwhm_arcsec": 1.13,
+    "n_shape": 81,
+    "shape_chi2": 1.06,
+    "n_gaia": 327,
+    "tie": "poly2+color",
+    "color_e": -0.0011,
+    "color_n": 0.0036,
+    "scatter_e": 0.0195,
+    "scatter_n": 0.0212,
+    "mad_e": 0.0114,
+    "mad_n": 0.0147,
+    "noise_over_iv": 1.003,
+    "edge_px": 396.5,
+    "gaia_nearest": [
+     31.92,
+     15.54
+    ],
+    "ra_deg": 315.2532677,
+    "dec_deg": -45.9821472,
+    "rms_ra": 0.2205,
+    "rms_dec": 0.1974,
+    "centroid_e": 0.2205,
+    "centroid_n": 0.1974,
+    "copies_e": 0.2205,
+    "copies_n": 0.1974,
+    "fit_e": 0.1825,
+    "fit_n": 0.1821,
+    "tie_e": 0.0015,
+    "tie_n": 0.0017,
+    "n_copies": 158,
+    "sn": 4.57,
+    "width_ratio": 1.5,
+    "width_err": 0.49,
+    "chi2": 1.036,
+    "x": 1648.539,
+    "y": 927.41,
+    "off_e": 0.325,
+    "off_n": -0.558,
+    "flags": [
+     "neighbour 0.9\" flux ratio 2.7"
+    ],
+    "note": "",
+    "sec": 63.5
+   }
+  },
+  {
+   "image": "c4d_170912_023321",
+   "reason": "blend: a wider source of similar or larger flux about 2 arcsec south, seeing 1.5 arcsec. The place moves by 0.57 arcsec (north) between a fit with the neighbour masked and a two-source fit",
+   "detail": {
+    "image": "c4d_170912_023321",
+    "expnum": 676774,
+    "ccd": "S3",
+    "band": "g",
+    "exptime": 90.0,
+    "utc_mid": "2017-09-12T02:34:06.719Z",
+    "mjdobs_minus_dateobs_s": 0.0,
+    "mjdend_minus_exptime_s": 0.0,
+    "fwhm_arcsec": 1.48,
+    "n_shape": 89,
+    "shape_chi2": 1.07,
+    "n_gaia": 286,
+    "tie": "poly2+color",
+    "color_e": 0.0038,
+    "color_n": 0.011,
+    "scatter_e": 0.0178,
+    "scatter_n": 0.0191,
+    "mad_e": 0.0137,
+    "mad_n": 0.0161,
+    "noise_over_iv": 1.024,
+    "edge_px": 65.7,
+    "gaia_nearest": [
+     18.79,
+     19.39
+    ],
+    "ra_deg": 315.7476504,
+    "dec_deg": -46.1738505,
+    "rms_ra": 0.1094,
+    "rms_dec": 0.1167,
+    "centroid_e": 0.1094,
+    "centroid_n": 0.1166,
+    "copies_e": 0.1052,
+    "copies_n": 0.1148,
+    "fit_e": 0.1094,
+    "fit_n": 0.1166,
+    "tie_e": 0.003,
+    "tie_n": 0.0034,
+    "n_copies": 160,
+    "sn": 7.13,
+    "width_ratio": 1.38,
+    "width_err": 0.17,
+    "chi2": 1.171,
+    "x": 1979.266,
+    "y": 3490.214,
+    "off_e": -0.121,
+    "off_n": -0.212,
+    "flags": [
+     "neighbour 2.1\" flux ratio 1.2"
+    ],
+    "note": "",
+    "sec": 14.1
+   }
+  },
+  {
    "image": "c4d_150912_011611",
    "reason": "a fixed Gaia star (G 17.3) lies 0.01 arcsec from the fitted source; the object is not separable",
    "detail": {
@@ -3869,14 +3981,6 @@
    }
   },
   {
-   "image": "c4d_140718_040824",
-   "reason": "image not downloaded or code error"
-  },
-  {
-   "image": "c4d_140718_040717",
-   "reason": "image not downloaded or code error"
-  },
-  {
    "image": "c4d_150912_011806",
    "reason": "a fixed Gaia star (G 17.3) lies 0.02 arcsec from the fitted source; the object is not separable",
    "detail": {
@@ -3934,12 +4038,12 @@
   }
  ],
  "holdout": {
-  "n": 216,
-  "median_e": -0.0022,
+  "n": 228,
+  "median_e": -0.0012,
   "median_n": -0.0019,
-  "mad_e": 0.0173,
+  "mad_e": 0.0165,
   "mad_n": 0.0148,
-  "pull_mad_e": 1.26,
+  "pull_mad_e": 1.24,
   "pull_mad_n": 1.13,
   "stars": [
    {
@@ -5041,6 +5145,126 @@
     "dN": -0.0329,
     "eE": 0.0076,
     "eN": 0.0089
+   },
+   {
+    "image": "c4d_140718_040824",
+    "gaia": "6665808931526360704",
+    "G": 20.5,
+    "sn": 39.6,
+    "dE": 0.0028,
+    "dN": -0.0151,
+    "eE": 0.0132,
+    "eN": 0.0151
+   },
+   {
+    "image": "c4d_140718_040824",
+    "gaia": "6665808897164217984",
+    "G": 18.93,
+    "sn": 57.5,
+    "dE": 0.0319,
+    "dN": 0.0127,
+    "eE": 0.0088,
+    "eN": 0.0101
+   },
+   {
+    "image": "c4d_140718_040824",
+    "gaia": "6665808729659408128",
+    "G": 20.13,
+    "sn": 53.6,
+    "dE": 0.023,
+    "dN": -0.0042,
+    "eE": 0.0096,
+    "eN": 0.0112
+   },
+   {
+    "image": "c4d_140718_040824",
+    "gaia": "6665807870665947520",
+    "G": 20.3,
+    "sn": 26.8,
+    "dE": 0.0205,
+    "dN": 0.0687,
+    "eE": 0.0194,
+    "eN": 0.0225
+   },
+   {
+    "image": "c4d_140718_040824",
+    "gaia": "6665808897164463488",
+    "G": 20.34,
+    "sn": 44.2,
+    "dE": 0.0108,
+    "dN": -0.0231,
+    "eE": 0.0116,
+    "eN": 0.0133
+   },
+   {
+    "image": "c4d_140718_040824",
+    "gaia": "6665808897164462848",
+    "G": 20.54,
+    "sn": 45.3,
+    "dE": 0.0011,
+    "dN": 0.0106,
+    "eE": 0.0115,
+    "eN": 0.0134
+   },
+   {
+    "image": "c4d_140718_040717",
+    "gaia": "6665808931526360704",
+    "G": 20.5,
+    "sn": 38.8,
+    "dE": 0.0075,
+    "dN": -0.0058,
+    "eE": 0.0141,
+    "eN": 0.0158
+   },
+   {
+    "image": "c4d_140718_040717",
+    "gaia": "6665808897164217984",
+    "G": 18.93,
+    "sn": 56.2,
+    "dE": 0.0026,
+    "dN": 0.0034,
+    "eE": 0.0093,
+    "eN": 0.0106
+   },
+   {
+    "image": "c4d_140718_040717",
+    "gaia": "6665808729659408128",
+    "G": 20.13,
+    "sn": 53.6,
+    "dE": -0.0176,
+    "dN": 0.0193,
+    "eE": 0.0098,
+    "eN": 0.0113
+   },
+   {
+    "image": "c4d_140718_040717",
+    "gaia": "6665807870665947520",
+    "G": 20.3,
+    "sn": 28.5,
+    "dE": 0.006,
+    "dN": -0.0119,
+    "eE": 0.019,
+    "eN": 0.0217
+   },
+   {
+    "image": "c4d_140718_040717",
+    "gaia": "6665808897164463488",
+    "G": 20.34,
+    "sn": 45.1,
+    "dE": 0.005,
+    "dN": 0.0049,
+    "eE": 0.0118,
+    "eN": 0.0135
+   },
+   {
+    "image": "c4d_140718_040717",
+    "gaia": "6665808897164462848",
+    "G": 20.54,
+    "sn": 45.7,
+    "dE": 0.0007,
+    "dN": -0.0115,
+    "eE": 0.0117,
+    "eN": 0.0134
    },
    {
     "image": "c4d_220702_084144",

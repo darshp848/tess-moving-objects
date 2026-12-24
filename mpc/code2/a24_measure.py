@@ -217,6 +217,11 @@ def measure(o,seed=1):
             if 0<=b-20+j<Hh and 0<=a-20+i<Ww: cut[j,i]=im[b-20+j,a-20+i]
     return out,cut
 
+# written after a look at the cutouts and a two-source fit (one shape for the object, one widened shape for the neighbour), 24 December 2026
+REJECT={'c4d_170912_023321':'blend: a wider source of similar or larger flux about 2 arcsec south, seeing 1.5 arcsec. The place moves by 0.57 arcsec (north) between a fit with the neighbour masked and a two-source fit',
+ 'c4d_170925_000239':'no clear point source: best S/N 4.6, 0.65 arcsec from the claimed place, width 1.5, on wide faint light with a detection 0.9 arcsec away'}
+NOTES={'c4d_161006_000515':'another source 1.8 arcsec away (south-west), 1.5 times the flux of the object. A two-source fit moves the object by only 0.014 arcsec east, 0.015 north. This source is the reason for chi2 1.49. Rule R4 needs a look at deeper images',
+ 'c4d_211118_010444':'the 0.4 arcsec neighbour in the flags is the detection of the object itself: no other detection lies nearer. A two-source fit finds at most weak light 1.4 arcsec north, 0.3 of the flux (chi2 lower by 13 for 4 parameters); it moves the place by 0.01 arcsec'}
 def main(a):
     if a[0]=='--join':
         C=json.load(open(a[1])); pos=[];no=[]; ho=[]
@@ -225,7 +230,8 @@ def main(a):
             if not os.path.exists(f): no.append(dict(image=o['image'],reason='not in the Legacy viewer lists' if o['image'] in C and 'missing' in C[o['image']] else 'image not downloaded or code error')); continue
             r=json.load(open(f)); r.pop('psf',None); ho+=[dict(image=o['image'],**z) for z in r.get('holdout',[])]
             if 'fail' in r or r.get('sn',0)<4: no.append(dict(image=o['image'],reason=r.get('fail') or 'nothing with S/N 4 or more within 1.0 arcsec (best S/N %.1f)'%r['sn'],detail={k:v for k,v in r.items() if k!='holdout'})); continue
-            pos.append(r)
+            if o['image'] in REJECT: no.append(dict(image=o['image'],reason=REJECT[o['image']],detail={k:v for k,v in r.items() if k!='holdout'})); continue
+            r['note']=NOTES.get(o['image'],'')+('S/N under 5' if r['sn']<5 else ''); pos.append(r)
         e=np.array([[z['dE'],z['dN']] for z in ho]); p=np.array([[z['dE']/z['eE'],z['dN']/z['eN']] for z in ho]); J=dict(object='A24',written_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'),method=' '.join(__doc__.split('Usage')[0].split())+' Errors: rms_ra (east, times cos Dec) and rms_dec are centroid error (larger of up to 160 artificial copies and the fit) and tie error added in squares; the 0.02 arcsec floor of mpc/RULES.md is NOT included. S/N uses the scatter of empty places near the source. Entries need S/N 4 here; the S/N 5 rule is not applied.',positions=pos,not_measured=no,holdout=dict(n=len(ho),median_e=round(float(np.median(e[:,0])),4),median_n=round(float(np.median(e[:,1])),4),mad_e=round(mad(e[:,0]),4),mad_n=round(mad(e[:,1]),4),pull_mad_e=round(mad(p[:,0]),2),pull_mad_n=round(mad(p[:,1]),2),stars=ho))
         json.dump(J,open(a[3]+'.tmp','w'),indent=1); os.replace(a[3]+'.tmp',a[3]); print(len(pos),'measured',len(no),'not'); return
     C=json.load(open(a[0])); os.makedirs(a[1],exist_ok=True)
