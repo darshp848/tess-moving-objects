@@ -6,3 +6,10 @@ Also every peak S/N >= 5 inside E's 95% ellipse of each June g image (places in 
 Next test, fixed now: orbit from TESS + the two June positions only; predicted place in c4d_190731_022250 and c4d_190731_023052 (r) is written here before those pixels are read.
 Pass there = S/N >= 5 inside the 95% ellipse (0.2 arcsec added) in at least one of the two, and S/N >= 3.5 at the same place (0.6 arcsec, motion 8 min is < 0.3 arcsec) in the other, < 3.5 on other nights, star-like. 50 shifted places as control.
 Expected r 22.3 to 23.0 (g 23.1 to 23.5, g-r 0.4 to 1.0). The image counts only if its 5 sigma depth is r 22.6 or deeper (E's limit); if the source is r > 22.6 by the June g magnitudes the image may be too shallow and that is then said, not counted as a fail.
+
+Thu Dec 24 12:58:43 UTC 2026 Step 1 result (pixels, Legacy viewer CCDs): c4d_190601_074252 g S/N 11.2 at the NSC place, at most 2.8 in 29 images of other nights (2014 to 2023); own fit 289.283925 -39.355755, width 1.43 arcsec against stars 1.27.
+c4d_190607_075633 g S/N 7.9, at most 2.2 in 16 usable images of other nights; free-width fit unstable (faint), position 289.127925 -39.420199 (NSC 289.12791 -39.42021). Both pass step 1 in S/N and other-night emptiness. Width of the June 7 source and cosmic-ray check still to do.
+PREDICTION for 2019-07-31 r, from TESS + these two positions only (code_G/p3_fit.py, two-body fit, chi2 0.46; a 166 e 0.83 i 21.0 r 27.5 au, a and e not measured by this arc):
+ c4d_190731_022250 MJD 58695.09971  RA 287.36674 Dec -39.74521  1 sigma axes 9.4 x 6.9 arcsec, long axis PA 134 (0.2 arcsec added)
+ c4d_190731_023052 MJD 58695.10530  RA 287.36657 Dec -39.74522  same ellipse
+Pass rule as fixed above (12:5x entry). No pixel of these images has been read by me; E's notes hold nothing on them as of the fetch at 12:55 UTC.
