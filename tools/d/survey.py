@@ -10,8 +10,8 @@ now = lambda: datetime.now(timezone.utc)
 def sh(c, **k): return subprocess.run(c, shell=True, cwd=REPO, capture_output=True, text=True, **k)
 def push(msg):
     for w in (0, 5, 15, 45, 60):
-        time.sleep(w); r = sh(f"flock /tmp/git.lock sh -c 'git add results/part-d CLAIMS-D.csv STATUS-D.md 2>/dev/null; git commit -qm \"$MSG\" -- results/part-d CLAIMS-D.csv STATUS-D.md; git push -q origin survey-d'", env={**__import__('os').environ, 'MSG': msg+TRAIL})
-        if sh('git fetch -q origin survey-d && git status -sb').stdout.split('\n')[0].find('ahead') < 0: return True
+        time.sleep(w); r = sh(f"flock /tmp/git.lock sh -c 'git add results CLAIMS-D.csv STATUS-D.md; git commit -qm \"$MSG\"; git push -q origin survey-d'", env={**__import__('os').environ, 'MSG': msg+TRAIL})
+        if sh('git fetch -q origin; git diff --quiet HEAD origin/survey-d -- CLAIMS-D.csv results/part-d; echo $?').stdout.strip() == '0' and not sh('git status --porcelain -- CLAIMS-D.csv results/part-d').stdout: return True
         print('push problem', r.stderr[-300:], flush=True)
     return False
 def claims():
