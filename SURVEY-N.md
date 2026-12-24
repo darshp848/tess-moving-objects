@@ -1,6 +1,6 @@
 # SURVEY, worker N
 
-Written 18:30 UTC, 24 December 2026. DRAFT, made while the survey runs.
+Written 18:36 UTC, 24 December 2026. Final version.
 
 Part C of `FIELDS.csv`, from the middle of the unclaimed fields outwards (`ORDER-N.csv`), with the fields named by the linker first. The pipeline is commit `0af6b87`, unchanged. All thresholds are those of `PROTOCOL.md`. Pushed to `survey-n` only. Details with times are in `NOTES-N.md`; all result files are in `results/part-c/` and `results/part-epoch2/`.
 
