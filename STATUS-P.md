@@ -42,6 +42,8 @@ Worker J found N1 and N4 at the same time by a separate route, with the same orb
 
 **For ground work on N1 to N4 and A13 (S20 1-1):** `results/part-linker/orbits.json` (barycentric state, covariance, elements) and `results/part-linker/ephem_N1.csv` and so on (place every 10 days from 2018 to 2026 with the 1-sigma ellipse). They rest on TESS lines only. Errors near the TESS dates are 3 to 15 arcsec for N3 and N4; allow at least twice that. N3 is a southern object now (Dec -44 in January 2024, -53 in March 2025), so DECam; N1 and N4 are northern (Dec +36 to +51), so ZTF, Pan-STARRS, CFHT.
 
+**N2, forced sum in S45 4-2: rule written 17:13 UTC, before the images are loaded.** Worker N searched this field in the slow range only, because its fast grid does not fit in memory. The joint orbit of S6 and S34 puts N2 at x 1710 to 1740, y 1308 to 1384 (95%), 12.6 px/day. The field is loaded and cleaned with the unchanged pipeline, and `tools/p/forced.py` sums along 400 orbits of the joint fit, places within 3 px of each. Control: the same sum at 400 shifts of 40 to 400 px. **Pass: S/N >= 5, at most 1% of the controls as high, and one orbit for the three sectors.** A source as bright as V 22 should give S/N of about 8 or more; if the sensitivity printed by the script is below 6 for V 22, a miss says nothing. Brightness is compared at the right distance this time.
+
 ## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
 | Object | From | Place at mid-sector | px/day | Expected |
 |---|---|---|---|---|
