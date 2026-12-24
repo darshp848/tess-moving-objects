@@ -9,5 +9,9 @@
  "s0007_1_3_fast_fwd_1868_338": "star residue: smeared in parts 3, 5 and 6",
  "s0007_1_3_fast_fwd_377_1842": "path crosses asteroid Thusnelda (V 13.3)",
  "s0007_1_3_slow_fwd_921_1774": "2026 ES136 (39-day arc): steady offset 8.4 to 8.8 px, same speed and direction; orbit error",
- "s0007_1_3_slow_fwd_1666_1977": "unexplained; point-like, steady growth; orbit cloud to be computed"
+ "s0007_1_3_slow_fwd_1666_1977": "unexplained; point-like, steady growth; orbit cloud to be computed",
+ "s0018_1_4_fast_fwd_641_1560": "comet C/2009 F4 (McNaught), 4.5 to 4.9 px from the catalog place",
+ "s0018_1_4_fast_fwd_1802_1040": "most of the signal comes from the first sixth, dark and bright pairs beside it, asteroid Brouwer (V 14.8) crosses: residue",
+ "s0018_1_4_fast_fwd_48_373": "unexplained, at the threshold, at the CCD edge",
+ "s0033_1_4_fast_fwd_1253_335": "residue: steps in the running S/N, dark patches, wide shape; V 20.8 for z 9.5 means a noisy place"
 }
