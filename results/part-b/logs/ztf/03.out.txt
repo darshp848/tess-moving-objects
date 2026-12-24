@@ -1,0 +1,6 @@
+all {'n': 0, 'note': 'fewer than 3 images'} []
+even {'n': 0, 'note': 'fewer than 3 images'} []
+odd {'n': 0, 'note': 'fewer than 3 images'} []
+inject 21.6 {'n': 0, 'note': 'fewer than 3 images'} []
+inject 21.9 {'n': 0, 'note': 'fewer than 3 images'} []
+finished

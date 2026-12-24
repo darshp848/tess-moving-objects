@@ -1,0 +1,13 @@
+    0s 33884 starting orbits
+  195s window 0 to 13 d: 205 images, 201 usable, half-width of the allowed places 37.3"
+  207s   best starting orbit S/N 15.4
+  245s   all images: S/N 19.3, r 21.93, orbit {"a": [29.808, 37.609, 43.028], "e": [0.822, 0.861, 0.883], "i": [7.469, 7.482, 7.499], "node": [288.613, 289.505, 290.391], "peri": [91.509, 104.503, 118.34], "M": [0.529, 180.069, 359.604], "r": [5.116, 5.229, 5.339], "delta": [4.137, 4.25, 4.361]}
+  397s window 13 to 25 d: 40 images, 35 usable, half-width of the allowed places 265.4"
+  444s   NEW images only, at the predicted places: best S/N 9.3, median over orbits 5.1. 300 shifted places: median 4.0, largest 6.0, p = 0.000
+  486s   all images: S/N 21.3, r 21.94, orbit {"a": [42.763, 42.995, 43.196], "e": [0.882, 0.882, 0.883], "i": [7.472, 7.473, 7.475], "node": [288.626, 288.65, 288.68], "peri": [117.872, 118.213, 118.435], "M": [359.58, 359.586, 359.593], "r": [5.12, 5.124, 5.129], "delta": [4.142, 4.146, 4.15]}
+  571s window 25 to 45 d: 65 images, 61 usable, half-width of the allowed places 8.6"
+  664s   NEW images only, at the predicted places: best S/N 6.5, median over orbits 4.5. 300 shifted places: median 1.8, largest 3.4, p = 0.000
+  730s   all images: S/N 22.0, r 22.01, orbit {"a": [42.828, 42.854, 42.882], "e": [0.882, 0.882, 0.882], "i": [7.472, 7.472, 7.473], "node": [288.67, 288.676, 288.681], "peri": [117.887, 117.928, 117.998], "M": [359.589, 359.591, 359.592], "r": [5.123, 5.124, 5.124], "delta": [4.145, 4.145, 4.146]}
+  859s window 45 to 75 d: 41 images, 41 usable, half-width of the allowed places 4.0"
+  925s   NEW images only, at the predicted places: best S/N 2.6, median over orbits 1.8. 300 shifted places: median 1.5, largest 3.4, p = 0.033
+  999s   all images: S/N 21.4, r 22.12, orbit {"a": [42.848, 43.075, 43.217], "e": [0.882, 0.883, 0.883], "i": [7.465, 7.469, 7.473], "node": [288.668, 288.696, 288.73], "peri": [117.038, 117.595, 118.012], "M": [359.589, 359.604, 359.621], "r": [5.107, 5.116, 5.124], "delta": [4.129, 4.137, 4.145]}

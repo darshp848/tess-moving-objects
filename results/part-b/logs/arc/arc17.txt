@@ -1,0 +1,14 @@
+    0s 14595 starting orbits
+  117s window 0 to 13 d: 102 images, 98 usable, half-width of the allowed places 22.6"
+  120s   best starting orbit S/N 5.8
+  141s   all images: S/N 7.5, r 22.17, orbit {"a": [31.517, 35.863, 45.887], "e": [0.282, 0.396, 0.606], "i": [36.159, 37.79, 40.086], "node": [217.643, 219.206, 220.427], "peri": [89.938, 110.211, 151.126], "M": [9.811, 18.471, 34.866], "r": [23.08, 23.369, 23.724], "delta": [22.124, 22.413, 22.768]}
+  215s window 13 to 25 d: 59 images, 40 usable, half-width of the allowed places 35.9"
+  285s   NEW images only, at the predicted places: best S/N 8.9, median over orbits 6.9. 300 shifted places: median 2.6, largest 4.2, p = 0.000
+  320s   all images: S/N 11.6, r 22.09, orbit {"a": [31.162, 32.467, 36.011], "e": [0.28, 0.335, 0.438], "i": [37.841, 38.902, 39.612], "node": [217.952, 218.428, 219.17], "peri": [98.989, 110.498, 123.41], "M": [15.699, 22.225, 26.26], "r": [23.358, 23.546, 23.662], "delta": [22.402, 22.59, 22.706]}
+  IRSA gave no answer for 2 of 7 time blocks
+  449s window 25 to 45 d: 50 images, 46 usable, half-width of the allowed places 5.0"
+  522s   NEW images only, at the predicted places: best S/N 7.7, median over orbits 3.7. 300 shifted places: median 1.9, largest 3.3, p = 0.000
+  561s   all images: S/N 13.7, r 22.18, orbit {"a": [32.792, 33.955, 35.448], "e": [0.346, 0.385, 0.426], "i": [38.427, 38.611, 38.737], "node": [218.541, 218.628, 218.756], "peri": [99.949, 103.37, 108.113], "M": [22.484, 23.412, 23.952], "r": [23.474, 23.499, 23.52], "delta": [22.518, 22.543, 22.564]}
+  638s window 45 to 75 d: 44 images, 41 usable, half-width of the allowed places 2.9"
+  714s   NEW images only, at the predicted places: best S/N 7.8, median over orbits 5.1. 300 shifted places: median 1.7, largest 3.7, p = 0.000
+  764s   all images: S/N 15.6, r 22.27, orbit {"a": [32.59, 33.305, 33.894], "e": [0.342, 0.367, 0.385], "i": [38.702, 38.766, 38.836], "node": [218.473, 218.521, 218.565], "peri": [102.724, 104.585, 107.225], "M": [23.938, 24.131, 24.316], "r": [23.517, 23.527, 23.536], "delta": [22.561, 22.571, 22.579]}
