@@ -1,6 +1,48 @@
 # METHODS: tests of other techniques (branch `methods`)
 
-Newest first. Error bars are 1 sigma. Times are UTC, 24 December 2026.
+Error bars are 1 sigma. Times are UTC, 24 December 2026. All reviewers and advisers named here are AI sessions; no astronomer has checked this file.
+
+## Summary for a reader new to the subject
+**The question.** The survey adds up hundreds of images from the TESS satellite along possible paths of a distant object. Something too faint for one image then shows up as a peak. Is there a better way than the one we use? Between 08:30 and 17:05 this session ran 41 numbered tests. Nearly all used four test fields and artificial objects put into the images. A rule for keeping or dropping each idea was written down first, with the exceptions named in the section on rules.
+
+**The answer in one sentence: the core of the method is about as good as we can make it, and the gains came from what happens around it.** `z` below is the strength of a peak in units of the noise; the survey lists peaks over 7.5.
+
+1. **The search itself is near its best.** It finds 96 to 98% of the artificial objects that its images can show. Other ways of removing stars, other noise models, finer grids, extra cuts and a separate treatment of the slowest objects gave a few percent at most, or made it worse. The same search now runs twice as fast.
+2. **One weak spot was found late.** For slow objects (Neptune's distance and beyond) the search threw away weak peaks before measuring them properly. With one changed number it finds 78 of 87 weak objects, against 58, in two fields, with no extra false peak over 7.5. Fields searched before the change have missed some objects with z between 6.5 and 8. For fast objects the change gains too little.
+3. **One TESS sector proves nothing.** In the test fields, peaks with z over 9 were mostly real (3 of 4). Of nine peaks between 7.5 and 8.6, none could be shown to be real and at least two are false. What carries a peak further is a second sector, then a third one at a place predicted beforehand, then ground images. For each step there is now a tested tool.
+4. **Our brightness values were wrong.** Star removal also removes part of the object's light. Listed magnitudes are 0.5 to 0.9 too faint, more for the slowest objects. A correction table is given below. How faint the survey can see is not affected.
+5. **Tests against false alarms.** The usual check is to run the search backwards in time. Two other checks were tried. Counting negative peaks did not work. Exchanging the halves of the sector gives about the same number of false peaks as running backwards (668 against 616 places over 6.5 in one field), so the usual check holds. In the fast range, over 7.5, it gave 5 against 1; too few to judge.
+
+**One object as an example (peak 2).** The search found it blind in two TESS sectors, and it was seen at the predicted place in a third. Ground telescopes show it on one orbit from 2009 to 2026: CFHT, ZTF, the Lowell Discovery Telescope and the Bok telescope. An independent review found it real. It is a Centaur, an object that travels between the giant planets (orbit size 27.6 au, closest to the Sun 17.7 au). It had no designation in the files we read on 24 December 2026. **It is not our discovery:** others reported it to the Minor Planet Center in December 2025 and January 2026.
+
+**What to change in a next run,** in this order:
+- slow grid floor 5.0 (`b01f9ab`, tests 36 and 38);
+- choose second sectors by n+27, not n+26, and test two or three CCDs (test 8);
+- load only the strip of rows needed for a second sector: 5 minutes, not 25 (tests 27, 30);
+- mask asteroids down to V 21.5 (test 29) and bright movers before the star fit (test 10);
+- correct the magnitudes (test 16);
+- for every object with a good orbit, look in the file of unlinked observations and in image archives of all years (test 26, peak 2).
+
+**Mistakes made here and corrected:** a wrong colour step, used twice, made ZTF seem to speak against peak 1; peak 2 was called "confirmed from the ground" too early; test 28 first claimed too much; test 41 had one run that was not valid. Each is marked where it stands.
+
+## Not tested, and weak points
+**Not tested**
+- Objects whose path crosses the gap between two CCDs. 6.6% of the fast and 1.4% of the slow objects spend less than 70% of the time on one chip. Joining chips would add about 3% at most.
+- Fields south of declination -28, where ZTF does not reach. The ground tests here all rest on ZTF, except for peak 2.
+- ZTF from one sector on faint objects chosen beforehand, with at least 40 images each. Test 33 had only ten cases.
+- The weighted segment test (32) on losses it has not seen, and in the fast range.
+- Masking bright movers first (10) as a full blind run in the slow range.
+- Neural networks or other trained classifiers. There are too few real examples in the test fields, and artificial ones do not show the false peaks that matter.
+- Combining two sectors before the search. The number of paths grows too much for this machine; linking peak lists was used instead.
+- Real objects that change brightness by a magnitude or more, or that have a coma. Injected objects were points, with changes up to 0.8 mag.
+- Colours of objects from TESS alone: not possible with one filter.
+
+**Weak points**
+- Nearly all tests use two to four fields (S19 1-1, 1-2, 1-4 and S23 1-2), all camera 1 and all with 30-minute images. Later sectors have shorter exposures; there only the strip loader and forced stacks were tested.
+- Many ideas were tried on the same fields. A gain of 1 to 3% in one of them may be chance. That is why 5% was asked for in most star-subtraction tests.
+- The limit e under 0.9 for links was chosen after a look at the first links.
+- For tests 24, 31 and 32, git alone cannot prove that the rule came before the result.
+- The reversed count is a fair measure of noise, but slightly too low near z 6.5, where faint asteroids add forward peaks (test 18).
 
 ## Bug in the bin filter: fixed by the lead at 09:38
 `clean.py` between bb33aae and 5879797 set dropped bins to zero weight before the normalisation was taken. In 7 of 256 blocks of S19 1-2 the stored values saturated: 95 distinct reversed peaks over 7.5 instead of 0. I found it separately at 09:40; the lead had already corrected it. Nothing made with that version is used below. The blocks lie on the path of comet C/2017 T2 (V 13), which is masked only after the principal components are fitted: see test 10.
@@ -31,7 +73,7 @@ The independent review (Fable, own code, rules written before the pixels) is fin
 It only adds refined peaks; those already found stay as they are. So it can go into the remaining slow runs, second epochs first, without making old and new counts incomparable over 8.5. Say in the report from which field on. For finished fields the cubes are gone; the strip loader makes a repeat cheap where a partner is expected. **Confirmed on a second field at 16:27 (test 38, S23 1-2): 36 of 41 against 25 at true z 6.5 to 7.5; reversed places over 6.5: 20 against 17, over 7.5 none.** Found through 2003 UP292 (true z 6.8 to 7.2 in S19 1-4, in no list). The fast range gains too little (test 37): keep 6.0 there.
 
 ## For the lead, 15:52 UTC: what r to expect on the ground, and two lines for `FINDINGS.md`
-- **Expected r from TESS (test 35): r = corrected V + 0.35, give or take 0.2.** (Corrected V = listed V minus the table of test 16; r is the ZTF stack at the JPL place.) Ten detections of six known objects, slow range: corrected T minus r has median -1.02 and scatter 0.17. For objects of this colour about -0.6 to -0.9 is expected, so my correction is about 0.2 mag too large, or ZTF stacks lose a little light; without it TESS values are 0.3 to 0.5 too faint. Peak 2 gives -0.86, peak 3 about -1.05, peak 4 -1.37. So peak 4 is 0.35 mag off, not the 0.65 I wrote before.
+- **Expected r from TESS (test 35): r = corrected V + 0.35, give or take 0.2 (0.4 for a single object: peak 4 is 0.35 off).** (Corrected V = listed V minus the table of test 16; r is the ZTF stack at the JPL place.) Ten detections of six known objects, slow range: corrected T minus r has median -1.02 and scatter 0.17. For objects of this colour about -0.6 to -0.9 is expected, so my correction is about 0.2 mag too large, or ZTF stacks lose a little light; without it TESS values are 0.3 to 0.5 too faint. Peak 2 gives -0.86, peak 3 about -1.05, peak 4 -1.37. So peak 4 is 0.35 mag off, not the 0.65 I wrote before.
 - **`FINDINGS.md`, A3 (peak 4):** "Missed in a third TESS sector where it should have shown" is no longer right. The blind list of S59 has nothing over 6.5, but at the pixel predicted from S19 and S73 the sum gives 5.3 here and 5.7 in your run, with no random place of 2,000 as high (rule pushed first, e44392f). A blind search of a strip of the same frames finds it at 6.6.
 - **A7 (peak 2):** "strong ZTF sums" can be made exact: an orbit fitted to 2018 to early 2021 predicted 183 later images, S/N 13.3, against 3.5 at most at 200 shifted places.
 
@@ -197,7 +239,7 @@ I loaded S73 1-3 to test the forced stack (test 17). The blind slow search (your
 | measured / true flux | 0.50 | 0.57 | 0.62 | 0.65 | | | 0.25-0.28 | 0.44-0.47 | 0.53-0.56 | 0.57-0.62 |
 | mag to subtract | 0.74 | 0.61 | 0.52 | 0.47 | | | 1.4-1.5 | 0.8-0.9 | 0.65 | 0.55 |
 
-Known objects in your gate files show the same sign without any injection: 9 objects, listed V minus JPL V = +0.09 to +0.58, median 0.44 (Makemake, +2.4, left out: it saturates the clip). So the correction is between about 0.45 and the table (for fast objects the two agree within 0.1 to 0.3 mag). S/N, thresholds, completeness and the flux *ratio* of two peaks at similar speed are not affected.
+Known objects in your gate files show the same sign without any injection: 9 objects, listed V minus JPL V = +0.09 to +0.58, median 0.44 (Makemake, +2.4, left out: it saturates the clip). So the correction is between about 0.45 and the table (for fast objects the two agree within 0.1 to 0.3 mag). Thresholds, completeness and the flux *ratio* of two peaks at similar speed are not affected. (Corrected 16:55: S/N does suffer from the same loss at low speed, 11 against 17 for V 21; the completeness figures already contain that.)
 
 **2. Correction, 11:25 UTC: ZTF does not decide on peak 1.** At 11:11 I wrote that ZTF speaks against it. That was wrong: I turned V into r with a step of 0.45, which is not right for AB magnitudes. TESS measures T, not V. Corrected T of peak 1 is about 20.95. That is r (AB) about 21.45 for a grey object and about 21.7 to 21.9 for a red one. Worker B found injected sources of r 21.5 on the right track in 10 of 24 cases and over S/N 6 in 2 of 24. So the non-detection says little, as worker B wrote.
 
@@ -210,6 +252,7 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 ## Table
 | # | Technique | Gain or loss | False alarms | Time | Verdict |
 |---|---|---|---|---|---|
+| 41 | **A second null that keeps the forward direction** (`methods/swapnull.py`: offsets between segments exchanged between the halves of the sector), S19 1-2, grid stage | - | places over 6.5 after the cuts, exchanged against reversed: slow 74 and 69, fast 594 and 547 (ratios 1.07 and 1.09). Over 7.5: slow 5 and 3, fast 5 and 1. One of the fast five is half of Bienor; the other four reach only 5.3 to 6.4 when summed along the exact track | 4 min per range | **the reversed count stands** (rule: a second null only from 1.5 times). Weak spots: one field, grid stage only, and the fast tail over 7.5 has too few places to decide. The first run was not valid (injections in the cube) |
 | 40 | **A cut on z without the strongest bins** (`methods/topbins.py`) | set to lose 1% of the injections | reversed peaks over 6.5 removed, without the 4 strongest bins: S23 1-2 slow 10 of 20, S19 1-2 slow 6 of 23, S19 1-2 fast 12 of 73. Without the 2 strongest: 10, 4 and 8. The limit itself differs from field to field (0.72, 0.81, 0.89) | seconds | **drop**: 30% was asked for in both fields. As a hint for one peak it is useful: in the slow range z without its 2 strongest bins should stay over 0.8 of z (1 of 439 injections is lower, 10 of 43 reversed peaks) |
 | 39 | **Separate cleaning for the slowest objects** (1 to 2.2 px/day): 27-day knots, 8 components, 256 px blocks | S23 1-2, 262 pieces, ratio of median S/N: all three together **0.75 +- 0.02**. Alone: knots 1.03 +- 0.02, 8 components 0.72 +- 0.02, 256 px 0.92 +- 0.02 | knots or 256 px alone: about 3 times more random tracks beyond 4 sigma | - | **drop**. The rule asked for 1.15. S19 1-2 not run. The gains of 6 to 11% in test 13 (S19) do not carry over to this field |
 | 38 | **Slow grid floor 5.0 on a second field**, S23 1-2 (sparse) | true z 6.5 to 7.5: 36 of 41 against 25 (+27 points); 7.5 to 8.5: 37 of 44 against 35 | reversed places over 6.5: 20 against 17; over 7.0: 1 and 1; over 7.5: 0 and 0 | +20 s | **confirmed: adopt b01f9ab** |
@@ -217,7 +260,7 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 | 36 | **Grid floor 5.0 instead of 6.0, slow range** | injections of true z 6.5 to 7.5: 42 of 46 against 33; 7.5 to 8.5: 39 of 41 against 34 | reversed over 6.5: 24 against 21; over 7.5: 1 and 1 | +25 s per field | **adopt now**: `git cherry-pick b01f9ab` |
 | 35 | **Flux scale against ZTF** for six known objects, ten detections | corrected T - r = -1.02, scatter 0.17; -0.6 to -0.9 expected from colours | - | - | use r = corrected V + 0.35 (+-0.2) to judge ground images |
 | 34 | **False links to expect** when all lists are linked (peaks put at random places, same speeds) | - | slow over 6.5, ten fields: **0.4** (up to 0.6); fast over 7.0, nine lists: 0.07 (up to 0.2) | 3 to 6 min | give this number with every table of links. My "no false link" was luck as much as method. Links with fit probability over 0.05 and e under 0.6 are 6 times cleaner (0.07) and still hold all twelve known links but none with a larger e |
-| 33 | **Known faint objects through the one-sector ZTF test** (10 cases, z 7.6 to 12.1) | 5 right within 1.3 arcsec, 1 found 7 arcsec from a catalogue place that is itself that uncertain (2026 XE3), 4 not found | no pass at a place without an object | 5 min each | **works to r of about 21.9 for slow objects, even with 12 to 37 images; not at r 22 and fainter, not for a fast object with a 200 arcsec region** |
+| 33 | **Known faint objects through the one-sector ZTF test** (10 cases, z 7.6 to 12.1) | 5 right within 1.3 arcsec, 1 found 7 arcsec from a catalogue place that is itself that uncertain (2026 XE3), 4 not found | no pass at a place without an object | 5 min each | **of these ten, all slow ones to r of about 21.9 were found, some with only 12 to 37 images (few cases, no guarantee); not at r 22 and fainter, not for a fast object with a 200 arcsec region** |
 | 32 | **Segment test weighted by the light in each segment**, slow range (`methods/wcut.py`) | S23 1-2: 215 against 208 injections kept, none lost; S19 1-2: 189 and 189 | reversed over 7.5 in six fields: 20 and 20; over 6.5: 98 and 107 | can be applied to the saved results | **promising, not validated**: my rule asked for half of the lost objects back on unseen data, and the unseen field had only one, which stayed lost. For a look: `python -m methods.rescue 'results/part-*/s*_slow.json'`** lists what it brings back |
 | 31 | Ceiling of the slow search | blind search returns 211 of 216 (S23 1-2) and 186 of 194 (S19 1-2) reachable injections. Cuts lose 8 more in S23, 0 in S19 | - | 3 min | grid and refinement are fine; the losses are all under 2.7 px/day |
 | 30 | **Blind search inside a strip** (`methods.strip slow DIR`) | all three peaks over 7 of the full CCD found again within 0.2 px; peak 4 found blind at 6.6 | highest reversed 7.3 (6.6 in the full list) | 5 min against 25 for S56 and later | **adopt** for second epochs |
@@ -239,7 +282,7 @@ It also shows that V - T = 0.65 does not fit every object: with g - r about 0.9,
 | 14 | Block size 64 and 256 px instead of 128, both ranges | 64 px: +1 to +4%; 256 px: +1 to +4% (0.04 mag at most) | equal | 256 px takes twice as long | **drop**, not worth a change of frozen code |
 | 13 | Star subtraction in the slow range: knots 5, 9, 14, 27 days; 0, 8, 16, 24 components | within -5 to +2% of yours; 0 components -44% | noise tails equal | equal | **keep yours** (9 days, 16) |
 | 12 | **Second epoch for the Sector 14 to 23 fields** (none in the list) | 12 later fields hold 42% of the objects of those 24 fields, 24 hold 62% | - | 24 fields of 27 to 55 | **adopt if time is left** after `FIELDS.csv`: `methods/north_partners.csv`, top to bottom |
-| 11 | Check of the PRF width on 242 real stars (S19 1-2) | model right to 1% (median factor 0.991, by place 0.96 to 1.00) | - | 4 s | completeness is not inflated by the PRF |
+| 11 | Check of the PRF width on 242 real stars (S19 1-2) | model right to 1% (median factor 0.991, by place 0.96 to 1.00) | - | 4 s | no sign that the PRF inflates the completeness (two camera 1 fields only) |
 | 10 | Mask movers before the star fit, 4 times the radius for V < 14 | blocks on the comet's path: S/N +21 +- 2%; elsewhere +0.7%. Blind: 174 against 170 of 256 at 7.5 | reversed over 7: 11 against 13; over 7.5: 0 and 0 | +15 s | **better, but small. Do not stop the survey for it.** Use it if the code is changed anyway or a field with a bright comet is run again: `git cherry-pick 2fcab13` |
 | 9 | Chance links between noise peaks, two sectors two years apart | - | 1.2e-3 per pair fast (15 of 12,500), slow 0 to 3e-3, it depends on the pair of CCDs (8 of 2,500 and 0 of 8,000) | - | **change the linking rule**, see below |
 | 8 | **Second epoch: pair Sector n with n+27, not n+26, and test two or three CCDs** | share of a field's fast objects seen again: same CCD 26 sectors later 0% (median); best CCD 31%, best two 52%. Slow objects: 70% and 90% | more pairs to test | geometry only | **adopt**: use `methods/second_epoch.csv` to order the fields |
@@ -327,7 +370,7 @@ All 13 forward peaks of the four gate fields with z of 7.5 or more and no known 
 
 - *Corrected 15:15:* I first took r as V - 0.2 to V - 0.5. That was wrong, and the same slip as at 11:11. The three confirmed objects have r **fainter** than the corrected V by 0.2 (peak 2), 0.7 (peak 4) and more (peak 3). So r of V + 0.2 to V + 0.7 is expected, and the verdicts in the table are the ones after this correction. "False" now means: a source of the expected r would have been found in nearly every trial.
 - Nothing among these nine was seen, but known objects with z 7.5 to 8.6 are real peaks too (2018 RW137 at 8.5, 2019 BX15 at 8.3). So this is not a reliability of all peaks in that range.
-- Two to five false peaks agree with the 2.6 that the reversed counts predict. My first sentence, that the reversed counts are too kind, is not shown by this test.
+- Two to five false peaks agree with the 2.6 that the reversed counts predict (1.2 to 5.7). If all undecided and untestable ones were false too, it would be nine, and that would not agree. So the test is weak. My first sentence, that the reversed counts are too kind, is not shown by this test.
 - **Corrected 15:11:** I first wrote that most open peaks under z 9 will be false. `results/OBJECTS.md` lists three confirmed ones at 8.2, 8.4 and 8.6, all slow, against 34 rejected peaks of z 8 or more. So a slow peak at 8 to 9 is worth testing; for fast peaks at 7.5 to 8.7 there is no confirmed case yet.
 
 ## 27. Strip loader

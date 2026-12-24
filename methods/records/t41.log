@@ -1,0 +1,79 @@
+known asteroids masked: 148
+clean slow row 0 10s
+clean slow row 128 10s
+clean slow row 256 10s
+clean slow row 384 11s
+clean slow row 512 18s
+clean slow row 640 20s
+clean slow row 768 20s
+clean slow row 896 20s
+clean slow row 1024 27s
+clean slow row 1152 28s
+clean slow row 1280 28s
+clean slow row 1408 29s
+clean slow row 1536 36s
+clean slow row 1664 37s
+clean slow row 1792 39s
+clean slow row 1920 39s
+2s search slow_c tiles 4/64 top {1: 6.2}
+3s search slow_c tiles 8/64 top {1: 8.7}
+4s search slow_c tiles 12/64 top {1: 6.4}
+5s search slow_c tiles 16/64 top {1: 6.9}
+6s search slow_c tiles 20/64 top {1: 7.0}
+7s search slow_c ti/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-ybe45jge', '/mp-0rzlhy5o', '/mp-l6punez5', '/mp-v8xc0xa_', '/mp-qkv7wh8z'}
+  warnings.warn(
+op {1: 6.4}
+14s search slow_c tiles 52/64 top {1: 6.2}
+15s search slow_c tiles 56/64 top {1: 6.8}
+16s search slow_c tiles 60/64 top {1: 6.1}
+17s search slow_c tiles 64/64 top {1: 6.6}
+tiles 16 {'fwd': 215, 'rev': 191, 'swap': 203}
+tiles 32 {'fwd': 421, 'rev': 388, 'swap': 417}
+tiles 48 {'fwd': 725, 'rev': 729, 'swap': 744}
+tiles 64 {'fwd': 1128, 'rev': 1060, 'swap': 1100}
+data/s0019_1_2 slow z0 over 6.0 | fwd raw 567, fwd cut 428, rev raw 517, rev cut 416, swap raw 576, swap cut 447
+data/s0019_1_2 slow z0 over 6.5 | fwd raw 121, fwd cut 87, rev raw 88, rev cut 69, swap raw 105, swap cut 74
+data/s0019_1_2 slow z0 over 7.0 | fwd raw 26, fwd cut 12, rev raw 19, rev cut 10, swap raw 25, swap cut 15
+data/s0019_1_2 slow z0 over 7.5 | fwd raw 6, fwd cut 1, rev raw 6, rev cut 3, swap raw 8, swap cut 5
+known asteroids masked: 148
+clean fast row 0 39s
+clean fast row 128 43s
+clean fast row 256 44s
+clean fast row 384 44s
+clean fast row 512 85s
+clean fast row 640 87s
+clean fast row 768 87s
+clean fast row 896 87s
+clean fast row 1024 132s
+clean fast row 1152 132s
+clean fast row 1280 132s
+clean fast row 1408 132s
+clean fast row 1536 177s
+clean fast row 1664 179s
+clean fast row 1792 179s
+clean fast row 1920 179s
+9s search fast_c tiles 4/64 top {1: 7.0}
+16s search fast_c tiles 8/64 top {1: 6.8}
+24s search fast_c tiles 12/64 top {1: 6.6}
+29s search fast_c tiles 16/64 top {1: 6.4}
+35s search fast_c tiles 20/64 top {1: 6.7}
+40s search fast_c tiles 24/64 top {1: 6.9}
+46s search fast_c tiles 28/64 top {1: 6.6}
+52s search fast_c tiles 32/64 top {1: 6.7}
+59s search fast_c tiles 36/64 top {1: 7.1}
+64s search fast_c tiles 40/64 top {1: 6.8}
+69s search fast_c tiles 44/64 top {1: 7.0}
+75s search fast_c tiles 48/64 top {1: 6.7}
+81s search fast_c tiles 52/64 top {1: 7.0}
+86s search fast_c tiles 56/64 top {1: 7.0}
+93s search fast_c tiles 60/64 top {1: 6.6}
+97s search fast_c tiles 64/64 top {1: 7.0}
+tiles 16 {'fwd': 759, 'rev': 788, 'swap': 711}
+tiles 32 {'fwd': 1723, 'rev': 1730, 'swap': 1646}
+tiles 48 {'fwd': 3332, 'rev': 3207, 'swap': 3216}
+tiles 64 {'fwd': 5206, 'rev': 5051, 'swap': 5071}
+data/s0019_1_2 fast z0 over 6.0 | fwd raw 4623, fwd cut 4352, rev raw 4515, rev cut 4304, swap raw 4482, swap cut 4269
+data/s0019_1_2 fast z0 over 6.5 | fwd raw 664, fwd cut 603, rev raw 570, rev cut 547, swap raw 644, swap cut 594
+data/s0019_1_2 fast z0 over 7.0 | fwd raw 77, fwd cut 54, rev raw 46, rev cut 46, swap raw 75, swap cut 52
+data/s0019_1_2 fast z0 over 7.5 | fwd raw 16, fwd cut 5, rev raw 1, rev cut 1, swap raw 18, swap cut 5
+done
