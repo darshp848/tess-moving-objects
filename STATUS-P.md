@@ -1,5 +1,7 @@
 # STATUS, linking desk (session P, 24 December 2026)
 
+**Final state, 18:56 UTC. Start with `LINKS.md`, "Main results".** 317 peak lists of 162 CCD-sectors linked (last fetch 18:18 UTC). Fields run here: S47 1-1, S61 1-4, S33 1-1, S64 2-4, S65 1-1, S96 1-2 complete; S100 1-2 stopped early and S45 4-2 loaded for a forced sum only, neither counts as searched.
+
 - Branch `linker`. Rules `PROTOCOL-P.md` (12:46 UTC, before the first link). Results `LINKS.md`, `NEXT-FIELDS.md`, `BOXES.csv` (append only), `results/part-linker/links.json`.
 - One round = `tools/p/round.sh`: all peak lists of all branches (z >= 6.5, both directions), all pairs of sectors, chance rates, next fields. Only new pairs of lists are computed.
 - Survey fields run here use `search/` of `lead` at `e71511d`. Against `0af6b87` of READY.md only the loader (several processes, bit-identical bins, `c9206c4`) and the known-object list (later sectors) differ; cleaning, search and cuts are the same files.

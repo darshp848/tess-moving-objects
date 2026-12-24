@@ -5,7 +5,7 @@ Rules: `PROTOCOL-P.md`; version 2 since 13:40 UTC, version 3 (strength of the pe
 **State:** 317 peak lists from 162 CCD-sectors; 9628 forward peaks at z >= 6.5 (708 of them known or reported objects) and 6022 reversed. Lists with more than 10 reversed peaks at 7.5 (`noisy`) count nowhere: none so far. Pairs without a known object: 12017248 forward, 3771119 reversed.
 
 ## Main results
-Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of session K, 3,117 recent reports by orbit, and Han et al. 2026. It does not mean that nobody has found it: objects seen for a few days only are far from their listed places in other years, and N1 to N9 have not been compared with those on their own dates. Nothing was sent to anyone. All checks were made by AI sessions.
+Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of session K, 3,117 recent reports by orbit, and Han et al. 2026. It does not mean that nobody has found it: objects seen for a few days only are far from their listed places in other years, so N1 to N5, N8, N9 and A13 were also compared with 7,780 distant objects of the MPC file on the date each was last observed: no match (`STATUS-P.md`). Comets and objects last seen before 2018 were not compared in this way. Nothing was sent to anyone. All checks were made by AI sessions.
 
 **Objects linked over several sectors, no identification so far**
 | | Sectors and z | Orbit | State |
@@ -15,12 +15,14 @@ Hand-written, details and rules in `STATUS-P.md`. "No match" means the lists of 
 | **N5** | S1 1-1 (9.0), S28 1-2 (8.1), S69 1-4 (8.8) | a 22.3, e 0.33, i 30.1, q 14.9, Centaur | Linked candidate, three sectors. The S69 place was not pushed before the look |
 | **N8** | S28 1-1 (18.1), S68 1-2 (20.2), S96 1-1 (11.1) | near-parabolic, i 27.0, q 22.8, r 24 | Linked candidate, three sectors. Worker M's find |
 | **N9** | S9 1-1 (9.9), S35 2-3 (11.3), S62 2-4 (16.6) | backward: i 108.2, q 20.1, e 0.92, r 25 | Linked candidate, three sectors. Worker N's find; S62 at the place written before loading |
-| **N1** | S20 1-2 (13.1), S47 1-1 (12.0) | a 27.1, e 0.45, i 24.9, q 14.9, Centaur | Linked candidate, two sectors. No third CCD holds it for a whole sector |
+| **N1** | S20 1-2 (13.1), S47 1-1 (12.0) | a 27.1, e 0.45, i 24.9, q 14.9, Centaur | Two sectors, T 1.0, equal brightness. Linked candidate in the rounds of 16:09, 17:23 and 18:05 UTC. In the last round, with 317 lists, 0.5 null links in list (b) are as good, which is exactly the limit, so the table below says "possible link" for it. No third CCD holds it for a whole sector |
 | **N2** | S6 1-2 (8.5), S34 1-3 (8.1), S45 4-2 forced (5.1) | a 12.2, e 0.37, i 19.8, q 7.7, Centaur | Linked candidate, two sectors, support in a third (not seen in S46 3-2, which is too shallow to tell) |
 
 Orbits and places by date for ground work: `results/part-linker/orbits.json`, `ephem_N1.csv` and so on.
 
 **MIT Candidate-5 (Han et al. 2026) is very probably 2025 VS38.** Both their signals (S2 1-1 z 8.6, S29 1-1 z 7.7) come out blind with our code, and S69 1-1 (z 8.2), which they do not list, shows it in a box written before. One orbit for all three: a 44.0, e 0.16, i 24.05, r 37.0 au. Carried to November 2025 it passes 26 arcsec from the ground positions of 2025 VS38 (1-sigma ellipse 21 x 7 arcsec). They could not confirm it from the ground. Not checked: a joint fit with those ground positions, and whether somebody has said so already.
+
+**N1 to N9 are peaks in TESS images only.** No image from the ground was looked at here, and a verdict in the table can change by one step between rounds, because the null lists grow with every field.
 
 **Links that turned out to be objects of others:** TESS TNO-3, TNO-4, TNO-8, TNO-9, MIT Candidate-5 = 2025 VS38 (above) and probably Candidate-1, P9c0002, 2026 XB1, 2025 MT437. **Links confirmed from the ground by other sessions here:** peaks 3 and 4, S17 1-3, S6 1-4, S7 1-4. That so many of the best links are real is the main evidence that the linker works.
 
@@ -142,6 +144,9 @@ Orbits and places by date for ground work: `results/part-linker/orbits.json`, `e
 | s2-1-1-slow-703-1736 | s69-1-4-slow-379-1709 | 6.6, 7.9 | 3.72, 3.70 | r 39.4 +- 0.4, a 40.3, e 0.06, i 27.4, q 37.8 | 4.4 | -0.59 | 0.239 +- 0.044 | 0.24 | 0.00188 | 83.3 / 58.5 / 41.2 | possible link |
 | s1-1-3-fast-70-1682 | s31-1-1-fast-550-544 | 7.0, 6.6 | 17.72, 16.32 | r 6.5 +- 0.0, a 15.7, e 0.61, i 23.1, q 6.1 | 10.5 | +0.08 | 0.258 +- 0.047 | 0.31 | 0.00280 | 83.3 / 58.5 / 44.2 | possible link |
 
+- s68-1-2-slow-665-1479 with s95-1-2-slow-1748-1374: very probably **TESS TNO-4** again (r 42.3 au, i 22.7; worker M).
+- s13-1-2-slow-73-1988 with s27-1-1-slow-120-2026: session K has 2015 KG176 as a weak entry 0.1 px from the second peak. Compare before calling it unidentified.
+- s28-1-3-fast-1480-1957 with s69-1-1-fast-2012-107: not looked at further; T 8.2.
 - **c1**: chance links expected for this first peak with the unmatched peaks of this second list, in practice with the partner itself. **c2**: the same summed over all lists it was tried against. 
 - **c3**: chance links expected in an average list on that CCD with peaks at least as strong as these two. Where no random place linked, the value of one hit is given, which is an upper limit. **desk**: how many links with a c3 this small the null lists give over all pairs tried: (a) reversed lists, (a2) reversed lists at random places, (b) forward lists at random places.
 - s28-1-1-slow-526-1089 with s68-1-2-slow-630-923: pictures `results/part-b/s0028_1_1_slow_fwd1.png` on `survey-m`; `results/part-epoch2/s0068_1_2_slow_fwd1.png` on `survey-m`. **N8 in `STATUS-P.md`: three sectors** (worker M's pair E).
@@ -293,6 +298,9 @@ Where only one side is named, the other is usually the same object, not listed b
 Sets of three sectors where every pair links: 9: s6-1-4-fast-960-1072, s33-1-3-fast-1412-169, s46-1-4-fast-721-976; s7-1-4-slow-784-1742, s34-1-4-slow-1667-1962, s61-1-4-slow-1960-1877; s1-1-2-slow-1612-1786, s28-1-2-slow-2039-1543, s69-1-1-slow-1930-1679; s28-1-1-slow-526-1089, s68-1-2-slow-630-923, s96-1-1-slow-651-733; s20-1-2-slow-683-334, s47-1-2-slow-989-846, s60-1-1-slow-1181-1404; s1-1-1-fast-1339-471, s28-1-2-fast-127-1046, s69-1-4-fast-1066-1675; s9-1-1-fast-313-693, s35-2-3-fast-1375-540, s62-2-4-fast-371-1676; s1-1-2-slow-1612-1786, s28-1-2-fast-2040-1543, s69-1-1-slow-1930-1679; s9-1-3-fast-1667-1818, s36-1-2-fast-887-735, s64-2-4-fast-1791-829.
 
 ## Not checked here
+- Comets, and objects last observed before 2018, against N1 to N9 on the dates of their own observations. N6 and N7 were not compared in this way at all.
+- A joint fit of MIT Candidate-5 with the ground positions of 2025 VS38.
+- Rounds took 30 to 60 minutes in the afternoon, not 15. Fields finished after 18:18 UTC are not linked.
 - Peaks below z 6.5, pairs of two peaks below z 7.0, and backward orbits nearer than about 13 au, which the search does not cover.
 - Orbits with perihelion under 2 au.
 - The widths of distance and brightness come from injections in one field (S19 1-2) and were widened to cover the known objects.
