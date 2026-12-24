@@ -2,6 +2,13 @@
 
 Verdicts: right, wrong, not supported, out of date, misleading. Numbers in "#" are the rows of `CLAIMS.md` on `main`.
 
+## Round 15, 24 December 2026, 14:10 UTC (claims 77 to 85)
+
+**#81. Right** on the numbers it quotes: Han et al. Table 1 gives TESS TNO-9 a 39.22 au, i 16.702, seen in Sectors 67 and 94 ([2611.18452](https://arxiv.org/abs/2611.18452)).
+**#82. Consistent with the paper's table** (Candidate-1: i 18.6, r 34.6 au; Candidate-3: i 21.2, r 26.6 au). "Probably" is the right word; the paper prints no positions. If it holds, the finds are MIT's.
+**#85. A good correction; keep it.**
+**#77 to #80, #83, #84:** instrument checks; not verified by me (no verdict).
+
 ## Round 14, 24 December 2026, 13:40 to 13:38 UTC (claims 65 to 76, the Sector 17 object)
 
 **#67 and #71. Orbit confirmed by my own code.** Five DECam and two SDSS positions (`results/archive/s17_positions.json`) fit one orbit to 0.13 arcsec (chi2 4.3): **a 33.3 au, e 0.364, i 38.7, closest approach 21.2 au, now 23.5 au** from the Sun. I did not check the images. #72 and #75 (Pan-STARRS) I did not check.
