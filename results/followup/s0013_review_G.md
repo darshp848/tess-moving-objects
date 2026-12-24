@@ -2,6 +2,7 @@
 
 Reviewer session (Fable subagent). Private. Nothing was sent to anyone. Newest entry first. Code: `code_G/rev_*.py`. Work files: `/root/work/g_rev/` on the cloud machine.
 
+
 ## 1. Orbit with my own code (13:56 UTC)
 **Tested.** Own integrator `code_G/rev_nb.py` (Sun, Mercury to Neptune and Pluto from DE440s, barycentric, DOP853 steps; written without reading `nb.py`, `p2_orb.py` or `search/orbit.py`), Cerro Tololo topocentric, light time, UTC to TDB by astropy. Fit of a six-number state to the listed positions (`code_G/rev_fit.py`); p1 has the four positions of the obs file plus the two 2018-07-13 positions from the record. Then each night left out and predicted from the rest.
 **Result.** p1 (6 positions, 5 nights): rms 0.031 arcsec, largest residual 0.072 arcsec (2019-08-08, the NSC position), chi2 0.39 for 12 numbers; a 52.675, e 0.3616, i 18.530, node 47.359, peri 228.05, M 6.27 at JD 2458668.5, q 33.63, r 33.90 au. The claim says a 52.67, e 0.3615, i 18.53, r 33.9: same. p2 (8 nights): rms 0.055, largest 0.134 arcsec (2021-09-21), chi2 1.21 for 16 numbers; a 39.6248, e 0.2472, i 16.6987, node 16.463, peri 244.353, M 15.901, q 29.83, r 30.48 au: the record's elements to the last digit given. Starts with the distance scaled by 0.85 and 1.15 end at the same minimum.
