@@ -1,5 +1,5 @@
 # STATUS, survey worker H
-16:01 UTC, 24 Dec 2026.
+16:02 UTC, 24 Dec 2026.
 
 Survey running. Driver: `tools/h/survey.py`. Pipeline commit `0af6b87`, in its own worktree, nothing in `search/` changed. Order: part A first to last (partner J comes from the other end), then untouched fields of B and C from the middle.
 
@@ -25,12 +25,10 @@ Counts are forward:reversed after cuts at z 6.5 / 7 / 7.5. Depth is the S/N of V
 | s0021_1_2 | 68:56 / 8:5 / 0:0 | 37 39 43 45 48 | 3:0 / 1:0 / 1:0 | 18 31 36 42 45 | 15 |
 | s0010_1_1 | 87:35 / 14:3 / 4:0 | 30 33 37 41 43 | 4:1 / 1:0 / 0:0 | 15 22 29 37 42 | 13 |
 | s0017_1_1 | 42:32 / 3:2 / 2:0 | 25 28 31 34 37 | 9:4 / 2:0 / 1:0 | 9 12 18 23 27 | 13 |
-| s0030_1_1 | - | - | - | - | 0 |
+| s0030_1_1 | 66:38 / 8:7 / 2:1 | 29 32 35 40 42 | 5:1 / 4:1 / 1:0 | 13 20 30 34 39 | 21 |
 
-Total 6 to 18 px/day, 9 fields, forward:reversed: 527:295 at 6.5, 71:34 at 7, 14:4 at 7.5, 8:1 at 8.  
-Total 1 to 6 px/day, 9 fields, forward:reversed: 54:15 at 6.5, 30:1 at 7, 23:0 at 7.5, 20:0 at 8.  
-
-Claimed, not finished: s0030_1_1.
+Total 6 to 18 px/day, 10 fields, forward:reversed: 593:333 at 6.5, 79:41 at 7, 16:5 at 7.5, 9:2 at 8.  
+Total 1 to 6 px/day, 10 fields, forward:reversed: 59:16 at 6.5, 34:2 at 7, 24:0 at 7.5, 21:0 at 8.  
 
 ## Forward peaks, z >= 7.5, no known object found by `search/known.py`
 The full known-object check belongs to session K. V is the value printed by the vetting step.
@@ -46,6 +44,7 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0010_1_1_fast_fwd3 | 1923.9, 458.3 | -14.91, 1.32 | 11.0 | 7.77 | 22.5 | 0.93 | Light of a crossing bright mover: most of the signal comes in one jump on day 1578, streak in parts 2/6 and 3/6. Drop |
 | s0002_1_2_fast_fwd2 | 134.9, 1968.7 | -16.04, -4.65 | 11.4 | 7.74 | 22.8 | 0.9 | Point-like but most of the signal comes in two jumps (parts 2/6 and 4/6, top bins near 5 sigma). On the CCD for 5 of 6 parts. Doubtful |
 | s0005_1_3_slow_fwd5 | 1780.9, 1838.2 | 3.35, -0.37 | 40.9 | 7.7 | 22.9 | 0.93 | Picture clean: point-like, steady growth in all six parts, odd bins stronger than even (5.6, 2.6). Path passes a star near its end. Second epoch in part A: S31 1-3 |
+| s0030_1_1_fast_fwd2 | 138.1, 1370.9 | -13.64, 0.75 | 11.3 | 7.68 | 22.5 | 0.9 |  |
 | s0010_1_1_fast_fwd4 | 1499.7, 1819.0 | -14.03, -2.18 | 12.3 | 7.57 | 22.9 | 0.93 | Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful |
 
 ## Forward peaks that match a known object
@@ -79,6 +78,8 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0010_1_1_fast_fwd1 | 1891.6, 269.2 | -13.77, -2.6 | 9.6 | 13.14 | 22.1 | 0.78 | (315898) 2008 QD4 |
 | s0017_1_1_fast_fwd1 | 763.7, 1538.7 | 16.61, 4.72 | 6.5 | 10.43 | 21.8 | 0.96 | 2019 UO14 |
 | s0017_1_1_slow_fwd1 | 860.6, 860.4 | 3.52, -0.07 | 38.1 | 39.16 | 20.5 | 0.9 | (55636) 2002 TX300 |
+| s0030_1_1_fast_fwd1 | 1342.1, 1970.6 | -8.43, -1.31 | 15.3 | 25.47 | 21.7 | 0.91 | (471931) 2013 PH44 |
+| s0030_1_1_slow_fwd1 | 1948.2, 367.3 | -4.03, 0.01 | 32.3 | 28.99 | 21.2 | 0.96 | (523736) 2014 QA442 |
 
 ## Reversed peaks, z >= 7.5
 
@@ -88,13 +89,14 @@ The full known-object check belongs to session K. V is the value printed by the 
 | s0022_1_1_fast_rev1 | 1601.5, 1877.1 | -14.74, 3.07 | 11.9 | 7.54 | 22.9 | 0.9 | Not looked at in detail; reversed, so false by construction |
 | s0002_1_2_fast_rev1 | 1988.5, 1978.8 | 16.9, -4.93 | 5.5 | 13.28 | 19.0 | 0.83 | Residue at the CCD corner near a bright star: half of the signal in a few bins just before the path leaves the CCD, streak shape |
 | s0002_1_2_fast_rev2 | 1953.0, 1988.0 | 12.13, -3.11 | 16.4 | 7.84 | 20.7 | 0.83 | Same corner, residue, streak shape |
+| s0030_1_1_fast_rev1 | 693.2, 557.2 | 16.08, -4.57 | 5.3 | 8.16 | 22.0 | 0.82 |  |
 
 ## Known objects in the speed range, V < 22.5, on the CCD for more than 20 days
 
 | V | in range | found (any z >= 6) | found z >= 7.5 |
 |---|---|---|---|
 | 0 to 20 | 1 | 1 | 1 |
-| 20 to 21 | 2 | 2 | 2 |
-| 21 to 21.5 | 4 | 4 | 4 |
+| 20 to 21 | 3 | 3 | 3 |
+| 21 to 21.5 | 5 | 5 | 5 |
 | 21.5 to 22 | 10 | 10 | 10 |
-| 22 to 22.5 | 19 | 10 | 7 |
+| 22 to 22.5 | 20 | 11 | 7 |
