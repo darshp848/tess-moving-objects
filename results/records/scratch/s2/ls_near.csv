@@ -1,0 +1,2 @@
+ra,dec,type,mag_g,mag_r,mag_i,mag_z,snr_g,snr_r,snr_i,snr_z,nobs_g,nobs_r,nobs_i,nobs_z,shape_r,rchisq_r,rchisq_g,rchisq_z,fracflux_r
+14.79772371415511,-5.383155913263387,PSF,23.106464,22.374344,22.38785,22.104113,35.49696,53.331287,30.74554,26.93332,12,9,7,8,0,1.0848421,0.8933085,0.9889362,0

@@ -1,0 +1,66 @@
+orbits 30731 with anomaly 30043
+   567119 567119 JPL only sep 0.97 rate 21.58 d 4.4 aei 5.138159111184978 0.0430058280635237 23.53821364887958 H 14.49
+   136472 136472 JPL only sep 1.59 rate 2.81 d 51.7 aei 45.57093317300052 0.1588889953992523 29.02785603743067 H -0.25
+   2026 TT127 2026 TT127 JPL only sep 2.47 rate 19.65 d 6.1 aei 4.9902759 0.439826 24.27089 H 16.6
+   2025 OQ815 2025 OQ815 JPL only sep 3.16 rate 21.05 d 4.7 aei 6.3976437 0.1218078 33.7111 H 14.58
+   2021 GJ72 2021 GJ72 JPL only sep 3.56 rate 23.71 d 4.3 aei 5.179969416558632 0.06657692873355348 27.00483647229235 H 15.28
+   2018 BR85 2018 BR85 JPL only sep 3.79 rate 21.16 d 4.7 aei 5.357504876224214 0.06863803237384741 26.32332894918715 H 15.61
+   433873 433873 JPL only sep 4.28 rate 15.44 d 7.6 aei 7.075003986352026 0.2915997288193858 24.5086636385636 H 12.24
+   2007 FP51 2007 FP51 JPL only sep 4.85 rate 3.67 d 37.5 aei 44.88697303145619 0.2046853085987181 25.63019575158956 H 8.14
+no anomaly: any place on the orbit within 1 deg at 3-4 px/day (all 3117 orbits scanned)
+   NSC0032 (308193) 2005 CB79 Giorgi Zenodo 25157200 min sep 0.05 rate 3.77 d 36.5 aei 43.351 0.1423 28.6335 anomaly known M needed 348.7 H 4.57
+   NSC0151 (523776) 2014 YB50 Giorgi Zenodo 25157200 min sep 0.65 rate 3.66 d 37.9 aei 41.593 0.09472 28.6105 anomaly known M needed 40.5 H 5.99
+   NSC0265 2011 EZ90 Giorgi Zenodo 25157200 min sep 0.78 rate 3.7 d 37.6 aei 41.099 0.06973 27.4403 anomaly known M needed 23.2 H 6.51
+   NSC0288 (559800) 2015 DW224 Giorgi Zenodo 25157200 min sep 0.34 rate 3.64 d 36.7 aei 108.633 0.6565 30.4793 anomaly known M needed 358.3 H 6.55
+   NSC0289  Giorgi Zenodo 25157200 min sep 0.85 rate 3.94 d 34.4 aei 45.319 0.22346 27.3378 anomaly known M needed 4.4 H 7.0
+   NSC0290  Giorgi Zenodo 25157200 min sep 0.72 rate 3.57 d 38.8 aei 45.86 0.193 28.3098 anomaly known M needed 38.1 H 6.11
+   NSC0347 2014 TF86 Giorgi Zenodo 25157200 min sep 0.09 rate 3.85 d 36.4 aei 40.4198 0.07825 32.0479 anomaly known M needed 10.3 H 6.59
+   NSC0528  Giorgi Zenodo 25157200 min sep 0.91 rate 3.3 d 43.1 aei 40.383 0.10557 27.5267 anomaly known M needed 145.7 H 7.08
+   NSC0681  Giorgi Zenodo 25157200 min sep 0.91 rate 3.4 d 40.8 aei 59.057 0.41607 28.6878 anomaly known M needed 28.2 H 6.49
+   2026 EX176 2026 EX176 SkyDex archival-tnos-matched-to-rubin-de min sep 0.72 rate 3.56 d 38.9 aei 45.714 0.1831 28.31 NO anomaly M needed 37.9 H 5.91
+   GCT0011 2026 EX176 SkyDex gct-archive-407-tnos min sep 0.72 rate 3.56 d 38.9 aei 45.714 0.1831 28.31 NO anomaly M needed 37.9 H 6.0
+   GCT0045  SkyDex gct-archive-407-tnos min sep 0.91 rate 3.3 d 43.1 aei 40.38 0.1055 27.527 NO anomaly M needed 145.7 H 6.9
+   GCT0234  SkyDex gct-archive-407-tnos min sep 0.72 rate 3.14 d 45.8 aei 96.99 0.5644 41.302 NO anomaly M needed 10.5 H 6.0
+   GCT0292  SkyDex gct-archive-407-tnos min sep 0.88 rate 3.4 d 40.8 aei 59.058 0.416 28.688 NO anomaly M needed 28.1 H 6.3
+   GCT0319  SkyDex gct-archive-407-tnos min sep 0.48 rate 3.8 d 36.7 aei 40.921 0.0886 29.264 NO anomaly M needed 339.4 H 6.9
+   2014 WC556  SkyDex seven-eso-paranal-kids-dr5-multi- min sep 0.45 rate 3.01 d 48.9 aei 45.952932 0.08376565 36.372084 anomaly known M needed 191.5 H None
+   145453 145453 JPL only min sep 0.02 rate 2.98 d 48.7 aei 43.47406741180404 0.1399092836503716 28.44638313669937 anomaly known M needed 178.1 H 4.15
+   308193 308193 JPL only min sep 0.05 rate 3.76 d 36.5 aei 43.51311881844717 0.1441163731676826 28.59941679500071 anomaly known M needed 349.7 H 4.58
+   456826 456826 JPL only min sep 0.57 rate 3.21 d 45.1 aei 39.63713799383177 0.280538037024373 28.48636488033086 anomaly known M needed 111.7 H 7.59
+   523776 523776 JPL only min sep 0.6 rate 3.65 d 38.0 aei 41.84599862841538 0.1000714546720411 28.559066817359 anomaly known M needed 40.8 H 5.96
+   523793 523793 JPL only min sep 0.95 rate 3.43 d 41.3 aei 40.52842924946552 0.0891813846258352 30.39060349294252 anomaly known M needed 111.9 H 5.96
+   559800 559800 JPL only min sep 0.28 rate 3.64 d 36.7 aei 108.7012969752648 0.6570873244428462 30.52178427955758 anomaly known M needed 358.3 H 6.4
+   574441 574441 JPL only min sep 0.28 rate 3.25 d 43.4 aei 57.35751127907316 0.3803239384923826 33.32341859438472 anomaly known M needed 324.2 H 5.23
+   1999 OK4 1999 OK4 JPL only min sep 0.11 rate 3.87 d 35.4 aei 43.12672745419816 0.159052529821123 30.05173647110344 anomaly known M needed 2.4 H 7.57
+   2000 CP114 2000 CP114 JPL only min sep 0.35 rate 3.22 d 44.8 aei 39.47848867367085 0.1656178949901977 30.99843010925894 anomaly known M needed 158.0 H 7.9884
+   2005 EK298 2005 EK298 JPL only min sep 0.28 rate 3.48 d 41.6 aei 39.55129646425489 0.1313259451843569 40.19596953329561 anomaly known M needed 118.3 H 7.4883
+   2006 WS195 2006 WS195 JPL only min sep 0.1 rate 3.58 d 40.1 aei 39.50656818847366 0.2320449645976613 32.65491405884467 anomaly known M needed 273.7 H 7.54
+   2007 FM51 2007 FM51 JPL only min sep 1.0 rate 3.18 d 44.7 aei 45.66655639125576 0.1630388038276236 29.21249210058974 anomaly known M needed 80.1 H 6.62
+   2011 EZ90 2011 EZ90 JPL only min sep 0.78 rate 3.69 d 37.6 aei 41.22585120848381 0.07308134561786912 27.44186074645865 anomaly known M needed 23.9 H 6.49
+   2013 TH159 2013 TH159 JPL only min sep 0.64 rate 3.47 d 41.4 aei 41.02050464345281 0.08521866442015984 33.55032947921504 anomaly known M needed 253.8 H 8.71
+   2014 RQ86 2014 RQ86 JPL only min sep 0.17 rate 3.77 d 37.4 aei 38.52449237659249 0.01589803392907933 31.17963615705757 anomaly known M needed 68.3 H 8.03
+   2014 SF404 2014 SF404 JPL only min sep 0.51 rate 3.08 d 46.8 aei 41.50918000254682 0.1502987209873986 29.01995245763583 anomaly known M needed 169.5 H 8.15
+   2014 TF86 2014 TF86 JPL only min sep 0.12 rate 3.86 d 36.3 aei 40.34249447665851 0.07973762961931667 32.05079584068711 anomaly known M needed 11.4 H 6.72
+   2014 UU277 2014 UU277 JPL only min sep 0.35 rate 2.96 d 48.8 aei 46.12981631696605 0.1960299332031141 28.39184643980553 anomaly known M needed 102.4 H 8.13
+   2014 WE510 2014 WE510 JPL only min sep 0.85 rate 3.31 d 43.5 aei 39.81390667397233 0.3194534555447919 27.07908533553612 anomaly known M needed 94.1 H 7.96
+   2014 WC556 2014 WC556 JPL only min sep 0.45 rate 3.01 d 48.9 aei 45.95138744244107 0.08335617113804321 36.34269808636784 anomaly known M needed 189.9 H 7.46
+   2014 WD602 2014 WD602 JPL only min sep 0.49 rate 3.41 d 43.1 aei 43.07593614475053 0.2230073100170478 39.07975336980267 anomaly known M needed 277.4 H 7.74
+   2014 XW47 2014 XW47 JPL only min sep 0.62 rate 3.78 d 36.8 aei 43.68612322697255 0.2885419556293285 27.88427817431232 anomaly known M needed 313.1 H 7.22
+   2014 YH92 2014 YH92 JPL only min sep 0.84 rate 3.72 d 37.8 aei 38.83729165249419 0.07496548094513822 29.89223319268708 anomaly known M needed 82.6 H 8.19
+   2014 YJ92 2014 YJ92 JPL only min sep 0.86 rate 3.07 d 47.5 aei 43.76079537256474 0.2964404157337403 32.76575877066892 anomaly known M needed 265.0 H 8.11
+   2015 KO175 2015 KO175 JPL only min sep 0.09 rate 3.77 d 37.3 aei 40.28395353408044 0.0889640477878965 31.06415131929289 anomaly known M needed 49.5 H 8.2
+   2015 KJ465 2015 KJ465 JPL only min sep 0.71 rate 3.68 d 38.4 aei 45.38134324384469 0.1662502328729556 34.0152712051645 anomaly known M needed 30.2 H 9.17
+   2015 PZ330 2015 PZ330 JPL only min sep 0.5 rate 3.73 d 37.3 aei 38.87746960734545 0.03921869011734221 28.29689711154343 anomaly known M needed 60.9 H 6.5
+   2016 LV88 2016 LV88 JPL only min sep 0.26 rate 3.31 d 42.5 aei 44.83404923713789 0.04643218659486421 28.75351097432881 anomaly known M needed 316.3 H 8.4249
+   2016 TR120 2016 TR120 JPL only min sep 0.11 rate 3.17 d 44.3 aei 54.25755992931867 0.1684781572205983 32.8432658894674 anomaly known M needed 7.3 H 6.9
+   2019 KU83 2019 KU83 JPL only min sep 0.59 rate 3.58 d 38.4 aei 59.8694303 0.3461173 31.39797 anomaly known M needed 4.2 H 7.57
+   2020 VQ44 2020 VQ44 JPL only min sep 0.46 rate 3.16 d 45.4 aei 41.8964611 0.1057638 28.94327 anomaly known M needed 176.4 H 9.28
+   2020 VN46 2020 VN46 JPL only min sep 0.38 rate 3.77 d 37.2 aei 39.3546184 0.1922604 29.39466 anomaly known M needed 290.8 H 8.51
+   2021 LQ57 2021 LQ57 JPL only min sep 0.06 rate 3.7 d 37.3 aei 44.1928271 0.1413632 27.96344 anomaly known M needed 12.2 H 8.83
+   2021 LN58 2021 LN58 JPL only min sep 0.95 rate 3.71 d 35.4 aei 104.7736702 0.6737333 26.88163 anomaly known M needed 4.7 H 7.47
+   2025 MJ387 2025 MJ387 JPL only min sep 0.23 rate 3.5 d 40.3 aei 43.3323559 0.1200776 30.53404 anomaly known M needed 300.2 H 7.37
+   2025 NK548 2025 NK548 JPL only min sep 0.99 rate 3.26 d 43.6 aei 43.1809847 0.1552006 30.35571 anomaly known M needed 267.6 H 7.3
+   2026 EX176 2026 EX176 JPL only min sep 0.68 rate 3.55 d 39.1 aei 45.5120874 0.1740252 28.33061 anomaly known M needed 38.6 H 5.91
+   2026 FY38 2026 FY38 JPL only min sep 0.73 rate 3.81 d 36.6 aei 38.2691279 0.082649 28.5545 anomaly known M needed 290.0 H 7.84
+   2026 GU21 2026 GU21 JPL only min sep 0.84 rate 3.87 d 35.2 aei 43.7714144 0.1765409 28.61837 anomaly known M needed 353.3 H 6.4
+   2026 GQ132 2026 GQ132 JPL only min sep 0.15 rate 2.99 d 47.3 aei 60.6383746 0.3584952 28.60218 anomaly known M needed 321.8 H 6.99

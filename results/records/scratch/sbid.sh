@@ -1,0 +1,1 @@
+curl -s -m 100 -G "https://ssd-api.jpl.nasa.gov/sb_ident.api" -d sb-kind=$1 -d obs-time=2018-09-06_07:38:45 -d mpc-code=500 -d fov-ra-center=23-33-03.3 -d fov-dec-center=M17-45-04 -d fov-ra-hwidth=0.4 -d fov-dec-hwidth=0.4 -d two-pass=true -d suppress-first-pass=true $2 $3

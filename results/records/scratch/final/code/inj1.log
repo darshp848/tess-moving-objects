@@ -1,0 +1,9 @@
+170316_070319 z inj 240 lost 0 A 0.038 0.040 B 0.039 0.040 mean 0.039 0.040 bias -0.002 -0.004 A-B 0.009 0.007 mag A 21.51 B 21.39 err 0.10 0.07 zp sc 0.012 ncal 45 S/N 14.5 fluxbias 1.01 mask 0
+170329_051349 g inj 240 lost 0 A 0.110 0.093 B 0.106 0.093 mean 0.107 0.090 bias 0.012 0.011 A-B 0.015 0.014 mag A 23.48 B 23.28 err 0.23 0.18 zp sc 0.014 ncal 42 S/N 6.0 fluxbias 1.00 mask 0
+170329_051504 r inj 240 lost 0 A 0.052 0.048 B 0.047 0.048 mean 0.050 0.048 bias 0.001 0.002 A-B 0.006 0.005 mag A 22.26 B 22.29 err 0.12 0.10 zp sc 0.014 ncal 60 S/N 10.5 fluxbias 1.01 mask 0
+170522_013310 g inj 240 lost 0 A 0.095 0.111 B 0.093 0.108 mean 0.094 0.107 bias 0.005 0.006 A-B 0.014 0.015 mag A 23.08 B 23.25 err 0.16 0.14 zp sc 0.008 ncal 41 S/N 7.6 fluxbias 1.01 mask 0
+180214_080406 r inj 240 lost 0 A 0.029 0.035 B 0.031 0.032 mean 0.030 0.032 bias 0.002 0.002 A-B 0.005 0.006 mag A 22.28 B 22.18 err 0.10 0.07 zp sc 0.013 ncal 71 S/N 14.7 fluxbias 1.01 mask 0
+180314_062626 r inj 240 lost 0 A 0.085 0.075 B 0.081 0.077 mean 0.082 0.078 bias 0.008 0.009 A-B 0.008 0.008 mag A 22.37 B 22.39 err 0.13 0.11 zp sc 0.014 ncal 70 S/N 9.8 fluxbias 0.99 mask 0
+180314_062753 g inj 240 lost 0 A 0.103 0.099 B 0.096 0.091 mean 0.097 0.097 bias 0.003 0.008 A-B 0.013 0.013 mag A 23.23 B 23.13 err 0.18 0.15 zp sc 0.017 ncal 43 S/N 7.5 fluxbias 1.01 mask 0
+210601_010557 i inj 240 lost 0 A 0.060 0.060 B 0.061 0.061 mean 0.061 0.060 bias -0.005 -0.002 A-B 0.008 0.008 mag A 21.72 B 21.75 err 0.10 0.07 zp sc 0.007 ncal 72 S/N 14.8 fluxbias 1.01 mask 0
+240401_041621 i inj 240 lost 0 A 0.036 0.030 B 0.036 0.031 mean 0.037 0.033 bias -0.003 0.002 A-B 0.004 0.005 mag A 21.49 B 21.47 err 0.08 0.07 zp sc 0.012 ncal 79 S/N 16.3 fluxbias 1.00 mask 0

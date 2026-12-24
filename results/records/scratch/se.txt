@@ -1,0 +1,10 @@
+from scipy.ndimage import binary_dilation
+rr=[]; rg=np.random.default_rng(5); H=s1.shape[1]//2
+for i in range(n):
+    M_=np.zeros(s1.shape[1:],bool); M_[np.clip(H+sy[:,i],0,2*H),np.clip(H+sx[:,i],0,2*H)]=1; M_=binary_dilation(M_,dk); yy_,xx_=np.where(M_); im=np.where(m[i],0,s1[i]); f=lambda a,b: im[np.clip(yy_+a,0,2*H),np.clip(xx_+b,0,2*H)].max()
+    c_=[]; lm=max(20,H-int(max(abs(yy_-H).max(),abs(xx_-H).max()))-1)
+    while len(c_)<200:
+        a_,b2=rg.integers(-lm,lm+1,2)
+        if np.hypot(a_,b2)>25: c_.append(f(a_,b2))
+    med=np.median(phi[i][phi[i]>0]); rr.append((z[ok[i]]['mjd']-mj0,z[ok[i]]['filt'],f(0,0),(1+(np.array(c_)>=f(0,0)).sum())/201,25-2.5*np.log10(5/np.sqrt(med)),M_.sum()))
+print('single images: day, filter, best S/N in region, p, 5-sigma limit (r scale), region arcsec^2'); [print('  %.2f %s %.1f p=%.2f lim %.1f area %d'%q) for q in rr]

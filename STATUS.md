@@ -1,22 +1,23 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 14:50 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
+Updated 16:22 UTC. **Survey (G5) running on nine machines, follow-up (G6) in parallel.** 107 fast and 107 slow survey fields pooled at 16:07 (`results/pooled.json`), more since.
 
 ## Where things stand
-**The full list with sources is `results/OBJECTS.md` (as of 14:36 UTC): 13 objects followed beyond one sector (6 confirmed from the ground, 6 linked candidates, 1 weaker link), 18 blind finds already reported by others, 27 open one-sector peaks with z >= 8, 34 rejected.** "No match" below means: not in the lists named in each record. It does not mean nobody has found it. **Nothing has been sent to anyone.**
+**The full list with sources is `results/OBJECTS.md` (as of 14:36 UTC; next edition about 18:30).** "No match" below means: not in the lists named in each record. It does not mean nobody has found it. **11 positions of peak 3 were sent to the Minor Planet Center by the owner on 24 December 2026, no answer yet. Nothing else was sent.**
 
 | Object | State |
 |---|---|
 | Peak 3, S23 1-2 (729, 253) | Confirmed: 11 DECam images, 8 nights, 2017 to 2024 (more nights in other archives, session A). a 45.69, e 0.164, i 27.9. Reviewed twice. Final positions ready |
 | S17 1-3 (956, 1607) | Confirmed: single DECam nights and others, S43 on the same orbit. a 33.3, e 0.36, i 38.7, q 21.2: beyond Neptune by semi-major axis, now at 23.5 au |
 | Peak 4, S19 1-4 (72, 1900) | Confirmed by stacked ZTF images only. a 39.2, e 0.10, i 16.8. Reviewed twice |
-| S7 1-3 (1666, 1977) | Confirmed: a 41.6, e 0.13, i 18.5 |
-| S7 1-4 (784, 1742) | Confirmed: a 47.6, e 0.06, i 30.9 |
-| S6 1-4 (960, 1072), a Centaur | Confirmed: a 20.3, e 0.35, i 19.0, q 13.2. Others have measured it too (unlinked tracklets at the MPC) |
+| S7 1-3 (1666, 1977) | Confirmed; reviewed 15:56: stands. Six single nights, four pass the reviewer's rule; brightness jump of 0.86 +- 0.27 mag in one day is not explained. a 41.6, e 0.13, i 18.5 |
+| S7 1-4 (784, 1742) | Confirmed; reviewed 16:05: stands. Three TESS sectors (S7, S34, S61), three DECam nights pass the reviewer's rule. a 47.6, e 0.07, i 30.9 |
+| S6 1-4 (960, 1072), a Centaur | Confirmed, with a caveat of the review: the rule for its two DECam nights came after a first look; the orbit lands on two blind TESS peaks (S6, S33). a 20.3, e 0.35, i 19.0, q 13.2. Others have measured it too (unlinked tracklets at the MPC) |
 | Peak 2, S19 1-2 (848, 803), a Centaur | Linked candidate: three TESS sectors, ZTF sums in two years, no single night. a 27.6, e 0.36, i 31.5, q 17.7. Unlinked tracklets by others exist |
 | S2 1-3 (1545, 1356), z 28.7, a Centaur-type orbit | Linked candidate: S2 blind, S43, then a clean test in S44 passed (S/N 12.5), ZTF 2021 passed. Failed: CFHT August 2019 (no point source to r about 24.5), ZTF 2018 outside September, ZTF 2019. The light seems spread out. a 8.8, e 0.18, i 12.4 |
-| S11 1-4 (973, 1832), z 27 | Linked candidate: S11 and S37 (z 23.4). Backward orbit, i 151, q 16.7 au, e near 1; spread-out source moving as predicted on one DECam night (23 May 2018; three frames opened after the rule was pushed: S/N 13.7, 0 of 2,000 shifted copies as high). July 2018: too shallow, no decision. August 2016: unexplained miss. A second night is needed. Independent review running |
+| S11 1-4 (973, 1832), z 27 | Linked candidate: S11 and S37 (z 23.4), backward orbit, i 151, q 16.7 au, e near 1. **Not seen by TESS in Sectors 100 and 101 (2026) at the brightness expected from the inverse-square law** (review on `fable-s11`, 16:13: not broken, not confirmed). No point source of the TESS brightness on any ground night. A source nine times fainter was there on 23 May 2018, perhaps also on 15 February 2019. A joint test of both 2026 sectors is running here: `results/followup/s11_third_sector.md` |
 | S17 1-4 (1315, 548), S18 1-3 (867, 1973), S1 1-3 (677, 1697), S20 1-1 (1120, 1824) | Weaker, see the list |
+| **N1**: S20 1-2 (738, 732) z 13.1 and S47 1-1 (1367, 617) z 12.0 | Linked at 16:09 by the linking session: a 27.1, e 0.45, i 24.9, q 14.9, a Centaur orbit. No match in the lists read so far. Ground follow-up started here at 16:21 |
 | Peak 1, S19 1-1 (1840, 1507), z 11.2 | One sector only. ZTF does not decide |
 
 The two earlier TESS candidates named in the brief: Candidate-6 found blind in S6 1-3; it is the object SkyDex calls DP2-U001.
@@ -42,7 +43,10 @@ The two earlier TESS candidates named in the brief: Candidate-6 found blind in S
 V assumes V - T = 0.65. For red objects (V - T about 1.2) the limits are about 0.5 mag fainter in V. Earlier gate runs: 22.15 (sparse S23 1-2) and 21.98 (crowded S19 1-2), made with peak lists from just before the last change of the refinement.
 
 ## This machine now
-Second-epoch sectors from the linker's `NEXT-FIELDS.md`, claims in `CLAIMS-LEAD.csv`.
+Sectors 100 1-2 and 101 1-4 for the Sector 11 object, then the report.
+
+## Known objects found blind in the survey (beyond 4.5 au, on the chip 20 days or more)
+Fast range: 80 of 94 down to V 22, 16 of 57 at V 22 to 22.5. Slow range: 166 of 213 down to V 22, 76 of 267 at V 22 to 22.5. The bright misses are listed in `results/checks/known_recovery.json`; Ixion (V 19.4, S39 1-3) is one of them and has not been looked into.
 
 ## Hosts and machine (G0)
 4 vCPU with AVX-512, 15 GB RAM, about 60 GB disk. TESS bucket 124 MB/s. One 30-minute CCD-sector: load 1.7 min, clean 2.5, search both ways 3.5, slow range 2. All hosts in the brief answer except astroarchive.noirlab.edu (resets connections). SkyBoT (ssp.imcce.fr, vo.imcce.fr) now refuses this machine with 403, so it is not used any more. MPChecker refuses requests from outside its form.

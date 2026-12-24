@@ -1,0 +1,4 @@
+loaded 34 failed [] 21 s
+distinct tracks 7485
+ON S/N 5.91 offset arcsec E,N 5 -5 mag 22.04 5 sigma limit 22.22 OFF regions 168 max 7.17 median 5.86 p 0.4556213017751479
+images used 34 single-image S/N [3.  3.  2.5 2.5 2.5 2.2 2.2 2.2] halves [np.float32(4.08), np.float32(4.28), np.float32(3.77), np.float32(4.56)]

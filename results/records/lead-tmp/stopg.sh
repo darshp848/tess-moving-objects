@@ -1,0 +1,1 @@
+for p in $(pgrep -f /tmp/gate3.sh); do c=$(pgrep -P $p); kill $p; for q in $c; do g=$(pgrep -P $q); gg=$(for z in $g; do pgrep -P $z; done); kill $q $g $gg 2>/dev/null; done; done; sleep 2; ps -eo pid,args | grep -E "spawn_main|from search import" | grep -v grep | cut -c1-80

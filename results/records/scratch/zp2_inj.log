@@ -1,0 +1,12 @@
+{'epoch': 58828.0194, 'a': 155.8554, 'e': 0.8826, 'i': 27.0038, 'node': 314.283, 'peri': 121.3464, 'M': 359.8424}
+Counter({'ztf': 15})
+ztf 15 Counter({'zr': 9, 'zg': 6}) spread 95% arcsec [7.0, 33.1] mjd [-8.8, 2.0, 2.1, 2.2, 3.1, 5.1, 5.1, 5.1, 6.1, 8.3, 9.1, 9.1, 10.1, 18.1, 18.1]
+pad 99
+loaded 15 failed [] 27 s
+distinct tracks 7249
+ON S/N 6.21 offset arcsec E,N -4 1 mag 21.62 5 sigma limit 21.86 OFF regions 168 max 7.25 median 5.22 p 0.029585798816568046
+images used 15 single-image S/N [3.5 3.3 3.3 2.5 2.5 1.8 1.8 1.1] halves [np.float32(4.2), np.float32(4.67), np.float32(5.18), np.float32(3.56)]
+injected r 21.3 n 38 median best S/N 8.4 share with p<0.01 0.82
+injected r 21.6 n 40 median best S/N 6.6 share with p<0.01 0.32
+injected r 21.9 n 39 median best S/N 5.9 share with p<0.01 0.05
+injected r 22.2 n 39 median best S/N 5.5 share with p<0.01 0.0

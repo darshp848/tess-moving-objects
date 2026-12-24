@@ -1,0 +1,50 @@
+integrating 1507654 orbits to sectors 66-78
+  939571/1507654 orbits, 30 s
+  integration took 46 s
+  20748 coarse, 4980 near the chip, 17 go to Horizons, 50 s
+  Horizons done, 51 s
+  own orbit minus JPL, px: median 0.009, 90% 2.567, over 1 px: [('2004 UE10', 2.8), ('2003 UF292', 119.3), ('2015 AB309', 2.4)]
+  3469 objects, 1.08 MB, 53 s: /home/user/tess-moving-objects/known/s0073_c1_ccd3.json
+known asteroids masked: 591
+clean slow row 0 19s
+clean slow row 128 19s
+clean slow row 256 19s
+clean slow row 384 19s
+clean slow row 512 27s
+clean slow row 640 27s
+clean slow row 768 27s
+clean slow row 896 27s
+clean slow row 1024 37s
+clean slow row 1152 37s
+clean slow row 1280 37s
+clean slow row 1408 37s
+clean slow row 1536 46s
+clean slow row 1664 46s
+clean slow row 1792 46s
+clean slow row 1920 46s
+4s search slow tiles 4/64 top {1: 11.1, -1: 12.9}
+5s search slow tiles 8/64 top {1: 6.4, -1: 6.3}
+6s search slow tiles 12/64 top {1: 10.1, -1: 10.9}
+8s search slow tiles 16/64 top {1: 6.3, -1: 0}
+9s search slow tiles 20/64 top {1: 0, -1: 6.0}
+10s search slow tiles 24/64 top {1: 0, -1: 5.5}
+12s search slow tiles 28/64 top {1: 7.6, -1: 6.7}
+13s search slow tiles 32/64 top {1: 7.1, -1: 6.2}
+15s search slow tiles 36/64 top {1: 6.6, -1: 6.9}
+16s search slow tiles 40/64 top {1: 7.9, -1: 9.4}
+17s search slow tiles 44/64 top {1: 5.8, -1: 7.2}
+19s search slow tiles 48/64 top {1: 0, -1: 7.4}
+20s search slow tiles 52/64 top {1: 6.8, -1: 6.0}
+21s search slow tiles 56/64 top {1: 8.5, -1: 5.8}
+22s search slow tiles 60/64 top {1: 6.8, -1: 7.0}
+23s search slow tiles 64/64 top {1: 9.0, -1: 9.9}
+FIELD s0073_1_3 fwd {'6.5': 12, '6.75': 9, '7': 5, '7.25': 4, '7.5': 4, '7.75': 3, '8': 3, '9': 2} rev {'6.5': 12, '6.75': 8, '7': 4, '7.25': 2, '7.5': 1, '7.75': 1, '8': 0, '9': 0} depth S/N(20.5) None time {'load': 0, 'clean': 46, 'search': 24, 'depth': 0}
+  PEAK z 12.3 x 1516.1 y 1435.6 v -2.72 -0.06 V 21.7 shape 0.75 [{'name': '2010 WD81', 'V': 21.16, 'sep': 0.1}]
+  PEAK z 11.5 x 1027.2 y 749.5 v -3.26 0.17 V 21.8 shape 0.77 [{'name': '(470443) 2007 XV50', 'V': 21.38, 'sep': 0.2}]
+  PEAK z 8.5 x 1917.7 y 1536.9 v -4.09 -0.07 V 22.3 shape 0.87 []
+  PEAK z 7.6 x 1352.8 y 1649.6 v -3.39 -0.07 V 22.2 shape 0.84 [{'name': '2019 BX15', 'V': 22.21, 'sep': 0.3}]
+  KNOWN {'name': '2010 WD81', 'V': 21.16, 'rate': 2.7, 'r': 56.266, 'x': 1516.2, 'y': 1435.3, 'on_chip': [3285.79, 3312.79], 'z': 12.318117980088}
+  KNOWN {'name': '(470443) 2007 XV50', 'V': 21.38, 'rate': 3.26, 'r': 47.146, 'x': 1027.5, 'y': 749.6, 'on_chip': [3285.79, 3312.79], 'z': 11.54515811667869}
+  KNOWN {'name': '2018 PO175', 'V': 21.96, 'rate': 3.74, 'r': 39.936, 'x': 796.4, 'y': 1666.0, 'on_chip': [3285.79, 3312.79], 'z': None}
+  KNOWN {'name': '2019 BX15', 'V': 22.21, 'rate': 3.39, 'r': 44.088, 'x': 1352.9, 'y': 1649.5, 'on_chip': [3285.79, 3312.79], 'z': 7.633578389416266}
+  KNOWN {'name': '2015 AB309', 'V': 22.27, 'rate': 4.77, 'r': 30.486, 'x': 1292.6, 'y': 791.9, 'on_chip': [3285.79, 3312.79], 'z': None}

@@ -1,0 +1,10 @@
+{'epoch': 58940.7645, 'a': 231.892, 'e': 0.8318, 'i': 27.8944, 'node': 101.5392, 'peri': 70.577, 'M': 0.8126}
+Counter({'ztf': 128})
+ztf 128 Counter({'zg': 59, 'zr': 59, 'zi': 10}) spread 95% arcsec [8.0, 111.7] mjd [-42.6, -42.5, -41.5, -39.6, -37.6, -37.5, -35.7, -34.5, -31.7, -28.5, -27.5, -25.6, -4.7, -1.7, 0.4, 2.4, 3.5, 13.3, 14.3, 14.4, 31.3, 39.3]
+pad 137
+loaded 126 failed [('HTTPError: 404 Client Error: Not Found for url: https://irsa.ipac.caltech.edu/ib', 2)] 50 s
+zero level, S/N units per image: median 0.017 range -0.06 1.28
+phi median, S/N of 1 unit: share of total weight in top 5 images [0.22 0.22 0.19 0.03 0.03] nm range 0.03 0.82 1.0
+per-image map: 99.9 pct [ 1.35  3.19 25.91]
+distinct tracks 7698
+single random tracks: mean -0.1 sd 3.48 max 11.66

@@ -1,0 +1,1 @@
+Thu Dec 24 11:26:51 UTC 2026 rule for ZTF runs of peaks 1, 2, 4 on IRSA lists, fixed before: +-16 and +-32 d, p<0.01 in one; image cuts as in search/followup.py

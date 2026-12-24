@@ -1,0 +1,45 @@
+headers 0/416, 7 s
+headers 50/416, 16 s
+headers 100/416, 23 s
+headers 150/416, 35 s
+headers 200/416, 44 s
+headers 250/416, 53 s
+headers 300/416, 62 s
+headers 350/416, 71 s
+headers 400/416, 80 s
+integrating 1507654 orbits to sectors 1-13
+  321075/1507654 orbits, 30 s
+  809523/1507654 orbits, 60 s
+  1315379/1507654 orbits, 90 s
+  integration took 103 s
+sector 1 done, 188 s
+sector 2 done, 189 s
+sector 3 done, 190 s
+sector 4 done, 191 s
+sector 5 done, 192 s
+sector 6 done, 192 s
+sector 7 done, 193 s
+sector 8 done, 194 s
+sector 9 done, 195 s
+sector 10 done, 196 s
+sector 11 done, 197 s
+sector 12 done, 198 s
+sector 13 done, 199 s
+sector 14 done, 200 s
+sector 15 done, 200 s
+sector 16 done, 201 s
+sector 17 done, 202 s
+sector 18 done, 203 s
+sector 19 done, 203 s
+sector 20 done, 204 s
+sector 21 done, 205 s
+sector 22 done, 206 s
+sector 23 done, 207 s
+sector 24 done, 208 s
+sector 25 done, 208 s
+sector 26 done, 209 s
+416 rows /home/user/tess-moving-objects/FIELDS_ALL.csv
+
+real	3m31.696s
+user	1m56.627s
+sys	0m6.368s

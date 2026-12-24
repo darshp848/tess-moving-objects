@@ -1,0 +1,44 @@
+170316_070319 630796-N5 194.7307134 24.7093873 n=38/45 rms 0.004 0.005 tie 0.008 0.008 chi2r 0.13 0.26
+    deg 3 R 5000 n 38 minus v2 E +0.012 N +0.021 tie 0.008 colour E -0.000 N -0.005 per mag; mean colour 1.57
+    deg 2 R 2200 n 25 minus v2 E +0.010 N +0.018 tie 0.007 colour E +0.000 N -0.001 per mag; mean colour 1.41
+    deg 1 R 1400 n 19 minus v2 E +0.019 N +0.015 tie 0.008 colour E +0.007 N -0.011 per mag; mean colour 1.43
+170329_051349 634867-N6 194.4789014 24.8280346 n=51/58 rms 0.007 0.011 tie 0.008 0.008 chi2r 0.24 0.69
+    deg 3 R 5000 n 51 minus v2 E -0.022 N -0.031 tie 0.008 colour E -0.006 N -0.063 per mag; mean colour 1.39
+    deg 2 R 2200 n 28 minus v2 E -0.005 N -0.008 tie 0.009 colour E -0.008 N -0.058 per mag; mean colour 1.36
+    deg 1 R 1400 n 17 minus v2 E -0.014 N -0.037 tie 0.009 colour E -0.007 N -0.046 per mag; mean colour 1.45
+170329_051504 634868-N6 194.4788057 24.8280307 n=59/59 rms 0.008 0.013 tie 0.006 0.007 chi2r 0.45 1.17
+    deg 3 R 5000 n 59 minus v2 E -0.020 N -0.008 tie 0.006 colour E -0.002 N -0.023 per mag; mean colour 1.43
+    deg 2 R 2200 n 30 minus v2 E -0.012 N -0.009 tie 0.006 colour E -0.007 N -0.019 per mag; mean colour 1.39
+    deg 1 R 1400 n 18 minus v2 E -0.016 N -0.023 tie 0.011 colour E -0.006 N -0.009 per mag; mean colour 1.49
+170522_013310 650116-S3 193.5107269 24.9319494 n=52/55 rms 0.008 0.012 tie 0.005 0.005 chi2r 0.29 0.85
+    deg 3 R 5000 n 52 minus v2 E +0.002 N -0.006 tie 0.005 colour E -0.001 N -0.054 per mag; mean colour 1.50
+    deg 2 R 2200 n 37 minus v2 E +0.005 N -0.001 tie 0.006 colour E -0.002 N -0.059 per mag; mean colour 1.44
+    deg 1 R 1400 n 26 minus v2 E +0.032 N +0.012 tie 0.006 colour E -0.011 N -0.057 per mag; mean colour 1.52
+180214_080406 721226-S4 196.5537443 23.8041655 n=66/68 rms 0.007 0.011 tie 0.006 0.006 chi2r 0.33 0.99
+    deg 3 R 5000 n 66 minus v2 E -0.015 N -0.040 tie 0.006 colour E -0.001 N -0.018 per mag; mean colour 1.69
+    deg 2 R 2200 n 37 minus v2 E -0.013 N -0.035 tie 0.005 colour E -0.001 N -0.019 per mag; mean colour 1.69
+    deg 1 R 1400 n 24 minus v2 E -0.007 N -0.043 tie 0.005 colour E -0.002 N -0.018 per mag; mean colour 1.59
+180314_062626 730194-S14 196.1403815 24.1435267 n=60/61 rms 0.008 0.009 tie 0.007 0.007 chi2r 0.40 0.56
+    deg 3 R 5000 n 60 minus v2 E -0.050 N -0.030 tie 0.007 colour E +0.001 N -0.015 per mag; mean colour 1.54
+    deg 2 R 2200 n 51 minus v2 E -0.062 N +0.003 tie 0.011 colour E +0.001 N -0.017 per mag; mean colour 1.53
+    deg 1 R 1400 n 23 minus v2 E -0.046 N +0.003 tie 0.009 colour E +0.011 N -0.007 per mag; mean colour 1.66
+180314_062753 730195-S14 196.1403154 24.1435144 n=58/59 rms 0.009 0.014 tie 0.008 0.008 chi2r 0.37 0.90
+    deg 3 R 5000 n 58 minus v2 E -0.058 N +0.017 tie 0.008 colour E +0.014 N -0.063 per mag; mean colour 1.53
+    deg 2 R 2200 n 51 minus v2 E -0.082 N +0.042 tie 0.010 colour E +0.014 N -0.065 per mag; mean colour 1.56
+    deg 1 R 1400 n 21 minus v2 E -0.071 N +0.063 tie 0.010 colour E +0.029 N -0.051 per mag; mean colour 1.62
+210220_090216 966793-N21 200.5376825 22.1665856 n=64/68 rms 0.009 0.006 tie 0.004 0.004 chi2r 0.54 0.33
+    deg 3 R 5000 n 64 minus v2 E -0.029 N -0.030 tie 0.004 colour E +0.001 N -0.010 per mag; mean colour 1.57
+    deg 2 R 2200 n 57 minus v2 E -0.032 N -0.033 tie 0.003 colour E +0.001 N -0.009 per mag; mean colour 1.61
+    deg 1 R 1400 n 44 minus v2 E +0.011 N +0.014 tie 0.007 colour E -0.000 N -0.013 per mag; mean colour 1.66
+210601_010217 1003721-N18 198.8009264 22.6974068 n=67/70 rms 0.009 0.008 tie 0.005 0.005 chi2r 0.55 0.48
+    deg 3 R 5000 n 67 minus v2 E -0.014 N -0.025 tie 0.005 colour E +0.001 N -0.006 per mag; mean colour 1.50
+    deg 2 R 2200 n 45 minus v2 E -0.015 N -0.019 tie 0.004 colour E +0.000 N -0.008 per mag; mean colour 1.42
+    deg 1 R 1400 n 29 minus v2 E -0.027 N -0.015 tie 0.006 colour E -0.000 N -0.008 per mag; mean colour 1.55
+210601_010557 1003722-S3 198.8008917 22.6973801 n=58/60 rms 0.009 0.011 tie 0.007 0.007 chi2r 0.60 0.90
+    deg 3 R 5000 n 58 minus v2 E -0.005 N -0.020 tie 0.007 colour E -0.005 N -0.012 per mag; mean colour 1.60
+    deg 2 R 2200 n 48 minus v2 E +0.001 N -0.018 tie 0.006 colour E -0.006 N -0.011 per mag; mean colour 1.57
+    deg 1 R 1400 n 28 minus v2 E +0.034 N -0.026 tie 0.013 colour E +0.001 N -0.010 per mag; mean colour 1.60
+240401_041621 1285454-N21 203.9334245 20.7709552 n=72/74 rms 0.011 0.008 tie 0.008 0.008 chi2r 0.82 0.38
+    deg 3 R 5000 n 72 minus v2 E -0.039 N -0.057 tie 0.008 colour E -0.004 N -0.007 per mag; mean colour 1.62
+    deg 2 R 2200 n 51 minus v2 E -0.033 N -0.055 tie 0.007 colour E -0.005 N -0.006 per mag; mean colour 1.63
+    deg 1 R 1400 n 24 minus v2 E +0.002 N -0.070 tie 0.012 colour E -0.013 N -0.002 per mag; mean colour 1.78

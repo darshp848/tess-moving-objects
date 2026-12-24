@@ -1,0 +1,4 @@
+from env import *
+h,S=pickle.load(open(SC/sys.argv[1],'rb')); b=S['best']; el=S['el']; pc=lambda v:[round(float(x),5) for x in np.percentile(v,[2.5,16,50,84,97.5])]
+d=dict(note='private, interim; epoch = time the light left the object; errors are formal unless said',status='linked candidate (S11 + S37), see s11peak.md',fit=sys.argv[2],epoch_jd_tdb=float(b['jd'][0]),barycentric_icrf_state_au_auday=b['bary'][0].tolist(),heliocentric_icrf_state=b['helio'][0].tolist(),best={k:round(float(v[0]),6) for k,v in el.items()} and {k:round(float(v[0]),6) for k,v in b['el'].items()},percentiles_2_16_50_84_97={k:pc(v) for k,v in el.items()},tess_z=S['summary']['z_best'],hits=dict(S11=h,S37=json.load(open(SC/'hit37.json'))))
+json.dump(d,open('/home/user/tess-moving-objects/results/followup/s11peak_orbit.json','w'),indent=1,default=float); print(d['best'],d['epoch_jd_tdb'])

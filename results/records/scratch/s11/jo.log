@@ -1,0 +1,9 @@
+{'x': 375.4512082224459, 'y': 1525.480365886318, 'vx': -12.219086294046303, 'vy': -0.9915392069226752, 'delta': 17.841565479862314, 'va': -0.005515917766419498, 'vb': 0.0004435862884573728, 'z': 23.41754359209613, 'seg': [4.58, 7.27, 10.12, 9.06, 4.5, 10.38, 10.16, 8.71]}
+  46 of 204800 single-sector orbits pass within 4 px of the other peaks, 9 s
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/s11/jo.py", line 7, in <module>
+    S=joint.posterior([F1,F2],[h1,h2],S1,steps=700); pickle.dump((h1,S),open(SC/'orbit_j.pkl','wb')); print(json.dumps(S['summary'])); b=S['best']; print({k:round(float(v[0]),4) for k,v in b['el'].items()},b['jd'])
+  File "/home/user/tess-moving-objects/search/joint.py", line 52, in posterior
+    if len(P) < walkers: raise ValueError('too few starting orbits')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: too few starting orbits

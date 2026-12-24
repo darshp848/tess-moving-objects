@@ -1,0 +1,9 @@
+all bins 536 centre 0.112 shifted sd 0.012 S/N 9.8 highest shifted 2.6
+orbit1 bins 261 centre 0.138 shifted sd 0.018 S/N 8.1 highest shifted 2.5
+orbit2 bins 275 centre 0.082 shifted sd 0.022 S/N 3.3 highest shifted 1.8
+quiet bins 352 centre 0.111 shifted sd 0.01 S/N 12.2 highest shifted 3.1
+1596.8-1603.3 bins 108 centre 0.164 shifted sd 0.056 S/N 3.8 highest shifted 2.6
+1603.3-1607.8 bins 108 centre 0.114 shifted sd 0.013 S/N 9.0 highest shifted 2.0
+1607.8-1615.0 bins 108 centre 0.225 shifted sd 0.064 S/N 3.1 highest shifted 3.6
+1615.0-1619.4 bins 108 centre -0.024 shifted sd 0.043 S/N -0.1 highest shifted 1.4
+1619.4-1623.9 bins 108 centre 0.115 shifted sd 0.014 S/N 7.5 highest shifted 2.3

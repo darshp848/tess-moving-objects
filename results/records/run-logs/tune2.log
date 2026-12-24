@@ -1,0 +1,3 @@
+s0019_1_2 base                         n 74 S/N quartiles [28.39 33.6  36.57] mean 32.30 noise 0.77 tail>5 0.0000 36s
+s0019_1_2 npc=0                        n 74 S/N quartiles [21.27 24.19 25.94] mean 23.21 noise 1.13 tail>5 0.0088 31s
+s0019_1_2 knot=.7                      n 74 S/N quartiles [27.15 34.54 38.79] mean 32.84 noise 0.64 tail>5 0.0000 36s

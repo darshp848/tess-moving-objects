@@ -1,0 +1,96 @@
+8s frames 12/1238
+17s frames 108/1238
+26s frames 204/1238
+36s frames 300/1238
+45s frames 396/1238
+54s frames 492/1238
+62s frames 588/1238
+71s frames 683/1238
+81s frames 779/1238
+91s frames 875/1238
+100s frames 971/1238
+109s frames 1067/1238
+119s frames 1163/1238
+loaded s0023_1_4 620 bins 127s
+  27743 coarse, 6413 near the chip, 39 go to Horizons, 5 s
+  Horizons done, 7 s
+  own orbit minus JPL, px: median 0.003, 90% 0.019, over 1 px: [('2004 DK64', 2.2), ('2013 TR264', 260.4)]
+  4254 objects, 1.21 MB, 9 s: /home/user/tess-moving-objects/known/s0023_c1_ccd4.json
+known asteroids masked: 637
+clean fast row 0 52s
+clean fast row 128 69s
+clean fast row 256 69s
+clean fast row 384 70s
+clean fast row 512 111s
+clean fast row 640 124s
+clean fast row 768 124s
+clean fast row 896 124s
+clean fast row 1024 149s
+clean fast row 1152 171s
+clean fast row 1280 176s
+clean fast row 1408 177s
+clean fast row 1536 199s
+clean fast row 1664 220s
+clean fast row 1792 223s
+clean fast row 1920 223s
+17s search fast tiles 4/64 top {1: 0, -1: 7.2}
+33s search fast tiles 8/64 top {1: 10.4, -1: 7.5}
+50s search fast tiles 12/64 top {1: 158.8, -1: 7.7}
+65s search fast tiles 16/64 top {1: 6.5, -1: 7.1}
+81s search fast tiles 20/64 top {1: 7.2, -1: 6.8}
+96s search fast tiles 24/64 top {1: 7.1, -1: 6.9}
+111s search fast tiles 28/64 top {1: 7.6, -1: 7.7}
+126s search fast tiles 32/64 top {1: 6.8, -1: 6.2}
+142s search fast tiles 36/64 top {1: 6.5, -1: 7.5}
+157s search fast tiles 40/64 top {1: 7.3, -1: 7.6}
+175s search fast tiles 44/64 top {1: 7.3, -1: 7.1}
+194s search fast tiles 48/64 top {1: 6.2, -1: 7.1}
+214s search fast tiles 52/64 top {1: 10.7, -1: 6.2}
+231s search fast tiles 56/64 top {1: 6.5, -1: 7.7}
+249s search fast tiles 60/64 top {1: 5.5, -1: 6.2}
+265s search fast tiles 64/64 top {1: 6.5, -1: 6.4}
+FIELD s0023_1_4 fwd {'6.5': 49, '6.75': 13, '7': 8, '7.25': 3, '7.5': 0, '7.75': 0, '8': 0, '9': 0} rev {'6.5': 63, '6.75': 34, '7': 12, '7.25': 5, '7.5': 3, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [25.58, 28.13, 30.84, 32.99, 35.29] time {'load': 127, 'clean': 223, 'search': 266, 'depth': 95}
+  KNOWN {'name': '(471149) 2010 FB49', 'V': 21.6, 'rate': 5.91, 'r': 26.213, 'x': 1643.1, 'y': 335.1, 'on_chip': [1928.1, 1955.1], 'z': 11.594024801768825}
+  KNOWN {'name': '(696315) Petraios', 'V': 22.01, 'rate': 7.14, 'r': 18.803, 'x': 587.8, 'y': 1536.6, 'on_chip': [1928.1, 1955.1], 'z': 10.718012890931929}
+known asteroids masked: 637
+clean slow row 0 15s
+clean slow row 128 15s
+clean slow row 256 15s
+clean slow row 384 15s
+clean slow row 512 28s
+clean slow row 640 28s
+clean slow row 768 28s
+clean slow row 896 29s
+clean slow row 1024 40s
+clean slow row 1152 41s
+clean slow row 1280 42s
+clean slow row 1408 42s
+clean slow row 1536 54s
+clean slow row 1664 54s
+clean slow row 1792 55s
+clean slow row 1920 56s
+4s search slow tiles 4/64 top {1: 7.5, -1: 8.5}
+5s search slow tiles 8/64 top {1: 6.8, -1: 6.7}
+7s search slow tiles 12/64 top {1: 0, -1: 0}
+9s search slow tiles 16/64 top {1: 12.4, -1: 7.1}
+11s search slow tiles 20/64 top {1: 7.2, -1: 7.3}
+14s search slow tiles 24/64 top {1: 7.9, -1: 7.6}
+15s search slow tiles 28/64 top {1: 0, -1: 6.7}
+17s search slow tiles 32/64 top {1: 6.7, -1: 7.1}
+19s search slow tiles 36/64 top {1: 0, -1: 0}
+22s search slow tiles 40/64 top {1: 7.3, -1: 9.1}
+23s search slow tiles 44/64 top {1: 0, -1: 0}
+26s search slow tiles 48/64 top {1: 5.5, -1: 0}
+28s search slow tiles 52/64 top {1: 6.4, -1: 6.9}
+29s search slow tiles 56/64 top {1: 10.6, -1: 7.9}
+32s search slow tiles 60/64 top {1: 7.7, -1: 7.6}
+33s search slow tiles 64/64 top {1: 8.4, -1: 6.7}
+FIELD s0023_1_4 fwd {'6.5': 7, '6.75': 2, '7': 2, '7.25': 2, '7.5': 1, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 8, '6.75': 6, '7': 1, '7.25': 1, '7.5': 1, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [9.44, 13.96, 20.35, 24.79, 28.97] time {'load': 0, 'clean': 56, 'search': 34, 'depth': 58}
+  PEAK z 12.4 x 1643.7 y 335.4 v -5.90 0.66 V 21.6 shape 0.95 [{'name': '(471149) 2010 FB49', 'V': 21.6, 'sep': 0.2}]
+  KNOWN {'name': '(471149) 2010 FB49', 'V': 21.6, 'rate': 5.91, 'r': 26.213, 'x': 1643.1, 'y': 335.1, 'on_chip': [1928.1, 1955.1], 'z': 12.373839121523776}
+  KNOWN {'name': '(523778) 2014 YK50', 'V': 21.76, 'rate': 3.69, 'r': 39.029, 'x': 236.5, 'y': 357.7, 'on_chip': [1928.1, 1955.1], 'z': None}
+  KNOWN {'name': '2026 DF65', 'V': 21.81, 'rate': 3.52, 'r': 39.917, 'x': 812.1, 'y': 1646.2, 'on_chip': [1928.1, 1955.1], 'z': None}
+  KNOWN {'name': '(690420) 2014 FC72', 'V': 21.87, 'rate': 2.96, 'r': 51.704, 'x': 1798.6, 'y': 1452.2, 'on_chip': [1928.1, 1955.1], 'z': None}
+  KNOWN {'name': '(692887) 2015 BP518', 'V': 22.36, 'rate': 3.46, 'r': 42.373, 'x': 668.2, 'y': 796.4, 'on_chip': [1928.1, 1955.1], 'z': 6.635559246215382}
+  KNOWN {'name': '2009 DJ143', 'V': 22.42, 'rate': 3.77, 'r': 38.227, 'x': 1827.3, 'y': 1804.9, 'on_chip': [1928.1, 1955.1], 'z': None}
+  KNOWN {'name': '(555757) 2014 DM143', 'V': 22.48, 'rate': 3.15, 'r': 47.829, 'x': 863.6, 'y': 446.1, 'on_chip': [1928.1, 1955.1], 'z': None}

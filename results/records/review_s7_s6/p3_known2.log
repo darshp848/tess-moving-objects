@@ -1,0 +1,33 @@
+== A. elements. heliocentric at my epoch: {'a': 20.2758, 'e': 0.3483, 'i': 18.9561, 'node': 122.2811, 'peri': 0.1944, 'M': 342.8203, 'q': 13.2132, 'r': 13.9224}
+   barycentric at JD 2460000.5 (frame of Han et al. 2026): {'a': 20.3747, 'e': 0.3507, 'i': 18.9389, 'node': 122.302, 'peri': 359.8741, 'M': 359.3955, 'q': 13.2286, 'r': 13.2295}
+   nearest Han TNOs (score, name, a e i q r): [(np.float64(46.9), 'TNO-11', (39.01, 0.364, 21.64, 24.81, 25.0)), (np.float64(50.7), 'TNO-9', (39.22, 0.239, 16.7, 29.83, 31.2))]
+   Han candidates with i within 1.5 deg: [('Cand-1', 18.6, 34.6)]  (my r at 2460000.5: 13.2 au)
+== B. supp.json (30731 reported orbits, file of 24 Dec 10:14): di<1.0, da<8%, de<0.08 -> 1
+     ('2003 QC112', '2003 QC112', 20.56400074973956, 0.2751632844445139, 18.24571522853027, 158.7001586811552, 21.48879126282556, 'JPL only')  dnode 36.4
+   gct-archive-407-tnos.csv: 509 rows; di<1.5 and da<12%: []
+   sky-hunt-itf-links-2026-12.csv: 186 rows; di<1.5 and da<12%: []
+   Table_S1_catalogue.csv: 2230 rows; di<1.5 and da<12%: []
+== C. SkyDex clone, 15046 text files scanned for a line with my a (+-0.25), e (+-0.02) and i (+-0.12): 228
+     ('5xmm-j231833-cv-candidate.md', 'Propagating Gaia DR4 `6550179890699442816` (`G = 19.87`, `BP-RP = +0.163`, `d = 421 +61/-47 pc`, `M_G = 11.75`, `RUWE = 0.994`) from J2017.5 to the 2022.93 XMM epoch (`pmRA = +22.50`, `pmDec = -21.51 ')
+     ('tess-galah-ucac4-301-056063-roap.md', '- **Localization & Unresolved Companion Caveat (`Hunt ID: B · E1 · [OBJ]`):** Signed-quadrature FFI centroids lie `1.45"` (S99) and `1.87"` (S35) from the target WCS position, and WCS-vector injection')
+     ('orthogon-ch26-hst-jwst-halo-discoveries.md', '8-band T_BB=5480 K, H_F115W=18.47, d~0.33–0.52 kpc, p_global_emp=6.21e-67; (5) ORTHOGON-UCD-CW1 (COSMOS-Web, 19.07 yr, F115W=23.75 AB, uncataloged in SIMBAD): Galactic Halo Ultracool L-Dwarf, mu=31.29')
+     ('four-compact-triples-gaia-dr4-tess-timing.md', 'points: [[0.0688, 10.65, 2.6], [0.0824, 10.5, 1.87], [0.0959, 13.71, 1.87], [0.1096, 15.86, 2.35], [0.1231, 15.9, 2.35], [0.1639, 16.21, 2.6], [0.1775, 16.83, 2.1], [0.1911, 18.98, 2.1], [0.2047, 19.0')
+     ('euclid-dr1-qso-covar-crn-3-lensed-quasars.md', '| `W5G018` C1 / C2 | MegaCam / HSC / PS1 | `19.62 / 23.10` | `19.68 / 22.62` | `19.43 / 21.94` | `19.00 / 21.44` | `19.06 / 21.55` | `19.33 / 21.82` | `19.03 / 20.92` | `18.97 / 20.73` | `18.76 / 20.4')
+     ('assets/roman-deep-fields-wide-cpm-pair-candidates/tables.txt', '1062,58.3701,-49.5915,21.1586,1.5176,0.334,1.509,0.4126,2.1117,0.0634,6.0809,7.9486,4.5939,7.6458,20.5488,18.1114,19.0138,16.4491,2')
+     ('assets/roman-deep-fields-wide-cpm-pair-candidates/tables.txt', '1084,265.962,73.5304,136.7333,0.2586,0.3353,1.0515,0.3204,0.8224,0.1045,0.0223,-8.9233,0.1026,-8.6774,20.3081,18.9088,18.434,17.6723,2')
+     ('assets/roman-deep-fields-wide-cpm-pair-candidates/tables.txt', '1084,261.658,73.1294,140.2594,0.5604,0.3441,0.7374,0.2261,0.8992,0.2971,2.2399,-7.8553,2.1262,-8.4041,19.8779,20.2442,18.131,18.868,0')
+== D. MPC orbit file MPCORB_new.DAT.gz (24 Dec 15:02 UTC): 10444 orbits with a > 5.5 au
+   by elements (di<1, da<8%, de<0.08, dnode<8): 0
+   my orbit run to the date of each orbit's last observation (9816 orbits, 2010 to 2026): nearest
+     1.539 deg  2021 DK18              a 860.95 e 0.948 i 15.39 last 20240308 arc 2020-2024 obs 18
+     1.639 deg  2022 CT7               a 10.53 e 0.783 i 79.32 last 20220328 arc 80 days obs 48
+     2.115 deg  2000 SR331             a 56.06 e 0.444 i 4.26 last 20211201 arc 2000-2021 obs 26
+     2.257 deg  (535229) 2014 YG50     a 39.67 e 0.200 i 19.02 last 20230220 arc 2011-2023 obs 64
+     2.589 deg  2001 XU254             a 43.69 e 0.081 i 6.50 last 20241231 arc 2001-2024 obs 33
+   of these, objects last seen in 2026 with one-year or shorter arcs: 1942; nearest [(np.float64(6.14), '2026 EP176', '90 days'), (np.float64(7.53), '2026 EF139', '55 days'), (np.float64(8.14), '2026 EM176', '52 days'), (np.float64(8.28), '2026 EG139', '94 days')]
+== E. MPC isolated tracklet file (24 Dec 15:31 UTC): 7556719 observations since 2010; within 90 arcsec of my geocentric path: 4
+       0.2"       C1M76NP 1C2025 12 19.46467510 09 44.780+19 20 44.84         22.06GV     V00
+       0.2"       C1M76NP 1C2025 12 19.47028810 09 44.766+19 20 45.28         22.02GV     V00
+       0.1"       C1M76NP 1C2025 12 19.47587610 09 44.748+19 20 45.92         22.10GV     V00
+       0.1"       C1M76NP 1C2025 12 19.48146110 09 44.737+19 20 46.14         22.14GV     V00
+== F. JPL sb_ident (geocentre 500, half width 0.25 deg, two-pass)

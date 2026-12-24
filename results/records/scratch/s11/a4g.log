@@ -1,0 +1,9 @@
+set A FWHM 5: frames 2 S/N 8.9 A 0.57 p 0.0380 control median 2.7 99% 12.9
+set A FWHM 10: frames 2 S/N 10.2 A 1.68 p 0.0220 control median 2.3 99% 10.9
+set B FWHM 5: frames 9 S/N 13.6 A 0.45 p 0.0150 control median 4.4 99% 13.7
+set B FWHM 10: frames 9 S/N 9.6 A 0.73 p 0.1409 control median 4.3 99% 15.8
+set C FWHM 5: frames 7 S/N 5.3 A 0.28 p 0.2118 control median 4.3 99% 6.9
+set C FWHM 10: frames 7 S/N 4.4 A 0.75 p 0.2587 control median 3.5 99% 6.0
+set D FWHM 5: frames 1 S/N 6.1 A 0.53 p 0.0390 control median 1.7 99% 14.5
+set D FWHM 10: frames 1 S/N 6.2 A 1.23 p 0.0470 control median 1.4 99% 12.1
+orbit_g2.pkl smallest p of the 8 tests 0.015 ; share of shifted trials whose smallest p is as low: 0.0829

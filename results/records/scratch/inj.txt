@@ -1,0 +1,12 @@
+# injections at off places, along random allowed orbits
+rg=np.random.default_rng(9); q0=REG+3; sig=1.2; 
+for mag in (21.3,21.6,21.9,22.2):
+    F=10**(.4*(25-mag)); res=[]
+    for trial in range(40):
+        a_,b2=rg.integers(-(INN-q0-2),INN-q0-1,2)
+        if np.hypot(a_,b2)<25: continue
+        t_=rg.integers(len(U)); dy_,dx_=rg.uniform(-5,5,2); w_=q0+pad; H=s1.shape[1]//2
+        ys=slice(H+a_-w_,H+a_+w_+1); xs=slice(H+b2-w_,H+b2+w_+1); Ps=psi[:,ys,xs].copy(); Ph=phi[:,ys,xs].copy(); gy,gx=np.mgrid[-w_:w_+1,-w_:w_+1]
+        for i in range(n): Ps[i]+=F*Ph[i]*np.exp(-((gy-dy_-sy[t_,i])**2+(gx-dx_-sx[t_,i])**2)/(2*sig**2)).astype('f4')
+        sn_,_=Z.stack(np.ascontiguousarray(Ps),np.ascontiguousarray(Ph),sx,sy,pad); k=sn_.shape[0]//2; v=np.where(dk,sn_[k-REG:k+REG+1,k-REG:k+REG+1],-99).max(); res.append(v)
+    res=np.array(res); print('injected r',mag,'n',len(res),'median best S/N',np.median(res).round(1),'share with p<0.01',np.mean([(1+(off>=v).sum())/(1+len(off))<.01 for v in res]).round(2),flush=True)

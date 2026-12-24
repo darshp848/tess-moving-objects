@@ -1,0 +1,7 @@
+{'epoch': 58940.7645, 'a': 231.892, 'e': 0.8318, 'i': 27.8944, 'node': 101.5392, 'peri': 70.577, 'M': 0.8126}
+Counter()
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/zi.py", line 16, in <module>
+    z=[r for r in rows if r['archive']=='ztf']; print('ztf',len(z),Counter(r['filt'] for r in z),'spread 95% arcsec',[round(min(r['spread'] for r in z),1),round(max(r['spread'] for r in z),1)],'mjd',[round(r['mjd']-mj0,1) for r in z][::max(1,len(z)//20)])
+                                                                                                                            ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: min() iterable argument is empty

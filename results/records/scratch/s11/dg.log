@@ -1,0 +1,23 @@
+== 190227_092325 i chips ['decam-828232-N27', 'decam-828232-N28', 'decam-828232-N31'] points covered 0.9 other images 46
+   decam-828232-N27 (4094, 2046) sources 4285 near region 220
+   decam-828232-N28 (4094, 2046) sources 4455 near region 250
+   decam-828232-N31 (4094, 2046) sources 4772 near region 951
+  detections 1421
+== 190215_074213 g chips ['decam-823604-S26', 'decam-823604-S29', 'decam-823604-S30'] points covered 0.9 other images 63
+   decam-823604-S26 (4094, 2046) sources 2334 near region 595
+   decam-823604-S29 (4094, 2046) sources 1861 near region 376
+   decam-823604-S30 (4094, 2046) sources 1854 near region 65
+  detections 1036
+== 190715_015718 z chips ['decam-873501-N12', 'decam-873501-N5', 'decam-873501-N6'] points covered 0.9 other images 34
+   decam-873501-N12 (4094, 2046) sources 1823 near region 148
+   decam-873501-N5 (4094, 2046) sources 4710 near region 292
+   decam-873501-N6 (4094, 2046) sources 3755 near region 4
+  detections 444
+== 190715_015919 z chips ['decam-873502-S21'] points covered 0.8 other images 34
+   decam-873502-S21 (4094, 2046) sources 1526 near region 330
+  detections 330
+== 190814_002000 z chips ['decam-886382-N22', 'decam-886382-N23', 'decam-886382-N28'] points covered 0.8 other images 66
+   decam-886382-N22 (4094, 2046) sources 2207 near region 165
+   decam-886382-N23 (4094, 2046) sources 1690 near region 522
+   decam-886382-N28 (4094, 2046) sources 5103 near region 213
+  detections 900

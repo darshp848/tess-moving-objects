@@ -1,0 +1,44 @@
+integrating 1507654 orbits to sectors 40-52
+  408115/1507654 orbits, 30 s
+  1110579/1507654 orbits, 60 s
+  integration took 76 s
+  8748 coarse, 1512 near the chip, 7 go to Horizons, 78 s
+  Horizons done, 90 s
+  own orbit minus JPL, px: median 0.001, 90% 0.007, over 1 px: []
+  969 objects, 0.28 MB, 91 s: /home/user/tess-moving-objects/known/s0050_c1_ccd2.json
+known asteroids masked: 157
+clean slow row 0 18s
+clean slow row 128 23s
+clean slow row 256 23s
+clean slow row 384 23s
+clean slow row 512 37s
+clean slow row 640 37s
+clean slow row 768 40s
+clean slow row 896 43s
+clean slow row 1024 58s
+clean slow row 1152 58s
+clean slow row 1280 58s
+clean slow row 1408 59s
+clean slow row 1536 72s
+clean slow row 1664 75s
+clean slow row 1792 75s
+clean slow row 1920 75s
+6s search slow tiles 4/64 top {1: 6.5, -1: 5.8}
+9s search slow tiles 8/64 top {1: 6.0, -1: 6.0}
+12s search slow tiles 12/64 top {1: 0, -1: 5.8}
+15s search slow tiles 16/64 top {1: 6.9, -1: 6.8}
+18s search slow tiles 20/64 top {1: 5.7, -1: 0}
+21s search slow tiles 24/64 top {1: 6.2, -1: 7.2}
+24s search slow tiles 28/64 top {1: 6.4, -1: 6.6}
+26s search slow tiles 32/64 top {1: 6.4, -1: 7.4}
+29s search slow tiles 36/64 top {1: 5.6, -1: 0}
+31s search slow tiles 40/64 top {1: 6.4, -1: 7.7}
+34s search slow tiles 44/64 top {1: 5.5, -1: 7.0}
+36s search slow tiles 48/64 top {1: 6.0, -1: 5.6}
+39s search slow tiles 52/64 top {1: 5.6, -1: 6.3}
+41s search slow tiles 56/64 top {1: 6.0, -1: 0}
+44s search slow tiles 60/64 top {1: 6.2, -1: 6.6}
+47s search slow tiles 64/64 top {1: 8.2, -1: 7.3}
+FIELD s0050_1_2 fwd {'6.5': 10, '6.75': 3, '7': 2, '7.25': 1, '7.5': 1, '7.75': 1, '8': 1, '9': 1} rev {'6.5': 8, '6.75': 2, '7': 0, '7.25': 0, '7.5': 0, '7.75': 0, '8': 0, '9': 0} depth S/N(20.5) [9.22, 15.55, 23.49, 27.66, 33.74] time {'load': 0, 'clean': 75, 'search': 48, 'depth': 44}
+  PEAK z 80.1 x 1782.3 y 200.9 v 3.03 0.02 V 19.0 shape 0.79 [{'name': '(136472) Makemake', 'V': 17.03, 'sep': 0.3}]
+  KNOWN {'name': '(136472) Makemake', 'V': 17.03, 'rate': 3.03, 'r': 52.633, 'x': 1781.7, 'y': 201.4, 'on_chip': [2665.27, 2691.52], 'z': np.float32(80.084755)}

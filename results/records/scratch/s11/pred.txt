@@ -1,0 +1,8 @@
+DECam 190215 g MJD 58529.3215 RA 217.0835 Dec -30.4225 95% region 12.0 x 4.3 arcmin; E -416..192 N -188..295 arcsec; motion -5.0 -2.1 arcsec/h
+DECam 190227 i MJD 58541.3918 RA 216.5457 Dec -30.5608 95% region 8.2 x 3.4 arcmin; E -278..139 N -133..219 arcsec; motion -6.8 -1.3 arcsec/h
+OmegaCAM 0313 r MJD 58555.3917 RA 215.7191 Dec -30.6415 95% region 4.9 x 2.5 arcmin; E -158..92 N -81..139 arcsec; motion -8.5 -0.4 arcsec/h
+OmegaCAM 0317 g MJD 58559.3707 RA 215.4485 Dec -30.6476 95% region 4.2 x 2.2 arcmin; E -131..81 N -69..120 arcsec; motion -9.0 -0.1 arcsec/h
+OmegaCAM 0318 g MJD 58560.3894 RA 215.3770 Dec -30.6479 95% region 4.0 x 2.1 arcmin; E -125..78 N -66..115 arcsec; motion -9.1 -0.0 arcsec/h
+OmegaCAM 0408 u MJD 58581.3467 RA 213.7373 Dec -30.5425 95% region 1.2 x 0.8 arcmin; E -37..28 N -21..38 arcsec; motion -10.9 1.5 arcsec/h
+DECam 190715 z MJD 58679.082 RA 207.1002 Dec -28.4781 95% region 9.0 x 1.8 arcmin; E -243..295 N -47..63 arcsec; motion -3.4 2.7 arcsec/h
+DECam 190814 z MJD 58709.0148 RA 206.8188 Dec -28.1069 95% region 20.1 x 2.5 arcmin; E -534..667 N -101..103 arcsec; motion 0.7 1.0 arcsec/h

@@ -1,0 +1,19 @@
+1248 frames
+data offset 2880 20160
+3s bin 0/625
+5s bin 40/625
+9s bin 80/625
+14s bin 120/625
+18s bin 160/625
+22s bin 200/625
+27s bin 240/625
+31s bin 280/625
+35s bin 320/625
+39s bin 360/625
+43s bin 400/625
+47s bin 440/625
+52s bin 480/625
+56s bin 520/625
+61s bin 560/625
+65s bin 600/625
+done 67.50067663192749 ref median 138.3771

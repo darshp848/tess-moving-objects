@@ -1,0 +1,11 @@
+i frames of other dates 3 | all bands {'g': 13, 'r': 14, 'i': 3, 'z': 11, 'Y': 0}
+   c4d_190227_092523 i 90.0 A -0.016 +- 0.033
+   c4d_210327_065047 i 116.0 A 0.061 +- 0.051
+   c4d_210327_065312 i 132.0 A -0.007 +- 0.044
+mean A 0.003 +- 0.024 frames 3
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/s11/emp.py", line 26, in <module>
+    b='z' if k<'045200' else 'i' if k<'045800' else 'r'; m+=(63. if b=='r' else 78.)/172800; a,h=hdu(SC/'archm'/f'c4d_180523_{k}_ooi_hdu56.fits.fz'); t=Tied(a,h,ra1,de1,b); F=Frame([(a,t)],ra1,de1,b); A=amp(F,2.5,10**(-.4*(EXP[b]-22.5))); q=(np.abs(F.X)<110)&(np.abs(F.Y)<110)&np.isfinite(A); md=np.median(A[q]); s=1.48*np.median(np.abs(A[q]-md)); Z=(A-md)/s; g=np.hypot(F.X-vo[0]*(m-t0)*24,F.Y-vo[1]*(m-t0)*24)<3.2; Y=np.where(g,Z,-9); j,i=np.unravel_index(np.nanargmax(Y),Y.shape); yy,xx=np.mgrid[-2:3,-2:3]; B=np.c_[np.ones(25),xx.ravel()*PX,yy.ravel()*PX,(xx.ravel()*PX)**2,(xx*yy).ravel()*PX**2,(yy.ravel()*PX)**2]; cf=np.linalg.lstsq(B,Z[j-2:j+3,i-2:i+3].ravel(),rcond=None)[0]; H=np.array([[2*cf[3],cf[4]],[cf[4],2*cf[5]]]); o=np.linalg.solve(H,-cf[1:3]); er=np.sqrt(np.diag(np.linalg.inv(-H*Z[j,i]))); x,y=F.X[j,i]+o[0],F.Y[j,i]+o[1]; P.append((k,b,m,x,y,*er)); c=np.cos(np.radians(de1)); O=old.get(k); print(k,b,round(m,6),'RA',round(ra1+x/3600/c,5),'Dec',round(de1+y/3600,5),'+-',er.round(2),'S/N',round(float(Z[j,i]),1),'A',round(float(Z[j,i]*s),2),'| Legacy version: d place',(round(x-O['E'],2),round(y-O['N'],2)) if O else '-','A',round(O['A'],2) if O else '',flush=True)
+                                                                                                                                                        ~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 4, in __init__
+NameError: name 'maximum_filter' is not defined

@@ -1,0 +1,5 @@
+  26263 coarse, 7843 near the chip, 715 go to Horizons, 4 s
+  Horizons done, 24 s
+  own orbit minus JPL, px: median 0.002, 90% 0.004, over 1 px: [('2002 GG29', 55.3), ('2002 VC131', 12.4), ('2014 EJ193', 1711.4), ('2015 HV402', 21.8)]
+  7233 objects, 5.54 MB, 26 s: /tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/s2/kn/s0043_c2_ccd1.json
+7233

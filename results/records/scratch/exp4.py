@@ -1,0 +1,10 @@
+import sys,pickle,json,numpy as np; sys.path.insert(0,'/home/user/tess-moving-objects')
+from search import orbit,known,joint,clean; from search.stack import Field; from search.clib import L,direct
+L.omp_set_num_threads(1); S='/tmp/claude-0/-home-user-tess-moving-objects/55a2d672-ed24-5414-8d66-b4102265a03c/scratchpad/'; D='/home/user/tess-moving-objects/data/'
+def flux(F,Q):
+    a,b=direct(F.N,F.D,Q[...,0],Q[...,1],np.zeros(len(F.t),'i4'),1,clean.UN,clean.UD); m=Q[:,len(F.t)//2]; g=np.load(F.d/f'norm_{F.mode}.npy')[np.clip(m[:,1].astype(int)//128,0,15),np.clip(m[:,0].astype(int)//128,0,15)]; return a[:,0]/np.maximum(b[:,0],1e-3)/np.sqrt(g),.8/np.sqrt(np.maximum(b[:,0],1e-3)*g),b[:,0]
+h,P=pickle.load(open(S+'p4.pkl','rb')); F=Field(S+'s0019_1_4','slow'); M=orbit.Model(F,h['x'],h['y']); Q=M.path(P['best']['p']); f0,e0,_=flux(F,Q); print('S19 flux %.3f +- %.3f'%(f0[0],e0[0]),'path',Q[0][[0,len(Q[0])//2,-1]].round(1).tolist())
+g=np.minimum(np.arange(len(F.t))*13//len(F.t),12).astype('i4'); a,c=direct(F.N,F.D,Q[...,0],Q[...,1],g,13,clean.UN,clean.UD); print('13 slices',(a[0]/np.sqrt(np.maximum(c[0],.3))/.8).round(1))
+rng=np.random.default_rng(1); o=np.c_[rng.uniform(0,900,5000),rng.uniform(-75,75,5000)]; o=o[np.hypot(*o.T)>10]; nm=orbit.tile_norm(F,h); zc=orbit.zscore(F,Q+o[:,None],nm); print('control sd',zc.std().round(2),'max',zc.max().round(2),'reversed',orbit.zscore(F,2*Q[:,len(F.t)//2][:,None]-Q,nm).round(2))
+for s in [(59,1,4)]+([(73,1,3)] if len(sys.argv)>1 else []):
+    F2=Field(D+f's{s[0]:04}_{s[1]}_{s[2]}','slow'); k=rng.choice(len(P['chain']),3000,replace=False); q=P['chain'][k]; X=joint.Far(F2,dict(x=1000.,y=1577.,tx=768,ty=1536,delta=37.,va=.0035,vb=0.),P['frame'],register=False); Y=X.path(q); m=Y[:,len(F2.t)//2]; on=(m>8).all(1)&(m<2039).all(1); f,e,b=flux(F2,Y[on]); b0=np.median(b); print(s,'on chip',on.mean().round(2),'flux error on the tracks: 10/50/90%',np.percentile(e,[10,50,90]).round(3),'expected S/N for the S19 flux',np.round(f0[0]/np.percentile(e,[10,50,90]),1),'share with S/N expected >5: %.2f, >6.6: %.2f'%((f0[0]/e>5).mean(),(f0[0]/e>6.6).mean()),'low weight share',(b<.3*b0).mean().round(3))
