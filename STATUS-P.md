@@ -30,6 +30,8 @@ From the round of 16:09 UTC. Orbits come from the two TESS lines only. Session K
 The null counts for N3 and N4 use only the strength of the peaks and the box, not the very good T. Of the 28 null links with a c3 this small, 21 have T over 8 and none is below 1.5 (this split was looked at afterwards and is no rule). N1 is the strongest unidentified link this desk has.
 First places for ground work (line midpoints): N1 RA 104.8930 Dec +48.7058 at JD 2458855.667, moving -175.8, +18.9 arcsec/day; N2 RA 94.2067 Dec +0.9570 at JD 2458479.162, -304.4, +13.0; N4 RA 105.7062 Dec +50.9093 at JD 2458855.695, -104.3, -6.1. Orbit states: `results/part-linker/links.json`.
 
+**S64 2-4 for N3, claimed 16:32 UTC, before loading.** Place from the joint orbit: x 1755 to 1829, y 806 to 850 (95%), 10.7 px/day. Pass: forward peak of z >= 6.5 after cuts in the box widened by 30 px, speed within 0.5 px/day, and one orbit for all three sectors with probability over 0.001. Expected z: 8 to 9 if this camera is as deep as camera 1.
+
 ## S61 1-4: predicted places, written 15:29 UTC while the frames were loading (no image or peak of this field seen)
 | Object | From | Place at mid-sector | px/day | Expected |
 |---|---|---|---|---|
