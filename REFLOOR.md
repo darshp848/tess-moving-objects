@@ -1,6 +1,6 @@
 # REFLOOR: the slow range again with the lower grid floor (session refloor)
 
-Interim state of 18:32 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
+Interim state of 18:34 UTC, 24 December 2026. Work goes on; rules and predicted places: `refloor/RULES.md` (each pushed before the run it applies to). All by one Claude Opus session; no astronomer and no other session has checked it.
 
 **A11 has a second and a third TESS sector.** Blind, both floors:
 
@@ -10,12 +10,14 @@ Interim state of 18:32 UTC, 24 December 2026. Work goes on; rules and predicted 
 | S58 1-4, 2022 | 195.7, 1620.7 | 195.6, 1620.7 | 15.1 | 0.64 +- 0.04 e/s |
 | S85 1-4, 2024 | 1471.0, 1564.4 | 1471.1, 1564.6 | 8.0 | see table |
 
-Worker E had written the same two places earlier; I pushed them at 17:24, before loading. The orbit used no TESS data of S58 or S85. Both floors find it, so this is not an effect of the repair: nobody had searched these fields. Not done: a second code, a review.
+Worker E had written the same two places earlier; I pushed them at 17:24, before loading. The orbit used no TESS data of S58 or S85. Both floors find it, so this is not an effect of the repair: I found no record that anybody had searched these fields. Not done: a second code, a review.
 
-**A4 is matched in two more sectors, just over the limit of 6.5:** S61 1-4 z 6.90, 0.4 px from its place; S88 1-3 z 6.95, 1.1 px from its place. The forced light is the same in all three sectors within the errors (0.37, -, 0.32 e/s, +- 0.04; not measured in S61). In S61 the older whole-CCD run left the same peak just under 6.5 after the local scaling.
+**A4: a peak at its place in two more sectors, just over the limit of 6.5.** S61 1-4 z 6.90 and S88 1-3 z 6.95, each 0.4 px from its place at the same moment (the table gives 1.1 px for S88, because prediction and search use mid-times that differ a little). S61 is not a blind result for me: the older whole-CCD run was known, and there the same peak ended under 6.5. So z moves by about 0.5 between two runs on the same images. Planted objects as faint as A4 are found over 6.5 in 62% (S61) and 45% (S88) of cases, so a match there was partly luck. The forced score is the better evidence: 7.7 and 8.0, where 300 displaced copies reach 2.4 and 3.1. Light 0.37 +- 0.04 e/s in S7 and 0.32 +- 0.04 in S88; not measured in S61.
 
 | Field | Floor | Forward over 6.5 / 7 / 7.5 | Reversed over 6.5 / 7 / 7.5 | Known objects over 6.5 |
 |---|---|---|---|---|
+| S1 1-2, rows 768 to 1280 | 6.0 | 1 / 0 / 0 | 3 / 0 / 0 | 0 |
+| S1 1-2, rows 768 to 1280 | 5.0 | 4 / 0 / 0 | 4 / 0 / 0 | 0 |
 | S2 1-1 | 6.0 | 9 / 4 / 2 | 4 / 1 / 1 | 0 |
 | S2 1-1 | 5.0 | 10 / 4 / 2 | 5 / 1 / 1 | 0 |
 | S7 1-3, rows 1792 to 2048 | 6.0 | 2 / 1 / 1 | 1 / 0 / 0 | 0 |
@@ -57,6 +59,7 @@ Worker E had written the same two places earlier; I pushed them at 17:24, before
 
 | Field | Object or first peak | Predicted place (share of orbits) | Blind, floor 5.0 | Planted objects found over 6.5, floor 5.0 and 6.0 | Forced: fixed (base) |
 |---|---|---|---|---|---|
+| S1 1-2, rows 768 to 1280 | C34 | x 640 to 2020, y 981 to 1155 (62%) | nothing | 102 and 98 of 128, median z 7.9 at V 21.8 | - |
 | S2 1-1 | C48 | x 916 to 1846, y 833 to 910 (100%) | nothing | 62 and 61 of 64, median z 8.9 at V 22.1 | - |
 | S7 1-3, rows 1792 to 2048 | A4 | 1666, 1977 | (1666.0, 1976.8) z 8.34 | - | 8.94 (8.7); planted ? (?); highest of 300 copies 3.35; 0.37 +- 0.04 e/s |
 | S7 1-4, rows 1536 to 1792 | A5 | 784, 1742 | (783.8, 1741.7) z 8.27 | - | 10.89 (9.22); planted ? (?); highest of 300 copies 3.09; 0.49 +- 0.04 e/s |
