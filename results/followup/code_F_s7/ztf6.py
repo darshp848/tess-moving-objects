@@ -23,7 +23,7 @@ def pal(mjd):
 
 
 class PathFit:
-    def __init__(self, tag='F2'): self.f = pickle.load(open(W + f'fit_p1_{tag}.pkl', 'rb')); self.D = self.f.draw(300, seed=3); self.X = {}
+    def __init__(self, tag='F2', pk='p1'): self.f = pickle.load(open(W + f'fit_{pk}_{tag}.pkl', 'rb')); self.D = self.f.draw(300, seed=3); self.X = {}
     def __call__(self, mjds):
         """ra, dec, 1-sigma major axis (arcsec) at each UTC MJD seen from Palomar"""
         ob = [pal(m) for m in mjds]; P = self.f.places(np.r_[self.f.x[None], self.D], ob); out = []
@@ -50,7 +50,7 @@ class PathHorizons:
 
 
 WIDE = float(os.environ.get('WIDE', 1.0))          # largest 1-sigma path error (arcsec) for a date to be used
-def path_of(target): return PathFit(os.environ.get('FITTAG', 'F2')) if target.startswith('p1') else PathHorizons()
+def path_of(target): return PathFit(os.environ.get('FITTAG', 'F2')) if target.startswith('p1') else PathFit('G', 'p2') if target.startswith('p2') else PathHorizons()
 
 
 def lister(target, lo=58200., hi=61000., step=6.):
@@ -60,7 +60,7 @@ def lister(target, lo=58200., hi=61000., step=6.):
     for d, (ra, de, sg) in zip(days, pl):
         s = known.sun_state(d + 2400000.5)[0][0] - known.eph()[0, 3].compute(d + 2400000.5) / known.AU
         if known.sky2unit(ra, de) @ s / np.linalg.norm(s) > np.cos(np.deg2rad(60)): have['days'].append(float(d)); continue           # too close to the Sun
-        if sg >= WIDE or (target == 'p1c' and 58740 < d < 58970): have['skipped_wide'].append(float(d)); continue
+        if sg >= WIDE or (target == 'p1c' and 58740 < d < 58970) or (target == 'p2c' and sg < 1.0): have['skipped_wide'].append(float(d)); continue
         todo.append((d, ra, de))
     print('dates to ask', len(todo), 'too wide', len(have['skipped_wide']), flush=True)
     def one(a):
