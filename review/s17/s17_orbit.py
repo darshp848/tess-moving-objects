@@ -20,7 +20,22 @@ def fit(sel, x0):
     sc = np.array([1e-3, 1e-3, 1e-3, 1e-7, 1e-7, 1e-7])
     f = lambda p: fit_orbit.resid(x0 + p * sc, t[sel], ra[sel], de[sel], era[sel], ede[sel])
     r = least_squares(f, np.zeros(6), diff_step=1e-3, method='lm', max_nfev=400)
-    J = r.jac; U, s_, Vt = np.linalg.svd(J, full_matrices=False); cov = (Vt.T * (1 / s_ ** 2)) @ Vt * np.outer(sc, sc)
+    # Gauss-Newton steps with a central-difference Jacobian. Needed: with 4 images the valley is flat and MINPACK alone
+    # stopped early (found by comparing with the lead's own_nbody.py, which reached a lower chi-square for "2024 left out").
+    p = r.x.copy(); h = 0.02
+    def jac(p):
+        J = np.zeros((len(f(p)), 6))
+        for i in range(6):
+            dp = np.zeros(6); dp[i] = h; J[:, i] = (f(p + dp) - f(p - dp)) / (2 * h)
+        return J
+    for _ in range(25):
+        res = f(p); J = jac(p); step = np.linalg.lstsq(J, -res, rcond=1e-14)[0]; lam = 1.0
+        while lam > 1e-3 and (f(p + lam * step) ** 2).sum() > (res ** 2).sum(): lam /= 2
+        if lam <= 1e-3: break
+        p = p + lam * step
+        if np.max(abs(lam * step)) < 1e-4: break
+    r.x = p; r.fun = f(p); J = jac(p)
+    U, s_, Vt = np.linalg.svd(J, full_matrices=False); cov = (Vt.T * (1 / s_ ** 2)) @ Vt * np.outer(sc, sc)
     return x0 + r.x * sc, cov, float((r.fun ** 2).sum())
 
 def sky_cov(x, cov, tj):

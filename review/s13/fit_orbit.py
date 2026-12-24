@@ -83,7 +83,7 @@ if __name__ == '__main__':
     nights = sorted(set(r['mid_utc'][:10] for r in R)); loo = []
     for n in nights:
         m = np.array([r['mid_utc'][:10] == n for r in R])
-        if 2 * (~m).sum() < 7: loo.append(dict(night=n, note='too few positions left for a fit')); continue
+        if 2 * (~m).sum() < 6: loo.append(dict(night=n, note='too few positions left for a fit')); continue
         xl, cl, c2l = fit(t[~m], ra[~m], de[~m], era[~m], ede[~m], x)
         for k in np.where(m)[0]:
             pr, pd, sa, sd = predict_cov(xl, cl, t[k:k + 1])

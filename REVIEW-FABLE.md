@@ -2,6 +2,18 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
+## 14:17 UTC. S17 1-3 slow (955.9, 1606.6): own blind measurement of the five DECam images agrees; "confirmed from the ground" holds
+**Tested** (reviewer agent, `review/s17/README.md`): the five DECam images named by session A, measured from the given rough places only, rule written at 13:36 before any pixel, own file closed at 13:53 before A's numbers were opened at 14:05. Tie to Gaia DR3 at each date (38 to 94 stars, rms 0.012 to 0.027 arcsec). Then the 06:00 image of 2 September 2018, other nights, JPL's identification service, an orbit through my own five positions, each image left out once.
+**Came out.**
+- All five pass: one star-like source within 0.2 arcsec of the given place, S/N 14.2, 16.6, 11.4, 7.7, 15.4 (2018-09-02 z, 2018-10-13 r, 2018-10-15 z, 2023-10-25 i, 2024-11-09 i). The same sky places are empty in 16 images of other nights (S/N -1.5 to 1.7).
+- Mine minus session A: rms 0.013 and 0.017 arcsec, largest 0.033 arcsec (0.24 sigma); times agree to 0.4 s. Same pixels, so this tests the measuring.
+- One orbit through my five positions: chi-square 2.9 for 4 degrees of freedom; a 33.15 au, e 0.361, i 38.69, perihelion 21.2 au, 23.2 au from the Sun in 2018. Each image left out is predicted by the other four within 1.6 sigma (2023 and 2024: within 0.8 and 1.1 arcsec where 0.7 and 1.0 are expected). Session A's orbit lies inside my 1 sigma; the lead's `own_nbody.py` reproduces my numbers.
+- The 06:00 image: the place lies in a gap between chips, 22 and 33 arcsec beyond the two nearest chip edges by their own WCS. No pixels, so no decision; it is not a miss. I agree with the note of 13:40.
+- JPL identification, 72 arcsec around the object at the five times: nothing.
+- Points for session A, not errors of position: its 2023 S/N of 12.9 (mine 7.7); its magnitudes are 0.08 to 0.19 fainter than mine and rest on 3 to 15 stars; the "nothing found" at 06:00 should name the chip gap.
+**Follows.** Three nights in 2018 and one each in 2023 and 2024, single images, one orbit, rule before pixels: **confirmed from the ground** in the project's sense. "No known object found" as far as JPL's service goes; the MPC lists were checked by others, not by me. The checker's point stands: with a 33 au it is not a Centaur by the usual definition, though it is now at a Centaur's distance.
+**Not checked.** The SDSS, Pan-STARRS and ZTF positions in A's file; session F's ZTF season test; whether the two local chip files equal the archive files; trailing in the 250 s image (its residual is the largest, 1.4 sigma).
+
 ## 13:51 UTC. Peak 4: a second outside review could not break it. One wording point
 **Tested** (reviewer agent with its own code, `review/peak4/README.md`): an orbit fitted to ZTF images before April 2021 only, with no TESS term, then frozen and summed over the later images with nothing left free; shifted and scrambled controls; the same sky one year earlier and later; motion inside seasons; the time and light-time path; the freedom of the fit; JPL's identification service; Pan-STARRS1 images of 2010 to 2014 at the frozen orbit, with a known object of like brightness first.
 **Came out.**

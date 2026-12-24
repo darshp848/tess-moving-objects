@@ -35,3 +35,18 @@ D. TESS: my ground-only orbit, seen from TESS at the peak's reference time, must
    and within 0.3 px/day of its rate (each of vx, vy). Outside either = "the ground object is not shown to be the TESS peak".
 E. Known objects: JPL sb_ident, observer W84, 2 arcmin radius, at three of my image times per object.
 Time: mid-exposure from the image header (shutter open + EXPTIME/2), not from the file name.
+
+Addendum 2026-12-24T14:03:29Z, written after the first measurement pass and before any orbit fit:
+p2 2019-08-20 (expnum 888472, CCD N1): the source lies about 12.5 px from the CCD edge. Columns 0 to 13 are flagged in the
+data-quality mask (bit 1, edge), so the standard fit refused it. The source is plainly visible in the flagged pixels.
+Decision: measure it with the edge flag ignored (measure_edge.py), add 0.30 arcsec in quadrature to each axis for edge distortion
+(my guess; DECam edge columns are known to distort positions and fluxes; not calibrated by me), and mark it.
+The orbit is fitted twice: without this night (main result; this night is then a prediction test) and with it.
+
+Addendum 2026-12-24T14:15:20Z: extra test for p1, not in G's image list (E's log names a 2023-06-17 r image; I saw E's
+old predicted place 304.49569 -38.04379 and E's words "0.1 W 0.1 S of the place", no measured coordinates).
+Image: expnum 1215273, CCD S5, r, 90 s, c4d_230617_064551 (ls-dr11). Written before its pixels are read.
+My prediction from my five p1 positions (2018 to 2022) alone, for name time + 45 s (refined with the header time afterwards):
+p1 2023-06-17T06:46:36 predicted 304.48344 -38.04520, 1 sigma 0.18 x 0.07 arcsec (RA*cosDec, Dec)
+Pass: a star-like source with S/N >= 5 within 2.5 arcsec, whose offset from the prediction at the header mid-time is within
+3 sigma per axis (prediction error and measurement error in quadrature). Otherwise fail, reported as such.
