@@ -1,0 +1,276 @@
+{
+ "status": "private; nothing submitted",
+ "version": 2,
+ "made": "2026-12-24",
+ "changes": "v1 times of the DECam images were exposure ends; here the middle. 2024 image added. Refit.",
+ "frame": "ICRF, tied to Legacy Surveys stars (Gaia)",
+ "observations": [
+  {
+   "image": "c4d_170316_070319",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "z",
+   "mjd_mid_utc": 57828.2922841837,
+   "exptime_s": 195.0,
+   "ra_deg": 194.73070971205945,
+   "dec_deg": 24.70938157706379,
+   "sigma_arcsec": 0.061,
+   "mag": 21.47,
+   "mag_err": 0.07,
+   "utc_mid": "2017-03-16T07:00:53.3",
+   "residual_E_N_arcsec": [
+    0.054,
+    -0.004
+   ]
+  },
+  {
+   "image": "c4d_170329_051349",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "g",
+   "mjd_mid_utc": 57841.2167274745,
+   "exptime_s": 108.0,
+   "ra_deg": 194.47890822275957,
+   "dec_deg": 24.82804319112358,
+   "sigma_arcsec": 0.11,
+   "mag": 23.25,
+   "mag_err": 0.12,
+   "utc_mid": "2017-03-29T05:12:05.2",
+   "residual_E_N_arcsec": [
+    -0.158,
+    -0.012
+   ]
+  },
+  {
+   "image": "c4d_170329_051504",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "r",
+   "mjd_mid_utc": 57841.2179467734,
+   "exptime_s": 46.0,
+   "ra_deg": 194.47881190120788,
+   "dec_deg": 24.828032898052413,
+   "sigma_arcsec": 0.076,
+   "mag": 22.25,
+   "mag_err": 0.08,
+   "utc_mid": "2017-03-29T05:13:50.6",
+   "residual_E_N_arcsec": [
+    0.075,
+    0.06
+   ]
+  },
+  {
+   "image": "c4d_170522_013310",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "g",
+   "mjd_mid_utc": 57895.0632752285,
+   "exptime_s": 139.0,
+   "ra_deg": 193.51072643093187,
+   "dec_deg": 24.9319510611602,
+   "sigma_arcsec": 0.147,
+   "mag": 23.24,
+   "mag_err": 0.13,
+   "utc_mid": "2017-05-22T01:31:06.9",
+   "residual_E_N_arcsec": [
+    -0.112,
+    0.028
+   ]
+  },
+  {
+   "image": "c4d_180214_080406",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "r",
+   "mjd_mid_utc": 58163.3365380229,
+   "exptime_s": 61.0,
+   "ra_deg": 196.5537488321835,
+   "dec_deg": 23.804176673320125,
+   "sigma_arcsec": 0.063,
+   "mag": 22.23,
+   "mag_err": 0.07,
+   "utc_mid": "2018-02-14T08:04:36.8",
+   "residual_E_N_arcsec": [
+    0.001,
+    -0.058
+   ]
+  },
+  {
+   "image": "c4d_180314_062626",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "r",
+   "mjd_mid_utc": 58191.2686934472,
+   "exptime_s": 58.0,
+   "ra_deg": 196.14039669399753,
+   "dec_deg": 24.143534953176427,
+   "sigma_arcsec": 0.097,
+   "mag": 22.4,
+   "mag_err": 0.1,
+   "utc_mid": "2018-03-14T06:26:55.1",
+   "residual_E_N_arcsec": [
+    -0.126,
+    -0.075
+   ]
+  },
+  {
+   "image": "c4d_180314_062753",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "g",
+   "mjd_mid_utc": 58191.2702095362,
+   "exptime_s": 146.0,
+   "ra_deg": 196.14033293782666,
+   "dec_deg": 24.14350967326003,
+   "sigma_arcsec": 0.128,
+   "mag": 23.1,
+   "mag_err": 0.12,
+   "utc_mid": "2018-03-14T06:29:06.1",
+   "residual_E_N_arcsec": [
+    -0.009,
+    0.074
+   ]
+  },
+  {
+   "image": "2496200-2496203 (stack of 4)",
+   "telescope": "CFHT MegaCam",
+   "obscode": "568",
+   "filter": "u",
+   "mjd_mid_utc": 59021.28867303369,
+   "ra_deg": 197.300248725382,
+   "dec_deg": 23.097351288751533,
+   "sigma_arcsec": 0.25,
+   "mag": 25.26,
+   "mag_err": null,
+   "utc_mid": "2020-06-21T06:55:41.3",
+   "residual_E_N_arcsec": [
+    -0.091,
+    0.181
+   ]
+  },
+  {
+   "image": "2500352-2500361 (stack of 10)",
+   "telescope": "CFHT MegaCam",
+   "obscode": "568",
+   "filter": "u",
+   "mjd_mid_utc": 59043.2684439637,
+   "ra_deg": 197.3081502665672,
+   "dec_deg": 22.83682711343843,
+   "sigma_arcsec": 0.25,
+   "mag": 25.43,
+   "mag_err": null,
+   "utc_mid": "2020-07-13T06:26:33.5",
+   "residual_E_N_arcsec": [
+    -0.053,
+    0.184
+   ]
+  },
+  {
+   "image": "c4d_210220_090216",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "i",
+   "mjd_mid_utc": 59265.3770097373,
+   "exptime_s": 75.0,
+   "ra_deg": 200.53769133226325,
+   "dec_deg": 22.166593838532183,
+   "sigma_arcsec": 0.06,
+   "mag": 21.78,
+   "mag_err": 0.05,
+   "utc_mid": "2021-02-20T09:02:53.6",
+   "residual_E_N_arcsec": [
+    -0.015,
+    -0.0
+   ]
+  },
+  {
+   "image": "c4d_210601_010217",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "i",
+   "mjd_mid_utc": 59366.0443615292,
+   "exptime_s": 190.0,
+   "ra_deg": 198.8009305982274,
+   "dec_deg": 22.697413695622256,
+   "sigma_arcsec": 0.064,
+   "mag": 21.85,
+   "mag_err": 0.06,
+   "utc_mid": "2021-06-01T01:03:52.8",
+   "residual_E_N_arcsec": [
+    0.027,
+    0.007
+   ]
+  },
+  {
+   "image": "c4d_210601_010557",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "i",
+   "mjd_mid_utc": 59366.0469063889,
+   "exptime_s": 190.0,
+   "ra_deg": 198.8008932100638,
+   "dec_deg": 22.69738573417809,
+   "sigma_arcsec": 0.09,
+   "mag": 21.76,
+   "mag_err": 0.07,
+   "utc_mid": "2021-06-01T01:07:32.7",
+   "residual_E_N_arcsec": [
+    0.051,
+    0.055
+   ]
+  },
+  {
+   "image": "c4d_240401_041621",
+   "telescope": "CTIO 4 m DECam",
+   "obscode": "W84",
+   "filter": "i",
+   "mjd_mid_utc": 60401.17854166667,
+   "exptime_s": 90.0,
+   "ra_deg": 203.933436,
+   "dec_deg": 20.770971,
+   "sigma_arcsec": 0.07,
+   "mag": 21.5,
+   "mag_err": 0.06,
+   "note": "measured by the reviewer, see peak3_review.md",
+   "utc_mid": "2024-04-01T04:17:06.0",
+   "residual_E_N_arcsec": [
+    -0.012,
+    -0.025
+   ]
+  }
+ ],
+ "orbit": {
+  "elements": {
+   "a": 45.68704704652604,
+   "e": 0.1636204972680609,
+   "i": 27.877851403858525,
+   "q": 38.211709690064154,
+   "node": 98.64511871819457,
+   "peri": 159.57977664517728,
+   "r": 42.181821354003766
+  },
+  "formal_sigma": {
+   "a": 0.0018512602413790307,
+   "e": 4.3167754565211585e-05,
+   "i": 8.498691115658054e-06,
+   "q": 0.0013949074916370925,
+   "node": 0.0002331092558284512,
+   "peri": 0.008426703081995779,
+   "r": 0.00034401997253213093
+  },
+  "units": "au, deg; heliocentric, ecliptic J2000",
+  "epoch_jd_tdb": 2458941.250090312,
+  "barycentric_icrf_state_au_auday": [
+   -36.9834768765945,
+   -12.236398026361579,
+   16.18853561054377,
+   0.0007035833887942105,
+   -0.0023694644405786716,
+   -0.001203128698113937
+  ],
+  "chi2": 10.94,
+  "numbers": 26,
+  "parameters": 6,
+  "forces": "Sun and 8 planets, DE440"
+ }
+}
