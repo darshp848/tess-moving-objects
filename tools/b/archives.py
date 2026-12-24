@@ -9,13 +9,15 @@ Exposure lists: CADC SSOIS, which holds ZTF, Pan-STARRS1, DECam, SkyMapper,
 CFHT and others. Cutouts: IRSA (ZTF), MAST S3 (Pan-STARRS1 warps, HTTP Range),
 SkyMapper SIAP, NOIRLab Data Lab SIA (DECam). See README.md for tests and limits.
 """
-import argparse, concurrent.futures as cf, csv, gzip, io, json, math, os, re, sys, threading, time, warnings
+import argparse, concurrent.futures as cf, csv, functools, gzip, io, json, math, os, re, sys, threading, time, warnings
 import numpy as np, requests
-from astropy.coordinates import SkyCoord, get_body_barycentric_posvel, solar_system_ephemeris
+from astropy.coordinates import EarthLocation, SkyCoord, get_body_barycentric_posvel, solar_system_ephemeris
 from astropy.io import fits
 from astropy.time import Time
 from astropy.wcs import WCS
 import astropy.units as u
+from astropy.utils import iers
+iers.conf.auto_download = False; iers.conf.auto_max_age = None
 warnings.filterwarnings('ignore')
 
 GM = 0.01720209895 ** 2            # AU^3 / day^2
@@ -91,10 +93,22 @@ def helio(el, mjd):
     return (np.outer(x, P) + np.outer(y, Q)) @ ROT      # row vectors, ecliptic to equatorial
 
 
-def ephem(el, mjd):
-    """Two-body geocentric astrometric RA, Dec (deg) and distance (AU)."""
+@functools.lru_cache(64)
+def topo(site, mjd):
+    la, lo, h = SITES[site]
+    p, _ = EarthLocation.from_geodetic(lo * u.deg, la * u.deg, h * u.m).get_gcrs_posvel(Time(np.array(mjd), format='mjd', scale='utc'))
+    return p.xyz.to_value(u.au).T
+
+
+SITES = dict(ztf=(33.3563, -116.8650, 1712.))
+
+
+def ephem(el, mjd, site=None):
+    """Two-body astrometric RA, Dec (deg) and distance (AU), from Earth's centre or from a named observatory."""
     mjd = np.atleast_1d(np.asarray(mjd, float))
-    ob = earth(mjd)[0].reshape(-1, 3); lt = np.zeros(len(mjd))
+    ob = earth(mjd)[0].reshape(-1, 3)
+    if site: ob = ob + topo(site, tuple(mjd))
+    lt = np.zeros(len(mjd))
     for _ in range(3):
         d = helio(el, mjd - lt) - ob; D = np.linalg.norm(d, axis=1); lt = D / C
     return np.degrees(np.arctan2(d[:, 1], d[:, 0])) % 360, np.degrees(np.arcsin(d[:, 2] / D)), D
@@ -127,12 +141,12 @@ def jpl_elements(name, mjd):
     return dict(epoch=float(jd) - 2400000.5, a=float(a), e=float(e), i=float(i), node=float(node), peri=float(peri), M=float(M))
 
 
-def jpl_radec(name, mjds):
-    """Geocentric RA, Dec from Horizons at up to 40 times per call."""
+def jpl_radec(name, mjds, center='500@399'):
+    """RA, Dec from Horizons (geocentric by default) at up to 40 times per call."""
     out = []
     mjds, back = np.unique(np.round(np.asarray(mjds, float), 7), return_inverse=True)   # Horizons wants rising, distinct times
     for k in range(0, len(mjds), 40):
-        q = dict(format='json', COMMAND=f"'{name};'", EPHEM_TYPE="'OBSERVER'", CENTER="'500@399'", QUANTITIES="'1,3,9'",
+        q = dict(format='json', COMMAND=f"'{name};'", EPHEM_TYPE="'OBSERVER'", CENTER=f"'{center}'", QUANTITIES="'1,3,9'",
                  TLIST="'" + ' '.join(f'{m + 2400000.5:.7f}' for m in mjds[k:k + 40]) + "'", TLIST_TYPE="'JD'",
                  ANG_FORMAT="'DEG'", CSV_FORMAT="'YES'", EXTRA_PREC="'YES'")
         s = get('https://ssd.jpl.nasa.gov/api/horizons.api', q).json()['result']

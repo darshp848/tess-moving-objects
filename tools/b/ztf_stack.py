@@ -10,14 +10,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from archives import get, exposures, search_motion, orbit_from_motion, family, ephem, jpl_radec
 from astropy.io import fits
 from astropy.wcs import WCS
-from scipy.ndimage import map_coordinates, uniform_filter
+from scipy.ndimage import map_coordinates, shift, uniform_filter
 from scipy.signal import fftconvolve
 from numba import njit, prange
 
 ZP0, NZ = 25., {'zg': .5, 'zr': 0., 'zi': -.2}     # rough outer solar system colours, scaled to r
 
 
-def load(x, ra, dec, half):
+def load(x, ra, dec, half, inj=None):
     """Matched-filter numerator and denominator on a 1 arcsec grid centred on the nominal position."""
     m = re.match(r'(ztf_(\d{4})(\d{4})(\d{6})_.*)_sciimg', x['image'])
     base = 'https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/%s/%s/%s/%s' % (m[2], m[3], m[4], m[1])
@@ -25,6 +25,11 @@ def load(x, ra, dec, half):
     h = next(q for q in f if q.data is not None and q.data.ndim == 2)
     psf = fits.open(io.BytesIO(get(base + '_diffimgpsf.fits', timeout=9, tries=6).content))[0].data.astype(float); psf /= psf.sum()
     d = h.data.astype(float); d[~np.isfinite(d)] = np.nan
+    if inj is not None:                        # sources of given r magnitude at offsets (arcsec east, north) from the nominal place
+        rm, off = inj; f0 = 10 ** (-.4 * (rm + NZ.get(x['filt'], 0) - h.header['MAGZP'])); H = psf.shape[0] // 2
+        for px, py in zip(*WCS(h.header).world_to_pixel_values(ra + off[:, 0] / 3600 / math.cos(math.radians(dec)), dec + off[:, 1] / 3600)):
+            ix, iy = int(round(px)), int(round(py))
+            if H < ix < d.shape[1] - H - 1 and H < iy < d.shape[0] - H - 1: d[iy - H:iy + H + 1, ix - H:ix + H + 1] += f0 * shift(psf, (py - iy, px - ix), order=1)
     med = np.nanmedian(d); sd = 1.4826 * np.nanmedian(abs(d - med)); bad = ~np.isfinite(d) | (abs(d - med) > 40 * sd)
     if bad.mean() > .5: raise ValueError('mostly blank')
     q2 = np.where(bad, 0, np.clip(d - med, -5 * sd, 5 * sd)) ** 2          # noise is higher around bright stars
@@ -58,7 +63,7 @@ def stack(psi, phi, sx, sy, pad):
     return sn, bt
 
 
-def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 60.), clip=8., fine=None, verbose=True):
+def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 60.), clip=8., fine=None, inject=None, seed=1, verbose=True):
     """epos: position error radius (arcsec). evel: velocity error (arcsec/day, each axis)."""
     if fine is None:
         rows, _ = search_motion(ra, dec, mjd, rate, pa, None, days)
@@ -73,10 +78,10 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
     t = np.array([x['mjd'] for x in rows])
     # distances so close together that neighbours differ by at most 2 arcsec in any image
     if not fine: return dict(n=len(rows), note='no bound orbit in the distance range')
-    Q = np.array([ephem(el, t)[:2] for _, el in fine]); mid = len(fine) // 2; R, D = Q[mid]; cd = np.cos(np.radians(D))
+    Q = np.array([ephem(el, t, 'ztf')[:2] for _, el in fine]); mid = len(fine) // 2; R, D = Q[mid]; cd = np.cos(np.radians(D))
     xy = np.stack([((Q[:, 0] - R + 180) % 360 - 180) * cd, Q[:, 1] - D], 1) * 3600; dist = [0]
     for i in range(1, len(fine)):
-        if np.hypot(*(xy[i] - xy[dist[-1]])).max() > 2: dist.append(i)
+        if np.abs(xy[dist] - xy[i]).max((1, 2)).min() > 2: dist.append(i)
     curv = xy[dist]
     dt = t - mjd; vmax = evel; step = 1.5 / max(1., np.abs(dt).max())
     v = np.arange(-math.ceil(vmax / step), math.ceil(vmax / step) + 1) * step
@@ -88,8 +93,17 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
     if len(rows) > nmax:
         idx = np.unique(np.linspace(0, len(rows) - 1, nmax).astype(int))
         rows = [rows[i] for i in idx]; sx, sy, R, D = sx[:, idx], sy[:, idx], R[idx], D[idx]
+    if inject:                                 # one source in each control region, on a random allowed track
+        q = np.random.default_rng(seed); inj = []; m = (5 * reg + 10 - reg) // (2 * reg); tt = np.array([x['mjd'] for x in rows]) - mjd
+        for j in range(-m, m + 1):
+            for i in range(-m, m + 1):
+                if i == j == 0: continue
+                k, a, b = tr[q.integers(len(tr))]; ph, rr = q.uniform(0, 2 * np.pi), .6 * reg * math.sqrt(q.uniform())
+                C = curv[k] if len(curv[k][0]) == len(rows) else curv[k][:, idx]
+                inj.append([2 * reg * i + rr * math.cos(ph) + C[0] + .8 * a * tt, 2 * reg * j + rr * math.sin(ph) + C[1] + .8 * b * tt])
+        inj = np.array(inj)                    # source, axis, image
     def one(i):
-        try: return load(rows[i], R[i], D[i], half)
+        try: return load(rows[i], R[i], D[i], half, (inject, inj[:, :, i]) if inject else None)
         except Exception as e: return f'{type(e).__name__}: {e}'[:90]
     with cf.ThreadPoolExecutor(6) as ex: z = list(ex.map(one, range(len(rows))))
     ok = [i for i, q in enumerate(z) if not isinstance(q, str)]
@@ -113,6 +127,12 @@ def run(ra, dec, mjd, rate, pa, days=10., epos=15., evel=1., nmax=40, rlim=(6., 
             if y0 - reg < 0 or x0 - reg < 0 or y0 + reg >= sn.shape[0] or x0 + reg >= sn.shape[0]: continue
             q = np.where(disk, sn[y0 - reg:y0 + reg + 1, x0 - reg:x0 + reg + 1], -99); k = np.unravel_index(q.argmax(), q.shape)
             best.append((i == 0 and j == 0, float(q[k]), y0 - reg + k[0], x0 - reg + k[1]))
+    if inject:                                 # found = right place (3 arcsec, median over the images) in its region
+        W = [f for f in range(len(ok)) if good[f]]; n = 0; res = []
+        for b in best:
+            if b[0]: continue
+            k = bt[b[2], b[3]]; e = np.median(np.hypot(sx[k, ok][W] + b[3] - c - inj[n, 0, ok][W], sy[k, ok][W] + b[2] - c - inj[n, 1, ok][W])); res.append((round(b[1], 1), round(float(e), 1))); n += 1
+        return dict(n=len(W), inject=inject, results=sorted(res, reverse=True))
     on = next(b for b in best if b[0]); off = np.array([b[1] for b in best if not b[0]])
     T = tr[bt[on[2], on[3]]]; F = sum(psi[f, on[2] + pad + sy[bt[on[2], on[3]], ok[f]], on[3] + pad + sx[bt[on[2], on[3]], ok[f]]] for f in range(len(ok)))
     W = sum(phi[f, on[2] + pad + sy[bt[on[2], on[3]], ok[f]], on[3] + pad + sx[bt[on[2], on[3]], ok[f]]] for f in range(len(ok)))

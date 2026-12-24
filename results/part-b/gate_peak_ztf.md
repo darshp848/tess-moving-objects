@@ -1,12 +1,22 @@
-# ZTF check of gate peaks in Sector 19 camera 1 CCD 1 (worker B, 24 Dec 2026, 09:00 UTC)
+# ZTF check of gate peaks in Sector 19 (worker B, 24 Dec 2026, second version, 09:35 UTC)
 
-Tool: `tools/b/peak_check.py`. Input was only the pixel, speed and reference time from `results/gates/s0019_1_1_fast.txt` on `lead`. It stacks ZTF difference images of the same weeks along all bound orbits that fit the track, seen from TESS. Reference time taken as BTJD 1828.58, read off the known object, good to about 0.05 day.
+Tool: `tools/b/peak_check.py`. Input is only the pixel, speed and reference time of a peak. It stacks ZTF difference images of the same weeks (12 days either side) along all bound orbits that fit the track seen from TESS. Second version: positions from Palomar instead of the Earth's centre (agrees with JPL to 0.07"), radial speeds up to 0.9 of escape speed, and sources injected into the ZTF images. The sky positions never used the faulty `get_wcs`; they come from `search/known.py`.
 
 | Peak | TESS S/N | ZTF images | ZTF S/N | Best S/N in 24 empty regions | 5-sigma limit (r) | Result |
 |---|---|---|---|---|---|---|
-| x 1027, y 1162 (2007 RG283, V 20.5) | 31 | 13 | 13.4 | 7.2 | 21.7 | found, distance 14.4 au (true 14.6) |
-| x 1840, y 1507, 17.19 px/day | 10.5 | 16 | 5.3 (4.9 with a tighter clip) | 7.2 (5.6) | 21.7 | not found |
-| x 433, y 210, 16.19 px/day | 7.6 | 16 | 5.3 | 5.8 | 21.6 | not found |
-| x 1200, y 1162 (empty place) | none | 9 | 4.4 | 5.4 | 21.5 | nothing, as expected |
+| 1-1, x 1027, y 1162 (2007 RG283, V 20.5) | 31 | 13 | 13.0 | 9.6 | 21.7 | found, 14.1 au (true 14.6) |
+| 1-1, x 1840, y 1507, 17.19 px/day | 10.5 | 16 | 5.4 | 5.9 | 21.7 | not found |
+| 1-2, x 848, y 803, 6.93 px/day (dry run of `lead` at 71595ea) | 9.6 | 13 | 3.8 | 4.8 | 21.4 | not found |
+| 1-2, x 1455, y 1371 (2006 UX184, V 22.0) | 9.9 | 12 | 4.9 | 5.9 | 20.1 | no test: too faint for this stack
 
-The 17.19 px/day peak is given as V about 22. With V - r near 0.5 that is r about 21.5, where this stack would give S/N 5 to 6, inside the noise range. So the miss neither confirms nor rules out the peak. An object of V 21.3 or brighter would have shown.
+Injected sources on random allowed tracks around the 1-1 peak at x 1840, 24 each. "Found" means the best track in the region passes within 3" and has S/N above 6, just over the empty regions:
+
+| r magnitude | on the right track | and S/N above 6 |
+|---|---|---|
+| 21.0 | 21 of 24 | 21 |
+| 21.2 | 19 of 24 | 18 |
+| 21.5 | 10 of 24 | 2 |
+
+So an object of r 21.2 (V about 21.7) or brighter on that track would probably have shown. The TESS peak is given as V about 22, so ZTF does not decide. The same holds for the 1-2 peak, given as V 22.6.
+
+First version (superseded): earlier runs with zero radial speed and positions from the Earth's centre gave S/N 5.3 for the same peak. The x 433 peak (z 7.6) was checked only with that version: S/N 5.3, not found.

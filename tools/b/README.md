@@ -68,3 +68,5 @@ Test (`test_stack.py`, results in `results/part-b/ztf_stack_test.jsonl`): 23 kno
 - Empty places: S/N 2.8 to 5.5 (15 places). The best of 24 regions was 4.2 to 8.6.
 - So S/N 8 or more in at least three images is a likely detection. 5.5 to 8 is open. Below 5.5 is nothing, and only counts against an object clearly brighter than `lim5`.
 - The other 8 had fewer than 3 usable images, or were south of declination -25. ZTF does not cover the south.
+
+Changes at 09:35 UTC, after a review note: positions are now from Palomar, not the Earth's centre (0.07" from JPL). `peak_check.py` allows radial speeds up to 0.9 of escape speed. `--inject R` puts one source of r magnitude R in each control region and lists S/N and distance from the true track. Always run it before reading "not found" as evidence. The batch test above was made before these changes; only 2007 RG283 was repeated (S/N 13.0).
