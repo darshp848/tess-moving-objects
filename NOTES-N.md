@@ -175,7 +175,7 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
 
   Against the center of mass (Sun's mass only) a is 244 (211 to 289). Perihelion about September 2030. All drawn orbits are bound.
 - **Brightness.** V 21.85, 21.62 and 21.39 in the three sectors, at 25.2, 23.7 and 22.5 au from the Sun. After taking out the two distances the values are 7.92, 7.95 and 7.95: it brightened by 0.45 mag, as an object that comes nearer should. No phase term; the color V - T = 0.65 is assumed.
-- **Known objects at the Sector 62 place** (RA 140.506, Dec -28.124, BTJD 3001.303): the pipeline's list has none; JPL's nearest is 1,050" away. Session K should check it.
+- **Known objects at the Sector 62 place** (RA 140.495, Dec -28.130, BTJD 3001.303): the pipeline's list has none; JPL's nearest is 1,050" away. Session K should check it.
 
 **Places for ground images** (from the centre of the Earth, three-sector orbit, 1 sigma; `tools/n/orbit3.py`):
 
@@ -196,3 +196,12 @@ Rule and script were pushed first (17:26 UTC, commit d7ff9b47; renamed `tools/n/
   At V about 21.5 to 21.9 and Dec -11 to -40 it is within reach of single DECam images; ZTF covers it down to about Dec -28, so to 2023.
 - **Not checked:** a second code, copies in the camera at the pixel level for this sector, ground images.
 
+## Last field: S89 2-1, a fourth sector for the same object. Place written before loading ends (18:03 UTC)
+
+**First a change of mind, for the record.** At 17:59 I took S91 1-2 instead (free on the linker's list, third place of the pair S6 1-2 + S34 1-3, A17 in the lead's table). I stopped it after one minute with 14 of 9,983 images loaded and looked at nothing. Reason: by the pair's own orbit it would be at 9.7 au from the Sun there, against 8.0 and 7.7 au before, so about 1 mag fainter, and I expect z of about 4 against a limit of 6.5. **A miss in S91 1-2 would say nothing about A17.** The linker should take that field off its list or mark it so.
+
+**S89 2-1** (BTJD 3718 to 3747, claimed 18:03):
+- Place from the three-sector orbit for BTJD 3732.539: **x 926.5 (925.7 to 927.2), y 971.6 (969.9 to 973.3)**, speed over the whole sector vx -9.22 (-9.24 to -9.20), vy -2.41 (-2.41 to -2.40) px/day; RA 131.773, Dec -34.352. From the two older sectors alone: x 929 (898 to 954), y 978 (902 to 1042). (`tools/n/place89.py`.)
+- **Seen** means: a forward fast peak with z of 6.5 or more after the cuts, within 6 px of the path at the time that the pipeline uses for the field, vx and vy within 0.5 px/day, and one bound orbit for all four sectors (probability over 0.001). Anything else is a miss and is reported as one.
+- Expected z 15 or more, because it should be a little brighter than in S62.
+- Loading takes about 25 minutes, so the answer comes at about 18:45 UTC, close to the final report. If it is later, I add it to the report afterwards.

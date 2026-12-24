@@ -7,10 +7,11 @@ import json, sys, numpy as np
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; sys.path[:0] = ['/home/user/rev/review/reversed', '/home/user/rev']
 import asteroids as A
-P = [('s0009_1_1', '', 313.4, 692.8), ('s0035_2_3', '', 1375.1, 540.1), ('s0005_1_1', '_slow', 697.3, 1203.0), ('s0032_1_1', '_slow', 696.3, 1275.2)]
+P = [('s0009_1_1', '', 313.4, 692.8), ('s0035_2_3', '', 1375.1, 540.1), ('s0005_1_1', '_slow', 697.3, 1203.0), ('s0032_1_1', '_slow', 696.3, 1275.2), ('s0062_2_4', '', 371.2, 1676.5)]  # S62 added 18:05 UTC, same rule
 def index(x): o = np.floor(x / 512); s = x - 512 * o; return np.where(o % 2 == 0, s, 511 - s)
-out = []
+F = R / 'results/part-c/copy_n.json'; out = json.load(open(F)) if F.exists() else []
 for n, m, x, y in P:
+    if any(o['peak'][0] == n + m for o in out): continue
     f = next(p for p in (R / 'results').glob(f'part-*/{n}{m}.json')); r = json.load(open(f)); h = min(r['peaks']['fwd'], key=lambda h: np.hypot(h['x'] - x, h['y'] - y)); s, cam, ccd = int(n[1:5]), int(n[6]), int(n[8]); L = []; cnt = 0
     for k in (1, 2, 3, 4):
         O = A.objects(s, cam, k); t = O['t']; ob = [o for o in O['obj'] if o['V'] < 17]; cnt += len(ob)
