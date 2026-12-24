@@ -11,7 +11,10 @@ for ra, de in pts:
         if k in L: CC[k].add(L[k][:2])
 print('CCDs', CC, flush=True)
 def peaks(lay, cc, pc, thr=4.0):
-    im = dec.Im(lay, cc); ny, nx = im.a.shape; x, y = im.xy(pc['ra'], pc['dec']); x = min(max(x, 750), nx - 750); y = min(max(y, 750), ny - 750); im.tie(x, y); off = getattr(im, 'off', (0, 0))
+    im = dec.Im(lay, cc); ny, nx = im.a.shape; x, y = im.xy(pc['ra'], pc['dec']); x = min(max(x, 750), nx - 750); y = min(max(y, 750), ny - 750); 
+    try: im.tie(x, y)
+    except Exception as e: print(cc, 'no Gaia tie:', str(e)[:60]); im.sig = float(np.median(im.stars(x, y)[:, 3]))
+    off = getattr(im, 'off', (0, 0)); print(cc, 'exptime', im.exp, 'zero point', im.zp, im.ph.get('MAGZPT'), im.h.get('MAGZERO'), [k for k in list(im.ph.keys()) + list(im.h.keys()) if 'ZP' in k or 'ZERO' in k])
     M, x0, y0, bad, b, sd = im.sn(nx / 2, ny / 2, half=2100); pk = np.argwhere((M == maximum_filter(M, 7)) & (M >= thr)); ra, de = im.w.all_pix2world(pk[:, 1] + x0, pk[:, 0] + y0, 0); ra = ra - off[0] / 3600 / c; de = de - off[1] / 3600
     depth = im.zp - 2.5 * np.log10(5 * sd * 4 * np.pi * im.sig**2); print(cc, 'tie', np.round(off, 3), 'star sigma px %.2f' % im.sig, 'depth5 (header zero point) %.2f' % depth, 'peaks >= %.1f:' % thr, len(pk), 'mjd %.5f' % im.mjd, flush=True)
     def at(r, d, rad=3):

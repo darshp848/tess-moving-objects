@@ -20,3 +20,15 @@ S10 path ends px [[709.7, 774.9], [554.0, 780.9]] saved [[712.5, 775.0], [551.0,
 == TESS S10 + S37 + DECam pair chi2 8.5 for 40 numbers, p 1.000 {'a': (54.6, 47.97, 63.66), 'e': (0.64, 0.58, 0.7), 'i': (24.66, 24.64, 24.67), 'q': (19.67, 19.09, 20.25), 'node': (268.97, 268.82, 269.14), 'peri': (318.2, 309.97, 324.16), 'r': (20.68, 20.61, 20.76)}
    TESS residuals rms arcsec S37 [2.2 3.1] S10 [3.9 7.3]
 So the S10 and S37 tracks alone, without DECam, put the object within 5.6 arcsec of both DECam sources (1 sigma 15 x 3).
+
+Thu Dec 24 18:35:15 UTC 2026
+RULE 4 for (a), unused DECam images of 2018 to 2021, places from the joint orbit (S10, S37, DECam pair of March 2021), written before any pixel at them:
+c4d_180505_025518 r 58243.1223 RA 172.38566 Dec -24.52165 1 sigma 140.2 x 5.0 pixels
+c4d_190129_050548 r 58512.213 RA 179.84010 Dec -27.20069 1 sigma 23.3 x 3.8 pixels
+c4d_190129_050647 r 58512.2136 RA 179.84009 Dec -27.20069 1 sigma 23.3 x 3.8 pixels
+c4d_190129_090510 z 58512.3792 RA 179.83710 Dec -27.20253 1 sigma 23.3 x 3.8 pixels
+c4d_190224_080229 z 58538.3357 RA 179.18098 Dec -27.32766 1 sigma 16.9 x 3.7 pixels
+c4d_190711_231939 z 58675.9726 RA 177.24333 Dec -25.10435 1 sigma 15.5 x 4.3 no CCD at the place
+c4d_190712_000349 z 58676.0033 RA 177.24423 Dec -25.10410 1 sigma 15.5 x 4.3 pixels
+c4d_210725_233250 g 59420.9817 RA 187.33102 Dec -28.06034 1 sigma 17.8 x 6.6 pixels
+Deciding night: 29 Jan 2019, two r exposures of 30 s, 61 s apart. Pass: a star-like source of S/N >= 5 inside the 95% region in BOTH exposures at the same place within 0.6 arcsec, below 3.5 there on other nights, at most 2 of 50 shifted places pass, and one orbit with everything (chi2 p > 0.01). If two sources do this, none counts. Then the refitted orbit is tested on 24 Feb 2019 z, 12 July 2019 z, 5 May 2018 r and 25 July 2021 g in the same way (one exposure each; a miss counts only where a source of V 22.4 is clearly within reach). "Confirmed" if the deciding night passes.

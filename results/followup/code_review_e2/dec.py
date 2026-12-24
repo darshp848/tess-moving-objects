@@ -22,7 +22,7 @@ def gaia(ra, de, rad=0.06):
     f = D + f'gaia_{ra:.4f}_{de:.4f}.csv'
     if not os.path.exists(f):
         q = f"SELECT ra,dec,phot_g_mean_mag,pmra,pmdec,ref_epoch FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{ra},{de},{rad})) AND phot_g_mean_mag<20.5"
-        open(f, 'w').write(http('https://gea.esac.esa.int/tap-server/tap/sync', dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q)).text)
+        t = http('https://gea.esac.esa.int/tap-server/tap/sync', dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q)).text; open(f, 'w').write(t)   # review 2: write only after success
     return [{k: (float(v) if v not in ('', 'null') else 0.) for k, v in r.items()} for r in csv.DictReader(open(f))]
 def gfit(q, x, y, sig=None, n=6):
     """Gaussian fit near (x, y): returns x, y, amp, sigma, bg and errors"""
