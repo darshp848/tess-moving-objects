@@ -32,3 +32,25 @@ def base(image):
 def par(ra, de, half): return dict(center=f'{ra:.6f},{de:.6f}', size=f'{2 * half + 30}arcsec', gzip='false')
 def diff(image, ra, de, half): return get(base(image) + '_scimrefdiffimg.fits.fz', par(ra, de, half)).content
 def psf(image): return get(base(image) + '_diffimgpsf.fits').content
+def ztf_list(place, lo, hi, step=4.):
+    """As lib.ztf_list of the published N1 code (same steps, same flag), but with the dates in the query, which IRSA answers two to three times faster."""
+    import csv, io, numpy as np
+    from concurrent.futures import ThreadPoolExecutor
+    g = np.arange(lo + step / 2, hi + step / 2, step); out = {}; bad = []
+    def one(m):
+        ra, de = place(m)
+        for k in range(8):
+            try:
+                with SEM:
+                    if not hasattr(tl, 's'): tl.s = requests.Session()
+                    r = tl.s.get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', params=dict(POS=f'{ra:.5f},{de:.5f}', ct='csv', COLUMNS='obsjd,infobits,filefracday,field,filtercode,ccdid,imgtypecode,qid,exptime,maglimit', WHERE=f'obsjd>{m+2400000.5-step/2-.001:.4f} AND obsjd<{m+2400000.5+step/2+.001:.4f}'), timeout=(10, 45), headers=UA)
+                if r.ok and 'obsjd' in r.text: return m, [x for x in csv.DictReader(io.StringIO(r.text)) if abs(float(x['obsjd']) - 2400000.5 - m) <= step / 2 and int(x['infobits']) < 33554432]
+            except requests.RequestException: tl.s = requests.Session()
+            time.sleep(1 + k)
+        return m, None
+    with ThreadPoolExecutor(4) as p:
+        for i, (m, L) in enumerate(p.map(one, g)):
+            if i % 10 == 0: print(time.strftime('%T'), 'list', i, len(g), len(out), flush=True)
+            if L is None: bad.append(float(m)); continue
+            for x in L: im = f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits"; out[im] = dict(image=im, mjd=float(x['obsjd']) - 2400000.5, filt=x['filtercode'], exptime=float(x['exptime']), maglim=float(x['maglimit']))
+    return sorted(out.values(), key=lambda r: r['mjd']), bad

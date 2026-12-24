@@ -52,6 +52,10 @@ class Sum:
         r['per_night'] = [dict(date=date(s.N[i]), images=int(im[i]), sn=round(float(s.z(a[i], b[i])), 2), weight_share=round(float(b[i] / b.sum()), 4), signal_share=round(float(a[i] / a.sum()), 4), F_without=round(float(F[i]), 2), R_without=round(float(R[i]), 2) if R[i] == R[i] else None) for i in range(len(s.N))]
         if controls and len(s.ctl): d = s.displaced(); e = s.displaced([w]); r.update(displaced=len(d), displaced_max=round(float(d.max()), 2), displaced_median=round(float(np.median(d)), 2), displaced_max_without_worst_night=round(float(e.max()), 2), displaced_all=[round(float(q), 2) for q in d])
         s.last = (j, k, w); return r
+def share(s, s2, c, j, b, flux):
+    """Share of a planted flux that comes back at its exact place (s before, s2 after planting)."""
+    u, v = s.sh[j]; f = lambda q: [m.sum() for m in q.read(q.DX[:, [b]] + c[0] + u, q.DY[:, [b]] + c[1] + v)]; a0, b0 = f(s); a1, b1 = f(s2); return float((a1 - a0 * b1 / b0) / b1 / flux)
+def planted(z, c, before, sh, sh_flux): return dict(place=[round(float(v), 1) for v in c], before=float(before), share_of_flux_back=round(sh, 2), sn=z['sn_full'], lowest_F=z['lowest_F'], night=z['lowest_F_night'], verdict='Holds' if z['lowest_F'] >= 8 else 'above 5' if z['lowest_F'] >= 5 else 'below 5')
 def verdict(r, before, known_place=None):
     """before: the orbit holds no image of this sum. known_place: 95% region of an orbit that was fixed before, arcsec."""
     kp = before and (known_place if known_place is not None else r['region95_with_shifts_arcsec']) <= 2

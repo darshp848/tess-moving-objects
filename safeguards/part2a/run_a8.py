@@ -42,10 +42,15 @@ SUMS = {'2018': dict(list='ssois0', lo=-16.5, hi=16.5, half=145, orbits='post0',
         '2020': dict(list='z20', lo=600, hi=900, half=205, orbits='j21', n=600, shifts=grid(2), ctl=LINES, filt=(3., 3.), pub=(8.2, 100, 4.4), text='600 orbits of that fit with the ZTF places of 2021, each moved by up to 2 arcsec')}
 def maps(k, R, S0, pa, ex, inj=None):
     q = SUMS[k]; J = [(('psf', r, *S0[i], q['half']) if not q['filt'] else ('g', r, *S0[i], q['half'], pa[i], *q['filt'])) + ((inj[i],) if inj else ()) for i, r in enumerate(R)]; return list(ex.map(job, J, chunksize=4))
+def wide2018():
+    """Information only: September 2018 with the 15 x 2 arcsec filter, which the published work chose after it had seen the streak."""
+    SUMS['2018 wide'] = dict(SUMS['2018'], filt=(15., 2.), pub=(8.8, 54, None), text=SUMS['2018']['text'] + '; filter chosen after a look at these same images')
 def main():
-    out = {}; ex = ProcessPoolExecutor(2)
+    out = json.load(open(HERE + '/a8.json')) if len(sys.argv) > 1 else {}; ex = ProcessPoolExecutor(2)
+    wide2018()
     for k, q in SUMS.items():
-        R = [r for r in json.load(open(S + q['list'] + '.json')) if r['archive'] == 'ztf' and q['lo'] <= r['day'] <= q['hi']]; f = np.load(W + q['orbits'] + '.npy')[:q['n']]; x = np.median(f, 0) if k == '2018' else np.load(W + q['orbits'] + '_x.npy')
+        if len(sys.argv) > 1 and k != sys.argv[1]: continue
+        R = [r for r in json.load(open(S + q['list'] + '.json')) if r['archive'] == 'ztf' and q['lo'] <= r['day'] <= q['hi']]; f = np.load(W + q['orbits'] + '.npy')[:q['n']]; x = np.median(f, 0) if k[:4] == '2018' else np.load(W + q['orbits'] + '_x.npy')
         ep = [obs(r['mjd'] + 15 / 86400, 'ztf') for r in R]; S0 = sky(x[None], ep, 4.)[:, :, 0]; S1 = sky(x[None], [(e[0] + .5, e[1]) for e in ep], 4.)[:, :, 0]; pa = np.arctan2((S1[:, 0] - S0[:, 0]) * np.cos(np.radians(S0[:, 1])), S1[:, 1] - S0[:, 1])
         M = maps(k, R, S0, pa, ex); why = {}
         for z in M:
@@ -59,9 +64,9 @@ def main():
         r['reproduced'] = abs(r['sn_full'] / q['pub'][0] - 1) <= .1 or (k == '2018' and 6.93 <= r['sn_full'] <= 9.35); r['verdict'] = nights.verdict(r, True) if r['reproduced'] else 'Not reproduced'; j, b, w = s.last; out[k] = r; Sx, Sy = q['shifts'][j]
         if cut: z = build(keep).out(controls=False); r['without_the_depth_cut'] = {a: z[a] for a in ('images', 'sn_full', 'lowest_F', 'lowest_F_night', 'largest_weight_share')}; r['images_cut'] = [R[i]['image'][:40] for i in cut]
         print(time.strftime('%T'), json.dumps({a: v for a, v in r.items() if a not in ('per_night', 'displaced_all')}), flush=True); nights.save(HERE + '/a8.json', out)
-        o = np.argsort(r['displaced_all']); c = q['ctl'][o[len(o) // 2]]; I = {i: (float(DX[i, b] + Sx + c[0]), float(DY[i, b] + Sy + c[1]), r['flux']) for i in idx}
-        M2 = maps(k, [R[i] for i in idx], S0[idx], pa[idx], ex, [I[i] for i in idx]); M2 = {i: z for i, z in zip(idx, M2)}; z = build(idx, M2).out(c, controls=False)
-        P = {'even': dict(place=[round(float(v), 1) for v in c], before=r['displaced_all'][o[len(o) // 2]], sn=z['sn_full'], lowest_F=z['lowest_F'], night=z['lowest_F_night'], verdict='Holds' if z['lowest_F'] >= 8 else 'above 5' if z['lowest_F'] >= 5 else 'below 5')}
+        o = np.argsort(r['displaced_all']); c = q['ctl'][o[len(o) // 2]]; fl = r['flux']; P = {}
+        for lab in ('even, measured flux', 'even'):
+            I = [(float(DX[i, b] + Sx + c[0]), float(DY[i, b] + Sy + c[1]), fl) for i in idx]; M2 = {i: z for i, z in zip(idx, maps(k, [R[i] for i in idx], S0[idx], pa[idx], ex, I))}; s2 = build(idx, M2); sh = nights.share(s, s2, c, j, b, fl); P[lab] = nights.planted(s2.out(c, controls=False), c, np.median(r['displaced_all']), sh, fl); fl = r['flux'] / sh
         c = q['ctl'][o[len(o) // 2 + 1]]; A, B = s.pernight(c); Bn, An = B[:, j, b], A[:, j, b]; h = int(Bn.argmax()); m = s.no == h; fl = float((9 * np.sqrt(Bn.sum()) - An.sum()) / Bn[h]); one = float(fl * np.sqrt(Bn[h] / m.sum()))
         ps = s.psi.copy(); g = np.arange(-q['half'], q['half'] + 1)
         for i in np.where(m)[0]:                                 # after the filter: flux x phi x autocorrelation of the filter shape

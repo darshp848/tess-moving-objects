@@ -11,3 +11,7 @@
 - A8, 2020: the published cut (depth more than 1.2 mag beyond the median) is used. The sum without this cut is given too, as information.
 - A3: the clean sum is the one of the images from 1 April 2021 on the orbit fitted to earlier images only (branch fable-review). F there is at the exact place, with no search at all; so R does not exist and is written "none".
 - A10: a window (13 to 25 d, 25 to 45 d) uses orbits fitted to the images nearer to mid-sector only. "Early" is the first window, 0 to 13 d, which was a fit; it can not count as a test.
+
+**Thu Dec 24 17:37:25 UTC 2026** (after the first look at A8 and at A14 Z1; the verdicts of the objects are not touched)
+- Planted (a): the published PSF loader gives back only about 0.78 of the flux of a planted point (12 places in Z1, check_plant.py; blurring by the change to 1 arcsec pixels). A source planted with the flux measured for the object is therefore too faint. From now on it is planted twice: first with the measured flux, to find the share that comes back, then with the measured flux divided by that share. The second one is the known answer. Both are saved.
+- A8, September 2018, is also measured with the 15 x 2 arcsec filter, as information only: that filter was chosen by the published work after it had seen these images.

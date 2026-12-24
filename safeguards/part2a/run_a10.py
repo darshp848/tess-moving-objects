@@ -21,5 +21,7 @@ for name, lst, chn in (('13 to 25 d', 'list_13_25', 'chain_13'), ('25 to 45 d', 
     r = s.out(); test = name != '0 to 13 d'; r.update(sum=name, searched='3000 orbits of the chain fitted to images nearer to mid-sector' if test else 'orbits fitted to these same images: a fit, not a test', published=dict(sn=pub[0], images=pub[1], displaced_max=pub[2]), dropped=I.lost); r['reproduced'] = abs(r['sn_full'] / pub[0] - 1) <= .1; r['verdict'] = ('Not reproduced' if not r['reproduced'] else nights.verdict(r, test)) if test else 'not a test (fit); numbers only'
     out[name] = r; print(json.dumps({a: v for a, v in r.items() if a not in ('per_night', 'displaced_all')}), flush=True); nights.save('a10.json', out); b = s.last[1]
     if test:
-        d = np.argsort(r['displaced_all']); c = CTL[d[150]]; J = maps(I.rows, ch, {R['image']: (s.DX[i, b] + c[0], s.DY[i, b] + c[1], r['flux']) for i, R in enumerate(I.rows)}); x2, y2 = J.xy(P, q); z = nights.Sum(J.psi, J.phi, x2.T, y2.T, J.t).out(c, controls=False)
-        r['planted'] = {'even': dict(place=[round(float(v), 1) for v in c], before=r['displaced_all'][d[150]], sn=z['sn_full'], lowest_F=z['lowest_F'])}; print(r['planted'], flush=True); nights.save('a10.json', out)
+        d = np.argsort(r['displaced_all']); c = CTL[d[150]]; fl = r['flux']; r['planted'] = {}
+        for lab in ('even, measured flux', 'even'):
+            J = maps(I.rows, ch, {R['image']: (s.DX[i, b] + c[0], s.DY[i, b] + c[1], fl) for i, R in enumerate(I.rows)}); x2, y2 = J.xy(P, q); s2 = nights.Sum(J.psi, J.phi, x2.T, y2.T, J.t); sh = nights.share(s, s2, c, 0, b, fl); r['planted'][lab] = nights.planted(s2.out(c, controls=False), c, np.median(r['displaced_all']), sh, fl); fl = r['flux'] / sh
+        print(json.dumps(r['planted']), flush=True); nights.save('a10.json', out)

@@ -13,7 +13,8 @@ def listing():
     f = W + 'list.json'
     if not os.path.exists(f):
         g = np.arange(LO - 9, HI + 12, 3.); r, d = lib.sky(X, EP, g); a, b = CubicSpline(g, np.unwrap(r[:, 0], period=360)), CubicSpline(g, d[:, 0])
-        L, bad = lib.ztf_list(lambda m: (float(a(m)) % 360, float(b(m))), LO, HI, step=6.); json.dump([L, bad], open(f, 'w'))
+        old = [dict(r, image=r['image']) for r in json.load(open(net.LEAD + 'results/records/scratch/p4_ztf.json')) if r['mjd'] >= LO]; m0 = max(r['mjd'] for r in old)     # saved list of the first ZTF run, IRSA
+        L, bad = net.ztf_list(lambda m: (float(a(m)) % 360, float(b(m))), m0 + .3, HI, step=6.); print('saved list', len(old), 'to MJD', m0, 'new', len(L), flush=True); L = old + L; json.dump([L, bad], open(f, 'w'))
     L, bad = json.load(open(f)); return [r for r in L if r['filt'] in ('zg', 'zr') and r['maglim'] >= 19.5 and LO <= r['mjd']], bad
 def place(L): t = np.array([r['mjd'] + (.5 + r['exptime'] / 2) / 86400 for r in L]); ra, de = lib.sky(X, EP, t, 'ztf'); return t, ra[:, 0], de[:, 0]
 def fetch(r, ra, de): net.diff(r['image'], ra, de, H); net.psf(r['image'])
@@ -37,7 +38,7 @@ def allmaps(L, ra, de, inj=None):
     def f(i):
         try: return one(L[i], ra[i], de[i], inj and inj[i])
         except Exception as e: return str(e)[:40]
-    with ThreadPoolExecutor(2) as ex: return list(ex.map(f, range(len(L))))
+    with ThreadPoolExecutor(3) as ex: return list(ex.map(f, range(len(L))))
 CTL = [(30 * x, 30 * y) for x in range(-6, 7) for y in range(-6, 7) if 30 <= 30 * np.hypot(x, y) <= 180]
 if __name__ == '__main__':
     L, bad = listing(); t, ra, de = place(L); print(time.strftime('%T'), 'listed', len(L), 'no answer', bad, flush=True)
@@ -62,5 +63,7 @@ if __name__ == '__main__':
     for y in np.unique(seas):
         m = seas == y
         if m.sum() > 5: q = nights.Sum(psi[m], phi[m], Z0[m], Z0[m], t[k][m], ctl=CTL).out(); r['seasons'][f'{y}-{y+1}'] = {a: q[a] for a in ('images', 'nights', 'sn_full', 'lowest_F', 'lowest_F_night', 'largest_weight_share', 'largest_signal_share', 'displaced_max')}; print(y, r['seasons'][f'{y}-{y+1}'], flush=True)
-    nights.save('a3.json', out); o = np.argsort(r['displaced_all']); c = CTL[o[len(o) // 2]]; M = allmaps([L[i] for i in k], ra[k], de[k], [(c[0], c[1], r['flux'])] * len(k)); g = [i for i, z in enumerate(M) if not isinstance(z, str)]
-    q = nights.Sum(np.array([M[i][0] for i in g]), np.array([M[i][1] for i in g]), Z0[g], Z0[g], t[k][g]).out(c, controls=False); r['planted'] = {'even': dict(place=c, before=float(np.median(r['displaced_all'])), sn=q['sn_full'], lowest_F=q['lowest_F'])}; print(r['planted'], flush=True); nights.save('a3.json', out)
+    nights.save('a3.json', out); o = np.argsort(r['displaced_all']); c = CTL[o[len(o) // 2]]; fl = r['flux']; r['planted'] = {}
+    for lab in ('even, measured flux', 'even'):
+        M = allmaps([L[i] for i in k], ra[k], de[k], [(c[0], c[1], fl)] * len(k)); g = [i for i, z in enumerate(M) if not isinstance(z, str)]; s2 = nights.Sum(np.array([M[i][0] for i in g]), np.array([M[i][1] for i in g]), Z0[g], Z0[g], t[k][g]); sh = nights.share(s, s2, c, 0, 0, fl); r['planted'][lab] = nights.planted(s2.out(c, controls=False), c, np.median(r['displaced_all']), sh, fl); fl = r['flux'] / sh
+    print(json.dumps(r['planted']), flush=True); nights.save('a3.json', out)

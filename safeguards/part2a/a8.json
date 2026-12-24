@@ -1239,5 +1239,320 @@
     "note": "put in after the filter and the clip"
    }
   }
+ },
+ "2018 wide": {
+  "images": 54,
+  "nights": 22,
+  "sn_full": 9.13,
+  "orbits": 1500,
+  "shifts": 169,
+  "best_shift": [
+   -3.0,
+   1.0
+  ],
+  "best_orbit": 1033,
+  "region95_arcsec": 5.3,
+  "region95_with_shifts_arcsec": 13.78,
+  "flux": 0.35940948600113215,
+  "lowest_F": 8.05,
+  "lowest_F_night": "2018-09-10",
+  "R_there": 8.05,
+  "lowest_R": 8.05,
+  "largest_weight_share": 0.147,
+  "largest_weight_night": "2018-09-10",
+  "largest_signal_share": 0.186,
+  "largest_signal_night": "2018-09-10",
+  "per_night": [
+   {
+    "date": "2018-08-24",
+    "images": 3,
+    "sn": 1.32,
+    "weight_share": 0.0232,
+    "signal_share": 0.022,
+    "F_without": 9.03,
+    "R_without": 9.18
+   },
+   {
+    "date": "2018-08-26",
+    "images": 1,
+    "sn": -0.06,
+    "weight_share": 0.0028,
+    "signal_share": -0.0004,
+    "F_without": 9.14,
+    "R_without": 9.14
+   },
+   {
+    "date": "2018-08-29",
+    "images": 4,
+    "sn": 0.79,
+    "weight_share": 0.001,
+    "signal_share": 0.0027,
+    "F_without": 9.11,
+    "R_without": 9.11
+   },
+   {
+    "date": "2018-08-30",
+    "images": 1,
+    "sn": 2.0,
+    "weight_share": 0.0026,
+    "signal_share": 0.0112,
+    "F_without": 9.04,
+    "R_without": 9.04
+   },
+   {
+    "date": "2018-08-31",
+    "images": 2,
+    "sn": 1.42,
+    "weight_share": 0.0184,
+    "signal_share": 0.0211,
+    "F_without": 9.02,
+    "R_without": 9.02
+   },
+   {
+    "date": "2018-09-01",
+    "images": 3,
+    "sn": 1.63,
+    "weight_share": 0.0293,
+    "signal_share": 0.0306,
+    "F_without": 8.98,
+    "R_without": 8.98
+   },
+   {
+    "date": "2018-09-02",
+    "images": 2,
+    "sn": 2.45,
+    "weight_share": 0.0262,
+    "signal_share": 0.0435,
+    "F_without": 8.85,
+    "R_without": 8.85
+   },
+   {
+    "date": "2018-09-04",
+    "images": 2,
+    "sn": 2.49,
+    "weight_share": 0.0562,
+    "signal_share": 0.0647,
+    "F_without": 8.79,
+    "R_without": 8.79
+   },
+   {
+    "date": "2018-09-05",
+    "images": 2,
+    "sn": 4.91,
+    "weight_share": 0.0691,
+    "signal_share": 0.1412,
+    "F_without": 8.12,
+    "R_without": 8.12
+   },
+   {
+    "date": "2018-09-06",
+    "images": 2,
+    "sn": 1.45,
+    "weight_share": 0.062,
+    "signal_share": 0.0396,
+    "F_without": 9.05,
+    "R_without": 9.05
+   },
+   {
+    "date": "2018-09-07",
+    "images": 3,
+    "sn": 2.32,
+    "weight_share": 0.0995,
+    "signal_share": 0.0803,
+    "F_without": 8.85,
+    "R_without": 8.85
+   },
+   {
+    "date": "2018-09-08",
+    "images": 2,
+    "sn": 1.95,
+    "weight_share": 0.0542,
+    "signal_share": 0.0497,
+    "F_without": 8.92,
+    "R_without": 8.93
+   },
+   {
+    "date": "2018-09-09",
+    "images": 2,
+    "sn": 0.55,
+    "weight_share": 0.0466,
+    "signal_share": 0.013,
+    "F_without": 9.23,
+    "R_without": 9.23
+   },
+   {
+    "date": "2018-09-10",
+    "images": 4,
+    "sn": 4.41,
+    "weight_share": 0.1474,
+    "signal_share": 0.1856,
+    "F_without": 8.05,
+    "R_without": 8.05
+   },
+   {
+    "date": "2018-09-11",
+    "images": 2,
+    "sn": -0.29,
+    "weight_share": 0.057,
+    "signal_share": -0.0075,
+    "F_without": 9.47,
+    "R_without": 9.52
+   },
+   {
+    "date": "2018-09-12",
+    "images": 2,
+    "sn": 2.33,
+    "weight_share": 0.0471,
+    "signal_share": 0.0555,
+    "F_without": 8.83,
+    "R_without": 8.87
+   },
+   {
+    "date": "2018-09-16",
+    "images": 4,
+    "sn": 4.21,
+    "weight_share": 0.0784,
+    "signal_share": 0.129,
+    "F_without": 8.28,
+    "R_without": 8.38
+   },
+   {
+    "date": "2018-09-17",
+    "images": 2,
+    "sn": 1.12,
+    "weight_share": 0.0409,
+    "signal_share": 0.0248,
+    "F_without": 9.09,
+    "R_without": 9.09
+   },
+   {
+    "date": "2018-09-18",
+    "images": 2,
+    "sn": 1.88,
+    "weight_share": 0.0512,
+    "signal_share": 0.0467,
+    "F_without": 8.93,
+    "R_without": 8.97
+   },
+   {
+    "date": "2018-09-19",
+    "images": 3,
+    "sn": 1.89,
+    "weight_share": 0.0648,
+    "signal_share": 0.0527,
+    "F_without": 8.94,
+    "R_without": 9.01
+   },
+   {
+    "date": "2018-09-21",
+    "images": 2,
+    "sn": -1.09,
+    "weight_share": 0.0126,
+    "signal_share": -0.0134,
+    "F_without": 9.31,
+    "R_without": 9.32
+   },
+   {
+    "date": "2018-09-22",
+    "images": 4,
+    "sn": 0.68,
+    "weight_share": 0.0095,
+    "signal_share": 0.0073,
+    "F_without": 9.1,
+    "R_without": 9.19
+   }
+  ],
+  "displaced": 48,
+  "displaced_max": 4.64,
+  "displaced_median": 2.99,
+  "displaced_max_without_worst_night": 4.44,
+  "displaced_all": [
+   3.1,
+   2.92,
+   2.55,
+   3.0,
+   3.54,
+   4.43,
+   2.99,
+   2.34,
+   3.79,
+   3.47,
+   2.36,
+   1.78,
+   1.77,
+   2.28,
+   1.93,
+   1.8,
+   2.14,
+   3.84,
+   4.64,
+   4.08,
+   3.04,
+   3.55,
+   2.96,
+   3.18,
+   3.25,
+   3.53,
+   3.02,
+   1.66,
+   2.34,
+   1.81,
+   2.2,
+   1.84,
+   2.24,
+   2.53,
+   2.15,
+   3.16,
+   2.99,
+   3.58,
+   4.0,
+   3.36,
+   2.55,
+   3.59,
+   2.62,
+   3.16,
+   3.2,
+   3.16,
+   2.54,
+   2.58
+  ],
+  "sum": "2018 wide",
+  "searched": "1500 orbits of the TESS-only posterior, each moved by up to 6 arcsec; filter chosen after a look at these same images",
+  "filter": "Gaussian 15 x 2 arcsec",
+  "published": {
+   "sn": 8.8,
+   "images": 54,
+   "displaced_max": null
+  },
+  "dropped": {},
+  "reproduced": true,
+  "verdict": "Holds",
+  "planted": {
+   "even": {
+    "place": [
+     -90.0,
+     0.0
+    ],
+    "before": 2.99,
+    "sn": 7.84,
+    "lowest_F": 7.16,
+    "night": "2018-09-16",
+    "verdict": "above 5"
+   },
+   "one night": {
+    "place": [
+     -24.7,
+     24.7
+    ],
+    "night": "2018-09-10",
+    "images": 4,
+    "single_image_sn": 12.0,
+    "sn": 10.57,
+    "lowest_F": 0.97,
+    "lowest_night": "2018-09-10",
+    "verdict": "Weak or below the floor",
+    "note": "put in after the filter and the clip"
+   }
+  }
  }
 }
