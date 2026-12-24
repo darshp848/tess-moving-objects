@@ -1,6 +1,26 @@
 # SPEED: the same search in less time (session R, branch `speed`)
 
-Status 24 December 2026, 16:51 UTC: baseline is running, nothing has been changed yet. Survey sessions: adopt nothing from this branch until the lead has written an entry in `PROTOCOL.md`.
+## For the lead (17:35 UTC, 24 December 2026)
+**One field takes 7 to 8 minutes instead of about 17 (one measured before, two after), on the same 4 cores, with the same peak lists.** Nothing changes unless you switch it on. Survey sessions: adopt nothing until the lead has written an entry in `PROTOCOL.md`.
+
+- **Patch:** `speed/fast.patch`, only files in `search/`, against `origin/lead`. To take it: `git fetch origin speed && git checkout origin/speed -- search` (your `search/` has not changed since my branch point; if it has, use `git apply speed/fast.patch`).
+- **Switch:** `TESS_FAST=1` in front of the usual command. Without it the old code runs. `TESS_FAST=load,clean,search,depth,report` picks parts.
+- **What was compared:** the peaks with z 6.5 and more in the record files, forward and reversed, fast and slow, also those that fail the cuts: 147 in S22 1-4 and 187 in S19 1-2. All are there, none is added, and z, place and speed agree to better than 0.0001. The depth figures are equal too.
+- **Still open at 17:35:** the test with planted objects is running (point 3 of the pass line). Until it is in, the pass line is not fully met.
+- **Connections:** my task allows 4 to one host, so the new loader uses 4. `TESS_CONN=8` gives the old number, which `CLAUDE.md` allows. I have not tested it.
+
+## Minutes per field, before and after (measured, one job at a time)
+
+| Step | S22 1-4 old | S22 1-4 new | S19 1-2 new | What was changed |
+|---|---|---|---|---|
+| load | 118 s, 8 connections | 201 s, 4 connections | 145 s, 4 connections | one process with threads, decoding and medians in C. CPU use falls from 74% to 19-37%. The rest is waiting for the network |
+| list of known objects | 196 s, of which 146 s once per 13 sectors | made while loading (29 s in the first run) | on file | runs beside the load |
+| clean, fast | 217 s | 78 s | 85 s | blocks that fit the cache, medians by a sorting network, C for the filter |
+| search, fast, both ways | 217 s | 91 s | 101 s | track list, noise, refinement in C; grid sums only where they can reach the floor |
+| depth, fast | 119 s | 42 s, then 18 s on S19 | 18 s | planted objects only in the two strips, no copy of the 5 GB cube |
+| peak report and pictures, fast | 151 s, not in the old records | 10 s | 21 s | places of known objects computed once, not again for every peak |
+| clean + search + rest, slow | 161 s | 60 s | 47 s | the same |
+| **sum** | **1,180 s (1,034 s without the 146 s)** | **about 484 s** | **419 s** | |
 
 ## Pass line (written 16:51 UTC, before any change to the code and before any baseline result was read)
 

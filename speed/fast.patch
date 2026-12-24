@@ -1,0 +1,864 @@
+diff --git a/search/clean.py b/search/clean.py
+index 87013c8..ce647d0 100644
+--- a/search/clean.py
++++ b/search/clean.py
+@@ -121,8 +121,9 @@ def run(d, mode='fast', src='cube.npy', procs=4, tag=''):
+     np.lib.format.open_memmap(d / f'norm_{mode}{tag}.npy', mode='w+', dtype='f4', shape=(16, 16))
+     prf.raw(meta['sector'], meta['cam'], meta['ccd']); print('known asteroids masked:', len(asteroids(meta)), flush=True)
+     jobs = [(str(d), y, mode, tag, bins, src) for y in range(0, 2048, BLK)]
++    from . import fast
+     with ProcessPoolExecutor(procs) as p:
+-        for k, y in enumerate(p.map(work, jobs)): print(f'clean {mode} row {y} {time.time()-t0:.0f}s', flush=True)
++        for k, y in enumerate(p.map(fast.work if fast.on('clean') else work, jobs)): print(f'clean {mode} row {y} {time.time()-t0:.0f}s', flush=True)
+     b = meta['bins']; t = [float(np.mean([b[i]['btjd'] for i in g])) for g in bins]
+     json.dump(t, open(d / f't_{mode}.json', 'w'))
+ 
+diff --git a/search/depth.py b/search/depth.py
+index 76feef3..52f5cca 100644
+--- a/search/depth.py
++++ b/search/depth.py
+@@ -9,10 +9,12 @@ from .clib import direct
+ 
+ 
+ def run(d, mode='fast', rows=(512, 1408), nin=700, V=20.5, seed=7, procs=2):
+-    d = Path(d); meta = json.load(open(d / 'meta.json')); inj = inject.run(d, mode, nin, seed=seed, mags=(V, V + 1e-3)); bins = clean.groups(meta, clean.CFG[mode]['hours']); b = meta['bins']
++    d = Path(d); meta = json.load(open(d / 'meta.json')); from . import fast; quick = fast.on('depth'); inj = inject.run(d, mode, nin, seed=seed, mags=(V, V + 1e-3), stamps=rows if quick else None); inj, add = inj if quick else (inj, None); bins = clean.groups(meta, clean.CFG[mode]['hours']); b = meta['bins']
+     for q in 'ND': np.lib.format.open_memmap(d / f'{q}_{mode}_dep.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
+     np.lib.format.open_memmap(d / f'norm_{mode}_dep.npy', mode='w+', dtype='f4', shape=(16, 16))
+-    with ProcessPoolExecutor(procs) as p: list(p.map(clean.work, [(str(d), y, mode, '_dep', bins, 'cube_inj.npy') for y in rows]))
++    if quick: fast.depth_clean(d, mode, add, rows, bins)
++    else:
++      with ProcessPoolExecutor(procs) as p: list(p.map(clean.work, [(str(d), y, mode, '_dep', bins, 'cube_inj.npy') for y in rows]))
+     F = Field(d, mode, '_dep'); r = np.random.default_rng(3); out = []; n0 = []; tr = (b[0]['btjd'] + b[-1]['btjd']) / 2
+     for o in inj:
+         T = geom.Tile(F.w, o['x'], o['y'], F.t, F.obs, tr); q = T.path(o['delta'], o['va'], o['vb'], vr=o['vr']) + [o['x'], o['y']]
+@@ -28,7 +30,7 @@ def run(d, mode='fast', rows=(512, 1408), nin=700, V=20.5, seed=7, procs=2):
+     res = dict(V=V, n=len(A), noise=float(sd), sn=np.percentile(A[:, 1], [10, 25, 50, 75, 90]).round(2).tolist(),
+                by_rate=[[round(float(a), 1), round(float(c), 1), round(float(np.median(A[(A[:, 0] >= a) & (A[:, 0] < c), 1])), 2)] for a, c in zip(e, e[1:]) if ((A[:, 0] >= a) & (A[:, 0] < c)).any()],
+                all=A.round(2).tolist())
+-    for f in [f'N_{mode}_dep.npy', f'D_{mode}_dep.npy', f'norm_{mode}_dep.npy', 'cube_inj.npy']: (d / f).unlink()
++    for f in [f'N_{mode}_dep.npy', f'D_{mode}_dep.npy', f'norm_{mode}_dep.npy', 'cube_inj.npy']: (d / f).unlink(missing_ok=quick)
+     return res
+ 
+ 
+diff --git a/search/fast.c b/search/fast.c
+new file mode 100644
+index 0000000..839ce4c
+--- /dev/null
++++ b/search/fast.c
+@@ -0,0 +1,112 @@
++/* Faster kernels for load.py and clean.py (search/fast.py). Same arithmetic as the numpy lines they replace.
++ gcc -O3 -march=native -ffp-contract=off -fno-math-errno -fno-trapping-math */
++#include <stdint.h>
++#include <stdlib.h>
++#include <string.h>
++#include <math.h>
++#include <immintrin.h>
++typedef int8_t i8;
++static inline float fmin2(float a,float b){return a<b?a:b;}
++static inline float fmax2(float a,float b){return a>b?a:b;}
++
++/* k-th smallest (0-based) of a[0..n); a is reordered, everything after k is >= a[k] */
++static float kth(float*a,long n,long k){ long l=0,r=n-1; while(l<r){ float p=a[(l+r)>>1]; long i=l,j=r;
++  while(i<=j){ while(a[i]<p)i++; while(a[j]>p)j--; if(i<=j){float t=a[i];a[i]=a[j];a[j]=t;i++;j--;} }
++  if(k<=j)r=j; else if(k>=i)l=i; else break; } return a[k]; }
++/* numpy median */
++static float med(float*a,long n){ if(n<1) return NAN; long k=n/2; float hi=kth(a,n,k); if(n&1) return hi; float lo=a[0]; for(long i=1;i<k;i++) if(a[i]>lo) lo=a[i]; return (lo+hi)*.5f; }
++
++/* ---- load ---- */
++/* big-endian float image, rows of `stride` floats, wanted columns x0..x0+2048; D = nan_to_num(A) - ref (ref may be NULL). Returns finite count. */
++long fr_read(const uint8_t*raw,int stride,int x0,const float*ref,float*D){ const int S=2048; long fin=0;
++  const __m512i sw=_mm512_broadcast_i32x4(_mm_set_epi8(12,13,14,15,8,9,10,11,4,5,6,7,0,1,2,3)),ex=_mm512_set1_epi32(0x7f800000);
++  for(int y=0;y<S;y++){ const uint8_t*p=raw+4L*((long)y*stride+x0); float*d=D+(long)y*S; const float*r=ref?ref+(long)y*S:0;
++    for(int x=0;x<S;x+=16){ __m512i v=_mm512_shuffle_epi8(_mm512_loadu_si512(p+4*x),sw); __mmask16 ok=_mm512_cmpneq_epi32_mask(_mm512_and_si512(v,ex),ex); fin+=__builtin_popcount(ok);
++      __m512 a=_mm512_maskz_mov_ps(ok,_mm512_castsi512_ps(v)); if(r) a=_mm512_sub_ps(a,_mm512_loadu_ps(r+x)); _mm512_storeu_ps(d+x,a); } }
++  return fin; }
++/* medians of the 64 x 64 cells of 32 px, every second pixel */
++void fr_cells(const float*D,float*g){ float b[256]; for(int c=0;c<64;c++) for(int e=0;e<64;e++){ int n=0;
++  for(int y=0;y<32;y+=2){ const float*d=D+(long)(c*32+y)*2048+e*32; for(int x=0;x<32;x+=2) b[n++]=d[x]; } g[c*64+e]=med(b,256); } }
++/* D -= bilinear(g), acc += D, returns 1.4826 median |D[::8,::8]| */
++float fr_add(float*D,const float*g,float*acc,int first){ const int S=2048,c=64; static __thread float*b=0; if(!b) b=malloc(4*65536); int ix[2048]; float fx[2048],r[64],q0[2048],q1[2048]; long n=0;
++  for(int i=0;i<S;i++){ double x=(i+.5)/32-.5; if(x<0)x=0; if(x>c-1)x=c-1; int k=(int)x; if(k>c-2)k=c-2; ix[i]=k; fx[i]=(float)(x-k); }
++  for(int y=0;y<S;y++){ const float*a=g+(long)ix[y]*c,*e=a+c; float f=fx[y],o=1-f; for(int k=0;k<c;k++) r[k]=a[k]*o+e[k]*f;
++    for(int x=0;x<S;x++){ q0[x]=r[ix[x]]; q1[x]=r[ix[x]+1]; }
++    float*d=D+(long)y*S,*h=acc+(long)y*S;
++    if(first) for(int x=0;x<S;x++){ d[x]-=q0[x]*(1-fx[x])+q1[x]*fx[x]; h[x]=d[x]; }
++    else for(int x=0;x<S;x++){ d[x]-=q0[x]*(1-fx[x])+q1[x]*fx[x]; h[x]+=d[x]; }
++    if(y%8==0) for(int x=0;x<S;x+=8) b[n++]=fabsf(d[x]); }
++  return 1.4826f*med(b,n); }
++/* cube[b] = clip(acc/m) as half floats */
++void fr_half(const float*acc,int m,uint16_t*o){ __m512 M=_mm512_set1_ps(m),hi=_mm512_set1_ps(6e4f),lo=_mm512_set1_ps(-6e4f);
++  for(long i=0;i<2048L*2048;i+=16) _mm256_storeu_si256((void*)(o+i),_mm512_cvtps_ph(_mm512_max_ps(lo,_mm512_min_ps(hi,_mm512_div_ps(_mm512_loadu_ps(acc+i),M))),_MM_FROUND_TO_NEAREST_INT|_MM_FROUND_NO_EXC)); }
++
++/* ---- clean ---- */
++/* X (nb, h*w): mean over the cube bins of each group, columns x0..x0+w, rows ya..ya+h. The cube holds NR rows from row y00 */
++void cl_read(const uint16_t*cube,int SZ,int NR,int y00,const int*idx,const int*goff,int nb,int ya,int h,int x0,int w,float*X){
++  #define RD(o) _mm512_cvtph_ps(_mm256_loadu_si256((const void*)(o)))
++  for(int b=0;b<nb;b++){ float*o=X+(long)b*h*w; int n=goff[b+1]-goff[b]; __m512 M=_mm512_set1_ps(n);
++    for(int y=0;y<h;y++) for(int x=0;x<w;x+=16){ long q=(long)(ya-y00+y)*SZ+x0+x; __m512 a=RD(cube+(long)idx[goff[b]]*NR*SZ+q);
++      for(int k=goff[b]+1;k<goff[b+1];k++) a=_mm512_add_ps(a,RD(cube+(long)idx[k]*NR*SZ+q));
++      if(n>1){ a=_mm512_div_ps(a,M); } _mm512_storeu_ps(o+(long)y*w+x,a); } } }
++/* medians of 16 columns at once: Batcher's odd-even merge sort, one vector per element (order of comparisons does not depend on the data) */
++static void sort16(__m512*v,int n){ for(int p=1;p<n;p*=2) for(int k=p;k>=1;k/=2) for(int j=k%p;j+k<n;j+=2*k) for(int i=0;i<k&&i+j+k<n;i++) if((i+j)/(2*p)==(i+j+k)/(2*p)){ __m512 a=v[i+j],b=v[i+j+k]; v[i+j]=_mm512_min_ps(a,b); v[i+j+k]=_mm512_max_ps(a,b); } }
++static __m512 med16(__m512*v,int n){ sort16(v,n); return n&1?v[n/2]:_mm512_mul_ps(_mm512_add_ps(v[n/2-1],v[n/2]),_mm512_set1_ps(.5f)); }
++/* per-pixel median of |X[::st]| (ab=1) or X[::st] */
++void med0(const float*X,int T,int P,int st,int ab,float*out){ int n=(T+st-1)/st; __m512*v=aligned_alloc(64,64L*n);
++  for(int p=0;p<P;p+=16){ __mmask16 m=P-p<16?(1<<(P-p))-1:0xFFFF; for(int i=0;i<n;i++){ __m512 a=_mm512_maskz_loadu_ps(m,X+(size_t)i*st*P+p); v[i]=ab?_mm512_abs_ps(a):a; } _mm512_mask_storeu_ps(out+p,m,med16(v,n)); } free(v); }
++/* O = X[:, p0:p0+m] * w (per row), minus med (or NULL) */
++void take(const float*X,int T,int P,int p0,int m,const float*w,float*O){ for(int t=0;t<T;t++){ const float*x=X+(size_t)t*P+p0; float*o=O+(size_t)t*m,a=w[t]; for(int p=0;p<m;p++) o[p]=x[p]*a; } }
++void submed(float*X,int T,int P,const float*md){ for(int t=0;t<T;t++){ float*x=X+(size_t)t*P; for(int p=0;p<P;p++) x[p]-=md[p]; } }
++/* Z = clip(Z/sg, -c, c) */
++void divclip(float*Z,int T,int P,const float*sg,float c){ for(int t=0;t<T;t++){ float*z=Z+(size_t)t*P; for(int p=0;p<P;p++) z[p]=fmin2(fmax2(z[p]/sg[p],-c),c); } }
++/* Y2 = Y - Z + clip(Z, +-3.5 sg) */
++void unclip(const float*Y,const float*Z,int T,int P,const float*sg,float*O){ for(int t=0;t<T;t++){ size_t o=(size_t)t*P; for(int p=0;p<P;p++){ float l=3.5f*sg[p],z=Z[o+p]; O[o+p]=Y[o+p]-z+fmin2(fmax2(z,-l),l); } } }
++void put(float*X,int T,int P,int p0,int m,const float*Z){ for(int t=0;t<T;t++) memcpy(X+(size_t)t*P+p0,Z+(size_t)t*m,4L*m); }
++/* Z/sg row by row through crms1 of stack.c (passed as a pointer, so that the order of its sums stays the same) */
++void rowrms(const float*Z,int T,int P,const float*sg,float*s,void(*crms1)(const float*,int,int,float*)){ float*b=malloc(4L*P),*u=aligned_alloc(64,(4L*P+63)/64*64);
++  for(int t=0;t<T;t++){ const float*z=Z+(size_t)t*P; int n=0; for(int p=0;p<P;p++) u[p]=z[p]/sg[p]; for(int p=0;p<P;p+=37) b[n++]=fabsf(u[p]); s[t]=1.4826f*med(b,n)+1e-9f; crms1(u,1,P,s+t); } free(b); free(u); }
++/* residual Z (T,P; still times w) -> R = r/sd in place, rt = sqrt(rho) per pixel. sd = sg s sqrt(rho); r = clip(Z/w/(sg s)) / sqrt(rho). slow: medians */
++void finish(float*Z,int T,int P,const float*w,const float*s,const float*sg,float clip,int red,int slow,float*rt){
++  int G=T/red; const int C=256; __m512*vb=aligned_alloc(64,64L*T); float*r=malloc(4L*T*C),*q=malloc(4L*G*C),rr[256],qq[256],ir[256];
++  for(int p0=0;p0<P;p0+=C){ int m=P-p0<C?P-p0:C;
++    for(int t=0;t<T;t++){ const float*z=Z+(size_t)t*P+p0; float*o=r+(size_t)t*C,a=w[t],e=s[t]; for(int p=0;p<m;p++) o[p]=fmin2(fmax2(z[p]/a/(sg[p0+p]*e),-clip),clip); }
++    for(int g=0;g<G;g++){ float*o=q+(size_t)g*C; for(int p=0;p<m;p++) o[p]=0; for(int k=0;k<red;k++){ const float*z=r+(size_t)(g*red+k)*C; for(int p=0;p<m;p++) o[p]+=z[p]; } for(int p=0;p<m;p++) o[p]/=red; }
++    if(slow) for(int p=0;p<m;p+=16){ __mmask16 k=m-p<16?(1<<(m-p))-1:0xFFFF; float a[16],c[16]; for(int g=0;g<G;g++){ __m512 v=_mm512_maskz_loadu_ps(k,q+(size_t)g*C+p); vb[g]=_mm512_mul_ps(v,v); } _mm512_storeu_ps(a,med16(vb,G)); for(int t=0;t<T;t++){ __m512 v=_mm512_maskz_loadu_ps(k,r+(size_t)t*C+p); vb[t]=_mm512_mul_ps(v,v); } _mm512_storeu_ps(c,med16(vb,T)); for(int i=0;i<16&&p+i<m;i++) ir[p+i]=fmax2(1,red*a[i]/.455f/fmax2(c[i]/.455f,.05f)/1.6f); }
++    else { for(int p=0;p<m;p++) rr[p]=qq[p]=0; for(int t=0;t<T;t++){ const float*z=r+(size_t)t*C; for(int p=0;p<m;p++) rr[p]+=z[p]*z[p]; } for(int g=0;g<G;g++){ const float*z=q+(size_t)g*C; for(int p=0;p<m;p++) qq[p]+=z[p]*z[p]; }
++      for(int p=0;p<m;p++) ir[p]=fmax2(1,red*(qq[p]/G)/fmax2(rr[p]/T,.05f)/1.2f); }
++    for(int p=0;p<m;p++) rt[p0+p]=ir[p]=sqrtf(ir[p]);
++    for(int t=0;t<T;t++){ float*z=Z+(size_t)t*P+p0; const float*o=r+(size_t)t*C; float e=s[t]; for(int p=0;p<m;p++) z[p]=o[p]/ir[p]/(sg[p0+p]*e*ir[p]); } }
++  free(r);free(q);free(vb); }
++/* k-th and (k-1)-th value of the variances of the good bins through a histogram of the float bits */
++static float bigmed(const float*v,int T,long B,const uint8_t*bad){ static __thread int*H=0; const int SH=11; long nb=1L<<(31-SH); if(!H) H=malloc(4*nb); memset(H,0,4*nb); long n=0;
++  for(int t=0;t<T;t++) if(!bad[t]){ const uint32_t*u=(const uint32_t*)(v+(size_t)t*B); for(long i=0;i<B;i++) H[(u[i]&0x7fffffff)>>SH]++; n+=B; }
++  if(!n) return 0; long k=n/2,c=0,j=0; while(c+H[j]<=k){c+=H[j];j++;} long m=H[j]; float*a=malloc(4*m); long q=0;
++  for(int t=0;t<T;t++) if(!bad[t]){ const uint32_t*u=(const uint32_t*)(v+(size_t)t*B); for(long i=0;i<B;i++) if(((u[i]&0x7fffffff)>>SH)==j) a[q++]=v[(size_t)t*B+i]; }
++  float hi=kth(a,m,k-c),lo; if(n&1){free(a);return hi;}
++  if(k-c>0){ lo=a[0]; for(long i=1;i<k-c;i++) if(a[i]>lo) lo=a[i]; } else { lo=0; for(int t=0;t<T;t++) if(!bad[t]) for(long i=0;i<B;i++){ float x=v[(size_t)t*B+i]; if(x<hi&&x>lo) lo=x; } }
++  free(a); return (lo+hi)*.5f; }
++/* Matched filter of the middle of three blocks of residuals (T, H, 128), with 3 columns of the neighbours (NULL at the chip edge). Weights are 1/sd^2 with
++ sd = sg s rt; masked pixels (list mk: t, y, x with x from -3 to 130, sorted by t) have none. Same order of sums as corr() in stack.c.
++ Writes int8 N and D into the cubes and returns the norm. */
++float filt(const float*const*R,const float*const*sg,const float*const*rt,const float*const*sc,int T,int H,int oy,int cy,const float*K,const int*mk,long nm,double un,float ud,i8*N,i8*D,int SZ,int y0,int x0){
++  const int B=128,W=B+6; float K2[49]; for(int i=0;i<49;i++) K2[i]=K[i]*K[i]; long S=(long)cy*B; float*n=aligned_alloc(64,4*S*T),*v=aligned_alloc(64,4*S*T); int LW=W+32; float*A=calloc((H+6)*(long)LW,4),*I=calloc((H+6)*(long)LW,4);
++  uint8_t*bad=calloc(T,1); double*bf=malloc(8L*T); float*bs=malloc(4L*T); long im=0;
++  for(int t=0;t<T;t++){
++    for(int y=0;y<H;y++){ float*a=A+(long)(y+3)*LW; if(R[0]) memcpy(a,R[0]+((size_t)t*H+y)*B+B-3,12); memcpy(a+3,R[1]+((size_t)t*H+y)*B,4*B); if(R[2]) memcpy(a+3+B,R[2]+((size_t)t*H+y)*B,12); 
++      float*b=I+(long)(y+3)*LW; for(int c=0;c<3;c++) if(sg[c]){ int x0_=c==0?B-3:0,x1=c==2?3:B,o=c==0?-(B-3):c==1?3:3+B; const float*g=sg[c]+(long)y*B,*r=rt[c]+(long)y*B; float e=sc[c][t]; for(int x=x0_;x<x1;x++){ float d=g[x]*e*r[x]; b[x+o]=1/(d*d); } } }
++    for(;im<nm&&mk[3*im]==t;im++) I[(long)(mk[3*im+1]+3)*LW+mk[3*im+2]+3]=0;
++    float*no=n+t*S,*vo=v+t*S;
++    for(int m=0;m<2;m++){ const float*src=m?I:A,*k7=m?K2:K; float*out=m?vo:no;
++      for(int y=0;y<cy;y++) for(int x=0;x<B;x+=64){ __m512 a=_mm512_setzero_ps(),b=a,c=a,d=a; for(int j=0;j<7;j++){ const float*r=src+(long)(oy+y+j)*LW+x; for(int i=0;i<7;i++){ __m512 k=_mm512_set1_ps(k7[j*7+i]); a=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i),a); b=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i+16),b); c=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i+32),c); d=_mm512_fmadd_ps(k,_mm512_loadu_ps(r+i+48),d); } }
++        _mm512_store_ps(out+y*B+x,a); _mm512_store_ps(out+y*B+x+16,b); _mm512_store_ps(out+y*B+x+32,c); _mm512_store_ps(out+y*B+x+48,d); } }
++    long c=0; for(int y=0;y<cy;y+=2) for(int x=0;x<B;x+=2) c+=fabsf(no[y*B+x])>4*sqrtf(fmax2(vo[y*B+x],1e-9f)); bf[t]=(double)c/((cy+1)/2*(B/2)); }
++  /* median of doubles, as numpy */
++  double md; { double*q=malloc(8L*T); memcpy(q,bf,8L*T); for(int i=1;i<T;i++){ double x=q[i]; int j=i-1; while(j>=0&&q[j]>x){q[j+1]=q[j];j--;} q[j+1]=x; } md=T&1?q[T/2]:(q[T/2-1]+q[T/2])/2; free(q); }
++  double lim=3*md+.005; if(lim<.01) lim=.01; int nb=0; for(int t=0;t<T;t++){ bad[t]=bf[t]>lim; nb+=bad[t]; } if((double)nb/T>.25) memset(bad,0,T);
++  double g=bigmed(v,T,S,bad); if(!(g>1e-6)) g=1e-6; float gf=(float)g; double sq=sqrt(g); __m512d SQ=_mm512_set1_pd(sq),UN=_mm512_set1_pd(un),l=_mm512_set1_pd(-127),h=_mm512_set1_pd(127); __m512 GF=_mm512_set1_ps(gf),UD=_mm512_set1_ps(ud),hi=_mm512_set1_ps(127),z0=_mm512_setzero_ps();
++  #define HALF(q) _mm512_cvtpd_epi32(_mm512_min_pd(h,_mm512_max_pd(l,_mm512_mul_pd(_mm512_div_pd(_mm512_cvtps_pd(q),SQ),UN))))
++  for(int t=0;t<T;t++) for(int y=0;y<cy;y++){ i8*a=N+((size_t)t*SZ+y0+y)*SZ+x0,*d=D+((size_t)t*SZ+y0+y)*SZ+x0; if(bad[t]){ memset(a,0,B); memset(d,0,B); continue; } const float*p=n+t*S+y*B,*q=v+t*S+y*B;
++    for(int x=0;x<B;x+=16){ __m256i e=HALF(_mm256_load_ps(p+x)),f=HALF(_mm256_load_ps(p+x+8)); _mm_storeu_si128((void*)(a+x),_mm512_cvtepi32_epi8(_mm512_inserti64x4(_mm512_castsi256_si512(e),f,1)));
++      _mm_storeu_si128((void*)(d+x),_mm512_cvtepi32_epi8(_mm512_cvtps_epi32(_mm512_min_ps(hi,_mm512_max_ps(z0,_mm512_mul_ps(_mm512_div_ps(_mm512_load_ps(q+x),GF),UD)))))); } }
++  free(n);free(v);free(A);free(I);free(bad);free(bf);free(bs); return gf; }
+diff --git a/search/fast.py b/search/fast.py
+new file mode 100644
+index 0000000..b6fad6f
+--- /dev/null
++++ b/search/fast.py
+@@ -0,0 +1,359 @@
++"""Faster versions of the four steps of one field, with the same arithmetic (SPEED.md on branch `speed`).
++
++Off by default. TESS_FAST=1 turns all of it on, TESS_FAST=load,clean,search,depth only the parts named.
++"""
++import ctypes, functools, json, os, subprocess, sys, threading, time, numpy as np
++from pathlib import Path
++H = Path(__file__).parent
++
++
++def on(part): v = os.environ.get('TESS_FAST', ''); return v not in ('', '0') and (v == '1' or part in v.split(','))
++
++
++def lib(name='fast', flags=('-ffp-contract=off', '-fno-math-errno', '-fno-trapping-math')):
++    so = H / f'_{name}.so'
++    if not so.exists() or so.stat().st_mtime < (H / f'{name}.c').stat().st_mtime:
++        t = f'{so}.{os.getpid()}.tmp'; subprocess.check_call(['gcc', '-O3', '-march=native', *flags, '-shared', '-fPIC', '-o', t, str(H / f'{name}.c'), '-lm']); os.replace(t, so)
++    return ctypes.CDLL(str(so))
++
++
++L = lib(); P = ctypes.c_void_p; I = ctypes.c_int; G = ctypes.c_long; F = ctypes.c_float
++L.fr_read.argtypes = [P, I, I, P, P]; L.fr_read.restype = G; L.fr_cells.argtypes = [P, P]; L.fr_add.argtypes = [P, P, P, I]; L.fr_add.restype = F; L.fr_half.argtypes = [P, I, P]
++L.cl_read.argtypes = [P, I, I, I, P, P, I, I, I, I, I, P]; L.med0.argtypes = [P, I, I, I, I, P]; L.take.argtypes = [P, I, I, I, I, P, P]; L.submed.argtypes = [P, I, I, P]
++L.divclip.argtypes = [P, I, I, P, F]; L.unclip.argtypes = [P, P, I, I, P, P]; L.put.argtypes = [P, I, I, I, I, P]; L.rowrms.argtypes = [P, I, I, P, P, P]
++L.finish.argtypes = [P, I, I, P, P, P, F, I, I, P]; L.filt.argtypes = [P, P, P, P, I, I, I, I, P, P, G, ctypes.c_double, F, P, P, I, I, I]; L.filt.restype = F
++for _f in (L.fr_cells, L.fr_half, L.cl_read, L.med0, L.take, L.submed, L.divclip, L.unclip, L.put, L.rowrms, L.finish): _f.restype = None
++p = lambda a: a.ctypes.data
++
++
++# ------------------------------------------------------------------ load: one process, threads, no copies
++NEED = 17_600_000        # bytes: both headers and the first 2048 rows
++CONN = int(os.environ.get('TESS_CONN', '4'))
++_t = threading.local()
++
++
++def grab(key, tries=6):
++    """Header facts and the raw bytes of one frame, read straight into a buffer that is kept per thread."""
++    from . import load
++    from astropy.io import fits
++    if not hasattr(_t, 'buf'): _t.buf = np.empty(NEED, 'u1'); _t.D = np.empty((2048, 2048), 'f4')
++    b = memoryview(_t.buf)
++    for i in range(tries):
++        try:
++            with load.sess().get(load.B + key, headers={'Range': f'bytes=0-{NEED-1}'}, timeout=(10, 60), stream=True) as r:
++                r.raise_for_status(); n = 0; f = r.raw._fp                    # the plain http.client response: recv straight into the buffer
++                while n < NEED:
++                    k = f.readinto(b[n:])
++                    if not k: break
++                    n += k
++                r.raw.release_conn()
++            if n != NEED: raise IOError(f'{n} bytes')
++            break
++        except Exception:
++            if i == tries - 1: raise
++            time.sleep(1 + 2 * i)
++    o = 0
++    for hdu in range(2):
++        a = o
++        while True:
++            c = bytes(b[o:o + 2880]); o += 2880
++            if any(c[k:k + 8] == b'END     ' for k in range(0, 2880, 80)): break
++    h = fits.Header.fromstring(bytes(b[a:o]).decode('ascii'))
++    assert (h['SCCSA'], h['SCCED'], h['SCIROWS'], h['SCIROWE'], h['BITPIX'], h['NAXIS1']) == (45, 2092, 1, 2048, -32, 2136) and o + 2048 * 2136 * 4 <= NEED and 'BSCALE' not in h
++    return dict(btjd=(h['TSTART'] + h['TSTOP']) / 2, q=int(h['DQUALITY']), key=key), h, _t.buf[o:]
++
++
++def frame(key, ref):
++    """(info, header) with the frame minus ref in _t.D, or (info, None) if it is not used."""
++    from . import load
++    info, h, raw = grab(key)
++    if info['q'] & load.BADBITS or L.fr_read(p(raw), 2136, 44, p(ref) if ref is not None else None, p(_t.D)) / 2048**2 < .95: return info, None
++    return info, h
++
++
++def one_bin(ref, cube, b, ks):
++    from scipy.ndimage import median_filter
++    if not hasattr(_t, 'acc'): _t.acc = np.empty((2048, 2048), 'f4'); _t.g = np.empty((64, 64), 'f4')
++    ts = []; bg = 0; nz = []
++    for key in ks:
++        info, h = frame(key, ref)
++        if h is None: continue
++        L.fr_cells(p(_t.D), p(_t.g)); g = median_filter(_t.g, 3, mode='nearest')
++        nz.append(float(L.fr_add(p(_t.D), p(g), p(_t.acc), int(not ts)))); bg = bg + g; ts.append(info['btjd'])
++    m = len(ts)
++    if not m: return b, None, len(ks)
++    L.fr_half(p(_t.acc), m, p(cube[b])); g = bg / m
++    return b, dict(bin=b, btjd=float(np.mean(ts)), n=m, bg=float(np.median(g)), bgmax=float(g.max()), noise=float(np.median(nz))), len(ks)
++
++
++def fill(d, ref, bins, keys, t0):
++    """The loop over bins of load.main."""
++    from concurrent.futures import ThreadPoolExecutor, as_completed
++    cube = np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='r+'); out = [None] * len(bins); done = 0; last = t0
++    with ThreadPoolExecutor(CONN) as pool:
++        for f in as_completed([pool.submit(one_bin, ref, cube, b, [keys[j] for j in bins[b]]) for b in range(len(bins))]):
++            b, o, k = f.result(); out[b] = o; done += k
++            if time.time() - last > 10: last = time.time(); print(f'{last-t0:.0f}s frames {done}/{len(keys)}', flush=True)
++    return out
++
++
++# ------------------------------------------------------------------ clean: in pieces that fit the cache, one spectrum of variances per block
++CH = 1088
++_buf = {}
++
++
++def block(X, t, cfg, tn, O):
++    """Same steps as clean.block. The residual times w goes to O (T, P); returns w, sigma per pixel, scale per bin."""
++    from .clean import splines
++    from .clib import L as C0
++    T, Pn = X.shape; s = (np.maximum(tn, 1e-3) / np.median(tn)).astype('f4'); md = np.empty(Pn, 'f4'); L.med0(p(X), T, Pn, 3, 0, p(md)); L.submed(p(X), T, Pn, p(md)); S0 = splines(t, cfg['knot']).astype('f4')
++    sg = np.empty(Pn, 'f4'); cuts = [(a, min(a + CH, Pn)) for a in range(0, Pn, CH)]
++    def rms(Z, m, s0): L.med0(p(Z), T, m, 9, 1, p(s0)); s0 *= np.float32(1.4826); s0 += np.float32(1e-9); C0.crms0(p(Z), T, m, p(s0)); np.maximum(s0, np.float32(1e-3), out=s0); return s0
++    if T not in _buf: _buf.clear(); _buf[T] = {m: [np.empty((T, m), 'f4') for _ in range(4)] for m in {b - a for a, b in cuts}}      # fresh arrays cost more in page faults than the sums
++    B = _buf[T] if {b - a for a, b in cuts} <= set(_buf[T]) else _buf[T].update({m: [np.empty((T, m), 'f4') for _ in range(4)] for m in {b - a for a, b in cuts}}) or _buf[T]
++    def proj(Q, y, tmp, z, of=None): np.matmul(Q, Q.T @ (y if of is None else of), out=tmp); np.subtract(y, tmp, out=z)
++    for it in range(2):
++        w = 1 / s; Q = np.linalg.qr(S0 * w[:, None])[0]
++        for a, b in cuts:
++            m = b - a; y, z, tmp, y2 = B[m]; L.take(p(X), T, Pn, a, m, p(w), p(y)); proj(Q, y, tmp, z); s0 = rms(z, m, np.empty(m, 'f4')); L.divclip(p(z), T, m, p(s0), 4.); L.put(p(O), T, Pn, a, m, p(z))
++        # one product of the whole block and the same solver as before: the last component is decided by rounding, and weak peaks follow it
++        U = np.linalg.eigh(O @ O.T)[1][:, -cfg['npc']:]; Q = np.linalg.qr(np.c_[Q, U])[0]
++        for a, b in cuts:
++            m = b - a; y, z, tmp, y2 = B[m]; L.take(p(X), T, Pn, a, m, p(w), p(y)); proj(Q, y, tmp, z); s0 = rms(z, m, np.empty(m, 'f4')); L.unclip(p(y), p(z), T, m, p(s0), p(y2))
++            proj(Q, y, tmp, z, y2); sg[a:b] = rms(z, m, np.empty(m, 'f4')); L.put(p(O), T, Pn, a, m, p(z))
++        h = (Q * Q).sum(1); f = np.empty(T, 'f4'); L.rowrms(p(O), T, Pn, p(sg), p(f), ctypes.cast(C0.crms1, P)); f = np.maximum(f, 1e-2) / np.sqrt(np.maximum(1 - h, .05))
++        if it == 0: s = s * f; s = np.maximum(s / np.median(s), .6).astype('f4')
++    s = s * f; s = np.maximum(s, .6 * np.median(s)); s[h > .5] = 1e3
++    return w, sg, s.astype('f4')
++
++
++def masked(meta, t, cfg, ya, yb):
++    """Flat list (bin, row, column) of the pixels that clean.work blanks around known fast asteroids; rows from ya."""
++    from .clean import asteroids, BLK
++    ns = max(1, int(cfg['hours'])); sub = ((np.arange(ns) + .5) / ns - .5) * cfg['hours'] / 24; out = []; Hh = yb - ya
++    for V, tr, dt in [(*o, q) for o in asteroids(meta) for q in sub]:
++        x, y = np.interp(t + dt, tr[:, 0], tr[:, 1], np.nan, np.nan), np.interp(t + dt, tr[:, 0], tr[:, 2], np.nan, np.nan)
++        rad = 12 if V < 10 else 8 if V < 13 else 5 if V < 15 else 3.6 if V < 17 else 2.6; m = int(rad)
++        for k in np.where(np.isfinite(x) & (y > ya - rad) & (y < yb + rad))[0]:
++            cx, cy = int(round(x[k])), int(round(y[k])); a, b = max(cx - m, 0), min(cx + m + 1, 2048); c, e = max(cy - m - ya, 0), min(cy + m + 1 - ya, Hh)
++            if a < b and c < e:
++                yy, xx = np.ogrid[c:e, a:b]; q = np.nonzero((xx - x[k])**2 + (yy + ya - y[k])**2 <= rad * rad); out.append((k * Hh + q[0] + c) * 2048 + q[1] + a)
++    u = np.unique(np.concatenate(out)) if out else np.zeros(0, int)
++    return np.c_[u // (2048 * Hh), u // 2048 % Hh, u % 2048].astype('i4')
++
++
++def work(a, strip=None, half=None):
++    """Same job as clean.work. strip: function (cube, first row, last row) -> own copy of these rows, with planted objects. half (0, 1): only that half of the columns."""
++    from . import prf
++    from .clean import CFG, BLK, UN, UD
++    d, y0, mode, tag, bins, srcn = a; tag = tag or ''; d = Path(d); cfg = CFG[mode]; meta = json.load(open(d / 'meta.json'))
++    t0 = np.array([b['btjd'] for b in meta['bins']]); idx = np.array([b['bin'] for b in meta['bins']]); tn = np.array([b['noise'] for b in meta['bins']]); cube = np.load(d / srcn, mmap_mode='r')
++    ya, yb = max(0, y0 - 4), min(2048, y0 + BLK + 4); h = yb - ya; T = len(bins); cy = min(BLK, 2048 - y0)
++    t = np.array([t0[g].mean() for g in bins]); nz = np.array([np.sqrt((tn[g]**2).sum()) / len(g) for g in bins]); go = np.r_[0, np.cumsum([len(g) for g in bins])].astype('i4'); ix = np.concatenate([idx[g] for g in bins]).astype('i4')
++    N, D, norm = [np.lib.format.open_memmap(d / f'{n}_{mode}{tag}.npy', mode='r+') for n in ('N', 'D', 'norm')]; mk = masked(meta, t, cfg, ya, yb); R = {}; SG = {}; RT = {}; SC = {}; pool = []; X = np.empty((T, h * BLK), 'f4'); nb = 2048 // BLK; y00 = 0
++    k0, k1 = (0, nb) if half is None else (half * nb // 2, (half + 1) * nb // 2)          # blocks to write; their neighbours are cleaned too
++    if strip is not None: cube = strip(cube, ya, yb); y00 = ya
++    def emit(k):
++        tri = [k - 1, k, k + 1]; ok = [0 <= j < nb for j in tri]; q = mk[(mk[:, 2] >= k * BLK - 3) & (mk[:, 2] < (k + 1) * BLK + 3)].copy(); q[:, 2] -= k * BLK; q = np.ascontiguousarray(q)
++        arr = lambda M: (P * 3)(*[p(M[j]) if o else None for j, o in zip(tri, ok)])
++        K = np.ascontiguousarray(prf.kernel(prf.model(meta['sector'], meta['cam'], meta['ccd'], k * BLK + BLK / 2, y0 + BLK / 2), 3).astype('f4'))
++        norm[y0 // BLK, k] = L.filt(arr(R), arr(SG), arr(RT), arr(SC), T, h, y0 - ya, cy, p(K), p(q), len(q), UN, UD, p(N), p(D), 2048, y0, k * BLK)
++    for k in range(max(k0 - 1, 0), min(k1 + 1, nb)):
++        L.cl_read(p(cube), 2048, cube.shape[1], y00, p(ix), p(go), T, ya, h, k * BLK, BLK, p(X))
++        Z = pool.pop() if pool else np.empty_like(X); w, sg, s = block(X, t, cfg, nz, Z)
++        sg = np.ascontiguousarray(np.maximum(sg, .6 * np.percentile(sg, 20)), 'f4'); SG[k] = sg; SC[k] = s; RT[k] = np.empty(h * BLK, 'f4'); L.finish(p(Z), T, h * BLK, p(w), p(s), p(sg), cfg['clip'], cfg['red'], int(mode == 'slow'), p(RT[k]))
++        q = mk[(mk[:, 2] >= k * BLK) & (mk[:, 2] < (k + 1) * BLK)]; Z.reshape(T, h, BLK)[q[:, 0], q[:, 1], q[:, 2] - k * BLK] = 0; R[k] = Z
++        if k - 1 >= k0: emit(k - 1)
++        if k - 2 in R: pool.append(R.pop(k - 2))
++    if k1 == nb: emit(nb - 1)
++    return y0
++
++
++# ------------------------------------------------------------------ search: same tracks, same sums, same refinement; Python loops moved to C
++class Geo(ctypes.Structure): _fields_ = [('T', I)] + [(k, P) for k in ('dt', 'Rn', 'Re', 'Rq', 'co', 'R0', 'n', 'e', 'q')] + [('GM', ctypes.c_double)]
++class Ref(ctypes.Structure): _fields_ = [('pxrad', ctypes.c_double), ('J', ctypes.c_double * 4)] + [(k, ctypes.c_double) for k in ('dlo', 'dhi', 'rlo', 'rhi', 'dv')] + [('rg', P), ('ro', P), ('nr', I)]
++_S = None
++
++
++def slib():
++    global _S
++    if _S is None:
++        _S = lib('fsearch', ('-ffast-math', '-fopenmp')); _S.rates_c.argtypes = [P, ctypes.c_double, I, P, P, P, P]; _S.paths_f.argtypes = [P, I, P, P, P, I, P, P, P, P]; _S.direct_t.argtypes = [P, P, I, I, I, P, P, F, F, P, P]
++        _S.refine_c.argtypes = [P, P, I, P, P, P, I, I, I, P, P, P, P, F, F]; _S.omp_set_num_threads(1); from .clib import L as C0; _S.search3.argtypes = C0.search2.argtypes
++        for f in (_S.rates_c, _S.paths_f, _S.direct_t, _S.refine_c): f.restype = None
++    return _S
++
++
++def make_geo(tile, t, R):
++    from .geom import GM
++    c = lambda v: np.ascontiguousarray(v, 'f8'); k = dict(dt=c(t - tile.tref), Rn=c(R @ tile.n), Re=c(R @ tile.e), Rq=c(R @ tile.q), co=c(tile.co), R0=c(tile.R0), n=c(tile.n), e=c(tile.e), q=c(tile.q))
++    return Geo(T=len(t), GM=GM, **{a: p(b) for a, b in k.items()}), k
++
++
++def geo(tile):
++    if not hasattr(tile, '_geo'): tile._geo = make_geo(tile, tile.t, tile.R)
++    return tile._geo[0]
++
++
++def tracks(tile, cfg):
++    """geom.tracks with the dictionary replaced by sorting: same tracks in the same order."""
++    tol = cfg['tol']; lo, hi = cfg['delta']; gam = np.geomspace(1 / hi, 1 / lo, 60); t = tile.t; k = np.linspace(0, len(t) - 1, 40).astype(int); tk = t[k]
++    A = np.c_[np.ones(len(k)), tk - tile.tref]; Q = np.eye(len(k)) - A @ np.linalg.pinv(A); shapes = np.array([Q @ tile.path(1 / g, 0., 0., tk, R=tile.R[k]) for g in gam]); use = [0]
++    for i in range(1, len(gam)):
++        if np.abs(shapes[i] - shapes[use[-1]]).max() > tol: use.append(i)
++    mid = [(a + b) // 2 for a, b in zip(use, use[1:] + [len(gam) - 1])]; par = []; x = tk - tk.mean(); x = np.ascontiguousarray(x / (x @ x)); S = slib(); gk = make_geo(tile, tk, tile.R[k])
++    for i in range(len(use)):
++        ds = 1 / gam[use[i]:(use[i + 1] if i + 1 < len(use) else len(gam))]; c = 1 / gam[mid[i]]; R = []
++        for d in sorted({ds[0], ds[-1], c, *ds[::6]}):
++            a, b = tile.grid(d, cfg['dv']); v = np.empty((len(a), 2)); S.rates_c(ctypes.byref(gk[0]), d, len(a), p(a), p(b), p(x), p(v)); s = np.hypot(*v.T); j = np.where((s >= cfg['rate'][0]) & (s <= cfg['rate'][1]))[0]   # x sums to 0
++            R.append(np.c_[np.full(len(j), d), a[j], b[j], v[j]])
++        R = np.concatenate(R); key = np.round(R[:, 3:] / cfg['dv']).astype(int); u, first, inv = np.unique(key @ [100003, 1], return_index=True, return_inverse=True)
++        o = np.lexsort((np.arange(len(R)), np.abs(R[:, 0] - c), inv)); win = o[np.searchsorted(inv[o], np.arange(len(u)))]; par.append(R[win[np.argsort(first)]])
++    return np.concatenate(par), len(use)
++
++
++def plan(F_, tile, par, sign):
++    """order() and plan() once per tile: the reversed tracks have the same shifts with the other sign (rounding is symmetric)."""
++    from . import stack
++    if not hasattr(tile, '_plan') or tile._plan[0] is not par: o = stack.order(par); tile._plan = par, o, stack.plan(F_, tile, par[o], 1)
++    _, o, q = tile._plan
++    return (o, q) if sign > 0 else (o, {**q, 'ds': np.ascontiguousarray(-q['ds']), 'ex': np.ascontiguousarray(-q['ex'])})
++
++
++def noise(F_, tile, par, sign, x0, y0, dmin, n=9000, seed=1):
++    """stack.noise with the paths and the sums in C. b comes back as one total per track."""
++    from . import stack
++    S = slib(); real = stack.score
++    class T_:                                                       # same code path for everything but the sums
++        @staticmethod
++        def paths(dl, va, vb): return _Lazy(dl, va, vb), _Lazy(dl, va, vb)
++    def score(_, X, Y):
++        dl, va, vb, ox, oy = [np.ascontiguousarray(q, 'f8') for q in (*X.par, X.off, Y.off)]; m = len(dl); T = len(tile.t); px = np.empty((m, T), 'f4'); py = np.empty((m, T), 'f4')
++        S.paths_f(ctypes.byref(geo(tile)), m, p(dl), p(va), p(vb), sign, p(ox), p(oy), p(px), p(py)); a = np.empty(m, 'f4'); b = np.empty(m, 'f4')
++        from .clean import UN, UD
++        S.direct_t(p(F_.N), p(F_.D), F_.N.shape[1], T, m, p(px), p(py), UN, UD, p(a), p(b)); return a[:, None], b[:, None], a / np.sqrt(np.maximum(b, 1e-3))
++    stack.score = score
++    try: return stack.noise(F_, T_, par, sign, x0, y0, dmin, n, seed)
++    finally: stack.score = real
++
++
++class _Lazy:
++    """Stands for sign * paths + offsets until score() needs it."""
++    def __init__(s, *par): s.par = par
++    def __rmul__(s, sign): return s
++    def __add__(s, off): s.off = np.ravel(off); return s
++
++
++def refine(F_, tile, Pk, sign, xy):
++    """stack.refine for all peaks of a tile at once: list of ((x, y, delta, va, vb), score, (seg N, seg D))."""
++    from .clean import UN, UD
++    from .stack import NG
++    m = len(Pk)
++    if not m: return []
++    tile.reflex(np.zeros(1)); g, o = tile._rf; g = np.ascontiguousarray(g, 'f8'); o = np.ascontiguousarray(o[:, [0, 2, 1, 3]], 'f8'); c = F_.cfg
++    pxrad = np.linalg.norm(tile.co[1:3], axis=1).mean() * 100; J = tile.co[1:3].T * 100 / pxrad; lim = np.log([c['delta'][0] * .85, c['delta'][1] * 1.2])
++    f = Ref(pxrad=pxrad, J=(ctypes.c_double * 4)(*J.ravel()), dlo=lim[0], dhi=lim[1], rlo=c['rate'][0], rhi=c['rate'][1], dv=c['dv'], rg=p(g), ro=p(o), nr=len(g))
++    inp = np.ascontiguousarray(np.c_[xy, Pk[:, :3]], 'f8'); out = np.empty((m, 6)); a = np.empty((m, NG), 'f4'); b = np.empty((m, NG), 'f4'); seg = np.ascontiguousarray(F_.g, 'i4')
++    slib().refine_c(p(F_.N), p(F_.D), F_.N.shape[1], ctypes.byref(geo(tile)), ctypes.byref(f), p(seg), NG, sign, m, p(inp), p(out), p(a), p(b), UN, UD)
++    return [(tuple(map(float, q[:5])), float(q[5]), (a[i], b[i])) for i, q in enumerate(out)]
++
++
++# ------------------------------------------------------------------ depth: planted objects only in the rows that are cleaned
++def planted(d, mode, add):
++    """strip() for work(): copies the rows and adds the stamps with the same rounding as inject.run (float32 sum, stored as float16)."""
++    def strip(cube, a, b):
++        S = np.array(cube[:, a:b])
++        for i, Ls in add.items():
++            Q = [(cx, cy, k) for cx, cy, k in Ls if cy + 6 > a and cy - 5 < b]
++            if not Q: continue
++            z = S[i].astype('f4')
++            for cx, cy, k in Q: u, v = max(cy - 5, a), min(cy + 6, b); z[u - a:v - a, cx - 5:cx + 6] += k[u - cy + 5:v - cy + 5]
++            S[i] = z
++        return S
++    return strip
++
++
++_D = {}
++
++
++def _depth_job(q): a, half = q; return work(a, planted(*_D['x']), half)
++
++
++def depth_clean(d, mode, add, rows, bins):
++    """The two strips of depth.run as four jobs. The processes are forked and see the stamps without copying."""
++    from multiprocessing import get_context
++    _D['x'] = d, mode, add
++    with get_context('fork').Pool(4) as pool: pool.map(_depth_job, [((str(d), y, mode, '_dep', bins, 'cube.npy'), h) for y in rows for h in (0, 1)], chunksize=1)
++
++
++# ------------------------------------------------------------------ after the search, and between fields
++def unique_tracks(X, r=6., n=2):
++    """The loop of report.dedupe, one array operation per peak: indices of tracks that share fewer than n places with a kept one."""
++    X = np.asarray(X); K = np.empty_like(X); keep = []
++    for i in range(len(X)):
++        if keep and ((np.hypot(*(X[i] - K[:len(keep)]).transpose(2, 0, 1)) < r).sum(1) >= n).any(): continue
++        K[len(keep)] = X[i]; keep.append(i)
++    return keep
++
++
++@functools.lru_cache(4)
++def known_list(f, stamp): return json.loads(Path(f).read_text())      # known.match reads the 1 MB list again for every peak
++
++
++def ahead(sec, cam, ccd):
++    """Load the next field and make its list of known objects in a process of low priority. field.main waits for it if it comes to that field."""
++    d = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}'; d.mkdir(parents=True, exist_ok=True); log = open(H.parent / 'data' / f'ahead_{d.name}.log', 'w')
++    q = subprocess.Popen(['nice', '-n', '10', sys.executable, '-m', 'search.fast', 'ahead', *map(str, (sec, cam, ccd))], cwd=H.parent, stdout=log, stderr=log, start_new_session=True); (d / 'ahead.pid').write_text(str(q.pid)); return q
++
++
++@functools.lru_cache(4)
++def _at(sector, cam, ccd, t0, stamp):
++    """Place and possible velocities of every known object at t0, as known.match computes them, once for all peaks."""
++    from .known import load_known, CubicSpline
++    Z, XY, VS = [], [], []
++    for z in load_known(sector, cam, ccd):
++        vs = [(z['vx'], z['vy'])]
++        if len(z.get('track', ())) > 1:
++            A = np.array(z['track']); t = A[:, 0]
++            if not t[0] - 1.5 <= t0 <= t[-1] + 1.5: continue
++            if len(t) > 3: X, Y = CubicSpline(t, A[:, 1:3])(t0)
++            else: X, Y = np.interp(t0, t, A[:, 1]), np.interp(t0, t, A[:, 2])
++            for hw in (3, 6):
++                q = np.abs(t - t0) <= hw
++                if q.sum() > 2: vs.append((np.polyfit(t[q], A[q, 1], 1)[0], np.polyfit(t[q], A[q, 2], 1)[0]))
++        else:
++            if not z['on_chip'][0] - .5 <= t0 <= z['on_chip'][1] + .5: continue
++            X, Y = z['x'] + z['vx'] * (t0 - z['btjd_mid']), z['y'] + z['vy'] * (t0 - z['btjd_mid'])
++        Z.append(z); XY.append((X, Y)); VS.append(vs)
++    return Z, np.array(XY, float).reshape(-1, 2), VS
++
++
++def match_known(sector, cam, ccd, t0, x, y, vx, vy, tol_px, tol_v):
++    from .known import OUT, load_known
++    f = OUT / f's{sector:04}_c{cam}_ccd{ccd}.json'; f.exists() or load_known(sector, cam, ccd); Z, XY, VS = _at(sector, cam, ccd, t0, f.stat().st_mtime_ns); out = []
++    s = np.hypot(XY[:, 0] - x, XY[:, 1] - y)
++    for i in np.where(s <= tol_px)[0]:
++        dv = float(min(np.hypot(a - vx, b - vy) for a, b in VS[i]))
++        if dv <= tol_v: out.append({**Z[i], 'sep_px': round(float(s[i]), 2), 'dv': round(dv, 3)})
++    return sorted(out, key=lambda z: z['sep_px'])
++
++
++def known_aside(sec, cam, ccd):
++    from .known import OUT
++    if (OUT / f's{sec:04}_c{cam}_ccd{ccd}.json').exists(): return None
++    return subprocess.Popen([sys.executable, '-m', 'search.known', *map(str, (sec, cam, ccd))], cwd=H.parent, stdout=subprocess.DEVNULL)
++
++
++def wait_ahead(sec, cam, ccd):
++    """If a process of ahead() is still at work on this field, wait for its end; if it died, the normal way starts from the beginning."""
++    f = H.parent / 'data' / f's{sec:04}_{cam}_{ccd}' / 'ahead.pid'
++    if not f.exists(): return
++    pid = int(f.read_text())
++    if pid == os.getpid(): return
++    while (c := Path(f'/proc/{pid}/cmdline')).exists() and b'ahead' in c.read_bytes(): time.sleep(.5)
++    f.unlink(missing_ok=True)
++
++
++if __name__ == '__main__':
++    from . import load, known, prf
++    a = list(map(int, sys.argv[2:5])); q = known_aside(*a); load.main(*a); q and q.wait(); known.load_known(*a); prf.raw(*a); print('ahead: ready', flush=True)
+diff --git a/search/field.py b/search/field.py
+index 81f9145..570d3bc 100644
+--- a/search/field.py
++++ b/search/field.py
+@@ -6,7 +6,7 @@ dies can be started again with the same command. The big cubes are deleted at th
+ """
+ import json, sys, time, shutil, numpy as np, traceback
+ from pathlib import Path
+-from . import load, clean, stack, report, depth, vet, cuts
++from . import load, clean, stack, report, depth, vet, cuts, fast
+ from .known import load_known
+ THR = cuts.THR
+ ROOT = Path(__file__).resolve().parent.parent
+@@ -21,17 +21,24 @@ def tidy(sec, cam, ccd):
+     shutil.rmtree(d)
+ 
+ 
+-def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
++def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True, nxt=None):
+     name = f's{sec:04}_{cam}_{ccd}'; out = ROOT / 'results' / f'part-{part}'; out.mkdir(parents=True, exist_ok=True); f = out / (name + ('' if mode == 'fast' else '_' + mode) + '.json')
+     if f.exists(): print('already done', f); return json.load(open(f))
+     free = shutil.disk_usage(ROOT).free / 1e9
+     if free < 17 and not (ROOT / 'data' / name / 'cube.npy').exists(): raise SystemExit(f'only {free:.0f} GB free, a field needs 17')
+-    t0 = time.time(); d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); K = load_known(sec, cam, ccd); a = time.time()
++    t0 = time.time()
++    if fast.on('ahead'): fast.wait_ahead(sec, cam, ccd)
++    side = fast.known_aside(sec, cam, ccd) if fast.on('load') else None      # the list of known objects is made while the frames load
++    d = load.main(sec, cam, ccd); T = dict(load=time.time() - t0); a = time.time()
++    if side: side.wait()
++    K = load_known(sec, cam, ccd); T['known'] = time.time() - a
++    if nxt and fast.on('ahead') and shutil.disk_usage(ROOT).free / 1e9 > 25: fast.ahead(*nxt)
++    a = time.time()
+     if not (d / f't_{mode}.json').exists(): clean.run(d, mode)
+     T['clean'] = time.time() - a; a = time.time(); stack.run(d, mode); T['search'] = time.time() - a; a = time.time()
+     dp = d / f'depth_{mode}.json'
+     if dep and not dp.exists(): json.dump(depth.run(d, mode), open(dp, 'w'))
+-    D = json.load(open(dp)) if dep else {}; D.pop('all', None); T['depth'] = time.time() - a
++    D = json.load(open(dp)) if dep else {}; D.pop('all', None); T['depth'] = time.time() - a; a = time.time()
+     R = report.summary(d, mode, zmin=6.0); F = stack.Field(d, mode); cand = []
+     for s, n in ((1, 'fwd'), (-1, 'rev')):
+         for i, h in enumerate([h for h in R[n] if h['good'] and h['z'] >= THR]):
+@@ -41,7 +48,7 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
+     raw = {n: {str(t): int(sum(h['z'] >= t for h in H)) for t in (7, 7.5, 8)} for n, H in R.items()}
+     truth = [dict(name=o['name'], V=o['V'], rate=o['rate_px_day'], r=o['r_au'], x=o['x'], y=o['y'], on_chip=o['on_chip'],
+                   z=max([h['z'] for h in R['fwd'] if o['name'] in [q['name'] for q in h.get('known', [])]], default=None)) for o in K if o['V'] < 22.5 and stack.geom.RANGES[mode]['rate'][0] <= o['rate_px_day'] <= stack.geom.RANGES[mode]['rate'][1]]
+-    m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
++    T['report'] = time.time() - a; m = F.meta; res = dict(sector=sec, cam=cam, ccd=ccd, mode=mode, frames=m['frames'], bins=len(F.t), tref=F.tref, seconds={k: round(v) for k, v in T.items()}, threshold=THR, noisy=bool(count['rev']['7.5'] > 10), count=count, raw=raw, depth=D,
+                            known_in_range=truth, tiles={n: len(json.load(open(d / f'peaks_{mode}_{n}.json'))) for n in ('fwd', 'rev')},
+                            peaks={n: [{k: v for k, v in h.items()} for h in H if h['z'] >= 6.5] for n, H in R.items()})
+     out.mkdir(parents=True, exist_ok=True); json.dump(res, open(f, 'w'), default=float)
+@@ -53,6 +60,7 @@ def main(sec, cam, ccd, part='a', keep=False, mode='fast', dep=True):
+ 
+ 
+ if __name__ == '__main__':
++    nxt = [list(map(int, v[5:].split(','))) for v in sys.argv if v.startswith('next=')]; nxt = nxt[0] if nxt else None      # next=S,CAM,CCD: loaded meanwhile (TESS_FAST)
+     a = list(map(int, sys.argv[1:4])); part = sys.argv[4] if len(sys.argv) > 4 else 'a'; modes = [m for m in ('fast', 'slow') if m in sys.argv[5:]] or ['fast', 'slow']
+-    for m in modes: main(*a, part, keep=True, mode=m)
++    for m in modes: main(*a, part, keep=True, mode=m, nxt=nxt if m == modes[0] else None)
+     if 'keep' not in sys.argv: tidy(*a)
+diff --git a/search/fsearch.c b/search/fsearch.c
+new file mode 100644
+index 0000000..1122839
+--- /dev/null
++++ b/search/fsearch.c
+@@ -0,0 +1,106 @@
++/* Track geometry, noise sample and refinement of stack.py in C (search/fast.py). Same formulas in double precision, same order of steps. */
++#include "stack.c"
++typedef struct { int T; const double*dt,*Rn,*Re,*Rq,*co,*R0,*n,*e,*q; double GM; } Geo;   /* co: 10 x 2 */
++/* path offsets of one track at the tile's times, as geom.Tile.paths */
++static void path1(const Geo*g,double dl,double va,double vb,double*X,double*Y){
++  double P0[3],r2=0,pn=0,pe=0,pq=0; for(int i=0;i<3;i++){ P0[i]=g->R0[i]+dl*g->n[i]; r2+=P0[i]*P0[i]; pn+=P0[i]*g->n[i]; pe+=P0[i]*g->e[i]; pq+=P0[i]*g->q[i]; }
++  double u=.5*g->GM/(r2*sqrt(r2)); const double*c=g->co; double cx[10],cy[10]; for(int i=0;i<10;i++){cx[i]=c[2*i];cy[i]=c[2*i+1];}
++  for(int k=0;k<g->T;k++){ double t=g->dt[k],s=1-u*t*t,z=100/(pn*s-g->Rn[k]),a=(pe*s-g->Re[k]+va*t)*z,b=(pq*s-g->Rq[k]+vb*t)*z;
++    X[k]=cx[0]+a*(cx[1]+a*(cx[3]+a*cx[6])+b*(cx[4]+a*cx[7]+b*cx[8]))+b*(cx[2]+b*(cx[5]+b*cx[9]));
++    Y[k]=cy[0]+a*(cy[1]+a*(cy[3]+a*cy[6])+b*(cy[4]+a*cy[7]+b*cy[8]))+b*(cy[2]+b*(cy[5]+b*cy[9])); } }
++void paths_f(const Geo*g,int m,const double*dl,const double*va,const double*vb,int sign,const double*ox,const double*oy,float*px,float*py){
++  double X[4096],Y[4096]; for(int j=0;j<m;j++){ path1(g,dl[j],va[j],vb[j],X,Y); float*a=px+(long)j*g->T,*b=py+(long)j*g->T; for(int k=0;k<g->T;k++){ a[k]=sign*X[k]+ox[j]; b[k]=sign*Y[k]+oy[j]; } } }
++/* the sums of direct(), bin by bin instead of track by track: neighbouring reads stay in the same frame. Totals over all segments only. */
++void direct_t(const i8*N,const i8*D,int SZ,int T,int m,const float*px,const float*py,float un,float ud,float*a,float*b){
++  float*x=aligned_alloc(64,(4L*m+63)/64*64),*y=aligned_alloc(64,(4L*m+63)/64*64); memset(a,0,4L*m); memset(b,0,4L*m); const int B=64;
++  for(int k0=0;k0<T;k0+=B){ int k1=k0+B<T?k0+B:T; static __thread float tx[64*16384],ty[64*16384]; for(int j=0;j<m;j++) for(int k=k0;k<k1;k++){ tx[(long)(k-k0)*m+j]=px[(long)j*T+k]; ty[(long)(k-k0)*m+j]=py[(long)j*T+k]; }
++    for(int k=k0;k<k1;k++){ const float*X=tx+(long)(k-k0)*m,*Y=ty+(long)(k-k0)*m; const i8*n=N+(long)k*SZ*SZ,*d=D+(long)k*SZ*SZ;
++      for(int j=0;j<m;j++){ int ix=floorf(X[j]),iy=floorf(Y[j]); if(ix<0||iy<0||ix>=SZ-1||iy>=SZ-1) continue; float u=X[j]-ix,v=Y[j]-iy; long o=(long)iy*SZ+ix; const i8*p=n+o,*q=d+o;
++        a[j]+=((1-v)*((1-u)*p[0]+u*p[1])+v*((1-u)*p[SZ]+u*p[SZ+1]))/un; b[j]+=((1-v)*((1-u)*q[0]+u*q[1])+v*((1-u)*q[SZ]+u*q[SZ+1]))/ud; } } }
++  free(x); free(y); }
++typedef struct { double pxrad,J[4],dlo,dhi,rlo,rhi,dv; const double*rg,*ro; int nr; } Ref;    /* reflex table: rg log distance, ro (nr,4) e0,n0,ve,vn; J row-major detector x (e,n) */
++static void reflex(const Ref*f,double x,double*o){ const double*g=f->rg; int n=f->nr; if(x<=g[0]){memcpy(o,f->ro,32);return;} if(x>=g[n-1]){memcpy(o,f->ro+4*(n-1),32);return;}
++  int i=(int)((x-g[0])/(g[1]-g[0])); if(i>n-2)i=n-2; while(i>0&&g[i]>x)i--; while(i<n-2&&g[i+1]<=x)i++; double w=(x-g[i])/(g[i+1]-g[i]); for(int k=0;k<4;k++) o[k]=f->ro[4*i+k]+w*(f->ro[4*i+4+k]-f->ro[4*i+k]); }
++/* stack.refine for m peaks. in (m,5): x, y, delta, va, vb. out (m,6): x, y, delta, va, vb, score; sN, sD (m,G) */
++void refine_c(const i8*N,const i8*D,int SZ,const Geo*g,const Ref*f,const int*seg,int G,int sign,int m,const double*in,double*out,float*sN,float*sD,float un,float ud){
++  int T=g->T; double X[4096],Y[4096]; float px[4096],py[4096];
++  for(int i=0;i<m;i++){ const double*p=in+5*i; double c[5],q[4],best=0; float bN[64],bD[64],a[64],b[64]; reflex(f,log(p[2]),q);
++    c[0]=p[0]+sign*(f->J[0]*q[0]+f->J[1]*q[1]); c[1]=p[1]+sign*(f->J[2]*q[0]+f->J[3]*q[1]); c[2]=p[3]/p[2]*f->pxrad+q[2]; c[3]=p[4]/p[2]*f->pxrad+q[3]; c[4]=log(p[2]);
++    double st[5]={.5,.5,f->dv*.5,f->dv*.5,.08};
++    #define EV(C,A_,B_,z_) { double Q_[4]; reflex(f,C[4],Q_); double dl=exp(C[4]),va=(C[2]-Q_[2])*dl/f->pxrad,vb=(C[3]-Q_[3])*dl/f->pxrad,ox=C[0]-sign*(Q_[0]*f->J[0]+Q_[1]*f->J[1]),oy=C[1]-sign*(Q_[0]*f->J[2]+Q_[1]*f->J[3]); \
++      double r2=0; for(int k=0;k<3;k++){ double w=g->R0[k]+dl*g->n[k]; r2+=w*w; } double sp=sqrt(C[2]*C[2]+C[3]*C[3]); \
++      path1(g,dl,va,vb,X,Y); for(int k=0;k<T;k++){ px[k]=sign*X[k]+ox; py[k]=sign*Y[k]+oy; } direct(N,D,SZ,T,1,px,py,seg,G,un,ud,A_,B_); float s_=0,w_=0; for(int k=0;k<G;k++){s_+=A_[k];w_+=B_[k];} \
++      z_=(va*va+vb*vb>1.95*g->GM/sqrt(r2)||sp<f->rlo-.15||sp>f->rhi+.15)?-9.:s_/sqrtf(w_>1e-3f?w_:1e-3f); }
++    EV(c,bN,bD,best);
++    for(int it=0;it<24;it++){ double zb=-1e30,cb[5]; float tN[64],tD[64];
++      for(int d=0;d<5;d++) for(int s=-1;s<=1;s+=2){ double C[5]; memcpy(C,c,40); C[d]+=s*st[d]; if(C[4]<f->dlo)C[4]=f->dlo; if(C[4]>f->dhi)C[4]=f->dhi; double z; EV(C,a,b,z); if(z>zb){ zb=z; memcpy(cb,C,40); memcpy(tN,a,4*G); memcpy(tD,b,4*G); } }
++      if(zb>best+1e-4){ memcpy(c,cb,40); best=zb; memcpy(bN,tN,4*G); memcpy(bD,tD,4*G); } else for(int d=0;d<5;d++) st[d]/=2;
++      if(st[0]<.06) break; }
++    double Q[4]; reflex(f,c[4],Q); double dl=exp(c[4]),*o=out+6*i; o[0]=c[0]-sign*(Q[0]*f->J[0]+Q[1]*f->J[1]); o[1]=c[1]-sign*(Q[0]*f->J[2]+Q[1]*f->J[3]); o[2]=dl; o[3]=(c[2]-Q[2])*dl/f->pxrad; o[4]=(c[3]-Q[3])*dl/f->pxrad; o[5]=best; memcpy(sN+(long)i*G,bN,4*G); memcpy(sD+(long)i*G,bD,4*G); } }
++/* mean velocity (sum of x_k path_k) of m tracks at one distance */
++void rates_c(const Geo*g,double dl,int m,const double*va,const double*vb,const double*x,double*v){ double X[4096],Y[4096]; for(int j=0;j<m;j++){ path1(g,dl,va[j],vb[j],X,Y); double a=0,b=0; for(int k=0;k<g->T;k++){a+=x[k]*X[k];b+=x[k]*Y[k];} v[2*j]=a; v[2*j+1]=b; } }
++
++/* search2 with a first look in int8. Level 1 is the same (text copied from stack.c). Its sums are also kept as int8, rounded to steps of 2^r; 64 pixels at a
++ time are added in level 2, and only where that sum could reach the floor (rounding allowed for) are the int16 sums of search2 made. That sum
++ is made in two halves of the segments. Where the largest values of the pieces show that a half could pass 127 steps, the int16 sums are made in any case,
++ so the map is the same as that of search2, always. */
++int search3(const i8*N,const i8*D,int SZ,int nseg,const int*tb,int nl1,const int*l1seg,const i16*ds,const long*dsoff,
++  int x0,int y0,int B,int nt,const int*e2,const i16*ex,float un,float ud,float dmin,const float*wt,float floor_,float*best,int*idx,float*bestd,double*tm2){
++  double t0=omp_get_wtime(); int*bx=malloc(16L*nl1); long*pos=malloc(sizeof(long)*nl1); long tot=0;
++  for(int e=0;e<nl1;e++){ bx[4*e]=bx[4*e+1]=1<<20; bx[4*e+2]=bx[4*e+3]=-(1<<20); }
++  for(long j=0;j<nt;j++) for(int s=0;s<nseg;s++){ int*b=bx+4*e2[j*nseg+s]; const i16*q=ex+2*(j*nseg+s);
++    if(q[0]<b[0])b[0]=q[0]; if(q[1]<b[1])b[1]=q[1]; if(q[0]>b[2])b[2]=q[0]; if(q[1]>b[3])b[3]=q[1]; }
++  for(int e=0;e<nl1;e++){ int*b=bx+4*e; b[2]=(b[2]-b[0]+B+31)/32*32; b[3]=b[3]-b[1]+B; pos[e]=tot; tot+=(long)b[2]*b[3]; }
++  static i16*buf=0; static long cap=0; if(2*tot+256>cap){ free(buf); cap=(long)((2*tot+256)*1.15); long by=(cap*2/2097152+1)*2097152; buf=aligned_alloc(2097152,by); if(!buf){cap=0;return -1;} madvise(buf,by,MADV_HUGEPAGE); }
++  i16*SN=buf,*SD=buf+((tot+63)/64)*64;
++  // level 1, segment by segment: copy the region it needs into a compact zero-padded block, then sum in bands of rows
++  #pragma omp parallel
++  { i8*C=0; long cc=0;
++  #pragma omp for schedule(dynamic,1)
++  for(int s=0;s<nseg;s++){ int n0=tb[s],nk=tb[s+1]-n0,xa=1<<20,ya=1<<20,xb=-(1<<20),yb=-(1<<20),oa=1<<20,ob=-(1<<20);
++    for(int e=0;e<nl1;e++) if(l1seg[e]==s){ const int*c=bx+4*e; if(c[1]<oa)oa=c[1]; if(c[1]+c[3]>ob)ob=c[1]+c[3];
++      for(int k=0;k<nk;k++){ const i16*q=ds+2*(dsoff[e]+k); if(c[0]+q[0]<xa)xa=c[0]+q[0]; if(c[1]+q[1]<ya)ya=c[1]+q[1]; if(c[0]+c[2]+q[0]>xb)xb=c[0]+c[2]+q[0]; if(c[1]+c[3]+q[1]>yb)yb=c[1]+c[3]+q[1]; } }
++    if(xb<xa) continue;
++    long W=((xb-xa+63)/64)*64+64,H=yb-ya,P=W*H,by=((2*P*nk)/2097152+1)*2097152; if(by>cc){ free(C); C=aligned_alloc(2097152,by); cc=by; madvise(C,by,MADV_HUGEPAGE); }
++    int u0=x0+xa<0?-(x0+xa):0,u1=x0+xb>SZ?SZ-x0-xa:xb-xa;
++    for(int k=0;k<nk;k++) for(long y=0;y<H;y++){ i8*a=C+(2*k*H+y)*W,*b=C+((2*k+1)*H+y)*W; long Y=y0+ya+y; memset(a,0x80,W); memset(b,0x80,W);
++      if(Y>=0&&Y<SZ&&u1>u0){ long o=((long)(n0+k)*SZ+Y)*SZ+x0+xa; const i8*p=N+o,*q=D+o; for(int x=u0;x<u1;x++){ a[x]=p[x]^0x80; b[x]=q[x]^0x80; } } }
++    for(int o0=oa;o0<ob;o0+=16) for(int e=0;e<nl1;e++) if(l1seg[e]==s){ const int*c=bx+4*e; int w=c[2]; int ra=o0-c[1],rb=ra+16; if(ra<0)ra=0; if(rb>c[3])rb=c[3];
++      for(int r=ra;r<rb;r++) for(int m=0;m<2;m++){ i16*O=(m?SD:SN)+pos[e]+(long)r*w; const i8*p[256]; for(int k=0;k<nk;k++){ const i16*q=ds+2*(dsoff[e]+k); p[k]=C+((2*k+m)*H+(c[1]+q[1]+r-ya))*W+c[0]+q[0]-xa; }
++        /* bytes are stored plus 128. Words hold 256 odd + even: the sum of words minus 256 times the sum of the odd bytes is the sum of the even ones (mod 65536) */
++        const __m512i lo=_mm512_set_epi16(47,15,46,14,45,13,44,12,43,11,42,10,41,9,40,8,39,7,38,6,37,5,36,4,35,3,34,2,33,1,32,0),hi=_mm512_add_epi16(lo,_mm512_set1_epi16(16)),bias=_mm512_set1_epi16(128*nk); int x=0;
++        for(;x+64<=w;x+=64){ __m512i v=_mm512_setzero_si512(),d=v; for(int k=0;k<nk;k++){ __m512i a=_mm512_loadu_si512(p[k]+x); v=_mm512_add_epi16(v,a); d=_mm512_add_epi16(d,_mm512_srli_epi16(a,8)); }
++          __m512i c=_mm512_sub_epi16(_mm512_sub_epi16(v,_mm512_slli_epi16(d,8)),bias); d=_mm512_sub_epi16(d,bias); _mm512_storeu_si512(O+x,_mm512_permutex2var_epi16(c,lo,d)); _mm512_storeu_si512(O+x+32,_mm512_permutex2var_epi16(c,hi,d)); }
++        for(;x<w;x+=32){ __m512i v=_mm512_setzero_si512(); for(int k=0;k<nk;k++) v=_mm512_add_epi16(v,_mm512_cvtepu8_epi16(_mm256_loadu_si256((const void*)(p[k]+x)))); _mm512_storeu_si512(O+x,_mm512_sub_epi16(v,bias)); } } }
++  } free(C); }
++  double t1=omp_get_wtime(); const int RB=8; float fu=sqrtf(ud)/un; float w1=0; for(int j=0;j<nt;j++) if(wt[j]>w1) w1=wt[j];
++  float t0_=floor_/w1*sqrtf(dmin)*un; int r8=0; while(r8<8&&t0_/(2<<r8)>=26) r8++;          /* lowest threshold of any track: 26 to 52 steps */
++  static i8*b8=0; static long c8=0; if(tot+256>c8){ free(b8); c8=(long)((tot+256)*1.15); long by=(c8/2097152+1)*2097152; b8=aligned_alloc(2097152,by); if(!b8){c8=0;return -1;} madvise(b8,by,MADV_HUGEPAGE); }
++  { __m512i h=_mm512_set1_epi16(r8?1<<(r8-1):0); for(long i=0;i<tot;i+=32) _mm256_storeu_si256((void*)(b8+i),_mm512_cvtsepi16_epi8(_mm512_srai_epi16(_mm512_adds_epi16(_mm512_loadu_si512(SN+i),h),r8))); }
++  /* least variance sum in windows of 16 rows x 64 columns that start every 8 rows and 32 columns: any 8 x 32 px piece of a sum lies in one of them */
++  long*mp=malloc(sizeof(long)*nl1); long mt=0; for(int e=0;e<nl1;e++){ mp[e]=mt; mt+=(long)(bx[4*e+2]/32+9)*(bx[4*e+3]/8+2); } i16*MN=aligned_alloc(64,(mt*2/64+2)*64),*MX=aligned_alloc(64,(mt*2/64+2)*64);
++  for(int e=0;e<nl1;e++){ int w=bx[4*e+2],h=bx[4*e+3],nx=w/32,ny=(h+7)/8,sx=nx+9; i16*m=MN+mp[e],*mx=MX+mp[e]; i16 tmp[64]; const i16*d=SD+pos[e],*nn_=SN+pos[e]; long nn=(long)sx*(h/8+2); for(long k=0;k<nn;k++){ m[k]=32767; mx[k]=0; }
++    for(int y=0;y<ny;y++) for(int x=0;x<nx;x++){ __m512i v=_mm512_set1_epi16(32767),u=_mm512_setzero_si512(); for(int r=8*y;r<8*y+8&&r<h;r++){ v=_mm512_min_epi16(v,_mm512_loadu_si512(d+(long)r*w+32*x)); u=_mm512_max_epi16(u,_mm512_loadu_si512(nn_+(long)r*w+32*x)); } _mm512_storeu_si512(tmp,v); _mm512_storeu_si512(tmp+32,u); i16 a=32767,c=0; for(int k=0;k<32;k++){ if(tmp[k]<a) a=tmp[k]; if(tmp[32+k]>c) c=tmp[32+k]; } c=(c>>r8)+1;
++      for(int p=y?y-1:0;p<=y;p++) for(int q=x?x-1:0;q<=x;q++) { if(a<m[p*sx+q]) m[p*sx+q]=a; if(c>mx[p*sx+q]) mx[p*sx+q]=c; } } }
++  for(int yb=0;yb<B;yb+=RB){ int nr=yb+RB>B?B-yb:RB; long po[64]; int wd[64];
++    for(int j=0;j<nt;j++){ __m128i lb=_mm_setzero_si128(),h0=lb,h1=lb; const int S2=nseg/2;
++      for(int s=0;s<nseg;s++){ int e=e2[(long)j*nseg+s]; const i16*q=ex+2*((long)j*nseg+s); const int*c=bx+4*e; int oy=yb+q[1]-c[1],ox=q[0]-c[0]; po[s]=pos[e]+(long)oy*c[2]+ox; wd[s]=c[2]; long wi=mp[e]+(oy>>3)*(c[2]/32+9)+(ox>>5); __m128i z=_mm_loadu_si128((const void*)(MN+wi)),z2=_mm_loadu_si128((const void*)(MX+wi)); if(s<S2) h0=_mm_adds_epi16(h0,z2); else h1=_mm_adds_epi16(h1,z2); lb=s?_mm_adds_epi16(lb,z):z; }
++      __m256 lw=_mm256_max_ps(_mm256_set1_ps(dmin*ud),_mm256_cvtepi32_ps(_mm256_cvtepi16_epi32(lb))); __m256i ti=_mm256_sub_epi32(_mm256_cvttps_epi32(_mm256_mul_ps(_mm256_set1_ps(floor_/wt[j]*un/sqrtf(ud)*.9999f),_mm256_sqrt_ps(lw))),_mm256_set1_epi32(1));
++      ti=_mm256_min_epi32(ti,_mm256_set1_epi32(32766)); int t16[8]; _mm256_storeu_si256((void*)t16,ti); __m512i T8[4]; { int q8=nseg*(r8?1<<(r8-1):0); int a8[8]; for(int k=0;k<8;k++){ int v=((t16[k]-q8)>>r8)-1; a8[k]=v>120?120:v; } for(int k=0;k<4;k++) T8[k]=_mm512_inserti64x4(_mm512_castsi256_si512(_mm256_set1_epi8((i8)a8[2*k])),_mm256_set1_epi8((i8)a8[2*k+1]),1); }
++      __m512 F=_mm512_set1_ps(fu*wt[j]),mn=_mm512_set1_ps(dmin*ud),fl=_mm512_set1_ps(floor_); __m512i J=_mm512_set1_epi32(j);
++      int force=_mm_movemask_epi8(_mm_packs_epi16(_mm_cmpgt_epi16(_mm_max_epi16(h0,h1),_mm_set1_epi16(127)),_mm_setzero_si128()));
++      for(int r=0;r<nr;r++){ __m512i a0,a1,a2,a3,c0,c1,c2,c3; int s=0; { const i8*p=b8+po[0]+(long)r*wd[0]; a0=_mm512_loadu_si512(p); a1=_mm512_loadu_si512(p+64); a2=_mm512_loadu_si512(p+128); a3=_mm512_loadu_si512(p+192); }
++        #define ADD4(a0,a1,a2,a3) { const i8*p=b8+po[s]+(long)r*wd[s]; a0=_mm512_adds_epi8(a0,_mm512_loadu_si512(p)); a1=_mm512_adds_epi8(a1,_mm512_loadu_si512(p+64)); a2=_mm512_adds_epi8(a2,_mm512_loadu_si512(p+128)); a3=_mm512_adds_epi8(a3,_mm512_loadu_si512(p+192)); }
++        for(s=1;s<S2;s++) ADD4(a0,a1,a2,a3); { const i8*p=b8+po[s]+(long)r*wd[s]; c0=_mm512_loadu_si512(p); c1=_mm512_loadu_si512(p+64); c2=_mm512_loadu_si512(p+128); c3=_mm512_loadu_si512(p+192); } for(s=S2+1;s<nseg;s++) ADD4(c0,c1,c2,c3);
++        __mmask64 k0=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a0,c0),T8[0]),k1=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a1,c1),T8[1]),k2=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a2,c2),T8[2]),k3=_mm512_cmpgt_epi8_mask(_mm512_adds_epi8(a3,c3),T8[3]); if(!(k0|k1|k2|k3|force)) continue;
++        uint32_t m8[8]={k0,k0>>32,k1,k1>>32,k2,k2>>32,k3,k3>>32};
++        for(int x=0;x<B;x+=32){ if(!m8[x>>5]&&!(force>>(x>>5)&1)) continue;
++        __m512i v=_mm512_loadu_si512(SN+po[0]+(long)r*wd[0]+x); for(int s=1;s<nseg;s++) v=_mm512_adds_epi16(v,_mm512_loadu_si512(SN+po[s]+(long)r*wd[s]+x));
++        __mmask32 any=_mm512_cmpgt_epi16_mask(v,_mm512_set1_epi16((i16)t16[x>>5])); if(!any) continue;
++        __m512i u=_mm512_loadu_si512(SD+po[0]+(long)r*wd[0]+x); for(int s=1;s<nseg;s++) u=_mm512_adds_epi16(u,_mm512_loadu_si512(SD+po[s]+(long)r*wd[s]+x));
++        for(int h=0;h<2;h++){ if(!((any>>(16*h))&0xFFFF)) continue; long g=(long)(yb+r)*B+x+16*h;
++          __m512 a=_mm512_cvtepi32_ps(_mm512_cvtepi16_epi32(h?_mm512_extracti64x4_epi64(v,1):_mm512_castsi512_si256(v))),b=_mm512_cvtepi32_ps(_mm512_cvtepi16_epi32(h?_mm512_extracti64x4_epi64(u,1):_mm512_castsi512_si256(u)));
++          __m512 z=_mm512_mul_ps(_mm512_mul_ps(a,F),_mm512_rsqrt14_ps(_mm512_max_ps(b,mn))); __m512 o=_mm512_max_ps(_mm512_loadu_ps(best+g),fl);
++          __mmask16 m=_mm512_mask_cmp_ps_mask(_mm512_cmp_ps_mask(b,mn,_CMP_GE_OQ),z,o,_CMP_GT_OQ);
++          if(m){_mm512_mask_storeu_ps(best+g,m,z); _mm512_mask_storeu_epi32(idx+g,m,J); _mm512_mask_storeu_ps(bestd+g,m,b);} } } } } }
++  if(tm2){tm2[0]=t1-t0;tm2[1]=omp_get_wtime()-t1;} free(pos); free(bx); free(mp); free(MN); free(MX); return 0; }
+diff --git a/search/geom.py b/search/geom.py
+index fd6f5d0..1866d9c 100644
+--- a/search/geom.py
++++ b/search/geom.py
+@@ -47,9 +47,11 @@ class Tile:
+         xi, eta = self.tan(v)
+         self.co = np.linalg.lstsq(self.basis(xi, eta), np.c_[X, Y], rcond=None)[0]
+         self.fiterr = np.abs(self.basis(xi, eta) @ self.co - np.c_[X, Y]).max()
+-        ec = SkyCoord(ra * u.rad, dec * u.rad).barycentrictrueecliptic
+         eps = np.deg2rad(23.4393); pole = np.array([0, -np.sin(eps), np.cos(eps)])
+-        east = np.cross(pole, self.n); self.east = east / np.linalg.norm(east); self.lat = ec.lat.deg
++        east = np.cross(pole, self.n); self.east = east / np.linalg.norm(east); self.radec = ra, dec
++
++    @property
++    def lat(self): return SkyCoord(self.radec[0] * u.rad, self.radec[1] * u.rad).barycentrictrueecliptic.lat.deg      # slow, and only written to inj files
+ 
+     def tan(self, v):
+         z = v @ self.n; return v @ self.e / z, v @ self.q / z
+diff --git a/search/inject.py b/search/inject.py
+index e928dea..7a3279a 100644
+--- a/search/inject.py
++++ b/search/inject.py
+@@ -11,10 +11,11 @@ VT = 0.65   # V - Tmag used in the literature for these objects (Han 2026, Walto
+ ZP = 20.44
+ 
+ 
+-def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='cube_inj.npy', backward=False, delta=None):
++def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='cube_inj.npy', backward=False, delta=None, stamps=None):
++    """stamps: first rows of the strips (128 rows) that are needed. No cube is written; returns (objects, {bin: [(x, y, stamp)]})."""
+     d = Path(d); meta = json.load(open(d / 'meta.json')); w = get_wcs(meta); cfg = geom.RANGES[mode]; r = np.random.default_rng(seed)
+     b = meta['bins']; t = np.array([q['btjd'] for q in b]); ib = [q['bin'] for q in b]; tref = (t[0] + t[-1]) / 2; obs = geom.observer(t)
+-    shutil.copyfile(d / src, d / dst); C = np.lib.format.open_memmap(d / dst, mode='r+'); out = []
++    out = []
+     sub = (np.arange(3) - 1) / 3 * meta['hours'] / 24; ts = (t[:, None] + sub).ravel(); Rs = obs(ts); add = {}
+     while len(out) < n:
+         x, y = r.uniform(5, 2042, 2); T = geom.Tile(w, x, y, t, obs, tref); dl = np.exp(r.uniform(*np.log(delta or cfg['delta']))); rh = np.linalg.norm(T.R0 + dl * T.n)
+@@ -24,12 +25,17 @@ def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='c
+         if not geom.REPORT[mode][0] <= sp <= geom.REPORT[mode][1]: continue
+         V = r.uniform(*mags); fl = 10 ** (-.4 * (V - VT - ZP)); A = prf.model(meta['sector'], meta['cam'], meta['ccd'], x, y); on = 0
+         X = P.reshape(len(t), 3, 2); c = np.rint(X[:, 1]).astype(int); K = np.zeros((len(t), 11, 11))
+-        for k in range(3): K += prf.stamp(A, X[:, k, 0] - c[:, 0], X[:, k, 1] - c[:, 1]) / 3
++        q = slice(None) if stamps is None else np.where((c[:, 0] >= 5) & (c[:, 0] < 2043) & np.any([(c[:, 1] > y0 - 11) & (c[:, 1] < y0 + 139) for y0 in stamps], 0))[0]
++        if stamps is None or len(q):
++            for k in range(3): K[q] += prf.stamp(A, X[q, k, 0] - c[q, 0], X[q, k, 1] - c[q, 1]) / 3
+         for i in range(len(t)):
+             cx, cy = c[i]
+             if not (5 <= cx < 2043 and 5 <= cy < 2043): continue
+-            add.setdefault(ib[i], []).append((cx, cy, (fl * K[i]).astype('f4'))); on += 1
+-        out.append(dict(x=x, y=y, va=float(va), vb=float(vb), vr=float(vr), vx=float(v[0]), vy=float(v[1]), rate=sp, delta=dl, r=float(rh), V=V, frac=on / len(t), lat=T.lat))
++            on += 1
++            if stamps is None or K[i].any(): add.setdefault(ib[i], []).append((cx, cy, (fl * K[i]).astype('f4')))
++        out.append(dict(x=x, y=y, va=float(va), vb=float(vb), vr=float(vr), vx=float(v[0]), vy=float(v[1]), rate=sp, delta=dl, r=float(rh), V=V, frac=on / len(t), **({} if stamps else dict(lat=T.lat))))
++    if stamps is not None: json.dump(out, open(d / f'inj_{mode}.json', 'w')); return out, add
++    shutil.copyfile(d / src, d / dst); C = np.lib.format.open_memmap(d / dst, mode='r+')
+     for i, L in add.items():
+         z = np.array(C[i], 'f4')
+         for cx, cy, k in L: z[cy - 5:cy + 6, cx - 5:cx + 6] += k
+diff --git a/search/known.py b/search/known.py
+index 856593c..cb9b2c6 100644
+--- a/search/known.py
++++ b/search/known.py
+@@ -502,6 +502,8 @@ def build(sector, cam, ccd, use_horizons=True, log=print):
+ 
+ def load_known(sector, cam, ccd, **k):
+     f = OUT / f's{sector:04}_c{cam}_ccd{ccd}.json'
++    from . import fast
++    if fast.on('report') and f.exists(): return fast.known_list(str(f), f.stat().st_mtime_ns)
+     return json.loads(f.read_text()) if f.exists() else build(sector, cam, ccd, **k)
+ 
+ 
+@@ -509,6 +511,8 @@ def match(sector, cam, ccd, btjd_ref, x, y, vx, vy, tol_px=6, tol_v=0.5):
+     """Known objects within tol_px of (x, y) at btjd_ref and within tol_v px/day of (vx, vy). The known velocity is
+     the closest of: whole-track fit, and fits over +-3 and +-6 days around btjd_ref. Objects faster than 25 px/day and fainter than V 17 have a
+     straight line only (wrong by up to about 7 px). Sorted by distance; each dict gets sep_px and dv."""
++    from . import fast
++    if fast.on('report'): return fast.match_known(sector, cam, ccd, btjd_ref, x, y, vx, vy, tol_px, tol_v)
+     out = []
+     for z in load_known(sector, cam, ccd):
+         vs = [(z['vx'], z['vy'])]
+diff --git a/search/load.py b/search/load.py
+index 1a4c40c..6bee5d6 100644
+--- a/search/load.py
++++ b/search/load.py
+@@ -116,13 +116,16 @@ def main(sec, cam, ccd, hours=1.0):
+     grp = np.floor((T - T[0]) / (hours / 24) + 0.25).astype(int)
+     bins = [np.where(grp == g)[0] for g in np.unique(grp)]
+     np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='w+', dtype='f2', shape=(len(bins), 2048, 2048)).flush()
+-    from multiprocessing import get_context
+-    from concurrent.futures import ProcessPoolExecutor, as_completed
+-    out = [None] * len(bins); done = 0; W = 4                     # 4 processes with 2 connections each
+-    with ProcessPoolExecutor(W, mp_context=get_context('spawn')) as p:
+-        for i, f in enumerate(as_completed([p.submit(chunk, str(d), [(b, [keys[j] for j in bins[b]]) for b in range(c, min(c + 6, len(bins)))]) for c in range(0, len(bins), 6)])):
+-            for b, o, k in f.result(): out[b] = o; done += k
+-            if i % 8 == 0: print(f'{time.time()-t0:.0f}s frames {done}/{n}', flush=True)
++    from . import fast
++    if fast.on('load'): out = fast.fill(d, ref, bins, keys, t0)
++    else:
++        from multiprocessing import get_context
++        from concurrent.futures import ProcessPoolExecutor, as_completed
++        out = [None] * len(bins); done = 0; W = 4                     # 4 processes with 2 connections each
++        with ProcessPoolExecutor(W, mp_context=get_context('spawn')) as p:
++            for i, f in enumerate(as_completed([p.submit(chunk, str(d), [(b, [keys[j] for j in bins[b]]) for b in range(c, min(c + 6, len(bins)))]) for c in range(0, len(bins), 6)])):
++                for b, o, k in f.result(): out[b] = o; done += k
++                if i % 8 == 0: print(f'{time.time()-t0:.0f}s frames {done}/{n}', flush=True)
+     (d / 'cube.tmp.npy').rename(d / 'cube.npy')
+     json.dump(dict(sector=sec, cam=cam, ccd=ccd, hours=hours, frames=n, seconds=time.time() - t0,
+                    bins=[o for o in out if o], wcs=wcs.tostring(sep='\n')), open(d / 'meta.json', 'w'))
+diff --git a/search/report.py b/search/report.py
+index 6a166c0..e90fbf3 100644
+--- a/search/report.py
++++ b/search/report.py
+@@ -18,6 +18,8 @@ def dedupe(F, peaks, sign, zmin):
+     """Peaks that pass the cuts go first, so that a stronger peak that fails them cannot remove a good one."""
+     sp = np.linspace(*F.cfg['rate'], 5); H = sorted([dict(dict(u=float(np.interp(np.hypot(h['vx'], h['vy']), sp, v['sd']))), **{q: w for q, w in h.items()}, tile=k, good=bool(cuts.good(h, mode=F.mode)), **cuts.stats(h)) for k, v in peaks.items() for h in v['hits'] if h['z'] >= zmin], key=lambda h: (not h['good'], -h['z']))
+     X = tracks_of(F, H, sign); keep = []
++    from . import fast
++    if fast.on('report'): return [H[i] for i in fast.unique_tracks(X)]
+     for i, h in enumerate(H):
+         if any((np.hypot(*(X[i] - X[j]).T) < 6).sum() >= 2 for j in keep): continue    # shares part of a stronger track
+         keep.append(i)
+diff --git a/search/stack.py b/search/stack.py
+index 6d5dbf6..9260837 100644
+--- a/search/stack.py
++++ b/search/stack.py
+@@ -62,8 +62,11 @@ def order(par, h=.14):
+ 
+ def stack(F, x0, y0, par, tile, sign, dmin, wt):
+     """Best grid track per pixel. The map holds only values over FLOOR; everything else stays 0."""
+-    o = order(par); p = plan(F, tile, par[o], sign); wt = np.ascontiguousarray(wt[o]); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
+-    r = L.search2(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff')],
++    from . import fast
++    if fast.on('search'): o, p = fast.plan(F, tile, par, sign)
++    else: o = order(par); p = plan(F, tile, par[o], sign)
++    wt = np.ascontiguousarray(wt[o]); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
++    r = (fast.slib().search3 if fast.on('search') and len(F.tb) > 4 else L.search2)(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff')],
+                   x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), FLOOR - 1e-3, ptr(best), ptr(idx), ptr(bd), None)
+     assert r == 0; idx[idx >= 0] = o[idx[idx >= 0]]
+     return best, idx, bd
+@@ -119,13 +122,17 @@ FLOOR, CAP = 6.0, 250     # every local grid peak above FLOOR is refined, CAP is
+ 
+ 
+ def one_tile(F, x0, y0, sign, par, T, ng, top):
++    from . import fast
++    noise, ref = globals()['noise'], None
++    if fast.on('search'): noise = fast.noise
+     _, _, _, b = noise(F, T, par, sign, x0, y0, 0., 1600, 5); dmin = float(.25 * np.percentile(b.sum(1), 90))
+     m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin); wt = np.ascontiguousarray(1 / sd(np.hypot(par[:, 3], par[:, 4])), 'f4')
+     Z, idx, bd = stack(F, x0, y0, par, T, sign, dmin, wt)
+     pk = (Z == maximum_filter(Z, 9)) & (idx >= 0) & (Z >= FLOOR); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx]); npk = len(o); o = o[:top]
+     hits = []; nout = 0
+-    for k in o:
+-        p = par[idx[yy[k], xx[k]]]; (x, y, dl, va, vb), s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
++    if fast.on('search'): ref = fast.refine(F, T, par[idx[yy[o], xx[o]]], sign, np.c_[x0 + xx[o], y0 + yy[o]])
++    for i, k in enumerate(o):
++        p = par[idx[yy[k], xx[k]]]; (x, y, dl, va, vb), s, (a, b) = ref[i] if ref else refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
+         X, Y = T.paths(np.array([dl]), np.array([va]), np.array([vb])); q = np.c_[sign * X[0] + x, sign * Y[0] + y]; v = geom.linear(F.t, q, F.tref); u = float(sd(np.hypot(*v)))
+         z = (s - m) / u; rh = np.linalg.norm(T.R0 + dl * T.n); sp = np.hypot(*v); lo, hi = F.cfg['rate']
+         if z < 5.5: continue
+@@ -145,7 +152,7 @@ def init(d, mode, tag):
+ 
+ 
+ def job(a):
+-    x0, y0, signs, top = a; F = W['F']; T = F.tile(x0, y0); par, ng = geom.tracks(T, F.cfg)
++    x0, y0, signs, top = a; F = W['F']; T = F.tile(x0, y0); from . import fast; par, ng = (fast if fast.on('search') else geom).tracks(T, F.cfg)
+     return f'{x0}_{y0}', {s: one_tile(F, x0, y0, s, par, T, ng, top) for s in signs}
+ 
+ 
