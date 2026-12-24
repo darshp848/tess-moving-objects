@@ -391,6 +391,29 @@
  },
  {
   "want": "S11",
+  "image": "c4d_180713_004947",
+  "state": "ok, RAW (not calibrated)",
+  "file": "c4d_180713_004947_ori_hdu35.fits.fz",
+  "archive_file": "c4d_180713_004947_ori.fits.fz",
+  "archive_md5": "30de378af8556f87edabc3050ab62725",
+  "hdu": 35,
+  "ccdnum": 2,
+  "detpos": "S30",
+  "x": 1244.4,
+  "y": 2291.2,
+  "size": [
+   2160,
+   4146
+  ],
+  "date_obs": "2018-07-13T00:49:47.755392",
+  "openshut": "2018-07-13T00:49:47.891130",
+  "exptime": 30.0,
+  "filter": "r DECam SDSS",
+  "bytes": 5869440,
+  "sha256": "bad6f52c5065f5e657199e9521563d9a9ff40b62d1006588e48b7b870f30d138"
+ },
+ {
+  "want": "S11",
   "image": "c4d_180713_005044",
   "state": "ok, RAW (not calibrated)",
   "file": "c4d_180713_005044_ori_hdu34.fits.fz",

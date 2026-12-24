@@ -21,6 +21,7 @@ x, y is the requested place through the chip's own header solution (1-based pixe
 | S11 | c4d_180523_045832 | r  63.0 | 56 N25 | 1437.6, 1035.5 | ok | `c4d_180523_045832_ooi_hdu56.fits.fz` |
 | S11 | c4d_180523_050003 | r  63.0 | 56 N25 | 1448.5, 931.8 | ok | `c4d_180523_050003_ooi_hdu56.fits.fz` |
 | S11 | c4d_180523_050134 | r  63.0 | 56 N25 | 1328.8, 1047.6 | ok | `c4d_180523_050134_ooi_hdu56.fits.fz` |
+| S11 | c4d_180713_004947 | r  30.0 | 2 S30 | 1244.4, 2291.2 | ok, RAW (not calibrated) | `c4d_180713_004947_ori_hdu35.fits.fz` |
 | S11 | c4d_180713_005044 | r  30.0 | 1 S29 | 1255.2, 3663.8 | ok, RAW (not calibrated) | `c4d_180713_005044_ori_hdu34.fits.fz` |
 
 `_ooi_` is the calibrated image, `_ood_` the data quality map of the same chip, `_ori_` a raw image.
