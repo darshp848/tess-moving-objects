@@ -1,6 +1,6 @@
 # Two links from Sector 20 camera 1 CCD 2 (worker J)
 
-## Third-sector prediction, written 16:18 UTC, 24 December 2026, before the search of S47 1-2
+## Third-sector prediction, written and pushed 16:17 UTC, 24 December 2026, before the search of S47 1-2
 S47 1-2 was being cleaned when this was written (run started 16:10 UTC); no peak list existed.
 **Link B** (S20 1-2 slow (682.8, 333.8) + S60 1-1 slow (1180.6, 1404.0)): the joint orbit puts it in S47 1-2 at **x 987.1 (95%: 982.7 to 992.2), y 846.8 (843.4 to 849.6)** at mid-sector.
 Rule: it counts as found if the slow list of S47 1-2 holds a forward peak of z >= 6.5 after cuts within 5 px of that range on each side, and one orbit fits all three sectors (fit probability over 0.001, bound).
@@ -36,3 +36,15 @@ If nothing is there, the miss is reported as such, with the depth of the field.
 - Known objects: session K found none for either peak.
 
 One orbit for two sectors is not a sighting from the ground. Nothing has been sent to anyone.
+
+## Orbits and JPL, 16:23 UTC
+Heliocentric, ecliptic J2000, epoch JD 2458855.5, median and spread of 200 draws from the joint fit:
+
+| | a | e | i | q | node | arg. of perihelion | r |
+|---|---|---|---|---|---|---|---|
+| A | 27.0 +- 0.3 | 0.45 +- 0.01 | 24.89 | 14.89 +- 0.04 | 25.6 +- 0.1 | 76 +- 4 | 14.89 +- 0.04 |
+| B | 63 +- 4 | 0.56 +- 0.03 | 38.52 +- 0.03 | 27.6 +- 0.6 | 321.48 +- 0.04 | 160 +- 7 | 28.8 +- 0.1 |
+
+JPL small-body database, 24 December 2026: A: no object with a 24 to 31, i 23.5 to 26.3, q 13 to 17. B: one object with a 45 to 90, i 37 to 40, q 25 to 30: 2026 HJ30, whose node is 220 deg, so another orbit.
+Not checked with these orbits: SkyDex, GCT, OrbitSift and the other lists of recent reports (session K compared only the S20 tracks with them), Han et al. in their frame.
+Chance count for B: 0.042 with the forward peaks of S60 1-1 (the matching peak itself is one of the five with the right speed, so too high), 0 with the reversed ones. Limit 0.05: passes, narrowly.
