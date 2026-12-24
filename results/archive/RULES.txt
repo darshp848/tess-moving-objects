@@ -239,3 +239,13 @@ DECAM 2018 AGAIN, WITH A SMALL ELLIPSE, written 14:32:06 UTC, before the run. Th
   Orbit: fitted without any DECam image (SDSS, Pan-STARRS and ZTF nights only). It predicts all five DECam places; the misses are listed.
   Then hunt.py on the three images of 2018 with that place and ellipse (0.3" added), 1000 shifted places each, and the SAME cuts for target and shifted places: S/N 5, nothing at 3.5 on another night, width 0.6 to 1.4 of the stars.
   Expected: the object in all three, less than 1% of the shifted places.
+DECAM 2018 RESULT (14:32:58 UTC): s17_decam_small.json. The orbit without DECam (chi2 42.1 for 44 numbers) predicts the five DECam places within 0.16", 0.11", 0.06", 0.39" and 0.38" (predicted errors 0.06" to 0.26"). In each image of 2018 one source lies in the ellipse, S/N 14.0, 15.8, 10.9; 0 of 1000 shifted places pass in each.
+SINGLE PAN-STARRS RESULT: s17_ps1_single.json, 12 of 49 images pass on 8 nights (4 nights with two), 3 of 2150 shifted places. p4_ps1_single.json: 1 of 42 passes (2013-01-01 r) but 112 of 2100 empty places do too; not counted.
+ASTEROID CONTROL RESULT: s17_asteroid_control.json, 4 asteroids on 3 chips, median E +0.014" N 0.000", largest 0.07": pass. None on the two October 2018 chips.
+
+TWO PAN-STARRS NIGHTS MISSED BEFORE, written 14:34:56 UTC, before their pixels were fetched. CADC's list with the final orbits holds two g, r, i or z nights that were not in session A's list (which came from places with an older orbit). The other missing nights are y band, 30 to 80 s: too shallow (y about 21.3 against a limit near 19.5 to 20.5).
+  S17 object: rings.v3.skycell.1923.042.wrp.i.55019_45063 i 60 s, about MJD 55019.4514: RA 330.60977 Dec +25.70499, 1 sigma 0.03 x 0.02"
+  S17 object: rings.v3.skycell.1923.042.wrp.i.55019_46194 i 60 s, about MJD 55019.4627: RA 330.60951 Dec +25.70512, 1 sigma 0.03 x 0.02"
+  Peak 4: rings.v3.skycell.2097.057.wrp.i.55873_56315 i 45 s, about MJD 55873.5638: RA 58.85916 Dec +37.97849, 1 sigma 0.06 x 0.06"
+  Peak 4: rings.v3.skycell.2097.057.wrp.i.55873_57649 i 45 s, about MJD 55873.5772: RA 58.85877 Dec +37.97846, 1 sigma 0.06 x 0.06"
+  Rule, star tie, star veto, width and fixed-place test as for the other nights. 400 shifted places. Both results are reported, whatever they are.
