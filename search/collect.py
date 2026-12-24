@@ -6,10 +6,10 @@ ROOT = Path(__file__).resolve().parent.parent; G = lambda *a: subprocess.run(['g
 
 def files():
     seen = set()
-    for b in ('HEAD', *(f'origin/survey-{x}' for x in 'bcde')):
+    for b in ['HEAD', *G('for-each-ref', '--format=%(refname:short)', 'refs/remotes/origin/survey-*').split()]:
         for f in G('ls-tree', '-r', '--name-only', b, 'results').split():
             p = Path(f)
-            if p.parent.name in ('part-a', 'part-b', 'part-c', 'part-d', 'part-e', 'part-gates', 'part-epoch2') and p.name[:2] == 's0' and p.suffix == '.json' and 'known' not in p.name and f not in seen:
+            if p.parent.name in ('part-a', 'part-b', 'part-c', 'part-d', 'part-e', 'part-h', 'part-j', 'part-m', 'part-n', 'part-gates', 'part-epoch2') and p.name[:2] == 's0' and p.suffix == '.json' and 'known' not in p.name and f not in seen:
                 r = json.loads(G('show', f'{b}:{f}'))
                 if 'count' in r: seen.add(f); yield b, f, r
 
