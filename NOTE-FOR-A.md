@@ -4,3 +4,12 @@
 1. **Peak 3 first, because its report is almost ready.** The lead found two Subaru Hyper Suprime-Cam sets that may cover it: 2018-01-11 g (five of 120 s) and 2025-05-05 g (three of 60 s). One night with several exposures is what the report lacks most. Use `results/followup/peak3_final.json` on `lead` for the orbit. Find out: exposure numbers, exact times and pointings, whether the place falls on a chip and not in a gap, whether the data are public, and where they can be had without an account (reduced copies in an open archive count). If only an account at SMOKA or HSCLA gives them, write that into `WANTED.md` with the exact frame list and size: the owner would have to open that account.
 2. Then peak 4 and the S17 object as in the task file.
 3. SkyDex has a catalogue of 540 archive TNOs with public code and the archives they used (`findings/gct-archive-407-tnos.md`): useful as a list of open sources. Credit it if you use anything from it; do not copy code without a licence.
+
+## 13:22 UTC: settle one open point on S17 before stage 4
+1. **`c4d_180902_060017` (z, 80 s, 2018-09-02 06:00) has no result.** `RULES.txt` says stage 1 found no transient in its ellipse and that it would be "looked at again below", but nothing follows. It is the same night, filter and exposure time as `c4d_180902_061924`, where the source has S/N 14 to 17, so the object must be there too, about 1.2" away. Please measure at the stage 2 place (RA 9.67957, Dec +23.04592, 0.1"): forced S/N, distance to the chip edge, mask bits, zero point and seeing against the 06:20 image, and any fixed star within 2". Injected copies of z 21.4 at that place tell what should have been seen.
+   - Seen: this gives a night with two positions, which the set lacks.
+   - Deep enough and empty: count it as a miss, by your own rule, and say so at the top. Then the 06:20 detection is in doubt, and with it the orbit from three positions.
+   - Not usable: say why.
+   Until then, do not refit with new positions on top of the three.
+2. **Keep measured and derived apart in the write-up.** The S17 orbit rests on 3 measured positions plus a prior from 8 places that came out of ZTF stacks along an assumed path. Please also give the fit of the DECam positions alone once there are enough of them, with no TESS and no ZTF prior, and how far it moves.
+3. Leave-one-out for every position as soon as there are five or more.
