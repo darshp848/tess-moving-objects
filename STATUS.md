@@ -1,12 +1,12 @@
 # STATUS (lead run, 24 Dec 2026)
 
-Updated 12:15 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
+Updated 12:40 UTC. **Survey (G5) running on five machines, follow-up (G6) in parallel.** About 25 survey fields done.
 
 ## Where things stand
 | Object | State |
 |---|---|
 | Peak 3 (S23 1-2) | Confirmed from the ground: 11 DECam images, 8 nights, 2017 to 2024, independent review passed. 45.7 au orbit, 42 au away, V about 22.7. Final positions are being measured again with two codes |
-| Peak 4 (S19 1-4) | On one orbit in three TESS sectors and 497 ZTF images, 2018 to 2024 (S/N 29). 39.2 au orbit, 35 au away, V about 22.6. Independent review running. No single-night positions |
+| Peak 4 (S19 1-4) | Confirmed from the ground by stacked ZTF images; independent review passed (704 images, S/N 33; 104 images from after 2024, never fitted, S/N 11). On one orbit in three TESS sectors. 39.2 au orbit, 35 au away, V 22.6 to 22.9. No single night shows it, so there are no positions that could be reported yet |
 | S17 1-3 slow (955, 1606) | Linked candidate: passes worker B's ZTF test |
 | S2 1-3 fast (1545, 1356), z 28.7 | Moving source seen in TESS and probably in ZTF; no known object found so far; follow-up running |
 | S6 1-3 slow (102, 665) | Already reported by others (SkyDex DP2-U001) and very probably MIT Candidate-6 (worker D). Not our find |
@@ -49,7 +49,7 @@ V assumes V - T = 0.65. For red objects (V - T about 1.2) the limits are about 0
 150 backward orbits as injections, then part A of `FIELDS.csv`, with pauses for second-epoch sectors.
 
 ## Hosts and machine (G0)
-4 vCPU with AVX-512, 15 GB RAM, about 60 GB disk. TESS bucket 124 MB/s. One 30-minute CCD-sector: load 1.7 min, clean 2.5, search both ways 3.5, slow range 2. All hosts in the brief answer except astroarchive.noirlab.edu (no answer).
+4 vCPU with AVX-512, 15 GB RAM, about 60 GB disk. TESS bucket 124 MB/s. One 30-minute CCD-sector: load 1.7 min, clean 2.5, search both ways 3.5, slow range 2. All hosts in the brief answer except astroarchive.noirlab.edu (resets connections). SkyBoT (ssp.imcce.fr, vo.imcce.fr) now refuses this machine with 403, so it is not used any more. MPChecker refuses requests from outside its form.
 
 ## ADVICE.md
 All points marked "fix before READY" are in. Not taken: a prior on orbits (small gain, more freedom). Bright-mover masking and the Isolated Tracklet File were dropped after tests on `methods`. Backward orbits: wording corrected, extra injections to come.
