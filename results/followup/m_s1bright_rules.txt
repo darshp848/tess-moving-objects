@@ -1,0 +1,61 @@
+S1 BRIGHT (S1 1-2 fast 89.7, 635.1): RULES FOR GROUND IMAGES. Written 17:08 UTC, 24 December 2026, before any pixel or single-epoch catalog value at a predicted place was opened.
+Opened so far: exposure lists, and one SkyMapper cutout 9 arcmin away from the place, to learn the format and the depth.
+
+ORBIT. Two TESS tracks: S1 1-2 (this peak) and S29 1-1 (874.7, -0.7), a link found by worker B. My own fit: S1 places 4 arcsec each, S29 places 6 arcsec each plus a common shift of 15 arcsec (path on the chip edge).
+ a 24.91 +- 0.22, e 0.517 +- 0.005, i 27.817, node 77.49, q 12.04, r 12.22 au on 7 August 2018. With the S1 track alone the place on 20 August 2018 is 7 arcsec away, inside its own error (4 x 5 arcsec, one sigma).
+
+IMAGES, predicted place seen from the observatory and 95% region. (Region = 1.5 times the errors of the fit, plus 1 arcsec per axis.) Lists used: CADC SSOIS, SkyMapper DR4 image service, ESO raw archive, Data Lab image service, Legacy Surveys DR10 viewer (by worker B).
+58350.48664 skymapper 20180820113954-15 z 100s RA 328.62574 Dec -41.07655 95% semi-axes 6.0 x 10.9 arcsec, long axis PA 58; motion -7.8 -3.1 arcsec/h
+58350.48524 skymapper 20180820113754-15 i 100s RA 328.62583 Dec -41.07652 95% semi-axes 6.0 x 10.9 arcsec, long axis PA 58; motion -7.8 -3.1 arcsec/h
+58413.10944 decam     c4d_181022_023605 z 90s RA 325.84017 Dec -40.77996 95% semi-axes 8.0 x 32.0 arcsec, long axis PA 88; motion -0.6 4.2 arcsec/h
+58063.39784 skymapper 20171106093201-21 i 100s RA 312.31289 Dec -40.68394 95% semi-axes 20.6 x 462.0 arcsec, long axis PA 95; motion 5.1 4.9 arcsec/h
+58043.08933 decam     c4d_171017_020708 g 90s RA 311.71692 Dec -41.27505 95% semi-axes 22.8 x 506.0 arcsec, long axis PA 93; motion 1.2 3.9 arcsec/h
+58043.08795 decam     c4d_171017_020508 i 90s RA 311.71690 Dec -41.27508 95% semi-axes 22.8 x 506.0 arcsec, long axis PA 93; motion 1.2 3.9 arcsec/h
+58043.00730 decam     c4d_171017_000900 g 90s RA 311.71606 Dec -41.27715 95% semi-axes 22.8 x 506.1 arcsec, long axis PA 93; motion 1.2 3.8 arcsec/h
+58043.00591 decam     c4d_171017_000700 i 90s RA 311.71605 Dec -41.27719 95% semi-axes 22.8 x 506.1 arcsec, long axis PA 93; motion 1.2 3.8 arcsec/h
+58043.00452 decam     c4d_171017_000500 r 90s RA 311.71603 Dec -41.27722 95% semi-axes 22.8 x 506.1 arcsec, long axis PA 93; motion 1.2 3.8 arcsec/h
+58042.07154 decam     c4d_171016_014131 r 90s RA 311.70574 Dec -41.30071 95% semi-axes 22.9 x 507.9 arcsec, long axis PA 93; motion 1.0 3.8 arcsec/h
+58662.29413 decam     c4d_190628_070202 g 90s RA 344.41672 Dec -36.66099 95% semi-axes 26.6 x 164.6 arcsec, long axis PA 72; motion -0.5 -6.0 arcsec/h
+58037.02259 decam     c4d_171011_003101 g 90s RA 311.67677 Dec -41.42114 95% semi-axes 23.5 x 516.9 arcsec, long axis PA 93; motion -0.0 3.4 arcsec/h
+58021.99068 decam     c4d_170925_234504 i 90s RA 311.84505 Dec -41.70331 95% semi-axes 25.3 x 538.8 arcsec, long axis PA 92; motion -2.8 2.2 arcsec/h
+58020.99867 decam     c4d_170924_235635 z 90s RA 311.86912 Dec -41.71745 95% semi-axes 25.4 x 539.9 arcsec, long axis PA 92; motion -3.0 2.1 arcsec/h
+58020.99720 decam     c4d_170924_235427 z 90s RA 311.86916 Dec -41.71747 95% semi-axes 25.4 x 539.9 arcsec, long axis PA 92; motion -3.0 2.1 arcsec/h
+58019.05108 decam     c4d_170923_011203 g 90s RA 311.92080 Dec -41.74346 95% semi-axes 25.6 x 542.1 arcsec, long axis PA 92; motion -3.3 1.9 arcsec/h
+58019.03870 decam     c4d_170923_005413 r 90s RA 311.92117 Dec -41.74362 95% semi-axes 25.6 x 542.1 arcsec, long axis PA 92; motion -3.3 1.9 arcsec/h
+58019.00331 decam     c4d_170923_000316 z 90s RA 311.92222 Dec -41.74407 95% semi-axes 25.7 x 542.1 arcsec, long axis PA 92; motion -3.3 1.9 arcsec/h
+58019.00194 decam     c4d_170923_000117 z 90s RA 311.92226 Dec -41.74408 95% semi-axes 25.7 x 542.2 arcsec, long axis PA 92; motion -3.3 1.9 arcsec/h
+58019.00057 decam     c4d_170922_235919 r 90s RA 311.92230 Dec -41.74410 95% semi-axes 25.7 x 542.2 arcsec, long axis PA 92; motion -3.3 1.9 arcsec/h
+58018.99919 decam     c4d_170922_235720 i 90s RA 311.92234 Dec -41.74412 95% semi-axes 25.7 x 542.2 arcsec, long axis PA 92; motion -3.3 1.9 arcsec/h
+58015.06013 decam     c4d_170919_012505 g 90s RA 312.04495 Dec -41.78925 95% semi-axes 26.1 x 546.1 arcsec, long axis PA 92; motion -4.0 1.5 arcsec/h
+58015.00691 decam     c4d_170919_000827 g 90s RA 312.04684 Dec -41.78979 95% semi-axes 26.1 x 546.1 arcsec, long axis PA 92; motion -4.0 1.5 arcsec/h
+58008.08142 decam     c4d_170912_015544 r 90s RA 312.31700 Dec -41.84394 95% semi-axes 26.9 x 551.6 arcsec, long axis PA 91; motion -5.1 0.8 arcsec/h
+58008.07059 decam     c4d_170912_014009 g 90s RA 312.31749 Dec -41.84399 95% semi-axes 26.9 x 551.6 arcsec, long axis PA 91; motion -5.1 0.8 arcsec/h
+58004.01211 decam     c4d_170908_001556 z 90s RA 312.50528 Dec -41.86028 95% semi-axes 27.3 x 553.9 arcsec, long axis PA 91; motion -5.6 0.3 arcsec/h
+58003.10706 decam     c4d_170907_023240 Y 90s RA 312.54971 Dec -41.86234 95% semi-axes 27.4 x 554.3 arcsec, long axis PA 91; motion -5.7 0.3 arcsec/h
+58728.44191 skymapper 20190902103529-05 i 100s RA 341.64387 Dec -38.96871 95% semi-axes 29.6 x 170.6 arcsec, long axis PA 74; motion -7.6 -2.9 arcsec/h
+58728.44329 skymapper 20190902103729-05 z 100s RA 341.64378 Dec -38.96874 95% semi-axes 29.6 x 170.6 arcsec, long axis PA 74; motion -7.6 -2.9 arcsec/h
+58756.52945 skymapper 20190930124131-14 i 100s RA 339.96480 Dec -39.16502 95% semi-axes 31.1 x 175.1 arcsec, long axis PA 76; motion -6.1 0.8 arcsec/h
+58756.53083 skymapper 20190930124331-14 z 100s RA 339.96473 Dec -39.16502 95% semi-axes 31.1 x 175.1 arcsec, long axis PA 76; motion -6.1 0.8 arcsec/h
+57937.33099 decam     c4d_170703_075731 r 90s RA 316.71142 Dec -40.51029 95% semi-axes 32.2 x 530.1 arcsec, long axis PA 93; motion -5.9 -5.7 arcsec/h
+57908.40129 decam     c4d_170604_093844 g 90s RA 317.62229 Dec -39.36133 95% semi-axes 35.4 x 523.8 arcsec, long axis PA 97; motion -1.3 -5.9 arcsec/h
+57908.39712 decam     c4d_170604_093243 g 90s RA 317.62234 Dec -39.36116 95% semi-axes 35.4 x 523.8 arcsec, long axis PA 97; motion -1.3 -5.9 arcsec/h
+57907.25191 decam     c4d_170603_060336 i 90s RA 317.63309 Dec -39.31609 95% semi-axes 35.6 x 524.1 arcsec, long axis PA 97; motion -1.1 -6.0 arcsec/h
+57907.23720 decam     c4d_170603_054227 i 90s RA 317.63323 Dec -39.31550 95% semi-axes 35.6 x 524.1 arcsec, long axis PA 97; motion -1.1 -6.0 arcsec/h
+58832.42361 skymapper 20191215100909-09 i 100s RA 339.91194 Dec -36.77277 95% semi-axes 36.3 x 167.4 arcsec, long axis PA 82; motion 6.4 7.4 arcsec/h
+57858.36984 decam     c4d_170415_085324 z 90s RA 316.11968 Dec -37.79450 95% semi-axes 41.1 x 582.4 arcsec, long axis PA 103; motion 8.0 -3.1 arcsec/h
+57858.36846 decam     c4d_170415_085129 z 90s RA 316.11959 Dec -37.79447 95% semi-axes 41.1 x 582.4 arcsec, long axis PA 103; motion 8.0 -3.1 arcsec/h
+57857.37413 decam     c4d_170414_085933 z 90s RA 316.05099 Dec -37.77467 95% semi-axes 41.2 x 584.5 arcsec, long axis PA 103; motion 8.1 -3.0 arcsec/h
+57857.37274 decam     c4d_170414_085734 z 90s RA 316.05090 Dec -37.77464 95% semi-axes 41.2 x 584.5 arcsec, long axis PA 103; motion 8.1 -3.0 arcsec/h
+59386.81495 skymapper 20210621193239-27 i 100s RA 4.88371 Dec -28.87106 95% semi-axes 69.0 x 440.3 arcsec, long axis PA 55; motion 3.8 -3.6 arcsec/h
+59427.82871 skymapper 20210801195227-10 i 100s RA 5.06743 Dec -30.17926 95% semi-axes 73.4 x 471.3 arcsec, long axis PA 59; motion -2.9 -5.4 arcsec/h
+59444.54279 skymapper 20210818130044-29 i 100s RA 4.55663 Dec -30.77382 95% semi-axes 75.0 x 467.1 arcsec, long axis PA 61; motion -5.2 -5.2 arcsec/h
+
+DEPTH. Measured on stars more than 1 arcmin from the place, magnitudes from the Legacy Surveys DR10 coadd. TESS gives V about 20.1, so i 19.4 to 20.1 is expected. SkyMapper i, 100 s: 5 sigma at i 20.05 in the test cutout. An image counts AGAINST the object only if its 5 sigma limit is i 20.4 or fainter (g 21.2, r 20.8, z 20.4). A pass is a pass at any depth.
+
+PASS of one image: a peak in the matched-filter map with S/N >= 5 inside the 95% region; S/N < 3.5 at the same sky place (within 1 arcsec) in every image of the same band from another night that covers it (at least one); no source brighter than i 22 within 1.5 arcsec in the Legacy Surveys DR10 coadd; width within 0.6 to 1.6 of the stars; magnitude i 19.0 to 20.6 (or the same +-0.8 for a solar to red colour in another band).
+MOTION. Two images of one night: both show it, and the shift agrees with the orbit within 3 sigma (where the time between them gives more than 0.5 arcsec).
+CHANCE. The same test at 60 or more shifted regions of the same size, in the same image. The number that pass is reported. A pass needs fewer than 3 of 60.
+CONTROL. A numbered asteroid of similar brightness in the same exposure must be found by the same code at its place from JPL.
+
+ORDER. (1) SkyMapper 20 August 2018, i, then z (z is a check only: 5 sigma at z 19.4). The region is 6 x 11 arcsec. (2) If it passes: fit again with that place, print the new places and regions, then SkyMapper 2 September 2019, 30 September 2019, 15 December 2019, 6 November 2017 and DECam 28 June 2019, 22 October 2018 and September to October 2017, in the order of the size of the region. Each one is predicted from the orbit fitted to what passed BEFORE it, and this place is written to a log before the image is opened. (3) Then 2021 and later. If (1) fails: say so; the 2019 images are then tried with the regions above and the same rule.
+WORDS. One night that passes: "linked candidate". Two or more nights that pass on one orbit: "confirmed from the ground". Nothing is sent to anyone.
