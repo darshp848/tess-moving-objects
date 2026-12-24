@@ -1,6 +1,6 @@
 # Wanted from NOIRLab's archive (session A, `archive-hunt`)
 
-Written 24 December 2026, 13:05 UTC (machine clock). `astroarchive.noirlab.edu` resets connections from this machine. Read-only requests, public files only. Please put answers under `results/archive/noirlab/` on this branch.
+Written 24 December 2026, 13:02 UTC (machine clock). `astroarchive.noirlab.edu` resets connections from this machine. Read-only requests, public files only. Please put answers under `results/archive/noirlab/` on this branch.
 
 **Good news first:** the S17 object is visible alone on three DECam nights of 2018 (S/N 11 to 16). The images below would extend that to 2023 and 2024 and give one night with three images.
 

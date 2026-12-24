@@ -58,3 +58,24 @@ STAGE 2, predicted places from results/archive/s17_orbit1.json (stage 1 orbit). 
 2009-11-10 01:18 645 RA 327.59072 Dec +23.59909  1 sigma 118.86 x 3.09" PA 84  motion +0.87 E -4.28 N "/h
 2006-05-27 08:45 645 RA 316.92654 Dec +23.39084  1 sigma 196.03 x 4.04" PA 81  motion -0.67 E +3.92 N "/h
   Order: 2017 first, then a refit, then 2020, 2016, 2023-24, 2014, then SDSS 2009 and 2006. Before each later step the narrower places from the refit are pushed.
+13:06:49 UTC: 2017 gave no decision (2017-07-26 g and 2017-09-17 r: place on a bright star or galaxy; 2017-09-21, 2017-09-22 r and g: off the chip). 2020, 2016 and 2023-24 pixels are not at hand yet, so 2014-08-13 z is looked at next, with the place pushed above.
+
+STAGE 3 RULE (catalogs of single exposures), written 13:12:24 UTC, before any detection near these places was asked for.
+  The orbit after the 2018 positions (s17_orbit2.json) is uncertain along one line only: 1 sigma 19" x 1.4" in 2014, 74" x 2.7" in 2010, 154" x 4" in 2006.
+  Pan-STARRS1 DR2 single-epoch detections (MAST catalog API) and SDSS PhotoObjAll of runs 8116, 8142 (2009) and 6177 (2006) list every source of about S/N 5 and more in each exposure.
+  Test: 4000 orbits from the fit. For each, N = number of exposures with a catalog detection within 0.8" (PS1) or 0.8" (SDSS) of its place, not counting detections that lie
+  within 1.0" of a detection of another night or of an object with 3 or more detections. Statistic: the largest N over the orbits, with nights counted (not exposures).
+  Control: the same at 300 rigid shifts of all places by 30 to 300" across the line. Pass: largest number of nights on the real line above every control, and at least 3 nights.
+  If it passes: refit, and each night is then tested alone by the main rule on the images themselves (pixels), at the new place.
+  Expected: r 21.8, g 22.4, i 21.5 at 21.5 au from the Sun in 2010 to 2014 against single-exposure limits of about 21.8, 22.0, 21.5: near the limit, so only some exposures can show it.
+2010-08-16 12:00 F51 RA 334.27953 Dec +25.99372  1 sigma 74.51 x 2.70" PA 89  motion -4.84 E -1.34 N "/h
+2010-08-26 09:00 F51 RA 333.92788 Dec +25.88131  1 sigma 75.08 x 2.70" PA 89  motion -4.93 E -2.07 N "/h
+2010-09-13 06:00 F51 RA 333.30441 Dec +25.55980  1 sigma 75.86 x 2.68" PA 88  motion -4.55 E -3.24 N "/h
+2011-09-19 07:00 F51 RA 337.97138 Dec +25.58351  1 sigma 58.68 x 2.36" PA 90  motion -4.50 E -3.39 N "/h
+2012-12-01 05:00 F51 RA 341.70706 Dec +23.58644  1 sigma 42.19 x 1.90" PA 87  motion +1.56 E -3.66 N "/h
+2013-09-01 09:00 F51 RA 348.08349 Dec +25.73044  1 sigma 30.04 x 1.70" PA 95  motion -4.74 E -1.93 N "/h
+2013-09-24 07:00 F51 RA 347.29453 Dec +25.32192  1 sigma 30.65 x 1.68" PA 93  motion -4.58 E -3.30 N "/h
+2013-10-07 06:00 F51 RA 346.88929 Dec +25.00939  1 sigma 30.85 x 1.67" PA 92  motion -4.02 E -3.85 N "/h
+2009-10-18 03:57 645 RA 327.61726 Dec +24.28123  1 sigma 94.92 x 2.94" PA 84  motion -1.63 E -4.57 N "/h
+2009-11-10 01:18 645 RA 327.56607 Dec +23.59689  1 sigma 93.30 x 2.88" PA 83  motion +0.88 E -4.28 N "/h
+2006-05-27 08:45 645 RA 316.88622 Dec +23.38521  1 sigma 154.11 x 3.79" PA 80  motion -0.67 E +3.92 N "/h
