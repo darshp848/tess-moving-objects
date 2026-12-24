@@ -14,7 +14,12 @@ def listing():
     while True:
         u = B + f'?list-type=2&prefix=tess/public/ffi/s{sec:04d}/'
         if tok: u += '&continuation-token=' + requests.utils.quote(tok, safe='')
-        r = requests.get(u, headers=UA, timeout=60); r.raise_for_status()
+        for trial in range(6):
+            try:
+                r = requests.get(u, headers=UA, timeout=60); r.raise_for_status(); break
+            except Exception as e:
+                if trial == 5: raise
+                time.sleep(2 + 2 * trial)
         keys += re.findall(r'<Key>([^<]*-%d-%d-\d+-s_ffic\.fits)</Key>' % (cam, ccd), r.text)
         m = re.search(r'<NextContinuationToken>([^<]+)<', r.text)
         if not m: break

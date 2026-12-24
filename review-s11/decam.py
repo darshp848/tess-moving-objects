@@ -25,7 +25,13 @@ def load_exposure(expnum, ccd, shift=(0, 0), ra0=RA0, de0=DE0):
         h = fits.open(f); im = h[1].data.astype('f4'); hd = h[1].header; w = WCS(hd)
         ww = fits.open(f.replace('_ooi_', '_oow_'))[1].data.astype('f4'); dq = fits.open(f.replace('_ooi_', '_ood_'))[1].data
         ww = np.where(dq == 0, ww, 0)
-        x, y = w.all_world2pix(ra, de, 0)
+        # pixel coordinates on a coarse 40 x 40 grid, then bilinear interpolation (the WCS is smooth over 400 arcsec)
+        ci = np.linspace(0, N - 1, 40); cy, cx = np.meshgrid(ci, ci, indexing='ij')
+        cra, cde = sky(-(cx - N // 2) * PIX + shift[0], (cy - N // 2) * PIX + shift[1], ra0, de0)
+        px, py = w.all_world2pix(cra, cde, 0)
+        from scipy.ndimage import map_coordinates
+        coords = np.array([gy * (39 / (N - 1)), gx * (39 / (N - 1))])
+        x = map_coordinates(px, coords, order=1); y = map_coordinates(py, coords, order=1)
         xi = np.round(x).astype(int); yi = np.round(y).astype(int)
         ok = (xi >= 0) & (xi < im.shape[1]) & (yi >= 0) & (yi < im.shape[0]) & ~np.isfinite(img)
         img[ok] = im[yi[ok], xi[ok]]; wt[ok] = ww[yi[ok], xi[ok]]
