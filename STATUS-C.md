@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 16:20 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 16:28 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -22,6 +22,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first |
 | S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
 | S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
+| S48 1-2 | fast | 1976.8, 1036.2 | 140.6654, 40.2398 at 2621.97 | 15.42, -1.34 | 7.2 | 10.2 | 20.9 |  |
+| S48 1-2 | slow | 629.7, 1664.7 | 148.449, 34.6179 at 2622.0 | 3.86, -0.09 | 39.3 | 8.7 | 22.7 |  |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -73,11 +75,11 @@ Counts after cuts at z >= 6.5 / 7 / 7.5. Depth is the median S/N of V 20.5 injec
 | S21 1-1 | slow | 10 / 7 / 6 | 4 / 0 / 0 | 33.29 |  |
 | S4 1-2 | fast | 60 / 11 / 2 | 34 / 3 / 0 | 37.53 |  |
 | S4 1-2 | slow | 13 / 5 / 4 | 1 / 0 / 0 | 32.72 |  |
-| S48 1-2 | fast | not finished | | | |
-| S48 1-2 | slow | not finished | | | |
+| S48 1-2 | fast | 30 / 4 / 2 | 26 / 2 / 0 | 37.18 |  |
+| S48 1-2 | slow | 10 / 5 / 4 | 1 / 0 / 0 | 30.49 |  |
 
-- Sum, fast: forward 767 / 160 / 47, reversed 423 / 38 / 7
-- Sum, slow: forward 162 / 111 / 93, reversed 40 / 11 / 3
+- Sum, fast: forward 797 / 164 / 49, reversed 449 / 40 / 7
+- Sum, slow: forward 172 / 116 / 97, reversed 41 / 11 / 3
 
 ## Peaks at z >= 7.5
 Also in `results/part-c/peaks_7p5.csv` with sky position, time and distance. One sector only: these are peaks.
@@ -235,6 +237,12 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S4 1-2 | slow | fwd | 114.2, 1649.1 | -4.2, -0.04 | 13.5 | 22.2 | MATCH (472262) 2014 QN441 V 22.0 |  |
 | S4 1-2 | slow | fwd | 344.5, 1457.3 | -3.83, -0.33 | 12.2 | 22.3 | MATCH (437360) 2013 TV158 V 22.1 |  |
 | S4 1-2 | slow | fwd | 1526.1, 671.0 | -4.03, 0.05 | 9.7 | 22.5 | MATCH 2017 OG69 V 21.8 |  |
+| S48 1-2 | fast | fwd | 1976.8, 1036.2 | 15.42, -1.34 | 10.2 | 20.9 | CROSS (292) Ludovica V 13.9 |  |
+| S48 1-2 | fast | fwd | 1267.9, 1875.4 | 6.94, -0.5 | 9.8 | 22.4 | MATCH (636872) 2014 YX49 V 22.1 |  |
+| S48 1-2 | slow | fwd | 1792.0, 775.0 | 4.24, -0.47 | 14.7 | 21.8 | MATCH (523774) 2014 XV40 V 21.6 |  |
+| S48 1-2 | slow | fwd | 569.6, 2000.1 | 3.61, -0.28 | 12.5 | 22.4 | MATCH (530955) 2011 YN79 V 22.1 |  |
+| S48 1-2 | slow | fwd | 614.2, 404.6 | 3.77, -0.43 | 9.8 | 22.5 | MATCH (535230) 2014 YH50 V 22.3 |  |
+| S48 1-2 | slow | fwd | 629.7, 1664.7 | 3.86, -0.09 | 8.7 | 22.7 | REPORTED NSC0004 V 22.3; REPORTED GCT0389 V 23.5 |  |
 
 ## Known objects brighter than V 22.5 in range, and whether they were found
 | Field | Range | Object | V | px/day | x, y | z |
@@ -425,3 +433,8 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S4 1-2 | slow | 2017 OG69 | 21.8 | 4.0 | 1525, 672 | 9.7 |
 | S4 1-2 | slow | (472262) 2014 QN441 | 22.0 | 4.2 | 114, 1650 | 13.5 |
 | S4 1-2 | slow | (437360) 2013 TV158 | 22.1 | 3.8 | 344, 1458 | 12.2 |
+| S48 1-2 | fast | 2022 AS1 | 20.1 | 7.8 | 1409, 1521 | no |
+| S48 1-2 | fast | (636872) 2014 YX49 | 22.1 | 7.0 | 1267, 1877 | 9.8 |
+| S48 1-2 | slow | (523774) 2014 XV40 | 21.6 | 4.3 | 1791, 776 | 14.7 |
+| S48 1-2 | slow | (530955) 2011 YN79 | 22.1 | 3.6 | 569, 2001 | 12.5 |
+| S48 1-2 | slow | (535230) 2014 YH50 | 22.3 | 3.8 | 614, 406 | 9.8 |
