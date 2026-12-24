@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 12:50 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 12:51 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -43,8 +43,8 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0013_1_3 | fast | 954.2 | 1281.8 | 1668.90 | 8.83 | -0.07 | 14.5 | 8.9 | MATCH 2025 NP607, WEAK C/2005 G2 (SOHO) | 6.0 yes |
 | 0013_1_3 | fast | 1868.0 | -1.0 | 1668.90 | 16.77 | 3.79 | 5.2 | 7.6 | nothing | 7.0 yes |
 | 0013_1_3 | slow | 868.5 | 1928.2 | 1668.93 | 4.06 | 0.15 | 33.4 | 8.7 | WEAK 2025 NA550 | 5.2 no |
-| 0013_1_3 | slow | 994.7 | 1995.3 | 1668.93 | 4.48 | -0.03 | 36.2 | 8.7 | WEAK 2025 NA550, CROSS (38270) Wettzell, CROSS (79733) 1998 SU134 | 7.1 yes |
-| 0013_1_3 | slow | 1527.8 | 1959.3 | 1668.93 | 4.59 | 0.37 | 29.6 | 7.8 | nothing | 7.0 yes |
+| 0013_1_3 | slow | 994.7 | 1995.3 | 1668.93 | 4.48 | -0.03 | 36.2 | 8.7 | WEAK 2025 NA550, REPORTED GCT0436, CROSS (38270) Wettzell | 7.1 yes |
+| 0013_1_3 | slow | 1527.8 | 1959.3 | 1668.93 | 4.59 | 0.37 | 29.6 | 7.8 | REPORTED GCT0409 | 7.0 yes |
 | 0007_1_4 | fast | 301.0 | 25.1 | 1503.87 | 10.32 | -1.69 | 20.9 | 8.1 | nothing | not run |
 | 0007_1_4 | fast | 1659.2 | 1290.0 | 1503.87 | 17.03 | 2.53 | 5.3 | 8.0 | nothing | not run |
 | 0007_1_4 | fast | 1711.7 | 1679.4 | 1503.87 | 14.41 | -0.37 | 8.3 | 7.6 | CROSS (3202) Graff | not run |
