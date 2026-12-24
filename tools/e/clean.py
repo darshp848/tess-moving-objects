@@ -90,7 +90,7 @@ def block(y0):
         w=ok/(sig[:,None]*st)**2; w[sig>12*np.median(sig)]=0; w[~np.isfinite(w)]=0
         lim=CLIP*sig[:,None]*np.where(np.isfinite(st),st,1).astype('f4'); s=np.clip(s,-lim,lim)
         fw[:,:,x0:x0+128]=(s*w).T.reshape(NT,128,-1); ww[:,:,x0:x0+128]=w.T.reshape(NT,128,-1)
-    A=np.memmap(DIR+f'/fw{TAG}.f4','f4','r+',shape=(NT,NY,NX)); B=np.memmap(DIR+f'/ww{TAG}.f4','f4','r+',shape=(NT,NY,NX))
+    A=np.memmap(DIR+f'/fw{TAG}.f2','f2','r+',shape=(NT,NY,NX)); B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r+',shape=(NT,NY,NX))
     A[:,y0:y1]=fw; B[:,y0:y1]=ww
     return y0
 from math import erf
@@ -98,12 +98,12 @@ def psf1(d,s=0.85):
     return np.array([.5*(erf((v+.5)/s/2**.5)-erf((v-.5)/s/2**.5)) for v in np.atleast_1d(d)])
 def project(k):
     from scipy.ndimage import correlate1d
-    P=psf1(np.arange(-3,4)); A=np.fromfile(DIR+f'/fw{TAG}.f4','f4',NY*NX,offset=4*k*NY*NX).reshape(NY,NX); B=np.fromfile(DIR+f'/ww{TAG}.f4','f4',NY*NX,offset=4*k*NY*NX).reshape(NY,NX)
+    P=psf1(np.arange(-3,4)); A=np.fromfile(DIR+f'/fw{TAG}.f2','f2',NY*NX,offset=2*k*NY*NX).reshape(NY,NX).astype('f4'); B=np.fromfile(DIR+f'/ww{TAG}.f2','f2',NY*NX,offset=2*k*NY*NX).reshape(NY,NX).astype('f4')
     n=correlate1d(correlate1d(A,P,0,mode='constant'),P,1,mode='constant'); d=correlate1d(correlate1d(B,P**2,0,mode='constant'),P**2,1,mode='constant')
     n=map_coordinates(n,MAP,order=1,cval=0); d=map_coordinates(d,MAP,order=1,cval=0)
     d/=DREF; n/=np.sqrt(DREF); r=np.sqrt(np.maximum(d,1e-9)); n=np.clip(n,-CLIP*r,CLIP*r)
     d=np.minimum(d,30); n=np.where(d>1e-3,n,0)
-    np.save(DIR+f'/p{TAG}_{k}.npy',np.stack([np.clip(np.rint(n*SN),-32000,32000),np.rint(d*SD)]).astype('i2').reshape(2,NG,NG)); return k
+    out=np.memmap(DIR+f'/nd{TAG}.i2','i2','r+',shape=(2,NT,NG,NG)); out[0,k]=np.clip(np.rint(n*SN),-32000,32000); out[1,k]=np.rint(d*SD); return k
 if __name__=='__main__':
     t0=time.time(); w,g=grid()
     p=DIR+'/ref.npz'
@@ -116,18 +116,16 @@ if __name__=='__main__':
     lev=np.median(BG,(1,2)); print('background',round(time.time()-t0),'range',lev.min(),lev.max(),flush=True)
     np.savetxt(DIR+'/bg.txt',np.c_[T,lev])
     for n in ('fw','ww'):
-        with open(DIR+f'/{n}{TAG}.f4','wb') as f: f.truncate(NT*NY*NX*4)
+        with open(DIR+f'/{n}{TAG}.f2','wb') as f: f.truncate(NT*NY*NX*2)
     medblocks(np.zeros((9,2,2),'f4'),np.array([[0,9]]))
     os.environ['OPENBLAS_NUM_THREADS']='1'
     with ProcessPoolExecutor(3) as ex:
         for y in ex.map(block,range(0,NY,128)): print('rows',y,round(time.time()-t0),flush=True)
     yy,xx=np.mgrid[0:NG,0:NG]; wd=g.wcs_pix2world(np.c_[xx.ravel(),yy.ravel()],0); xy=w.all_world2pix(wd,0,quiet=True); MAP=np.array([xy[:,1],xy[:,0]])
-    B=np.memmap(DIR+f'/ww{TAG}.f4','f4','r',shape=(NT,NY,NX)); q=B[::40]; DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
+    B=np.memmap(DIR+f'/ww{TAG}.f2','f2','r',shape=(NT,NY,NX)); q=B[::40].astype('f4'); DREF=float(np.median(q[q>0]))*float(np.sum(psf1(np.arange(-3,4))**2)**2)
     print('project; one-bin noise of a point source (e-/s)',1/np.sqrt(DREF),flush=True)
+    with open(DIR+f'/nd{TAG}.i2','wb') as f: f.truncate(2*2*NT*NG*NG)
     with ProcessPoolExecutor(4) as ex: list(ex.map(project,range(NT),chunksize=8))
     json.dump(dict(NG=NG,SN=SN,SD=SD,DREF=DREF),open(DIR+f'/proj{TAG}.json','w'))
-    for n in ('fw','ww'): os.remove(DIR+f'/{n}{TAG}.f4')
-    out=np.memmap(DIR+f'/nd{TAG}.i2','i2','w+',shape=(2,NT,NG,NG))
-    for k in range(NT):
-        f=DIR+f'/p{TAG}_{k}.npy'; out[:,k]=np.load(f); os.remove(f)
-    out.flush(); print('done',round(time.time()-t0),flush=True)
+    for n in ('fw','ww'): os.remove(DIR+f'/{n}{TAG}.f2')
+    print('done',round(time.time()-t0),flush=True)
