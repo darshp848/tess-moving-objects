@@ -12,13 +12,15 @@
  ],
  "a13": [
   "Bok 2.3 m telescope, 24 February 2025: the place falls in the gap between the detectors. No data.",
-  "The orbit gives every place from 2020 to 2026 and was not changed."
+  "The orbit gives every place from 2020 to 2026 and was not changed.",
+  "**Independent check** (an agent with its own code, a rule written before its pixels, and nights chosen without knowing these results; `results/archive/check_css/ROUND4.md`): S/N 11.7 from 13 nights (12.6 expected), positive on 13 of 13, none of 20,000 shifted sets as high (highest 10.5, one bright source on one night; in 200,000 sets the highest is 12.2, above the object). Nights at 5 or more there: 2021-11-04 (5.8) and 2022-01-21 (6.4). 2022-01-21 is twice as bright as expected (2.12 \u00b1 0.33), cause unknown; without it S/N 10.5. The motion inside the night beats standing still by 2.8 sigma, under the limit of 3 set before; a real source of this brightness would give 2.5, so that test is too weak. The same sky on other nights gives S/N -0.5."
  ],
  "a5": [
   "The nights to March 2021 were read at the places of the ZTF orbit. For the later nights the orbit was fitted to five DECam places of 2015 to 2023 (branch `fable-followup`) and three places of the ZTF orbit, without any Mt Lemmon night, and pushed first.",
   "The 19 counted nights from November 2021 on, read at those places: S/N 17.4 where 17.2 is expected, positive on 19 of 19; highest shifted set 3.0 without places on bright sources.",
   "**Not finished:** the nights were read in the order of their dates and the reading was stopped by the clock. 18 nights, nearly all from December 2024 to April 2026, were not read.",
-  "Where to point: `results/archive/a5_finding_2027.csv`, error about 1.2\" x 0.4\"."
+  "Where to point: `results/archive/a5_finding_2027.csv`, error about 1.2\" x 0.4\".",
+  "**Independent check** (an agent with its own code, a rule written before its pixels, and nights chosen without knowing these results; `results/archive/check_css/ROUND4.md`): S/N 13.0 from 13 nights (13.9 expected), positive on 13 of 13, none of 20,000 shifted sets as high (highest 3.6). Night at 5 or more there: 2020-02-16 (6.8). Nearly nothing on 2020-11-25 and 2022-04-14, both within 2 sigma of the expected light. The motion inside the night beats standing still by 2.9 sigma, just under the limit of 3 set before; a real source would give 2.9. The same sky on other nights gives S/N 0.4."
  ],
  "a21": [
   "**Undecided.** Two of the three nights have a star at the place. The start orbit may be off by more than the search radius after 2021."
