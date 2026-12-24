@@ -32,3 +32,9 @@ Control: 50 shifted places per image.
 2026-12-24 15:47:27 UTC. CHANGE for speed, all images. A source is called fixed, and fails, if the Legacy DR10 catalog has a source within 1 arcsec with
  more than half of its flux. The others are compared with up to 8 (not 12) images of other nights. Seen before this change: for the peak (2022.9, 1983.5) one chip
  (c4d_180911_033735 g, S17, 18% of the cloud, too shallow to count) with no passing source; for the peak (1311.0, 1565.8) nothing.
+
+2026-12-24 16:07:31 UTC. RESULT 1. One source passes in each of 8 images that count, on 3 nights: 3 Sep 2018 z, z; 7 Sep g, r, g, r; 8 Sep g, r.
+ S/N 12 to 28, widths 0.90 to 1.11, other nights at most 1.6 within 1 pixel. Control: 0,2 (z), 4,0,0,5 (7 Sep), 0,0 (8 Sep) of 50 shifted places.
+ 11 Sep r, g: only 0.03 to 0.21 of the cloud on good pixels; no passing source.
+ One orbit with the TESS track: chi2 7.0 for 20 numbers, 6 parameters. r 36.7 +- 0.5, i 22.6.
+ Next: known-object lists with this orbit, before more images.

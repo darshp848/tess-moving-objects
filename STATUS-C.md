@@ -1,6 +1,6 @@
 # STATUS, survey worker C (24 Dec 2026)
 
-Updated 16:11 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
+Updated 16:20 UTC. **Part C is running**, code commit 0af6b87, order of `FIELDS.csv`. S30 1-3 was moved forward from part B for the second look at a peak.
 
 Known-object check on S19 1-2 passed: fast range identical to the lead's result, all saved peaks the same.
 Linking tool: `tools/c/README.md`.
@@ -10,7 +10,7 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 
 | Field | Range | x, y | RA, Dec at BTJD | vx, vy | delta | z | V | Note |
 |---|---|---|---|---|---|---|---|---|
-| S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started |
+| S36 1-4 | fast | 792.1, 791.9 | 170.7691, -7.2959 at 2293.46 | 11.2, 3.29 | 10.7 | 10.9 | 22.3 | UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md. Worker E's stack queued |
 | S34 1-3 | fast | 286.4, 1828.9 | 135.6025, 0.0384 at 2241.41 | 15.25, -2.0 | 6.8 | 8.1 | 22.6 | OPEN, weak: point-like and steady, but z 8.1 at 15.4 px/day, where the Fable review finds that most forward peaks of this strength are made by crossing asteroids. No follow-up unless more evidence |
 | S34 1-3 | slow | 1343.2, 1127.5 | 130.7321, 5.4722 at 2241.44 | 6.44, 0.01 | 22.0 | 7.6 | 22.6 | Same as the fast peak: probably 2026 EH139 |
 | S34 1-4 | slow | 1666.9, 1962.4 | 115.5124, 4.1601 at 2241.44 | 3.42, 0.24 | 54.4 | 8.2 | 22.6 | LINKED with S7 1-4 slow (783.8, 1741.8): chi2 0.1 for 3, a 47.0, e 0.05, i 30.9. This is object A5 of the lead's list, confirmed from the ground by session fable-followup (a 47.59, e 0.064, i 30.86) |
@@ -20,8 +20,8 @@ One sector each. They are peaks, not discoveries. The lead decides on follow-up.
 | S21 1-1 | fast | 781.8, 287.3 | 157.522, 39.906 at 1884.11 | 14.79, -6.36 | 10.0 | 8.0 | 22.6 | OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up |
 | S21 1-1 | slow | 1333.9, 1213.3 | 151.1405, 36.5823 at 1884.12 | 4.65, -0.06 | 27.3 | 10.7 | 22.4 | UNEXPLAINED. Clean point source, steady. Second look: S48 1-2 (70% of orbits) runs next, box written first |
 | S21 1-1 | slow | 1537.1, 617.1 | 151.5202, 40.1931 at 1884.12 | 3.88, -0.14 | 34.3 | 7.6 | 22.7 | UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first |
-| S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 |  |
-| S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 |  |
+| S4 1-2 | fast | 252.4, 2003.2 | 43.6742, -2.7311 at 1423.88 | -14.28, -4.29 | 6.5 | 8.0 | 22.7 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
+| S4 1-2 | fast | 708.1, 189.7 | 49.5057, -11.7436 at 1423.88 | -15.55, -5.12 | 8.9 | 7.6 | 22.7 | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
 
 ## Problem at 11:07 UTC
 A check run beside the survey used up the memory and stopped the fields S4 1-4 and S4 1-3. They are run again. Checks now run between fields, never beside one.
@@ -170,7 +170,7 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S36 1-4 | fast | fwd | 626.4, 583.0 | 8.82, 0.53 | 29.0 | 21.3 | MATCH (543377) 2014 BF70 V 20.9 |  |
 | S36 1-4 | fast | fwd | 1855.0, 1293.2 | 9.0, -0.23 | 23.4 | 21.4 | MATCH (523740) 2014 TV85 V 21.0 |  |
 | S36 1-4 | fast | fwd | 1707.7, 2035.2 | 13.81, -2.44 | 11.6 | 20.6 | CROSS (409) Aspasia V 11.1 | ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses |
-| S36 1-4 | fast | fwd | 792.1, 791.9 | 11.2, 3.29 | 10.9 | 22.3 | nothing known | UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started |
+| S36 1-4 | fast | fwd | 792.1, 791.9 | 11.2, 3.29 | 10.9 | 22.3 | nothing known | UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md. Worker E's stack queued |
 | S36 1-4 | fast | fwd | 138.1, 954.7 | 7.52, -0.52 | 9.4 | 22.5 | MATCH (559177) 2015 BF518 V 22.3 |  |
 | S36 1-4 | fast | rev | 1709.6, 2035.9 | -9.4, 2.8 | 9.3 | 21.2 | CROSS (409) Aspasia V 11.1 |  |
 | S36 1-4 | slow | fwd | 260.3, 1839.0 | 3.56, -0.26 | 16.2 | 22.1 | MATCH (559181) 2015 BX518 V 21.7 |  |
@@ -229,8 +229,8 @@ Known objects: worker D's tool, rebuilt here from MPC orbits, JPL comets and MPC
 | S21 1-1 | slow | fwd | 1141.0, 1163.1 | 6.25, 0.35 | 9.2 | 22.3 | MATCH (666802) 2010 UU110 V 22.2 |  |
 | S21 1-1 | slow | fwd | 2033.0, 738.7 | 3.8, -0.45 | 8.0 | 22.4 | MATCH (535230) 2014 YH50 V 22.3 |  |
 | S21 1-1 | slow | fwd | 1537.1, 617.1 | 3.88, -0.14 | 7.6 | 22.7 | nothing known | UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first |
-| S4 1-2 | fast | fwd | 252.4, 2003.2 | -14.28, -4.29 | 8.0 | 22.7 | CROSS (20320) Eloypena V 16.8 |  |
-| S4 1-2 | fast | fwd | 708.1, 189.7 | -15.55, -5.12 | 7.6 | 22.7 | nothing known |  |
+| S4 1-2 | fast | fwd | 252.4, 2003.2 | -14.28, -4.29 | 8.0 | 22.7 | CROSS (20320) Eloypena V 16.8 | OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up |
+| S4 1-2 | fast | fwd | 708.1, 189.7 | -15.55, -5.12 | 7.6 | 22.7 | nothing known | OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up |
 | S4 1-2 | slow | fwd | 505.2, 851.0 | -3.78, 0.02 | 42.0 | 20.6 | MATCH (120348) 2004 TY364 V 20.3 |  |
 | S4 1-2 | slow | fwd | 114.2, 1649.1 | -4.2, -0.04 | 13.5 | 22.2 | MATCH (472262) 2014 QN441 V 22.0 |  |
 | S4 1-2 | slow | fwd | 344.5, 1457.3 | -3.83, -0.33 | 12.2 | 22.3 | MATCH (437360) 2013 TV158 V 22.1 |  |

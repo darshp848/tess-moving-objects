@@ -71,3 +71,8 @@ RULE 4, written before loading any image earlier than day -72 or later than day 
  Statistic: highest S/N in C over the 40 chains. Control: the same highest value for 200 rigid shifts (30 to 90 arcsec) of the C images. Pass: p < 0.01.
  Reach: artificial sources of r 22.0, 22.3 in the C images on 40 random members. If it passes, DECam images follow under rule 1; if not, ZTF is finished.
  15:38 UTC, change to rule 5 for time: each orbit takes 200 s, so only the best 20 orbits of list A are followed (value 5.96 or more; 14 of 15 artificial r 22.3 sources in test 3 were above that). Seen at this point: C results of orbits 1 and 2, S/N 2.5 and 4.25.
+
+2026-12-24 16:19 UTC. RESULT 5: FAILS.
+ 19 of 20 orbits followed (orbit 16 gave no number: its chain spread over degrees, a sampler failure). Highest S/N in the C images 4.25; 200 shifted sets: median 3.87,
+ highest 4.86, p 0.17. Artificial r 22.0 / 22.3 put into the C images on the followed orbits are above the 99% level in 89 / 74%.
+ ZTF is finished. No DECam pixel was loaded: no exposure in the season, and in other years the region is degrees wide.

@@ -17,7 +17,7 @@
  "s0030_1_4 fwd -2 1914": "ARTEFACT: streak of a faster asteroid in the last days",
  "s0030_1_4 fwd 1726 27": "Probably edge glow: at the CCD edge, blotchy parts, z at the threshold",
  "s0036_1_4 fwd 1708 2035": "ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses",
- "s0036_1_4 fwd 792 792": "UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started",
+ "s0036_1_4 fwd 792 792": "UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md. Worker E's stack queued",
  "s0034_1_3 fwd 1075 9": "ARTEFACT: CCD edge, smear, low weight",
  "s0034_1_3 fwd 286 1829": "OPEN, weak: point-like and steady, but z 8.1 at 15.4 px/day, where the Fable review finds that most forward peaks of this strength are made by crossing asteroids. No follow-up unless more evidence",
  "s0034_1_3 fwd 102 1446": "Probably residue: blotchy, one part carries much of it, z at the threshold",
@@ -45,5 +45,7 @@
  "s0023_1_1_slow fwd 1694 330": "ARTEFACT: star residue beside a bright pair",
  "s0021_1_1_slow fwd 1334 1213": "UNEXPLAINED. Clean point source, steady. Second look: S48 1-2 (70% of orbits) runs next, box written first",
  "s0021_1_1_slow fwd 1537 617": "UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first",
- "s0021_1_1 fwd 782 287": "OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up"
+ "s0021_1_1 fwd 782 287": "OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up",
+ "s0004_1_2 fwd 252 2003": "OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up",
+ "s0004_1_2 fwd 708 190": "OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up"
 }

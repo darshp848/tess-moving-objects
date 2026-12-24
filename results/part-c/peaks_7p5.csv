@@ -84,7 +84,7 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 36,1,4,fast,fwd,626.4,583.0,2293.46,172.1506,-6.6111,8.82,0.53,13.5,29.0,21.3,MATCH (543377) 2014 BF70 V 20.9,
 36,1,4,fast,fwd,1855.0,1293.2,2293.46,164.0121,-7.3721,9.0,-0.23,14.5,23.4,21.4,MATCH (523740) 2014 TV85 V 21.0,
 36,1,4,fast,fwd,1707.7,2035.2,2293.46,162.8175,-11.5102,13.81,-2.44,6.3,11.6,20.6,CROSS (409) Aspasia V 11.1,"ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses"
-36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,"UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started"
+36,1,4,fast,fwd,792.1,791.9,2293.46,170.7691,-7.2959,11.2,3.29,10.7,10.9,22.3,nothing known,"UNEXPLAINED, open. Clean point source, no known object. ZTF: no detection; r 22.0 or brighter excluded on allowed orbits, r 22.3 not. No deep image in the season. See results/followup/s0036_792_792_ground.md. Worker E's stack queued"
 36,1,4,fast,fwd,138.1,954.7,2293.46,173.8742,-9.6769,7.52,-0.52,17.4,9.4,22.5,MATCH (559177) 2015 BF518 V 22.3,
 36,1,4,fast,rev,1709.6,2035.9,2293.46,162.806,-11.5095,-9.4,2.8,18.8,9.3,21.2,CROSS (409) Aspasia V 11.1,
 36,1,4,slow,fwd,260.3,1839.0,2293.48,171.033,-14.0754,3.56,-0.26,36.8,16.2,22.1,MATCH (559181) 2015 BX518 V 21.7,
@@ -143,8 +143,8 @@ sector,cam,ccd,range,direction,x,y,btjd,ra,dec,vx_px_day,vy_px_day,delta_au,z,V,
 21,1,1,slow,fwd,1141.0,1163.1,1884.12,152.5431,36.3808,6.25,0.35,22.7,9.2,22.3,MATCH (666802) 2010 UU110 V 22.2,
 21,1,1,slow,fwd,2033.0,738.7,1884.12,147.7097,40.6987,3.8,-0.45,35.7,8.0,22.4,MATCH (535230) 2014 YH50 V 22.3,
 21,1,1,slow,fwd,1537.1,617.1,1884.12,151.5202,40.1931,3.88,-0.14,34.3,7.6,22.7,nothing known,"UNEXPLAINED, weak (z 7.6). S48 1-2 holds 90% of its orbits and runs next, box written first"
-4,1,2,fast,fwd,252.4,2003.2,1423.88,43.6742,-2.7311,-14.28,-4.29,6.5,8.0,22.7,CROSS (20320) Eloypena V 16.8,
-4,1,2,fast,fwd,708.1,189.7,1423.88,49.5057,-11.7436,-15.55,-5.12,8.9,7.6,22.7,nothing known,
+4,1,2,fast,fwd,252.4,2003.2,1423.88,43.6742,-2.7311,-14.28,-4.29,6.5,8.0,22.7,CROSS (20320) Eloypena V 16.8,"OPEN, weak: z 8.0 at 14.9 px/day; the asteroid warning applies and (20320) Eloypena, V 16.8, crosses. No follow-up"
+4,1,2,fast,fwd,708.1,189.7,1423.88,49.5057,-11.7436,-15.55,-5.12,8.9,7.6,22.7,nothing known,"OPEN, weak: z 7.6 at 16.4 px/day; the asteroid warning applies. No follow-up"
 4,1,2,slow,fwd,505.2,851.0,1423.9,47.206,-8.6183,-3.78,0.02,39.3,42.0,20.6,MATCH (120348) 2004 TY364 V 20.3,
 4,1,2,slow,fwd,114.2,1649.1,1423.9,43.5598,-4.9625,-4.2,-0.04,35.4,13.5,22.2,MATCH (472262) 2014 QN441 V 22.0,
 4,1,2,slow,fwd,344.5,1457.3,1423.9,45.2005,-5.5976,-3.83,-0.33,34.7,12.2,22.3,MATCH (437360) 2013 TV158 V 22.1,
