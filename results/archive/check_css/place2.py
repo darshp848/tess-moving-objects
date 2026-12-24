@@ -29,8 +29,9 @@ if __name__=="__main__":
     # test of the own integrator: half the step, and there and back
     d=json.load(open(A+"a13_orbit.json")); e=d["epoch"]; a_=track(d["state"],e,e+2200); b_=track(d["state"],e,e+2200,1.); c_=track(np.r_[a_[1][-1],a_[2][-1]],e+2200,e); q=206265/37.
     print("own integrator over 2200 d: step 2 d against 1 d %.1e arcsec, there and back %.1e arcsec"%(np.linalg.norm(a_[1][-1]-b_[1][-1])*q,np.linalg.norm(c_[1][-1]-np.array(d["state"][:3]))*q))
-    for o,cat in (("a13","a13_catch.json"),("a5","a5_catch.json")):
-        P=json.load(open(OUT+f"round4_plan_{o}.json"))["nights"]; from round3 import images; I=images(o); res[o]={}
+    rd="round5" if "a4" in sys.argv else "round4"
+    for o,cat in ((("a4","a4_catch.json"),) if rd=="round5" else (("a13","a13_catch.json"),("a5","a5_catch.json"))):
+        P=json.load(open(OUT+f"{rd}_plan_{o}.json"))["nights"]; from round3 import images; I=images(o); res[o]={}
         for orb in sorted({r["orb"] for r in P}):
             d=json.load(open(A+orb)); K=[r for r in P if r["orb"]==orb]; j=np.array([I[(r["night"],r["field"])][0]["jd_mid"] for r in K]); lo,hi=j.min()-5,j.max()+5; ra,de=np.zeros(len(j)),np.zeros(len(j))
             for w,b in ((j>=d["epoch"],hi),(j<d["epoch"],lo)):   # first version ran the backward pass also when every night is after the epoch, and extrapolated
@@ -39,4 +40,4 @@ if __name__=="__main__":
             f=eph.integrate(np.array([d["state"]]),d["epoch"],lo,hi); r0,d0=eph.sky(f,j,"G96"); dx=(ra-r0[0])*np.cos(np.radians(de))*3600; dy=(de-d0[0])*3600
             for r,x,y in zip(K,dx,dy): res[o][r["night"]]=[round(float(x),3),round(float(y),3)]
             print(o,orb,"own minus eph.py, arcsec E and N:",{r["night"]:(round(float(x),3),round(float(y),3)) for r,x,y in zip(K,dx,dy)},"largest %.3f"%np.hypot(dx,dy).max())
-    json.dump(res,open(OUT+"round4_places_check.json","w"),indent=1)
+    json.dump(res,open(OUT+f"{rd}_places_check.json","w"),indent=1)
