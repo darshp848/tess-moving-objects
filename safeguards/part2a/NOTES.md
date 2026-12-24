@@ -11,7 +11,7 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 | A8 | 2018 | 54 | 22 | 7.7 (54 images) | 7.47 | **6.55** (2018-09-07) | 6.55 | 17% (2018-09-10) | 17% (2018-09-07) | 5.3 arcsec, 1500 orbits x 169 shifts | 5.04 / 4.99 (48) | Below the floor |
 | A8 | 2021 | 67 | 29 | 6.7 (67 images) | 6.77 | **6.23** (2021-11-03) | 6.24 | 11% (2021-11-03) | 13% (2021-11-03) | 9.8 arcsec, 300 orbits x 25 shifts | 3.48 / 3.87 (48) | Below the floor |
 | A8 | 2020 | 100 | 46 | 8.2 (100 images) | 8.24 | **7.74** (2020-07-24) | 7.74 | 7% (2020-07-24) | 9% (2020-07-24) | 111.3 arcsec, 600 orbits x 25 shifts | 4.42 / 4.19 (48) | Weak |
-| A8 | 2018 wide | 54 | 22 | 8.8 (54 images) | 9.13 | **8.05** (2018-09-10) | 8.05 | 15% (2018-09-10) | 19% (2018-09-10) | 5.3 arcsec, 1500 orbits x 169 shifts | 4.64 / 4.44 (48) | numbers only: filter chosen after a look |
+| A8 | 2018 wide | 54 | 22 | 8.8 (54 images) | 9.13 | **8.05** (2018-09-10) | 8.05 | 15% (2018-09-10) | 19% (2018-09-10) | 5.3 arcsec, 1500 orbits x 169 shifts | 4.64 / 4.44 (48) | information only: filter chosen after a look |
 | A14 | Z1 | 27 | 16 | 8.65 (26 images) | 8.83 | **7.73** (2020-01-16) | 7.9 | 27% (2020-01-16) | 25% (2020-01-16) | 16.5 arcsec, 3000 orbits x 1 shifts | 4.75 / 5.02 (120) | Weak |
 | A14 | Z4a | 63 | 31 | 11.5 (63 images) | 11.53 | **10.76** (2019-11-04) | 10.76 | 9% (2019-11-04) | 11% (2019-11-04) | 15.0 arcsec, 2000 orbits x 1 shifts | 4.56 / 4.36 (120) | Holds |
 | A14 | Z4b | 61 | 27 | 12.8 (61 images) | 12.84 | **11.57** (2020-02-19) | 11.58 | 12% (2020-02-19) | 16% (2020-02-19) | 4.0 arcsec, 2000 orbits x 1 shifts | 4.55 / 4.19 (120) | Holds |
@@ -67,7 +67,17 @@ One Claude Opus subagent of session "safeguards", 24 December 2026. No astronome
 - **Days 25 to 45: below the floor.** 6.57 (5.86 without 22 September 2019). It stays above all 300 displaced searches (3.5). The region is 4.6 arcsec, more than the 2 arcsec that the rule asks for.
 - So no sum of A10 that was a test holds without any one night. By the rule none can carry "confirmed by stacked images". A10 is already a "linked candidate", and stays one.
 - Days 0 to 13 are a fit to the same images and can not count. As information: 19.3, and 14.3 without 23 October 2019, which carries half of the weight.
-- **Seen on the way, not a test:** on the fitted orbit three single nights of days 0 to 13 are strong alone: 23 October 2019 (50 images, S/N 13.1), 22 October (40 images, 9.4), 25 October (50 images, 6.6). The object sheet says that no single night is reported. The orbit was fitted to these nights, so these values are too high by an unknown amount, and no displaced search was made per night. A rule written first, with each night taken out of the fit, could turn this into single-night evidence.
+- Seen first, not a test: on the orbit fitted to all images, 23 October 2019 alone gives S/N 13.1 and 22 October 9.4. This led to the test below.
+- **Single nights of 22 and 23 October 2019: PASS** (rule of 18:42 UTC in `../RULES.md`, pushed before the fit; not blind, as said there). Both nights were taken out and the orbit was fitted again with the published code to the other nights (111 + 38 + 61 images, S/N 15.1). The 3,000 orbits then give a place known to 0.4 arcsec (95% radius).
+
+| Night, UT | Images | Highest S/N (median over orbits) | 300 displaced sets, highest | r mag | One orbit for both |
+|---|---|---|---|---|---|
+| 22 Oct 2019 | 40 | 10.2 (9.95) | 3.5 | 21.7 | 10.2 |
+| 23 Oct 2019 | 50 | 13.5 (12.8) | 2.8 | 21.95 | 13.5 |
+
+- All 3,000 orbits give more than 5 on both nights.
+- **The published start values did use these nights in part.** Their offset (2 arcsec E, 2 arcsec S, error 4 arcsec) came from a ZTF sum that included both. As information, the fit was run again with offset 0 and error 12 arcsec: 10.1 and 13.6, displaced sets 3.8 and 2.9 at most. So the result does not hang on that offset. The other start values (rate, distance 5 au) were kept; where the rate came from was not traced.
+- What this does not show: each night is a sum of 40 to 50 images, no single image was looked at. It is one session's result on ZTF images of one season. It is no second sector. A10 stays a "linked candidate" until someone else has checked it. The r magnitudes carry the loader's loss (about 0.3 too faint). Files: `a10_nights.json`, `a10_nights_tess_start.json`, `a10_nights.py`.
 - Planted even source: 11.7 and 9.7 in days 13 to 25, 7.8 and 7.1 in days 25 to 45. So the first window could have held for an even source, the second could hardly.
 - Displaced places lie only 15 to 60 arcsec away, as published. In days 13 to 25 this is less than the size of the region, so they can catch light of the object itself.
 - Not tested: days -68 to -46 (published S/N 1.7, no detection to test), the sum of both windows together (never defined before), the 290-image sum of 22.7 (a fit), the 2020 season (no decision). A source in one night only was not planted.

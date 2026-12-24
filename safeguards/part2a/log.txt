@@ -142,3 +142,31 @@ planted 2018 wide {"even, measured flux": {"place": [-90.0, 0.0], "before": 2.99
 2025 {'images': 82, 'nights': 42, 'sn_full': 7.18, 'lowest_F': 6.7, 'lowest_F_night': '2026-01-15', 'largest_weight_share': 0.059, 'largest_signal_share': 0.082, 'displaced_max': 2.18}
 2026 {'images': 12, 'nights': 11, 'sn_full': 3.73, 'lowest_F': 3.2, 'lowest_F_night': '2026-08-10', 'largest_weight_share': 0.218, 'largest_signal_share': 0.227, 'displaced_max': 2.3}
 {"even, measured flux": {"place": [-120.0, 30.0], "before": 0.08499999999999999, "share_of_flux_back": 0.83, "sn": 19.35, "lowest_F": 19.03, "night": "2022-11-26", "verdict": "Holds"}, "even": {"place": [-120.0, 30.0], "before": 0.08499999999999999, "share_of_flux_back": 0.83, "sn": 23.3, "lowest_F": 22.97, "night": "2022-11-26", "verdict": "Holds"}}
+== a10n
+list_0_13.pkl 205 kept 113
+list_13_25.pkl 40 kept 40
+list_25_45.pkl 65 kept 65
+    0s 33884 starting orbits
+   51s window 0 to 13 d: 113 images, 111 usable, half-width of the allowed places 63.9"
+   57s   best starting orbit S/N 6.2
+   77s   all images: S/N 10.9, r 21.94, orbit {"a": [6.953, 13.084, 43.444], "e": [0.855, 0.886, 0.922], "i": [7.467, 12.269, 17.461], "node": [240.757, 254.261, 288.692], "peri": [117.685, 287.974, 319.812], "M": [279.622, 346.727, 359.608], "r": [5.11, 9.651, 10.481], "delta": [4.132, 8.675, 9.504]}
+  108s window 13 to 25 d: 40 images, 38 usable, half-width of the allowed places 291.3"
+  157s   NEW images only, at the predicted places: best S/N 8.6, median over orbits 2.3. 300 shifted places: median 4.3, largest 6.2, p = 0.000
+  187s   all images: S/N 13.8, r 21.99, orbit {"a": [42.88, 43.117, 43.324], "e": [0.882, 0.883, 0.883], "i": [7.468, 7.471, 7.474], "node": [288.635, 288.666, 288.715], "peri": [117.551, 118.04, 118.399], "M": [359.582, 359.592, 359.605], "r": [5.115, 5.12, 5.125], "delta": [4.136, 4.141, 4.147]}
+  217s window 25 to 45 d: 65 images, 61 usable, half-width of the allowed places 7.4"
+  299s   NEW images only, at the predicted places: best S/N 6.6, median over orbits 3.6. 300 shifted places: median 2.0, largest 3.4, p = 0.000
+  337s   all images: S/N 15.1, r 22.11, orbit {"a": [42.814, 42.86, 42.912], "e": [0.882, 0.882, 0.882], "i": [7.471, 7.472, 7.472], "node": [288.676, 288.685, 288.692], "peri": [117.831, 117.91, 117.987], "M": [359.59, 359.591, 359.593], "r": [5.122, 5.123, 5.124], "delta": [4.144, 4.144, 4.145]}
+== a10nt
+list_0_13.pkl 205 kept 113
+list_13_25.pkl 40 kept 40
+list_25_45.pkl 65 kept 65
+    0s 33883 starting orbits
+   85s window 0 to 13 d: 113 images, 111 usable, half-width of the allowed places 76.0"
+   91s   best starting orbit S/N 6.6
+  108s   all images: S/N 10.6, r 21.97, orbit {"a": [6.451, 9.268, 34.514], "e": [0.841, 0.933, 0.97], "i": [7.704, 24.0, 42.774], "node": [222.707, 240.289, 285.897], "peri": [134.088, 330.228, 342.01], "M": [265.085, 313.865, 358.775], "r": [5.506, 10.111, 10.865], "delta": [4.528, 9.134, 9.888]}
+  141s window 13 to 25 d: 40 images, 38 usable, half-width of the allowed places 292.3"
+  190s   NEW images only, at the predicted places: best S/N 8.2, median over orbits 1.4. 300 shifted places: median 4.2, largest 5.9, p = 0.000
+  218s   all images: S/N 13.5, r 22.00, orbit {"a": [42.768, 43.004, 43.294], "e": [0.882, 0.883, 0.883], "i": [7.47, 7.472, 7.474], "node": [288.632, 288.666, 288.698], "peri": [117.738, 118.09, 118.404], "M": [359.582, 359.588, 359.598], "r": [5.118, 5.122, 5.127], "delta": [4.139, 4.144, 4.149]}
+  272s window 25 to 45 d: 65 images, 63 usable, half-width of the allowed places 146.0"
+  353s   NEW images only, at the predicted places: best S/N 7.2, median over orbits 4.6. 300 shifted places: median 2.7, largest 4.2, p = 0.000
+  393s   all images: S/N 15.2, r 22.07, orbit {"a": [42.829, 42.891, 42.934], "e": [0.882, 0.882, 0.882], "i": [7.472, 7.472, 7.473], "node": [288.673, 288.678, 288.688], "peri": [117.88, 117.933, 118.018], "M": [359.589, 359.591, 359.592], "r": [5.122, 5.124, 5.125], "delta": [4.144, 4.145, 4.146]}
