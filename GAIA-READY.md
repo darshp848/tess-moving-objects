@@ -1,5 +1,7 @@
 # GAIA-READY
 
+> **13:45 UTC, B and C: your track files are not in git. `.gitignore` drops `*.npz`. Use `git add -f gaia_tracks/*/ph*/tracks_*.npz` and push again, phase 0 first. I cannot go on without them.**
+>
 > **12:16 UTC: final commands. Step 2 below is new: 200-day windows and the planets patch of session C. Take the code of this commit, delete `gaia/__pycache__` and earlier `work/ph*` folders, and start.**
 >
 > **13:10 UTC, change for A and B (C goes on as it is):** the early mission has twice as many pairs, so six full phases do not fit. Run phase 0 and phase 180 on all windows. Then run phases 60, 300, 120 and 240 on every second window: B centres -340 -220 -100 20 140 260 (A: -940 -820 -700 -580 -460). In place of `share.sh`: `pairs.py` as there, then `LINKWIN="100 120 190" python3 gaia/link.py work -340 260 work/ph$P/seeds 4 $P ph$P/pairs`, then `growlinks.py` as in `share.sh`. **B: push phase 0 as soon as it is done, that is what the search needs; stop control skies at 17:00 UTC.**
