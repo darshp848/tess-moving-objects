@@ -7,7 +7,7 @@ import geom as M, link as L
 AMAX, GATE, EMAX = float(os.environ.get('AMAX', 1500)), 16.0, float(os.environ.get('EMAX', 5.0))
 @nb.njit(cache=True)
 def run(R, r0, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O1, sig, reach, amax, gate, emax, cmax, vmin, O_n, O_v, O_chi, O_s, O_p, O_t0, O_m, O_c4, stat):
-    mem = np.empty(200, np.int64); g0 = np.empty(3); u = np.empty(3); U = np.empty((4, 3)); T = np.empty(4); GG = np.empty((4, 3)); k = 0
+    mem = np.empty(200, np.int64); dl = np.zeros((2*M.NK+1, 3)); g0 = np.empty(3); u = np.empty(3); U = np.empty((4, 3)); T = np.empty(4); GG = np.empty((4, 3)); k = 0
     for i in range(len(R)):
         rr = np.unique(R[i])
         if len(rr) < 4 or rr[0] < 0: continue
@@ -17,6 +17,12 @@ def run(R, r0, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O1, sig, reach, amax, g
         p = np.zeros(6); p[2] = 1/q; V = (GG[f]+qf*U[f]-GG[e]-qe*U[e])/(T[f]-T[e])
         for a in range(3): p[3+a] = (A[a, 0]*V[0]+A[a, 1]*V[1]+A[a, 2]*V[2])/q
         chi, N = M.fit(U, T, GG, p, A, t0, G0, sig, 8)
+        if chi < 1e90 and T[f]-T[e] > 20:               # planets over long seeds
+            for w in range(2):
+                M.perturb(p, A, t0, G0, T[e]-5, T[f]+5, dl)
+                for a in range(4): L.interpG(T[a], gt0, gdt, gG, g0); M.shift(T[a], t0, dl, g0); GG[a] = g0
+                chi, N = M.fit(U, T, GG, p, A, t0, G0, sig, 6)
+                if chi > 1e90: break
         if not (chi < cmax): continue
         v2 = (p[3]**2+p[4]**2+p[5]**2)/p[2]**2; X2 = 0.
         for a in range(3): X2 += (G0[a]+(p[0]*A[0, a]+p[1]*A[1, a]+A[2, a])/p[2])**2

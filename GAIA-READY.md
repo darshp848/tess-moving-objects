@@ -1,6 +1,6 @@
 # GAIA-READY
 
-> **11:50 UTC: hold step 2 for a few minutes if you have not started it. If it runs, let phase 0 finish and stop then.** Linking with visits up to 190 days apart (windows of 200 days) finds 1,893 of 3,000 synthetic objects where the 90-day windows find 1,427 (first third of the mission), and loses none. The final commands with new window centres follow here at about 12:15 UTC, after a timing test and a control sky. Go on with the reduction.
+> **12:16 UTC: final commands. Step 2 below is new: 200-day windows and the planets patch of session C. Take the code of this commit, delete `gaia/__pycache__` and earlier `work/ph*` folders, and start.**
 
 **Steps 1 and 2 are final (11:05 UTC). Take the code of the commit that adds this line, or later, and run them.**
 
@@ -14,9 +14,9 @@ nohup python3 gaia/reduce.py work FIRST LAST 1 4 > work/reduce.log 2>&1 &
 ```
 | Session | folders FIRST LAST | window centres later (days from JD 2457900) |
 |---|---|---|
-| A | 0 965, then all others | -1000 to -280 |
-| B | 580 1530 | -250 to 290 |
-| C | 1150 1997 | 320 to 950 |
+| A | 0 965, then all others | -940 to -400 |
+| B | 580 1530 | -340 to 320 |
+| C | 1150 1997 | 380 to 920 |
 
 - 4 processes with 2 connections each: 8 connections to the CDN, so stop your other downloads from it. Folders overlap on purpose: links grow up to 160 days outside their window.
 - About 12 million rows per second, 7 seconds per folder, 2 hours for a share. It resumes: start the same command again. Output `work/red/revNNNNN.npz`, 2 to 20 MB each, about 6 GB; do not put it into git.
@@ -31,11 +31,11 @@ for P in 0 180 60 300 120 240; do bash gaia/share.sh work T1 T2 $P 4; done
 ```
 | Session | T1 T2 |
 |---|---|
-| A | -1000 -280 |
-| B | -250 290 |
-| C | 320 950 |
+| A | -940 -400 |
+| B | -340 320 |
+| C | 380 920 |
 
-- About 20 minutes for each phase with 4 workers. A worker of `growlinks.py` needs about 3 GB of page cache; use 3 workers if memory is short (last argument).
+- About 40 minutes for each phase with 4 workers (10 minutes of linking and 5 of growth for each window and core). A worker of `growlinks.py` needs about 3 GB of page cache; use 3 workers if memory is short (last argument).
 - Phase 0 is the true sky. **Do not print or look up any track of phase 0 that has no known tag.** The rules are in `PROTOCOL-GAIA.md`; A applies them after `extend.py` on the whole mission.
 - Push after each phase: `mkdir -p gaia_tracks/<B or C>/ph$P; cp work/ph$P/tracks/*.npz work/ph$P/*.log gaia_tracks/<B or C>/ph$P/` (a few MB in all) and the line `reduce_stats.jsonl`. Never the detections.
 - If a phase fails, start `share.sh` again: finished windows are skipped. After a change of code delete `gaia/__pycache__`.

@@ -51,6 +51,41 @@ def grav(x, v, t):
     g1 = -chi**3*S/sm                      # g - t
     return f1*x[0]+g1*v[0], f1*x[1]+g1*v[1], f1*x[2]+g1*v[2]
 
+# planets: what the two-body path about the barycentre leaves out (session C, 24 Dec 2026). The difference between the
+# path under the Sun and four giant planets and the two-body path is tabulated every 4 days and taken off Gaia's place.
+_pl = np.load(W + "/planets.npy"); PLT0 = _pl[0, 0, 0] - T0; PLX = np.ascontiguousarray(_pl[:, :, 1:4].transpose(1, 0, 2)); PLN = len(PLX)
+PLM = 2.959122082855911e-4 * np.array([1.0, 1/1047.348644, 1/3497.9018, 1/22902.98, 1/19412.26]); NK = 150
+@nb.njit(cache=True, fastmath=True)
+def _acc(x, t, a):
+    f = (t-PLT0)/2; i = min(max(0, int(f)), PLN-2); f -= i; a[:] = 0
+    for b in range(5):
+        d0 = PLX[i, b, 0]*(1-f)+PLX[i+1, b, 0]*f-x[0]; d1 = PLX[i, b, 1]*(1-f)+PLX[i+1, b, 1]*f-x[1]; d2 = PLX[i, b, 2]*(1-f)+PLX[i+1, b, 2]*f-x[2]
+        r = d0*d0+d1*d1+d2*d2; g = PLM[b]/(r*math.sqrt(r)); a[0] += g*d0; a[1] += g*d1; a[2] += g*d2
+@nb.njit(cache=True, fastmath=True)
+def perturb(p, A, t0, G0, ta, tb, dl):
+    """dl[NK+k] = place under all bodies minus two-body place, at t0+4k days, for ta..tb; constant outside."""
+    d = 1/p[2]; X0 = np.empty(3); V0 = np.empty(3); x = np.empty(3); v = np.empty(3); y = np.empty(3); a1 = np.empty(3); a2 = np.empty(3); a3 = np.empty(3)
+    for k in range(3):
+        X0[k] = G0[k]+d*(p[0]*A[0, k]+p[1]*A[1, k]+A[2, k]); V0[k] = d*(p[3]*A[0, k]+p[4]*A[1, k]+p[5]*A[2, k])
+    dl[:] = 0
+    for s in (1, -1):
+        h = 4.*s; n = min(NK, max(0, int(math.ceil((tb-t0 if s == 1 else t0-ta)/4))+1)); x[:] = X0; v[:] = V0; t = t0
+        for q in range(1, n+1):
+            _acc(x, t, a1)
+            for k in range(3): y[k] = x[k]+0.5*h*v[k]+0.125*h*h*a1[k]
+            _acc(y, t+0.5*h, a2)
+            for k in range(3): y[k] = x[k]+h*v[k]+0.5*h*h*a2[k]
+            _acc(y, t+h, a3)
+            for k in range(3): x[k] += h*v[k]+h*h/6*(a1[k]+2*a2[k]); v[k] += h/6*(a1[k]+4*a2[k]+a3[k])
+            t += h; tau = t-t0; g0, g1, g2 = grav(X0, V0, tau); j = NK+s*q
+            dl[j, 0] = x[0]-X0[0]-V0[0]*tau-g0; dl[j, 1] = x[1]-X0[1]-V0[1]*tau-g1; dl[j, 2] = x[2]-X0[2]-V0[2]*tau-g2
+        for q in range(n+1, NK+1): dl[NK+s*q] = dl[NK+s*n]
+@nb.njit(cache=True, fastmath=True)
+def shift(t, t0, dl, G):
+    """Gaia's place minus the neglected motion."""
+    f = (t-t0)/4+NK; i = min(max(0, int(f)), 2*NK-1); f = min(max(f-i, 0.), 1.)
+    for k in range(3): G[k] -= dl[i, k]*(1-f)+dl[i+1, k]*f
+
 @nb.njit(cache=True, fastmath=True)
 def frame(u):
     """Tangent-plane axes: east, north, outward."""

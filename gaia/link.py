@@ -125,9 +125,10 @@ def grow(det, nd, p, A, t0, G0, sig, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O
     each. A row counts only where the error ellipse is expected to hold less than emax chance rows. Returns nd, chi2 and
     the sum of ln(1/expected chance rows) of the added rows."""
     AS = 206264.80624709636; o = np.empty(2); o1 = np.empty(2); q = np.empty(6); Gt = np.empty(3); st = np.array([1e-6, 1e-6, 1e-5, 1e-7, 1e-7, 1e-6]); u = np.empty(3)
+    dl = np.zeros((2*M.NK+1, 3)); t9 = T9 = 0.
     U = np.empty((200, 3)); T = np.empty(200); GG = np.empty((200, 3)); d2r = math.pi/180; tot = 0.; gs = 0.; JC = np.empty((2, 6)); J = np.empty((6, 2)); W = np.empty((2, 3)); wn = -99
     for i in range(nd):
-        T[i], g = row(X, Y, n0, det[i], rt, u); U[i] = u; interpG(T[i], gt0, gdt, gG, Gt); GG[i] = Gt; gs += g
+        T[i], g = row(X, Y, n0, det[i], rt, u); U[i] = u; interpG(T[i], gt0, gdt, gG, Gt); M.shift(T[i], t0, dl, Gt); GG[i] = Gt; gs += g
     chi, N = M.fit(U[:nd], T[:nd], GG[:nd], p, A, t0, G0, sig, 8)
     if chi > 1e90: return nd, chi, tot
     ta = T[:nd].min(); tb = T[:nd].max(); tmin = ta; tmax = tb; C = np.linalg.inv(N); nr = len(rt)-1; two = Y[4][-1] > 0
@@ -142,17 +143,22 @@ def grow(det, nd, p, A, t0, G0, sig, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O
             else: b = R; R += 1
         if X[4][b+1]-X[4][b]+Y[4][b+1]-Y[4][b] == 0: continue
         tc = 0.5*(rt[b]+rt[b+1]); w0 = b//16
+        if wn == -99 and (ta < t9-3 or tb > T9+3 or T9 == t9):  # orbit known better: neglected motion again, fit again
+            t9 = ta; T9 = tb; M.perturb(p, A, t0, G0, max(ta-GAPMAX-5, tmin-reach-5), min(tb+GAPMAX+5, tmax+reach+5), dl)
+            for i in range(nd): interpG(T[i], gt0, gdt, gG, Gt); M.shift(T[i], t0, dl, Gt); GG[i] = Gt
+            q[:] = p; c2, N2 = M.fit(U[:nd], T[:nd], GG[:nd], q, A, t0, G0, sig, 4)
+            if c2 < 1e90: p[:] = q; chi = c2; N = N2; C = np.linalg.inv(N)
         if w0 != wn:                                    # coarse path: straight between places 4 days apart, good to 30 arcsec
             for k in range(2):
                 tw = rt[b]+(w0*16+k*16-b)*0.25
-                interpG(tw, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tw, Gt, o)
+                interpG(tw, gt0, gdt, gG, Gt); M.shift(tw, t0, dl, Gt); M.model(p, A, t0, G0, tw, Gt, o)
                 for m in range(3): W[k, m] = A[2, m]+o[0]*A[0, m]+o[1]*A[1, m]
             wn = w0
         f = (b+0.5)/16-w0; x = W[0, 0]*(1-f)+W[1, 0]*f; y = W[0, 1]*(1-f)+W[1, 1]*f; z = W[0, 2]*(1-f)+W[1, 2]*f; h = math.sqrt(x*x+y*y+z*z)
         dc = math.asin(z/h)/d2r; rc = (math.atan2(y, x)/d2r) % 360; j = min(179, int(dc+90)); c1 = O1[j]+min(N1[j]-1, int(rc*N1[j]/360))
         if not (X[5][b, c1 >> 3] >> (c1 & 7)) & 1: continue
         # exact place and error ellipse at the middle of this revolution
-        interpG(tc, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tc, Gt, o)
+        interpG(tc, gt0, gdt, gG, Gt); M.shift(tc, t0, dl, Gt); M.model(p, A, t0, G0, tc, Gt, o)
         for k in range(6):
             q[:] = p; q[k] += st[k]; M.model(q, A, t0, G0, tc, Gt, o1); JC[0, k] = (o1[0]-o[0])/st[k]; JC[1, k] = (o1[1]-o[1])/st[k]
         s00 = sig*sig; s11 = sig*sig; s01 = 0.
@@ -189,12 +195,12 @@ def grow(det, nd, p, A, t0, G0, sig, X, Y, n0, rt, gt0, gdt, gG, NXC, OFC, N1, O
                             for i in range(nd):
                                 if abs(T[i]-tt) < 0.02: dup = True
                             if dup: continue
-                            interpG(tt, gt0, gdt, gG, Gt); M.model(p, A, t0, G0, tt, Gt, o)
+                            interpG(tt, gt0, gdt, gG, Gt); M.shift(tt, t0, dl, Gt); M.model(p, A, t0, G0, tt, Gt, o)
                             zz = u[0]*A[2, 0]+u[1]*A[2, 1]+u[2]*A[2, 2]; e0 = (u[0]*A[0, 0]+u[1]*A[0, 1]+u[2]*A[0, 2])/zz-o[0]; e1 = (u[0]*A[1, 0]+u[1]*A[1, 1]+u[2]*A[1, 2])/zz-o[1]
                             D = s00*s11-s01*s01; mah = (s11*e0*e0-2*s01*e0*e1+s00*e1*e1)/D; ex = math.pi*gate*math.sqrt(max(D, 0.))*AS*AS*dens
                             if mah < best and ex < emax: best = mah; br = rr; be = ex; bt = tt; bg = g
             if br < 0 or nd >= 190: break
-            det[nd] = br; tt, g = row(X, Y, n0, br, rt, u); T[nd] = tt; U[nd] = u; interpG(tt, gt0, gdt, gG, Gt); GG[nd] = Gt; q[:] = p
+            det[nd] = br; tt, g = row(X, Y, n0, br, rt, u); T[nd] = tt; U[nd] = u; interpG(tt, gt0, gdt, gG, Gt); M.shift(tt, t0, dl, Gt); GG[nd] = Gt; q[:] = p
             c2, N2 = M.fit(U[:nd+1], T[:nd+1], GG[:nd+1], q, A, t0, G0, sig, 4)
             if c2 > 1e90 or c2-chi > gate+4: break
             p[:] = q; chi = c2; N = N2; C = np.linalg.inv(N); gs += g; nd += 1; wn = -99
