@@ -1,6 +1,6 @@
 # Summary, session F (follow-up), 24 December 2026
 
-Draft, updated 13:37 UTC. One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
+Draft, updated 14:30 UTC. One line per object. Nothing was sent to anyone. "No match" never means nobody has found it.
 
 | Object | Verdict | Reason | Not checked |
 |---|---|---|---|
@@ -8,4 +8,5 @@ Draft, updated 13:37 UTC. One line per object. Nothing was sent to anyone. "No m
 | S3 1-3 slow (373.7, 1776.3) with S30 1-3 | **Already known**: GCT0204 = 2026 XB1 (G. Cerati; MPC) | Orbit from TESS and DECam 2015 to 2018 predicts the 13 MPC positions of December 2026 to 0.8" and Cerati's 14 DECam positions to 0.5". ZTF S/N 28 in each half | Who the MPC credits. DECam 2023 to 2025 images (host blocked) |
 | S7 1-3 slow (921.4, 1774.2) | **Already known**: 2026 ES136 (Rubin, MPC) | One orbit through 14 MPC positions and the TESS track: TESS residuals at most 3.4" | No ground image |
 | S7 1-3 fast (1910.4, 1125.2) | **Already known, very probably**: 2026 EH139 (Rubin, MPC) | Joint orbit, TESS residuals at most 10", with a trend of 0.74"/day | No ground image; trend not tested |
-| S7 1-4 slow (335.9, 1813.4) and (783.8, 1741.8) | in work | | |
+| S7 1-4 slow (335.9, 1813.4), z 11.3 | **Already known**: TESS TNO-8 (Han et al. 2026, MIT). Also seen from the ground | Orbit from TESS and DECam 2015, 2019, 2020 (no ZTF): a 43.81, e 0.099, i 25.97, r 42.44 au. Minus TNO-8: -0.13 au, -0.0004, +0.07 deg, +0.24 au, inside the limits worker E wrote first. DECam: 8 exposures on 5 nights; the 2020-02-03 source was predicted. ZTF on that orbit, nothing fitted: four seasons, S/N 11 to 22, p 0.005 or less. `results/followup/s0007_1_4_336_1813.md` | The paper prints no positions, so the identity rests on four rounded elements, sector, CCD and brightness. No MPC designation found. TESS Sectors 34, 61, 88 not loaded. No independent review |
+| S7 1-4 slow (783.8, 1741.8), z 8.4 | **Confirmed from the ground** (worker E by ZTF; here DECam and an orbit with no ZTF image) | Not TNO-8. DECam nights passing the rule written first: 2016-03-03, 2020-02-03, 2020-03-17 (S/N 17.6 to 19.6 in 2020). Orbit: a 47.59, e 0.064, i 30.86, r 45.58 au, r mag 22.1. ZTF on that orbit, nothing fitted: three seasons, S/N 10.0 to 16.3, p 0.005 or less. Control 2021 CK46 found the same way. No match in JPL by elements or MPC Distant.txt. `results/followup/s0007_1_4_784_1742.md` | DECam sources were looked for at worker E's orbit places, so that step is not blind. Five more nights show it but fail a clause of the rule. 2015 and 2016 VR pixels not reachable (NSC catalog only). MPECs, SkyBoT, embargoed lists. No independent review |

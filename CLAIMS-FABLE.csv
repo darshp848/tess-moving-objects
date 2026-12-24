@@ -4,3 +4,6 @@ time_utc,session,object,what,state
 2026-12-24T12:20,F (subagent),S7 1-4 slow (335.9 1813.4) then (783.8 1741.8),identity vs MIT TNO-8; ZTF years (takes over from worker E where E stops),started
 2026-12-24T12:26,F,S17 1-3 slow (955.9 1606.6),identity done: NOT 2026 WM7 (24.4 deg away on the TESS date); ZTF all-seasons test running,running
 2026-12-24T12:35,F,S7 1-3 slow (921.4 1774.2) and fast (1910.4 1125.2),identity by joint orbit with MPC positions: 2026 ES136 and 2026 EH139,done: already known
+2026-12-24T14:28,F (subagent),S7 1-4 slow (335.9 1813.4) and (783.8 1741.8),p1 = TESS TNO-8 (already known); p2 confirmed from the ground,done
+2026-12-24T13:28,F (subagent),S3 1-3 slow (373.7 1776.3) + S30,already known: GCT0204 = 2026 XB1,done
+2026-12-24T14:08,F,all forward peaks z >= 7.5 with a weak short-arc match (44 pairs on the survey branches),joint-orbit identity test with MPC positions (code_F/ident.py),running
