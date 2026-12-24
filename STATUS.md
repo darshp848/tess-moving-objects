@@ -3,7 +3,7 @@
 Updated 18:29 UTC. **`REPORT.md` is pushed (first full version). The survey has ended on this machine.** Other sessions finish their last fields; numbers in the report are of 18:19 UTC.
 
 ## Where things stand
-**Objects: `REPORT.md` (short) and `results/OBJECTS.md` (full list with sources, 18:13 UTC, last edition coming).** 130 survey fields, 4 test fields and 23 second-look fields are pooled in `results/pooled.json`. 11 positions of A1 (peak 3) were sent to the Minor Planet Center by the owner on 24 December 2026; no answer yet. Nothing else was sent.
+**Objects: `REPORT.md` (short) and `results/OBJECTS.md` (full list with sources, last edition 18:33 UTC).** 130 survey fields, 4 test fields and 23 second-look fields are pooled in `results/pooled.json`. 11 positions of A1 (peak 3) were sent to the Minor Planet Center by the owner on 24 December 2026; no answer yet. Nothing else was sent.
 
 - **A14 (N1), a Centaur, is confirmed from the ground** on five single nights and was reviewed: `results/followup/n1.md`, `n1_review.md`.
 - A9 (Sector 11): linked candidate. The 2026 sighting is disputed (5.1 here, 4.3 and "not found" on `fable-s11`): `results/followup/s11_third_sector.md`.

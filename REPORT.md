@@ -1,13 +1,13 @@
 # Report: a blind search of TESS images for slow objects beyond Jupiter
 
-24 December 2026, 18:28 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
+24 December 2026, 18:32 UTC. AI sessions did the work, the reviews and this text. **No astronomer has checked it.** Special terms: `GLOSSARY.md` on branch `checker`.
 
 ## Answer
 The search works. It finds known distant objects without being told where they are. It also found objects that match no list we checked.
 
-- **Centaur A14**, a body between Jupiter and Neptune, the kind we set out to find. Five single nights on two telescopes show it. A second AI session measured it again and could not break it.
+- **Centaur A14**, a body between Jupiter and Neptune, the kind we set out to find. Thirteen single nights between 2009 and 2026, on three telescopes, show it. A second AI session measured two of them again and could not break it.
 - Two more Centaurs, A24 and A29, passed our ground test in the last hours. A24 has had no review.
-- Seven objects beyond Neptune also passed and match no list.
+- Eight objects beyond Neptune also passed and match no list.
 - Many other signals are only candidates, and many of those are false.
 
 "No match" means: not in the lists we read on 24 December 2026. Others may know them. "Confirmed" is our own word: at least two nights on the ground passed a rule. The owner sent 11 positions of A1 to the Minor Planet Center; there is no answer yet. Nothing else was sent.
@@ -28,7 +28,7 @@ We planted objects in the hourly images before the stars were removed, and searc
 | Milky Way (Sector 39 chip 3) | V 21.2 | V 20.6 |
 | Middle of all fields, estimated | V 22.1 | V 21.7 |
 
-Real objects were counted too: those beyond 4.5 au, on the chip 20 days or more. Down to V 22 the search found 91 of 106 in the fast range and 199 of 248 in the slow range. Brighter than V 21 it missed 6 of 38 and 4 of 64. Some misses are wrong catalogue places: with well-known orbits the `wider` session counts 73 of 79 and 182 of 213. Half of the real objects are found at about V 22.1 in both ranges. In the slow range even bright objects are lost in some fields: at most 73% are found in two of the test fields. Ixion (V 19.4) was missed in the Milky Way.
+Real objects were counted too: those beyond 4.5 au, on the chip 20 days or more. Down to V 22 the search found 91 of 106 in the fast range and 199 of 248 in the slow range. Brighter than V 21 it missed 6 of 38 and 4 of 64. Some misses are wrong catalogue places: with well-known orbits another session counts 73 of 79 and 182 of 213 (comets left out, 10 of 16 found; that choice was made after the look). Half of the real objects are found at about V 22.1 in both ranges. In the slow range even bright objects are lost in some fields: at most 73% are found in two of the test fields. Ixion (V 19.4) was missed in the Milky Way.
 
 ## Forward and reversed counts
 The same search was run along paths reversed in time, where no real object can appear.
@@ -48,22 +48,23 @@ Numbers a (size of the orbit, in Earth-Sun distances) and q (closest approach to
 
 | Object | Kind; a, q (au) | Seen from the ground | Main doubt | Reviewed |
 |---|---|---|---|---|
-| **A14** | Centaur; 26.8, 14.9 | 5 nights, 2009 and 2018; ZTF sums | 2 of 13 tests failed | yes |
-| A24 | Centaur; 22.2, 14.9 | 11 nights | one session, three nights failed | no |
+| **A14** | Centaur; 26.8, 14.9 | 13 nights, 2009 to 2026 | two tests failed; 8 nights rest on one program | yes |
+| A24 | Centaur; 22.2, 14.9 | 11 nights | one session; three more nights failed | no |
 | A29 | Centaur; 17.6, 11.6 | 3 nights | weak second TESS peak; order of rules | yes |
 | A1 | beyond Neptune; 45.7, 38.2 | 27 nights, 2004 to 2024 | order of some rules not provable | yes |
 | A2 | same; 33.3, 21.2 | 33 nights | brightness differs by 0.5 mag | in part |
 | A4 | same; 41.6, 36.3 | 6 nights | jump of 0.9 mag in a day | yes |
-| A5 | same; 47.6, 44.5 | 8 nights | three pass every clause | yes |
-| A13 | same; 68.8, 32.0 | 9 nights | four pass the blind rule | yes |
-| A19 | tilted backward (108 degrees); 257, 20.1 | 3 nights | one night predicted beforehand | no |
+| A5 | same; 47.6, 44.5 | 16 nights | only three camera nights pass every clause | yes |
+| A13 | same; 68.8, 32.0 | 12 nights | only four of the first nine pass the blind rule | yes |
+| A11 | same; 54.3, 35.0 | 16 nights | 13 nights rest on one program | in part |
+| A19 | tilted backward (108 degrees); 257, 20.1 | 3 nights | a first pass was void | no |
 | A27 | beyond Neptune; 66.2, 35.2 | 10 nights | one TESS sector | yes |
-| A3, A11, A21 | beyond Neptune | sums of many images only | no single night passed | A21 no |
-| A8, A9, A10, A15, A16, A18, A20, A23, A30 | mixed | at most one night | **candidates only** | partly |
+| A3, A21 | beyond Neptune | sums of many images only | no single image shows them | A21 no |
+| A8, A9, A10, A15, A16, A18, A20, A23, A30, A31, A32 | mixed | at most one night | **candidates only** | partly |
 
 A6, A7, A12, A26, A28 and perhaps A17 also have records by other observers. A25 is too weak to judge.
 
-Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between two sectors are often chance:** 144 pass our limit where scrambled lists give 92. Only a third sector or a ground image gives them weight.
+Every record, with its failed tests, is in `results/OBJECTS.md`. **Links between two sectors are often chance:** 99 pass our limit where shuffled or reversed lists give 38 to 57. Only a third sector or a ground image gives them weight.
 
 **A9** moves backward on a nearly parabolic orbit. It is strong in 2019 and 2021, but no ground image shows a point as bright as TESS says. In 2026 one of our codes finds a weak signal (5.1, none of 400 shifted copies as high); a second gets 4.3 and calls it not found. We do not know what it is.
 

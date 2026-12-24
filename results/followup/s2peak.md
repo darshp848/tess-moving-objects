@@ -2,7 +2,7 @@
 
 24 December 2026, about 14:40 UTC. Private. Nothing was submitted or sent to anyone.
 
-**Status: confirmed from the ground.** One orbit fits TESS Sectors 2, 43 and 44 and ZTF images of 2018, 2020 and 2021. The ZTF tests of 2020 and 2021 and the Sector 44 test had rules and predicted places written first. No catalog or list checked below holds this object. That does not show that nobody has found it.
+**Status: linked candidate** (changed 18:35 UTC; it said "confirmed from the ground" before). No single night shows it, and with one night left out none of its three ground sums holds (`SAFEGUARDS.md` on `safeguards`; an equally bright planted source fails too, so the sums are too shallow rather than shown to be false). One orbit fits TESS Sectors 2, 43 and 44 and ZTF images of 2018, 2020 and 2021. The ZTF tests of 2020 and 2021 and the Sector 44 test had rules and predicted places written first. No catalog or list checked below holds this object. That does not show that nobody has found it.
 
 **Not settled:** what it looks like. TESS sees about one magnitude more light than ZTF. I do not call it a comet.
 
