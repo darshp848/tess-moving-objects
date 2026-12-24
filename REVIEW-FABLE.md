@@ -2,7 +2,7 @@
 
 Newest first. Each entry: what was tested, what came out, what follows, what was not checked. Code and numbers: `review/`. Nothing was sent to anyone.
 
-## Summary for `REPORT.md` (state 16:05 UTC; entries below hold the numbers)
+## Summary for `REPORT.md` (state 16:40 UTC; entries below hold the numbers)
 | Item | Verdict of the review | Word to use |
 |---|---|---|
 | Sector 2 offset of 12.5 arcsec | Not a light-time or time-stamp mistake in anyone's code. With my own code it is 11 arcsec and on the sky. TESS sees five times more light than ZTF finds in a point | moving source, probably not point-like |
@@ -18,7 +18,19 @@ Newest first. Each entry: what was tested, what came out, what follows, what was
 | S7 1-3 | (1910, 1125) is 2026 EH139; (921, 1774) probably 2026 ES136, not firm | already known / probably known |
 | Reversed counts, slow range | Fair, as far as tested | use the pooled reversed rate |
 | Reversed counts, fast range, 14 px/day and more | Not fair: asteroid light lifts forward noise peaks. Most of the unexplained fast peaks at z 7.5 to 9 are probably false. Masking asteroids to V 21.5 removes about half of the surplus only | quote the shuffled-cube rate (about 1.2 false peaks per field at z >= 7.5), not reversed counts |
-| Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; seven unlinked single-image positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others; a Centaur orbit |
+| Peak 2 (fast range, 6.9 px/day) | Held-out ZTF sum 18.4, Pan-STARRS 5.8; 13 single-image positions of our own on CFHT nights of 2008 and 2009 (rule first); seven unlinked positions by two other stations lie on the orbit | confirmed from the ground; no designation found, but observed by others in 2025-26; a Centaur orbit |
+
+## 16:38 UTC. Peak 2 is in single CFHT images on three nights of 2008 and 2009: 13 positions of our own, one orbit with everything else
+**Tested** (measurement agent that had not seen these pixels, `review/peak2/cfht/README.md`): public CFHT MegaPrime images from CADC at places predicted 10 to 15 years back from the frozen ZTF orbit plus the seven MPC positions (predicted error about 1.0 by 0.2 arcsec). Rule written 16:06:42 before any CFHT pixel or header. Own tie to Gaia DR3 at the date (89 to 166 stars per chip, rms 0.01 to 0.02 arcsec; the header WCS is off by 19 to 26 arcsec, which had spoiled the earlier attempt).
+**Came out.**
+- 2009-09-21: one clean star-like source in each of six exposures (3 g, 3 i), S/N 28 to 34, moving 7.3 arcsec in two hours exactly as predicted (offset from the prediction constant to 0.04 arcsec). Pass.
+- 2009-09-22: two exposures 64 minutes apart, S/N 12.3 and 9.2, same offset to 0.07 arcsec. Pass.
+- 2008-10-26: three i exposures, S/N 22, 17, 26; the object passes 1.6 to 2.9 arcsec from a brighter star, so two of the three are two-source fits. Pass, with that caveat.
+- 2009-09-20: two g exposures, object 1.3 arcsec from a star; the fit was started at the known offset, so it supports but does not count.
+- Offset from the prediction: 0.75 arcsec east, 0.11 north in 2009 (under 1 sigma along the track). The same sky places at other times: 60 forced values between -2.1 and 2.2. No Gaia source within 1.5 arcsec.
+- One orbit through the 13 CFHT positions and the seven MPC positions alone (no ZTF): chi-square 12.2 for 34, and it agrees with the frozen ZTF orbit (4.3 for 6). With all: a 27.676, e 0.3588, i 31.473, q 17.746 au (barycentric). Place error for December 2027: 0.23 arcsec.
+**Follows.** Peak 2 is **confirmed from the ground** by single images of our own measurement on three nights (2008-10-26, 2009-09-21, 2009-09-22), 10 years before TESS saw it, in addition to the ZTF and Pan-STARRS sums and the two nights by other stations. The positions in `review/peak2/cfht/my_positions.json` are measurements that could go into a report, if the owner decides so, after a second code has measured them, as was done for peak 3. It stays true that others observed it in 2025-26 and that no designation was found: not "new".
+**Not checked.** Fixed-source catalogues at the three places (services did not answer; Gaia only); trailing; photometric calibration; the real errors of the other stations' positions; a second, separate measurement of these images.
 
 ## 16:06 UTC. S7 1-4 slow (783.8, 1741.8): real on six DECam nights by my own measurement, it is the TESS peak, and it is not TNO-8
 **Tested** (reviewer agent, `review/s7/README.md`): the claim of session F and worker E. Rule 15:32 before any pixel, own file closed 15:48 before F's numbers were opened. Ten DECam images on six nights (2019-12-11 to 2023-01-28), tied to Gaia DR3 at each date; own orbit from ground positions only; each night left out; that orbit carried to TESS; JPL's service; Han et al.'s list.

@@ -1,0 +1,196 @@
+field,x,y,speed,z,dose,dose_shifted,bright_asteroid_within_3px,strongest_segment_share,D_tool_run,state,worker_note
+s0001_1_1,1338.5,470.8,7.3,9.0,0.0,0.01,,0.17,0,none,"survey-m: S1 1-1 fast 1338.5, 470.8 9.0 Unmatched, clean : point-like (0.84), steady growth over the whole sector, no catalogued asteroid on the path. 7.3 px/day, 18.7 au in the single-sector fit, V about 22.8. RA 323.2101 Dec -43.5391 at BTJD 1339.250, -159.3"
+s0001_1_1,809.7,795.5,17.9,8.2,0.0,0.03,,0.35,0,none,"survey-m: S1 1-1 fast 809.7, 795.5 8.2 A bright asteroid trail crosses in parts 1 and 2 and gives a jump of 2.5 in S/N in one day: drop. The crossing test gave 0.0, because it skips asteroids that the pipeline had masked"
+s0001_1_1,1539.8,334.6,10.5,7.9,0.0,0.0,,0.16,0,none,"survey-m: S1 1-1 fast 1539.8, 334.6 7.9 Unmatched, clean : point-like (0.90), even growth, no catalogued asteroid on the path. 10.5 px/day, 12.2 au, V about 22.8. RA 325.0802 Dec -43.8732 at BTJD 1339.250, -233.6 and -40.6 arcsec/day. No known body near. One s"
+s0001_1_1,818.1,1633.8,15.8,7.5,0.29,0.17,,0.21,0,none,
+s0001_1_2,89.7,635.1,9.7,33.1,0.0,0.01,,0.17,0,none,"survey-m: S1 1-2 fast 89.7, 635.1 33.1 Unmatched so far, very bright (V about 20.1), so be careful. 9.7 px/day, 11.7 au in the single-sector fit. S/N 31 to 36 in each of the first six segments, then it leaves the CCD at x 0. The image is stretched along one di"
+s0001_1_2,682.5,604.6,6.0,9.7,0.1,0.11,,0.16,0,none,
+s0001_1_2,847.9,1539.2,9.8,7.6,0.08,0.06,,0.3,0,none,"survey-m: S1 1-2 fast 847.9, 1539.2 7.6 Point-like (0.95), but most of the signal comes after BTJD 1345: weak. One sector: a peak near the threshold"
+s0001_1_3,676.8,1697.3,17.0,9.1,0.0,0.08,,0.23,1,linked (linked candidate (one sector + one night by others)),"survey-e: - S1 1-3 (677, 1697): linked candidate (one TESS sector and the unlinked MPC tracklet P10IKok of 7 Aug 2018; chance below 1 in 1000 by shifted tracks; r 7.2 au)."
+s0001_1_4,1122.7,1220.9,17.9,8.1,0.18,0.07,,0.31,1,none (rejected: Wide; most of the signal in the first sixth (worker D). Session G stil),"survey-m: - S28 1-4 against the boxes of the linking desk (z of 6.5 and up). S1 1-4 slow (308, 1154) z 8.7, all allowed orbits on this CCD: nothing in the box , which counts against that peak. S1 1-4 slow (950, 1504) z 8.9: one peak in the box, (950, 1470), z "
+s0001_1_4,1257.1,1068.9,17.3,7.5,0.24,0.17,,0.3,1,none,
+s0002_1_1,1331.8,0.5,7.8,7.9,0.01,0.01,,0.21,1,none,
+s0002_1_1,1395.5,1122.9,15.5,7.8,1.0,0.04,,0.3,1,none,
+s0002_1_1,674.1,1218.6,18.2,7.5,0.0,0.03,,0.3,1,none,
+s0002_1_2,1068.8,1588.0,6.7,8.2,0.07,0.01,,0.19,0,none,"survey-h: s0002_1_2_fast_fwd1 1068.8, 1588.0 -6.75, 0.05 18.0 8.21 22.9 0.6 Point-like core, steady growth, but dark row-like residue under the source in part 4/6, shape 0.60. Weak. Highest reversed peak away from the corner is below it"
+s0002_1_2,134.9,1968.7,16.7,7.7,0.23,0.11,,0.2,0,none,"survey-h: s0002_1_2_fast_fwd2 134.9, 1968.7 -16.04, -4.65 11.4 7.74 22.8 0.9 Point-like but most of the signal comes in two jumps (parts 2/6 and 4/6, top bins near 5 sigma). On the CCD for 5 of 6 parts. Doubtful"
+s0002_1_3,1545.5,1356.0,15.6,28.7,0.83,0.17,,0.15,1,"linked (S2, S43, S44; STATUS lead)","survey-b: For the lead, 11:40 UTC: Sector 2 camera 1 CCD 3, x 1545.5, y 1356.0, vx 15.60, vy -0.77, delta 6.38, z 28.7. Matches no known object so far, shows the parallax of TESS's orbit, and a ZTF stack of the same weeks shows an extended source with the same"
+s0002_1_4,1425.9,1234.9,17.6,7.5,1.01,0.05,,0.27,0,none,
+s0003_1_1,1085.3,811.1,6.8,7.8,0.32,0.03,"(387) Aquitania V 11.1, 0.14 d",0.22,1,none,"survey-c: S3 1-1 fast fwd 1085.3, 811.1 -6.56, -1.71 7.8 21.8 CROSS (387) Aquitania V 11.1 ARTEFACT: residue, low weight, bright asteroid (387) Aquitania crosses"
+s0003_1_2,1000.6,1441.9,8.4,10.4,0.0,0.02,,0.2,1,none,"survey-b: S3 1-2 fast, x 1000.6, y 1441.9, vx -8.06, vy 2.25, z 10.4, V about 22.6 (15:12 UTC, for F, G and K). RA 24.5148, Dec -13.1681, October 2018. ZTF images 16 to 32 and 32 to 50 days away, not used in the fit, give S/N 10.0 (300 shifted places: at most "
+s0003_1_2,895.0,1817.0,16.2,7.9,0.03,0.06,,0.33,1,none,
+s0003_1_3,315.1,432.0,18.2,9.8,0.37,0.27,,0.21,1,"not seen (DECam, worker C)","survey-c: S3 1-3 fast fwd 315.1, 432.0 17.84, -3.47 9.8 22.1 nothing known NOT SEEN FROM THE GROUND: two DECam z images (22 Sept and 19 Oct 2018), deep enough by 0.4 mag or more in the first, cover the whole 99% region and show nothing that passes the rule wri"
+s0003_1_4,106.6,1261.7,18.4,7.9,0.14,0.15,"(55015) 2001 QQ31 V 16.8, 0.21 d",0.34,1,none,"survey-b: s0003_1_4 fast fwd 7.9 106.6 1261.7 17.77 4.82 5.7 22.3 14.2381 -8.1137 CROSS (55015) 2001 QQ31 V 16.8 artefact: single bins of S/N 5 to 12 where asteroid (55015), V 16.8, crosses; off the CCD for the first part"
+s0004_1_1,706.4,21.0,17.5,7.5,,,not computed,0.36,1,none,
+s0005_1_4,2004.1,1997.3,16.8,7.8,,,not computed,0.39,0,none,
+s0006_1_1,661.3,1824.6,9.6,8.1,,,not computed,0.18,1,none,
+s0006_1_2,203.4,1338.8,14.5,8.5,,,not computed,0.17,1,none,"survey-e: - S6 1-2 (crowded): slow z 11.6 at (548, 1259) and fast z 8.5 at (203, 1339) look point-like and steady; ZTF follow-up started 15:40 UTC. This field also has three reversed slow peaks over 7.5 (the first gets most of its S/N from a few bins at the en"
+s0006_1_2,1866.7,912.4,9.6,8.0,,,not computed,0.18,1,none,
+s0006_1_2,769.6,1978.1,18.0,7.8,,,not computed,0.3,1,none,
+s0006_1_3,1056.3,1391.0,17.0,7.5,,,not computed,0.21,1,none,
+s0006_1_4,959.9,1071.9,9.6,10.0,,,not computed,0.17,1,confirmed (STATUS lead),"survey-n: - S43 4-3, slow range (14:46 UTC): nothing found, and the field cannot settle the S6 1-4 peak. 88 peaks forward and 87 reversed at z 6.5 or more; 5 and 6 at 7.5 or more. That is what noise gives. The field is crowded (many faint stars) and far from o"
+s0007_1_2,303.1,887.6,5.7,8.8,,,not computed,0.23,1,none,"survey-e: - S7 1-2: five known objects (six with 2026 EC176) found blind (Thereus z 35, 2014 WY535, 2026 AW33, 2012 UE185, 2026 EK122). Unmatched in both speed ranges: (303, 888), z 8.8 fast and 8.5 slow, V about 22.2, about 22 au. It is very probably the know"
+s0007_1_3,1868.2,338.2,15.6,8.1,,,not computed,0.27,1,none (rejected: Star residue (worker D). Session G: three deep DECam nights show nothi),
+s0007_1_3,376.6,1841.8,15.9,7.6,,,not computed,0.24,1,none,"survey-m: - S34 1-3 against three boxes of the linking desk (S8 1-4 fast (1532, 1060), S7 1-3 fast (377, 1842), S7 1-4 fast (1712, 1679)): no peak of 7.5 in any of them. Peaks of 6.5 to 7.1: 5, 9 and 3, in large boxes, as chance gives."
+s0007_1_4,301.0,25.1,10.5,8.1,,,not computed,0.36,1,none (open: Second program 2.3. Two deep DECam nights show nothing: counts against),
+s0007_1_4,1659.2,1290.0,17.2,8.0,,,not computed,0.25,1,none (open: 17.2 px/day; the asteroid warning applies. Four deep VR images would d),
+s0007_1_4,1711.7,1679.4,14.4,7.6,,,not computed,0.22,1,none,"survey-m: - S34 1-3 against three boxes of the linking desk (S8 1-4 fast (1532, 1060), S7 1-3 fast (377, 1842), S7 1-4 fast (1712, 1679)): no peak of 7.5 in any of them. Peaks of 6.5 to 7.1: 5, 9 and 3, in large boxes, as chance gives."
+s0008_1_1,1863.2,1172.3,15.4,8.1,,,not computed,0.23,0,"none (open: Clean, 15.4 px/day. In reach of ZTF, not tried.)","survey-m: S8 1-1 fast 1863.2, 1172.3 8.1 Unmatched, clean picture : point-like (0.92), all segments positive, steady growth. 15.4 px/day, V about 22.6. RA 139.1531 Dec -8.8099 at BTJD 1529.709, -11.6 and +4.4 arcsec/h. No catalogued asteroid crosses the path ("
+s0008_1_2,442.9,536.8,14.8,7.8,,,not computed,0.22,0,none,"survey-n: S8 1-2 fast fwd 442.9, 536.8 1529.71 -14.63, 2.28 10.2 7.8 22.4 0.89 - Uneven: the first four parts hold broad light beside the track. Weak. For session K"
+s0008_1_2,494.5,1452.2,16.7,7.8,,,not computed,0.26,0,none,"survey-n: S8 1-2 fast fwd 494.5, 1452.2 1529.71 -15.93, -4.91 7.4 7.8 22.7 0.92 - Star-like, growth in both orbits, no star residue seen. But a reversed peak of 7.5 in this field looks the same. For session K and the linker"
+s0008_1_2,1052.4,70.1,12.0,7.6,,,not computed,0.24,0,none,"survey-n: S8 1-2 fast fwd 1052.4, 70.1 1529.71 -11.33, 3.91 11.9 7.6 22.7 0.92 - Star-like but weak, growth in both orbits. For session K and the linker"
+s0008_1_4,1531.8,1059.8,16.9,8.1,,,not computed,0.27,1,none (open: Doubtful: stretched along the rows. S34 1-3 shows no partner.),"survey-m: - S34 1-3 against three boxes of the linking desk (S8 1-4 fast (1532, 1060), S7 1-3 fast (377, 1842), S7 1-4 fast (1712, 1679)): no peak of 7.5 in any of them. Peaks of 6.5 to 7.1: 5, 9 and 3, in large boxes, as chance gives."
+s0008_1_4,424.4,186.5,12.1,8.0,,,not computed,0.19,1,"none (rejected: Bright and dark pairs beside stars, asteroid (236) near (worker B). Se)",survey-b: s0008_1_4 fast fwd 8.0 424.4 186.5 11.97 -1.79 18.1 21.8 143.3212 +7.1529 nothing known artefact: dark and bright pairs beside bright stars; asteroid (236) near
+s0008_1_4,1084.8,247.3,18.0,7.7,,,not computed,0.31,1,none,
+s0008_1_4,1018.3,1165.8,12.3,7.5,,,not computed,0.28,1,none,"survey-b: s0008_1_4 fast fwd 7.5 1018.3 1165.8 12.12 1.83 17.3 22.7 138.1989 +3.0412 nothing known fairly clean, at the threshold. Not seen in 60 ZTF images (S/N 5.0, empty regions 5.1), where injected r 22.2 sources reach 12 or more"
+s0009_1_1,313.4,692.8,8.2,9.9,,,not computed,0.2,0,none,"survey-n: - S9 1-1 (15:07 UTC): one peak worth a second sector. Fast (313.4, 692.8), z 9.9, V about 22.6, 8.2 px/day, best distance 22.1 au. BTJD 1556.047, RA 152.5241, Dec -16.2913, 158.6""/day toward 285 deg. The picture shows a point source. All eight segmen"
+s0009_1_1,596.4,1829.7,18.2,7.7,,,not computed,0.46,0,none,"survey-n: S9 1-1 fast fwd 596.4, 1829.7 1556.05 -17.94, -3.01 7.1 7.7 21.5 0.83 - Drop: long smear in the first part; an asteroid brighter than V 16 passes within 3 px"
+s0009_1_1,1352.9,1163.4,17.2,7.7,,,not computed,0.3,0,none,"survey-n: - Asteroids on my fast peaks (15:44 UTC; rule of session R, ALERT-FABLE.md of 14:21; code tools/n/cross.py , table results/part-c/cross_n.csv ). For each fast peak of 7.5 or more I added up the catalogued asteroids to V 22.5 that come within 1.5 px o"
+s0009_1_1,932.3,1085.5,17.0,7.5,,,not computed,0.3,0,none,"survey-n: S9 1-1 fast fwd 932.3, 1085.5 1556.05 -16.98, -1.22 4.7 7.5 22.8 0.94 - An asteroid trail in the last part adds about 2 to the S/N. Without it about 5. Probably chance"
+s0009_1_2,544.8,1746.2,18.5,7.9,,,not computed,0.2,0,none,"survey-m: S9 1-2 fast 544.8, 1746.2 7.9 Unmatched, point-like (0.94), all segments positive, 18.5 px/day, V about 22.8. z below 8.5 at this speed, and (880) Herba (V 17) crosses the path for half a day: weak. RA 168.1690 Dec -16.7418 at BTJD 1556.042, -332.2 a"
+s0009_1_2,1601.7,1569.4,11.0,7.7,,,not computed,0.19,0,none,"survey-m: S9 1-2 fast 1601.7, 1569.4 7.7 Smeared along the direction of motion, dark on both sides, odd bins 6.6 and even bins 2.8: star residue, drop"
+s0009_1_3,767.2,1800.8,11.4,9.1,,,not computed,0.57,1,none (rejected: Smeared; the signal comes from the last two days.),
+s0009_1_3,1667.5,1818.4,9.4,8.4,,,not computed,0.23,1,none (open: 8.4 in the survey run. Clean. ZTF: no test possible at first try; seco),"survey-m: For sessions P, F, G and the lead, 14:37 UTC: S36 1-2 fast (886.7, 734.9), z 9.5, lies in the box that session P wrote at 13:02 for the S9 1-3 fast peak (1667, 1818) z 8.4. I started the field at 14:20. RA 174.0494 Dec -25.6925 at BTJD 2293.457; -204"
+s0009_1_3,713.6,1812.1,13.3,8.0,,,not computed,0.33,1,none,
+s0009_1_3,1678.0,843.3,14.9,7.7,,,not computed,0.35,1,none,
+s0009_1_3,154.6,688.1,17.5,7.7,,,not computed,0.33,1,none,survey-b: s0009_1_3 fast fwd 7.7 154.6 688.1 17.01 4.14 4.6 22.4 179.2657 -10.2285 nothing known doubtful: a few bins of S/N 5 to 11 at the CCD edge; about 6 without them
+s0009_1_4,699.8,810.0,12.6,9.9,,,not computed,0.34,1,none (rejected: Residue of asteroid (85) Io.),"survey-c: S9 1-4 fast fwd 699.8, 810.0 12.43, -1.81 9.9 20.2 CROSS (85) Io V 12.4 ARTEFACT: residue of asteroid (85) Io, V 12.4, which crosses the path. Broad smear, about 2% of the usual weight, reversed peak z 8.6 at the same place"
+s0010_1_1,630.0,773.1,6.2,8.2,,,not computed,0.27,0,none,"survey-h: s0010_1_1_fast_fwd2 630.0, 773.1 -6.19, 0.27 21.7 8.2 22.8 0.81 Point-like, growth uneven (flat for 5 days in the middle, partly the gap between orbits). Reversed peaks of this field stay under 7.5"
+s0010_1_1,1923.9,458.3,15.0,7.8,,,not computed,0.38,0,none,"survey-h: s0010_1_1_fast_fwd3 1923.9, 458.3 -14.91, 1.32 11.0 7.77 22.5 0.93 Light of a crossing bright mover: most of the signal comes in one jump on day 1578, streak in parts 2/6 and 3/6. Drop"
+s0010_1_1,1499.7,1819.0,14.2,7.6,,,not computed,0.22,0,none,"survey-h: s0010_1_1_fast_fwd4 1499.7, 1819.0 -14.03, -2.18 12.3 7.57 22.9 0.93 Point-like in parts 2 to 5; faint streaks of crossing movers in the same stamps, some bins of 5 to 6 sigma. Doubtful"
+s0010_1_4,518.9,1645.3,14.9,7.6,,,not computed,0.29,1,none,"survey-c: S10 1-4 fast fwd 518.9, 1645.3 14.3, 4.2 7.6 22.6 nothing known ARTEFACT: a diagonal streak, a faster asteroid crossing the path"
+s0011_1_2,223.9,1537.9,16.6,10.5,,,not computed,0.25,1,none,"survey-d: S11 1-2 fast 223.9, 1537.9 -16.52, -1.31 5.5 10.5 Clean, steady, nothing known. The curve of its path gives r 6.6 +- 0.1 au, a 8.1 to 9.7, i 18.9. No good second sector. Ground archives under way: results/followup/s11_1_2_two_peaks.md"
+s0011_1_3,220.1,582.0,9.3,8.1,,,not computed,0.22,1,"known (2025 MT437 (MPC, 22-day arc); firm)","survey-e: - S11 1-3 (220, 582) and S39 1-4 (1292, 144) are the known object 2025 MT437. Found blind in both sectors (z 8.1 and 8.3) and missed by tool D. Separate code gave S/N 9.7 in S11. The other S11 1-3 peak, (1377, 303), gets 3.9: not supported."
+s0011_1_3,1377.3,303.2,14.5,7.8,,,not computed,0.22,1,none,"survey-e: - S11 1-3 (220, 582) and S39 1-4 (1292, 144) are the known object 2025 MT437. Found blind in both sectors (z 8.1 and 8.3) and missed by tool D. Separate code gave S/N 9.7 in S11. The other S11 1-3 peak, (1377, 303), gets 3.9: not supported."
+s0011_1_4,973.4,1831.6,13.2,27.0,,,not computed,0.21,1,"linked (S11 and S37); review on fable-s11: undecided, not confirmed","survey-n: - For the lead and session P, 13:59 UTC: S37 1-2 fast (375.5, 1525.5), z 23.4, V about 21.6, lies in the box that session P wrote at 13:02 for the S11 1-4 fast peak (973.4, 1831.6) z 27.0. I started the field at 13:40. RA 197.3142, Dec -30.5116 at BT"
+s0012_1_3,1561.3,1530.1,14.0,7.6,,,not computed,0.23,1,none,
+s0012_1_4,529.3,703.4,10.4,9.8,,,not computed,0.2,0,none (open: Clean point source. Session K not run. No follow-up claimed.),"survey-j: - Second-sector test of S12 1-4 fast (529, 703), part 1, 15:13 UTC: no match on S39 1-1. One peak lies in the box with the right speed: (1606.6, 840.3), z 6.55, velocity (-10.08, -2.67). No single orbit fits both (chi-square 783 for 3 degrees of free"
+s0013_1_2,978.1,1541.5,7.9,7.6,,,not computed,0.24,0,none,"survey-m: S13 1-2 fast 978.1, 1541.5 7.6 Is 2025 NJ560, a known object (arc 36 days), 0.5 arcmin off its path. One orbit fits its 19 MPC positions (rms 0.10 arcsec, the same without TESS) and the TESS track (worst 12 arcsec); controls fail"
+s0013_1_3,1868.0,-1.0,17.2,7.6,,,not computed,0.43,1,none,
+s0017_1_1,1156.9,1519.9,7.2,9.6,,,not computed,0.21,0,none,"survey-h: For G, K and P (15:42 UTC): S17 1-1 fast, x 1156.9, y 1519.9, vx 7.15, vy -0.94, delta about 17 au, z 9.6, V about 22.3. No match in search/known.py . RA 21.8255, Dec +32.1685 at BTJD 1777.193; RA 22.4245, Dec +32.2584 at 1764.714; RA 21.2349, Dec +3"
+s0017_1_2,422.8,1614.7,15.7,7.6,,,not computed,0.38,0,none,"survey-m: S17 1-2 fast 422.8, 1614.7 7.6 An asteroid trail crosses the path in part 5 and gives most of the S/N; crossing test: 2.8 of the 7.6 from three known asteroids. Drop"
+s0017_1_3,540.2,964.6,16.0,8.4,,,not computed,0.42,1,none (rejected: Smeared; the signal comes from the last days.),
+s0017_1_4,1315.5,548.4,16.5,8.7,,,not computed,0.24,1,linked (ZTF stack of one season; SUMMARY-G),"survey-b: S17 1-4 fast, x 1315.5, y 548.4, vx -16.52, vy -0.21, z 8.7, V about 22.2 (12:55 UTC, offered to fable-followup ). ZTF S/N 17.6 at 3"" from the TESS place. Images 13 to 25 and 25 to 45 days away, not used in the fit, give 9.3 (shifted places at most 6"
+s0017_1_4,566.3,386.7,13.4,7.6,,,not computed,0.35,1,none,
+s0018_1_2,170.5,2029.1,7.8,9.6,,,not computed,0.2,0,none,"survey-m: S18 1-2 fast 170.5, 2029.1 9.6 Unmatched , point-like (0.82), seen in both orbits, odd and even bins alike. 7.8 px/day, 17.9 au in the single-sector fit, V about 22.5. RA 42.4587 Dec 35.5897 at BTJD 1802.854, -149.3 and -54.5 arcsec/day. A faint star"
+s0018_1_2,477.9,1287.9,18.5,8.7,,,not computed,0.2,0,none,"survey-m: S18 1-2 fast 477.9, 1287.9 8.7 Unmatched, point-like (0.95), 18.5 px/day, V about 22.4. An asteroid trail in part 5 gives about 1 of z; the rest grows steadily. RA 38.4901 Dec 39.0643 at BTJD 1802.854, -376.3 and -52.6 arcsec/day. One sector: a peak,"
+s0018_1_4,1802.3,1039.8,6.2,8.5,,,not computed,0.36,1,none (rejected: Residue; asteroid (1746) Brouwer crosses.),"survey-d: ""s0018_1_4_fast_fwd_1802_1040"": ""most of the signal comes from the first sixth, dark and bright pairs beside it, asteroid Brouwer (V 14.8) crosses: residue"","
+s0018_1_4,48.4,373.2,13.9,7.5,,,not computed,0.38,1,none,
+s0019_1_1,1839.7,1506.5,17.2,11.2,,,not computed,0.17,0,none (one sector; ZTF does not decide),
+s0019_1_1,1593.2,499.1,14.5,7.7,,,not computed,0.25,0,none,
+s0019_1_2,848.3,803.2,6.9,9.1,,,not computed,0.28,0,linked (three sectors; STATUS lead),"survey-m: - Known-object check on Sector 19 camera 1 CCD 2 passed (12:55 UTC). All counts, depths and all 113 passing peaks of z 6.5 and up are the same as in the lead's results/part-gates/s0019_1_2.json and _slow.json , to the last digit. Bienor z 47.4, 2006 "
+s0019_1_3,435.3,644.9,15.9,8.9,,,not computed,0.27,0,none (rejected: Smeared; two of six parts carry it.),"survey-j: 0019_1_3 fast fwd 435.3 644.9 1828.63 -15.86 -0.39 8.4 8.9 21.2 0.87 - none (JPL sb_ident: nearest (2014 QQ38) at 245 arcsec (more than 3 px)) Smeared, most signal from two of six parts; asteroids on its path can give 1 to 1.5 of its z (dose 1.1)"
+s0019_1_4,1213.5,945.0,12.5,8.3,,,not computed,0.39,0,none (open: Faint asteroid light on its path is higher than on 91% of random track),"survey-n: - S47 1-4 (second-epoch field, linker's list of 13:59 UTC), 14:35 UTC. The box written at 13:58 for S19 1-4 fast (1214, 945) z 8.3 holds one forward peak that also has the right velocity: (382, 1851), z 6.8, v (-11.48, 1.13), distance 17.0 au. It is "
+s0019_1_4,160.3,410.0,12.8,7.6,,,not computed,0.29,0,none,
+s0020_1_2,737.8,731.7,8.6,13.1,,,not computed,0.18,0,none,"survey-j: - Catalogued asteroids on the paths of my fast peaks (session R's review/reversed/crossing.py , unchanged, radius 3 px, bright ones included; z gained is roughly 1.3 x dose; files in results/part-a/checks-j/ ): S20 1-2 (738, 732) dose 0.06; S12 1-4 ("
+s0020_1_3,940.2,2007.7,15.5,7.8,,,not computed,0.27,1,none,
+s0020_1_3,1141.8,1127.4,11.5,7.7,,,not computed,0.39,1,none,
+s0020_1_4,2037.6,731.5,16.6,12.6,,,not computed,0.39,1,none (rejected: Residue of asteroid (87) Sylvia.),
+s0020_1_4,1546.8,200.2,14.4,9.5,,,not computed,0.41,1,none (rejected: Residue of asteroid (363) Padua.),
+s0020_1_4,487.0,1692.4,7.3,7.6,,,not computed,0.2,1,none,
+s0021_1_1,781.8,287.3,16.1,8.0,,,not computed,0.23,1,none,"survey-c: S21 1-1 fast 781.8, 287.3 157.522, 39.906 at 1884.11 14.79, -6.36 10.0 8.0 22.6 OPEN, weak: z 8.0 at 16.1 px/day, bright patch in the first part; the asteroid warning applies. No follow-up"
+s0021_1_3,1512.4,596.3,11.8,7.6,,,not computed,0.48,1,none,"survey-c: S21 1-3 fast fwd 1512.4, 596.3 -11.8, 0.83 7.6 21.3 nothing known ARTEFACT: nearly all signal from the last days, uneven growth"
+s0022_1_2,1525.9,1417.0,13.8,7.8,,,not computed,0.22,1,none,"survey-b: s0022_1_2 fast fwd 7.8 1525.9 1417.0 13.42 3.04 11.6 22.7 165.0496 +29.9468 nothing known doubtful, few bins near BTJD 1908. Not seen in 51 ZTF images (S/N 5.3, empty regions 5.9)"
+s0022_1_2,640.9,1658.4,18.2,7.6,,,not computed,0.26,1,none,"survey-b: s0022_1_2 fast fwd 7.6 640.9 1658.4 17.29 5.79 7.6 22.8 169.7989 +26.7821 nothing known step near BTJD 1908. Not seen in 83 ZTF images (S/N 4.5, empty 5.7), where all 24 injected r 22.3 and 22.6 sources are found"
+s0023_1_1,216.3,555.6,11.0,7.8,,,not computed,0.33,1,none,"survey-c: S23 1-1 fast fwd 216.3, 555.6 10.81, -2.0 7.8 21.9 nothing known ARTEFACT: star residue, signal only at the two ends"
+s0023_1_2,1110.7,1511.9,16.1,8.0,,,not computed,0.28,0,none (open: Faint asteroid light on its path is higher than on 95% of random track),
+s0023_1_2,1070.1,1473.3,16.0,7.6,,,not computed,0.3,0,none,
+s0027_1_3,2034.9,755.9,7.7,9.1,,,not computed,0.34,0,none (rejected: One step beside a bright streak at the CCD edge.),survey-j: 0027_1_3 fast fwd 2034.9 755.9 2048.46 7.73 -0.28 18.3 9.1 19.7 0.88 - none (Jupiter 10.7 deg; Saturn 10.31 deg; Pluto 9.48 deg; JPL sb_ident: nearest 21883 (1999 UC25) at 177 arcsec (more than 3 px)) Residue of a bright asteroid: catalogued objects 
+s0027_1_3,848.9,1077.4,17.8,7.7,,,not computed,0.29,0,none,"survey-j: 0027_1_3 fast fwd 848.9 1077.4 2048.46 17.80 1.01 4.6 7.7 22.4 0.90 - none (crossed by (262) Valda V 15.5 (0.64 px, 0.2 d)) Residue: bright catalogued asteroid on its path (dose 19), stretched along the motion"
+s0027_1_3,1533.4,1954.9,12.8,7.6,,,not computed,0.24,0,none,"survey-j: - Asteroids on the path, other fast peaks (same check): S27 1-3 (2035, 756) dose 168 and (849, 1077) dose 19: residue of bright asteroids. S27 1-3 (1533, 1955) 1.5 and S19 1-3 (435, 645) 1.1: partly explained."
+s0027_1_4,80.4,1173.7,11.8,13.7,,,not computed,0.22,0,none (rejected: Probably a streak along the detector columns. A source on top of it is),"survey-m: S1 1-2 slow and fast 682.3, 604.2 10.1, 9.7 Unmatched so far, with a faint one-sided streak toward lower x and lower y, about 10 px long, that moves with the source in every part of the sector. A comet's tail would look like this; so would an instrum"
+s0027_1_4,262.3,326.7,10.3,8.3,,,not computed,0.3,0,none (rejected: Smeared star residue.),
+s0027_1_4,386.0,51.5,15.7,7.8,,,not computed,0.21,0,none,"survey-m: S27 1-4 fast 386.0, 51.5 7.8 15.7 px/day, z below 8.5: the asteroid-crossing warning in ALERT-FABLE.md applies"
+s0027_1_4,1897.5,1285.1,13.6,7.6,,,not computed,0.22,0,none,
+s0028_1_1,1127.5,1789.4,15.7,8.2,,,not computed,0.41,0,none,
+s0028_1_1,691.5,1151.1,8.7,7.8,,,not computed,0.3,0,none,
+s0028_1_1,922.1,20.9,17.1,7.8,,,not computed,0.34,0,none,
+s0028_1_3,1479.7,1957.5,8.9,14.9,,,not computed,0.19,1,none (open: Clean point source. No ZTF image. DECam rule by session G pushed 14:11),"survey-b: s0028_1_3 fast fwd 14.9 1479.7 1957.5 8.52 2.61 14.2 22.1 333.0246 -29.4734 nothing known clean point source, steady growth, no known object. No ZTF or DECam (DR10) image of that place and time"
+s0028_1_3,194.3,1343.6,17.9,12.2,,,not computed,0.18,1,"none (open: Clean point source, 17.9 px/day. DECam rule by session G, no result. S)","survey-b: s0028_1_3 fast fwd 12.2 194.3 1343.6 17.85 0.36 6.0 21.9 338.8377 -23.2746 nothing known clean point source, steady growth, no known object. No ZTF or DECam (DR10) image of that place and time"
+s0028_1_3,1772.7,1860.8,12.8,8.0,,,not computed,0.4,1,none,
+s0029_1_1,874.7,-0.7,9.6,30.2,,,not computed,0.23,1,none,
+s0029_1_1,1008.8,12.7,15.1,7.6,,,not computed,0.27,1,none,
+s0029_1_1,1357.9,1765.4,12.3,7.6,,,not computed,0.32,1,none,
+s0030_1_1,138.1,1370.9,13.7,7.7,,,not computed,0.31,0,none,"survey-h: s0030_1_1_fast_fwd2 138.1, 1370.9 -13.64, 0.75 11.3 7.68 22.5 0.9 Smeared along the motion, two thirds of the signal from one short stretch (days 2131 to 2133), chi 27 for 7. Residue; drop"
+s0030_1_3,565.0,1535.9,7.9,8.2,,,not computed,0.35,1,"none (rejected: Half of the sector masked, stripes.)","survey-c: S30 1-3 fast fwd 565.0, 1535.9 7.93, -0.48 8.2 21.8 nothing known ARTEFACT: almost all the signal comes from the second half; the first half is masked and shows stripes"
+s0030_1_4,-2.4,1914.1,17.8,8.0,,,not computed,0.4,1,none,"survey-c: S30 1-4 fast fwd -2.4, 1914.1 17.75, -0.8 8.0 22.4 nothing known ARTEFACT: streak of a faster asteroid in the last days"
+s0030_1_4,1725.8,26.9,17.5,7.5,,,not computed,0.23,1,none,"survey-c: S30 1-4 fast fwd 1725.8, 26.9 17.52, 0.09 7.5 22.1 nothing known Probably edge glow: at the CCD edge, blotchy parts, z at the threshold"
+s0031_1_3,197.8,1107.4,13.9,8.1,,,not computed,0.26,0,"none (rejected: Broad, wider than a star; probably bright asteroids.)","survey-j: - Catalogued asteroids on the paths of my fast peaks (session R's review/reversed/crossing.py , unchanged, radius 3 px, bright ones included; z gained is roughly 1.3 x dose; files in results/part-a/checks-j/ ): S20 1-2 (738, 732) dose 0.06; S12 1-4 ("
+s0032_1_3,1499.5,546.3,18.4,12.1,,,not computed,0.35,1,none (rejected: Residue of (201) Penelope.),
+s0032_1_3,835.7,556.9,12.3,10.3,,,not computed,0.34,1,none (rejected: Residue of (201) Penelope.),
+s0032_1_3,1044.5,562.7,7.9,9.5,,,not computed,0.46,1,none (rejected: Residue of (201) Penelope.),
+s0032_1_3,273.5,188.5,9.1,8.2,,,not computed,0.23,1,none (rejected: Star residue.),"survey-e: - S32 1-3: six known distant objects found blind in the slow range, down to V 22.4. The four peaks near row 550 (x 1500, 1045, 836 fast; 731 slow, V about 19) are smeared residue of the asteroid (201) Penelope, V 12.1. (274, 189) is star residue. Dro"
+s0032_1_3,1628.1,1921.7,17.0,7.9,,,not computed,0.35,1,none,"survey-e: - S32 1-3: six known distant objects found blind in the slow range, down to V 22.4. The four peaks near row 550 (x 1500, 1045, 836 fast; 731 slow, V about 19) are smeared residue of the asteroid (201) Penelope, V 12.1. (274, 189) is star residue. Dro"
+s0032_1_3,1179.0,806.3,9.9,7.8,,,not computed,0.31,1,none,"survey-e: - S32 1-3: six known distant objects found blind in the slow range, down to V 22.4. The four peaks near row 550 (x 1500, 1045, 836 fast; 731 slow, V about 19) are smeared residue of the asteroid (201) Penelope, V 12.1. (274, 189) is star residue. Dro"
+s0033_1_3,746.0,485.9,8.4,8.4,,,not computed,0.24,1,none (open: Clean point source. No match in S6 1-3 (shallow). S46 1-4 is run next.),"survey-d: S33 1-3 fast 746.0, 485.9 8.36, -0.15 15.1 8.4 Identified: 2026 GW20 (Rubin, 7-day arc of April 2026, published). Blind also in S46 1-4: (1393.5, 1305.0), z 6.6, 0.3 px from the ground orbit. ZTF supports it. Its catalog orbit was 16 deg off on the T"
+s0033_1_3,1626.5,561.9,12.9,7.6,,,not computed,0.51,1,none,
+s0033_1_4,1252.7,335.0,13.9,9.5,,,not computed,0.31,1,"none (rejected: Residue: steps, dark patches, wide.)","survey-d: ""s0033_1_4_fast_fwd_1253_335"": ""residue: steps in the running S/N, dark patches, wide shape; V 20.8 for z 9.5 means a noisy place"","
+s0034_1_3,1074.7,8.7,18.0,9.1,,,not computed,0.35,1,none (rejected: Star residue at the CCD edge.),
+s0034_1_3,286.4,1828.9,15.4,8.1,,,not computed,0.16,1,"none (open: Clean, 15.4 px/day; the asteroid warning applies.)","survey-n: - S45 4-2 and S43 4-2 (linker's 15:12 list): slow range only (15:22 UTC, before S45 4-2 was searched). Their fast grids have 165,000 to 268,000 tracks per tile, which does not fit in memory here, as in S43 4-3. In S45 4-2 this leaves one box to test:"
+s0034_1_3,101.7,1446.0,10.7,7.5,,,not computed,0.21,1,none,"survey-c: S34 1-3 fast fwd 101.7, 1446.0 10.5, -2.07 7.5 22.4 nothing known Probably residue: blotchy, one part carries much of it, z at the threshold"
+s0034_1_4,667.0,423.2,14.9,7.5,,,not computed,0.32,1,none,"survey-c: S34 1-4 fast fwd 667.0, 423.2 14.4, 3.64 7.5 22.0 nothing known ARTEFACT: horizontal smear, uneven growth, z at the threshold"
+s0035_1_3,298.6,254.8,18.1,8.0,,,not computed,0.24,0,none,"survey-n: - S45 4-2 and S43 4-2 (linker's 15:12 list): slow range only (15:22 UTC, before S45 4-2 was searched). Their fast grids have 165,000 to 268,000 tracks per tile, which does not fit in memory here, as in S43 4-3. In S45 4-2 this leaves one box to test:"
+s0035_1_3,621.8,1364.3,16.9,7.9,,,not computed,0.23,0,none,
+s0035_1_3,100.5,279.7,16.0,7.8,,,not computed,0.39,0,none,
+s0035_1_4,1286.7,1926.2,16.7,8.6,,,not computed,0.32,1,none (rejected: Smeared; asteroid (445) Edna crosses.),
+s0036_1_2,886.7,734.9,9.9,9.5,,,not computed,0.19,0,"none (open: Field finished at 14:36. Not vetted, no known-object check yet.)","survey-m: For sessions P, F, G and the lead, 14:37 UTC: S36 1-2 fast (886.7, 734.9), z 9.5, lies in the box that session P wrote at 13:02 for the S9 1-3 fast peak (1667, 1818) z 8.4. I started the field at 14:20. RA 174.0494 Dec -25.6925 at BTJD 2293.457; -204"
+s0036_1_3,767.4,1158.6,14.9,12.9,,,not computed,0.43,1,"not seen (rejected: Broad, dark lobes, uneven. Not seen in 16 ZTF images that would show i)","survey-b: s0036_1_3 fast fwd 12.9 767.4 1158.6 14.86 0.73 15.4 20.6 181.7554 -14.2769 nothing known artefact: broad, dark lobes, uneven in time. Not seen in 16 ZTF images (S/N 5.0) where injected r 20.4 sources reach 12"
+s0036_1_4,1707.7,2035.2,14.0,11.6,,,not computed,0.32,1,"none (rejected: CCD edge, smear, asteroid (409) Aspasia crosses.)","survey-c: S36 1-4 fast fwd 1707.7, 2035.2 13.81, -2.44 11.6 20.6 CROSS (409) Aspasia V 11.1 ARTEFACT: CCD edge, smear, low weight, bright asteroid (409) Aspasia crosses"
+s0036_1_4,792.1,791.9,11.7,10.9,,,not computed,0.22,1,none (open: Clean point source. No match in six lists. Ground search running (work),"survey-c: S36 1-4 fast 792.1, 791.9 170.7691, -7.2959 at 2293.46 11.2, 3.29 10.7 10.9 22.3 UNEXPLAINED. Clean point source, steady growth, full weight. Nothing in MPC, JPL, MPC tracklets, SkyDex, GCT or Giorgi lists. Follow-up started"
+s0037_1_2,375.5,1525.5,12.3,23.4,,,not computed,0.17,1,none,"survey-n: - For the lead and session P, 13:59 UTC: S37 1-2 fast (375.5, 1525.5), z 23.4, V about 21.6, lies in the box that session P wrote at 13:02 for the S11 1-4 fast peak (973.4, 1831.6) z 27.0. I started the field at 13:40. RA 197.3142, Dec -30.5116 at BT"
+s0037_1_2,610.1,1333.2,17.1,7.8,,,not computed,0.29,1,none,
+s0037_1_2,1393.3,1916.7,17.1,7.6,,,not computed,0.19,1,none,
+s0037_1_3,1570.4,1009.7,16.2,8.2,,,not computed,0.27,0,"none (open: Field just finished, 16.2 px/day. Not vetted.)","survey-e: - S37 1-3: both unmatched fast peaks, z 8.2 (1570, 1010) and z 7.7 (1895, 387), are broad, not point-like: residue likely."
+s0037_1_3,1894.6,387.1,16.2,7.7,,,not computed,0.29,0,none,"survey-m: - S9 1-2 against the linking desk's boxes: the box of S36 1-2 slow (274, 1802), which is 2026 GR20, holds nothing at z 6.5 or more (V 22.3 there, near the 50% limit). The box of S37 1-3 fast (1895, 387) holds nothing either, with only 7% of the orbit"
+s0037_1_4,463.6,645.0,12.6,8.1,,,not computed,0.31,1,none,"survey-c: S37 1-4 fast fwd 463.6, 645.0 12.6, -0.03 8.1 21.3 nothing known ARTEFACT: two peaks on one row strip, low weight, light and dark blobs in the parts"
+s0037_1_4,477.3,645.8,10.5,7.8,,,not computed,0.3,1,none,"survey-c: S37 1-4 fast fwd 477.3, 645.8 10.53, 0.07 7.8 21.8 nothing known ARTEFACT: two peaks on one row strip, low weight, light and dark blobs in the parts"
+s0037_1_4,944.4,1089.3,16.2,7.5,,,not computed,0.23,1,none,"survey-c: S37 1-4 fast fwd 944.4, 1089.3 16.1, -1.33 7.5 22.3 CROSS (639) Latona V 13.1 Crossed by asteroid (639) Latona, V 13.1; z at the threshold: not followed"
+s0038_1_3,1649.6,1521.6,7.1,8.8,,,not computed,0.2,1,"none (open: Clean, but nothing in S11, which held 95% of its orbits: counts agains)","survey-d: S38 1-3 fast 1649.6, 1521.6 7.00, 0.93 15.6 8.8 Clean point source, r about 18.5 au if real, nothing known. No match in S11 (95% of its orbits) nor in S65 1-3 (lead) : probably chance: results/followup/s38_1_3_1650_1522.md"
+s0038_1_3,1126.7,857.5,11.1,8.5,,,not computed,0.24,1,none (rejected: Residue: asteroid 1999 CA4 and comet C/2020 J1 cross.),
+s0038_1_3,291.3,1434.4,15.2,7.6,,,not computed,0.21,1,none,
+s0038_1_4,1021.5,1328.2,13.3,8.0,,,not computed,0.2,1,"none (rejected: Star residue, long streaks.)",
+s0039_1_4,1292.0,144.1,9.2,8.3,,,not computed,0.18,1,none,"survey-e: - S11 1-3 (220, 582) and S39 1-4 (1292, 144) are the known object 2025 MT437. Found blind in both sectors (z 8.1 and 8.3) and missed by tool D. Separate code gave S/N 9.7 in S11. The other S11 1-3 peak, (1377, 303), gets 3.9: not supported."
+s0043_1_2,1047.2,1450.1,18.2,8.4,,,not computed,0.33,0,"none (open: 18.2 px/day, below z 8.5: the asteroid warning applies. Not vetted.)",
+s0043_1_2,1753.3,328.8,6.1,7.8,,,not computed,0.18,0,none,
+s0043_1_2,1285.8,471.4,15.8,7.8,,,not computed,0.24,0,none,
+s0043_1_2,869.3,768.2,16.3,7.7,,,not computed,0.27,0,none,
+s0043_1_2,645.9,781.4,17.7,7.6,,,not computed,0.35,0,none,
+s0046_1_4,720.6,975.5,8.3,11.4,,,not computed,0.23,1,none,
+s0046_1_4,826.4,1149.0,8.8,9.3,,,not computed,0.23,1,none,
+s0046_1_4,677.8,1736.9,17.5,9.1,,,not computed,0.23,1,none,
+s0046_1_4,235.9,1673.4,17.8,8.3,,,not computed,0.26,1,none,
+s0046_1_4,1087.8,1753.1,15.1,8.3,,,not computed,0.34,1,none,
+s0046_1_4,899.0,1875.2,16.4,8.0,,,not computed,0.33,1,none,
+s0046_1_4,380.9,1682.8,13.9,8.0,,,not computed,0.19,1,none,
+s0046_1_4,54.8,1730.3,15.6,8.0,,,not computed,0.33,1,none,
+s0046_1_4,783.5,1866.0,16.6,8.0,,,not computed,0.3,1,none,
+s0046_1_4,622.1,1821.7,14.2,8.0,,,not computed,0.3,1,none,
+s0046_1_4,-1.1,1023.3,17.5,7.9,,,not computed,0.39,1,none,
+s0046_1_4,324.0,1811.6,17.9,7.9,,,not computed,0.22,1,none,
+s0046_1_4,646.2,952.4,17.2,7.9,,,not computed,0.29,1,none,
+s0046_1_4,923.3,1523.5,16.9,7.9,,,not computed,0.3,1,none,
+s0046_1_4,25.0,1836.8,16.2,7.8,,,not computed,0.29,1,none,
+s0046_1_4,79.8,1847.4,14.7,7.7,,,not computed,0.31,1,none,
+s0046_1_4,693.7,1284.5,18.4,7.7,,,not computed,0.25,1,none,
+s0046_1_4,741.4,1347.8,15.5,7.7,,,not computed,0.25,1,none,
+s0046_1_4,280.2,1948.6,13.8,7.7,,,not computed,0.28,1,none,
+s0046_1_4,1245.7,1747.6,18.2,7.7,,,not computed,0.23,1,none,
+s0046_1_4,447.0,1681.2,17.5,7.6,,,not computed,0.33,1,none,
+s0046_1_4,687.9,1081.6,11.1,7.6,,,not computed,0.28,1,none,
+s0046_1_4,969.8,1289.7,12.2,7.6,,,not computed,0.28,1,none,
+s0046_1_4,523.5,1432.6,18.1,7.6,,,not computed,0.3,1,none,
+s0046_1_4,206.1,1873.2,17.5,7.6,,,not computed,0.35,1,none,
+s0046_1_4,444.7,760.2,17.5,7.6,,,not computed,0.27,1,none,
+s0046_1_4,274.7,1559.5,18.5,7.6,,,not computed,0.28,1,none,
+s0046_1_4,1724.0,1839.0,11.6,7.6,,,not computed,0.35,1,none,
+s0046_1_4,218.9,1765.0,18.5,7.6,,,not computed,0.24,1,none,
+s0046_1_4,507.0,1113.4,17.4,7.5,,,not computed,0.37,1,none,
+s0046_1_4,197.7,1884.0,16.4,7.5,,,not computed,0.27,1,none,
+s0046_1_4,1071.8,1628.7,18.4,7.5,,,not computed,0.32,1,none,
+s0046_1_4,55.1,1262.9,12.8,7.5,,,not computed,0.36,1,none,
+s0047_1_1,1366.5,617.3,8.5,12.0,,,not computed,0.25,0,"none (open: Not vetted, no picture note, no known-object check on file.)",
+s0047_1_4,1282.7,1127.3,16.7,8.6,,,not computed,0.23,0,"none (open: Star-like, uneven growth, 16.7 px/day. No match in the pipeline list. )","survey-n: S47 1-4 fast fwd 1282.7, 1127.3 2593.38 -16.67, -0.54 5.6 8.6 22.4 0.95 - Star-like, but little signal between day 2585 and 2590 and steady growth after the gap; no star residue seen. No match in the pipeline list. For session K"
+s0047_1_4,284.1,685.9,12.8,7.7,,,not computed,0.2,0,none,"survey-n: S47 1-4 fast fwd 284.1, 685.9 2593.38 -12.77, 0.55 6.9 7.7 22.5 0.92 - Near the threshold; a single bin of S/N 7.6 and a jump there. Probably chance"
+s0061_1_4,2042.7,1132.9,11.8,9.1,,,not computed,0.35,0,none,
+s0073_1_4,417.7,1790.3,7.3,9.0,,,not computed,0.24,0,none,
+s0086_1_3,191.7,1421.2,18.4,8.1,,,not computed,0.39,0,none,

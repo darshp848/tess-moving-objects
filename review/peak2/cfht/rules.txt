@@ -1,0 +1,36 @@
+Rules for peak 2 on CFHT MegaPrime images (CADC), reviewer session R (measurer).
+Written 2026-12-24T16:06:42Z, before I fetched or read any CFHT pixel or header. I have not read cfht.py, cfht_tri.py or any
+CFHT pixel result in review/peak2/. From review/peak2/ I used: README.md sections 0 to 2, orbit_fit2_full.json,
+orbit_ztf_all.json, itf_from_methods.json and the list of exposures in cadc_search.json.
+
+Prediction (p2orbit.py, predictions.json): my own n-body code (Sun + 8 planets, DE440s), topocentric at CFHT (568).
+Orbit = the frozen ZTF orbit of review/peak2/orbit_fit2_full.json (731 images to 2023-04-28) with its covariance as a prior,
+combined with the seven unlinked MPC positions (0.3 arcsec each): chi-square 0.8 (prior, 6) + 1.5 (MPC, 14 numbers).
+Formal 1-sigma of the predicted place: 1.0 x 0.2 arcsec in 2008 (long axis at position angle 64 deg), 0.8 x 0.1 in 2009 (PA 67).
+The ZTF orbit alone lies -1.4, -0.8 arcsec from it (its own sigma 2.0, 1.0); orbit_ztf_all.json lies +1.3, +0.8 arcsec.
+These are formal errors over an 11 to 15 year extrapolation; I do not trust them to better than a factor 2 to 3.
+Predicted motion: 2008-10-24/26: -4.3 to -4.4 arcsec/h in RA*cosDec and -2.3 to -2.4 in Dec; 2008-11-02: -4.1, -2.7;
+2009-09-17 to 24: -4.0 to -4.3 in RA*cosDec and +0.3 to -0.15 in Dec. Exposures are 450 s, about 500 s apart: 0.6 arcsec between neighbours.
+The object trails 0.6 arcsec in one exposure.
+
+Candidate exposures: all 28 MegaPrime 'p' images of the CADC list (2008-10-24 x6 g, 2008-10-26 x3 i, 2008-11-02 x3 g,
+2009-09-17 x3 g, 2009-09-20 x2 g, 2009-09-21 x3 g + x3 i, 2009-09-22 g + i, 2009-09-24 x3 i; UT dates of the start),
+where the place falls on a chip (20 px or more inside, by my own tie). Times: header MJD-OBS (start) + EXPTIME/2.
+
+PASS for a night needs all of:
+ 1. in at least two exposures of the night, one star-like source of S/N >= 5 (fixed-width Gaussian fit, amplitude over its
+    error; width within a factor 0.7 to 1.6 of the stars', allowing for the trail) inside the search region:
+    at most 7.5 arcsec from the predicted place along the long axis of the error ellipse and at most 3.0 arcsec across it
+    (3 arcsec plus about 2 sigma of the ZTF-only orbit along the track);
+ 2. the offsets from the prediction agree between the exposures of the night: the measured displacement between first and last
+    exposure equals the predicted one within 3 combined sigma and within 0.3 arcsec (so a fixed star, which would be left behind by
+    0.6 arcsec per exposure step, fails);
+ 3. the sky place of each detection is empty (forced S/N < 3.5) in the other exposures of the same night taken at least
+    15 minutes away, where there are any, and in exposures of other nights covering it; and no Gaia DR3 source lies within 1.5 arcsec.
+    A fixed-catalogue check against Legacy Surveys or Pan-STARRS is made if a service answers; if none answers, I say so.
+ 4. the offset from the prediction is the same on all passing nights to within 3 combined sigma after allowing a common
+    along-track shift per year (the orbit error), tested finally by one orbit fit.
+Two nights passing = single-image positions on two nights.
+FAIL for a night: the place is on a chip, injected copies of an r = 22 source would reach S/N >= 7, and no source above S/N 4 is in the region.
+NO DECISION otherwise (chip gap, masked, too shallow, one exposure only, tie rms above 0.15 arcsec or fewer than 30 stars).
+Orbit test: one orbit through my CFHT positions + the seven MPC positions + the ZTF prior; chi-square probability above 0.01.

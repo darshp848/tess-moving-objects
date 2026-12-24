@@ -19,6 +19,14 @@ ORDER = [('lead', 'part-gates'), ('lead', 'part-a'), ('lead', 'part-epoch2'), ('
 STRONG = ('MATCH', 'NEAR', 'REPORTED')
 
 
+if len(sys.argv) > 2:      # second argument 'all': every branch folder and every part folder found under SRC (written to table_all.csv, peaks_all.json)
+    import os
+    first = [o for o in ORDER if (SRC / o[0] / 'results' / o[1]).exists()]
+    rest = sorted((b, p) for b in os.listdir(SRC) if (SRC / b / 'results').is_dir() for p in os.listdir(SRC / b / 'results') if p.startswith('part-') and p not in ('part-masktest', 'part-check'))
+    ORDER = first + [o for o in rest if o not in first]
+SUF = '_all' if len(sys.argv) > 2 else ''
+
+
 def near(a, b): return abs(a['x'] - b['x']) < 3 and abs(a['y'] - b['y']) < 3
 
 
@@ -69,8 +77,8 @@ def main():
                 P.append(dict(field=r['field'], mode=mode, dir=n, **{k: h.get(k) for k in ('x', 'y', 'vx', 'vy', 'delta', 'va', 'vb', 'z', 'z0loc', 'rough', 'good', 'seg', 'segd', 'chi', 'dof', 'rest', 'nseg', 'npos', 'half', 'known', 'dtool', 'is_known', 'cross', 'vet', 'ends', 'tx', 'ty')},
                               ecl_lat=r.get('ecl_lat'), dlon_opp=r.get('dlon_opp'), tref=d['tref']))
     k = list(dict.fromkeys(q for r in rows for q in r))
-    w = csv.DictWriter(open(HERE / 'table.csv', 'w', newline=''), k); w.writeheader(); w.writerows(rows)
-    json.dump(P, open(SRC.parent / 'peaks.json', 'w'), default=float)
+    w = csv.DictWriter(open(HERE / f'table{SUF}.csv', 'w', newline=''), k); w.writeheader(); w.writerows(rows)
+    json.dump(P, open(SRC.parent / f'peaks{SUF}.json', 'w'), default=float)
     print(len(rows), 'rows', len(P), 'peaks')
 
 

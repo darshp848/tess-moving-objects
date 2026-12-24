@@ -1,0 +1,1161 @@
+{
+ "what": "Reviewer (session R, measurer) positions of peak 2 in CFHT MegaPrime images (CADC, processed p files). Rules written before any pixel.",
+ "frame": "ICRS, Gaia DR3 stars moved to the image date; astrometric place at mid-exposure seen from CFHT (568)",
+ "errors": "1 sigma per axis, RA on the sky",
+ "images": [
+  {
+   "exposure": "1038341p",
+   "chip": "ccd27",
+   "filter": "i",
+   "mid_utc": "2008-10-26T06:45:14.290",
+   "mid_mjd_utc": 54765.28141539005,
+   "exptime_s": 450.125,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 54765.2788105,
+   "psf_fwhm_arcsec": 0.7799456113542035,
+   "n_gaia_stars_on_chip": 177,
+   "header_wcs_offset_px": [
+    -105.20244217630217,
+    -16.69208849876486
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    14.090077505148777,
+    41.83981948999156
+   ],
+   "same_place_other_exposures": [],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 14.09044224803195,
+   "dec_deg": 41.8398925610401,
+   "err_ra_cosdec_arcsec": 0.04329191677824872,
+   "err_dec_arcsec": 0.03446856050010209,
+   "err_centroid_arcsec": [
+    0.017868273589548917,
+    0.01794074722485056
+   ],
+   "err_tie_arcsec": [
+    0.039432408717498375,
+    0.0294314670372242
+   ],
+   "sn": 22.44364674614864,
+   "n_tie_stars": 89,
+   "tie_rms_arcsec": [
+    0.009525299008429026,
+    0.01160072049900381
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.00287215787549244,
+     -0.028314885182112448
+    ],
+    "lin_2.5arcmin": [
+     -0.0556256202660628,
+     0.041446399669098355
+    ],
+    "cubicish_quad_3.5arcmin": [
+     0.002287169751943436,
+     0.002056579521081403
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.9782569470963592,
+    0.26305577474374786
+   ],
+   "width_ratio": 1.0147457508471873,
+   "mag": 22.866654277849413,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 3,
+   "warnings": []
+  },
+  {
+   "exposure": "1038342p",
+   "chip": "ccd27",
+   "filter": "i",
+   "mid_utc": "2008-10-26T06:53:36.375",
+   "mid_mjd_utc": 54765.28722655949,
+   "exptime_s": 450.137,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 54765.2846216,
+   "psf_fwhm_arcsec": 0.9140566118527534,
+   "n_gaia_stars_on_chip": 199,
+   "header_wcs_offset_px": [
+    -139.43619565238896,
+    -64.70157250607178
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    14.089853049286006,
+    41.83972827909011
+   ],
+   "same_place_other_exposures": [],
+   "method": "two fixed-width Gaussians fitted together",
+   "ra_deg": 14.090172371953038,
+   "dec_deg": 41.83978926530411,
+   "err_ra_cosdec_arcsec": 0.0593241674950564,
+   "err_dec_arcsec": 0.059386980792075425,
+   "err_centroid_arcsec": [
+    0.030141719509162064,
+    0.0302651597317085
+   ],
+   "err_tie_arcsec": [
+    0.010527753512146142,
+    0.010527753512146142
+   ],
+   "sn": 17.381635915296073,
+   "n_tie_stars": 96,
+   "tie_rms_arcsec": [
+    0.010349650636697464,
+    0.010669645405082492
+   ],
+   "offset_from_prediction_EN_arcsec": [
+    0.8564390054029833,
+    0.21955029241667035
+   ],
+   "mag": null,
+   "single_source_fit": {
+    "offset_EN": [
+     0.8515513009649075,
+     0.21732679295212165
+    ],
+    "sn": 14.220060128682052
+   },
+   "n_sources_sn5_in_region": 3,
+   "warnings": [
+    "two-source fit: the object is 2.25 arcsec from a star 9.1 times as bright; start value of the fit = offset seen in the other exposures; 0.05 arcsec added to the error"
+   ]
+  },
+  {
+   "exposure": "1038343p",
+   "chip": "ccd27",
+   "filter": "i",
+   "mid_utc": "2008-10-26T07:01:54.346",
+   "mid_mjd_utc": 54765.29299011736,
+   "exptime_s": 450.147,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 54765.2903851,
+   "psf_fwhm_arcsec": 0.8262472252010123,
+   "n_gaia_stars_on_chip": 179,
+   "header_wcs_offset_px": [
+    -137.7066362549125,
+    -64.63369441923533
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    14.089630355869271,
+    41.83963773389584
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1038341",
+     "dt_days": 0.011574727315746713,
+     "forced_sn": 0.044490605886785925
+    }
+   ],
+   "method": "two fixed-width Gaussians fitted together",
+   "ra_deg": 14.08996754743001,
+   "dec_deg": 41.83969040029959,
+   "err_ra_cosdec_arcsec": 0.05430499777395188,
+   "err_dec_arcsec": 0.054323815410441706,
+   "err_centroid_arcsec": [
+    0.018484628685697977,
+    0.018539839135411976
+   ],
+   "err_tie_arcsec": [
+    0.010361046548529242,
+    0.010361046548529242
+   ],
+   "sn": 25.843548735133513,
+   "n_tie_stars": 91,
+   "tie_rms_arcsec": [
+    0.01356550155325334,
+    0.009837909149464207
+   ],
+   "offset_from_prediction_EN_arcsec": [
+    0.9043654445698125,
+    0.18959888990650597
+   ],
+   "mag": null,
+   "single_source_fit": null,
+   "n_sources_sn5_in_region": 2,
+   "warnings": [
+    "two-source fit: the object is 1.60 arcsec from a star 7.1 times as bright; start value of the fit = offset seen in the other exposures; 0.05 arcsec added to the error"
+   ]
+  },
+  {
+   "exposure": "1118978p",
+   "chip": "ccd01",
+   "filter": "g",
+   "mid_utc": "2009-09-20T09:54:15.903",
+   "mid_mjd_utc": 55094.412684060415,
+   "exptime_s": 450.189,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55094.4100788,
+   "psf_fwhm_arcsec": 0.829899542558855,
+   "n_gaia_stars_on_chip": 219,
+   "header_wcs_offset_px": [
+    32.09372212880521,
+    -51.98495526518309
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    19.028900807999655,
+    43.37064598287639
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": -0.9381976585718803,
+     "forced_sn": 0.7550121162356686
+    },
+    {
+     "place_of": "1119093",
+     "dt_days": -0.9439636379684089,
+     "forced_sn": 0.5632799368952676
+    },
+    {
+     "place_of": "1119094",
+     "dt_days": -0.9497453900476103,
+     "forced_sn": 1.8131442844475825
+    },
+    {
+     "place_of": "1119102",
+     "dt_days": -1.0099622652778635,
+     "forced_sn": -0.622468198277861
+    },
+    {
+     "place_of": "1119103",
+     "dt_days": -1.0157358594951802,
+     "forced_sn": -0.9756657337668094
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": -1.0215028826423804,
+     "forced_sn": -0.3010050806996299
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -2.0018593828717712,
+     "forced_sn": -0.49144027687109026
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -2.0463462571788114,
+     "forced_sn": -0.07320378875774552
+    }
+   ],
+   "method": "two fixed-width Gaussians fitted together",
+   "ra_deg": 19.029161218439285,
+   "dec_deg": 43.37067975594444,
+   "err_ra_cosdec_arcsec": 0.10196182090468506,
+   "err_dec_arcsec": 0.10207055000983148,
+   "err_centroid_arcsec": [
+    0.0170619752404579,
+    0.017700148480067554
+   ],
+   "err_tie_arcsec": [
+    0.010251922897343222,
+    0.010251922897343222
+   ],
+   "sn": 28.120740618162465,
+   "n_tie_stars": 140,
+   "tie_rms_arcsec": [
+    0.01455890937226829,
+    0.013236280827217664
+   ],
+   "offset_from_prediction_EN_arcsec": [
+    0.681477379738422,
+    0.12158304496949768
+   ],
+   "mag": null,
+   "single_source_fit": null,
+   "n_sources_sn5_in_region": 4,
+   "warnings": [
+    "two-source fit: the object is 1.19 arcsec from a star 1.4 times as bright; start value of the fit = offset seen in the other exposures; 0.10 arcsec added to the error"
+   ]
+  },
+  {
+   "exposure": "1118979p",
+   "chip": "ccd01",
+   "filter": "g",
+   "mid_utc": "2009-09-20T10:02:34.123",
+   "mid_mjd_utc": 55094.41845050255,
+   "exptime_s": 450.179,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55094.4158453,
+   "psf_fwhm_arcsec": 0.9561638488567522,
+   "n_gaia_stars_on_chip": 239,
+   "header_wcs_offset_px": [
+    33.14755988305933,
+    -55.01421933380652
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    19.028681012901938,
+    43.37065051929001
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": -0.9324312164389994,
+     "forced_sn": -0.4135058936457635
+    },
+    {
+     "place_of": "1119093",
+     "dt_days": -0.938197195835528,
+     "forced_sn": -0.053746487436942075
+    },
+    {
+     "place_of": "1119094",
+     "dt_days": -0.9439789479147294,
+     "forced_sn": -0.9006298274952703
+    },
+    {
+     "place_of": "1119102",
+     "dt_days": -1.0041958231449826,
+     "forced_sn": -0.4447641139653766
+    },
+    {
+     "place_of": "1119103",
+     "dt_days": -1.0099694173622993,
+     "forced_sn": 0.07401397476351211
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": -1.0157364405094995,
+     "forced_sn": -0.5504449186558256
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -1.9960929407388903,
+     "forced_sn": -0.9777989379236206
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -2.0405798150459304,
+     "forced_sn": 0.43567156120126793
+    }
+   ],
+   "method": "two fixed-width Gaussians fitted together",
+   "ra_deg": 19.02898200085799,
+   "dec_deg": 43.37068433665233,
+   "err_ra_cosdec_arcsec": 0.10742263473327421,
+   "err_dec_arcsec": 0.10753377285247642,
+   "err_centroid_arcsec": [
+    0.03789871501445131,
+    0.03821259544438383
+   ],
+   "err_tie_arcsec": [
+    0.010164145477700079,
+    0.010164145477700079
+   ],
+   "sn": 14.60375425716875,
+   "n_tie_stars": 156,
+   "tie_rms_arcsec": [
+    0.01295793664180913,
+    0.013912725587000935
+   ],
+   "offset_from_prediction_EN_arcsec": [
+    0.7876660415114989,
+    0.12174247256382387
+   ],
+   "mag": null,
+   "single_source_fit": null,
+   "n_sources_sn5_in_region": 3,
+   "warnings": [
+    "two-source fit: the object is 1.42 arcsec from a star 1.6 times as bright; start value of the fit = offset seen in the other exposures; 0.10 arcsec added to the error"
+   ]
+  },
+  {
+   "exposure": "1119092p",
+   "chip": "ccd01",
+   "filter": "g",
+   "mid_utc": "2009-09-21T08:25:16.181",
+   "mid_mjd_utc": 55095.35088171899,
+   "exptime_s": 450.13,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55095.3482768,
+   "psf_fwhm_arcsec": 0.793701729817853,
+   "n_gaia_stars_on_chip": 217,
+   "header_wcs_offset_px": [
+    20.47332079613477,
+    -36.83449943362433
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    18.99370592931526,
+    43.37100246525752
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119094",
+     "dt_days": -0.011547731475729961,
+     "forced_sn": 2.9596888241767068
+    },
+    {
+     "place_of": "1119102",
+     "dt_days": -0.07176460670598317,
+     "forced_sn": -1.2607493126267773
+    },
+    {
+     "place_of": "1119103",
+     "dt_days": -0.07753820092329988,
+     "forced_sn": -0.8976638002126114
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": -0.08330522407050012,
+     "forced_sn": 0.20831198643226104
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -1.063661724299891,
+     "forced_sn": -0.7196308399849929
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -1.108148598606931,
+     "forced_sn": -1.474141959588652
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.993984066896978,
+   "dec_deg": 43.371038380679174,
+   "err_ra_cosdec_arcsec": 0.03566060421936023,
+   "err_dec_arcsec": 0.04192765311872847,
+   "err_centroid_arcsec": [
+    0.01306932193603436,
+    0.015755212865279138
+   ],
+   "err_tie_arcsec": [
+    0.03317938392167859,
+    0.038854875673641834
+   ],
+   "sn": 30.96983696286136,
+   "n_tie_stars": 145,
+   "tie_rms_arcsec": [
+    0.025059086355769745,
+    0.010029942143140952
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.005230997986665432,
+     -0.006891101142514344
+    ],
+    "lin_2.5arcmin": [
+     -0.046710137399541364,
+     -0.05477821117665371
+    ],
+    "cubicish_quad_3.5arcmin": [
+     -0.0011969158200001587,
+     -0.0005261330954908772
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.7278638928235392,
+    0.12929551795934913
+   ],
+   "width_ratio": 1.0279472703512218,
+   "mag": 23.654898100067182,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 3,
+   "warnings": []
+  },
+  {
+   "exposure": "1119093p",
+   "chip": "ccd01",
+   "filter": "g",
+   "mid_utc": "2009-09-21T08:33:34.361",
+   "mid_mjd_utc": 55095.35664769838,
+   "exptime_s": 450.161,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55095.3540426,
+   "psf_fwhm_arcsec": 0.7582243344989644,
+   "n_gaia_stars_on_chip": 213,
+   "header_wcs_offset_px": [
+    19.262276224467314,
+    -36.513909343875184
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    18.993485185133604,
+    43.37100520193445
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119102",
+     "dt_days": -0.0659986273094546,
+     "forced_sn": 0.7785331886239631
+    },
+    {
+     "place_of": "1119103",
+     "dt_days": -0.07177222152677132,
+     "forced_sn": -0.40452226570900846
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": -0.07753924467397155,
+     "forced_sn": -1.7706042697846995
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -1.0578957449033624,
+     "forced_sn": -0.499057193446262
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -1.1023826192104025,
+     "forced_sn": -1.687836891373551
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.993750109987417,
+   "dec_deg": 43.371033563291746,
+   "err_ra_cosdec_arcsec": 0.033654286693901386,
+   "err_dec_arcsec": 0.03969341274291878,
+   "err_centroid_arcsec": [
+    0.011518324650150485,
+    0.011489438793197795
+   ],
+   "err_tie_arcsec": [
+    0.031621815414821515,
+    0.03799420760322642
+   ],
+   "sn": 33.746763094029646,
+   "n_tie_stars": 142,
+   "tie_rms_arcsec": [
+    0.02413815684551385,
+    0.010488570369990728
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.0049257949787582635,
+     -0.005737889983947753
+    ],
+    "lin_2.5arcmin": [
+     -0.04450966443343814,
+     -0.053560381780926036
+    ],
+    "cubicish_quad_3.5arcmin": [
+     -0.0008304897094826857,
+     -0.0005715305348985567
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.6932872052416797,
+    0.10210088626081415
+   ],
+   "width_ratio": 0.9861933932993573,
+   "mag": 23.64459425112969,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 2,
+   "warnings": []
+  },
+  {
+   "exposure": "1119094p",
+   "chip": "ccd01",
+   "filter": "g",
+   "mid_utc": "2009-09-21T08:41:53.905",
+   "mid_mjd_utc": 55095.36242945046,
+   "exptime_s": 450.17,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55095.3598243,
+   "psf_fwhm_arcsec": 0.8351437398424901,
+   "n_gaia_stars_on_chip": 222,
+   "header_wcs_offset_px": [
+    27.136902928948075,
+    -51.89390865041014
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    18.99326370198633,
+    43.37100787093831
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": 0.011547731475729961,
+     "forced_sn": 5.547937673292275
+    },
+    {
+     "place_of": "1119102",
+     "dt_days": -0.06021687523025321,
+     "forced_sn": 1.8964967619184443
+    },
+    {
+     "place_of": "1119103",
+     "dt_days": -0.06599046944756992,
+     "forced_sn": 0.413294350597796
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": -0.07175749259477016,
+     "forced_sn": -0.3963681272591152
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -1.052113992824161,
+     "forced_sn": -1.4848277332541042
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -1.096600867131201,
+     "forced_sn": 0.14034896049978898
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.993556737759224,
+   "dec_deg": 43.3710358177548,
+   "err_ra_cosdec_arcsec": 0.03664183553208112,
+   "err_dec_arcsec": 0.040593800913463825,
+   "err_centroid_arcsec": [
+    0.016751232540757967,
+    0.014403338558632944
+   ],
+   "err_tie_arcsec": [
+    0.03258865323276698,
+    0.03795260875048425
+   ],
+   "sn": 30.16031530896475,
+   "n_tie_stars": 150,
+   "tie_rms_arcsec": [
+    0.022989899972108378,
+    0.010790024538918015
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.0065640835888035355,
+     -0.007154590366553748
+    ],
+    "lin_2.5arcmin": [
+     -0.04591791006467114,
+     -0.05352900453772236
+    ],
+    "cubicish_quad_3.5arcmin": [
+     -0.0004278423408295718,
+     0.0002087339453282766
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.7668512038871653,
+    0.10060853938114178
+   ],
+   "width_ratio": 0.9898289942689613,
+   "mag": 23.69641550027042,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 4,
+   "warnings": []
+  },
+  {
+   "exposure": "1119102p",
+   "chip": "ccd01",
+   "filter": "i",
+   "mid_utc": "2009-09-21T10:08:36.643",
+   "mid_mjd_utc": 55095.42264632569,
+   "exptime_s": 450.183,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55095.4200411,
+   "psf_fwhm_arcsec": 0.5434265800388198,
+   "n_gaia_stars_on_chip": 152,
+   "header_wcs_offset_px": [
+    24.066454060618582,
+    -36.48782743902211
+   ],
+   "gaia_source": "datalab.noirlab.edu TAP, gaia_dr3.gaia_source (copy of Gaia DR3)",
+   "pred_radec": [
+    18.990950092976615,
+    43.3710307033277
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": 0.07176460670598317,
+     "forced_sn": -0.9530921288458094
+    },
+    {
+     "place_of": "1119093",
+     "dt_days": 0.0659986273094546,
+     "forced_sn": -1.3538493411138652
+    },
+    {
+     "place_of": "1119094",
+     "dt_days": 0.06021687523025321,
+     "forced_sn": 0.152126174026205
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": -0.011540617364516947,
+     "forced_sn": 0.8054137353119353
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -0.9918971175939078,
+     "forced_sn": -0.16884088073427603
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -1.0363839919009479,
+     "forced_sn": -1.1222858504616269
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.991234712658056,
+   "dec_deg": 43.371061774956544,
+   "err_ra_cosdec_arcsec": 0.033777044102336534,
+   "err_dec_arcsec": 0.04236590653507556,
+   "err_centroid_arcsec": [
+    0.012302115632343569,
+    0.009297109540176238
+   ],
+   "err_tie_arcsec": [
+    0.03145706056292665,
+    0.04133320445763578
+   ],
+   "sn": 29.83731830581662,
+   "n_tie_stars": 104,
+   "tie_rms_arcsec": [
+    0.010404122722537504,
+    0.01426001859873376
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.003534245061099107,
+     -0.007254705892023594
+    ],
+    "lin_2.5arcmin": [
+     -0.04438708581254246,
+     -0.05836121358981927
+    ],
+    "cubicish_quad_3.5arcmin": [
+     0.00017763160315001396,
+     -0.0014099472309681005
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.7448266846056065,
+    0.11185786384828589
+   ],
+   "width_ratio": 1.0999098983471045,
+   "mag": 22.94270624131179,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 1,
+   "warnings": []
+  },
+  {
+   "exposure": "1119103p",
+   "chip": "ccd01",
+   "filter": "i",
+   "mid_utc": "2009-09-21T10:16:55.481",
+   "mid_mjd_utc": 55095.42841991991,
+   "exptime_s": 450.182,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55095.4258147,
+   "psf_fwhm_arcsec": 0.5752819368512462,
+   "n_gaia_stars_on_chip": 158,
+   "header_wcs_offset_px": [
+    35.29738401121881,
+    -55.437147857255695
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    18.99072772946346,
+    43.371032376617414
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": 0.07753820092329988,
+     "forced_sn": -0.8550706020896355
+    },
+    {
+     "place_of": "1119093",
+     "dt_days": 0.07177222152677132,
+     "forced_sn": -0.5264746206830393
+    },
+    {
+     "place_of": "1119094",
+     "dt_days": 0.06599046944756992,
+     "forced_sn": -0.8721861414372695
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -0.986123523376591,
+     "forced_sn": 0.4830851494726558
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -1.0306103976836312,
+     "forced_sn": -1.5383687063254043
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.991016137181795,
+   "dec_deg": 43.371062790600675,
+   "err_ra_cosdec_arcsec": 0.0345348782857325,
+   "err_dec_arcsec": 0.04446201700751183,
+   "err_centroid_arcsec": [
+    0.013423175133325343,
+    0.010969664714369469
+   ],
+   "err_tie_arcsec": [
+    0.03181943097464872,
+    0.043087555192080566
+   ],
+   "sn": 27.81660817807577,
+   "n_tie_stars": 108,
+   "tie_rms_arcsec": [
+    0.010019935275080105,
+    0.013887421903334338
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.002383399710713353,
+     -0.008632408554376525
+    ],
+    "lin_2.5arcmin": [
+     -0.04490645682488217,
+     -0.0608607267622574
+    ],
+    "cubicish_quad_3.5arcmin": [
+     0.00012292724287556295,
+     -0.0008362795000493861
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.7547396499308042,
+    0.10949033973872702
+   ],
+   "width_ratio": 1.0582037266748079,
+   "mag": 23.012108220401092,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 2,
+   "warnings": []
+  },
+  {
+   "exposure": "1119104p",
+   "chip": "ccd01",
+   "filter": "i",
+   "mid_utc": "2009-09-21T10:25:13.752",
+   "mid_mjd_utc": 55095.43418694306,
+   "exptime_s": 450.186,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55095.4315817,
+   "psf_fwhm_arcsec": 0.566792288441524,
+   "n_gaia_stars_on_chip": 157,
+   "header_wcs_offset_px": [
+    23.687823690035657,
+    -39.10059195750989
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    18.990505548751404,
+    43.37103395228619
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": 0.08330522407050012,
+     "forced_sn": 2.210546591748625
+    },
+    {
+     "place_of": "1119093",
+     "dt_days": 0.07753924467397155,
+     "forced_sn": 0.26678461498238143
+    },
+    {
+     "place_of": "1119094",
+     "dt_days": 0.07175749259477016,
+     "forced_sn": -1.0073512891710321
+    },
+    {
+     "place_of": "1119102",
+     "dt_days": 0.011540617364516947,
+     "forced_sn": 1.2894868958133805
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": -0.9803565002293908,
+     "forced_sn": 1.5081234397647536
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -1.024843374536431,
+     "forced_sn": 1.1250145364621944
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.990793122234496,
+   "dec_deg": 43.37106160125359,
+   "err_ra_cosdec_arcsec": 0.03256749844805963,
+   "err_dec_arcsec": 0.04345430998343385,
+   "err_centroid_arcsec": [
+    0.01000426383244545,
+    0.010372923451538915
+   ],
+   "err_tie_arcsec": [
+    0.030992848535350708,
+    0.04219809847854371
+   ],
+   "sn": 30.162728102579358,
+   "n_tie_stars": 108,
+   "tie_rms_arcsec": [
+    0.010216638052136622,
+    0.013910881550253022
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.0036757713108386747,
+     -0.00855789103582083
+    ],
+    "lin_2.5arcmin": [
+     -0.04373911345476549,
+     -0.05960703413734336
+    ],
+    "cubicish_quad_3.5arcmin": [
+     -0.00019801310581099473,
+     -0.000629639649218916
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.752556504292321,
+    0.09953628262735492
+   ],
+   "width_ratio": 1.0443120092927092,
+   "mag": 22.971020148911357,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 1,
+   "warnings": []
+  },
+  {
+   "exposure": "1119414p",
+   "chip": "ccd18",
+   "filter": "g",
+   "mid_utc": "2009-09-22T09:56:56.553",
+   "mid_mjd_utc": 55096.41454344329,
+   "exptime_s": 45.091,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55096.4142825,
+   "psf_fwhm_arcsec": 0.6777686522833605,
+   "n_gaia_stars_on_chip": 262,
+   "header_wcs_offset_px": [
+    -71.95028031762627,
+    84.96957744296401
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    18.95333442373014,
+    43.37094677854101
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": 1.063661724299891,
+     "forced_sn": 1.3679456006219444
+    },
+    {
+     "place_of": "1119093",
+     "dt_days": 1.0578957449033624,
+     "forced_sn": -0.6548612725480126
+    },
+    {
+     "place_of": "1119094",
+     "dt_days": 1.052113992824161,
+     "forced_sn": -1.1436310880597584
+    },
+    {
+     "place_of": "1119102",
+     "dt_days": 0.9918971175939078,
+     "forced_sn": -2.059236539208018
+    },
+    {
+     "place_of": "1119103",
+     "dt_days": 0.986123523376591,
+     "forced_sn": -0.9952591121179474
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": 0.9803565002293908,
+     "forced_sn": -1.6410908312448005
+    },
+    {
+     "place_of": "1119451",
+     "dt_days": -0.044486874307040125,
+     "forced_sn": -0.7948586476550242
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.953629491322115,
+   "dec_deg": 43.37097294691281,
+   "err_ra_cosdec_arcsec": 0.05082638350799733,
+   "err_dec_arcsec": 0.03020518146082174,
+   "err_centroid_arcsec": [
+    0.02837805531788176,
+    0.0278359443422775
+   ],
+   "err_tie_arcsec": [
+    0.04216642309797294,
+    0.011726601794842298
+   ],
+   "sn": 12.255456172573865,
+   "n_tie_stars": 166,
+   "tie_rms_arcsec": [
+    0.015161623407621505,
+    0.011036083129302982
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.007983874291358346,
+     -0.009005905985759455
+    ],
+    "lin_2.5arcmin": [
+     -0.05957700149271483,
+     0.016185056674089537
+    ],
+    "cubicish_quad_3.5arcmin": [
+     -0.0003764186622425574,
+     0.002572283787571905
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.7721690898734226,
+    0.09420613846771175
+   ],
+   "width_ratio": 0.8831017631231276,
+   "mag": 23.454635487188845,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 1,
+   "warnings": []
+  },
+  {
+   "exposure": "1119451p",
+   "chip": "ccd18",
+   "filter": "i",
+   "mid_utc": "2009-09-22T11:01:00.219",
+   "mid_mjd_utc": 55096.459030317594,
+   "exptime_s": 45.052,
+   "time_source": "header MJD-OBS (start of exposure, UTC) + EXPTIME/2",
+   "header_mjd_obs": 55096.4587696,
+   "psf_fwhm_arcsec": 0.6014829368582303,
+   "n_gaia_stars_on_chip": 251,
+   "header_wcs_offset_px": [
+    -71.69789100776131,
+    91.2515288005834
+   ],
+   "gaia_source": "gea.esac.esa.int TAP, gaiadr3.gaia_source",
+   "pred_radec": [
+    18.951604336829323,
+    43.37093734303296
+   ],
+   "same_place_other_exposures": [
+    {
+     "place_of": "1119092",
+     "dt_days": 1.108148598606931,
+     "forced_sn": 0.005380077320781816
+    },
+    {
+     "place_of": "1119093",
+     "dt_days": 1.1023826192104025,
+     "forced_sn": -0.11845017142493525
+    },
+    {
+     "place_of": "1119094",
+     "dt_days": 1.096600867131201,
+     "forced_sn": 1.4375713766604452
+    },
+    {
+     "place_of": "1119102",
+     "dt_days": 1.0363839919009479,
+     "forced_sn": -1.0306780954517243
+    },
+    {
+     "place_of": "1119103",
+     "dt_days": 1.0306103976836312,
+     "forced_sn": -0.685774688492537
+    },
+    {
+     "place_of": "1119104",
+     "dt_days": 1.024843374536431,
+     "forced_sn": -1.2348535292807186
+    },
+    {
+     "place_of": "1119414",
+     "dt_days": 0.044486874307040125,
+     "forced_sn": -0.6616025169460913
+    }
+   ],
+   "method": "one fixed-width Gaussian",
+   "ra_deg": 18.951895716738388,
+   "dec_deg": 43.370982356836606,
+   "err_ra_cosdec_arcsec": 0.05498732883530716,
+   "err_dec_arcsec": 0.035893764829504834,
+   "err_centroid_arcsec": [
+    0.0371355593649255,
+    0.03442385820912318
+   ],
+   "err_tie_arcsec": [
+    0.04055313259288728,
+    0.01016662872509766
+   ],
+   "sn": 9.240180975021591,
+   "n_tie_stars": 158,
+   "tie_rms_arcsec": [
+    0.006869391479164943,
+    0.0070440145452442815
+   ],
+   "tie_model": "quad_5arcmin",
+   "alt_ties_minus_adopted_arcsec": {
+    "quad_chip": [
+     0.008197314229146367,
+     -0.007855062622752484
+    ],
+    "lin_2.5arcmin": [
+     -0.05725962854322179,
+     0.014195931240124082
+    ],
+    "cubicish_quad_3.5arcmin": [
+     -0.0022916929048183176,
+     -2.5649114832049236e-06
+    ]
+   },
+   "offset_from_prediction_EN_arcsec": [
+    0.7625188272548448,
+    0.16204969311388595
+   ],
+   "width_ratio": 0.9192537868157092,
+   "mag": 22.943200643817658,
+   "mag_note": "Elixir header zero point (PHOT_C + PHOT_K (airmass-1)) with a Gaussian flux: rough, likely 0.1-0.3 mag too faint",
+   "gaia_within_1p5_arcsec": 0,
+   "n_sources_sn5_in_region": 1,
+   "warnings": []
+  }
+ ],
+ "not_measured": [
+  {
+   "obs": "1038244",
+   "filter": "g",
+   "mid_utc": "2008-10-24T06:25:50.407",
+   "result": "predicted place is 185 px (34 arcsec) outside the chip ccd27; no decision"
+  },
+  {
+   "obs": "1038247",
+   "filter": "g",
+   "mid_utc": "2008-10-24T06:50:46.094",
+   "result": "predicted place is 260 px (48 arcsec) outside the chip ccd27; no decision"
+  }
+ ]
+}
