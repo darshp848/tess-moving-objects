@@ -21,4 +21,4 @@ for ts in ('2010-01-20', '2014-01-20', '2017-01-20', '2019-01-20', '2025-01-28',
     jj = Time(ts + 'T00:00:00').tdb.jd; ob = (known.eph()[0, 3].compute(jj) + known.eph()[3, 399].compute(jj)) / known.AU; u, dl, rr = O.seen(jj, ob); a_, d_ = known.unit2sky(u); print(ts, 'geocentre RA %.5f Dec %.5f' % (a_[0], d_[0]), 'sd arcsec %.2f %.2f' % (a_.std() * np.cos(np.radians(d_[0])) * 3600, d_.std() * 3600), 'r %.2f delta %.2f' % (rr[0], dl[0]))
 P = {**S, **{k_: q[k_] for k_ in ('jd', 'bary', 'el', 'delta')}}
 P['Rsun'] = .984
-for s in (34, 61, 88): print('sector', s, [{k_: v[k_] for k_ in ('sector', 'cam', 'ccd', 'frac', 'x', 'y')} for v in orbit.predict(P, [s], log=None)], flush=True)
+for s in map(int, sys.argv[3:] or (34, 61, 88)): print('sector', s, [{k_: v[k_] for k_ in ('sector', 'cam', 'ccd', 'frac', 'x', 'y')} for v in orbit.predict(P, [s], log=None)], flush=True)

@@ -1,0 +1,44 @@
+[
+{
+"mode": "fast",
+"dir": "fwd",
+"x": 220.1,
+"y": 582.0,
+"vx": 9.3,
+"vy": -0.21,
+"z": 8.14,
+"known": [],
+"e_sn": 9.68,
+"e_local": 9.36,
+"quarters_raw": [
+7.62,
+5.44,
+5.2,
+8.38
+],
+"flux": 0.57,
+"opposite": 2.74,
+"supported": true
+},
+{
+"mode": "fast",
+"dir": "fwd",
+"x": 1377.3,
+"y": 303.2,
+"vx": 14.44,
+"vy": 0.94,
+"z": 7.78,
+"known": [],
+"e_sn": 3.94,
+"e_local": 3.22,
+"quarters_raw": [
+3.41,
+2.5,
+2.88,
+1.4
+],
+"flux": 0.216,
+"opposite": 3.16,
+"supported": false
+}
+]

@@ -1,6 +1,6 @@
 # STATUS, worker E (24 Dec 2026)
 
-Updated 13:38 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
+Updated 13:45 UTC. Running part C, last to first in each group, on commit 35ee0c5 (`search/` unchanged). Check field S19 1-2 equalled the lead's result.
 
 ## Notes
 - 0013_1_3 and 0007_1_4 failed on the first try at 10:57 and 11:00: my own vetting ran beside them and the machine ran out of memory. Not a fault of the pipeline. Both are run again with the same command.
@@ -59,8 +59,8 @@ One sector each: these are peaks, nothing more. Tool D includes 3,152 recently r
 | 0007_1_4 | slow | 335.8 | 1813.4 | 1503.89 | 3.52 | 0.19 | 38.0 | 11.3 | WEAK 2016 CG438, WEAK 2025 XA26, WEAK 2026 EN123 | 7.8 yes |
 | 0007_1_4 | slow | 783.8 | 1741.8 | 1503.89 | 3.34 | 0.24 | 41.1 | 8.4 | WEAK 2025 XA26, WEAK 2026 EO130, WEAK 2015 BQ646 | 6.0 no |
 | 0007_1_4 | slow | 183.9 | 1537.5 | 1503.89 | 3.91 | -0.03 | 37.3 | 7.6 | WEAK 2015 VY227, WEAK 2017 BO239, WEAK 2026 AY33 | 4.7 no |
-| 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | not run |
-| 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | not run |
+| 0011_1_3 | fast | 220.1 | 582.0 | 1610.34 | 9.30 | -0.21 | 13.3 | 8.1 | nothing | 9.7 yes |
+| 0011_1_3 | fast | 1377.3 | 303.2 | 1610.34 | 14.44 | 0.94 | 10.5 | 7.8 | nothing | 3.9 no |
 | 0020_1_4 | fast | 2037.6 | 731.5 | 1855.67 | -16.28 | 3.04 | 12.2 | 12.6 | CROSS (87) Sylvia | not run |
 | 0020_1_4 | fast | 1546.8 | 200.2 | 1855.67 | -14.39 | 1.20 | 9.2 | 9.5 | CROSS (363) Padua | not run |
 | 0020_1_4 | fast | 1768.9 | 50.5 | 1855.67 | -8.39 | -0.48 | 16.8 | 7.9 | MATCH C/2005 L3 (McNaught) | not run |
