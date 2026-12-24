@@ -27,3 +27,9 @@ T1. Early-only orbit: six state corrections maximising the stack S/N of images b
   and the seasons their STATUS names: December 2019 (failed for them), December 2022, December 2023.
 T-depth. The same code on peak 4 (r 22.25, 3.6"/h) gave S/N 26.0 held out; that object is not in any catalogue, so if
   time allows a catalogued Centaur or TNO of r 22 to 22.5 at JPL places is run as well. If not, I say so.
+
+2026-12-24 14:38:40 UTC. CHANGE forced by the archive, before any pixel was stacked: IRSA answers about one cutout in 10 s today
+(half of the connections are reset). All images cannot be fetched before the deadline (16:40). So: images are fetched in
+order of listed depth, deepest first (a property of the list, not of the pixels), the on-track set first; the T1 fit and
+test use whatever has arrived at 15:30 UTC; the year-shifted sets are fetched after that, deepest first, and tested with
+what has arrived at 16:10. The number of images used is reported. Nothing else changes.

@@ -27,7 +27,7 @@ def tess(jd0, jd1):
     t = get('https://ssd.jpl.nasa.gov/api/horizons.api', params=q).text; a = np.array([[float(c) for c in (l.split(',')[0], *l.split(',')[2:5])] for l in t.split('$$SOE')[1].split('$$EOE')[0].strip().split('\n')])
     from scipy.interpolate import CubicSpline; return CubicSpline(a[:, 0], a[:, 1:])
 out = {}
-for sec, cam, ccd, days, peak, tsc in ((19, 1, 2, [(2019, d) for d in (333, 339, 345, 351, 356)], (848., 803.), 1828.6201), (59, 1, 1, [(2022, d) for d in (332, 338, 344, 350, 356)], (622., 2007.), None), (73, 1, 4, [(2023, 343), (2023, 349), (2023, 355), (2023, 361), (2024, 2)], (418., 1790.), None)):
+for sec, cam, ccd, days, peak, tsc in ((19, 1, 2, [(2019, d) for d in (333, 339, 345, 351, 356)], (848.312, 803.179), 1828.6201), (59, 1, 1, [(2022, d) for d in (332, 338, 344, 350, 356)], (621.7, 2007.0), None), (73, 1, 4, [(2023, 343), (2023, 349), (2023, 355), (2023, 361), (2024, 2)], (417.7, 1790.3), None)):
     rows = []; T = None
     for yr, doy in days:
         try: K = frames(sec, yr, doy, cam, ccd)

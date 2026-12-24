@@ -20,7 +20,7 @@ def get(url, **kw):
             if r.status_code == 200: return r.content
             if r.status_code in (400, 404): return None
         except requests.RequestException: pass
-        time.sleep(2 + 3 * i)
+        time.sleep(1 + i)
     return None
 
 
@@ -62,9 +62,9 @@ while True:
     try: L = json.load(open(W + 'list.json'))
     except ValueError: time.sleep(2); continue
     todo = [x for x in L if x['filt'] in ('zg', 'zr') and x['infobits'] < 2**25 and x['maglim'] >= 19.5 and x['set'] + '_' + x['name'] not in done]
-    todo.sort(key=lambda x: (x['set'] != 'on', x['obsjd']))
+    todo.sort(key=lambda x: (x['set'] != 'on', -x['maglim']))        # deepest first: the archive is slow today (see rules.txt)
     t0 = time.time(); c = {}
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(int(os.environ.get('DL_THREADS', 3))) as ex:
         for i, (key, st) in enumerate(ex.map(one, todo)):
             done.add(key); c[st] = c.get(st, 0) + 1
             if i % 50 == 0: print(time.strftime('%H:%M:%S'), i, len(todo), c, flush=True)

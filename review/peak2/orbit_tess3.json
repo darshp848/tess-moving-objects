@@ -1,0 +1,12 @@
+{
+ "source": "origin/methods:METHODS.md, entry 13:05 UTC \"peak 2 is a track in three sectors\": three-sector TESS orbit (S19, S73, S59), rounded as printed there",
+ "state": [
+  5.5095616,
+  13.1063999,
+  14.8899645,
+  -0.00379379,
+  0.00138121,
+  -0.00134163
+ ],
+ "epoch_jd_tdb": 2458828.38626
+}
