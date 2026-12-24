@@ -55,6 +55,9 @@ A peak in one sector stays "a peak". It becomes a "linked candidate" only with a
 Peak 1 = S19 1-1 (1840, 1507). Peak 2 = S19 1-2 (848, 803). Predictions from their orbit samples:
 - Peak 2: Sector 73 1-4 (74% of the allowed orbits) and Sector 59 1-1 (58%), expected S/N about 7 to 8.
 - Peak 1: Sector 48 1-3 (85 to 90%), expected S/N about 4.5. A miss there says nothing.
+- Peak 3 = S23 1-2 (729, 253), slow. Written 10:30 UTC before loading: **S50 1-2**, 91% of allowed orbits, box x 1097 to 2021, y 138 to 227 (95%), 979 x 42 px along a narrow band, speed 3.6 to 4.2 px/day, expected z about 10.
+- Peak 4 = S19 1-4 (72, 1900), slow. Written 10:30 UTC before loading: **S59 1-4**, 92%, box x 106 to 1615, y 1546 to 1614, 1817 x 61 px, speed 3.6 to 4.2 px/day, expected z about 9.5. Then S73 1-3 (77%), x 110 to 2021, y 1520 to 1675.
+- For peaks 3 and 4 the slow search is used. Match: a forward peak with z >= 6.5 after cuts inside the box widened by 15 px on each side and with a speed within 0.5 px/day of the range given. Then the joint orbit fit decides.
 Rule: the standard search runs on the whole CCD. All forward peaks with z >= 6.5 after cuts that lie in the region holding the central 99% of allowed orbits (position, and speed within 0.5 px/day of an allowed orbit there) go to a joint orbit fit of both sectors. The chance rate is measured with the reversed peaks of the same CCD and with forward peaks moved by 100 to 400 px. The result is a "linked candidate" only if the joint fit is acceptable (probability over 0.001, bound, flux ratio within a factor 1.6 of the prediction) and fewer than 0.05 chance links are expected.
 
 ## Slow range, 1 to 6 px/day
