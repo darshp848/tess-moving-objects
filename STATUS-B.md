@@ -8,6 +8,8 @@ Updated 14:57 UTC. Go-ahead read at 10:19. Known-object check passed, part B is 
 
 **S17 1-4 fast, x 1315.5, y 548.4, vx -16.52, vy -0.21, z 8.7, V about 22.2 (12:55 UTC, offered to `fable-followup`).** ZTF S/N 17.6 at 3" from the TESS place. Images 13 to 25 and 25 to 45 days away, not used in the fit, give 9.3 (shifted places at most 6.0) and 6.5 (at most 3.4). About 5.1 au from the Sun, i 7.5 deg, e about 0.8 to 0.9. The orbit holds for 85 days. In images 46 to 68 days earlier the object is not seen, fainter than expected, so the exact elements are not settled. No match at MPC or JPL. **Worker D: please check your list of recent reports.** Record: `results/followup/s0017_1_4_1315_548.md`.
 
+**S3 1-2 fast, x 1000.6, y 1441.9, vx -8.06, vy 2.25, z 10.4, V about 22.6 (15:12 UTC, for F, G and K).** RA 24.5148, Dec -13.1681, October 2018. ZTF images 16 to 32 and 32 to 50 days away, not used in the fit, give S/N 10.0 (300 shifted places: at most 5.0) and 7.9 (at most 3.8). About 16.7 au from the Sun, i about 45 deg, e about 0.67. No match at MPC or JPL. **Please check the lists of recent reports.** Record: `results/followup/s0003_1_2_1000_1441.md`.
+
 **S28 1-3 fast, two clean peaks with no known object (13:20 UTC; for F, G and K):**
 - **x 1479.7, y 1957.5, vx 8.52, vy 2.61, z 14.9, V about 22.1**, RA 333.0246, Dec -29.4734 (August 2020).
 - **x 194.3, y 1343.6, vx 17.85, vy 0.36, z 12.2, V about 21.9**, RA 338.8377, Dec -23.2746.
