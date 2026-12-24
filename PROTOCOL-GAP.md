@@ -33,3 +33,6 @@ Written while the shuffled copies run. No real forward search of a joined field 
 ## Entry of 16:31 UTC, 24 December 2026: line for the pilot, before its real search
 10 shuffled copies per sector: 43 crossing peaks with z 6.5 or more in 20 copies, the strongest 7.54, none at 7.75 or more. Expected false tracks at z 8.0 in both sectors together: 0 by count, 0.019 by the exponential fit. **The line stays at z 8.0, 3.0 on each chip.** No false peak in 10 copies of the pilot alone only says fewer than 0.3 (95%); the 0.019 rests on the fit.
 Injections (800): V 20 to 21.5 found 84.9% joined, 25.9% by the survey's rule.
+
+## Entry of 16:36 UTC, 24 December 2026: two more boundaries
+The pilot's real search is done (nothing at the line). There is time for S4 and S17, chips 3 and 4, after the seven named above, same rules. Their images are not loaded yet. The false-alarm sum then covers nine added boundaries.
