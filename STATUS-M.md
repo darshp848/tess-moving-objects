@@ -1,6 +1,6 @@
 # STATUS, survey worker M
 
-Updated 17:52 UTC, 24 December 2026. S95 1-2 (second epoch) is running
+Updated 18:00 UTC, 24 December 2026. Last field: s0095_1_2 (second epoch), done.
 
 ## The main points (17:52 UTC); details below, each with its doubts
 - **Pair A = A24:** in three TESS sectors (S1, S28, S69) and in DECam images of several nights from 2014 to 2020, most of them predicted before the look; 18.4 au in 2018, a 22.21. One night (8 November 2018) failed the first form of the rule. Still being measured: `results/followup/m_pairA_rules.txt`.
