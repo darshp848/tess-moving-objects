@@ -62,7 +62,10 @@ def order(par, h=.14):
 
 def stack(F, x0, y0, par, tile, sign, dmin, wt):
     """Best grid track per pixel. The map holds only values over FLOOR; everything else stays 0."""
-    o = order(par); p = plan(F, tile, par[o], sign); wt = np.ascontiguousarray(wt[o]); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
+    from . import fast
+    if fast.on('search'): o, p = fast.plan(F, tile, par, sign)
+    else: o = order(par); p = plan(F, tile, par[o], sign)
+    wt = np.ascontiguousarray(wt[o]); best = np.zeros((SIDE, SIDE), 'f4'); idx = np.full((SIDE, SIDE), -1, 'i4'); bd = np.zeros((SIDE, SIDE), 'f4')
     r = L.search2(ptr(F.N), ptr(F.D), F.N.shape[1], len(F.tb) - 1, ptr(F.tb), len(p['l1seg']), *[ptr(p[k]) for k in ('l1seg', 'ds', 'dsoff')],
                   x0, y0, SIDE, len(par), ptr(p['e2']), ptr(p['ex']), clean.UN, clean.UD, dmin, ptr(wt), FLOOR - 1e-3, ptr(best), ptr(idx), ptr(bd), None)
     assert r == 0; idx[idx >= 0] = o[idx[idx >= 0]]
@@ -119,13 +122,17 @@ FLOOR, CAP = 6.0, 250     # every local grid peak above FLOOR is refined, CAP is
 
 
 def one_tile(F, x0, y0, sign, par, T, ng, top):
+    from . import fast
+    noise, ref = globals()['noise'], None
+    if fast.on('search'): noise = fast.noise
     _, _, _, b = noise(F, T, par, sign, x0, y0, 0., 1600, 5); dmin = float(.25 * np.percentile(b.sum(1), 90))
     m, sd, n, _ = noise(F, T, par, sign, x0, y0, dmin); wt = np.ascontiguousarray(1 / sd(np.hypot(par[:, 3], par[:, 4])), 'f4')
     Z, idx, bd = stack(F, x0, y0, par, T, sign, dmin, wt)
     pk = (Z == maximum_filter(Z, 9)) & (idx >= 0) & (Z >= FLOOR); yy, xx = np.where(pk); o = np.argsort(-Z[yy, xx]); npk = len(o); o = o[:top]
     hits = []; nout = 0
-    for k in o:
-        p = par[idx[yy[k], xx[k]]]; (x, y, dl, va, vb), s, (a, b) = refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
+    if fast.on('search'): ref = fast.refine(F, T, par[idx[yy[o], xx[o]]], sign, np.c_[x0 + xx[o], y0 + yy[o]])
+    for i, k in enumerate(o):
+        p = par[idx[yy[k], xx[k]]]; (x, y, dl, va, vb), s, (a, b) = ref[i] if ref else refine(F, T, p, sign, (x0 + xx[k], y0 + yy[k]), F.cfg['dv'])
         X, Y = T.paths(np.array([dl]), np.array([va]), np.array([vb])); q = np.c_[sign * X[0] + x, sign * Y[0] + y]; v = geom.linear(F.t, q, F.tref); u = float(sd(np.hypot(*v)))
         z = (s - m) / u; rh = np.linalg.norm(T.R0 + dl * T.n); sp = np.hypot(*v); lo, hi = F.cfg['rate']
         if z < 5.5: continue
@@ -145,7 +152,7 @@ def init(d, mode, tag):
 
 
 def job(a):
-    x0, y0, signs, top = a; F = W['F']; T = F.tile(x0, y0); par, ng = geom.tracks(T, F.cfg)
+    x0, y0, signs, top = a; F = W['F']; T = F.tile(x0, y0); from . import fast; par, ng = (fast if fast.on('search') else geom).tracks(T, F.cfg)
     return f'{x0}_{y0}', {s: one_tile(F, x0, y0, s, par, T, ng, top) for s in signs}
 
 

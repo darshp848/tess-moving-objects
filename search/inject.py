@@ -11,10 +11,11 @@ VT = 0.65   # V - Tmag used in the literature for these objects (Han 2026, Walto
 ZP = 20.44
 
 
-def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='cube_inj.npy', backward=False, delta=None):
+def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='cube_inj.npy', backward=False, delta=None, stamps=False):
+    """stamps: do not write a cube, return (objects, {bin: [(x, y, stamp)]})."""
     d = Path(d); meta = json.load(open(d / 'meta.json')); w = get_wcs(meta); cfg = geom.RANGES[mode]; r = np.random.default_rng(seed)
     b = meta['bins']; t = np.array([q['btjd'] for q in b]); ib = [q['bin'] for q in b]; tref = (t[0] + t[-1]) / 2; obs = geom.observer(t)
-    shutil.copyfile(d / src, d / dst); C = np.lib.format.open_memmap(d / dst, mode='r+'); out = []
+    out = []
     sub = (np.arange(3) - 1) / 3 * meta['hours'] / 24; ts = (t[:, None] + sub).ravel(); Rs = obs(ts); add = {}
     while len(out) < n:
         x, y = r.uniform(5, 2042, 2); T = geom.Tile(w, x, y, t, obs, tref); dl = np.exp(r.uniform(*np.log(delta or cfg['delta']))); rh = np.linalg.norm(T.R0 + dl * T.n)
@@ -30,6 +31,8 @@ def run(d, mode='fast', n=400, seed=1, mags=(18.5, 22.5), src='cube.npy', dst='c
             if not (5 <= cx < 2043 and 5 <= cy < 2043): continue
             add.setdefault(ib[i], []).append((cx, cy, (fl * K[i]).astype('f4'))); on += 1
         out.append(dict(x=x, y=y, va=float(va), vb=float(vb), vr=float(vr), vx=float(v[0]), vy=float(v[1]), rate=sp, delta=dl, r=float(rh), V=V, frac=on / len(t), lat=T.lat))
+    if stamps: json.dump(out, open(d / f'inj_{mode}.json', 'w')); return out, add
+    shutil.copyfile(d / src, d / dst); C = np.lib.format.open_memmap(d / dst, mode='r+')
     for i, L in add.items():
         z = np.array(C[i], 'f4')
         for cx, cy, k in L: z[cy - 5:cy + 6, cx - 5:cx + 6] += k

@@ -116,13 +116,16 @@ def main(sec, cam, ccd, hours=1.0):
     grp = np.floor((T - T[0]) / (hours / 24) + 0.25).astype(int)
     bins = [np.where(grp == g)[0] for g in np.unique(grp)]
     np.lib.format.open_memmap(d / 'cube.tmp.npy', mode='w+', dtype='f2', shape=(len(bins), 2048, 2048)).flush()
-    from multiprocessing import get_context
-    from concurrent.futures import ProcessPoolExecutor, as_completed
-    out = [None] * len(bins); done = 0; W = 4                     # 4 processes with 2 connections each
-    with ProcessPoolExecutor(W, mp_context=get_context('spawn')) as p:
-        for i, f in enumerate(as_completed([p.submit(chunk, str(d), [(b, [keys[j] for j in bins[b]]) for b in range(c, min(c + 6, len(bins)))]) for c in range(0, len(bins), 6)])):
-            for b, o, k in f.result(): out[b] = o; done += k
-            if i % 8 == 0: print(f'{time.time()-t0:.0f}s frames {done}/{n}', flush=True)
+    from . import fast
+    if fast.on('load'): out = fast.fill(d, ref, bins, keys, t0)
+    else:
+        from multiprocessing import get_context
+        from concurrent.futures import ProcessPoolExecutor, as_completed
+        out = [None] * len(bins); done = 0; W = 4                     # 4 processes with 2 connections each
+        with ProcessPoolExecutor(W, mp_context=get_context('spawn')) as p:
+            for i, f in enumerate(as_completed([p.submit(chunk, str(d), [(b, [keys[j] for j in bins[b]]) for b in range(c, min(c + 6, len(bins)))]) for c in range(0, len(bins), 6)])):
+                for b, o, k in f.result(): out[b] = o; done += k
+                if i % 8 == 0: print(f'{time.time()-t0:.0f}s frames {done}/{n}', flush=True)
     (d / 'cube.tmp.npy').rename(d / 'cube.npy')
     json.dump(dict(sector=sec, cam=cam, ccd=ccd, hours=hours, frames=n, seconds=time.time() - t0,
                    bins=[o for o in out if o], wcs=wcs.tostring(sep='\n')), open(d / 'meta.json', 'w'))

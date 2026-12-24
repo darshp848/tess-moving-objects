@@ -9,10 +9,12 @@ from .clib import direct
 
 
 def run(d, mode='fast', rows=(512, 1408), nin=700, V=20.5, seed=7, procs=2):
-    d = Path(d); meta = json.load(open(d / 'meta.json')); inj = inject.run(d, mode, nin, seed=seed, mags=(V, V + 1e-3)); bins = clean.groups(meta, clean.CFG[mode]['hours']); b = meta['bins']
+    d = Path(d); meta = json.load(open(d / 'meta.json')); from . import fast; quick = fast.on('depth'); inj = inject.run(d, mode, nin, seed=seed, mags=(V, V + 1e-3), stamps=quick); inj, add = inj if quick else (inj, None); bins = clean.groups(meta, clean.CFG[mode]['hours']); b = meta['bins']
     for q in 'ND': np.lib.format.open_memmap(d / f'{q}_{mode}_dep.npy', mode='w+', dtype='i1', shape=(len(bins), 2048, 2048))
     np.lib.format.open_memmap(d / f'norm_{mode}_dep.npy', mode='w+', dtype='f4', shape=(16, 16))
-    with ProcessPoolExecutor(procs) as p: list(p.map(clean.work, [(str(d), y, mode, '_dep', bins, 'cube_inj.npy') for y in rows]))
+    if quick: fast.depth_clean(d, mode, add, rows, bins)
+    else:
+      with ProcessPoolExecutor(procs) as p: list(p.map(clean.work, [(str(d), y, mode, '_dep', bins, 'cube_inj.npy') for y in rows]))
     F = Field(d, mode, '_dep'); r = np.random.default_rng(3); out = []; n0 = []; tr = (b[0]['btjd'] + b[-1]['btjd']) / 2
     for o in inj:
         T = geom.Tile(F.w, o['x'], o['y'], F.t, F.obs, tr); q = T.path(o['delta'], o['va'], o['vb'], vr=o['vr']) + [o['x'], o['y']]
@@ -28,7 +30,7 @@ def run(d, mode='fast', rows=(512, 1408), nin=700, V=20.5, seed=7, procs=2):
     res = dict(V=V, n=len(A), noise=float(sd), sn=np.percentile(A[:, 1], [10, 25, 50, 75, 90]).round(2).tolist(),
                by_rate=[[round(float(a), 1), round(float(c), 1), round(float(np.median(A[(A[:, 0] >= a) & (A[:, 0] < c), 1])), 2)] for a, c in zip(e, e[1:]) if ((A[:, 0] >= a) & (A[:, 0] < c)).any()],
                all=A.round(2).tolist())
-    for f in [f'N_{mode}_dep.npy', f'D_{mode}_dep.npy', f'norm_{mode}_dep.npy', 'cube_inj.npy']: (d / f).unlink()
+    for f in [f'N_{mode}_dep.npy', f'D_{mode}_dep.npy', f'norm_{mode}_dep.npy', 'cube_inj.npy']: (d / f).unlink(missing_ok=quick)
     return res
 
 

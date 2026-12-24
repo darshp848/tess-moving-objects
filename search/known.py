@@ -502,6 +502,8 @@ def build(sector, cam, ccd, use_horizons=True, log=print):
 
 def load_known(sector, cam, ccd, **k):
     f = OUT / f's{sector:04}_c{cam}_ccd{ccd}.json'
+    from . import fast
+    if fast.on('report') and f.exists(): return fast.known_list(str(f), f.stat().st_mtime_ns)
     return json.loads(f.read_text()) if f.exists() else build(sector, cam, ccd, **k)
 
 

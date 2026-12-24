@@ -121,8 +121,9 @@ def run(d, mode='fast', src='cube.npy', procs=4, tag=''):
     np.lib.format.open_memmap(d / f'norm_{mode}{tag}.npy', mode='w+', dtype='f4', shape=(16, 16))
     prf.raw(meta['sector'], meta['cam'], meta['ccd']); print('known asteroids masked:', len(asteroids(meta)), flush=True)
     jobs = [(str(d), y, mode, tag, bins, src) for y in range(0, 2048, BLK)]
+    from . import fast
     with ProcessPoolExecutor(procs) as p:
-        for k, y in enumerate(p.map(work, jobs)): print(f'clean {mode} row {y} {time.time()-t0:.0f}s', flush=True)
+        for k, y in enumerate(p.map(fast.work if fast.on('clean') else work, jobs)): print(f'clean {mode} row {y} {time.time()-t0:.0f}s', flush=True)
     b = meta['bins']; t = [float(np.mean([b[i]['btjd'] for i in g])) for g in bins]
     json.dump(t, open(d / f't_{mode}.json', 'w'))
 
