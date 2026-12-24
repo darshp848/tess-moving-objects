@@ -28,3 +28,33 @@ STAGE 1, predicted places (UTC middle of exposure; orbit results/archive/s17_orb
 2018-10-15 01:52:32 W84 RA 8.33874 Dec +22.37060  1 sigma 32.36 x 10.01" PA 68  motion -4.53 E -3.20 N "/h
 2018-11-11 04:24:26 W84 RA 7.57956 Dec +21.74720  1 sigma 32.90 x 8.37" PA 68  motion -3.18 E -3.58 N "/h
 Images: c4d_180902_060017 z 80 s, c4d_180902_061924 z 80 s, c4d_181007_022437 g 116 s, c4d_181013_022856 z 210 s, c4d_181013_032906 r 112 s, c4d_181015_015027 z 250 s, c4d_181111_042316 z 139 s.
+
+STAGE 1 RESULT, 12:57:09 UTC: PASS. Three images on three nights hold a star-like source, absent on other nights, and one orbit fits them with the ZTF arc (chi2 1.5 for 6 numbers, prior 3.7 for 6).
+  2018-09-02 06:20 z  S/N 13.9  z 21.5  (E -38.5 N -10.8 from the predicted place, chi2 1.9), others at most 1.2 of 9 images; shifted places that pass 27/50
+  2018-10-13 03:30 r  S/N 15.9            (E -39.8 N -11.9, chi2 1.8), others at most 2.1 of 12;  shifted places 8/50
+  2018-10-15 01:52 z  S/N 10.8  z 21.4  (E -39.8 N -11.9, chi2 1.8), others at most 1.5 of 11;  shifted places 40/50
+  The ellipse is large, so shifted places often hold some transient. What counts is that one orbit takes all three to 0.1 arcsec; the only other choice of the inner peaks gives chi2 124,164.
+  Not on a chip: 2018-10-07 g, 2018-10-13 02:30 z, 2018-11-11 z. 2018-09-02 06:00 z: covered, no transient in the ellipse; looked at again below with the better place.
+
+STAGE 2, predicted places from results/archive/s17_orbit1.json (stage 1 orbit). Pushed before any of these places is looked at. Same rule.
+2018-09-02 06:00:57 W84 RA 9.67957 Dec +23.04592  1 sigma 0.10 x 0.08" PA 58  motion -3.80 E -1.34 N "/h
+2018-10-13 02:30:41 W84 RA 8.39045 Dec +22.40919  1 sigma 0.07 x 0.06" PA 51  motion -4.58 E -3.15 N "/h
+2018-10-07 02:25:35 W84 RA 8.58743 Dec +22.53185  1 sigma 0.06 x 0.06" PA 177  motion -4.67 E -2.95 N "/h
+2018-11-11 04:24:26 W84 RA 7.56767 Dec +21.74354  1 sigma 0.13 x 0.10" PA 71  motion -3.18 E -3.58 N "/h
+2017-07-26 08:48 W84 RA 6.38897 Dec +23.86627  1 sigma 2.14 x 0.40" PA 113  motion -1.26 E +0.72 N "/h
+2017-09-17 05:39 W84 RA 5.17999 Dec +23.59167  1 sigma 2.33 x 0.37" PA 106  motion -4.59 E -2.27 N "/h
+2017-09-21 05:34 W84 RA 5.04817 Dec +23.52855  1 sigma 2.35 x 0.36" PA 105  motion -4.66 E -2.48 N "/h
+2017-09-22 05:46 W84 RA 5.01461 Dec +23.51179  1 sigma 2.35 x 0.36" PA 105  motion -4.67 E -2.53 N "/h
+2018-01-15 06:14 568 RA 3.69712 Dec +21.16253  1 sigma 1.94 x 0.28" PA 81  motion +3.52 E -1.45 N "/h
+2018-07-19 12:38 568 RA 10.34665 Dec +23.08765  1 sigma 0.16 x 0.13" PA 66  motion -0.19 E +1.03 N "/h
+2018-08-11 13:17 568 RA 10.15070 Dec +23.15494  1 sigma 0.14 x 0.11" PA 58  motion -2.29 E -0.16 N "/h
+2016-11-01 07:52 568 RA 359.58639 Dec +23.22124  1 sigma 7.56 x 0.69" PA 95  motion -3.27 E -3.88 N "/h
+2014-08-13 07:46 W84 RA 353.27849 Dec +25.56644  1 sigma 24.48 x 1.45" PA 99  motion -3.74 E -0.47 N "/h
+2020-10-23 08:12 568 RA 15.71804 Dec +20.59136  1 sigma 2.35 x 0.68" PA 107  motion -4.49 E -3.06 N "/h
+2023-10-25 03:13 W84 RA 26.09291 Dec +17.84270  1 sigma 20.73 x 1.58" PA 108  motion -4.59 E -2.63 N "/h
+2024-09-08 08:20 W84 RA 30.52627 Dec +17.51136  1 sigma 30.64 x 1.81" PA 106  motion -2.77 E -1.45 N "/h
+2024-11-09 02:26 W84 RA 28.79793 Dec +16.60799  1 sigma 29.62 x 1.86" PA 110  motion -4.34 E -2.57 N "/h
+2009-10-18 03:57 645 RA 327.64252 Dec +24.28311  1 sigma 120.94 x 3.14" PA 85  motion -1.63 E -4.57 N "/h
+2009-11-10 01:18 645 RA 327.59072 Dec +23.59909  1 sigma 118.86 x 3.09" PA 84  motion +0.87 E -4.28 N "/h
+2006-05-27 08:45 645 RA 316.92654 Dec +23.39084  1 sigma 196.03 x 4.04" PA 81  motion -0.67 E +3.92 N "/h
+  Order: 2017 first, then a refit, then 2020, 2016, 2023-24, 2014, then SDSS 2009 and 2006. Before each later step the narrower places from the refit are pushed.
