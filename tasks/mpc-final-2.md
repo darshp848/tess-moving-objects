@@ -2,7 +2,7 @@
 
 Written 25 December 2026. Work on branch `mpc-final-2`, push there only. **You send nothing to anyone.**
 
-Seven objects went to the Minor Planet Center on 24 December after the check in `tasks/mpc-final.md`. A11 and A14 were held back, because their early and late positions were hardly tied together. Two searches (branch `link-1`, and `assistant/reviews-by-gpt/cloud-link-a11-a14.md`) and a second measurement (branch `second-1`) have since found them in other years. The new files are on branch `report-2` in `assistant/report/mpc-final/`: `TMOA11.psv` now, `TMOA14.psv` as soon as the file `READY-A14` stands beside it. The version of these two files on `main` is old. How the new positions were accepted: `report-2/HOW.md` on the same branch.
+Seven objects went to the Minor Planet Center on 24 December after the check in `tasks/mpc-final.md`. A11 and A14 were held back, because their early and late positions were hardly tied together. Two searches (branch `link-1`, and one of GPT-6.3 Astra, whose report is held back until `second-1` is done) have since found them in other years. A second, blind measurement (branch `second-1`) is still running; do not wait for it, it is compared separately. The new files are on branch `report-2` in `assistant/report/mpc-final/`: `TMOA11.psv` now, `TMOA14.psv` as soon as the file `READY-A14` stands beside it. The version of these two files on `main` is old. How the new positions were accepted: `report-2/HOW.md` on the same branch.
 
 ## The work
 Do for these two files what `tasks/mpc-final.md` asks, with the programs and the fixed pass rules of branch `mpc-final`. In short:

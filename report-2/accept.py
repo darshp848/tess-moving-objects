@@ -1,4 +1,4 @@
-"""New positions of A11 and A14: which ones do BOTH systems accept? Rule written 25 December 2026, 00:22 UTC, before the session second-1 had measured anything:
+"""New positions of A11 and A14: which ones do BOTH systems accept? Rule written 25 December 2026, about 00:20 UTC, after the places of GPT and of link-1 had been compared and before any result of second-1 was public:
  - GPT (astra_mpc/link_positions.json) and a Claude session (branch second-1, else link-1) each give S/N 5 or more in that single image;
  - the two places differ by at most 0.15 arcsec per axis and at most 3 times the combined error;
  - the two times agree within 1 s once both are in UTC (Pan-STARRS warp times are TAI: 35 s in 2012 to 2014, 34 s before July 2012);
