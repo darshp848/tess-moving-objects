@@ -5,6 +5,47 @@
   "note": "Do not report. No astronomer has checked this. Nothing was sent to anyone. Place: second program; error: the larger of the two.",
   "positions": [
    {
+    "image": "sdss-1659-2-158-r",
+    "stn": "645",
+    "utc_mid": "2000-09-03T05:49:39.296Z",
+    "ra_deg": 328.6858762,
+    "dec_deg": -8.5431503,
+    "rms_ra": 0.089,
+    "rms_dec": 0.08,
+    "sn": [
+     7.6,
+     7.61
+    ],
+    "mag": 22.26,
+    "mag_gaia_scale": 22.24,
+    "band": "r",
+    "exptime_s": 53.9,
+    "telescope": "SDSS 2.5 m, imaging camera",
+    "program": "SDSS",
+    "second_minus_first_arcsec": [
+     -0.012,
+     -0.001
+    ],
+    "first": {
+     "ra": 328.6858796,
+     "dec": -8.5431499,
+     "rms": [
+      0.08,
+      0.08
+     ]
+    },
+    "width_ratio": [
+     1.13,
+     1.09
+    ],
+    "axis_ratio": [
+     1.43,
+     1.49
+    ],
+    "two_programs_agree": true,
+    "note": "new year, place written before; 1 of 1,000 moved regions"
+   },
+   {
     "image": "cfht-602494",
     "stn": "T14",
     "utc_mid": "2001-09-11T09:33:26.050Z",
@@ -44,6 +85,47 @@
     ],
     "two_programs_agree": true,
     "note": "new year, place written before; test passed (1 of 1,000 moved regions)"
+   },
+   {
+    "image": "sdss-2576-5-52-r",
+    "stn": "645",
+    "utc_mid": "2001-09-19T06:01:31.964Z",
+    "ra_deg": 329.2276249,
+    "dec_deg": -7.6197793,
+    "rms_ra": 0.099,
+    "rms_dec": 0.099,
+    "sn": [
+     7.3,
+     7.67
+    ],
+    "mag": 22.08,
+    "mag_gaia_scale": 21.93,
+    "band": "r",
+    "exptime_s": 53.9,
+    "telescope": "SDSS 2.5 m, imaging camera",
+    "program": "SDSS",
+    "second_minus_first_arcsec": [
+     -0.005,
+     -0.033
+    ],
+    "first": {
+     "ra": 329.2276263,
+     "dec": -7.6197702,
+     "rms": [
+      0.099,
+      0.099
+     ]
+    },
+    "width_ratio": [
+     1.01,
+     1.06
+    ],
+    "axis_ratio": [
+     1.09,
+     1.1
+    ],
+    "two_programs_agree": true,
+    "note": "place written before; 0 of 1,000 moved regions"
    },
    {
     "image": "decam-488158-N1",

@@ -72,5 +72,25 @@
   "stn": "T14",
   "tel": "CFHT, CFH12K camera",
   "note": "new year, place written before; test passed (1 of 1,000 moved regions)"
+ },
+ {
+  "image": "sdss-2576-5-52-r",
+  "id": "R53",
+  "first": "first3.json",
+  "second": "second/measured3.json",
+  "program": "SDSS",
+  "stn": "645",
+  "tel": "SDSS 2.5 m, imaging camera",
+  "note": "place written before; 0 of 1,000 moved regions"
+ },
+ {
+  "image": "sdss-1659-2-158-r",
+  "id": "R55",
+  "first": "first3.json",
+  "second": "second/measured3.json",
+  "program": "SDSS",
+  "stn": "645",
+  "tel": "SDSS 2.5 m, imaging camera",
+  "note": "new year, place written before; 1 of 1,000 moved regions"
  }
 ]

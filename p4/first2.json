@@ -1,11 +1,9 @@
 {
  "c4d_150829_014247_ori-N28": {
-  "error": "ModuleNotFoundError(\"No module named 'dec16'\")",
-  "tb": "me/user/tess-moving-objects/p4/code/job2.py\", line 20, in one\n    C = load(n, b); r = final3.final(C, q['ra'], q['dec'], b, 1.5 if q['hl'] <= 1.5 else q['hl'])\n  File \"/home/user/tess-moving-objects/p4/code/job2.py\", line 15, in load\n    import dec16; from astropy.time import Time                     # raw chip: overscan, gain, no flat\n    ^^^^^^^^^^^^\nModuleNotFoundError: No module named 'dec16'\n"
+  "error": "ModuleNotFoundError(\"No module named 'dec16'\")"
  },
  "c4d_150829_014344_ori-N27": {
-  "error": "ModuleNotFoundError(\"No module named 'dec16'\")",
-  "tb": "me/user/tess-moving-objects/p4/code/job2.py\", line 20, in one\n    C = load(n, b); r = final3.final(C, q['ra'], q['dec'], b, 1.5 if q['hl'] <= 1.5 else q['hl'])\n  File \"/home/user/tess-moving-objects/p4/code/job2.py\", line 15, in load\n    import dec16; from astropy.time import Time                     # raw chip: overscan, gain, no flat\n    ^^^^^^^^^^^^\nModuleNotFoundError: No module named 'dec16'\n"
+  "error": "ModuleNotFoundError(\"No module named 'dec16'\")"
  },
  "decam-562820-N10": {
   "ra": 341.86564009208655,

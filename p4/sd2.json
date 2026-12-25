@@ -1,5 +1,104 @@
 {
  "sdss-1659-2-158-r": {
-  "error": "RuntimeError(\"gaia  0: HTTPError('503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/ta 1: HTTPError('503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/ta 2: Connectio"
+  "test": {
+   "image": "sdss-1659-2-158-r",
+   "lim5": 22.71,
+   "planted_mag": 22.10793676957907,
+   "planted_found": 1.0,
+   "planted_scatter": [
+    0.07,
+    0.074
+   ],
+   "shape_limits": [
+    0.7,
+    1.4,
+    1.77
+   ],
+   "moved": [
+    1,
+    1000
+   ]
+  },
+  "sources": [
+   {
+    "ra": 328.6858842343773,
+    "dec": -8.543143431467936,
+    "sn": 7.6,
+    "mag": 22.26,
+    "width": 1.13,
+    "ratio": 1.43,
+    "rms": [
+     0.073,
+     0.073
+    ],
+    "x": 1680.3,
+    "y": 75.9,
+    "n_gaia": 168,
+    "dE": 0.08,
+    "dN": -0.04,
+    "other": [
+     0.7,
+     0.6,
+     1.5
+    ],
+    "ok": true
+   }
+  ],
+  "fwhm": 1.1,
+  "n_gaia": 168,
+  "other_nights": [
+   "decam-678263-N28",
+   "decam-771848-S25",
+   "decam-768663-S30"
+  ],
+  "passing": 1,
+  "ra": 328.6858796028194,
+  "dec": -8.543149927791424,
+  "rms": [
+   0.08,
+   0.08
+  ],
+  "planted_error": 0.078,
+  "sn": 7.6,
+  "mag": 22.26,
+  "width": 1.13,
+  "ratio": 1.43,
+  "free_fit": [
+   328.6858842343773,
+   -8.543143431467936
+  ],
+  "x": 1680.3,
+  "y": 75.8,
+  "mjd": 51790.24281380475,
+  "exp": 53.9,
+  "band": "r",
+  "dE": 0.06,
+  "dN": -0.059,
+  "limits": [
+   0.7,
+   1.4,
+   1.77
+  ],
+  "other": [
+   {
+    "image": "decam-678263-N28",
+    "sn": 0.7,
+    "neighbour_within_2arcsec": 0.7
+   },
+   {
+    "image": "decam-771848-S25",
+    "sn": 0.6,
+    "neighbour_within_2arcsec": 1.2
+   },
+   {
+    "image": "decam-768663-S30",
+    "sn": 1.5,
+    "neighbour_within_2arcsec": 0.6
+   }
+  ],
+  "bad_near": false,
+  "edge": 76,
+  "blend": false,
+  "accepted": true
  }
 }

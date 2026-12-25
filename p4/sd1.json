@@ -1,0 +1,104 @@
+{
+ "sdss-2576-5-52-r": {
+  "test": {
+   "image": "sdss-2576-5-52-r",
+   "lim5": 22.49,
+   "planted_mag": 22.136230890570914,
+   "planted_found": 0.95,
+   "planted_scatter": [
+    0.102,
+    0.104
+   ],
+   "shape_limits": [
+    0.69,
+    1.4,
+    1.81
+   ],
+   "moved": [
+    0,
+    1000
+   ]
+  },
+  "sources": [
+   {
+    "ra": 329.22762495502417,
+    "dec": -7.619770233427196,
+    "sn": 7.3,
+    "mag": 22.08,
+    "width": 1.01,
+    "ratio": 1.09,
+    "rms": [
+     0.09,
+     0.09
+    ],
+    "x": 972.8,
+    "y": 251.6,
+    "n_gaia": 180,
+    "dE": 0.05,
+    "dN": 0.07,
+    "other": [
+     0.7,
+     0.5,
+     0.5
+    ],
+    "ok": true
+   }
+  ],
+  "fwhm": 1.3,
+  "n_gaia": 180,
+  "other_nights": [
+   "decam-669902-S2",
+   "decam-768266-S10",
+   "decam-768670-S10"
+  ],
+  "passing": 1,
+  "ra": 329.2276263050633,
+  "dec": -7.619770200294639,
+  "rms": [
+   0.099,
+   0.099
+  ],
+  "planted_error": 0.096,
+  "sn": 7.3,
+  "mag": 22.08,
+  "width": 1.01,
+  "ratio": 1.09,
+  "free_fit": [
+   329.22762495502417,
+   -7.619770233427196
+  ],
+  "x": 972.8,
+  "y": 251.6,
+  "mjd": 52171.25106409514,
+  "exp": 53.9,
+  "band": "r",
+  "dE": 0.06,
+  "dN": 0.068,
+  "limits": [
+   0.69,
+   1.4,
+   1.81
+  ],
+  "other": [
+   {
+    "image": "decam-669902-S2",
+    "sn": 0.7,
+    "neighbour_within_2arcsec": 1.3
+   },
+   {
+    "image": "decam-768266-S10",
+    "sn": 0.5,
+    "neighbour_within_2arcsec": 1.1
+   },
+   {
+    "image": "decam-768670-S10",
+    "sn": 0.5,
+    "neighbour_within_2arcsec": 0.7
+   }
+  ],
+  "bad_near": false,
+  "edge": 252,
+  "blend": false,
+  "accepted": true
+ }
+}
