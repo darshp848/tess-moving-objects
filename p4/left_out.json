@@ -308,6 +308,24 @@
   "ratio": 1.12
  },
  {
+  "image": "sdss-2576-5-52-g",
+  "program": "first",
+  "counts": false,
+  "accepted": false,
+  "sn": 5.5,
+  "mag": 22.6,
+  "from_orbit_arcsec": [
+   0.052,
+   -0.072
+  ],
+  "rms": [
+   0.142,
+   0.142
+  ],
+  "width": 0.59,
+  "ratio": 3.81
+ },
+ {
   "image": "decam-660463-N26",
   "id": "R06",
   "program": "second",

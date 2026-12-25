@@ -86,7 +86,7 @@ From `tasks/mpc-final.md` and `tasks/mpc-final-2.md`, unchanged.
 
 ## Doubts
 1. **Twice my first program did not do what the written rule says, and I saw it only after the numbers** (`JOB1.md`). Run exactly as it was, it rejects 29 October 2015 (axis ratio) and 25 July 2017 r (light of a neighbour 3.4 arcsec away). Both pass the rule as written, the first barely. **Without both, 11 positions on 8 nights are left and all rules still pass** (chance 0.42, largest possible shift of a group 1.6 arcsec).
-2. **11 September 2001, B image:** the source is there in both programs and moved by 0.16 arcsec in 198 seconds, as P4 should. But my program finds it 1.6 mag brighter than expected in B, over the limit of 1.0, so it does not count. The zero point in B is rough. A real cause was not looked for.
+2. **11 September 2001, B image:** the source is there in both programs and moved by 0.16 arcsec in 198 seconds, as P4 should. But my program finds it 1.6 mag brighter than expected in B, over the limit of 1.0, so it does not count. The zero point in B was rough. A better one from Pan-STARRS stars, made afterwards (`code/bzero.py`), gives B 22.4 +- 0.3, 0.8 mag brighter than expected. The image stays out.
 3. **21 August 2017** lies 0.23 arcsec off the orbit in both programs (1.9 sigma). The seeing was poor.
 4. **Chance in the Sloan frames:** the second program accepted a source in 2 control regions there. These regions are 25 arcsec wide, and P4's search region is 1.5 arcsec wide. In my program at most 1 of 1,000 moved regions held a passing source. The Sloan g frame of 2000 and the i frame of 2001 lie 0.27 and 0.28 arcsec off the orbit (2.0 and 1.8 sigma or less). They count, because both programs accept them.
 5. **Not independent:** both programs use the same pixels and the same star catalogue, and Claude models wrote both.
@@ -103,7 +103,7 @@ From `tasks/mpc-final.md` and `tasks/mpc-final-2.md`, unchanged.
 | decam-670328-N26 | no fit | S/N 17.2, -0.00, -0.06 from the orbit, accepted |
 | decam-670328-N27 | no fit | nothing within 1.5 arcsec |
 | sdss-1659-2-158-i | S/N 6.9, +0.06, +0.08 from the orbit, accepted | S/N 7.1, +0.04, +0.08 from the orbit, rejected |
-| sdss-2576-5-52-g | nothing within 1.5 arcsec | S/N 5.7, +0.14, -0.11 from the orbit, rejected |
+| sdss-2576-5-52-g | S/N 5.5, +0.05, -0.07 from the orbit, rejected | S/N 5.7, +0.14, -0.11 from the orbit, rejected |
 
 ## Images looked for
 `pred/step1.md` and `pred/step2.md` list what was found, what holds P4 and what was not opened. No public image from 2002 to 2014 that could show P4 at S/N 5 was found: CFHT MegaCam of 2008 misses it by 63 arcsec, and the Sloan frame of 2008 has it at the edge. Pan-STARRS would give S/N 2 to 3.5 per image.
