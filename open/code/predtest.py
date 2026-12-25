@@ -22,6 +22,6 @@ for key in sys.argv[5:]:
                 tried += 1; hit += any(o['chi2'] <= 11.8 and decam.good(o) and decam.free(o) and decam.bright(o, V, b) for o in decam.sources(C, r2, d2, refs))
             print(f"== {no} {e['image'][:24]} {b} {cn} mid {mid:.6f} place {p[0]:.6f} {p[1]:.6f} sigma {p[2]:.2f}x{p[3]:.2f} share {sh} lim5 {C.zp-2.5*np.log10(5*C.sd/C.flux1/C.exp):.2f} fwhm {C.fwhm:.2f} planted {rec:.2f} refs {len(refs)} moved places that pass {hit}/{int(tried)}")
             for o in sorted(S, key=lambda o: o['chi2']):
-                o['dE'], o['dN'] = round((o['ra'] - p[0]) * np.cos(np.radians(p[1])) * 3600, 2), round((o['dec'] - p[1]) * 3600, 2); ok = o in G; print('   ', 'PASS' if ok else 'no  ', {k: (round(v, 6) if isinstance(v, float) else v) for k, v in o.items() if k not in ('chip', 'x', 'y')})
+                o['dE'], o['dN'] = round((o['ra'] - p[0]) * np.cos(np.radians(p[1])) * 3600, 2), round((o['dec'] - p[1]) * 3600, 2); ok = o in G; (ok or (o['chi2'] < 4 and all(v < 4 for _, v in o['other']) and o['sn'] < 60)) and print('   ', 'PASS' if ok else 'no  ', {k: (round(v, 6) if isinstance(v, float) else v) for k, v in o.items() if k not in ('chip', 'x', 'y')})
                 if ok: g = orbfit.fit(C0, obs + [(mid, o['ra'], o['dec'], .2, 'decam')], f['p']); print('      joint orbit chi2 %.1f p %.3f' % (g['chi'], g['prob']), g['el'], g['res'][-1]); res.append([mid, o['ra'], o['dec'], .2, 'decam', o['sn'], o['magpk'], b, e['image'][:20]])
 json.dump(res, open(f'{W}/{no}_pred_{sys.argv[5]}.json', 'w'))
