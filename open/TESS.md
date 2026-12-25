@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 02:16 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 02:20 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -41,6 +41,8 @@ S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds
 
 | signal | chip | S/N in the box | chance | 95% of moved clouds under | copies, same flux | copies, 0.5 mag fainter | beat the box | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|
+| C69 | S43 2-2 | 9.6 | 0.003 | 3.1 | 21/24 (median 6.22) | 2/24 | 0/24 | 6 of 6 | strong: joint fit needed |
+| C72 | S43 2-2 | 4.1 | 0.036 | 4.0 | 24/24 (median 7.88) | 9/24 | 24/24 | 6 of 6 | not seen, but no F2: this sector is not deep enough |
 | C39 | S44 4-2 | 5.8 | 0.003 | 3.9 | 5/24 (median 4.03) | 1/24 | 1/24 | 1 of 4 | light at S/N 5 or more: look closer |
 | C40 | S45 2-1 | 2.0 | 0.395 | 3.6 | 2/24 (median 3.26) | 0/24 | 21/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C45 | S45 2-1 | 0.6 | 0.934 | 4.5 | 0/24 (median 2.38) | 0/24 | 23/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
@@ -55,6 +57,12 @@ Known objects treated the same way (track in the other sector blurred, then clou
 
 | chip | object | V | r au | px/day | S/N | chance | miss px | found |
 |---|---|---|---|---|---|---|---|---|
+| S43 2-2 | (432356) 2009 VV110 | 20.53 | 5.11 | 15.76 | 20.42 | 0.0033 | [1.2, 1.0, 0.2] | yes |
+| S43 2-2 | (266979) 2010 WC16 | 20.57 | 5.046 | 13.53 | 26.86 | 0.0033 | [0.7, 0.9, 0.4] | yes |
+| S43 2-2 | (225624) 2001 BJ39 | 20.59 | 5.267 | 13.95 | 26.99 | 0.0033 | [0.6, 0.9, 0.5] | yes |
+| S43 2-2 | (263802) 2008 RG19 | 20.6 | 5.13 | 13.98 | 30.37 | 0.0033 | [0.7, 0.5, 0.2] | yes |
+| S43 2-2 | (551304) 2013 AH133 | 20.6 | 5.03 | 12.69 | 23.0 | 0.0033 | [0.4, 0.5, 0.4] | yes |
+| S43 2-2 | (219905) 2002 ET140 | 20.63 | 5.032 | 13.2 | 23.02 | 0.0033 | [0.7, 0.4, 0.2] | yes |
 | S44 4-2 | 2018 WA21 | 22.34 | 27.247 | 0.43 | 3.2 | 0.4086 | [0.4, 0.2, 0.1] | no |
 | S44 4-2 | (685799) 2009 YR26 | 22.09 | 40.237 | 0.13 | 4.75 | 0.0201 | [2.5, 1.3, 0.8] | no |
 | S44 4-2 | (33340) 1998 VG44 | 21.36 | 29.712 | 0.33 | 5.36 | 0.0133 | [0.3, 0.2, 0.2] | yes |
@@ -76,6 +84,7 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 | C28 | S8 2-4 | 713 x 145.2 | 0.96 | 47.9 | 0.003 | 20.79: 2/30 | 21.29: 0/30 | 30/30 | 2 of 2 | passes the written rule |
 | C56 | S30 1-1 | 428 x 24.7 | 1.00 | 5.0 | 0.073 | 22.69: 0/30 | 23.19: 0/30 | 26/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C76 | S107 1-3 | 0 x 0.0 | 1.00 | 6.3 | 0.002 | 22.58: 16/30 | 23.08: 4/30 | 26/30 | 0 of 0 | passes the written rule |
+| C76 | S1 1-3 | 0 x 0.0 | 1.00 | 5.9 | 0.002 | 22.55: 10/30 | 23.05: 1/30 | 27/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C78 | S70 4-2 | 6 x 0.1 | 1.00 | 0.3 | 0.918 | 22.55: 19/30 | 23.05: 2/30 | 0/30 | 1 of 1 | not seen; no F2 (copies not found often enough) |
 | C79 | S94 1-3 | 93 x 5.8 | 1.00 | 3.2 | 0.225 | 22.25: 22/30 | 22.75: 3/30 | 1/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C80 | S94 1-3 | 1238 x 49.2 | 0.85 | 4.7 | 0.160 | 22.25: 5/30 | 22.75: 0/30 | 9/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
@@ -98,6 +107,7 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C64 | 8.0 | 7.5 | 3.1 / 4.7 | 0.03 | 3.0 | 3.5 x 1.1 (2.6) | 0.72 (1.1) | 7.4 | 7.72 / None | F3 wide |
 | C65 | 8.0 | 6.4 | 3.4 / 4.5 | 0.03 | 3.2 | 2.6 x 1.2 (3.6) | 0.33 (3.2) | 5.7 | 6.37 / 6.38 | none |
 | C70 | 11.9 | 6.8 | 3.4 / 5.3 | 0.17 | 3.2 | 1.3 x 1.0 (1.8) | 0.77 (0.8) | 7.0 | 6.73 / None | none |
+| C71 | 11.0 | 8.9 | 2.8 / 4.3 | 0.06 | 3.5 | 1.4 x 1.7 (2.6) | 0.54 (2.1) | 8.9 | 9.06 / 9.04 | F3 wide |
 | C74 | 10.1 | 8.7 | 3.1 / 4.1 | 0.00 | 2.6 | 0.9 x 1.1 (3.5) | 0.78 (1.1) | 8.7 | 8.71 / None | none |
 | K717021 | 16.0 | 13.7 | 7.5 / 9.1 | 1.00 | 2.6 | 1.0 x 1.0 (1.4) | 0.95 (0.3) | 13.2 | 13.73 / None | none |
 
@@ -117,5 +127,6 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C62 | 144 | 7.2 | 1.3 | 6.2 | 0.25 | 0.26 | (235307) 2003 UX112 (20.44, 0.18) |
 | C64 | 89 | 7.5 | 2.4 | 6.8 | 0.31 | 0.23 | (59142) 1998 XD62 (19.45, 0.12) |
 | C65 | 136 | 6.4 | 1.8 | 5.6 | 0.25 | 0.28 | (238900) 2005 YT163 (20.26, 0.12) |
+| C71 | 18 | 8.9 | 7.5 | 8.7 | 0.48 | 0.05 | (149137) 2002 ER86 (19.2, 0.03) |
 | C74 | 8 | 8.7 | 8.6 | 8.6 | 0.33 | 0.01 | 2021 GS5 (19.13, 0.01) |
 | K717021 | 606 | 13.7 | -9.0 | 0.0 | 0.48 | 0.52 | (717021) 2016 ND21 (21.86, 0.49) |
