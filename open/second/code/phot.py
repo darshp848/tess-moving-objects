@@ -39,7 +39,8 @@ class Chip:
         m=np.hypot(dx[np.arange(len(x)),j]-ox,dy[np.arange(len(x)),j]-oy)<2
         s.gx,s.gy=s.src["x"][j],s.src["y"][j]; s.gok=m; s.gflux=s.src["flux"][j]; s.gpeak=s.src["peak"][j]
         s.x0+=ox; s.y0+=oy
-    def stamp(s,x,y,r=R):
+    def stamp(s,x,y,r=None):
+        r=r or R
         i,j=int(round(x)),int(round(y))
         if i<r or j<r or i>=s.nx-r or j>=s.ny-r: return None
         return s.im[j-r:j+r+1,i-r:i+r+1],s.bad[j-r:j+r+1,i-r:i+r+1],i,j
