@@ -61,3 +61,5 @@ Nothing in `search/` is changed; thresholds and cuts are those of `PROTOCOL.md`.
 **Runner.** Fields run through `runfield.py`: the pipeline itself, with one saving outside `search/` (places of the known objects are worked out once per field and not once per peak; 60 of 60 test places equal). The slow half of S42 1-2 was run twice: the first time my runner had let the matrix library use four threads, which can shift the weakest peaks by rounding; that run was thrown away unfinished, before any peak was seen.
 
 **01:21 UTC, before any of them is loaded:** Sector 91 is out (0.61 and 0.71 clean), Sector 70 too (0.71). S70 2-3 passes with 0.75, but shows the sky of S43 1-3.
+
+**01:57 UTC:** the light check was missing for five fields of the list; none of them is loaded yet. All pass: S44 1-2 0.93, S83 1-3 0.96, S82 1-3 0.93, S83 1-2 0.96, S82 1-1 0.89. (S83 1-4 0.96, S83 1-1, S82 1-4 0.86, S43 2-4 0.86, S43 1-4 and 1-1 0.82, S44 1-4 0.93 were checked before.)
