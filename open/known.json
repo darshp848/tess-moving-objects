@@ -1,23 +1,23 @@
 {
-"written": "2026-12-25 01:04 UTC",
+"written": "2026-12-25 01:29 UTC",
 "note": "No astronomer has checked this. Nothing was sent to anyone.",
 "moved_controls": {
 "joint_signals": {
-"tracks": 59,
+"tracks": 64,
 "with_MPC_fit": 2,
 "with_GCT_fit": 2,
 "with_SKYDEX_fit": 0,
-"tracks_tracklets": 35,
-"tracklets_in_cloud": 0,
+"tracks_tracklets": 64,
+"tracklets_in_cloud": 2,
 "with_tracklet_fit": 0
 },
 "joint_moved": {
-"tracks": 0,
-"with_MPC_fit": 0,
+"tracks": 42,
+"with_MPC_fit": 2,
 "with_GCT_fit": 0,
-"with_SKYDEX_fit": 0,
-"tracks_tracklets": 0,
-"tracklets_in_cloud": 0,
+"with_SKYDEX_fit": 1,
+"tracks_tracklets": 128,
+"tracklets_in_cloud": 1,
 "with_tracklet_fit": 0
 },
 "places_signals": {
@@ -4559,7 +4559,7 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 1,
 "joint_test_done": true
 },
@@ -4575,7 +4575,7 @@
 "rate_px_day": 17.36,
 "pa_deg": 288.1,
 "verdict": "nothing",
-"reason": "",
+"reason": "Two tracklets of 27 January 2022 (C094055, C0945X5, station V00, one source) lie 45\" from the cloud, but no good joint orbit (chance 0.003), speed of a main-belt asteroid and 1 mag brighter",
 "orbits_within_3deg": 9,
 "nearest_three": [
 {
@@ -4616,7 +4616,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 2,
 "n_joint_fits": 17,
 "joint_test_done": true
 },
@@ -4673,7 +4673,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 0,
 "joint_test_done": true
 },
@@ -4730,7 +4730,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 41,
 "joint_test_done": true
 },
@@ -4803,7 +4803,7 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 3,
 "joint_test_done": true
 },
@@ -4891,7 +4891,7 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 55,
 "joint_test_done": true
 },
@@ -4991,7 +4991,7 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 20,
 "joint_test_done": true
 },
@@ -5026,7 +5026,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 9,
 "joint_test_done": true
 },
@@ -5097,7 +5097,7 @@
 }
 ],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 19,
 "joint_test_done": true
 },
@@ -5154,7 +5154,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 76,
 "joint_test_done": true
 },
@@ -5231,7 +5231,7 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 5,
 "joint_test_done": true
 },
@@ -5316,7 +5316,7 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 6,
 "joint_test_done": true
 },
@@ -5373,7 +5373,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 48,
 "joint_test_done": true
 },
@@ -5430,7 +5430,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 9,
 "joint_test_done": true
 },
@@ -5501,7 +5501,7 @@
 }
 ],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 36,
 "joint_test_done": true
 },
@@ -5547,7 +5547,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 13,
 "joint_test_done": true
 },
@@ -5604,7 +5604,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 4,
 "joint_test_done": true
 },
@@ -5735,7 +5735,7 @@
 "r": 29.2
 }
 ],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 6,
 "joint_test_done": true
 },
@@ -5792,7 +5792,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 10,
 "joint_test_done": true
 },
@@ -5831,7 +5831,7 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 45,
 "joint_test_done": true
 },
@@ -5888,7 +5888,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 62,
 "joint_test_done": true
 },
@@ -5945,7 +5945,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 11,
 "joint_test_done": true
 },
@@ -6002,7 +6002,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 81,
 "joint_test_done": true
 },
@@ -6059,7 +6059,7 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 27,
 "joint_test_done": true
 },
@@ -6144,9 +6144,9 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
-"n_joint_fits": 0,
-"joint_test_done": false
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 46,
+"joint_test_done": true
 },
 "C77": {
 "name": "S32 1-2 slow (365.0, 1019.4)",
@@ -6201,9 +6201,9 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
-"n_joint_fits": 0,
-"joint_test_done": false
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 3,
+"joint_test_done": true
 },
 "C78": {
 "name": "S71 2-4 slow (2020.5, 1025.0)",
@@ -6258,9 +6258,9 @@
 "shifted_or_reported": [],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
-"n_joint_fits": 1,
-"joint_test_done": false
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 53,
+"joint_test_done": true
 },
 "C79": {
 "name": "S67 1-4 slow (625.8, 1801.7)",
@@ -6343,9 +6343,9 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
+"itf_tracklets_in_cloud": 0,
 "n_joint_fits": 0,
-"joint_test_done": false
+"joint_test_done": true
 },
 "C80": {
 "name": "S67 1-4 slow (389.7, 1461.2)",
@@ -6416,9 +6416,9 @@
 ],
 "bright_asteroids_crossing": [],
 "joint_fits_chance_over_001": [],
-"itf_tracklets_in_cloud": null,
-"n_joint_fits": 0,
-"joint_test_done": false
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 28,
+"joint_test_done": true
 }
 }
 }

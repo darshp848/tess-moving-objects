@@ -26,10 +26,10 @@ MPCORB, DAILY, Distant (1,603,986 orbits); JPL comets (4,099); MPC isolated trac
 - Eight peaks of this survey that are objects of others: seven come back by the joint fit (2025 MT437, 2026 EH139, 2026 GZ20, GCT0130, GCT0088, 2026 XB1 = GCT0204, 2026 ES136). The eighth, TNO-9, has no published place and cannot.
 - Tracklets: a made TESS track of a real Subaru link (S010 of the SkyDex list) brings back its three real tracklets.
 - A mistake was found and mended: the first run of the tracklet search had a wrong unit of speed, and my planted test had the same mistake. All tracklet numbers here are from the mended run.
-- Tracks moved by 0.5 to 3 deg: @C@; numbers in `known.json`, key `moved_controls`.
+- Tracks moved by 0.5 to 3 deg: @C@; numbers in `known.json`, key `moved_controls`. The joint fits were stopped by the time limit after about one moved copy for two thirds of the signals. For Giorgi's list only the three moved copies of C48 were tried.
 
 ## Not checked
-OrbitSift objects whose places are held back (110; only their curve was compared); TESS objects of Han et al. without places (only distance and tilt, no agreement); tracklets outside 75 days, except for C17, C56 and C76; other private lists; moons of planets only within 6 deg. MPCORB orbits of two or more oppositions with poor orbits were moved along themselves; the extra joint fit for them was not finished.
+OrbitSift objects whose places are held back (110; only their curve was compared); TESS objects of Han et al. without places (only distance and tilt, no agreement); tracklets outside 75 days, except for C17, C56 and C76; other private lists; moons of planets only within 6 deg. MPCORB orbits of two or more oppositions with poor orbits were moved along themselves; the extra joint fit for them was not finished (no result is used).
 
 ## One line per signal
 "Joint fits tried" counts the objects that came near the orbit cloud. V is from TESS.
