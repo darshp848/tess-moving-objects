@@ -58,3 +58,16 @@ Rows 1690 to 1790, columns 1880 to 2047, 3 h bins, stars taken out with a pixel 
 **Expected value:** written below, after the ground brightness is measured and before any Sector 56 pixel is read.
 
 **Expected value, written 04:20 UTC, before any Sector 56 pixel was read.** Ten Mt Lemmon nights measured so far give G about 22.2, so V about 22.4 and about 0.30 e/s in TESS. P1 in Sector 83 gave S/N 13 for 0.73 e/s in 599 hours with the same method. For about 428 hours this means **S/N about 4.5 (3.5 to 6)** if the noise near the chip edge is like that. So even a real object misses S/N 4 in about 3 of 10 cases; a miss would not be strong evidence against it.
+
+## C. DECam first (request from the lead, order changed). Written 2026-12-25 04:26 UTC, before any of these frames was opened
+Refined orbit, same epoch and axes: [41.82244398232172, -9.126123482356647, 10.935365626697873, 1.335329390691323e-05, 0.0016463738492060616, 0.001884309961331808]. It was fitted by the first program, probably on some of these frames. The Mt Lemmon nights and Sector 56 were measured on the first orbit before this message; that stays as it is.
+Same method as A: exact place, best within 1.5 arcsec, at least 200 random places. Seen: S/N 5 or more within 1.5 arcsec and under 1 in 100 random places as high, no source there on other dates. Star-likeness: width of the light against the stars of the frame, 0.7 to 1.4 is star-like. Then my own orbit from my own DECam places alone predicts the Mt Lemmon nights.
+
+| UTC | RA | Dec | first orbit minus refined, arcsec |
+|---|---|---|---|
+| 2015-10-29 02:00 (time not given, true time is used) | 339.790680 | +5.900277 | -7.2, -5.1 |
+| 2017-07-21 05:42 | 342.977951 | +8.331259 | -4.0, -2.6 |
+| 2017-07-21 05:44 | 342.977932 | +8.331260 | -4.0, -2.6 |
+| 2017-07-25 06:49 | 342.922178 | +8.332514 | -4.0, -2.6 |
+| 2017-08-21 04:20 | 342.471030 | +8.273662 | -4.2, -2.6 |
+| 2024-08-26 06:28 | 347.943402 | +14.822706 | -0.0, -0.0 |

@@ -16,7 +16,7 @@ T0 = 2460571.5; Y0 = np.array([41.82335135805386, -9.126318741450799, 10.9356054
 
 def body(b):                                                # barycentric places of Sun and planets as splines
     from scipy.interpolate import CubicSpline
-    if b not in _tab: t = np.arange(2459700., 2461100., 4.); _tab[b] = CubicSpline(t, bp(b, t))
+    if b not in _tab: t = np.arange(2457200., 2461100., 4.); _tab[b] = CubicSpline(t, bp(b, t))
     return _tab[b]
 
 
