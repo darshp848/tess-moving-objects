@@ -4,7 +4,7 @@ S = os.environ['S'] + '/ztf/res/'; R = os.environ['R']; J = {}; T = []
 def verdict(o):
     if 'sn' not in o: return 'no test: fewer than 3 usable images'
     a, b = o['planted']['V'], o['planted']['V+0.7']; fa, fb = a['and_right_place'] / a['of'], b['and_right_place'] / b['of']
-    if o['p'] < .01: return {'C35': 'POINTER, then passed on unused images (S/N 15.3): see below', 'C44': 'POINTER, then passed on unused images (S/N 7.1): see below', 'C50': 'POINTER, then passed on unused images (S/N 7.1, small margin): see below', 'C57': 'POINTER; no usable unused images in ZTF'}.get(o['no'], 'POINTER: above all moved clouds; needs unused images')
+    if o['p'] < .01: return {'C54': 'POINTER, then passed on unused images (S/N 10.1): see below', 'C35': 'POINTER, then passed on unused images (S/N 15.3): see below', 'C44': 'POINTER, then passed on unused images (S/N 7.1): see below', 'C50': 'POINTER, then passed on unused images (S/N 7.1, small margin): see below', 'C57': 'POINTER; no usable unused images in ZTF'}.get(o['no'], 'POINTER: above all moved clouds; needs unused images')
     x = f"{S}extra_{o['no']}.json"
     if os.path.exists(x):
         x = json.load(open(x)); n = x['planted'] + b['of']; l = x['lost_by_F1'] + b['of'] - b['and_right_place']; t = f'{l} of {n} stars 0.7 mag fainter lost'
