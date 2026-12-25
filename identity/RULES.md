@@ -1,6 +1,6 @@
 # Rules of session identity-3: are our objects already known?
 
-Written 25 December 2026, about 00:20 UTC by the machine's clock, before any list was compared with any orbit. Seen so far: names, sizes and dates of the list files, `IDENTITY-2.md`, and the known-object parts of earlier notes. Made by AI programs; no astronomer has checked it. Based on `identity2/RULES-Q.md` (branch `identity-2`); changes are named. **Nothing is sent to anyone.**
+Written 25 December 2026, 00:14 UTC by the machine's clock, before any list was compared with any orbit. Seen so far: names, sizes and dates of the list files, `IDENTITY-2.md`, and the known-object parts of earlier notes. Made by AI programs; no astronomer has checked it. Based on `identity2/RULES-Q.md` (branch `identity-2`); changes are named. **Nothing is sent to anyone.**
 
 ## Our objects
 A19, A24, A27, A32; then A14; then A2, A5, A13, A11, A1. Data: the positions in `assistant/report/mpc-final/*.psv` and `assistant/report/signal3_positions.psv` on `main`. One orbit each is fitted again to these positions alone (Sun with inner planets, four giant planets; no TESS places, no sums), with its covariance. Change from RULES-Q: it had TESS clouds for many objects; here each object has a ground orbit, so the error region comes from the covariance.
