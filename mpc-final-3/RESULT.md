@@ -37,7 +37,7 @@ I read the header of each of the 21 images from the public servers again. Start 
 - **A5 gets no new position.** `second-2` could not fetch its images.
 - **A19, 19 February 2014 (286349) must not be sent.** `second-2` finds a source of S/N 5 at the same place in 2017 and in the stack. So it may be a fixed star or galaxy. `arcs-1` had accepted it with doubts.
 - **Five images of A19 of March 2014** show the source at S/N 10 to 17 in `second-2`. They are out only because the archive flags them as "seen in one exposure and not in others", which a moving object causes. The rule was fixed, so they stay out.
-- **A19, 25 February 2015 (414278) hangs on a reading.** `second-2` labels it "seen", but says that by the letter of its rule 4 it would be "not seen": a stack shows light there, and that stack holds the same night. Two deep images of other nights show nothing.
+- **A19, 25 February 2015 (414278) hangs on a reading.** `second-2` labels it "seen", but says that by the letter of its rule 4 it would be "not seen": a stack shows light there, and that stack holds the same night. Two deep images of other nights show nothing. I measured one of them myself (803305, 15 December 2018): a fixed source of this brightness would have S/N 11.6 there; there is 1.3 (1.7 at most within 0.75 arcsec). So it is not a fixed source, and I count it.
 
 **Times tested with asteroids** (own fit to Gaia DR3, own centroid, against JPL; plus = taken later than the header says). `arcs-1` had tested other nights; these are the nights it had left open, and 5 March 2014.
 
