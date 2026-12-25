@@ -20,3 +20,5 @@ Orbit from the eight positions of job 1 and step 1: chi-square 7.0 of 10. Region
 **A source passes** if it lies in the region, passes the rules of `RULES.md` 1 to 8, and has the expected magnitude within 1.0; exactly one source must do so. At most 1 of 100 moved regions on the same chip may hold such a source; if more, two nights on one orbit are needed (`three/RULES.md`).
 **Order:** CFHT first; then a new fit and a new, smaller region for SDSS, pushed before the first program opens an SDSS frame.
 **Blind list:** `second/list3.json`, 24 regions of 25 arcsec radius, 8 with the place and 16 controls. SHA-256 of the key: `020c911c2ab3d8951ee3f3e45b88a4912020e5aff13e2a4e50935fd664f52ed9`.
+
+**Added 06:16 UTC, before any source in the region was read:** on the CFHT chip a plane tie leaves the Gaia stars with a scatter of 0.33 arcsec in one axis (lens distortion; 95 stars). The first program therefore uses a third-order tie for this camera. Chosen from the stars alone.

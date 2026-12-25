@@ -24,7 +24,7 @@ def plant(C, mag, n=150, seed=0, places=None):
     return np.array(R)
 def test(C, q, hl, hw, m0, refs, band, pa=None, n=1000, seed=5):
     P = plant(C, m0); f = P[P[:, 0] >= 5]; box = (.70, 1.40, 1.6); lo = P[(P[:, 0] >= 4.5) & (P[:, 0] < 8)]; pa = q['pa'] if pa is None else pa
-    wide = (min(.7, float(np.percentile(lo[:, 1], 2.5))), max(1.4, float(np.percentile(lo[:, 1], 97.5))), max(1.6, float(np.percentile(lo[:, 2], 95)))) if len(lo) > 20 else box
+    wide = (min(.7, float(np.percentile(lo[:, 1], 2.5))), max(1.4, float(np.percentile(lo[:, 1], 97.5))), max(1.6, float(np.percentile(lo[:, 2], 97.5)))) if len(lo) > 20 else box
     x, y = C.pix(q['ra'], q['dec'])[0]; S = passing(C, x, y, hl, hw, pa, m0, refs, band, wide); rng = np.random.default_rng(seed); ny, nx = C.a.shape; hit = t = 0; r = np.hypot(hl, hw) / C.px + 12; tries = 0
     while t < n and tries < 20 * n:
         tries += 1; a, b = rng.uniform(r if r < nx / 2.2 else 15, nx - (r if r < nx / 2.2 else 15)), rng.uniform(15, ny - 15)
