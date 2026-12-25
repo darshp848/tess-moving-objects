@@ -1,0 +1,296 @@
+{
+ "A19": {
+  "object": "A19",
+  "trkSub": "TMOA19",
+  "positions": [
+   {
+    "image": "decam-193623-N20",
+    "stn": "W84",
+    "utc_mid": "2013-04-03T04:31:15.574Z",
+    "ra_deg": 164.4032585,
+    "dec_deg": -2.3849619,
+    "rms_ra": 0.091,
+    "rms_dec": 0.086,
+    "sn": 6.0,
+    "mag": 22.56,
+    "mag_err": 0.18,
+    "band": "z",
+    "exptime_s": 100.0,
+    "program": "2013A-0741",
+    "expnum": "193623",
+    "n_gaia": 109,
+    "width_ratio": 0.82,
+    "telescope": "Blanco DECam",
+    "chip": "N20",
+    "miss_from_old_orbit": [
+     -0.115,
+     -0.14
+    ],
+    "error_of_old_orbit": [
+     0.87,
+     0.13
+    ],
+    "neighbour_max_fraction": 0.26,
+    "edge_px": 850.8,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-289629-N19",
+    "stn": "W84",
+    "utc_mid": "2014-03-04T03:43:38.122Z",
+    "ra_deg": 163.726123,
+    "dec_deg": -4.6100523,
+    "rms_ra": 0.067,
+    "rms_dec": 0.063,
+    "sn": 11.3,
+    "mag": 23.34,
+    "mag_err": 0.1,
+    "band": "g",
+    "exptime_s": 160.0,
+    "program": "2014A-0608",
+    "expnum": "289629",
+    "n_gaia": 105,
+    "width_ratio": 1.15,
+    "telescope": "Blanco DECam",
+    "chip": "N19",
+    "miss_from_old_orbit": [
+     -0.048,
+     -0.053
+    ],
+    "error_of_old_orbit": [
+     0.67,
+     0.12
+    ],
+    "neighbour_max_fraction": 0.25,
+    "edge_px": 19.6,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-289670-N19",
+    "stn": "W84",
+    "utc_mid": "2014-03-04T05:54:16.142Z",
+    "ra_deg": 163.7227061,
+    "dec_deg": -4.609385,
+    "rms_ra": 0.067,
+    "rms_dec": 0.065,
+    "sn": 9.9,
+    "mag": 23.22,
+    "mag_err": 0.11,
+    "band": "g",
+    "exptime_s": 160.0,
+    "program": "2014A-0608",
+    "expnum": "289670",
+    "n_gaia": 103,
+    "width_ratio": 1.16,
+    "telescope": "Blanco DECam",
+    "chip": "N19",
+    "miss_from_old_orbit": [
+     0.021,
+     -0.126
+    ],
+    "error_of_old_orbit": [
+     0.67,
+     0.12
+    ],
+    "neighbour_max_fraction": 0.21,
+    "edge_px": 47.6,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-289711-N19",
+    "stn": "W84",
+    "utc_mid": "2014-03-04T08:23:39.886Z",
+    "ra_deg": 163.7187742,
+    "dec_deg": -4.6085989,
+    "rms_ra": 0.091,
+    "rms_dec": 0.093,
+    "sn": 9.0,
+    "mag": 23.24,
+    "mag_err": 0.12,
+    "band": "g",
+    "exptime_s": 160.0,
+    "program": "2014A-0608",
+    "expnum": "289711",
+    "n_gaia": 103,
+    "width_ratio": 0.96,
+    "telescope": "Blanco DECam",
+    "chip": "N19",
+    "miss_from_old_orbit": [
+     -0.017,
+     -0.14
+    ],
+    "error_of_old_orbit": [
+     0.67,
+     0.12
+    ],
+    "neighbour_max_fraction": 0.19,
+    "edge_px": 111.0,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-289797-N19",
+    "stn": "W84",
+    "utc_mid": "2014-03-05T01:25:40.832Z",
+    "ra_deg": 163.692314,
+    "dec_deg": -4.603163,
+    "rms_ra": 0.169,
+    "rms_dec": 0.145,
+    "sn": 5.4,
+    "mag": 23.48,
+    "mag_err": 0.2,
+    "band": "g",
+    "exptime_s": 160.0,
+    "program": "2014A-0608",
+    "expnum": "289797",
+    "n_gaia": 98,
+    "width_ratio": 0.89,
+    "telescope": "Blanco DECam",
+    "chip": "N19",
+    "miss_from_old_orbit": [
+     -0.112,
+     -0.098
+    ],
+    "error_of_old_orbit": [
+     0.67,
+     0.12
+    ],
+    "neighbour_max_fraction": 0.41,
+    "edge_px": 472.8,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-289843-N19",
+    "stn": "W84",
+    "utc_mid": "2014-03-05T03:56:17.530Z",
+    "ra_deg": 163.6883779,
+    "dec_deg": -4.6023647,
+    "rms_ra": 0.065,
+    "rms_dec": 0.059,
+    "sn": 12.8,
+    "mag": 23.08,
+    "mag_err": 0.08,
+    "band": "g",
+    "exptime_s": 160.0,
+    "program": "2014A-0608",
+    "expnum": "289843",
+    "n_gaia": 104,
+    "width_ratio": 0.88,
+    "telescope": "Blanco DECam",
+    "chip": "N19",
+    "miss_from_old_orbit": [
+     -0.049,
+     -0.112
+    ],
+    "error_of_old_orbit": [
+     0.67,
+     0.12
+    ],
+    "neighbour_max_fraction": 0.18,
+    "edge_px": 543.4,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-289885-N19",
+    "stn": "W84",
+    "utc_mid": "2014-03-05T06:10:55.075Z",
+    "ra_deg": 163.6848491,
+    "dec_deg": -4.6016108,
+    "rms_ra": 0.088,
+    "rms_dec": 0.083,
+    "sn": 10.0,
+    "mag": 23.13,
+    "mag_err": 0.11,
+    "band": "g",
+    "exptime_s": 160.0,
+    "program": "2014A-0608",
+    "expnum": "289885",
+    "n_gaia": 97,
+    "width_ratio": 1.11,
+    "telescope": "Blanco DECam",
+    "chip": "N19",
+    "miss_from_old_orbit": [
+     -0.008,
+     0.009
+    ],
+    "error_of_old_orbit": [
+     0.67,
+     0.12
+    ],
+    "neighbour_max_fraction": 0.18,
+    "edge_px": 563.8,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-862902-N3",
+    "stn": "W84",
+    "utc_mid": "2019-06-06T23:08:52.307Z",
+    "ra_deg": 150.5845264,
+    "dec_deg": -15.1981819,
+    "rms_ra": 0.098,
+    "rms_dec": 0.094,
+    "sn": 7.0,
+    "mag": 22.63,
+    "mag_err": 0.16,
+    "band": "g",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "862902",
+    "n_gaia": 178,
+    "width_ratio": 0.95,
+    "telescope": "Blanco DECam",
+    "chip": "N3",
+    "miss_from_old_orbit": [
+     0.011,
+     0.076
+    ],
+    "error_of_old_orbit": [
+     0.11,
+     0.02
+    ],
+    "neighbour_max_fraction": 0.22,
+    "edge_px": 287.1,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-960161-S26",
+    "stn": "W84",
+    "utc_mid": "2021-01-26T05:33:30.216Z",
+    "ra_deg": 149.0639032,
+    "dec_deg": -22.1226647,
+    "rms_ra": 0.036,
+    "rms_dec": 0.037,
+    "sn": 13.7,
+    "mag": 21.74,
+    "mag_err": 0.08,
+    "band": "i",
+    "exptime_s": 64.0,
+    "program": "2020B-0241",
+    "expnum": "960161",
+    "n_gaia": 278,
+    "width_ratio": 0.86,
+    "telescope": "Blanco DECam",
+    "chip": "S26",
+    "miss_from_old_orbit": [
+     -0.023,
+     -0.02
+    ],
+    "error_of_old_orbit": [
+     0.13,
+     0.06
+    ],
+    "neighbour_max_fraction": 0.12,
+    "edge_px": 444.0,
+    "code2_dra": null,
+    "code2_ddec": null
+   }
+  ]
+ }
+}
