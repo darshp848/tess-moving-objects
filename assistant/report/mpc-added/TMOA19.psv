@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Archival DECam images, NOIRLab archive, 5 nights, 2013 to 2021.
+! line Added to the 8 positions of TMOA19 sent before:
+! line submission 2026-12-24T23:01:32.432_0000CRua.
+! line One orbit fits all of them. None is repeated here. Times are mid-exposure.
+! line Search, measurements and checks were done with AI tools.
+! line Each position was measured by two separate sessions of Claude (Anthropic).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA19|DECam_193623_N20|CCD|W84|2013-04-03T04:31:15.574Z|164.4032600|-2.3849636|0.091|0.091|Gaia3|22.56|0.18|Pz|PS1_DR2|100|2013A-0741 expnum 193623
+|TMOA19|DECam_289797_N19|CCD|W84|2014-03-05T01:25:40.832Z|163.6922997|-4.6031536|0.169|0.185|Gaia3|23.48|0.20|Pg|PS1_DR2|160|2014A-0608 expnum 289797
+|TMOA19|DECam_420184_N1|CCD|W84|2015-03-10T04:26:46.642Z|161.6571895|-6.6567119|0.089|0.083|Gaia3|22.18|0.20|Pi|PS1_DR2|30|2015A-0163 expnum 420184
+|TMOA19|DECam_420185_N1|CCD|W84|2015-03-10T04:27:45.737Z|161.6571699|-6.6567376|0.075|0.075|Gaia3|22.03|0.16|Pi|PS1_DR2|30|2015A-0163 expnum 420185
+|TMOA19|DECam_862902_N3|CCD|W84|2019-06-06T23:08:52.307Z|150.5845273|-15.1981865|0.098|0.108|Gaia3|22.63|0.16|Pg|PS1_DR2|90|2019A-0305 expnum 862902
+|TMOA19|DECam_960161_S26|CCD|W84|2021-01-26T05:33:30.216Z|149.0639036|-22.1226643|0.036|0.042|Gaia3|21.74|0.08|Pi|PS1_DR2|64|2020B-0241 expnum 960161

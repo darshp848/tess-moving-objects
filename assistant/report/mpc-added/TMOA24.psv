@@ -1,0 +1,26 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Archival DECam images, NOIRLab archive, 1 night, 2024.
+! line Added to the 28 positions of TMOA24 sent before:
+! line submission 2026-12-24T23:01:33.606_0000CRub.
+! line One orbit fits all of them. None is repeated here. Times are mid-exposure.
+! line Search, measurements and checks were done with AI tools.
+! line Each position was measured by two separate sessions of Claude (Anthropic).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA24|DECam_1320908_N18|CCD|W84|2024-08-24T09:13:18.235Z|351.6814475|-19.0755410|0.097|0.081|Gaia3|21.43|0.10|Pi|PS1_DR2|90|2019A-0305 expnum 1320908
+|TMOA24|DECam_1320909_S29|CCD|W84|2024-08-24T09:15:19.357Z|351.6813263|-19.0755776|0.094|0.088|Gaia3|21.43|0.11|Pi|PS1_DR2|90|2019A-0305 expnum 1320909

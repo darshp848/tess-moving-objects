@@ -3,7 +3,7 @@ id: tess-archive-distant-object-candidates
 name: Nine distant object candidates from TESS and archive images
 batch_count: 9
 short_description: Nine candidate faint bodies in the outer solar system, traced by AI in public telescope images
-claim: Nine candidate outer solar system objects from an AI-run shift-and-stack search of TESS images, each measured in single archive images from the ground (148 positions, 2009 to 2025). For each, one orbit fits all positions. No identification was found in the sources checked on 2026-12-25, and no astronomer has reviewed them.
+claim: Nine candidate outer solar system objects from an AI-run shift-and-stack search of TESS images, each measured in single archive images from the ground (158 positions, 2005 to 2025). For each, one orbit fits all positions. No identification was found in the sources checked on 2026-12-25, and no astronomer has reviewed them.
 claim_type: candidate
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -68,9 +68,9 @@ images:
   fov_arcsec: 24
   scale_label: 24 arcsec wide, North up, East left
 coords:
-  ra_deg: 151.7248225
-  dec_deg: -19.2609359
-  epoch_mjd: 58880.358358
+  ra_deg: 149.0639036
+  dec_deg: -22.1226643
+  epoch_mjd: 59240.2316
 identifiers:
 - TMOA02 (report to the Minor Planet Center), A2 (project repository)
 - TMOA05 (report to the Minor Planet Center), A5 (project repository)
@@ -86,11 +86,11 @@ summary_rows:
   value: nine, two of them Centaurs
   dim: candidates
 - label: positions
-  value: 148 single-image positions
-  dim: 2009 to 2025; each measured twice
+  value: 158 single-image positions
+  dim: 2005 to 2025; each measured twice
 - label: most tilted orbit
   value: 'A19: i = 108.2 deg, a = 265 au'
-  dim: 8 positions, 6 nights
+  dim: 14 positions, 11 nights
 - label: review
   value: no astronomer has checked this
   dim: each position measured by two AI sessions
@@ -98,15 +98,19 @@ viewer_data:
   export_pill: 'Nine candidates · orbit shown: A19'
   orbits_file: findings/code/tess-archive-distant-object-candidates/catalog.csv
   el:
-    a: 264.83185
-    e: 0.9241355
-    i: 108.223503
-    node: 350.130481
-    peri: 260.7016
-    M0: 359.026938
-    n: 0.0002286908
+    a: 264.85265
+    e: 0.9241422
+    i: 108.22354
+    node: 350.130498
+    peri: 260.70238
+    M0: 359.027048
+    n: 0.0002286639
     epoch: 2458508.5
   obs_jd:
+  - 2456385.688375
+  - 2456721.5595
+  - 2457091.685262
+  - 2457091.685946
   - 2458189.769102
   - 2458189.770469
   - 2458509.839878
@@ -114,7 +118,9 @@ viewer_data:
   - 2458512.618192
   - 2458512.618872
   - 2458530.606799
+  - 2458641.464494
   - 2458880.858358
+  - 2459240.7316
 reproduce:
   command: null
   files:
@@ -138,6 +144,12 @@ reproduce:
     label: Positions of TMOA27, as sent to the Minor Planet Center (ADES format)
   - path: findings/code/tess-archive-distant-object-candidates/TMOA32.psv
     label: Positions of TMOA32, as sent to the Minor Planet Center (ADES format)
+  - path: findings/code/tess-archive-distant-object-candidates/TMOA19_added.psv
+    label: Added positions of TMOA19, not yet submitted to the Minor Planet Center (ADES format)
+  - path: findings/code/tess-archive-distant-object-candidates/TMOA24_added.psv
+    label: Added positions of TMOA24, not yet submitted to the Minor Planet Center (ADES format)
+  - path: findings/code/tess-archive-distant-object-candidates/TMOA32_added.psv
+    label: Added positions of TMOA32, not yet submitted to the Minor Planet Center (ADES format)
   repo: https://github.com/darshp848/tess-moving-objects
   data_inputs: Public TESS full-frame images (MAST) and public archive images (NOIRLab, CADC, Legacy Surveys, SDSS, Pan-STARRS); image and program numbers are in the position files
 credit:
@@ -158,7 +170,7 @@ known_check:
   - SkyDex entries and tables
   - OrbitSift, arXiv 2611.14330v6
   result: No identification found. Withheld lists and the newest circulars could not be checked, and SkyBoT gave no answer for one night of A24.
-reported_to: 'Minor Planet Center, one submission per object (the IDs start with date and time): TMOA02 2026-12-24T23:01:29.044_0000CRuX; TMOA05 2026-12-24T23:01:30.140_0000CRuY; TMOA11 2026-12-25T00:50:11.699_0000CRvQ; TMOA13 2026-12-24T23:04:15.842_0000CRue; TMOA14 2026-12-25T01:39:15.258_0000CRvn; TMOA19 2026-12-24T23:01:32.432_0000CRua; TMOA24 2026-12-24T23:01:33.606_0000CRub; TMOA27 2026-12-24T23:01:34.746_0000CRuc; TMOA32 2026-12-24T23:01:35.895_0000CRud; review requested (MPCHLP-7734), pending'
+reported_to: 'Minor Planet Center, one submission per object (the IDs start with date and time): TMOA02 2026-12-24T23:01:29.044_0000CRuX; TMOA05 2026-12-24T23:01:30.140_0000CRuY; TMOA11 2026-12-25T00:50:11.699_0000CRvQ; TMOA13 2026-12-24T23:04:15.842_0000CRue; TMOA14 2026-12-25T01:39:15.258_0000CRvn; TMOA19 2026-12-24T23:01:32.432_0000CRua; TMOA24 2026-12-24T23:01:33.606_0000CRub; TMOA27 2026-12-24T23:01:34.746_0000CRuc; TMOA32 2026-12-24T23:01:35.895_0000CRud; review requested (MPCHLP-7734), pending. The 10 positions added on 25 December 2026 (TMOA19, TMOA24, TMOA32) have not been submitted; the Center has been asked how it wants them'
 ---
 
 ## Plain-language summary
@@ -168,7 +180,7 @@ AI models added up public images from the TESS satellite along possible paths an
 TESS watches one part of the sky for weeks, so an object too faint for one image can show up when many are added along its motion. The search aimed at Centaurs, which move between Jupiter and Neptune, and at objects farther out. An earlier result is [TMO0003](https://skydex.org/tmo0003-tess-decam-tno-candidate).
 
 ## Methods
-Stars were removed from the TESS images, which were then shifted and added along many possible orbits. The same search with the motion reversed measured false alarms. The orbits led to archive images from the ground. Two AI systems (Claude and GPT) measured these separately, except eight images of A32 that two GPT sessions measured. Only positions that both accept are listed; the two agree within 0.12 arcsec on each axis.
+Stars were removed from the TESS images, which were then shifted and added along many possible orbits. The same search with the motion reversed measured false alarms. The orbits led to archive images from the ground. Two AI systems (Claude and GPT) measured these separately, except eight images of A32 that two GPT sessions measured. Ten positions were added later (six of A19, two each of A24 and A32); two Claude sessions measured these, the second without knowing which of its places were real, and GPT then measured all ten as well. Only positions that both sessions accept are listed; the two agree within 0.12 arcsec on each axis.
 
 ## Results
 One orbit fits all positions of each object. a is the size of the orbit and q the closest distance to the Sun, both in au.
@@ -180,10 +192,10 @@ One orbit fits all positions of each object. a is the size of the orbit and q th
 | A11 | 54.2 | 0.35 | 16.9 | 35.0 | 14 on 10 | 2010 to 2018 |
 | A13 | 69.8 | 0.54 | 19.1 | 32.0 | 10 on 7 | 2015 to 2017 |
 | A14 | 26.9 | 0.45 | 24.9 | 14.9 | 29 on 11 | 2009 to 2021 |
-| A19 | 265 | 0.92 | 108.2 | 20.1 | 8 on 6 | 2018 to 2020 |
-| A24 | 22.2 | 0.33 | 30.1 | 14.9 | 28 on 17 | 2014 to 2023 |
+| A19 | 265 | 0.92 | 108.2 | 20.1 | 14 on 11 | 2013 to 2021 |
+| A24 | 22.2 | 0.33 | 30.1 | 14.9 | 30 on 18 | 2014 to 2024 |
 | A27 | 66.2 | 0.47 | 22.7 | 35.2 | 17 on 10 | 2015 to 2020 |
-| A32 | 53.3 | 0.63 | 24.7 | 19.8 | 14 on 11 | 2019 to 2025 |
+| A32 | 53.3 | 0.63 | 24.7 | 19.8 | 16 on 12 | 2005 to 2025 |
 
 A19 stands out: its orbit is tilted by 108 degrees, so, if the orbit is right, it goes around the Sun against the direction of the planets.
 
@@ -195,9 +207,9 @@ No astronomer has checked this, and any of these objects may already be known un
 - A11: most nights have one image, those of 2010 and 2011 are faint (S/N 6 and 7) and show it brighter than expected, as happens when noise helps, and the two images of 2012 come from another team's survey for distant objects, which may have seen it before
 - A13: only two years, and a weak first night
 - A14: the positions of 2012, 2013 and 2021, which tie its nights together, are faint (S/N 5 to 7), and one more faint image, from 2020, does not fit well and was left out; a later sum of 77 other Pan-STARRS images of 2010 to 2015 shows a source at the same place (S/N 14, none of 1,000 decoys as high), but some of these images had been looked at before
-- A19: the size of the orbit hangs on the first and last nights and is good to about 1 au, not to the formal 0.24; two more images of the first night were left out at the edge of a detector; one telescope, 1.9 years
-- A24: one image on 11 of 17 nights
+- A19: four of its five added nights (2013 to 2021) have a single faint position, found near a predicted place; five clearer images of March 2014 were left out because the archive flags the pixels; one telescope
+- A24: one image on 11 of 18 nights; one of the two added images of 2024 lies 0.23 arcsec (2.3 sigma) off the earlier orbit
 - A27: three images carry two start times, 3 seconds apart (an effect of 0.002 arcsec)
-- A32: eight of its 14 images were measured by two GPT sessions, none by Claude
+- A32: eight of its first 14 images were measured by two GPT sessions, none by Claude; the two added images of 2005 come from one night, 14 years before all others
 
 The best next test is a fresh image of each object. Code, failed tests, weaker candidates and corrections are in the linked repository.

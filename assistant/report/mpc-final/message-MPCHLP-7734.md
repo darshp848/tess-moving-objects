@@ -70,3 +70,19 @@ Main doubts:
 - Seven of the 11 nights have one position.
 
 As for TMOA13, the Bok 2.3m images are older than the start date of V00, so I used 695 and named the telescope in the file. I found no match with a listed object or an isolated tracklet. As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.
+
+---
+A question, sent on 25 December 2026 at 02:32 UTC:
+
+A question about three objects of this request. After I had submitted them, ten more archival positions of the same objects were found. I have not submitted them, because your page "Reporting Observations" says that one temporary designation may cover several nights only if they are reported in the same message.
+
+TMOA19: 6 more positions on 5 nights, 2013-04-03 to 2021-01-26, station W84. The arc grows from 1.9 to 7.8 years. The orbit does not change: a 264.9 au, e 0.924, i 108.2 deg, q 20.1 au.
+TMOA32: 2 more positions on one night, 2005-04-15, station T14. The arc grows from 6 to 20 years.
+TMOA24: 2 more positions on one night, 2024-08-24, station W84.
+
+How would you like to receive them?
+1. As a new submission with the old temporary designation,
+2. as a new submission with a new designation, together with a note that says which objects they belong to,
+3. or not at all, until the first positions have been looked at?
+
+Main doubts: four of the five added nights of TMOA19 have a single faint position, found near a predicted place. One of the two TMOA24 positions lies 0.23 arcsec (2.3 sigma) from the earlier orbit. As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.

@@ -1,0 +1,26 @@
+# version=2022
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name CFHT 3.6m
+! design Reflector
+! aperture 3.58
+! detector CCD
+! pixelScale 0.187
+# comment
+! line Archival CFHT MegaCam images, CADC archive, 1 night, 2005.
+! line Added to the 14 positions of TMOA32 sent before:
+! line submission 2026-12-24T23:01:35.895_0000CRud.
+! line One orbit fits all of them. None is repeated here. Times are mid-exposure.
+! line Search, measurements and checks were done with AI tools.
+! line Each position was measured by two separate sessions of Claude (Anthropic).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA32|CFHT_MegaCam_789146|CCD|T14|2005-04-15T06:01:35.275Z|134.8680991|-3.8197284|0.036|0.034|Gaia3|23.12|0.08|Pi|PS1_DR2|615|05AL02 expnum 789146
+|TMOA32|CFHT_MegaCam_789147|CCD|T14|2005-04-15T06:13:48.838Z|134.8680509|-3.8196492|0.050|0.046|Gaia3|23.37|0.12|Pi|PS1_DR2|615|05AL02 expnum 789147
