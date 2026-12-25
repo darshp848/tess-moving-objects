@@ -21,11 +21,14 @@ def mid(C, t):
 def inside(ra, de, r):
     c = np.cos(np.radians(de)); x = [((float(r['ra%d' % k]) - ra + 180) % 360 - 180) * c for k in (1, 2, 3, 4)]; y = [float(r['dec%d' % k]) - de for k in (1, 2, 3, 4)]
     s = [x[k] * y[(k + 1) % 4] - x[(k + 1) % 4] * y[k] for k in range(4)]; return all(v > 0 for v in s) or all(v < 0 for v in s)
-def list_(C, days, t0=None, step=4., cols='obsjd,field,ccdid,qid,filtercode,filefracday,imgtypecode,exptime,maglimit,seeing,infobits,ra,dec,ra1,dec1,ra2,dec2,ra3,dec3,ra4,dec4'):
-    t0 = t0 or C.mjd0; W = np.arange(-days, days, step)
+def list_(C, days, t0=None, step=4., inner=0, cols='obsjd,field,ccdid,qid,filtercode,filefracday,imgtypecode,exptime,maglimit,seeing,infobits,ra,dec,ra1,dec1,ra2,dec2,ra3,dec3,ra4,dec4'):
+    t0 = t0 or C.mjd0; W = np.arange(-days, days, step); W = W[(W < -inner) | (W + step > inner)]
     def q(a):
+        f = os.environ['S'] + '/ztf/lists/w_%s_%d_%d.csv' % (C.no, round(t0 + a), step)
+        if os.path.exists(f): return list(csv.DictReader(open(f)))
         P = [mid(C, t0 + a + h)[:2] for h in (0, step / 2, step)]; c = np.cos(np.radians(P[1][1])); sz = 2 * max(max(abs((p[0] - P[1][0] + 180) % 360 - 180) * c, abs(p[1] - P[1][1])) for p in P) + .02
         t = get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', dict(POS='%.5f,%.5f' % P[1], SIZE='%.4f' % sz, INTERSECT='OVERLAPS', COLUMNS=cols, ct='csv', WHERE='obsjd>=%.5f AND obsjd<%.5f' % (t0 + a + 2400000.5, t0 + a + step + 2400000.5)), timeout=60).text
+        open(f, 'w').write(t)
         if VERB: print('  window', a, len(t), '%.0fs' % (time.time() - TT), flush=True)
         return list(csv.DictReader(io.StringIO(t)))
     for a in W: mid(C, t0 + a)          # keep the orbit integration out of the threads

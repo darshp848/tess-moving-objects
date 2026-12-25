@@ -72,6 +72,7 @@ def fast(AB, off, X, Y):
     return o
 def lay(M): off = np.zeros((len(M), 2), np.int64); off[:, 1] = [m.shape[0] // 2 for m in M]; off[1:, 0] = np.cumsum([m.size for m in M])[:-1]; return np.concatenate([m.ravel() for m in M]), off
 class Run:
+    lost = 0.; nshape = 0
     def __init__(s, no, days=32, make=None, pool=5, shapes=None, log=print):
         import cloud; s.no = no; s.log = log; L = json.load(open(f'{S}cut/{no}/list.json')); s.f = {}; s.t0 = time.time()
         mk = make or (lambda seed, n: cloud.Cloud(no, n=n, seed=seed)); C = mk(0, 3000); s.C = C; L = [r for r in L if abs(r['t'] - C.mjd0) <= days and os.path.exists(f"{S}cut/{no}/{r['name']}.npz")]; s.skip = {}
@@ -134,7 +135,7 @@ class Run:
         """Tracks that cover the cloud in this window, about CELL arcsec (rms) apart."""
         W = np.sqrt(np.where(g, s.W, 0)); W = np.tile(W / np.sqrt((W**2).sum()), 2); D = (s.pc @ s.G[2:]) * W; k = slice(None, None, 9); V = np.linalg.svd(D[k] - D[k].mean(0), full_matrices=False)[2][:5]; q = np.rint(D @ V.T / cell).astype(np.int32); u = np.unique(q, axis=0, return_index=True)[1]; return len(u), u
     def ev(s, A, B, off, g, th): X = th.astype('f4') @ s.Gf[:, np.r_[g, g]] + s.shm[np.r_[g, g]].astype('f4'); n = int(g.sum()); o = fast(s.AB, off[g], np.ascontiguousarray(X[:, :n]), np.ascontiguousarray(X[:, n:])); return o[:, 0] / np.sqrt(np.maximum(o[:, 1], 1e-9))
-    def search(s, nsh=7000, inner=162, K=int(os.environ.get('KEEP', 300)), M=int(os.environ.get('KIDS', 40)), only=None, trace=None):
+    def search(s, nsh=7000, inner=162, K=int(os.environ.get('KEEP', 600)), M=int(os.environ.get('KIDS', 40)), only=None, trace=None):
         """Growing search. First the images near mid-sector on a full set of tracks; the KEEP best trials of every region then grow with the window, with fresh tracks of the cloud around each."""
         s.nsh = nsh; h = inner; n = 2 * h + 1; one = list(only)[0] if only and len(only) == 1 else None; R = max(s.R0, 6.); shx = np.zeros(2, int)
         if not hasattr(s, 'win'): s.prep()
@@ -164,7 +165,7 @@ class Run:
     def track(s, b): X = b[1] @ s.G + s.shm; return X[:len(s.L)], X[len(s.L):]
     def single(s, b): X, Y = s.track(b); return np.array([fine(s.A[i].ravel(), s.B[i].ravel(), np.array([[0, s.half[i]]]), np.array([[X[i]]], float), np.array([[Y[i]]], float))[0] for i in range(len(X))])
 def rel_geo(c, t, m): ra, de = c.places(t, None); return ((ra - m[0] + 180) % 360 - 180) * np.cos(np.radians(m[1])) * 3600, (de - m[1]) * 3600
-def main(no, days=32, make=None, truth=None, plant=True, nsh=int(os.environ.get('NSH', 7000))):
+def main(no, days=32, make=None, truth=None, plant=True, nsh=int(os.environ.get('NSH', 40000))):
     s = Run(no, days, make); print(no, 'loaded %.0fs' % (time.time() - s.t0), 'images', len(s.L), 'blocks', len(s.blk), flush=True)
     if len(s.L) < 3: return dict(no=no, days=days, n=len(s.L), note='fewer than 3 usable images', skipped=s.skip)
     r = s.V - .2; W = s.W.sum(); cov = float(np.mean([(b > 0).mean() for b in s.B])); out = dict(no=no, days=days, n=len(s.L), nights=len({int(x['t']) for x in s.L}), bands={k: sum(x['f'] == k for x in s.L) for k in COL}, skipped=s.skip, blocks=len(s.blk), R=round(s.R0, 1), V=round(s.V, 2), expected_sn=round(10**(-.4 * (r - 25)) * math.sqrt(W), 1), expected_sn_07=round(10**(-.4 * (r + .7 - 25)) * math.sqrt(W), 1), good_pixels=round(cov, 2), heaviest=round(float(s.W.max() / W), 3))
@@ -177,7 +178,7 @@ def main(no, days=32, make=None, truth=None, plant=True, nsh=int(os.environ.get(
         rg = np.random.default_rng(7); A0, B0 = s.A, s.B; m = max(abs(k[0]) for k in F); pos = [(i, j) for i in range(-m, m + 1) for j in range(-m, m + 1) if max(abs(i), abs(j)) > 1]; rg.shuffle(pos); pos = pos[:2 * NPL]; orbs = rg.choice(len(s.Xo), len(pos), replace=False); dm = np.where(np.arange(len(pos)) % 2, .7, 0.); out['planted'] = {}; res = {0.: [], .7: []}; far = GRID * 3
         for o, k, d in zip(orbs, pos, dm):          # one star at a time in the images: only its own patch is exchanged
             px, py = s.Xo[o, 0] + k[0] * GRID, s.Xo[o, 1] + k[1] * GRID; s.patch(px, py, r + d); G = s.search(nsh, only={k}); X, Y = s.track(G[k]); e = np.hypot(X - px, Y - py); z = np.argsort(e); e = float(e[z][np.searchsorted(np.cumsum(s.W[z]), s.W.sum() / 2)]); res[d].append((round(G[k][0], 1), round(e, 1))); s.unpatch()
-        for lab, d in (('V', 0.), ('V+0.7', .7)): q = res[d]; out['planted'][lab] = dict(r=round(r + d, 2), above_limit=int(sum(v[0] > thr for v in q)), and_right_place=int(sum(v[0] > thr and v[1] < 3 for v in q)), of=len(q), sn_median=round(float(np.median([v[0] for v in q])), 1), miss_median=round(float(np.median([v[1] for v in q])), 1), lowest=sorted(q)[:4]); s.log(no, lab, out['planted'][lab], flush=True)
+        for lab, d in (('V', 0.), ('V+0.7', .7)): q = res[d]; out['planted'][lab] = dict(r=round(r + d, 2), above_limit=int(sum(v[0] > thr for v in q)), and_right_place=int(sum(v[0] > thr and v[1] < 3 for v in q)), of=len(q), sn_median=round(float(np.median([v[0] for v in q])), 1), miss_median=round(float(np.median([v[1] for v in q])), 1), lowest=sorted(q)[:4], all=sorted(q), above_true_cloud=int(sum(v[0] > on[0] and v[1] < 3 for v in q))); s.log(no, lab, out['planted'][lab], flush=True)
         s.A, s.B = A0, B0
     out['sec'] = round(time.time() - s.t0); return out
 def orb(s, k):
