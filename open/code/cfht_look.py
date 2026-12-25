@@ -74,7 +74,7 @@ if __name__ == '__main__':
             if len(t) >= min(len(J), max(2, len(J) - 1)): o.append(t)
         return o
     T = pairs(); print('CHAINS at the true place', len(T)); [print('   ', [(q['obs'], round(q['ra'], 6), round(q['dec'], 6), q['sn'], q['mag'], q['E'], q['N'], q['width']) for q in t]) for t in T]; rng = np.random.default_rng(1); n = h_ = 0
-    while n < 300 and len(J) > 0:
+    while n < int(os.environ.get('NMOV', 300)) and len(J) > 0:
         dE, dN = rng.uniform(-SPAN, SPAN, 2); pa = angle(J[0]['e']); sg = J[0]['e']['sig']
         if ((dE * np.sin(pa) + dN * np.cos(pa)) / (6 * sg[0] + 6)) ** 2 + ((dE * np.cos(pa) - dN * np.sin(pa)) / (6 * sg[1] + 3)) ** 2 < 1: continue
         if not all(20 < i['pix'](i['e']['ra'] + dE / 3600 / c0, i['e']['dec'] + dN / 3600)[0] < i['n'][0] - 20 and 20 < i['pix'](i['e']['ra'] + dE / 3600 / c0, i['e']['dec'] + dN / 3600)[1] < i['n'][1] - 20 for i in J): 

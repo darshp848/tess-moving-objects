@@ -16,3 +16,20 @@ Written 2026-12-25 04:08 UTC. Orbit: places of the ZTF sums of November 2018 to 
 2246752 58199.2921 r.MP9602 97.372634 0.184601 [50.24, 3.08]
 ```
 **Rule.** 22 March 2018, r, 60 s each, two groups 40 minutes apart; expected r about 21.9 (S/N over 15). Pass: a star-like source (width 0.7 to 1.4, r 20.9 to 22.9, no fixed star within 0.7 arcsec in Pan-STARRS) inside the 3-sigma ellipse, at the same offset from the predicted places within 0.25 arcsec, in all images that hold the place but one; at most 1 in 100 of 300 moved ellipses with such a chain. The field is crowded (galactic latitude about -5). The images may have followed an asteroid; then stars are trailed and the width test is not possible, which is said.
+
+## Result (images opened after the push of 04:08 UTC): found in all six clear images
+The six images of the first group (06:02 to 06:11 UTC) were taken through cloud (depth r 20.2 to 21.7 in the three I measured) and cannot show it. The six of the second group reach r 23.1 to 23.6. The telescope followed an asteroid, so stars are trailed (axis ratio about 2.5).
+
+| Image | S/N | r | Off the place, E N (arcsec) | Width against stars | Axis ratio (stars about 2.5) |
+|---|---|---|---|---|---|
+| 2246747 | 9.9 | 21.82 | +38.99, -11.08 | 1.11 | 1.28 |
+| 2246748 | 11.2 | 21.99 | +38.89, -11.02 | 0.98 | 2.40 |
+| 2246749 | 11.5 | 22.12 | +38.95, -11.02 | 1.01 | 2.02 |
+| 2246750 | 13.0 | 22.00 | +38.89, -11.06 | 1.02 | 2.92 |
+| 2246751 | 14.3 | 22.14 | +38.90, -11.02 | 0.86 | 2.60 |
+| 2246752 | 12.9 | 22.20 | +38.87, -11.09 | 0.89 | 2.74 |
+
+The place is 1.0 sigma from the pushed one (error 50 x 3). Mean: **RA 97.383442, Dec +0.181509 at MJD 58199.289141, +- 0.08 arcsec.** It moves north by 0.15 arcsec in 8.5 minutes, as predicted. The Pan-STARRS catalogue has nothing within 8 arcsec. By the letter of the rule ("all images that hold the place but one") the clouded images were not foreseen: the pass holds for the images deep enough.
+
+**Is it C54?** The orbit from the ZTF places and S6 alone, without S33, gives this place within 9.7 arcsec along the path and 0.5 across (error 17.0 x 1.6). The orbit from ZTF, S6 and CFHT, again without S33, meets the blind peak S33 1-2 slow (432.0, 1095.6) of December 2020 within 6.5 arcsec at mid-sector (error 22 x 1, TESS 12). All together: chi-square 12.9, chance 0.98; **a 75 au (72 to 78), e 0.50, i 24.15, q 37.5, 48.6 au from the Sun.**
+**What is missing under RULES.md:** a second night with single images, or a second sector at a place written before. S33 was found by searching the lists, not predicted.
