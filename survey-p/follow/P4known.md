@@ -39,3 +39,14 @@ Reverse test with the TESS track alone: 456 bound orbits against the 9,304 objec
 - Image archives were not searched.
 
 Code: `survey-p/desk/orbit_check.py`, `survey-p/desk/itf_all.py`.
+
+## Again with the 2015 to 2025 orbit, 25 December 2026, 04:26 to 04:31 UTC (follow-up desk)
+Same program (`desk/orbit_check.py`), now with all 17 ground places of `P4r3/ground_all.json`, DECam 2015, 2017 and 2024 among them. Its own fit: a 41.619 +- 0.005 au, e 0.0812, i 31.042, node 321.812, q 38.240, r 44.183 (from the Earth's centre, JD 2460548.5). 95% error of the place: 2.2 arcsec in 2010, 0.5 in 2015, 0.3 from 2016 to 2020.
+
+**Answer unchanged: nothing in these lists is P4, on this date.** Nobody finding it in a list does not mean that nobody has seen it.
+- **MPC orbit file, all 1.6 million by place, seven dates 2018 to 2026:** nearest 2.5 arcmin, asteroids at 2 to 3 au. Beyond the main belt nothing within 1.5 deg. By plane and size: 2026 DT92, over 136 deg away on the sky.
+- **OrbitSift and Giorgi, 42,057 positions at their own dates:** nearest 0.56 deg (GCT0068 = NSC0286, tilt 19).
+- **3,193 reported orbits (SkyDex, Giorgi and others):** nearest plane HSC1382 = 2015 OJ204, 0.6 deg, but a 45.1 and 4.9 deg away in September 2024.
+- **1,995,591 isolated tracklets, 2010 to 2026:** nearest 104 arcsec, and it moves differently by 612 arcsec a day.
+- **JPL service, 18 September 2024:** nothing within 0.1 deg. The second date was not asked: the program was stopped to free memory.
+- **Not repeated:** the 117,792 positions in the SkyDex tables and the texts; they were checked at 04:04 to 04:16 UTC with the 2023 to 2025 orbit.

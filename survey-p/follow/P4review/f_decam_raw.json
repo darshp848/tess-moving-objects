@@ -1,0 +1,156 @@
+{
+"orbit": {
+"a": 41.6094,
+"e": 0.0812,
+"i": 31.044,
+"node": 321.8156,
+"q": 38.2298,
+"r": 44.1848
+},
+"own_place": [
+{
+"image": "decam 488158-N1-z",
+"utc": "2015-10-29 00:53:18",
+"ra": 339.791123,
+"dec": 5.900596,
+"used_in_fit": true,
+"fwhm": 0.98,
+"depth5_G": 23.45,
+"sn_exact": 5.5,
+"sn_best_within_1p5": 5.5,
+"best_offset_EN": [
+0.0,
+0.0
+],
+"G": 23.35,
+"random_places": 2769,
+"random_scatter": 0.97,
+"random_share_as_high_as_exact": 0.0246
+},
+{
+"image": "decam 562813-N10-z",
+"utc": "2016-08-11 05:28:43",
+"ra": 341.865828,
+"dec": 7.354877,
+"used_in_fit": false,
+"fwhm": 1.8,
+"depth5_G": 22.43,
+"sn_exact": 4.1,
+"sn_best_within_1p5": 4.2,
+"best_offset_EN": [
+-0.25,
+-0.25
+],
+"G": 22.61,
+"random_places": 1945,
+"random_scatter": 1.0,
+"random_share_as_high_as_exact": 0.054
+},
+{
+"image": "decam 660462-N26-r",
+"utc": "2017-07-21 05:42:20",
+"ra": 342.977944,
+"dec": 8.331243,
+"used_in_fit": true,
+"fwhm": 1.06,
+"depth5_G": 23.32,
+"sn_exact": 14.4,
+"sn_best_within_1p5": 14.4,
+"best_offset_EN": [
+0.0,
+0.0
+],
+"G": 22.17,
+"random_places": 3000,
+"random_scatter": 0.97,
+"random_share_as_high_as_exact": 0.012
+},
+{
+"image": "decam 661964-N27-r",
+"utc": "2017-07-25 06:49:34",
+"ra": 342.922167,
+"dec": 8.332499,
+"used_in_fit": true,
+"fwhm": 1.15,
+"depth5_G": 23.21,
+"sn_exact": 12.7,
+"sn_best_within_1p5": 12.7,
+"best_offset_EN": [
+0.0,
+0.0
+],
+"G": 22.2,
+"random_places": 1907,
+"random_scatter": 0.94,
+"random_share_as_high_as_exact": 0.0205
+},
+{
+"image": "decam 669945-S28-r",
+"utc": "2017-08-21 04:20:01",
+"ra": 342.471013,
+"dec": 8.273642,
+"used_in_fit": true,
+"fwhm": 1.66,
+"depth5_G": 22.93,
+"sn_exact": 9.5,
+"sn_best_within_1p5": 9.6,
+"best_offset_EN": [
+0.0,
+0.25
+],
+"G": 22.22,
+"random_places": 3000,
+"random_scatter": 0.94,
+"random_share_as_high_as_exact": 0.0337
+},
+{
+"image": "decam 670328-N26-r",
+"utc": "2017-08-22 04:01:55",
+"ra": 342.452573,
+"dec": 8.269429,
+"used_in_fit": false,
+"fwhm": 0.78,
+"depth5_G": 23.42,
+"sn_exact": null,
+"sn_best_within_1p5": null,
+"best_offset_EN": null,
+"G": null,
+"random_places": 689,
+"random_scatter": 0.91,
+"random_share_as_high_as_exact": null
+},
+{
+"image": "decam 1321786-S11-i",
+"utc": "2024-08-26",
+"ra": 347.943385,
+"dec": 14.822721,
+"used_in_fit": true,
+"fwhm": 1.3,
+"depth5_G": 23.17,
+"sn_exact": 8.4,
+"sn_best_within_1p5": 8.6,
+"best_offset_EN": [
+0.0,
+-0.25
+],
+"G": 22.57,
+"random_places": 1766,
+"random_scatter": 0.97,
+"random_share_as_high_as_exact": 0.0232
+}
+],
+"other_dates_same_sky": [
+{
+"image": "decam 669945-S28-r",
+"sky_place_of": "decam 670328-N26-r",
+"sn_best_within_1": 1.0,
+"sn_exact": 0.9
+},
+{
+"image": "decam 670328-N26-r",
+"sky_place_of": "decam 669945-S28-r",
+"sn_best_within_1": null,
+"sn_exact": null
+}
+]
+}
