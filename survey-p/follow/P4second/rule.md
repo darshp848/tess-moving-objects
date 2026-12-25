@@ -56,3 +56,5 @@ Path from the same orbit, computed before reading (trimmed columns, rows, both f
 Rows 1690 to 1790, columns 1880 to 2047, 3 h bins, stars taken out with a pixel median and a low-rank fit. Used from the time the place is 1.5 px inside the chip (x under 2045.5).
 **Pass:** S/N 4 or more at the fixed place (best within 1 px), and under 1 in 100 of at least 300 shifted places as high (each also with its best within 1 px). A 5 x 5 px map shows where the peak is.
 **Expected value:** written below, after the ground brightness is measured and before any Sector 56 pixel is read.
+
+**Expected value, written 04:20 UTC, before any Sector 56 pixel was read.** Ten Mt Lemmon nights measured so far give G about 22.2, so V about 22.4 and about 0.30 e/s in TESS. P1 in Sector 83 gave S/N 13 for 0.73 e/s in 599 hours with the same method. For about 428 hours this means **S/N about 4.5 (3.5 to 6)** if the noise near the chip edge is like that. So even a real object misses S/N 4 in about 3 of 10 cases; a miss would not be strong evidence against it.

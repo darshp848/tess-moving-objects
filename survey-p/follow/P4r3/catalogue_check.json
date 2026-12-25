@@ -1,0 +1,102 @@
+[
+ {
+  "image": "decam 660462-N26-r",
+  "gaia_nearest_arcsec": 75.7,
+  "panstarrs_mean_within_10_arcsec": [
+   [
+    2.0,
+    "1",
+    "-999.0",
+    "-999.0"
+   ],
+   [
+    2.3,
+    "1",
+    "-999.0",
+    "-999.0"
+   ],
+   [
+    3.7,
+    "0",
+    "-999.0",
+    "-999.0"
+   ]
+  ],
+  "legacy_catalogue": "the viewer gave no catalogue for this place"
+ },
+ {
+  "image": "decam 660463-N26-g",
+  "gaia_nearest_arcsec": 75.9,
+  "panstarrs_mean_within_10_arcsec": [
+   [
+    1.8,
+    "1",
+    "-999.0",
+    "-999.0"
+   ],
+   [
+    2.4,
+    "1",
+    "-999.0",
+    "-999.0"
+   ],
+   [
+    3.9,
+    "0",
+    "-999.0",
+    "-999.0"
+   ]
+  ],
+  "legacy_catalogue": "the viewer gave no catalogue for this place"
+ },
+ {
+  "image": "decam 661964-N27-r",
+  "gaia_nearest_arcsec": 27.2,
+  "panstarrs_mean_within_10_arcsec": [
+   [
+    3.4,
+    "37",
+    "21.561399459838867",
+    "21.193300247192383"
+   ],
+   [
+    3.7,
+    "1",
+    "-999.0",
+    "-999.0"
+   ],
+   [
+    6.8,
+    "1",
+    "-999.0",
+    "-999.0"
+   ]
+  ],
+  "legacy_catalogue": "the viewer gave no catalogue for this place"
+ },
+ {
+  "image": "decam 669945-S28-r",
+  "gaia_nearest_arcsec": 38.2,
+  "panstarrs_mean_within_10_arcsec": [
+   [
+    4.8,
+    "1",
+    "-999.0",
+    "-999.0"
+   ],
+   [
+    5.6,
+    "1",
+    "-999.0",
+    "-999.0"
+   ],
+   [
+    5.9,
+    "1",
+    "-999.0",
+    "-999.0"
+   ]
+  ],
+  "legacy_catalogue": "the viewer gave no catalogue for this place"
+ }
+]

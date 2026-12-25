@@ -43,3 +43,4 @@ if __name__ == '__main__':
     a = sys.argv
     if a[1] == 'places': places(a[2], a[3], json.load(open(out('P4r2') / 'chain.json'))['ground'])
     if a[1] == 'look': look(a[2])
+    if a[1] == 'look_b': look(a[2], 'places_b.json', 'result_b.json')
