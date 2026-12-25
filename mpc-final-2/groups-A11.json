@@ -1,0 +1,147 @@
+{
+ "object": "TMOA11",
+ "chi2": 15.838966716501012,
+ "groups": [
+  {
+   "group": "2010-10-06 to 2010-10-06",
+   "nights": 1,
+   "linear_largest_shift_3sigma_arcsec": 0.41956314256356503,
+   "across_arcsec": 0.3748920107745031,
+   "offset_from_the_others_arcsec": [
+    0.0021107395558016342,
+    -0.052859180517385425
+   ],
+   "offset_chance": 0.919587456812231,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 5082.383670469254,
+   "at_direction_deg_from_east_to_north": 36.717071660410525,
+   "rise_at_linear_limit": [
+    10.283199411247438,
+    7.716805753008007
+   ],
+   "passes": true
+  },
+  {
+   "group": "2011-11-02 to 2011-11-02",
+   "nights": 1,
+   "linear_largest_shift_3sigma_arcsec": 0.25895485829672327,
+   "across_arcsec": 0.25376258270402013,
+   "offset_from_the_others_arcsec": [
+    0.02094462306445122,
+    0.09064692034630166
+   ],
+   "offset_chance": 0.5548356563470078,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 13211.544987131161,
+   "at_direction_deg_from_east_to_north": 225.0,
+   "rise_at_linear_limit": [
+    3.7589211868579895,
+    14.241079696125947
+   ],
+   "passes": true
+  },
+  {
+   "group": "2012-01-28 to 2012-02-15",
+   "nights": 2,
+   "linear_largest_shift_3sigma_arcsec": 0.23297274562538506,
+   "across_arcsec": 0.17518487320632345,
+   "offset_from_the_others_arcsec": [
+    -0.02861696583453515,
+    -0.04311642867641148
+   ],
+   "offset_chance": 0.777882075013801,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 16425.417965590696,
+   "at_direction_deg_from_east_to_north": 32.01254303036437,
+   "rise_at_linear_limit": [
+    12.640713536562004,
+    5.359285655249273
+   ],
+   "passes": true
+  },
+  {
+   "group": "2014-08-13 to 2014-08-13",
+   "nights": 1,
+   "linear_largest_shift_3sigma_arcsec": 0.25155477833995127,
+   "across_arcsec": 0.14422526415390247,
+   "offset_from_the_others_arcsec": [
+    0.01007893377682297,
+    0.01690535694969001
+   ],
+   "offset_chance": 0.9523256541580386,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 14182.087035231967,
+   "at_direction_deg_from_east_to_north": 201.22025637708458,
+   "rise_at_linear_limit": [
+    7.889906491196388,
+    10.110071756307363
+   ],
+   "passes": true
+  },
+  {
+   "group": "2017-08-24 to 2017-08-24",
+   "nights": 1,
+   "linear_largest_shift_3sigma_arcsec": 0.137284413548113,
+   "across_arcsec": 0.12014338073176853,
+   "offset_from_the_others_arcsec": [
+    0.001357109748781474,
+    -0.02118901939176051
+   ],
+   "offset_chance": 0.8694355828546538,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 47725.36839475085,
+   "at_direction_deg_from_east_to_north": 11.637192915874184,
+   "rise_at_linear_limit": [
+    9.386119249070045,
+    8.613881312468617
+   ],
+   "passes": true
+  },
+  {
+   "group": "2017-11-24 to 2017-11-24",
+   "nights": 1,
+   "linear_largest_shift_3sigma_arcsec": 0.22785819613563782,
+   "across_arcsec": 0.1641280757704187,
+   "offset_from_the_others_arcsec": [
+    -0.018860436436051176,
+    -0.032152777597488004
+   ],
+   "offset_chance": 0.8442752740011016,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 17241.345835066117,
+   "at_direction_deg_from_east_to_north": 18.204922320636967,
+   "rise_at_linear_limit": [
+    11.208820688002891,
+    6.7911942184528655
+   ],
+   "passes": true
+  },
+  {
+   "group": "2018-10-02 to 2018-11-04",
+   "nights": 3,
+   "linear_largest_shift_3sigma_arcsec": 0.1765818938530016,
+   "across_arcsec": 0.12539480117541216,
+   "offset_from_the_others_arcsec": [
+    0.01227384087746177,
+    0.03365848193806351
+   ],
+   "offset_chance": 0.7505449249635151,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 28736.031281519066,
+   "at_direction_deg_from_east_to_north": 201.60053946827207,
+   "rise_at_linear_limit": [
+    6.573702754379514,
+    11.426283817574024
+   ],
+   "passes": true
+  }
+ ],
+ "passes": true
+}
