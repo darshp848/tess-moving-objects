@@ -1,6 +1,6 @@
 # Known-object check of the 64 open signals
 
-Written 25 December 2026, 01:29 UTC by a helper of session open-1. No astronomer has checked this work. Nothing was sent to anyone.
+Written 25 December 2026, 02:07 UTC by a helper of session open-1. No astronomer has checked this work. Nothing was sent to anyone.
 
 **Three of the 64 are objects listed by others: C9, C48 and C69.** For the other 61 no listed object was found in the lists below. That does not mean that nobody knows them.
 
@@ -12,6 +12,27 @@ Written 25 December 2026, 01:29 UTC by a helper of session open-1. No astronomer
 | C48, S29 1-1, z 8.6 | NSC0689 (a 59.4, e 0.42, i 38.0, r 37 au) | F. Giorgi, Zenodo 25157200 | published orbit, 8 detections on 6 nights, 2013 to 2019 | 12" at mid-sector | S2 1-1 slow (883.6, 863.8), z 7.3, 4" away |
 
 The orbits were fitted without the TESS track. Three copies of each track moved by 0.5 deg fail (chi2 over 30,000). Brightness agrees: V about 21.8, 21.5 and 22.7 expected, 22.0, 21.9 and 22.7 in TESS. The older note "C48: no match in S2 1-1" (`OBJECTS.md`) does not hold. Doubts: Giorgi marks NSC0689 as weak after an audit; two TESS peaks on its orbit speak for it. The 8-day MPC arc of 2026 WM7 alone proves nothing (it also joins moved tracks); the places of 2014 to 2018 do. States of the three orbits for other dates: `known.json`, key `identified`.
+
+## The three signals seen again
+Written 25 December 2026, 02:07 UTC. C73 (A34), C17 (A33) and C76 (A35) now have ground places on several nights. I fitted each orbit again from those places and the track. **Nothing listed fits any of the three.** That is a statement about these lists on this date, not about priority.
+
+| | C73 (A34) | C17 (A33) | C76 (A35) |
+|---|---|---|---|
+| Places used | 6, 30 January to 7 February 2021 | 11, October 2018 to March 2019 | 11, June 2019 to September 2024 |
+| a, e, i, r (au, deg) | 15.7, 0.676, 19.0, 5.1 | 15.3, 0.583, 20.3, 7.0 | 44.0, 0.373, 19.4, 27.6 |
+| Error of the prediction | 45" mid-2020, 2' mid-2021, 9' mid-2022, 28' mid-2026 | 9" in 2021, 15" in 2022, 34" in 2026 | under 0.5" from 2017 to 2026, 6" in 2000 |
+| 1. Short-arc orbits and comets on their own last day (222,513 orbits and comet dates): candidates / joint orbit | 93 / 0 (12 moved copies: 50 to 91 / 0) | 0 / 0 | 0 / 0 |
+| 2. Tracklets 1995 to 2026 (2,516,921): in the error region / like motion / joint orbit | 58 / 2 / 2 (20 moved copies: 1 to 9 like motion, 1 to 8 joint) | 0 / 0 / 0 | 0 / 0 / 0 |
+| 3. Published places of others (86,267) inside 4 sigma | 1, a table of infrared star visits | 0 | 0 |
+| 4. Nearest orbit in shape | C/2017 U5: q 4.33 against 5.09, node 163 against 143 | 2025 RY11: e 0.82 against 0.58 | GCT0331: q 24.8 against 27.5, i 21.6 against 19.4 |
+| 5. JPL sb_ident, 0.1 deg around, two dates | none; none | 2021 RB4 142" and 2017 VL76 248" away; 645409 127" away | June 2019: nearest 260" away, V 24.0; September 2024: 2025 VE39 291" away, V 23.0 |
+
+- **C73, comets:** all JPL comets with their first and last dates since 1999 (short arcs included) and the MPC comet file (4,681 entries) were compared. None fits. C/2017 U5 is the most alike, but it has another orbit, and JPL lists nothing at the places of C73. The two tracklets that can be joined (P10BNBg, F51, July 2017, and C1E1T35, V00, March 2026) are chance level: moved copies give as many. For C73 the lists of 2022 and later are a weak test, because the error is large. More nights in 2020 or 2021 to 2022 would make it a strong one.
+- **C17:** the two tracklets of 2022 that were open are decided: C7EJKV2 is 57 arcmin and P21sbYD 149 arcmin from the place, the error is 16". They belong to something else. The nearest tracklet of any motion is 5 arcmin off and moves like a main-belt asteroid.
+- **C76:** the nearest tracklet of any motion is 4.6 arcmin off and moves like an asteroid. **2025 VE39 is another object:** on the days when it was observed (16 to 23 November 2025) JPL puts it 39.9 arcmin from the orbit of C76, whose error there is 0.2". JPL shows it only 4.9 arcmin from C76 in September 2024, with a like motion; that is an extrapolation of an 8-day arc over 14 months, so it does not count. No tracklet of the file lies on this orbit.
+- **Well-observed orbits** are covered by JPL (line 5) and by line 1, where all 1.6 million orbits were used. For C17 one asteroid of the main belt (381967) comes within 4 sigma on its last day in 2026; its orbit is well known and is another one; moved copies give 0 to 3 such cases.
+- **Tests:** the orbit of GCT0044 from places of 2014 to 2018 gives back 2026 WM7 on its last day in December 2026, 1.2" off. An orbit from two real Subaru tracklets of link S010 finds the third within 1".
+- **Not checked:** objects with places held back by OrbitSift (orbit shape only), the MPC confirmation pages, private lists. Tracklets before 1995 are left out.
 
 ## Lists, fetched 25 December 2026, 00:22 UTC
 MPCORB, DAILY, Distant (1,603,986 orbits); JPL comets (4,099); MPC isolated tracklets (4,634,917 places, 1,239,437 tracklets, May 2018 to today); SkyDex commit 0c0a457c (8,330 tables); OrbitSift v6 (11,018 places, 548 names); Giorgi Table S1 (2,194 orbits with a state); Han et al. 2026 elements (the table of the known-object desk; the paper was not read again).
@@ -29,7 +50,7 @@ MPCORB, DAILY, Distant (1,603,986 orbits); JPL comets (4,099); MPC isolated trac
 - Tracks moved by 0.5 to 3 deg: joint fits: 42 moved tracks, 2 with a fitting MPC object, 0 OrbitSift, 1 SkyDex (the signals, 64 tracks: 2, 2, 0); tracklets: 128 moved tracks, 0 with a fitting tracklet (signals, 64 tracks: 0); places: 256 moved tracks, 3 within 3 px of a reported orbit moved along itself, 2 of a weak one (signals, 64 tracks: 5 and 1); numbers in `known.json`, key `moved_controls`. The joint fits were stopped by the time limit after about one moved copy for two thirds of the signals. For Giorgi's list only the three moved copies of C48 were tried.
 
 ## Not checked
-OrbitSift objects whose places are held back (110; only their curve was compared); TESS objects of Han et al. without places (only distance and tilt, no agreement); tracklets outside 75 days, except for C17, C56 and C76; other private lists; moons of planets only within 6 deg. MPCORB orbits of two or more oppositions with poor orbits were moved along themselves; the extra joint fit for them was not finished (no result is used).
+OrbitSift objects whose places are held back (110; only their curve was compared); TESS objects of Han et al. without places (only distance and tilt, no agreement); tracklets outside 75 days, except for C17, C56, C73 and C76; other private lists; moons of planets only within 6 deg. MPCORB orbits of two or more oppositions with poor orbits were moved along themselves; the extra joint fit for them was not finished (no result is used).
 
 ## One line per signal
 "Joint fits tried" counts the objects that came near the orbit cloud. V is from TESS.
@@ -47,7 +68,7 @@ OrbitSift objects whose places are held back (110; only their curve was compared
 | C13 | S43 1-2 fast (1047.2, 1450.1) | 8.4 | 22.2 | 15.614 +14.232 | 151; (222831) 2002 EE8 13' | 0, 0 fit | 32 | **nothing**. Single tracklets of the Centaur WHOLE-ITF-CEN01 can be joined, but its own orbit is about 16 deg away |
 | C15 | S38 1-4 slow (1231.4, 1319.6) | 8.3 | 22.6 | 217.134 -28.741 | 26; 2026 HF28 35' | 0, 0 fit | 61 | **nothing**. 2000 FY53 (chance 0.03, but it would be V 24); one moved track fits it better. 2026 GM24, GG27, HH17, HB20: no joint orbit |
 | C16 | S19 1-4 fast (1213.5, 945.0) | 8.3 | 21.2 | 85.154 +34.568 | 2; (717021) 2016 ND21 62' | 0, 0 fit | 58 | **nothing** |
-| C17 | S8 1-1 fast (1863.2, 1172.3) | 8.1 | 22.6 | 139.154 -8.810 | 8; 2026 EL122 69' | 0, 0 fit | 66 | **nothing**. With the two ground nights: nearest catalogue orbit 21 arcmin. Two tracklets of 2022 can be joined, but moved lists give as many |
+| C17 | S8 1-1 fast (1863.2, 1172.3) | 8.1 | 22.6 | 139.154 -8.810 | 8; 2026 EL122 69' | 0, 0 fit | 66 | **nothing**. Seen again (A33), see the section above; the two tracklets of 2022 are excluded |
 | C18 | S7 1-4 fast (301.0, 25.1) | 8.1 | 21.5 | 118.440 +14.659 | 5; 2014 WW508 140' | 0, 0 fit | 39 | **nothing** |
 | C19 | S8 1-4 fast (1531.8, 1059.8) | 8.1 | 22.1 | 135.644 +4.529 | 10; 2016 AU404 70' | 0, 0 fit | 67 | **nothing** |
 | C21 | S23 1-2 fast (1110.7, 1511.9) | 8.0 | 22.5 | 193.331 +17.449 | 10; P/2009 Q5 (McNaught) 53' | 0, 0 fit | 80 | **nothing** |
@@ -92,10 +113,10 @@ OrbitSift objects whose places are held back (110; only their curve was compared
 | C70 | S95 1-2 fast (145.2, 1176.6) | 11.9 | 22.2 | 328.674 -39.270 | 3; C/2025 L2 (MAPS) 105' | 0, 0 fit | 10 | **nothing** |
 | C71 | S27 1-1 slow (1582.4, 2040.4) | 11.0 | 22.4 | 297.739 -39.652 | 0; none | 0, 0 fit | 45 | **nothing**. GCT0112 was far away on its orbit |
 | C72 | S44 1-3 fast (1960.6, 244.5) | 11.0 | 21.9 | 40.078 +16.907 | 227; 2006 QP180 9' | 0, 0 fit | 62 | **nothing** |
-| C73 | S32 1-1 fast (678.6, 1219.7) | 10.5 | 22.4 | 64.547 -1.877 | 5; (527604) 2007 VL305 74' | 0, 0 fit | 11 | **nothing** |
+| C73 | S32 1-1 fast (678.6, 1219.7) | 10.5 | 22.4 | 64.547 -1.877 | 5; (527604) 2007 VL305 74' | 0, 0 fit | 11 | **nothing**. Seen again (A34), see the section above; no listed object fits |
 | C74 | S37 1-1 fast (1868.8, 962.3) | 10.1 | 22.5 | 191.546 -31.875 | 9; 2026 HG21 20' | 0, 0 fit | 81 | **nothing** |
 | C75 | S95 1-2 fast (1518.5, 1556.9) | 9.9 | 22.5 | 336.356 -33.801 | 7; 2014 SS403 26' | 0, 0 fit | 27 | **nothing** |
-| C76 | S69 1-4 slow (588.3, 2001.5) | 8.4 | 22.5 | 350.070 -24.942 | 47; (802132) 2015 BT53 22' | 0, 0 fit | 46 | **nothing**. 2025 VE39 rejected: 45 arcmin from the ground places, joint chi2 9284. With the four ground nights nothing else fits either |
+| C76 | S69 1-4 slow (588.3, 2001.5) | 8.4 | 22.5 | 350.070 -24.942 | 47; (802132) 2015 BT53 22' | 0, 0 fit | 46 | **nothing**. Seen again (A35), see the section above; 2025 VE39 rejected (40 arcmin off on its own last day) |
 | C77 | S32 1-2 slow (365.0, 1019.4) | 8.2 | 21.5 | 75.337 -1.655 | 3; C/2007 M5 (SOHO) 99' | 0, 0 fit | 3 | **nothing** |
 | C78 | S71 2-4 slow (2020.5, 1025.0) | 8.1 | 22.5 | 60.434 +7.954 | 15; (90377) Sedna 27' | 0, 0 fit | 53 | **nothing** |
 | C79 | S67 1-4 slow (625.8, 1801.7) | 10.7 | 22.2 | 292.954 -39.762 | 4; 2015 XR483 47' | 0, 0 fit | 0 | **nothing**. 2025 MZ395: no joint orbit |

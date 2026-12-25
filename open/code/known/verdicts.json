@@ -45,11 +45,11 @@
 ],
 "C76": [
 "nothing",
-"2025 VE39 rejected: 45 arcmin from the ground places, joint chi2 9284. With the four ground nights nothing else fits either"
+"Seen again (A35), see the section above; 2025 VE39 rejected (40 arcmin off on its own last day)"
 ],
 "C17": [
 "nothing",
-"With the two ground nights: nearest catalogue orbit 21 arcmin. Two tracklets of 2022 can be joined, but moved lists give as many"
+"Seen again (A33), see the section above; the two tracklets of 2022 are excluded"
 ],
 "C6": [
 "nothing",
@@ -94,5 +94,9 @@
 "C51": [
 "nothing",
 "Two tracklets of 27 January 2022 (C094055, C0945X5, station V00, one source) lie 45\" from the cloud, but no good joint orbit (chance 0.003), speed of a main-belt asteroid and 1 mag brighter"
+],
+"C73": [
+"nothing",
+"Seen again (A34), see the section above; no listed object fits"
 ]
 }
