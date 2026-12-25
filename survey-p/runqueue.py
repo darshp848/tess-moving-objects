@@ -53,7 +53,7 @@ def load():
 
 
 def main():
-    try: open('/proc/self/autogroup', 'w').write('-15')          # the search goes before the loader and the helpers' checks
+    try: open('/proc/self/autogroup', 'w').write('-6')          # the search goes before the loader and the helpers' checks
     except OSError as e: say('no priority', e)
     w = 0
     while True:

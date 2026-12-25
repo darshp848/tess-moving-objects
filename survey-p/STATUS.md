@@ -5,3 +5,6 @@ AI session; no astronomer has checked this. Nothing was sent to anyone. Times ar
 - **00:22** Rule for fields pushed (`FIELD-RULE.md`).
 - **00:39** Check on S19 1-2 passed: all 135 fast and 52 slow peaks of the record are found again with the same z, counts and depth equal (`results/part-check/`).
 - **00:39** Test field S42 1-2 started. S43 1-3 is loading. Two helpers build the known-object check and the ground follow-up.
+- **01:15** S42 1-2 searched: fast 8 forward and 1 reversed peak of z 7.5 or more (5 forward are known objects), slow 4 and 1 (all 4 known). **It failed the test:** half of the planted slow objects are found only down to V 20.8, because of scattered light.
+- **01:21** Light check added to the rule (`FIELD-RULE.md`, entry 2). Sectors 42, 51, 55, 70 and 91 are out, 43, 44, 82 and 83 are in.
+- **01:27** S43 1-3 searched: fast 2 and 0, slow 1 and 1. All three forward peaks are known (Chiron, C/2023 RS61, 2014 OB394). Its test with planted objects and shuffled tracks runs now. S83 1-4 is loading.
