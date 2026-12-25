@@ -1,0 +1,22 @@
+{
+"C16": "**Probably false** from this test: 5% lost, at the limit and not under it.",
+"C6": "**False** (rule F1): 1 of 40 lost, nothing in the cloud. A spread-out source is not excluded.",
+"C53": "**False** (rule F1): none lost, nothing in the cloud. A spread-out source is not excluded.",
+"C72": "**False** (rule F1): none lost, nothing in the cloud. A spread-out source is not excluded.",
+"C5": "Open. A pointer; the later test night decided nothing ([pred/C5_g96.md](pred/C5_g96.md)).",
+"C39": "Open. The wide sum is over the limit; it holds a moving source of 6 January 2022 that did not come back ([pred/C39_g96.md](pred/C39_g96.md)).",
+"C47": "Open. **The strongest pointer** ([pred/C47_g96.md](pred/C47_g96.md)).",
+"C10": "Open. A weak pointer: only two nights, a near-polar orbit, most planted stars missed, no unread night.",
+"C25": "Taken over by the lead; found on 5 January 2022. The sum of six other nights is below.",
+"C13": "Open, no result: the search itself lost most planted stars in this wide cloud.",
+"C44": "Open, no result: the search lost most planted stars. With a fuller setting S/N rose from 5.2 to 6.1, a weak pointer at most.",
+"C21": "Open, no result: the search itself lost most planted stars in this wide cloud.",
+"C59": "Open, no result: the search itself lost most planted stars in this wide cloud.",
+"C78": "Open: too many stars lost.",
+"C49": "No image.",
+"C4": "No image.",
+"C15": "No image.",
+"C63": "No image.",
+"C50": "One night only, not opened.",
+"C67": "One night only, not opened."
+}
