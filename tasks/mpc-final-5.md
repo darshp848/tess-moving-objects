@@ -1,0 +1,21 @@
+# Last check of A36 (P4) before it is reported
+
+Written 25 December 2026. Work on branch `mpc-final-5`, push there only. **You send nothing to anyone.** The owner has allowed the lead assistant to report A36 to the Minor Planet Center and to put it on SkyDex if it passes the same checks as the ten objects before it. No other object is part of this.
+
+## Input
+Branch `report-5`: `assistant/report/mpc-a36/TMOA36.psv` and `report-5/HOW.md` (which positions are in, which are out, and the rule, which was in use before for A19, A24, A32 and A35). The measurements are on branch `p4-1` (`p4/RESULT.md`, `REVIEW.md`, `JOB1.md`, `positions.json`, `first*.json`, `second/`, `known/KNOWN.md`), the find on branch `survey-p` (`survey-p/RESULT.md`, `survey-p/follow/`).
+
+## Do this
+1. **Everything that `tasks/mpc-final.md` asks** for an object: the fit by `tools/splits.py` (branch `tools-1`; stations 645, T14 and W84, take their constants from the Center's list of observatory codes) and by one public program, the leave-out tests, the range of orbits within 3 sigma, the file check line by line against the image headers. Same pass rules, word for word.
+2. **The group rule of `tasks/mpc-final-2.md`:** no group of nights may be movable by more than 10 arcsec. Test also: without the Sloan frames, without the CFHT night, without 2024. `p4-1` says that the rule fails if 2015 and the Sloan frames are both missing; 2015 is not in this file, so say plainly what the rule rests on.
+3. **The positions that were left out** (29 October 2015; the Sloan i frame of 19 September 2001; the CFHT B frame; the frames in `p4/left_out.json`): where do they lie against the orbit from the file alone? They do not go into the file whatever you find. Say it plainly if one of them speaks against the object.
+4. **The old images deserve doubt first, because they stretch the arc from 8 to 24 years.** (a) CFHT, 11 September 2001: 80 s, S/N 28, one frame that counts. Is the source fixed? Look at deep images of other years at that place. Is it a known asteroid, a ghost or a chip defect? The B frame 198 s later: does the source move as A36 should, and why is it brighter than expected? (b) Sloan, 3 September 2000 and 19 September 2001: S/N 7 to 8. With the orbit from all other nights of the file: how large is the region, and how often does a moved region of that size hold a source that both programs would accept? Is there anything at those places in deep images of other nights? (c) Fit the orbit from 2016 to 2024 alone and say how far it passes from each old place, in arcsec and in units of its error.
+5. **The time of the Sloan frames.** Which moment does the header mean for the row of the object? Compare known asteroids in the same frames with their places from JPL. State the error in seconds and in arcsec for A36.
+6. **Whose images are these?** `KNOWN.md` names a team that searched the DECaLS images for distant objects and three groups that searched a public catalogue. Look once more for lists of theirs that are public today and compare place, motion and brightness. Then once more: listed objects of all classes (JPL and the Center's orbit files, with a test object that shows that the query works) and isolated tracklets at the 8 nights of the file.
+7. **Is it one object and is it the TESS signal?** How far does the orbit from the file alone pass from the TESS track of Sector 83, in units of its error? The TESS signal of Sector 56 did not pass its test: say what that means, and do not try it again with other settings.
+8. **Words of the file.** Is every comment line true? Are the station codes, telescopes, pixel scales, bands and the reference of the magnitudes right?
+
+## Output
+`mpc-final-5/RESULT.md`: first line **PASS** or **FAIL** with the first 16 characters of the file's sha256, then the main doubt in one sentence, then the tables. `mpc-final-5/orbits.json` in the layout of `mpc-final/orbits.json`. A position that fails is named; do not change a rule and do not drop it silently. If A36 turns out to be known, or a list of another team holds it, push `ALERT.md` at once.
+A reviewer on the Fable model gets the file and the code, not your numbers, and says whether it would report the object.
+No astronomer has checked this work; say so. Plain words, no personal data, no local paths. Contact nobody, publish nothing.
