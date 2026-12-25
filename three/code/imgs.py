@@ -42,13 +42,13 @@ class Chip:
         with ThreadPoolExecutor(2) as p: a, q = p.map(lambda k: chipfile(k, name), ('image', 'dq'))
         h = fits.open(a, memmap=False); s.h = h[0].header; s.h1 = h[-1].header; d = h[-1].data.astype(np.float32).copy(order='C'); s.q = fits.open(q, memmap=False)[-1].data.astype(np.int16); s.w = WCS(s.h1); s.bad = np.isin(s.q, BADQ) | ~np.isfinite(d) | (d == 0); d[s.bad] = 0
         s.px = .262; s.gain = None; s.exp = float(s.h.get('EXPTIME', 1)); s.mjd = float(s.h.get('MJD-OBS', 0)) + s.exp / 172800; s.setup(d, zp)
-    def setup(s, d, zp):
+    def setup(s, d, zp, sig=None):
         b = sep.Background(d, mask=s.bad, bw=64, bh=64); s.a = d - b.back(); s.a[s.bad] = 0; s.rms = b.globalrms; s.zp = zp
         o = sep.extract(s.a, 8., err=s.rms, mask=s.bad); k = (o['flag'] == 0) & (o['peak'] < 3e4) & (o['peak'] > 15 * s.rms) & (o['a'] / o['b'] < 1.3); r = np.sqrt(o['a'] * o['b']); r = r[k & (r > .9)]
         s.sig = 1.9
         if len(r) >= 8:                                    # width of the stars from fits, not from moments
             m = np.percentile(r, 30); st = o[k & (abs(np.sqrt(o['a'] * o['b']) / m - 1) < .25)][:60]; f = [s.fit(x, y) for x, y in zip(st['x'], st['y'])]; f = [q['sig'] for q in f if q]; s.sig = float(np.median(f)) if f else 1.9
-        s.fwhm = s.sig * 2.355 * s.px; s.G = gaussian_filter(s.a, s.sig); n = gaussian_filter((~s.bad).astype(np.float32), s.sig); s.G /= np.maximum(n, .3); g = s.G[~s.bad][::37]; med = np.median(g); s.sd = 1.4826 * np.median(abs(g - med)); s.sn = ((s.G - med) / s.sd).astype(np.float32); s.sn[n < .75] = np.nan; del s.G, n; s.flux1 = 1 / (4 * np.pi * s.sig**2)        # peak of the filtered map of a star of flux 1
+        s.sig = sig or s.sig; s.fwhm = s.sig * 2.355 * s.px; s.G = gaussian_filter(s.a, s.sig); n = gaussian_filter((~s.bad).astype(np.float32), s.sig); s.G /= np.maximum(n, .3); g = s.G[~s.bad][::37]; med = np.median(g); s.sd = 1.4826 * np.median(abs(g - med)); s.sn = ((s.G - med) / s.sd).astype(np.float32); s.sn[n < .75] = np.nan; del s.G, n; s.flux1 = 1 / (4 * np.pi * s.sig**2)        # peak of the filtered map of a star of flux 1
     def fit(s, x, y, n=7):
         i, j = int(round(x)), int(round(y)); ny, nx = s.a.shape
         if not (n <= i < nx - n and n <= j < ny - n): return None
@@ -68,8 +68,8 @@ class Chip:
         return None if np.isnan(v).mean() > .4 else float(np.nanmax(v))
 class Arr(Chip):
     """A chip from arrays: data, bad-pixel mask, WCS, seconds, UTC middle (MJD), zero point (counts per second), pixel size, gain."""
-    def __init__(s, name, d, bad, w, exp, mjd, zp, px, gain):
-        s.name, s.w, s.exp, s.mjd, s.px, s.gain, s.h, s.h1 = name, w, exp, mjd, px, gain, {}, {}; d = d.astype(np.float32).copy(order='C'); s.bad = bad | ~np.isfinite(d); d[s.bad] = 0; s.setup(d, zp)
+    def __init__(s, name, d, bad, w, exp, mjd, zp, px, gain, sig=None):
+        s.name, s.w, s.exp, s.mjd, s.px, s.gain, s.h, s.h1 = name, w, exp, mjd, px, gain, {}, {}; d = d.astype(np.float32).copy(order='C'); s.bad = bad | ~np.isfinite(d); d[s.bad] = 0; s.setup(d, zp, sig)
 def inside(ra, de, RA, DE):
     """chi2 of places (ra, de) in the cloud (RA, DE) with a floor of 0.7 arcsec, and distance to the nearest member (arcsec)."""
     m0, d0 = np.median(np.unwrap(RA, period=360)), np.median(DE); c = np.cos(np.radians(d0)); P = np.c_[((RA - m0 + 180) % 360 - 180) * c, DE - d0] * 3600; q = np.c_[((np.atleast_1d(ra) - m0 + 180) % 360 - 180) * c, np.atleast_1d(de) - d0] * 3600; V = np.cov(P.T) + np.eye(2) * .5; m = P.mean(0)
