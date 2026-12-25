@@ -23,3 +23,11 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **S46 1-4, signal by signal.** C40, C45, C52, C62 and C64 are false (F3, the summed light is longer than a star). C51 and C65 lose their S/N in the same way when the asteroid hours are left out, but meet no written rule. C39 stays: star-like, both halves alike, hardly touched by listed asteroids. C40 and C62 are lent light from the same asteroid, (235307) 2003 UX112. In C64 the last eighth of the sector was spoilt by my cleaning (strong negative light) and was left out for signal and copies alike.
 
 **C41** meets no written rule, because its path leaves the chip in the second half and only 64% of copies reach S/N 6.5. Still, S/N 1.8 is lower than 95% of the copies give, and the survey's light came from one half only.
+
+**C28 is in a second sector.** Sector 8 2-4, S/N 48, box pushed before loading. The two TESS tracks alone put it 3.2 arcsec from the DECam source of 23 January 2021. One orbit through all: q 17.87 au, e 0.971, i 55.15 degrees, chance 0.95 (`joint28` in `open/tess.json`). Doubts: the planted copies in this wide bundle came back much weaker than the source (reason not found), the width of the picture was not measured, and a second program has not repeated it.
+
+**C76 is in a second sector.** Sector 107 1-3, S/N 6.3 in a box of under 0.1 pixel, just over the limit of 6. No known object of the right kind lay in that window. Asteroid hours there: 4 of 689.
+
+**C39 has weak light in two more sectors.** S44 4-2 gives S/N 5.8 and S45 2-4 gives 3.8, both under the limit of 6. All three tracks lie on one orbit (chance 0.94, r 12 au, i 21 degrees). That comparison was made after both peaks were known. It stays open.
+
+**C78 is not in S70 4-2** on the orbit with its two ground places: S/N 0.3, lower than all 60 planted copies (V 22.55 and 23.05). F2 as written asks for more, so C78 is not called false here.

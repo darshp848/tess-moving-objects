@@ -20,15 +20,17 @@ for f in sorted(SC.glob('p3_*.json')):
     d = json.load(open(f)); t = d['test']; p = d.get('planted')
     if not p: continue
     ch = 'S%d %d-%d' % tuple(d['chip']); g = t['joint'] if isinstance(t['joint'], dict) else dict(chance=0.); C = [o for v in d.get('controls', {}).values() for o in v['mode'].values()]; nf = sum(o['best'] >= 5 and max(o['miss_px']) < 3 for o in C); J['with_ground_places'].setdefault(d['no'], []).append(d)
-    ok = t['best'] >= 6 and t['chance'] <= .01 and g['chance'] >= .01 and abs(t['V'] - t['V_expected']) <= 1; low = sum(a[0] <= t['best'] for a in p[0]['all'])
+    cx = d.get('chance_without_source', {}).get('chance', t['chance']); t['best'] = t.get('best_fine', t['best']); ok = t['best'] >= 6 and cx <= .01 and g['chance'] >= .01 and abs(t['V'] - t['V_expected']) <= 1; low = sum(a[0] <= t['best'] for a in p[0]['all'])
     v = 'passes the written rule' if ok else 'false (F2)' if p[1]['best_at_5'] >= .95 * p[1]['n'] and d['bundle_on_chip'] >= .95 and nf else 'not seen; no F2 (copies not found often enough)'
-    T4.append(f"| {d['no']} | {ch} | {d['region'][0]} x {d['region'][1]} | {d['bundle_on_chip']:.2f} | {t['best']:.1f} | {t['chance']:.3f} | {p[0]['V']:.2f}: {p[0]['best_at_5']}/{p[0]['n']} | {p[1]['V']:.2f}: {p[1]['best_at_5']}/{p[1]['n']} | {low}/{p[0]['n']} | {nf} of {len(C)} | {v} |")
+    T4.append(f"| {d['no']} | {ch} | {d['region'][0]} x {d['region'][1]} | {d['bundle_on_chip']:.2f} | {t['best']:.1f} | {cx:.3f} | {p[0]['V']:.2f}: {p[0]['best_at_5']}/{p[0]['n']} | {p[1]['V']:.2f}: {p[1]['best_at_5']}/{p[1]['n']} | {low}/{p[0]['n']} | {nf} of {len(C)} | {v} |")
 for f in sorted(SC.glob('p2_*.json'), key=lambda f: int(f.stem[4:])):
     r = json.load(open(f)); J['reload'][r['no']] = r; p = r['planted']; T2.append(f"| {r['no']} | {r['z_survey']:.1f} | {r['z']:.1f} | {p['z_pct_5_50_95'][0]:.1f} / {p['z_pct_5_50_95'][1]:.1f} | {p['share_over_6p5']:.2f} | {p['empty_places_pct_50_95_max'][1]:.1f} | {r['width']['ratio'][0]:.1f} x {r['width']['ratio'][1]:.1f} ({r['width']['copies_ratio_95'][0]:.1f}) | {r['half_ratio']:.2f} ({r['half_diff_sigma']:.1f}) | {r['z_without_bright']:.1f} | {r['z_forward_orbits']} / {r['z_backward_orbits']} | {', '.join(q + (' (narrowly)' if q == 'F3 wide' and all(a <= 1.15 * b for a, b in zip(r['width']['ratio'], r['width']['copies_ratio_95'])) else '') for q in r['rules']) or 'none'} |")
 for no, r in J['reload'].items():
     if 'without_catalogued_asteroids' in r and r['lent_light']['largest']: a, l = r['without_catalogued_asteroids'], r['lent_light']; b = l['largest'][0]; T3.append(f"| {no} | {a['bins_cut']} | {r['z']:.1f} | {a['z']:.1f} | {a['z_expected']:.1f} | {r['flux']:.2f} | {l['sum']:.2f} | {b[1]} ({b[2]}, {b[0]:.2f}) |")
 f = SC / 'ast_46_1_4.json'
 if f.exists(): J['field_46_1_4'] = json.load(open(f))
+for n in ('joint39', 'joint28'):
+    if (SC / f'{n}.json').exists(): J[n] = json.load(open(SC / f'{n}.json'))
 json.dump(J, open(R / 'tess.json', 'w'), indent=0); notes = (R / 'code/tess/notes.md').read_text() if (R / 'code/tess/notes.md').exists() else ''
 (R / 'TESS.md').write_text(f"""# TESS checks of the open signals (session open-1)
 

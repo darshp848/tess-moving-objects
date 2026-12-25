@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 02:07 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 02:16 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -28,11 +28,20 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 
 **C41** meets no written rule, because its path leaves the chip in the second half and only 64% of copies reach S/N 6.5. Still, S/N 1.8 is lower than 95% of the copies give, and the survey's light came from one half only.
 
+**C28 is in a second sector.** Sector 8 2-4, S/N 48, box pushed before loading. The two TESS tracks alone put it 3.2 arcsec from the DECam source of 23 January 2021. One orbit through all: q 17.87 au, e 0.971, i 55.15 degrees, chance 0.95 (`joint28` in `open/tess.json`). Doubts: the planted copies in this wide bundle came back much weaker than the source (reason not found), the width of the picture was not measured, and a second program has not repeated it.
+
+**C76 is in a second sector.** Sector 107 1-3, S/N 6.3 in a box of under 0.1 pixel, just over the limit of 6. No known object of the right kind lay in that window. Asteroid hours there: 4 of 689.
+
+**C39 has weak light in two more sectors.** S44 4-2 gives S/N 5.8 and S45 2-4 gives 3.8, both under the limit of 6. All three tracks lie on one orbit (chance 0.94, r 12 au, i 21 degrees). That comparison was made after both peaks were known. It stays open.
+
+**C78 is not in S70 4-2** on the orbit with its two ground places: S/N 0.3, lower than all 60 planted copies (V 22.55 and 23.05). F2 as written asks for more, so C78 is not called false here.
+
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
 
 | signal | chip | S/N in the box | chance | 95% of moved clouds under | copies, same flux | copies, 0.5 mag fainter | beat the box | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|
+| C39 | S44 4-2 | 5.8 | 0.003 | 3.9 | 5/24 (median 4.03) | 1/24 | 1/24 | 1 of 4 | light at S/N 5 or more: look closer |
 | C40 | S45 2-1 | 2.0 | 0.395 | 3.6 | 2/24 (median 3.26) | 0/24 | 21/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C45 | S45 2-1 | 0.6 | 0.934 | 4.5 | 0/24 (median 2.38) | 0/24 | 23/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C51 | S45 2-1 | 2.9 | 0.196 | 3.9 | 2/24 (median 3.71) | 0/24 | 21/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
@@ -48,6 +57,8 @@ Known objects treated the same way (track in the other sector blurred, then clou
 |---|---|---|---|---|---|---|---|---|
 | S44 4-2 | 2018 WA21 | 22.34 | 27.247 | 0.43 | 3.2 | 0.4086 | [0.4, 0.2, 0.1] | no |
 | S44 4-2 | (685799) 2009 YR26 | 22.09 | 40.237 | 0.13 | 4.75 | 0.0201 | [2.5, 1.3, 0.8] | no |
+| S44 4-2 | (33340) 1998 VG44 | 21.36 | 29.712 | 0.33 | 5.36 | 0.0133 | [0.3, 0.2, 0.2] | yes |
+| S44 4-2 | 2021 CJ46 | 22.15 | 43.887 | 0.06 | 3.01 | 0.2919 | [27.3, 17.8, 9.6] | no |
 | S45 2-1 | (717021) 2016 ND21 | 22.02 | 8.727 | 5.94 | 8.84 | 0.0033 | [0.4, 0.4, 0.3] | yes |
 | S45 2-1 | 2021 CK46 | 22.12 | 42.072 | 1.42 | 3.25 | 0.0473 | [0.2, 0.1, 0.0] | no |
 | S45 2-1 | 2021 DS15 | 22.39 | 42.854 | 1.44 | 3.95 | 0.0532 | [0.4, 0.3, 0.3] | no |
@@ -62,6 +73,7 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 
 | signal | chip | region px | share on chip | best S/N | chance | copies at S/N 5+, expected V | 0.5 mag fainter | copies as low | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|---|
+| C28 | S8 2-4 | 713 x 145.2 | 0.96 | 47.9 | 0.003 | 20.79: 2/30 | 21.29: 0/30 | 30/30 | 2 of 2 | passes the written rule |
 | C56 | S30 1-1 | 428 x 24.7 | 1.00 | 5.0 | 0.073 | 22.69: 0/30 | 23.19: 0/30 | 26/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C76 | S107 1-3 | 0 x 0.0 | 1.00 | 6.3 | 0.002 | 22.58: 16/30 | 23.08: 4/30 | 26/30 | 0 of 0 | passes the written rule |
 | C78 | S70 4-2 | 6 x 0.1 | 1.00 | 0.3 | 0.918 | 22.55: 19/30 | 23.05: 2/30 | 0/30 | 1 of 1 | not seen; no F2 (copies not found often enough) |
@@ -86,6 +98,7 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C64 | 8.0 | 7.5 | 3.1 / 4.7 | 0.03 | 3.0 | 3.5 x 1.1 (2.6) | 0.72 (1.1) | 7.4 | 7.72 / None | F3 wide |
 | C65 | 8.0 | 6.4 | 3.4 / 4.5 | 0.03 | 3.2 | 2.6 x 1.2 (3.6) | 0.33 (3.2) | 5.7 | 6.37 / 6.38 | none |
 | C70 | 11.9 | 6.8 | 3.4 / 5.3 | 0.17 | 3.2 | 1.3 x 1.0 (1.8) | 0.77 (0.8) | 7.0 | 6.73 / None | none |
+| C74 | 10.1 | 8.7 | 3.1 / 4.1 | 0.00 | 2.6 | 0.9 x 1.1 (3.5) | 0.78 (1.1) | 8.7 | 8.71 / None | none |
 | K717021 | 16.0 | 13.7 | 7.5 / 9.1 | 1.00 | 2.6 | 1.0 x 1.0 (1.4) | 0.95 (0.3) | 13.2 | 13.73 / None | none |
 
 ### 2b. The same path without the hours in which a listed asteroid (V 15 to 24) is within 3 pixels
@@ -104,4 +117,5 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C62 | 144 | 7.2 | 1.3 | 6.2 | 0.25 | 0.26 | (235307) 2003 UX112 (20.44, 0.18) |
 | C64 | 89 | 7.5 | 2.4 | 6.8 | 0.31 | 0.23 | (59142) 1998 XD62 (19.45, 0.12) |
 | C65 | 136 | 6.4 | 1.8 | 5.6 | 0.25 | 0.28 | (238900) 2005 YT163 (20.26, 0.12) |
+| C74 | 8 | 8.7 | 8.6 | 8.6 | 0.33 | 0.01 | 2021 GS5 (19.13, 0.01) |
 | K717021 | 606 | 13.7 | -9.0 | 0.0 | 0.48 | 0.52 | (717021) 2016 ND21 (21.86, 0.49) |
