@@ -1,0 +1,368 @@
+[
+ {
+  "object": "A19",
+  "image": "1534609p",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A19",
+  "image": "1534610p",
+  "id": "M30",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.0037,
+  "sn_first": 8.0,
+  "sn_second": 11.41,
+  "diff_E_N": [
+   -0.177,
+   -0.003
+  ],
+  "sigma": [
+   -0.59,
+   -0.02
+  ],
+  "dt": -0.009,
+  "errors_second": [
+   0.237,
+   0.103
+  ],
+  "doubts_second": "Tie to Gaia has only 9 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.06 arcsec per axis is taken as the tie error. 3 of the tie stars are crossed by a masked column (under 20 percent of the star footprint); the fit leaves masked pixels out. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.70 arcsec in RA and 0.17 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec. Time doubt: UTCEND minus UTC-OBS is 347 s but EXPTIME is 300 s. The 47 s are taken to be readout after the shutter closed. If instead the shutter opened late, the middle time would be up to 47 s later.",
+  "accepted_by_numbers": false,
+  "counts": "no: 0.177 arcsec apart in RA, limit 0.15"
+ },
+ {
+  "object": "A19",
+  "image": "decam-193623-N20",
+  "id": "M16",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.135,
+  "sn_first": 6.0,
+  "sn_second": 7.2,
+  "diff_E_N": [
+   0.005,
+   -0.006
+  ],
+  "sigma": [
+   0.04,
+   -0.05
+  ],
+  "dt": -0.074,
+  "errors_second": [
+   0.091,
+   0.091
+  ],
+  "doubts_second": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A19",
+  "image": "decam-286349-S5",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A19",
+  "image": "decam-289629-N19",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A19",
+  "image": "decam-289670-N19",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A19",
+  "image": "decam-289711-N19",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A19",
+  "image": "decam-289797-N19",
+  "id": "M26",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.085,
+  "sn_first": 5.4,
+  "sn_second": 7.4,
+  "diff_E_N": [
+   -0.051,
+   0.034
+  ],
+  "sigma": [
+   -0.22,
+   0.14
+  ],
+  "dt": -0.032,
+  "errors_second": [
+   0.16,
+   0.185
+  ],
+  "doubts_second": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A19",
+  "image": "decam-289843-N19",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A19",
+  "image": "decam-289885-N19",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A19",
+  "image": "decam-414278-N14",
+  "id": "M04",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.095,
+  "sn_first": 5.7,
+  "sn_second": 5.4,
+  "diff_E_N": [
+   -0.01,
+   0.031
+  ],
+  "sigma": [
+   -0.05,
+   0.13
+  ],
+  "dt": -0.088,
+  "errors_second": [
+   0.129,
+   0.178
+  ],
+  "doubts_second": "LABEL DEPENDS ON A READING OF RULE 4. Strict reading: not seen, because the Legacy DR10 r stack shows S/N 7.2 within 1 arcsec. Reading used (written down before any image was opened, commit b6faec7): that stack holds this exposure and three more of the same night, so it cannot fail the place alone; the two deep-enough single exposures of other nights show nothing (S/N 1.7 and 1.8). S/N is only 5.4. A source of S/N 5.4 is at RA 162.1544949 Dec -6.7531704, 1.92 arcsec from the given place, mag 22.64 r, but it fails: rule 4: source of S/N 7.2 within 1 arcsec in the Legacy Surveys DR10 stack, band r (this stack band holds exposures of the measured night, so the signal may be the same object). If the stack band that holds same-night exposures were not counted, the label would be: seen Extra check, not counted for rule 4: the same source is in the two neighbouring exposures of the same night, 414277 (S/N 4.95) and 414279 (S/N 5.54), one minute before and after. So it is a sky source of that night, not a noise peak. Two other-night single exposures deep enough for it (541753, limit 22.86, and 803305, limit 23.72) show nothing (S/N 1.7 and 1.78). The r stack holds the four exposures of the measured night (414276 to 414279), which can explain the stack signal; this was not proven. By the letter of rule 4 the stack signal fails the place, so the label stays not seen. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with. The other-night exposure 820539 S27 (r, 175 s, 2019-02-07) was not served by the viewer (status 500, three tries); 803305 S30 was used in its place.",
+  "accepted_by_numbers": true,
+  "counts": "yes, see below"
+ },
+ {
+  "object": "A19",
+  "image": "decam-420184-N1",
+  "id": "M24",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.0725,
+  "sn_first": 5.4,
+  "sn_second": 7.2,
+  "diff_E_N": [
+   0.011,
+   0.007
+  ],
+  "sigma": [
+   0.09,
+   0.06
+  ],
+  "dt": -0.042,
+  "errors_second": [
+   0.084,
+   0.075
+  ],
+  "doubts_second": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A19",
+  "image": "decam-420185-N1",
+  "id": "M10",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.035,
+  "sn_first": 6.9,
+  "sn_second": 9.5,
+  "diff_E_N": [
+   -0.001,
+   0.012
+  ],
+  "sigma": [
+   -0.01,
+   0.13
+  ],
+  "dt": -0.037,
+  "errors_second": [
+   0.075,
+   0.075
+  ],
+  "doubts_second": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A19",
+  "image": "decam-862902-N3",
+  "id": "M18",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.0589,
+  "sn_first": 7.0,
+  "sn_second": 8.34,
+  "diff_E_N": [
+   0.003,
+   -0.017
+  ],
+  "sigma": [
+   0.02,
+   -0.12
+  ],
+  "dt": -0.007,
+  "errors_second": [
+   0.093,
+   0.108
+  ],
+  "doubts_second": "A fixed star lies about 3 arcsec from the source (seen on all other nights). Its wing may pull the position and the brightness. It was not fitted at the same time. false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A19",
+  "image": "decam-960161-S26",
+  "id": "M31",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.0859,
+  "sn_first": 13.7,
+  "sn_second": 17.58,
+  "diff_E_N": [
+   0.001,
+   0.001
+  ],
+  "sigma": [
+   0.03,
+   0.03
+  ],
+  "dt": -0.016,
+  "errors_second": [
+   0.036,
+   0.042
+  ],
+  "doubts_second": "Only i-band images of other nights cover the place: three single exposures, all deep enough. false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A32",
+  "image": "789146p",
+  "id": "M09",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.1037,
+  "sn_first": 13.6,
+  "sn_second": 17.47,
+  "diff_E_N": [
+   0.006,
+   -0.001
+  ],
+  "sigma": [
+   0.13,
+   -0.02
+  ],
+  "dt": 0.025,
+  "errors_second": [
+   0.032,
+   0.032
+  ],
+  "doubts_second": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Rule 5 note: sharp pixels (over 6 sigma above the 5x5 median) lie at [8.8] px from the source centre (FWHM is 4.1 px). A first version of the test, over the whole 25 px stamp, gave one pixel 7.6 sigma above the fitted shape and would have failed rule 5. The test was then limited to the footprint of the star shape (above 10% of its peak, plus 1 px), because a cosmic ray elsewhere in the stamp is not on the source; with that the highest pixel is 2.5 sigma. This change was made after seeing the first number, so the reader should weigh it. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A32",
+  "image": "789147p",
+  "id": "M33",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.0963,
+  "sn_first": 9.3,
+  "sn_second": 13.66,
+  "diff_E_N": [
+   -0.007,
+   -0.014
+  ],
+  "sigma": [
+   -0.12,
+   -0.25
+  ],
+  "dt": -0.038,
+  "errors_second": [
+   0.034,
+   0.034
+  ],
+  "doubts_second": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A5",
+  "image": "c4d_150308_025451",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A5",
+  "image": "c4d_150308_025752",
+  "result": "no place in second-2",
+  "counts": "no"
+ },
+ {
+  "object": "A24",
+  "image": "decam-1320908-N18",
+  "id": "M01",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.0947,
+  "sn_first": 10.5,
+  "sn_second": 13.98,
+  "diff_E_N": [
+   0.001,
+   -0.005
+  ],
+  "sigma": [
+   0.01,
+   -0.04
+  ],
+  "dt": -0.035,
+  "errors_second": [
+   0.097,
+   0.081
+  ],
+  "doubts_second": "A fixed source lies about 4 to 5 arcsec away (seen on other nights), outside the search circle. Seeing was poor (1.6 arcsec). false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ },
+ {
+  "object": "A24",
+  "image": "decam-1320909-S29",
+  "id": "M17",
+  "label": "seen",
+  "rule_fails": [],
+  "false_peak": 0.0734,
+  "sn_first": 10.2,
+  "sn_second": 13.38,
+  "diff_E_N": [
+   0.002,
+   0.004
+  ],
+  "sigma": [
+   0.02,
+   0.04
+  ],
+  "dt": -0.057,
+  "errors_second": [
+   0.094,
+   0.088
+  ],
+  "doubts_second": "A fixed source lies about 4 to 5 arcsec away (seen on other nights), outside the search circle. Seeing was poor (1.6 arcsec). false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+  "accepted_by_numbers": true,
+  "counts": "yes"
+ }
+]
