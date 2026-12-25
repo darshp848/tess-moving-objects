@@ -54,7 +54,7 @@ def one_bin(a):
 
 
 def chunk(L):
-    with ThreadPoolExecutor(2) as p: return list(p.map(one_bin, L))
+    with ThreadPoolExecutor(int(os.environ.get('CONN', '2'))) as p: return list(p.map(one_bin, L))
 
 
 def load_rows(sec, cam, ccd, ya, yb, hours=1., every=1, procs=2, log=print, cols=(0, 2048)):

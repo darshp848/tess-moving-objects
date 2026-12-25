@@ -45,6 +45,6 @@ def run_(no):
     return no, sorted(out, key=lambda q: q['mjd'])
 if __name__ == '__main__':
     D = load()
-    with Pool(4) as p: R = dict(p.imap(run, list(cloud.tracks())))
+    with Pool(2) as p: R = dict(p.imap(run, list(cloud.tracks())))
     json.dump(R, open(sys.argv[2], 'w'), indent=0)
     for no, L in R.items(): print(no, cloud.tracks()[no]['name'], 'V', cloud.tracks()[no]['V'] and round(cloud.tracks()[no]['V'], 1), len(L), 'exposures;', ' '.join(f"{q['day']:+.0f}{q['filt']}{q['depth5']:.1f}/{q['share']:.2f}" for q in L)[:260])
