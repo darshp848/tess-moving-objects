@@ -1,0 +1,44 @@
+{
+ "V_likely": [
+  21.77,
+  22.39
+ ],
+ "nights": [
+  {
+   "utc": "2024-09-09 06:23",
+   "archive": "G96",
+   "usable": 0.93,
+   "depth5": 22.15,
+   "highest_sn": 4.8,
+   "expected": [
+    4.0,
+    7.1
+   ],
+   "expected_0p7_fainter": 2.7
+  },
+  {
+   "utc": "2024-09-24 05:53",
+   "archive": "G96",
+   "usable": 0.0,
+   "depth5": 21.94,
+   "highest_sn": null,
+   "expected": [
+    3.3,
+    5.9
+   ],
+   "expected_0p7_fainter": 2.2
+  },
+  {
+   "utc": "2024-10-05 04:47",
+   "archive": "G96",
+   "usable": 0.83,
+   "depth5": 21.93,
+   "highest_sn": 3.4,
+   "expected": [
+    3.3,
+    5.8
+   ],
+   "expected_0p7_fainter": 2.2
+  }
+ ]
+}

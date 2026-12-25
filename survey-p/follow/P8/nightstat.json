@@ -1,0 +1,56 @@
+{
+ "V_likely": [
+  20.85,
+  21.47
+ ],
+ "nights": [
+  {
+   "utc": "2021-10-07 07:30",
+   "archive": "G96",
+   "usable": 0.94,
+   "depth5": 21.84,
+   "highest_sn": 3.3,
+   "expected": [
+    7.0,
+    12.5
+   ],
+   "expected_0p7_fainter": 4.7
+  },
+  {
+   "utc": "2021-10-28 07:56",
+   "archive": "G96",
+   "usable": 0.99,
+   "depth5": 22.09,
+   "highest_sn": 2.4,
+   "expected": [
+    8.9,
+    15.7
+   ],
+   "expected_0p7_fainter": 6.0
+  },
+  {
+   "utc": "2021-11-09 07:04",
+   "archive": "G96",
+   "usable": 0.93,
+   "depth5": 22.25,
+   "highest_sn": 3.8,
+   "expected": [
+    10.3,
+    18.2
+   ],
+   "expected_0p7_fainter": 6.9
+  },
+  {
+   "utc": "2021-11-14 05:11",
+   "archive": "G96",
+   "usable": 0.87,
+   "depth5": 22.07,
+   "highest_sn": 3.6,
+   "expected": [
+    8.7,
+    15.4
+   ],
+   "expected_0p7_fainter": 5.9
+  }
+ ]
+}
