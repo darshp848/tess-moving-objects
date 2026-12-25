@@ -2,14 +2,14 @@
 
 Session open-1, 25 December 2026. AI sessions did all of this. **No astronomer has checked it.** Nothing was sent to anyone.
 
-**Three of the 64 are now seen again:** C17, C73 and C76, called A33, A34 and A35. No list we read holds them; that does not show that nobody has found them. Another 4 belong to others, 19 are false, 38 stay open.
+**Three of the 64 are now seen again:** C17, C73 and C76, called A33, A34 and A35. No list we read holds them; that does not show that nobody has found them. Another 4 belong to others, 20 are false, 37 stay open.
 
 | | Count | Signals |
 |---|---|---|
 | seen again | 3 | C17, C73, C76 |
-| false | 19 | C2, C7, C12, C16, C18, C19, C24, C33, C36, C37, C40, C45, C51, C52, C62, C64, C65, C71, C77 |
+| false | 20 | C2, C7, C12, C16, C18, C19, C24, C27, C33, C36, C37, C40, C45, C51, C52, C62, C64, C65, C71, C77 |
 | known to others | 4 | C9, C28, C48, C69 |
-| open | 38 | C4, C5, C6, C10, C13, C15, C21, C25, C27, C34, C35, C38, C39, C41, C42, C44, C46, C47, C49, C50, C53, C54, C55, C56, C57, C59, C61, C63, C66, C67, C68, C70, C72, C74, C75, C78, C79, C80 |
+| open | 37 | C4, C5, C6, C10, C13, C15, C21, C25, C34, C35, C38, C39, C41, C42, C44, C46, C47, C49, C50, C53, C54, C55, C56, C57, C59, C61, C63, C66, C67, C68, C70, C72, C74, C75, C78, C79, C80 |
 
 - **Seen again:** single images of several nights, at least one of them at a place written and pushed before, on one orbit with the TESS track. Rules: [RULES.md](RULES.md).
 - **False:** not a steady point of light. Either deep images do not show it where planted stars of its brightness are found, or a second look at the TESS frames shows star residue or the light of listed asteroids.
@@ -54,7 +54,7 @@ A second program, written blind, found all three with the same orbits ([second/S
 | C73 | S32 1-1 fast (678.6, 1219.7) | 10.5 | **A34.** See [C73.md](C73.md). |
 | C76 | S69 1-4 slow (588.3, 2001.5) | 8.4 | **A35.** See [C76.md](C76.md). |
 
-## False (19)
+## False (20)
 
 | | Signal | z | Reason |
 |---|---|---|---|
@@ -65,6 +65,7 @@ A second program, written blind, found all three with the same orbits ([second/S
 | C18 | S7 1-4 fast (301.0, 25.1) | 8.1 | Not in DECam images that would show it (F1): 3% missed, one image a night. One pair of sources did fit an orbit; its places of 13 December and 3 November 2018 are empty. |
 | C19 | S8 1-4 fast (1531.8, 1059.8) | 8.1 | Not in ZTF (F1): 67 images of 10 nights, S/N 5.1 at most, as moved clouds give; 20 of 20 planted stars 0.7 mag fainter than TESS asks come back. More copies are being planted. Older note: stretched along the rows, no partner in S34 1-3. |
 | C24 | S37 1-3 slow (1444.0, 1010.8) | 8.9 | Not in DECam images of three nights (F1, far under 1% missed). The reload of the sector gives S/N 2.5 where all copies give over 6.5 (F4). Probably residue of asteroid (407) Arachne. |
+| C27 | S7 1-4 fast (1659.2, 1290.0) | 8.0 | F3: on the reload the picture is 4.1 by 2.3 star widths. S/N 5.2, and 4.9 without a bright neighbour. 17.2 pixels a day, where false peaks are common. |
 | C33 | S48 1-2 fast (1976.8, 1036.2) | 10.2 | F3: on the reload the picture is 4.3 stars long; S/N 7.2 where copies give 14.6 or more. One half of the sector carries it. Probably residue of asteroid (292) Ludovica. |
 | C36 | S35 1-1 slow (1075.3, 648.2) | 9.6 | Not in three deep DECam r images of one night, 50 days after mid-sector (F1). Difference images find 96, 93 and 92% of planted stars; the best one counts: 4% missed. What passes in one image is gone in the next. |
 | C37 | S68 1-2 fast (415.7, 1116.0) | 9.4 | Not in the DECam g image of 19 July 2023, 24 days before mid-sector (F1): the difference image finds 98% of planted stars and holds only cosmic rays. |
@@ -87,7 +88,7 @@ A second program, written blind, found all three with the same orbits ([second/S
 | C48 | S29 1-1 slow (984.0, 527.7) | 8.6 | NSC0689 (F. Giorgi, Zenodo 25157200). 12 arcsec at mid-sector, and 4 arcsec from the S2 1-1 peak (883.6, 863.8). The list itself calls the object weak. |
 | C69 | S44 1-3 slow (524.8, 1282.4) | 14.7 | GCT0044 = 2026 WM7 (J. Jongma and G. Cerati; MPC). Within 4 arcsec of the whole track. |
 
-## Open (38)
+## Open (37)
 
 | | Signal | z | Reason |
 |---|---|---|---|
@@ -99,15 +100,14 @@ A second program, written blind, found all three with the same orbits ([second/S
 | C15 | S38 1-4 slow (1231.4, 1319.6) | 8.3 | S/N 6.9 on the reload, star-like; no rule met. One DECam i image 46 days before is too shallow. Older note: not in S11 1-4, which held 95% of its orbits: counts against it. |
 | C21 | S23 1-2 fast (1110.7, 1511.9) | 8.0 | The only DECam image (46 days before) is too shallow. Older note: faint asteroid light on its path. |
 | C25 | S47 1-4 fast (1282.7, 1127.3) | 8.6 | **Found again on the ground, checks still running.** S46 1-2 at S/N 8.2 in a box pushed before, then S/N 16.5 in 48 images of the Mt Lemmon 1.0 m telescope of 5 January 2022, 3.2 arcsec from a place pushed before. One orbit: 6.3 au from the Sun. The second program and the reviewer have not finished. See [pred/C25.md](pred/C25.md). |
-| C27 | S7 1-4 fast (1659.2, 1290.0) | 8.0 | No deep camera image within 120 days in the lists we could search. 17.2 pixels a day, where false peaks are common. |
 | C34 | S68 1-2 slow (1075.8, 1386.7) | 9.9 | **Probably false.** Not in DECam images; 19% missed. No partner in S28 or S95 (older note). |
-| C35 | S17 1-1 fast (1156.9, 1519.9) | 9.6 | No deep camera image within 120 days in the lists we could search. Clean by the first look. |
-| C38 | S27 1-2 slow (380.2, 1361.9) | 9.4 | No deep camera image within 120 days in the lists we could search. Clean by the first look, about 45 au from the Sun; no later sector tested. |
+| C35 | S17 1-1 fast (1156.9, 1519.9) | 9.6 | Holds on the reload: S/N 8.0, star-like. No deep camera image within 120 days in the lists we could search. |
+| C38 | S27 1-2 slow (380.2, 1361.9) | 9.4 | Holds on the reload: S/N 6.9. About 45 au from the Sun; no later sector tested. No deep camera image within 120 days in the lists we could search. |
 | C39 | S46 1-4 fast (826.4, 1149.0) | 9.3 | The best of the S46 1-4 group: star-like on the reload (S/N 8.8; 8.4 without the asteroid hours). S44 gives S/N 5.8 (0 of 300 moved clouds as high) and S45 3.8 in the predicted boxes, on one orbit (r 12 au), under the limit of 6. Against it: nothing in the sum of four CFHT images at the place of that orbit, where 97% of stars of its S46 brightness are found, but only 19 to 79% of fainter ones. See [pred/C39.md](pred/C39.md). |
 | C41 | S61 1-4 fast (2042.7, 1132.9) | 9.1 | S/N 1.8 on the reload; under 5% of copies are so low, but only 64% reach 6.5, so F4 is not met. All light came from one half of the sector, and the path leaves the chip. |
 | C42 | S68 1-2 fast (1041.7, 1098.2) | 8.9 | One shallow DECam image 21 days before: 88% of a fainter source would be missed. |
 | C44 | S31 1-1 fast (1645.2, 1564.9) | 8.8 | No deep camera image within 120 days in the lists we could search. 18.2 pixels a day, two reversed peaks in the same field. |
-| C46 | S18 1-2 fast (477.9, 1287.9) | 8.7 | No deep camera image within 120 days in the lists we could search. 18.5 pixels a day, where false peaks are common. |
+| C46 | S18 1-2 fast (477.9, 1287.9) | 8.7 | S/N 5.8 on the reload; no rule met. 18.5 pixels a day, where false peaks are common. No deep camera image within 120 days in the lists we could search. |
 | C47 | S48 1-2 slow (629.7, 1664.7) | 8.7 | No deep camera image within 120 days in the lists we could search. Older note: not in S21 1-1, which held 91% of its orbits: counts against it. |
 | C49 | S60 1-1 slow (221.3, 665.3) | 8.5 | No deep camera image within 120 days in the lists we could search. Older note: not in S20 1-1, which held all its orbits: counts against it. |
 | C50 | S20 1-2 slow (435.5, 352.7) | 8.5 | No deep camera image within 120 days in the lists we could search. An old weak link to S47 1-2 (S/N 7.8) is at the level of chance. |
@@ -116,7 +116,7 @@ A second program, written blind, found all three with the same orbits ([second/S
 | C55 | S38 1-1 slow (1887.8, 1399.4) | 8.2 | Two DECam images 22 days before mid-sector are too shallow for a source 0.7 mag fainter than TESS asks; one of its full brightness would be missed in 12%. Nothing fits. |
 | C56 | S3 1-1 slow (1311.0, 1565.8) | 8.2 | Weak trace, and a strong one: a double source on 7 and 11 September 2018 in four DECam images at the place, on one orbit with TESS; the images alone pass 2.8 arcsec from the TESS track. Found by worker C of the main run. No image of another night yet; S30 1-1 gives S/N 5.0, 7% of moved orbits do as well. See [pred/C56.md](pred/C56.md). |
 | C57 | S2 1-2 fast (1068.8, 1588.0) | 8.2 | No deep camera image within 120 days in the lists we could search. Weak; two reversed peaks in the same field, one of z 13. |
-| C59 | S86 1-3 fast (191.7, 1421.2) | 8.1 | No deep camera image within 120 days in the lists we could search. ZTF, 32 images: too shallow. Older note: an asteroid crosses, 18.4 pixels a day: probably false. |
+| C59 | S86 1-3 fast (191.7, 1421.2) | 8.1 | **Probably false.** S/N 4.6 on the reload, and 2.5 without the 24 hours in which a listed asteroid is close (4.4 expected). ZTF, 32 images: too shallow. |
 | C61 | S6 1-1 fast (661.3, 1824.6) | 8.1 | No deep camera image within 120 days in the lists we could search. ZTF did not decide in an older test. No link in S33. |
 | C63 | S29 1-1 slow (1953.9, 1553.9) | 8.0 | One DECam z image 54 days after: too shallow. Three weak sources lie in the region, as many as chance gives. |
 | C66 | S4 1-2 fast (252.4, 2003.2) | 8.0 | **Probably false.** Not in three DECam images of 7 November 2018, 6 days after mid-sector, but all are of one night and 8% would be missed there. |
@@ -125,7 +125,7 @@ A second program, written blind, found all three with the same orbits ([second/S
 | C70 | S95 1-2 fast (145.2, 1176.6) | 11.9 | Holds on the reload: S/N 6.8, star-like, both halves. The CFHT images named for it do not hold the place. S95 is from 2025; the DECam table ends in 2024. |
 | C72 | S44 1-3 fast (1960.6, 244.5) | 11.0 | S43 2-2 counts against it: S/N 4.1 in the box, where all 24 copies of its brightness give more. Copies 0.5 mag fainter come back in 9 of 24 only, so it is not settled. |
 | C74 | S37 1-1 fast (1868.8, 962.3) | 10.1 | Holds on the reload: S/N 8.7, star-like, both halves, no asteroid light. No camera image. S10 1-1 held 90% of its cloud and was searched blind: no peak, at V 22.6 a weak test. |
-| C75 | S95 1-2 fast (1518.5, 1556.9) | 9.9 | No deep camera image within 120 days in the lists we could search. S95 is from 2025; the image tables end in 2024. |
+| C75 | S95 1-2 fast (1518.5, 1556.9) | 9.9 | Holds on the reload: S/N 6.8. No deep camera image: the image tables end in 2024, S95 is from 2025. S106 1-2 is being tested. |
 | C78 | S71 2-4 slow (2020.5, 1025.0) | 8.1 | A pair of DECam sources (13 November and 3 December 2023) fits, but S70 4-2 shows nothing on that orbit (S/N 0.3; none of 60 copies is as low). So the pair or the signal is false. |
 | C79 | S67 1-4 slow (625.8, 1801.7) | 10.7 | Weak trace: one DECam source on 17 June and one on 15 July 2023 (S/N 16 and 26), on one orbit with TESS; 0 of 150 moved clouds give such a pair. Against it: nothing on the predicted places of 2022 (planted 78 and 77%), and S/N 3.2 in S94 1-3, where 27 of 30 copies give more. |
 | C80 | S67 1-4 slow (389.7, 1461.2) | 9.0 | DECam: one source moves right over 2 hours on 17 June 2023, but does not pass on 23 June, where a star is close. No other image. |

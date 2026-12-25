@@ -96,8 +96,8 @@
   "**Found again on the ground, checks still running.** S46 1-2 at S/N 8.2 in a box pushed before, then S/N 16.5 in 48 images of the Mt Lemmon 1.0 m telescope of 5 January 2022, 3.2 arcsec from a place pushed before. One orbit: 6.3 au from the Sun. The second program and the reviewer have not finished. See [pred/C25.md](pred/C25.md)."
  ],
  "C27": [
-  "open",
-  "No deep camera image within 120 days in the lists we could search. 17.2 pixels a day, where false peaks are common."
+  "false",
+  "F3: on the reload the picture is 4.1 by 2.3 star widths. S/N 5.2, and 4.9 without a bright neighbour. 17.2 pixels a day, where false peaks are common."
  ],
  "C28": [
   "known to others",
@@ -113,7 +113,7 @@
  ],
  "C35": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. Clean by the first look."
+  "Holds on the reload: S/N 8.0, star-like. No deep camera image within 120 days in the lists we could search."
  ],
  "C36": [
   "false",
@@ -125,7 +125,7 @@
  ],
  "C38": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. Clean by the first look, about 45 au from the Sun; no later sector tested."
+  "Holds on the reload: S/N 6.9. About 45 au from the Sun; no later sector tested. No deep camera image within 120 days in the lists we could search."
  ],
  "C39": [
   "open",
@@ -149,7 +149,7 @@
  ],
  "C46": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. 18.5 pixels a day, where false peaks are common."
+  "S/N 5.8 on the reload; no rule met. 18.5 pixels a day, where false peaks are common. No deep camera image within 120 days in the lists we could search."
  ],
  "C47": [
   "open",
@@ -193,7 +193,7 @@
  ],
  "C59": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. ZTF, 32 images: too shallow. Older note: an asteroid crosses, 18.4 pixels a day: probably false."
+  "**Probably false.** S/N 4.6 on the reload, and 2.5 without the 24 hours in which a listed asteroid is close (4.4 expected). ZTF, 32 images: too shallow."
  ],
  "C61": [
   "open",
@@ -241,7 +241,7 @@
  ],
  "C75": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. S95 is from 2025; the image tables end in 2024."
+  "Holds on the reload: S/N 6.8. No deep camera image: the image tables end in 2024, S95 is from 2025. S106 1-2 is being tested."
  ],
  "C78": [
   "open",
