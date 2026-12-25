@@ -1,0 +1,164 @@
+[
+ {
+  "id": "R31",
+  "kind": "viewer",
+  "name": "decam-661967-N27",
+  "chip": "N27",
+  "band": "g",
+  "ra": 342.91135,
+  "dec": 8.32593
+ },
+ {
+  "id": "R32",
+  "kind": "noirlab raw",
+  "name": "c4d_150829_014247_ori",
+  "chip": "ext 59 (N28)",
+  "band": "r",
+  "ra": 340.7635,
+  "dec": 6.34423
+ },
+ {
+  "id": "R33",
+  "kind": "viewer",
+  "name": "decam-562820-N10",
+  "chip": "N10",
+  "band": "g",
+  "ra": 341.86473,
+  "dec": 7.35577
+ },
+ {
+  "id": "R34",
+  "kind": "noirlab raw",
+  "name": "c4d_150829_014344_ori",
+  "chip": "ext 58 (N27)",
+  "band": "r",
+  "ra": 340.7842,
+  "dec": 6.34659
+ },
+ {
+  "id": "R35",
+  "kind": "viewer",
+  "name": "decam-661967-N27",
+  "chip": "N27",
+  "band": "g",
+  "ra": 342.92119,
+  "dec": 8.33333
+ },
+ {
+  "id": "R36",
+  "kind": "viewer",
+  "name": "decam-562813-N10",
+  "chip": "N10",
+  "band": "z",
+  "ra": 341.87866,
+  "dec": 7.3502
+ },
+ {
+  "id": "R37",
+  "kind": "viewer",
+  "name": "decam-670328-N26",
+  "chip": "N26",
+  "band": "r",
+  "ra": 342.42887,
+  "dec": 8.27782
+ },
+ {
+  "id": "R38",
+  "kind": "viewer",
+  "name": "decam-562813-N10",
+  "chip": "N10",
+  "band": "z",
+  "ra": 341.84028,
+  "dec": 7.34575
+ },
+ {
+  "id": "R39",
+  "kind": "viewer",
+  "name": "decam-562820-N10",
+  "chip": "N10",
+  "band": "g",
+  "ra": 341.8869,
+  "dec": 7.3643
+ },
+ {
+  "id": "R40",
+  "kind": "viewer",
+  "name": "decam-670328-N26",
+  "chip": "N26",
+  "band": "r",
+  "ra": 342.46786,
+  "dec": 8.24917
+ },
+ {
+  "id": "R41",
+  "kind": "viewer",
+  "name": "decam-562820-N10",
+  "chip": "N10",
+  "band": "g",
+  "ra": 341.87656,
+  "dec": 7.37827
+ },
+ {
+  "id": "R42",
+  "kind": "noirlab raw",
+  "name": "c4d_150829_014344_ori",
+  "chip": "ext 58 (N27)",
+  "band": "r",
+  "ra": 340.76751,
+  "dec": 6.32309
+ },
+ {
+  "id": "R43",
+  "kind": "viewer",
+  "name": "decam-562813-N10",
+  "chip": "N10",
+  "band": "z",
+  "ra": 341.86518,
+  "dec": 7.35554
+ },
+ {
+  "id": "R44",
+  "kind": "noirlab raw",
+  "name": "c4d_150829_014247_ori",
+  "chip": "ext 59 (N28)",
+  "band": "r",
+  "ra": 340.7714,
+  "dec": 6.35301
+ },
+ {
+  "id": "R45",
+  "kind": "noirlab raw",
+  "name": "c4d_150829_014344_ori",
+  "chip": "ext 58 (N27)",
+  "band": "r",
+  "ra": 340.78874,
+  "dec": 6.34221
+ },
+ {
+  "id": "R46",
+  "kind": "noirlab raw",
+  "name": "c4d_150829_014247_ori",
+  "chip": "ext 59 (N28)",
+  "band": "r",
+  "ra": 340.76908,
+  "dec": 6.32288
+ },
+ {
+  "id": "R47",
+  "kind": "viewer",
+  "name": "decam-661967-N27",
+  "chip": "N27",
+  "band": "g",
+  "ra": 342.92054,
+  "dec": 8.36073
+ },
+ {
+  "id": "R48",
+  "kind": "viewer",
+  "name": "decam-670328-N26",
+  "chip": "N26",
+  "band": "r",
+  "ra": 342.45241,
+  "dec": 8.26957
+ }
+]
