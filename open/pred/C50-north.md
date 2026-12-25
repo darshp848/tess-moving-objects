@@ -22,3 +22,9 @@ Written 2026-12-25 04:01 UTC. Orbit: eight normal places of ZTF sums (October 20
 | 90prime-81700095-CCD3 | 2018-02-21 04:19:54 | g | 250 | 103.064666 | +50.532619 | 40.67 x 4.75 |
 
 **Rule.** First the two r images of 27 November 2017, 68 minutes apart (expected r 22.3). Pass: a star-like source (width 0.7 to 1.4 of the stars, S/N 5, r 21.3 to 23.3, no fixed star within 0.7 arcsec in Pan-STARRS) in both images inside the 3-sigma ellipse, at the same offset from the predicted places within 0.5 arcsec (so with the predicted motion); at most 1 in 100 of 300 moved ellipses holds such a pair. If it passes, the orbit is fitted again, the places of the other nights are pushed, and they are opened one after another under the same rule, single images allowed. C50 then counts as seen again if two nights show it.
+
+## 27 November 2017 (opened after the push of 04:01 UTC): no pass, no pair possible
+On the first chip the middle of the ellipse lies 250 pixels off the edge; the second chip holds it and shows no passing source (depth r 23.5).
+
+## Step 2, written 04:08 UTC
+The orbit now also has the blind TESS peak S47 1-2 slow (1208.2, 258.5), which the known-object check found 23 arcsec from the orbit of ZTF and S20 (error 40): joint chi-square 4.7, chance 1.0. New places move by up to 23 arcsec along the path; errors 29 x 4.6 arcsec in November 2017, 31 x 5.2 in September 2017, 37 x 4.1 in February 2018, 66 x 6.4 in January and February 2017. All these images are now searched at the new places; same rule, single images as candidates, and **C50 passes only if sources on at least two nights join one orbit, and at most 1 in 100 of moved bundles does the same.** This is one more look at the images of 27 November 2017.
