@@ -39,3 +39,9 @@ Another session repeats every SAME and every NOT DECIDED with its own program, a
 
 ## Words
 "Not in the lists named" means only: not found in these files, as they stood on this date. If a reported object is a known one, `ALERT.md` is pushed at once.
+
+## Entry of 25 December 2026, 00:29 UTC (after the first screens and fits, before this clause was applied)
+Seen so far: the position screen of the isolated tracklets, comets, unnumbered objects, OrbitSift and Giorgi, and the first joint fits. A19, A24, A27, A32, A2, A5, A13 and A1 had no kept pair. A11 kept 12 pairs whose fit did not converge. All are designated asteroids or comets of the inner solar system with years of positions, which our fitting program is not made for.
+- **Clause added:** a designated object that has other nights (two or more positions, S under 1 deg) farther than 10 times (30 arcsec + 5 S) from our place is DIFFERENT "by its own other positions", also if the fit does not converge. The screen already asks for agreement at every testable date; the position screen had looked at each night alone. No limit is changed. The first verdicts are kept in the result file beside the new ones.
+- **Comets with a perihelion date outside 1950 to 2027** are compared on 1 January 2020. Found with the known answer C/2014 UN271 (perihelion 2031), which the orbit screen had left out.
+- **Known limits, limits not changed:** 2005 BW49 lost 4 of 7 tracklets because S was over 1 deg there (its trial orbit came from one year). C/2014 UN271 lost some tracklets from coarse survey images spanning half an hour, just over the motion limit of 3 arcsec an hour. Pairs inside the distance limit that fail only the motion limit are therefore listed too.
