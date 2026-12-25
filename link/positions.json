@@ -22,8 +22,8 @@
     "width_ratio": 0.97,
     "telescope": "CFHT MegaCam",
     "chip": "ccd33",
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.009,
+    "code2_ddec": 0.003
    },
    {
     "image": "k4m_160126_032550",
@@ -66,8 +66,8 @@
     "width_ratio": 0.96,
     "telescope": "CFHT MegaCam",
     "chip": "ccd05",
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.003,
+    "code2_ddec": -0.007
    },
    {
     "image": "2165468p",
@@ -88,8 +88,8 @@
     "width_ratio": 1.07,
     "telescope": "CFHT MegaCam",
     "chip": "ccd09",
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.001,
+    "code2_ddec": -0.001
    },
    {
     "image": "2165469p",
@@ -110,8 +110,8 @@
     "width_ratio": 0.96,
     "telescope": "CFHT MegaCam",
     "chip": "ccd37",
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.004,
+    "code2_ddec": 0.0
    },
    {
     "image": "2229696p",
@@ -132,8 +132,26 @@
     "width_ratio": 1.14,
     "telescope": "CFHT MegaCam",
     "chip": "ccd00",
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": -0.01,
+    "code2_ddec": -0.008
+   }
+  ],
+  "excluded": [
+   {
+    "image": "1522055p",
+    "reason": "CFHT r, 384 s, 28 January 2012: holds the place, not measured, Gaia service did not answer"
+   },
+   {
+    "image": "2170829p",
+    "reason": "CFHT r, 274 s, 13 September 2017: same reason"
+   },
+   {
+    "image": "2229697p",
+    "reason": "CFHT r, 24 November 2017: the place fell on no chip of the cutout"
+   },
+   {
+    "image": "1570441p, 1570498p, 1860547p, 1860548p",
+    "reason": "CFHT r 20 s and u 80 s: not opened"
    }
   ]
  },
@@ -212,6 +230,28 @@
     "code2_dra": -0.075,
     "code2_ddec": -0.018,
     "code2_note": "second code read the header sky map; the first code's tie shift is added to it"
+   }
+  ],
+  "excluded": [
+   {
+    "image": "rings.v3.skycell.2019.020.wrp.r.56625_34659.fits",
+    "reason": "S/N 4.94 (second code 4.95), under the limit of 5"
+   },
+   {
+    "image": "rings.v3.skycell.1940.025.wrp.i.56224_55109.fits",
+    "reason": "S/N 5.03 (second code 5.55), but an image 20 minutes earlier that should show it at about S/N 5 to 6 shows only 1 to 2.4, and no other night was deep enough to show the place empty"
+   },
+   {
+    "image": "rings.v3.skycell.1857.026.wrp.g.55881_30160.fits",
+    "reason": "S/N 4.1"
+   },
+   {
+    "image": "2570633p",
+    "reason": "CFHT u, S/N 4.6"
+   },
+   {
+    "image": "2570780p",
+    "reason": "CFHT u, S/N 3.5"
    }
   ]
  }

@@ -7,7 +7,8 @@ from astropy.wcs import WCS
 from astropy.time import Time
 import sep, predict
 from scipy.optimize import least_squares
-O = sys.argv[1]; L = [q for q in json.load(open(f'/tmp/w/q/{O}_ps1dr2.json')) if not q['filter'].startswith('y')]; D = '/tmp/w/ps1/'; os.makedirs(D, exist_ok=True)
+D = '/tmp/w/ps1/'; os.makedirs(D, exist_ok=True)
+if __name__ == '__main__': O = sys.argv[1]; L = [q for q in json.load(open(f'/tmp/w/q/{O}_ps1dr2.json')) if not q['filter'].startswith('y')]
 if __name__ == '__main__': s = predict.build(O); f = s.fit(); ra, de, V, jd = predict.at(s, f, [Time(q['mjd_mid'], format='mjd').isot for q in L], ['F51'] * len(L))
 if __name__ == '__main__':
   for q, r, d in zip(L, ra, de): q.update(ra=float(r), dec=float(d))
