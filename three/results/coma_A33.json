@@ -20,7 +20,20 @@
 },
 {
 "image": "c4d_190126_025108",
-"note": "RuntimeError(\"gaia  0: HTTPError('503 Server Error: 503 for url: https://gea.esa"
+"band": "r",
+"sn": 11.5,
+"fwhm": 1.51,
+"stars": 132,
+"ring_source_sn": 2.6,
+"extra": 0.64,
+"error": 0.32,
+"sigma": 2.0,
+"use": true,
+"star_ring": 0.118,
+"ring_arcsec": [
+2.3,
+4.5
+]
 },
 {
 "image": "c4d_190126_065453",
@@ -74,7 +87,7 @@
 ]
 }
 ],
-"extra": -0.0179199569135177,
-"error": 0.11887355165835256,
-"limit3": 0.3566206549750577
+"extra": 0.061861572484890326,
+"error": 0.1114332063364889,
+"limit3": 0.396161191494357
 }

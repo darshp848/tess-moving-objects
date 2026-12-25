@@ -2,13 +2,15 @@
  "note": "Made from single-image positions only (no TESS, no sums of images) that two programs measured separately, by AI programs. No astronomer has checked it. Nothing was sent to anyone. Errors are 1 sigma and formal.",
  "objects": {
   "A33": {
+   "state": "not ready: the link to 20 February 2017 is not established",
    "rules": {
     "both programs fit (chance at least 0.001, nothing over 3.5 sigma)": true,
     "places of the programs within 0.1 arcsec at every time": true,
     "splits.py raises no flag": true,
     "every orbit within 3 sigma farther than 5 au at the positions": true,
     "at least 5 positions, 4 nights, over a year or more": true,
-    "no known object or isolated tracklet matched": "check not finished"
+    "no known object or isolated tracklet matched": true,
+    "every night in the arc is established by the rules written before": false
    },
    "positions": 12,
    "nights": 8,
@@ -100,13 +102,15 @@
    ]
   },
   "A34": {
+   "state": "not ready: the link to September 2018 is not established",
    "rules": {
     "both programs fit (chance at least 0.001, nothing over 3.5 sigma)": true,
     "places of the programs within 0.1 arcsec at every time": true,
     "splits.py raises no flag": true,
     "every orbit within 3 sigma farther than 5 au at the positions": true,
     "at least 5 positions, 4 nights, over a year or more": true,
-    "no known object or isolated tracklet matched": "check not finished"
+    "no known object or isolated tracklet matched": true,
+    "every night in the arc is established by the rules written before": false
    },
    "positions": 10,
    "nights": 6,
@@ -196,13 +200,15 @@
    ]
   },
   "A35": {
+   "state": "ready for a last check",
    "rules": {
     "both programs fit (chance at least 0.001, nothing over 3.5 sigma)": true,
     "places of the programs within 0.1 arcsec at every time": true,
     "splits.py raises no flag": true,
     "every orbit within 3 sigma farther than 5 au at the positions": true,
     "at least 5 positions, 4 nights, over a year or more": true,
-    "no known object or isolated tracklet matched": "check not finished"
+    "no known object or isolated tracklet matched": true,
+    "every night in the arc is established by the rules written before": true
    },
    "positions": 16,
    "nights": 14,

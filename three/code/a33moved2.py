@@ -17,10 +17,7 @@ R = np.array(R); F = R[R[:, 4] > 1.0]; print('star-like sources within 1 mag of 
 import dlraw; from scipy.ndimage import maximum_filter as mf
 D = []
 for ref, es in (('c4d_171221_060336_ori', (30, 1, 29)), ('c4d_171222_055545_ori', (30, 1, 29))):       # chips around the place
-    ch = set()
-    for u in np.linspace(60, ny - 60, 9):
-        for v in (60, nx / 2, nx - 60): c_, h_ = dlraw.chip(ref, *C.sky(v, u), 0) if (ref, u, v) else (None, None); ch |= {x_[0] for x_ in c_ or []}
-        if len(ch) >= 4: break
+    ch = {'c4d_171221_060336_ori': [30], 'c4d_171222_055545_ori': [1]}[ref]      # the chips that hold the place itself; more were too slow to fetch
     for e in sorted(ch)[:5]:
         try: dlraw.get(ref, e, 0, 0); d_, b_, w_, h_ = dec16.read(ref, e); E = tie.make(f'{ref}:{e}', d_, b_, w_, float(h_['EXPTIME']), mid + 300, 25., .2626, 1., 1, 60, G, 2); E.mx = mf(np.nan_to_num(E.sn, nan=-9), footprint=np.hypot(*np.mgrid[-4:5, -4:5]) <= 3.8); D.append(E); print(E.name, 'fwhm %.2f gaia %d' % (E.fwhm, E.nt), flush=True)
         except Exception as x: print(ref, e, repr(x)[:80])
