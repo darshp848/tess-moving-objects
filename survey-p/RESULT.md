@@ -1,10 +1,10 @@
 # Sky that was not searched before: result of session survey-p
 
-25 December 2026, 05:33 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
+25 December 2026, 05:41 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
 
 ## Answer
 - **One object beyond Neptune, P4, was found in TESS and seen again from the ground.** It is about 44 au away, near V 22.5. Deep camera images of 2015, 2017 and 2024 show it on one orbit. A second program finds it too, and a reviewer could not break it. It is in none of the lists we checked.
-- **One Centaur candidate, P1, shows in two TESS sectors a year apart on one orbit, but not in three nights of ground images that should show it.** We do not know why. It stays a linked candidate.
+- **One Centaur candidate, P1, shows in two TESS sectors a year apart on one orbit, but not in any ground image, not even in a deep one that should show it at S/N 30 or more.** The two results contradict each other. We do not call it an object.
 - Everything else that stands out is a known object, asteroid light, residue, or still open. In the slow range 47 forward and 9 reversed peaks reach our limit of z 7.5: 39 are known objects, one is asteroid light, one is P4, one is P5 (open), and five look like residue. In the fast range it is 368 and 6, most of them Trojans, with 26 unexplained.
 - **14 fields, about 1,170 square degrees of fresh sky.** That is as much as 8 or 9 full fields. At the earlier rate (0.17 objects like P4 per fresh field) one or two were to be expected.
 
@@ -75,7 +75,7 @@ A faint body beyond Neptune. First peak: Sector 83 camera 1 chip 3, slow, x 2014
 - One TESS sector only. The 2015 image alone would not count for much.
 Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_2027.md`.
 
-## P1: linked in two TESS sectors, but not seen from the ground
+## P1: linked in two TESS sectors, but not there in ground images
 | | Sector 83 (September 2024) | Sector 70 (September and October 2023) |
 |---|---|---|
 | Chip, place, z | 1-4 fast (1539.9, 144.3), z 11.0 | 1-3 fast (706.3, 1273.3), z 11.5 |
@@ -84,18 +84,18 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 | Shape | point, all eight parts positive | point, seven of eight parts positive |
 
 - **Written before the look:** the box in Sector 70 was pushed at 02:36 UTC; the field was searched at 05:18 to 05:30. The peak lies in it. One bound orbit takes both sectors: probability 0.91, brightness ratio 0.92 of the expected. Chance links expected: 0.03.
-- **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. Ranges: `follow/P1/`.
+- **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. Range of a: 17.3 to 23.3 au.
 - **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: being measured
-- **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. Older images are being searched on the new orbit.
-- **Known?** No match for the single peaks in any list; the check with the joint orbit is running.
+- **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. **On the two-sector orbit, with places pushed first, a deep DECam image of 26 August 2024 shows nothing where S/N 31 to 54 was expected,** nor do six deep enough Mt Lemmon nights of 2023 and 2024 (8 to 16 expected, highest 3.7). Each sector's track taken alone fails too. All nights added make a source 5 arcsec wide unlikely; a glow of 10 arcsec or more without a core is not excluded.
+- **Known?** No match: MPC orbits, JPL on both dates, tracklets of 2015 to 2026, published lists, our own signals (`follow/P1known.md`).
 - S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 60 of them known.
-- No reviewer has tried to break the link. **Status: linked candidate.**
+- No reviewer has tried to break the link. **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83.
 
 ## The other unexplained peaks
 | | Peak | z | What was done | State |
 |---|---|---|---|---|
 | P5 | S83 1-4 slow (1674.9, 525.8), 3.6 px/day, 38 to 55 au, V 22.0 to 22.8 | 7.7 | Mt Lemmon: no single night, best sum S/N 8.5, which 2 of 300 shifted sets reach; three deeper nights contradict its only spot. Not in S42 2-2, which is too shallow to tell | open |
-| P6 | S83 1-4 fast (358.2, 551.6), 11 px/day | 8.0 | two Mt Lemmon nights add to S/N 5.8; 8 of 300 shifted sets do as well. No link in S70 1-3 | open |
+| P6 | S83 1-4 fast (358.2, 551.6), 11 px/day | 8.0 | no spot on two Mt Lemmon nights; they add to S/N 5.8, and 8 of 300 shifted sets do as well. No link in S70 1-3 | open |
 | P7 | S43 1-1 fast (427.4, 1231.0), 15 px/day | 8.4 | ground images miss its place; asteroid light near its track | open, doubtful |
 | P8 | S44 1-4 fast (1379.8, 306.6), 16 px/day | 8.1 | four good Mt Lemmon nights show nothing where S/N 7 to 18 was expected | open, doubtful |
 | - | S70 1-3 slow, (1772, 1938) and (1787, 1940), two parts of one patch; fast (1569, 179) | 7.9 to 8.4 | pictures only | open, probably residue and noise |
@@ -118,5 +118,5 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 
 ## Next steps
 1. Somebody who measures such objects should look at the DECam images of P4 (`follow/P4r3/P4_decam_2017.png`, `follow/P4second/decam_stamps.png`). **Then the owner decides** whether to report it.
-2. P1 needs one deep image. Places on the joint orbit: `follow/P1r2/`.
+2. P1 needs one deep image. Sector 55 camera 1 chip 4 holds its whole path (`follow/P1r2/tess_places.json`).
 3. The rest of Sectors 82 and 83 (S83 1-1, 1-2, S82 1-1): fresh sky, little scattered light, no Trojan flood.

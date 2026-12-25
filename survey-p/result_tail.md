@@ -27,7 +27,7 @@ A faint body beyond Neptune. First peak: Sector 83 camera 1 chip 3, slow, x 2014
 - One TESS sector only. The 2015 image alone would not count for much.
 Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_2027.md`.
 
-## P1: linked in two TESS sectors, but not seen from the ground
+## P1: linked in two TESS sectors, but not there in ground images
 | | Sector 83 (September 2024) | Sector 70 (September and October 2023) |
 |---|---|---|
 | Chip, place, z | 1-4 fast (1539.9, 144.3), z 11.0 | 1-3 fast (706.3, 1273.3), z 11.5 |
@@ -41,7 +41,7 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 - **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. @P1GROUND@
 - **Known?** @P1KNOWN@
 - S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 60 of them known.
-- No reviewer has tried to break the link. **Status: linked candidate.**
+- No reviewer has tried to break the link. **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83.
 
 ## The other unexplained peaks
 | | Peak | z | What was done | State |
