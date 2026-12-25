@@ -1,6 +1,6 @@
 # Sky that was not searched before: result of session survey-p
 
-25 December 2026, 05:42 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
+25 December 2026, 05:43 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
 
 ## Answer
 - **One object beyond Neptune, P4, was found in TESS and seen again from the ground.** It is about 44 au away, near V 22.5. Deep camera images of 2015, 2017 and 2024 show it on one orbit. A second program finds it too, and a reviewer could not break it. It is in none of the lists we checked.
@@ -85,7 +85,7 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 
 - **Written before the look:** the box in Sector 70 was pushed at 02:36 UTC; the field was searched at 05:18 to 05:30. The peak lies in it. One bound orbit takes both sectors: probability 0.91, brightness ratio 0.92 of the expected. Chance links from shifted forward and reversed peaks: 0 in 65,200 tries (about 75 reached the orbit step). The linked peak itself, moved by 100 to 400 pixels, still links in 3.5% of tries: the test is strict in speed and loose in place along the band.
 - **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. Range of a: 17.3 to 23.3 au.
-- **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: being measured
+- **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: S/N 7.3 (7 was needed), highest of 2,730 shifted paths 3.8. That is a narrow pass: with the ordinary standard deviation it is 6.8, and other star subtractions give 5.4 and 8.4. Its own orbit from both sectors agrees (a 19.6 au, 17.4 to 23.4).
 - **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. **On the two-sector orbit, with places pushed first, a deep DECam image of 26 August 2024 shows nothing where S/N 31 to 54 was expected,** nor do six deep enough Mt Lemmon nights of 2023 and 2024 (8 to 16 expected, highest 3.7). Each sector's track taken alone fails too. All nights added make a source 5 arcsec wide unlikely; a glow of 10 arcsec or more without a core is not excluded.
 - **Known?** No match: MPC orbits, JPL on both dates, tracklets of 2015 to 2026, published lists, our own signals (`follow/P1known.md`).
 - S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 55 of them known, one probably known, 19 with asteroid light on the track.

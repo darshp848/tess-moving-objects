@@ -10,7 +10,7 @@
  "P7": "ground images miss its place; asteroid light near its track",
  "P8": "four good Mt Lemmon nights show nothing where S/N 7 to 18 was expected",
  "P1ORBIT": "Range of a: 17.3 to 23.3 au.",
- "P1S70": "being measured",
+ "P1S70": "S/N 7.3 (7 was needed), highest of 2,730 shifted paths 3.8. That is a narrow pass: with the ordinary standard deviation it is 6.8, and other star subtractions give 5.4 and 8.4. Its own orbit from both sectors agrees (a 19.6 au, 17.4 to 23.4).",
  "P1GROUND": "**On the two-sector orbit, with places pushed first, a deep DECam image of 26 August 2024 shows nothing where S/N 31 to 54 was expected,** nor do six deep enough Mt Lemmon nights of 2023 and 2024 (8 to 16 expected, highest 3.7). Each sector's track taken alone fails too. All nights added make a source 5 arcsec wide unlikely; a glow of 10 arcsec or more without a core is not excluded.",
  "P1KNOWN": "No match: MPC orbits, JPL on both dates, tracklets of 2015 to 2026, published lists, our own signals (`follow/P1known.md`).",
  "P1NEXT": "Sector 55 camera 1 chip 4 holds its whole path (`follow/P1r2/tess_places.json`).",
