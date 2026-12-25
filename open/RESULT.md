@@ -68,7 +68,7 @@
 | C34 | S68 1-2 slow (1075.8, 1386.7) | 9.9 | **Probably false.** Not in DECam images; 19% missed. No partner in S28 or S95 (older note). |
 | C35 | S17 1-1 fast (1156.9, 1519.9) | 9.6 | Not followed to a decision yet.  |
 | C38 | S27 1-2 slow (380.2, 1361.9) | 9.4 | Not followed to a decision yet.  |
-| C39 | S46 1-4 fast (826.4, 1149.0) | 9.3 | The best of the S46 1-4 group: star-like on the reload (S/N 8.8), and 8.4 without the asteroid hours. S45 2-4 gives only 3.8, where 20 of 24 copies give more. No camera image. |
+| C39 | S46 1-4 fast (826.4, 1149.0) | 9.3 | The best of the S46 1-4 group: star-like on the reload (S/N 8.8; 8.4 without the asteroid hours). S44 gives S/N 5.8 (0 of 300 moved clouds as high) and S45 3.8 in the predicted boxes, on one orbit (r 12 au), under the limit of 6. Against it: nothing in the sum of four CFHT images at the place of that orbit, where 97% of stars of its S46 brightness are found, but only 19 to 79% of fainter ones. See [pred/C39.md](pred/C39.md). |
 | C41 | S61 1-4 fast (2042.7, 1132.9) | 9.1 | S/N 1.8 on the reload; under 5% of copies are so low, but only 64% reach 6.5, so F4 is not met. All light came from one half of the sector, and the path leaves the chip. |
 | C42 | S68 1-2 fast (1041.7, 1098.2) | 8.9 | Not followed to a decision yet.  |
 | C44 | S31 1-1 fast (1645.2, 1564.9) | 8.8 | Not followed to a decision yet.  |
