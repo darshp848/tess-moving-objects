@@ -14,7 +14,7 @@ Session open-1, 25 December 2026. AI sessions did all of this. **No astronomer h
 | | Signal | Distance and orbit | Seen | Tie to TESS | Weakest point |
 |---|---|---|---|---|---|
 | **A33** | C17 | 7.0 au from the Sun; orbit 15.2 au, tilted 20.3 degrees: a Centaur | 11 images, 7 nights, October 2018 to March 2019 | the orbit from the images alone passes 1.8 arcsec from the TESS track | five months, one camera, one TESS sector |
-| **A34** | C73 | 5.1 au from the Sun; orbit about 15.7 au, tilted 19.0 degrees; comet-like orbit, no tail seen | 6 images, 3 nights, 30 January to 7 February 2021 | one night predicted to 1.6 arcsec, source 0.5 arcsec away | **the weakest of the three:** only 8 days, 57 days after the sector |
+| **A34** | C73 | 5.1 au from the Sun; orbit about 15.7 au, tilted 19.0 degrees; comet-like orbit, no tail seen | 6 images, 3 nights, 30 January to 7 February 2021 | one night predicted to 1.6 arcsec, source 0.5 arcsec away | **the weakest of the three:** only 8 days, 57 days after the sector; a test at Mt Lemmon missed (S/N 2.3, rule 3) |
 | **A35** | C76 | 27.6 au from the Sun; orbit 44.0 au, tilted 19.4 degrees | 11 images, 11 nights, June 2019 to September 2024; TESS S107 (S/N 6.3), and S1 with 5.94 just under our limit | the orbit from the images alone passes 3.7 arcsec from the TESS track | one ground camera |
 
 A second program, written blind, found all three with the same orbits ([second/SECOND.md](second/SECOND.md)). A reviewer on the Fable model tried to break them; all three stand, with corrections that are now in the pages ([REVIEW.md](REVIEW.md)). Places: [positions.json](positions.json). Pages: [C17](C17.md), [C73](C73.md), [C76](C76.md).

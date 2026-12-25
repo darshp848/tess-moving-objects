@@ -19,7 +19,7 @@ Session open-1, 25 December 2026. AI sessions did all of this. **No astronomer h
 | | Signal | Distance and orbit | Seen | Tie to TESS | Weakest point |
 |---|---|---|---|---|---|
 | **A33** | C17 | 7.0 au from the Sun; orbit 15.2 au, tilted 20.3 degrees: a Centaur | 11 images, 7 nights, October 2018 to March 2019 | the orbit from the images alone passes 1.8 arcsec from the TESS track | five months, one camera, one TESS sector |
-| **A34** | C73 | 5.1 au from the Sun; orbit about 15.7 au, tilted 19.0 degrees; comet-like orbit, no tail seen | 6 images, 3 nights, 30 January to 7 February 2021 | one night predicted to 1.6 arcsec, source 0.5 arcsec away | **the weakest of the three:** only 8 days, 57 days after the sector |
+| **A34** | C73 | 5.1 au from the Sun; orbit about 15.7 au, tilted 19.0 degrees; comet-like orbit, no tail seen | 6 images, 3 nights, 30 January to 7 February 2021 | one night predicted to 1.6 arcsec, source 0.5 arcsec away | **the weakest of the three:** only 8 days, 57 days after the sector; a test at Mt Lemmon missed (S/N 2.3, rule 3) |
 | **A35** | C76 | 27.6 au from the Sun; orbit 44.0 au, tilted 19.4 degrees | 11 images, 11 nights, June 2019 to September 2024; TESS S107 (S/N 6.3), and S1 with 5.94 just under our limit | the orbit from the images alone passes 3.7 arcsec from the TESS track | one ground camera |
 
 A second program, written blind, found all three with the same orbits ([second/SECOND.md](second/SECOND.md)). A reviewer on the Fable model tried to break them; all three stand, with corrections that are now in the pages ([REVIEW.md](REVIEW.md)). Places: [positions.json](positions.json). Pages: [C17](C17.md), [C73](C73.md), [C76](C76.md).
@@ -95,7 +95,7 @@ A second program, written blind, found all three with the same orbits ([second/S
 | C10 | S19 1-1 slow (593.6, 1749.0) | 8.6 | No deep camera image within 120 days in the lists we could search. No partner sector close by. |
 | C13 | S43 1-2 fast (1047.2, 1450.1) | 8.4 | No deep camera image within 120 days in the lists we could search. S42 3-1 still to be loaded. |
 | C15 | S38 1-4 slow (1231.4, 1319.6) | 8.3 | One DECam i image 46 days before mid-sector: 46% of a source would be missed, no decision. Older note: not in S11 1-4, which held 95% of its orbits: counts against it. |
-| C16 | S19 1-4 fast (1213.5, 945.0) | 8.3 | **Probably false.** ZTF, 78 images within 32 days: nothing in the cloud as strong as any of 20 planted stars 0.7 mag fainter than TESS asks (V 21.1). Only one of two ZTF controls passed, so not more than probably. Older note: light of faint asteroids on its path. |
+| C16 | S19 1-4 fast (1213.5, 945.0) | 8.3 | **Probably false.** ZTF, 78 images within 32 days: nothing at the brightness TESS asks (20 of 20 planted stars found). Stars 0.7 mag fainter also give more than anything in the cloud, but only 12 of 20 beat the highest moved cloud (star leftovers), so our rule is not met. Older note: light of faint asteroids on its path. |
 | C19 | S8 1-4 fast (1531.8, 1059.8) | 8.1 | No deep camera image within 120 days in the lists we could search. Older note: stretched along the rows, no partner in S34 1-3. |
 | C21 | S23 1-2 fast (1110.7, 1511.9) | 8.0 | The only DECam image (46 days before) is too shallow. Older note: faint asteroid light on its path. |
 | C25 | S47 1-4 fast (1282.7, 1127.3) | 8.6 | No deep camera image within 120 days in the lists we could search. S46 1-2 and S45 2-2 still to be loaded. |

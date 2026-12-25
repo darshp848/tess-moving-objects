@@ -14,3 +14,11 @@ Orbit from the six DECam places (30 Jan to 7 Feb 2021) and the TESS track. Place
 | 2021-02-07 02:59:03 | 4 x 30 s | 62.07652 | 1.44733 | 0.12 x 0.12 |
 
 Rule. (1) 7 Feb 2021: flux of the summed night at the predicted place itself (error 0.12 arcsec), no search; pass = S/N 3 or more, with the light of other nights taken away and at most 1 in 100 of 1000 empty places as high. (2) 12 Jan 2021: highest peak of the sum inside the 3-sigma region; pass = no more than 1 in 100 of 1000 empty regions of the same size reach it, and the place fits one orbit with all others. (3) Earlier nights only with the orbit made better by a pass on 12 Jan, nearest night next; else not used. The expected S/N comes from the DECam brightness and the depth of the night; if it is under 3 the night decides nothing.
+
+## Result (02:36 UTC): no pass
+| Night | Expected S/N (star of G 22.6) | Found | Empty places as high | Verdict |
+|---|---|---|---|---|
+| 7 Feb 2021 | 3.3 | 2.3 at the place itself (3.0 at the best point within 0.5 arcsec) | 8 of 1000 | **miss**: the rule asked 3 |
+| 12 Jan 2021 | 2.0 | best peak in the region 4.0 | 120 of 1000 | decides nothing: too shallow |
+
+The light on 7 February is 0.40 +- 0.17 where a star of G 22.6 gives 0.58: in line with the object, and also, at 2.3 sigma, not proof of it. Steady light of S/N 4.5 lies at the same place on other nights and was taken away. Earlier nights were not opened, as the rule says. C73 therefore still rests on its three DECam nights. The first run of 12 January ended without a message (probably memory) and was repeated in smaller pieces with the same settings.
