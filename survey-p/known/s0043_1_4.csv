@@ -1,0 +1,5 @@
+range,z,x,y,ra,dec,btjd,px_per_day,pa_deg,delta_fit,V,class,kind,by,leads
+fast,26.11,118.5,587.5,6.9794,2.3711,2486.51,7.5,254.4,18.2,21.0,KNOWN,Centaur,"(499522) 2010 PL66 (Centaur, V 20.6, 0.1 px, dv 0.01)",
+fast,13.16,258.2,839.4,8.6221,2.2026,2486.51,17.66,246.9,4.6,21.7,KNOWN,Jupiter-crossi,"2020 PE75 (Jupiter-crossi, V 21.2, 0.8 px, dv 0.02)",
+slow,9.21,1825.6,999.1,13.105,-5.5716,2486.51,3.44,243.0,51.2,22.2,KNOWN,TNO,"(469372) 2001 QF298 (TNO, V 21.7, 0.1 px, dv 0.02)",
+fast,7.52,1518.9,422.9,9.4116,-5.228,2486.51,14.18,231.1,11.4,22.1,UNEXPLAINED,,,"crossed by (191) Kolga V 12.6 (light 40.29, signal there 0.22)"
