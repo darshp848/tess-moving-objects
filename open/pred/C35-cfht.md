@@ -32,3 +32,35 @@ Written 2026-12-25 03:35 UTC. Lists from CADC; every image is public. Orbit: 12 
 - no star or galaxy brighter than r 23 at the place in Pan-STARRS or another catalogue or image;
 - at most 1 in 100 moved ellipses in the same images holds a pair that passes the same tests (at least 100 places; fixed stars are kept out by the shift and the catalogue).
 Then the orbit is fitted again, the places for 2022 and 2017 are written and pushed, and those images are opened one night after another under the same rule.
+
+## 18 August 2020 (opened after the push of 03:35 UTC): one image shows it, the other does not hold the place
+Image 2506865: one source in the whole ellipse, **S/N 31, r 22.11, width 0.98 of the stars, 0.9 arcsec from the place** (0.6 sigma): RA 28.627445, Dec +35.442934. Nothing in Pan-STARRS within 23 arcsec. Image 2506867: the place falls into the gap between two chips, so the pair test of the rule could not be made. By the letter of the rule this night alone is therefore no pass, but a single image at S/N 5 or more at a predicted place.
+
+## Step 2, written 03:37 UTC: places with that image in the orbit
+```
+chi2 12.1 chance 0.978 {'a': 29.763, 'e': 0.371, 'i': 30.097, 'q': 18.72, 'node': 352.729, 'peri': 26.179, 'r': 18.954}
+[[-0.1, 0.05], [0.01, 0.01], [0.23, -0.08], [-0.3, -0.09], [0.09, 0.12], [-0.31, -0.04], [0.19, -0.01], [-0.2, -0.08], [0.14, 0.08], [0.03, 0.04], [-0.06, 0.04], [-0.33, -0.03], [0.0, -0.0]]
+{'a': [29.7451, 29.7636, 29.7822], 'e': [0.3705, 0.371, 0.3716], 'i': [30.0962, 30.0966, 30.097], 'q': [18.7138, 18.7197, 18.7254], 'node': [352.7283, 352.7292, 352.73], 'peri': [25.9848, 26.1752, 26.3616], 'r': [18.9533, 18.9538, 18.9543]}
+2184196 58018.5374 gri.MP9605 14.843074 24.370703 [10.54, 0.3]
+2184197 58018.5384 gri.MP9605 14.843033 24.3707 [10.54, 0.3]
+2184198 58018.5393 gri.MP9605 14.842991 24.370696 [10.54, 0.3]
+2506865 59079.4921 r.MP9602 28.627445 35.442933 [0.1, 0.1]
+2506867 59079.4979 r.MP9602 28.627364 35.443057 [0.1, 0.1]
+2694923 59584.2167 i.MP9703 28.445233 38.12836 [2.33, 0.33]
+2694924 59584.2187 i.MP9703 28.445222 38.128325 [2.33, 0.33]
+2694925 59584.2206 i.MP9703 28.445212 38.12829 [2.33, 0.33]
+2694926 59584.2225 i.MP9703 28.445201 38.128256 [2.33, 0.33]
+2694927 59584.2244 i.MP9703 28.445191 38.128221 [2.33, 0.33]
+2770934 59780.5629 r.MP9602 38.03728 40.841876 [8.1, 0.32]
+2770935 59780.5655 r.MP9602 38.037349 40.841959 [8.1, 0.32]
+2770936 59780.5681 r.MP9602 38.037418 40.842042 [8.1, 0.32]
+2770937 59780.5707 r.MP9602 38.037487 40.842125 [8.1, 0.32]
+2770939 59780.5765 r.MP9602 38.037642 40.842311 [8.1, 0.32]
+2780502 59822.5314 r.MP9602 38.283631 41.995097 [9.4, 0.34]
+2780503 59822.534 r.MP9602 38.283587 41.995154 [9.4, 0.34]
+2780505 59822.5392 r.MP9602 38.283499 41.995267 [9.4, 0.34]
+2780507 59822.5444 r.MP9602 38.28341 41.99538 [9.4, 0.34]
+2780755 59823.5669 r.MP9602 38.266455 42.017249 [9.42, 0.34]
+2780758 59823.5748 r.MP9602 38.266312 42.017418 [9.42, 0.34]
+```
+Rule as above. For nights with more than two images: a chain is a source in all images that hold the place but one. Next: 5 January 2022 (five i images; expected i about 21.8), then July to September 2022, then 22 September 2017.
