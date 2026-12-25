@@ -6,6 +6,7 @@ import data; R = data.ROOT; d = [q for q in json.load(open('/tmp/w/q/cadc.json')
 P = {}
 for o in ('A14', 'A11'): p = list(csv.DictReader(open(R / f'link/work/{o}_path.csv'))); P[o] = (Time([q['utc'] for q in p]).mjd, np.unwrap(np.radians([float(q['ra']) for q in p])), np.array([float(q['dec']) for q in p]))
 print(Counter((q['obj'], q['collection'], q['instrument_name']) for q in d).most_common(45)); print(d[0].keys())
+if __name__ != "__main__": raise SystemExit
 skip = {'TESS', 'APASS', 'JCMT', 'VLASS', 'DRAO', 'NEOSSAT'}; J = []
 for q in d:
     if q['collection'] in skip or 'pectrograph' in q['instrument_name'] or q['instrument_name'] in ('bench',): continue

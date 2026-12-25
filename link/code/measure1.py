@@ -19,7 +19,7 @@ VIEW = json.load(open(W+'view.json')) if os.path.exists(W+'view.json') else {}  
 AS = 206264.80624709636
 BOK = {}; PLACE = {}; EXT = {}
 for k, v in VIEW.items():
-    BOK[k] = v['id']
+    if not v.get('cfht'): BOK[k] = v['id']
     if v.get('target'): PLACE[k] = (v['ra'], v['dec'], None)
 MX, MY = [-125.5495687834018, 1.0153769311026797, -0.004956135222782649], [-84.17513601394695, -0.008608557836517677, 1.0110245488190672]
 RATE = (-85., -21.)     # arcsec/day E, N of the CFHT nights (input list)
@@ -53,14 +53,12 @@ def load(fid):
         f['hardmask'] = mask
         f['x0'], f['y0'], f['nx'], f['ny'] = 0, 0, d.shape[1], d.shape[0]
     else:
-        ext = EXT.get(fid, 'ccd35')      # EXT: other chips, only for the asteroid test
-        hd = fits.open(W+'cfht/%s.fits' % fid); h0, h1 = hd[0].header, hd[ext].header
-        d = hd[ext].data.astype(float)
-        f.update(gain=float(h1['GAIN']), chip=ext, stn='T14', band=h0['FILTER'], start=h0['DATE-OBS']+'T'+h0['UTC-OBS'].strip().zfill(11),
-                 exp=float(h0['EXPTIME']), program=h0['RUNID'].strip(), expnum=str(h0['EXPNUM']), scale=0.187,
-                 url='https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/%sp.fits.fz&CIRCLE=28.97 16.74 0.09' % fid, order=(1, 2))
-        mask = ~np.isfinite(d) | (d <= 1) | (d > 0.9*h1.get('SATURATE', 65535))
-        f['hardmask'] = mask
+        v = VIEW[fid]; hd = fits.open('/tmp/w/cfht/%s.fits' % fid); h0 = hd[0].header; ext = v['chip']; h1 = hd[ext].header; d = hd[ext].data.astype(float)
+        if isinstance(h0.get('SHUTOPEN'), str): a, b = Time(h0['SHUTOPEN'], scale='utc'), Time(h0['SHUTCLOS'], scale='utc')      # middle of the shutter times
+        else: a = Time(h0['DATE-OBS'].strip()+'T'+h0['UTC-OBS'].strip().zfill(11), scale='utc'); b = a+float(h0['EXPTIME'])/86400.      # older frames: no shutter times
+        f.update(gain=float(h1['GAIN']), chip=ext, stn='T14', band=v['band'], start=(a+(b-a)/2-float(h0['EXPTIME'])/2/86400.).isot, exp=float(h0['EXPTIME']), program=h0['RUNID'].strip(), expnum=str(h0['EXPNUM']), scale=0.186, order=(1, 2),
+                 url='https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc:CFHT/%s.fits.fz' % fid)
+        mask = ~np.isfinite(d) | (d <= 1) | (d > 0.9*h1.get('SATURATE', 65535)); f['hardmask'] = mask
     f['mjd_hdr'] = h0.get('MJD-OBS', h1.get('MJD-OBS'))
     f['shutter'] = [h0.get('SHUTOPEN'), h0.get('SHUTCLOS'), h0.get('EXPMEAS'), h0.get('DARKTIME')]
     f['wcs'] = WCS(h1)
@@ -263,8 +261,6 @@ def prepare(fid):
     hl, _ = sep.flux_radius(dd, ob['x'], ob['y'], np.full(len(ob), 12/f['scale']/2.5*0.5), 0.5, mask=f['mask'], normflux=ob['flux'])
     ny, nx = dd.shape
     gx, gy = f['wcs'].all_world2pix(G['ra'], G['dec'], 0)
-    if f['chip'] == 'ccd35':   # first guess of the affine part of the header's error, from the stars of 1148019 (same chip); refined per frame below
-        gx, gy = MX[0]+MX[1]*gx+MX[2]*gy, MY[0]+MY[1]*gx+MY[2]*gy
     near = (gx > -200) & (gx < nx+200) & (gy > -200) & (gy < ny+200)
     sel = near & (G['g'] < 20.9)
     # shift by voting (the header sky map may be off by tens of arcsec)
@@ -334,6 +330,7 @@ def scatter(v):
 def zeropoint(f, t):
     p = np.genfromtxt(W+'cat/ps1_%s.csv' % f['field'], delimiter=',', names=True)
     b = f['band'][0]
+    if b not in 'griz': return None
     m, e = p[b+'MeanPSFMag'], p[b+'MeanPSFMagErr']; gr = p['gMeanPSFMag']-p['rMeanPSFMag']
     ok = (m > 14) & (m < 21) & (e > 0) & (e < 0.05) & (p['gMeanPSFMag'] > 0) & (p['rMeanPSFMag'] > 0) & (gr > 0.4) & (gr < 1.2) & \
          (p[b+'MeanPSFMag']-p[b+'MeanKronMag'] < 0.05) & (p[b+'MeanKronMag'] > 0)

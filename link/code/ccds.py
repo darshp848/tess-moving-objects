@@ -4,7 +4,7 @@ from astropy.io import fits
 from astropy.wcs import WCS
 import data, predict
 from pathlib import Path
-R = data.ROOT; f = sys.argv[1]; h = fits.open(f, memmap=False)[1]; d = h.data; low = {c.lower(): c for c in h.columns.names}; g = lambda k: np.asarray(d[low[k]])
+R = data.ROOT; f = sys.argv[1]; h = fits.open(f, memmap=True)[1]; d = h.data; low = {c.lower(): c for c in h.columns.names}; g = lambda k: np.asarray(d[low[k]])
 mjd, ra, de, e = g('mjd_obs').astype(float), g('ra').astype(float), g('dec').astype(float), g('exptime'); out = []
 for o in ('A14', 'A11'):
     P = list(csv.DictReader(open(R / f'link/work/{o}_path.csv'))); from astropy.time import Time
