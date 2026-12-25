@@ -213,7 +213,7 @@ Written 25 December 2026, 03:50 to 04:00 UTC, same reviewer. **AI sessions did a
 
    **Tied.** The seven CFHT places alone give a 29.81, e 0.373, i 30.10, q 18.70, the same as the session's orbit, and fit to 0.1 arcsec. The speed difference of 0.73 arcsec/day northward is 1.5 TESS sigma: not alarming, worth a line. As for C17 and C76, an unrelated real object so close in place, speed and direction is a matter of about 1 in a million on assumed densities.
 5. **Push times against file times.** CFHT rule and places pushed 03:35:21; the two 2020 files written 03:35:32 and 03:35:38. 2022 places pushed 03:37:52; 2022 files 03:40:24 to 03:40:59. In order. **2017:** files written 03:41:06 to 03:41:17, sharp place pushed 03:43:00, result file 03:43:19. The session says so itself. A looser 2017 place (error 10.5 x 0.3 arcsec) had been pushed at 03:37:52, before the files; the source lies 28 arcsec from it, 2.7 sigma, the same error as in 2022. So 2017 is a predicted place in the loose form and a nearly predicted one in the sharp form.
-6. **Known objects.** `open/KNOWN.md` finds nothing for C35 and JPL's table holds no such orbit (the session's check). My own position checks did not come through: SkyBoT reset the connection four times, and JPL sb_ident had not answered when this was written. **So I have not confirmed by position search that nothing is listed at the CFHT places.** MPC services not tried.
+6. **Known objects.** `open/KNOWN.md` finds nothing for C35 and JPL's table holds no such orbit (the session's check). JPL sb_ident at three CFHT places (box of 0.15 degrees, seen from Mauna Kea; `out/sb_C35.log.txt`): 18 August 2020 nearest listed object 129 arcsec (a belt asteroid of V 19.8); 1 September 2022 none within 700 arcsec; 22 September 2017 nearest 2020 HE142 at 100 arcsec, V 22.3, moving 28 arcsec/hour, which is 1.4 arcsec in the three minutes in which the source moved 0.29. No comet near. **Nothing listed at the places.** SkyBoT reset the connection four times; MPC services not tried.
 
 ## Changes asked for
 
@@ -224,4 +224,32 @@ Written 25 December 2026, 03:50 to 04:00 UTC, same reviewer. **AI sessions did a
 
 ## Not checked
 
-The ZTF sums (S/N 15.4, 15.3, 11.9, 17.6) and the TESS S58 sum (10.3): taken as stated. Brightness and zero points. Position search for known objects (services failed). The second program for C35.
+The ZTF sums (S/N 15.4, 15.3, 11.9, 17.6) and the TESS S58 sum (10.3): taken as stated. Brightness and zero points. SkyBoT and the MPC services for known objects. The second program for C35.
+
+# C44 (S31 1-1 fast, 1645.2, 1564.9) and the Euclid tracklet ELC000Q: review
+
+Written 25 December 2026, 03:55 to 04:05 UTC, same reviewer. **AI sessions did all of this. No astronomer has checked it. Nothing was sent to anyone.** The 159 Euclid places were measured and sent in by others; the credit for them is theirs. Code: `open/code/review/c44.py`, `c44itf.py`; output `out/c44_band.json`. I did not repeat the ZTF sums and did not load the MPC file myself: I used the session's copy of the tracklet and its table of the file.
+
+**Verdict: the link stands, with changes. The name does not stand as written.** The link between the orbit of 2020 and ELC000Q is strong, but for another reason than the one given. "Seen again" in the sense of `open/RULES.md` is not met; "linked to an unlinked tracklet measured by others" is the fair name.
+
+**Weakest points.** (1) The 2020 side is a sum of ZTF images only (blind 9.6, predicted 7.1, highest single image 3.5): no single image of ours shows this object. (2) The link was found by a list search, not at a place pushed before. (3) The stated chance test (24 moved copies) does not measure chance. (4) Nobody here has seen the Euclid pixels.
+
+## How strong is the link really?
+
+1. **The orbit of 2020 carried to November 2023, seen from the spacecraft** (`c44.py`: the session's fit through the seven ZTF normal places and the S31 track, 2,500 allowed orbits). The best orbit lies 656 arcsec west and 0 arcsec north of the tracklet's start (the session: 647 and under 0.5). The allowed orbits form a band 28 arcmin long (1 sigma; the session: 26) and, with the errors of the seven places as given (1.5 to 2.7 arcsec), 93 arcsec thick (1 sigma). The tracklet lies 0.35 sigma along the band and 35 arcsec from its middle line, 0.4 sigma. **So "less than 0.5 arcsec off in Dec" is a property of the one best orbit, not a test: the band is far thicker.** Place alone says only: inside a region of about 0.4 square degrees (3 sigma).
+2. **The motion is the real test.** At the point of the band where the tracklet lies, the allowed orbits fix where the object must be 1.18 and 2.35 days later to 0.7 x 0.4 and 1.3 x 0.8 arcsec (1 sigma). The tracklet is there within 0.23 E, 0.15 N and 0.45 W, 0.29 N arcsec, having moved 581 arcsec east and 211 south. Two numbers, each matched to about 1 part in 400.
+3. **How many tracklets were tried, and how many could match?** The file holds 2,516,921 tracklet rows of 1995 to 2026 (session's table); the session's search ran over all of them and found no other that fits. Around this place the file is nearly empty: within 3 degrees and 30 days of the tracklet there is 1 other row (a fast one); ELC000Q is the only Euclid tracklet within 3 days anywhere in the file; within 3 degrees and one year there are 2,325 rows, none moving within 1 arcsec/hour of it (`c44itf.py`). Of all rows in the file, 0.019% move within 1 arcsec/hour of the Euclid motion (10.7 E, 3.9 S arcsec/hour) and 0.18% within 3.
+4. **Chance, by estimate.** A tracklet must be in the band on its date and move as the band asks. If about 500 rows of the file fall in the band over all years (my rough figure from the density above and a band of 1 to 3 square degrees; the session found 58 for another signal), then with the usual motion error of a short tracklet (1 arcsec/hour) about 0.1 chance matches are expected in the whole file. That is the level at which the session did find chance pairs for C73 and C35. ELC000Q is matched about 100 times more sharply (1.3 x 0.8 arcsec over 2.35 days), so for a tracklet of its kind the expected number is about 0.001 to 0.01. **Under 1 in 100, by estimate, not by a count.**
+5. **The 24 moved copies** shift the Euclid places by 0.3 to 3 degrees and keep their motion. That mostly moves them off the thin band, so chi-square must explode (2,082 and more). It shows that the fit is sensitive, not how often an unrelated tracklet would fit. A fair count needs other real tracklets, or copies of this one with motions drawn from real tracklets near the band. The file gives nearly none near this place and date, which is itself the best evidence.
+6. **Chi-square 1.7 for 30** is too low to mean anything, as the session says: the ZTF places came from one fitted orbit. The Euclid places scatter 0.01 arcsec about a smooth curve, so any orbit that takes their place and motion fits them.
+
+## Is "seen again, measured by others, unlinked there" a fair name?
+
+- **"Measured by others, unlinked there": fair.** The places are in the file of tracklets without an orbit, under the name ELC000Q, station 273, and no listed orbit or name was found.
+- **"Seen again": not in the sense of the rules.** Rule 6 asks for a place written and pushed before the pixels or the list were opened; this was a search of a list with an orbit that was 28 arcmin loose. Rule 7 asks for a count on moved copies of the whole search; there is none that measures chance. Rules 2 and 3 (star-like, empty on other nights) cannot be checked without the Euclid images. And the object's own side has no single image at S/N 5.
+- **Fair wording:** "C44: its orbit of 2020 (ZTF sums and one TESS sector) meets the unlinked Euclid tracklet ELC000Q of November 2023 in place and motion; chance by estimate under 1 in 100; a linked candidate; the Euclid places belong to those who measured them." It should not be counted with C17, C76, C73 and C35 without that line, and it should get no claim of ours beyond the link.
+- A real test is at hand: the joint orbit now gives places good to arcseconds for other years. Single images at such places, pushed before they are opened, would settle it by the rules.
+
+## Not checked
+
+The ZTF sums; the MPC file itself and whether ELC000Q has since been linked by the MPC; the Euclid pixels; brightness of the tracklet (G 22.6 to 22.9) against the distance in 2023; listed objects at the Euclid place by position search (the session's `KNOWN.md` covers lists); the second program.

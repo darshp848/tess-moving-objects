@@ -1,0 +1,19 @@
+C35 2020-08-18_11:48:33 kind a place 28.62744 35.44293 objects in box: 2543
+C35 2020-08-18_11:48:33 kind c place 28.62744 35.44293 objects in box: 2601
+C35 2022-09-01_13:47:45 kind a place 38.25884 42.01327 objects in box: 1906
+C35 2022-09-01_13:47:45 kind c place 38.25884 42.01327 objects in box: 2625
+C35 2017-09-22_12:53:54 kind a place 14.83722 24.36502 objects in box: 3
+C35 2017-09-22_12:53:54 kind c place 14.83722 24.36502 objects in box: 2555
+   202783 (2007 YK2)            dist 129 arcsec {'Visual magnitude (V)': '19.8', 'RA rate ("/h)': '5.176E-01', 'Dec rate ("/h)': '9.930E+00'}
+   395113 (2009 VB50)           dist 1713 arcsec {'Visual magnitude (V)': '19.9', 'RA rate ("/h)': '1.452E+01', 'Dec rate ("/h)': '1.070E+01'}
+   676198 (2016 ES40)           dist 799 arcsec {'Visual magnitude (V)': '22.0', 'RA rate ("/h)': '2.599E+01', 'Dec rate ("/h)': '5.112E+01'}
+   842786 (2015 XG454)          dist 785 arcsec {'Visual magnitude (V)': '22.2', 'RA rate ("/h)': '2.412E+01', 'Dec rate ("/h)': '1.768E+01'}
+   868053 (2016 AQ361)          dist 753 arcsec {'Visual magnitude (V)': '22.7', 'RA rate ("/h)': '4.883E+00', 'Dec rate ("/h)': '2.608E+01'}
+   (2020 SR113)                 dist 1550 arcsec {'Visual magnitude (V)': '21.9', 'RA rate ("/h)': '1.786E+01', 'Dec rate ("/h)': '3.581E+01'}
+   (2020 TW39)                  dist 1747 arcsec {'Visual magnitude (V)': '22.2', 'RA rate ("/h)': '8.613E+00', 'Dec rate ("/h)': '1.905E+01'}
+   35976 Yorktown (1999 MY1)    dist 1327 arcsec {'Visual magnitude (V)': '19.8', 'RA rate ("/h)': '-1.839E-01', 'Dec rate ("/h)': '1.656E+01'}
+   572034 (2008 CQ6)            dist 1781 arcsec {'Visual magnitude (V)': '23.4', 'RA rate ("/h)': '-3.172E+00', 'Dec rate ("/h)': '1.380E+01'}
+   676040 (2016 CV189)          dist 1267 arcsec {'Visual magnitude (V)': '23.5', 'RA rate ("/h)': '-5.986E+00', 'Dec rate ("/h)': '2.847E+01'}
+   618106 (2006 VL177)          dist 498 arcsec {'Visual magnitude (V)': '20.9', 'RA rate ("/h)': '-2.199E+01', 'Dec rate ("/h)': '-1.110E+01'}
+   (2020 HE142)                 dist 100 arcsec {'Visual magnitude (V)': '22.3', 'RA rate ("/h)': '-2.774E+01', 'Dec rate ("/h)': '-6.662E+00'}
+   (2023 UU32)                  dist 486 arcsec {'Visual magnitude (V)': '22.6', 'RA rate ("/h)': '-2.249E+01', 'Dec rate ("/h)': '-1.130E+01'}
