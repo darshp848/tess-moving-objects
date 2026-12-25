@@ -25,6 +25,9 @@ def tan(D, i, ra, de):
     r0, d0 = np.radians(D['crval1'][i]), np.radians(D['crval2'][i]); r, d = np.radians(ra), np.radians(de); c = np.sin(d0) * np.sin(d) + np.cos(d0) * np.cos(d) * np.cos(r - r0)
     x = np.degrees(np.cos(d) * np.sin(r - r0) / c); y = np.degrees((np.cos(d0) * np.sin(d) - np.sin(d0) * np.cos(d) * np.cos(r - r0)) / c); M = np.linalg.inv([[D['cd1_1'][i], D['cd1_2'][i]], [D['cd2_1'][i], D['cd2_2'][i]]]); return M[0, 0] * x + M[0, 1] * y + D['crpix1'][i], M[1, 0] * x + M[1, 1] * y + D['crpix2'][i]
 def run(no):
+    try: return run_(no)
+    except ValueError as e: return no, []        # no bound orbit fits the track
+def run_(no):
     global D
     if D is None: D = load()
     C = cloud.Cloud(no, n=1500, span=DAYS + 5); m = D['mjd_obs']; k = np.where(abs(m - C.mjd0) < DAYS)[0]; g = C.mjd0 + np.arange(-DAYS - 1, DAYS + 1.1, 1.); med = np.array([[np.median(np.unwrap(q[0], period=360)), np.median(q[1])] for q in (C.places(t) for t in g)]); med[:, 0] = np.unwrap(med[:, 0], period=360)
