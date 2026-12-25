@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 02:05 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 02:07 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -46,6 +46,8 @@ Known objects treated the same way (track in the other sector blurred, then clou
 
 | chip | object | V | r au | px/day | S/N | chance | miss px | found |
 |---|---|---|---|---|---|---|---|---|
+| S44 4-2 | 2018 WA21 | 22.34 | 27.247 | 0.43 | 3.2 | 0.4086 | [0.4, 0.2, 0.1] | no |
+| S44 4-2 | (685799) 2009 YR26 | 22.09 | 40.237 | 0.13 | 4.75 | 0.0201 | [2.5, 1.3, 0.8] | no |
 | S45 2-1 | (717021) 2016 ND21 | 22.02 | 8.727 | 5.94 | 8.84 | 0.0033 | [0.4, 0.4, 0.3] | yes |
 | S45 2-1 | 2021 CK46 | 22.12 | 42.072 | 1.42 | 3.25 | 0.0473 | [0.2, 0.1, 0.0] | no |
 | S45 2-1 | 2021 DS15 | 22.39 | 42.854 | 1.44 | 3.95 | 0.0532 | [0.4, 0.3, 0.3] | no |
