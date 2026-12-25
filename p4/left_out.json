@@ -1,0 +1,652 @@
+[
+ {
+  "image": "decam-660462-N26",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 15.8,
+  "mag": 22.24,
+  "from_orbit_arcsec": [
+   0.011,
+   -0.03
+  ],
+  "rms": [
+   0.044,
+   0.044
+  ],
+  "width": 0.98,
+  "ratio": 1.14
+ },
+ {
+  "image": "decam-488158-N1",
+  "program": "first",
+  "counts": true,
+  "accepted": false,
+  "sn": 6.8,
+  "mag": 22.26,
+  "from_orbit_arcsec": [
+   -0.034,
+   -0.011
+  ],
+  "rms": [
+   0.09,
+   0.09
+  ],
+  "width": 0.81,
+  "ratio": 1.99
+ },
+ {
+  "image": "decam-660463-N26",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 19.0,
+  "mag": 23.0,
+  "from_orbit_arcsec": [
+   0.005,
+   0.02
+  ],
+  "rms": [
+   0.053,
+   0.053
+  ],
+  "width": 0.99,
+  "ratio": 1.06
+ },
+ {
+  "image": "decam-661964-N27",
+  "program": "first",
+  "counts": true,
+  "accepted": false,
+  "sn": 14.6,
+  "mag": 22.39,
+  "from_orbit_arcsec": [
+   0.004,
+   -0.024
+  ],
+  "rms": [
+   0.049,
+   0.049
+  ],
+  "width": 0.92,
+  "ratio": 1.16
+ },
+ {
+  "image": "decam-670328-N27",
+  "program": "first",
+  "result": "no fit"
+ },
+ {
+  "image": "decam-669945-S28",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 11.5,
+  "mag": 22.28,
+  "from_orbit_arcsec": [
+   -0.156,
+   0.144
+  ],
+  "rms": [
+   0.074,
+   0.074
+  ],
+  "width": 1.17,
+  "ratio": 1.16
+ },
+ {
+  "image": "decam-1321786-S11",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 10.1,
+  "mag": 22.21,
+  "from_orbit_arcsec": [
+   0.024,
+   -0.017
+  ],
+  "rms": [
+   0.08,
+   0.08
+  ],
+  "width": 0.79,
+  "ratio": 1.34
+ },
+ {
+  "image": "c4d_150829_014247_ori-N28",
+  "program": "first",
+  "result": "not measurable: raw test frame far out of focus, sky 23,000 electrons in 30 s, no stars tied"
+ },
+ {
+  "image": "c4d_150829_014344_ori-N27",
+  "program": "first",
+  "result": "not measurable: raw test frame far out of focus, sky 23,000 electrons in 30 s, no stars tied"
+ },
+ {
+  "image": "decam-562820-N10",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 17.0,
+  "mag": 22.73,
+  "from_orbit_arcsec": [
+   0.037,
+   0.008
+  ],
+  "rms": [
+   0.059,
+   0.059
+  ],
+  "width": 0.93,
+  "ratio": 1.13
+ },
+ {
+  "image": "decam-562813-N10",
+  "program": "first",
+  "counts": false,
+  "accepted": false,
+  "sn": 4.4,
+  "mag": 22.1,
+  "from_orbit_arcsec": [
+   -0.248,
+   -0.207
+  ],
+  "rms": [
+   0.179,
+   0.179
+  ],
+  "width": 0.58,
+  "ratio": 5.0
+ },
+ {
+  "image": "decam-670328-N26",
+  "program": "first",
+  "result": "no fit"
+ },
+ {
+  "image": "decam-661967-N27",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 17.8,
+  "mag": 22.94,
+  "from_orbit_arcsec": [
+   -0.006,
+   -0.046
+  ],
+  "rms": [
+   0.059,
+   0.059
+  ],
+  "width": 1.0,
+  "ratio": 1.03
+ },
+ {
+  "image": "cfht-602494",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 28.3,
+  "mag": 21.6,
+  "from_orbit_arcsec": [
+   -0.015,
+   -0.005
+  ],
+  "rms": [
+   0.024,
+   0.024
+  ],
+  "width": 0.95,
+  "ratio": 1.12
+ },
+ {
+  "image": "cfht-602495",
+  "program": "first",
+  "counts": false,
+  "accepted": false,
+  "sn": 22.4,
+  "mag": 21.69,
+  "from_orbit_arcsec": [
+   -0.019,
+   0.019
+  ],
+  "rms": [
+   0.026,
+   0.026
+  ],
+  "width": 1.11,
+  "ratio": 1.09
+ },
+ {
+  "image": "sdss-2576-5-52-r",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 7.3,
+  "mag": 22.08,
+  "from_orbit_arcsec": [
+   0.05,
+   0.058
+  ],
+  "rms": [
+   0.099,
+   0.099
+  ],
+  "width": 1.01,
+  "ratio": 1.09
+ },
+ {
+  "image": "sdss-1659-2-158-r",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 7.6,
+  "mag": 22.26,
+  "from_orbit_arcsec": [
+   0.052,
+   -0.07
+  ],
+  "rms": [
+   0.08,
+   0.08
+  ],
+  "width": 1.13,
+  "ratio": 1.43
+ },
+ {
+  "image": "sdss-2576-5-52-i",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 5.3,
+  "mag": 21.86,
+  "from_orbit_arcsec": [
+   0.229,
+   0.155
+  ],
+  "rms": [
+   0.142,
+   0.142
+  ],
+  "width": 1.17,
+  "ratio": 1.61
+ },
+ {
+  "image": "sdss-1659-2-158-i",
+  "program": "first",
+  "counts": false,
+  "accepted": true,
+  "sn": 6.9,
+  "mag": 21.98,
+  "from_orbit_arcsec": [
+   0.058,
+   0.078
+  ],
+  "rms": [
+   0.079,
+   0.079
+  ],
+  "width": 0.66,
+  "ratio": 1.92
+ },
+ {
+  "image": "sdss-1659-2-158-g",
+  "program": "first",
+  "counts": true,
+  "accepted": true,
+  "sn": 6.7,
+  "mag": 22.56,
+  "from_orbit_arcsec": [
+   -0.115,
+   0.258
+  ],
+  "rms": [
+   0.122,
+   0.122
+  ],
+  "width": 1.03,
+  "ratio": 1.12
+ },
+ {
+  "image": "decam-660463-N26",
+  "id": "R06",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 19.67,
+  "from_orbit_arcsec": [
+   0.001,
+   0.018
+  ],
+  "rms": [
+   0.046,
+   0.043
+  ],
+  "width": 1.09,
+  "ratio": 1.18,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-1321786-S11",
+  "id": "R09",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 10.0,
+  "from_orbit_arcsec": [
+   0.017,
+   -0.018
+  ],
+  "rms": [
+   0.078,
+   0.068
+  ],
+  "width": 0.78,
+  "ratio": 1.39,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-661964-N27",
+  "id": "R17",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 14.33,
+  "from_orbit_arcsec": [
+   -0.001,
+   -0.019
+  ],
+  "rms": [
+   0.038,
+   0.054
+  ],
+  "width": 0.91,
+  "ratio": 1.17,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-669945-S28",
+  "id": "R18",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 10.42,
+  "from_orbit_arcsec": [
+   -0.155,
+   0.154
+  ],
+  "rms": [
+   0.117,
+   0.079
+  ],
+  "width": 1.17,
+  "ratio": 1.17,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-660462-N26",
+  "id": "R19",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 15.94,
+  "from_orbit_arcsec": [
+   0.008,
+   -0.021
+  ],
+  "rms": [
+   0.06,
+   0.053
+  ],
+  "width": 1.02,
+  "ratio": 1.13,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-488158-N1",
+  "id": "R20",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 7.18,
+  "from_orbit_arcsec": [
+   -0.03,
+   -0.008
+  ],
+  "rms": [
+   0.093,
+   0.107
+  ],
+  "width": 0.76,
+  "ratio": 1.82,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-562820-N10",
+  "id": "R33",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 17.91,
+  "from_orbit_arcsec": [
+   0.038,
+   0.004
+  ],
+  "rms": [
+   0.043,
+   0.048
+  ],
+  "width": 0.91,
+  "ratio": 1.18,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-661967-N27",
+  "id": "R35",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 16.95,
+  "from_orbit_arcsec": [
+   -0.007,
+   -0.045
+  ],
+  "rms": [
+   0.041,
+   0.048
+  ],
+  "width": 1.02,
+  "ratio": 1.02,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "decam-562813-N10",
+  "id": "R43",
+  "program": "second",
+  "counts": false,
+  "accepted": false,
+  "sn": 4.64,
+  "from_orbit_arcsec": [
+   -0.243,
+   -0.217
+  ],
+  "rms": [
+   0.255,
+   0.229
+  ],
+  "width": 0.33,
+  "ratio": 10.4,
+  "reason": "S/N below 5"
+ },
+ {
+  "image": "decam-670328-N26",
+  "id": "R48",
+  "program": "second",
+  "counts": false,
+  "accepted": true,
+  "sn": 17.23,
+  "from_orbit_arcsec": [
+   -0.002,
+   -0.06
+  ],
+  "rms": [
+   0.042,
+   0.037
+  ],
+  "width": 0.94,
+  "ratio": 1.38,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "sdss-2576-5-52-r",
+  "id": "R53",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 7.67,
+  "from_orbit_arcsec": [
+   0.045,
+   0.025
+  ],
+  "rms": [
+   0.067,
+   0.082
+  ],
+  "width": 1.06,
+  "ratio": 1.1,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "sdss-1659-2-158-r",
+  "id": "R55",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 7.61,
+  "from_orbit_arcsec": [
+   0.04,
+   -0.071
+  ],
+  "rms": [
+   0.089,
+   0.079
+  ],
+  "width": 1.09,
+  "ratio": 1.49,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "sdss-2576-5-52-g",
+  "id": "R56",
+  "program": "second",
+  "counts": false,
+  "accepted": false,
+  "sn": 5.72,
+  "from_orbit_arcsec": [
+   0.137,
+   -0.109
+  ],
+  "rms": [
+   0.178,
+   0.168
+  ],
+  "width": 0.44,
+  "ratio": 5.38,
+  "reason": "shape: width 0.44, ratio 5.38"
+ },
+ {
+  "image": "sdss-1659-2-158-g",
+  "id": "R66",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 7.39,
+  "from_orbit_arcsec": [
+   -0.097,
+   0.247
+  ],
+  "rms": [
+   0.071,
+   0.076
+  ],
+  "width": 1.29,
+  "ratio": 1.37,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "cfht-602494",
+  "id": "R67",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 27.21,
+  "from_orbit_arcsec": [
+   -0.008,
+   -0.01
+  ],
+  "rms": [
+   0.019,
+   0.015
+  ],
+  "width": 0.94,
+  "ratio": 1.14,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "cfht-602495",
+  "id": "R71",
+  "program": "second",
+  "counts": false,
+  "accepted": true,
+  "sn": 22.6,
+  "from_orbit_arcsec": [
+   -0.019,
+   0.032
+  ],
+  "rms": [
+   0.017,
+   0.022
+  ],
+  "width": 1.19,
+  "ratio": 1.1,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "sdss-2576-5-52-i",
+  "id": "R72",
+  "program": "second",
+  "counts": true,
+  "accepted": true,
+  "sn": 5.18,
+  "from_orbit_arcsec": [
+   0.23,
+   0.148
+  ],
+  "rms": [
+   0.092,
+   0.092
+  ],
+  "width": 1.45,
+  "ratio": 1.44,
+  "reason": "all rules hold"
+ },
+ {
+  "image": "sdss-1659-2-158-i",
+  "id": "R73",
+  "program": "second",
+  "counts": false,
+  "accepted": false,
+  "sn": 7.09,
+  "from_orbit_arcsec": [
+   0.035,
+   0.082
+  ],
+  "rms": [
+   0.07,
+   0.064
+  ],
+  "width": 0.52,
+  "ratio": 3.05,
+  "reason": "shape: width 0.52, ratio 3.05"
+ }
+]

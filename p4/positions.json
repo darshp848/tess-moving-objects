@@ -46,6 +46,47 @@
     "note": "new year, place written before; 1 of 1,000 moved regions"
    },
    {
+    "image": "sdss-1659-2-158-g",
+    "stn": "645",
+    "utc_mid": "2000-09-03T05:54:26.096Z",
+    "ra_deg": 328.6857728,
+    "dec_deg": -8.5430798,
+    "rms_ra": 0.122,
+    "rms_dec": 0.122,
+    "sn": [
+     6.7,
+     7.39
+    ],
+    "mag": 22.56,
+    "mag_gaia_scale": 21.43,
+    "band": "g",
+    "exptime_s": 53.9,
+    "telescope": "SDSS 2.5 m, imaging camera",
+    "program": "SDSS",
+    "second_minus_first_arcsec": [
+     0.017,
+     -0.011
+    ],
+    "first": {
+     "ra": 328.6857679,
+     "dec": -8.5430767,
+     "rms": [
+      0.122,
+      0.122
+     ]
+    },
+    "width_ratio": [
+     1.03,
+     1.29
+    ],
+    "axis_ratio": [
+     1.12,
+     1.37
+    ],
+    "two_programs_agree": true,
+    "note": "0.27 arcsec off the orbit; 0 of 1,000 moved regions"
+   },
+   {
     "image": "cfht-602494",
     "stn": "T14",
     "utc_mid": "2001-09-11T09:33:26.050Z",
@@ -84,7 +125,7 @@
      1.14
     ],
     "two_programs_agree": true,
-    "note": "new year, place written before; test passed (1 of 1,000 moved regions)"
+    "note": "new year, place written before; 1 of 1,000 moved regions"
    },
    {
     "image": "sdss-2576-5-52-r",
@@ -126,6 +167,47 @@
     ],
     "two_programs_agree": true,
     "note": "place written before; 0 of 1,000 moved regions"
+   },
+   {
+    "image": "sdss-2576-5-52-i",
+    "stn": "645",
+    "utc_mid": "2001-09-19T06:02:43.559Z",
+    "ra_deg": 329.2276624,
+    "dec_deg": -7.6197496,
+    "rms_ra": 0.142,
+    "rms_dec": 0.142,
+    "sn": [
+     5.3,
+     5.18
+    ],
+    "mag": 21.86,
+    "mag_gaia_scale": 21.99,
+    "band": "i",
+    "exptime_s": 53.9,
+    "telescope": "SDSS 2.5 m, imaging camera",
+    "program": "SDSS",
+    "second_minus_first_arcsec": [
+     0.0,
+     -0.008
+    ],
+    "first": {
+     "ra": 329.2276623,
+     "dec": -7.6197475,
+     "rms": [
+      0.142,
+      0.142
+     ]
+    },
+    "width_ratio": [
+     1.17,
+     1.45
+    ],
+    "axis_ratio": [
+     1.61,
+     1.44
+    ],
+    "two_programs_agree": true,
+    "note": "weakest one, at the S/N limit; 1 of 1,000 moved regions"
    },
    {
     "image": "decam-488158-N1",

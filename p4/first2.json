@@ -1,9 +1,9 @@
 {
  "c4d_150829_014247_ori-N28": {
-  "error": "ModuleNotFoundError(\"No module named 'dec16'\")"
+  "error": "not measurable: raw test frame far out of focus, sky 23,000 electrons in 30 s, no stars tied"
  },
  "c4d_150829_014344_ori-N27": {
-  "error": "ModuleNotFoundError(\"No module named 'dec16'\")"
+  "error": "not measurable: raw test frame far out of focus, sky 23,000 electrons in 30 s, no stars tied"
  },
  "decam-562820-N10": {
   "ra": 341.86564009208655,
