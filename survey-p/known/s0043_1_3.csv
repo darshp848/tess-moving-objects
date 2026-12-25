@@ -1,3 +1,4 @@
 range,z,x,y,ra,dec,btjd,px_per_day,pa_deg,delta_fit,V,class,kind,by,leads
 fast,44.75,1777.7,1153.3,8.7624,6.3763,2486.53,7.71,246.8,17.2,19.1,KNOWN,Centaur,"(2060) Chiron (Centaur, V 18.3, 0.1 px, dv 0.01)",
 fast,17.3,974.9,48.7,1.239,7.9575,2486.53,11.98,255.3,10.3,20.5,KNOWN,comet,"C/2023 RS61 (PANSTARRS) (comet, V 19.8, 0.5 px, dv 0.02)",
+slow,8.98,2011.7,1204.7,9.588,5.244,2486.53,4.1,252.9,31.7,22.2,KNOWN,TNO,"(501581) 2014 OB394 (TNO, V 21.7, 0.0 px, dv 0.02)",
