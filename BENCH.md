@@ -17,7 +17,7 @@ Session `bench-1`, 24 December 2026. **An AI session did this work and wrote thi
 | **Positions** in single camera images | the two measuring programs behind A24 | SExtractor + PSFEx + SCAMP | 94 images of asteroids, V 21 to 23. Scatter 0.043 and 0.039 against 0.046 arcsec. Inside the stated error 70% and 71% (68% is right); outside 66% | no difference shown | as a third opinion: `bench/positions/outside.py` |
 | **Search** (adding up images along a guessed motion) | `search/` | KBMOD, no graphics card | Planted objects of V 21 to 22.5 found, of 180, at the same number of false signals: ordinary field 88 against 77 (its better setting) or 69 (default); crowded 37 against 11 or 5. With our noise step in KBMOD: 88 and 40 | ours over the default; over the better setting no difference shown in the ordinary field; the lead in the crowded one hangs on one corner | no |
 | **Star removal** | `search/clean.py` | TESSreduce, TGLC | S/N (signal over noise) of the same planted objects, ours = 1. Ordinary field: TESSreduce 0.34, or 0.49 with its orbit option, TGLC 0.38. Crowded field: TGLC 0.39, TESSreduce still running | ours | see below |
-| Star removal, **extra test**: TGLC first, then ours | ours alone | TGLC + ours | Ordinary field: 1.07 (95% range 1.03 to 1.27). Crowded: 0.93 (0.80 to 1.29). A test on fresh planted objects is running | open | open |
+| Star removal, **extra test**, not in the rules: TGLC first, then ours | ours alone | TGLC + ours | Typical S/N, ours = 1 (95% range). First planted objects: ordinary field 1.07 (1.03 to 1.27), crowded 0.93 (0.80 to 1.29). Fresh ones, planted after the first look: 1.08 (0.98 to 1.26) and 1.00 (0.87 to 1.24) | no difference shown by the rule | no; ready to use in `bench/stars/star_model.py` |
 | **Linking** sightings from different dates | | HelioLinC, THOR, digest2 | | not run | |
 
 ## What each comparison taught
@@ -25,9 +25,13 @@ Session `bench-1`, 24 December 2026. **An AI session did this work and wrote thi
 - **Positions.** Faint asteroids all seem to lie 0.02 arcsec east of JPL's places, in our programs and in the outside ones. Asteroids of V 17.5 to 20 on the same kind of images do not. So nothing needs correcting. The test can miss a difference in scatter of up to about 20%.
 - **Search.** For slow objects our program needed about 15 CPU seconds, KBMOD's own processor code about 9,000 (estimated from a rate; it is written for graphics cards). KBMOD's outlier filter did not help our list.
 - **Star removal.** The public programs keep about 90% of a slow object's light, ours 44%. But they leave slow changes of the stars, which add up along a track. They were made for other work: sudden events and light curves of stars.
+- **A lead worth a test of its own.** With TGLC before our cleaning, the single planted object gains about 10% in S/N in the ordinary field (fresh objects: 5 to 13%), and 5% in the crowded one (7% less to 14% more). It costs about 3 to 4 core hours per chip where ours takes minutes. Sensible use: second looks at single objects, not the whole search.
 
 ## How to switch
-SWITCH
+**Nothing has to change in the search or in the reports: no outside program won by the rules.** What can be used now:
+- **Check any orbit:** install layup once (`uv pip install layup`, then `layup bootstrap`), then `LAYUP_PYTHON=... python bench/orbits/outside_check.py positions.psv`. A difference from ours of more than 0.1 of the error needs a reason. Test: `--test`, about 20 seconds.
+- **Check positions:** `bench/positions/outside.py` with SExtractor, PSFEx and SCAMP from conda-forge; about 10 seconds per chip.
+- **Try the TGLC star model** in a second look: call `remove_stars` in `bench/stars/star_model.py` on a block of 3 hour means, then our cleaning on its output. Test: `test_star_model.py`, 6 seconds. Before it goes into the search it needs a full run, forward and reversed.
 
 ## Not run, and why
 - **KBMOD on a graphics card**, and with its neural network: no such card here, no network trained for TESS.
