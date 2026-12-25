@@ -8,5 +8,30 @@
 "ls-dr10": "error 500 AttributeError(\"'int' object has no attribute 'json'\")",
 "ls-dr9": "error 500 AttributeError(\"'int' object has no attribute 'json'\")",
 "jpl": []
+},
+"G96 2024-09-27 06:01": {
+"ra": 347.3339896652423,
+"dec": 14.630165864283708,
+"sn": 4.982075214385986,
+"ps1_within_6": [],
+"gaia_within_15": [],
+"ls-dr10": "error 200 JSONDecodeError('Expecting value: line 3 column 1 (char 2)')",
+"ls-dr9": "error 200 JSONDecodeError('Expecting value: line 3 column 1 (char 2)')",
+"jpl": []
+},
+"G96 2024-10-04 04:51": {
+"ra": 347.21026964014186,
+"dec": 14.57399919883575,
+"sn": 4.417264461517334,
+"ps1_within_6": [],
+"gaia_within_15": [
+[
+"11.398",
+"20.143303"
+]
+],
+"ls-dr10": "error 200 JSONDecodeError('Expecting value: line 3 column 1 (char 2)')",
+"ls-dr9": "error 200 JSONDecodeError('Expecting value: line 3 column 1 (char 2)')",
+"jpl": []
 }
 }

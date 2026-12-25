@@ -17,10 +17,12 @@ def pred(G):
     if k not in cache:
         C = cloud(G); r, d, E, N = C.places([n['jd'] for n in M0], [n['archive'] for n in M0]); cache[k] = (r, d, E, N)
     return cache[k]
-def chain(SH, seed):
-    rg = np.random.default_rng(seed); G = list(P['ground']); left = list(range(len(M0))); rows = []
+def chain(SH, seed, rows):
+    rg = np.random.default_rng(seed); G = list(P['ground']); left = list(range(len(M0)))
     while left:
-        r, d, E, N = pred(G); el = {i: ellipse(E[:, i], N[:, i]) for i in left}; i = min(left, key=lambda i: el[i][0] * max(el[i][1], 1)); left.remove(i); n = M0[i]
+        try: r, d, E, N = pred(G)
+        except BaseException as e: rows.append(dict(note='stopped: ' + str(e)[:120])); return rows
+        el = {i: ellipse(E[:, i], N[:, i]) for i in left}; i = min(left, key=lambda i: el[i][0] * max(el[i][1], 1)); left.remove(i); n = M0[i]
         e = E[:, i] + wrap(r[i] - n['ra']) * np.cos(np.radians(n['dec'])) * 3600 + SH[0]; q = N[:, i] + (d[i] - n['dec']) * 3600 + SH[1]; m = region_mask(e, q, n['X'], n['Y']); row = dict(utc=n['utc'], region=[round(float(v), 1) for v in el[i][:2]]); rows.append(row)
         if m is None or np.isfinite(n['z'][m]).mean() < .5: row['note'] = 'unusable'; continue
         z = n['z']; b = np.nanmax(z[m]); J, I = np.where(m); L = len(z); c = []; t = 0
@@ -38,7 +40,6 @@ t0 = time.time()
 for s in S:
     k = f'{s[0]},{s[1]}'
     if k in R: continue
-    try: R[k] = chain(s, abs(hash(s)) % 2 ** 31)
-    except Exception as e: R[k] = repr(e)[:200]
+    R[k] = chain(s, abs(hash(s)) % 2 ** 31, [])
     OUT.write_text(json.dumps(R)); rows = R[k]
     print(time.strftime('%H:%M:%S', time.gmtime()), k, 'joined', sum(q.get('joined', False) for q in rows) if isinstance(rows, list) else rows, 'tested', sum('share' in q for q in rows) if isinstance(rows, list) else '', 'done', len(R), 'of', len(S), 'sec %.0f' % (time.time() - t0), flush=True)

@@ -178,4 +178,28 @@ def elem(y):
     s = body('sun'); h = np.linalg.solve(ROT, y[:3] - s(T0)); v = np.linalg.solve(ROT, y[3:] - s(T0, 1)); r = np.linalg.norm(h); a = 1 / (2 / r - v @ v / GM); L = np.cross(h, v); e = np.sqrt(max(0, 1 - L @ L / GM / a)); return a, e, np.degrees(np.arccos(L[2] / np.linalg.norm(L))), np.degrees(np.arctan2(L[0], -L[1])) % 360, a * (1 - e), r
 
 
+Y1 = np.array([41.82244398232172, -9.126123482356647, 10.935365626697873, 1.335329390691323e-05, 0.0016463738492060616, 0.001884309961331808])      # refined orbit handed over, same epoch
+DEC = [('decam 488158-N1-z', '2015-10-29'), ('decam 660462-N26-r', '2017-07-21 05:42'), ('decam 660463-N26-g', '2017-07-21 05:44'), ('decam 661964-N27-r', '2017-07-25 06:49'), ('decam 670328-N27-r', '2017-08-21 04:20'), ('decam 1321786-S11-i', '2024-08-26 06:28')]
+
+
+def shape(m, E, N):
+    """Free round Gaussian at a place: width against the stars, centre, light."""
+    x, y = [float(q[0]) for q in m.sky2pix(np.array([E]), np.array([N]))]; a, b = int(round(x)), int(round(y)); K = int(3.2 / m.ps); c = m.sub[b - K:b + K + 1, a - K:a + K + 1]; v, u_ = np.mgrid[-K:K + 1, -K:K + 1]; s0 = m.fw / m.ps / 2.355; f = lambda p: ((p[0] * np.exp(-((u_ - p[1])**2 + (v - p[2])**2) / 2 / p[3]**2) + p[4] - c) / m.sd).ravel()
+    q = least_squares(f, [max(c.max(), m.sd), x - a, y - b, s0, 0], bounds=([-1e9, -K, -K, .3, -1e9], [1e9, K, K, 4 * s0, 1e9])); J = np.linalg.pinv(q.jac.T @ q.jac); return q.x[3] / s0, J[3, 3]**.5 / s0, c
+
+
+def decam():
+    rg = np.random.default_rng(9); R = json.load(open(D / 'decam.json')) if (D / 'decam.json').exists() else []
+    for nm, when in DEC:
+        if any(r['frame'] == nm for r in R): continue
+        r0, d0 = sky(Y1, T0, Time(when if len(when) > 10 else when + ' 02:00').jd, 'DECAM')[0]; a, w, mj, ex = deframe(nm, r0, d0); jm = mj + 2400000.5 + ex / 172800; t = Time(jm, format='jd').iso[:19]; print(nm, 'asked', when, '; header start', Time(mj, format='mjd').iso[:19], 'exposure', ex, flush=True)
+        if t[:10] != when[:10]: print('   WRONG NIGHT'); continue
+        r1, d1 = sky(Y1, T0, jm, 'DECAM')[0]; b = [n for n in frames(r1, d1) if n != nm and abs(int(n.split()[1].split('-')[0]) - int(nm.split()[1].split('-')[0])) > 3]; me = nm[-1]; order = dict(z='zirg', r='rgiz', g='grzi', i='irzg')[me]; b.sort(key=lambda n: order.index(n[-1])); C = [dict(archive='DECAM', image=n, jd=0, mjd=jm - 2400000.5) for n in b[:7]]
+        mot = lambda jd: (0., 0.); N = NightP([dict(archive='DECAM', image=nm, jd=jm, mjd=jm - 2400000.5)], r1, d1, mot, C, 170., nm)
+        if not N.I: print('   no', N.why); continue
+        m = N.I[0]; P = N.rand(900, rg); X, Y = np.r_[0, P[:, 0]], np.r_[0, P[:, 1]]; F, E, _ = N.at(X[:, None] + GX, Y[:, None] + GY); z = F / E; i0 = int(np.argmin(np.hypot(GX, GY))); c = (np.isfinite(z).mean(1) > .7) & np.isfinite(z[:, i0]); q = z[1:][c[1:]]; md, sd = np.nanmedian(q[:, i0]), 1.4826 * np.nanmedian(abs(q[:, i0] - np.nanmedian(q[:, i0]))); zz = (z - md) / sd; mx = np.nanmax(np.where(c[:, None], zz, np.nan), 1); r = mx[1:][c[1:]]
+        g = np.arange(-1.6, 1.61, .08); U, V = np.meshgrid(g, g); f = m.flux(U, V); f = np.where(np.hypot(U, V) <= 1.55, f, np.nan); k = np.unravel_index(np.nanargmax(f), f.shape); e_, n_ = float(U[k]), float(V[k]); W, We, st = shape(m, e_, n_); raw = float(f[k]); s_, se = N.static(np.array([e_]), np.array([n_])); each = [(q_.v['image'][6:], round(float(q_.flux(np.array([e_]), np.array([n_]))[0] / q_.ef), 1)) for q_ in N.R]
+        gd = np.hypot(wrap(N.G[:, 0] - r1) * np.cos(np.radians(d1)), N.G[:, 1] - d1) * 3600; sg = float(np.hypot(m.fw / 2.355 * 1.414 / max(raw / (m.ef * sd), 1), np.hypot(*m.res) / np.sqrt(2))); d = dict(frame=nm, mid=t, jd=jm, ra=r1 + e_ / 3600 / np.cos(np.radians(d1)), dec=d1 + n_ / 3600, ra0=r1, dec0=d1, dE=e_, dN=n_, sig=sg, stars=m.n, tie=(m.off * m.ps).round(3).tolist(), tie_scatter=m.res.round(3).tolist(), fwhm=round(m.fw, 2), G5=round(float(22 - 2.5 * np.log10(5 * m.ef * sd)), 2), exact=round(float(zz[0, i0]), 1), best=round(float(mx[0]), 1), random=len(r), as_high=int((r >= mx[0]).sum()), G=round(float(22 - 2.5 * np.log10(max(raw, 1e-3))), 2), Gerr=round(float(1.086 * m.ef * sd / max(raw, 1e-3)), 2), width=round(float(W), 2), width_err=round(float(We), 2), zp_scatter=round(float(m.zps), 2), static_sn=round(float(s_[0] / se[0]), 1), others=each, gaia_near=round(float(gd.min()), 1)); R.append(d); json.dump(R, open(D / 'decam.json', 'w'), indent=1); np.save(D / f"stamp_{nm.split()[1]}.npy", st); print(json.dumps({k_: v for k_, v in d.items() if k_ not in ('jd', 'ra0', 'dec0')}), N.why[:2], flush=True)
+
+
 if __name__ == '__main__': [globals()[a]() for a in sys.argv[1:]]
