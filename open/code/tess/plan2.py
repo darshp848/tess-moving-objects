@@ -2,7 +2,10 @@
 from box import *
 import orbfit
 OBS = dict(C76='C76_obs4', C17='C17_obs5', C73='C73_obs3')      # latest file of ground places
-def places(no): return [tuple(o) for o in json.load(open(os.environ['S'] + f'/work/{OBS.get(no, no + "_obs")}.json'))]
+def places(no):
+    f = SC / f'obs_{no}.json'      # places from another TESS sector: site = position of TESS (au)
+    if f.exists(): return [(*o[:4], np.array(o[4])) for o in json.load(open(f))]
+    return [tuple(o) for o in json.load(open(os.environ['S'] + f'/work/{OBS.get(no, no + "_obs")}.json'))]
 def bundle(no, n=600, sector=None):
     C = cloud.Cloud(no, n=4000, span=80); obs = places(no); f = orbfit.fit(C, obs); P = orbfit.draws(f, n); S = orbit.pack(C.fr, P, np.zeros(len(P))); S['Rsun'] = float(np.linalg.norm(C.m.R0)); return C, f, S
 def lone(no, n, seed=1):

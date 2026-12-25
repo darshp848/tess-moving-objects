@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 02:33 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 02:51 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -37,6 +37,10 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C78 is not in S70 4-2** on the orbit with its two ground places: S/N 0.3, lower than all 60 planted copies (V 22.55 and 23.05). F2 as written asks for more, so C78 is not called false here.
 
 **Credit.** C28 is DSO0004, listed by Frank Liao on SkyDex. It is known to others. The match in Sector 8 is a passed test of the method on that object.
+
+**C25 is in a second sector.** S46 1-2, S/N 8.2, V 22.6, in the box of `open/sectors.json`. One orbit with S47: chance 0.93, r 6.3 au, a 14 au, i 10.9 degrees. Listed asteroids are within 3 pixels for 3 of 652 hours. Doubts: TESS only, two months; 2 of 300 moved clouds were as high (not looked into); not repeated with a second program.
+
+**C68 and C74, blind lists.** The survey's own peak lists (S/N 6.5 and more) of S23 1-2 and 1-3 hold no peak within 6 pixels of an orbit of C68 (about 57% of its region), and S10 1-1 none for C74 (90%). No new frames were loaded for these two. At V 22.6 such a list is not complete, so this says little for C74.
 
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
@@ -84,6 +88,10 @@ Known objects treated the same way (track in the other sector blurred, then clou
 | S45 2-4 | (685799) 2009 YR26 | 22.05 | 40.241 | 1.69 | 7.82 | 0.0033 | [0.3, 0.1, 0.1] | yes |
 | S45 2-4 | (33340) 1998 VG44 | 21.31 | 29.718 | 2.09 | 15.62 | 0.0033 | [0.2, 0.0, 0.2] | yes |
 | S45 2-4 | 2021 CJ46 | 22.11 | 43.884 | 1.56 | 6.65 | 0.0033 | [0.4, 0.2, 0.2] | yes |
+| S46 1-2 | (797068) 2010 XS58 | 22.0 | 17.85 | 5.84 | 8.69 | 0.0033 | [0.7, 0.3, 0.3] | yes |
+| S46 1-2 | (523655) 2011 VJ24 | 20.96 | 32.116 | 3.39 | 26.97 | 0.0033 | [0.3, 0.1, 0.2] | yes |
+| S46 1-2 | (523745) 2014 TD86 | 21.7 | 43.343 | 2.54 | 12.33 | 0.0033 | [0.5, 0.2, 0.2] | yes |
+| S46 1-2 | (523680) 2013 YJ151 | 22.02 | 43.399 | 2.63 | 10.04 | 0.0033 | [0.1, 0.1, 0.2] | yes |
 
 ## 1b. Signals with ground places, followed into another sector
 Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies as low" = copies of the expected brightness whose best sum is no higher than that of the signal: a small share speaks against the signal.
@@ -104,6 +112,9 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | signal | S/N survey | S/N now | copies 5% / median | copies over 6.5 | empty places, 95% under | width | halves | S/N without bright neighbours | forward / backward orbits | rule |
 |---|---|---|---|---|---|---|---|---|---|---|
 | C2 | 12.2 | 8.7 | 5.0 / 6.5 | 0.50 | 3.5 | 1.7 x 1.2 (1.7) | 1.00 (0.0) | 8.9 | 8.79 / None | F3 wide (narrowly) |
+| C5 | 10.9 | 10.3 | 5.0 / 6.7 | 0.58 | 3.2 | 1.0 x 1.1 (2.4) | 0.88 (0.7) | 10.3 | 10.3 / 9.49 | none |
+| C15 | 8.3 | 6.9 | 0.9 / 3.3 | 0.00 | 2.5 | 1.1 x 0.8 (6.7) | 0.85 (0.6) | 6.9 | 6.95 / 6.81 | none |
+| C16 | 8.3 | -0.0 | 7.2 / 9.1 | 1.00 | 3.0 | 4.3 x 1.2 (1.2) | -1.21 (0.1) | -0.5 | -0.66 / None | F4 |
 | C24 | 8.9 | 2.5 | 9.2 / 10.4 | 1.00 | 2.7 | 0.8 x 0.5 (1.1) | 0.21 (2.4) | 1.8 | 2.08 / 2.13 | F4 |
 | C33 | 10.2 | 7.2 | 14.6 / 17.7 | 1.00 | 2.8 | 4.3 x 1.0 (1.1) | 0.54 (1.1) | 7.1 | 5.97 / None | F3 wide |
 | C38 | 9.4 | 6.9 | 2.0 / 3.2 | 0.00 | 3.4 | 1.0 x 0.8 (4.0) | 0.77 (0.9) | 6.9 | 6.96 / 6.93 | none |
@@ -128,6 +139,9 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | signal | hours cut | S/N now | S/N without | expected | flux e/s | lent light e/s | largest single lender (V, e/s) |
 |---|---|---|---|---|---|---|---|
 | C2 | 11 | 8.7 | 8.5 | 8.7 | 0.45 | 0.01 | (154963) 2004 TG220 (19.36, 0.01) |
+| C5 | 37 | 10.3 | 10.1 | 9.9 | 0.35 | 0.02 | (705250) 2008 XF22 (20.99, 0.01) |
+| C15 | 15 | 6.9 | 6.6 | 6.8 | 0.32 | 0.01 | (206707) 2004 BK35 (20.21, 0.01) |
+| C16 | 30 | -0.0 | -0.0 | -0.0 | -0.00 | 0.04 | (404994) 2000 QZ186 (19.9, 0.01) |
 | C33 | 16 | 7.2 | 6.8 | 7.0 | 0.47 | 0.01 | (241394) 2008 SN309 (20.39, 0.01) |
 | C38 | 6 | 6.9 | 7.0 | 6.9 | 0.31 | 0.00 | 2013 GN168 (22.89, 0.00) |
 | C39 | 30 | 8.8 | 8.4 | 8.5 | 0.29 | 0.04 | (170089) 2002 XR35 (19.4, 0.02) |
