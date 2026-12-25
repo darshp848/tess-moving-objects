@@ -19,8 +19,10 @@ The rule is in `tasks/mpc-final-3.md` on this branch. It was pushed at 01:37 UTC
 
 In all five images with mask value 128 `second-2` does find a point source of S/N 10 to 17, close to the place of `arcs-1`. The pipeline sets this value for things that appear in one exposure and not in others, which a moving object does. They still stay out, because the rule was fixed before and is not changed after the numbers are known.
 
-All 10 accepted places agree within 0.05 arcsec per axis. The place of `second-2` is written, with the larger of the two errors. **Both sessions are Claude models** (Opus and Fable); GPT did not measure these images. A5 gets no added position.
+All 10 accepted places agree within 0.06 arcsec per axis. The place of `second-2` is written, with the larger of the two errors. **Both sessions are Claude models** (Opus and Fable); GPT did not measure these images. A5 gets no added position.
 
 Files: `assistant/report/mpc-added/TMOA19.psv`, `TMOA24.psv`, `TMOA32.psv`. They hold only the added positions.
 
 Questions for the last check beside the ones in the task: is A19 in 862902 bothered by the fixed star 3 arcsec away, and is 193623 (S/N 6 to 7) safe?
+
+**How they will be sent (added 02:10 UTC).** Session `mpc-final-3` found this sentence in the instructions of the Minor Planet Center: "Observations of the same object on different nights must be given the same temporary designation only if they are reported in the same message". So these files are **not** submitted under the old names. If they pass the last check, the open request at the help desk (MPCHLP-7734) is used to ask how the Center wants them.
