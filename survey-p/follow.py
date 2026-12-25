@@ -40,7 +40,9 @@ def track(J, h):
     p = q[[1, 20, 39]]; a = w.all_pix2world(p, 0); tb = t[[1, 20, 39]]; ts = tb - np.array([O(x) @ T.n for x in tb]) / core.C; return ts + 2457000., a[:, 0], a[:, 1]
 
 
-def tess_set(P): t = np.array(P['tess']['jd']); return core.Set(t, core.tess(t), core.unit(np.array(P['tess']['ra']), np.array(P['tess']['dec'])), np.full(len(t), SIG))
+def tess_set(P):
+    if P.get('tess2'): return tess_set(dict(P, tess2=None)) + tess_set(dict(P, tess=P['tess2'], tess2=None))      # a second sector
+    t = np.array(P['tess']['jd']); return core.Set(t, core.tess(t), core.unit(np.array(P['tess']['ra']), np.array(P['tess']['dec'])), np.full(len(t), SIG))
 def ground_set(G): t = np.array([g['jd'] for g in G]); return core.Set(core.utc2tdb(t), np.concatenate([core.ground(np.array([g['jd']]), SITE[g['archive']]) for g in G]), core.unit(np.array([g['ra'] for g in G]), np.array([g['dec'] for g in G])), np.array([g['sig'] for g in G]))
 
 
@@ -118,7 +120,13 @@ def cloud_cmd(field, idx, dates=(), sectors=None, name=None):
     return P
 
 
+def two_sector(P, n=3000, seed=0):
+    """Orbits around the best fit to two TESS tracks, errors taken as Gaussian."""
+    S = tess_set(P); fr = core.Frame.__new__(core.Frame); fr.t0 = P['t0']; fr.o0 = core.earth(np.array([fr.t0]))[0]; fr.F = core.frame(S.u[1]); p, c, _ = core.fit(S, core.ranging(S, fr, R=(5, 7, 9, 11, 14, 20, 30, 45)), fr, 100); w = np.repeat(1 / S.sig, 2); f = lambda q: core.off(q, S, fr).ravel() * w; A = np.stack([(f(p + e) - f(p - e)) / 2 / e.max() for e in np.diag([1e-7, 1e-7, 1e-9, 1e-9, 1e-6, 1e-8])], 1); g = np.sqrt((A ** 2).sum(0)); v, U = np.linalg.eigh((A / g).T @ (A / g)); X = p + (np.random.default_rng(seed).normal(size=(n, 6)) / np.sqrt(np.maximum(v, 1e-14))) @ U.T / g; C = Cloud.__new__(Cloud); C.t0 = C.T0 = fr.t0; C.X = np.array([core.tostate(q, fr.F, fr.o0) for q in X if 1 / 300 < q[4] < .5]); C.chi2, C.neff = float(c), len(C.X); el = C.tess_form(22.)['el']; C.X = C.X[el['e'] < 1]; return C
+
+
 def cloud_of(P, extra=None, n=3000, seed=0):
+    if P.get('tess2'): return two_sector(P, n, seed)
     S = tess_set(P); extra = list(P.get('ground', [])) + list(extra or []); S = S + ground_set(extra) if extra else S; t0 = float(np.round(np.mean(P['tess']['jd']) - core.TG) + core.TG); return Cloud(S, t0, n=n, seed=seed)
 
 
