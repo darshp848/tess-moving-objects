@@ -63,3 +63,6 @@ Nothing in `search/` is changed; thresholds and cuts are those of `PROTOCOL.md`.
 **01:21 UTC, before any of them is loaded:** Sector 91 is out (0.61 and 0.71 clean), Sector 70 too (0.71). S70 2-3 passes with 0.75, but shows the sky of S43 1-3.
 
 **01:57 UTC:** the light check was missing for five fields of the list; none of them is loaded yet. All pass: S44 1-2 0.93, S83 1-3 0.96, S82 1-3 0.93, S83 1-2 0.96, S82 1-1 0.89. (S83 1-4 0.96, S83 1-1, S82 1-4 0.86, S43 2-4 0.86, S43 1-4 and 1-1 0.82, S44 1-4 0.93 were checked before.)
+
+## Entry 3, 25 December 2026, 02:24 UTC: Sector 70 as a second look for P1
+**S70 1-3 is added next in line**, though its light check is 0.71 (needed 0.75), for two reasons: it holds 44% of the orbits that the track of P1 (S83 1-4) allows, with an expected strength of 8.7, and it shows the sky of S42 1-2, which was spoilt. S70 1-2 holds 48%, but at strength 6.5, right at the limit; it comes only if S70 1-3 leaves the question open and time is left. This differs from the sentence "the one with the largest share" in `FOLLOW-RULES.md`; it was decided before any image of Sector 70 was opened. The region for P1 is written to `follow/P1/` before the field is searched. S70 1-3 counts as a second look, not as a test of the field rule.

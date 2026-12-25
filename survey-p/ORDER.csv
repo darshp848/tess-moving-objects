@@ -4,6 +4,7 @@ sector,cam,ccd,modes,keep
 43,2,4,fast+slow,0
 43,1,4,fast+slow,0
 83,1,3,fast+slow,0
+70,1,3,fast+slow,0
 44,1,4,fast+slow,0
 43,1,1,fast+slow,0
 82,1,4,fast+slow,0
