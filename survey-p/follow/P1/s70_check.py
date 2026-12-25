@@ -110,4 +110,17 @@ def orbit():
     for n, i in zip(('a', 'e', 'i', 'node', 'q', 'r at JD 2460400.5'), range(6)): print(f'  {n}: {E[i]:.3f}, 95% {np.percentile(S[:, i], 2.5):.3f} to {np.percentile(S[:, i], 97.5):.3f}')
 
 
+def plate():
+    """WCS against Gaia stars (Harvard copy) in the rows read."""
+    import requests; out = []; w = tc.wcs()
+    for x, y in ((710, 1200), (710, 1370)):
+        ra, de = w.all_pix2world([[x, y]], 0)[0]
+        for k in range(5):
+            r = requests.get(f'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/355/gaiadr3&-c={ra:.4f}{de:+.4f}&-c.rm=35&-out=RA_ICRS,DE_ICRS,pmRA,pmDE,RPmag&-out.max=50000&RPmag=%3C14.5', timeout=60).text; q = [l.split('\t') for l in r.splitlines() if l[:1].isdigit()]
+            if len(q) > 3: break
+            time.sleep(3)
+        out += [[float(v) if v.strip() else 0. for v in l] for l in q]
+    G = np.unique(np.array(out), axis=0); tc.gaia = lambda: G; tc.wcscheck()
+
+
 if __name__ == '__main__': [getattr(tc, a, None)() if a in ('head', 'get') else globals()[a]() for a in sys.argv[1:]]
