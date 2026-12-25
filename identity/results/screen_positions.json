@@ -1,0 +1,852 @@
+{
+ "A19": {
+  "S_arcsec": {
+   "1949": 38.4,
+   "1959": 34.9,
+   "1969": 30.8,
+   "1979": 26.1,
+   "1989": 20.3,
+   "1999": 13.2,
+   "2009": 4.9,
+   "2019": 0.4
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.005,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.02,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.03,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A24": {
+  "S_arcsec": {
+   "1949": 60.4,
+   "1959": 35.3,
+   "1969": 21.2,
+   "1979": 12.4,
+   "1989": 6.6,
+   "1999": 2.6,
+   "2009": 0.3,
+   "2019": 0.1
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A27": {
+  "S_arcsec": {
+   "1949": 33.8,
+   "1959": 33.3,
+   "1969": 30.7,
+   "1979": 25.2,
+   "1989": 17.0,
+   "1999": 8.0,
+   "2009": 1.6,
+   "2019": 0.1
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.01,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.035,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A32": {
+  "S_arcsec": {
+   "1949": 12.3,
+   "1959": 10.5,
+   "1969": 8.8,
+   "1979": 7.0,
+   "1989": 5.1,
+   "1999": 3.2,
+   "2009": 1.3,
+   "2019": 0.1
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.005,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A14": {
+  "S_arcsec": {
+   "1949": 1150.8,
+   "1959": 948.1,
+   "1969": 773.6,
+   "1979": 608.2,
+   "1989": 433.1,
+   "1999": 225.7,
+   "2009": 11.9,
+   "2019": 39.2
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 8,
+    "per_copy": 7.785,
+    "copies": 200,
+    "names": [
+     "7VA72C4",
+     "C1CLZ05",
+     "C1CLZ15",
+     "C1CLZ25",
+     "C1CLZ35",
+     "CYQNHLZ",
+     "s093db",
+     "s093ff"
+    ],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 1,
+    "per_copy": 1.235,
+    "copies": 200,
+    "names": [
+     "CJ52H010"
+    ],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 10,
+    "per_copy": 14.26,
+    "copies": 200,
+    "names": [
+     "K00Sb3W",
+     "K13B19D",
+     "K17C46K",
+     "K19U33G",
+     "K21RK9S",
+     "K24H00Y",
+     "K25X06Q",
+     "K25Y06O",
+     "K26F00D"
+    ],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.06,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A2": {
+  "S_arcsec": {
+   "1949": 19.9,
+   "1959": 16.6,
+   "1969": 13.0,
+   "1979": 9.2,
+   "1989": 4.9,
+   "1999": 1.2,
+   "2009": 0.1,
+   "2019": 0.1
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.025,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.005,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.065,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": [
+     {
+      "key": "K24T33M",
+      "stn": "F52",
+      "jd": 2460634.79023,
+      "date": "2024-11-20T06:57",
+      "n": 4,
+      "span_h": 0.82,
+      "sep": 42.59,
+      "off": [
+       40.22,
+       -14.01
+      ],
+      "S": 0.1,
+      "v": 4.63,
+      "dv": 29.21,
+      "mag": 21.3,
+      "station_known": true,
+      "motion": false
+     }
+    ]
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A5": {
+  "S_arcsec": {
+   "1949": 21.8,
+   "1959": 16.4,
+   "1969": 11.7,
+   "1979": 7.7,
+   "1989": 4.4,
+   "1999": 2.0,
+   "2009": 0.5,
+   "2019": 0.1
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.015,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.01,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A13": {
+  "S_arcsec": {
+   "1949": 187.1,
+   "1959": 157.5,
+   "1969": 126.3,
+   "1979": 94.0,
+   "1989": 61.3,
+   "1999": 30.5,
+   "2009": 6.7,
+   "2019": 1.1
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.015,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.095,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.095,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A11": {
+  "S_arcsec": {
+   "1949": 7355.1,
+   "1959": 6204.7,
+   "1969": 4948.1,
+   "1979": 3605.0,
+   "1989": 2242.9,
+   "1999": 1014.6,
+   "2009": 176.0,
+   "2019": 31.8
+  },
+  "days_not_testable": 11376,
+  "lists": {
+   "itf": {
+    "kept": 7,
+    "per_copy": 8.48,
+    "copies": 200,
+    "names": [
+     "8T082EF",
+     "C0MK5F5",
+     "C0MK5J5",
+     "C0MK695",
+     "CDMFV62",
+     "CGXKGNZ",
+     "TUBB24C"
+    ],
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 117,
+    "per_copy": 111.05,
+    "copies": 200,
+    "names": [
+     "0001PJ82U010",
+     "0027P",
+     "0028P",
+     "0064P",
+     "0068P",
+     "0114PJ93X020",
+     "0465PK08L020",
+     "CJ83R010",
+     "CK04S010"
+    ],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.01,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 58,
+    "per_copy": 50.295,
+    "copies": 200,
+    "names": [
+     "J82Q02L",
+     "J83P01L",
+     "J83P01N",
+     "J83P02J",
+     "J83P02K",
+     "J83R05P",
+     "J83R05Q",
+     "J85Q00V",
+     "J86R06T",
+     "J87Q09D",
+     "J87S18C",
+     "J87S19J",
+     "J87S23O",
+     "J87W02V",
+     "J90S00O",
+     "J99T22E",
+     "K01Q34E",
+     "K01SQ9X",
+     "K01T45B",
+     "K02TG9D",
+     "K04RD2Z",
+     "K04T14K",
+     "K04T18C",
+     "K05O00W",
+     "K05T71M",
+     "K13R96D",
+     "K13TG0J",
+     "K15C32R",
+     "K15XG8X",
+     "K16P67U",
+     "K16U09O",
+     "K17A28H",
+     "K17DH2C",
+     "K18A33H",
+     "K18PE4B",
+     "K18X27R",
+     "K19Q18H",
+     "K20BB5B",
+     "K20U06Z",
+     "K21A02P"
+    ],
+    "close_but_other_motion": []
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.09,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.15,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A1": {
+  "S_arcsec": {
+   "1949": 22.2,
+   "1959": 17.6,
+   "1969": 13.3,
+   "1979": 9.3,
+   "1989": 5.7,
+   "1999": 2.8,
+   "2009": 0.8,
+   "2019": 0.1
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.005,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": [
+     {
+      "key": "P10tb8C",
+      "stn": "F51",
+      "jd": 2457450.92567,
+      "date": "2016-03-03T10:12",
+      "n": 4,
+      "span_h": 1.04,
+      "sep": 79.99,
+      "off": [
+       27.78,
+       75.01
+      ],
+      "S": 0.12,
+      "v": 2.9,
+      "dv": 29.19,
+      "mag": 22.1,
+      "station_known": true,
+      "motion": false
+     }
+    ]
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.03,
+    "copies": 200,
+    "names": [],
+    "close_but_other_motion": [
+     {
+      "key": "K10DA9P",
+      "stn": "703",
+      "jd": 2455272.86522,
+      "date": "2010-03-17T08:45",
+      "n": 4,
+      "span_h": 0.46,
+      "sep": 72.92,
+      "off": [
+       -63.13,
+       36.5
+      ],
+      "S": 0.75,
+      "v": null,
+      "dv": null,
+      "mag": 20.1,
+      "station_known": true,
+      "motion": false
+     }
+    ]
+   },
+   "skydex": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "mpec": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   },
+   "neocp": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 100,
+    "names": [],
+    "close_but_other_motion": []
+   }
+  }
+ }
+}

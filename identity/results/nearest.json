@@ -1,0 +1,810 @@
+[
+ {
+  "ours": "A19",
+  "list": "near",
+  "name": "2014 EG301",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 8,
+  "arc_days": 4.174,
+  "our_place_misses_by_deg": [
+   0.279,
+   0.4871,
+   0.7124
+  ],
+  "nights_far_outside": 3,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 5.208,
+   "e": 0.115,
+   "i": 21.197,
+   "node": 188.631,
+   "q": 4.607,
+   "r": 5.442
+  },
+  "rms_alone": 0.063,
+  "rms_joint": 969.881,
+  "ours_max_sigma": 3125.28,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 46.309,
+  "chi2": 84552962.9422124,
+  "converged": true,
+  "el": {
+   "a": -506.594,
+   "e": 1.042,
+   "i": 107.579,
+   "node": 349.832,
+   "q": 21.025,
+   "r": 25.953
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A19",
+  "list": "near",
+  "name": "2026 ER83",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 40,
+  "arc_days": 4814.688,
+  "our_place_misses_by_deg": [
+   0.9032,
+   44.0349,
+   51.1549
+  ],
+  "nights_far_outside": 9,
+  "conv_alone": false,
+  "el_alone": {
+   "a": -0.0,
+   "e": 8282076740.927,
+   "i": 158.573,
+   "node": 27.876,
+   "q": 1440.084,
+   "r": 3090.123
+  },
+  "rms_alone": 57098.449,
+  "rms_joint": 64112.839,
+  "ours_max_sigma": 400447.91,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 4786.881,
+  "chi2": 1619617094536.2947,
+  "converged": true,
+  "el": {
+   "a": -5.573,
+   "e": 1.175,
+   "i": 155.97,
+   "node": 67.785,
+   "q": 0.977,
+   "r": 26.64
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A24",
+  "list": "near",
+  "name": "2014 SR403",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 12,
+  "arc_days": 1452.159,
+  "our_place_misses_by_deg": [
+   0.3494,
+   9.4238,
+   14.5615
+  ],
+  "nights_far_outside": 4,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 55.312,
+   "e": 0.422,
+   "i": 27.452,
+   "node": 53.315,
+   "q": 31.987,
+   "r": 58.772
+  },
+  "rms_alone": 0.112,
+  "rms_joint": 26452.118,
+  "ours_max_sigma": 10256.78,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 289.992,
+  "chi2": 68412045935.653755,
+  "converged": true,
+  "el": {
+   "a": 36.534,
+   "e": 0.546,
+   "i": 30.145,
+   "node": 7.986,
+   "q": 16.588,
+   "r": 20.762
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A24",
+  "list": "near",
+  "name": "2025 VH39",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 11,
+  "arc_days": 34.948,
+  "our_place_misses_by_deg": [
+   2.2061,
+   2.3011,
+   2.4584
+  ],
+  "nights_far_outside": 1,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 51.009,
+   "e": 0.455,
+   "i": 14.105,
+   "node": 117.236,
+   "q": 27.8,
+   "r": 40.052
+  },
+  "rms_alone": 0.112,
+  "rms_joint": 5490.298,
+  "ours_max_sigma": 5859.57,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 128.583,
+  "chi2": 2888130797.098715,
+  "converged": true,
+  "el": {
+   "a": 26.983,
+   "e": 0.414,
+   "i": 30.092,
+   "node": 8.163,
+   "q": 15.816,
+   "r": 19.935
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A27",
+  "list": "near",
+  "name": "2005 LC54",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 23,
+  "arc_days": 1066.286,
+  "our_place_misses_by_deg": [
+   101.6374,
+   102.12,
+   102.5194
+  ],
+  "nights_far_outside": 9,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 67.993,
+   "e": 0.466,
+   "i": 22.4,
+   "node": 65.563,
+   "q": 36.29,
+   "r": 42.803
+  },
+  "rms_alone": 0.193,
+  "rms_joint": 21419.209,
+  "ours_max_sigma": 74162.91,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 984.736,
+  "chi2": 107201034998.41135,
+  "converged": true,
+  "el": {
+   "a": -0.113,
+   "e": 418.158,
+   "i": 22.205,
+   "node": 65.728,
+   "q": 46.975,
+   "r": 164.076
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A27",
+  "list": "near",
+  "name": "2016 RL82",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 23,
+  "arc_days": 1410.124,
+  "our_place_misses_by_deg": [
+   24.7649,
+   25.1197,
+   25.476
+  ],
+  "nights_far_outside": 4,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 52.718,
+   "e": 0.305,
+   "i": 23.039,
+   "node": 62.554,
+   "q": 36.651,
+   "r": 37.694
+  },
+  "rms_alone": 0.141,
+  "rms_joint": 65996.429,
+  "ours_max_sigma": 96875.95,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 1049.149,
+  "chi2": 828402642365.5471,
+  "converged": true,
+  "el": {
+   "a": -1.181,
+   "e": 25.921,
+   "i": 22.227,
+   "node": 65.082,
+   "q": 29.422,
+   "r": 79.085
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A27",
+  "list": "near",
+  "name": "2014 SM363",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 31,
+  "arc_days": 1548.881,
+  "our_place_misses_by_deg": [
+   1.5906,
+   2.1004,
+   3.2124
+  ],
+  "nights_far_outside": 5,
+  "left_out": 1,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 41.756,
+   "e": 0.124,
+   "i": 23.241,
+   "node": 124.604,
+   "q": 36.58,
+   "r": 43.407
+  },
+  "rms_alone": 0.132,
+  "rms_joint": 5388.213,
+  "ours_max_sigma": 4902.72,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 113.243,
+  "chi2": 7293232182.523954,
+  "converged": true,
+  "el": {
+   "a": 45.026,
+   "e": 0.43,
+   "i": 22.91,
+   "node": 61.254,
+   "q": 25.68,
+   "r": 33.546
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A32",
+  "list": "near",
+  "name": "2026 GA21",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 10,
+  "arc_days": 19.779,
+  "our_place_misses_by_deg": [
+   1.0478,
+   1.1549,
+   1.2035
+  ],
+  "nights_far_outside": 1,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 48.762,
+   "e": 0.461,
+   "i": 18.93,
+   "node": 290.305,
+   "q": 26.283,
+   "r": 31.924
+  },
+  "rms_alone": 0.103,
+  "rms_joint": 2599.473,
+  "ours_max_sigma": 3326.67,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 93.186,
+  "chi2": 603769591.7471365,
+  "converged": true,
+  "el": {
+   "a": 50.926,
+   "e": 0.617,
+   "i": 24.664,
+   "node": 268.886,
+   "q": 19.514,
+   "r": 20.644
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A32",
+  "list": "near",
+  "name": "2026 GP133",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 17,
+  "arc_days": 91.735,
+  "our_place_misses_by_deg": [
+   0.358,
+   1.5996,
+   1.716
+  ],
+  "nights_far_outside": 3,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 41.971,
+   "e": 0.126,
+   "i": 23.167,
+   "node": 276.797,
+   "q": 36.665,
+   "r": 46.093
+  },
+  "rms_alone": 0.059,
+  "rms_joint": 2987.901,
+  "ours_max_sigma": 4468.68,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 177.087,
+  "chi2": 1390395993.9927893,
+  "converged": true,
+  "el": {
+   "a": 94.729,
+   "e": 0.786,
+   "i": 24.649,
+   "node": 269.29,
+   "q": 20.313,
+   "r": 21.375
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A32",
+  "list": "near",
+  "name": "2019 CS32",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "thinned_from": 67,
+  "n": 67,
+  "arc_days": 4531.868,
+  "our_place_misses_by_deg": [
+   1.0843,
+   23.6743,
+   33.2604
+  ],
+  "nights_far_outside": 13,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 53.138,
+   "e": 0.337,
+   "i": 19.09,
+   "node": 288.065,
+   "q": 35.232,
+   "r": 35.511
+  },
+  "rms_alone": 0.072,
+  "rms_joint": 44265.507,
+  "ours_max_sigma": 198431.3,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 5443.259,
+  "chi2": 1143554917353.7195,
+  "converged": false,
+  "el": {
+   "a": -0.001,
+   "e": 4215837.963,
+   "i": 25.052,
+   "node": 272.232,
+   "q": 2199.02,
+   "r": 3000.74
+  },
+  "verdict": "DIFFERENT",
+  "why": "by its own other positions",
+  "first_verdict": "NOT DECIDED (no convergence)"
+ },
+ {
+  "ours": "A14",
+  "list": "near",
+  "name": "2006 UQ321",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 3,
+  "arc_days": 1.035,
+  "our_place_misses_by_deg": [
+   1.0369,
+   1.0376,
+   1.0431
+  ],
+  "nights_far_outside": 0,
+  "conv_alone": true,
+  "el_alone": {
+   "a": -0.002,
+   "e": 92.254,
+   "i": 3.885,
+   "node": 192.429,
+   "q": 0.211,
+   "r": 7.104
+  },
+  "rms_alone": 0.001,
+  "rms_joint": 1208.494,
+  "ours_max_sigma": 2663.68,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 36.982,
+  "chi2": 75270317.38062885,
+  "converged": true,
+  "el": {
+   "a": -2.347,
+   "e": 15.43,
+   "i": 25.565,
+   "node": 24.37,
+   "q": 33.868,
+   "r": 41.044
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A2",
+  "list": "near",
+  "name": "2020 QC109",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 9,
+  "arc_days": 26.089,
+  "our_place_misses_by_deg": [
+   3.6878,
+   4.031,
+   4.0805
+  ],
+  "nights_far_outside": 3,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 5.148,
+   "e": 0.036,
+   "i": 10.253,
+   "node": 246.285,
+   "q": 4.964,
+   "r": 4.981
+  },
+  "rms_alone": 0.099,
+  "rms_joint": 9794.842,
+  "ours_max_sigma": 8440.87,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 144.364,
+  "chi2": 7078256108.746494,
+  "converged": true,
+  "el": {
+   "a": 37.043,
+   "e": 0.417,
+   "i": 38.731,
+   "node": 218.477,
+   "q": 21.579,
+   "r": 22.115
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A5",
+  "list": "near",
+  "name": "2025 YX24",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 13,
+  "arc_days": 74.733,
+  "our_place_misses_by_deg": [
+   3.2731,
+   3.3099,
+   3.5547
+  ],
+  "nights_far_outside": 2,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 39.406,
+   "e": 0.251,
+   "i": 19.223,
+   "node": 211.222,
+   "q": 29.504,
+   "r": 35.368
+  },
+  "rms_alone": 0.069,
+  "rms_joint": 6644.057,
+  "ours_max_sigma": 20836.53,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 280.682,
+  "chi2": 5795425224.794093,
+  "converged": true,
+  "el": {
+   "a": 67.605,
+   "e": 0.592,
+   "i": 31.652,
+   "node": 267.931,
+   "q": 27.572,
+   "r": 45.66
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A13",
+  "list": "near",
+  "name": "2026 DM87",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 8,
+  "arc_days": 59.897,
+  "our_place_misses_by_deg": [
+   58.6567,
+   59.1976,
+   59.2013
+  ],
+  "nights_far_outside": 3,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 79.05,
+   "e": 0.603,
+   "i": 19.457,
+   "node": 26.654,
+   "q": 31.408,
+   "r": 40.892
+  },
+  "rms_alone": 0.042,
+  "rms_joint": 1501.35,
+  "ours_max_sigma": 6889.56,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 180.541,
+  "chi2": 244969313.1895828,
+  "converged": true,
+  "el": {
+   "a": -2.757,
+   "e": 4.627,
+   "i": 18.981,
+   "node": 24.681,
+   "q": 9.997,
+   "r": 40.244
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A13",
+  "list": "near",
+  "name": "2015 GA55",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 30,
+  "arc_days": 859.75,
+  "our_place_misses_by_deg": [
+   100.5121,
+   103.6789,
+   104.2845
+  ],
+  "nights_far_outside": 4,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 63.106,
+   "e": 0.391,
+   "i": 17.932,
+   "node": 29.047,
+   "q": 38.443,
+   "r": 40.619
+  },
+  "rms_alone": 0.069,
+  "rms_joint": 610956.484,
+  "ours_max_sigma": 4644050.67,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 69425.089,
+  "chi2": 120914320083639.5,
+  "converged": false,
+  "el": {
+   "a": -0.0,
+   "e": 84569467.943,
+   "i": 161.391,
+   "node": 194.351,
+   "q": 1701.633,
+   "r": 3023.696
+  },
+  "verdict": "DIFFERENT",
+  "why": "by its own other positions",
+  "first_verdict": "NOT DECIDED (no convergence)"
+ },
+ {
+  "ours": "A11",
+  "list": "near",
+  "name": "1999 CG119",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 34,
+  "arc_days": 8005.238,
+  "our_place_misses_by_deg": [
+   111.5867,
+   115.2715,
+   117.3991
+  ],
+  "nights_far_outside": 11,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 49.761,
+   "e": 0.291,
+   "i": 16.647,
+   "node": 304.263,
+   "q": 35.28,
+   "r": 42.18
+  },
+  "rms_alone": 0.368,
+  "rms_joint": 215530.687,
+  "ours_max_sigma": 3836365.36,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 53844.595,
+  "chi2": 32544840690353.04,
+  "converged": true,
+  "el": {
+   "a": 1.131,
+   "e": 1.0,
+   "i": 11.921,
+   "node": 302.855,
+   "q": 0.0,
+   "r": 2.215
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A11",
+  "list": "near",
+  "name": "2023 PH5",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 23,
+  "arc_days": 735.017,
+  "our_place_misses_by_deg": [
+   118.2379,
+   119.1594,
+   120.299
+  ],
+  "nights_far_outside": 7,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 60.374,
+   "e": 0.405,
+   "i": 15.452,
+   "node": 304.258,
+   "q": 35.909,
+   "r": 36.136
+  },
+  "rms_alone": 0.178,
+  "rms_joint": 4596.761,
+  "ours_max_sigma": 71621.91,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 2005.729,
+  "chi2": 28420634702.192818,
+  "converged": true,
+  "el": {
+   "a": -3.721,
+   "e": 1.31,
+   "i": 16.173,
+   "node": 302.525,
+   "q": 1.152,
+   "r": 11.542
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A11",
+  "list": "near",
+  "name": "2012 UM177",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 19,
+  "arc_days": 532.74,
+  "our_place_misses_by_deg": [
+   1.587,
+   1.7106,
+   2.1006
+  ],
+  "nights_far_outside": 4,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 43.794,
+   "e": 0.061,
+   "i": 16.169,
+   "node": 287.844,
+   "q": 41.105,
+   "r": 41.731
+  },
+  "rms_alone": 0.113,
+  "rms_joint": 2276.877,
+  "ours_max_sigma": 13135.92,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 170.127,
+  "chi2": 1001164640.7679462,
+  "converged": true,
+  "el": {
+   "a": -11.35,
+   "e": 2.571,
+   "i": 16.778,
+   "node": 308.815,
+   "q": 17.828,
+   "r": 35.266
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A1",
+  "list": "near",
+  "name": "2015 PZ330",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 7,
+  "arc_days": 21.979,
+  "our_place_misses_by_deg": [
+   117.0294,
+   117.8262,
+   117.8644
+  ],
+  "nights_far_outside": 2,
+  "conv_alone": true,
+  "el_alone": {
+   "a": -0.334,
+   "e": 8.827,
+   "i": 38.399,
+   "node": 103.432,
+   "q": 2.617,
+   "r": 41.04
+  },
+  "rms_alone": 0.086,
+  "rms_joint": 15284.532,
+  "ours_max_sigma": 297054.66,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 5605.668,
+  "chi2": 287505649615.21533,
+  "converged": true,
+  "el": {
+   "a": -1.728,
+   "e": 1.347,
+   "i": 29.472,
+   "node": 122.529,
+   "q": 0.6,
+   "r": 14.028
+  },
+  "verdict": "DIFFERENT"
+ },
+ {
+  "ours": "A1",
+  "list": "near",
+  "name": "2021 LN58",
+  "screen_sep": -1,
+  "station_unknown": 0,
+  "n": 24,
+  "arc_days": 7442.526,
+  "our_place_misses_by_deg": [
+   47.6124,
+   49.8467,
+   51.9398
+  ],
+  "nights_far_outside": 7,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 103.787,
+   "e": 0.669,
+   "i": 26.796,
+   "node": 99.916,
+   "q": 34.345,
+   "r": 52.866
+  },
+  "rms_alone": 0.058,
+  "rms_joint": 148005.226,
+  "ours_max_sigma": 413407.29,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 5901.86,
+  "chi2": 4600267451799.329,
+  "converged": false,
+  "el": {
+   "a": -0.001,
+   "e": 947325.437,
+   "i": 28.446,
+   "node": 99.018,
+   "q": 1411.258,
+   "r": 3001.159
+  },
+  "verdict": "DIFFERENT",
+  "why": "by its own other positions",
+  "first_verdict": "NOT DECIDED (no convergence)"
+ }
+]
