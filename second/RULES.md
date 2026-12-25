@@ -1,6 +1,6 @@
 # Rules of the second measurement (session second-1), A11 and A14
 
-Written 25 December 2026, 00:12 UTC by the machine's clock, and pushed before this session opened an image.
+Written 25 December 2026, 00:11 UTC by the machine's clock, and pushed before this session opened an image.
 Made by an AI program (Claude). No astronomer has checked it. Nothing is sent to anyone.
 
 **What this session knew.** The image names and dates (`images.json`), the notes on branches `mpc-1`, `mpc-2` and `mpc-final`, and the statement of the task that another AI system examined these images. The result on them was not given. Branch `link-1` was not opened and no result on these images was looked for. The names alone suggest that something was found in at least some of them; that is a bias, so a non-detection must be stated as plainly as a detection.
@@ -35,3 +35,6 @@ Search radius: 3 sigma of the ellipse, but at least 0.7 arcsec (1.5 arcsec for Z
 2. **Main test.** Two sides: early nights and late nights (A11: up to 2014 / 2017 and later; A14: up to 2013 / 2018 and later). One side is moved as a rigid group on the sky by a shift (east, north). For every shift one orbit is fitted. The region of shifts where the fit is at most 3 sigma worse for two degrees of freedom (chi-square 11.8 above the best) is given as a long and a short half axis in arcsec, without and with the new positions, and with each new night left out in turn.
 3. **Verdict yes** ("the single images alone show that early and late are the same object") only if: (a) the region with the new positions has a long half axis under 10 arcsec, (b) it contains zero, (c) (a) and (b) hold with every single new night left out, (d) they hold with only the images labelled "seen". Otherwise **no**.
 4. A reviewer on the Fable model gets data and code, not the conclusion.
+
+## Notes
+- 25 December 2026, 00:24 UTC, before any orbit was fitted. Rule 4 names "two other nights". Used are the Pan-STARRS stack images in r and i (many nights in one image), and single other nights where they are deep enough. The number of single nights is given for each position. Nothing else was changed.
