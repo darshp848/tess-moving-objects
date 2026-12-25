@@ -2,14 +2,11 @@ sector,cam,ccd,modes,keep
 43,1,3,fast+slow,1
 83,1,4,fast+slow,0
 43,2,4,fast+slow,0
-91,2,3,fast+slow,0
 43,1,4,fast+slow,0
 83,1,3,fast+slow,0
 44,1,4,fast+slow,0
-91,2,2,fast+slow,0
 43,1,1,fast+slow,0
 82,1,4,fast+slow,0
-91,3,1,fast+slow,0
 43,2,3,fast+slow,0
 82,1,3,fast+slow,0
 44,1,2,fast+slow,0

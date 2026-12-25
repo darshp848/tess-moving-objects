@@ -59,3 +59,5 @@ Nothing in `search/` is changed; thresholds and cuts are those of `PROTOCOL.md`.
 - Order: `ORDER.csv`. S42 1-3 and S42 2-3 come last, if at all.
 
 **Runner.** Fields run through `runfield.py`: the pipeline itself, with one saving outside `search/` (places of the known objects are worked out once per field and not once per peak; 60 of 60 test places equal). The slow half of S42 1-2 was run twice: the first time my runner had let the matrix library use four threads, which can shift the weakest peaks by rounding; that run was thrown away unfinished, before any peak was seen.
+
+**01:21 UTC, before any of them is loaded:** Sector 91 is out (0.61 and 0.71 clean), Sector 70 too (0.71). S70 2-3 passes with 0.75, but shows the sky of S43 1-3.
