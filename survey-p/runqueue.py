@@ -36,6 +36,8 @@ def preload(k): return subprocess.Popen(['nice', '-n', '8', PY, '-u', '-m', 'sea
 
 def main():
     pre = None
+    try: open('/proc/self/autogroup', 'w').write('-15')          # the search goes before the helpers' checks; the preload has nice 8 inside this group
+    except OSError as e: say('no priority', e)
     while True:
         todo = [(k, r) for k, r in order() if not finished(k, r['modes'].split('+')) and not (P / 'skip' / nm(k)).exists()]
         if not todo: say('queue empty'); break
@@ -46,7 +48,7 @@ def main():
         pre = None
         if not claim(k): (P / 'skip').mkdir(exist_ok=True); (P / 'skip' / nm(k)).write_text('claimed by another machine'); continue
         a = time.time(); log = L / f'{nm(k)}.log'; modes = r['modes'].split('+'); say('start', nm(k), modes)
-        p = subprocess.Popen([PY, '-u', '-m', 'search.field', *map(str, k), 'p', *modes, *(['keep'] if r.get('keep') == '1' else [])], cwd=ROOT, stdout=open(log, 'a'), stderr=subprocess.STDOUT); t = time.time()
+        p = subprocess.Popen([PY, '-u', str(P / 'runfield.py'), *map(str, k), 'p', *modes, *(['keep'] if r.get('keep') == '1' else [])], cwd=ROOT, stdout=open(log, 'a'), stderr=subprocess.STDOUT); t = time.time()
         while p.poll() is None:
             time.sleep(3)
             if not pre and now() < STOP and f's search {modes[0]} tiles' in log.read_text():

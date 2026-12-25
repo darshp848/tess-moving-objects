@@ -9,7 +9,8 @@ Classes
   KNOWN           a listed object with a sound orbit lies within 3 px at mid-sector and its speed agrees within 1.5 px/day, or an object with any orbit
                   stays within 3 px all sector, or a published position lies within 3 px; and it is bright enough (at most 1.5 mag below the peak)
   PROBABLY KNOWN  within 6 px and 1.5 px/day; or a poor orbit within 3 px at mid-sector; or one orbit joins the track to an object of a short arc (reverse test)
-  CROSS           light of a brighter object or of a stronger peak falls on the track long enough to make the peak
+  CROSS           catalogued asteroids cross the track: their light, added up, is 0.3 or more of what the peak needs and 0.3 or more of the signal
+                  comes at those times; or the peak shares its path with a stronger one. Such a peak is probably made of asteroid pieces
   UNEXPLAINED     none of these. `leads` lists weaker possibilities; most of them are chance. It does not mean that nobody knows the object.
 px = 21 arcsec."""
 import os
@@ -81,11 +82,13 @@ def direct(S, p, Vp):
     return sorted(out, key=lambda r: (['known', 'probable', 'near'].index(r['sure']), r['sep_px'] + 2 * r['dv']))
 
 
-def seg_share(S, h, a, b):
-    """Share of the peak's signal in the segments that overlap BTJD a..b (segments taken as equal in time)."""
+def seg_share(S, h, *spans):
+    """Share of the peak's signal in the segments that overlap any of the time spans (segments taken as equal in time)."""
     g = np.array(h.get('seg') or [], float)
-    if not len(g): return 1.
-    w = np.maximum(g, 0) * np.sqrt(np.maximum(np.array(h.get('segd', np.ones(len(g))), float), 0)); e = np.linspace(S.t0, S.t1, len(g) + 1); k = (e[1:] > a - .2) & (e[:-1] < b + .2); return float(w[k].sum() / max(w.sum(), 1e-9))
+    if not len(g): return float(len(spans) > 0)
+    w = np.maximum(g, 0) * np.sqrt(np.maximum(np.array(h.get('segd', np.ones(len(g))), float), 0)); e = np.linspace(S.t0, S.t1, len(g) + 1); k = np.zeros(len(g), bool)
+    for a, b in spans: k |= (e[1:] > a - .2) & (e[:-1] < b + .2)
+    return float(w[k].sum() / max(w.sum(), 1e-9))
 
 
 def examine(S, pub, our, H, P, n):
@@ -94,7 +97,8 @@ def examine(S, pub, our, H, P, n):
     R, L = our; r['ours'] = [dict(name=k, sep_px=round(float(a), 1), dv=round(float(dv), 2)) for k in R for a, _, dv in [[q[0] for q in S.compare(p, R[k][None])]] if a < 60 and dv < 2] + [dict(name=k, same_peak=True, status=st, note=nt[:80]) for k, x, y, st, nt in L if np.hypot(x - h['x'], y - h['y']) < 5]
     tr = S.dtrack(p); r['tracklets'] = K.tracklets(tr); X = S.shifted(p, Vp); r['reported'] = [q for q in X if q['list'] != 'MPC'][:6]; r['shifted'] = [q for q in X if q['list'] == 'MPC'][:6]
     names = {q['name'] for q in r['known'] if q['sure'] != 'near'}
-    r['cross'] = [dict(name=str(K.z['name'][S.i[j]]), V=round(float(S.V[j]), 1), light=round(L_, 2), share_of_sector=round(f, 3), nearest_px=round(m, 1), btjd=[round(a, 1), round(b, 1)], signal_there=round(seg_share(S, h, a, b), 2)) for j, L_, f, a, b, m in S.crossing(p, Vp, S.X, S.V) if str(K.z['name'][S.i[j]]) not in names][:5]
+    r['cross'] = [dict(name=str(K.z['name'][S.i[j]]), V=round(float(S.V[j]), 1), light=round(L_, 2), share_of_sector=round(f, 3), nearest_px=round(m, 1), btjd=[round(a, 1), round(b, 1)], signal_there=round(seg_share(S, h, (a, b)), 2)) for j, L_, f, a, b, m in S.crossing(p, Vp, S.X, S.V) if str(K.z['name'][S.i[j]]) not in names]
+    r['cross_light'] = round(sum(q['light'] for q in r['cross']), 2); r['cross_covered'] = round(seg_share(S, h, *[q['btjd'] for q in r['cross'] if q['light'] > .2]), 2); r['cross'] = r['cross'][:5]
     r['lobe'] = []
     for j, q in enumerate(H):                                                # stronger peaks of either range that share the path
         if j == n or q['z'] <= h['z'] or np.hypot(*(P[j] - p).T).min() > 12: continue
@@ -112,8 +116,7 @@ def classify(r):
     o = [q for q in r['ours'] if q.get('sep_px', 99) < TOL and q['dv'] < 1]
     if o: return 'KNOWN', f"our own {o[0]['name']}"
     if k and k['sure'] == 'probable': return 'PROBABLY KNOWN', f"{k['name']} ({k['type']}, V {k['V']}, {k['sep_px']} px, dv {k['dv']}, U {k['U']})"
-    c = [q for q in r['cross'] if q['light'] >= .4 and q['signal_there'] >= .4]
-    if c: return 'CROSS', f"{c[0]['name']} V {c[0]['V']} crosses, {c[0]['share_of_sector']*100:.1f}% of the sector"
+    if r['cross_light'] >= .3 and r['cross_covered'] >= .3: return 'CROSS', f"asteroid light {r['cross_light']} of the peak's own, {r['cross_covered']*100:.0f}% of the signal at those times: " + ', '.join(f"{q['name']} V {q['V']}" for q in r['cross'][:3] if q['light'] > .2)
     c = [q for q in r['lobe'] if not q['same']]
     if c: return 'CROSS', f"shares {c[0]['share']*100:.0f}% of its path with the {c[0]['mode']} peak z {c[0]['z']} at ({c[0]['x']:.0f}, {c[0]['y']:.0f})"
     b = [q for q in r.get('reverse', {}).get('best', []) if q['chi2'] < 16 and q['tess_max'] < 21 and q['arc_days'] >= 5]
@@ -124,7 +127,7 @@ def classify(r):
 def leads(r):
     L = [f"near {q['name']} V {q['V']} {q['sep_px']} px dv {q['dv']} U {q['U']}" for q in r['known'] if q['sure'] == 'near'][:2] + [f"same peak as {q['name']} ({q['status']})" for q in r['ours'] if q.get('same_peak')]
     L += [f"tracklet {q['tracklet'].strip()} {q['sep_arcsec']} arcsec mag {q['mag']} n {q['nobs']}" for q in (r['tracklets'] or [])[:3]] + [f"{q['name']} shifted {q['shift_deg']} of {q['allowed_deg']} deg (V {q['V']}, {q['list'][:7]})" for q in [q for q in r['reported'] + r['shifted'] if abs(q['shift_deg']) < 3 and (q['list'] == 'MPC' or q['anomaly'])][:3]]
-    L += [f"crossed by {q['name']} V {q['V']} (light {q['light']}, signal there {q['signal_there']})" for q in r['cross'][:2]] + [f"reverse: {q['name']} chi2 {q['chi2']} arc {q['arc_days']} d" for q in r.get('reverse', {}).get('best', [])[:2] if q['chi2'] < 40]; return L
+    L += [f"crossed by {q['name']} V {q['V']} (light {q['light']}, signal there {q['signal_there']})" for q in r['cross'][:2] if q['light'] > .2] + [f"reverse: {q['name']} chi2 {q['chi2']} arc {q['arc_days']} d" for q in r.get('reverse', {}).get('best', [])[:2] if q['chi2'] < 40]; return L
 
 
 def backwards(S, h, p):
@@ -141,7 +144,7 @@ def run(K, s, c, k, d, zmin=7.5, rev=True, rev_all=False, rnd=0, out=True, log=p
     for n in w:                                                              # the same source in both ranges takes the better class
         for q in R[n]['lobe']:
             if q['same'] and q['peak'] in R and R[q['peak']]['class'] in ('KNOWN', 'PROBABLY KNOWN') and R[n]['class'] not in ('KNOWN',): R[n]['class'], R[n]['by'] = R[q['peak']]['class'], 'same source as the ' + q['mode'] + f" peak z {q['z']}: " + R[q['peak']]['by']
-        k = R[n]['known'][0] if R[n]['known'] else None; b = [m for m in w if m != n and H[m]['z'] > H[n]['z'] and R[m]['known'] and k and R[m]['known'][0]['name'] == k['name'] and R[m]['known'][0]['sure'] == 'known'] if R[n]['class'] == 'PROBABLY KNOWN' else []
+        k0 = R[n]['known'][0] if R[n]['known'] else None; b = [m for m in w if m != n and H[m]['z'] > H[n]['z'] and R[m]['known'] and k0 and R[m]['known'][0]['name'] == k0['name'] and R[m]['known'][0]['sure'] == 'known'] if R[n]['class'] == 'PROBABLY KNOWN' else []
         if b: R[n]['by'] += f"; the stronger peak z {H[b[0]]['z']:.1f} at ({H[b[0]]['x']:.0f}, {H[b[0]]['y']:.0f}) is the same object"
         R[n]['leads'] = leads(R[n]) if R[n]['class'] in ('UNEXPLAINED', 'PROBABLY KNOWN') else []
         kk = R[n]['known'][0]['type'] if R[n]['known'] and R[n]['known'][0]['sure'] != 'near' else None; mv = R[n]['moves_like']; tot = sum(mv.values()); R[n]['kind'] = kk or (next(iter(mv)) + '-like' if tot >= 3 and next(iter(mv.values())) >= .6 * tot else '')
@@ -153,6 +156,7 @@ def run(K, s, c, k, d, zmin=7.5, rev=True, rev_all=False, rnd=0, out=True, log=p
             for r in L: W.writerow([r[q] for q in ('mode', 'z', 'x', 'y', 'ra', 'dec', 'btjd', 'rate', 'pa', 'delta', 'V', 'class', 'kind', 'by')] + ['; '.join(r['leads'])])
         for r in L: log(f"{r['mode']} z {r['z']:5.1f} ({r['x']:6.1f},{r['y']:6.1f}) RA {r['ra']:.3f} Dec {r['dec']:+.3f} {r['rate']:5.2f} px/d V {r['V']} | {r['class']} {r['by']}" + (f" | {r['kind']}" if r['class'] not in ('KNOWN',) else '') + (' | leads: ' + '; '.join(r['leads']) if r['leads'] else ''))
     log('counts', cnt, f'{time.time()-T0:.0f} s')
+    S.last = L
     if rnd: res['random'] = random_tracks(S, pub, our, H, P, w, rnd, rev, log)
     return res
 
@@ -168,6 +172,7 @@ def random_tracks(S, pub, our, H, P, w, N, rev, log=print, seed=1):
     c = {}
     for r in out: k = r['class'] + (' by reverse test' if r['class'] == 'PROBABLY KNOWN' and 'one orbit joins' in r['by'] else ''); c[k] = c.get(k, 0) + 1
     log(f'random tracks {N}:', c, 'with a tracklet', sum(bool(r['tracklets']) for r in out), 'with a shifted MPC orbit', sum(bool(r['shifted']) for r in out), 'with a shifted reported orbit', sum(bool(r['reported']) for r in out), 'with a near object', sum(any(q['sure'] == 'near' for q in r['known']) for r in out), f'{time.time()-t0:.0f} s')
+    x = [r for r in S.last if r['class'] == 'KNOWN' and r['known'] and r['known'][0]['sure'] == 'known']; log('known objects that the CROSS rule alone would have taken away:', sum(r['cross_light'] >= .3 and r['cross_covered'] >= .3 for r in x), 'of', len(x))
     for r in out:
         if r['class'] in ('KNOWN', 'PROBABLY KNOWN'): log('   chance:', r['mode'], r['class'], r['by'])
     return dict(n=N, counts=c)
@@ -175,4 +180,5 @@ def random_tracks(S, pub, our, H, P, w, N, rev, log=print, seed=1):
 
 if __name__ == '__main__':
     A = argparse.ArgumentParser(); A.add_argument('field', type=int, nargs=3); A.add_argument('--dir', default=str(ROOT / 'results/part-p')); A.add_argument('--zmin', type=float, default=7.5); A.add_argument('--no-reverse', action='store_true'); A.add_argument('--reverse-all', action='store_true'); A.add_argument('--random', type=int, default=0); a = A.parse_args()
+    import fcntl; lock = open(DATA / 'lock', 'w'); fcntl.flock(lock, fcntl.LOCK_EX)      # one run at a time on this machine; a second one waits
     run(Known(DATA), *a.field, a.dir, a.zmin, not a.no_reverse, a.reverse_all, a.random)

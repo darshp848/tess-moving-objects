@@ -1,0 +1,39 @@
+# Rules for following peaks of survey-p to other images
+
+Written 25 December 2026 by the follow-up desk (AI session; no astronomer has checked this), before any image at the place of a peak of this survey was opened. Only images of known test objects and of empty places were looked at. Nothing is sent to anyone. Program: `follow.py`; test: `FOLLOW-TEST.md`. A later change is a new dated entry below, and the signals it touches are run again.
+
+## Order
+1. Peaks of z 8 or more, slow (1 to 6 px/day), highest z first.
+2. Peaks of z 8 or more, 6 to 14 px/day.
+3. z 7.5 to 8, slow, then 6 to 14 px/day.
+4. Above 14 px/day last: shuffled images give about 1.2 false signals per field there.
+
+Before any outside image: the peak must pass the cuts of `PROTOCOL.md`, and it is compared with all lists of known objects. A known object is not followed.
+
+## Called false (dropped without an outside image)
+Any one of these: (a) it is alive in only one half of the sector (one half below z 3); (b) it lies on a bad column, on a star residue or on a scattered-light edge, seen in the picture; (c) a main-belt asteroid or a chain of them explains it. The reason is written down for each.
+**An empty ground image does not make a signal false** unless the region was at least 80% usable on that night and the night was deep enough: expected S/N 8 or more for the TESS brightness made fainter by 0.7 mag. Two such empty nights: "not supported". Otherwise the signal stays "open".
+
+## Seen again
+All points must hold:
+1. **Two or more nights with S/N 5 or more**, inside the 95% region of the orbit cloud. The region is fixed by the TESS track alone (error 8 arcsec at start, middle and end) before the image is opened. Or one such night and a peak of z 6.5 or more in a second TESS sector, at a place and speed written down before.
+   - Mt Lemmon takes four images of 30 s in about half an hour. **One night of four images, added along the motion, counts as one look.** At least three must be good. Without its best image the S/N must stay at 3 or more. This is weaker than "single images" in `tasks/open.md`; it is said so in every result.
+   - DECam and CFHT: one image is enough, but it must have the shape of a star. If all hits are single images, one of them must be confirmed by a second image of the same night or by a third night.
+2. **Nothing there on other nights:** S/N under 3.5 at the same place in the sum of at least two images of other nights. No Gaia star within the masked radius.
+3. **One orbit** (Sun and planets, bound) through the TESS track and all hits: chance of the chi-square 0.01 or more. Star places carry an error of at least 0.2 arcsec.
+4. **Same brightness:** the hits agree within 1 mag, and lie between 1.4 mag brighter and 1.1 mag fainter than the TESS value.
+5. **Chance below 1 in 100 for the whole search of the signal.** The whole test is repeated on 200 shifted copies of the track (same shift on all nights, region and all steps as before). Chance = (1 + copies that do as well) / 201. So at most one copy may do as well. With several rounds (more nights added, a wider date range), all rounds use the same copies, and a copy that passes in any round counts.
+6. **No contradiction:** after the fit, nights with an expected S/N of 6 or more must show it (2.5 or more at the new place). The number of nights that do not is at most half the number of hits beyond the first.
+
+One night only: "one night, open". The sum of light over all nights along the best orbit (`sum_sn`) and the ZTF sums are support. They never make a signal "seen again" alone.
+
+## Number of looks
+- **Round 1:** all Mt Lemmon, DECam and CFHT images within 60 days of mid-sector, where the 95% region has a half axis of at most 120 arcsec; at most 14 nights, deep cameras first, then those nearest to mid-sector. One run with the fixed settings.
+- **Round 2**, only if round 1 gave one or more nights: the orbit is fitted again, places and errors are written to a file, then images up to 400 days away and other TESS sectors. Chance is counted for both rounds together.
+- **ZTF sums:** two windows (16 and 32 days), if the archive answers. One TESS sector is added per signal in round 1 at most, the one with the largest share.
+- No third round. No change of limits after an image was seen.
+
+Expected false "seen again" over the night: at most 0.01 for each signal followed, so 0.2 for 20 signals. **This sum is given with every result.** Every success is measured again by a second session with its own program.
+
+## Report for each signal
+z, speed, both halves; size of the region; nights held, usable and deep enough; hits with S/N and place; copies that did as well; what was not looked at (hosts that did not answer). Words: peak, track, linked candidate, seen again.
