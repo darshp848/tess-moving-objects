@@ -46,6 +46,47 @@
     "note": "passes the shape rule only as written, barely; the first program as run rejected it"
    },
    {
+    "image": "decam-562820-N10",
+    "stn": "W84",
+    "utc_mid": "2016-08-11T05:43:50.144Z",
+    "ra_deg": 341.8656404,
+    "dec_deg": 7.3548263,
+    "rms_ra": 0.059,
+    "rms_dec": 0.059,
+    "sn": [
+     17.0,
+     17.91
+    ],
+    "mag": 22.73,
+    "mag_gaia_scale": 21.7,
+    "band": "g",
+    "exptime_s": 175.0,
+    "telescope": "Blanco DECam",
+    "program": "2014B-0404",
+    "second_minus_first_arcsec": [
+     0.001,
+     -0.004
+    ],
+    "first": {
+     "ra": 341.8656401,
+     "dec": 7.3548274,
+     "rms": [
+      0.059,
+      0.059
+     ]
+    },
+    "width_ratio": [
+     0.93,
+     0.91
+    ],
+    "axis_ratio": [
+     1.13,
+     1.18
+    ],
+    "two_programs_agree": true,
+    "note": "new night, place written before"
+   },
+   {
     "image": "decam-660462-N26",
     "stn": "W84",
     "utc_mid": "2017-07-21T05:42:20.166Z",
@@ -167,6 +208,47 @@
     ],
     "two_programs_agree": true,
     "note": "fixed brighter source 3.4 arcsec away"
+   },
+   {
+    "image": "decam-661967-N27",
+    "stn": "W84",
+    "utc_mid": "2017-07-25T06:58:48.466Z",
+    "ra_deg": 342.9220668,
+    "dec_deg": 8.332473,
+    "rms_ra": 0.059,
+    "rms_dec": 0.059,
+    "sn": [
+     17.8,
+     16.95
+    ],
+    "mag": 22.94,
+    "mag_gaia_scale": 21.26,
+    "band": "g",
+    "exptime_s": 168.0,
+    "telescope": "Blanco DECam",
+    "program": "2014B-0404",
+    "second_minus_first_arcsec": [
+     -0.0,
+     0.001
+    ],
+    "first": {
+     "ra": 342.9220669,
+     "dec": 8.3324728,
+     "rms": [
+      0.059,
+      0.059
+     ]
+    },
+    "width_ratio": [
+     1.0,
+     1.02
+    ],
+    "axis_ratio": [
+     1.03,
+     1.02
+    ],
+    "two_programs_agree": true,
+    "note": "fixed star 3.7 arcsec away; same night as 661964"
    },
    {
     "image": "decam-669945-S28",

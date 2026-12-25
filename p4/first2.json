@@ -1,0 +1,248 @@
+{
+ "c4d_150829_014247_ori-N28": {
+  "error": "ModuleNotFoundError(\"No module named 'dec16'\")",
+  "tb": "me/user/tess-moving-objects/p4/code/job2.py\", line 20, in one\n    C = load(n, b); r = final3.final(C, q['ra'], q['dec'], b, 1.5 if q['hl'] <= 1.5 else q['hl'])\n  File \"/home/user/tess-moving-objects/p4/code/job2.py\", line 15, in load\n    import dec16; from astropy.time import Time                     # raw chip: overscan, gain, no flat\n    ^^^^^^^^^^^^\nModuleNotFoundError: No module named 'dec16'\n"
+ },
+ "c4d_150829_014344_ori-N27": {
+  "error": "ModuleNotFoundError(\"No module named 'dec16'\")",
+  "tb": "me/user/tess-moving-objects/p4/code/job2.py\", line 20, in one\n    C = load(n, b); r = final3.final(C, q['ra'], q['dec'], b, 1.5 if q['hl'] <= 1.5 else q['hl'])\n  File \"/home/user/tess-moving-objects/p4/code/job2.py\", line 15, in load\n    import dec16; from astropy.time import Time                     # raw chip: overscan, gain, no flat\n    ^^^^^^^^^^^^\nModuleNotFoundError: No module named 'dec16'\n"
+ },
+ "decam-562820-N10": {
+  "ra": 341.86564009208655,
+  "dec": 7.354827426121391,
+  "rms": [
+   0.059,
+   0.059
+  ],
+  "planted_error": 0.043,
+  "sn": 17.0,
+  "mag": 22.73,
+  "width": 0.93,
+  "ratio": 1.13,
+  "free_fit": [
+   341.865636913667,
+   7.35482619324064
+  ],
+  "x": 417.8,
+  "y": 3618.2,
+  "n_gaia": 148,
+  "fwhm": 1.4,
+  "mjd": 57611.238774811485,
+  "exp": 175.0,
+  "band": "g",
+  "dE": 0.053,
+  "dN": -0.007,
+  "edge": 418,
+  "flagged_within_4px": [],
+  "gaia_scatter": [
+   0.015,
+   0.024
+  ],
+  "lim5": 24.06,
+  "nzp": 54,
+  "hdr_mjd": 57611.23776208,
+  "hdr_exp": 175.0,
+  "other": [
+   {
+    "image": "decam-662307-N5",
+    "band": "g",
+    "mjd": 57960.238,
+    "sn": 2.5,
+    "sn_within_2arcsec": 2.8,
+    "would_show_at": 26.0
+   },
+   {
+    "image": "decam-661271-N9",
+    "band": "r",
+    "mjd": 57957.237,
+    "sn": 0.8,
+    "sn_within_2arcsec": 0.9,
+    "would_show_at": 6.8
+   },
+   {
+    "image": "decam-669945-N10",
+    "band": "r",
+    "mjd": 57986.181,
+    "sn": 1.5,
+    "sn_within_2arcsec": 1.9,
+    "would_show_at": 8.2
+   }
+  ],
+  "limits": [
+   0.7,
+   1.4,
+   1.6
+  ],
+  "blend": false,
+  "tests": {
+   "S/N 5": true,
+   "shape": true,
+   "not fixed (two deep other nights)": true,
+   "no blend": true,
+   "on chip": true,
+   "no flagged pixel": true,
+   "15 Gaia stars": true
+  },
+  "accepted": true
+ },
+ "decam-562813-N10": {
+  "ra": 341.865748431725,
+  "dec": 7.354799201258644,
+  "rms": [
+   0.179,
+   0.179
+  ],
+  "planted_error": 0.177,
+  "sn": 4.4,
+  "mag": 22.1,
+  "width": 0.58,
+  "ratio": 5.0,
+  "free_fit": [
+   341.8656707866849,
+   7.35479024730496
+  ],
+  "x": 413.1,
+  "y": 3611.2,
+  "n_gaia": 152,
+  "fwhm": 1.8,
+  "mjd": 57611.228284384444,
+  "exp": 120.0,
+  "band": "z",
+  "dE": -0.232,
+  "dN": -0.222,
+  "edge": 413,
+  "flagged_within_4px": [],
+  "gaia_scatter": [
+   0.015,
+   0.024
+  ],
+  "lim5": 21.96,
+  "nzp": 99,
+  "hdr_mjd": 57611.22758994,
+  "hdr_exp": 120.0,
+  "other": [
+   {
+    "image": "decam-747493-N10",
+    "band": "z",
+    "mjd": 58256.426,
+    "sn": 0.4,
+    "sn_within_2arcsec": 0.4,
+    "would_show_at": 9.1
+   },
+   {
+    "image": "decam-348034-N9",
+    "band": "z",
+    "mjd": 56884.301,
+    "sn": 1.7,
+    "sn_within_2arcsec": 3.0,
+    "would_show_at": 13.1
+   },
+   {
+    "image": "decam-488157-N5",
+    "band": "z",
+    "mjd": 57324.035,
+    "sn": 0.3,
+    "sn_within_2arcsec": 0.6,
+    "would_show_at": 8.3
+   }
+  ],
+  "limits": [
+   0.5,
+   2.71,
+   3.19
+  ],
+  "blend": false,
+  "tests": {
+   "S/N 5": false,
+   "shape": false,
+   "not fixed (two deep other nights)": true,
+   "no blend": true,
+   "on chip": true,
+   "no flagged pixel": true,
+   "15 Gaia stars": true
+  },
+  "accepted": false
+ },
+ "decam-670328-N26": {
+  "error": "no fit",
+  "at": 16.80967903137207
+ },
+ "decam-661967-N27": {
+  "ra": 342.92206688257863,
+  "dec": 8.33247280002572,
+  "rms": [
+   0.059,
+   0.059
+  ],
+  "planted_error": 0.043,
+  "sn": 17.8,
+  "mag": 22.94,
+  "width": 1.0,
+  "ratio": 1.03,
+  "free_fit": [
+   342.9220663476047,
+   8.332472804070191
+  ],
+  "x": 247.0,
+  "y": 2245.3,
+  "n_gaia": 140,
+  "fwhm": 1.36,
+  "mjd": 57959.29083872223,
+  "exp": 168.0,
+  "band": "g",
+  "dE": 0.0,
+  "dN": -0.059,
+  "edge": 247,
+  "flagged_within_4px": [],
+  "gaia_scatter": [
+   0.017,
+   0.025
+  ],
+  "lim5": 24.32,
+  "nzp": 0,
+  "hdr_mjd": 57959.2898665,
+  "hdr_exp": 168.0,
+  "other": [
+   {
+    "image": "decam-660463-N26",
+    "band": "g",
+    "mjd": 57955.239,
+    "sn": 1.6,
+    "sn_within_2arcsec": 1.6,
+    "would_show_at": 13.3
+   },
+   {
+    "image": "decam-678321-N23",
+    "band": "g",
+    "mjd": 58013.116,
+    "sn": 1.5,
+    "sn_within_2arcsec": 1.5,
+    "would_show_at": 15.4
+   },
+   {
+    "image": "decam-348035-N26",
+    "band": "z",
+    "mjd": 56884.304,
+    "sn": 1.5,
+    "sn_within_2arcsec": 1.9,
+    "would_show_at": 5.5
+   }
+  ],
+  "limits": [
+   0.7,
+   1.4,
+   1.6
+  ],
+  "blend": false,
+  "tests": {
+   "S/N 5": true,
+   "shape": true,
+   "not fixed (two deep other nights)": true,
+   "no blend": true,
+   "on chip": true,
+   "no flagged pixel": true,
+   "15 Gaia stars": true
+  },
+  "accepted": true
+ }
+}

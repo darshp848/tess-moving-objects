@@ -1,0 +1,2101 @@
+[
+ {
+  "id": "R31",
+  "name": "decam-661967-N27",
+  "chip": "N27",
+  "kind": "viewer",
+  "band": "g",
+  "place": [
+   342.91135,
+   8.32593
+  ],
+  "utc_mid": "2017-07-25T06:58:48.466",
+  "exptime_s": 168.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=168.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.05,
+   -0.05
+  ],
+  "gaia_n": 60,
+  "gaia_scatter_arcsec": [
+   0.0182,
+   0.0277
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.182,
+  "tie_error_at_place_arcsec": 0.0078,
+  "pixel_scale_arcsec": 0.2629,
+  "place_pixel_xy_0based": [
+   336.9,
+   2100.5
+  ],
+  "star_fwhm_arcsec": 1.304,
+  "star_axis_ratio_median": 1.058,
+  "zeropoint_gaiaG": 28.998,
+  "mf_noise_flux": 67.05,
+  "limit_3p5_mag": 23.07,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 4.82,
+  "max_sn_within_1p2arcsec": 0.64,
+  "sources": [],
+  "note": "nothing at S/N >= 3.5 within 10 arcsec of the place",
+  "highest_true_peak_sn": 2.02
+ },
+ {
+  "id": "R32",
+  "name": "c4d_150829_014247_ori",
+  "chip": "ext 59 (N28)",
+  "kind": "noirlab raw",
+  "band": "r",
+  "place": [
+   340.7635,
+   6.34423
+  ],
+  "utc_mid": "2015-08-29T01:41:39.241",
+  "exptime_s": 30.0,
+  "time_how": "header MJD-OBS (UTC, TIMESYS=UTC) + EXPTIME/2; EXPTIME=30.0 s; DATE-OBS=2015-08-29T01:41:24.241508",
+  "reduction": "raw chip: overscan per row per amplifier, gain, no flat",
+  "header_wcs_offset_px": [
+   95.06,
+   18.06
+  ],
+  "gaia_n": 3,
+  "gaia_scatter_arcsec": [
+   0.0,
+   0.0
+  ],
+  "fit_order": 1,
+  "fit_radius_px": 5324,
+  "gaia_table_margin_deg": 0.188,
+  "tie_error_at_place_arcsec": 0.0,
+  "pixel_scale_arcsec": 0.2628,
+  "place_pixel_xy_0based": [
+   -149.7,
+   2550.1
+  ],
+  "sources": [],
+  "note": "place is off the chip or within 30 px of the edge",
+  "highest_true_peak_sn": null,
+  "not_measurable": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip",
+  "accepted": false,
+  "reason": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip"
+ },
+ {
+  "id": "R33",
+  "name": "decam-562820-N10",
+  "chip": "N10",
+  "kind": "viewer",
+  "band": "g",
+  "place": [
+   341.86473,
+   7.35577
+  ],
+  "utc_mid": "2016-08-11T05:43:50.144",
+  "exptime_s": 175.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=175.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.06,
+   0.0
+  ],
+  "gaia_n": 51,
+  "gaia_scatter_arcsec": [
+   0.0171,
+   0.0187
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.195,
+  "tie_error_at_place_arcsec": 0.0065,
+  "pixel_scale_arcsec": 0.2637,
+  "place_pixel_xy_0based": [
+   405.0,
+   3605.9
+  ],
+  "star_fwhm_arcsec": 1.396,
+  "star_axis_ratio_median": 1.066,
+  "zeropoint_gaiaG": 29.34,
+  "mf_noise_flux": 66.46,
+  "limit_3p5_mag": 23.42,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 17.91,
+  "max_sn_within_1p2arcsec": 2.83,
+  "sources": [
+   {
+    "ra": 341.8656404,
+    "dec": 7.3548263,
+    "dist_from_place_arcsec": 4.7,
+    "sn": 17.91,
+    "x": 417.83,
+    "y": 3618.21,
+    "err_centroid_arcsec": [
+     0.043,
+     0.048
+    ],
+    "err_total_arcsec": [
+     0.043,
+     0.048
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 21.7,
+    "width_rel_stars": 0.91,
+    "axis_ratio": 1.18,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 417.8
+    },
+    "other_nights": [
+     {
+      "name": "decam-662307-N5",
+      "band": "g",
+      "sec": 153.0,
+      "utc_mid": "2017-07-26T05:42:45",
+      "sn_1p0": 2.87,
+      "limit_3p5": 23.79,
+      "limit_5": 23.4,
+      "gaia_n": 70,
+      "fwhm": 1.135,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-661271-N9",
+      "band": "r",
+      "sec": 125.0,
+      "utc_mid": "2017-07-23T05:40:49",
+      "sn_1p0": 1.05,
+      "limit_3p5": 23.38,
+      "limit_5": 22.99,
+      "gaia_n": 50,
+      "fwhm": 1.846,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-669945-N10",
+      "band": "r",
+      "sec": 109.0,
+      "utc_mid": "2017-08-21T04:20:01",
+      "sn_1p0": 1.55,
+      "limit_3p5": 23.58,
+      "limit_5": 23.19,
+      "gaia_n": 51,
+      "fwhm": 1.701,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-771043-N9",
+      "band": "r",
+      "sec": 43.0,
+      "utc_mid": "2018-09-09T03:15:36",
+      "sn_1p0": 1.92,
+      "limit_3p5": 23.96,
+      "limit_5": 23.57,
+      "gaia_n": 55,
+      "fwhm": 1.048,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [],
+     "mean": [
+      {
+       "raStack": "-999.0",
+       "decStack": "-999.0",
+       "raMean": "341.86523858",
+       "decMean": "7.35497872",
+       "nDetections": "1",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "-999.0"
+      },
+      {
+       "raStack": "-999.0",
+       "decStack": "-999.0",
+       "raMean": "341.86562121",
+       "decMean": "7.35465691",
+       "nDetections": "1",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "22.10919952392578"
+      }
+     ]
+    },
+    "legacy_dr10_3arcsec": [],
+    "accepted": true,
+    "reason": "all rules hold"
+   },
+   {
+    "ra": 341.8627037,
+    "dec": 7.3547039,
+    "dist_from_place_arcsec": 8.19,
+    "sn": 6.16,
+    "x": 419.56,
+    "y": 3578.45,
+    "err_centroid_arcsec": [
+     0.087,
+     0.136
+    ],
+    "err_total_arcsec": [
+     0.087,
+     0.136
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 22.75,
+    "width_rel_stars": 0.8,
+    "axis_ratio": 2.78,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 419.6,
+     "n_copies": 300,
+     "copies_sn_median": 6.42,
+     "width_95": [
+      0.52,
+      1.74
+     ],
+     "ratio_95": [
+      1.07,
+      3.96
+     ],
+     "ratio_p95": 2.67,
+     "frac_ratio_above": 0.047
+    },
+    "other_nights": [
+     {
+      "name": "decam-662307-N5",
+      "band": "g",
+      "sec": 153.0,
+      "utc_mid": "2017-07-26T05:42:45",
+      "sn_1p0": 7.86,
+      "limit_3p5": 23.76,
+      "limit_5": 23.37,
+      "gaia_n": 68,
+      "fwhm": 1.136,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.26,
+        "sn": 7.9,
+        "mag": 22.88
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-661271-N9",
+      "band": "r",
+      "sec": 125.0,
+      "utc_mid": "2017-07-23T05:40:49",
+      "sn_1p0": 3.84,
+      "limit_3p5": 23.36,
+      "limit_5": 22.97,
+      "gaia_n": 50,
+      "fwhm": 1.846,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.39,
+        "sn": 3.8,
+        "mag": 23.26
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-669945-N10",
+      "band": "r",
+      "sec": 109.0,
+      "utc_mid": "2017-08-21T04:20:01",
+      "sn_1p0": 5.23,
+      "limit_3p5": 23.57,
+      "limit_5": 23.18,
+      "gaia_n": 50,
+      "fwhm": 1.701,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.42,
+        "sn": 5.2,
+        "mag": 23.13
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-771043-N9",
+      "band": "r",
+      "sec": 43.0,
+      "utc_mid": "2018-09-09T03:15:36",
+      "sn_1p0": 5.17,
+      "limit_3p5": 23.96,
+      "limit_5": 23.57,
+      "gaia_n": 55,
+      "fwhm": 1.048,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.36,
+        "sn": 5.2,
+        "mag": 23.53
+       }
+      ],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [
+      {
+       "raStack": "341.86261792",
+       "decStack": "7.35463487",
+       "raMean": "341.86261792",
+       "decMean": "7.35463487",
+       "nDetections": "0",
+       "gPSFMag": "23.623699188232422",
+       "rPSFMag": "23.60110092163086",
+       "iPSFMag": "24.0487003326416",
+       "zPSFMag": "22.753700256347656"
+      }
+     ],
+     "mean": [
+      {
+       "raStack": "341.86261792",
+       "decStack": "7.35463487",
+       "raMean": "341.86261792",
+       "decMean": "7.35463487",
+       "nDetections": "0",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "-999.0"
+      }
+     ]
+    },
+    "legacy_dr10_3arcsec": [
+     {
+      "sep": 0.16,
+      "type": "PSF",
+      "g": 23.86,
+      "r": 23.39,
+      "i": null,
+      "z": 23.59,
+      "nobs": {
+       "g": 2,
+       "r": 4,
+       "i": 0,
+       "z": 4
+      }
+     }
+    ],
+    "shape_rule": "planted copies",
+    "accepted": false,
+    "reason": "S/N 3.5 or more at the place on 4 other night(s), highest 7.9; fewer than two deep enough empty nights; fixed catalogue source 0.16 arcsec away (Legacy DR10, r 23.39)"
+   }
+  ],
+  "highest_true_peak_sn": 17.91
+ },
+ {
+  "id": "R34",
+  "name": "c4d_150829_014344_ori",
+  "chip": "ext 58 (N27)",
+  "kind": "noirlab raw",
+  "band": "r",
+  "place": [
+   340.7842,
+   6.34659
+  ],
+  "utc_mid": "2015-08-29T01:42:36.445",
+  "exptime_s": 30.0,
+  "time_how": "header MJD-OBS (UTC, TIMESYS=UTC) + EXPTIME/2; EXPTIME=30.0 s; DATE-OBS=2015-08-29T01:42:21.444852",
+  "reduction": "raw chip: overscan per row per amplifier, gain, no flat",
+  "header_wcs_offset_px": [
+   92.8,
+   18.41
+  ],
+  "gaia_n": 3,
+  "gaia_scatter_arcsec": [
+   0.0,
+   0.0
+  ],
+  "fit_order": 1,
+  "fit_radius_px": 5324,
+  "gaia_table_margin_deg": 0.187,
+  "tie_error_at_place_arcsec": 0.0,
+  "pixel_scale_arcsec": 0.2622,
+  "place_pixel_xy_0based": [
+   -177.4,
+   3798.7
+  ],
+  "sources": [],
+  "note": "place is off the chip or within 30 px of the edge",
+  "highest_true_peak_sn": null,
+  "not_measurable": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip",
+  "accepted": false,
+  "reason": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip"
+ },
+ {
+  "id": "R35",
+  "name": "decam-661967-N27",
+  "chip": "N27",
+  "kind": "viewer",
+  "band": "g",
+  "place": [
+   342.92119,
+   8.33333
+  ],
+  "utc_mid": "2017-07-25T06:58:48.466",
+  "exptime_s": 168.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=168.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.05,
+   -0.05
+  ],
+  "gaia_n": 54,
+  "gaia_scatter_arcsec": [
+   0.0189,
+   0.027
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.194,
+  "tie_error_at_place_arcsec": 0.0082,
+  "pixel_scale_arcsec": 0.2629,
+  "place_pixel_xy_0based": [
+   235.3,
+   2233.4
+  ],
+  "star_fwhm_arcsec": 1.303,
+  "star_axis_ratio_median": 1.059,
+  "zeropoint_gaiaG": 28.904,
+  "mf_noise_flux": 68.77,
+  "limit_3p5_mag": 22.95,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 16.95,
+  "max_sn_within_1p2arcsec": 1.16,
+  "sources": [
+   {
+    "ra": 342.9220668,
+    "dec": 8.332473,
+    "dist_from_place_arcsec": 4.39,
+    "sn": 16.95,
+    "x": 247.05,
+    "y": 2245.34,
+    "err_centroid_arcsec": [
+     0.04,
+     0.047
+    ],
+    "err_total_arcsec": [
+     0.041,
+     0.048
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 21.26,
+    "width_rel_stars": 1.02,
+    "axis_ratio": 1.02,
+    "single_fit_radec": [
+     342.9220671,
+     8.3324733
+    ],
+    "joint_fit_with_neighbour": true,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 247.1
+    },
+    "other_nights": [
+     {
+      "name": "decam-660463-N26",
+      "band": "g",
+      "sec": 148.0,
+      "utc_mid": "2017-07-21T05:44:38",
+      "sn_1p0": 1.66,
+      "limit_3p5": 22.94,
+      "limit_5": 22.55,
+      "gaia_n": 70,
+      "fwhm": 1.211,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-678321-N23",
+      "band": "g",
+      "sec": 122.0,
+      "utc_mid": "2017-09-17T02:46:33",
+      "sn_1p0": 1.57,
+      "limit_3p5": 23.45,
+      "limit_5": 23.06,
+      "gaia_n": 44,
+      "fwhm": 1.019,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-670328-N23",
+      "band": "r",
+      "sec": 46.0,
+      "utc_mid": "2017-08-22T04:01:55",
+      "sn_1p0": 1.61,
+      "limit_3p5": 23.99,
+      "limit_5": 23.6,
+      "gaia_n": 44,
+      "fwhm": 0.866,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-348035-N26",
+      "band": "z",
+      "sec": 147.0,
+      "utc_mid": "2014-08-15T07:17:21",
+      "sn_1p0": 1.28,
+      "limit_3p5": 24.37,
+      "limit_5": 23.98,
+      "gaia_n": 51,
+      "fwhm": 0.841,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [],
+     "mean": []
+    },
+    "legacy_dr10_3arcsec": [],
+    "accepted": true,
+    "reason": "all rules hold"
+   },
+   {
+    "ra": 342.9229064,
+    "dec": 8.3318724,
+    "dist_from_place_arcsec": 8.06,
+    "sn": 13.6,
+    "x": 255.28,
+    "y": 2256.72,
+    "err_centroid_arcsec": [
+     0.069,
+     0.063
+    ],
+    "err_total_arcsec": [
+     0.069,
+     0.064
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 21.51,
+    "width_rel_stars": 1.03,
+    "axis_ratio": 1.07,
+    "single_fit_radec": [
+     342.9229065,
+     8.3318724
+    ],
+    "joint_fit_with_neighbour": true,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 255.3
+    },
+    "other_nights": [
+     {
+      "name": "decam-660463-N26",
+      "band": "g",
+      "sec": 148.0,
+      "utc_mid": "2017-07-21T05:44:38",
+      "sn_1p0": 13.48,
+      "limit_3p5": 23.08,
+      "limit_5": 22.69,
+      "gaia_n": 70,
+      "fwhm": 1.212,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.18,
+        "sn": 13.5,
+        "mag": 21.62
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-348035-N26",
+      "band": "z",
+      "sec": 147.0,
+      "utc_mid": "2014-08-15T07:17:21",
+      "sn_1p0": 31.0,
+      "limit_3p5": 24.36,
+      "limit_5": 23.97,
+      "gaia_n": 51,
+      "fwhm": 0.841,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.17,
+        "sn": 31.0,
+        "mag": 21.99
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-563565-N27",
+      "band": "z",
+      "sec": 89.0,
+      "utc_mid": "2016-08-13T05:06:09",
+      "sn_1p0": 26.96,
+      "limit_3p5": 24.15,
+      "limit_5": 23.76,
+      "gaia_n": 52,
+      "fwhm": 0.796,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.03,
+        "sn": 27.0,
+        "mag": 21.93
+       }
+      ],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [
+      {
+       "raStack": "342.92287968",
+       "decStack": "8.3319336",
+       "raMean": "342.9228886487913",
+       "decMean": "8.331910180986538",
+       "nDetections": "37",
+       "gPSFMag": "22.937999725341797",
+       "rPSFMag": "21.67530059814453",
+       "iPSFMag": "21.266399383544922",
+       "zPSFMag": "20.8518009185791"
+      }
+     ],
+     "mean": [
+      {
+       "raStack": "-999.0",
+       "decStack": "-999.0",
+       "raMean": "342.92263026",
+       "decMean": "8.33159414",
+       "nDetections": "1",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "-999.0"
+      },
+      {
+       "raStack": "342.92287968",
+       "decStack": "8.3319336",
+       "raMean": "342.9228886487913",
+       "decMean": "8.331910180986538",
+       "nDetections": "37",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "21.561399459838867",
+       "iMeanPSFMag": "21.193300247192383"
+      }
+     ]
+    },
+    "legacy_dr10_3arcsec": [
+     {
+      "sep": 0.06,
+      "type": "PSF",
+      "g": 22.85,
+      "r": 21.62,
+      "i": null,
+      "z": 20.91,
+      "nobs": {
+       "g": 3,
+       "r": 3,
+       "i": 0,
+       "z": 2
+      }
+     }
+    ],
+    "accepted": false,
+    "reason": "S/N 3.5 or more at the place on 3 other night(s), highest 31.0; fewer than two deep enough empty nights; fixed catalogue source 0.06 arcsec away (Legacy DR10, r 21.62)"
+   },
+   {
+    "ra": 342.9205332,
+    "dec": 8.3305417,
+    "dist_from_place_arcsec": 10.31,
+    "sn": 4.42,
+    "x": 273.55,
+    "y": 2224.65,
+    "err_centroid_arcsec": [
+     0.144,
+     0.194
+    ],
+    "err_total_arcsec": [
+     0.144,
+     0.194
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 22.73,
+    "width_rel_stars": 0.75,
+    "axis_ratio": 3.46,
+    "accepted": false,
+    "reason": "S/N below 5"
+   },
+   {
+    "ra": 342.9203322,
+    "dec": 8.3354824,
+    "dist_from_place_arcsec": 8.33,
+    "sn": 3.61,
+    "x": 205.81,
+    "y": 2221.78,
+    "err_centroid_arcsec": [
+     0.252,
+     0.168
+    ],
+    "err_total_arcsec": [
+     0.252,
+     0.169
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 23.04,
+    "width_rel_stars": 0.22,
+    "axis_ratio": 2.46,
+    "accepted": false,
+    "reason": "S/N below 5"
+   }
+  ],
+  "highest_true_peak_sn": 16.95
+ },
+ {
+  "id": "R36",
+  "name": "decam-562813-N10",
+  "chip": "N10",
+  "kind": "viewer",
+  "band": "z",
+  "place": [
+   341.87866,
+   7.3502
+  ],
+  "utc_mid": "2016-08-11T05:28:43.771",
+  "exptime_s": 120.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=120.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.14,
+   -0.09
+  ],
+  "gaia_n": 51,
+  "gaia_scatter_arcsec": [
+   0.0134,
+   0.0139
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.187,
+  "tie_error_at_place_arcsec": 0.005,
+  "pixel_scale_arcsec": 0.2637,
+  "place_pixel_xy_0based": [
+   475.6,
+   3786.1
+  ],
+  "star_fwhm_arcsec": 1.825,
+  "star_axis_ratio_median": 1.045,
+  "zeropoint_gaiaG": 30.558,
+  "mf_noise_flux": 406.93,
+  "limit_3p5_mag": 22.67,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 3.02,
+  "max_sn_within_1p2arcsec": 1.08,
+  "sources": [],
+  "note": "nothing at S/N >= 3.5 within 10 arcsec of the place",
+  "highest_true_peak_sn": 3.02
+ },
+ {
+  "id": "R37",
+  "name": "decam-670328-N26",
+  "chip": "N26",
+  "kind": "viewer",
+  "band": "r",
+  "place": [
+   342.42887,
+   8.27782
+  ],
+  "utc_mid": "2017-08-22T04:01:55.276",
+  "exptime_s": 46.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=46.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   -0.02,
+   0.02
+  ],
+  "gaia_n": 38,
+  "gaia_scatter_arcsec": [
+   0.0093,
+   0.0082
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.17,
+  "tie_error_at_place_arcsec": 0.0038,
+  "pixel_scale_arcsec": 0.263,
+  "place_pixel_xy_0based": [
+   -95.4,
+   3745.5
+  ],
+  "sources": [],
+  "note": "place is off the chip or within 30 px of the edge",
+  "highest_true_peak_sn": null
+ },
+ {
+  "id": "R38",
+  "name": "decam-562813-N10",
+  "chip": "N10",
+  "kind": "viewer",
+  "band": "z",
+  "place": [
+   341.84028,
+   7.34575
+  ],
+  "utc_mid": "2016-08-11T05:28:43.771",
+  "exptime_s": 120.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=120.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.14,
+   -0.09
+  ],
+  "gaia_n": 63,
+  "gaia_scatter_arcsec": [
+   0.0145,
+   0.0165
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.169,
+  "tie_error_at_place_arcsec": 0.005,
+  "pixel_scale_arcsec": 0.2637,
+  "place_pixel_xy_0based": [
+   537.2,
+   3266.6
+  ],
+  "star_fwhm_arcsec": 1.828,
+  "star_axis_ratio_median": 1.043,
+  "zeropoint_gaiaG": 30.562,
+  "mf_noise_flux": 298.63,
+  "limit_3p5_mag": 23.01,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 16.11,
+  "max_sn_within_1p2arcsec": 0.62,
+  "sources": [
+   {
+    "ra": 341.8385284,
+    "dec": 7.3460018,
+    "dist_from_place_arcsec": 6.32,
+    "sn": 16.11,
+    "x": 533.79,
+    "y": 3242.89,
+    "err_centroid_arcsec": [
+     0.084,
+     0.086
+    ],
+    "err_total_arcsec": [
+     0.085,
+     0.086
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 21.61,
+    "width_rel_stars": 1.24,
+    "axis_ratio": 1.26,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 533.8
+    },
+    "other_nights": [
+     {
+      "name": "decam-747493-N10",
+      "band": "z",
+      "sec": 250.0,
+      "utc_mid": "2018-05-18T10:12:44",
+      "sn_1p0": 22.52,
+      "limit_3p5": 23.73,
+      "limit_5": 23.34,
+      "gaia_n": 53,
+      "fwhm": 1.154,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.15,
+        "sn": 22.5,
+        "mag": 21.71
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-348034-N9",
+      "band": "z",
+      "sec": 154.0,
+      "utc_mid": "2014-08-15T07:13:24",
+      "sn_1p0": 22.86,
+      "limit_3p5": 24.12,
+      "limit_5": 23.73,
+      "gaia_n": 59,
+      "fwhm": 0.779,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.17,
+        "sn": 22.9,
+        "mag": 22.08
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-488157-N5",
+      "band": "z",
+      "sec": 150.0,
+      "utc_mid": "2015-10-29T00:50:19",
+      "sn_1p0": 17.34,
+      "limit_3p5": 23.53,
+      "limit_5": 23.14,
+      "gaia_n": 45,
+      "fwhm": 1.018,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.09,
+        "sn": 17.3,
+        "mag": 21.79
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-662307-N5",
+      "band": "g",
+      "sec": 153.0,
+      "utc_mid": "2017-07-26T05:42:45",
+      "sn_1p0": 27.36,
+      "limit_3p5": 23.73,
+      "limit_5": 23.34,
+      "gaia_n": 55,
+      "fwhm": 1.129,
+      "bad_1p0": 5,
+      "peaks_2arcsec": [
+       {
+        "r": 0.09,
+        "sn": 27.4,
+        "mag": 21.5
+       }
+      ],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [
+      {
+       "raStack": "341.83847849",
+       "decStack": "7.34603389",
+       "raMean": "341.8385158464316",
+       "decMean": "7.346018680165457",
+       "nDetections": "44",
+       "gPSFMag": "22.444499969482422",
+       "rPSFMag": "22.066200256347656",
+       "iPSFMag": "21.474599838256836",
+       "zPSFMag": "21.252599716186523"
+      }
+     ],
+     "mean": [
+      {
+       "raStack": "341.83847849",
+       "decStack": "7.34603389",
+       "raMean": "341.8385158464316",
+       "decMean": "7.346018680165457",
+       "nDetections": "44",
+       "gMeanPSFMag": "22.322900772094727",
+       "rMeanPSFMag": "22.002199172973633",
+       "iMeanPSFMag": "21.454700469970703"
+      }
+     ]
+    },
+    "legacy_dr10_3arcsec": [
+     {
+      "sep": 0.09,
+      "type": "EXP",
+      "g": 21.76,
+      "r": 21.4,
+      "i": null,
+      "z": 20.51,
+      "nobs": {
+       "g": 2,
+       "r": 4,
+       "i": 0,
+       "z": 4
+      }
+     },
+     {
+      "sep": 2.38,
+      "type": "PSF",
+      "g": 24.05,
+      "r": 23.73,
+      "i": null,
+      "z": 22.67,
+      "nobs": {
+       "g": 2,
+       "r": 4,
+       "i": 0,
+       "z": 4
+      }
+     }
+    ],
+    "accepted": false,
+    "reason": "S/N 3.5 or more at the place on 4 other night(s), highest 27.4; fewer than two deep enough empty nights; fixed catalogue source 0.09 arcsec away (Legacy DR10, r 21.4)"
+   },
+   {
+    "ra": 341.8410465,
+    "dec": 7.3433859,
+    "dist_from_place_arcsec": 8.94,
+    "sn": 10.61,
+    "x": 569.45,
+    "y": 3277.03,
+    "err_centroid_arcsec": [
+     0.144,
+     0.134
+    ],
+    "err_total_arcsec": [
+     0.144,
+     0.134
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 22.22,
+    "width_rel_stars": 3.16,
+    "axis_ratio": 1.03,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 569.5
+    },
+    "other_nights": [
+     {
+      "name": "decam-747493-N10",
+      "band": "z",
+      "sec": 250.0,
+      "utc_mid": "2018-05-18T10:12:44",
+      "sn_1p0": 11.04,
+      "limit_3p5": 23.68,
+      "limit_5": 23.29,
+      "gaia_n": 52,
+      "fwhm": 1.154,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.13,
+        "sn": 11.0,
+        "mag": 22.44
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-348034-N9",
+      "band": "z",
+      "sec": 154.0,
+      "utc_mid": "2014-08-15T07:13:24",
+      "sn_1p0": 13.53,
+      "limit_3p5": 24.15,
+      "limit_5": 23.76,
+      "gaia_n": 58,
+      "fwhm": 0.779,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.16,
+        "sn": 13.5,
+        "mag": 22.69
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-488157-N5",
+      "band": "z",
+      "sec": 150.0,
+      "utc_mid": "2015-10-29T00:50:19",
+      "sn_1p0": 11.18,
+      "limit_3p5": 23.53,
+      "limit_5": 23.14,
+      "gaia_n": 46,
+      "fwhm": 1.017,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.15,
+        "sn": 11.2,
+        "mag": 22.27
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-662307-N5",
+      "band": "g",
+      "sec": 153.0,
+      "utc_mid": "2017-07-26T05:42:45",
+      "sn_1p0": 8.69,
+      "limit_3p5": 23.7,
+      "limit_5": 23.31,
+      "gaia_n": 56,
+      "fwhm": 1.129,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.09,
+        "sn": 8.7,
+        "mag": 22.71
+       }
+      ],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [
+      {
+       "raStack": "341.84102609",
+       "decStack": "7.34340478",
+       "raMean": "341.8410128035651",
+       "decMean": "7.3433538799592295",
+       "nDetections": "6",
+       "gPSFMag": "23.4955997467041",
+       "rPSFMag": "22.958999633789062",
+       "iPSFMag": "22.10219955444336",
+       "zPSFMag": "21.450000762939453"
+      }
+     ],
+     "mean": [
+      {
+       "raStack": "-999.0",
+       "decStack": "-999.0",
+       "raMean": "341.84092153",
+       "decMean": "7.34376452",
+       "nDetections": "1",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "21.697099685668945"
+      },
+      {
+       "raStack": "341.84102609",
+       "decStack": "7.34340478",
+       "raMean": "341.8410128035651",
+       "decMean": "7.3433538799592295",
+       "nDetections": "6",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "21.907400131225586",
+       "iMeanPSFMag": "21.7992000579834"
+      },
+      {
+       "raStack": "-999.0",
+       "decStack": "-999.0",
+       "raMean": "341.84136153",
+       "decMean": "7.34323482",
+       "nDetections": "1",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "-999.0"
+      },
+      {
+       "raStack": "-999.0",
+       "decStack": "-999.0",
+       "raMean": "341.84139329",
+       "decMean": "7.34361534",
+       "nDetections": "1",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "21.74679946899414"
+      }
+     ]
+    },
+    "legacy_dr10_3arcsec": [
+     {
+      "sep": 0.07,
+      "type": "EXP",
+      "g": 22.62,
+      "r": 21.74,
+      "i": null,
+      "z": 20.68,
+      "nobs": {
+       "g": 2,
+       "r": 4,
+       "i": 0,
+       "z": 4
+      }
+     }
+    ],
+    "accepted": false,
+    "reason": "shape: width 3.16, ratio 1.03; S/N 3.5 or more at the place on 4 other night(s), highest 13.5; fewer than two deep enough empty nights; fixed catalogue source 0.07 arcsec away (Legacy DR10, r 21.74)"
+   }
+  ],
+  "highest_true_peak_sn": 16.11
+ },
+ {
+  "id": "R39",
+  "name": "decam-562820-N10",
+  "chip": "N10",
+  "kind": "viewer",
+  "band": "g",
+  "place": [
+   341.8869,
+   7.3643
+  ],
+  "utc_mid": "2016-08-11T05:43:50.144",
+  "exptime_s": 175.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=175.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.06,
+   0.0
+  ],
+  "gaia_n": 37,
+  "gaia_scatter_arcsec": [
+   0.0166,
+   0.0184
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.182,
+  "tie_error_at_place_arcsec": 0.0077,
+  "pixel_scale_arcsec": 0.2637,
+  "place_pixel_xy_0based": [
+   288.1,
+   3905.8
+  ],
+  "star_fwhm_arcsec": 1.398,
+  "star_axis_ratio_median": 1.067,
+  "zeropoint_gaiaG": 29.318,
+  "mf_noise_flux": 67.57,
+  "limit_3p5_mag": 23.38,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 97.3,
+  "max_sn_within_1p2arcsec": 1.49,
+  "sources": [
+   {
+    "ra": 341.8855521,
+    "dec": 7.3660747,
+    "dist_from_place_arcsec": 8.0,
+    "sn": 97.3,
+    "x": 263.86,
+    "y": 3887.55,
+    "err_centroid_arcsec": [
+     0.013,
+     0.01
+    ],
+    "err_total_arcsec": [
+     0.015,
+     0.013
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 19.85,
+    "width_rel_stars": 1.0,
+    "axis_ratio": 1.03,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 205.4
+    },
+    "other_nights": [
+     {
+      "name": "decam-662307-N5",
+      "band": "g",
+      "sec": 153.0,
+      "utc_mid": "2017-07-26T05:42:45",
+      "sn_1p0": 107.03,
+      "limit_3p5": 23.71,
+      "limit_5": 23.32,
+      "gaia_n": 78,
+      "fwhm": 1.133,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.17,
+        "sn": 107.0,
+        "mag": 20.0
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-669945-N10",
+      "band": "r",
+      "sec": 109.0,
+      "utc_mid": "2017-08-21T04:20:01",
+      "sn_1p0": 124.5,
+      "limit_3p5": 23.56,
+      "limit_5": 23.17,
+      "gaia_n": 36,
+      "fwhm": 1.702,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.06,
+        "sn": 124.5,
+        "mag": 19.68
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-747493-N10",
+      "band": "z",
+      "sec": 250.0,
+      "utc_mid": "2018-05-18T10:12:44",
+      "sn_1p0": 129.2,
+      "limit_3p5": 23.62,
+      "limit_5": 23.23,
+      "gaia_n": 29,
+      "fwhm": 1.155,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.16,
+        "sn": 129.2,
+        "mag": 19.71
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-488157-N5",
+      "band": "z",
+      "sec": 150.0,
+      "utc_mid": "2015-10-29T00:50:19",
+      "sn_1p0": 125.48,
+      "limit_3p5": 23.51,
+      "limit_5": 23.12,
+      "gaia_n": 65,
+      "fwhm": 1.015,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.1,
+        "sn": 125.5,
+        "mag": 19.63
+       }
+      ],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [
+      {
+       "raStack": "341.8855129",
+       "decStack": "7.36609655",
+       "raMean": "341.88554300218357",
+       "decMean": "7.366079525867086",
+       "nDetections": "92",
+       "gPSFMag": "20.829200744628906",
+       "rPSFMag": "19.84950065612793",
+       "iPSFMag": "19.304399490356445",
+       "zPSFMag": "19.00040054321289"
+      }
+     ],
+     "mean": [
+      {
+       "raStack": "341.8855129",
+       "decStack": "7.36609655",
+       "raMean": "341.88554300218357",
+       "decMean": "7.366079525867086",
+       "nDetections": "92",
+       "gMeanPSFMag": "20.84630012512207",
+       "rMeanPSFMag": "19.81999969482422",
+       "iMeanPSFMag": "19.361400604248047"
+      },
+      {
+       "raStack": "-999.0",
+       "decStack": "-999.0",
+       "raMean": "341.88572297",
+       "decMean": "7.36647947",
+       "nDetections": "1",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "20.845199584960938"
+      }
+     ]
+    },
+    "legacy_dr10_3arcsec": [
+     {
+      "sep": 0.01,
+      "type": "PSF",
+      "g": 20.89,
+      "r": 19.72,
+      "i": null,
+      "z": 19.03,
+      "nobs": {
+       "g": 2,
+       "r": 2,
+       "i": 0,
+       "z": 3
+      }
+     }
+    ],
+    "accepted": false,
+    "reason": "S/N 3.5 or more at the place on 4 other night(s), highest 129.2; fewer than two deep enough empty nights; fixed catalogue source 0.01 arcsec away (Legacy DR10, r 19.72)"
+   },
+   {
+    "ra": 341.886091,
+    "dec": 7.3632515,
+    "dist_from_place_arcsec": 4.75,
+    "sn": 5.67,
+    "x": 302.4,
+    "y": 3894.9,
+    "err_centroid_arcsec": [
+     0.126,
+     0.153
+    ],
+    "err_total_arcsec": [
+     0.126,
+     0.154
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 23.0,
+    "width_rel_stars": 2.66,
+    "axis_ratio": 1.28,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 198.1,
+     "n_copies": 300,
+     "copies_sn_median": 5.06,
+     "width_95": [
+      0.43,
+      3.29
+     ],
+     "ratio_95": [
+      1.09,
+      5.42
+     ],
+     "ratio_p95": 4.28,
+     "frac_ratio_above": 0.813
+    },
+    "other_nights": [
+     {
+      "name": "decam-662307-N5",
+      "band": "g",
+      "sec": 153.0,
+      "utc_mid": "2017-07-26T05:42:45",
+      "sn_1p0": 5.46,
+      "limit_3p5": 23.78,
+      "limit_5": 23.39,
+      "gaia_n": 76,
+      "fwhm": 1.134,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.24,
+        "sn": 5.5,
+        "mag": 23.3
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-669945-N10",
+      "band": "r",
+      "sec": 109.0,
+      "utc_mid": "2017-08-21T04:20:01",
+      "sn_1p0": 3.47,
+      "limit_3p5": 23.63,
+      "limit_5": 23.24,
+      "gaia_n": 36,
+      "fwhm": 1.702,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-747493-N10",
+      "band": "z",
+      "sec": 250.0,
+      "utc_mid": "2018-05-18T10:12:44",
+      "sn_1p0": 5.01,
+      "limit_3p5": 23.67,
+      "limit_5": 23.28,
+      "gaia_n": 29,
+      "fwhm": 1.155,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.23,
+        "sn": 5.0,
+        "mag": 23.28
+       }
+      ],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-488157-N5",
+      "band": "z",
+      "sec": 150.0,
+      "utc_mid": "2015-10-29T00:50:19",
+      "sn_1p0": 4.85,
+      "limit_3p5": 23.55,
+      "limit_5": 23.16,
+      "gaia_n": 63,
+      "fwhm": 1.015,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [
+       {
+        "r": 0.43,
+        "sn": 4.8,
+        "mag": 23.2
+       }
+      ],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [
+      {
+       "raStack": "341.8860284",
+       "decStack": "7.36329397",
+       "raMean": "341.8860284",
+       "decMean": "7.36329397",
+       "nDetections": "0",
+       "gPSFMag": "24.346500396728516",
+       "rPSFMag": "23.298900604248047",
+       "iPSFMag": "23.597400665283203",
+       "zPSFMag": "22.499099731445312"
+      }
+     ],
+     "mean": [
+      {
+       "raStack": "341.8860284",
+       "decStack": "7.36329397",
+       "raMean": "341.8860284",
+       "decMean": "7.36329397",
+       "nDetections": "0",
+       "gMeanPSFMag": "-999.0",
+       "rMeanPSFMag": "-999.0",
+       "iMeanPSFMag": "-999.0"
+      }
+     ]
+    },
+    "legacy_dr10_3arcsec": [
+     {
+      "sep": 0.14,
+      "type": "REX",
+      "g": 23.98,
+      "r": 23.51,
+      "i": null,
+      "z": 22.52,
+      "nobs": {
+       "g": 2,
+       "r": 2,
+       "i": 0,
+       "z": 3
+      }
+     }
+    ],
+    "shape_rule": "planted copies",
+    "accepted": false,
+    "reason": "S/N 3.5 or more at the place on 3 other night(s), highest 5.5; fewer than two deep enough empty nights; fixed catalogue source 0.14 arcsec away (Legacy DR10, r 23.51)"
+   },
+   {
+    "ra": 341.8874728,
+    "dec": 7.3652046,
+    "dist_from_place_arcsec": 3.85,
+    "sn": 3.84,
+    "x": 275.7,
+    "y": 3913.57,
+    "err_centroid_arcsec": [
+     0.34,
+     0.332
+    ],
+    "err_total_arcsec": [
+     0.34,
+     0.332
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 23.8,
+    "width_rel_stars": 1.16,
+    "axis_ratio": 4.51,
+    "accepted": false,
+    "reason": "S/N below 5"
+   }
+  ],
+  "highest_true_peak_sn": 97.3
+ },
+ {
+  "id": "R40",
+  "name": "decam-670328-N26",
+  "chip": "N26",
+  "kind": "viewer",
+  "band": "r",
+  "place": [
+   342.46786,
+   8.24917
+  ],
+  "utc_mid": "2017-08-22T04:01:55.276",
+  "exptime_s": 46.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=46.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   -0.02,
+   0.02
+  ],
+  "gaia_n": 26,
+  "gaia_scatter_arcsec": [
+   0.0088,
+   0.0087
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.182,
+  "tie_error_at_place_arcsec": 0.0048,
+  "pixel_scale_arcsec": 0.2629,
+  "place_pixel_xy_0based": [
+   296.5,
+   4273.5
+  ],
+  "sources": [],
+  "note": "place is off the chip or within 30 px of the edge",
+  "highest_true_peak_sn": null
+ },
+ {
+  "id": "R41",
+  "name": "decam-562820-N10",
+  "chip": "N10",
+  "kind": "viewer",
+  "band": "g",
+  "place": [
+   341.87656,
+   7.37827
+  ],
+  "utc_mid": "2016-08-11T05:43:50.144",
+  "exptime_s": 175.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=175.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.06,
+   0.0
+  ],
+  "gaia_n": 36,
+  "gaia_scatter_arcsec": [
+   0.0167,
+   0.0181
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.179,
+  "tie_error_at_place_arcsec": 0.0078,
+  "pixel_scale_arcsec": 0.2637,
+  "place_pixel_xy_0based": [
+   97.6,
+   3765.6
+  ],
+  "star_fwhm_arcsec": 1.398,
+  "star_axis_ratio_median": 1.066,
+  "zeropoint_gaiaG": 29.31,
+  "mf_noise_flux": 68.28,
+  "limit_3p5_mag": 23.36,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 73.42,
+  "max_sn_within_1p2arcsec": 0.75,
+  "sources": [],
+  "note": "nothing at S/N >= 3.5 within 10 arcsec of the place",
+  "highest_true_peak_sn": 2.38
+ },
+ {
+  "id": "R42",
+  "name": "c4d_150829_014344_ori",
+  "chip": "ext 58 (N27)",
+  "kind": "noirlab raw",
+  "band": "r",
+  "place": [
+   340.76751,
+   6.32309
+  ],
+  "utc_mid": "2015-08-29T01:42:36.445",
+  "exptime_s": 30.0,
+  "time_how": "header MJD-OBS (UTC, TIMESYS=UTC) + EXPTIME/2; EXPTIME=30.0 s; DATE-OBS=2015-08-29T01:42:21.444852",
+  "reduction": "raw chip: overscan per row per amplifier, gain, no flat",
+  "header_wcs_offset_px": [
+   92.8,
+   18.41
+  ],
+  "gaia_n": 3,
+  "gaia_scatter_arcsec": [
+   0.0,
+   0.0
+  ],
+  "fit_order": 1,
+  "fit_radius_px": 5324,
+  "gaia_table_margin_deg": 0.183,
+  "tie_error_at_place_arcsec": 0.0,
+  "pixel_scale_arcsec": 0.2622,
+  "place_pixel_xy_0based": [
+   146.2,
+   3571.9
+  ],
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "sources": [],
+  "note": "nothing at S/N >= 3.5 within 10 arcsec of the place",
+  "highest_true_peak_sn": null,
+  "not_measurable": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid",
+  "accepted": false,
+  "reason": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid"
+ },
+ {
+  "id": "R43",
+  "name": "decam-562813-N10",
+  "chip": "N10",
+  "kind": "viewer",
+  "band": "z",
+  "place": [
+   341.86518,
+   7.35554
+  ],
+  "utc_mid": "2016-08-11T05:28:43.771",
+  "exptime_s": 120.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=120.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.14,
+   -0.09
+  ],
+  "gaia_n": 53,
+  "gaia_scatter_arcsec": [
+   0.0142,
+   0.0142
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.195,
+  "tie_error_at_place_arcsec": 0.0051,
+  "pixel_scale_arcsec": 0.2637,
+  "place_pixel_xy_0based": [
+   403.0,
+   3603.5
+  ],
+  "star_fwhm_arcsec": 1.828,
+  "star_axis_ratio_median": 1.043,
+  "zeropoint_gaiaG": 30.562,
+  "mf_noise_flux": 314.43,
+  "limit_3p5_mag": 22.96,
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "max_sn_within_10arcsec": 4.64,
+  "max_sn_within_1p2arcsec": 0.41,
+  "sources": [
+   {
+    "ra": 341.8657499,
+    "dec": 7.3547966,
+    "dist_from_place_arcsec": 3.36,
+    "sn": 4.64,
+    "x": 413.09,
+    "y": 3611.21,
+    "err_centroid_arcsec": [
+     0.255,
+     0.229
+    ],
+    "err_total_arcsec": [
+     0.255,
+     0.229
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 22.84,
+    "width_rel_stars": 0.33,
+    "axis_ratio": 10.4,
+    "accepted": false,
+    "reason": "S/N below 5"
+   }
+  ],
+  "highest_true_peak_sn": 4.64
+ },
+ {
+  "id": "R44",
+  "name": "c4d_150829_014247_ori",
+  "chip": "ext 59 (N28)",
+  "kind": "noirlab raw",
+  "band": "r",
+  "place": [
+   340.7714,
+   6.35301
+  ],
+  "utc_mid": "2015-08-29T01:41:39.241",
+  "exptime_s": 30.0,
+  "time_how": "header MJD-OBS (UTC, TIMESYS=UTC) + EXPTIME/2; EXPTIME=30.0 s; DATE-OBS=2015-08-29T01:41:24.241508",
+  "reduction": "raw chip: overscan per row per amplifier, gain, no flat",
+  "header_wcs_offset_px": [
+   95.06,
+   18.06
+  ],
+  "gaia_n": 3,
+  "gaia_scatter_arcsec": [
+   0.0,
+   0.0
+  ],
+  "fit_order": 1,
+  "fit_radius_px": 5324,
+  "gaia_table_margin_deg": 0.185,
+  "tie_error_at_place_arcsec": 0.0,
+  "pixel_scale_arcsec": 0.2628,
+  "place_pixel_xy_0based": [
+   -268.3,
+   2656.1
+  ],
+  "sources": [],
+  "note": "place is off the chip or within 30 px of the edge",
+  "highest_true_peak_sn": null,
+  "not_measurable": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip",
+  "accepted": false,
+  "reason": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip"
+ },
+ {
+  "id": "R45",
+  "name": "c4d_150829_014344_ori",
+  "chip": "ext 58 (N27)",
+  "kind": "noirlab raw",
+  "band": "r",
+  "place": [
+   340.78874,
+   6.34221
+  ],
+  "utc_mid": "2015-08-29T01:42:36.445",
+  "exptime_s": 30.0,
+  "time_how": "header MJD-OBS (UTC, TIMESYS=UTC) + EXPTIME/2; EXPTIME=30.0 s; DATE-OBS=2015-08-29T01:42:21.444852",
+  "reduction": "raw chip: overscan per row per amplifier, gain, no flat",
+  "header_wcs_offset_px": [
+   92.8,
+   18.41
+  ],
+  "gaia_n": 3,
+  "gaia_scatter_arcsec": [
+   0.0,
+   0.0
+  ],
+  "fit_order": 1,
+  "fit_radius_px": 5324,
+  "gaia_table_margin_deg": 0.185,
+  "tie_error_at_place_arcsec": 0.0,
+  "pixel_scale_arcsec": 0.2622,
+  "place_pixel_xy_0based": [
+   -117.2,
+   3860.6
+  ],
+  "sources": [],
+  "note": "place is off the chip or within 30 px of the edge",
+  "highest_true_peak_sn": null,
+  "not_measurable": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip",
+  "accepted": false,
+  "reason": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid; the region is also off this chip"
+ },
+ {
+  "id": "R46",
+  "name": "c4d_150829_014247_ori",
+  "chip": "ext 59 (N28)",
+  "kind": "noirlab raw",
+  "band": "r",
+  "place": [
+   340.76908,
+   6.32288
+  ],
+  "utc_mid": "2015-08-29T01:41:39.241",
+  "exptime_s": 30.0,
+  "time_how": "header MJD-OBS (UTC, TIMESYS=UTC) + EXPTIME/2; EXPTIME=30.0 s; DATE-OBS=2015-08-29T01:41:24.241508",
+  "reduction": "raw chip: overscan per row per amplifier, gain, no flat",
+  "header_wcs_offset_px": [
+   95.06,
+   18.06
+  ],
+  "gaia_n": 3,
+  "gaia_scatter_arcsec": [
+   0.0,
+   0.0
+  ],
+  "fit_order": 1,
+  "fit_radius_px": 5324,
+  "gaia_table_margin_deg": 0.184,
+  "tie_error_at_place_arcsec": 0.0,
+  "pixel_scale_arcsec": 0.2628,
+  "place_pixel_xy_0based": [
+   144.2,
+   2629.8
+  ],
+  "bad_pixel_fraction_within_10arcsec": 0.0,
+  "sources": [],
+  "note": "nothing at S/N >= 3.5 within 10 arcsec of the place",
+  "highest_true_peak_sn": null,
+  "not_measurable": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid",
+  "accepted": false,
+  "reason": "frame far out of focus: every star is a ring about 10 arcsec wide; the Gaia tie has 3 stars (15 needed), so no width, limit or place is valid"
+ },
+ {
+  "id": "R47",
+  "name": "decam-661967-N27",
+  "chip": "N27",
+  "kind": "viewer",
+  "band": "g",
+  "place": [
+   342.92054,
+   8.36073
+  ],
+  "utc_mid": "2017-07-25T06:58:48.466",
+  "exptime_s": 168.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=168.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   0.05,
+   -0.05
+  ],
+  "gaia_n": 40,
+  "gaia_scatter_arcsec": [
+   0.0177,
+   0.0236
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.172,
+  "tie_error_at_place_arcsec": 0.0088,
+  "pixel_scale_arcsec": 0.263,
+  "place_pixel_xy_0based": [
+   -140.3,
+   2223.8
+  ],
+  "sources": [],
+  "note": "place is off the chip or within 30 px of the edge",
+  "highest_true_peak_sn": null
+ },
+ {
+  "id": "R48",
+  "name": "decam-670328-N26",
+  "chip": "N26",
+  "kind": "viewer",
+  "band": "r",
+  "place": [
+   342.45241,
+   8.26957
+  ],
+  "utc_mid": "2017-08-22T04:01:55.276",
+  "exptime_s": 46.0,
+  "time_how": "primary header MJD-OBS (shutter open, UTC) + EXPTIME/2; EXPTIME=46.0 s",
+  "reduction": "community-pipeline image from viewer, as served",
+  "header_wcs_offset_px": [
+   -0.02,
+   0.02
+  ],
+  "gaia_n": 30,
+  "gaia_scatter_arcsec": [
+   0.0099,
+   0.0086
+  ],
+  "fit_order": 2,
+  "fit_radius_px": 1300,
+  "gaia_table_margin_deg": 0.193,
+  "tie_error_at_place_arcsec": 0.0046,
+  "pixel_scale_arcsec": 0.2629,
+  "place_pixel_xy_0based": [
+   17.1,
+   4064.1
+  ],
+  "star_fwhm_arcsec": 0.863,
+  "star_axis_ratio_median": 1.029,
+  "zeropoint_gaiaG": 29.059,
+  "mf_noise_flux": 32.83,
+  "limit_3p5_mag": 23.91,
+  "bad_pixel_fraction_within_10arcsec": 0.197,
+  "max_sn_within_10arcsec": 17.23,
+  "max_sn_within_1p2arcsec": 1.23,
+  "sources": [
+   {
+    "ra": 342.4525771,
+    "dec": 8.2694029,
+    "dist_from_place_arcsec": 0.85,
+    "sn": 17.23,
+    "x": 19.39,
+    "y": 4066.4,
+    "err_centroid_arcsec": [
+     0.041,
+     0.036
+    ],
+    "err_total_arcsec": [
+     0.042,
+     0.037
+    ],
+    "n_planted": 60,
+    "mag_gaiaG_scale": 22.18,
+    "width_rel_stars": 0.94,
+    "axis_ratio": 1.38,
+    "checks": {
+     "flagged_within_4px": 0,
+     "edge_px": 19.4
+    },
+    "other_nights": [
+     {
+      "name": "decam-669945-S28",
+      "band": "r",
+      "sec": 109.0,
+      "utc_mid": "2017-08-21T04:20:01",
+      "sn_1p0": 1.42,
+      "limit_3p5": 23.58,
+      "limit_5": 23.19,
+      "gaia_n": 77,
+      "fwhm": 1.698,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-660462-N25",
+      "band": "r",
+      "sec": 72.0,
+      "utc_mid": "2017-07-21T05:42:20",
+      "sn_1p0": 1.27,
+      "limit_3p5": 23.73,
+      "limit_5": 23.34,
+      "gaia_n": 33,
+      "fwhm": 1.175,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-661964-N26",
+      "band": "r",
+      "sec": 52.0,
+      "utc_mid": "2017-07-25T06:49:34",
+      "sn_1p0": 0.99,
+      "limit_3p5": 23.6,
+      "limit_5": 23.21,
+      "gaia_n": 48,
+      "fwhm": 1.246,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     },
+     {
+      "name": "decam-562820-S28",
+      "band": "g",
+      "sec": 175.0,
+      "utc_mid": "2016-08-11T05:43:50",
+      "sn_1p0": 2.29,
+      "limit_3p5": 23.26,
+      "limit_5": 22.87,
+      "gaia_n": 83,
+      "fwhm": 1.449,
+      "bad_1p0": 0,
+      "peaks_2arcsec": [],
+      "deep_enough": true
+     }
+    ],
+    "panstarrs_dr2_2arcsec": {
+     "stack": [],
+     "mean": []
+    },
+    "legacy_dr10_3arcsec": [],
+    "accepted": true,
+    "reason": "all rules hold"
+   }
+  ],
+  "region_fraction_on_chip": 0.73,
+  "bad_fraction": 0.42,
+  "highest_true_peak_sn": 17.23,
+  "note": "centre within 30 px of the chip corner; searched in a run from a point further in"
+ }
+]

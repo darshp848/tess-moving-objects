@@ -46,5 +46,21 @@
   "second": "second/measured.json",
   "program": null,
   "note": "second program: S/N 3.9 on another night 1.4 arcsec away"
+ },
+ {
+  "image": "decam-562820-N10",
+  "id": "R33",
+  "first": "first2.json",
+  "second": "second/measured2.json",
+  "program": "2014B-0404",
+  "note": "new night, place written before"
+ },
+ {
+  "image": "decam-661967-N27",
+  "id": "R35",
+  "first": "first2.json",
+  "second": "second/measured2.json",
+  "program": "2014B-0404",
+  "note": "fixed star 3.7 arcsec away; same night as 661964"
  }
 ]
