@@ -9,7 +9,7 @@ def load(no):
     for f in sorted(glob.glob(f'{S}cfht/{no}_*p.fits')):
         h = fits.open(f)
         if len(h) < 2: print(f, 'no chip'); continue
-        H = h[1].header; t = H['MJD-OBS'] + H['EXPTIME'] / 172800; out.append(dict(f=os.path.basename(f), t=t, zp=H['PHOT_C'] + 2.5 * np.log10(H['EXPTIME']), chips=[(x.name, x.data.astype('f4'), WCS(x.header), x.header) for x in h if x.data is not None and min(x.shape) > 60]))
+        H = h[1].header; t = H['MJD-OBS'] + H['EXPTIME'] / 172800; out.append(dict(f=os.path.basename(f), t=t, zp=H.get('PHOT_C', 27.1) + 2.5 * np.log10(H['EXPTIME']), chips=[(x.name, x.data.astype('f4'), WCS(x.header), x.header) for x in h if x.data is not None and min(x.shape) > 60]))
     return out
 def wh(im):
     q = []
@@ -26,7 +26,7 @@ def cat(im, plants=(), thr=1.5, back=None):
         b = sep.Background(d, mask=bad, bw=64, bh=64); e = b.rms(); D = np.where(bad, 0, d - b.back()); k = np.exp(-(xx**2 + yy**2) / 2 / s**2)[8:23, 8:23]; o = sep.extract(D.astype('f4'), thr, err=e, mask=bad, filter_kernel=k, minarea=5, deblend_cont=.003); wx, wy, _ = sep.winpos(D.astype('f4'), o['x'], o['y'], np.full(len(o), s)); r = 1. * im['fw']; fl, fe, _ = sep.sum_circle(D.astype('f4'), wx, wy, r, err=e, gain=H.get('GAIN', 1.6)); a, dd = w.all_pix2world(wx, wy, 0); fw = 2 * np.sqrt(np.log(2) * (o['a']**2 + o['b']**2)); c = 1 - np.exp(-r * r / 2 / s / s)
         ok = fl / fe > 5; out.append(np.c_[a, dd, im['zp'] - 2.5 * np.log10(np.maximum(fl, 1e-3) / c), fl / fe, fw / im['fw'], wx, wy, np.full(len(wx), ci)][ok])
     return np.concatenate(out)
-STAR = True; REF = lambda n: [1, 0] + list(range(2, n))
+STAR = False; REF = lambda n: [1, 0] + list(range(2, n))
 def tie(cats, off=None):
     """Bring every list onto the first: per chip a plane of offsets (the header WCS leaves 0.1 to 0.7 arcsec between dithered exposures)."""
     c = np.cos(np.radians(np.median(cats[0][:, 1]))); s_ = np.array([c, 1]) * 3600; z = cats[0][:, :2].mean(0) if off is None else off[0]; a = cats[0]; F = lambda q: np.c_[np.ones(len(q)), (q[:, :2] - z) * s_ / 100]
@@ -66,5 +66,5 @@ if __name__ == '__main__':
     for m in sorted(M, key=lambda m: m['rms'])[:15]: print('  ', m)
     rg = np.random.default_rng(3); st = np.hypot(*mv[-1])
     for dm in (0, .7):
-        k = rg.choice(4000, 40, replace=False); c = [cat(i, [(p[0][o], p[1][o], r + dm) for o in k], back=(off[0], None if j == 0 else off[j])) for j, (i, p) in enumerate(zip(I, P))]; tie(c, off); G, _ = movers(I, c, P, (r - 1.2, r + 1.7)); c0 = np.cos(np.radians(P[0][1][0])); hit = [any(np.hypot((g['ra'] - P[0][0][o]) * c0, g['dec'] - P[0][1][o]) * 3600 < .6 for g in G) for o in k]; res['planted_%.1f' % (r + dm)] = float(np.mean(hit)); print('planted r %.2f: found %d of %d (off the chips count as missed), chains in all %d' % (r + dm, sum(hit), len(k), len(G)), flush=True)
+        k = rg.choice(4000, 100, replace=False); c = [cat(i, [(p[0][o], p[1][o], r + dm) for o in k], back=(off[0], None if j == 0 else off[j])) for j, (i, p) in enumerate(zip(I, P))]; tie(c, off); G, _ = movers(I, c, P, (r - 1.2, r + 1.7)); c0 = np.cos(np.radians(P[0][1][0])); hit = [any(np.hypot((g['ra'] - P[0][0][o]) * c0, g['dec'] - P[0][1][o]) * 3600 < .6 for g in G) for o in k]; res['planted_%.1f' % (r + dm)] = float(np.mean(hit)); print('planted r %.2f: found %d of %d (off the chips count as missed), chains in all %d' % (r + dm, sum(hit), len(k), len(G)), flush=True)
     json.dump(res, open(f'{S}res/cfht_{no}.json', 'w'), default=float)
