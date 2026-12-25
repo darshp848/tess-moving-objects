@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 03:47 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 03:52 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -57,6 +57,10 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C75 in S106 1-2**: best S/N 5.6, limit 9.2, no planted copy over the limit. It says nothing about C75 (149,900 orbits).
 
 **Not reloaded, for lack of time:** C7 C9 C12 C13 C17 C18 C25 C28 C34 C36 C37 C47 C48 C49 C50 C53 C54 C55 C56 C63 C66 C69 C73 C76 C77 C78 C79 C80.
+
+**C35 in S85 1-1** (box pushed before loading): not seen, S/N 2.5, 27% of moved bundles as high. The noise is high there: of 30 copies of the expected V 22.6 only one reached S/N 5 and eight were as low as this. The miss says little. In S58 no listed asteroid comes within 3 pixels of the path; copies of V 22.4 reached S/N 5 in 25 of 30 cases.
+
+**C42**: S/N 0.8 on the reload, 95% of copies over 7.7: F4, false.
 
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
@@ -119,6 +123,7 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 | C25 | S45 2-2 | 5 x 1.5 | 1.00 | 4.8 | 0.002 | 22.86: 2/30 | 23.36: 1/30 | 28/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C28 | S8 2-4 | 713 x 145.2 | 0.96 | 47.9 | 0.003 | 20.79: 2/30 | 21.29: 0/30 | 30/30 | 2 of 2 | passes the written rule |
 | C35 | S58 1-2 | 7 x 1.4 | 1.00 | 10.3 | 0.002 | 22.44: 25/30 | 22.94: 3/30 | 30/30 | 0 of 0 | passes the written rule |
+| C35 | S85 1-1 | 16 x 2.3 | 1.00 | 2.5 | 0.273 | 22.59: 1/30 | 23.09: 0/30 | 8/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C56 | S30 1-1 | 428 x 24.7 | 1.00 | 5.0 | 0.073 | 22.69: 0/30 | 23.19: 0/30 | 26/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C76 | S107 1-3 | 0 x 0.0 | 1.00 | 6.3 | 0.002 | 22.58: 16/30 | 23.08: 4/30 | 26/30 | 0 of 0 | passes the written rule |
 | C76 | S1 1-3 | 0 x 0.0 | 1.00 | 5.9 | 0.002 | 22.55: 10/30 | 23.05: 1/30 | 27/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |

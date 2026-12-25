@@ -53,3 +53,7 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C75 in S106 1-2**: best S/N 5.6, limit 9.2, no planted copy over the limit. It says nothing about C75 (149,900 orbits).
 
 **Not reloaded, for lack of time:** C7 C9 C12 C13 C17 C18 C25 C28 C34 C36 C37 C47 C48 C49 C50 C53 C54 C55 C56 C63 C66 C69 C73 C76 C77 C78 C79 C80.
+
+**C35 in S85 1-1** (box pushed before loading): not seen, S/N 2.5, 27% of moved bundles as high. The noise is high there: of 30 copies of the expected V 22.6 only one reached S/N 5 and eight were as low as this. The miss says little. In S58 no listed asteroid comes within 3 pixels of the path; copies of V 22.4 reached S/N 5 in 25 of 30 cases.
+
+**C42**: S/N 0.8 on the reload, 95% of copies over 7.7: F4, false.
