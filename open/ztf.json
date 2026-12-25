@@ -9467,6 +9467,26 @@
    ]
   }
  },
+ "C50s2_halves": {
+  "name": "C50s2",
+  "images": 60,
+  "nights": 27,
+  "sn": 6.56,
+  "copies": 224,
+  "copies_max": 4.37,
+  "copies_median": 2.6,
+  "p": 0.0044,
+  "r_mag": 22.55,
+  "expected_sn": 7.3,
+  "spread_1s": 2.5,
+  "highest_single": [
+   3.2,
+   2.6,
+   2.4,
+   2.3
+  ],
+  "halves": null
+ },
  "C35s1_halves": {
   "name": "C35s1",
   "images": 50,
@@ -9743,6 +9763,26 @@
     2.7
    ]
   ]
+ },
+ "C54s1_halves": {
+  "name": "C54s1",
+  "images": 12,
+  "nights": 9,
+  "sn": 2.13,
+  "copies": 224,
+  "copies_max": 3.78,
+  "copies_median": 1.32,
+  "p": 0.1067,
+  "r_mag": 22.1,
+  "expected_sn": 1.8,
+  "spread_1s": 1.6,
+  "highest_single": [
+   2.0,
+   1.4,
+   1.1,
+   1.0
+  ],
+  "halves": null
  },
  "C35s2_halves": {
   "name": "C35s2",
