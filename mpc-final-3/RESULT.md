@@ -59,10 +59,12 @@
 - **Not independent:** both measuring sessions, this one and its reviewer are Claude models. The places were searched near a predicted place; `second-2` did not know which of its places were real.
 
 **Reviewer** (Fable model, own orbit program, saw files and code but not my numbers; `review.md`):
+- **Verdict: PASS for TMOA19, TMOA32 and TMOA24** by the rules it checked, and it would send all three.
+- **Own fits:** chi-square 13.5 for 22, 10.9 for 26 and 46.5 for 54, the same as here. The added positions lie within 0.51, 0.25 and 2.24 combined errors of the old orbit. Its elements are for other dates, so they are not digit by digit the same.
+- **Largest shift of a group:** 0.57, 2.2 and 0.23 arcsec, the same as here. It did this and the left-out nights only in the linear form, without real refits.
 - **File check:** no error in any of the ten lines; every line counts by the rule; the comments are true.
-- **Own fits:** TMOA19 chi-square 13.5 for 22, TMOA32 10.9 for 26, as here; the added positions lie within 0.51 and 0.25 combined errors of the old orbit. It would send both.
-- **Not finished in its first report:** its fit of TMOA24, the left-out nights and the group rule. It is working on them; the outcome follows here.
 - **Its remarks on my programs:** `part2.py` does not test the clause about doubts (I did that by reading), and `shift10.py` would count a refit that did not converge as a rise. The control answers the second: after a shift at the 3-sigma limit chi-square rises by 9 on average of both directions, in every group, as it should.
+- **Not checked by it:** known objects, the flags of `splits.py`, the range of orbits. I gave it station places written from memory that differ by some km from those in `splits.py`; the effect is under 0.001 arcsec.
 
 ## Part 1
 
