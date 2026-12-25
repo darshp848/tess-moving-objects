@@ -1,5 +1,6 @@
 """Position screen of RULES.md: our place at the time of every published tracklet.  screen_pos.py ORBITS.json OUT.json COPIES LIST.npz...
-S = 3 x long axis of the 1-sigma error. Kept: within 30" + 5 S, and motion (spans over 0.02 d) within 20% or 3"/h. Copies: the whole path moved by 0.2 to 3 deg."""
+S = 3 x long axis of the 1-sigma error. Kept: within 30" + 5 S, and motion (spans over 0.02 d) within 20% or 3"/h. Copies: the whole path moved by 0.2 to 3 deg.
+Note: an orbit epoch must lie on the whole-day grid of core.py, as those of ours.py do; other epochs are moved in a straight line, which is not exact (see known/KNOWN-1.md)."""
 import sys, json, numpy as np, core
 from numba import njit, prange
 T0, T1 = 2433300.5, 2462500.5; DAYS = np.arange(T0, T1 + 1, 2.)

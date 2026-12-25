@@ -40,7 +40,7 @@ Every line was compared exactly, without a coarse filter. Satellite lines use th
 
 **Known answers.** From the ground orbits of A6 and A7 the screen finds C1M76NP (0.0 arcsec from the place of A6), C1M26YP and LA10352 (0.6 arcsec from A7).
 
-Against the first program: the same names for A14 and A11, plus one more each (2015 FY34L is written K15F34L in the file; K09WA6H). Both have parts of a night spanning under 0.02 day, where the rule asks for no motion test. Probably the nights were grouped differently; this was not traced in the other program. Both are DIFFERENT.
+Against the first program: the same names for A14 and A11, plus one more each (K15F34L for A14, K09WA6H for A11, names as packed in the file). Both have parts of a night spanning under 0.02 day, where the rule asks for no motion test. Probably the nights were grouped differently; this was not traced in the other program. Both are DIFFERENT.
 
 ## 3. Pairs
 **The 12 undecided pairs of A11: all DIFFERENT.** For each, their published orbit was fitted again to up to 150 of their own positions. The result was then compared with our seven positions of A11 at our dates.
@@ -54,7 +54,7 @@ Against the first program: the same names for A14 and A11, plus one more each (2
 | K02TG9D | 0.23 | 118 | 37 / 1 / 31 | 9e12 |
 | K04T14K | 0.64 | 115 | 17 / 3 / 10 | 1e12 |
 | K13TG0J | 0.22 | 100 | 19 / 1 / 18 | 2e13 |
-| K16P67U | see `pA11u.json` | 85 | see `pA11u.json` | 1e13 |
+| K16P67U | 0.31 | 85 | 23 / 1 / 22 | 1e13 |
 | K16U09O | 0.28 | 119 | 21 / 1 / 15 | 3e12 |
 | K18PE4B | 0.26 | 45 | 12 / 1 / 9 | 5e12 |
 | K20BB5B | 0.29 | 56 | 11 / 1 / 7 | 3e12 |
@@ -84,7 +84,9 @@ Many of these joint fits did not converge: no orbit goes near both sets. The ver
 
 A good fit has a total chi2 near 50 (A14) or 20 (A11). The errors would have to be about 20 times larger or more.
 
-**Designated single nights with no orbit in the orbit file** (13 objects of 1982 to 1990, one or two positions each) and all comet tracklets: total chi2 at least 2e5 with A11. By the wording of the rule, fewer than 3 positions means NOT DECIDED. The numbers say DIFFERENT: rms of theirs at least 883 arcsec. Most also have a listed magnitude of 15.8 to 17.5, several magnitudes brighter than A11.
+**Designated single nights with no orbit in the orbit file** (15 objects of 1982 to 1990, one or two positions each) and all comet tracklets: total chi2 at least 2e5 with A11. By the wording of the rule, fewer than 3 positions means NOT DECIDED. The numbers say DIFFERENT: their places are missed by at least 883 arcsec in the best joint fit. Twelve of the 15 also have a listed magnitude of 15.8 to 17.5, several magnitudes brighter than A11.
+
+**The other designated objects with an orbit** (10 for A14, the remaining ones of A11): all DIFFERENT. Their own orbits miss our places at our dates by at least 12 degrees. The closest call on one night alone is 2022 UA6 with A11: total chi2 225, their three positions missed by 3.9 arcsec where a straight line misses by 0.01; it moves 390 arcsec per hour and ours 3. For A14 it is 2025 YO6: total chi2 5e3.
 
 ## 4. What the first screen could have missed
 - **The error region of A14 is too small in `RULES.md`.** With 0.1 arcsec shared per night and station, the 1-sigma long axis of A14 grows by 5 to 8 times, not 3 (2000: 84 to 591 arcsec; 2026: 117 to 537). The limit of 30 arcsec + 5 S is then only about 2 sigma. For A11 the factor is 3, as assumed.
@@ -93,7 +95,7 @@ A good fit has a total chi2 near 50 (A14) or 20 (A11). The errors would have to 
 - **Test of the ellipse:** orbits of A2, A24, A27, A5 and A1 from a part of their positions predict the rest inside 1 sigma, at distances of up to 761 arcsec.
 - **In place but failing only the motion limit:** none for eight objects. A14 17 and A11 75 tracklets; the slowest moves 5.4 arcsec per hour (ours 2.2): 2016 EU40, a main-belt asteroid with six oppositions. It is outside the thin ellipse.
 - **Within 5 arcmin with similar slow motion:** none for A19, A24, A27, A32, A2, A5, A13, A1. What lies within 5 arcmin moves like the main belt.
-- **Wrong times** (one day, half a day, one hour): none. Known answer: our own positions with dates moved by one day were all found again (296 of 296).
+- **Wrong times** (one day, half a day, one hour): none. Known answer: our own positions with dates moved by one day were all found again (288 of 288).
 
 ## Not checked
 - The screen by orbits (list 1 of the rules, JPL and Giorgi S1) was not repeated. Numbered objects were compared through no list here.

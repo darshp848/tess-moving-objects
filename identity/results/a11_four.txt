@@ -1,0 +1,6 @@
+orbits read 1635114 | distant 26177 | others with an arc in days or U 6 to 9 210783
+comet orbits 5667
+(76812) 2000 QQ84 [20.4, 130.2] deg from A11 in 2014 and 2018
+(618433) 2000 QT258 [26.2, 129.9] deg from A11 in 2014 and 2018
+(731916) 2013 TR74 [29.9, 118.8] deg from A11 in 2014 and 2018
+2015 XF510 [15.5, 118.8] deg from A11 in 2014 and 2018

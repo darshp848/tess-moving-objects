@@ -1,0 +1,1566 @@
+{
+ "note": "Known answers, item 1 of identity/RULES.md. AI work, not checked by an astronomer. Nothing was sent to anyone.",
+ "time": "2026-12-25 00:16 to 00:52 UTC",
+ "joint": {
+  "K1 2026 ES136": {
+   "expected": {
+    "verdict": "SAME",
+    "n": 14,
+    "rms_alone": 0.038904109850570176,
+    "rms_joint": 0.03971253902131048,
+    "tess_max": 3.371625870130082,
+    "chi2": 0.9259794460248949,
+    "copies_pass": 157,
+    "copies_as_good": 0
+   },
+   "got": {
+    "verdict": "SAME",
+    "n": 14,
+    "rms_alone": 0.038904109850570176,
+    "rms_joint": 0.03971253985046247,
+    "tess_max": 3.3716270095961036,
+    "chi2": 0.9259798599138966,
+    "copies_pass": 157,
+    "copies_as_good": 0
+   },
+   "got_after_repair": {
+    "verdict": "SAME",
+    "n": 14,
+    "rms_alone": 0.038904109850570176,
+    "rms_joint": 0.03971253985046247,
+    "tess_max": 3.3716270095961036,
+    "chi2": 0.9259798599138966,
+    "copies_pass": 157,
+    "copies_as_good": 0
+   },
+   "elements": {
+    "a": 53.1225,
+    "e": 0.2745,
+    "i": 21.3002,
+    "node": 172.2362,
+    "q": 38.5382,
+    "r": 38.5742
+   }
+  },
+  "K2 2026 EH139": {
+   "expected": {
+    "verdict": "SAME",
+    "n": 34,
+    "rms_alone": 0.11103337453311841,
+    "rms_joint": 0.11243776987138589,
+    "tess_max": 9.9904467313982,
+    "chi2": 12.22095968648828,
+    "copies_pass": 44,
+    "copies_as_good": 0
+   },
+   "got": {
+    "verdict": "SAME",
+    "n": 34,
+    "rms_alone": 0.11103337453311841,
+    "rms_joint": 0.1124377701716237,
+    "tess_max": 9.99044578045083,
+    "chi2": 12.220960021250548,
+    "copies_pass": 44,
+    "copies_as_good": 0
+   },
+   "got_after_repair": {
+    "verdict": "SAME",
+    "n": 34,
+    "rms_alone": 0.11103337453311841,
+    "rms_joint": 0.1124377701716237,
+    "tess_max": 9.99044578045083,
+    "chi2": 12.220960021250548,
+    "copies_pass": 44,
+    "copies_as_good": 0
+   },
+   "elements": {
+    "a": 64.1045,
+    "e": 0.7093,
+    "i": 11.7258,
+    "node": 216.268,
+    "q": 18.6357,
+    "r": 23.3265
+   }
+  },
+  "K3 2025 NA550": {
+   "expected": {
+    "verdict": "NOT DECIDED",
+    "n": 13,
+    "rms_alone": 0.035581498211938734,
+    "rms_joint": 0.06438211185592958,
+    "tess_max": 9.084608733323636,
+    "chi2": 7.570153918733044,
+    "copies_pass": 33,
+    "copies_as_good": 22
+   },
+   "got": {
+    "verdict": "NOT DECIDED",
+    "n": 13,
+    "rms_alone": 0.035581498211938734,
+    "rms_joint": 0.06438211322474985,
+    "tess_max": 9.084608117277531,
+    "chi2": 7.57015344075265,
+    "copies_pass": 33,
+    "copies_as_good": 22
+   },
+   "got_after_repair": {
+    "verdict": "NOT DECIDED",
+    "n": 13,
+    "rms_alone": 0.035581498211938734,
+    "rms_joint": 0.06438211322474985,
+    "tess_max": 9.084608117277531,
+    "chi2": 7.57015344075265,
+    "copies_pass": 33,
+    "copies_as_good": 22
+   },
+   "elements": {
+    "a": 41.8699,
+    "e": 0.0364,
+    "i": 18.3019,
+    "node": 354.2225,
+    "q": 40.3452,
+    "r": 40.4049
+   }
+  },
+  "K4 2026 ER137": {
+   "expected": {
+    "verdict": "NOT DECIDED",
+    "n": 32,
+    "rms_alone": 0.04330938970318285,
+    "rms_joint": 0.04626248206463233,
+    "tess_max": 10.895409939870095,
+    "chi2": 10.013904747702002,
+    "copies_pass": 110,
+    "copies_as_good": 22
+   },
+   "got": {
+    "verdict": "NOT DECIDED",
+    "n": 32,
+    "rms_alone": 0.04330938970318285,
+    "rms_joint": 0.04626248251248235,
+    "tess_max": 10.89540881735928,
+    "chi2": 10.013903813082113,
+    "copies_pass": 110,
+    "copies_as_good": 22
+   },
+   "got_after_repair": {
+    "verdict": "NOT DECIDED",
+    "n": 32,
+    "rms_alone": 0.04330938970318285,
+    "rms_joint": 0.04626248251248235,
+    "tess_max": 10.89540881735928,
+    "chi2": 10.013903813082113,
+    "copies_pass": 110,
+    "copies_as_good": 22
+   },
+   "elements": {
+    "a": 56.9555,
+    "e": 0.3516,
+    "i": 16.9474,
+    "node": 298.6554,
+    "q": 36.9309,
+    "r": 36.9511
+   }
+  },
+  "L10 2026 GV20": {
+   "expected": {
+    "verdict": "SAME",
+    "n": 8,
+    "rms_alone": 0.05373793194752492,
+    "rms_joint": 0.0794132338157858,
+    "tess_max": 18.724453911084222,
+    "chi2": 33.146749645042824,
+    "copies_pass": 3,
+    "copies_as_good": 0
+   },
+   "got": {
+    "verdict": "SAME",
+    "n": 8,
+    "rms_alone": 0.05373793194752492,
+    "rms_joint": 0.07941485917902748,
+    "tess_max": 18.72444485281457,
+    "chi2": 33.14675143445989,
+    "copies_pass": 3,
+    "copies_as_good": 0
+   },
+   "got_after_repair": {
+    "verdict": "SAME",
+    "n": 8,
+    "rms_alone": 0.05373793194752492,
+    "rms_joint": 0.07941485917902748,
+    "tess_max": 18.72444485281457,
+    "chi2": 33.14675143445989,
+    "copies_pass": 3,
+    "copies_as_good": 0
+   },
+   "elements": {
+    "a": 47.9963,
+    "e": 0.3356,
+    "i": 10.4867,
+    "node": 196.4079,
+    "q": 31.8869,
+    "r": 32.0286
+   }
+  },
+  "L21 2026 DB72": {
+   "expected": {
+    "verdict": "SAME",
+    "n": 17,
+    "rms_alone": 0.10321313810384271,
+    "rms_joint": 0.10912388411213858,
+    "tess_max": 15.892963384692534,
+    "chi2": 34.11615236804718,
+    "copies_pass": 0,
+    "copies_as_good": 0
+   },
+   "got": {
+    "verdict": "SAME",
+    "n": 17,
+    "rms_alone": 0.10321313810384271,
+    "rms_joint": 0.10912388498637529,
+    "tess_max": 15.892962644301248,
+    "chi2": 34.11615522118995,
+    "copies_pass": 0,
+    "copies_as_good": 0
+   },
+   "got_after_repair": {
+    "verdict": "SAME",
+    "n": 17,
+    "rms_alone": 0.10321313810384271,
+    "rms_joint": 0.10912388498637529,
+    "tess_max": 15.892962644301248,
+    "chi2": 34.11615522118995,
+    "copies_pass": 0,
+    "copies_as_good": 0
+   },
+   "elements": {
+    "a": 40.3079,
+    "e": 0.0512,
+    "i": 18.6072,
+    "node": 242.8836,
+    "q": 38.2428,
+    "r": 38.3006
+   }
+  }
+ },
+ "tracklets": {
+  "expected": {
+   "A6:ground": [
+    {
+     "key": "C1M76NPV00",
+     "t": 2461028.973068,
+     "date": "2025-12-19T11:21",
+     "n": 4,
+     "dt_h": 0.4,
+     "d": 24.8,
+     "gap": 0.0,
+     "dv": 0.25,
+     "v": 3.32,
+     "mag": 22.06,
+     "pos": [
+      152.4365,
+      19.346
+     ],
+     "rms_alone": 0.06,
+     "rms": 0.07,
+     "tess_max": 11.7,
+     "conv": true,
+     "passes": true,
+     "el": {
+      "a": 20.12,
+      "e": 0.344,
+      "i": 18.957,
+      "node": 122.277,
+      "q": 13.201,
+      "r": 13.896
+     }
+    }
+   ],
+   "A7:ground": [
+    {
+     "key": "C1M26YPV00",
+     "t": 2461057.8187805,
+     "date": "2026-01-17T07:39",
+     "n": 4,
+     "dt_h": 0.4,
+     "d": 1.0,
+     "gap": 0.0,
+     "dv": 0.48,
+     "v": 6.42,
+     "mag": 21.51,
+     "pos": [
+      101.0077,
+      35.6189
+     ],
+     "rms_alone": 0.08,
+     "rms": 0.09,
+     "tess_max": 10.0,
+     "conv": true,
+     "passes": true,
+     "el": {
+      "a": 28.003,
+      "e": 0.364,
+      "i": 31.467,
+      "node": 300.222,
+      "q": 17.807,
+      "r": 19.15
+     }
+    },
+    {
+     "key": "LA10352G37",
+     "t": 2461030.985495,
+     "date": "2025-12-21T11:39",
+     "n": 3,
+     "dt_h": 1.67,
+     "d": 0.9,
+     "gap": 0.0,
+     "dv": 0.09,
+     "v": 6.47,
+     "mag": 21.4,
+     "pos": [
+      102.4556,
+      35.7355
+     ],
+     "rms_alone": 0.01,
+     "rms": 0.03,
+     "tess_max": 11.4,
+     "conv": true,
+     "passes": true,
+     "el": {
+      "a": 27.878,
+      "e": 0.362,
+      "i": 31.465,
+      "node": 300.224,
+      "q": 17.784,
+      "r": 19.136
+     }
+    }
+   ],
+   "A12:cloud": [
+    {
+     "key": "GG718G Q62",
+     "t": 2457951.10821,
+     "date": "2017-07-16T14:35",
+     "n": 3,
+     "dt_h": 0.69,
+     "d": 564.6,
+     "gap": 1179.1,
+     "dv": 1.92,
+     "v": 15.41,
+     "mag": 20.4,
+     "pos": [
+      297.221,
+      -22.236
+     ],
+     "rms_alone": 0.19,
+     "rms": 0.48,
+     "tess_max": 17.2,
+     "conv": true,
+     "passes": false,
+     "el": {
+      "a": 20.186,
+      "e": 0.685,
+      "i": 24.869,
+      "node": 112.829,
+      "q": 6.361,
+      "r": 6.575
+     }
+    },
+    {
+     "key": "P10BVsfF51",
+     "t": 2457959.93873,
+     "date": "2017-07-25T10:31",
+     "n": 3,
+     "dt_h": 0.86,
+     "d": 500.1,
+     "gap": 1145.6,
+     "dv": 0.18,
+     "v": 15.87,
+     "mag": 21.6,
+     "pos": [
+      300.3852,
+      -21.4042
+     ],
+     "rms_alone": 0.06,
+     "rms": 0.07,
+     "tess_max": 18.7,
+     "conv": true,
+     "passes": true,
+     "el": {
+      "a": 20.174,
+      "e": 0.681,
+      "i": 28.559,
+      "node": 117.409,
+      "q": 6.444,
+      "r": 7.069
+     }
+    },
+    {
+     "key": "P10COugF51",
+     "t": 2457989.88096,
+     "date": "2017-08-24T09:08",
+     "n": 3,
+     "dt_h": 0.54,
+     "d": 608.0,
+     "gap": 1003.2,
+     "dv": 2.32,
+     "v": 13.09,
+     "mag": 21.6,
+     "pos": [
+      302.8617,
+      -21.0515
+     ],
+     "rms_alone": 0.13,
+     "rms": 0.34,
+     "tess_max": 34.6,
+     "conv": true,
+     "passes": false,
+     "el": {
+      "a": 39.204,
+      "e": 0.849,
+      "i": 35.625,
+      "node": 123.67,
+      "q": 5.907,
+      "r": 7.835
+     }
+    },
+    {
+     "key": "P10DbhAF51",
+     "t": 2458011.8302450003,
+     "date": "2017-09-15T07:55",
+     "n": 3,
+     "dt_h": 0.53,
+     "d": 600.8,
+     "gap": 865.9,
+     "dv": 2.93,
+     "v": 9.33,
+     "mag": 22.0,
+     "pos": [
+      318.2835,
+      -22.4821
+     ],
+     "rms_alone": 0.1,
+     "rms": 0.43,
+     "tess_max": 45.5,
+     "conv": true,
+     "passes": false,
+     "el": {
+      "a": 36.523,
+      "e": 0.848,
+      "i": 53.928,
+      "node": 133.112,
+      "q": 5.541,
+      "r": 9.353
+     }
+    },
+    {
+     "key": "P10IKokF51",
+     "t": 2458337.96675,
+     "date": "2018-08-07T11:12",
+     "n": 4,
+     "dt_h": 0.82,
+     "d": 1.2,
+     "gap": 2.1,
+     "dv": 0.15,
+     "v": 14.65,
+     "mag": 21.9,
+     "pos": [
+      332.5248,
+      -27.8103
+     ],
+     "rms_alone": 0.1,
+     "rms": 0.12,
+     "tess_max": 13.2,
+     "conv": true,
+     "passes": true,
+     "el": {
+      "a": 14.748,
+      "e": 0.524,
+      "i": 28.988,
+      "node": 117.855,
+      "q": 7.025,
+      "r": 7.152
+     }
+    },
+    {
+     "key": "P10Qh2NF51",
+     "t": 2458700.058175,
+     "date": "2019-08-04T13:23",
+     "n": 2,
+     "dt_h": 0.25,
+     "d": 959.5,
+     "gap": 1087.5,
+     "dv": 1.24,
+     "v": 9.88,
+     "mag": 21.9,
+     "pos": [
+      6.2309,
+      -21.7555
+     ],
+     "rms_alone": 0.0,
+     "rms": 0.13,
+     "tess_max": 26.6,
+     "conv": true,
+     "passes": false,
+     "el": {
+      "a": 24.069,
+      "e": 0.748,
+      "i": 22.552,
+      "node": 109.212,
+      "q": 6.06,
+      "r": 6.206
+     }
+    }
+   ]
+  },
+  "first_run_ground_orbits_old_epoch_step": "A6 to C1M76NP 24.8 arcsec",
+  "after_repair": {
+   "A2:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A3:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A4:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A5:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A6:ground": {
+    "real": [
+     {
+      "key": "C1M76NPV00",
+      "t": 2461028.973068,
+      "date": "2025-12-19T11:21",
+      "n": 4,
+      "dt_h": 0.4,
+      "d": 0.2,
+      "gap": 0.0,
+      "dv": 0.25,
+      "v": 3.32,
+      "mag": 22.06,
+      "pos": [
+       152.4365,
+       19.346
+      ],
+      "rms_alone": 0.06,
+      "rms": 0.07,
+      "tess_max": 11.7,
+      "conv": true,
+      "passes": true,
+      "el": {
+       "a": 20.12,
+       "e": 0.344,
+       "i": 18.957,
+       "node": 122.277,
+       "q": 13.201,
+       "r": 13.896
+      }
+     }
+    ],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A7:ground": {
+    "real": [
+     {
+      "key": "C1M26YPV00",
+      "t": 2461057.8187805,
+      "date": "2026-01-17T07:39",
+      "n": 4,
+      "dt_h": 0.4,
+      "d": 1.0,
+      "gap": 0.0,
+      "dv": 0.48,
+      "v": 6.42,
+      "mag": 21.51,
+      "pos": [
+       101.0077,
+       35.6189
+      ],
+      "rms_alone": 0.08,
+      "rms": 0.09,
+      "tess_max": 10.0,
+      "conv": true,
+      "passes": true,
+      "el": {
+       "a": 28.003,
+       "e": 0.364,
+       "i": 31.467,
+       "node": 300.222,
+       "q": 17.807,
+       "r": 19.15
+      }
+     },
+     {
+      "key": "LA10352G37",
+      "t": 2461030.985495,
+      "date": "2025-12-21T11:39",
+      "n": 3,
+      "dt_h": 1.67,
+      "d": 0.8,
+      "gap": 0.0,
+      "dv": 0.09,
+      "v": 6.47,
+      "mag": 21.4,
+      "pos": [
+       102.4556,
+       35.7355
+      ],
+      "rms_alone": 0.01,
+      "rms": 0.03,
+      "tess_max": 11.4,
+      "conv": true,
+      "passes": true,
+      "el": {
+       "a": 27.878,
+       "e": 0.362,
+       "i": 31.465,
+       "node": 300.224,
+       "q": 17.784,
+       "r": 19.136
+      }
+     }
+    ],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A8:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A9:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A10:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   },
+   "A11:ground": {
+    "real": [],
+    "moved_leads": 0,
+    "moved_pass": 0
+   }
+  },
+  "A6_tess_only": {
+   "A6:cloud": {
+    "real": [
+     {
+      "key": "C1M76NPV00",
+      "t": 2461028.973068,
+      "date": "2025-12-19T11:21",
+      "n": 4,
+      "dt_h": 0.4,
+      "d": 14.9,
+      "gap": 41.2,
+      "dv": 0.24,
+      "v": 3.33,
+      "mag": 22.06,
+      "pos": [
+       152.4365,
+       19.346
+      ],
+      "rms_alone": 0.06,
+      "rms": 0.07,
+      "tess_max": 11.7,
+      "conv": true,
+      "passes": true,
+      "el": {
+       "a": 20.12,
+       "e": 0.344,
+       "i": 18.957,
+       "node": 122.277,
+       "q": 13.201,
+       "r": 13.896
+      }
+     }
+    ],
+    "moved_leads": 0,
+    "moved_pass": 0
+   }
+  },
+  "A7_tess_only": {
+   "A7:cloud": {
+    "real": [
+     {
+      "key": "C1M26YPV00",
+      "t": 2461057.8187805,
+      "date": "2026-01-17T07:39",
+      "n": 4,
+      "dt_h": 0.4,
+      "d": 0.5,
+      "gap": 10.2,
+      "dv": 0.47,
+      "v": 6.42,
+      "mag": 21.51,
+      "pos": [
+       101.0077,
+       35.6189
+      ],
+      "rms_alone": 0.08,
+      "rms": 0.09,
+      "tess_max": 10.0,
+      "conv": true,
+      "passes": true,
+      "el": {
+       "a": 28.003,
+       "e": 0.364,
+       "i": 31.467,
+       "node": 300.222,
+       "q": 17.807,
+       "r": 19.15
+      }
+     },
+     {
+      "key": "LA10352G37",
+      "t": 2461030.985495,
+      "date": "2025-12-21T11:39",
+      "n": 3,
+      "dt_h": 1.67,
+      "d": 0.7,
+      "gap": 8.7,
+      "dv": 0.1,
+      "v": 6.46,
+      "mag": 21.4,
+      "pos": [
+       102.4556,
+       35.7355
+      ],
+      "rms_alone": 0.01,
+      "rms": 0.03,
+      "tess_max": 11.4,
+      "conv": true,
+      "passes": true,
+      "el": {
+       "a": 27.878,
+       "e": 0.362,
+       "i": 31.465,
+       "node": 300.224,
+       "q": 17.784,
+       "r": 19.136
+      }
+     }
+    ],
+    "moved_leads": 0,
+    "moved_pass": 0
+   }
+  },
+  "A12_without_shifted_copies": [
+   {
+    "key": "GG718G Q62",
+    "t": 2457951.10821,
+    "date": "2017-07-16T14:35",
+    "n": 3,
+    "dt_h": 0.69,
+    "d": 564.6,
+    "gap": 1179.1,
+    "dv": 1.92,
+    "v": 15.41,
+    "mag": 20.4,
+    "pos": [
+     297.221,
+     -22.236
+    ],
+    "rms_alone": 0.19,
+    "rms": 0.48,
+    "tess_max": 17.2,
+    "conv": true,
+    "passes": false,
+    "el": {
+     "a": 20.186,
+     "e": 0.685,
+     "i": 24.869,
+     "node": 112.829,
+     "q": 6.361,
+     "r": 6.575
+    }
+   },
+   {
+    "key": "P10BVsfF51",
+    "t": 2457959.93873,
+    "date": "2017-07-25T10:31",
+    "n": 3,
+    "dt_h": 0.86,
+    "d": 500.1,
+    "gap": 1145.6,
+    "dv": 0.18,
+    "v": 15.87,
+    "mag": 21.6,
+    "pos": [
+     300.3852,
+     -21.4042
+    ],
+    "rms_alone": 0.06,
+    "rms": 0.07,
+    "tess_max": 18.7,
+    "conv": true,
+    "passes": true,
+    "el": {
+     "a": 20.174,
+     "e": 0.681,
+     "i": 28.559,
+     "node": 117.409,
+     "q": 6.444,
+     "r": 7.069
+    }
+   },
+   {
+    "key": "P10COugF51",
+    "t": 2457989.88096,
+    "date": "2017-08-24T09:08",
+    "n": 3,
+    "dt_h": 0.54,
+    "d": 608.0,
+    "gap": 1003.2,
+    "dv": 2.32,
+    "v": 13.09,
+    "mag": 21.6,
+    "pos": [
+     302.8617,
+     -21.0515
+    ],
+    "rms_alone": 0.13,
+    "rms": 0.34,
+    "tess_max": 34.6,
+    "conv": true,
+    "passes": false,
+    "el": {
+     "a": 39.204,
+     "e": 0.849,
+     "i": 35.625,
+     "node": 123.67,
+     "q": 5.907,
+     "r": 7.835
+    }
+   },
+   {
+    "key": "P10DbhAF51",
+    "t": 2458011.8302450003,
+    "date": "2017-09-15T07:55",
+    "n": 3,
+    "dt_h": 0.53,
+    "d": 600.8,
+    "gap": 865.9,
+    "dv": 2.93,
+    "v": 9.33,
+    "mag": 22.0,
+    "pos": [
+     318.2835,
+     -22.4821
+    ],
+    "rms_alone": 0.1,
+    "rms": 0.43,
+    "tess_max": 45.5,
+    "conv": true,
+    "passes": false,
+    "el": {
+     "a": 36.523,
+     "e": 0.848,
+     "i": 53.928,
+     "node": 133.112,
+     "q": 5.541,
+     "r": 9.353
+    }
+   },
+   {
+    "key": "P10IKokF51",
+    "t": 2458337.96675,
+    "date": "2018-08-07T11:12",
+    "n": 4,
+    "dt_h": 0.82,
+    "d": 1.2,
+    "gap": 2.1,
+    "dv": 0.15,
+    "v": 14.65,
+    "mag": 21.9,
+    "pos": [
+     332.5248,
+     -27.8103
+    ],
+    "rms_alone": 0.1,
+    "rms": 0.12,
+    "tess_max": 13.2,
+    "conv": true,
+    "passes": true,
+    "el": {
+     "a": 14.748,
+     "e": 0.524,
+     "i": 28.988,
+     "node": 117.856,
+     "q": 7.025,
+     "r": 7.152
+    }
+   },
+   {
+    "key": "P10Qh2NF51",
+    "t": 2458700.058175,
+    "date": "2019-08-04T13:23",
+    "n": 2,
+    "dt_h": 0.25,
+    "d": 959.5,
+    "gap": 1087.5,
+    "dv": 1.24,
+    "v": 9.88,
+    "mag": 21.9,
+    "pos": [
+     6.2309,
+     -21.7555
+    ],
+    "rms_alone": 0.0,
+    "rms": 0.13,
+    "tess_max": 26.6,
+    "conv": true,
+    "passes": false,
+    "el": {
+     "a": 24.069,
+     "e": 0.748,
+     "i": 22.552,
+     "node": 109.212,
+     "q": 6.06,
+     "r": 6.206
+    }
+   }
+  ]
+ },
+ "all_pairs": [
+  {
+   "group": "K1",
+   "name": "M:2026 AP33",
+   "verdict": "DIFFERENT",
+   "n": 15,
+   "rms_alone": 0.09545633946817475,
+   "rms_joint": 2.450045623808735,
+   "tess_max": 46.135002341371404,
+   "chi2": 940.8098962476989,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2026 EK131",
+   "verdict": "DIFFERENT",
+   "n": 10,
+   "rms_alone": 0.07393699307316497,
+   "rms_joint": 29.595740713037618,
+   "tess_max": 567.4809439917509,
+   "chi2": 103033.79425773109,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2026 ES136",
+   "verdict": "SAME",
+   "n": 14,
+   "rms_alone": 0.038904109850570176,
+   "rms_joint": 0.03971253985046247,
+   "tess_max": 3.3716270095961036,
+   "chi2": 0.9259798599138966,
+   "copies_pass": 157,
+   "copies_as_good": 0
+  },
+  {
+   "group": "K1",
+   "name": "M:2026 GU20",
+   "verdict": "DIFFERENT",
+   "n": 8,
+   "rms_alone": 0.07313268921989784,
+   "rms_joint": 2.6384352259878363,
+   "tess_max": 43.87165625902232,
+   "chi2": 644.2656665839055,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2026 GP21",
+   "verdict": "DIFFERENT",
+   "n": 11,
+   "rms_alone": 0.08760493386267611,
+   "rms_joint": 9.2416420607926,
+   "tess_max": 136.1182980609599,
+   "chi2": 9409.644604172332,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2026 GN24",
+   "verdict": "DIFFERENT",
+   "n": 10,
+   "rms_alone": 0.05651430242399752,
+   "rms_joint": 18.345695180344546,
+   "tess_max": 361.1161746065543,
+   "chi2": 40145.46704348403,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2014 WD624",
+   "verdict": "DIFFERENT",
+   "n": 19,
+   "rms_alone": 0.11989787698234945,
+   "rms_joint": 18.284106548823637,
+   "tess_max": 193.56095783665086,
+   "chi2": 54510.462580259395,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2014 WW625",
+   "verdict": "DIFFERENT",
+   "n": 12,
+   "rms_alone": 0.1379145640243231,
+   "rms_joint": 11.195651905263732,
+   "tess_max": 72.41852872291184,
+   "chi2": 12518.88603775593,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2014 WD626",
+   "verdict": "DIFFERENT",
+   "n": 17,
+   "rms_alone": 0.17976654086771543,
+   "rms_joint": 21.20567754875889,
+   "tess_max": 181.17493419116303,
+   "chi2": 64397.65195528911,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2000 AB255",
+   "verdict": "DIFFERENT",
+   "n": 44,
+   "rms_alone": 0.11508121700998244,
+   "rms_joint": 0.2776498628807593,
+   "tess_max": 6.706556500854662,
+   "chi2": 29.928434205404134,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2000 AC255",
+   "verdict": "DIFFERENT",
+   "n": 6,
+   "rms_alone": 0.07233300869971857,
+   "rms_joint": 1.1925397928502073,
+   "tess_max": 31.596004424077186,
+   "chi2": 151.25830052935538,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K1",
+   "name": "M:2000 AD255",
+   "verdict": "DIFFERENT",
+   "n": 18,
+   "rms_alone": 0.12430789985114821,
+   "rms_joint": 1.4531059004075324,
+   "tess_max": 7.4568719728891635,
+   "chi2": 307.7987126219117,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K2",
+   "name": "M:2026 EH139",
+   "verdict": "SAME",
+   "n": 34,
+   "rms_alone": 0.11103337453311841,
+   "rms_joint": 0.1124377701716237,
+   "tess_max": 9.99044578045083,
+   "chi2": 12.220960021250548,
+   "copies_pass": 44,
+   "copies_as_good": 0
+  },
+  {
+   "group": "K3",
+   "name": "O:GCT0151",
+   "verdict": "DIFFERENT",
+   "n": 10,
+   "rms_alone": 0.12723339048554458,
+   "rms_joint": 37.207867332940815,
+   "tess_max": 588.8863933962541,
+   "chi2": 146302.66313693454,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "O:GCT0216",
+   "verdict": "DIFFERENT",
+   "n": 16,
+   "rms_alone": 0.09422149652887689,
+   "rms_joint": 202.2437380632023,
+   "tess_max": 6579.056785507252,
+   "chi2": 15925757.39273531,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2021 QT128",
+   "verdict": "DIFFERENT",
+   "n": 18,
+   "rms_alone": 0.08567476384747953,
+   "rms_joint": 314.66459960534894,
+   "tess_max": 30175.354354518073,
+   "chi2": 230213447.6337249,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2023 LH7",
+   "verdict": "DIFFERENT",
+   "n": 20,
+   "rms_alone": 0.10105228228648482,
+   "rms_joint": 609.9951015624399,
+   "tess_max": 44377.13383254611,
+   "chi2": 534689989.8605805,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 MW348",
+   "verdict": "DIFFERENT",
+   "n": 16,
+   "rms_alone": 0.052527555703397136,
+   "rms_joint": 26.636865085460798,
+   "tess_max": 339.2100156335428,
+   "chi2": 102597.14601815258,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 MK352",
+   "verdict": "DIFFERENT",
+   "n": 17,
+   "rms_alone": 0.09164632184884312,
+   "rms_joint": 57.12956689878024,
+   "tess_max": 710.4877061059431,
+   "chi2": 496237.705487984,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 MZ395",
+   "verdict": "DIFFERENT",
+   "n": 14,
+   "rms_alone": 0.12338735161137461,
+   "rms_joint": 4.6393960993134,
+   "tess_max": 29.923299983540836,
+   "chi2": 2491.5765733944622,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 MD397",
+   "verdict": "DIFFERENT",
+   "n": 15,
+   "rms_alone": 0.06314097375512007,
+   "rms_joint": 38.800370607395294,
+   "tess_max": 429.51215190145973,
+   "chi2": 199618.7557625148,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 MW401",
+   "verdict": "DIFFERENT",
+   "n": 16,
+   "rms_alone": 0.09392197960706102,
+   "rms_joint": 107.3776018631623,
+   "tess_max": 799.4568146400908,
+   "chi2": 1542916.108718437,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 NB189",
+   "verdict": "DIFFERENT",
+   "n": 22,
+   "rms_alone": 0.08140937232755678,
+   "rms_joint": 29.07810845773078,
+   "tess_max": 565.370783064916,
+   "chi2": 181642.08722838745,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 ND190",
+   "verdict": "DIFFERENT",
+   "n": 26,
+   "rms_alone": 0.06571889368035753,
+   "rms_joint": 33.43200006893285,
+   "tess_max": 703.2346478195195,
+   "chi2": 274430.44056973536,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 NQ547",
+   "verdict": "DIFFERENT",
+   "n": 11,
+   "rms_alone": 0.08653717264013834,
+   "rms_joint": 42.66044702193344,
+   "tess_max": 385.5264817469118,
+   "chi2": 175503.2343095883,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 NU548",
+   "verdict": "DIFFERENT",
+   "n": 15,
+   "rms_alone": 0.05126081550920553,
+   "rms_joint": 12.702682555460763,
+   "tess_max": 246.83676303222222,
+   "chi2": 25595.083502678535,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 NM549",
+   "verdict": "DIFFERENT",
+   "n": 16,
+   "rms_alone": 0.08608653419871624,
+   "rms_joint": 49.66161686859799,
+   "tess_max": 624.8341613780974,
+   "chi2": 355840.08730146347,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 NA550",
+   "verdict": "NOT DECIDED",
+   "n": 13,
+   "rms_alone": 0.035581498211938734,
+   "rms_joint": 0.06438211322474985,
+   "tess_max": 9.084608117277531,
+   "chi2": 7.57015344075265,
+   "copies_pass": 33,
+   "copies_as_good": 22
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 ND559",
+   "verdict": "DIFFERENT",
+   "n": 13,
+   "rms_alone": 0.08850851246415903,
+   "rms_joint": 10.778447093118535,
+   "tess_max": 149.63675775946507,
+   "chi2": 14358.355386007413,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 NE559",
+   "verdict": "DIFFERENT",
+   "n": 14,
+   "rms_alone": 0.08747619589699734,
+   "rms_joint": 68.84235065457621,
+   "tess_max": 741.0442294640044,
+   "chi2": 587852.998268499,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K3",
+   "name": "M:2025 NP668",
+   "verdict": "DIFFERENT",
+   "n": 21,
+   "rms_alone": 0.09964651984603236,
+   "rms_joint": 115.79843162003112,
+   "tess_max": 5486.197702381412,
+   "chi2": 9515094.897324411,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:1996 AS20",
+   "verdict": "DIFFERENT",
+   "n": 12,
+   "rms_alone": 0.32383771473052,
+   "rms_joint": 58.8335948265022,
+   "tess_max": 901.5110417694835,
+   "chi2": 416475.9383744316,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2014 FE71",
+   "verdict": "DIFFERENT",
+   "n": 13,
+   "rms_alone": 0.11287398673417749,
+   "rms_joint": 60.115822745826655,
+   "tess_max": 2938.9251351207054,
+   "chi2": 2285292.291281695,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2016 FC59",
+   "verdict": "DIFFERENT",
+   "n": 29,
+   "rms_alone": 0.24044112889322536,
+   "rms_joint": 133.05539510738353,
+   "tess_max": 24741.871978184317,
+   "chi2": 156387306.2567527,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2021 HA46",
+   "verdict": "DIFFERENT",
+   "n": 22,
+   "rms_alone": 0.09680915243946618,
+   "rms_joint": 299.1915963904946,
+   "tess_max": 28033.334993699267,
+   "chi2": 203466615.3525003,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 DF67",
+   "verdict": "DIFFERENT",
+   "n": 21,
+   "rms_alone": 0.04160689591452888,
+   "rms_joint": 32.914036500354754,
+   "tess_max": 110.7735762544189,
+   "chi2": 184611.22787829593,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 DO87",
+   "verdict": "DIFFERENT",
+   "n": 39,
+   "rms_alone": 0.05584862676487341,
+   "rms_joint": 90.83184774870469,
+   "tess_max": 1164.0660227037931,
+   "chi2": 2887865.6547589595,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 DF89",
+   "verdict": "DIFFERENT",
+   "n": 10,
+   "rms_alone": 0.04635521723652997,
+   "rms_joint": 36.0716737112788,
+   "tess_max": 269.3903979015289,
+   "chi2": 111758.25881724143,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 DN89",
+   "verdict": "DIFFERENT",
+   "n": 11,
+   "rms_alone": 0.030304411399778856,
+   "rms_joint": 38.8238177140889,
+   "tess_max": 205.62442584459947,
+   "chi2": 137252.3085640771,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 DC90",
+   "verdict": "DIFFERENT",
+   "n": 15,
+   "rms_alone": 0.055900990399433574,
+   "rms_joint": 73.48896592677585,
+   "tess_max": 1016.4828207455179,
+   "chi2": 841424.0333192076,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 DF91",
+   "verdict": "DIFFERENT",
+   "n": 9,
+   "rms_alone": 0.09360087204406231,
+   "rms_joint": 52.23246560296763,
+   "tess_max": 319.0733790382754,
+   "chi2": 207774.4177825165,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 ER137",
+   "verdict": "NOT DECIDED",
+   "n": 32,
+   "rms_alone": 0.04330938970318285,
+   "rms_joint": 0.04626248251248235,
+   "tess_max": 10.89540881735928,
+   "chi2": 10.013903813082113,
+   "copies_pass": 110,
+   "copies_as_good": 22
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 ET140",
+   "verdict": "DIFFERENT",
+   "n": 24,
+   "rms_alone": 0.05790147692658581,
+   "rms_joint": 20.3391175589856,
+   "tess_max": 544.7348241011755,
+   "chi2": 109905.57780248378,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 FM34",
+   "verdict": "DIFFERENT",
+   "n": 19,
+   "rms_alone": 0.05560038104220846,
+   "rms_joint": 10.116861116986268,
+   "tess_max": 45.00192106780199,
+   "chi2": 15776.884471431535,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 FV35",
+   "verdict": "DIFFERENT",
+   "n": 14,
+   "rms_alone": 0.11063277287597498,
+   "rms_joint": 25.489565282728265,
+   "tess_max": 314.3191556371941,
+   "chi2": 83124.68068036562,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 GJ22",
+   "verdict": "DIFFERENT",
+   "n": 35,
+   "rms_alone": 0.0657538243355488,
+   "rms_joint": 63.06219462736989,
+   "tess_max": 1040.009656589007,
+   "chi2": 1221103.9335902282,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 GK22",
+   "verdict": "DIFFERENT",
+   "n": 29,
+   "rms_alone": 0.08051750107199786,
+   "rms_joint": 18.919010992273353,
+   "tess_max": 622.9466359822615,
+   "chi2": 122025.30870818044,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 GB26",
+   "verdict": "DIFFERENT",
+   "n": 29,
+   "rms_alone": 0.08507273453317919,
+   "rms_joint": 49.764445175441004,
+   "tess_max": 678.8576430522165,
+   "chi2": 620809.2432968818,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "K4",
+   "name": "M:2026 GC26",
+   "verdict": "DIFFERENT",
+   "n": 31,
+   "rms_alone": 0.0724812187251549,
+   "rms_joint": 12.237463714982777,
+   "tess_max": 531.1312719319174,
+   "chi2": 65537.6308425342,
+   "copies_pass": null,
+   "copies_as_good": null
+  },
+  {
+   "group": "L10",
+   "name": "M:2026 GV20",
+   "verdict": "SAME",
+   "n": 8,
+   "rms_alone": 0.05373793194752492,
+   "rms_joint": 0.07941485917902748,
+   "tess_max": 18.72444485281457,
+   "chi2": 33.14675143445989,
+   "copies_pass": 3,
+   "copies_as_good": 0
+  },
+  {
+   "group": "L21",
+   "name": "M:2026 DB72",
+   "verdict": "SAME",
+   "n": 17,
+   "rms_alone": 0.10321313810384271,
+   "rms_joint": 0.10912388498637529,
+   "tess_max": 15.892962644301248,
+   "chi2": 34.11615522118995,
+   "copies_pass": 0,
+   "copies_as_good": 0
+  }
+ ],
+ "epoch_step_error_arcsec": [
+  "A2 epoch off the grid by +0.436 d shortcut error in arcsec at 2000, 2014, Dec 2025: [17.6  1.4  1.4]",
+  "A3 epoch off the grid by +0.066 d shortcut error in arcsec at 2000, 2014, Dec 2025: [0.4 0.  0. ]",
+  "A4 epoch off the grid by -0.169 d shortcut error in arcsec at 2000, 2014, Dec 2025: [0.7 0.  0.1]",
+  "A5 epoch off the grid by -0.129 d shortcut error in arcsec at 2000, 2014, Dec 2025: [0.2 0.  0. ]",
+  "A6 epoch off the grid by +0.413 d shortcut error in arcsec at 2000, 2014, Dec 2025: [49.   6.7 24.7]",
+  "   A6 to C1M76NP (V00): [24.72, 0.08]",
+  "A7 epoch off the grid by -0.006 d shortcut error in arcsec at 2000, 2014, Dec 2025: [0.2 0.  0.1]",
+  "A8 epoch off the grid by -0.276 d shortcut error in arcsec at 2000, 2014, Dec 2025: [204.1  48.5 138.7]",
+  "A9 epoch off the grid by +0.262 d shortcut error in arcsec at 2000, 2014, Dec 2025: [14.4  2.6  3.2]",
+  "A10 epoch off the grid by +0.330 d shortcut error in arcsec at 2000, 2014, Dec 2025: [171.5 118.2 137.9]",
+  "A11 epoch off the grid by -0.154 d shortcut error in arcsec at 2000, 2014, Dec 2025: [0.9 0.1 0.1]",
+  "A13 epoch off the grid by +0.000 d shortcut error in arcsec at 2000, 2014, Dec 2025: [0. 0. 0.]"
+ ]
+}
