@@ -160,6 +160,9 @@ def width(I, B, r=10, R_=6):
 
 def one(no):
     o = TR[no]; m, C, ref = load_win(no); mode = o['mode']; s = Win(no, C, m, ref, mode); s.scale(); V = o['V'] or 22.3; t0 = time.time(); r = dict(no=no, name=o['name'], mode=mode, z_survey=o['z'], half_survey=o['half'], V=V, rows_cols=m['win'], every=m['every'], frames=m['frames'])
+    # an eighth of the sector with strongly negative light is a fault of the cleaning (bright star, edge): left out for signal and copies alike
+    a, b = s.sn(s.P[None], G=8); bad = (a[0] / s.u / np.sqrt(np.maximum(b[0], 1e-9)) < -4) & (b[0] > 0); cutb = bad[s.g]; r['eighths_left_out'] = (np.where(bad)[0] + 1).tolist(); s.nt[cutb] = 1e3; s.N[cutb] = 0
+    if bad.any(): s.scale()
     z, c, Q = s.best(); a, b = s.sn(Q[None]); r.update(z=round(z, 2), z_on_survey_path=round(float(s.z(*[q[:, 0] for q in s.sn(s.P[None])])[0]), 2), shift=c.round(2).tolist(), flux=round(float(a[0, 0] / b[0, 0]), 2), V_reload=round(float(vmag(a[0, 0] / b[0, 0])), 2), weight=round(float(b[0, 0] / s.full), 2))
     a, b = s.sn(Q[None], G=8); fe, ee = a[0] / np.maximum(b[0], 1e-9), s.u / np.sqrt(np.maximum(b[0], 1e-9)); r['flux_eighths'] = fe.round(2).tolist(); r['err_eighths'] = np.minimum(ee, 999).round(2).tolist()
     h = [(a[0, i].sum() / max(b[0, i].sum(), 1e-9), s.u / np.sqrt(max(b[0, i].sum(), 1e-9))) for i in (slice(0, 4), slice(4, 8))]; r['flux_halves'] = [[round(float(x), 2) for x in q] for q in h]; lo, hi = sorted(h); r['half_ratio'] = round(float(lo[0] / hi[0]), 2); r['half_diff_sigma'] = round(float((hi[0] - lo[0]) / np.hypot(lo[1], hi[1])), 2)
@@ -196,7 +199,7 @@ def one(no):
         for i in range(s.T):
             x, y = c_[i]
             if 5 <= x < W - 6 and 5 <= y < H - 6: C2[bi[i], y - 5:y + 6, x - 5:x + 6] += K[i]
-    s0z = [s.best(q)[0] for q in off]; s2 = Win(no, C2, m, ref, mode); s2.z0, s2.u, s2.full = s.z0, s.u, s.full; bb = [s2.best(q) for q in off]; pz = np.array([b[0] for b in bb]); ws = []; Is = 0
+    s0z = [s.best(q)[0] for q in off]; s2 = Win(no, C2, m, ref, mode); s2.nt[cutb] = 1e3; s2.N[cutb] = 0; s2.z0, s2.u, s2.full = s.z0, s.u, s.full; bb = [s2.best(q) for q in off]; pz = np.array([b[0] for b in bb]); ws = []; Is = 0
     for b_ in bb: J, BJ = stamp(s2, b_[2]); ws.append(width(J, BJ)); Is = Is + J
     ws = np.array(ws); wm = width(Is / max(len(bb), 1), BJ * max(len(bb), 1)); r['planted'] = dict(V=round(float(V), 2), n=len(off), z_pct_5_50_95=np.percentile(pz, [5, 50, 95]).round(2).tolist(), share_over_6p5=round(float((pz >= 6.5).mean()), 2), empty_places_pct_50_95_max=np.percentile(s0z, [50, 95, 100]).round(2).tolist())
     r['width'] = dict(signal=np.round(wo, 2).tolist(), star=np.round(wm, 2).tolist(), ratio=np.round(np.array(wo) / wm, 2).tolist(), copies_ratio_95=np.percentile(ws / wm, 95, axis=0).round(2).tolist())

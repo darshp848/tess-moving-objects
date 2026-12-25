@@ -24,7 +24,7 @@ def flux_of(F, Q1, off=(0, 0)):
 
 
 def run(ch):
-    B = box_rows(ch); ya, yb = min(b[2] for b in B) - 110, max(b[3] for b in B) + 110; ya, yb = max(0, int(ya // 128 * 128)), min(2048, int(-(-yb // 128) * 128))
+    B = box_rows(ch, os.environ.get('ONLY', '').split() or None); ya, yb = min(b[2] for b in B) - 110, max(b[3] for b in B) + 110; ya, yb = max(0, int(ya // 128 * 128)), min(2048, int(-(-yb // 128) * 128))
     while yb - ya < 640: ya, yb = max(0, ya - 128), min(2048, yb + 128)
     out = SC / ('p1_%d_%d_%d.json' % ch); J = json.load(open(out)) if out.exists() else dict(chip=ch, rows=[ya, yb], signals={}, controls={})
     log('CHIP', ch, 'rows', ya, yb, [b[0] for b in B])
@@ -78,6 +78,7 @@ def run(ch):
 
 if __name__ == '__main__':
     for a in ([tuple(map(int, x.split(','))) for x in sys.argv[1:]] or P1):
+        if (SC / 'STOP1').exists() and not os.environ.get('GO'): break
         f = SC / ('p1_%d_%d_%d.json' % a)
         if f.exists() and json.load(open(f)).get('done'): continue
         t = time.time()

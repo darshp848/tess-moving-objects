@@ -19,3 +19,7 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **F4 is rarely possible.** For signals of V 22.3 and fainter, copies of the same flux reach S/N 6.5 in the separate cleaning in only a third of cases. The rule asks for 95%. Peaks of a survey are also picked for lucky noise, so a somewhat lower S/N on the reload is normal.
 
 **C17 and C73: no useful second sector.** Written 25 December 2026, 01:40 UTC, before any such frame was opened. With their present orbits the chips that hold them are, for C17: S36 1-3 (expected V 23.7), S64 1-4 (24.7), S91 2-1 (25.5); for C73: S2 1-3 (V 23.5, box 315 x 11 pixels), S72 3-4 (25.1). The rule needs S/N 6. Copies of V 23.2 gave S/N 1.6 to 3.8 on the chips tested here, so a source of V 23.5 cannot pass and a miss would say nothing. These frames were not loaded.
+
+**S46 1-4, signal by signal.** C40, C45, C52, C62 and C64 are false (F3, the summed light is longer than a star). C51 and C65 lose their S/N in the same way when the asteroid hours are left out, but meet no written rule. C39 stays: star-like, both halves alike, hardly touched by listed asteroids. C40 and C62 are lent light from the same asteroid, (235307) 2003 UX112. In C64 the last eighth of the sector was spoilt by my cleaning (strong negative light) and was left out for signal and copies alike.
+
+**C41** meets no written rule, because its path leaves the chip in the second half and only 64% of copies reach S/N 6.5. Still, S/N 1.8 is lower than 95% of the copies give, and the survey's light came from one half only.
