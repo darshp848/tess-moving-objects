@@ -14,5 +14,6 @@ for n in sorted({q['image'] for q in Q if not q.get('counts')} - {p['image'] for
     for g in ('first', 'second'):
         q = [x for x in Q if x['image'] == n and x['program'] == g]; c.append('nothing within 1.5 arcsec' if not q else q[0]['result'] if 'result' in q[0] else '; '.join(f"S/N {x['sn']:.1f}, {x['from_orbit_arcsec'][0]:+.2f}, {x['from_orbit_arcsec'][1]:+.2f} from the orbit, {'accepted' if x['accepted'] else 'rejected'}" for x in q))
     L.append(f"| {n} | {c[0]} | {c[1]} |")
-for k, v in dict(POSITIONS=T, ORBIT=E, RULES=R, GROUPS=G, NIGHTS=N, LEFT=L).items(): t = t.replace(f'<!--{k}-->', '\n'.join(v))
+V = ['| Set | Positions, nights | Chi-square, free, chance | Largest residual, sigma | Largest shift of a group, arcsec (limit 10) | Group rule |', '|---|---|---|---|---|---|'] + [f"| {v['set']} | {v['positions']}, {v['nights']} | {v['chi2']}, {v['dof']}, {v['chance']:.2f} | {v['largest_sigma']} | {v['largest_shift_arcsec']} | {'passes' if v['group_rule'] else '**fails**'} |" for v in json.load(open(H + '../variants.json'))]
+for k, v in dict(VARIANTS=V, POSITIONS=T, ORBIT=E, RULES=R, GROUPS=G, NIGHTS=N, LEFT=L).items(): t = t.replace(f'<!--{k}-->', '\n'.join(v))
 open(H + '../RESULT.md', 'w').write(t); print(len(t.split()), 'words')

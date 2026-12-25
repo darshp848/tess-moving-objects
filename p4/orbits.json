@@ -2,7 +2,7 @@
  "note": "Made from single-image positions only (no TESS, no sums of images) that two programs measured separately, by AI programs. No astronomer has checked it. Nothing was sent to anyone. Errors are 1 sigma and formal.",
  "objects": {
   "A36": {
-   "state": "waits for the check against known objects",
+   "state": "ready for a last check",
    "rules": {
     "splits.py fits (chance at least 0.001, nothing over 3.5 sigma)": true,
     "layup fits (same limits)": true,
@@ -10,7 +10,7 @@
     "splits.py raises no flag": true,
     "every orbit within 3 sigma farther than 5 au at the positions": true,
     "at least 5 positions, 4 nights, over a year or more": true,
-    "no known object or isolated tracklet matched": "check not finished",
+    "no known object or isolated tracklet matched": true,
     "no error in the file check": true,
     "no group of nights movable by more than 10 arcsec": true
    },

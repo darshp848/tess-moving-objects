@@ -15,6 +15,21 @@
   "group_rule": true
  },
  {
+  "set": "careful set: without 29 October 2015 and the Sloan i frame",
+  "positions": 11,
+  "nights": 8,
+  "chi2": 13.1,
+  "dof": 16,
+  "chance": 0.666,
+  "chance_layup": 0.666,
+  "largest_sigma": 2.05,
+  "flags": [],
+  "largest_shift_arcsec": 1.55,
+  "of_group": "2024-08-26 to 2024-08-26",
+  "least_rise": 370.5,
+  "group_rule": true
+ },
+ {
   "set": "without 29 October 2015",
   "positions": 12,
   "nights": 8,
