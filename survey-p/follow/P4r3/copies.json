@@ -49,19 +49,20 @@
   "p": 0.9928412623760229
  },
  "own chips": 129,
- "copies": 129,
- "with_1_or_more_spots": 8,
+ "copies": 279,
+ "with_1_or_more_spots": 18,
  "with_spots_on_2_or_more_nights": 0,
  "with_spots_on_3_nights": 0,
  "linked_2_or_more": 0,
  "linked_3": 0,
- "chance_2": 0.007692307692307693,
- "chance_3": 0.007692307692307693,
+ "chance_2": 0.0035714285714285713,
+ "chance_3": 0.0035714285714285713,
  "linked_copies": [],
  "spots_per_region": [
   0.0,
-  0.016,
-  0.047
+  0.007,
+  0.072
  ],
- "finished": "2026-12-25 04:55 UTC"
+ "finished": "2026-12-25 04:58 UTC",
+ "second chips": 150
 }
