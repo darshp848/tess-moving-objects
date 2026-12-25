@@ -9,7 +9,7 @@ def frame(f):
         if 'CRVAL1' not in k: continue
         X, Y = map(float, WCS(k).all_world2pix(q['ra'], q['dec'], 0)); nx, ny = k['NAXIS1'], k['NAXIS2']; best.append((min(X, nx - X, Y, ny - Y), x.name, X, Y, nx, ny))
     return h, h0, mjd, q, sorted(best, reverse=True)
-if sys.argv[2] == 'where':
+if sys.argv[2:3] == ['where']:
     for f in F:
         h, h0, mjd, q, b = frame(f); print(Time(mjd, format='mjd').isot, h0.get('HIERARCH ESO INS FILT1 NAME'), h0['EXPTIME'], 'place %.6f %.6f' % (q['ra'], q['dec']), [(n, round(X), round(Y), nx, ny, 'edge %.0f' % e) for e, n, X, Y, nx, ny in b[:2]], h0.get('HIERARCH ESO TEL AMBI FWHM START'))
     k = h[b[0][1]].header; print({a: k.get(a) for a in ('CRVAL1', 'CD1_1', 'CD1_2', 'CD2_2', 'CTYPE1', 'HIERARCH ESO DET OUT1 PRSCX', 'HIERARCH ESO DET OUT1 OVSCX', 'HIERARCH ESO DET OUT1 PRSCY', 'HIERARCH ESO DET OUT1 OVSCY', 'HIERARCH ESO DET OUT1 GAIN', 'HIERARCH ESO DET OUT1 CONAD', 'HIERARCH ESO DET OUT1 NX', 'BITPIX')})
@@ -26,7 +26,7 @@ def zero(C, P):
         if not (16.5 < m < 20 and abs(m - k) < .08 and 15 < x < C.a.shape[1] - 15 and 15 < y < C.a.shape[0] - 15): continue
         v = np.nanmax(C.sn[int(y) - 3:int(y) + 5, int(x) - 3:int(x) + 5]); z.append(m + 2.5 * np.log10(max(v, .1) * C.sd / C.flux1 / C.exp))
     z = np.array(z); z = z[np.isfinite(z)]; m = np.median(z); return float(m), float(1.4826 * np.median(abs(z - m))), len(z)
-if sys.argv[2] == 'look':
+if sys.argv[2:3] == ['look']:
     R = []; U = {}
     for n, f in enumerate(F):
         h, h0, mjd, q, b = frame(f); U[n] = (h, h0, mjd, q, b)

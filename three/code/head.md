@@ -39,10 +39,10 @@ Same programs, limits and lists as `identity-3`, read again on 25 December. Posi
 - The fit has a chance of 0.007 with it and 0.0097 without. `arcs/RULES.md` asks for 0.01. The cause is a weak old image (26 January 2019, 03:56 UTC, off by 3.2 sigma). Without that image the chance is 0.16. It was not dropped.
 
 ## Job 3: what could be reported?
-- **A35: 16 positions on 14 nights** pass all rules of `tasks/mpc-final.md`. One more (7 November 2020) misses the limit between the programs by 0.005 arcsec and is left out. Before any report: decide on the frame of 8 August 2014, and check the clock of the VST night.
+- **A35: 16 positions on 14 nights** pass all rules of `tasks/mpc-final.md`. One more (7 November 2020) misses the limit between the programs by 0.005 arcsec and is left out. Before any report: decide on the frame of 8 August 2014.
 - **A34 and A33** meet the numbers in the table of rules below only with 2018 and 2017 counted. As these links are not established, neither should be reported.
 - **Coma:** none seen. Extra light in a ring of 1.5 to 3 star widths, in parts of the object's own light: A33 +0.06 +- 0.11 (5 images, 3-sigma limit 0.40), A34 -0.12 +- 0.22 (2 images, limit 0.65), A35 -0.09 +- 0.14 (5 images, limit 0.41). The limit for A34 is weak.
-- **Clocks:** known asteroids in the frames of 2013, 2014 and 2016 agree with the header times to about 10 seconds. Not checked: VST 2018 and February 2017.
+- **Clocks:** known asteroids in the frames of 2013, 2014 and 2016 agree with the header times to about 10 seconds. In four VST frames of 20 November 2018 three asteroids agree to 7 seconds (`results/clock_vst.json`; checked after the review). A35 moves under 0.02 arcsec in that time. Not checked: February 2017 (A33).
 
 ## Review
 A reviewer on the Fable model measured 37 images before it saw any result, then tried to break the work (`REVIEW.md`). Shared positions agree, and its own orbit program gives the same orbits. It holds A35, and does not hold A34 and A33 as I had them in the first version; the states above follow it. It also says that the error of A34 on 5 September 2018 is too small (0.10 arcsec; about 0.2 fits better).

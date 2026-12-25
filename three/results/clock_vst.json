@@ -1,0 +1,86 @@
+[
+{
+"image": "2018-11-20T01:54:31.243",
+"chip": "ESO_CCD_#72",
+"asteroid": "2002 TT238",
+"V": 20.408,
+"rate": 38.8,
+"clock_s": -2.9,
+"error_s": 2.3,
+"across_arcsec": 0.09,
+"jpl_3sigma": [
+0.064,
+0.046
+]
+},
+{
+"image": "2018-11-20T01:59:15.684",
+"chip": "ESO_CCD_#74",
+"asteroid": "2010 UR73",
+"V": 20.063,
+"rate": 77.5,
+"clock_s": -1.0,
+"error_s": 1.6,
+"across_arcsec": -0.03,
+"jpl_3sigma": [
+0.109,
+0.061
+]
+},
+{
+"image": "2018-11-20T02:03:59.945",
+"chip": "ESO_CCD_#71",
+"asteroid": "2000 HT83",
+"V": 19.793,
+"rate": 44.7,
+"clock_s": -1.9,
+"error_s": 1.4,
+"across_arcsec": -0.02,
+"jpl_3sigma": [
+5.972,
+0.001
+]
+},
+{
+"image": "2018-11-20T02:03:59.945",
+"chip": "ESO_CCD_#74",
+"asteroid": "2010 UR73",
+"V": 20.063,
+"rate": 77.5,
+"clock_s": -7.0,
+"error_s": 1.8,
+"across_arcsec": -0.03,
+"jpl_3sigma": [
+0.109,
+0.061
+]
+},
+{
+"image": "2018-11-20T02:08:44.265",
+"chip": "ESO_CCD_#79",
+"asteroid": "2000 HT83",
+"V": 19.793,
+"rate": 44.7,
+"clock_s": 5.3,
+"error_s": 1.6,
+"across_arcsec": -0.02,
+"jpl_3sigma": [
+5.972,
+0.001
+]
+},
+{
+"image": "2018-11-20T02:08:44.265",
+"chip": "ESO_CCD_#72",
+"asteroid": "2002 TT238",
+"V": 20.409,
+"rate": 38.8,
+"clock_s": 3.5,
+"error_s": 2.3,
+"across_arcsec": -0.01,
+"jpl_3sigma": [
+0.064,
+0.046
+]
+}
+]
