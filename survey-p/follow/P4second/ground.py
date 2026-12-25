@@ -11,6 +11,7 @@ PL = dict(jupiter=1 / 1047.3486, saturn=1 / 3497.898, uranus=1 / 22902.98, neptu
 SITE = dict(G96=EarthLocation.from_geodetic(-110.7917 * u.deg, 32.4420 * u.deg, 2791 * u.m), DECAM=EarthLocation.from_geodetic(-70.8065 * u.deg, -30.1691 * u.deg, 2215 * u.m)); wrap = lambda a: (a + 180) % 360 - 180
 bp = lambda b, jd: gb(b, Time(jd, format='jd', scale='tdb')).xyz.to_value('au').T
 _tab = {}
+T0 = 2460571.5; Y0 = np.array([41.82335135805386, -9.126318741450799, 10.935605469467578, 1.6134377721557162e-05, 0.0016458847931432388, 0.001884972042162647])      # handed over by the first program: barycentric, equatorial
 
 
 def body(b):                                                # barycentric places of Sun and planets as splines
@@ -56,7 +57,7 @@ def sky(y0, t0, jd, site): O, tdb = observer(np.atleast_1d(jd), site); return ra
 def frames(ra, de, layer='ls-dr11'): return [q['name'] for q in fi.get('https://www.legacysurvey.org/viewer/ccds/', dict(ralo=ra - .002, rahi=ra + .002, declo=de - .002, dechi=de + .002, layer=layer)).json()['polys'] if q['name'].startswith('decam')]
 
 
-def deframe(name, ra, de, half=200., layer='ls-dr11'):
+def deframe(name, ra, de, half=260., layer='ls-dr11'):
     f = D / 'cut' / f"{name.replace(' ', '_')}_{ra:.3f}_{de:.3f}.npz"
     if not f.exists():
         z = fi.get(f"https://www.legacysurvey.org/viewer/image-data/{layer}/{name.replace(' ', '-')}", timeout=150).content; q = fits.open(io.BytesIO(gzip.decompress(z) if z[:2] == b'\x1f\x8b' else z)); h = q[-1].header; a = q[-1].data; w = WCS(h); k = int(half / .262); x, y = [int(round(float(v))) for v in w.all_world2pix(ra, de, 0)]
@@ -70,7 +71,7 @@ class Shot(wc.Im):
     """One image with a map of point-source light. G96 through my cut-out loader, DECam through deframe."""
     def __init__(s, v, r0, d0, G):
         if v['archive'] == 'DECAM':
-            a, w, mjd, ex = deframe(v['image'], r0, d0); mjd = v.get('mjd', mjd); s.exp = ex; old = wc.cut
+            a, w, mjd, ex = deframe(v['image'], r0, d0); s.grange = (17, 20.5); s.nmin = 5; mjd = v.get('mjd', mjd); s.exp = ex; old = wc.cut
             class H_: data = np.where(np.isfinite(a), a - np.nanmedian(a), 0) + 5000.; header = w.to_header(relax=True)
             H_.data[(a == 0) | ~np.isfinite(a)] = 0; H_.header['MJD'] = mjd + (ex / 2 / 86400 if np.isfinite(ex) and 'mjd' not in v else 0)
             wc.cut = lambda *q: H_; real = wc.WCS; wc.WCS = lambda h: w
@@ -111,3 +112,21 @@ class NightP:
 
     def rand(s, n, rg, lo=12.):
         p = rg.uniform(-s.half, s.half, (n, 2)); return p[np.hypot(*p.T) > lo]
+
+
+def lists():
+    """All Mt Lemmon nights (Aug 2023 to Dec 2025) and DECam frames whose sky holds the predicted place. No image is opened here."""
+    N = {}
+    for a in np.arange(Time('2023-08-01').jd, Time('2025-12-31').jd, 15.):
+        r = sky(Y0, T0, a + 7.5, 'G96')[0]
+        for v in fi.catch(r[0], r[1], a, a + 15, radius=.1):
+            if v['image'][:3] != 'g96': continue
+            N.setdefault(Time(v['jd'], format='jd').iso[:10], {})[v['image']] = v
+    out = []
+    for d, q in sorted(N.items()):
+        V = sorted(q.values(), key=lambda v: v['jd']); jm = float(np.mean([v['jd'] for v in V])); p = sky(Y0, T0, jm, 'G96')[0]; out.append(dict(night=d, archive='G96', jd=jm, ra=round(float(p[0]), 6), dec=round(float(p[1]), 6), images=V))
+    J = Time('2024-08-26 06:30').jd; p = sky(Y0, T0, J, 'DECAM')[0]; f = [n for n in frames(*p)]; print('DECam frames holding the place of 26 Aug 2024:', f); json.dump(dict(nights=out, decam=f), open(D / 'nights.json', 'w'))
+    for o in out: print(o['night'], len(o['images']), o['images'][0]['exptime'], Time(o['jd'], format='jd').iso[:16], o['ra'], o['dec'])
+
+
+if __name__ == '__main__': [globals()[a]() for a in sys.argv[1:]]

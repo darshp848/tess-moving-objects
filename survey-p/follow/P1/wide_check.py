@@ -24,16 +24,16 @@ class Im:
         for x, y, g in zip(s.X, s.Y, s.g):
             q = int(np.ceil(rad(g) / s.ps)); a, b, c, e = max(0, int(x) - q), min(nx, int(x) + q + 2), max(0, int(y) - q), min(ny, int(y) + q + 2)
             if a < b and c < e: s.star[c:e, a:b] |= np.hypot(xx[c:e, a:b] - x, yy[c:e, a:b] - y) < q
-        s.yy, s.xx = yy, xx; s.sub = s.a - s.back(s.a); k = ~s.star; s.sd = 1.4826 * np.median(abs(s.sub[k] - np.median(s.sub[k]))); m, o, fw = [], [], []; R = 8 / s.ps
-        for i in np.where((s.X > 12) & (s.X < nx - 13) & (s.Y > 12) & (s.Y < ny - 13) & (s.g > 15) & (s.g < 18.6))[0]:
+        s.yy, s.xx = yy, xx; s.sub = s.a - s.back(s.a); k = ~s.star; s.sd = 1.4826 * np.median(abs(s.sub[k] - np.median(s.sub[k]))); m, o, fw = [], [], []; R = 8 / s.ps; B = max(8, int(R) + 3); K = max(4, int(3.2 / s.ps)); g0, g1 = getattr(s, 'grange', (15, 18.6))
+        for i in np.where((s.X > B + 4) & (s.X < nx - B - 5) & (s.Y > B + 4) & (s.Y < ny - B - 5) & (s.g > g0) & (s.g < g1))[0]:
             t = np.hypot(s.X - s.X[i], s.Y - s.Y[i]) * s.ps; t[i] = 99
             if (((t < 16) & (s.g < s.g[i] + 3)) | ((t < 40) & (s.g < 14))).any(): continue
-            a, b = int(round(s.X[i])), int(round(s.Y[i])); c = s.sub[b - 8:b + 9, a - 8:a + 9]; v_, u_ = np.mgrid[-8:9, -8:9]; rr = np.hypot(u_ - s.X[i] + a, v_ - s.Y[i] + b)
-            if s.bad[b - 8:b + 9, a - 8:a + 9].any(): continue
-            c = c - np.median(c[(rr > R + 1)]); f = c[rr < R].sum(); j = slice(4, 13); p = least_squares(lambda p: (p[0] * np.exp(-((u_[j, j] - p[1])**2 + (v_[j, j] - p[2])**2) / 2 / p[3]**2) + p[4] - c[j, j]).ravel(), [c.max(), 0, 0, 1, 0]).x
+            a, b = int(round(s.X[i])), int(round(s.Y[i])); c = s.sub[b - B:b + B + 1, a - B:a + B + 1]; v_, u_ = np.mgrid[-B:B + 1, -B:B + 1]; rr = np.hypot(u_ - s.X[i] + a, v_ - s.Y[i] + b)
+            if s.bad[b - B:b + B + 1, a - B:a + B + 1].any(): continue
+            c = c - np.median(c[(rr > R + 1)]); f = c[rr < R].sum(); j = slice(B - K, B + K + 1); p = least_squares(lambda p: (p[0] * np.exp(-((u_[j, j] - p[1])**2 + (v_[j, j] - p[2])**2) / 2 / p[3]**2) + p[4] - c[j, j]).ravel(), [c.max(), 0, 0, max(1, 1 / 2.355 / s.ps), 0]).x
             if f > 0 and abs(p[1]) < 4 and abs(p[2]) < 4: m.append(s.g[i] + 2.5 * np.log10(f)); o.append((p[1] + a - s.X[i], p[2] + b - s.Y[i])); fw.append(2.355 * abs(p[3]))
         s.n = len(m)
-        if s.n < 8: raise IOError(f'{s.n} stars')
+        if s.n < getattr(s, 'nmin', 8): raise IOError(f'{s.n} stars')
         o = np.array(o); s.off = np.median(o, 0); s.res = 1.4826 * np.median(abs(o - s.off), 0) * s.ps; s.zp = np.median(m); s.zps = 1.4826 * np.median(abs(np.array(m) - s.zp)); s.fw = float(np.median(fw)) * s.ps
         s.k = 10 ** (-.4 * (s.zp - 22)) / s.ps**2; s.e = s.sd * s.k                       # counts -> light of G 22 = 1 per square arcsec
 
