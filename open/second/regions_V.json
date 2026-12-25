@@ -1,0 +1,356 @@
+{
+ "forward": {
+  "area_share": 0.658,
+  "regions": 204,
+  "max_sorted": [
+   282.3,
+   282.3,
+   282.3,
+   282.3,
+   280.2,
+   269.6,
+   215.8,
+   53.1,
+   53.1,
+   53.1,
+   47.9,
+   12.1
+  ],
+  "median": 4.36,
+  "regions_at_or_above_the_source": 11,
+  "peaks": [
+   [
+    282.3,
+    104,
+    121,
+    18.0,
+    9.0
+   ],
+   [
+    53.1,
+    50,
+    -93,
+    18.0,
+    8.0
+   ],
+   [
+    12.1,
+    -278,
+    306,
+    18.0,
+    9.0
+   ],
+   [
+    8.6,
+    -344,
+    71,
+    8.0,
+    9.0
+   ],
+   [
+    8.0,
+    -180,
+    242,
+    8.0,
+    7.0
+   ],
+   [
+    7.1,
+    31,
+    -252,
+    8.0,
+    0.0
+   ],
+   [
+    6.9,
+    39,
+    -247,
+    18.0,
+    7.0
+   ],
+   [
+    6.9,
+    -288,
+    297,
+    18.0,
+    8.0
+   ]
+  ]
+ },
+ "reversed_": {
+  "area_share": 0.658,
+  "regions": 204,
+  "max_sorted": [
+   288.3,
+   288.3,
+   288.3,
+   288.3,
+   288.3,
+   274.9,
+   269.3,
+   125.0,
+   125.0,
+   125.0,
+   112.2,
+   11.8
+  ],
+  "median": 4.53,
+  "regions_at_or_above_the_source": null,
+  "peaks": [
+   [
+    288.3,
+    117,
+    125,
+    -12.0,
+    -0.0
+   ],
+   [
+    125.0,
+    44,
+    -96,
+    -18.0,
+    -8.0
+   ],
+   [
+    11.8,
+    -341,
+    80,
+    -8.0,
+    -9.0
+   ],
+   [
+    8.6,
+    -173,
+    245,
+    -8.0,
+    -0.0
+   ],
+   [
+    8.1,
+    277,
+    -266,
+    -12.0,
+    -0.0
+   ],
+   [
+    6.4,
+    13,
+    -254,
+    -18.0,
+    -3.0
+   ],
+   [
+    6.1,
+    20,
+    -259,
+    -8.0,
+    -9.0
+   ],
+   [
+    6.1,
+    52,
+    -234,
+    -18.0,
+    -8.0
+   ]
+  ]
+ },
+ "checks": [
+  {
+   "direction": "forward",
+   "sn": 282.3,
+   "x": 104,
+   "y": 121,
+   "quarters": [
+    2.7,
+    -0.5,
+    1.1,
+    535.6
+   ],
+   "strongest_image": 41,
+   "sn_without_it": 2.0
+  },
+  {
+   "direction": "forward",
+   "sn": 53.1,
+   "x": 50,
+   "y": -93,
+   "quarters": [
+    107.5,
+    -0.7,
+    -0.2,
+    -0.6
+   ],
+   "strongest_image": 1,
+   "sn_without_it": -0.6
+  },
+  {
+   "direction": "forward",
+   "sn": 12.1,
+   "x": -278,
+   "y": 306,
+   "quarters": [
+    -0.8,
+    0.2,
+    13.5,
+    10.7
+   ],
+   "strongest_image": 36,
+   "sn_without_it": 11.3
+  },
+  {
+   "direction": "forward",
+   "sn": 8.0,
+   "x": -180,
+   "y": 242,
+   "quarters": [
+    2.1,
+    -0.5,
+    0.4,
+    13.6
+   ],
+   "strongest_image": 41,
+   "sn_without_it": 1.4
+  },
+  {
+   "direction": "forward",
+   "sn": 7.1,
+   "x": 31,
+   "y": -252,
+   "quarters": [
+    10.6,
+    0.1,
+    2.0,
+    3.3
+   ],
+   "strongest_image": 2,
+   "sn_without_it": 2.4
+  },
+  {
+   "direction": "forward",
+   "sn": 6.9,
+   "x": 39,
+   "y": -247,
+   "quarters": [
+    11.0,
+    1.2,
+    1.8,
+    0.7
+   ],
+   "strongest_image": 2,
+   "sn_without_it": 1.8
+  },
+  {
+   "direction": "forward",
+   "sn": 6.9,
+   "x": -288,
+   "y": 297,
+   "quarters": [
+    13.5,
+    -1.4,
+    0.6,
+    -0.1
+   ],
+   "strongest_image": 5,
+   "sn_without_it": 6.3
+  },
+  {
+   "direction": "reversed_",
+   "sn": 288.3,
+   "x": 117,
+   "y": 125,
+   "quarters": [
+    -0.3,
+    0.5,
+    1.6,
+    535.3
+   ],
+   "strongest_image": 41,
+   "sn_without_it": 1.6
+  },
+  {
+   "direction": "reversed_",
+   "sn": 125.0,
+   "x": 44,
+   "y": -96,
+   "quarters": [
+    -0.6,
+    -1.4,
+    79.6,
+    224.7
+   ],
+   "strongest_image": 39,
+   "sn_without_it": 71.9
+  },
+  {
+   "direction": "reversed_",
+   "sn": 8.6,
+   "x": -173,
+   "y": 245,
+   "quarters": [
+    -0.1,
+    2.1,
+    2.7,
+    14.3
+   ],
+   "strongest_image": 41,
+   "sn_without_it": 2.9
+  },
+  {
+   "direction": "reversed_",
+   "sn": 8.1,
+   "x": 277,
+   "y": -266,
+   "quarters": [
+    2.7,
+    0.5,
+    13.6,
+    0.6
+   ],
+   "strongest_image": 31,
+   "sn_without_it": 1.9
+  },
+  {
+   "direction": "reversed_",
+   "sn": 6.4,
+   "x": 13,
+   "y": -254,
+   "quarters": [
+    10.9,
+    0.9,
+    1.2,
+    -0.4
+   ],
+   "strongest_image": 2,
+   "sn_without_it": 0.6
+  },
+  {
+   "direction": "reversed_",
+   "sn": 6.1,
+   "x": 20,
+   "y": -259,
+   "quarters": [
+    10.5,
+    1.1,
+    0.3,
+    1.5
+   ],
+   "strongest_image": 2,
+   "sn_without_it": 0.7
+  },
+  {
+   "direction": "reversed_",
+   "sn": 6.1,
+   "x": 52,
+   "y": -234,
+   "quarters": [
+    10.5,
+    0.5,
+    -0.7,
+    2.8
+   ],
+   "strongest_image": 11,
+   "sn_without_it": 2.0
+  }
+ ]
+}

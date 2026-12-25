@@ -73,4 +73,4 @@ All 21 are the same sources. Mid times agree within a second. All differences ar
 
 ## Files
 `measured.json`, `measured_T.json` (locked), `orbit_P.json`, `orbit_Q.json`, `orbit_T.json`, `extra.json`, `mc.json`, `images_P.png`, `images_Q.png`, `images_T.png` (left: the image; right: empty checks; 16 arcsec wide, chip directions, circle at the measured place), `code/`.""")
-open(D+"SECOND.md","w").write("\n".join(s)+"\n"+open(D+"code/sec_u.txt").read())
+open(D+"SECOND.md","w").write("\n".join(s)+"\n"+open(D+"code/sec_u.txt").read()+open(D+"code/sec_v.txt").read())
