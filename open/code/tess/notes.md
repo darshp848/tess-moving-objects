@@ -37,3 +37,5 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C25 is in a second sector.** S46 1-2, S/N 8.2, V 22.6, in the box of `open/sectors.json`. One orbit with S47: chance 0.93, r 6.3 au, a 14 au, i 10.9 degrees. Listed asteroids are within 3 pixels for 3 of 652 hours. Doubts: TESS only, two months; 2 of 300 moved clouds were as high (not looked into); not repeated with a second program.
 
 **C68 and C74, blind lists.** The survey's own peak lists (S/N 6.5 and more) of S23 1-2 and 1-3 hold no peak within 6 pixels of an orbit of C68 (about 57% of its region), and S10 1-1 none for C74 (90%). No new frames were loaded for these two. At V 22.6 such a list is not complete, so this says little for C74.
+
+**C25 in S45 2-2** (box pushed after S46 was found): S/N 4.8 at the predicted place, under the limit of 6, higher than all 600 moved bundles, brightness as expected. Counted as not passed. One orbit through S45, S46 and S47 has a chance of 0.87.
