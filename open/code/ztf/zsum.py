@@ -56,6 +56,18 @@ def fine(A, B, off, X, Y):
             u = x - i; v = y - j; W = 2 * H + 1; k = off[f, 0] + j * W + i
             o[t, 0] += (A[k] * (1 - u) + A[k + 1] * u) * (1 - v) + (A[k + W] * (1 - u) + A[k + W + 1] * u) * v; o[t, 1] += (B[k] * (1 - u) + B[k + 1] * u) * (1 - v) + (B[k + W] * (1 - u) + B[k + W + 1] * u) * v
     return o
+@njit(fastmath=True, cache=True)
+def fast(AB, off, X, Y):
+    """As fine, image by image (stays in the cache). AB: numerator and denominator side by side."""
+    T, F = X.shape; o = np.zeros((T, 2), np.float32)
+    for f in range(F):
+        H = off[f, 1]; W = 2 * H + 1; k0 = off[f, 0]
+        for t in range(T):
+            x = X[t, f] + H; y = Y[t, f] + H
+            if not (x >= 0 and y >= 0 and x < 2 * H and y < 2 * H): continue
+            i = int(x); j = int(y); u = x - i; v = y - j; k = k0 + j * W + i; a = (1 - u) * (1 - v); b = u * (1 - v); c = (1 - u) * v; d = u * v
+            for q in range(2): o[t, q] += AB[k, q] * a + AB[k + 1, q] * b + AB[k + W, q] * c + AB[k + W + 1, q] * d
+    return o
 def lay(M): off = np.zeros((len(M), 2), np.int64); off[:, 1] = [m.shape[0] // 2 for m in M]; off[1:, 0] = np.cumsum([m.size for m in M])[:-1]; return np.concatenate([m.ravel() for m in M]), off
 class Run:
     def __init__(s, no, days=32, make=None, pool=5, shapes=None, log=print):
@@ -96,19 +108,19 @@ class Run:
         """Linear form of the cloud: track = place at mid-sector + 5 numbers times fixed shapes (exact to 0.1 arcsec), and the windows of the growing search."""
         s.pc = s.pc[:, :5]; F = len(s.L); M = s.sh.reshape(len(s.sh), -1); s.shm = M.mean(0); p0 = s.pc.mean(0); s.pc = s.pc - p0; g = np.random.default_rng(3).choice(len(M), 20000); Gc = np.linalg.lstsq(s.pc[g], M[g] - s.shm, rcond=None)[0]; s.G = np.zeros((7, 2 * F)); s.G[0, :F] = 1; s.G[1, F:] = 1; s.G[2:] = Gc; s.linerr = float(np.percentile(np.abs(s.pc[g] @ Gc + s.shm - M[g]), 99))
         ok = np.flatnonzero(s.keep); s.tree = cKDTree(np.concatenate([s.pc[ok], s.pc[s.nreal:]])); s.sd = np.r_[0, 0, s.pc.std(0)]; dt = np.abs(np.array([r['t'] for r in s.L]) - s.C.mjd0); s.win = []
-        for w in (32.1, 26, 21, 17, 14, 11, 9, 7, 5): 
-            g = dt <= w if w < 32 else dt < 99
-            if g.sum() < 3 or (s.win and s.W[g].sum() < .12 * s.W.sum()): break
-            if s.win and g.sum() == s.win[-1].sum(): continue
-            s.win.append(g); n, u = s.shapes(g)
+        for w in np.unique(np.ceil(dt * 2) / 2)[::-1]:          # windows shrink from all images to those near mid-sector, about 10% of the weight at a time
+            g = dt <= w
+            if s.win and s.W[g].sum() > s.W[s.win[-1]].sum() - .08 * s.W.sum(): continue
+            if g.sum() < 3 or (s.win and s.W[g].sum() < .2 * s.W.sum()): break
+            n, u = s.shapes(g); s.win.append(g)
             if n <= s.nsh: break
         s.win = s.win[::-1]; s.first = u; s.cells = n
     def metric(s, g): W = np.where(g, s.W, 0); W = np.tile(W / W.sum(), 2); return (s.G * W) @ s.G.T
     def shapes(s, g, cell=1.8):
         """Tracks that cover the cloud in this window, about CELL arcsec (rms) apart."""
         W = np.sqrt(np.where(g, s.W, 0)); W = np.tile(W / np.sqrt((W**2).sum()), 2); D = (s.pc @ s.G[2:]) * W; k = slice(None, None, 9); V = np.linalg.svd(D[k] - D[k].mean(0), full_matrices=False)[2][:5]; q = np.rint(D @ V.T / cell).astype(np.int32); u = np.unique(q, axis=0, return_index=True)[1]; return len(u), u
-    def ev(s, A, B, off, g, th): X = th @ s.G[:, np.r_[g, g]] + s.shm[np.r_[g, g]]; n = int(g.sum()); o = fine(A, B, off[g], X[:, :n].copy(), X[:, n:].copy()); return o[:, 0] / np.sqrt(np.maximum(o[:, 1], 1e-9))
-    def search(s, nsh=7000, inner=162, K=int(os.environ.get('KEEP', 200)), M=int(os.environ.get('KIDS', 60))):
+    def ev(s, A, B, off, g, th): X = th.astype('f4') @ s.Gf[:, np.r_[g, g]] + s.shm[np.r_[g, g]].astype('f4'); n = int(g.sum()); o = fast(s.AB, off[g], np.ascontiguousarray(X[:, :n]), np.ascontiguousarray(X[:, n:])); return o[:, 0] / np.sqrt(np.maximum(o[:, 1], 1e-9))
+    def search(s, nsh=7000, inner=162, K=int(os.environ.get('KEEP', 500)), M=int(os.environ.get('KIDS', 40)), only=None, trace=None):
         """Growing search. First the images near mid-sector on a full set of tracks; the KEEP best trials of every region then grow with the window, with fresh tracks of the cloud around each."""
         s.nsh = nsh; h = inner; n = 2 * h + 1
         if not hasattr(s, 'win'): s.prep()
@@ -116,18 +128,22 @@ class Run:
         for i, j in s.blk:
             m = [f for f in range(i, j) if g[f]]
             if m: A_.append(np.sum([s.A[f] for f in m], 0)); B_.append(np.sum([s.B[f] for f in m], 0)); sx.append(X[:, m].mean(1)); sy.append(X[:, [f + F for f in m]].mean(1)); fit &= (np.abs(sx[-1]) + h + 1 < A_[-1].shape[0] // 2) & (np.abs(sy[-1]) + h + 1 < A_[-1].shape[0] // 2)
-        A, off = lay(A_); B, _ = lay(B_); ix = ix[fit]; s.lost = 1 - fit.mean(); s.nshape = len(ix); bs = np.zeros((n, n), np.float32); bt = np.zeros((n, n), np.int32); coarse(A, B, off, np.rint(np.array(sx).T[fit]).astype(np.int64), np.rint(np.array(sy).T[fit]).astype(np.int64), n, bs, bt)
-        A, off = lay(s.A); B, _ = lay(s.B); R = max(s.R0, 6.); m = int((h - R) // GRID); yy, xx = np.mgrid[-h:h + 1, -h:h + 1]; out = {}; rg = np.random.default_rng(2); Pi = np.diag(1 / np.r_[(R / 2)**2, (R / 2)**2, np.maximum(s.sd[2:], .05)**2]); LL = [np.linalg.cholesky(np.linalg.inv(Pi + s.metric(w))) for w in s.win]          # moves that shift the window by about 1 arcsec and are free outside it
+        A, off = lay(A_); B, _ = lay(B_); ix = ix[fit]; s.lost = 1 - fit.mean(); s.nshape = len(ix); NC = 10; bs = np.zeros((NC, n, n), np.float32); bt = np.zeros((NC, n, n), np.int32); SX = np.rint(np.array(sx).T[fit]).astype(np.int64); SY = np.rint(np.array(sy).T[fit]).astype(np.int64); pm = np.random.default_rng(5).permutation(len(ix)); ix, SX, SY = ix[pm], SX[pm], SY[pm]
+        for c in range(NC): coarse(A, B, off, SX[c::NC].copy(), SY[c::NC].copy(), n, bs[c], bt[c]); bt[c] = bt[c] * NC + c          # ten groups of tracks, so that ten different ones survive at every place
+        A, off = lay(s.A); B, _ = lay(s.B); s.AB = np.stack([A, B], -1).astype('f4'); s.Gf = s.G.astype('f4'); R = max(s.R0, 6.); m = int((h - R) // GRID); yy, xx = np.mgrid[-h:h + 1, -h:h + 1]; out = {}; rg = np.random.default_rng(2); Pi = np.diag(1 / np.r_[(R / 2)**2, (R / 2)**2, np.maximum(s.sd[2:], .05)**2]); LL = [np.linalg.cholesky(np.linalg.inv(Pi + s.metric(w))) for w in s.win]          # moves that shift the window by about 1 arcsec and are free outside it
         for j in range(-m, m + 1):
             for i in range(-m, m + 1):
-                d = (xx - i * GRID)**2 + (yy - j * GRID)**2 <= R * R; y, x = np.nonzero(d); o = np.argsort(-bs[y, x])[:K]; th = np.c_[x[o] - h, y[o] - h, s.pc[ix[bt[y[o], x[o]]]]].astype(float); c = np.array([i, j]) * GRID
+                if only and (i, j) not in only: continue
+                d = (xx - i * GRID)**2 + (yy - j * GRID)**2 <= R * R; y, x = np.nonzero(d); y, x, q = np.tile(y, NC), np.tile(x, NC), np.repeat(np.arange(NC), len(y)); o = np.argsort(-bs[q, y, x])[:K]; th = np.c_[x[o] - h, y[o] - h, s.pc[ix[bt[q[o], y[o], x[o]]]]].astype(float); c = np.array([i, j]) * GRID
                 for a, w in enumerate(s.win):
-                    rounds = ([(LL[a - 1], 1.)] if a else []) + [(LL[a], 1.), (LL[a], .45)] + ([(LL[a], .45), (LL[a], .2)] if a == len(s.win) - 1 else [])
-                    for L, f in rounds:
-                        new = np.concatenate([th, (th[:, None] + f * (rg.normal(size=(len(th), M, 7)) @ L.T)).reshape(-1, 7)]); new = new[np.hypot(new[:, 0] - c[0], new[:, 1] - c[1]) <= R + 1]; v = s.ev(A, B, off, w, new); o = np.argsort(-v)[:3 * K]; par = o; ok = s.tree.query(new[o][:, 2:], distance_upper_bound=TOL)[0] < TOL; o = o[ok]
+                    rounds = ([(LL[a - 1], 1., 2 * M, 4)] if a else []) + [(LL[a], .8, M, 1), (LL[a], .4, M, 1)] + ([(LL[a], .25, M, 1)] if a == len(s.win) - 1 else []); o = [0]; Q = np.linalg.cholesky(s.metric(w) + 1e-6 * np.eye(7))
+                    for L, f, nk, top in rounds:          # every trial follows its own best child, so that a few high noise peaks do not crowd out the rest
+                        new = np.concatenate([th[:, None], th[:, None] + f * (rg.normal(size=(len(th), nk, 7)) @ L.T)], 1); fl = new.reshape(-1, 7); v = s.ev(A, B, off, w, fl); v[np.hypot(fl[:, 0] - c[0], fl[:, 1] - c[1]) > R + 1] = -9; v = v.reshape(len(th), -1); k = np.argpartition(-v, top - 1, 1)[:, :top] if top > 1 else v.argmax(1)[:, None]; r0 = np.arange(len(th))[:, None]; cand = new[r0, k].reshape(-1, 7); vb = v[r0, k].ravel()
+                        good = (s.tree.query(cand[:, 2:], distance_upper_bound=TOL)[0] < TOL) & (vb > 0); o = np.argsort(-vb); o = o[good[o]]
                         if not len(o): break
-                        q = np.unique(np.rint(new[o] @ np.linalg.cholesky(s.metric(w) + 1e-6 * np.eye(7)) / .8).astype(np.int32), axis=0, return_index=True)[1]; o = o[np.sort(q)][:K if a < len(s.win) - 1 else max(20, K // 4)]; th = new[o]; vb = v[o]
+                        q = np.unique(np.rint(cand[o] @ Q / 1.).astype(np.int32), axis=0, return_index=True)[1]; o = o[np.sort(q)][:K * (4 if top > 1 else 1)]; th = cand[o]; vb = vb[o]
                     if not len(o): break
+                    if trace is not None: e = th - trace; Q = s.metric(w); e = np.sqrt(((e @ Q) * e).sum(1)); print('   window', int(w.sum()), 'weight %.2f' % (s.W[w].sum() / s.W.sum()), 'kept', len(th), 'S/N best %.2f last %.2f true %.2f' % (vb.max(), vb.min(), s.ev(A, B, off, w, trace[None])[0]), 'nearest to truth %.2f arcsec' % e.min(), flush=True)
                 out[i, j] = (float(vb[0]), th[0]) if len(o) else (0., np.r_[c, np.zeros(5)])
         return out
     def track(s, b): X = b[1] @ s.G + s.shm; return X[:len(s.L)], X[len(s.L):]
