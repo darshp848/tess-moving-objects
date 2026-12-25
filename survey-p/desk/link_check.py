@@ -7,7 +7,7 @@ from pathlib import Path
 H = Path(__file__).resolve().parent; ROOT = H.parents[1]; sys.path[:0] = [str(H), str(ROOT), str(ROOT / 'tools/d')]
 import os; os.environ.setdefault('TESS_KNOWN_CACHE', '/home/user/deskdata/hdr')
 import core; from core import DL; from kernels import observe, _drift_all, elements_to_state, K2; from search import geom, known as SK, load
-OUT = {}; A = sys.argv[2:]; say = lambda *a: print(*a, flush=True); csv.field_size_limit(10**9)
+OUT = {}; A = sys.argv[2:]; say = lambda *a, **k: print(*a, flush=True, **k); csv.field_size_limit(10**9)
 save = lambda: json.dump(OUT, open(sys.argv[1], 'w'), indent=1, default=lambda x: x.item() if hasattr(x, 'item') else str(x))
 sunat = lambda t: core.K[0, 10].compute(t) / core.AU
 def obs(t): t = np.atleast_1d(np.asarray(t, float)) + 2457000.; return np.squeeze(core.tess(t) - np.array([sunat(x) for x in t]))
@@ -37,7 +37,7 @@ def joint(t, ob, u, sig):
     S = SS + core.Set(t, ob, u, np.full(len(t), sig)); r = core.fit(S, [p], fr, 60); o = core.off(r[0], S, fr); y = core.elements(core.tostate(r[0], fr.F, fr.o0), fr.t0); return dict(chi2=round(float(r[1]), 1), tess_max=round(float(np.hypot(*o[:len(SS.t)].T).max()), 1), their_max=round(float(np.hypot(*o[len(SS.t):].T).max()), 1), a=round(float(y['a']), 2), e=round(float(y['e']), 3), i=round(float(y['i']), 2))
 # tracklets
 I = np.load(DL / 'itf_all.npz'); t, ra, de, vx, vy, dt_, mag, num, key = (I[k] for k in ('t', 'ra', 'dec', 'vx', 'vy', 'dt', 'mag', 'n', 'key')); U = core.unit(ra, de); R_ = np.linalg.norm(X[:3] - core.P[int(fr.t0 - core.TG), 0])
-def match(shift=(0, 0), lim=4.): v, q, mv = rel(t, U, shift); dv = np.hypot(vx - mv[:, 0], vy - mv[:, 1]); w = (q < lim) & (num > 1) & (dv < 3 * np.hypot(.7 / np.maximum(dt_, .003), 8.)) & ~((mag < 19) | (mag > 24)); return np.flatnonzero(w), v, q, dv, mv
+def match(shift=(0, 0), lim=4.): v, q, mv = rel(t, U, shift); dv = np.hypot(vx - mv[:, 0], vy - mv[:, 1]); w = (q < lim) & (num > 1) & (dv < 3 * np.hypot(.7 / np.maximum(dt_, .003), 15.)) & ~((mag < 19) | (mag > 24)); return np.flatnonzero(w), v, q, dv, mv
 w, v, q, dv, mv = match(); T = []
 for n in w[np.argsort(q[w])][:40]:
     tt = np.array([t[n], t[n] + dt_[n]]); a1, d1 = ra[n] + vx[n] * dt_[n] / 3600 / np.cos(np.radians(de[n])), de[n] + vy[n] * dt_[n] / 3600; code = str(key[n])[-3:]; ob = core.ground(tt - 69.2 / 86400, code); ob = core.earth(tt) if ob is None else ob; T.append(dict(tracklet=str(key[n]), jd=round(float(t[n]), 3), year=round(2000 + (float(t[n]) - 2451544.5) / 365.25, 2), off=v[n].round(0).tolist(), sigma=round(float(q[n]), 2), mag=round(float(mag[n]), 1), n=int(num[n]), dv=round(float(dv[n]), 1), motion=round(float(np.hypot(*mv[n])), 1), joint=joint(tt, ob, core.unit(np.array([ra[n], a1]), np.array([de[n], d1])), .5)))

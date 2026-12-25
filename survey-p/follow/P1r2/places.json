@@ -1,0 +1,578 @@
+{
+ "written": "2026-12-25 05:33:50 UTC",
+ "note": "Places from TESS Sectors 70 and 83 alone. Images of 9 and 24 September and 4 October 2024 were opened before, with the Sector 83 region; no other image was opened.",
+ "orbit": {
+  "a": [
+   17.314,
+   19.278,
+   23.349
+  ],
+  "e": [
+   0.497,
+   0.566,
+   0.66
+  ],
+  "i": [
+   7.529,
+   7.555,
+   7.582
+  ],
+  "q": [
+   7.932,
+   8.373,
+   8.714
+  ],
+  "node": [
+   283.257,
+   283.889,
+   284.479
+  ],
+  "peri": [
+   92.354,
+   105.422,
+   115.975
+  ],
+  "r": [
+   9.091,
+   9.21,
+   9.336
+  ]
+ },
+ "chi2": 2.6884254924550377,
+ "limits": {
+  "region_arcsec": 60,
+  "expected_sn": 6,
+  "G_expected": [
+   21.0,
+   21.6
+  ],
+  "needed_depth_G": 21.8
+ },
+ "no_answer": [],
+ "places": [
+  {
+   "archive": "G96",
+   "image": "g96_20230919_2b_n01157_01_0001.arch",
+   "jd": 2460206.7173728356,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20230919_2b_n01157_01_0001.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-09-19 05:13:01",
+   "ra": 344.039154,
+   "dec": 1.375509,
+   "ellipse95_used": [
+    29.8,
+    15.3,
+    67
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20230919_2b_n01157_01_0002.arch",
+   "jd": 2460206.7230287613,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20230919_2b_n01157_01_0002.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-09-19 05:21:09",
+   "ra": 344.038778,
+   "dec": 1.375357,
+   "ellipse95_used": [
+    29.8,
+    15.3,
+    67
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20230919_2b_n01157_01_0003.arch",
+   "jd": 2460206.728681528,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20230919_2b_n01157_01_0003.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-09-19 05:29:18",
+   "ra": 344.038403,
+   "dec": 1.375205,
+   "ellipse95_used": [
+    29.8,
+    15.3,
+    67
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20230919_2b_n01157_01_0004.arch",
+   "jd": 2460206.7343382523,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20230919_2b_n01157_01_0004.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-09-19 05:37:26",
+   "ra": 344.038028,
+   "dec": 1.375052,
+   "ellipse95_used": [
+    29.8,
+    15.3,
+    67
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231015_2b_n01157_01_0001.arch",
+   "jd": 2460232.6629823265,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231015_2b_n01157_01_0001.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-10-15 03:54:41",
+   "ra": 342.60868,
+   "dec": 0.690727,
+   "ellipse95_used": [
+    20.9,
+    14.0,
+    63
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231015_2b_n01157_01_0002.arch",
+   "jd": 2460232.6681916667,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231015_2b_n01157_01_0002.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-10-15 04:02:11",
+   "ra": 342.608455,
+   "dec": 0.690602,
+   "ellipse95_used": [
+    20.9,
+    14.0,
+    63
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231015_2b_n01157_01_0003.arch",
+   "jd": 2460232.673408009,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231015_2b_n01157_01_0003.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-10-15 04:09:42",
+   "ra": 342.608229,
+   "dec": 0.690477,
+   "ellipse95_used": [
+    20.9,
+    14.0,
+    63
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231015_2b_n01157_01_0004.arch",
+   "jd": 2460232.678633426,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231015_2b_n01157_01_0004.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-10-15 04:17:13",
+   "ra": 342.608003,
+   "dec": 0.690351,
+   "ellipse95_used": [
+    20.9,
+    14.0,
+    63
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231106_2b_n01156_01_0001.arch",
+   "jd": 2460254.6626444906,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231106_2b_n01156_01_0001.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-06 03:54:12",
+   "ra": 342.042817,
+   "dec": 0.263845,
+   "ellipse95_used": [
+    47.0,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231106_2b_n01156_01_0002.arch",
+   "jd": 2460254.6678362037,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231106_2b_n01156_01_0002.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-06 04:01:41",
+   "ra": 342.042766,
+   "dec": 0.263772,
+   "ellipse95_used": [
+    47.0,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231106_2b_n01156_01_0003.arch",
+   "jd": 2460254.6730321064,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231106_2b_n01156_01_0003.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-06 04:09:09",
+   "ra": 342.042715,
+   "dec": 0.2637,
+   "ellipse95_used": [
+    47.0,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231106_2b_n01156_01_0004.arch",
+   "jd": 2460254.6782305785,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231106_2b_n01156_01_0004.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-06 04:16:39",
+   "ra": 342.042663,
+   "dec": 0.263627,
+   "ellipse95_used": [
+    47.0,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231107_2b_n01156_01_0001.arch",
+   "jd": 2460255.6724915393,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231107_2b_n01156_01_0001.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-07 04:08:23",
+   "ra": 342.035119,
+   "dec": 0.250122,
+   "ellipse95_used": [
+    50.1,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231107_2b_n01156_01_0002.arch",
+   "jd": 2460255.6781641897,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231107_2b_n01156_01_0002.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-07 04:16:33",
+   "ra": 342.035073,
+   "dec": 0.250047,
+   "ellipse95_used": [
+    50.1,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231107_2b_n01156_01_0003.arch",
+   "jd": 2460255.6838439354,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231107_2b_n01156_01_0003.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-07 04:24:44",
+   "ra": 342.035027,
+   "dec": 0.249972,
+   "ellipse95_used": [
+    50.1,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20231107_2b_n01156_01_0004.arch",
+   "jd": 2460255.6895091897,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20231107_2b_n01156_01_0004.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2023-11-07 04:32:53",
+   "ra": 342.034981,
+   "dec": 0.249897,
+   "ellipse95_used": [
+    50.1,
+    14.2,
+    71
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "DECAM",
+   "layer": "ls-dr11",
+   "ccd": "decam 1321811-S5-i",
+   "image": "decam 1321811-S5-i",
+   "jd": 2460548.8055520733,
+   "exptime": 90.0,
+   "filt": "i",
+   "share": 0.9995,
+   "utc": "2024-08-26 07:19:59",
+   "ra": 2.06943,
+   "dec": 9.85623,
+   "ellipse95_used": [
+    28.9,
+    18.3,
+    61
+   ],
+   "usual_depth_G": 23.2,
+   "usual_depth_is": "one image"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240909_2b_n09001_01_0001.arch",
+   "jd": 2460562.7784005674,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240909_2b_n09001_01_0001.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-09 06:40:53",
+   "ra": 1.232217,
+   "dec": 9.625077,
+   "ellipse95_used": [
+    19.9,
+    14.5,
+    76
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240909_2b_n09001_01_0002.arch",
+   "jd": 2460562.7836338775,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240909_2b_n09001_01_0002.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-09 06:48:25",
+   "ra": 1.231867,
+   "dec": 9.624968,
+   "ellipse95_used": [
+    19.9,
+    14.5,
+    76
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240909_2b_n09001_01_0003.arch",
+   "jd": 2460562.788863588,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240909_2b_n09001_01_0003.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-09 06:55:57",
+   "ra": 1.231517,
+   "dec": 9.624859,
+   "ellipse95_used": [
+    19.9,
+    14.5,
+    76
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240909_2b_n09001_01_0004.arch",
+   "jd": 2460562.7941102316,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240909_2b_n09001_01_0004.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-09 07:03:31",
+   "ra": 1.231166,
+   "dec": 9.624749,
+   "ellipse95_used": [
+    19.9,
+    14.5,
+    76
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240924_2b_n09001_01_0001.arch",
+   "jd": 2460577.7825470716,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240924_2b_n09001_01_0001.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-24 06:46:52",
+   "ra": 0.208341,
+   "dec": 9.252258,
+   "ellipse95_used": [
+    16.1,
+    15.3,
+    85
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240924_2b_n09001_01_0002.arch",
+   "jd": 2460577.787669757,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240924_2b_n09001_01_0002.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-24 06:54:14",
+   "ra": 0.207976,
+   "dec": 9.252114,
+   "ellipse95_used": [
+    16.1,
+    15.3,
+    85
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240924_2b_n09001_01_0003.arch",
+   "jd": 2460577.792799132,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240924_2b_n09001_01_0003.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-24 07:01:37",
+   "ra": 0.207611,
+   "dec": 9.251969,
+   "ellipse95_used": [
+    16.1,
+    15.3,
+    85
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20240924_2b_n09001_01_0004.arch",
+   "jd": 2460577.797927905,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20240924_2b_n09001_01_0004.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-09-24 07:09:00",
+   "ra": 0.207246,
+   "dec": 9.251825,
+   "ellipse95_used": [
+    16.1,
+    15.3,
+    85
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20241004_2b_n09162_01_0001.arch",
+   "jd": 2460587.732761817,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20241004_2b_n09162_01_0001.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-10-04 05:35:10",
+   "ra": 359.522969,
+   "dec": 8.957335,
+   "ellipse95_used": [
+    30.4,
+    15.7,
+    75
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20241004_2b_n09162_01_0002.arch",
+   "jd": 2460587.7379891668,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20241004_2b_n09162_01_0002.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-10-04 05:42:42",
+   "ra": 359.522608,
+   "dec": 8.957174,
+   "ellipse95_used": [
+    30.4,
+    15.7,
+    75
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20241004_2b_n09162_01_0003.arch",
+   "jd": 2460587.7432228704,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20241004_2b_n09162_01_0003.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-10-04 05:50:14",
+   "ra": 359.522246,
+   "dec": 8.957014,
+   "ellipse95_used": [
+    30.4,
+    15.7,
+    75
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  },
+  {
+   "archive": "G96",
+   "image": "g96_20241004_2b_n09162_01_0004.arch",
+   "jd": 2460587.748447419,
+   "url": "https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:g96_20241004_2b_n09162_01_0004.arch",
+   "filt": null,
+   "exptime": 30.0,
+   "utc": "2024-10-04 05:57:45",
+   "ra": 359.521884,
+   "dec": 8.956853,
+   "ellipse95_used": [
+    30.4,
+    15.7,
+    75
+   ],
+   "usual_depth_G": 22.0,
+   "usual_depth_is": "one night of four images"
+  }
+ ]
+}
