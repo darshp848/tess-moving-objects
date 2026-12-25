@@ -1,0 +1,191 @@
+[
+ {
+  "id": "R01",
+  "kind": "viewer",
+  "name": "decam-660462-N26",
+  "chip": "N26",
+  "band": "r",
+  "ra": 342.96169,
+  "dec": 8.30638
+ },
+ {
+  "id": "R02",
+  "kind": "viewer",
+  "name": "decam-660463-N26",
+  "chip": "N26",
+  "band": "g",
+  "ra": 342.99533,
+  "dec": 8.34938
+ },
+ {
+  "id": "R03",
+  "kind": "viewer",
+  "name": "decam-1321786-S11",
+  "chip": "S11",
+  "band": "i",
+  "ra": 347.92171,
+  "dec": 14.8476
+ },
+ {
+  "id": "R04",
+  "kind": "viewer",
+  "name": "decam-660462-N26",
+  "chip": "N26",
+  "band": "r",
+  "ra": 342.96385,
+  "dec": 8.3566
+ },
+ {
+  "id": "R05",
+  "kind": "viewer",
+  "name": "decam-661964-N27",
+  "chip": "N27",
+  "band": "r",
+  "ra": 342.9344,
+  "dec": 8.30894
+ },
+ {
+  "id": "R06",
+  "kind": "viewer",
+  "name": "decam-660463-N26",
+  "chip": "N26",
+  "band": "g",
+  "ra": 342.97677,
+  "dec": 8.3306
+ },
+ {
+  "id": "R07",
+  "kind": "viewer",
+  "name": "decam-1321786-S11",
+  "chip": "S11",
+  "band": "i",
+  "ra": 347.91337,
+  "dec": 14.83569
+ },
+ {
+  "id": "R08",
+  "kind": "viewer",
+  "name": "decam-669945-S28",
+  "chip": "S28",
+  "band": "r",
+  "ra": 342.47037,
+  "dec": 8.25652
+ },
+ {
+  "id": "R09",
+  "kind": "viewer",
+  "name": "decam-1321786-S11",
+  "chip": "S11",
+  "band": "i",
+  "ra": 347.9424,
+  "dec": 14.82343
+ },
+ {
+  "id": "R10",
+  "kind": "viewer",
+  "name": "decam-488158-N1",
+  "chip": "N1",
+  "band": "z",
+  "ra": 339.79667,
+  "dec": 5.87792
+ },
+ {
+  "id": "R11",
+  "kind": "viewer",
+  "name": "decam-488158-N1",
+  "chip": "N1",
+  "band": "z",
+  "ra": 339.76579,
+  "dec": 5.89509
+ },
+ {
+  "id": "R12",
+  "kind": "viewer",
+  "name": "decam-669945-S28",
+  "chip": "S28",
+  "band": "r",
+  "ra": 342.46389,
+  "dec": 8.29073
+ },
+ {
+  "id": "R13",
+  "kind": "viewer",
+  "name": "decam-670328-N27",
+  "chip": "N27",
+  "band": "r",
+  "ra": 342.45327,
+  "dec": 8.2705
+ },
+ {
+  "id": "R14",
+  "kind": "viewer",
+  "name": "decam-670328-N27",
+  "chip": "N27",
+  "band": "r",
+  "ra": 342.48214,
+  "dec": 8.26685
+ },
+ {
+  "id": "R15",
+  "kind": "viewer",
+  "name": "decam-661964-N27",
+  "chip": "N27",
+  "band": "r",
+  "ra": 342.92474,
+  "dec": 8.35911
+ },
+ {
+  "id": "R16",
+  "kind": "viewer",
+  "name": "decam-670328-N27",
+  "chip": "N27",
+  "band": "r",
+  "ra": 342.42754,
+  "dec": 8.24759
+ },
+ {
+  "id": "R17",
+  "kind": "viewer",
+  "name": "decam-661964-N27",
+  "chip": "N27",
+  "band": "r",
+  "ra": 342.92337,
+  "dec": 8.33227
+ },
+ {
+  "id": "R18",
+  "kind": "viewer",
+  "name": "decam-669945-S28",
+  "chip": "S28",
+  "band": "r",
+  "ra": 342.47242,
+  "dec": 8.27337
+ },
+ {
+  "id": "R19",
+  "kind": "viewer",
+  "name": "decam-660462-N26",
+  "chip": "N26",
+  "band": "r",
+  "ra": 342.97868,
+  "dec": 8.33087
+ },
+ {
+  "id": "R20",
+  "kind": "viewer",
+  "name": "decam-488158-N1",
+  "chip": "N1",
+  "band": "z",
+  "ra": 339.79225,
+  "dec": 5.90177
+ },
+ {
+  "id": "R21",
+  "kind": "viewer",
+  "name": "decam-660463-N26",
+  "chip": "N26",
+  "band": "g",
+  "ra": 342.99564,
+  "dec": 8.31474
+ }
+]
