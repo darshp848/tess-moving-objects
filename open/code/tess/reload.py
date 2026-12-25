@@ -3,6 +3,7 @@
 Loading: only a window around the path (HTTP Range), 1 h bins. Cleaning (no principal components): per bin and 96 px block a robust fit of
 the reference star image, its two slopes and three curvatures (pointing, focus), then per pixel a running median in time (fast 3 d, slow 9 d) and a noise from the spread.
 Matched filter with the MAST star image. Paths are those the survey summed; best path = both ends free by up to 2 px."""
+import deep46      # lists to V 24, with tracks
 from box import *
 from numba import njit
 G = {r['no']: r for r in json.load(open(os.environ['S'] + '/gather.json'))}; TR = cloud.tracks(); log = lambda *a, flush=True: print(*a, flush=True)
@@ -38,6 +39,9 @@ def load_win(no, procs=1):
     t0 = time.time(); K = load.frames(s, c, k); n = len(K); j = n // 3
     P = path_fn(no, known.wcs_of(known.field(s, c, k)))(np.linspace(o['tref'] - 13, o['tref'] + 13, 30)); P = P[(P > -5).all(1) & (P < 2053).all(1)]; q = lambda lo, hi: (max(0, int((lo - MARG) // 32 * 32)), min(2048, int(-(-(hi + MARG) // 32) * 32)))
     xa, xb = q(P[:, 0].min(), P[:, 0].max()); ya, yb = q(P[:, 1].min(), P[:, 1].max())
+    dc = DATA / f's{s:04}_{c}_{k}'      # a chip loaded once for several signals
+    if (dc / 'meta.json').exists():
+        m = json.load(open(dc / 'meta.json')); ya, yb = max(ya, m['rows'][0]), min(yb, m['rows'][1]); xa, xb = max(xa, m['cols'][0]), min(xb, m['cols'][1]); C = np.array(np.load(dc / 'cube.npy', mmap_mode='r')[:, ya:yb, xa:xb], 'f4'); m['win'] = [ya, yb, xa, xb]; return m, C, np.array(np.load(dc / 'ref.npy', mmap_mode='r')[ya:yb, xa:xb])
     while True:
         t, A, h = frame(K[j], 20160, ya, yb); j += 1
         if A is not None: break
@@ -154,13 +158,17 @@ def one(no):
     k = s.nt < 5; r['chi2_eighths'] = round(float((((fe - r['flux']) / ee)[b[0] > 0]**2).sum()), 1)
     # bright neighbours: catalogue asteroids, stars from the reference picture (T 11: brightest pixel over 1000 e/s above the surroundings)
     from scipy.ndimage import maximum_filter, minimum_filter, median_filter as mf
-    star = ref - mf(ref[:, :], 25) > 1000.; yy, xx = np.where(star & (ref == maximum_filter(ref, 3))); d = np.min(np.hypot(Q[:, None, 0] - xx, Q[:, None, 1] - yy), 1) if len(xx) else np.full(s.T, 99.); near = d < 3; r['bins_near_star'] = int(near.sum()); ast = np.zeros(s.T, bool); names = []
+    star = ref - mf(ref[:, :], 25) > 1000.; yy, xx = np.where(star & (ref == maximum_filter(ref, 3))); d = np.min(np.hypot(Q[:, None, 0] - xx, Q[:, None, 1] - yy), 1) if len(xx) else np.full(s.T, 99.); near = d < 3; r['bins_near_star'] = int(near.sum()); ast = np.zeros(s.T, bool); names = []; faint = np.zeros(s.T, bool); lent = []
     try:
-        for q in known.load_known(o['sector'], o['cam'], o['ccd']):
+        for q in known.load_known(o['sector'], o['cam'], o['ccd'], use_horizons=False):
+            if len(q.get('track', [])) > 1 and q['V'] >= 15:
+                tk = np.array(q['track']); e = np.hypot(np.interp(s.t, tk[:, 0], tk[:, 1], np.nan, np.nan) - s.o[0] - Q[:, 0], np.interp(s.t, tk[:, 0], tk[:, 2], np.nan, np.nan) - s.o[1] - Q[:, 1])
+                if (e < 3).any(): faint |= e < (3 if q['V'] > 19 else 4); lent.append((round(float(np.nansum(np.exp(-e**2 / 3.24)) * flux(q['V']) / s.T), 4), q['name'], q['V'], int((e < 3).sum()), round(float(np.nanmin(e)), 1)))
             if q['V'] < 15 and len(q.get('track', [])) > 1:
                 tk = np.array(q['track']); e = np.hypot(np.interp(s.t, tk[:, 0], tk[:, 1], np.nan, np.nan) - s.o[0] - Q[:, 0], np.interp(s.t, tk[:, 0], tk[:, 2], np.nan, np.nan) - s.o[1] - Q[:, 1]) < 5
                 if e.any(): ast |= e; names.append(q['name'])
-        r['bright_asteroids'] = names[:8]
+        r['bright_asteroids'] = names[:8]; lent.sort(reverse=True); r['lent_light'] = dict(sum=round(sum(q[0] for q in lent), 3), largest=lent[:5]); kp = ~faint; a, b = s.sn(Q[None], mask=kp)
+        r['without_catalogued_asteroids'] = dict(bins_cut=int(faint.sum()), z=round(float(s.z(a[:, 0], b[:, 0])[0]), 2), z_expected=round(z * float(np.sqrt(b[0, 0] / max(s.sn(Q[None])[1][0, 0], 1e-9))), 2), flux=round(float(a[0, 0] / max(b[0, 0], 1e-9)), 3))
     except Exception as e: r['bright_asteroids'] = 'no list: ' + repr(e)[:80]
     r['bins_near_asteroid'] = int(ast.sum()); keep = ~(near | ast); r['z_without_bright'] = round(float(s.z(*[q[:, 0] for q in s.sn(Q[None], mask=keep)])[0]), 2)
     # paths of forward and backward orbits of the cloud
@@ -188,13 +196,13 @@ def one(no):
     if z >= 5 and max(r['width']['ratio']) > 1.6 and any(a > b for a, b in zip(r['width']['ratio'], r['width']['copies_ratio_95'])): F.append('F3 wide')
     if z >= 5 and r['z_without_bright'] < 5 and (near | ast).any(): F.append('F3 bright neighbour')
     if r['half_ratio'] < .35 and r['half_diff_sigma'] > 3.5: F.append('F3 one half')
-    r['rules'] = F; json.dump(r, open(SC / f'p2_{no}.json', 'w')); log(json.dumps({k: r[k] for k in ('no', 'z_survey', 'z', 'z_on_survey_path', 'planted', 'V', 'V_reload', 'flux_eighths', 'half_ratio', 'half_diff_sigma', 'z_without_bright', 'width', 'z_forward_orbits', 'z_backward_orbits', 'rules')}), f'{time.time()-t0:.0f}s')
+    r['rules'] = F; json.dump(r, open(SC / f'p2_{no}.json', 'w')); log(json.dumps({k: r[k] for k in ('no', 'z_survey', 'z', 'z_on_survey_path', 'planted', 'V', 'V_reload', 'flux_eighths', 'half_ratio', 'half_diff_sigma', 'z_without_bright', 'without_catalogued_asteroids', 'lent_light', 'width', 'z_forward_orbits', 'z_backward_orbits', 'rules')}), f'{time.time()-t0:.0f}s')
     import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; f, ax = plt.subplots(1, 4, figsize=(11, 2.9)); n = np.sqrt(np.maximum(B, 1e-9)) / 1.; v = 3 * np.std(I[:5]) + .05
     ax[0].imshow(I, origin='lower', vmin=-v, vmax=2.5 * v, cmap='gray'); ax[0].set_title(f'{no} stack z {z:.1f}', fontsize=9); ax[1].imshow(Is / max(len(bb), 1), origin='lower', vmin=-v, vmax=2.5 * v, cmap='gray'); ax[1].set_title('mean of planted copies', fontsize=9)
     ax[2].imshow(np.arcsinh((ref - np.median(ref)) / 20), origin='lower', cmap='gray_r', aspect='auto'); ax[2].plot(Q[:, 0], Q[:, 1], 'r', lw=.8); ax[2].set_title('path on the star image', fontsize=9); ax[3].errorbar(range(1, 9), fe, np.minimum(ee, 9), fmt='o'); ax[3].axhline(fl, ls=':', c='k'); ax[3].axhline(0, c='k', lw=.5); ax[3].set_title('flux e/s per eighth, dotted: survey V', fontsize=9)
     f.tight_layout(); f.savefig(SC / f'p2_{no}.png', dpi=70); plt.close(f)
     if not os.environ.get('KEEP'):
-        for q in ('.npy', '_ref.npy', '.json'): (DATA / f'w_{no}{q}').unlink()
+        for q in ('.npy', '_ref.npy', '.json'): (DATA / f'w_{no}{q}').unlink(missing_ok=True)
 
 
 if __name__ == '__main__':

@@ -116,21 +116,23 @@ class Run:
     def track(s, b): return s.sh[b[1], 0] + b[2], s.sh[b[1], 1] + b[3]
     def single(s, b): X, Y = s.track(b); return np.array([fine(s.A[i].ravel(), s.B[i].ravel(), np.array([[0, s.half[i]]]), np.array([[X[i]]], float), np.array([[Y[i]]], float))[0] for i in range(len(X))])
 def rel_geo(c, t, m): ra, de = c.places(t, None); return ((ra - m[0] + 180) % 360 - 180) * np.cos(np.radians(m[1])) * 3600, (de - m[1]) * 3600
-def main(no, days=32, make=None, truth=None, plant=True, nsh=9000):
-    s = Run(no, days, make); t0 = time.time()
+def main(no, days=32, make=None, truth=None, plant=True, nsh=int(os.environ.get('NSH', 7000))):
+    s = Run(no, days, make); print(no, 'loaded %.0fs' % (time.time() - s.t0), flush=True)
     if len(s.L) < 3: return dict(no=no, days=days, n=len(s.L), note='fewer than 3 usable images', skipped=s.skip)
     r = s.V - .2; W = s.W.sum(); cov = float(np.mean([(b > 0).mean() for b in s.B])); out = dict(no=no, days=days, n=len(s.L), nights=len({int(x['t']) for x in s.L}), bands={k: sum(x['f'] == k for x in s.L) for k in COL}, skipped=s.skip, blocks=len(s.blk), R=round(s.R0, 1), V=round(s.V, 2), expected_sn=round(10**(-.4 * (r - 25)) * math.sqrt(W), 1), expected_sn_07=round(10**(-.4 * (r + .7 - 25)) * math.sqrt(W), 1), good_pixels=round(cov, 2), heaviest=round(float(s.W.max() / W), 3))
-    F = s.search(nsh); on = F.pop((0, 0)); c = np.sort([v[0] for v in F.values()])[::-1]; thr = c[max(0, math.ceil(.01 * (len(c) + 1)) - 2)] if len(c) >= 199 else c[0]; out.update(shapes=s.nshape, lost_orbits=round(float(s.lost), 3), sn=round(on[0], 2), ctrl_max=round(float(c[0]), 2), ctrl_2nd=round(float(c[1]), 2), ctrl_med=round(float(np.median(c)), 2), n_ctrl=len(c), p=round(float((1 + (c >= on[0]).sum()) / (1 + len(c))), 4), sec=round(time.time() - s.t0))
+    F = s.search(nsh); on = F.pop((0, 0)); c = np.sort([v[0] for v in F.values()])[::-1]; thr = c[max(0, math.ceil(.01 * (len(c) + 1)) - 2)] if len(c) >= 199 else c[0]; out.update(shapes=s.nshape, lost_orbits=round(float(s.lost), 3), sn=round(on[0], 2), ctrl_max=round(float(c[0]), 2), ctrl_2nd=round(float(c[1]), 2), ctrl_med=round(float(np.median(c)), 2), n_ctrl=len(c), p=round(float((1 + (c >= on[0]).sum()) / (1 + len(c))), 4), sec=round(time.time() - s.t0), limit=round(float(thr), 2))
     q = s.single(on); a, b = q.T; X, Y = s.track(on); out['r_best'] = round(25 - 2.5 * math.log10(a.sum() / b.sum()), 2) if a.sum() > 0 else None; out['sn_images'] = sorted(np.round(a / np.sqrt(np.maximum(b, 1e-9)), 1).tolist())[::-1][:6]; k = np.argsort(-np.nan_to_num(a))[:3]; keep = np.ones(len(a), bool); keep[k] = False; out['sn_without_best3'] = round(float(a[keep].sum() / math.sqrt(b[keep].sum())), 2)
     T = np.array([x['t'] for x in s.L]); out['halves'] = [round(float(a[g].sum() / math.sqrt(max(b[g].sum(), 1e-9))), 1) for g in (T < s.C.mjd0, T >= s.C.mjd0)]; out['best_orbit'] = orb(s, on[1]); out['track'] = [[round(float(t), 5), round(float(m[0] + x / 3600 / math.cos(math.radians(m[1]))), 5), round(float(m[1] + y / 3600), 5)] for t, m, x, y in zip(T, s.mid, X, Y)][::max(1, len(T) // 12)]
     if truth: R, D = truth(T); ex = ((R - s.mid[:, 0] + 180) % 360 - 180) * np.cos(np.radians(s.mid[:, 1])) * 3600; ey = (D - s.mid[:, 1]) * 3600; out['miss_arcsec'] = round(float(np.median(np.hypot(X - ex, Y - ey))), 2)
     s.log(json.dumps({k: v for k, v in out.items() if k != 'track'}), flush=True)
     if plant:
-        rg = np.random.default_rng(7); A0, B0 = s.A, s.B; m = max(abs(k[0]) for k in F); pos = [(i, j) for i in range(-m, m + 1) for j in range(-m, m + 1) if (i, j) != (0, 0) and (i + m) % 2 == 0 and (j + m) % 2 == 0]; rg.shuffle(pos); pos = pos[:24]; n0 = len(s.cs[0].p); orbs = rg.choice(n0, len(pos)); out['planted'] = {}
-        for lab, dm in (('V', 0.), ('V+0.7', .7)):
-            pl = [[(s.X[o, 0, f] + i * GRID, s.X[o, 1, f] + j * GRID, r + dm) for o, (i, j) in zip(orbs, pos)] for f in range(len(s.L))]; s.load(pl); G = s.search(nsh); res = []
-            for o, k in zip(orbs, pos): X, Y = s.track(G[k]); e = float(np.average(np.hypot(X - s.X[o, 0] - k[0] * GRID, Y - s.X[o, 1] - k[1] * GRID), weights=s.W)); res.append((round(G[k][0], 1), round(e, 1)))
-            hit = sum(v[0] > thr and v[1] < 3 for v in res); out['planted'][lab] = dict(r=round(r + dm, 2), found=int(hit), of=len(res), sn_median=round(float(np.median([v[0] for v in res])), 1), miss_median=round(float(np.median([v[1] for v in res])), 1), worst=sorted(res)[:6]); s.log(no, lab, out['planted'][lab], flush=True)
+        rg = np.random.default_rng(7); A0, B0 = s.A, s.B; m = max(abs(k[0]) for k in F); pos = [(i, j) for i in range(-m, m + 1) for j in range(-m, m + 1) if (i, j) != (0, 0) and (i + m) % 2 == 0 and (j + m) % 2 == 0]; rg.shuffle(pos); pos = pos[:48]; n0 = len(s.cs[0].p); orbs = rg.choice(n0, len(pos)); dm = np.where(np.arange(len(pos)) % 2, .7, 0.); out['planted'] = {}
+        s.load([[(s.X[o, 0, f] + i * GRID, s.X[o, 1, f] + j * GRID, r + d) for o, (i, j), d in zip(orbs, pos, dm)] for f in range(len(s.L))]); G = s.search(nsh)
+        for lab, d in (('V', 0.), ('V+0.7', .7)):
+            res = []
+            for o, k, q in zip(orbs, pos, dm):
+                if q == d: X, Y = s.track(G[k]); e = np.hypot(X - s.X[o, 0] - k[0] * GRID, Y - s.X[o, 1] - k[1] * GRID); z = np.argsort(e); e = float(e[z][np.searchsorted(np.cumsum(s.W[z]), s.W.sum() / 2)]); res.append((round(G[k][0], 1), round(e, 1)))
+            out['planted'][lab] = dict(r=round(r + d, 2), above_limit=int(sum(v[0] > thr for v in res)), and_right_place=int(sum(v[0] > thr and v[1] < 3 for v in res)), of=len(res), sn_median=round(float(np.median([v[0] for v in res])), 1), miss_median=round(float(np.median([v[1] for v in res])), 1), lowest=sorted(res)[:4]); s.log(no, lab, out['planted'][lab], flush=True)
         s.A, s.B = A0, B0
     out['sec'] = round(time.time() - s.t0); return out
 def orb(s, k):

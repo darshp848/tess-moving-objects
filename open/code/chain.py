@@ -11,6 +11,7 @@ for e, m, p in zip(E, mids, W_):
         C = decam.Chip(f'decam-{ex}-{cn}', zp - .13); xy = C.pix(p[4], p[5]); ny, nx = C.a.shape; on = (xy[:, 0] > 5) & (xy[:, 0] < nx - 5) & (xy[:, 1] > 5) & (xy[:, 1] < ny - 5); P, _ = decam.refs_for(np.median(p[4][on]), np.median(p[5][on]), e['mjd'], e['filt'], 2); refs = [decam.Chip(q[0]) for q in P]; b = e['filt']
         cov, wh = decam.whole(C, refs, V, b); F += [q + [cn] for q in wh]; ok, _ = decam.plant(C, p[4][on], p[5][on], refs, V + decam.COL[b], n=40); rec.append(on.mean() * ok.mean())
     F = np.array([[q[0], q[1], q[2], q[3]] for q in F]).reshape(-1, 4); field.append(F); chi, near, _ = decam.inside(F[:, 0], F[:, 1], p[4], p[5]) if len(F) else (np.zeros(0),) * 3; S = F[chi <= 14] if len(F) else F; src.append(S); print(e['image'][:22], b, 'sigma %.0fx%.0f' % p[2:4], 'planted', round(float(sum(rec)), 2), 'passing on chips', len(F), 'in region', len(S), flush=True)
+json.dump(dict(mids=mids, field=[x.tolist() for x in field], images=[e['image'] for e in E]), open(f'{W}/{no}_field_{sys.argv[5]}.json', 'w'))
 def chains(shift=(0, 0), full=True):
     """Linear prediction along the bundle: pairs of sources that agree with the same member of the orbit bundle, then the full fit."""
     X = []

@@ -7,17 +7,20 @@ warnings.filterwarnings('ignore'); S = os.environ['S'] + '/ztf/'
 def load(no):
     out = []
     for f in sorted(glob.glob(f'{S}cfht/{no}_*p.fits')):
-        h = fits.open(f); H = h[1].header; t = H['MJD-OBS'] + H['EXPTIME'] / 172800; out.append(dict(f=os.path.basename(f), t=t, zp=H['PHOT_C'] + 2.5 * np.log10(H['EXPTIME']), chips=[(x.name, x.data.astype('f4'), WCS(x.header), x.header) for x in h if x.data is not None and min(x.shape) > 60]))
+        h = fits.open(f)
+        if len(h) < 2: print(f, 'no chip'); continue
+        H = h[1].header; t = H['MJD-OBS'] + H['EXPTIME'] / 172800; out.append(dict(f=os.path.basename(f), t=t, zp=H['PHOT_C'] + 2.5 * np.log10(H['EXPTIME']), chips=[(x.name, x.data.astype('f4'), WCS(x.header), x.header) for x in h if x.data is not None and min(x.shape) > 60]))
     return out
 def wh(im):
     q = []
     for n, d, w, H in im['chips']: b = sep.Background(d.copy(order='C'), mask=~np.isfinite(d) | (d < 1), bw=128, bh=128); o = sep.extract(np.nan_to_num(d - b.back()), 5., err=b.rms(), minarea=5); g = (o['flag'] == 0) & (o['peak'] < 20000) & (o['peak'] > 300); q += list(2.0 * np.sqrt(np.log(2) * (o['a'][g]**2 + o['b'][g]**2)))
     return float(np.median(q))
-def cat(im, plants=(), thr=1.5):
+def cat(im, plants=(), thr=1.5, back=None):
     out = []
     for ci, (n, d, w, H) in enumerate(im['chips']):
         d = d.copy(order='C'); bad = ~np.isfinite(d) | (d < 1); s = im['fw'] / 2.355; yy, xx = np.mgrid[-15:16, -15:16]
         for ra, de, m in plants:
+            if back is not None and back[1] is not None and ci in back[1]: c_ = np.cos(np.radians(de)); q_ = np.array([1, (ra - back[0][0]) * c_ * 36, (de - back[0][1]) * 36]) @ back[1][ci] / 3600; ra, de = ra - q_[0] / c_, de - q_[1]          # undo the tie, so that the planted star moves right in the tied frame
             x, y = w.all_world2pix(ra, de, 0); ix, iy = int(round(float(x))), int(round(float(y)))
             if 16 < ix < d.shape[1] - 16 and 16 < iy < d.shape[0] - 16: g = np.exp(-((xx + ix - x)**2 + (yy + iy - y)**2) / 2 / s**2); F = 10**(-.4 * (m - im['zp'])); d[iy - 15:iy + 16, ix - 15:ix + 16] += np.random.default_rng(int(1e3 * float(x))).normal(g / g.sum() * F, np.sqrt(np.maximum(g / g.sum() * F / H.get('GAIN', 1.6), 0)))
         b = sep.Background(d, mask=bad, bw=64, bh=64); e = b.rms(); D = np.where(bad, 0, d - b.back()); k = np.exp(-(xx**2 + yy**2) / 2 / s**2)[8:23, 8:23]; o = sep.extract(D.astype('f4'), thr, err=e, mask=bad, filter_kernel=k, minarea=5, deblend_cont=.003); wx, wy, _ = sep.winpos(D.astype('f4'), o['x'], o['y'], np.full(len(o), s)); r = 1. * im['fw']; fl, fe, _ = sep.sum_circle(D.astype('f4'), wx, wy, r, err=e, gain=H.get('GAIN', 1.6)); a, dd = w.all_pix2world(wx, wy, 0); fw = 2 * np.sqrt(np.log(2) * (o['a']**2 + o['b']**2)); c = 1 - np.exp(-r * r / 2 / s / s)
@@ -63,5 +66,5 @@ if __name__ == '__main__':
     for m in sorted(M, key=lambda m: m['rms'])[:15]: print('  ', m)
     rg = np.random.default_rng(3); st = np.hypot(*mv[-1])
     for dm in (0, .7):
-        k = rg.choice(4000, 40, replace=False); c = [cat(i, [(p[0][o], p[1][o], r + dm) for o in k]) for i, p in zip(I, P)]; tie(c, off); G, _ = movers(I, c, P, (r - 1.2, r + 1.7)); c0 = np.cos(np.radians(P[0][1][0])); hit = [any(np.hypot((g['ra'] - P[0][0][o]) * c0, g['dec'] - P[0][1][o]) * 3600 < .6 for g in G) for o in k]; res['planted_%.1f' % (r + dm)] = float(np.mean(hit)); print('planted r %.2f: found %d of %d (off the chips count as missed), chains in all %d' % (r + dm, sum(hit), len(k), len(G)), flush=True)
+        k = rg.choice(4000, 40, replace=False); c = [cat(i, [(p[0][o], p[1][o], r + dm) for o in k], back=(off[0], None if j == 0 else off[j])) for j, (i, p) in enumerate(zip(I, P))]; tie(c, off); G, _ = movers(I, c, P, (r - 1.2, r + 1.7)); c0 = np.cos(np.radians(P[0][1][0])); hit = [any(np.hypot((g['ra'] - P[0][0][o]) * c0, g['dec'] - P[0][1][o]) * 3600 < .6 for g in G) for o in k]; res['planted_%.1f' % (r + dm)] = float(np.mean(hit)); print('planted r %.2f: found %d of %d (off the chips count as missed), chains in all %d' % (r + dm, sum(hit), len(k), len(G)), flush=True)
     json.dump(res, open(f'{S}res/cfht_{no}.json', 'w'), default=float)
