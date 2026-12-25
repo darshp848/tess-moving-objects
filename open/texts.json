@@ -1,0 +1,141 @@
+{
+ "C17": {
+  "dig": [
+   [
+    "a",
+    3
+   ],
+   [
+    "e",
+    4
+   ],
+   [
+    "i",
+    3
+   ],
+   [
+    "q",
+    3
+   ],
+   [
+    "node",
+    3
+   ],
+   [
+    "peri",
+    2
+   ],
+   [
+    "r",
+    3
+   ]
+  ],
+  "top": "**Seen again.** Eleven images on seven nights, October 2018 to March 2019, S/N 5.5 to 20. Two nights (26 and 27 January 2019) were found in the search near the sector. October and November 2018 were predicted, with places and rule pushed before those images were opened. A second program, written without knowledge of the first, finds the source in all nine images it was given. No list we read holds it. That does not show that nobody has found it.",
+  "orbit": "A Centaur by the definition used here (q over 5.2 au, a under 30.07 au), 7.0 au from the Sun in February 2019, near the closest point of its orbit. **Tie to TESS:** the orbit from the images alone passes 1.8 arcsec from the TESS track at mid-sector, and its speed differs by 0.3 arcsec a day (TESS errors about 4 arcsec and 0.5 arcsec a day).",
+  "role": {
+   "c4d_190126_025108": "found",
+   "c4d_190126_034734": "same night",
+   "c4d_190126_035548": "same night, weak",
+   "c4d_190126_065453": "same night",
+   "c4d_190127_023608": "found",
+   "c4d_181113_074631": "predicted, passed",
+   "c4d_181113_075019": "predicted, passed",
+   "c4d_181114_073845": "predicted, passed",
+   "c4d_181016_084136": "predicted, passed",
+   "c4d_181105_082820": "predicted; on the orbit, but this field is too full to count",
+   "c4d_190307_020315": "predicted; as before"
+  },
+  "rest": "## Chance\n- Search near the sector alone: 143 of 300 moved clouds also hold some chain of three images, 33 of them as many chains as the true place (11%). Many faint red stars pass in the z images. **By itself this step would fail the 1 in 100 rule.**\n- First prediction (13 November g and r, 14 November r 2018): one chain in the region, and 0 of 1,000 moved regions hold one. Both steps together: under 1 in 1,000.\n- 16 October 2018: 1 of 100 moved places passes. 5 November 2018: 6 of 100. 7 March 2019: 18 of 100.\n\n## Failures and doubts\n- 16 February 2019 i, half a day from mid-sector, is not decided: the place lies among other sources, planted stars come back in 65% of cases, and nothing passes.\n- 2 May 2021 g: too shallow. 15 June 2023 r: 63 of 100 moved places pass, no decision. 1 August 2014: nothing on the orbit in two of three images; its brightness then is not known well enough to say what that means.\n- The place of 26 January 03:56 (S/N 5.5) is off by 0.45 arcsec, 3 times its error. The chi-square chance with it is 0.01, at the limit; the second program did not measure this image and gets 0.54.\n- A second TESS sector was not tried: the object is V 23.5 or fainter in every later sector.\n- All images come from one camera and five months.\n\n## Known objects\nNothing fits: see `KNOWN.md`. Two loose sightings of 2022 in the files of the Minor Planet Center could be joined with an early orbit, but moved lists gave as many."
+ },
+ "C73": {
+  "dig": [
+   [
+    "a",
+    2
+   ],
+   [
+    "e",
+    3
+   ],
+   [
+    "i",
+    2
+   ],
+   [
+    "q",
+    2
+   ],
+   [
+    "node",
+    1
+   ],
+   [
+    "peri",
+    1
+   ],
+   [
+    "r",
+    3
+   ]
+  ],
+  "top": "**Seen again.** Six images on three nights, 30 and 31 January and 7 February 2021, S/N 5.9 to 12. January was found in the search near the sector; 7 February was predicted to 1.6 arcsec, with place and rule pushed before the images were opened. A second program, written without knowledge of the first, finds the source on all three nights. No list we read holds it. That does not show that nobody has found it.",
+  "orbit": "5.1 au from the Sun, close to the nearest point of a long orbit. q is a little inside 5.2 au, so by the definition used here it is not a Centaur. Its Tisserand value for Jupiter is 2.75, like comets of Jupiter's family; it looks like a point in all images. **The arc is only 8 days, so a is good to about 1 au at best** (second program: 15.6 +- 0.8). **Tie to TESS:** 8 days of images are too short to run back 57 days without TESS; with TESS all fit (chi-square 5.7).",
+  "role": {
+   "c4d_210130_022954": "found",
+   "c4d_210131_011606": "found",
+   "c4d_210131_015951": "found",
+   "c4d_210131_023612": "found",
+   "c4d_210207_012850": "predicted, passed",
+   "c4d_210207_021930": "predicted, passed"
+  },
+  "rest": "## Chance\n- Search near the sector alone: the cloud is wide 57 days after mid-sector (about 260 x 120 arcsec, 1 sigma). 78 of 100 moved clouds hold some chain of three images, 2 of 100 as many as the true place. **By itself this step would fail the 1 in 100 rule.** What stood out: four images, two nights, all within 0.2 arcsec of one orbit.\n- Prediction for 7 February r: one source 0.5 arcsec from the place (1 sigma 1.6 x 1.4), 0 of 100 moved places pass. g, 50 minutes later: 0.13 arcsec from the place, 0 of 100. Both steps together: under 1 in 1,000.\n\n## Failures and doubts\n- 16 February 2021 r (bad seeing): a source of S/N 4.6 to 5.9 lies 1.0 arcsec from the place, but its shape fails. Not counted. 24 February 2021 i: nothing; planted stars come back in only 48%.\n- 23 October 2020 i, 42 days before mid-sector: 0.4 of the region is on the chips and several faint sources lie in it; no decision.\n- **The link to the TESS signal is weaker than for the other two.** The images fix the orbit only together with TESS. The object is real; that it is the TESS signal rests on the fit and on the chance numbers above.\n- No other year: earlier and later it is fainter or no image exists. Three nights of one camera.\n\n## Known objects\nSee `KNOWN.md`."
+ },
+ "C76": {
+  "dig": [
+   [
+    "a",
+    3
+   ],
+   [
+    "e",
+    4
+   ],
+   [
+    "i",
+    3
+   ],
+   [
+    "q",
+    3
+   ],
+   [
+    "node",
+    3
+   ],
+   [
+    "peri",
+    2
+   ],
+   [
+    "r",
+    3
+   ]
+  ],
+  "top": "**Seen again.** Eleven images on eleven nights, June 2019 to September 2024, S/N 5.4 to 13. Four nights of July 2023 were found in the search near the sector. The nights of 2024, 2020 and 2019 were predicted, with places and rules pushed before those images were opened. A second program, written without knowledge of the first, finds the source in all nine images it was given. No list we read holds it. That does not show that nobody has found it.",
+  "orbit": "A trans-Neptunian object that crosses Neptune's orbit, 27.6 au from the Sun, at the nearest point of its orbit in 2023. **Tie to TESS:** the orbit from the images alone passes 3.7 arcsec from the TESS track at mid-sector, and its speed differs by 0.6 arcsec a day (TESS errors about 4 arcsec and 0.5 arcsec a day per axis).",
+  "role": {
+   "c4d_230713_102047": "found",
+   "c4d_230717_093619": "found",
+   "c4d_230730_073116": "found",
+   "c4d_230731_064046": "found",
+   "c4d_230703_095542": "predicted; support only (shape)",
+   "c4d_240824_092036": "predicted, passed",
+   "c4d_240904_025650": "predicted, passed",
+   "c4d_201107_031321": "predicted; 3 of 100 moved places pass, limit was 2",
+   "c4d_201119_012607": "predicted, passed",
+   "c4d_191001_021333": "predicted; 16 of 100 moved places pass, does not count",
+   "c4d_190603_100206": "predicted; shape just over my limit, does not count"
+  },
+  "rest": "## Chance\n- Search near the sector alone: 0 of 300 moved clouds hold any chain of three images; the true place holds four images on four nights.\n- 24 August and 4 September 2024: one passing source in each region, on one orbit; 0 of 1,000 moved regions hold such a pair.\n- 19 November 2020 g: 1 of 100 moved places passes. 7 November 2020 g: 3 of 100, over the limit of 2, so by its own rule it does not count. 1 October 2019 i: 16 of 100. 3 June 2019 g: S/N 8.5, 0 of 100, but its axis ratio is 1.45 where my program allows 1.35. All four lie within 0.2 arcsec of one orbit.\n\n## Failures and doubts\n- 3 July 2023 z: S/N 5.4 (second program 5.0), long shape in the first program; the other z image of that night shows nothing (planted stars found in 63%).\n- 26 October 2022 r: no decision, seeing 2.7 arcsec. 5 September 2023 z: too shallow.\n- My first places of July 2023 were 0.2 arcsec off, because the sky map of those images is off against Gaia. The places here are tied to Gaia star by star.\n- Magnitudes: r 22.4 to 22.6, g 23.0 to 23.4, i 22.1 to 22.4, z 22.1 to 22.3; the first program is 0.1 to 0.3 fainter than the second.\n- One camera only.\n\n## Known objects\nNothing fits: see `KNOWN.md`. It is not 2025 VE39, which an older note had named as a weak idea."
+ }
+}
