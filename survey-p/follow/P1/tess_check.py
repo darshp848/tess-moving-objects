@@ -251,17 +251,36 @@ def where_(N, G, g, sel, noise):
     return o, np.sqrt(np.maximum(np.diag(C), 0)), float(np.sqrt(q.max()))
 
 
-def aper(d, Q, t, sel, R=(1, 2, 3), w=None):
-    """Mean light inside R pixels (sub-sampled circles) along the path."""
-    o = []; c = np.rint(Q[1]).astype(int); v, u = np.mgrid[-5:6, -5:6]; k = np.arange(len(t))[:, None, None]; D_ = d[k, c[:, 1, None, None] - Y0 + v, c[:, 0, None, None] - X0 + u]; e = (np.arange(4) - 1.5) / 4; f = Q[1] - c
-    for r in R:
-        m = sum((np.hypot(u + a - f[:, 0, None, None], v + b - f[:, 1, None, None]) < r) for a in e for b in e) / 16.; q = (D_ * m).sum((1, 2)); o.append(np.average(q[sel], weights=w[sel]))
-    return np.array(o)
+def aper(d, iv, Q, t, sel, R=(1, 2, 3)):
+    """Light inside R pixels: pixels averaged on a 0.5 px grid round the path with weights 1/variance, then summed over the circle."""
+    c = np.rint(Q[1]).astype(int); v, u = np.mgrid[-5:6, -5:6]; k = np.arange(len(t))[:, None, None]; y, x = c[:, 1, None, None] - Y0 + v, c[:, 0, None, None] - X0 + u; D_, W = d[k, y, x][sel], iv[k, y, x][sel]; f = (Q[1] - c)[sel]
+    a = np.floor((u - f[:, 0, None, None]) * 2 + 10).astype(int); b = np.floor((v - f[:, 1, None, None]) * 2 + 10).astype(int); g = (a >= 0) & (a < 20) & (b >= 0) & (b < 20); j = (b * 20 + a)[g]
+    s = np.bincount(j, (D_ * W)[g], 400) / np.maximum(np.bincount(j, W[g], 400), 1e-9); q = (np.arange(20) - 9.5) / 2; r = np.hypot(q[None], q[:, None]).ravel(); return np.array([s[r < x].mean() * np.pi * x * x for x in R])
+
+
+def width():
+    from search import prf; from scipy.ndimage import gaussian_filter
+    z = np.load(D + 'clean.npz'); d, var = z['d'], z['var']; c = np.load(D + 'cube.npz'); t, c = c['t'], c['c']; A = prf.model(83, 1, 4, 1540, 144); T = len(t); al = np.ones(T, bool); iv = 1 / var; Q = [q + [-.12, -.04] for q in paths3(t)]
+    offs = [(-18, 0), (18, 0), (0, 14), (0, -13), (-17, 13), (17, -12)]; ro = [(x, y) for x in range(-24, 25, 4) for y in range(-14, 15, 4) if np.hypot(x, y) > 6.5]; L = [('point', 0), ('FWHM 1 px', 1), ('FWHM 2 px', 2), ('FWHM 3 px', 3), ('FWHM 4 px', 4)]
+    AA = [(lambda a: a / a.sum() * 81)(gaussian_filter(A, w / 2.355 * 9) if w else A) for _, w in L]; k = np.arange(T)[:, None, None]; mv, mu = np.mgrid[-6:7, -6:7]
+    def fits_(dd, QQ):                                     # weighted fit of each source shape at one place: light, squared S/N
+        o = []
+        for a in AA: cc, K = kern(QQ, t, a, 6); y, x = cc[:, 1, None, None] - Y0 + mv, cc[:, 0, None, None] - X0 + mu; n, g = (dd[k, y, x] * iv[k, y, x] * K).sum(), (iv[k, y, x] * K * K).sum(); o.append((n / g, n / g**.5))
+        return np.array(o)
+    mine = aper(d, iv, Q, t, al); rn = np.array([aper(d, iv, [q + o for q in Q], t, al) for o in ro]); print('P1 light in 1, 2, 3 px', mine.round(3), 'other paths mean', rn.mean(0).round(3), 'scatter', rn.std(0).round(3), len(ro), 'paths', flush=True)
+    F0 = fits_(d, Q); rf = np.array([fits_(d, [q + o for q in Q])[:, 1] for o in ro[::2]]); sn = rf.std(0); C = np.cov(rn.T)
+    for (n, w), f, s in zip(L, F0, sn): print(f'fit {n}: light {f[0]:.2f} e/s, S/N formal {f[1]:.1f}, over scatter {f[1]/s:.1f}', flush=True)
+    for (n, w), a in list(zip(L, AA))[:4]:
+        ci = c.copy()
+        for o in offs: cc, K = kern([q + o for q in Q], t, a, 6); np.add.at(ci, (k, cc[:, 1, None, None] - Y0 + mv, cc[:, 0, None, None] - X0 + mu), K.astype('f4'))
+        di = clean(ci)[0] - d; ap = np.array([aper(di, iv, [q + o for q in Q], t, al) for o in offs]); m = ap.mean(0); Ci = np.linalg.inv(C); f = mine @ Ci @ m / (m @ Ci @ m); r = mine - f * m; ff = np.array([fits_(di, [q + o for q in Q])[:, 1] for o in offs]).mean(0)
+        print(f'injected {n}, 1 e/s: light in 1,2,3 px {m.round(3)} spread {ap.std(0).round(3)}, ratios {(m[1:]/m[0]).round(2)}; P1 total light {f:.2f} e/s, Tmag {20.44-2.5*np.log10(f):.2f}, V {21.09-2.5*np.log10(f):.2f}, chi2 {r @ Ci @ r:.1f} for 2; S/N of the five fitted shapes over that of the point fit {(ff/ff[0]).round(2)}', flush=True)
+    print('P1: ratios', (mine[1:] / mine[0]).round(2), 'S/N of the five shapes over that of the point fit', (F0[:, 1] / F0[0, 1]).round(2))
 
 
 def refine():
-    from search import prf; from scipy.ndimage import gaussian_filter
-    z = np.load(D + 'clean.npz'); d, var = z['d'], z['var']; cz = np.load(D + 'cube.npz'); t = cz['t']; A = prf.model(83, 1, 4, 1540, 144); Q = paths3(t); g = np.arange(-1.5, 1.51, .25); T = len(t); I = np.arange(T); R = json.load(open(D + 'run.json')); ns = R['plain'][0]['noise']; w = wcs(); out = {}
+    from search import prf
+    z = np.load(D + 'clean.npz'); d, var = z['d'], z['var']; cz = np.load(D + 'cube.npz'); t = cz['t']; A = prf.model(83, 1, 4, 1540, 144); Q = paths3(t); g = np.arange(-1.5, 1.51, .25); T = len(t); I = np.arange(T); R = json.load(open(D + 'run.json')); ns = R['plain'][0]['noise']; w = wcs()
     N, G = fine(d, var, Q, t, A, g); np.savez(D + 'fine.npz', N=N, G=G, g=g); pos = []; print('noise factor', ns)
     for n in (1, 3, 8):
         for k in range(n):
@@ -272,18 +291,6 @@ def refine():
         f, cv = np.polyfit(u, p8[:, a], 1, w=1 / p8[:, a + 2], cov='unscaled'); r = (p8[:, a] - np.polyval(f, u)) / p8[:, a + 2]; J = np.array([[-12.5, 1], [12.5, 1]]); er = np.sqrt(np.diag(J @ cv @ J.T))
         print(nm, f'line through 8 offsets: slope {f[0]:.3f} +- {cv[0, 0]**.5:.3f} px/day; at start and end {(J @ f).round(2)} +- {er.round(2)} px; chi2 {(r**2).sum():.1f} for 6')
     np.savez(D + 'pos.npz', p8=p8)
-    # light in circles against injected sources that go through the same cleaning
-    c = cz['c']; ww = 1 / np.median(var, (1, 2)); allb = I >= 0; offs = [(-18, 0), (18, 0), (0, 14), (0, -13), (-17, 13), (17, -12)]; mv, mu = np.mgrid[-6:7, -6:7]; F = 1.; al = {}
-    o0, *_ = where_(N, G, g, allb, ns); QQ = [q + o0 for q in Q]; mine = aper(d, QQ, t, allb, w=ww)
-    ro = [(x, y) for x in range(-24, 25, 6) for y in range(-14, 15, 4) if np.hypot(x, y) > 6.5]; rn = np.array([aper(d, [q + o for q in QQ], t, allb, w=ww) for o in ro]); sd = rn.std(0); print('P1 light in 1, 2, 3 px (e/s):', mine.round(3), 'random paths mean', rn.mean(0).round(3), 'scatter', sd.round(3), len(ro), 'paths')
-    for nm, sg in (('point', 0), ('Gaussian FWHM 1 px (21 arcsec)', 1 / 2.355), ('FWHM 2 px', 2 / 2.355), ('FWHM 3 px', 3 / 2.355)):
-        Ai = gaussian_filter(A, sg * 9) if sg else A; Ai = Ai / Ai.sum() * 81; ci = c.copy(); k = np.arange(T)[:, None, None]
-        for o in offs:
-            a, K = kern([q + o for q in QQ], t, Ai, 6); np.add.at(ci, (k, a[:, 1, None, None] - Y0 + mv, a[:, 0, None, None] - X0 + mu), (F * K).astype('f4'))
-        di = clean(ci)[0] - clean(c)[0] if sg == 0 else clean(ci)[0] - al['c0']
-        if sg == 0: al['c0'] = d
-        ap = np.array([aper(di, [q + o for q in QQ], t, allb, w=ww) for o in offs]); m = ap.mean(0); C = np.cov(rn.T); f = (mine @ np.linalg.solve(C, m)) / (m @ np.linalg.solve(C, m)); r = mine - f * m; x2 = r @ np.linalg.solve(C, r); fl = f * F; print(f'{nm}: injected 1 e/s gives {m.round(3)} (spread {ap.std(0).round(3)}); ratios 2px/1px {m[1]/m[0]:.2f}, 3px/1px {m[2]/m[0]:.2f}; best total light {fl:.3f} e/s = Tmag {20.44-2.5*np.log10(fl):.2f}, V {21.09-2.5*np.log10(fl):.2f}; chi2 {x2:.1f} for 2', flush=True)
-    print('P1 ratios', (mine[1:] / mine[0]).round(2), '+-', (sd[1:] / mine[0]).round(2)); np.savez(D + 'pos.npz', p8=p8, mine=mine)
 
 
 def trims():

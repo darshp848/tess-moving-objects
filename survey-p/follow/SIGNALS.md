@@ -28,3 +28,15 @@ Images were opened for P1 only (25 December 2026, 02:21 to 02:27 UTC, after the 
 - **9 September first failed** because the star list (Gaia, copy at Harvard) came back empty for two of four images. The same request answered minutes later. An empty list is now asked for again; no other setting was changed. The first run is kept in `P1/look_first_run.json`.
 - **Not looked at:** DECam 26 August 2024 (region 141 arcsec, limit 120), ZTF, two Mt Lemmon nights with regions over 120 arcsec.
 - **Next:** Sector 70. Box in `P1/box_s0070.json`, written 02:32 UTC before that sector was searched; test in `match.py`.
+
+## P4 and P5: written 25 December 2026, 03:22 UTC, before any image was opened
+| Name | Field, range | z | x, y | px/day | V pipeline (likely V) | From TESS alone | Picture |
+|---|---|---|---|---|---|---|---|
+| P4 | S83 1-3 slow | 8.5 | 2014, 1917 | 3.4 | 23.0 (22.2 to 22.8) | 41 to 58 au, tilt not measured | small point, both halves 6.2 and 5.7; seven of eight parts positive, the first is off the chip |
+| P5 | S83 1-4 slow | 7.7 | 1675, 526 | 3.6 | 22.8 (22.0 to 22.6) | 38 to 55 au, tilt not measured | small point, steady growth |
+
+Likely V: the pipeline value less 0.18 to 0.80 mag, the spread on ten known objects of this night. Places: `P4/places.json`, `P5/places.json`.
+**Expected S/N of one night before looking**, from the depth of earlier nights of the same cameras (S/N 5 at G 22.0 to 22.2 for Mt Lemmon, 23.1 to 23.3 for one DECam i image under a clear sky), with G equal to V: 
+- P4: Mt Lemmon 2.4 to 5; DECam 6 to 14.
+- P5: Mt Lemmon 2.9 to 6; DECam 8 to 17.
+So Mt Lemmon alone will probably not reach S/N 5 on two nights. No spot there means little. The DECam night is the real test. The sum over all nights is support only.
