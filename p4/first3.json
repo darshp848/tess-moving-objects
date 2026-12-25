@@ -1,0 +1,157 @@
+{
+ "cfht-602494": {
+  "test": {
+   "image": "cfht-602494",
+   "lim5": 23.48,
+   "planted_mag": 21.92504911516774,
+   "planted_found": 1.0,
+   "planted_scatter": [
+    0.021,
+    0.022
+   ],
+   "shape_limits": [
+    0.7,
+    1.4,
+    1.6
+   ],
+   "moved": [
+    1,
+    1000
+   ]
+  },
+  "sources": [
+   {
+    "ra": 329.36639385145924,
+    "dec": -7.578173840481233,
+    "sn": 28.3,
+    "mag": 21.6,
+    "width": 0.95,
+    "ratio": 1.12,
+    "rms": [
+     0.024,
+     0.024
+    ],
+    "x": 1409.8,
+    "y": 1386.8,
+    "n_gaia": 99,
+    "dE": -0.5,
+    "dN": -0.7,
+    "other": [
+     -0.0,
+     1.0,
+     0.9
+    ],
+    "ok": true
+   }
+  ],
+  "fwhm": 0.72,
+  "n_gaia": 99,
+  "other_nights": [
+   "decam-768266-S10",
+   "decam-679792-S9",
+   "decam-768670-S10"
+  ],
+  "passing": 1,
+  "ra": 329.36639377119656,
+  "dec": -7.578173442177344,
+  "rms": [
+   0.024,
+   0.024
+  ],
+  "planted_error": 0.013,
+  "sn": 28.3,
+  "mag": 21.6,
+  "width": 0.95,
+  "ratio": 1.12,
+  "free_fit": [
+   329.36639385145924,
+   -7.578173840481233
+  ],
+  "x": 1409.8,
+  "y": 1386.8,
+  "mjd": 52163.39821817129,
+  "exp": 80.0,
+  "band": "R",
+  "dE": -0.501,
+  "dN": -0.702,
+  "limits": [
+   0.7,
+   1.4,
+   1.6
+  ],
+  "other": [
+   {
+    "image": "decam-768266-S10",
+    "sn": -0.0,
+    "neighbour_within_2arcsec": 0.0
+   },
+   {
+    "image": "decam-679792-S9",
+    "sn": 1.0,
+    "neighbour_within_2arcsec": 1.0
+   },
+   {
+    "image": "decam-768670-S10",
+    "sn": 0.9,
+    "neighbour_within_2arcsec": 1.2
+   }
+  ],
+  "bad_near": false,
+  "edge": 670,
+  "blend": false,
+  "accepted": true
+ },
+ "cfht-602495": {
+  "test": {
+   "image": "cfht-602495",
+   "lim5": 23.32,
+   "planted_mag": 23.325052344972956,
+   "planted_found": 0.47,
+   "planted_scatter": [
+    0.094,
+    0.086
+   ],
+   "shape_limits": [
+    0.63,
+    1.49,
+    3.1
+   ],
+   "moved": [
+    7,
+    1000
+   ]
+  },
+  "sources": [
+   {
+    "ra": 329.36634987583125,
+    "dec": -7.578179274014098,
+    "sn": 22.4,
+    "mag": 21.69,
+    "width": 1.11,
+    "ratio": 1.09,
+    "rms": [
+     0.026,
+     0.026
+    ],
+    "x": 1411.0,
+    "y": 1384.4,
+    "n_gaia": 98,
+    "dE": -0.5,
+    "dN": -0.68,
+    "other": [
+     1.0,
+     0.9
+    ],
+    "ok": false
+   }
+  ],
+  "fwhm": 0.75,
+  "n_gaia": 98,
+  "other_nights": [
+   "decam-679792-S9",
+   "decam-768670-S10",
+   "decam-768265-S2"
+  ],
+  "passing": 0
+ }
+}
