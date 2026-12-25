@@ -110,6 +110,20 @@ Rule and places were on `origin/survey-p` before an image was opened: `P4r3/plac
 - **Known?** SkyBoT (IMCE) lists no known object at the place on three of these dates. The MPC orbit file has nothing like it. The published lists were checked again with this orbit at 04:26 to 04:31 UTC: no match (`P4known.md`).
 - **Not looked at:** six CFHT images in u and CaHK (too shallow), SDSS and Pan-STARRS single images, Subaru HSC (account), the NOIRLab archive (does not answer).
 
+### Count on shifted copies for round 3, 25 December 2026, 04:52 to 04:58 UTC
+Plan written before (`P4r3/copies_rule.md`), numbers in `P4r3/copies.json`, program `copies.py`. The whole search of round 3 (three r images of 21 and 25 July and 21 August 2017, same regions, same steps, one orbit with TESS and the 12 places of 2023 to 2025) was moved to other parts of the same exposures.
+
+| | Copies |
+|---|---|
+| Independent copies that could be used (129 on the same chips, 150 on a second chip of each exposure) | 279 |
+| with a spot of S/N 5 on one night | 18 |
+| with spots on two or three nights | **0** |
+| with two or three nights linked on one orbit | **0** |
+
+**Chance: 1 in 280 (0.0036) at most, under the limit of 1 in 100.** 0.0036 is the smallest number that 279 copies can give. The real place, sent through the same code, has all three nights on one orbit (S/N 12.9, 10.4 and 9.2). No region touches another or the real one on any night. Step b (2015) was not needed for any copy, so the 2015 hit is not part of this number.
+- **What the number does not hold:** it was counted after the result was known. It covers round 3 only. Rounds 1 and 2 supplied the orbit; if they had been wrong, round 3 would have found nothing.
+- **With this, the points of `tasks/open.md`, step 5, are met as far as this desk can tell:** single images of more than two nights at S/N 5 or more, one orbit with the first sector, nothing there on other dates, chance under 1 in 100 on shifted copies. The word is for the lead and the reviewer to decide. Until then: linked candidate.
+
 ## P5, same time
 **No round 2.** Its only spot (30 October 2024, S/N 5.4) is not supported: on the orbit through it three deeper nights should show S/N 6 to 7 and give about 2. So there is no start that keeps the rules. P5 stays open, with weak support from the sum (2 of 300). The next test is a second TESS sector (S42 2-2).
 
