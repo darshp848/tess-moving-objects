@@ -2,7 +2,7 @@
 
 Written @TIME@ by a helper of session open-1. No astronomer has checked this work. Nothing was sent to anyone.
 
-**Four of the 64 are objects listed by others: C9, C28, C48 and C69.** For the other 60 no listed object was found in the lists below. That does not mean that nobody knows them.
+**Four of the 64 are objects listed by others: C9, C28, C48 and C69.** A fifth, **C44, was measured by others** (Euclid, November 2023) and lies unlinked and without a name in the MPC tracklet file. For the other 59 no listed object was found in the lists below. That does not mean that nobody knows them.
 
 ## The four
 | Signal | Object | Credit | Places used | Orbit minus track | Second TESS peak |
@@ -35,6 +35,25 @@ All 64 were run again, each with three moved copies. **No further match.** The f
 - C39, C70 and C74 have no ground places; orbit clouds only: nothing.
 - C25 with its second sector (S46 1-2): nothing. The nearest orbit of any kind is 6.2 arcmin off; SkyBoT gives the nearest at 344". 17 tracklets within 3 years move alike, moved copies give 18 to 31. The orbit is loose (error 17 arcmin in mid-2022, 4 deg in 2024).
 - **A9 of this project** (S11 1-4 and S37 1-2, q 16.7 au, i 151): checked on the same repaired lists, because the same fault could have hidden a match. Nothing: no orbit on its own day, no tracklet, no published place (the nearest is 11 arcmin off, a list of stars), no orbit of like shape. It is not DSO0004.
+
+## C25, C35, C39 and C44, checked again with better orbits
+Written @TIME@. Program `pin.py`: orbit from the ground or ZTF places and the blind TESS track, then all lists (repaired reported lists, all MPCORB orbits and comets at the date and on their own last day, tracklets of 1995 to 2026, published places), with moved copies. JPL sb_ident and SkyBoT at the dates.
+
+| | C25 | C35 | C39 | C44 |
+|---|---|---|---|---|
+| Orbit used: a, e, i, r | 14.2, 0.57, 10.94, 6.27 | 29.9, 0.38, 30.11, 18.9 | 24 (22 to 29), 0.54, 21.45, 12.06 | 10.10, 0.468, 21.613, 6.26 |
+| Places | S46 (3), Mt Lemmon 5 January 2022, S47 track | ZTF sums, August to December 2019, S17 track | TESS S44 to S46, Mt Lemmon 6 January 2022 | ZTF sums, October and November 2020, S31 track, **Euclid November 2023** |
+| Error in January 2020 / 2024 / 2026 | 2.8 / 1.3 / 3.0 deg | 4" / 6' / 13' | 1.1 deg / 38' / 2.0 deg | 22" / 2" / 1' |
+| Nearest catalogue orbit | 5.1', an asteroid at 2.6 au | 7.9', an asteroid | 2.3' in our two-body step; JPL and SkyBoT say 344", an asteroid that moves 4 times faster | 4.8', an asteroid; 2014 SA404 at 40 au is 5' off and much slower |
+| Tracklets with a joint orbit (moved copies) | 0 of 27 (0 to 1) | 1 of 40, July 2007 (0 to 10): chance | 0 of 60 (0 to 4) | **ELC000Q**, see below; no other |
+| Published places | none | none | none that fits | none (nearest 2.6') |
+| Result | **nothing** | **nothing** | **nothing** | **measured by others, unlinked** |
+
+**C44 = the isolated tracklets ELC000Q.** 159 places from the Euclid spacecraft (station 273), 21 to 23 November 2023, G 22.6 to 22.9, near RA 150.19, Dec +2.36. They are in the MPC file of tracklets that belong to no known orbit. The credit for these places belongs to those who sent them; the file does not name them. One orbit joins the ZTF places and the TESS track of 2020 with the Euclid places, seen from where Euclid was: chi2 1.7 for 30, Euclid residuals under 0.05". With the Euclid places moved by 0.3 to 3 deg (24 copies) the lowest chi2 is 2,082. The orbit of 2020 alone was 647" off in RA, inside its error of about 26', and less than 0.5" off in Dec. No MPC orbit, comet, reported list or other tracklet fits the joint orbit, so I found no name for it. Doubts: the ZTF places come from a sum of images, not from single images, and the ZTF places used here were taken from one fitted orbit, so the chi2 is too low. State of the joint orbit: `known.json`, key `c44_euclid`.
+
+- C35 and this project's A7 have like tilts but different planes (node 353 and 300). None of the four falls on another peak of z 7 or more of the project's fields with the right motion, so none is one of its A-objects.
+- Tracklets from spacecraft are treated by the main programs as seen from the Earth's centre. They were compared again for these four and for C17, C28, C73 and C76 with room for the parallax: only ELC000Q fits. For the other signals a Euclid or other spacecraft tracklet could have been missed.
+- C25 and C39 have loose orbits: lists of 2024 and later test them weakly.
 
 ## The three signals seen again
 Written 25 December 2026, 02:07 UTC; repeated with the repaired lists. C73 (A34), C17 (A33) and C76 (A35) now have ground places on several nights. I fitted each orbit again from those places and the track. **Nothing listed fits any of the three.** That is a statement about these lists on this date, not about priority.
