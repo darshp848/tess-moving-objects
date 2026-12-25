@@ -1,0 +1,2261 @@
+{
+ "made": "25 December 2026, before the reviewer opened the numbers of the session",
+ "status": "Made by an AI program. No astronomer has checked it. Nothing was sent to anyone.",
+ "method": "Aperture photometry, radius 0.68 FWHM, sky annulus 3 to 5 FWHM. S/N = aperture flux over the scatter of the same aperture at up to 400 blank places near by. Centroid = Gaussian-window first moment, iterated. Tie to Gaia DR3 moved to the date, polynomial order 1 to 3 by leave-one-out scatter. Error = planted-copy centroid scatter, tie error and floor (0.02 CFHT, 0.03 DECam). Magnitude from Pan-STARRS DR2 mean PSF magnitudes, same aperture, no color term. Sources from S/N 3 are listed.",
+ "seen_by_accident": "nothing",
+ "places": [
+  {
+   "id": "M01",
+   "image": "Blanco DECam, exposure 1320908, detector N18",
+   "chip": "1320908-N18",
+   "band": "i",
+   "utc_mid": "2024-08-24T09:13:18.234Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 90.0,
+   "fwhm_arcsec": 1.662,
+   "aperture_radius_arcsec": 1.13,
+   "tie": {
+    "stars": 105,
+    "order": 3,
+    "loo": [
+     0.0139,
+     0.0152
+    ],
+    "header_minus_gaia": [
+     -0.045,
+     0.105
+    ]
+   },
+   "place_xy": [
+    1358.7,
+    2967.8
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 153.34,
+   "limit_5sigma_mag": 22.39,
+   "sources": [
+    {
+     "x": 1361.3844150995062,
+     "y": 2970.6180276032856,
+     "snr": 11.26,
+     "centroid_ok": true,
+     "ra_deg": 351.6814494,
+     "dec_deg": -19.0755427,
+     "header_ra": 351.6814338,
+     "header_dec": -19.075517,
+     "err_ra_arcsec": 0.095,
+     "err_dec_arcsec": 0.095,
+     "centroid_err": 0.09,
+     "mag": 21.51,
+     "mag_err": 0.14,
+     "width_ratio": 0.82,
+     "planted_width_95": [
+      0.84,
+      1.33
+     ],
+     "chance_false_peak": 0.01,
+     "dist_from_place_arcsec": 1.02,
+     "nearest_gaia_arcsec": 48.73,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 684
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -1.8,
+      "mag": null,
+      "lim5": 24.95,
+      "peak1as": -0.2
+     },
+     "r": "empty",
+     "i": {
+      "snr": -0.9,
+      "mag": null,
+      "lim5": 23.88,
+      "peak1as": 0.6
+     },
+     "z": {
+      "snr": -1.6,
+      "mag": null,
+      "lim5": 23.14,
+      "peak1as": 0.8
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "",
+   "other_nights_single_images": [
+    {
+     "id": "M01",
+     "other": "884939-S31",
+     "band": "i",
+     "utc": "2019-08-10T06:38:25.102Z",
+     "snr_at_place": 1.22,
+     "max_snr_within_1arcsec": 1.53,
+     "limit_5sigma_mag": 22.98,
+     "our_mag": 21.51,
+     "our_band": "i",
+     "expected_snr_same_band": 19.3
+    },
+    {
+     "id": "M01",
+     "other": "900087-N5",
+     "band": "i",
+     "utc": "2019-10-02T03:31:55.746Z",
+     "snr_at_place": -2.67,
+     "max_snr_within_1arcsec": 0.26,
+     "limit_5sigma_mag": 23.22,
+     "our_mag": 21.51,
+     "our_band": "i",
+     "expected_snr_same_band": 24.2
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "image": "Blanco DECam, exposure 960161, detector S26",
+   "chip": "960161-S26",
+   "band": "i",
+   "utc_mid": "2021-01-26T05:33:30.215Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 64.0,
+   "fwhm_arcsec": 0.822,
+   "aperture_radius_arcsec": 0.559,
+   "tie": {
+    "stars": 237,
+    "order": 3,
+    "loo": [
+     0.0087,
+     0.0095
+    ],
+    "header_minus_gaia": [
+     0.039,
+     0.024
+    ]
+   },
+   "place_xy": [
+    446.2,
+    323.3
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 63.53,
+   "limit_5sigma_mag": 23.03,
+   "sources": [
+    {
+     "x": 456.9194300363334,
+     "y": 326.38113253055417,
+     "snr": 3.04,
+     "centroid_ok": true,
+     "ra_deg": 149.0535399,
+     "dec_deg": -22.1168629,
+     "header_ra": 149.0535531,
+     "header_dec": -22.1168525,
+     "err_ra_arcsec": 0.164,
+     "err_dec_arcsec": 0.164,
+     "centroid_err": 0.161,
+     "mag": 23.57,
+     "mag_err": 0.37,
+     "width_ratio": 0.35,
+     "planted_width_95": [
+      0.22,
+      2.7
+     ],
+     "chance_false_peak": 0.25,
+     "dist_from_place_arcsec": 2.92,
+     "nearest_gaia_arcsec": 19.29,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 326
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 10.1,
+      "mag": 24.08,
+      "lim5": 24.84,
+      "peak1as": 11.5
+     },
+     "r": {
+      "snr": 15.0,
+      "mag": 23.43,
+      "lim5": 24.62,
+      "peak1as": 16.3
+     },
+     "i": {
+      "snr": 7.4,
+      "mag": 23.23,
+      "lim5": 23.66,
+      "peak1as": 7.6
+     },
+     "z": {
+      "snr": 8.2,
+      "mag": 22.68,
+      "lim5": 23.22,
+      "peak1as": 9.3
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "only a peak of S/N 3.0 at 2.9 arcsec, below 3.5; the stack has a fixed source there in all bands",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M03",
+   "image": "Blanco DECam, exposure 289885, detector N19",
+   "chip": "289885-N19",
+   "band": "g",
+   "utc_mid": "2014-03-05T06:10:55.075Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 160.0,
+   "fwhm_arcsec": 1.37,
+   "aperture_radius_arcsec": 0.932,
+   "tie": {
+    "stars": 87,
+    "order": 3,
+    "loo": [
+     0.0096,
+     0.0192
+    ],
+    "header_minus_gaia": [
+     0.043,
+     0.016
+    ]
+   },
+   "place_xy": [
+    978.5,
+    3514.2
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 58.6,
+   "limit_5sigma_mag": 23.84,
+   "sources": [
+    {
+     "x": 983.4809045564557,
+     "y": 3515.108247634373,
+     "snr": 8.16,
+     "centroid_ok": true,
+     "ra_deg": 163.6848393,
+     "dec_deg": -4.6016114,
+     "header_ra": 163.6848355,
+     "header_dec": -4.6015716,
+     "err_ra_arcsec": 0.091,
+     "err_dec_arcsec": 0.092,
+     "centroid_err": 0.086,
+     "mag": 23.31,
+     "mag_err": 0.14,
+     "width_ratio": 0.9,
+     "planted_width_95": [
+      0.77,
+      1.4
+     ],
+     "chance_false_peak": 0.0167,
+     "dist_from_place_arcsec": 1.33,
+     "nearest_gaia_arcsec": 11.7,
+     "dq_7x7": {
+      "0": 9,
+      "128": 40
+     },
+     "edge_px": 578
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -0.5,
+      "mag": null,
+      "lim5": 24.91,
+      "peak1as": 1.3
+     },
+     "r": {
+      "snr": 1.0,
+      "mag": 26.02,
+      "lim5": 24.23,
+      "peak1as": 1.6
+     },
+     "i": {
+      "snr": 0.3,
+      "mag": 26.58,
+      "lim5": 23.34,
+      "peak1as": 1.0
+     },
+     "z": {
+      "snr": 1.1,
+      "mag": 24.86,
+      "lim5": 23.18,
+      "peak1as": 1.3
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "mask value 128 (pixels that differ between exposures) covers the source; I did not treat it as a defect",
+   "other_nights_single_images": [
+    {
+     "id": "M03",
+     "other": "743009-N19",
+     "band": "g",
+     "utc": "2018-05-06T01:21:38.499Z",
+     "snr_at_place": 0.61,
+     "max_snr_within_1arcsec": 1.31,
+     "limit_5sigma_mag": 23.24,
+     "our_mag": 23.31,
+     "our_band": "g",
+     "expected_snr_same_band": 4.7
+    },
+    {
+     "id": "M03",
+     "other": "633965-N4",
+     "band": "g",
+     "utc": "2017-03-27T00:55:55.744Z",
+     "snr_at_place": -0.3,
+     "max_snr_within_1arcsec": 2.5,
+     "limit_5sigma_mag": 23.89,
+     "our_mag": 23.31,
+     "our_band": "g",
+     "expected_snr_same_band": 8.5
+    }
+   ]
+  },
+  {
+   "id": "M04",
+   "image": "Blanco DECam, exposure 414278, detector N14",
+   "chip": "414278-N14",
+   "band": "r",
+   "utc_mid": "2015-02-25T09:05:17.088Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 30.0,
+   "fwhm_arcsec": 1.479,
+   "aperture_radius_arcsec": 1.006,
+   "tie": {
+    "stars": 107,
+    "order": 3,
+    "loo": [
+     0.0319,
+     0.03
+    ],
+    "header_minus_gaia": [
+     -0.018,
+     0.025
+    ]
+   },
+   "place_xy": [
+    514.0,
+    865.4
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 42.87,
+   "limit_5sigma_mag": 22.61,
+   "sources": [
+    {
+     "x": 519.4936847043413,
+     "y": 860.5944063336492,
+     "snr": 4.34,
+     "centroid_ok": true,
+     "ra_deg": 162.1545023,
+     "dec_deg": -6.7531782,
+     "header_ra": 162.1544944,
+     "header_dec": -6.753164,
+     "err_ra_arcsec": 0.194,
+     "err_dec_arcsec": 0.194,
+     "centroid_err": 0.191,
+     "mag": 22.76,
+     "mag_err": 0.26,
+     "width_ratio": 0.87,
+     "planted_width_95": [
+      0.51,
+      1.88
+     ],
+     "chance_false_peak": 0.0267,
+     "dist_from_place_arcsec": 1.91,
+     "nearest_gaia_arcsec": 20.0,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 519
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 0.3,
+      "mag": 27.77,
+      "lim5": 24.82,
+      "peak1as": 0.5
+     },
+     "r": {
+      "snr": 6.8,
+      "mag": 24.01,
+      "lim5": 24.35,
+      "peak1as": 7.1
+     },
+     "i": {
+      "snr": 0.1,
+      "mag": 27.44,
+      "lim5": 23.5,
+      "peak1as": 0.7
+     },
+     "z": {
+      "snr": 0.4,
+      "mag": 26.05,
+      "lim5": 23.28,
+      "peak1as": 1.7
+     }
+    }
+   ],
+   "reviewer_label": "weak",
+   "reviewer_reason": "the DR10 r stack has S/N 7 at this place, but that stack holds the exposures of this same night (414276 to 414279 are listed); the source is also present in 414277 and 414279; absent in two other nights and in the g, i, z stacks; one of the two nights is deep enough for S/N 5",
+   "other_nights_single_images": [
+    {
+     "id": "M04",
+     "other": "541753-S28",
+     "band": "r",
+     "utc": "2016-05-13T23:54:44.649Z",
+     "snr_at_place": -0.26,
+     "max_snr_within_1arcsec": 1.78,
+     "limit_5sigma_mag": 22.64,
+     "our_mag": 22.76,
+     "our_band": "r",
+     "expected_snr_same_band": 4.5
+    },
+    {
+     "id": "M04",
+     "other": "624906-S28",
+     "band": "r",
+     "utc": "2017-03-02T04:08:30.488Z",
+     "snr_at_place": 1.83,
+     "max_snr_within_1arcsec": 2.4,
+     "limit_5sigma_mag": 23.66,
+     "our_mag": 22.76,
+     "our_band": "r",
+     "expected_snr_same_band": 11.4
+    },
+    {
+     "id": "M04",
+     "other": "414277-N14",
+     "band": "r",
+     "utc": "2015-02-25T09:04:20.840Z",
+     "snr_at_place": 4.05,
+     "max_snr_within_1arcsec": 4.05,
+     "limit_5sigma_mag": 22.42,
+     "our_mag": 22.76,
+     "our_band": "r",
+     "expected_snr_same_band": 3.7
+    },
+    {
+     "id": "M04",
+     "other": "414279-N14",
+     "band": "r",
+     "utc": "2015-02-25T09:06:14.419Z",
+     "snr_at_place": 5.36,
+     "max_snr_within_1arcsec": 5.63,
+     "limit_5sigma_mag": 22.52,
+     "our_mag": 22.76,
+     "our_band": "r",
+     "expected_snr_same_band": 4.0
+    },
+    {
+     "id": "M04",
+     "other": "414276-N14",
+     "band": "r",
+     "utc": "2015-02-25T09:03:24.645Z",
+     "snr_at_place": 4.33,
+     "max_snr_within_1arcsec": 5.04,
+     "limit_5sigma_mag": 22.69,
+     "our_mag": 22.76,
+     "our_band": "r",
+     "expected_snr_same_band": 4.7
+    }
+   ]
+  },
+  {
+   "id": "M06",
+   "image": "Blanco DECam, exposure 193623, detector N20",
+   "chip": "193623-N20",
+   "band": "z",
+   "utc_mid": "2013-04-03T04:31:15.574Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 100.0,
+   "fwhm_arcsec": 1.013,
+   "aperture_radius_arcsec": 0.689,
+   "tie": {
+    "stars": 92,
+    "order": 3,
+    "loo": [
+     0.0074,
+     0.008
+    ],
+    "header_minus_gaia": [
+     0.096,
+     0.155
+    ]
+   },
+   "place_xy": [
+    1276.9,
+    1233.3
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 95.87,
+   "limit_5sigma_mag": 22.77,
+   "sources": [
+    {
+     "x": 1288.4264352456141,
+     "y": 1234.1818636102537,
+     "snr": 3.68,
+     "centroid_ok": true,
+     "ra_deg": 164.4065813,
+     "dec_deg": -2.3928726,
+     "header_ra": 164.4066045,
+     "header_dec": -2.3928255,
+     "err_ra_arcsec": 0.152,
+     "err_dec_arcsec": 0.152,
+     "centroid_err": 0.149,
+     "mag": 23.11,
+     "mag_err": 0.3,
+     "width_ratio": 1.21,
+     "planted_width_95": [
+      0.42,
+      2.1
+     ],
+     "chance_false_peak": 0.1033,
+     "dist_from_place_arcsec": 3.02,
+     "nearest_gaia_arcsec": 36.41,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 757
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 6.7,
+      "mag": 24.81,
+      "lim5": 25.12,
+      "peak1as": 7.1
+     },
+     "r": {
+      "snr": 5.4,
+      "mag": 24.04,
+      "lim5": 24.12,
+      "peak1as": 6.2
+     },
+     "i": {
+      "snr": 2.0,
+      "mag": 24.02,
+      "lim5": 23.05,
+      "peak1as": 2.6
+     },
+     "z": {
+      "snr": 5.2,
+      "mag": 23.55,
+      "lim5": 23.59,
+      "peak1as": 5.6
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "only a peak of S/N 3.7 at 3.0 arcsec, a fixed source in the g, r and z stacks",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M07",
+   "image": "Blanco DECam, exposure 420185, detector N1",
+   "chip": "420185-N1",
+   "band": "i",
+   "utc_mid": "2015-03-10T04:27:45.737Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 30.0,
+   "fwhm_arcsec": 0.889,
+   "aperture_radius_arcsec": 0.605,
+   "tie": {
+    "stars": 111,
+    "order": 3,
+    "loo": [
+     0.0101,
+     0.0098
+    ],
+    "header_minus_gaia": [
+     -0.024,
+     -0.009
+    ]
+   },
+   "place_xy": [
+    694.9,
+    2427.1
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 43.12,
+   "limit_5sigma_mag": 22.53,
+   "sources": [],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 0.4,
+      "mag": 27.51,
+      "lim5": 24.82,
+      "peak1as": 1.3
+     },
+     "r": {
+      "snr": -0.5,
+      "mag": null,
+      "lim5": 23.99,
+      "peak1as": 2.0
+     },
+     "i": {
+      "snr": -0.4,
+      "mag": null,
+      "lim5": 23.53,
+      "peak1as": 1.0
+     },
+     "z": {
+      "snr": -0.5,
+      "mag": null,
+      "lim5": 23.34,
+      "peak1as": 0.7
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "nothing at S/N 3 or more within 3 arcsec",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M09",
+   "image": "CFHT MegaCam, archive CADC, file 789146p",
+   "chip": "cfht-789146",
+   "band": "i",
+   "utc_mid": "2005-04-15T06:01:35.275Z",
+   "time_fields": "DATE-OBS + UTC-OBS (start) + EXPTIME/2",
+   "exptime": 615.0709839,
+   "fwhm_arcsec": 0.786,
+   "aperture_radius_arcsec": 0.534,
+   "tie": {
+    "stars": 21,
+    "order": 2,
+    "loo": [
+     0.0083,
+     0.0055
+    ],
+    "header_minus_gaia": [
+     -0.835,
+     -0.733
+    ]
+   },
+   "place_xy": [
+    993.7,
+    562.5
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 314.23,
+   "limit_5sigma_mag": 24.24,
+   "sources": [
+    {
+     "x": 996.9891664674587,
+     "y": 563.8020694049146,
+     "snr": 12.62,
+     "centroid_ok": true,
+     "ra_deg": 134.8680954,
+     "dec_deg": -3.8197277,
+     "header_ra": 134.8678368,
+     "header_dec": -3.819936,
+     "err_ra_arcsec": 0.039,
+     "err_dec_arcsec": 0.039,
+     "centroid_err": 0.033,
+     "mag": 23.23,
+     "mag_err": 0.09,
+     "width_ratio": 0.89,
+     "planted_width_95": [
+      0.84,
+      158.26
+     ],
+     "chance_false_peak": 0.0733,
+     "dist_from_place_arcsec": 0.66,
+     "nearest_gaia_arcsec": 37.37,
+     "dq_7x7": null,
+     "edge_px": 563
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -1.5,
+      "mag": null,
+      "lim5": 24.67,
+      "peak1as": 1.2
+     },
+     "r": {
+      "snr": -0.4,
+      "mag": null,
+      "lim5": 23.9,
+      "peak1as": 1.1
+     },
+     "i": {
+      "snr": -1.7,
+      "mag": null,
+      "lim5": 23.72,
+      "peak1as": -0.4
+     },
+     "z": {
+      "snr": -1.5,
+      "mag": null,
+      "lim5": 23.08,
+      "peak1as": 0.9
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "",
+   "other_nights_single_images": [
+    {
+     "id": "M09",
+     "other": "cfht-831433",
+     "band": "i",
+     "utc": "2005-12-27T10:20:25.270Z",
+     "snr_at_place": -1.23,
+     "max_snr_within_1arcsec": 0.23,
+     "limit_5sigma_mag": 24.0,
+     "our_mag": 23.23,
+     "our_band": "i",
+     "expected_snr_same_band": 10.1
+    },
+    {
+     "id": "M09",
+     "other": "cfht-987069",
+     "band": "i",
+     "utc": "2008-05-04T06:00:42.294Z",
+     "snr_at_place": 0.2,
+     "max_snr_within_1arcsec": 2.37,
+     "limit_5sigma_mag": 24.49,
+     "our_mag": 23.23,
+     "our_band": "i",
+     "expected_snr_same_band": 16.0
+    }
+   ]
+  },
+  {
+   "id": "M10",
+   "image": "Blanco DECam, exposure 420185, detector N1",
+   "chip": "420185-N1",
+   "band": "i",
+   "utc_mid": "2015-03-10T04:27:45.737Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 30.0,
+   "fwhm_arcsec": 0.889,
+   "aperture_radius_arcsec": 0.605,
+   "tie": {
+    "stars": 111,
+    "order": 3,
+    "loo": [
+     0.0101,
+     0.0098
+    ],
+    "header_minus_gaia": [
+     -0.024,
+     -0.009
+    ]
+   },
+   "place_xy": [
+    729.5,
+    2287.8
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 38.7,
+   "limit_5sigma_mag": 22.65,
+   "sources": [
+    {
+     "x": 729.1944424586078,
+     "y": 2282.521838095452,
+     "snr": 9.53,
+     "centroid_ok": true,
+     "ra_deg": 161.6571698,
+     "dec_deg": -6.6567388,
+     "header_ra": 161.6571645,
+     "header_dec": -6.6567416,
+     "err_ra_arcsec": 0.069,
+     "err_dec_arcsec": 0.069,
+     "centroid_err": 0.062,
+     "mag": 21.95,
+     "mag_err": 0.15,
+     "width_ratio": 1.22,
+     "planted_width_95": [
+      0.85,
+      1.37
+     ],
+     "chance_false_peak": 0.0067,
+     "dist_from_place_arcsec": 1.39,
+     "nearest_gaia_arcsec": 23.5,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 729
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -0.3,
+      "mag": null,
+      "lim5": 24.84,
+      "peak1as": 1.6
+     },
+     "r": {
+      "snr": 1.2,
+      "mag": 25.61,
+      "lim5": 24.05,
+      "peak1as": 1.7
+     },
+     "i": {
+      "snr": 2.2,
+      "mag": 24.36,
+      "lim5": 23.48,
+      "peak1as": 2.2
+     },
+     "z": {
+      "snr": -0.1,
+      "mag": null,
+      "lim5": 23.26,
+      "peak1as": 0.6
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "",
+   "other_nights_single_images": [
+    {
+     "id": "M10",
+     "other": "970739-N22",
+     "band": "i",
+     "utc": "2021-03-03T06:31:13.223Z",
+     "snr_at_place": -0.12,
+     "max_snr_within_1arcsec": 0.76,
+     "limit_5sigma_mag": 22.72,
+     "our_mag": 21.95,
+     "our_band": "i",
+     "expected_snr_same_band": 10.1
+    },
+    {
+     "id": "M10",
+     "other": "633963-N24",
+     "band": "r",
+     "utc": "2017-03-27T00:52:26.268Z",
+     "snr_at_place": 1.14,
+     "max_snr_within_1arcsec": 2.5,
+     "limit_5sigma_mag": 23.57,
+     "our_mag": 21.95,
+     "our_band": "i",
+     "expected_snr_same_band": 22.2
+    }
+   ]
+  },
+  {
+   "id": "M11",
+   "image": "Blanco DECam, exposure 286349, detector S5",
+   "chip": "286349-S5",
+   "band": "g",
+   "utc_mid": "2014-02-19T06:34:24.260Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 160.0,
+   "fwhm_arcsec": 1.353,
+   "aperture_radius_arcsec": 0.92,
+   "tie": {
+    "stars": 112,
+    "order": 2,
+    "loo": [
+     0.0179,
+     0.0273
+    ],
+    "header_minus_gaia": [
+     0.224,
+     0.1
+    ]
+   },
+   "place_xy": [
+    1339.3,
+    1859.7
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 174.59,
+   "limit_5sigma_mag": 22.68,
+   "sources": [
+    {
+     "x": 1339.2507935995397,
+     "y": 1861.530430402949,
+     "snr": 4.65,
+     "centroid_ok": true,
+     "ra_deg": 164.2041647,
+     "dec_deg": -4.6960464,
+     "header_ra": 164.2042302,
+     "header_dec": -4.696018,
+     "err_ra_arcsec": 0.152,
+     "err_dec_arcsec": 0.152,
+     "centroid_err": 0.149,
+     "mag": 22.76,
+     "mag_err": 0.24,
+     "width_ratio": 1.07,
+     "planted_width_95": [
+      0.54,
+      1.85
+     ],
+     "chance_false_peak": 0.01,
+     "dist_from_place_arcsec": 0.49,
+     "nearest_gaia_arcsec": 9.91,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 706
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 3.9,
+      "mag": 24.46,
+      "lim5": 24.2,
+      "peak1as": 4.9
+     },
+     "r": {
+      "snr": 2.8,
+      "mag": 24.69,
+      "lim5": 24.04,
+      "peak1as": 4.0
+     },
+     "i": {
+      "snr": 1.5,
+      "mag": 24.91,
+      "lim5": 23.57,
+      "peak1as": 2.4
+     },
+     "z": {
+      "snr": 0.6,
+      "mag": 25.27,
+      "lim5": 23.0,
+      "peak1as": 1.2
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "rule 4 as written: a faint fixed source (about 24.2 to 24.5 in g and r stacks, S/N 4 to 5; also S/N 4.4 on 2017-03-02) lies about 0.45 arcsec from it. But the source in this image is about 4 times brighter than that, and it is also in 286350 and 286351 of the same night, drifting west. So a real extra source is in the image; its position may be pulled by the faint fixed one",
+   "other_nights_single_images": [
+    {
+     "id": "M11",
+     "other": "624916-N13",
+     "band": "g",
+     "utc": "2017-03-02T04:23:49.657Z",
+     "snr_at_place": 3.28,
+     "max_snr_within_1arcsec": 4.39,
+     "limit_5sigma_mag": 24.03,
+     "our_mag": 22.76,
+     "our_band": "g",
+     "expected_snr_same_band": 16.1
+    },
+    {
+     "id": "M11",
+     "other": "803330-N4",
+     "band": "g",
+     "utc": "2018-12-15T06:46:10.947Z",
+     "snr_at_place": NaN,
+     "max_snr_within_1arcsec": NaN,
+     "limit_5sigma_mag": 23.91,
+     "our_mag": 22.76,
+     "our_band": "g",
+     "expected_snr_same_band": 14.5
+    },
+    {
+     "id": "M11",
+     "other": "286350-S5",
+     "band": "g",
+     "utc": "2014-02-19T06:37:33.500Z",
+     "snr_at_place": 3.63,
+     "max_snr_within_1arcsec": 4.85,
+     "limit_5sigma_mag": 22.58,
+     "our_mag": 22.76,
+     "our_band": "g",
+     "expected_snr_same_band": 4.2
+    },
+    {
+     "id": "M11",
+     "other": "286351-S5",
+     "band": "g",
+     "utc": "2014-02-19T06:40:41.949Z",
+     "snr_at_place": 1.11,
+     "max_snr_within_1arcsec": 3.01,
+     "limit_5sigma_mag": 22.69,
+     "our_mag": 22.76,
+     "our_band": "g",
+     "expected_snr_same_band": 4.7
+    }
+   ]
+  },
+  {
+   "id": "M14",
+   "image": "CFHT MegaCam, archive CADC, file 789146p",
+   "chip": "cfht-789146",
+   "band": "i",
+   "utc_mid": "2005-04-15T06:01:35.275Z",
+   "time_fields": "DATE-OBS + UTC-OBS (start) + EXPTIME/2",
+   "exptime": 615.0709839,
+   "fwhm_arcsec": 0.786,
+   "aperture_radius_arcsec": 0.534,
+   "tie": {
+    "stars": 21,
+    "order": 2,
+    "loo": [
+     0.0083,
+     0.0055
+    ],
+    "header_minus_gaia": [
+     -0.835,
+     -0.733
+    ]
+   },
+   "place_xy": [
+    932.9,
+    670.4
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 337.21,
+   "limit_5sigma_mag": 24.16,
+   "sources": [],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 0.6,
+      "mag": 26.99,
+      "lim5": 24.61,
+      "peak1as": 0.9
+     },
+     "r": {
+      "snr": -0.9,
+      "mag": null,
+      "lim5": 23.83,
+      "peak1as": 1.3
+     },
+     "i": {
+      "snr": -0.7,
+      "mag": null,
+      "lim5": 23.76,
+      "peak1as": 0.6
+     },
+     "z": {
+      "snr": -0.8,
+      "mag": null,
+      "lim5": 23.04,
+      "peak1as": 1.8
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "nothing at S/N 3 or more within 3 arcsec",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M15",
+   "image": "CFHT MegaCam, archive CADC, file 789147p",
+   "chip": "cfht-789147",
+   "band": "i",
+   "utc_mid": "2005-04-15T06:13:48.837Z",
+   "time_fields": "DATE-OBS + UTC-OBS (start) + EXPTIME/2",
+   "exptime": 615.0750122,
+   "fwhm_arcsec": 0.856,
+   "aperture_radius_arcsec": 0.582,
+   "tie": {
+    "stars": 10,
+    "order": 1,
+    "loo": [
+     0.0228,
+     0.0206
+    ],
+    "header_minus_gaia": [
+     -0.826,
+     -1.196
+    ]
+   },
+   "place_xy": [
+    1221.1,
+    -1.8
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 353.9,
+   "limit_5sigma_mag": 24.14,
+   "sources": [],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -1.4,
+      "mag": null,
+      "lim5": 24.71,
+      "peak1as": 1.2
+     },
+     "r": {
+      "snr": 0.8,
+      "mag": 25.84,
+      "lim5": 23.83,
+      "peak1as": 1.5
+     },
+     "i": {
+      "snr": -0.7,
+      "mag": null,
+      "lim5": 23.8,
+      "peak1as": 1.2
+     },
+     "z": {
+      "snr": -1.0,
+      "mag": null,
+      "lim5": 23.0,
+      "peak1as": 1.1
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "nothing at S/N 3 or more within 3 arcsec",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M16",
+   "image": "Blanco DECam, exposure 193623, detector N20",
+   "chip": "193623-N20",
+   "band": "z",
+   "utc_mid": "2013-04-03T04:31:15.574Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 100.0,
+   "fwhm_arcsec": 1.013,
+   "aperture_radius_arcsec": 0.689,
+   "tie": {
+    "stars": 92,
+    "order": 3,
+    "loo": [
+     0.0074,
+     0.008
+    ],
+    "header_minus_gaia": [
+     0.096,
+     0.155
+    ]
+   },
+   "place_xy": [
+    1177.7,
+    1185.4
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 84.36,
+   "limit_5sigma_mag": 22.91,
+   "sources": [
+    {
+     "x": 1180.1815369508095,
+     "y": 1188.7319367889304,
+     "snr": 6.72,
+     "centroid_ok": true,
+     "ra_deg": 164.4032634,
+     "dec_deg": -2.3849637,
+     "header_ra": 164.4032868,
+     "header_dec": -2.3849167,
+     "err_ra_arcsec": 0.099,
+     "err_dec_arcsec": 0.099,
+     "centroid_err": 0.094,
+     "mag": 22.59,
+     "mag_err": 0.17,
+     "width_ratio": 0.89,
+     "planted_width_95": [
+      0.65,
+      1.65
+     ],
+     "chance_false_peak": 0.0367,
+     "dist_from_place_arcsec": 1.08,
+     "nearest_gaia_arcsec": 17.63,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 865
+    },
+    {
+     "x": 1176.0,
+     "y": 1174.0,
+     "snr": 3.33,
+     "centroid_ok": false,
+     "ra_deg": 164.4021883,
+     "dec_deg": -2.3846549,
+     "header_ra": 164.4022116,
+     "header_dec": -2.3846078,
+     "err_ra_arcsec": 0.182,
+     "err_dec_arcsec": 0.182,
+     "centroid_err": 0.179,
+     "mag": 23.36,
+     "mag_err": 0.33,
+     "width_ratio": 1.47,
+     "planted_width_95": [
+      0.19,
+      2.75
+     ],
+     "chance_false_peak": 0.22,
+     "dist_from_place_arcsec": 3.03,
+     "nearest_gaia_arcsec": 15.54,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 870
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -0.6,
+      "mag": null,
+      "lim5": 25.01,
+      "peak1as": 0.7
+     },
+     "r": {
+      "snr": -1.2,
+      "mag": null,
+      "lim5": 24.22,
+      "peak1as": 0.1
+     },
+     "i": {
+      "snr": 1.1,
+      "mag": 24.65,
+      "lim5": 22.96,
+      "peak1as": 1.7
+     },
+     "z": {
+      "snr": 0.6,
+      "mag": 25.91,
+      "lim5": 23.56,
+      "peak1as": 1.5
+     }
+    },
+    {
+     "g": {
+      "snr": -1.4,
+      "mag": null,
+      "lim5": 25.03,
+      "peak1as": 0.4
+     },
+     "r": {
+      "snr": -0.5,
+      "mag": null,
+      "lim5": 24.16,
+      "peak1as": 2.0
+     },
+     "i": {
+      "snr": -0.4,
+      "mag": null,
+      "lim5": 23.08,
+      "peak1as": 2.4
+     },
+     "z": {
+      "snr": 0.9,
+      "mag": 25.33,
+      "lim5": 23.47,
+      "peak1as": 2.3
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "other nights: one z image and the stack are deep enough, one z image is not; a second peak of S/N 3.3 is ignored",
+   "other_nights_single_images": [
+    {
+     "id": "M16",
+     "other": "425596-N28",
+     "band": "z",
+     "utc": "2015-03-29T00:04:06.258Z",
+     "snr_at_place": -0.01,
+     "max_snr_within_1arcsec": 0.95,
+     "limit_5sigma_mag": 21.97,
+     "our_mag": 22.59,
+     "our_band": "z",
+     "expected_snr_same_band": 2.8
+    },
+    {
+     "id": "M16",
+     "other": "510295-S22",
+     "band": "z",
+     "utc": "2016-01-11T08:22:47.646Z",
+     "snr_at_place": 0.07,
+     "max_snr_within_1arcsec": 2.51,
+     "limit_5sigma_mag": 22.89,
+     "our_mag": 22.59,
+     "our_band": "z",
+     "expected_snr_same_band": 6.6
+    }
+   ]
+  },
+  {
+   "id": "M18",
+   "image": "Blanco DECam, exposure 862902, detector N3",
+   "chip": "862902-N3",
+   "band": "g",
+   "utc_mid": "2019-06-06T23:08:52.307Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 90.0,
+   "fwhm_arcsec": 1.086,
+   "aperture_radius_arcsec": 0.738,
+   "tie": {
+    "stars": 159,
+    "order": 1,
+    "loo": [
+     0.0147,
+     0.0149
+    ],
+    "header_minus_gaia": [
+     0.024,
+     0.004
+    ]
+   },
+   "place_xy": [
+    1742.1,
+    3088.6
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 38.66,
+   "limit_5sigma_mag": 23.27,
+   "sources": [
+    {
+     "x": 1743.8997837461488,
+     "y": 3093.218938540645,
+     "snr": 7.34,
+     "centroid_ok": true,
+     "ra_deg": 150.5845229,
+     "dec_deg": -15.1981827,
+     "header_ra": 150.5845289,
+     "header_dec": -15.1981783,
+     "err_ra_arcsec": 0.088,
+     "err_dec_arcsec": 0.088,
+     "centroid_err": 0.082,
+     "mag": 22.85,
+     "mag_err": 0.15,
+     "width_ratio": 0.81,
+     "planted_width_95": [
+      0.7,
+      1.58
+     ],
+     "chance_false_peak": 0.0067,
+     "dist_from_place_arcsec": 1.3,
+     "nearest_gaia_arcsec": 26.62,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 302
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 0.0,
+      "mag": 29.71,
+      "lim5": 24.41,
+      "peak1as": 0.9
+     },
+     "r": {
+      "snr": 0.1,
+      "mag": 28.71,
+      "lim5": 23.9,
+      "peak1as": 0.6
+     },
+     "i": {
+      "snr": -0.5,
+      "mag": null,
+      "lim5": 23.92,
+      "peak1as": 0.8
+     },
+     "z": {
+      "snr": -1.0,
+      "mag": null,
+      "lim5": 23.06,
+      "peak1as": 1.0
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "",
+   "other_nights_single_images": [
+    {
+     "id": "M18",
+     "other": "930913-N3",
+     "band": "i",
+     "utc": "2020-02-07T05:32:17.741Z",
+     "snr_at_place": -1.37,
+     "max_snr_within_1arcsec": 1.14,
+     "limit_5sigma_mag": 22.57,
+     "our_mag": 22.85,
+     "our_band": "g",
+     "expected_snr_same_band": 3.9
+    },
+    {
+     "id": "M18",
+     "other": "927909-S26",
+     "band": "g",
+     "utc": "2020-01-30T08:45:18.364Z",
+     "snr_at_place": -0.43,
+     "max_snr_within_1arcsec": 0.42,
+     "limit_5sigma_mag": 23.98,
+     "our_mag": 22.85,
+     "our_band": "g",
+     "expected_snr_same_band": 14.2
+    }
+   ]
+  },
+  {
+   "id": "M19",
+   "image": "Blanco DECam, exposure 286349, detector S5",
+   "chip": "286349-S5",
+   "band": "g",
+   "utc_mid": "2014-02-19T06:34:24.260Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 160.0,
+   "fwhm_arcsec": 1.353,
+   "aperture_radius_arcsec": 0.92,
+   "tie": {
+    "stars": 112,
+    "order": 2,
+    "loo": [
+     0.0179,
+     0.0273
+    ],
+    "header_minus_gaia": [
+     0.224,
+     0.1
+    ]
+   },
+   "place_xy": [
+    1305.8,
+    1780.3
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 194.85,
+   "limit_5sigma_mag": 22.56,
+   "sources": [],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 0.7,
+      "mag": 26.46,
+      "lim5": 24.37,
+      "peak1as": 1.4
+     },
+     "r": {
+      "snr": -1.0,
+      "mag": null,
+      "lim5": 24.05,
+      "peak1as": 0.7
+     },
+     "i": {
+      "snr": 0.9,
+      "mag": 25.35,
+      "lim5": 23.48,
+      "peak1as": 1.5
+     },
+     "z": {
+      "snr": -0.8,
+      "mag": null,
+      "lim5": 23.05,
+      "peak1as": 1.3
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "nothing at S/N 3 or more within 3 arcsec",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M23",
+   "image": "Blanco DECam, exposure 1320908, detector N18",
+   "chip": "1320908-N18",
+   "band": "i",
+   "utc_mid": "2024-08-24T09:13:18.234Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 90.0,
+   "fwhm_arcsec": 1.662,
+   "aperture_radius_arcsec": 1.13,
+   "tie": {
+    "stars": 105,
+    "order": 3,
+    "loo": [
+     0.0139,
+     0.0152
+    ],
+    "header_minus_gaia": [
+     -0.045,
+     0.105
+    ]
+   },
+   "place_xy": [
+    1284.8,
+    2908.5
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 165.48,
+   "limit_5sigma_mag": 22.31,
+   "sources": [],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 0.9,
+      "mag": 26.67,
+      "lim5": 24.75,
+      "peak1as": 2.3
+     },
+     "r": "empty",
+     "i": {
+      "snr": -1.0,
+      "mag": null,
+      "lim5": 23.89,
+      "peak1as": 0.4
+     },
+     "z": {
+      "snr": 1.1,
+      "mag": 24.72,
+      "lim5": 23.07,
+      "peak1as": 1.8
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "nothing at S/N 3 or more within 3 arcsec",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M24",
+   "image": "Blanco DECam, exposure 420184, detector N1",
+   "chip": "420184-N1",
+   "band": "i",
+   "utc_mid": "2015-03-10T04:26:46.641Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 30.0,
+   "fwhm_arcsec": 0.954,
+   "aperture_radius_arcsec": 0.649,
+   "tie": {
+    "stars": 106,
+    "order": 3,
+    "loo": [
+     0.0081,
+     0.009
+    ],
+    "header_minus_gaia": [
+     -0.015,
+     -0.003
+    ]
+   },
+   "place_xy": [
+    482.9,
+    2469.6
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 49.26,
+   "limit_5sigma_mag": 22.42,
+   "sources": [
+    {
+     "x": 485.1913423502745,
+     "y": 2467.0298760814803,
+     "snr": 5.22,
+     "centroid_ok": true,
+     "ra_deg": 161.6571857,
+     "dec_deg": -6.6567171,
+     "header_ra": 161.6571763,
+     "header_dec": -6.6567195,
+     "err_ra_arcsec": 0.114,
+     "err_dec_arcsec": 0.114,
+     "centroid_err": 0.109,
+     "mag": 22.37,
+     "mag_err": 0.25,
+     "width_ratio": 1.04,
+     "planted_width_95": [
+      0.62,
+      1.73
+     ],
+     "chance_false_peak": 0.0267,
+     "dist_from_place_arcsec": 0.91,
+     "nearest_gaia_arcsec": 23.45,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 485
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -0.3,
+      "mag": null,
+      "lim5": 24.81,
+      "peak1as": 1.5
+     },
+     "r": {
+      "snr": 0.7,
+      "mag": 26.02,
+      "lim5": 23.91,
+      "peak1as": 1.6
+     },
+     "i": {
+      "snr": 2.2,
+      "mag": 24.43,
+      "lim5": 23.53,
+      "peak1as": 2.3
+     },
+     "z": {
+      "snr": -0.3,
+      "mag": null,
+      "lim5": 23.19,
+      "peak1as": 0.5
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "S/N just over 5",
+   "other_nights_single_images": [
+    {
+     "id": "M24",
+     "other": "970739-N22",
+     "band": "i",
+     "utc": "2021-03-03T06:31:13.223Z",
+     "snr_at_place": -0.07,
+     "max_snr_within_1arcsec": 0.86,
+     "limit_5sigma_mag": 22.8,
+     "our_mag": 22.37,
+     "our_band": "i",
+     "expected_snr_same_band": 7.4
+    }
+   ]
+  },
+  {
+   "id": "M28",
+   "image": "Blanco DECam, exposure 414278, detector N14",
+   "chip": "414278-N14",
+   "band": "r",
+   "utc_mid": "2015-02-25T09:05:17.088Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 30.0,
+   "fwhm_arcsec": 1.479,
+   "aperture_radius_arcsec": 1.006,
+   "tie": {
+    "stars": 107,
+    "order": 3,
+    "loo": [
+     0.0319,
+     0.03
+    ],
+    "header_minus_gaia": [
+     -0.018,
+     0.025
+    ]
+   },
+   "place_xy": [
+    396.9,
+    900.9
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 42.03,
+   "limit_5sigma_mag": 22.63,
+   "sources": [],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -0.1,
+      "mag": null,
+      "lim5": 24.82,
+      "peak1as": 0.9
+     },
+     "r": {
+      "snr": -1.4,
+      "mag": null,
+      "lim5": 24.16,
+      "peak1as": 0.1
+     },
+     "i": {
+      "snr": 0.1,
+      "mag": 28.24,
+      "lim5": 23.44,
+      "peak1as": 1.1
+     },
+     "z": {
+      "snr": -0.4,
+      "mag": null,
+      "lim5": 23.15,
+      "peak1as": 1.5
+     }
+    }
+   ],
+   "reviewer_label": "not seen",
+   "reviewer_reason": "nothing at S/N 3 or more within 3 arcsec",
+   "other_nights_single_images": []
+  },
+  {
+   "id": "M31",
+   "image": "Blanco DECam, exposure 960161, detector S26",
+   "chip": "960161-S26",
+   "band": "i",
+   "utc_mid": "2021-01-26T05:33:30.215Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 64.0,
+   "fwhm_arcsec": 0.822,
+   "aperture_radius_arcsec": 0.559,
+   "tie": {
+    "stars": 237,
+    "order": 3,
+    "loo": [
+     0.0087,
+     0.0095
+    ],
+    "header_minus_gaia": [
+     0.039,
+     0.024
+    ]
+   },
+   "place_xy": [
+    537.2,
+    452.5
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 63.12,
+   "limit_5sigma_mag": 23.03,
+   "sources": [
+    {
+     "x": 536.4141175856431,
+     "y": 458.02790614608347,
+     "snr": 16.04,
+     "centroid_ok": true,
+     "ra_deg": 149.0639015,
+     "dec_deg": -22.1226651,
+     "header_ra": 149.063914,
+     "header_dec": -22.1226552,
+     "err_ra_arcsec": 0.046,
+     "err_dec_arcsec": 0.046,
+     "centroid_err": 0.034,
+     "mag": 21.77,
+     "mag_err": 0.11,
+     "width_ratio": 0.94,
+     "planted_width_95": [
+      0.91,
+      1.23
+     ],
+     "chance_false_peak": 0.0067,
+     "dist_from_place_arcsec": 1.45,
+     "nearest_gaia_arcsec": 23.7,
+     "dq_7x7": {
+      "0": 49
+     },
+     "edge_px": 458
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -1.9,
+      "mag": null,
+      "lim5": 24.84,
+      "peak1as": -0.2
+     },
+     "r": {
+      "snr": -1.5,
+      "mag": null,
+      "lim5": 24.6,
+      "peak1as": -0.3
+     },
+     "i": {
+      "snr": 0.2,
+      "mag": 27.1,
+      "lim5": 23.63,
+      "peak1as": 0.9
+     },
+     "z": {
+      "snr": -0.5,
+      "mag": null,
+      "lim5": 23.21,
+      "peak1as": -0.1
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "",
+   "other_nights_single_images": [
+    {
+     "id": "M31",
+     "other": "630262-N9",
+     "band": "i",
+     "utc": "2017-03-15T03:52:25.359Z",
+     "snr_at_place": -0.78,
+     "max_snr_within_1arcsec": 1.11,
+     "limit_5sigma_mag": 23.66,
+     "our_mag": 21.77,
+     "our_band": "i",
+     "expected_snr_same_band": 28.6
+    },
+    {
+     "id": "M31",
+     "other": "626872-N2",
+     "band": "i",
+     "utc": "2017-03-07T05:51:33.329Z",
+     "snr_at_place": NaN,
+     "max_snr_within_1arcsec": NaN,
+     "limit_5sigma_mag": 23.15,
+     "our_mag": 21.77,
+     "our_band": "i",
+     "expected_snr_same_band": 17.8
+    }
+   ]
+  },
+  {
+   "id": "M33",
+   "image": "CFHT MegaCam, archive CADC, file 789147p",
+   "chip": "cfht-789147",
+   "band": "i",
+   "utc_mid": "2005-04-15T06:13:48.837Z",
+   "time_fields": "DATE-OBS + UTC-OBS (start) + EXPTIME/2",
+   "exptime": 615.0750122,
+   "fwhm_arcsec": 0.856,
+   "aperture_radius_arcsec": 0.582,
+   "tie": {
+    "stars": 10,
+    "order": 1,
+    "loo": [
+     0.0228,
+     0.0206
+    ],
+    "header_minus_gaia": [
+     -0.826,
+     -1.196
+    ]
+   },
+   "place_xy": [
+    1186.2,
+    89.3
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 332.15,
+   "limit_5sigma_mag": 24.21,
+   "sources": [
+    {
+     "x": 1188.6072991940932,
+     "y": 81.00782766495911,
+     "snr": 10.58,
+     "centroid_ok": true,
+     "ra_deg": 134.8680504,
+     "dec_deg": -3.8196651,
+     "header_ra": 134.8678518,
+     "header_dec": -3.8201692,
+     "err_ra_arcsec": 0.055,
+     "err_dec_arcsec": 0.054,
+     "centroid_err": 0.047,
+     "mag": 23.39,
+     "mag_err": 0.1,
+     "width_ratio": 1.07,
+     "planted_width_95": [
+      0.73,
+      3.68
+     ],
+     "chance_false_peak": 0.0833,
+     "dist_from_place_arcsec": 1.6,
+     "nearest_gaia_arcsec": 36.97,
+     "dq_7x7": null,
+     "edge_px": 81
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": -0.3,
+      "mag": null,
+      "lim5": 24.79,
+      "peak1as": 1.5
+     },
+     "r": {
+      "snr": -0.6,
+      "mag": null,
+      "lim5": 23.89,
+      "peak1as": 1.1
+     },
+     "i": {
+      "snr": -1.8,
+      "mag": null,
+      "lim5": 23.84,
+      "peak1as": -0.1
+     },
+     "z": {
+      "snr": -1.3,
+      "mag": null,
+      "lim5": 23.2,
+      "peak1as": 0.3
+     }
+    }
+   ],
+   "reviewer_label": "seen",
+   "reviewer_reason": "tie to Gaia rests on 10 stars, first order",
+   "other_nights_single_images": [
+    {
+     "id": "M33",
+     "other": "cfht-831433",
+     "band": "i",
+     "utc": "2005-12-27T10:20:25.270Z",
+     "snr_at_place": -1.4,
+     "max_snr_within_1arcsec": 0.18,
+     "limit_5sigma_mag": 23.92,
+     "our_mag": 23.39,
+     "our_band": "i",
+     "expected_snr_same_band": 8.1
+    },
+    {
+     "id": "M33",
+     "other": "cfht-987069",
+     "band": "i",
+     "utc": "2008-05-04T06:00:42.294Z",
+     "snr_at_place": 0.38,
+     "max_snr_within_1arcsec": 1.67,
+     "limit_5sigma_mag": 24.33,
+     "our_mag": 23.39,
+     "our_band": "i",
+     "expected_snr_same_band": 11.9
+    }
+   ]
+  }
+ ],
+ "M11_same_night": [
+  {
+   "id": "M11",
+   "image": "Blanco DECam, exposure 286349, detector S5",
+   "chip": "286350-S5",
+   "band": "g",
+   "utc_mid": "2014-02-19T06:37:33.500Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 160.0,
+   "fwhm_arcsec": 1.426,
+   "aperture_radius_arcsec": 0.969,
+   "tie": {
+    "stars": 103,
+    "order": 2,
+    "loo": [
+     0.0138,
+     0.0255
+    ],
+    "header_minus_gaia": [
+     0.205,
+     0.111
+    ]
+   },
+   "place_xy": [
+    1556.7,
+    1682.2
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 172.27,
+   "limit_5sigma_mag": 22.71,
+   "sources": [
+    {
+     "x": 1555.0136940611635,
+     "y": 1682.5397458144048,
+     "snr": 5.43,
+     "centroid_ok": true,
+     "ra_deg": 164.2040556,
+     "dec_deg": -4.6959284,
+     "header_ra": 164.2041137,
+     "header_dec": -4.6958973,
+     "err_ra_arcsec": 0.175,
+     "err_dec_arcsec": 0.175,
+     "centroid_err": 0.172,
+     "mag": 22.62,
+     "mag_err": 0.2,
+     "width_ratio": 0.97,
+     "planted_width_95": [
+      0.53,
+      1.87
+     ],
+     "chance_false_peak": 0.0167,
+     "dist_from_place_arcsec": 0.45,
+     "nearest_gaia_arcsec": 9.49,
+     "dq_7x7": {
+      "3033": 1,
+      "3034": 1,
+      "3037": 1,
+      "3044": 1,
+      "3049": 1,
+      "3052": 1,
+      "3054": 1,
+      "3056": 1,
+      "3057": 1,
+      "3062": 1,
+      "3064": 1,
+      "3065": 1,
+      "3067": 1,
+      "3068": 1,
+      "3069": 1,
+      "3070": 1,
+      "3073": 1,
+      "3076": 1,
+      "3077": 1,
+      "3078": 1,
+      "3080": 1,
+      "3081": 1,
+      "3084": 1,
+      "3087": 1,
+      "3091": 1,
+      "3096": 1,
+      "3098": 1,
+      "3100": 1,
+      "3101": 1,
+      "3102": 1,
+      "3103": 1,
+      "3106": 1,
+      "3111": 1,
+      "3113": 1,
+      "3116": 1,
+      "3124": 1,
+      "3127": 1,
+      "3131": 1,
+      "3133": 1,
+      "3142": 1,
+      "3170": 1
+     },
+     "edge_px": 490
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 1.7,
+      "mag": 25.4,
+      "lim5": 24.22,
+      "peak1as": 4.5
+     },
+     "r": {
+      "snr": 1.3,
+      "mag": 25.52,
+      "lim5": 24.05,
+      "peak1as": 3.5
+     },
+     "i": {
+      "snr": 1.6,
+      "mag": 24.78,
+      "lim5": 23.57,
+      "peak1as": 2.2
+     },
+     "z": {
+      "snr": 0.4,
+      "mag": 25.69,
+      "lim5": 23.0,
+      "peak1as": 0.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "M11",
+   "image": "Blanco DECam, exposure 286349, detector S5",
+   "chip": "286351-S5",
+   "band": "g",
+   "utc_mid": "2014-02-19T06:40:41.949Z",
+   "time_fields": "DATE-OBS (start) + EXPTIME/2",
+   "exptime": 160.0,
+   "fwhm_arcsec": 1.26,
+   "aperture_radius_arcsec": 0.857,
+   "tie": {
+    "stars": 118,
+    "order": 2,
+    "loo": [
+     0.0227,
+     0.026
+    ],
+    "header_minus_gaia": [
+     0.215,
+     0.112
+    ]
+   },
+   "place_xy": [
+    1784.6,
+    1521.8
+   ],
+   "blank_places": 400,
+   "blank_scatter_adu": 163.35,
+   "limit_5sigma_mag": 22.78,
+   "sources": [
+    {
+     "x": 1784.5325615208824,
+     "y": 1518.334661644103,
+     "snr": 4.13,
+     "centroid_ok": true,
+     "ra_deg": 164.2037764,
+     "dec_deg": -4.6960417,
+     "header_ra": 164.2038391,
+     "header_dec": -4.6960139,
+     "err_ra_arcsec": 0.188,
+     "err_dec_arcsec": 0.188,
+     "centroid_err": 0.186,
+     "mag": 22.98,
+     "mag_err": 0.26,
+     "width_ratio": 0.78,
+     "planted_width_95": [
+      0.37,
+      2.2
+     ],
+     "chance_false_peak": 0.0233,
+     "dist_from_place_arcsec": 0.9,
+     "nearest_gaia_arcsec": 8.52,
+     "dq_7x7": {
+      "3009": 1,
+      "3025": 1,
+      "3035": 1,
+      "3038": 1,
+      "3040": 1,
+      "3047": 1,
+      "3049": 1,
+      "3056": 1,
+      "3059": 1,
+      "3060": 1,
+      "3067": 1,
+      "3070": 1,
+      "3073": 1,
+      "3075": 1,
+      "3078": 1,
+      "3080": 1,
+      "3082": 1,
+      "3086": 1,
+      "3087": 1,
+      "3089": 1,
+      "3091": 1,
+      "3092": 1,
+      "3093": 1,
+      "3095": 1,
+      "3096": 1,
+      "3098": 1,
+      "3099": 1,
+      "3101": 1,
+      "3102": 1,
+      "3103": 1,
+      "3104": 1,
+      "3105": 1,
+      "3108": 1,
+      "3117": 1,
+      "3124": 1,
+      "3130": 1,
+      "3134": 1,
+      "3135": 1,
+      "3144": 1,
+      "3204": 1
+     },
+     "edge_px": 261
+    },
+    {
+     "x": 1782.0,
+     "y": 1525.0,
+     "snr": 3.05,
+     "centroid_ok": false,
+     "ra_deg": 164.204266,
+     "dec_deg": -4.6958563,
+     "header_ra": 164.2043287,
+     "header_dec": -4.6958285,
+     "err_ra_arcsec": 0.233,
+     "err_dec_arcsec": 0.233,
+     "centroid_err": 0.231,
+     "mag": 23.31,
+     "mag_err": 0.36,
+     "width_ratio": 0.84,
+     "planted_width_95": [
+      0.28,
+      2.83
+     ],
+     "chance_false_peak": 0.17,
+     "dist_from_place_arcsec": 1.09,
+     "nearest_gaia_arcsec": 10.25,
+     "dq_7x7": {
+      "2984": 1,
+      "3024": 1,
+      "3031": 1,
+      "3036": 1,
+      "3050": 1,
+      "3051": 1,
+      "3053": 1,
+      "3054": 1,
+      "3055": 1,
+      "3058": 1,
+      "3059": 1,
+      "3060": 1,
+      "3062": 1,
+      "3066": 1,
+      "3068": 1,
+      "3071": 1,
+      "3073": 1,
+      "3076": 1,
+      "3078": 1,
+      "3080": 1,
+      "3081": 1,
+      "3083": 1,
+      "3088": 1,
+      "3089": 1,
+      "3090": 1,
+      "3093": 1,
+      "3096": 1,
+      "3097": 1,
+      "3098": 1,
+      "3099": 1,
+      "3101": 1,
+      "3102": 1,
+      "3104": 1,
+      "3107": 1,
+      "3114": 1,
+      "3116": 1,
+      "3117": 1,
+      "3118": 1,
+      "3119": 1,
+      "3123": 1,
+      "3136": 1
+     },
+     "edge_px": 264
+    }
+   ],
+   "stack_dr10": [
+    {
+     "g": {
+      "snr": 0.3,
+      "mag": 27.19,
+      "lim5": 24.15,
+      "peak1as": 1.4
+     },
+     "r": {
+      "snr": -0.4,
+      "mag": null,
+      "lim5": 24.08,
+      "peak1as": 1.6
+     },
+     "i": {
+      "snr": 1.4,
+      "mag": 24.87,
+      "lim5": 23.47,
+      "peak1as": 1.7
+     },
+     "z": {
+      "snr": -0.5,
+      "mag": null,
+      "lim5": 22.93,
+      "peak1as": 0.3
+     }
+    },
+    {
+     "g": {
+      "snr": 1.5,
+      "mag": 25.59,
+      "lim5": 24.27,
+      "peak1as": 4.7
+     },
+     "r": {
+      "snr": 1.9,
+      "mag": 25.16,
+      "lim5": 24.1,
+      "peak1as": 3.9
+     },
+     "i": {
+      "snr": 0.7,
+      "mag": 25.49,
+      "lim5": 23.39,
+      "peak1as": 2.1
+     },
+     "z": {
+      "snr": -0.4,
+      "mag": null,
+      "lim5": 23.06,
+      "peak1as": 1.2
+     }
+    }
+   ]
+  }
+ ]
+}

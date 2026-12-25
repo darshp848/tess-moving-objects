@@ -55,7 +55,7 @@ Counts: seen 12 (M01, M04, M09, M10, M16, M17, M18, M24, M26, M30, M31, M33); no
 4. **M30 (CFHT, 2012): "seen" with a weak tie.** The header position is off by 38 arcsec because the telescope followed a moving target. The tie to Gaia has fewer than 10 stars (6 in the locked file), which the rules name as a doubt. Errors are 0.25 and 0.13 arcsec.
 5. **M09 (CFHT, 2005): "seen", but the pixel test of rule 5 was narrowed after a number was seen.** The first test used the whole 25-pixel stamp and found one pixel 7.6 sigma high, 8.8 pixels from the source (FWHM 4.1 pixels). The test was then limited to the footprint of the star shape, and M09 passes. With the first test M09 would be "not usable". The reader should weigh this.
 6. **M15 (CFHT, 2005): "not usable".** The given place falls about 1 arcsec outside the chip edge by the Gaia tie.
-7. **M11 and M21: a source is there but it is fixed.** It shows on other nights, so it is a star or galaxy: "not seen".
+7. **M11 and M21: a source is there, and a source shows at the same place on other nights**, so rule 4 fails: "not seen". For M11 see the review below: the fixed source is much fainter than what is in the image, so M11 may hold something more.
 8. **M18:** a fixed star lies about 3 arcsec from the source and was not fitted at the same time.
 
 ## Not measured: M13, M22, M27, M29 (DECam VR, 8 March 2015)
@@ -113,8 +113,14 @@ These are differences of measured positions only. No orbit and no ephemeris was 
 Closed by the network settings: `astroarchive.noirlab.edu`. No answer or error page: `vizier.cds.unistra.fr`, `tapvizier.cds.unistra.fr`, `datalab.noirlab.edu/tap`. Used: CADC, Legacy Surveys viewer, ESA Gaia archive (several 503, retried with waits), MAST Pan-STARRS catalog and image server. No server was asked more than four times at once by this session's plan; nothing was sent, no account was used.
 
 ## Review
-REVIEW_PLACEHOLDER
+A reviewer on the Opus model chose 19 places itself and measured them with other code (aperture sums, moment centroid, its own tie to Gaia) before it opened the session's numbers. Its file \`review/own_numbers.json\` (sha256 c8d671fc...0a297, full value in \`review/REVIEW.md\`) was written at about 02:24 UTC, then it compared. Full text: \`review/REVIEW.md\`. In short:
+- **11 places with a source:** same source in all 11. Positions differ by 0.019 arcsec per axis (root mean square); the largest is 0.057 arcsec (M33, Dec, 1.7 times the session's stated error, so that error may be too small). Times agree to 0.1 s. Magnitudes differ by -0.05 to +0.12. Both use the same pixels and the same Gaia stars, so this agreement does not prove the size of the true errors.
+- **8 places without a source that counts:** the same verdict in 7. At M15 the reviewer's code missed that the place is off the chip; the reviewer says the session's "not usable" is right.
+- **Labels that differ:** M03 (reviewer "seen"; it did not count mask value 128 as a defect; the session keeps rule 5 as written). M04 (reviewer S/N 4.3, "weak"; session 5.4, "seen"). The reviewer's S/N is lower in 10 of 11 places, by a factor of 1.24 in the middle, as expected for aperture sums. **M04 is a narrow call.**
+- **M11:** both say "not seen" under rule 4. The reviewer adds that the fixed source near by is much fainter (g about 24.2 to 24.5) than the source in the image (g about 22.8) and 0.45 arcsec away, and that a source of like brightness shows in two more exposures of the same night, displaced. So the image at M11 is probably not empty; the label follows the rule and stays.
+- **Not repeated by the reviewer:** 14 places, among them all three in the trailed CFHT images of 2012 (M12, M21, M30), M17, and the other four of the March 2014 series with mask value 128 (M05, M08, M20, M32).
 
 ## Changes after the lock
 None to `positions.json`. Notes:
 - 25 December 2026, after the lock: the CFHT worker's last report gives slightly different numbers for M30 and M12 than the locked file (M30: 166.2364913, -0.5816677, 9 tie stars; M12: 166.2366861, -0.5817145), about 0.02 arcsec away. The locked file holds the earlier run. The difference is far inside the stated errors and the locked numbers stand.
+- 25 December 2026, after the review: no label was changed. The review's remarks on M04, M11 and M33 are added above as doubts.
