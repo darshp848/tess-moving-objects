@@ -1,0 +1,84 @@
+# version=2022
+# observatory
+! mpcCode 645
+! name Apache Point-Sloan Digital Sky Survey
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name SDSS 2.5m
+! design Reflector
+! aperture 2.5
+! detector CCD
+! pixelScale 0.396
+# comment
+! line Archival images of SDSS, CFHT and DECam, 8 nights, 2000 to 2024.
+! line One orbit fits all positions. Times are mid-exposure (SDSS: good to about 5 s).
+! line We found it from a signal in TESS images (Sector 83).
+! line Other teams searched the DECaLS images (2014B-0404) for distant objects;
+! line they may already have this object. We found no published record of it.
+! line 5 of 8 nights have a single position: these are archival images.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All data and code: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA36|sdss-1659-2-158-r|CCD|645|2000-09-03T05:49:39.296Z|328.6858762|-8.5431503|0.089|0.080|Gaia3|||||54|SDSS run 1659
+|TMOA36|sdss-1659-2-158-g|CCD|645|2000-09-03T05:54:26.096Z|328.6857728|-8.5430798|0.122|0.122|Gaia3|||||54|SDSS run 1659
+|TMOA36|sdss-2576-5-52-r|CCD|645|2001-09-19T06:01:31.964Z|329.2276249|-7.6197793|0.099|0.099|Gaia3|||||54|SDSS run 2576
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name CFHT 3.6m
+! design Reflector
+! aperture 3.6
+! detector CCD
+! pixelScale 0.206
+# comment
+! line Archival images of SDSS, CFHT and DECam, 8 nights, 2000 to 2024.
+! line One orbit fits all positions. Times are mid-exposure (SDSS: good to about 5 s).
+! line We found it from a signal in TESS images (Sector 83).
+! line Other teams searched the DECaLS images (2014B-0404) for distant objects;
+! line they may already have this object. We found no published record of it.
+! line 5 of 8 nights have a single position: these are archival images.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All data and code: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA36|cfht-602494|CCD|T14|2001-09-11T09:33:26.050Z|329.3663958|-7.5781748|0.024|0.024|Gaia3|||||80|01BC29 CFH12K 602494
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Blanco 4m
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Archival images of SDSS, CFHT and DECam, 8 nights, 2000 to 2024.
+! line One orbit fits all positions. Times are mid-exposure (SDSS: good to about 5 s).
+! line We found it from a signal in TESS images (Sector 83).
+! line Other teams searched the DECaLS images (2014B-0404) for distant objects;
+! line they may already have this object. We found no published record of it.
+! line 5 of 8 nights have a single position: these are archival images.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All data and code: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA36|decam-562820-N10|CCD|W84|2016-08-11T05:43:50.144Z|341.8656404|+7.3548263|0.059|0.059|Gaia3|||||175|2014B-0404 expnum 562820
+|TMOA36|decam-660462-N26|CCD|W84|2017-07-21T05:42:20.166Z|342.9779406|+8.3312243|0.060|0.053|Gaia3|22.17|0.07|Pr|PS1_DR2|72|2014B-0404 expnum 660462
+|TMOA36|decam-660463-N26|CCD|W84|2017-07-21T05:44:38.994Z|342.9779167|+8.3312362|0.053|0.053|Gaia3|||||148|2014B-0404 expnum 660463
+|TMOA36|decam-661964-N27|CCD|W84|2017-07-25T06:49:34.396Z|342.9221617|+8.3324804|0.049|0.054|Gaia3|22.24|0.08|Pr|PS1_DR2|52|2014B-0404 expnum 661964
+|TMOA36|decam-661967-N27|CCD|W84|2017-07-25T06:58:48.466Z|342.9220668|+8.3324730|0.059|0.059|Gaia3|||||168|2014B-0404 expnum 661967
+|TMOA36|decam-669945-S28|CCD|W84|2017-08-21T04:20:01.769Z|342.4709731|+8.2736747|0.117|0.079|Gaia3|22.22|0.09|Pr|PS1_DR2|109|2014B-0404 expnum 669945
+|TMOA36|decam-1321786-S11|CCD|W84|2024-08-26T06:28:56.075Z|347.9433955|+14.8226688|0.080|0.080|Gaia3|22.15|0.11|Pi|PS1_DR2|90|2019A-0305 expnum 1321786

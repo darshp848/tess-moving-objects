@@ -99,3 +99,15 @@ Please note:
 - 2025 VE39 is close by in August 2024 (232 arcsec), but one orbit does not fit both objects.
 
 As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.
+
+---
+A note about A36, sent on 25 December 2026 at 07:48 UTC:
+
+TMOA36, submission 2026-12-25T07:48:50.529_0000CRxh: 11 positions on 8 nights, 2000-09-03 to 2024-08-26, stations 645, T14 and W84. One orbit fits all of them: a 41.35 au, e 0.089, i 31.1 deg, q 37.6 au (chi-square 13.1 for 16 degrees of freedom).
+
+Please note:
+- Six of the 11 positions come from DECaLS images (program 2014B-0404). Other teams searched DECaLS images, or a public catalogue made from such images, for distant objects. They may already have this one. I found no published record, and I have not asked them.
+- The three positions from the Sloan survey (2000 and 2001) are faint (S/N about 7 to 8). Together with one CFHT image of 2001 they make the arc 24 years long. Without them it is 8 years, and that shorter orbit leads to the same places within 1.5 arcsec, less than its error.
+- 5 of the 8 nights have a single position.
+- The asteroid (363977) was 73 arcsec away in the CFHT image. It is a separate source there.
+- Two weaker positions (19 September 2001 and 29 October 2015) are not in the file. They agree with the orbit.
