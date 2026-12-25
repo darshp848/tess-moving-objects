@@ -6,7 +6,10 @@ Matched filter with the MAST star image. Paths are those the survey summed; best
 import deep46      # lists to V 24, with tracks
 from box import *
 from numba import njit
-G = {r['no']: r for r in json.load(open(os.environ['S'] + '/gather.json'))}; TR = cloud.tracks(); log = lambda *a, flush=True: print(*a, flush=True)
+G = {r['no']: r for r in json.load(open(os.environ['S'] + '/gather.json'))}; TR = dict(cloud.tracks()); XK = SC / 'known_hits.json'      # known objects of the survey's own lists, as control
+if XK.exists():
+    for q in json.load(open(XK)): G[q['no']] = q['g']; TR[q['no']] = q['t']
+log = lambda *a, flush=True: print(*a, flush=True)
 MARG = 112
 
 
@@ -172,7 +175,7 @@ def one(no):
     except Exception as e: r['bright_asteroids'] = 'no list: ' + repr(e)[:80]
     r['bins_near_asteroid'] = int(ast.sum()); keep = ~(near | ast); r['z_without_bright'] = round(float(s.z(*[q[:, 0] for q in s.sn(Q[None], mask=keep)])[0]), 2)
     # paths of forward and backward orbits of the cloud
-    Cl = cloud.Cloud(no, n=12000, sig=8., span=20); Vw = View(Cl, m); QQ = Vw.q(s.t) - s.o; zz = np.concatenate([s.z(*[q[:, 0] for q in s.sn(QQ[i:i + 2000])]) for i in range(0, len(QQ), 2000)]); inc = Cl.el['i']; r['z_forward_orbits'], r['z_backward_orbits'] = [round(float(zz[g].max()), 2) if g.any() else None for g in (inc < 90, inc >= 90)]
+    Cl = cloud.Cloud(no, n=12000, sig=8., span=20, track=o); Vw = View(Cl, m); QQ = Vw.q(s.t) - s.o; zz = np.concatenate([s.z(*[q[:, 0] for q in s.sn(QQ[i:i + 2000])]) for i in range(0, len(QQ), 2000)]); inc = Cl.el['i']; r['z_forward_orbits'], r['z_backward_orbits'] = [round(float(zz[g].max()), 2) if g.any() else None for g in (inc < 90, inc >= 90)]
     w = np.exp((np.maximum(zz, 0)**2 - zz.max()**2) / 2); w /= w.sum(); r['orbit_neff'] = round(float(1 / (w**2).sum()), 1); pick = np.random.default_rng(1).choice(len(w), 4000, p=w); r['orbit'] = {q: np.percentile(v[pick], [2.5, 50, 97.5]).round(2).tolist() for q, v in (('r', Cl.el['r']), ('a', Cl.el['a']), ('e', Cl.el['e']), ('i', inc))}
     I, B = stamp(s, Q); wo = width(I, B)
     # copies planted beside the path before cleaning

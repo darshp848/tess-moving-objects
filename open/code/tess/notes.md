@@ -1,0 +1,15 @@
+**What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
+
+**S46 1-4: 40 forward peaks against 1 reversed.** Checked against the catalogue: about 16,000 listed asteroids down to V 24 cross this chip in the sector, nearly all in the main belt. Their median motion is (+1.6, -29) pixels per day. The unexplained peaks move the same way (direction -91 degrees, spread 104 to 72 for the middle half), and their number rises up to the speed limit of the search (18.4 pixels per day). For each path the light of listed asteroids that falls into the star image was added up:
+
+| paths | number | mean lent light (e/s) |
+|---|---|---|
+| forward peaks, S/N 7.5 or more, no name | 36 | 0.211 +- 0.015 |
+| forward peaks, S/N 6.5 to 7.5, no name | 309 | 0.145 +- 0.004 |
+| same speeds, moved by up to 300 pixels | 631 | 0.029 +- 0.001 |
+| reversed peaks | 76 | 0.036 +- 0.004 |
+| reversed, moved | 318 | 0.024 +- 0.001 |
+
+A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about seven times more light on the peaks than on moved paths, enough for most of the light of a typical peak. The excess is best explained by faint asteroids that share a path for some days, one after the other. No comet, planet or glint is needed. Doubts: catalogue brightness is good to a few tenths of a magnitude, the cleaning takes away part of this light, and a real slow object can also be crossed by asteroids. Single signals are therefore judged by the test "without catalogued asteroids" in table 2b.
+
+**Fault found in the orbit cloud.** `open/code/cloud.py` drew the radial speed around zero as seen from TESS and so missed part of the orbits, mostly in S46. The tables here use the repaired version (`open/code/tess/cloudfix.py`).

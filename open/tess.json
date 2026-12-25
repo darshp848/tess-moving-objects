@@ -1,0 +1,596 @@
+{
+"written": "2026-12-25 01:13 UTC",
+"second_sector": {
+"C40": [
+{
+"chip": "S45 2-1",
+"mode": "slow",
+"z": 1.99,
+"chance": 0.3953,
+"moved_clouds": 300,
+"moved_median_95_max": [
+1.8,
+3.65,
+5.52
+],
+"cloud_on_good_pixels": 1.0,
+"place": [
+1310.3,
+1409.8
+],
+"radec": [
+121.0066,
+16.3437
+],
+"btjd": 2537.69,
+"V": 23.5,
+"V_expected": 22.67,
+"copies_same_flux": {
+"V": 22.67,
+"n": 24,
+"found5": 2,
+"median": 3.26,
+"higher_than_observed": 21
+},
+"copies_half_mag_fainter": {
+"V": 23.17,
+"n": 24,
+"found5": 0,
+"median": 2.06
+},
+"controls_found": "1 of 4",
+"verdict": "not seen, but no F2: this sector is not deep enough"
+}
+],
+"C45": [
+{
+"chip": "S45 2-1",
+"mode": "slow",
+"z": 0.62,
+"chance": 0.9336,
+"moved_clouds": 300,
+"moved_median_95_max": [
+2.07,
+4.53,
+17.65
+],
+"cloud_on_good_pixels": 1.0,
+"place": [
+851.6,
+1817.0
+],
+"radec": [
+118.051,
+14.2024
+],
+"btjd": 2537.69,
+"V": 24.62,
+"V_expected": 22.6,
+"copies_same_flux": {
+"V": 22.6,
+"n": 24,
+"found5": 0,
+"median": 2.38,
+"higher_than_observed": 23
+},
+"copies_half_mag_fainter": {
+"V": 23.1,
+"n": 24,
+"found5": 0,
+"median": 2.27
+},
+"controls_found": "1 of 4",
+"verdict": "not seen, but no F2: this sector is not deep enough"
+}
+],
+"C51": [
+{
+"chip": "S45 2-1",
+"mode": "slow",
+"z": 2.93,
+"chance": 0.196,
+"moved_clouds": 300,
+"moved_median_95_max": [
+2.15,
+3.89,
+13.24
+],
+"cloud_on_good_pixels": 1.0,
+"place": [
+1732.0,
+1492.8
+],
+"radec": [
+121.0449,
+18.8447
+],
+"btjd": 2537.69,
+"V": 23.21,
+"V_expected": 22.69,
+"copies_same_flux": {
+"V": 22.69,
+"n": 24,
+"found5": 2,
+"median": 3.71,
+"higher_than_observed": 21
+},
+"copies_half_mag_fainter": {
+"V": 23.19,
+"n": 24,
+"found5": 0,
+"median": 3.09
+},
+"controls_found": "1 of 4",
+"verdict": "not seen, but no F2: this sector is not deep enough"
+}
+],
+"C52": [
+{
+"chip": "S45 2-1",
+"mode": "slow",
+"z": 2.09,
+"chance": 0.3389,
+"moved_clouds": 300,
+"moved_median_95_max": [
+1.72,
+3.17,
+6.02
+],
+"cloud_on_good_pixels": 1.0,
+"place": [
+1106.8,
+1479.7
+],
+"radec": [
+120.3395,
+15.2713
+],
+"btjd": 2537.69,
+"V": 23.06,
+"V_expected": 22.7,
+"copies_same_flux": {
+"V": 22.7,
+"n": 24,
+"found5": 0,
+"median": 2.5,
+"higher_than_observed": 18
+},
+"copies_half_mag_fainter": {
+"V": 23.2,
+"n": 24,
+"found5": 0,
+"median": 2.21
+},
+"controls_found": "1 of 4",
+"verdict": "not seen, but no F2: this sector is not deep enough"
+}
+],
+"C62": [
+{
+"chip": "S45 2-1",
+"mode": "slow",
+"z": 3.28,
+"chance": 0.0764,
+"moved_clouds": 300,
+"moved_median_95_max": [
+1.99,
+3.54,
+9.78
+],
+"cloud_on_good_pixels": 1.0,
+"place": [
+1282.4,
+1430.9
+],
+"radec": [
+120.8463,
+16.2097
+],
+"btjd": 2537.69,
+"V": 23.31,
+"V_expected": 22.84,
+"copies_same_flux": {
+"V": 22.84,
+"n": 24,
+"found5": 1,
+"median": 2.42,
+"higher_than_observed": 3
+},
+"copies_half_mag_fainter": {
+"V": 23.34,
+"n": 24,
+"found5": 0,
+"median": 1.85
+},
+"controls_found": "1 of 4",
+"verdict": "not seen, but no F2: this sector is not deep enough"
+}
+],
+"C64": [
+{
+"chip": "S45 2-1",
+"mode": "slow",
+"z": 0.04,
+"chance": 0.99,
+"moved_clouds": 300,
+"moved_median_95_max": [
+1.73,
+3.69,
+5.85
+],
+"cloud_on_good_pixels": 1.0,
+"place": [
+1183.1,
+1341.8
+],
+"radec": [
+121.2475,
+15.5464
+],
+"btjd": 2537.69,
+"V": 26.99,
+"V_expected": 22.78,
+"copies_same_flux": {
+"V": 22.78,
+"n": 24,
+"found5": 1,
+"median": 2.5,
+"higher_than_observed": 24
+},
+"copies_half_mag_fainter": {
+"V": 23.28,
+"n": 24,
+"found5": 0,
+"median": 2.19
+},
+"controls_found": "1 of 4",
+"verdict": "not seen, but no F2: this sector is not deep enough"
+}
+],
+"C65": [
+{
+"chip": "S45 2-1",
+"mode": "slow",
+"z": 2.89,
+"chance": 0.2126,
+"moved_clouds": 300,
+"moved_median_95_max": [
+2.15,
+3.66,
+11.12
+],
+"cloud_on_good_pixels": 1.0,
+"place": [
+1601.9,
+1541.3
+],
+"radec": [
+120.5869,
+18.1569
+],
+"btjd": 2537.69,
+"V": 23.43,
+"V_expected": 22.73,
+"copies_same_flux": {
+"V": 22.73,
+"n": 24,
+"found5": 0,
+"median": 3.48,
+"higher_than_observed": 18
+},
+"copies_half_mag_fainter": {
+"V": 23.23,
+"n": 24,
+"found5": 1,
+"median": 2.75
+},
+"controls_found": "1 of 4",
+"verdict": "not seen, but no F2: this sector is not deep enough"
+}
+]
+},
+"controls": [
+{
+"chip": "S45 2-1",
+"name": "(717021) 2016 ND21",
+"V": 22.02,
+"r_au": 8.727,
+"rate_px_day": 5.94,
+"z": 8.84,
+"chance": 0.0033,
+"miss_px": [
+0.4,
+0.4,
+0.3
+],
+"found": true
+},
+{
+"chip": "S45 2-1",
+"name": "2021 CK46",
+"V": 22.12,
+"r_au": 42.072,
+"rate_px_day": 1.42,
+"z": 3.25,
+"chance": 0.0473,
+"miss_px": [
+0.2,
+0.1,
+0.0
+],
+"found": false
+},
+{
+"chip": "S45 2-1",
+"name": "2021 DS15",
+"V": 22.39,
+"r_au": 42.854,
+"rate_px_day": 1.44,
+"z": 3.95,
+"chance": 0.0532,
+"miss_px": [
+0.4,
+0.3,
+0.3
+],
+"found": false
+},
+{
+"chip": "S45 2-1",
+"name": "2024 AW15",
+"V": 22.57,
+"r_au": 31.818,
+"rate_px_day": 1.66,
+"z": 4.25,
+"chance": 0.0166,
+"miss_px": [
+0.7,
+0.3,
+0.2
+],
+"found": false
+}
+],
+"reload": {
+"C24": {
+"no": "C24",
+"name": "S37 1-3 slow (1444.0, 1010.8)",
+"mode": "slow",
+"z_survey": 8.924319969783216,
+"half_survey": [
+9.268730416313938,
+2.562024561577273
+],
+"V": 20.561483264930914,
+"rows_cols": [
+864,
+1152,
+1248,
+1664
+],
+"every": 1,
+"frames": 3477,
+"z": 2.52,
+"z_on_survey_path": 1.84,
+"shift": [
+0.25,
+-2.25,
+0.5,
+-1.0
+],
+"flux": 0.44,
+"V_reload": 21.97,
+"weight": 0.95,
+"flux_eighths": [
+0.92,
+-0.07,
+0.04,
+0.35,
+6.57,
+1.79,
+0.07,
+-0.04
+],
+"err_eighths": [
+0.46,
+0.28,
+0.33,
+0.4,
+1.01,
+0.42,
+0.41,
+0.39
+],
+"flux_halves": [
+[
+0.18,
+0.18
+],
+[
+0.88,
+0.23
+]
+],
+"half_ratio": 0.21,
+"half_diff_sigma": 2.42,
+"z_without_one_eighth_min": 1.18,
+"chi2_eighths": 55.5,
+"bins_near_star": 19,
+"bright_asteroids": [
+"(407) Arachne"
+],
+"bins_near_asteroid": 7,
+"z_without_bright": 1.77,
+"z_forward_orbits": 2.08,
+"z_backward_orbits": 2.13,
+"orbit_neff": 11777.6,
+"orbit": {
+"r": [
+25.38,
+30.68,
+33.73
+],
+"a": [
+14.42,
+32.42,
+708.04
+],
+"e": [
+0.22,
+0.84,
+0.99
+],
+"i": [
+21.33,
+161.88,
+166.77
+]
+},
+"planted": {
+"V": 20.56,
+"n": 36,
+"z_pct_5_50_95": [
+9.17,
+10.38,
+11.82
+],
+"share_over_6p5": 1.0,
+"empty_places_pct_50_95_max": [
+0.66,
+2.68,
+3.49
+]
+},
+"width": {
+"signal": [
+0.65,
+0.39
+],
+"star": [
+0.82,
+0.75
+],
+"ratio": [
+0.79,
+0.52
+],
+"copies_ratio_95": [
+1.09,
+1.04
+]
+},
+"random_paths_max": 4.33,
+"rules": [
+"F4"
+]
+}
+},
+"field_46_1_4": {
+"groups": {
+"forward peaks z>=7.5": {
+"n": 36,
+"mean": 0.2113,
+"err": 0.0152,
+"pct": [
+0.035,
+0.223,
+0.348
+],
+"share_of_time": 0.144,
+"largest_single": 0.125
+},
+"forward peaks 6.5-7.5": {
+"n": 309,
+"mean": 0.1452,
+"err": 0.0043,
+"pct": [
+0.038,
+0.139,
+0.289
+],
+"share_of_time": 0.108,
+"largest_single": 0.065
+},
+"same speeds, moved by up to 300 px": {
+"n": 631,
+"mean": 0.0291,
+"err": 0.0011,
+"pct": [
+0.004,
+0.022,
+0.078
+],
+"share_of_time": 0.057,
+"largest_single": 0.009
+},
+"reversed peaks": {
+"n": 76,
+"mean": 0.0362,
+"err": 0.0042,
+"pct": [
+0.009,
+0.03,
+0.077
+],
+"share_of_time": 0.051,
+"largest_single": 0.009
+},
+"reversed, moved": {
+"n": 318,
+"mean": 0.024,
+"err": 0.0008,
+"pct": [
+0.006,
+0.022,
+0.049
+],
+"share_of_time": 0.048,
+"largest_single": 0.006
+}
+},
+"signals": {
+"C39": [
+0.037,
+0.037,
+0.023
+],
+"C40": [
+0.34,
+0.26,
+0.187
+],
+"C45": [
+0.196,
+0.091,
+0.092
+],
+"C51": [
+0.234,
+0.161,
+0.138
+],
+"C52": [
+0.124,
+0.119,
+0.077
+],
+"C62": [
+0.263,
+0.215,
+0.187
+],
+"C64": [
+0.238,
+0.106,
+0.131
+],
+"C65": [
+0.291,
+0.21,
+0.119
+]
+},
+"known": 16097,
+"unmasked": 15441
+}
+}

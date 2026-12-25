@@ -2,7 +2,7 @@
 import json, os, datetime, numpy as np
 from pathlib import Path
 R = Path(os.environ['R']); SC = Path(os.environ['S']) / 'tess'; now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
-TR = {o['no']: o for o in json.load(open(os.environ['S'] + '/work/tracks.json'))}; J = dict(written=now, second_sector={}, controls=[], reload={}, field_46_1_4=None); T1, T2 = [], []
+TR = {o['no']: o for o in json.load(open(os.environ['S'] + '/work/tracks.json'))}; J = dict(written=now, second_sector={}, controls=[], reload={}, field_46_1_4=None); T1, T2, T3 = [], [], []
 for f in sorted(SC.glob('p1_*.json')):
     d = json.load(open(f)); c = d['chip']; ch = 'S%d %d-%d' % tuple(c); K = [(k, m, v, t) for k, v in d['controls'].items() for m, t in v['mode'].items()]
     for k, m, v, t in K: hit = t['best'] >= 5 and max(t['miss_px']) < 3; J['controls'].append(dict(chip=ch, name=v['name'], V=v['V'], r_au=v['r'], rate_px_day=v['rate'], z=t['best'], chance=t['chance'], miss_px=t['miss_px'], found=hit))
@@ -15,8 +15,10 @@ for f in sorted(SC.glob('p1_*.json')):
             v = 'strong: joint fit needed' if t['best'] >= 6 and t['chance'] < .02 else 'light at S/N 5 or more: look closer' if t['best'] >= 5 else 'false (F2)' if back >= .95 and t['good'] >= .95 and nf else 'not seen, but no F2: this sector is not deep enough'
             e = dict(chip=ch, mode=m, z=t['best'], chance=t['chance'], moved_clouds=t['moved'], moved_median_95_max=t['moved_pct_5_50_95_max'][1:], cloud_on_good_pixels=t['good'], place=[t['x'], t['y']], radec=[t['ra'], t['dec']], btjd=t['btjd'], V=t['V'], V_expected=s['V_pred'], copies_same_flux={k: a[k] for k in ('V', 'n', 'found5', 'median', 'higher_than_observed')}, copies_half_mag_fainter={k: b[k] for k in ('V', 'n', 'found5', 'median')}, controls_found='%d of %d' % (nf, nc), verdict=v)
             J['second_sector'].setdefault(no, []).append(e); T1.append(f"| {no} | {ch} | {t['best']:.1f} | {t['chance']:.3f} | {t['moved_pct_5_50_95_max'][2]:.1f} | {a['found5']}/{a['n']} (median {a['median']}) | {b['found5']}/{b['n']} | {a['higher_than_observed']}/{a['n']} | {nf} of {nc} | {v} |")
-for f in sorted(SC.glob('p2_*.json'), key=lambda f: int(f.stem.split('C')[1])):
+for f in sorted(SC.glob('p2_*.json'), key=lambda f: int(f.stem[4:])):
     r = json.load(open(f)); J['reload'][r['no']] = r; p = r['planted']; T2.append(f"| {r['no']} | {r['z_survey']:.1f} | {r['z']:.1f} | {p['z_pct_5_50_95'][0]:.1f} / {p['z_pct_5_50_95'][1]:.1f} | {p['share_over_6p5']:.2f} | {p['empty_places_pct_50_95_max'][1]:.1f} | {r['width']['ratio'][0]:.1f} x {r['width']['ratio'][1]:.1f} ({r['width']['copies_ratio_95'][0]:.1f}) | {r['half_ratio']:.2f} ({r['half_diff_sigma']:.1f}) | {r['z_without_bright']:.1f} | {r['z_forward_orbits']} / {r['z_backward_orbits']} | {', '.join(r['rules']) or 'none'} |")
+for no, r in J['reload'].items():
+    if 'without_catalogued_asteroids' in r and r['lent_light']['largest']: a, l = r['without_catalogued_asteroids'], r['lent_light']; b = l['largest'][0]; T3.append(f"| {no} | {a['bins_cut']} | {r['z']:.1f} | {a['z']:.1f} | {a['z_expected']:.1f} | {r['flux']:.2f} | {l['sum']:.2f} | {b[1]} ({b[2]}, {b[0]:.2f}) |")
 f = SC / 'ast_46_1_4.json'
 if f.exists(): J['field_46_1_4'] = json.load(open(f))
 json.dump(J, open(R / 'tess.json', 'w'), indent=0); notes = (R / 'code/tess/notes.md').read_text() if (R / 'code/tess/notes.md').exists() else ''
@@ -37,4 +39,11 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 
 | signal | S/N survey | S/N now | copies 5% / median | copies over 6.5 | empty places, 95% under | width | halves | S/N without bright neighbours | forward / backward orbits | rule |
 |---|---|---|---|---|---|---|---|---|---|---|
-""" + '\n'.join(T2) + '\n'); print(len(T1), len(T2), 'rows')
+""" + '\n'.join(T2) + '''
+
+### 2b. The same path without the hours in which a listed asteroid (V 15 to 24) is within 3 pixels
+"Expected" = what a steady source of the measured flux keeps when these hours are left out. Lent light = catalogue light on the path, to be compared with the flux.
+
+| signal | hours cut | S/N now | S/N without | expected | flux e/s | lent light e/s | largest single lender (V, e/s) |
+|---|---|---|---|---|---|---|---|
+''' + '\n'.join(T3) + '\n'); print(len(T1), len(T2), 'rows')

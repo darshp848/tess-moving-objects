@@ -1,0 +1,55 @@
+# TESS checks of the open signals (session open-1)
+
+Written 2026-12-25 01:13 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+
+**What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
+
+**S46 1-4: 40 forward peaks against 1 reversed.** Checked against the catalogue: about 16,000 listed asteroids down to V 24 cross this chip in the sector, nearly all in the main belt. Their median motion is (+1.6, -29) pixels per day. The unexplained peaks move the same way (direction -91 degrees, spread 104 to 72 for the middle half), and their number rises up to the speed limit of the search (18.4 pixels per day). For each path the light of listed asteroids that falls into the star image was added up:
+
+| paths | number | mean lent light (e/s) |
+|---|---|---|
+| forward peaks, S/N 7.5 or more, no name | 36 | 0.211 +- 0.015 |
+| forward peaks, S/N 6.5 to 7.5, no name | 309 | 0.145 +- 0.004 |
+| same speeds, moved by up to 300 pixels | 631 | 0.029 +- 0.001 |
+| reversed peaks | 76 | 0.036 +- 0.004 |
+| reversed, moved | 318 | 0.024 +- 0.001 |
+
+A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about seven times more light on the peaks than on moved paths, enough for most of the light of a typical peak. The excess is best explained by faint asteroids that share a path for some days, one after the other. No comet, planet or glint is needed. Doubts: catalogue brightness is good to a few tenths of a magnitude, the cleaning takes away part of this light, and a real slow object can also be crossed by asteroids. Single signals are therefore judged by the test "without catalogued asteroids" in table 2b.
+
+**Fault found in the orbit cloud.** `open/code/cloud.py` drew the radial speed around zero as seen from TESS and so missed part of the orbits, mostly in S46. The tables here use the repaired version (`open/code/tess/cloudfix.py`).
+
+## 1. Neighbouring sectors (rule F2)
+S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
+
+| signal | chip | S/N in the box | chance | 95% of moved clouds under | copies, same flux | copies, 0.5 mag fainter | beat the box | known objects found | result |
+|---|---|---|---|---|---|---|---|---|---|
+| C40 | S45 2-1 | 2.0 | 0.395 | 3.6 | 2/24 (median 3.26) | 0/24 | 21/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+| C45 | S45 2-1 | 0.6 | 0.934 | 4.5 | 0/24 (median 2.38) | 0/24 | 23/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+| C51 | S45 2-1 | 2.9 | 0.196 | 3.9 | 2/24 (median 3.71) | 0/24 | 21/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+| C52 | S45 2-1 | 2.1 | 0.339 | 3.2 | 0/24 (median 2.5) | 0/24 | 18/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+| C62 | S45 2-1 | 3.3 | 0.076 | 3.5 | 1/24 (median 2.42) | 0/24 | 3/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+| C64 | S45 2-1 | 0.0 | 0.990 | 3.7 | 1/24 (median 2.5) | 0/24 | 24/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+| C65 | S45 2-1 | 2.9 | 0.213 | 3.7 | 0/24 (median 3.48) | 1/24 | 18/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+
+Known objects treated the same way (track in the other sector blurred, then cloud, then box):
+
+| chip | object | V | r au | px/day | S/N | chance | miss px | found |
+|---|---|---|---|---|---|---|---|---|
+| S45 2-1 | (717021) 2016 ND21 | 22.02 | 8.727 | 5.94 | 8.84 | 0.0033 | [0.4, 0.4, 0.3] | yes |
+| S45 2-1 | 2021 CK46 | 22.12 | 42.072 | 1.42 | 3.25 | 0.0473 | [0.2, 0.1, 0.0] | no |
+| S45 2-1 | 2021 DS15 | 22.39 | 42.854 | 1.44 | 3.95 | 0.0532 | [0.4, 0.3, 0.3] | no |
+| S45 2-1 | 2024 AW15 | 22.57 | 31.818 | 1.66 | 4.25 | 0.0166 | [0.7, 0.3, 0.2] | no |
+
+## 2. First sector loaded again, cleaned in another way (rules F3, F4)
+Best path within 2 px of the survey's path. Copies have the survey's V and were put in beside the path. Width: signal over star, long x short axis; in brackets the value that 95% of single copies stay under. Halves: weaker over stronger flux (difference in sigma).
+
+| signal | S/N survey | S/N now | copies 5% / median | copies over 6.5 | empty places, 95% under | width | halves | S/N without bright neighbours | forward / backward orbits | rule |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C24 | 8.9 | 2.5 | 9.2 / 10.4 | 1.00 | 2.7 | 0.8 x 0.5 (1.1) | 0.21 (2.4) | 1.8 | 2.08 / 2.13 | F4 |
+
+### 2b. The same path without the hours in which a listed asteroid (V 15 to 24) is within 3 pixels
+"Expected" = what a steady source of the measured flux keeps when these hours are left out. Lent light = catalogue light on the path, to be compared with the flux.
+
+| signal | hours cut | S/N now | S/N without | expected | flux e/s | lent light e/s | largest single lender (V, e/s) |
+|---|---|---|---|---|---|---|---|
+
