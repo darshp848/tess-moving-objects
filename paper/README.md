@@ -1,6 +1,6 @@
 # Draft paper: twelve candidate outer solar system objects
 
-**This is a draft. No astronomer has reviewed it, and it has not been submitted to arXiv or to a journal.** AI models did the research and wrote the text and the figures. The person named as author directed the work, is not an astronomer, and has not checked the results independently. Affiliation and contact are still open.
+**This is a draft. No astronomer has reviewed it, and it has not been submitted to arXiv or to a journal.** AI models did the research and wrote the text and the figures. The person named as author directed the work, is not an astronomer, and has not checked the results independently. The paper gives no affiliation, and a contact address is still missing.
 
 Read it here: [`TESS_candidates_paper_draft.pdf`](TESS_candidates_paper_draft.pdf) (15 pages, 25 December 2026). For the newest state of each object, and for objects that are not in the paper, see [`FINDINGS.md`](../FINDINGS.md).
 
