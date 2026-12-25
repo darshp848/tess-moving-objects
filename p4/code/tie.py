@@ -5,6 +5,8 @@ def gaia(ra, de, r=.2):
     """ra dec pmra pmdec G at 2016.0; ESA archive, else VizieR."""
     f = f'{S}/gaia/{ra:.2f}_{de:.2f}_{r}.npy'
     if os.path.exists(f): return np.load(f)
+    near = [(np.hypot((float(q[0]) - ra) * np.cos(np.radians(de)), float(q[1]) - de), g) for g in os.listdir(S + '/gaia') for q in [g[:-4].split('_')]]        # p4-1: Gaia refuses many requests; a table whose center is within 0.1 deg serves
+    if near and min(near)[0] < .1: return np.load(S + '/gaia/' + min(near)[1])
     q = f"SELECT ra,dec,pmra,pmdec,phot_g_mean_mag FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',{ra:.5f},{de:.5f},{r})) AND phot_g_mean_mag BETWEEN 15 AND 20.8 AND pmra IS NOT NULL"; q2 = f"SELECT RA_ICRS,DE_ICRS,pmRA,pmDE,Gmag FROM \"I/355/gaiadr3\" WHERE 1=CONTAINS(POINT('ICRS',RA_ICRS,DE_ICRS),CIRCLE('ICRS',{ra:.5f},{de:.5f},{r})) AND Gmag BETWEEN 15 AND 20.8 AND pmRA IS NOT NULL"; e = ''
     for k in range(4):                                      # one server at a time, with pauses; ESA first
         u, s = (('https://gea.esac.esa.int/tap-server/tap/sync', q), ('https://tapvizier.cds.unistra.fr/TAPVizieR/tap/sync', q2))[k == 2]
