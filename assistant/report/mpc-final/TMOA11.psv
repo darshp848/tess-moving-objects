@@ -1,5 +1,51 @@
 # version=2022
 # observatory
+! mpcCode F51
+! name Pan-STARRS 1, Haleakala
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Pan-STARRS 1 1.8m
+! design Reflector
+! aperture 1.8
+! detector CCD
+! pixelScale 0.25
+# comment
+! line Archival Pan-STARRS 1 single-exposure warps, MAST, 1 night, 2010.
+! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
+! line First seen in TESS images (Sectors 18, 58 and 85).
+! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA11|ps1_1852.053.wrp.r.55475_53367|CCD|F51|2010-10-06T12:48:49.907Z|18.2994824|+26.3287429|0.116|0.120|Gaia3|||||40|Pan-STARRS1 3pi DR2 warp image ps1_1852.053.wrp.r.55475_53367
+# observatory
+! mpcCode 809
+! name European Southern Observatory, La Silla
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name MPG/ESO 2.2m
+! design Reflector
+! aperture 2.2
+! detector CCD
+! pixelScale 0.238
+# comment
+! line Archival WFI images, ESO archive, 1 night, 2011.
+! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
+! line First seen in TESS images (Sectors 18, 58 and 85).
+! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA11|wfi_111102_021509|CCD|809|2011-11-02T02:15:24.967Z|19.6168964|+26.9191607|0.077|0.077|Gaia3|||||30|088.C-0434(A) image wfi_111102_021509
+# observatory
 ! mpcCode T14
 ! name Canada-France-Hawaii Telescope, Maunakea
 # submitter
@@ -13,7 +59,7 @@
 ! detector CCD
 ! pixelScale 0.187
 # comment
-! line Archival CFHT MegaCam images, CADC archive, 5 nights, 2012 to 2017.
+! line Archival CFHT MegaCam images, CADC archive, 4 nights, 2012 to 2017.
 ! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
 ! line First seen in TESS images (Sectors 18, 58 and 85).
 ! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
@@ -21,12 +67,11 @@
 ! line No astronomer has checked them.
 ! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
 permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
-|TMOA11|cfht_1522055-r|CCD|T14|2012-01-28T05:21:08.225Z|19.0306028|+26.1406819|0.053|0.053|Gaia3|22.26|0.03|Pr|PS1_DR2|384|11BF25 expnum 1522055
-|TMOA11|cfht_1525521-r|CCD|T14|2012-02-15T06:16:40.860Z|19.3381977|+26.1177199|0.058|0.058|Gaia3|22.27|0.05|Pr|PS1_DR2|327|11BF25 expnum 1525521
-|TMOA11|cfht_2164376-r|CCD|T14|2017-08-18T14:27:38.483Z|33.4766053|+31.4276399|0.051|0.051|Gaia3|22.19|0.02|Pr|PS1_DR2|122|17BP99 expnum 2164376
-|TMOA11|cfht_2165468-r|CCD|T14|2017-08-24T13:16:56.327Z|33.4404058|+31.4636503|0.051|0.051|Gaia3|22.21|0.02|Pr|PS1_DR2|195|17BP99 expnum 2165468
-|TMOA11|cfht_2165469-r|CCD|T14|2017-08-24T13:20:38.006Z|33.4403868|+31.4636669|0.051|0.051|Gaia3|22.18|0.02|Pr|PS1_DR2|164|17BP99 expnum 2165469
-|TMOA11|cfht_2229696-r|CCD|T14|2017-11-24T10:05:22.429Z|31.5476724|+31.1344393|0.052|0.052|Gaia3|22.27|0.03|Pr|PS1_DR2|153|17BP99 expnum 2229696
+|TMOA11|cfht_1522055-r|CCD|T14|2012-01-28T05:21:08.226Z|19.0306030|+26.1406822|0.053|0.053|Gaia3|22.26|0.03|Pr|PS1_DR2|384|11BF25 expnum 1522055
+|TMOA11|cfht_1525521-r|CCD|T14|2012-02-15T06:16:40.856Z|19.3381990|+26.1177200|0.058|0.058|Gaia3|22.27|0.05|Pr|PS1_DR2|327|11BF25 expnum 1525521
+|TMOA11|cfht_2165468-r|CCD|T14|2017-08-24T13:16:56.327Z|33.4404055|+31.4636504|0.051|0.051|Gaia3|22.21|0.02|Pr|PS1_DR2|195|17BP99 expnum 2165468
+|TMOA11|cfht_2165469-r|CCD|T14|2017-08-24T13:20:38.005Z|33.4403869|+31.4636674|0.051|0.051|Gaia3|22.18|0.02|Pr|PS1_DR2|164|17BP99 expnum 2165469
+|TMOA11|cfht_2229696-r|CCD|T14|2017-11-24T10:05:22.429Z|31.5476710|+31.1344389|0.052|0.052|Gaia3|22.27|0.03|Pr|PS1_DR2|153|17BP99 expnum 2229696
 # observatory
 ! mpcCode W84
 ! name Cerro Tololo-DECam
@@ -56,26 +101,3 @@ permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|ba
 |TMOA11|c4d_181103_041058|CCD|W84|2018-11-03T04:11:35.538Z|34.2988798|+31.9780532|0.043|0.046|Gaia3|22.08|0.07|Pr|PS1_DR2|74|2014B-0404 expnum 790266
 |TMOA11|c4d_181103_042924|CCD|W84|2018-11-03T04:30:10.321Z|34.2985674|+31.9779641|0.052|0.056|Gaia3|22.01|0.07|Pr|PS1_DR2|91|2014B-0404 expnum 790272
 |TMOA11|c4d_181104_043623|CCD|W84|2018-11-04T04:38:03.203Z|34.2726977|+31.9698282|0.061|0.075|Gaia3|23.03|0.08|Pg|PS1_DR2|200|2014B-0404 expnum 790582
-# observatory
-! mpcCode U90
-! name Kitt Peak, Nicholas U. Mayall Telescope
-# submitter
-! name D. Patel
-# measurers
-! name D. Patel
-# telescope
-! name Mayall 4m
-! design Reflector
-! aperture 4.0
-! detector CCD
-! pixelScale 0.26
-# comment
-! line Archival Mosaic3 images (MzLS), Legacy Surveys, 1 night, 2016.
-! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
-! line First seen in TESS images (Sectors 18, 58 and 85).
-! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
-! line Search, measurements and checks were done with AI tools (Claude and GPT).
-! line No astronomer has checked them.
-! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
-permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
-|TMOA11|k4m_160126_032550_ooi_zd_ls9|CCD|U90|2016-01-26T03:26:43.052Z|26.8255695|+29.1592135|0.071|0.071|Gaia3|21.34|0.09|Pz|PS1_DR2|106|2016A-0453 expnum 64166

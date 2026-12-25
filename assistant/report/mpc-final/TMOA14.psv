@@ -16,7 +16,7 @@
 ! line Archival CFHT MegaCam images, CADC archive, 2 nights, 2009.
 ! line One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.
 ! line First seen in TESS images.
-! line 3 of 5 nights have a single position: these are archival images and cannot be repeated.
+! line 7 of 11 nights have a single position: these are archival images and cannot be repeated.
 ! line Search, measurements and checks were done with AI tools (Claude and GPT).
 ! line No astronomer has checked them.
 ! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
@@ -40,6 +40,33 @@ permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|ba
 |TMOA14|CFHT_MegaCam_1148023|CCD|T14|2009-12-14T05:52:13.214Z|28.9570938|+16.7376986|0.029|0.029|Gaia3|22.27|0.09|Pz|PS1_DR2|180|09BT04 expnum 1148023
 |TMOA14|CFHT_MegaCam_1148024|CCD|T14|2009-12-14T05:56:02.307Z|28.9570333|+16.7376861|0.027|0.027|Gaia3|22.37|0.07|Pz|PS1_DR2|180|09BT04 expnum 1148024
 # observatory
+! mpcCode F51
+! name Pan-STARRS 1, Haleakala
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Pan-STARRS 1 1.8m
+! design Reflector
+! aperture 1.8
+! detector CCD
+! pixelScale 0.25
+# comment
+! line Archival Pan-STARRS 1 single-exposure warps, MAST, 3 nights, 2012 to 2013.
+! line One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.
+! line First seen in TESS images.
+! line 7 of 11 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA14|ps1_1940.025.wrp.i.56224_55109|CCD|F51|2012-10-24T13:13:57.139Z|45.2291178|+29.0310539|0.104|0.104|Gaia3|||||45|Pan-STARRS1 3pi DR2 warp image ps1_1940.025.wrp.i.56224_55109
+|TMOA14|ps1_2019.020.wrp.r.56621_30487|CCD|F51|2013-11-25T07:19:21.098Z|49.5880274|+32.9395237|0.095|0.095|Gaia3|||||40|Pan-STARRS1 3pi DR2 warp image ps1_2019.020.wrp.r.56621_30487
+|TMOA14|ps1_2019.020.wrp.r.56621_31634|CCD|F51|2013-11-25T07:35:52.777Z|49.5873216|+32.9393848|0.099|0.099|Gaia3|||||40|Pan-STARRS1 3pi DR2 warp image ps1_2019.020.wrp.r.56621_31634
+|TMOA14|ps1_2019.020.wrp.r.56625_33502|CCD|F51|2013-11-29T08:02:46.333Z|49.3637695|+32.9045675|0.092|0.092|Gaia3|||||40|Pan-STARRS1 3pi DR2 warp image ps1_2019.020.wrp.r.56625_33502
+|TMOA14|ps1_2019.020.wrp.r.56625_34659|CCD|F51|2013-11-29T08:19:25.575Z|49.3631194|+32.9044428|0.110|0.110|Gaia3|||||40|Pan-STARRS1 3pi DR2 warp image ps1_2019.020.wrp.r.56625_34659
+# observatory
 ! mpcCode 695
 ! name Kitt Peak
 # submitter
@@ -57,7 +84,7 @@ permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|ba
 ! line One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.
 ! line Bok 2.3m: V00 is refused before 2019-08-12, so the Kitt Peak code 695 is used.
 ! line First seen in TESS images.
-! line 3 of 5 nights have a single position: these are archival images and cannot be repeated.
+! line 7 of 11 nights have a single position: these are archival images and cannot be repeated.
 ! line Search, measurements and checks were done with AI tools (Claude and GPT).
 ! line No astronomer has checked them.
 ! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
@@ -65,3 +92,50 @@ permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|ba
 |TMOA14|ksb_181212_094433_r|CCD|695|2018-12-12T09:46:38.343Z|94.7058753|+48.0272311|0.047|0.044|Gaia3|21.79|0.06|Pr|PS1_DR2|250|BASS survey expnum BASS_20181211_958be46-r-181212094433_oi
 |TMOA14|ksb_181213_075822_r|CCD|695|2018-12-13T08:00:27.248Z|94.6399543|+48.0380207|0.082|0.066|Gaia3|21.65|0.07|Pr|PS1_DR2|250|BASS survey expnum BASS_20181212_958bf03-r-181213075822_oi
 |TMOA14|ksb_181214_061717_r|CCD|695|2018-12-14T06:18:48.437Z|94.5733010|+48.0483681|0.052|0.045|Gaia3|21.68|0.06|Pr|PS1_DR2|182|BASS survey expnum BASS_20181213_958cb65-r-181214061717_oi
+# observatory
+! mpcCode I41
+! name Palomar Mountain--ZTF
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Samuel Oschin 1.2m
+! design Reflector
+! aperture 1.2
+! detector CCD
+! pixelScale 1.01
+# comment
+! line Archival ZTF images, IRSA archive, 2 nights, 2021.
+! line One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.
+! line First seen in TESS images.
+! line 7 of 11 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA14|ztf_20210113286863_748_zr_c12q4|CCD|I41|2021-01-13T06:53:20.723Z|116.4063785|+48.1219731|0.163|0.169|Gaia3|||||30|ZTF public survey image ztf_20210113286863_748_zr_c12q4
+|TMOA14|ztf_20210118408299_748_zr_c12q4|CCD|I41|2021-01-18T09:48:14.937Z|116.0328902|+48.1590814|0.181|0.174|Gaia3|||||30|ZTF public survey image ztf_20210118408299_748_zr_c12q4
+# observatory
+! mpcCode G96
+! name Mt. Lemmon Survey
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Mt. Lemmon 1.5m
+! design Reflector
+! aperture 1.5
+! detector CCD
+! pixelScale 1.5
+# comment
+! line Archival Catalina Sky Survey images, NASA PDS, 1 night, 2021.
+! line One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.
+! line First seen in TESS images.
+! line 7 of 11 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA14|g96_20210114_2b_n47037_01_0004|CCD|G96|2021-01-14T06:47:47.552Z|116.3337770|+48.1305007|0.274|0.261|Gaia3|||||30|Catalina Sky Survey image g96_20210114_2b_n47037_01_0004
