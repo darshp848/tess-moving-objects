@@ -116,7 +116,7 @@ Method: 48 images of 60 s, each tied to about 107 Gaia stars (scatter 0.05 arcse
 
 | | Result |
 |---|---|
-| Source | one, S/N **18.3** (noise from 800 empty places in the same sum; the highest of them 3.7) |
+| Source | one, S/N **18.3** (noise from 800 empty places in the same sum, 4 in each of 200 spots; the highest of them 3.7) |
 | Place at MJD 59584.318075 UTC, seen from I52 | RA 127.633531, Dec +31.545084, +- 0.12 x 0.10 arcsec |
 | Motion | 12.7 +- 0.2 arcsec/h west, 4.1 +- 0.2 north |
 | Brightness | G 21.81 +- 0.06 (no filter, against Gaia G, no colour term) |
@@ -128,7 +128,7 @@ Method: 48 images of 60 s, each tied to about 107 Gaia stars (scatter 0.05 arcse
 | Search with west turned to east only | highest 4.9 |
 | Known objects | SkyBoT and JPL, asked 2026-12-25: none within 4 arcmin; the five or six in 7 arcmin move 28 to 61 arcsec/h |
 
-**204 other regions of 1 arcmin (they overlap; about 65% of the area is usable):** the middle one has a highest peak of 4.4. **11 regions hold a peak higher than V.** They come from two spots: one flash in image 41 alone and one spot in image 1 beside a star of G 11.9. My program does not throw out single bad images, so I tested the 14 strongest other peaks by quarters (`regions_V.json`, made after the lock): none is there in all four quarters, V is. Two hold at least S/N 6 without their strongest image but are missing in two or three quarters. Reversed motions give the same kind of false peaks.
+**204 other regions of 1 arcmin (they overlap; about 65% of the area is usable):** the middle one has a highest peak of 4.4. **11 regions hold a peak higher than V.** They come from two spots: one flash in image 41 alone and one spot in image 1 beside a star of G 11.9. My program does not throw out single bad images, so I tested the 14 strongest other peaks by quarters (`regions_V.json`, made after the lock): none is there in all four quarters, V is. Three hold at least S/N 6 without their strongest image but are missing in two or three quarters. Reversed motions give the same kind of false peaks.
 In the grid search V has S/N 16.9; the fine fit on a denser grid gives 18.3. The fine fit was free to choose place and motion, so the number is slightly too high.
 
 **Compared with the first program (read after the lock):** its place is 0.04 arcsec from mine, at the same time. It has S/N 16.5, G 21.95 (or 21.7 with a free fit), motion 13.0 and 4.2 predicted, width 1.09. No disagreement beyond the errors. Mine and its G are both about 0.5 brighter than the G 22.4 expected from TESS.
