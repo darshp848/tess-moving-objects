@@ -34,7 +34,12 @@
     "edge_px": 836.3,
     "code2_dra": -0.031,
     "code2_ddec": -0.0,
-    "code2_sn": 11.8
+    "code2_sn": 11.8,
+    "faults": [
+     "stars and object are trails 31 pixels long; a dead column crosses the trail 8 to 9 pixels from its middle",
+     "time from UTC-OBS plus half the exposure, no shutter times",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "1534610p",
@@ -67,7 +72,13 @@
     "edge_px": 834.7,
     "code2_dra": 0.162,
     "code2_ddec": -0.038,
-    "code2_sn": 8.8
+    "code2_sn": 8.8,
+    "faults": [
+     "stars and object are trails 30 pixels long",
+     "the second program lies 0.16 arcsec east (0.9 sigma)",
+     "time from UTC-OBS plus half the exposure, no shutter times",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-193623-N20",
@@ -100,7 +111,12 @@
     "edge_px": 850.8,
     "code2_dra": -0.001,
     "code2_ddec": 0.003,
-    "code2_sn": 6.6
+    "code2_sn": 6.6,
+    "faults": [
+     "S/N 6.0",
+     "rule 3: only one other night (16 December 2018) is deep enough by our estimate; four more nights are empty at S/N 2.4 or less but shallower",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-286349-S5",
@@ -133,7 +149,13 @@
     "edge_px": 691.7,
     "code2_dra": -0.013,
     "code2_ddec": -0.006,
-    "code2_sn": 4.5
+    "code2_sn": 4.5,
+    "faults": [
+     "0.43 arcsec (2.7 sigma) east of the orbit",
+     "S/N 5.3 in the first program, 4.5 in the second",
+     "let in by the planted-copy clause of rule 2 after the review; the orbit is given with and without it",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-289629-N19",
@@ -166,7 +188,11 @@
     "edge_px": 19.6,
     "code2_dra": -0.01,
     "code2_ddec": 0.006,
-    "code2_sn": 11.7
+    "code2_sn": 11.7,
+    "faults": [
+     "20 pixels from the edge of the good area by the first program (34 from the chip edge by the second); no error was added",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-289670-N19",
@@ -199,7 +225,11 @@
     "edge_px": 47.6,
     "code2_dra": 0.007,
     "code2_ddec": -0.009,
-    "code2_sn": 12.5
+    "code2_sn": 12.5,
+    "faults": [
+     "wider than 96% of planted copies in the second program",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-289711-N19",
@@ -232,7 +262,10 @@
     "edge_px": 111.0,
     "code2_dra": -0.02,
     "code2_ddec": 0.002,
-    "code2_sn": 8.8
+    "code2_sn": 8.8,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-289797-N19",
@@ -265,7 +298,11 @@
     "edge_px": 472.8,
     "code2_dra": 0.02,
     "code2_ddec": 0.002,
-    "code2_sn": 5.5
+    "code2_sn": 5.5,
+    "faults": [
+     "S/N 5.4",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-289843-N19",
@@ -298,7 +335,10 @@
     "edge_px": 543.4,
     "code2_dra": -0.013,
     "code2_ddec": -0.004,
-    "code2_sn": 13.8
+    "code2_sn": 13.8,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-289885-N19",
@@ -331,7 +371,10 @@
     "edge_px": 563.8,
     "code2_dra": 0.005,
     "code2_ddec": 0.006,
-    "code2_sn": 8.9
+    "code2_sn": 8.9,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-414278-N14",
@@ -364,7 +407,11 @@
     "edge_px": 505.5,
     "code2_dra": 0.026,
     "code2_ddec": 0.014,
-    "code2_sn": 4.4
+    "code2_sn": 4.4,
+    "faults": [
+     "S/N 5.7 in the first program, 4.4 in the second",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-420184-N1",
@@ -397,7 +444,11 @@
     "edge_px": 471.1,
     "code2_dra": -0.004,
     "code2_ddec": 0.006,
-    "code2_sn": 6.6
+    "code2_sn": 6.6,
+    "faults": [
+     "S/N 5.4",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-420185-N1",
@@ -430,7 +481,10 @@
     "edge_px": 715.2,
     "code2_dra": -0.007,
     "code2_ddec": 0.008,
-    "code2_sn": 8.6
+    "code2_sn": 8.6,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-862902-N3",
@@ -463,7 +517,11 @@
     "edge_px": 287.1,
     "code2_dra": -0.003,
     "code2_ddec": 0.001,
-    "code2_sn": 7.1
+    "code2_sn": 7.1,
+    "faults": [
+     "narrow and long in the free fit of the second program (width 0.47, axis ratio 2.1), normal in the first (0.95; plain Gaussian axis ratio 1.36); a cosmic ray on top is possible",
+     "time not checked with an asteroid in this image"
+    ]
    },
    {
     "image": "decam-960161-S26",
@@ -496,7 +554,10 @@
     "edge_px": 444.0,
     "code2_dra": 0.0,
     "code2_ddec": -0.001,
-    "code2_sn": 16.2
+    "code2_sn": 16.2,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ]
    }
   ]
  },
@@ -691,8 +752,13 @@
     ],
     "neighbour_max_fraction": 0.15,
     "edge_px": 669.6,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": -0.004,
+    "code2_ddec": -0.006,
+    "faults": [
+     "2.3 sigma east of the orbit; narrower than 97.5% of planted copies in the second program; seeing 1.6 arcsec",
+     "time not checked with an asteroid in this image"
+    ],
+    "code2_sn": 10.3
    },
    {
     "image": "decam-1320909-S29",
@@ -723,8 +789,13 @@
     ],
     "neighbour_max_fraction": 0.14,
     "edge_px": 844.1,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.0,
+    "code2_ddec": 0.004,
+    "faults": [
+     "seeing 1.6 arcsec",
+     "time not checked with an asteroid in this image"
+    ],
+    "code2_sn": 11.5
    }
   ]
  }

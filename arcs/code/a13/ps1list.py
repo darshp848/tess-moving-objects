@@ -1,7 +1,7 @@
 """Pan-STARRS single warps that hold the predicted place of A13 (public DR2 set), with a rough 5-sigma limit. Output $W/ps1.json"""
 import csv, json, os, time, urllib.request, numpy as np
 from concurrent.futures import ThreadPoolExecutor; from astropy.time import Time
-P = [p for p in csv.DictReader(open('/home/user/tess-moving-objects/arcs/work/A13_path.csv')) if '2009-06' < p['utc'] < '2015-03']; m = Time([p['utc'] for p in P]).mjd
+P = [p for p in csv.DictReader(open('arcs/work/A13_path.csv')) if '2009-06' < p['utc'] < '2015-03']; m = Time([p['utc'] for p in P]).mjd
 def q(i):
     p = P[i]
     for k in range(4):

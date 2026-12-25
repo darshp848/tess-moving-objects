@@ -536,8 +536,8 @@
 "expected_sn": 10.6,
 "measured_sn": 5.3,
 "limit_5sigma": 22.49,
-"status": "not accepted",
-"reason": "width 1.41"
+"status": "accepted",
+"reason": ""
 },
 {
 "utc": "2014-02-19T06:36:13",
@@ -1140,6 +1140,18 @@
 "reason": ""
 },
 {
+"utc": "2015-03-17T11:02:37",
+"telescope": "Subaru HSC",
+"id": "HSCA023428XX",
+"band": "HSC-r",
+"exptime_s": 90.0,
+"expected_sn": null,
+"measured_sn": null,
+"limit_5sigma": null,
+"status": "cannot be reached",
+"reason": "raw data at SMOKA need an account; place 0.761 deg from the field center, chip gaps not tested"
+},
+{
 "utc": "2015-03-17T11:03:22",
 "telescope": "Subaru HSC",
 "id": "HSCA023428XX",
@@ -1150,6 +1162,18 @@
 "limit_5sigma": null,
 "status": "cannot be reached",
 "reason": "raw data at SMOKA need an account"
+},
+{
+"utc": "2015-03-17T11:04:40",
+"telescope": "Subaru HSC",
+"id": "HSCA023430XX",
+"band": "HSC-r",
+"exptime_s": 90.0,
+"expected_sn": null,
+"measured_sn": null,
+"limit_5sigma": null,
+"status": "cannot be reached",
+"reason": "raw data at SMOKA need an account; place 0.773 deg from the field center, chip gaps not tested"
 },
 {
 "utc": "2015-03-17T11:05:25",
@@ -1362,9 +1386,9 @@
 "band": "z",
 "exptime_s": 60.0,
 "expected_sn": 10.9,
-"measured_sn": null,
-"limit_5sigma": null,
-"status": "not opened",
+"measured_sn": 6.9,
+"limit_5sigma": 22.16,
+"status": "not accepted",
 "reason": "rule 6: flagged pixels within 4 pixels, 35 pixels from the edge; the second program sees it (S/N 7.8, 0.02 arcsec from the orbit)"
 },
 {

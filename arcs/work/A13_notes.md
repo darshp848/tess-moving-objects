@@ -53,3 +53,13 @@ Sum 10.2 for 6 numbers (chance about 12%). All three lie east. One single exposu
 
 ## Not done
 Emptiness on other nights, blend, asteroid time check and chance count: there was no position to test. The program was run on three known CFHT images: S/N 11.8, 40.0 and 41.2, at 0.05", 0.01" and 0.01" from the orbit that was fitted to them.
+
+## Added by the lead session: the Pan-STARRS sum and its doubts
+- 61 of 90 images counted, S/N 13.4 where 21 is expected, 0.88 +- 0.09 sigma along the weak direction of the old orbit. Files: `A13_ps1sum.json` (rule as written), `A13_ps1sum_second.json` (outliers cut, chosen afterwards).
+- **One clause failed as written:** 2 of 300 control tracks are as high (33.8). With outliers cut the highest is 3.6 and the A13 number does not change.
+- The light is 0.64 of the expected, 0.49 mag. The limit was 0.50, so this passed by 0.01.
+- It is uneven: 2009 to 2012 gives S/N 4.8 of 11.0 expected, 2013 to January 2015 gives 12.7 of 17.9. The expected light may be too high, or the path drifts off going back. Not settled.
+- One image of January 2015 is in the sum, though the rule said 2010 to 2014.
+- 40 warps were dropped because the program found too few stars in them.
+- Seven nights from November 2013 to January 2015 give S/N 3.3 to 6.3 each. That is the best argument that it is real.
+- **Against the three Mt Lemmon nights** (2020 to 2024): alone they ask for 1.1 +- 0.1 sigma in the same direction. But their own misfit is chi-square 17 for 6 numbers; the night of 19 December 2020 misses by 1.05" east. Their stated errors (0.3") look too small. Both are sums, not single images.

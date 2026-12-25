@@ -216,6 +216,54 @@
 "reason": ""
 },
 {
+"utc": "2019-12-31T04:27:50",
+"telescope": "Subaru HSC",
+"id": "HSCA200550XX",
+"band": "HSC-i2",
+"exptime_s": 5.0,
+"expected_sn": null,
+"measured_sn": null,
+"limit_5sigma": null,
+"status": "cannot be reached",
+"reason": "raw data at SMOKA need an account; place 0.471 deg from the field center, chip gaps not tested"
+},
+{
+"utc": "2020-10-23T08:11:07",
+"telescope": "Subaru HSC",
+"id": "HSCA233358XX",
+"band": "HSC-z",
+"exptime_s": 30.0,
+"expected_sn": null,
+"measured_sn": null,
+"limit_5sigma": null,
+"status": "cannot be reached",
+"reason": "raw data at SMOKA need an account; place 0.571 deg from the field center, chip gaps not tested"
+},
+{
+"utc": "2020-10-23T08:12:08",
+"telescope": "Subaru HSC",
+"id": "HSCA233360XX",
+"band": "HSC-z",
+"exptime_s": 30.0,
+"expected_sn": null,
+"measured_sn": null,
+"limit_5sigma": null,
+"status": "cannot be reached",
+"reason": "raw data at SMOKA need an account; place 0.572 deg from the field center, chip gaps not tested"
+},
+{
+"utc": "2020-10-23T08:13:08",
+"telescope": "Subaru HSC",
+"id": "HSCA233362XX",
+"band": "HSC-z",
+"exptime_s": 120.0,
+"expected_sn": null,
+"measured_sn": null,
+"limit_5sigma": null,
+"status": "cannot be reached",
+"reason": "raw data at SMOKA need an account; place 0.572 deg from the field center, chip gaps not tested"
+},
+{
 "utc": "2023-10-25T03:12:08",
 "telescope": "Blanco DECam",
 "id": "decam-1250190-S30",

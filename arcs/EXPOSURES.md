@@ -268,7 +268,7 @@ not reachable: 19; off the detectors: 15; probably in a gap between detectors: 1
 
 ## A19
 
-nothing: 11; not accepted: 4; accepted: 14; cannot be reached: 56; weak: 8; listed only: 12; left out by session mpc-3: 3; position already reported: 8; not opened: 1
+nothing: 11; not accepted: 4; accepted: 15; cannot be reached: 58; weak: 8; listed only: 12; left out by session mpc-3: 3; position already reported: 8
 
 | UTC | Telescope | Id | Band | s | Expected S/N | Measured S/N | 5-sigma limit | Status | Reason |
 |---|---|---|---|---|---|---|---|---|---|
@@ -316,7 +316,7 @@ nothing: 11; not accepted: 4; accepted: 14; cannot be reached: 56; weak: 8; list
 | 2014-02-19T06:23:37 | Blanco DECam | c4d_140219_062710 | i |  |  |  |  | cannot be reached | only at NOIRLab's archive, which resets connections from here |
 | 2014-02-19T06:26:47 | Blanco DECam | c4d_140219_063020 | i |  |  |  |  | cannot be reached | only at NOIRLab's archive, which resets connections from here |
 | 2014-02-19T06:29:56 | Blanco DECam | c4d_140219_063329 | i |  |  |  |  | cannot be reached | only at NOIRLab's archive, which resets connections from here |
-| 2014-02-19T06:33:04 | Blanco DECam | decam-286349-S5 | g | 160 | 10.6 | 5.3 | 22.5 | not accepted | width 1.41 |
+| 2014-02-19T06:33:04 | Blanco DECam | decam-286349-S5 | g | 160 | 10.6 | 5.3 | 22.5 | accepted |  |
 | 2014-02-19T06:36:13 | Blanco DECam | decam-286350-S5 | g | 160 | 10.1 | 4.1 | 22.4 | weak |  |
 | 2014-02-19T06:39:21 | Blanco DECam | decam-286351-S5 | g | 160 | 11.5 | 3.4 | 22.6 | nothing |  |
 | 2014-03-01T01:46:55 | Blanco DECam | c4d_140301_015042 | g |  |  |  |  | cannot be reached | only at NOIRLab's archive, which resets connections from here |
@@ -367,7 +367,9 @@ nothing: 11; not accepted: 4; accepted: 14; cannot be reached: 56; weak: 8; list
 | 2015-03-10T04:26:31 | Blanco DECam | decam-420184-N1 | i | 30 | 7.7 | 5.4 | 22.3 | accepted |  |
 | 2015-03-10T04:27:30 | Blanco DECam | decam-420185-N1 | i | 30 | 8.5 | 6.9 | 22.4 | accepted |  |
 | 2015-03-10T04:28:28 | Blanco DECam | decam-420186-N1 | g | 30 | 6.3 | 2.3 | 22 | nothing |  |
+| 2015-03-17T11:02:37 | Subaru HSC | HSCA023428XX | HSC-r | 90 |  |  |  | cannot be reached | raw data at SMOKA need an account; place 0.761 deg from the field center, chip gaps not tested |
 | 2015-03-17T11:03:22 | Subaru HSC | HSCA023428XX | r | 90 |  |  |  | cannot be reached | raw data at SMOKA need an account |
+| 2015-03-17T11:04:40 | Subaru HSC | HSCA023430XX | HSC-r | 90 |  |  |  | cannot be reached | raw data at SMOKA need an account; place 0.773 deg from the field center, chip gaps not tested |
 | 2015-03-17T11:05:25 | Subaru HSC | HSCA023430XX | r | 90 |  |  |  | cannot be reached | raw data at SMOKA need an account |
 | 2015-03-17T11:07:45 | Subaru HSC | HSCA023432XX | r | 90 |  |  |  | cannot be reached | raw data at SMOKA need an account |
 | 2015-03-17T11:09:51 | Subaru HSC | HSCA023434XX | r | 90 |  |  |  | cannot be reached | raw data at SMOKA need an account |
@@ -385,7 +387,7 @@ nothing: 11; not accepted: 4; accepted: 14; cannot be reached: 56; weak: 8; list
 | 2019-02-16T02:33:02 | Blanco DECam | decam-823875-S15 | i | 90 | 18.9 |  |  | position already reported |  |
 | 2019-02-23T05:43:47 | Blanco DECam | decam-826578-S4 | z | 51 | 11.4 |  |  | left out by session mpc-3 | chip edge |
 | 2019-06-06T23:08:07 | Blanco DECam | decam-862902-N3 | g | 90 | 18 | 7 | 23 | accepted |  |
-| 2019-12-12T07:10:42 | Blanco DECam | decam-916609-S31 | z | 60 | 10.9 |  |  | not opened | rule 6: flagged pixels within 4 pixels, 35 pixels from the edge; the second program sees it (S/N 7.8, 0.02 arcsec from the orbit) |
+| 2019-12-12T07:10:42 | Blanco DECam | decam-916609-S31 | z | 60 | 10.9 | 6.9 | 22.2 | not accepted | rule 6: flagged pixels within 4 pixels, 35 pixels from the edge; the second program sees it (S/N 7.8, 0.02 arcsec from the orbit) |
 | 2020-02-01T08:35:17 | Blanco DECam | decam-928666-N15 | g | 90 | 24.6 |  |  | position already reported |  |
 | 2021-01-26T05:32:58 | Blanco DECam | decam-960161-S26 | i | 64 | 27 | 13.7 | 22.8 | accepted |  |
 | 2023-05-11T01:10:22 | Blanco DECam | decam-1201507-S5 | r | 90 | 33.6 | 2.8 | 20.5 | nothing | image taken through cloud: limit r 20.5 |
@@ -402,7 +404,7 @@ not usable: 6; accepted: 2; listed only: 8; not accepted: 3; weak: 1
 | 2005-04-15T06:25:17 | CFHT MegaCam | 789148 | g | 500.1 | 6 |  |  | not usable | place 155 px outside the detector |
 | 2005-04-15T06:34:28 | CFHT MegaCam | 789149 | g | 500.1 | 6 |  |  | not usable | place 4 px from the detector edge, prediction error 4 px: the fit box does not fit on the chip |
 | 2010 to 2015 | Pan-STARRS single warps | not listed one by one | grizy | 30-45 | 1.3 |  |  | listed only | object r 23.1 to 23.5, single warp limit about 21.8 |
-| 2010-12-22 to 2010- | ESO WFI | 6 exposures (list /tmp/w/q/eso_hits.json of the lead) | z | 150-300 | 1 |  |  | listed only | expected S/N under 3 |
+| 2010-12-22 to 2010- | ESO WFI | 6 exposures | z | 150-300 | 1 |  |  | listed only | expected S/N under 3 |
 | 2012-02-19 to 2012- | VISTA VIRCAM | 88 exposures | Y J H Ks | 15 | 0.5 |  |  | listed only | expected S/N under 3 |
 | 2013-02-15 | Mayall Mosaic | kp1707052 to kp1707060 | Halpha, g | 0 |  |  |  | not usable | dome flats, no sky |
 | 2013-03-27 | Blanco DECam | c4d dec063317 to dec063320 | z | 0 |  |  |  | not usable | place outside the footprint |
@@ -509,7 +511,7 @@ listed only: 15; not opened: 8; position already reported: 18; cannot be reached
 
 ## A2
 
-cannot be reached: 6; not opened: 9; not accepted: 1; position already reported: 3; nothing: 1
+cannot be reached: 10; not opened: 9; not accepted: 1; position already reported: 3; nothing: 1
 
 | UTC | Telescope | Id | Band | s | Expected S/N | Measured S/N | 5-sigma limit | Status | Reason |
 |---|---|---|---|---|---|---|---|---|---|
@@ -531,6 +533,10 @@ cannot be reached: 6; not opened: 9; not accepted: 1; position already reported:
 | 2018-09-02T06:19:24 | Blanco DECam | decam-767967-N1 | z | 80 | 10.8 |  |  | not opened | other exposures of the same season are in the reported list or time was short |
 | 2018-10-13T03:29:06 | Blanco DECam | decam-783054-N19 | r | 112 | 15.3 |  |  | position already reported |  |
 | 2018-10-15T01:50:27 | Blanco DECam | decam-783549-S30 | z | 250 | 13.6 |  |  | position already reported |  |
+| 2019-12-31T04:27:50 | Subaru HSC | HSCA200550XX | HSC-i2 | 5 |  |  |  | cannot be reached | raw data at SMOKA need an account; place 0.471 deg from the field center, chip gaps not tested |
+| 2020-10-23T08:11:07 | Subaru HSC | HSCA233358XX | HSC-z | 30 |  |  |  | cannot be reached | raw data at SMOKA need an account; place 0.571 deg from the field center, chip gaps not tested |
+| 2020-10-23T08:12:08 | Subaru HSC | HSCA233360XX | HSC-z | 30 |  |  |  | cannot be reached | raw data at SMOKA need an account; place 0.572 deg from the field center, chip gaps not tested |
+| 2020-10-23T08:13:08 | Subaru HSC | HSCA233362XX | HSC-z | 120 |  |  |  | cannot be reached | raw data at SMOKA need an account; place 0.572 deg from the field center, chip gaps not tested |
 | 2023-10-25T03:12:08 | Blanco DECam | decam-1250190-S30 | i | 90 | 12 |  |  | position already reported |  |
 | 2024-09-08T08:19:41 | Blanco DECam | decam-1325841-S27 | i | 90 | 14.9 | 2.1 | 17.9 | nothing | too shallow, nothing seen |
 

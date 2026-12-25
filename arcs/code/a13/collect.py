@@ -1,6 +1,6 @@
 """Collects all lists and measurements of A13 into arcs/work/A13_exposures.json and A13_new.json"""
 import json, re, numpy as np; from collections import Counter
-R = '/home/user/tess-moving-objects/arcs/work/'; D = '/tmp/w/a13/'; J = lambda f: json.load(open(f)); out = []; M = dict(g=23.05, r=22.46, i=22.2, z=22.02, u=24.5)
+R = 'arcs/work/'; D = '/tmp/w/a13/'; J = lambda f: json.load(open(f)); out = []; M = dict(g=23.05, r=22.46, i=22.2, z=22.02, u=24.5)
 def add(utc, tel, i, band, exp, esn, meas, st, why, **k): out.append(dict(utc=utc, telescope=tel, id=i, band=band, exptime_s=exp, expected_sn=esn, measured_sn_or_limit=meas, status=st, reason=why, **k))
 # Subaru HSC
 for q in J(D+'hsc_chip.json'):

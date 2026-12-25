@@ -5,7 +5,7 @@ for o in ('A32', 'A5'):
     d = json.load(open(pred.R / f'work/{o}_new.json')); d = d.get(o, d); P[o] = dict(object=o, trkSub='TMO' + o, positions=[{('miss_from_old_orbit' if k == 'x' else k): v for k, v in p.items() if k not in ('rules', 'miss_east', 'miss_north', 'prediction_err', 'miss_chi2_of_2')} | dict(miss_from_old_orbit=[p['miss_east'], p['miss_north']], error_of_old_orbit=p['prediction_err']) for p in d['positions']])
 P.setdefault('A13', dict(object='A13', trkSub='TMOA13', positions=[]))
 ALIAS = {'c4d_150308_025451': 'decam-419326-N10', 'c4d_150308_025752': 'decam-419327-N10'}; R = {}
-for f in ('result_1', 'result_2'):
+for f in ('result_1', 'result_2', 'result_3'):
     if os.path.exists(f'/tmp/w/second/{f}.json'): R.update({r['id']: r for r in json.load(open(f'/tmp/w/second/{f}.json'))})
 for o in P:
     for p in P[o]['positions']:

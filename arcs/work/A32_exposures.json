@@ -76,7 +76,7 @@
  {
   "utc": "2010-12-22 to 2010-12-25",
   "telescope": "ESO WFI",
-  "id": "6 exposures (list /tmp/w/q/eso_hits.json of the lead)",
+  "id": "6 exposures",
   "band": "z",
   "exptime_s": "150-300",
   "expected_sn": 1,

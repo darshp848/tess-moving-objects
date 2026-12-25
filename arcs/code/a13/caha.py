@@ -1,6 +1,6 @@
 """Calar Alto archive (public SIAP service): images whose center is within 0.4 deg of the predicted place at that date."""
 import csv, io, time, urllib.request, numpy as np; from astropy.io.votable import parse_single_table; from astropy.time import Time
-P = list(csv.DictReader(open('/home/user/tess-moving-objects/arcs/work/A13_path.csv'))); T = Time([p['utc'] for p in P]).mjd; ra = [float(p['ra']) for p in P]; de = [float(p['dec']) for p in P]; seen = {}; first = True; near = []
+P = list(csv.DictReader(open('arcs/work/A13_path.csv'))); T = Time([p['utc'] for p in P]).mjd; ra = [float(p['ra']) for p in P]; de = [float(p['dec']) for p in P]; seen = {}; first = True; near = []
 for y in range(2000, 2027):
     k = [i for i, p in enumerate(P) if p['utc'][:4] == str(y)]; a, b = np.mean([ra[i] for i in k]), np.mean([de[i] for i in k])
     try: t = parse_single_table(io.BytesIO(urllib.request.urlopen(f'http://caha.sdc.cab.inta-csic.es/calto/jsp/siap.jsp?POS={a:.3f},{b:.3f}&SIZE=5', timeout=60).read())).to_table()

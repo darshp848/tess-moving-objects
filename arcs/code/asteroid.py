@@ -1,6 +1,6 @@
-"""Time check: known asteroids on the same chip, JPL sb_ident (its quick first pass; the exact second pass does not answer) for the names, Horizons for the place at mid-exposure; miss along and across the motion, and the time error it means. usage: asteroid.py W ID [ID ...]"""
+"""Time check: known asteroids on the same chip, ast_names.py for the names, Horizons for the place at mid-exposure; miss along and across the motion, and the time error it means. usage: asteroid.py W ID [ID ...]"""
 import os, sys, json, re; W = sys.argv[1]; os.environ['W'] = W; import numpy as np, urllib.request, urllib.parse, time, m1; from astropy.time import Time
-V = json.load(open(W + 'view.json')); m1.VIEW = V; m1.BOK = {k: v['id'] for k, v in V.items() if not v.get('cfht')}; out = {}
+V = json.load(open(W + 'view.json')); m1.VIEW = V; m1.BOK = {k: v['id'] for k, v in V.items() if not v.get('cfht')}; out = {}; NAMES = json.load(open('/tmp/w/q/ast_names.json'))
 def js(u, t=100):
     for k in range(3):
         try: return urllib.request.urlopen(u, timeout=t).read().decode()
@@ -8,10 +8,9 @@ def js(u, t=100):
     return None
 for i in sys.argv[2:]:
     f = m1.prepare(i); S = f['st']; f['t'] = t = m1.tie(S[:, 0], S[:, 1], S[:, 2], S[:, 3], S[:, 4], f['orders'], *np.median(S[:, :2], 0)); ny, nx = f['data'].shape; ra, de = map(float, f['wcs'].all_pix2world(nx / 2, ny / 2, 0)); d = abs(de); T = f['mid'].isot[:19].replace('T', '_')
-    u = 'https://ssd-api.jpl.nasa.gov/sb_ident.api?' + urllib.parse.urlencode({'mpc-code': V[i]['stn'], 'obs-time': T, 'fov-ra-center': '%02d-%02d-%02d' % (ra//15, ra/15*60 % 60, ra/15*3600 % 60), 'fov-dec-center': ('M' if de < 0 else '') + '%02d-%02d-%02d' % (d, d*60 % 60, d*3600 % 60), 'fov-ra-hwidth': .16, 'fov-dec-hwidth': .16, 'two-pass': 'false', 'mag-required': 'true', 'vmag-lim': 21.8}); r = js(u); R = []
-    names = [x[0] for x in sorted(json.loads(r).get('data_first_pass', []), key=lambda x: float(x[5])) if float(x[5]) < 9000 and x[6].strip().replace('.', '').isdigit() and float(x[6]) < 21.3][:60] if r else None; print(i, T, 'within 2.5 deg by the rough list:', names and len(names), flush=True)
+    R = []; names = NAMES.get(i, []); print(i, T, 'preselected:', names, flush=True)
     for n in names or []:
-        g = re.match(r'\s*(\d+)\s', n); c = f"'{g[1]};'" if g else f"'DES={n.strip().strip('()')};'"; time.sleep(.5)
+        c = f"'{n};'" if n.isdigit() else f"'DES={n};'"; time.sleep(.5)
         h = js('https://ssd.jpl.nasa.gov/api/horizons.api?' + urllib.parse.urlencode(dict(format='text', COMMAND=c, OBJ_DATA='NO', MAKE_EPHEM='YES', EPHEM_TYPE='OBSERVER', CENTER=f"'{V[i]['stn']}'", TLIST=f"'{f['mid'].jd:.8f}' '{f['mid'].jd + 1/48:.8f}'", QUANTITIES="'1,9,36'", ANG_FORMAT='DEG', EXTRA_PREC='YES', CSV_FORMAT='YES')), 60)
         try: L = [l.split(',') for l in h[h.index('$$SOE') + 5:h.index('$$EOE')].strip().splitlines()]; a = [float(L[k][j]) for k in (0, 1) for j in (3, 4)]
         except Exception: print('   no place for', n, c); continue

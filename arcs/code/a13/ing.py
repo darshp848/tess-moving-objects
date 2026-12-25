@@ -1,6 +1,6 @@
 """Isaac Newton Group archive (CASU): exposures near the path of A13, year by year, with the distance of the pointing from the predicted place at that night."""
 import csv, json, re, time, urllib.parse, urllib.request, numpy as np; from astropy.time import Time; from astropy.coordinates import SkyCoord
-P = list(csv.DictReader(open('/home/user/tess-moving-objects/arcs/work/A13_path.csv'))); T = Time([p['utc'] for p in P]).mjd; ra = np.array([float(p['ra']) for p in P]); de = np.array([float(p['dec']) for p in P]); out = []; seen = set(); n = 0
+P = list(csv.DictReader(open('arcs/work/A13_path.csv'))); T = Time([p['utc'] for p in P]).mjd; ra = np.array([float(p['ra']) for p in P]); de = np.array([float(p['dec']) for p in P]); out = []; seen = set(); n = 0
 for y in range(2000, 2027):
     k = [i for i, p in enumerate(P) if p['utc'][:4] == str(y)]
     for tel in ('INT', 'WHT'):

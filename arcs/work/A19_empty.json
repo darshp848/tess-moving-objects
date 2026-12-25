@@ -358,5 +358,49 @@
 "band": "g",
 "sn_max": 1.1,
 "would_be": 11.1
+},
+{
+"image": "decam-743008-N12",
+"error": "FileNotFoundError('/tmp/w/m/cat/gaia_decam-743008-N12.csv not found.')"
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-541927-S21",
+"night": "2016-05-15",
+"band": "g",
+"sn_max": 1.8,
+"would_be": 0.5
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-803319-S25",
+"night": "2018-12-15",
+"band": "r",
+"sn_max": 1.4,
+"would_be": 6.5
+},
+{
+"place": "decam-286349-S5",
+"image": "decam-541773-N13",
+"night": "2016-05-14",
+"band": "r",
+"sn_max": 2.0,
+"would_be": 3.9
+},
+{
+"place": "decam-286349-S5",
+"image": "decam-970680-S3",
+"night": "2021-03-03",
+"band": "i",
+"sn_max": 1.7,
+"would_be": 10.4
+},
+{
+"place": "decam-286349-S5",
+"image": "decam-648014-N4",
+"night": "2017-05-14",
+"band": "z",
+"sn_max": 2.1,
+"would_be": 13.4
 }
 ]
