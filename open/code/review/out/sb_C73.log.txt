@@ -1,0 +1,11 @@
+C73 2021-01-31_01:16:21 kind a place 61.76772 0.87830 objects in box: 3
+C73 2021-01-31_01:16:21 kind c place 61.76772 0.87830 objects in box: 2565
+C73 2021-02-07_01:29:15 kind a place 62.07300 1.44272 objects in box: 4
+C73 2021-02-07_01:29:15 kind c place 62.07300 1.44272 objects in box: 2571
+   218068 (2002 FX1)            dist 767 arcsec {'Visual magnitude (V)': '21.3', 'RA rate ("/h)': '7.343E+00', 'Dec rate ("/h)': '1.496E+01'}
+   839386 (2014 QO330)          dist 1033 arcsec {'Visual magnitude (V)': '22.1', 'RA rate ("/h)': '3.731E+00', 'Dec rate ("/h)': '1.443E+01'}
+   (2018 GA15)                  dist 874 arcsec {'Visual magnitude (V)': '23.6', 'RA rate ("/h)': '1.349E+00', 'Dec rate ("/h)': '9.489E+00'}
+   273046 (2006 DE139)          dist 1162 arcsec {'Visual magnitude (V)': '21.4', 'RA rate ("/h)': '1.672E+01', 'Dec rate ("/h)': '2.206E+01'}
+   832669 (2010 EB55)           dist 921 arcsec {'Visual magnitude (V)': '22.7', 'RA rate ("/h)': '1.396E+01', 'Dec rate ("/h)': '1.968E+01'}
+   (2018 GA15)                  dist 501 arcsec {'Visual magnitude (V)': '23.7', 'RA rate ("/h)': '6.021E+00', 'Dec rate ("/h)': '1.036E+01'}
+   (2024 WV42)                  dist 689 arcsec {'Visual magnitude (V)': '23.1', 'RA rate ("/h)': '1.862E+01', 'Dec rate ("/h)': '1.634E+00'}

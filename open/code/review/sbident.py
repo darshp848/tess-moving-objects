@@ -11,7 +11,7 @@ for i in idx:
     for kind in 'ac':
         for k in range(3):
             try:
-                J = requests.get('https://ssd-api.jpl.nasa.gov/sb_ident.api', params={'sb-kind': kind, 'mpc-code': 'W84', 'obs-time': t, 'fov-ra-center': r, 'fov-dec-center': d, 'fov-ra-hwidth': 0.25, 'fov-dec-hwidth': 0.25, 'two-pass': 'true', 'mag-required': 'false', 'req-elem': 'false'}, headers={'User-Agent': 'python-requests (research script)'}, timeout=50).json(); break
+                J = requests.get('https://ssd-api.jpl.nasa.gov/sb_ident.api', params={'sb-kind': kind, 'mpc-code': 'W84', 'obs-time': t, 'fov-ra-center': r, 'fov-dec-center': d, 'fov-ra-hwidth': 0.25, 'fov-dec-hwidth': 0.25, 'two-pass': 'true', 'mag-required': 'false', 'req-elem': 'false'}, headers={'User-Agent': 'python-requests (research script)'}, timeout=400).json(); break
             except Exception as x: J = {'error': repr(x)[:100]}; time.sleep(3 * (k + 1))
         if 'error' in J or 'message' in J: print(no, t, kind, 'FAILED', str(J)[:200]); continue
         F = J.get('fields_second') or J.get('fields_first') or []; D = J.get('data_second_pass') or J.get('data_first_pass') or []
@@ -21,5 +21,5 @@ for i in idx:
             try:
                 a = Angle(o['Astrometric RA (hh:mm:ss)'].replace("'", '').replace('"', ''), u.hour).deg; b = Angle(o['Astrometric Dec (dd mm\'ss")'].replace("'", ' ').replace('"', ''), u.deg).deg; s = np.hypot((a - ra) * np.cos(np.radians(de)), b - de) * 3600
             except Exception: s = float('nan')
-            print('   %-28s dist %.0f arcsec' % (o.get('Object name'), s), {k: v for k, v in o.items() if 'mag' in k.lower() or 'rate' in k.lower()})
+            if s < 1800: print('   %-28s dist %.0f arcsec' % (o.get('Object name'), s), {k: v for k, v in o.items() if 'mag' in k.lower() or 'rate' in k.lower()})
         time.sleep(1)

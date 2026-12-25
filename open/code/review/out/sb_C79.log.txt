@@ -1,0 +1,11 @@
+C79 2023-07-15_03:14:59 kind a place 292.95147 -39.76171 objects in box: 9
+C79 2023-07-15_03:14:59 kind c place 292.95147 -39.76171 objects in box: 2664
+   319562 (2006 SW42)           dist 713 arcsec {'Visual magnitude (V)': '19.9', 'RA rate ("/h)': '-3.428E+01', 'Dec rate ("/h)': '-1.506E+01'}
+   769983 (2015 UU)             dist 269 arcsec {'Visual magnitude (V)': '21.4', 'RA rate ("/h)': '-3.252E+01', 'Dec rate ("/h)': '-6.409E+00'}
+   880085 (2014 QG306)          dist 600 arcsec {'Visual magnitude (V)': '21.5', 'RA rate ("/h)': '-3.173E+01', 'Dec rate ("/h)': '-4.379E+00'}
+   (2007 TD373)                 dist 605 arcsec {'Visual magnitude (V)': '23.5', 'RA rate ("/h)': '-3.017E+01', 'Dec rate ("/h)': '-2.108E+00'}
+   (2016 ES385)                 dist 614 arcsec {'Visual magnitude (V)': '23.4', 'RA rate ("/h)': '-2.932E+01', 'Dec rate ("/h)': '-3.639E-01'}
+   (2019 PA66)                  dist 486 arcsec {'Visual magnitude (V)': '21.0', 'RA rate ("/h)': '-3.540E+01', 'Dec rate ("/h)': '7.403E+00'}
+   (2021 AY27)                  dist 1091 arcsec {'Visual magnitude (V)': '22.2', 'RA rate ("/h)': '-2.853E+01', 'Dec rate ("/h)': '-5.074E+00'}
+   (2023 RN15)                  dist 585 arcsec {'Visual magnitude (V)': '22.9', 'RA rate ("/h)': '1.002E+01', 'Dec rate ("/h)': '2.164E+01'}
+   (2015 BB638)                 dist 346 arcsec {'Visual magnitude (V)': '22.5', 'RA rate ("/h)': '-2.817E+01', 'Dec rate ("/h)': '-7.291E+00'}

@@ -1,0 +1,19 @@
+C76 2023-07-17_09:37:04 kind a place 351.26105 -24.15604 objects in box: 11
+C76 2023-07-17_09:37:04 kind c place 351.26105 -24.15604 objects in box: 2649
+C76 2024-09-04_02:57:35 kind a place 353.31902 -23.94522 objects in box: 4
+C76 2024-09-04_02:57:35 kind c place 353.31902 -23.94522 objects in box: 2708
+   201421 (2002 XA58)           dist 850 arcsec {'Visual magnitude (V)': '21.0', 'RA rate ("/h)': '-5.580E+00', 'Dec rate ("/h)': '-1.331E+01'}
+   382000 (2010 MV110)          dist 472 arcsec {'Visual magnitude (V)': '21.4', 'RA rate ("/h)': '-2.021E+00', 'Dec rate ("/h)': '-1.501E+01'}
+   423390 (2005 JL153)          dist 287 arcsec {'Visual magnitude (V)': '21.4', 'RA rate ("/h)': '-7.791E+00', 'Dec rate ("/h)': '-9.015E+00'}
+   638845 (2016 EA265)          dist 1183 arcsec {'Visual magnitude (V)': '21.4', 'RA rate ("/h)': '1.249E+00', 'Dec rate ("/h)': '-1.964E+01'}
+   734368 (2015 AR11)           dist 387 arcsec {'Visual magnitude (V)': '21.4', 'RA rate ("/h)': '-3.922E+00', 'Dec rate ("/h)': '-1.219E+01'}
+   798120 (2012 DF99)           dist 430 arcsec {'Visual magnitude (V)': '21.6', 'RA rate ("/h)': '-1.459E+01', 'Dec rate ("/h)': '1.982E+00'}
+   832345 (2010 CO53)           dist 681 arcsec {'Visual magnitude (V)': '22.5', 'RA rate ("/h)': '-5.227E+00', 'Dec rate ("/h)': '-1.403E+01'}
+   (2015 DW190)                 dist 743 arcsec {'Visual magnitude (V)': '21.6', 'RA rate ("/h)': '4.773E+00', 'Dec rate ("/h)': '-2.161E+01'}
+   (2017 QB205)                 dist 603 arcsec {'Visual magnitude (V)': '23.7', 'RA rate ("/h)': '9.462E-01', 'Dec rate ("/h)': '-1.969E+01'}
+   (2018 KJ16)                  dist 763 arcsec {'Visual magnitude (V)': '22.3', 'RA rate ("/h)': '-3.859E+00', 'Dec rate ("/h)': '-1.160E+01'}
+   (2023 ON26)                  dist 828 arcsec {'Visual magnitude (V)': '21.0', 'RA rate ("/h)': '-2.814E+01', 'Dec rate ("/h)': '4.648E+01'}
+   161126 (2002 RH61)           dist 481 arcsec {'Visual magnitude (V)': '18.4', 'RA rate ("/h)': '-3.767E+01', 'Dec rate ("/h)': '-3.027E-01'}
+   (2012 KZ27)                  dist 758 arcsec {'Visual magnitude (V)': '23.4', 'RA rate ("/h)': '-2.633E+01', 'Dec rate ("/h)': '-1.229E+01'}
+   (2022 EH27)                  dist 482 arcsec {'Visual magnitude (V)': '22.2', 'RA rate ("/h)': '-2.814E+01', 'Dec rate ("/h)': '-1.316E+01'}
+   (2025 VE39)                  dist 291 arcsec {'Visual magnitude (V)': '23.0', 'RA rate ("/h)': '-3.555E+00', 'Dec rate ("/h)': '-1.748E+00'}
