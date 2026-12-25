@@ -1,0 +1,6424 @@
+{
+"written": "2026-12-25 01:04 UTC",
+"note": "No astronomer has checked this. Nothing was sent to anyone.",
+"moved_controls": {
+"joint_signals": {
+"tracks": 59,
+"with_MPC_fit": 2,
+"with_GCT_fit": 2,
+"with_SKYDEX_fit": 0,
+"tracks_tracklets": 35,
+"tracklets_in_cloud": 0,
+"with_tracklet_fit": 0
+},
+"joint_moved": {
+"tracks": 0,
+"with_MPC_fit": 0,
+"with_GCT_fit": 0,
+"with_SKYDEX_fit": 0,
+"tracks_tracklets": 0,
+"tracklets_in_cloud": 0,
+"with_tracklet_fit": 0
+},
+"places_signals": {
+"tracks": 64,
+"MATCH": 0,
+"NEAR": 1,
+"WEAK": 9,
+"REPORTED": 12,
+"REPORTED_within_3px": 5,
+"WEAK_within_3px": 1
+},
+"places_moved": {
+"tracks": 256,
+"MATCH": 0,
+"NEAR": 7,
+"WEAK": 33,
+"REPORTED": 23,
+"REPORTED_within_3px": 3,
+"WEAK_within_3px": 2
+}
+},
+"identified": {
+"C9": {
+"object": "GCT0301",
+"fit": {
+"chi2": 0.9,
+"dof": 24,
+"p": 1.0,
+"tess_chi2": 0.9,
+"other_rms_sig": 0.04,
+"a": 39.9,
+"e": 0.267,
+"i": 16.8,
+"r": 29.4
+},
+"helio_icrf_state_au_auday": [
+-10.727799977055133,
+-20.98123176622075,
+-17.623890864791772,
+0.0032929089824447876,
+-0.0013580683822872757,
+-0.00010263924536214929
+],
+"epoch_jd_tdb": 2458639.148560122,
+"peaks_near": [
+[
+9.0,
+"s0012_1_4",
+"slow",
+917.3,
+1765.0,
+8.74,
+4.73,
+284.1,
+"2026 HO29"
+]
+],
+"places_from_TESS": [
+[
+"S2",
+1367.7999999998137,
+238.2547,
+-36.1529
+],
+[
+"S12",
+1639.2999999998137,
+242.5334,
+-37.2842
+],
+[
+"S29",
+2101.2999999998137,
+244.5366,
+-36.5727
+],
+[
+"S39",
+2376.0,
+248.9335,
+-37.4701
+],
+[
+"S42",
+2460.0,
+247.6125,
+-36.7224
+],
+[
+"S43",
+2487.0,
+248.1168,
+-36.5381
+],
+[
+"S44",
+2512.0,
+248.9725,
+-36.4553
+],
+[
+"S65",
+3082.0,
+256.3827,
+-37.388
+],
+[
+"S69",
+3196.0,
+254.0203,
+-36.6188
+],
+[
+"S70",
+3221.0,
+254.4666,
+-36.4375
+],
+[
+"S71",
+3247.0,
+255.3294,
+-36.3194
+]
+]
+},
+"C48": {
+"object": "NSC0689",
+"fit": {
+"chi2": 3.2,
+"dof": 18,
+"p": 1.0,
+"tess_chi2": 3.0,
+"other_rms_sig": 0.2,
+"a": 61.1,
+"e": 0.431,
+"i": 38.0,
+"r": 36.3
+},
+"helio_icrf_state_au_auday": [
+30.522905391008962,
+-4.109236948545253,
+-19.265237995164362,
+-8.581226024720594e-05,
+0.003378832813076608,
+0.0001642713095233615
+],
+"epoch_jd_tdb": 2459101.132400886,
+"peaks_near": [
+[
+6.0,
+"s0002_1_1",
+"slow",
+883.6,
+863.8,
+7.28,
+3.92,
+240.6,
+"NSC0689"
+],
+[
+10.0,
+"s0029_1_1",
+"slow",
+984.0,
+527.7,
+8.6,
+3.91,
+240.6,
+"NSC0689"
+]
+],
+"places_from_TESS": [
+[
+"S2",
+1367.7999999998137,
+347.9501,
+-32.4682
+],
+[
+"S12",
+1639.2999999998137,
+351.1997,
+-31.2649
+],
+[
+"S29",
+2101.2999999998137,
+352.4995,
+-32.7537
+],
+[
+"S39",
+2376.0,
+355.7801,
+-31.4579
+],
+[
+"S42",
+2460.0,
+355.0122,
+-32.7403
+],
+[
+"S43",
+2487.0,
+354.3747,
+-32.9993
+],
+[
+"S44",
+2512.0,
+353.8555,
+-33.0612
+],
+[
+"S65",
+3082.0,
+359.9725,
+-31.1909
+],
+[
+"S69",
+3196.0,
+359.6862,
+-32.8063
+],
+[
+"S70",
+3221.0,
+359.0898,
+-33.0435
+],
+[
+"S71",
+3247.0,
+358.5397,
+-33.0986
+]
+]
+},
+"C69": {
+"object": "GCT0044",
+"fit": {
+"chi2": 0.4,
+"dof": 24,
+"p": 1.0,
+"tess_chi2": 0.3,
+"other_rms_sig": 0.04,
+"a": 30.1,
+"e": 0.064,
+"i": 20.4,
+"r": 29.2
+},
+"helio_icrf_state_au_auday": [
+19.20840724073584,
+17.82707112574099,
+12.86509437079342,
+-0.0022957328320058184,
+0.002272072248108407,
+-0.00013082198151719363
+],
+"epoch_jd_tdb": 2459512.17117384,
+"peaks_near": [
+[
+4.0,
+"s0018_1_3",
+"slow",
+630.5,
+922.5,
+7.0,
+4.83,
+244.8,
+"2026 WM7"
+]
+],
+"places_from_TESS": [
+[
+"S2",
+1367.7999999998137,
+36.5729,
+26.8092
+],
+[
+"S12",
+1639.2999999998137,
+37.8975,
+26.1344
+],
+[
+"S29",
+2101.2999999998137,
+41.7512,
+26.858
+],
+[
+"S39",
+2376.0,
+43.091,
+26.2046
+],
+[
+"S42",
+2460.0,
+44.441,
+26.808
+],
+[
+"S43",
+2487.0,
+44.0424,
+26.7747
+],
+[
+"S44",
+2512.0,
+43.3954,
+26.6185
+],
+[
+"S65",
+3082.0,
+47.1347,
+25.8051
+],
+[
+"S69",
+3196.0,
+49.6719,
+26.5831
+],
+[
+"S70",
+3221.0,
+49.3041,
+26.5401
+],
+[
+"S71",
+3247.0,
+48.6353,
+26.3848
+]
+]
+}
+},
+"confirm": [],
+"named": [
+{
+"signal": "C76",
+"object": "2025 VE39",
+"info": "arc 8 d H 7.99",
+"chi2": 28.9,
+"p": 0.05,
+"moved_chi2_p": [
+[
+0.5,
+1.0
+],
+[
+42.5,
+0.000939
+],
+[
+140.0,
+6.34e-21
+]
+]
+},
+{
+"signal": "C63",
+"object": "2025 VL47",
+"info": "arc 12 d H 7.98",
+"chi2": 5991.5,
+"p": 0.0,
+"moved_chi2_p": [
+[
+6719.5,
+0.0
+],
+[
+5842.5,
+0.0
+],
+[
+5443.4,
+0.0
+]
+]
+},
+{
+"signal": "C55",
+"object": "2025 JK12",
+"info": "arc 29 d H 8.18",
+"chi2": 560.9,
+"p": 1.59e-107,
+"moved_chi2_p": [
+[
+841.5,
+4.57e-167
+],
+[
+617.0,
+2.17e-119
+],
+[
+532.7,
+1.36e-101
+]
+]
+},
+{
+"signal": "C55",
+"object": "2026 HX20",
+"info": "arc 29 d H 8.23",
+"chi2": 18996.8,
+"p": 0.0,
+"moved_chi2_p": [
+[
+23979.3,
+0.0
+],
+[
+11795.4,
+0.0
+],
+[
+21649.4,
+0.0
+]
+]
+},
+{
+"signal": "C36",
+"object": "2026 AX33",
+"info": "arc 92 d H 7.42",
+"chi2": 22877.8,
+"p": 0.0,
+"moved_chi2_p": [
+[
+31046.9,
+0.0
+],
+[
+21569.3,
+0.0
+],
+[
+17435.1,
+0.0
+]
+]
+},
+{
+"signal": "C36",
+"object": "2026 ED122",
+"info": "arc 26 d H 6.60",
+"chi2": 1335.3,
+"p": 1.11e-272,
+"moved_chi2_p": [
+[
+2229.9,
+0.0
+],
+[
+1106.4,
+1.24e-223
+],
+[
+878.9,
+4.97e-175
+]
+]
+},
+{
+"signal": "C36",
+"object": "2026 EN125",
+"info": "arc 22 d H 7.08",
+"chi2": 2408.6,
+"p": 0.0,
+"moved_chi2_p": [
+[
+3480.2,
+0.0
+],
+[
+2102.6,
+0.0
+],
+[
+1786.2,
+0.0
+]
+]
+},
+{
+"signal": "C36",
+"object": "2026 ET122",
+"info": "arc 25 d H 7.63",
+"chi2": 298.1,
+"p": 1.16e-52,
+"moved_chi2_p": [
+[
+559.0,
+3.83e-107
+],
+[
+283.0,
+1.48e-49
+],
+[
+294.8,
+5.55e-52
+]
+]
+},
+{
+"signal": "C36",
+"object": "2026 EX134",
+"info": "arc 55 d H 6.87",
+"chi2": 4655614829.7,
+"p": 0.0,
+"moved_chi2_p": [
+[
+7363343939.2,
+0.0
+],
+[
+7447452691.6,
+0.0
+],
+[
+7058864362.1,
+0.0
+]
+]
+},
+{
+"signal": "C36",
+"object": "2026 GE21",
+"info": "arc 82 d H 7.77",
+"chi2": 4997018575.5,
+"p": 0.0,
+"moved_chi2_p": [
+[
+5933703114.9,
+0.0
+],
+[
+4658211842.9,
+0.0
+],
+[
+6936506598.9,
+0.0
+]
+]
+},
+{
+"signal": "C24",
+"object": "2025 KS53",
+"info": "arc 5 d H 9.74",
+"chi2": 1996.9,
+"p": 0.0,
+"moved_chi2_p": [
+[
+2170.1,
+0.0
+],
+[
+1988.7,
+0.0
+],
+[
+1853.0,
+0.0
+]
+]
+},
+{
+"signal": "C24",
+"object": "2026 GH26",
+"info": "arc 60 d H 7.38",
+"chi2": 290969.0,
+"p": 0.0,
+"moved_chi2_p": [
+[
+289854.4,
+0.0
+],
+[
+294338.8,
+0.0
+],
+[
+20802.9,
+0.0
+]
+]
+},
+{
+"signal": "C15",
+"object": "2000 FY53",
+"info": "arc 35 d H 8.80",
+"chi2": 31.4,
+"p": 0.0258,
+"moved_chi2_p": [
+[
+10.4,
+0.916
+],
+[
+28.8,
+0.0506
+],
+[
+69.8,
+4.94e-08
+]
+]
+},
+{
+"signal": "C15",
+"object": "2026 GM24",
+"info": "arc 60 d H 8.10",
+"chi2": 29591.8,
+"p": 0.0,
+"moved_chi2_p": [
+[
+26552.0,
+0.0
+],
+[
+28042.6,
+0.0
+],
+[
+36071.8,
+0.0
+]
+]
+},
+{
+"signal": "C15",
+"object": "2026 GG27",
+"info": "arc 43 d H 7.92",
+"chi2": 2369.6,
+"p": 0.0,
+"moved_chi2_p": [
+[
+1260.4,
+1.26e-256
+],
+[
+2384.1,
+0.0
+],
+[
+3932.7,
+0.0
+]
+]
+},
+{
+"signal": "C15",
+"object": "2026 HH17",
+"info": "arc 83 d H 7.82",
+"chi2": 93.9,
+"p": 2.89e-12,
+"moved_chi2_p": [
+[
+351.9,
+9.05e-64
+],
+[
+186.9,
+4.07e-30
+],
+[
+562.8,
+6.15e-108
+]
+]
+},
+{
+"signal": "C15",
+"object": "2026 HB20",
+"info": "arc 71 d H 7.44",
+"chi2": 416300.6,
+"p": 0.0,
+"moved_chi2_p": [
+[
+442328.2,
+0.0
+],
+[
+403797.6,
+0.0
+],
+[
+457763.1,
+0.0
+]
+]
+},
+{
+"signal": "C79",
+"object": "2025 MZ395",
+"info": "arc 38 d H 7.14",
+"chi2": 10020851758.1,
+"p": 0.0,
+"moved_chi2_p": [
+[
+11003265624.1,
+0.0
+],
+[
+11335820981.7,
+0.0
+],
+[
+9067773841.5,
+0.0
+]
+]
+},
+{
+"signal": "C80",
+"object": "2026 HS21",
+"info": "arc 48 d H 8.22",
+"chi2": 43624606175.2,
+"p": 0.0,
+"moved_chi2_p": [
+[
+42614601257.2,
+0.0
+],
+[
+42121644585.7,
+0.0
+],
+[
+42260996049.7,
+0.0
+]
+]
+},
+{
+"signal": "C56",
+"object": "2026 GJ131",
+"info": "arc 97 d H 6.72",
+"chi2": 13729891.9,
+"p": 0.0,
+"moved_chi2_p": [
+[
+13533229.6,
+0.0
+],
+[
+28843794.2,
+0.0
+],
+[
+2642997681.4,
+0.0
+]
+]
+},
+{
+"signal": "C9",
+"object": "2026 HO29",
+"info": "arc 75 d H 7.23",
+"chi2": 2133.3,
+"p": 0.0,
+"moved_chi2_p": [
+[
+1269.0,
+1.82e-258
+],
+[
+1961.9,
+0.0
+],
+[
+3449.6,
+0.0
+]
+]
+},
+{
+"signal": "C9",
+"object": "2026 HT18",
+"info": "arc 30 d H 6.64",
+"chi2": 16012.7,
+"p": 0.0,
+"moved_chi2_p": [
+[
+14902.9,
+0.0
+],
+[
+15450.3,
+0.0
+],
+[
+17712.2,
+0.0
+]
+]
+},
+{
+"signal": "C69",
+"object": "2026 WM7",
+"info": "arc 8 d H 7.31",
+"chi2": 0.3,
+"p": 1.0,
+"moved_chi2_p": [
+[
+2.1,
+1.0
+],
+[
+8.0,
+0.979
+],
+[
+15.1,
+0.652
+]
+]
+}
+],
+"curves": [
+{
+"signal": "C47",
+"object": "NSC0004",
+"frame": "helio",
+"offsets_arcsec": [
+[
+85.0,
+170.0
+],
+[
+61.0,
+157.0
+],
+[
+36.0,
+129.0
+]
+]
+},
+{
+"signal": "C47",
+"object": "NSC0004",
+"frame": "bary",
+"offsets_arcsec": [
+[
+92.0,
+186.0
+],
+[
+68.0,
+173.0
+],
+[
+41.0,
+144.0
+]
+]
+},
+{
+"signal": "C10",
+"object": "GCT0013",
+"frame": "helio",
+"offsets_arcsec": [
+[
+-169.0,
+181.0
+],
+[
+-6.0,
+39.0
+],
+[
+161.0,
+-95.0
+]
+]
+},
+{
+"signal": "C10",
+"object": "GCT0013",
+"frame": "bary",
+"offsets_arcsec": [
+[
+-170.0,
+193.0
+],
+[
+-7.0,
+51.0
+],
+[
+159.0,
+-83.0
+]
+]
+},
+{
+"signal": "C48",
+"object": "NSC0689",
+"frame": "helio",
+"offsets_arcsec": [
+[
+9.0,
+-8.0
+],
+[
+4.0,
+-18.0
+],
+[
+-11.0,
+2.0
+]
+]
+},
+{
+"signal": "C48",
+"object": "NSC0689",
+"frame": "bary",
+"offsets_arcsec": [
+[
+9.0,
+-2.0
+],
+[
+4.0,
+-12.0
+],
+[
+-10.0,
+9.0
+]
+]
+},
+{
+"signal": "C9",
+"object": "GCT0301",
+"frame": "helio",
+"offsets_arcsec": [
+[
+-2.0,
+-47.0
+],
+[
+-7.0,
+-54.0
+],
+[
+-2.0,
+-43.0
+]
+]
+},
+{
+"signal": "C9",
+"object": "GCT0301",
+"frame": "bary",
+"offsets_arcsec": [
+[
+-2.0,
+-39.0
+],
+[
+-7.0,
+-45.0
+],
+[
+-0.0,
+-35.0
+]
+]
+},
+{
+"signal": "C69",
+"object": "GCT0044",
+"frame": "helio",
+"offsets_arcsec": [
+[
+3.0,
+23.0
+],
+[
+-2.0,
+23.0
+],
+[
+4.0,
+26.0
+]
+]
+},
+{
+"signal": "C69",
+"object": "GCT0044",
+"frame": "bary",
+"offsets_arcsec": [
+[
+2.0,
+-1.0
+],
+[
+-3.0,
+-2.0
+],
+[
+4.0,
+2.0
+]
+]
+},
+{
+"signal": "C45",
+"object": "D015",
+"frame": "helio",
+"offsets_arcsec": [
+[
+437.0,
+-406.0
+],
+[
+-19.0,
+-294.0
+],
+[
+-661.0,
+-139.0
+]
+]
+},
+{
+"signal": "C45",
+"object": "D015",
+"frame": "bary",
+"offsets_arcsec": [
+[
+434.0,
+-469.0
+],
+[
+-33.0,
+-359.0
+],
+[
+-687.0,
+-204.0
+]
+]
+},
+{
+"signal": "C80",
+"object": "2026 HS21",
+"frame": "helio",
+"offsets_arcsec": [
+[
+13.0,
+-244.0
+],
+[
+80.0,
+-106.0
+],
+[
+148.0,
+13.0
+]
+]
+},
+{
+"signal": "C80",
+"object": "2026 HS21",
+"frame": "bary",
+"offsets_arcsec": [
+[
+27.0,
+-261.0
+],
+[
+93.0,
+-124.0
+],
+[
+161.0,
+-5.0
+]
+]
+},
+{
+"signal": "C50",
+"object": "GCT0346",
+"frame": "helio",
+"offsets_arcsec": [
+[
+156.0,
+-79.0
+],
+[
+-6.0,
+-51.0
+],
+[
+-168.0,
+-64.0
+]
+]
+},
+{
+"signal": "C50",
+"object": "GCT0346",
+"frame": "bary",
+"offsets_arcsec": [
+[
+159.0,
+-58.0
+],
+[
+-4.0,
+-30.0
+],
+[
+-166.0,
+-42.0
+]
+]
+},
+{
+"signal": "C71",
+"object": "GCT0112",
+"frame": "helio",
+"offsets_arcsec": [
+[
+-206.0,
+-159.0
+],
+[
+-5.0,
+-62.0
+],
+[
+201.0,
+11.0
+]
+]
+},
+{
+"signal": "C71",
+"object": "GCT0112",
+"frame": "bary",
+"offsets_arcsec": [
+[
+-207.0,
+-141.0
+],
+[
+-4.0,
+-45.0
+],
+[
+203.0,
+29.0
+]
+]
+}
+],
+"with_ground_places": {
+"C76": {
+"orbit": {
+"chi2": 1.3,
+"dof": 20,
+"p": 1.0,
+"tess_chi2": 1.0,
+"other_rms_sig": 0.21,
+"a": 44.7,
+"e": 0.386,
+"i": 19.4,
+"r": 27.5
+},
+"state_helio": [
+24.718363403988196,
+-4.388200010467111,
+-11.310888829283968,
+0.0012315303912541309,
+0.0035093911994005748,
+0.001023351907135952
+],
+"epoch": 2460196.126768221,
+"nearest_0": [
+[
+[
+"(798120) 2012 DF99",
+7.78,
+"H 18.8 r 1.9"
+],
+[
+"2024 WG82",
+10.7,
+"H 18.0 r 3.3"
+],
+[
+"(638845) 2016 EA265",
+13.04,
+"H 16.3 r 3.0"
+],
+[
+"(423390) 2005 JL153",
+15.14,
+"H 16.0 r 3.3"
+]
+],
+[
+[
+"2025 VE39",
+45.3,
+"H 8.0 r 31.4 U 9"
+],
+[
+"2014 SS349",
+74.9,
+"H 7.5 r 56.4 U 4"
+],
+[
+"P/2015 D6 (Lemmon-PANSTARRS)",
+116.7,
+"H 7.6 r 9.5 U  "
+]
+]
+],
+"nearest_3": [
+[
+[
+"(44820) 1999 TX236",
+7.12,
+"H 14.2 r 2.8"
+],
+[
+"(718383) 2017 FX84",
+12.56,
+"H 17.2 r 2.5"
+],
+[
+"(774213) 2002 TS383",
+19.01,
+"H 17.3 r 2.5"
+],
+[
+"2016 CS440",
+20.44,
+"H 17.2 r 3.3"
+]
+],
+[
+[
+"2025 VE39",
+46.6,
+"H 8.0 r 31.4 U 9"
+],
+[
+"2014 SS349",
+79.4,
+"H 7.5 r 56.4 U 4"
+],
+[
+"496P/Hill",
+79.9,
+"H 11.2 r 5.3 U  "
+]
+]
+],
+"itf_0.0": {
+"region": 30,
+"motion": 0,
+"best": []
+},
+"itf_0.5": {
+"region": 32,
+"motion": 0,
+"best": []
+},
+"itf_-0.5": {
+"region": 26,
+"motion": 0,
+"best": []
+},
+"joint": [
+[
+1535.7,
+3.03e-308,
+"MPC",
+"2004 LE33",
+"arc 2 d H 8.77",
+0.888
+],
+[
+1712.5,
+0.0,
+"MPC",
+"2004 LB33",
+"arc 2 d H 8.5",
+0.903
+],
+[
+2131.2,
+0.0,
+"MPC",
+"2004 LC33",
+"arc 2 d H 7.9",
+1.074
+],
+[
+2342.3,
+0.0,
+"SKYDEX",
+"2025 NK560",
+"code/horizon1-2025nk560-2015ky418-mpc608-forensics",
+0.619
+],
+[
+9283.8,
+0.0,
+"MPC",
+"2025 VE39",
+"arc 8 d H 7.99",
+0.525
+],
+[
+65771.2,
+0.0,
+"MPC",
+"2004 MM10",
+"arc 22 d H 7.21",
+1.118
+],
+[
+91797.3,
+0.0,
+"ORBIT",
+"2025 NK560",
+"SkyDex horizon1-2025nk560-2015ky418-mpc608-forensi",
+2.826
+],
+[
+129697.4,
+0.0,
+"MPC",
+"2004 LZ32",
+"arc 62 d H 7.93",
+0.38
+],
+[
+229303.9,
+0.0,
+"MPC",
+"2004 LX32",
+"arc 37 d H 8.23",
+0.7
+],
+[
+256419.5,
+0.0,
+"MPC",
+"2004 LY32",
+"arc 36 d H 6.46",
+1.048
+],
+[
+256483.1,
+0.0,
+"MPC",
+"2004 MK10",
+"arc 51 d H 8.01",
+1.209
+],
+[
+283229.3,
+0.0,
+"MPC",
+"2004 LW32",
+"arc 37 d H 8.11",
+0.547
+]
+]
+},
+"C17": {
+"orbit": {
+"chi2": 3.1,
+"dof": 16,
+"p": 1.0,
+"tess_chi2": 3.0,
+"other_rms_sig": 0.07,
+"a": 15.3,
+"e": 0.585,
+"i": 20.3,
+"r": 7.0
+},
+"state_helio": [
+-5.345862778202922,
+4.42142750691181,
+-0.7076115055419483,
+-0.006154177259100472,
+-0.004613162974073699,
+-0.0025290429895863356
+],
+"epoch": 2458529.6684621098,
+"nearest_0": [
+[
+[
+"2006 UL371",
+21.12,
+"H 17.8 r 3.3"
+],
+[
+"2005 RT38",
+24.82,
+"H 17.5 r 3.3"
+],
+[
+"(274795) 2008 WZ51",
+31.66,
+"H 15.8 r 2.7"
+],
+[
+"(803115) 2015 KW146",
+33.94,
+"H 17.3 r 3.5"
+]
+],
+[
+[
+"2026 ES132",
+57.7,
+"H 7.6 r 40.5 U 9"
+],
+[
+"(555632) 2014 BZ57",
+77.7,
+"H 4.9 r 37.4 U 2"
+],
+[
+"2026 ED130",
+92.2,
+"H 7.6 r 33.9 U 8"
+]
+]
+],
+"nearest_1": [
+[
+[
+"2006 UL371",
+26.17,
+"H 17.8 r 3.3"
+],
+[
+"2005 RT38",
+29.23,
+"H 17.5 r 3.3"
+],
+[
+"2014 HZ352",
+32.96,
+"H 17.8 r 2.5"
+],
+[
+"(274795) 2008 WZ51",
+38.08,
+"H 15.8 r 2.7"
+]
+],
+[
+[
+"2026 ES132",
+61.2,
+"H 7.6 r 40.5 U 9"
+],
+[
+"(555632) 2014 BZ57",
+81.2,
+"H 4.9 r 37.4 U 2"
+],
+[
+"2026 ED130",
+95.5,
+"H 7.6 r 33.9 U 8"
+]
+]
+],
+"itf_0.0": {
+"region": 174,
+"motion": 2,
+"best": [
+[
+"4.7",
+"C7EJKV2G962022 03 09",
+"mag 22.0",
+"off -4112 -71",
+"sigma 6540",
+"19.4",
+"0.495"
+],
+[
+"10.7",
+"P21sbYDF522022 03 02",
+"mag 22.2",
+"off 8259 -71",
+"sigma 6511",
+"31.9",
+"0.044"
+]
+]
+},
+"itf_0.5": {
+"region": 194,
+"motion": 3,
+"best": [
+[
+"5.6",
+"P11cFB9F512021 02 07",
+"mag 22.1",
+"off -8861 1289",
+"sigma 3824",
+"15.2",
+"0.767"
+],
+[
+"12.9",
+"P21FuDnF522023 05 18",
+"mag 22.0",
+"off -19865 -207",
+"sigma 8722",
+"33.6",
+"0.0292"
+],
+[
+"5.7",
+"IM7a1WVW842021 05 01",
+"mag 21.7",
+"off 6371 -897",
+"sigma 3679",
+"35.4",
+"0.0181"
+]
+]
+},
+"itf_-0.5": {
+"region": 184,
+"motion": 4,
+"best": [
+[
+"2.5",
+"IUd4252F522024 06 07",
+"mag 22.7",
+"off -3054 178",
+"sigma 10732",
+"8.0",
+"0.992"
+],
+[
+"3.4",
+"P21swTeF522022 03 07",
+"mag 21.7",
+"off 10681 -986",
+"sigma 6534",
+"16.2",
+"0.705"
+],
+[
+"5.9",
+"P21FuECF522023 05 18",
+"mag 22.2",
+"off -20515 374",
+"sigma 8722",
+"29.0",
+"0.0878"
+],
+[
+"11.7",
+"P21sdEDF522022 03 02",
+"mag 22.0",
+"off -8145 1227",
+"sigma 6511",
+"33.4",
+"0.0308"
+]
+]
+},
+"joint": [
+[
+711.8,
+7.07e-138,
+"SKYDEX",
+"2014 UQ33",
+"code/archival-precovery-positions-dec-2026/astrome",
+0.224
+],
+[
+242654.6,
+0.0,
+"ORBIT",
+"2015 VJ168",
+"SkyDex five-four-opp-extreme-and-detached-tnos-cfh",
+2.34
+],
+[
+440237.1,
+0.0,
+"ORBIT",
+"2026 EZ177",
+"SkyDex five-multifacility-detached-outer-tnos-deca",
+0.441
+],
+[
+4817854.9,
+0.0,
+"MPC",
+"2026 GE23",
+"arc 48 d H 7.81",
+0.211
+],
+[
+7372563.0,
+0.0,
+"MPC",
+"2026 DJ71",
+"arc 88 d H 8.88",
+0.073
+],
+[
+8378081.7,
+0.0,
+"MPC",
+"2026 DS71",
+"arc 105 d H 7.41",
+0.273
+],
+[
+8616904.6,
+0.0,
+"MPC",
+"2026 GY132",
+"arc 89 d H 7.51",
+0.521
+],
+[
+9232432.8,
+0.0,
+"MPC",
+"2026 EB146",
+"arc 103 d H 8.27",
+0.419
+],
+[
+12977624.1,
+0.0,
+"MPC",
+"2026 GX133",
+"arc 86 d H 7.79",
+0.31
+],
+[
+14808560.2,
+0.0,
+"MPC",
+"2026 GZ133",
+"arc 86 d H 7.71",
+0.332
+],
+[
+17431109.5,
+0.0,
+"MPC",
+"2026 EU145",
+"arc 103 d H 7.77",
+0.338
+],
+[
+18026188.3,
+0.0,
+"MPC",
+"2026 EY145",
+"arc 103 d H 7.00",
+0.204
+]
+]
+},
+"C56": {
+"orbit": {
+"chi2": 3.3,
+"dof": 20,
+"p": 1.0,
+"tess_chi2": 1.6,
+"other_rms_sig": 0.47,
+"a": 72.2,
+"e": 0.606,
+"i": 28.6,
+"r": 39.7
+},
+"state_helio": [
+36.94466135067401,
+9.123129939798748,
+-11.225754638642005,
+-0.0020351077294194337,
+0.002508531133073859,
+0.0006186135908262886
+],
+"epoch": 2458395.484836498,
+"nearest_0": [
+[
+[
+"2017 HY116",
+3.14,
+"H 18.7 r 2.7"
+],
+[
+"2016 GP306",
+4.06,
+"H 18.4 r 3.8"
+],
+[
+"2016 EV357",
+5.34,
+"H 18.4 r 2.6"
+],
+[
+"2024 BY24",
+15.67,
+"H 19.4 r 2.9"
+]
+],
+[
+[
+"C/2020 X2 (ATLAS)",
+100.7,
+"H 7.0 r 6.8 U  "
+],
+[
+"2014 QQ562",
+153.3,
+"H 8.2 r 33.7 U 3"
+],
+[
+"2016 RN82",
+173.1,
+"H 7.9 r 33.1 U 3"
+]
+]
+],
+"nearest_3": [
+[
+[
+"2021 GR63",
+7.03,
+"H 18.6 r 2.8"
+],
+[
+"2021 CS40",
+9.66,
+"H 17.1 r 3.1"
+],
+[
+"2022 OZ64",
+9.99,
+"H 18.1 r 2.5"
+],
+[
+"2018 SW27",
+16.66,
+"H 17.9 r 2.2"
+]
+],
+[
+[
+"C/2020 X2 (ATLAS)",
+116.1,
+"H 7.0 r 6.8 U  "
+],
+[
+"2014 QQ562",
+152.9,
+"H 8.2 r 33.7 U 3"
+],
+[
+"2016 RN82",
+173.3,
+"H 7.9 r 33.1 U 3"
+]
+]
+],
+"itf_0.0": {
+"region": 333,
+"motion": 0,
+"best": []
+},
+"itf_0.5": {
+"region": 329,
+"motion": 0,
+"best": []
+},
+"itf_-0.5": {
+"region": 390,
+"motion": 0,
+"best": []
+},
+"joint": [
+[
+131.3,
+1.5e-17,
+"MPC",
+"2001 QV297",
+"arc 1 d H 6.3",
+2.847
+],
+[
+13736.9,
+0.0,
+"SKYDEX",
+"GCT0111",
+"code/gct-archive-407-tnos/mpc_all_20261210_wave2_p",
+0.328
+],
+[
+101926.7,
+0.0,
+"MPC",
+"1999 RF215",
+"arc 65 d H 7.4",
+1.968
+],
+[
+730676.5,
+0.0,
+"SKYDEX",
+"GCT0110",
+"code/gct-archive-407-tnos/mpc_all_20261210_wave2_p",
+1.785
+],
+[
+12628805.3,
+0.0,
+"SKYDEX",
+"GCT0172",
+"code/gct-archive-407-tnos/mpc_all_20261210_wave2_p",
+1.227
+],
+[
+23100826.8,
+0.0,
+"GCT",
+"GCT0172",
+"OrbitSift",
+1.241
+],
+[
+38133091.0,
+0.0,
+"MULTI",
+"2016 QD135",
+"arc 2016-2018 U 4 H 7.20",
+2.655
+],
+[
+40136311.4,
+0.0,
+"MULTI",
+"2014 SM363",
+"arc 2014-2018 U 4 H 6.81",
+2.985
+],
+[
+42853549.3,
+0.0,
+"SKYDEX",
+"GCT0111",
+"code/gct-archive-407-tnos/mpc_all_20261210_wave2_p",
+1.71
+],
+[
+105940896.2,
+0.0,
+"SKYDEX",
+"GCT0514",
+"code/gct-archive-407-tnos/GCT0514_W84.psv",
+0.151
+],
+[
+105940896.2,
+0.0,
+"SKYDEX",
+"GCT0514",
+"code/gct0514/gct0514_ades_sent.psv",
+0.151
+],
+[
+155080242.7,
+0.0,
+"SKYDEX",
+"GCT0163",
+"code/gct-archive-407-tnos/mpc_all_20261210_wave2_p",
+1.255
+]
+]
+}
+},
+"signals": {
+"C2": {
+"name": "S28 1-3 fast (194.3, 1343.6)",
+"z": 12.2,
+"V_tess": 21.9,
+"mid_btjd": 2074.484944789714,
+"mid_radec": [
+338.83769,
+-23.27464
+],
+"rate_px_day": 17.42,
+"pa_deg": 244.0,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 7,
+"nearest_three": [
+{
+"name": "2025 NK560",
+"sep_arcmin": 18.0,
+"rate_px": 4.04,
+"pa": 249.8,
+"V": 23.6,
+"r": 36.1,
+"U": "9",
+"arc": "36 days",
+"like_motion": false
+},
+{
+"name": "1999 OH4",
+"sep_arcmin": 59.7,
+"rate_px": 3.79,
+"pa": 239.3,
+"V": 24.2,
+"r": 39.4,
+"U": "5",
+"arc": "1999-2006",
+"like_motion": false
+},
+{
+"name": "2003 WN188",
+"sep_arcmin": 81.6,
+"rate_px": 6.96,
+"pa": 243.1,
+"V": 28.1,
+"r": 23.6,
+"U": "3",
+"arc": "2003-2005",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 51,
+"joint_test_done": true
+},
+"C4": {
+"name": "S19 1-1 fast (1839.7, 1506.5)",
+"z": 11.2,
+"V_tess": 22.1,
+"mid_btjd": 1828.625225464395,
+"mid_radec": [
+77.05236,
+44.47259
+],
+"rate_px_day": 16.65,
+"pa_deg": 264.9,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "2004 TW357",
+"sep_arcmin": 62.9,
+"rate_px": 4.22,
+"pa": 270.1,
+"V": 23.0,
+"r": 32.9,
+"U": "E",
+"arc": "25 days",
+"like_motion": false
+},
+{
+"name": "464P/PANSTARRS",
+"sep_arcmin": 84.7,
+"rate_px": 22.24,
+"pa": 258.0,
+"V": 23.5,
+"r": 5.5,
+"U": " ",
+"arc": "2012-03-21..2024-08-06",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 10,
+"joint_test_done": true
+},
+"C5": {
+"name": "S36 1-4 fast (792.1, 791.9)",
+"z": 10.9,
+"V_tess": 22.3,
+"mid_btjd": 2293.457064221333,
+"mid_radec": [
+170.76912,
+-7.29588
+],
+"rate_px_day": 11.57,
+"pa_deg": 278.8,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 36,
+"nearest_three": [
+{
+"name": "2026 FC37",
+"sep_arcmin": 38.3,
+"rate_px": 4.11,
+"pa": 295.5,
+"V": 24.0,
+"r": 34.2,
+"U": "8",
+"arc": "55 days",
+"like_motion": false
+},
+{
+"name": "2026 EY129",
+"sep_arcmin": 40.6,
+"rate_px": 4.37,
+"pa": 296.1,
+"V": 23.6,
+"r": 32.9,
+"U": "8",
+"arc": "43 days",
+"like_motion": false
+},
+{
+"name": "2026 EO129",
+"sep_arcmin": 41.6,
+"rate_px": 3.58,
+"pa": 297.5,
+"V": 23.6,
+"r": 41.5,
+"U": "8",
+"arc": "43 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 5,
+"joint_test_done": true
+},
+"C6": {
+"name": "S19 1-3 slow (53.1, 262.4)",
+"z": 10.3,
+"V_tess": 22.0,
+"mid_btjd": 1828.638616011297,
+"mid_radec": [
+63.63286,
+28.70001
+],
+"rate_px_day": 2.94,
+"pa_deg": 258.1,
+"verdict": "nothing",
+"reason": "GCT0438 was over 50 deg away",
+"orbits_within_3deg": 7,
+"nearest_three": [
+{
+"name": "2010 JB20",
+"sep_arcmin": 110.0,
+"rate_px": 13.46,
+"pa": 258.9,
+"V": 27.2,
+"r": 10.8,
+"U": "1",
+"arc": "2010-2026",
+"like_motion": false
+},
+{
+"name": "(69988) 1998 WA31",
+"sep_arcmin": 113.8,
+"rate_px": 2.94,
+"pa": 257.9,
+"V": 23.6,
+"r": 46.9,
+"U": "3",
+"arc": "1998-2023",
+"like_motion": true
+},
+{
+"name": "(534251) 2014 SW223",
+"sep_arcmin": 127.0,
+"rate_px": 12.77,
+"pa": 261.0,
+"V": 22.9,
+"r": 9.5,
+"U": "1",
+"arc": "2013-2024",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "(69988) 1998 WA31",
+"sep_arcmin": 113.8,
+"rate_px": 2.94,
+"pa": 257.9,
+"V": 23.6,
+"r": 46.9,
+"U": "3",
+"arc": "1998-2023",
+"like_motion": true
+},
+{
+"name": "(523759) 2014 WK509",
+"sep_arcmin": 128.4,
+"rate_px": 2.67,
+"pa": 259.1,
+"V": 21.5,
+"r": 52.4,
+"U": "3",
+"arc": "2010-2026",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "GCT0438",
+"designation": "",
+"V": NaN,
+"r": 48.8,
+"a": 46.63,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": 145.755,
+"allowed_deg": 180.0,
+"off_px": 12.9,
+"rate": 2.95,
+"pa": 262.8
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 11,
+"joint_test_done": true
+},
+"C7": {
+"name": "S12 1-4 fast (529.3, 703.4)",
+"z": 9.8,
+"V_tess": 21.6,
+"mid_btjd": 1639.3184672553698,
+"mid_radec": [
+246.7074,
+-31.70248
+],
+"rate_px_day": 10.67,
+"pa_deg": 259.8,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 9,
+"nearest_three": [
+{
+"name": "2022 QV11",
+"sep_arcmin": 43.1,
+"rate_px": 19.85,
+"pa": 281.4,
+"V": 24.7,
+"r": 7.2,
+"U": "3",
+"arc": "2022-2023",
+"like_motion": false
+},
+{
+"name": "2021 OK11",
+"sep_arcmin": 83.0,
+"rate_px": 21.54,
+"pa": 280.1,
+"V": 22.1,
+"r": 6.0,
+"U": "0",
+"arc": "2003-2023",
+"like_motion": false
+},
+{
+"name": "2013 CJ118",
+"sep_arcmin": 86.6,
+"rate_px": 12.66,
+"pa": 279.7,
+"V": 25.4,
+"r": 11.5,
+"U": "3",
+"arc": "2011-2015",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 6,
+"joint_test_done": true
+},
+"C9": {
+"name": "S12 1-4 slow (917.3, 1765.0)",
+"z": 8.7,
+"V_tess": 22.0,
+"mid_btjd": 1639.318468007764,
+"mid_radec": [
+242.53364,
+-37.28219
+],
+"rate_px_day": 4.72,
+"pa_deg": 284.4,
+"verdict": "known: GCT0301 (G. Cerati)",
+"reason": "Orbit from 16 published DECam places (2013 to 2019, last one inside the sector) passes within 8\" of all nine track points; joint chi2 0.9; moved tracks fail",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "C/2012 X2 (PANSTARRS)",
+"sep_arcmin": 125.0,
+"rate_px": 11.58,
+"pa": 288.7,
+"V": 23.1,
+"r": 13.4,
+"U": " ",
+"arc": "2012-01-11..2014-04-24",
+"like_motion": false
+},
+{
+"name": "2000 FY53",
+"sep_arcmin": 152.4,
+"rate_px": 6.32,
+"pa": 275.3,
+"V": 22.3,
+"r": 22.2,
+"U": "9",
+"arc": "35 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2026 EN147",
+"V": 22.6,
+"r": 37.74,
+"a": 45.96,
+"U": "8",
+"ref": "E2026-U79",
+"arc": "84 days",
+"shift_deg": 15.147,
+"allowed_deg": 30.0,
+"off_px": 59.9,
+"rate": 3.92,
+"pa": 284.8
+},
+{
+"cls": "WEAK",
+"name": "2026 HH17",
+"V": 23.0,
+"r": 32.93,
+"a": 42.33,
+"U": "8",
+"ref": "E2026-TG8",
+"arc": "83 days",
+"shift_deg": 21.659,
+"allowed_deg": 30.0,
+"off_px": 19.6,
+"rate": 4.42,
+"pa": 281.7
+},
+{
+"cls": "WEAK",
+"name": "2026 HT18",
+"V": 22.7,
+"r": 39.92,
+"a": 49.27,
+"U": "9",
+"ref": "E2026-T23",
+"arc": "30 days",
+"shift_deg": 12.864,
+"allowed_deg": 30.0,
+"off_px": 9.2,
+"rate": 3.77,
+"pa": 278.2
+},
+{
+"cls": "REPORTED",
+"name": "GCT0301",
+"designation": "",
+"V": 21.5,
+"r": 29.42,
+"a": 39.495,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": -13.122,
+"allowed_deg": 180.0,
+"off_px": 2.6,
+"rate": 4.88,
+"pa": 284.2
+},
+{
+"cls": "REPORTED",
+"name": "GCT0409",
+"designation": "",
+"V": 21.7,
+"r": 35.28,
+"a": 42.671,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": -44.721,
+"allowed_deg": 180.0,
+"off_px": 7.9,
+"rate": 4.16,
+"pa": 281.0
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [
+{
+"src": "GCT",
+"name": "GCT0301",
+"info": "OrbitSift",
+"pre": 0.43,
+"years": -6.23,
+"arc_d": 2280.0,
+"chi2": 0.9,
+"dof": 24,
+"p": 1.0,
+"tess_chi2": 0.9,
+"other_rms_sig": 0.04,
+"a": 39.9,
+"e": 0.267,
+"i": 16.8,
+"r": 29.4
+}
+],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 16,
+"joint_test_done": true
+},
+"C10": {
+"name": "S19 1-1 slow (593.6, 1749.0)",
+"z": 8.6,
+"V_tess": 22.3,
+"mid_btjd": 1828.6382471214888,
+"mid_radec": [
+87.11245,
+43.23679
+],
+"rate_px_day": 3.57,
+"pa_deg": 281.1,
+"verdict": "nothing",
+"reason": "GCT0013 rejected: too slow by 0.8 px/day (its curve leaves the track by 4 arcmin at the ends), 1.7 mag too faint. 2026 XE3 is 8 arcmin away and moves in another direction; it is the peak (616.9, 1740.1) of the same field",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "2026 XE3",
+"sep_arcmin": 8.4,
+"rate_px": 3.6,
+"pa": 268.7,
+"V": 22.1,
+"r": 37.7,
+"U": "5",
+"arc": "2025-2026",
+"like_motion": false
+},
+{
+"name": "C/2026 Q1 (ATLAS)",
+"sep_arcmin": 176.7,
+"rate_px": 9.64,
+"pa": 262.7,
+"V": 35.0,
+"r": 16.8,
+"U": " ",
+"arc": "2026-08-19..2026-10-08",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "GCT0013",
+"designation": "",
+"V": 24.0,
+"r": 50.46,
+"a": 54.675,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": 127.864,
+"allowed_deg": 180.0,
+"off_px": 1.9,
+"rate": 2.78,
+"pa": 273.4
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 40,
+"joint_test_done": true
+},
+"C12": {
+"name": "S9 1-3 fast (1741.6, 287.3)",
+"z": 8.5,
+"V_tess": 21.7,
+"mid_btjd": 1556.026784934026,
+"mid_radec": [
+171.80043,
+-4.65755
+],
+"rate_px_day": 11.94,
+"pa_deg": 300.1,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 64,
+"nearest_three": [
+{
+"name": "2026 EQ129",
+"sep_arcmin": 15.7,
+"rate_px": 3.64,
+"pa": 289.0,
+"V": 23.7,
+"r": 39.2,
+"U": "8",
+"arc": "43 days",
+"like_motion": false
+},
+{
+"name": "(725980) 2009 MZ5",
+"sep_arcmin": 17.1,
+"rate_px": 22.5,
+"pa": 304.4,
+"V": 21.5,
+"r": 5.3,
+"U": "0",
+"arc": "2008-2026",
+"like_motion": false
+},
+{
+"name": "(182121) 2000 QL227",
+"sep_arcmin": 35.0,
+"rate_px": 20.59,
+"pa": 297.0,
+"V": 20.3,
+"r": 5.9,
+"U": "0",
+"arc": "1997-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [
+{
+"cls": "CROSS",
+"name": "(920) Rogeria",
+"V": 14.5,
+"r": 2.5,
+"a": 2.62,
+"U": "0",
+"ref": "E2026-YB7",
+"arc": "1919-2026",
+"min_px": 2.78,
+"btjd": 1544.28,
+"days_within_3px": 0.1
+}
+],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 28,
+"joint_test_done": true
+},
+"C13": {
+"name": "S43 1-2 fast (1047.2, 1450.1)",
+"z": 8.4,
+"V_tess": 22.2,
+"mid_btjd": 2486.5002144970667,
+"mid_radec": [
+15.61401,
+14.23223
+],
+"rate_px_day": 17.87,
+"pa_deg": 264.3,
+"verdict": "nothing",
+"reason": "Single tracklets of the Centaur WHOLE-ITF-CEN01 can be joined, but its own orbit is about 16 deg away",
+"orbits_within_3deg": 151,
+"nearest_three": [
+{
+"name": "(222831) 2002 EE8",
+"sep_arcmin": 12.6,
+"rate_px": 20.95,
+"pa": 261.4,
+"V": 19.7,
+"r": 5.0,
+"U": "0",
+"arc": "2001-2026",
+"like_motion": false
+},
+{
+"name": "2015 HD389",
+"sep_arcmin": 13.4,
+"rate_px": 21.75,
+"pa": 235.1,
+"V": 22.1,
+"r": 5.0,
+"U": "1",
+"arc": "2015-2026",
+"like_motion": false
+},
+{
+"name": "2014 EH321",
+"sep_arcmin": 16.3,
+"rate_px": 20.14,
+"pa": 250.2,
+"V": 22.7,
+"r": 4.8,
+"U": "9",
+"arc": "4 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "(764371) 2012 YM23",
+"sep_arcmin": 30.3,
+"rate_px": 19.73,
+"pa": 254.8,
+"V": 21.8,
+"r": 5.4,
+"U": "0",
+"arc": "2010-2026",
+"like_motion": true
+},
+{
+"name": "(365918) 2011 WL136",
+"sep_arcmin": 41.6,
+"rate_px": 19.87,
+"pa": 255.4,
+"V": 21.3,
+"r": 5.3,
+"U": "0",
+"arc": "2008-2026",
+"like_motion": true
+},
+{
+"name": "(353350) 2010 VA116",
+"sep_arcmin": 43.9,
+"rate_px": 19.87,
+"pa": 254.5,
+"V": 21.0,
+"r": 5.3,
+"U": "0",
+"arc": "2000-2026",
+"like_motion": true
+},
+{
+"name": "(219834) 2002 CK80",
+"sep_arcmin": 55.4,
+"rate_px": 20.47,
+"pa": 258.9,
+"V": 20.0,
+"r": 5.3,
+"U": "0",
+"arc": "1996-2026",
+"like_motion": true
+},
+{
+"name": "(359345) 2009 SE198",
+"sep_arcmin": 66.1,
+"rate_px": 20.4,
+"pa": 256.8,
+"V": 21.0,
+"r": 4.9,
+"U": "0",
+"arc": "2002-2026",
+"like_motion": true
+}
+],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 32,
+"joint_test_done": true
+},
+"C15": {
+"name": "S38 1-4 slow (1231.4, 1319.6)",
+"z": 8.3,
+"V_tess": 22.6,
+"mid_btjd": 2347.2070705770866,
+"mid_radec": [
+217.13409,
+-28.74123
+],
+"rate_px_day": 4.85,
+"pa_deg": 287.2,
+"verdict": "nothing",
+"reason": "2000 FY53 (chance 0.03, but it would be V 24); one moved track fits it better. 2026 GM24, GG27, HH17, HB20: no joint orbit",
+"orbits_within_3deg": 26,
+"nearest_three": [
+{
+"name": "2026 HF28",
+"sep_arcmin": 34.6,
+"rate_px": 4.39,
+"pa": 292.4,
+"V": 23.8,
+"r": 33.1,
+"U": "8",
+"arc": "53 days",
+"like_motion": true
+},
+{
+"name": "2026 HJ19",
+"sep_arcmin": 62.8,
+"rate_px": 3.45,
+"pa": 292.6,
+"V": 23.1,
+"r": 43.7,
+"U": "8",
+"arc": "62 days",
+"like_motion": false
+},
+{
+"name": "2026 HV21",
+"sep_arcmin": 64.5,
+"rate_px": 4.23,
+"pa": 288.5,
+"V": 23.9,
+"r": 35.0,
+"U": "8",
+"arc": "48 days",
+"like_motion": true
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2026 HF28",
+"sep_arcmin": 34.6,
+"rate_px": 4.39,
+"pa": 292.4,
+"V": 23.8,
+"r": 33.1,
+"U": "8",
+"arc": "53 days",
+"like_motion": true
+},
+{
+"name": "2026 HV21",
+"sep_arcmin": 64.5,
+"rate_px": 4.23,
+"pa": 288.5,
+"V": 23.9,
+"r": 35.0,
+"U": "8",
+"arc": "48 days",
+"like_motion": true
+},
+{
+"name": "2026 DO67",
+"sep_arcmin": 80.7,
+"rate_px": 4.42,
+"pa": 294.2,
+"V": 23.2,
+"r": 32.6,
+"U": "7",
+"arc": "96 days",
+"like_motion": true
+},
+{
+"name": "2026 HH17",
+"sep_arcmin": 137.7,
+"rate_px": 4.17,
+"pa": 289.4,
+"V": 23.4,
+"r": 35.8,
+"U": "8",
+"arc": "83 days",
+"like_motion": true
+},
+{
+"name": "2026 HW21",
+"sep_arcmin": 149.0,
+"rate_px": 4.74,
+"pa": 287.4,
+"V": 23.4,
+"r": 30.9,
+"U": "7",
+"arc": "53 days",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2026 GM24",
+"V": 24.0,
+"r": 38.42,
+"a": 41.34,
+"U": "8",
+"ref": "E2026-T23",
+"arc": "60 days",
+"shift_deg": 11.735,
+"allowed_deg": 30.0,
+"off_px": 14.8,
+"rate": 3.89,
+"pa": 290.0
+},
+{
+"cls": "WEAK",
+"name": "2026 GG27",
+"V": 23.8,
+"r": 38.06,
+"a": 41.5,
+"U": "8",
+"ref": "E2026-U78",
+"arc": "43 days",
+"shift_deg": 2.257,
+"allowed_deg": 30.0,
+"off_px": 25.4,
+"rate": 3.94,
+"pa": 288.8
+},
+{
+"cls": "WEAK",
+"name": "2026 HH17",
+"V": 23.4,
+"r": 36.14,
+"a": 42.33,
+"U": "8",
+"ref": "E2026-TG8",
+"arc": "83 days",
+"shift_deg": -2.255,
+"allowed_deg": 30.0,
+"off_px": 15.3,
+"rate": 4.11,
+"pa": 290.5
+},
+{
+"cls": "WEAK",
+"name": "2026 HB20",
+"V": 22.9,
+"r": 34.54,
+"a": 51.7,
+"U": "8",
+"ref": "E2026-OA6",
+"arc": "71 days",
+"shift_deg": 21.964,
+"allowed_deg": 30.0,
+"off_px": 3.4,
+"rate": 4.18,
+"pa": 290.8
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [
+{
+"src": "MPC",
+"name": "2000 FY53",
+"info": "arc 35 d H 8.80",
+"pre": 0.63,
+"years": -21.11,
+"arc_d": 34.0,
+"chi2": 31.4,
+"dof": 18,
+"p": 0.0258,
+"tess_chi2": 7.4,
+"other_rms_sig": 2.0,
+"a": 25.8,
+"e": 0.633,
+"i": 38.6,
+"r": 32.3
+}
+],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 61,
+"joint_test_done": true
+},
+"C16": {
+"name": "S19 1-4 fast (1213.5, 945.0)",
+"z": 8.3,
+"V_tess": 21.2,
+"mid_btjd": 1828.6256016505226,
+"mid_radec": [
+85.15371,
+34.56789
+],
+"rate_px_day": 11.67,
+"pa_deg": 276.0,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "(717021) 2016 ND21",
+"sep_arcmin": 61.5,
+"rate_px": 19.64,
+"pa": 255.6,
+"V": 20.1,
+"r": 6.2,
+"U": "0",
+"arc": "2014-2022",
+"like_motion": false
+},
+{
+"name": "2004 TX357",
+"sep_arcmin": 115.9,
+"rate_px": 4.57,
+"pa": 271.6,
+"V": 23.3,
+"r": 29.0,
+"U": "3",
+"arc": "1999-2021",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 58,
+"joint_test_done": true
+},
+"C17": {
+"name": "S8 1-1 fast (1863.2, 1172.3)",
+"z": 8.1,
+"V_tess": 22.6,
+"mid_btjd": 1529.7087007898467,
+"mid_radec": [
+139.15375,
+-8.81002
+],
+"rate_px_day": 14.93,
+"pa_deg": 291.5,
+"verdict": "nothing",
+"reason": "With the two ground nights: nearest catalogue orbit 21 arcmin. Two tracklets of 2022 can be joined, but moved lists give as many",
+"orbits_within_3deg": 8,
+"nearest_three": [
+{
+"name": "2026 EL122",
+"sep_arcmin": 69.3,
+"rate_px": 3.57,
+"pa": 292.1,
+"V": 23.0,
+"r": 39.0,
+"U": "8",
+"arc": "34 days",
+"like_motion": false
+},
+{
+"name": "(558095) 2014 WA536",
+"sep_arcmin": 87.1,
+"rate_px": 4.23,
+"pa": 285.5,
+"V": 22.1,
+"r": 31.5,
+"U": "3",
+"arc": "2012-2026",
+"like_motion": false
+},
+{
+"name": "2026 ES124",
+"sep_arcmin": 109.6,
+"rate_px": 3.18,
+"pa": 289.0,
+"V": 23.4,
+"r": 43.1,
+"U": "8",
+"arc": "23 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 66,
+"joint_test_done": true
+},
+"C18": {
+"name": "S7 1-4 fast (301.0, 25.1)",
+"z": 8.1,
+"V_tess": 21.5,
+"mid_btjd": 1503.8653261341708,
+"mid_radec": [
+118.44028,
+14.65865
+],
+"rate_px_day": 9.95,
+"pa_deg": 289.4,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 5,
+"nearest_three": [
+{
+"name": "2014 WW508",
+"sep_arcmin": 140.0,
+"rate_px": 8.12,
+"pa": 282.1,
+"V": 22.3,
+"r": 14.5,
+"U": "3",
+"arc": "2010-2024",
+"like_motion": false
+},
+{
+"name": "C/2024 F2 (PANSTARRS)",
+"sep_arcmin": 142.6,
+"rate_px": 12.68,
+"pa": 284.1,
+"V": 28.7,
+"r": 10.7,
+"U": " ",
+"arc": "2024-03-21..2025-08-24",
+"like_motion": false
+},
+{
+"name": "C/1998 K3 (LINEAR)",
+"sep_arcmin": 155.5,
+"rate_px": 4.52,
+"pa": 278.2,
+"V": 33.8,
+"r": 39.2,
+"U": " ",
+"arc": "1998-05-23..1998-07-26",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 39,
+"joint_test_done": true
+},
+"C19": {
+"name": "S8 1-4 fast (1531.8, 1059.8)",
+"z": 8.1,
+"V_tess": 22.1,
+"mid_btjd": 1529.7090778465285,
+"mid_radec": [
+135.64425,
+4.52871
+],
+"rate_px_day": 15.86,
+"pa_deg": 286.5,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 10,
+"nearest_three": [
+{
+"name": "2016 AU404",
+"sep_arcmin": 70.0,
+"rate_px": 3.7,
+"pa": 292.9,
+"V": 24.7,
+"r": 38.8,
+"U": "9",
+"arc": "4 days",
+"like_motion": false
+},
+{
+"name": "2026 BA15",
+"sep_arcmin": 109.4,
+"rate_px": 3.61,
+"pa": 289.4,
+"V": 24.2,
+"r": 38.0,
+"U": "8",
+"arc": "41 days",
+"like_motion": false
+},
+{
+"name": "2024 WW112",
+"sep_arcmin": 117.4,
+"rate_px": 3.7,
+"pa": 288.1,
+"V": 26.7,
+"r": 36.4,
+"U": "9",
+"arc": "5 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 67,
+"joint_test_done": true
+},
+"C21": {
+"name": "S23 1-2 fast (1110.7, 1511.9)",
+"z": 8.0,
+"V_tess": 22.5,
+"mid_btjd": 1941.5002238779775,
+"mid_radec": [
+193.33093,
+17.44941
+],
+"rate_px_day": 15.86,
+"pa_deg": 296.1,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 10,
+"nearest_three": [
+{
+"name": "P/2009 Q5 (McNaught)",
+"sep_arcmin": 53.1,
+"rate_px": 12.83,
+"pa": 297.4,
+"V": 23.2,
+"r": 11.9,
+"U": " ",
+"arc": "2009-08-31..2010-02-18",
+"like_motion": false
+},
+{
+"name": "2014 DT112",
+"sep_arcmin": 77.0,
+"rate_px": 7.47,
+"pa": 300.6,
+"V": 23.3,
+"r": 18.4,
+"U": "2",
+"arc": "2011-2017",
+"like_motion": false
+},
+{
+"name": "2021 GZ226",
+"sep_arcmin": 113.3,
+"rate_px": 21.76,
+"pa": 287.9,
+"V": 22.5,
+"r": 5.3,
+"U": "2",
+"arc": "2021-2025",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 80,
+"joint_test_done": true
+},
+"C24": {
+"name": "S37 1-3 slow (1444.0, 1010.8)",
+"z": 8.9,
+"V_tess": 20.6,
+"mid_btjd": 2319.9397080392064,
+"mid_radec": [
+202.72154,
+-21.99524
+],
+"rate_px_day": 6.37,
+"pa_deg": 293.1,
+"verdict": "nothing",
+"reason": "2025 KS53, 2026 GH26: no joint orbit",
+"orbits_within_3deg": 21,
+"nearest_three": [
+{
+"name": "2026 FS37",
+"sep_arcmin": 23.4,
+"rate_px": 3.82,
+"pa": 288.2,
+"V": 23.8,
+"r": 39.5,
+"U": "7",
+"arc": "84 days",
+"like_motion": false
+},
+{
+"name": "2026 JY11",
+"sep_arcmin": 64.2,
+"rate_px": 4.13,
+"pa": 287.2,
+"V": 23.6,
+"r": 37.9,
+"U": "9",
+"arc": "50 days",
+"like_motion": false
+},
+{
+"name": "2026 FO37",
+"sep_arcmin": 64.8,
+"rate_px": 3.58,
+"pa": 287.8,
+"V": 23.6,
+"r": 40.8,
+"U": "7",
+"arc": "51 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2015 GZ89",
+"sep_arcmin": 104.2,
+"rate_px": 5.57,
+"pa": 297.9,
+"V": 22.0,
+"r": 25.8,
+"U": "5",
+"arc": "2015-2026",
+"like_motion": true
+},
+{
+"name": "(558168) 2014 XQ40",
+"sep_arcmin": 132.4,
+"rate_px": 6.72,
+"pa": 297.0,
+"V": 21.8,
+"r": 19.6,
+"U": "1",
+"arc": "2004-2026",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2025 KS53",
+"V": 23.5,
+"r": 23.69,
+"a": 25.13,
+"U": "9",
+"ref": "E2026-TE5",
+"arc": "5 days",
+"shift_deg": -12.975,
+"allowed_deg": 30.0,
+"off_px": 32.4,
+"rate": 6.16,
+"pa": 288.0
+}
+],
+"bright_asteroids_crossing": [
+{
+"cls": "CROSS",
+"name": "(407) Arachne",
+"V": 13.1,
+"r": 2.8,
+"a": 2.63,
+"U": "0",
+"ref": "E2026-XC2",
+"arc": "1899-2026",
+"min_px": 0.73,
+"btjd": 2325.8,
+"days_within_3px": 0.2
+}
+],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 56,
+"joint_test_done": true
+},
+"C25": {
+"name": "S47 1-4 fast (1282.7, 1127.3)",
+"z": 8.6,
+"V_tess": 22.4,
+"mid_btjd": 2593.3787013370047,
+"mid_radec": [
+126.73485,
+31.75465
+],
+"rate_px_day": 15.66,
+"pa_deg": 284.4,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 6,
+"nearest_three": [
+{
+"name": "(52975) Cyllarus",
+"sep_arcmin": 48.1,
+"rate_px": 4.82,
+"pa": 287.7,
+"V": 23.6,
+"r": 29.2,
+"U": "2",
+"arc": "1998-2024",
+"like_motion": false
+},
+{
+"name": "(797068) 2010 XS58",
+"sep_arcmin": 90.8,
+"rate_px": 7.28,
+"pa": 291.9,
+"V": 21.9,
+"r": 17.9,
+"U": "1",
+"arc": "2002-2026",
+"like_motion": false
+},
+{
+"name": "2018 AH39",
+"sep_arcmin": 104.7,
+"rate_px": 2.36,
+"pa": 289.7,
+"V": 25.2,
+"r": 63.0,
+"U": "6",
+"arc": "2018-2019",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 21,
+"joint_test_done": true
+},
+"C27": {
+"name": "S7 1-4 fast (1659.2, 1290.0)",
+"z": 8.0,
+"V_tess": 22.3,
+"mid_btjd": 1503.8653261341708,
+"mid_radec": [
+109.24284,
+9.04146
+],
+"rate_px_day": 15.76,
+"pa_deg": 269.3,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "2025 YY24",
+"sep_arcmin": 46.3,
+"rate_px": 3.81,
+"pa": 283.1,
+"V": 22.8,
+"r": 35.8,
+"U": "7",
+"arc": "74 days",
+"like_motion": false
+},
+{
+"name": "P/2016 R4 (Gibbs)",
+"sep_arcmin": 166.5,
+"rate_px": 20.46,
+"pa": 282.6,
+"V": 22.4,
+"r": 5.8,
+"U": " ",
+"arc": "2016-07-18..2016-11-26",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 15,
+"joint_test_done": true
+},
+"C28": {
+"name": "S35 1-1 fast (1835.2, 672.8)",
+"z": 35.0,
+"V_tess": 20.7,
+"mid_btjd": 2267.487916918636,
+"mid_radec": [
+144.51333,
+-13.78909
+],
+"rate_px_day": 8.35,
+"pa_deg": 310.4,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 5,
+"nearest_three": [
+{
+"name": "2026 EG133",
+"sep_arcmin": 151.4,
+"rate_px": 3.59,
+"pa": 298.7,
+"V": 23.7,
+"r": 39.7,
+"U": "8",
+"arc": "41 days",
+"like_motion": false
+},
+{
+"name": "C/2018 O1 (ATLAS)",
+"sep_arcmin": 165.1,
+"rate_px": 26.24,
+"pa": 296.3,
+"V": 48.3,
+"r": 8.6,
+"U": " ",
+"arc": "2018-07-15..2018-10-01",
+"like_motion": false
+},
+{
+"name": "2026 ER131",
+"sep_arcmin": 166.6,
+"rate_px": 3.73,
+"pa": 299.9,
+"V": 24.1,
+"r": 39.0,
+"U": "9",
+"arc": "39 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 9,
+"joint_test_done": true
+},
+"C33": {
+"name": "S48 1-2 fast (1976.8, 1036.2)",
+"z": 10.2,
+"V_tess": 20.9,
+"mid_btjd": 2621.968615073141,
+"mid_radec": [
+140.66545,
+40.23983
+],
+"rate_px_day": 14.04,
+"pa_deg": 289.0,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "352P/Skiff",
+"sep_arcmin": 81.1,
+"rate_px": 15.33,
+"pa": 280.2,
+"V": 26.7,
+"r": 9.1,
+"U": " ",
+"arc": "2000-08-26..2018-02-05",
+"like_motion": true
+},
+{
+"name": "(523774) 2014 XV40",
+"sep_arcmin": 108.6,
+"rate_px": 3.86,
+"pa": 290.9,
+"V": 21.6,
+"r": 35.6,
+"U": "3",
+"arc": "2011-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [
+{
+"cls": "CROSS",
+"name": "(292) Ludovica",
+"V": 13.9,
+"r": 2.61,
+"a": 2.53,
+"U": "0",
+"ref": "E2026-QB8",
+"arc": "1894-2026",
+"min_px": 1.64,
+"btjd": 2608.66,
+"days_within_3px": 0.2
+}
+],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 30,
+"joint_test_done": true
+},
+"C34": {
+"name": "S68 1-2 slow (1075.8, 1386.7)",
+"z": 9.9,
+"V_tess": 22.5,
+"mid_btjd": 3168.3841695522724,
+"mid_radec": [
+338.048,
+-34.48189
+],
+"rate_px_day": 3.1,
+"pa_deg": 243.7,
+"verdict": "nothing",
+"reason": "TESS TNO-4 is another peak of this field (664.8, 1479.4)",
+"orbits_within_3deg": 24,
+"nearest_three": [
+{
+"name": "(750794) 2014 WP584",
+"sep_arcmin": 42.8,
+"rate_px": 21.78,
+"pa": 235.4,
+"V": 21.3,
+"r": 5.0,
+"U": "0",
+"arc": "2008-2026",
+"like_motion": false
+},
+{
+"name": "(764063) 2012 TJ309",
+"sep_arcmin": 48.5,
+"rate_px": 22.31,
+"pa": 249.8,
+"V": 20.7,
+"r": 4.4,
+"U": "0",
+"arc": "2012-2025",
+"like_motion": false
+},
+{
+"name": "(727423) 2010 GP147",
+"sep_arcmin": 62.6,
+"rate_px": 22.51,
+"pa": 230.1,
+"V": 20.2,
+"r": 4.7,
+"U": "0",
+"arc": "2010-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2014 SR404",
+"sep_arcmin": 140.8,
+"rate_px": 3.26,
+"pa": 247.6,
+"V": 23.8,
+"r": 43.8,
+"U": "5",
+"arc": "2014-2017",
+"like_motion": true
+}
+],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 1,
+"joint_test_done": true
+},
+"C35": {
+"name": "S17 1-1 fast (1156.9, 1519.9)",
+"z": 9.6,
+"V_tess": 22.3,
+"mid_btjd": 1777.1929890109977,
+"mid_radec": [
+21.82502,
+32.16839
+],
+"rate_px_day": 7.14,
+"pa_deg": 257.0,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 3,
+"nearest_three": [
+{
+"name": "C/1995 Q1 (Bradfield)",
+"sep_arcmin": 55.5,
+"rate_px": 3.84,
+"pa": 248.9,
+"V": 45.2,
+"r": 45.4,
+"U": " ",
+"arc": "1995-08-18..1996-02-07",
+"like_motion": false
+},
+{
+"name": "2019 UO14",
+"sep_arcmin": 135.5,
+"rate_px": 16.53,
+"pa": 235.2,
+"V": 22.1,
+"r": 7.5,
+"U": "1",
+"arc": "2015-2026",
+"like_motion": false
+},
+{
+"name": "C/2001 Q4 (NEAT)",
+"sep_arcmin": 180.0,
+"rate_px": 5.09,
+"pa": 247.7,
+"V": 25.9,
+"r": 34.0,
+"U": " ",
+"arc": "2001-08-24..2006-08-09",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 85,
+"joint_test_done": true
+},
+"C36": {
+"name": "S35 1-1 slow (1075.3, 648.2)",
+"z": 9.6,
+"V_tess": 22.7,
+"mid_btjd": 2267.487916918636,
+"mid_radec": [
+140.32348,
+-12.23919
+],
+"rate_px_day": 3.1,
+"pa_deg": 296.0,
+"verdict": "nothing",
+"reason": "2026 AX33, ED122, EN125, ET122, EX134, GE21: no joint orbit (chi2 298 or more for 18)",
+"orbits_within_3deg": 6,
+"nearest_three": [
+{
+"name": "2025 MT98",
+"sep_arcmin": 75.0,
+"rate_px": 18.61,
+"pa": 278.9,
+"V": 24.1,
+"r": 7.9,
+"U": "4",
+"arc": "85 days",
+"like_motion": false
+},
+{
+"name": "(558095) 2014 WA536",
+"sep_arcmin": 93.5,
+"rate_px": 4.37,
+"pa": 291.3,
+"V": 22.0,
+"r": 31.2,
+"U": "3",
+"arc": "2012-2026",
+"like_motion": false
+},
+{
+"name": "C/2018 O1 (ATLAS)",
+"sep_arcmin": 97.9,
+"rate_px": 26.24,
+"pa": 296.3,
+"V": 48.3,
+"r": 8.6,
+"U": " ",
+"arc": "2018-07-15..2018-10-01",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2026 AX33",
+"V": 23.9,
+"r": 43.53,
+"a": 92.45,
+"U": "7",
+"ref": "E2026-U73",
+"arc": "92 days",
+"shift_deg": 12.211,
+"allowed_deg": 14.607,
+"off_px": 3.9,
+"rate": 3.24,
+"pa": 296.3
+},
+{
+"cls": "WEAK",
+"name": "2026 ED122",
+"V": 23.3,
+"r": 46.0,
+"a": 46.92,
+"U": "9",
+"ref": "E2026-X39",
+"arc": "26 days",
+"shift_deg": 9.385,
+"allowed_deg": 30.0,
+"off_px": 17.9,
+"rate": 3.16,
+"pa": 293.6
+},
+{
+"cls": "WEAK",
+"name": "2026 EN125",
+"V": 23.5,
+"r": 42.84,
+"a": 76.78,
+"U": "9",
+"ref": "E2026-X39",
+"arc": "22 days",
+"shift_deg": 6.899,
+"allowed_deg": 30.0,
+"off_px": 30.1,
+"rate": 3.37,
+"pa": 295.1
+},
+{
+"cls": "WEAK",
+"name": "2026 EX134",
+"V": 22.9,
+"r": 39.86,
+"a": 45.22,
+"U": "8",
+"ref": "E2026-T23",
+"arc": "55 days",
+"shift_deg": -24.043,
+"allowed_deg": 30.0,
+"off_px": 34.0,
+"rate": 3.6,
+"pa": 296.8
+},
+{
+"cls": "WEAK",
+"name": "2026 GE21",
+"V": 23.4,
+"r": 35.86,
+"a": 106.27,
+"U": "8",
+"ref": "E2026-TC5",
+"arc": "82 days",
+"shift_deg": -17.881,
+"allowed_deg": 30.0,
+"off_px": 52.7,
+"rate": 3.82,
+"pa": 297.8
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 20,
+"joint_test_done": true
+},
+"C37": {
+"name": "S68 1-2 fast (415.7, 1116.0)",
+"z": 9.4,
+"V_tess": 20.8,
+"mid_btjd": 3168.376355935956,
+"mid_radec": [
+334.68885,
+-37.61486
+],
+"rate_px_day": 16.16,
+"pa_deg": 253.4,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 29,
+"nearest_three": [
+{
+"name": "(767739) 2014 WK590",
+"sep_arcmin": 33.1,
+"rate_px": 24.07,
+"pa": 230.5,
+"V": 21.0,
+"r": 4.5,
+"U": "0",
+"arc": "2014-2026",
+"like_motion": false
+},
+{
+"name": "2024 RQ211",
+"sep_arcmin": 33.8,
+"rate_px": 23.84,
+"pa": 260.9,
+"V": 22.0,
+"r": 4.8,
+"U": "3",
+"arc": "2018-2025",
+"like_motion": false
+},
+{
+"name": "(713050) 2014 WF613",
+"sep_arcmin": 36.9,
+"rate_px": 21.41,
+"pa": 240.7,
+"V": 21.5,
+"r": 5.0,
+"U": "0",
+"arc": "2000-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [
+{
+"cls": "CROSS",
+"name": "(13) Egeria",
+"V": 11.1,
+"r": 2.78,
+"a": 2.58,
+"U": "0",
+"ref": "E2026-RJ1",
+"arc": "1850-2026",
+"min_px": 2.66,
+"btjd": 3181.43,
+"days_within_3px": 0.2
+}
+],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 55,
+"joint_test_done": true
+},
+"C38": {
+"name": "S27 1-2 slow (380.2, 1361.9)",
+"z": 9.4,
+"V_tess": 22.6,
+"mid_btjd": 2048.463766690272,
+"mid_radec": [
+306.2142,
+-42.24573
+],
+"rate_px_day": 3.85,
+"pa_deg": 260.6,
+"verdict": "nothing",
+"reason": "2025 NP668 = GCT0341: speed differs by 0.8 px/day, curve 5 arcmin off",
+"orbits_within_3deg": 3,
+"nearest_three": [
+{
+"name": "2021 LB18",
+"sep_arcmin": 37.0,
+"rate_px": 84.77,
+"pa": 271.7,
+"V": 22.9,
+"r": 4.0,
+"U": "7",
+"arc": "13 days",
+"like_motion": false
+},
+{
+"name": "C/2008 C1 (Chen-Gao)",
+"sep_arcmin": 129.0,
+"rate_px": 6.18,
+"pa": 259.0,
+"V": 28.7,
+"r": 28.6,
+"U": " ",
+"arc": "2008-01-30..2008-05-28",
+"like_motion": false
+},
+{
+"name": "2025 NJ560",
+"sep_arcmin": 176.1,
+"rate_px": 8.75,
+"pa": 260.1,
+"V": 22.1,
+"r": 14.8,
+"U": "8",
+"arc": "36 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "2025 NP668",
+"designation": "2025 NP668",
+"V": 23.1,
+"r": 32.46,
+"a": 43.683,
+"src": "SkyDex archival-tnos-matched-to-rubin-designations",
+"anomaly_known": false,
+"shift_deg": -9.478,
+"allowed_deg": 180.0,
+"off_px": 14.1,
+"rate": 4.62,
+"pa": 259.5
+},
+{
+"cls": "REPORTED",
+"name": "GCT0341",
+"designation": "2025 NP668",
+"V": 23.2,
+"r": 32.46,
+"a": 43.683,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": -9.472,
+"allowed_deg": 180.0,
+"off_px": 14.1,
+"rate": 4.62,
+"pa": 259.5
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 0,
+"joint_test_done": true
+},
+"C39": {
+"name": "S46 1-4 fast (826.4, 1149.0)",
+"z": 9.3,
+"V_tess": 22.4,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+115.1643,
+16.66958
+],
+"rate_px_day": 8.39,
+"pa_deg": 290.0,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 7,
+"nearest_three": [
+{
+"name": "C/2011 Q2 (McNaught)",
+"sep_arcmin": 28.8,
+"rate_px": 5.61,
+"pa": 275.9,
+"V": 43.9,
+"r": 24.6,
+"U": " ",
+"arc": "2011-08-26..2012-04-26",
+"like_motion": false
+},
+{
+"name": "C/1998 K3 (LINEAR)",
+"sep_arcmin": 42.1,
+"rate_px": 3.59,
+"pa": 277.6,
+"V": 34.5,
+"r": 43.0,
+"U": " ",
+"arc": "1998-05-23..1998-07-26",
+"like_motion": false
+},
+{
+"name": "2018 WA21",
+"sep_arcmin": 118.6,
+"rate_px": 4.11,
+"pa": 284.2,
+"V": 22.2,
+"r": 27.2,
+"U": "3",
+"arc": "2018-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 30,
+"joint_test_done": true
+},
+"C40": {
+"name": "S46 1-4 fast (677.8, 1736.9)",
+"z": 9.1,
+"V_tess": 22.5,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+118.82553,
+16.90611
+],
+"rate_px_day": 17.1,
+"pa_deg": 285.8,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 7,
+"nearest_three": [
+{
+"name": "(717021) 2016 ND21",
+"sep_arcmin": 40.8,
+"rate_px": 12.18,
+"pa": 270.7,
+"V": 21.9,
+"r": 8.8,
+"U": "0",
+"arc": "2014-2022",
+"like_motion": false
+},
+{
+"name": "2015 MC215",
+"sep_arcmin": 75.4,
+"rate_px": 10.82,
+"pa": 277.1,
+"V": 26.0,
+"r": 10.5,
+"U": "5",
+"arc": "139 days",
+"like_motion": false
+},
+{
+"name": "2015 VV1",
+"sep_arcmin": 99.6,
+"rate_px": 6.67,
+"pa": 287.2,
+"V": 23.9,
+"r": 15.3,
+"U": "1",
+"arc": "2011-2018",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 8,
+"joint_test_done": true
+},
+"C41": {
+"name": "S61 1-4 fast (2042.7, 1132.9)",
+"z": 9.1,
+"V_tess": 21.1,
+"mid_btjd": 2975.5179820733215,
+"mid_radec": [
+118.03246,
+6.88027
+],
+"rate_px_day": 10.8,
+"pa_deg": 301.4,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 4,
+"nearest_three": [
+{
+"name": "C/2023 U1 (Fuls)",
+"sep_arcmin": 92.3,
+"rate_px": 34.42,
+"pa": 263.6,
+"V": 19.1,
+"r": 6.8,
+"U": " ",
+"arc": "2023-01-14..2025-12-30",
+"like_motion": false
+},
+{
+"name": "2021 RK133",
+"sep_arcmin": 124.2,
+"rate_px": 23.51,
+"pa": 302.0,
+"V": 22.9,
+"r": 4.8,
+"U": "3",
+"arc": "119 days",
+"like_motion": false
+},
+{
+"name": "(612208) 2000 YH2",
+"sep_arcmin": 135.8,
+"rate_px": 4.68,
+"pa": 286.3,
+"V": 22.1,
+"r": 28.1,
+"U": "3",
+"arc": "2000-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [
+{
+"cls": "CROSS",
+"name": "(732) Tjilaki",
+"V": 14.1,
+"r": 2.5,
+"a": 2.46,
+"U": "0",
+"ref": "E2026-YB7",
+"arc": "1913-2026",
+"min_px": 1.16,
+"btjd": 2975.42,
+"days_within_3px": 0.1
+}
+],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 38,
+"joint_test_done": true
+},
+"C42": {
+"name": "S68 1-2 fast (1041.7, 1098.2)",
+"z": 8.9,
+"V_tess": 21.1,
+"mid_btjd": 3168.376355935956,
+"mid_radec": [
+338.76182,
+-36.0519
+],
+"rate_px_day": 12.37,
+"pa_deg": 236.1,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 30,
+"nearest_three": [
+{
+"name": "2024 RR207",
+"sep_arcmin": 25.1,
+"rate_px": 21.96,
+"pa": 253.1,
+"V": 22.0,
+"r": 5.0,
+"U": "3",
+"arc": "2019-2025",
+"like_motion": false
+},
+{
+"name": "(730800) 2012 TM211",
+"sep_arcmin": 28.2,
+"rate_px": 22.4,
+"pa": 253.2,
+"V": 20.5,
+"r": 4.6,
+"U": "0",
+"arc": "2007-2025",
+"like_motion": false
+},
+{
+"name": "2019 GV188",
+"sep_arcmin": 50.6,
+"rate_px": 22.23,
+"pa": 254.6,
+"V": 21.8,
+"r": 5.1,
+"U": "0",
+"arc": "2013-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 28,
+"joint_test_done": true
+},
+"C44": {
+"name": "S31 1-1 fast (1645.2, 1564.9)",
+"z": 8.8,
+"V_tess": 22.6,
+"mid_btjd": 2157.237926784529,
+"mid_radec": [
+43.62866,
+-5.45226
+],
+"rate_px_day": 17.5,
+"pa_deg": 241.9,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 15,
+"nearest_three": [
+{
+"name": "2014 SA404",
+"sep_arcmin": 5.0,
+"rate_px": 3.35,
+"pa": 252.6,
+"V": 24.2,
+"r": 40.4,
+"U": "4",
+"arc": "2014-2018",
+"like_motion": false
+},
+{
+"name": "(599895) 2011 AJ86",
+"sep_arcmin": 9.1,
+"rate_px": 20.94,
+"pa": 248.3,
+"V": 20.8,
+"r": 4.8,
+"U": "0",
+"arc": "2000-2026",
+"like_motion": false
+},
+{
+"name": "2013 RB98",
+"sep_arcmin": 60.0,
+"rate_px": 3.4,
+"pa": 250.9,
+"V": 22.7,
+"r": 40.5,
+"U": "4",
+"arc": "2013-2018",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 44,
+"joint_test_done": true
+},
+"C45": {
+"name": "S46 1-4 fast (1286.7, 1464.7)",
+"z": 8.7,
+"V_tess": 22.3,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+116.58341,
+13.74342
+],
+"rate_px_day": 14.74,
+"pa_deg": 267.8,
+"verdict": "nothing",
+"reason": "Link D015: curve 6 to 12 arcmin off",
+"orbits_within_3deg": 8,
+"nearest_three": [
+{
+"name": "2021 CK46",
+"sep_arcmin": 129.4,
+"rate_px": 2.66,
+"pa": 284.4,
+"V": 22.1,
+"r": 42.0,
+"U": "5",
+"arc": "2013-2026",
+"like_motion": false
+},
+{
+"name": "C/2019 K8 (ATLAS)",
+"sep_arcmin": 134.3,
+"rate_px": 22.04,
+"pa": 257.8,
+"V": 27.0,
+"r": 8.1,
+"U": " ",
+"arc": "2019-05-27..2020-05-19",
+"like_motion": false
+},
+{
+"name": "2007 HU45",
+"sep_arcmin": 140.9,
+"rate_px": 12.5,
+"pa": 277.3,
+"V": 24.8,
+"r": 7.4,
+"U": "1",
+"arc": "2006-2025",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "D015",
+"designation": "",
+"V": NaN,
+"r": 4.79,
+"a": 5.157,
+"src": "SkyDex sky-hunt-itf-links-2026-12",
+"anomaly_known": false,
+"shift_deg": 17.001,
+"allowed_deg": 180.0,
+"off_px": 13.9,
+"rate": 15.36,
+"pa": 271.5
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 24,
+"joint_test_done": true
+},
+"C46": {
+"name": "S18 1-2 fast (477.9, 1287.9)",
+"z": 8.7,
+"V_tess": 22.4,
+"mid_btjd": 1802.8544116861344,
+"mid_radec": [
+38.48947,
+39.06463
+],
+"rate_px_day": 18.29,
+"pa_deg": 260.7,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 4,
+"nearest_three": [
+{
+"name": "2013 PJ44",
+"sep_arcmin": 63.5,
+"rate_px": 10.47,
+"pa": 249.3,
+"V": 26.1,
+"r": 13.8,
+"U": "6",
+"arc": "32 days",
+"like_motion": false
+},
+{
+"name": "C/2012 F1 (Gibbs)",
+"sep_arcmin": 116.7,
+"rate_px": 10.26,
+"pa": 250.9,
+"V": 32.9,
+"r": 19.0,
+"U": " ",
+"arc": "2012-03-16..2012-04-25",
+"like_motion": false
+},
+{
+"name": "C/2013 US10 (Catalina)",
+"sep_arcmin": 121.0,
+"rate_px": 14.5,
+"pa": 247.1,
+"V": 21.0,
+"r": 13.4,
+"U": " ",
+"arc": "2013-08-14..2017-11-16",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "(661238) 2004 DA62",
+"sep_arcmin": 151.7,
+"rate_px": 16.97,
+"pa": 262.6,
+"V": 22.4,
+"r": 9.2,
+"U": "0",
+"arc": "1983-2025",
+"like_motion": true
+}
+],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 40,
+"joint_test_done": true
+},
+"C47": {
+"name": "S48 1-2 slow (629.7, 1664.7)",
+"z": 8.7,
+"V_tess": 22.7,
+"mid_btjd": 2621.968615073141,
+"mid_radec": [
+148.44897,
+34.61788
+],
+"rate_px_day": 3.82,
+"pa_deg": 291.0,
+"verdict": "nothing",
+"reason": "NSC0004: its curve misses the track by 2 to 3 arcmin (no place along the orbit is published). GCT0389 is over 50 deg away",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "(530955) 2011 YN79",
+"sep_arcmin": 119.7,
+"rate_px": 3.57,
+"pa": 294.0,
+"V": 22.1,
+"r": 39.4,
+"U": "1",
+"arc": "2010-2025",
+"like_motion": true
+},
+{
+"name": "C/2013 A1 (Siding Spring)",
+"sep_arcmin": 148.2,
+"rate_px": 9.41,
+"pa": 287.2,
+"V": 26.6,
+"r": 19.8,
+"U": " ",
+"arc": "2012-10-04..2016-04-17",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "(530955) 2011 YN79",
+"sep_arcmin": 119.7,
+"rate_px": 3.57,
+"pa": 294.0,
+"V": 22.1,
+"r": 39.4,
+"U": "1",
+"arc": "2010-2025",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "NSC0004",
+"designation": "",
+"V": 22.3,
+"r": 35.41,
+"a": 76.202,
+"src": "Giorgi Zenodo 25157200",
+"anomaly_known": false,
+"shift_deg": -5.805,
+"allowed_deg": 180.0,
+"off_px": 8.0,
+"rate": 3.84,
+"pa": 289.3
+},
+{
+"cls": "REPORTED",
+"name": "GCT0389",
+"designation": "",
+"V": 23.5,
+"r": 38.81,
+"a": 43.498,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": 8.95,
+"allowed_deg": 180.0,
+"off_px": 9.8,
+"rate": 3.69,
+"pa": 287.4
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 0,
+"joint_test_done": true
+},
+"C48": {
+"name": "S29 1-1 slow (984.0, 527.7)",
+"z": 8.6,
+"V_tess": 22.7,
+"mid_btjd": 2101.3421529182133,
+"mid_radec": [
+352.49671,
+-32.75182
+],
+"rate_px_day": 3.91,
+"pa_deg": 240.6,
+"verdict": "known: NSC0689 (F. Giorgi)",
+"reason": "Published orbit passes 12\" from the track at mid-sector and 4\" from the S2 1-1 peak (883.6, 863.8) z 7.3. Doubt: the list itself says that its detections miss its cadence rule",
+"orbits_within_3deg": 24,
+"nearest_three": [
+{
+"name": "(765909) 2014 CE35",
+"sep_arcmin": 49.4,
+"rate_px": 24.97,
+"pa": 228.5,
+"V": 21.5,
+"r": 5.4,
+"U": "0",
+"arc": "2013-2026",
+"like_motion": false
+},
+{
+"name": "2021 RS42",
+"sep_arcmin": 49.9,
+"rate_px": 22.97,
+"pa": 237.7,
+"V": 21.6,
+"r": 5.1,
+"U": "1",
+"arc": "2015-2025",
+"like_motion": false
+},
+{
+"name": "(589948) 2010 WK10",
+"sep_arcmin": 70.5,
+"rate_px": 22.6,
+"pa": 252.4,
+"V": 20.8,
+"r": 5.2,
+"U": "0",
+"arc": "2003-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2025 VR38",
+"sep_arcmin": 115.6,
+"rate_px": 4.42,
+"pa": 250.0,
+"V": 22.7,
+"r": 32.1,
+"U": "9",
+"arc": "11 days",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "NSC0689",
+"designation": "",
+"V": 22.6,
+"r": 36.22,
+"a": 59.423,
+"src": "Giorgi Zenodo 25157200",
+"anomaly_known": true,
+"shift_deg": -0.003,
+"allowed_deg": 2.0,
+"off_px": 0.9,
+"rate": 4.0,
+"pa": 240.0
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [
+{
+"src": "GIORGI",
+"name": "NSC0689",
+"info": "6.0 nights, r 22.49, note After the detection audit the kept detections do not meet th",
+"pre": 0.31,
+"years": -7.29,
+"arc_d": 2268.0,
+"chi2": 3.2,
+"dof": 18,
+"p": 1.0,
+"tess_chi2": 3.0,
+"other_rms_sig": 0.2,
+"a": 61.1,
+"e": 0.431,
+"i": 38.0,
+"r": 36.3
+}
+],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 40,
+"joint_test_done": true
+},
+"C49": {
+"name": "S60 1-1 slow (221.3, 665.3)",
+"z": 8.5,
+"V_tess": 22.5,
+"mid_btjd": 2949.7765366422063,
+"mid_radec": [
+125.28351,
+47.75107
+],
+"rate_px_day": 2.64,
+"pa_deg": 288.6,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 0,
+"nearest_three": [],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": 0,
+"n_joint_fits": 1,
+"joint_test_done": true
+},
+"C50": {
+"name": "S20 1-2 slow (435.5, 352.7)",
+"z": 8.5,
+"V_tess": 22.7,
+"mid_btjd": 1855.6994174999772,
+"mid_radec": [
+107.91208,
+50.68624
+],
+"rate_px_day": 3.17,
+"pa_deg": 277.2,
+"verdict": "nothing",
+"reason": "GCT0346 was more than 90 deg away at that time",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "2019 YJ6",
+"sep_arcmin": 79.4,
+"rate_px": 20.32,
+"pa": 255.1,
+"V": 21.6,
+"r": 3.0,
+"U": "3",
+"arc": "189 days",
+"like_motion": false
+},
+{
+"name": "2011 OR17",
+"sep_arcmin": 148.7,
+"rate_px": 8.82,
+"pa": 270.5,
+"V": 26.3,
+"r": 20.3,
+"U": "1",
+"arc": "2010-2012",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "GCT0346",
+"designation": "",
+"V": 22.2,
+"r": 38.12,
+"a": 40.738,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": 54.526,
+"allowed_deg": 180.0,
+"off_px": 2.5,
+"rate": 3.58,
+"pa": 276.4
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 1,
+"joint_test_done": true
+},
+"C51": {
+"name": "S46 1-4 fast (235.9, 1673.4)",
+"z": 8.3,
+"V_tess": 22.5,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+118.93513,
+19.5181
+],
+"rate_px_day": 17.36,
+"pa_deg": 288.1,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 9,
+"nearest_three": [
+{
+"name": "2021 DS15",
+"sep_arcmin": 30.4,
+"rate_px": 2.66,
+"pa": 281.9,
+"V": 22.3,
+"r": 42.9,
+"U": "4",
+"arc": "2005-2026",
+"like_motion": false
+},
+{
+"name": "2021 CL46",
+"sep_arcmin": 59.0,
+"rate_px": 2.6,
+"pa": 283.7,
+"V": 23.3,
+"r": 44.1,
+"U": "6",
+"arc": "2013-2024",
+"like_motion": false
+},
+{
+"name": "2024 AW15",
+"sep_arcmin": 68.2,
+"rate_px": 3.35,
+"pa": 283.5,
+"V": 22.5,
+"r": 31.8,
+"U": "3",
+"arc": "2006-2025",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 17,
+"joint_test_done": true
+},
+"C52": {
+"name": "S46 1-4 fast (1087.8, 1753.1)",
+"z": 8.3,
+"V_tess": 22.6,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+118.47821,
+14.55446
+],
+"rate_px_day": 14.5,
+"pa_deg": 255.3,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 5,
+"nearest_three": [
+{
+"name": "2021 CK46",
+"sep_arcmin": 38.4,
+"rate_px": 2.66,
+"pa": 284.4,
+"V": 22.1,
+"r": 42.0,
+"U": "5",
+"arc": "2013-2026",
+"like_motion": false
+},
+{
+"name": "2007 HU45",
+"sep_arcmin": 48.7,
+"rate_px": 12.5,
+"pa": 277.3,
+"V": 24.8,
+"r": 7.4,
+"U": "1",
+"arc": "2006-2025",
+"like_motion": false
+},
+{
+"name": "2016 AN278",
+"sep_arcmin": 134.1,
+"rate_px": 2.83,
+"pa": 278.7,
+"V": 22.6,
+"r": 37.1,
+"U": "3",
+"arc": "2013-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 0,
+"joint_test_done": true
+},
+"C53": {
+"name": "S32 1-4 slow (1985.8, 15.7)",
+"z": 8.3,
+"V_tess": 21.7,
+"mid_btjd": 2187.2399927640945,
+"mid_radec": [
+58.86881,
+14.13952
+],
+"rate_px_day": 1.87,
+"pa_deg": 254.6,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 29,
+"nearest_three": [
+{
+"name": "(666739) 2010 TS191",
+"sep_arcmin": 31.5,
+"rate_px": 4.68,
+"pa": 261.2,
+"V": 22.7,
+"r": 28.6,
+"U": "2",
+"arc": "2000-2023",
+"like_motion": false
+},
+{
+"name": "2015 VL165",
+"sep_arcmin": 47.1,
+"rate_px": 4.11,
+"pa": 255.7,
+"V": 23.1,
+"r": 33.2,
+"U": "3",
+"arc": "2014-2024",
+"like_motion": false
+},
+{
+"name": "2015 VB164",
+"sep_arcmin": 73.5,
+"rate_px": 3.33,
+"pa": 255.5,
+"V": 24.1,
+"r": 42.2,
+"U": "4",
+"arc": "2015-2017",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 41,
+"joint_test_done": true
+},
+"C54": {
+"name": "S6 1-2 slow (1123.2, 1110.9)",
+"z": 8.2,
+"V_tess": 22.5,
+"mid_btjd": 1479.1670887951045,
+"mid_radec": [
+99.50481,
+-0.46921
+],
+"rate_px_day": 2.96,
+"pa_deg": 269.7,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 10,
+"nearest_three": [
+{
+"name": "C/2001 K6 (SOHO)",
+"sep_arcmin": 32.9,
+"rate_px": 4.59,
+"pa": 271.5,
+"V": NaN,
+"r": 37.9,
+"U": " ",
+"arc": "2001-05-23..2001-05-23",
+"like_motion": false
+},
+{
+"name": "C/2002 X13 (SOHO)",
+"sep_arcmin": 70.6,
+"rate_px": 4.88,
+"pa": 271.7,
+"V": NaN,
+"r": 35.8,
+"U": " ",
+"arc": "2002-12-03..2002-12-03",
+"like_motion": false
+},
+{
+"name": "C/2013 K1 (Christensen)",
+"sep_arcmin": 97.4,
+"rate_px": 10.27,
+"pa": 274.8,
+"V": 35.3,
+"r": 16.4,
+"U": " ",
+"arc": "2013-05-18..2013-07-07",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "C/2007 X3 (SOHO)",
+"V": NaN,
+"r": 52.6,
+"a": -64000.0,
+"U": " ",
+"ref": "JPL",
+"arc": "2007-12-04..2007-12-04",
+"shift_deg": -2.256,
+"allowed_deg": 30.0,
+"off_px": 56.3,
+"rate": 3.28,
+"pa": 271.3
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 3,
+"joint_test_done": true
+},
+"C55": {
+"name": "S38 1-1 slow (1887.8, 1399.4)",
+"z": 8.2,
+"V_tess": 22.6,
+"mid_btjd": 2347.206687202336,
+"mid_radec": [
+220.55885,
+-38.99552
+],
+"rate_px_day": 5.07,
+"pa_deg": 287.1,
+"verdict": "nothing",
+"reason": "2025 JK12 and 2026 HX20: no joint orbit (chi2 561 and more)",
+"orbits_within_3deg": 15,
+"nearest_three": [
+{
+"name": "2015 XF510",
+"sep_arcmin": 71.2,
+"rate_px": 26.06,
+"pa": 304.2,
+"V": 21.6,
+"r": 5.2,
+"U": "0",
+"arc": "2015-2026",
+"like_motion": false
+},
+{
+"name": "(886183) 2020 FG12",
+"sep_arcmin": 88.5,
+"rate_px": 25.22,
+"pa": 277.5,
+"V": 21.6,
+"r": 5.3,
+"U": "0",
+"arc": "2000-2026",
+"like_motion": false
+},
+{
+"name": "(872226) 2018 BL49",
+"sep_arcmin": 99.9,
+"rate_px": 24.28,
+"pa": 295.4,
+"V": 21.5,
+"r": 5.1,
+"U": "0",
+"arc": "2012-2025",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2025 JK12",
+"V": 23.8,
+"r": 36.37,
+"a": 42.93,
+"U": "9",
+"ref": "E2026-TC5",
+"arc": "29 days",
+"shift_deg": 2.651,
+"allowed_deg": 30.0,
+"off_px": 30.0,
+"rate": 4.1,
+"pa": 291.8
+},
+{
+"cls": "WEAK",
+"name": "2026 HX20",
+"V": 23.6,
+"r": 34.26,
+"a": 41.98,
+"U": "9",
+"ref": "E2026-U78",
+"arc": "29 days",
+"shift_deg": 18.047,
+"allowed_deg": 30.0,
+"off_px": 31.9,
+"rate": 4.32,
+"pa": 292.2
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 55,
+"joint_test_done": true
+},
+"C56": {
+"name": "S3 1-1 slow (1311.0, 1565.8)",
+"z": 8.2,
+"V_tess": 22.7,
+"mid_btjd": 1395.7139778474666,
+"mid_radec": [
+13.98174,
+-16.95551
+],
+"rate_px_day": 3.68,
+"pa_deg": 241.8,
+"verdict": "nothing",
+"reason": "2026 GJ131 = GCT0128 was far away on its orbit. With the two ground nights: nearest catalogue orbit 3.1 arcmin (an asteroid at 2.7 au), no tracklet, no joint orbit",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "2014 QQ562",
+"sep_arcmin": 149.9,
+"rate_px": 4.1,
+"pa": 248.1,
+"V": 23.5,
+"r": 33.7,
+"U": "3",
+"arc": "2014-2018",
+"like_motion": true
+},
+{
+"name": "2016 RN82",
+"sep_arcmin": 173.5,
+"rate_px": 4.08,
+"pa": 242.6,
+"V": 23.2,
+"r": 33.1,
+"U": "3",
+"arc": "2016-2024",
+"like_motion": true
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2014 QQ562",
+"sep_arcmin": 149.9,
+"rate_px": 4.1,
+"pa": 248.1,
+"V": 23.5,
+"r": 33.7,
+"U": "3",
+"arc": "2014-2018",
+"like_motion": true
+},
+{
+"name": "2016 RN82",
+"sep_arcmin": 173.5,
+"rate_px": 4.08,
+"pa": 242.6,
+"V": 23.2,
+"r": 33.1,
+"U": "3",
+"arc": "2016-2024",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "2026 GJ131",
+"designation": "2026 GJ131",
+"V": 23.1,
+"r": 44.35,
+"a": 41.399,
+"src": "SkyDex archival-tnos-matched-to-rubin-designations",
+"anomaly_known": false,
+"shift_deg": 156.68,
+"allowed_deg": 180.0,
+"off_px": 10.8,
+"rate": 3.34,
+"pa": 243.0
+},
+{
+"cls": "REPORTED",
+"name": "GCT0128",
+"designation": "2026 GJ131",
+"V": 23.2,
+"r": 44.35,
+"a": 41.399,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": 156.679,
+"allowed_deg": 180.0,
+"off_px": 10.8,
+"rate": 3.34,
+"pa": 243.0
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 20,
+"joint_test_done": true
+},
+"C57": {
+"name": "S2 1-2 fast (1068.8, 1588.0)",
+"z": 8.2,
+"V_tess": 22.9,
+"mid_btjd": 1367.8181982085152,
+"mid_radec": [
+359.86652,
+-22.86337
+],
+"rate_px_day": 6.9,
+"pa_deg": 240.9,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 1,
+"nearest_three": [
+{
+"name": "C/2022 R3 (Leonard)",
+"sep_arcmin": 130.3,
+"rate_px": 12.45,
+"pa": 252.1,
+"V": 22.4,
+"r": 12.2,
+"U": " ",
+"arc": "2022-09-15..2025-03-20",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 9,
+"joint_test_done": true
+},
+"C59": {
+"name": "S86 1-3 fast (191.7, 1421.2)",
+"z": 8.1,
+"V_tess": 21.9,
+"mid_btjd": 3649.546519432229,
+"mid_radec": [
+55.3646,
+35.12463
+],
+"rate_px_day": 17.32,
+"pa_deg": 266.5,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 6,
+"nearest_three": [
+{
+"name": "2019 KN19",
+"sep_arcmin": 71.3,
+"rate_px": 13.03,
+"pa": 252.1,
+"V": 24.3,
+"r": 11.0,
+"U": "1",
+"arc": "2018-2021",
+"like_motion": false
+},
+{
+"name": "(863637) 2014 UH192",
+"sep_arcmin": 84.5,
+"rate_px": 3.87,
+"pa": 254.5,
+"V": 22.2,
+"r": 35.7,
+"U": "2",
+"arc": "2009-2025",
+"like_motion": false
+},
+{
+"name": "(762870) 2011 RS",
+"sep_arcmin": 85.7,
+"rate_px": 5.7,
+"pa": 251.2,
+"V": 22.1,
+"r": 22.4,
+"U": "3",
+"arc": "2003-2025",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [
+{
+"cls": "CROSS",
+"name": "(30594) 2001 QD30",
+"V": 16.5,
+"r": 2.68,
+"a": 3.18,
+"U": "0",
+"ref": "E2026-XK5",
+"arc": "1990-2026",
+"min_px": 0.85,
+"btjd": 3660.6,
+"days_within_3px": 0.4
+}
+],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 19,
+"joint_test_done": true
+},
+"C61": {
+"name": "S6 1-1 fast (661.3, 1824.6)",
+"z": 8.1,
+"V_tess": 22.6,
+"mid_btjd": 1479.1670512319074,
+"mid_radec": [
+84.31842,
+3.9119
+],
+"rate_px_day": 9.13,
+"pa_deg": 263.7,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 5,
+"nearest_three": [
+{
+"name": "P/2013 P1 (PANSTARRS)",
+"sep_arcmin": 49.5,
+"rate_px": 13.5,
+"pa": 273.5,
+"V": 24.3,
+"r": 10.8,
+"U": " ",
+"arc": "2013-07-28..2013-11-05",
+"like_motion": false
+},
+{
+"name": "(523761) 2014 WU509",
+"sep_arcmin": 76.6,
+"rate_px": 3.6,
+"pa": 270.5,
+"V": 22.2,
+"r": 40.8,
+"U": "2",
+"arc": "2010-2024",
+"like_motion": false
+},
+{
+"name": "2012 XW159",
+"sep_arcmin": 92.7,
+"rate_px": 4.5,
+"pa": 274.1,
+"V": 22.5,
+"r": 31.7,
+"U": "3",
+"arc": "2012-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 76,
+"joint_test_done": true
+},
+"C62": {
+"name": "S46 1-4 fast (659.1, 1734.0)",
+"z": 8.1,
+"V_tess": 22.6,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+118.82874,
+17.01666
+],
+"rate_px_day": 17.88,
+"pa_deg": 292.2,
+"verdict": "nothing",
+"reason": "2014 HK537 crosses, up to 162 px away at the end",
+"orbits_within_3deg": 7,
+"nearest_three": [
+{
+"name": "(717021) 2016 ND21",
+"sep_arcmin": 34.1,
+"rate_px": 12.18,
+"pa": 270.7,
+"V": 21.9,
+"r": 8.8,
+"U": "0",
+"arc": "2014-2022",
+"like_motion": false
+},
+{
+"name": "2015 MC215",
+"sep_arcmin": 72.8,
+"rate_px": 10.82,
+"pa": 277.1,
+"V": 26.0,
+"r": 10.5,
+"U": "5",
+"arc": "139 days",
+"like_motion": false
+},
+{
+"name": "2015 VV1",
+"sep_arcmin": 102.2,
+"rate_px": 6.67,
+"pa": 287.2,
+"V": 23.9,
+"r": 15.3,
+"U": "1",
+"arc": "2011-2018",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "NEAR",
+"name": "2014 HK537",
+"V": 22.3,
+"r": 2.38,
+"a": 2.74,
+"U": "1",
+"ref": "E2026-T09",
+"arc": "2007-2025",
+"sep_px": [
+32.09,
+25.68,
+14.56,
+65.72,
+162.41
+],
+"rate": 19.36,
+"pa": 295.6
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 5,
+"joint_test_done": true
+},
+"C63": {
+"name": "S29 1-1 slow (1953.9, 1553.9)",
+"z": 8.0,
+"V_tess": 22.8,
+"mid_btjd": 2101.3421529182133,
+"mid_radec": [
+355.54544,
+-25.13562
+],
+"rate_px_day": 3.92,
+"pa_deg": 244.0,
+"verdict": "nothing",
+"reason": "2025 VL47: no joint orbit (chi2 5992)",
+"orbits_within_3deg": 34,
+"nearest_three": [
+{
+"name": "(5283) Pyrrhus",
+"sep_arcmin": 32.2,
+"rate_px": 23.26,
+"pa": 244.5,
+"V": 16.7,
+"r": 5.0,
+"U": "0",
+"arc": "1951-2026",
+"like_motion": false
+},
+{
+"name": "(190669) 2000 YJ117",
+"sep_arcmin": 44.6,
+"rate_px": 23.49,
+"pa": 233.7,
+"V": 19.4,
+"r": 5.3,
+"U": "0",
+"arc": "2000-2026",
+"like_motion": false
+},
+{
+"name": "(551262) 2013 AE68",
+"sep_arcmin": 47.7,
+"rate_px": 23.14,
+"pa": 237.1,
+"V": 21.4,
+"r": 5.3,
+"U": "0",
+"arc": "2000-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2010 RM45",
+"sep_arcmin": 175.7,
+"rate_px": 3.6,
+"pa": 243.1,
+"V": 22.1,
+"r": 40.3,
+"U": "4",
+"arc": "2010-2026",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2025 VL47",
+"V": 23.3,
+"r": 33.69,
+"a": 65.25,
+"U": "9",
+"ref": "E2026-Y46",
+"arc": "12 days",
+"shift_deg": 10.905,
+"allowed_deg": 30.0,
+"off_px": 16.9,
+"rate": 4.32,
+"pa": 248.6
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 6,
+"joint_test_done": true
+},
+"C64": {
+"name": "S46 1-4 fast (899.0, 1875.2)",
+"z": 8.0,
+"V_tess": 22.5,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+119.40729,
+15.49115
+],
+"rate_px_day": 15.73,
+"pa_deg": 274.9,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 6,
+"nearest_three": [
+{
+"name": "2021 CK46",
+"sep_arcmin": 69.1,
+"rate_px": 2.66,
+"pa": 284.4,
+"V": 22.1,
+"r": 42.0,
+"U": "5",
+"arc": "2013-2026",
+"like_motion": false
+},
+{
+"name": "2015 VV1",
+"sep_arcmin": 73.0,
+"rate_px": 6.67,
+"pa": 287.2,
+"V": 23.9,
+"r": 15.3,
+"U": "1",
+"arc": "2011-2018",
+"like_motion": false
+},
+{
+"name": "2007 HU45",
+"sep_arcmin": 97.4,
+"rate_px": 12.5,
+"pa": 277.3,
+"V": 24.8,
+"r": 7.4,
+"U": "1",
+"arc": "2006-2025",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 48,
+"joint_test_done": true
+},
+"C65": {
+"name": "S46 1-4 fast (380.9, 1682.8)",
+"z": 8.0,
+"V_tess": 22.6,
+"mid_btjd": 2565.366014265309,
+"mid_radec": [
+118.82879,
+18.67133
+],
+"rate_px_day": 13.67,
+"pa_deg": 287.1,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 8,
+"nearest_three": [
+{
+"name": "2021 CL46",
+"sep_arcmin": 56.0,
+"rate_px": 2.6,
+"pa": 283.7,
+"V": 23.3,
+"r": 44.1,
+"U": "6",
+"arc": "2013-2024",
+"like_motion": false
+},
+{
+"name": "2024 AW15",
+"sep_arcmin": 62.1,
+"rate_px": 3.35,
+"pa": 283.5,
+"V": 22.5,
+"r": 31.8,
+"U": "3",
+"arc": "2006-2025",
+"like_motion": false
+},
+{
+"name": "(717021) 2016 ND21",
+"sep_arcmin": 65.1,
+"rate_px": 12.18,
+"pa": 270.7,
+"V": 21.9,
+"r": 8.8,
+"U": "0",
+"arc": "2014-2022",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 9,
+"joint_test_done": true
+},
+"C66": {
+"name": "S4 1-2 fast (252.4, 2003.2)",
+"z": 8.0,
+"V_tess": 22.7,
+"mid_btjd": 1423.8806303718288,
+"mid_radec": [
+43.67423,
+-2.73114
+],
+"rate_px_day": 15.15,
+"pa_deg": 232.6,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 31,
+"nearest_three": [
+{
+"name": "C/2025 A4 (PANSTARRS)",
+"sep_arcmin": 12.5,
+"rate_px": 12.37,
+"pa": 255.7,
+"V": 25.5,
+"r": 12.0,
+"U": " ",
+"arc": "2024-12-21..2025-06-17",
+"like_motion": false
+},
+{
+"name": "2020 VJ45",
+"sep_arcmin": 21.5,
+"rate_px": 6.27,
+"pa": 251.4,
+"V": 25.1,
+"r": 21.3,
+"U": "4",
+"arc": "2020-2022",
+"like_motion": false
+},
+{
+"name": "2013 RF157",
+"sep_arcmin": 21.8,
+"rate_px": 3.82,
+"pa": 251.6,
+"V": 24.0,
+"r": 36.3,
+"U": "4",
+"arc": "2013-2018",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [
+{
+"cls": "CROSS",
+"name": "(20320) Eloypena",
+"V": 16.8,
+"r": 2.55,
+"a": 2.77,
+"U": "0",
+"ref": "E2026-TO2",
+"arc": "1976-2026",
+"min_px": 0.07,
+"btjd": 1415.24,
+"days_within_3px": 0.3
+}
+],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 36,
+"joint_test_done": true
+},
+"C67": {
+"name": "S21 1-1 fast (781.8, 287.3)",
+"z": 8.0,
+"V_tess": 22.6,
+"mid_btjd": 1884.1095607950426,
+"mid_radec": [
+157.52199,
+39.90604
+],
+"rate_px_day": 15.27,
+"pa_deg": 321.8,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 2,
+"nearest_three": [
+{
+"name": "C/2013 A1 (Siding Spring)",
+"sep_arcmin": 129.6,
+"rate_px": 11.72,
+"pa": 291.8,
+"V": 25.1,
+"r": 15.8,
+"U": " ",
+"arc": "2012-10-04..2016-04-17",
+"like_motion": false
+},
+{
+"name": "C/2016 KA (Catalina)",
+"sep_arcmin": 162.1,
+"rate_px": 17.31,
+"pa": 281.7,
+"V": 25.2,
+"r": 11.3,
+"U": " ",
+"arc": "2016-05-16..2017-04-03",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 13,
+"joint_test_done": true
+},
+"C68": {
+"name": "S64 2-4 fast (83.3, 67.9)",
+"z": 18.8,
+"V_tess": 21.6,
+"mid_btjd": 3054.5811292413364,
+"mid_radec": [
+193.53467,
+-40.651
+],
+"rate_px_day": 17.43,
+"pa_deg": 274.2,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 5,
+"nearest_three": [
+{
+"name": "2026 DZ93",
+"sep_arcmin": 66.6,
+"rate_px": 5.09,
+"pa": 291.7,
+"V": 23.4,
+"r": 31.0,
+"U": "6",
+"arc": "91 days",
+"like_motion": false
+},
+{
+"name": "2015 PP187",
+"sep_arcmin": 99.4,
+"rate_px": 12.83,
+"pa": 295.6,
+"V": 28.4,
+"r": 12.9,
+"U": "9",
+"arc": "2 days",
+"like_motion": false
+},
+{
+"name": "2026 GS22",
+"sep_arcmin": 157.0,
+"rate_px": 3.88,
+"pa": 296.6,
+"V": 23.5,
+"r": 39.4,
+"U": "8",
+"arc": "65 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 4,
+"joint_test_done": true
+},
+"C69": {
+"name": "S44 1-3 slow (524.8, 1282.4)",
+"z": 14.7,
+"V_tess": 21.9,
+"mid_btjd": 2512.339757728564,
+"mid_radec": [
+43.38747,
+26.61643
+],
+"rate_px_day": 4.53,
+"pa_deg": 252.9,
+"verdict": "known: GCT0044 = 2026 WM7 (J. Jongma, G. Cerati)",
+"reason": "Orbit from 10 published places (2014 to 2018) passes within 4\" of all track points and 4\" from the S18 1-3 peak (630.5, 922.5) z 7.0",
+"orbits_within_3deg": 127,
+"nearest_three": [
+{
+"name": "2026 EH29",
+"sep_arcmin": 8.6,
+"rate_px": 18.56,
+"pa": 255.4,
+"V": 21.9,
+"r": 5.5,
+"U": "7",
+"arc": "14 days",
+"like_motion": false
+},
+{
+"name": "(196440) 2003 HQ35",
+"sep_arcmin": 13.1,
+"rate_px": 21.39,
+"pa": 275.4,
+"V": 19.8,
+"r": 5.2,
+"U": "0",
+"arc": "2001-2026",
+"like_motion": false
+},
+{
+"name": "2019 QS121",
+"sep_arcmin": 30.4,
+"rate_px": 19.47,
+"pa": 263.0,
+"V": 22.6,
+"r": 5.0,
+"U": "5",
+"arc": "2014-2019",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2015 TQ408",
+"sep_arcmin": 61.8,
+"rate_px": 4.11,
+"pa": 260.8,
+"V": 23.0,
+"r": 30.9,
+"U": "3",
+"arc": "2002-2021",
+"like_motion": true
+},
+{
+"name": "2002 PQ152",
+"sep_arcmin": 126.5,
+"rate_px": 5.18,
+"pa": 257.6,
+"V": 23.1,
+"r": 24.5,
+"U": "3",
+"arc": "2001-2017",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "GCT0044",
+"designation": "2026 WM7 (also found independently by J. Jongma)",
+"V": 21.4,
+"r": 29.19,
+"a": 30.034,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": -69.613,
+"allowed_deg": 180.0,
+"off_px": 1.1,
+"rate": 4.39,
+"pa": 253.6
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [
+{
+"src": "MPC",
+"name": "2026 WM7",
+"info": "arc 8 d H 7.31",
+"pre": 0.28,
+"years": 5.09,
+"arc_d": 8.0,
+"chi2": 0.3,
+"dof": 18,
+"p": 1.0,
+"tess_chi2": 0.3,
+"other_rms_sig": 0.06,
+"a": 30.0,
+"e": 0.055,
+"i": 20.4,
+"r": 29.2
+},
+{
+"src": "GCT",
+"name": "GCT0044",
+"info": "OrbitSift",
+"pre": 0.51,
+"years": -7.2,
+"arc_d": 1541.8,
+"chi2": 0.4,
+"dof": 24,
+"p": 1.0,
+"tess_chi2": 0.3,
+"other_rms_sig": 0.04,
+"a": 30.1,
+"e": 0.064,
+"i": 20.4,
+"r": 29.2
+}
+],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 6,
+"joint_test_done": true
+},
+"C70": {
+"name": "S95 1-2 fast (145.2, 1176.6)",
+"z": 11.9,
+"V_tess": 22.2,
+"mid_btjd": 3894.9516592576333,
+"mid_radec": [
+328.67356,
+-39.26994
+],
+"rate_px_day": 14.37,
+"pa_deg": 234.7,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 3,
+"nearest_three": [
+{
+"name": "C/2025 L2 (MAPS)",
+"sep_arcmin": 105.0,
+"rate_px": 91.84,
+"pa": 206.1,
+"V": 18.0,
+"r": 3.1,
+"U": " ",
+"arc": "2025-06-02..2026-06-02",
+"like_motion": false
+},
+{
+"name": "C/1979 M1 (Bradfield)",
+"sep_arcmin": 169.4,
+"rate_px": 2.24,
+"pa": 247.6,
+"V": 89.7,
+"r": 71.7,
+"U": " ",
+"arc": "1979-06-25..1979-09-24",
+"like_motion": false
+},
+{
+"name": "2013 SQ102",
+"sep_arcmin": 179.7,
+"rate_px": 3.09,
+"pa": 247.2,
+"V": 22.5,
+"r": 42.2,
+"U": "6",
+"arc": "2013-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 10,
+"joint_test_done": true
+},
+"C71": {
+"name": "S27 1-1 slow (1582.4, 2040.4)",
+"z": 11.0,
+"V_tess": 22.4,
+"mid_btjd": 2048.484165044089,
+"mid_radec": [
+297.73883,
+-39.65226
+],
+"rate_px_day": 4.86,
+"pa_deg": 255.4,
+"verdict": "nothing",
+"reason": "GCT0112 was far away on its orbit",
+"orbits_within_3deg": 0,
+"nearest_three": [],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "GCT0112",
+"designation": "",
+"V": 22.9,
+"r": 36.74,
+"a": 41.816,
+"src": "SkyDex gct-archive-407-tnos",
+"anomaly_known": false,
+"shift_deg": 17.121,
+"allowed_deg": 180.0,
+"off_px": 3.0,
+"rate": 4.11,
+"pa": 257.3
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 45,
+"joint_test_done": true
+},
+"C72": {
+"name": "S44 1-3 fast (1960.6, 244.5)",
+"z": 11.0,
+"V_tess": 21.9,
+"mid_btjd": 2512.3248546454884,
+"mid_radec": [
+40.07799,
+16.90735
+],
+"rate_px_day": 6.71,
+"pa_deg": 251.9,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 227,
+"nearest_three": [
+{
+"name": "2006 QP180",
+"sep_arcmin": 9.4,
+"rate_px": 4.72,
+"pa": 252.7,
+"V": 25.0,
+"r": 28.9,
+"U": "3",
+"arc": "2002-2015",
+"like_motion": false
+},
+{
+"name": "(436061) 2009 RR64",
+"sep_arcmin": 10.6,
+"rate_px": 21.27,
+"pa": 262.4,
+"V": 21.2,
+"r": 4.8,
+"U": "0",
+"arc": "2002-2026",
+"like_motion": false
+},
+{
+"name": "(228102) 2008 SY172",
+"sep_arcmin": 11.8,
+"rate_px": 23.73,
+"pa": 233.2,
+"V": 19.2,
+"r": 5.0,
+"U": "0",
+"arc": "1998-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 62,
+"joint_test_done": true
+},
+"C73": {
+"name": "S32 1-1 fast (678.6, 1219.7)",
+"z": 10.5,
+"V_tess": 22.4,
+"mid_btjd": 2187.2396179803054,
+"mid_radec": [
+64.54669,
+-1.87696
+],
+"rate_px_day": 16.81,
+"pa_deg": 272.8,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 5,
+"nearest_three": [
+{
+"name": "(527604) 2007 VL305",
+"sep_arcmin": 74.2,
+"rate_px": 4.81,
+"pa": 260.3,
+"V": 23.0,
+"r": 28.2,
+"U": "3",
+"arc": "2005-2023",
+"like_motion": false
+},
+{
+"name": "391P/Kowalski",
+"sep_arcmin": 93.6,
+"rate_px": 23.38,
+"pa": 275.0,
+"V": 19.7,
+"r": 4.8,
+"U": " ",
+"arc": "2005-05-10..2026-08-08",
+"like_motion": false
+},
+{
+"name": "C/2005 P3 (SWAN)",
+"sep_arcmin": 121.7,
+"rate_px": 5.38,
+"pa": 261.2,
+"V": 35.0,
+"r": 31.2,
+"U": " ",
+"arc": "2005-08-24..2005-10-26",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 11,
+"joint_test_done": true
+},
+"C74": {
+"name": "S37 1-1 fast (1868.8, 962.3)",
+"z": 10.1,
+"V_tess": 22.5,
+"mid_btjd": 2319.9393317565023,
+"mid_radec": [
+191.54555,
+-31.87487
+],
+"rate_px_day": 9.57,
+"pa_deg": 293.7,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 9,
+"nearest_three": [
+{
+"name": "2026 HG21",
+"sep_arcmin": 19.7,
+"rate_px": 3.8,
+"pa": 302.5,
+"V": 23.9,
+"r": 37.3,
+"U": "7",
+"arc": "48 days",
+"like_motion": false
+},
+{
+"name": "2026 GV26",
+"sep_arcmin": 61.8,
+"rate_px": 4.16,
+"pa": 293.5,
+"V": 22.6,
+"r": 35.7,
+"U": "7",
+"arc": "63 days",
+"like_motion": false
+},
+{
+"name": "2026 HB21",
+"sep_arcmin": 88.6,
+"rate_px": 3.64,
+"pa": 295.4,
+"V": 23.8,
+"r": 41.7,
+"U": "8",
+"arc": "48 days",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 81,
+"joint_test_done": true
+},
+"C75": {
+"name": "S95 1-2 fast (1518.5, 1556.9)",
+"z": 9.9,
+"V_tess": 22.5,
+"mid_btjd": 3894.9516592576333,
+"mid_radec": [
+336.35602,
+-33.80078
+],
+"rate_px_day": 10.96,
+"pa_deg": 234.3,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 7,
+"nearest_three": [
+{
+"name": "2014 SS403",
+"sep_arcmin": 25.6,
+"rate_px": 3.31,
+"pa": 244.5,
+"V": 23.5,
+"r": 39.3,
+"U": "6",
+"arc": "2014-2017",
+"like_motion": false
+},
+{
+"name": "C/2021 A10 (NEOWISE)",
+"sep_arcmin": 33.6,
+"rate_px": 13.73,
+"pa": 241.3,
+"V": 30.2,
+"r": 13.7,
+"U": " ",
+"arc": "2020-12-26..2021-02-20",
+"like_motion": false
+},
+{
+"name": "2014 PE88",
+"sep_arcmin": 50.7,
+"rate_px": 3.46,
+"pa": 241.3,
+"V": 22.9,
+"r": 37.5,
+"U": "3",
+"arc": "2014-2021",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 27,
+"joint_test_done": true
+},
+"C76": {
+"name": "S69 1-4 slow (588.3, 2001.5)",
+"z": 8.4,
+"V_tess": 22.5,
+"mid_btjd": 3196.285746283741,
+"mid_radec": [
+350.06992,
+-24.94226
+],
+"rate_px_day": 4.89,
+"pa_deg": 246.7,
+"verdict": "nothing",
+"reason": "2025 VE39 rejected: 45 arcmin from the ground places, joint chi2 9284. With the four ground nights nothing else fits either",
+"orbits_within_3deg": 47,
+"nearest_three": [
+{
+"name": "(802132) 2015 BT53",
+"sep_arcmin": 21.5,
+"rate_px": 24.33,
+"pa": 237.0,
+"V": 21.3,
+"r": 4.9,
+"U": "0",
+"arc": "2015-2026",
+"like_motion": false
+},
+{
+"name": "2019 GP198",
+"sep_arcmin": 27.3,
+"rate_px": 22.42,
+"pa": 252.2,
+"V": 21.9,
+"r": 5.3,
+"U": "0",
+"arc": "2014-2026",
+"like_motion": false
+},
+{
+"name": "(727343) 2010 GX42",
+"sep_arcmin": 40.6,
+"rate_px": 26.23,
+"pa": 265.7,
+"V": 20.3,
+"r": 4.7,
+"U": "0",
+"arc": "2010-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2025 VE39",
+"sep_arcmin": 51.7,
+"rate_px": 4.54,
+"pa": 247.6,
+"V": 23.0,
+"r": 31.4,
+"U": "9",
+"arc": "8 days",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2025 VE39",
+"V": 23.0,
+"r": 31.39,
+"a": 34.41,
+"U": "9",
+"ref": "E2026-OA4",
+"arc": "8 days",
+"shift_deg": -0.835,
+"allowed_deg": 30.0,
+"off_px": 1.2,
+"rate": 4.54,
+"pa": 248.0
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 0,
+"joint_test_done": false
+},
+"C77": {
+"name": "S32 1-2 slow (365.0, 1019.4)",
+"z": 8.2,
+"V_tess": 21.5,
+"mid_btjd": 2187.239641694077,
+"mid_radec": [
+75.3373,
+-1.65524
+],
+"rate_px_day": 1.46,
+"pa_deg": 258.3,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 3,
+"nearest_three": [
+{
+"name": "C/2007 M5 (SOHO)",
+"sep_arcmin": 98.7,
+"rate_px": 5.33,
+"pa": 263.2,
+"V": NaN,
+"r": 31.8,
+"U": " ",
+"arc": "2007-06-25..2007-06-25",
+"like_motion": false
+},
+{
+"name": "C/2014 C2 (STEREO)",
+"sep_arcmin": 143.9,
+"rate_px": 9.11,
+"pa": 261.3,
+"V": 32.8,
+"r": 19.7,
+"U": " ",
+"arc": "2014-01-31..2014-03-30",
+"like_motion": false
+},
+{
+"name": "C/1996 N1 (Brewington)",
+"sep_arcmin": 151.5,
+"rate_px": 3.56,
+"pa": 261.8,
+"V": 47.6,
+"r": 46.2,
+"U": " ",
+"arc": "1996-07-04..1996-11-03",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 0,
+"joint_test_done": false
+},
+"C78": {
+"name": "S71 2-4 slow (2020.5, 1025.0)",
+"z": 8.1,
+"V_tess": 22.5,
+"mid_btjd": 3246.9646363159104,
+"mid_radec": [
+60.43388,
+7.95397
+],
+"rate_px_day": 5.05,
+"pa_deg": 245.4,
+"verdict": "nothing",
+"reason": "",
+"orbits_within_3deg": 15,
+"nearest_three": [
+{
+"name": "(90377) Sedna",
+"sep_arcmin": 27.1,
+"rate_px": 1.49,
+"pa": 254.2,
+"V": 20.8,
+"r": 83.6,
+"U": "5",
+"arc": "1990-2026",
+"like_motion": false
+},
+{
+"name": "2014 WM509",
+"sep_arcmin": 35.4,
+"rate_px": 3.27,
+"pa": 258.7,
+"V": 22.5,
+"r": 37.3,
+"U": "3",
+"arc": "2014-2023",
+"like_motion": false
+},
+{
+"name": "2014 WC536",
+"sep_arcmin": 64.3,
+"rate_px": 3.44,
+"pa": 259.0,
+"V": 22.9,
+"r": 35.5,
+"U": "3",
+"arc": "2011-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 1,
+"joint_test_done": false
+},
+"C79": {
+"name": "S67 1-4 slow (625.8, 1801.7)",
+"z": 10.7,
+"V_tess": 22.2,
+"mid_btjd": 3140.5379539555056,
+"mid_radec": [
+292.95424,
+-39.76237
+],
+"rate_px_day": 3.78,
+"pa_deg": 266.0,
+"verdict": "nothing",
+"reason": "2025 MZ395: no joint orbit",
+"orbits_within_3deg": 4,
+"nearest_three": [
+{
+"name": "2015 XR483",
+"sep_arcmin": 47.1,
+"rate_px": 25.49,
+"pa": 244.7,
+"V": 21.5,
+"r": 5.1,
+"U": "1",
+"arc": "2015-2026",
+"like_motion": false
+},
+{
+"name": "(885042) 2018 BU128",
+"sep_arcmin": 82.6,
+"rate_px": 26.3,
+"pa": 279.9,
+"V": 21.5,
+"r": 5.0,
+"U": "0",
+"arc": "2013-2026",
+"like_motion": false
+},
+{
+"name": "2018 BM65",
+"sep_arcmin": 178.0,
+"rate_px": 25.44,
+"pa": 279.7,
+"V": 22.2,
+"r": 5.1,
+"U": "0",
+"arc": "2000-2025",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [
+{
+"name": "2025 LK15",
+"sep_arcmin": 179.9,
+"rate_px": 3.61,
+"pa": 265.7,
+"V": 20.7,
+"r": 40.5,
+"U": "7",
+"arc": "2025-2026",
+"like_motion": true
+}
+],
+"shifted_or_reported": [
+{
+"cls": "WEAK",
+"name": "2025 MZ395",
+"V": 22.7,
+"r": 35.99,
+"a": 41.14,
+"U": "8",
+"ref": "E2026-TG8",
+"arc": "38 days",
+"shift_deg": -24.992,
+"allowed_deg": 30.0,
+"off_px": 6.2,
+"rate": 4.02,
+"pa": 264.9
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 0,
+"joint_test_done": false
+},
+"C80": {
+"name": "S67 1-4 slow (389.7, 1461.2)",
+"z": 9.0,
+"V_tess": 22.2,
+"mid_btjd": 3140.5379539555056,
+"mid_radec": [
+294.28278,
+-37.56594
+],
+"rate_px_day": 4.45,
+"pa_deg": 261.0,
+"verdict": "nothing",
+"reason": "2026 HS21: no joint orbit",
+"orbits_within_3deg": 6,
+"nearest_three": [
+{
+"name": "(885042) 2018 BU128",
+"sep_arcmin": 67.1,
+"rate_px": 26.3,
+"pa": 279.9,
+"V": 21.5,
+"r": 5.0,
+"U": "0",
+"arc": "2013-2026",
+"like_motion": false
+},
+{
+"name": "(623817) 2020 FF9",
+"sep_arcmin": 88.0,
+"rate_px": 25.64,
+"pa": 243.5,
+"V": 21.0,
+"r": 4.9,
+"U": "0",
+"arc": "2009-2026",
+"like_motion": false
+},
+{
+"name": "2015 XR483",
+"sep_arcmin": 99.0,
+"rate_px": 25.49,
+"pa": 244.7,
+"V": 21.5,
+"r": 5.1,
+"U": "1",
+"arc": "2015-2026",
+"like_motion": false
+}
+],
+"like_motion_within_3deg": [],
+"shifted_or_reported": [
+{
+"cls": "REPORTED",
+"name": "2026 HS21",
+"designation": "",
+"V": 23.7,
+"r": 35.52,
+"a": 36.9257,
+"src": "SkyDex sfjc-archival-tno-precoveries",
+"anomaly_known": false,
+"shift_deg": 63.782,
+"allowed_deg": 180.0,
+"off_px": 6.3,
+"rate": 4.18,
+"pa": 266.5
+}
+],
+"bright_asteroids_crossing": [],
+"joint_fits_chance_over_001": [],
+"itf_tracklets_in_cloud": null,
+"n_joint_fits": 0,
+"joint_test_done": false
+}
+}
+}

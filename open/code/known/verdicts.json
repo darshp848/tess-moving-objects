@@ -1,0 +1,94 @@
+{
+"C9": [
+"known: GCT0301 (G. Cerati)",
+"Orbit from 16 published DECam places (2013 to 2019, last one inside the sector) passes within 8\" of all nine track points; joint chi2 0.9; moved tracks fail"
+],
+"C48": [
+"known: NSC0689 (F. Giorgi)",
+"Published orbit passes 12\" from the track at mid-sector and 4\" from the S2 1-1 peak (883.6, 863.8) z 7.3. Doubt: the list itself says that its detections miss its cadence rule"
+],
+"C69": [
+"known: GCT0044 = 2026 WM7 (J. Jongma, G. Cerati)",
+"Orbit from 10 published places (2014 to 2018) passes within 4\" of all track points and 4\" from the S18 1-3 peak (630.5, 922.5) z 7.0"
+],
+"C10": [
+"nothing",
+"GCT0013 rejected: too slow by 0.8 px/day (its curve leaves the track by 4 arcmin at the ends), 1.7 mag too faint. 2026 XE3 is 8 arcmin away and moves in another direction; it is the peak (616.9, 1740.1) of the same field"
+],
+"C36": [
+"nothing",
+"2026 AX33, ED122, EN125, ET122, EX134, GE21: no joint orbit (chi2 298 or more for 18)"
+],
+"C47": [
+"nothing",
+"NSC0004: its curve misses the track by 2 to 3 arcmin (no place along the orbit is published). GCT0389 is over 50 deg away"
+],
+"C50": [
+"nothing",
+"GCT0346 was more than 90 deg away at that time"
+],
+"C55": [
+"nothing",
+"2025 JK12 and 2026 HX20: no joint orbit (chi2 561 and more)"
+],
+"C56": [
+"nothing",
+"2026 GJ131 = GCT0128 was far away on its orbit. With the two ground nights: nearest catalogue orbit 3.1 arcmin (an asteroid at 2.7 au), no tracklet, no joint orbit"
+],
+"C63": [
+"nothing",
+"2025 VL47: no joint orbit (chi2 5992)"
+],
+"C71": [
+"nothing",
+"GCT0112 was far away on its orbit"
+],
+"C76": [
+"nothing",
+"2025 VE39 rejected: 45 arcmin from the ground places, joint chi2 9284. With the four ground nights nothing else fits either"
+],
+"C17": [
+"nothing",
+"With the two ground nights: nearest catalogue orbit 21 arcmin. Two tracklets of 2022 can be joined, but moved lists give as many"
+],
+"C6": [
+"nothing",
+"GCT0438 was over 50 deg away"
+],
+"C15": [
+"nothing",
+"2000 FY53 (chance 0.03, but it would be V 24); one moved track fits it better. 2026 GM24, GG27, HH17, HB20: no joint orbit"
+],
+"C24": [
+"nothing",
+"2025 KS53, 2026 GH26: no joint orbit"
+],
+"C38": [
+"nothing",
+"2025 NP668 = GCT0341: speed differs by 0.8 px/day, curve 5 arcmin off"
+],
+"C45": [
+"nothing",
+"Link D015: curve 6 to 12 arcmin off"
+],
+"C62": [
+"nothing",
+"2014 HK537 crosses, up to 162 px away at the end"
+],
+"C79": [
+"nothing",
+"2025 MZ395: no joint orbit"
+],
+"C80": [
+"nothing",
+"2026 HS21: no joint orbit"
+],
+"C13": [
+"nothing",
+"Single tracklets of the Centaur WHOLE-ITF-CEN01 can be joined, but its own orbit is about 16 deg away"
+],
+"C34": [
+"nothing",
+"TESS TNO-4 is another peak of this field (664.8, 1479.4)"
+]
+}
