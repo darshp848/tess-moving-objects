@@ -4,6 +4,28 @@
   "trkSub": "TMOA11",
   "positions": [
    {
+    "image": "1522055p",
+    "stn": "T14",
+    "utc_mid": "2012-01-28T05:21:08.225Z",
+    "ra_deg": 19.0306028,
+    "dec_deg": 26.1406819,
+    "rms_ra": 0.025,
+    "rms_dec": 0.024,
+    "sn": 32.7,
+    "mag": 22.26,
+    "mag_err": 0.03,
+    "band": "r",
+    "exptime_s": 384.13,
+    "program": "11BF25",
+    "expnum": "1522055",
+    "n_gaia": 30,
+    "width_ratio": 0.95,
+    "telescope": "CFHT MegaCam",
+    "chip": "ccd35",
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
     "image": "1525521p",
     "stn": "T14",
     "utc_mid": "2012-02-15T06:16:40.860Z",
@@ -138,20 +160,16 @@
   ],
   "excluded": [
    {
-    "image": "1522055p",
-    "reason": "CFHT r, 384 s, 28 January 2012: holds the place, not measured, Gaia service did not answer"
-   },
-   {
-    "image": "2170829p",
-    "reason": "CFHT r, 274 s, 13 September 2017: same reason"
-   },
-   {
     "image": "2229697p",
     "reason": "CFHT r, 24 November 2017: the place fell on no chip of the cutout"
    },
    {
     "image": "1570441p, 1570498p, 1860547p, 1860548p",
     "reason": "CFHT r 20 s and u 80 s: not opened"
+   },
+   {
+    "image": "2170829p",
+    "reason": "CFHT r, 13 September 2017, S/N 63, on the orbit, but 16% of its light in a second source inside 1.5 star widths (limit 10%)"
    }
   ]
  },

@@ -14,6 +14,7 @@ Session link-1, 24/25 December 2026. Made by AI programs (Claude). **No astronom
 ## New positions (`positions.json`)
 | Object | Image | Middle, UTC | S/N | Mag | Width / stars | Second code minus first, E N (") |
 |---|---|---|---|---|---|---|
+| A11 | CFHT 1522055p | 2012-01-28 05:21 | 33 | r 22.26 | 0.95 | not measured twice |
 | A11 | CFHT 1525521p | 2012-02-15 06:16:41 | 20 | r 22.27 | 0.97 | +0.009 +0.003 |
 | A11 | Mayall Mosaic3 k4m_160126_032550 | 2016-01-26 03:26:43 | 12 | z 21.34 | **1.34** | +0.009 -0.003 |
 | A11 | CFHT 2164376p | 2017-08-18 14:27:38 | 63 | r 22.19 | 0.96 | +0.003 -0.007 |
@@ -27,7 +28,7 @@ Session link-1, 24/25 December 2026. Made by AI programs (Claude). **No astronom
 The second codes were written by separate AI agents that had only the image names and rounded places. Both use the same images. The Pan-STARRS team's own detection table (DR2) also lists a source at all three A14 places and times, S/N 6.7 to 7.7, and at the fourth, weak one.
 
 ## Prediction
-Evidence used: the old single positions, TESS (10 arcsec error), Mt Lemmon night sums, and for A14 also ZTF season sums. For every year from 2003 to 2026: `work/A14_path.csv`, `work/A11_path.csv`. Formal 1-sigma ellipse, long axis: at most 0.6" (A14) and 0.8" (A11). All nine sources lie within 0.4" of the predicted place.
+Evidence used: the old single positions, TESS (10 arcsec error), Mt Lemmon night sums, and for A14 also ZTF season sums. For every year from 2003 to 2026: `work/A14_path.csv`, `work/A11_path.csv`. Formal 1-sigma ellipse, long axis: at most 0.6" (A14) and 0.8" (A11). All ten sources lie within 0.4" of the predicted place.
 
 ## Main test: how far can a group be moved, one orbit still fitting (3 sigma, worst direction, arcsec)?
 | A11 group | old singles | old + TESS | old + new singles | all + TESS |
@@ -44,7 +45,7 @@ Evidence used: the old single positions, TESS (10 arcsec error), Mt Lemmon night
 | 2013 | - | - | 64 | 14 |
 | 2018 | 138 | 28 | 81 | 11 |
 
-- **A11:** one orbit fits all 13 positions: chi-square 16.0 for 20, chance 0.72, a 54.19 au, e 0.354, i 16.88. The old positions alone (2014 and 2018) predict the 2016 place to 0.9" by 0.04"; the source is 0.6" away, on that line (chance 0.79). TESS alone does not carry this link: with 2018 it predicts 2014 only to 690".
+- **A11:** one orbit fits all 14 positions: chi-square 17.0 for 22, chance 0.76, a 54.18 au, e 0.354, i 16.88. The old positions alone (2014 and 2018) predict the 2016 place to 0.9" by 0.04"; the source is 0.6" away, on that line (chance 0.79). TESS alone does not carry this link: with 2018 it predicts 2014 only to 690".
 - **A14:** one orbit fits all 24: chi-square 25.2 for 42, chance 0.98, a 26.86 au. Across the line the groups are now fixed to 0.7 to 1.5" (before: 51 to 95"). With TESS, 2009 and 2018 predict the 2013 place to 5.0" by 0.2"; it is met within 0.7". TESS plus 2009 predicts 2018 to 9.5" by 4.5"; it is met within 2.0".
 - Large shifts are linear estimates. Real refits show that they are not symmetric (`work/link_test_*.json`). In those files, ignore predictions made from one single year without TESS: they are not real orbits.
 
@@ -54,14 +55,15 @@ Evidence used: the old single positions, TESS (10 arcsec error), Mt Lemmon night
 - **A14:** 0 to 1.2% of 500 blank places per image reach S/N 5 within 1.5" (second code: 0.2 to 1.8%; 0 to 0.4% after fixed sources are removed). With 32 warps looked at, one hit would mean little, so the rule asks for two nights. There are two, with three passing images.
 
 ## Reviewer (Fable model)
-It wrote its own orbit program. For A11 it got chi-square 16.0. The new positions alone predict 2014 within 0.02" and 2018 within 0.12". It could not break the A11 link. For A14 it had **only the old positions**, not those of 2013, and found that single images do not tie 2009 to 2018: a shift of 100" still fits. It did not count unrelated sources or look at the pixels.
+It wrote its own orbit program. For A11 it got chi-square 16.0. It did not have the image of 28 January 2012, which was measured later. The new positions alone predict 2014 within 0.02" and 2018 within 0.12". It could not break the A11 link. For A14 it had **only the old positions**, not those of 2013, and found that single images do not tie 2009 to 2018: a shift of 100" still fits. It did not count unrelated sources or look at the pixels.
 
 ## All images looked at
 S/N is the highest within 1.5"; "limit" is the magnitude at S/N 5.
 
 | Object | Image | Result |
 |---|---|---|
-| A11 | the six above | pass, see Doubts for clause 3 |
+| A11 | CFHT 2170829p (13 September 2017) | S/N 63 and on the orbit, **but fails:** a second source inside 1.5 star widths has 16% of its light (limit 10%). Not used |
+| A11 | the seven above | pass, see Doubts for clause 3 |
 | A11 | DECam z 783899, 784262, 790930 (October, November 2018), at the 2016 place | empty: at most 2.4 where 8 to 16 is expected |
 | A14 | Pan-STARRS r 56625_34659, 29 November 2013 | **4.9, fails** by a little |
 | A14 | Pan-STARRS i 56224_55109, 24 October 2012 | 5.0 (second code 5.6). **Not used:** 56224_53737, 20 minutes earlier and as deep, shows 1 to 2.4. With it the 2018 group could still move 22", so the verdict stays |
@@ -77,7 +79,7 @@ S/N is the highest within 1.5"; "limit" is the magnitude at S/N 5.
 All warps: `work/A14_ps1_all.json`.
 
 ## Doubts
-- **A11, other nights (clause 3).** The 2016 place is empty on three other nights, the 18 August 2017 place on one. A DECam-based catalog (DR10, to about r 24.5) has no source within 6" of the places of 15 February 2012, 24 August and 24 November 2017, so these are "catalogue only". At the 18 August place it has a faint one 1.0" away (r 24.1, about a sixth of the light).
+- **A11, other nights (clause 3).** The 2016 place is empty on three other nights, the 18 August 2017 place on one. A DECam-based catalog (DR10, to about r 24.5) has no source within 6" of the places of 15 February 2012, 24 August and 24 November 2017, so these are "catalogue only". The place of 28 January 2012 was not checked on other nights; the verdict does not need that image. At the 18 August place it has a faint one 1.0" away (r 24.1, about a sixth of the light).
 - **A14, clause 3.** For each place only the other November 2013 night was deep enough (2.6 at most where 4.4 to 5.9 is expected). Pan-STARRS lists no object seen more than once there. So "catalogue only".
 - **The 2016 source is wide** (1.34 and 1.27 times the stars; copies of a star give up to 1.25). The limit was 1.4. The cause was not found. A11 does not need this image: 2012, 2014, 2017 and 2018 remain.
 - **Star tie of A14.** The Gaia service failed, so the tie is to 29 to 34 stars of the Pan-STARRS mean catalog. That catalog agrees with a Gaia EDR3 list to 0.01" (272 stars).
@@ -87,7 +89,7 @@ All warps: `work/A14_ps1_all.json`.
 - I had read in an older note that a GPT session has one Mt Lemmon image of A14 from 2021. I did not open it or use it. If it holds, it may fix the A14 link without TESS.
 
 ## Exists, but not measured
-- **A11:** CFHT r 1522055p (384 s, 28 January 2012) and 2170829p (274 s, 13 September 2017) hold the place and should show it well; Gaia did not answer. CFHT 2229697p: the place is on no chip of the cutout. CFHT r 20 s (12 September 2012, two) and u 80 s (5 January 2016, two): not opened.
+- **A11:** CFHT 2229697p: the place is on no chip of the cutout. CFHT r 20 s (12 September 2012, two) and u 80 s (5 January 2016, two): not opened.
 - **A11 at NOIRLab only, connection reset:** 17 Mosaic3 VR images of 8 and 9 January 2017, three DECam N680 images of 25 November 2015.
 - **A14:** CFHT CaHK of 21 April 2026 is not public until August 2027. CFHT exposures of 2 to 3 s from 2004 and 2005 are too shallow. The Bok survey list (2025, 2026) has no image with the place on it.
 - **Not searched or no answer:** ZTF single images (IRSA timed out; too shallow for these magnitudes), SDSS frames, ESO, Pan-STARRS for A11, Catalina single images, Subaru pixels (account needed). SSOIS was not used; the CADC tables were asked directly.
