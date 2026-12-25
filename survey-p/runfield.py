@@ -43,6 +43,22 @@ def match(sector, cam, ccd, ref, x, y, vx, vy, tol_px=6, tol_v=0.5):
 
 
 known.match = match
+from search import report, cuts
+old_dedupe = report.dedupe
+
+
+def dedupe(F, peaks, sign, zmin):
+    """report.dedupe with the comparison against all kept peaks done in one array step. Same order, same rule, same list."""
+    sp = np.linspace(*F.cfg['rate'], 5); H = sorted([dict(dict(u=float(np.interp(np.hypot(h['vx'], h['vy']), sp, v['sd']))), **{q: w for q, w in h.items()}, tile=k, good=bool(cuts.good(h, mode=F.mode)), **cuts.stats(h)) for k, v in peaks.items() for h in v['hits'] if h['z'] >= zmin], key=lambda h: (not h['good'], -h['z']))
+    X = report.tracks_of(F, H, sign); K = np.empty_like(X); n = 0; keep = []
+    for i in range(len(H)):
+        d = X[i] - K[:n]
+        if n and ((np.hypot(d[..., 0], d[..., 1]) < 6).sum(1) >= 2).any(): continue
+        K[n] = X[i]; n += 1; keep.append(i)
+    return [H[i] for i in keep]
+
+
+report.dedupe = dedupe
 if __name__ == '__main__':
     if sys.argv[1] == 'test':
         import json
