@@ -1,5 +1,5 @@
 {
- "when": "2026-12-25 05:36 UTC",
+ "when": "2026-12-25 05:37 UTC",
  "nights": [
   {
    "night": "2024-08-26 07:19",
@@ -104,6 +104,142 @@
     "10": {
      "best_in_region_sigma": 2.4,
      "share_of_300_places_as_high": 0.33,
+     "places": 300
+    }
+   }
+  },
+  {
+   "night": "2023-11-07 04:20",
+   "archive": "G96",
+   "images": 4,
+   "others": 10,
+   "fwhm": 2.09,
+   "depth5_G": 22.05,
+   "region": [
+    50.1,
+    14.2,
+    71
+   ],
+   "usable": 0.92,
+   "counts": true,
+   "expected_sn": [
+    7.6,
+    13.2
+   ],
+   "highest_sn": 3.7,
+   "hits": [],
+   "spots_per_region_by_chance": 0.0053,
+   "wide": {
+    "5": {
+     "best_in_region_sigma": 3.6,
+     "share_of_300_places_as_high": 0.043,
+     "places": 300
+    },
+    "10": {
+     "best_in_region_sigma": 2.7,
+     "share_of_300_places_as_high": 0.213,
+     "places": 300
+    }
+   }
+  },
+  {
+   "night": "2024-09-09 06:52",
+   "archive": "G96",
+   "images": 4,
+   "others": 10,
+   "fwhm": 3.05,
+   "depth5_G": 22.1,
+   "region": [
+    19.9,
+    14.5,
+    76
+   ],
+   "usable": 0.93,
+   "counts": true,
+   "expected_sn": [
+    7.9,
+    13.8
+   ],
+   "highest_sn": 3.3,
+   "hits": [],
+   "spots_per_region_by_chance": 0.0043,
+   "wide": {
+    "5": {
+     "best_in_region_sigma": 2.9,
+     "share_of_300_places_as_high": 0.217,
+     "places": 300
+    },
+    "10": {
+     "best_in_region_sigma": 2.3,
+     "share_of_300_places_as_high": 0.237,
+     "places": 300
+    }
+   }
+  },
+  {
+   "night": "2024-09-24 06:57",
+   "archive": "G96",
+   "images": 4,
+   "others": 10,
+   "fwhm": 1.76,
+   "depth5_G": 22.24,
+   "region": [
+    16.1,
+    15.3,
+    85
+   ],
+   "usable": 0.86,
+   "counts": true,
+   "expected_sn": [
+    9.0,
+    15.7
+   ],
+   "highest_sn": 2.8,
+   "hits": [],
+   "spots_per_region_by_chance": 0.0017,
+   "wide": {
+    "5": {
+     "best_in_region_sigma": 2.1,
+     "share_of_300_places_as_high": 0.463,
+     "places": 300
+    },
+    "10": {
+     "best_in_region_sigma": 1.1,
+     "share_of_300_places_as_high": 0.723,
+     "places": 300
+    }
+   }
+  },
+  {
+   "night": "2024-10-04 05:46",
+   "archive": "G96",
+   "images": 4,
+   "others": 10,
+   "fwhm": 2.34,
+   "depth5_G": 22.11,
+   "region": [
+    30.4,
+    15.7,
+    75
+   ],
+   "usable": 0.97,
+   "counts": true,
+   "expected_sn": [
+    8.0,
+    13.9
+   ],
+   "highest_sn": 3.3,
+   "hits": [],
+   "spots_per_region_by_chance": 0.0076,
+   "wide": {
+    "5": {
+     "best_in_region_sigma": 3.6,
+     "share_of_300_places_as_high": 0.05,
+     "places": 300
+    },
+    "10": {
+     "best_in_region_sigma": 1.4,
+     "share_of_300_places_as_high": 0.773,
      "places": 300
     }
    }
