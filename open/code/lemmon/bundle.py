@@ -1,26 +1,34 @@
 """Joint sum of Mt Lemmon nights, one sum per member of a bundle of orbits whose places are given: python bundle.py C39 prep | sum. Same steps as c25sum.py; the places come from $S/work/c39/draw_places.npz (rule: last section of open/pred/C39.md)."""
 import sys, os, json, math, time, numpy as np, glist, gprep, gsum, zsum, cloud
-S = os.environ['S']; no, step = sys.argv[1:3]; low = no.lower(); z0 = np.load(f'{S}/work/{low}/draw_places.npz', allow_pickle=True); d = f'{glist.P}cut/{no}b'; os.makedirs(d, exist_ok=True); GP = float(os.environ.get('GPLANT', 22.0)); MG = float(os.environ.get('MAXERR', 80)); LIST = []
-for i, (p, t) in enumerate(zip(z0['product'], z0['mjd'])):
-    n = str(p).split(':')[-1]
-    if n.startswith('g96') and z0['ra'][i].std() * 3600 < MG: LIST.append(dict(name=n, t=float(glist.fix(t, n)), listed=float(t), i=i, cut='https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/' + (str(p) if 'urn' in str(p) else 'urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:' + n), f='x'))
-assert all(abs(v['t'] - v['listed']) < .5 for v in LIST), 'a date is one day off'
-class B:
-    """Places of the members, linear in time between the images of the same night."""
-    mjd0 = float(os.environ.get('MJD0', 59565)); o = dict(V=GP + .2)
-    def places(s, t, site=None):
-        k = sorted([v for v in LIST if abs(v['t'] - t) < .4], key=lambda v: v['t']); T = np.array([v['t'] for v in k]); j = int(np.clip(np.searchsorted(T, t), 1, len(T) - 1)); f = (t - T[j - 1]) / (T[j] - T[j - 1]); q = lambda a: a[k[j - 1]['i']] * (1 - f) + a[k[j]['i']] * f; return q(z0['ra']), q(z0['dec'])
+S = os.environ['S']; no, step = sys.argv[1:3]; low = no.lower(); d = f'{glist.P}cut/{no}b'; os.makedirs(d, exist_ok=True); GP = float(os.environ.get('GPLANT', 22.0)); MG = float(os.environ.get('MAXERR', 80)); LIST = []
+DR = os.environ.get('DRAWS'); SKIP = os.environ.get('SKIP', '').split(','); TAG = os.environ.get('TAG', 'b')          # DRAWS: orbits from predict.py instead of given places; SKIP: nights left out of the sum
+if DR:
+    P_ = np.load(DR)['p']; C = glist.make(no, n=4000); C.p = P_; C.S = cloud.orbit.pack(C.fr, P_, np.zeros(len(P_))); C.span = 0; C.reach(125); B = lambda: C
+    for v in json.load(open(DR.replace('.npz', '.json'))): LIST.append(dict(v, f='x'))
+else:
+    z0 = np.load(f'{S}/work/{low}/draw_places.npz', allow_pickle=True)
+    for i, (p, t) in enumerate(zip(z0['product'], z0['mjd'])):
+        n = str(p).split(':')[-1]
+        if n.startswith('g96') and z0['ra'][i].std() * 3600 < MG: LIST.append(dict(name=n, t=float(glist.fix(t, n)), listed=float(t), i=i, cut='https://uxzqjwo0ye.execute-api.us-west-1.amazonaws.com/api/images/' + (str(p) if 'urn' in str(p) else 'urn:nasa:pds:gbo.ast.catalina.survey:data_calibrated:' + n), f='x'))
+    assert all(abs(v['t'] - v['listed']) < .5 for v in LIST), 'a date is one day off'
+    class B:
+        """Places of the members, linear in time between the images of the same night."""
+        mjd0 = float(os.environ.get('MJD0', 59565)); o = dict(V=GP + .2)
+        def places(s, t, site=None):
+            k = sorted([v for v in LIST if abs(v['t'] - t) < .4], key=lambda v: v['t']); T = np.array([v['t'] for v in k]); j = int(np.clip(np.searchsorted(T, t), 1, len(T) - 1)); f = (t - T[j - 1]) / (T[j] - T[j - 1]); q = lambda a: a[k[j - 1]['i']] * (1 - f) + a[k[j]['i']] * f; return q(z0['ra']), q(z0['dec'])
 C = B()
 if step == 'prep':
     f = d + '/nights.json'; N = json.load(open(f)) if os.path.exists(f) else {}; gprep.MARG = 270; J = {}          # bundle and copies moved by up to 4 arcmin
-    for v in LIST: J.setdefault(v['name'].split('g96_')[-1][:8] + '_' + v['name'].split('_2b_')[-1].split('_')[0], []).append(v)
-    for key in sorted(J, key=lambda k: z0['ra'][J[k][0]['i']].std()):
-        if key in N or len(J[key]) < 2: continue
+    for v in LIST: J.setdefault('_'.join(q for q in v['name'].split('.')[-2].split('_')[(0 if 'i52' in v['name'] else 1):4] if q not in ('2b', '1c')), []).append(v)
+    ONLY = os.environ.get('ONLY', '').split(',')
+    for key in J:
+        if ONLY != [''] and not any(o in key for o in ONLY): continue
+        if (key in N and N[key].get('images')) or len(J[key]) < 2: continue
         o, i = gprep.night(no, J[key], C, d, print); N[key] = dict(i, images=o); json.dump(N, open(f, 'w')); print(time.strftime('%H:%M:%S', time.gmtime()), key, i, [(float(q['m5']), q['fwhm'], q['masked'], q['left'], q['nref'], q['clock']) for q in o], flush=True)
     sys.exit()
 N = json.load(open(d + '/nights.json'))
 class R(gsum.Run):
-    def __init__(s): s.no = no + 'b'; s.C = C; s.skip = {}; s.V = GP + .2; s.L = sorted([q for v in N.values() for q in v['images']], key=lambda q: q['t']); s.load(None); s.half = [a.shape[0] // 2 for a in s.A]
+    def __init__(s): s.no = no + 'b'; s.C = C; s.skip = {}; s.V = GP + .2; s.L = sorted([q for k, v in N.items() for q in v['images'] if not any(o and o in k for o in SKIP)], key=lambda q: q['t']); s.load(None); s.half = [a.shape[0] // 2 for a in s.A]
 s = R(); T = [r['t'] for r in s.L]; mid = [(float(z['ra']), float(z['de'])) for z in (np.load(s.p(r)) for r in s.L)]
 def xy(C): return np.array([[(ra - m[0]) * np.cos(np.radians(m[1])) * 3600, (de - m[1]) * 3600] for (ra, de), m in zip([C.places(t, 'g96') for t in T], mid)])          # night, axis, member
 X = xy(C)
@@ -41,4 +49,4 @@ for mag in (GP, GP + .5):
     pl = []
     for n in range(nP): q = free[n]; s.patch(Q[:, 0, n] + q[0], Q[:, 1, n] + q[1], mag); y = total(*q); j = int(y.argmax()); e = np.hypot(X[:, 0, j] - Q[:, 0, n], X[:, 1, j] - Q[:, 1, n]); pl.append((round(float(y[j]), 1), round(float((e * W).sum()), 1))); s.unpatch()
     out['planted'][f'G{mag:.1f}'] = dict(n=nP, sn6_within3=int(sum(v[0] >= 6 and v[1] < 3 for v in pl)), median_sn=float(np.median([v[0] for v in pl])), all=sorted(pl))
-print(json.dumps(out['planted'])); json.dump(out, open(f'{glist.P}res/{no}b.json', 'w'))
+print(json.dumps(out['planted'])); json.dump(out, open(f'{glist.P}res/{no}{TAG}.json', 'w'))

@@ -76,7 +76,7 @@ def sub(m, refs, RD):
 def night(no, L, C, d, lg):
     t = np.mean([v['t'] for v in L]); r, de = C.places(t, 'g96'); r0, d0 = float(np.median(r)), float(np.median(de)); c = np.cos(np.radians(d0)); x, y = ((r - r0 + 180) % 360 - 180) * c * 3600, (de - d0) * 3600; half = int(max(np.percentile(np.abs(x), 99.5), np.percentile(np.abs(y), 99.5))) + MARG; size = (2 * half + 50) / 60
     if half > 760: return [], dict(skip='cloud too large', half=half)
-    fld = L[0]['name'].split('_2b_')[-1].split('_')[0] if '_2b_' in L[0]['name'] else ''; A = glist.ask(r0, d0, 58807, 61340, half / 60 * .7, 'ImageContainsArea'); A = [v for v in A if abs(v['mjd_start'] - C.mjd0) > 60 and v['cutout_url'] and '_2b_' in v['product_id']]; N = {}
+    fld = L[0]['name'].split('_2b_')[-1].split('_')[0] if '_2b_' in L[0]['name'] else ''; A = glist.ask(r0, d0, 58807, 61340, half / 60 * .7, 'ImageContainsArea'); gap = float(os.environ.get('REFGAP', 0)); A = [v for v in A if (abs(v['mjd_start'] - t) > gap if gap else abs(v['mjd_start'] - C.mjd0) > 60) and v['cutout_url'] and '_2b_' in v['product_id']]; N = {}
     for v in A: N.setdefault(v['product_id'].split(':')[-1].split('g96_')[-1][:8] + v['product_id'].split('_2b_')[-1].split('_')[0], []).append(v)
     ks = sorted(N, key=lambda k: (0 if k[8:] == fld else 1, abs(N[k][0]['mjd_start'] - C.mjd0))); J = [v for k in ks[:7] for v in sorted(N[k], key=lambda v: v['mjd_start'])[:4:2]][:NREF]
     if len(J) < 5: return [], dict(skip='too few other nights', nref=len(J))
