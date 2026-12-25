@@ -1,0 +1,341 @@
+{
+ "sha256": "96aaf3cd0389d1f7c33c9bc6a11dd22baa343965147218fd76af24eaadb40ccc",
+ "errors": [],
+ "notes": [
+  "comment lines longer than 80 characters: [17, 44, 69]",
+  "11 positions, 8 nights, 5 nights with one position"
+ ],
+ "lines": [
+  {
+   "line": 26,
+   "image": "sdss-1659-2-158-r",
+   "file_minus_header_s": 0.316,
+   "second_minus_first_arcsec": [
+    -0.012,
+    -0.001
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2000-09-03T05:49:38.980",
+    "exp": 53.9075,
+    "filter": "r",
+    "program": "SDSS",
+    "pi": "None",
+    "telescope": "2.5m",
+    "timesys": "TAI",
+    "scale": 0.396,
+    "number": "1659",
+    "start": "2000-09-03T05:50:03.930",
+    "row": 75.9714,
+    "tai_card_minus_text_s": 0.01
+   }
+  },
+  {
+   "line": 27,
+   "image": "sdss-1659-2-158-g",
+   "file_minus_header_s": 0.264,
+   "second_minus_first_arcsec": [
+    0.017,
+    -0.011
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2000-09-03T05:54:25.832",
+    "exp": 53.9075,
+    "filter": "g",
+    "program": "SDSS",
+    "pi": "None",
+    "telescope": "2.5m",
+    "timesys": "TAI",
+    "scale": 0.396,
+    "number": "1659",
+    "start": "2000-09-03T05:54:50.550",
+    "row": 84.7884,
+    "tai_card_minus_text_s": 0.01
+   }
+  },
+  {
+   "line": 28,
+   "image": "sdss-2576-5-52-r",
+   "file_minus_header_s": 0.091,
+   "second_minus_first_arcsec": [
+    -0.005,
+    -0.033
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2001-09-19T06:01:31.873",
+    "exp": 53.9075,
+    "filter": "r",
+    "program": "SDSS",
+    "pi": "None",
+    "telescope": "2.5m",
+    "timesys": "TAI",
+    "scale": 0.396,
+    "number": "2576",
+    "start": "2001-09-19T06:01:52.200",
+    "row": 251.5555,
+    "tai_card_minus_text_s": 0.01
+   }
+  },
+  {
+   "line": 53,
+   "image": "cfht-602494",
+   "file_minus_header_s": 0.0,
+   "second_minus_first_arcsec": [
+    0.007,
+    -0.005
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2001-09-11T09:33:26.050",
+    "exp": 80.0,
+    "filter": "R",
+    "program": "01BC29",
+    "pi": "Mike Hudson",
+    "telescope": "CFHT 3.6m",
+    "timesys": "UTC-OBS",
+    "scale": 0.205,
+    "number": "602494",
+    "start": "2001-09-11T09:32:46.050"
+   }
+  },
+  {
+   "line": 78,
+   "image": "decam-562820-N10",
+   "file_minus_header_s": 0.0,
+   "second_minus_first_arcsec": [
+    0.001,
+    -0.004
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2016-08-11T05:43:50.144",
+    "exp": 175.0,
+    "filter": "g DECam SDSS c0001 4720.0 1520.0",
+    "program": "2014B-0404",
+    "pi": "Schlegel",
+    "telescope": "CTIO 4.0-m telescope",
+    "timesys": "UTC",
+    "scale": 0.2623,
+    "number": "562820",
+    "start": "2016-08-11T05:42:22.644",
+    "minus_mjdobs": 0.0001
+   }
+  },
+  {
+   "line": 79,
+   "image": "decam-660462-N26",
+   "file_minus_header_s": 0.0,
+   "second_minus_first_arcsec": [
+    -0.003,
+    0.008
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2017-07-21T05:42:20.166",
+    "exp": 72.0,
+    "filter": "r DECam SDSS c0002 6415.0 1480.0",
+    "program": "2014B-0404",
+    "pi": "Schlegel",
+    "telescope": "CTIO 4.0-m telescope",
+    "timesys": "UTC",
+    "scale": 0.2623,
+    "number": "660462",
+    "start": "2017-07-21T05:41:44.166",
+    "minus_mjdobs": -0.0003
+   }
+  },
+  {
+   "line": 80,
+   "image": "decam-660463-N26",
+   "file_minus_header_s": -0.0,
+   "second_minus_first_arcsec": [
+    -0.005,
+    -0.002
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2017-07-21T05:44:38.994",
+    "exp": 148.0,
+    "filter": "g DECam SDSS c0001 4720.0 1520.0",
+    "program": "2014B-0404",
+    "pi": "Schlegel",
+    "telescope": "CTIO 4.0-m telescope",
+    "timesys": "UTC",
+    "scale": 0.2623,
+    "number": "660463",
+    "start": "2017-07-21T05:43:24.994",
+    "minus_mjdobs": -0.0002
+   }
+  },
+  {
+   "line": 81,
+   "image": "decam-661964-N27",
+   "file_minus_header_s": 0.0,
+   "second_minus_first_arcsec": [
+    -0.005,
+    0.005
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2017-07-25T06:49:34.396",
+    "exp": 52.0,
+    "filter": "r DECam SDSS c0002 6415.0 1480.0",
+    "program": "2014B-0404",
+    "pi": "Schlegel",
+    "telescope": "CTIO 4.0-m telescope",
+    "timesys": "UTC",
+    "scale": 0.2623,
+    "number": "661964",
+    "start": "2017-07-25T06:49:08.396",
+    "minus_mjdobs": 0.0003
+   }
+  },
+  {
+   "line": 82,
+   "image": "decam-661967-N27",
+   "file_minus_header_s": 0.001,
+   "second_minus_first_arcsec": [
+    -0.0,
+    0.001
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2017-07-25T06:58:48.465",
+    "exp": 168.0,
+    "filter": "g DECam SDSS c0001 4720.0 1520.0",
+    "program": "2014B-0404",
+    "pi": "Schlegel",
+    "telescope": "CTIO 4.0-m telescope",
+    "timesys": "UTC",
+    "scale": 0.2623,
+    "number": "661967",
+    "start": "2017-07-25T06:57:24.465",
+    "minus_mjdobs": -0.0003
+   }
+  },
+  {
+   "line": 83,
+   "image": "decam-669945-S28",
+   "file_minus_header_s": 0.0,
+   "second_minus_first_arcsec": [
+    0.001,
+    0.01
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2017-08-21T04:20:01.769",
+    "exp": 109.0,
+    "filter": "r DECam SDSS c0002 6415.0 1480.0",
+    "program": "2014B-0404",
+    "pi": "Schlegel",
+    "telescope": "CTIO 4.0-m telescope",
+    "timesys": "UTC",
+    "scale": 0.2623,
+    "number": "669945",
+    "start": "2017-08-21T04:19:07.269",
+    "minus_mjdobs": 0.0002
+   }
+  },
+  {
+   "line": 84,
+   "image": "decam-1321786-S11",
+   "file_minus_header_s": -0.0,
+   "second_minus_first_arcsec": [
+    -0.007,
+    -0.001
+   ],
+   "errors": [],
+   "header": {
+    "mid": "2024-08-26T06:28:56.075",
+    "exp": 90.0,
+    "filter": "i DECam SDSS c0003 7835.0 1470.0",
+    "program": "2019A-0305",
+    "pi": "Drlica-Wagner",
+    "telescope": "CTIO 4.0-m telescope",
+    "timesys": "UTC",
+    "scale": 0.2623,
+    "number": "1321786",
+    "start": "2024-08-26T06:28:11.075",
+    "minus_mjdobs": 0.0002
+   }
+  }
+ ],
+ "comment_blocks": {
+  "645": [
+   "! mpcCode 645",
+   "! name Apache Point-Sloan Digital Sky Survey",
+   "# submitter",
+   "! name D. Patel",
+   "# measurers",
+   "! name D. Patel",
+   "# telescope",
+   "! name SDSS 2.5m",
+   "! design Reflector",
+   "! aperture 2.5",
+   "! detector CCD",
+   "! pixelScale 0.396",
+   "# comment",
+   "! line Archival images of SDSS, CFHT and DECam, 8 nights, 2000 to 2024.",
+   "! line One orbit fits all positions. Times are mid-exposure (SDSS: known to about 1 minute).",
+   "! line We found it from a signal in TESS images (Sector 83).",
+   "! line Other teams searched the DECaLS images (2014B-0404) for distant objects;",
+   "! line they may already have this object. We found no published record of it.",
+   "! line 5 of 8 nights have a single position: these are archival images.",
+   "! line Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "! line No astronomer has checked them.",
+   "! line All data and code: https://github.com/darshp848/tess-moving-objects",
+   "# observatory"
+  ],
+  "T14": [
+   "! mpcCode T14",
+   "! name Canada-France-Hawaii Telescope, Maunakea",
+   "# submitter",
+   "! name D. Patel",
+   "# measurers",
+   "! name D. Patel",
+   "# telescope",
+   "! name CFHT 3.6m",
+   "! design Reflector",
+   "! aperture 3.6",
+   "! detector CCD",
+   "! pixelScale 0.206",
+   "# comment",
+   "! line Archival images of SDSS, CFHT and DECam, 8 nights, 2000 to 2024.",
+   "! line One orbit fits all positions. Times are mid-exposure (SDSS: known to about 1 minute).",
+   "! line We found it from a signal in TESS images (Sector 83).",
+   "! line Other teams searched the DECaLS images (2014B-0404) for distant objects;",
+   "! line they may already have this object. We found no published record of it.",
+   "! line 5 of 8 nights have a single position: these are archival images.",
+   "! line Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "! line No astronomer has checked them.",
+   "! line All data and code: https://github.com/darshp848/tess-moving-objects",
+   "# observatory"
+  ],
+  "W84": [
+   "! mpcCode W84",
+   "! name Cerro Tololo-DECam",
+   "# submitter",
+   "! name D. Patel",
+   "# measurers",
+   "! name D. Patel",
+   "# telescope",
+   "! name Blanco 4m",
+   "! design Reflector",
+   "! aperture 4.0",
+   "! detector CCD",
+   "! pixelScale 0.263",
+   "# comment",
+   "! line Archival images of SDSS, CFHT and DECam, 8 nights, 2000 to 2024.",
+   "! line One orbit fits all positions. Times are mid-exposure (SDSS: known to about 1 minute).",
+   "! line We found it from a signal in TESS images (Sector 83).",
+   "! line Other teams searched the DECaLS images (2014B-0404) for distant objects;",
+   "! line they may already have this object. We found no published record of it.",
+   "! line 5 of 8 nights have a single position: these are archival images.",
+   "! line Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "! line No astronomer has checked them.",
+   "! line All data and code: https://github.com/darshp848/tess-moving-objects"
+  ]
+ }
+}
