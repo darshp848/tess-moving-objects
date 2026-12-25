@@ -1,0 +1,100 @@
+{
+ "name": "empty4",
+ "when": "2026-12-25 01:45 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 3,
+ "copies": 200,
+ "hits_inside": 0,
+ "linked_nights": 0,
+ "copies_with_1_or_more": 4,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 4,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 7.43,
+ "sum_copies_max": 8.63,
+ "sum_copies_median": 4.85,
+ "sum_copies_as_good": 16,
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "utc": "2021-08-28 09:29",
+   "jd": 2459454.895529051,
+   "archive": "G96",
+   "images": [
+    "g96_20210828_2b_n05160_01_0001.arch",
+    "g96_20210828_2b_n05160_01_0002.arch",
+    "g96_20210828_2b_n05160_01_0003.arch",
+    "g96_20210828_2b_n05160_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 21.93,
+   "blank": 0.6,
+   "pred": [
+    351.19273030539915,
+    5.694710723938637
+   ],
+   "ellipse": [
+    13.0,
+    12.2,
+    138.2
+   ],
+   "region_blank": 1.0,
+   "sn5_on_map": 0
+  },
+  {
+   "utc": "2021-09-09 05:52",
+   "jd": 2459466.744962717,
+   "archive": "G96",
+   "images": [
+    "g96_20210909_2b_n05159_01_0001.arch",
+    "g96_20210909_2b_n05159_01_0002.arch",
+    "g96_20210909_2b_n05159_01_0003.arch",
+    "g96_20210909_2b_n05159_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 22.14,
+   "blank": 0.83,
+   "pred": [
+    351.04451058255637,
+    5.624774394363082
+   ],
+   "ellipse": [
+    13.2,
+    13.0,
+    57.7
+   ],
+   "region_blank": 0.99,
+   "sn5_on_map": 0
+  },
+  {
+   "utc": "2021-10-09 05:35",
+   "jd": 2459496.7326756655,
+   "archive": "G96",
+   "images": [
+    "g96_20211009_2b_n05159_01_0001.arch",
+    "g96_20211009_2b_n05159_01_0002.arch",
+    "g96_20211009_2b_n05159_01_0003.arch",
+    "g96_20211009_2b_n05159_01_0004.arch"
+   ],
+   "others": 9,
+   "depth5": 22.29,
+   "blank": 0.83,
+   "pred": [
+    350.67572144270804,
+    5.42435563667592
+   ],
+   "ellipse": [
+    46.8,
+    43.2,
+    20.0
+   ],
+   "region_blank": 0.92,
+   "sn5_on_map": 6
+  }
+ ],
+ "nights_against": 0,
+ "seen_again": false
+}

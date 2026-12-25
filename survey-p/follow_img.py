@@ -14,7 +14,7 @@ from scipy.signal import fftconvolve
 from scipy.spatial import cKDTree
 from numba import njit
 warnings.filterwarnings('ignore')
-W = Path('/home/user/fudata'); (W / 'cut').mkdir(parents=True, exist_ok=True); (W / 'gaia').mkdir(exist_ok=True)
+W = Path(__file__).resolve().parents[2] / 'fudata'; (W / 'cut').mkdir(parents=True, exist_ok=True); (W / 'gaia').mkdir(exist_ok=True)
 H = 6; oy, ox = np.mgrid[-H:H + 1, -H:H + 1]; SUB = (np.arange(3) - 1) / 3.; _loc = threading.local(); _gate = {}; _lk = threading.Lock()
 off = lambda ra, de, e, n: (ra + np.asarray(e) / 3600 / np.cos(np.radians(de)), de + np.asarray(n) / 3600)
 

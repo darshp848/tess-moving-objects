@@ -1,0 +1,104 @@
+{
+ "name": "empty1",
+ "when": "2026-12-25 01:46 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 3,
+ "copies": 200,
+ "hits_inside": 0,
+ "linked_nights": 0,
+ "copies_with_1_or_more": 29,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 29,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 4.44,
+ "sum_copies_max": 10.37,
+ "sum_copies_median": 4.93,
+ "sum_copies_as_good": 142,
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "archive": "G96",
+   "night": "2021-07-09",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "archive": "G96",
+   "night": "2021-10-29",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "utc": "2021-08-29 05:31",
+   "jd": 2459455.7304137032,
+   "archive": "DECAM",
+   "images": [
+    "decam 1027279-S14-i"
+   ],
+   "others": 4,
+   "depth5": 23.35,
+   "blank": 0.58,
+   "pred": [
+    340.0811087122093,
+    -2.568328948669543
+   ],
+   "ellipse": [
+    12.7,
+    12.5,
+    70.5
+   ],
+   "region_blank": 0.95,
+   "sn5_on_map": 20
+  },
+  {
+   "utc": "2021-09-16 01:53",
+   "jd": 2459473.579034713,
+   "archive": "DECAM",
+   "images": [
+    "decam 1033495-N3-i"
+   ],
+   "others": 5,
+   "depth5": 22.48,
+   "blank": 0.39,
+   "pred": [
+    339.70055552527384,
+    -2.6903981474189673
+   ],
+   "ellipse": [
+    19.0,
+    18.9,
+    118.3
+   ],
+   "region_blank": 0.91,
+   "sn5_on_map": 22
+  },
+  {
+   "utc": "2021-09-10 05:44",
+   "jd": 2459467.7392252022,
+   "archive": "G96",
+   "images": [
+    "g96_20210910_2b_s03154_01_0001.arch",
+    "g96_20210910_2b_s03154_01_0002.arch",
+    "g96_20210910_2b_s03154_01_0003.arch",
+    "g96_20210910_2b_s03154_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 22.02,
+   "blank": 0.84,
+   "pred": [
+    339.8234150158776,
+    -2.649805983960732
+   ],
+   "ellipse": [
+    14.3,
+    14.1,
+    100.8
+   ],
+   "region_blank": 1.0,
+   "sn5_on_map": 3
+  }
+ ],
+ "nights_against": 0,
+ "seen_again": false
+}

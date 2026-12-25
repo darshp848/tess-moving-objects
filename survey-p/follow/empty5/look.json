@@ -1,0 +1,70 @@
+{
+ "name": "empty5",
+ "when": "2026-12-25 01:49 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 1,
+ "copies": 200,
+ "hits_inside": 0,
+ "linked_nights": 0,
+ "copies_with_1_or_more": 1,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 1,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 3.47,
+ "sum_copies_max": 8.0,
+ "sum_copies_median": 3.13,
+ "sum_copies_as_good": 50,
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "archive": "G96",
+   "night": "2021-07-09",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "archive": "G96",
+   "night": "2021-10-29",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "night": "2021-08-11",
+   "archive": "CFHT",
+   "note": "0 good images of 1 []"
+  },
+  {
+   "night": "2021-08-10",
+   "archive": "CFHT",
+   "note": "0 good images of 1 [\"2629273: OSError('3 stars')\"]"
+  },
+  {
+   "utc": "2021-09-10 05:45",
+   "jd": 2459467.7401648527,
+   "archive": "G96",
+   "images": [
+    "g96_20210910_2b_s01156_01_0001.arch",
+    "g96_20210910_2b_s01156_01_0002.arch",
+    "g96_20210910_2b_s01156_01_0003.arch",
+    "g96_20210910_2b_s01156_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 22.05,
+   "blank": 0.84,
+   "pred": [
+    341.4057517056438,
+    -2.0768196948638566
+   ],
+   "ellipse": [
+    14.3,
+    14.1,
+    112.7
+   ],
+   "region_blank": 0.98,
+   "sn5_on_map": 4
+  }
+ ],
+ "nights_against": 0,
+ "seen_again": false
+}

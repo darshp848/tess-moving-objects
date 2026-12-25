@@ -1,0 +1,100 @@
+{
+ "name": "empty8",
+ "when": "2026-12-25 01:45 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 3,
+ "copies": 200,
+ "hits_inside": 0,
+ "linked_nights": 0,
+ "copies_with_1_or_more": 3,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 3,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 6.13,
+ "sum_copies_max": 8.0,
+ "sum_copies_median": 4.99,
+ "sum_copies_as_good": 3,
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "utc": "2021-10-07 04:56",
+   "jd": 2459494.70607684,
+   "archive": "G96",
+   "images": [
+    "g96_20211007_2b_n12003_01_0001.arch",
+    "g96_20211007_2b_n12003_01_0002.arch",
+    "g96_20211007_2b_n12003_01_0003.arch",
+    "g96_20211007_2b_n12003_01_0004.arch"
+   ],
+   "others": 4,
+   "depth5": 21.9,
+   "blank": 0.86,
+   "pred": [
+    5.92730930550154,
+    12.956703363781688
+   ],
+   "ellipse": [
+    15.0,
+    14.8,
+    114.0
+   ],
+   "region_blank": 0.64,
+   "sn5_on_map": 1
+  },
+  {
+   "utc": "2021-09-09 07:04",
+   "jd": 2459466.794671088,
+   "archive": "G96",
+   "images": [
+    "g96_20210909_2b_n12003_01_0001.arch",
+    "g96_20210909_2b_n12003_01_0002.arch",
+    "g96_20210909_2b_n12003_01_0003.arch",
+    "g96_20210909_2b_n12003_01_0004.arch"
+   ],
+   "others": 8,
+   "depth5": 22.06,
+   "blank": 0.83,
+   "pred": [
+    6.283387954071842,
+    13.116043902567121
+   ],
+   "ellipse": [
+    26.5,
+    25.9,
+    0.2
+   ],
+   "region_blank": 0.86,
+   "sn5_on_map": 1
+  },
+  {
+   "utc": "2021-10-26 04:35",
+   "jd": 2459513.6913105585,
+   "archive": "G96",
+   "images": [
+    "g96_20211026_2b_n12003_01_0001.arch",
+    "g96_20211026_2b_n12003_01_0002.arch",
+    "g96_20211026_2b_n12003_01_0003.arch",
+    "g96_20211026_2b_n12003_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 21.95,
+   "blank": 0.85,
+   "pred": [
+    5.693394022107659,
+    12.832171223372526
+   ],
+   "ellipse": [
+    35.5,
+    33.8,
+    136.4
+   ],
+   "region_blank": 0.8,
+   "sn5_on_map": 5
+  }
+ ],
+ "nights_against": 0,
+ "seen_again": false
+}

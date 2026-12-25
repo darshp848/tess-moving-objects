@@ -1,0 +1,66 @@
+{
+ "name": "empty6",
+ "when": "2026-12-25 01:46 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 1,
+ "copies": 200,
+ "hits_inside": 0,
+ "linked_nights": 0,
+ "copies_with_1_or_more": 0,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 0,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 3.46,
+ "sum_copies_max": 5.16,
+ "sum_copies_median": 3.1,
+ "sum_copies_as_good": 62,
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "archive": "G96",
+   "night": "2021-10-31",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "night": "2021-08-17 03:21",
+   "archive": "DECAM",
+   "note": "less than 30% of the region is usable (edge, stars)",
+   "depth5": 23.2
+  },
+  {
+   "night": "2021-08-16",
+   "archive": "DECAM",
+   "note": "0 good images of 1 []"
+  },
+  {
+   "utc": "2021-09-12 06:34",
+   "jd": 2459469.773865492,
+   "archive": "G96",
+   "images": [
+    "g96_20210912_2b_s07151_01_0001.arch",
+    "g96_20210912_2b_s07151_01_0002.arch",
+    "g96_20210912_2b_s07151_01_0003.arch",
+    "g96_20210912_2b_s07151_01_0004.arch"
+   ],
+   "others": 8,
+   "depth5": 22.01,
+   "blank": 0.85,
+   "pred": [
+    335.3013950200709,
+    -7.478130784140861
+   ],
+   "ellipse": [
+    18.4,
+    15.3,
+    147.5
+   ],
+   "region_blank": 0.98,
+   "sn5_on_map": 2
+  }
+ ],
+ "nights_against": 0,
+ "seen_again": false
+}

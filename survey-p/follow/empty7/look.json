@@ -1,0 +1,62 @@
+{
+ "name": "empty7",
+ "when": "2026-12-25 01:46 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 1,
+ "copies": 200,
+ "hits_inside": 1,
+ "linked_nights": 1,
+ "copies_with_1_or_more": 57,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 57,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 8.0,
+ "sum_copies_max": 8.0,
+ "sum_copies_median": 4.67,
+ "sum_copies_as_good": 69,
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "archive": "G96",
+   "night": "2021-10-31",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "night": "2021-09-03",
+   "archive": "CFHT",
+   "note": "only 0 images of other nights"
+  },
+  {
+   "night": "2021-08-16",
+   "archive": "DECAM",
+   "note": "0 good images of 1 []"
+  },
+  {
+   "utc": "2021-08-17 03:07",
+   "jd": 2459443.6304021133,
+   "archive": "DECAM",
+   "images": [
+    "decam 1026127-S15-i"
+   ],
+   "others": 3,
+   "depth5": 23.15,
+   "blank": 0.31,
+   "pred": [
+    331.4627991951241,
+    -7.838015495928825
+   ],
+   "ellipse": [
+    23.2,
+    22.3,
+    103.5
+   ],
+   "region_blank": 0.88,
+   "sn5_on_map": 37
+  }
+ ],
+ "nights_against": 0,
+ "seen_again": false
+}

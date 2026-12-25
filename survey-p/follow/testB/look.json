@@ -1,0 +1,75 @@
+{
+ "name": "testB",
+ "when": "2026-12-25 01:49 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 2,
+ "copies": 200,
+ "hits_inside": 0,
+ "linked_nights": 0,
+ "copies_with_1_or_more": 0,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 0,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 5.55,
+ "sum_copies_max": 8.0,
+ "sum_copies_median": 4.27,
+ "sum_copies_as_good": 7,
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "utc": "2021-09-10 05:48",
+   "jd": 2459467.7420374854,
+   "archive": "G96",
+   "images": [
+    "g96_20210910_2b_n01154_01_0001.arch",
+    "g96_20210910_2b_n01154_01_0002.arch",
+    "g96_20210910_2b_n01154_01_0003.arch",
+    "g96_20210910_2b_n01154_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 21.99,
+   "blank": 0.82,
+   "pred": [
+    337.45785513856174,
+    0.36387380068424635
+   ],
+   "ellipse": [
+    14.3,
+    14.1,
+    98.5
+   ],
+   "region_blank": 0.96,
+   "sn5_on_map": 0
+  },
+  {
+   "utc": "2021-10-10 04:35",
+   "jd": 2459497.6911814525,
+   "archive": "G96",
+   "images": [
+    "g96_20211010_2b_n01154_01_0001.arch",
+    "g96_20211010_2b_n01154_01_0002.arch",
+    "g96_20211010_2b_n01154_01_0003.arch",
+    "g96_20211010_2b_n01154_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 21.82,
+   "blank": 0.81,
+   "pred": [
+    336.89265189082437,
+    0.15128057318439164
+   ],
+   "ellipse": [
+    74.0,
+    44.3,
+    101.8
+   ],
+   "region_blank": 0.92,
+   "sn5_on_map": 1
+  }
+ ],
+ "nights_against": 0,
+ "seen_again": false
+}

@@ -46,7 +46,7 @@ def ground_set(G): t = np.array([g['jd'] for g in G]); return core.Set(core.utc2
 class Cloud:
     """Orbits allowed by a data set: draws of ln(distance) and radial speed, the other four numbers fitted, weight = likelihood x prior."""
     def __init__(s, S, t0, n=3000, m=4000, seed=0):
-        rg = np.random.default_rng(seed); s.S = S; fr = s.fr = core.Frame.__new__(core.Frame); fr.t0 = t0; fr.o0 = core.earth(np.array([t0]))[0]; i = np.argmin(abs(S.t - t0)); fr.F = core.frame(S.u[i]); lo, hi = np.log(2), np.log(250); mu, L = None, None; sun = core.P[int(round(t0 - core.TG)), 0]
+        rg = np.random.default_rng(seed); s.S = S; fr = s.fr = core.Frame.__new__(core.Frame); fr.t0 = t0; fr.o0 = core.earth(np.array([t0]))[0]; i = np.argmin(abs(S.t - t0)); fr.F = core.frame(S.u[i]); lo, hi = np.log(2), np.log(250); mu, L = None, None; sun = core.P[int(round(t0 - core.TG)), 0]; sv = (core.P[int(round(t0 - core.TG)) + 1, 0] - core.P[int(round(t0 - core.TG)) - 1, 0]) / 2; z40 = rg.normal(size=(40, 4))      # share of bound orbits at each draw
         for it in range(3):
             if mu is None: ld, u = rg.uniform(lo, hi, m), rg.uniform(-1, 1, m); lq = np.zeros(m)
             else: z = rg.standard_t(4, (m, 2)); q = mu + z @ L.T; ld, u = q.T; lq = -(6 / 2) * np.log(1 + (z ** 2).sum(1) / 4)
@@ -56,7 +56,8 @@ class Cloud:
                 for j, h in enumerate((1e-6, 1e-6, 1e-8, 1e-8)): q = p.copy(); q[j] += h; A[:, j] = (f(q) - y) / h * w
                 N = np.linalg.inv(A.T @ A * np.outer(1 / (g := np.sqrt((A ** 2).sum(0))), 1 / g)) / np.outer(g, g)
                 for _ in range(2): p[:4] -= N @ (A.T @ (y * w)); y = f(p)
-                P[k], X2[k], C4[k] = p, ((y * w) ** 2).sum(), N; V[k] = -X2[k] / 2 + 2 * ld[k] + np.log(r) + .5 * np.linalg.slogdet(N * 1e10)[1]
+                P[k], X2[k], C4[k] = p, ((y * w) ** 2).sum(), N; z = p[:4] + z40 @ np.linalg.cholesky(N + 1e-30 * np.eye(4)).T; U = z[:, :1] * fr.F[0] + z[:, 1:2] * fr.F[1] + fr.F[2]; nb = ((d * (z[:, 2:3] * fr.F[0] + z[:, 3:4] * fr.F[1] + p[5] * U) - sv) ** 2).sum(1) < ve ** 2; V[k] = -np.inf if not nb.any() else np.log(nb.mean()) - X2[k] / 2 + 2 * ld[k] + np.log(r) + .5 * np.linalg.slogdet(N * 1e10)[1]
+            if not np.isfinite(V).any(): raise SystemExit('no bound orbit from 2 to 250 au follows this track: not a Solar System object at this speed and direction')
             V = np.where(np.isfinite(V), V - lq, -np.inf); W = np.exp(V - V.max()); W /= W.sum(); s.neff = 1 / (W ** 2).sum(); q = np.c_[ld, u]; mu = W @ q; c = (W[:, None] * (q - mu)).T @ (q - mu) + np.diag([1e-14, 1e-14]); L = np.linalg.cholesky(c) * 1.2; s.chi2 = float(X2.min())
             if it == 0 and s.neff > 400: break
             if it == 1 and s.neff > 400: break
@@ -148,7 +149,7 @@ def list_cmd(nm, days=DAYS):
     try:                                                      # CFHT and everything else at CADC
         c, b = fu.cadc_list(C, int(days), log=lambda *a, **k: None); bad.update({'CADC': b} if b else {})
         for x in c:
-            if x['instrument'] == 'MegaPrime' and x['exptime'] >= 20 and x['public'] <= time.strftime('%Y-%m-%d'): L.append(dict(archive='CFHT', image=x['image'], jd=x['mjd'] + 2400000.5 + x['exptime'] / 2 / 86400, day=x['day'], exptime=x['exptime'], filt=x['filt'], share=x['share'], depth=round((24. if x['filt'][:1] in 'gr' else 23.3 if x['filt'][:1] == 'i' else 22.) + 1.25 * np.log10(x['exptime'] / 100), 1)))
+            if x['instrument'] == 'MegaPrime' and x['exptime'] >= 20 and x['public'] <= time.strftime('%Y-%m-%d') and x['filt'][:1] in 'griz': L.append(dict(region=round(ellipse(*[q[:, 0] for q in C.places([x['mjd'] + 2400000.5], ['CFHT'])[2:]])[0], 1), archive='CFHT', image=x['image'], jd=x['mjd'] + 2400000.5 + x['exptime'] / 2 / 86400, day=x['day'], exptime=x['exptime'], filt=x['filt'], share=x['share'], depth=round((24. if x['filt'][:1] in 'gr' else 23.3 if x['filt'][:1] == 'i' else 22.) + 1.25 * np.log10(x['exptime'] / 100), 1)))
         other = [x for x in c if x['instrument'] != 'MegaPrime']
     except Exception as e: bad['CADC'] = str(e)[:100]; other = []
     log('  CFHT MegaCam', len(L) - n0, 'images; other instruments at CADC', sorted({x['instrument'] for x in other}))
@@ -214,7 +215,7 @@ def measure_night(Q, C, half, nref=10, shift=(0., 0.)):
         sky = {m.jd: SM[m.jd][j, i] for m in I}; J_ = [m for m, q in zip(I, w) if q > 0]; S_ = lambda m: sky[m.jd]; g3 = np.arange(-1.2, 1.21, .3); gx, gy = np.meshgrid(X[j, i] + g3, Y[j, i] + g3); ff, ss, _, _ = fi.combine(J_, lambda m: at[m.jd], gx, gy, static=S_)
         if not np.isfinite(ff / ss).any(): continue
         q = np.unravel_index(np.nanargmax(ff / ss), ff.shape); x, y = float(gx[q]), float(gy[q]); wd = [float((lambda r: r[0][0, 0] / r[1][0, 0])(fi.combine(J_, lambda m: at[m.jd], np.array([[x, x + 1.], [x, x + 1.]]), np.array([[y, y], [y + 1., y + 1.]]), k_, static=S_))) for k_ in (.5, 1., 2.)]
-        if not (wd[1] > wd[0] and wd[1] > wd[2]): continue
+        if max(wd[0], wd[2]) > 1.2 * wd[1]: continue          # sharper (cosmic ray) or wider (residue, galaxy) than a star
         c.append(dict(E=x, N=y, sn=round(float(z[j, i]), 2), sn_without_best=None if sb is None else round(sb, 2), G=round(float(22 - 2.5 * np.log10(max(f[j, i], 1e-6))), 2), sig=round(float(np.hypot(fw / 2.355 * 1.414 / z[j, i], .2)), 2)))
     jw = np.array([m.jd for m in I]); r1, d1, E1, N1 = C.places([jm], [ar]); d5 = float(22 - 2.5 * np.log10(5 * np.nanmedian(err[ok]))); return dict(step=STEP, archive=ar, jd=jm, utc=Time(jm, format='jd').iso[:16], images=[m.v['image'] for m in I], others=len(R), fwhm=round(float(fw), 2), depth5=round(d5, 2), blank=round(float(ok.mean()), 2), ra=float(r1[0]), dec=float(d1[0]), E=E1[:, 0], N=N1[:, 0], X=X, Y=Y, z=np.where(ok, z, np.nan).astype('f4'), f=np.where(ok, f, np.nan).astype('f4'), e=np.where(ok, err, np.nan).astype('f4'), cands=c)
 
@@ -234,10 +235,11 @@ def one_orbit(P, T, G):
     S = T + ground_set(G); fr = core.Frame.__new__(core.Frame); fr.t0 = P['t0']; fr.o0 = core.earth(np.array([fr.t0]))[0]; fr.F = core.frame(T.u[1]); k = int(round(fr.t0 - core.TG)); sun = core.P[k, 0]; sv = (core.P[k + 1, 0] - core.P[k - 1, 0]) / 2; w = 1 / S.sig[:, None]; sc = np.array([1e-5, 1e-5, 1e-6, 1e-6, .01, 1e-4]); best = None
     def fun(q):
         p = q * sc; p[4] = np.clip(p[4], 1 / 400, 1.); X = core.tostate(p, fr.F, fr.o0); v = ((X[3:] - sv) ** 2).sum() * np.linalg.norm(X[:3] - sun) / 2 / core.GM; return np.r_[(core.off(p, S, fr) * w).ravel(), 40 * max(0., v - .97)]
-    st = sorted(core.ranging(S, fr, R=(8, 15, 25, 38, 55)), key=lambda p: (fun(p / sc) ** 2).sum())[:2]
+    st = core.ranging(S, fr, R=(5, 7, 10, 14, 19, 25, 32, 40, 50, 62, 78, 100)); st.sort(key=lambda p: (fun(p / sc) ** 2).sum()); st = st[:4]      # several distances: one start can stop at the escape-speed wall
     for p in st:
-        r = least_squares(fun, p / sc, max_nfev=40)
+        r = least_squares(fun, p / sc, max_nfev=100, x_scale='jac')
         if best is None or 2 * r.cost < best[0]: best = 2 * r.cost, r.x * sc
+        if best[0] < 4: break
     X = core.tostate(best[1], fr.F, fr.o0); el = core.elements(X, fr.t0); return dict(p=float(chi2.sf(best[0], 2 * len(S.t) - 6)) if el['e'] < 1.0 else 0., chi2=float(best[0]), el=el, res=core.off(best[1], S, fr).round(2).tolist(), par=best[1], fr=fr)
 
 
@@ -260,6 +262,12 @@ def link(P, T, M, o=(0., 0.), V=None):
                 if q and q['p'] >= .01: K.append(c); r = q
             if len(K) > best['nights'] or (len(K) == best['nights'] and (best['p'] is None or r['p'] > best['p'])): best = dict(nights=len(K), inside=len(L), set=K, p=r['p'], orbit=r)
     return best
+
+
+def usable(n, o=(0., 0.)):
+    """Share of the region, moved by o, that has a value on this night."""
+    if 'pts' not in n: j, i = np.where(n['mask']); k = np.linspace(0, len(j) - 1, min(len(j), 400)).astype(int); n['pts'] = j[k], i[k]
+    j, i = n['pts'][0] + int(round(o[1] / n['step'])), n['pts'][1] + int(round(o[0] / n['step'])); m = n['z'].shape[0]; g = (j >= 0) & (j < m) & (i >= 0) & (i < m); return float((np.isfinite(n['z'][np.clip(j, 0, m - 1), np.clip(i, 0, m - 1)]) & g).mean())
 
 
 def summed(M, U, o=(0., 0.)):
@@ -287,20 +295,20 @@ def look_cmd(nm, shift=(0., 0.), tag='look', maxnights=14, ztf=False):
     if not M: dump(out(nm) / f'{tag}.json', dict(nights=rep, result='no usable night')); log('no usable night'); return None
     D = cloud_of(P, n=20000, seed=5); r_, d_, E_, N_ = D.places([n['jd'] for n in M], [n['archive'] for n in M]); U = [(E_[:, i] + wrap(r_[i] - n['ra']) * np.cos(np.radians(n['dec'])) * 3600, N_[:, i] + (d_[i] - n['dec']) * 3600) for i, n in enumerate(M)]
     for n in M: n['zm'] = maximum_filter(np.nan_to_num(np.clip(n['z'], -9, 8), nan=-9.), 5)
-    B = link(P, T, M, V=V); S0, k = summed(M, U); rg = np.random.default_rng(11); R = 25 + max(ellipse(n['E'], n['N'])[0] for n in M); lim = HALF - R + 10; cp = []; sm = []; tries = 0
-    while len(cp) < NCOPY and tries < 9000:
+    B = link(P, T, M, V=V); S0, k = summed(M, U); rg = np.random.default_rng(11); R = 25 + max(ellipse(n['E'], n['N'])[0] for n in M); lim = HALF - R + 10; own = [usable(n) for n in M]; cp = []; sm = []; tries = 0
+    while len(cp) < NCOPY and tries < 20000:
         tries += 1; o = rg.uniform(-lim, lim, 2)
-        if np.hypot(*o) < min(R, .6 * lim): continue
+        if np.hypot(*o) < min(R, .6 * lim) or any(usable(n, o) < .8 * u for n, u in zip(M, own)): continue      # a copy must have the same usable area
         cp.append(link(P, T, M, o, V)['nights']); sm.append(summed(M, U, o)[0])
-    cp, sm = np.array(cp), np.array(sm); r = dict(name=nm, when=time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), shift=list(shift), nights_used=len(M), copies=len(cp), hits_inside=B['inside'], linked_nights=B['nights'], copies_with_1_or_more=int((cp >= 1).sum()), copies_with_2_or_more=int((cp >= 2).sum()), copies_as_good=int((cp >= max(B['nights'], 1)).sum()), sum_sn=round(S0, 2), sum_copies_max=round(float(sm.max()), 2), sum_copies_median=round(float(np.median(sm)), 2), sum_copies_as_good=int((sm >= S0).sum()))
-    r['chance_seen_again'] = (1 + int((cp >= max(B['nights'], 2)).sum())) / (1 + len(cp)); r['nights'] = rep + [dict(utc=n['utc'], jd=n['jd'], archive=n['archive'], images=n['images'], others=n['others'], depth5=n['depth5'], blank=n['blank'], pred=[n['ra'], n['dec']], ellipse=[round(v, 1) for v in ellipse(n['E'], n['N'])], region_blank=round(float(np.isfinite(n['z'][n['mask']]).mean()), 2), sn5_on_map=len(n['cands'])) for n in M]
+    cp, sm = np.array(cp), np.array(sm); r = dict(name=nm, when=time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), shift=list(shift), nights_used=len(M), copies=len(cp), hits_inside=B['inside'], linked_nights=B['nights'], copies_with_1_or_more=int((cp >= 1).sum()), copies_with_2_or_more=int((cp >= 2).sum()), copies_as_good=int((cp >= max(B['nights'], 1)).sum()), chance_two_nights_anywhere=round(float((cp >= 2).mean()), 4), sum_sn=round(S0, 2), sum_copies_max=round(float(sm.max()), 2), sum_copies_median=round(float(np.median(sm)), 2), sum_copies_as_good=int((sm >= S0).sum()))
+    r['chance_seen_again'] = (1 + int((cp >= B['nights']).sum())) / (1 + len(cp)) if B['nights'] >= 2 else None; r['nights'] = rep + [dict(utc=n['utc'], jd=n['jd'], archive=n['archive'], images=n['images'], others=n['others'], depth5=n['depth5'], blank=n['blank'], pred=[n['ra'], n['dec']], ellipse=[round(v, 1) for v in ellipse(n['E'], n['N'])], region_blank=round(float(np.isfinite(n['z'][n['mask']]).mean()), 2), sn5_on_map=len(n['cands'])) for n in M]
     if B['nights'] >= 2:
         G = [place_of(M[i], c) for i, c in B['set']]; o = B['orbit']; r['hits'] = [dict(utc=M[i]['utc'], **{k: c[k] for k in ('sn', 'sn_without_best', 'G', 'E', 'N')}, ra=g['ra'], dec=g['dec'], archive=g['archive'], jd=g['jd'], sig=g['sig']) for (i, c), g in zip(B['set'], G)]; r['orbit'] = dict(p_chi2=o['p'], chi2=o['chi2'], **o['el']); r['residuals_arcsec'] = o['res']; D = cloud_of(P, G, n=800, seed=3); used = {i for i, _ in B['set']}; r['other_nights_at_new_place'] = []
         el = D.tess_form(V)['el']; r['orbit_cloud'] = {q: [round(float(v), 2) for v in np.percentile(el[q], [2.5, 50, 97.5])] for q in ('a', 'e', 'i', 'q', 'r')}; Gm = np.mean([c['G'] for _, c in B['set']])
         for i, n in enumerate(M):
             if i in used: continue
             a, d, E, N = D.places([n['jd']], [n['archive']]); e, nn = wrap(a[0] - n['ra']) * np.cos(np.radians(d[0])) * 3600, (d[0] - n['dec']) * 3600; x, y = [int(round((v - n['X'][0, 0]) / n['step'])) for v in (e, nn)]; el_ = ellipse(E[:, 0], N[:, 0]); h = int(np.ceil(max(el_[0], .8) / n['step'])); q = n['z'][max(0, y - h):y + h + 1, max(0, x - h):x + h + 1]; r['other_nights_at_new_place'].append(dict(utc=n['utc'], archive=n['archive'], region=round(el_[0], 1), expected_sn=round(5 * 10 ** (.4 * (n['depth5'] - Gm)), 1), best_sn=None if not np.isfinite(q).any() else round(float(np.nanmax(q)), 1)))
-    E = r.get('other_nights_at_new_place', []); against = sum(1 for e in E if e['best_sn'] is not None and e['expected_sn'] >= 6 and e['best_sn'] < 2.5); r['nights_against'] = against; r['seen_again'] = bool(B['nights'] >= 2 and r['chance_seen_again'] < .01 and against <= (B['nights'] - 1) // 2)
+    E = r.get('other_nights_at_new_place', []); against = sum(1 for e in E if e['best_sn'] is not None and e['expected_sn'] >= 6 and e['best_sn'] < 2.5); r['nights_against'] = against; r['seen_again'] = bool(B['nights'] >= 2 and len(cp) >= 100 and r['chance_seen_again'] < .01 and against <= (B['nights'] - 1) // 2)
     if ztf: r['ztf'] = ztf_cmd(nm, C)
     dump(out(nm) / f'{tag}.json', r); log(nm, tag, {k: v for k, v in r.items() if k not in ('nights', 'hits', 'residuals_arcsec', 'name', 'when')})
     for h in r.get('hits', []): log('   hit', h)

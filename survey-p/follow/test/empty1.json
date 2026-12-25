@@ -1,0 +1,21 @@
+{
+ "sector": 42,
+ "cam": 1,
+ "ccd": 2,
+ "mode": "slow",
+ "tref": 2460.3181751672873,
+ "note": "empty place: speed and distance as testB, same chip, place random",
+ "peaks": {
+  "fwd": [
+   {
+    "x": 774.109801078063,
+    "y": 1731.551422839992,
+    "vx": 0.3257691091610681,
+    "vy": 3.822303374567405,
+    "delta": 35.49537018331638,
+    "z": 9.0,
+    "V": 21.9165
+   }
+  ]
+ }
+}
