@@ -81,11 +81,11 @@
  ],
  "C16": [
   "false",
-  "F4: nothing at the place on the reload (S/N 0; 95% of planted copies give over 7.2). ZTF, 78 images, also shows nothing."
+  "F4: S/N 0 on the reload, where 95% of planted copies stay over 7.2. ZTF, 78 images, and Mt Lemmon, 4 nights, show nothing either (each just short of its own limit)."
  ],
  "C19": [
   "false",
-  "Not in ZTF (F1): 67 images of 10 nights, S/N 5.1 at most, as moved clouds give; 20 of 20 planted stars 0.7 mag fainter than TESS asks come back. More copies are being planted. Older note: stretched along the rows, no partner in S34 1-3."
+  "Not in ZTF (F1): 67 images of 10 nights; 0 of 120 planted stars 0.7 mag fainter than TESS asks are lost. Older note: stretched along the rows, no partner in S34 1-3."
  ],
  "C21": [
   "open",
@@ -161,7 +161,7 @@
  ],
  "C50": [
   "open",
-  "**Pointer, not yet enough.** ZTF: S/N 6.9 in the blind sum and 7.1 in unused images at places pushed before (highest of 224 moved copies 6.0); 107 images on one orbit give 10.6: 46 au from the Sun, i 28.4. Sums of one telescope only; no single image. See [pred/C50.md](pred/C50.md)."
+  "**Pointer with evidence for and against.** For: ZTF shows it in the blind sum (6.9), in unused images (7.1, moved copies at most 6.0) and in two more windows (6.0 and 6.6); its orbit, 46 au from the Sun, passes 23 arcsec from the blind peak S47 1-2 (1208.2, 258.5), z 7.8. Against: it is not in Bok images of January, February and November 2017 where it should be plain (S/N 8 to 14). No single image shows it. See [pred/C50.md](pred/C50.md), [pred/C50-north.md](pred/C50-north.md)."
  ],
  "C51": [
   "false",
@@ -177,7 +177,7 @@
  ],
  "C54": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. Crowded field with three reversed peaks of the same strength."
+  "**Found again, but one rule short.** ZTF: blind sum 8.9, unused images at places pushed before 10.1. Then six clear CFHT images of 22 March 2018 show it (S/N 10 to 14, r 22.1), 1.0 sigma from a place pushed before. Its orbit, 48.6 au from the Sun, a 75, also passes 6.5 arcsec from the blind peak S33 1-2 (432.0, 1095.6), z 7.8. Missing: a second night of single images, or a second sector predicted before. No listed object fits. See [pred/C54-cfht.md](pred/C54-cfht.md)."
  ],
  "C55": [
   "open",

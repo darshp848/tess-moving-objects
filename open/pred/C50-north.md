@@ -63,3 +63,13 @@ mosaic-139043-CCD3 58006.4213 z 105.48499 49.711824 [7.67, 2.2]
 90prime-81700095-CCD3 58170.1805 g 103.081374 50.532587 [9.91, 1.67]
 ```
 Read now: the Bok images of 27 November 2017 (r, both chips), 28, 29, 31 January 2017 and 22 February 2017 (g). Same rule: C50 passes only if passing sources of two nights join one orbit. This is the third look, the last one allowed.
+
+## Result of step 3 (04:31 UTC): not found
+| Image | Depth (S/N 5) | In the 3-sigma ellipse |
+|---|---|---|
+| Bok r, 27 November 2017, CCD3 | 23.5 | no passing source; none either in the much wider ellipse of step 1 (107 x 16 arcsec) around this chip's place |
+| Bok g, 28 and 29 January 2017 | 23.8 | none |
+| Bok g, 31 January 2017, CCD4 (5 stars only) and 22 February 2017, CCD4 | 23.8 | none; one fixed star |
+| Bok r, 27 November 2017, CCD2; g, 31 January and 22 February 2017, CCD2 | - | place off the chip, or too few good stars |
+
+An object of r 22.3 would be at S/N about 14 in the r image and about 8 in the g images. No planted stars were run, and a place on top of a fixed star cannot be excluded in one image. **So this counts clearly against C50 as an object on this orbit, but it is not a verdict by F1.** Three looks are used up; no further look is taken here.

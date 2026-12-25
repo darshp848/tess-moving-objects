@@ -25,6 +25,7 @@ A second program, written blind, found {SECOND} ([second/SECOND.md](second/SECON
 **Chance.** For C17 and C73 the search near the sector alone would not be enough: moved clouds often give a chain of three sources too (143 of 300 and 78 of 100). With the predicted images the chance is 0.004, 0.001 and under 0.003 for C17, C73 and C76. These are products of steps, not one count of the whole search as the rule asked. For C25, C35 and C44 the counts of each step are on their pages; no single number for the whole search was made.
 
 ## The strongest of the rest
+- **C54: found again, but one rule short.** {C54LINE}
 - **C50:** {C50LINE}
 - **C56:** a double source, two equal stars of light 1.5 arcsec apart, on 7 and 11 September 2018 in four images, 2.8 arcsec from the TESS track. Found by worker C of the main run. If it is one object, it is a wide pair about 40 au away. It lacks a predicted night; no further image holds the place. TESS S30 gives S/N 5.0, not enough.
 - **C39:** one night at Mt Lemmon shows a moving source with the right motion near the right place, seven times. Eight other nights and CFHT do not.
@@ -44,7 +45,7 @@ A second program, written blind, found {SECOND} ([second/SECOND.md](second/SECON
 ## Not done, or not reachable
 - `astroarchive.noirlab.edu` resets every connection, so DECam images outside the Legacy Surveys were not seen. Data Lab's tables were overloaded for most of the night; the NOIRLab catalogue was checked for exposures up to Sector 19 only.
 - ZTF (to V 21.5 to 22.5 in sums) and Mt Lemmon (to about V 22.4) were summed for northern signals only, and not for all: [ZTF.md](ZTF.md), [LEMMON.md](LEMMON.md).
-- CFHT and other CADC images of other years can be searched only when an orbit is known. That was done for C25, C35, C44, C47, C50 and C57, not for the first three.
+- CFHT and other CADC images of other years can be searched only when an orbit is known. That was done for C25, C35, C44, C47, C50, C54 and C57, not for the first three. For C47 five CFHT images of January 2019 were listed and three loaded, but no result was read, because its orbit had failed by then.
 - Position services for images after September 2024 and Pan-STARRS single images were not searched.
 - 28 signals were not reloaded from the TESS frames ([TESS.md](TESS.md)).
 - No observation was made for this work, and the second program was given the rounded places.
