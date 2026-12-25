@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 01:32 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 01:38 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -21,6 +21,8 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **The separate cleaning** was tuned on one known object, 2016 ND21 in S46 1-4: a plain running median gave S/N 9.9, the version used here 13.7, the survey 16.0. C24 was judged with the running median (copies of its brightness gave S/N 9 or more there).
 
 **F4 is rarely possible.** For signals of V 22.3 and fainter, copies of the same flux reach S/N 6.5 in the separate cleaning in only a third of cases. The rule asks for 95%. Peaks of a survey are also picked for lucky noise, so a somewhat lower S/N on the reload is normal.
+
+**C17 and C73: no useful second sector.** Written 25 December 2026, 01:40 UTC, before any such frame was opened. With their present orbits the chips that hold them are, for C17: S36 1-3 (expected V 23.7), S64 1-4 (24.7), S91 2-1 (25.5); for C73: S2 1-3 (V 23.5, box 315 x 11 pixels), S72 3-4 (25.1). The rule needs S/N 6. Copies of V 23.2 gave S/N 1.6 to 3.8 on the chips tested here, so a source of V 23.5 cannot pass and a miss would say nothing. These frames were not loaded.
 
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
@@ -54,6 +56,7 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 
 | signal | chip | region px | share on chip | best S/N | chance | copies at S/N 5+, expected V | 0.5 mag fainter | copies as low | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|---|
+| C56 | S30 1-1 | 428 x 24.7 | 1.00 | 5.0 | 0.073 | 22.69: 0/30 | 23.19: 0/30 | 26/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C79 | S94 1-3 | 93 x 5.8 | 1.00 | 3.2 | 0.225 | 22.25: 22/30 | 22.75: 3/30 | 1/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 
 ## 2. First sector loaded again, cleaned in another way (rules F3, F4)
@@ -62,8 +65,13 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | signal | S/N survey | S/N now | copies 5% / median | copies over 6.5 | empty places, 95% under | width | halves | S/N without bright neighbours | forward / backward orbits | rule |
 |---|---|---|---|---|---|---|---|---|---|---|
 | C24 | 8.9 | 2.5 | 9.2 / 10.4 | 1.00 | 2.7 | 0.8 x 0.5 (1.1) | 0.21 (2.4) | 1.8 | 2.08 / 2.13 | F4 |
+| C33 | 10.2 | 7.2 | 14.6 / 17.7 | 1.00 | 2.8 | 4.3 x 1.0 (1.1) | 0.54 (1.1) | 7.1 | 5.97 / None | F3 wide |
 | C39 | 9.3 | 8.8 | 4.3 / 5.8 | 0.28 | 3.2 | 1.1 x 1.0 (1.7) | 0.88 (0.5) | 8.1 | 8.85 / None | none |
 | C40 | 9.1 | 9.3 | 4.3 / 5.9 | 0.36 | 2.8 | 2.0 x 1.3 (1.8) | 0.55 (2.6) | 9.4 | 9.35 / 9.36 | F3 wide |
+| C45 | 8.7 | 6.8 | 4.2 / 5.6 | 0.25 | 3.3 | 2.9 x 1.7 (2.4) | 0.61 (1.7) | 7.0 | 6.86 / None | F3 wide |
+| C51 | 8.3 | 7.0 | 1.2 / 5.2 | 0.03 | 3.7 | 1.9 x 1.0 (7.3) | 0.54 (2.0) | 7.0 | 6.85 / None | none |
+| C52 | 8.3 | 5.2 | 3.5 / 5.1 | 0.03 | 3.2 | 3.4 x 1.1 (2.8) | 0.56 (1.5) | 5.0 | 5.41 / 5.07 | F3 wide |
+| C62 | 8.1 | 7.2 | 3.4 / 5.0 | 0.08 | 3.5 | 4.2 x 1.6 (3.6) | 0.60 (1.8) | 6.8 | 7.14 / None | F3 wide |
 | K717021 | 16.0 | 13.7 | 7.5 / 9.1 | 1.00 | 2.6 | 1.0 x 1.0 (1.4) | 0.95 (0.3) | 13.2 | 13.73 / None | none |
 
 ### 2b. The same path without the hours in which a listed asteroid (V 15 to 24) is within 3 pixels
@@ -71,6 +79,11 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 
 | signal | hours cut | S/N now | S/N without | expected | flux e/s | lent light e/s | largest single lender (V, e/s) |
 |---|---|---|---|---|---|---|---|
+| C33 | 16 | 7.2 | 6.8 | 7.0 | 0.47 | 0.01 | (241394) 2008 SN309 (20.39, 0.01) |
 | C39 | 30 | 8.8 | 8.4 | 8.5 | 0.29 | 0.04 | (170089) 2002 XR35 (19.4, 0.02) |
 | C40 | 179 | 9.3 | 2.1 | 7.5 | 0.31 | 0.34 | (235307) 2003 UX112 (20.44, 0.18) |
+| C45 | 68 | 6.8 | 2.0 | 6.3 | 0.30 | 0.19 | (319423) 2006 HN86 (18.73, 0.09) |
+| C51 | 126 | 7.0 | 2.4 | 6.1 | 0.30 | 0.25 | (474512) 2003 UF125 (20.28, 0.14) |
+| C52 | 100 | 5.2 | 1.7 | 4.7 | 0.21 | 0.12 | (123664) 2000 YC79 (19.32, 0.08) |
+| C62 | 144 | 7.2 | 1.3 | 6.2 | 0.25 | 0.26 | (235307) 2003 UX112 (20.44, 0.18) |
 | K717021 | 606 | 13.7 | -9.0 | 0.0 | 0.48 | 0.52 | (717021) 2016 ND21 (21.86, 0.49) |

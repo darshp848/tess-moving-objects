@@ -17,3 +17,5 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **The separate cleaning** was tuned on one known object, 2016 ND21 in S46 1-4: a plain running median gave S/N 9.9, the version used here 13.7, the survey 16.0. C24 was judged with the running median (copies of its brightness gave S/N 9 or more there).
 
 **F4 is rarely possible.** For signals of V 22.3 and fainter, copies of the same flux reach S/N 6.5 in the separate cleaning in only a third of cases. The rule asks for 95%. Peaks of a survey are also picked for lucky noise, so a somewhat lower S/N on the reload is normal.
+
+**C17 and C73: no useful second sector.** Written 25 December 2026, 01:40 UTC, before any such frame was opened. With their present orbits the chips that hold them are, for C17: S36 1-3 (expected V 23.7), S64 1-4 (24.7), S91 2-1 (25.5); for C73: S2 1-3 (V 23.5, box 315 x 11 pixels), S72 3-4 (25.1). The rule needs S/N 6. Copies of V 23.2 gave S/N 1.6 to 3.8 on the chips tested here, so a source of V 23.5 cannot pass and a miss would say nothing. These frames were not loaded.

@@ -153,7 +153,7 @@ def stamp(s, Q, r=10):
 def width(I, B, r=10, R_=6):
     """Sizes (px, sigma) of an elliptical normal curve in the stacked picture: major, minor."""
     from scipy.optimize import least_squares
-    y, x = np.mgrid[-r:r + 1, -r:r + 1]; k = np.hypot(x, y) <= R_; w = np.sqrt(B[k]); X, Y, Z = x[k], y[k], I[k]; Z0 = I[r - 1:r + 2, r - 1:r + 2].max()
+    y, x = np.mgrid[-r:r + 1, -r:r + 1]; k = np.hypot(x, y) <= R_; w = np.sqrt(B[k]); X, Y, Z = x[k], y[k], I[k]; Z0 = max(float(I[r - 1:r + 2, r - 1:r + 2].max()), 1e-4)
     def f(p): q = np.exp(-.5 * (((X - p[1]) / p[3])**2 + ((Y - p[2]) / p[4])**2 - 2 * p[5] * (X - p[1]) * (Y - p[2]) / p[3] / p[4]) / (1 - p[5]**2)); return (p[0] * q + p[6] - Z) * w
     p = least_squares(f, [Z0, 0, 0, 1.1, 1.1, 0, 0], bounds=([0, -2.5, -2.5, .4, .4, -.9, -np.inf], [np.inf, 2.5, 2.5, 6, 6, .9, np.inf])).x; c = p[5] * p[3] * p[4]; e = np.linalg.eigvalsh([[p[3]**2, c], [c, p[4]**2]]); return [float(np.sqrt(e[1])), float(np.sqrt(max(e[0], 0)))]
 
