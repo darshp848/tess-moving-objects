@@ -11,7 +11,7 @@ import sep
 warnings.filterwarnings('ignore'); W = os.environ['OPEN_WORK']; IMG = os.environ.get('IMGDIR', os.environ['S'] + '/img/'); os.makedirs(IMG, exist_ok=True); os.makedirs(W + '/dec', exist_ok=True)
 UA = {'User-Agent': 'astro-research-client/1.0'}; LV = 'https://www.legacysurvey.org/viewer/'; BADQ = (1, 3, 4, 5, 6, 7, 8)
 COL = dict(g=.5, r=-.2, i=-.4, z=-.5, Y=-.55, N=0)
-gate = threading.Semaphore(2)
+gate = threading.Semaphore(int(os.environ.get("GATE", "1")))
 def get(u, tries=5, **k):
     for i in range(tries):
         try:

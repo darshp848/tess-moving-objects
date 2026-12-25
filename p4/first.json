@@ -1,0 +1,326 @@
+{
+ "decam-660462-N26": {
+  "ra": 342.9779413536208,
+  "dec": 8.331221945450817,
+  "rms": [
+   0.044,
+   0.044
+  ],
+  "planted_error": 0.039,
+  "sn": 15.8,
+  "mag": 22.24,
+  "width": 0.98,
+  "ratio": 1.14,
+  "free_fit": [
+   342.97794251968276,
+   8.331222482445712
+  ],
+  "x": 930.2,
+  "y": 3333.1,
+  "n_gaia": 144,
+  "fwhm": 1.17,
+  "mjd": 57955.23773340667,
+  "exp": 72.0,
+  "band": "r",
+  "dE": -0.024,
+  "dN": -0.13,
+  "edge": 761,
+  "flagged_within_4px": [],
+  "gaia_scatter": [
+   0.017,
+   0.023
+  ],
+  "lim5": 23.49,
+  "nzp": 71,
+  "hdr_mjd": 57955.23731674,
+  "hdr_exp": 72.0,
+  "other": [
+   {
+    "image": "decam-662312-S29",
+    "band": "r",
+    "mjd": 57960.246,
+    "sn": 1.1,
+    "sn_within_2arcsec": 1.8,
+    "would_show_at": 16.4
+   },
+   {
+    "image": "decam-661964-N27",
+    "band": "r",
+    "mjd": 57959.284,
+    "sn": 1.4,
+    "sn_within_2arcsec": 1.7,
+    "would_show_at": 14.4
+   },
+   {
+    "image": "decam-670328-N24",
+    "band": "r",
+    "mjd": 57987.168,
+    "sn": 1.9,
+    "sn_within_2arcsec": 2.1,
+    "would_show_at": 22.0
+   }
+  ],
+  "limits": [
+   0.7,
+   1.4,
+   1.6
+  ],
+  "blend": false,
+  "tests": {
+   "S/N 5": true,
+   "shape": true,
+   "not fixed (two deep other nights)": true,
+   "no blend": true,
+   "on chip": true,
+   "no flagged pixel": true,
+   "15 Gaia stars": true
+  },
+  "accepted": true
+ },
+ "decam-488158-N1": {
+  "ra": 339.7911156311058,
+  "dec": 5.900574181421173,
+  "rms": [
+   0.09,
+   0.09
+  ],
+  "planted_error": 0.088,
+  "sn": 6.8,
+  "mag": 22.26,
+  "width": 0.81,
+  "ratio": 1.99,
+  "free_fit": [
+   339.7911249341675,
+   5.900580341190503
+  ],
+  "x": 1448.4,
+  "y": 1423.9,
+  "n_gaia": 148,
+  "fwhm": 1.12,
+  "mjd": 57324.037017806295,
+  "exp": 143.0,
+  "band": "z",
+  "dE": -0.037,
+  "dN": -0.043,
+  "edge": 598,
+  "flagged_within_4px": [],
+  "gaia_scatter": [
+   0.011,
+   0.015
+  ],
+  "lim5": 22.58,
+  "nzp": 115,
+  "hdr_mjd": 57324.03619026,
+  "hdr_exp": 143.0,
+  "other": [
+   {
+    "image": "decam-660018-N12",
+    "band": "g",
+    "mjd": 57953.259,
+    "sn": 0.1,
+    "sn_within_2arcsec": 0.8,
+    "would_show_at": 20.5
+   },
+   {
+    "image": "decam-348028-N11",
+    "band": "z",
+    "mjd": 56884.288,
+    "sn": 0.9,
+    "sn_within_2arcsec": 0.9,
+    "would_show_at": 10.9
+   },
+   {
+    "image": "decam-678317-N6",
+    "band": "g",
+    "mjd": 58013.11,
+    "sn": null,
+    "sn_within_2arcsec": null,
+    "would_show_at": 38.3
+   },
+   {
+    "image": "decam-771446-N11",
+    "band": "g",
+    "mjd": 58371.114,
+    "sn": 0.9,
+    "sn_within_2arcsec": 0.9,
+    "would_show_at": 33.4
+   }
+  ],
+  "limits": [
+   0.69,
+   1.41,
+   1.86
+  ],
+  "blend": false,
+  "tests": {
+   "S/N 5": true,
+   "shape": false,
+   "not fixed (two deep other nights)": true,
+   "no blend": true,
+   "on chip": true,
+   "no flagged pixel": true,
+   "15 Gaia stars": true
+  },
+  "accepted": false
+ },
+ "decam-660463-N26": {
+  "ra": 342.9779179857676,
+  "dec": 8.331236694641925,
+  "rms": [
+   0.053,
+   0.053
+  ],
+  "planted_error": 0.034,
+  "sn": 19.0,
+  "mag": 23.0,
+  "width": 0.99,
+  "ratio": 1.06,
+  "free_fit": [
+   342.97791872381333,
+   8.331237241364816
+  ],
+  "x": 931.0,
+  "y": 3339.7,
+  "n_gaia": 142,
+  "fwhm": 1.25,
+  "mjd": 57955.239340211476,
+  "exp": 148.0,
+  "band": "g",
+  "dE": -0.029,
+  "dN": -0.08,
+  "edge": 754,
+  "flagged_within_4px": [],
+  "gaia_scatter": [
+   0.025,
+   0.03
+  ],
+  "lim5": 24.45,
+  "nzp": 0,
+  "hdr_mjd": 57955.23848373,
+  "hdr_exp": 148.0,
+  "other": [
+   {
+    "image": "decam-661967-N27",
+    "band": "g",
+    "mjd": 57959.291,
+    "sn": 1.0,
+    "sn_within_2arcsec": 1.0,
+    "would_show_at": 16.9
+   },
+   {
+    "image": "decam-678321-N24",
+    "band": "g",
+    "mjd": 58013.116,
+    "sn": 1.2,
+    "sn_within_2arcsec": 1.9,
+    "would_show_at": 13.7
+   },
+   {
+    "image": "decam-663319-S29",
+    "band": "g",
+    "mjd": 57964.256,
+    "sn": 0.8,
+    "sn_within_2arcsec": 1.3,
+    "would_show_at": 15.1
+   }
+  ],
+  "limits": [
+   0.7,
+   1.4,
+   1.6
+  ],
+  "blend": false,
+  "tests": {
+   "S/N 5": true,
+   "shape": true,
+   "not fixed (two deep other nights)": true,
+   "no blend": true,
+   "on chip": true,
+   "no flagged pixel": true,
+   "15 Gaia stars": true
+  },
+  "accepted": true
+ },
+ "decam-661964-N27": {
+  "ra": 342.9221631554258,
+  "dec": 8.33247899731377,
+  "rms": [
+   0.049,
+   0.049
+  ],
+  "planted_error": 0.045,
+  "sn": 14.6,
+  "mag": 22.39,
+  "width": 0.92,
+  "ratio": 1.16,
+  "free_fit": [
+   342.922160457747,
+   8.332479748143399
+  ],
+  "x": 242.5,
+  "y": 2254.6,
+  "n_gaia": 156,
+  "fwhm": 1.26,
+  "mjd": 57959.28442587592,
+  "exp": 52.0,
+  "band": "r",
+  "dE": -0.032,
+  "dN": -0.126,
+  "edge": 242,
+  "flagged_within_4px": [],
+  "gaia_scatter": [
+   0.015,
+   0.018
+  ],
+  "lim5": 23.55,
+  "nzp": 0,
+  "hdr_mjd": 57959.28412495,
+  "hdr_exp": 52.0,
+  "other": [
+   {
+    "image": "decam-660462-N26",
+    "band": "r",
+    "mjd": 57955.238,
+    "sn": 1.9,
+    "sn_within_2arcsec": 5.1,
+    "would_show_at": 18.6
+   },
+   {
+    "image": "decam-670328-N23",
+    "band": "r",
+    "mjd": 57987.168,
+    "sn": 1.3,
+    "sn_within_2arcsec": 2.3,
+    "would_show_at": 17.0
+   },
+   {
+    "image": "decam-678321-N23",
+    "band": "g",
+    "mjd": 58013.116,
+    "sn": 1.3,
+    "sn_within_2arcsec": 1.5,
+    "would_show_at": 36.9
+   }
+  ],
+  "limits": [
+   0.7,
+   1.4,
+   1.6
+  ],
+  "blend": true,
+  "tests": {
+   "S/N 5": true,
+   "shape": true,
+   "not fixed (two deep other nights)": true,
+   "no blend": false,
+   "on chip": true,
+   "no flagged pixel": true,
+   "15 Gaia stars": true
+  },
+  "accepted": false
+ },
+ "decam-670328-N27": {
+  "error": "no fit",
+  "at": null
+ }
+}
