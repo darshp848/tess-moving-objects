@@ -1,0 +1,28 @@
+# ZTF sums and CFHT images for the open signals (session open-1, groups 4 and 5)
+
+No astronomer has checked this work. Nothing was sent to anyone. Dates are UTC, 25 December 2026. Programs: `open/code/ztf/`. Numbers: `open/ztf.json`.
+
+## CFHT (group 4)
+| Signal | Images | Result | Doubt |
+|---|---|---|---|
+| **C2** | 4 exposures of 40 s, gri filter, 20 July 2020 (day -23), 2501142p to 2501145p | **False by F1 as a steady point of light.** The whole cloud is on the chips. Nothing moves with it except 11 faint matches; each lies within 0.8 arcsec of an entry of the NSC DR2 catalogue made from other years, so none moves. Planted stars found: r 21.7 98 of 100, r 22.4 99 of 100 | One night only. The header zero point was 1.1 to 1.5 mag too bright (thin cloud) and was replaced by 25 to 27 Pan-STARRS stars. A spread-out source or one that fades by more than 0.7 mag is not excluded |
+| C39 | 4 of 40 s, day +51 | No test: at most 40% of the cloud on one of the four images, none on the others | |
+| C40 | 4 of 40 s, day +51 | No test: the cloud lies off the images | |
+| C70 | 3 of 40 s, day -7 | No test: no chip within 0.1 degree of the cloud (the list had asked for a wider circle) | |
+| C16 | 2 of 15 s in u, day +50 | Not opened as a test: too shallow in u for r 21 | One HSC exposure of 3 December 2019 is listed (HSCA19544400); its public cutouts were not reached |
+| C17, C51 | Gemini and WIRCam pointed images | Not used: small fields, K band or calibration frames | |
+
+**Control for C2.** Two known asteroids in the same four exposures, blurred to a cloud of 43 x 24 arcsec and searched blind the same way: (591295) found 0.5 arcsec from the JPL place at mag 22.45 (JPL V 22.2), with one false chain beside it 162 arcsec away; (514893) found 0.1 arcsec away at mag 21.1 (JPL V 21.1). A third, (785624), was on two of the four images only and could not be tested.
+
+## ZTF sums within 32 days (group 5)
+How: every public difference image that holds the middle of the cloud; own star shape as filter; local noise; pixels of catalogued stars and flagged pixels left out; no image above 15% of the weight or above its expected S/N + 2. All tracks of the cloud, grown outward from mid-sector. The same search on 168 equal clouds moved by 22 arcsec steps. Stars are planted one at a time at random orbits of the cloud that the search does not know, inside moved clouds. "Found" means above every moved cloud and within 3 arcsec.
+<!-- table -->
+| Signal | Images / nights | V (TESS) | S/N expected: TESS brightness / 0.7 mag fainter | Best S/N in the cloud | Highest of 168 moved clouds | p | Planted stars found: V, V + 0.7 | Reading |
+|---|---|---|---|---|---|---|---|---|
+| C33 | 22 / 8 | 20.9 | 13 / 7 | 5.9 | 6.7 (median 5.6) | 0.278 | 20 of 20, 10 of 20 | not there at the TESS brightness; fainter by 0.7 mag not excluded. Counts against it; open |
+| K1 | 38 / 16 | 21.6 | 12 / 7 | 8.5 | 7.6 (median 6.1) | 0.006 | 19 of 20, 4 of 20 | control |
+<!-- end -->
+**Controls.** K1 = (248835), sector 19, and K2 = (79360), sector 48: JPL track seen from TESS, nine points with 12 arcsec errors, then the same search. K1 is found (S/N 8.5, p 0.006, 0.6 arcsec from the JPL track). K2 is the highest place in its cloud at the right spot (1 arcsec) but with S/N 7.0 not above the highest moved cloud (7.4): only 11 usable images. So one of two controls passes, and the second fails for lack of images.
+
+**Mended on the way (same look):** the first version of the search used too few tracks and missed K1, whose S/N on the true path is 8.4; then it let a few noise peaks crowd out the rest. Both were mended on K1 only, with the results of C16 and C33 from the older versions already seen (no signal in either).
+**Doubts.** For the brightest signals the star mask may cover the object itself in the best images; planted stars do not show this loss. The images are those IRSA answered for; its search dropped many connections.

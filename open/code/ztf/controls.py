@@ -1,7 +1,7 @@
 """Known objects as controls: JPL track seen from TESS, nine points of a sector with 12 arcsec error each (seeded), then the same cloud class."""
 import sys, os, json, numpy as np, cloud; sys.path.insert(0, os.environ['S'] + '/wt/lead/tools/b'); import archives
 from search import known
-K = dict(K1=('248835', 19, 58815.3, 58840.6), K2=('79360', 48, 59607.4, 59635.))       # name, sector, first and last MJD of the sector
+K = dict(K1=('248835', 19, 58815.3, 58840.6), K2=('79360', 48, 59607.4, 59635.), K3=('308379', 19, 58815.3, 58840.6))       # name, sector, first and last MJD of the sector
 def make(no, seed=5, n=3000, cseed=0, **k):
     nm, sec, a, b = K[no]; f = os.environ['S'] + f'/ztf/{no}.json'
     if not os.path.exists(f):

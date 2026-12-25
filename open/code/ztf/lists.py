@@ -1,7 +1,7 @@
 """ZTF lists for many signals: python lists.py DAYS C16 C33 ... -> $S/ztf/lists/<no>_<days>.json"""
 import sys, os, json, time, collections, numpy as np, cloud, zl
 D = int(sys.argv[1]); P = os.environ['S'] + '/ztf/lists/'
-for no in sys.argv[2:]:
+for no in __import__('itertools').chain(sys.argv[2:]):
     f = f'{P}{no}_{D}.json'
     if os.path.exists(f): continue
     t0 = time.time(); C = cloud.Cloud(no, n=3000) if no[0] == 'C' else __import__('controls').make(no)

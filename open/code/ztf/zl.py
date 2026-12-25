@@ -3,7 +3,7 @@ list_(C, days) -> images (one row per quadrant) whose footprint holds the middle
 import os, io, re, csv, time, json, threading, numpy as np, requests
 from concurrent.futures import ThreadPoolExecutor
 UA = {'User-Agent': 'astro-research-client/1.0'}; SEM = threading.Semaphore(int(os.environ.get('NCON', 2))); TT = time.time(); tl = threading.local(); VERB = bool(os.environ.get('ZVERB'))
-def get(u, params=None, tries=12, timeout=60):
+def get(u, params=None, tries=40, timeout=60):
     e = ''
     for k in range(tries):
         if not hasattr(tl, 's'): tl.s = requests.Session()
@@ -14,7 +14,7 @@ def get(u, params=None, tries=12, timeout=60):
             if r.status_code in (400, 401, 403, 404): break
         except requests.RequestException as x: e = type(x).__name__; tl.s = requests.Session()
         if VERB: print('  retry', k, e, flush=True)
-        time.sleep(20 if '503' in e or '429' in e else .5 + .5 * k)
+        time.sleep(20 if '503' in e or '429' in e else min(10, 1 + k))
     raise RuntimeError(e)
 def mid(C, t):
     ra, de = C.places(t, 'ztf'); r0 = np.median((ra - ra[0] + 180) % 360 - 180) + ra[0]; d0 = np.median(de); return r0 % 360, d0, ((ra - r0 + 180) % 360 - 180) * np.cos(np.radians(d0)) * 3600, (de - d0) * 3600
@@ -25,7 +25,7 @@ def list_(C, days, t0=None, step=4., cols='obsjd,field,ccdid,qid,filtercode,file
     t0 = t0 or C.mjd0; W = np.arange(-days, days, step)
     def q(a):
         P = [mid(C, t0 + a + h)[:2] for h in (0, step / 2, step)]; c = np.cos(np.radians(P[1][1])); sz = 2 * max(max(abs((p[0] - P[1][0] + 180) % 360 - 180) * c, abs(p[1] - P[1][1])) for p in P) + .02
-        t = get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', dict(POS='%.5f,%.5f' % P[1], SIZE='%.4f' % sz, INTERSECT='OVERLAPS', COLUMNS=cols, ct='csv', WHERE='obsjd>=%.5f AND obsjd<%.5f' % (t0 + a + 2400000.5, t0 + a + step + 2400000.5)), timeout=170).text
+        t = get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', dict(POS='%.5f,%.5f' % P[1], SIZE='%.4f' % sz, INTERSECT='OVERLAPS', COLUMNS=cols, ct='csv', WHERE='obsjd>=%.5f AND obsjd<%.5f' % (t0 + a + 2400000.5, t0 + a + step + 2400000.5)), timeout=60).text
         if VERB: print('  window', a, len(t), '%.0fs' % (time.time() - TT), flush=True)
         return list(csv.DictReader(io.StringIO(t)))
     for a in W: mid(C, t0 + a)          # keep the orbit integration out of the threads

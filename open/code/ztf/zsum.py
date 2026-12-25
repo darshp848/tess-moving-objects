@@ -6,9 +6,9 @@
 import sys, os, json, time, math, warnings, numpy as np
 from scipy.ndimage import gaussian_filter, map_coordinates, shift, uniform_filter; from scipy.signal import fftconvolve; from scipy.spatial import cKDTree
 from numba import njit, get_num_threads
-warnings.filterwarnings('ignore'); S = os.environ['S'] + '/ztf/'; COL = dict(zg=.7, zr=0., zi=-.2); GRID = 22; CAP = .15; DENSE = 120000; TOL = 4.; STARS = not os.environ.get('NOSTARS')
+warnings.filterwarnings('ignore'); S = os.environ['S'] + '/ztf/'; COL = dict(zg=.7, zr=0., zi=-.2); GRID = 22; CAP = .15; DENSE = 120000; TOL = 4.; WIDE = 0.; NPL = 20; STARS = not os.environ.get('NOSTARS')
 def exp_sn(m, b): return float(10**(-.4 * (m - 25)) * np.sqrt(np.median(b[b > 0])))
-def maps(f, r, plants=None, rmag=21.5):
+def maps(f, r, plants=None, rmag=21.5, keep=None):
     """A, B on the 1 arcsec grid. plants: list of (E, N, r magnitude)."""
     z = np.load(f); d = z['d'].astype(float); psf = z['psf'].astype(float); psf = np.where(np.isfinite(psf), psf, 0); psf /= psf.sum(); cx, cy = z['cx'], z['cy']; zp = float(z['zp']); half = int(z['half']); P = psf.shape[0] // 2
     fin = np.isfinite(d) & (d > -1e4)
@@ -22,7 +22,8 @@ def maps(f, r, plants=None, rmag=21.5):
             if P < ix < d.shape[1] - P - 1 and P < iy < d.shape[0] - P - 1: d[iy - P:iy + P + 1, ix - P:ix + P + 1] += 10**(-.4 * (m + COL[r['f']] - zp)) * shift(psf, (y - iy, x - ix), order=3)
     star = np.unpackbits(z['star'])[:d.size].reshape(d.shape).astype(bool) if z['star'].size and STARS else np.zeros(d.shape, bool)          # pixels of catalogued stars (ZTF mask bit 1) are left out
     bad = ~fin | star | (np.abs(d - med) > 40 * sd); c = np.where(bad, 0, np.clip(d - med, -5 * sd, 5 * sd))**2; loc = np.sqrt(np.maximum(uniform_filter(c, 21), 0) / np.maximum(uniform_filter((~bad).astype(float), 21), .1)); s = np.maximum(sd, loc); w = np.where(bad, 0, 1 / s**2); d = np.where(bad, 0, d - med)
-    k = psf[::-1, ::-1]; g = 10**(.4 * (zp - 25 - COL[r['f']])); a = g * fftconvolve(d * w, k, 'same'); b = g * g * np.clip(fftconvolve(w, k * k, 'same'), 0, None); mb = np.median(b[~bad]); e = b < .4 * mb; a[e] = 0; b[e] = 0
+    if WIDE: Q = np.pad(psf, int(2 * WIDE)); psf = gaussian_filter(Q, WIDE / 2.355 / 1.01)          # filter for spread-out light
+    k = psf[::-1, ::-1]; g = 10**(.4 * (zp - 25 - COL[r['f']])); g_ = g; a = g * fftconvolve(d * w, k, 'same'); b = g * g * np.clip(fftconvolve(w, k * k, 'same'), 0, None); mb = np.median(b[~bad]); e = b < .4 * mb; a[e] = 0; b[e] = 0
     m5 = 25 - 2.5 * math.log10(5 / math.sqrt(mb))
     if not 18.5 < m5 < 22.3: return 'depth %.1f' % m5
     n = np.arange(-half, half + 1.); E, N = np.meshgrid(n, n); X = cx[0] + cx[1] * E + cx[2] * N; Y = cy[0] + cy[1] * E + cy[2] * N
@@ -31,6 +32,7 @@ def maps(f, r, plants=None, rmag=21.5):
     n = max(1.4826 * np.median(np.abs(v)), .8)
     if n > 1.8: return 'residuals %.1f' % n
     v = np.where(g, a / np.sqrt(np.where(g, b, 1)), 0); q = np.sqrt(np.maximum(uniform_filter(np.clip(v, -4 * n, 4 * n)**2, 61), 0) / np.maximum(uniform_filter(g.astype(float), 61), .05)); q = np.maximum(q, n).astype('f4')          # where star residuals raise the scatter, the weight goes down
+    if keep is not None: keep.update(w=w.astype('f4'), k=k.astype('f4'), g=g_, nq=(n * q if np.ndim(q) == 0 else q).astype('f4') * 1., n=n, cx=cx, cy=cy, lim=max(3.5, exp_sn(rmag, b / (q * q)) + 2), zp=zp, col=COL[r['f']], psf=psf)
     a /= q * q; b /= q * q; v = np.abs(a) / np.sqrt(np.where(g, b, 1)); bad = v > max(8, 2 * exp_sn(rmag, b) + 4); a[bad] = 0; b[bad] = 0
     lim = max(3.5, exp_sn(rmag, b) + 2); m = v > lim; a[m] = np.sign(a[m]) * lim * np.sqrt(b[m]); return a, b, m5          # one image never votes with more than the expected S/N + 2
 @njit(fastmath=True, cache=True)
@@ -92,26 +94,38 @@ class Run:
             s.blk.append((i, j)); i = j
     def p(s, r): return f"{S}cut/{s.no}/{r['name']}.npz"
     def load(s, plants):
-        A, B, K = [], [], []
+        A, B, K, KK = [], [], [], []
         for i, r in enumerate(s.L):
-            q = maps(s.p(r), r, None if plants is None else plants[i], s.V - .2)
+            K_ = {}; q = maps(s.p(r), r, None if plants is None else plants[i], s.V - .2, keep=K_)
             if isinstance(q, str): s.skip[q.split()[0]] = s.skip.get(q.split()[0], 0) + 1; continue
-            A.append(q[0]); B.append(q[1]); K.append(r)
+            A.append(q[0]); B.append(q[1]); K.append(r); KK.append(K_)
         if plants is not None: assert len(K) == len(s.L); 
-        s.L = K; W = np.array([b[b.shape[0] // 2 - 100:b.shape[0] // 2 + 101:7, ::7].mean() for b in B])
+        s.L = K; s.aux = KK; W = np.array([b[b.shape[0] // 2 - 100:b.shape[0] // 2 + 101:7, ::7].mean() for b in B])
         if plants is None:
             s.fr = np.ones(len(W))
             for _ in range(20): w = W * s.fr; s.fr = np.minimum(1, s.fr * np.minimum(1, CAP * w.sum() / w)) if len(W) > 7 else s.fr
             s.W = W * s.fr
         s.A = [a * f for a, f in zip(A, s.fr)]; s.B = [b * f for b, f in zip(B, s.fr)]; s.lim = None
+    def patch(s, px, py, mag):
+        """Adds one star in the raw cutouts and puts the new filtered values within 9 arcsec of it into the maps."""
+        s.old = []
+        for f, r in enumerate(s.L):
+            H = s.half[f]; x, y = int(round(px[f])) + H, int(round(py[f])) + H
+            if not (12 < x < 2 * H - 12 and 12 < y < 2 * H - 12): continue
+            u = s.aux[f]; P = u['psf'].shape[0] // 2; X = u['cx'] @ [1, px[f], py[f]]; Y = u['cy'] @ [1, px[f], py[f]]; ix, iy = int(round(X)), int(round(Y)); m = P + 12; hh, ww = u['w'].shape
+            if not (m < ix < ww - m - 1 and m < iy < hh - m - 1): continue
+            st = np.zeros((2 * m + 1, 2 * m + 1)); st[12:-12, 12:-12] = 10**(-.4 * (mag + u['col'] - u['zp'])) * shift(u['psf'], (Y - iy, X - ix), order=3); a = u['g'] * fftconvolve(st * u['w'][iy - m:iy + m + 1, ix - m:ix + m + 1], u['k'], 'same'); n_ = np.arange(-9, 10.); E, N = np.meshgrid(n_ + x - H, n_ + y - H)
+            Xg = u['cx'][0] + u['cx'][1] * E + u['cx'][2] * N - ix + m; Yg = u['cy'][0] + u['cy'][1] * E + u['cy'][2] * N - iy + m; w = np.s_[y - 9:y + 10, x - 9:x + 10]; q = map_coordinates(a, [Yg, Xg], order=1) / u['nq'][w]**2; b = s.B[f][w]; q = np.where(b > 0, q, 0); s.old.append((f, w, s.A[f][w].copy())); t = s.A[f][w] + q * s.fr[f]; top = u['lim'] * np.sqrt(b * s.fr[f]); s.A[f][w] = np.clip(t, -np.maximum(top, np.abs(s.A[f][w])), top)
+    def unpatch(s):
+        for f, w, a in s.old: s.A[f][w] = a
     def prep(s):
         """Linear form of the cloud: track = place at mid-sector + 5 numbers times fixed shapes (exact to 0.1 arcsec), and the windows of the growing search."""
         s.pc = s.pc[:, :5]; F = len(s.L); M = s.sh.reshape(len(s.sh), -1); s.shm = M.mean(0); p0 = s.pc.mean(0); s.pc = s.pc - p0; g = np.random.default_rng(3).choice(len(M), 20000); Gc = np.linalg.lstsq(s.pc[g], M[g] - s.shm, rcond=None)[0]; s.G = np.zeros((7, 2 * F)); s.G[0, :F] = 1; s.G[1, F:] = 1; s.G[2:] = Gc; s.linerr = float(np.percentile(np.abs(s.pc[g] @ Gc + s.shm - M[g]), 99))
         ok = np.flatnonzero(s.keep); s.tree = cKDTree(np.concatenate([s.pc[ok], s.pc[s.nreal:]])); s.sd = np.r_[0, 0, s.pc.std(0)]; dt = np.abs(np.array([r['t'] for r in s.L]) - s.C.mjd0); s.win = []
         for w in np.unique(np.ceil(dt * 2) / 2)[::-1]:          # windows shrink from all images to those near mid-sector, about 10% of the weight at a time
-            g = dt <= w
+            g = (dt <= w) & getattr(s, 'sel', np.ones(len(dt), bool))
             if s.win and s.W[g].sum() > s.W[s.win[-1]].sum() - .08 * s.W.sum(): continue
-            if g.sum() < 3 or (s.win and s.W[g].sum() < .2 * s.W.sum()): break
+            if g.sum() < 3 or (s.win and s.W[g].sum() < .2 * s.W[s.win[0]].sum()): break
             n, u = s.shapes(g); s.win.append(g)
             if n <= s.nsh: break
         s.win = s.win[::-1]; s.first = u; s.cells = n
@@ -122,19 +136,20 @@ class Run:
     def ev(s, A, B, off, g, th): X = th.astype('f4') @ s.Gf[:, np.r_[g, g]] + s.shm[np.r_[g, g]].astype('f4'); n = int(g.sum()); o = fast(s.AB, off[g], np.ascontiguousarray(X[:, :n]), np.ascontiguousarray(X[:, n:])); return o[:, 0] / np.sqrt(np.maximum(o[:, 1], 1e-9))
     def search(s, nsh=7000, inner=162, K=int(os.environ.get('KEEP', 300)), M=int(os.environ.get('KIDS', 40)), only=None, trace=None):
         """Growing search. First the images near mid-sector on a full set of tracks; the KEEP best trials of every region then grow with the window, with fresh tracks of the cloud around each."""
-        s.nsh = nsh; h = inner; n = 2 * h + 1
+        s.nsh = nsh; h = inner; n = 2 * h + 1; one = list(only)[0] if only and len(only) == 1 else None; R = max(s.R0, 6.); shx = np.zeros(2, int)
         if not hasattr(s, 'win'): s.prep()
+        if one is not None: h = int(R) + 3; n = 2 * h + 1; shx = np.array(one) * GRID          # one region only: small area around it
         g = s.win[0]; F = len(s.L); ix = s.first; A_, B_, sx, sy = [], [], [], []; X = s.pc[ix] @ s.G[2:] + s.shm; fit = np.ones(len(ix), bool)
         for i, j in s.blk:
             m = [f for f in range(i, j) if g[f]]
-            if m: A_.append(np.sum([s.A[f] for f in m], 0)); B_.append(np.sum([s.B[f] for f in m], 0)); sx.append(X[:, m].mean(1)); sy.append(X[:, [f + F for f in m]].mean(1)); fit &= (np.abs(sx[-1]) + h + 1 < A_[-1].shape[0] // 2) & (np.abs(sy[-1]) + h + 1 < A_[-1].shape[0] // 2)
-        A, off = lay(A_); B, _ = lay(B_); ix = ix[fit]; s.lost = 1 - fit.mean(); s.nshape = len(ix); NC = 10; bs = np.zeros((NC, n, n), np.float32); bt = np.zeros((NC, n, n), np.int32); SX = np.rint(np.array(sx).T[fit]).astype(np.int64); SY = np.rint(np.array(sy).T[fit]).astype(np.int64); pm = np.random.default_rng(5).permutation(len(ix)); ix, SX, SY = ix[pm], SX[pm], SY[pm]
+            if m: A_.append(np.pad(np.sum([s.A[f] for f in m], 0), 130)); B_.append(np.pad(np.sum([s.B[f] for f in m], 0), 130)); sx.append(X[:, m].mean(1)); sy.append(X[:, [f + F for f in m]].mean(1)); fit &= (np.abs(sx[-1]) + inner + 1 < A_[-1].shape[0] // 2) & (np.abs(sy[-1]) + inner + 1 < A_[-1].shape[0] // 2)
+        A, off = lay(A_); B, _ = lay(B_); ix = ix[fit]; s.lost, s.nshape = (1 - fit.mean(), len(ix)) if one is None else (s.lost, s.nshape); NC = 10; bs = np.zeros((NC, n, n), np.float32); bt = np.zeros((NC, n, n), np.int32); SX = np.rint(np.array(sx).T[fit]).astype(np.int64); SY = np.rint(np.array(sy).T[fit]).astype(np.int64); SX += shx[0]; SY += shx[1]; pm = np.random.default_rng(5).permutation(len(ix)); ix, SX, SY = ix[pm], SX[pm], SY[pm]
         for c in range(NC): coarse(A, B, off, SX[c::NC].copy(), SY[c::NC].copy(), n, bs[c], bt[c]); bt[c] = bt[c] * NC + c          # ten groups of tracks, so that ten different ones survive at every place
-        A, off = lay(s.A); B, _ = lay(s.B); s.AB = np.stack([A, B], -1).astype('f4'); s.Gf = s.G.astype('f4'); R = max(s.R0, 6.); m = int((h - R) // GRID); yy, xx = np.mgrid[-h:h + 1, -h:h + 1]; out = {}; rg = np.random.default_rng(2); Pi = np.diag(1 / np.r_[(R / 2)**2, (R / 2)**2, np.maximum(s.sd[2:], .05)**2]); LL = [np.linalg.cholesky(np.linalg.inv(Pi + s.metric(w))) for w in s.win]          # moves that shift the window by about 1 arcsec and are free outside it
+        A, off = lay(s.A); B, _ = lay(s.B); s.AB = np.stack([A, B], -1).astype('f4'); s.Gf = s.G.astype('f4'); m = int((inner - R) // GRID); yy, xx = np.mgrid[-h:h + 1, -h:h + 1]; out = {}; rg = np.random.default_rng(2); Pi = np.diag(1 / np.r_[(R / 2)**2, (R / 2)**2, np.maximum(s.sd[2:], .05)**2]); LL = [np.linalg.cholesky(np.linalg.inv(Pi + s.metric(w))) for w in s.win]          # moves that shift the window by about 1 arcsec and are free outside it
         for j in range(-m, m + 1):
             for i in range(-m, m + 1):
                 if only and (i, j) not in only: continue
-                d = (xx - i * GRID)**2 + (yy - j * GRID)**2 <= R * R; y, x = np.nonzero(d); y, x, q = np.tile(y, NC), np.tile(x, NC), np.repeat(np.arange(NC), len(y)); o = np.argsort(-bs[q, y, x])[:K]; th = np.c_[x[o] - h, y[o] - h, s.pc[ix[bt[q[o], y[o], x[o]]]]].astype(float); c = np.array([i, j]) * GRID
+                d = (xx + shx[0] - i * GRID)**2 + (yy + shx[1] - j * GRID)**2 <= R * R; y, x = np.nonzero(d); y, x, q = np.tile(y, NC), np.tile(x, NC), np.repeat(np.arange(NC), len(y)); o = np.argsort(-bs[q, y, x])[:K]; th = np.c_[x[o] - h + shx[0], y[o] - h + shx[1], s.pc[ix[bt[q[o], y[o], x[o]]]]].astype(float); c = np.array([i, j]) * GRID
                 for a, w in enumerate(s.win):
                     rounds = ([(LL[a - 1], 1., 2 * M, 4)] if a else []) + [(LL[a], .8, M, 1), (LL[a], .4, M, 1)] + ([(LL[a], .25, M, 1)] if a == len(s.win) - 1 else []); o = [0]; Q = np.linalg.cholesky(s.metric(w) + 1e-6 * np.eye(7))
                     for L, f, nk, top in rounds:          # every trial follows its own best child, so that a few high noise peaks do not crowd out the rest
@@ -159,13 +174,10 @@ def main(no, days=32, make=None, truth=None, plant=True, nsh=int(os.environ.get(
     if truth: R, D = truth(T); ex = ((R - s.mid[:, 0] + 180) % 360 - 180) * np.cos(np.radians(s.mid[:, 1])) * 3600; ey = (D - s.mid[:, 1]) * 3600; out['miss_arcsec'] = round(float(np.median(np.hypot(X - ex, Y - ey))), 2)
     s.log(json.dumps({k: v for k, v in out.items() if k != 'track'}), flush=True)
     if plant:
-        rg = np.random.default_rng(7); A0, B0 = s.A, s.B; m = max(abs(k[0]) for k in F); pos = [(i, j) for i in range(-m, m + 1) for j in range(-m, m + 1) if (i, j) != (0, 0) and (i + m) % 2 == 0 and (j + m) % 2 == 0]; rg.shuffle(pos); pos = pos[:48]; orbs = rg.choice(len(s.Xo), len(pos)); dm = np.where(np.arange(len(pos)) % 2, .7, 0.); out['planted'] = {}
-        s.load([[(s.Xo[o, 0, f] + i * GRID, s.Xo[o, 1, f] + j * GRID, r + d) for o, (i, j), d in zip(orbs, pos, dm)] for f in range(len(s.L))]); G = s.search(nsh, only=set(pos))
-        for lab, d in (('V', 0.), ('V+0.7', .7)):
-            res = []
-            for o, k, q in zip(orbs, pos, dm):
-                if q == d: X, Y = s.track(G[k]); e = np.hypot(X - s.Xo[o, 0] - k[0] * GRID, Y - s.Xo[o, 1] - k[1] * GRID); z = np.argsort(e); e = float(e[z][np.searchsorted(np.cumsum(s.W[z]), s.W.sum() / 2)]); res.append((round(G[k][0], 1), round(e, 1)))
-            out['planted'][lab] = dict(r=round(r + d, 2), above_limit=int(sum(v[0] > thr for v in res)), and_right_place=int(sum(v[0] > thr and v[1] < 3 for v in res)), of=len(res), sn_median=round(float(np.median([v[0] for v in res])), 1), miss_median=round(float(np.median([v[1] for v in res])), 1), lowest=sorted(res)[:4]); s.log(no, lab, out['planted'][lab], flush=True)
+        rg = np.random.default_rng(7); A0, B0 = s.A, s.B; m = max(abs(k[0]) for k in F); pos = [(i, j) for i in range(-m, m + 1) for j in range(-m, m + 1) if max(abs(i), abs(j)) > 1]; rg.shuffle(pos); pos = pos[:2 * NPL]; orbs = rg.choice(len(s.Xo), len(pos), replace=False); dm = np.where(np.arange(len(pos)) % 2, .7, 0.); out['planted'] = {}; res = {0.: [], .7: []}; far = GRID * 3
+        for o, k, d in zip(orbs, pos, dm):          # one star at a time in the images: only its own patch is exchanged
+            px, py = s.Xo[o, 0] + k[0] * GRID, s.Xo[o, 1] + k[1] * GRID; s.patch(px, py, r + d); G = s.search(nsh, only={k}); X, Y = s.track(G[k]); e = np.hypot(X - px, Y - py); z = np.argsort(e); e = float(e[z][np.searchsorted(np.cumsum(s.W[z]), s.W.sum() / 2)]); res[d].append((round(G[k][0], 1), round(e, 1))); s.unpatch()
+        for lab, d in (('V', 0.), ('V+0.7', .7)): q = res[d]; out['planted'][lab] = dict(r=round(r + d, 2), above_limit=int(sum(v[0] > thr for v in q)), and_right_place=int(sum(v[0] > thr and v[1] < 3 for v in q)), of=len(q), sn_median=round(float(np.median([v[0] for v in q])), 1), miss_median=round(float(np.median([v[1] for v in q])), 1), lowest=sorted(q)[:4]); s.log(no, lab, out['planted'][lab], flush=True)
         s.A, s.B = A0, B0
     out['sec'] = round(time.time() - s.t0); return out
 def orb(s, k):
