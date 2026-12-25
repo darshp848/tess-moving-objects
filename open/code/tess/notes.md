@@ -31,3 +31,5 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C39 has weak light in two more sectors.** S44 4-2 gives S/N 5.8 and S45 2-4 gives 3.8, both under the limit of 6. All three tracks lie on one orbit (chance 0.94, r 12 au, i 21 degrees). That comparison was made after both peaks were known. It stays open.
 
 **C78 is not in S70 4-2** on the orbit with its two ground places: S/N 0.3, lower than all 60 planted copies (V 22.55 and 23.05). F2 as written asks for more, so C78 is not called false here.
+
+**Credit.** C28 is DSO0004, listed by Frank Liao on SkyDex. It is known to others. The match in Sector 8 is a passed test of the method on that object.

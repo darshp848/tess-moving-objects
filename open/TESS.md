@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 02:20 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 02:33 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -36,11 +36,14 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 
 **C78 is not in S70 4-2** on the orbit with its two ground places: S/N 0.3, lower than all 60 planted copies (V 22.55 and 23.05). F2 as written asks for more, so C78 is not called false here.
 
+**Credit.** C28 is DSO0004, listed by Frank Liao on SkyDex. It is known to others. The match in Sector 8 is a passed test of the method on that object.
+
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
 
 | signal | chip | S/N in the box | chance | 95% of moved clouds under | copies, same flux | copies, 0.5 mag fainter | beat the box | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|
+| C13 | S42 3-1 | 0.8 | 0.987 | 4.4 | 0/24 (median 3.65) | 0/24 | 24/24 | 5 of 6 | not seen, but no F2: this sector is not deep enough |
 | C69 | S43 2-2 | 9.6 | 0.003 | 3.1 | 21/24 (median 6.22) | 2/24 | 0/24 | 6 of 6 | strong: joint fit needed |
 | C72 | S43 2-2 | 4.1 | 0.036 | 4.0 | 24/24 (median 7.88) | 9/24 | 24/24 | 6 of 6 | not seen, but no F2: this sector is not deep enough |
 | C39 | S44 4-2 | 5.8 | 0.003 | 3.9 | 5/24 (median 4.03) | 1/24 | 1/24 | 1 of 4 | light at S/N 5 or more: look closer |
@@ -57,6 +60,12 @@ Known objects treated the same way (track in the other sector blurred, then clou
 
 | chip | object | V | r au | px/day | S/N | chance | miss px | found |
 |---|---|---|---|---|---|---|---|---|
+| S42 3-1 | (353350) 2010 VA116 | 21.3 | 5.314 | 12.55 | 8.22 | 0.0066 | [0.4, 0.5, 0.3] | yes |
+| S42 3-1 | (365918) 2011 WL136 | 21.64 | 5.294 | 12.13 | 7.0 | 0.0233 | [0.4, 0.5, 0.3] | yes |
+| S42 3-1 | (589335) 2009 SN412 | 21.7 | 5.039 | 14.55 | 4.67 | 0.0365 | [1.0, 0.5, 0.1] | no |
+| S42 3-1 | (602134) 2014 DN119 | 21.83 | 5.298 | 13.02 | 6.99 | 0.0066 | [0.4, 0.7, 0.2] | yes |
+| S42 3-1 | (598404) 2008 RC172 | 21.73 | 5.182 | 13.46 | 7.47 | 0.0199 | [0.9, 0.3, 0.5] | yes |
+| S42 3-1 | (546527) 2010 VO225 | 20.95 | 5.017 | 14.04 | 13.38 | 0.0033 | [0.4, 0.3, 0.4] | yes |
 | S43 2-2 | (432356) 2009 VV110 | 20.53 | 5.11 | 15.76 | 20.42 | 0.0033 | [1.2, 1.0, 0.2] | yes |
 | S43 2-2 | (266979) 2010 WC16 | 20.57 | 5.046 | 13.53 | 26.86 | 0.0033 | [0.7, 0.9, 0.4] | yes |
 | S43 2-2 | (225624) 2001 BJ39 | 20.59 | 5.267 | 13.95 | 26.99 | 0.0033 | [0.6, 0.9, 0.5] | yes |
@@ -97,6 +106,7 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C2 | 12.2 | 8.7 | 5.0 / 6.5 | 0.50 | 3.5 | 1.7 x 1.2 (1.7) | 1.00 (0.0) | 8.9 | 8.79 / None | F3 wide (narrowly) |
 | C24 | 8.9 | 2.5 | 9.2 / 10.4 | 1.00 | 2.7 | 0.8 x 0.5 (1.1) | 0.21 (2.4) | 1.8 | 2.08 / 2.13 | F4 |
 | C33 | 10.2 | 7.2 | 14.6 / 17.7 | 1.00 | 2.8 | 4.3 x 1.0 (1.1) | 0.54 (1.1) | 7.1 | 5.97 / None | F3 wide |
+| C38 | 9.4 | 6.9 | 2.0 / 3.2 | 0.00 | 3.4 | 1.0 x 0.8 (4.0) | 0.77 (0.9) | 6.9 | 6.96 / 6.93 | none |
 | C39 | 9.3 | 8.8 | 4.3 / 5.8 | 0.28 | 3.2 | 1.1 x 1.0 (1.7) | 0.88 (0.5) | 8.1 | 8.85 / None | none |
 | C40 | 9.1 | 9.3 | 4.3 / 5.9 | 0.36 | 2.8 | 2.0 x 1.3 (1.8) | 0.55 (2.6) | 9.4 | 9.35 / 9.36 | F3 wide |
 | C41 | 9.1 | 1.8 | 3.9 / 7.2 | 0.64 | 2.7 | 2.1 x 0.7 (2.6) | 0.03 (1.2) | 1.4 | 1.11 / None | none |
@@ -109,6 +119,7 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C70 | 11.9 | 6.8 | 3.4 / 5.3 | 0.17 | 3.2 | 1.3 x 1.0 (1.8) | 0.77 (0.8) | 7.0 | 6.73 / None | none |
 | C71 | 11.0 | 8.9 | 2.8 / 4.3 | 0.06 | 3.5 | 1.4 x 1.7 (2.6) | 0.54 (2.1) | 8.9 | 9.06 / 9.04 | F3 wide |
 | C74 | 10.1 | 8.7 | 3.1 / 4.1 | 0.00 | 2.6 | 0.9 x 1.1 (3.5) | 0.78 (1.1) | 8.7 | 8.71 / None | none |
+| C75 | 9.9 | 6.8 | 2.5 / 4.0 | 0.00 | 2.8 | 1.1 x 1.1 (3.2) | 0.57 (1.9) | 6.7 | 6.93 / None | none |
 | K717021 | 16.0 | 13.7 | 7.5 / 9.1 | 1.00 | 2.6 | 1.0 x 1.0 (1.4) | 0.95 (0.3) | 13.2 | 13.73 / None | none |
 
 ### 2b. The same path without the hours in which a listed asteroid (V 15 to 24) is within 3 pixels
@@ -118,6 +129,7 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 |---|---|---|---|---|---|---|---|
 | C2 | 11 | 8.7 | 8.5 | 8.7 | 0.45 | 0.01 | (154963) 2004 TG220 (19.36, 0.01) |
 | C33 | 16 | 7.2 | 6.8 | 7.0 | 0.47 | 0.01 | (241394) 2008 SN309 (20.39, 0.01) |
+| C38 | 6 | 6.9 | 7.0 | 6.9 | 0.31 | 0.00 | 2013 GN168 (22.89, 0.00) |
 | C39 | 30 | 8.8 | 8.4 | 8.5 | 0.29 | 0.04 | (170089) 2002 XR35 (19.4, 0.02) |
 | C40 | 179 | 9.3 | 2.1 | 7.5 | 0.31 | 0.34 | (235307) 2003 UX112 (20.44, 0.18) |
 | C41 | 9 | 1.8 | 1.5 | 1.8 | 0.19 | 0.01 | (248142) 2004 TH60 (19.97, 0.01) |
@@ -129,4 +141,5 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C65 | 136 | 6.4 | 1.8 | 5.6 | 0.25 | 0.28 | (238900) 2005 YT163 (20.26, 0.12) |
 | C71 | 18 | 8.9 | 7.5 | 8.7 | 0.48 | 0.05 | (149137) 2002 ER86 (19.2, 0.03) |
 | C74 | 8 | 8.7 | 8.6 | 8.6 | 0.33 | 0.01 | 2021 GS5 (19.13, 0.01) |
+| C75 | 6 | 6.8 | 6.4 | 6.8 | 0.30 | 0.03 | (154871) 2004 RZ105 (19.21, 0.03) |
 | K717021 | 606 | 13.7 | -9.0 | 0.0 | 0.48 | 0.52 | (717021) 2016 ND21 (21.86, 0.49) |
