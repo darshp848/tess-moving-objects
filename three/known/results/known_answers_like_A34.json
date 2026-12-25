@@ -1,0 +1,332 @@
+{
+"C/2020 H6 (ATLAS)": {
+"tracklets": 662,
+"years": [
+2020.3,
+2024.0
+],
+"found": 659,
+"found_years": [
+2020.3,
+2024.0
+],
+"joint_fit": {
+"verdict": "DIFFERENT",
+"why": null,
+"rms_alone": 0.569,
+"rms_joint": 0.594,
+"ours_max_sigma": 5.18,
+"ours_chance": 1.348450072145693e-05,
+"converged": true,
+"n": 2108
+},
+"other_names_kept": 6,
+"verdicts_of_others": {
+"NOT DECIDED": 3,
+"DIFFERENT": 3
+},
+"others_not_different": [
+[
+"K01X00Q",
+162,
+"no convergence"
+],
+[
+"K05D00D",
+88,
+"no convergence"
+],
+[
+"K19S61W",
+50,
+"no convergence"
+]
+]
+},
+"195P/Hill": {
+"tracklets": 363,
+"years": [
+1993.2,
+2026.3
+],
+"found": 358,
+"found_years": [
+1993.2,
+2026.3
+],
+"joint_fit": {
+"verdict": "PASSES 2+3",
+"why": null,
+"rms_alone": 0.207,
+"rms_joint": 0.307,
+"ours_max_sigma": 1.92,
+"ours_chance": 0.7062606749202941,
+"converged": true,
+"n": 4
+},
+"other_names_kept": 40,
+"verdicts_of_others": {
+"DIFFERENT": 33,
+"NOT DECIDED": 7
+},
+"others_not_different": [
+[
+"K06V13T",
+167,
+"no convergence"
+],
+[
+"K07A12B",
+47,
+"no convergence"
+],
+[
+"K07U12L",
+262,
+"no convergence"
+],
+[
+"K08R24W",
+67,
+"no convergence"
+],
+[
+"CJ75T010",
+196,
+"no convergence"
+],
+[
+"CJ77H010",
+43,
+"no convergence"
+],
+[
+"CK10H010",
+54,
+"no convergence"
+]
+]
+},
+"2010 KG12": {
+"tracklets": 19,
+"years": [
+2010.4,
+2025.5
+],
+"found": 19,
+"found_years": [
+2010.4,
+2025.5
+],
+"joint_fit": {
+"verdict": "PASSES 2+3",
+"why": null,
+"rms_alone": 0.31,
+"rms_joint": 0.31,
+"ours_max_sigma": 1.17,
+"ours_chance": 0.9997499929001916,
+"converged": true,
+"n": 79
+},
+"other_names_kept": 40,
+"verdicts_of_others": {
+"DIFFERENT": 30,
+"NOT DECIDED": 10
+},
+"others_not_different": [
+[
+"K07G01U",
+133,
+"no convergence"
+],
+[
+"K08J00Q",
+45,
+"no convergence"
+],
+[
+"K10R16E",
+8,
+"no convergence"
+],
+[
+"K10U07G",
+30,
+"no convergence"
+],
+[
+"K11SA8E",
+118,
+"no convergence"
+],
+[
+"K11SA8H",
+58,
+"no convergence"
+],
+[
+"K11T09S",
+104,
+"no convergence"
+],
+[
+"K12V06S",
+24,
+"no convergence"
+],
+[
+"K22G00L",
+54,
+"no convergence"
+],
+[
+"0325PK09L020",
+1132,
+"no convergence"
+]
+]
+},
+"2018 MO8": {
+"tracklets": 54,
+"years": [
+2016.0,
+2019.7
+],
+"found": 54,
+"found_years": [
+2016.0,
+2019.7
+],
+"joint_fit": {
+"verdict": "DIFFERENT",
+"why": null,
+"rms_alone": 0.301,
+"rms_joint": 0.307,
+"ours_max_sigma": 4.03,
+"ours_chance": 0.0023706659432563733,
+"converged": true,
+"n": 163
+},
+"other_names_kept": 40,
+"verdicts_of_others": {
+"DIFFERENT": 25,
+"NOT DECIDED": 15
+},
+"others_not_different": [
+[
+"K16B65H",
+43,
+"no convergence"
+],
+[
+"K22O06C",
+21,
+"no convergence"
+],
+[
+"K23Q08B",
+12,
+"no convergence"
+],
+[
+"0006P",
+3732,
+"no convergence"
+],
+[
+"0007P",
+1773,
+"no convergence"
+],
+[
+"0022P",
+6232,
+"no convergence"
+],
+[
+"CJ59Q010",
+22,
+"no convergence"
+],
+[
+"CJ59Q020",
+24,
+"no convergence"
+],
+[
+"CJ59Y010",
+37,
+"no convergence"
+],
+[
+"CJ63F010",
+25,
+"no convergence"
+],
+[
+"CJ66P010",
+230,
+"no convergence"
+],
+[
+"CJ66T010",
+50,
+"no convergence"
+],
+[
+"CJ67Y010",
+198,
+"no convergence"
+],
+[
+"CJ68N010",
+139,
+"no convergence"
+],
+[
+"CJ73E010",
+856,
+"no convergence"
+]
+]
+},
+"2022 GK11": {
+"tracklets": 62,
+"years": [
+2022.2,
+2025.7
+],
+"found": 62,
+"found_years": [
+2022.2,
+2025.7
+],
+"joint_fit": {
+"verdict": "PASSES 2+3",
+"why": null,
+"rms_alone": 0.163,
+"rms_joint": 0.163,
+"ours_max_sigma": 1.25,
+"ours_chance": 0.9820695735099848,
+"converged": true,
+"n": 187
+},
+"other_names_kept": 31,
+"verdicts_of_others": {
+"DIFFERENT": 29,
+"NOT DECIDED": 2
+},
+"others_not_different": [
+[
+"K14E24H",
+65,
+"no convergence"
+],
+[
+"K17F91S",
+96,
+"no convergence"
+]
+]
+}
+}

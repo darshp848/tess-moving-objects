@@ -77,7 +77,7 @@ Fitted with the places the Center gives out today. All are different (27 pairs, 
 - **A33 and A35:** the same answer. A33 kept 2014 SE299 (an asteroid at 3.2 au), Zhulong and 2014 FG71, all different. A35 kept nothing.
 - **A34:** 1,181 tracklets of 770 names inside the wide limits, where moved copies give 1,222 on average. No name fits. 36 stay "not decided" by the letter, because our program finds no orbit for such near objects. They are asteroids and comets with orbits of their own. 34 of these are at least 24 degrees from A34 at our images. The other two, 2014 HF315 and 2015 WE44, are listed today as asteroids at 2.2 au.
 - **A34, wide screen:** the error region itself, bent as it is, at all dates. Kept, with the average of 100 moved copies: isolated tracklets 17 (22.5), unnumbered objects 211 (213.5), comets 162 (170.3), circulars 1 (0.3), all others 0. **No object fits.** 24 names (10 comets, 14 asteroids) are "not decided" by the letter, for the same reason as above.
-- Of the 17 isolated tracklets one passed the looser fit of the wide program, P10Cxvv with 2 positions. Moved copies give 1.2 each. The main orbit rules it out. No tracklet with 3 or more positions passed, in the real list or in 100 copies.
+- Of the 17 isolated tracklets one passed the looser fit of the wide program, P10Cxvv with 2 positions. Moved copies give 1.2 each. The main orbit rules it out. No tracklet with 3 or more positions passed, in the real list or in 100 copies. Six with 4 or 9 positions, five of them from station G96, failed by only 1 to 3 arcsec. Because true matches can fail closely (see known answers), they were tried again with the main orbit: 546 to 8,779 arcsec from our place, all different (`results/named_tracklets_A34.json`).
 - An extra screen of 242,286 listed orbits against the wide region kept none (0.4 by chance).
 
 ## Size of the error region
@@ -105,7 +105,8 @@ These are formal errors. The review of A14 found that errors shared by a night c
 - **Known distant objects treated like ours:** 8 objects, one a comet, two on orbits tilted over 90 degrees. The orbit came from 8 to 12 of their positions in about 1 to 2 years. The position screen gave back 772 of 784 tracklets. 2005 BW49 lost 4 at dates where S is over 1 degree; the comet C/2014 UN271 lost 8 of 564.
 - **Planted tracklets:** 40 for each object, hidden in the real list of isolated tracklets, at random dates from 1990 to 2026. The position screen found 120 of 120 with the main orbit. With the first orbit it found 80 of 80 for A33 and A35, but **6 of 40 for A34**; the wide screen found 40 of 40 for A34.
 - **The joint fit is too strict for some true tracklets.** 19 of the 120 planted ones came out "different" with the main orbit, because the rms may grow by only 0.15 arcsec and the planted noise was 0.2. Their rms in the joint fit is 1.0 arcsec at most. The real kept ones miss by 78 arcsec or more, so no verdict here hangs on this limit.
-- **Known objects cut down to what we first had of A34** (images of 8 days and a made TESS-like track): being run, to be added here.
+- **Five known objects cut down to what we first had of A34:** 6 real positions within 8 days and a made track like that of TESS, loose by 10 arcsec, 57 days earlier. They are comets C/2020 H6 and 195P, and 2010 KG12, 2018 MO8 and 2022 GK11 (q 4.4 to 5.0 au). The wide screen gave back 1,152 of 1,160 tracklets at dates up to 31 years away.
+- **Their joint fits:** three pass. **Two true matches fail:** C/2020 H6 and 2018 MO8 have a largest miss of 5.2 and 4.0 sigma among "our" six. I had assumed 0.2 arcsec for them, and they scatter more. The rms of all positions grew by only 0.03 arcsec or less. So a true match can fail this rule by a few sigma. Every pair of A33, A34 and A35 fails by far more (at least 25 sigma and 78 arcsec with the main orbit). Of 157 other names fitted for these five, none passes; 37 found no orbit.
 
 ## Lists
 | List | State | Size |
@@ -125,7 +126,7 @@ These are formal errors. The review of A14 found that errors shared by a night c
 
 ## Doubts and what was not checked
 1. **A34 hangs on the September 2018 images.** The search that found them did not pass its own rule; a later prediction did. If they are something else, only the first-orbit result holds: no match, weak.
-2. **A33:** without the image of 20 February 2017 its place moves by up to 40 arcsec in 1970 and 16 in 2015, inside the limits. No other single night of the three objects matters more (`results/leave_out.json`).
+2. **A33:** the image of 20 February 2017 did not pass its own chance limit; it counts only together with a sum of images of 2014 (`../pred/A33.md`). Without the image of 20 February 2017 its place moves by up to 40 arcsec in 1970 and 16 in 2015, inside the limits. No other single night of the three objects matters more (`results/leave_out.json`).
 3. Positions of numbered objects were not read (9 GB). They were compared by their orbits, and all of them at the dates of our images.
 4. An object with a designation, seen only after April 2026 and without a listed orbit, would not be found. An inner-looking short orbit seen only after April 2026 was tested by its orbit, not by its places.
 5. Lists that their authors hold back: about 110 OrbitSift objects have no public places. Some SkyDex objects have none either. Positions inside program code there were not read.
