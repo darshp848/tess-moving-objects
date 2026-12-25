@@ -13,7 +13,7 @@
 ],
 "C10": [
 "nothing",
-"GCT0013 rejected: too slow by 0.8 px/day (its curve leaves the track by 4 arcmin at the ends), 1.7 mag too faint. 2026 XE3 is 8 arcmin away and moves in another direction; it is the peak (616.9, 1740.1) of the same field"
+"GCT0013 rejected: too slow by 0.8 px/day (its curve leaves the track by 4 arcmin at the ends), 1.7 mag too faint. 2026 XE3 is 8 arcmin away and moves in another direction; it is the peak (616.9, 1740.1) of the same field. GCT0240: motion differs by 6%, curve 2 arcmin off"
 ],
 "C36": [
 "nothing",
@@ -77,7 +77,7 @@
 ],
 "C79": [
 "nothing",
-"2025 MZ395: no joint orbit"
+"2025 MZ395: no joint orbit. Two ground nights leave the orbit loose"
 ],
 "C80": [
 "nothing",
@@ -98,5 +98,17 @@
 "C73": [
 "nothing",
 "Seen again (A34), see the section above; no listed object fits"
+],
+"C28": [
+"known: DSO0004 (Frank Liao)",
+"Candidate comet, on SkyDex since 17 December 2026; same orbit, all 27 published places fit. Missed in the first run, see \"A miss and its repair\""
+],
+"C25": [
+"nothing",
+"Now with a second sector (S46); nearest catalogue orbit 6.2 arcmin, an asteroid"
+],
+"C64": [
+"nothing",
+"H500687 was about 50 deg away"
 ]
 }

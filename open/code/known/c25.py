@@ -1,0 +1,34 @@
+"""C25 with its second sector (S46): orbit from the S47 track and the S46 place, against all lists. c25.py KNOWNDIR TRACKS.json"""
+import sys; from tight import *; import glob
+Y0 = np.array([-3.102613807973, 4.454304113576, 3.159113844321, -.007979567037, -.002774689277, -.001533980546]); EP0 = 2459593.342455; yb = Y0 - np.r_[A.S[0, 10].compute(EP0), A.S[0, 10].compute(EP0 + .5) - A.S[0, 10].compute(EP0 - .5)] / A.AU
+hel = lambda t: np.stack([np.interp(t, TESS[:, 0], TESS[:, j]) for j in (1, 2, 3)], 1) - A.S[0, 10].compute(t).T / A.AU
+t1 = np.array([59564.631 + 2400000.5]); m = model(yb, EP0, t1, hel(t1), T, gm, G0, 4.)[0]; u = A.uv(129.2028, 30.9612); print('given state at the S46 place: off %.1f arcsec' % (np.linalg.norm(m - u) * AS)); o0 = next(o for o in json.load(open(sys.argv[2])) if o['no'] == 'C25')
+cl = cloud.Cloud('C25', n=1500, span=5, track=o0); F = Fit(cl); mt = model(yb, EP0, F.t, F.O, T, gm, G0, 4.); print('given state on the S47 track: off', np.round(np.linalg.norm(mt - F.U, axis=1) * AS, 0).tolist())
+# draws: members of a dense cloud weighted by the S46 place (12 arcsec) and motion
+R_ = np.array([[t1[0], *u, *hel(t1)[0], 12.]]); q = np.argsort(cl.p[:, 4]); fits = []; X, V = [], []
+rg = np.random.default_rng(4); sc = np.array([3e-5, 3e-5, 1.5e-6, 1.5e-6, .05, 2e-5]); big = cloud.Cloud('C25', n=6000, span=5, seed=3, track=o0); H = big.S['helio']; J_ = np.asarray(big.S['jd']) * np.ones(len(H)); d = np.array([np.linalg.norm(model(np.ascontiguousarray(H[k]), J_[k], t1, hel(t1), T, gm, G0, 4.)[0] - u) for k in range(len(H))]) * AS; w = np.exp(-(d / 15)**2 / 2); w /= w.sum(); k = rg.choice(len(H), 60, p=w); print('cloud members at the S46 place: %d of 6000 within 30 arcsec, effective %.0f' % ((d < 30).sum(), 1 / (w**2).sum()))
+el = {x: np.percentile(np.asarray(big.el[x])[k], [5, 50, 95]).round(2).tolist() for x in ('a', 'e', 'i', 'q', 'r') if x in big.el}; print('orbits kept', el)
+Ys = np.r_[yb[None], H[k]]; Es = np.r_[EP0, J_[k]]; of = np.round(Es - G0) - (Es - G0); Z_ = np.ascontiguousarray(Ys).copy()
+for z in range(len(Z_)): drift(Z_[z], of[z])
+o = dict(tab=propagate(Z_, Es + of, G0, .5, T, gm, TG, np.full(len(Z_), 4, np.int64)).astype(float)); EN = A.earth(DAYS); c, uu = where(o, DAYS, EN); x, _ = off(c, uu, c); sd = np.sqrt((x**2).sum(-1).mean(1)); print('error arcmin on 1 July', {y: round(float(np.interp(dt.date(y, 7, 1).toordinal() + 1721425., DAYS, sd)) / 60, 1) for y in range(2014, 2027, 2)}, flush=True)
+# 1 places at the two sectors, all catalogue orbits
+S_ = np.load(D / 'states.npy', mmap_mode='r'); ob = np.load(D / 'objects.npz'); tj = ob['tj']; a_, e_, H_ = ob['a'], ob['e'], ob['H']
+for t in (t1[0], F.t[4]):
+    k = int(np.argmin(abs(tj - t))); O1 = hel(np.array([t]))[0]; v = observe(np.array(S_[k], float), t - tj[k], np.zeros(3), O1); w = model(yb, EP0, np.array([t]), O1[None], T, gm, G0, 4.)[0]; s = np.linalg.norm(v[:, :3] - w, axis=1) * AS / 60; s[v[:, 3] <= 0] = 9e9; L = np.argsort(s)[:4]; far = np.flatnonzero((a_ > 5.5) | (a_ < 0)); far = far[np.argsort(s[far])[:4]]; nm = ob['name']; print('MJD %.2f nearest, arcmin' % (t - 2400000.5), [(str(nm[z]), round(float(s[z]), 1), 'r %.1f' % v[z, 4]) for z in L], 'a > 5.5 or unbound:', [(str(nm[z]), round(float(s[z]), 1), 'r %.1f H %.1f' % (v[z, 4], H_[z])) for z in far], flush=True); del v
+del S_, ob
+# 2 orbits on their own day
+TL, UL, RL, NL, IL, EL = lists(); i = np.clip(np.round(TL - DAYS[0] - .5).astype(int), 0, len(DAYS) - 2); cc = (c[i] + c[i + 1]) / 2; good = (EL[:, 0] > 4) & (EL[:, 1] > .25)
+for a, e in ((0, 0), (1.5, 1), (-2, .5), (1, -2)):
+    s = np.linalg.norm(shifted(UL, a, e) - cc, axis=1) * AS; h = np.flatnonzero((s < 3 * sd[i] + 120) & good); near_ = np.flatnonzero((s < 3 * sd[i] + 120) & (EL[:, 0] > 5) & (EL[:, 0] < 7.5) & (EL[:, 1] > .4) & (EL[:, 1] < .8) & (EL[:, 2] < 20)); print(' own day, q > 4 and e > 0.25:', len(h), '; q 5 to 7.5, e 0.4 to 0.8, i under 20:', len(near_), [(str(NL[z]), str(IL[z]), 'off %.1f of %.1f arcmin' % (s[z] / 60, sd[i[z]] / 60), 'q %.2f e %.2f i %.1f node %.1f peri %.1f' % tuple(EL[z, :5])) for z in near_[np.argsort(s[near_])[:5]]] if not a else '', flush=True)
+# 3 like orbits, plane pole within 3 deg
+OB = [(r['name'], r['src'][-45:], r['q'], r['e'], r['i'], r['node'], r['peri']) for r in json.load(open(D / 'reported.json'))]; er = np.array([[1, 0, 0], [0, np.cos(EPS), np.sin(EPS)], [0, -np.sin(EPS), np.cos(EPS)]]); L_ = np.cross(er @ yb[:3], er @ yb[3:]); L_ /= np.linalg.norm(L_); print('node %.1f i %.1f' % (np.degrees(np.arctan2(L_[0], -L_[1])) % 360, np.degrees(np.arccos(L_[2]))))
+for nm, E_, N_, I_ in (('reported', np.array([x[2:] for x in OB]), [x[0] for x in OB], [x[1] for x in OB]), ('MPCORB and comets', EL[:, :5], NL, IL)):
+    ii, nn = np.radians(E_[:, 2]), np.radians(E_[:, 3]); h = np.stack([np.sin(ii) * np.sin(nn), -np.sin(ii) * np.cos(nn), np.cos(ii)], -1); g = np.degrees(np.arccos(np.clip(h @ L_, -1, 1))); k = np.flatnonzero((g < 4) & (E_[:, 0] > 5) & (E_[:, 0] < 7.5) & (E_[:, 1] > .35)); print(' like plane and size,', nm, [(str(N_[z]), str(I_[z]), 'plane %.1f' % g[z], np.round(E_[z], 2).tolist()) for z in k[np.argsort(g[k])][:8]], flush=True)
+# 4 places of others
+Q = np.load(D / 'places.npz'); pt = Q['t'] + UT; k = (pt > DAYS[0]) & (pt < DAYS[-1]); pt = pt[k]; pu = A.uv(Q['ra'][k], Q['de'][k]); st_ = Q['st'][k]; pn, pf = Q['name'][k], Q['src'][k]; po = np.zeros((len(pt), 3))
+for s in np.unique(st_): z = st_ == s; po[z] = A.site(pt[z], s)
+c1, u1 = where(o, pt, po); xx, dw = off(c1, u1, pu); m2, sg = mahal(xx, dw, 5.); k = np.flatnonzero(m2 < 16); print(' places of others inside 4 sigma', len(k), sorted({(str(pn[z]), str(pf[z])[-50:], round(float(np.hypot(*dw[z]) / 60), 1)) for z in k}, key=lambda v: v[2])[:8], flush=True); del Q
+# 5 tracklets
+Q = np.load(D / 'itf_all.npz'); qt = Q['t']; g = (qt > EP0 - 1100) & (qt < EP0 + 1100); qt = qt[g]; qu = A.uv(Q['ra'][g], Q['dec'][g]); qk = Q['key'][g]; qv = np.stack([Q['vx'][g], Q['vy'][g]], 1); qd = Q['dt'][g]; qm = Q['mag'][g]; j = (qt - DAYS[0]).astype(int); f = (qt - DAYS[j])[:, None]; cq = c[j] * (1 - f) + c[j + 1] * f; vq = unit2(c[j][:, None], c[j + 1][:, None])[:, 0]
+for a, e in ((0, 0), (1.5, 1), (-2, .5), (1, -2), (.8, .8)):
+    w = shifted(qu, a, e); k = np.flatnonzero(np.linalg.norm(w - cq, axis=1) * AS < 4 * sd[j] + 60); O_ = np.array([A.site(qt[z:z + 1], str(qk[z])[7:10])[0] for z in k]).reshape(-1, 3); c1, u1 = where(o, qt[k], O_); xx, dw = off(c1, u1, w[k]); m2, sg = mahal(xx, dw, 5.); dv = np.hypot(*(qv[k] - vq[k]).T); g = (m2 < 12) & (dv < 3 * (.12 * np.hypot(*vq[k].T) + 1.5 / np.maximum(qd[k], .003))); print(' tracklets within 3 years: region', int((m2 < 12).sum()), 'like motion', int(g.sum()), [(round(float(m2[z]), 1), str(qk[k[z]]), 'mag %.1f' % qm[k[z]], 'off %.1f of %.1f arcmin' % (np.hypot(*dw[z]) / 60, sg[z] / 60)) for z in np.flatnonzero(g)][:6] if not a else '', flush=True)

@@ -2,19 +2,42 @@
 
 Written @TIME@ by a helper of session open-1. No astronomer has checked this work. Nothing was sent to anyone.
 
-**Three of the 64 are objects listed by others: C9, C48 and C69.** For the other 61 no listed object was found in the lists below. That does not mean that nobody knows them.
+**Four of the 64 are objects listed by others: C9, C28, C48 and C69.** For the other 60 no listed object was found in the lists below. That does not mean that nobody knows them.
 
-## The three
+## The four
 | Signal | Object | Credit | Places used | Orbit minus track | Second TESS peak |
 |---|---|---|---|---|---|
 | C9, S12 1-4, z 8.7 | GCT0301 (a 39.9, e 0.27, i 16.8, r 29.4 au) | G. Cerati, OrbitSift, arXiv 2611.14330v6 | 16 DECam places, March 2013 to 8 June 2019 | at most 8" at the nine points, speed within 0.2"/day | none in the peak lists |
+| C28, S35 1-1, z 35 | **DSO0004**, a candidate comet (q 17.89 au, e 1.0001 +- 0.0010, i 55.10, node 170.84, perihelion 30 September 2021) | Frank Liao, SkyDex, public since 17 December 2026; sent to the MPC by the finder, no designation yet | not needed: the same TESS sectors (8, 35) and the same DECam image of 14 February 2019 | all 27 published places inside 4 sigma of our orbit; one place of 14 February 2019 within 1" | their list: sectors 8, 35, 62, 72 |
 | C69, S44 1-3, z 14.7 | GCT0044 = 2026 WM7 (a 30.1, e 0.06, i 20.4, r 29.2 au) | J. Jongma and G. Cerati; MPC | 10 DECam places, 2014 to 2018 | at most 4" | S18 1-3 slow (630.5, 922.5), z 7.0, 4" away |
 | C48, S29 1-1, z 8.6 | NSC0689 (a 59.4, e 0.42, i 38.0, r 37 au) | F. Giorgi, Zenodo 25157200 | published orbit, 8 detections on 6 nights, 2013 to 2019 | 12" at mid-sector | S2 1-1 slow (883.6, 863.8), z 7.3, 4" away |
 
-The orbits were fitted without the TESS track. Three copies of each track moved by 0.5 deg fail (chi2 over 30,000). Brightness agrees: V about 21.8, 21.5 and 22.7 expected, 22.0, 21.9 and 22.7 in TESS. The older note "C48: no match in S2 1-1" (`OBJECTS.md`) does not hold. Doubts: Giorgi marks NSC0689 as weak after an audit; two TESS peaks on its orbit speak for it. The 8-day MPC arc of 2026 WM7 alone proves nothing (it also joins moved tracks); the places of 2014 to 2018 do. States of the three orbits for other dates: `known.json`, key `identified`.
+For C9, C48 and C69 the orbits were fitted without the TESS track. Three copies of each track moved by 0.5 deg fail (chi2 over 30,000). Brightness agrees: V about 21.8, 21.5 and 22.7 expected, 22.0, 21.9 and 22.7 in TESS. The older note "C48: no match in S2 1-1" (`OBJECTS.md`) does not hold. Doubts: Giorgi marks NSC0689 as weak after an audit; two TESS peaks on its orbit speak for it. The 8-day MPC arc of 2026 WM7 alone proves nothing (it also joins moved tracks); the places of 2014 to 2018 do. States of the three orbits for other dates: `known.json`, key `identified`.
+
+## A miss and its repair
+The run of 25 December, 00:55 UTC, said "nothing" for C28. That was wrong. The orbit of DSO0004 stands only in the text of its SkyDex page, not in a table, and the list builder read tables only. Its TESS places were read as if seen from the Earth (30" off), so the joint fit rejected them. A filter on e of 1 or more would have dropped the orbit as well. The new builder `reported.py` reads tables, JSON, 80-column files and the text of every page, with no filter on e, a or folder. It prints what each source loses and why.
+
+| Source (SkyDex commit 916ff705, 25 December, 02:20 UTC) | Read | Lost, and why |
+|---|---|---|
+| Orbits: SkyDex, OrbitSift, Giorgi, JPL-only | 8,281 orbits, 2 with e of 1 or more | tables that lack an element, mostly the node: about 48,000 rows, nearly all planets of other stars and double stars |
+| Places | 98,000 different ones, 30 from TESS | about 330,000 rows without a time (star lists); pictures, code and PDF files are not read |
+| MPCORB | 1,603,986 orbits, none with e of 1 or more | none unreadable |
+| JPL comets | 4,099, 2,288 with e of 1 or more | 525 with an epoch over 60 years from 2021 were left out of the place test before; they are in the orbit test now |
+
+All 64 were run again, each with three moved copies. **No further match.** The four come back by themselves (test of the method). Orbit curves within 72" and 4% of motion: 9 rows for the signals (6 belong to C9, C28, C48 and C69), 0, 1 and 1 for the moved copies. The other three are dead ends: two entries are one comet of 1988 (its curve passes C45; it left the inner system long ago), and H500687 (SkyDex, a Trojan-like asteroid) has a curve that passes C64 but was about 50 deg away then. Places within 60" of the cloud in 75 days: C9 and C28 only.
+
+**Pages looked at by hand:** the claim lines of the comet, TESS, DSO, DTN, TMO and P9c pages and of about 120 pages on moving objects that hold no place or no orbit a program can read. Nothing further. Objects given only in pictures or without numbers would be missed. The open requests of the repository could not be read (the service refused). A web search for comets with perihelion beyond 15 au found none; the largest listed is C/2025 D1 at 14.1 au.
+
+**Signals with tight or new orbits, on the repaired lists:**
+- C28: no MPC orbit, comet or tracklet on its path from 1999 to 2026 (error 4" to 13"). JPL lists nothing distant within 0.1 deg on six dates from 2019 to 2026.
+- C17 and C76: nothing, as before. C73: nothing; the lists of 2022 and later test it weakly.
+- C56 and C79: nothing, but their orbits are loose (a degree or more after two years), so only dates near the sector count. NVST7803 and CKB1301 have orbits like that of C56, but lie about 130 deg away from it.
+- C39, C70 and C74 have no ground places; orbit clouds only: nothing.
+- C25 with its second sector (S46 1-2): nothing. The nearest orbit of any kind is 6.2 arcmin off; SkyBoT gives the nearest at 344". 17 tracklets within 3 years move alike, moved copies give 18 to 31. The orbit is loose (error 17 arcmin in mid-2022, 4 deg in 2024).
+- **A9 of this project** (S11 1-4 and S37 1-2, q 16.7 au, i 151): checked on the same repaired lists, because the same fault could have hidden a match. Nothing: no orbit on its own day, no tracklet, no published place (the nearest is 11 arcmin off, a list of stars), no orbit of like shape. It is not DSO0004.
 
 ## The three signals seen again
-Written @TIME@. C73 (A34), C17 (A33) and C76 (A35) now have ground places on several nights. I fitted each orbit again from those places and the track. **Nothing listed fits any of the three.** That is a statement about these lists on this date, not about priority.
+Written 25 December 2026, 02:07 UTC; repeated with the repaired lists. C73 (A34), C17 (A33) and C76 (A35) now have ground places on several nights. I fitted each orbit again from those places and the track. **Nothing listed fits any of the three.** That is a statement about these lists on this date, not about priority.
 
 | | C73 (A34) | C17 (A33) | C76 (A35) |
 |---|---|---|---|

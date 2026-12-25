@@ -1,5 +1,5 @@
 {
-"written": "2026-12-25 02:07 UTC",
+"written": "2026-12-25 03:02 UTC",
 "note": "No astronomer has checked this. Nothing was sent to anyone.",
 "moved_controls": {
 "joint_signals": {
@@ -364,7 +364,203 @@
 ]
 }
 },
-"confirm": [],
+"confirm": [
+{
+"object": "GCT0301",
+"signal": "C9",
+"source": "positions",
+"n": 16,
+"span_yr": 6.24,
+"rms_arcsec": 0.04,
+"along": [
+-2.3,
+-3.0,
+-3.3,
+-2.8,
+-0.1,
+-0.4,
+-1.8,
+-3.2,
+-4.1
+],
+"across": [
+-0.0,
+1.9,
+3.7,
+5.4,
+7.2,
+4.5,
+1.5,
+-1.7,
+-4.8
+],
+"pred_error_arcsec": 0.27,
+"mid": [
+242.53303,
+-37.28414
+],
+"rate_diff_arcsec_day": [
+-0.01,
+-0.17
+],
+"r_au": 29.9,
+"joint": {
+"chi2": 0.9,
+"dof": 28,
+"p": 1.0,
+"tess_chi2": 0.9,
+"other_rms_sig": 0.04,
+"a": 39.9,
+"e": 0.266,
+"i": 16.8,
+"r": 29.4
+},
+"moved": [
+[
+126172.3,
+0.0
+],
+[
+4565648.7,
+0.0
+],
+[
+5600941.5,
+0.0
+]
+]
+},
+{
+"object": "NSC0689",
+"signal": "C48",
+"source": "orbit",
+"n": 3,
+"span_yr": 6.21,
+"rms_arcsec": 0.0,
+"along": [
+-5.0,
+-0.1,
+2.3,
+3.4,
+3.5,
+8.0,
+9.7,
+9.2,
+6.7
+],
+"across": [
+5.3,
+7.8,
+9.3,
+10.0,
+11.0,
+6.9,
+0.9,
+-6.1,
+-13.5
+],
+"pred_error_arcsec": 11.42,
+"mid": [
+352.49747,
+-32.75495
+],
+"rate_diff_arcsec_day": [
+0.48,
+-0.7
+],
+"r_au": 37.1,
+"joint": {
+"chi2": 3.2,
+"dof": 18,
+"p": 1.0,
+"tess_chi2": 3.0,
+"other_rms_sig": 0.2,
+"a": 61.1,
+"e": 0.431,
+"i": 38.0,
+"r": 36.3
+},
+"moved": [
+[
+98501.6,
+0.0
+],
+[
+99963.3,
+0.0
+],
+[
+107662.1,
+0.0
+]
+]
+},
+{
+"object": "GCT0044",
+"signal": "C69",
+"source": "positions",
+"n": 10,
+"span_yr": 4.22,
+"rms_arcsec": 0.04,
+"along": [
+-0.4,
+1.5,
+2.4,
+2.9,
+3.7,
+3.1,
+1.0,
+-1.4,
+-3.5
+],
+"across": [
+0.6,
+1.0,
+0.7,
+0.2,
+-0.0,
+0.2,
+-0.0,
+-0.4,
+-0.9
+],
+"pred_error_arcsec": 3.27,
+"mid": [
+43.38637,
+26.61613
+],
+"rate_diff_arcsec_day": [
+-0.13,
+-0.06
+],
+"r_au": 29.4,
+"joint": {
+"chi2": 0.4,
+"dof": 28,
+"p": 1.0,
+"tess_chi2": 0.3,
+"other_rms_sig": 0.04,
+"a": 30.1,
+"e": 0.064,
+"i": 20.4,
+"r": 29.2
+},
+"moved": [
+[
+94237.0,
+0.0
+],
+[
+35424.8,
+0.0
+],
+[
+182089.6,
+0.0
+]
+]
+}
+],
 "named": [
 {
 "signal": "C76",
@@ -12645,6 +12841,1941 @@
 ]
 }
 },
+"repaired_lists": {
+"C2": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C4": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C5": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C6": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C7": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C9": {
+"curves": [
+[
+"GCT0301",
+"code/gct-archive-407-tnos/catalog.csv",
+54,
+0.017,
+"q 29.26 e 0.259 i 16.8",
+"r 29.4"
+],
+[
+"GCT0301",
+"code/subaru-decam-43-h476281/catalog/gct.csv",
+54,
+0.017,
+"q 29.26 e 0.259 i 16.8",
+"r 29.4"
+]
+],
+"n_curves": 2,
+"places": [
+[
+0.6,
+"GCT0301",
+"W84",
+3.5,
+"OrbitSift/catalogue_positions_20261222.psv"
+],
+[
+1.6,
+"GCT0301",
+"W84",
+-37.5,
+"OrbitSift/catalogue_positions_20261222.psv"
+],
+[
+3.2,
+"GCT0301",
+"W84",
+-39.4,
+"OrbitSift/catalogue_positions_20261222.psv"
+]
+]
+},
+"C10": {
+"curves": [
+[
+"GCT0240",
+"code/gct-archive-407-tnos/catalog.csv",
+125,
+0.064,
+"q 34.30 e 0.416 i 34.0",
+"r 42.0"
+],
+[
+"GCT0240",
+"code/subaru-decam-43-h476281/catalog/gct.csv",
+140,
+0.063,
+"q 34.30 e 0.416 i 34.0",
+"r 41.9"
+]
+],
+"n_curves": 2,
+"places": []
+},
+"C12": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C13": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C15": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C16": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C17": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C18": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C19": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C21": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C24": {
+"curves": [
+[
+"HSC0231",
+"Giorgi Zenodo 25157200",
+191,
+0.067,
+"q 18.68 e 0.279 i 11.1",
+"r 23.7"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C25": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C27": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C28": {
+"curves": [
+[
+"dso0004-distant-comet-candidate",
+"dso0004-distant-comet-candidate.md (text)",
+53,
+0.004,
+"q 17.90 e 1.000 i 55.1",
+"r 17.9"
+]
+],
+"n_curves": 1,
+"places": [
+[
+0.0,
+"DSO0004",
+"C57",
+0.7,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+],
+[
+0.3,
+"DSO0004",
+"C57",
+6.5,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+],
+[
+0.5,
+"DSO0004",
+"C57",
+-5.8,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+],
+[
+0.5,
+"DSO0004",
+"C57",
+-3.4,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+],
+[
+0.8,
+"DSO0004",
+"C57",
+-8.2,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+],
+[
+0.9,
+"DSO0004",
+"C57",
+-10.5,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+],
+[
+1.0,
+"DSO0004",
+"C57",
+8.8,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+],
+[
+1.5,
+"DSO0004",
+"C57",
+11.3,
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv"
+]
+]
+},
+"C33": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C34": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C35": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C36": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C37": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C38": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C39": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C40": {
+"curves": [
+[
+"380P/PANSTARRS",
+"JPL comet",
+82,
+0.056,
+"q 3.05 e 0.326 i 8.2",
+"r 4.6"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C41": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C42": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C44": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C45": {
+"curves": [
+[
+"C/1988 J1 (Shoemaker-Holt)",
+"MPC comet",
+35,
+0.031,
+"q 1.19 e 0.997 i 62.3",
+"r 9.5"
+],
+[
+"C/1988 F1 (Levy)",
+"MPC comet",
+51,
+0.031,
+"q 1.19 e 0.997 i 62.3",
+"r 9.5"
+]
+],
+"n_curves": 2,
+"places": []
+},
+"C46": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C47": {
+"curves": [
+[
+"NSC0004",
+"Giorgi Zenodo 25157200",
+169,
+0.033,
+"q 35.35 e 0.536 i 20.0",
+"r 35.4"
+],
+[
+"GCT0389",
+"code/gct-archive-407-tnos/catalog.csv",
+206,
+0.061,
+"q 38.76 e 0.109 i 22.7",
+"r 38.8"
+],
+[
+"GCT0389",
+"code/subaru-decam-43-h476281/catalog/gct.csv",
+206,
+0.061,
+"q 38.76 e 0.109 i 22.7",
+"r 38.8"
+]
+],
+"n_curves": 3,
+"places": []
+},
+"C48": {
+"curves": [
+[
+"NSC0689",
+"Giorgi Zenodo 25157200",
+18,
+0.019,
+"q 34.56 e 0.418 i 38.0",
+"r 36.2"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C49": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C50": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C51": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C52": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C53": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C54": {
+"curves": [
+[
+"NSC0511",
+"Giorgi Zenodo 25157200",
+242,
+0.027,
+"q 36.08 e 0.170 i 23.5",
+"r 50.4"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C55": {
+"curves": [
+[
+"C/1955 L1 (Mrkos)",
+"MPC comet",
+5,
+0.045,
+"q 0.52 e 0.989 i 87.9",
+"r 36.4"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C56": {
+"curves": [
+[
+"NSC0365",
+"Giorgi Zenodo 25157200",
+235,
+0.077,
+"q 36.80 e 0.122 i 23.2",
+"r 43.3"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C57": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C59": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C61": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C62": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C63": {
+"curves": [
+[
+"NSC0469",
+"Giorgi Zenodo 25157200",
+155,
+0.059,
+"q 37.83 e 0.083 i 21.9",
+"r 38.9"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C64": {
+"curves": [
+[
+"H500687",
+"code/decam-four-archival-asteroid-arcs/catalog.csv",
+18,
+0.004,
+"q 5.00 e 0.021 i 4.3",
+"r 5.0"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C65": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C66": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C67": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C68": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C69": {
+"curves": [
+[
+"GCT0044",
+"code/gct-archive-407-tnos/catalog.csv",
+23,
+0.005,
+"q 28.09 e 0.065 i 20.3",
+"r 29.2"
+],
+[
+"GCT0044",
+"code/subaru-decam-43-h476281/catalog/gct.csv",
+23,
+0.005,
+"q 28.09 e 0.065 i 20.3",
+"r 29.2"
+]
+],
+"n_curves": 2,
+"places": []
+},
+"C70": {
+"curves": [
+[
+"?",
+"code/ckb1301/orbit_clones.csv",
+341,
+0.079,
+"q 14.47 e 0.719 i 112.9",
+"r 14.7"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C71": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C72": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C73": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C74": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C75": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C76": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C77": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C78": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"C79": {
+"curves": [
+[
+"HSC0538",
+"Giorgi Zenodo 25157200",
+271,
+0.076,
+"q 36.20 e 0.272 i 17.2",
+"r 36.2"
+]
+],
+"n_curves": 1,
+"places": []
+},
+"C80": {
+"curves": [],
+"n_curves": 0,
+"places": []
+},
+"counts": {
+"curves": [
+[
+22,
+9
+],
+[
+22,
+0
+],
+[
+15,
+1
+],
+[
+14,
+1
+]
+],
+"places": [
+2,
+0
+]
+}
+},
+"tight_orbits_repaired_lists": {
+"C28": {
+"fit": {
+"chi2": 1.5,
+"dof": 18,
+"p": 1.0,
+"tess_chi2": 1.5,
+"other_rms_sig": 0.09,
+"a": 1972.4,
+"e": 0.991,
+"i": 55.2,
+"r": 17.9
+},
+"q": 17.862264672152907,
+"e": 0.9909441161362201,
+"error_arcsec": {
+"2016": 4.1,
+"2018": 4.0,
+"2020": 4.8,
+"2022": 6.2,
+"2024": 7.6,
+"2026": 13.1
+},
+"own": {
+"hits": [],
+"n": 0,
+"moved": [
+1,
+1,
+1,
+0,
+0,
+1
+]
+},
+"tracklets": {
+"region": 0,
+"like_motion": 0,
+"best": [],
+"moved": [
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+]
+]
+},
+"places": {
+"all": 98293,
+"inside": [
+[
+"DSO0004",
+"so0004-distant-comet-candidate/DSO0004_submitted_W84_C57.psv",
+27,
+0.8
+]
+],
+"nearest": [
+[
+"DSO0004",
+"tant-comet-candidate/DSO0004_submitted_W84_C57.psv",
+"0.0 arcmin",
+"error 21.2\""
+],
+[
+"DSO0004",
+"tant-comet-candidate/DSO0004_submitted_W84_C57.psv",
+"0.0 arcmin",
+"error 21.2\""
+],
+[
+"DSO0004",
+"tant-comet-candidate/DSO0004_submitted_W84_C57.psv",
+"0.0 arcmin",
+"error 21.2\""
+]
+]
+},
+"like": [
+[
+"dso0004-distant-comet-candidate",
+"dso0004-distant-comet-candidate.md (text)",
+"D 0.010",
+"q 17.90 e 1.000 i 55.1 node 170.8 peri 333.2"
+],
+[
+"C/2007 D1 (LINEAR)",
+"JPL comet",
+"D 0.763",
+"q 8.79 e 1.000 i 41.5 node 171.1 peri 340.1"
+],
+[
+"C/2007 D1 (LINEAR)",
+"MPC comet",
+"D 0.767",
+"q 8.74 e 0.993 i 41.5 node 171.0 peri 339.8"
+],
+[
+"C/2016 C1 (PANSTARRS)",
+"JPL comet",
+"D 0.778",
+"q 8.46 e 1.005 i 56.2 node 181.8 peri 328.7"
+],
+[
+"C/2016 C1 (PANSTARRS)",
+"MPC comet",
+"D 0.782",
+"q 8.43 e 1.001 i 56.2 node 181.7 peri 328.5"
+],
+[
+"2015 AD298",
+"arc 2012-2025 U7 H 8.39",
+"D 0.582",
+"q 18.76 e 0.959 i 47.2 node 158.1 peri 312.0"
+],
+[
+"2015 RA279",
+"arc 2015-2017 U7 H 7.78",
+"D 0.616",
+"q 18.69 e 0.691 i 30.3 node 189.7 peri 303.8"
+],
+[
+"2014 DT112",
+"arc 2011-2017 U2 H 10.56",
+"D 0.621",
+"q 13.27 e 0.724 i 40.5 node 158.8 peri 321.7"
+]
+]
+},
+"A9": {
+"fit": {
+"q": 16.73946436681891,
+"e": 0.9992256704649642
+},
+"q": 16.73946436681891,
+"e": 0.9992256704649642,
+"error_arcsec": {
+"2016": 4.9,
+"2018": 2.7,
+"2020": 3.8,
+"2022": 5.8,
+"2024": 10.8,
+"2026": 17.5
+},
+"own": {
+"hits": [],
+"n": 0,
+"moved": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"tracklets": {
+"region": 0,
+"like_motion": 0,
+"best": [],
+"moved": [
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+]
+]
+},
+"places": {
+"all": 98293,
+"inside": [],
+"nearest": [
+[
+"?",
+"de/gaia-dr4-high-rv-signal-audit/comparisons_2.csv",
+"11.1 arcmin",
+"error 21.5\""
+],
+[
+"?",
+"de/gaia-dr4-high-rv-signal-audit/comparisons_1.csv",
+"19.3 arcmin",
+"error 25.6\""
+],
+[
+"?",
+"33-rsg-optical-infrared-fade/results/clean_m33.csv",
+"23.7 arcmin",
+"error 21.6\""
+]
+]
+},
+"like": [
+[
+"HSC1047",
+"Giorgi Zenodo 25157200",
+"D 0.916",
+"q 31.52 e 0.960 i 165.5 node 169.6 peri 271.9"
+],
+[
+"HSC1087",
+"Giorgi Zenodo 25157200",
+"D 0.946",
+"q 26.77 e 0.924 i 151.5 node 168.2 peri 282.8"
+],
+[
+"C/2015 K7 (COIAS)",
+"JPL comet",
+"D 0.998",
+"q 9.94 e 1.004 i 159.9 node 258.0 peri 5.2"
+],
+[
+"C/2015 K7 (COIAS)",
+"MPC comet",
+"D 1.000",
+"q 9.92 e 1.001 i 159.9 node 258.2 peri 5.3"
+],
+[
+"C/2025 M3 (PANSTARRS)",
+"MPC comet",
+"D 1.004",
+"q 6.47 e 0.999 i 137.2 node 65.4 peri 197.0"
+],
+[
+"(585899) 2020 HM98",
+"arc 2014-2023 U1 H 10.42",
+"D 0.736",
+"q 13.24 e 0.838 i 137.9 node 31.0 peri 181.4"
+],
+[
+"(766174) 2014 GQ101",
+"arc 2013-2026 U1 H 10.48",
+"D 0.784",
+"q 15.15 e 0.965 i 147.3 node 9.8 peri 153.0"
+],
+[
+"2024 LY9",
+"arc 2020-2026 U4 H 11.04",
+"D 0.869",
+"q 9.68 e 0.839 i 146.1 node 116.8 peri 208.5"
+]
+]
+},
+"C17": {
+"fit": {
+"chi2": 23.2,
+"dof": 34,
+"p": 0.92,
+"tess_chi2": 0.8,
+"other_rms_sig": 1.01,
+"a": 15.3,
+"e": 0.583,
+"i": 20.3,
+"r": 7.0
+},
+"q": 6.363204256903229,
+"e": 0.5828207783909743,
+"error_arcsec": {
+"2016": 19.0,
+"2018": 1.5,
+"2020": 3.6,
+"2022": 14.8,
+"2024": 25.4,
+"2026": 34.0
+},
+"own": {
+"hits": [
+[
+2.2,
+"(381967) 2010 EL112",
+"arc 2005-2026 U0 H 16.76",
+"r 2.9, error 0.6 arcmin"
+]
+],
+"n": 1,
+"moved": [
+1,
+0,
+2,
+1,
+0,
+1
+]
+},
+"tracklets": {
+"region": 0,
+"like_motion": 0,
+"best": [],
+"moved": [
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+]
+]
+},
+"places": {
+"all": 98293,
+"inside": [],
+"nearest": [
+[
+"PBFP15",
+"nsc-decam-catalogue-precovery/PBFP15_precovery.psv",
+"17.6 arcmin",
+"error 32.8\""
+],
+[
+"PBFP15",
+"/decam-archive-tnos-mpc-2026-11-15/PBFP15_ades.psv",
+"17.6 arcmin",
+"error 32.8\""
+],
+[
+"PBFP15",
+"/decam-archive-tnos-mpc-2026-11-15/PBFP15_ades.psv",
+"17.6 arcmin",
+"error 32.8\""
+]
+]
+},
+"like": [
+[
+"2013 AX158",
+"code/orphan-ward-outer-solar-system-links/catalog.csv",
+"D 0.253",
+"q 7.20 e 0.642 i 12.6 node 233.0 peri 216.8"
+],
+[
+"P/2020 V4 (Rankin)",
+"MPC comet",
+"D 0.302",
+"q 5.16 e 0.452 i 14.2 node 203.5 peri 257.3"
+],
+[
+"P/2020 V4 (Rankin)",
+"JPL comet",
+"D 0.304",
+"q 5.15 e 0.449 i 14.2 node 203.5 peri 257.0"
+],
+[
+"P/2020 V3 (PANSTARRS)",
+"MPC comet",
+"D 0.402",
+"q 6.24 e 0.258 i 23.0 node 198.3 peri 249.9"
+],
+[
+"P/2020 V3 (PANSTARRS)",
+"JPL comet",
+"D 0.405",
+"q 6.23 e 0.255 i 23.0 node 198.3 peri 249.2"
+],
+[
+"2025 RY11",
+"arc 2017-2026 U4 H 10.84",
+"D 0.254",
+"q 6.43 e 0.815 i 16.8 node 225.0 peri 244.7"
+],
+[
+"P/2020 V4 (Rankin)",
+"comet 2015-10-10..2024-03-17",
+"D 0.304",
+"q 5.15 e 0.449 i 14.2 node 203.5 peri 257.0"
+],
+[
+"P/2020 V4 (Rankin)",
+"comet 2015-10-10..2024-03-17",
+"D 0.304",
+"q 5.15 e 0.449 i 14.2 node 203.5 peri 257.0"
+]
+]
+},
+"C73": {
+"fit": {
+"chi2": 3.5,
+"dof": 24,
+"p": 1.0,
+"tess_chi2": 0.4,
+"other_rms_sig": 0.51,
+"a": 15.7,
+"e": 0.676,
+"i": 19.0,
+"r": 5.1
+},
+"q": 5.087538952628696,
+"e": 0.6756693291738908,
+"error_arcsec": {
+"2016": 2277.6,
+"2018": 1448.6,
+"2020": 45.4,
+"2022": 564.7,
+"2024": 1300.1,
+"2026": 1675.1
+},
+"own": {
+"hits": [
+[
+11.8,
+"(297147) 2010 UB6",
+"arc 2000-2026 U0 H 13.63",
+"r 5.1, error 30.7 arcmin"
+],
+[
+30.0,
+"(764497) 2013 CK80",
+"arc 2002-2026 U0 H 14.78",
+"r 5.1, error 31.4 arcmin"
+],
+[
+31.7,
+"(393170) 2013 CW43",
+"arc 2002-2026 U0 H 14.06",
+"r 5.3, error 30.7 arcmin"
+],
+[
+31.8,
+"(648276) 2009 ST129",
+"arc 2008-2026 U0 H 14.49",
+"r 5.2, error 31.3 arcmin"
+],
+[
+32.4,
+"(651538) 2013 CS39",
+"arc 2006-2026 U0 H 14.11",
+"r 5.2, error 31.3 arcmin"
+],
+[
+32.4,
+"2009 UK192",
+"arc 2009-2025 U0 H 15.07",
+"r 5.3, error 28.6 arcmin"
+],
+[
+33.3,
+"(398122) 2010 AX87",
+"arc 2009-2026 U0 H 14.02",
+"r 5.6, error 31.4 arcmin"
+],
+[
+33.6,
+"(895907) 2026 BK13",
+"arc 2016-2026 U5 H 9.78",
+"r 17.7, error 28.4 arcmin"
+],
+[
+34.4,
+"2026 GY60",
+"arc 2021-2026 U2 H 15.31",
+"r 5.4, error 30.6 arcmin"
+],
+[
+35.3,
+"2026 GG25",
+"arc 82 days U8 H 7.16",
+"r 39.6, error 28.1 arcmin"
+],
+[
+42.2,
+"(353185) 2009 RT64",
+"arc 2008-2026 U0 H 13.08",
+"r 5.8, error 31.3 arcmin"
+],
+[
+45.9,
+"2007 BO81",
+"arc 2003-2026 U3 H 7.20",
+"r 37.6, error 28.1 arcmin"
+],
+[
+50.0,
+"(659538) 2019 NV36",
+"arc 2007-2025 U0 H 14.58",
+"r 5.5, error 28.4 arcmin"
+],
+[
+54.0,
+"(802786) 2015 FG446",
+"arc 2013-2026 U0 H 14.90",
+"r 5.0, error 31.4 arcmin"
+],
+[
+54.2,
+"(295746) 2008 UN100",
+"arc 1996-2026 U0 H 12.80",
+"r 5.5, error 29.9 arcmin"
+]
+],
+"n": 60,
+"moved": [
+75,
+72,
+55,
+66,
+69,
+54
+]
+},
+"tracklets": {
+"region": 53,
+"like_motion": 1,
+"best": [
+[
+10.3,
+"P10BNBgF512017 07 05",
+"mag 22.8",
+"off 6414\"",
+"error 1996\"",
+"motion -195 -187 expected -121 -106"
+]
+],
+"moved": [
+[
+38,
+3
+],
+[
+49,
+5
+],
+[
+25,
+4
+],
+[
+37,
+5
+],
+[
+26,
+1
+],
+[
+35,
+2
+]
+]
+},
+"places": {
+"all": 98293,
+"inside": [
+[
+"?",
+"r3-6900334216267177600-dimming-dusty-star/neowise_visits.csv",
+1,
+7761.5
+]
+],
+"nearest": [
+[
+"DECaLS_31642_g",
+"second-epoch-search/ssois_frames_large_cameras.csv",
+"11.5 arcmin",
+"error 1763.4\""
+],
+[
+"?",
+"code/2025-nm236/decam2021/ephemeris_2005_2022.csv",
+"18.5 arcmin",
+"error 256.0\""
+],
+[
+"?",
+"-decam-precoveries/psv/archival_positions_ades.psv",
+"20.0 arcmin",
+"error 1487.7\""
+]
+]
+},
+"like": [
+[
+"C/2017 U5 (PANSTARRS)",
+"MPC comet",
+"D 0.245",
+"q 4.33 e 0.745 i 18.9 node 163.0 peri 262.3"
+],
+[
+"C/2017 U5 (PANSTARRS)",
+"JPL comet",
+"D 0.245",
+"q 4.33 e 0.745 i 19.0 node 163.1 peri 262.2"
+],
+[
+"P/2018 V5 (Trujillo-Sheppard)",
+"MPC comet",
+"D 0.346",
+"q 4.71 e 0.476 i 10.6 node 171.2 peri 261.0"
+],
+[
+"P/2018 V5 (Trujillo-Sheppard)",
+"JPL comet",
+"D 0.346",
+"q 4.71 e 0.475 i 10.6 node 171.3 peri 260.8"
+],
+[
+"179P/Jedicke",
+"JPL comet",
+"D 0.455",
+"q 4.11 e 0.307 i 19.9 node 115.6 peri 296.3"
+],
+[
+"C/2017 U5 (PANSTARRS)",
+"comet 2017-10-24..2018-02-15",
+"D 0.245",
+"q 4.33 e 0.745 i 19.0 node 163.1 peri 262.2"
+],
+[
+"C/2017 U5 (PANSTARRS)",
+"comet 2017-10-24..2018-02-15",
+"D 0.245",
+"q 4.33 e 0.745 i 19.0 node 163.1 peri 262.2"
+],
+[
+"2014 TK34",
+"arc 2014-2017 U3 H 14.38",
+"D 0.285",
+"q 4.14 e 0.702 i 13.1 node 126.7 peri 296.5"
+]
+]
+},
+"C76": {
+"fit": {
+"chi2": 9.9,
+"dof": 34,
+"p": 1.0,
+"tess_chi2": 0.4,
+"other_rms_sig": 0.66,
+"a": 44.0,
+"e": 0.373,
+"i": 19.4,
+"r": 27.6
+},
+"q": 27.582243587313943,
+"e": 0.372607438200352,
+"error_arcsec": {
+"2016": 0.5,
+"2018": 0.2,
+"2020": 0.1,
+"2022": 0.1,
+"2024": 0.1,
+"2026": 0.3
+},
+"own": {
+"hits": [],
+"n": 0,
+"moved": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"tracklets": {
+"region": 0,
+"like_motion": 0,
+"best": [],
+"moved": [
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+]
+]
+},
+"places": {
+"all": 98293,
+"inside": [],
+"nearest": [
+[
+"?",
+"code/2025-nm236/decam2021/ephemeris_2005_2022.csv",
+"19.3 arcmin",
+"error 3.7\""
+],
+[
+"?",
+"significance-audit/results/ztf_irsa_2026-12-11.csv",
+"21.0 arcmin",
+"error 2.8\""
+],
+[
+"?",
+"ode/gaia-dr4-728670102601913728/ztf_lightcurve.csv",
+"21.0 arcmin",
+"error 2.8\""
+]
+]
+},
+"like": [
+[
+"GCT0331",
+"code/subaru-decam-43-h476281/catalog/gct.csv",
+"D 0.119",
+"q 24.81 e 0.364 i 21.6 node 86.9 peri 251.0"
+],
+[
+"GCT0331",
+"code/gct-archive-407-tnos/catalog.csv",
+"D 0.119",
+"q 24.81 e 0.364 i 21.6 node 86.9 peri 251.0"
+],
+[
+"GCT0110",
+"code/gct-archive-407-tnos/catalog.csv",
+"D 0.160",
+"q 29.44 e 0.450 i 26.0 node 92.8 peri 246.1"
+],
+[
+"GCT0110",
+"code/subaru-decam-43-h476281/catalog/gct.csv",
+"D 0.160",
+"q 29.44 e 0.450 i 26.0 node 92.8 peri 246.1"
+],
+[
+"HSC0061",
+"Giorgi Zenodo 25157200",
+"D 0.193",
+"q 30.31 e 0.231 i 18.6 node 77.1 peri 269.5"
+],
+[
+"2014 SD404",
+"arc 2014-2018 U3 H 8.72",
+"D 0.202",
+"q 29.33 e 0.198 i 22.9 node 96.8 peri 252.1"
+],
+[
+"2014 QZ510",
+"arc 2014-2021 U3 H 7.78",
+"D 0.218",
+"q 30.05 e 0.239 i 23.7 node 71.9 peri 264.3"
+],
+[
+"2016 GX367",
+"arc 35 days U9 H 7.68",
+"D 0.218",
+"q 30.76 e 0.423 i 12.9 node 91.9 peri 228.8"
+]
+]
+},
+"C56": {
+"fit": {
+"chi2": 2.1,
+"dof": 20,
+"p": 1.0,
+"tess_chi2": 0.4,
+"other_rms_sig": 0.47,
+"a": 68.9,
+"e": 0.578,
+"i": 28.6,
+"r": 39.7
+},
+"q": 29.03154638169493,
+"e": 0.5784752697893618,
+"error_arcsec": {
+"2016": 3080.3,
+"2018": 102.6,
+"2020": 2575.8,
+"2022": 10015.8,
+"2024": 34679.0,
+"2026": 61723.3
+},
+"own": {
+"hits": [],
+"n": 0,
+"moved": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"tracklets": {
+"region": 59,
+"like_motion": 0,
+"best": [],
+"moved": [
+[
+45,
+0
+],
+[
+62,
+0
+],
+[
+77,
+0
+],
+[
+56,
+0
+],
+[
+60,
+0
+],
+[
+62,
+0
+]
+]
+},
+"places": {
+"all": 98293,
+"inside": [
+[
+"?",
+"ode/tic-24978854-transit-candidate/archival/ztf_24978854.csv",
+83,
+28332.5
+],
+[
+"?",
+"-nearby-m-dwarf-eclipsing-binary/ztf_4422243433432653824.csv",
+67,
+90052.1
+],
+[
+"?",
+"-type-ii-candidates-that-are-quasars/matches_all_classes.csv",
+52,
+171112.5
+],
+[
+"RL025ZY 2",
+"code/sky-hunt-itf-links-2026-12/itf_lines.txt",
+47,
+160261.3
+],
+[
+"RL025iT 2",
+"code/sky-hunt-itf-links-2026-12/itf_lines.txt",
+44,
+42565.8
+],
+[
+"RL025ZZ 2",
+"code/sky-hunt-itf-links-2026-12/itf_lines.txt",
+40,
+158991.8
+],
+[
+"GCT0514",
+"code/gct-archive-407-tnos/GCT0514_W84.psv",
+35,
+7888.1
+],
+[
+"GCT0514",
+"code/gct0514/gct0514_ades_sent.psv",
+35,
+7888.1
+],
+[
+"?",
+"-type-ii-candidates-that-are-quasars/quasar_spectra_near.csv",
+33,
+170638.4
+],
+[
+"X05",
+"code/three-3facility-3opp-rubin-tnos/astrometry_3tnos.csv",
+32,
+170042.9
+],
+[
+"2025 LL3",
+"acility-detached-outer-tnos-w84-cfht-hsc/astrometry_5t52.csv",
+27,
+182445.6
+],
+[
+"2025 MB350",
+"our-bright-rubin-kbo-decam-recoveries/astrometry_all_obs.csv",
+27,
+176857.5
+]
+],
+"nearest": [
+[
+"GCT0172",
+"OrbitSift/2026-12-10T204343.068_0000COaF.psv",
+"56.3 arcmin",
+"error 53266.9\""
+],
+[
+"GCT0172",
+"all_20261210_wave2_part4_part2_catalog_objects.psv",
+"56.3 arcmin",
+"error 53266.9\""
+],
+[
+"GCT0172",
+"all_20261210_wave2_part4_part2_catalog_objects.psv",
+"56.3 arcmin",
+"error 53267.1\""
+]
+]
+},
+"like": [
+[
+"NVST7803",
+"de/four-live-rubin-tnos-and-second-opp-locks-2026/orbits.csv",
+"D 0.217",
+"q 29.43 e 0.586 i 27.7 node 167.8 peri 284.7"
+],
+[
+"orbit.json",
+"ond-opp-locks-2026/code/nvst7803-2025-2026-season/orbit.json",
+"D 0.227",
+"q 28.12 e 0.659 i 27.6 node 167.8 peri 278.7"
+],
+[
+"?",
+"code/ckb1301/orbit_clones.csv",
+"D 0.231",
+"q 27.62 e 0.585 i 29.9 node 167.7 peri 274.7"
+],
+[
+"?",
+"code/ckb1301/orbit_clones.csv",
+"D 0.235",
+"q 28.31 e 0.513 i 30.2 node 167.5 peri 274.8"
+],
+[
+"?",
+"code/ckb1301/orbit_clones.csv",
+"D 0.253",
+"q 29.47 e 0.644 i 27.5 node 169.4 peri 286.9"
+],
+[
+"2015 TP454",
+"arc 2014-2024 U6 H 6.92",
+"D 0.247",
+"q 27.73 e 0.588 i 24.2 node 138.1 peri 327.6"
+],
+[
+"2026 DW87",
+"arc 60 days U9 H 9.70",
+"D 0.256",
+"q 28.60 e 0.422 i 18.9 node 156.2 peri 291.6"
+],
+[
+"2014 XB48",
+"arc 2014-2025 U5 H 7.29",
+"D 0.257",
+"q 33.93 e 0.516 i 28.3 node 130.9 peri 294.4"
+]
+]
+},
+"C79": {
+"fit": {
+"chi2": 0.3,
+"dof": 16,
+"p": 1.0,
+"tess_chi2": 0.3,
+"other_rms_sig": 0.0,
+"a": -17576267.0,
+"e": 1.0,
+"i": 20.9,
+"r": 35.4
+},
+"q": 33.61977665491527,
+"e": 1.0000019127939155,
+"error_arcsec": {
+"2016": 76586.7,
+"2018": 65746.7,
+"2020": 73669.2,
+"2022": 7173.4,
+"2024": 5976.3,
+"2026": 60483.5
+},
+"own": {
+"hits": [],
+"n": 0,
+"moved": [
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"tracklets": {
+"region": 0,
+"like_motion": 0,
+"best": [],
+"moved": [
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+0,
+0
+],
+[
+1,
+0
+],
+[
+0,
+0
+]
+]
+},
+"places": {
+"all": 98293,
+"inside": [
+[
+"?",
+"followups/hv17020/code/archival-tracks/track.csv",
+641,
+204034.3
+],
+[
+"?",
+"code/roman-1054-bulge-ir-variables/lightcurves.csv",
+541,
+99506.7
+],
+[
+"rubin_alerce_lightcurve.json",
+"/roman-j095945p022342-transient/rubin_alerce_lightcurve.json",
+353,
+139844.0
+],
+[
+"?",
+"code/rubin-at2026aouc-transient/photometry.csv",
+279,
+140446.3
+],
+[
+"?",
+"code/2025-nm236/decam2021/ephemeris_2005_2022.csv",
+256,
+126674.1
+],
+[
+"?",
+"-type-ii-candidates-that-are-quasars/matches_all_classes.csv",
+245,
+186241.2
+],
+[
+"?",
+"code/roman-1083-12-unlisted-movers/inputs/detections.csv",
+238,
+59064.9
+],
+[
+"rubin_alerce_lightcurve.json",
+"/roman-j100103p022338-transient/rubin_alerce_lightcurve.json",
+238,
+140340.0
+],
+[
+"?",
+"code/cwise-j052859-425952/neowise_single_exposures.csv",
+175,
+10729.4
+],
+[
+"?",
+"code/gaia-dr4-high-rv-signal-audit/comparisons_1.csv",
+171,
+2340.4
+],
+[
+"?",
+"code/at-2026anfj-rubin-nuclear-transient/detections.csv",
+148,
+144261.1
+],
+[
+"?",
+"-candidates/code/two-visit-links/positions_and_residuals.csv",
+106,
+70236.3
+]
+],
+"nearest": [
+[
+"?",
+"code/cwise-j052859-425952/ps1_detections.csv",
+"25.7 arcmin",
+"error 99602.6\""
+],
+[
+"?",
+"code/cwise-j052859-425952/ps1_detections.csv",
+"25.7 arcmin",
+"error 99603.3\""
+],
+[
+"?",
+"code/cwise-j052859-425952/ps1_detections.csv",
+"25.8 arcmin",
+"error 99210.5\""
+]
+]
+},
+"like": [
+[
+"NSC0008",
+"Giorgi Zenodo 25157200",
+"D 0.343",
+"q 44.83 e 0.949 i 16.2 node 328.6 peri 337.7"
+],
+[
+"decam-dtn0026",
+"decam-dtn0026.md",
+"D 0.392",
+"q 34.41 e 0.890 i 2.9 node 30.2 peri 291.3"
+],
+[
+"S82NEW2",
+"code/mpc705-four-unmirrored-tnos/orbits.csv",
+"D 0.436",
+"q 33.06 e 0.685 i 18.6 node 29.6 peri 289.4"
+],
+[
+"shcg003-subaru-decam-vst-extreme-tno",
+"shcg003-subaru-decam-vst-extreme-tno.md",
+"D 0.457",
+"q 35.57 e 0.789 i 21.7 node 347.5 peri 350.8"
+],
+[
+"SHCG003",
+"code/shcg003-subaru-decam-vst-extreme-tno/orbit.csv",
+"D 0.457",
+"q 35.57 e 0.789 i 21.7 node 347.5 peri 350.8"
+],
+[
+"2025 MB352",
+"arc 38 days U8 H 7.75",
+"D 0.216",
+"q 33.70 e 0.878 i 13.8 node 6.9 peri 309.0"
+],
+[
+"2025 OY736",
+"arc 41 days U8 H 7.52",
+"D 0.281",
+"q 36.77 e 0.882 i 11.3 node 350.2 peri 313.1"
+],
+[
+"2025 NU668",
+"arc 31 days U8 H 7.35",
+"D 0.334",
+"q 37.38 e 0.821 i 7.4 node 341.6 peri 329.9"
+]
+]
+}
+},
+"jpl_c28": [
+[
+"2019-02-14T03:24:12",
+132.0779,
+-20.5209,
+[]
+],
+[
+"2020-02-01T07:46:00",
+139.0179,
+-17.7354,
+[]
+],
+[
+"2021-01-23T03:31:30",
+145.6807,
+-14.4982,
+[]
+],
+[
+"2023-03-01T06:00:00",
+156.5999,
+-6.3138,
+[
+[
+"861945 (2014 OX430)",
+"off 362.7\"",
+"V 21.5"
+]
+]
+],
+[
+"2025-02-01T06:00:00",
+169.091,
+0.1747,
+[
+[
+"262497 (2006 UA227)",
+"off 165.5\"",
+"V 21.5"
+],
+[
+"803471 (2015 OF106)",
+"off 370.6\"",
+"V 22.6"
+]
+]
+],
+[
+"2026-12-15T10:00:00",
+179.6406,
+5.7959,
+[
+[
+"(2021 VT91)",
+"off 121.1\"",
+"V 24.9"
+],
+[
+"306432 (1998 SD74)",
+"off 196.9\"",
+"V 22.8"
+],
+[
+"(2018 QV33)",
+"off 229.5\"",
+"V 25.4"
+],
+[
+"654698 (2015 DY101)",
+"off 256.0\"",
+"V 23.1"
+]
+]
+]
+],
 "seen_again_short_arcs": {
 "C73": {
 "tried": 93,
@@ -13348,7 +15479,7 @@
 "rate_px_day": 3.57,
 "pa_deg": 281.1,
 "verdict": "nothing",
-"reason": "GCT0013 rejected: too slow by 0.8 px/day (its curve leaves the track by 4 arcmin at the ends), 1.7 mag too faint. 2026 XE3 is 8 arcmin away and moves in another direction; it is the peak (616.9, 1740.1) of the same field",
+"reason": "GCT0013 rejected: too slow by 0.8 px/day (its curve leaves the track by 4 arcmin at the ends), 1.7 mag too faint. 2026 XE3 is 8 arcmin away and moves in another direction; it is the peak (616.9, 1740.1) of the same field. GCT0240: motion differs by 6%, curve 2 arcmin off",
 "orbits_within_3deg": 2,
 "nearest_three": [
 {
@@ -14170,7 +16301,7 @@
 "rate_px_day": 15.66,
 "pa_deg": 284.4,
 "verdict": "nothing",
-"reason": "",
+"reason": "Now with a second sector (S46); nearest catalogue orbit 6.2 arcmin, an asteroid",
 "orbits_within_3deg": 6,
 "nearest_three": [
 {
@@ -14272,8 +16403,8 @@
 ],
 "rate_px_day": 8.35,
 "pa_deg": 310.4,
-"verdict": "nothing",
-"reason": "",
+"verdict": "known: DSO0004 (Frank Liao)",
+"reason": "Candidate comet, on SkyDex since 17 December 2026; same orbit, all 27 published places fit. Missed in the first run, see \"A miss and its repair\"",
 "orbits_within_3deg": 5,
 "nearest_three": [
 {
@@ -16283,7 +18414,7 @@
 "rate_px_day": 15.73,
 "pa_deg": 274.9,
 "verdict": "nothing",
-"reason": "",
+"reason": "H500687 was about 50 deg away",
 "orbits_within_3deg": 6,
 "nearest_three": [
 {
@@ -17225,7 +19356,7 @@
 "rate_px_day": 3.78,
 "pa_deg": 266.0,
 "verdict": "nothing",
-"reason": "2025 MZ395: no joint orbit",
+"reason": "2025 MZ395: no joint orbit. Two ground nights leave the orbit loose",
 "orbits_within_3deg": 4,
 "nearest_three": [
 {
