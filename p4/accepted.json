@@ -1,0 +1,50 @@
+[
+ {
+  "image": "decam-488158-N1",
+  "id": "R20",
+  "first": "first.json",
+  "second": "second/measured.json",
+  "program": "2014B-0404",
+  "note": "passes the shape rule only as written, barely; the first program as run rejected it"
+ },
+ {
+  "image": "decam-660462-N26",
+  "id": "R19",
+  "first": "first.json",
+  "second": "second/measured.json",
+  "program": "2014B-0404",
+  "note": ""
+ },
+ {
+  "image": "decam-660463-N26",
+  "id": "R06",
+  "first": "first.json",
+  "second": "second/measured.json",
+  "program": "2014B-0404",
+  "note": ""
+ },
+ {
+  "image": "decam-661964-N27",
+  "id": "R17",
+  "first": "first.json",
+  "second": "second/measured.json",
+  "program": "2014B-0404",
+  "note": "fixed brighter source 3.4 arcsec away"
+ },
+ {
+  "image": "decam-669945-S28",
+  "id": "R18",
+  "first": "first.json",
+  "second": "second/measured.json",
+  "program": "2014B-0404",
+  "note": ""
+ },
+ {
+  "image": "decam-1321786-S11",
+  "id": "R09",
+  "first": "first.json",
+  "second": "second/measured.json",
+  "program": null,
+  "note": "second program: S/N 3.9 on another night 1.4 arcsec away"
+ }
+]

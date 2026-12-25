@@ -1,0 +1,255 @@
+{
+ "A36": {
+  "object": "P4, also A36",
+  "trkSub": "TMOA36",
+  "note": "Do not report. No astronomer has checked this. Nothing was sent to anyone. Place: second program; error: the larger of the two.",
+  "positions": [
+   {
+    "image": "decam-488158-N1",
+    "stn": "W84",
+    "utc_mid": "2015-10-29T00:53:18.338Z",
+    "ra_deg": 339.7911166,
+    "dec_deg": 5.9005751,
+    "rms_ra": 0.093,
+    "rms_dec": 0.107,
+    "sn": [
+     6.8,
+     7.18
+    ],
+    "mag": 22.26,
+    "mag_gaia_scale": 23.22,
+    "band": "z",
+    "exptime_s": 143.0,
+    "telescope": "Blanco DECam",
+    "program": "2014B-0404",
+    "second_minus_first_arcsec": [
+     0.003,
+     0.003
+    ],
+    "first": {
+     "ra": 339.7911156,
+     "dec": 5.9005742,
+     "rms": [
+      0.09,
+      0.09
+     ]
+    },
+    "width_ratio": [
+     0.81,
+     0.76
+    ],
+    "axis_ratio": [
+     1.99,
+     1.82
+    ],
+    "two_programs_agree": true,
+    "note": "passes the shape rule only as written, barely; the first program as run rejected it"
+   },
+   {
+    "image": "decam-660462-N26",
+    "stn": "W84",
+    "utc_mid": "2017-07-21T05:42:20.166Z",
+    "ra_deg": 342.9779406,
+    "dec_deg": 8.3312243,
+    "rms_ra": 0.06,
+    "rms_dec": 0.053,
+    "sn": [
+     15.8,
+     15.94
+    ],
+    "mag": 22.24,
+    "mag_gaia_scale": 22.16,
+    "band": "r",
+    "exptime_s": 72.0,
+    "telescope": "Blanco DECam",
+    "program": "2014B-0404",
+    "second_minus_first_arcsec": [
+     -0.003,
+     0.008
+    ],
+    "first": {
+     "ra": 342.9779414,
+     "dec": 8.3312219,
+     "rms": [
+      0.044,
+      0.044
+     ]
+    },
+    "width_ratio": [
+     0.98,
+     1.02
+    ],
+    "axis_ratio": [
+     1.14,
+     1.13
+    ],
+    "two_programs_agree": true,
+    "note": ""
+   },
+   {
+    "image": "decam-660463-N26",
+    "stn": "W84",
+    "utc_mid": "2017-07-21T05:44:38.994Z",
+    "ra_deg": 342.9779167,
+    "dec_deg": 8.3312362,
+    "rms_ra": 0.053,
+    "rms_dec": 0.053,
+    "sn": [
+     19.0,
+     19.67
+    ],
+    "mag": 23.0,
+    "mag_gaia_scale": 21.1,
+    "band": "g",
+    "exptime_s": 148.0,
+    "telescope": "Blanco DECam",
+    "program": "2014B-0404",
+    "second_minus_first_arcsec": [
+     -0.005,
+     -0.002
+    ],
+    "first": {
+     "ra": 342.977918,
+     "dec": 8.3312367,
+     "rms": [
+      0.053,
+      0.053
+     ]
+    },
+    "width_ratio": [
+     0.99,
+     1.09
+    ],
+    "axis_ratio": [
+     1.06,
+     1.18
+    ],
+    "two_programs_agree": true,
+    "note": ""
+   },
+   {
+    "image": "decam-661964-N27",
+    "stn": "W84",
+    "utc_mid": "2017-07-25T06:49:34.396Z",
+    "ra_deg": 342.9221617,
+    "dec_deg": 8.3324804,
+    "rms_ra": 0.049,
+    "rms_dec": 0.054,
+    "sn": [
+     14.6,
+     14.33
+    ],
+    "mag": 22.39,
+    "mag_gaia_scale": 22.07,
+    "band": "r",
+    "exptime_s": 52.0,
+    "telescope": "Blanco DECam",
+    "program": "2014B-0404",
+    "second_minus_first_arcsec": [
+     -0.005,
+     0.005
+    ],
+    "first": {
+     "ra": 342.9221632,
+     "dec": 8.332479,
+     "rms": [
+      0.049,
+      0.049
+     ]
+    },
+    "width_ratio": [
+     0.92,
+     0.91
+    ],
+    "axis_ratio": [
+     1.16,
+     1.17
+    ],
+    "two_programs_agree": true,
+    "note": "fixed brighter source 3.4 arcsec away"
+   },
+   {
+    "image": "decam-669945-S28",
+    "stn": "W84",
+    "utc_mid": "2017-08-21T04:20:01.769Z",
+    "ra_deg": 342.4709731,
+    "dec_deg": 8.2736747,
+    "rms_ra": 0.117,
+    "rms_dec": 0.079,
+    "sn": [
+     11.5,
+     10.42
+    ],
+    "mag": 22.28,
+    "mag_gaia_scale": 22.22,
+    "band": "r",
+    "exptime_s": 109.0,
+    "telescope": "Blanco DECam",
+    "program": "2014B-0404",
+    "second_minus_first_arcsec": [
+     0.001,
+     0.01
+    ],
+    "first": {
+     "ra": 342.4709729,
+     "dec": 8.2736719,
+     "rms": [
+      0.074,
+      0.074
+     ]
+    },
+    "width_ratio": [
+     1.17,
+     1.17
+    ],
+    "axis_ratio": [
+     1.16,
+     1.17
+    ],
+    "two_programs_agree": true,
+    "note": ""
+   },
+   {
+    "image": "decam-1321786-S11",
+    "stn": "W84",
+    "utc_mid": "2024-08-26T06:28:56.075Z",
+    "ra_deg": 347.9433955,
+    "dec_deg": 14.8226688,
+    "rms_ra": 0.08,
+    "rms_dec": 0.08,
+    "sn": [
+     10.1,
+     10.0
+    ],
+    "mag": 22.21,
+    "mag_gaia_scale": 22.67,
+    "band": "i",
+    "exptime_s": 90.0,
+    "telescope": "Blanco DECam",
+    "program": null,
+    "second_minus_first_arcsec": [
+     -0.007,
+     -0.001
+    ],
+    "first": {
+     "ra": 347.9433974,
+     "dec": 14.8226691,
+     "rms": [
+      0.08,
+      0.08
+     ]
+    },
+    "width_ratio": [
+     0.79,
+     0.78
+    ],
+    "axis_ratio": [
+     1.34,
+     1.39
+    ],
+    "two_programs_agree": true,
+    "note": "second program: S/N 3.9 on another night 1.4 arcsec away"
+   }
+  ]
+ }
+}
