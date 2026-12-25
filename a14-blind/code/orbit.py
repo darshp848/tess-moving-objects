@@ -4,7 +4,7 @@ import json, numpy as np, warnings; warnings.filterwarnings('ignore')
 from scipy.integrate import solve_ivp; from jplephem.spk import SPK; from astropy.time import Time
 from astropy.coordinates import ITRS, GCRS, CartesianRepresentation; import astropy.units as u; from astropy.utils import iers
 iers.conf.auto_download = False; iers.conf.iers_degraded_accuracy = 'warn'
-K = SPK.open(__import__('os').environ.get('EPH','/tmp/claude-0/-home-user-tess-moving-objects/7edd44db-d283-58a8-81a0-b4bafd5c5ddd/scratchpad/de440s.bsp')); AU = 149597870.7; CL = 173.14463267424034; RE = 6378.137 / AU
+K = SPK.open(__import__('os').environ.get('EPH', 'de440s.bsp')); AU = 149597870.7; CL = 173.14463267424034; RE = 6378.137 / AU
 GMS = 2.9591220828411956e-4
 GM = np.array([GMS, 4.9125001948893182e-11, 7.2434523326441187e-10, 8.8876924467071022e-10, 1.0931894624024351e-11, 9.5495488297258119e-11, 2.8253458252257917e-7, 8.4597059933762903e-8, 1.2920265649682399e-8, 1.5243573478851939e-8, 2.1750964648933581e-12])
 STN = {'W84': (289.193580, .865572, -.499793), 'V00': (248.399810, .849456, .526492), '695': (248.405330, .849504, .526425), 'T14': (204.531090, .941717, .337240), 'F51': (203.744090, .936241, .351543), '645': (254.179420, .841945, .538563), 'I41': (243.140220, .836322, .546875), 'G96': (249.211280, .845107, .533611), 'U90': (248.400110, .849450, .526507), '809': (289.266260, .873440, -.486052)}

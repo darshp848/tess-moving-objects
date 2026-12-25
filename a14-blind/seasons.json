@@ -1,0 +1,212 @@
+{
+ "season 2010-11": {
+  "images": 28,
+  "height": 5.57,
+  "s": -23.0,
+  "t": 0.0,
+  "brightness": 0.83,
+  "decoys_reaching": 1,
+  "of": 222,
+  "best_decoy": 5.75,
+  "at_fixed_place": {
+   "height": 5.53,
+   "brightness": 0.82,
+   "error": 0.15
+  }
+ },
+ "season 2011-12": {
+  "images": 9,
+  "height": 6.77,
+  "s": -23.0,
+  "t": 0.5,
+  "brightness": 1.2,
+  "decoys_reaching": 1,
+  "of": 222,
+  "best_decoy": 6.78,
+  "at_fixed_place": {
+   "height": 6.73,
+   "brightness": 1.19,
+   "error": 0.18
+  }
+ },
+ "season 2012-13": {
+  "images": 10,
+  "height": 6.75,
+  "s": -22.0,
+  "t": -0.5,
+  "brightness": 0.85,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 6.29,
+  "at_fixed_place": {
+   "height": 6.24,
+   "brightness": 0.79,
+   "error": 0.13
+  }
+ },
+ "season 2013-14": {
+  "images": 14,
+  "height": 8.49,
+  "s": -22.5,
+  "t": 0.0,
+  "brightness": 0.99,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 7.46,
+  "at_fixed_place": {
+   "height": 8.38,
+   "brightness": 0.98,
+   "error": 0.12
+  }
+ },
+ "season 2014-15": {
+  "images": 16,
+  "height": 5.4,
+  "s": -23.25,
+  "t": 0.0,
+  "brightness": 0.83,
+  "decoys_reaching": 21,
+  "of": 222,
+  "best_decoy": 6.13,
+  "at_fixed_place": {
+   "height": 4.07,
+   "brightness": 0.63,
+   "error": 0.15
+  }
+ },
+ "without November 2013": {
+  "images": 71,
+  "height": 13.09,
+  "s": -22.75,
+  "t": 0.0,
+  "brightness": 0.89,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 5.87,
+  "at_fixed_place": {
+   "height": 13.09,
+   "brightness": 0.89,
+   "error": 0.07
+  }
+ },
+ "without the three nights that hold accepted images": {
+  "images": 71,
+  "height": 12.83,
+  "s": -22.75,
+  "t": 0.0,
+  "brightness": 0.92,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 6.47,
+  "at_fixed_place": {
+   "height": 12.83,
+   "brightness": 0.92,
+   "error": 0.07
+  }
+ },
+ "filter g": {
+  "images": 14,
+  "height": 7.3,
+  "s": -22.75,
+  "t": 0.0,
+  "brightness": 0.92,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 6.19,
+  "at_fixed_place": {
+   "height": 7.3,
+   "brightness": 0.92,
+   "error": 0.13
+  }
+ },
+ "filter r": {
+  "images": 12,
+  "height": 3.11,
+  "s": 67.75,
+  "t": 0.5,
+  "brightness": 0.56,
+  "decoys_reaching": 184,
+  "of": 222,
+  "best_decoy": 7.23,
+  "at_fixed_place": {
+   "height": 5.63,
+   "brightness": 1.4,
+   "error": 0.25
+  }
+ },
+ "filter i": {
+  "images": 27,
+  "height": 7.9,
+  "s": -22.75,
+  "t": 0.0,
+  "brightness": 0.69,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 6.91,
+  "at_fixed_place": {
+   "height": 7.9,
+   "brightness": 0.69,
+   "error": 0.09
+  }
+ },
+ "filter z": {
+  "images": 12,
+  "height": 7.12,
+  "s": -22.5,
+  "t": 0.0,
+  "brightness": 1.22,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 5.76,
+  "at_fixed_place": {
+   "height": 6.44,
+   "brightness": 1.1,
+   "error": 0.17
+  }
+ },
+ "filter y": {
+  "images": 12,
+  "height": 4.47,
+  "s": -23.0,
+  "t": 0.5,
+  "brightness": 1.24,
+  "decoys_reaching": 18,
+  "of": 222,
+  "best_decoy": 5.5,
+  "at_fixed_place": {
+   "height": 4.17,
+   "brightness": 1.16,
+   "error": 0.28
+  }
+ },
+ "every second image, first half": {
+  "images": 39,
+  "height": 10.79,
+  "s": -22.75,
+  "t": 0.0,
+  "brightness": 0.89,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 5.79,
+  "at_fixed_place": {
+   "height": 10.79,
+   "brightness": 0.89,
+   "error": 0.08
+  }
+ },
+ "every second image, other half": {
+  "images": 38,
+  "height": 8.84,
+  "s": -22.75,
+  "t": 0.0,
+  "brightness": 0.85,
+  "decoys_reaching": 0,
+  "of": 222,
+  "best_decoy": 5.91,
+  "at_fixed_place": {
+   "height": 8.84,
+   "brightness": 0.85,
+   "error": 0.1
+  }
+ }
+}
