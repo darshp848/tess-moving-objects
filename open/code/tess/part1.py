@@ -20,7 +20,7 @@ def ctrl_track(desig, comet, sector, seed):
 
 
 def flux_of(F, Q1, off=(0, 0)):
-    a, b = raw(F, Q1[None], off); G = np.load(F.d / f'norm_{F.mode}.npy'); x, y = np.nanmedian(Q1, 0); g = float(G[int(y) // 128, int(x) // 128]); return float(a[0] / max(b[0], 1e-3) / np.sqrt(g))
+    a, b = raw(F, Q1[None], off); G = np.load(F.d / f'norm_{F.mode}.npy'); x, y = np.nanmedian(Q1, 0); g = float(G[int(np.clip(y, 0, 2047)) // 128, int(np.clip(x, 0, 2047)) // 128]); return float(a[0] / max(b[0], 1e-3) / np.sqrt(g))
 
 
 def run(ch):

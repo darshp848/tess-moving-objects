@@ -33,7 +33,7 @@ def win_bin(a):
     if not ts: return b, None
     C = np.lib.format.open_memmap(str(f) + '.npy', mode='r+'); C[b] = acc / len(ts); return b, dict(bin=b, btjd=float(np.mean(ts)), n=len(ts), noise=float(np.median(nz)))
 def win_chunk(L):
-    with ThreadPoolExecutor(4) as p: return list(p.map(win_bin, L))
+    with ThreadPoolExecutor(2) as p: return list(p.map(win_bin, L))
 
 
 def load_win(no, procs=1):

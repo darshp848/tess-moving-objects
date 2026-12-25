@@ -25,11 +25,15 @@ def zr(a, b, lim): return np.where(b > lim, a / np.sqrt(np.maximum(b, 1e-3)), np
 
 
 def offsets(F, Q, n, seed=0, rmin=15, reach=(400, 150), avoid=()):
-    """Offsets that keep the cloud on the loaded rows."""
-    ya, yb = F.meta['rows']; ca, cb = getattr(F, 'cols', (0, 2048)); lo, hi = np.nanpercentile(Q, 1, (0, 1)), np.nanpercentile(Q, 99, (0, 1)); r = np.random.default_rng(seed); o = []; k = 0
-    while len(o) < n and k < 200000:
+    """Offsets that keep the cloud on the loaded rows. A cloud wider than the window: at least 80% of the share that is inside at offset 0 must stay inside."""
+    ya, yb = F.meta['rows']; ca, cb = getattr(F, 'cols', (0, 2048)); lo, hi = np.nanpercentile(Q, 1, (0, 1)), np.nanpercentile(Q, 99, (0, 1)); r = np.random.default_rng(seed); o = []; k = 0; M = Q[::max(1, len(Q) // 1500), ::max(1, Q.shape[1] // 6)]
+    ins = lambda v: ((M + v > [ca + 6, ya + 6]) & (M + v < [cb - 6, yb - 6])).all(-1).mean(); wide = lo[0] < ca + 25 or hi[0] > cb - 25 or lo[1] < ya + 25 or hi[1] > yb - 25; i0 = ins(0) if wide else 0
+    while len(o) < n and k < (20000 if wide else 200000):
         k += 1; v = np.array([r.uniform(-reach[0], reach[0]), r.uniform(-reach[1], reach[1])])
-        if np.hypot(*v) < rmin or lo[0] + v[0] < ca + 6 or hi[0] + v[0] > cb - 6 or lo[1] + v[1] < ya + 6 or hi[1] + v[1] > yb - 6 or any(np.hypot(*(v - a)) < rmin for a in avoid): continue
+        if np.hypot(*v) < rmin or any(np.hypot(*(v - a)) < rmin for a in avoid): continue
+        if wide:
+            if ins(v) < .8 * i0: continue
+        elif lo[0] + v[0] < ca + 6 or hi[0] + v[0] > cb - 6 or lo[1] + v[1] < ya + 6 or hi[1] + v[1] > yb - 6: continue
         o.append(v)
     return np.array(o)
 
@@ -37,7 +41,7 @@ def offsets(F, Q, n, seed=0, rmin=15, reach=(400, 150), avoid=()):
 def test(F, Q, n=300, seed=0):
     a, b = raw(F, Q); full = np.median(b[b > 0]) if (b > 0).any() else 0; O = offsets(F, Q, n, seed); L = [raw(F, Q, o) for o in O]; md = float(np.median(np.concatenate([x[1] for x in L]))); lim = .25 * md
     z = zr(a, b, lim); Z = [zr(*x, lim) for x in L]; al = np.concatenate([x[::5] for x in Z]); al = al[np.isfinite(al)]; m = float(np.median(al)); sd = float(1.4826 * np.median(abs(al - m)))
-    ct = np.array([(np.nanmax(x) - m) / sd for x in Z if np.isfinite(x).mean() > .5]); z = (z - m) / sd; j = int(np.nanargmax(z)) if np.isfinite(z).any() else 0; best = float(z[j]) if np.isfinite(z[j]) else 0.
+    ct = np.array([(np.nanmax(x) - m) / sd for x in Z if np.isfinite(x).mean() > .5 * min(1., np.isfinite(z).mean())]); z = (z - m) / sd; j = int(np.nanargmax(z)) if np.isfinite(z).any() else 0; best = float(z[j]) if np.isfinite(z[j]) else 0.
     return dict(best=round(best, 2), j=j, chance=round(float((1 + (ct >= best).sum()) / (1 + len(ct))), 4), moved=len(ct), moved_pct_5_50_95_max=[round(float(v), 2) for v in np.percentile(ct, [5, 50, 95, 100])], good=round(float(np.isfinite(z).mean()), 3), weight=round(float(np.median(b) / md), 2), m=m, sd=sd, lim=lim), z, ct
 
 

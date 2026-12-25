@@ -43,7 +43,7 @@ def run(no, ch, n=5000):
     al = lambda lo, hi, m: (max(0, int((lo - m) // 128 * 128)), min(2048, int(-(-(hi + m) // 128) * 128))); lo, hi = np.percentile(X, [.5, 99.5], axis=0); ca, cb = al(lo[0], hi[0], 170); ya, yb = al(lo[1], hi[1], 170); cols = (ca, cb); log(no, ch, 'rows', ya, yb, 'columns', cols)
     d = load_rows(*ch, ya, yb, log=log, cols=cols); meta = json.load(open(d / 'meta.json')); m = 'slow'
     if not (d / 'ok_slow').exists(): clean_rows(d, m, log=log, cols=cols); (d / 'ok_slow').touch()
-    F = fld(d, m, cols=cols); V = View(b, meta); Q = V.q(F.t); T, z, ct = test(F, Q, 600); j = T['j']; fl = flux_of(F, Q[j]); k = len(F.t) // 2; r = next(q for q in json.load(open(SC / f'plan_{no}.json'))['rows'] if (q['sector'], q['cam'], q['ccd']) == ch); vp = float(r['V'][1])
+    F = fld(d, m, cols=cols); V = View(b, meta); Q = V.q(F.t); T, z, ct = test(F, Q, 600 if len(Q) < 9000 else 300); j = T['j']; fl = flux_of(F, Q[j]); k = len(F.t) // 2; r = next(q for q in json.load(open(SC / f'plan_{no}.json'))['rows'] if (q['sector'], q['cam'], q['ccd']) == ch); vp = float(r['V'][1])
     q3 = [4, k, -5]; sk = V.w.all_pix2world(Q[j][q3], 0); T.update(V=round(float(vmag(fl)), 2), V_expected=vp, V_first=b.o['V'], x=Q[j][q3, 0].round(1).tolist(), y=Q[j][q3, 1].round(1).tolist(), btjd=np.array(F.t)[q3].round(3).tolist(), radec=sk.round(5).tolist(), el={q: round(float(b.el[q][j]), 3) for q in ('a', 'e', 'i', 'q', 'r', 'node', 'peri')}); a, bb = stack.direct(F.N, F.D, Q[j:j + 1, :, 0], Q[j:j + 1, :, 1], np.minimum((np.arange(len(F.t)) * 8 // len(F.t)), 7), 8, clean.UN, clean.UD); T['z_eighths'] = (a[0] / np.sqrt(np.maximum(bb[0], 1e-3)) / T['sd']).round(2).tolist()
     # one orbit through everything, this track as three places of 5 arcsec seen from TESS (cube times are barycentric)
     obs = places(no); ex = []
@@ -71,4 +71,4 @@ def run(no, ch, n=5000):
     return J
 
 
-if __name__ == '__main__': (pred if sys.argv[1] == 'pred' else run)(sys.argv[2], tuple(map(int, sys.argv[3:6])))
+if __name__ == '__main__': (pred if sys.argv[1] == 'pred' else run)(sys.argv[2], tuple(map(int, sys.argv[3:6])), **(dict(n=int(sys.argv[6])) if len(sys.argv) > 6 else {}))
