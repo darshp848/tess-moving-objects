@@ -47,3 +47,15 @@ The 78 survey fields on fresh sky gave 12 objects that match no list and were al
 - Later sectors (2025 and on) lie close to the dates of Rubin and other new surveys.
 
 Nothing in `search/` is changed; thresholds and cuts are those of `PROTOCOL.md`. The faster code of branch `speed` is not used, since `lead` has not adopted it.
+
+## Entry 2, 25 December 2026, 01:21 UTC: the first test failed, and a light check is added
+**S42 1-2 failed the test.** Half of the planted slow objects are found only down to V 20.8 (needed: 21.6); even at V 20.5 only 57% are found. All four known slow objects down to V 21.9 and all five fast ones on the chip 19 days or more were found. The planted fast objects and the shuffled tracks were not run any more, because the slow limit already decided it. The reason is scattered light: about a third of the sector is spoilt. So "good depth" cannot be read from the angle to the Sun alone.
+
+**Added point 6:** a field is taken only if at least **75% of 28 frames spread over the sector are clean** (background within 40 e/s of the 10th percentile; `quality.py`, `quality.json`). It looks at the background only and shows no object. Fields of known good depth: S46 1-4 0.82, S44 1-3 0.93. S42 1-2: 0.50. The limit was set after these, and after S43 1-3 (0.82) and S51 (0.21, 0.25), and before any other field was searched.
+- **Out:** Sector 51 (0.21 to 0.25), Sector 55 (0.50 to 0.61), Sector 42 (0.50; S42 1-3 was loaded, its background is as bad).
+- **Second test field: S43 1-3**, the same test in full.
+- **Fields with under 30% searched that pass:** Sectors 82, 83 and 91 (frames of 200 seconds). S83 1-4, S91 2-3, S83 1-3, S91 2-2, S82 1-4, S91 3-1, S82 1-3, S83 1-1, S83 1-2, S82 1-1, each only if its own light check passes.
+- **Half-searched fields of Sectors 43 and 44** (45 to 55% searched before; outside point 1, marked so): S43 2-4, S43 1-4, S44 1-4, S43 1-1, S43 2-3, S44 1-2. They take a third of the loading time of a 200-second field and bring half as much sky, so the two kinds cost about the same per square degree. They run in turn, because the search of one can use the time in which the other is loading.
+- Order: `ORDER.csv`. S42 1-3 and S42 2-3 come last, if at all.
+
+**Runner.** Fields run through `runfield.py`: the pipeline itself, with one saving outside `search/` (places of the known objects are worked out once per field and not once per peak; 60 of 60 test places equal). The slow half of S42 1-2 was run twice: the first time my runner had let the matrix library use four threads, which can shift the weakest peaks by rounding; that run was thrown away unfinished, before any peak was seen.

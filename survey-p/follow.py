@@ -18,7 +18,7 @@ from astropy.time import Time
 from scipy.ndimage import maximum_filter, gaussian_filter
 from search import known, geom, orbit, followup as fu
 AS = core.AS; SITE = dict(G96='G96', DECAM='W84', CFHT='T14', ZTF='I41', ztf='I41'); SIG = 8.; DAYS = 60.
-HALF = 400.; STEP = .75; NCOPY = 200; SN = 5.; BLANK = 3.5
+HALF = 400.; STEP = .75; NCOPY = 200; SN = 5.; BLANK = 3.5; RMAX = 120.
 log = lambda *a: print(time.strftime('%H:%M:%S', time.gmtime()), *a, flush=True)
 wrap = lambda d: (d + 180) % 360 - 180
 
@@ -60,7 +60,9 @@ class Cloud:
             V = np.where(np.isfinite(V), V - lq, -np.inf); W = np.exp(V - V.max()); W /= W.sum(); s.neff = 1 / (W ** 2).sum(); q = np.c_[ld, u]; mu = W @ q; c = (W[:, None] * (q - mu)).T @ (q - mu) + np.diag([1e-14, 1e-14]); L = np.linalg.cholesky(c) * 1.2; s.chi2 = float(X2.min())
             if it == 0 and s.neff > 400: break
             if it == 1 and s.neff > 400: break
-        k = rg.choice(m, 3 * n, p=W); p = P[k].copy(); p[:, :4] += np.array([np.linalg.cholesky(C4[j] + 1e-30 * np.eye(4)) @ rg.normal(size=4) for j in k]); X = np.array([core.tostate(q, fr.F, fr.o0) for q in p]); sv = (core.P[int(round(t0 - core.TG)) + 1, 0] - core.P[int(round(t0 - core.TG)) - 1, 0]) / 2; b = ((X[:, 3:] - sv) ** 2).sum(1) < 2 * core.GM / np.linalg.norm(X[:, :3] - sun, axis=1); s.p, s.X, s.bound = p[b][:n], X[b][:n], float(b.mean()); s.t0 = t0; s.T0 = t0; s.i = len(s.X)
+        k = rg.choice(m, 3 * n, p=W); p = P[k].copy(); p[:, :4] += np.array([np.linalg.cholesky(C4[j] + 1e-30 * np.eye(4)) @ rg.normal(size=4) for j in k]); X = np.array([core.tostate(q, fr.F, fr.o0) for q in p]); sv = (core.P[int(round(t0 - core.TG)) + 1, 0] - core.P[int(round(t0 - core.TG)) - 1, 0]) / 2; b = ((X[:, 3:] - sv) ** 2).sum(1) < 2 * core.GM / np.linalg.norm(X[:, :3] - sun, axis=1);
+        if b.sum() < 50 or s.chi2 > 30: raise SystemExit('no bound orbit from 2 to 250 au follows this track (chi-square %.0f): not a Solar System object at this speed and direction' % s.chi2)
+        s.p, s.X, s.bound = p[b][:n], X[b][:n], float(b.mean()); s.t0 = t0; s.T0 = t0; s.i = len(s.X)
 
     def at(s, mjd, site=None):
         """Unit directions (3, n) from a site at an MJD (UTC). Same call as search.followup.Cloud."""
@@ -122,7 +124,7 @@ def list_cmd(nm, days=DAYS):
         r, dd, E, N = C.places([T + d - 5, T + d, T + d + 5], ['G96'] * 3); R = ellipse(E[:, 1], N[:, 1])[0]
         try: Z = fi.catch(r[1], dd[1], T + d - 5, T + d + 5, radius=1.)
         except IOError as e: bad.setdefault('G96', []).append([float(d), str(e)]); Z = []
-        mv = max(np.hypot(wrap(r[i] - r[1]), dd[i] - dd[1]) for i in (0, 2)) * 60; L += [dict(z, day=z['jd'] - T, region=round(R, 1), depth=21.4, slack=round(mv, 1)) for z in Z]
+        mv = max(np.hypot(wrap(r[i] - r[1]), dd[i] - dd[1]) for i in (0, 2)) * 60; L += [dict(z, day=z['jd'] - T, region=round(R, 1), depth=21. if z['image'].startswith('g96') else 20.4, slack=round(mv, 1)) for z in Z]
     log('  Mt Lemmon', len(L), 'images'); n0 = len(L)
     import requests
     seen = {}
@@ -144,20 +146,29 @@ def list_cmd(nm, days=DAYS):
         if f > .3: L.append(dict(v, jd=j, day=j - T, exptime=x, filt=n[-1], share=round(float(f), 2), region=round(ellipse(E[:, 0], N[:, 0])[0], 1), depth=round({'g': 23.9, 'r': 23.5, 'i': 23., 'z': 22.3}.get(n[-1], 21.5) + 1.25 * np.log10(x / 90), 1)))
     log('  DECam', len(L) - n0, 'images'); n0 = len(L)
     try:                                                      # CFHT and everything else at CADC
-        c, b = fu.cadc_list(C, int(days), log=lambda *a, **k: None); bad['CADC'] = b
+        c, b = fu.cadc_list(C, int(days), log=lambda *a, **k: None); bad.update({'CADC': b} if b else {})
         for x in c:
             if x['instrument'] == 'MegaPrime' and x['exptime'] >= 20 and x['public'] <= time.strftime('%Y-%m-%d'): L.append(dict(archive='CFHT', image=x['image'], jd=x['mjd'] + 2400000.5 + x['exptime'] / 2 / 86400, day=x['day'], exptime=x['exptime'], filt=x['filt'], share=x['share'], depth=round((24. if x['filt'][:1] in 'gr' else 23.3 if x['filt'][:1] == 'i' else 22.) + 1.25 * np.log10(x['exptime'] / 100), 1)))
         other = [x for x in c if x['instrument'] != 'MegaPrime']
     except Exception as e: bad['CADC'] = str(e)[:100]; other = []
     log('  CFHT MegaCam', len(L) - n0, 'images; other instruments at CADC', sorted({x['instrument'] for x in other}))
-    try: Z, b = fu.ztf_list(C, 35, log=lambda *a, **k: None)
-    except Exception as e: Z, b = [], [str(e)[:100]]
-    if b: bad['ZTF'] = b
-    log('  ZTF', len(Z), 'images within 35 days'); dump(out(nm) / 'list.json', dict(asked=time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), t0=T, images=sorted(L, key=lambda v: v['jd']), ztf=Z, other=other, no_answer=bad))
-    g = {}
-    for v in L: g.setdefault((v['archive'], int(v['jd'] - .2)), []).append(v)
+    save = lambda Z: dump(out(nm) / 'list.json', dict(asked=time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), t0=T, images=sorted(L, key=lambda v: v['jd']), ztf=Z, other=other, no_answer=bad))
+    save(None); g = {}       # the ZTF list is slow and is made by the step `ztf`
+    for v in L: g.setdefault((v['archive'] + v['image'][:3] * (v['archive'] == 'G96'), int(v['jd'] - .2)), []).append(v)
     for (a, k), q in sorted(g.items(), key=lambda t: t[0][1]): log('   ', a, Time(k + .7, format='jd').iso[:10], len(q), 'images, single-image depth', q[0]['depth'], 'region', q[0].get('region'), 'arcsec, filters', sorted({str(x['filt']) for x in q}))
     if bad: log('  no answer:', json.dumps(bad)[:400])
+
+
+def ztf_list(C, T, days=35):
+    """IRSA list of ZTF exposures at the middle of the cloud, 10 days at a time. IRSA breaks off many connections: 6 tries each."""
+    from concurrent.futures import ThreadPoolExecutor
+    D = np.arange(-days + 5, days, 10.); r, dd, _, _ = C.places(T + D, ['ZTF'] * len(D))
+    def one(i):
+        try: return list(csv.DictReader(io.StringIO(fi.get('https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci', dict(POS=f'{r[i]:.5f},{dd[i]:.5f}', ct='csv', WHERE=f'obsjd>{T+D[i]-5} and obsjd<={T+D[i]+5}'), tries=6, timeout=40, ok=lambda z: 'obsjd' in z.text).text)))
+        except IOError as e: return str(e)
+    with ThreadPoolExecutor(3) as p: R = list(p.map(one, range(len(D))))
+    Z = [dict(image=f"ztf_{x['filefracday']}_{int(x['field']):06d}_{x['filtercode']}_c{int(x['ccdid']):02d}_o_q{x['qid']}_sciimg.fits", mjd=float(x['obsjd']) - 2400000.5, day=float(x['obsjd']) - T, filt=x['filtercode'], exptime=float(x['exptime']), maglim=float(x['maglimit'])) for q in R if not isinstance(q, str) for x in q if int(x['infobits']) < 33554432]
+    return sorted(Z, key=lambda z: z['mjd']), [[float(d), q] for d, q in zip(D, R) if isinstance(q, str)]
 
 
 def decam_time(v):
@@ -172,35 +183,40 @@ def decam_time(v):
 def nights(L, C):
     """Groups of images: same camera, same night. Deep single exposures (DECam, CFHT) are added over one night as well."""
     g = {}
-    for v in L: g.setdefault((v['archive'], int(v['jd'] - .2)), []).append(v)
+    for v in L: g.setdefault((v['archive'] + v['image'][:3], int(v['jd'] - .2)) if v['archive'] == 'G96' else (v['archive'], int(v['jd'] - .2)), []).append(v)
     return [sorted(q, key=lambda v: v['jd']) for _, q in sorted(g.items(), key=lambda t: t[0][1])]
 
 
-def measure_night(Q, C, half, nref=12, shift=(0., 0.)):
+def measure_night(Q, C, half, nref=10, shift=(0., 0.)):
     """S/N map on a grid that moves with the middle of the cloud. Returns a dict, or a text when the night cannot be used."""
-    ar = Q[0]['archive']; ra, de, E, N = C.places([v['jd'] for v in Q], [ar] * len(Q)); r0, d0 = fi.off(np.mean(ra[0] + wrap(ra - ra[0])), de.mean(), shift[0], shift[1]); I, why = fi.load(Q, r0, d0, half + 25); I = [m for m in I if m.nst >= 5]
+    ar = Q[0]['archive']; STEP = .75 if ar == 'G96' else .5; Q = Q if ar == 'G96' else sorted(sorted(Q, key=lambda v: -v['depth'])[:5], key=lambda v: v['jd']); ra, de, E, N = C.places([v['jd'] for v in Q], [ar] * len(Q)); r0, d0 = fi.off(np.mean(ra[0] + wrap(ra - ra[0])), de.mean(), shift[0], shift[1]); I, why = fi.load(Q, r0, d0, half + 25); I = [m for m in I if m.zpsd < .6]
     if len(I) < (3 if ar == 'G96' else 1): return f'{len(I)} good images of {len(Q)} {why[:2]}'
     at = {v['jd']: fi.off(a, d, shift[0], shift[1]) for v, a, d in zip(Q, ra, de)}; jm = float(np.mean([m.jd for m in I])); g = np.arange(-half, half + 1e-6, STEP); X, Y = np.meshgrid(g, g)
-    if ar == 'G96': R = [v for v in fi.catch(r0, d0, Time('2019-11-20').jd, Time('2026-11-01').jd, radius=.5) if abs(v['jd'] - jm) > 4]
+    if ar == 'G96': R = [v for v in fi.catch(r0, d0, Time('2019-11-20').jd, Time('2026-11-01').jd, radius=.5) if abs(v['jd'] - jm) > 4 and v['image'][:3] == Q[0]['image'][:3]]
     elif ar == 'DECAM': R = [dict(archive='DECAM', layer='ls-dr11', ccd=n['name'], image=n['name'], jd=2400000.5 + min(decam_date(int(n['name'].split()[1].split('-')[0])), 60600.)) for n in fi.get('https://www.legacysurvey.org/viewer/ccds/', dict(ralo=r0 - .001, rahi=r0 + .001, declo=d0 - .001, dechi=d0 + .001, layer='ls-dr11')).json()['polys'] if n['name'].startswith('decam') and n['name'][-1] in 'griz']; R = [v for v in R if abs(v['jd'] - jm) > 45]; R.sort(key=lambda v: v['ccd'][-1] != Q[0]['filt']); nref = 5
     else: R = [v for v in cfht_at(r0, d0) if abs(v['jd'] - jm) > 4]; R.sort(key=lambda v: v['filt'][:1] != Q[0]['filt'][:1]); nref = 5
     if ar == 'G96': R.sort(key=lambda v: abs(v['jd'] - jm))
     R, _ = fi.load(R[:nref], r0, d0, half + 25); med = np.median([m.zp - 2.5 * np.log10(m.sd * m.fwhm / m.scale) for m in I]); R = [m for m in R if m.zp - 2.5 * np.log10(m.sd * m.fwhm / m.scale) > med - .8]
     if len(R) < 2: return f'only {len(R)} images of other nights'
-    f, s, A, V = fi.combine(I, lambda m: at[m.jd], X, Y); b, t, _, _ = fi.combine(R, lambda m: (r0, d0), X, Y); G = I[0].G; e, n = wrap(I[0].gr - r0) * np.cos(np.radians(d0)) * 3600, (I[0].gd - d0) * 3600; mk = np.zeros(X.shape, bool); fw = np.median([m.fwhm for m in I])
+    b, t, _, _ = fi.combine(R, lambda m: (r0, d0), X, Y); G = I[0].G; e, n = wrap(I[0].gr - r0) * np.cos(np.radians(d0)) * 3600, (I[0].gd - d0) * 3600; mk = np.zeros(X.shape, bool); fw = np.median([m.fwhm for m in I])
     for a, c, q in zip(e, n, G[:, 4]):
         rr = 6 + 3 * (17 - q) if q < 17 else 1.6 * fw if q < 20 else 1.1 * fw; i0, i1, j0, j1 = [int(np.clip(np.floor((v + half) / STEP), 0, len(g))) for v in (a - rr, a + rr + STEP, c - rr, c + rr + STEP)]
         if i0 < i1 and j0 < j1: mk[j0:j1, i0:i1] |= np.hypot(X[j0:j1, i0:i1] - a, Y[j0:j1, i0:i1] - c) < rr
-    z = (f - b) / np.hypot(s, t); ok = np.isfinite(z) & ~mk; ns = max(1.4826 * np.median(abs(z[ok] - np.median(z[ok]))), .9); z = z / ns; st = b / t; ok &= np.abs(st) < BLANK * max(1., 1.4826 * np.median(abs(st[ok]))); err = np.hypot(s, t) * ns
-    c = []
-    for j, i in zip(*np.where(ok & (z >= SN) & (z == maximum_filter(np.nan_to_num(np.where(ok, z, -9), nan=-9), 7)))):
-        a = A[:, j, i] - b[j, i]; w = V[:, j, i]; k = np.argsort(-a * np.sqrt(w))[1:]; sb = float((a[k] * w[k]).sum() / np.sqrt(max(w[k].sum(), 1e-30)) / ns) if len(I) > 1 else None
+    st = b / t; g0 = np.isfinite(st) & ~mk; mk |= ~(np.abs(st) < BLANK * max(1., 1.4826 * np.median(abs(st[g0])))); fix_ = np.where(mk, np.nan, b); t_ = float(np.nanmedian(t))
+    def static(m, dx=0., dy=0.):         # the fixed sky under the moving grid of this image; one bad corner makes the value bad
+        from scipy.ndimage import map_coordinates
+        a, d = at[m.jd]; de_, dn_ = (wrap(a - r0) * np.cos(np.radians(d0)) * 3600 + dx) / STEP, ((d - d0) * 3600 + dy) / STEP; k, l = np.indices(X.shape); return map_coordinates(fix_, [k + dn_, l + de_], order=1, cval=np.nan)
+    SM = {m.jd: static(m) for m in I}; f, s, A, V = fi.combine(I, lambda m: at[m.jd], X, Y, static=lambda m: SM[m.jd]); nv = (V > 0).sum(0); err = np.hypot(s, t_); z = f / err; ok = np.isfinite(z) & (nv >= max(1, int(np.ceil(.6 * len(I))))); ns = max(1.4826 * np.median(abs(z[ok] - np.median(z[ok]))), .9); z = z / ns; err = err * ns
+    c = []; pk = [q for q in zip(*np.where(ok & (z >= SN) & (z == maximum_filter(np.nan_to_num(np.where(ok, z, -9), nan=-9), 7))))]
+    for j, i in pk:
+        a = A[:, j, i]; w = V[:, j, i]; k = np.argsort(-a * np.sqrt(w))[1:]; sb = float((a[k] * w[k]).sum() / np.sqrt(max(w[k].sum(), 1e-30)) / ns) if len(I) > 1 else None
         if len(I) > 1 and (sb < 3 or (w > 0).sum() < 2): continue
-        x, y = np.array([X[j, i]]), np.array([Y[j, i]]); g3 = np.arange(-1.2, 1.21, .2); gx, gy = np.meshgrid(x + g3, y + g3); ff, ss, _, _ = fi.combine(I, lambda m: at[m.jd], gx, gy); q = np.unravel_index(np.nanargmax(ff / ss), ff.shape); x, y = float(gx[q]), float(gy[q])
-        wd = [float((lambda r: r[0][0, 0] / r[1][0, 0])(fi.combine(I, lambda m: at[m.jd], np.array([[x, x + 1.], [x, x + 1.]]), np.array([[y, y], [y + 1., y + 1.]]), k_))) for k_ in (.5, 1., 2.)]
+        sky = {m.jd: SM[m.jd][j, i] for m in I}; J_ = [m for m, q in zip(I, w) if q > 0]; S_ = lambda m: sky[m.jd]; g3 = np.arange(-1.2, 1.21, .3); gx, gy = np.meshgrid(X[j, i] + g3, Y[j, i] + g3); ff, ss, _, _ = fi.combine(J_, lambda m: at[m.jd], gx, gy, static=S_)
+        if not np.isfinite(ff / ss).any(): continue
+        q = np.unravel_index(np.nanargmax(ff / ss), ff.shape); x, y = float(gx[q]), float(gy[q]); wd = [float((lambda r: r[0][0, 0] / r[1][0, 0])(fi.combine(J_, lambda m: at[m.jd], np.array([[x, x + 1.], [x, x + 1.]]), np.array([[y, y], [y + 1., y + 1.]]), k_, static=S_))) for k_ in (.5, 1., 2.)]
         if not (wd[1] > wd[0] and wd[1] > wd[2]): continue
-        c.append(dict(E=x, N=y, sn=round(float(z[j, i]), 2), sn_without_best=None if sb is None else round(sb, 2), G=round(float(22 - 2.5 * np.log10(max(f[j, i] - b[j, i], 1e-6))), 2), sig=round(float(np.hypot(fw / 2.355 * 1.414 / z[j, i], .2)), 2)))
-    jw = np.array([m.jd for m in I]); r1, d1, E1, N1 = C.places([jm], [ar]); d5 = float(22 - 2.5 * np.log10(5 * np.nanmedian(err[ok]))); return dict(archive=ar, jd=jm, utc=Time(jm, format='jd').iso[:16], images=[m.v['image'] for m in I], others=len(R), fwhm=round(float(fw), 2), depth5=round(d5, 2), blank=round(float(ok.mean()), 2), ra=float(r1[0]), dec=float(d1[0]), E=E1[:, 0], N=N1[:, 0], X=X, Y=Y, z=np.where(ok, z, np.nan).astype('f4'), f=np.where(ok, f - b, np.nan).astype('f4'), e=np.where(ok, err, np.nan).astype('f4'), cands=c)
+        c.append(dict(E=x, N=y, sn=round(float(z[j, i]), 2), sn_without_best=None if sb is None else round(sb, 2), G=round(float(22 - 2.5 * np.log10(max(f[j, i], 1e-6))), 2), sig=round(float(np.hypot(fw / 2.355 * 1.414 / z[j, i], .2)), 2)))
+    jw = np.array([m.jd for m in I]); r1, d1, E1, N1 = C.places([jm], [ar]); d5 = float(22 - 2.5 * np.log10(5 * np.nanmedian(err[ok]))); return dict(step=STEP, archive=ar, jd=jm, utc=Time(jm, format='jd').iso[:16], images=[m.v['image'] for m in I], others=len(R), fwhm=round(float(fw), 2), depth5=round(d5, 2), blank=round(float(ok.mean()), 2), ra=float(r1[0]), dec=float(d1[0]), E=E1[:, 0], N=N1[:, 0], X=X, Y=Y, z=np.where(ok, z, np.nan).astype('f4'), f=np.where(ok, f, np.nan).astype('f4'), e=np.where(ok, err, np.nan).astype('f4'), cands=c)
 
 
 def cfht_at(ra, de):
@@ -212,11 +228,17 @@ def place_of(n, c, o=(0, 0)): r, d = fi.off(n['ra'], n['dec'], c['E'] - o[0], c[
 
 
 def one_orbit(P, T, G):
-    """Best orbit through the TESS track and ground places. Returns chance of the chi-square, orbit, residuals."""
-    from scipy.stats import chi2
-    S = T + ground_set(G); fr = core.Frame.__new__(core.Frame); fr.t0 = P['t0']; fr.o0 = core.earth(np.array([fr.t0]))[0]; fr.F = core.frame(T.u[1]); r = core.fit(S, core.ranging(S, fr, R=(6, 12, 20, 30, 42, 60)), fr, 40)
-    if r is None: return None
-    X = core.tostate(r[0], fr.F, fr.o0); el = core.elements(X, fr.t0); o = core.off(r[0], S, fr); ok = el['e'] < 1 and el['a'] > 0; return dict(p=float(chi2.sf(r[1], 2 * len(S.t) - 6)) if ok else 0., chi2=float(r[1]), el=el, res=o.round(2).tolist(), par=r[0], fr=fr)
+    """Best bound orbit through the TESS track and ground places. Returns chance of the chi-square, orbit, residuals.
+    A free fit runs off to unbound orbits (the radial speed is hardly measured), so speeds above escape speed cost chi-square."""
+    from scipy.stats import chi2; from scipy.optimize import least_squares
+    S = T + ground_set(G); fr = core.Frame.__new__(core.Frame); fr.t0 = P['t0']; fr.o0 = core.earth(np.array([fr.t0]))[0]; fr.F = core.frame(T.u[1]); k = int(round(fr.t0 - core.TG)); sun = core.P[k, 0]; sv = (core.P[k + 1, 0] - core.P[k - 1, 0]) / 2; w = 1 / S.sig[:, None]; sc = np.array([1e-5, 1e-5, 1e-6, 1e-6, .01, 1e-4]); best = None
+    def fun(q):
+        p = q * sc; p[4] = np.clip(p[4], 1 / 400, 1.); X = core.tostate(p, fr.F, fr.o0); v = ((X[3:] - sv) ** 2).sum() * np.linalg.norm(X[:3] - sun) / 2 / core.GM; return np.r_[(core.off(p, S, fr) * w).ravel(), 40 * max(0., v - .97)]
+    st = sorted(core.ranging(S, fr, R=(8, 15, 25, 38, 55)), key=lambda p: (fun(p / sc) ** 2).sum())[:2]
+    for p in st:
+        r = least_squares(fun, p / sc, max_nfev=40)
+        if best is None or 2 * r.cost < best[0]: best = 2 * r.cost, r.x * sc
+    X = core.tostate(best[1], fr.F, fr.o0); el = core.elements(X, fr.t0); return dict(p=float(chi2.sf(best[0], 2 * len(S.t) - 6)) if el['e'] < 1.0 else 0., chi2=float(best[0]), el=el, res=core.off(best[1], S, fr).round(2).tolist(), par=best[1], fr=fr)
 
 
 def link(P, T, M, o=(0., 0.), V=None):
@@ -224,7 +246,7 @@ def link(P, T, M, o=(0., 0.), V=None):
     L = []
     for i, n in enumerate(M):
         for c in n['cands']:
-            x, y = [int(round((c[k] - o[j] - n['X'][0, 0]) / STEP)) for j, k in enumerate('EN')]
+            x, y = [int(round((c[k] - o[j] - n['X'][0, 0]) / n['step'])) for j, k in enumerate('EN')]
             if 0 <= y < n['mask'].shape[0] and 0 <= x < n['mask'].shape[1] and n['mask'][y, x] and (V is None or -1.4 < c['G'] - V < 1.1): L.append((i, c))
     best = dict(nights=len({i for i, _ in L}) and 1, inside=len(L), set=[], p=None)
     for a in range(len(L)):
@@ -240,29 +262,36 @@ def link(P, T, M, o=(0., 0.), V=None):
     return best
 
 
-def summed(M, o=(0., 0.)):
-    """Best sum of light over all nights along any orbit of the cloud, places moved by o. No S/N limit per night."""
+def summed(M, U, o=(0., 0.)):
+    """Best sum of light over all nights along any orbit of the cloud, places moved by o. No S/N limit per night. Each night gives its highest
+    S/N within 1.5 arcsec of the orbit (cut at 8, so that one bright moving source cannot carry the sum), weighted by its depth."""
     a = b = 0.
-    for n in M: x, y = [np.rint((n[k] + o[j] - n['X'][0, 0]) / STEP).astype(int) for j, k in enumerate('EN')]; m = n['z'].shape[0]; g = (x >= 0) & (x < m) & (y >= 0) & (y < m); f, e = [np.where(g, n[k][np.clip(y, 0, m - 1), np.clip(x, 0, m - 1)], np.nan) for k in 'fe']; w = np.where(np.isfinite(f), 1 / e ** 2, 0); a, b = a + np.nan_to_num(f) * w, b + w
+    for n, (E, N) in zip(M, U): x, y = [np.rint((q + c - n['X'][0, 0]) / n['step']).astype(int) for c, q in zip(o, (E, N))]; m = n['zm'].shape[0]; g = (x >= 0) & (x < m) & (y >= 0) & (y < m); z = np.where(g, n['zm'][np.clip(y, 0, m - 1), np.clip(x, 0, m - 1)], -9); w = 10 ** (.4 * (n['depth5'] - 22)); ok = z > -9; a, b = a + np.where(ok, z, 0) * w, b + ok * w ** 2
     s = np.where(b > 0, a / np.sqrt(np.maximum(b, 1e-30)), -9); k = int(s.argmax()); return float(s[k]), k
 
 
 def look_cmd(nm, shift=(0., 0.), tag='look', maxnights=14, ztf=False):
     """shift: move the whole test to an empty place (arcsec). It is part of the test of this program."""
-    P = json.load(open(out(nm) / 'cloud.json')); L = json.load(open(out(nm) / 'list.json'))['images']; C = cloud_of(P); T = tess_set(P); V = P['V']; Q = nights(L, C); Q.sort(key=lambda q: (-(q[0]['depth'] >= 22), abs(q[0]['jd'] - P['t0']))); M, rep = [], []; t0 = time.time()
+    P = json.load(open(out(nm) / 'cloud.json')); L = json.load(open(out(nm) / 'list.json'))['images']; C = cloud_of(P); T = tess_set(P); V = P['V']; far = [v for v in L if v.get('region', 0) > RMAX]; Q = nights([v for v in L if v.get('region', 0) <= RMAX], C); Q.sort(key=lambda q: (-(q[0]['depth'] >= 22), abs(q[0]['jd'] - P['t0']))); M, rep = [], [dict(archive=v['archive'], night=Time(v['jd'], format='jd').iso[:10], note='region larger than %.0f arcsec, not opened' % RMAX) for v in far[::4]]; t0 = time.time()
     for q in Q[:maxnights]:
-        try: n = measure_night(q, C, HALF if q[0].get('region', 0) < 150 else HALF + 150, shift=shift)
+        import pickle; pk = fi.W / 'nights' / f"{nm}_{shift[0]:.0f}_{shift[1]:.0f}_{q[0]['image'][:24].replace(' ', '_')}.pkl"; pk.parent.mkdir(exist_ok=True)
+        try:
+            if pk.exists(): n = pickle.load(open(pk, 'rb'))
+            else: n = measure_night(q, C, HALF, shift=shift); pickle.dump(n, open(pk, 'wb'))
         except Exception as e: n = repr(e)[:150]
         if isinstance(n, str): rep.append(dict(night=Time(q[0]['jd'], format='jd').iso[:10], archive=q[0]['archive'], note=n)); log('  ', rep[-1]); continue
         n['mask'] = region_mask(n['E'], n['N'], n['X'], n['Y'])
+        if n['mask'] is not None and np.isfinite(n['z'][n['mask']]).mean() < .3: rep.append(dict(night=n['utc'], archive=n['archive'], note='less than 30% of the region is usable (edge, stars)', depth5=n['depth5'])); log('  ', rep[-1]); continue
         if n['mask'] is None: rep.append(dict(night=n['utc'], archive=n['archive'], note='region larger than the image')); continue
         M.append(n); a, b, pa = ellipse(n['E'], n['N']); log('  %s %s images %d + %d of other nights, FWHM %.1f, S/N 5 at G %.2f, blank %.2f, ellipse %.0f x %.0f, S/N>=5 on the map %d' % (n['utc'], n['archive'], len(n['images']), n['others'], n['fwhm'], n['depth5'], n['blank'], a, b, len(n['cands'])), '%.0f s' % (time.time() - t0))
     if not M: dump(out(nm) / f'{tag}.json', dict(nights=rep, result='no usable night')); log('no usable night'); return None
-    B = link(P, T, M, V=V); S0, k = summed(M); rg = np.random.default_rng(11); R = 25 + max(ellipse(n['E'], n['N'])[0] for n in M); lim = HALF - R + 10; cp = []; sm = []; tries = 0
+    D = cloud_of(P, n=20000, seed=5); r_, d_, E_, N_ = D.places([n['jd'] for n in M], [n['archive'] for n in M]); U = [(E_[:, i] + wrap(r_[i] - n['ra']) * np.cos(np.radians(n['dec'])) * 3600, N_[:, i] + (d_[i] - n['dec']) * 3600) for i, n in enumerate(M)]
+    for n in M: n['zm'] = maximum_filter(np.nan_to_num(np.clip(n['z'], -9, 8), nan=-9.), 5)
+    B = link(P, T, M, V=V); S0, k = summed(M, U); rg = np.random.default_rng(11); R = 25 + max(ellipse(n['E'], n['N'])[0] for n in M); lim = HALF - R + 10; cp = []; sm = []; tries = 0
     while len(cp) < NCOPY and tries < 9000:
         tries += 1; o = rg.uniform(-lim, lim, 2)
         if np.hypot(*o) < min(R, .6 * lim): continue
-        cp.append(link(P, T, M, o, V)['nights']); sm.append(summed(M, o)[0])
+        cp.append(link(P, T, M, o, V)['nights']); sm.append(summed(M, U, o)[0])
     cp, sm = np.array(cp), np.array(sm); r = dict(name=nm, when=time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), shift=list(shift), nights_used=len(M), copies=len(cp), hits_inside=B['inside'], linked_nights=B['nights'], copies_with_1_or_more=int((cp >= 1).sum()), copies_with_2_or_more=int((cp >= 2).sum()), copies_as_good=int((cp >= max(B['nights'], 1)).sum()), sum_sn=round(S0, 2), sum_copies_max=round(float(sm.max()), 2), sum_copies_median=round(float(np.median(sm)), 2), sum_copies_as_good=int((sm >= S0).sum()))
     r['chance_seen_again'] = (1 + int((cp >= max(B['nights'], 2)).sum())) / (1 + len(cp)); r['nights'] = rep + [dict(utc=n['utc'], jd=n['jd'], archive=n['archive'], images=n['images'], others=n['others'], depth5=n['depth5'], blank=n['blank'], pred=[n['ra'], n['dec']], ellipse=[round(v, 1) for v in ellipse(n['E'], n['N'])], region_blank=round(float(np.isfinite(n['z'][n['mask']]).mean()), 2), sn5_on_map=len(n['cands'])) for n in M]
     if B['nights'] >= 2:
@@ -270,7 +299,7 @@ def look_cmd(nm, shift=(0., 0.), tag='look', maxnights=14, ztf=False):
         el = D.tess_form(V)['el']; r['orbit_cloud'] = {q: [round(float(v), 2) for v in np.percentile(el[q], [2.5, 50, 97.5])] for q in ('a', 'e', 'i', 'q', 'r')}; Gm = np.mean([c['G'] for _, c in B['set']])
         for i, n in enumerate(M):
             if i in used: continue
-            a, d, E, N = D.places([n['jd']], [n['archive']]); e, nn = wrap(a[0] - n['ra']) * np.cos(np.radians(d[0])) * 3600, (d[0] - n['dec']) * 3600; x, y = [int(round((v - n['X'][0, 0]) / STEP)) for v in (e, nn)]; el_ = ellipse(E[:, 0], N[:, 0]); h = int(np.ceil(max(el_[0], .8) / STEP)); q = n['z'][max(0, y - h):y + h + 1, max(0, x - h):x + h + 1]; r['other_nights_at_new_place'].append(dict(utc=n['utc'], archive=n['archive'], region=round(el_[0], 1), expected_sn=round(5 * 10 ** (.4 * (n['depth5'] - Gm)), 1), best_sn=None if not np.isfinite(q).any() else round(float(np.nanmax(q)), 1)))
+            a, d, E, N = D.places([n['jd']], [n['archive']]); e, nn = wrap(a[0] - n['ra']) * np.cos(np.radians(d[0])) * 3600, (d[0] - n['dec']) * 3600; x, y = [int(round((v - n['X'][0, 0]) / n['step'])) for v in (e, nn)]; el_ = ellipse(E[:, 0], N[:, 0]); h = int(np.ceil(max(el_[0], .8) / n['step'])); q = n['z'][max(0, y - h):y + h + 1, max(0, x - h):x + h + 1]; r['other_nights_at_new_place'].append(dict(utc=n['utc'], archive=n['archive'], region=round(el_[0], 1), expected_sn=round(5 * 10 ** (.4 * (n['depth5'] - Gm)), 1), best_sn=None if not np.isfinite(q).any() else round(float(np.nanmax(q)), 1)))
     E = r.get('other_nights_at_new_place', []); against = sum(1 for e in E if e['best_sn'] is not None and e['expected_sn'] >= 6 and e['best_sn'] < 2.5); r['nights_against'] = against; r['seen_again'] = bool(B['nights'] >= 2 and r['chance_seen_again'] < .01 and against <= (B['nights'] - 1) // 2)
     if ztf: r['ztf'] = ztf_cmd(nm, C)
     dump(out(nm) / f'{tag}.json', r); log(nm, tag, {k: v for k, v in r.items() if k not in ('nights', 'hits', 'residuals_arcsec', 'name', 'when')})
@@ -280,7 +309,9 @@ def look_cmd(nm, shift=(0., 0.), tag='look', maxnights=14, ztf=False):
 
 def ztf_cmd(nm, C=None):
     """ZTF difference images added along the cloud (search/followup.ztf_stack). Support only: a sum is not `seen again`."""
-    P = json.load(open(out(nm) / 'cloud.json')); C = cloud_of(P, n=3000); Z = json.load(open(out(nm) / 'list.json'))['ztf']; r = {}
+    P = json.load(open(out(nm) / 'cloud.json')); C = cloud_of(P, n=3000); r = {}; f = out(nm) / 'ztf_list.json'
+    if not f.exists() or json.load(open(f))['no_answer']: Z, bad = ztf_list(C, C.t0); dump(f, dict(images=Z, no_answer=bad))
+    q = json.load(open(f)); Z = q['images']; r['images_in_list'] = len(Z); r['days_without_answer'] = [b[0] for b in q['no_answer']]; log('  ZTF', len(Z), 'images in the list, no answer for days', r['days_without_answer'])
     for w in fu.WIN:
         try: r[f'{w:.0f}d'] = fu.ztf_stack(C, [q for q in Z if abs(q['day']) <= w], inject=(21.5, 22.))
         except Exception as e: r[f'{w:.0f}d'] = repr(e)[:150]
@@ -290,8 +321,8 @@ def ztf_cmd(nm, C=None):
 
 if __name__ == '__main__':
     import argparse
-    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('cmd', choices=('cloud', 'list', 'look', 'ztf')); A.add_argument('what'); A.add_argument('index', nargs='?', default='0'); A.add_argument('--date', nargs='*', default=[]); A.add_argument('--nosectors', action='store_true'); A.add_argument('--name'); a = A.parse_args()
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('cmd', choices=('cloud', 'list', 'look', 'ztf')); A.add_argument('what'); A.add_argument('index', nargs='?', default='0'); A.add_argument('--date', nargs='*', default=[]); A.add_argument('--nosectors', action='store_true'); A.add_argument('--name'); A.add_argument('--maxnights', type=int, default=14); a = A.parse_args()
     if a.cmd == 'cloud': cloud_cmd(a.what, a.index, a.date, 'none' if a.nosectors else None, a.name)
     if a.cmd == 'list': list_cmd(a.what)
-    if a.cmd == 'look': look_cmd(a.what)
+    if a.cmd == 'look': look_cmd(a.what, maxnights=a.maxnights)
     if a.cmd == 'ztf': ztf_cmd(a.what)

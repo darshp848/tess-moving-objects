@@ -7,6 +7,8 @@ before star subtraction, cleaned and searched blind by the survey's own code, ju
 Shuffled tracks: the cleaned cube in 8 blocks of equal bins, new order (design of review/reversed/shuffle.py, branch fable-review).
 Every step is saved, so a run that dies goes on with the same command. Nothing in search/ is changed.
 """
+import os
+for v in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ.setdefault(v, "1")      # before numpy, as search/__init__.py does
 import sys, json, time, shutil, numpy as np
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))

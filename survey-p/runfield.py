@@ -1,6 +1,8 @@
 """Same as `python -m search.field SECTOR CAM CCD PART [fast] [slow] [keep]`, with one saving: search.known.match works out the places of
 all known objects once per field and keeps them, instead of once for every peak (it took 5 to 6 minutes of a field with many peaks).
 Same functions, same limits, same numbers. Nothing in search/ is changed.      python survey-p/runfield.py test SECTOR CAM CCD  compares both."""
+import os
+for v in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ.setdefault(v, "1")      # before numpy, as search/__init__.py does
 import sys, numpy as np
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT))
