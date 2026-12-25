@@ -31,6 +31,7 @@ def plants_of(no, ch, meta, F_t, ya, yb):
     b = Loose(no, ch[0], 20000, 3); b.V = View(b, meta); X = b.V.X; rg = np.random.default_rng(4); on = np.where(((X > [15, ya + 15]) & (X < [2032, yb - 15])).all(2).mean(1) > .9)[0]; vp = rowof(no, ch)['V'][1]; return b, [(int(rg.choice(on)), vp + (.5 if n % 2 else 0)) for n in range(40)]
 
 
+NORB = 150000      # 300,000 as in the written rule did not fit into the shared memory
 def main():
     ch, L = tuple(map(int, sys.argv[2:5])), sys.argv[5:]; d = DATA / ('s%04d_%d_%d' % ch); meta = json.load(open(d / 'meta.json')); ya, yb = meta['rows']
     if sys.argv[1] == 'plant':
@@ -39,7 +40,7 @@ def main():
         log('planting', len(S_)); plant(d, S_); clean_rows(d, 'fast', '_inj', log=log); (d / 'ok_inj').touch(); return
     F = fld(d, 'fast'); k = len(F.t) // 2
     for no in L:
-        t0 = time.time(); r = rowof(no, ch); b = Loose(no, ch[0], NORB); b.V = View(b, meta); Q = V_q(b, 0, 6000, F); T, _, _ = test(F, Q, 40); mv = offsets(F, Q, NMOVE, 11, 25, (350, 200)); Qm = np.nanmedian(Q, 0); N6, D6, tc = six(F, Qm, ya, yb); X = CubicSpline(b.V.tn, np.nan_to_num(b.V.X, nan=-999.), axis=1)(tc).astype('f4'); log(no, 'ready', len(b.p), 'orbits', len(tc), 'bins', f'{time.time()-t0:.0f}s')
+        t0 = time.time(); r = rowof(no, ch); b = Loose(no, ch[0], NORB); b.V = View(b, meta); Q = V_q(b, 0, 6000, F); T, _, _ = test(F, Q, 40); mv = offsets(F, Q, NMOVE, 11, 25, (350, 200)); Qm = np.nanmedian(Q, 0); N6, D6, tc = six(F, Qm, ya, yb); X = np.concatenate([CubicSpline(b.V.tn, np.nan_to_num(b.V.X[a:a + 10000], nan=-999.), axis=1)(tc).astype('f4') for a in range(0, len(b.V.X), 10000)]); log(no, 'ready', len(b.p), 'orbits', len(tc), 'bins', f'{time.time()-t0:.0f}s')
         z = sums6(N6, D6, X[..., 0], X[..., 1] - ya, 0., 0., T['lim']); good = float((z > -90).mean()); o = np.argsort(-z)[:3000]; al = z[z > -90]; m, sd = float(np.median(al)), float(1.4826 * np.median(abs(al - np.median(al)))); q = CubicSpline(b.V.tn, np.nan_to_num(b.V.X[o], nan=-999.), axis=-2)(F.t); zf = (zr(*raw(F, q), T['lim']) - T['m']) / T['sd']; j = int(np.nanargmax(zf)); z0 = float(np.nanmax((z - m) / sd)); full = float(zf[j]); q = q[j]; mid = X[:, len(tc) // 2]; cm = q[k]; ct = []; own = z0 >= 5
         for v in mv:
             y = (sums6(N6, D6, X[..., 0], X[..., 1] - ya, v[0], v[1], T['lim']) - m) / sd

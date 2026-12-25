@@ -45,3 +45,7 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C72** comes back at S/N 13.7 on the reload, but its picture is 2.8 x 2.1 stars wide (95% of copies under 1.5 and 1.2), and S43 2-2 shows only S/N 4.1 where all 24 copies of its flux gave more. F3 by the rule. A spread-out moving source such as a comet is not excluded by F3.
 
 **C13** in S42 3-1: S/N 0.8, lower than all 48 planted copies (V 22.5 and 23.0). No F2, because the copies did not reach S/N 5.
+
+**C35 is in a second sector.** S58 1-2, S/N 10.3 in a box of 7 x 1.4 pixels pushed before loading, three years after S17. The prediction came from the ZTF orbit of this session. The joint chance (1.00) is too kind, because the ZTF orbit entered as eight computed places. No second program has repeated it.
+
+**C70 in S106 1-2**: the region is so large that moved bundles reach S/N 9 in the median (limit 11.3), and no planted copy came over the limit. This search says nothing about C70. 150,000 orbits were used instead of the 300,000 written in the rule, because of memory.

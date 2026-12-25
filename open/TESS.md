@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 03:32 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 03:43 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -49,6 +49,10 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C72** comes back at S/N 13.7 on the reload, but its picture is 2.8 x 2.1 stars wide (95% of copies under 1.5 and 1.2), and S43 2-2 shows only S/N 4.1 where all 24 copies of its flux gave more. F3 by the rule. A spread-out moving source such as a comet is not excluded by F3.
 
 **C13** in S42 3-1: S/N 0.8, lower than all 48 planted copies (V 22.5 and 23.0). No F2, because the copies did not reach S/N 5.
+
+**C35 is in a second sector.** S58 1-2, S/N 10.3 in a box of 7 x 1.4 pixels pushed before loading, three years after S17. The prediction came from the ZTF orbit of this session. The joint chance (1.00) is too kind, because the ZTF orbit entered as eight computed places. No second program has repeated it.
+
+**C70 in S106 1-2**: the region is so large that moved bundles reach S/N 9 in the median (limit 11.3), and no planted copy came over the limit. This search says nothing about C70. 150,000 orbits were used instead of the 300,000 written in the rule, because of memory.
 
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
@@ -122,7 +126,7 @@ Limit = the larger of 6 and what 1 in 100 moved bundles reach. S/N: coarse searc
 
 | signal | chip | region px | share on good pixels | S/N | limit | chance | copies over the limit, expected V | 0.5 mag fainter | result |
 |---|---|---|---|---|---|---|---|---|---|
-
+| C70 | S106 1-2 | 1332 x 187.5 | 0.76 | 6.7 / 6.5 | 11.3 | 0.642 | 22.44: 0/20 | 22.94: 0/20 | not seen |
 
 ## 2. First sector loaded again, cleaned in another way (rules F3, F4)
 Best path within 2 px of the survey's path. Copies have the survey's V and were put in beside the path. Width: signal over star, long x short axis; in brackets the value that 95% of single copies stay under. Halves: weaker over stronger flux (difference in sigma).
@@ -146,6 +150,7 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C39 | 9.3 | 8.8 | 4.3 / 5.8 | 0.28 | 3.2 | 1.1 x 1.0 (1.7) | 0.88 (0.5) | 8.1 | 8.85 / None | none |
 | C40 | 9.1 | 9.3 | 4.3 / 5.9 | 0.36 | 2.8 | 2.0 x 1.3 (1.8) | 0.55 (2.6) | 9.4 | 9.35 / 9.36 | F3 wide, F5 |
 | C41 | 9.1 | 1.8 | 3.9 / 7.2 | 0.64 | 2.7 | 2.1 x 0.7 (2.6) | 0.03 (1.2) | 1.4 | 1.11 / None | none |
+| C42 | 8.9 | 0.8 | 7.7 / 9.4 | 1.00 | 3.7 | 1.6 x 0.8 (1.2) | 0.54 (0.1) | 0.7 | None / 0.08 | F4 |
 | C44 | 8.8 | 8.7 | 5.1 / 6.9 | 0.61 | 2.7 | 1.2 x 0.8 (2.0) | 0.89 (0.5) | 8.4 | 8.8 / None | none |
 | C45 | 8.7 | 6.8 | 4.2 / 5.6 | 0.25 | 3.3 | 2.9 x 1.7 (2.4) | 0.61 (1.7) | 7.0 | 6.86 / None | F3 wide, F5 |
 | C46 | 8.7 | 5.8 | 2.9 / 4.7 | 0.11 | 3.6 | 1.1 x 1.1 (1.9) | 0.82 (0.6) | 5.7 | 5.9 / 5.42 | none |
@@ -186,6 +191,7 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C39 | 30 | 8.8 | 8.4 | 8.5 | 0.29 | 0.04 | (170089) 2002 XR35 (19.4, 0.02) |
 | C40 | 179 | 9.3 | 2.1 | 7.5 | 0.31 | 0.34 | (235307) 2003 UX112 (20.44, 0.18) |
 | C41 | 9 | 1.8 | 1.5 | 1.8 | 0.19 | 0.01 | (248142) 2004 TH60 (19.97, 0.01) |
+| C42 | 2 | 0.8 | 0.7 | 0.8 | 0.09 | 0.00 | (620932) 2006 UW240 (19.83, 0.00) |
 | C44 | 2 | 8.7 | 8.7 | 8.7 | 0.26 | 0.00 | (301704) 2010 GW28 (21.27, 0.00) |
 | C45 | 68 | 6.8 | 2.0 | 6.3 | 0.30 | 0.19 | (319423) 2006 HN86 (18.73, 0.09) |
 | C46 | 22 | 5.8 | 4.7 | 5.7 | 0.25 | 0.04 | (233601) 2007 RT210 (19.49, 0.04) |
