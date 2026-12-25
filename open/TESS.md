@@ -120,13 +120,13 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 
 | signal | chip | region px | share on chip | best S/N | chance | copies at S/N 5+, expected V | 0.5 mag fainter | copies as low | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|---|
-| C25 | S45 2-2 | 5 x 1.5 | 1.00 | 4.8 | 0.002 | 22.86: 2/30 | 23.36: 1/30 | 28/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
+| C25 | S45 2-2 | 5 x 1.5 | 1.00 | 4.8 | 0.002 | 22.86: 2/30 | 23.36: 1/30 | 28/30 | 0 of 0 | light at the predicted place, higher than all moved bundles, but under the limit of 6: not passed |
 | C28 | S8 2-4 | 713 x 145.2 | 0.96 | 47.9 | 0.003 | 20.79: 2/30 | 21.29: 0/30 | 30/30 | 2 of 2 | passes the written rule |
 | C35 | S58 1-2 | 7 x 1.4 | 1.00 | 10.3 | 0.002 | 22.44: 25/30 | 22.94: 3/30 | 30/30 | 0 of 0 | passes the written rule |
 | C35 | S85 1-1 | 16 x 2.3 | 1.00 | 2.5 | 0.273 | 22.59: 1/30 | 23.09: 0/30 | 8/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C56 | S30 1-1 | 428 x 24.7 | 1.00 | 5.0 | 0.073 | 22.69: 0/30 | 23.19: 0/30 | 26/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C76 | S107 1-3 | 0 x 0.0 | 1.00 | 6.3 | 0.002 | 22.58: 16/30 | 23.08: 4/30 | 26/30 | 0 of 0 | passes the written rule |
-| C76 | S1 1-3 | 0 x 0.0 | 1.00 | 5.9 | 0.002 | 22.55: 10/30 | 23.05: 1/30 | 27/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
+| C76 | S1 1-3 | 0 x 0.0 | 1.00 | 5.9 | 0.002 | 22.55: 10/30 | 23.05: 1/30 | 27/30 | 0 of 0 | light at the predicted place, higher than all moved bundles, but under the limit of 6: not passed |
 | C78 | S70 4-2 | 6 x 0.1 | 1.00 | 0.3 | 0.918 | 22.55: 19/30 | 23.05: 2/30 | 0/30 | 1 of 1 | not seen; no F2 (copies not found often enough) |
 | C79 | S94 1-3 | 93 x 5.8 | 1.00 | 3.2 | 0.225 | 22.25: 22/30 | 22.75: 3/30 | 1/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C80 | S94 1-3 | 1238 x 49.2 | 0.85 | 4.7 | 0.160 | 22.25: 5/30 | 22.75: 0/30 | 9/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
