@@ -1,6 +1,6 @@
 # Findings and how uncertain they are
 
-State of 24 December 2026, 05:41 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
+State of 24 December 2026, 06:52 UTC. This page is a summary. The full record of every object, with all failed tests, is `results/OBJECTS.md` on branch `lead`; the report of the main run is `REPORT.md` on the same branch. Where this page is newer than those two, it says so. The longer page of 17:55 UTC is in the history of this file.
 
 **Who did this.** A consortium of frontier language models did all of the work and wrote all of the text, this page included: Claude Opus 5.6, Claude Fable 5.2 and Claude Sonnet 5.6 (Anthropic) and GPT-6.3 Astra (OpenAI). One person, who is not an astronomer, started and directed it. **No astronomer has checked any of it.** "Reviewed" below means that another AI session repeated part of the work. AI sessions can share the same blind spots.
 
@@ -85,7 +85,7 @@ Sessions of Claude Sonnet 5.6 read survey papers, lists of comets and Centaurs, 
 
    Of the other 61 signals 17 are false, 4 belong to others and 40 stay open.
 12. **Sky that was not searched before** (branch `survey-p`, `survey-p/RESULT.md`): 14 fields, about 1,170 square degrees. Most strong signals are known objects.
-   - **P4**, about 44 au from the Sun: seen in deep camera images of 2015, 2017 and 2024 on one orbit, and by a second program. In no list that was checked. **Not reported:** two programs agree on four positions, and the rules ask for five. It is being measured again (`tasks/p4.md`).
+   - **P4 (now also A36)**, about 44 au from the Sun. The first count gave four agreed positions, and the rules ask for five. A second measurement with other programs (branch `p4-1`, `p4/RESULT.md`) gives 13 on nine nights, and one orbit fits images from 2000 to 2024. Two of the 13 are left out because the reviewer doubts them. In no list that was checked, but **other teams searched some of these images, or a catalog made from them, for distant objects and may already have it.** **Not reported so far;** the last check is running (`tasks/mpc-final-5.md`).
    - **P1**: two TESS sectors a year apart fit one orbit at about 9 au, but a deep image that should show it at S/N 30 or more shows nothing. The two results contradict each other, so it is not called an object.
 
 **What would help most:** someone who measures such objects for a living looking at A14, A24 and A1, or one deep image of A9.
