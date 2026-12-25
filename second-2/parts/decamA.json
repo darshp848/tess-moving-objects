@@ -1,0 +1,923 @@
+[
+ {
+  "id": "M01",
+  "image": "Blanco DECam, exposure 1320908, detector N18",
+  "band": "i",
+  "exptime_s": 90.0,
+  "utc_mid": "2024-08-24T09:13:18.2",
+  "time_fields": "primary header DATE-OBS (start, UTC; agrees with MJD-OBS to 0.00 s) + EXPTIME/2",
+  "fwhm_arcsec": 1.616,
+  "gaia_tie": {
+   "n_stars": 110,
+   "order": 3,
+   "loo_rms_arcsec": 0.0188,
+   "header_minus_gaia_arcsec": [
+    -0.045,
+    0.103,
+    0.02,
+    0.024
+   ]
+  },
+  "rule_fails": [],
+  "doubts": [],
+  "sources": [
+   {
+    "label": "seen",
+    "snr": 13.98,
+    "ra_deg": 351.6814475,
+    "dec_deg": -19.075541,
+    "err_ra_arcsec": 0.097,
+    "err_dec_arcsec": 0.081,
+    "centroid_error_from": "planted copies (80)",
+    "offset_from_given_arcsec": 1.01,
+    "mag": 21.49,
+    "mag_err": 0.08,
+    "shape": "width 0.89 of the star shape (allowed 0.70 to 1.40)",
+    "pixel": [
+     1361.36,
+     2970.58
+    ],
+    "other_nights": [
+     {
+      "image": "DECam 884939-S31 i",
+      "date": "2019-08-10",
+      "limit_5sigma_mag": 23.27,
+      "best_snr_within_1arcsec": 2.02,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 900087-N5 i",
+      "date": "2019-10-02",
+      "limit_5sigma_mag": 23.49,
+      "best_snr_within_1arcsec": 0.52,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 951272-S31 z",
+      "date": "2020-11-03",
+      "limit_5sigma_mag": 22.88,
+      "best_snr_within_1arcsec": 2.43,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 864170-S31 g",
+      "date": "2019-06-09",
+      "limit_5sigma_mag": 24.06,
+      "best_snr_within_1arcsec": 1.98,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 884079-N5 g",
+      "date": "2019-08-08",
+      "limit_5sigma_mag": 23.67,
+      "best_snr_within_1arcsec": 0.01,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights)",
+      "found_within_1arcsec": "nothing"
+     }
+    ],
+    "rule_fails": [],
+    "doubts": []
+   }
+  ],
+  "other_nights": [
+   {
+    "image": "DECam 884939-S31 i",
+    "date": "2019-08-10",
+    "limit_5sigma_mag": 23.27,
+    "best_snr_within_1arcsec": 2.02,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 900087-N5 i",
+    "date": "2019-10-02",
+    "limit_5sigma_mag": 23.49,
+    "best_snr_within_1arcsec": 0.52,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 951272-S31 z",
+    "date": "2020-11-03",
+    "limit_5sigma_mag": 22.88,
+    "best_snr_within_1arcsec": 2.43,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 864170-S31 g",
+    "date": "2019-06-09",
+    "limit_5sigma_mag": 24.06,
+    "best_snr_within_1arcsec": 1.98,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 884079-N5 g",
+    "date": "2019-08-08",
+    "limit_5sigma_mag": 23.67,
+    "best_snr_within_1arcsec": 0.01,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights)",
+    "found_within_1arcsec": "nothing"
+   }
+  ],
+  "pixel": [
+   1358.7,
+   2967.8
+  ],
+  "limit_5sigma_mag": 22.61,
+  "best_matched_filter_snr_in_radius": 13.82,
+  "false_peak_chance": 0.0947,
+  "false_peak_chance_noise_only": 0.0,
+  "n_blank": 982,
+  "masked_fraction_in_radius": 0.0,
+  "label": "seen",
+  "snr": 13.98,
+  "ra_deg": 351.6814475,
+  "dec_deg": -19.075541,
+  "err_ra_arcsec": 0.097,
+  "err_dec_arcsec": 0.081,
+  "offset_from_given_arcsec": 1.01,
+  "mag": 21.49,
+  "mag_err": 0.08,
+  "shape": "width 0.89 of the star shape (allowed 0.70 to 1.40)",
+  "centroid_error_from": "planted copies (80)",
+  "zero_point": {
+   "header_MAGZERO": 29.848,
+   "ps1_band": "i",
+   "zp": 30.223072665756234,
+   "n": 105,
+   "zp_scatter": 0.08639968100480769
+  }
+ },
+ {
+  "id": "M23",
+  "image": "Blanco DECam, exposure 1320908, detector N18",
+  "band": "i",
+  "exptime_s": 90.0,
+  "utc_mid": "2024-08-24T09:13:18.2",
+  "time_fields": "primary header DATE-OBS (start, UTC; agrees with MJD-OBS to 0.00 s) + EXPTIME/2",
+  "fwhm_arcsec": 1.616,
+  "gaia_tie": {
+   "n_stars": 110,
+   "order": 3,
+   "loo_rms_arcsec": 0.0188,
+   "header_minus_gaia_arcsec": [
+    -0.045,
+    0.103,
+    0.02,
+    0.024
+   ]
+  },
+  "rule_fails": [],
+  "doubts": [
+   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle"
+  ],
+  "sources": [],
+  "other_nights": [
+   {
+    "image": "DECam 884939-S31 i",
+    "date": "2019-08-10",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 900087-N5 i",
+    "date": "2019-10-02",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 951272-S31 z",
+    "date": "2020-11-03",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 864170-S31 g",
+    "date": "2019-06-09",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 884079-N5 g",
+    "date": "2019-08-08",
+    "note": "covers the place; not needed, nothing to compare"
+   }
+  ],
+  "pixel": [
+   1284.8,
+   2908.4
+  ],
+  "limit_5sigma_mag": 22.6,
+  "best_matched_filter_snr_in_radius": 3.73,
+  "false_peak_chance": 0.2293,
+  "false_peak_chance_noise_only": 0.0215,
+  "n_blank": 977,
+  "masked_fraction_in_radius": 0.0,
+  "label": "not seen",
+  "snr": 3.73,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "mag": null,
+  "shape": null,
+  "zero_point": {
+   "header_MAGZERO": 29.848,
+   "ps1_band": "i",
+   "zp": 30.223072665756234,
+   "n": 105,
+   "zp_scatter": 0.08639968100480769
+  }
+ },
+ {
+  "id": "M17",
+  "image": "Blanco DECam, exposure 1320909, detector S29",
+  "band": "i",
+  "exptime_s": 90.0,
+  "utc_mid": "2024-08-24T09:15:19.3",
+  "time_fields": "primary header DATE-OBS (start, UTC; agrees with MJD-OBS to 0.00 s) + EXPTIME/2",
+  "fwhm_arcsec": 1.614,
+  "gaia_tie": {
+   "n_stars": 81,
+   "order": 2,
+   "loo_rms_arcsec": 0.0239,
+   "header_minus_gaia_arcsec": [
+    -0.082,
+    0.14,
+    0.02,
+    0.027
+   ]
+  },
+  "rule_fails": [],
+  "doubts": [],
+  "sources": [
+   {
+    "label": "seen",
+    "snr": 13.38,
+    "ra_deg": 351.6813263,
+    "dec_deg": -19.0755776,
+    "err_ra_arcsec": 0.094,
+    "err_dec_arcsec": 0.088,
+    "centroid_error_from": "planted copies (80)",
+    "offset_from_given_arcsec": 0.48,
+    "mag": 21.52,
+    "mag_err": 0.08,
+    "shape": "width 0.93 of the star shape (allowed 0.70 to 1.40)",
+    "pixel": [
+     858.03,
+     1950.6
+    ],
+    "other_nights": [
+     {
+      "image": "DECam 884939-S31 i",
+      "date": "2019-08-10",
+      "limit_5sigma_mag": 23.27,
+      "best_snr_within_1arcsec": 2.02,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 900087-N5 i",
+      "date": "2019-10-02",
+      "limit_5sigma_mag": 23.49,
+      "best_snr_within_1arcsec": -0.07,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 951272-S31 z",
+      "date": "2020-11-03",
+      "limit_5sigma_mag": 22.88,
+      "best_snr_within_1arcsec": 2.72,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 864170-S31 g",
+      "date": "2019-06-09",
+      "limit_5sigma_mag": 24.06,
+      "best_snr_within_1arcsec": 1.75,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 884079-N5 g",
+      "date": "2019-08-08",
+      "limit_5sigma_mag": 23.67,
+      "best_snr_within_1arcsec": 0.33,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights)",
+      "found_within_1arcsec": "nothing"
+     }
+    ],
+    "rule_fails": [],
+    "doubts": []
+   }
+  ],
+  "other_nights": [
+   {
+    "image": "DECam 884939-S31 i",
+    "date": "2019-08-10",
+    "limit_5sigma_mag": 23.27,
+    "best_snr_within_1arcsec": 2.02,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 900087-N5 i",
+    "date": "2019-10-02",
+    "limit_5sigma_mag": 23.49,
+    "best_snr_within_1arcsec": -0.07,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 951272-S31 z",
+    "date": "2020-11-03",
+    "limit_5sigma_mag": 22.88,
+    "best_snr_within_1arcsec": 2.72,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 864170-S31 g",
+    "date": "2019-06-09",
+    "limit_5sigma_mag": 24.06,
+    "best_snr_within_1arcsec": 1.75,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 884079-N5 g",
+    "date": "2019-08-08",
+    "limit_5sigma_mag": 23.67,
+    "best_snr_within_1arcsec": 0.33,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights)",
+    "found_within_1arcsec": "nothing"
+   }
+  ],
+  "pixel": [
+   859.8,
+   1950.3
+  ],
+  "limit_5sigma_mag": 22.59,
+  "best_matched_filter_snr_in_radius": 13.31,
+  "false_peak_chance": 0.0734,
+  "false_peak_chance_noise_only": 0.0,
+  "n_blank": 885,
+  "masked_fraction_in_radius": 0.0,
+  "label": "seen",
+  "snr": 13.38,
+  "ra_deg": 351.6813263,
+  "dec_deg": -19.0755776,
+  "err_ra_arcsec": 0.094,
+  "err_dec_arcsec": 0.088,
+  "offset_from_given_arcsec": 0.48,
+  "mag": 21.52,
+  "mag_err": 0.08,
+  "shape": "width 0.93 of the star shape (allowed 0.70 to 1.40)",
+  "centroid_error_from": "planted copies (80)",
+  "zero_point": {
+   "header_MAGZERO": 29.858,
+   "ps1_band": "i",
+   "zp": 30.234096278266353,
+   "n": 78,
+   "zp_scatter": 0.08271876797106982
+  }
+ },
+ {
+  "id": "M25",
+  "image": "Blanco DECam, exposure 1320909, detector S29",
+  "band": "i",
+  "exptime_s": 90.0,
+  "utc_mid": "2024-08-24T09:15:19.3",
+  "time_fields": "primary header DATE-OBS (start, UTC; agrees with MJD-OBS to 0.00 s) + EXPTIME/2",
+  "fwhm_arcsec": 1.614,
+  "gaia_tie": {
+   "n_stars": 81,
+   "order": 2,
+   "loo_rms_arcsec": 0.0239,
+   "header_minus_gaia_arcsec": [
+    -0.082,
+    0.14,
+    0.02,
+    0.027
+   ]
+  },
+  "rule_fails": [],
+  "doubts": [
+   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle"
+  ],
+  "sources": [],
+  "other_nights": [
+   {
+    "image": "DECam 884939-S31 i",
+    "date": "2019-08-10",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 900087-N5 i",
+    "date": "2019-10-02",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 951272-S31 z",
+    "date": "2020-11-03",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 864170-S31 g",
+    "date": "2019-06-09",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 884079-N5 g",
+    "date": "2019-08-08",
+    "note": "covers the place; not needed, nothing to compare"
+   }
+  ],
+  "pixel": [
+   984.4,
+   1863.3
+  ],
+  "limit_5sigma_mag": 22.59,
+  "best_matched_filter_snr_in_radius": 1.96,
+  "false_peak_chance": 0.5317,
+  "false_peak_chance_noise_only": 0.6222,
+  "n_blank": 884,
+  "masked_fraction_in_radius": 0.0,
+  "label": "not seen",
+  "snr": 1.96,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "mag": null,
+  "shape": null,
+  "zero_point": {
+   "header_MAGZERO": 29.858,
+   "ps1_band": "i",
+   "zp": 30.234096278266353,
+   "n": 78,
+   "zp_scatter": 0.08271876797106982
+  }
+ },
+ {
+  "id": "M02",
+  "image": "Blanco DECam, exposure 960161, detector S26",
+  "band": "i",
+  "exptime_s": 64.0,
+  "utc_mid": "2021-01-26T05:33:30.2",
+  "time_fields": "primary header DATE-OBS (start, UTC; agrees with MJD-OBS to 0.00 s) + EXPTIME/2",
+  "fwhm_arcsec": 0.769,
+  "gaia_tie": {
+   "n_stars": 266,
+   "order": 3,
+   "loo_rms_arcsec": 0.0132,
+   "header_minus_gaia_arcsec": [
+    0.038,
+    0.023,
+    0.017,
+    0.017
+   ]
+  },
+  "rule_fails": [],
+  "doubts": [
+   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle"
+  ],
+  "sources": [],
+  "other_nights": [
+   {
+    "image": "DECam 630262-N9 i",
+    "date": "2017-03-15",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 630277-N7 i",
+    "date": "2017-03-15",
+    "note": "covers the place; not needed, nothing to compare"
+   },
+   {
+    "image": "DECam 916933-N28 i",
+    "date": "2019-12-13",
+    "note": "covers the place; not needed, nothing to compare"
+   }
+  ],
+  "pixel": [
+   446.2,
+   323.3
+  ],
+  "limit_5sigma_mag": 23.11,
+  "best_matched_filter_snr_in_radius": 2.38,
+  "false_peak_chance": 0.6494,
+  "false_peak_chance_noise_only": 0.6798,
+  "n_blank": 987,
+  "masked_fraction_in_radius": 0.0,
+  "label": "not seen",
+  "snr": 2.38,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "mag": null,
+  "shape": null,
+  "zero_point": {
+   "header_MAGZERO": 29.746,
+   "ps1_band": "i",
+   "zp": 29.78736748539088,
+   "n": 258,
+   "zp_scatter": 0.07829823742305077
+  }
+ },
+ {
+  "id": "M31",
+  "image": "Blanco DECam, exposure 960161, detector S26",
+  "band": "i",
+  "exptime_s": 64.0,
+  "utc_mid": "2021-01-26T05:33:30.2",
+  "time_fields": "primary header DATE-OBS (start, UTC; agrees with MJD-OBS to 0.00 s) + EXPTIME/2",
+  "fwhm_arcsec": 0.769,
+  "gaia_tie": {
+   "n_stars": 266,
+   "order": 3,
+   "loo_rms_arcsec": 0.0132,
+   "header_minus_gaia_arcsec": [
+    0.038,
+    0.023,
+    0.017,
+    0.017
+   ]
+  },
+  "rule_fails": [],
+  "doubts": [],
+  "sources": [
+   {
+    "label": "seen",
+    "snr": 17.58,
+    "ra_deg": 149.0639036,
+    "dec_deg": -22.1226643,
+    "err_ra_arcsec": 0.036,
+    "err_dec_arcsec": 0.042,
+    "centroid_error_from": "planted copies (80)",
+    "offset_from_given_arcsec": 1.46,
+    "mag": 21.74,
+    "mag_err": 0.06,
+    "shape": "width 0.95 of the star shape (allowed 0.70 to 1.40)",
+    "pixel": [
+     536.41,
+     458.05
+    ],
+    "other_nights": [
+     {
+      "image": "DECam 630262-N9 i",
+      "date": "2017-03-15",
+      "limit_5sigma_mag": 23.68,
+      "best_snr_within_1arcsec": 1.3,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 630277-N7 i",
+      "date": "2017-03-15",
+      "limit_5sigma_mag": 23.34,
+      "best_snr_within_1arcsec": 1.65,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 916933-N28 i",
+      "date": "2019-12-13",
+      "limit_5sigma_mag": 23.09,
+      "best_snr_within_1arcsec": 1.64,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights; contains the measured exposure)",
+      "found_within_1arcsec": "nothing"
+     }
+    ],
+    "rule_fails": [],
+    "doubts": []
+   }
+  ],
+  "other_nights": [
+   {
+    "image": "DECam 630262-N9 i",
+    "date": "2017-03-15",
+    "limit_5sigma_mag": 23.68,
+    "best_snr_within_1arcsec": 1.3,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 630277-N7 i",
+    "date": "2017-03-15",
+    "limit_5sigma_mag": 23.34,
+    "best_snr_within_1arcsec": 1.65,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 916933-N28 i",
+    "date": "2019-12-13",
+    "limit_5sigma_mag": 23.09,
+    "best_snr_within_1arcsec": 1.64,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights; contains the measured exposure)",
+    "found_within_1arcsec": "nothing"
+   }
+  ],
+  "pixel": [
+   537.2,
+   452.6
+  ],
+  "limit_5sigma_mag": 23.11,
+  "best_matched_filter_snr_in_radius": 17.18,
+  "false_peak_chance": 0.0859,
+  "false_peak_chance_noise_only": 0.0,
+  "n_blank": 990,
+  "masked_fraction_in_radius": 0.0,
+  "label": "seen",
+  "snr": 17.58,
+  "ra_deg": 149.0639036,
+  "dec_deg": -22.1226643,
+  "err_ra_arcsec": 0.036,
+  "err_dec_arcsec": 0.042,
+  "offset_from_given_arcsec": 1.46,
+  "mag": 21.74,
+  "mag_err": 0.06,
+  "shape": "width 0.95 of the star shape (allowed 0.70 to 1.40)",
+  "centroid_error_from": "planted copies (80)",
+  "zero_point": {
+   "header_MAGZERO": 29.746,
+   "ps1_band": "i",
+   "zp": 29.78736748539088,
+   "n": 258,
+   "zp_scatter": 0.07829823742305077
+  }
+ },
+ {
+  "id": "M18",
+  "image": "Blanco DECam, exposure 862902, detector N3",
+  "band": "g",
+  "exptime_s": 90.0,
+  "utc_mid": "2019-06-06T23:08:52.3",
+  "time_fields": "primary header DATE-OBS (start, UTC; agrees with MJD-OBS to 0.00 s) + EXPTIME/2",
+  "fwhm_arcsec": 1.016,
+  "gaia_tie": {
+   "n_stars": 156,
+   "order": 3,
+   "loo_rms_arcsec": 0.0247,
+   "header_minus_gaia_arcsec": [
+    0.024,
+    0.006,
+    0.021,
+    0.028
+   ]
+  },
+  "rule_fails": [],
+  "doubts": [],
+  "sources": [
+   {
+    "label": "seen",
+    "snr": 8.34,
+    "ra_deg": 150.5845273,
+    "dec_deg": -15.1981865,
+    "err_ra_arcsec": 0.093,
+    "err_dec_arcsec": 0.108,
+    "centroid_error_from": "planted copies (80)",
+    "offset_from_given_arcsec": 1.33,
+    "mag": 22.78,
+    "mag_err": 0.13,
+    "shape": "width 0.82 of the star shape (allowed 0.70 to 1.40)",
+    "pixel": [
+     1743.9,
+     3093.29
+    ],
+    "other_nights": [
+     {
+      "image": "DECam 729392-S19 g",
+      "date": "2018-03-12",
+      "limit_5sigma_mag": 23.89,
+      "best_snr_within_1arcsec": 2.55,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 927909-S26 g",
+      "date": "2020-01-30",
+      "limit_5sigma_mag": 24.12,
+      "best_snr_within_1arcsec": 0.83,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 729393-S19 r",
+      "date": "2018-03-12",
+      "limit_5sigma_mag": 23.94,
+      "best_snr_within_1arcsec": 1.18,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 823870-S19 i",
+      "date": "2019-02-16",
+      "limit_5sigma_mag": 23.04,
+      "best_snr_within_1arcsec": 0.8,
+      "masked_fraction": 0.0,
+      "deep_enough": true
+     },
+     {
+      "image": "DECam 930913-N3 i",
+      "date": "2020-02-07",
+      "limit_5sigma_mag": 22.77,
+      "best_snr_within_1arcsec": 1.14,
+      "masked_fraction": 0.0,
+      "deep_enough": false
+     },
+     {
+      "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights; contains the measured exposure)",
+      "found_within_1arcsec": "nothing"
+     }
+    ],
+    "rule_fails": [],
+    "doubts": []
+   }
+  ],
+  "other_nights": [
+   {
+    "image": "DECam 729392-S19 g",
+    "date": "2018-03-12",
+    "limit_5sigma_mag": 23.89,
+    "best_snr_within_1arcsec": 2.55,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 927909-S26 g",
+    "date": "2020-01-30",
+    "limit_5sigma_mag": 24.12,
+    "best_snr_within_1arcsec": 0.83,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 729393-S19 r",
+    "date": "2018-03-12",
+    "limit_5sigma_mag": 23.94,
+    "best_snr_within_1arcsec": 1.18,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 823870-S19 i",
+    "date": "2019-02-16",
+    "limit_5sigma_mag": 23.04,
+    "best_snr_within_1arcsec": 0.8,
+    "masked_fraction": 0.0,
+    "deep_enough": true
+   },
+   {
+    "image": "DECam 930913-N3 i",
+    "date": "2020-02-07",
+    "limit_5sigma_mag": 22.77,
+    "best_snr_within_1arcsec": 1.14,
+    "masked_fraction": 0.0,
+    "deep_enough": false
+   },
+   {
+    "image": "Legacy Surveys DR10 catalog (catalog only; stack of many nights; contains the measured exposure)",
+    "found_within_1arcsec": "nothing"
+   }
+  ],
+  "pixel": [
+   1742.0,
+   3088.6
+  ],
+  "limit_5sigma_mag": 23.34,
+  "best_matched_filter_snr_in_radius": 10.4,
+  "false_peak_chance": 0.0589,
+  "false_peak_chance_noise_only": 0.0,
+  "n_blank": 984,
+  "masked_fraction_in_radius": 0.0,
+  "label": "seen",
+  "snr": 8.34,
+  "ra_deg": 150.5845273,
+  "dec_deg": -15.1981865,
+  "err_ra_arcsec": 0.093,
+  "err_dec_arcsec": 0.108,
+  "offset_from_given_arcsec": 1.33,
+  "mag": 22.78,
+  "mag_err": 0.13,
+  "shape": "width 0.82 of the star shape (allowed 0.70 to 1.40)",
+  "centroid_error_from": "planted copies (80)",
+  "zero_point": {
+   "header_MAGZERO": null,
+   "ps1_band": "g",
+   "zp": 29.52954051755313,
+   "n": 134,
+   "zp_scatter": 0.033112115765806215
+  }
+ },
+ {
+  "id": "M13",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025451 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025133_oi, detector N10",
+  "band": "VR",
+  "label": "not measured",
+  "snr": null,
+  "false_peak_chance": null,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "utc_mid": null,
+  "mag": null,
+  "shape": null,
+  "other_nights": [],
+  "rule_fails": [],
+  "doubts": [
+   "The image could not be fetched. astroarchive.noirlab.edu is closed by the network settings of this machine (connection reset, two tries, then left alone). The Data Lab SIA services nsa, calibrated_all, raw_all and coadd_all listed no image at this place (one try each). The Legacy Surveys viewer holds no exposure at this place (DR10 and DR11 lists empty or error). No image was opened, so nothing can be said about this place."
+  ]
+ },
+ {
+  "id": "M22",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025451 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025133_oi, detector N10",
+  "band": "VR",
+  "label": "not measured",
+  "snr": null,
+  "false_peak_chance": null,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "utc_mid": null,
+  "mag": null,
+  "shape": null,
+  "other_nights": [],
+  "rule_fails": [],
+  "doubts": [
+   "The image could not be fetched. astroarchive.noirlab.edu is closed by the network settings of this machine (connection reset, two tries, then left alone). The Data Lab SIA services nsa, calibrated_all, raw_all and coadd_all listed no image at this place (one try each). The Legacy Surveys viewer holds no exposure at this place (DR10 and DR11 lists empty or error). No image was opened, so nothing can be said about this place."
+  ]
+ },
+ {
+  "id": "M27",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025752 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025432_oi, detector N10",
+  "band": "VR",
+  "label": "not measured",
+  "snr": null,
+  "false_peak_chance": null,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "utc_mid": null,
+  "mag": null,
+  "shape": null,
+  "other_nights": [],
+  "rule_fails": [],
+  "doubts": [
+   "The image could not be fetched. astroarchive.noirlab.edu is closed by the network settings of this machine (connection reset, two tries, then left alone). The Data Lab SIA services nsa, calibrated_all, raw_all and coadd_all listed no image at this place (one try each). The Legacy Surveys viewer holds no exposure at this place (DR10 and DR11 lists empty or error). No image was opened, so nothing can be said about this place."
+  ]
+ },
+ {
+  "id": "M29",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025752 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025432_oi, detector N10",
+  "band": "VR",
+  "label": "not measured",
+  "snr": null,
+  "false_peak_chance": null,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "utc_mid": null,
+  "mag": null,
+  "shape": null,
+  "other_nights": [],
+  "rule_fails": [],
+  "doubts": [
+   "The image could not be fetched. astroarchive.noirlab.edu is closed by the network settings of this machine (connection reset, two tries, then left alone). The Data Lab SIA services nsa, calibrated_all, raw_all and coadd_all listed no image at this place (one try each). The Legacy Surveys viewer holds no exposure at this place (DR10 and DR11 lists empty or error). No image was opened, so nothing can be said about this place."
+  ]
+ }
+]

@@ -86,9 +86,9 @@ class Chip:
             except Exception: continue
             R.append([i, ix + r.x[0], iy + r.x[1]] + list(r.x[2:]) + [np.sqrt(np.mean(r.fun ** 2)) / s.sig[iy, ix]])
         R = np.array(R); s.nstar_shape = len(R)
-        be = np.median(R[:, 6]); fw = 2 * R[:, 3] * np.sqrt(2 ** (1 / R[:, 6]) - 1) * np.sqrt(R[:, 4]); gd = np.abs(fw - np.median(fw)) < 0.15 * np.median(fw)
+        be = np.median(R[:, 7]); fw = 2 * R[:, 4] * np.sqrt(2 ** (1 / R[:, 7]) - 1) * np.sqrt(R[:, 5]); gd = np.abs(fw - np.median(fw)) < 0.15 * np.median(fw)
         # shape: median of well-fitted stars; angle through the median of cos/sin of twice the angle
-        a = np.median(R[gd, 3]); q = np.median(R[gd, 4]); th = 0.5 * np.arctan2(np.median(np.sin(2 * R[gd, 5])), np.median(np.cos(2 * R[gd, 5])))
+        a = np.median(R[gd, 4]); q = np.median(R[gd, 5]); th = 0.5 * np.arctan2(np.median(np.sin(2 * R[gd, 6])), np.median(np.cos(2 * R[gd, 6])))
         s.shape = (a, q, th, be); s.fwhm = 2 * a * np.sqrt(2 ** (1 / be) - 1) * np.sqrt(q); s.fw_scatter = float(np.std(fw[gd]) / np.median(fw[gd]))
         s.H = int(max(8, round(2.0 * s.fwhm))); H = s.H; s.yy, s.xx = np.mgrid[-H:H + 1, -H:H + 1].astype(float)
         s.K = moffat([0, 0, 1, a, q, th, be], s.yy, s.xx); s.K2 = (s.K ** 2).sum()
@@ -261,14 +261,17 @@ def measure(place, c, others, cat_fn):
     o['zero_point'] = c.Z; return o
 
 def legacy_cat(ra, de):
+    """Legacy Surveys DR10 catalog sources within 1 arcsec; '' if none, None if the lookup failed. (First version asked a wrong address and always gave None; corrected 25 Dec 2026 before any catalog answer was used.)"""
     d = 1.2 / 3600
     try:
-        r = requests.get('https://www.legacysurvey.org/viewer/ls-dr10/cat.json', params=dict(ralo=ra - d / np.cos(np.radians(de)), rahi=ra + d / np.cos(np.radians(de)), declo=de - d, dechi=de + d), headers=UA, timeout=40)
-        if r.status_code != 200: return None
-        j = r.json(); out = []
-        for k, (a, b) in enumerate(j.get('rd', [])):
-            s = np.hypot((a - ra) * np.cos(np.radians(de)), b - de) * 3600
-            if s <= 1.0: out.append('%s at %.2f arcsec' % (j.get('sourcetype', ['?'] * 99)[k], s) + (', fluxes %s' % json.dumps(j['fluxes'][k]) if 'fluxes' in j else ''))
+        from astropy.table import Table
+        r = requests.get('https://www.legacysurvey.org/viewer/ls-dr10/cat.fits', params=dict(ralo=ra - d / np.cos(np.radians(de)), rahi=ra + d / np.cos(np.radians(de)), declo=de - d, dechi=de + d), headers=UA, timeout=60)
+        if r.status_code == 200 and r.content.startswith(b'No catalog sources'): return ''
+        if r.status_code != 200 or r.content[:6] != b'SIMPLE': return None
+        t = Table.read(io.BytesIO(r.content)); out = []
+        for q in t:
+            s = np.hypot((q['ra'] - ra) * np.cos(np.radians(de)), q['dec'] - de) * 3600
+            if s <= 1.0: out.append('%s at %.2f arcsec, mag g %s r %s i %s z %s' % ((str(q['type']).strip(), s) + tuple('%.1f' % (22.5 - 2.5 * np.log10(q['flux_' + b])) if q['flux_' + b] > 0 else '-' for b in 'griz')))
         return '; '.join(out)
     except Exception as e: return None
 
