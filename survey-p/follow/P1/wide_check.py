@@ -10,8 +10,6 @@ ST, HS, HM = 1.5, 380., 330.; gs = np.arange(-HS, HS + .1, ST); gm = np.arange(-
 
 
 def cut(v, ra, de):
-    if v['archive'] == 'DECAM':
-        a, w, _ = fi.pixels(v, ra, de, 390); h = fits.PrimaryHDU(np.where(np.isfinite(a), a - np.nanmedian(a) + 5000, 0), w.to_header(relax=True)); h.header['MJD'] = v['jd'] - 2400000.5; return h
     f = D / 'cut' / (hashlib.md5(f"{v['image']}{ra:.3f}{de:.3f}".encode()).hexdigest()[:16] + '.fits')
     if not f.exists(): f.write_bytes(fi.get(v['url'], dict(ra=f'{ra:.5f}', dec=f'{de:.5f}', size='13.2arcmin', format='fits'), ok=lambda z: z.content[:6] == b'SIMPLE').content)
     return fits.open(f)[0]
@@ -80,12 +78,12 @@ def stars(r0, d0):                                          # the Harvard copy s
 
 class Night:
     """One night: images, reference stack, masks. pos: JD -> ra, de of the mover."""
-    def __init__(s, V, r0, d0, pos, name, refs=None):
+    def __init__(s, V, r0, d0, pos, name):
         s.name, s.r0, s.d0 = name, r0, d0; G = stars(r0, d0); G = G[np.isfinite(G[:, 4])]; s.I = []; s.why = []
         def ld(v):
             try: return Im(v, r0, d0, G)
             except Exception as e: s.why.append(f"{v['image']} {e!r}"[:90])
-        s.I = [m for m in map(ld, V) if m]; jm = np.mean([v['jd'] for v in V]); C = refs if refs is not None else [v for v in fi.catch(r0, d0, Time('2019-11-20').jd, Time('2026-11-01').jd, radius=3.) if abs(v['jd'] - jm) > 4 and v['image'][:3] == 'g96']; C.sort(key=lambda v: abs(v['jd'] - jm)); R = [m for m in map(ld, C[:12]) if m]; md = np.median([m.e for m in s.I]); R = [m for m in R if m.e < (2 if refs is None else 4) * md][:10]; s.R = R
+        s.I = [m for m in map(ld, V) if m]; jm = np.mean([v['jd'] for v in V]); C = [v for v in fi.catch(r0, d0, Time('2019-11-20').jd, Time('2026-11-01').jd, radius=3.) if abs(v['jd'] - jm) > 4 and v['image'][:3] == 'g96']; C.sort(key=lambda v: abs(v['jd'] - jm)); R = [m for m in map(ld, C[:12]) if m]; md = np.median([m.e for m in s.I]); R = [m for m in R if m.e < 2 * md][:10]; s.R = R
         X, Y = np.meshgrid(gs, gs); f = []; o = []
         for m in R: a, b = m.read(X, Y); f.append(np.where(b, a, np.nan)); o.append(m.e)
         f = np.array(f); o = np.array(o)[:, None, None]; f = np.where(f - np.nanmedian(f, 0) > 5 * o, np.nan, f); W_ = np.where(np.isfinite(f), 1 / o**2, 0); s.ref = np.nansum(f * W_, 0) / np.maximum(W_.sum(0), 1e-9); z = s.ref * np.sqrt(W_.sum(0))
@@ -206,17 +204,6 @@ def extra():
                 C = [(x + 54 * k, y + 54 * k) for x in np.arange(-3, 3) * 108. for y in np.arange(-3, 3) * 108.]; C = [c for c in C if np.hypot(*c) >= 50 and max(map(abs, c)) <= HM - 45 and np.isfinite(top(ru.norm(z), *c)).all()]; sg = (4, 4, 10); O = [rg.normal(0, s, (len(C), 2)) for s in sg]
                 zz = maps([n.stack([(x + a, y + b, 10 ** (-.4 * (m - 22)), w) for (x, y), (a, b) in zip(C, o)]) for n, o in zip(NN, O)])[0]; got += [ru.at(zz, *c)['chance'] < .01 for c in C]
             print(f'nights scattered by 4, 4, 10 arcsec per axis: FWHM {w}, G {m}: {len(got)} tries, found {np.mean(got):.0%}', flush=True)
-
-
-def decam():
-    """Support only, outside the rule: one DECam i image of 26 August 2024, region 141 arcsec."""
-    J = H0 / 'survey-p/follow/P1/'; v = [q for q in json.load(open(J / 'list.json'))['images'] if q['archive'] == 'DECAM'][0]; pl = json.load(open(J / 'places.json'))['places'][0]; r0, d0 = pl['ra'], pl['dec']
-    q = fi.get('https://www.legacysurvey.org/viewer/ccds/', dict(ralo=r0 - .001, rahi=r0 + .001, declo=d0 - .001, dechi=d0 + .001, layer='ls-dr11')).json()['polys']; nm = [n['name'] for n in q if n['name'].startswith('decam') and n['name'] != v['ccd'] and n['name'][-1] in 'riz' and abs(int(n['name'].split()[1].split('-')[0]) - 1321811) > 3000]; nm.sort(key=lambda n: 'irz'.index(n[-1])); print(len(nm), 'other DECam images', nm[:9])
-    R = [dict(archive='DECAM', layer='ls-dr11', ccd=n, image=n, jd=v['jd'] - 900) for n in nm[:9]]; n = Night([v], r0, d0, lambda j: np.array([[r0, d0]] * len(j)), 'DECam 2024-08-26', refs=R); z, f = maps([n.stack()]); u = Ruler(z); y = u.norm(z); g = np.hypot(XM, YM) < 141; print('usable share of the region', np.isfinite(y[1])[g].mean().round(2), 'light G 21.3 = 1.91; field scatter', [round(float(1.4826 * np.nanmedian(abs(q - np.nanmedian(q)))), 3) for q in f])
-    for k, r in enumerate(AP):
-        a = np.where(g & np.isfinite(y[k]), y[k], -99); out = []
-        for _ in range(4): i = np.unravel_index(a.argmax(), a.shape); out.append((XM[i], YM[i], round(float(a[i]), 1), round(float(22 - 2.5 * np.log10(max(f[k][i], 1e-3))), 2))); a[np.hypot(XM - XM[i], YM - YM[i]) < max(15, r)] = -99
-        print(f'circle {r}: E, N, S/N, G-like magnitude', out, flush=True)
 
 
 if __name__ == '__main__': [globals()[a]() for a in sys.argv[1:]]
