@@ -123,3 +123,8 @@ No ground image was opened for any of these. Halves are z in the first and secon
 | - | S43 1-1 slow | 7.8 | 793, 256 | 5.6 | 7.4, 1.9 | **false** | Rule (a): second half 1.9. The signal stops after one third of the sector, in a bright patch |
 | - | S43 2-3 slow | 7.8 | 1994, 868 | 2.1 | 6.2, 4.6 | **false** | Rule (b): broad residue along the chip edge, no point; a reversed peak lies beside it |
 | - | S43 2-3 slow | 7.6 | 1996, 825 | 2.4 | 5.3, 5.2 | **false** | Rule (b): same edge residue; odd bins 3.3, even bins 9.3 |
+
+**P6, P8 and P7, round 1, written 04:40 UTC before their images were opened.** Places in `P6/`, `P8/`, `P7/places.json`. Only Mt Lemmon nights have a region under 120 arcsec. Expected S/N of one night of usual depth (G 22.1), for the pipeline V less 0.18 to 0.80 mag:
+- P6 (V 21.8 to 22.4; 9 to 16 au): 4 to 7. Nights 9 and 24 September and 5 October 2024. The DECam pair of 24 August has a region of 154 arcsec and is not opened. S70 1-3 holds 70% of the orbits; box in `P6/box_s0070.json`, written before that sector was searched.
+- P8 (V 20.9 to 21.5; 11 to 15 au, backward or steep orbit): 9 to 16. Four nights, 7 October to 14 November 2021.
+- P7 (V 21.4 to 22.1; 5.0 to 6.0 au, tilt 8 deg, so like a Jupiter Trojan): 5 to 10. Nights 10 September and 10 October 2021.
