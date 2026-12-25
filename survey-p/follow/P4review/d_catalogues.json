@@ -139,5 +139,15 @@
 "ls-dr10": "error 200 JSONDecodeError('Expecting value: line 3 column 1 (char 2)')",
 "ls-dr9": "error 200 JSONDecodeError('Expecting value: line 3 column 1 (char 2)')",
 "jpl": []
+},
+"DECAM 2017-07-21 05:42": {
+"ra": 342.97798125533785,
+"dec": 8.331206921255674,
+"sn": 12.03,
+"ps1_within_6": [],
+"gaia_within_15": [],
+"ls-dr10": "error 500 AttributeError(\"'int' object has no attribute 'json'\")",
+"ls-dr9": "error 500 AttributeError(\"'int' object has no attribute 'json'\")",
+"jpl": []
 }
 }

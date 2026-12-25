@@ -1,0 +1,26 @@
+{
+ "nights": [
+  {
+   "archive": "G96",
+   "night": "2021-10-29",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "archive": "G96",
+   "night": "2021-11-11",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "night": "2021-10-10 08:26",
+   "archive": "G96",
+   "note": "less than 30% of the region is usable (edge, stars)",
+   "depth5": 21.78
+  },
+  {
+   "night": "2021-09-10",
+   "archive": "G96",
+   "note": "0 good images of 4 [\"g96_20210910_2b_n01011_01_0001.arch: OSError('small cutout')\", \"g96_20210910_2b_n01011_01_0002.arch: OSError('small cutout')\"]"
+  }
+ ],
+ "result": "no usable night"
+}
