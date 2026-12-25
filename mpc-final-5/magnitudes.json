@@ -1,0 +1,156 @@
+{
+ "decam-562820-N10": {
+  "file": [
+   "",
+   "",
+   ""
+  ],
+  "for_g_minus_r": 0.5,
+  "aperture_3px": {
+   "mag": 22.75,
+   "err": 0.06,
+   "stars": 81,
+   "colour_term": -0.04,
+   "scatter": 0.014
+  },
+  "aperture_4px": {
+   "mag": 22.77,
+   "err": 0.06,
+   "stars": 80,
+   "colour_term": -0.047,
+   "scatter": 0.013
+  }
+ },
+ "decam-660462-N26": {
+  "file": [
+   "22.24",
+   "0.12",
+   "Pr"
+  ],
+  "for_g_minus_r": 0.5,
+  "aperture_3px": {
+   "mag": 22.18,
+   "err": 0.07,
+   "stars": 91,
+   "colour_term": 0.155,
+   "scatter": 0.041
+  },
+  "aperture_4px": {
+   "mag": 22.16,
+   "err": 0.07,
+   "stars": 92,
+   "colour_term": 0.144,
+   "scatter": 0.044
+  }
+ },
+ "decam-660463-N26": {
+  "file": [
+   "",
+   "",
+   ""
+  ],
+  "for_g_minus_r": 0.5,
+  "aperture_3px": {
+   "mag": 22.56,
+   "err": 0.06,
+   "stars": 70,
+   "colour_term": -0.035,
+   "scatter": 0.021
+  },
+  "aperture_4px": {
+   "mag": 22.54,
+   "err": 0.06,
+   "stars": 70,
+   "colour_term": -0.043,
+   "scatter": 0.021
+  }
+ },
+ "decam-661964-N27": {
+  "file": [
+   "22.39",
+   "0.13",
+   "Pr"
+  ],
+  "for_g_minus_r": 0.5,
+  "aperture_3px": {
+   "mag": 22.22,
+   "err": 0.08,
+   "stars": 83,
+   "colour_term": 0.15,
+   "scatter": 0.04
+  },
+  "aperture_4px": {
+   "mag": 22.26,
+   "err": 0.08,
+   "stars": 82,
+   "colour_term": 0.14,
+   "scatter": 0.039
+  }
+ },
+ "decam-661967-N27": {
+  "file": [
+   "",
+   "",
+   ""
+  ],
+  "for_g_minus_r": 0.5,
+  "aperture_3px": {
+   "mag": 22.61,
+   "err": 0.06,
+   "stars": 70,
+   "colour_term": -0.046,
+   "scatter": 0.022
+  },
+  "aperture_4px": {
+   "mag": 22.65,
+   "err": 0.07,
+   "stars": 70,
+   "colour_term": -0.051,
+   "scatter": 0.022
+  }
+ },
+ "decam-669945-S28": {
+  "file": [
+   "22.28",
+   "0.14",
+   "Pr"
+  ],
+  "for_g_minus_r": 0.5,
+  "aperture_3px": {
+   "mag": 22.21,
+   "err": 0.09,
+   "stars": 102,
+   "colour_term": 0.19,
+   "scatter": 0.051
+  },
+  "aperture_4px": {
+   "mag": 22.24,
+   "err": 0.09,
+   "stars": 101,
+   "colour_term": 0.189,
+   "scatter": 0.049
+  }
+ },
+ "decam-1321786-S11": {
+  "file": [
+   "22.21",
+   "0.15",
+   "Pi"
+  ],
+  "for_g_minus_r": 0.5,
+  "aperture_3px": {
+   "mag": 22.15,
+   "err": 0.11,
+   "stars": 99,
+   "colour_term": 0.163,
+   "scatter": 0.039
+  },
+  "aperture_4px": {
+   "mag": 22.16,
+   "err": 0.11,
+   "stars": 98,
+   "colour_term": 0.154,
+   "scatter": 0.037
+  }
+ }
+}
