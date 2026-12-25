@@ -40,3 +40,5 @@ Likely V: the pipeline value less 0.18 to 0.80 mag, the spread on ten known obje
 - P4: Mt Lemmon 2.4 to 5; DECam 6 to 14.
 - P5: Mt Lemmon 2.9 to 6; DECam 8 to 17.
 So Mt Lemmon alone will probably not reach S/N 5 on two nights. No spot there means little. The DECam night is the real test. The sum over all nights is support only.
+
+**P4, round 2, written 03:39 UTC before its images were opened.** Places: `P4r2/places.json`. 13 Mt Lemmon nights hold the region, 2023-09-16 to 2025-10-18. If P4 has G 22.6 as in the DECam image, each night gives S/N 2 to 4, so hardly any reaches 5 alone. All 13 added along one orbit should give about 8 to 11. **The fair test is that sum against shifted copies**; it is support, not "seen again".

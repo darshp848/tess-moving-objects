@@ -1,0 +1,93 @@
+{
+ "when": "2026-12-25 03:39 UTC",
+ "note": "After round 1 with a spot on one night only: does the light of the other nights, already measured, follow the orbit through that spot?\n    python survey-p/follow/onehit.py P4\nSupport only. The orbit is fitted to the TESS track and the spot; the other nights are read along it (best sum, S/N per night cut at 8). The same\nreading is done at shifted places that do not overlap. This test was thought of after the spot was seen.",
+ "spots": [
+  {
+   "night": "2024-10-30 05:03",
+   "archive": "G96",
+   "ra": 359.8035170855645,
+   "dec": 11.250646215442599,
+   "sn": 5.37,
+   "G": 21.86,
+   "ref_sn": 9.6,
+   "best_sum": 5.26,
+   "expected_sum": 12.8,
+   "shifted_places": 288,
+   "shifted_as_good": 48,
+   "nights_shifted_apart": {
+    "sets": 1000,
+    "same_reading_here": 4.78,
+    "as_good": 213,
+    "median": 4.22,
+    "p99": 6.62,
+    "max": 7.84
+   },
+   "shifted_median": 4.42,
+   "shifted_max": 6.94,
+   "nights": [
+    {
+     "utc": "2024-09-07 06:45",
+     "archive": "G96",
+     "region": [
+      16.1,
+      13.8
+     ],
+     "sn_on_best_orbit": 5.2,
+     "expected_sn": 5.0
+    },
+    {
+     "utc": "2024-09-27 06:38",
+     "archive": "G96",
+     "region": [
+      13.0,
+      8.9
+     ],
+     "sn_on_best_orbit": 1.9,
+     "expected_sn": 6.9
+    },
+    {
+     "utc": "2024-10-04 05:47",
+     "archive": "G96",
+     "region": [
+      14.9,
+      7.3
+     ],
+     "sn_on_best_orbit": 2.0,
+     "expected_sn": 7.5
+    },
+    {
+     "utc": "2024-10-23 03:38",
+     "archive": "G96",
+     "region": [
+      9.9,
+      2.3
+     ],
+     "sn_on_best_orbit": 2.2,
+     "expected_sn": 5.8
+    }
+   ],
+   "orbit": {
+    "a": [
+     26.22,
+     64.0,
+     1061.76
+    ],
+    "e": [
+     0.13,
+     0.69,
+     0.98
+    ],
+    "i": [
+     11.65,
+     14.39,
+     56.9
+    ],
+    "r": [
+     36.71,
+     40.11,
+     46.36
+    ]
+   }
+  }
+ ]
+}

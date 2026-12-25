@@ -1,0 +1,7 @@
+range,z,x,y,ra,dec,btjd,px_per_day,pa_deg,delta_fit,V,class,kind,by,leads
+slow,16.72,167.0,412.9,27.7158,0.3637,2486.52,3.3,247.5,38.4,21.7,KNOWN,TNO,"(523640) 2010 RO64 (TNO, V 21.4, 0.2 px, dv 0.02)",
+fast,8.35,427.4,1231.0,23.0392,-0.1543,2486.52,15.07,247.8,4.5,22.2,UNEXPLAINED,,,"crossed by (5123) Cynus V 17.1 (light 3.06, signal there 0.06)"
+fast,8.23,1031.1,734.6,24.3761,4.1247,2486.52,17.65,254.9,6.9,22.3,CROSS,,"asteroid light 0.6 of the peak's own, 52% of the signal at those times: (346720) 2009 AX14 V 19.3, (285897) 2001 QK49 V 19.2",
+fast,8.03,1269.7,1038.3,22.2748,4.7196,2486.52,16.29,236.7,7.7,22.3,CROSS,,"asteroid light 0.63 of the peak's own, 72% of the signal at those times: (35672) 1998 UZ14 V 19.4, (250353) 2003 ST220 V 19.2",
+slow,7.83,792.9,255.6,27.307,3.9244,2486.52,5.27,261.7,24.1,21.2,UNEXPLAINED,,,
+fast,7.53,422.4,303.1,27.7803,1.9064,2486.52,14.6,234.6,9.8,22.3,CROSS,,"asteroid light 0.98 of the peak's own, 65% of the signal at those times: (119641) 2001 XP25 V 18.0, (57041) 2001 EN12 V 19.2",
