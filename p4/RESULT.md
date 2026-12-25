@@ -129,6 +129,9 @@ From `tasks/mpc-final.md` and `tasks/mpc-final-2.md`, unchanged.
 - From 2018 on, only the image of 26 August 2024 was found. The NOIRLab archive list did not answer for these years, so newer DECam images may exist.
 - **Not searched:** ZTF (too shallow for P4), Subaru beyond the list of the Canadian archive (its archives ask for a login).
 
+## Limits of the known-object check
+JPL gave no answer for asteroids of all kinds on 3 September 2000, 11 and 19 September 2001 and 29 October 2015. SkyBoT and our own computation answered for these nights. For 11 September 2001 JPL Horizons gave the place of the one asteroid nearby. The tables of the two Sloan searches for moving objects could not be read. P4 moves too slowly for both. The comparisons used the orbit of 11 positions, which differs from the final one by 0.02 arcsec at most.
+
 ## What a last check should do
 1. Decide which set to use. I suggest the 11 positions without 29 October 2015 and the Sloan i frame.
 2. Let a model of another family measure the images, as planned for A35.

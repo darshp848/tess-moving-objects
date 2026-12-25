@@ -1,10 +1,10 @@
 # P4 (A36): whose images, and is it on anybody's list?
 
-25 December 2026, lists read from 05:44 UTC. Work of an AI program; no astronomer has checked it. Only public pages were read. Nothing was sent to anyone.
+25 December 2026, lists read from 05:44 to 06:55 UTC. Work of an AI program; no astronomer has checked it. Only public pages were read. Nothing was sent to anyone.
 "Read" = it stands in the source. "Inferred" = our conclusion. "Not listed" means only: not in the files named here, on this date.
 
 **Result. No list and no listed orbit that we could read holds P4. But other teams searched for distant objects in the images, or in the detections from the images, that hold P4. Any of them may have it and not have published it:**
-1. **Cheng, Li and Yang searched the archive images of DECaLS for distant moving objects** (read, S1; ApJL 2026, the paper on 2017 OF201). Seven of the 11 accepted images of P4 are DECaLS images (program 2014B-0404). The authors call 2017 OF201 the most interesting object of their search "so far". They describe the survey as lying between declination -15 and +32; P4 was at +5.9 to +8.3 (inferred: inside). **The paper does not list the exposures they used**, nor say how much of the sky they searched, nor how many others they found. We found no list of others.
+1. **Cheng, Li and Yang searched the archive images of DECaLS for distant moving objects** (read, S1; ApJL 2026, the paper on 2017 OF201). Seven of the 13 accepted images of P4 are DECaLS images (program 2014B-0404). The authors call 2017 OF201 the most interesting object of their search "so far". They describe the survey as lying between declination -15 and +32; P4 was at +5.9 to +8.3 (inferred: inside). **The paper does not list the exposures they used**, nor say how much of the sky they searched, nor how many others they found. We found no list of others.
 2. **Six detections of P4, on four nights, are rows of a public catalogue**, the NOIRLab Source Catalog DR2: 11 August 2016 g, 21 July 2017 r and g, 25 July 2017 r and g, 21 August 2017 r (our own look-up, S2; 0.02 to 0.24 arcsec from our place). At least three groups linked this catalogue for distant objects:
    - **OrbitSift** (G. Cerati, S3). It published an object, GCT0068, from **the same exposure as P4 on 25 July 2017** (661964), 1.0 deg from P4 on the sky. P4 is not in its public list.
    - **F. M. Giorgi** (S4). An earlier paper searched the DECam part north of declination +3 (read in S3, version 4). P4 was at +5 to +8 then. The new list holds the same object, as NSC0286. P4 is not in it.
@@ -13,7 +13,7 @@
 So P4 is not a listed object, and there is no `ALERT.md`. It would be wrong to say that nobody has seen it.
 
 ## Orbit used
-Our own fit to the 11 positions of `../positions.json` (2000 to 2024, images alone): chi-square 8.3 for 16. It gives the same place as `../orbits.json` to 0.01 arcsec on every night. At JD 2457955.5: a 41.35 au, e 0.090, tilt 31.06, node 321.81. This is the same orbit as the older `P4r3` (a 41.62, e 0.081 at JD 2460571.5): around the Sun alone these numbers change with the date. The places of the two differ by at most 0.12 arcsec from 2015 on, about 2.3 in 2001 and 18 in 1960. The comparisons were made with `P4r3` first and then again with the new orbit. The answers are the same.
+Our own fit to the 11 positions that stood in `../positions.json` at 06:27 UTC (2000 to 2024, images alone): chi-square 8.3 for 16. It gave the same place as `../orbits.json` of that time to 0.01 arcsec on every night. Two more SDSS places were added later (13 positions, seen at 06:45 UTC). They move P4 by at most 0.02 arcsec on the nights and by 1.2 arcsec in 1960, so nothing was run again. At JD 2457955.5: a 41.35 au, e 0.090, tilt 31.06, node 321.81. This is the same orbit as the older `P4r3` (a 41.62, e 0.081 at JD 2460571.5): around the Sun alone these numbers change with the date. The places of the two differ by at most 0.12 arcsec from 2015 on, about 2.3 in 2001 and 18 in 1960. The comparisons were made with `P4r3` first and then again with the new orbit. The answers are the same.
 Error of our place, 3 sigma, formal: 16 arcsec in 1960, 3.5 in 1980, 1.1 in 1990, 0.2 in 2000 to 2010, 0.4 in 2026.
 
 ## Whose images
@@ -25,7 +25,7 @@ Error of our place, 3 sigma, formal: 16 arcsec in 1960, 3.5 in 1980, 1.1 in 1990
 | 602494 R and 602495 B (CFHT, 11 Sept 2001) | 01BC29 (read, S10) | "A fundamental Plane Peculiar Velocity Survey of Rich Clusters within 200 h-1 Mpc", PI M. Hudson; field Abell 2399 (read, S10): galaxy clusters | none found. Nothing here says that others searched them |
 | two r exposures of 30 s, 29 Aug 2015, 01:41 (named by the caller, not accepted so far) | 2013A-9999 (read, S10) | PI Walker; fields named "HMap20150706". Inferred: a test of the camera, not a survey. No title found | nothing found |
 
-- **SDSS.** The team's Moving Object Catalog, version 4, covers both runs: 1659 and 2576 stand in its list of runs (read, S12). But it takes only objects that move faster than 0.05 deg a day (7.5 arcsec an hour) and are brighter than r 21.5 (read, S12). P4 moved 3.0 and 2.7 arcsec an hour, 0.02 deg a day, and has r about 22.2 to 22.4. So it is outside on both counts (inferred). A second search of all SDSS runs (Sergeyev and Carry 2021, S13) has the same lower limit of motion and goes to r 22.2; P4 is outside by its motion (inferred). It does name objects beyond Neptune. We could not look into the two tables themselves: one host refused the file, the other had no connection.
+- **SDSS.** The team's Moving Object Catalog, version 4, covers both runs: 1659 and 2576 stand in its list of runs (read, S12). But it takes only objects that move faster than 0.05 deg a day (7.5 arcsec an hour) and are brighter than r 21.5 (read, S12). P4 moved 3.0 and 2.7 arcsec an hour, 0.02 deg a day, and has r about 22.1 to 22.4. So it is outside on both counts (inferred). A second search of all SDSS runs (Sergeyev and Carry 2021, S13) has the same lower limit of motion and goes to r 22.2; P4 is outside by its motion (inferred). It does name objects beyond Neptune. We could not look into the two tables themselves: one host refused the file, the other had no connection.
 - **SDSS positions at the Center** (unnumbered objects): 504 positions on 3 September 2000 and 283 on 19 September 2001. The nearest to P4 are asteroids 24 to 26 arcmin away.
 - **CFHT 2001:** the program looked at galaxy clusters to measure their motions. The Center's file of unnumbered objects has no position from this telescope for 11 September 2001.
 - **What DECaLS searches could see.** The table of S2 lists 21 DECam exposures from August 2014 to November 2017 whose center was within 1.15 deg of P4 (`more_nights.json` has the 15 that are not among the first seven). On many of them P4 falls beside a chip. Cheng and others say they linked images that lie months to years apart (read). They had 10 detections of 2017 OF201. They give r 22.6 for that object; P4 has r 22.2 to 22.4 (`../positions.json`). So P4 is bright enough for such a search (inferred). 2017 OF201 itself was 44 to 47 deg from P4.
@@ -38,15 +38,15 @@ Limit 3 arcmin. Motion in arcsec an hour, east and north. "Distant" = a over 25 
 | Night, UTC | P4 moves | Center's file, all classes, our computation: nearest, its motion | SkyBoT: nearest | JPL, all asteroids in a box of +-3.3 arcmin | JPL, distant objects within 1 deg |
 |---|---|---|---|---|---|
 | 2000-09-03 05:49 (645) | -2.9, -0.8 | (194448) 2001 VA114, 574 arcsec; -31.9, -10.2 | 2016 XA, 461 | no answer | (2015 OW213) 3292, (2016 SD106) 3381 |
-| 2001-09-11 09:33 and 09:36 (CFHT) | -2.8, -0.8 | **(363977) 2005 UN165**, 13 and 12 by our rough place, **73 and 71 by Horizons**; -33.1, -15.0: different | the same, 72 | no answer | (2016 SD106) 2550, (2015 VF164) 4077 |
+| 2001-09-11 09:33 and 09:36 (CFHT) | -2.8, -0.8 | **(363977) 2005 UN165**, 13 and 12 by our rough place, **73 and 71 by Horizons**; -33.1, -15.0: different | the same, 72 | no answer | (2016 SD106) 2551, (2015 VF164) 4078 |
 | 2001-09-19 06:01 (645) | -2.6, -0.8 | **2025 MJ82**, 71; -23.2, -17.9: different | the same, 260 | no answer | (2016 SD106) 2667, (2015 VF164) 4083 |
 | 2015-08-29 01:41 | -2.9, -0.8 | (355711) 2008 FD122, 664; -25.4, -14.7 | the same, 660 | no answer | none |
 | 2015-10-29 00:53 | -1.4, -1.0 | 2019 JM104, 188; 1.7, -14.4 | the same, 188 | no answer | none |
-| 2016-08-11 05:28 and 05:43 | -2.7, -0.5 | 2016 QB117, 320; -25.7, 22.6 | (540923), 354; 2016 QB117, 434 | no answer | no answer |
+| 2016-08-11 05:28 and 05:43 | -2.7, -0.5 | 2016 QB117, 320; -25.7, 22.6 | (540923), 354; 2016 QB117, 434 | none | no answer |
 | 2017-07-21 05:42 and 05:44 | -2.0, 0.1 | 2021 GJ150, 302; -10.7, -1.6 | (641078), 465 | none | none |
 | 2017-07-25 06:49 and 06:58 | -2.2, 0.0 | (499352), 455 and 452; -8.0, 21.4 | the same, 452 | none | none |
 | 2017-08-21 04:20 | -2.8, -0.6 | **(164091) 2003 WY134, 150**; -27.5, -5.6: different | the same, 149 | 164091 (2003 WY134) 149 | none |
-| 2017-08-22 04:01 | -2.8, -0.7 | 2025 MS435, 226; -32.5, 1.4 | 2025 FJ44, 264 | no answer | none |
+| 2017-08-22 04:01 | -2.8, -0.7 | 2025 MS435, 226; -32.5, 1.4 | 2025 FJ44, 264 | none | none |
 | 2024-08-26 06:28 | -2.8, -0.6 | (738713) 2016 YL18, 342; -25.1, -12.8 | the same, 341 | none | none |
 
 Numbers after names are arcsec from P4.
@@ -60,9 +60,9 @@ Numbers after names are arcsec from P4.
 It moves -33.1, -15.0 arcsec an hour, 13 times faster than P4. Between the two images it shifts by 2.0 arcsec, P4 by 0.16. SkyBoT gives 72 arcsec and the same motion. The 13 arcsec came from our own program, which is poor for near bodies (control 81298: off by 147 arcsec on that night). **The asteroid is not the source measured at P4's place.** It has magnitude 22.2 (SkyBoT) and could itself be in the images, 1.2 arcmin east-northeast of P4. We did not look.
 
 - **Three bodies come within 3 arcmin in one column or another, each on one night, and none fits.** All move 10 to 13 times faster than P4. 2025 MJ82 has 12 days of data of 2025, so its place in 2001 is worth nothing.
-- **Distant objects within 1 deg, our computation: two, only on the nights of 2000 and 2001, and neither is P4.** 2016 SD106 (a 357 au, tilt 4.8), 43 to 56 arcmin away; at its own 57 measured places it is 8.9 to 18 deg from P4. 2015 OW213 (8 days of data, a 58, tilt 3.3), 55 arcmin on 3 September 2000; at its own places 12.5 deg. None on the nights from 2015 on: there the nearest are 2026 WY9 (a 9.5 au), 1.7 deg in August 2017, and 2015 NY53, 1.9 deg in 2024.
+- **Distant objects within 1 deg, our computation: two, only on the nights of 2000 and 2001, and neither is P4.** 2016 SD106 (a 357 au, tilt 4.8), 43 to 56 arcmin away; at its own 57 measured places it is 8.9 to 18 deg from P4. 2015 OW213 (8 days of data, a 58, tilt 3.3), 55 arcmin on 3 September 2000; at its own places 12.5 deg. JPL's box also reaches 2015 VF164, 1.1 deg away in 2001; it is 61 deg or more from P4 at its own places. None on the nights from 2015 on: there the nearest are 2026 WY9 (a 9.5 au), 1.7 deg in August 2017, and 2015 NY53, 1.9 deg in 2024.
 - 1,603,986 orbits were carried to each night. SkyBoT and our computation place short-arc objects differently: 2021 GJ150 (12 days of data) is not within 15 arcmin in SkyBoT.
-- **Comets, JPL,** within 1 deg: P/2020 A4, 56 and 58 arcmin away on 21 and 25 July 2017, and C/2022 D2, 58 arcmin on 21 August 2017, both moving differently. No comet on 2000-09-03, 2015-08-29, 2015-10-29, 2016-08-11, 2024-08-26. No answer: 2001-09-11, 2001-09-19, 2017-08-22.
+- **Comets, JPL,** within 1 deg: P/2020 A4, 56 and 58 arcmin away on 21 and 25 July 2017, and C/2022 D2, 58 arcmin on 21 August 2017, both moving differently. No comet on 2000-09-03, 2001-09-11, 2001-09-19, 2015-08-29, 2015-10-29, 2016-08-11, 2024-08-26. No answer: 2017-08-22.
 - **Orbits, each at its own dates:** 242,627 of the Center (distant ones, short arcs, comets), 30,213 of JPL, 2,194 of Giorgi. None within 0.2 deg of our place (chance: 0.04 or less). Nearest: 2023 OF4, 1.06 deg.
 - **Similar planes** (within 1.5 deg, q within 20 percent): 2025 ME403 (a 91), 2026 DT92 (a 43.6, e 0.23), HSC0276 (e 0.56), HSC0704 (e 0.27), HSC1382 = 2015 OJ204 (e 0.13). None is P4. At their own measured places 2025 ME403 is 24 deg from P4, 2026 DT92 105 deg and 2015 OJ204 8 deg. The two others are among the Giorgi places below.
 
@@ -94,7 +94,7 @@ It moves -33.1, -15.0 arcsec an hour, 13 times faster than P4. Between the two i
 - JPL's box for all asteroids returns 2003 WY134 on 21 August 2017, as the other two do, so the query works.
 
 ## Not reached, not checked
-- JPL gave no answer, after several tries, to: all asteroids on 2000-09-03, 2001-09-11, 2001-09-19, 2015-08-29, 2015-10-29, 2016-08-11, 2017-08-22; distant objects on 2016-08-11. SkyBoT and our own computation answered for all of these.
+- JPL gave no answer, after several tries, to: all asteroids on 2000-09-03, 2001-09-11, 2001-09-19, 2015-08-29, 2015-10-29; distant objects on 2016-08-11. SkyBoT and our own computation answered for all of these. So on the two SDSS nights the statement "no asteroid within 30 arcsec" rests on SkyBoT (nearest 461 and 260 arcsec), not on JPL. For 29 October 2015 the first check (`survey-p/follow/P4known.md`) did get "nothing" from JPL.
 - The tables of the SDSS Moving Object Catalog and of Sergeyev and Carry were not read (see above).
 - The paper of Giorgi's first search (Preprints.org 202611.2314) could not be opened: the site asks for a browser check. What it covered is read in version 4 of S3. A news page about the OpenRSI list did the same; the list itself was read.
 - astroarchive.noirlab.edu cut the connection (one try). Program numbers come from the Legacy Surveys viewer and the Canadian archive.
