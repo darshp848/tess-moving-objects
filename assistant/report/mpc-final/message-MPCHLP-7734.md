@@ -55,3 +55,18 @@ Main doubts:
 - For these two images the header gives no shutter times. I used the start time plus half the exposure; the true middle may be a few seconds later (under 0.01 arcsec).
 
 It was held back earlier today because the 2014 night was not well tied to 2018. The images of 2010, 2011, 2012 and 2017 now tie them. As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.
+
+---
+Second follow-up, sent on 25 December 2026 at 01:40 UTC:
+
+The second and last of the objects announced for this request: TMOA14, submission 2026-12-25T01:39:15.258_0000CRvn.
+
+a 26.9 au, e 0.446, i 24.9 deg, q 14.9 au (the orbit of a Centaur); 29 positions on 11 nights, 2009-12-13 to 2021-01-18; stations T14, F51, 695, I41, G96; rms 0.05 arcsec.
+
+Main doubts:
+- The clear images are those of 2009 (CFHT, 18 positions on two nights) and 2018 (Bok, three nights). They are tied together by two sets of faint single images: Pan-STARRS 2012 and 2013 (S/N 5 to 6.6), and ZTF and Mt. Lemmon in January 2021. Without either set the link would be weak.
+- For that reason I held the object back until a separate test was done: the light of 77 other Pan-STARRS images of 2010 to 2015, added up along the orbits that 2009 and 2018 allow. It shows a source at the same place and of the expected brightness (S/N about 14; none of 1,000 decoy tracks came close). Some of these images had been looked at before.
+- One more faint image, CFHT 2020 December 17, does not fit well (4 sigma) and is not in the file.
+- Seven of the 11 nights have one position.
+
+As for TMOA13, the Bok 2.3m images are older than the start date of V00, so I used 695 and named the telescope in the file. I found no match with a listed object or an isolated tracklet. As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.
