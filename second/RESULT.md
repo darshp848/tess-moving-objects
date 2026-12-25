@@ -21,7 +21,7 @@ Half axes in arcsec of the region where chi-square is at most 11.8 above the bes
 | Worst case with one new night left out | 0.28 x 0.26 (without 24 August 2017) | 1.37 x 0.46 (without 24 October 2012) |
 | Worst case, "seen" only and one new night left out | 0.30 x 0.30 | 1.60 x 0.47 |
 
-No shift at all is inside the region in every row. For the rows with new positions, the orbit was fitted again at both ends of the long axis; chi-square rose by 11.8 there, as it should.
+Zero shift (the link as it stands) is inside the region in every row. For the rows with new positions, the orbit was fitted again at both ends of the long axis; chi-square rose by 11.8 there, as it should.
 
 One group moved alone, against all others (reported + new):
 - A11: 2010 0.42, 2011 0.25, early 2012 0.18, December 2012 0.31, **2014 0.18**, 2016 0.37, 2017 0.08, 2018 0.10, 2023 0.99 arcsec (long half axis).
@@ -35,9 +35,9 @@ One side alone predicts the other:
 
 | A11, left out | Region | A14, left out | Region |
 |---|---|---|---|
-| all new early images | 0.39 x 0.24 | all five Pan-STARRS images | **77 x 1.2, and no shift lies outside it** |
-| all new late images | 2.8 x 0.41 | the same and the u image | 100 x 3.4, no shift inside |
-| CFHT 2012 | 0.25 x 0.24 | all images of 2020 and 2021 | **40 x 0.56**, no shift inside |
+| all new early images | 0.39 x 0.24 | all five Pan-STARRS images | **77 x 1.2; zero shift lies OUTSIDE the region** |
+| all new late images | 2.8 x 0.41 | the same and the u image | 100 x 3.4; zero shift inside |
+| CFHT 2012 | 0.25 x 0.24 | all images of 2020 and 2021 | **40 x 0.56**; zero shift inside |
 | CFHT 2017 | 0.44 x 0.33 | both nights of 2013 | 2.0 x 0.82 |
 | | | both ZTF images and the u image | 1.8 x 0.49 |
 
@@ -47,7 +47,7 @@ One side alone predicts the other:
 **Without the TESS orbit** (`code/noncircular.py`, also added later). An orbit from the reported single positions alone predicts each new image as a long thin strip. Every measured place lies inside it.
 - A11: the strip of 24 August 2017 is 4.9 x 0.03 arcsec (1 sigma) and the object, at S/N 59, is 0.5 sigma along it and 1.2 sigma across. All 14 images: at most 0.6 sigma along, 1.2 across.
 - A14: 21 to 30 x 0.25 to 0.44 arcsec; all nine images at 0.9 to 1.0 sigma along and at most 0.7 across.
-- The images were still searched only near the TESS prediction, so other sources in the strips were not counted.
+- This orbit assumes the link already present in the reported positions (2014 with 2018, 2009 with 2018): what it shows is that independent new images confirm its path. The images were still searched only near the TESS prediction, so other sources in the strips were not counted.
 
 ## One orbit
 Reported positions plus the new ones labelled seen or weak. Sun, planets, Moon and Pluto, light time, true place of the telescope. Heliocentric, J2000 ecliptic, formal errors.
