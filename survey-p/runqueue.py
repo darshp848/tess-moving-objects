@@ -41,11 +41,11 @@ def skip(k, why): (P / 'skip').mkdir(exist_ok=True); (P / 'skip' / nm(k)).write_
 
 
 def load():
-    """Loader: claims and loads the fields in order, at most two ahead of the search. Gets the processor time the search leaves."""
+    """Loader: claims and loads the fields in order, at most three ahead of the search. Gets the processor time the search leaves."""
     while True:
         todo = left(); ahead = [k for k, _ in todo if loaded(k)]; free = [k for k, _ in todo if not loaded(k)]
         if now() > STOP or not todo: say('loader stops'); break
-        if not free or len(ahead) >= 3 or shutil.disk_usage(ROOT).free < 24e9: time.sleep(5); continue
+        if not free or len(ahead) >= 4 or shutil.disk_usage(ROOT).free < 24e9: time.sleep(5); continue
         k = free[0]
         if not claim(k): skip(k, 'claimed by another machine'); continue
         a = time.time(); say('load', nm(k)); c = subprocess.run([PY, '-u', '-m', 'search.load', *map(str, k)], cwd=ROOT, stdout=open(L / f'load_{nm(k)}.log', 'a'), stderr=subprocess.STDOUT).returncode; say('loaded', nm(k), c, f'{time.time()-a:.0f}s')
