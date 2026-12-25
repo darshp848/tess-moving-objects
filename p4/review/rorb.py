@@ -41,9 +41,16 @@ class Obs:
         c = s.sky(p); r = np.c_[(s.ra - c[:, 0] + np.pi) % (2 * np.pi) - np.pi, s.de - c[:, 1]]; r[:, 0] *= np.cos(s.de); r = np.degrees(r) * 3600
         return r if m is None else (r / s.sg)[m].ravel()
     def fit(s, p0, m=None):
-        m = np.ones(s.n, bool) if m is None else m; sc = np.r_[np.full(3, 1e-3), np.full(3, 1e-7)]
-        q = least_squares(lambda z: s.res(p0 + z * sc, m), np.zeros(6), x_scale=1, diff_step=1e-3, xtol=1e-14, ftol=1e-14, gtol=1e-14, max_nfev=60); q = least_squares(lambda z: s.res(p0 + z * sc, m), q.x, diff_step=1e-2, max_nfev=40)
-        p = p0 + q.x * sc; J = q.jac / sc; cov = np.linalg.pinv(J.T @ J, rcond=1e-15); return p, float(2 * q.cost), cov
+        m = np.ones(s.n, bool) if m is None else m; p = np.array(p0, float); lam = 1e-3; c = (s.res(p, m) ** 2).sum()
+        for it in range(40):                                  # damped Gauss-Newton with central-difference derivatives
+            J = (-s.jac_all(p) / s.sg[:, :, None])[m].reshape(-1, 6); r = s.res(p, m); sc = np.sqrt((J * J).sum(0)); Js = J / sc; H = Js.T @ Js; g = Js.T @ r; done = False
+            while lam < 1e8:
+                q = p - np.linalg.solve(H + lam * np.eye(6), g) / sc; cn = (s.res(q, m) ** 2).sum()
+                if cn <= c: done = c - cn < 1e-6; p, c = q, cn; lam = max(lam / 10, 1e-9); break
+                lam *= 10
+            else: break
+            if done: break
+        J = (-s.jac_all(p) / s.sg[:, :, None])[m].reshape(-1, 6); sc = np.sqrt((J * J).sum(0)); cov = np.linalg.inv((J / sc).T @ (J / sc)) / np.outer(sc, sc); return p, float(c), cov
     def jac_all(s, p):
         h = np.r_[np.full(3, 1e-5), np.full(3, 1e-9)]; return np.stack([(s.res(p + e) - s.res(p - e)) / -2 / hh for hh, e in zip(h, np.diag(h))], 2)   # d(model)/dp, arcsec
 def elements(p, t0):
