@@ -1,5 +1,5 @@
 {
-"written": "2026-12-25 03:52 UTC",
+"written": "2026-12-25 03:53 UTC",
 "second_sector": {
 "C13": [
 {
@@ -80,7 +80,7 @@
 "median": 3.87
 },
 "controls_found": "6 of 6",
-"verdict": "strong: joint fit needed"
+"verdict": "known object GCT0044, used as control"
 }
 ],
 "C72": [
@@ -529,7 +529,7 @@
 "median": 3.75
 },
 "controls_found": "5 of 5",
-"verdict": "strong: joint fit needed"
+"verdict": "passes: one orbit with its own sector, chance 0.93"
 }
 ]
 },

@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 03:52 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 03:53 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -68,7 +68,7 @@ S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds
 | signal | chip | S/N in the box | chance | 95% of moved clouds under | copies, same flux | copies, 0.5 mag fainter | beat the box | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|
 | C13 | S42 3-1 | 0.8 | 0.987 | 4.4 | 0/24 (median 3.65) | 0/24 | 24/24 | 5 of 6 | not seen, but no F2: this sector is not deep enough |
-| C69 | S43 2-2 | 9.6 | 0.003 | 3.1 | 21/24 (median 6.22) | 2/24 | 0/24 | 6 of 6 | strong: joint fit needed |
+| C69 | S43 2-2 | 9.6 | 0.003 | 3.1 | 21/24 (median 6.22) | 2/24 | 0/24 | 6 of 6 | known object GCT0044, used as control |
 | C72 | S43 2-2 | 4.1 | 0.036 | 4.0 | 24/24 (median 7.88) | 9/24 | 24/24 | 6 of 6 | not seen, but no F2: this sector is not deep enough |
 | C39 | S44 4-2 | 5.8 | 0.003 | 3.9 | 5/24 (median 4.03) | 1/24 | 1/24 | 1 of 4 | light at S/N 5 or more: look closer |
 | C40 | S45 2-1 | 2.0 | 0.395 | 3.6 | 2/24 (median 3.26) | 0/24 | 21/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
@@ -79,7 +79,7 @@ S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds
 | C64 | S45 2-1 | 0.0 | 0.990 | 3.7 | 1/24 (median 2.5) | 0/24 | 24/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C65 | S45 2-1 | 2.9 | 0.213 | 3.7 | 0/24 (median 3.48) | 1/24 | 18/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C39 | S45 2-4 | 3.8 | 0.036 | 3.3 | 16/24 (median 5.21) | 0/24 | 20/24 | 4 of 4 | not seen, but no F2: this sector is not deep enough |
-| C25 | S46 1-2 | 8.2 | 0.010 | 3.9 | 11/24 (median 4.86) | 2/24 | 0/24 | 5 of 5 | strong: joint fit needed |
+| C25 | S46 1-2 | 8.2 | 0.010 | 3.9 | 11/24 (median 4.86) | 2/24 | 0/24 | 5 of 5 | passes: one orbit with its own sector, chance 0.93 |
 
 Known objects treated the same way (track in the other sector blurred, then cloud, then box):
 
