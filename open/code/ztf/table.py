@@ -8,7 +8,7 @@ def verdict(o):
     x = f"{S}extra_{o['no']}.json"
     if os.path.exists(x):
         x = json.load(open(x)); n = x['planted'] + b['of']; l = x['lost_by_F1'] + b['of'] - b['and_right_place']; t = f'{l} of {n} stars 0.7 mag fainter lost'
-        return ('false by F1: ' if l / n < .05 else 'probably false (F1, 5 to 20% lost), open: ' if l / n <= .2 else 'open by the letter of F1, counts strongly against it: ') + t
+        return ('false by F1: ' if l / n < .05 else 'probably false (F1, 5 to 20% lost), open: ' if l / n <= .2 else 'open by the letter of F1; not there at the TESS brightness: ') + t
     at = b.get('above_true_cloud')
     if at is not None and at / b['of'] >= .95: return 'counts strongly against it; open until more stars are planted (20 only)'
     if fb >= .95: return 'false by F1 (recovery at 0.7 mag fainter 95% or more)'
