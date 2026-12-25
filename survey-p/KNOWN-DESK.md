@@ -13,8 +13,8 @@ Options: `--dir` (other result folder), `--zmin`, `--no-reverse`, `--reverse-all
 |---|---|
 | MPC orbit file, with DAILY and Distant | 1,603,986 orbits |
 | JPL comets | 3,574 with an epoch within 60 years of 2021 |
-| MPC isolated tracklets | 565,471 from July 2018 to April 2022 |
-| Reported orbits (`tools/d/supplement.py`) | 3,165: SkyDex of 24 December 23:59 UTC, Giorgi (Zenodo 25157200), 24 that only JPL lists, three from `LITERATURE.md`; 723 without a place along the orbit |
+| MPC isolated tracklets | since 04:05 UTC: 1,221,372 from July 2018 to December 2026. Runs before that had 565,471, to April 2022, so fields of Sectors 52 and later had none |
+| Reported orbits (`tools/d/supplement.py`) | 3,165 (3,193 since 04:05 UTC): SkyDex of 24 December 23:59 UTC (25 December 03:49), Giorgi (Zenodo 25157200), 24 that only JPL lists, three from `LITERATURE.md`; 723 without a place along the orbit |
 | Published positions | OrbitSift (G. Cerati, arXiv 2611.14330v6) and Giorgi: 2,758 objects, 42,057 positions. One orbit was fitted to each; 41 fits failed or have rms over 1 arcsec |
 | Our own signals | orbits of 24 of A1 to A32, and of C56. Open peaks of `results/OBJECTS.csv` on the same chip are named |
 
@@ -61,3 +61,6 @@ An orbit shifted along itself (`leads`) fits by chance on 20 to 80% of random tr
 - V of peaks that the pipeline did not measure is estimated from z (V 22.6 at z 7.5). The asteroid light depends on it.
 - The CROSS rule can hide a real object that asteroids happen to cross, in about 2% of cases. Such peaks stay in the CSV.
 - For the three test fields the pointing came from one frame header; for our own fields the run's own `meta.json` is used when it is on disk.
+
+## Update, 25 December 04:15 UTC
+S82 1-4, S83 1-3 and S83 1-4 were run again with the longer tracklet file: no class changed and no unexplained peak has a tracklet on its track. For an orbit from ground places, `desk/orbit_check.py CHAIN.json CLOUD.json OUT.json` compares it with every list; first use in `follow/P4known.md`.

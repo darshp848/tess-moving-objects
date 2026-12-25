@@ -24,10 +24,10 @@ for j in claims:
         r = json.load(open(q)); sn = r['depth'].get('sn'); v = 20.5 + 2.5 * np.log10(sn[2] / K[mode]) if sn else np.nan
         desk = P / 'known' / f'{name(j)}.csv'; cls = {}
         if desk.exists():
-            for d in csv.DictReader(open(desk)): cls[(d.get('range'), round(float(d['x']), 0), round(float(d['y']), 0))] = d
+            for d in csv.DictReader(open(desk)): cls.setdefault(d.get('range'), []).append((float(d['x']), float(d['y']), d))
         good = [h for h in r['peaks']['fwd'] if h['good'] and h['z'] >= 7.5]
         for h in good:
-            d = cls.get((mode, round(h['x'], 0), round(h['y'], 0)), {}); PK.append(dict(field=name(j), mode=mode, x=round(h['x'], 1), y=round(h['y'], 1), vx=round(h['vx'], 2), vy=round(h['vy'], 2), speed=round(float(np.hypot(h['vx'], h['vy'])), 1), z=round(h['z'], 1), dist=round(h['delta'], 1), V=round(h.get('vet', {}).get('V', np.nan), 1), known='; '.join(q['name'] for q in h.get('known', [])), cls=d.get('class', ''), by=d.get('by', ''), ra=d.get('ra', ''), dec=d.get('dec', ''), btjd=d.get('btjd', '')))
+            d = next((q for a, b, q in cls.get(mode, []) if abs(a - h['x']) < .2 and abs(b - h['y']) < .2), {}); PK.append(dict(field=name(j), mode=mode, x=round(h['x'], 1), y=round(h['y'], 1), vx=round(h['vx'], 2), vy=round(h['vy'], 2), speed=round(float(np.hypot(h['vx'], h['vy'])), 1), z=round(h['z'], 1), dist=round(h['delta'], 1), V=round(h.get('vet', {}).get('V', np.nan), 1), known='; '.join(q['name'] for q in h.get('known', [])), cls=d.get('class', ''), by=d.get('by', ''), ra=d.get('ra', ''), dec=d.get('dec', ''), btjd=d.get('btjd', '')))
         c = r['count']; vv = lambda n, lo, hi: sum(1 for h in r['peaks'][n] if h['good'] and h['z'] >= 7.5 and lo <= np.hypot(h['vx'], h['vy']) < hi)
         T.append(f"| S{j[0]} {j[1]}-{j[2]} {mode} | {new:.0f} | {c['fwd']['6.5']} / {c['rev']['6.5']} | {c['fwd']['7']} / {c['rev']['7']} | **{c['fwd']['7.5']} / {c['rev']['7.5']}** | {vv('fwd', 14, 99)} / {vv('rev', 14, 99)} | {sum(bool(h.get('known')) for h in good)} | {v:.2f} |")
 txt = "| Field | New sky, sq deg | z 6.5, fwd / rev | z 7, fwd / rev | z 7.5, fwd / rev | of these 14 px/day and more | matched by the pipeline | half found at V (estimate) |\n|---|---|---|---|---|---|---|---|\n" + '\n'.join(T) + f"\n\nNew sky so far: {tot:.0f} square degrees.\n"
