@@ -63,6 +63,500 @@
   "reason": "engineering exposure (HMap). Only raw. Two raw chips opened for their header map: the place falls about 9800 px from S1, by our estimate off the detectors"
  },
  {
+  "utc": "2017-03-05T05:58:41.600",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104758",
+  "frame": "HSCA10475822",
+  "band": "HSC-r2",
+  "exptime_s": 30.0,
+  "expected_sn": 25,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019368,
+  "object_dec": 7.205407,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   975,
+   4157
+  ],
+  "edge_px": 83,
+  "proposal": "o17205",
+  "airmass": 1.052,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:02:33.065",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104760",
+  "frame": "HSCA10476022",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.01934,
+  "object_dec": 7.205419,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   976,
+   4158
+  ],
+  "edge_px": 82,
+  "proposal": "o17205",
+  "airmass": 1.051,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:09:05.035",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104762",
+  "frame": "HSCA10476225",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019292,
+  "object_dec": 7.205439,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   781,
+   1879
+  ],
+  "edge_px": 781,
+  "proposal": "o17205",
+  "airmass": 1.044,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:15:48.528",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104764",
+  "frame": "HSCA10476429",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019243,
+  "object_dec": 7.20546,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   2004,
+   3466
+  ],
+  "edge_px": 139,
+  "proposal": "o17205",
+  "airmass": 1.039,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:22:23.070",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104766",
+  "frame": "not named: header not shown",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not usable",
+  "reason": "place just off a detector by the header map; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019196,
+  "object_dec": 7.20548,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   2153,
+   571
+  ],
+  "edge_px": -10,
+  "proposal": "o17205",
+  "airmass": 1.034,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:29:00.153",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104768",
+  "frame": "not named: header not shown",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019148,
+  "object_dec": 7.2055,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   1925,
+   3059
+  ],
+  "edge_px": 218,
+  "proposal": "o17205",
+  "airmass": 1.031,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:35:42.114",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104770",
+  "frame": "not named: header not shown",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019099,
+  "object_dec": 7.20552,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   425,
+   1364
+  ],
+  "edge_px": 425,
+  "proposal": "o17205",
+  "airmass": 1.028,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:42:23.418",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104772",
+  "frame": "not named: header not shown",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019051,
+  "object_dec": 7.205541,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   1063,
+   641
+  ],
+  "edge_px": 641,
+  "proposal": "o17205",
+  "airmass": 1.026,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:48:55.233",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104774",
+  "frame": "not named: header not shown",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.019003,
+  "object_dec": 7.205561,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   1965,
+   2865
+  ],
+  "edge_px": 178,
+  "proposal": "o17205",
+  "airmass": 1.024,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T06:55:38.589",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104776",
+  "frame": "not named: header not shown",
+  "band": "HSC-r2",
+  "exptime_s": 360.0,
+  "expected_sn": 85,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018955,
+  "object_dec": 7.205581,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   1930,
+   3060
+  ],
+  "edge_px": 213,
+  "proposal": "o17205",
+  "airmass": 1.024,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T08:46:53.674",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104804",
+  "frame": "HSCA10480422",
+  "band": "HSC-g",
+  "exptime_s": 30.0,
+  "expected_sn": 24,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018151,
+  "object_dec": 7.205921,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   986,
+   4183
+  ],
+  "edge_px": 57,
+  "proposal": "o17205",
+  "airmass": 1.159,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T08:49:11.468",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104806",
+  "frame": "HSCA10480622",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018134,
+  "object_dec": 7.205928,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   986,
+   4183
+  ],
+  "edge_px": 57,
+  "proposal": "o17205",
+  "airmass": 1.162,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T08:52:43.174",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104808",
+  "frame": "HSCA10480825",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018109,
+  "object_dec": 7.205938,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   798,
+   1900
+  ],
+  "edge_px": 798,
+  "proposal": "o17205",
+  "airmass": 1.171,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T08:56:17.318",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104810",
+  "frame": "HSCA10481029",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018083,
+  "object_dec": 7.205949,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   2025,
+   3482
+  ],
+  "edge_px": 118,
+  "proposal": "o17205",
+  "airmass": 1.182,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T08:59:53.187",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104812",
+  "frame": "not named: header not shown",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not usable",
+  "reason": "place just off a detector by the header map; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018057,
+  "object_dec": 7.20596,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   2177,
+   580
+  ],
+  "edge_px": -34,
+  "proposal": "o17205",
+  "airmass": 1.193,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T09:03:27.137",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104814",
+  "frame": "not named: header not shown",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018031,
+  "object_dec": 7.205971,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   1951,
+   3062
+  ],
+  "edge_px": 192,
+  "proposal": "o17205",
+  "airmass": 1.204,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T09:07:00.104",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104816",
+  "frame": "not named: header not shown",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.018006,
+  "object_dec": 7.205982,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   449,
+   1360
+  ],
+  "edge_px": 449,
+  "proposal": "o17205",
+  "airmass": 1.215,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T09:10:40.454",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104818",
+  "frame": "not named: header not shown",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.01798,
+  "object_dec": 7.205993,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   1085,
+   632
+  ],
+  "edge_px": 632,
+  "proposal": "o17205",
+  "airmass": 1.227,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
+  "utc": "2017-03-05T09:14:16.858",
+  "telescope": "Subaru HSC",
+  "id": "HSCE00104820",
+  "frame": "not named: header not shown",
+  "band": "HSC-g",
+  "exptime_s": 180.0,
+  "expected_sn": 60,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; header map leaves out the lens distortion, detector places of frames without a shown header come from the symmetry of the camera; expected S/N is a rough guess",
+  "object_ra": 111.017954,
+  "object_dec": 7.206004,
+  "err_arcsec": [
+   0.018,
+   0.016
+  ],
+  "xy": [
+   1984,
+   2849
+  ],
+  "edge_px": 159,
+  "proposal": "o17205",
+  "airmass": 1.24,
+  "program_target": "PSZ2G209.79+10.23"
+ },
+ {
   "utc": "2019-11-13T08:38:50",
   "telescope": "Blanco DECam",
   "id": "907302 N25",
@@ -241,6 +735,17 @@
     }
    }
   }
+ },
+ {
+  "utc": "2022-02-11T09:52 to 11:22",
+  "telescope": "Seimei 3.8 m, TriCCS",
+  "id": "TRCS00126150 to TRCS00126392 (74 files, g r i)",
+  "band": "gri",
+  "exptime_s": 193.2,
+  "expected_sn": null,
+  "measured_sn_or_limit": null,
+  "status": "not reachable",
+  "reason": "pixels at SMOKA need an account; place 4.4 to 4.7 arcmin from the pointing (target YZ CMi), detector size and turn not checked, so the place may be off the detector"
  },
  {
   "utc": "2026-04-19T08:20",

@@ -1,0 +1,13 @@
+"""Picture sheet: each accepted image, 12 arcsec wide, north up, east left; the circle (1 arcsec radius) is the place from the OLD orbit, or for A32 as given. Below: the same sky on another night where one was fetched. usage: stamps.py OBJ W"""
+import sys, json, os, numpy as np, warnings; warnings.filterwarnings('ignore'); import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; from astropy.io import fits; from astropy.wcs import WCS; from scipy.ndimage import map_coordinates; import pred
+o, W = sys.argv[1:3]; P = json.load(open(pred.R / 'positions.json'))[o]['positions']; V = json.load(open(W + 'view.json')); E = pred.R / f'work/{o}_empty.json'; E = json.load(open(E)) if E.exists() else []; n = len(P); fig, ax = plt.subplots(4 if n > 7 else 2, (n + 1) // 2 if n > 7 else n, figsize=(2.1 * ((n + 1) // 2 if n > 7 else n), 9 if n > 7 else 4.7), squeeze=False); [a.axis('off') for a in ax.ravel()]; g = np.arange(-6, 6.01, .2)
+def cut(k, ra, de, xy=None):
+    v = V[k]; h = fits.open(f'{W}img/{k}.fits' if v.get('cfht') else f'{W}img/{k}_image.fits'); x = [a for a in h if a.name == v['chip'] and a.data is not None][0] if v.get('cfht') else h[1]; w = WCS(x.header); E_, N_ = np.meshgrid(-g, g); a, b = w.all_world2pix(ra + E_ / 3600 / np.cos(np.radians(de)), de + N_ / 3600, 0)
+    if xy: a0, b0 = w.all_world2pix(ra, de, 0); a, b = a + xy[0] - a0, b + xy[1] - b0
+    d = x.data.astype(float); s = map_coordinates(np.nan_to_num(d), [b, a], order=1); s = (s + np.roll(s, 1, 0) + np.roll(s, 1, 1) + np.roll(s, -1, 0) + np.roll(s, -1, 1)) / 5; m = np.median(s); q = 1.48 * np.median(abs(s - m)); return (s - m) / q
+for i, p in enumerate(P):
+    r, c = (2 * (i // ((n + 1) // 2)), i % ((n + 1) // 2)) if n > 7 else (0, i); k = p['image']; m = json.load(open(f'{W}out/{k}.json')) if os.path.exists(f'{W}out/{k}.json') else {}; ra, de = p['ra_deg'], p['dec_deg']; a = ax[r, c]; ms = p.get('miss_from_old_orbit') or [0, 0]; kw = dict(origin='lower', cmap='gray', vmin=-3, vmax=7, extent=[6, -6, -6, 6])
+    a.imshow(cut(k, ra, de, (m['x'], m['y']) if 'x' in m else None), **kw); a.add_patch(plt.Circle((-ms[0], -ms[1]), 1, fill=False, color='tab:orange', lw=1)); a.set_title(f"{p['utc_mid'][:10]} {p['band']}  S/N {p['sn']}", fontsize=8)
+    L = [e for e in E if e.get('place') == k and (e['would_be'] or 0) >= 5 and e['image'] in V]
+    if L: e = max(L, key=lambda e: e['would_be']); b = ax[r + 1, c]; b.imshow(cut(e['image'], ra, de), **kw); b.add_patch(plt.Circle((0, 0), 1, fill=False, color='tab:orange', lw=1)); b.set_title(f"same sky {e['night']} {e['band']}", fontsize=8)
+plt.tight_layout(); plt.savefig(pred.R / f'work/{o}_stamps.png', dpi=110)

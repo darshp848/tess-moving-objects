@@ -129,6 +129,17 @@
   "reason": "expected S/N at most about 3 (r 23.1 to 23.3 in 45 s)"
  },
  {
+  "utc": "2013-05-03 to 2013-05-06",
+  "telescope": "Kiso Schmidt KWFC",
+  "id": "KWFC0041936 to KWFC0042296 (7 files)",
+  "band": "V",
+  "exptime_s": 180,
+  "expected_sn": 1,
+  "measured_sn_or_limit": null,
+  "status": "listed only",
+  "reason": "expected S/N under 3; pixels at SMOKA need an account"
+ },
+ {
   "utc": "2016-04-14",
   "telescope": "Subaru HSC",
   "id": "HSCA069038 to HSCA069054",
@@ -138,6 +149,17 @@
   "measured_sn_or_limit": null,
   "status": "not usable",
   "reason": "place outside the footprint"
+ },
+ {
+  "utc": "2017-02-26 to 2017-02-27",
+  "telescope": "Kiso Schmidt KWFC",
+  "id": "KWFC0165069, KWFC0165186",
+  "band": "i",
+  "exptime_s": 180,
+  "expected_sn": 1,
+  "measured_sn_or_limit": null,
+  "status": "listed only",
+  "reason": "expected S/N under 3; pixels at SMOKA need an account"
  },
  {
   "utc": "2018-05-05T02:56:19",

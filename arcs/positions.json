@@ -96,8 +96,9 @@
     ],
     "neighbour_max_fraction": 0.26,
     "edge_px": 850.8,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": -0.001,
+    "code2_ddec": 0.003,
+    "code2_sn": 6.6
    },
    {
     "image": "decam-289629-N19",
@@ -128,8 +129,9 @@
     ],
     "neighbour_max_fraction": 0.25,
     "edge_px": 19.6,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": -0.01,
+    "code2_ddec": 0.006,
+    "code2_sn": 11.7
    },
    {
     "image": "decam-289670-N19",
@@ -160,8 +162,9 @@
     ],
     "neighbour_max_fraction": 0.21,
     "edge_px": 47.6,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.007,
+    "code2_ddec": -0.009,
+    "code2_sn": 12.5
    },
    {
     "image": "decam-289711-N19",
@@ -192,8 +195,9 @@
     ],
     "neighbour_max_fraction": 0.19,
     "edge_px": 111.0,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": -0.02,
+    "code2_ddec": 0.002,
+    "code2_sn": 8.8
    },
    {
     "image": "decam-289797-N19",
@@ -224,8 +228,9 @@
     ],
     "neighbour_max_fraction": 0.41,
     "edge_px": 472.8,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.02,
+    "code2_ddec": 0.002,
+    "code2_sn": 5.5
    },
    {
     "image": "decam-289843-N19",
@@ -256,8 +261,9 @@
     ],
     "neighbour_max_fraction": 0.18,
     "edge_px": 543.4,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": -0.013,
+    "code2_ddec": -0.004,
+    "code2_sn": 13.8
    },
    {
     "image": "decam-289885-N19",
@@ -288,8 +294,9 @@
     ],
     "neighbour_max_fraction": 0.18,
     "edge_px": 563.8,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.005,
+    "code2_ddec": 0.006,
+    "code2_sn": 8.9
    },
    {
     "image": "decam-414278-N14",
@@ -416,8 +423,9 @@
     ],
     "neighbour_max_fraction": 0.22,
     "edge_px": 287.1,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": -0.003,
+    "code2_ddec": 0.001,
+    "code2_sn": 7.1
    },
    {
     "image": "decam-960161-S26",
@@ -448,9 +456,164 @@
     ],
     "neighbour_max_fraction": 0.12,
     "edge_px": 444.0,
-    "code2_dra": null,
-    "code2_ddec": null
+    "code2_dra": 0.0,
+    "code2_ddec": -0.001,
+    "code2_sn": 16.2
    }
   ]
+ },
+ "A32": {
+  "object": "A32",
+  "trkSub": "TMOA32",
+  "positions": [
+   {
+    "image": "789146p",
+    "stn": "T14",
+    "utc_mid": "2005-04-15T06:01:35.275Z",
+    "ra_deg": 134.8680974,
+    "dec_deg": -3.8197281,
+    "rms_ra": 0.036,
+    "rms_dec": 0.034,
+    "sn": 13.6,
+    "mag": 23.12,
+    "mag_err": 0.08,
+    "band": "i",
+    "exptime_s": 615.07,
+    "program": "05AL02",
+    "expnum": "789146",
+    "n_gaia": 30,
+    "width_ratio": 0.83,
+    "telescope": "CFHT MegaCam",
+    "chip": "ccd27",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "faults": [
+     "brighter than the prediction by about 0.4 mag in i (color of the object is not well known)"
+    ],
+    "miss_from_old_orbit": [
+     0.148,
+     -0.03
+    ],
+    "error_of_old_orbit": [
+     0.621,
+     0.392
+    ]
+   },
+   {
+    "image": "789147p",
+    "stn": "T14",
+    "utc_mid": "2005-04-15T06:13:48.838Z",
+    "ra_deg": 134.8680529,
+    "dec_deg": -3.8196452,
+    "rms_ra": 0.05,
+    "rms_dec": 0.046,
+    "sn": 9.3,
+    "mag": 23.37,
+    "mag_err": 0.12,
+    "band": "i",
+    "exptime_s": 615.08,
+    "program": "05AL02",
+    "expnum": "789147",
+    "n_gaia": 20,
+    "width_ratio": 1.11,
+    "telescope": "CFHT MegaCam",
+    "chip": "ccd27",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "faults": [
+     "same night as 789146p, 12 minutes later",
+     "brighter than the prediction by about 0.2 mag"
+    ],
+    "miss_from_old_orbit": [
+     0.146,
+     -0.054
+    ],
+    "error_of_old_orbit": [
+     0.621,
+     0.392
+    ]
+   }
+  ]
+ },
+ "A5": {
+  "object": "A5",
+  "trkSub": "TMOA5",
+  "positions": [
+   {
+    "image": "c4d_150308_025451",
+    "stn": "W84",
+    "utc_mid": "2015-03-08T02:52:48.660Z",
+    "ra_deg": 109.0335546,
+    "dec_deg": 8.6329104,
+    "rms_ra": 0.04,
+    "rms_dec": 0.041,
+    "sn": 16.4,
+    "mag": 22.03,
+    "mag_err": 0.07,
+    "band": "VR",
+    "exptime_s": 150.0,
+    "program": "2015A-0371",
+    "expnum": "DEC15A_20150306_88029ca-VR-20150308T025133_oi",
+    "n_gaia": 753,
+    "width_ratio": 0.93,
+    "telescope": "Blanco DECam",
+    "chip": "N10",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "faults": [
+     "rule 3 rests on one other night and a stack (\"catalogue only\")",
+     "measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone",
+     "magnitude: VR light on the Pan-STARRS r scale"
+    ],
+    "miss_from_old_orbit": [
+     0.044,
+     0.036
+    ],
+    "error_of_old_orbit": [
+     0.034,
+     0.028
+    ]
+   },
+   {
+    "image": "c4d_150308_025752",
+    "stn": "W84",
+    "utc_mid": "2015-03-08T02:55:47.353Z",
+    "ra_deg": 109.0335375,
+    "dec_deg": 8.6329059,
+    "rms_ra": 0.04,
+    "rms_dec": 0.041,
+    "sn": 15.4,
+    "mag": 21.96,
+    "mag_err": 0.07,
+    "band": "VR",
+    "exptime_s": 150.0,
+    "program": "2015A-0371",
+    "expnum": "DEC15A_20150306_88029ca-VR-20150308T025432_oi",
+    "n_gaia": 750,
+    "width_ratio": 1.13,
+    "telescope": "Blanco DECam",
+    "chip": "N10",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "faults": [
+     "rule 3 rests on one other night and a stack (\"catalogue only\")",
+     "measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone",
+     "magnitude: VR light on the Pan-STARRS r scale"
+    ],
+    "miss_from_old_orbit": [
+     0.05,
+     -0.01
+    ],
+    "error_of_old_orbit": [
+     0.034,
+     0.028
+    ]
+   }
+  ]
+ },
+ "A13": {
+  "object": "A13",
+  "trkSub": "TMOA13",
+  "positions": []
  }
 }
