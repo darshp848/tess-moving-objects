@@ -1,0 +1,266 @@
+[
+ {
+  "id": "M01",
+  "image": "Blanco DECam, exposure 1320908, detector N18",
+  "date_utc": "2024-08-24",
+  "band": "i",
+  "ra_deg": 351.68123,
+  "dec_deg": -19.07535
+ },
+ {
+  "id": "M02",
+  "image": "Blanco DECam, exposure 960161, detector S26",
+  "date_utc": "2021-01-26",
+  "band": "i",
+  "ra_deg": 149.0533,
+  "dec_deg": -22.11608
+ },
+ {
+  "id": "M03",
+  "image": "Blanco DECam, exposure 289885, detector N19",
+  "date_utc": "2014-03-05",
+  "band": "g",
+  "ra_deg": 163.68476,
+  "dec_deg": -4.60121
+ },
+ {
+  "id": "M04",
+  "image": "Blanco DECam, exposure 414278, detector N14",
+  "date_utc": "2015-02-25",
+  "band": "r",
+  "ra_deg": 162.15485,
+  "dec_deg": -6.75277
+ },
+ {
+  "id": "M05",
+  "image": "Blanco DECam, exposure 289629, detector N19",
+  "date_utc": "2014-03-04",
+  "band": "g",
+  "ra_deg": 163.72632,
+  "dec_deg": -4.61035
+ },
+ {
+  "id": "M06",
+  "image": "Blanco DECam, exposure 193623, detector N20",
+  "date_utc": "2013-04-03",
+  "band": "z",
+  "ra_deg": 164.40651,
+  "dec_deg": -2.39203
+ },
+ {
+  "id": "M07",
+  "image": "Blanco DECam, exposure 420185, detector N1",
+  "date_utc": "2015-03-10",
+  "band": "i",
+  "ra_deg": 161.66778,
+  "dec_deg": -6.65427
+ },
+ {
+  "id": "M08",
+  "image": "Blanco DECam, exposure 289711, detector N19",
+  "date_utc": "2014-03-04",
+  "band": "g",
+  "ra_deg": 163.71899,
+  "dec_deg": -4.60836
+ },
+ {
+  "id": "M09",
+  "image": "CFHT MegaCam, archive CADC, file 789146p",
+  "date_utc": "2005-04-15",
+  "band": "i",
+  "ra_deg": 134.86824,
+  "dec_deg": -3.8198
+ },
+ {
+  "id": "M10",
+  "image": "Blanco DECam, exposure 420185, detector N1",
+  "date_utc": "2015-03-10",
+  "band": "i",
+  "ra_deg": 161.65756,
+  "dec_deg": -6.65676
+ },
+ {
+  "id": "M11",
+  "image": "Blanco DECam, exposure 286349, detector S5",
+  "date_utc": "2014-02-19",
+  "band": "g",
+  "ra_deg": 164.20403,
+  "dec_deg": -4.69605
+ },
+ {
+  "id": "M12",
+  "image": "CFHT MegaCam, archive CADC, file 1534609p",
+  "date_utc": "2012-03-28",
+  "band": "r",
+  "ra_deg": 166.23663,
+  "dec_deg": -0.58139
+ },
+ {
+  "id": "M13",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025451 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025133_oi, detector N10",
+  "date_utc": "2015-03-08",
+  "band": "VR",
+  "ra_deg": 109.03374,
+  "dec_deg": 8.6326
+ },
+ {
+  "id": "M14",
+  "image": "CFHT MegaCam, archive CADC, file 789146p",
+  "date_utc": "2005-04-15",
+  "band": "i",
+  "ra_deg": 134.8714,
+  "dec_deg": -3.81424
+ },
+ {
+  "id": "M15",
+  "image": "CFHT MegaCam, archive CADC, file 789147p",
+  "date_utc": "2005-04-15",
+  "band": "i",
+  "ra_deg": 134.86638,
+  "dec_deg": -3.8241
+ },
+ {
+  "id": "M16",
+  "image": "Blanco DECam, exposure 193623, detector N20",
+  "date_utc": "2013-04-03",
+  "band": "z",
+  "ra_deg": 164.40302,
+  "dec_deg": -2.38478
+ },
+ {
+  "id": "M17",
+  "image": "Blanco DECam, exposure 1320909, detector S29",
+  "date_utc": "2024-08-24",
+  "band": "i",
+  "ra_deg": 351.6813,
+  "dec_deg": -19.07571
+ },
+ {
+  "id": "M18",
+  "image": "Blanco DECam, exposure 862902, detector N3",
+  "date_utc": "2019-06-06",
+  "band": "g",
+  "ra_deg": 150.58417,
+  "dec_deg": -15.19805
+ },
+ {
+  "id": "M19",
+  "image": "Blanco DECam, exposure 286349, detector S5",
+  "date_utc": "2014-02-19",
+  "band": "g",
+  "ra_deg": 164.1982,
+  "dec_deg": -4.69359
+ },
+ {
+  "id": "M20",
+  "image": "Blanco DECam, exposure 289670, detector N19",
+  "date_utc": "2014-03-04",
+  "band": "g",
+  "ra_deg": 163.72302,
+  "dec_deg": -4.60924
+ },
+ {
+  "id": "M21",
+  "image": "CFHT MegaCam, archive CADC, file 1534610p",
+  "date_utc": "2012-03-28",
+  "band": "r",
+  "ra_deg": 166.23221,
+  "dec_deg": -0.57857
+ },
+ {
+  "id": "M22",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025451 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025133_oi, detector N10",
+  "date_utc": "2015-03-08",
+  "band": "VR",
+  "ra_deg": 109.03084,
+  "dec_deg": 8.62604
+ },
+ {
+  "id": "M23",
+  "image": "Blanco DECam, exposure 1320908, detector N18",
+  "date_utc": "2024-08-24",
+  "band": "i",
+  "ra_deg": 351.67665,
+  "dec_deg": -19.06996
+ },
+ {
+  "id": "M24",
+  "image": "Blanco DECam, exposure 420184, detector N1",
+  "date_utc": "2015-03-10",
+  "band": "i",
+  "ra_deg": 161.65737,
+  "dec_deg": -6.65655
+ },
+ {
+  "id": "M25",
+  "image": "Blanco DECam, exposure 1320909, detector S29",
+  "date_utc": "2024-08-24",
+  "band": "i",
+  "ra_deg": 351.67453,
+  "dec_deg": -19.08476
+ },
+ {
+  "id": "M26",
+  "image": "Blanco DECam, exposure 289797, detector N19",
+  "date_utc": "2014-03-05",
+  "band": "g",
+  "ra_deg": 163.69205,
+  "dec_deg": -4.60342
+ },
+ {
+  "id": "M27",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025752 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025432_oi, detector N10",
+  "date_utc": "2015-03-08",
+  "band": "VR",
+  "ra_deg": 109.03318,
+  "dec_deg": 8.63275
+ },
+ {
+  "id": "M28",
+  "image": "Blanco DECam, exposure 414278, detector N14",
+  "date_utc": "2015-02-25",
+  "band": "r",
+  "ra_deg": 162.15746,
+  "dec_deg": -6.74423
+ },
+ {
+  "id": "M29",
+  "image": "Blanco DECam, NOIRLab archive, file c4d_150308_025752 (the first part of the archive name; use the image product), original name DEC15A_20150306_88029ca-VR-20150308T025432_oi, detector N10",
+  "date_utc": "2015-03-08",
+  "band": "VR",
+  "ra_deg": 109.0278,
+  "dec_deg": 8.62238
+ },
+ {
+  "id": "M30",
+  "image": "CFHT MegaCam, archive CADC, file 1534610p",
+  "date_utc": "2012-03-28",
+  "band": "r",
+  "ra_deg": 166.23623,
+  "dec_deg": -0.58157
+ },
+ {
+  "id": "M31",
+  "image": "Blanco DECam, exposure 960161, detector S26",
+  "date_utc": "2021-01-26",
+  "band": "i",
+  "ra_deg": 149.06347,
+  "dec_deg": -22.12272
+ },
+ {
+  "id": "M32",
+  "image": "Blanco DECam, exposure 289843, detector N19",
+  "date_utc": "2014-03-05",
+  "band": "g",
+  "ra_deg": 163.68865,
+  "dec_deg": -4.60267
+ },
+ {
+  "id": "M33",
+  "image": "CFHT MegaCam, archive CADC, file 789147p",
+  "date_utc": "2005-04-15",
+  "band": "i",
+  "ra_deg": 134.86821,
+  "dec_deg": -3.81941
+ }
+]
