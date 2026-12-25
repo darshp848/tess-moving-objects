@@ -1,14 +1,15 @@
 {
- "when": "2026-12-25 05:29 UTC",
+ "when": "2026-12-25 05:31 UTC",
  "signal": "P6",
  "sector": 70,
  "chip": "1-3",
  "files": [
-  "s0070_1_3.json"
+  "s0070_1_3.json",
+  "s0070_1_3_slow.json"
  ],
  "brightness_scale": {
-  "peaks": 77,
-  "scatter": 0.29825991609496877
+  "peaks": 85,
+  "scatter": 0.3792410533487978
  },
  "in_box": [
   {
@@ -113,18 +114,18 @@
  ],
  "chance": {
   "fwd": {
-   "peaks": 262,
-   "tries": 52400,
-   "expected_in_box": 12.6,
+   "peaks": 275,
+   "tries": 55000,
+   "expected_in_box": 13.01,
    "expected_and_speed": 0.35,
    "expected_and_orbit": 0.045,
    "expected_all": 0.03
   },
   "rev": {
-   "peaks": 47,
-   "tries": 9400,
-   "expected_in_box": 1.995,
-   "expected_and_speed": 0.06,
+   "peaks": 52,
+   "tries": 10400,
+   "expected_in_box": 2.11,
+   "expected_and_speed": 0.055,
    "expected_and_orbit": 0.0,
    "expected_all": 0.0
   },
