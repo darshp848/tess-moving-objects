@@ -8,7 +8,9 @@ from round3 import pushed
 from scipy.signal import fftconvolve
 if not pushed('P1r2'): raise SystemExit('places are not on origin/survey-p yet: no image is opened')
 J = json.load(open(out('P1r2') / 'places.json')); P = json.load(open(out('P1r2') / 'cloud.json')); C = cloud_of(P, n=2000); g = {}; H2 = follow.HALF = 350.; rows = []
-for v in J['places']: g.setdefault((v['archive'], v['image'][:12] if v['archive'] == 'G96' else v['image']), []).append(v)
+for v in J['places']: v['depth'] = v['usual_depth_G']; g.setdefault((v['archive'], v['image'][:12] if v['archive'] == 'G96' else v['image']), []).append(v)
+ONLY = sys.argv[1:]
+if ONLY: rows = [r for r in json.load(open(out('P1r2') / 'result.json'))['nights'] if r['archive'] not in ONLY]; g = {k: v for k, v in g.items() if k[0] in ONLY}
 for k, Q in sorted(g.items(), key=lambda t: (t[0][0] != 'DECAM', t[1][0]['jd'])):
     Q.sort(key=lambda v: v['jd'])
     try: n = measure_night(Q, C, H2)
