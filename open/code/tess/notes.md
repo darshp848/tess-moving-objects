@@ -13,3 +13,7 @@
 A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about seven times more light on the peaks than on moved paths, enough for most of the light of a typical peak. The excess is best explained by faint asteroids that share a path for some days, one after the other. No comet, planet or glint is needed. Doubts: catalogue brightness is good to a few tenths of a magnitude, the cleaning takes away part of this light, and a real slow object can also be crossed by asteroids. Single signals are therefore judged by the test "without catalogued asteroids" in table 2b.
 
 **Fault found in the orbit cloud.** `open/code/cloud.py` drew the radial speed around zero as seen from TESS and so missed part of the orbits, mostly in S46. The tables here use the repaired version (`open/code/tess/cloudfix.py`).
+
+**The separate cleaning** was tuned on one known object, 2016 ND21 in S46 1-4: a plain running median gave S/N 9.9, the version used here 13.7, the survey 16.0. C24 was judged with the running median (copies of its brightness gave S/N 9 or more there).
+
+**F4 is rarely possible.** For signals of V 22.3 and fainter, copies of the same flux reach S/N 6.5 in the separate cleaning in only a third of cases. The rule asks for 95%. Peaks of a survey are also picked for lucky noise, so a somewhat lower S/N on the reload is normal.

@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 01:18 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 01:32 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -18,6 +18,10 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 
 **Fault found in the orbit cloud.** `open/code/cloud.py` drew the radial speed around zero as seen from TESS and so missed part of the orbits, mostly in S46. The tables here use the repaired version (`open/code/tess/cloudfix.py`).
 
+**The separate cleaning** was tuned on one known object, 2016 ND21 in S46 1-4: a plain running median gave S/N 9.9, the version used here 13.7, the survey 16.0. C24 was judged with the running median (copies of its brightness gave S/N 9 or more there).
+
+**F4 is rarely possible.** For signals of V 22.3 and fainter, copies of the same flux reach S/N 6.5 in the separate cleaning in only a third of cases. The rule asks for 95%. Peaks of a survey are also picked for lucky noise, so a somewhat lower S/N on the reload is normal.
+
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
 
@@ -30,6 +34,7 @@ S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds
 | C62 | S45 2-1 | 3.3 | 0.076 | 3.5 | 1/24 (median 2.42) | 0/24 | 3/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C64 | S45 2-1 | 0.0 | 0.990 | 3.7 | 1/24 (median 2.5) | 0/24 | 24/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C65 | S45 2-1 | 2.9 | 0.213 | 3.7 | 0/24 (median 3.48) | 1/24 | 18/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
+| C39 | S45 2-4 | 3.8 | 0.036 | 3.3 | 16/24 (median 5.21) | 0/24 | 20/24 | 4 of 4 | not seen, but no F2: this sector is not deep enough |
 
 Known objects treated the same way (track in the other sector blurred, then cloud, then box):
 
@@ -40,6 +45,16 @@ Known objects treated the same way (track in the other sector blurred, then clou
 | S45 2-1 | 2021 DS15 | 22.39 | 42.854 | 1.44 | 3.95 | 0.0532 | [0.4, 0.3, 0.3] | no |
 | S45 2-1 | 2024 AW15 | 22.57 | 31.818 | 1.66 | 4.25 | 0.0166 | [0.7, 0.3, 0.2] | no |
 | S45 2-4 | 2018 WA21 | 22.28 | 27.238 | 2.3 | 6.74 | 0.0033 | [0.3, 0.1, 0.2] | yes |
+| S45 2-4 | (685799) 2009 YR26 | 22.05 | 40.241 | 1.69 | 7.82 | 0.0033 | [0.3, 0.1, 0.1] | yes |
+| S45 2-4 | (33340) 1998 VG44 | 21.31 | 29.718 | 2.09 | 15.62 | 0.0033 | [0.2, 0.0, 0.2] | yes |
+| S45 2-4 | 2021 CJ46 | 22.11 | 43.884 | 1.56 | 6.65 | 0.0033 | [0.4, 0.2, 0.2] | yes |
+
+## 1b. Signals with ground places, followed into another sector
+Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies as low" = copies of the expected brightness whose best sum is no higher than that of the signal: a small share speaks against the signal.
+
+| signal | chip | region px | share on chip | best S/N | chance | copies at S/N 5+, expected V | 0.5 mag fainter | copies as low | known objects found | result |
+|---|---|---|---|---|---|---|---|---|---|---|
+| C79 | S94 1-3 | 93 x 5.8 | 1.00 | 3.2 | 0.225 | 22.25: 22/30 | 22.75: 3/30 | 1/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 
 ## 2. First sector loaded again, cleaned in another way (rules F3, F4)
 Best path within 2 px of the survey's path. Copies have the survey's V and were put in beside the path. Width: signal over star, long x short axis; in brackets the value that 95% of single copies stay under. Halves: weaker over stronger flux (difference in sigma).
@@ -47,10 +62,15 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | signal | S/N survey | S/N now | copies 5% / median | copies over 6.5 | empty places, 95% under | width | halves | S/N without bright neighbours | forward / backward orbits | rule |
 |---|---|---|---|---|---|---|---|---|---|---|
 | C24 | 8.9 | 2.5 | 9.2 / 10.4 | 1.00 | 2.7 | 0.8 x 0.5 (1.1) | 0.21 (2.4) | 1.8 | 2.08 / 2.13 | F4 |
+| C39 | 9.3 | 8.8 | 4.3 / 5.8 | 0.28 | 3.2 | 1.1 x 1.0 (1.7) | 0.88 (0.5) | 8.1 | 8.85 / None | none |
+| C40 | 9.1 | 9.3 | 4.3 / 5.9 | 0.36 | 2.8 | 2.0 x 1.3 (1.8) | 0.55 (2.6) | 9.4 | 9.35 / 9.36 | F3 wide |
+| K717021 | 16.0 | 13.7 | 7.5 / 9.1 | 1.00 | 2.6 | 1.0 x 1.0 (1.4) | 0.95 (0.3) | 13.2 | 13.73 / None | none |
 
 ### 2b. The same path without the hours in which a listed asteroid (V 15 to 24) is within 3 pixels
 "Expected" = what a steady source of the measured flux keeps when these hours are left out. Lent light = catalogue light on the path, to be compared with the flux.
 
 | signal | hours cut | S/N now | S/N without | expected | flux e/s | lent light e/s | largest single lender (V, e/s) |
 |---|---|---|---|---|---|---|---|
-
+| C39 | 30 | 8.8 | 8.4 | 8.5 | 0.29 | 0.04 | (170089) 2002 XR35 (19.4, 0.02) |
+| C40 | 179 | 9.3 | 2.1 | 7.5 | 0.31 | 0.34 | (235307) 2003 UX112 (20.44, 0.18) |
+| K717021 | 606 | 13.7 | -9.0 | 0.0 | 0.48 | 0.52 | (717021) 2016 ND21 (21.86, 0.49) |

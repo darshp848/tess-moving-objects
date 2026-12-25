@@ -1,7 +1,7 @@
 """Rules F3 and F4: the first sector of a signal loaded again and cleaned in another way than the survey did.
   reload.py C33 C41 ...     ->  $S/tess/p2_<no>.json (+ png)
 Loading: only a window around the path (HTTP Range), 1 h bins. Cleaning (no principal components): per bin and 96 px block a robust fit of
-the reference star image, its two slopes and three curvatures (pointing, focus), then per pixel a running median in time (fast 3 d, slow 9 d) and a noise from the spread.
+the reference star image, its two slopes and three curvatures; then each pixel is fitted with the strengths of these seven patterns, their products (pointing) and a spline in time.
 Matched filter with the MAST star image. Paths are those the survey summed; best path = both ends free by up to 2 px."""
 import deep46      # lists to V 24, with tracks
 from box import *
@@ -67,16 +67,22 @@ def running_median(X, t, win):
     return o
 
 
-def simple_clean(C, m, ref, mode, block=96, mask=None):
+def simple_clean(C, m, ref, mode, block=96, deg=2):
+    """Knots 1.5 d (fast) or 6 d (slow). Chosen on the known object 2016 ND21 in S46 1-4: S/N 13.7, against 9.9 with a running median and 16.0 in the survey."""
     t = np.array([b['btjd'] for b in m['bins']]); ix = np.array([b['bin'] for b in m['bins']]); X = np.array(C[ix], 'f4'); X -= np.median(X[::3], 0); T, H, W = X.shape; B = templates(ref).astype('f4'); s0 = np.maximum(1.4826 * np.median(abs(X[::4]), 0), 1e-2)
+    Sp = clean.splines(t, 1.5 if mode == 'fast' else 6.)
     for y in range(0, H, block):
         for x in range(0, W, block):
             v = X[:, y:y + block, x:x + block]; sh = v.shape[1:]; w = (1 / s0[y:y + block, x:x + block]).ravel(); A = B[y:y + block, x:x + block].reshape(-1, 7) * w[:, None]; A = A / np.maximum(np.linalg.norm(A, axis=0), 1e-9); Y = v.reshape(T, -1) * w; Y2 = Y; pin = np.linalg.pinv(A)
             for _ in range(3): c = Y2 @ pin.T; M = c @ A.T; Z = Y - M; Y2 = M + np.clip(Z, -3, 3)
-            X[:, y:y + block, x:x + block] = (Z / w).reshape(T, *sh)
-    X -= running_median(X, t, 3. if mode == 'fast' else 9.); nt = 1.4826 * np.median(abs(X[:, ::3, ::3] / s0[::3, ::3]).reshape(T, -1), 1); nt = np.maximum(nt / np.median(nt), .6); nt = np.where(nt > 6, 1e3, nt)
+            c = (c - np.median(c, 0)) / np.maximum(1.4826 * np.median(abs(c - np.median(c, 0)), 0), 1e-9); c = np.clip(c, -8, 8); D = [Sp, c]
+            if deg > 1: D.append(np.stack([c[:, i] * c[:, j] for i in range(1, 4) for j in range(i, 4)], 1))
+            D = np.linalg.qr(np.concatenate(D, 1))[0].astype('f4'); nz = np.maximum(1.4826 * np.median(abs(Z), 1), 1e-3); w_ = (np.median(nz) / nz)[:, None].astype('f4'); D = np.linalg.qr(D * w_)[0]; Yw = Z * w_; Y2 = Yw; lim = 3 * 1.4826 * np.median(abs(Yw), 0)
+            for _ in range(3): M = D @ (D.T @ Y2); q = Yw - M; lim = 3 * np.maximum(1.4826 * np.median(abs(q[::2]), 0), 1e-3); Y2 = M + np.clip(q, -lim, lim)
+            X[:, y:y + block, x:x + block] = (q / w_ / w).reshape(T, *sh)
+    nt = 1.4826 * np.median(abs(X[:, ::3, ::3] / s0[::3, ::3]).reshape(T, -1), 1); nt = np.maximum(nt / np.median(nt), .6); nt = np.where(nt > 6, 1e3, nt)
     sg = 1.4826 * np.median(abs(X / nt[:, None, None])[::2], 0); sg = np.maximum(sg, .6 * np.percentile(sg, 20))
-    q = X / nt[:, None, None] / sg; g = T // 8; r = q[:g * 8].reshape(g, 8, H, W).mean(1); rho = np.maximum(1, 8 * np.median(r * r, 0) / .455 / 1.8); sd = sg * np.sqrt(rho)      # pixels with slow leftovers count less
+    q = X / nt[:, None, None] / sg; g = T // 8; r = q[:g * 8].reshape(g, 8, H, W).mean(1); rho = np.maximum(1, 8 * np.median(r * r, 0) / .455 / 1.8); sd = sg * np.sqrt(rho)
     X = np.clip(X, -5 * nt[:, None, None] * sg, 5 * nt[:, None, None] * sg); return t, X, sd.astype('f4'), nt.astype('f4')
 
 
