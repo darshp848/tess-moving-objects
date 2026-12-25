@@ -1,0 +1,10 @@
+"""More planted stars for one signal, all 0.7 mag fainter than TESS gives (the faint end of rule F1): python extra.py C19 80. Limit and best place of the true cloud come from the finished run; orbits from a separate draw of the cloud."""
+import sys, os, json, numpy as np, cloud, zsum
+no, N = sys.argv[1], int(sys.argv[2]); S = os.environ['S'] + '/ztf/res/'; o = json.load(open(f'{S}{no}_32.json')); s = zsum.Run(no, 32); assert len(s.L) == o['n']; s.other = None; c = cloud.Cloud(no, n=3000, seed=4242); rg = np.random.default_rng(99)
+pos = [(i, j) for i in range(-6, 7) for j in range(-6, 7) if max(abs(i), abs(j)) > 1]; rg.shuffle(pos); T = [r['t'] for r in s.L]; nsh = int(os.environ.get('NSH', 40000)); r = o['V'] - .2 + .7; f = f'{S}extra_{no}.json'; res = []; P = [c.places(t, 'ztf') for t in T]
+E = np.array([((p[0] - m[0] + 180) % 360 - 180) * np.cos(np.radians(m[1])) * 3600 for p, m in zip(P, s.mid)]).T; D = np.array([(p[1] - m[1]) * 3600 for p, m in zip(P, s.mid)]).T; m = int((162 - max(s.R0, 6.)) // zsum.GRID); pos = [p for p in pos if max(abs(p[0]), abs(p[1])) <= m]
+# one search of the unchanged images at the same places tells how often a moved cloud alone would pass
+for n, (k, q) in enumerate(zip(rg.choice(3000, N, replace=False), (pos * 3)[:N])):
+    px, py = E[k] + q[0] * zsum.GRID, D[k] + q[1] * zsum.GRID; s.patch(px, py, r); G = s.search(nsh, only={q})[q]; X, Y = s.track(G); s.unpatch(); e = np.hypot(X - px, Y - py); z = np.argsort(e); e = float(e[z][np.searchsorted(np.cumsum(s.W[z]), s.W.sum() / 2)]); res.append([round(G[0], 2), round(e, 2), bool((np.abs(px) < s.half - 5).mean() > .9 and (np.abs(py) < s.half - 5).mean() > .9)])
+    if n % 10 == 9 or n == N - 1:
+        v = np.array([[x[0], x[1]] for x in res]); hit = (v[:, 0] > o['limit']) & (v[:, 1] < 3); up = (v[:, 0] > o['sn']) & (v[:, 1] < 3); json.dump(dict(no=no, r=round(r, 2), planted=len(res), lost_by_F1=int((~hit).sum()), lost_against_true_cloud=int((~up).sum()), limit=o['limit'], true_cloud=o['sn'], lowest=sorted(res)[:8], all=res), open(f, 'w')); print(no, len(res), 'lost by F1', int((~hit).sum()), 'lost against the true cloud', int((~up).sum()), flush=True)

@@ -6,7 +6,7 @@
 import sys, os, json, time, math, warnings, numpy as np
 from scipy.ndimage import gaussian_filter, map_coordinates, shift, uniform_filter; from scipy.signal import fftconvolve; from scipy.spatial import cKDTree
 from numba import njit, get_num_threads
-warnings.filterwarnings('ignore'); S = os.environ['S'] + '/ztf/'; COL = dict(zg=.7, zr=0., zi=-.2); GRID = 22; CAP = .15; DENSE = 120000; TOL = 4.; WIDE = 0.; NPL = 20; STARS = not os.environ.get('NOSTARS')
+warnings.filterwarnings('ignore'); S = os.environ['S'] + '/ztf/'; COL = dict(zg=.7, zr=0., zi=-.2); GRID = 22; CAP = .15; DENSE = int(os.environ.get('DENSE', 60000)); MAXIM = int(os.environ.get('MAXIM', 60)); TOL = 4.; WIDE = 0.; NPL = 20; STARS = not os.environ.get('NOSTARS')
 def exp_sn(m, b): return float(10**(-.4 * (m - 25)) * np.sqrt(np.median(b[b > 0])))
 def maps(f, r, plants=None, rmag=21.5, keep=None):
     """A, B on the 1 arcsec grid. plants: list of (E, N, r magnitude)."""
@@ -32,7 +32,7 @@ def maps(f, r, plants=None, rmag=21.5, keep=None):
     n = max(1.4826 * np.median(np.abs(v)), .8)
     if n > 1.8: return 'residuals %.1f' % n
     v = np.where(g, a / np.sqrt(np.where(g, b, 1)), 0); q = np.sqrt(np.maximum(uniform_filter(np.clip(v, -4 * n, 4 * n)**2, 61), 0) / np.maximum(uniform_filter(g.astype(float), 61), .05)); q = np.maximum(q, n).astype('f4')          # where star residuals raise the scatter, the weight goes down
-    if keep is not None: keep.update(w=w.astype('f4'), k=k.astype('f4'), g=g_, nq=(n * q if np.ndim(q) == 0 else q).astype('f4') * 1., n=n, cx=cx, cy=cy, lim=max(3.5, exp_sn(rmag, b / (q * q)) + 2), zp=zp, col=COL[r['f']], psf=psf)
+    if keep is not None: keep.update(w=w.astype('f2') if w.max() < 6e4 and w[w > 0].min() > 1e-4 else w.astype('f4'), k=k.astype('f4'), g=g_, nq=(n * q if np.ndim(q) == 0 else q).astype('f2'), n=n, cx=cx, cy=cy, lim=max(3.5, exp_sn(rmag, b / (q * q)) + 2), zp=zp, col=COL[r['f']], psf=psf)
     a /= q * q; b /= q * q; v = np.abs(a) / np.sqrt(np.where(g, b, 1)); bad = v > max(8, 2 * exp_sn(rmag, b) + 4); a[bad] = 0; b[bad] = 0
     lim = max(3.5, exp_sn(rmag, b) + 2); m = v > lim; a[m] = np.sign(a[m]) * lim * np.sqrt(b[m]); return a, b, m5          # one image never votes with more than the expected S/N + 2
 @njit(fastmath=True, cache=True)
@@ -75,7 +75,7 @@ class Run:
     lost = 0.; nshape = 0
     def __init__(s, no, days=32, make=None, pool=5, shapes=None, log=print):
         import cloud; s.no = no; s.log = log; L = json.load(open(f'{S}cut/{no}/list.json')); s.f = {}; s.t0 = time.time()
-        mk = make or (lambda seed, n: cloud.Cloud(no, n=n, seed=seed)); C = mk(0, 3000); s.C = C; L = [r for r in L if abs(r['t'] - C.mjd0) <= days and os.path.exists(f"{S}cut/{no}/{r['name']}.npz")]; s.skip = {}
+        mk = make or (lambda seed, n: cloud.Cloud(no, n=n, seed=seed)); C = mk(0, 3000); s.C = C; L = [r for r in L if abs(r['t'] - C.mjd0) <= days and os.path.exists(f"{S}cut/{no}/{r['name']}.npz")]; s.skip = {}; L = sorted(sorted(L, key=lambda r: -r['w'])[:MAXIM], key=lambda r: r['t'])          # memory: at most MAXIM images, those with the most weight
         s.cs = [C] + [mk(i, 4000) for i in range(1, pool)]; s.other = mk(77, 3000); s.L = L; s.V = C.o['V']; s.load(None)
         T = np.array([r['t'] for r in s.L]); s.mid = np.array([[float(np.load(s.p(r))[k]) for k in ('ra', 'de')] for r in s.L])
         def rel(c, t, m): ra, de = c.places(t, 'ztf'); return ((ra - m[0] + 180) % 360 - 180) * np.cos(np.radians(m[1])) * 3600, (de - m[1]) * 3600
@@ -146,7 +146,7 @@ class Run:
             if m: A_.append(np.pad(np.sum([s.A[f] for f in m], 0), 130)); B_.append(np.pad(np.sum([s.B[f] for f in m], 0), 130)); sx.append(X[:, m].mean(1)); sy.append(X[:, [f + F for f in m]].mean(1)); fit &= (np.abs(sx[-1]) + inner + 1 < A_[-1].shape[0] // 2) & (np.abs(sy[-1]) + inner + 1 < A_[-1].shape[0] // 2)
         A, off = lay(A_); B, _ = lay(B_); ix = ix[fit]; s.lost, s.nshape = (1 - fit.mean(), len(ix)) if one is None else (s.lost, s.nshape); NC = 10; bs = np.zeros((NC, n, n), np.float32); bt = np.zeros((NC, n, n), np.int32); SX = np.rint(np.array(sx).T[fit]).astype(np.int64); SY = np.rint(np.array(sy).T[fit]).astype(np.int64); SX += shx[0]; SY += shx[1]; pm = np.random.default_rng(5).permutation(len(ix)); ix, SX, SY = ix[pm], SX[pm], SY[pm]
         for c in range(NC): coarse(A, B, off, SX[c::NC].copy(), SY[c::NC].copy(), n, bs[c], bt[c]); bt[c] = bt[c] * NC + c          # ten groups of tracks, so that ten different ones survive at every place
-        A, off = lay(s.A); B, _ = lay(s.B); s.AB = np.stack([A, B], -1).astype('f4'); s.Gf = s.G.astype('f4'); m = int((inner - R) // GRID); yy, xx = np.mgrid[-h:h + 1, -h:h + 1]; out = {}; rg = np.random.default_rng(2); Pi = np.diag(1 / np.r_[(R / 2)**2, (R / 2)**2, np.maximum(s.sd[2:], .05)**2]); LL = [np.linalg.cholesky(np.linalg.inv(Pi + s.metric(w))) for w in s.win]          # moves that shift the window by about 1 arcsec and are free outside it
+        A, off = lay(s.A); B, _ = lay(s.B); s.AB = None; s.AB = np.stack([A, B], -1).astype('f4'); A = B = None; s.Gf = s.G.astype('f4'); m = int((inner - R) // GRID); yy, xx = np.mgrid[-h:h + 1, -h:h + 1]; out = {}; rg = np.random.default_rng(2); Pi = np.diag(1 / np.r_[(R / 2)**2, (R / 2)**2, np.maximum(s.sd[2:], .05)**2]); LL = [np.linalg.cholesky(np.linalg.inv(Pi + s.metric(w))) for w in s.win]          # moves that shift the window by about 1 arcsec and are free outside it
         for j in range(-m, m + 1):
             for i in range(-m, m + 1):
                 if only and (i, j) not in only: continue
