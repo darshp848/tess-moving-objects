@@ -18,3 +18,5 @@ The survey of 130 TESS fields left 64 peaks of z 8 or more that were seen in one
 Everything by **05:00 UTC on 25 December 2026**. If time runs short, say what is missing.
 
 No astronomer has checked this work; say so. Plain words. Never "new", "first" or "discovery". No personal data, no local paths. Contact nobody, publish nothing.
+
+Added 00:12 UTC: take slow signals and those under 14 pixels a day first. Above 14 pixels a day shuffled images give about 1.2 false signals per field (REPORT.md, branch lead), so many of those will be false.
