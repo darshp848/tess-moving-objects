@@ -1,0 +1,8 @@
+psv/
+eph/
+tess/
+pages/
+__pycache__/
+/*.json
+/residuals.csv
+/loo.csv

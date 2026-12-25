@@ -1,0 +1,722 @@
+name,sector,camera,ccd,range,V,speed_px_day,r_au,days_on_chip,found,z,found_and_passes_cuts,object_type,well_known_orbit,result_file
+C/2014 B1 (Schwartz),23,1,3,fast,17.91,11.18,10.85,27.0,1,11.41,1,comet (from its name),not in the files,survey-b:results/part-b/s0023_1_3.json
+C/2011 KP36 (Spacewatch),5,1,2,fast,18.03,15.51,7.94,26.5,1,14.4,1,comet (from its name),not in the files,survey-m:results/part-b/s0005_1_2.json
+(459865) 2013 XZ8,37,1,1,fast,18.8,13.88,8.42,25.5,1,52.7,1,numbered minor planet,not in the files,survey-b:results/part-b/s0037_1_1.json
+(459865) 2013 XZ8,8,1,2,fast,19.05,13.93,8.9,23.8,1,55.31,1,numbered minor planet,not in the files,survey-e:results/part-c/s0008_1_2.json
+C/2016 X1 (Lemmon),35,1,2,fast,19.69,12.66,8.6,25.2,1,31.57,1,comet (from its name),not in the files,survey-h:results/part-a/s0035_1_2.json
+(32532) Thereus,35,1,1,fast,20.07,11.34,12.22,25.2,1,49.35,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_1.json
+(875354) 2003 HM57,39,1,3,fast,20.09,8.35,14.8,28.0,1,11.96,1,numbered minor planet,not in the files,survey-j:results/part-a/s0039_1_3.json
+2010 LN68,28,1,4,fast,20.13,10.38,12.56,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0028_1_4.json
+2020 VF1,18,1,1,fast,20.2,14.27,10.72,24.5,1,40.86,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0018_1_1.json
+2026 GW20,5,1,4,fast,20.21,10.03,11.26,23.5,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0005_1_4.json
+2019 UH12,31,1,3,fast,20.23,16.28,9.06,25.5,1,39.43,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3.json
+C/2012 K1 (PANSTARRS),1,1,3,fast,20.25,16.08,13.08,26.8,1,14.9,1,comet (from its name),not in the files,survey-e:results/part-c/s0001_1_3.json
+2026 GW20,33,1,4,fast,20.28,10.3,11.41,26.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0033_1_4.json
+(511130) 2013 WV107,7,1,4,fast,20.28,12.22,10.85,24.5,1,35.16,1,numbered minor planet,not in the files,survey-e:results/part-c/s0007_1_4.json
+(511130) 2013 WV107,34,1,2,fast,20.32,12.5,10.74,22.5,1,42.26,1,numbered minor planet,not in the files,survey-c:results/part-c/s0034_1_2.json
+C/2012 LP26 (Palomar),3,1,4,fast,20.36,12.37,9.86,27.5,1,32.87,1,comet (from its name),not in the files,survey-b:results/part-b/s0003_1_4.json
+(523770) 2014 XO40,37,1,4,fast,20.42,7.77,17.72,25.5,1,36.08,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4.json
+(875354) 2003 HM57,12,1,3,fast,20.44,7.68,16.11,28.0,1,19.26,1,numbered minor planet,not in the files,survey-e:results/part-c/s0012_1_3.json
+(887065) 2024 OR,12,1,2,fast,20.47,8.56,14.78,28.0,1,16.9,1,numbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2.json
+C/2018 S3 (TESS),30,1,2,fast,20.52,15.09,12.11,27.5,1,18.53,1,comet (from its name),not in the files,survey-h:results/part-a/s0030_1_2.json
+2025 GE,37,1,1,fast,20.55,7.23,19.84,25.5,1,38.4,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0037_1_1.json
+(523746) 2014 UT114,19,1,3,fast,20.68,8.02,15.91,25.2,1,31.52,1,numbered minor planet,not in the files,survey-j:results/part-a/s0019_1_3.json
+C/2012 F3 (PANSTARRS),3,1,3,fast,20.69,13.95,10.58,27.5,1,21.12,1,comet (from its name),not in the files,survey-c:results/part-c/s0003_1_3.json
+(523770) 2014 XO40,10,1,4,fast,20.75,7.39,18.91,26.2,1,30.68,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4.json
+2013 QQ95,29,1,4,fast,20.75,5.75,24.28,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4.json
+(606653) 2018 RR2,2,1,3,fast,20.79,17.61,7.85,25.0,1,25.81,1,numbered minor planet,not in the files,survey-b:results/part-b/s0002_1_3.json
+(250112) 2002 KY14,6,1,3,fast,20.84,10.96,12.94,22.0,1,28.71,1,numbered minor planet,not in the files,survey-d:results/part-d/s0006_1_3.json
+C/2009 F4 (McNaught),18,1,4,fast,20.84,9.66,18.33,24.5,1,9.44,1,comet (from its name),not in the files,survey-d:results/part-d/s0018_1_4.json
+(55576) Amycus,13,1,3,fast,20.85,6.53,21.37,28.5,1,8.58,1,numbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3.json
+C/2022 JK5 (PANSTARRS),23,1,3,fast,20.86,15.04,9.51,27.0,0,,0,comet (from its name),not in the files,survey-b:results/part-b/s0023_1_3.json
+(471155) 2010 GF65,39,1,4,fast,20.88,5.72,22.78,28.0,1,14.45,1,numbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4.json
+2011 GN27,36,1,1,fast,20.89,10.44,20.5,25.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0036_1_1.json
+(136204) 2003 WL7,21,1,3,fast,20.9,8.25,16.5,27.5,1,16.05,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3.json
+(543377) 2014 BF70,36,1,4,fast,20.92,8.83,13.99,25.2,1,28.95,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4.json
+(332685) 2009 HH36,4,1,3,fast,20.94,13.27,10.21,26.0,1,23.51,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3.json
+(471155) 2010 GF65,12,1,4,fast,20.95,5.69,23.21,28.0,1,14.39,1,numbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4.json
+(55576) Amycus,27,1,4,fast,20.95,6.47,21.93,24.5,1,11.98,1,numbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4.json
+(750120) 2014 RE12,21,1,4,fast,20.99,18.34,7.21,22.2,1,27.0,1,numbered minor planet,not in the files,survey-b:results/part-b/s0021_1_4.json
+2011 GN27,9,1,2,fast,21.0,9.81,21.09,25.2,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0009_1_2.json
+(449097) 2012 UT68,20,1,3,fast,21.01,9.18,14.22,26.5,1,24.23,1,numbered minor planet,not in the files,survey-d:results/part-d/s0020_1_3.json
+2022 BO71,46,1,4,fast,21.02,7.68,15.77,27.2,1,19.36,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4.json
+C/2013 US10 (Catalina),18,1,2,fast,21.03,14.84,13.4,24.5,1,20.88,1,comet (from its name),not in the files,survey-m:results/part-b/s0018_1_2.json
+(559176) 2015 BE518,22,1,4,fast,21.05,7.45,18.33,27.2,1,15.97,1,numbered minor planet,not in the files,lead:results/part-a/s0022_1_4.json
+(523740) 2014 TV85,36,1,4,fast,21.05,8.99,14.65,25.2,1,23.44,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4.json
+2022 BO71,33,1,3,fast,21.05,8.25,16.24,26.0,1,20.5,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0033_1_3.json
+(523740) 2014 TV85,8,1,3,fast,21.07,8.83,14.75,24.8,1,23.28,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_3.json
+2024 OZ14,27,1,3,fast,21.1,9.11,14.47,24.5,1,18.2,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0027_1_3.json
+(567065) 2019 CY4,22,1,2,fast,21.11,10.7,10.19,27.2,1,35.93,1,numbered minor planet,not in the files,survey-b:results/part-b/s0022_1_2.json
+2010 RG43,18,1,3,fast,21.16,10.86,13.98,21.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3.json
+2013 AZ60,11,1,4,fast,21.19,10.01,12.27,27.2,1,19.45,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4.json
+(590218) 2011 UD63,18,1,3,fast,21.2,8.07,17.68,24.5,1,17.64,1,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3.json
+(600217) 2011 QY100,32,1,2,fast,21.22,6.72,19.57,26.2,1,18.2,1,numbered minor planet,not in the files,survey-d:results/part-d/s0032_1_2.json
+(250112) 2002 KY14,33,1,3,fast,21.22,10.59,13.96,26.0,1,22.3,1,numbered minor planet,not in the files,survey-d:results/part-d/s0033_1_3.json
+(600217) 2011 QY100,5,1,2,fast,21.25,6.4,19.76,26.5,1,24.48,1,numbered minor planet,not in the files,survey-m:results/part-b/s0005_1_2.json
+(523753) 2014 WV508,21,1,1,fast,21.26,8.27,15.58,20.0,1,18.57,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_1.json
+(471136) 2010 EO65,12,1,3,fast,21.31,8.39,14.66,28.0,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0012_1_3.json
+2022 BO71,6,1,4,fast,21.33,7.85,17.34,22.0,1,14.84,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4.json
+2017 YG5,35,1,2,fast,21.33,13.9,7.62,24.8,1,20.19,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0035_1_2.json
+(471339) 2011 ON45,18,1,4,fast,21.37,12.84,9.82,24.5,1,16.57,1,numbered minor planet,not in the files,survey-d:results/part-d/s0018_1_4.json
+(471931) 2013 PH44,30,1,1,fast,21.41,8.51,16.04,27.5,1,25.47,1,numbered minor planet,not in the files,survey-h:results/part-a/s0030_1_1.json
+(328884) 2010 LJ109,13,1,2,fast,21.41,9.96,13.1,28.5,1,13.16,1,numbered minor planet,not in the files,survey-m:results/part-b/s0013_1_2.json
+2010 EU65,11,1,3,fast,21.42,7.79,17.05,27.2,1,13.14,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3.json
+(670321) 2013 NT33,3,1,3,fast,21.45,7.21,18.58,27.5,1,14.31,1,numbered minor planet,not in the files,survey-c:results/part-c/s0003_1_3.json
+(518151) 2016 FH13,22,1,1,fast,21.45,15.82,12.95,24.8,1,16.0,1,numbered minor planet,not in the files,survey-h:results/part-a/s0022_1_1.json
+(523798) 2017 CX33,8,1,4,fast,21.48,16.37,10.98,24.8,1,14.38,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4.json
+(748122) 2013 FN28,10,1,4,fast,21.48,6.41,20.38,26.2,1,14.36,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4.json
+(613214) 2005 UN524,20,1,4,fast,21.48,7.23,18.82,26.5,1,19.53,1,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_4.json
+C/2026 M3 (MASTER),13,1,2,fast,21.5,10.16,17.92,28.5,0,,0,comet (from its name),not in the files,survey-m:results/part-b/s0013_1_2.json
+(418993) 2009 MS9,4,1,3,fast,21.53,11.48,15.09,26.0,1,17.57,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3.json
+C/2014 Y1 (PANSTARRS),1,1,3,fast,21.53,16.19,8.82,28.0,0,,0,comet (from its name),not in the files,survey-e:results/part-c/s0001_1_3.json
+(748122) 2013 FN28,37,1,3,fast,21.53,6.34,20.6,25.5,1,13.72,1,numbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3.json
+(523734) 2014 QV441,31,1,1,fast,21.53,7.04,18.83,25.5,1,17.4,1,numbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1.json
+(566442) 2018 EZ1,37,1,4,fast,21.54,12.83,10.02,25.5,1,20.85,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4.json
+452P/Sheppard-Jewitt,4,1,4,fast,21.56,17.17,8.12,26.0,0,,0,comet (from its name),not in the files,survey-c:results/part-c/s0004_1_4.json
+(471149) 2010 FB49,23,1,4,fast,21.6,5.91,26.21,27.0,1,11.59,0,numbered minor planet,not in the files,lead:results/part-a/s0023_1_4.json
+(606988) 2020 RR5,30,1,4,fast,21.6,9.76,12.69,27.5,1,15.54,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4.json
+(328884) 2010 LJ109,27,1,1,fast,21.6,9.73,13.65,24.5,1,9.11,1,numbered minor planet,not in the files,survey-h:results/part-a/s0027_1_1.json
+(463663) 2014 HY123,39,1,3,fast,21.6,12.24,10.37,28.0,0,,0,numbered minor planet,not in the files,survey-j:results/part-a/s0039_1_3.json
+C/2012 Q1 (Kowalski),4,1,1,fast,21.63,10.45,13.97,26.0,1,25.3,1,comet (from its name),not in the files,survey-b:results/part-b/s0004_1_1.json
+(585899) 2020 HM98,37,1,4,fast,21.63,17.99,13.32,25.5,1,16.75,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4.json
+2020 RP11,30,1,4,fast,21.65,18.19,6.37,27.5,1,14.82,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4.json
+(523682) 2014 CN23,11,1,3,fast,21.66,7.72,18.8,27.2,1,9.58,1,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3.json
+(558168) 2014 XQ40,10,1,4,fast,21.7,6.61,18.77,26.2,1,14.19,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4.json
+(769015) 2015 GM83,38,1,3,fast,21.7,12.08,9.02,26.8,1,16.95,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3.json
+2018 PR175,2,1,3,fast,21.74,14.61,8.15,27.5,1,11.02,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0002_1_3.json
+(315898) 2008 QD4,10,1,1,fast,21.78,14.01,10.67,24.2,1,13.14,1,numbered minor planet,not in the files,survey-h:results/part-a/s0010_1_1.json
+(769015) 2015 GM83,10,1,3,fast,21.78,12.34,9.22,26.2,1,16.8,1,numbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3.json
+C/2011 F1 (LINEAR),5,1,2,fast,21.79,10.18,16.69,26.5,0,,0,comet (from its name),not in the files,survey-m:results/part-b/s0005_1_2.json
+(160427) 2005 RL43,5,1,4,fast,21.8,5.89,24.39,26.5,1,16.42,1,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4.json
+(652920) 2014 GR53,38,1,3,fast,21.8,6.57,23.04,26.8,1,8.91,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3.json
+(160427) 2005 RL43,32,1,4,fast,21.82,5.85,24.5,26.2,1,13.99,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_4.json
+(797068) 2010 XS58,20,1,4,fast,21.84,8.02,17.82,26.5,1,9.01,1,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_4.json
+(606988) 2020 RR5,2,1,3,fast,21.86,9.37,13.56,27.5,1,13.86,1,numbered minor planet,not in the files,survey-b:results/part-b/s0002_1_3.json
+(717021) 2016 ND21,46,1,4,fast,21.86,13.18,8.81,27.2,1,16.01,1,numbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4.json
+2022 OU15,13,1,3,fast,21.88,9.04,13.09,28.5,1,9.61,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3.json
+(558168) 2014 XQ40,37,1,3,fast,21.88,6.42,19.62,25.5,1,13.87,1,numbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3.json
+2019 TG3,2,1,3,fast,21.89,11.64,10.18,27.5,1,12.96,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0002_1_3.json
+2025 NP607,13,1,3,fast,21.89,8.81,14.7,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3.json
+(120061) 2003 CO1,27,1,3,fast,21.89,7.34,18.97,24.5,1,8.87,1,numbered minor planet,not in the files,survey-j:results/part-a/s0027_1_3.json
+2019 TL8,18,1,2,fast,21.89,17.56,6.3,24.5,1,11.2,1,unnumbered minor planet,not in the files,survey-m:results/part-b/s0018_1_2.json
+(636872) 2014 YX49,21,1,3,fast,21.9,7.17,20.39,27.5,1,12.19,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3.json
+2020 FP7,10,1,3,fast,21.91,11.92,12.85,26.2,1,9.35,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3.json
+(773892) 2022 SJ21,1,1,1,fast,21.94,11.46,10.74,28.0,1,15.82,1,numbered minor planet,not in the files,survey-m:results/part-b/s0001_1_1.json
+(773721) 2020 YR3,20,1,3,fast,21.95,13.01,18.6,26.5,1,8.1,1,numbered minor planet,not in the files,survey-d:results/part-d/s0020_1_3.json
+2021 TP15,29,1,2,fast,21.97,17.12,6.2,26.2,1,9.99,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0029_1_2.json
+2017 SX398,17,1,2,fast,21.98,8.21,17.16,25.2,1,12.32,1,unnumbered minor planet,not in the files,survey-m:results/part-b/s0017_1_2.json
+C/2022 F1 (ATLAS),9,1,3,fast,22.0,16.31,10.17,24.8,0,,0,comet (from its name),not in the files,survey-b:results/part-b/s0009_1_3.json
+2020 BF12,35,1,4,fast,22.0,17.1,6.8,25.2,1,8.19,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0035_1_4.json
+(696315) Petraios,23,1,4,fast,22.01,7.14,18.8,27.0,1,10.72,0,numbered minor planet,not in the files,lead:results/part-a/s0023_1_4.json
+C/2014 F3 (Sheppard-Trujillo),13,1,4,fast,22.01,16.15,6.88,26.8,1,25.77,1,comet (from its name),not in the files,survey-d:results/part-d/s0013_1_4.json
+2008 UZ331,32,1,4,fast,22.01,8.67,17.97,26.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0032_1_4.json
+(559239) 2015 BF568,35,1,2,fast,22.04,8.17,16.85,25.2,1,10.71,1,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_2.json
+(523709) 2014 JD80,1,1,1,fast,22.05,7.04,19.63,28.0,1,12.47,1,numbered minor planet,not in the files,survey-m:results/part-b/s0001_1_1.json
+(636872) 2014 YX49,48,1,2,fast,22.06,6.95,21.09,28.2,1,9.82,1,numbered minor planet,not in the files,survey-c:results/part-c/s0048_1_2.json
+2015 SA57,6,1,3,fast,22.07,8.9,16.34,22.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0006_1_3.json
+2025 MT437,39,1,4,fast,22.07,9.19,14.21,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4.json
+(548141) 2010 CD270,22,1,4,fast,22.08,5.75,25.2,27.2,0,,0,numbered minor planet,not in the files,lead:results/part-a/s0022_1_4.json
+2019 UO14,17,1,1,fast,22.09,17.27,7.47,25.2,1,10.43,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0017_1_1.json
+2012 RQ22,2,1,3,fast,22.11,8.23,22.69,27.5,1,7.77,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0002_1_3.json
+2026 EH139,7,1,3,fast,22.12,6.62,19.38,24.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3.json
+2026 EC176,7,1,2,fast,22.12,5.68,24.85,24.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_2.json
+(773892) 2022 SJ21,28,1,2,fast,22.12,11.2,11.18,25.5,1,11.51,1,numbered minor planet,not in the files,survey-m:results/part-b/s0028_1_2.json
+(847418) 2025 HX36,22,1,3,fast,22.15,6.94,20.07,27.2,0,,0,numbered minor planet,not in the files,survey-c:results/part-c/s0022_1_3.json
+2026 EO13,33,1,3,fast,22.15,15.1,7.66,21.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0033_1_3.json
+C/2021 C5 (PANSTARRS),21,1,3,fast,22.16,16.91,9.55,27.5,0,,0,comet (from its name),not in the files,survey-c:results/part-c/s0021_1_3.json
+2025 NJ560,13,1,2,fast,22.17,7.85,15.14,28.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0013_1_2.json
+(666802) 2010 UU110,21,1,1,fast,22.18,6.24,23.27,27.5,1,9.52,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_1.json
+2020 PG3,28,1,4,fast,22.19,11.4,11.38,21.0,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0028_1_4.json
+2013 AZ60,38,1,3,fast,22.19,8.5,15.37,26.8,1,10.45,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3.json
+2022 QK32,28,1,1,fast,22.19,11.56,11.09,25.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0028_1_1.json
+(767254) 2014 SJ378,4,1,1,fast,22.22,5.81,23.99,26.0,1,8.26,1,numbered minor planet,not in the files,survey-b:results/part-b/s0004_1_1.json
+(728840) 2010 TH,33,1,4,fast,22.22,7.94,18.95,26.0,1,8.63,1,numbered minor planet,not in the files,survey-d:results/part-d/s0033_1_4.json
+2024 TB89,31,1,2,fast,22.22,14.91,8.45,21.2,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0031_1_2.json
+(395699) 2012 GN12,12,1,3,fast,22.24,9.64,14.03,28.0,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0012_1_3.json
+2012 DS85,22,1,4,fast,22.25,7.44,18.82,27.2,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0022_1_4.json
+2015 DB198,28,1,3,fast,22.25,16.55,8.0,25.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0028_1_3.json
+2019 TG3,30,1,3,fast,22.25,10.88,10.98,27.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0030_1_3.json
+(418993) 2009 MS9,31,1,2,fast,22.26,9.71,17.55,25.5,1,12.42,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_2.json
+(353222) 2009 YD7,21,1,4,fast,22.27,8.64,16.51,27.5,0,7.13,0,numbered minor planet,not in the files,survey-b:results/part-b/s0021_1_4.json
+C/2022 T1 (Lemmon),33,1,4,fast,22.27,14.87,9.74,26.0,0,,0,comet (from its name),not in the files,survey-d:results/part-d/s0033_1_4.json
+2012 GM12,11,1,4,fast,22.27,6.92,19.91,27.2,1,9.39,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4.json
+(523754) 2014 WX508,8,1,3,fast,22.28,9.78,13.21,24.8,0,7.14,0,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_3.json
+(523754) 2014 WX508,36,1,4,fast,22.28,9.7,13.21,25.2,0,,0,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4.json
+(559239) 2015 BF568,8,1,2,fast,22.29,7.82,17.86,24.8,1,8.33,1,numbered minor planet,not in the files,survey-e:results/part-c/s0008_1_2.json
+2000 FY53,12,1,4,fast,22.29,5.88,22.15,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4.json
+(542889) 2013 MY11,29,1,4,fast,22.3,5.7,23.71,26.2,0,,0,numbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4.json
+2026 EH139,34,1,3,fast,22.3,6.46,20.22,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3.json
+(559177) 2015 BF518,36,1,4,fast,22.3,7.54,17.4,25.2,1,9.39,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4.json
+(330836) Orius,13,1,3,fast,22.3,7.39,17.98,23.5,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3.json
+2015 BE568,10,1,4,fast,22.31,6.7,20.52,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4.json
+2015 KH172,2,1,4,fast,22.32,16.5,5.77,27.5,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0002_1_4.json
+2014 WW508,7,1,4,fast,22.32,8.92,14.52,24.5,0,7.12,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_4.json
+P/2012 B1 (PANSTARRS),2,1,3,fast,22.35,16.79,8.21,27.0,1,11.63,1,comet (from its name),not in the files,survey-b:results/part-b/s0002_1_3.json
+C/2013 TW5 (Spacewatch),39,1,2,fast,22.36,8.78,16.16,28.0,0,,0,comet (from its name),not in the files,survey-j:results/part-a/s0039_1_2.json
+2014 UJ225,18,1,4,fast,22.37,8.62,15.51,24.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0018_1_4.json
+2012 GM12,38,1,4,fast,22.37,6.79,20.39,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4.json
+(559177) 2015 BF518,9,1,4,fast,22.38,7.52,17.66,25.2,1,10.51,1,numbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4.json
+2021 TK223,30,1,4,fast,22.39,16.3,7.28,22.0,0,7.13,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4.json
+2012 RQ22,29,1,4,fast,22.42,7.77,24.56,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4.json
+2023 JX34,23,1,1,fast,22.44,10.72,11.98,27.0,0,7.43,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0023_1_1.json
+C/2022 R3 (Leonard),2,1,2,fast,22.45,11.92,12.21,27.5,0,,0,comet (from its name),not in the files,survey-h:results/part-a/s0002_1_2.json
+(661238) 2004 DA62,18,1,2,fast,22.45,17.44,9.2,24.5,0,6.81,0,numbered minor planet,not in the files,survey-m:results/part-b/s0018_1_2.json
+2014 UY224,32,1,1,fast,22.45,6.05,21.54,26.2,1,9.11,1,unnumbered minor planet,not in the files,survey-n:results/part-b/s0032_1_1.json
+2015 BE568,37,1,4,fast,22.46,6.5,21.36,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4.json
+2026 AS33,7,1,1,fast,22.46,5.7,25.27,24.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0007_1_1.json
+2021 CP5,34,1,3,fast,22.47,10.52,10.8,25.5,1,8.07,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3.json
+(330836) Orius,27,1,4,fast,22.47,7.31,18.63,24.5,0,,0,numbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4.json
+2016 FF180,37,1,3,fast,22.48,9.86,13.81,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3.json
+(73480) 2002 PN34,18,1,3,fast,22.49,6.06,24.3,24.5,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3.json
+(136199) Eris,30,1,3,slow,18.59,1.73,95.95,27.5,1,53.02,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_3_slow.json
+(90482) Orcus,9,1,1,slow,19.0,3.3,48.07,25.2,1,59.8,1,numbered minor planet,not in the files,survey-e:results/part-c/s0009_1_1_slow.json
+(90482) Orcus,35,1,2,slow,19.0,3.2,48.06,25.2,1,46.3,1,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_2_slow.json
+(28978) Ixion,39,1,3,slow,19.37,4.02,38.73,28.0,0,,0,numbered minor planet,not in the files,survey-j:results/part-a/s0039_1_3_slow.json
+2026 ED138,12,1,2,slow,19.59,3.23,46.54,28.0,1,17.24,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2_slow.json
+2026 ED138,39,1,2,slow,19.6,3.14,46.74,28.0,1,32.23,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_2_slow.json
+(471143) Dziewanna,38,1,1,slow,19.61,3.93,35.35,26.8,1,50.3,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_1_slow.json
+(229762) G!kun||'homdima,32,1,2,slow,19.68,3.47,41.57,26.2,1,59.88,1,numbered minor planet,not in the files,survey-d:results/part-d/s0032_1_2_slow.json
+(471143) Dziewanna,11,1,1,slow,19.68,3.87,35.99,27.2,1,47.06,1,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_1_slow.json
+(230965) 2004 XA192,20,1,1,slow,19.73,4.22,35.47,26.5,1,52.79,1,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_1_slow.json
+(229762) G!kun||'homdima,5,1,2,slow,19.74,3.44,42.17,26.5,1,55.38,1,numbered minor planet,not in the files,survey-m:results/part-b/s0005_1_2_slow.json
+(47171) Lempo,4,1,3,slow,19.8,4.68,30.61,26.0,1,49.11,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+(47171) Lempo,31,1,3,slow,19.81,4.69,30.7,25.5,1,45.67,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(55636) 2002 TX300,17,1,1,slow,19.88,3.52,42.71,25.2,1,39.16,1,numbered minor planet,not in the files,survey-h:results/part-a/s0017_1_1_slow.json
+(55637) Uni,31,1,3,slow,19.89,3.77,40.21,25.5,1,35.16,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(55637) Uni,4,1,3,slow,19.91,3.79,40.48,26.0,1,46.72,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+(90568) Goibniu,11,1,3,slow,19.95,3.71,39.61,27.2,1,43.85,1,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3_slow.json
+(90568) Goibniu,38,1,3,slow,19.96,3.7,39.72,26.8,1,45.75,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3_slow.json
+(55565) Aya,8,1,3,slow,20.04,3.32,45.36,24.8,1,56.48,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_3_slow.json
+(523643) 2010 TY53,31,1,1,slow,20.04,5.03,28.45,25.5,1,44.54,1,numbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1_slow.json
+(145453) 2005 RR43,5,1,3,slow,20.15,3.81,39.66,26.5,1,47.02,1,numbered minor planet,not in the files,survey-h:results/part-a/s0005_1_3_slow.json
+(145453) 2005 RR43,32,1,4,slow,20.17,3.82,39.91,26.0,1,36.41,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_4_slow.json
+(523643) 2010 TY53,4,1,1,slow,20.19,4.89,29.48,26.0,1,46.75,1,numbered minor planet,not in the files,survey-b:results/part-b/s0004_1_1_slow.json
+(208996) Achlys,7,1,3,slow,20.21,3.44,44.46,24.5,1,42.49,1,numbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3_slow.json
+(120348) 2004 TY364,31,1,2,slow,20.26,3.79,38.82,25.5,1,48.18,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_2_slow.json
+(120348) 2004 TY364,4,1,2,slow,20.27,3.78,38.95,26.0,1,42.01,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_2_slow.json
+(144897) 2004 UX10,4,1,3,slow,20.34,3.79,39.29,26.0,1,36.44,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+(144897) 2004 UX10,31,1,3,slow,20.35,3.77,39.37,25.5,1,34.96,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(55638) 2002 VE95,6,1,4,slow,20.39,4.7,29.97,22.0,1,47.74,1,numbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4_slow.json
+(84522) 2002 TC302,18,1,3,slow,20.39,3.42,44.15,24.5,1,39.78,1,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3_slow.json
+(24835) 1995 SM55,18,1,4,slow,20.4,3.89,37.98,24.5,1,35.57,1,numbered minor planet,not in the files,survey-d:results/part-d/s0018_1_4_slow.json
+(55638) 2002 VE95,33,1,4,slow,20.46,4.66,30.42,26.0,1,46.49,1,numbered minor planet,not in the files,survey-d:results/part-d/s0033_1_4_slow.json
+(308193) 2005 CB79,22,1,2,slow,20.52,3.93,38.78,27.2,1,29.59,1,numbered minor planet,not in the files,survey-b:results/part-b/s0022_1_2_slow.json
+(612533) 2002 XV93,20,1,3,slow,20.6,3.97,38.48,26.5,1,19.98,1,numbered minor planet,not in the files,survey-d:results/part-d/s0020_1_3_slow.json
+2010 KZ39,12,1,3,slow,20.67,3.19,46.0,28.0,1,7.59,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0012_1_3_slow.json
+2010 KZ39,39,1,3,slow,20.67,3.17,45.91,28.0,1,15.52,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_3_slow.json
+(175113) 2004 PF115,2,1,4,slow,20.68,3.47,41.55,27.5,1,41.13,1,numbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+(175113) 2004 PF115,29,1,4,slow,20.69,3.48,41.58,26.2,1,35.15,1,numbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4_slow.json
+(555632) 2014 BZ57,35,1,1,slow,20.7,3.91,37.26,25.2,1,31.6,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_1_slow.json
+(523736) 2014 QA442,30,1,1,slow,20.71,4.02,35.51,27.5,1,28.99,1,numbered minor planet,not in the files,survey-h:results/part-a/s0030_1_1_slow.json
+(523736) 2014 QA442,3,1,1,slow,20.72,4.01,35.63,27.5,1,27.99,1,numbered minor planet,not in the files,survey-c:results/part-c/s0003_1_1_slow.json
+(555632) 2014 BZ57,8,1,2,slow,20.72,3.9,37.39,24.8,1,29.51,1,numbered minor planet,not in the files,survey-e:results/part-c/s0008_1_2_slow.json
+2011 HP83,12,1,1,slow,20.72,3.71,37.56,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_1_slow.json
+(455502) 2003 UZ413,5,1,4,slow,20.73,3.56,44.02,26.5,1,17.41,1,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4_slow.json
+(315530) 2008 AP129,21,1,1,slow,20.75,3.84,38.75,27.5,1,30.28,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_1_slow.json
+2013 QQ95,29,1,4,slow,20.75,5.75,24.28,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4_slow.json
+2011 HP83,39,1,1,slow,20.75,3.7,37.88,28.0,0,6.59,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_1_slow.json
+(120132) 2003 FY128,10,1,3,slow,20.78,3.73,40.22,26.2,1,18.3,1,numbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3_slow.json
+(202421) 2005 UQ513,17,1,2,slow,20.78,3.11,47.96,25.2,1,30.15,1,numbered minor planet,not in the files,survey-m:results/part-b/s0017_1_2_slow.json
+(668381) 2011 WJ157,20,1,3,slow,20.81,3.67,39.58,26.5,1,20.08,1,numbered minor planet,not in the files,survey-d:results/part-d/s0020_1_3_slow.json
+(120132) 2003 FY128,37,1,3,slow,20.81,3.6,40.59,25.5,1,22.64,1,numbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+(90377) Sedna,5,1,4,slow,20.82,1.8,84.94,26.5,1,22.27,1,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4_slow.json
+(523777) 2014 YF50,22,1,2,slow,20.84,3.92,35.74,27.2,1,33.68,1,numbered minor planet,not in the files,survey-b:results/part-b/s0022_1_2_slow.json
+(471155) 2010 GF65,39,1,4,slow,20.88,5.72,22.78,28.0,1,13.18,1,numbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4_slow.json
+(523655) 2011 VJ24,20,1,4,slow,20.89,4.69,32.21,26.5,1,24.29,1,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_4_slow.json
+(47932) 2000 GN171,12,1,4,slow,20.89,4.87,28.89,28.0,1,15.04,1,numbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+(523644) 2010 VX11,32,1,2,slow,20.9,5.1,28.59,26.2,1,23.27,1,numbered minor planet,not in the files,survey-d:results/part-d/s0032_1_2_slow.json
+(120216) 2004 EW95,11,1,3,slow,20.92,5.17,26.98,27.2,1,22.1,1,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3_slow.json
+(120216) 2004 EW95,38,1,3,slow,20.94,5.1,27.05,26.8,1,21.03,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3_slow.json
+(47932) 2000 GN171,39,1,4,slow,20.94,4.81,29.16,28.0,1,17.54,1,numbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4_slow.json
+(523644) 2010 VX11,5,1,2,slow,20.94,5.04,28.83,26.5,1,27.69,1,numbered minor planet,not in the files,survey-m:results/part-b/s0005_1_2_slow.json
+(471155) 2010 GF65,12,1,4,slow,20.95,5.69,23.21,28.0,1,12.95,1,numbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+(543354) 2014 AN55,35,1,4,slow,20.96,3.37,45.72,25.2,1,23.33,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_4_slow.json
+(523773) 2014 XS40,8,1,1,slow,20.98,4.06,36.94,24.8,1,18.25,1,numbered minor planet,not in the files,survey-m:results/part-b/s0008_1_1_slow.json
+(303775) 2005 QU182,3,1,3,slow,21.01,2.82,52.82,27.5,1,23.36,1,numbered minor planet,not in the files,survey-c:results/part-c/s0003_1_3_slow.json
+(543354) 2014 AN55,8,1,4,slow,21.03,3.28,46.43,24.8,1,18.15,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4_slow.json
+2013 QQ95,2,1,4,slow,21.07,5.48,26.15,27.5,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+(471210) 2010 VW11,5,1,1,slow,21.07,3.96,36.61,26.5,1,29.48,1,numbered minor planet,not in the files,survey-e:results/part-c/s0005_1_1_slow.json
+(471210) 2010 VW11,32,1,1,slow,21.08,3.96,36.69,26.2,1,24.72,1,numbered minor planet,not in the files,survey-n:results/part-b/s0032_1_1_slow.json
+(523671) 2013 FZ27,9,1,4,slow,21.09,3.17,48.14,25.2,1,21.54,1,numbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+(303775) 2005 QU182,30,1,3,slow,21.09,2.76,53.87,27.5,1,18.45,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_3_slow.json
+(305543) 2008 QY40,30,1,4,slow,21.1,3.82,36.86,27.5,1,21.96,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4_slow.json
+(305543) 2008 QY40,3,1,4,slow,21.11,3.81,36.95,27.5,1,23.25,1,numbered minor planet,not in the files,survey-b:results/part-b/s0003_1_4_slow.json
+(653589) 2014 QW441,3,1,4,slow,21.12,3.8,39.74,27.5,1,12.31,1,numbered minor planet,not in the files,survey-b:results/part-b/s0003_1_4_slow.json
+(653589) 2014 QW441,30,1,4,slow,21.12,3.78,39.74,27.5,1,14.96,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4_slow.json
+(416400) 2003 UZ117,32,1,1,slow,21.14,3.79,38.63,26.2,1,21.04,1,numbered minor planet,not in the files,survey-n:results/part-b/s0032_1_1_slow.json
+(416400) 2003 UZ117,5,1,1,slow,21.15,3.77,38.72,26.5,1,24.29,1,numbered minor planet,not in the files,survey-e:results/part-c/s0005_1_1_slow.json
+(589683) 2010 RF43,2,1,2,slow,21.15,2.77,53.68,27.5,1,28.9,1,numbered minor planet,not in the files,survey-h:results/part-a/s0002_1_2_slow.json
+(673087) 2015 AJ281,36,1,1,slow,21.17,3.49,42.4,25.2,1,23.73,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_1_slow.json
+2010 EL139,11,1,1,slow,21.18,3.91,37.29,27.2,1,15.67,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_1_slow.json
+(523735) 2014 QX441,3,1,3,slow,21.19,3.92,37.14,27.5,1,21.14,1,numbered minor planet,not in the files,survey-c:results/part-c/s0003_1_3_slow.json
+(523735) 2014 QX441,30,1,3,slow,21.19,3.93,37.18,27.5,1,14.19,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_3_slow.json
+2010 EL139,38,1,1,slow,21.19,3.97,37.37,26.8,1,18.5,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_1_slow.json
+(545293) 2011 FX62,11,1,4,slow,21.19,5.33,24.93,27.2,1,26.48,1,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+(728767) 2010 RF64,3,1,2,slow,21.2,3.94,36.52,27.5,1,17.57,1,numbered minor planet,not in the files,survey-b:results/part-b/s0003_1_2_slow.json
+(84719) 2002 VR128,18,1,4,slow,21.2,3.85,40.07,24.5,1,13.48,1,numbered minor planet,not in the files,survey-d:results/part-d/s0018_1_4_slow.json
+(673087) 2015 AJ281,9,1,2,slow,21.2,3.47,42.65,25.2,1,15.86,1,numbered minor planet,not in the files,survey-m:results/part-b/s0009_1_2_slow.json
+(15874) 1996 TL66,5,1,3,slow,21.21,3.94,37.71,26.5,1,15.91,1,numbered minor planet,not in the files,survey-h:results/part-a/s0005_1_3_slow.json
+2010 FX86,38,1,1,slow,21.22,3.14,45.9,26.8,1,13.84,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_1_slow.json
+(33340) 1998 VG44,46,1,4,slow,21.22,4.08,29.73,27.2,1,18.71,1,numbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+(728767) 2010 RF64,30,1,2,slow,21.22,3.93,36.73,27.5,1,16.83,1,numbered minor planet,not in the files,survey-h:results/part-a/s0030_1_2_slow.json
+(495603) 2015 AM281,21,1,1,slow,21.23,3.44,43.38,27.5,1,25.92,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_1_slow.json
+2010 FX86,11,1,2,slow,21.23,3.14,46.02,27.2,1,16.85,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0011_1_2_slow.json
+(600217) 2011 QY100,5,1,2,slow,21.25,6.4,19.76,26.5,1,24.54,1,numbered minor planet,not in the files,survey-m:results/part-b/s0005_1_2_slow.json
+(493480) 2014 YZ49,23,1,3,slow,21.27,3.78,39.51,27.0,1,10.11,1,numbered minor planet,not in the files,survey-b:results/part-b/s0023_1_3_slow.json
+(15874) 1996 TL66,32,1,3,slow,21.28,3.83,38.32,26.2,1,19.42,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+(671087) 2014 FY71,37,1,4,slow,21.32,3.66,39.6,25.5,1,20.27,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+(470443) 2007 XV50,19,1,3,slow,21.35,3.25,46.91,25.2,1,13.95,1,numbered minor planet,not in the files,survey-j:results/part-a/s0019_1_3_slow.json
+(523629) 2008 SP266,3,1,3,slow,21.36,4.05,36.06,27.5,1,21.83,1,numbered minor planet,not in the files,survey-c:results/part-c/s0003_1_3_slow.json
+(671593) 2014 NT86,27,1,3,slow,21.36,4.09,34.36,22.2,1,13.06,1,numbered minor planet,not in the files,survey-j:results/part-a/s0027_1_3_slow.json
+2026 WM7,17,1,4,slow,21.38,5.55,25.34,25.2,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0017_1_4_slow.json
+2026 FZ36,23,1,1,slow,21.38,5.09,27.92,27.0,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0023_1_1_slow.json
+(545293) 2011 FX62,38,1,4,slow,21.38,5.14,26.07,26.8,1,24.12,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+(82155) 2001 FZ173,11,1,4,slow,21.38,4.11,33.22,27.2,1,16.16,1,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+(523640) 2010 RO64,3,1,3,slow,21.39,3.65,41.19,27.5,1,19.11,1,numbered minor planet,not in the files,survey-c:results/part-c/s0003_1_3_slow.json
+(523757) 2014 WH509,21,1,3,slow,21.39,3.55,42.71,27.5,1,14.17,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3_slow.json
+(523640) 2010 RO64,30,1,3,slow,21.39,3.66,41.23,27.5,1,12.93,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_3_slow.json
+(523639) 2010 RE64,30,1,4,slow,21.4,3.01,51.09,27.5,1,15.71,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4_slow.json
+(341520) Mors-Somnus,31,1,3,slow,21.41,5.11,28.92,25.5,1,12.65,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(836927) 2012 VR128,17,1,4,slow,21.42,3.29,47.09,25.2,0,6.59,0,numbered minor planet,not in the files,survey-b:results/part-b/s0017_1_4_slow.json
+(523750) 2014 US224,18,1,3,slow,21.43,3.26,45.98,24.5,0,6.23,0,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3_slow.json
+(82155) 2001 FZ173,38,1,4,slow,21.44,4.06,33.64,26.8,1,17.53,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+2013 JW63,39,1,4,slow,21.45,3.43,43.99,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4_slow.json
+(523681) 2014 BV64,35,1,3,slow,21.45,3.16,47.15,25.2,1,18.26,1,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_3_slow.json
+(523639) 2010 RE64,3,1,4,slow,21.46,2.94,51.86,27.5,1,12.14,1,numbered minor planet,not in the files,survey-b:results/part-b/s0003_1_4_slow.json
+2013 JW63,12,1,4,slow,21.46,3.34,44.18,28.0,0,6.82,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+(523681) 2014 BV64,8,1,3,slow,21.48,3.21,47.41,24.8,1,14.28,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_3_slow.json
+(523706) 2014 HF200,39,1,4,slow,21.48,4.06,36.64,21.2,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4_slow.json
+2002 GN32,12,1,4,slow,21.49,4.29,33.01,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+2010 PU75,28,1,4,slow,21.5,3.74,36.35,25.5,1,11.75,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0028_1_4_slow.json
+(523780) 2015 AN281,22,1,4,slow,21.52,3.46,43.12,27.2,1,13.86,1,numbered minor planet,not in the files,lead:results/part-a/s0022_1_4_slow.json
+2002 GN32,39,1,4,slow,21.52,4.27,33.23,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4_slow.json
+(523706) 2014 HF200,12,1,4,slow,21.52,3.91,37.01,28.0,1,8.44,1,numbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+(834635) 2010 RN64,30,1,3,slow,21.53,3.61,40.62,27.5,1,9.46,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_3_slow.json
+(748122) 2013 FN28,37,1,3,slow,21.53,6.34,20.6,25.5,1,14.7,1,numbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+2025 MO395,13,1,4,slow,21.54,3.87,36.48,28.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0013_1_4_slow.json
+(834635) 2010 RN64,3,1,3,slow,21.55,3.59,40.78,27.5,1,13.17,1,numbered minor planet,not in the files,survey-c:results/part-c/s0003_1_3_slow.json
+(547893) 2010 WN75,33,1,1,slow,21.55,4.16,37.31,26.0,1,16.47,1,numbered minor planet,not in the files,survey-e:results/part-c/s0033_1_1_slow.json
+(523758) 2014 WJ509,21,1,3,slow,21.56,3.78,39.57,27.5,1,13.62,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3_slow.json
+(523774) 2014 XV40,48,1,2,slow,21.56,4.27,35.64,28.2,1,14.75,1,numbered minor planet,not in the files,survey-c:results/part-c/s0048_1_2_slow.json
+(547893) 2010 WN75,6,1,1,slow,21.56,4.04,37.4,22.0,1,15.34,1,numbered minor planet,not in the files,survey-e:results/part-c/s0006_1_1_slow.json
+(612688) 2003 UT292,33,1,4,slow,21.57,5.07,27.86,26.0,1,10.19,1,numbered minor planet,not in the files,survey-d:results/part-d/s0033_1_4_slow.json
+(523771) 2014 XP40,36,1,4,slow,21.58,4.67,28.3,25.2,1,15.35,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+(523774) 2014 XV40,21,1,2,slow,21.58,4.13,35.91,27.5,1,15.86,1,numbered minor planet,not in the files,survey-h:results/part-a/s0021_1_2_slow.json
+(523617) 2007 PS45,3,1,4,slow,21.59,3.53,40.43,27.5,1,15.53,1,numbered minor planet,not in the files,survey-b:results/part-b/s0003_1_4_slow.json
+(19308) 1996 TO66,17,1,3,slow,21.59,3.18,47.49,25.2,0,7.07,0,numbered minor planet,not in the files,survey-b:results/part-b/s0017_1_3_slow.json
+(612688) 2003 UT292,6,1,4,slow,21.59,5.01,28.03,22.0,1,12.27,1,numbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4_slow.json
+(471149) 2010 FB49,23,1,4,slow,21.6,5.91,26.21,27.0,1,12.37,1,numbered minor planet,not in the files,lead:results/part-a/s0023_1_4_slow.json
+(469421) 2001 XD255,21,1,3,slow,21.61,3.93,38.56,27.5,1,10.9,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3_slow.json
+2026 GS28,39,1,2,slow,21.61,4.49,31.77,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_2_slow.json
+(523601) 2003 UY413,17,1,4,slow,21.62,3.5,41.9,25.2,1,8.17,1,numbered minor planet,not in the files,survey-b:results/part-b/s0017_1_4_slow.json
+(523617) 2007 PS45,30,1,4,slow,21.62,3.51,40.71,27.5,1,17.0,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4_slow.json
+2026 BS14,9,1,1,slow,21.62,3.31,50.2,25.2,1,9.22,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0009_1_1_slow.json
+2026 BS14,35,1,2,slow,21.62,3.23,50.26,25.2,1,8.81,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0035_1_2_slow.json
+(523771) 2014 XP40,9,1,4,slow,21.64,4.63,28.74,25.2,1,12.26,1,numbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+(553893) 2012 BW154,22,1,3,slow,21.64,3.63,40.54,27.2,1,8.86,1,numbered minor planet,not in the files,survey-c:results/part-c/s0022_1_3_slow.json
+2026 GZ20,7,1,3,slow,21.65,5.12,28.67,24.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3_slow.json
+2026 GS28,12,1,2,slow,21.65,4.51,31.98,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2_slow.json
+2026 ES136,34,1,3,slow,21.66,3.76,38.42,25.5,1,12.69,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+2026 ES136,7,1,3,slow,21.66,3.8,38.42,24.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3_slow.json
+2026 AW33,7,1,2,slow,21.66,4.17,33.96,24.5,1,11.57,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_2_slow.json
+(686073) 2010 PT66,2,1,3,slow,21.67,3.69,38.26,27.5,1,15.9,1,numbered minor planet,not in the files,survey-b:results/part-b/s0002_1_3_slow.json
+(471288) 2011 GM27,10,1,4,slow,21.67,3.41,43.64,26.2,1,10.78,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2026 AW33,34,1,2,slow,21.67,4.1,34.1,25.5,1,13.16,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_2_slow.json
+(523693) 2014 FT71,37,1,4,slow,21.67,3.15,47.35,25.5,1,15.89,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+(559181) 2015 BX518,36,1,4,slow,21.68,3.57,41.38,25.2,1,16.16,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+(471288) 2011 GM27,37,1,4,slow,21.68,3.52,43.69,25.5,1,8.63,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+(523645) 2010 VK201,5,1,1,slow,21.68,3.28,48.01,26.5,1,14.44,1,numbered minor planet,not in the files,survey-e:results/part-c/s0005_1_1_slow.json
+(599752) 2010 VQ11,32,1,3,slow,21.68,3.74,40.8,26.2,1,14.14,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+(545361) 2011 GZ61,37,1,3,slow,21.68,3.91,38.59,25.5,1,10.57,1,numbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+(386723) 2009 YE7,32,1,1,slow,21.68,3.05,50.67,26.2,1,10.46,1,numbered minor planet,not in the files,survey-n:results/part-b/s0032_1_1_slow.json
+(523645) 2010 VK201,32,1,1,slow,21.68,3.37,48.03,26.2,0,7.36,0,numbered minor planet,not in the files,survey-n:results/part-b/s0032_1_1_slow.json
+(523767) 2014 WH510,8,1,4,slow,21.69,4.17,33.41,24.8,1,13.95,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4_slow.json
+(504555) 2008 SO266,4,1,4,slow,21.69,4.24,33.63,26.0,1,17.2,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_4_slow.json
+(469372) 2001 QF298,3,1,4,slow,21.7,3.47,43.48,27.5,0,7.41,0,numbered minor planet,not in the files,survey-b:results/part-b/s0003_1_4_slow.json
+(690456) 2014 GK65,37,1,3,slow,21.7,4.49,30.54,25.5,1,14.94,1,numbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+2025 NU191,27,1,4,slow,21.7,4.81,30.39,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+(559181) 2015 BX518,9,1,3,slow,21.71,3.54,41.72,25.3,1,14.28,1,numbered minor planet,not in the files,survey-b:results/part-b/s0009_1_3_slow.json
+(469372) 2001 QF298,30,1,4,slow,21.71,3.46,43.55,27.5,1,9.7,1,numbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4_slow.json
+2024 GF30,9,1,1,slow,21.72,4.17,35.35,25.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0009_1_1_slow.json
+(834655) 2010 RD188,30,1,2,slow,21.72,3.73,38.81,27.5,1,13.91,1,numbered minor planet,not in the files,survey-h:results/part-a/s0030_1_2_slow.json
+(834655) 2010 RD188,3,1,2,slow,21.73,3.72,38.9,27.5,1,14.01,1,numbered minor planet,not in the files,survey-b:results/part-b/s0003_1_2_slow.json
+2026 GZ20,34,1,3,slow,21.73,4.95,29.17,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+(686073) 2010 PT66,29,1,3,slow,21.73,3.67,38.78,26.2,1,10.83,1,numbered minor planet,not in the files,survey-h:results/part-a/s0029_1_3_slow.json
+(690456) 2014 GK65,10,1,3,slow,21.74,4.47,30.82,26.2,1,11.0,1,numbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3_slow.json
+(504555) 2008 SO266,31,1,4,slow,21.75,4.2,34.1,25.5,1,17.04,1,numbered minor planet,not in the files,survey-b:results/part-b/s0031_1_4_slow.json
+(523767) 2014 WH510,35,1,4,slow,21.75,4.16,33.79,25.2,1,12.31,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_4_slow.json
+2024 GF30,36,1,1,slow,21.75,4.18,35.51,25.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0036_1_1_slow.json
+2025 MY349,11,1,3,slow,21.75,4.12,34.69,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3_slow.json
+(523778) 2014 YK50,23,1,4,slow,21.76,3.69,39.03,27.0,0,,0,numbered minor planet,not in the files,lead:results/part-a/s0023_1_4_slow.json
+2014 FA70,36,1,1,slow,21.77,3.91,37.11,25.2,1,8.9,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0036_1_1_slow.json
+2025 NU191,13,1,3,slow,21.77,4.45,30.91,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+(692479) 2014 WY535,34,1,2,slow,21.78,4.04,35.77,25.5,1,15.51,1,numbered minor planet,not in the files,survey-c:results/part-c/s0034_1_2_slow.json
+(160427) 2005 RL43,5,1,4,slow,21.8,5.89,24.39,26.5,1,18.36,1,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4_slow.json
+2017 OG69,4,1,2,slow,21.8,3.99,37.77,26.0,1,9.71,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0004_1_2_slow.json
+(692479) 2014 WY535,7,1,2,slow,21.8,4.13,35.87,24.5,1,13.13,1,numbered minor planet,not in the files,survey-e:results/part-c/s0007_1_2_slow.json
+(523765) 2014 WD510,20,1,4,slow,21.8,3.79,38.85,26.5,1,12.07,1,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_4_slow.json
+2026 DF65,23,1,4,slow,21.81,3.52,39.92,27.0,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0023_1_4_slow.json
+2026 HU18,13,1,1,slow,21.82,3.61,38.85,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_1_slow.json
+(160427) 2005 RL43,32,1,4,slow,21.82,5.85,24.5,26.2,1,14.44,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_4_slow.json
+2017 OG69,31,1,2,slow,21.82,3.97,37.87,25.5,1,9.66,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0031_1_2_slow.json
+2026 HA23,39,1,2,slow,21.83,3.4,42.93,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_2_slow.json
+(471150) 2010 FC49,10,1,4,slow,21.84,4.0,39.55,26.2,1,8.58,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+(523674) 2013 MA12,28,1,4,slow,21.84,3.45,42.45,25.5,0,7.23,0,numbered minor planet,not in the files,survey-c:results/part-c/s0028_1_4_slow.json
+(523674) 2013 MA12,1,1,4,slow,21.84,3.44,42.56,28.0,1,8.49,1,numbered minor planet,not in the files,survey-d:results/part-d/s0001_1_4_slow.json
+2026 JD12,10,1,3,slow,21.84,3.37,42.26,26.2,1,11.67,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3_slow.json
+(672947) 2014 YD50,34,1,3,slow,21.85,4.13,33.5,25.5,1,10.91,1,numbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+(672947) 2014 YD50,7,1,3,slow,21.85,4.18,33.52,24.5,1,11.39,1,numbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3_slow.json
+2026 HA23,12,1,2,slow,21.85,3.41,43.17,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2_slow.json
+(523652) 2011 LZ28,17,1,3,slow,21.86,4.6,29.81,25.2,1,9.27,1,numbered minor planet,not in the files,survey-b:results/part-b/s0017_1_3_slow.json
+2010 RN45,29,1,2,slow,21.86,3.84,39.99,26.2,1,13.46,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0029_1_2_slow.json
+2026 GV23,34,1,3,slow,21.86,3.36,44.3,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+2010 XT58,6,1,2,slow,21.86,4.73,31.58,22.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0006_1_2_slow.json
+(690420) 2014 FC72,23,1,4,slow,21.87,2.96,51.7,27.0,0,,0,numbered minor planet,not in the files,lead:results/part-a/s0023_1_4_slow.json
+2025 MY349,38,1,3,slow,21.87,3.99,35.64,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3_slow.json
+(145474) 2005 SA278,31,1,3,slow,21.87,3.93,35.9,25.5,1,11.11,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(729174) 2011 BR163,21,1,4,slow,21.88,3.74,38.52,27.5,1,9.25,0,numbered minor planet,not in the files,survey-b:results/part-b/s0021_1_4_slow.json
+(559178) 2015 BM518,36,1,3,slow,21.88,4.18,35.04,25.2,1,10.23,1,numbered minor planet,not in the files,survey-b:results/part-b/s0036_1_3_slow.json
+2010 RN45,2,1,2,slow,21.88,3.81,40.2,27.5,1,12.35,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0002_1_2_slow.json
+(523618) 2007 RT15,4,1,3,slow,21.89,4.64,32.49,26.0,1,8.75,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+2018 RH138,20,1,2,slow,21.89,3.89,38.96,26.5,1,9.19,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0020_1_2_slow.json
+2010 XT58,33,1,2,slow,21.9,4.58,31.96,26.0,1,10.38,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0033_1_2_slow.json
+(523699) 2014 GH54,38,1,4,slow,21.9,3.84,37.16,26.8,1,11.17,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+(26308) 1998 SM165,4,1,3,slow,21.91,3.66,40.98,26.0,1,11.24,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+(612911) 2004 XR190,32,1,3,slow,21.91,2.95,57.02,26.2,1,9.66,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+(559178) 2015 BM518,9,1,3,slow,21.92,4.24,35.3,25.3,1,11.85,1,numbered minor planet,not in the files,survey-b:results/part-b/s0009_1_3_slow.json
+(469306) 1999 CD158,21,1,4,slow,21.92,3.34,46.38,27.5,1,10.18,1,numbered minor planet,not in the files,survey-b:results/part-b/s0021_1_4_slow.json
+(531017) 2012 BA155,35,1,3,slow,21.92,3.74,38.44,25.2,1,10.68,1,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_3_slow.json
+2011 HO60,12,1,1,slow,21.92,3.75,36.8,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_1_slow.json
+2018 SD29,6,1,3,slow,21.93,2.82,57.89,22.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0006_1_3_slow.json
+(15820) 1994 TB,18,1,4,slow,21.93,5.2,26.97,24.5,0,5.95,0,numbered minor planet,not in the files,survey-d:results/part-d/s0018_1_4_slow.json
+(145474) 2005 SA278,4,1,3,slow,21.94,3.87,36.59,26.0,1,12.62,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+2018 SD29,33,1,3,slow,21.94,2.74,57.91,26.0,0,7.42,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0033_1_3_slow.json
+(523618) 2007 RT15,31,1,3,slow,21.94,4.63,32.87,25.5,1,9.03,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(523723) 2014 MY69,2,1,4,slow,21.95,3.58,41.87,27.5,1,7.72,1,numbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+(523763) 2014 WZ509,8,1,4,slow,21.95,3.4,43.95,24.8,1,10.62,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4_slow.json
+(523763) 2014 WZ509,35,1,4,slow,21.95,3.47,43.91,25.2,0,,0,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_4_slow.json
+(523723) 2014 MY69,29,1,4,slow,21.95,3.61,41.95,26.2,0,6.79,0,numbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4_slow.json
+(523751) 2014 UU224,32,1,3,slow,21.95,4.61,30.63,26.2,1,11.47,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+(523751) 2014 UU224,5,1,3,slow,21.95,4.61,30.62,26.5,1,16.55,1,numbered minor planet,not in the files,survey-h:results/part-a/s0005_1_3_slow.json
+2011 HO60,39,1,1,slow,21.95,3.77,36.98,28.0,0,7.31,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_1_slow.json
+(646188) 2008 AQ118,8,1,4,slow,21.96,3.93,38.94,24.8,1,7.65,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4_slow.json
+(646188) 2008 AQ118,35,1,4,slow,21.96,3.92,38.93,25.2,1,10.11,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_4_slow.json
+(472262) 2014 QN441,4,1,2,slow,21.96,4.19,33.31,26.0,1,13.47,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_2_slow.json
+(483002) 2014 QS441,31,1,1,slow,21.96,3.44,44.44,25.5,1,9.81,1,numbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1_slow.json
+2025 MR351,27,1,3,slow,21.96,4.24,33.73,24.5,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0027_1_3_slow.json
+(483002) 2014 QS441,4,1,1,slow,21.97,3.39,44.56,26.0,1,8.21,1,numbered minor planet,not in the files,survey-b:results/part-b/s0004_1_1_slow.json
+(666226) 2010 AV153,8,1,4,slow,21.97,4.95,29.6,24.8,1,8.78,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4_slow.json
+(669235) 2012 TC324,31,1,4,slow,21.97,4.21,34.02,25.5,1,11.69,1,numbered minor planet,not in the files,survey-b:results/part-b/s0031_1_4_slow.json
+(669235) 2012 TC324,4,1,4,slow,21.97,4.2,33.96,26.0,1,10.3,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_4_slow.json
+(523787) 2015 DV224,10,1,4,slow,21.98,5.49,26.98,26.2,1,11.32,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+(523683) 2014 CP23,22,1,3,slow,21.98,3.9,38.14,27.2,0,,0,numbered minor planet,not in the files,survey-c:results/part-c/s0022_1_3_slow.json
+(685799) 2009 YR26,46,1,4,slow,21.98,3.15,40.24,27.2,1,10.38,1,numbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+(543376) 2014 BE70,35,1,2,slow,21.98,3.57,39.34,25.2,1,9.11,1,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_2_slow.json
+(472262) 2014 QN441,31,1,2,slow,21.98,4.19,33.45,25.5,1,14.04,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_2_slow.json
+(531017) 2012 BA155,8,1,3,slow,21.99,3.78,38.99,24.8,0,,0,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_3_slow.json
+(523726) 2014 MJ70,29,1,4,slow,21.99,3.63,38.02,26.2,0,6.18,0,numbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4_slow.json
+(26308) 1998 SM165,31,1,3,slow,21.99,3.59,41.72,25.5,1,13.9,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(543376) 2014 BE70,8,1,2,slow,22.0,3.62,39.54,24.8,1,10.65,1,numbered minor planet,not in the files,survey-e:results/part-c/s0008_1_2_slow.json
+2012 VB116,33,1,1,slow,22.0,3.27,47.52,26.0,1,10.39,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0033_1_1_slow.json
+2018 PO175,19,1,3,slow,22.0,3.66,40.35,25.2,1,10.68,1,unnumbered minor planet,not in the files,survey-j:results/part-a/s0019_1_3_slow.json
+(666226) 2010 AV153,35,1,4,slow,22.01,4.99,29.77,25.2,1,8.56,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_4_slow.json
+(670857) 2014 BD70,34,1,3,slow,22.01,3.34,45.93,25.5,1,12.26,1,numbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+(523766) 2014 WF510,5,1,1,slow,22.01,4.55,31.38,26.5,1,16.63,1,numbered minor planet,not in the files,survey-e:results/part-c/s0005_1_1_slow.json
+(523726) 2014 MJ70,2,1,4,slow,22.02,3.64,38.28,27.5,1,10.94,1,numbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+(547375) 2010 PC88,4,1,1,slow,22.02,5.42,26.42,26.0,1,12.3,1,numbered minor planet,not in the files,survey-b:results/part-b/s0004_1_1_slow.json
+2012 VB116,6,1,1,slow,22.02,3.16,47.81,22.0,1,8.91,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0006_1_1_slow.json
+2026 EK122,7,1,2,slow,22.02,4.2,35.44,24.5,1,8.15,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_2_slow.json
+(670857) 2014 BD70,7,1,3,slow,22.03,3.47,46.06,24.5,1,8.67,1,numbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3_slow.json
+2015 GZ89,37,1,3,slow,22.04,5.34,25.79,25.5,1,10.16,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+(547375) 2010 PC88,31,1,1,slow,22.04,5.39,26.53,25.5,1,13.55,1,numbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1_slow.json
+2026 EK122,34,1,2,slow,22.05,4.09,35.65,25.5,0,6.09,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_2_slow.json
+2021 CJ46,46,1,4,slow,22.05,2.89,43.88,27.2,1,8.26,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+(523766) 2014 WF510,32,1,1,slow,22.05,4.53,31.63,26.2,1,12.81,1,numbered minor planet,not in the files,survey-n:results/part-b/s0032_1_1_slow.json
+(529780) 2010 MQ116,17,1,4,slow,22.06,3.24,46.95,25.2,0,,0,numbered minor planet,not in the files,survey-b:results/part-b/s0017_1_4_slow.json
+(523725) 2014 MC70,28,1,3,slow,22.06,3.63,39.59,25.5,0,,0,numbered minor planet,not in the files,survey-b:results/part-b/s0028_1_3_slow.json
+2021 CK46,46,1,4,slow,22.06,2.85,42.05,27.2,1,9.91,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+(523725) 2014 MC70,1,1,3,slow,22.06,3.64,39.53,28.0,0,7.23,0,numbered minor planet,not in the files,survey-e:results/part-c/s0001_1_3_slow.json
+2025 MY348,13,1,3,slow,22.06,3.88,36.09,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+(523760) 2014 WQ509,20,1,4,slow,22.06,3.5,43.4,26.5,1,7.93,1,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_4_slow.json
+(530955) 2011 YN79,21,1,4,slow,22.07,3.62,39.41,20.0,1,10.35,1,numbered minor planet,not in the files,survey-b:results/part-b/s0021_1_4_slow.json
+(437360) 2013 TV158,4,1,2,slow,22.07,3.83,36.6,26.0,1,12.17,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_2_slow.json
+(530955) 2011 YN79,48,1,2,slow,22.07,3.62,39.39,28.2,1,12.53,1,numbered minor planet,not in the files,survey-c:results/part-c/s0048_1_2_slow.json
+(437360) 2013 TV158,31,1,2,slow,22.07,3.85,36.5,25.5,1,11.41,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_2_slow.json
+(548141) 2010 CD270,22,1,4,slow,22.08,5.75,25.2,27.2,0,6.3,0,numbered minor planet,not in the files,lead:results/part-a/s0022_1_4_slow.json
+2026 FM34,10,1,4,slow,22.08,4.22,33.71,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2026 GV20,34,1,3,slow,22.08,4.01,36.79,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+(612208) 2000 YH2,33,1,3,slow,22.08,5.3,27.8,25.0,1,7.78,1,numbered minor planet,not in the files,survey-d:results/part-d/s0033_1_3_slow.json
+(523965) 1998 XY95,20,1,4,slow,22.08,3.95,38.13,26.5,1,10.01,1,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_4_slow.json
+2025 MY348,27,1,4,slow,22.08,4.01,36.15,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+(558095) 2014 WA536,35,1,1,slow,22.09,4.52,31.16,25.2,1,10.06,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_1_slow.json
+2021 CK46,7,1,4,slow,22.09,3.6,43.07,24.5,1,7.79,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_4_slow.json
+2026 EN130,34,1,2,slow,22.1,3.94,36.89,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_2_slow.json
+2026 GV20,7,1,3,slow,22.1,4.03,36.97,24.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3_slow.json
+(523748) 2014 UP224,32,1,2,slow,22.1,3.63,40.6,26.2,1,12.18,1,numbered minor planet,not in the files,survey-d:results/part-d/s0032_1_2_slow.json
+(523764) 2014 WC510,33,1,1,slow,22.1,4.67,30.2,26.0,1,9.38,1,numbered minor planet,not in the files,survey-e:results/part-c/s0033_1_1_slow.json
+(535992) 2015 BF519,36,1,4,slow,22.11,5.16,27.22,25.2,1,9.68,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+2018 VL208,46,1,4,slow,22.11,3.65,35.07,27.2,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+2012 UE185,7,1,2,slow,22.11,4.02,36.71,24.5,1,10.6,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_2_slow.json
+2026 EN130,7,1,2,slow,22.12,3.99,37.03,24.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_2_slow.json
+2026 EC176,7,1,2,slow,22.12,5.68,24.85,24.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0007_1_2_slow.json
+(578834) 2014 GF54,11,1,3,slow,22.12,4.3,32.47,27.2,0,7.4,0,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3_slow.json
+2015 GZ89,10,1,3,slow,22.12,5.25,26.25,26.2,1,7.53,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3_slow.json
+2014 SP373,31,1,1,slow,22.12,4.49,32.54,25.5,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1_slow.json
+(883538) 2016 SE56,4,1,4,slow,22.13,4.51,31.05,26.0,1,8.93,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_4_slow.json
+2012 UE185,34,1,2,slow,22.13,3.94,36.91,25.5,1,12.24,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_2_slow.json
+2026 FM34,37,1,4,slow,22.13,4.23,34.01,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2014 WW509,6,1,4,slow,22.13,3.33,47.78,22.0,0,7.35,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4_slow.json
+2026 HB19,12,1,2,slow,22.13,3.54,42.13,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2_slow.json
+2026 GS23,38,1,4,slow,22.13,3.48,41.6,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+2026 HB19,39,1,2,slow,22.13,3.49,42.13,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_2_slow.json
+(558095) 2014 WA536,8,1,1,slow,22.13,4.46,31.5,24.8,0,6.25,0,numbered minor planet,not in the files,survey-m:results/part-b/s0008_1_1_slow.json
+(528381) 2008 ST291,17,1,3,slow,22.14,2.51,61.44,25.2,0,6.37,0,numbered minor planet,not in the files,survey-b:results/part-b/s0017_1_3_slow.json
+2010 RM45,29,1,2,slow,22.14,3.49,40.34,26.2,1,9.05,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0029_1_2_slow.json
+2014 XW40,36,1,4,slow,22.14,3.85,38.8,25.2,1,9.01,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+2026 HP17,37,1,4,slow,22.14,3.85,36.66,25.5,1,9.96,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2018 WA21,33,1,3,slow,22.14,5.5,27.35,26.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0033_1_3_slow.json
+(523764) 2014 WC510,6,1,1,slow,22.14,4.62,30.45,22.0,1,8.06,1,numbered minor planet,not in the files,survey-e:results/part-c/s0006_1_1_slow.json
+(523761) 2014 WU509,33,1,1,slow,22.14,3.77,40.63,26.0,1,10.11,1,numbered minor planet,not in the files,survey-e:results/part-c/s0033_1_1_slow.json
+(883538) 2016 SE56,31,1,1,slow,22.14,4.5,31.08,25.5,1,10.55,1,numbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1_slow.json
+(119878) 2002 CY224,35,1,3,slow,22.14,3.89,39.68,25.2,1,8.57,1,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_3_slow.json
+2025 NY189,27,1,4,slow,22.14,4.98,29.42,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+(532037) Chiminigagua,9,1,4,slow,22.15,2.01,79.97,25.2,1,8.85,1,numbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+(535992) 2015 BF519,9,1,4,slow,22.15,5.1,27.55,25.2,1,10.37,1,numbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+2026 EK137,34,1,3,slow,22.15,3.04,52.29,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+(613469) 2006 QJ181,33,1,4,slow,22.15,4.58,32.03,26.0,0,6.56,0,numbered minor planet,not in the files,survey-d:results/part-d/s0033_1_4_slow.json
+(523761) 2014 WU509,6,1,1,slow,22.15,3.65,40.77,22.0,1,9.79,1,numbered minor planet,not in the files,survey-e:results/part-c/s0006_1_1_slow.json
+(523742) 2014 TZ85,20,1,4,slow,22.15,3.0,54.12,26.5,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0020_1_4_slow.json
+2025 NH587,27,1,4,slow,22.15,4.69,30.14,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+2025 NY189,13,1,3,slow,22.16,5.1,29.42,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+2010 RM45,2,1,2,slow,22.16,3.47,40.51,27.5,1,13.81,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0002_1_2_slow.json
+2025 MT394,27,1,4,slow,22.16,4.53,31.62,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+2025 NA550,1,1,4,slow,22.17,3.57,39.77,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0001_1_4_slow.json
+2025 MT394,13,1,3,slow,22.17,4.39,31.77,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+2026 HP17,10,1,3,slow,22.17,3.84,36.94,26.2,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3_slow.json
+(666802) 2010 UU110,21,1,1,slow,22.18,6.24,23.27,27.5,1,9.23,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_1_slow.json
+(613469) 2006 QJ181,6,1,4,slow,22.18,4.52,32.32,22.0,0,,0,numbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4_slow.json
+(857176) 2012 EE18,11,1,4,slow,22.18,3.89,38.29,27.2,0,4.11,0,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+2025 NH587,13,1,3,slow,22.18,4.79,30.32,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+2013 LY35,12,1,4,slow,22.18,3.52,41.4,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+2026 GR20,36,1,2,slow,22.18,5.22,27.17,25.2,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0036_1_2_slow.json
+2014 XW40,9,1,4,slow,22.19,3.71,39.3,25.2,1,11.25,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+2025 NA550,28,1,4,slow,22.19,3.59,39.95,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0028_1_4_slow.json
+2018 WA21,46,1,4,slow,22.19,4.5,27.23,27.2,0,6.49,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+2026 GA21,10,1,2,slow,22.19,4.79,29.33,26.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0010_1_2_slow.json
+(666902) 2010 VX224,32,1,4,slow,22.19,3.88,38.14,26.2,1,9.04,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_4_slow.json
+2026 GR22,10,1,3,slow,22.19,3.78,38.84,26.2,0,6.89,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3_slow.json
+2014 LT28,27,1,3,slow,22.19,3.52,41.91,24.5,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0027_1_3_slow.json
+(685903) 2010 DF106,22,1,4,slow,22.2,5.56,26.11,27.2,1,9.14,1,numbered minor planet,not in the files,lead:results/part-a/s0022_1_4_slow.json
+(535021) 2014 WL509,35,1,4,slow,22.2,3.86,40.82,25.2,1,7.93,1,numbered minor planet,not in the files,survey-b:results/part-b/s0035_1_4_slow.json
+2015 BL518,10,1,4,slow,22.2,4.1,33.85,26.2,1,9.84,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2015 BL518,37,1,4,slow,22.2,4.1,33.89,25.5,1,11.08,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+(863637) 2014 UH192,18,1,4,slow,22.2,4.02,35.56,22.2,1,8.0,1,numbered minor planet,not in the files,survey-d:results/part-d/s0018_1_4_slow.json
+2014 WA556,30,1,2,slow,22.2,3.49,40.4,27.5,1,9.13,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0030_1_2_slow.json
+(530930) 2011 WG157,18,1,1,slow,22.2,4.79,30.71,24.5,0,,0,numbered minor planet,not in the files,survey-j:results/part-a/s0018_1_1_slow.json
+(613490) 2006 RJ103,31,1,3,slow,22.2,4.94,30.14,25.5,1,8.36,1,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+(525816) 2005 SF278,5,1,4,slow,22.21,4.27,35.59,26.5,1,9.87,1,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4_slow.json
+2014 SP373,4,1,1,slow,22.21,4.39,33.2,26.0,0,7.21,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0004_1_1_slow.json
+(613490) 2006 RJ103,4,1,3,slow,22.21,4.91,30.21,26.0,0,7.04,0,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+2015 BQ518,9,1,4,slow,22.21,3.53,42.59,25.2,1,9.12,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+2026 GQ28,12,1,2,slow,22.21,3.99,33.54,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2_slow.json
+(576256) 2012 JH67,11,1,3,slow,22.21,3.25,46.59,27.2,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3_slow.json
+(603108) 2014 WB509,18,1,3,slow,22.21,4.17,35.71,24.5,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3_slow.json
+2026 GR22,37,1,3,slow,22.21,3.72,39.02,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+(543733) 2014 OZ393,5,1,4,slow,22.22,3.98,38.09,26.5,0,,0,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4_slow.json
+(767254) 2014 SJ378,4,1,1,slow,22.22,5.81,23.99,26.0,1,9.69,1,numbered minor planet,not in the files,survey-b:results/part-b/s0004_1_1_slow.json
+(535021) 2014 WL509,8,1,4,slow,22.22,3.69,41.08,24.8,1,9.05,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4_slow.json
+2026 HM17,10,1,2,slow,22.22,4.0,35.13,26.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0010_1_2_slow.json
+2026 HM17,37,1,2,slow,22.22,3.94,35.17,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_2_slow.json
+2005 JK186,39,1,3,slow,22.22,4.17,36.1,22.2,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_3_slow.json
+2026 HL23,13,1,2,slow,22.22,3.84,38.08,28.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0013_1_2_slow.json
+2014 WA556,3,1,2,slow,22.23,3.47,40.61,27.5,0,6.58,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0003_1_2_slow.json
+(534073) 2014 QL441,4,1,4,slow,22.23,3.89,36.92,26.0,1,9.77,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_4_slow.json
+(560552) 2015 GO50,10,1,4,slow,22.23,3.7,38.77,26.2,1,7.92,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2026 GE24,10,1,3,slow,22.23,4.02,35.82,26.2,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_3_slow.json
+2026 HL23,27,1,1,slow,22.23,3.75,38.16,24.5,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0027_1_1_slow.json
+2025 MO399,27,1,4,slow,22.23,3.28,45.29,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+(666902) 2010 VX224,5,1,4,slow,22.24,3.81,38.55,26.5,1,10.57,1,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4_slow.json
+2015 BH518,9,1,3,slow,22.24,5.51,25.44,25.2,1,8.0,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0009_1_3_slow.json
+2011 BN170,21,1,3,slow,22.24,4.05,35.58,27.5,1,7.72,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3_slow.json
+(543733) 2014 OZ393,32,1,4,slow,22.24,4.02,38.24,26.2,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_4_slow.json
+2026 GF23,37,1,3,slow,22.24,3.62,39.34,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+(535027) 2014 WY509,35,1,3,slow,22.24,3.5,43.41,25.2,1,8.76,1,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_3_slow.json
+(469333) 2000 PE30,2,1,4,slow,22.25,3.67,40.8,27.5,0,6.59,0,numbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+2015 BH518,36,1,3,slow,22.25,5.47,25.51,25.2,1,8.11,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0036_1_3_slow.json
+2014 HO211,23,1,1,slow,22.25,4.06,38.29,27.0,0,6.31,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0023_1_1_slow.json
+2026 EC176,34,1,2,slow,22.25,5.52,25.66,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_2_slow.json
+(535994) 2015 BH519,37,1,4,slow,22.25,3.81,39.32,25.5,1,8.68,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2014 WR510,6,1,3,slow,22.25,4.86,29.47,22.0,0,6.46,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0006_1_3_slow.json
+(576256) 2012 JH67,38,1,3,slow,22.25,3.16,47.09,26.8,0,,0,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3_slow.json
+2026 GE24,37,1,3,slow,22.25,3.95,36.0,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+(534073) 2014 QL441,31,1,4,slow,22.26,3.89,37.16,25.5,0,,0,numbered minor planet,not in the files,survey-b:results/part-b/s0031_1_4_slow.json
+(523755) 2014 WZ508,36,1,4,slow,22.26,5.18,27.25,25.2,1,7.93,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+(560552) 2015 GO50,37,1,4,slow,22.26,3.75,38.92,25.5,0,7.09,0,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2026 GH24,38,1,4,slow,22.26,3.64,40.18,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+2026 HT19,38,1,4,slow,22.26,2.98,48.67,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+2026 GQ28,39,1,2,slow,22.26,3.95,33.9,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_2_slow.json
+2015 BY518,35,1,1,slow,22.27,3.84,37.83,25.2,1,11.56,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0035_1_1_slow.json
+(119068) 2001 KC77,13,1,4,slow,22.27,3.83,37.29,28.5,0,,0,numbered minor planet,not in the files,survey-d:results/part-d/s0013_1_4_slow.json
+2026 HT19,11,1,3,slow,22.27,2.97,48.75,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3_slow.json
+(763666) 2012 HX87,11,1,4,slow,22.27,3.74,36.42,27.2,1,9.08,1,numbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+2026 GH24,11,1,4,slow,22.27,3.61,40.29,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+2012 YF12,33,1,1,slow,22.27,3.67,41.38,26.0,1,7.72,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0033_1_1_slow.json
+2015 AB309,19,1,3,slow,22.27,4.82,30.57,25.2,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0019_1_3_slow.json
+2026 GR20,9,1,2,slow,22.27,5.18,27.76,25.3,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0009_1_2_slow.json
+(535027) 2014 WY509,8,1,3,slow,22.28,3.62,43.75,24.8,1,8.84,1,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_3_slow.json
+(472232) 2014 FW71,37,1,4,slow,22.28,3.45,42.57,25.5,1,8.33,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2002 GH166,38,1,3,slow,22.28,4.46,31.6,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3_slow.json
+2025 MD352,38,1,3,slow,22.28,5.12,26.74,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3_slow.json
+2015 HT198,11,1,4,slow,22.28,3.27,46.97,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+2015 HT198,37,1,3,slow,22.28,3.28,46.9,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+2010 HG109,12,1,4,slow,22.28,4.53,30.97,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+(535020) 2014 WG509,5,1,2,slow,22.28,3.38,43.88,26.5,1,12.91,1,numbered minor planet,not in the files,survey-m:results/part-b/s0005_1_2_slow.json
+2026 FY35,36,1,4,slow,22.29,2.98,49.85,25.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+2014 WR510,33,1,3,slow,22.29,4.79,29.73,26.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0033_1_3_slow.json
+2012 YF12,6,1,1,slow,22.29,3.6,41.65,22.0,1,10.55,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0006_1_1_slow.json
+2026 GA21,37,1,2,slow,22.29,4.66,30.01,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_2_slow.json
+(523622) 2007 TG422,5,1,3,slow,22.29,3.65,37.95,26.5,1,8.65,1,numbered minor planet,not in the files,survey-h:results/part-a/s0005_1_3_slow.json
+2000 FY53,12,1,4,slow,22.29,5.88,22.15,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0012_1_4_slow.json
+(661333) 2004 PY117,2,1,4,slow,22.3,4.32,32.52,27.5,1,8.83,1,numbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+(668506) 2012 AZ25,8,1,4,slow,22.3,3.18,47.98,24.8,0,7.19,0,numbered minor planet,not in the files,survey-b:results/part-b/s0008_1_4_slow.json
+2025 OT342,28,1,4,slow,22.3,3.24,45.53,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0028_1_4_slow.json
+(542889) 2013 MY11,29,1,4,slow,22.3,5.7,23.71,26.2,0,,0,numbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4_slow.json
+(456826) 2007 TH422,6,1,4,slow,22.3,5.32,29.4,22.0,0,,0,numbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4_slow.json
+2025 OT342,1,1,3,slow,22.3,3.22,45.45,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0001_1_3_slow.json
+2025 MD352,11,1,3,slow,22.3,5.12,26.89,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_3_slow.json
+2026 EL143,37,1,2,slow,22.3,4.17,35.16,25.5,0,6.37,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_2_slow.json
+2018 QJ38,18,1,2,slow,22.3,3.59,40.76,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0018_1_2_slow.json
+(564160) 2016 FR59,9,1,3,slow,22.31,4.08,36.7,25.3,0,,0,numbered minor planet,not in the files,survey-b:results/part-b/s0009_1_3_slow.json
+2026 FY35,9,1,3,slow,22.31,2.97,50.07,25.2,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0009_1_3_slow.json
+2013 FH28,36,1,3,slow,22.31,3.63,40.78,25.2,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0036_1_3_slow.json
+(558224) 2014 YC50,21,1,3,slow,22.31,3.84,37.78,27.5,1,8.02,1,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3_slow.json
+(469333) 2000 PE30,29,1,4,slow,22.31,3.63,41.34,26.2,0,,0,numbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4_slow.json
+2026 GZ23,34,1,3,slow,22.31,3.07,50.39,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+(535230) 2014 YH50,48,1,2,slow,22.31,3.79,39.97,28.2,1,9.82,1,numbered minor planet,not in the files,survey-c:results/part-c/s0048_1_2_slow.json
+2010 HG109,39,1,4,slow,22.31,4.48,31.16,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0039_1_4_slow.json
+2026 FN35,10,1,1,slow,22.31,3.28,42.93,26.2,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_1_slow.json
+2025 NM548,28,1,3,slow,22.32,3.72,37.58,25.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0028_1_3_slow.json
+(564160) 2016 FR59,36,1,3,slow,22.32,3.99,36.76,25.2,1,9.7,1,numbered minor planet,not in the files,survey-b:results/part-b/s0036_1_3_slow.json
+2026 FN35,37,1,1,slow,22.32,3.32,43.0,25.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0037_1_1_slow.json
+2026 GZ23,7,1,3,slow,22.32,3.18,50.39,24.5,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0007_1_3_slow.json
+2012 YG12,33,1,4,slow,22.32,4.56,33.73,26.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0033_1_4_slow.json
+2026 HS19,11,1,4,slow,22.32,3.13,46.11,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+2014 XY40,30,1,1,slow,22.32,2.82,53.36,27.5,0,5.59,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0030_1_1_slow.json
+2025 NG552,2,1,4,slow,22.33,3.8,37.97,27.5,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+(686081) 2010 QQ7,29,1,2,slow,22.33,3.2,43.15,24.5,1,9.41,1,numbered minor planet,not in the files,survey-b:results/part-b/s0029_1_2_slow.json
+2026 EK127,10,1,4,slow,22.33,4.21,36.97,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+(763666) 2012 HX87,38,1,4,slow,22.33,3.71,36.96,26.8,1,9.43,1,numbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+2021 DS15,46,1,4,slow,22.33,2.83,42.86,27.2,1,9.88,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+(487581) 2015 BE519,22,1,4,slow,22.34,3.27,47.29,27.2,0,,0,numbered minor planet,not in the files,lead:results/part-a/s0022_1_4_slow.json
+2013 FH28,9,1,3,slow,22.34,3.72,41.05,25.3,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0009_1_3_slow.json
+2026 EL143,10,1,2,slow,22.34,4.21,35.49,26.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0010_1_2_slow.json
+2025 ND190,27,1,3,slow,22.34,3.45,40.92,24.5,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0027_1_3_slow.json
+2014 WE510,5,1,3,slow,22.35,5.45,27.27,26.5,0,7.2,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0005_1_3_slow.json
+(592487) 2014 WF509,5,1,4,slow,22.36,3.51,43.02,26.5,1,9.31,1,numbered minor planet,not in the files,lead:results/part-a/s0005_1_4_slow.json
+(692887) 2015 BP518,23,1,4,slow,22.36,3.46,42.37,27.0,0,6.64,0,numbered minor planet,not in the files,lead:results/part-a/s0023_1_4_slow.json
+2014 TB86,3,1,3,slow,22.36,4.01,37.5,27.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0003_1_3_slow.json
+2026 DM93,9,1,4,slow,22.36,4.69,31.52,25.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+(535231) 2014 YJ50,21,1,3,slow,22.36,4.2,35.65,27.5,0,7.42,0,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3_slow.json
+2014 TB86,30,1,3,slow,22.36,4.05,37.51,27.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0030_1_3_slow.json
+2026 EK133,34,1,3,slow,22.36,3.76,41.75,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+(532027) 2013 EH154,37,1,4,slow,22.36,5.09,27.83,25.5,1,9.14,1,numbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2026 FL37,37,1,4,slow,22.36,3.68,37.26,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2014 FC71,38,1,4,slow,22.36,4.09,35.45,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+2025 NM548,1,1,3,slow,22.36,3.69,37.85,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0001_1_3_slow.json
+2025 NZ546,13,1,3,slow,22.36,4.54,30.83,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+2013 PX74,2,1,3,slow,22.37,3.31,45.63,27.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0002_1_3_slow.json
+2026 DW92,23,1,3,slow,22.37,4.19,36.3,27.0,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0023_1_3_slow.json
+2012 YG12,6,1,4,slow,22.37,4.39,34.11,22.0,0,7.07,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4_slow.json
+(669535) 2012 XR157,32,1,2,slow,22.37,3.78,40.24,26.2,0,,0,numbered minor planet,not in the files,survey-d:results/part-d/s0032_1_2_slow.json
+2026 EL145,38,1,4,slow,22.37,3.87,36.34,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+2026 HS19,38,1,4,slow,22.37,3.11,46.64,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_4_slow.json
+(523622) 2007 TG422,32,1,3,slow,22.37,3.61,38.7,26.2,1,7.9,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+2014 WE510,32,1,3,slow,22.37,5.5,27.47,26.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+(592487) 2014 WF509,32,1,4,slow,22.37,3.52,43.18,26.2,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_4_slow.json
+2013 PX74,29,1,3,slow,22.37,3.31,45.64,26.2,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0029_1_3_slow.json
+2014 UQ277,31,1,1,slow,22.37,4.47,31.18,25.5,1,7.72,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1_slow.json
+2014 UQ277,4,1,1,slow,22.38,4.45,31.28,26.0,1,9.65,1,unnumbered minor planet,not in the files,survey-b:results/part-b/s0004_1_1_slow.json
+2026 ER137,10,1,4,slow,22.38,3.82,36.98,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2026 ER137,37,1,4,slow,22.38,3.88,36.92,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+(656128) 2015 VZ184,18,1,3,slow,22.38,4.91,28.53,24.5,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3_slow.json
+2025 NB190,27,1,4,slow,22.38,4.17,33.84,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+2025 NZ546,27,1,4,slow,22.38,4.72,30.9,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+(669935) 2013 CZ242,22,1,2,slow,22.39,3.65,40.84,27.2,1,12.56,1,numbered minor planet,not in the files,survey-b:results/part-b/s0022_1_2_slow.json
+2026 EK124,10,1,4,slow,22.39,4.25,35.19,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2014 ME70,1,1,4,slow,22.39,3.88,37.13,28.0,1,9.05,1,unnumbered minor planet,not in the files,survey-d:results/part-d/s0001_1_4_slow.json
+2025 NA190,13,1,3,slow,22.39,4.45,31.34,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+2011 EZ90,22,1,1,slow,22.39,3.84,38.25,27.2,1,9.12,1,unnumbered minor planet,not in the files,survey-h:results/part-a/s0022_1_1_slow.json
+2010 EQ65,10,1,4,slow,22.4,3.66,38.57,26.2,1,8.38,1,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2026 EL145,11,1,4,slow,22.4,3.83,36.62,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+2025 NX189,13,1,3,slow,22.4,3.73,37.95,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+(534161) 2014 RQ63,32,1,3,slow,22.4,4.57,32.04,26.2,1,7.67,1,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+2013 EG191,37,1,3,slow,22.4,4.01,38.06,25.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0037_1_3_slow.json
+2025 NA190,27,1,4,slow,22.4,4.44,31.48,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+(535169) 2014 XX40,9,1,3,slow,22.41,4.3,32.25,25.2,0,,0,numbered minor planet,not in the files,survey-b:results/part-b/s0009_1_3_slow.json
+(767044) 2014 QW510,31,1,1,slow,22.41,4.47,30.78,25.5,0,7.22,0,numbered minor planet,not in the files,survey-h:results/part-a/s0031_1_1_slow.json
+(669535) 2012 XR157,5,1,2,slow,22.41,3.83,40.59,26.5,0,,0,numbered minor planet,not in the files,survey-m:results/part-b/s0005_1_2_slow.json
+2009 DJ143,23,1,4,slow,22.42,3.77,38.23,27.0,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0023_1_4_slow.json
+2022 QY7,3,1,4,slow,22.42,4.18,35.21,27.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0003_1_4_slow.json
+(525729) 2005 RQ43,4,1,3,slow,22.42,3.97,39.88,26.0,0,7.46,0,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+(532027) 2013 EH154,10,1,4,slow,22.42,5.02,28.24,26.2,1,7.6,1,numbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+(688708) 2012 WD37,21,1,3,slow,22.42,4.07,36.02,27.5,0,6.97,0,numbered minor planet,not in the files,survey-c:results/part-c/s0021_1_3_slow.json
+2025 NB190,13,1,3,slow,22.42,4.22,34.11,28.5,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0013_1_3_slow.json
+(535022) 2014 WN509,35,1,3,slow,22.42,3.76,41.27,25.2,0,,0,numbered minor planet,not in the files,survey-h:results/part-a/s0035_1_3_slow.json
+2006 UP321,17,1,4,slow,22.43,4.38,34.41,25.2,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0017_1_4_slow.json
+2025 NN548,28,1,3,slow,22.43,3.74,40.32,25.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0028_1_3_slow.json
+2026 FU34,37,1,1,slow,22.43,3.9,37.14,25.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0037_1_1_slow.json
+(674546) 2015 PF312,4,1,3,slow,22.43,3.52,41.32,26.0,1,7.66,1,numbered minor planet,not in the files,survey-c:results/part-c/s0004_1_3_slow.json
+2014 QC442,4,1,4,slow,22.43,3.68,42.36,26.0,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0004_1_4_slow.json
+2026 EP145,38,1,1,slow,22.43,4.4,32.52,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_1_slow.json
+2014 FC71,11,1,4,slow,22.43,3.99,36.04,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_4_slow.json
+(534161) 2014 RQ63,5,1,3,slow,22.43,4.54,32.19,26.5,0,,0,numbered minor planet,not in the files,survey-h:results/part-a/s0005_1_3_slow.json
+2026 FU34,10,1,1,slow,22.43,3.88,37.02,26.2,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_1_slow.json
+2021 QF98,27,1,3,slow,22.43,5.03,29.42,23.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0027_1_3_slow.json
+(674546) 2015 PF312,31,1,3,slow,22.43,3.51,41.27,25.5,0,,0,numbered minor planet,not in the files,survey-j:results/part-a/s0031_1_3_slow.json
+2007 TW431,17,1,4,slow,22.44,3.93,38.5,25.2,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0017_1_4_slow.json
+2022 QY7,30,1,4,slow,22.44,4.15,35.37,27.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0030_1_4_slow.json
+2014 SA365,32,1,2,slow,22.44,4.28,36.49,26.2,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0032_1_2_slow.json
+(612883) 2004 TF282,5,1,3,slow,22.44,3.7,41.11,26.5,0,7.46,0,numbered minor planet,not in the files,survey-h:results/part-a/s0005_1_3_slow.json
+2000 YQ142,19,1,3,slow,22.44,4.73,30.17,25.2,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0019_1_3_slow.json
+2026 GT22,39,1,2,slow,22.44,3.57,39.8,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_2_slow.json
+2025 NX189,27,1,4,slow,22.44,3.9,38.23,24.5,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0027_1_4_slow.json
+2026 EM122,10,1,4,slow,22.45,3.84,39.5,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2026 FL37,10,1,4,slow,22.45,3.6,38.02,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2025 NQ190,28,1,4,slow,22.45,3.46,41.91,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0028_1_4_slow.json
+2015 BG568,34,1,3,slow,22.45,4.01,37.42,25.5,0,7.48,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0034_1_3_slow.json
+2026 FA36,36,1,1,slow,22.45,3.58,41.12,25.2,0,7.01,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0036_1_1_slow.json
+2025 NQ190,1,1,4,slow,22.45,3.42,41.97,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0001_1_4_slow.json
+2026 GT22,12,1,2,slow,22.45,3.59,39.9,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2_slow.json
+2026 HB18,12,1,2,slow,22.45,3.82,37.78,28.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0012_1_2_slow.json
+2025 MK352,1,1,3,slow,22.45,3.48,42.37,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0001_1_3_slow.json
+2026 FA36,9,1,1,slow,22.45,3.54,41.11,25.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0009_1_1_slow.json
+2026 HB18,39,1,2,slow,22.45,3.76,37.75,28.0,0,,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0039_1_2_slow.json
+2014 UY224,32,1,1,slow,22.45,6.05,21.54,26.2,1,8.06,1,unnumbered minor planet,not in the files,survey-n:results/part-b/s0032_1_1_slow.json
+2014 NC66,2,1,4,slow,22.46,4.02,36.99,27.5,0,,0,unnumbered minor planet,not in the files,lead:results/part-a/s0002_1_4_slow.json
+2025 MK352,28,1,3,slow,22.46,3.45,42.48,25.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0028_1_3_slow.json
+(535993) 2015 BG519,9,1,4,slow,22.46,3.77,39.87,22.2,0,6.51,0,numbered minor planet,not in the files,survey-c:results/part-c/s0009_1_4_slow.json
+(535993) 2015 BG519,36,1,4,slow,22.46,3.78,39.83,25.2,1,7.71,1,numbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+2010 WM75,6,1,4,slow,22.46,3.43,43.63,22.0,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0006_1_4_slow.json
+2026 AS33,7,1,1,slow,22.46,5.7,25.27,24.5,0,6.61,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0007_1_1_slow.json
+2009 MG10,1,1,3,slow,22.46,3.96,34.86,28.0,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0001_1_3_slow.json
+2014 NC66,29,1,1,slow,22.47,4.02,37.04,26.2,0,7.2,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0029_1_1_slow.json
+2026 DO69,10,1,4,slow,22.47,3.55,40.94,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0010_1_4_slow.json
+2024 FX28,22,1,3,slow,22.47,3.41,45.49,27.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0022_1_3_slow.json
+2025 NG552,29,1,4,slow,22.47,3.71,39.24,26.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0029_1_4_slow.json
+2012 XW159,6,1,1,slow,22.47,4.54,31.7,22.0,1,9.02,1,unnumbered minor planet,not in the files,survey-e:results/part-c/s0006_1_1_slow.json
+(24952) 1997 QJ4,18,1,3,slow,22.47,4.73,31.08,24.5,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3_slow.json
+2015 BG568,8,1,1,slow,22.47,4.11,37.54,24.8,0,,0,unnumbered minor planet,not in the files,survey-m:results/part-b/s0008_1_1_slow.json
+(555757) 2014 DM143,23,1,4,slow,22.48,3.15,47.83,27.0,0,,0,numbered minor planet,not in the files,lead:results/part-a/s0023_1_4_slow.json
+2006 QW180,3,1,4,slow,22.48,4.66,31.23,27.5,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0003_1_4_slow.json
+2014 YQ99,22,1,3,slow,22.48,4.22,35.1,27.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0022_1_3_slow.json
+2026 EC122,36,1,4,slow,22.48,3.53,42.31,25.2,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0036_1_4_slow.json
+2025 MF351,38,1,3,slow,22.48,3.38,44.69,26.8,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0038_1_3_slow.json
+2012 TF324,17,1,4,slow,22.49,3.79,38.85,25.2,0,,0,unnumbered minor planet,not in the files,survey-b:results/part-b/s0017_1_4_slow.json
+2026 DO69,37,1,4,slow,22.49,3.6,41.07,25.5,0,,0,unnumbered minor planet,not in the files,survey-c:results/part-c/s0037_1_4_slow.json
+2024 AW15,46,1,4,slow,22.49,3.57,31.84,27.2,0,,0,unnumbered minor planet,not in the files,survey-d:results/part-d/s0046_1_4_slow.json
+2026 EP145,11,1,1,slow,22.49,4.31,33.04,27.2,0,,0,unnumbered minor planet,not in the files,survey-e:results/part-c/s0011_1_1_slow.json
+(73480) 2002 PN34,18,1,3,slow,22.49,6.06,24.3,24.5,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0018_1_3_slow.json
+(612883) 2004 TF282,32,1,3,slow,22.49,3.59,41.54,26.2,0,,0,numbered minor planet,not in the files,survey-e:results/part-c/s0032_1_3_slow.json
+2015 DZ250,10,1,1,slow,22.49,3.19,48.12,26.2,0,,0,unnumbered minor planet,not in the files,survey-h:results/part-a/s0010_1_1_slow.json
+2014 RN74,31,1,2,slow,22.49,4.89,28.71,25.5,0,6.96,0,unnumbered minor planet,not in the files,survey-j:results/part-a/s0031_1_2_slow.json
+(856771) 2011 VZ24,5,1,2,slow,22.49,4.06,35.48,26.5,1,8.24,1,numbered minor planet,not in the files,survey-m:results/part-b/s0005_1_2_slow.json

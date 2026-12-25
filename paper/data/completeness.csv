@@ -1,0 +1,185 @@
+kind,field,range,V_lo,V_hi,n,found,fraction,frac_lo_1sigma,frac_hi_1sigma,found_and_passes_cuts,source,note
+"known, 0.25 mag bins",130 survey fields,fast,17.75,18.0,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,18.0,18.25,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,18.75,19.0,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,19.0,19.25,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,19.5,19.75,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,20.0,20.25,6,4,0.667,0.463,0.823,4,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,20.25,20.5,8,7,0.875,0.715,0.951,7,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,20.5,20.75,4,4,1.0,0.8,1.0,4,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,20.75,21.0,15,12,0.8,0.68,0.883,12,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,21.0,21.25,15,13,0.867,0.756,0.932,13,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,21.25,21.5,14,13,0.929,0.828,0.972,13,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,21.5,21.75,18,14,0.778,0.667,0.86,13,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,21.75,22.0,21,19,0.905,0.821,0.952,19,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,22.0,22.25,28,13,0.464,0.373,0.558,12,known.csv,
+"known, 0.25 mag bins",130 survey fields,fast,22.25,22.5,35,8,0.229,0.166,0.307,8,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,17.5,18.0,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,18.0,18.5,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,18.5,19.0,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,19.0,19.5,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,19.5,20.0,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,20.0,20.5,14,11,0.786,0.659,0.874,11,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,20.5,21.0,19,16,0.842,0.742,0.908,16,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,21.0,21.5,29,26,0.897,0.826,0.94,26,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,21.5,22.0,39,33,0.846,0.78,0.895,32,known.csv,
+"known, 0.5 mag bins",130 survey fields,fast,22.0,22.5,63,21,0.333,0.277,0.395,20,known.csv,
+"known, report's bins",130 survey fields,fast,0.0,20.0,5,5,1.0,0.833,1,5,known.csv,
+"known, report's bins",130 survey fields,fast,20.0,21.0,33,27,0.818,0.742,0.876,27,known.csv,
+"known, report's bins",130 survey fields,fast,21.0,21.5,29,26,0.897,0.826,0.94,26,known.csv,
+"known, report's bins",130 survey fields,fast,21.5,22.0,39,33,0.846,0.78,0.895,32,known.csv,
+"known, report's bins",130 survey fields,fast,22.0,22.5,63,21,0.333,0.277,0.395,20,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,18.5,18.75,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,19.0,19.25,2,2,1.0,0.667,1.0,2,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,19.25,19.5,1,0,0.0,0.0,0.5,0,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,19.5,19.75,7,7,1.0,0.875,1.0,7,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,19.75,20.0,7,7,1.0,0.875,1.0,7,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,20.0,20.25,6,6,1.0,0.857,1.0,6,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,20.25,20.5,8,8,1.0,0.889,1.0,8,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,20.5,20.75,12,11,0.917,0.802,0.968,11,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,20.75,21.0,20,18,0.9,0.813,0.949,18,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,21.0,21.25,29,28,0.966,0.913,0.987,28,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,21.25,21.5,26,18,0.692,0.596,0.774,18,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,21.5,21.75,56,44,0.786,0.726,0.835,43,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,21.75,22.0,73,49,0.671,0.614,0.724,48,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,22.0,22.25,125,63,0.504,0.459,0.549,63,known.csv,
+"known, 0.25 mag bins",130 survey fields,slow,22.25,22.5,179,34,0.19,0.162,0.221,34,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,18.5,19.0,1,1,1.0,0.5,1.0,1,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,19.0,19.5,3,2,0.667,0.386,0.864,2,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,19.5,20.0,14,14,1.0,0.933,1,14,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,20.0,20.5,14,14,1.0,0.933,1,14,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,20.5,21.0,32,29,0.906,0.842,0.946,29,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,21.0,21.5,55,46,0.836,0.781,0.88,46,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,21.5,22.0,129,93,0.721,0.68,0.759,91,known.csv,
+"known, 0.5 mag bins",130 survey fields,slow,22.0,22.5,304,97,0.319,0.293,0.346,97,known.csv,
+"known, report's bins",130 survey fields,slow,0.0,20.0,18,17,0.944,0.864,0.979,17,known.csv,
+"known, report's bins",130 survey fields,slow,20.0,21.0,46,43,0.935,0.888,0.963,43,known.csv,
+"known, report's bins",130 survey fields,slow,21.0,21.5,55,46,0.836,0.781,0.88,46,known.csv,
+"known, report's bins",130 survey fields,slow,21.5,22.0,129,93,0.721,0.68,0.759,91,known.csv,
+"known, report's bins",130 survey fields,slow,22.0,22.5,304,97,0.319,0.293,0.346,97,known.csv,
+planted,S19 1-2,fast,20.5,20.75,39,39,1.0,0.975,1.0,39,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,20.75,21.0,36,35,0.972,0.93,0.989,35,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,21.0,21.25,39,39,1.0,0.975,1.0,39,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,21.25,21.5,49,49,1.0,0.98,1.0,49,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,21.5,21.75,33,32,0.97,0.923,0.988,32,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,21.75,22.0,33,21,0.636,0.55,0.715,21,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,22.0,22.25,42,9,0.214,0.158,0.284,9,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,22.25,22.5,41,3,0.073,0.042,0.125,3,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,22.5,22.75,44,0,0.0,0.0,0.022,0,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,fast,22.75,23.0,44,0,0.0,0.0,0.022,0,lead:results/gates/injection_s0019_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,20.5,20.75,41,37,0.902,0.846,0.94,37,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,20.75,21.0,43,38,0.884,0.826,0.924,38,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,21.0,21.25,41,34,0.829,0.763,0.88,34,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,21.25,21.5,43,33,0.767,0.697,0.825,33,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,21.5,21.75,38,21,0.553,0.472,0.631,21,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,21.75,22.0,39,10,0.256,0.193,0.332,10,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,22.0,22.25,42,3,0.071,0.041,0.122,3,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,22.25,22.5,46,2,0.043,0.022,0.084,2,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,22.5,22.75,30,0,0.0,0.0,0.032,0,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S19 1-2,slow,22.75,23.0,37,0,0.0,0.0,0.026,0,lead:results/gates/injection_s0019_1_2_slow.txt,found = printed fraction (2 decimals) times n
+"planted, backward orbits",S22 1-4,fast,20.5,20.75,31,31,1.0,0.969,1.0,31,lead:results/gates/injection_s0022_1_4_backward.txt,found = printed fraction (2 decimals) times n
+"planted, backward orbits",S22 1-4,fast,20.75,21.0,32,31,0.969,0.921,0.988,31,lead:results/gates/injection_s0022_1_4_backward.txt,found = printed fraction (2 decimals) times n
+"planted, backward orbits",S22 1-4,fast,21.0,21.25,34,34,1.0,0.971,1.0,34,lead:results/gates/injection_s0022_1_4_backward.txt,found = printed fraction (2 decimals) times n
+"planted, backward orbits",S22 1-4,fast,21.25,21.5,36,34,0.944,0.893,0.972,34,lead:results/gates/injection_s0022_1_4_backward.txt,found = printed fraction (2 decimals) times n
+"planted, backward orbits",S22 1-4,fast,21.5,21.75,33,30,0.909,0.846,0.948,30,lead:results/gates/injection_s0022_1_4_backward.txt,found = printed fraction (2 decimals) times n
+"planted, backward orbits",S22 1-4,fast,21.75,22.0,34,30,0.882,0.816,0.927,30,lead:results/gates/injection_s0022_1_4_backward.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,20.5,20.75,44,42,0.955,0.912,0.977,42,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,20.75,21.0,39,39,1.0,0.975,1.0,39,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,21.0,21.25,32,31,0.969,0.921,0.988,31,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,21.25,21.5,40,37,0.925,0.872,0.957,37,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,21.5,21.75,41,41,1.0,0.976,1.0,41,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,21.75,22.0,43,31,0.721,0.648,0.784,31,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,22.0,22.25,38,13,0.342,0.27,0.422,13,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,22.25,22.5,42,1,0.024,0.009,0.061,1,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,22.5,22.75,43,1,0.023,0.009,0.059,1,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,fast,22.75,23.0,38,0,0.0,0.0,0.026,0,lead:results/gates/injection_s0022_1_4_fast.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,20.5,20.75,40,37,0.925,0.872,0.957,37,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,20.75,21.0,32,29,0.906,0.842,0.946,29,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,21.0,21.25,36,32,0.889,0.826,0.931,32,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,21.25,21.5,44,30,0.682,0.608,0.747,30,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,21.5,21.75,44,24,0.545,0.47,0.619,24,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,21.75,22.0,44,7,0.159,0.112,0.222,7,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,22.0,22.25,36,3,0.083,0.048,0.141,3,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,22.25,22.5,52,0,0.0,0.0,0.019,0,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,22.5,22.75,42,0,0.0,0.0,0.023,0,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S22 1-4,slow,22.75,23.0,30,0,0.0,0.0,0.032,0,lead:results/gates/injection_s0022_1_4_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,20.5,20.75,47,46,0.979,0.946,0.992,46,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,20.75,21.0,35,33,0.943,0.89,0.971,33,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,21.0,21.25,44,44,1.0,0.978,1,44,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,21.25,21.5,54,51,0.944,0.904,0.968,51,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,21.5,21.75,41,39,0.951,0.906,0.975,39,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,21.75,22.0,34,28,0.824,0.749,0.879,28,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,22.0,22.25,39,20,0.513,0.433,0.592,20,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,22.25,22.5,39,7,0.179,0.126,0.249,7,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,22.5,22.75,30,1,0.033,0.013,0.084,1,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,fast,22.75,23.0,37,0,0.0,0.0,0.026,0,lead:results/gates/injection_s0023_1_2_fast.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,20.5,20.75,41,27,0.659,0.581,0.728,27,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,20.75,21.0,34,24,0.706,0.623,0.777,24,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,21.0,21.25,45,37,0.822,0.758,0.872,37,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,21.25,21.5,39,30,0.769,0.696,0.829,30,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,21.5,21.75,35,20,0.571,0.487,0.652,20,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,21.75,22.0,48,20,0.417,0.348,0.489,20,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,22.0,22.25,46,13,0.283,0.221,0.353,13,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,22.25,22.5,45,1,0.022,0.009,0.057,1,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,22.5,22.75,31,1,0.032,0.012,0.081,1,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S23 1-2,slow,22.75,23.0,36,0,0.0,0.0,0.027,0,lead:results/gates/injection_s0023_1_2_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,20.5,20.75,31,28,0.903,0.837,0.944,28,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,20.75,21.0,22,20,0.909,0.829,0.954,20,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,21.0,21.25,21,8,0.381,0.283,0.49,8,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,21.25,21.5,32,11,0.344,0.266,0.431,11,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,21.5,21.75,24,2,0.083,0.042,0.158,2,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,21.75,22.0,21,0,0.0,0.0,0.045,0,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,22.0,22.25,30,0,0.0,0.0,0.032,0,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,22.25,22.5,25,0,0.0,0.0,0.038,0,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,22.5,22.75,28,0,0.0,0.0,0.034,0,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,fast,22.75,23.0,16,0,0.0,0.0,0.059,0,lead:results/gates/injection_s0039_1_3_fast.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,20.5,20.75,31,15,0.484,0.396,0.573,15,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,20.75,21.0,28,11,0.393,0.306,0.487,11,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,21.0,21.25,34,1,0.029,0.011,0.074,1,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,21.25,21.5,25,1,0.04,0.015,0.1,1,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,21.5,21.75,23,0,0.0,0.0,0.042,0,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,21.75,22.0,19,0,0.0,0.0,0.05,0,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,22.0,22.25,23,0,0.0,0.0,0.042,0,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,22.25,22.5,22,0,0.0,0.0,0.043,0,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,22.5,22.75,22,0,0.0,0.0,0.043,0,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+planted,S39 1-3,slow,22.75,23.0,22,0,0.0,0.0,0.043,0,lead:results/gates/injection_s0039_1_3_slow.txt,found = printed fraction (2 decimals) times n
+"planted, survey-p",S42 1-2,slow,20.5,20.75,44,25,0.568,0.493,0.641,25,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,20.75,21.0,39,17,0.436,0.359,0.516,17,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,21.0,21.25,56,17,0.304,0.246,0.368,17,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,21.25,21.5,45,13,0.289,0.226,0.36,13,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,21.5,21.75,34,7,0.206,0.145,0.283,7,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,21.75,22.0,33,2,0.061,0.031,0.116,2,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,22.0,22.25,38,0,0.0,0.0,0.026,0,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,22.25,22.5,39,0,0.0,0.0,0.025,0,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,22.5,22.75,41,0,0.0,0.0,0.024,0,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S42 1-2,slow,22.75,23.0,31,0,0.0,0.0,0.031,0,survey-p:survey-p/test_s0042_1_2.json,
+"planted, survey-p",S43 1-3,slow,20.5,20.75,46,40,0.87,0.812,0.911,40,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,20.75,21.0,43,32,0.744,0.673,0.805,32,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,21.0,21.25,53,35,0.66,0.593,0.722,35,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,21.25,21.5,41,26,0.634,0.557,0.705,26,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,21.5,21.75,36,19,0.528,0.445,0.609,19,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,21.75,22.0,30,11,0.367,0.284,0.458,11,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,22.0,22.25,40,3,0.075,0.043,0.128,3,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,22.25,22.5,40,0,0.0,0.0,0.024,0,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,22.5,22.75,40,0,0.0,0.0,0.024,0,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,slow,22.75,23.0,31,0,0.0,0.0,0.031,0,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,20.5,20.75,37,34,0.919,0.862,0.954,34,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,20.75,21.0,47,46,0.979,0.946,0.992,46,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,21.0,21.25,39,38,0.974,0.935,0.99,38,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,21.25,21.5,37,35,0.946,0.896,0.973,35,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,21.5,21.75,31,25,0.806,0.726,0.867,25,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,21.75,22.0,35,15,0.429,0.348,0.513,15,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,22.0,22.25,34,7,0.206,0.145,0.283,7,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,22.25,22.5,51,1,0.02,0.008,0.05,1,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,22.5,22.75,49,0,0.0,0.0,0.02,0,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S43 1-3,fast,22.75,23.0,40,0,0.0,0.0,0.024,0,survey-p:survey-p/test_s0043_1_3.json,
+"planted, survey-p",S70 1-3,slow,20.5,20.75,43,39,0.907,0.853,0.942,39,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,20.75,21.0,39,27,0.692,0.614,0.761,27,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,21.0,21.25,40,25,0.625,0.546,0.698,25,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,21.25,21.5,44,25,0.568,0.493,0.641,25,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,21.5,21.75,39,19,0.487,0.408,0.567,19,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,21.75,22.0,44,11,0.25,0.191,0.32,11,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,22.0,22.25,46,1,0.022,0.008,0.055,1,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,22.25,22.5,33,0,0.0,0.0,0.029,0,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,22.5,22.75,46,0,0.0,0.0,0.021,0,survey-p:survey-p/test_s0070_1_3.json,
+"planted, survey-p",S70 1-3,slow,22.75,23.0,26,0,0.0,0.0,0.037,0,survey-p:survey-p/test_s0070_1_3.json,

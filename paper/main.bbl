@@ -1,0 +1,330 @@
+\begin{thebibliography}{}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\href{#1}{#1}}
+\providecommand{\dodoi}[1]{doi:~\href{http://doi.org/#1}{\nolinkurl{#1}}}
+\providecommand{\doeprint}[1]{\href{http://ascl.net/#1}{\nolinkurl{http://ascl.net/#1}}}
+\providecommand{\doarXiv}[1]{\href{https://arxiv.org/abs/#1}{\nolinkurl{https://arxiv.org/abs/#1}}}
+
+% type= article
+\bibitem[{{Astropy Collaboration} {et~al.}(2022){Astropy Collaboration},
+  Price-Whelan, Lim, {et~al.}}]{Astropy2022}
+{Astropy Collaboration}, Price-Whelan, A.~M., Lim, P.~L., {et~al.} 2022,
+  \bibinfo{title}{The {Astropy} {P}roject: Sustaining and Growing a
+  Community-oriented Open-source Project and the Latest Major Release (v5.0) of
+  the Core Package,} The Astrophysical Journal, 935, 167,
+  \dodoi{10.3847/1538-4357/ac7c74}
+
+% type= article
+\bibitem[{E.~C. Bellm {et~al.}(2019)Bellm, Kulkarni, Graham,
+  {et~al.}}]{Bellm2019}
+Bellm, E.~C., Kulkarni, S.~R., Graham, M.~J., {et~al.} 2019,
+  \bibinfo{title}{The {Z}wicky {T}ransient {F}acility: System Overview,
+  Performance, and First Results,} Publications of the Astronomical Society of
+  the Pacific, 131, 018002, \dodoi{10.1088/1538-3873/aaecbe}
+
+% type= article
+\bibitem[{I.~N. Belskaya {et~al.}(2003)Belskaya, Barucci, \&
+  Shkuratov}]{Belskaya2003}
+Belskaya, I.~N., Barucci, A.~M., \& Shkuratov, Y.~G. 2003,
+  \bibinfo{title}{Opposition Effect of {K}uiper Belt Objects: Preliminary
+  Estimations,} Earth, Moon, and Planets, 92, 201,
+  \dodoi{10.1023/B:MOON.0000031938.00224.32}
+
+% type= article
+\bibitem[{P.~H. Bernardinelli {et~al.}(2022)Bernardinelli, Bernstein, Sako,
+  {et~al.}}]{Bernardinelli2022}
+Bernardinelli, P.~H., Bernstein, G.~M., Sako, M., {et~al.} 2022,
+  \bibinfo{title}{A Search of the Full Six Years of the {D}ark {E}nergy
+  {S}urvey for Outer Solar System Objects,} The Astrophysical Journal
+  Supplement Series, 258, 41, \dodoi{10.3847/1538-4365/ac3914}
+
+% type= article
+\bibitem[{P.~H. Bernardinelli {et~al.}(2025)Bernardinelli, Holman, Schwamb,
+  {et~al.}}]{layup}
+Bernardinelli, P.~H., Holman, M., Schwamb, M., {et~al.} 2025,
+  \bibinfo{title}{Layup: Orbit Fitting at {LSST} Scale,} EPSC-DPS Joint Meeting
+  2025, \dodoi{10.5194/epsc-dps2025-979}
+
+% type= article
+\bibitem[{G. Bernstein \& B. Khushalani(2000)Bernstein \&
+  Khushalani}]{BernsteinKhushalani2000}
+Bernstein, G., \& Khushalani, B. 2000, \bibinfo{title}{Orbit Fitting and
+  Uncertainties for {K}uiper Belt Objects,} The Astronomical Journal, 120,
+  3323, \dodoi{10.1086/316868}
+
+% type= inproceedings
+\bibitem[{J. Berthier {et~al.}(2006)Berthier, Vachier, Thuillot, Fernique,
+  Ochsenbein, Genova, Lainey, \& Arlot}]{Berthier2006}
+Berthier, J., Vachier, F., Thuillot, W., {et~al.} 2006,
+  \bibinfo{title}{{SkyBoT}, a New {VO} Service to Identify Solar System
+  Objects,} in ASP Conference Series, Vol. 351, Astronomical Data Analysis
+  Software and Systems XV, ed. C.~Gabriel, C.~Arviset, D.~Ponz, \& E.~Solano,
+  367
+
+% type= inproceedings
+\bibitem[{E. Bertin(2006)Bertin}]{Bertin2006}
+Bertin, E. 2006, \bibinfo{title}{Automatic Astrometric and Photometric
+  Calibration with {SCAMP},} in ASP Conference Series, Vol. 351, Astronomical
+  Data Analysis Software and Systems XV, ed. C.~Gabriel, C.~Arviset, D.~Ponz,
+  \& E.~Solano, 112
+
+% type= inproceedings
+\bibitem[{E. Bertin(2011)Bertin}]{Bertin2011}
+Bertin, E. 2011, \bibinfo{title}{Automated Morphometry with {SExtractor} and
+  {PSFEx},} in ASP Conference Series, Vol. 442, Astronomical Data Analysis
+  Software and Systems XX, ed. I.~N. Evans, A.~Accomazzi, D.~J. Mink, \& A.~H.
+  Rots, 435
+
+% type= article
+\bibitem[{E. Bertin \& S. Arnouts(1996)Bertin \& Arnouts}]{BertinArnouts1996}
+Bertin, E., \& Arnouts, S. 1996, \bibinfo{title}{{SExtractor}: Software for
+  source extraction,} Astronomy and Astrophysics Supplement Series, 117, 393,
+  \dodoi{10.1051/aas:1996164}
+
+% type= inproceedings
+\bibitem[{O. Boulade {et~al.}(2003)Boulade, Charlot, Abbon,
+  {et~al.}}]{Boulade2003}
+Boulade, O., Charlot, X., Abbon, P., {et~al.} 2003, \bibinfo{title}{{MegaCam}:
+  the new {C}anada-{F}rance-{H}awaii {T}elescope wide-field imaging camera,} in
+  Proceedings of SPIE, Vol. 4841, 72, \dodoi{10.1117/12.459890}
+
+% type= article
+\bibitem[{G. Cerati(2026)Cerati}]{Cerati2026}
+Cerati, G. 2026, \bibinfo{title}{{OrbitSift} {A}rchival {S}urvey:
+  multi-opposition orbits of 498 outer {S}olar {S}ystem objects from public
+  archival images,} arXiv e-prints.
+\newblock \doarXiv{2611.14330}
+
+% type= article
+\bibitem[{K.~C. Chambers {et~al.}(2016)Chambers, Magnier, Metcalfe,
+  {et~al.}}]{Chambers2016}
+Chambers, K.~C., Magnier, E.~A., Metcalfe, N., {et~al.} 2016,
+  \bibinfo{title}{The {Pan-STARRS1} Surveys,} arXiv e-prints.
+\newblock \doarXiv{1612.05560}
+
+% type= article
+\bibitem[{C. de~la Fuente~Marcos {et~al.}(2022)de~la Fuente~Marcos, de~la
+  Fuente~Marcos, Vaduvescu, \& St{\u{a}}nescu}]{delaFuente2022}
+de~la Fuente~Marcos, C., de~la Fuente~Marcos, R., Vaduvescu, O., \&
+  St{\u{a}}nescu, M. 2022, \bibinfo{title}{Distant trans-{N}eptunian object
+  candidates from {NASA's} {TESS} mission scrutinized: fainter than predicted
+  or false positives?} Monthly Notices of the Royal Astronomical Society:
+  Letters, 513, L78, \dodoi{10.1093/mnrasl/slac036}
+
+% type= article
+\bibitem[{A. Dey {et~al.}(2019)Dey, Schlegel, Lang, {et~al.}}]{Dey2019}
+Dey, A., Schlegel, D.~J., Lang, D., {et~al.} 2019, \bibinfo{title}{Overview of
+  the {DESI} {L}egacy {I}maging {S}urveys,} The Astronomical Journal, 157, 168,
+  \dodoi{10.3847/1538-3881/ab089d}
+
+% type= article
+\bibitem[{B. Flaugher {et~al.}(2015)Flaugher, Diehl, Honscheid,
+  {et~al.}}]{Flaugher2015}
+Flaugher, B., Diehl, H.~T., Honscheid, K., {et~al.} 2015, \bibinfo{title}{The
+  {D}ark {E}nergy {C}amera,} The Astronomical Journal, 150, 150,
+  \dodoi{10.1088/0004-6256/150/5/150}
+
+% type= article
+\bibitem[{{Gaia Collaboration} {et~al.}(2016){Gaia Collaboration}, Prusti,
+  de~Bruijne, {et~al.}}]{GaiaMission}
+{Gaia Collaboration}, Prusti, T., de~Bruijne, J. H.~J., {et~al.} 2016,
+  \bibinfo{title}{The {Gaia} mission,} Astronomy \& Astrophysics, 595, A1,
+  \dodoi{10.1051/0004-6361/201629272}
+
+% type= article
+\bibitem[{{Gaia Collaboration} {et~al.}(2023){Gaia Collaboration}, Vallenari,
+  Brown, {et~al.}}]{GaiaDR3}
+{Gaia Collaboration}, Vallenari, A., Brown, A. G.~A., {et~al.} 2023,
+  \bibinfo{title}{{Gaia} Data Release 3. {S}ummary of the content and survey
+  properties,} Astronomy \& Astrophysics, 674, A1,
+  \dodoi{10.1051/0004-6361/202243940}
+
+% type= article
+\bibitem[{V. Ganapathi(2022)Ganapathi}]{Ganapathi2022}
+Ganapathi, V. 2022, \bibinfo{title}{Maximum Likelihood Systematic Effect
+  Modeling and Matched Filtering to Detect Trans-{N}eptunian Objects with
+  {TESS},} arXiv e-prints.
+\newblock \doarXiv{2209.09848}
+
+% type= article
+\bibitem[{J.~D. Giorgini {et~al.}(1996)Giorgini, Yeomans, Chamberlin,
+  {et~al.}}]{Giorgini1996}
+Giorgini, J.~D., Yeomans, D.~K., Chamberlin, A.~B., {et~al.} 1996,
+  \bibinfo{title}{{JPL's} On-Line Solar System Data Service,} Bulletin of the
+  American Astronomical Society, 28, 1158
+
+% type= incollection
+\bibitem[{B. Gladman {et~al.}(2008)Gladman, Marsden, \&
+  Van~Laerhoven}]{Gladman2008}
+Gladman, B., Marsden, B.~G., \& Van~Laerhoven, C. 2008,
+  \bibinfo{title}{Nomenclature in the Outer Solar System,} in The Solar System
+  Beyond Neptune, ed. M.~A. Barucci, H.~Boehnhardt, D.~P. Cruikshank,
+  A.~Morbidelli, \& R.~Dotson (The University of Arizona Press), 43--57
+
+% type= article
+\bibitem[{B. Gray(2026)Gray}]{findorb}
+Gray, B. 2026, \bibinfo{title}{{Find\_Orb}: Orbit Determination from
+  Observations,} Project Pluto software,
+  \url{https://www.projectpluto.com/find_orb.htm}
+
+% type= article
+\bibitem[{T. Han {et~al.}(2026)Han, Audenaert, Shporer, Muthukrishna, \&
+  Ricker}]{Han2026}
+Han, T., Audenaert, J., Shporer, A., Muthukrishna, D., \& Ricker, G.~R. 2026,
+  \bibinfo{title}{Eleven Trans-{N}eptunian Objects and Eight Candidates
+  Discovered by {TESS},} arXiv e-prints.
+\newblock \doarXiv{2611.18452}
+
+% type= article
+\bibitem[{C.~R. Harris {et~al.}(2020)Harris, Millman, van~der Walt,
+  {et~al.}}]{Harris2020}
+Harris, C.~R., Millman, K.~J., van~der Walt, S.~J., {et~al.} 2020,
+  \bibinfo{title}{Array programming with {NumPy},} Nature, 585, 357,
+  \dodoi{10.1038/s41586-020-2649-2}
+
+% type= article
+\bibitem[{M.~J. Holman {et~al.}(2019)Holman, Payne, \& P{\'a}l}]{Holman2019}
+Holman, M.~J., Payne, M.~J., \& P{\'a}l, A. 2019, \bibinfo{title}{A {TESS}
+  Search for Distant Solar System Planets: A Feasibility Study,} Research Notes
+  of the AAS, 3, 160, \dodoi{10.3847/2515-5172/ab4ea6}
+
+% type= article
+\bibitem[{J.~D. Hunter(2007)Hunter}]{Hunter2007}
+Hunter, J.~D. 2007, \bibinfo{title}{Matplotlib: A {2D} Graphics Environment,}
+  Computing in Science \& Engineering, 9, 90, \dodoi{10.1109/MCSE.2007.55}
+
+% type= inproceedings
+\bibitem[{S.~K. Lam {et~al.}(2015)Lam, Pitrou, \& Seibert}]{Lam2015}
+Lam, S.~K., Pitrou, A., \& Seibert, S. 2015, \bibinfo{title}{Numba: a
+  {LLVM}-based {Python} {JIT} compiler,} in Proceedings of the Second Workshop
+  on the LLVM Compiler Infrastructure in HPC, 1--6,
+  \dodoi{10.1145/2833157.2833162}
+
+% type= article
+\bibitem[{C. Lu {et~al.}(2026)Lu, Lu, Lange, Yamada, Hu, Foerster, Ha, \&
+  Clune}]{Lu2026}
+Lu, C., Lu, C., Lange, R.~T., {et~al.} 2026, \bibinfo{title}{Towards end-to-end
+  automation of {AI} research,} Nature, 651, 914,
+  \dodoi{10.1038/s41586-026-10265-5}
+
+% type= article
+\bibitem[{F.~J. Masci {et~al.}(2019)Masci, Laher, Rusholme,
+  {et~al.}}]{Masci2019}
+Masci, F.~J., Laher, R.~R., Rusholme, B., {et~al.} 2019, \bibinfo{title}{The
+  {Z}wicky {T}ransient {F}acility: Data Processing, Products, and Archive,}
+  Publications of the Astronomical Society of the Pacific, 131, 018003,
+  \dodoi{10.1088/1538-3873/aae8ac}
+
+% type= article
+\bibitem[{E.~A. Moreno {et~al.}(2026)Moreno, Bright-Thonney, Novak, Garcia,
+  Zhao, \& Harris}]{Moreno2026}
+Moreno, E.~A., Bright-Thonney, S., Novak, A., {et~al.} 2026,
+  \bibinfo{title}{{AI} Agents Can Already Autonomously Perform Experimental
+  High Energy Physics,} arXiv e-prints.
+\newblock \doarXiv{2603.20179}
+
+% type= article
+\bibitem[{T. Nguyen {et~al.}(2024)Nguyen, Woods, Ruprecht, \&
+  Birge}]{Nguyen2024}
+Nguyen, T., Woods, D.~F., Ruprecht, J., \& Birge, J. 2024,
+  \bibinfo{title}{Efficient Search and Detection of Faint Moving Objects in
+  Image Data,} The Astronomical Journal, 167, 113,
+  \dodoi{10.3847/1538-3881/ad20e0}
+
+% type= article
+\bibitem[{R.~S. Park {et~al.}(2021)Park, Folkner, Williams, \&
+  Boggs}]{Park2021}
+Park, R.~S., Folkner, W.~M., Williams, J.~G., \& Boggs, D.~H. 2021,
+  \bibinfo{title}{The {JPL} Planetary and Lunar Ephemerides {DE440} and
+  {DE441},} The Astronomical Journal, 161, 105,
+  \dodoi{10.3847/1538-3881/abd414}
+
+% type= article
+\bibitem[{M.~J. Payne {et~al.}(2019)Payne, Holman, \& P{\'a}l}]{Payne2019}
+Payne, M.~J., Holman, M.~J., \& P{\'a}l, A. 2019, \bibinfo{title}{A {TESS}
+  Search for Distant Solar System Objects: Yield Estimates,} Research Notes of
+  the AAS, 3, 172, \dodoi{10.3847/2515-5172/ab5641}
+
+% type= article
+\bibitem[{B.~P. Powell {et~al.}(2026)Powell, Martinez-Palomera, Tuson, Hedges,
+  Dotson, \& Caraballo-Vega}]{Powell2026}
+Powell, B.~P., Martinez-Palomera, J., Tuson, A., {et~al.} 2026,
+  \bibinfo{title}{Trajectory-agnostic Asteroid Detection in {TESS} with Deep
+  Learning,} The Astronomical Journal, 172, 14,
+  \dodoi{10.3847/1538-3881/ae6cfc}
+
+% type= article
+\bibitem[{P. Pravec \& A.~W. Harris(2007)Pravec \& Harris}]{PravecHarris2007}
+Pravec, P., \& Harris, A.~W. 2007, \bibinfo{title}{Binary asteroid population.
+  1. {A}ngular momentum content,} Icarus, 190, 250,
+  \dodoi{10.1016/j.icarus.2007.02.023}
+
+% type= article
+\bibitem[{M. Rice \& G. Laughlin(2020)Rice \& Laughlin}]{Rice2020}
+Rice, M., \& Laughlin, G. 2020, \bibinfo{title}{Exploring Trans-{N}eptunian
+  Space with {TESS}: A Targeted Shift-stacking Search for {P}lanet {N}ine and
+  Distant {TNOs} in the {G}alactic Plane,} The Planetary Science Journal, 1,
+  81, \dodoi{10.3847/PSJ/abc42c}
+
+% type= article
+\bibitem[{G.~R. Ricker {et~al.}(2015)Ricker, Winn, Vanderspek,
+  {et~al.}}]{Ricker2015}
+Ricker, G.~R., Winn, J.~N., Vanderspek, R., {et~al.} 2015,
+  \bibinfo{title}{Transiting Exoplanet Survey Satellite ({TESS}),} Journal of
+  Astronomical Telescopes, Instruments, and Systems, 1, 014003,
+  \dodoi{10.1117/1.JATIS.1.1.014003}
+
+% type= article
+\bibitem[{H. Smotherman {et~al.}(2024)Smotherman, Bernardinelli, Portillo,
+  {et~al.}}]{Smotherman2023}
+Smotherman, H., Bernardinelli, P.~H., Portillo, S. K.~N., {et~al.} 2024,
+  \bibinfo{title}{The {DECam} {E}cliptic {E}xploration {P}roject ({DEEP}).
+  {VI}. First Multiyear Observations of Trans-{N}eptunian Objects,} The
+  Astronomical Journal, 167, 136, \dodoi{10.3847/1538-3881/ad1524}
+
+% type= article
+\bibitem[{Z. Sun {et~al.}(2025)Sun, Ting, Liang, Duan, Huang, \& Cai}]{Sun2025}
+Sun, Z., Ting, Y.-S., Liang, Y., {et~al.} 2025, \bibinfo{title}{Mephisto:
+  Self-Improving Large Language Model-Based Agents for Automated Interpretation
+  of Multi-band Galaxy Observations,} arXiv e-prints.
+\newblock \doarXiv{2510.08354}
+
+% type= article
+\bibitem[{P. Virtanen {et~al.}(2020)Virtanen, Gommers, Oliphant,
+  {et~al.}}]{Virtanen2020}
+Virtanen, P., Gommers, R., Oliphant, T.~E., {et~al.} 2020,
+  \bibinfo{title}{{SciPy} 1.0: fundamental algorithms for scientific computing
+  in {Python},} Nature Methods, 17, 261, \dodoi{10.1038/s41592-019-0686-2}
+
+% type= article
+\bibitem[{P.~J. Whidden {et~al.}(2019)Whidden, Kalmbach, Connolly,
+  {et~al.}}]{Whidden2019}
+Whidden, P.~J., Kalmbach, J.~B., Connolly, A.~J., {et~al.} 2019,
+  \bibinfo{title}{Fast Algorithms for Slow Moving Asteroids: Constraints on the
+  Distribution of {K}uiper {B}elt Objects,} The Astronomical Journal, 157, 119,
+  \dodoi{10.3847/1538-3881/aafd2d}
+
+% type= article
+\bibitem[{D.~F. Woods {et~al.}(2021)Woods, Ruprecht, Kotson,
+  {et~al.}}]{Woods2021}
+Woods, D.~F., Ruprecht, J.~D., Kotson, M.~C., {et~al.} 2021,
+  \bibinfo{title}{Asteroid Observations from the {T}ransiting {E}xoplanet
+  {S}urvey {S}atellite: Detection Processing Pipeline and Results from Primary
+  Mission Data,} Publications of the Astronomical Society of the Pacific, 133,
+  014503, \dodoi{10.1088/1538-3873/abc761}
+
+% type= article
+\bibitem[{L. Xu {et~al.}(2025)Xu, Sarkar, Lonappan, {et~al.}}]{Xu2025}
+Xu, L., Sarkar, M., Lonappan, A.~I., {et~al.} 2025, \bibinfo{title}{Open Source
+  Planning \& Control System with Language Agents for Autonomous Scientific
+  Discovery,} arXiv e-prints.
+\newblock \doarXiv{2507.07257}
+
+% type= article
+\bibitem[{D.~G. York {et~al.}(2000)York, Adelman, Anderson,
+  {et~al.}}]{York2000}
+York, D.~G., Adelman, J., Anderson, Jr., J.~E., {et~al.} 2000,
+  \bibinfo{title}{The {S}loan {D}igital {S}ky {S}urvey: Technical Summary,} The
+  Astronomical Journal, 120, 1579, \dodoi{10.1086/301513}
+
+\end{thebibliography}

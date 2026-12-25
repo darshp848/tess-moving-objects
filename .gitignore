@@ -5,3 +5,6 @@ __pycache__/
 *.pdf
 data/
 work/
+# our own draft paper: its data folder and PDFs belong in the repository
+!paper/data/
+!paper/**/*.pdf

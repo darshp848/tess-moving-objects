@@ -94,7 +94,7 @@ Corrected after a Fable review, before 10:15 UTC: "exact timing and a fast camer
 | # | Statement | Doubt |
 |---|---|---|
 | 43 | Replaces #38 and #40: signal 3 is a real object. It is in 11 archive images from a large ground telescope (DECam) on 8 nights, 2017 to 2024, where its orbit said it would be. A second reviewer measured the images separately and predicted the 2024 one before looking. | |
-| 44 | It is about 42 au from the Sun, beyond Neptune, so not a Centaur. It may be 200 to 250 km across, a guess from its brightness. | size |
+| 44 | It is about 42 au from the Sun, beyond Neptune, so not a Centaur. It may be 200 to 250 km across, a guess from its brightness. | size; the draft paper gives a wider range, 150 to 360 km, for a surface that reflects 25% down to 4% of the light |
 | 45 | It is in none of the lists checked (JPL, Minor Planet Center, the recent amateur lists, MIT's paper). That does not prove nobody has it. | |
 | 46 | Signal 4 was found in a second month and shows weakly in a third. It has not been seen from the ground. | |
 | 47 | A strong signal in Sector 2 (2018) matches no comet in JPL's list and looks like a comet with a tail in ZTF images, about 7.4 au from the Sun. One month only, and the shape was judged without a rule set first. | everything |

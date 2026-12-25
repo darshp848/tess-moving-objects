@@ -1,0 +1,266 @@
+\documentclass[twocolumn]{aastex701}
+\input{numbers}
+\newcommand{\pxd}{pixels~day$^{-1}$}
+\renewcommand{\dblfloatpagefraction}{0.85}
+\renewcommand{\dbltopfraction}{0.95}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\setcounter{dbltopnumber}{3}
+\shorttitle{DRAFT, not reviewed by an astronomer: candidates from TESS}
+\shortauthors{Patel}
+\begin{document}
+
+\title{Twelve Candidate Outer Solar System Objects from a Search of TESS Images Run by AI Agents}
+
+\author{Darsh Patel}
+\affiliation{(affiliation to be added by the author)}
+\email{to-be-added-by-the-author} % AASTeX needs one; it is not printed
+
+\begin{abstract}
+\textbf{Draft of 2026 December 25. No astronomer has reviewed it, and it has not been submitted to arXiv or to a journal.} We report a search of Transiting Exoplanet Survey Satellite (TESS) full-frame images for slowly moving bodies beyond 4.5~au. AI agents (large language models) wrote the programs, ran the search, checked each other's results and wrote this paper. The person who directed them is not an astronomer, and no astronomer has checked the results. The search covers 144 fields of $12^\circ\times12^\circ$, and 36 more for tests and second looks, at rates of 1--18 TESS pixels per day. It sums each month of images along possible orbits, and repeats this along time-reversed paths to measure false alarms. Down to a cataloged $V=22$ it finds 91 of 106 sightings of known objects at 6--18 pixels per day and 199 of 248 at 1--6 pixels per day, without using their positions. Twelve signals that matched no listed object led to moving sources in public archival images from ten ground-based telescopes. We measured \NPos\ positions on \NNight\ nights, which span 2--24~yr per candidate. One orbit fits the accepted positions of each candidate with rms residuals of \RmsMin--\RmsMax\arcsec, and \NIn\ of the \NNight\ nights agree within $2\sigma$ with a prediction from the other nights. Nine candidates have semimajor axes of 33--69~au, two are Centaurs, and one has a retrograde orbit ($i=108^\circ$, perihelion 20.1~au). They have $r\approx21.6$--22.8. We found none of them in the lists that we searched, but other teams may already hold some of them. All twelve were reported to the Minor Planet Center, which had not answered when this was written. We also describe signals that failed, among them a pair of strong TESS signals that a deep ground-based image contradicts.
+\end{abstract}
+
+\keywords{Trans-Neptunian objects (1705) --- Centaur group (215) --- Kuiper belt (893) --- Astrometry (80) --- Surveys (1671)}
+
+\section{Introduction}
+
+TESS \citep{Ricker2015} was built to find planets around bright stars. Each of its four cameras has four CCDs of $12^\circ\times12^\circ$, and it looks at one strip of sky for about 27~days, called a sector. Every few minutes it saves a full-frame image of the whole strip. One such image shows moving objects only to about 17th to 19th magnitude \citep{Woods2021,Han2026}, but a sector consists of more than a thousand images. If these are shifted along the path of an object and added, much fainter objects appear. \citet{Holman2019} and \citet{Payne2019} estimated that such sums could reach about 22nd magnitude and hold hundreds of undiscovered distant objects. \citet{Rice2020} searched two sectors along the Galactic plane and listed 17 candidates; deep images recovered neither of the two that were followed up \citep{delaFuente2022}. \citet{Ganapathi2022} recovered known objects with another pipeline. Shift-and-stack searches are also used on ground-based images \citep{Whidden2019,Smotherman2023}, and other work has used TESS images to detect asteroids \citep{Woods2021,Nguyen2024,Powell2026}.
+
+Shortly before our search began, \citet{Han2026} reported eleven new trans-Neptunian objects (TNOs) and eight candidates from 572 TESS fields. The eleven were detected blindly, that is, without a prediction, in two to five sectors each, and then found in archival ground-based images. They state that no confirmed new TNO had previously come from TESS. Our work follows the same two steps, a blind search in TESS and then a test in ground-based archives. It differs in four ways. We also search faster rates, up to 18~\pxd, where Centaurs appear (bodies between the giant planets, here at 5--30~au). We remove stars with a different method. We do not ask for blind detections in two sectors, so more of our evidence rests on the ground-based images. And while Han et al.\ used AI tools for code, figures and text, here AI agents ran the whole study. Such agents have been tried on other scientific tasks \citep{Lu2026,Moreno2026,Xu2025,Sun2025}. A moving object is a useful test for them, because its orbit makes predictions for images that have not been opened yet.
+
+This paper describes the method (Section~\ref{sec:methods}), the twelve candidates (Section~\ref{sec:results}), and what is weak or failed (Section~\ref{sec:limits}). We call all of them \emph{candidates}, because no person with experience in this field has examined them. ``We'' means the AI agents; Section~\ref{sec:agents} says who did what.
+
+\section{Methods}\label{sec:methods}
+
+\subsection{Agents and their rules}\label{sec:agents}
+
+The work was done on 24 and 25 December 2026 by sessions of four language models: Claude Opus~5.6, Claude Fable~5.2 and Claude Sonnet~5.6 (Anthropic), and GPT-6.3 Astra (OpenAI). They ran on cloud computers and shared one code repository, which was made public on the first day. One session wrote the search program and its rules, eight ran the survey, and others followed up signals, searched the lists of known objects, or tried to break the results of the first group. D.~Patel started and directed the work, gave permission for every report that left the project, and has not checked the results independently.
+
+Three rules were set to limit self-deception. First, the threshold for a TESS signal was fixed on four test fields before the survey. The cuts of the slow range were still changed twice after known objects had failed them, once after the survey had begun, and finished fields were then judged again with the new cuts. Second, before a ground-based image was opened, the predicted position, its error and the condition for success had to be written to the repository. For some candidates the rule and the result reached the repository together, so the order cannot be proven (Appendix~\ref{sec:notes}). Third, a position could be reported only if two sessions had measured it separately and agreed (Section~\ref{sec:positions}).
+
+\subsection{Images and star removal}
+
+We use the calibrated full-frame images from the Mikulski Archive. For each field, meaning one CCD in one sector, we drop images with quality flags other than stray light, subtract a smooth background, cut out cataloged asteroids that are brighter than $V=19$ and faster than 20~\pxd, and average the images in bins of 1~hr for the fast range and 3~hr for the slow range (Section~\ref{sec:stack}). The 130 survey fields use 283,452 images.
+
+Stars are removed in blocks of $128\times128$ pixels. The light curve of each pixel is fitted with splines (knots every 2~days for the fast range, 9~days for the slow one) and with the strongest principal components of the block (32 or 16). Like the polynomial baseline of \citet{Rice2020}, this also removes part of the light of a moving object, 35--75\% of it by tests with planted objects. That loss is included in the limits of Section~\ref{sec:depth}. \citet{Han2026} model the stars from the Gaia catalog instead and lose much less light.
+
+\subsection{Shift and stack}\label{sec:stack}
+
+The images are convolved with the TESS point-source response and summed along trial paths, a method also called shift-and-stack \citep{Whidden2019}. Each path is a bound, prograde two-body orbit seen from the true position of TESS. The fast range covers 6--18~\pxd\ and distances of 4.5--32~au, and the slow range covers 1--6~\pxd\ and 20--160~au; one pixel is 21\arcsec. A field takes one to two million orbits in the fast range and 60,000--80,000 in the slow one, each evaluated at every pixel of the tile for which it was computed. Retrograde orbits were not included on purpose, but some are caught by a prograde path of another distance. A field takes about 14~minutes on four processor cores.
+
+The strength $z$ of a signal is its summed flux divided by its error. The error is measured from random paths of the same speed in the same tile of $256\times256$ pixels, and $z$ is lowered where the surroundings are rougher than the tile. It is not on the same scale as the S/N of \citet{Han2026}. A signal must also grow steadily. We cut the sector into eight time segments: at least four must hold useful data, at most one of these may be negative, all must agree with a constant source, and without its strongest segment the signal must keep 65\% of its $z$. We follow up signals with $z\geq7.5$. In a second sector, at a place predicted from the first, we accept $z\geq6.5$.
+
+\subsection{Fields}
+
+The survey has 130 fields of camera~1, in Sectors 1--13 and 17--23 and again about two years later in Sectors 27--39, 46 and 48, nearly all centered $12^\circ$ and $24^\circ$ from the ecliptic (Figure~\ref{fig:survey}a). The two of Sectors 46 and 48 were not in the original plan. Fourteen more fields, eleven of camera~1 and three of camera~2, in Sectors 42--44, 70, 82 and 83, with 1170~deg$^2$ of sky that the survey had not covered, were searched afterwards, three of them in the slow range only. Four test fields and 32 fields for second looks at earlier signals are not counted in the statistics. Ten of the twelve candidates were first seen in the 144 fields, A1 in a test field and A35 in a second-look field.
+
+\subsection{False alarms and depth}\label{sec:depth}
+
+\begin{deluxetable}{lrrr}
+\tablecaption{Signals with $z\geq7.5$ in the 130 survey fields\label{tab:counts}}
+\tablehead{\colhead{Range} & \colhead{Search} & \colhead{Known} & \colhead{Reversed}}
+\startdata
+Slow, 1--6 \pxd & 423 & 316 & 28 \\
+Fast, 6--14 \pxd & 196 & 100 & 33 \\
+Fast, 14--18 \pxd & 158 & 26 & 18
+\enddata
+\tablecomments{``Known'' counts signals that the program itself matched to a cataloged object. ``Reversed'' is the same search along paths with time reversed.}
+\end{deluxetable}
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.94\textwidth]{figs/fig3_survey.pdf}
+\caption{(a) Fields searched, in ecliptic coordinates (drawn without rotation), and the places of the twelve candidates in the sector shown in Figure~\ref{fig:stamps}; Centaurs are orange. Some second-look fields lie outside the frame. (b) Fraction of known objects found with $z\geq7.5$ in the 130 survey fields, for objects beyond 4.5~au that stay on the CCD for 20~days or more, with $1\sigma$ binomial errors. (c) Number of signals above a given $z$ that the program did not match to a known object (solid), and number in the time-reversed search (dashed), for the slow range and for the fast range below 14~\pxd. (d) Barycentric semimajor axis and eccentricity of the twelve candidates; gray curves are lines of constant perihelion distance.\label{fig:survey}}
+\end{figure*}
+
+Every field was searched a second time along paths reversed in time, where no real object should appear (Table~\ref{tab:counts}, Figure~\ref{fig:survey}c). This measures false signals from noise and from star residuals. It does not count real moving sources that are not our targets, such as faint main-belt asteroids, which add to the forward search only, above all at more than 14~\pxd. In the slow range 107 signals have no match in the program's own list of known objects, against 28 in the reversed search. Some of the difference is known objects that were identified later (Section~\ref{sec:known}) and the candidates of this paper; we followed only part of the rest and cannot say what all of it is. One of the two survey fields that were not in the original plan (Sector~46), which lies far from opposition, supplies 36 of the 228 unmatched fast signals. Images shuffled in time gave $1.2\pm0.4$ false signals per field over the whole fast range, from only seven signals in six trials. Most of the unmatched fast signals are therefore probably false, and no signal from TESS alone is counted as an object here.
+
+Known objects give the most direct measure of depth (Figure~\ref{fig:survey}b). Down to a cataloged $V=22$, the search found 91 of 106 sightings in the fast range and 199 of 248 in the slow range (90 and 197 if the signal must also pass the segment tests). These are sightings, of 87 and 160 different objects. Half of them are found at $V=22.15\pm0.04$ (fast) and $22.09\pm0.05$ (slow). Even among objects brighter than $V=21$ the search missed 6 of 38 (fast) and 4 of 64 (slow), in part because some listed orbits are poor. These limits hold for objects that stay on the CCD for 20~days or more, and the cataloged $V$ can be wrong by 0.3~mag, so they should not be set beside the limit of $V=21.6$ of \citet{Han2026}.
+
+We also planted 400 artificial objects per range in the binned images of four fields, before the stars were removed. Half are recovered at $V=22.0$--22.2 (fast) and 21.6--21.8 (slow) in three of the fields, but only at 21.2 and 20.6 in a crowded field in the Milky Way. Below 2.7~\pxd\ the limit is worse, near $V=21.5$ in the field where it was measured; all our candidates move faster than 3~\pxd. These values assume a color of $V-T=0.65$, where $T$ is the magnitude in the TESS band. The known slow objects are redder than that, which would explain why they are found to fainter $V$ than the planted ones.
+
+\subsection{From a TESS signal to ground-based images}\label{sec:ground}
+
+A signal was first compared with all orbits of the Minor Planet Center (MPC) and the comet list of JPL. If nothing matched and the summed image looked like a point source, all bound orbits that fit the TESS track were kept, and this set of orbits was used in three steps.
+
+\emph{Second sector.} The orbits predict a region on a CCD in another sector. The whole CCD is searched as before (for A2 and A11 later only a strip of it), and a signal counts if it lies in the region at the right speed. Such pairs are weak evidence on their own. Over the whole survey 99 pairs passed our limit, while control lists that cannot contain real pairs (reversed or displaced signals) gave 38--57. In a later round 114 passed, against 48--83.
+
+\emph{Ground-based images.} Within a few weeks of the sector the region is only arcseconds to an arcminute wide. Some candidates were first seen from the ground in summed difference images of the Zwicky Transient Facility \citep[ZTF;][]{Bellm2019,Masci2019}, A1 in summed CFHT images, and others directly in single images of the Dark Energy Camera \citep[DECam;][]{Flaugher2015}, many of them served by the Legacy Surveys \citep{Dey2019}. The same search was repeated at 50 or more displaced places to see how often chance gives a source as good.
+
+\emph{Prediction.} Each new night improves the orbit, which then predicts images from other years \citep[see][for the general problem]{BernsteinKhushalani2000}. This is the strongest test, because a wrong orbit fails within a few nights. Images came from DECam, MegaCam \citep{Boulade2003} and CFH12K on CFHT, Pan-STARRS1 \citep{Chambers2016}, the Bok, Mayall and SDSS \citep{York2000} telescopes, ZTF, the VLT Survey Telescope, the MPG/ESO 2.2~m telescope and the Mt.~Lemmon Survey.
+
+\subsection{Positions}\label{sec:positions}
+
+Each position in this paper comes from a single image. It is tied to Gaia stars \citep{GaiaMission,GaiaDR3} in the same image, and its time is the middle of the exposure. A second session measured the same images with its own program, in most cases without having seen the first values. A position was accepted if both sessions saw the source at S/N\,$\geq5$ and their two places agreed within 0\farcs1 (A2, A5, A13, A19, A24, A27, A32) or 0\farcs15 (the others and all later additions) per axis. A1 is an exception: its positions are the mean of two programs of one session. Another session had measured the same images before and agreed within 0\farcs08 with an earlier version of these positions, but its values are not part of the mean. Before each report a last session checked the file and refitted the orbit, and for A35 and A36 a GPT session measured every image once more.
+
+A further test asks whether one group of nights is only loosely tied to the others: when the group is left out, the orbits allowed by the rest may not spread by more than 10\arcsec\ at $3\sigma$ at its place. This rule was added late. A11, A14, A35 and A36 passed it before they were reported. The other eight were tested afterwards; A19 as reported fails it (17\arcsec) and passes only with the positions that were added later.
+
+Two public orbit programs were run on the same positions. \texttt{layup} \citep{layup} gives the same orbits as ours for all twelve candidates and \texttt{find\_orb} \citep{findorb} for ten (it was not run on A35 and A36). On 94 images of faint asteroids, our two programs that measured A24 scatter by 0\farcs043 and 0\farcs039, and SExtractor with PSFEx and SCAMP \citep{BertinArnouts1996,Bertin2011,Bertin2006} by 0\farcs046.
+
+\subsection{Orbits and sizes}
+
+For this paper we refitted all twelve orbits with a new program that shares no code with the earlier fits. It integrates the motion under the Sun, the planets and Pluto \citep[DE440;][]{Park2021}, corrects for light time and the position of the observatory, and fits position and velocity at JD~2460000.5 to all positions with their stated errors. The $\chi^2$ of every orbit equals that of an earlier fit to the same positions, which checks the arithmetic but not the data. Elements are osculating (they describe the motion at that date) and refer to the center of mass of the solar system, as in \citet{Han2026}.
+
+The absolute magnitude $H_r$ is the brightness at 1~au from Sun and observer. We compute it for each $r$ image from the distances given by the orbit and a phase slope of 0.14~mag~deg$^{-1}$ \citep{Belskaya2003}, and take the median. For diameters we use $D = 1329\,p_V^{-1/2}\,10^{-H_V/5}$~km \citep{PravecHarris2007}, albedos $p_V$ from 0.25 to 0.04, and $V-r=0.2$. This color follows from the median $g-r=0.5$ of the six candidates measured in both bands and the SDSS transformation.\footnote{\url{https://www.sdss4.org/dr17/algorithms/sdssubvritransform/} (Lupton 2005)} The range of $D$ in Table~\ref{tab:tess} is therefore a range of assumption, not a measurement error.
+
+\section{Results}\label{sec:results}
+
+\begin{figure}
+\centering
+\includegraphics[width=\columnwidth]{figs/fig1_orbits.pdf}
+\caption{Fitted orbits of the twelve candidates seen from (a) above the ecliptic and (b) along it. Dots mark the places at JD~2460000.5 (2023 February 25). Gray circles are the orbits of Jupiter, Saturn, Uranus and Neptune.\label{fig:orbits}}
+\end{figure}
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.98\textwidth]{figs/fig2_detections.pdf}
+\caption{Each candidate in TESS and from the ground. Left of each pair: the sum of the whole sector along the path of the strongest blind signal, $25\times25$ pixels (8\farcm8), with the sector and $z$. Right: one single ground-based image, 24\arcsec\ wide, north up and east left, dark sources on light sky. The cross marks the place of the object. The dark streak beside A1 is not part of the object.\label{fig:stamps}}
+\end{figure*}
+
+\begin{deluxetable*}{lllcccccc}
+\tabletypesize{\scriptsize}
+\tablecolumns{9}
+\setlength{\tabcolsep}{3.5pt}
+\tablecaption{Detections, brightness and size\label{tab:tess}}
+\tablehead{\colhead{Name} & \colhead{Blind TESS signal ($z$)} & \colhead{At a predicted place ($z$)} & \colhead{Rate} & \colhead{Distance} & \colhead{Telescopes} & \colhead{$r$} & \colhead{$H_r$} & \colhead{$D$} \\
+\colhead{} & \colhead{} & \colhead{} & \colhead{(pix d$^{-1}$)} & \colhead{(au)} & \colhead{} & \colhead{(mag)} & \colhead{(mag)} & \colhead{(km)}}
+\startdata
+\input{tab_tess}
+\enddata
+\tablenotetext{a}{A later version of the search gives $z=6.46$ in S61, just under the limit of 6.5.}
+\tablenotetext{b}{No blind signal in a second sector. Sums along the predicted path gave S/N 6.3 for A35 in S107 (limit 6) and 5.9 in S1 (just under it), and only 2.3 for A36 in S56, where 4.5 was expected.}
+\tablecomments{Rate is for the strongest blind signal. Distance is the heliocentric range over the measured positions. Telescopes: B Bok, C CFHT, D Blanco/DECam, E MPG/ESO 2.2 m, M Mt.\ Lemmon, P Pan-STARRS1, S SDSS, V VST, Y Mayall, Z ZTF. $r$ is the range of the medians of each year; the telescopes are not on one common scale. $H_r$ rests on a single $r$ image for A24. $D$ is for albedos of 0.25 to 0.04.}
+\end{deluxetable*}
+
+\subsection{The twelve candidates}
+
+Table~\ref{tab:tess} and Figure~\ref{fig:stamps} give the detections, and Table~\ref{tab:orbits} and Figure~\ref{fig:orbits} the orbits. The numbers run from A1 to A36 because every signal of interest got one; the missing numbers belong to signals that failed, that others had found, that are still open, or that have weaker evidence (Section~\ref{sec:other}). All \NPos\ positions are in Table~\ref{tab:positions}.
+
+Nine candidates have prograde orbits with semimajor axes beyond that of Neptune. A1, A5 and A36 have $e<0.17$ and perihelia of 38--45~au, as in the classical Kuiper belt, with inclinations of $28^\circ$--$31^\circ$. A11, A13 and A27 have perihelia of 32--35~au and $a=55$--69~au. A2, A32 and A35 come inside the orbit of Neptune (perihelia of 21.2, 19.8 and 27.6~au), as many scattering objects do \citep{Gladman2008}. The semimajor axis of A5 lies within 0.1~au of the 2:1 resonance with Neptune (47.7~au), and that of A13 within 0.1~au of the 7:2 resonance (69.3~au). We have not integrated the orbits over long times, so we cannot assign classes or resonances, and with so many resonances a chance match is likely.
+
+\begin{deluxetable*}{lllllllllcc}
+\tabletypesize{\scriptsize}
+\tablecolumns{11}
+\setlength{\tabcolsep}{2.6pt}
+\tablecaption{Barycentric osculating elements at JD 2460000.5 (TDB)\label{tab:orbits}}
+\tablehead{\colhead{Name} & \colhead{$a$ (au)} & \colhead{$e$} & \colhead{$i$ (deg)} & \colhead{$\Omega$ (deg)} & \colhead{$\omega$ (deg)} & \colhead{$M$ (deg)} & \colhead{$q$ (au)} & \colhead{Images} & \colhead{$N/n$} & \colhead{$\chi^2$/dof}}
+\startdata
+\input{tab_orbits}
+\enddata
+\tablecomments{Ecliptic and equinox J2000. Numbers in parentheses are the formal $1\sigma$ errors of the fit in units of the last digits; they do not include systematic errors, and the positions were selected with the help of the orbit, so the true errors are larger. Images gives the years of the first and last image. $N/n$ is the number of positions and of nights. The names used in the reports to the MPC are TMO0003 for A1 and TMOA02 to TMOA36 for the others.}
+\end{deluxetable*}
+
+A14 and A24 have perihelia of 14.9 and 14.8~au and semimajor axes of 27.0 and 22.1~au, inside that of Neptune, which is a common definition of a Centaur. A24 stays inside the orbit of Neptune, while A14 reaches 39~au. A19 moves backward ($i=108^\circ$) on a very long orbit with $a\approx245$~au. All our images show it on the way in, 30 to 24~au from the Sun, and it reaches its perihelion of 20.1~au around 2030. Its $a$ therefore rests on a short piece of the orbit. With all 11 nights, $a$ stays between 245.37 and 245.43~au when any one night is left out; with the six nights that were reported it ranges from 244.4 to 246.5~au.
+
+\subsection{How well the orbits fit}
+
+\begin{figure*}
+\centering
+\includegraphics[width=0.92\textwidth]{figs/fig4_residuals.pdf}
+\caption{(a) Residuals of all \NPos\ positions from the twelve orbits, divided by their stated errors. Dotted lines mark $\pm2$. (b) Each night left out of the fit in turn: distance between the measured and the predicted place in units of its error (including the error of the prediction), compared with the distribution expected if the errors were exact.\label{fig:resid}}
+\end{figure*}
+
+The fits have $\chi^2=\ChiTot$ for \DofTot\ degrees of freedom in total, and the residuals scatter by \ResSig\ of the stated errors, so these errors are somewhat too large (Figure~\ref{fig:resid}a). The largest single residual is $\ResMax\sigma$. We then removed each of the \NNight\ nights in turn, fitted the rest and predicted the night. In \NIn\ cases (97\%; 91\% would be expected for exact errors) the measured place lies within $2\sigma$ in both coordinates, and the median distance is \LooMed\arcsec\ (Figure~\ref{fig:resid}b). The largest is \LooMax\arcsec, for the first night of A13, where the prediction is uncertain by 0\farcs8. This test shows that the accepted positions of each candidate are consistent with one orbit. It is not independent of how they were found: most images were chosen with an earlier version of the same orbit, and some positions were left out for various reasons, one of them because it lay $4\sigma$ from the orbit (Appendix~\ref{sec:notes}).
+
+The tracks in TESS were not used in these fits. Where this was compared, they mostly pass within 7\arcsec\ of the ground-based orbits, a third of a TESS pixel.
+
+\subsection{Known objects and earlier finds}\label{sec:known}
+
+Without using their positions, the search found 442 signals that match cataloged objects (Table~\ref{tab:counts}). A further 38 match, or probably match, objects that other people had reported and that the program's own catalog match did not name. Among them are TESS TNO-8, TNO-9 and Candidate-5 of \citet{Han2026}, very probably their Candidates~1 and 3, and at least four objects of \citet{Cerati2026}. Those are finds of these teams and not ours.
+
+We compared the twelve candidates with the MPC orbits and unlinked sightings, with the JPL \citep{Giorgini1996} and SkyBoT \citep{Berthier2006} services, and with the lists of \citet{Han2026}, \citet{Cerati2026} and others; the table of the Dark Energy Survey \citep{Bernardinelli2022} was read separately for only five of them. For most of them we compared published positions at their own dates; this check is weaker for A14, and was less strict for A35 and A36. Nothing matched, but this does not prove that they were unknown. The eight candidates of \citet{Han2026} have no published positions and could be compared by sector, CCD and orbit only, so one or more of ours may be among them. Two Centaurs that another group keeps closed until 2027 and about 110 objects whose positions \citet{Cerati2026} holds back could not be compared. The CFHT images of A11 from 2012 were taken for a survey of distant objects, the best image of A35 belongs to such a program (2016B-0288), and other teams have searched the DECam images that hold A36 for distant objects.
+
+\subsection{Other signals}\label{sec:other}
+
+Three more candidates, A4, A16 and A29, are seen on 6, 8 and 3 nights in DECam images but were not reported, because their evidence is weaker or was not measured twice. Two, A3 and A21, appear only in sums of many images and never in a single one.
+
+Two pairs of strong signals are contradicted by the ground. P1 was found in Sectors 70 and 83, a year apart, with $z=11.5$ and 11.0, and one orbit near 9~au fits both; none of 65,200 chance pairs did as well. But a deep DECam image that should show it at S/N\,$>30$ shows nothing. A9 has $z=27$ and 23 in Sectors 11 and 37 and fits a retrograde, nearly parabolic orbit, while the only ground-based source near its place has a tenth of the light. We do not know what either of them is. They show that even two strong TESS signals on one orbit are not enough.
+
+A separate search of the on-board detections published with Gaia DR4\footnote{\url{https://www.cosmos.esa.int/web/gaia/dr4}} for objects at 5.5--30~au gave 534 objects, all of them known.
+
+\section{Limits of this work}\label{sec:limits}
+
+\emph{No human expert has checked it.} ``Checked'' in this paper always means that another AI session repeated the work. Such sessions can share the same mistakes. The best remedy is for someone who measures such objects for a living to look at the images.
+
+\emph{Order of rules and results.} For A1, A5, A29 and part of A27 the repository cannot prove that the rule was written before the image was opened. Some tests were changed after a first failure. The object A19 was first missed in the DECam images because of an error in a star mask, and was found when the search was repeated.
+
+\emph{A36 is the weakest of the twelve.} Its first review gave four accepted positions where our rules ask for five; a second measurement gave more. It has one blind TESS sector, and the test in a second sector failed. Without two faint SDSS images from 2000, one of our rules would fail narrowly (10\farcs6 against a limit of 10\arcsec).
+
+\emph{Astrometry in TESS.} Against stars, half of our TESS positions are off by more than 1\farcs9. This error was at first left out when sectors were linked. It does not affect Table~\ref{tab:orbits}, which uses ground-based positions only.
+
+\emph{Brightness.} Magnitudes from different telescopes differ by up to 0.3--0.5~mag for the same candidate, and we did not find out why. The largest change, 1.1~mag between 2009 and 2018 for A14, is mostly due to its distance, which fell from 18.1 to 14.9~au and accounts for 0.9~mag.
+
+\emph{Search.} In the slow range our speed grid is 2.5 times coarser than that of \citet{Han2026}, and only grid signals above 6.0 are refined, so some objects near the limit are lost. Our signals with $z\geq7.5$ include many false ones, and 64 signals from one sector were still open when the survey was summarized. The fields were not chosen evenly, and the yield should not be used to estimate how many such objects exist.
+
+\section{Discussion}
+
+Like \citet{Han2026}, we find that a blind search of TESS images followed by a test in public archives leads to moderately bright objects on inclined orbits, away from the ecliptic, where most deep surveys have not looked. Several of our candidates had been imaged from the ground many times by surveys built for other purposes. Two things made them visible: the TESS sum gives a path good to arcseconds for some weeks, and public archives hold deep images of the same weeks. The faster range adds A14, A19 and A24, which moved at 7--9~\pxd. A2 and A32 moved at 6.2--6.3~\pxd, just above the limit of \citet{Han2026}.
+
+Signals from TESS alone are not enough. Of the pairs of signals that fit one orbit, about half are expected by chance, and P1 and A9 show that strong pairs can also mislead. Candidates from one sector can fail as well: neither of the two candidates of \citet{Rice2020} that were followed up was recovered from the ground \citep{delaFuente2022}. What separates the twelve candidates of this paper from our other signals is that their orbits predicted places in images taken years earlier or later, and that a source was there.
+
+The agents worked for two days, most of them at the same time. They made mistakes that a specialist might have avoided: times in one file that ignored the light travel time, errors of the TESS sky positions left out at first, one assumed color for all objects, and positions that were public for 74~s while a session that was meant to be blind was still measuring. The sessions found and recorded these errors themselves. In the review of this paper they found more, among them a wrong color in the size estimates and several statements about our procedure that did not hold for every candidate. We cannot say how many remain.
+
+The most useful next steps are new images of the twelve candidates, starting with A36 and A19; a check by the teams whose programs took the archival images; and one deep image each of the predicted places of A9 and P1.
+
+\section*{Use of AI}
+
+Language models did the research and wrote the text and figures of this paper, as described in Section~\ref{sec:agents}. They are tools and not authors. arXiv requires a human author who takes responsibility for a paper. The author of this one is not an astronomer and cannot confirm its findings as an expert would.
+
+\begin{acknowledgments}
+This work uses public data only. We thank the teams that built and ran the surveys and archives listed here and made their images public. It includes data collected by the TESS mission, funded by NASA's Science Mission Directorate and obtained from the Mikulski Archive for Space Telescopes; images from the Dark Energy Camera at the V\'{\i}ctor M. Blanco 4~m telescope and from the Mayall and Bok telescopes, obtained from the Astro Data Archive at NSF's NOIRLab and the Legacy Surveys; from MegaCam at the Canada-France-Hawaii Telescope, through the Canadian Astronomy Data Centre; from Pan-STARRS1, the Zwicky Transient Facility, the Sloan Digital Sky Survey, the ESO Science Archive and the Mt.\ Lemmon Survey; and data from the ESA mission Gaia. It made use of data and services provided by the International Astronomical Union's Minor Planet Center and by the Jet Propulsion Laboratory.
+\end{acknowledgments}
+
+\section*{Data and code}
+
+All programs, results, failed tests and reviews are public at \url{https://github.com/darshp848/tess-moving-objects}. The scripts, tables and review notes of this paper are in its folder \texttt{paper}. The candidates are listed at \url{https://skydex.org/tmo0003-tess-decam-tno-candidate} (A1) and \url{https://skydex.org/tess-archive-distant-object-candidates} (the others), an open list without expert review. The positions were sent to the MPC on 2026 December 24 and 25, except for the ten marked in Table~\ref{tab:positions}, which were measured later. Its computer accepted the files for processing, which is a check of the format only.
+
+\facilities{TESS, Blanco (DECam), CFHT (MegaCam, CFH12K), PS1, PO:1.2m (ZTF), Bok (90Prime), Mayall (Mosaic-3), Sloan, VST, Max Planck:2.2m, SO:1.5m, Gaia, MAST, CADC, IRSA}
+\software{Astropy \citep{Astropy2022}, NumPy \citep{Harris2020}, SciPy \citep{Virtanen2020}, Matplotlib \citep{Hunter2007}, Numba \citep{Lam2015}, SExtractor \citep{BertinArnouts1996}, PSFEx \citep{Bertin2011}, SCAMP \citep{Bertin2006}, find\_orb \citep{findorb}, layup \citep{layup}}
+
+\appendix
+
+\section{Notes on the objects}\label{sec:notes}
+
+These notes give the main doubts. ``Displaced'' refers to the same test repeated at places where the candidate is not. Nights here include sums of several images from one night, which are not in Table~\ref{tab:positions}.
+
+\emph{A1.} Two sectors; the second signal ($z=6.7$) is below the survey limit, and displaced copies do as well in 3\% of cases. Sums along the orbit fitted to the ground-based images alone give nearly the same strengths in both sectors. Sums of Mt.~Lemmon images give S/N 28, with none of 691 displaced sets as high. It cannot be proven that the rules for the first DECam images were written before the look; counted strictly, 4 images on 4 nights pass them.
+
+\emph{A2.} Three sectors and five telescopes, 2009--2024. Its brightness differs by up to 0.5~mag between telescopes. Five of its 15 images are faint (S/N 5.4--6.4), all from Pan-STARRS1.
+
+\emph{A5.} Only three DECam nights pass every condition, and a test on a known object of similar brightness failed. A fourth sector (S88) showed nothing, which is a weak test. Two sessions disagreed about 2023 January 28; a third found the higher value right.
+
+\emph{A11.} Three sectors. The two oldest images (2010 and 2011) are faint and show it brighter than expected. The images of 2010--2017 were found with an orbit that already included TESS, so that search was not blind.
+
+\emph{A13.} Its first TESS signal is below our limit, and the pair of sectors alone is no better than chance, so the evidence is the ground-based images, with S/N near 40 in the best single images. One planned test failed. The arc is only two years, and $a$ moves by up to 0.15~au when one night is left out.
+
+\emph{A14.} Two of eleven tests failed. The nights of 2009 and 2018 are joined by two sets of faint images. A later test with 77 other Pan-STARRS1 images found it at the predicted place at S/N 14, with none of 1000 displaced sets as high. A CFHT position of 2020 December 17 was left out because it lies $4\sigma$ from the orbit.
+
+\emph{A19.} Four sectors, one of them predicted within half a pixel. All positions come from one telescope. A known object measured as a control came out 4\arcsec\ from its JPL place. The positions of 2013--2021 that were added later have mostly a single faint image per night, and nine more images were left out, six of them because the archive flags their pixels.
+
+\emph{A24.} Three sectors, whose orbit alone predicted a DECam image of 2018 to 2\farcs5. Two more nights show it but failed the rule, and so did a known object measured as a control. Eleven of the 17 reported nights have a single image.
+
+\emph{A27.} One sector. The TESS track alone led to eight DECam images of one month. One night did not meet its rule.
+
+\emph{A32.} Two sectors, both blind; a sum along the predicted path in a third (S64) gave S/N 5.9 and was not counted. The orbit from 2018--2021 predicted images of 2022, 2024 and 2025 within 1\farcs5. Eight of its 14 reported images were measured by two GPT sessions and not by Claude.
+
+\emph{A35.} One blind sector. The orbit predicted an image of 2016 that had not been opened, where the source stands at S/N 47, 0\farcs5 from the place. In one image of 2024 the source looks 30\% broader than stars. Six weaker positions were left out; they agree with the orbit.
+
+\emph{A36.} See Section~\ref{sec:limits}. The three SDSS positions of 2000 and 2001 are faint (S/N 7--8). Two more positions were left out because a reviewer doubted them; both lie on the orbit.
+
+\section{Positions}
+
+\startlongtable
+\begin{deluxetable*}{llrrcccccrr}
+\tabletypesize{\scriptsize}
+\tablecaption{Measured positions\label{tab:positions}}
+\tablehead{\colhead{Name} & \colhead{Mid-exposure (UTC)} & \colhead{R.A.\ (deg)} & \colhead{Decl.\ (deg)} & \colhead{$\sigma_{\alpha}$ (\arcsec)} & \colhead{$\sigma_{\delta}$ (\arcsec)} & \colhead{Mag.} & \colhead{Band} & \colhead{Code} & \colhead{$\Delta\alpha$ (\arcsec)} & \colhead{$\Delta\delta$ (\arcsec)}}
+\startdata
+\input{tab_positions}
+\enddata
+\tablenotetext{a}{Measured after the report to the MPC and not submitted.}
+\tablecomments{J2000 (ICRS). $\sigma_\alpha$ and $\Delta\alpha$ include the factor $\cos\delta$. Code is the MPC observatory code. $\Delta$ is the residual from the orbit in Table~\ref{tab:orbits}, observed minus computed.}
+\end{deluxetable*}
+
+\bibliography{refs}
+\bibliographystyle{aasjournalv7}
+\end{document}

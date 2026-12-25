@@ -1,0 +1,70 @@
+range,z_min,forward,forward_known,forward_not_matched,reversed
+slow,6.5,1090,377,713,555
+slow,6.75,716,359,357,240
+slow,7.0,554,346,208,103
+slow,7.25,472,329,143,45
+slow,7.5,423,316,107,28
+slow,7.75,385,301,84,17
+slow,8.0,358,289,69,11
+slow,8.25,336,281,55,7
+slow,8.5,321,273,48,5
+slow,8.75,297,261,36,4
+slow,9.0,282,252,30,0
+slow,9.25,264,235,29,0
+slow,9.5,253,226,27,0
+slow,9.75,240,218,22,0
+slow,10.0,230,209,21,0
+slow,10.25,218,200,18,0
+slow,10.5,210,193,17,0
+slow,10.75,197,183,14,0
+slow,11.0,190,177,13,0
+slow,11.25,184,173,11,0
+slow,11.5,178,168,10,0
+slow,11.75,171,164,7,0
+slow,12.0,168,161,7,0
+"fast, under 14 px/day",6.5,2532,104,2428,2093
+"fast, under 14 px/day",6.75,1005,104,901,702
+"fast, under 14 px/day",7.0,444,103,341,232
+"fast, under 14 px/day",7.25,265,100,165,79
+"fast, under 14 px/day",7.5,196,100,96,33
+"fast, under 14 px/day",7.75,172,99,73,19
+"fast, under 14 px/day",8.0,156,95,61,9
+"fast, under 14 px/day",8.25,140,93,47,6
+"fast, under 14 px/day",8.5,133,91,42,6
+"fast, under 14 px/day",8.75,127,89,38,5
+"fast, under 14 px/day",9.0,122,87,35,5
+"fast, under 14 px/day",9.25,113,83,30,5
+"fast, under 14 px/day",9.5,108,79,29,3
+"fast, under 14 px/day",9.75,99,76,23,2
+"fast, under 14 px/day",10.0,94,75,19,1
+"fast, under 14 px/day",10.25,90,74,16,0
+"fast, under 14 px/day",10.5,87,73,14,0
+"fast, under 14 px/day",10.75,84,71,13,0
+"fast, under 14 px/day",11.0,83,71,12,0
+"fast, under 14 px/day",11.25,83,71,12,0
+"fast, under 14 px/day",11.5,81,70,11,0
+"fast, under 14 px/day",11.75,79,69,10,0
+"fast, under 14 px/day",12.0,77,67,10,0
+"fast, 14 px/day and more",6.5,4011,28,3983,2137
+"fast, 14 px/day and more",6.75,1618,28,1590,650
+"fast, 14 px/day and more",7.0,667,27,640,198
+"fast, 14 px/day and more",7.25,296,26,270,57
+"fast, 14 px/day and more",7.5,158,26,132,18
+"fast, 14 px/day and more",7.75,101,26,75,6
+"fast, 14 px/day and more",8.0,67,26,41,3
+"fast, 14 px/day and more",8.25,50,24,26,2
+"fast, 14 px/day and more",8.5,47,24,23,2
+"fast, 14 px/day and more",8.75,41,23,18,2
+"fast, 14 px/day and more",9.0,39,23,16,2
+"fast, 14 px/day and more",9.25,36,23,13,2
+"fast, 14 px/day and more",9.5,34,22,12,2
+"fast, 14 px/day and more",9.75,34,22,12,1
+"fast, 14 px/day and more",10.0,32,21,11,1
+"fast, 14 px/day and more",10.25,31,21,10,1
+"fast, 14 px/day and more",10.5,29,20,9,1
+"fast, 14 px/day and more",10.75,28,20,8,1
+"fast, 14 px/day and more",11.0,28,20,8,1
+"fast, 14 px/day and more",11.25,26,18,8,1
+"fast, 14 px/day and more",11.5,26,18,8,1
+"fast, 14 px/day and more",11.75,24,17,7,1
+"fast, 14 px/day and more",12.0,24,17,7,1
