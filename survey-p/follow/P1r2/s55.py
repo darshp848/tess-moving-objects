@@ -81,6 +81,21 @@ def known_():
     json.dump(A, open(D / 'ast.json', 'w')); near = {k: v for k, v in A.items() if any(X0 - 20 < q[1] < X1 + 20 and -20 < q[2] < R1 + 20 for q in v)}; print('objects to V 20:', len(A), 'near these rows:', len(near), 'days without answer', len(bad), bad[:1])
 
 
+def jpl():
+    """SkyBoT gives places from the Earth's centre although TESS (C57) was asked: up to 20 px off. So the list is SkyBoT's, the places are JPL's, seen from TESS."""
+    A = json.load(open(D / 'ast.json')); t = np.load(D / 'c55.npz')['t']; w = wcs(); L = [n for n, q in A.items() if any(X0 - 50 < p[1] < X1 + 50 and -50 < p[2] < R1 + 50 for p in q)]; Z = {}; bad = []
+    def one(n):
+        p = dict(format='text', COMMAND=f"'{n};'", OBJ_DATA="'NO'", MAKE_EPHEM="'YES'", EPHEM_TYPE="'OBSERVER'", CENTER="'500@-95'", START_TIME=f"'JD{2457000 + t[0] - .3:.4f}'", STOP_TIME=f"'JD{2457000 + t[-1] + .3:.4f}'", STEP_SIZE="'12h'", TIME_TYPE="'TT'", QUANTITIES="'1,9'", CSV_FORMAT="'YES'", ANG_FORMAT="'DEG'", CAL_FORMAT="'JD'", EXTRA_PREC="'YES'")
+        try: r = fi.get('https://ssd.jpl.nasa.gov/api/horizons.api', p, timeout=60, tries=4).text
+        except IOError: return n, None
+        return n, [[float(v) for v in np.array(l.split(','))[[0, 3, 4]]] for l in r.split('$$SOE')[1].split('$$EOE')[0].strip().split('\n')] if '$$SOE' in r else None
+    with ThreadPoolExecutor(4) as ex:
+        for n, q in ex.map(one, L):
+            if q is None: bad.append(n); continue
+            q = np.array(q); x, y = known.sky2pix(w, q[:, 1], q[:, 2]); Z[n] = [[float(a - 2457000), float(b), float(c), A[n][0][3]] for a, b, c in zip(q[:, 0], x, y) if np.isfinite(b)]
+    json.dump(Z, open(D / 'ast_jpl.json', 'w')); print('asteroids asked', len(L), 'placed', len(Z), 'not found', len(bad), bad[:12])
+
+
 def bundle(t):
     """Pixel paths of the allowed orbits at bin times t (barycentric BTJD), one of each kind."""
     P = json.load(open(out('P1r2') / 'cloud.json')); C = cloud_of(P, n=2000, seed=1); O = known.tess(55); w = wcs(); u = known.sky2unit(*w.all_pix2world([[1075, 47]], 0)[0]); tn = np.linspace(t[0] - .1, t[-1] + .1, 15); ts = tn - np.array([O(a) @ u for a in tn]) / core.C; X = np.empty((len(C.X), 15, 2)); ob = np.array([O(a) for a in ts])
@@ -91,7 +106,7 @@ def bundle(t):
 
 def run():
     from search import prf
-    z = np.load(D / 'c55.npz'); t = z['t']; d, var, st = clean(z['c']); A = json.load(open(D / 'ast.json')) if (D / 'ast.json').exists() else {}; nm = 0; yy, xx = np.mgrid[R0:R1, X0:X1]
+    z = np.load(D / 'c55.npz'); t = z['t']; d, var, st = clean(z['c']); A = json.load(open(D / 'ast_jpl.json')) if (D / 'ast_jpl.json').exists() else {}; nm = 0; yy, xx = np.mgrid[R0:R1, X0:X1]
     for q in A.values():
         q = np.array(sorted(q))
         if len(q) < 2: continue
@@ -127,4 +142,4 @@ def part(d, iv, p, sel, ST, g, u, v):
     return (n / np.sqrt(max(e, 1e-12)),), e
 
 
-if __name__ == '__main__': [dict(head=head, get=get, known=known_, run=run)[a]() for a in sys.argv[1:]]
+if __name__ == '__main__': [dict(head=head, get=get, known=known_, jpl=jpl, run=run)[a]() for a in sys.argv[1:]]
