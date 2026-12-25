@@ -29,13 +29,18 @@ How: every public difference image that holds the middle of the cloud; own star 
 | C4 | 65 / 20 | 22.1 | 8 / 4 | 7.6 | 7.7 (median 6.7) | 0.024 | 11 of 20, 0 of 20 | 11, 0 | no decision: images too shallow |
 | C5 | 29 / 21 | 22.4 | 6 / 3 | 7.0 | 7.0 (median 6.2) | 0.018 | 3 of 20, 0 of 20 | 3, 0 | no decision: images too shallow |
 | C19 | 67 / 10 | 22.1 | 21 / 11 | 5.1 | 5.9 (median 4.8) | 0.260 | 20 of 20, 20 of 20 | 20, 20 | false by F1: 0 of 120 stars 0.7 mag fainter lost |
-| C10 | 78 / 10 | 22.3 | 9 / 5 | 15.8 | 18.1 (median 11.8) | 0.225 | 0 of 20, 0 of 20 | 0, 0 | no decision: images too shallow |
-| C35 | 60 / 26 | 22.3 | 13 / 7 | 15.4 | 12.8 (median 6.2) | 0.006 | 3 of 20, 0 of 20 | 0, 0 | POINTER, then passed on 52 unused images (S/N 15.3): see below |
-| C46 | 60 / 27 | 22.4 | 10 / 5 | 6.2 | 7.4 (median 6.5) | 0.888 | 18 of 20, 0 of 20 | 18, 3 | no decision: images too shallow |
-| C44 | 54 / 24 | 22.6 | 8 / 4 | 9.6 | 9.5 (median 6.7) | 0.006 | 1 of 20, 0 of 20 | 0, 0 | POINTER: above all moved clouds; needs unused images |
+| C27 | 18 / 11 | 22.4 | 4 / 2 | 6.5 | 7.4 (median 6.2) | 0.296 | 0 of 20, 0 of 20 | 1, 0 | no decision: images too shallow |
+| C10 | 78 / 10 | 22.3 | 9 / 5 | 15.8 | 18.1 (median 11.8) | 0.225 | 0 of 20, 0 of 20 | 0, 0 | no decision: star leftovers |
+| C35 | 60 / 26 | 22.3 | 13 / 7 | 15.4 | 12.8 (median 6.2) | 0.006 | 3 of 20, 0 of 20 | 0, 0 | POINTER, then passed on unused images (S/N 15.3): see below |
+| C46 | 60 / 27 | 22.4 | 10 / 5 | 6.2 | 7.4 (median 6.5) | 0.888 | 18 of 20, 0 of 20 | 18, 3 | no decision: images too shallow; at the TESS brightness 18 of 20 would be found |
+| C44 | 54 / 24 | 22.6 | 8 / 4 | 9.6 | 9.5 (median 6.7) | 0.006 | 1 of 20, 0 of 20 | 0, 0 | POINTER, then passed on unused images (S/N 7.1): see below |
 | C49 | 39 / 16 | 22.5 | 5 / 3 | 6.2 | 6.6 (median 5.9) | 0.183 | 4 of 20, 0 of 20 | 6, 1 | no decision: images too shallow |
-| C67 | 59 / 24 | 22.6 | 11 / 6 | 6.3 | 7.6 (median 6.7) | 0.899 | 18 of 20, 2 of 20 | 18, 4 | no decision: images too shallow |
-| C50 | 54 / 26 | 22.7 | 6 / 3 | 6.9 | 6.8 (median 5.9) | 0.006 | 6 of 20, 0 of 20 | 4, 0 | POINTER: above all moved clouds; needs unused images |
+| C67 | 59 / 24 | 22.6 | 11 / 6 | 6.3 | 7.6 (median 6.7) | 0.899 | 18 of 20, 2 of 20 | 18, 4 | no decision: images too shallow; at the TESS brightness 18 of 20 would be found |
+| C61 | 26 / 17 | 22.6 | 4 / 2 | 6.1 | 7.0 (median 6.2) | 0.663 | 0 of 20, 0 of 20 | 0, 0 | no decision: images too shallow |
+| C54 | 36 / 24 | 22.4 | 6 / 3 | 8.9 | 7.5 (median 6.1) | 0.006 | 0 of 20, 0 of 20 | 0, 0 | POINTER: above all moved clouds; needs unused images |
+| C47 | 12 / 7 | 22.7 | 3 / 1 | 5.0 | 5.7 (median 4.6) | 0.172 | 0 of 20, 0 of 20 | 1, 0 | no decision: images too shallow |
+| C50 | 54 / 26 | 22.7 | 6 / 3 | 6.9 | 6.8 (median 5.9) | 0.006 | 6 of 20, 0 of 20 | 4, 0 | POINTER, then passed on unused images (S/N 7.1, small margin): see below |
+| C57 | 56 / 30 | 22.9 | 6 / 3 | 8.4 | 8.3 (median 6.1) | 0.006 | 0 of 20, 0 of 20 | 0, 0 | POINTER; no usable unused images in ZTF |
 | C13 | 48 / 25 | 22.2 | 13 / 7 | 5.8 | 6.9 (median 6.1) | 0.923 | 19 of 20, 1 of 20 | 19, 3 | not there at the TESS brightness; fainter by 0.7 mag not excluded. Counts against it; open |
 | C72 | 32 / 19 | 21.9 | 12 / 6 | 6.0 | 6.8 (median 5.6) | 0.106 | 20 of 20, 2 of 20 | 20, 11 | not there at the TESS brightness; fainter by 0.7 mag not excluded. Counts against it; open |
 <!-- end -->
@@ -44,8 +49,19 @@ How: every public difference image that holds the middle of the cloud; own star 
 **More planted stars for C16.** 80 further stars at r 21.65: 34 do not beat the highest moved cloud (13.1), 9 give no more than the best place of the true cloud (7.0). With the first 20: 42 of 100 lost by the letter of F1. **C16 stays open.** At the brightness TESS gives (r 20.95) all 20 planted stars are found with S/N 17.7 or more, so an object as bright as the TESS signal is not there. An earlier note of this session, that all fainter stars exceed the true cloud, rested on 20 stars and was too good; 9 of 80 do not.
 **Empty places.** The 168 moved clouds of each signal are the empty places: by the way p is counted at most one of them can pass, and it would then also raise the limit. No separate set of ten empty tracks was run.
 
-**C35 is there.** The blind search gives S/N 15.4 at the brightness of the TESS signal. Its light fixed a path that was pushed; 52 images of other weeks (33 to 63 days from mid-sector) then gave S/N 15.3 along it, highest of 224 moved copies 3.9. 142 images together: S/N 23.2, r 21.9, a 29.8 au, e 0.37, i 30.1, 18.95 au from the Sun. An independent fitting program puts one orbit through 12 normal places and the TESS track (chance 0.96). Doubts: sums of one ground telescope, made by one program; no single image reaches S/N 5; the lists of known objects are checked by another session. Details: `open/pred/C35.md`.
+## Found again in ZTF sums
+In each case the blind search over the TESS cloud came first, then the places were pushed, then images of other weeks were opened. "Copies" are 224 copies of the same bundle of orbits, moved by 22 arcsec steps. All p values are the lowest the test can give (0.004) unless noted.
 
+| Signal | Blind sum within 32 days | Unused images 32 to 64 days away | Later windows | All images together | Orbit (formal errors) |
+|---|---|---|---|---|---|
+| **C35** | 15.4 (unrelated clouds at most 7.2) | 15.3 (copies at most 3.9) | July and August 2020: 11.9 (4.0); September to November 2020: 17.6 (3.1); December 2020 to February 2021: 8.2 (3.9) | 283 images, S/N 32, r 22.0 | a 29.80 au, e 0.372, i 30.1, 18.95 au from the Sun |
+| **C44** | 9.6 (unrelated under 7.9) | 7.1 (5.0) | June to August 2020: 4.6 (4.4), small margin; <!-- C44s2 -->January to March 2021: not read yet | 126 images, S/N 12.3, r 22.3 | a 10.09 au, e 0.467, i 21.6, 6.19 au from the Sun |
+| **C50** | 6.9 (6.8), only just | 7.1 (6.0), small margin | <!-- C50s -->March to May 2020 and August to November 2019: not read yet | 107 images, S/N 10.6, r 22.3 | 46.2 au from the Sun, i 28.4, a 46 to 48 au, e 0.03 to 0.23 |
+| **C57** | 8.4 (unrelated at most 7.0) | no usable images | | 67 images, S/N 8.6, r 22.3 | 19.1 au from the Sun, i 19.8; a and e loose. Pointer only |
+
+Doubts for all four: sums of one ground telescope, made by one program; no single image reaches S/N 5, so rule 1 of RULES.md is not met by this work alone; the lists of known objects are checked by another session. For C35, C44 and C50 an independent fitting program puts one orbit through the normal places and the TESS track. Details: `open/pred/C35.md`, `C44.md`, `C50.md`, `C57.md`.
+
+## Other notes
 **C25 along its orbit** (Mt Lemmon and two TESS sectors): S/N 4.6 where 6 was asked, not passed; only 9 of 60 planted stars pass, so it decides nothing. `open/pred/C25_ztf.md`.
 
 **C28 = DSO0004, passed control.** C28 is a known object: DSO0004 on SkyDex, a candidate comet reported by Frank Liao on 17 December 2026. This session did not know that while it worked. The spread-out light within 32 days gave an orbit; 42 fresh images 32 to 76 days away then showed it at the places pushed before: S/N 11.0, highest of 224 moved clouds 4.95, p 0.004. The test on two halves of the images within 32 days had not passed (3.7 where 4 was asked). A faint DECam source of 23 January 2021 lies 0.8 arcsec from the place given by the first images. Details: `open/pred/C28.md`.

@@ -5,7 +5,7 @@ import sys, os, io, json, time, warnings, numpy as np, zl, cloud
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from astropy.io import fits; from astropy.wcs import WCS
 warnings.filterwarnings('ignore')
-MARG = 170; NMAX = int(os.environ.get('NMAX', 90)); COL = dict(zg=.7, zr=0., zi=-.2); S = os.environ['S'] + '/ztf/'
+MARG = 170; NMAX = int(os.environ.get('NMAX', 60)); COL = dict(zg=.7, zr=0., zi=-.2); S = os.environ['S'] + '/ztf/'
 def pick(L):
     g = [r for r in L if r['info'] < 33554432 and r['see'] < 4 and r['mlim'] > 19.]
     for r in g: r['w'] = 10**(.8 * (r['mlim'] - COL[r['f']]))

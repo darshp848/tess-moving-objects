@@ -4,7 +4,7 @@ S = os.environ['S'] + '/ztf/res/'; R = os.environ['R']; J = {}; T = []
 def verdict(o):
     if 'sn' not in o: return 'no test: fewer than 3 usable images'
     a, b = o['planted']['V'], o['planted']['V+0.7']; fa, fb = a['and_right_place'] / a['of'], b['and_right_place'] / b['of']
-    if o['p'] < .01: return 'POINTER, then passed on 52 unused images (S/N 15.3): see below' if o['no'] == 'C35' else 'POINTER: above all moved clouds; needs unused images'
+    if o['p'] < .01: return {'C35': 'POINTER, then passed on unused images (S/N 15.3): see below', 'C44': 'POINTER, then passed on unused images (S/N 7.1): see below', 'C50': 'POINTER, then passed on unused images (S/N 7.1, small margin): see below', 'C57': 'POINTER; no usable unused images in ZTF'}.get(o['no'], 'POINTER: above all moved clouds; needs unused images')
     x = f"{S}extra_{o['no']}.json"
     if os.path.exists(x):
         x = json.load(open(x)); n = x['planted'] + b['of']; l = x['lost_by_F1'] + b['of'] - b['and_right_place']; t = f'{l} of {n} stars 0.7 mag fainter lost'
@@ -14,7 +14,7 @@ def verdict(o):
     if fb >= .95: return 'false by F1 (recovery at 0.7 mag fainter 95% or more)'
     if fb >= .8: return 'probably false (F1, 5 to 20% not recoverable); still open'
     if fa >= .95: return 'not there at the TESS brightness; fainter by 0.7 mag not excluded. Counts against it; open'
-    return 'no decision: images too shallow'
+    return 'no decision: ' + ('star leftovers' if o['no'] == 'C10' else 'images too shallow') + (f'; at the TESS brightness {a["and_right_place"]} of {a["of"]} would be found' if fa >= .8 else '')
 order = "K1 K2 K3 C16 C33 C59 C6 C4 C5 C19 C27 C10 C35 C46 C44 C49 C67 C61 C54 C47 C50 C57 C13 C25 C72 C39 C28".split()
 for no in sorted({os.path.basename(f).split('_')[0] for f in glob.glob(S + '*_32.json')}, key=lambda n: order.index(n) if n in order else -1):
     o = json.load(open(f'{S}{no}_32.json')); o['verdict'] = verdict(o) if no[0] == 'C' else 'control'; J[no] = o
