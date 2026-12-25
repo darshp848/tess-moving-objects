@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 03:43 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 03:47 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -53,6 +53,10 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C35 is in a second sector.** S58 1-2, S/N 10.3 in a box of 7 x 1.4 pixels pushed before loading, three years after S17. The prediction came from the ZTF orbit of this session. The joint chance (1.00) is too kind, because the ZTF orbit entered as eight computed places. No second program has repeated it.
 
 **C70 in S106 1-2**: the region is so large that moved bundles reach S/N 9 in the median (limit 11.3), and no planted copy came over the limit. This search says nothing about C70. 150,000 orbits were used instead of the 300,000 written in the rule, because of memory.
+
+**C75 in S106 1-2**: best S/N 5.6, limit 9.2, no planted copy over the limit. It says nothing about C75 (149,900 orbits).
+
+**Not reloaded, for lack of time:** C7 C9 C12 C13 C17 C18 C25 C28 C34 C36 C37 C47 C48 C49 C50 C53 C54 C55 C56 C63 C66 C69 C73 C76 C77 C78 C79 C80.
 
 ## 1. Neighbouring sectors (rule F2)
 S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds moved on the same chip that do as well. Copies = moving stars put into the raw binned frames before cleaning, found at S/N 5 or more within 3 px. "Beat the box" = copies of the same flux that give more than the box does.
@@ -114,6 +118,7 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 |---|---|---|---|---|---|---|---|---|---|---|
 | C25 | S45 2-2 | 5 x 1.5 | 1.00 | 4.8 | 0.002 | 22.86: 2/30 | 23.36: 1/30 | 28/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C28 | S8 2-4 | 713 x 145.2 | 0.96 | 47.9 | 0.003 | 20.79: 2/30 | 21.29: 0/30 | 30/30 | 2 of 2 | passes the written rule |
+| C35 | S58 1-2 | 7 x 1.4 | 1.00 | 10.3 | 0.002 | 22.44: 25/30 | 22.94: 3/30 | 30/30 | 0 of 0 | passes the written rule |
 | C56 | S30 1-1 | 428 x 24.7 | 1.00 | 5.0 | 0.073 | 22.69: 0/30 | 23.19: 0/30 | 26/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C76 | S107 1-3 | 0 x 0.0 | 1.00 | 6.3 | 0.002 | 22.58: 16/30 | 23.08: 4/30 | 26/30 | 0 of 0 | passes the written rule |
 | C76 | S1 1-3 | 0 x 0.0 | 1.00 | 5.9 | 0.002 | 22.55: 10/30 | 23.05: 1/30 | 27/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
@@ -127,6 +132,7 @@ Limit = the larger of 6 and what 1 in 100 moved bundles reach. S/N: coarse searc
 | signal | chip | region px | share on good pixels | S/N | limit | chance | copies over the limit, expected V | 0.5 mag fainter | result |
 |---|---|---|---|---|---|---|---|---|---|
 | C70 | S106 1-2 | 1332 x 187.5 | 0.76 | 6.7 / 6.5 | 11.3 | 0.642 | 22.44: 0/20 | 22.94: 0/20 | not seen |
+| C75 | S106 1-2 | 1050 x 137.6 | 0.81 | 5.6 / 5.8 | 9.2 | 0.218 | 22.78: 0/20 | 23.28: 0/20 | not seen |
 
 ## 2. First sector loaded again, cleaned in another way (rules F3, F4)
 Best path within 2 px of the survey's path. Copies have the survey's V and were put in beside the path. Width: signal over star, long x short axis; in brackets the value that 95% of single copies stay under. Halves: weaker over stronger flux (difference in sigma).

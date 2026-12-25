@@ -49,3 +49,7 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C35 is in a second sector.** S58 1-2, S/N 10.3 in a box of 7 x 1.4 pixels pushed before loading, three years after S17. The prediction came from the ZTF orbit of this session. The joint chance (1.00) is too kind, because the ZTF orbit entered as eight computed places. No second program has repeated it.
 
 **C70 in S106 1-2**: the region is so large that moved bundles reach S/N 9 in the median (limit 11.3), and no planted copy came over the limit. This search says nothing about C70. 150,000 orbits were used instead of the 300,000 written in the rule, because of memory.
+
+**C75 in S106 1-2**: best S/N 5.6, limit 9.2, no planted copy over the limit. It says nothing about C75 (149,900 orbits).
+
+**Not reloaded, for lack of time:** C7 C9 C12 C13 C17 C18 C25 C28 C34 C36 C37 C47 C48 C49 C50 C53 C54 C55 C56 C63 C66 C69 C73 C76 C77 C78 C79 C80.
