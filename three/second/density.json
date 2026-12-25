@@ -1,0 +1,191 @@
+[
+ {
+  "image": "decam-769111-S31",
+  "area_arcsec2": 559432,
+  "per_arcsec2_sn3.5": 0.004108,
+  "per_arcsec2_sn5": 0.002025,
+  "per_arcsec2_sn7": 0.001332
+ },
+ {
+  "image": "decam-770000-N27",
+  "area_arcsec2": 565746,
+  "per_arcsec2_sn3.5": 0.003579,
+  "per_arcsec2_sn5": 0.0019,
+  "per_arcsec2_sn7": 0.001319
+ },
+ {
+  "image": "decam-770001-N27",
+  "area_arcsec2": 565984,
+  "per_arcsec2_sn3.5": 0.004281,
+  "per_arcsec2_sn5": 0.002279,
+  "per_arcsec2_sn7": 0.001625
+ },
+ {
+  "image": "decam-771013-S24",
+  "area_arcsec2": 561409,
+  "per_arcsec2_sn3.5": 0.004941,
+  "per_arcsec2_sn5": 0.002713,
+  "per_arcsec2_sn7": 0.001874
+ },
+ {
+  "image": "decam-771864-S18",
+  "area_arcsec2": 566242,
+  "per_arcsec2_sn3.5": 0.004915,
+  "per_arcsec2_sn5": 0.00257,
+  "per_arcsec2_sn7": 0.001672
+ },
+ {
+  "image": "decam-771865-S17",
+  "area_arcsec2": 566765,
+  "per_arcsec2_sn3.5": 0.005298,
+  "per_arcsec2_sn5": 0.002867,
+  "per_arcsec2_sn7": 0.00199
+ },
+ {
+  "image": "decam-771867-S17",
+  "area_arcsec2": 566304,
+  "per_arcsec2_sn3.5": 0.005711,
+  "per_arcsec2_sn5": 0.003242,
+  "per_arcsec2_sn7": 0.002259
+ },
+ {
+  "image": "decam-965681-N24",
+  "area_arcsec2": 565271,
+  "per_arcsec2_sn3.5": 0.001812,
+  "per_arcsec2_sn5": 0.00135,
+  "per_arcsec2_sn7": 0.001047
+ },
+ {
+  "image": "decam-967823-S14",
+  "area_arcsec2": 559209,
+  "per_arcsec2_sn3.5": 0.004009,
+  "per_arcsec2_sn5": 0.002512,
+  "per_arcsec2_sn7": 0.001817
+ },
+ {
+  "image": "decam-967824-S14",
+  "area_arcsec2": 559149,
+  "per_arcsec2_sn3.5": 0.003977,
+  "per_arcsec2_sn5": 0.00252,
+  "per_arcsec2_sn7": 0.001896
+ },
+ {
+  "image": "decam-815828-S19",
+  "area_arcsec2": 563864,
+  "per_arcsec2_sn3.5": 0.003965,
+  "per_arcsec2_sn5": 0.002715,
+  "per_arcsec2_sn7": 0.002153
+ },
+ {
+  "image": "decam-815832-N3",
+  "area_arcsec2": 568403,
+  "per_arcsec2_sn3.5": 0.003712,
+  "per_arcsec2_sn5": 0.002553,
+  "per_arcsec2_sn7": 0.002025
+ },
+ {
+  "image": "decam-964144-S28",
+  "area_arcsec2": 563877,
+  "per_arcsec2_sn3.5": 0.002181,
+  "per_arcsec2_sn5": 0.000839,
+  "per_arcsec2_sn7": 0.000633
+ },
+ {
+  "image": "decam-861453-N29",
+  "area_arcsec2": 563719,
+  "per_arcsec2_sn3.5": 0.004703,
+  "per_arcsec2_sn5": 0.002801,
+  "per_arcsec2_sn7": 0.001866
+ },
+ {
+  "image": "decam-899728-S7",
+  "area_arcsec2": 564636,
+  "per_arcsec2_sn3.5": 0.004532,
+  "per_arcsec2_sn5": 0.003278,
+  "per_arcsec2_sn7": 0.002559
+ },
+ {
+  "image": "c4d_170220_025053_ori",
+  "area_arcsec2": 581035,
+  "per_arcsec2_sn3.5": 0.004729,
+  "per_arcsec2_sn5": 0.004141,
+  "per_arcsec2_sn7": 0.003764
+ },
+ {
+  "image": "decam-342841-N19",
+  "area_arcsec2": 563061,
+  "per_arcsec2_sn3.5": 0.002419,
+  "per_arcsec2_sn5": 0.001517,
+  "per_arcsec2_sn7": 0.001121
+ },
+ {
+  "image": "decam-342842-N19",
+  "area_arcsec2": 563607,
+  "per_arcsec2_sn3.5": 0.002674,
+  "per_arcsec2_sn5": 0.001625,
+  "per_arcsec2_sn7": 0.001175
+ },
+ {
+  "image": "decam-342843-N19",
+  "area_arcsec2": 563666,
+  "per_arcsec2_sn3.5": 0.002507,
+  "per_arcsec2_sn5": 0.001547,
+  "per_arcsec2_sn7": 0.001157
+ },
+ {
+  "image": "OMEGA.2018-11-20T01:54:31.243",
+  "area_arcsec2": 381984,
+  "per_arcsec2_sn3.5": 0.005283,
+  "per_arcsec2_sn5": 0.002956,
+  "per_arcsec2_sn7": 0.002016
+ },
+ {
+  "image": "OMEGA.2018-11-20T01:59:15.684",
+  "area_arcsec2": 381992,
+  "per_arcsec2_sn3.5": 0.006024,
+  "per_arcsec2_sn5": 0.003207,
+  "per_arcsec2_sn7": 0.002175
+ },
+ {
+  "image": "OMEGA.2018-11-20T02:03:59.945",
+  "area_arcsec2": 381991,
+  "per_arcsec2_sn3.5": 0.005626,
+  "per_arcsec2_sn5": 0.003134,
+  "per_arcsec2_sn7": 0.002223
+ },
+ {
+  "image": "c4d_160901_020914_ori",
+  "area_arcsec2": 578369,
+  "per_arcsec2_sn3.5": 0.010236,
+  "per_arcsec2_sn5": 0.007691,
+  "per_arcsec2_sn7": 0.006148
+ },
+ {
+  "image": "c4d_160902_025434_ori",
+  "area_arcsec2": 577326,
+  "per_arcsec2_sn3.5": 0.004216,
+  "per_arcsec2_sn5": 0.003208,
+  "per_arcsec2_sn7": 0.002385
+ },
+ {
+  "image": "c4d_160905_010858_ori",
+  "area_arcsec2": 578521,
+  "per_arcsec2_sn3.5": 0.007789,
+  "per_arcsec2_sn5": 0.005958,
+  "per_arcsec2_sn7": 0.004724
+ },
+ {
+  "image": "dec107296",
+  "area_arcsec2": 583295,
+  "per_arcsec2_sn3.5": 0.007567,
+  "per_arcsec2_sn5": 0.006069,
+  "per_arcsec2_sn7": 0.005153
+ },
+ {
+  "image": "c4d_140808_053146_ori",
+  "area_arcsec2": 578227,
+  "per_arcsec2_sn3.5": 0.0079,
+  "per_arcsec2_sn5": 0.006314,
+  "per_arcsec2_sn7": 0.00524
+ }
+]

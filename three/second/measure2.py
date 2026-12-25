@@ -234,7 +234,9 @@ def run(e):
     out['bad_pixel_fraction_within_4arcsec'] = round(float(cb[rr <= 4].mean()), 3)
     out['max_sn_within_4arcsec'] = round(float(sn[rr <= 4].max()), 2)
     out['max_sn_within_1p2arcsec'] = round(float(sn[rr <= 1.2].max()), 2)
-    if e.get('probe_only'): return out
+    if e.get('probe_only'):
+        if e.get('keep_map'): out['_map'] = dict(sn=sn, rr=rr, bad=cb, scale=scale)
+        return out
     srcs = []; rng = np.random.default_rng(12345)
     for yy_, xx_ in zip(*np.where(pk)):
         X0, Y0 = xa + xx_, ya + yy_

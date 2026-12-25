@@ -1,0 +1,40 @@
+{
+ "place": [
+  351.236524,
+  -13.149649
+ ],
+ "utc_mid": "2018-08-31T03:37:49.981",
+ "sn_within_0p5": 2.93,
+ "sn_within_1p2": 4.2,
+ "fraction_as_high_in_box": 0.0232,
+ "others": [
+  {
+   "image": "decam-659648-N18",
+   "utc": "2017-07-18T07:14",
+   "sn_within_0p5": 2.29,
+   "sn_within_1p2": 2.46,
+   "limit": 24.03
+  },
+  {
+   "image": "decam-669435-N18",
+   "utc": "2017-08-20T03:27",
+   "sn_within_0p5": 1.36,
+   "sn_within_1p2": 2.79,
+   "limit": 22.79
+  },
+  {
+   "image": "decam-770000-N13",
+   "utc": "2018-09-07T03:23",
+   "sn_within_0p5": 1.21,
+   "sn_within_1p2": 1.8,
+   "limit": 23.31
+  },
+  {
+   "image": "decam-774599-N13",
+   "utc": "2018-09-17T01:10",
+   "sn_within_0p5": -0.11,
+   "sn_within_1p2": 0.82,
+   "limit": 23.55
+  }
+ ]
+}

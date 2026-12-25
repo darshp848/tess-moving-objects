@@ -1,0 +1,48 @@
+{
+ "S29": {
+  "utc_mid": "2020-10-23T05:12:46.184",
+  "exptime": 80.0,
+  "band": "i",
+  "predicted": [
+   68.207677,
+   -0.79878
+  ],
+  "sigma_long_short": [
+   1.16,
+   0.19
+  ],
+  "pixel": [
+   771.1,
+   4227.5
+  ],
+  "chip_size": [
+   2046,
+   4094
+  ],
+  "on_chip": false,
+  "dist_au": 4.31
+ },
+ "S30": {
+  "utc_mid": "2020-10-23T05:12:46.184",
+  "exptime": 80.0,
+  "band": "i",
+  "predicted": [
+   68.207677,
+   -0.79878
+  ],
+  "sigma_long_short": [
+   1.16,
+   0.19
+  ],
+  "pixel": [
+   770.3,
+   -20.6
+  ],
+  "chip_size": [
+   2046,
+   4094
+  ],
+  "on_chip": false,
+  "dist_au": 4.31
+ }
+}
