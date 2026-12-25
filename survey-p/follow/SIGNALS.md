@@ -167,3 +167,31 @@ No ground image was opened for any of these. Halves are z in the first and secon
 **No link, and the test says little.** `match.py` by the rule written before (box of 03:23 UTC): the field's slow search has one forward peak over z 6.5 that is not a known object, and it is not in the box. One reversed peak lies in the box with a wrong speed. Chance links expected: 0. File: `P5/match_s0042_2_2.json`.
 **The sector is far shallower than the box assumed.** At 2.7 to 4.3 px/day a planted object of V 20.5 has S/N 15 there and 37 in S83 1-4. So P5 (z 7.7) would have z of about 3 there, not 7.5. The known object 2015 RR245 (V 21.8) is not found in this field either. P5 stays open.
 **The "strength" that `follow.py cloud` prints for other sectors allows only for distance and phase, not for the depth of the field.** Read all such numbers above as upper limits, those for P1 and P6 in Sector 70 too.
+
+## P1 and P6 in Sector 70, and P1 round 2: 25 December 2026, 05:40 UTC
+**P1 links two TESS sectors, but no ground image shows it, not even a DECam image that should show it at S/N 31 to 54. The two results contradict each other. P1 is a TESS link with a failed ground test, not a confirmed object.**
+
+**The link** (`P1/match_s0070_1_3.json`, rule and box written at 02:32, before the sector was searched): S70 1-3 fast (706.3, 1273.3), z 11.5, clean point, halves 7.2 and 8.7. Joint orbit with S83 1-4 (z 11.0): fit probability 0.91, brightness ratio 0.92, 0 links expected by chance in over 60,000 tries with other peaks. a 19.3 (17.3 to 23.3) au, e 0.57 (0.50 to 0.66), tilt 7.56 deg, q 8.4 (7.9 to 8.7) au, 9.2 au from the Sun in October 2023. No similar orbit in the MPC file.
+
+**Ground** (`P1r2/`; rule and places on origin at 05:34:57, images opened after 05:35; the three nights of 2024 at Mt Lemmon had been seen before):
+
+| Night | Region, arcsec | Usable | S/N 5 at G | Expected S/N, G 21.6 to 21.0 | Highest S/N |
+|---|---|---|---|---|---|
+| **DECam i, 2024-08-26** | 29 x 18 | 77% | 23.6 | **31 to 54** | **3.6** |
+| Mt Lemmon 2023-09-19 | 30 x 15 | 86% | 22.1 | 8 to 14 | 2.6 |
+| 2023-10-15 | 21 x 14 | 91% | 21.3 (shallow, does not count) | 4 to 6 | 2.8 |
+| 2023-11-06 | 47 x 14 | 99% | 22.1 | 8 to 13 | 2.9 |
+| 2023-11-07 | 50 x 14 | 92% | 22.1 | 8 to 13 | 3.7 |
+| 2024-09-09 | 20 x 15 | 93% | 22.1 | 8 to 14 | 3.3 |
+| 2024-09-24 | 16 x 15 | 86% | 22.2 | 9 to 16 | 2.8 |
+| 2024-10-04 | 30 x 16 | 97% | 22.1 | 8 to 14 | 3.3 |
+
+- **By the rule it does not show:** six nights count, have 80% or more of the region usable, and have no spot of S/N 4. No hit, so no shifted copies were needed.
+- **Each TESS peak alone fails too** (`each_sector_alone.json`): in the region of the S83 track alone and of the S70 track alone there is no spot of the right brightness either. In the wide S83-only region on the DECam image the one spot has G 23.5. So a wrong link of two real point sources does not explain it.
+- **As a wide source:** single nights show nothing, but they are not deep for this (limit G 19.9 to 21.1 for a glow within 5 arcsec, 19.0 to 20.3 within 10). All eight nights added along one orbit (thought of afterwards, `wide_sum.json`): 5 arcsec S/N 3.2 where 5.7 to 9.9 is expected, 133 of 500 shifted sets as good; 10 arcsec S/N 1.7 where 2.6 to 4.5 is expected, 367 of 500 as good. **A point and a glow within about 5 arcsec are unlikely. A fainter glow spread over 10 arcsec or more, without a core, is not excluded.** TESS pixels are 21 arcsec wide and would not see the difference.
+
+**What could it be? Open.** (a) A very spread-out comet. (b) Something inside TESS. P1 moves much like Saturn, which stands 22 deg away in S83 and 17 deg in S70, outside the camera: 1.80 against 1.84 deg in S83, but 1.53 against 1.26 deg in S70. So it is no simple copy of Saturn's motion; any body at 8 to 9 au moves alike. (c) An error of the star solution in S83 1-4: no known object was found on that chip to check it. In S70 1-3, 61 known objects lie 0.2 px (middle) from their places, and P1 fails there as well.
+
+**Best next test: Sector 55, camera 1, CCD 4.** It is the only other sector that holds the orbit, for the whole sector: at mid-sector x 922 to 1201, y 31 to 61, moving about 13 px/day, in a band about 2 px wide close to the lower edge. Places at nine times and 300 orbits: `P1r2/tess_places.json`. A TESS signal there would mean that the light is real, whatever its form.
+
+**P6: no link in S70 1-3.** No peak in its box has a speed that fits; 0.03 chance links expected. That chip held 74% of its orbits. P6 stays open, with less support.

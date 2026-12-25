@@ -33,6 +33,10 @@
      "share_of_300_places_as_high": 0.937,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 20.7,
+    "10": 19.8
    }
   },
   {
@@ -67,6 +71,10 @@
      "share_of_300_places_as_high": 0.91,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 19.9,
+    "10": 19.0
    }
   },
   {
@@ -101,6 +109,10 @@
      "share_of_300_places_as_high": 0.33,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 20.5,
+    "10": 19.7
    }
   },
   {
@@ -135,6 +147,10 @@
      "share_of_300_places_as_high": 0.213,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 20.5,
+    "10": 19.7
    }
   },
   {
@@ -169,6 +185,10 @@
      "share_of_300_places_as_high": 0.237,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 21.1,
+    "10": 20.3
    }
   },
   {
@@ -203,6 +223,10 @@
      "share_of_300_places_as_high": 0.723,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 20.4,
+    "10": 19.4
    }
   },
   {
@@ -237,6 +261,10 @@
      "share_of_300_places_as_high": 0.773,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 20.7,
+    "10": 19.8
    }
   },
   {
@@ -271,6 +299,10 @@
      "share_of_300_places_as_high": 0.647,
      "places": 300
     }
+   },
+   "wide_limit_G": {
+    "5": 20.5,
+    "10": 19.3
    }
   }
  ]
