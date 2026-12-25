@@ -61,7 +61,7 @@
  ],
  "C5": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. Older notes: not found in S63 1-2, which held 64% of its orbits."
+  "Holds on the reload: S/N 10.3, star-like, both halves, no asteroid light. ZTF is too shallow. Older note against it: not found in S63 1-2, which held 64% of its orbits."
  ],
  "C6": [
   "open",
@@ -73,19 +73,19 @@
  ],
  "C13": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. S42 3-1 still to be loaded."
+  "**Probably false.** Nothing in the box in S42 3-1: S/N 0.8, and all 48 planted copies gave more, but none reached the 5 that our rule needs. No camera image near the sector."
  ],
  "C15": [
   "open",
-  "One DECam i image 46 days before mid-sector: 46% of a source would be missed, no decision. Older note: not in S11 1-4, which held 95% of its orbits: counts against it."
+  "S/N 6.9 on the reload, star-like; no rule met. One DECam i image 46 days before is too shallow. Older note: not in S11 1-4, which held 95% of its orbits: counts against it."
  ],
  "C16": [
-  "open",
-  "**Probably false.** ZTF, 78 images within 32 days: nothing at the brightness TESS asks (20 of 20 planted stars found). Stars 0.7 mag fainter also give more than anything in the cloud, but only 12 of 20 beat the highest moved cloud (star leftovers), so our rule is not met. Older note: light of faint asteroids on its path."
+  "false",
+  "F4: nothing at the place on the reload (S/N 0; 95% of planted copies give over 7.2). ZTF, 78 images, also shows nothing."
  ],
  "C19": [
-  "open",
-  "No deep camera image within 120 days in the lists we could search. Older note: stretched along the rows, no partner in S34 1-3."
+  "false",
+  "Not in ZTF (F1): 67 images of 10 nights, S/N 5.1 at most, as moved clouds give; 20 of 20 planted stars 0.7 mag fainter than TESS asks come back. More copies are being planted. Older note: stretched along the rows, no partner in S34 1-3."
  ],
  "C21": [
   "open",
@@ -93,7 +93,7 @@
  ],
  "C25": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. S46 1-2 and S45 2-2 still to be loaded."
+  "**Found again on the ground, checks still running.** S46 1-2 at S/N 8.2 in a box pushed before, then S/N 16.5 in 48 images of the Mt Lemmon 1.0 m telescope of 5 January 2022, 3.2 arcsec from a place pushed before. One orbit: 6.3 au from the Sun. The second program and the reviewer have not finished. See [pred/C25.md](pred/C25.md)."
  ],
  "C27": [
   "open",
@@ -221,7 +221,7 @@
  ],
  "C68": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. Strong (z 18.8), near the corner of the chip, 17.3 pixels a day; two reversed peaks of z 8 in the same field."
+  "Holds on the reload: S/N 14.6, star-like, both halves, no asteroid light, V 21.5. Near the corner of the chip, 17.3 pixels a day; two reversed peaks of z 8 in the same field. No camera image; the parts of S23 that hold 57% of its region have no peak."
  ],
  "C70": [
   "open",
@@ -237,7 +237,7 @@
  ],
  "C74": [
   "open",
-  "Holds on the reload: S/N 8.7, star-like, both halves, no asteroid light. No camera image; no partner in later sectors on file."
+  "Holds on the reload: S/N 8.7, star-like, both halves, no asteroid light. No camera image. S10 1-1 held 90% of its cloud and was searched blind: no peak, at V 22.6 a weak test."
  ],
  "C75": [
   "open",
