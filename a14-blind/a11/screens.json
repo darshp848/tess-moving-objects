@@ -1,0 +1,1238 @@
+{
+ "note": "kept = inside the limits of identity/RULES.md (branch identity-3). No astronomer has checked this.",
+ "lists": {
+  "itf": "isolated tracklets",
+  "cmt": "comets",
+  "unn": "unnumbered objects",
+  "sift": "OrbitSift v6",
+  "giorgi": "Giorgi S4 and S5",
+  "new": "110 distant objects not covered by the file of unnumbered objects, asked one by one"
+ },
+ "positions": {
+  "itf": {
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.015,
+   "within_0_06_deg_but_other_motion_or_too_far": []
+  },
+  "cmt": {
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.005,
+   "within_0_06_deg_but_other_motion_or_too_far": []
+  },
+  "unn": {
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.035,
+   "within_0_06_deg_but_other_motion_or_too_far": [
+    {
+     "key": "K07Tk3N",
+     "stn": "F51",
+     "jd": 2460215.95184,
+     "date": "2023-09-28T10:50",
+     "n": 4,
+     "span_h": 0.85,
+     "sep": 137.5,
+     "off": [
+      -131.07,
+      41.56
+     ],
+     "S": 0.83,
+     "v": 2.21,
+     "dv": 57.18,
+     "mag": 20.9,
+     "station_known": true,
+     "motion": false
+    },
+    {
+     "key": "K24X04D",
+     "stn": "G96",
+     "jd": 2460634.88885,
+     "date": "2024-11-20T09:19",
+     "n": 3,
+     "span_h": 0.37,
+     "sep": 170.42,
+     "off": [
+      159.1,
+      61.06
+     ],
+     "S": 0.98,
+     "v": null,
+     "dv": null,
+     "mag": 21.7,
+     "station_known": true,
+     "motion": false
+    },
+    {
+     "key": "K10M28Z",
+     "stn": "I41",
+     "jd": 2458805.71129,
+     "date": "2019-11-18T05:04",
+     "n": 2,
+     "span_h": 0.87,
+     "sep": 207.72,
+     "off": [
+      -159.56,
+      -133.0
+     ],
+     "S": 0.11,
+     "v": 3.47,
+     "dv": 35.38,
+     "mag": 21.0,
+     "station_known": true,
+     "motion": false
+    }
+   ]
+  },
+  "sift": {
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.0,
+   "within_0_06_deg_but_other_motion_or_too_far": []
+  },
+  "giorgi": {
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.0,
+   "within_0_06_deg_but_other_motion_or_too_far": []
+  },
+  "new": {
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.005,
+   "within_0_06_deg_but_other_motion_or_too_far": []
+  }
+ },
+ "orbits": {
+  "mpc": {
+   "listed": 242627,
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.195,
+   "not_testable": 294,
+   "nearest": [
+    {
+     "name": "2015 XF510",
+     "sep_deg": [
+      null,
+      null,
+      0.321
+     ],
+     "S_deg": 0.004,
+     "last": 2461382.0,
+     "arc": "65   6 2015-2026",
+     "U": "0",
+     "cls": "far",
+     "el": [
+      5.11,
+      0.077,
+      26.266,
+      269.617
+     ]
+    },
+    {
+     "name": "(76812) 2000 QQ84",
+     "sep_deg": [
+      null,
+      null,
+      0.486
+     ],
+     "S_deg": 0.004,
+     "last": 2461390.0,
+     "arc": "1313  22 1983-2026",
+     "U": "0",
+     "cls": "far",
+     "el": [
+      5.177,
+      0.107,
+      14.791,
+      301.728
+     ]
+    },
+    {
+     "name": "(731916) 2013 TR74",
+     "sep_deg": [
+      null,
+      null,
+      0.562
+     ],
+     "S_deg": 0.004,
+     "last": 2461387.0,
+     "arc": "357  17 2001-2026",
+     "U": "0",
+     "cls": "far",
+     "el": [
+      5.24,
+      0.077,
+      26.693,
+      36.34
+     ]
+    },
+    {
+     "name": "2010 OG27",
+     "sep_deg": [
+      0.637,
+      0.22,
+      0.253
+     ],
+     "S_deg": 0.0001,
+     "last": 2455399.0,
+     "arc": "12   1    2 days",
+     "U": " ",
+     "cls": "other",
+     "el": [
+      2.261,
+      0.246,
+      15.754,
+      292.255
+     ]
+    },
+    {
+     "name": "(618433) 2000 QT258",
+     "sep_deg": [
+      null,
+      null,
+      0.689
+     ],
+     "S_deg": 0.004,
+     "last": 2461387.0,
+     "arc": "123  16 1995-2026",
+     "U": "0",
+     "cls": "far",
+     "el": [
+      5.217,
+      0.017,
+      15.04,
+      7.273
+     ]
+    },
+    {
+     "name": "2018 VD197",
+     "sep_deg": [
+      0.792,
+      0.661,
+      0.628
+     ],
+     "S_deg": 0.0,
+     "last": 2458428.0,
+     "arc": "7   1    3 days",
+     "U": "7",
+     "cls": "other",
+     "el": [
+      3.204,
+      0.206,
+      10.281,
+      308.322
+     ]
+    }
+   ]
+  },
+  "jpl": {
+   "listed": 30213,
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.0,
+   "not_testable": 506,
+   "nearest": [
+    {
+     "name": "(2012 UM177)",
+     "sep_deg": [
+      1.934,
+      1.618,
+      1.643
+     ],
+     "S_deg": 0.0,
+     "last": 2456338.0,
+     "arc": "533",
+     "U": "6",
+     "cls": "au",
+     "el": [
+      43.739,
+      0.058,
+      16.153,
+      287.864
+     ]
+    },
+    {
+     "name": "(2012 UL177)",
+     "sep_deg": [
+      2.307,
+      1.064,
+      2.936
+     ],
+     "S_deg": 0.0001,
+     "last": 2459491.0,
+     "arc": "4726",
+     "U": "3",
+     "cls": "au",
+     "el": [
+      40.888,
+      0.121,
+      19.202,
+      272.243
+     ]
+    },
+    {
+     "name": "(2026 XP12)",
+     "sep_deg": [
+      3.147,
+      3.181,
+      3.214
+     ],
+     "S_deg": 0.0004,
+     "last": 2461393.0,
+     "arc": "9",
+     "U": "9",
+     "cls": "au",
+     "el": [
+      27.94,
+      0.1,
+      59.008,
+      47.436
+     ]
+    },
+    {
+     "name": "(2012 UQ177)",
+     "sep_deg": [
+      2.119,
+      1.67,
+      3.381
+     ],
+     "S_deg": 0.0001,
+     "last": 2459912.0,
+     "arc": "4106",
+     "U": "3",
+     "cls": "au",
+     "el": [
+      52.408,
+      0.318,
+      19.601,
+      330.247
+     ]
+    },
+    {
+     "name": "(2012 UP177)",
+     "sep_deg": [
+      3.421,
+      2.736,
+      2.549
+     ],
+     "S_deg": 0.0,
+     "last": 2458108.0,
+     "arc": "2303",
+     "U": "4",
+     "cls": "au",
+     "el": [
+      43.029,
+      0.1,
+      16.572,
+      280.279
+     ]
+    },
+    {
+     "name": "(2021 TT107)",
+     "sep_deg": [
+      3.44,
+      1.43,
+      2.766
+     ],
+     "S_deg": 0.0001,
+     "last": 2459546.0,
+     "arc": "55",
+     "U": "5",
+     "cls": "au",
+     "el": [
+      5.225,
+      0.056,
+      12.889,
+      304.05
+     ]
+    }
+   ]
+  },
+  "gio": {
+   "listed": 2230,
+   "kept": [],
+   "copies": 200,
+   "kept_per_copy": 0.0,
+   "not_testable": 36,
+   "nearest": [
+    {
+     "name": "NSC0300",
+     "sep_deg": [
+      3.118,
+      2.701,
+      3.727
+     ],
+     "S_deg": 0.0,
+     "last": 2458427.0,
+     "arc": "",
+     "U": "",
+     "cls": "",
+     "el": [
+      21.808,
+      0.483,
+      29.885,
+      7.72
+     ]
+    },
+    {
+     "name": "NSC0015",
+     "sep_deg": [
+      2.467,
+      4.217,
+      5.974
+     ],
+     "S_deg": 0.0,
+     "last": 2458426.0,
+     "arc": "",
+     "U": "",
+     "cls": "",
+     "el": [
+      41.354,
+      0.147,
+      18.471,
+      283.644
+     ]
+    },
+    {
+     "name": "NSC0246",
+     "sep_deg": [
+      6.865,
+      6.423,
+      6.535
+     ],
+     "S_deg": 0.0,
+     "last": 2458425.0,
+     "arc": "",
+     "U": "",
+     "cls": "",
+     "el": [
+      47.093,
+      0.14,
+      11.038,
+      318.08
+     ]
+    },
+    {
+     "name": "NSC0008",
+     "sep_deg": [
+      3.502,
+      5.925,
+      8.407
+     ],
+     "S_deg": 0.0,
+     "last": 2458423.0,
+     "arc": "",
+     "U": "",
+     "cls": "",
+     "el": [
+      884.221,
+      0.949,
+      16.205,
+      328.59
+     ]
+    },
+    {
+     "name": "NSC0202",
+     "sep_deg": [
+      7.415,
+      8.691,
+      9.893
+     ],
+     "S_deg": 0.0,
+     "last": 2458487.0,
+     "arc": "",
+     "U": "",
+     "cls": "",
+     "el": [
+      55.657,
+      0.269,
+      10.688,
+      321.48
+     ]
+    },
+    {
+     "name": "NSC0168",
+     "sep_deg": [
+      10.661,
+      10.283,
+      9.736
+     ],
+     "S_deg": 0.0,
+     "last": 2458434.0,
+     "arc": "",
+     "U": "",
+     "cls": "",
+     "el": [
+      43.441,
+      0.212,
+      9.762,
+      355.039
+     ]
+    }
+   ]
+  }
+ },
+ "nearest": {
+  "positions": {
+   "itf": {
+    "tracklets_within_1_deg": 205,
+    "nearest": {
+     "key": "TUBB24C",
+     "stn": "G96",
+     "date": "2012-10-20T05:04",
+     "n": 4,
+     "span_h": 0.3,
+     "sep": 274.99,
+     "dv": null,
+     "v": null
+    },
+    "same_motion": 0,
+    "nearest_same_motion": null,
+    "nearest_motion_not_testable": {
+     "key": "TUBB24C",
+     "stn": "G96",
+     "date": "2012-10-20T05:04",
+     "n": 4,
+     "span_h": 0.3,
+     "sep": 274.99,
+     "dv": null,
+     "v": null
+    }
+   },
+   "unn": {
+    "tracklets_within_1_deg": 914,
+    "nearest": {
+     "key": "K07Tk3N",
+     "stn": "F51",
+     "date": "2023-09-28T10:50",
+     "n": 4,
+     "span_h": 0.85,
+     "sep": 137.5,
+     "dv": 57.18,
+     "v": 2.21
+    },
+    "same_motion": 0,
+    "nearest_same_motion": null,
+    "nearest_motion_not_testable": {
+     "key": "K24X04D",
+     "stn": "G96",
+     "date": "2024-11-20T09:19",
+     "n": 3,
+     "span_h": 0.37,
+     "sep": 170.42,
+     "dv": null,
+     "v": null
+    }
+   },
+   "cmt": {
+    "tracklets_within_1_deg": 62,
+    "nearest": {
+     "key": "0114P",
+     "stn": "D88",
+     "date": "2019-12-15T10:57",
+     "n": 3,
+     "span_h": 0.16,
+     "sep": 513.57,
+     "dv": null,
+     "v": null
+    },
+    "same_motion": 0,
+    "nearest_same_motion": null,
+    "nearest_motion_not_testable": {
+     "key": "0114P",
+     "stn": "D88",
+     "date": "2019-12-15T10:57",
+     "n": 3,
+     "span_h": 0.16,
+     "sep": 513.57,
+     "dv": null,
+     "v": null
+    }
+   },
+   "sift": {
+    "tracklets_within_1_deg": 0,
+    "nearest": null,
+    "same_motion": 0,
+    "nearest_same_motion": null,
+    "nearest_motion_not_testable": null
+   },
+   "giorgi": {
+    "tracklets_within_1_deg": 0,
+    "nearest": null,
+    "same_motion": 0,
+    "nearest_same_motion": null,
+    "nearest_motion_not_testable": null
+   },
+   "new": {
+    "tracklets_within_1_deg": 1,
+    "nearest": {
+     "key": "K15Xp0F",
+     "stn": "G96",
+     "date": "2026-12-07T05:25",
+     "n": 4,
+     "span_h": 0.37,
+     "sep": 1049.49,
+     "dv": null,
+     "v": null
+    },
+    "same_motion": 0,
+    "nearest_same_motion": null,
+    "nearest_motion_not_testable": {
+     "key": "K15Xp0F",
+     "stn": "G96",
+     "date": "2026-12-07T05:25",
+     "n": 4,
+     "span_h": 0.37,
+     "sep": 1049.49,
+     "dv": null,
+     "v": null
+    }
+   }
+  },
+  "orbits_at_our_dates": {
+   "mpc": {
+    "orbits": 242627,
+    "without_place": 293,
+    "within_02_deg_at_all_three": 0,
+    "within_02_deg_at_any_date": [],
+    "nearest": [
+     {
+      "name": "2012 UL177",
+      "deg": [
+       1.78,
+       1.07,
+       1.92
+      ],
+      "a_e_i_node": [
+       40.889,
+       0.121,
+       19.202,
+       272.243
+      ],
+      "arc": "37   5 2008-2021"
+     },
+     {
+      "name": "2012 UQ177",
+      "deg": [
+       2.51,
+       1.45,
+       2.04
+      ],
+      "a_e_i_node": [
+       52.41,
+       0.318,
+       19.601,
+       330.245
+      ],
+      "arc": "30   4 2011-2022"
+     },
+     {
+      "name": "2012 UM177",
+      "deg": [
+       2.4,
+       1.37,
+       3.03
+      ],
+      "a_e_i_node": [
+       43.74,
+       0.058,
+       16.153,
+       287.865
+      ],
+      "arc": "19   2 2011-2013"
+     }
+    ],
+    "nearest_distant": [
+     {
+      "name": "2012 UL177",
+      "deg": [
+       1.78,
+       1.07,
+       1.92
+      ],
+      "a_e_i_node": [
+       40.889,
+       0.121,
+       19.202,
+       272.243
+      ],
+      "arc": "37   5 2008-2021"
+     },
+     {
+      "name": "2012 UQ177",
+      "deg": [
+       2.51,
+       1.45,
+       2.04
+      ],
+      "a_e_i_node": [
+       52.41,
+       0.318,
+       19.601,
+       330.245
+      ],
+      "arc": "30   4 2011-2022"
+     },
+     {
+      "name": "2012 UM177",
+      "deg": [
+       2.4,
+       1.37,
+       3.03
+      ],
+      "a_e_i_node": [
+       43.74,
+       0.058,
+       16.153,
+       287.865
+      ],
+      "arc": "19   2 2011-2013"
+     },
+     {
+      "name": "2012 UN177",
+      "deg": [
+       3.17,
+       2.05,
+       1.8
+      ],
+      "a_e_i_node": [
+       43.453,
+       0.164,
+       20.096,
+       341.364
+      ],
+      "arc": "40   6 2009-2021"
+     }
+    ]
+   },
+   "jpl": {
+    "orbits": 30213,
+    "without_place": 483,
+    "within_02_deg_at_all_three": 0,
+    "within_02_deg_at_any_date": [],
+    "nearest": [
+     {
+      "name": "(2012 UL177)",
+      "deg": [
+       1.78,
+       1.07,
+       1.92
+      ],
+      "a_e_i_node": [
+       40.888,
+       0.121,
+       19.202,
+       272.243
+      ],
+      "arc": "4726"
+     },
+     {
+      "name": "(2012 UQ177)",
+      "deg": [
+       2.51,
+       1.45,
+       2.04
+      ],
+      "a_e_i_node": [
+       52.408,
+       0.318,
+       19.601,
+       330.247
+      ],
+      "arc": "4106"
+     },
+     {
+      "name": "(2012 UM177)",
+      "deg": [
+       2.4,
+       1.37,
+       3.03
+      ],
+      "a_e_i_node": [
+       43.739,
+       0.058,
+       16.153,
+       287.864
+      ],
+      "arc": "533"
+     }
+    ],
+    "nearest_distant": [
+     {
+      "name": "(2012 UL177)",
+      "deg": [
+       1.78,
+       1.07,
+       1.92
+      ],
+      "a_e_i_node": [
+       40.888,
+       0.121,
+       19.202,
+       272.243
+      ],
+      "arc": "4726"
+     },
+     {
+      "name": "(2012 UQ177)",
+      "deg": [
+       2.51,
+       1.45,
+       2.04
+      ],
+      "a_e_i_node": [
+       52.408,
+       0.318,
+       19.601,
+       330.247
+      ],
+      "arc": "4106"
+     },
+     {
+      "name": "(2012 UM177)",
+      "deg": [
+       2.4,
+       1.37,
+       3.03
+      ],
+      "a_e_i_node": [
+       43.739,
+       0.058,
+       16.153,
+       287.864
+      ],
+      "arc": "533"
+     },
+     {
+      "name": "(2012 UN177)",
+      "deg": [
+       3.17,
+       2.05,
+       1.8
+      ],
+      "a_e_i_node": [
+       43.453,
+       0.164,
+       20.096,
+       341.364
+      ],
+      "arc": "4641"
+     }
+    ]
+   },
+   "giorgi": {
+    "orbits": 2230,
+    "without_place": 36,
+    "within_02_deg_at_all_three": 0,
+    "within_02_deg_at_any_date": [],
+    "nearest": [
+     {
+      "name": "NSC0300",
+      "deg": [
+       5.79,
+       3.12,
+       3.73
+      ],
+      "a_e_i_node": [
+       21.808,
+       0.483,
+       29.885,
+       7.72
+      ],
+      "arc": ""
+     },
+     {
+      "name": "NSC0015",
+      "deg": [
+       1.66,
+       2.47,
+       5.97
+      ],
+      "a_e_i_node": [
+       41.354,
+       0.147,
+       18.471,
+       283.644
+      ],
+      "arc": ""
+     },
+     {
+      "name": "NSC0008",
+      "deg": [
+       4.35,
+       3.5,
+       8.36
+      ],
+      "a_e_i_node": [
+       884.221,
+       0.949,
+       16.205,
+       328.59
+      ],
+      "arc": ""
+     }
+    ],
+    "nearest_distant": [
+     {
+      "name": "NSC0300",
+      "deg": [
+       5.79,
+       3.12,
+       3.73
+      ],
+      "a_e_i_node": [
+       21.808,
+       0.483,
+       29.885,
+       7.72
+      ],
+      "arc": ""
+     },
+     {
+      "name": "NSC0015",
+      "deg": [
+       1.66,
+       2.47,
+       5.97
+      ],
+      "a_e_i_node": [
+       41.354,
+       0.147,
+       18.471,
+       283.644
+      ],
+      "arc": ""
+     },
+     {
+      "name": "NSC0008",
+      "deg": [
+       4.35,
+       3.5,
+       8.36
+      ],
+      "a_e_i_node": [
+       884.221,
+       0.949,
+       16.205,
+       328.59
+      ],
+      "arc": ""
+     },
+     {
+      "name": "NSC0202",
+      "deg": [
+       7.57,
+       7.42,
+       10.37
+      ],
+      "a_e_i_node": [
+       55.657,
+       0.269,
+       10.688,
+       321.48
+      ],
+      "arc": ""
+     }
+    ]
+   }
+  }
+ },
+ "joint_fits_with_nearest": [
+  {
+   "ours": "A11",
+   "list": "near",
+   "name": "2012 UM177",
+   "screen_sep": -1,
+   "station_unknown": 0,
+   "n": 19,
+   "arc_days": 532.74,
+   "our_place_misses_by_deg": [
+    1.5851,
+    1.7081,
+    2.0954
+   ],
+   "nights_far_outside": 4,
+   "conv_alone": true,
+   "el_alone": {
+    "a": 43.794,
+    "e": 0.061,
+    "i": 16.169,
+    "node": 287.844,
+    "q": 41.105,
+    "r": 41.731
+   },
+   "rms_alone": 0.113,
+   "rms_joint": 4229.828,
+   "ours_max_sigma": 6086.23,
+   "ours_chance": 0.0,
+   "ours_rms_arcsec": 157.062,
+   "chi2": 2881913463.05552,
+   "converged": true,
+   "el": {
+    "a": 49.984,
+    "e": 0.308,
+    "i": 16.842,
+    "node": 305.967,
+    "q": 34.611,
+    "r": 35.393
+   },
+   "verdict": "DIFFERENT"
+  },
+  {
+   "ours": "A11",
+   "list": "near",
+   "name": "2012 UL177",
+   "screen_sep": -1,
+   "station_unknown": 0,
+   "n": 37,
+   "arc_days": 4726.094,
+   "our_place_misses_by_deg": [
+    1.1968,
+    1.3111,
+    2.9364
+   ],
+   "nights_far_outside": 8,
+   "left_out": 1,
+   "conv_alone": true,
+   "el_alone": {
+    "a": 40.906,
+    "e": 0.122,
+    "i": 19.217,
+    "node": 272.271,
+    "q": 35.924,
+    "r": 36.411
+   },
+   "rms_alone": 0.102,
+   "rms_joint": 3791.998,
+   "ours_max_sigma": 7046.31,
+   "ours_chance": 0.0,
+   "ours_rms_arcsec": 232.187,
+   "chi2": 4474790379.184961,
+   "converged": true,
+   "el": {
+    "a": 48.599,
+    "e": 0.297,
+    "i": 16.891,
+    "node": 303.914,
+    "q": 34.182,
+    "r": 35.275
+   },
+   "verdict": "DIFFERENT"
+  },
+  {
+   "ours": "A11",
+   "list": "near",
+   "name": "2012 UQ177",
+   "screen_sep": -1,
+   "station_unknown": 0,
+   "n": 30,
+   "arc_days": 4105.94,
+   "our_place_misses_by_deg": [
+    1.5165,
+    1.9075,
+    3.3808
+   ],
+   "nights_far_outside": 6,
+   "conv_alone": true,
+   "el_alone": {
+    "a": 52.404,
+    "e": 0.317,
+    "i": 19.605,
+    "node": 330.184,
+    "q": 35.779,
+    "r": 39.987
+   },
+   "rms_alone": 0.104,
+   "rms_joint": 4893.889,
+   "ours_max_sigma": 11791.58,
+   "ours_chance": 0.0,
+   "ours_rms_arcsec": 228.893,
+   "chi2": 6200665504.510716,
+   "converged": true,
+   "el": {
+    "a": 48.626,
+    "e": 0.265,
+    "i": 16.903,
+    "node": 304.669,
+    "q": 35.762,
+    "r": 35.763
+   },
+   "verdict": "DIFFERENT"
+  },
+  {
+   "ours": "A11",
+   "list": "near",
+   "name": "2026 XP12",
+   "screen_sep": -1,
+   "station_unknown": 0,
+   "n": 14,
+   "arc_days": 8.941,
+   "our_place_misses_by_deg": [
+    3.145,
+    3.1535,
+    3.2119
+   ],
+   "nights_far_outside": 4,
+   "conv_alone": true,
+   "el_alone": {
+    "a": -10.166,
+    "e": 2.227,
+    "i": 39.027,
+    "node": 35.111,
+    "q": 12.47,
+    "r": 23.984
+   },
+   "rms_alone": 0.214,
+   "rms_joint": 6272.627,
+   "ours_max_sigma": 9567.38,
+   "ours_chance": 0.0,
+   "ours_rms_arcsec": 352.191,
+   "chi2": 5271568469.19338,
+   "converged": true,
+   "el": {
+    "a": 74.676,
+    "e": 0.499,
+    "i": 16.891,
+    "node": 309.487,
+    "q": 37.418,
+    "r": 37.57
+   },
+   "verdict": "DIFFERENT"
+  }
+ ],
+ "each_night_left_out": [
+  {
+   "night": "2010-10-06",
+   "converged": true,
+   "largest_move_over_limit": 0.0,
+   "year": 1969.5,
+   "move_arcsec": {
+    "1970": 0.2,
+    "1990": 0.1,
+    "2005": 0.0,
+    "2015": 0.0,
+    "2026.9": 0.0
+   }
+  },
+  {
+   "night": "2011-11-02",
+   "converged": true,
+   "largest_move_over_limit": 0.01,
+   "year": 1973.5,
+   "move_arcsec": {
+    "1970": 0.5,
+    "1990": 0.3,
+    "2005": 0.1,
+    "2015": 0.0,
+    "2026.9": 0.1
+   }
+  },
+  {
+   "night": "2012-01-28",
+   "converged": true,
+   "largest_move_over_limit": 0.0,
+   "year": 1950.8,
+   "move_arcsec": {
+    "1970": 0.1,
+    "1990": 0.0,
+    "2005": 0.0,
+    "2015": 0.0,
+    "2026.9": 0.0
+   }
+  },
+  {
+   "night": "2012-02-15",
+   "converged": true,
+   "largest_move_over_limit": 0.01,
+   "year": 1950.8,
+   "move_arcsec": {
+    "1970": 0.3,
+    "1990": 0.1,
+    "2005": 0.0,
+    "2015": 0.0,
+    "2026.9": 0.0
+   }
+  },
+  {
+   "night": "2014-08-13",
+   "converged": true,
+   "largest_move_over_limit": 0.01,
+   "year": 1950.7,
+   "move_arcsec": {
+    "1970": 0.7,
+    "1990": 0.3,
+    "2005": 0.1,
+    "2015": 0.0,
+    "2026.9": 0.1
+   }
+  },
+  {
+   "night": "2017-08-24",
+   "converged": true,
+   "largest_move_over_limit": 0.0,
+   "year": 1950.6,
+   "move_arcsec": {
+    "1970": 0.2,
+    "1990": 0.1,
+    "2005": 0.0,
+    "2015": 0.0,
+    "2026.9": 0.0
+   }
+  },
+  {
+   "night": "2017-11-24",
+   "converged": true,
+   "largest_move_over_limit": 0.01,
+   "year": 1968.5,
+   "move_arcsec": {
+    "1970": 0.8,
+    "1990": 0.4,
+    "2005": 0.1,
+    "2015": 0.0,
+    "2026.9": 0.2
+   }
+  },
+  {
+   "night": "2018-10-02",
+   "converged": true,
+   "largest_move_over_limit": 0.02,
+   "year": 1959.5,
+   "move_arcsec": {
+    "1970": 1.3,
+    "1990": 0.7,
+    "2005": 0.1,
+    "2015": 0.0,
+    "2026.9": 0.3
+   }
+  },
+  {
+   "night": "2018-11-03",
+   "converged": true,
+   "largest_move_over_limit": 0.03,
+   "year": 1950.8,
+   "move_arcsec": {
+    "1970": 1.4,
+    "1990": 0.4,
+    "2005": 0.0,
+    "2015": 0.0,
+    "2026.9": 0.1
+   }
+  },
+  {
+   "night": "2018-11-04",
+   "converged": true,
+   "largest_move_over_limit": 0.01,
+   "year": 1950.8,
+   "move_arcsec": {
+    "1970": 0.5,
+    "1990": 0.1,
+    "2005": 0.0,
+    "2015": 0.0,
+    "2026.9": 0.0
+   }
+  }
+ ]
+}

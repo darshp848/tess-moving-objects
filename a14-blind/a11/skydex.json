@@ -1,0 +1,71 @@
+{
+ "files": 25994,
+ "not_read": [],
+ "others": {
+  "rows_in_box": 837065,
+  "dated": 178898,
+  "kept": [],
+  "undated": 1132,
+  "undated_rows": 9566,
+  "nearest_dated": [
+   [
+    198.0,
+    "findings/code/sdss2-type-ii-candidates-that-are-quasars/candidates_1628.csv",
+    9.954642,
+    22.2,
+    2453622.9
+   ],
+   [
+    476.2,
+    "findings/code/nearby-nova-xray-links/visits.csv",
+    0.74532,
+    16.8989,
+    2451903.14
+   ],
+   [
+    539.8,
+    "findings/followups/gaia-dr4-1826385849976147840/code/independent-orbit-and-light-test/curves.csv",
+    34.12788275215,
+    31.88069552003,
+    2458439.43769699
+   ],
+   [
+    591.2,
+    "findings/code/gct-archive-407-tnos/catalog.csv",
+    43.334,
+    33.027,
+    2460029.0
+   ],
+   [
+    605.8,
+    "findings/code/roman-white-dwarf-infrared-excess-search/filter_measurements.csv",
+    0.037744,
+    16.0,
+    2450994.5
+   ],
+   [
+    621.7,
+    "findings/followups/gaia-dr4-1826385849976147840/code/independent-orbit-and-light-test/curves.csv",
+    32.41273204358,
+    30.41316814595,
+    2458203.5489061
+   ],
+   [
+    632.6,
+    "findings/code/nearby-cool-pairs-20261212/catalog.csv",
+    1.0076864,
+    17.089233,
+    2451386.7264
+   ],
+   [
+    654.2,
+    "findings/gct-archive-407-tnos.md",
+    43.33,
+    33.0,
+    2460029.0
+   ]
+  ]
+ },
+ "own_rows_kept": 14,
+ "control": 2
+}

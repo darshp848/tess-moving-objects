@@ -1,0 +1,14 @@
+"""Extra to RULES.md (reported, not used for the verdict): nearest entries of each list for A11.  nearest_a11.py ORBIT.json OUT.json JPL.csv LIST.npz...
+1. Positions: nearest published tracklet within 1 deg of our place at its time, of any motion; the nearest of at least 0.5 h whose motion agrees by the rule of the screen (3 arcsec an hour or 20 percent); and the nearest of a night too short to show a motion.
+2. Orbits: every orbit of the screen at A11's own first, middle and last date (2010, 2014, 2018)."""
+import sys, json, numpy as np, core, screen_pos as sp, screen_orb as so
+X, t0, U, S = pre = sp.prep(json.load(open(sys.argv[1]))['A11']); out = dict(positions={}, orbits_at_our_dates={})
+for f in sys.argv[4:]:
+    L = sp.load(f); lim = np.full(len(U) - 1, (2 * np.sin(np.radians(1.) / 2))**2); idx, c = sp.near(L['k'], L['f'], L['V'], U, lim, 200000); assert c.max() < 200000; R = [sp.exact(L, i, X, t0, S[L['k'][i]], 0, 0)[1] for i in idx[idx >= 0]]; R.sort(key=lambda r: r['sep']); g = lambda q: ({k: q[0][k] for k in ('key', 'stn', 'date', 'n', 'span_h', 'sep', 'dv', 'v')} if q else None)
+    slow = [r for r in R if r['dv'] is not None and r['dv'] <= max(3, .2 * r['v'])]; mv = [r for r in R if r['dv'] is None]; out['positions'][f[:-4]] = r = dict(tracklets_within_1_deg=len(R), nearest=g(R), same_motion=len(slow), nearest_same_motion=g(slow), nearest_motion_not_testable=g(mv)); print(f, json.dumps(r), flush=True)
+Q = so.Q; T3 = np.array([2455476.0, 2456882.9, 2458426.7]); W = np.array([sp.moved(np.array([U[int((t - sp.T0) / 2)] * (1 - ((t - sp.T0) / 2) % 1) + U[int((t - sp.T0) / 2) + 1] * (((t - sp.T0) / 2) % 1)]), 0, 0)[0] for t in T3])
+for nm, L in (('mpc', so.mpc()), ('jpl', so.table(sys.argv[3])), ('giorgi', so.table('gio.csv'))):
+    V = np.array([l[1:10] for l in L], float); T = np.tile(T3, (len(L), 1)); OB = np.stack([core.earth(T[:, m]) for m in range(3)], 1); P, _ = so.places(V[:, 0], V[:, 1], *map(np.radians, V.T[2:5]), V[:, 5], V[:, 6], T, OB, Q, core.P, core.MASS, core.TG); d = np.degrees(2 * np.arcsin(np.minimum(np.linalg.norm(P - W, axis=2) / 2, 1))); far = np.array([l[11] != 'other' for l in L]); z = np.where(np.isfinite(d.max(1)), d.max(1), 999)
+    rec = lambda j: dict(name=L[j][0], deg=[round(float(x), 2) for x in d[j]], a_e_i_node=[round(float(x), 3) for x in (V[j, 0] / (1 - V[j, 1]) if V[j, 1] != 1 else 1e9, V[j, 1], V[j, 2], V[j, 3])], arc=L[j][12]); o = np.argsort(z); zf = np.where(far, z, 999)
+    out['orbits_at_our_dates'][nm] = r = dict(orbits=len(L), without_place=int((z == 999).sum()), within_02_deg_at_all_three=int((z < .2).sum()), within_02_deg_at_any_date=[rec(j) for j in np.flatnonzero((np.nan_to_num(d, nan=999) < .2).any(1) & far)][:20], nearest=[rec(j) for j in o[:3]], nearest_distant=[rec(j) for j in np.argsort(zf)[:4]]); print(nm, json.dumps(r), flush=True)
+json.dump(out, open(sys.argv[2], 'w'), indent=1)

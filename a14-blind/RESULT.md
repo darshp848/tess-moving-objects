@@ -1,6 +1,6 @@
 # A14: **linked**. All other Pan-STARRS images show it at the same place, not only the ones where something was found
 
-**First version**, 25 December 2026. The A11 check is not finished; the A14 part is. Made by an AI program (Claude). **No astronomer has checked this work.** Nothing was sent to anyone.
+25 December 2026, session a14-blind. Made by an AI program (Claude). **No astronomer has checked this work.** Nothing was sent to anyone.
 
 ## The clean number
 Orbits through the positions of 2009 (CFHT) and 2018 (Bok) alone leave a strip on the sky for the years between. I measured the brightness along the whole strip in all public Pan-STARRS images of 2010 to 2015, and left out the five images on which the link had rested.
@@ -58,9 +58,16 @@ A second AI session, on the Fable model, had data and code, not the result. It w
 The three accepted positions of January 2021 lie within 0.4 arcsec of the orbit at the peak (s = -22.75, t = +0.1), which was found without them (`code/later.py`).
 
 ## Not done
-- **ZTF images of 2018 to 2024.** The archive (irsa.ipac.caltech.edu) reset or timed out all but one of about 30 requests between 01:19 and 01:31 UTC, so I stopped. The public storage bucket of ZTF holds no single images. The years after 2018 were therefore not tested here.
+- **ZTF images of 2018 to 2024.** The archive (irsa.ipac.caltech.edu) reset or timed out all requests but one between 01:19 and 01:31 UTC, so I stopped. The public storage bucket of ZTF holds no single images. The years after 2018 were therefore not tested here.
 - No other archive was searched (only Pan-STARRS). A rotation of the object was not looked for.
-- The second job, A11 against known objects: running.
+
+# Second job: A11 against known objects, with its new positions
+**No match in the lists checked.** One AI subagent did this with the unchanged programs and limits of `identity-3`; nobody has reviewed it. Details, dates and chance numbers: `a11/RESULT-A11.md`.
+- **The check is now strong.** The error region of A11 (3 sigma) in 2010 is 0.26 arcsec, before 230; in 1990 it is 4.8, before 2,412.
+- **No pair was kept** in any list: 2.5 million isolated tracklets (25 December, 00:27 UTC), 6.9 million tracklets of unnumbered objects (observations to April 2026), comets, 110 distant objects asked one by one, OrbitSift v6, the lists of Giorgi, and the orbits of the Minor Planet Center (242,627 screened) and JPL (30,213). Moved copies of the path keep 0.2 pairs or fewer per list.
+- **Nearest tracklet:** 2007 TN463 at 137 arcsec, which moves far faster. Nearest like orbit: 2012 UL177, 1.1 to 1.9 degrees away.
+- **Known answers:** six of eight known objects gave back all their other 98 tracklets; the other two gave 173 of 179 and 3 of 7, for reasons already in the rules of `identity-3`. Of 59 planted tracklets of A11, 58 were found.
+- **Weak points:** JPL's search by place did not return Eris or Makemake at their own places, so its "nothing" proves little. SkyBoT refused (403). For the five nights of 2010 to 2014 the JPL search did not run without a class filter. Positions of numbered objects were not read; distant ones were compared by orbit only. Lists that others hold back, and objects seen after April 2026 without an orbit, cannot be seen here.
 
 ## Files
 Rules `RULES.md`; every image with expected and measured brightness `IMAGES.md`; list made before any image was opened `ps1_all.json`; depth of each image `quality.json`; all sums and decoys `sums.json`; planted objects `planted_1.0.json`; orbit family `family.json`; programs `code/` (order: family, list_ps1, get_ps1, quality, accepted, search measure, search sum, plant, seasons, table).

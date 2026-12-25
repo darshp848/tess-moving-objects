@@ -1,0 +1,1657 @@
+{
+ "nights": {
+  "2018-11-04": {
+   "time": "2018-11-04T04:38:03.203Z",
+   "station": "W84",
+   "ra": 34.2726977,
+   "dec": 31.9698282,
+   "half_width_deg": 0.25,
+   "objects_in_field": 4,
+   "seconds": 77,
+   "found": [
+    {
+     "name": "219344 (2000 QD139)",
+     "sep_arcsec": 715.6,
+     "V": "19.2",
+     "ra_rate": -38.91,
+     "dec_rate": -2.603
+    },
+    {
+     "name": "(2022 UG21)",
+     "sep_arcsec": 728.6,
+     "V": "21.4",
+     "ra_rate": -33.66,
+     "dec_rate": -13.94
+    },
+    {
+     "name": "(2013 NL71)",
+     "sep_arcsec": 760.1,
+     "V": "21.9",
+     "ra_rate": -34.55,
+     "dec_rate": -10.74
+    },
+    {
+     "name": "417698 (2007 BD58)",
+     "sep_arcsec": 816.9,
+     "V": "20.8",
+     "ra_rate": -33.32,
+     "dec_rate": -12.27
+    }
+   ],
+   "message": null
+  },
+  "2018-11-03": {
+   "time": "2018-11-03T04:08:50.072Z",
+   "station": "W84",
+   "ra": 34.2989209,
+   "dec": 31.9780376,
+   "half_width_deg": 0.25,
+   "objects_in_field": 3,
+   "seconds": 66,
+   "found": [
+    {
+     "name": "417698 (2007 BD58)",
+     "sep_arcsec": 127.7,
+     "V": "20.8",
+     "ra_rate": -33.39,
+     "dec_rate": -11.74
+    },
+    {
+     "name": "219344 (2000 QD139)",
+     "sep_arcsec": 755.8,
+     "V": "19.2",
+     "ra_rate": -39.15,
+     "dec_rate": -1.895
+    },
+    {
+     "name": "(2016 FL85)",
+     "sep_arcsec": 900.9,
+     "V": "21.8",
+     "ra_rate": -33.8,
+     "dec_rate": -11.65
+    }
+   ],
+   "message": null
+  },
+  "2018-10-02": {
+   "time": "2018-10-02T05:53:55.525Z",
+   "station": "W84",
+   "ra": 35.0834301,
+   "dec": 32.142206,
+   "half_width_deg": 0.25,
+   "objects_in_field": 3,
+   "seconds": 56,
+   "found": [
+    {
+     "name": "(2024 WV65)",
+     "sep_arcsec": 719.9,
+     "V": "22.2",
+     "ra_rate": -16.43,
+     "dec_rate": -13.24
+    },
+    {
+     "name": "421116 (2013 QS75)",
+     "sep_arcsec": 789.8,
+     "V": "21.1",
+     "ra_rate": -24.27,
+     "dec_rate": 5.703
+    },
+    {
+     "name": "(2018 UR38)",
+     "sep_arcsec": 864.8,
+     "V": "21.7",
+     "ra_rate": -20.03,
+     "dec_rate": -8.299
+    }
+   ],
+   "message": null
+  },
+  "2017-11-24": {
+   "time": "2017-11-24T10:05:22.429Z",
+   "station": "T14",
+   "ra": 31.547671,
+   "dec": 31.1344389,
+   "half_width_deg": 0.25,
+   "objects_in_field": 6,
+   "seconds": 73,
+   "found": [
+    {
+     "name": "693102 (2015 DX258)",
+     "sep_arcsec": 174.5,
+     "V": "21.3",
+     "ra_rate": -25.17,
+     "dec_rate": -15.32
+    },
+    {
+     "name": "178272 (1312 T-2)",
+     "sep_arcsec": 642.6,
+     "V": "19.1",
+     "ra_rate": -25.53,
+     "dec_rate": -6.182
+    },
+    {
+     "name": "246504 Hualien (2008 BG16)",
+     "sep_arcsec": 649.1,
+     "V": "20.5",
+     "ra_rate": -21.17,
+     "dec_rate": -14.95
+    },
+    {
+     "name": "233178 (2005 VG125)",
+     "sep_arcsec": 760.9,
+     "V": "20.7",
+     "ra_rate": -26.05,
+     "dec_rate": -19.91
+    },
+    {
+     "name": "93969 (2000 XQ5)",
+     "sep_arcsec": 815.1,
+     "V": "18.4",
+     "ra_rate": -21.01,
+     "dec_rate": -25.62
+    },
+    {
+     "name": "(2021 RN258)",
+     "sep_arcsec": 925.3,
+     "V": "22.6",
+     "ra_rate": -26.86,
+     "dec_rate": -14.24
+    }
+   ],
+   "message": null
+  },
+  "2017-08-24": {
+   "time": "2017-08-24T13:16:56.327Z",
+   "station": "T14",
+   "ra": 33.4404055,
+   "dec": 31.4636504,
+   "half_width_deg": 0.25,
+   "objects_in_field": 6,
+   "seconds": 166,
+   "found": [
+    {
+     "name": "(2026 JD37)",
+     "sep_arcsec": 569.0,
+     "V": "23.7",
+     "ra_rate": 5.732,
+     "dec_rate": 13.2
+    },
+    {
+     "name": "877351 (2010 DZ66)",
+     "sep_arcsec": 574.1,
+     "V": "21.1",
+     "ra_rate": 23.41,
+     "dec_rate": 39.31
+    },
+    {
+     "name": "640745 (2002 CV227)",
+     "sep_arcsec": 749.2,
+     "V": "22.2",
+     "ra_rate": 5.734,
+     "dec_rate": 16.08
+    },
+    {
+     "name": "762830 (2011 PF1)",
+     "sep_arcsec": 873.3,
+     "V": "21.1",
+     "ra_rate": 12.45,
+     "dec_rate": 27.99
+    },
+    {
+     "name": "455629 (2004 VA54)",
+     "sep_arcsec": 895.2,
+     "V": "20.3",
+     "ra_rate": 14.92,
+     "dec_rate": 34.13
+    },
+    {
+     "name": "(2017 UK62)",
+     "sep_arcsec": 1151.0,
+     "V": "22.1",
+     "ra_rate": 37.88,
+     "dec_rate": -1.065
+    }
+   ],
+   "message": null
+  },
+  "2014-08-13": {
+   "time": "2014-08-13T09:48:38.391Z",
+   "station": "W84",
+   "ra": 27.1385726,
+   "dec": 29.4040117,
+   "half_width_deg": 0.25,
+   "objects_in_field": 0,
+   "seconds": 189,
+   "found": [],
+   "parts": [
+    {
+     "part": {
+      "sb-kind": "c"
+     },
+     "n": 0,
+     "seconds": 3,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TNO"
+     },
+     "n": 0,
+     "seconds": 7,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "CEN"
+     },
+     "n": 0,
+     "seconds": 3,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TJN"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IEO"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "ATE"
+     },
+     "n": 0,
+     "seconds": 5,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "APO"
+     },
+     "n": 0,
+     "seconds": 113,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AMO"
+     },
+     "n": 0,
+     "seconds": 12,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "MCA"
+     },
+     "n": 0,
+     "seconds": 23,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IMB"
+     },
+     "n": 0,
+     "seconds": 8,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "OMB"
+     },
+     "n": 0,
+     "seconds": 11,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "PAA"
+     },
+     "n": 0,
+     "seconds": 0,
+     "message": null
+    },
+    {
+     "part": {
+      "sb-class": "HYA"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AST"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    }
+   ],
+   "message": null,
+   "rough_pass_all_classes": {
+    "all_classes": 46594,
+    "slower_than_8_arcsec_an_hour": 3370,
+    "nearest_slow": [
+     {
+      "name": "(2012 UL177)",
+      "sep_deg": 1.07,
+      "error_deg": [
+       13.89,
+       13.89
+      ],
+      "rate": [
+       -0.677,
+       0.7968
+      ]
+     },
+     {
+      "name": "(2012 UM177)",
+      "sep_deg": 1.39,
+      "error_deg": [
+       11.94,
+       11.94
+      ],
+      "rate": [
+       -0.6967,
+       0.6682
+      ]
+     },
+     {
+      "name": "(2012 UQ177)",
+      "sep_deg": 1.43,
+      "error_deg": [
+       23.06,
+       23.06
+      ],
+      "rate": [
+       -0.7279,
+       1.016
+      ]
+     },
+     {
+      "name": "54598 Bienor (2000 QC243)",
+      "sep_deg": 1.65,
+      "error_deg": [
+       16.94,
+       16.94
+      ],
+      "rate": [
+       -1.145,
+       2.933
+      ]
+     }
+    ],
+    "rough_place_within_15_arcmin": 3,
+    "of_these_slow": 0
+   }
+  },
+  "2012-02-15": {
+   "time": "2012-02-15T06:16:40.856Z",
+   "station": "T14",
+   "ra": 19.338199,
+   "dec": 26.11772,
+   "half_width_deg": 0.25,
+   "objects_in_field": 1,
+   "seconds": 413,
+   "found": [
+    {
+     "name": "(2007 US)",
+     "sep_arcsec": 536.2,
+     "V": "24.3",
+     "ra_rate": 15.73,
+     "dec_rate": -11.76
+    }
+   ],
+   "parts": [
+    {
+     "part": {
+      "sb-kind": "c"
+     },
+     "n": 0,
+     "seconds": 2,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TNO"
+     },
+     "n": 0,
+     "seconds": 7,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "CEN"
+     },
+     "n": 0,
+     "seconds": 3,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TJN"
+     },
+     "n": 0,
+     "seconds": 2,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IEO"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "ATE"
+     },
+     "n": 1,
+     "seconds": 19,
+     "message": null
+    },
+    {
+     "part": {
+      "sb-class": "APO"
+     },
+     "n": 0,
+     "seconds": 138,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AMO"
+     },
+     "n": 0,
+     "seconds": 40,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "MCA"
+     },
+     "n": 0,
+     "seconds": 108,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IMB"
+     },
+     "n": 0,
+     "seconds": 31,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "OMB"
+     },
+     "n": 0,
+     "seconds": 59,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "PAA"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": null
+    },
+    {
+     "part": {
+      "sb-class": "HYA"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AST"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    }
+   ],
+   "message": null,
+   "rough_pass_all_classes": {
+    "all_classes": 167037,
+    "slower_than_8_arcsec_an_hour": 2285,
+    "nearest_slow": [
+     {
+      "name": "(2012 UV177)",
+      "sep_deg": 0.96,
+      "error_deg": [
+       18.33,
+       18.33
+      ],
+      "rate": [
+       3.412,
+       -0.1836
+      ]
+     },
+     {
+      "name": "836927 (2012 VR128)",
+      "sep_deg": 1.14,
+      "error_deg": [
+       21.39,
+       21.39
+      ],
+      "rate": [
+       2.004,
+       -0.1087
+      ]
+     },
+     {
+      "name": "(2012 UL177)",
+      "sep_deg": 1.38,
+      "error_deg": [
+       20.28,
+       20.28
+      ],
+      "rate": [
+       2.687,
+       -0.138
+      ]
+     },
+     {
+      "name": "(2012 UG177)",
+      "sep_deg": 1.66,
+      "error_deg": [
+       26.39,
+       26.39
+      ],
+      "rate": [
+       3.332,
+       -0.229
+      ]
+     }
+    ],
+    "rough_place_within_15_arcmin": 0,
+    "of_these_slow": 0
+   }
+  },
+  "2012-01-28": {
+   "time": "2012-01-28T05:21:08.226Z",
+   "station": "T14",
+   "ra": 19.030603,
+   "dec": 26.1406822,
+   "half_width_deg": 0.25,
+   "objects_in_field": 1,
+   "seconds": 332,
+   "found": [
+    {
+     "name": "148343 (2000 RK5)",
+     "sep_arcsec": 738.0,
+     "V": "20.2",
+     "ra_rate": 61.9,
+     "dec_rate": 22.54
+    }
+   ],
+   "parts": [
+    {
+     "part": {
+      "sb-kind": "c"
+     },
+     "n": 0,
+     "seconds": 2,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TNO"
+     },
+     "n": 0,
+     "seconds": 6,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "CEN"
+     },
+     "n": 0,
+     "seconds": 3,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TJN"
+     },
+     "n": 0,
+     "seconds": 2,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IEO"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "ATE"
+     },
+     "n": 0,
+     "seconds": 15,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "APO"
+     },
+     "n": 0,
+     "seconds": 126,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AMO"
+     },
+     "n": 0,
+     "seconds": 38,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "MCA"
+     },
+     "n": 0,
+     "seconds": 58,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IMB"
+     },
+     "n": 1,
+     "seconds": 20,
+     "message": null
+    },
+    {
+     "part": {
+      "sb-class": "OMB"
+     },
+     "n": 0,
+     "seconds": 59,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "PAA"
+     },
+     "n": 0,
+     "seconds": 0,
+     "message": null
+    },
+    {
+     "part": {
+      "sb-class": "HYA"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AST"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    }
+   ],
+   "message": null,
+   "rough_pass_all_classes": {
+    "all_classes": 149590,
+    "slower_than_8_arcsec_an_hour": 2489,
+    "nearest_slow": [
+     {
+      "name": "(2012 UV177)",
+      "sep_deg": 0.96,
+      "error_deg": [
+       18.61,
+       18.61
+      ],
+      "rate": [
+       2.12,
+       -0.8899
+      ]
+     },
+     {
+      "name": "836927 (2012 VR128)",
+      "sep_deg": 1.16,
+      "error_deg": [
+       21.67,
+       21.67
+      ],
+      "rate": [
+       1.185,
+       -0.5568
+      ]
+     },
+     {
+      "name": "(2012 UL177)",
+      "sep_deg": 1.4,
+      "error_deg": [
+       20.56,
+       20.56
+      ],
+      "rate": [
+       1.622,
+       -0.7058
+      ]
+     },
+     {
+      "name": "(2012 UG177)",
+      "sep_deg": 1.64,
+      "error_deg": [
+       26.39,
+       26.39
+      ],
+      "rate": [
+       2.069,
+       -0.9077
+      ]
+     }
+    ],
+    "rough_place_within_15_arcmin": 2,
+    "of_these_slow": 0
+   }
+  },
+  "2011-11-02": {
+   "time": "2011-11-02T02:15:24.967Z",
+   "station": "809",
+   "ra": 19.6168964,
+   "dec": 26.9191607,
+   "half_width_deg": 0.25,
+   "objects_in_field": 0,
+   "seconds": 162,
+   "found": [],
+   "parts": [
+    {
+     "part": {
+      "sb-kind": "c"
+     },
+     "n": 0,
+     "seconds": 2,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TNO"
+     },
+     "n": 0,
+     "seconds": 6,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "CEN"
+     },
+     "n": 0,
+     "seconds": 3,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TJN"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IEO"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "ATE"
+     },
+     "n": 0,
+     "seconds": 3,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "APO"
+     },
+     "n": 0,
+     "seconds": 68,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AMO"
+     },
+     "n": 0,
+     "seconds": 20,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "MCA"
+     },
+     "n": 0,
+     "seconds": 20,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IMB"
+     },
+     "n": 0,
+     "seconds": 8,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "OMB"
+     },
+     "n": 0,
+     "seconds": 27,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "PAA"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": null
+    },
+    {
+     "part": {
+      "sb-class": "HYA"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AST"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    }
+   ],
+   "message": null,
+   "rough_pass_all_classes": {
+    "all_classes": 83114,
+    "slower_than_8_arcsec_an_hour": 3024,
+    "nearest_slow": [
+     {
+      "name": "836927 (2012 VR128)",
+      "sep_deg": 1.07,
+      "error_deg": [
+       22.22,
+       22.22
+      ],
+      "rate": [
+       -2.451,
+       -1.276
+      ]
+     },
+     {
+      "name": "(2012 UV177)",
+      "sep_deg": 1.31,
+      "error_deg": [
+       19.17,
+       19.17
+      ],
+      "rate": [
+       -3.718,
+       -2.069
+      ]
+     },
+     {
+      "name": "(2012 UL177)",
+      "sep_deg": 1.5,
+      "error_deg": [
+       21.11,
+       21.11
+      ],
+      "rate": [
+       -3.066,
+       -1.625
+      ]
+     },
+     {
+      "name": "(2012 UG177)",
+      "sep_deg": 1.91,
+      "error_deg": [
+       27.5,
+       27.5
+      ],
+      "rate": [
+       -3.545,
+       -1.999
+      ]
+     }
+    ],
+    "rough_place_within_15_arcmin": 3,
+    "of_these_slow": 0
+   }
+  },
+  "2010-10-06": {
+   "time": "2010-10-06T12:48:49.907Z",
+   "station": "F51",
+   "ra": 18.2994824,
+   "dec": 26.3287429,
+   "half_width_deg": 0.25,
+   "objects_in_field": 0,
+   "seconds": 198,
+   "found": [],
+   "parts": [
+    {
+     "part": {
+      "sb-kind": "c"
+     },
+     "n": 0,
+     "seconds": 2,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TNO"
+     },
+     "n": 0,
+     "seconds": 7,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "CEN"
+     },
+     "n": 0,
+     "seconds": 4,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "TJN"
+     },
+     "n": 0,
+     "seconds": 6,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IEO"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "ATE"
+     },
+     "n": 0,
+     "seconds": 3,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "APO"
+     },
+     "n": 0,
+     "seconds": 79,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AMO"
+     },
+     "n": 0,
+     "seconds": 23,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "MCA"
+     },
+     "n": 0,
+     "seconds": 25,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "IMB"
+     },
+     "n": 0,
+     "seconds": 11,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "OMB"
+     },
+     "n": 0,
+     "seconds": 35,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "PAA"
+     },
+     "n": 0,
+     "seconds": 0,
+     "message": null
+    },
+    {
+     "part": {
+      "sb-class": "HYA"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    },
+    {
+     "part": {
+      "sb-class": "AST"
+     },
+     "n": 0,
+     "seconds": 1,
+     "message": "no matching records"
+    }
+   ],
+   "message": null,
+   "rough_pass_all_classes": {
+    "all_classes": 109095,
+    "slower_than_8_arcsec_an_hour": 3240,
+    "nearest_slow": [
+     {
+      "name": "(2012 UV177)",
+      "sep_deg": 1.57,
+      "error_deg": [
+       21.94,
+       21.94
+      ],
+      "rate": [
+       -3.871,
+       -1.436
+      ]
+     },
+     {
+      "name": "836927 (2012 VR128)",
+      "sep_deg": 1.66,
+      "error_deg": [
+       25.56,
+       25.56
+      ],
+      "rate": [
+       -2.563,
+       -0.8666
+      ]
+     },
+     {
+      "name": "(2012 UL177)",
+      "sep_deg": 1.77,
+      "error_deg": [
+       24.44,
+       24.44
+      ],
+      "rate": [
+       -3.171,
+       -1.111
+      ]
+     },
+     {
+      "name": "(2012 UG177)",
+      "sep_deg": 1.96,
+      "error_deg": [
+       30.56,
+       30.56
+      ],
+      "rate": [
+       -3.673,
+       -1.384
+      ]
+     }
+    ],
+    "rough_place_within_15_arcmin": 3,
+    "of_these_slow": 0
+   }
+  }
+ },
+ "controls": {
+  "2013 FT28": {
+   "time": "2018-11-04T04:38:03.203Z",
+   "station": "W84",
+   "ra": 196.98494,
+   "dec": -12.9363,
+   "half_width_deg": 0.25,
+   "objects_in_field": 55,
+   "seconds": 263,
+   "found": [
+    {
+     "name": "(2013 FT28)",
+     "sep_arcsec": 0.0903,
+     "V": "24.8",
+     "ra_rate": 2.666,
+     "dec_rate": -1.06
+    },
+    {
+     "name": "163885 (2003 SN180)",
+     "sep_arcsec": 83.24,
+     "V": "21.2",
+     "ra_rate": 58.38,
+     "dec_rate": -31.57
+    },
+    {
+     "name": "212444 (2006 PD24)",
+     "sep_arcsec": 135.7,
+     "V": "22.2",
+     "ra_rate": 47.78,
+     "dec_rate": -24.39
+    },
+    {
+     "name": "(2020 RY93)",
+     "sep_arcsec": 142.9,
+     "V": "25.0",
+     "ra_rate": 45.66,
+     "dec_rate": -16.36
+    },
+    {
+     "name": "481705 (2008 CY31)",
+     "sep_arcsec": 201.3,
+     "V": "23.0",
+     "ra_rate": 51.44,
+     "dec_rate": -25.26
+    },
+    {
+     "name": "(2025 NM579)",
+     "sep_arcsec": 250.9,
+     "V": "24.5",
+     "ra_rate": 46.96,
+     "dec_rate": -17.24
+    },
+    {
+     "name": "(2014 HL240)",
+     "sep_arcsec": 252.4,
+     "V": "24.4",
+     "ra_rate": 46.39,
+     "dec_rate": -20.77
+    },
+    {
+     "name": "479273 (2013 FS22)",
+     "sep_arcsec": 311.4,
+     "V": "21.7",
+     "ra_rate": 57.71,
+     "dec_rate": -33.58
+    },
+    {
+     "name": "(2020 PO92)",
+     "sep_arcsec": 328.4,
+     "V": "23.5",
+     "ra_rate": 50.86,
+     "dec_rate": -20.7
+    },
+    {
+     "name": "235669 (2004 RT245)",
+     "sep_arcsec": 368.8,
+     "V": "21.4",
+     "ra_rate": 60.04,
+     "dec_rate": -40.88
+    },
+    {
+     "name": "387546 (2001 BZ3)",
+     "sep_arcsec": 377.8,
+     "V": "21.5",
+     "ra_rate": 69.53,
+     "dec_rate": -36.28
+    },
+    {
+     "name": "822774 (2015 VF49)",
+     "sep_arcsec": 392.0,
+     "V": "22.9",
+     "ra_rate": 62.15,
+     "dec_rate": -31.91
+    },
+    {
+     "name": "(2010 RE221)",
+     "sep_arcsec": 403.1,
+     "V": "23.5",
+     "ra_rate": 47.2,
+     "dec_rate": -20.39
+    },
+    {
+     "name": "623082 (2015 LH34)",
+     "sep_arcsec": 405.8,
+     "V": "23.2",
+     "ra_rate": 59.66,
+     "dec_rate": -26.0
+    },
+    {
+     "name": "(2018 BF95)",
+     "sep_arcsec": 446.6,
+     "V": "23.8",
+     "ra_rate": 58.62,
+     "dec_rate": -29.17
+    },
+    {
+     "name": "591881 (2014 GC61)",
+     "sep_arcsec": 516.4,
+     "V": "22.6",
+     "ra_rate": 63.51,
+     "dec_rate": -27.82
+    },
+    {
+     "name": "438339 (2006 QU112)",
+     "sep_arcsec": 528.4,
+     "V": "23.3",
+     "ra_rate": 46.2,
+     "dec_rate": -20.48
+    },
+    {
+     "name": "(2009 OW28)",
+     "sep_arcsec": 558.0,
+     "V": "23.6",
+     "ra_rate": 65.68,
+     "dec_rate": -29.41
+    },
+    {
+     "name": "(2010 WP1)",
+     "sep_arcsec": 566.6,
+     "V": "23.9",
+     "ra_rate": 41.12,
+     "dec_rate": -15.96
+    },
+    {
+     "name": "(2013 PD75)",
+     "sep_arcsec": 601.3,
+     "V": "24.1",
+     "ra_rate": 32.1,
+     "dec_rate": -15.04
+    },
+    {
+     "name": "84076 (2002 QN)",
+     "sep_arcsec": 608.5,
+     "V": "20.6",
+     "ra_rate": 52.78,
+     "dec_rate": -24.44
+    },
+    {
+     "name": "443001 (2013 CV191)",
+     "sep_arcsec": 617.8,
+     "V": "22.5",
+     "ra_rate": 47.19,
+     "dec_rate": -22.27
+    },
+    {
+     "name": "76052 (2000 DK59)",
+     "sep_arcsec": 618.5,
+     "V": "20.9",
+     "ra_rate": 51.01,
+     "dec_rate": -26.05
+    },
+    {
+     "name": "(2023 PO2)",
+     "sep_arcsec": 664.5,
+     "V": "23.0",
+     "ra_rate": 28.32,
+     "dec_rate": -14.06
+    },
+    {
+     "name": "86121 (1999 RE144)",
+     "sep_arcsec": 689.0,
+     "V": "21.2",
+     "ra_rate": 45.94,
+     "dec_rate": -21.4
+    },
+    {
+     "name": "350831 (2002 EG103)",
+     "sep_arcsec": 698.0,
+     "V": "21.7",
+     "ra_rate": 48.26,
+     "dec_rate": -27.71
+    },
+    {
+     "name": "(2021 UQ72)",
+     "sep_arcsec": 718.5,
+     "V": "24.0",
+     "ra_rate": 50.07,
+     "dec_rate": -21.14
+    },
+    {
+     "name": "(2016 PN300)",
+     "sep_arcsec": 723.4,
+     "V": "25.1",
+     "ra_rate": 58.45,
+     "dec_rate": -27.76
+    },
+    {
+     "name": "794144 (2005 YR50)",
+     "sep_arcsec": 727.2,
+     "V": "20.4",
+     "ra_rate": 86.63,
+     "dec_rate": -34.6
+    },
+    {
+     "name": "370168 (2002 AS105)",
+     "sep_arcsec": 767.2,
+     "V": "22.6",
+     "ra_rate": 54.13,
+     "dec_rate": -24.37
+    },
+    {
+     "name": "(2015 OP184)",
+     "sep_arcsec": 779.1,
+     "V": "24.1",
+     "ra_rate": 58.1,
+     "dec_rate": -25.11
+    },
+    {
+     "name": "221567 (2006 UW335)",
+     "sep_arcsec": 814.8,
+     "V": "22.0",
+     "ra_rate": 64.85,
+     "dec_rate": -27.56
+    },
+    {
+     "name": "(2010 MY104)",
+     "sep_arcsec": 817.0,
+     "V": "23.9",
+     "ra_rate": 44.41,
+     "dec_rate": -18.06
+    },
+    {
+     "name": "(2016 TS164)",
+     "sep_arcsec": 820.2,
+     "V": "24.0",
+     "ra_rate": 50.16,
+     "dec_rate": -26.63
+    },
+    {
+     "name": "39205 (2000 XG20)",
+     "sep_arcsec": 835.6,
+     "V": "20.6",
+     "ra_rate": 55.34,
+     "dec_rate": -26.91
+    },
+    {
+     "name": "722583 (2005 VD91)",
+     "sep_arcsec": 835.6,
+     "V": "23.3",
+     "ra_rate": 46.87,
+     "dec_rate": -20.59
+    },
+    {
+     "name": "(2016 VT23)",
+     "sep_arcsec": 843.4,
+     "V": "23.6",
+     "ra_rate": 43.59,
+     "dec_rate": -18.71
+    },
+    {
+     "name": "(2018 BC54)",
+     "sep_arcsec": 863.3,
+     "V": "23.5",
+     "ra_rate": 49.95,
+     "dec_rate": -27.8
+    },
+    {
+     "name": "172357 (2002 XC12)",
+     "sep_arcsec": 870.2,
+     "V": "22.2",
+     "ra_rate": 44.39,
+     "dec_rate": -19.93
+    },
+    {
+     "name": "268894 (2007 BG40)",
+     "sep_arcsec": 872.0,
+     "V": "21.2",
+     "ra_rate": 77.5,
+     "dec_rate": -35.22
+    },
+    {
+     "name": "857153 (2012 DV119)",
+     "sep_arcsec": 874.3,
+     "V": "23.1",
+     "ra_rate": 45.7,
+     "dec_rate": -24.33
+    },
+    {
+     "name": "(2021 UL134)",
+     "sep_arcsec": 892.6,
+     "V": "23.7",
+     "ra_rate": 66.51,
+     "dec_rate": -25.11
+    },
+    {
+     "name": "(2025 NA62)",
+     "sep_arcsec": 897.1,
+     "V": "23.3",
+     "ra_rate": 54.9,
+     "dec_rate": -25.83
+    },
+    {
+     "name": "510618 (2012 TX130)",
+     "sep_arcsec": 920.4,
+     "V": "23.2",
+     "ra_rate": 51.07,
+     "dec_rate": -20.67
+    },
+    {
+     "name": "(2015 TJ197)",
+     "sep_arcsec": 931.9,
+     "V": "23.9",
+     "ra_rate": 40.06,
+     "dec_rate": -22.07
+    },
+    {
+     "name": "(2016 FH104)",
+     "sep_arcsec": 948.9,
+     "V": "25.1",
+     "ra_rate": 77.13,
+     "dec_rate": -47.15
+    },
+    {
+     "name": "(2026 FQ37)",
+     "sep_arcsec": 980.0,
+     "V": "23.4",
+     "ra_rate": 3.768,
+     "dec_rate": -1.876
+    },
+    {
+     "name": "481476 (2007 BN76)",
+     "sep_arcsec": 984.6,
+     "V": "23.7",
+     "ra_rate": 39.07,
+     "dec_rate": -18.25
+    },
+    {
+     "name": "730293 (2012 BO83)",
+     "sep_arcsec": 1005.0,
+     "V": "22.7",
+     "ra_rate": 44.54,
+     "dec_rate": -20.96
+    },
+    {
+     "name": "621880 (2011 LP22)",
+     "sep_arcsec": 1025.0,
+     "V": "23.9",
+     "ra_rate": 54.5,
+     "dec_rate": -20.07
+    },
+    {
+     "name": "91879 (1999 UZ45)",
+     "sep_arcsec": 1032.0,
+     "V": "21.3",
+     "ra_rate": 46.45,
+     "dec_rate": -21.42
+    },
+    {
+     "name": "(2018 AK49)",
+     "sep_arcsec": 1037.0,
+     "V": "23.1",
+     "ra_rate": 50.93,
+     "dec_rate": -23.29
+    },
+    {
+     "name": "(2010 RF153)",
+     "sep_arcsec": 1050.0,
+     "V": "23.4",
+     "ra_rate": 41.75,
+     "dec_rate": -21.26
+    },
+    {
+     "name": "(2026 GN47)",
+     "sep_arcsec": 1087.0,
+     "V": "23.6",
+     "ra_rate": 41.89,
+     "dec_rate": -19.24
+    },
+    {
+     "name": "(2019 LP41)",
+     "sep_arcsec": 1100.0,
+     "V": "23.1",
+     "ra_rate": 57.34,
+     "dec_rate": -21.61
+    }
+   ],
+   "message": null
+  },
+  "2015 TG387": {
+   "time": "2018-10-02T05:53:55.525Z",
+   "station": "W84",
+   "ra": 3.25221,
+   "dec": 13.33425,
+   "half_width_deg": 0.25,
+   "objects_in_field": 10,
+   "seconds": 70,
+   "found": [
+    {
+     "name": "541132 Leleakuhonua (2015 TG387)",
+     "sep_arcsec": 0.0275,
+     "V": "24.5",
+     "ra_rate": -1.519,
+     "dec_rate": -0.65
+    },
+    {
+     "name": "428846 (2008 UJ51)",
+     "sep_arcsec": 658.9,
+     "V": "20.9",
+     "ra_rate": -27.11,
+     "dec_rate": -16.71
+    },
+    {
+     "name": "(2016 FW147)",
+     "sep_arcsec": 666.3,
+     "V": "22.5",
+     "ra_rate": -30.78,
+     "dec_rate": -9.251
+    },
+    {
+     "name": "(2025 DA18)",
+     "sep_arcsec": 831.6,
+     "V": "22.3",
+     "ra_rate": -35.09,
+     "dec_rate": -7.638
+    },
+    {
+     "name": "357521 (2004 RA105)",
+     "sep_arcsec": 834.0,
+     "V": "19.8",
+     "ra_rate": -34.22,
+     "dec_rate": -19.83
+    },
+    {
+     "name": "731934 (2013 TN111)",
+     "sep_arcsec": 839.5,
+     "V": "20.7",
+     "ra_rate": -26.11,
+     "dec_rate": -16.6
+    },
+    {
+     "name": "566584 (2018 RV30)",
+     "sep_arcsec": 903.6,
+     "V": "20.0",
+     "ra_rate": -36.54,
+     "dec_rate": -18.97
+    },
+    {
+     "name": "(2025 EN16)",
+     "sep_arcsec": 921.3,
+     "V": "22.3",
+     "ra_rate": -43.85,
+     "dec_rate": 0.1441
+    },
+    {
+     "name": "579119 (2014 MY87)",
+     "sep_arcsec": 940.1,
+     "V": "21.2",
+     "ra_rate": -36.68,
+     "dec_rate": -15.15
+    },
+    {
+     "name": "(2023 FH13)",
+     "sep_arcsec": 1167.0,
+     "V": "25.8",
+     "ra_rate": -37.52,
+     "dec_rate": -19.99
+    }
+   ],
+   "message": null
+  },
+  "136199": {
+   "time": "2010-10-06T12:48:49.907Z",
+   "station": "F51",
+   "ra": 25.07279,
+   "dec": -4.2692,
+   "half_width_deg": 0.25,
+   "objects_in_field": null,
+   "seconds": 10,
+   "found": [],
+   "message": "no matching records"
+  },
+  "2012 VP113": {
+   "time": "2014-08-13T09:48:38.391Z",
+   "station": "W84",
+   "ra": 52.41321,
+   "dec": 2.13519,
+   "half_width_deg": 0.25,
+   "objects_in_field": 2,
+   "seconds": 7,
+   "found": [
+    {
+     "name": "(2012 VP113)",
+     "sep_arcsec": 0.0232,
+     "V": "23.4",
+     "ra_rate": 0.2998,
+     "dec_rate": -0.3445
+    },
+    {
+     "name": "(2003 QM112)",
+     "sep_arcsec": 627.3,
+     "V": "27.7",
+     "ra_rate": 1.847,
+     "dec_rate": -1.513
+    }
+   ],
+   "message": null
+  }
+ }
+}
