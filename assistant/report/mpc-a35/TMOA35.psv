@@ -13,13 +13,15 @@
 ! detector CCD
 ! pixelScale 0.263
 # comment
-! line Archival images of the Dark Energy Camera and the VLT Survey Telescope, 10 nights, 2016 to 2024.
+! line Archival images of DECam and the VST, 10 nights, 2016 to 2024.
 ! line One orbit fits all positions. Times are mid-exposure.
-! line First seen in TESS images (Sector 69).
-! line 9 of 10 nights have a single position: these are archival images and cannot be repeated.
+! line We found it from a signal in TESS images (Sector 69).
+! line The image of 2016-09-01 is from a search for distant objects (2016B-0288);
+! line its team may already have this object. We found no published record of it.
+! line 9 of 10 nights have a single position: these are archival images.
 ! line Search, measurements and checks were done with AI tools (Claude and GPT).
 ! line No astronomer has checked them.
-! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+! line All data and code: https://github.com/darshp848/tess-moving-objects
 permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
 |TMOA35|c4d_160901_020914|CCD|W84|2016-09-01T02:05:05.278Z|327.2965722|-29.5015554|0.024|0.022|Gaia3|||||400|2016B-0288
 |TMOA35|c4d_191001_021333|CCD|W84|2019-10-01T02:14:18.584Z|336.4813845|-28.1785331|0.086|0.077|Gaia3|22.35|0.15|Pi|PS1_DR2|90|2019B-1014 expnum 899728
@@ -44,13 +46,15 @@ permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|ba
 ! detector CCD
 ! pixelScale 0.21
 # comment
-! line Archival images of the Dark Energy Camera and the VLT Survey Telescope, 10 nights, 2016 to 2024.
+! line Archival images of DECam and the VST, 10 nights, 2016 to 2024.
 ! line One orbit fits all positions. Times are mid-exposure.
-! line First seen in TESS images (Sector 69).
-! line 9 of 10 nights have a single position: these are archival images and cannot be repeated.
+! line We found it from a signal in TESS images (Sector 69).
+! line The image of 2016-09-01 is from a search for distant objects (2016B-0288);
+! line its team may already have this object. We found no published record of it.
+! line 9 of 10 nights have a single position: these are archival images.
 ! line Search, measurements and checks were done with AI tools (Claude and GPT).
 ! line No astronomer has checked them.
-! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+! line All data and code: https://github.com/darshp848/tess-moving-objects
 permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
 |TMOA35|OMEGA.2018-11-20T01:54:31.243|CCD|X11|2018-11-20T01:56:31.243Z|332.7574928|-28.4817299|0.076|0.071|Gaia3|22.07|0.19|Pi|PS1_DR2|240|KIDS
 |TMOA35|OMEGA.2018-11-20T01:59:15.684|CCD|X11|2018-11-20T02:01:15.684Z|332.7575208|-28.4816805|0.080|0.079|Gaia3|22.25|0.19|Pi|PS1_DR2|240|KIDS

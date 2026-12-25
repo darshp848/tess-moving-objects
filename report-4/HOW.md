@@ -2,6 +2,8 @@
 
 25 December 2026. **Nothing about A35 has been sent to anyone.** AI programs did all of this; no astronomer has checked it. File: `assistant/report/mpc-a35/TMOA35.psv`, 11 positions on 10 nights, September 2016 to September 2024, two telescopes (W84, X11). Built by `report-4/build_a35_final.py`.
 
+**Comment lines changed on 25 December 2026 after the last check** (branch `mpc-final-4`, PASS for the version 7c60f8dc13c95d8b), because its reviewer asked for it: "found" instead of "first seen", and two lines that say that the image of 1 September 2016 belongs to a search for distant objects whose team may already have this object. All 11 data lines are the same. New version: 91205087d606851a.
+
 **The rule** is the one that was used for A19, A24 and A32 (`tasks/mpc-final-3.md` on branch `report-3`): both programs see the source at S/N 5 or more; each passes its own rules; the places differ by at most 0.15 arcsec per axis and 3 combined errors; the times agree within 1 s; no session names a doubt that says the source may be something else. The place of the second program is written, with the larger of the two errors.
 
 **What the reader should know**

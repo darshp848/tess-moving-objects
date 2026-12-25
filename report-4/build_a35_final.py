@@ -30,8 +30,8 @@ for a in A:
                  f"{a['mag']:.2f}" if q else '', f"{max(a['mag_err'], .05):.2f}" if q else '', bands.get(a['band'], ''), 'PS1_DR2' if q else '', f"{a['exptime_s']:.0f}", a['program'] + (f" expnum {a['expnum']}" if a.get('expnum') else '')]])
 rows.sort(key=lambda r: r[1][5]); allr = [r[1] for r in rows]; N = len({c[5][:10] for c in allr}); one = sum(sum(d[5][:10] == n for d in allr) == 1 for n in {c[5][:10] for c in allr})
 TEL = {'W84': ('Cerro Tololo-DECam', 'Blanco 4m', '4.0', '0.263'), 'X11': ('VLT Survey Telescope, Paranal', 'VST 2.6m', '2.6', '0.21')}
-NOTE = [f'Archival images of the Dark Energy Camera and the VLT Survey Telescope, {N} nights, {allr[0][5][:4]} to {allr[-1][5][:4]}.', 'One orbit fits all positions. Times are mid-exposure.', 'First seen in TESS images (Sector 69).', f'{one} of {N} nights have a single position: these are archival images and cannot be repeated.',
-        'Search, measurements and checks were done with AI tools (Claude and GPT).', 'No astronomer has checked them.', 'All code, measurements and checks: https://github.com/darshp848/tess-moving-objects']
+NOTE = [f'Archival images of DECam and the VST, {N} nights, {allr[0][5][:4]} to {allr[-1][5][:4]}.', 'One orbit fits all positions. Times are mid-exposure.', 'We found it from a signal in TESS images (Sector 69).', 'The image of 2016-09-01 is from a search for distant objects (2016B-0288);', 'its team may already have this object. We found no published record of it.', f'{one} of {N} nights have a single position: these are archival images.',
+        'Search, measurements and checks were done with AI tools (Claude and GPT).', 'No astronomer has checked them.', 'All data and code: https://github.com/darshp848/tess-moving-objects']
 L = ['# version=2022']
 for stn in ('W84', 'X11'):
     k = [r[1] for r in rows if r[0] == stn]; w = TEL[stn]
