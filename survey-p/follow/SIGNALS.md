@@ -128,3 +128,22 @@ No ground image was opened for any of these. Halves are z in the first and secon
 - P6 (V 21.8 to 22.4; 9 to 16 au): 4 to 7. Nights 9 and 24 September and 5 October 2024. The DECam pair of 24 August has a region of 154 arcsec and is not opened. S70 1-3 holds 70% of the orbits; box in `P6/box_s0070.json`, written before that sector was searched.
 - P8 (V 20.9 to 21.5; 11 to 15 au, backward or steep orbit): 9 to 16. Four nights, 7 October to 14 November 2021.
 - P7 (V 21.4 to 22.1; 5.0 to 6.0 au, tilt 8 deg, so like a Jupiter Trojan): 5 to 10. Nights 10 September and 10 October 2021.
+
+### Result of round 1 for P6, P8 and P7, 04:47 UTC
+**None is seen again. All three stay open.** Expected S/N is for the likely V given above.
+
+| Name | Night | Region usable | S/N 5 at | Highest S/N in the region | Expected |
+|---|---|---|---|---|---|
+| P6 | 2024-09-09 | 93% | G 22.15 | 4.8 | 4 to 7 |
+| P6 | 2024-10-05 | 83% | G 21.93 | 3.4 | 3 to 6 |
+| P6 | 2024-09-24 | 0% (chip edge) | | | |
+| P8 | 2021-10-07 | 94% | G 21.84 | 3.3 | 7 to 13 |
+| P8 | 2021-10-28 | 99% | G 22.09 | 2.4 | 9 to 16 |
+| P8 | 2021-11-09 | 93% | G 22.25 | 3.8 | 10 to 18 |
+| P8 | 2021-11-14 | 87% | G 22.07 | 3.6 | 9 to 15 |
+| P7 | 2021-09-10, 2021-10-10 | 0% (chip edge) | | | 4 to 7 |
+
+- **P6: weak hint, no more.** The two nights add up to S/N 5.8 along one orbit (expected 5.5 to 7.3 for G 22.2 to 22.5). Of 300 sets with the nights shifted apart 8 do as well. No spot reaches 5, so there is no round 2. **Sector 70 is the next test.**
+- **P8: probably not real.** Four good nights show nothing where S/N 7 to 18 is expected. The best sum, 5.4, is matched by 77 of 300 shifted sets. The label stays open, because "not supported" asks for S/N 8 at 0.7 mag fainter, and the nights reach 5 to 7 there. S42 4-2 and S43 2-1 hold all its orbits in a small region.
+- **P7: not tested.** Both Mt Lemmon nights with a small region have its place off the chip. No DECam or CFHT image within 60 days. S42 3-2 holds all its orbits in a region of 12 x 4 px.
+- ZTF was not asked again for these three; earlier in the night IRSA broke off nearly every request.

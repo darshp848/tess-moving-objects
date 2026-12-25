@@ -18,7 +18,7 @@
 *Zero point from Gaia G stars of all colours; for g, r, i and z frames it can be off by several tenths. It is not a magnitude in the band.
 - Gaia tie: 14 to 43 stars per frame, scatter 0.03 arcsec or less, median offset at most 0.08 arcsec, taken out. Nearest Gaia star 8 arcsec or more.
 - Every place is star-like by the rule. No light above 1.6 sigma there on any other date.
-- **By the strict rule five frames of seven count as seen.** 29 October 2015 and 21 August 2017 have S/N 6.7 and 12.8, but 1.5% and 1.6% of random places are as high (limit 1%), mostly real sources that the other nights do not remove fully. The random test allows 1.5 arcsec; the light lies within 0.26 arcsec.
+- **By the strict rule five frames of seven count as seen, 22 August 2017 with too few random places.** 29 October 2015 and 21 August 2017 have S/N 6.7 and 12.8, but 1.5% and 1.6% of random places are as high (limit 1%), probably real sources that the other nights do not remove fully. The random test allows 1.5 arcsec; the light lies within 0.26 arcsec.
 - 22 August 2017 had only 62 random places (chip edge), fewer than the 200 of the rule.
 - 24 August 2024 (1320762-S11-i): the place is 6 pixels from the chip edge; not measurable.
 - **22 August 2017 was predicted from my other six places:** the light is +0.10, -0.01 arcsec from the prediction (error of the prediction 0.05, of the place 0.03).
@@ -63,3 +63,25 @@ Expected S/N about 4.5 (written before reading). Measured at the fixed place: **
 | -2 | 0.5 | 0.9 | 0.6 | 0.1 | 0.1 |
 
 First half 1.8, second 1.6; odd bins 1.7, even 2.3. Other star subtraction, tried after: 2 low-rank parts 2.3; **10 parts 4.4 with 0 of 358 as high.** The rule did not fix the number of parts, and 5 was the setting run first, so the 4.4 does not count as a pass. The noise is larger than I assumed: at the expected light the main setting would give about 1.8. So Sector 56 agrees with P4 but does not confirm it.
+
+## Known objects and catalogues
+SkyBoT (IMCE, station W84), 180 arcsec round each of the seven DECam places: nothing, except the main-belt asteroid 2003 WY134 (V 19.8) 146 arcsec away on 21 August 2017. JPL's service gave an empty list for 16 September, 5 October, 11 October and 5 November 2023 (Mt Lemmon) and did not answer for the DECam dates. **The Legacy Surveys catalogue could not be read** (server errors at both hosts); empty images of other dates stand in for it. Pan-STARRS was not asked. This is not a full search for known or reported objects.
+
+## Compared with the first program (its files opened 04:42 UTC, after everything above was written, except the SkyBoT lines)
+| | First program | This program |
+|---|---|---|
+| DECam places | | differ by 0.02 to 0.12 arcsec in E, 0.03 to 0.22 in N; mid-times the same |
+| S/N 2015 z; 21 July 2017 r, g; 25 July r; 21 Aug r; 26 Aug 2024 i | 6.3; 12.0, 14.6; 9.2; 9.8; 8.0 | 6.7; 15.5, 19.2; 17.1; 12.8; 10.4 |
+| 22 August 2017 | masked, not measured | **14.3**, on my prediction from the other places |
+| G, 2015 | 22.9 | 23.4 |
+| Mt Lemmon places, 11 nights | | differ by at most 0.4 arcsec per axis |
+| Mt Lemmon sum | 14.5 (15 nights, each left out of the orbit) | 17.0 (18 nights, places not left out); 15.0 without four extra nights |
+| a, au | 41.615 +- 0.005 | 41.612 (41.605 to 41.620), DECam alone |
+| Sector 56 | expected 7 | measured 2.3 |
+
+- My higher S/N come from light divided by the scatter of random places with Gaussian weights; I did not trace the difference further.
+- **Disagreement:** the first program expected 7 in Sector 56; this code finds 2.3 with more noise than assumed.
+- The first program says 15 October 2025 passes all its cuts (5.0). Here it is 4.2, and 33 of 492 random places are as high, so it does not count.
+
+**What P4 is, on this evidence:** one real, slow, star-like object in DECam images of 2015, 2017 (four nights) and 2024, measured by two programs, on one orbit with a 41.6 au. Whether another team already has it is not settled here.
+Not done: motion inside a night, colours, other DECam frames that may hold it. For about four minutes two of my programs ran at once and one used 2.3 GB, over the limits; the system reported one process killed for lack of memory. My runs went on; whether another session lost one I do not know.
