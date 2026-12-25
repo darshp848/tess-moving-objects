@@ -1,0 +1,2534 @@
+{
+ "status": "Lists read 25 December 2026 from 06:58 UTC by an AI program; no astronomer has checked it. No match in the lists read. Nothing was sent to anyone.",
+ "units": "sep in arcsec; motion in arcsec an hour, east and north (JPL gives numbers as text)",
+ "nights": {
+  "2000-09-03T05:49:39Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.9,
+    -0.8
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "(194448) 2001 VA114",
+      "sep_arcsec": 574.0,
+      "motion": [
+       -31.86,
+       -10.22
+      ],
+      "a": 2.56,
+      "H": "16.13",
+      "U": "0",
+      "arc": "999  17 2001-2026"
+     },
+     {
+      "name": "(17754) 1998 DN8",
+      "sep_arcsec": 709.8,
+      "motion": [
+       -30.14,
+       -3.09
+      ],
+      "a": 3.04,
+      "H": "13.19",
+      "U": "0",
+      "arc": "3189  25 1987-2026"
+     },
+     {
+      "name": "(371133) 2005 WZ97",
+      "sep_arcsec": 765.7,
+      "motion": [
+       -33.55,
+       -10.41
+      ],
+      "a": 2.65,
+      "H": "18.07",
+      "U": "0",
+      "arc": "229  11 2004-2026"
+     }
+    ],
+    "within_3arcmin": [],
+    "distant_within_1deg": [
+     {
+      "name": "2015 OW213",
+      "sep_arcsec": 3292.5,
+      "motion": [
+       -2.75,
+       -1.04
+      ],
+      "a": 58.24,
+      "H": "9.00",
+      "U": "9",
+      "arc": "25   1    8 days"
+     },
+     {
+      "name": "2016 SD106",
+      "sep_arcsec": 3381.7,
+      "motion": [
+       -2.15,
+       -0.84
+      ],
+      "a": 357.39,
+      "H": "6.88",
+      "U": "6",
+      "arc": "57   6 2013-2025"
+     }
+    ],
+    "distant_nearest": [
+     {
+      "name": "2015 OW213",
+      "sep_arcsec": 3292.5,
+      "motion": [
+       -2.75,
+       -1.04
+      ],
+      "a": 58.24,
+      "H": "9.00",
+      "U": "9",
+      "arc": "25   1    8 days"
+     },
+     {
+      "name": "2016 SD106",
+      "sep_arcsec": 3381.7,
+      "motion": [
+       -2.15,
+       -0.84
+      ],
+      "a": 357.39,
+      "H": "6.88",
+      "U": "6",
+      "arc": "57   6 2013-2025"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 81.0,
+     "136199": 0.3
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 9,
+    "nearest": [
+     {
+      "name": "- 2016 XA",
+      "sep_arcsec": 461.2,
+      "motion": [
+       -47.2774,
+       -17.393
+      ],
+      "mag": "29.3"
+     },
+     {
+      "name": "194448 2001 VA114",
+      "sep_arcsec": 648.4,
+      "motion": [
+       -31.8732,
+       -10.259
+      ],
+      "mag": "20.5"
+     },
+     {
+      "name": "17754 1998 DN8",
+      "sep_arcsec": 706.3,
+      "motion": [
+       -30.1575,
+       -3.099
+      ],
+      "mag": "16.8"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       -0.976,
+       -0.582
+      ]
+     },
+     "81298": "NO ANSWER"
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [
+     [
+      "(2015 OW213)",
+      3292.4,
+      "-2.747E+00",
+      "-1.035E+00"
+     ],
+     [
+      "(2016 SD106)",
+      3381.4,
+      "-2.148E+00",
+      "-8.387E-01"
+     ]
+    ],
+    "comets_within_1deg": [],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.0,
+      "9.760E-01",
+      "5.818E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": "no answer",
+    "control_asteroid": "not run",
+    "horizons_places_of_skybot_bodies": [
+     {
+      "name": "- 2016 XA",
+      "skybot": 461.2,
+      "horizons": 5369.5,
+      "motion": [
+       -47.9762,
+       -17.8054
+      ]
+     },
+     {
+      "name": "194448 2001 VA114",
+      "skybot": 648.4,
+      "horizons": 649.0,
+      "motion": [
+       -31.8741,
+       -10.2605
+      ]
+     },
+     {
+      "name": "17754 1998 DN8",
+      "skybot": 706.3,
+      "horizons": 706.4,
+      "motion": [
+       -30.159,
+       -3.10045
+      ]
+     },
+     {
+      "name": "- 2019 RN14",
+      "skybot": 749.9,
+      "horizons": 749.7,
+      "motion": [
+       -23.4929,
+       -18.0462
+      ]
+     },
+     {
+      "name": "- 2014 HV154",
+      "skybot": 764.6,
+      "horizons": 772.9,
+      "motion": [
+       -21.4176,
+       -9.67437
+      ]
+     },
+     {
+      "name": "265712 2005 UE258",
+      "skybot": 795.5,
+      "horizons": 795.9,
+      "motion": [
+       -29.5117,
+       -14.3952
+      ]
+     },
+     {
+      "name": "157249 2004 RV128",
+      "skybot": 807.0,
+      "horizons": 808.3,
+      "motion": [
+       -29.4724,
+       -18.9778
+      ]
+     },
+     {
+      "name": "371133 2005 WZ97",
+      "skybot": 809.8,
+      "horizons": 809.4,
+      "motion": [
+       -33.5629,
+       -10.4282
+      ]
+     },
+     {
+      "name": "786574 2016 AF118",
+      "skybot": 897.9,
+      "horizons": 897.9,
+      "motion": [
+       -30.3732,
+       -9.50776
+      ]
+     }
+    ]
+   }
+  },
+  "2001-09-11T09:33:26Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.77,
+    -0.81
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "(363977) 2005 UN165",
+      "sep_arcsec": 13.1,
+      "motion": [
+       -33.07,
+       -15.01
+      ],
+      "a": 2.32,
+      "H": "18.70",
+      "U": "0",
+      "arc": "231  11 1998-2026"
+     },
+     {
+      "name": "(6864) Starkenburg",
+      "sep_arcsec": 249.9,
+      "motion": [
+       -31.23,
+       -14.11
+      ],
+      "a": 2.27,
+      "H": "14.27",
+      "U": "0",
+      "arc": "3775  26 1981-2026"
+     },
+     {
+      "name": "(559860) 2015 DW265",
+      "sep_arcsec": 271.7,
+      "motion": [
+       -22.7,
+       -16.17
+      ],
+      "a": 3.03,
+      "H": "17.12",
+      "U": "0",
+      "arc": "106  10 2004-2026"
+     }
+    ],
+    "within_3arcmin": [
+     {
+      "name": "(363977) 2005 UN165",
+      "sep_arcsec": 13.1,
+      "motion": [
+       -33.07,
+       -15.01
+      ],
+      "a": 2.32,
+      "H": "18.70",
+      "U": "0",
+      "arc": "231  11 1998-2026"
+     }
+    ],
+    "distant_within_1deg": [
+     {
+      "name": "2016 SD106",
+      "sep_arcsec": 2551.2,
+      "motion": [
+       -2.07,
+       -0.84
+      ],
+      "a": 357.39,
+      "H": "6.88",
+      "U": "6",
+      "arc": "57   6 2013-2025"
+     }
+    ],
+    "distant_nearest": [
+     {
+      "name": "2016 SD106",
+      "sep_arcsec": 2551.2,
+      "motion": [
+       -2.07,
+       -0.84
+      ],
+      "a": 357.39,
+      "H": "6.88",
+      "U": "6",
+      "arc": "57   6 2013-2025"
+     },
+     {
+      "name": "2015 VF164",
+      "sep_arcsec": 4077.1,
+      "motion": [
+       -4.69,
+       -1.96
+      ],
+      "a": 28.59,
+      "H": "13.15",
+      "U": "3",
+      "arc": "24   3 2015-2020"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 147.0,
+     "136199": 0.3
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 11,
+    "nearest": [
+     {
+      "name": "363977 2005 UN165",
+      "sep_arcsec": 72.7,
+      "motion": [
+       -33.1296,
+       -15.042
+      ],
+      "mag": "22.2"
+     },
+     {
+      "name": "559860 2015 DW265",
+      "sep_arcsec": 277.3,
+      "motion": [
+       -22.7438,
+       -16.187
+      ],
+      "mag": "21.6"
+     },
+     {
+      "name": "- 2019 TH7",
+      "sep_arcsec": 315.9,
+      "motion": [
+       -43.5428,
+       -20.762
+      ],
+      "mag": "23.7"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       -1.107,
+       -0.582
+      ]
+     },
+     "81298": "NO ANSWER"
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [
+     [
+      "(2015 VF164)",
+      4077.5,
+      "-4.692E+00",
+      "-1.960E+00"
+     ],
+     [
+      "(2016 SD106)",
+      2550.8,
+      "-2.072E+00",
+      "-8.453E-01"
+     ]
+    ],
+    "comets_within_1deg": [],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.1,
+      "1.107E+00",
+      "5.818E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": "no answer",
+    "control_asteroid": "not run",
+    "horizons_places_of_skybot_bodies": [
+     {
+      "name": "363977 2005 UN165",
+      "skybot": 72.7,
+      "horizons": 73.1,
+      "motion": [
+       -33.1296,
+       -15.045
+      ]
+     },
+     {
+      "name": "559860 2015 DW265",
+      "skybot": 277.3,
+      "horizons": 277.4,
+      "motion": [
+       -22.7444,
+       -16.1896
+      ]
+     },
+     {
+      "name": "- 2019 TH7",
+      "skybot": 315.9,
+      "horizons": 315.5,
+      "motion": [
+       -43.5405,
+       -20.7653
+      ]
+     },
+     {
+      "name": "684979 2009 BZ123",
+      "skybot": 338.1,
+      "horizons": 337.9,
+      "motion": [
+       -29.2569,
+       -2.44791
+      ]
+     },
+     {
+      "name": "189329 2007 DU46",
+      "skybot": 342.3,
+      "horizons": 342.6,
+      "motion": [
+       -31.1807,
+       -9.02933
+      ]
+     },
+     {
+      "name": "631789 2007 UU27",
+      "skybot": 369.6,
+      "horizons": 369.4,
+      "motion": [
+       -23.2321,
+       -14.5717
+      ]
+     },
+     {
+      "name": "6864 Starkenburg",
+      "skybot": 403.3,
+      "horizons": 403.0,
+      "motion": [
+       -31.2773,
+       -14.1227
+      ]
+     },
+     {
+      "name": "- 2020 RN141",
+      "skybot": 466.5,
+      "horizons": 3057.8,
+      "motion": [
+       -26.1836,
+       -11.7331
+      ]
+     },
+     {
+      "name": "581454 2015 HD39",
+      "skybot": 529.2,
+      "horizons": 529.3,
+      "motion": [
+       -22.768,
+       -19.3608
+      ]
+     },
+     {
+      "name": "660431 2001 SA364",
+      "skybot": 549.9,
+      "horizons": 550.1,
+      "motion": [
+       -31.4786,
+       -3.01042
+      ]
+     },
+     {
+      "name": "349119 2007 HN2",
+      "skybot": 849.3,
+      "horizons": 849.3,
+      "motion": [
+       -29.9274,
+       -15.6756
+      ]
+     }
+    ]
+   }
+  },
+  "2001-09-19T06:01:31Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.57,
+    -0.77
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "2025 MJ82",
+      "sep_arcsec": 71.3,
+      "motion": [
+       -23.17,
+       -17.93
+      ],
+      "a": 2.65,
+      "H": "20.18",
+      "U": "7",
+      "arc": "102   1   12 days"
+     },
+     {
+      "name": "(762983) 2011 SG312",
+      "sep_arcsec": 360.0,
+      "motion": [
+       -18.22,
+       -18.54
+      ],
+      "a": 2.84,
+      "H": "17.67",
+      "U": "0",
+      "arc": "119   9 2006-2025"
+     },
+     {
+      "name": "2016 JC50",
+      "sep_arcsec": 368.6,
+      "motion": [
+       -22.72,
+       -51.5
+      ],
+      "a": 1.89,
+      "H": "19.29",
+      "U": "0",
+      "arc": "58   8 2008-2026"
+     }
+    ],
+    "within_3arcmin": [
+     {
+      "name": "2025 MJ82",
+      "sep_arcsec": 71.3,
+      "motion": [
+       -23.17,
+       -17.93
+      ],
+      "a": 2.65,
+      "H": "20.18",
+      "U": "7",
+      "arc": "102   1   12 days"
+     }
+    ],
+    "distant_within_1deg": [
+     {
+      "name": "2016 SD106",
+      "sep_arcsec": 2667.1,
+      "motion": [
+       -1.91,
+       -0.81
+      ],
+      "a": 357.39,
+      "H": "6.88",
+      "U": "6",
+      "arc": "57   6 2013-2025"
+     }
+    ],
+    "distant_nearest": [
+     {
+      "name": "2016 SD106",
+      "sep_arcsec": 2667.1,
+      "motion": [
+       -1.91,
+       -0.81
+      ],
+      "a": 357.39,
+      "H": "6.88",
+      "U": "6",
+      "arc": "57   6 2013-2025"
+     },
+     {
+      "name": "2015 VF164",
+      "sep_arcsec": 4082.6,
+      "motion": [
+       -4.28,
+       -1.91
+      ],
+      "a": 28.59,
+      "H": "13.15",
+      "U": "3",
+      "arc": "24   3 2015-2020"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 154.2,
+     "136199": 0.3
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 9,
+    "nearest": [
+     {
+      "name": "- 2025 MJ82",
+      "sep_arcsec": 259.5,
+      "motion": [
+       -23.2637,
+       -17.972
+      ],
+      "mag": "24.8"
+     },
+     {
+      "name": "762983 2011 SG312",
+      "sep_arcsec": 353.9,
+      "motion": [
+       -18.2739,
+       -18.563
+      ],
+      "mag": "21.4"
+     },
+     {
+      "name": "- 2016 JC50",
+      "sep_arcsec": 380.3,
+      "motion": [
+       -22.8287,
+       -51.544
+      ],
+      "mag": "21.5"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       -1.2142,
+       -0.573
+      ]
+     },
+     "81298": {
+      "name": "81298 2000 GW1",
+      "sep": 1.5,
+      "rate": [
+       -4.7194,
+       -40.975
+      ]
+     }
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [
+     [
+      "(2015 VF164)",
+      4083.2,
+      "-4.289E+00",
+      "-1.902E+00"
+     ],
+     [
+      "(2016 SD106)",
+      2666.7,
+      "-1.913E+00",
+      "-8.181E-01"
+     ]
+    ],
+    "comets_within_1deg": [],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.0,
+      "1.214E+00",
+      "5.730E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": "no answer",
+    "control_asteroid": "not run",
+    "horizons_places_of_skybot_bodies": [
+     {
+      "name": "- 2025 MJ82",
+      "skybot": 259.5,
+      "horizons": 492.7,
+      "motion": [
+       -23.1446,
+       -17.9193
+      ]
+     },
+     {
+      "name": "762983 2011 SG312",
+      "skybot": 353.9,
+      "horizons": 354.0,
+      "motion": [
+       -18.2749,
+       -18.5657
+      ]
+     },
+     {
+      "name": "- 2016 JC50",
+      "skybot": 380.3,
+      "horizons": 380.2,
+      "motion": [
+       -22.8278,
+       -51.5467
+      ]
+     },
+     {
+      "name": "177550 2004 FZ68",
+      "skybot": 495.8,
+      "horizons": 495.9,
+      "motion": [
+       -21.7928,
+       -11.4326
+      ]
+     },
+     {
+      "name": "169107 2001 OW7",
+      "skybot": 525.7,
+      "horizons": 525.2,
+      "motion": [
+       -15.4527,
+       -14.5362
+      ]
+     },
+     {
+      "name": "325143 2008 ET154",
+      "skybot": 659.2,
+      "horizons": 659.1,
+      "motion": [
+       -22.2311,
+       -15.8916
+      ]
+     },
+     {
+      "name": "- 2014 QL477",
+      "skybot": 804.7,
+      "horizons": 805.0,
+      "motion": [
+       -19.3496,
+       -9.04114
+      ]
+     },
+     {
+      "name": "485419 2011 PM8",
+      "skybot": 855.2,
+      "horizons": 856.3,
+      "motion": [
+       -23.1489,
+       0.060688
+      ]
+     },
+     {
+      "name": "645593 2007 TG403",
+      "skybot": 899.3,
+      "horizons": 899.6,
+      "motion": [
+       -18.957,
+       -15.5025
+      ]
+     }
+    ]
+   }
+  },
+  "2016-08-11T05:43:50Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.67,
+    -0.45
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "2016 QB117",
+      "sep_arcsec": 320.2,
+      "motion": [
+       -25.74,
+       22.59
+      ],
+      "a": 2.52,
+      "H": "19.32",
+      "U": "1",
+      "arc": "58   4 2012-2024"
+     },
+     {
+      "name": "(540923) 2017 XV38",
+      "sep_arcsec": 353.5,
+      "motion": [
+       -23.89,
+       -1.28
+      ],
+      "a": 3.09,
+      "H": "16.09",
+      "U": "0",
+      "arc": "238  14 2001-2026"
+     },
+     {
+      "name": "2014 ER300",
+      "sep_arcsec": 500.8,
+      "motion": [
+       -22.38,
+       -5.73
+      ],
+      "a": 3.1,
+      "H": "17.85",
+      "U": "0",
+      "arc": "35   5 2014-2026"
+     }
+    ],
+    "within_3arcmin": [],
+    "distant_within_1deg": [],
+    "distant_nearest": [
+     {
+      "name": "2026 WY9",
+      "sep_arcsec": 11194.5,
+      "motion": [
+       -7.67,
+       -2.21
+      ],
+      "a": 9.51,
+      "H": "14.71",
+      "U": "7",
+      "arc": "20   1   18 days"
+     },
+     {
+      "name": "2025 KA70",
+      "sep_arcsec": 12201.4,
+      "motion": [
+       -12.25,
+       -2.39
+      ],
+      "a": 6.4,
+      "H": "16.82",
+      "U": "9",
+      "arc": "9   1    6 days"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 10.4,
+     "136199": 0.4
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 4,
+    "nearest": [
+     {
+      "name": "540923 2017 XV38",
+      "sep_arcsec": 353.6,
+      "motion": [
+       -23.8777,
+       -1.255
+      ],
+      "mag": "20.6"
+     },
+     {
+      "name": "- 2016 QB117",
+      "sep_arcsec": 434.2,
+      "motion": [
+       -25.7498,
+       22.609
+      ],
+      "mag": "21.4"
+     },
+     {
+      "name": "353645 2011 UP106",
+      "sep_arcsec": 690.3,
+      "motion": [
+       -27.1338,
+       7.489
+      ],
+      "mag": "20.4"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       -0.4747,
+       -0.413
+      ]
+     },
+     "81298": {
+      "name": "81298 2000 GW1",
+      "sep": 0.2,
+      "rate": [
+       53.8198,
+       -11.324
+      ]
+     }
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [],
+    "comets_within_1deg": [],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.0,
+      "4.747E-01",
+      "4.127E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": {
+     "numbered": [],
+     "unnumbered": []
+    },
+    "control_asteroid": {
+     "asteroid": "540923",
+     "returned": [
+      [
+       "540923 (2017 XV38)",
+       0.0,
+       "-2.388E+01",
+       "-1.255E+00"
+      ]
+     ]
+    },
+    "horizons_places_of_skybot_bodies": null
+   }
+  },
+  "2017-07-21T05:42:20Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.01,
+    0.1
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "2021 GJ150",
+      "sep_arcsec": 302.4,
+      "motion": [
+       -10.71,
+       -1.55
+      ],
+      "a": 3.09,
+      "H": "18.75",
+      "U": "7",
+      "arc": "9   1   12 days"
+     },
+     {
+      "name": "(641078) 2002 UD79",
+      "sep_arcsec": 455.6,
+      "motion": [
+       8.52,
+       11.02
+      ],
+      "a": 2.45,
+      "H": "17.55",
+      "U": "0",
+      "arc": "566  13 2002-2026"
+     },
+     {
+      "name": "2017 QA188",
+      "sep_arcsec": 576.1,
+      "motion": [
+       -6.49,
+       3.38
+      ],
+      "a": 3.08,
+      "H": "17.62",
+      "U": "0",
+      "arc": "34   5 2012-2025"
+     }
+    ],
+    "within_3arcmin": [],
+    "distant_within_1deg": [],
+    "distant_nearest": [
+     {
+      "name": "2026 WY9",
+      "sep_arcsec": 6717.5,
+      "motion": [
+       -5.35,
+       -0.58
+      ],
+      "a": 9.51,
+      "H": "14.71",
+      "U": "7",
+      "arc": "20   1   18 days"
+     },
+     {
+      "name": "2025 KL69",
+      "sep_arcsec": 9952.8,
+      "motion": [
+       -8.53,
+       -3.94
+      ],
+      "a": 5.67,
+      "H": "16.99",
+      "U": "8",
+      "arc": "9   1    6 days"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 5.6,
+     "136199": 0.4
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 3,
+    "nearest": [
+     {
+      "name": "641078 2002 UD79",
+      "sep_arcsec": 465.2,
+      "motion": [
+       8.6681,
+       11.075
+      ],
+      "mag": "20.2"
+     },
+     {
+      "name": "- 2017 QA188",
+      "sep_arcsec": 578.8,
+      "motion": [
+       -6.422,
+       3.401
+      ],
+      "mag": "22.2"
+     },
+     {
+      "name": "- 2015 FG380",
+      "sep_arcsec": 660.1,
+      "motion": [
+       -9.2441,
+       -3.27
+      ],
+      "mag": "22.3"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       0.0375,
+       -0.241
+      ]
+     },
+     "81298": {
+      "name": "81298 2000 GW1",
+      "sep": 0.2,
+      "rate": [
+       57.5352,
+       -9.248
+      ]
+     }
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [],
+    "comets_within_1deg": [
+     [
+      "P/2020 A4 (PANSTARRS-Lemmon)",
+      3347.5,
+      "-1.062E+01",
+      "3.882E+00"
+     ]
+    ],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.0,
+      "3.750E-02",
+      "2.405E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": {
+     "numbered": [],
+     "unnumbered": []
+    },
+    "control_asteroid": {
+     "asteroid": "641078",
+     "returned": [
+      [
+       "641078 (2002 UD79)",
+       0.0,
+       "8.668E+00",
+       "1.108E+01"
+      ]
+     ]
+    },
+    "horizons_places_of_skybot_bodies": null
+   }
+  },
+  "2017-07-25T06:49:34Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.16,
+    -0.01
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "(499352) 2009 WB261",
+      "sep_arcsec": 454.9,
+      "motion": [
+       -7.95,
+       21.35
+      ],
+      "a": 2.6,
+      "H": "17.64",
+      "U": "0",
+      "arc": "155   9 2009-2026"
+     },
+     {
+      "name": "2013 TF272",
+      "sep_arcsec": 683.8,
+      "motion": [
+       8.66,
+       -4.52
+      ],
+      "a": 2.58,
+      "H": "21.39",
+      "U": "9",
+      "arc": "9   1    4 days"
+     },
+     {
+      "name": "2017 RL161",
+      "sep_arcsec": 832.5,
+      "motion": [
+       -0.79,
+       1.68
+      ],
+      "a": 2.65,
+      "H": "18.94",
+      "U": "0",
+      "arc": "37   4 2000-2026"
+     }
+    ],
+    "within_3arcmin": [],
+    "distant_within_1deg": [],
+    "distant_nearest": [
+     {
+      "name": "2026 WY9",
+      "sep_arcsec": 6561.3,
+      "motion": [
+       -5.85,
+       -0.89
+      ],
+      "a": 9.51,
+      "H": "14.71",
+      "U": "7",
+      "arc": "20   1   18 days"
+     },
+     {
+      "name": "2025 KL69",
+      "sep_arcsec": 10541.4,
+      "motion": [
+       -9.84,
+       -4.8
+      ],
+      "a": 5.67,
+      "H": "16.99",
+      "U": "8",
+      "arc": "9   1    6 days"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 5.5,
+     "136199": 0.4
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 2,
+    "nearest": [
+     {
+      "name": "499352 2009 WB261",
+      "sep_arcsec": 452.4,
+      "motion": [
+       -7.9212,
+       21.388
+      ],
+      "mag": "21.1"
+     },
+     {
+      "name": "- 2017 RL161",
+      "sep_arcsec": 835.8,
+      "motion": [
+       -0.7711,
+       1.725
+      ],
+      "mag": "22.6"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       -0.0667,
+       -0.276
+      ]
+     },
+     "81298": {
+      "name": "81298 2000 GW1",
+      "sep": 0.1,
+      "rate": [
+       57.9791,
+       -9.979
+      ]
+     }
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [],
+    "comets_within_1deg": [
+     [
+      "P/2020 A4 (PANSTARRS-Lemmon)",
+      3449.8,
+      "-1.196E+01",
+      "3.184E+00"
+     ]
+    ],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.0,
+      "6.667E-02",
+      "2.761E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": {
+     "numbered": [],
+     "unnumbered": []
+    },
+    "control_asteroid": {
+     "asteroid": "499352",
+     "returned": [
+      [
+       "499352 (2009 WB261)",
+       0.1,
+       "-7.921E+00",
+       "2.139E+01"
+      ]
+     ]
+    },
+    "horizons_places_of_skybot_bodies": null
+   }
+  },
+  "2017-08-21T04:20:01Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.81,
+    -0.63
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "(164091) 2003 WY134",
+      "sep_arcsec": 150.2,
+      "motion": [
+       -27.53,
+       -5.62
+      ],
+      "a": 2.9,
+      "H": "15.63",
+      "U": "0",
+      "arc": "517  19 1999-2025"
+     },
+     {
+      "name": "(138533) 2000 OF40",
+      "sep_arcsec": 215.4,
+      "motion": [
+       -27.3,
+       -2.61
+      ],
+      "a": 3.15,
+      "H": "14.34",
+      "U": "0",
+      "arc": "1376  20 2000-2026"
+     },
+     {
+      "name": "2025 FJ44",
+      "sep_arcsec": 359.5,
+      "motion": [
+       -26.85,
+       -10.67
+      ],
+      "a": 2.8,
+      "H": "18.24",
+      "U": "1",
+      "arc": "23   4 2015-2025"
+     }
+    ],
+    "within_3arcmin": [
+     {
+      "name": "(164091) 2003 WY134",
+      "sep_arcsec": 150.2,
+      "motion": [
+       -27.53,
+       -5.62
+      ],
+      "a": 2.9,
+      "H": "15.63",
+      "U": "0",
+      "arc": "517  19 1999-2025"
+     }
+    ],
+    "distant_within_1deg": [],
+    "distant_nearest": [
+     {
+      "name": "2026 WY9",
+      "sep_arcsec": 6225.4,
+      "motion": [
+       -8.1,
+       -2.78
+      ],
+      "a": 9.51,
+      "H": "14.71",
+      "U": "7",
+      "arc": "20   1   18 days"
+     },
+     {
+      "name": "2025 OM345",
+      "sep_arcsec": 14333.2,
+      "motion": [
+       -2.78,
+       -1.42
+      ],
+      "a": 90.84,
+      "H": "6.94",
+      "U": "4",
+      "arc": "43   5 2014-2025"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 4.8,
+     "136199": 0.4
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 6,
+    "nearest": [
+     {
+      "name": "164091 2003 WY134",
+      "sep_arcsec": 149.2,
+      "motion": [
+       -27.4882,
+       -5.585
+      ],
+      "mag": "19.8"
+     },
+     {
+      "name": "138533 2000 OF40",
+      "sep_arcsec": 217.9,
+      "motion": [
+       -27.2616,
+       -2.583
+      ],
+      "mag": "18.9"
+     },
+     {
+      "name": "- 2025 FJ44",
+      "sep_arcsec": 359.0,
+      "motion": [
+       -26.8173,
+       -10.642
+      ],
+      "mag": "23.2"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       -0.6822,
+       -0.463
+      ]
+     },
+     "81298": {
+      "name": "81298 2000 GW1",
+      "sep": 0.1,
+      "rate": [
+       60.2267,
+       -14.084
+      ]
+     }
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [],
+    "comets_within_1deg": [
+     [
+      "C/2022 D2 (Kowalski)",
+      3480.2,
+      "-9.035E+00",
+      "-2.271E+00"
+     ]
+    ],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.0,
+      "6.822E-01",
+      "4.628E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": {
+     "numbered": [
+      [
+       "164091 (2003 WY134)",
+       149.2,
+       "-2.749E+01",
+       "-5.585E+00"
+      ]
+     ],
+     "unnumbered": []
+    },
+    "control_asteroid": "not run",
+    "horizons_places_of_skybot_bodies": null
+   }
+  },
+  "2024-08-26T06:28:56Z": {
+   "a36_motion_arcsec_per_hour_east_north": [
+    -2.76,
+    -0.57
+   ],
+   "own_computation": {
+    "nearest": [
+     {
+      "name": "(738713) 2016 YL18",
+      "sep_arcsec": 342.0,
+      "motion": [
+       -25.07,
+       -12.84
+      ],
+      "a": 2.68,
+      "H": "17.80",
+      "U": "0",
+      "arc": "128  10 2007-2025"
+     },
+     {
+      "name": "2024 RO143",
+      "sep_arcsec": 667.4,
+      "motion": [
+       -32.41,
+       5.12
+      ],
+      "a": 2.53,
+      "H": "19.07",
+      "U": "5",
+      "arc": "13   1   28 days"
+     },
+     {
+      "name": "(727317) 2010 GD1",
+      "sep_arcsec": 712.3,
+      "motion": [
+       -24.14,
+       4.12
+      ],
+      "a": 5.16,
+      "H": "14.21",
+      "U": "0",
+      "arc": "110  10 2000-2025"
+     }
+    ],
+    "within_3arcmin": [],
+    "distant_within_1deg": [],
+    "distant_nearest": [
+     {
+      "name": "2015 NY53",
+      "sep_arcsec": 6924.6,
+      "motion": [
+       -3.6,
+       -0.68
+      ],
+      "a": 35.08,
+      "H": "8.89",
+      "U": "9",
+      "arc": "17   1    8 days"
+     },
+     {
+      "name": "2023 SO7",
+      "sep_arcsec": 7376.2,
+      "motion": [
+       -6.26,
+       -4.09
+      ],
+      "a": 69.7,
+      "H": "7.72",
+      "U": "4",
+      "arc": "354   9 2018-2026"
+     }
+    ],
+    "control_miss_arcsec": {
+     "81298": 0.7,
+     "136199": 0.3
+    }
+   },
+   "skybot": {
+    "within_15arcmin": 4,
+    "nearest": [
+     {
+      "name": "738713 2016 YL18",
+      "sep_arcsec": 341.0,
+      "motion": [
+       -25.115,
+       -12.773
+      ],
+      "mag": "21.6"
+     },
+     {
+      "name": "- 2024 RO143",
+      "sep_arcsec": 667.2,
+      "motion": [
+       -32.4508,
+       5.207
+      ],
+      "mag": "22.4"
+     },
+     {
+      "name": "727317 2010 GD1",
+      "sep_arcsec": 712.3,
+      "motion": [
+       -24.1494,
+       4.16
+      ],
+      "mag": "21.1"
+     }
+    ],
+    "controls": {
+     "136199 Eris": {
+      "name": "136199 Eris",
+      "sep": 0.1,
+      "rate": [
+       -0.7848,
+       -0.451
+      ]
+     },
+     "81298": {
+      "name": "81298 2000 GW1",
+      "sep": 0.0,
+      "rate": [
+       60.0047,
+       -14.522
+      ]
+     }
+    }
+   },
+   "jpl": {
+    "distant_within_1deg": [],
+    "comets_within_1deg": [],
+    "control_eris": [
+     [
+      "136199 Eris (2003 UB313)",
+      0.1,
+      "7.848E-01",
+      "4.508E-01"
+     ]
+    ],
+    "all_asteroids_box_3_3arcmin": {
+     "numbered": [],
+     "unnumbered": []
+    },
+    "control_asteroid": {
+     "asteroid": "738713",
+     "returned": [
+      [
+       "738713 (2016 YL18)",
+       0.1,
+       "-2.511E+01",
+       "-1.277E+01"
+      ]
+     ]
+    },
+    "horizons_places_of_skybot_bodies": null
+   }
+  }
+ },
+ "isolated_tracklets": {
+  "within_3arcmin_all_years": [
+   {
+    "key": "P11zEqQ",
+    "stn": "F51",
+    "jd": 2459854.76321,
+    "date": "2022-10-02T06:19",
+    "n": 3,
+    "span_h": 0.61,
+    "sep": 109.33,
+    "off": [
+     -108.22,
+     15.53
+    ],
+    "S": 0.47,
+    "v": 2.84,
+    "dv": 25.48,
+    "mag": 21.8,
+    "station_known": true,
+    "within_strict_30arcsec": false,
+    "motion_like_ours": false
+   },
+   {
+    "key": "P22pBdU",
+    "stn": "F52",
+    "jd": 2461287.89744,
+    "date": "2026-09-04T09:32",
+    "n": 3,
+    "span_h": 0.78,
+    "sep": 166.1,
+    "off": [
+     -165.87,
+     -8.81
+    ],
+    "S": 0.35,
+    "v": 2.91,
+    "dv": 29.17,
+    "mag": 22.4,
+    "station_known": true,
+    "within_strict_30arcsec": false,
+    "motion_like_ours": false
+   }
+  ],
+  "nearest_all_years": [
+   {
+    "key": "P11zEqQ",
+    "stn": "F51",
+    "jd": 2459854.76321,
+    "date": "2022-10-02T06:19",
+    "n": 3,
+    "span_h": 0.61,
+    "sep": 109.33,
+    "off": [
+     -108.22,
+     15.53
+    ],
+    "S": 0.47,
+    "v": 2.84,
+    "dv": 25.48,
+    "mag": 21.8,
+    "station_known": true,
+    "within_strict_30arcsec": false,
+    "motion_like_ours": false
+   },
+   {
+    "key": "P22pBdU",
+    "stn": "F52",
+    "jd": 2461287.89744,
+    "date": "2026-09-04T09:32",
+    "n": 3,
+    "span_h": 0.78,
+    "sep": 166.1,
+    "off": [
+     -165.87,
+     -8.81
+    ],
+    "S": 0.35,
+    "v": 2.91,
+    "dv": 29.17,
+    "mag": 22.4,
+    "station_known": true,
+    "within_strict_30arcsec": false,
+    "motion_like_ours": false
+   },
+   {
+    "key": "P114otH",
+    "stn": "F51",
+    "jd": 2459081.0738,
+    "date": "2020-08-19T13:46",
+    "n": 3,
+    "span_h": 0.5,
+    "sep": 338.34,
+    "off": [
+     326.58,
+     -88.43
+    ],
+    "S": 0.18,
+    "v": 2.78,
+    "dv": 23.86,
+    "mag": 22.1,
+    "station_known": true,
+    "within_strict_30arcsec": false,
+    "motion_like_ours": false
+   }
+  ],
+  "S_arcsec": {
+   "1960": 29.99,
+   "1980": 6.2,
+   "1990": 1.77,
+   "2000": 0.25,
+   "2005": 0.2,
+   "2010": 0.35,
+   "2015": 0.56,
+   "2020": 0.7,
+   "2026": 0.65
+  },
+  "days_not_testable": 0,
+  "moved_paths": {
+   "copies": 100,
+   "within_3arcmin_per_copy": 0.74,
+   "of_these_motion_like_or_unknown": 0.13
+  },
+  "added_dates": {
+   "2000-09-03T05:49": {
+    "tracklets_in_15_days_whole_sky": 1717,
+    "within_1deg": 2,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "s11330",
+      "stn": "645",
+      "jd": 2451790.7446,
+      "date": "2000-09-03T05:52",
+      "n": 2,
+      "span_h": 0.08,
+      "sep": 1625.53,
+      "off": [
+       -98.09,
+       -1622.57
+      ],
+      "S": 0.0,
+      "v": null,
+      "dv": null,
+      "mag": 21.6,
+      "station_known": true
+     },
+     {
+      "key": "s38237",
+      "stn": "645",
+      "jd": 2451790.7429,
+      "date": "2000-09-03T05:49",
+      "n": 2,
+      "span_h": 0.08,
+      "sep": 2418.49,
+      "off": [
+       -2028.97,
+       1316.19
+      ],
+      "S": 0.0,
+      "v": null,
+      "dv": null,
+      "mag": 16.5,
+      "station_known": true
+     },
+     {
+      "key": "s08979",
+      "stn": "645",
+      "jd": 2451790.74743,
+      "date": "2000-09-03T05:56",
+      "n": 2,
+      "span_h": 0.08,
+      "sep": 3740.83,
+      "off": [
+       3723.4,
+       -360.66
+      ],
+      "S": 0.0,
+      "v": null,
+      "dv": null,
+      "mag": 21.2,
+      "station_known": true
+     }
+    ]
+   },
+   "2001-09-19T06:01": {
+    "tracklets_in_15_days_whole_sky": 1378,
+    "within_1deg": 2,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "s0e308",
+      "stn": "645",
+      "jd": 2452171.75287,
+      "date": "2001-09-19T06:04",
+      "n": 2,
+      "span_h": 0.08,
+      "sep": 1872.7,
+      "off": [
+       274.39,
+       1852.49
+      ],
+      "S": 0.0,
+      "v": null,
+      "dv": null,
+      "mag": 21.2,
+      "station_known": true
+     },
+     {
+      "key": "s0e311",
+      "stn": "645",
+      "jd": 2452171.75506,
+      "date": "2001-09-19T06:07",
+      "n": 2,
+      "span_h": 0.08,
+      "sep": 2936.95,
+      "off": [
+       2899.11,
+       -469.93
+      ],
+      "S": 0.0,
+      "v": null,
+      "dv": null,
+      "mag": 21.8,
+      "station_known": true
+     },
+     {
+      "key": "s0e31b",
+      "stn": "645",
+      "jd": 2452171.75595,
+      "date": "2001-09-19T06:08",
+      "n": 2,
+      "span_h": 0.08,
+      "sep": 5011.26,
+      "off": [
+       3779.59,
+       -3290.51
+      ],
+      "S": 0.0,
+      "v": null,
+      "dv": null,
+      "mag": 21.5,
+      "station_known": true
+     }
+    ]
+   },
+   "2001-09-11T09:33": {
+    "tracklets_in_15_days_whole_sky": 1219,
+    "within_1deg": 0,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "MB39281",
+      "stn": "695",
+      "jd": 2452164.78425,
+      "date": "2001-09-12T06:49",
+      "n": 2,
+      "span_h": 1.05,
+      "sep": 6955.72,
+      "off": [
+       2896.25,
+       -6324.07
+      ],
+      "S": 0.0,
+      "v": 2.86,
+      "dv": 31.73,
+      "mag": 22.3,
+      "station_known": true
+     },
+     {
+      "key": "MB39278",
+      "stn": "695",
+      "jd": 2452164.78425,
+      "date": "2001-09-12T06:49",
+      "n": 2,
+      "span_h": 1.05,
+      "sep": 7054.11,
+      "off": [
+       3060.89,
+       -6355.42
+      ],
+      "S": 0.0,
+      "v": 2.86,
+      "dv": 22.69,
+      "mag": 22.5,
+      "station_known": true
+     },
+     {
+      "key": "MB39282",
+      "stn": "695",
+      "jd": 2452164.78425,
+      "date": "2001-09-12T06:49",
+      "n": 2,
+      "span_h": 1.05,
+      "sep": 7130.28,
+      "off": [
+       3165.66,
+       -6389.02
+      ],
+      "S": 0.0,
+      "v": 2.86,
+      "dv": 43.23,
+      "mag": 22.9,
+      "station_known": true
+     }
+    ]
+   },
+   "2016-08-11T05:43": {
+    "tracklets_in_15_days_whole_sky": 7250,
+    "within_1deg": 0,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "H200434",
+      "stn": "T09",
+      "jd": 2457605.03422,
+      "date": "2016-08-04T12:49",
+      "n": 3,
+      "span_h": 2.12,
+      "sep": 5426.03,
+      "off": [
+       -1282.02,
+       -5272.4
+      ],
+      "S": 0.0,
+      "v": 2.54,
+      "dv": 19.39,
+      "mag": 23.0,
+      "station_known": true
+     },
+     {
+      "key": "H217273",
+      "stn": "T09",
+      "jd": 2457605.07737,
+      "date": "2016-08-04T13:51",
+      "n": 3,
+      "span_h": 2.16,
+      "sep": 5512.5,
+      "off": [
+       -2324.07,
+       -4998.63
+      ],
+      "S": 0.0,
+      "v": 2.53,
+      "dv": 17.22,
+      "mag": 23.1,
+      "station_known": true
+     },
+     {
+      "key": "H267779",
+      "stn": "T09",
+      "jd": 2457605.05149,
+      "date": "2016-08-04T13:14",
+      "n": 5,
+      "span_h": 3.11,
+      "sep": 5669.96,
+      "off": [
+       -883.09,
+       -5600.77
+      ],
+      "S": 0.0,
+      "v": 2.53,
+      "dv": 7.82,
+      "mag": 23.3,
+      "station_known": true
+     }
+    ]
+   },
+   "2017-07-21T05:42": {
+    "tracklets_in_15_days_whole_sky": 4602,
+    "within_1deg": 0,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "P10BWkc",
+      "stn": "F51",
+      "jd": 2457961.02769,
+      "date": "2017-07-26T12:39",
+      "n": 4,
+      "span_h": 0.92,
+      "sep": 4229.53,
+      "off": [
+       1200.37,
+       -4055.62
+      ],
+      "S": 0.0,
+      "v": 2.21,
+      "dv": 164.16,
+      "mag": 21.8,
+      "station_known": true
+     },
+     {
+      "key": "P10C13W",
+      "stn": "F51",
+      "jd": 2457961.02131,
+      "date": "2017-07-26T12:30",
+      "n": 3,
+      "span_h": 0.61,
+      "sep": 4689.92,
+      "off": [
+       -3495.53,
+       -3126.75
+      ],
+      "S": 0.0,
+      "v": 2.21,
+      "dv": 22.76,
+      "mag": 22.4,
+      "station_known": true
+     },
+     {
+      "key": "P10C18f",
+      "stn": "F51",
+      "jd": 2457961.02197,
+      "date": "2017-07-26T12:31",
+      "n": 3,
+      "span_h": 0.61,
+      "sep": 5415.41,
+      "off": [
+       5397.25,
+       443.12
+      ],
+      "S": 0.0,
+      "v": 2.21,
+      "dv": 13.28,
+      "mag": 22.6,
+      "station_known": true
+     }
+    ]
+   },
+   "2017-07-25T06:49": {
+    "tracklets_in_15_days_whole_sky": 9299,
+    "within_1deg": 0,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "P10BWkc",
+      "stn": "F51",
+      "jd": 2457961.02769,
+      "date": "2017-07-26T12:39",
+      "n": 4,
+      "span_h": 0.92,
+      "sep": 4229.53,
+      "off": [
+       1200.37,
+       -4055.62
+      ],
+      "S": 0.0,
+      "v": 2.21,
+      "dv": 164.16,
+      "mag": 21.8,
+      "station_known": true
+     },
+     {
+      "key": "P10C13W",
+      "stn": "F51",
+      "jd": 2457961.02131,
+      "date": "2017-07-26T12:30",
+      "n": 3,
+      "span_h": 0.61,
+      "sep": 4689.92,
+      "off": [
+       -3495.53,
+       -3126.75
+      ],
+      "S": 0.0,
+      "v": 2.21,
+      "dv": 22.76,
+      "mag": 22.4,
+      "station_known": true
+     },
+     {
+      "key": "P10C18f",
+      "stn": "F51",
+      "jd": 2457961.02197,
+      "date": "2017-07-26T12:31",
+      "n": 3,
+      "span_h": 0.61,
+      "sep": 5415.41,
+      "off": [
+       5397.25,
+       443.12
+      ],
+      "S": 0.0,
+      "v": 2.21,
+      "dv": 13.28,
+      "mag": 22.6,
+      "station_known": true
+     }
+    ]
+   },
+   "2017-08-21T04:20": {
+    "tracklets_in_15_days_whole_sky": 10291,
+    "within_1deg": 1,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "P10CLhC",
+      "stn": "F51",
+      "jd": 2457989.98805,
+      "date": "2017-08-24T11:42",
+      "n": 3,
+      "span_h": 0.81,
+      "sep": 3476.07,
+      "off": [
+       -3332.59,
+       -988.38
+      ],
+      "S": 0.0,
+      "v": 2.94,
+      "dv": 59.38,
+      "mag": 21.7,
+      "station_known": true
+     },
+     {
+      "key": "P10CJbO",
+      "stn": "F51",
+      "jd": 2457989.00543,
+      "date": "2017-08-23T12:07",
+      "n": 3,
+      "span_h": 0.57,
+      "sep": 5299.1,
+      "off": [
+       3488.24,
+       -3989.06
+      ],
+      "S": 0.0,
+      "v": 2.92,
+      "dv": 70.11,
+      "mag": 21.9,
+      "station_known": true
+     },
+     {
+      "key": "A103Bt4",
+      "stn": "T05",
+      "jd": 2457992.02257,
+      "date": "2017-08-26T12:32",
+      "n": 4,
+      "span_h": 0.99,
+      "sep": 5836.79,
+      "off": [
+       1506.41,
+       5639.05
+      ],
+      "S": 0.0,
+      "v": 2.96,
+      "dv": 30.73,
+      "mag": 18.5,
+      "station_known": true
+     }
+    ]
+   },
+   "2024-08-26T06:28": {
+    "tracklets_in_15_days_whole_sky": 5075,
+    "within_1deg": 0,
+    "within_3arcmin": [],
+    "nearest": [
+     {
+      "key": "P11XHT1",
+      "stn": "F51",
+      "jd": 2460554.84351,
+      "date": "2024-09-01T08:14",
+      "n": 4,
+      "span_h": 0.87,
+      "sep": 5314.77,
+      "off": [
+       -5303.64,
+       -343.75
+      ],
+      "S": 0.0,
+      "v": 2.9,
+      "dv": 23.65,
+      "mag": 22.1,
+      "station_known": true
+     },
+     {
+      "key": "P11XHL0",
+      "stn": "F51",
+      "jd": 2460554.8415,
+      "date": "2024-09-01T08:11",
+      "n": 3,
+      "span_h": 0.87,
+      "sep": 6270.87,
+      "off": [
+       -5311.03,
+       -3334.18
+      ],
+      "S": 0.0,
+      "v": 2.9,
+      "dv": 29.78,
+      "mag": 21.8,
+      "station_known": true
+     },
+     {
+      "key": "P21XIos",
+      "stn": "F52",
+      "jd": 2460554.87307,
+      "date": "2024-09-01T08:57",
+      "n": 4,
+      "span_h": 0.96,
+      "sep": 7034.59,
+      "off": [
+       -6259.44,
+       3210.13
+      ],
+      "S": 0.0,
+      "v": 2.91,
+      "dv": 29.05,
+      "mag": 22.2,
+      "station_known": true
+     }
+    ]
+   }
+  },
+  "planted": {
+   "planted": 60,
+   "found": 60
+  }
+ },
+ "orbit_comparison": {
+  "MPCORB.DAT.gz": {
+   "orbits": 1603986,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": [
+    [
+     "2014 UR277",
+     41.4874923,
+     0.1346004,
+     31.49791,
+     146.33013,
+     "13   5 2014-2018"
+    ],
+    [
+     "2015 KO175",
+     40.2852049,
+     0.0891381,
+     31.06386,
+     68.87767,
+     "28   3 2015-2017"
+    ],
+    [
+     "2026 EE122",
+     42.2268239,
+     0.1300585,
+     31.06976,
+     197.65641,
+     "70   1   62 days"
+    ],
+    [
+     "2026 EB132",
+     41.7444722,
+     0.0961649,
+     31.08451,
+     0.45478,
+     "15   1  121 days"
+    ],
+    [
+     "2026 FM35",
+     41.7049496,
+     0.0644558,
+     31.36056,
+     244.85999,
+     "20   1   92 days"
+    ],
+    [
+     "2026 GN25",
+     41.4927531,
+     0.1232482,
+     31.09929,
+     241.41998,
+     "20   1   64 days"
+    ],
+    [
+     "2025 OM908",
+     41.0780894,
+     0.1027212,
+     30.92802,
+     335.91964,
+     "8   1   40 days"
+    ]
+   ]
+  },
+  "DAILY.DAT": {
+   "orbits": 31128,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  },
+  "Distant.txt": {
+   "orbits": 10383,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": [
+    [
+     "2014 UR277",
+     41.4874923,
+     0.1346004,
+     31.49791,
+     146.33013,
+     "13   5 2014-2018"
+    ],
+    [
+     "2015 KO175",
+     40.2852049,
+     0.0891381,
+     31.06386,
+     68.87767,
+     "28   3 2015-2017"
+    ],
+    [
+     "2026 EE122",
+     42.2268239,
+     0.1300585,
+     31.06976,
+     197.65641,
+     "70   1   62 days"
+    ],
+    [
+     "2026 EB132",
+     41.7444722,
+     0.0961649,
+     31.08451,
+     0.45478,
+     "15   1  121 days"
+    ],
+    [
+     "2026 FM35",
+     41.7049496,
+     0.0644558,
+     31.36056,
+     244.85999,
+     "20   1   92 days"
+    ],
+    [
+     "2026 GN25",
+     41.4927531,
+     0.1232482,
+     31.09929,
+     241.41998,
+     "20   1   64 days"
+    ],
+    [
+     "2025 OM908",
+     41.0780894,
+     0.1027212,
+     30.92802,
+     335.91964,
+     "8   1   40 days"
+    ]
+   ]
+  },
+  "Unusual.txt": {
+   "orbits": 43562,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  },
+  "NEA.txt": {
+   "orbits": 43561,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  },
+  "AllCometEls.txt": {
+   "orbits": 4681,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  },
+  "OrbitSift version 4 table (no node given)": {
+   "orbits": 476,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  },
+  "Giorgi S1": {
+   "orbits": 2230,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": [
+    [
+     "HSC0092",
+     40.8155,
+     0.1343,
+     30.9639,
+     192.3485
+    ],
+    [
+     "HSC0135",
+     40.7746,
+     0.105801,
+     30.94026,
+     186.95126
+    ],
+    [
+     "HSC1269",
+     40.194,
+     0.06,
+     30.7409,
+     338.6116
+    ]
+   ]
+  },
+  "SkyDex": {
+   "orbits": 6470,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  },
+  "OpenRSI candidates": {
+   "orbits": 510,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  },
+  "OpenRSI Rubin": {
+   "orbits": 346,
+   "match": [],
+   "planted_found": true,
+   "same_a_e_tilt_any_node": []
+  }
+ },
+ "position_lists": {
+  "sift.npz": {
+   "rows": 11014,
+   "first": 2452224.737668241,
+   "last": 2461288.74268022,
+   "within_30arcsec": 0,
+   "within_3arcmin": 0,
+   "nearest": [
+    {
+     "name": "GCT0068",
+     "sep_arcsec": 2017.9,
+     "jd": 2458396.527
+    },
+    {
+     "name": "GCT0068",
+     "sep_arcsec": 2021.5,
+     "jd": 2458394.545
+    },
+    {
+     "name": "GCT0068",
+     "sep_arcsec": 3383.7,
+     "jd": 2458073.529
+    }
+   ],
+   "planted": 20,
+   "planted_found": 20,
+   "others_found": 0
+  },
+  "giorgi.npz": {
+   "rows": 32224,
+   "first": 2453027.072138,
+   "last": 2461005.5935,
+   "within_30arcsec": 0,
+   "within_3arcmin": 0,
+   "nearest": [
+    {
+     "name": "NSC0286",
+     "sep_arcsec": 2017.9,
+     "jd": 2458396.527
+    },
+    {
+     "name": "NSC0286",
+     "sep_arcsec": 3354.0,
+     "jd": 2458079.528
+    },
+    {
+     "name": "NSC0286",
+     "sep_arcsec": 3383.7,
+     "jd": 2458073.526
+    }
+   ],
+   "planted": 20,
+   "planted_found": 20,
+   "others_found": 0
+  },
+  "sky.npz": {
+   "rows": 73529,
+   "first": 2448468.434,
+   "last": 2461484.75,
+   "within_30arcsec": 0,
+   "within_3arcmin": 0,
+   "nearest": [
+    {
+     "name": "gct-archive-407-tnos/mpc_all_20261210_wave2_part11_part1_catalog_objects.psv|GCT0068",
+     "sep_arcsec": 2017.9,
+     "jd": 2458396.527
+    },
+    {
+     "name": "gct-archive-407-tnos/mpc_all_20261210_wave2_part11_part1_catalog_objects.psv|GCT0068",
+     "sep_arcsec": 2021.5,
+     "jd": 2458394.545
+    },
+    {
+     "name": "mpc-itf-trojans-centaur-2026-12-11/MC-TRJ06_ades.psv|MCTRJ06",
+     "sep_arcsec": 3154.6,
+     "jd": 2459108.848
+    }
+   ],
+   "planted": 20,
+   "planted_found": 20,
+   "others_found": 0
+  },
+  "circ.npz": {
+   "rows": 11368,
+   "first": 2455180.59894,
+   "last": 2461399.75527,
+   "within_30arcsec": 0,
+   "within_3arcmin": 0,
+   "nearest": [
+    {
+     "name": "11500",
+     "sep_arcsec": 8520.3,
+     "jd": 2461343.289
+    },
+    {
+     "name": "11500",
+     "sep_arcsec": 8521.3,
+     "jd": 2461343.288
+    },
+    {
+     "name": "11500",
+     "sep_arcsec": 8521.6,
+     "jd": 2461343.287
+    }
+   ],
+   "planted": 20,
+   "planted_found": 20,
+   "others_found": 0
+  }
+ }
+}
