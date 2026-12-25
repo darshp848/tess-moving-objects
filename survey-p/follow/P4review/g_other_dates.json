@@ -1,0 +1,192 @@
+{
+"decam 488158-N1-z": {
+"place": [
+339.7911252021543,
+5.900594220506488
+],
+"hit_sn": 6.34,
+"ccds_at_place": 15,
+"images": [
+{
+"image": "decam 348027-N11-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"fwhm": 0.83,
+"depth5_G": 22.86,
+"sn_exact": -0.5,
+"sn_best_within_1": 1.0,
+"sn_a_fixed_source_of_the_hit_would_have": 6.5
+},
+{
+"image": "decam 348028-N11-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"fwhm": 0.77,
+"depth5_G": 23.86,
+"sn_exact": -0.8,
+"sn_best_within_1": 1.1,
+"sn_a_fixed_source_of_the_hit_would_have": 16.2
+},
+{
+"image": "decam 1320369-N1-i",
+"rough_date": "2024-08-22",
+"same_night": false,
+"fwhm": 1.16,
+"depth5_G": 21.11,
+"sn_exact": 0.3,
+"sn_best_within_1": 0.4,
+"sn_a_fixed_source_of_the_hit_would_have": 1.3
+},
+{
+"image": "decam 1320399-S16-i",
+"rough_date": "2024-08-22",
+"same_night": false,
+"fwhm": 1.21,
+"depth5_G": 23.15,
+"sn_exact": 0.4,
+"sn_best_within_1": 0.9,
+"sn_a_fixed_source_of_the_hit_would_have": 8.5
+},
+{
+"image": "decam 1322143-N1-i",
+"rough_date": "2024-08-28",
+"same_night": false,
+"fwhm": 1.11,
+"depth5_G": 23.55,
+"sn_exact": -0.5,
+"sn_best_within_1": 0.3,
+"sn_a_fixed_source_of_the_hit_would_have": 12.3
+},
+{
+"image": "decam 1326765-S16-i",
+"rough_date": "2024-09-11",
+"same_night": false,
+"fwhm": 1.56,
+"depth5_G": 22.9,
+"sn_exact": -0.1,
+"sn_best_within_1": 0.1,
+"sn_a_fixed_source_of_the_hit_would_have": 6.7
+}
+]
+},
+"decam 660462-N26-r": {
+"place": [
+342.97798125533785,
+8.331206921255674
+],
+"hit_sn": 12.03,
+"ccds_at_place": 16,
+"images": [
+{
+"image": "decam 348035-N26-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"fwhm": 0.77,
+"depth5_G": 23.59,
+"sn_exact": 0.0,
+"sn_best_within_1": 2.0,
+"sn_a_fixed_source_of_the_hit_would_have": 16.7
+},
+{
+"image": "decam 488159-S29-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"fwhm": 0.87,
+"depth5_G": 23.1,
+"sn_exact": -0.7,
+"sn_best_within_1": 0.3,
+"sn_a_fixed_source_of_the_hit_would_have": 10.6
+},
+{
+"image": "decam 1320414-N24-i",
+"rough_date": "2024-08-22",
+"same_night": false,
+"fwhm": 1.33,
+"depth5_G": 22.73,
+"sn_exact": -0.9,
+"sn_best_within_1": 0.1,
+"sn_a_fixed_source_of_the_hit_would_have": 7.6
+},
+{
+"image": "decam 1320744-S29-i",
+"rough_date": "2024-08-23",
+"same_night": false,
+"fwhm": 1.86,
+"depth5_G": 22.66,
+"sn_exact": 0.1,
+"sn_best_within_1": 0.8,
+"sn_a_fixed_source_of_the_hit_would_have": 7.1
+},
+{
+"image": "decam 1321706-N24-i",
+"rough_date": "2024-08-26",
+"same_night": false,
+"fwhm": 0.83,
+"depth5_G": 23.92,
+"sn_exact": -0.8,
+"sn_best_within_1": 0.9,
+"sn_a_fixed_source_of_the_hit_would_have": 22.7
+},
+{
+"image": "decam 1321714-S29-i",
+"rough_date": "2024-08-26",
+"same_night": false,
+"fwhm": 0.89,
+"depth5_G": 23.85,
+"sn_exact": 1.2,
+"sn_best_within_1": 1.5,
+"sn_a_fixed_source_of_the_hit_would_have": 21.2
+}
+]
+},
+"decam 661964-N27-r": {
+"place": [
+342.9221445028009,
+8.332490860335106
+],
+"hit_sn": 9.22,
+"ccds_at_place": 11,
+"images": [
+{
+"image": "decam 348035-N26-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"fwhm": 0.73,
+"depth5_G": 23.36,
+"sn_exact": 0.7,
+"sn_best_within_1": 1.5,
+"sn_a_fixed_source_of_the_hit_would_have": 10.8
+},
+{
+"image": "decam 488160-N23-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"fwhm": 0.8,
+"depth5_G": 22.87,
+"sn_exact": null,
+"sn_best_within_1": null,
+"sn_a_fixed_source_of_the_hit_would_have": 6.9
+},
+{
+"image": "decam 1320414-N23-i",
+"rough_date": "2024-08-22",
+"same_night": false,
+"fwhm": 1.34,
+"depth5_G": 22.41,
+"sn_exact": -0.8,
+"sn_best_within_1": 0.3,
+"sn_a_fixed_source_of_the_hit_would_have": 4.5
+},
+{
+"image": "decam 1321706-N23-i",
+"rough_date": "2024-08-26",
+"same_night": false,
+"fwhm": 0.85,
+"depth5_G": 23.62,
+"sn_exact": -0.1,
+"sn_best_within_1": 1.8,
+"sn_a_fixed_source_of_the_hit_would_have": 13.8
+}
+]
+}
+}
