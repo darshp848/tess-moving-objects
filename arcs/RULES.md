@@ -38,3 +38,10 @@ Control areas: places on the same chip, 20 arcsec or more from the ellipse. Coun
 Fits with and without the new positions with `tools/splits.py` (branch `tools-1`): size and shape, 3-sigma range, and how far each group of nights can be moved with one orbit still fitting.
 
 Changes come only as dated lines below this one.
+
+## 25 December 2026, 00:49 UTC: one added test for A13, before any Pan-STARRS image of it was opened
+Reason: no single image of another year that can be fetched shows A13 at S/N 5. All Pan-STARRS warps (g, r, i, z; 2010 to 2014) that hold its place are added, weighted by expected light and noise.
+- The search has one free number: the orbit moves along the least certain direction of the fit to the ten old positions, from -6 to +6 sigma. One step across is not needed (error 0.1 arcsec), but +-0.5 arcsec is tried and counted.
+- Control: the same images and the same search on 300 tracks moved as a whole by 8 to 40 arcsec. The brightest 5% of fluxes per image caused by stars are avoided by leaving out places where the Pan-STARRS stack (deep, all years) has a source within 1.5 arcsec, for the object and the controls alike.
+- **Seen** if the best sum is S/N 6 or more, higher than in all 300 controls, the brightness is within 0.5 mag of the expected one, and both halves (2010 to 2012, 2013 to 2014, or odd and even images if one half is too weak) are positive at S/N 2.5 or more at the same orbit.
+- A sum is not a single exposure. It is never put into `positions.json` or into the main orbit. It is a test of the orbit, given beside the result.
