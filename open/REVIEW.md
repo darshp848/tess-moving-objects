@@ -180,3 +180,48 @@ Lower than the session's 16.5 because the sum is crude (no weights, no fit of th
 ## Not checked
 
 The TESS sums of Sectors 46 and 45 themselves; the 1.5 m nights (4 January: S/N 4.2, not counted by the session); zero point of the Mt Lemmon sum; shape beyond the session's width; the second program for C25, which rule 8 still asks for; MPC lists.
+
+# C35 (S17 1-1 fast, 1156.9, 1519.9): review
+
+Written 25 December 2026, 03:50 to 04:00 UTC, same reviewer. **AI sessions did all of this. No astronomer has checked it. Nothing was sent to anyone.** Code: `open/code/review/c35pix.py`, `tie.py`; outputs `out/c35_pix.png`, `out/c35_pix.json`. Light computing only: I did not repeat the ZTF sums or the TESS sum of Sector 58.
+
+**Verdict: stands, with changes. Of all signals reviewed here this one is the best supported from the ground:** seven single CFHT images on five nights in three years (2017, 2020, 2022), each with a star-like source of S/N 10 or more in my own apertures, on one orbit that passes the S17 track.
+
+**Weakest points.** (1) By the letter of the rule written at 03:35 no night of 2020 or 2022 passes: the pair test within a night could never be made (the second image always missed the place), and 20 July 2022 had no catalogue check. Only 22 September 2017 passes its written rule, and its files were on disk before its sharp place was pushed. (2) The 2022 sources lie at 2.65 sigma, so the stated orbit errors were too small by a factor of 2 to 3. (3) The TESS S58 result and the ZTF sums were not repeated by anyone.
+
+## The questions
+
+1. **Is the source in each CFHT image real and star-like?** Yes (`c35pix.py`, apertures of 5 pixels, noise from 300 empty apertures over the cut-out, so lower than the session's numbers).
+
+| Image | Date | My S/N | Session S/N | Pan-STARRS DR1 within 6 arcsec |
+|---|---|---|---|---|
+| 2184196 to 2184198 | 22 Sep 2017 | 22 to 29 (all three places, measured in the third image only: a fault of my program) | 25, 27, 26 | none |
+| 2506865 | 18 Aug 2020 | 16.8 | 31 | none |
+| 2770934 | 20 Jul 2022 | 9.9 | 26 | none (the session had not checked this one) |
+| 2780503 | 31 Aug 2022 | 17.6 | 38 | one star of r 18.2, 4.0 arcsec away, not at the place |
+| 2780758 | 1 Sep 2022 | 31.9 | 49 | one faint source 5.0 arcsec away |
+
+   Each is round and compact in the picture (`out/c35_pix.png`). On 1 September 2022 a cosmic ray lies 1.7 arcsec from the source; it is apart from it, and the session lists it as a separate sharp source (width 0.38).
+2. **Not a fixed star.** The place of 31 August 2022 is empty in the image of 1 September (S/N 2.0, the neighbouring stars are still there), and the place of 1 September is empty in two images of 31 August (0.4, -0.3). In 2017 the session's three places, 81 seconds apart, move 0.29 arcsec westward in all, against 0.27 predicted, with errors of 0.02: motion is seen within three minutes. For 2020 and July 2022 the case rests on the empty Pan-STARRS catalogue (a star of r 22 would be in it only near its limit, so this is the weaker check) and on the orbit.
+3. **The 2.65-sigma offsets of 2022: honest, and a chance star is excluded.** The three offsets (21 to 25 arcsec) lie along the long axis with the same sign, as one error of the orbit gives, and inside the 3-sigma ellipse the rule set. They are reported as they are. They show that the errors of the orbit from the ZTF sums were about 2.7 times too small (the session says its formal errors may be too small). A chance star is excluded by point 2, and by 2017: with the 2022 places in the orbit the 2017 place was predicted to 0.45 x 0.09 arcsec and found 0.1 arcsec away, with 0 of 300 moved places passing. No count on moved ellipses was made for the three nights of 2022; for 18 August 2020 it is 0 of 300.
+4. **Orbit from the CFHT places alone against the S17 track** (`tie.py`, no ZTF place, no TESS term in the fit):
+
+| CFHT places | Orbit minus S17 track at mid-sector | Speed difference | Spread of the CFHT-alone orbit there | In TESS sigma (place, speed) |
+|---|---|---|---|---|
+| 4 (2020, 2022) | 0.7 E, 0.9 N = 1.1 arcsec | 0.25 E, 0.73 N arcsec/day of 150 | 2.3 x 1.3 arcsec, 0.02 arcsec/day | 0.2, 1.5 |
+| 7 (with 2017) | 0.6 E, 0.8 N = 1.0 arcsec | the same | 0.3 x 0.1 arcsec, 0.01 arcsec/day | 0.2, 1.5 |
+
+   **Tied.** The seven CFHT places alone give a 29.81, e 0.373, i 30.10, q 18.70, the same as the session's orbit, and fit to 0.1 arcsec. The speed difference of 0.73 arcsec/day northward is 1.5 TESS sigma: not alarming, worth a line. As for C17 and C76, an unrelated real object so close in place, speed and direction is a matter of about 1 in a million on assumed densities.
+5. **Push times against file times.** CFHT rule and places pushed 03:35:21; the two 2020 files written 03:35:32 and 03:35:38. 2022 places pushed 03:37:52; 2022 files 03:40:24 to 03:40:59. In order. **2017:** files written 03:41:06 to 03:41:17, sharp place pushed 03:43:00, result file 03:43:19. The session says so itself. A looser 2017 place (error 10.5 x 0.3 arcsec) had been pushed at 03:37:52, before the files; the source lies 28 arcsec from it, 2.7 sigma, the same error as in 2022. So 2017 is a predicted place in the loose form and a nearly predicted one in the sharp form.
+6. **Known objects.** `open/KNOWN.md` finds nothing for C35 and JPL's table holds no such orbit (the session's check). My own position checks did not come through: SkyBoT reset the connection four times, and JPL sb_ident had not answered when this was written. **So I have not confirmed by position search that nothing is listed at the CFHT places.** MPC services not tried.
+
+## Changes asked for
+
+- Say plainly that the pair rule of 03:35 was met on no night of 2020 and 2022, and that the claim rests on single images on five nights plus the orbit.
+- Make up the missing checks for 2022: catalogue for 20 July (done here: nothing in Pan-STARRS), moved ellipses for the three nights.
+- Widen the errors of the ZTF normal places by about 2.7, or say that they were too small.
+- By the project's words this is a linked candidate with ground images of three years; "confirmed from the ground" would need an observation made for it.
+
+## Not checked
+
+The ZTF sums (S/N 15.4, 15.3, 11.9, 17.6) and the TESS S58 sum (10.3): taken as stated. Brightness and zero points. Position search for known objects (services failed). The second program for C35.

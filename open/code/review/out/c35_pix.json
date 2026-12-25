@@ -1,0 +1,129 @@
+[
+{
+"date": "2017-09-22 12:53",
+"ra": 14.837220087806404,
+"dec": 24.365020619566852,
+"image": "2184198.fits",
+"ccd": "ccd10",
+"sn": 22.0,
+"conc": 0.37,
+"peak_pix_sigma": 13.6,
+"shift_arcsec": 0.26,
+"same_place_other_night": [],
+"ps1_within_6_arcsec": []
+},
+{
+"date": "2017-09-22 12:55",
+"ra": 14.837185881005878,
+"dec": 24.365018119187333,
+"image": "2184198.fits",
+"ccd": "ccd10",
+"sn": 28.7,
+"conc": 0.37,
+"peak_pix_sigma": 13.6,
+"shift_arcsec": 0.2,
+"same_place_other_night": [],
+"ps1_within_6_arcsec": []
+},
+{
+"date": "2017-09-22 12:56",
+"ra": 14.83713193031868,
+"dec": 24.365017880831576,
+"image": "2184198.fits",
+"ccd": "ccd10",
+"sn": 27.0,
+"conc": 0.37,
+"peak_pix_sigma": 13.6,
+"shift_arcsec": 0.22,
+"same_place_other_night": [],
+"ps1_within_6_arcsec": []
+},
+{
+"date": "2020-08-18 11:48",
+"ra": 28.62744451161634,
+"dec": 35.44293423100784,
+"image": "2506865.fits",
+"ccd": "ccd30",
+"sn": 16.8,
+"conc": 0.37,
+"peak_pix_sigma": 14.7,
+"shift_arcsec": 0.22,
+"same_place_other_night": [],
+"ps1_within_6_arcsec": []
+},
+{
+"date": "2022-07-20 13:30",
+"ra": 38.030642033526995,
+"dec": 40.83865539824296,
+"image": "2770934.fits",
+"ccd": "ccd11",
+"sn": 9.9,
+"conc": 0.45,
+"peak_pix_sigma": 9.8,
+"shift_arcsec": 0.13,
+"same_place_other_night": [],
+"ps1_within_6_arcsec": []
+},
+{
+"date": "2022-08-31 12:48",
+"ra": 38.27612076410308,
+"dec": 41.99101950316906,
+"image": "2780503.fits",
+"ccd": "ccd22",
+"sn": 17.6,
+"conc": 0.42,
+"peak_pix_sigma": 19.7,
+"shift_arcsec": 0.18,
+"same_place_other_night": [
+[
+"2780758.fits",
+"ccd34",
+1.041,
+2.0
+]
+],
+"ps1_within_6_arcsec": [
+[
+4.0,
+"18.7752",
+"18.2380",
+"18.0295",
+"70"
+]
+]
+},
+{
+"date": "2022-09-01 13:47",
+"ra": 38.258835888324676,
+"dec": 42.013269738196456,
+"image": "2780758.fits",
+"ccd": "ccd34",
+"sn": 31.9,
+"conc": 0.6,
+"peak_pix_sigma": 44.0,
+"shift_arcsec": 0.33,
+"same_place_other_night": [
+[
+"2780502.fits",
+"ccd00",
+-1.043,
+0.4
+],
+[
+"2780503.fits",
+"ccd22",
+-1.041,
+-0.3
+]
+],
+"ps1_within_6_arcsec": [
+[
+5.0,
+"",
+"",
+"20.1107",
+"4"
+]
+]
+}
+]
