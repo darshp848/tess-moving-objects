@@ -74,3 +74,5 @@ S43 2-4 (151 deg from the Sun) gave 10,457 raw fast hits forward against 1,345 r
 Second saving in `runfield.py`: the removal of duplicates compares each peak with all kept ones in one array step. Same list as the original on 2,478 forward and 1,134 reversed raw peaks of S43 2-4 (`test_dedupe.py`).
 
 **03:31 UTC:** S70 1-3 is put back, after S43 2-3. New reason: a second code finds P1 again in the raw TESS images (S/N 12.4, all parts of the sector; `follow/P1/tess_check.md`), and a source a few arcsec wide, which the ground search for points would miss, is possible. A second sector can tell. The box (`follow/P1/box_s0070.json`) was written at 02:32 UTC and is not changed. The field also shows the sky of S42 1-2 again, which was spoilt; it does not pass the light check (0.71) and is marked so.
+
+**04:25 UTC:** S42 2-2, slow range only, is added after S44 1-2 as a second look for P5 (85% of its orbits; box `follow/P5/box_s0042.json`, written at 04:01 UTC). It lies in the spoilt Sector 42, so a miss says little. S83 1-2 and S82 1-1 are taken off the list: no time.

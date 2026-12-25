@@ -1,0 +1,12 @@
+{
+"DECAM 2024-08-26 06:28": {
+"ra": 347.94338483186635,
+"dec": 14.8227214891276,
+"sn": 8.03,
+"ps1_within_6": [],
+"gaia_within_15": [],
+"ls-dr10": "error 500 AttributeError(\"'int' object has no attribute 'json'\")",
+"ls-dr9": "error 500 AttributeError(\"'int' object has no attribute 'json'\")",
+"jpl": []
+}
+}

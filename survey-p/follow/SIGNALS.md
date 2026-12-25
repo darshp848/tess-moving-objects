@@ -85,3 +85,29 @@ Older DECam images may show it too; that would be a third round and needs a new 
 - Best sum along any orbit of the TESS cloud: S/N 8.5, on a different orbit. Expected for G 22.2 to 22.5: 8 to 10. Of 300 sets with the nights shifted apart, 2 do as well. So there may be something, but no night shows it.
 - Round 2 is not done: its rule needs a spot that the other nights support.
 - **Second sector:** S42 2-2 holds 85% of the orbits (band x about 1718 to 1730, 105 px wide, y 953 to 2043, 3.1 to 3.7 px/day, expected z 7.5). S56 1-4 holds 40% (71 px wide, 3.6 to 4.2 px/day, expected z 8). Boxes: `P5/box_s0042.json`, `P5/box_s0056.json`.
+
+## P4, round 3: old DECam images, 25 December 2026, 04:25 UTC
+**P4 passes round 3 clearly. It is a real distant object, seen by DECam in 2015, 2017 and 2024. One program only so far: a second program and a reviewer must still confirm it before anyone says "seen again".**
+Rule and places were on `origin/survey-p` before an image was opened: `P4r3/places.json` (04:12 UTC) for 2016 and 2017, `P4r3/places_b.json` (04:21 UTC) for 2015. Program `round3.py`. Picture: `P4r3/P4_decam_2017.png`.
+
+| Image | Counts by the rule | Region (half axes, arcsec) | Spots expected by chance | Result | Miss from the written place, E and N, arcsec |
+|---|---|---|---|---|---|
+| 2017-07-21 r, 72 s | yes | 39 x 5 | 0.10 | **S/N 12.0**, G 22.3 | 4.0, 2.2 |
+| 2017-07-21 g, 148 s | no (expected S/N 5.7, needed 6) | 39 x 5 | 0.04 | S/N 14.6, G 21.8 | 4.0, 2.5 |
+| 2017-07-25 r, 52 s | yes | 40 x 5 | 0.003 | **S/N 9.2**, G 22.5 | 3.8, 2.3 |
+| 2017-08-21 r, 109 s | yes | 41 x 5 | 0.11 | **S/N 9.8**, G 22.2 | 4.0, 2.5 |
+| 2017-08-22 r, 46 s | no (35% usable) | 41 x 5 | | the place is masked | |
+| 2016-08-11 z, 120 s | no (expected 5.6) | 54 x 6 | 0.6 | highest S/N 5.0, not a hit | |
+| 2016-08-11 g; 2017-07-25 g | no | | | the brightness scale failed its test (star colours in g); not measured | |
+| 2015-10-29 z, 143 s (step b) | yes | 3.5 x 0.5 | 0.002 | **S/N 6.3**, G 22.9 | 0.3, 0.3 |
+
+- **All images that count have a hit: four nights of four.** The chance of the three nights of step a by accident is the product of the three numbers, 0.00004; with 2015 it is 1 in 10^7. The three nights of 2017 miss the written place by the same 4 arcsec, as one orbit error would, while the object moved by half a degree between the first and the last.
+- **One orbit** through TESS and 17 ground places, 2015 to 2025: chi-square 15.6 for 34 free numbers, largest ground residual 1.1 arcsec (Mt Lemmon), DECam at most 0.23 arcsec. a 41.615 +- 0.005 au, e 0.0813 +- 0.0001, tilt 31.044 deg, q 38.23 au, node 321.816, argument of perihelion 254.4 deg, 44.19 au from the Sun in September 2024 (heliocentric; `P4r3/orbit.json`, positions in `P4r3/ground_all.json`).
+- **Cross-check:** an orbit from TESS and the four DECam nights of 2017 and 2024 alone predicts the 11 Mt Lemmon places within its error (up to 8.5 arcsec, region up to 20 arcsec long).
+- **Nothing fixed at the hits:** no Gaia star within 27 arcsec, and the images of other dates are empty there. Pan-STARRS has only single, unmeasured detections closer than 3 arcsec; a star of r 21.6 lies 3.4 arcsec from the place of 25 July 2017 and shows as a second source in the picture. The Legacy Surveys catalogue could not be read for these places.
+- **Motion inside a night (Mt Lemmon):** 15 nights together, three or four images each, 0.3 to 1.2 arcsec of motion. The sum is best at 0.9 times the predicted motion. Moving is better than fixed by 10 in chi-square (3 sigma) and better than moving backwards by 41 (`P4r3/motion.json`). DECam has one usable image in most nights; the pair of 21 July 2017 is 2 minutes apart, too short.
+- **Known?** SkyBoT (IMCE) lists no known object at the place on three of these dates. The MPC orbit file has nothing like it. The published lists still need a check with this orbit.
+- **Not looked at:** six CFHT images in u and CaHK (too shallow), SDSS and Pan-STARRS single images, Subaru HSC (account), the NOIRLab archive (does not answer).
+
+## P5, same time
+**No round 2.** Its only spot (30 October 2024, S/N 5.4) is not supported: on the orbit through it three deeper nights should show S/N 6 to 7 and give about 2. So there is no start that keeps the rules. P5 stays open, with weak support from the sum (2 of 300). The next test is a second TESS sector (S42 2-2).
