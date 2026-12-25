@@ -188,5 +188,117 @@
 "sn_a_fixed_source_of_the_hit_would_have": 13.8
 }
 ]
+},
+"decam 669945-S28-r": {
+"place": [
+342.47099605419254,
+8.273692256794709
+],
+"hit_sn": 9.75,
+"ccds_at_place": 19,
+"images": [
+{
+"image": "decam 348034-S27-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"note": "OSError('4 stars')"
+},
+{
+"image": "decam 348035-N25-z",
+"rough_date": "2018-08-18",
+"same_night": true,
+"fwhm": 0.79,
+"depth5_G": 24.04,
+"sn_exact": 0.4,
+"sn_best_within_1": 2.2,
+"sn_a_fixed_source_of_the_hit_would_have": 26.7
+},
+{
+"image": "decam 1320415-N6-i",
+"rough_date": "2024-08-22",
+"same_night": false,
+"note": "OSError('3 stars')"
+},
+{
+"image": "decam 1320852-N1-i",
+"rough_date": "2024-08-24",
+"same_night": false,
+"fwhm": 1.18,
+"depth5_G": 23.25,
+"sn_exact": 0.7,
+"sn_best_within_1": 0.8,
+"sn_a_fixed_source_of_the_hit_would_have": 12.9
+},
+{
+"image": "decam 1321706-N27-i",
+"rough_date": "2024-08-26",
+"same_night": false,
+"note": "OSError('4 stars')"
+},
+{
+"image": "decam 1326761-N6-i",
+"rough_date": "2024-09-11",
+"same_night": false,
+"note": "OSError('3 stars')"
+}
+]
+},
+"decam 1321786-S11-i": {
+"place": [
+347.94338483186635,
+14.8227214891276
+],
+"hit_sn": 8.03,
+"ccds_at_place": 15,
+"images": [
+{
+"image": "decam 1320762-S11-i",
+"rough_date": "2024-08-23",
+"same_night": false,
+"fwhm": 2.05,
+"depth5_G": 22.28,
+"sn_exact": -0.4,
+"sn_best_within_1": 0.1,
+"sn_a_fixed_source_of_the_hit_would_have": 3.8
+},
+{
+"image": "decam 780934-S9-r",
+"rough_date": "2018-09-13",
+"same_night": false,
+"note": "OSError('0 stars')"
+},
+{
+"image": "decam 780405-S9-r",
+"rough_date": "2018-09-11",
+"same_night": false,
+"note": "OSError('0 stars')"
+},
+{
+"image": "decam 764669-S10-r",
+"rough_date": "2018-08-18",
+"same_night": false,
+"fwhm": 1.13,
+"depth5_G": 23.43,
+"sn_exact": -2.0,
+"sn_best_within_1": 0.7,
+"sn_a_fixed_source_of_the_hit_would_have": 10.9
+},
+{
+"image": "decam 763314-S11-r",
+"rough_date": "2018-08-18",
+"same_night": false,
+"fwhm": 1.06,
+"depth5_G": 23.42,
+"sn_exact": -0.9,
+"sn_best_within_1": -0.6,
+"sn_a_fixed_source_of_the_hit_would_have": 10.9
+},
+{
+"image": "decam 677732-S9-r",
+"rough_date": "2018-08-18",
+"same_night": false,
+"note": "OSError('0 stars')"
+}
+]
 }
 }
