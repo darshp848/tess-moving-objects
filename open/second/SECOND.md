@@ -214,3 +214,31 @@ In each image one source is clear (No. 1). The others are at the limit of the im
 **Compared with the first program:** the same two sources. My places differ by 0.17 arcsec (2024) and 0.12 (2021); r 22.86 here, 22.74 there; i 21.63 here, 21.75 there; widths 1.03 and 1.04, 1.02 and 0.94; axis ratios 1.40 and 1.36, 1.27 and 1.25. Same orbit: a 10.10, e 0.468, i 21.61, q 5.37.
 
 **Doubts:** the ZTF places and the TESS track come from the first program and are sums, not single detections; I did not measure them again. The places of the two images were given to me and came from an orbit that already held Euclid places, so the images are not independent of ELC000Q in how they were chosen, but the fit without Euclid is.
+
+## Object Y, six CFHT images of 22 March 2018 (added 2026-12-25)
+Measured blind from a rounded place, locked and pushed 04:33 UTC in `measured_Y.json`; the C54 files were read after that. **No astronomer has checked this. It is one night, six images within 8.5 minutes: they count as one sighting, not six.**
+The telescope followed an asteroid, so stars are trailed. I used the stars' own shape (43 to 49 stars per image), fitted all Pan-STARRS sources within 95 arcsec together, took them away and searched what is left. 80% of the 70-arcsec circle is on the chip.
+
+**Sources in all six images, star-shaped, not in the Pan-STARRS catalogue, brighter than r 22.8** (the locked file holds the fainter ones too):
+| RA | Dec | Error | r | S/N in the six images | Width against stars | Light in Pan-STARRS pictures at the place, S/N g, r, i |
+|---|---|---|---|---|---|---|
+| **97.383426** | **+0.181500** | 0.034 x 0.036 | 22.02 | 9.7, 12.1, 12.2, 13.6, 15.0, 13.7 | 0.94 | 2.6, 1.1, -2.0 |
+| 97.361899 | +0.191698 | 0.031 x 0.040 | 22.14 | 7.4, 9.2, 11.1, 10.2, 10.9, 10.8 | 0.93 | 10.8, 8.3, 7.1 (beside a bright star) |
+| 97.362848 | +0.182727 | 0.036 x 0.055 | 22.73 | 4.6, 4.1, 6.4, 6.5, 7.8, 7.2 | 0.96 | 2.4, 3.2, 3.6 |
+| 97.377125 | +0.173731 | 0.033 x 0.049 | 22.76 | 5.1, 4.2, 7.3, 6.5, 6.6, 6.9 | 0.97 | 0.0, 1.3, 4.0 |
+
+Mean time MJD 58199.289164 (UTC). **Only the first is a good candidate:** it is the only one of the four that also shows no light in the Pan-STARRS pictures. The other three are probably faint fixed stars; the second lies in the glow of a bright star, so its Pan-STARRS values say little. Sources left over close to stars brighter than r 17.5 were not counted. Picture: `images_Y.png`.
+
+**Compared with the first program:** the same source, 0.06 arcsec west and 0.03 south of its place (its error 0.08). r 22.02 here, about 22.0 there.
+
+**Orbit (own code):** the 10 ZTF places as given, three points of the TESS S6 track (10 arcsec), my place (0.06 arcsec), **without S33:**
+| Run | chi2 / free | a | e | i | q | Distance from the Sun |
+|---|---|---|---|---|---|---|
+| ZTF + S6 | 9.8 / 20 | 77 +- 7 | 0.52 +- 0.06 | 24.14 +- 0.01 | 37.1 +- 1.5 | 48.63 +- 0.03 au |
+| ZTF + S6 + CFHT | 10.2 / 22 | 76 +- 4 | 0.51 +- 0.04 | 24.146 +- 0.003 | 37.3 +- 1.0 | 48.64 +- 0.01 au |
+| the same + the middle S33 place (12 arcsec) | 10.3 / 24 | 75.3 +- 1.8 | 0.50 +- 0.02 | 24.146 +- 0.002 | 37.4 +- 0.5 | 48.64 +- 0.01 au |
+
+- ZTF + S6 alone puts the object 9.0 arcsec west and 0.4 north of the CFHT source (error 16.6 x 1.6 arcsec, chance 0.83).
+- **S33 1-2 against the orbit without it:** the middle place (14 December 2020) is off by +4.8 arcsec in RA and +2.2 in Dec, 5.3 in all (error of the prediction 21 x 0.6, of the TESS place 12; chance 0.95). The first and last of the three rows are off by -12.7, -19.3 and +20.7, -8.9 arcsec (assumed error 20).
+
+**Doubts:** no second night with single images. The motion within the 8.5 minutes is too short to prove that the source moves: I get -0.7 arcsec an hour in RA and +0.8 in Dec, error about 0.4 to 0.5 each from the S/N; about +0.1 and +1.1 were expected. That it is not a fixed star rests on Pan-STARRS alone, and in this crowded field its catalogue is not complete at r 22. I have no other deep image of the place. A variable star is not excluded by these images. The chance to meet such a source on the path is not measured here: one good candidate in the searched area of about 3.4 square arcmin, and an error region (3 sigma, 16.6 x 1.6 arcsec) of about 0.2 square arcmin, gives roughly 6 in 100. This is a rough number from one source. The ZTF places and the TESS tracks are the first program's.
