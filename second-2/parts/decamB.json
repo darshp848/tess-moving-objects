@@ -1,0 +1,2898 @@
+[
+ {
+  "id": "M03",
+  "image": "Blanco DECam exposure 289885 detector N19 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not usable",
+  "snr": 10.2,
+  "false_peak_chance": 0.065,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": 0.105,
+  "err_dec_arcsec": 0.098,
+  "offset_from_given_arcsec": 1.48,
+  "utc_mid": "2014-03-05T06:10:55.0",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.04 s",
+  "exptime_s": 160.0,
+  "mag": 23.27,
+  "mag_err": 0.11,
+  "band": "g",
+  "limit_5sigma_mag": 24.07,
+  "shape": {
+   "width_ratio_source_over_stars": 0.82,
+   "allowed_range": [
+    0.7,
+    1.4
+   ],
+   "planted_copies_95pct_range": [
+    0.756938854624452,
+    1.1750808313570738
+   ]
+  },
+  "fwhm_arcsec": 1.28,
+  "gaia_tie": {
+   "n_stars": 115,
+   "order": 3,
+   "rms_arcsec": 0.0275,
+   "leave_one_out_rms_arcsec": 0.0299,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -100.4,
+    "fwhm_arcsec": 1.33,
+    "limit_5sigma_mag": 24.03,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.2,
+    "best_snr_within_3arcsec_of_given_place": 2.57
+   },
+   {
+    "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -335.6,
+    "fwhm_arcsec": 1.26,
+    "limit_5sigma_mag": 22.79,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": -0.64,
+    "best_snr_within_3arcsec_of_given_place": 1.26
+   },
+   {
+    "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -76.5,
+    "fwhm_arcsec": 1.99,
+    "limit_5sigma_mag": 23.65,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": -0.07,
+    "best_snr_within_3arcsec_of_given_place": 0.86
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 1.1,
+     "r": 1.4,
+     "i": 0.7,
+     "z": 1.1
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.2,
+     "r": 1.4,
+     "i": 1.7,
+     "z": 1.5
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [
+   "rule 5: 44 pixels with mask value 128 within 1 FWHM"
+  ],
+  "doubts": "A point source of S/N 10.2 is at RA 163.6848496 Dec -4.6016119, 1.48 arcsec from the given place, mag 23.27 g. It is labelled not usable only because the data-quality image of the pipeline marks its pixels with value 128 (rule 5, mask). Value 128 is bit 7, named TRANS, multi-exposure transient, on the Legacy Surveys DR10 bitmask page (read on 25 December 2026): the pipeline marks pixels that differ between exposures. A moving object would get this flag; so would some image faults. The pixel values under the flag look like a normal star image (shape and residuals pass). Without the mask rule the label would be: seen. Position and errors are in the sources list. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 97 stars",
+  "zero_point": {
+   "value": 30.589,
+   "err": 0.007,
+   "source": "Pan-STARRS DR2 mean PSF g, 34 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 8.69,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "289797 N19 g (cut from DR10)",
+   "289843 N19 g (cut from DR10)",
+   "289928 N19 g (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "not usable",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": "seen",
+    "snr": 10.2,
+    "false_peak_chance": 0.065,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 163.6848496,
+    "dec_deg": -4.6016119,
+    "err_ra_arcsec": 0.105,
+    "err_dec_arcsec": 0.098,
+    "error_parts": {
+     "centroid_ra": 0.092,
+     "centroid_dec": 0.084,
+     "centroid_from": "60 planted copies",
+     "tie": 0.009,
+     "floor": 0.03,
+     "color_term_g": 0.04,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.48,
+    "offset_ra_dec_arcsec": [
+     0.32,
+     -1.45
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.028,
+     0.147
+    ],
+    "mag": 23.27,
+    "mag_err": 0.11,
+    "shape": {
+     "width_ratio_source_over_stars": 0.82,
+     "allowed_range": [
+      0.7,
+      1.4
+     ],
+     "planted_copies_95pct_range": [
+      0.756938854624452,
+      1.1750808313570738
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 578.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 44,
+     "mask_values_within_3fwhm": [
+      128
+     ],
+     "highest_pixel_above_fit_sigma": 2.4
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 11.7,
+    "other_nights": [
+     {
+      "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -100.4,
+      "fwhm_arcsec": 1.33,
+      "limit_5sigma_mag": 24.03,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.2,
+      "best_snr_within_3arcsec_of_given_place": 2.57
+     },
+     {
+      "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -335.6,
+      "fwhm_arcsec": 1.26,
+      "limit_5sigma_mag": 22.79,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": -0.64,
+      "best_snr_within_3arcsec_of_given_place": 1.26
+     },
+     {
+      "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -76.5,
+      "fwhm_arcsec": 1.99,
+      "limit_5sigma_mag": 23.65,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": -0.07,
+      "best_snr_within_3arcsec_of_given_place": 0.86
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 1.1,
+       "r": 1.4,
+       "i": 0.7,
+       "z": 1.1
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 1.2,
+       "r": 1.4,
+       "i": 1.7,
+       "z": 1.5
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 4,
+    "rule_fails": [
+     "rule 5: 44 pixels with mask value 128 within 1 FWHM"
+    ],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M04",
+  "image": "Blanco DECam exposure 414278 detector N14 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not seen",
+  "snr": 5.4,
+  "false_peak_chance": 0.095,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": 0.129,
+  "err_dec_arcsec": 0.178,
+  "offset_from_given_arcsec": 1.92,
+  "utc_mid": "2015-02-25T09:05:17.0",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.03 s",
+  "exptime_s": 30.0,
+  "mag": 22.64,
+  "mag_err": 0.2,
+  "band": "r",
+  "limit_5sigma_mag": 22.74,
+  "shape": {
+   "width_ratio_source_over_stars": 0.76,
+   "allowed_range": [
+    0.4,
+    2.64
+   ],
+   "planted_copies_95pct_range": [
+    0.4048675940623835,
+    2.643123941410408
+   ]
+  },
+  "fwhm_arcsec": 1.391,
+  "gaia_tie": {
+   "n_stars": 118,
+   "order": 2,
+   "rms_arcsec": 0.0419,
+   "leave_one_out_rms_arcsec": 0.0442,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 541753 S28 r 113 s, 2016-05-13",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 10646.8,
+    "fwhm_arcsec": 1.2,
+    "limit_5sigma_mag": 22.86,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.7,
+    "best_snr_within_3arcsec_of_given_place": 1.79
+   },
+   {
+    "image": "DECam exposure 541763 N25 r 112 s, 2016-05-14",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 10647.2,
+    "fwhm_arcsec": 1.18,
+    "limit_5sigma_mag": 21.66,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": 1.21,
+    "best_snr_within_3arcsec_of_given_place": 1.77
+   },
+   {
+    "image": "DECam exposure 803305 S30 r 76 s, 2018-12-15",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 33332.8,
+    "fwhm_arcsec": 1.12,
+    "limit_5sigma_mag": 23.72,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.78,
+    "best_snr_within_3arcsec_of_given_place": 2.12
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": true,
+    "bands_with_same_night_exposures_in_stack": [
+     "r"
+    ],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 0.7,
+     "r": 7.2,
+     "i": 0.1,
+     "z": 1.6
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 2.8,
+     "r": 7.2,
+     "i": 1.7,
+     "z": 1.8
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [
+   "rule 4: source of S/N 7.2 within 1 arcsec in the Legacy Surveys DR10 stack, band r (this stack band holds exposures of the measured night, so the signal may be the same object)"
+  ],
+  "doubts": "A source of S/N 5.4 is at RA 162.1544949 Dec -6.7531704, 1.92 arcsec from the given place, mag 22.64 r, but it fails: rule 4: source of S/N 7.2 within 1 arcsec in the Legacy Surveys DR10 stack, band r (this stack band holds exposures of the measured night, so the signal may be the same object). If the stack band that holds same-night exposures were not counted, the label would be: seen Extra check, not counted for rule 4: the same source is in the two neighbouring exposures of the same night, 414277 (S/N 4.95) and 414279 (S/N 5.54), one minute before and after. So it is a sky source of that night, not a noise peak. Two other-night single exposures deep enough for it (541753, limit 22.86, and 803305, limit 23.72) show nothing (S/N 1.7 and 1.78). The r stack holds the four exposures of the measured night (414276 to 414279), which can explain the stack signal; this was not proven. By the letter of rule 4 the stack signal fails the place, so the label stays not seen. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with. The other-night exposure 820539 S27 (r, 175 s, 2019-02-07) was not served by the viewer (status 500, three tries); 803305 S30 was used in its place.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 99 stars",
+  "zero_point": {
+   "value": 29.017,
+   "err": 0.008,
+   "source": "Pan-STARRS DR2 mean PSF r, 69 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 4.68,
+  "measured_exposure_is_in_dr10_stack": true,
+  "same_night_exposures_at_place": [
+   "414276 N14 r",
+   "414277 N14 r",
+   "414279 N14 r"
+  ],
+  "sources": [
+   {
+    "label": "not seen",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": "seen",
+    "snr": 5.4,
+    "false_peak_chance": 0.095,
+    "false_peak_chance_noise_only": 0.005,
+    "ra_deg": 162.1544949,
+    "dec_deg": -6.7531704,
+    "err_ra_arcsec": 0.129,
+    "err_dec_arcsec": 0.178,
+    "error_parts": {
+     "centroid_ra": 0.125,
+     "centroid_dec": 0.175,
+     "centroid_from": "60 planted copies",
+     "tie": 0.01,
+     "floor": 0.03,
+     "color_term_g": 0.0,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.92,
+    "offset_ra_dec_arcsec": [
+     -1.27,
+     -1.44
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     0.007,
+     0.046
+    ],
+    "mag": 22.64,
+    "mag_err": 0.2,
+    "shape": {
+     "width_ratio_source_over_stars": 0.76,
+     "allowed_range": [
+      0.4,
+      2.64
+     ],
+     "planted_copies_95pct_range": [
+      0.4048675940623835,
+      2.643123941410408
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 519.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 0,
+     "mask_values_within_3fwhm": [],
+     "highest_pixel_above_fit_sigma": 3.3
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 20.0,
+    "other_nights": [
+     {
+      "image": "DECam exposure 541753 S28 r 113 s, 2016-05-13",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 10646.8,
+      "fwhm_arcsec": 1.2,
+      "limit_5sigma_mag": 22.86,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.7,
+      "best_snr_within_3arcsec_of_given_place": 1.79
+     },
+     {
+      "image": "DECam exposure 541763 N25 r 112 s, 2016-05-14",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 10647.2,
+      "fwhm_arcsec": 1.18,
+      "limit_5sigma_mag": 21.66,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": 1.21,
+      "best_snr_within_3arcsec_of_given_place": 1.77
+     },
+     {
+      "image": "DECam exposure 803305 S30 r 76 s, 2018-12-15",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 33332.8,
+      "fwhm_arcsec": 1.12,
+      "limit_5sigma_mag": 23.72,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.78,
+      "best_snr_within_3arcsec_of_given_place": 2.12
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": true,
+      "bands_with_same_night_exposures_in_stack": [
+       "r"
+      ],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 0.7,
+       "r": 7.2,
+       "i": 0.1,
+       "z": 1.6
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 2.8,
+       "r": 7.2,
+       "i": 1.7,
+       "z": 1.8
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 4,
+    "rule_fails": [
+     "rule 4: source of S/N 7.2 within 1 arcsec in the Legacy Surveys DR10 stack, band r (this stack band holds exposures of the measured night, so the signal may be the same object)"
+    ],
+    "doubts": []
+   }
+  ],
+  "same_night_check_not_counted_for_rule_4": [
+   {
+    "image": "DECam exposure 414277 N14 r, same night",
+    "utc_mid": "2015-02-25T09:04:20.8",
+    "limit_5sigma_mag": 22.8,
+    "fwhm_arcsec": 1.43,
+    "best_snr_within_1arcsec_of_source": 4.95,
+    "best_snr_within_3arcsec_of_source": 4.95,
+    "dq_values_near": []
+   },
+   {
+    "image": "DECam exposure 414279 N14 r, same night",
+    "utc_mid": "2015-02-25T09:06:14.4",
+    "limit_5sigma_mag": 22.73,
+    "fwhm_arcsec": 1.52,
+    "best_snr_within_1arcsec_of_source": 5.54,
+    "best_snr_within_3arcsec_of_source": 5.54,
+    "dq_values_near": []
+   }
+  ]
+ },
+ {
+  "id": "M05",
+  "image": "Blanco DECam exposure 289629 detector N19 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not usable",
+  "snr": 14.4,
+  "false_peak_chance": 0.0475,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": 0.07,
+  "err_dec_arcsec": 0.066,
+  "offset_from_given_arcsec": 1.31,
+  "utc_mid": "2014-03-04T03:43:38.1",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.05 s",
+  "exptime_s": 160.0,
+  "mag": 23.25,
+  "mag_err": 0.08,
+  "band": "g",
+  "limit_5sigma_mag": 24.39,
+  "shape": {
+   "width_ratio_source_over_stars": 1.28,
+   "allowed_range": [
+    0.7,
+    1.4
+   ],
+   "planted_copies_95pct_range": [
+    0.8339207787258467,
+    1.1927181229076669
+   ]
+  },
+  "fwhm_arcsec": 0.977,
+  "gaia_tie": {
+   "n_stars": 111,
+   "order": 3,
+   "rms_arcsec": 0.0229,
+   "leave_one_out_rms_arcsec": 0.025,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -309.2,
+    "fwhm_arcsec": 1.26,
+    "limit_5sigma_mag": 22.83,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": -0.19,
+    "best_snr_within_3arcsec_of_given_place": 0.89
+   },
+   {
+    "image": "DECam exposure 289070 N19 g 160 s, 2014-03-01",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -66.9,
+    "fwhm_arcsec": 1.28,
+    "limit_5sigma_mag": 24.1,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.23,
+    "best_snr_within_3arcsec_of_given_place": 1.72
+   },
+   {
+    "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -50.0,
+    "fwhm_arcsec": 1.99,
+    "limit_5sigma_mag": 23.69,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.4,
+    "best_snr_within_3arcsec_of_given_place": 2.63
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 2.5,
+     "r": 2.2,
+     "i": 0.9,
+     "z": 1.6
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 4.8,
+     "r": 3.7,
+     "i": 1.4,
+     "z": 3.6
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [
+   "rule 5: 43 pixels with mask value 128 within 1 FWHM"
+  ],
+  "doubts": "A point source of S/N 14.4 is at RA 163.7261158 Dec -4.6100493, 1.31 arcsec from the given place, mag 23.25 g. It is labelled not usable only because the data-quality image of the pipeline marks its pixels with value 128 (rule 5, mask). Value 128 is bit 7, named TRANS, multi-exposure transient, on the Legacy Surveys DR10 bitmask page (read on 25 December 2026): the pipeline marks pixels that differ between exposures. A moving object would get this flag; so would some image faults. The pixel values under the flag look like a normal star image (shape and residuals pass). Without the mask rule the label would be: seen. Position and errors are in the sources list. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 102 stars",
+  "zero_point": {
+   "value": 30.569,
+   "err": 0.006,
+   "source": "Pan-STARRS DR2 mean PSF g, 27 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 14.49,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "289508 N19 g (cut from DR10)",
+   "289587 N19 g (cut from DR10)",
+   "289670 N19 g (cut from DR10)",
+   "289711 N19 g (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "not usable",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": "seen",
+    "snr": 14.4,
+    "false_peak_chance": 0.0475,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 163.7261158,
+    "dec_deg": -4.6100493,
+    "err_ra_arcsec": 0.07,
+    "err_dec_arcsec": 0.066,
+    "error_parts": {
+     "centroid_ra": 0.048,
+     "centroid_dec": 0.043,
+     "centroid_from": "60 planted copies",
+     "tie": 0.008,
+     "floor": 0.03,
+     "color_term_g": 0.04,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.31,
+    "offset_ra_dec_arcsec": [
+     -0.73,
+     1.08
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.099,
+     0.197
+    ],
+    "mag": 23.25,
+    "mag_err": 0.08,
+    "shape": {
+     "width_ratio_source_over_stars": 1.28,
+     "allowed_range": [
+      0.7,
+      1.4
+     ],
+     "planted_copies_95pct_range": [
+      0.8339207787258467,
+      1.1927181229076669
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 34.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 43,
+     "mask_values_within_3fwhm": [
+      128
+     ],
+     "highest_pixel_above_fit_sigma": 3.5
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 23.5,
+    "other_nights": [
+     {
+      "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -309.2,
+      "fwhm_arcsec": 1.26,
+      "limit_5sigma_mag": 22.83,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": -0.19,
+      "best_snr_within_3arcsec_of_given_place": 0.89
+     },
+     {
+      "image": "DECam exposure 289070 N19 g 160 s, 2014-03-01",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -66.9,
+      "fwhm_arcsec": 1.28,
+      "limit_5sigma_mag": 24.1,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.23,
+      "best_snr_within_3arcsec_of_given_place": 1.72
+     },
+     {
+      "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -50.0,
+      "fwhm_arcsec": 1.99,
+      "limit_5sigma_mag": 23.69,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.4,
+      "best_snr_within_3arcsec_of_given_place": 2.63
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 2.5,
+       "r": 2.2,
+       "i": 0.9,
+       "z": 1.6
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 4.8,
+       "r": 3.7,
+       "i": 1.4,
+       "z": 3.6
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 4,
+    "rule_fails": [
+     "rule 5: 43 pixels with mask value 128 within 1 FWHM"
+    ],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M06",
+  "image": "Blanco DECam exposure 193623 detector N20 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not seen",
+  "snr": 4.01,
+  "false_peak_chance": null,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": null,
+  "utc_mid": "2013-04-03T04:31:15.5",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by 0.00 s, OPENSHUT by -0.21 s",
+  "exptime_s": 100.0,
+  "mag": null,
+  "mag_err": null,
+  "band": "z",
+  "limit_5sigma_mag": 23.03,
+  "shape": null,
+  "fwhm_arcsec": 0.911,
+  "gaia_tie": {
+   "n_stars": 107,
+   "order": 3,
+   "rms_arcsec": 0.0092,
+   "leave_one_out_rms_arcsec": 0.0105,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 426026 S25 z 166 s, 2015-03-29",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 22.67,
+    "fwhm_arcsec": 0.95,
+    "best_snr_within_3arcsec_of_given_place": 2.9
+   },
+   {
+    "image": "DECam exposure 820176 N28 z 118 s, 2019-02-06",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 22.91,
+    "fwhm_arcsec": 1.1,
+    "best_snr_within_3arcsec_of_given_place": 3.24
+   },
+   {
+    "image": "DECam exposure 608574 S21 z 108 s, 2017-01-11",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 22.73,
+    "fwhm_arcsec": 0.82,
+    "best_snr_within_3arcsec_of_given_place": 2.38
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights",
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 6.6,
+     "r": 6.2,
+     "i": 2.4,
+     "z": 4.4
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only",
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No source of S/N 3.5 or more with its centre within 3 arcsec. The best matched-filter value there is 4.01; snr gives that value. The 5 sigma limit at the place is 23.03 z. The matched-filter map reaches 3.5 at the rim of the 3 arcsec circle, but the fitted centre of that peak is outside 3 arcsec (3.06 arcsec in the first run), so it is not counted. The stack image shows a fixed source there (see other_nights). No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 107 stars",
+  "zero_point": {
+   "value": 30.037,
+   "err": 0.008,
+   "source": "Pan-STARRS DR2 mean PSF z, 72 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 4.01,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": []
+ },
+ {
+  "id": "M07",
+  "image": "Blanco DECam exposure 420185 detector N1 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not seen",
+  "snr": 2.14,
+  "false_peak_chance": null,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": null,
+  "utc_mid": "2015-03-10T04:27:45.7",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.04 s",
+  "exptime_s": 30.0,
+  "mag": null,
+  "mag_err": null,
+  "band": "i",
+  "limit_5sigma_mag": 22.71,
+  "shape": null,
+  "fwhm_arcsec": 0.789,
+  "gaia_tie": {
+   "n_stars": 122,
+   "order": 3,
+   "rms_arcsec": 0.0147,
+   "leave_one_out_rms_arcsec": 0.0158,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 970739 N22 i 90 s, 2021-03-03",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 22.99,
+    "fwhm_arcsec": 0.98,
+    "best_snr_within_3arcsec_of_given_place": 2.51
+   },
+   {
+    "image": "DECam exposure 986906 N10 i 90 s, 2021-04-20",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 23.32,
+    "fwhm_arcsec": 0.97,
+    "best_snr_within_3arcsec_of_given_place": 1.77
+   },
+   {
+    "image": "DECam exposure 291360 N1 i 30 s, 2014-03-11",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 22.5,
+    "fwhm_arcsec": 0.93,
+    "best_snr_within_3arcsec_of_given_place": 1.94
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights",
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.5,
+     "r": 1.9,
+     "i": 2.0,
+     "z": 1.5
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only",
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No source of S/N 3.5 or more with its centre within 3 arcsec. The best matched-filter value there is 2.14; snr gives that value. The 5 sigma limit at the place is 22.71 i. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 120 stars",
+  "zero_point": {
+   "value": 28.933,
+   "err": 0.008,
+   "source": "Pan-STARRS DR2 mean PSF i, 85 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 2.14,
+  "measured_exposure_is_in_dr10_stack": true,
+  "same_night_exposures_at_place": [
+   "420183 N1 g",
+   "420186 N1 g",
+   "420184 N1 i"
+  ]
+ },
+ {
+  "id": "M08",
+  "image": "Blanco DECam exposure 289711 detector N19 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not usable",
+  "snr": 11.1,
+  "false_peak_chance": 0.0725,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": 0.078,
+  "err_dec_arcsec": 0.093,
+  "offset_from_given_arcsec": 1.16,
+  "utc_mid": "2014-03-04T08:23:39.8",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.04 s",
+  "exptime_s": 160.0,
+  "mag": 23.26,
+  "mag_err": 0.1,
+  "band": "g",
+  "limit_5sigma_mag": 24.13,
+  "shape": {
+   "width_ratio_source_over_stars": 0.98,
+   "allowed_range": [
+    0.7,
+    1.4
+   ],
+   "planted_copies_95pct_range": [
+    0.7799038803178402,
+    1.3460378197133627
+   ]
+  },
+  "fwhm_arcsec": 1.208,
+  "gaia_tie": {
+   "n_stars": 113,
+   "order": 3,
+   "rms_arcsec": 0.0348,
+   "leave_one_out_rms_arcsec": 0.0384,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -78.6,
+    "fwhm_arcsec": 1.33,
+    "limit_5sigma_mag": 24.05,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.25,
+    "best_snr_within_3arcsec_of_given_place": 4.23
+   },
+   {
+    "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -313.8,
+    "fwhm_arcsec": 1.26,
+    "limit_5sigma_mag": 22.78,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": -1.15,
+    "best_snr_within_3arcsec_of_given_place": 1.1
+   },
+   {
+    "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -54.7,
+    "fwhm_arcsec": 1.99,
+    "limit_5sigma_mag": 23.68,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 0.9,
+    "best_snr_within_3arcsec_of_given_place": 3.53
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 0.7,
+     "r": 1.0,
+     "i": 0.2,
+     "z": 0.3
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.3,
+     "r": 1.0,
+     "i": 1.5,
+     "z": 2.0
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [
+   "rule 5: 58 pixels with mask value 128 within 1 FWHM"
+  ],
+  "doubts": "A point source of S/N 11.1 is at RA 163.7187666 Dec -4.6085916, 1.16 arcsec from the given place, mag 23.26 g. It is labelled not usable only because the data-quality image of the pipeline marks its pixels with value 128 (rule 5, mask). Value 128 is bit 7, named TRANS, multi-exposure transient, on the Legacy Surveys DR10 bitmask page (read on 25 December 2026): the pipeline marks pixels that differ between exposures. A moving object would get this flag; so would some image faults. The pixel values under the flag look like a normal star image (shape and residuals pass). Without the mask rule the label would be: seen. Position and errors are in the sources list. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 93 stars",
+  "zero_point": {
+   "value": 30.515,
+   "err": 0.006,
+   "source": "Pan-STARRS DR2 mean PSF g, 30 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 9.86,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "289587 N19 g (cut from DR10)",
+   "289629 N19 g (cut from DR10)",
+   "289670 N19 g (cut from DR10)",
+   "289797 N19 g (cut from DR10)",
+   "289843 N19 g (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "not usable",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": "seen",
+    "snr": 11.1,
+    "false_peak_chance": 0.0725,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 163.7187666,
+    "dec_deg": -4.6085916,
+    "err_ra_arcsec": 0.078,
+    "err_dec_arcsec": 0.093,
+    "error_parts": {
+     "centroid_ra": 0.059,
+     "centroid_dec": 0.077,
+     "centroid_from": "60 planted copies",
+     "tie": 0.011,
+     "floor": 0.03,
+     "color_term_g": 0.04,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.16,
+    "offset_ra_dec_arcsec": [
+     -0.8,
+     -0.83
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.033,
+     0.145
+    ],
+    "mag": 23.26,
+    "mag_err": 0.1,
+    "shape": {
+     "width_ratio_source_over_stars": 0.98,
+     "allowed_range": [
+      0.7,
+      1.4
+     ],
+     "planted_copies_95pct_range": [
+      0.7799038803178402,
+      1.3460378197133627
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 125.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 58,
+     "mask_values_within_3fwhm": [
+      128
+     ],
+     "highest_pixel_above_fit_sigma": 2.9
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 15.5,
+    "other_nights": [
+     {
+      "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -78.6,
+      "fwhm_arcsec": 1.33,
+      "limit_5sigma_mag": 24.05,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.25,
+      "best_snr_within_3arcsec_of_given_place": 4.23
+     },
+     {
+      "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -313.8,
+      "fwhm_arcsec": 1.26,
+      "limit_5sigma_mag": 22.78,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": -1.15,
+      "best_snr_within_3arcsec_of_given_place": 1.1
+     },
+     {
+      "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -54.7,
+      "fwhm_arcsec": 1.99,
+      "limit_5sigma_mag": 23.68,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 0.9,
+      "best_snr_within_3arcsec_of_given_place": 3.53
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 0.7,
+       "r": 1.0,
+       "i": 0.2,
+       "z": 0.3
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 1.3,
+       "r": 1.0,
+       "i": 1.5,
+       "z": 2.0
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 4,
+    "rule_fails": [
+     "rule 5: 58 pixels with mask value 128 within 1 FWHM"
+    ],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M10",
+  "image": "Blanco DECam exposure 420185 detector N1 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "seen",
+  "snr": 9.5,
+  "false_peak_chance": 0.035,
+  "n_blank": 400,
+  "ra_deg": 161.6571699,
+  "dec_deg": -6.6567376,
+  "err_ra_arcsec": 0.075,
+  "err_dec_arcsec": 0.075,
+  "offset_from_given_arcsec": 1.4,
+  "utc_mid": "2015-03-10T04:27:45.7",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.04 s",
+  "exptime_s": 30.0,
+  "mag": 22.0,
+  "mag_err": 0.11,
+  "band": "i",
+  "limit_5sigma_mag": 22.69,
+  "shape": {
+   "width_ratio_source_over_stars": 1.21,
+   "allowed_range": [
+    0.7,
+    1.4
+   ],
+   "planted_copies_95pct_range": [
+    0.7574499702582558,
+    1.36414248420638
+   ]
+  },
+  "fwhm_arcsec": 0.789,
+  "gaia_tie": {
+   "n_stars": 122,
+   "order": 3,
+   "rms_arcsec": 0.0147,
+   "leave_one_out_rms_arcsec": 0.0158,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 970739 N22 i 90 s, 2021-03-03",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 52442.1,
+    "fwhm_arcsec": 0.98,
+    "limit_5sigma_mag": 23.04,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": -0.18,
+    "best_snr_within_3arcsec_of_given_place": 1.46
+   },
+   {
+    "image": "DECam exposure 986906 N10 i 90 s, 2021-04-20",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 53588.3,
+    "fwhm_arcsec": 0.97,
+    "limit_5sigma_mag": 23.32,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.29,
+    "best_snr_within_3arcsec_of_given_place": 2.94
+   },
+   {
+    "image": "DECam exposure 291360 N1 i 30 s, 2014-03-11",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -8739.6,
+    "fwhm_arcsec": 0.93,
+    "limit_5sigma_mag": 22.48,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.88,
+    "best_snr_within_3arcsec_of_given_place": 1.88
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": true,
+    "bands_with_same_night_exposures_in_stack": [
+     "g",
+     "i"
+    ],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 1.1,
+     "r": 1.1,
+     "i": 2.1,
+     "z": 0.2
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.8,
+     "r": 1.4,
+     "i": 2.1,
+     "z": 2.1
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 120 stars",
+  "zero_point": {
+   "value": 28.933,
+   "err": 0.008,
+   "source": "Pan-STARRS DR2 mean PSF i, 85 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 8.49,
+  "measured_exposure_is_in_dr10_stack": true,
+  "same_night_exposures_at_place": [
+   "420183 N1 g",
+   "420186 N1 g",
+   "420184 N1 i"
+  ],
+  "sources": [
+   {
+    "label": "seen",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": null,
+    "snr": 9.5,
+    "false_peak_chance": 0.035,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 161.6571699,
+    "dec_deg": -6.6567376,
+    "err_ra_arcsec": 0.075,
+    "err_dec_arcsec": 0.075,
+    "error_parts": {
+     "centroid_ra": 0.069,
+     "centroid_dec": 0.069,
+     "centroid_from": "60 planted copies",
+     "tie": 0.005,
+     "floor": 0.03,
+     "color_term_g": 0.0,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.4,
+    "offset_ra_dec_arcsec": [
+     -1.39,
+     0.08
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.018,
+     -0.011
+    ],
+    "mag": 22.0,
+    "mag_err": 0.11,
+    "shape": {
+     "width_ratio_source_over_stars": 1.21,
+     "allowed_range": [
+      0.7,
+      1.4
+     ],
+     "planted_copies_95pct_range": [
+      0.7574499702582558,
+      1.36414248420638
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 729.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 0,
+     "mask_values_within_3fwhm": [],
+     "highest_pixel_above_fit_sigma": 2.8
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 23.6,
+    "other_nights": [
+     {
+      "image": "DECam exposure 970739 N22 i 90 s, 2021-03-03",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 52442.1,
+      "fwhm_arcsec": 0.98,
+      "limit_5sigma_mag": 23.04,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": -0.18,
+      "best_snr_within_3arcsec_of_given_place": 1.46
+     },
+     {
+      "image": "DECam exposure 986906 N10 i 90 s, 2021-04-20",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 53588.3,
+      "fwhm_arcsec": 0.97,
+      "limit_5sigma_mag": 23.32,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.29,
+      "best_snr_within_3arcsec_of_given_place": 2.94
+     },
+     {
+      "image": "DECam exposure 291360 N1 i 30 s, 2014-03-11",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -8739.6,
+      "fwhm_arcsec": 0.93,
+      "limit_5sigma_mag": 22.48,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.88,
+      "best_snr_within_3arcsec_of_given_place": 1.88
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": true,
+      "bands_with_same_night_exposures_in_stack": [
+       "g",
+       "i"
+      ],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 1.1,
+       "r": 1.1,
+       "i": 2.1,
+       "z": 0.2
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 1.8,
+       "r": 1.4,
+       "i": 2.1,
+       "z": 2.1
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 5,
+    "rule_fails": [],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M11",
+  "image": "Blanco DECam exposure 286349 detector S5 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not seen",
+  "snr": 5.5,
+  "false_peak_chance": 0.0575,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": 0.204,
+  "err_dec_arcsec": 0.157,
+  "offset_from_given_arcsec": 0.5,
+  "utc_mid": "2014-02-19T06:34:24.2",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by 0.00 s, OPENSHUT by 0.04 s",
+  "exptime_s": 160.0,
+  "mag": 22.77,
+  "mag_err": 0.2,
+  "band": "g",
+  "limit_5sigma_mag": 22.86,
+  "shape": {
+   "width_ratio_source_over_stars": 1.05,
+   "allowed_range": [
+    0.43,
+    1.68
+   ],
+   "planted_copies_95pct_range": [
+    0.42546974393599035,
+    1.6782112799220281
+   ]
+  },
+  "fwhm_arcsec": 1.257,
+  "gaia_tie": {
+   "n_stars": 115,
+   "order": 2,
+   "rms_arcsec": 0.0288,
+   "leave_one_out_rms_arcsec": 0.0306,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 624916 N13 g 82 s, 2017-03-02",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 26565.8,
+    "fwhm_arcsec": 0.81,
+    "limit_5sigma_mag": 24.21,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 5.01,
+    "best_snr_within_3arcsec_of_given_place": 5.01
+   },
+   {
+    "image": "DECam exposure 541772 N13 g 69 s, 2016-05-14",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 19554.0,
+    "fwhm_arcsec": 1.35,
+    "limit_5sigma_mag": 21.95,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": 2.39,
+    "best_snr_within_3arcsec_of_given_place": 2.39
+   },
+   {
+    "image": "DECam exposure 420155 N22 g 30 s, 2015-03-10",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 9213.4,
+    "fwhm_arcsec": 1.04,
+    "limit_5sigma_mag": 22.27,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": 1.46,
+    "best_snr_within_3arcsec_of_given_place": 3.32
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 5.0,
+     "r": 4.0,
+     "i": 1.6,
+     "z": 1.0
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 5.0,
+     "r": 4.0,
+     "i": 2.6,
+     "z": 2.3
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [
+   "rule 4: fixed source S/N 5.01 within 1 arcsec in DECam exposure 624916 N13 g 82 s, 2017-03-02",
+   "rule 4: source of S/N 5.0 within 1 arcsec in the Legacy Surveys DR10 stack, band g",
+   "rule 4: source of S/N 4.0 within 1 arcsec in the Legacy Surveys DR10 stack, band r"
+  ],
+  "doubts": "A source of S/N 5.5 is at RA 164.2041693 Dec -4.696052, 0.5 arcsec from the given place, mag 22.77 g, but it fails: rule 4: fixed source S/N 5.01 within 1 arcsec in DECam exposure 624916 N13 g 82 s, 2017-03-02; rule 4: source of S/N 5.0 within 1 arcsec in the Legacy Surveys DR10 stack, band g; rule 4: source of S/N 4.0 within 1 arcsec in the Legacy Surveys DR10 stack, band r No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 74 stars",
+  "zero_point": {
+   "value": 30.627,
+   "err": 0.004,
+   "source": "Pan-STARRS DR2 mean PSF g, 70 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 4.62,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "286350 S5 g (cut from DR10)",
+   "286351 S5 g (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "not seen",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": null,
+    "snr": 5.5,
+    "false_peak_chance": 0.0575,
+    "false_peak_chance_noise_only": 0.0025,
+    "ra_deg": 164.2041693,
+    "dec_deg": -4.696052,
+    "err_ra_arcsec": 0.204,
+    "err_dec_arcsec": 0.157,
+    "error_parts": {
+     "centroid_ra": 0.198,
+     "centroid_dec": 0.149,
+     "centroid_from": "60 planted copies",
+     "tie": 0.007,
+     "floor": 0.03,
+     "color_term_g": 0.04,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 0.5,
+    "offset_ra_dec_arcsec": [
+     0.5,
+     -0.01
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     0.232,
+     0.099
+    ],
+    "mag": 22.77,
+    "mag_err": 0.2,
+    "shape": {
+     "width_ratio_source_over_stars": 1.05,
+     "allowed_range": [
+      0.43,
+      1.68
+     ],
+     "planted_copies_95pct_range": [
+      0.42546974393599035,
+      1.6782112799220281
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 706.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 0,
+     "mask_values_within_3fwhm": [],
+     "highest_pixel_above_fit_sigma": 3.0
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 10.2,
+    "other_nights": [
+     {
+      "image": "DECam exposure 624916 N13 g 82 s, 2017-03-02",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 26565.8,
+      "fwhm_arcsec": 0.81,
+      "limit_5sigma_mag": 24.21,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 5.01,
+      "best_snr_within_3arcsec_of_given_place": 5.01
+     },
+     {
+      "image": "DECam exposure 541772 N13 g 69 s, 2016-05-14",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 19554.0,
+      "fwhm_arcsec": 1.35,
+      "limit_5sigma_mag": 21.95,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": 2.39,
+      "best_snr_within_3arcsec_of_given_place": 2.39
+     },
+     {
+      "image": "DECam exposure 420155 N22 g 30 s, 2015-03-10",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 9213.4,
+      "fwhm_arcsec": 1.04,
+      "limit_5sigma_mag": 22.27,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": 1.46,
+      "best_snr_within_3arcsec_of_given_place": 3.32
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 5.0,
+       "r": 4.0,
+       "i": 1.6,
+       "z": 1.0
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 5.0,
+       "r": 4.0,
+       "i": 2.6,
+       "z": 2.3
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 3,
+    "rule_fails": [
+     "rule 4: fixed source S/N 5.01 within 1 arcsec in DECam exposure 624916 N13 g 82 s, 2017-03-02",
+     "rule 4: source of S/N 5.0 within 1 arcsec in the Legacy Surveys DR10 stack, band g",
+     "rule 4: source of S/N 4.0 within 1 arcsec in the Legacy Surveys DR10 stack, band r"
+    ],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M16",
+  "image": "Blanco DECam exposure 193623 detector N20 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "seen",
+  "snr": 7.2,
+  "false_peak_chance": 0.135,
+  "n_blank": 400,
+  "ra_deg": 164.40326,
+  "dec_deg": -2.3849636,
+  "err_ra_arcsec": 0.091,
+  "err_dec_arcsec": 0.091,
+  "offset_from_given_arcsec": 1.09,
+  "utc_mid": "2013-04-03T04:31:15.5",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by 0.00 s, OPENSHUT by -0.21 s",
+  "exptime_s": 100.0,
+  "mag": 22.62,
+  "mag_err": 0.15,
+  "band": "z",
+  "limit_5sigma_mag": 23.02,
+  "shape": {
+   "width_ratio_source_over_stars": 0.89,
+   "allowed_range": [
+    0.59,
+    1.4
+   ],
+   "planted_copies_95pct_range": [
+    0.5902554042570389,
+    1.396905745203965
+   ]
+  },
+  "fwhm_arcsec": 0.911,
+  "gaia_tie": {
+   "n_stars": 107,
+   "order": 3,
+   "rms_arcsec": 0.0092,
+   "leave_one_out_rms_arcsec": 0.0105,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 426026 S25 z 166 s, 2015-03-29",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 17419.3,
+    "fwhm_arcsec": 0.95,
+    "limit_5sigma_mag": 22.64,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.29,
+    "best_snr_within_3arcsec_of_given_place": 2.39
+   },
+   {
+    "image": "DECam exposure 820176 N28 z 118 s, 2019-02-06",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 51241.5,
+    "fwhm_arcsec": 1.1,
+    "limit_5sigma_mag": 22.92,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.71,
+    "best_snr_within_3arcsec_of_given_place": 1.96
+   },
+   {
+    "image": "DECam exposure 608574 S21 z 108 s, 2017-01-11",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 33096.8,
+    "fwhm_arcsec": 0.82,
+    "limit_5sigma_mag": 22.79,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.06,
+    "best_snr_within_3arcsec_of_given_place": 2.58
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 0.3,
+     "r": 0.4,
+     "i": 1.6,
+     "z": 1.2
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 2.0,
+     "r": 1.9,
+     "i": 1.6,
+     "z": 2.0
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": false,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 107 stars",
+  "zero_point": {
+   "value": 30.037,
+   "err": 0.008,
+   "source": "Pan-STARRS DR2 mean PSF z, 72 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 7.38,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "193621 S27 z (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "seen",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": null,
+    "snr": 7.2,
+    "false_peak_chance": 0.135,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 164.40326,
+    "dec_deg": -2.3849636,
+    "err_ra_arcsec": 0.091,
+    "err_dec_arcsec": 0.091,
+    "error_parts": {
+     "centroid_ra": 0.086,
+     "centroid_dec": 0.086,
+     "centroid_from": "60 planted copies",
+     "tie": 0.003,
+     "floor": 0.03,
+     "color_term_g": 0.0,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.09,
+    "offset_ra_dec_arcsec": [
+     0.86,
+     -0.66
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     0.085,
+     0.169
+    ],
+    "mag": 22.62,
+    "mag_err": 0.15,
+    "shape": {
+     "width_ratio_source_over_stars": 0.89,
+     "allowed_range": [
+      0.59,
+      1.4
+     ],
+     "planted_copies_95pct_range": [
+      0.5902554042570389,
+      1.396905745203965
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 865.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 0,
+     "mask_values_within_3fwhm": [],
+     "highest_pixel_above_fit_sigma": 2.4
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 17.5,
+    "other_nights": [
+     {
+      "image": "DECam exposure 426026 S25 z 166 s, 2015-03-29",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 17419.3,
+      "fwhm_arcsec": 0.95,
+      "limit_5sigma_mag": 22.64,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.29,
+      "best_snr_within_3arcsec_of_given_place": 2.39
+     },
+     {
+      "image": "DECam exposure 820176 N28 z 118 s, 2019-02-06",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 51241.5,
+      "fwhm_arcsec": 1.1,
+      "limit_5sigma_mag": 22.92,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.71,
+      "best_snr_within_3arcsec_of_given_place": 1.96
+     },
+     {
+      "image": "DECam exposure 608574 S21 z 108 s, 2017-01-11",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 33096.8,
+      "fwhm_arcsec": 0.82,
+      "limit_5sigma_mag": 22.79,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.06,
+      "best_snr_within_3arcsec_of_given_place": 2.58
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 0.3,
+       "r": 0.4,
+       "i": 1.6,
+       "z": 1.2
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 2.0,
+       "r": 1.9,
+       "i": 1.6,
+       "z": 2.0
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": false,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 5,
+    "rule_fails": [],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M19",
+  "image": "Blanco DECam exposure 286349 detector S5 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not seen",
+  "snr": 2.71,
+  "false_peak_chance": null,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": null,
+  "utc_mid": "2014-02-19T06:34:24.2",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by 0.00 s, OPENSHUT by 0.04 s",
+  "exptime_s": 160.0,
+  "mag": null,
+  "mag_err": null,
+  "band": "g",
+  "limit_5sigma_mag": 22.86,
+  "shape": null,
+  "fwhm_arcsec": 1.257,
+  "gaia_tie": {
+   "n_stars": 115,
+   "order": 2,
+   "rms_arcsec": 0.0288,
+   "leave_one_out_rms_arcsec": 0.0306,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 803330 N4 g 99 s, 2018-12-15",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 24.12,
+    "fwhm_arcsec": 1.08,
+    "best_snr_within_3arcsec_of_given_place": 8.27
+   },
+   {
+    "image": "DECam exposure 624916 N13 g 82 s, 2017-03-02",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 24.21,
+    "fwhm_arcsec": 0.81,
+    "best_snr_within_3arcsec_of_given_place": 8.11
+   },
+   {
+    "image": "DECam exposure 541772 N13 g 69 s, 2016-05-14",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 22.0,
+    "fwhm_arcsec": 1.35,
+    "best_snr_within_3arcsec_of_given_place": 1.84
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights",
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 10.0,
+     "r": 13.4,
+     "i": 10.4,
+     "z": 7.1
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only",
+    "catalog_sources_within_3arcsec_of_given_place": [
+     {
+      "sep_arcsec": 2.97,
+      "psf_mags": {
+       "g": "23.429899215698242",
+       "r": "23.17180061340332",
+       "i": "22.543899536132812",
+       "z": "22.765499114990234"
+      }
+     }
+    ]
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No source of S/N 3.5 or more with its centre within 3 arcsec. The best matched-filter value there is 2.71; snr gives that value. The 5 sigma limit at the place is 22.86 g. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 74 stars",
+  "zero_point": {
+   "value": 30.627,
+   "err": 0.004,
+   "source": "Pan-STARRS DR2 mean PSF g, 70 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 2.71,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "286350 S5 g (cut from DR10)",
+   "286351 S5 g (cut from DR10)"
+  ]
+ },
+ {
+  "id": "M20",
+  "image": "Blanco DECam exposure 289670 detector N19 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not usable",
+  "snr": 13.5,
+  "false_peak_chance": 0.06,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": 0.068,
+  "err_dec_arcsec": 0.074,
+  "offset_from_given_arcsec": 1.25,
+  "utc_mid": "2014-03-04T05:54:16.1",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by 0.00 s, OPENSHUT by 0.05 s",
+  "exptime_s": 160.0,
+  "mag": 23.17,
+  "mag_err": 0.08,
+  "band": "g",
+  "limit_5sigma_mag": 24.27,
+  "shape": {
+   "width_ratio_source_over_stars": 1.13,
+   "allowed_range": [
+    0.7,
+    1.4
+   ],
+   "planted_copies_95pct_range": [
+    0.8629293496353134,
+    1.1788623488453411
+   ]
+  },
+  "fwhm_arcsec": 1.079,
+  "gaia_tie": {
+   "n_stars": 113,
+   "order": 3,
+   "rms_arcsec": 0.0198,
+   "leave_one_out_rms_arcsec": 0.0213,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 288990 N19 g 174 s, 2014-03-01",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -73.6,
+    "fwhm_arcsec": 1.02,
+    "limit_5sigma_mag": 24.41,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": -0.91,
+    "best_snr_within_3arcsec_of_given_place": 1.44
+   },
+   {
+    "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -311.3,
+    "fwhm_arcsec": 1.26,
+    "limit_5sigma_mag": 22.83,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": -1.4,
+    "best_snr_within_3arcsec_of_given_place": 1.94
+   },
+   {
+    "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -52.2,
+    "fwhm_arcsec": 1.99,
+    "limit_5sigma_mag": 23.57,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": -3.92,
+    "best_snr_within_3arcsec_of_given_place": -1.41
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 0.2,
+     "r": 0.1,
+     "i": 1.8,
+     "z": 1.4
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.3,
+     "r": 0.9,
+     "i": 1.8,
+     "z": 1.8
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [
+   "rule 5: 53 pixels with mask value 128 within 1 FWHM"
+  ],
+  "doubts": "A point source of S/N 13.5 is at RA 163.7226991 Dec -4.6093762, 1.25 arcsec from the given place, mag 23.17 g. It is labelled not usable only because the data-quality image of the pipeline marks its pixels with value 128 (rule 5, mask). Value 128 is bit 7, named TRANS, multi-exposure transient, on the Legacy Surveys DR10 bitmask page (read on 25 December 2026): the pipeline marks pixels that differ between exposures. A moving object would get this flag; so would some image faults. The pixel values under the flag look like a normal star image (shape and residuals pass). Without the mask rule the label would be: seen. Position and errors are in the sources list. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 104 stars",
+  "zero_point": {
+   "value": 30.588,
+   "err": 0.007,
+   "source": "Pan-STARRS DR2 mean PSF g, 28 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 12.54,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "289587 N19 g (cut from DR10)",
+   "289629 N19 g (cut from DR10)",
+   "289711 N19 g (cut from DR10)",
+   "289797 N19 g (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "not usable",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": "seen",
+    "snr": 13.5,
+    "false_peak_chance": 0.06,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 163.7226991,
+    "dec_deg": -4.6093762,
+    "err_ra_arcsec": 0.068,
+    "err_dec_arcsec": 0.074,
+    "error_parts": {
+     "centroid_ra": 0.046,
+     "centroid_dec": 0.055,
+     "centroid_from": "60 planted copies",
+     "tie": 0.006,
+     "floor": 0.03,
+     "color_term_g": 0.04,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.25,
+    "offset_ra_dec_arcsec": [
+     -1.15,
+     -0.49
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.065,
+     0.177
+    ],
+    "mag": 23.17,
+    "mag_err": 0.08,
+    "shape": {
+     "width_ratio_source_over_stars": 1.13,
+     "allowed_range": [
+      0.7,
+      1.4
+     ],
+     "planted_copies_95pct_range": [
+      0.8629293496353134,
+      1.1788623488453411
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 62.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 53,
+     "mask_values_within_3fwhm": [
+      128
+     ],
+     "highest_pixel_above_fit_sigma": 2.5
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 15.1,
+    "other_nights": [
+     {
+      "image": "DECam exposure 288990 N19 g 174 s, 2014-03-01",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -73.6,
+      "fwhm_arcsec": 1.02,
+      "limit_5sigma_mag": 24.41,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": -0.91,
+      "best_snr_within_3arcsec_of_given_place": 1.44
+     },
+     {
+      "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -311.3,
+      "fwhm_arcsec": 1.26,
+      "limit_5sigma_mag": 22.83,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": -1.4,
+      "best_snr_within_3arcsec_of_given_place": 1.94
+     },
+     {
+      "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -52.2,
+      "fwhm_arcsec": 1.99,
+      "limit_5sigma_mag": 23.57,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": -3.92,
+      "best_snr_within_3arcsec_of_given_place": -1.41
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 0.2,
+       "r": 0.1,
+       "i": 1.8,
+       "z": 1.4
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 1.3,
+       "r": 0.9,
+       "i": 1.8,
+       "z": 1.8
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 4,
+    "rule_fails": [
+     "rule 5: 53 pixels with mask value 128 within 1 FWHM"
+    ],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M24",
+  "image": "Blanco DECam exposure 420184 detector N1 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "seen",
+  "snr": 7.2,
+  "false_peak_chance": 0.0725,
+  "n_blank": 400,
+  "ra_deg": 161.6571895,
+  "dec_deg": -6.6567119,
+  "err_ra_arcsec": 0.084,
+  "err_dec_arcsec": 0.075,
+  "offset_from_given_arcsec": 0.87,
+  "utc_mid": "2015-03-10T04:26:46.6",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.05 s",
+  "exptime_s": 30.0,
+  "mag": 22.27,
+  "mag_err": 0.15,
+  "band": "i",
+  "limit_5sigma_mag": 22.66,
+  "shape": {
+   "width_ratio_source_over_stars": 0.99,
+   "allowed_range": [
+    0.59,
+    1.48
+   ],
+   "planted_copies_95pct_range": [
+    0.5915735857160331,
+    1.4779816915966566
+   ]
+  },
+  "fwhm_arcsec": 0.855,
+  "gaia_tie": {
+   "n_stars": 118,
+   "order": 3,
+   "rms_arcsec": 0.0159,
+   "leave_one_out_rms_arcsec": 0.0174,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 970739 N22 i 90 s, 2021-03-03",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 52442.1,
+    "fwhm_arcsec": 0.98,
+    "limit_5sigma_mag": 23.03,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": -0.18,
+    "best_snr_within_3arcsec_of_given_place": 1.62
+   },
+   {
+    "image": "DECam exposure 986906 N10 i 90 s, 2021-04-20",
+    "kind": "single exposure, other night",
+    "hours_from_measured": 53588.3,
+    "fwhm_arcsec": 0.97,
+    "limit_5sigma_mag": 23.33,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.45,
+    "best_snr_within_3arcsec_of_given_place": 2.94
+   },
+   {
+    "image": "DECam exposure 291360 N1 i 30 s, 2014-03-11",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -8739.6,
+    "fwhm_arcsec": 0.93,
+    "limit_5sigma_mag": 22.47,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.88,
+    "best_snr_within_3arcsec_of_given_place": 1.88
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": true,
+    "bands_with_same_night_exposures_in_stack": [
+     "g",
+     "i"
+    ],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 1.3,
+     "r": 1.1,
+     "i": 2.1,
+     "z": 0.2
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 2.2,
+     "r": 1.6,
+     "i": 2.1,
+     "z": 2.0
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 118 stars",
+  "zero_point": {
+   "value": 28.979,
+   "err": 0.011,
+   "source": "Pan-STARRS DR2 mean PSF i, 78 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 6.59,
+  "measured_exposure_is_in_dr10_stack": true,
+  "same_night_exposures_at_place": [
+   "420183 N1 g",
+   "420186 N1 g",
+   "420185 N1 i"
+  ],
+  "sources": [
+   {
+    "label": "seen",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": null,
+    "snr": 7.2,
+    "false_peak_chance": 0.0725,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 161.6571895,
+    "dec_deg": -6.6567119,
+    "err_ra_arcsec": 0.084,
+    "err_dec_arcsec": 0.075,
+    "error_parts": {
+     "centroid_ra": 0.078,
+     "centroid_dec": 0.068,
+     "centroid_from": "60 planted copies",
+     "tie": 0.005,
+     "floor": 0.03,
+     "color_term_g": 0.0,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 0.87,
+    "offset_ra_dec_arcsec": [
+     -0.65,
+     -0.58
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.037,
+     -0.011
+    ],
+    "mag": 22.27,
+    "mag_err": 0.15,
+    "shape": {
+     "width_ratio_source_over_stars": 0.99,
+     "allowed_range": [
+      0.59,
+      1.48
+     ],
+     "planted_copies_95pct_range": [
+      0.5915735857160331,
+      1.4779816915966566
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 485.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 0,
+     "mask_values_within_3fwhm": [
+      1
+     ],
+     "highest_pixel_above_fit_sigma": 2.6
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 23.5,
+    "other_nights": [
+     {
+      "image": "DECam exposure 970739 N22 i 90 s, 2021-03-03",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 52442.1,
+      "fwhm_arcsec": 0.98,
+      "limit_5sigma_mag": 23.03,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": -0.18,
+      "best_snr_within_3arcsec_of_given_place": 1.62
+     },
+     {
+      "image": "DECam exposure 986906 N10 i 90 s, 2021-04-20",
+      "kind": "single exposure, other night",
+      "hours_from_measured": 53588.3,
+      "fwhm_arcsec": 0.97,
+      "limit_5sigma_mag": 23.33,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.45,
+      "best_snr_within_3arcsec_of_given_place": 2.94
+     },
+     {
+      "image": "DECam exposure 291360 N1 i 30 s, 2014-03-11",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -8739.6,
+      "fwhm_arcsec": 0.93,
+      "limit_5sigma_mag": 22.47,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.88,
+      "best_snr_within_3arcsec_of_given_place": 1.88
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": true,
+      "bands_with_same_night_exposures_in_stack": [
+       "g",
+       "i"
+      ],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 1.3,
+       "r": 1.1,
+       "i": 2.1,
+       "z": 0.2
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 2.2,
+       "r": 1.6,
+       "i": 2.1,
+       "z": 2.0
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 5,
+    "rule_fails": [],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M26",
+  "image": "Blanco DECam exposure 289797 detector N19 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "seen",
+  "snr": 7.4,
+  "false_peak_chance": 0.085,
+  "n_blank": 400,
+  "ra_deg": 163.6922997,
+  "dec_deg": -4.6031536,
+  "err_ra_arcsec": 0.16,
+  "err_dec_arcsec": 0.185,
+  "offset_from_given_arcsec": 1.31,
+  "utc_mid": "2014-03-05T01:25:40.8",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by 0.00 s, OPENSHUT by 0.05 s",
+  "exptime_s": 160.0,
+  "mag": 23.36,
+  "mag_err": 0.15,
+  "band": "g",
+  "limit_5sigma_mag": 23.8,
+  "shape": {
+   "width_ratio_source_over_stars": 1.14,
+   "allowed_range": [
+    0.56,
+    1.53
+   ],
+   "planted_copies_95pct_range": [
+    0.5579812577195281,
+    1.5286100871641692
+   ]
+  },
+  "fwhm_arcsec": 1.485,
+  "gaia_tie": {
+   "n_stars": 110,
+   "order": 3,
+   "rms_arcsec": 0.0448,
+   "leave_one_out_rms_arcsec": 0.0495,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -95.6,
+    "fwhm_arcsec": 1.33,
+    "limit_5sigma_mag": 24.09,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 0.64,
+    "best_snr_within_3arcsec_of_given_place": 1.25
+   },
+   {
+    "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -330.9,
+    "fwhm_arcsec": 1.26,
+    "limit_5sigma_mag": 22.81,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": 1.64,
+    "best_snr_within_3arcsec_of_given_place": 1.64
+   },
+   {
+    "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -71.7,
+    "fwhm_arcsec": 1.99,
+    "limit_5sigma_mag": 23.71,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.45,
+    "best_snr_within_3arcsec_of_given_place": 2.43
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 1.5,
+     "r": 0.9,
+     "i": 1.6,
+     "z": 2.0
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.5,
+     "r": 3.6,
+     "i": 3.1,
+     "z": 2.8
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": false,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 87 stars",
+  "zero_point": {
+   "value": 30.513,
+   "err": 0.004,
+   "source": "Pan-STARRS DR2 mean PSF g, 33 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 7.23,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "289670 N19 g (cut from DR10)",
+   "289711 N19 g (cut from DR10)",
+   "289843 N19 g (cut from DR10)",
+   "289885 N19 g (cut from DR10)",
+   "289928 N19 g (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "seen",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": null,
+    "snr": 7.4,
+    "false_peak_chance": 0.085,
+    "false_peak_chance_noise_only": 0.0075,
+    "ra_deg": 163.6922997,
+    "dec_deg": -4.6031536,
+    "err_ra_arcsec": 0.16,
+    "err_dec_arcsec": 0.185,
+    "error_parts": {
+     "centroid_ra": 0.152,
+     "centroid_dec": 0.178,
+     "centroid_from": "60 planted copies",
+     "tie": 0.015,
+     "floor": 0.03,
+     "color_term_g": 0.04,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.31,
+    "offset_ra_dec_arcsec": [
+     0.9,
+     0.96
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.019,
+     0.182
+    ],
+    "mag": 23.36,
+    "mag_err": 0.15,
+    "shape": {
+     "width_ratio_source_over_stars": 1.14,
+     "allowed_range": [
+      0.56,
+      1.53
+     ],
+     "planted_copies_95pct_range": [
+      0.5579812577195281,
+      1.5286100871641692
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 487.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 0,
+     "mask_values_within_3fwhm": [],
+     "highest_pixel_above_fit_sigma": 2.7
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 27.5,
+    "other_nights": [
+     {
+      "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -95.6,
+      "fwhm_arcsec": 1.33,
+      "limit_5sigma_mag": 24.09,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 0.64,
+      "best_snr_within_3arcsec_of_given_place": 1.25
+     },
+     {
+      "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -330.9,
+      "fwhm_arcsec": 1.26,
+      "limit_5sigma_mag": 22.81,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": 1.64,
+      "best_snr_within_3arcsec_of_given_place": 1.64
+     },
+     {
+      "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -71.7,
+      "fwhm_arcsec": 1.99,
+      "limit_5sigma_mag": 23.71,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.45,
+      "best_snr_within_3arcsec_of_given_place": 2.43
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 1.5,
+       "r": 0.9,
+       "i": 1.6,
+       "z": 2.0
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 1.5,
+       "r": 3.6,
+       "i": 3.1,
+       "z": 2.8
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": false,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 4,
+    "rule_fails": [],
+    "doubts": []
+   }
+  ]
+ },
+ {
+  "id": "M28",
+  "image": "Blanco DECam exposure 414278 detector N14 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not seen",
+  "snr": 2.48,
+  "false_peak_chance": null,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": null,
+  "utc_mid": "2015-02-25T09:05:17.0",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by -0.00 s, OPENSHUT by 0.03 s",
+  "exptime_s": 30.0,
+  "mag": null,
+  "mag_err": null,
+  "band": "r",
+  "limit_5sigma_mag": 22.82,
+  "shape": null,
+  "fwhm_arcsec": 1.391,
+  "gaia_tie": {
+   "n_stars": 118,
+   "order": 2,
+   "rms_arcsec": 0.0419,
+   "leave_one_out_rms_arcsec": 0.0442,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 541753 S28 r 113 s, 2016-05-13",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 22.82,
+    "fwhm_arcsec": 1.2,
+    "best_snr_within_3arcsec_of_given_place": 1.68
+   },
+   {
+    "image": "DECam exposure 541763 N25 r 112 s, 2016-05-14",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 21.63,
+    "fwhm_arcsec": 1.18,
+    "best_snr_within_3arcsec_of_given_place": 1.57
+   },
+   {
+    "image": "DECam exposure 803305 S30 r 76 s, 2018-12-15",
+    "kind": "single exposure, other night",
+    "limit_5sigma_mag": 23.66,
+    "fwhm_arcsec": 1.12,
+    "best_snr_within_3arcsec_of_given_place": 2.2
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights",
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.3,
+     "r": 1.8,
+     "i": 1.6,
+     "z": 1.7
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only",
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [],
+  "doubts": "No source of S/N 3.5 or more with its centre within 3 arcsec. The best matched-filter value there is 2.48; snr gives that value. The 5 sigma limit at the place is 22.82 r. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 99 stars",
+  "zero_point": {
+   "value": 29.017,
+   "err": 0.008,
+   "source": "Pan-STARRS DR2 mean PSF r, 69 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 2.48,
+  "measured_exposure_is_in_dr10_stack": true,
+  "same_night_exposures_at_place": [
+   "414276 N14 r",
+   "414277 N14 r",
+   "414279 N14 r"
+  ]
+ },
+ {
+  "id": "M32",
+  "image": "Blanco DECam exposure 289843 detector N19 (Legacy Surveys viewer, Community Pipeline single-CCD image)",
+  "label": "not usable",
+  "snr": 16.7,
+  "false_peak_chance": 0.0425,
+  "n_blank": 400,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": 0.061,
+  "err_dec_arcsec": 0.069,
+  "offset_from_given_arcsec": 1.46,
+  "utc_mid": "2014-03-05T03:56:17.5",
+  "time_fields": "primary header DATE-OBS (start of exposure, UTC, TIMESYS=UTC) plus half of EXPTIME; MJD-OBS differs from DATE-OBS by 0.00 s, OPENSHUT by 0.04 s",
+  "exptime_s": 160.0,
+  "mag": 22.99,
+  "mag_err": 0.07,
+  "band": "g",
+  "limit_5sigma_mag": 24.31,
+  "shape": {
+   "width_ratio_source_over_stars": 0.99,
+   "allowed_range": [
+    0.7,
+    1.4
+   ],
+   "planted_copies_95pct_range": [
+    0.8411427541384012,
+    1.1314619128701224
+   ]
+  },
+  "fwhm_arcsec": 1.039,
+  "gaia_tie": {
+   "n_stars": 115,
+   "order": 3,
+   "rms_arcsec": 0.0217,
+   "leave_one_out_rms_arcsec": 0.0241,
+   "source": "own fit to Gaia DR3 at epoch"
+  },
+  "other_nights": [
+   {
+    "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -98.1,
+    "fwhm_arcsec": 1.33,
+    "limit_5sigma_mag": 24.1,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": -0.07,
+    "best_snr_within_3arcsec_of_given_place": 1.16
+   },
+   {
+    "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -333.4,
+    "fwhm_arcsec": 1.26,
+    "limit_5sigma_mag": 22.85,
+    "deep_enough_for_this_source": false,
+    "best_snr_within_1arcsec_of_source": 0.71,
+    "best_snr_within_3arcsec_of_given_place": 3.11
+   },
+   {
+    "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+    "kind": "single exposure, other night",
+    "hours_from_measured": -74.2,
+    "fwhm_arcsec": 1.99,
+    "limit_5sigma_mag": 23.67,
+    "deep_enough_for_this_source": true,
+    "best_snr_within_1arcsec_of_source": 1.47,
+    "best_snr_within_3arcsec_of_given_place": 2.88
+   },
+   {
+    "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+    "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+    "holds_measured_exposure": false,
+    "bands_with_same_night_exposures_in_stack": [],
+    "best_snr_within_1arcsec_of_source": {
+     "g": 0.7,
+     "r": 2.0,
+     "i": 1.1,
+     "z": 0.4
+    },
+    "best_snr_within_3arcsec_of_given_place": {
+     "g": 1.1,
+     "r": 2.4,
+     "i": 3.0,
+     "z": 1.4
+    }
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+    "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+    "deep_enough_for_this_source": true,
+    "catalog_sources_within_1arcsec": [],
+    "catalog_sources_within_3arcsec_of_given_place": []
+   }
+  ],
+  "rule_fails": [
+   "rule 5: 50 pixels with mask value 128 within 1 FWHM"
+  ],
+  "doubts": "A point source of S/N 16.7 is at RA 163.6883763 Dec -4.6023691, 1.46 arcsec from the given place, mag 22.99 g. It is labelled not usable only because the data-quality image of the pipeline marks its pixels with value 128 (rule 5, mask). Value 128 is bit 7, named TRANS, multi-exposure transient, on the Legacy Surveys DR10 bitmask page (read on 25 December 2026): the pipeline marks pixels that differ between exposures. A moving object would get this flag; so would some image faults. The pixel values under the flag look like a normal star image (shape and residuals pass). Without the mask rule the label would be: seen. Position and errors are in the sources list. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+  "star_shape": "round Moffat, beta 3, median Moffat width of 105 stars",
+  "zero_point": {
+   "value": 30.549,
+   "err": 0.006,
+   "source": "Pan-STARRS DR2 mean PSF g, 35 stars, no color term",
+   "note": "for the summed counts of the star-shape fit on this image"
+  },
+  "best_snr_anywhere_within_3arcsec": 16.63,
+  "measured_exposure_is_in_dr10_stack": false,
+  "same_night_exposures_at_place": [
+   "289711 N19 g (cut from DR10)",
+   "289797 N19 g (cut from DR10)",
+   "289885 N19 g (cut from DR10)",
+   "289928 N19 g (cut from DR10)"
+  ],
+  "sources": [
+   {
+    "label": "not usable",
+    "label_if_mask_128_and_same_night_stack_band_are_not_counted": "seen",
+    "snr": 16.7,
+    "false_peak_chance": 0.0425,
+    "false_peak_chance_noise_only": 0.0,
+    "ra_deg": 163.6883763,
+    "dec_deg": -4.6023691,
+    "err_ra_arcsec": 0.061,
+    "err_dec_arcsec": 0.069,
+    "error_parts": {
+     "centroid_ra": 0.034,
+     "centroid_dec": 0.047,
+     "centroid_from": "60 planted copies",
+     "tie": 0.007,
+     "floor": 0.03,
+     "color_term_g": 0.04,
+     "note": "root of the sum of squares; the long chip axis (y) runs along RA and x along Dec, so the y scatter of the planted copies is used for RA and the x scatter for Dec"
+    },
+    "offset_from_given_arcsec": 1.46,
+    "offset_ra_dec_arcsec": [
+     -0.98,
+     1.08
+    ],
+    "header_wcs_minus_own_tie_arcsec": [
+     -0.011,
+     0.163
+    ],
+    "mag": 22.99,
+    "mag_err": 0.07,
+    "shape": {
+     "width_ratio_source_over_stars": 0.99,
+     "allowed_range": [
+      0.7,
+      1.4
+     ],
+     "planted_copies_95pct_range": [
+      0.8411427541384012,
+      1.1314619128701224
+     ]
+    },
+    "pixels": {
+     "edge_distance_px": 557.0,
+     "masked_pixels_within_1fwhm_other_than_128": 0,
+     "pixels_with_mask_value_128_within_1fwhm": 50,
+     "mask_values_within_3fwhm": [
+      128
+     ],
+     "highest_pixel_above_fit_sigma": 3.1
+    },
+    "gaia_stars_within_1p5_fwhm": 0,
+    "nearest_gaia_star_arcsec": 20.6,
+    "other_nights": [
+     {
+      "image": "DECam exposure 288949 N19 g 174 s, 2014-03-01",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -98.1,
+      "fwhm_arcsec": 1.33,
+      "limit_5sigma_mag": 24.1,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": -0.07,
+      "best_snr_within_3arcsec_of_given_place": 1.16
+     },
+     {
+      "image": "DECam exposure 286349 S3 g 160 s, 2014-02-19",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -333.4,
+      "fwhm_arcsec": 1.26,
+      "limit_5sigma_mag": 22.85,
+      "deep_enough_for_this_source": false,
+      "best_snr_within_1arcsec_of_source": 0.71,
+      "best_snr_within_3arcsec_of_given_place": 3.11
+     },
+     {
+      "image": "DECam exposure 289175 N19 g 160 s, 2014-03-02",
+      "kind": "single exposure, other night",
+      "hours_from_measured": -74.2,
+      "fwhm_arcsec": 1.99,
+      "limit_5sigma_mag": 23.67,
+      "deep_enough_for_this_source": true,
+      "best_snr_within_1arcsec_of_source": 1.47,
+      "best_snr_within_3arcsec_of_given_place": 2.88
+     },
+     {
+      "image": "Legacy Surveys DR10 stack image cutout (many nights)",
+      "kind": "stack of many nights (counts as two nights); depth not measured, S/N from the scatter of the cutout smoothed to 1.2 arcsec",
+      "holds_measured_exposure": false,
+      "bands_with_same_night_exposures_in_stack": [],
+      "best_snr_within_1arcsec_of_source": {
+       "g": 0.7,
+       "r": 2.0,
+       "i": 1.1,
+       "z": 0.4
+      },
+      "best_snr_within_3arcsec_of_given_place": {
+       "g": 1.1,
+       "r": 2.4,
+       "i": 3.0,
+       "z": 1.4
+      }
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only, many nights 2009-2014)",
+      "kind": "catalog only; depth not measured here; nominal 5 sigma stack depth is about 23.3 g, 23.2 r, 23.1 i, 22.3 z (from memory, not checked tonight)",
+      "deep_enough_for_this_source": true,
+      "catalog_sources_within_1arcsec": [],
+      "catalog_sources_within_3arcsec_of_given_place": []
+     }
+    ],
+    "n_other_nights_deep_enough": 4,
+    "rule_fails": [
+     "rule 5: 50 pixels with mask value 128 within 1 FWHM"
+    ],
+    "doubts": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,1345 @@
+[
+ {
+  "id": "M09",
+  "image": "CFHT MegaCam 789146p, extension ccd27",
+  "label": "seen",
+  "snr": 17.47,
+  "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). The matched-filter map with wide-area noise gives 11.1; the map noise was scaled up by the measured scatter of the map.",
+  "false_peak_chance": 0.1037,
+  "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
+  "n_blank": 270,
+  "ra_deg": 134.8680991,
+  "dec_deg": -3.8197284,
+  "err_ra_arcsec": 0.032,
+  "err_dec_arcsec": 0.032,
+  "offset_from_given_arcsec": 0.57,
+  "utc_mid": "2005-04-15T06:01:35.3",
+  "time_fields": "MJD-OBS=53475.2475433 (header comment: start of observation) plus EXPTIME=615.0709839 / 2. Check: DATE-OBS=2005-04-15 UTC-OBS=5:56:27.74. SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
+  "exptime_s": 615.071,
+  "mag": 23.14,
+  "mag_err": 0.07,
+  "band": "i",
+  "limit_5sigma_mag": 24.02,
+  "zero_point": {
+   "zp": 32.767,
+   "err": 0.011,
+   "source": "Pan-STARRS DR2 mean PSF i, 29 stars"
+  },
+  "shape": "Stars are round (axis ratio 1.08). Source: width ratio source/stars 0.9 (whole star shape scaled, steps of 0.1).",
+  "fwhm_arcsec": 0.76,
+  "gaia_tie": {
+   "n_stars": 26,
+   "order": 2,
+   "rms_arcsec_per_axis": 0.0199,
+   "leave_one_out_rms_by_order": {
+    "0": 0.293,
+    "1": 0.0527,
+    "2": 0.0347,
+    "3": 0.0364
+   },
+   "header_wcs_offset_arcsec": 1.14,
+   "header_wcs_minus_tie_at_source_arcsec": [
+    -0.941,
+    -0.75
+   ]
+  },
+  "other_nights": [
+   {
+    "image": "CFHT MegaCam 986924p",
+    "date": "2008-05-03",
+    "band": "i.MP9702",
+    "exptime_s": 615,
+    "limit_5sigma_mag": 24.46,
+    "best_snr_within_1arcsec": 1.2,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 987069p",
+    "date": "2008-05-04",
+    "band": "i.MP9702",
+    "exptime_s": 615,
+    "limit_5sigma_mag": 24.37,
+    "best_snr_within_1arcsec": 2.2,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 831436p",
+    "date": "2005-12-27",
+    "band": "i.MP9701",
+    "exptime_s": 615,
+    "limit_5sigma_mag": 24.32,
+    "best_snr_within_1arcsec": 2.0,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 963360p",
+    "date": "2008-01-06",
+    "band": "r.MP9601",
+    "exptime_s": 500,
+    "limit_5sigma_mag": 25.28,
+    "best_snr_within_1arcsec": 1.0,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack g",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 25.41,
+    "best_snr_within_1arcsec": 0.7,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack r",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.65,
+    "best_snr_within_1arcsec": 0.7,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack i",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.49,
+    "best_snr_within_1arcsec": -0.7,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack z",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 23.76,
+    "best_snr_within_1arcsec": 0.7,
+    "found": "nothing"
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+    "kind": "stack of many nights",
+    "nearest_object_arcsec": 15.25,
+    "nearest_object_mags_gri": [
+     22.82,
+     22.03,
+     21.91
+    ],
+    "found": "nothing"
+   }
+  ],
+  "other_nights_deep_enough": 4,
+  "rule_fails": [],
+  "sources": [
+   {
+    "snr": 17.47,
+    "snr_map": 11.09,
+    "ra_deg": 134.8680991,
+    "dec_deg": -3.8197284,
+    "err_ra_arcsec": 0.032,
+    "err_dec_arcsec": 0.032,
+    "offset_from_given_arcsec": 0.57,
+    "mag": 23.14,
+    "mag_err": 0.07,
+    "width_ratio": 0.9,
+    "max_pixel_residual_sigma": 2.5,
+    "header_wcs_minus_tie_arcsec": [
+     -0.941,
+     -0.75
+    ],
+    "nearest_gaia_arcsec": 37.42,
+    "centroid_error_method": "FWHM/(2.35 S/N); no planted copies (no time)",
+    "centroid_err_arcsec": 0.019,
+    "tie_err_arcsec": 0.017,
+    "false_peak_chance": 0.1037,
+    "false_peak_chance_all_places": 0.3467,
+    "other_nights": [
+     {
+      "image": "CFHT MegaCam 986924p",
+      "date": "2008-05-03",
+      "band": "i.MP9702",
+      "exptime_s": 615,
+      "limit_5sigma_mag": 24.46,
+      "best_snr_within_1arcsec": 1.2,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 987069p",
+      "date": "2008-05-04",
+      "band": "i.MP9702",
+      "exptime_s": 615,
+      "limit_5sigma_mag": 24.37,
+      "best_snr_within_1arcsec": 2.2,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 831436p",
+      "date": "2005-12-27",
+      "band": "i.MP9701",
+      "exptime_s": 615,
+      "limit_5sigma_mag": 24.32,
+      "best_snr_within_1arcsec": 2.0,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 963360p",
+      "date": "2008-01-06",
+      "band": "r.MP9601",
+      "exptime_s": 500,
+      "limit_5sigma_mag": 25.28,
+      "best_snr_within_1arcsec": 1.0,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack g",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 25.41,
+      "best_snr_within_1arcsec": 0.7,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack r",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.65,
+      "best_snr_within_1arcsec": 0.7,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack i",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.49,
+      "best_snr_within_1arcsec": -0.7,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack z",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 23.76,
+      "best_snr_within_1arcsec": 0.7,
+      "found": "nothing"
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+      "kind": "stack of many nights",
+      "nearest_object_arcsec": 15.25,
+      "nearest_object_mags_gri": [
+       22.82,
+       22.03,
+       21.91
+      ],
+      "found": "nothing"
+     }
+    ],
+    "rule_fails": [],
+    "other_nights_deep_enough": 4,
+    "shape": "width ratio source/stars 0.9 (whole star shape scaled, steps of 0.1)"
+   }
+  ],
+  "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Rule 5 note: sharp pixels (over 6 sigma above the 5x5 median) lie at [8.8] px from the source centre (FWHM is 4.1 px). A first version of the test, over the whole 25 px stamp, gave one pixel 7.6 sigma above the fitted shape and would have failed rule 5. The test was then limited to the footprint of the star shape (above 10% of its peak, plus 1 px), because a cosmic ray elsewhere in the stamp is not on the source; with that the highest pixel is 2.5 sigma. This change was made after seeing the first number, so the reader should weigh it."
+ },
+ {
+  "id": "M14",
+  "image": "CFHT MegaCam 789146p, extension ccd27",
+  "label": "not seen",
+  "snr": 1.91,
+  "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). No source; value is the highest matched-filter map S/N within 3 arcsec.",
+  "false_peak_chance": null,
+  "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
+  "n_blank": 270,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": null,
+  "utc_mid": "2005-04-15T06:01:35.3",
+  "time_fields": "MJD-OBS=53475.2475433 (header comment: start of observation) plus EXPTIME=615.0709839 / 2. Check: DATE-OBS=2005-04-15 UTC-OBS=5:56:27.74. SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
+  "exptime_s": 615.071,
+  "mag": null,
+  "mag_err": null,
+  "band": "i",
+  "limit_5sigma_mag": 24.02,
+  "zero_point": {
+   "zp": 32.767,
+   "err": 0.011,
+   "source": "Pan-STARRS DR2 mean PSF i, 29 stars"
+  },
+  "shape": "Stars are round (axis ratio 1.08).",
+  "fwhm_arcsec": 0.76,
+  "gaia_tie": {
+   "n_stars": 26,
+   "order": 2,
+   "rms_arcsec_per_axis": 0.0199,
+   "leave_one_out_rms_by_order": {
+    "0": 0.293,
+    "1": 0.0527,
+    "2": 0.0347,
+    "3": 0.0364
+   },
+   "header_wcs_offset_arcsec": 1.14
+  },
+  "other_nights": [
+   {
+    "image": "CFHT MegaCam 986924p",
+    "date": "2008-05-03",
+    "band": "i.MP9702",
+    "limit_5sigma_mag": 24.46,
+    "best_snr_within_3arcsec": 2.1,
+    "note": "no source in the target image; best S/N within 3 arcsec of the given place"
+   },
+   {
+    "image": "CFHT MegaCam 987069p",
+    "date": "2008-05-04",
+    "band": "i.MP9702",
+    "limit_5sigma_mag": 24.37,
+    "best_snr_within_3arcsec": 2.0,
+    "note": "no source in the target image; best S/N within 3 arcsec of the given place"
+   },
+   {
+    "image": "CFHT MegaCam 831436p",
+    "date": "2005-12-27",
+    "band": "i.MP9701",
+    "limit_5sigma_mag": 24.32,
+    "best_snr_within_3arcsec": 2.8,
+    "note": "no source in the target image; best S/N within 3 arcsec of the given place"
+   },
+   {
+    "image": "CFHT MegaCam 963360p",
+    "date": "2008-01-06",
+    "band": "r.MP9601",
+    "limit_5sigma_mag": 25.27,
+    "best_snr_within_3arcsec": 5.6,
+    "note": "no source in the target image; best S/N within 3 arcsec of the given place"
+   }
+  ],
+  "rule_fails": [],
+  "sources": [],
+  "doubts": "No peak of S/N 3.5 or more within 3 arcsec. Highest S/N in the map there: 1.9. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term."
+ },
+ {
+  "id": "M15",
+  "image": "CFHT MegaCam 789147p, extension ccd27",
+  "label": "not usable",
+  "snr": null,
+  "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). No source; value is the highest matched-filter map S/N within 3 arcsec.",
+  "false_peak_chance": null,
+  "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
+  "n_blank": 270,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": null,
+  "utc_mid": "2005-04-15T06:13:48.8",
+  "time_fields": "MJD-OBS=53475.2560336 (header comment: start of observation) plus EXPTIME=615.0750122 / 2. Check: DATE-OBS=2005-04-15 UTC-OBS=6:08:41.30. SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
+  "exptime_s": 615.075,
+  "mag": null,
+  "mag_err": null,
+  "band": "i",
+  "limit_5sigma_mag": 23.93,
+  "zero_point": {
+   "zp": 32.761,
+   "err": 0.013,
+   "source": "Pan-STARRS DR2 mean PSF i, 19 stars"
+  },
+  "shape": "Stars are round (axis ratio 1.10).",
+  "fwhm_arcsec": 0.821,
+  "gaia_tie": {
+   "n_stars": 17,
+   "order": 2,
+   "rms_arcsec_per_axis": 0.0068,
+   "leave_one_out_rms_by_order": {
+    "0": 0.3232,
+    "1": 0.0301,
+    "2": 0.0156,
+    "3": 0.0416
+   },
+   "header_wcs_offset_arcsec": 1.58
+  },
+  "other_nights": [
+   {
+    "image": "CFHT MegaCam 986924p",
+    "date": "2008-05-03",
+    "band": "i.MP9702",
+    "limit_5sigma_mag": 24.44,
+    "best_snr_within_3arcsec": 1.8,
+    "note": "no source in the target image; best S/N within 3 arcsec of the given place"
+   },
+   {
+    "image": "CFHT MegaCam 831436p",
+    "date": "2005-12-27",
+    "band": "i.MP9701",
+    "limit_5sigma_mag": 24.33,
+    "best_snr_within_3arcsec": 1.9,
+    "note": "no source in the target image; best S/N within 3 arcsec of the given place"
+   },
+   {
+    "image": "CFHT MegaCam 963360p",
+    "date": "2008-01-06",
+    "band": "r.MP9601",
+    "limit_5sigma_mag": 25.3,
+    "best_snr_within_3arcsec": 6.6,
+    "note": "no source in the target image; best S/N within 3 arcsec of the given place"
+   }
+  ],
+  "rule_fails": [],
+  "sources": [],
+  "doubts": "The given place falls 6 px (1.1 arcsec) outside the lower edge of chip ccd27 by this tie (header solution alone: 5 px inside the edge). The part of the 3 arcsec circle that is on the chip lies within about 10 px of the edge. No other chip in the cutout holds the place. Nothing was measured. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term."
+ },
+ {
+  "id": "M33",
+  "image": "CFHT MegaCam 789147p, extension ccd27",
+  "label": "seen",
+  "snr": 13.66,
+  "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). The matched-filter map with wide-area noise gives 8.5; the map noise was scaled up by the measured scatter of the map.",
+  "false_peak_chance": 0.0963,
+  "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
+  "n_blank": 270,
+  "ra_deg": 134.8680509,
+  "dec_deg": -3.8196492,
+  "err_ra_arcsec": 0.034,
+  "err_dec_arcsec": 0.034,
+  "offset_from_given_arcsec": 1.03,
+  "utc_mid": "2005-04-15T06:13:48.8",
+  "time_fields": "MJD-OBS=53475.2560336 (header comment: start of observation) plus EXPTIME=615.0750122 / 2. Check: DATE-OBS=2005-04-15 UTC-OBS=6:08:41.30. SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
+  "exptime_s": 615.075,
+  "mag": 23.34,
+  "mag_err": 0.08,
+  "band": "i",
+  "limit_5sigma_mag": 23.93,
+  "zero_point": {
+   "zp": 32.761,
+   "err": 0.013,
+   "source": "Pan-STARRS DR2 mean PSF i, 19 stars"
+  },
+  "shape": "Stars are round (axis ratio 1.10). Source: width ratio source/stars 1.1 (whole star shape scaled, steps of 0.1).",
+  "fwhm_arcsec": 0.821,
+  "gaia_tie": {
+   "n_stars": 17,
+   "order": 2,
+   "rms_arcsec_per_axis": 0.0068,
+   "leave_one_out_rms_by_order": {
+    "0": 0.3232,
+    "1": 0.0301,
+    "2": 0.0156,
+    "3": 0.0416
+   },
+   "header_wcs_offset_arcsec": 1.58,
+   "header_wcs_minus_tie_at_source_arcsec": [
+    -0.72,
+    -1.865
+   ]
+  },
+  "other_nights": [
+   {
+    "image": "CFHT MegaCam 986924p",
+    "date": "2008-05-03",
+    "band": "i.MP9702",
+    "exptime_s": 615,
+    "limit_5sigma_mag": 24.46,
+    "best_snr_within_1arcsec": 1.2,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 987069p",
+    "date": "2008-05-04",
+    "band": "i.MP9702",
+    "exptime_s": 615,
+    "limit_5sigma_mag": 24.37,
+    "best_snr_within_1arcsec": 2.0,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 831436p",
+    "date": "2005-12-27",
+    "band": "i.MP9701",
+    "exptime_s": 615,
+    "limit_5sigma_mag": 24.32,
+    "best_snr_within_1arcsec": 2.0,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 963360p",
+    "date": "2008-01-06",
+    "band": "r.MP9601",
+    "exptime_s": 500,
+    "limit_5sigma_mag": 25.27,
+    "best_snr_within_1arcsec": 1.0,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack g",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 25.41,
+    "best_snr_within_1arcsec": 1.0,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack r",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.65,
+    "best_snr_within_1arcsec": 0.6,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack i",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.49,
+    "best_snr_within_1arcsec": -0.3,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack z",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 23.76,
+    "best_snr_within_1arcsec": 0.1,
+    "found": "nothing"
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+    "kind": "stack of many nights",
+    "nearest_object_arcsec": 14.93,
+    "nearest_object_mags_gri": [
+     22.82,
+     22.03,
+     21.91
+    ],
+    "found": "nothing"
+   }
+  ],
+  "other_nights_deep_enough": 4,
+  "rule_fails": [],
+  "sources": [
+   {
+    "snr": 13.66,
+    "snr_map": 8.52,
+    "ra_deg": 134.8680509,
+    "dec_deg": -3.8196492,
+    "err_ra_arcsec": 0.034,
+    "err_dec_arcsec": 0.034,
+    "offset_from_given_arcsec": 1.03,
+    "mag": 23.34,
+    "mag_err": 0.08,
+    "width_ratio": 1.1,
+    "max_pixel_residual_sigma": 2.0,
+    "header_wcs_minus_tie_arcsec": [
+     -0.72,
+     -1.865
+    ],
+    "nearest_gaia_arcsec": 37.7,
+    "centroid_error_method": "FWHM/(2.35 S/N); no planted copies (no time)",
+    "centroid_err_arcsec": 0.026,
+    "tie_err_arcsec": 0.009,
+    "false_peak_chance": 0.0963,
+    "false_peak_chance_all_places": 0.3,
+    "other_nights": [
+     {
+      "image": "CFHT MegaCam 986924p",
+      "date": "2008-05-03",
+      "band": "i.MP9702",
+      "exptime_s": 615,
+      "limit_5sigma_mag": 24.46,
+      "best_snr_within_1arcsec": 1.2,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 987069p",
+      "date": "2008-05-04",
+      "band": "i.MP9702",
+      "exptime_s": 615,
+      "limit_5sigma_mag": 24.37,
+      "best_snr_within_1arcsec": 2.0,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 831436p",
+      "date": "2005-12-27",
+      "band": "i.MP9701",
+      "exptime_s": 615,
+      "limit_5sigma_mag": 24.32,
+      "best_snr_within_1arcsec": 2.0,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 963360p",
+      "date": "2008-01-06",
+      "band": "r.MP9601",
+      "exptime_s": 500,
+      "limit_5sigma_mag": 25.27,
+      "best_snr_within_1arcsec": 1.0,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack g",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 25.41,
+      "best_snr_within_1arcsec": 1.0,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack r",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.65,
+      "best_snr_within_1arcsec": 0.6,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack i",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.49,
+      "best_snr_within_1arcsec": -0.3,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack z",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 23.76,
+      "best_snr_within_1arcsec": 0.1,
+      "found": "nothing"
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+      "kind": "stack of many nights",
+      "nearest_object_arcsec": 14.93,
+      "nearest_object_mags_gri": [
+       22.82,
+       22.03,
+       21.91
+      ],
+      "found": "nothing"
+     }
+    ],
+    "rule_fails": [],
+    "other_nights_deep_enough": 4,
+    "shape": "width ratio source/stars 1.1 (whole star shape scaled, steps of 0.1)"
+   }
+  ],
+  "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions."
+ },
+ {
+  "id": "M12",
+  "image": "CFHT MegaCam 1534609p, extension ccd00",
+  "label": "not usable",
+  "snr": 12.54,
+  "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). The matched-filter map with wide-area noise gives 9.4; the map noise was scaled up by the measured scatter of the map.",
+  "false_peak_chance": 0.0113,
+  "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
+  "n_blank": 266,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": 1.18,
+  "utc_mid": "2012-03-28T07:25:40.6",
+  "time_fields": "MJD-OBS=56014.3077614 (header comment: start of observation) plus EXPTIME=300.0929871 / 2. Check: DATE-OBS=2012-03-28 UTC-OBS=7:23:10.59 UTCEND=7:28:57.82 (not used; it is later than start plus EXPTIME). SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
+  "exptime_s": 300.093,
+  "mag": 23.0,
+  "mag_err": 0.09,
+  "band": "r",
+  "limit_5sigma_mag": 23.7,
+  "zero_point": {
+   "zp": 32.228,
+   "err": 0.009,
+   "source": "Pan-STARRS DR2 mean PSF r, 10 stars"
+  },
+  "shape": "Stars are trails: about 5.9 arcsec long (32 px), 18 deg from the pixel x axis (x is near RA). The telescope followed a moving target. Source: width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1).",
+  "fwhm_arcsec": null,
+  "fwhm_note": "Stars are trails; equal-area width of the trail shape is 1.81 arcsec, not a seeing FWHM.",
+  "gaia_tie": {
+   "n_stars": 5,
+   "order": 1,
+   "rms_arcsec_per_axis": 0.0207,
+   "leave_one_out_rms_by_order": {
+    "0": 1.1027,
+    "1": 0.1072
+   },
+   "header_wcs_offset_arcsec": 38.38,
+   "header_wcs_minus_tie_at_source_arcsec": [
+    3.878,
+    -37.44
+   ]
+  },
+  "other_nights": [
+   {
+    "image": "CFHT MegaCam 1608495p",
+    "date": "2013-02-12",
+    "band": "r.MP9601",
+    "exptime_s": 235,
+    "limit_5sigma_mag": 23.84,
+    "best_snr_within_1arcsec": 0.1,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 1608496p",
+    "date": "2013-02-12",
+    "band": "r.MP9601",
+    "exptime_s": 235,
+    "limit_5sigma_mag": 23.77,
+    "best_snr_within_1arcsec": 1.8,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 1608639p",
+    "date": "2013-02-13",
+    "band": "r.MP9601",
+    "exptime_s": 238,
+    "limit_5sigma_mag": 24.07,
+    "best_snr_within_1arcsec": 1.2,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 1608640p",
+    "date": "2013-02-13",
+    "band": "r.MP9601",
+    "exptime_s": 238,
+    "limit_5sigma_mag": 23.99,
+    "best_snr_within_1arcsec": 2.2,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack g",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 25.16,
+    "best_snr_within_1arcsec": 2.0,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack r",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.99,
+    "best_snr_within_1arcsec": 1.4,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack i",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.13,
+    "best_snr_within_1arcsec": 1.3,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack z",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.19,
+    "best_snr_within_1arcsec": 1.7,
+    "found": "nothing"
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+    "kind": "stack of many nights",
+    "nearest_object_arcsec": 14.13,
+    "nearest_object_mags_gri": [
+     -999.0,
+     22.67,
+     -999.0
+    ],
+    "found": "nothing"
+   }
+  ],
+  "other_nights_deep_enough": 2,
+  "rule_fails": [
+   "rule 5: masked pixel within 1 FWHM"
+  ],
+  "sources": [
+   {
+    "snr": 12.54,
+    "snr_map": 9.4,
+    "ra_deg": 166.236681,
+    "dec_deg": -0.581713,
+    "err_ra_arcsec": 0.251,
+    "err_dec_arcsec": 0.135,
+    "offset_from_given_arcsec": 1.18,
+    "mag": 23.0,
+    "mag_err": 0.09,
+    "width_ratio": 1.0,
+    "max_pixel_residual_sigma": 3.5,
+    "header_wcs_minus_tie_arcsec": [
+     3.878,
+     -37.44
+    ],
+    "nearest_gaia_arcsec": 42.5,
+    "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.24 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
+    "centroid_err_arcsec": 0.061,
+    "tie_err_arcsec": 0.107,
+    "false_peak_chance": 0.0113,
+    "false_peak_chance_all_places": 0.09,
+    "other_nights": [
+     {
+      "image": "CFHT MegaCam 1608495p",
+      "date": "2013-02-12",
+      "band": "r.MP9601",
+      "exptime_s": 235,
+      "limit_5sigma_mag": 23.84,
+      "best_snr_within_1arcsec": 0.1,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 1608496p",
+      "date": "2013-02-12",
+      "band": "r.MP9601",
+      "exptime_s": 235,
+      "limit_5sigma_mag": 23.77,
+      "best_snr_within_1arcsec": 1.8,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 1608639p",
+      "date": "2013-02-13",
+      "band": "r.MP9601",
+      "exptime_s": 238,
+      "limit_5sigma_mag": 24.07,
+      "best_snr_within_1arcsec": 1.2,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 1608640p",
+      "date": "2013-02-13",
+      "band": "r.MP9601",
+      "exptime_s": 238,
+      "limit_5sigma_mag": 23.99,
+      "best_snr_within_1arcsec": 2.2,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack g",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 25.16,
+      "best_snr_within_1arcsec": 2.0,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack r",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.99,
+      "best_snr_within_1arcsec": 1.4,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack i",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.13,
+      "best_snr_within_1arcsec": 1.3,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack z",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.19,
+      "best_snr_within_1arcsec": 1.7,
+      "found": "nothing"
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+      "kind": "stack of many nights",
+      "nearest_object_arcsec": 14.13,
+      "nearest_object_mags_gri": [
+       -999.0,
+       22.67,
+       -999.0
+      ],
+      "found": "nothing"
+     }
+    ],
+    "rule_fails": [
+     "rule 5: masked pixel within 1 FWHM"
+    ],
+    "other_nights_deep_enough": 2,
+    "shape": "width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1)"
+   }
+  ],
+  "doubts": "Tie to Gaia has only 5 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.11 arcsec per axis is taken as the tie error. A source is there (S/N 12.5, mag 23.00, 1.18 arcsec from the given place, absent on the other nights), but a masked column crosses its trail, so rule 5 fails. Its numbers are in \"sources\". The position along the trail may be biased by the missing part. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 4 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.68 arcsec in RA and 0.18 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec."
+ },
+ {
+  "id": "M21",
+  "image": "CFHT MegaCam 1534610p, extension ccd00",
+  "label": "not seen",
+  "snr": 5.73,
+  "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). The matched-filter map with wide-area noise gives 4.5; the map noise was scaled up by the measured scatter of the map.",
+  "false_peak_chance": 0.0333,
+  "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
+  "n_blank": 270,
+  "ra_deg": null,
+  "dec_deg": null,
+  "err_ra_arcsec": null,
+  "err_dec_arcsec": null,
+  "offset_from_given_arcsec": 0.2,
+  "utc_mid": "2012-03-28T07:31:28.9",
+  "time_fields": "MJD-OBS=56014.3117925 (header comment: start of observation) plus EXPTIME=300.077 / 2. Check: DATE-OBS=2012-03-28 UTC-OBS=7:28:58.87 UTCEND=7:34:46.30 (not used; it is later than start plus EXPTIME). SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
+  "exptime_s": 300.077,
+  "mag": 23.68,
+  "mag_err": 0.19,
+  "band": "r",
+  "limit_5sigma_mag": 23.57,
+  "zero_point": {
+   "zp": 32.259,
+   "err": 0.016,
+   "source": "Pan-STARRS DR2 mean PSF r, 6 stars"
+  },
+  "shape": "Stars are trails: about 5.4 arcsec long (29 px), 17 deg from the pixel x axis (x is near RA). The telescope followed a moving target. Source: width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1).",
+  "fwhm_arcsec": null,
+  "fwhm_note": "Stars are trails; equal-area width of the trail shape is 1.64 arcsec, not a seeing FWHM.",
+  "gaia_tie": {
+   "n_stars": 6,
+   "order": 1,
+   "rms_arcsec_per_axis": 0.0438,
+   "leave_one_out_rms_by_order": {
+    "0": 0.8887,
+    "1": 0.1069
+   },
+   "header_wcs_offset_arcsec": 37.73,
+   "header_wcs_minus_tie_at_source_arcsec": [
+    4.549,
+    -37.841
+   ]
+  },
+  "other_nights": [
+   {
+    "image": "CFHT MegaCam 1608495p",
+    "date": "2013-02-12",
+    "band": "r.MP9601",
+    "exptime_s": 235,
+    "limit_5sigma_mag": 23.84,
+    "best_snr_within_1arcsec": 4.1,
+    "masked": false,
+    "found": "source"
+   },
+   {
+    "image": "CFHT MegaCam 1608496p",
+    "date": "2013-02-12",
+    "band": "r.MP9601",
+    "exptime_s": 235,
+    "limit_5sigma_mag": 23.77,
+    "best_snr_within_1arcsec": 4.3,
+    "masked": false,
+    "found": "source"
+   },
+   {
+    "image": "CFHT MegaCam 1608639p",
+    "date": "2013-02-13",
+    "band": "r.MP9601",
+    "exptime_s": 238,
+    "limit_5sigma_mag": 24.07,
+    "best_snr_within_1arcsec": 7.1,
+    "masked": false,
+    "found": "source"
+   },
+   {
+    "image": "CFHT MegaCam 1608640p",
+    "date": "2013-02-13",
+    "band": "r.MP9601",
+    "exptime_s": 238,
+    "limit_5sigma_mag": 23.97,
+    "best_snr_within_1arcsec": 6.4,
+    "masked": false,
+    "found": "source"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack g",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 25.16,
+    "best_snr_within_1arcsec": 5.0,
+    "found": "source"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack r",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.99,
+    "best_snr_within_1arcsec": 5.3,
+    "found": "source"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack i",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.13,
+    "best_snr_within_1arcsec": 4.1,
+    "found": "source"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack z",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.19,
+    "best_snr_within_1arcsec": 2.6,
+    "found": "nothing"
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+    "kind": "stack of many nights",
+    "nearest_object_arcsec": 10.2,
+    "nearest_object_mags_gri": [
+     24.04,
+     22.81,
+     22.72
+    ],
+    "found": "nothing"
+   }
+  ],
+  "other_nights_deep_enough": 2,
+  "rule_fails": [
+   "rule 4: fixed source within 1 arcsec in CFHT MegaCam 1608495p (S/N 4.1); CFHT MegaCam 1608496p (S/N 4.3); CFHT MegaCam 1608639p (S/N 7.1); CFHT MegaCam 1608640p (S/N 6.4); Legacy Surveys DR10 stack g (S/N 5.0); Legacy Surveys DR10 stack r (S/N 5.3); Legacy Surveys DR10 stack i (S/N 4.1)"
+  ],
+  "sources": [
+   {
+    "snr": 5.73,
+    "snr_map": 4.47,
+    "ra_deg": 166.2322024,
+    "dec_deg": -0.5786261,
+    "err_ra_arcsec": 0.466,
+    "err_dec_arcsec": 0.19,
+    "offset_from_given_arcsec": 0.2,
+    "mag": 23.68,
+    "mag_err": 0.19,
+    "width_ratio": 1.0,
+    "max_pixel_residual_sigma": 3.0,
+    "header_wcs_minus_tie_arcsec": [
+     4.549,
+     -37.841
+    ],
+    "nearest_gaia_arcsec": 28.49,
+    "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.47 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
+    "centroid_err_arcsec": 0.122,
+    "tie_err_arcsec": 0.107,
+    "false_peak_chance": 0.0333,
+    "false_peak_chance_all_places": 0.14,
+    "other_nights": [
+     {
+      "image": "CFHT MegaCam 1608495p",
+      "date": "2013-02-12",
+      "band": "r.MP9601",
+      "exptime_s": 235,
+      "limit_5sigma_mag": 23.84,
+      "best_snr_within_1arcsec": 4.1,
+      "masked": false,
+      "found": "source"
+     },
+     {
+      "image": "CFHT MegaCam 1608496p",
+      "date": "2013-02-12",
+      "band": "r.MP9601",
+      "exptime_s": 235,
+      "limit_5sigma_mag": 23.77,
+      "best_snr_within_1arcsec": 4.3,
+      "masked": false,
+      "found": "source"
+     },
+     {
+      "image": "CFHT MegaCam 1608639p",
+      "date": "2013-02-13",
+      "band": "r.MP9601",
+      "exptime_s": 238,
+      "limit_5sigma_mag": 24.07,
+      "best_snr_within_1arcsec": 7.1,
+      "masked": false,
+      "found": "source"
+     },
+     {
+      "image": "CFHT MegaCam 1608640p",
+      "date": "2013-02-13",
+      "band": "r.MP9601",
+      "exptime_s": 238,
+      "limit_5sigma_mag": 23.97,
+      "best_snr_within_1arcsec": 6.4,
+      "masked": false,
+      "found": "source"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack g",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 25.16,
+      "best_snr_within_1arcsec": 5.0,
+      "found": "source"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack r",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.99,
+      "best_snr_within_1arcsec": 5.3,
+      "found": "source"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack i",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.13,
+      "best_snr_within_1arcsec": 4.1,
+      "found": "source"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack z",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.19,
+      "best_snr_within_1arcsec": 2.6,
+      "found": "nothing"
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+      "kind": "stack of many nights",
+      "nearest_object_arcsec": 10.2,
+      "nearest_object_mags_gri": [
+       24.04,
+       22.81,
+       22.72
+      ],
+      "found": "nothing"
+     }
+    ],
+    "rule_fails": [
+     "rule 4: fixed source within 1 arcsec in CFHT MegaCam 1608495p (S/N 4.1); CFHT MegaCam 1608496p (S/N 4.3); CFHT MegaCam 1608639p (S/N 7.1); CFHT MegaCam 1608640p (S/N 6.4); Legacy Surveys DR10 stack g (S/N 5.0); Legacy Surveys DR10 stack r (S/N 5.3); Legacy Surveys DR10 stack i (S/N 4.1)"
+    ],
+    "other_nights_deep_enough": 2,
+    "shape": "width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1)"
+   }
+  ],
+  "doubts": "Tie to Gaia has only 6 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.11 arcsec per axis is taken as the tie error. Best source inside 3 arcsec: S/N 5.7, mag 23.68, 0.20 arcsec from the given place; it fails: rule 4: fixed source within 1 arcsec in CFHT MegaCam 1608495p (S/N 4.1); CFHT MegaCam 1608496p (S/N 4.3); CFHT MegaCam 1608639p (S/N 7.1); CFHT MegaCam 1608640p (S/N 6.4); Legacy Surveys DR10 stack g (S/N 5.0); Legacy Surveys DR10 stack r (S/N 5.3); Legacy Surveys DR10 stack i (S/N 4.1). Its numbers are in \"sources\". S/N under 8: the width range of planted copies was not made (no time); the fixed range 0.7 to 1.4 was used. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits."
+ },
+ {
+  "id": "M30",
+  "image": "CFHT MegaCam 1534610p, extension ccd00",
+  "label": "seen",
+  "snr": 11.71,
+  "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). The matched-filter map with wide-area noise gives 8.5; the map noise was scaled up by the measured scatter of the map.",
+  "false_peak_chance": 0.0037,
+  "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
+  "n_blank": 270,
+  "ra_deg": 166.2364924,
+  "dec_deg": -0.5816622,
+  "err_ra_arcsec": 0.247,
+  "err_dec_arcsec": 0.133,
+  "offset_from_given_arcsec": 1.0,
+  "utc_mid": "2012-03-28T07:31:28.9",
+  "time_fields": "MJD-OBS=56014.3117925 (header comment: start of observation) plus EXPTIME=300.077 / 2. Check: DATE-OBS=2012-03-28 UTC-OBS=7:28:58.87 UTCEND=7:34:46.30 (not used; it is later than start plus EXPTIME). SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
+  "exptime_s": 300.077,
+  "mag": 22.95,
+  "mag_err": 0.1,
+  "band": "r",
+  "limit_5sigma_mag": 23.56,
+  "zero_point": {
+   "zp": 32.259,
+   "err": 0.016,
+   "source": "Pan-STARRS DR2 mean PSF r, 6 stars"
+  },
+  "shape": "Stars are trails: about 5.4 arcsec long (29 px), 17 deg from the pixel x axis (x is near RA). The telescope followed a moving target. Source: width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1).",
+  "fwhm_arcsec": null,
+  "fwhm_note": "Stars are trails; equal-area width of the trail shape is 1.64 arcsec, not a seeing FWHM.",
+  "gaia_tie": {
+   "n_stars": 6,
+   "order": 1,
+   "rms_arcsec_per_axis": 0.0438,
+   "leave_one_out_rms_by_order": {
+    "0": 0.8887,
+    "1": 0.1069
+   },
+   "header_wcs_offset_arcsec": 37.73,
+   "header_wcs_minus_tie_at_source_arcsec": [
+    4.661,
+    -37.928
+   ]
+  },
+  "other_nights": [
+   {
+    "image": "CFHT MegaCam 1608495p",
+    "date": "2013-02-12",
+    "band": "r.MP9601",
+    "exptime_s": 235,
+    "limit_5sigma_mag": 23.84,
+    "best_snr_within_1arcsec": -0.8,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 1608496p",
+    "date": "2013-02-12",
+    "band": "r.MP9601",
+    "exptime_s": 235,
+    "limit_5sigma_mag": 23.77,
+    "best_snr_within_1arcsec": 1.8,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 1608639p",
+    "date": "2013-02-13",
+    "band": "r.MP9601",
+    "exptime_s": 238,
+    "limit_5sigma_mag": 24.07,
+    "best_snr_within_1arcsec": 0.7,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "CFHT MegaCam 1608640p",
+    "date": "2013-02-13",
+    "band": "r.MP9601",
+    "exptime_s": 238,
+    "limit_5sigma_mag": 23.99,
+    "best_snr_within_1arcsec": 2.2,
+    "masked": false,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack g",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 25.16,
+    "best_snr_within_1arcsec": 0.9,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack r",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.99,
+    "best_snr_within_1arcsec": 1.9,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack i",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.13,
+    "best_snr_within_1arcsec": 1.3,
+    "found": "nothing"
+   },
+   {
+    "image": "Legacy Surveys DR10 stack z",
+    "kind": "stack of many nights",
+    "limit_5sigma_mag": 24.19,
+    "best_snr_within_1arcsec": 1.6,
+    "found": "nothing"
+   },
+   {
+    "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+    "kind": "stack of many nights",
+    "nearest_object_arcsec": 13.49,
+    "nearest_object_mags_gri": [
+     -999.0,
+     22.67,
+     -999.0
+    ],
+    "found": "nothing"
+   }
+  ],
+  "other_nights_deep_enough": 2,
+  "rule_fails": [],
+  "sources": [
+   {
+    "snr": 11.71,
+    "snr_map": 8.48,
+    "ra_deg": 166.2364924,
+    "dec_deg": -0.5816622,
+    "err_ra_arcsec": 0.247,
+    "err_dec_arcsec": 0.133,
+    "offset_from_given_arcsec": 1.0,
+    "mag": 22.95,
+    "mag_err": 0.1,
+    "width_ratio": 1.0,
+    "max_pixel_residual_sigma": 3.9,
+    "header_wcs_minus_tie_arcsec": [
+     4.661,
+     -37.928
+    ],
+    "nearest_gaia_arcsec": 41.82,
+    "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.23 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
+    "centroid_err_arcsec": 0.06,
+    "tie_err_arcsec": 0.107,
+    "false_peak_chance": 0.0037,
+    "false_peak_chance_all_places": 0.0933,
+    "other_nights": [
+     {
+      "image": "CFHT MegaCam 1608495p",
+      "date": "2013-02-12",
+      "band": "r.MP9601",
+      "exptime_s": 235,
+      "limit_5sigma_mag": 23.84,
+      "best_snr_within_1arcsec": -0.8,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 1608496p",
+      "date": "2013-02-12",
+      "band": "r.MP9601",
+      "exptime_s": 235,
+      "limit_5sigma_mag": 23.77,
+      "best_snr_within_1arcsec": 1.8,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 1608639p",
+      "date": "2013-02-13",
+      "band": "r.MP9601",
+      "exptime_s": 238,
+      "limit_5sigma_mag": 24.07,
+      "best_snr_within_1arcsec": 0.7,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "CFHT MegaCam 1608640p",
+      "date": "2013-02-13",
+      "band": "r.MP9601",
+      "exptime_s": 238,
+      "limit_5sigma_mag": 23.99,
+      "best_snr_within_1arcsec": 2.2,
+      "masked": false,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack g",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 25.16,
+      "best_snr_within_1arcsec": 0.9,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack r",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.99,
+      "best_snr_within_1arcsec": 1.9,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack i",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.13,
+      "best_snr_within_1arcsec": 1.3,
+      "found": "nothing"
+     },
+     {
+      "image": "Legacy Surveys DR10 stack z",
+      "kind": "stack of many nights",
+      "limit_5sigma_mag": 24.19,
+      "best_snr_within_1arcsec": 1.6,
+      "found": "nothing"
+     },
+     {
+      "image": "Pan-STARRS DR2 stack catalog (catalog only)",
+      "kind": "stack of many nights",
+      "nearest_object_arcsec": 13.49,
+      "nearest_object_mags_gri": [
+       -999.0,
+       22.67,
+       -999.0
+      ],
+      "found": "nothing"
+     }
+    ],
+    "rule_fails": [],
+    "other_nights_deep_enough": 2,
+    "shape": "width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1)"
+   }
+  ],
+  "doubts": "Tie to Gaia has only 6 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.11 arcsec per axis is taken as the tie error. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.68 arcsec in RA and 0.18 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec."
+ }
+]

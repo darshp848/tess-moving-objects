@@ -19,7 +19,10 @@
    ]
   },
   "rule_fails": [],
-  "doubts": [],
+  "doubts": [
+   "A fixed source lies about 4 to 5 arcsec away (seen on other nights), outside the search circle. Seeing was poor (1.6 arcsec).",
+   "false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only"
+  ],
   "sources": [
    {
     "label": "seen",
@@ -183,7 +186,8 @@
   },
   "rule_fails": [],
   "doubts": [
-   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle"
+   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle",
+   "false_peak_chance counts real sky sources at random places too; false_peak_chance_noise_only uses the sign-flipped map"
   ],
   "sources": [],
   "other_nights": [
@@ -259,7 +263,10 @@
    ]
   },
   "rule_fails": [],
-  "doubts": [],
+  "doubts": [
+   "A fixed source lies about 4 to 5 arcsec away (seen on other nights), outside the search circle. Seeing was poor (1.6 arcsec).",
+   "false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only"
+  ],
   "sources": [
    {
     "label": "seen",
@@ -423,7 +430,8 @@
   },
   "rule_fails": [],
   "doubts": [
-   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle"
+   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle",
+   "false_peak_chance counts real sky sources at random places too; false_peak_chance_noise_only uses the sign-flipped map"
   ],
   "sources": [],
   "other_nights": [
@@ -500,7 +508,8 @@
   },
   "rule_fails": [],
   "doubts": [
-   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle"
+   "no fitted source of S/N >= 3.5 inside 3 arcsec; snr given is the highest matched-filter value in the circle",
+   "false_peak_chance counts real sky sources at random places too; false_peak_chance_noise_only uses the sign-flipped map"
   ],
   "sources": [],
   "other_nights": [
@@ -566,7 +575,10 @@
    ]
   },
   "rule_fails": [],
-  "doubts": [],
+  "doubts": [
+   "Only i-band images of other nights cover the place: three single exposures, all deep enough.",
+   "false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only"
+  ],
   "sources": [
    {
     "label": "seen",
@@ -697,7 +709,10 @@
    ]
   },
   "rule_fails": [],
-  "doubts": [],
+  "doubts": [
+   "A fixed star lies about 3 arcsec from the source (seen on all other nights). Its wing may pull the position and the brightness. It was not fitted at the same time.",
+   "false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only"
+  ],
   "sources": [
    {
     "label": "seen",
