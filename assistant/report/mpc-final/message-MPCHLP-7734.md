@@ -41,3 +41,17 @@ The objects are called A2, A5, A13, A19, A24, A27, A32 there. I can also send im
 
 Thank you,
 D. Patel
+
+---
+Follow-up to the same request, sent on 25 December 2026 at 00:51 UTC:
+
+One more object for this request, as announced: TMOA11, submission 2026-12-25T00:50:11.699_0000CRvQ.
+
+a 54.2 au, e 0.354, i 16.9 deg, q 35.0 au; 14 positions on 10 nights, 2010-10-06 to 2018-11-04; stations F51, 809, T14, W84; rms 0.05 arcsec.
+
+Main doubts:
+- Seven of the 10 nights have one position. The two oldest images are faint (Pan-STARRS 2010, S/N 5.7; ESO 2.2m 2011, S/N 7.2) and show the object brighter than the CFHT images predict. The orbit does not depend on them.
+- The two CFHT images of 28 January and 15 February 2012 belong to program 11BF25, a survey for distant objects. I found no listed object and no isolated tracklet that matches, but that team may have seen this object before me.
+- For these two images the header gives no shutter times. I used the start time plus half the exposure; the true middle may be a few seconds later (under 0.01 arcsec).
+
+It was held back earlier today because the 2014 night was not well tied to 2018. The images of 2010, 2011, 2012 and 2017 now tie them. As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.

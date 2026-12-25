@@ -1,5 +1,78 @@
 # version=2022
 # observatory
+! mpcCode F51
+! name Pan-STARRS 1, Haleakala
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name Pan-STARRS 1 1.8m
+! design Reflector
+! aperture 1.8
+! detector CCD
+! pixelScale 0.25
+# comment
+! line Archival Pan-STARRS 1 single-exposure warps, MAST, 1 night, 2010.
+! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
+! line First seen in TESS images (Sectors 18, 58 and 85).
+! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA11|ps1_1852.053.wrp.r.55475_53367|CCD|F51|2010-10-06T12:48:49.907Z|18.2994824|+26.3287429|0.116|0.120|Gaia3|||||40|Pan-STARRS1 3pi DR2 warp image ps1_1852.053.wrp.r.55475_53367
+# observatory
+! mpcCode 809
+! name European Southern Observatory, La Silla
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name MPG/ESO 2.2m
+! design Reflector
+! aperture 2.2
+! detector CCD
+! pixelScale 0.238
+# comment
+! line Archival WFI images, ESO archive, 1 night, 2011.
+! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
+! line First seen in TESS images (Sectors 18, 58 and 85).
+! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA11|wfi_111102_021509|CCD|809|2011-11-02T02:15:24.967Z|19.6168964|+26.9191607|0.077|0.077|Gaia3|||||30|088.C-0434(A) image wfi_111102_021509
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name D. Patel
+# measurers
+! name D. Patel
+# telescope
+! name CFHT 3.6m
+! design Reflector
+! aperture 3.58
+! detector CCD
+! pixelScale 0.187
+# comment
+! line Archival CFHT MegaCam images, CADC archive, 4 nights, 2012 to 2017.
+! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
+! line First seen in TESS images (Sectors 18, 58 and 85).
+! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
+! line Search, measurements and checks were done with AI tools (Claude and GPT).
+! line No astronomer has checked them.
+! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|remarks
+|TMOA11|cfht_1522055-r|CCD|T14|2012-01-28T05:21:08.226Z|19.0306030|+26.1406822|0.053|0.053|Gaia3|22.26|0.03|Pr|PS1_DR2|384|11BF25 expnum 1522055
+|TMOA11|cfht_1525521-r|CCD|T14|2012-02-15T06:16:40.856Z|19.3381990|+26.1177200|0.058|0.058|Gaia3|22.27|0.05|Pr|PS1_DR2|327|11BF25 expnum 1525521
+|TMOA11|cfht_2165468-r|CCD|T14|2017-08-24T13:16:56.327Z|33.4404055|+31.4636504|0.051|0.051|Gaia3|22.21|0.02|Pr|PS1_DR2|195|17BP99 expnum 2165468
+|TMOA11|cfht_2165469-r|CCD|T14|2017-08-24T13:20:38.005Z|33.4403869|+31.4636674|0.051|0.051|Gaia3|22.18|0.02|Pr|PS1_DR2|164|17BP99 expnum 2165469
+|TMOA11|cfht_2229696-r|CCD|T14|2017-11-24T10:05:22.429Z|31.5476710|+31.1344389|0.052|0.052|Gaia3|22.27|0.03|Pr|PS1_DR2|153|17BP99 expnum 2229696
+# observatory
 ! mpcCode W84
 ! name Cerro Tololo-DECam
 # submitter
@@ -14,9 +87,9 @@
 ! pixelScale 0.263
 # comment
 ! line Archival DECam images, NOIRLab Astro Data Archive, 4 nights, 2014 to 2018.
-! line One orbit fits all positions. Times are mid-exposure.
+! line One orbit fits these and the positions of the other stations (TMOA11). Times are mid-exposure.
 ! line First seen in TESS images (Sectors 18, 58 and 85).
-! line 2 of 4 nights have a single position: these are archival images and cannot be repeated.
+! line 7 of 10 nights have a single position: these are archival images and cannot be repeated.
 ! line Search, measurements and checks were done with AI tools (Claude and GPT).
 ! line No astronomer has checked them.
 ! line All code, measurements and checks: https://github.com/darshp848/tess-moving-objects
