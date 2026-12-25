@@ -1,0 +1,36 @@
+{
+ "when": "2026-12-25 04:23 UTC",
+ "images": [
+  {
+   "image": "decam 488158-N1-z",
+   "utc": "2015-10-29 00:53:18",
+   "filt": "z",
+   "fwhm": 0.98,
+   "depth5_G": 23.17,
+   "expected_sn": 10.2,
+   "counts": true,
+   "region": [
+    3.5,
+    0.5,
+    53
+   ],
+   "region_usable": 1.0,
+   "other_images": 5,
+   "spots_per_region_by_chance": 0.0023,
+   "highest_sn_in_region": 6.3,
+   "hits": [
+    {
+     "sn": 6.34,
+     "G": 22.91,
+     "E": 0.30000000000000027,
+     "N": 0.30000000000000027,
+     "ref_sn": 13.6,
+     "sig": 0.22,
+     "ra": 339.7911252021543,
+     "dec": 5.900594220506488,
+     "jd": 2457324.5370178064
+    }
+   ]
+  }
+ ]
+}
