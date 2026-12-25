@@ -209,7 +209,7 @@ In each image one source is clear (No. 1). The others are at the limit of the im
 - **Without the Euclid places the orbit predicts the first of them to 0.4 x 0.04 arcsec, and it lies 0.05 arcsec from there.** So X and ELC000Q are the same object, if the links to ZTF and TESS are right.
 - S31 + ZTF alone predicts the clear source of 2024 with a miss of 78 arcsec, along its long error axis (139 x 5 arcsec, chance 0.9), and that of 2021 with 19 arcsec (26 x 3, chance 0.8).
 
-**Other combinations:** 5 sources in 2024 and 3 in 2021 give 15 pairs. **Only the pair of the two clear ones fits; the next best has chi2 184 for 32.** With one image alone the test is weak: without Euclid, two other sources of 2024 (No. 3, 4) and two of 2021 (No. 2, 3) also fit with a chance over 0.05. With Euclid they are out: chi2 rises by 42 (2021 No. 3) to over 6,000; for the clear ones by 1 or less.
+**Other combinations:** 5 sources in 2024 and 3 in 2021 give 15 pairs. **Only the pair of the two clear ones fits; the next best has chi2 184 for 32.** With one image alone the test is weak: without Euclid, two other sources of 2024 (No. 3, 4) and two of 2021 (No. 2, 3) also fit with a chance over 0.05. With Euclid they are out: chi2 rises by about 40 (2021 No. 3) to over 6,000; for the clear ones by 1 or less.
 
 **Compared with the first program:** the same two sources. My places differ by 0.17 arcsec (2024) and 0.12 (2021); r 22.86 here, 22.74 there; i 21.63 here, 21.75 there; widths 1.03 and 1.04, 1.02 and 0.94; axis ratios 1.40 and 1.36, 1.27 and 1.25. Same orbit: a 10.10, e 0.468, i 21.61, q 5.37.
 
