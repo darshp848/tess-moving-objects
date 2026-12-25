@@ -72,7 +72,7 @@ def sub(m, refs, RD):
     for _ in range(3): Aw = (A[use] / sg[use][:, None]); N = Aw.T @ Aw; c = np.linalg.solve(N + 1e-7 * np.trace(N) / len(N) * np.eye(len(N)), Aw.T @ (y[use] / sg[use])); z = (y - A @ c) / sg; use = np.abs(z - np.median(z[use])) < 4 * max(1., 1.4826 * np.median(np.abs(z[use])))
     U, V = (xx / nx - .5) * 2, (yy / ny - .5) * 2; M = c[-3] + c[-2] * U + c[-1] * V
     for q, (i, j) in enumerate(sh): R = np.roll(T, (-i, -j), (0, 1)); f = c[q] + ((c[q + n * n] * U + c[q + 2 * n * n] * V) if lin else 0); M = M + f * R
-    D = m.d - M; hot = (M > 2.5 * m.sd / .05) | sat; D = np.where(m.bad | gone, np.nan, D); return D, hot, M
+    D = m.d - M; k = (M > 12 * m.sd) & (M < 60 * m.sd) & ~sat & np.isfinite(D); f = float(np.clip(1.4826 * np.median(np.abs(D[k] / M[k])), .03, .3)) if k.sum() > 60 else .1; f = np.sqrt(max(f ** 2 - (m.sd / 25 / m.sd) ** 2, .03 ** 2)); m.left = f; hot = binary_dilation(M > 1.0 * m.sd / f, structure=np.ones((3, 3))) | sat; D = np.where(m.bad | gone, np.nan, D); return D, hot, M
 def night(no, L, C, d, lg):
     t = np.mean([v['t'] for v in L]); r, de = C.places(t, 'g96'); r0, d0 = float(np.median(r)), float(np.median(de)); c = np.cos(np.radians(d0)); x, y = ((r - r0 + 180) % 360 - 180) * c * 3600, (de - d0) * 3600; half = int(max(np.percentile(np.abs(x), 99.5), np.percentile(np.abs(y), 99.5))) + MARG; size = (2 * half + 50) / 60
     if half > 760: return [], dict(skip='cloud too large', half=half)
@@ -94,8 +94,9 @@ def night(no, L, C, d, lg):
         for r in RD: r.sc = 10 ** (.4 * (m.zp - r.zp)); r.ox, r.oy = r.dx, r.dy
         w0 = m.dx, m.dy; ny, nx = m.a.shape
         for r in RD: r.ox, r.oy = r.dx - w0[0], r.dy - w0[1]          # stars of both on one another
-        D, hot, Mo = sub(m, None, RD); g = np.isfinite(D) & ~hot; sd2 = 1.4826 * np.median(np.abs(D[g] - np.median(D[g]))); n = np.arange(-half, half + 1, 20.); E, Nn = np.meshgrid(n, n); X, Y = m.w.all_world2pix((r0 + E / 3600 / np.cos(np.radians(d0 + Nn / 3600))).ravel(), (d0 + Nn / 3600).ravel(), 0); A_ = np.c_[np.ones(E.size), E.ravel(), Nn.ravel()]; cx, cy = [np.linalg.lstsq(A_, q, rcond=None)[0] for q in (X + m.dx, Y + m.dy)]; res = max(np.abs(A_ @ cx - X - m.dx).max(), np.abs(A_ @ cy - Y - m.dy).max())
-        np.savez(f"{d}/{v['name']}.npz", d=D.astype('f4'), psf=m.Q, cx=cx, cy=cy, zp=m.zp, ra=r0, de=d0, half=half, res=res, star=np.packbits(hot), t=m.t, m5=m.m5); q = dict(v, t=m.t, m5=round(m.m5, 2), fwhm=round(float(m.p[0] * 1.52), 2), zpsd=round(m.zpsd, 3), nref=len(RD), sd=round(m.sd, 1), sd_sub=round(float(sd2), 1), masked=round(float(1 - g.mean()), 3), half=half, res=round(float(res), 2), clock=round((m.t - v['listed']) * 24, 2)); out.append(q)
+        q = sorted(RD, key=lambda r: r.p[0]); k = [r for r in q if r.p[0] <= 1.08 * m.p[0]]; use = k if len(k) >= 5 else q[:5]          # reference images at least as sharp as this one, where there are enough
+        D, hot, Mo = sub(m, None, use); g = np.isfinite(D) & ~hot; sd2 = 1.4826 * np.median(np.abs(D[g] - np.median(D[g]))); n = np.arange(-half, half + 1, 20.); E, Nn = np.meshgrid(n, n); X, Y = m.w.all_world2pix((r0 + E / 3600 / np.cos(np.radians(d0 + Nn / 3600))).ravel(), (d0 + Nn / 3600).ravel(), 0); A_ = np.c_[np.ones(E.size), E.ravel(), Nn.ravel()]; cx, cy = [np.linalg.lstsq(A_, q, rcond=None)[0] for q in (X + m.dx, Y + m.dy)]; res = max(np.abs(A_ @ cx - X - m.dx).max(), np.abs(A_ @ cy - Y - m.dy).max())
+        np.savez(f"{d}/{v['name']}.npz", d=D.astype('f4'), psf=m.Q, cx=cx, cy=cy, zp=m.zp, ra=r0, de=d0, half=half, res=res, star=np.packbits(hot), t=m.t, m5=m.m5); q = dict(v, t=m.t, m5=round(m.m5, 2), fwhm=round(float(m.p[0] * np.sqrt(abs(np.linalg.det(m.w.pixel_scale_matrix))) * 3600), 2), zpsd=round(m.zpsd, 3), nref=len(use), left=round(float(m.left), 3), sd=round(m.sd, 1), sd_sub=round(float(sd2), 1), masked=round(float(1 - g.mean()), 3), half=half, res=round(float(res), 2), clock=round((m.t - v['listed']) * 24, 2)); out.append(q)
         if os.environ.get('PNG'): np.save(f'{P}dbg_{no}_{len(out)}.npy', np.array([m.d, D, Mo]))
     for f in F:
         if f and os.path.exists(f) and not os.environ.get('KEEPRAW'): os.remove(f)
@@ -110,5 +111,5 @@ if __name__ == '__main__':
             if (key := f'{k[0]}_{k[1]}') in S_: continue
             try: o, i = night(no, N[k], C, d, lg)
             except Exception as e: lg(no, k, 'FAILED', repr(e)[:150]); continue
-            S_[key] = dict(i, dt=round(k[0] + .5 - C.mjd0, 1), images=o); json.dump(S_, open(d + '/nights.json', 'w')); lg(no, k, i, [(q['m5'], q['fwhm'], q['sd'], q['sd_sub'], q['masked'], q['clock']) for q in o], '%.0fs' % (time.time() - t0))
+            S_[key] = dict(i, dt=round(k[0] + .5 - C.mjd0, 1), images=o); json.dump(S_, open(d + '/nights.json', 'w')); lg(no, k, i, [(float(q['m5']), q['fwhm'], q['sd'], q['sd_sub'], q['masked'], q['left'], q['nref']) for q in o], '%.0fs' % (time.time() - t0))
         L = sorted([q for v in S_.values() for q in v.get('images', [])], key=lambda q: q['t']); json.dump(L, open(d + '/list.json', 'w')); lg(no, 'done images', len(L), 'nights', len({int(q['t'] - .2) for q in L}), '%.0fs' % (time.time() - t0))
