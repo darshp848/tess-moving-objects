@@ -1,5 +1,5 @@
 {
- "when": "2026-12-25 03:30 UTC",
+ "when": "2026-12-25 03:31 UTC",
  "note": "After round 1 with a spot on one night only: does the light of the other nights, already measured, follow the orbit through that spot?\n    python survey-p/follow/onehit.py P4\nSupport only. The orbit is fitted to the TESS track and the spot; the other nights are read along it (best sum, S/N per night cut at 8). The same\nreading is done at shifted places that do not overlap. This test was thought of after the spot was seen.",
  "spots": [
   {
@@ -14,6 +14,14 @@
    "expected_sum": 6.5,
    "shifted_places": 24,
    "shifted_as_good": 0,
+   "nights_shifted_apart": {
+    "sets": 1000,
+    "same_reading_here": 6.82,
+    "as_good": 1,
+    "median": 4.44,
+    "p99": 5.94,
+    "max": 6.95
+   },
    "shifted_median": 4.58,
    "shifted_max": 5.08,
    "nights": [
