@@ -1,5 +1,5 @@
 "Fwd" counts tracks as real objects move, "rev" the same search along reversed tracks. The last column is estimated from planted objects of V 20.5 in each field, with the formula of `results/checks/depth_by_field.py`; the two tests with a full set of planted objects gave 0.4 mag less (S42 1-2 slow) and 0.1 mag more or less (S43 1-3). S42 1-2 failed its test and is not well searched.
-- Fast, 14 pixels a day and more: faint asteroids lift the forward count, so the reversed count is not a fair measure there. The 255 forward peaks of S43 2-4 are a cloud of Jupiter Trojans: 210 matched, 36 with asteroid light on the track, 12 unexplained (six of these move like Trojans).
+- Fast, 14 pixels a day and more: faint asteroids lift the forward count, so the reversed count is not a fair measure there. The 255 forward peaks of S43 2-4 are a cloud of Jupiter Trojans: 206 matched, one probably, 36 with asteroid light on the track, 12 unexplained (six of these move like Trojans).
 - All peaks of 7.5 or more, with place, motion and match: `peaks.csv`.
 
 **Known objects found blind** (sound orbits, beyond 4.5 au, 20 days or more on the chip): slow, down to V 22: @SLOWREC@. Fast, down to V 22, without S43 2-4: @FASTREC@. In S43 2-4: 125 of 145 Trojans brighter than V 21.5 (@TROJ@), 38 of 80 at V 21.5 to 22.
@@ -31,17 +31,17 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 | | Sector 83 (September 2024) | Sector 70 (September and October 2023) |
 |---|---|---|
 | Chip, place, z | 1-4 fast (1539.9, 144.3), z 11.0 | 1-3 fast (706.3, 1273.3), z 11.5 |
-| Sky, mid-sector; speed | RA 0.618, Dec +9.406; 12.5 px/day | RA 343.176, Dec +0.986; 10.4 px/day |
+| Sky, mid-sector; speed | RA 0.618, Dec +9.406; 13.4 px/day | RA 343.176, Dec +0.986; 10.5 px/day |
 | V, on the pipeline's scale (about 0.45 too faint) | 21.8 | 22.1 |
 | Shape | point, all eight parts positive | point, seven of eight parts positive |
 
-- **Written before the look:** the box in Sector 70 was pushed at 02:36 UTC; the field was searched at 05:18 to 05:30. The peak lies in it. One bound orbit takes both sectors: probability 0.91, brightness ratio 0.92 of the expected. Chance links expected: 0.03.
+- **Written before the look:** the box in Sector 70 was pushed at 02:36 UTC; the field was searched at 05:18 to 05:30. The peak lies in it. One bound orbit takes both sectors: probability 0.91, brightness ratio 0.92 of the expected. Chance links from shifted forward and reversed peaks: 0 in 65,200 tries (about 75 reached the orbit step). The linked peak itself, moved by 100 to 400 pixels, still links in 3.5% of tries: the test is strict in speed and loose in place along the band.
 - **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. @P1ORBIT@
 - **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: @P1S70@
 - **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. @P1GROUND@
 - **Known?** @P1KNOWN@
-- S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 60 of them known.
-- No reviewer has tried to break the link. **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83.
+- S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 55 of them known, one probably known, 19 with asteroid light on the track.
+- A reviewer (Fable) tried for a short time and did not break the link (`follow/P1review.md`). Its words: "linked candidate in TESS, not seen from the ground". **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83. Inside Sector 83 P1 also drifts 15 pixels across Saturn's path.
 
 ## The other unexplained peaks
 | | Peak | z | What was done | State |

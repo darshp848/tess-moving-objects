@@ -72,3 +72,6 @@ Mt Lemmon 3 to 7 nights within 60 days. DECam images in the viewer (DR11) from A
 - **All ten are off to the north**, by 1.9 to 9.1 arcsec (middle 3.6). Not explained; the region covers it.
 - **Fast control:** Okyrhoe (V 21.1, 13.0 px/day) passes the rules with three nights, 0 of 103 independent copies as good, hits within 0.25 arcsec of JPL (at most five nights allowed).
 - **Second-sector match (`follow/match.py`)** on made-up S70 peaks: 12 orbits drawn from the P1 cloud, with errors of 0.17 px, 0.014 px/day, 10% in distance and 0.15 mag. All 12 are in the box and 10 link. The two lost ones fail the orbit fit. The noise peaks of S83 1-4, used as if they were S70, give 0 links; 0 expected by chance.
+
+## Fourth test, 25 December 2026, 04:49 UTC: `match.py` on a real pair of sectors
+Start: 2003 OP32 as found in S83 1-3 (z 35). Box in S42 1-2, three years earlier, then the match with the blind peaks of that field (the filter for known objects switched off for this test only). Five of its peaks lie in the box; only the right one has an allowed speed, and it links (z 18.0, fit probability 1.00, brightness ratio 1.07, tilt 27.07 deg). Chance links expected: 0 in 15,600 tries with other peaks. OP32 is far brighter than P1, P5 or P6, so this shows that the program works, not how deep it goes.

@@ -1,6 +1,6 @@
 # Sky that was not searched before: result of session survey-p
 
-25 December 2026, 05:41 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
+25 December 2026, 05:42 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
 
 ## Answer
 - **One object beyond Neptune, P4, was found in TESS and seen again from the ground.** It is about 44 au away, near V 22.5. Deep camera images of 2015, 2017 and 2024 show it on one orbit. A second program finds it too, and a reviewer could not break it. It is in none of the lists we checked.
@@ -9,7 +9,7 @@
 - **14 fields, about 1,170 square degrees of fresh sky.** That is as much as 8 or 9 full fields. At the earlier rate (0.17 objects like P4 per fresh field) one or two were to be expected.
 
 ## What was searched
-- 14 fields, 25 field runs (three in the slow range only) in Sectors 42, 43, 44, 70, 82 and 83, between 00:39 and 05:31 UTC. **1,172 square degrees that no earlier field of this survey had covered,** the spoilt Sector 42 left out.
+- 14 fields, 25 field runs (three in the slow range only) in Sectors 42, 43, 44, 70, 82 and 83, between 00:39 and 05:31 UTC. **1,172 square degrees that no earlier field of this survey had covered,** not counting the spoilt Sector 42. (The table counts field by field and with Sector 42: 1,186. S70 1-3 shows most of the sky of S42 1-2 again, in better light.)
 - **The plan changed.** Of the 80 chips of Sectors 42 to 46, only five had less than 30% of their area searched and pointed away from the Sun, and two of these show the same sky. The first test field, S42 1-2, failed: scattered light spoils about a third of that sector, and half of the planted slow objects were found only down to V 20.8 (needed: 21.6). The second, S43 1-3, passed with V 21.65 (slow) and 21.86 (fast), one false signal on reversed and one on shuffled tracks. So a check for scattered light was added before more fields were loaded, and Sectors 82 and 83, by the same rule, took the place of the rest.
 - **The passed test is thin:** the slow limit passes by 0.05 mag; slower than 2.7 pixels a day it is V 21.3. Its known-object part rests on one bright object (Chiron). S42 1-2 found all four known slow objects down to V 21.9, which does not fit its bad planted result; not explained. The 200-second fields of Sectors 82 and 83 had no test with a full set of planted objects, only the usual estimate.
 - Some fields are 45 to 55% old sky (S43 1-1, 1-4, 2-3, 2-4, S44 1-2, 1-4). They are outside the 30% rule and are marked so in `FIELD-RULE.md`.
@@ -47,7 +47,7 @@
 New sky so far: 1186 square degrees.
 
 "Fwd" counts tracks as real objects move, "rev" the same search along reversed tracks. The last column is estimated from planted objects of V 20.5 in each field, with the formula of `results/checks/depth_by_field.py`; the two tests with a full set of planted objects gave 0.4 mag less (S42 1-2 slow) and 0.1 mag more or less (S43 1-3). S42 1-2 failed its test and is not well searched.
-- Fast, 14 pixels a day and more: faint asteroids lift the forward count, so the reversed count is not a fair measure there. The 255 forward peaks of S43 2-4 are a cloud of Jupiter Trojans: 210 matched, 36 with asteroid light on the track, 12 unexplained (six of these move like Trojans).
+- Fast, 14 pixels a day and more: faint asteroids lift the forward count, so the reversed count is not a fair measure there. The 255 forward peaks of S43 2-4 are a cloud of Jupiter Trojans: 206 matched, one probably, 36 with asteroid light on the track, 12 unexplained (six of these move like Trojans).
 - All peaks of 7.5 or more, with place, motion and match: `peaks.csv`.
 
 **Known objects found blind** (sound orbits, beyond 4.5 au, 20 days or more on the chip): slow, down to V 22: 24 of 27; at V 22 to 22.5, 7 of 19. Fast, down to V 22, without S43 2-4: 44 of 54. In S43 2-4: 125 of 145 Trojans brighter than V 21.5 (86%), 38 of 80 at V 21.5 to 22.
@@ -79,17 +79,17 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 | | Sector 83 (September 2024) | Sector 70 (September and October 2023) |
 |---|---|---|
 | Chip, place, z | 1-4 fast (1539.9, 144.3), z 11.0 | 1-3 fast (706.3, 1273.3), z 11.5 |
-| Sky, mid-sector; speed | RA 0.618, Dec +9.406; 12.5 px/day | RA 343.176, Dec +0.986; 10.4 px/day |
+| Sky, mid-sector; speed | RA 0.618, Dec +9.406; 13.4 px/day | RA 343.176, Dec +0.986; 10.5 px/day |
 | V, on the pipeline's scale (about 0.45 too faint) | 21.8 | 22.1 |
 | Shape | point, all eight parts positive | point, seven of eight parts positive |
 
-- **Written before the look:** the box in Sector 70 was pushed at 02:36 UTC; the field was searched at 05:18 to 05:30. The peak lies in it. One bound orbit takes both sectors: probability 0.91, brightness ratio 0.92 of the expected. Chance links expected: 0.03.
+- **Written before the look:** the box in Sector 70 was pushed at 02:36 UTC; the field was searched at 05:18 to 05:30. The peak lies in it. One bound orbit takes both sectors: probability 0.91, brightness ratio 0.92 of the expected. Chance links from shifted forward and reversed peaks: 0 in 65,200 tries (about 75 reached the orbit step). The linked peak itself, moved by 100 to 400 pixels, still links in 3.5% of tries: the test is strict in speed and loose in place along the band.
 - **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. Range of a: 17.3 to 23.3 au.
 - **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: being measured
 - **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. **On the two-sector orbit, with places pushed first, a deep DECam image of 26 August 2024 shows nothing where S/N 31 to 54 was expected,** nor do six deep enough Mt Lemmon nights of 2023 and 2024 (8 to 16 expected, highest 3.7). Each sector's track taken alone fails too. All nights added make a source 5 arcsec wide unlikely; a glow of 10 arcsec or more without a core is not excluded.
 - **Known?** No match: MPC orbits, JPL on both dates, tracklets of 2015 to 2026, published lists, our own signals (`follow/P1known.md`).
-- S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 60 of them known.
-- No reviewer has tried to break the link. **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83.
+- S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 55 of them known, one probably known, 19 with asteroid light on the track.
+- A reviewer (Fable) tried for a short time and did not break the link (`follow/P1review.md`). Its words: "linked candidate in TESS, not seen from the ground". **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83. Inside Sector 83 P1 also drifts 15 pixels across Saturn's path.
 
 ## The other unexplained peaks
 | | Peak | z | What was done | State |
