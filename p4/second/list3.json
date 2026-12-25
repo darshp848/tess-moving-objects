@@ -1,0 +1,242 @@
+[
+ {
+  "id": "R51",
+  "kind": "cfht 12k",
+  "name": "cfht-602495",
+  "chip": "chip03",
+  "radius": 25,
+  "band": "B",
+  "ra": 329.33658,
+  "dec": -7.57523
+ },
+ {
+  "id": "R52",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-g",
+  "chip": "frame",
+  "radius": 25,
+  "band": "g",
+  "ra": 329.25407,
+  "dec": -7.62245
+ },
+ {
+  "id": "R53",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-r",
+  "chip": "frame",
+  "radius": 25,
+  "band": "r",
+  "ra": 329.22793,
+  "dec": -7.62004
+ },
+ {
+  "id": "R54",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-i",
+  "chip": "frame",
+  "radius": 25,
+  "band": "i",
+  "ra": 329.21441,
+  "dec": -7.64023
+ },
+ {
+  "id": "R55",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-r",
+  "chip": "frame",
+  "radius": 25,
+  "band": "r",
+  "ra": 328.68716,
+  "dec": -8.54345
+ },
+ {
+  "id": "R56",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-g",
+  "chip": "frame",
+  "radius": 25,
+  "band": "g",
+  "ra": 329.22817,
+  "dec": -7.6197
+ },
+ {
+  "id": "R57",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-i",
+  "chip": "frame",
+  "radius": 25,
+  "band": "i",
+  "ra": 328.66618,
+  "dec": -8.56237
+ },
+ {
+  "id": "R58",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-g",
+  "chip": "frame",
+  "radius": 25,
+  "band": "g",
+  "ra": 328.66564,
+  "dec": -8.54297
+ },
+ {
+  "id": "R59",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-g",
+  "chip": "frame",
+  "radius": 25,
+  "band": "g",
+  "ra": 328.69365,
+  "dec": -8.55745
+ },
+ {
+  "id": "R60",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-r",
+  "chip": "frame",
+  "radius": 25,
+  "band": "r",
+  "ra": 329.23138,
+  "dec": -7.64936
+ },
+ {
+  "id": "R61",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-i",
+  "chip": "frame",
+  "radius": 25,
+  "band": "i",
+  "ra": 328.68775,
+  "dec": -8.56448
+ },
+ {
+  "id": "R62",
+  "kind": "cfht 12k",
+  "name": "cfht-602494",
+  "chip": "chip03",
+  "radius": 25,
+  "band": "R",
+  "ra": 329.34774,
+  "dec": -7.56986
+ },
+ {
+  "id": "R63",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-r",
+  "chip": "frame",
+  "radius": 25,
+  "band": "r",
+  "ra": 328.71138,
+  "dec": -8.56161
+ },
+ {
+  "id": "R64",
+  "kind": "cfht 12k",
+  "name": "cfht-602495",
+  "chip": "chip03",
+  "radius": 25,
+  "band": "B",
+  "ra": 329.38897,
+  "dec": -7.59468
+ },
+ {
+  "id": "R65",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-r",
+  "chip": "frame",
+  "radius": 25,
+  "band": "r",
+  "ra": 329.21931,
+  "dec": -7.59897
+ },
+ {
+  "id": "R66",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-g",
+  "chip": "frame",
+  "radius": 25,
+  "band": "g",
+  "ra": 328.68692,
+  "dec": -8.54267
+ },
+ {
+  "id": "R67",
+  "kind": "cfht 12k",
+  "name": "cfht-602494",
+  "chip": "chip03",
+  "radius": 25,
+  "band": "R",
+  "ra": 329.36727,
+  "dec": -7.5778
+ },
+ {
+  "id": "R68",
+  "kind": "cfht 12k",
+  "name": "cfht-602494",
+  "chip": "chip03",
+  "radius": 25,
+  "band": "R",
+  "ra": 329.37899,
+  "dec": -7.57661
+ },
+ {
+  "id": "R69",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-i",
+  "chip": "frame",
+  "radius": 25,
+  "band": "i",
+  "ra": 329.21833,
+  "dec": -7.59659
+ },
+ {
+  "id": "R70",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-r",
+  "chip": "frame",
+  "radius": 25,
+  "band": "r",
+  "ra": 328.69297,
+  "dec": -8.52853
+ },
+ {
+  "id": "R71",
+  "kind": "cfht 12k",
+  "name": "cfht-602495",
+  "chip": "chip03",
+  "radius": 25,
+  "band": "B",
+  "ra": 329.36634,
+  "dec": -7.57918
+ },
+ {
+  "id": "R72",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-i",
+  "chip": "frame",
+  "radius": 25,
+  "band": "i",
+  "ra": 329.22734,
+  "dec": -7.62046
+ },
+ {
+  "id": "R73",
+  "kind": "sdss frame",
+  "name": "sdss-1659-2-158-i",
+  "chip": "frame",
+  "radius": 25,
+  "band": "i",
+  "ra": 328.68534,
+  "dec": -8.54251
+ },
+ {
+  "id": "R74",
+  "kind": "sdss frame",
+  "name": "sdss-2576-5-52-g",
+  "chip": "frame",
+  "radius": 25,
+  "band": "g",
+  "ra": 329.21014,
+  "dec": -7.62999
+ }
+]

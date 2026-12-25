@@ -3,7 +3,7 @@ prints a table for p4/pred and writes S/pred_NAME.json for the measuring program
 import sys, os, json, numpy as np, core, ours, path; from astropy.time import Time
 S = os.environ['S']
 def orbit(P): g = ours.ground(P); fr, p, c, ok, V = ours.solve(g); return ours.pack('P4', g, fr, p, c, ok, V, len(P))
-COL = dict(path.COL, g=.6, J=-1.3)
+COL = dict(path.COL, g=.6, J=-1.3, R=-.2, B=1.2)
 if __name__ == '__main__':
     P = json.load(open(sys.argv[1])); L = json.load(open(sys.argv[2])); o = orbit(P); print('Orbit: %d positions, %s to %s; chi-square %.1f of %d, a %.3f, e %.4f, i %.3f' % (len(P), P[0]['utc_mid'][:10], P[-1]['utc_mid'][:10], o['chi2'], o['dof'], o['el']['a'], o['el']['e'], o['el']['i']), file=sys.stderr)
     g = path.geom(o, [ours.iso(p['utc_mid']) for p in P], 'W84'); v = [p['mag'] - q['dm'] for p, q in zip(P, g) if p['band'] in 'ri']; h = float(np.median(v)); out = {}
