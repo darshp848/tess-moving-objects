@@ -195,3 +195,5 @@ No ground image was opened for any of these. Halves are z in the first and secon
 **Best next test: Sector 55, camera 1, CCD 4.** It is the only other sector that holds the orbit, for the whole sector: at mid-sector x 922 to 1201, y 31 to 61, moving about 13 px/day, in a band about 2 px wide close to the lower edge. Places at nine times and 300 orbits: `P1r2/tess_places.json`. A TESS signal there would mean that the light is real, whatever its form.
 
 **P6: no link in S70 1-3.** No peak in its box has a speed that fits; 0.03 chance links expected. That chip held 74% of its orbits. P6 stays open, with less support.
+
+**P1 in Sector 55, 25 December 2026, 06:05 UTC:** targeted sum along the band not passed (S/N 2.2, needed 5), but only 1.7 was to be expected there, so it says nothing either way (`P1r2/s55.md`). P1 stays a two-sector TESS link that the ground does not show.

@@ -1,25 +1,25 @@
 {
- "when": "2026-12-25 05:53 UTC",
+ "when": "2026-12-25 06:04 UTC",
  "bins": 210,
  "bins_used": 203,
  "paths": 1946,
  "displaced_bands": 149,
- "scatter": 2.81,
+ "scatter": 2.71,
  "expected_sn": 1.7,
- "best_sn": 2.57,
- "displaced_as_high": 128,
- "displaced_median": 3.25,
- "displaced_max": 6.61,
- "chance": 0.86,
+ "best_sn": 2.23,
+ "displaced_as_high": 142,
+ "displaced_median": 3.17,
+ "displaced_max": 6.79,
+ "chance": 0.953,
  "best_path_middle": [
-  1120.0,
-  51.5
+  1233.6,
+  65.1
  ],
  "across": -1,
- "flux_e_s": 0.65,
+ "flux_e_s": 0.48,
  "halves": [
-  1.3,
-  2.6
+  0.5,
+  2.5
  ],
  "passes": false
 }

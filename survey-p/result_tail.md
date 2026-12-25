@@ -39,6 +39,7 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 - **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. @P1ORBIT@
 - **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: @P1S70@
 - **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. @P1GROUND@
+- **Sector 55** (August 2022): not seen, but it should reach only S/N 1.7 in those rows, so this says nothing.
 - **Known?** @P1KNOWN@
 - S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 55 of them known, one probably known, 19 with asteroid light on the track.
 - A reviewer (Fable) tried for a short time and did not break the link (`follow/P1review.md`). Its words: "linked candidate in TESS, not seen from the ground". **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83. Inside Sector 83 P1 also drifts 15 pixels across Saturn's path.

@@ -1,0 +1,40 @@
+01:21:34 pushed f30c3ab2 survey-p: claim s0083_1_4
+01:21:34 load s0083_1_4
+01:23:19 load s0083_1_4
+01:52:30 loaded s0083_1_4 0 1751s
+01:52:32 pushed 2e5350cc survey-p: claim s0043_2_4
+01:52:32 load s0043_2_4
+02:01:38 loaded s0043_2_4 0 546s
+02:01:41 pushed 2033f83d survey-p: claim s0043_1_4
+02:01:41 load s0043_1_4
+02:11:23 loaded s0043_1_4 0 582s
+02:12:11 pushed 77a22902 survey-p: claim s0083_1_3
+02:12:11 load s0083_1_3
+02:39:22 loaded s0083_1_3 0 1630s
+02:44:08 pushed 6d63ebd4 survey-p: claim s0044_1_4
+02:44:08 load s0044_1_4
+02:55:50 loaded s0044_1_4 0 701s
+02:55:53 pushed a01f2525 survey-p: claim s0043_1_1
+02:55:53 load s0043_1_1
+03:07:35 loaded s0043_1_1 0 702s
+03:07:37 pushed 9dd85db8 survey-p: claim s0082_1_4
+03:07:37 load s0082_1_4
+03:48:15 loaded s0082_1_4 0 2437s
+03:48:17 pushed 97ac05d6 survey-p: claim s0043_2_3
+03:48:17 load s0043_2_3
+04:02:00 loaded s0043_2_3 0 823s
+04:02:02 pushed a0c02776 survey-p: claim s0070_1_3
+04:02:02 load s0070_1_3
+04:20:31 loaded s0070_1_3 0 1109s
+04:20:33 pushed 2a3087a2 survey-p: claim s0082_1_3
+04:20:33 load s0082_1_3
+04:42:36 loaded s0082_1_3 0 1322s
+04:42:38 pushed 8db9e9ab survey-p: claim s0044_1_2
+04:42:38 load s0044_1_2
+04:54:06 loaded s0044_1_2 0 688s
+04:54:09 pushed 76c27476 survey-p: claim s0042_2_2
+04:54:09 load s0042_2_2
+05:02:54 loaded s0042_2_2 0 525s
+05:02:54 load s0070_1_3
+05:18:09 loaded s0070_1_3 0 915s
+05:18:09 loader stops

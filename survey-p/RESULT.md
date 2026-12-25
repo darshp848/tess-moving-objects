@@ -1,6 +1,6 @@
 # Sky that was not searched before: result of session survey-p
 
-25 December 2026, 05:43 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
+25 December 2026, 06:04 UTC. AI sessions (Claude Opus and Claude Fable) did the search, the checks, the review and this text. **No astronomer has checked any of it.** Nothing was sent to anyone. "No match" means only: not in the lists of `KNOWN-DESK.md`, read on 25 December 2026. Others may know these objects.
 
 ## Answer
 - **One object beyond Neptune, P4, was found in TESS and seen again from the ground.** It is about 44 au away, near V 22.5. Deep camera images of 2015, 2017 and 2024 show it on one orbit. A second program finds it too, and a reviewer could not break it. It is in none of the lists we checked.
@@ -87,6 +87,7 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 - **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. Range of a: 17.3 to 23.3 au.
 - **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: S/N 7.3 (7 was needed), highest of 2,730 shifted paths 3.8. That is a narrow pass: with the ordinary standard deviation it is 6.8, and other star subtractions give 5.4 and 8.4. Its own orbit from both sectors agrees (a 19.6 au, 17.4 to 23.4).
 - **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. **On the two-sector orbit, with places pushed first, a deep DECam image of 26 August 2024 shows nothing where S/N 31 to 54 was expected,** nor do six deep enough Mt Lemmon nights of 2023 and 2024 (8 to 16 expected, highest 3.7). Each sector's track taken alone fails too. All nights added make a source 5 arcsec wide unlikely; a glow of 10 arcsec or more without a core is not excluded.
+- **Sector 55** (August 2022): not seen, but it should reach only S/N 1.7 in those rows, so this says nothing.
 - **Known?** No match: MPC orbits, JPL on both dates, tracklets of 2015 to 2026, published lists, our own signals (`follow/P1known.md`).
 - S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 55 of them known, one probably known, 19 with asteroid light on the track.
 - A reviewer (Fable) tried for a short time and did not break the link (`follow/P1review.md`). Its words: "linked candidate in TESS, not seen from the ground". **Status: a link between two TESS sectors that the ground contradicts.** Still possible: a wide glow, or something inside TESS. It is not a reflection at a fixed distance from Saturn, which moves almost like it: the offset between the two is 13.9 and 9.3 deg in Sector 70, and 19.4 and 10.6 deg in Sector 83. Inside Sector 83 P1 also drifts 15 pixels across Saturn's path.
@@ -118,5 +119,5 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 
 ## Next steps
 1. Somebody who measures such objects should look at the DECam images of P4 (`follow/P4r3/P4_decam_2017.png`, `follow/P4second/decam_stamps.png`). **Then the owner decides** whether to report it.
-2. P1 needs one deep image. Sector 55 camera 1 chip 4 holds its whole path (`follow/P1r2/tess_places.json`).
+2. P1 needs one deep image. No TESS sector is left that would show it well: Sector 55 holds its path, but P1 should reach only S/N 1.7 there (nothing was seen, which proves nothing; `follow/P1r2/s55.md`).
 3. The rest of Sectors 82 and 83 (S83 1-1, 1-2, S82 1-1): fresh sky, little scattered light, no Trojan flood.
