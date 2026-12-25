@@ -1,0 +1,7 @@
+images 48 span min 77.3 mid MJD 59584.31808
+moved places 40 scatter of the aperture sum 1047.3, highest 143.8 sigma
+predicted motion  images 48  S/N 8.8  peak at +0 +0 px (pixel 1.39 arcsec)
+reversed motion   images 48  S/N -0.4  peak at +0 -2 px (pixel 1.39 arcsec)
+no motion         images 48  S/N 1.0  peak at +0 +2 px (pixel 1.39 arcsec)
+early half        images 24  S/N 5.1  peak at +0 +0 px (pixel 1.39 arcsec)
+late half         images 24  S/N 7.3  peak at +0 +0 px (pixel 1.39 arcsec)

@@ -134,3 +134,49 @@ What I checked: the recovery numbers in the work files, which images are of one 
 - The densities in section 3 are assumptions.
 - The reruns of F1 with the repaired cloud.
 - Why five chips are missing from the viewer's list.
+
+# C25 (S47 1-4 fast, 1282.7, 1127.3): review
+
+Written 25 December 2026, 03:08 to 03:20 UTC, same reviewer. **AI sessions did all of this. No astronomer has checked it. Nothing was sent to anyone.** Code: `open/code/review/c25.py`, `c25map.py`, `c25stack.py`; outputs in `out/` (`c25_peaks.json`, `c25_stack.png`, `c25_stack.log`, `sb_C25.log.txt`). The joint sum of six more Mt Lemmon nights was still being computed and is not in this review.
+
+**Verdict: stands, with changes.** A star-like source moves through the 48 Mt Lemmon images of 5 January 2022 at the place and with the motion that the TESS track of Sector 47 asks for. Status by the project's words: a linked candidate, one ground night, no single image shows it.
+
+**Weakest points.** (1) No single image reaches S/N 5 (about 2.4 each); the pass rests on a rule added for this night. (2) The night lies inside Sector 47, so it is not an observation at a later time. (3) The two moved clouds in Sector 46 that are as high as the signal were not looked into, by the session or by me. (4) The source is 0.3 to 0.7 mag brighter than TESS gives.
+
+## The six questions
+
+1. **Is the rule for the night fair?** Yes in substance, with a change of wording. It was pushed at 02:55:26; the first cut-out was written at 02:55:28. The sum uses one fixed motion from the orbit and one region, so it has none of the many trials of a search over motions, which is why the ZTF sums stay excluded. But it is a rule change made for one signal after its Sector 46 result was known, and it stands only in `open/pred/C25.md`. It should be a dated line in `open/RULES.md`, and the result line should say "sum of 48 images of one night", not "single images".
+2. **The 3 of 476 moved regions that pass** (`c25map.py`, from the session's saved map and Gaia DR3). The map holds 14 peaks of S/N 5 or more; 5 have both half-nights at 3 or more: the source itself (16.5) and four others. All four are star residue: S/N 9.3 at 127.63127 +31.52371, 29 arcsec from a star of G 11.9 (my own sum at that place gives large negative values, the mark of a bright star's wings; the deep Legacy Surveys picture is empty there); 5.6 at 9.6 arcsec from the same star; 5.5 at 6 arcsec from a G 16.5 star; 5.4 at 5 arcsec from a G 15.7 star. None is a listed asteroid. The source itself is 22 arcsec from the nearest Gaia star (G 15.3), the Legacy Surveys picture is empty at its place (g, r, z under 1 sigma), and no moved region is as high (highest 9.3).
+3. **An unlisted ordinary asteroid by chance?**
+   - The Sector 47 track alone (no Sector 46, no ground place) puts the object, seen from Mt Lemmon at that hour, 7 arcsec from the source (cloud minus source 3.5 W, 6.2 N; 1 sigma 6.9 x 6.9) and gives a motion of 12.97 +- 0.06 W, 4.02 +- 0.05 N arcsec/hour (`c25.py`). The session measures the motion of the source to 0.2 arcsec/hour of that. So place and motion agree: four numbers.
+   - Distances: the Sector 47 cloud holds only 5.05 to 6.22 au from TESS (95%); none of 3,000 members is nearer than 4.5 au. With the ground place: 6.37 au from the Sun, a 12.5; with Sector 46 as well the session finds a 14.2, q 6.1. A belt asteroid does not fit the TESS track at any distance.
+   - What the field holds: SkyBoT and JPL list 7 asteroids within 0.15 to 0.2 degrees at that hour. They move 27 to 45 arcsec/hour westward, two to three times faster. In this sum such an object is a streak of 20 arcsec or more, not a round peak (the source is 1.09 star widths).
+   - Chance, by estimate: an unrelated object must lie within about 21 arcsec (1.1e-4 square degrees) and share the motion to about 0.5 arcsec/hour, which at this place in the sky needs a distance beyond 5 au. With 0.1 such objects per square degree to G 22.5 (my assumption, set high): about 1 in 100,000. By the map alone: no other clean round peak in 0.054 square degrees, so under 1 in 477 by count.
+4. **Are Sector 46 and Sector 47 one object?** Consistent, but weakly tested. The orbit through Sector 47 and the ground place alone predicts the three Sector 46 points with errors of 288 x 91, 122 x 53 and 29 x 16 arcsec (1 sigma); the Sector 46 points lie 62, 38 and 12 arcsec from it, all under 1 sigma. The Sector 46 peak (pixel 1942, 1397) sits 0.5 pixel outside the 95% edge of the box pushed at 00:23. The moved clouds in Sector 46 have a 95% level of 3.9 and a highest value of 9.3, so the two that reach 8.2 are not noise: they run over something real (an asteroid or a star residue). **I did not find out what; that needs the TESS frames, and I was asked to use little computing.** Its stated chance, 3 in 301, is just under 1 in 100. Sector 45 did not pass (4.8). C25 does not need Sector 46 for the ground match, but rule 1 does need it (one ground night plus a second sector).
+5. **Push times against file times.** Sector 46 box pushed 00:23:47, result 02:51:21. Sector 45 box pushed 02:51:21, result file 02:59:35. Mt Lemmon place and rule pushed 02:55:26, cut-outs written 02:55:28 to 02:55:54, map 02:58:29. Places for the 1.5 m nights pushed 03:06:09, result of 4 January 03:07:10. All in order. The Sector 46 result file was written again at 03:01, so its earliest time cannot be read from the file.
+6. **Known objects.** SkyBoT (0.2 degrees, seen from I52): nearest listed object 2020 RZ68 at 307 arcsec, moving 33 W, 13 N arcsec/hour. JPL sb_ident (0.15 degree box): the same, 306 arcsec; no comet within 1,800 arcsec. **Nothing listed at the place.** MPC services not tried.
+
+## My own sum (`c25stack.py`, no code of the session)
+
+Stamps at the moving place, minus the median of the same sky place in images more than 18 minutes away, summed without weights; noise from 40 moved places.
+
+| Sum | S/N at the place |
+|---|---|
+| along the predicted motion | 8.8, peak on the predicted pixel |
+| along the reversed motion | -0.4 |
+| without motion | 1.0 |
+| early half, late half | 5.1, 7.3, both on the same pixel |
+
+Lower than the session's 16.5 because the sum is crude (no weights, no fit of the star light), but the source is there, compact, and moves. Picture: `out/c25_stack.png`.
+
+## Changes asked for
+
+- Put the one-night rule into `open/RULES.md` as a dated change and call the result a sum.
+- Say that 5 January 2022 lies inside Sector 47, and that the place follows from Sector 47 alone to 7 arcsec.
+- Look at the two high moved clouds of Sector 46 before the 0.010 is used.
+- State the brightness gap: G 21.7 to 21.95 on the ground against V 22.4 to 22.6 from TESS.
+- "The three moved regions that pass were not looked at one by one": they are star residue (above).
+
+## Not checked
+
+The TESS sums of Sectors 46 and 45 themselves; the 1.5 m nights (4 January: S/N 4.2, not counted by the session); zero point of the Mt Lemmon sum; shape beyond the session's width; the second program for C25, which rule 8 still asks for; MPC lists.

@@ -1,0 +1,9 @@
+C25 2022-01-05_07:38:01 kind a place 127.63354 31.54509 objects in box: 7
+C25 2022-01-05_07:38:01 kind c place 127.63354 31.54509 objects in box: 2610
+   182010 (1999 XT133)          dist 390 arcsec {'Visual magnitude (V)': '19.5', 'RA rate ("/h)': '-3.555E+01', 'Dec rate ("/h)': '1.255E+01'}
+   275421 (2011 CJ9)            dist 388 arcsec {'Visual magnitude (V)': '20.4', 'RA rate ("/h)': '-2.897E+01', 'Dec rate ("/h)': '3.592E+00'}
+   677552 (2016 XN10)           dist 440 arcsec {'Visual magnitude (V)': '21.4', 'RA rate ("/h)': '-2.855E+01', 'Dec rate ("/h)': '1.776E+01'}
+   (2017 XO88)                  dist 489 arcsec {'Visual magnitude (V)': '21.7', 'RA rate ("/h)': '-3.263E+01', 'Dec rate ("/h)': '2.108E+01'}
+   (2020 HZ9)                   dist 408 arcsec {'Visual magnitude (V)': '22.4', 'RA rate ("/h)': '-4.514E+01', 'Dec rate ("/h)': '4.072E+01'}
+   (2020 RZ68)                  dist 306 arcsec {'Visual magnitude (V)': '22.7', 'RA rate ("/h)': '-3.393E+01', 'Dec rate ("/h)': '1.311E+01'}
+   (2025 SG159)                 dist 420 arcsec {'Visual magnitude (V)': '23.2', 'RA rate ("/h)': '-2.786E+01', 'Dec rate ("/h)': '1.003E+01'}
