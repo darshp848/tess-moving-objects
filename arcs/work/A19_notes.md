@@ -29,6 +29,7 @@ NSC DR2 (NOIRLab) lists single detections within 0.15" of the places of our orbi
 ## Checks
 - **Second program,** written by a session that knew only image names and places rounded to 2": all 15 agree within 0.035", except 1534610p (0.17", 0.9 sigma). It finds S/N under 5 for 286349 and 414278.
 - **Empty on other nights:** every place, S/N at most 2.7 within 1" (rule 3.5), on two or more nights deep enough; for 3 April 2013 only on one.
+- **Time:** eight known asteroids in five exposures (2013 to 2019), on other chips, lie within 5 s and 0.08" of JPL. Not checked: 28 March 2012, 19 February 2014, 26 January 2021.
 - **Chance:** in 530,553 square arcsec of an image of 5 March 2014, 34 star-like sources of like brightness are absent on the night before (A19 among them, and real asteroids). That is 6.4e-5 per square arcsec. We searched 1.5" around each place in 37 images: 0.017 unrelated sources expected in all. With the larger ellipse of the rules it would be about 0.04 (reviewer). Clause (c) of the rules, under 0.01, is **not** met; the second way is (two or more nights: there are nine).
 - **We searched a radius of 1.5"**, not the larger ellipse that the rules allow. For 2005, 2012 and 2013 the error of the old orbit along the path was 0.9 to 2.8". After the 2014 images it was under 0.2".
 

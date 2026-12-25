@@ -1,0 +1,164 @@
+{
+"decam-289843-N13": {
+"mid": "2014-03-05T03:56:17.530",
+"names": [
+"81298",
+"89034"
+],
+"measured": [
+{
+"name": "81298",
+"V": "18.488",
+"sn": 321.4,
+"along": 0.059,
+"across": -0.048,
+"speed_arcsec_per_s": 0.01337,
+"trail_arcsec": 2.14,
+"time_error_s": 4.4,
+"orbit_err_3sigma": [
+"0.004",
+"0.001"
+]
+},
+{
+"name": "89034",
+"V": "18.835",
+"sn": 248.1,
+"along": 0.031,
+"across": -0.023,
+"speed_arcsec_per_s": 0.01075,
+"trail_arcsec": 1.72,
+"time_error_s": 2.9,
+"orbit_err_3sigma": [
+"0.005",
+"0.003"
+]
+}
+]
+},
+"decam-193623-N26": {
+"mid": "2013-04-03T04:31:15.574",
+"names": [
+"23892"
+],
+"measured": [
+{
+"name": "23892",
+"V": "18.388",
+"sn": 245.7,
+"along": -0.006,
+"across": -0.009,
+"speed_arcsec_per_s": 0.00908,
+"trail_arcsec": 0.91,
+"time_error_s": -0.7,
+"orbit_err_3sigma": [
+"0.003",
+"0.002"
+]
+}
+]
+},
+"decam-420185-S16": {
+"mid": "2015-03-10T04:27:45.737",
+"names": [
+"79531"
+],
+"measured": [
+{
+"name": "79531",
+"V": "18.953",
+"sn": 122.0,
+"along": 0.012,
+"across": 0.007,
+"speed_arcsec_per_s": 0.01156,
+"trail_arcsec": 0.35,
+"time_error_s": 1.1,
+"orbit_err_3sigma": [
+"0.007",
+"0.005"
+]
+}
+]
+},
+"decam-420185-S2": {
+"mid": "2015-03-10T04:27:45.737",
+"names": [
+"82273"
+],
+"measured": [
+{
+"name": "82273",
+"V": "18.936",
+"sn": 156.3,
+"along": 0.005,
+"across": -0.002,
+"speed_arcsec_per_s": 0.01102,
+"trail_arcsec": 0.33,
+"time_error_s": 0.5,
+"orbit_err_3sigma": [
+"0.005",
+"0.002"
+]
+}
+]
+},
+"decam-862902-N20": {
+"mid": "2019-06-06T23:08:52.307",
+"names": [
+"7965"
+],
+"measured": [
+{
+"name": "7965",
+"V": "16.217",
+"sn": 1538.5,
+"along": 0.032,
+"across": 0.007,
+"speed_arcsec_per_s": 0.0171,
+"trail_arcsec": 1.54,
+"time_error_s": 1.9,
+"orbit_err_3sigma": [
+"0.001",
+"0.001"
+]
+}
+]
+},
+"decam-414278-N15": {
+"mid": "2015-02-25T09:05:17.088",
+"names": [
+"165808",
+"193216"
+],
+"measured": [
+{
+"name": "165808",
+"V": "19.004",
+"sn": 134.9,
+"along": -0.04,
+"across": -0.004,
+"speed_arcsec_per_s": 0.00837,
+"trail_arcsec": 0.25,
+"time_error_s": -4.7,
+"orbit_err_3sigma": [
+"0.004",
+"0.006"
+]
+},
+{
+"name": "193216",
+"V": "18.789",
+"sn": 108.6,
+"along": 0.007,
+"across": -0.027,
+"speed_arcsec_per_s": 0.01822,
+"trail_arcsec": 0.55,
+"time_error_s": 0.4,
+"orbit_err_3sigma": [
+"0.011",
+"0.003"
+]
+}
+]
+}
+}

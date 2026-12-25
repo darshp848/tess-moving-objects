@@ -1,7 +1,7 @@
 """Writes arcs/RESULT.md: text by hand, tables from the data files."""
 import json, pred
 R = pred.R; P = json.load(open(R / 'positions.json')); O = {o: json.load(open(R / f'work/{o}_orbit.json')) for o in ('A13', 'A19', 'A32', 'A5', 'A27', 'A2', 'A24')}; F = json.load(open(R / 'work/A19_fits.json'))
-A = json.load(open('/tmp/w/m/out/asteroids.json')); ast = [(i, a) for i, v in A.items() for a in v['measured'] if a['sn'] > 8 and abs(a['across']) < 1]
+A = json.load(open(R / 'work/A19_asteroids.json')); ast = [(i, a) for i, v in A.items() for a in v['measured'] if a['sn'] > 8 and abs(a['across']) < 1]
 def worst(o, w): g = max(O[o][w]['groups'], key=lambda g: g['shift_3sigma_arcsec']); return f"{g['shift_3sigma_arcsec']:.1f} ({g['group'][:10]})"
 T = open(R / 'code/result_text.md').read(); L = []
 for o in ('A19', 'A32', 'A5', 'A24'):
@@ -19,4 +19,4 @@ for o in ('A19', 'A13', 'A32', 'A5', 'A24', 'A27', 'A2'):
     for r in d:
         if any(k in str(r['status']) for k in ('listed', 'cannot', 'not reachable', 'reported', 'not opened', 'not usable', 'left out', 'off the', 'known', 'failed before', 'test only', 'in a gap', 'not searched', 'outside', 'not reached')): continue
         ms = r.get('measured_sn', r.get('measured_sn_or_limit')); lim = r.get('limit_5sigma'); L.append(f"| {o} | {r['utc'][:16]} | {r['telescope']} | {r['id']} | {r['band']} | {'' if ms is None else ms} | {'' if lim is None else lim} | {r['status']} | {r['reason']} |")
-T = T.replace('@OPENED@', '\n'.join(L)); T = T.replace('@AST@', '; '.join(f"{i} asteroid {a['name']}: {a['time_error_s']:+.0f} s ({a['along']:+.2f}\" along, {a['across']:+.2f}\" across)" for i, a in ast) or 'none measured'); open(R / 'RESULT.md', 'w').write(T); print(len(T), len(L)); import collections; print(collections.Counter(x.split('|')[1] + x.split('|')[8] for x in L))
+T = T.replace('@OPENED@', '\n'.join(L)); T = T.replace('@AST@', f"A19, {len(ast)} asteroids in {len({i.split('-')[1] for i, a in ast})} exposures of 2013, 2014, 2015 (two) and 2019, on other chips: " + ', '.join(f"{a['time_error_s']:+.0f}" for i, a in ast) + ' s; none is more than 0.08 arcsec from its place at JPL (`work/A19_asteroids.json`)'); open(R / 'RESULT.md', 'w').write(T); print(len(T), len(L)); import collections; print(collections.Counter(x.split('|')[1] + x.split('|')[8] for x in L))

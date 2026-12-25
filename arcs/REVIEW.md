@@ -82,3 +82,15 @@ No. For A19 and A32 the published positions fit their own orbits (largest residu
 6. Look at why the planted-copy errors are too large; do not shrink them without a test.
 7. A13 notes: add the 0.01 mag margin, the low early years, the 2015 image and the chi-square of 17.2.
 8. Measure or name DECam 916609.
+
+## What the lead session did about it (added by the lead session, 25 December 2026)
+The review above is unchanged. It saw 14 added positions of A19; there are 15 now.
+1. `work/A19_notes.md` lists every image that was opened and left out, with its miss. `EXPOSURES.md` lists all.
+2. The two 2012 entries now give the miss from the old orbit alone.
+3. The planted-copy clause of rule 2 is applied to all images (dated line in `RULES.md`). It lets in 286349. The orbit is given both ways in `RESULT.md`.
+4. All A19 entries have a list of faults, with rules 3, 5 and 8 named where they are weak.
+5. The summed chance for A19 is given: 0.02 to 0.04, over the limit of clause (c); the claim rests on several nights.
+6. **Not solved:** why the planted-copy errors are too large. Named as a doubt.
+7. The doubts about the A13 sum are in its notes and in `RESULT.md`.
+8. 916609 was measured: S/N 6.9, within 0.05 arcsec of the orbit, left out for flagged pixels.
+9. The second program has now measured every accepted position (`work/second_measurement.json`).

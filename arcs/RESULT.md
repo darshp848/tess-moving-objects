@@ -97,7 +97,7 @@ For A13 the two sums ask for a place 4.2 arcsec east and 1.5 south of this one, 
 - **Others see A19 too:** the public catalogue NSC DR2 lists detections within 0.15 arcsec of our orbit on 19 February, 4 and 5 March 2014 and 10 March 2015.
 - **Chance:** in all images opened for A19 we expect 0.02 to 0.04 unrelated sources near the places. That is above our limit of 0.01, so our rule asks for two nights; there are nine. For A32: under 0.0002 per image, and the source moves.
 - **Empty on other nights:** all places. For A19 on 3 April 2013 only one other night is deep enough.
-- **Time against known asteroids:** none measured. A32, 2005: one asteroid gives +7 +- 2 s, which would move A32 by 0.004 arcsec. A5, 2015: three asteroids, -5 +- 4 s. The other images were not checked; the header time stands.
+- **Time against known asteroids:** A19, 8 asteroids in 5 exposures of 2013, 2014, 2015 (two) and 2019, on other chips: +4, +3, -1, +1, +0, +2, -5, +0 s; none is more than 0.08 arcsec from its place at JPL (`work/A19_asteroids.json`). A32, 2005: one asteroid gives +7 +- 2 s, which would move A32 by 0.004 arcsec. A5, 2015: three asteroids, -5 +- 4 s. Not checked: 28 March 2012, 19 February 2014, 26 January 2021 and A24; there the header time stands.
 
 ## Exists, but cannot be reached from here
 Somebody with access could fetch these. Exact lists with places: `EXPOSURES.md`.

@@ -114,8 +114,17 @@
     "code2_sn": 6.6,
     "faults": [
      "S/N 6.0",
-     "rule 3: only one other night (16 December 2018) is deep enough by our estimate; four more nights are empty at S/N 2.4 or less but shallower",
-     "time not checked with an asteroid in this image"
+     "rule 3: only one other night (16 December 2018) is deep enough by our estimate; four more nights are empty at S/N 2.4 or less but shallower"
+    ],
+    "asteroid_check": [
+     {
+      "name": "23892",
+      "sn": 245.7,
+      "along_arcsec": -0.006,
+      "across_arcsec": -0.009,
+      "time_error_s": -0.7,
+      "trail_arcsec": 0.91
+     }
     ]
    },
    {
@@ -153,6 +162,7 @@
     "faults": [
      "0.43 arcsec (2.7 sigma) east of the orbit",
      "S/N 5.3 in the first program, 4.5 in the second",
+     "g 22.4, 0.9 mag brighter than two weeks later: noise or a faint fixed source may have a part in it",
      "let in by the planted-copy clause of rule 2 after the review; the orbit is given with and without it",
      "time not checked with an asteroid in this image"
     ]
@@ -336,8 +346,24 @@
     "code2_dra": -0.013,
     "code2_ddec": -0.004,
     "code2_sn": 13.8,
-    "faults": [
-     "time not checked with an asteroid in this image"
+    "faults": [],
+    "asteroid_check": [
+     {
+      "name": "81298",
+      "sn": 321.4,
+      "along_arcsec": 0.059,
+      "across_arcsec": -0.048,
+      "time_error_s": 4.4,
+      "trail_arcsec": 2.14
+     },
+     {
+      "name": "89034",
+      "sn": 248.1,
+      "along_arcsec": 0.031,
+      "across_arcsec": -0.023,
+      "time_error_s": 2.9,
+      "trail_arcsec": 1.72
+     }
     ]
    },
    {
@@ -409,8 +435,25 @@
     "code2_ddec": 0.014,
     "code2_sn": 4.4,
     "faults": [
-     "S/N 5.7 in the first program, 4.4 in the second",
-     "time not checked with an asteroid in this image"
+     "S/N 5.7 in the first program, 4.4 in the second"
+    ],
+    "asteroid_check": [
+     {
+      "name": "165808",
+      "sn": 134.9,
+      "along_arcsec": -0.04,
+      "across_arcsec": -0.004,
+      "time_error_s": -4.7,
+      "trail_arcsec": 0.25
+     },
+     {
+      "name": "193216",
+      "sn": 108.6,
+      "along_arcsec": 0.007,
+      "across_arcsec": -0.027,
+      "time_error_s": 0.4,
+      "trail_arcsec": 0.55
+     }
     ]
    },
    {
@@ -482,8 +525,24 @@
     "code2_dra": -0.007,
     "code2_ddec": 0.008,
     "code2_sn": 8.6,
-    "faults": [
-     "time not checked with an asteroid in this image"
+    "faults": [],
+    "asteroid_check": [
+     {
+      "name": "79531",
+      "sn": 122.0,
+      "along_arcsec": 0.012,
+      "across_arcsec": 0.007,
+      "time_error_s": 1.1,
+      "trail_arcsec": 0.35
+     },
+     {
+      "name": "82273",
+      "sn": 156.3,
+      "along_arcsec": 0.005,
+      "across_arcsec": -0.002,
+      "time_error_s": 0.5,
+      "trail_arcsec": 0.33
+     }
     ]
    },
    {
@@ -519,8 +578,17 @@
     "code2_ddec": 0.001,
     "code2_sn": 7.1,
     "faults": [
-     "narrow and long in the free fit of the second program (width 0.47, axis ratio 2.1), normal in the first (0.95; plain Gaussian axis ratio 1.36); a cosmic ray on top is possible",
-     "time not checked with an asteroid in this image"
+     "narrow and long in the free fit of the second program (width 0.47, axis ratio 2.1), normal in the first (0.95; plain Gaussian axis ratio 1.36); a cosmic ray on top is possible"
+    ],
+    "asteroid_check": [
+     {
+      "name": "7965",
+      "sn": 1538.5,
+      "along_arcsec": 0.032,
+      "across_arcsec": 0.007,
+      "time_error_s": 1.9,
+      "trail_arcsec": 1.54
+     }
     ]
    },
    {
