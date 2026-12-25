@@ -48,3 +48,21 @@ Sectors 51 and 55: not looked at properly. The step for other TESS sectors was r
 - The orbit from two nights stays loose; e is not measured.
 - Not in the program, to be done by hand: round 2, the match with a peak in a second TESS sector, the extra image asked for when all hits are single images, and the "false" and "not supported" labels.
 - About one minute per night while the search runs.
+
+## Second test, 25 December 2026, 01:56 to 02:18 UTC: real TESS peaks of known objects, repaired chance count
+Start: only the track of the blind search of tonight. Images as in the rules. These numbers were made before point 5 of the rule change (start track moved by at most 3 arcsec here) and were not run again.
+
+| Peak | Object | z | JPL minus our place at mid-sector, arcsec | JPL place in units of the 95% region, day -60 to +60 | Result | Hits minus JPL, arcsec |
+|---|---|---|---|---|---|---|
+| S42 1-2 slow | 523724 (2014 MA70), V 21.4 | 10.5 | 3.6 | 0.32 to 0.88 | passes the rules, 3 nights (DECam S/N 12.3, Mt Lemmon 8.4 and 8.0) | 0.1, 0.3, 0.1 |
+| S43 1-3 slow | 501581 (2014 OB394), V 21.7 | 9.0 | 2.5 | 0.22 to 0.80 | passes the rules, 4 nights (Mt Lemmon S/N 8.2, 6.8, 6.4, 6.9) | 0.1, 0.4, 1.2, 0.4 |
+| S42 1-2 slow | 469615 (2004 PT107), V 21.9 | 7.6 | 1.9 | 0.17 to 0.80 | missed: two nights, no spot of S/N 5 in the region | |
+
+- **The start error of 8 arcsec at three points holds on these three slow peaks.** All 21 places lie inside the region. No fast peak was tested.
+- The JPL places lie to the same side of the middle on all three, growing to 0.8 of the region at 60 days. The prior (all bound orbits alike) causes this; it is safe but not sharp.
+- **Independent copies are few:** 3 for MA70, 18 for OB394, 20 for PT107, because one night has a region of 66 to 75 arcsec. So the chance comes from the model (`FOLLOW-RULES.md`, change of 25 December), 0.0002 for MA70 and 0.00003 for OB394, not from a count.
+- The four JPL-track tests and the empty places above used the old count of copies that overlap. Their chances (0 of 200, 3 of 200) are **not** valid as 1-in-100 statements. They were not run again.
+- **The reviewer's doubts were right** on the copies. On the other nights: a fixed source is also subtracted, so it seldom reaches S/N 5 at all; the depth is now required anyway.
+
+## Archives for the 2024 fields (S82 1-4, S83 1-3 and 1-4), asked at nine places
+Mt Lemmon 3 to 7 nights within 60 days. DECam images in the viewer (DR11) from August and September 2024 at seven of the nine places. No CFHT MegaCam image.

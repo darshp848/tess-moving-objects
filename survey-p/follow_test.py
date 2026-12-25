@@ -5,6 +5,7 @@ is made from the JPL Horizons track seen from TESS. Objects were chosen by brigh
 import sys, json, numpy as np
 from follow import *
 OBJ = dict(testA=('523794', 43, 1, 3, 21.7), testB=('469615', 42, 1, 2, 21.9), testC=('579077', 42, 1, 3, 22.1), testD=('576357', 42, 2, 3, 21.8))       # 2015 RR245, 2004 PT107, 2014 LP28, 2012 PV45
+REAL = dict(realMA70=('523724',), realPT107=('469615',), realOB394=('501581',))       # peaks found by the blind search of 25 December 2026
 
 
 def make():
@@ -21,7 +22,7 @@ def truth(q, jd, code):
 
 
 def check(n, tag='look'):
-    q = OBJ[n][0]; P = json.load(open(out(n) / 'cloud.json')); C = cloud_of(P); R = json.load(open(out(n) / f'{tag}.json')) if (out(n) / f'{tag}.json').exists() else {}
+    q = {**OBJ, **REAL}[n][0]; P = json.load(open(out(n) / 'cloud.json')); C = cloud_of(P); R = json.load(open(out(n) / f'{tag}.json')) if (out(n) / f'{tag}.json').exists() else {}
     jd = [C.t0 + d for d in (-60, -40, -20, 0, 20, 40, 60)]; T = truth(q, jd, 'G96'); r, d, E, N = C.places(jd, ['G96'] * 7); rows = []
     for i in range(7): e, m = wrap(T[i, 0] - r[i]) * np.cos(np.radians(d[i])) * 3600, (T[i, 1] - d[i]) * 3600; c = np.cov(E[:, i], N[:, i]); v = np.array([e - E[:, i].mean(), m - N[:, i].mean()]); a, b, _ = ellipse(E[:, i], N[:, i]); rows.append([round(jd[i] - C.t0), round(e, 1), round(m, 1), round(a, 1), round(b, 1), round(float(np.sqrt(v @ np.linalg.solve(c, v))) / 2.45, 2)]); print('  day %+d: JPL minus cloud %.1f, %.1f arcsec; 95%% ellipse %.1f x %.1f; JPL place at %.2f of the ellipse' % tuple(rows[-1]))
     if R.get('hits'):

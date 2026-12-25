@@ -37,3 +37,14 @@ Expected false "seen again" over the night: at most 0.01 for each signal followe
 
 ## Report for each signal
 z, speed, both halves; size of the region; nights held, usable and deep enough; hits with S/N and place; copies that did as well; what was not looked at (hosts that did not answer). Words: peak, track, linked candidate, seen again.
+
+## Change of 25 December 2026, 01:57 UTC, before any image at the place of an unknown peak was opened
+Reason: a reviewer (`REVIEW-PLAN.md`, point 4) found faults in the chance count and in the test with other nights. Both were checked in the code and are right. This entry replaces the points above where they differ. The four JPL-track tests were run with the old count and are run again only if time allows.
+1. **Copies were not independent.** All 200 lay in one box of 800 x 800 arcsec. Now a copy never shares sky with another copy or with the real place on any night: the copies sit on a lattice whose step is longer than the longest region. All that fit are used, at most 200, with the usable-area condition as before.
+   - **100 copies or more:** chance = the larger of (1 + copies that do as well) / (1 + copies) and the model below.
+   - **Fewer than 100:** the chance comes from a **model, not a count**, and every result says so. For each night: spots of S/N 5 that pass all cuts, outside the region, plus one, divided by their usable area, times the usable area of the region. Spots of different nights are taken as independent. For each set of nights, 80 random sets of spots inside the regions are fitted; the share that passes one orbit and equal brightness multiplies the rates. The sum over all sets of nights is the chance. If any independent copy does as well as the signal, the count is used when it is larger. The number of independent copies is given each time.
+   - The limit stays 1 in 100.
+2. **Other nights must be deep enough.** A hit counts only if a fixed source as bright as the hit would reach S/N 5 or more in the sum of the other nights at that place (`ref_sn`).
+3. The program says "passes rules", not "seen again". **"Seen again" is said only after a second program and a reviewer agree.**
+4. A night counts as a contradiction only if at least 80% of the small region at the new place is usable. Reason: at the known object 2014 MA70 one DECam night was counted against it although a fixed source covers its place. This makes the rule looser, and it was changed after that test.
+5. The start track now follows the very path that the search summed (`va`, `vb`), not one rebuilt from the mean speed. The rebuilt one was up to 7 arcsec off at the ends for three fast peaks and up to 3 arcsec for slow ones. The places in the sky are read with the star solution of the field itself.
