@@ -52,7 +52,9 @@ for fn in ('anchors.npz', 'anchors_multi.npz', 'anchors_orb.npz'):
     for q in np.flatnonzero(s3 < 4 * e3 + .1)[np.argsort(s3[s3 < 4 * e3 + .1])][:150]: nt += 1; J3 = joint6(Q3[w3[q], :nn3[w3[q]]]); Lj.append((round(J3[0], 1), float('%.2g' % J3[1]), str(Z3['name'][w3[q]]), str(Z3['info'][w3[q]])[:60], J3[2]))
 Lj.sort(); out['joint'] = dict(tried=nt, best=Lj[:8]); print('joint fits with places of others (cloud within 4 sigma):', nt, Lj[:4], flush=True)
 # 4 tracklets, whole file
-Q = {k: v for k, v in np.load(D / 'itf_all.npz').items() if k != 'n'}; qt = Q['t']; j = np.clip((qt - DAYS[0]).astype(int), 0, len(DAYS) - 2); ok = np.flatnonzero((qt > DAYS[0]) & (qt < DAYS[-1]) & (sd[j] < 5400)); qt = qt[ok]; j = j[ok]; qu = A.uv(Q['ra'][ok], Q['dec'][ok]); qv = np.stack([Q['vx'][ok], Q['vy'][ok]], 1); qd = Q['dt'][ok]; qk = Q['key'][ok]; qm = Q['mag'][ok]; del Q; f_ = (qt - DAYS[j])[:, None]; cq = c[j] * (1 - f_) + c[j + 1] * f_; vq = unit2(c[j][:, None], c[j + 1][:, None])[:, 0]; rg = np.random.default_rng(8); mv = [(0., 0.)] + [(s * np.cos(a), s * np.sin(a)) for s, a in zip(rg.uniform(.7, 3, 10), rg.uniform(0, 2 * np.pi, 10))]; C_ = []
+Q = {k: v for k, v in np.load(D / 'itf_all.npz').items() if k != 'n'}; qt = Q['t']; j = np.clip((qt - DAYS[0]).astype(int), 0, len(DAYS) - 2); ok = np.flatnonzero((qt > DAYS[0]) & (qt < DAYS[-1]) & (sd[j] < 5400)); qt = qt[ok]; j = j[ok]; qu = A.uv(Q['ra'][ok], Q['dec'][ok]); qv = np.stack([Q['vx'][ok], Q['vy'][ok]], 1); qd = Q['dt'][ok]; qk = Q['key'][ok]; qm = Q['mag'][ok]; del Q; f_ = (qt - DAYS[j])[:, None]; cq = c[j] * (1 - f_) + c[j + 1] * f_; vq = unit2(c[j][:, None], c[j + 1][:, None])[:, 0]; rg = np.random.default_rng(8); mv = [(0., 0.)] + [(s * np.cos(a), s * np.sin(a)) for s, a in zip(rg.uniform(.7, 3, 10), rg.uniform(0, 2 * np.pi, 10))]; C_ = []; SPC = json.load(open(D / 'space_places.json')); sp = np.array([str(q) in SPC for q in qk]); BAD = np.array([str(q)[7:10] not in A.CO for q in qk]) & ~sp; print('spacecraft tracklets with places', sp.sum(), 'without', BAD.sum())
+def stn(K, f=0):      # observer of tracklet K at its first (0) or last (1) place
+    tt_ = qt[K:K + 1] + f * qd[K]; k_ = str(qk[K]); return A.earth(tt_)[0] + np.array(SPC[k_][f]) if k_ in SPC else A.site(tt_, k_[7:10])[0]
 print('tracklets in the years where the error is under 1.5 deg:', len(qt), (mpcdate(qt.min()), mpcdate(qt.max())))
 gr = [z for z in range(n) if isinstance(OB[z][4], str)]
 def joint6(X):
@@ -61,11 +63,11 @@ def joint6(X):
     if not np.isfinite(rs(np.zeros(6))).all(): return 1e9, 0., []
     q = least_squares(rs, np.zeros(6), x_scale='jac', max_nfev=60); return float(2 * q.cost), float(chi2.sf(2 * q.cost, 2 * len(tt) - 6)), el(y + q.x * sc).round(2).tolist()
 for a, e in mv:
-    w_ = shifted(qu, a, e); k = np.flatnonzero(np.linalg.norm(w_ - cq, axis=1) * AS < 5 * sd[j] + 60); M_ = []; n1 = 0; good = 0
+    w_ = shifted(qu, a, e); k = np.flatnonzero(np.linalg.norm(w_ - cq, axis=1) * AS < 5 * sd[j] + 60 + 1500 * (sp | BAD)); M_ = []; n1 = 0; good = 0
     if len(k):
-        O_ = np.array([A.site(qt[q:q + 1], str(qk[q])[7:10])[0] for q in k]); c1, u1 = where(o, qt[k], O_); xx, dw = off(c1, u1, w_[k]); m2, sg = mahal(xx, dw, 1.5); dv = np.hypot(*(qv[k] - vq[k]).T); g2 = m2 < 20; n1 = int(g2.sum()); g2 &= (qd[k] < .003) | (dv < 3 * (.12 * np.hypot(*vq[k].T) + 1.5 / np.maximum(qd[k], .003)))
+        O_ = np.array([stn(q) for q in k]); c1, u1 = where(o, qt[k], O_); xx, dw = off(c1, u1, w_[k]); m2, sg = mahal(xx, dw, 1.5); dv = np.hypot(*(qv[k] - vq[k]).T); g2 = m2 < 20; n1 = int(g2.sum()); g2 &= (qd[k] < .003) | (dv < 3 * (.12 * np.hypot(*vq[k].T) + 1.5 / np.maximum(qd[k], .003)))
         for q in np.flatnonzero(g2):
-            K = k[q]; u0 = w_[K]; e1, n2 = basis(u0[None]); u2 = u0 + (e1[0] * qv[K, 0] + n2[0] * qv[K, 1]) * qd[K] / AS; X = np.array([[qt[K], *u0, *O_[q], .7], [qt[K] + qd[K], *(u2 / np.linalg.norm(u2)), *A.site(qt[K:K + 1] + qd[K], str(qk[K])[7:10])[0], .7]]); J = joint6(X); good += J[1] > .01; M_.append((round(J[0], 1), float('%.2g' % J[1]), str(qk[K]), 'mag %.1f' % qm[K], 'off %.1f of %.1f arcmin' % (np.hypot(*dw[q]) / 60, sg[q] / 60), 'motion %.0f %.0f expected %.0f %.0f "/d' % (*qv[K], *vq[K]), J[2]))
+            K = k[q]; u0 = w_[K]; e1, n2 = basis(u0[None]); u2 = u0 + (e1[0] * qv[K, 0] + n2[0] * qv[K, 1]) * qd[K] / AS; X = np.array([[qt[K], *u0, *O_[q], .7], [qt[K] + qd[K], *(u2 / np.linalg.norm(u2)), *stn(K, 1), .7]]); J = joint6(X); good += J[1] > .01; M_.append((round(J[0], 1), float('%.2g' % J[1]), str(qk[K]), 'mag %.1f' % qm[K], 'off %.1f of %.1f arcmin' % (np.hypot(*dw[q]) / 60, sg[q] / 60), 'motion %.0f %.0f expected %.0f %.0f "/d' % (*qv[K], *vq[K]), J[2]))
     M_.sort(); C_.append((n1, len(M_), good))
     if not a: out['tracklets'] = M_[:12]; print('tracklets: region, like motion, joint orbit', C_[0], M_[:6], flush=True)
 out['tracklet_counts'] = C_; print('   moved copies', C_[1:], flush=True)
