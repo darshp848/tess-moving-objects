@@ -51,7 +51,7 @@ Same program (`desk/orbit_check.py`), now with all 17 ground places of `P4r3/gro
 - **JPL service, 18 September 2024:** nothing within 0.1 deg. The second date was not asked: the program was stopped to free memory.
 - **Not repeated:** the 117,792 positions in the SkyDex tables and the texts; they were checked at 04:04 to 04:16 UTC with the 2023 to 2025 orbit.
 
-## At the six DECam nights, with the final orbit, 25 December 2026, 04:51 to JPLTIME UTC (known-object desk)
+## At the six DECam nights, with the final orbit, 25 December 2026, 04:51 to 05:23 UTC (known-object desk)
 This answers correction 5 of the review. Orbit: `P4r3/orbit.json` (a 41.615, e 0.0813, i 31.044). Code: `desk/exposure_check.py`. AI program; no astronomer has checked it.
 
 **Verdict: no catalogued asteroid or comet lies within 30 arcsec of P4 at any of the seven DECam exposures, whatever its brightness, and no list below holds this orbit, on this date.** It does not mean that nobody has seen the object.
@@ -63,7 +63,7 @@ This answers correction 5 of the review. Orbit: `P4r3/orbit.json` (a 41.615, e 0
 | 2017-07-21 05:44:38 | nothing | 2021 GJ150, 303 | 56 arcmin |
 | 2017-07-25 06:49:34 | nothing | (499352) 2009 WB261, 455 | 58 arcmin |
 | 2017-08-21 04:20:01 | (164091) 2003 WY134, V 19.7, 150 arcsec | the same, 150 | 58 arcmin |
-| 2017-08-22 04:01:55 (place from the second program) | JPL22 | 2025 MS435, 226 | 56 arcmin |
+| 2017-08-22 04:01:55 (place from the second program) | nothing | 2025 MS435, 226 | 56 arcmin |
 | 2024-08-26 06:28:56 | nothing | (738713) 2016 YL18, 342 | 115 arcmin |
 
 The one object JPL returns agrees with our own run to 1 arcsec, so both work.
