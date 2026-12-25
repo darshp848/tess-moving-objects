@@ -1,4 +1,4 @@
-"""C73 (A34) at Mt Lemmon: the sum of a night at places written before (open/pred/C73-lemmon.md). Uses css.py of branch archive-hunt.
+"""The sum of a Mt Lemmon night at places written before (open/pred). Uses css.py of branch archive-hunt.
 c73_g96_look.py LIST.json NIGHT RADIUS OUT.json (radius 0.3 = the place itself; G expected 22.5)"""
 import sys, os, json, numpy as np
 A = os.environ['ARCHIVE_TOOLS']; sys.path.insert(0, A); os.chdir(A); src = open('css.py').read().replace('/tmp/claude-0/s/710951617327/scratchpad/css/', os.environ['OPEN_WORK'] + '/c73g/cut/').replace('zc = search(ig)', 'zc = np.concatenate([search(ig[i:i + 40]) for i in range(0, len(ig), 40)])'); import types; css = types.ModuleType('css'); css.__file__ = A + '/css.py'; exec(compile(src, 'css.py', 'exec'), css.__dict__)

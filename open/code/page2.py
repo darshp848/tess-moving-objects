@@ -1,0 +1,9 @@
+"""Pages C25.md, C35.md, C44.md (and C50.md if there) from OPEN_WORK/final2.json and open/texts2.json; adds the places to open/positions.json. Run after pages.py."""
+import json, os
+R = os.environ['R']; F = json.load(open(os.environ['OPEN_WORK'] + '/final2.json')); X = json.load(open(R + '/texts2.json')); T = {t['no']: t for t in json.load(open(R + '/tracks.json'))}; O = json.load(open(R + '/positions.json')); S2 = {}
+for nm, o in F.items():
+    no = o['signal']; t = T[no]; x = X[no]; e = o['orbit']['elements']; O[nm] = o; g = lambda k, n: f"{e[k]['value']:.{n}f} +- {max(e[k]['sigma'], 10 ** -n):.{n}f}"
+    s = f"# {nm}: signal {no}, {t['name']}, z {t['z']:.1f}\n\nSession open-1, 25 December 2026. **AI sessions did all of this. No astronomer has checked it.** Nothing was sent to anyone.\n\n{x['top']}\n\n## Orbit\nHeliocentric, ecliptic J2000, epoch JD {o['orbit']['epoch_jd_tdb']:.3f} TDB. Fitted to the places below and: {o['orbit']['used_too']}. Chi-square {o['orbit']['chi2']}, chance {o['orbit']['chance']}. Errors are formal and too small.\n\n| a (au) | e | i (deg) | q (au) | node | peri | r (au) |\n|---|---|---|---|---|---|---|\n| {g('a', 3)} | {g('e', 4)} | {g('i', 3)} | {g('q', 3)} | {g('node', 3)} | {g('peri', 2)} | {g('r', 3)} |\n\n{x['orbit']}\n\n## Places\n| Middle, UTC | Images | Telescope (code) | Band | RA | Dec | Error | S/N | Mag | Residual E, N |\n|---|---|---|---|---|---|---|---|---|---|\n"
+    for p in o['positions']: s += f"| {p['utc_mid'][:19].replace('T', ' ')} | {p['image']} | {p['telescope']} ({p['stn']}) | {p['band']} | {p['ra_deg']:.6f} | {p['dec_deg']:+.6f} | {p['rms_ra']:.2f} | {p['sn']} | {p['mag'] or '-'} | {p['residual_arcsec'][0]:+.2f}, {p['residual_arcsec'][1]:+.2f} |\n"
+    open(f'{R}/{no}.md', 'w').write(s + '\n' + x['rest'] + '\n')
+json.dump(O, open(R + '/positions.json', 'w'), indent=1); print(list(O))

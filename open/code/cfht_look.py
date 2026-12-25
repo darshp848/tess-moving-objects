@@ -3,16 +3,19 @@ cfht_look.py PRED.json DIR OUT.json MAG OBS OBS ... : lists every source inside 
 import sys, os, json, csv, io, requests, numpy as np, sep, warnings; from astropy.io import fits; from astropy.wcs import WCS; from scipy.spatial import cKDTree; from scipy.optimize import least_squares
 warnings.filterwarnings('ignore'); pf, DD, out, MAG = sys.argv[1:5]; MAG = float(MAG); P = {e['obs']: e for e in json.load(open(pf))}; I = []; NM = float(os.environ.get('NSIG', 3)); SNMIN = float(os.environ.get('SN', 5))
 def viz(cat, cols, ra, de, r, extra=''):
-    for k in range(4):
-        try: t = requests.get(f'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source={cat}&-c={ra:.5f}{de:+.5f}&-c.rm={r}&-out={cols}&-out.max=60000{extra}', timeout=90).text
-        except requests.RequestException: continue
+    import time, hashlib; cf = os.environ['OPEN_WORK'] + '/viz_' + hashlib.md5(f'{cat}{cols}{ra:.3f}{de:.3f}{r}'.encode()).hexdigest()[:12] + '.npy'
+    if os.path.exists(cf): return np.load(cf)
+    for k in range(9):
+        try: t = requests.get(f'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source={cat}&-c={ra:.5f}{de:+.5f}&-c.rm={r}&-out={cols}&-out.max=60000{extra}', timeout=60).text
+        except requests.RequestException as x: print('catalogue', cat, type(x).__name__, flush=True); time.sleep(3); continue
         L = []
         for l in t.splitlines():
             try: L.append([float(v) if v.strip() else np.nan for v in l.split('\t')])
             except ValueError: pass
         n = len(cols.split(',')); L = [q for q in L if len(q) == n]
-        if L: return np.array(L)
-    return np.zeros((0, len(cols.split(','))))
+        if len(L) > 5: np.save(cf, np.array(L)); return np.array(L)
+        print('catalogue', cat, 'empty', t[:0], flush=True); time.sleep(4)
+    raise SystemExit('no catalogue ' + cat)
 e0 = P[sys.argv[5]]; c0 = np.cos(np.radians(e0['dec'])); G = viz('I/355/gaiadr3', 'RA_ICRS,DE_ICRS,pmRA,pmDE,Gmag', e0['ra'], e0['dec'], 8, '&Gmag=%3C20.8'); PS = viz('II/349/ps1', 'RAJ2000,DEJ2000,rmag,imag', e0['ra'], e0['dec'], 8); print('Gaia', len(G), 'Pan-STARRS', len(PS)); G = np.nan_to_num(G)
 def fit(a, b, rms, x, y, n=9, s=None):
     i, j = int(round(x)), int(round(y))
@@ -71,9 +74,9 @@ if __name__ == '__main__':
             if len(t) >= min(len(J), max(2, len(J) - 1)): o.append(t)
         return o
     T = pairs(); print('CHAINS at the true place', len(T)); [print('   ', [(q['obs'], round(q['ra'], 6), round(q['dec'], 6), q['sn'], q['mag'], q['E'], q['N'], q['width']) for q in t]) for t in T]; rng = np.random.default_rng(1); n = h_ = 0
-    while n < 300 and len(J) > 1:
-        dE, dN = rng.uniform(-130, 130, 2)
-        if np.hypot(dE, dN) < 3 * J[0]['e']['sig'][0] + 6: continue
+    while n < 300 and len(J) > 0:
+        dE, dN = rng.uniform(-240, 240, 2); pa = angle(J[0]['e']); sg = J[0]['e']['sig']
+        if ((dE * np.sin(pa) + dN * np.cos(pa)) / (6 * sg[0] + 6)) ** 2 + ((dE * np.cos(pa) - dN * np.sin(pa)) / (6 * sg[1] + 3)) ** 2 < 1: continue
         if not all(20 < i['pix'](i['e']['ra'] + dE / 3600 / c0, i['e']['dec'] + dN / 3600)[0] < i['n'][0] - 20 and 20 < i['pix'](i['e']['ra'] + dE / 3600 / c0, i['e']['dec'] + dN / 3600)[1] < i['n'][1] - 20 for i in J): 
             h_ += 1
             if h_ > 5000: break

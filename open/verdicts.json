@@ -57,23 +57,23 @@
  ],
  "C4": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. ZTF, 65 images: nothing, but only 11 of 20 stars of its brightness are found."
+  "Holds on the reload: S/N 10.5. No deep camera image within 120 days in the lists we could search. ZTF, 65 images: nothing, but only 11 of 20 stars of its brightness are found."
  ],
  "C5": [
   "open",
-  "Holds on the reload: S/N 10.3, star-like, both halves, no asteroid light. ZTF is too shallow. Older note against it: not found in S63 1-2, which held 64% of its orbits."
+  "Holds on the reload: S/N 10.3, star-like, both halves, no asteroid light. Mt Lemmon: 5.4 in the sum, 1 of 224 moved clouds as high; the test night decided nothing. ZTF is too shallow. Older note against it: not found in S63 1-2, which held 64% of its orbits."
  ],
  "C6": [
-  "open",
-  "No deep camera image within 120 days in the lists we could search. ZTF, 79 images: not there at the brightness of TESS (19 of 20 planted stars found); 0.7 mag fainter is not excluded. Older note: no match in S86 (weak test)."
+  "false",
+  "Not in Mt Lemmon images (F1): 28 images of 7 nights; 1 of 40 planted stars 0.7 mag fainter than TESS asks is lost. The reload still holds a peak of S/N 8.4; its cause is not known. The stars were planted after star subtraction, a doubt that was checked on one night."
  ],
  "C10": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. No partner sector close by."
+  "S/N 6.5 on the reload. Mt Lemmon, two nights: S/N 6.2 (0 of 224 moved clouds as high), but on an odd orbit and planted stars mostly fail: a weak pointer."
  ],
  "C13": [
   "open",
-  "**Probably false.** Nothing in the box in S42 3-1: S/N 0.8, and all 48 planted copies gave more, but none reached the 5 that our rule needs. No camera image near the sector."
+  "**Probably false.** S/N 0.8 in the box in S42 3-1, less than all 48 planted copies, but none of those reached the 5 that our rule needs. ZTF: not there at the brightness of TESS; Mt Lemmon: nothing, too few planted stars found."
  ],
  "C15": [
   "open",
@@ -89,11 +89,11 @@
  ],
  "C21": [
   "open",
-  "The only DECam image (46 days before) is too shallow. Older note: faint asteroid light on its path."
+  "S/N 3.3 on the reload, where copies are weak too. The only DECam image is too shallow; Mt Lemmon gave nothing sound. Older note: faint asteroid light on its path."
  ],
  "C25": [
-  "open",
-  "**Found again on the ground, checks still running.** S46 1-2 at S/N 8.2 in a box pushed before, then S/N 16.5 in 48 images of the Mt Lemmon 1.0 m telescope of 5 January 2022, 3.2 arcsec from a place pushed before. One orbit: 6.3 au from the Sun. The second program and the reviewer have not finished. See [pred/C25.md](pred/C25.md)."
+  "seen again",
+  "**A36.** See [C25.md](C25.md)."
  ],
  "C27": [
   "false",
@@ -112,8 +112,8 @@
   "**Probably false.** Not in DECam images; 19% missed. No partner in S28 or S95 (older note)."
  ],
  "C35": [
-  "open",
-  "Holds on the reload: S/N 8.0, star-like. No deep camera image within 120 days in the lists we could search."
+  "seen again",
+  "**A37.** See [C35.md](C35.md)."
  ],
  "C36": [
   "false",
@@ -129,19 +129,19 @@
  ],
  "C39": [
   "open",
-  "The best of the S46 1-4 group: star-like on the reload (S/N 8.8; 8.4 without the asteroid hours). S44 gives S/N 5.8 (0 of 300 moved clouds as high) and S45 3.8 in the predicted boxes, on one orbit (r 12 au), under the limit of 6. Against it: nothing in the sum of four CFHT images at the place of that orbit, where 97% of stars of its S46 brightness are found, but only 19 to 79% of fainter ones. See [pred/C39.md](pred/C39.md)."
+  "Weak trace. Holds on the reload (S/N 8.8); S44 gives 5.8 and S45 3.8 on one orbit, all under the limit of 6. On 6 January 2022 Mt Lemmon shows a star-like moving source in seven images (S/N 7.2 to 8.7 in the three longer ones), 18 arcsec from the predicted place (error 23 x 9) and with the predicted motion; no listed object fits. **But no other night shows it:** eight other Mt Lemmon dates and four CFHT images of 4 February 2022, which would show it at S/N 15 or more. See [pred/C39_g96.md](pred/C39_g96.md)."
  ],
  "C41": [
   "open",
   "S/N 1.8 on the reload; under 5% of copies are so low, but only 64% reach 6.5, so F4 is not met. All light came from one half of the sector, and the path leaves the chip."
  ],
  "C42": [
-  "open",
-  "One shallow DECam image 21 days before: 88% of a fainter source would be missed."
+  "false",
+  "F4: S/N 0.8 on the reload of the sector, where 95% of copies stay over 7.7. One shallow DECam image 21 days before decides nothing."
  ],
  "C44": [
-  "open",
-  "No deep camera image within 120 days in the lists we could search. 18.2 pixels a day, two reversed peaks in the same field."
+  "seen again",
+  "**A38.** Measured before us by others: unlinked Euclid tracklet ELC000Q. See [C44.md](C44.md)."
  ],
  "C45": [
   "false",
@@ -149,11 +149,11 @@
  ],
  "C46": [
   "open",
-  "S/N 5.8 on the reload; no rule met. 18.5 pixels a day, where false peaks are common. No deep camera image within 120 days in the lists we could search."
+  "S/N 5.8 on the reload; no rule met. 18.5 pixels a day, where false peaks are common. ZTF: 18 of 20 stars of its brightness are found and nothing is there; fainter is not excluded."
  ],
  "C47": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. Older note: not in S21 1-1, which held 91% of its orbits: counts against it."
+  "Weak trace. Mt Lemmon: a sum of four nights gives S/N 9.8 (0 of 224 moved clouds as high), and on 31 January 2022 two telescopes show it (4.7 and 5.8). **The predicted test failed:** nine nights of 2020-21, S/N 3.3, where 30 of 40 planted stars reach 6. So the orbit, or the trace, is wrong. Older note: not in S21 1-1, which held 91% of its orbits. See [pred/C47_g96.md](pred/C47_g96.md)."
  ],
  "C49": [
   "open",
@@ -161,7 +161,7 @@
  ],
  "C50": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. An old weak link to S47 1-2 (S/N 7.8) is at the level of chance."
+  "**Pointer, not yet enough.** ZTF: S/N 6.9 in the blind sum and 7.1 in unused images at places pushed before (highest of 224 moved copies 6.0); 107 images on one orbit give 10.6: 46 au from the Sun, i 28.4. Sums of one telescope only; no single image. See [pred/C50.md](pred/C50.md)."
  ],
  "C51": [
   "false",
@@ -172,8 +172,8 @@
   "F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 5.2 to 1.7 (a steady source would keep 4.7)."
  ],
  "C53": [
-  "open",
-  "One DECam z image 55 days after: half of a source would be missed. Older note: not in S71 2-4, which held all its orbits: counts against it. At the chip edge."
+  "false",
+  "Not in Mt Lemmon images (F1): 7 nights; 0 of 40 planted stars 0.7 mag fainter are lost. Older note: not in S71 2-4, which held all its orbits. At the chip edge."
  ],
  "C54": [
   "open",
@@ -189,7 +189,7 @@
  ],
  "C57": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. Weak; two reversed peaks in the same field, one of z 13."
+  "Pointer. ZTF blind sum S/N 8.4 (unrelated moved clouds at most 7.0), about 19 au from the Sun; the test on other nights had no usable images. Holds on the reload: S/N 9.2. Two reversed peaks in the same field. See [pred/C57.md](pred/C57.md)."
  ],
  "C59": [
   "open",
@@ -197,7 +197,7 @@
  ],
  "C61": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. ZTF did not decide in an older test. No link in S33."
+  "Holds on the reload: S/N 7.8. ZTF is too shallow. No link in S33."
  ],
  "C62": [
   "false",
@@ -217,7 +217,7 @@
  ],
  "C67": [
   "open",
-  "No deep camera image within 120 days in the lists we could search. 16.1 pixels a day, where false peaks are common."
+  "S/N 6.5 on the reload. 16.1 pixels a day, where false peaks are common. ZTF: 18 of 20 stars of its brightness are found and nothing is there; fainter is not excluded."
  ],
  "C68": [
   "open",
@@ -225,15 +225,15 @@
  ],
  "C70": [
   "open",
-  "Holds on the reload: S/N 6.8, star-like, both halves. The CFHT images named for it do not hold the place. S95 is from 2025; the DECam table ends in 2024."
+  "Holds on the reload: S/N 6.8, star-like, both halves. The CFHT images named for it do not hold the place. S106 1-2: no answer, the region is too large. The DECam table ends in 2024."
  ],
  "C71": [
   "false",
   "F3: on the reload S/N 9.0, but 1.7 stars wide across the path (95% of copies stay under 1.24). The path runs along the chip edge."
  ],
  "C72": [
-  "open",
-  "S43 2-2 counts against it: S/N 4.1 in the box, where all 24 copies of its brightness give more. Copies 0.5 mag fainter come back in 9 of 24 only, so it is not settled."
+  "false",
+  "Not in Mt Lemmon images (F1): 0 of 40 planted stars 0.7 mag fainter are lost. On the reload the picture is 2.8 by 2.1 star widths (F3). S43 2-2 counts against it too. A comet is not excluded."
  ],
  "C74": [
   "open",
@@ -241,11 +241,11 @@
  ],
  "C75": [
   "open",
-  "Holds on the reload: S/N 6.8. No deep camera image: the image tables end in 2024, S95 is from 2025. S106 1-2 is being tested."
+  "Holds on the reload: S/N 6.8. No deep camera image. S106 1-2: no answer, the region is too large."
  ],
  "C78": [
   "open",
-  "A pair of DECam sources (13 November and 3 December 2023) fits, but S70 4-2 shows nothing on that orbit (S/N 0.3; none of 60 copies is as low). So the pair or the signal is false."
+  "A pair of DECam sources (13 November and 3 December 2023) fits, but S70 4-2 shows nothing on that orbit (S/N 0.3; none of 60 copies is as low). So the pair or the signal is false. Mt Lemmon is too shallow."
  ],
  "C79": [
   "open",

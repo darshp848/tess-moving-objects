@@ -1,0 +1,1 @@
+ZTF sums, in the blind search and in unused images, give one orbit 46 au from the Sun, tilted 28.4 degrees (107 images, S/N 10.6). The margin over moved copies is small (7.1 against 6.0), and no single image shows it yet.
