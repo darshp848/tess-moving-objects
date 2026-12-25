@@ -17,12 +17,18 @@ No astronomer has checked this work. Nothing was sent to anyone. Dates are UTC, 
 ## ZTF sums within 32 days (group 5)
 How: every public difference image that holds the middle of the cloud; own star shape as filter; local noise; pixels of catalogued stars and flagged pixels left out; no image above 15% of the weight or above its expected S/N + 2. All tracks of the cloud, grown outward from mid-sector. The same search on 168 equal clouds moved by 22 arcsec steps. Stars are planted one at a time at random orbits of the cloud that the search does not know, inside moved clouds. "Found" means above every moved cloud and within 3 arcsec.
 <!-- table -->
-| Signal | Images / nights | V (TESS) | S/N expected: TESS brightness / 0.7 mag fainter | Best S/N in the cloud | Highest of 168 moved clouds | p | Planted stars found: V, V + 0.7 | Reading |
-|---|---|---|---|---|---|---|---|---|
-| C33 | 22 / 8 | 20.9 | 13 / 7 | 5.9 | 6.7 (median 5.6) | 0.278 | 20 of 20, 10 of 20 | not there at the TESS brightness; fainter by 0.7 mag not excluded. Counts against it; open |
-| K1 | 38 / 16 | 21.6 | 12 / 7 | 8.5 | 7.6 (median 6.1) | 0.006 | 19 of 20, 4 of 20 | control |
+| Signal | Images / nights | V (TESS) | S/N expected: TESS brightness / 0.7 mag fainter | Best S/N in the cloud | Highest of 168 moved clouds | p | Planted stars found: V, V + 0.7 | Planted stars above the best of the true cloud: V, V + 0.7 | Reading |
+|---|---|---|---|---|---|---|---|---|---|
+| K1 | 38 / 16 | 21.6 | 12 / 7 | 8.5 | 7.6 (median 6.1) | 0.006 | 19 of 20, 4 of 20 | -, - | control |
+| C16 | 78 / 21 | 21.1 | 37 / 19 | 7.0 | 13.1 (median 7.7) | 0.734 | 20 of 20, 12 of 20 | 20, 20 | false by F1 in the second reading: every star 0.7 mag fainter gives more than anything in the cloud |
+| C33 | 22 / 8 | 20.9 | 13 / 7 | 5.9 | 6.7 (median 5.6) | 0.278 | 20 of 20, 10 of 20 | 20, 14 | not there at the TESS brightness; fainter by 0.7 mag not excluded. Counts against it; open |
+| C59 | 32 / 21 | 21.9 | 10 / 5 | 6.4 | 7.0 (median 6.1) | 0.130 | 12 of 20, 0 of 20 | 12, 1 | no decision: images too shallow |
+| C6 | 79 / 18 | 22.0 | 18 / 10 | 9.2 | 10.3 (median 7.9) | 0.172 | 19 of 20, 1 of 20 | -, - | not there at the TESS brightness; fainter by 0.7 mag not excluded. Counts against it; open |
+| C4 | 65 / 20 | 22.1 | 8 / 4 | 7.6 | 7.7 (median 6.7) | 0.024 | 11 of 20, 0 of 20 | 11, 0 | no decision: images too shallow |
 <!-- end -->
 **Controls.** K1 = (248835), sector 19, and K2 = (79360), sector 48: JPL track seen from TESS, nine points with 12 arcsec errors, then the same search. K1 is found (S/N 8.5, p 0.006, 0.6 arcsec from the JPL track). K2 is the highest place in its cloud at the right spot (1 arcsec) but with S/N 7.0 not above the highest moved cloud (7.4): only 11 usable images. So one of two controls passes, and the second fails for lack of images.
+
+**C28 = DSO0004, passed control.** C28 is a known object: DSO0004 on SkyDex, a candidate comet reported by Frank Liao on 17 December 2026. This session did not know that while it worked. The spread-out light within 32 days gave an orbit; 42 fresh images 32 to 76 days away then showed it at the places pushed before: S/N 11.0, highest of 224 moved clouds 4.95, p 0.004. The test on two halves of the images within 32 days had not passed (3.7 where 4 was asked). A faint DECam source of 23 January 2021 lies 0.8 arcsec from the place given by the first images. Details: `open/pred/C28.md`.
 
 **Mended on the way (same look):** the first version of the search used too few tracks and missed K1, whose S/N on the true path is 8.4; then it let a few noise peaks crowd out the rest. Both were mended on K1 only, with the results of C16 and C33 from the older versions already seen (no signal in either).
 **Doubts.** For the brightest signals the star mask may cover the object itself in the best images; planted stars do not show this loss. The images are those IRSA answered for; its search dropped many connections.

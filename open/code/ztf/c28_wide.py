@@ -2,7 +2,7 @@
 import os, json, math, numpy as np
 import c28_pred as p, zsum, zl, fetch
 from concurrent.futures import ThreadPoolExecutor
-S = os.environ['S'] + '/ztf/'; L = [r for r in json.load(open(S + 'lists/C28_75.json')) if abs(r['t'] - p.s.C.mjd0) > 32]; L = fetch.pick(L); d = S + 'cut/C28w'; os.makedirs(d, exist_ok=True); Q = []
+S = os.environ['S'] + '/ztf/'; L = [r for r in json.load(open(S + 'lists/%s_75.json' % p.SIG)) if abs(r['t'] - p.s.C.mjd0) > 32]; L = fetch.pick(L); d = S + 'cut/%sw' % p.SIG; os.makedirs(d, exist_ok=True); Q = []
 for r in L: o, Z, (r0, d0, co) = p.place(r['t'], 'ztf'); Q.append((r, o, (Z[:, 0] - Z[:, 0].mean(), Z[:, 1] - Z[:, 1].mean())))
 print('images', len(L), 'spread 99% arcsec', [int(np.percentile(np.hypot(*z), 99)) for _, _, z in Q][::6], flush=True)
 def f(q):
@@ -21,6 +21,6 @@ for _ in range(20): w = W * fr; fr = np.minimum(1, fr * np.minimum(1, .15 * w.su
 a, off = zsum.lay([x * f for x, f in zip(A, fr)]); b, _ = zsum.lay([x * f for x, f in zip(B, fr)]); AB = np.stack([a, b], -1).astype('f4'); X = np.array(X).T.astype('f4').copy(); Y = np.array(Y).T.astype('f4').copy(); t = np.array([r['t'] for r in use]) - p.s.C.mjd0
 def sn(i, j, g=slice(None)): o = zsum.fast(AB, off[g], np.ascontiguousarray(X[:, g] + i * 22), np.ascontiguousarray(Y[:, g] + j * 22)); v = o[:, 0] / np.sqrt(np.maximum(o[:, 1], 1e-9)); k = int(v.argmax()); return float(v[k]), k, float(o[k, 0] / max(o[k, 1], 1e-9))
 c = np.array([sn(i, j)[0] for i in range(-7, 8) for j in range(-7, 8) if (i, j) != (0, 0)]); on = sn(0, 0); k = on[1]; mid = [sn(0, 0, g)[0] for g in (t < 0, t > 0)]
-flux = 10**(-.4 * (20.8 - 25)); out = dict(images=len(use), nights=len({int(r['t']) for r in use}), sn=round(on[0], 2), controls=len(c), control_max=round(float(c.max()), 2), control_median=round(float(np.median(c)), 2), p=round((1 + int((c >= on[0]).sum())) / (1 + len(c)), 4), before_after=[round(v, 1) for v in mid], r_mag=round(25 - 2.5 * math.log10(on[2]), 2) if on[2] > 0 else None, expected_sn_at_r20_8=round(float(flux * math.sqrt((W * fr).sum())), 1))
+flux = 10**(-.4 * ((20.8 if p.SIG == 'C28' else p.s.V - .2) - 25)); out = dict(images=len(use), nights=len({int(r['t']) for r in use}), sn=round(on[0], 2), controls=len(c), control_max=round(float(c.max()), 2), control_median=round(float(np.median(c)), 2), p=round((1 + int((c >= on[0]).sum())) / (1 + len(c)), 4), before_after=[round(v, 1) for v in mid], r_mag=round(25 - 2.5 * math.log10(on[2]), 2) if on[2] > 0 else None, expected_sn=round(float(flux * math.sqrt((W * fr).sum())), 1))
 one = [zsum.fast(AB, off[[i]], np.ascontiguousarray(X[[k]][:, [i]]), np.ascontiguousarray(Y[[k]][:, [i]]))[0] for i in range(len(use))]; out['per_image'] = [[round(float(x), 2), r['f'], round(float(v[0] / math.sqrt(max(v[1], 1e-9))), 1)] for x, r, v in zip(t, use, one)]
-json.dump(out, open(S + 'res/C28_wide_halves.json', 'w')); print(json.dumps(out))
+json.dump(out, open(S + 'res/%s_wide_halves.json' % p.SIG, 'w')); print(json.dumps(out))
