@@ -44,7 +44,7 @@ So Mt Lemmon alone will probably not reach S/N 5 on two nights. No spot there me
 **P4, round 2, written 03:39 UTC before its images were opened.** Places: `P4r2/places.json`. 13 Mt Lemmon nights hold the region, 2023-09-16 to 2025-10-18. If P4 has G 22.6 as in the DECam image, each night gives S/N 2 to 4, so hardly any reaches 5 alone. All 13 added along one orbit should give about 8 to 11. **The fair test is that sum against shifted copies**; it is support, not "seen again".
 
 ## P4: result, 25 December 2026, 04:01 UTC
-**Strong evidence from the ground for one real, slow object, but not called "seen again": a second program and a reviewer must look first.** It rests on one good DECam spot and on many weak Mt Lemmon nights, not on two clear nights.
+**State at that time (see round 3 below for the later one): strong evidence from the ground for one slow object, not called "seen again".** It rests on one good DECam spot and on many weak Mt Lemmon nights, not on two clear nights.
 
 **Round 1** (within 60 days, region from TESS alone): DECam 26 August 2024, S/N 8.0, G 22.6 (expected 6 to 14), inside the region. By itself that means little: 0.64 such spots are expected in the region by chance. Mt Lemmon: four nights, no spot of S/N 5.
 Along the orbit through the DECam spot the four Mt Lemmon nights add up to S/N 6.8 (cloud read coarsely) to 8.0. Of 1000 sets with the nights shifted apart 1 does as well as 6.8; of 24 shifted places none as well as 8.0. **This test was thought of after the spot was seen.**
@@ -66,7 +66,7 @@ Along the orbit through the DECam spot the four Mt Lemmon nights add up to S/N 6
 | 2025-06-20 | 1.8 x 0.6 | 2.7 (shallow night) | 0.044 |
 
 0.001 is the smallest share this test can give. All eleven together: 3 in 10^16 as a formal number. **Control:** the same chain moved by 60 arcsec, four times: no night joins, combined chance 0.07 to 0.4. The other two nights could not be used (stars, edge).
-- **Each night left out of the orbit in turn, and read at the exact place:** 16 of 16 usable nights are positive; S/N 14.5 for the 15 Mt Lemmon nights, 16.4 with DECam (`P4r2/leave_one_out.txt`).
+- **Not evidence:** the sum over nights in `P4r2/leave_one_out.txt` (S/N 14.5 for 15 Mt Lemmon nights). It is biased, because each place was first chosen as the brightest spot of its region. Use the DECam-only orbit below in its place.
 - **One orbit** takes all: chi-square 11 for 24 free numbers, largest ground residual 0.9 arcsec. a 41.62 (41.59 to 41.65) au, e 0.082 (0.078 to 0.086), tilt 31.04 deg, q 38.2 au, node 321.8, 44.2 au from the Sun in September 2024. Brightness: G 22.6 in the DECam image, 22.3 in the mean of Mt Lemmon.
 - **Known?** Nothing in the MPC orbit file of 25 December 2026 has this tilt, node and size (nearest: 2026 DT92, a 43.6, e 0.23, tilt 32.3). No tracklet within 1 arcmin of the path in the MPC file of isolated tracklets, 2016 to 2022. The published lists (OrbitSift, SkyDex, Giorgi) were checked only by the known-object desk with the loose TESS orbit. **They must be checked again with this orbit.**
 
@@ -76,7 +76,7 @@ Along the orbit through the DECam spot the four Mt Lemmon nights add up to S/N 6
 - The full round-2 run with 200 copies was stopped before its end. There is no `look.json` for it; the chain and its control replace it.
 - One program only. Motion inside a night was not tested.
 
-**Best next test: Sector 56, camera 1, CCD 3** (September 2022). With this orbit P4 enters the chip at x 2047 on about BTJD 2834.8 and runs to x 1987, y 1737 at the end, so it is on the chip for two thirds of the sector. The place is known to 0.1 px. Expected z about 7 at one fixed place. A sum along the predicted path is better than a blind search. It is not on 1-4. No other sector from 1 to 111 holds it.
+**Next test then: Sector 56, camera 1, CCD 3** (September 2022). **Done since by the second program: not passed.** S/N 2.3 at the fixed place, where that program expected 4.5; 15 of 348 other places are as high. What was written here before it: With this orbit P4 enters the chip at x 2047 on about BTJD 2834.8 and runs to x 1987, y 1737 at the end, so it is on the chip for two thirds of the sector. The place is known to 0.1 px. Expected z about 7 at one fixed place. A sum along the predicted path is better than a blind search. It is not on 1-4. No other sector from 1 to 111 holds it.
 Older DECam images may show it too; that would be a third round and needs a new rule.
 
 ## P5: result, same time
@@ -86,8 +86,8 @@ Older DECam images may show it too; that would be a third round and needs a new 
 - Round 2 is not done: its rule needs a spot that the other nights support.
 - **Second sector:** S42 2-2 holds 85% of the orbits (band x about 1718 to 1730, 105 px wide, y 953 to 2043, 3.1 to 3.7 px/day, expected z 7.5). S56 1-4 holds 40% (71 px wide, 3.6 to 4.2 px/day, expected z 8). Boxes: `P5/box_s0042.json`, `P5/box_s0056.json`.
 
-## P4, round 3: old DECam images, 25 December 2026, 04:25 UTC
-**P4 passes round 3 clearly. It is a real distant object, seen by DECam in 2015, 2017 and 2024. One program only so far: a second program and a reviewer must still confirm it before anyone says "seen again".**
+## P4, linked candidate, round 3: old DECam images, 25 December 2026, 04:25 UTC
+**P4 is a linked candidate: one moving source in single DECam images of 2015, 2017 and 2024, on one orbit with the TESS track.** Limits: one TESS sector only; TESS Sector 56 did not pass (S/N 2.3 where 4.5 was expected, `P4second/result.md`); round 1 is the weak link, because its sum test was made after its spot was seen; no astronomer has checked it. A second program finds the same light in the same images, and a reviewer could not break it (`P4review.md`). The count on shifted copies is below.
 Rule and places were on `origin/survey-p` before an image was opened: `P4r3/places.json` (04:12 UTC) for 2016 and 2017, `P4r3/places_b.json` (04:21 UTC) for 2015. Program `round3.py`. Picture: `P4r3/P4_decam_2017.png`.
 
 | Image | Counts by the rule | Region (half axes, arcsec) | Spots expected by chance | Result | Miss from the written place, E and N, arcsec |
@@ -96,17 +96,18 @@ Rule and places were on `origin/survey-p` before an image was opened: `P4r3/plac
 | 2017-07-21 g, 148 s | no (expected S/N 5.7, needed 6) | 39 x 5 | 0.04 | S/N 14.6, G 21.8 | 4.0, 2.5 |
 | 2017-07-25 r, 52 s | yes | 40 x 5 | 0.003 | **S/N 9.2**, G 22.5 | 3.8, 2.3 |
 | 2017-08-21 r, 109 s | yes | 41 x 5 | 0.11 | **S/N 9.8**, G 22.2 | 4.0, 2.5 |
-| 2017-08-22 r, 46 s | no (35% usable) | 41 x 5 | | the place is masked | |
+| 2017-08-22 r, 46 s | no (35% usable) | 41 x 5 | | the place is masked here (the second program measures S/N 14.3) | |
 | 2016-08-11 z, 120 s | no (expected 5.6) | 54 x 6 | 0.6 | highest S/N 5.0, not a hit | |
 | 2016-08-11 g; 2017-07-25 g | no | | | the brightness scale failed its test (star colours in g); not measured | |
 | 2015-10-29 z, 143 s (step b) | yes | 3.5 x 0.5 | 0.002 | **S/N 6.3**, G 22.9 | 0.3, 0.3 |
 
 - **All images that count have a hit: four nights of four.** The chance of the three nights of step a by accident is the product of the three numbers, 0.00004; with 2015 it is 1 in 10^7. The three nights of 2017 miss the written place by the same 4 arcsec, as one orbit error would, while the object moved by half a degree between the first and the last.
 - **One orbit** through TESS and 17 ground places, 2015 to 2025: chi-square 15.6 for 34 free numbers, largest ground residual 1.1 arcsec (Mt Lemmon), DECam at most 0.23 arcsec. a 41.615 +- 0.005 au, e 0.0813 +- 0.0001, tilt 31.044 deg, q 38.23 au, node 321.816, argument of perihelion 254.4 deg, 44.19 au from the Sun in September 2024 (heliocentric; `P4r3/orbit.json`, positions in `P4r3/ground_all.json`).
+- **DECam alone** (reviewer): one orbit through the five DECam places of 2015 to 2024, without TESS and Mt Lemmon, has chi-square 1.7 for 4 free numbers and a largest residual of 0.18 arcsec: a 41.609 au, e 0.0812, tilt 31.044 deg. The second program finds a 41.612 au from seven DECam places. It also finds P4 on 22 August 2017 (S/N 14.3), the night that was masked here.
 - **Cross-check:** an orbit from TESS and the four DECam nights of 2017 and 2024 alone predicts the 11 Mt Lemmon places within its error (up to 8.5 arcsec, region up to 20 arcsec long).
 - **Nothing fixed at the hits:** no Gaia star within 27 arcsec, and the images of other dates are empty there. Pan-STARRS has only single, unmeasured detections closer than 3 arcsec; a star of r 21.6 lies 3.4 arcsec from the place of 25 July 2017 and shows as a second source in the picture. The Legacy Surveys catalogue could not be read for these places.
 - **Motion inside a night (Mt Lemmon):** 15 nights together, three or four images each, 0.3 to 1.2 arcsec of motion. The sum is best at 0.9 times the predicted motion. Moving is better than fixed by 10 in chi-square (3 sigma) and better than moving backwards by 41 (`P4r3/motion.json`). DECam has one usable image in most nights; the pair of 21 July 2017 is 2 minutes apart, too short.
-- **Known?** SkyBoT (IMCE) lists no known object at the place on three of these dates. The MPC orbit file has nothing like it. The published lists still need a check with this orbit.
+- **Known?** SkyBoT (IMCE) lists no known object at the place on three of these dates. The MPC orbit file has nothing like it. The published lists were checked again with this orbit at 04:26 to 04:31 UTC: no match (`P4known.md`).
 - **Not looked at:** six CFHT images in u and CaHK (too shallow), SDSS and Pan-STARRS single images, Subaru HSC (account), the NOIRLab archive (does not answer).
 
 ## P5, same time
