@@ -1,0 +1,125 @@
+{
+ "name": "P6",
+ "when": "2026-12-25 04:42 UTC",
+ "shift": [
+  0.0,
+  0.0
+ ],
+ "nights_used": 2,
+ "copies": 47,
+ "hits_inside": 0,
+ "linked_nights": 0,
+ "copies_with_1_or_more": 0,
+ "copies_with_2_or_more": 0,
+ "copies_as_good": 0,
+ "chance_two_nights_anywhere": 0.0,
+ "sum_sn": 5.83,
+ "sum_copies_max": 8.8,
+ "sum_copies_median": 4.02,
+ "sum_copies_as_good": 1,
+ "chance_counted": null,
+ "chance_model": 9.470338885978025e-06,
+ "chance_model_detail": {
+  "spots_per_region": [
+   [
+    "2024-09-09",
+    "G96",
+    0.002,
+    658
+   ],
+   [
+    "2024-10-05",
+    "G96",
+    0.007,
+    144
+   ]
+  ],
+  "sets": [
+   [
+    [
+     "2024-09-09",
+     "2024-10-05"
+    ],
+    0.9,
+    9.5e-06
+   ]
+  ]
+ },
+ "chance_kind": "model from spots per area; fewer than 100 independent copies",
+ "chance_seen_again": null,
+ "nights": [
+  {
+   "archive": "DECAM",
+   "night": "2024-08-24",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "archive": "G96",
+   "night": "2024-10-24",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "archive": "G96",
+   "night": "2024-10-30",
+   "note": "region larger than 120 arcsec, not opened"
+  },
+  {
+   "night": "2024-09-24 05:53",
+   "archive": "G96",
+   "note": "less than 30% of the region is usable (edge, stars)",
+   "depth5": 21.94
+  },
+  {
+   "utc": "2024-09-09 06:23",
+   "jd": 2460562.7660794323,
+   "archive": "G96",
+   "images": [
+    "g96_20240909_2b_n09160_01_0001.arch",
+    "g96_20240909_2b_n09160_01_0002.arch",
+    "g96_20240909_2b_n09160_01_0003.arch",
+    "g96_20240909_2b_n09160_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 22.15,
+   "blank": 0.84,
+   "pred": [
+    354.1725094571802,
+    8.919317582937088
+   ],
+   "ellipse": [
+    16.2,
+    15.5,
+    106.5
+   ],
+   "region_blank": 0.93,
+   "sn5_on_map": 0
+  },
+  {
+   "utc": "2024-10-05 04:47",
+   "jd": 2460588.699777405,
+   "archive": "G96",
+   "images": [
+    "g96_20241005_2b_n07159_01_0001.arch",
+    "g96_20241005_2b_n07159_01_0002.arch",
+    "g96_20241005_2b_n07159_01_0003.arch",
+    "g96_20241005_2b_n07159_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 21.93,
+   "blank": 0.84,
+   "pred": [
+    352.6221104558177,
+    8.362064629972112
+   ],
+   "ellipse": [
+    47.2,
+    28.1,
+    113.2
+   ],
+   "region_blank": 0.83,
+   "sn5_on_map": 0
+  }
+ ],
+ "nights_against": 0,
+ "passes_rules": false
+}
