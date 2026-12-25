@@ -15,7 +15,7 @@ for f in sorted(SC.glob('p1_*.json')):
             v = 'strong: joint fit needed' if t['best'] >= 6 and t['chance'] < .02 else 'light at S/N 5 or more: look closer' if t['best'] >= 5 else 'false (F2)' if back >= .95 and t['good'] >= .95 and nf else 'not seen, but no F2: this sector is not deep enough'
             e = dict(chip=ch, mode=m, z=t['best'], chance=t['chance'], moved_clouds=t['moved'], moved_median_95_max=t['moved_pct_5_50_95_max'][1:], cloud_on_good_pixels=t['good'], place=[t['x'], t['y']], radec=[t['ra'], t['dec']], btjd=t['btjd'], V=t['V'], V_expected=s['V_pred'], copies_same_flux={k: a[k] for k in ('V', 'n', 'found5', 'median', 'higher_than_observed')}, copies_half_mag_fainter={k: b[k] for k in ('V', 'n', 'found5', 'median')}, controls_found='%d of %d' % (nf, nc), verdict=v)
             J['second_sector'].setdefault(no, []).append(e); T1.append(f"| {no} | {ch} | {t['best']:.1f} | {t['chance']:.3f} | {t['moved_pct_5_50_95_max'][2]:.1f} | {a['found5']}/{a['n']} (median {a['median']}) | {b['found5']}/{b['n']} | {a['higher_than_observed']}/{a['n']} | {nf} of {nc} | {v} |")
-J['with_ground_places'] = {}; T4 = []
+J['with_ground_places'] = {}; T4 = []; T5 = []
 for f in sorted(SC.glob('p3_*.json')):
     d = json.load(open(f)); t = d['test']; p = d.get('planted')
     if not p: continue
@@ -24,9 +24,12 @@ for f in sorted(SC.glob('p3_*.json')):
     v = 'passes the written rule' if ok else 'false (F2)' if p[1]['best_at_5'] >= .95 * p[1]['n'] and d['bundle_on_chip'] >= .95 and nf else 'not seen; no F2 (copies not found often enough)'
     T4.append(f"| {d['no']} | {ch} | {d['region'][0]} x {d['region'][1]} | {d['bundle_on_chip']:.2f} | {t['best']:.1f} | {cx:.3f} | {p[0]['V']:.2f}: {p[0]['best_at_5']}/{p[0]['n']} | {p[1]['V']:.2f}: {p[1]['best_at_5']}/{p[1]['n']} | {low}/{p[0]['n']} | {nf} of {len(C)} | {v} |")
 for f in sorted(SC.glob('p2_*.json'), key=lambda f: int(f.stem[4:])):
-    r = json.load(open(f)); J['reload'][r['no']] = r; p = r['planted']; T2.append(f"| {r['no']} | {r['z_survey']:.1f} | {r['z']:.1f} | {p['z_pct_5_50_95'][0]:.1f} / {p['z_pct_5_50_95'][1]:.1f} | {p['share_over_6p5']:.2f} | {p['empty_places_pct_50_95_max'][1]:.1f} | {r['width']['ratio'][0]:.1f} x {r['width']['ratio'][1]:.1f} ({r['width']['copies_ratio_95'][0]:.1f}) | {r['half_ratio']:.2f} ({r['half_diff_sigma']:.1f}) | {r['z_without_bright']:.1f} | {r['z_forward_orbits']} / {r['z_backward_orbits']} | {', '.join(q + (' (narrowly)' if q == 'F3 wide' and all(a <= 1.15 * b for a, b in zip(r['width']['ratio'], r['width']['copies_ratio_95'])) else '') for q in r['rules']) or 'none'} |")
+    r = json.load(open(f)); J['reload'][r['no']] = r; q_ = r.get('without_catalogued_asteroids') or {}; r['rules'] = [q for q in r['rules'] if q != 'F5'] + (['F5'] if r['no'][0] == 'C' and r['z'] >= 4 and q_.get('z', 9) < 4 and q_['z'] < .5 * q_['z_expected'] else []); p = r['planted']; T2.append(f"| {r['no']} | {r['z_survey']:.1f} | {r['z']:.1f} | {p['z_pct_5_50_95'][0]:.1f} / {p['z_pct_5_50_95'][1]:.1f} | {p['share_over_6p5']:.2f} | {p['empty_places_pct_50_95_max'][1]:.1f} | {r['width']['ratio'][0]:.1f} x {r['width']['ratio'][1]:.1f} ({r['width']['copies_ratio_95'][0]:.1f}) | {r['half_ratio']:.2f} ({r['half_diff_sigma']:.1f}) | {r['z_without_bright']:.1f} | {r['z_forward_orbits']} / {r['z_backward_orbits']} | {', '.join(q + (' (narrowly)' if q == 'F3 wide' and all(a <= 1.15 * b for a, b in zip(r['width']['ratio'], r['width']['copies_ratio_95'])) else '') for q in r['rules']) or 'none'} |")
 for no, r in J['reload'].items():
     if 'without_catalogued_asteroids' in r and r['lent_light']['largest']: a, l = r['without_catalogued_asteroids'], r['lent_light']; b = l['largest'][0]; T3.append(f"| {no} | {a['bins_cut']} | {r['z']:.1f} | {a['z']:.1f} | {a['z_expected']:.1f} | {r['flux']:.2f} | {l['sum']:.2f} | {b[1]} ({b[2]}, {b[0]:.2f}) |")
+for f in sorted(SC.glob('p4_*.json')):
+    r = json.load(open(f)); J.setdefault('no_ground_place', {}).setdefault(r['no'], []).append(r); p = r.get('planted')
+    if p: ok = r['coarse'] >= r['limit'] and r['chance'] <= .01 and isinstance(r['joint'], dict) and r['joint']['chance'] >= .01 and abs(r['V'] - r['V_expected']) <= 1 and not r['listed_near']; T5.append(f"| {r['no']} | S{r['chip'][0]} {r['chip'][1]}-{r['chip'][2]} | {r['region'][0]} x {r['region'][1]} | {r['on_good_pixels']:.2f} | {r['coarse']:.1f} / {r['fine']:.1f} | {r['limit']:.1f} | {r['chance']:.3f} | {p[0]['V']}: {p[0]['over_limit']}/{p[0]['n']} | {p[1]['V']}: {p[1]['over_limit']}/{p[1]['n']} | {'passes the written rule' if ok else 'not seen'} |")
 f = SC / 'ast_46_1_4.json'
 if f.exists(): J['field_46_1_4'] = json.load(open(f))
 for n in ('joint39', 'joint28'):
@@ -50,6 +53,13 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 | signal | chip | region px | share on chip | best S/N | chance | copies at S/N 5+, expected V | 0.5 mag fainter | copies as low | known objects found | result |
 |---|---|---|---|---|---|---|---|---|---|---|
 """ + '\n'.join(T4) + """
+
+## 1c. Signals without a ground place, large regions
+Limit = the larger of 6 and what 1 in 100 moved bundles reach. S/N: coarse search / after following the peak.
+
+| signal | chip | region px | share on good pixels | S/N | limit | chance | copies over the limit, expected V | 0.5 mag fainter | result |
+|---|---|---|---|---|---|---|---|---|---|
+""" + '\n'.join(T5) + """
 
 ## 2. First sector loaded again, cleaned in another way (rules F3, F4)
 Best path within 2 px of the survey's path. Copies have the survey's V and were put in beside the path. Width: signal over star, long x short axis; in brackets the value that 95% of single copies stay under. Halves: weaker over stronger flux (difference in sigma).

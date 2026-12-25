@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 02:59 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 03:12 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -24,7 +24,7 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 
 **C17 and C73: no useful second sector.** Written 25 December 2026, 01:40 UTC, before any such frame was opened. With their present orbits the chips that hold them are, for C17: S36 1-3 (expected V 23.7), S64 1-4 (24.7), S91 2-1 (25.5); for C73: S2 1-3 (V 23.5, box 315 x 11 pixels), S72 3-4 (25.1). The rule needs S/N 6. Copies of V 23.2 gave S/N 1.6 to 3.8 on the chips tested here, so a source of V 23.5 cannot pass and a miss would say nothing. These frames were not loaded.
 
-**S46 1-4, signal by signal.** C40, C45, C52, C62 and C64 are false (F3, the summed light is longer than a star). C51 and C65 lose their S/N in the same way when the asteroid hours are left out, but meet no written rule. C39 stays: star-like, both halves alike, hardly touched by listed asteroids. C40 and C62 are lent light from the same asteroid, (235307) 2003 UX112. In C64 the last eighth of the sector was spoilt by my cleaning (strong negative light) and was left out for signal and copies alike.
+**S46 1-4, signal by signal.** C40, C45, C52, C62 and C64 are false (F3, the summed light is longer than a star). C51 and C65 lose their S/N in the same way when the asteroid hours are left out; they are caught only by rule F5, which was written after these numbers were known. C39 stays: star-like, both halves alike, hardly touched by listed asteroids. C40 and C62 are lent light from the same asteroid, (235307) 2003 UX112. In C64 the last eighth of the sector was spoilt by my cleaning (strong negative light) and was left out for signal and copies alike.
 
 **C41** meets no written rule, because its path leaves the chip in the second half and only 64% of copies reach S/N 6.5. Still, S/N 1.8 is lower than 95% of the copies give, and the survey's light came from one half only.
 
@@ -61,6 +61,7 @@ S/N = best sum over 5000 orbits of the cloud. Chance = share of up to 300 clouds
 | C64 | S45 2-1 | 0.0 | 0.990 | 3.7 | 1/24 (median 2.5) | 0/24 | 24/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C65 | S45 2-1 | 2.9 | 0.213 | 3.7 | 0/24 (median 3.48) | 1/24 | 18/24 | 1 of 4 | not seen, but no F2: this sector is not deep enough |
 | C39 | S45 2-4 | 3.8 | 0.036 | 3.3 | 16/24 (median 5.21) | 0/24 | 20/24 | 4 of 4 | not seen, but no F2: this sector is not deep enough |
+| C25 | S46 1-2 | 8.2 | 0.010 | 3.9 | 11/24 (median 4.86) | 2/24 | 0/24 | 5 of 5 | strong: joint fit needed |
 
 Known objects treated the same way (track in the other sector blurred, then cloud, then box):
 
@@ -110,6 +111,13 @@ Boxes and rule were pushed before loading: `open/pred/<signal>_tess.md`. "Copies
 | C79 | S94 1-3 | 93 x 5.8 | 1.00 | 3.2 | 0.225 | 22.25: 22/30 | 22.75: 3/30 | 1/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 | C80 | S94 1-3 | 1238 x 49.2 | 0.85 | 4.7 | 0.160 | 22.25: 5/30 | 22.75: 0/30 | 9/30 | 0 of 0 | not seen; no F2 (copies not found often enough) |
 
+## 1c. Signals without a ground place, large regions
+Limit = the larger of 6 and what 1 in 100 moved bundles reach. S/N: coarse search / after following the peak.
+
+| signal | chip | region px | share on good pixels | S/N | limit | chance | copies over the limit, expected V | 0.5 mag fainter | result |
+|---|---|---|---|---|---|---|---|---|---|
+
+
 ## 2. First sector loaded again, cleaned in another way (rules F3, F4)
 Best path within 2 px of the survey's path. Copies have the survey's V and were put in beside the path. Width: signal over star, long x short axis; in brackets the value that 95% of single copies stay under. Halves: weaker over stronger flux (difference in sigma).
 
@@ -119,18 +127,23 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C5 | 10.9 | 10.3 | 5.0 / 6.7 | 0.58 | 3.2 | 1.0 x 1.1 (2.4) | 0.88 (0.7) | 10.3 | 10.3 / 9.49 | none |
 | C15 | 8.3 | 6.9 | 0.9 / 3.3 | 0.00 | 2.5 | 1.1 x 0.8 (6.7) | 0.85 (0.6) | 6.9 | 6.95 / 6.81 | none |
 | C16 | 8.3 | -0.0 | 7.2 / 9.1 | 1.00 | 3.0 | 4.3 x 1.2 (1.2) | -1.21 (0.1) | -0.5 | -0.66 / None | F4 |
+| C19 | 8.1 | 3.1 | 4.0 / 5.8 | 0.19 | 2.9 | 3.2 x 1.6 (1.5) | 0.94 (0.1) | 3.2 | 2.22 / 2.24 | none |
 | C24 | 8.9 | 2.5 | 9.2 / 10.4 | 1.00 | 2.7 | 0.8 x 0.5 (1.1) | 0.21 (2.4) | 1.8 | 2.08 / 2.13 | F4 |
+| C27 | 8.0 | 5.2 | 3.3 / 5.2 | 0.08 | 3.1 | 4.1 x 2.3 (1.9) | 0.92 (0.2) | 4.9 | 5.41 / None | F3 wide, F3 bright neighbour |
 | C33 | 10.2 | 7.2 | 14.6 / 17.7 | 1.00 | 2.8 | 4.3 x 1.0 (1.1) | 0.54 (1.1) | 7.1 | 5.97 / None | F3 wide |
+| C35 | 9.6 | 8.0 | 3.8 / 5.0 | 0.08 | 2.5 | 1.3 x 1.1 (2.5) | 0.68 (1.5) | 8.0 | 8.01 / None | none |
 | C38 | 9.4 | 6.9 | 2.0 / 3.2 | 0.00 | 3.4 | 1.0 x 0.8 (4.0) | 0.77 (0.9) | 6.9 | 6.96 / 6.93 | none |
 | C39 | 9.3 | 8.8 | 4.3 / 5.8 | 0.28 | 3.2 | 1.1 x 1.0 (1.7) | 0.88 (0.5) | 8.1 | 8.85 / None | none |
-| C40 | 9.1 | 9.3 | 4.3 / 5.9 | 0.36 | 2.8 | 2.0 x 1.3 (1.8) | 0.55 (2.6) | 9.4 | 9.35 / 9.36 | F3 wide |
+| C40 | 9.1 | 9.3 | 4.3 / 5.9 | 0.36 | 2.8 | 2.0 x 1.3 (1.8) | 0.55 (2.6) | 9.4 | 9.35 / 9.36 | F3 wide, F5 |
 | C41 | 9.1 | 1.8 | 3.9 / 7.2 | 0.64 | 2.7 | 2.1 x 0.7 (2.6) | 0.03 (1.2) | 1.4 | 1.11 / None | none |
-| C45 | 8.7 | 6.8 | 4.2 / 5.6 | 0.25 | 3.3 | 2.9 x 1.7 (2.4) | 0.61 (1.7) | 7.0 | 6.86 / None | F3 wide |
-| C51 | 8.3 | 7.0 | 1.2 / 5.2 | 0.03 | 3.7 | 1.9 x 1.0 (7.3) | 0.54 (2.0) | 7.0 | 6.85 / None | none |
-| C52 | 8.3 | 5.2 | 3.5 / 5.1 | 0.03 | 3.2 | 3.4 x 1.1 (2.8) | 0.56 (1.5) | 5.0 | 5.41 / 5.07 | F3 wide |
-| C62 | 8.1 | 7.2 | 3.4 / 5.0 | 0.08 | 3.5 | 4.2 x 1.6 (3.6) | 0.60 (1.8) | 6.8 | 7.14 / None | F3 wide |
-| C64 | 8.0 | 7.5 | 3.1 / 4.7 | 0.03 | 3.0 | 3.5 x 1.1 (2.6) | 0.72 (1.1) | 7.4 | 7.72 / None | F3 wide |
-| C65 | 8.0 | 6.4 | 3.4 / 4.5 | 0.03 | 3.2 | 2.6 x 1.2 (3.6) | 0.33 (3.2) | 5.7 | 6.37 / 6.38 | none |
+| C45 | 8.7 | 6.8 | 4.2 / 5.6 | 0.25 | 3.3 | 2.9 x 1.7 (2.4) | 0.61 (1.7) | 7.0 | 6.86 / None | F3 wide, F5 |
+| C46 | 8.7 | 5.8 | 2.9 / 4.7 | 0.11 | 3.6 | 1.1 x 1.1 (1.9) | 0.82 (0.6) | 5.7 | 5.9 / 5.42 | none |
+| C51 | 8.3 | 7.0 | 1.2 / 5.2 | 0.03 | 3.7 | 1.9 x 1.0 (7.3) | 0.54 (2.0) | 7.0 | 6.85 / None | F5 |
+| C52 | 8.3 | 5.2 | 3.5 / 5.1 | 0.03 | 3.2 | 3.4 x 1.1 (2.8) | 0.56 (1.5) | 5.0 | 5.41 / 5.07 | F3 wide, F5 |
+| C59 | 8.1 | 4.6 | 2.2 / 4.1 | 0.03 | 3.2 | 1.6 x 0.9 (2.8) | 0.61 (1.1) | 5.2 | 4.59 / None | none |
+| C62 | 8.1 | 7.2 | 3.4 / 5.0 | 0.08 | 3.5 | 4.2 x 1.6 (3.6) | 0.60 (1.8) | 6.8 | 7.14 / None | F3 wide, F5 |
+| C64 | 8.0 | 7.5 | 3.1 / 4.7 | 0.03 | 3.0 | 3.5 x 1.1 (2.6) | 0.72 (1.1) | 7.4 | 7.72 / None | F3 wide, F5 |
+| C65 | 8.0 | 6.4 | 3.4 / 4.5 | 0.03 | 3.2 | 2.6 x 1.2 (3.6) | 0.33 (3.2) | 5.7 | 6.37 / 6.38 | F5 |
 | C68 | 18.8 | 14.6 | 7.5 / 9.5 | 1.00 | 2.6 | 1.0 x 1.0 (1.4) | 0.76 (1.9) | 14.5 | 14.58 / None | none |
 | C70 | 11.9 | 6.8 | 3.4 / 5.3 | 0.17 | 3.2 | 1.3 x 1.0 (1.8) | 0.77 (0.8) | 7.0 | 6.73 / None | none |
 | C71 | 11.0 | 8.9 | 2.8 / 4.3 | 0.06 | 3.5 | 1.4 x 1.7 (2.6) | 0.54 (2.1) | 8.9 | 9.06 / 9.04 | F3 wide |
@@ -147,14 +160,18 @@ Best path within 2 px of the survey's path. Copies have the survey's V and were 
 | C5 | 37 | 10.3 | 10.1 | 9.9 | 0.35 | 0.02 | (705250) 2008 XF22 (20.99, 0.01) |
 | C15 | 15 | 6.9 | 6.6 | 6.8 | 0.32 | 0.01 | (206707) 2004 BK35 (20.21, 0.01) |
 | C16 | 30 | -0.0 | -0.0 | -0.0 | -0.00 | 0.04 | (404994) 2000 QZ186 (19.9, 0.01) |
+| C19 | 31 | 3.1 | 2.1 | 3.0 | 0.17 | 0.05 | (338848) 2003 XD26 (19.62, 0.03) |
+| C27 | 38 | 5.2 | 3.9 | 5.0 | 0.24 | 0.08 | (155716) 2000 QE196 (18.49, 0.04) |
 | C33 | 16 | 7.2 | 6.8 | 7.0 | 0.47 | 0.01 | (241394) 2008 SN309 (20.39, 0.01) |
 | C38 | 6 | 6.9 | 7.0 | 6.9 | 0.31 | 0.00 | 2013 GN168 (22.89, 0.00) |
 | C39 | 30 | 8.8 | 8.4 | 8.5 | 0.29 | 0.04 | (170089) 2002 XR35 (19.4, 0.02) |
 | C40 | 179 | 9.3 | 2.1 | 7.5 | 0.31 | 0.34 | (235307) 2003 UX112 (20.44, 0.18) |
 | C41 | 9 | 1.8 | 1.5 | 1.8 | 0.19 | 0.01 | (248142) 2004 TH60 (19.97, 0.01) |
 | C45 | 68 | 6.8 | 2.0 | 6.3 | 0.30 | 0.19 | (319423) 2006 HN86 (18.73, 0.09) |
+| C46 | 22 | 5.8 | 4.7 | 5.7 | 0.25 | 0.04 | (233601) 2007 RT210 (19.49, 0.04) |
 | C51 | 126 | 7.0 | 2.4 | 6.1 | 0.30 | 0.25 | (474512) 2003 UF125 (20.28, 0.14) |
 | C52 | 100 | 5.2 | 1.7 | 4.7 | 0.21 | 0.12 | (123664) 2000 YC79 (19.32, 0.08) |
+| C59 | 24 | 4.6 | 2.5 | 4.4 | 0.47 | 0.26 | (30594) 2001 QD30 (16.5, 0.18) |
 | C62 | 144 | 7.2 | 1.3 | 6.2 | 0.25 | 0.26 | (235307) 2003 UX112 (20.44, 0.18) |
 | C64 | 89 | 7.5 | 2.4 | 6.8 | 0.31 | 0.23 | (59142) 1998 XD62 (19.45, 0.12) |
 | C65 | 136 | 6.4 | 1.8 | 5.6 | 0.25 | 0.28 | (238900) 2005 YT163 (20.26, 0.12) |
