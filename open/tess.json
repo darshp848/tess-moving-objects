@@ -1,5 +1,5 @@
 {
-"written": "2026-12-25 03:12 UTC",
+"written": "2026-12-25 03:31 UTC",
 "second_sector": {
 "C13": [
 {
@@ -1126,6 +1126,174 @@
 "F3 wide"
 ]
 },
+"C4": {
+"no": "C4",
+"name": "S19 1-1 fast (1839.7, 1506.5)",
+"mode": "fast",
+"z_survey": 11.24578506411737,
+"half_survey": [
+7.341015824946949,
+8.462579750270415
+],
+"V": 22.081860374694607,
+"rows_cols": [
+1376,
+1664,
+1504,
+2048
+],
+"every": 1,
+"frames": 1155,
+"eighths_left_out": [],
+"z": 10.53,
+"z_on_survey_path": 10.53,
+"shift": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"flux": 0.45,
+"V_reload": 21.96,
+"weight": 1.01,
+"flux_eighths": [
+0.44,
+0.34,
+0.45,
+0.52,
+0.23,
+0.48,
+0.59,
+0.57
+],
+"err_eighths": [
+0.12,
+0.13,
+0.11,
+0.15,
+0.11,
+0.12,
+0.11,
+0.13
+],
+"flux_halves": [
+[
+0.43,
+0.06
+],
+[
+0.46,
+0.06
+]
+],
+"half_ratio": 0.94,
+"half_diff_sigma": 0.32,
+"z_without_one_eighth_min": 9.17,
+"chi2_eighths": 7.5,
+"bins_near_star": 87,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.002,
+"largest": [
+[
+0.0006,
+"2023 RF135",
+21.77,
+4,
+2.4
+],
+[
+0.0005,
+"2010 DH113",
+21.89,
+5,
+2.5
+],
+[
+0.0004,
+"2014 HT498",
+23.17,
+5,
+1.6
+],
+[
+0.0004,
+"2010 BN118",
+22.01,
+4,
+2.4
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 18,
+"z": 10.3,
+"z_expected": 10.36,
+"flux": 0.445
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 10.0,
+"z_forward_orbits": 10.33,
+"z_backward_orbits": null,
+"orbit_neff": 3106.4,
+"orbit": {
+"r": [
+5.78,
+5.93,
+6.05
+],
+"a": [
+10.79,
+11.56,
+12.86
+],
+"e": [
+0.44,
+0.49,
+0.56
+],
+"i": [
+17.91,
+17.99,
+18.07
+]
+},
+"planted": {
+"V": 22.08,
+"n": 36,
+"z_pct_5_50_95": [
+5.26,
+6.7,
+8.77
+],
+"share_over_6p5": 0.58,
+"empty_places_pct_50_95_max": [
+1.88,
+3.42,
+4.0
+]
+},
+"width": {
+"signal": [
+0.77,
+0.7
+],
+"star": [
+0.8,
+0.7
+],
+"ratio": [
+0.96,
+1.0
+],
+"copies_ratio_95": [
+1.76,
+1.2
+]
+},
+"random_paths_max": 3.47,
+"rules": []
+},
 "C5": {
 "no": "C5",
 "name": "S36 1-4 fast (792.1, 791.9)",
@@ -1299,6 +1467,328 @@
 ]
 },
 "random_paths_max": 4.25,
+"rules": []
+},
+"C6": {
+"no": "C6",
+"name": "S19 1-3 slow (53.1, 262.4)",
+"mode": "slow",
+"z_survey": 10.269840996998319,
+"half_survey": [
+7.951206791491686,
+6.206270651380391
+],
+"V": 22.037713978317267,
+"rows_cols": [
+128,
+384,
+0,
+224
+],
+"every": 1,
+"frames": 1155,
+"eighths_left_out": [],
+"z": 8.36,
+"z_on_survey_path": 8.34,
+"shift": [
+0.0,
+0.0,
+0.0,
+-0.25
+],
+"flux": 0.5,
+"V_reload": 21.84,
+"weight": 0.83,
+"flux_eighths": [
+0.38,
+0.83,
+0.53,
+1.02,
+-0.33,
+0.43,
+0.67,
+0.19
+],
+"err_eighths": [
+0.14,
+0.15,
+0.15,
+0.21,
+0.24,
+0.16,
+0.15,
+0.17
+],
+"flux_halves": [
+[
+0.64,
+0.08
+],
+[
+0.35,
+0.09
+]
+],
+"half_ratio": 0.54,
+"half_diff_sigma": 2.47,
+"z_without_one_eighth_min": 6.8,
+"chi2_eighths": 27.9,
+"bins_near_star": 26,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.016,
+"largest": [
+[
+0.0037,
+"2001 SD364",
+20.56,
+3,
+1.1
+],
+[
+0.0032,
+"(830879) 2008 UF146",
+21.06,
+3,
+0.3
+],
+[
+0.0031,
+"(562426) 2015 YG15",
+20.83,
+3,
+1.0
+],
+[
+0.003,
+"(319522) 2006 RX22",
+19.9,
+3,
+2.1
+],
+[
+0.0011,
+"(886944) 2022 FF6",
+22.39,
+4,
+0.3
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 24,
+"z": 8.08,
+"z_expected": 8.15,
+"flux": 0.498
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 8.52,
+"z_forward_orbits": 8.37,
+"z_backward_orbits": 8.38,
+"orbit_neff": 7308.2,
+"orbit": {
+"r": [
+48.11,
+58.95,
+66.07
+],
+"a": [
+29.09,
+58.55,
+1079.54
+],
+"e": [
+0.22,
+0.86,
+1.0
+],
+"i": [
+7.24,
+170.24,
+172.76
+]
+},
+"planted": {
+"V": 22.04,
+"n": 36,
+"z_pct_5_50_95": [
+3.02,
+4.42,
+5.41
+],
+"share_over_6p5": 0.0,
+"empty_places_pct_50_95_max": [
+1.41,
+3.03,
+3.36
+]
+},
+"width": {
+"signal": [
+1.57,
+0.93
+],
+"star": [
+0.9,
+0.65
+],
+"ratio": [
+1.74,
+1.43
+],
+"copies_ratio_95": [
+1.83,
+1.2
+]
+},
+"random_paths_max": 4.63,
+"rules": []
+},
+"C10": {
+"no": "C10",
+"name": "S19 1-1 slow (593.6, 1749.0)",
+"mode": "slow",
+"z_survey": 8.577531814575195,
+"half_survey": [
+6.4805542730546115,
+7.495294025144673
+],
+"V": 22.338834018429335,
+"rows_cols": [
+1600,
+1888,
+416,
+768
+],
+"every": 1,
+"frames": 1155,
+"eighths_left_out": [],
+"z": 6.5,
+"z_on_survey_path": 6.45,
+"shift": [
+0.0,
+0.0,
+0.25,
+-0.25
+],
+"flux": 0.43,
+"V_reload": 22.0,
+"weight": 1.13,
+"flux_eighths": [
+0.41,
+0.45,
+0.19,
+0.34,
+0.57,
+0.45,
+0.85,
+0.17
+],
+"err_eighths": [
+0.16,
+0.18,
+0.18,
+0.26,
+0.18,
+0.17,
+0.19,
+0.2
+],
+"flux_halves": [
+[
+0.35,
+0.09
+],
+[
+0.52,
+0.09
+]
+],
+"half_ratio": 0.67,
+"half_diff_sigma": 1.3,
+"z_without_one_eighth_min": 5.29,
+"chi2_eighths": 9.2,
+"bins_near_star": 39,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.001,
+"largest": [
+[
+0.001,
+"2023 TS143",
+22.48,
+4,
+0.6
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 4,
+"z": 6.48,
+"z_expected": 6.49,
+"flux": 0.431
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 6.27,
+"z_forward_orbits": 6.52,
+"z_backward_orbits": 6.51,
+"orbit_neff": 8001.6,
+"orbit": {
+"r": [
+40.62,
+46.43,
+51.36
+],
+"a": [
+54.38,
+106.7,
+2311.61
+],
+"e": [
+0.2,
+0.64,
+0.98
+],
+"i": [
+41.89,
+76.61,
+109.32
+]
+},
+"planted": {
+"V": 22.34,
+"n": 36,
+"z_pct_5_50_95": [
+0.96,
+2.63,
+3.97
+],
+"share_over_6p5": 0.0,
+"empty_places_pct_50_95_max": [
+1.29,
+2.16,
+2.92
+]
+},
+"width": {
+"signal": [
+1.04,
+0.83
+],
+"star": [
+0.86,
+0.74
+],
+"ratio": [
+1.2,
+1.12
+],
+"copies_ratio_95": [
+7.04,
+4.43
+]
+},
+"random_paths_max": 3.65,
 "rules": []
 },
 "C15": {
@@ -1821,6 +2311,167 @@
 ]
 },
 "random_paths_max": 4.83,
+"rules": []
+},
+"C21": {
+"no": "C21",
+"name": "S23 1-2 fast (1110.7, 1511.9)",
+"mode": "fast",
+"z_survey": 8.040102443933415,
+"half_survey": [
+5.8709350671777605,
+5.378405305924216
+],
+"V": 22.545741329378014,
+"rows_cols": [
+1376,
+1664,
+768,
+1440
+],
+"every": 1,
+"frames": 1238,
+"eighths_left_out": [],
+"z": 3.26,
+"z_on_survey_path": 3.23,
+"shift": [
+0.5,
+-0.25,
+0.0,
+0.25
+],
+"flux": 0.18,
+"V_reload": 22.96,
+"weight": 0.97,
+"flux_eighths": [
+0.12,
+0.02,
+0.18,
+-0.06,
+0.24,
+0.98,
+0.26,
+0.23
+],
+"err_eighths": [
+0.14,
+0.17,
+0.13,
+0.18,
+0.23,
+0.31,
+0.14,
+0.13
+],
+"flux_halves": [
+[
+0.09,
+0.08
+],
+[
+0.3,
+0.09
+]
+],
+"half_ratio": 0.28,
+"half_diff_sigma": 1.86,
+"z_without_one_eighth_min": 2.72,
+"chi2_eighths": 10.1,
+"bins_near_star": 0,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.016,
+"largest": [
+[
+0.0142,
+"(109597) 2001 QU281",
+19.33,
+4,
+1.0
+],
+[
+0.001,
+"2018 UU35",
+22.65,
+5,
+0.5
+],
+[
+0.0008,
+"(583209) 2016 EV234",
+21.37,
+4,
+2.3
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 13,
+"z": 3.06,
+"z_expected": 3.24,
+"flux": 0.169
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 3.26,
+"z_forward_orbits": 3.32,
+"z_backward_orbits": null,
+"orbit_neff": 11398.4,
+"orbit": {
+"r": [
+8.54,
+8.92,
+9.37
+],
+"a": [
+6.0,
+6.31,
+6.99
+],
+"e": [
+0.32,
+0.45,
+0.61
+],
+"i": [
+23.18,
+25.01,
+28.19
+]
+},
+"planted": {
+"V": 22.55,
+"n": 36,
+"z_pct_5_50_95": [
+1.66,
+3.45,
+4.85
+],
+"share_over_6p5": 0.0,
+"empty_places_pct_50_95_max": [
+1.02,
+2.41,
+2.72
+]
+},
+"width": {
+"signal": [
+2.44,
+0.95
+],
+"star": [
+0.82,
+0.76
+],
+"ratio": [
+2.97,
+1.26
+],
+"copies_ratio_95": [
+4.91,
+2.39
+]
+},
+"random_paths_max": 4.22,
 "rules": []
 },
 "C24": {
@@ -3089,6 +3740,153 @@
 "random_paths_max": 4.73,
 "rules": []
 },
+"C44": {
+"no": "C44",
+"name": "S31 1-1 fast (1645.2, 1564.9)",
+"mode": "fast",
+"z_survey": 8.815762203619663,
+"half_survey": [
+6.091146713228841,
+6.286118512639462
+],
+"V": 22.559871923633487,
+"rows_cols": [
+1408,
+1760,
+1280,
+2016
+],
+"every": 1,
+"frames": 3459,
+"eighths_left_out": [],
+"z": 8.68,
+"z_on_survey_path": 8.61,
+"shift": [
+0.25,
+0.0,
+-0.25,
+0.0
+],
+"flux": 0.26,
+"V_reload": 22.56,
+"weight": 0.98,
+"flux_eighths": [
+0.2,
+0.31,
+0.34,
+0.18,
+0.34,
+0.27,
+0.27,
+0.14
+],
+"err_eighths": [
+0.09,
+0.08,
+0.08,
+0.1,
+0.11,
+0.08,
+0.07,
+0.08
+],
+"flux_halves": [
+[
+0.27,
+0.04
+],
+[
+0.24,
+0.04
+]
+],
+"half_ratio": 0.89,
+"half_diff_sigma": 0.52,
+"z_without_one_eighth_min": 7.61,
+"chi2_eighths": 5.7,
+"bins_near_star": 31,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.0,
+"largest": [
+[
+0.0004,
+"(301704) 2010 GW28",
+21.27,
+2,
+2.9
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 2,
+"z": 8.66,
+"z_expected": 8.66,
+"flux": 0.257
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 8.42,
+"z_forward_orbits": 8.8,
+"z_backward_orbits": null,
+"orbit_neff": 2297.5,
+"orbit": {
+"r": [
+6.18,
+6.4,
+6.56
+],
+"a": [
+7.73,
+8.14,
+8.98
+],
+"e": [
+0.17,
+0.23,
+0.36
+],
+"i": [
+21.9,
+22.8,
+23.56
+]
+},
+"planted": {
+"V": 22.56,
+"n": 36,
+"z_pct_5_50_95": [
+5.14,
+6.87,
+7.73
+],
+"share_over_6p5": 0.61,
+"empty_places_pct_50_95_max": [
+1.75,
+2.73,
+4.07
+]
+},
+"width": {
+"signal": [
+0.9,
+0.58
+],
+"star": [
+0.77,
+0.72
+],
+"ratio": [
+1.18,
+0.81
+],
+"copies_ratio_95": [
+1.96,
+1.14
+]
+},
+"random_paths_max": 3.31,
+"rules": []
+},
 "C45": {
 "no": "C45",
 "name": "S46 1-4 fast (1286.7, 1464.7)",
@@ -3780,6 +4578,167 @@
 "F5"
 ]
 },
+"C57": {
+"no": "C57",
+"name": "S2 1-2 fast (1068.8, 1588.0)",
+"mode": "fast",
+"z_survey": 8.206608569668411,
+"half_survey": [
+5.416172939802223,
+6.000557641913427
+],
+"V": 22.90388764075461,
+"rows_cols": [
+1472,
+1728,
+864,
+1280
+],
+"every": 1,
+"frames": 1543,
+"eighths_left_out": [],
+"z": 9.24,
+"z_on_survey_path": 9.24,
+"shift": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"flux": 0.21,
+"V_reload": 22.8,
+"weight": 0.92,
+"flux_eighths": [
+0.19,
+0.22,
+0.19,
+-0.02,
+0.21,
+0.14,
+0.33,
+0.39
+],
+"err_eighths": [
+0.07,
+0.06,
+0.06,
+0.07,
+0.06,
+0.06,
+0.06,
+0.07
+],
+"flux_halves": [
+[
+0.16,
+0.03
+],
+[
+0.25,
+0.03
+]
+],
+"half_ratio": 0.61,
+"half_diff_sigma": 2.21,
+"z_without_one_eighth_min": 7.86,
+"chi2_eighths": 22.3,
+"bins_near_star": 46,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.007,
+"largest": [
+[
+0.0055,
+"(524302) 2001 UW136",
+19.29,
+4,
+2.2
+],
+[
+0.001,
+"(428995) 2009 BU10",
+19.9,
+2,
+2.7
+],
+[
+0.0003,
+"2016 CO379",
+23.06,
+4,
+1.5
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 10,
+"z": 9.05,
+"z_expected": 9.15,
+"flux": 0.204
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 9.68,
+"z_forward_orbits": 9.2,
+"z_backward_orbits": null,
+"orbit_neff": 3584.4,
+"orbit": {
+"r": [
+18.01,
+19.42,
+21.62
+],
+"a": [
+17.31,
+37.72,
+381.0
+],
+"e": [
+0.12,
+0.59,
+0.97
+],
+"i": [
+19.73,
+19.82,
+19.93
+]
+},
+"planted": {
+"V": 22.9,
+"n": 36,
+"z_pct_5_50_95": [
+3.6,
+4.89,
+6.62
+],
+"share_over_6p5": 0.08,
+"empty_places_pct_50_95_max": [
+1.96,
+3.23,
+3.77
+]
+},
+"width": {
+"signal": [
+1.01,
+0.61
+],
+"star": [
+0.78,
+0.61
+],
+"ratio": [
+1.3,
+1.0
+],
+"copies_ratio_95": [
+2.68,
+1.15
+]
+},
+"random_paths_max": 3.65,
+"rules": []
+},
 "C59": {
 "no": "C59",
 "name": "S86 1-3 fast (191.7, 1421.2)",
@@ -3946,6 +4905,167 @@
 ]
 },
 "random_paths_max": 2.73,
+"rules": []
+},
+"C61": {
+"no": "C61",
+"name": "S6 1-1 fast (661.3, 1824.6)",
+"mode": "fast",
+"z_survey": 8.075987815856934,
+"half_survey": [
+5.749613497884642,
+5.969338515129076
+],
+"V": 22.580977908276285,
+"rows_cols": [
+1696,
+1984,
+416,
+928
+],
+"every": 1,
+"frames": 993,
+"eighths_left_out": [],
+"z": 7.81,
+"z_on_survey_path": 7.81,
+"shift": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"flux": 0.27,
+"V_reload": 22.5,
+"weight": 1.05,
+"flux_eighths": [
+0.41,
+0.32,
+0.31,
+0.17,
+0.23,
+0.23,
+0.26,
+0.21
+],
+"err_eighths": [
+0.09,
+0.1,
+0.09,
+0.14,
+0.09,
+0.09,
+0.09,
+0.1
+],
+"flux_halves": [
+[
+0.32,
+0.05
+],
+[
+0.23,
+0.05
+]
+],
+"half_ratio": 0.71,
+"half_diff_sigma": 1.34,
+"z_without_one_eighth_min": 6.63,
+"chi2_eighths": 4.1,
+"bins_near_star": 13,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.018,
+"largest": [
+[
+0.0155,
+"(386555) 2009 DJ53",
+19.77,
+5,
+0.5
+],
+[
+0.0028,
+"2012 VJ150",
+21.88,
+6,
+0.3
+],
+[
+0.0002,
+"(837826) 2013 TV244",
+22.28,
+2,
+2.6
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 13,
+"z": 7.35,
+"z_expected": 7.74,
+"flux": 0.26
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 7.68,
+"z_forward_orbits": 7.85,
+"z_backward_orbits": null,
+"orbit_neff": 5734.6,
+"orbit": {
+"r": [
+12.16,
+13.17,
+14.51
+],
+"a": [
+17.66,
+39.4,
+709.91
+],
+"e": [
+0.27,
+0.7,
+0.99
+],
+"i": [
+22.26,
+24.05,
+28.45
+]
+},
+"planted": {
+"V": 22.58,
+"n": 36,
+"z_pct_5_50_95": [
+2.67,
+4.74,
+5.98
+],
+"share_over_6p5": 0.0,
+"empty_places_pct_50_95_max": [
+1.88,
+3.16,
+3.48
+]
+},
+"width": {
+"signal": [
+1.24,
+0.6
+],
+"star": [
+0.85,
+0.71
+],
+"ratio": [
+1.47,
+0.85
+],
+"copies_ratio_95": [
+3.56,
+1.29
+]
+},
+"random_paths_max": 4.07,
 "rules": []
 },
 "C62": {
@@ -4481,6 +5601,153 @@
 "F5"
 ]
 },
+"C67": {
+"no": "C67",
+"name": "S21 1-1 fast (781.8, 287.3)",
+"mode": "fast",
+"z_survey": 8.032371051142368,
+"half_survey": [
+6.638666852634938,
+4.693946694573226
+],
+"V": 22.611918874338105,
+"rows_cols": [
+96,
+512,
+480,
+1120
+],
+"every": 1,
+"frames": 1266,
+"eighths_left_out": [],
+"z": 6.48,
+"z_on_survey_path": 6.3,
+"shift": [
+0.5,
+0.25,
+-0.25,
+-0.25
+],
+"flux": 0.2,
+"V_reload": 22.82,
+"weight": 0.99,
+"flux_eighths": [
+0.06,
+0.07,
+0.21,
+0.22,
+0.57,
+0.12,
+0.22,
+0.43
+],
+"err_eighths": [
+0.09,
+0.08,
+0.08,
+0.08,
+0.19,
+0.09,
+0.08,
+0.08
+],
+"flux_halves": [
+[
+0.14,
+0.04
+],
+[
+0.28,
+0.05
+]
+],
+"half_ratio": 0.51,
+"half_diff_sigma": 2.15,
+"z_without_one_eighth_min": 4.86,
+"chi2_eighths": 17.7,
+"bins_near_star": 17,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.038,
+"largest": [
+[
+0.0376,
+"(197568) 2004 GM15",
+18.4,
+4,
+0.5
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 5,
+"z": 5.78,
+"z_expected": 6.46,
+"flux": 0.182
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 6.31,
+"z_forward_orbits": 6.49,
+"z_backward_orbits": null,
+"orbit_neff": 6269.5,
+"orbit": {
+"r": [
+10.83,
+11.23,
+11.67
+],
+"a": [
+31.82,
+47.52,
+459.9
+],
+"e": [
+0.66,
+0.76,
+0.98
+],
+"i": [
+65.6,
+70.48,
+75.72
+]
+},
+"planted": {
+"V": 22.61,
+"n": 36,
+"z_pct_5_50_95": [
+4.11,
+6.24,
+7.65
+],
+"share_over_6p5": 0.42,
+"empty_places_pct_50_95_max": [
+1.54,
+2.86,
+3.52
+]
+},
+"width": {
+"signal": [
+1.22,
+0.98
+],
+"star": [
+0.88,
+0.82
+],
+"ratio": [
+1.39,
+1.19
+],
+"copies_ratio_95": [
+1.64,
+1.15
+]
+},
+"random_paths_max": 3.58,
+"rules": []
+},
 "C68": {
 "no": "C68",
 "name": "S64 2-4 fast (83.3, 67.9)",
@@ -4940,6 +6207,183 @@
 ]
 },
 "random_paths_max": 3.73,
+"rules": [
+"F3 wide"
+]
+},
+"C72": {
+"no": "C72",
+"name": "S44 1-3 fast (1960.6, 244.5)",
+"mode": "fast",
+"z_survey": 10.953120327523205,
+"half_survey": [
+7.052820578778063,
+7.813323442585154
+],
+"V": 21.89942014845786,
+"rows_cols": [
+32,
+448,
+1824,
+2048
+],
+"every": 1,
+"frames": 3278,
+"eighths_left_out": [],
+"z": 13.68,
+"z_on_survey_path": 13.68,
+"shift": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"flux": 0.47,
+"V_reload": 21.92,
+"weight": 0.97,
+"flux_eighths": [
+0.27,
+0.47,
+0.6,
+0.47,
+0.36,
+0.59,
+0.68,
+0.22
+],
+"err_eighths": [
+0.09,
+0.08,
+0.09,
+0.13,
+0.11,
+0.09,
+0.09,
+0.09
+],
+"flux_halves": [
+[
+0.45,
+0.05
+],
+[
+0.48,
+0.05
+]
+],
+"half_ratio": 0.94,
+"half_diff_sigma": 0.45,
+"z_without_one_eighth_min": 11.72,
+"chi2_eighths": 22.6,
+"bins_near_star": 0,
+"bright_asteroids": [],
+"lent_light": {
+"sum": 0.04,
+"largest": [
+[
+0.0213,
+"(258916) 2002 RC17",
+19.37,
+5,
+0.7
+],
+[
+0.0087,
+"(68938) 2002 PU49",
+18.38,
+3,
+2.4
+],
+[
+0.0019,
+"2014 UZ278",
+21.6,
+3,
+0.6
+],
+[
+0.0017,
+"(663805) 2007 VL136",
+20.95,
+3,
+1.8
+],
+[
+0.0016,
+"(887697) 2006 UF348",
+22.07,
+4,
+0.7
+]
+]
+},
+"without_catalogued_asteroids": {
+"bins_cut": 37,
+"z": 11.93,
+"z_expected": 13.2,
+"flux": 0.421
+},
+"bins_near_asteroid": 0,
+"z_without_bright": 13.68,
+"z_forward_orbits": 13.73,
+"z_backward_orbits": 13.63,
+"orbit_neff": 2266.4,
+"orbit": {
+"r": [
+18.41,
+21.85,
+27.66
+],
+"a": [
+12.57,
+20.25,
+278.12
+],
+"e": [
+0.15,
+0.79,
+0.99
+],
+"i": [
+3.51,
+8.03,
+167.86
+]
+},
+"planted": {
+"V": 21.9,
+"n": 36,
+"z_pct_5_50_95": [
+7.11,
+8.23,
+10.15
+],
+"share_over_6p5": 0.97,
+"empty_places_pct_50_95_max": [
+1.8,
+3.12,
+3.8
+]
+},
+"width": {
+"signal": [
+2.56,
+1.41
+],
+"star": [
+0.9,
+0.68
+],
+"ratio": [
+2.84,
+2.06
+],
+"copies_ratio_95": [
+1.48,
+1.15
+]
+},
+"random_paths_max": 4.12,
 "rules": [
 "F3 wide"
 ]

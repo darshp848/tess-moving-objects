@@ -39,3 +39,9 @@ A source of V 22.5 gives 0.27 e/s. So listed main-belt asteroids supply about se
 **C68 and C74, blind lists.** The survey's own peak lists (S/N 6.5 and more) of S23 1-2 and 1-3 hold no peak within 6 pixels of an orbit of C68 (about 57% of its region), and S10 1-1 none for C74 (90%). No new frames were loaded for these two. At V 22.6 such a list is not complete, so this says little for C74.
 
 **C25 in S45 2-2** (box pushed after S46 was found): S/N 4.8 at the predicted place, under the limit of 6, higher than all 600 moved bundles, brightness as expected. Counted as not passed. One orbit through S45, S46 and S47 has a chance of 0.87.
+
+**How F3 "wide" was used.** The rule says: wider than 1.6 stars in either axis. At S/N 5 to 9 single planted stars can look wider than that by noise alone. So F3 is given here only if the same axis is also wider than 95% of the planted copies. Without this addition C6 (1.74, copies 1.83), C51 (1.88, copies 7.3) and C65 (2.6, copies 3.6) would be F3 too.
+
+**C72** comes back at S/N 13.7 on the reload, but its picture is 2.8 x 2.1 stars wide (95% of copies under 1.5 and 1.2), and S43 2-2 shows only S/N 4.1 where all 24 copies of its flux gave more. F3 by the rule. A spread-out moving source such as a comet is not excluded by F3.
+
+**C13** in S42 3-1: S/N 0.8, lower than all 48 planted copies (V 22.5 and 23.0). No F2, because the copies did not reach S/N 5.

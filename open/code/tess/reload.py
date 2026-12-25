@@ -205,7 +205,7 @@ def one(no):
     r['width'] = dict(signal=np.round(wo, 2).tolist(), star=np.round(wm, 2).tolist(), ratio=np.round(np.array(wo) / wm, 2).tolist(), copies_ratio_95=np.percentile(ws / wm, 95, axis=0).round(2).tolist())
     r['random_paths_max'] = round(float(s.rand.max()), 2); z = r['z']; p = r['planted']; F = []
     if z < 4 and p['share_over_6p5'] >= .95: F.append('F4')
-    if z >= 5 and max(r['width']['ratio']) > 1.6 and any(a > b for a, b in zip(r['width']['ratio'], r['width']['copies_ratio_95'])): F.append('F3 wide')
+    if z >= 5 and any(a > max(1.6, b) for a, b in zip(r['width']['ratio'], r['width']['copies_ratio_95'])): F.append('F3 wide')
     if z >= 5 and r['z_without_bright'] < 5 and (near | ast).any(): F.append('F3 bright neighbour')
     if r['half_ratio'] < .35 and r['half_diff_sigma'] > 3.5: F.append('F3 one half')
     r['rules'] = F; json.dump(r, open(SC / f'p2_{no}.json', 'w')); log(json.dumps({k: r[k] for k in ('no', 'z_survey', 'z', 'z_on_survey_path', 'planted', 'V', 'V_reload', 'flux_eighths', 'half_ratio', 'half_diff_sigma', 'z_without_bright', 'without_catalogued_asteroids', 'lent_light', 'width', 'z_forward_orbits', 'z_backward_orbits', 'rules')}), f'{time.time()-t0:.0f}s')
