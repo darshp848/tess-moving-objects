@@ -1,0 +1,35 @@
+{
+ "A33": {
+  "planted": 40,
+  "first_screen": 40,
+  "missed_by_motion_only": 0,
+  "joint_fits": {
+   "PASSES 2+3": 33,
+   "DIFFERENT": 7
+  },
+  "not_kept": []
+ },
+ "A34": {
+  "planted": 40,
+  "first_screen": 40,
+  "missed_by_motion_only": 0,
+  "joint_fits": {
+   "PASSES 2+3": 37,
+   "DIFFERENT": 3
+  },
+  "not_kept": [],
+  "wide_screen": 40,
+  "wide_joint_fit_passes": 37,
+  "wide_not_kept": []
+ },
+ "A35": {
+  "planted": 40,
+  "first_screen": 40,
+  "missed_by_motion_only": 0,
+  "joint_fits": {
+   "PASSES 2+3": 31,
+   "DIFFERENT": 9
+  },
+  "not_kept": []
+ }
+}

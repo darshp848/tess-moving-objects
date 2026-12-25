@@ -1,0 +1,1026 @@
+{
+ "A33": {
+  "object": "A33",
+  "signal": "C17",
+  "trkSub": "TMOA33",
+  "positions": [
+   {
+    "image": "c4d_181016_084136",
+    "stn": "W84",
+    "utc_mid": "2018-10-16T08:42:40.667Z",
+    "ra_deg": 140.0056779,
+    "dec_deg": -4.3865949,
+    "rms_ra": 0.072,
+    "rms_dec": 0.072,
+    "sn": 9.4,
+    "mag": 22.93,
+    "mag_err": 0.15,
+    "band": "r",
+    "exptime_s": 129.0,
+    "program": "2014B-0404",
+    "expnum": "783976",
+    "n_gaia": 166,
+    "width_ratio": 1.05,
+    "telescope": "Blanco DECam",
+    "chip": "S21",
+    "fwhm": 1.33,
+    "tie_shift": [
+     -0.018,
+     -0.006
+    ],
+    "code2_dra": 0.0,
+    "code2_ddec": -0.001,
+    "residual_arcsec": [
+     0.02,
+     0.02
+    ]
+   },
+   {
+    "image": "c4d_181105_082820",
+    "stn": "W84",
+    "utc_mid": "2018-11-05T08:29:25.080Z",
+    "ra_deg": 141.9021934,
+    "dec_deg": -5.9178596,
+    "rms_ra": 0.056,
+    "rms_dec": 0.056,
+    "sn": 8.6,
+    "mag": 22.42,
+    "mag_err": 0.16,
+    "band": "z",
+    "exptime_s": 130.0,
+    "program": "2014B-0404",
+    "expnum": "791011",
+    "n_gaia": 156,
+    "width_ratio": 1.11,
+    "telescope": "Blanco DECam",
+    "chip": "S20",
+    "fwhm": 0.91,
+    "tie_shift": [
+     -0.035,
+     -0.004
+    ],
+    "code2_dra": 0.012,
+    "code2_ddec": 0.02,
+    "residual_arcsec": [
+     0.02,
+     0.01
+    ]
+   },
+   {
+    "image": "c4d_181113_074631",
+    "stn": "W84",
+    "utc_mid": "2018-11-13T07:48:11.458Z",
+    "ra_deg": 142.4385683,
+    "dec_deg": -6.4971334,
+    "rms_ra": 0.155,
+    "rms_dec": 0.155,
+    "sn": 6.7,
+    "mag": 23.36,
+    "mag_err": 0.19,
+    "band": "g",
+    "exptime_s": 200.0,
+    "program": "2014B-0404",
+    "expnum": "793590",
+    "n_gaia": 163,
+    "width_ratio": 1.28,
+    "telescope": "Blanco DECam",
+    "chip": "S3",
+    "fwhm": 2.05,
+    "tie_shift": [
+     -0.053,
+     -0.054
+    ],
+    "code2_dra": -0.05,
+    "code2_ddec": -0.027,
+    "residual_arcsec": [
+     -0.2,
+     0.04
+    ]
+   },
+   {
+    "image": "c4d_181113_075019",
+    "stn": "W84",
+    "utc_mid": "2018-11-13T07:51:45.411Z",
+    "ra_deg": 142.4387255,
+    "dec_deg": -6.4972936,
+    "rms_ra": 0.16,
+    "rms_dec": 0.16,
+    "sn": 7.1,
+    "mag": 22.59,
+    "mag_err": 0.18,
+    "band": "r",
+    "exptime_s": 171.0,
+    "program": "2014B-0404",
+    "expnum": "793591",
+    "n_gaia": 165,
+    "width_ratio": 1.15,
+    "telescope": "Blanco DECam",
+    "chip": "S3",
+    "fwhm": 2.3,
+    "tie_shift": [
+     -0.019,
+     -0.025
+    ],
+    "code2_dra": -0.057,
+    "code2_ddec": -0.014,
+    "residual_arcsec": [
+     -0.26,
+     -0.02
+    ]
+   },
+   {
+    "image": "c4d_181114_073845",
+    "stn": "W84",
+    "utc_mid": "2018-11-14T07:39:42.148Z",
+    "ra_deg": 142.4958274,
+    "dec_deg": -6.567346,
+    "rms_ra": 0.1,
+    "rms_dec": 0.1,
+    "sn": 7.9,
+    "mag": 22.96,
+    "mag_err": 0.17,
+    "band": "r",
+    "exptime_s": 113.0,
+    "program": "2014B-0404",
+    "expnum": "793841",
+    "n_gaia": 168,
+    "width_ratio": 0.98,
+    "telescope": "Blanco DECam",
+    "chip": "N3",
+    "fwhm": 1.59,
+    "tie_shift": [
+     -0.017,
+     -0.016
+    ],
+    "code2_dra": 0.101,
+    "code2_ddec": -0.008,
+    "residual_arcsec": [
+     0.08,
+     -0.1
+    ]
+   },
+   {
+    "image": "c4d_190126_025108",
+    "stn": "W84",
+    "utc_mid": "2019-01-26T02:51:27.348Z",
+    "ra_deg": 140.8926342,
+    "dec_deg": -9.2454159,
+    "rms_ra": 0.067,
+    "rms_dec": 0.067,
+    "sn": 11.5,
+    "mag": 22.01,
+    "mag_err": 0.14,
+    "band": "r",
+    "exptime_s": 38.0,
+    "program": "2018A-0386",
+    "expnum": "815786",
+    "n_gaia": 193,
+    "width_ratio": 1.19,
+    "telescope": "Blanco DECam",
+    "chip": "S19",
+    "fwhm": 1.51,
+    "tie_shift": [
+     -0.064,
+     -0.079
+    ],
+    "code2_dra": 0.027,
+    "code2_ddec": -0.016,
+    "residual_arcsec": [
+     0.05,
+     -0.01
+    ]
+   },
+   {
+    "image": "c4d_190126_034734",
+    "stn": "W84",
+    "utc_mid": "2019-01-26T03:48:14.299Z",
+    "ra_deg": 140.8892806,
+    "dec_deg": -9.2451256,
+    "rms_ra": 0.075,
+    "rms_dec": 0.075,
+    "sn": 8.8,
+    "mag": 21.48,
+    "mag_err": 0.16,
+    "band": "z",
+    "exptime_s": 80.0,
+    "program": "2018A-0386",
+    "expnum": "815828",
+    "n_gaia": 170,
+    "width_ratio": 0.77,
+    "telescope": "Blanco DECam",
+    "chip": "S19",
+    "fwhm": 1.3,
+    "tie_shift": [
+     -0.023,
+     -0.018
+    ],
+    "code2_dra": null,
+    "code2_ddec": null,
+    "residual_arcsec": [
+     0.04,
+     0.16
+    ]
+   },
+   {
+    "image": "c4d_190126_035548",
+    "stn": "W84",
+    "utc_mid": "2019-01-26T03:56:28.324Z",
+    "ra_deg": 140.8889108,
+    "dec_deg": -9.2450982,
+    "rms_ra": 0.122,
+    "rms_dec": 0.122,
+    "sn": 5.5,
+    "mag": 21.91,
+    "mag_err": 0.22,
+    "band": "z",
+    "exptime_s": 80.0,
+    "program": "2018A-0386",
+    "expnum": "815832",
+    "n_gaia": 161,
+    "width_ratio": 1.46,
+    "telescope": "Blanco DECam",
+    "chip": "N3",
+    "fwhm": 1.35,
+    "tie_shift": [
+     -0.012,
+     -0.016
+    ],
+    "code2_dra": null,
+    "code2_ddec": null,
+    "residual_arcsec": [
+     -0.38,
+     0.24
+    ]
+   },
+   {
+    "image": "c4d_190126_065453",
+    "stn": "W84",
+    "utc_mid": "2019-01-26T06:57:20.660Z",
+    "ra_deg": 140.8780257,
+    "dec_deg": -9.2439127,
+    "rms_ra": 0.049,
+    "rms_dec": 0.049,
+    "sn": 12.5,
+    "mag": 21.98,
+    "mag_err": 0.13,
+    "band": "z",
+    "exptime_s": 295.0,
+    "program": "2018A-0386",
+    "expnum": "815914",
+    "n_gaia": 174,
+    "width_ratio": 1.25,
+    "telescope": "Blanco DECam",
+    "chip": "S22",
+    "fwhm": 1.14,
+    "tie_shift": [
+     -0.04,
+     -0.005
+    ],
+    "code2_dra": -0.019,
+    "code2_ddec": 0.034,
+    "residual_arcsec": [
+     0.1,
+     -0.04
+    ]
+   },
+   {
+    "image": "c4d_190127_023608",
+    "stn": "W84",
+    "utc_mid": "2019-01-27T02:36:43.721Z",
+    "ra_deg": 140.8098311,
+    "dec_deg": -9.2361093,
+    "rms_ra": 0.035,
+    "rms_dec": 0.035,
+    "sn": 20.1,
+    "mag": 22.11,
+    "mag_err": 0.11,
+    "band": "r",
+    "exptime_s": 71.0,
+    "program": "2018A-0386",
+    "expnum": "816182",
+    "n_gaia": 170,
+    "width_ratio": 1.01,
+    "telescope": "Blanco DECam",
+    "chip": "N3",
+    "fwhm": 1.19,
+    "tie_shift": [
+     -0.002,
+     -0.002
+    ],
+    "code2_dra": 0.008,
+    "code2_ddec": 0.002,
+    "residual_arcsec": [
+     -0.04,
+     -0.03
+    ]
+   },
+   {
+    "image": "c4d_190307_020315",
+    "stn": "W84",
+    "utc_mid": "2019-03-07T02:04:03.437Z",
+    "ra_deg": 137.6374546,
+    "dec_deg": -7.9699343,
+    "rms_ra": 0.051,
+    "rms_dec": 0.051,
+    "sn": 16.7,
+    "mag": 22.94,
+    "mag_err": 0.12,
+    "band": "g",
+    "exptime_s": 96.0,
+    "program": "2014B-0404",
+    "expnum": "830636",
+    "n_gaia": 193,
+    "width_ratio": 1.35,
+    "telescope": "Blanco DECam",
+    "chip": "S7",
+    "fwhm": 1.06,
+    "tie_shift": [
+     -0.044,
+     0.004
+    ],
+    "code2_dra": 0.021,
+    "code2_ddec": -0.006,
+    "residual_arcsec": [
+     -0.0,
+     0.01
+    ]
+   }
+  ],
+  "orbit": {
+   "elements": {
+    "a": {
+     "value": 15.2535,
+     "sigma": 0.0016
+    },
+    "e": {
+     "value": 0.5828,
+     "sigma": 0.0001
+    },
+    "i": {
+     "value": 20.2738,
+     "sigma": 0.0
+    },
+    "q": {
+     "value": 6.3632,
+     "sigma": 0.0002
+    },
+    "node": {
+     "value": 229.7541,
+     "sigma": 0.0004
+    },
+    "peri": {
+     "value": 234.2482,
+     "sigma": 0.0061
+    },
+    "r": {
+     "value": 6.9776,
+     "sigma": 0.0
+    }
+   },
+   "frame": "heliocentric, ecliptic J2000",
+   "epoch_jd_tdb": 2458529.668437792,
+   "bary_icrf_state_au_auday": [
+    -5.350105908864359,
+    4.431087317275608,
+    -0.7052901649642129,
+    -0.006157718196410644,
+    -0.004605018373980868,
+    -0.00252541270934342
+   ],
+   "chi2_ground": 32.08723035803584,
+   "numbers": 22,
+   "chi2_with_tess": 33.47011689743049
+  }
+ },
+ "A34": {
+  "object": "A34",
+  "signal": "C73",
+  "trkSub": "TMOA34",
+  "positions": [
+   {
+    "image": "c4d_210130_022954",
+    "stn": "W84",
+    "utc_mid": "2021-01-30T02:30:27.774Z",
+    "ra_deg": 61.7378326,
+    "dec_deg": 0.8038746,
+    "rms_ra": 0.069,
+    "rms_dec": 0.069,
+    "sn": 5.9,
+    "mag": 22.48,
+    "mag_err": 0.21,
+    "band": "z",
+    "exptime_s": 66.0,
+    "program": "2020B-0241",
+    "expnum": "961544",
+    "n_gaia": 91,
+    "width_ratio": 0.93,
+    "telescope": "Blanco DECam",
+    "chip": "N11",
+    "fwhm": 0.8,
+    "tie_shift": [
+     0.046,
+     -0.06
+    ],
+    "code2_dra": 0.053,
+    "code2_ddec": 0.003,
+    "residual_arcsec": [
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "image": "c4d_210131_011606",
+    "stn": "W84",
+    "utc_mid": "2021-01-31T01:16:21.801Z",
+    "ra_deg": 61.7677374,
+    "dec_deg": 0.8782914,
+    "rms_ra": 0.097,
+    "rms_dec": 0.097,
+    "sn": 6.4,
+    "mag": 23.1,
+    "mag_err": 0.2,
+    "band": "g",
+    "exptime_s": 30.0,
+    "program": "2020B-0241",
+    "expnum": "961835",
+    "n_gaia": 88,
+    "width_ratio": 1.12,
+    "telescope": "Blanco DECam",
+    "chip": "N2",
+    "fwhm": 1.15,
+    "tie_shift": [
+     0.075,
+     -0.043
+    ],
+    "code2_dra": 0.121,
+    "code2_ddec": -0.02,
+    "residual_arcsec": [
+     0.05,
+     -0.09
+    ]
+   },
+   {
+    "image": "c4d_210131_015951",
+    "stn": "W84",
+    "utc_mid": "2021-01-31T02:01:17.371Z",
+    "ra_deg": 61.7687041,
+    "dec_deg": 0.8807174,
+    "rms_ra": 0.042,
+    "rms_dec": 0.042,
+    "sn": 11.9,
+    "mag": 22.63,
+    "mag_err": 0.14,
+    "band": "i",
+    "exptime_s": 171.0,
+    "program": "2020B-0241",
+    "expnum": "961857",
+    "n_gaia": 94,
+    "width_ratio": 0.97,
+    "telescope": "Blanco DECam",
+    "chip": "N2",
+    "fwhm": 0.9,
+    "tie_shift": [
+     0.015,
+     -0.038
+    ],
+    "code2_dra": 0.021,
+    "code2_ddec": -0.0,
+    "residual_arcsec": [
+     -0.02,
+     0.02
+    ]
+   },
+   {
+    "image": "c4d_210131_023612",
+    "stn": "W84",
+    "utc_mid": "2021-01-31T02:37:30.648Z",
+    "ra_deg": 61.7694583,
+    "dec_deg": 0.8827057,
+    "rms_ra": 0.075,
+    "rms_dec": 0.075,
+    "sn": 6.9,
+    "mag": 22.52,
+    "mag_err": 0.19,
+    "band": "z",
+    "exptime_s": 157.0,
+    "program": "2020B-0241",
+    "expnum": "961871",
+    "n_gaia": 100,
+    "width_ratio": 1.34,
+    "telescope": "Blanco DECam",
+    "chip": "N2",
+    "fwhm": 1.02,
+    "tie_shift": [
+     0.033,
+     -0.052
+    ],
+    "code2_dra": 0.068,
+    "code2_ddec": -0.086,
+    "residual_arcsec": [
+     0.04,
+     -0.01
+    ]
+   },
+   {
+    "image": "c4d_210207_012850",
+    "stn": "W84",
+    "utc_mid": "2021-02-07T01:29:15.616Z",
+    "ra_deg": 62.073013,
+    "dec_deg": 1.4427174,
+    "rms_ra": 0.056,
+    "rms_dec": 0.056,
+    "sn": 10.7,
+    "mag": 22.6,
+    "mag_err": 0.14,
+    "band": "r",
+    "exptime_s": 50.0,
+    "program": "2021A-0149",
+    "expnum": "964102",
+    "n_gaia": 103,
+    "width_ratio": 0.98,
+    "telescope": "Blanco DECam",
+    "chip": "S28",
+    "fwhm": 1.13,
+    "tie_shift": [
+     0.041,
+     -0.024
+    ],
+    "code2_dra": -0.003,
+    "code2_ddec": -0.005,
+    "residual_arcsec": [
+     0.04,
+     -0.02
+    ]
+   },
+   {
+    "image": "c4d_210207_021930",
+    "stn": "W84",
+    "utc_mid": "2021-02-07T02:19:45.130Z",
+    "ra_deg": 62.0748776,
+    "dec_deg": 1.445572,
+    "rms_ra": 0.092,
+    "rms_dec": 0.092,
+    "sn": 6.4,
+    "mag": 23.14,
+    "mag_err": 0.2,
+    "band": "g",
+    "exptime_s": 30.0,
+    "program": "2021A-0149",
+    "expnum": "964144",
+    "n_gaia": 97,
+    "width_ratio": 1.41,
+    "telescope": "Blanco DECam",
+    "chip": "S28",
+    "fwhm": 1.08,
+    "tie_shift": [
+     0.074,
+     -0.103
+    ],
+    "code2_dra": null,
+    "code2_ddec": null,
+    "residual_arcsec": [
+     -0.11,
+     0.07
+    ]
+   }
+  ],
+  "orbit": {
+   "elements": {
+    "a": {
+     "value": 15.6849,
+     "sigma": 0.0744
+    },
+    "e": {
+     "value": 0.6756,
+     "sigma": 0.0013
+    },
+    "i": {
+     "value": 18.9555,
+     "sigma": 0.0043
+    },
+    "q": {
+     "value": 5.0885,
+     "sigma": 0.0065
+    },
+    "node": {
+     "value": 143.3419,
+     "sigma": 0.0409
+    },
+    "peri": {
+     "value": 270.5145,
+     "sigma": 0.6598
+    },
+    "r": {
+     "value": 5.118,
+     "sigma": 0.0029
+    }
+   },
+   "frame": "heliocentric, ecliptic J2000",
+   "epoch_jd_tdb": 2459187.2101416853,
+   "bary_icrf_state_au_auday": [
+    2.1097395358886946,
+    4.659759552683536,
+    0.23703337888982443,
+    -0.008460724276198744,
+    0.004459210406909532,
+    0.002316014479242257
+   ],
+   "chi2_ground": 4.524789081288027,
+   "numbers": 12,
+   "chi2_with_tess": 5.739221585551871
+  }
+ },
+ "A35": {
+  "object": "A35",
+  "signal": "C76",
+  "trkSub": "TMOA35",
+  "positions": [
+   {
+    "image": "c4d_190603_100206",
+    "stn": "W84",
+    "utc_mid": "2019-06-03T10:02:51.697Z",
+    "ra_deg": 338.8008142,
+    "dec_deg": -26.7728576,
+    "rms_ra": 0.082,
+    "rms_dec": 0.082,
+    "sn": 8.5,
+    "mag": 23.41,
+    "mag_err": 0.16,
+    "band": "g",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "861453",
+    "n_gaia": 128,
+    "width_ratio": 1.02,
+    "telescope": "Blanco DECam",
+    "chip": "N29",
+    "fwhm": 1.25,
+    "tie_shift": [
+     0.035,
+     -0.036
+    ],
+    "code2_dra": null,
+    "code2_ddec": null,
+    "residual_arcsec": [
+     -0.04,
+     0.11
+    ]
+   },
+   {
+    "image": "c4d_191001_021333",
+    "stn": "W84",
+    "utc_mid": "2019-10-01T02:14:18.584Z",
+    "ra_deg": 336.4813801,
+    "dec_deg": -28.1785207,
+    "rms_ra": 0.077,
+    "rms_dec": 0.077,
+    "sn": 9.6,
+    "mag": 22.35,
+    "mag_err": 0.15,
+    "band": "i",
+    "exptime_s": 90.0,
+    "program": "2019B-1014",
+    "expnum": "899728",
+    "n_gaia": 125,
+    "width_ratio": 1.12,
+    "telescope": "Blanco DECam",
+    "chip": "S7",
+    "fwhm": 1.46,
+    "tie_shift": [
+     0.022,
+     -0.057
+    ],
+    "code2_dra": null,
+    "code2_ddec": null,
+    "residual_arcsec": [
+     0.02,
+     -0.05
+    ]
+   },
+   {
+    "image": "c4d_201107_031321",
+    "stn": "W84",
+    "utc_mid": "2020-11-07T03:14:06.147Z",
+    "ra_deg": 339.1754907,
+    "dec_deg": -27.4434297,
+    "rms_ra": 0.102,
+    "rms_dec": 0.102,
+    "sn": 7.5,
+    "mag": 23.42,
+    "mag_err": 0.18,
+    "band": "g",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "952473",
+    "n_gaia": 104,
+    "width_ratio": 0.93,
+    "telescope": "Blanco DECam",
+    "chip": "S17",
+    "fwhm": 1.43,
+    "tie_shift": [
+     0.06,
+     -0.056
+    ],
+    "code2_dra": -0.155,
+    "code2_ddec": 0.02,
+    "residual_arcsec": [
+     -0.09,
+     -0.1
+    ]
+   },
+   {
+    "image": "c4d_201119_012607",
+    "stn": "W84",
+    "utc_mid": "2020-11-19T01:26:52.811Z",
+    "ra_deg": 339.1566269,
+    "dec_deg": -27.330865,
+    "rms_ra": 0.068,
+    "rms_dec": 0.068,
+    "sn": 9.9,
+    "mag": 22.99,
+    "mag_err": 0.15,
+    "band": "g",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "955572",
+    "n_gaia": 123,
+    "width_ratio": 0.91,
+    "telescope": "Blanco DECam",
+    "chip": "N16",
+    "fwhm": 1.12,
+    "tie_shift": [
+     0.036,
+     -0.058
+    ],
+    "code2_dra": -0.071,
+    "code2_ddec": -0.006,
+    "residual_arcsec": [
+     0.06,
+     -0.01
+    ]
+   },
+   {
+    "image": "c4d_230703_095542",
+    "stn": "W84",
+    "utc_mid": "2023-07-03T09:56:57.294Z",
+    "ra_deg": 351.3724236,
+    "dec_deg": -23.9529281,
+    "rms_ra": 0.108,
+    "rms_dec": 0.108,
+    "sn": 5.4,
+    "mag": 22.31,
+    "mag_err": 0.23,
+    "band": "z",
+    "exptime_s": 150.0,
+    "program": "2014B-0404",
+    "expnum": "1218606",
+    "n_gaia": 88,
+    "width_ratio": 1.23,
+    "telescope": "Blanco DECam",
+    "chip": "S9",
+    "fwhm": 1.16,
+    "tie_shift": [
+     0.132,
+     -0.158
+    ],
+    "code2_dra": -0.08,
+    "code2_ddec": 0.006,
+    "residual_arcsec": [
+     0.09,
+     0.04
+    ]
+   },
+   {
+    "image": "c4d_230713_102047",
+    "stn": "W84",
+    "utc_mid": "2023-07-13T10:21:32.348Z",
+    "ra_deg": 351.3036406,
+    "dec_deg": -24.0961506,
+    "rms_ra": 0.068,
+    "rms_dec": 0.068,
+    "sn": 10.7,
+    "mag": 22.53,
+    "mag_err": 0.14,
+    "band": "r",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "1221000",
+    "n_gaia": 84,
+    "width_ratio": 1.05,
+    "telescope": "Blanco DECam",
+    "chip": "S2",
+    "fwhm": 1.42,
+    "tie_shift": [
+     0.182,
+     -0.147
+    ],
+    "code2_dra": 0.007,
+    "code2_ddec": -0.011,
+    "residual_arcsec": [
+     0.01,
+     -0.07
+    ]
+   },
+   {
+    "image": "c4d_230717_093619",
+    "stn": "W84",
+    "utc_mid": "2023-07-17T09:37:04.995Z",
+    "ra_deg": 351.2611022,
+    "dec_deg": -24.1560865,
+    "rms_ra": 0.057,
+    "rms_dec": 0.057,
+    "sn": 13.2,
+    "mag": 22.4,
+    "mag_err": 0.13,
+    "band": "r",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "1222547",
+    "n_gaia": 86,
+    "width_ratio": 0.97,
+    "telescope": "Blanco DECam",
+    "chip": "S2",
+    "fwhm": 1.43,
+    "tie_shift": [
+     0.177,
+     -0.17
+    ],
+    "code2_dra": -0.006,
+    "code2_ddec": -0.006,
+    "residual_arcsec": [
+     -0.02,
+     0.02
+    ]
+   },
+   {
+    "image": "c4d_230730_073116",
+    "stn": "W84",
+    "utc_mid": "2023-07-30T07:31:56.668Z",
+    "ra_deg": 351.0673015,
+    "dec_deg": -24.3580119,
+    "rms_ra": 0.056,
+    "rms_dec": 0.056,
+    "sn": 9.2,
+    "mag": 22.08,
+    "mag_err": 0.16,
+    "band": "z",
+    "exptime_s": 80.0,
+    "program": "2014B-0404",
+    "expnum": "1226648",
+    "n_gaia": 92,
+    "width_ratio": 1.02,
+    "telescope": "Blanco DECam",
+    "chip": "S6",
+    "fwhm": 0.99,
+    "tie_shift": [
+     0.201,
+     -0.163
+    ],
+    "code2_dra": -0.001,
+    "code2_ddec": 0.011,
+    "residual_arcsec": [
+     0.03,
+     -0.03
+    ]
+   },
+   {
+    "image": "c4d_230731_064046",
+    "stn": "W84",
+    "utc_mid": "2023-07-31T06:41:26.584Z",
+    "ra_deg": 351.0497159,
+    "dec_deg": -24.3733226,
+    "rms_ra": 0.052,
+    "rms_dec": 0.052,
+    "sn": 8.8,
+    "mag": 22.19,
+    "mag_err": 0.16,
+    "band": "z",
+    "exptime_s": 80.0,
+    "program": "2014B-0404",
+    "expnum": "1227017",
+    "n_gaia": 97,
+    "width_ratio": 1.0,
+    "telescope": "Blanco DECam",
+    "chip": "S7",
+    "fwhm": 0.86,
+    "tie_shift": [
+     0.158,
+     -0.165
+    ],
+    "code2_dra": -0.005,
+    "code2_ddec": 0.002,
+    "residual_arcsec": [
+     -0.04,
+     0.04
+    ]
+   },
+   {
+    "image": "c4d_240824_092036",
+    "stn": "W84",
+    "utc_mid": "2024-08-24T09:21:21.811Z",
+    "ra_deg": 353.6073296,
+    "dec_deg": -23.7968449,
+    "rms_ra": 0.117,
+    "rms_dec": 0.117,
+    "sn": 7.0,
+    "mag": 22.14,
+    "mag_err": 0.18,
+    "band": "i",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "1320912",
+    "n_gaia": 80,
+    "width_ratio": 0.73,
+    "telescope": "Blanco DECam",
+    "chip": "S19",
+    "fwhm": 1.66,
+    "tie_shift": [
+     0.06,
+     -0.098
+    ],
+    "code2_dra": 0.053,
+    "code2_ddec": -0.022,
+    "residual_arcsec": [
+     0.19,
+     -0.08
+    ]
+   },
+   {
+    "image": "c4d_240904_025650",
+    "stn": "W84",
+    "utc_mid": "2024-09-04T02:57:35.996Z",
+    "ra_deg": 353.319031,
+    "dec_deg": -23.9452442,
+    "rms_ra": 0.083,
+    "rms_dec": 0.083,
+    "sn": 9.7,
+    "mag": 22.61,
+    "mag_err": 0.15,
+    "band": "r",
+    "exptime_s": 90.0,
+    "program": "2019A-0305",
+    "expnum": "1324465",
+    "n_gaia": 71,
+    "width_ratio": 1.21,
+    "telescope": "Blanco DECam",
+    "chip": "N17",
+    "fwhm": 1.6,
+    "tie_shift": [
+     0.044,
+     -0.098
+    ],
+    "code2_dra": 0.031,
+    "code2_ddec": 0.028,
+    "residual_arcsec": [
+     -0.08,
+     0.08
+    ]
+   }
+  ],
+  "orbit": {
+   "elements": {
+    "a": {
+     "value": 43.9626,
+     "sigma": 0.0018
+    },
+    "e": {
+     "value": 0.3726,
+     "sigma": 0.0
+    },
+    "i": {
+     "value": 19.4177,
+     "sigma": 0.0
+    },
+    "q": {
+     "value": 27.5822,
+     "sigma": 0.0001
+    },
+    "node": {
+     "value": 91.4787,
+     "sigma": 0.0002
+    },
+    "peri": {
+     "value": 248.9616,
+     "sigma": 0.0054
+    },
+    "r": {
+     "value": 27.5851,
+     "sigma": 0.0002
+    }
+   },
+   "frame": "heliocentric, ecliptic J2000",
+   "epoch_jd_tdb": 2460196.1264802204,
+   "bary_icrf_state_au_auday": [
+    24.754439365006526,
+    -4.397662188160088,
+    -11.332632111310899,
+    0.0011400349113290535,
+    0.0035040642319387754,
+    0.0010466605394659344
+   ],
+   "chi2_ground": 13.957752207871186,
+   "numbers": 22,
+   "chi2_with_tess": 14.426784466769945
+  }
+ }
+}

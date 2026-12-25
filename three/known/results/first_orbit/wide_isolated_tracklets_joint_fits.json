@@ -1,0 +1,52 @@
+{
+ "A34": {
+  "itf": {
+   "kept": 17,
+   "passes": [
+    {
+     "key": "P10Cxvv",
+     "stn": "F51",
+     "jd": 2457982.9131,
+     "date": "2017-08-17T09:54",
+     "n": 2,
+     "span_h": 0.35,
+     "sep": 156.62,
+     "off": [
+      -7.32,
+      156.45
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 21.5,
+     "station_known": true,
+     "sigma_along": 1.97,
+     "limit": 472.1,
+     "inside": true,
+     "rms_alone": 4.343,
+     "rms_joint": 2.954,
+     "ours_max_sigma": 1.57,
+     "ours_chance": 0.8654819103541992,
+     "converged": true,
+     "passes": true,
+     "el": {
+      "a": 15.438,
+      "e": 0.672,
+      "i": 18.944,
+      "q": 5.071
+     }
+    }
+   ],
+   "not_converged": 0,
+   "passes_3_positions": 0,
+   "copies": 100,
+   "per_copy": {
+    "kept": 24.16,
+    "passes": 1.17,
+    "passes_3_positions": 0.0,
+    "passes_3_positions_2019_to_2023": 0.0
+   },
+   "copies_with_as_many_passes": 70
+  }
+ }
+}

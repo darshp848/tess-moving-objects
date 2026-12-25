@@ -2,7 +2,9 @@
 import sys, json, re
 P = []; C = json.load(open(sys.argv[-1]))
 def nm(s):
-    s = s.replace('(old)', '').strip(); m = re.match(r'^\(?(\d+)\)?\s', s + ' ');
+    s = s.replace('(old)', '').strip()
+    if re.match(r'^\(?\d{4} [A-Z]{2}\d*\)?$', s): return s.strip('()')
+    m = re.match(r'^\(?(\d+)\)?\s', s + ' ');
     if m: return m[1]
     m = re.match(r'^([PCDXAI]/[^()]+?)\s*(\(|$)', s) or re.match(r'^(\d+[PDI])\b', s)
     if m: return m[1].strip()

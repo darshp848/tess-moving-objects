@@ -1,0 +1,50 @@
+[
+{
+"name": "P10BNBg",
+"date": "2017-07-05T13:44",
+"station": "F51",
+"n": 3,
+"miss_arcsec": 5118.5,
+"one_sigma_long_arcsec": 2.8,
+"limit_arcsec": 71.8,
+"motion": 7.02,
+"motion_differs": 4.29,
+"rms_alone": 0.06,
+"rms_joint": 320.936,
+"ours_max_sigma": 1123.08,
+"ours_chance": 0.0,
+"verdict": "DIFFERENT"
+},
+{
+"name": "C1E1T35",
+"date": "2026-03-25T06:39",
+"station": "V00",
+"n": 3,
+"miss_arcsec": 8339.19,
+"one_sigma_long_arcsec": 19.2,
+"limit_arcsec": 317.7,
+"motion": null,
+"motion_differs": null,
+"rms_alone": 0.082,
+"rms_joint": 30.321,
+"ours_max_sigma": 230.81,
+"ours_chance": 0.0,
+"verdict": "DIFFERENT"
+},
+{
+"name": "P10Cxvv",
+"date": "2017-08-17T09:54",
+"station": "F51",
+"n": 2,
+"miss_arcsec": 2561.66,
+"one_sigma_long_arcsec": 3.2,
+"limit_arcsec": 78.0,
+"motion": null,
+"motion_differs": null,
+"rms_alone": 4.343,
+"rms_joint": 63.633,
+"ours_max_sigma": 427.02,
+"ours_chance": 0.0,
+"verdict": "DIFFERENT"
+}
+]

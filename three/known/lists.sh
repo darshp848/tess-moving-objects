@@ -1,0 +1,9 @@
+#!/bin/bash
+# Downloads and prepares all lists for run_all.sh. lists.sh WORK ORBITS.json   ($PY and $Q_DL set; Q_DL holds jpl/de440s.bsp and mpc/ObsCodes.html). About 6 GB, 5 minutes.
+set -e; K=$(dirname $(readlink -f $0)); mkdir -p $1 $Q_DL/{mpc,sift/x,giorgi,mpec}; W=$(readlink -f $1); O=$(readlink -f $2); B=https://www.minorplanetcenter.net/iau; g(){ curl -fsSL --retry 4 --retry-delay 10 -R -A research-script/1.0 -o "$2" "$1"; }; cd $Q_DL
+g $B/ITF/itf.txt.gz mpc/itf.txt.gz; g $B/ECS/MPCAT-OBS/UnnObs.txt.gz mpc/UnnObs.txt.gz; g $B/ECS/MPCAT-OBS/CmtObs.txt.gz mpc/CmtObs.txt.gz; for f in MPCORB.DAT.gz DAILY.DAT CometEls.txt AllCometEls.txt; do g $B/MPCORB/$f mpc/$f; done; for f in neocp pccp; do g $B/NEO/$f.txt mpc/$f.txt; done
+for f in Table_S1_catalogue Table_S4_L2_astrometry Table_S5_linked_detections; do g https://zenodo.org/api/records/25157200/files/$f.csv/content giorgi/$f.csv; done; g https://arxiv.org/e-print/2611.14330v6 sift/src.tgz; tar xzf sift/src.tgz -C sift/x --no-same-owner
+[ -d skydex ] || git clone -q --depth 1 https://github.com/macrogrants/skydex skydex; $PY $K/mpec_list.py mpec; cd $W
+$PY $K/jpl_list.py jpl.csv; $PY $K/obs80.py $Q_DL/mpc/itf.txt.gz itf.npz 9500000 --sort; $PY $K/obs80.py $Q_DL/mpc/CmtObs.txt.gz cmt.npz 2000000; $PY $K/obs80.py $Q_DL/mpc/UnnObs.txt.gz unn.npz 28000000; $PY $K/pub80.py sift.npz sift; $PY $K/pub80.py giorgi.npz giorgi; $PY $K/giorgi_orb.py $Q_DL/giorgi/Table_S1_catalogue.csv gio_orb.csv
+$PY $K/skydex.py $Q_DL/skydex sky_pos.csv sky_orb.csv; $PY $K/pub80.py sky.npz sky_pos.csv; $PY $K/circulars.py $Q_DL/mpec $Q_DL/mpc/neocp.txt $Q_DL/mpc/pccp.txt circ.txt circ_orb.csv; $PY $K/obs80.py circ.txt circ.npz 200000 --sort; $PY $K/new_obs.py unn.npz $O new.txt; $PY $K/obs80.py new.txt new.npz 400000 --sort
+echo "rare_orb.csv (name,a,e,i,q,node; 28 rows of the table of rare classes of arXiv 2611.14330 and 19 of arXiv 2611.18452) is typed in by hand or by a small script"

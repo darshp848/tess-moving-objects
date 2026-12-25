@@ -3,7 +3,7 @@ Each: rms of their places alone and with ours, and by how much our place misses 
 import sys, json, re, time, subprocess, requests, numpy as np
 from pathlib import Path
 F, OUT, D, W = sys.argv[1:5]; W = Path(W); (W / 'obs').mkdir(exist_ok=True); prs = [a.split('=') for a in sys.argv[5:]]; txt = ''; keys = {}
-for _, d in prs:
+for d in dict.fromkeys(d for _, d in prs):          # each name once: a repeated name got a number already in use
     f = W / 'obs' / (re.sub(r'\W', '_', d) + '.txt')
     if not f.exists():
         r = requests.get('https://data.minorplanetcenter.net/api/get-obs', json={'desigs': [d], 'output_format': ['OBS80']}, headers={'User-Agent': 'research-client'}, timeout=60); r.raise_for_status(); f.write_text(r.json()[0].get('OBS80') or ''); time.sleep(1)

@@ -1,0 +1,18 @@
+{
+ "A34": {
+  "itf": {
+   "kept": 0,
+   "passes": [],
+   "not_converged": 0,
+   "passes_3_positions": 0,
+   "copies": 100,
+   "per_copy": {
+    "kept": 0.01,
+    "passes": 0.0,
+    "passes_3_positions": 0.0,
+    "passes_3_positions_2019_to_2023": 0.0
+   },
+   "copies_with_as_many_passes": 100
+  }
+ }
+}

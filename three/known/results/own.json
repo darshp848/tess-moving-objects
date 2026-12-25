@@ -1,0 +1,173 @@
+{
+ "A33": {
+  "date_jd_tdb": 2458509.6198672685,
+  "our_motion_arcsec_per_hour": 12.41,
+  "orbits": 1679644,
+  "not_computed": 3631,
+  "within_1deg": 30,
+  "nearest": [
+   {
+    "name": "C/2007 V7 (SOHO) (old)",
+    "sep_arcsec": 1148.9,
+    "motion_differs_by": 12.4,
+    "short_or_poor": true,
+    "arc": "comet",
+    "a": null,
+    "e": 1.0,
+    "i": 143.77
+   },
+   {
+    "name": "C/2007 V7 (SOHO)",
+    "sep_arcsec": 1148.9,
+    "motion_differs_by": 12.4,
+    "short_or_poor": true,
+    "arc": "0",
+    "a": null,
+    "e": 1.0,
+    "i": 143.77
+   },
+   {
+    "name": "2006 UL371",
+    "sep_arcsec": 1264.0,
+    "motion_differs_by": 15.25,
+    "short_or_poor": false,
+    "arc": "42   3 2006-2022",
+    "a": 3.11,
+    "e": 0.214,
+    "i": 16.81
+   }
+  ],
+  "within_60arcsec": [],
+  "like_motion_within_01deg": [],
+  "like_motion_poor_orbits_within_1deg": [],
+  "nearest_like_motion": []
+ },
+ "A34": {
+  "date_jd_tdb": 2459245.610183241,
+  "our_motion_arcsec_per_hour": 12.81,
+  "orbits": 1679644,
+  "not_computed": 3631,
+  "within_1deg": 61,
+  "nearest": [
+   {
+    "name": "(218068) 2002 FX1",
+    "sep_arcsec": 770.0,
+    "motion_differs_by": 4.47,
+    "short_or_poor": false,
+    "arc": "647  18 1997-2026",
+    "a": 2.95,
+    "e": 0.048,
+    "i": 16.75
+   },
+   {
+    "name": "2025 QV83",
+    "sep_arcsec": 865.2,
+    "motion_differs_by": 5.92,
+    "short_or_poor": true,
+    "arc": "15   1   18 days",
+    "a": 3.2,
+    "e": 0.181,
+    "i": 17.08
+   },
+   {
+    "name": "2018 GA15",
+    "sep_arcsec": 869.0,
+    "motion_differs_by": 3.79,
+    "short_or_poor": false,
+    "arc": "96   6 2017-2025",
+    "a": 3.04,
+    "e": 0.248,
+    "i": 19.9
+   }
+  ],
+  "within_60arcsec": [],
+  "like_motion_within_01deg": [],
+  "like_motion_poor_orbits_within_1deg": [
+   {
+    "name": "2024 NU13",
+    "sep_arcsec": 3563.8,
+    "motion_differs_by": 2.66,
+    "short_or_poor": true,
+    "arc": "57   1  118 days",
+    "a": 2.75,
+    "e": 0.435,
+    "i": 18.76
+   }
+  ],
+  "nearest_like_motion": [
+   {
+    "name": "(839386) 2014 QO330",
+    "sep_arcsec": 1034.9,
+    "motion_differs_by": 2.69,
+    "short_or_poor": false,
+    "arc": "427  16 2002-2026",
+    "a": 3.04,
+    "e": 0.157,
+    "i": 17.02
+   },
+   {
+    "name": "(837709) 2013 SQ106",
+    "sep_arcsec": 2450.0,
+    "motion_differs_by": 1.39,
+    "short_or_poor": false,
+    "arc": "94   6 2013-2025",
+    "a": 3.37,
+    "e": 0.136,
+    "i": 16.98
+   },
+   {
+    "name": "(360645) 2004 KF14",
+    "sep_arcsec": 3077.8,
+    "motion_differs_by": 2.25,
+    "short_or_poor": false,
+    "arc": "477  13 2004-2025",
+    "a": 2.75,
+    "e": 0.195,
+    "i": 19.55
+   }
+  ]
+ },
+ "A35": {
+  "date_jd_tdb": 2459172.5611342015,
+  "our_motion_arcsec_per_hour": 1.67,
+  "orbits": 1679644,
+  "not_computed": 3631,
+  "within_1deg": 87,
+  "nearest": [
+   {
+    "name": "(687962) 2012 DF97",
+    "sep_arcsec": 296.6,
+    "motion_differs_by": 18.99,
+    "short_or_poor": false,
+    "arc": "114   8 2007-2024",
+    "a": 3.18,
+    "e": 0.191,
+    "i": 17.07
+   },
+   {
+    "name": "2016 YE31",
+    "sep_arcsec": 357.9,
+    "motion_differs_by": 29.5,
+    "short_or_poor": false,
+    "arc": "117   5 1999-2026",
+    "a": 3.09,
+    "e": 0.151,
+    "i": 20.24
+   },
+   {
+    "name": "(610194) 2005 YN118",
+    "sep_arcsec": 422.0,
+    "motion_differs_by": 29.03,
+    "short_or_poor": false,
+    "arc": "96   9 2005-2025",
+    "a": 2.56,
+    "e": 0.071,
+    "i": 17.42
+   }
+  ],
+  "within_60arcsec": [],
+  "like_motion_within_01deg": [],
+  "like_motion_poor_orbits_within_1deg": [],
+  "nearest_like_motion": []
+ }
+}

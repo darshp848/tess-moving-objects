@@ -1,0 +1,82 @@
+{
+"2010 WM75": {
+"tracklets": 31,
+"found": 31,
+"not_testable_dates": 0,
+"years": [
+2010.9,
+2025.9
+],
+"other_names_kept": 23
+},
+"2005 BW49": {
+"tracklets": 12,
+"found": 8,
+"not_testable_dates": 4,
+"years": [
+2004.2,
+2023.1
+],
+"other_names_kept": 465
+},
+"2013 VQ25": {
+"tracklets": 28,
+"found": 28,
+"not_testable_dates": 0,
+"years": [
+2013.8,
+2022.9
+],
+"other_names_kept": 27
+},
+"1999 RG215": {
+"tracklets": 21,
+"found": 21,
+"not_testable_dates": 0,
+"years": [
+1999.7,
+2021.6
+],
+"other_names_kept": 290
+},
+"2007 JF45": {
+"tracklets": 53,
+"found": 53,
+"not_testable_dates": 0,
+"years": [
+2007.4,
+2018.4
+],
+"other_names_kept": 15
+},
+"2023 RN167": {
+"tracklets": 30,
+"found": 30,
+"not_testable_dates": 0,
+"years": [
+2023.7,
+2025.7
+],
+"other_names_kept": 0
+},
+"2017 UX51": {
+"tracklets": 45,
+"found": 45,
+"not_testable_dates": 0,
+"years": [
+2015.9,
+2025.3
+],
+"other_names_kept": 0
+},
+"C/2014 UN271": {
+"tracklets": 564,
+"found": 556,
+"not_testable_dates": 0,
+"years": [
+2010.9,
+2026.3
+],
+"other_names_kept": 0
+}
+}

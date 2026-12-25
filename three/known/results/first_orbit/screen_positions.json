@@ -1,0 +1,315 @@
+{
+ "A33": {
+  "S_arcsec": {
+   "1949": 635.7,
+   "1959": 2047.7,
+   "1969": 290.5,
+   "1979": 94.4,
+   "1989": 25.5,
+   "1999": 25.7,
+   "2009": 57.7,
+   "2019": 5.7
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.31,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.355,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 3,
+    "per_copy": 2.38,
+    "copies": 200,
+    "names": [
+     "K14ST9E"
+    ],
+    "number_of_names": 1,
+    "close_but_other_motion": []
+   },
+   "new": {
+    "kept": 0,
+    "per_copy": 0.31,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "circ": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "sky": {
+    "kept": 0,
+    "per_copy": 0.005,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A34": {
+  "S_arcsec": {
+   "1949": 26903.0,
+   "1959": 148809.1,
+   "1969": 18976.1,
+   "1979": 11205.7,
+   "1989": 9262.6,
+   "1999": 8408.3,
+   "2009": 7668.0,
+   "2019": 506.5
+  },
+  "days_not_testable": 27438,
+  "lists": {
+   "itf": {
+    "kept": 189,
+    "per_copy": 187.715,
+    "copies": 200,
+    "names": [
+     "C0F3V25",
+     "C0F4425",
+     "C0F45J5",
+     "C0F47A5",
+     "C0FW7L5",
+     "C0FWPN5",
+     "C0FWPP5",
+     "C0FWPX5",
+     "C0FWQ15",
+     "C0FWQ25",
+     "C0FWQ35",
+     "C0FWQ45"
+    ],
+    "number_of_names": 189,
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 152,
+    "per_copy": 148.63,
+    "copies": 200,
+    "names": [
+     "0065P",
+     "0118P",
+     "0244P",
+     "0300P",
+     "0475P",
+     "AK18V030",
+     "CK19L030",
+     "CK21A090"
+    ],
+    "number_of_names": 8,
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 840,
+    "per_copy": 883.825,
+    "copies": 200,
+    "names": [
+     "K00Q07S",
+     "K01DC0A",
+     "K01M32H",
+     "K02RD8K",
+     "K03Ud1Y",
+     "K03Ui9E",
+     "K03WI2N",
+     "K04B14P",
+     "K04R02M",
+     "K05F19E",
+     "K05TM0A",
+     "K05UR0E"
+    ],
+    "number_of_names": 573,
+    "close_but_other_motion": []
+   },
+   "new": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.4,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "circ": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "sky": {
+    "kept": 0,
+    "per_copy": 1.46,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   }
+  }
+ },
+ "A35": {
+  "S_arcsec": {
+   "1949": 45.4,
+   "1959": 41.0,
+   "1969": 35.9,
+   "1979": 29.7,
+   "1989": 22.1,
+   "1999": 13.2,
+   "2009": 4.5,
+   "2019": 0.2
+  },
+  "days_not_testable": 0,
+  "lists": {
+   "itf": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "cmt": {
+    "kept": 0,
+    "per_copy": 0.01,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "unn": {
+    "kept": 0,
+    "per_copy": 0.005,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": [
+     {
+      "key": "K22N03G",
+      "stn": "Q62",
+      "jd": 2459791.07724,
+      "date": "2022-07-30T13:51",
+      "n": 2,
+      "span_h": 0.42,
+      "sep": 82.66,
+      "off": [
+       82.63,
+       2.11
+      ],
+      "S": 0.15,
+      "v": null,
+      "dv": null,
+      "mag": 19.0,
+      "station_known": true,
+      "motion": false
+     },
+     {
+      "key": "K18N60P",
+      "stn": "F51",
+      "jd": 2458310.03449,
+      "date": "2018-07-10T12:49",
+      "n": 3,
+      "span_h": 0.74,
+      "sep": 84.25,
+      "off": [
+       -39.08,
+       74.63
+      ],
+      "S": 0.36,
+      "v": 3.29,
+      "dv": 29.91,
+      "mag": 21.9,
+      "station_known": true,
+      "motion": false
+     }
+    ]
+   },
+   "new": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "sift": {
+    "kept": 0,
+    "per_copy": 0.005,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "giorgi": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "circ": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   },
+   "sky": {
+    "kept": 0,
+    "per_copy": 0.0,
+    "copies": 200,
+    "names": [],
+    "number_of_names": 0,
+    "close_but_other_motion": []
+   }
+  }
+ }
+}
