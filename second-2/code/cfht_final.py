@@ -5,7 +5,7 @@ import numpy as np
 from astropy.io import fits
 from scipy import ndimage
 base, out = sys.argv[1], sys.argv[2]
-ents = json.load(open(base + '/outA.json')) + json.load(open(base + '/outB.json'))
+ents = json.load(open(base + '/outA2.json')) + json.load(open(base + '/outB3.json'))
 given = {'M09': (134.86824, -3.8198), 'M14': (134.8714, -3.81424), 'M15': (134.86638, -3.8241), 'M33': (134.86821, -3.81941),
          'M12': (166.23663, -0.58139), 'M21': (166.23221, -0.57857), 'M30': (166.23623, -0.58157)}
 order = ['M09', 'M14', 'M15', 'M33', 'M12', 'M21', 'M30']
@@ -26,6 +26,10 @@ for pid in order:
     doubts = []
     if few:
         doubts.append('Tie to Gaia has only %d stars (fewer than 10). The header solution is off by %.0f arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter %.2f arcsec per axis is taken as the tie error.' % (tie['n_stars'], np.hypot(*tie['header_wcs_bulk_offset_px']) * sc, loo))
+    if tie.get('n_stars_crossed_by_mask'):
+        doubts.append('%d of the tie stars are crossed by a masked column (under 20 percent of the star footprint); the fit leaves masked pixels out.' % tie['n_stars_crossed_by_mask'])
+    if few:
+        pass
     elif tie['n_stars'] < 15:
         doubts.append('Tie to Gaia has %d stars (10 to 14, small cutout).' % tie['n_stars'])
     srcs = []
@@ -134,6 +138,12 @@ try:
     get('M09')['doubts'] += ' Rule 5 note: sharp pixels (over 6 sigma above the 5x5 median) lie at %s px from the source centre (FWHM is %.1f px). A first version of the test, over the whole 25 px stamp, gave one pixel 7.6 sigma above the fitted shape and would have failed rule 5. The test was then limited to the footprint of the star shape (above 10%% of its peak, plus 1 px), because a cosmic ray elsewhere in the stamp is not on the source; with that the highest pixel is 2.5 sigma. This change was made after seeing the first number, so the reader should weigh it.' % (dist, e['shape_stars']['fwhm_px'])
 except Exception as ex:
     get('M09')['doubts'] += ' Rule 5 note: the place of the nearby sharp pixel could not be listed (%r).' % (ex,)
+for r in res:
+    if r['id'] in ('M12', 'M21', 'M30'):
+        r['doubts'] += ' Time doubt: UTCEND minus UTC-OBS is 347 s but EXPTIME is 300 s. The 47 s are taken to be readout after the shutter closed. If instead the shutter opened late, the middle time would be up to 47 s later.'
+    else:
+        r['doubts'] += ' Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.'
+    r['made_by'] = 'AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used.'
 json.dump(res, open(out, 'w'), indent=1)
 for r in res:
     print(r['id'], r['label'], r['snr'], r['false_peak_chance'], r['offset_from_given_arcsec'], r['mag'], r['ra_deg'], r['dec_deg'], r['err_ra_arcsec'], r['err_dec_arcsec'], r['rule_fails'])

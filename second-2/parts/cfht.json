@@ -235,7 +235,8 @@
     "shape": "width ratio source/stars 0.9 (whole star shape scaled, steps of 0.1)"
    }
   ],
-  "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Rule 5 note: sharp pixels (over 6 sigma above the 5x5 median) lie at [8.8] px from the source centre (FWHM is 4.1 px). A first version of the test, over the whole 25 px stamp, gave one pixel 7.6 sigma above the fitted shape and would have failed rule 5. The test was then limited to the footprint of the star shape (above 10% of its peak, plus 1 px), because a cosmic ray elsewhere in the stamp is not on the source; with that the highest pixel is 2.5 sigma. This change was made after seeing the first number, so the reader should weigh it."
+  "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Rule 5 note: sharp pixels (over 6 sigma above the 5x5 median) lie at [8.8] px from the source centre (FWHM is 4.1 px). A first version of the test, over the whole 25 px stamp, gave one pixel 7.6 sigma above the fitted shape and would have failed rule 5. The test was then limited to the footprint of the star shape (above 10% of its peak, plus 1 px), because a cosmic ray elsewhere in the stamp is not on the source; with that the highest pixel is 2.5 sigma. This change was made after seeing the first number, so the reader should weigh it. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+  "made_by": "AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used."
  },
  {
   "id": "M14",
@@ -291,7 +292,7 @@
     "date": "2008-05-04",
     "band": "i.MP9702",
     "limit_5sigma_mag": 24.37,
-    "best_snr_within_3arcsec": 2.0,
+    "best_snr_within_3arcsec": 1.9,
     "note": "no source in the target image; best S/N within 3 arcsec of the given place"
    },
    {
@@ -313,7 +314,8 @@
   ],
   "rule_fails": [],
   "sources": [],
-  "doubts": "No peak of S/N 3.5 or more within 3 arcsec. Highest S/N in the map there: 1.9. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term."
+  "doubts": "No peak of S/N 3.5 or more within 3 arcsec. Highest S/N in the map there: 1.9. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+  "made_by": "AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used."
  },
  {
   "id": "M15",
@@ -383,7 +385,8 @@
   ],
   "rule_fails": [],
   "sources": [],
-  "doubts": "The given place falls 6 px (1.1 arcsec) outside the lower edge of chip ccd27 by this tie (header solution alone: 5 px inside the edge). The part of the 3 arcsec circle that is on the chip lies within about 10 px of the edge. No other chip in the cutout holds the place. Nothing was measured. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term."
+  "doubts": "The given place falls 6 px (1.1 arcsec) outside the lower edge of chip ccd27 by this tie (header solution alone: 5 px inside the edge). The part of the 3 arcsec circle that is on the chip lies within about 10 px of the edge. No other chip in the cutout holds the place. Nothing was measured. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+  "made_by": "AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used."
  },
  {
   "id": "M33",
@@ -621,13 +624,14 @@
     "shape": "width ratio source/stars 1.1 (whole star shape scaled, steps of 0.1)"
    }
   ],
-  "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions."
+  "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+  "made_by": "AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used."
  },
  {
   "id": "M12",
   "image": "CFHT MegaCam 1534609p, extension ccd00",
   "label": "not usable",
-  "snr": 12.54,
+  "snr": 12.93,
   "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). The matched-filter map with wide-area noise gives 9.4; the map noise was scaled up by the measured scatter of the map.",
   "false_peak_chance": 0.0113,
   "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
@@ -636,11 +640,11 @@
   "dec_deg": null,
   "err_ra_arcsec": null,
   "err_dec_arcsec": null,
-  "offset_from_given_arcsec": 1.18,
+  "offset_from_given_arcsec": 1.19,
   "utc_mid": "2012-03-28T07:25:40.6",
   "time_fields": "MJD-OBS=56014.3077614 (header comment: start of observation) plus EXPTIME=300.0929871 / 2. Check: DATE-OBS=2012-03-28 UTC-OBS=7:23:10.59 UTCEND=7:28:57.82 (not used; it is later than start plus EXPTIME). SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
   "exptime_s": 300.093,
-  "mag": 23.0,
+  "mag": 22.9,
   "mag_err": 0.09,
   "band": "r",
   "limit_5sigma_mag": 23.7,
@@ -738,7 +742,7 @@
    {
     "image": "Pan-STARRS DR2 stack catalog (catalog only)",
     "kind": "stack of many nights",
-    "nearest_object_arcsec": 14.13,
+    "nearest_object_arcsec": 14.15,
     "nearest_object_mags_gri": [
      -999.0,
      22.67,
@@ -753,24 +757,24 @@
   ],
   "sources": [
    {
-    "snr": 12.54,
+    "snr": 12.93,
     "snr_map": 9.4,
-    "ra_deg": 166.236681,
-    "dec_deg": -0.581713,
-    "err_ra_arcsec": 0.251,
-    "err_dec_arcsec": 0.135,
-    "offset_from_given_arcsec": 1.18,
-    "mag": 23.0,
+    "ra_deg": 166.2366861,
+    "dec_deg": -0.5817145,
+    "err_ra_arcsec": 0.245,
+    "err_dec_arcsec": 0.134,
+    "offset_from_given_arcsec": 1.19,
+    "mag": 22.9,
     "mag_err": 0.09,
     "width_ratio": 1.0,
-    "max_pixel_residual_sigma": 3.5,
+    "max_pixel_residual_sigma": 3.2,
     "header_wcs_minus_tie_arcsec": [
      3.878,
      -37.44
     ],
-    "nearest_gaia_arcsec": 42.5,
-    "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.24 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
-    "centroid_err_arcsec": 0.061,
+    "nearest_gaia_arcsec": 42.52,
+    "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.23 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
+    "centroid_err_arcsec": 0.06,
     "tie_err_arcsec": 0.107,
     "false_peak_chance": 0.0113,
     "false_peak_chance_all_places": 0.09,
@@ -846,7 +850,7 @@
      {
       "image": "Pan-STARRS DR2 stack catalog (catalog only)",
       "kind": "stack of many nights",
-      "nearest_object_arcsec": 14.13,
+      "nearest_object_arcsec": 14.15,
       "nearest_object_mags_gri": [
        -999.0,
        22.67,
@@ -862,7 +866,8 @@
     "shape": "width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1)"
    }
   ],
-  "doubts": "Tie to Gaia has only 5 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.11 arcsec per axis is taken as the tie error. A source is there (S/N 12.5, mag 23.00, 1.18 arcsec from the given place, absent on the other nights), but a masked column crosses its trail, so rule 5 fails. Its numbers are in \"sources\". The position along the trail may be biased by the missing part. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 4 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.68 arcsec in RA and 0.18 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec."
+  "doubts": "Tie to Gaia has only 5 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.11 arcsec per axis is taken as the tie error. A source is there (S/N 12.9, mag 22.90, 1.19 arcsec from the given place, absent on the other nights), but a masked column crosses its trail, so rule 5 fails. Its numbers are in \"sources\". The position along the trail may be biased by the missing part. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 4 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.70 arcsec in RA and 0.17 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec. Time doubt: UTCEND minus UTC-OBS is 347 s but EXPTIME is 300 s. The 47 s are taken to be readout after the shutter closed. If instead the shutter opened late, the middle time would be up to 47 s later.",
+  "made_by": "AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used."
  },
  {
   "id": "M21",
@@ -877,7 +882,7 @@
   "dec_deg": null,
   "err_ra_arcsec": null,
   "err_dec_arcsec": null,
-  "offset_from_given_arcsec": 0.2,
+  "offset_from_given_arcsec": 0.22,
   "utc_mid": "2012-03-28T07:31:28.9",
   "time_fields": "MJD-OBS=56014.3117925 (header comment: start of observation) plus EXPTIME=300.077 / 2. Check: DATE-OBS=2012-03-28 UTC-OBS=7:28:58.87 UTCEND=7:34:46.30 (not used; it is later than start plus EXPTIME). SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
   "exptime_s": 300.077,
@@ -894,17 +899,18 @@
   "fwhm_arcsec": null,
   "fwhm_note": "Stars are trails; equal-area width of the trail shape is 1.64 arcsec, not a seeing FWHM.",
   "gaia_tie": {
-   "n_stars": 6,
+   "n_stars": 9,
    "order": 1,
-   "rms_arcsec_per_axis": 0.0438,
+   "rms_arcsec_per_axis": 0.0443,
    "leave_one_out_rms_by_order": {
-    "0": 0.8887,
-    "1": 0.1069
+    "0": 1.1505,
+    "1": 0.0637,
+    "2": 0.0698
    },
    "header_wcs_offset_arcsec": 37.73,
    "header_wcs_minus_tie_at_source_arcsec": [
     4.549,
-    -37.841
+    -37.82
    ]
   },
   "other_nights": [
@@ -996,23 +1002,23 @@
    {
     "snr": 5.73,
     "snr_map": 4.47,
-    "ra_deg": 166.2322024,
-    "dec_deg": -0.5786261,
-    "err_ra_arcsec": 0.466,
-    "err_dec_arcsec": 0.19,
-    "offset_from_given_arcsec": 0.2,
+    "ra_deg": 166.2322023,
+    "dec_deg": -0.578632,
+    "err_ra_arcsec": 0.458,
+    "err_dec_arcsec": 0.169,
+    "offset_from_given_arcsec": 0.22,
     "mag": 23.68,
     "mag_err": 0.19,
     "width_ratio": 1.0,
     "max_pixel_residual_sigma": 3.0,
     "header_wcs_minus_tie_arcsec": [
      4.549,
-     -37.841
+     -37.82
     ],
-    "nearest_gaia_arcsec": 28.49,
+    "nearest_gaia_arcsec": 28.48,
     "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.47 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
     "centroid_err_arcsec": 0.122,
-    "tie_err_arcsec": 0.107,
+    "tie_err_arcsec": 0.064,
     "false_peak_chance": 0.0333,
     "false_peak_chance_all_places": 0.14,
     "other_nights": [
@@ -1103,21 +1109,22 @@
     "shape": "width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1)"
    }
   ],
-  "doubts": "Tie to Gaia has only 6 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.11 arcsec per axis is taken as the tie error. Best source inside 3 arcsec: S/N 5.7, mag 23.68, 0.20 arcsec from the given place; it fails: rule 4: fixed source within 1 arcsec in CFHT MegaCam 1608495p (S/N 4.1); CFHT MegaCam 1608496p (S/N 4.3); CFHT MegaCam 1608639p (S/N 7.1); CFHT MegaCam 1608640p (S/N 6.4); Legacy Surveys DR10 stack g (S/N 5.0); Legacy Surveys DR10 stack r (S/N 5.3); Legacy Surveys DR10 stack i (S/N 4.1). Its numbers are in \"sources\". S/N under 8: the width range of planted copies was not made (no time); the fixed range 0.7 to 1.4 was used. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits."
+  "doubts": "Tie to Gaia has only 9 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.06 arcsec per axis is taken as the tie error. 3 of the tie stars are crossed by a masked column (under 20 percent of the star footprint); the fit leaves masked pixels out. Best source inside 3 arcsec: S/N 5.7, mag 23.68, 0.22 arcsec from the given place; it fails: rule 4: fixed source within 1 arcsec in CFHT MegaCam 1608495p (S/N 4.1); CFHT MegaCam 1608496p (S/N 4.3); CFHT MegaCam 1608639p (S/N 7.1); CFHT MegaCam 1608640p (S/N 6.4); Legacy Surveys DR10 stack g (S/N 5.0); Legacy Surveys DR10 stack r (S/N 5.3); Legacy Surveys DR10 stack i (S/N 4.1). Its numbers are in \"sources\". S/N under 8: the width range of planted copies was not made (no time); the fixed range 0.7 to 1.4 was used. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Time doubt: UTCEND minus UTC-OBS is 347 s but EXPTIME is 300 s. The 47 s are taken to be readout after the shutter closed. If instead the shutter opened late, the middle time would be up to 47 s later.",
+  "made_by": "AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used."
  },
  {
   "id": "M30",
   "image": "CFHT MegaCam 1534610p, extension ccd00",
   "label": "seen",
-  "snr": 11.71,
+  "snr": 11.41,
   "snr_note": "S/N of the star-shape fit (flux over error from the scatter of the fit residuals). The matched-filter map with wide-area noise gives 8.5; the map noise was scaled up by the measured scatter of the map.",
   "false_peak_chance": 0.0037,
   "false_peak_chance_note": "Fraction of blank places (random places with no Pan-STARRS DR2 object within 3 arcsec plus 2 FWHM) where a peak passing rules 2 and 5 within 3 arcsec has map S/N as high. Faint galaxies and stars below the Pan-STARRS limit count as peaks, so this is not a pure noise number.",
   "n_blank": 270,
-  "ra_deg": 166.2364924,
-  "dec_deg": -0.5816622,
-  "err_ra_arcsec": 0.247,
-  "err_dec_arcsec": 0.133,
+  "ra_deg": 166.2364913,
+  "dec_deg": -0.5816677,
+  "err_ra_arcsec": 0.237,
+  "err_dec_arcsec": 0.103,
   "offset_from_given_arcsec": 1.0,
   "utc_mid": "2012-03-28T07:31:28.9",
   "time_fields": "MJD-OBS=56014.3117925 (header comment: start of observation) plus EXPTIME=300.077 / 2. Check: DATE-OBS=2012-03-28 UTC-OBS=7:28:58.87 UTCEND=7:34:46.30 (not used; it is later than start plus EXPTIME). SHUTOPEN and SHUTCLOS are blade travel times of 0.0 ms, not clock times; not used.",
@@ -1135,17 +1142,18 @@
   "fwhm_arcsec": null,
   "fwhm_note": "Stars are trails; equal-area width of the trail shape is 1.64 arcsec, not a seeing FWHM.",
   "gaia_tie": {
-   "n_stars": 6,
+   "n_stars": 9,
    "order": 1,
-   "rms_arcsec_per_axis": 0.0438,
+   "rms_arcsec_per_axis": 0.0443,
    "leave_one_out_rms_by_order": {
-    "0": 0.8887,
-    "1": 0.1069
+    "0": 1.1505,
+    "1": 0.0637,
+    "2": 0.0698
    },
    "header_wcs_offset_arcsec": 37.73,
    "header_wcs_minus_tie_at_source_arcsec": [
-    4.661,
-    -37.928
+    4.665,
+    -37.908
    ]
   },
   "other_nights": [
@@ -1214,13 +1222,13 @@
     "image": "Legacy Surveys DR10 stack z",
     "kind": "stack of many nights",
     "limit_5sigma_mag": 24.19,
-    "best_snr_within_1arcsec": 1.6,
+    "best_snr_within_1arcsec": 1.7,
     "found": "nothing"
    },
    {
     "image": "Pan-STARRS DR2 stack catalog (catalog only)",
     "kind": "stack of many nights",
-    "nearest_object_arcsec": 13.49,
+    "nearest_object_arcsec": 13.48,
     "nearest_object_mags_gri": [
      -999.0,
      22.67,
@@ -1233,25 +1241,25 @@
   "rule_fails": [],
   "sources": [
    {
-    "snr": 11.71,
+    "snr": 11.41,
     "snr_map": 8.48,
-    "ra_deg": 166.2364924,
-    "dec_deg": -0.5816622,
-    "err_ra_arcsec": 0.247,
-    "err_dec_arcsec": 0.133,
+    "ra_deg": 166.2364913,
+    "dec_deg": -0.5816677,
+    "err_ra_arcsec": 0.237,
+    "err_dec_arcsec": 0.103,
     "offset_from_given_arcsec": 1.0,
     "mag": 22.95,
     "mag_err": 0.1,
     "width_ratio": 1.0,
-    "max_pixel_residual_sigma": 3.9,
+    "max_pixel_residual_sigma": 3.7,
     "header_wcs_minus_tie_arcsec": [
-     4.661,
-     -37.928
+     4.665,
+     -37.908
     ],
-    "nearest_gaia_arcsec": 41.82,
-    "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.23 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
-    "centroid_err_arcsec": 0.06,
-    "tie_err_arcsec": 0.107,
+    "nearest_gaia_arcsec": 41.81,
+    "centroid_error_method": "trail length term: 0.5 * trail length / S/N along the trail (0.24 arcsec), 1 arcsec width / (2.35 S/N) across; no planted copies (no time)",
+    "centroid_err_arcsec": 0.061,
+    "tie_err_arcsec": 0.064,
     "false_peak_chance": 0.0037,
     "false_peak_chance_all_places": 0.0933,
     "other_nights": [
@@ -1320,13 +1328,13 @@
       "image": "Legacy Surveys DR10 stack z",
       "kind": "stack of many nights",
       "limit_5sigma_mag": 24.19,
-      "best_snr_within_1arcsec": 1.6,
+      "best_snr_within_1arcsec": 1.7,
       "found": "nothing"
      },
      {
       "image": "Pan-STARRS DR2 stack catalog (catalog only)",
       "kind": "stack of many nights",
-      "nearest_object_arcsec": 13.49,
+      "nearest_object_arcsec": 13.48,
       "nearest_object_mags_gri": [
        -999.0,
        22.67,
@@ -1340,6 +1348,7 @@
     "shape": "width ratio source/stars 1.0 (whole star shape scaled, steps of 0.1)"
    }
   ],
-  "doubts": "Tie to Gaia has only 6 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.11 arcsec per axis is taken as the tie error. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.68 arcsec in RA and 0.18 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec."
+  "doubts": "Tie to Gaia has only 9 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.06 arcsec per axis is taken as the tie error. 3 of the tie stars are crossed by a masked column (under 20 percent of the star footprint); the fit leaves masked pixels out. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.70 arcsec in RA and 0.17 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec. Time doubt: UTCEND minus UTC-OBS is 347 s but EXPTIME is 300 s. The 47 s are taken to be readout after the shutter closed. If instead the shutter opened late, the middle time would be up to 47 s later.",
+  "made_by": "AI program (Claude), second-2 CFHT worker. Not checked by an astronomer. Nothing was sent to anyone. No ephemeris or catalog of solar system objects was used."
  }
 ]

@@ -242,7 +242,7 @@ def process(path, ra, dec, field, band, name):
     stars = []
     for i in cand:
         dd_ = np.hypot(pkx - gx[i] - ox, pky - gy[i] - oy)
-        if len(dd_) == 0 or dd_.min() > max(12, R):
+        if len(dd_) == 0 or dd_.min() > max(12, 1.6 * R):
             continue
         k_ = int(np.argmin(dd_))
         c = centroid(im.d, pkx[k_], pky[k_], r=max(7, R - 4))
