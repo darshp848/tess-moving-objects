@@ -162,3 +162,8 @@ No ground image was opened for any of these. Halves are z in the first and secon
 - **P8: probably not real.** Four good nights show nothing where S/N 7 to 18 is expected. The best sum, 5.4, is matched by 77 of 300 shifted sets. The label stays open, because "not supported" asks for S/N 8 at 0.7 mag fainter, and the nights reach 5 to 7 there. S42 4-2 and S43 2-1 hold all its orbits in a small region.
 - **P7: not tested.** Both Mt Lemmon nights with a small region have its place off the chip. No DECam or CFHT image within 60 days. S42 3-2 holds all its orbits in a region of 12 x 4 px.
 - ZTF was not asked again for these three; earlier in the night IRSA broke off nearly every request.
+
+## P5 in Sector 42, camera 2, CCD 2: 25 December 2026, 05:06 UTC
+**No link, and the test says little.** `match.py` by the rule written before (box of 03:23 UTC): the field's slow search has one forward peak over z 6.5 that is not a known object, and it is not in the box. One reversed peak lies in the box with a wrong speed. Chance links expected: 0. File: `P5/match_s0042_2_2.json`.
+**The sector is far shallower than the box assumed.** At 2.7 to 4.3 px/day a planted object of V 20.5 has S/N 15 there and 37 in S83 1-4. So P5 (z 7.7) would have z of about 3 there, not 7.5. The known object 2015 RR245 (V 21.8) is not found in this field either. P5 stays open.
+**The "strength" that `follow.py cloud` prints for other sectors allows only for distance and phase, not for the depth of the field.** Read all such numbers above as upper limits, those for P1 and P6 in Sector 70 too.
