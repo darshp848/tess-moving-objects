@@ -120,7 +120,7 @@ class Run:
         """Tracks that cover the cloud in this window, about CELL arcsec (rms) apart."""
         W = np.sqrt(np.where(g, s.W, 0)); W = np.tile(W / np.sqrt((W**2).sum()), 2); D = (s.pc @ s.G[2:]) * W; k = slice(None, None, 9); V = np.linalg.svd(D[k] - D[k].mean(0), full_matrices=False)[2][:5]; q = np.rint(D @ V.T / cell).astype(np.int32); u = np.unique(q, axis=0, return_index=True)[1]; return len(u), u
     def ev(s, A, B, off, g, th): X = th.astype('f4') @ s.Gf[:, np.r_[g, g]] + s.shm[np.r_[g, g]].astype('f4'); n = int(g.sum()); o = fast(s.AB, off[g], np.ascontiguousarray(X[:, :n]), np.ascontiguousarray(X[:, n:])); return o[:, 0] / np.sqrt(np.maximum(o[:, 1], 1e-9))
-    def search(s, nsh=7000, inner=162, K=int(os.environ.get('KEEP', 500)), M=int(os.environ.get('KIDS', 40)), only=None, trace=None):
+    def search(s, nsh=7000, inner=162, K=int(os.environ.get('KEEP', 300)), M=int(os.environ.get('KIDS', 40)), only=None, trace=None):
         """Growing search. First the images near mid-sector on a full set of tracks; the KEEP best trials of every region then grow with the window, with fresh tracks of the cloud around each."""
         s.nsh = nsh; h = inner; n = 2 * h + 1
         if not hasattr(s, 'win'): s.prep()
@@ -160,7 +160,7 @@ def main(no, days=32, make=None, truth=None, plant=True, nsh=int(os.environ.get(
     s.log(json.dumps({k: v for k, v in out.items() if k != 'track'}), flush=True)
     if plant:
         rg = np.random.default_rng(7); A0, B0 = s.A, s.B; m = max(abs(k[0]) for k in F); pos = [(i, j) for i in range(-m, m + 1) for j in range(-m, m + 1) if (i, j) != (0, 0) and (i + m) % 2 == 0 and (j + m) % 2 == 0]; rg.shuffle(pos); pos = pos[:48]; orbs = rg.choice(len(s.Xo), len(pos)); dm = np.where(np.arange(len(pos)) % 2, .7, 0.); out['planted'] = {}
-        s.load([[(s.Xo[o, 0, f] + i * GRID, s.Xo[o, 1, f] + j * GRID, r + d) for o, (i, j), d in zip(orbs, pos, dm)] for f in range(len(s.L))]); G = s.search(nsh)
+        s.load([[(s.Xo[o, 0, f] + i * GRID, s.Xo[o, 1, f] + j * GRID, r + d) for o, (i, j), d in zip(orbs, pos, dm)] for f in range(len(s.L))]); G = s.search(nsh, only=set(pos))
         for lab, d in (('V', 0.), ('V+0.7', .7)):
             res = []
             for o, k, q in zip(orbs, pos, dm):

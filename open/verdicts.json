@@ -1,0 +1,258 @@
+{
+ "C17": [
+  "seen again",
+  "**A33.** See [C17.md](C17.md)."
+ ],
+ "C73": [
+  "seen again",
+  "**A34.** See [C73.md](C73.md)."
+ ],
+ "C76": [
+  "seen again",
+  "**A35.** See [C76.md](C76.md)."
+ ],
+ "C9": [
+  "known to others",
+  "GCT0301 (G. Cerati, OrbitSift, arXiv 2611.14330v6). Its orbit from 16 published places passes within 8 arcsec of the whole track."
+ ],
+ "C48": [
+  "known to others",
+  "NSC0689 (F. Giorgi, Zenodo 25157200). 12 arcsec at mid-sector, and 4 arcsec from the S2 1-1 peak (883.6, 863.8). The list itself calls the object weak."
+ ],
+ "C69": [
+  "known to others",
+  "GCT0044 = 2026 WM7 (J. Jongma and G. Cerati; MPC). Within 4 arcsec of the whole track."
+ ],
+ "C7": [
+  "false",
+  "Nothing fits in DECam images that would show it (F1). Four images, -23 to +3 days; 1% of a source 0.7 mag fainter than in TESS would be missed. Crowded field."
+ ],
+ "C12": [
+  "false",
+  "Nothing fits in DECam images that would show it (F1). Three images, -34 and +44 days; 1% missed. The only passing source is gone 37 minutes later: an asteroid."
+ ],
+ "C18": [
+  "false",
+  "Nothing fits in DECam images that would show it (F1). Five images, 2% missed. One pair of sources did fit an orbit; its places of 13 December and 3 November 2018 are empty."
+ ],
+ "C24": [
+  "false",
+  "Nothing fits in DECam images that would show it (F1). Four images, under 1% missed. The reload of the sector gives S/N 2.5 where copies give 10 (F4): residue of asteroid (407) Arachne."
+ ],
+ "C66": [
+  "false",
+  "Nothing fits in DECam images that would show it (F1). Three images six days after mid-sector, 0.1% missed."
+ ],
+ "C77": [
+  "false",
+  "Nothing fits in DECam images that would show it (F1). Six images, three of them two weeks before mid-sector, under 0.1% missed."
+ ],
+ "C40": [
+  "false",
+  "F3: the summed picture is twice as long as a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 9.3 to 2.2."
+ ],
+ "C2": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C4": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C5": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C6": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C10": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C13": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C15": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C16": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C19": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C21": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C25": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C27": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C28": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C33": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C34": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C35": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C36": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C37": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C38": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C39": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C41": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C42": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C44": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C45": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C46": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C47": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C49": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C50": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C51": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C52": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C53": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C54": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C55": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C56": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C57": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C59": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C61": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C62": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C63": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C64": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C65": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C67": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C68": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C70": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C71": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C72": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C74": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C75": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C78": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C79": [
+  "open",
+  "Not followed to a decision yet. "
+ ],
+ "C80": [
+  "open",
+  "Not followed to a decision yet. "
+ ]
+}

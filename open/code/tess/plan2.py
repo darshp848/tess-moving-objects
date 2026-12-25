@@ -1,8 +1,10 @@
 """Which later or earlier TESS chips hold the region of a signal that has ground places.  plan2.py C79 ...  -> $S/tess/plan_<no>.json"""
 from box import *
 import orbfit
+OBS = dict(C76='C76_obs4', C17='C17_obs5', C73='C73_obs3')      # latest file of ground places
+def places(no): return [tuple(o) for o in json.load(open(os.environ['S'] + f'/work/{OBS.get(no, no + "_obs")}.json'))]
 def bundle(no, n=600, sector=None):
-    C = cloud.Cloud(no, n=4000, span=80); obs = [tuple(o) for o in json.load(open(os.environ['S'] + f'/work/{no}_obs.json'))]; f = orbfit.fit(C, obs); P = orbfit.draws(f, n); S = orbit.pack(C.fr, P, np.zeros(len(P))); S['Rsun'] = float(np.linalg.norm(C.m.R0)); return C, f, S
+    C = cloud.Cloud(no, n=4000, span=80); obs = places(no); f = orbfit.fit(C, obs); P = orbfit.draws(f, n); S = orbit.pack(C.fr, P, np.zeros(len(P))); S['Rsun'] = float(np.linalg.norm(C.m.R0)); return C, f, S
 if __name__ == '__main__':
     orbfit.cloud = cloud
     for no in sys.argv[1:]:

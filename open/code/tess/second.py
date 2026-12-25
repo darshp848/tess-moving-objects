@@ -46,7 +46,7 @@ def run(no, ch, n=5000):
     F = fld(d, m, cols=cols); V = View(b, meta); Q = V.q(F.t); T, z, ct = test(F, Q, 600); j = T['j']; fl = flux_of(F, Q[j]); k = len(F.t) // 2; r = next(q for q in json.load(open(SC / f'plan_{no}.json'))['rows'] if (q['sector'], q['cam'], q['ccd']) == ch); vp = float(r['V'][1])
     q3 = [4, k, -5]; sk = V.w.all_pix2world(Q[j][q3], 0); T.update(V=round(float(vmag(fl)), 2), V_expected=vp, V_first=b.o['V'], x=Q[j][q3, 0].round(1).tolist(), y=Q[j][q3, 1].round(1).tolist(), btjd=np.array(F.t)[q3].round(3).tolist(), radec=sk.round(5).tolist(), el={q: round(float(b.el[q][j]), 3) for q in ('a', 'e', 'i', 'q', 'r', 'node', 'peri')}); a, bb = stack.direct(F.N, F.D, Q[j:j + 1, :, 0], Q[j:j + 1, :, 1], np.minimum((np.arange(len(F.t)) * 8 // len(F.t)), 7), 8, clean.UN, clean.UD); T['z_eighths'] = (a[0] / np.sqrt(np.maximum(bb[0], 1e-3)) / T['sd']).round(2).tolist()
     # one orbit through everything, this track as three places of 5 arcsec seen from TESS (cube times are barycentric)
-    obs = [tuple(o) for o in json.load(open(os.environ['S'] + f'/work/{no}_obs.json'))]; ex = []
+    obs = places(no); ex = []
     for t, (ra, de) in zip(np.array(F.t)[q3], sk): ts = t - O(t) @ known.sky2unit(ra, de) / C_; ex.append((ts + 2457000 - 2400000.5 - 69.184 / 86400, float(ra), float(de), 5., np.asarray(O(ts))))
     try: g = orbfit.fit(b.C, obs + ex, p0=b.p[j]); T['joint'] = dict(chance=round(g['prob'], 4), chi=round(g['chi'], 2), dof=g['dof'], el=g['el'], residuals=g['res'])
     except Exception as e: T['joint'] = repr(e)[:200]
