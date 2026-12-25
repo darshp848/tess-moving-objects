@@ -1,0 +1,44 @@
+[
+{
+"ours": "A33",
+"list": "unn",
+"name": "K14ST9E",
+"screen_sep": 202.82,
+"station_unknown": 0,
+"thinned_from": 66,
+"n": 66,
+"arc_days": 4063.929,
+"our_place_misses_by_deg": [
+0.0516,
+9.2323,
+137.878
+],
+"nights_far_outside": 15,
+"listed_orbit_as_start": 1,
+"conv_alone": true,
+"el_alone": {
+"a": 3.163,
+"e": 0.216,
+"i": 17.288,
+"node": 16.281,
+"q": 2.481,
+"r": 2.532
+},
+"rms_alone": 0.257,
+"rms_joint": 222419.057,
+"ours_max_sigma": 1033091.88,
+"ours_chance": 0.0,
+"ours_rms_arcsec": 24758.896,
+"chi2": 27445695293179.66,
+"converged": true,
+"el": {
+"a": -0.403,
+"e": 13.794,
+"i": 28.338,
+"node": 164.803,
+"q": 5.153,
+"r": 7.937
+},
+"verdict": "DIFFERENT"
+}
+]
