@@ -25,4 +25,4 @@ Files: `assistant/report/mpc-added/TMOA19.psv`, `TMOA24.psv`, `TMOA32.psv`. They
 
 Questions for the last check beside the ones in the task: is A19 in 862902 bothered by the fixed star 3 arcsec away, and is 193623 (S/N 6 to 7) safe?
 
-**How they will be sent (added 02:10 UTC).** Session `mpc-final-3` found this sentence in the instructions of the Minor Planet Center: "Observations of the same object on different nights must be given the same temporary designation only if they are reported in the same message". So these files are **not** submitted under the old names. If they pass the last check, the open request at the help desk (MPCHLP-7734) is used to ask how the Center wants them.
+**How they will be sent (added 02:05 UTC).** Session `mpc-final-3` found this sentence in the instructions of the Minor Planet Center: "Observations of the same object on different nights must be given the same temporary designation only if they are reported in the same message". So these files are **not** submitted under the old names. If they pass the last check, the open request at the help desk (MPCHLP-7734) is used to ask how the Center wants them.
