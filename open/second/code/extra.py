@@ -20,7 +20,7 @@ q,cc,CC,_=G.fit(None,p0=p.copy()); out["T_all_six"]=dict(chi2=round(cc,2),dof=6,
 def held(F,p,a0):
     sc=np.sqrt(np.diag(C))
     bestc=None
-    for g in(1/2.,1/3.,1/4.,1/4.6,1/4.8,1/5.,1/5.5):
+    for g in(1/3.,1/4.8,1/5.2):
         try:
             s0,*_=F.fit(g,prior=True) if 0 else (p.copy(),0)
             x=s0.copy(); x[4]=g; S=np.array([1e-5,1e-5,1e-6,1e-6,1e-3,1e-5])
@@ -29,11 +29,11 @@ def held(F,p,a0):
                 if not .01<y[4]<2: return np.full(2*len(F.t)+1,1e5)
                 E=F.state(y); sun=np.r_[P("sun",F.t0),seg["sun"].compute_and_differentiate(F.t0)[1][:3]/AU]; r=np.linalg.norm(E[:3]-sun[:3]); v2=((E[3:]-sun[3:])**2).sum()
                 return np.r_[(F.res(y)/F.e).ravel(),(2/r-v2/GM["sun"]-1/a0)*a0/1e-3]
-            z=least_squares(f,x/S,x_scale="jac",max_nfev=200); c=2*z.cost
+            z=least_squares(f,x/S,x_scale="jac",max_nfev=40); c=2*z.cost
             if bestc is None or c<bestc[0]: e=F.elements(z.x*S); bestc=(round(float(c),2),round(e["e"],3),round(e["i"],2),round(e["dist"],3))
         except Exception as ex: pass
     return bestc
-for nm,FF,pp in(("T_five",F,p),("T_six",G,q)): out[nm+"_held_a"]={a:held(FF,pp,a) for a in(2.7,3.2,4.0,5.2,7,10,13,20,40)}
+for nm,FF,pp in(("T_five",F,p),("T_six",G,q)): out[nm+"_held_a"]={a:held(FF,pp,a) for a in(2.7,4.0,5.2,10,20,40)}
 json.dump(out,open(D+"/extra.json","w"),indent=1); print(json.dumps(out,indent=0)[:3500])
 for o,f in(("P","measured.json"),("Q","measured.json"),("T","measured_T.json")):
     M=load(D+"/"+f,o); F=Fit(M); p,c,C,_=F.fit(1/20.,prior=True); p,c,C,_=F.fit(None,p0=p); so=prop(F.state(p),F.t0,F.t)
