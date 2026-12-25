@@ -5,7 +5,7 @@ is made from the JPL Horizons track seen from TESS. Objects were chosen by brigh
 import sys, json, numpy as np
 from follow import *
 OBJ = dict(testA=('523794', 43, 1, 3, 21.7), testB=('469615', 42, 1, 2, 21.9), testC=('579077', 42, 1, 3, 22.1), testD=('576357', 42, 2, 3, 21.8))       # 2015 RR245, 2004 PT107, 2014 LP28, 2012 PV45
-REAL = dict(realMA70=('523724',), realPT107=('469615',), realOB394=('501581',))       # peaks found by the blind search of 25 December 2026
+REAL = dict(realMA70=('523724',), realPT107=('469615',), realOB394=('501581',), realOkyrhoe=('52872',))       # peaks found by the blind search of 25 December 2026
 
 
 def make():

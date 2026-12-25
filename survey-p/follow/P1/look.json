@@ -1,24 +1,24 @@
 {
  "name": "P1",
- "when": "2026-12-25 02:23 UTC",
+ "when": "2026-12-25 02:26 UTC",
  "shift": [
   0.0,
   0.0
  ],
- "nights_used": 2,
- "copies": 69,
+ "nights_used": 3,
+ "copies": 67,
  "hits_inside": 0,
  "linked_nights": 0,
  "copies_with_1_or_more": 0,
  "copies_with_2_or_more": 0,
  "copies_as_good": 0,
  "chance_two_nights_anywhere": 0.0,
- "sum_sn": 4.47,
- "sum_copies_max": 7.4,
- "sum_copies_median": 4.18,
- "sum_copies_as_good": 20,
+ "sum_sn": 5.27,
+ "sum_copies_max": 7.42,
+ "sum_copies_median": 4.71,
+ "sum_copies_as_good": 6,
  "chance_counted": null,
- "chance_model": 7.933310606544759e-06,
+ "chance_model": 2.8737273349442646e-05,
  "chance_model_detail": {
   "spots_per_region": [
    [
@@ -26,6 +26,12 @@
     "G96",
     0.001,
     678
+   ],
+   [
+    "2024-09-09",
+    "G96",
+    0.003,
+    695
    ],
    [
     "2024-10-04",
@@ -38,10 +44,26 @@
    [
     [
      "2024-09-24",
+     "2024-09-09"
+    ],
+    0.96,
+    4.1e-06
+   ],
+   [
+    [
+     "2024-09-24",
      "2024-10-04"
     ],
-    0.91,
-    7.9e-06
+    0.96,
+    8.4e-06
+   ],
+   [
+    [
+     "2024-09-09",
+     "2024-10-04"
+    ],
+    0.96,
+    1.6e-05
    ]
   ]
  },
@@ -62,11 +84,6 @@
    "archive": "G96",
    "night": "2024-10-30",
    "note": "region larger than 120 arcsec, not opened"
-  },
-  {
-   "night": "2024-09-09",
-   "archive": "G96",
-   "note": "2 good images of 4 [\"g96_20240909_2b_n09001_01_0001.arch: OSError('Gaia: no stars')\", \"g96_20240909_2b_n09001_01_0004.arch: OSError('Gaia: no stars')\"]"
   },
   {
    "utc": "2024-09-24 06:57",
@@ -92,6 +109,31 @@
    ],
    "region_blank": 0.86,
    "sn5_on_map": 0
+  },
+  {
+   "utc": "2024-09-09 06:52",
+   "jd": 2460562.786252066,
+   "archive": "G96",
+   "images": [
+    "g96_20240909_2b_n09001_01_0001.arch",
+    "g96_20240909_2b_n09001_01_0002.arch",
+    "g96_20240909_2b_n09001_01_0003.arch",
+    "g96_20240909_2b_n09001_01_0004.arch"
+   ],
+   "others": 10,
+   "depth5": 22.09,
+   "blank": 0.86,
+   "pred": [
+    1.2316641491504907,
+    9.626413723035787
+   ],
+   "ellipse": [
+    16.1,
+    15.4,
+    114.9
+   ],
+   "region_blank": 0.92,
+   "sn5_on_map": 1
   },
   {
    "utc": "2024-10-04 05:46",

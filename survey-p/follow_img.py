@@ -53,7 +53,7 @@ def gaia(ra, de, r):
     """Gaia DR3 (VizieR copy at Harvard): ra, de, pmra, pmde, G, BP-RP, RUWE."""
     f = W / 'gaia' / f'{ra:.2f}_{de:+.2f}_{r:.2f}.npy'
     if f.exists(): return np.load(f)
-    z = get(f'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/355/gaiadr3&-c={ra:.4f}{de:+.4f}&-c.rm={r*60:.1f}&-out=RA_ICRS,DE_ICRS,pmRA,pmDE,Gmag,BP-RP,RUWE&-out.max=50000&Gmag=%3C21')
+    z = get(f'https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/355/gaiadr3&-c={ra:.4f}{de:+.4f}&-c.rm={r*60:.1f}&-out=RA_ICRS,DE_ICRS,pmRA,pmDE,Gmag,BP-RP,RUWE&-out.max=50000&Gmag=%3C21', ok=lambda z: sum(l[:1].isdigit() for l in z.text.splitlines()) > 3)      # an empty table is a server failure here: try again
     a = np.array([[float(x) if x.strip() else np.nan for x in l.split('\t')] for l in z.text.splitlines() if l[:1].isdigit() and l.count('\t') == 6])
     if len(a) < 4: raise IOError('Gaia: no stars')
     a = a[np.isfinite(a[:, 4])]; a[:, 2:4] = np.nan_to_num(a[:, 2:4]); np.save(f, a); return a

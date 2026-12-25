@@ -66,3 +66,9 @@ Start: only the track of the blind search of tonight. Images as in the rules. Th
 
 ## Archives for the 2024 fields (S82 1-4, S83 1-3 and 1-4), asked at nine places
 Mt Lemmon 3 to 7 nights within 60 days. DECam images in the viewer (DR11) from August and September 2024 at seven of the nine places. No CFHT MegaCam image.
+
+## Third test, 25 December 2026, 02:26 to 02:35 UTC
+- **Start track of ten known objects found tonight, 3.5 to 13 px/day** (with point 5 of the rule change): the JPL place lies 1.9 to 9.1 arcsec from ours at mid-sector, and inside the 95% region at all five dates from 20 days before to 20 days after (0.02 to 0.70 of it). So the 8 arcsec error also holds for fast peaks up to 13 px/day.
+- **All ten are off to the north**, by 1.9 to 9.1 arcsec (middle 3.6). Not explained; the region covers it.
+- **Fast control:** Okyrhoe (V 21.1, 13.0 px/day) passes the rules with three nights, 0 of 103 independent copies as good, hits within 0.25 arcsec of JPL (at most five nights allowed).
+- **Second-sector match (`follow/match.py`)** on made-up S70 peaks: 12 orbits drawn from the P1 cloud, with errors of 0.17 px, 0.014 px/day, 10% in distance and 0.15 mag. All 12 are in the box and 10 link. The two lost ones fail the orbit fit. The noise peaks of S83 1-4, used as if they were S70, give 0 links; 0 expected by chance.

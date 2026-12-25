@@ -66,3 +66,5 @@ Nothing in `search/` is changed; thresholds and cuts are those of `PROTOCOL.md`.
 
 ## Entry 3, 25 December 2026, 02:24 UTC: Sector 70 as a second look for P1
 **S70 1-3 is added next in line**, though its light check is 0.71 (needed 0.75), for two reasons: it holds 44% of the orbits that the track of P1 (S83 1-4) allows, with an expected strength of 8.7, and it shows the sky of S42 1-2, which was spoilt. S70 1-2 holds 48%, but at strength 6.5, right at the limit; it comes only if S70 1-3 leaves the question open and time is left. This differs from the sentence "the one with the largest share" in `FOLLOW-RULES.md`; it was decided before any image of Sector 70 was opened. The region for P1 is written to `follow/P1/` before the field is searched. S70 1-3 counts as a second look, not as a test of the field rule.
+
+**02:36 UTC:** S70 1-3 is taken out again before it was loaded. P1 does not show in Mt Lemmon images of three nights (9 and 24 September, 4 October 2024), which a known object of like brightness and speed passes at S/N 11 to 14. So the main reason is gone, and the field fails the light check.

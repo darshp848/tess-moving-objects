@@ -1,0 +1,97 @@
+{
+ "written": "2026-12-25 02:30 UTC",
+ "note": "predicted places before any image was opened",
+ "places": [
+  {
+   "archive": "G96g96",
+   "utc": "2021-07-09 10:21",
+   "images": 4,
+   "ra": 347.64231,
+   "dec": -2.05285,
+   "ellipse_arcsec_and_angle": [
+    1343.1,
+    67.3,
+    59.8
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "DECAM",
+   "utc": "2021-07-18 05:43",
+   "images": 1,
+   "ra": 347.35048,
+   "dec": -2.20856,
+   "ellipse_arcsec_and_angle": [
+    830.7,
+    58.7,
+    58.5
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "G96g96",
+   "utc": "2021-09-10 06:23",
+   "images": 4,
+   "ra": 344.26088,
+   "dec": -3.80737,
+   "ellipse_arcsec_and_angle": [
+    16.7,
+    14.4,
+    88.1
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "G96g96",
+   "utc": "2021-09-11 04:50",
+   "images": 4,
+   "ra": 344.19875,
+   "dec": -3.84042,
+   "ellipse_arcsec_and_angle": [
+    16.8,
+    14.9,
+    90.5
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "DECAM",
+   "utc": "2021-09-16 03:48",
+   "images": 1,
+   "ra": 343.87129,
+   "dec": -4.01526,
+   "ellipse_arcsec_and_angle": [
+    22.0,
+    18.8,
+    59.2
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "G96g96",
+   "utc": "2021-10-11 05:21",
+   "images": 7,
+   "ra": 342.36433,
+   "dec": -4.85668,
+   "ellipse_arcsec_and_angle": [
+    426.7,
+    58.6,
+    72.5
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "G96g96",
+   "utc": "2021-10-29 04:08",
+   "images": 4,
+   "ra": 341.57617,
+   "dec": -5.35532,
+   "ellipse_arcsec_and_angle": [
+    1305.3,
+    94.2,
+    71.4
+   ],
+   "opened": "no"
+  }
+ ]
+}
