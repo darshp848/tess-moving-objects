@@ -22,3 +22,16 @@ Orbit from the eight positions of job 1 and step 1: chi-square 7.0 of 10. Region
 **Blind list:** `second/list3.json`, 24 regions of 25 arcsec radius, 8 with the place and 16 controls. SHA-256 of the key: `020c911c2ab3d8951ee3f3e45b88a4912020e5aff13e2a4e50935fd664f52ed9`.
 
 **Added 06:16 UTC, before any source in the region was read:** on the CFHT chip a plane tie leaves the Gaia stars with a scatter of 0.33 arcsec in one axis (lens distortion; 95 stars). The first program therefore uses a third-order tie for this camera. Chosen from the stars alone.
+
+## Step 2b, written 06:21 UTC, before the first program opened an SDSS frame
+
+With the R image of 11 September 2001, which both programs accept (B is accepted by the second only; the first finds it 1.6 mag brighter than expected in B, over the limit of 1.0): Orbit: 9 positions, 2001-09-11 to 2024-08-26; chi-square 7.1 of 12, a 41.346, e 0.0895, i 31.062
+
+| Image | Middle, UTC | Band, s | RA | Dec | 1 sigma, arcsec (long x short, angle) | Region: half length x half width, arcsec | Expected mag | Expected S/N |
+|---|---|---|---|---|---|---|---|---|
+| sdss-2576-5-52-r | 2001-09-19T06:01:31 | r, 54 | 329.227610 | -7.619789 | 0.03 x 0.02, 69 deg | 1.5 x 1.5 | 22.1 | 8 |
+| sdss-2576-5-52-i | 2001-09-19T06:02:43 | i, 54 | 329.227595 | -7.619793 | 0.03 x 0.02, 69 deg | 1.5 x 1.5 | 22.0 | 6 |
+| sdss-2576-5-52-g | 2001-09-19T06:06:18 | g, 54 | 329.227552 | -7.619806 | 0.03 x 0.02, 69 deg | 1.5 x 1.5 | 22.7 | 7 |
+| sdss-1659-2-158-r | 2000-09-03T05:49:39 | r, 54 | 328.685863 | -8.543134 | 0.03 x 0.03, 36 deg | 1.5 x 1.5 | 22.1 | 9 |
+| sdss-1659-2-158-i | 2000-09-03T05:50:50 | i, 54 | 328.685846 | -8.543138 | 0.03 x 0.03, 36 deg | 1.5 x 1.5 | 22.0 | 6 |
+| sdss-1659-2-158-g | 2000-09-03T05:54:25 | g, 54 | 328.685798 | -8.543151 | 0.03 x 0.03, 36 deg | 1.5 x 1.5 | 22.7 | 7 |

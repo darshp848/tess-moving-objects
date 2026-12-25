@@ -5,6 +5,47 @@
   "note": "Do not report. No astronomer has checked this. Nothing was sent to anyone. Place: second program; error: the larger of the two.",
   "positions": [
    {
+    "image": "cfht-602494",
+    "stn": "T14",
+    "utc_mid": "2001-09-11T09:33:26.050Z",
+    "ra_deg": 329.3663958,
+    "dec_deg": -7.5781748,
+    "rms_ra": 0.024,
+    "rms_dec": 0.024,
+    "sn": [
+     28.3,
+     27.21
+    ],
+    "mag": 21.6,
+    "mag_gaia_scale": 21.94,
+    "band": "R",
+    "exptime_s": 80.0,
+    "telescope": "CFHT, CFH12K camera",
+    "program": "01BC29",
+    "second_minus_first_arcsec": [
+     0.007,
+     -0.005
+    ],
+    "first": {
+     "ra": 329.3663938,
+     "dec": -7.5781734,
+     "rms": [
+      0.024,
+      0.024
+     ]
+    },
+    "width_ratio": [
+     0.95,
+     0.94
+    ],
+    "axis_ratio": [
+     1.12,
+     1.14
+    ],
+    "two_programs_agree": true,
+    "note": "new year, place written before; test passed (1 of 1,000 moved regions)"
+   },
+   {
     "image": "decam-488158-N1",
     "stn": "W84",
     "utc_mid": "2015-10-29T00:53:18.338Z",

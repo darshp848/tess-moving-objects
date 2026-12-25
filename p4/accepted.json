@@ -62,5 +62,15 @@
   "second": "second/measured2.json",
   "program": "2014B-0404",
   "note": "fixed star 3.7 arcsec away; same night as 661964"
+ },
+ {
+  "image": "cfht-602494",
+  "id": "R67",
+  "first": "first3.json",
+  "second": "second/measured3.json",
+  "program": "01BC29",
+  "stn": "T14",
+  "tel": "CFHT, CFH12K camera",
+  "note": "new year, place written before; test passed (1 of 1,000 moved regions)"
  }
 ]
