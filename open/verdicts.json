@@ -25,31 +25,31 @@
  ],
  "C7": [
   "false",
-  "Nothing fits in DECam images that would show it (F1). Four images, -23 to +3 days; 1% of a source 0.7 mag fainter than in TESS would be missed. Crowded field."
+  "Not in DECam images that would show it (F1): 6 June and 8 June 2019, 1.4 and 3.5 days after mid-sector. Difference images find 97 and 95% of planted stars 0.7 mag fainter than TESS asks. One leftover of S/N 6 on a star, on one night only."
  ],
  "C12": [
   "false",
-  "Nothing fits in DECam images that would show it (F1). Three images, -34 and +44 days; 1% missed. The only passing source is gone 37 minutes later: an asteroid."
+  "Not in DECam images that would show it (F1): nights 34 days before and 44 days after mid-sector; 4% missed, just under the limit. The one passing source is gone 37 minutes later: an asteroid."
  ],
  "C18": [
   "false",
-  "Nothing fits in DECam images that would show it (F1). Five images, 2% missed. One pair of sources did fit an orbit; its places of 13 December and 3 November 2018 are empty."
+  "Not in DECam images that would show it (F1): 3% missed, one image a night. One pair of sources did fit an orbit; its places of 13 December and 3 November 2018 are empty."
  ],
  "C24": [
   "false",
-  "Nothing fits in DECam images that would show it (F1). Four images, under 1% missed. The reload of the sector gives S/N 2.5 where copies give 10 (F4): residue of asteroid (407) Arachne."
+  "Not in DECam images of three nights (F1, far under 1% missed). The reload of the sector gives S/N 2.5 where all copies give over 6.5 (F4). Probably residue of asteroid (407) Arachne."
  ],
  "C66": [
-  "false",
-  "Nothing fits in DECam images that would show it (F1). Three images six days after mid-sector, 0.1% missed."
+  "open",
+  "**Probably false.** Not in three DECam images of 7 November 2018, 6 days after mid-sector, but all are of one night and 8% would be missed there."
  ],
  "C77": [
   "false",
-  "Nothing fits in DECam images that would show it (F1). Six images, three of them two weeks before mid-sector, under 0.1% missed."
+  "Not in DECam images of six nights (F1, far under 1% missed), three of them two weeks before mid-sector."
  ],
  "C40": [
   "false",
-  "F3: the summed picture is twice as long as a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 9.3 to 2.2."
+  "F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 9.3 to 2.2 (a steady source would keep 7.6)."
  ],
  "C2": [
   "open",
@@ -101,15 +101,15 @@
  ],
  "C28": [
   "open",
-  "Not followed to a decision yet. "
+  "Probably a comet: strong (z 35) and stretched in TESS. One DECam image of 23 January 2021 has a faint source at a fitting place (S/N 6), no more than a hint."
  ],
  "C33": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F3: on the reload the picture is 4.3 stars long; S/N 7.2 where copies give 14.6 or more. One half of the sector carries it. Probably residue of asteroid (292) Ludovica."
  ],
  "C34": [
   "open",
-  "Not followed to a decision yet. "
+  "**Probably false.** Not in DECam images; 19% missed. No partner in S28 or S95 (older note)."
  ],
  "C35": [
   "open",
@@ -117,11 +117,11 @@
  ],
  "C36": [
   "open",
-  "Not followed to a decision yet. "
+  "**Probably false.** Not in three deep DECam r images of one night, 50 days after mid-sector; about 8 to 13% would be missed."
  ],
  "C37": [
   "open",
-  "Not followed to a decision yet. "
+  "**Probably false.** Not in one DECam g image 24 days before mid-sector; 18% missed."
  ],
  "C38": [
   "open",
@@ -129,11 +129,11 @@
  ],
  "C39": [
   "open",
-  "Not followed to a decision yet. "
+  "The best of the S46 1-4 group: star-like on the reload (S/N 8.8), and 8.4 without the asteroid hours. S45 2-4 gives only 3.8, where 20 of 24 copies give more. No camera image."
  ],
  "C41": [
   "open",
-  "Not followed to a decision yet. "
+  "S/N 1.8 on the reload; under 5% of copies are so low, but only 64% reach 6.5, so F4 is not met. All light came from one half of the sector, and the path leaves the chip."
  ],
  "C42": [
   "open",
@@ -144,8 +144,8 @@
   "Not followed to a decision yet. "
  ],
  "C45": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 6.8 to 2.0 (a steady source would keep 6.3)."
  ],
  "C46": [
   "open",
@@ -164,12 +164,12 @@
   "Not followed to a decision yet. "
  ],
  "C51": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F5: light lent by listed asteroids. Without the hours in which one is within 3 pixels S/N falls from 7.0 to 2.4 (a steady source would keep 6.1). This rule was written after these numbers were known."
  ],
  "C52": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 5.2 to 1.7 (a steady source would keep 4.7)."
  ],
  "C53": [
   "open",
@@ -185,7 +185,7 @@
  ],
  "C56": [
   "open",
-  "Not followed to a decision yet. "
+  "Weak trace, and a strong one: a double source on 7 and 11 September 2018 in four DECam images at the place, on one orbit with TESS; the images alone pass 2.8 arcsec from the TESS track. Found by worker C of the main run. No image of another night yet; S30 1-1 gives S/N 5.0, 7% of moved orbits do as well. See [pred/C56.md](pred/C56.md)."
  ],
  "C57": [
   "open",
@@ -200,20 +200,20 @@
   "Not followed to a decision yet. "
  ],
  "C62": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 7.2 to 1.3 (a steady source would keep 6.2)."
  ],
  "C63": [
   "open",
   "Not followed to a decision yet. "
  ],
  "C64": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 7.5 to 2.4 (a steady source would keep 6.8)."
  ],
  "C65": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F5: light lent by listed asteroids. Without the hours in which one is within 3 pixels S/N falls from 6.4 to 1.8 (a steady source would keep 5.6). This rule was written after these numbers were known."
  ],
  "C67": [
   "open",
@@ -245,14 +245,14 @@
  ],
  "C78": [
   "open",
-  "Not followed to a decision yet. "
+  "A pair of DECam sources (13 November and 3 December 2023) fits, but S70 4-2 shows nothing on that orbit (S/N 0.3; none of 60 copies is as low). So the pair or the signal is false."
  ],
  "C79": [
   "open",
-  "Not followed to a decision yet. "
+  "Weak trace: one DECam source on 17 June and one on 15 July 2023 (S/N 16 and 26), on one orbit with TESS; 0 of 150 moved clouds give such a pair. Against it: nothing on the predicted places of 2022 (planted 78 and 77%), and S/N 3.2 in S94 1-3, where 27 of 30 copies give more."
  ],
  "C80": [
   "open",
-  "Not followed to a decision yet. "
+  "DECam: one source moves right over 2 hours on 17 June 2023, but does not pass on 23 June, where a star is close. No other image."
  ]
 }
