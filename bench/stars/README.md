@@ -1,6 +1,6 @@
 # Part 4: star removal
 
-Written 24 December 2026 by an AI session; no astronomer has checked it. Rules: `BENCH-RULES.md`, section 4. All numbers, object by object: `results.json`.
+Written 24 and 25 December 2026 by an AI session; no astronomer has checked it. Rules: `BENCH-RULES.md`, section 4. All numbers, object by object: `results.json`.
 
 ## What was compared
 Every method got the same images, with and without the same planted fakes, and gave back images without stars. One piece of code (`common.py`, `evaluate.py`) then did the rest for all: weights, filter, S/N.
@@ -60,7 +60,7 @@ Noise: scatter over time of a typical pixel after the star-shaped filter, in e/s
 
 ## Extra test: TGLC first, then our cleaning
 **This was not in the rules.** It was picked out of three combinations after their numbers in the ordinary field were seen.
-- To test the pick, a second set of fakes was made (same rule, seeds 201 ordinary and 202 crowded) and only these two methods were run on it (`new_fakes.py`, `pooled.py`; numbers under `extra_fresh_fakes` in `results.json`). Values above 1 (or above 0 for the difference) are in favour of TGLC first. In brackets: 95% range.
+- To test the pick, a second set of fakes was made (same rule, seeds 201 ordinary and 202 crowded) and only these two methods were run on it (`new_fakes.py`, `pooled.py`, numbers under `extra_fresh_fakes` in `results.json`). Values above 1 (or above 0 for the difference) are in favour of TGLC first. In brackets: 95% range.
 
 | Field | Fakes | n | ratio of medians | median single ratio (ours 4 or more) | median single difference | sum over sum |
 |---|---|---|---|---|---|---|
@@ -72,9 +72,24 @@ Noise: scatter over time of a typical pixel after the star-shaped filter, in e/s
 | crowded | both | 101 | 1.08 (0.85 to 1.24) | 1.06 (1.00 to 1.10) | 0.30 (-0.02 to 0.62) | 1.06 (1.03 to 1.10) |
 
 - **By the measure in our rules (ratio of the medians, first column) the gain is not shown.** On the first fakes it passes in the ordinary field but is 7% lower in the crowded one, where the rule allows 5%. On the fresh fakes the range includes 1 in both fields.
-- The other columns compare object by object and are less noisy. They point to a gain of about 10% in the ordinary field and about 6% in the crowded one. We did not choose them beforehand, so they are a hint, not a pass. A new test with that measure written down first, on another field, would settle it.
+- The other columns compare object by object and are less noisy. They point to a gain of about 10% in the ordinary field and about 6% in the crowded one. We did not choose them beforehand, so they are a hint, not a pass. The next section is a new test with that measure written down first.
 - `star_model.py` holds it in a form that the search can call: `remove_stars(X, x, y, tmag, strap)` takes the 3 h means of one block with 11 px of margin and the star places, and gives the block back without stars. It needs only numpy and scipy. TGLC's MIT notice is in the file. `test_star_model.py` takes under a minute; on a real block the result equals the package's to 0.0005 e/s (99.9% of the pixels tested).
 - Processor time, measured on a busy machine, one core: 42 s per block (5,700 stars) and 57 s (139,000 stars). For a whole chip of 256 blocks this is about 3 and 4 core hours. No idle core was available. Our cleaning takes under 1 s per block.
+
+## New field, rule written first
+The rule was committed before the field was loaded (last entry of `BENCH-RULES.md`): Sector 9 camera 1 chip 4, 512 x 512 px (x 1024 to 1536, y 1408 to 1920, chosen by the catalog only), 64 new fakes, seed 301, ours and tglc+ours only.
+
+| Number | Result |
+|---|---|
+| **Median of single ratios, the deciding number** | **1.084 (95% range 1.049 to 1.120), 55 objects, 41 of them better** |
+| Ratio of the medians | 1.11 (0.95 to 1.21), 64 objects |
+| Median S/N at V 20, 21, 22, 22.5, ours | 43.6, 15.5, 5.6, 4.4 |
+| The same, TGLC first | 46.2, 17.0, 6.3, 4.3 |
+| Light left, ours and TGLC first | 0.46 and 0.45 |
+| Known objects, ours, then TGLC first | (535992) 2015 BF519 (V 22.15) 10.4, 11.8; 2014 XW40 (V 22.19) 10.3, 12.1; 2015 BQ518 (V 22.21) 9.6, 11.9 |
+
+**Passed:** the limit was 1.05 with the range above 1. By the rule this allows use in second looks at single objects. Use in the whole search needs a full run, forward and reversed. It is one ordinary field, and the gain is small. The ratio of the medians alone would not show it. The crowded field above stays open. False signals were not tested.
+(`new_field.py` picks the window, `new_fakes.py` plants the fakes.)
 
 ## Settings
 **All:** 3 h bins, the same bins as our slow search; blocks of 128 px; region fixed before results from a timing test and by the number of known objects and fakes in it (known objects first).
@@ -100,7 +115,7 @@ Noise: scatter over time of a typical pixel after the star-shaped filter, in e/s
 - The planted fakes were made with the same star shape model that our filter uses. This is the same for all methods.
 
 ## The weights
-`common.py` derives weights from each method's residual alone, with the steps and constants of our own search code. Our search's own weights give nearly the same median S/N for our cleaning (`ours_native_weights` in `results.json`). The review repeated the ordinary field with plain inverse variance weights: single ratios 0.38 (tglc) and 0.35 (tessreduce) instead of 0.42 and 0.42. So the shared weights do not favour ours there. The crowded field was not checked this way.
+`common.py` derives weights from each method's residual alone, with the steps and constants of our own search code. Our search's own weights give nearly the same median S/N for our cleaning (`ours_native_weights` in `results.json`). As a check, both fields were run again with plain inverse variance weights: no clipping, no floors, no rule for slow pixels (`WEIGHTS=plain`, numbers under `check_plain_weights`). Median of single ratios, ordinary and crowded field: tessreduce 0.34 and 0.25, tglc 0.38 and 0.24, tglc+ours 1.08 and 1.08. So the shared weights do not favour ours.
 
 ## Self-subtraction
 TESSreduce's reference is a stack of about 4 days, so a slow object is partly in it. This is inside "light left" and S/N. Its `orbit_ref` option takes more of the light but removes more star residue.
