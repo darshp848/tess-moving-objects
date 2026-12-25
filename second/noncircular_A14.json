@@ -1,0 +1,173 @@
+[
+ {
+  "object": "A14",
+  "image": "rings.v3.skycell.1940.025.wrp.i.56224_55109",
+  "night": "2012-10-24 F51",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -15.16,
+   -12.13
+  ],
+  "ellipse_1sigma": [
+   20.882,
+   0.435
+  ],
+  "in_sigma_along_across": [
+   0.93,
+   0.43
+  ],
+  "strip_3sigma_area_arcsec2": 256.6
+ },
+ {
+  "object": "A14",
+  "image": "rings.v3.skycell.2019.020.wrp.r.56621_30487",
+  "night": "2013-11-25 F51",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -18.15,
+   -13.65
+  ],
+  "ellipse_1sigma": [
+   24.261,
+   0.269
+  ],
+  "in_sigma_along_across": [
+   0.94,
+   0.07
+  ],
+  "strip_3sigma_area_arcsec2": 184.4
+ },
+ {
+  "object": "A14",
+  "image": "rings.v3.skycell.2019.020.wrp.r.56621_31634",
+  "night": "2013-11-25 F51",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -18.3,
+   -13.83
+  ],
+  "ellipse_1sigma": [
+   24.261,
+   0.273
+  ],
+  "in_sigma_along_across": [
+   0.95,
+   0.25
+  ],
+  "strip_3sigma_area_arcsec2": 187.2
+ },
+ {
+  "object": "A14",
+  "image": "rings.v3.skycell.2019.020.wrp.r.56625_33502",
+  "night": "2013-11-29 F51",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -18.19,
+   -13.77
+  ],
+  "ellipse_1sigma": [
+   24.229,
+   0.252
+  ],
+  "in_sigma_along_across": [
+   0.94,
+   0.1
+  ],
+  "strip_3sigma_area_arcsec2": 172.6
+ },
+ {
+  "object": "A14",
+  "image": "rings.v3.skycell.2019.020.wrp.r.56625_34659",
+  "night": "2013-11-29 F51",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -18.19,
+   -13.84
+  ],
+  "ellipse_1sigma": [
+   24.229,
+   0.255
+  ],
+  "in_sigma_along_across": [
+   0.94,
+   0.31
+  ],
+  "strip_3sigma_area_arcsec2": 174.7
+ },
+ {
+  "object": "A14",
+  "image": "2570633p",
+  "night": "2020-12-17 T14",
+  "label": "weak",
+  "measured_minus_predicted": [
+   28.86,
+   -5.26
+  ],
+  "ellipse_1sigma": [
+   30.116,
+   0.273
+  ],
+  "in_sigma_along_across": [
+   -0.97,
+   0.73
+  ],
+  "strip_3sigma_area_arcsec2": 232.5
+ },
+ {
+  "object": "A14",
+  "image": "ztf_20210113286863_000748_zr_c12_o_q4_sciimg.fits",
+  "night": "2021-01-13 I41",
+  "label": "seen",
+  "measured_minus_predicted": [
+   27.62,
+   -4.15
+  ],
+  "ellipse_1sigma": [
+   29.398,
+   0.364
+  ],
+  "in_sigma_along_across": [
+   -0.95,
+   0.63
+  ],
+  "strip_3sigma_area_arcsec2": 302.6
+ },
+ {
+  "object": "A14",
+  "image": "g96_20210114_2b_n47037_01_0004.arch",
+  "night": "2021-01-14 G96",
+  "label": "seen",
+  "measured_minus_predicted": [
+   27.76,
+   -3.95
+  ],
+  "ellipse_1sigma": [
+   29.361,
+   0.409
+  ],
+  "in_sigma_along_across": [
+   -0.96,
+   0.09
+  ],
+  "strip_3sigma_area_arcsec2": 339.8
+ },
+ {
+  "object": "A14",
+  "image": "ztf_20210118408299_000748_zr_c12_o_q4_sciimg.fits",
+  "night": "2021-01-18 I41",
+  "label": "seen",
+  "measured_minus_predicted": [
+   27.36,
+   -3.75
+  ],
+  "ellipse_1sigma": [
+   29.196,
+   0.377
+  ],
+  "in_sigma_along_across": [
+   -0.95,
+   0.02
+  ],
+  "strip_3sigma_area_arcsec2": 311.4
+ }
+]

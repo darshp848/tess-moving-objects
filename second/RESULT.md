@@ -5,8 +5,8 @@ Session second-1, 25 December 2026. Made by an AI program (Claude). **No astrono
 ## Verdict
 | Object | Do the single images alone show that the early and the late sightings are the same object? | Main doubt |
 |---|---|---|
-| **A11** | **Yes** | The new images were searched only within 0.7 arcsec (1.5 for ZTF and Mt Lemmon) of a place predicted by an orbit that already assumed the link. So this is a strong test of that orbit, not a blind find. |
-| **A14** | **Yes** | The same, and the links are faint: the four Pan-STARRS images of 2013 have S/N 5.0 to 6.6, the one of 2012 has 6.5. The CFHT u image of 17 December 2020 (S/N 4.2) does not fit well: 0.7 arcsec from where the other nights put it, chance 1 in 10,000. It was kept in. |
+| **A11** | **Yes** | The new images were searched only near a place predicted by an orbit that already assumed the link (0.7 arcsec; 1.5 for ZTF and Mt Lemmon). The tests below without that orbit, and without whole groups of nights, still hold. |
+| **A14** | **Yes by the rule fixed beforehand, but clearly weaker than A11** | The link rests on five faint Pan-STARRS images of 2012 and 2013 (S/N 5.0 to 6.6) together with the faint images of 2020 and 2021. Without either set the test fails its limit of 10 arcsec. The rule only left out single nights, not whole sets. The four late images also pull apart. |
 
 "Yes" means that the four conditions in `RULES.md`, written before an image was opened, all hold. "Early" is before 2015, "late" is after. It does not say that nobody else knows the object.
 
@@ -31,6 +31,24 @@ One side alone predicts the other:
 - A11: the late nights alone put the image of 13 August 2014 within 0.04 arcsec (1 sigma 0.10 x 0.06) and those of 2010 and 2012 within 0.06 arcsec (0.4 x 0.1).
 - A14: the early nights alone (2009 to 2013) predict the Bok place of 12 December 2018 to 5.3 x 0.11 arcsec. The object lies 5.5 arcsec away along the long direction, 1 sigma. The late nights alone predict 2009 only to 270 arcsec, so that direction is no test.
 
+**Whole groups left out** (added after the reviewer's report; not in the rules written beforehand). Half axes in arcsec:
+
+| A11, left out | Region | A14, left out | Region |
+|---|---|---|---|
+| all new early images | 0.39 x 0.24 | all five Pan-STARRS images | **77 x 1.2, and no shift lies outside it** |
+| all new late images | 2.8 x 0.41 | the same and the u image | 100 x 3.4, no shift inside |
+| CFHT 2012 | 0.25 x 0.24 | all images of 2020 and 2021 | **40 x 0.56**, no shift inside |
+| CFHT 2017 | 0.44 x 0.33 | both nights of 2013 | 2.0 x 0.82 |
+| | | both ZTF images and the u image | 1.8 x 0.49 |
+
+- A11 passes with any of these groups left out.
+- A14: without Pan-STARRS, the reported positions and the late images do not agree with the link at 3 sigma. The u image of 17 December 2020 causes this; without it they agree. This is a real warning about that image, or about its error.
+
+**Without the TESS orbit** (`code/noncircular.py`, also added later). An orbit from the reported single positions alone predicts each new image as a long thin strip. Every measured place lies inside it.
+- A11: the strip of 24 August 2017 is 4.9 x 0.03 arcsec (1 sigma) and the object, at S/N 59, is 0.5 sigma along it and 1.2 sigma across. All 14 images: at most 0.6 sigma along, 1.2 across.
+- A14: 21 to 30 x 0.25 to 0.44 arcsec; all nine images at 0.9 to 1.0 sigma along and at most 0.7 across.
+- The images were still searched only near the TESS prediction, so other sources in the strips were not counted.
+
 ## One orbit
 Reported positions plus the new ones labelled seen or weak. Sun, planets, Moon and Pluto, light time, true place of the telescope. Heliocentric, J2000 ecliptic, formal errors.
 
@@ -51,13 +69,22 @@ The reported positions alone gave a = 54.21 +- 0.22 and 26.822 +- 0.021 at the s
 - **A11, seen (S/N at least 5, all rules hold):** 6 October 2010 (Pan-STARRS), 2 November 2011 (ESO WFI), 28 January and 15 February 2012 (CFHT), 24 August 2017 twice, 13 September and 24 November 2017 (CFHT).
 - **A11, weak (S/N 3.5 to 5):** 30 December 2012 (Pan-STARRS z, 4.5), 5 January 2016 (CFHT u, 4.8), 21 October 2023 (ZTF, 4.99).
 - **A11, a source is there but rule 4 fails**, because a fainter fixed source lies within 1 arcsec: 18 August 2017 (CFHT; S/N 59, the neighbour has about 8% of the light), 20 September 2020 (ZTF; about 20 to 25%), 28 November 2021 (Mt Lemmon; about 23% in i, not visible in r). These are not used in the main fit. Adding them changes nothing that matters (chi-square 29.8 for 42 numbers).
-- **A11, not measured:** the ten or more Mayall images of 8 January 2017. `astroarchive.noirlab.edu` reset the connection (tried 25 December 2026, 00:08 to 00:10 UTC). No way around it was tried.
+- **A11, not measured:** the ten Mayall images of 8 January 2017. `astroarchive.noirlab.edu` reset the connection (tried 25 December 2026, 00:08 to 00:10 UTC). No way around it was tried.
 - **A14, seen:** all five Pan-STARRS images of 2012 and 2013, ZTF 13 and 18 January 2021, Mt Lemmon 14 January 2021.
 - **A14, weak:** 17 December 2020 (CFHT u, 4.2).
-- Nowhere was the place empty. Pictures: `stamps.png`. All numbers: `positions.json`, pushed at 00:23:45 UTC, before any orbit was fitted to them.
+- **A source was found at all 23 places. This is not a success rate:** the list was chosen by somebody who had looked at the images. How many images were passed over is not known here.
+- **The faint images show the objects too bright.** From the CFHT brightness (A11) and the reported r magnitudes (A14), these S/N are expected: ZTF 2.4 to 3.4 (measured 5.0 to 7.4), Mt Lemmon 3.4 and 3.9 (6.4 and 6.1), Pan-STARRS 3.0 to 4.6 (4.5 to 6.6), WFI 5.5 (7.3). The ZTF image of 13 January 2021 is 1.0 mag too bright. The scale is rough (Gaia G; color ignored), but the sign is the same in all of them. Images picked because noise helped them would look like this. Some of the ZTF and Mt Lemmon peaks could be partly or wholly noise. The CFHT r images of A11 agree with one brightness within 0.15 mag.
+- For A14 the list holds all four r warps that the archive shows for the two nights of 2013, so there no image was passed over. For 24 October 2012 the archive has two more i warps (56224.53671 and .53737). They were not on the list and were not measured.
+- Pictures: `stamps.png`. All numbers: `positions.json`, pushed at 00:23:45 UTC, before any orbit was fitted to them.
 
 ## Reviewer
-A reviewer on the Fable model has data and code, not the conclusion. Its report was not in when this version was pushed.
+A second AI session on the Fable model had data and code, not the conclusion. It wrote its own measuring and orbit code (with this session's station table and start orbit).
+- **Positions:** five images measured again (1522055p, 2165468p, three Pan-STARRS warps of 2013). Differences at most 0.015 arcsec with a quadratic plate model. It started at the places given here, so this checks the tie, not the detection.
+- **Orbit:** chi-square 24.0 (A11) and 48.9 (A14), the same as here. Same regions: 0.25 x 0.24 and 1.10 x 0.44 arcsec. From the new positions alone: 0.82 x 0.45 (A11) and 84 x 4.2 (A14).
+- **Circular search:** it could steer which source is picked, but does not explain residuals of 0.01 to 0.1 arcsec. Chance of a false source of S/N 5 within 0.7 arcsec: 0.003 (CFHT) and 0.008 (Pan-STARRS) per place.
+- **Its first fault:** A14 rests on the five Pan-STARRS warps, and the rule never removes them all together. This is right. The table above was added because of it, and the verdict line was changed.
+- Its other faults (no image "not seen", brightness of the late A14 images, chance values, shape rule, time of 1522055p, date of a note) are named in this file. It also calls the tie error of 1522055p (under 0.01 arcsec) too small, by its two plate models 0.03 arcsec apart; the value was not changed.
+- **Its verdict:** A11 yes; A14 yes, weaker.
 
 ## A11: positions
 | Date, station | Image | Label | S/N | RA, Dec (deg) | Error E, N | From the prediction E, N | Residual in sigma E, N |
@@ -128,9 +155,12 @@ A reviewer on the Fable model has data and code, not the conclusion. Its report 
 | 2021-01-18 I41 | seen | -0.471 +0.041 | 0.079 0.030 | 0.0572 |
 
 ## Limits and what was not checked
-- **Circular search.** Radius 0.7 arcsec (three times the ellipse if larger). At 23 of 23 places a source was found. In each image, 0 to 0.8% of about 250 blank places near by show a peak as high within the same radius. The CFHT images of A11 (S/N 21 to 62) cannot be noise.
+- **Circular search.** Radius 0.7 arcsec (three times the ellipse if larger). At 23 of 23 places a source was found. In each image, 0 to 0.8% of 250 blank places near by show a peak as high within the same radius. Zero of 250 only means less than about 1%. The CFHT images of A11 (S/N 21 to 62) cannot be noise.
 - **Other nights.** The Pan-STARRS stacks (many nights in one image) are the main proof that no fixed source is at the places. Single other nights deep enough for S/N 5 exist only for some; the count is in `positions.json`. That is a named doubt under rule 4.
 - **Time.** From the headers, not tested here on asteroids. Pan-STARRS warp headers give TAI at the start (tested by session `mpc-1` on eight asteroids). The CFHT shutter fields of 2012 and 2016 are 0, so the start field was used; where both exist the shutter is 2.4 to 3.3 s later. A11 moves under 0.01 arcsec and A14 under 0.03 arcsec in 20 s.
+- **CFHT time of 28 January 2012:** the reviewer finds that the header's start and end fields give a middle 24 s later than start plus half the exposure. Effect about 0.02 arcsec. The position was not changed.
+- **Shape** says little at low S/N: widths 0.53 (A11, 2010) and 1.69 (A14, 25 November 2013) pass only because planted copies scatter as much.
+- **Date of a note:** the note in `RULES.md` on rule 4 says 00:24 UTC; the machine wrote it at 00:23, in the same push as the locked positions, after the measurements and before any orbit fit.
 - **Color.** No color term was fitted. In the u images the light is bent more by the air than for the average star; 0.04 arcsec was allowed, which may be too little for 17 December 2020.
 - **WFI** is a raw frame without sky coordinates. Its solution was made here from 130 Gaia stars. No flat field was applied.
 - Pan-STARRS warps and Mt Lemmon cutouts are processed images, not raw ones.
@@ -138,4 +168,4 @@ A reviewer on the Fable model has data and code, not the conclusion. Its report 
 - `link-1` was not opened. No comparison with the other measurement was made.
 
 ## Repeat it
-`code/predict.py`, `get.py`, `ps1refs.py`, `times.py`, `wfi.py`, `measure.py`, `lock.py`, `link.py A11`, `link.py A14`, `report.py`. Orbit numbers and every residual: `orbit_A11.json`, `orbit_A14.json`.
+`code/predict.py`, `get.py`, `ps1refs.py`, `times.py`, `wfi.py`, `measure.py`, `lock.py`, `link.py A11`, `link.py A14`, `report.py`; added later: `noncircular.py`, `groups_out.py`, `a14_variants.py`. Orbit numbers and every residual: `orbit_A11.json`, `orbit_A14.json`.

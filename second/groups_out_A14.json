@@ -1,0 +1,148 @@
+{
+ "all five Pan-STARRS images": {
+  "best_shift": [
+   1.249,
+   3.357
+  ],
+  "chi2_best": 23.96,
+  "chi2_no_shift": 40.61,
+  "zero_inside": false,
+  "numbers": 50,
+  "moved": 18,
+  "long": {
+   "half_length": 77.417,
+   "true_chi2_excess_at_both_ends": [
+    11.78,
+    11.81
+   ],
+   "pa_east_of_north": 44.6
+  },
+  "short": {
+   "half_length": 1.238,
+   "true_chi2_excess_at_both_ends": null,
+   "pa_east_of_north": 134.6
+  }
+ },
+ "both 2013 nights": {
+  "best_shift": [
+   0.079,
+   0.694
+  ],
+  "chi2_best": 39.49,
+  "chi2_no_shift": 44.34,
+  "zero_inside": true,
+  "numbers": 52,
+  "moved": 19,
+  "long": {
+   "half_length": 2.035,
+   "true_chi2_excess_at_both_ends": [
+    11.8,
+    11.79
+   ],
+   "pa_east_of_north": 50.6
+  },
+  "short": {
+   "half_length": 0.821,
+   "true_chi2_excess_at_both_ends": null,
+   "pa_east_of_north": 140.6
+  }
+ },
+ "all of 2020 and 2021": {
+  "best_shift": [
+   -1.341,
+   -0.557
+  ],
+  "chi2_best": 26.39,
+  "chi2_no_shift": 26.44,
+  "zero_inside": true,
+  "numbers": 52,
+  "moved": 23,
+  "long": {
+   "half_length": 39.969,
+   "true_chi2_excess_at_both_ends": [
+    11.8,
+    11.82
+   ],
+   "pa_east_of_north": 68.6
+  },
+  "short": {
+   "half_length": 0.564,
+   "true_chi2_excess_at_both_ends": null,
+   "pa_east_of_north": 158.6
+  }
+ },
+ "brightness": [
+  {
+   "image": "rings.v3.skycell.1940.025.wrp.i.56224_55109",
+   "band": "i",
+   "measured": 21.73,
+   "expected": 22.24,
+   "sn_expected": 4.1,
+   "sn_measured": 6.5
+  },
+  {
+   "image": "rings.v3.skycell.2019.020.wrp.r.56621_30487",
+   "band": "r",
+   "measured": 21.72,
+   "expected": 22.08,
+   "sn_expected": 4.5,
+   "sn_measured": 6.2
+  },
+  {
+   "image": "rings.v3.skycell.2019.020.wrp.r.56621_31634",
+   "band": "r",
+   "measured": 21.68,
+   "expected": 22.08,
+   "sn_expected": 4.6,
+   "sn_measured": 6.6
+  },
+  {
+   "image": "rings.v3.skycell.2019.020.wrp.r.56625_33502",
+   "band": "r",
+   "measured": 21.88,
+   "expected": 22.09,
+   "sn_expected": 4.4,
+   "sn_measured": 5.3
+  },
+  {
+   "image": "rings.v3.skycell.2019.020.wrp.r.56625_34659",
+   "band": "r",
+   "measured": 21.98,
+   "expected": 22.09,
+   "sn_expected": 4.6,
+   "sn_measured": 5.0
+  },
+  {
+   "image": "2570633p",
+   "band": "u",
+   "measured": 22.11,
+   "expected": 21.84,
+   "sn_expected": 5.4,
+   "sn_measured": 4.2
+  },
+  {
+   "image": "ztf_20210113286863_000748_zr_c12_o_q4_sciimg.fits",
+   "band": "r",
+   "measured": 20.75,
+   "expected": 21.79,
+   "sn_expected": 2.6,
+   "sn_measured": 6.8
+  },
+  {
+   "image": "g96_20210114_2b_n47037_01_0004.arch",
+   "band": "clear",
+   "measured": 21.32,
+   "expected": 21.79,
+   "sn_expected": 3.9,
+   "sn_measured": 6.1
+  },
+  {
+   "image": "ztf_20210118408299_000748_zr_c12_o_q4_sciimg.fits",
+   "band": "r",
+   "measured": 21.3,
+   "expected": 21.8,
+   "sn_expected": 3.4,
+   "sn_measured": 5.3
+  }
+ ]
+}

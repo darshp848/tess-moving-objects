@@ -1,0 +1,268 @@
+[
+ {
+  "object": "A11",
+  "image": "rings.v3.skycell.1852.053.wrp.r.55475_53367",
+  "night": "2010-10-06 F51",
+  "label": "seen",
+  "measured_minus_predicted": [
+   25.88,
+   11.39
+  ],
+  "ellipse_1sigma": [
+   52.004,
+   0.148
+  ],
+  "in_sigma_along_across": [
+   -0.54,
+   0.25
+  ],
+  "strip_3sigma_area_arcsec2": 217.6
+ },
+ {
+  "object": "A11",
+  "image": "WFI.2011-11-02T02:15:09.971",
+  "night": "2011-11-02 809",
+  "label": "seen",
+  "measured_minus_predicted": [
+   18.87,
+   7.95
+  ],
+  "ellipse_1sigma": [
+   37.632,
+   0.101
+  ],
+  "in_sigma_along_across": [
+   -0.54,
+   -0.66
+  ],
+  "strip_3sigma_area_arcsec2": 107.0
+ },
+ {
+  "object": "A11",
+  "image": "1522055p",
+  "night": "2012-01-28 T14",
+  "label": "seen",
+  "measured_minus_predicted": [
+   18.81,
+   9.31
+  ],
+  "ellipse_1sigma": [
+   38.713,
+   0.073
+  ],
+  "in_sigma_along_across": [
+   -0.54,
+   0.38
+  ],
+  "strip_3sigma_area_arcsec2": 80.0
+ },
+ {
+  "object": "A11",
+  "image": "1525521p",
+  "night": "2012-02-15 T14",
+  "label": "seen",
+  "measured_minus_predicted": [
+   17.81,
+   9.18
+  ],
+  "ellipse_1sigma": [
+   37.013,
+   0.076
+  ],
+  "in_sigma_along_across": [
+   -0.54,
+   0.1
+  ],
+  "strip_3sigma_area_arcsec2": 79.1
+ },
+ {
+  "object": "A11",
+  "image": "rings.v3.skycell.1853.077.wrp.z.56291_27828",
+  "night": "2012-12-30 F51",
+  "label": "weak",
+  "measured_minus_predicted": [
+   12.79,
+   5.75
+  ],
+  "ellipse_1sigma": [
+   25.642,
+   0.107
+  ],
+  "in_sigma_along_across": [
+   -0.55,
+   -0.49
+  ],
+  "strip_3sigma_area_arcsec2": 77.9
+ },
+ {
+  "object": "A11",
+  "image": "1860547p",
+  "night": "2016-01-05 T14",
+  "label": "weak",
+  "measured_minus_predicted": [
+   -0.38,
+   -0.31
+  ],
+  "ellipse_1sigma": [
+   0.821,
+   0.101
+  ],
+  "in_sigma_along_across": [
+   0.59,
+   0.75
+  ],
+  "strip_3sigma_area_arcsec2": 2.4
+ },
+ {
+  "object": "A11",
+  "image": "2164376p",
+  "night": "2017-08-18 T14",
+  "label": "fails rules",
+  "measured_minus_predicted": [
+   -2.5,
+   -0.95
+  ],
+  "ellipse_1sigma": [
+   4.929,
+   0.031
+  ],
+  "in_sigma_along_across": [
+   0.54,
+   1.1
+  ],
+  "strip_3sigma_area_arcsec2": 4.3
+ },
+ {
+  "object": "A11",
+  "image": "2165468p",
+  "night": "2017-08-24 T14",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -2.47,
+   -0.95
+  ],
+  "ellipse_1sigma": [
+   4.877,
+   0.03
+  ],
+  "in_sigma_along_across": [
+   0.54,
+   1.17
+  ],
+  "strip_3sigma_area_arcsec2": 4.2
+ },
+ {
+  "object": "A11",
+  "image": "2165469p",
+  "night": "2017-08-24 T14",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -2.46,
+   -0.94
+  ],
+  "ellipse_1sigma": [
+   4.877,
+   0.03
+  ],
+  "in_sigma_along_across": [
+   0.54,
+   0.93
+  ],
+  "strip_3sigma_area_arcsec2": 4.2
+ },
+ {
+  "object": "A11",
+  "image": "2170829p",
+  "night": "2017-09-13 T14",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -2.36,
+   -0.93
+  ],
+  "ellipse_1sigma": [
+   4.667,
+   0.029
+  ],
+  "in_sigma_along_across": [
+   0.54,
+   0.78
+  ],
+  "strip_3sigma_area_arcsec2": 3.8
+ },
+ {
+  "object": "A11",
+  "image": "2229696p",
+  "night": "2017-11-24 T14",
+  "label": "seen",
+  "measured_minus_predicted": [
+   -1.98,
+   -0.84
+  ],
+  "ellipse_1sigma": [
+   3.81,
+   0.03
+  ],
+  "in_sigma_along_across": [
+   0.56,
+   0.86
+  ],
+  "strip_3sigma_area_arcsec2": 3.2
+ },
+ {
+  "object": "A11",
+  "image": "ztf_20200920367211_000653_zr_c06_o_q2_sciimg.fits",
+  "night": "2020-09-20 I41",
+  "label": "fails rules",
+  "measured_minus_predicted": [
+   10.1,
+   2.85
+  ],
+  "ellipse_1sigma": [
+   18.702,
+   0.164
+  ],
+  "in_sigma_along_across": [
+   -0.56,
+   -0.18
+  ],
+  "strip_3sigma_area_arcsec2": 86.8
+ },
+ {
+  "object": "A11",
+  "image": "g96_20211128_2b_n34016_01_0003.arch",
+  "night": "2021-11-28 G96",
+  "label": "fails rules",
+  "measured_minus_predicted": [
+   15.85,
+   4.64
+  ],
+  "ellipse_1sigma": [
+   30.82,
+   0.267
+  ],
+  "in_sigma_along_across": [
+   -0.54,
+   -0.99
+  ],
+  "strip_3sigma_area_arcsec2": 232.7
+ },
+ {
+  "object": "A11",
+  "image": "ztf_20231021365741_000654_zr_c11_o_q1_sciimg.fits",
+  "night": "2023-10-21 I41",
+  "label": "weak",
+  "measured_minus_predicted": [
+   37.84,
+   7.93
+  ],
+  "ellipse_1sigma": [
+   70.665,
+   0.207
+  ],
+  "in_sigma_along_across": [
+   -0.55,
+   1.02
+  ],
+  "strip_3sigma_area_arcsec2": 413.8
+ }
+]

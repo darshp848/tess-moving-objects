@@ -1,0 +1,212 @@
+{
+ "all early CFHT images (2012)": {
+  "best_shift": [
+   0.01,
+   -0.047
+  ],
+  "chi2_best": 20.01,
+  "chi2_no_shift": 20.49,
+  "zero_inside": true,
+  "numbers": 32,
+  "moved": 4,
+  "long": {
+   "half_length": 0.251,
+   "true_chi2_excess_at_both_ends": [
+    11.8,
+    11.8
+   ],
+   "pa_east_of_north": 60.8
+  },
+  "short": {
+   "half_length": 0.237,
+   "true_chi2_excess_at_both_ends": null,
+   "pa_east_of_north": 150.8
+  }
+ },
+ "all CFHT images of 2017": {
+  "best_shift": [
+   0.0,
+   -0.011
+  ],
+  "chi2_best": 21.84,
+  "chi2_no_shift": 21.85,
+  "zero_inside": true,
+  "numbers": 28,
+  "moved": 6,
+  "long": {
+   "half_length": 0.436,
+   "true_chi2_excess_at_both_ends": [
+    11.8,
+    11.8
+   ],
+   "pa_east_of_north": 77.9
+  },
+  "short": {
+   "half_length": 0.326,
+   "true_chi2_excess_at_both_ends": null,
+   "pa_east_of_north": 167.9
+  }
+ },
+ "all new early images": {
+  "best_shift": [
+   0.011,
+   -0.044
+  ],
+  "chi2_best": 16.71,
+  "chi2_no_shift": 17.11,
+  "zero_inside": true,
+  "numbers": 26,
+  "moved": 1,
+  "long": {
+   "half_length": 0.385,
+   "true_chi2_excess_at_both_ends": [
+    11.8,
+    11.8
+   ],
+   "pa_east_of_north": 66.6
+  },
+  "short": {
+   "half_length": 0.242,
+   "true_chi2_excess_at_both_ends": null,
+   "pa_east_of_north": 156.6
+  }
+ },
+ "all new late images": {
+  "best_shift": [
+   1.418,
+   0.401
+  ],
+  "chi2_best": 16.47,
+  "chi2_no_shift": 19.88,
+  "zero_inside": true,
+  "numbers": 24,
+  "moved": 6,
+  "long": {
+   "half_length": 2.751,
+   "true_chi2_excess_at_both_ends": [
+    11.8,
+    11.8
+   ],
+   "pa_east_of_north": 73.5
+  },
+  "short": {
+   "half_length": 0.409,
+   "true_chi2_excess_at_both_ends": null,
+   "pa_east_of_north": 163.5
+  }
+ },
+ "brightness": [
+  {
+   "image": "rings.v3.skycell.1852.053.wrp.r.55475_53367",
+   "band": "r",
+   "measured": 21.63,
+   "expected": 22.18,
+   "sn_expected": 3.4,
+   "sn_measured": 5.7
+  },
+  {
+   "image": "WFI.2011-11-02T02:15:09.971",
+   "band": "R",
+   "measured": 21.85,
+   "expected": 22.15,
+   "sn_expected": 5.5,
+   "sn_measured": 7.3
+  },
+  {
+   "image": "1522055p",
+   "band": "r",
+   "measured": 22.16,
+   "expected": 22.31,
+   "sn_expected": 26.6,
+   "sn_measured": 30.4
+  },
+  {
+   "image": "1525521p",
+   "band": "r",
+   "measured": 22.16,
+   "expected": 22.31,
+   "sn_expected": 18.0,
+   "sn_measured": 20.7
+  },
+  {
+   "image": "rings.v3.skycell.1853.077.wrp.z.56291_27828",
+   "band": "z",
+   "measured": 21.82,
+   "expected": 22.25,
+   "sn_expected": 3.0,
+   "sn_measured": 4.4
+  },
+  {
+   "image": "1860547p",
+   "band": "u",
+   "measured": 21.77,
+   "expected": 22.2,
+   "sn_expected": 3.2,
+   "sn_measured": 4.7
+  },
+  {
+   "image": "2164376p",
+   "band": "r",
+   "measured": 22.2,
+   "expected": 22.19,
+   "sn_expected": 59.1,
+   "sn_measured": 58.5
+  },
+  {
+   "image": "2165468p",
+   "band": "r",
+   "measured": 22.19,
+   "expected": 22.18,
+   "sn_expected": 59.6,
+   "sn_measured": 59.0
+  },
+  {
+   "image": "2165469p",
+   "band": "r",
+   "measured": 22.15,
+   "expected": 22.18,
+   "sn_expected": 51.4,
+   "sn_measured": 52.8
+  },
+  {
+   "image": "2170829p",
+   "band": "r",
+   "measured": 22.14,
+   "expected": 22.14,
+   "sn_expected": 62.4,
+   "sn_measured": 62.4
+  },
+  {
+   "image": "2229696p",
+   "band": "r",
+   "measured": 22.15,
+   "expected": 22.07,
+   "sn_expected": 44.1,
+   "sn_measured": 40.8
+  },
+  {
+   "image": "ztf_20200920367211_000653_zr_c06_o_q2_sciimg.fits",
+   "band": "r",
+   "measured": 20.88,
+   "expected": 22.1,
+   "sn_expected": 2.4,
+   "sn_measured": 7.4
+  },
+  {
+   "image": "g96_20211128_2b_n34016_01_0003.arch",
+   "band": "clear",
+   "measured": 21.33,
+   "expected": 22.01,
+   "sn_expected": 3.4,
+   "sn_measured": 6.4
+  },
+  {
+   "image": "ztf_20231021365741_000654_zr_c11_o_q1_sciimg.fits",
+   "band": "r",
+   "measured": 21.28,
+   "expected": 22.02,
+   "sn_expected": 2.5,
+   "sn_measured": 5.0
+  }
+ ]
+}
