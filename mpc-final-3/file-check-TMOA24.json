@@ -1,0 +1,90 @@
+{
+ "object": "TMOA24",
+ "sha256": "693f677273c9de49877caead72c46eb9a2a8a12603442450d380cb02590d5854",
+ "old_positions": 28,
+ "added": 2,
+ "counting_but_not_in_file": [],
+ "errors": [],
+ "notes": [
+  "line 23: comment over 80 characters"
+ ],
+ "all_within_3p5_combined": true,
+ "rows": [
+  {
+   "sub": "DECam_1320908_N18",
+   "obsTime": "2024-08-24T09:13:18.235Z",
+   "image": "decam-1320908-N18",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.097",
+    0.097
+   ],
+   "rmsDec": [
+    "0.081",
+    0.081
+   ],
+   "mag": [
+    "21.43",
+    "Pi",
+    21.49,
+    21.43,
+    "i"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     0.231,
+     0.085
+    ],
+    "prediction_error": [
+     0.034,
+     0.037
+    ],
+    "in_combined_errors": [
+     2.25,
+     0.96
+    ],
+    "chi2_2d": 5.79
+   }
+  },
+  {
+   "sub": "DECam_1320909_S29",
+   "obsTime": "2024-08-24T09:15:19.357Z",
+   "image": "decam-1320909-S29",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.094",
+    0.094
+   ],
+   "rmsDec": [
+    "0.088",
+    0.088
+   ],
+   "mag": [
+    "21.43",
+    "Pi",
+    21.52,
+    21.43,
+    "i"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     0.049,
+     0.026
+    ],
+    "prediction_error": [
+     0.034,
+     0.037
+    ],
+    "in_combined_errors": [
+     0.49,
+     0.28
+    ],
+    "chi2_2d": 0.3
+   }
+  }
+ ]
+}

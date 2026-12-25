@@ -1,0 +1,8248 @@
+{
+ "written_utc": "2026-12-25T02:18:27Z",
+ "sky": {
+  "log": [
+   "A19 2012-03-28 control 81298 skybot: ConnectionError",
+   "A19 2012-03-28 control 81298 skybot: ConnectionError",
+   "A19 2013-04-03 skybot: ConnectionError",
+   "A19 2013-04-03 skybot: observer W84: # Flag: -1\n# Ticket: 188551121824789602\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2013-04-03 skybot: ConnectionError",
+   "A19 2013-04-03 skybot: ConnectionError",
+   "A19 2013-04-03 skybot: ConnectionError",
+   "A19 2013-04-03 skybot: ConnectionError",
+   "A19 2013-04-03 control 136199 Eris skybot: ConnectionError",
+   "A19 2013-04-03 control 81298 skybot: observer W84: # Flag: -1\n# Ticket: 188551140816096002\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2013-04-03 control 81298 skybot: ConnectionError",
+   "A19 2014-02-19 skybot: ConnectionError",
+   "A19 2014-02-19 control 136199 Eris skybot: observer W84: # Flag: -1\n# Ticket: 188551147265929002\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2014-02-19 control 136199 Eris skybot: ConnectionError",
+   "A19 2014-02-19 control 81298 skybot: ConnectionError",
+   "A19 2014-02-19 control 81298 skybot: ConnectionError",
+   "A19 2014-02-19 control 81298 skybot: ConnectionError",
+   "A19 2014-02-19 control 81298 skybot: ConnectionError",
+   "A19 2014-03-04 control 136199 Eris skybot: ConnectionError",
+   "A19 2014-03-04 control 136199 Eris skybot: ConnectionError",
+   "A19 2014-03-04 control 81298 skybot: observer W84: # Flag: -1\n# Ticket: 188551184952151902\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2014-03-05 skybot: ConnectionError",
+   "A19 2014-03-05 control 136199 Eris skybot: observer W84: # Flag: -1\n# Ticket: 188551197762342602\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2014-03-05 control 136199 Eris skybot: ConnectionError",
+   "A19 2014-03-05 control 136199 Eris skybot: ConnectionError",
+   "A19 2014-03-05 control 136199 Eris skybot: ConnectionError",
+   "A19 2015-02-25 skybot: observer W84: # Flag: -1\n# Ticket: 188551209536528202\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2015-02-25 control 136199 Eris skybot: ConnectionError",
+   "A19 2015-03-10 skybot: ConnectionError",
+   "A19 2015-03-10 skybot: ConnectionError",
+   "A19 2015-03-10 control 136199 Eris skybot: ConnectionError",
+   "A19 2015-03-10 control 136199 Eris skybot: ConnectionError",
+   "A19 2015-03-10 control 136199 Eris skybot: observer W84: # Flag: -1\n# Ticket: 188551227360962902\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2015-03-10 control 81298 skybot: observer W84: # Flag: -1\n# Ticket: 188551229190414502\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2015-03-10 control 81298 skybot: observer 807: # Flag: -1\n# Ticket: 188551239033607002\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A19 2019-06-06 skybot: http 204 ",
+   "A19 2019-06-06 control 136199 Eris skybot: ConnectionError",
+   "A19 2019-06-06 control 81298 skybot: ConnectionError",
+   "A19 2019-06-06 control 81298 skybot: ConnectionError",
+   "A19 2021-01-26 skybot: ConnectionError",
+   "A19 2021-01-26 skybot: http 204 ",
+   "A19 2021-01-26 control 81298 skybot: observer W84: # Flag: -1\n# Ticket: 188551264335413202\nSkyBoT asteroid conesearch -> numIntAstromJ2000_para[1]: computeEphemeris: Connection closed by 145.238.80.2 port 22\r\n\n",
+   "A32 2005-04-15 control 136199 Eris skybot: ConnectionError"
+  ],
+  "nights": {
+   "A19 2012-03-28": {
+    "utc": "2012-03-28T07:25:40.636Z",
+    "stn": "T14",
+    "ra": 166.2367119,
+    "dec": -0.5817073,
+    "our_mag": 22.9,
+    "our_band": "r",
+    "our_rate_east_north": [
+     -4.937,
+     1.222
+    ],
+    "our_place_miss": 0.055,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": {
+     "observer": "T14",
+     "n": 18,
+     "objects": [
+      {
+       "name": "- 2017 QB141",
+       "cls": "MB>Inner",
+       "mag": "22.5",
+       "error": "1.044",
+       "sep": 223.5,
+       "rate_ra": -32.0819,
+       "rate_dec": 10.381,
+       "dist_sun": "2.51126510426"
+      },
+      {
+       "name": "- 2013 NR74",
+       "cls": "MB>Middle",
+       "mag": "21.6",
+       "error": "0.187",
+       "sep": 250.5,
+       "rate_ra": -31.6718,
+       "rate_dec": 10.126,
+       "dist_sun": "2.82435811405"
+      },
+      {
+       "name": "- 2017 BR45",
+       "cls": "MB>Outer",
+       "mag": "21.9",
+       "error": "1.153",
+       "sep": 320.8,
+       "rate_ra": -26.1736,
+       "rate_dec": 7.471,
+       "dist_sun": "3.15199026048"
+      },
+      {
+       "name": "409527 2005 TE115",
+       "cls": "MB>Middle",
+       "mag": "21.4",
+       "error": "0.990",
+       "sep": 343.5,
+       "rate_ra": -25.0577,
+       "rate_dec": 18.708,
+       "dist_sun": "2.86712260471"
+      },
+      {
+       "name": "- 2016 AK296",
+       "cls": "MB>Middle",
+       "mag": "22.1",
+       "error": "10.351",
+       "sep": 364.7,
+       "rate_ra": -26.617,
+       "rate_dec": 12.911,
+       "dist_sun": "2.41285645357"
+      },
+      {
+       "name": "- 1999 TS342",
+       "cls": "MB>Inner",
+       "mag": "23.4",
+       "error": "0.189",
+       "sep": 479.6,
+       "rate_ra": -32.7976,
+       "rate_dec": 14.97,
+       "dist_sun": "2.70248298525"
+      },
+      {
+       "name": "473497 2015 XJ116",
+       "cls": "MB>Outer",
+       "mag": "21.7",
+       "error": "0.712",
+       "sep": 563.1,
+       "rate_ra": -23.0112,
+       "rate_dec": 16.684,
+       "dist_sun": "3.33470645089"
+      },
+      {
+       "name": "- 2016 CR432",
+       "cls": "MB>Middle",
+       "mag": "21.8",
+       "error": "0.344",
+       "sep": 582.4,
+       "rate_ra": -32.4727,
+       "rate_dec": 3.978,
+       "dist_sun": "2.66515611688"
+      },
+      {
+       "name": "56896 2000 QN155",
+       "cls": "MB>Middle",
+       "mag": "18.3",
+       "error": "1.247",
+       "sep": 703.5,
+       "rate_ra": -25.0786,
+       "rate_dec": 25.853,
+       "dist_sun": "2.45745917340"
+      },
+      {
+       "name": "130518 2000 QN169",
+       "cls": "MB>Inner",
+       "mag": "19.7",
+       "error": "0.194",
+       "sep": 708.0,
+       "rate_ra": -34.8792,
+       "rate_dec": 18.049,
+       "dist_sun": "2.37640510588"
+      },
+      {
+       "name": "25100 Zhaiweichao",
+       "cls": "MB>Inner",
+       "mag": "18.1",
+       "error": "0.252",
+       "sep": 711.4,
+       "rate_ra": -29.3914,
+       "rate_dec": 17.229,
+       "dist_sun": "2.33745415190"
+      },
+      {
+       "name": "- 2019 UT176",
+       "cls": "MB>Outer",
+       "mag": "23.7",
+       "error": "142734.000",
+       "sep": 736.8,
+       "rate_ra": -23.3206,
+       "rate_dec": 18.995,
+       "dist_sun": "3.19548648747"
+      },
+      {
+       "name": "- 2021 GV196",
+       "cls": "MB>Middle",
+       "mag": "21.9",
+       "error": "497.050",
+       "sep": 746.0,
+       "rate_ra": -26.4152,
+       "rate_dec": 16.335,
+       "dist_sun": "2.64543411920"
+      },
+      {
+       "name": "- 2014 QR424",
+       "cls": "MB>Outer",
+       "mag": "21.8",
+       "error": "4.062",
+       "sep": 805.5,
+       "rate_ra": -21.5332,
+       "rate_dec": 21.509,
+       "dist_sun": "3.11788770480"
+      },
+      {
+       "name": "- 2025 OY214",
+       "cls": "MB>Outer",
+       "mag": "23.8",
+       "error": "26381.550",
+       "sep": 841.2,
+       "rate_ra": -26.338,
+       "rate_dec": 7.784,
+       "dist_sun": "3.46775838991"
+      },
+      {
+       "name": "672124 2014 RL26",
+       "cls": "MB>Outer",
+       "mag": "21.3",
+       "error": "0.349",
+       "sep": 844.4,
+       "rate_ra": -23.0377,
+       "rate_dec": 18.049,
+       "dist_sun": "3.20165638242"
+      },
+      {
+       "name": "- 2009 SU387",
+       "cls": "MB>Outer",
+       "mag": "21.4",
+       "error": "1.031",
+       "sep": 844.7,
+       "rate_ra": -28.4467,
+       "rate_dec": 6.326,
+       "dist_sun": "3.12692969174"
+      },
+      {
+       "name": "839174 2014 PF88",
+       "cls": "MB>Outer",
+       "mag": "21.8",
+       "error": "1.412",
+       "sep": 849.6,
+       "rate_ra": -25.956,
+       "rate_dec": 7.914,
+       "dist_sun": "3.39008622958"
+      }
+     ],
+     "head": [
+      "# Flag: 1",
+      "# Ticket: 188551111203157508",
+      "# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) "
+     ]
+    },
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       24.94478,
+       -3.72488,
+       1.393963,
+       0.731102
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        1.3935,
+        0.732
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       15.70516,
+       1.59401,
+       77.74546,
+       18.90712
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 0.4,
+       "rate": [
+        77.7378,
+        18.933
+       ]
+      }
+     }
+    }
+   },
+   "A19 2013-04-03": {
+    "utc": "2013-04-03T04:31:15.574Z",
+    "stn": "W84",
+    "ra": 164.4032585,
+    "dec": -2.3849619,
+    "our_mag": 22.56,
+    "our_band": "z",
+    "our_rate_east_north": [
+     -4.834,
+     1.277
+    ],
+    "our_place_miss": 0.079,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": null,
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       25.12253,
+       -3.44273,
+       1.440834,
+       0.709592
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        1.4404,
+        0.71
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       83.86765,
+       2.28269,
+       39.31337,
+       17.06575
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 0.2,
+       "rate": [
+        39.2899,
+        17.116
+       ]
+      }
+     }
+    }
+   },
+   "A19 2014-02-19": {
+    "utc": "2014-02-19T06:34:24.261Z",
+    "stn": "W84",
+    "ra": 164.2041548,
+    "dec": -4.6960514,
+    "our_mag": 22.44,
+    "our_band": "g",
+    "our_rate_east_north": [
+     -5.521,
+     0.85
+    ],
+    "our_place_miss": 0.413,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": {
+     "observer": "W84",
+     "n": 14,
+     "objects": [
+      {
+       "name": "705655 2009 HC19",
+       "cls": "MB>Outer",
+       "mag": "21.7",
+       "error": "0.049",
+       "sep": 250.6,
+       "rate_ra": -25.8279,
+       "rate_dec": 9.614,
+       "dist_sun": "3.37859895193"
+      },
+      {
+       "name": "- 2014 EG335",
+       "cls": "MB>Outer",
+       "mag": "23.4",
+       "error": "18212.550",
+       "sep": 314.1,
+       "rate_ra": -28.6087,
+       "rate_dec": 8.433,
+       "dist_sun": "2.94250788391"
+      },
+      {
+       "name": "- 2011 RV37",
+       "cls": "MB>Outer",
+       "mag": "21.6",
+       "error": "6.671",
+       "sep": 487.4,
+       "rate_ra": -26.9918,
+       "rate_dec": 13.161,
+       "dist_sun": "2.96078070222"
+      },
+      {
+       "name": "436142 2009 UD76",
+       "cls": "Trojan",
+       "mag": "21.4",
+       "error": "0.162",
+       "sep": 519.0,
+       "rate_ra": -16.9576,
+       "rate_dec": 6.979,
+       "dist_sun": "5.38975548446"
+      },
+      {
+       "name": "- 2024 RB150",
+       "cls": "MB>Middle",
+       "mag": "23.4",
+       "error": "11.122",
+       "sep": 530.8,
+       "rate_ra": -33.6526,
+       "rate_dec": 5.984,
+       "dist_sun": "2.99525084029"
+      },
+      {
+       "name": "- 2011 UG493",
+       "cls": "MB>Outer",
+       "mag": "23.9",
+       "error": "178.121",
+       "sep": 562.3,
+       "rate_ra": -25.1197,
+       "rate_dec": 9.123,
+       "dist_sun": "3.93518882008"
+      },
+      {
+       "name": "509499 2007 UT21",
+       "cls": "MB>Middle",
+       "mag": "21.4",
+       "error": "0.614",
+       "sep": 602.3,
+       "rate_ra": -28.524,
+       "rate_dec": 12.57,
+       "dist_sun": "2.82765532301"
+      },
+      {
+       "name": "- 2014 EK103",
+       "cls": "MB>Outer",
+       "mag": "21.9",
+       "error": "2.457",
+       "sep": 640.7,
+       "rate_ra": -26.3203,
+       "rate_dec": 9.721,
+       "dist_sun": "3.08540465806"
+      },
+      {
+       "name": "- 2014 EA180",
+       "cls": "MB>Outer",
+       "mag": "22.3",
+       "error": "2.662",
+       "sep": 647.3,
+       "rate_ra": -27.9813,
+       "rate_dec": 5.984,
+       "dist_sun": "3.24183674332"
+      },
+      {
+       "name": "- 2014 EX206",
+       "cls": "MB>Middle",
+       "mag": "22.1",
+       "error": "7.372",
+       "sep": 660.6,
+       "rate_ra": -35.2803,
+       "rate_dec": 0.674,
+       "dist_sun": "2.83835621832"
+      },
+      {
+       "name": "- 2014 EN338",
+       "cls": "MB>Outer",
+       "mag": "23.6",
+       "error": "7670900.000",
+       "sep": 701.5,
+       "rate_ra": -27.6181,
+       "rate_dec": 5.866,
+       "dist_sun": "3.31257797071"
+      },
+      {
+       "name": "- 2019 MN40",
+       "cls": "MB>Middle",
+       "mag": "22.3",
+       "error": "1.530",
+       "sep": 810.8,
+       "rate_ra": -33.711,
+       "rate_dec": 2.515,
+       "dist_sun": "2.54299578934"
+      },
+      {
+       "name": "243555 1991 VB8",
+       "cls": "MB>Outer",
+       "mag": "21.1",
+       "error": "0.269",
+       "sep": 819.2,
+       "rate_ra": -26.8439,
+       "rate_dec": 11.639,
+       "dist_sun": "3.31912187488"
+      },
+      {
+       "name": "655523 2015 MB129",
+       "cls": "MB>Inner",
+       "mag": "21.8",
+       "error": "0.376",
+       "sep": 887.3,
+       "rate_ra": -36.6981,
+       "rate_dec": 1.714,
+       "dist_sun": "2.86580998329"
+      }
+     ],
+     "head": [
+      "# Flag: 1",
+      "# Ticket: 188551146419005208",
+      "# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) "
+     ]
+    },
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       24.90707,
+       -3.39954,
+       0.847865,
+       0.705484
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        0.8474,
+        0.706
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       166.63733,
+       -7.15191,
+       -29.871,
+       25.24639
+      ],
+      "skybot": "NO ANSWER"
+     }
+    }
+   },
+   "A19 2014-03-04": {
+    "utc": "2014-03-04T03:43:38.122Z",
+    "stn": "W84",
+    "ra": 163.726123,
+    "dec": -4.6100523,
+    "our_mag": 23.34,
+    "our_band": "g",
+    "our_rate_east_north": [
+     -5.661,
+     1.135
+    ],
+    "our_place_miss": 0.055,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": {
+     "observer": "W84",
+     "n": 12,
+     "objects": [
+      {
+       "name": "- 2022 SM251",
+       "cls": "MB>Outer",
+       "mag": "22.4",
+       "error": "18.277",
+       "sep": 46.4,
+       "rate_ra": -30.7494,
+       "rate_dec": 8.658,
+       "dist_sun": "3.30384968688"
+      },
+      {
+       "name": "- 2011 PD24",
+       "cls": "MB>Middle",
+       "mag": "24.3",
+       "error": "2.974",
+       "sep": 184.3,
+       "rate_ra": -30.9986,
+       "rate_dec": 15.733,
+       "dist_sun": "3.39339540982"
+      },
+      {
+       "name": "- 2021 LU32",
+       "cls": "MB>Outer",
+       "mag": "22.1",
+       "error": "2.373",
+       "sep": 392.8,
+       "rate_ra": -26.9704,
+       "rate_dec": 20.685,
+       "dist_sun": "3.26251188031"
+      },
+      {
+       "name": "89034 2001 TZ106",
+       "cls": "MB>Inner",
+       "mag": "18.8",
+       "error": "0.037",
+       "sep": 422.0,
+       "rate_ra": -36.1141,
+       "rate_dec": 13.658,
+       "dist_sun": "2.65887695105"
+      },
+      {
+       "name": "756416 2019 JV12",
+       "cls": "MB>Middle",
+       "mag": "21.8",
+       "error": "0.293",
+       "sep": 437.8,
+       "rate_ra": -31.9525,
+       "rate_dec": 21.015,
+       "dist_sun": "2.70228348274"
+      },
+      {
+       "name": "646319 2008 CG63",
+       "cls": "MB>Outer",
+       "mag": "21.1",
+       "error": "0.135",
+       "sep": 504.0,
+       "rate_ra": -30.4485,
+       "rate_dec": 8.241,
+       "dist_sun": "3.01363854579"
+      },
+      {
+       "name": "- 2007 RC306",
+       "cls": "MB>Middle",
+       "mag": "23.1",
+       "error": "1.206",
+       "sep": 615.6,
+       "rate_ra": -31.4147,
+       "rate_dec": 13.864,
+       "dist_sun": "3.15912545898"
+      },
+      {
+       "name": "- 2014 EQ154",
+       "cls": "MB>Outer",
+       "mag": "21.5",
+       "error": "0.207",
+       "sep": 650.7,
+       "rate_ra": -26.8573,
+       "rate_dec": 20.056,
+       "dist_sun": "3.03101379467"
+      },
+      {
+       "name": "81298 2000 GW1",
+       "cls": "MB>Inner",
+       "mag": "18.5",
+       "error": "0.076",
+       "sep": 655.8,
+       "rate_ra": -34.6998,
+       "rate_dec": 32.737,
+       "dist_sun": "2.60034923273"
+      },
+      {
+       "name": "- 2014 EP154",
+       "cls": "MB>Inner",
+       "mag": "21.6",
+       "error": "2626350.000",
+       "sep": 755.1,
+       "rate_ra": -38.0571,
+       "rate_dec": 12.427,
+       "dist_sun": "2.20198821986"
+      },
+      {
+       "name": "828369 2004 BZ135",
+       "cls": "MB>Outer",
+       "mag": "20.7",
+       "error": "1.098",
+       "sep": 842.6,
+       "rate_ra": -37.4493,
+       "rate_dec": 1.193,
+       "dist_sun": "2.59148588694"
+      },
+      {
+       "name": "622189 2012 UO188",
+       "cls": "MB>Middle",
+       "mag": "21.7",
+       "error": "3.553",
+       "sep": 893.7,
+       "rate_ra": -32.0151,
+       "rate_dec": 17.864,
+       "dist_sun": "2.80492364125"
+      }
+     ],
+     "head": [
+      "# Flag: 1",
+      "# Ticket: 188551176739254802",
+      "# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) "
+     ]
+    },
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       24.98922,
+       -3.3371,
+       1.084406,
+       0.743878
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        1.0839,
+        0.745
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       163.90651,
+       -4.64027,
+       -34.6866,
+       32.74801
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 0.4,
+       "rate": [
+        -34.6998,
+        32.737
+       ]
+      }
+     }
+    }
+   },
+   "A19 2014-03-05": {
+    "utc": "2014-03-05T01:25:40.832Z",
+    "stn": "W84",
+    "ra": 163.692314,
+    "dec": -4.603163,
+    "our_mag": 23.48,
+    "our_band": "g",
+    "our_rate_east_north": [
+     -5.637,
+     1.148
+    ],
+    "our_place_miss": 0.092,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": {
+     "observer": "W84",
+     "n": 12,
+     "objects": [
+      {
+       "name": "- 2026 EW107",
+       "cls": "Trojan",
+       "mag": "23.3",
+       "error": "0.000",
+       "sep": 426.8,
+       "rate_ra": -19.1232,
+       "rate_dec": 7.727,
+       "dist_sun": "5.03900934287"
+      },
+      {
+       "name": "- 2011 PD24",
+       "cls": "MB>Middle",
+       "mag": "24.3",
+       "error": "2.974",
+       "sep": 440.5,
+       "rate_ra": -30.7547,
+       "rate_dec": 15.915,
+       "dist_sun": "3.39239008531"
+      },
+      {
+       "name": "- 2022 SM251",
+       "cls": "MB>Outer",
+       "mag": "22.4",
+       "error": "18.277",
+       "sep": 523.8,
+       "rate_ra": -30.4518,
+       "rate_dec": 8.82,
+       "dist_sun": "3.30447765458"
+      },
+      {
+       "name": "622189 2012 UO188",
+       "cls": "MB>Middle",
+       "mag": "21.7",
+       "error": "0.580",
+       "sep": 573.9,
+       "rate_ra": -31.6283,
+       "rate_dec": 18.066,
+       "dist_sun": "2.80586391132"
+      },
+      {
+       "name": "81298 2000 GW1",
+       "cls": "MB>Inner",
+       "mag": "18.5",
+       "error": "0.426",
+       "sep": 583.4,
+       "rate_ra": -34.3932,
+       "rate_dec": 33.087,
+       "dist_sun": "2.59831636968"
+      },
+      {
+       "name": "756416 2019 JV12",
+       "cls": "MB>Middle",
+       "mag": "21.8",
+       "error": "0.293",
+       "sep": 759.1,
+       "rate_ra": -31.6725,
+       "rate_dec": 21.311,
+       "dist_sun": "2.69965545519"
+      },
+      {
+       "name": "- 2025 DB21",
+       "cls": "MB>Outer",
+       "mag": "22.0",
+       "error": "405750.000",
+       "sep": 780.5,
+       "rate_ra": -28.6725,
+       "rate_dec": 13.281,
+       "dist_sun": "2.66098075036"
+      },
+      {
+       "name": "- 2007 AS35",
+       "cls": "MB>Outer",
+       "mag": "22.1",
+       "error": "0.426",
+       "sep": 787.8,
+       "rate_ra": -28.0595,
+       "rate_dec": 12.601,
+       "dist_sun": "3.21833237095"
+      },
+      {
+       "name": "828369 2004 BZ135",
+       "cls": "MB>Outer",
+       "mag": "20.7",
+       "error": "0.682",
+       "sep": 797.5,
+       "rate_ra": -37.0769,
+       "rate_dec": 1.422,
+       "dist_sun": "2.59087412558"
+      },
+      {
+       "name": "646319 2008 CG63",
+       "cls": "MB>Outer",
+       "mag": "21.1",
+       "error": "0.135",
+       "sep": 816.3,
+       "rate_ra": -30.1181,
+       "rate_dec": 8.424,
+       "dist_sun": "3.01391478854"
+      },
+      {
+       "name": "89034 2001 TZ106",
+       "cls": "MB>Inner",
+       "mag": "18.8",
+       "error": "0.037",
+       "sep": 829.7,
+       "rate_ra": -35.6955,
+       "rate_dec": 13.872,
+       "dist_sun": "2.65968250701"
+      },
+      {
+       "name": "568117 2003 SD78",
+       "cls": "MB>Middle",
+       "mag": "20.8",
+       "error": "2.354",
+       "sep": 891.4,
+       "rate_ra": -31.2082,
+       "rate_dec": 21.751,
+       "dist_sun": "2.86134370870"
+      }
+     ],
+     "head": [
+      "# Flag: 1",
+      "# Ticket: 188551197406061408",
+      "# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) "
+     ]
+    },
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       24.99574,
+       -3.33261,
+       1.088067,
+       0.745479
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.0,
+       "rate": [
+        1.0875,
+        0.746
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       163.70416,
+       -4.44152,
+       -34.3799,
+       33.09787
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 0.4,
+       "rate": [
+        -34.3932,
+        33.087
+       ]
+      }
+     }
+    }
+   },
+   "A19 2015-02-25": {
+    "utc": "2015-02-25T09:05:17.088Z",
+    "stn": "W84",
+    "ra": 162.1544978,
+    "dec": -6.7531789,
+    "our_mag": 22.41,
+    "our_band": "r",
+    "our_rate_east_north": [
+     -5.815,
+     0.984
+    ],
+    "our_place_miss": 0.072,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": {
+     "observer": "807",
+     "n": 10,
+     "objects": [
+      {
+       "name": "576417 2012 RB25",
+       "cls": "MB>Middle",
+       "mag": "21.3",
+       "error": "1.106",
+       "sep": 216.5,
+       "rate_ra": -33.7974,
+       "rate_dec": 5.007,
+       "dist_sun": "2.83810002480"
+      },
+      {
+       "name": "789542 2017 SW44",
+       "cls": "MB>Outer",
+       "mag": "21.8",
+       "error": "1.521",
+       "sep": 344.5,
+       "rate_ra": -27.9806,
+       "rate_dec": 14.112,
+       "dist_sun": "2.96135469924"
+      },
+      {
+       "name": "- 2012 TJ347",
+       "cls": "MB>Outer",
+       "mag": "22.0",
+       "error": "0.721",
+       "sep": 596.4,
+       "rate_ra": -28.6039,
+       "rate_dec": 7.521,
+       "dist_sun": "3.39747529889"
+      },
+      {
+       "name": "284095 2005 MG42",
+       "cls": "MB>Outer",
+       "mag": "21.3",
+       "error": "0.390",
+       "sep": 607.8,
+       "rate_ra": -26.8972,
+       "rate_dec": 11.268,
+       "dist_sun": "3.49869717117"
+      },
+      {
+       "name": "586349 2002 UK36",
+       "cls": "MB>Inner",
+       "mag": "21.0",
+       "error": "0.137",
+       "sep": 634.3,
+       "rate_ra": -33.9413,
+       "rate_dec": 18.697,
+       "dist_sun": "2.52419737971"
+      },
+      {
+       "name": "- 2022 QY262",
+       "cls": "MB>Middle",
+       "mag": "24.1",
+       "error": "847.235",
+       "sep": 670.2,
+       "rate_ra": -33.5049,
+       "rate_dec": 7.285,
+       "dist_sun": "3.33349455011"
+      },
+      {
+       "name": "575043 2011 FA118",
+       "cls": "MB>Middle",
+       "mag": "21.2",
+       "error": "0.807",
+       "sep": 671.1,
+       "rate_ra": -31.4447,
+       "rate_dec": 18.741,
+       "dist_sun": "2.49849269995"
+      },
+      {
+       "name": "93171 2000 SJ99",
+       "cls": "MB>Middle",
+       "mag": "19.8",
+       "error": "0.582",
+       "sep": 671.2,
+       "rate_ra": -30.3973,
+       "rate_dec": 19.171,
+       "dist_sun": "2.73358735615"
+      },
+      {
+       "name": "638967 2016 HC33",
+       "cls": "MB>Outer",
+       "mag": "21.8",
+       "error": "0.159",
+       "sep": 761.7,
+       "rate_ra": -26.3444,
+       "rate_dec": 12.596,
+       "dist_sun": "3.45180643147"
+      },
+      {
+       "name": "- 2012 UA176",
+       "cls": "MB>Outer",
+       "mag": "22.1",
+       "error": "0.940",
+       "sep": 894.7,
+       "rate_ra": -28.0067,
+       "rate_dec": 8.233,
+       "dist_sun": "3.49033721785"
+      }
+     ],
+     "head": [
+      "# Flag: 1",
+      "# Ticket: 188551209751006402",
+      "# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) "
+     ]
+    },
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       25.06608,
+       -3.11574,
+       0.964852,
+       0.721548
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        0.9643,
+        0.722
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       303.68434,
+       -4.09268,
+       98.36475,
+       21.7874
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 0.6,
+       "rate": [
+        98.3922,
+        21.669
+       ]
+      }
+     }
+    }
+   },
+   "A19 2015-03-10": {
+    "utc": "2015-03-10T04:26:46.642Z",
+    "stn": "W84",
+    "ra": 161.6571865,
+    "dec": -6.6567139,
+    "our_mag": 22.18,
+    "our_band": "i",
+    "our_rate_east_north": [
+     -5.822,
+     1.266
+    ],
+    "our_place_miss": 0.03,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": {
+     "observer": "W84",
+     "n": 5,
+     "objects": [
+      {
+       "name": "430693 2003 YN39",
+       "cls": "MB>Inner",
+       "mag": "19.2",
+       "error": "0.364",
+       "sep": 382.4,
+       "rate_ra": -39.0204,
+       "rate_dec": 4.598,
+       "dist_sun": "1.93639426566"
+      },
+      {
+       "name": "- 2017 RB105",
+       "cls": "MB>Outer",
+       "mag": "22.0",
+       "error": "0.772",
+       "sep": 488.5,
+       "rate_ra": -26.8943,
+       "rate_dec": 15.417,
+       "dist_sun": "3.34710392280"
+      },
+      {
+       "name": "723228 2006 SM45",
+       "cls": "MB>Outer",
+       "mag": "21.4",
+       "error": "0.240",
+       "sep": 551.1,
+       "rate_ra": -27.4087,
+       "rate_dec": 15.498,
+       "dist_sun": "3.18135346493"
+      },
+      {
+       "name": "532802 2013 WP104",
+       "cls": "MB>Outer",
+       "mag": "20.7",
+       "error": "0.087",
+       "sep": 557.3,
+       "rate_ra": -27.8014,
+       "rate_dec": 14.372,
+       "dist_sun": "3.06505807838"
+      },
+      {
+       "name": "429942 2012 TF313",
+       "cls": "MB>Outer",
+       "mag": "20.8",
+       "error": "0.117",
+       "sep": 701.0,
+       "rate_ra": -27.3612,
+       "rate_dec": 18.146,
+       "dist_sun": "3.30466997207"
+      }
+     ],
+     "head": [
+      "# Flag: 1",
+      "# Ticket: 188551221081347108",
+      "# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) "
+     ]
+    },
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       25.1565,
+       -3.05281,
+       1.178512,
+       0.746827
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        1.1779,
+        0.748
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       312.01742,
+       -2.11722,
+       97.04924,
+       24.48194
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 3.0,
+       "rate": [
+        96.3641,
+        24.395
+       ]
+      }
+     }
+    }
+   },
+   "A19 2019-06-06": {
+    "utc": "2019-06-06T23:08:52.307Z",
+    "stn": "W84",
+    "ra": 150.5845264,
+    "dec": -15.1981819,
+    "our_mag": 22.63,
+    "our_band": "g",
+    "our_rate_east_north": [
+     0.462,
+     0.988
+    ],
+    "our_place_miss": 0.067,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": null,
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       26.44134,
+       -1.69195,
+       1.032356,
+       0.224187
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        1.0322,
+        0.225
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       47.43417,
+       7.92879,
+       69.97754,
+       6.020587
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 0.2,
+       "rate": [
+        69.9698,
+        6.117
+       ]
+      }
+     }
+    }
+   },
+   "A19 2021-01-26": {
+    "utc": "2021-01-26T05:33:30.216Z",
+    "stn": "W84",
+    "ra": 149.0639032,
+    "dec": -22.1226647,
+    "our_mag": 21.74,
+    "our_band": "i",
+    "our_rate_east_north": [
+     -6.945,
+     -0.839
+    ],
+    "our_place_miss": 0.016,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": null,
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       25.68975,
+       -1.69361,
+       0.26723,
+       0.515142
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        0.2668,
+        0.515
+       ]
+      }
+     },
+     "81298": {
+      "horizons": [
+       165.78491,
+       -9.72839,
+       -14.4166,
+       8.65761
+      ],
+      "skybot": {
+       "name": "81298 2000 GW1",
+       "sep": 0.1,
+       "rate": [
+        -14.4248,
+        8.651
+       ]
+      }
+     }
+    }
+   },
+   "A32 2005-04-15": {
+    "utc": "2005-04-15T06:01:35.275Z",
+    "stn": "T14",
+    "ra": 134.8680974,
+    "dec": -3.8197281,
+    "our_mag": 23.12,
+    "our_band": "i",
+    "our_rate_east_north": [
+     -0.774,
+     1.583
+    ],
+    "our_place_miss": 0.016,
+    "jpl_all": null,
+    "jpl_tno_cen": null,
+    "jpl_comets": null,
+    "skybot": {
+     "observer": "T14",
+     "n": 1,
+     "objects": [
+      {
+       "name": "824339 2016 UQ248",
+       "cls": "MB>Middle",
+       "mag": "23.8",
+       "error": "1.968",
+       "sep": 327.8,
+       "rate_ra": 4.1586,
+       "rate_dec": 14.953,
+       "dist_sun": "3.49538685268"
+      }
+     ],
+     "head": [
+      "# Flag: 1",
+      "# Ticket: 188551265427080010",
+      "# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) | dRA(arcsec/h) | dDEC(arcsec/h) | Dg(ua) | Dh(ua) | Phase(deg) | SunElong(deg) | x(au) | y(au) | z(au) | vx(au/d) | vy(au/d) | vz(au/d) | Ref. Epoch(JD) "
+     ]
+    },
+    "controls": {
+     "136199 Eris": {
+      "horizons": [
+       24.24744,
+       -5.41951,
+       1.461552,
+       0.643367
+      ],
+      "skybot": {
+       "name": "136199 Eris",
+       "sep": 0.1,
+       "rate": [
+        1.4614,
+        0.644
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "jpl": {
+  "log": [
+   "A19 2013-04-03 jpl asteroids two-pass: ReadTimeout"
+  ],
+  "nights": {
+   "A19 2013-04-03": {
+    "utc": "2013-04-03T04:31:15.574Z",
+    "stn": "W84",
+    "ra": 164.4032585,
+    "dec": -2.3849619,
+    "our_mag": 22.56,
+    "our_band": "z",
+    "our_rate_east_north": [
+     -4.834,
+     1.277
+    ],
+    "our_place_miss": 0.079,
+    "jpl_all": null,
+    "jpl_tno_cen": {
+     "seconds": 23,
+     "observer": {
+      "fov_center": "10:57:36.78, -02 23'05.90\" (J2000)",
+      "location": "Cerro Tololo-DECam",
+      "obs_date": "2013-Apr-03 04:31:14 (2456385.688368 UT)",
+      "fov_offset": "00:08:00.00, +02 00'00.00\""
+     },
+     "n": 5,
+     "objects": [
+      {
+       "name": "721042 (2002 TT351)",
+       "ra": 164.108,
+       "dec": -2.9135555555555555,
+       "sep": 2179.1,
+       "rate_ra": -10.89,
+       "rate_dec": 5.434,
+       "mag": "22.4",
+       "row": {
+        "Object name": "721042 (2002 TT351)",
+        "Astrometric RA (hh:mm:ss)": "10:56:25.92",
+        "Astrometric Dec (dd mm'ss\")": "-02 54'48.8\"",
+        "Dist. from center RA (\")": "-1.E3",
+        "Dist. from center Dec (\")": "-2.E3",
+        "Dist. from center Norm (\")": "2179.",
+        "Visual magnitude (V)": "22.4",
+        "RA rate (\"/h)": "-1.089E+01",
+        "Dec rate (\"/h)": "5.434E+00"
+       }
+      },
+      {
+       "name": "(2026 GR25)",
+       "ra": 163.57929166666668,
+       "dec": -1.5724166666666666,
+       "sep": 4164.6,
+       "rate_ra": -3.001,
+       "rate_dec": 1.022,
+       "mag": "23.8",
+       "row": {
+        "Object name": "(2026 GR25)",
+        "Astrometric RA (hh:mm:ss)": "10:54:19.03",
+        "Astrometric Dec (dd mm'ss\")": "-01 34'20.7\"",
+        "Dist. from center RA (\")": "-3.E3",
+        "Dist. from center Dec (\")": "3.E3",
+        "Dist. from center Norm (\")": "4165.",
+        "Visual magnitude (V)": "23.8",
+        "RA rate (\"/h)": "-3.001E+00",
+        "Dec rate (\"/h)": "1.022E+00"
+       }
+      },
+      {
+       "name": "(2026 EF132)",
+       "ra": 165.736375,
+       "dec": -1.0115,
+       "sep": 6888.7,
+       "rate_ra": -2.503,
+       "rate_dec": 1.184,
+       "mag": "23.9",
+       "row": {
+        "Object name": "(2026 EF132)",
+        "Astrometric RA (hh:mm:ss)": "11:02:56.73",
+        "Astrometric Dec (dd mm'ss\")": "-01 00'41.4\"",
+        "Dist. from center RA (\")": "5.E3",
+        "Dist. from center Dec (\")": "5.E3",
+        "Dist. from center Norm (\")": "6889.",
+        "Visual magnitude (V)": "23.9",
+        "RA rate (\"/h)": "-2.503E+00",
+        "Dec rate (\"/h)": "1.184E+00"
+       }
+      },
+      {
+       "name": "(2026 EV126)",
+       "ra": 165.77024999999998,
+       "dec": -3.7746944444444446,
+       "sep": 7012.3,
+       "rate_ra": -2.283,
+       "rate_dec": 1.099,
+       "mag": "23.9",
+       "row": {
+        "Object name": "(2026 EV126)",
+        "Astrometric RA (hh:mm:ss)": "11:03:04.86",
+        "Astrometric Dec (dd mm'ss\")": "-03 46'28.9\"",
+        "Dist. from center RA (\")": "5.E3",
+        "Dist. from center Dec (\")": "-5.E3",
+        "Dist. from center Norm (\")": "7013.",
+        "Visual magnitude (V)": "23.9",
+        "RA rate (\"/h)": "-2.283E+00",
+        "Dec rate (\"/h)": "1.099E+00"
+       }
+      },
+      {
+       "name": "(2026 ER129)",
+       "ra": 163.66320833333333,
+       "dec": -0.4610277777777778,
+       "sep": 7420.1,
+       "rate_ra": -2.193,
+       "rate_dec": 0.943,
+       "mag": "23.6",
+       "row": {
+        "Object name": "(2026 ER129)",
+        "Astrometric RA (hh:mm:ss)": "10:54:39.17",
+        "Astrometric Dec (dd mm'ss\")": "-00 27'39.7\"",
+        "Dist. from center RA (\")": "-3.E3",
+        "Dist. from center Dec (\")": "7.E3",
+        "Dist. from center Norm (\")": "7421.",
+        "Visual magnitude (V)": "23.6",
+        "RA rate (\"/h)": "-2.193E+00",
+        "Dec rate (\"/h)": "9.430E-01"
+       }
+      }
+     ],
+     "warning": null,
+     "n_first": null
+    },
+    "jpl_comets": {
+     "seconds": 14,
+     "observer": {
+      "fov_offset": "00:12:00.00, +03 00'00.00\"",
+      "location": "Cerro Tololo-DECam",
+      "fov_center": "10:57:36.78, -02 23'05.90\" (J2000)",
+      "obs_date": "2013-Apr-03 04:31:14 (2456385.688368 UT)"
+     },
+     "n": 4,
+     "objects": [
+      {
+       "name": "C/2019 E3 (ATLAS)",
+       "ra": 164.55554166666667,
+       "dec": -2.6113055555555555,
+       "sep": 981.8,
+       "rate_ra": -6.331,
+       "rate_dec": 1.487,
+       "mag": "21.1N",
+       "row": {
+        "Object name": "C/2019 E3 (ATLAS)",
+        "Astrometric RA (hh:mm:ss)": "10:58:13.33",
+        "Astrometric Dec (dd mm'ss\")": "-02 36'40.7\"",
+        "Dist. from center RA (\")": "548.",
+        "Dist. from center Dec (\")": "-815.",
+        "Dist. from center Norm (\")": "981.8",
+        "Visual magnitude (V)": "21.1N",
+        "RA rate (\"/h)": "-6.331E+00",
+        "Dec rate (\"/h)": "1.487E+00"
+       }
+      },
+      {
+       "name": "C/2020 U4 (PANSTARRS)",
+       "ra": 163.73758333333333,
+       "dec": -4.066,
+       "sep": 6507.2,
+       "rate_ra": -7.255,
+       "rate_dec": 3.838,
+       "mag": "24.7N",
+       "row": {
+        "Object name": "C/2020 U4 (PANSTARRS)",
+        "Astrometric RA (hh:mm:ss)": "10:54:57.02",
+        "Astrometric Dec (dd mm'ss\")": "-04 03'57.6\"",
+        "Dist. from center RA (\")": "-2.E3",
+        "Dist. from center Dec (\")": "-6.E3",
+        "Dist. from center Norm (\")": "6507.",
+        "Visual magnitude (V)": "24.7N",
+        "RA rate (\"/h)": "-7.255E+00",
+        "Dec rate (\"/h)": "3.838E+00"
+       }
+      },
+      {
+       "name": "C/2021 N3 (PANSTARRS)",
+       "ra": 166.358,
+       "dec": -0.6457222222222222,
+       "sep": 9416.5,
+       "rate_ra": -6.574,
+       "rate_dec": 2.27,
+       "mag": "28.6T",
+       "row": {
+        "Object name": "C/2021 N3 (PANSTARRS)",
+        "Astrometric RA (hh:mm:ss)": "11:05:25.92",
+        "Astrometric Dec (dd mm'ss\")": "-00 38'44.6\"",
+        "Dist. from center RA (\")": "7.E3",
+        "Dist. from center Dec (\")": "6.E3",
+        "Dist. from center Norm (\")": "9417.",
+        "Visual magnitude (V)": "28.6T",
+        "RA rate (\"/h)": "-6.574E+00",
+        "Dec rate (\"/h)": "2.270E+00"
+       }
+      },
+      {
+       "name": "C/2018 B1 (Lemmon)",
+       "ra": 161.4851666666667,
+       "dec": -3.5860555555555558,
+       "sep": 11345.4,
+       "rate_ra": -11.98,
+       "rate_dec": 6.816,
+       "mag": "22.8T",
+       "row": {
+        "Object name": "C/2018 B1 (Lemmon)",
+        "Astrometric RA (hh:mm:ss)": "10:45:56.44",
+        "Astrometric Dec (dd mm'ss\")": "-03 35'09.8\"",
+        "Dist. from center RA (\")": "-1.E4",
+        "Dist. from center Dec (\")": "-4.E3",
+        "Dist. from center Norm (\")": "1.1E4",
+        "Visual magnitude (V)": "22.8T",
+        "RA rate (\"/h)": "-1.198E+01",
+        "Dec rate (\"/h)": "6.816E+00"
+       }
+      }
+     ],
+     "warning": null,
+     "n_first": null
+    },
+    "skybot": null
+   }
+  }
+ },
+ "all_mpc_orbits": {
+  "orbits": 1603986,
+  "dates": {
+   "A32 2005-04-15": {
+    "our_motion": [
+     -0.77,
+     1.58
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 1,
+    "nearest": [
+     {
+      "name": "(824339) 2016 UQ248",
+      "sep_arcsec": 334.9,
+      "motion": [
+       4.19,
+       14.95
+      ],
+      "a": 2.77,
+      "H": "17.94",
+      "U": "0",
+      "arc": "120   5 2006-2025"
+     },
+     {
+      "name": "2010 OM119",
+      "sep_arcsec": 1093.4,
+      "motion": [
+       10.5,
+       9.69
+      ],
+      "a": 2.65,
+      "H": "18.07",
+      "U": "3",
+      "arc": "20   3 2010-2024"
+     },
+     {
+      "name": "2019 YW52",
+      "sep_arcsec": 1121.9,
+      "motion": [
+       1.02,
+       6.73
+      ],
+      "a": 3.08,
+      "H": "17.81",
+      "U": "0",
+      "arc": "60   4 2013-2026"
+     }
+    ],
+    "without_place": 1602175,
+    "control_miss_arcsec": {
+     "81298": 51.5,
+     "136199": 0.3
+    }
+   },
+   "A24 2024-08-24": {
+    "our_motion": [
+     -6.83,
+     -2.16
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 5,
+    "nearest": [
+     {
+      "name": "(687065) 2011 KR1",
+      "sep_arcsec": 453.2,
+      "motion": [
+       -25.36,
+       -29.72
+      ],
+      "a": 2.59,
+      "H": "17.02",
+      "U": "0",
+      "arc": "189  13 2003-2025"
+     },
+     {
+      "name": "2021 CP22",
+      "sep_arcsec": 731.5,
+      "motion": [
+       -25.48,
+       -10.0
+      ],
+      "a": 3.17,
+      "H": "18.38",
+      "U": "1",
+      "arc": "45   3 2016-2025"
+     },
+     {
+      "name": "(77319) 2001 FJ87",
+      "sep_arcsec": 773.4,
+      "motion": [
+       -26.26,
+       -11.5
+      ],
+      "a": 3.07,
+      "H": "14.83",
+      "U": "0",
+      "arc": "1065  22 1998-2026"
+     }
+    ],
+    "without_place": 1599585,
+    "control_miss_arcsec": {
+     "81298": 0.8,
+     "136199": 0.4
+    }
+   },
+   "A5 2015-03-08": {
+    "our_motion": [
+     -1.34,
+     0.59
+    ],
+    "within_3arcmin": [
+     {
+      "name": "2024 RB200",
+      "sep_arcsec": 143.8,
+      "motion": [
+       -2.35,
+       4.88
+      ],
+      "a": 3.09,
+      "H": "19.32",
+      "U": "6",
+      "arc": "10   1   28 days"
+     }
+    ],
+    "within_15arcmin": 8,
+    "nearest": [
+     {
+      "name": "2024 RB200",
+      "sep_arcsec": 143.8,
+      "motion": [
+       -2.35,
+       4.88
+      ],
+      "a": 3.09,
+      "H": "19.32",
+      "U": "6",
+      "arc": "10   1   28 days"
+     },
+     {
+      "name": "(760125) 2008 RJ114",
+      "sep_arcsec": 340.7,
+      "motion": [
+       4.02,
+       13.34
+      ],
+      "a": 2.97,
+      "H": "17.14",
+      "U": "0",
+      "arc": "118  10 2000-2026"
+     },
+     {
+      "name": "(463056) 2011 HN60",
+      "sep_arcsec": 394.0,
+      "motion": [
+       -4.56,
+       12.03
+      ],
+      "a": 3.17,
+      "H": "16.43",
+      "U": "0",
+      "arc": "174  12 2006-2026"
+     }
+    ],
+    "without_place": 1598884,
+    "control_miss_arcsec": {
+     "81298": 22.6,
+     "136199": 0.4
+    }
+   },
+   "A19 2012-03-28": {
+    "our_motion": [
+     -4.94,
+     1.22
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 19,
+    "nearest": [
+     {
+      "name": "2017 QB141",
+      "sep_arcsec": 222.6,
+      "motion": [
+       -32.13,
+       10.38
+      ],
+      "a": 2.36,
+      "H": "19.30",
+      "U": "0",
+      "arc": "30   5 2010-2026"
+     },
+     {
+      "name": "2013 NR74",
+      "sep_arcsec": 273.5,
+      "motion": [
+       -31.71,
+       10.13
+      ],
+      "a": 2.59,
+      "H": "17.86",
+      "U": "0",
+      "arc": "56   6 2009-2026"
+     },
+     {
+      "name": "2017 BR45",
+      "sep_arcsec": 321.8,
+      "motion": [
+       -26.21,
+       7.47
+      ],
+      "a": 3.13,
+      "H": "17.53",
+      "U": "0",
+      "arc": "75   8 2009-2026"
+     }
+    ],
+    "without_place": 1594154,
+    "control_miss_arcsec": {
+     "81298": 24.1,
+     "136199": 0.3
+    }
+   },
+   "A19 2013-04-03": {
+    "our_motion": [
+     -4.83,
+     1.28
+    ],
+    "within_3arcmin": [
+     {
+      "name": "2015 PV270",
+      "sep_arcsec": 167.0,
+      "motion": [
+       -27.93,
+       4.62
+      ],
+      "a": 2.67,
+      "H": "18.76",
+      "U": "9",
+      "arc": "11   1    2 days"
+     }
+    ],
+    "within_15arcmin": 10,
+    "nearest": [
+     {
+      "name": "2015 PV270",
+      "sep_arcsec": 167.0,
+      "motion": [
+       -27.93,
+       4.62
+      ],
+      "a": 2.67,
+      "H": "18.76",
+      "U": "9",
+      "arc": "11   1    2 days"
+     },
+     {
+      "name": "2017 BG254",
+      "sep_arcsec": 225.7,
+      "motion": [
+       -25.75,
+       7.28
+      ],
+      "a": 2.67,
+      "H": "18.46",
+      "U": "0",
+      "arc": "41   6 2004-2026"
+     },
+     {
+      "name": "(892917) 2016 AG23",
+      "sep_arcsec": 277.6,
+      "motion": [
+       -26.63,
+       12.5
+      ],
+      "a": 2.26,
+      "H": "18.98",
+      "U": "0",
+      "arc": "66   5 2011-2026"
+     }
+    ],
+    "without_place": 1595754,
+    "control_miss_arcsec": {
+     "81298": 15.5,
+     "136199": 0.4
+    }
+   },
+   "A19 2014-02-19": {
+    "our_motion": [
+     -5.52,
+     0.85
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 14,
+    "nearest": [
+     {
+      "name": "(705655) 2009 HC19",
+      "sep_arcsec": 250.5,
+      "motion": [
+       -25.8,
+       9.63
+      ],
+      "a": 3.16,
+      "H": "16.58",
+      "U": "0",
+      "arc": "157  12 2009-2026"
+     },
+     {
+      "name": "2014 EG335",
+      "sep_arcsec": 308.4,
+      "motion": [
+       -28.58,
+       8.44
+      ],
+      "a": 2.9,
+      "H": "18.98",
+      "U": "6",
+      "arc": "8   1   23 days"
+     },
+     {
+      "name": "2011 RV37",
+      "sep_arcsec": 482.9,
+      "motion": [
+       -26.96,
+       13.17
+      ],
+      "a": 2.9,
+      "H": "17.17",
+      "U": "1",
+      "arc": "57   7 2005-2026"
+     }
+    ],
+    "without_place": 1596030,
+    "control_miss_arcsec": {
+     "81298": 23.8,
+     "136199": 0.4
+    }
+   },
+   "A19 2014-03-04": {
+    "our_motion": [
+     -5.66,
+     1.14
+    ],
+    "within_3arcmin": [
+     {
+      "name": "2022 SM251",
+      "sep_arcsec": 42.5,
+      "motion": [
+       -30.77,
+       8.67
+      ],
+      "a": 3.02,
+      "H": "17.78",
+      "U": "2",
+      "arc": "26   3 2016-2022"
+     },
+     {
+      "name": "2011 PD24",
+      "sep_arcsec": 162.5,
+      "motion": [
+       -31.02,
+       15.75
+      ],
+      "a": 2.64,
+      "H": "19.54",
+      "U": "1",
+      "arc": "36   3 2011-2024"
+     }
+    ],
+    "within_15arcmin": 14,
+    "nearest": [
+     {
+      "name": "2022 SM251",
+      "sep_arcsec": 42.5,
+      "motion": [
+       -30.77,
+       8.67
+      ],
+      "a": 3.02,
+      "H": "17.78",
+      "U": "2",
+      "arc": "26   3 2016-2022"
+     },
+     {
+      "name": "2011 PD24",
+      "sep_arcsec": 162.5,
+      "motion": [
+       -31.02,
+       15.75
+      ],
+      "a": 2.64,
+      "H": "19.54",
+      "U": "1",
+      "arc": "36   3 2011-2024"
+     },
+     {
+      "name": "2021 LU32",
+      "sep_arcsec": 394.2,
+      "motion": [
+       -27.0,
+       20.7
+      ],
+      "a": 3.06,
+      "H": "17.59",
+      "U": "0",
+      "arc": "32   4 2015-2021"
+     }
+    ],
+    "without_place": 1596338,
+    "control_miss_arcsec": {
+     "81298": 24.6,
+     "136199": 0.3
+    }
+   },
+   "A19 2014-03-05": {
+    "our_motion": [
+     -5.64,
+     1.15
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 12,
+    "nearest": [
+     {
+      "name": "2026 EW107",
+      "sep_arcsec": 427.2,
+      "motion": [
+       -19.17,
+       7.74
+      ],
+      "a": 5.11,
+      "H": "16.48",
+      "U": "8",
+      "arc": "20   1   11 days"
+     },
+     {
+      "name": "2011 PD24",
+      "sep_arcsec": 461.5,
+      "motion": [
+       -30.83,
+       15.92
+      ],
+      "a": 2.64,
+      "H": "19.54",
+      "U": "1",
+      "arc": "36   3 2011-2024"
+     },
+     {
+      "name": "2022 SM251",
+      "sep_arcsec": 533.5,
+      "motion": [
+       -30.53,
+       8.83
+      ],
+      "a": 3.02,
+      "H": "17.78",
+      "U": "2",
+      "arc": "26   3 2016-2022"
+     }
+    ],
+    "without_place": 1596318,
+    "control_miss_arcsec": {
+     "81298": 24.7,
+     "136199": 0.4
+    }
+   },
+   "A19 2015-02-25": {
+    "our_motion": [
+     -5.81,
+     0.98
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 13,
+    "nearest": [
+     {
+      "name": "(576417) 2012 RB25",
+      "sep_arcsec": 222.6,
+      "motion": [
+       -33.68,
+       5.03
+      ],
+      "a": 2.74,
+      "H": "17.00",
+      "U": "0",
+      "arc": "167  11 2010-2026"
+     },
+     {
+      "name": "2025 MW187",
+      "sep_arcsec": 232.6,
+      "motion": [
+       -31.99,
+       8.15
+      ],
+      "a": 2.65,
+      "H": "20.93",
+      "U": "5",
+      "arc": "22   1   38 days"
+     },
+     {
+      "name": "(789542) 2017 SW44",
+      "sep_arcsec": 342.6,
+      "motion": [
+       -27.87,
+       14.12
+      ],
+      "a": 2.97,
+      "H": "17.34",
+      "U": "0",
+      "arc": "81   9 2012-2026"
+     }
+    ],
+    "without_place": 1599096,
+    "control_miss_arcsec": {
+     "81298": 22.3,
+     "136199": 0.4
+    }
+   },
+   "A19 2015-03-10": {
+    "our_motion": [
+     -5.82,
+     1.27
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 5,
+    "nearest": [
+     {
+      "name": "(430693) 2003 YN39",
+      "sep_arcsec": 387.3,
+      "motion": [
+       -38.98,
+       4.63
+      ],
+      "a": 2.35,
+      "H": "17.36",
+      "U": "0",
+      "arc": "366  12 2003-2026"
+     },
+     {
+      "name": "(871447) 2017 RB105",
+      "sep_arcsec": 485.2,
+      "motion": [
+       -26.88,
+       15.43
+      ],
+      "a": 3.18,
+      "H": "17.26",
+      "U": "0",
+      "arc": "70   7 2010-2023"
+     },
+     {
+      "name": "(723228) 2006 SM45",
+      "sep_arcsec": 554.5,
+      "motion": [
+       -27.39,
+       15.52
+      ],
+      "a": 3.11,
+      "H": "16.84",
+      "U": "0",
+      "arc": "106  10 2006-2026"
+     }
+    ],
+    "without_place": 1599216,
+    "control_miss_arcsec": {
+     "81298": 22.7,
+     "136199": 0.4
+    }
+   },
+   "A19 2019-06-06": {
+    "our_motion": [
+     0.47,
+     0.99
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 0,
+    "nearest": [
+     {
+      "name": "(644942) 2007 BW60",
+      "sep_arcsec": 1036.0,
+      "motion": [
+       37.02,
+       -3.39
+      ],
+      "a": 3.22,
+      "H": "16.02",
+      "U": "0",
+      "arc": "96   8 2006-2025"
+     },
+     {
+      "name": "2013 UJ23",
+      "sep_arcsec": 1806.6,
+      "motion": [
+       41.61,
+       13.01
+      ],
+      "a": 2.62,
+      "H": "17.35",
+      "U": "0",
+      "arc": "61   7 2013-2026"
+     },
+     {
+      "name": "2021 PW149",
+      "sep_arcsec": 2014.5,
+      "motion": [
+       35.6,
+       -7.42
+      ],
+      "a": 2.58,
+      "H": "18.06",
+      "U": "0",
+      "arc": "69   7 2013-2026"
+     }
+    ],
+    "without_place": 1603394,
+    "control_miss_arcsec": {
+     "81298": 3.0,
+     "136199": 0.4
+    }
+   },
+   "A19 2021-01-26": {
+    "our_motion": [
+     -6.95,
+     -0.83
+    ],
+    "within_3arcmin": [],
+    "within_15arcmin": 0,
+    "nearest": [
+     {
+      "name": "2015 XO434",
+      "sep_arcsec": 1680.5,
+      "motion": [
+       -28.63,
+       -13.12
+      ],
+      "a": 2.8,
+      "H": "17.54",
+      "U": "0",
+      "arc": "52   4 2015-2025"
+     },
+     {
+      "name": "(410128) 2007 GG11",
+      "sep_arcsec": 1735.7,
+      "motion": [
+       -26.51,
+       22.82
+      ],
+      "a": 2.0,
+      "H": "17.85",
+      "U": "0",
+      "arc": "246  10 2007-2025"
+     },
+     {
+      "name": "2019 PO2",
+      "sep_arcsec": 1957.8,
+      "motion": [
+       -31.29,
+       -7.92
+      ],
+      "a": 2.59,
+      "H": "17.84",
+      "U": "0",
+      "arc": "243   3 2015-2023"
+     }
+    ],
+    "without_place": 1603485,
+    "control_miss_arcsec": {
+     "81298": 13.3,
+     "136199": 0.4
+    }
+   }
+  }
+ },
+ "distant_orbits_at_dates": {
+  "MPC orbit files (distant; other with short arc or U 6-9; comets)": {
+   "objects": 242627,
+   "dates": {
+    "A19 2012-03-28": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2025 OY214",
+       "sep_deg": 0.226,
+       "motion_east_north": [
+        -25.54,
+        7.79
+       ],
+       "cls": "other",
+       "arc": "16   1   40 days"
+      },
+      {
+       "name": "2019 UT176",
+       "sep_deg": 0.263,
+       "motion_east_north": [
+        -22.41,
+        18.99
+       ],
+       "cls": "other",
+       "arc": "11   1    9 days"
+      },
+      {
+       "name": "2023 OY34",
+       "sep_deg": 0.305,
+       "motion_east_north": [
+        -25.93,
+        17.09
+       ],
+       "cls": "other",
+       "arc": "45   1  105 days"
+      },
+      {
+       "name": "2022 SS",
+       "sep_deg": 0.349,
+       "motion_east_north": [
+        -63.37,
+        -7.47
+       ],
+       "cls": "other",
+       "arc": "15   1    2 days"
+      }
+     ],
+     "control_eris_arcsec": 0.35
+    },
+    "A19 2013-04-03": {
+     "without_a_place": 293,
+     "within_3arcmin": [
+      {
+       "name": "2015 PV270",
+       "sep_arcsec": 167.0,
+       "motion": [
+        -27.07,
+        4.6
+       ]
+      }
+     ],
+     "nearest": [
+      {
+       "name": "2015 PV270",
+       "sep_deg": 0.046,
+       "motion_east_north": [
+        -27.07,
+        4.6
+       ],
+       "cls": "other",
+       "arc": "11   1    2 days"
+      },
+      {
+       "name": "C/2019 E3 (ATLAS) (old)",
+       "sep_deg": 0.273,
+       "motion_east_north": [
+        -6.24,
+        1.49
+       ],
+       "cls": "comet",
+       "arc": "perihelion time"
+      },
+      {
+       "name": "C/2019 E3 (ATLAS)",
+       "sep_deg": 0.273,
+       "motion_east_north": [
+        -6.24,
+        1.49
+       ],
+       "cls": "comet",
+       "arc": "perihelion time"
+      },
+      {
+       "name": "2024 RL205",
+       "sep_deg": 0.295,
+       "motion_east_north": [
+        -23.56,
+        10.68
+       ],
+       "cls": "other",
+       "arc": "13   1   88 days"
+      }
+     ],
+     "control_eris_arcsec": 0.37
+    },
+    "A19 2014-02-19": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2014 EG335",
+       "sep_deg": 0.086,
+       "motion_east_north": [
+        -27.64,
+        8.41
+       ],
+       "cls": "other",
+       "arc": "8   1   23 days"
+      },
+      {
+       "name": "(436142) 2009 UD76",
+       "sep_deg": 0.144,
+       "motion_east_north": [
+        -16.52,
+        6.98
+       ],
+       "cls": "far",
+       "arc": "281  14 2008-2026"
+      },
+      {
+       "name": "2014 EN338",
+       "sep_deg": 0.196,
+       "motion_east_north": [
+        -26.75,
+        5.88
+       ],
+       "cls": "other",
+       "arc": "7   1    2 days"
+      },
+      {
+       "name": "2014 EP192",
+       "sep_deg": 0.254,
+       "motion_east_north": [
+        -39.83,
+        -1.52
+       ],
+       "cls": "other",
+       "arc": "10   1    2 days"
+      }
+     ],
+     "control_eris_arcsec": 0.36
+    },
+    "A19 2014-03-04": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2026 EW107",
+       "sep_deg": 0.193,
+       "motion_east_north": [
+        -18.82,
+        7.65
+       ],
+       "cls": "far",
+       "arc": "20   1   11 days"
+      },
+      {
+       "name": "2015 KL534",
+       "sep_deg": 0.196,
+       "motion_east_north": [
+        -28.48,
+        12.21
+       ],
+       "cls": "other",
+       "arc": "12   1    4 days"
+      },
+      {
+       "name": "2014 EP154",
+       "sep_deg": 0.215,
+       "motion_east_north": [
+        -36.5,
+        12.46
+       ],
+       "cls": "other",
+       "arc": "10   1    5 days"
+      },
+      {
+       "name": "2014 EK338",
+       "sep_deg": 0.272,
+       "motion_east_north": [
+        -26.74,
+        15.13
+       ],
+       "cls": "other",
+       "arc": "9   1    4 days"
+      }
+     ],
+     "control_eris_arcsec": 0.35
+    },
+    "A19 2014-03-05": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2026 EW107",
+       "sep_deg": 0.119,
+       "motion_east_north": [
+        -18.81,
+        7.76
+       ],
+       "cls": "far",
+       "arc": "20   1   11 days"
+      },
+      {
+       "name": "2025 DB21",
+       "sep_deg": 0.216,
+       "motion_east_north": [
+        -27.92,
+        13.37
+       ],
+       "cls": "other",
+       "arc": "6   1    2 days"
+      },
+      {
+       "name": "2014 EL261",
+       "sep_deg": 0.265,
+       "motion_east_north": [
+        -40.11,
+        4.44
+       ],
+       "cls": "other",
+       "arc": "10   1   10 days"
+      },
+      {
+       "name": "2014 EK338",
+       "sep_deg": 0.339,
+       "motion_east_north": [
+        -26.73,
+        15.34
+       ],
+       "cls": "other",
+       "arc": "9   1    4 days"
+      }
+     ],
+     "control_eris_arcsec": 0.36
+    },
+    "A19 2015-02-25": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2025 MW187",
+       "sep_deg": 0.065,
+       "motion_east_north": [
+        -31.66,
+        8.07
+       ],
+       "cls": "other",
+       "arc": "22   1   38 days"
+      },
+      {
+       "name": "2022 QY262",
+       "sep_deg": 0.193,
+       "motion_east_north": [
+        -33.05,
+        7.21
+       ],
+       "cls": "other",
+       "arc": "15   1   92 days"
+      },
+      {
+       "name": "2024 PO4",
+       "sep_deg": 0.2,
+       "motion_east_north": [
+        -42.3,
+        8.46
+       ],
+       "cls": "other",
+       "arc": "71   1  181 days"
+      },
+      {
+       "name": "2023 UR40",
+       "sep_deg": 0.283,
+       "motion_east_north": [
+        -27.33,
+        10.74
+       ],
+       "cls": "other",
+       "arc": "16   1   29 days"
+      }
+     ],
+     "control_eris_arcsec": 0.36
+    },
+    "A19 2015-03-10": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2026 EW69",
+       "sep_deg": 0.319,
+       "motion_east_north": [
+        -29.04,
+        10.35
+       ],
+       "cls": "other",
+       "arc": "27   1    6 days"
+      },
+      {
+       "name": "2026 RO183",
+       "sep_deg": 0.396,
+       "motion_east_north": [
+        -28.66,
+        19.81
+       ],
+       "cls": "other",
+       "arc": "33   1   90 days"
+      },
+      {
+       "name": "2026 RO183",
+       "sep_deg": 0.396,
+       "motion_east_north": [
+        -28.66,
+        19.81
+       ],
+       "cls": "other",
+       "arc": "33   1   90 days"
+      },
+      {
+       "name": "2026 BE18",
+       "sep_deg": 0.496,
+       "motion_east_north": [
+        -2.81,
+        1.22
+       ],
+       "cls": "far",
+       "arc": "17   1  116 days"
+      }
+     ],
+     "control_eris_arcsec": 0.35
+    },
+    "A19 2019-06-06": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2022 UE163",
+       "sep_deg": 0.836,
+       "motion_east_north": [
+        32.8,
+        5.9
+       ],
+       "cls": "other",
+       "arc": "12   1   40 days"
+      },
+      {
+       "name": "(857547) 2012 QQ14",
+       "sep_deg": 0.9,
+       "motion_east_north": [
+        17.46,
+        3.36
+       ],
+       "cls": "far",
+       "arc": "126   7 2010-2026"
+      },
+      {
+       "name": "2026 XY5",
+       "sep_deg": 0.902,
+       "motion_east_north": [
+        -16.3,
+        221.88
+       ],
+       "cls": "other",
+       "arc": "22   1    4 days"
+      },
+      {
+       "name": "(753243) 2015 XO265",
+       "sep_deg": 1.157,
+       "motion_east_north": [
+        18.55,
+        4.66
+       ],
+       "cls": "far",
+       "arc": "116  10 2003-2026"
+      }
+     ],
+     "control_eris_arcsec": 0.35
+    },
+    "A19 2021-01-26": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "C/2010 Y5 (SOHO) (old)",
+       "sep_deg": 0.068,
+       "motion_east_north": [
+        -0.11,
+        0.01
+       ],
+       "cls": "comet",
+       "arc": "perihelion time"
+      },
+      {
+       "name": "2023 RL171",
+       "sep_deg": 0.695,
+       "motion_east_north": [
+        -25.94,
+        -8.23
+       ],
+       "cls": "other",
+       "arc": "9   1   36 days"
+      },
+      {
+       "name": "2018 XY5",
+       "sep_deg": 0.718,
+       "motion_east_north": [
+        -67.02,
+        -13.06
+       ],
+       "cls": "other",
+       "arc": "20   1   17 days"
+      },
+      {
+       "name": "C/2004 K7 (SOHO) (old)",
+       "sep_deg": 1.02,
+       "motion_east_north": [
+        -0.33,
+        0.02
+       ],
+       "cls": "comet",
+       "arc": "perihelion time"
+      }
+     ],
+     "control_eris_arcsec": 0.35
+    },
+    "A32 2005-04-15": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2026 JU2",
+       "sep_deg": 0.686,
+       "motion_east_north": [
+        0.54,
+        31.55
+       ],
+       "cls": "other",
+       "arc": "52   1    1 days"
+      },
+      {
+       "name": "2020 XN16",
+       "sep_deg": 0.845,
+       "motion_east_north": [
+        27.56,
+        11.42
+       ],
+       "cls": "other",
+       "arc": "20   1   69 days"
+      },
+      {
+       "name": "2025 MW96",
+       "sep_deg": 0.869,
+       "motion_east_north": [
+        19.36,
+        -13.6
+       ],
+       "cls": "other",
+       "arc": "52   1   78 days"
+      },
+      {
+       "name": "(887035) 2023 RJ21",
+       "sep_deg": 0.939,
+       "motion_east_north": [
+        2.5,
+        9.05
+       ],
+       "cls": "far",
+       "arc": "67   7 2012-2025"
+      }
+     ],
+     "control_eris_arcsec": 0.32
+    },
+    "A5 2015-03-08": {
+     "without_a_place": 293,
+     "within_3arcmin": [
+      {
+       "name": "2024 RB200",
+       "sep_arcsec": 143.8,
+       "motion": [
+        -1.76,
+        4.95
+       ]
+      }
+     ],
+     "nearest": [
+      {
+       "name": "2024 RB200",
+       "sep_deg": 0.04,
+       "motion_east_north": [
+        -1.76,
+        4.95
+       ],
+       "cls": "other",
+       "arc": "10   1   28 days"
+      },
+      {
+       "name": "2024 WC84",
+       "sep_deg": 0.171,
+       "motion_east_north": [
+        2.47,
+        7.34
+       ],
+       "cls": "other",
+       "arc": "14   1   26 days"
+      },
+      {
+       "name": "2026 PJ6",
+       "sep_deg": 0.256,
+       "motion_east_north": [
+        -2.81,
+        15.73
+       ],
+       "cls": "other",
+       "arc": "46   1   35 days"
+      },
+      {
+       "name": "2019 TZ32",
+       "sep_deg": 0.43,
+       "motion_east_north": [
+        4.76,
+        2.2
+       ],
+       "cls": "other",
+       "arc": "15   1   32 days"
+      }
+     ],
+     "control_eris_arcsec": 0.35
+    },
+    "A24 2024-08-24": {
+     "without_a_place": 293,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "2019 SS246",
+       "sep_deg": 0.466,
+       "motion_east_north": [
+        -28.46,
+        -6.2
+       ],
+       "cls": "other",
+       "arc": "13   1    3 days"
+      },
+      {
+       "name": "(373820) 2002 WG29",
+       "sep_deg": 0.524,
+       "motion_east_north": [
+        -16.49,
+        -8.43
+       ],
+       "cls": "far",
+       "arc": "533  17 1996-2026"
+      },
+      {
+       "name": "2025 XJ10",
+       "sep_deg": 0.544,
+       "motion_east_north": [
+        -22.61,
+        -16.84
+       ],
+       "cls": "other",
+       "arc": "10   1   15 days"
+      },
+      {
+       "name": "2022 CC3",
+       "sep_deg": 0.551,
+       "motion_east_north": [
+        -109.61,
+        16.97
+       ],
+       "cls": "other",
+       "arc": "26   1   11 days"
+      }
+     ],
+     "control_eris_arcsec": 0.35
+    }
+   },
+   "orbits": {
+    "A19": {
+     "nearest": [
+      {
+       "name": "2025 DB51",
+       "score": 3.71,
+       "plane_deg": 7.6,
+       "a": 490.62,
+       "e": 0.9721,
+       "i": 104.73,
+       "node": 357.17,
+       "peri": 109.0,
+       "q": 13.66,
+       "arc": "38   3 2021-2025"
+      },
+      {
+       "name": "2012 RQ22",
+       "score": 3.86,
+       "plane_deg": 8.28,
+       "a": 73.18,
+       "e": 0.7905,
+       "i": 102.41,
+       "node": 343.91,
+       "peri": 272.5,
+       "q": 15.33,
+       "arc": "28   3 2012-2026"
+      },
+      {
+       "name": "C/2014 S1 (PANSTARRS) (old)",
+       "score": 6.92,
+       "plane_deg": 15.81,
+       "a": -44182.99,
+       "e": 1.0002,
+       "i": 123.79,
+       "node": 352.72,
+       "peri": 289.0,
+       "q": 8.17,
+       "arc": "perihelion time"
+      },
+      {
+       "name": "(668643) 2012 DR30",
+       "score": 6.99,
+       "plane_deg": 31.34,
+       "a": 979.91,
+       "e": 0.9852,
+       "i": 78.02,
+       "node": 341.37,
+       "peri": 195.2,
+       "q": 14.52,
+       "arc": "224  11 2000-2020"
+      },
+      {
+       "name": "C/2019 E3 (ATLAS) (old)",
+       "score": 7.02,
+       "plane_deg": 24.0,
+       "a": 8165.77,
+       "e": 0.9987,
+       "i": 84.33,
+       "node": 347.18,
+       "peri": 280.7,
+       "q": 10.31,
+       "arc": "perihelion time"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "2014 XU61",
+       "score": 9.4,
+       "plane_deg": 31.03,
+       "a": 53.91,
+       "e": 0.5727,
+       "i": 138.48,
+       "node": 342.0,
+       "peri": 310.6,
+       "q": 23.04,
+       "arc": "40   8 2014-2026"
+      },
+      {
+       "name": "2012 UW177",
+       "score": 17.96,
+       "plane_deg": 61.21,
+       "a": 30.3,
+       "e": 0.2636,
+       "i": 53.87,
+       "node": 20.0,
+       "peri": 35.1,
+       "q": 22.31,
+       "arc": "19   2 2012-2013"
+      },
+      {
+       "name": "2015 FR561",
+       "score": 14.46,
+       "plane_deg": 66.34,
+       "a": 46.07,
+       "e": 0.6475,
+       "i": 174.37,
+       "node": 2.11,
+       "peri": 321.0,
+       "q": 16.24,
+       "arc": "15   1   11 days"
+      }
+     ]
+    },
+    "A32": {
+     "nearest": [
+      {
+       "name": "2017 CG56",
+       "score": 2.17,
+       "plane_deg": 10.26,
+       "a": 47.42,
+       "e": 0.5973,
+       "i": 15.6,
+       "node": 283.43,
+       "peri": 257.7,
+       "q": 19.09,
+       "arc": "18   2 2016-2017"
+      },
+      {
+       "name": "(545293) 2011 FX62",
+       "score": 2.18,
+       "plane_deg": 9.4,
+       "a": 47.9,
+       "e": 0.5756,
+       "i": 18.3,
+       "node": 288.22,
+       "peri": 232.8,
+       "q": 20.33,
+       "arc": "152  16 2002-2026"
+      },
+      {
+       "name": "2017 CF56",
+       "score": 2.51,
+       "plane_deg": 10.3,
+       "a": 54.97,
+       "e": 0.5951,
+       "i": 14.5,
+       "node": 274.17,
+       "peri": 278.2,
+       "q": 22.26,
+       "arc": "16   2 2016-2017"
+      },
+      {
+       "name": "2025 MS351",
+       "score": 2.56,
+       "plane_deg": 11.73,
+       "a": 49.63,
+       "e": 0.6411,
+       "i": 25.13,
+       "node": 297.08,
+       "peri": 109.3,
+       "q": 17.81,
+       "arc": "18   1   18 days"
+      },
+      {
+       "name": "2026 NA6",
+       "score": 3.05,
+       "plane_deg": 5.46,
+       "a": 55.09,
+       "e": 0.5545,
+       "i": 22.79,
+       "node": 281.79,
+       "peri": 73.6,
+       "q": 24.55,
+       "arc": "6   1    7 days"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "2019 AM122",
+       "score": 7.27,
+       "plane_deg": 4.14,
+       "a": 23.66,
+       "e": 0.2741,
+       "i": 27.02,
+       "node": 276.81,
+       "peri": 76.4,
+       "q": 17.18,
+       "arc": "19   4 2011-2024"
+      },
+      {
+       "name": "2026 EL139",
+       "score": 5.6,
+       "plane_deg": 4.35,
+       "a": 27.03,
+       "e": 0.3595,
+       "i": 21.11,
+       "node": 262.47,
+       "peri": 341.5,
+       "q": 17.31,
+       "arc": "92   1   86 days"
+      },
+      {
+       "name": "2025 NB669",
+       "score": 5.95,
+       "plane_deg": 4.76,
+       "a": 263.42,
+       "e": 0.9148,
+       "i": 24.86,
+       "node": 280.36,
+       "peri": 306.3,
+       "q": 22.43,
+       "arc": "12   1   32 days"
+      }
+     ]
+    },
+    "A5": {
+     "nearest": [
+      {
+       "name": "2026 EN123",
+       "score": 1.17,
+       "plane_deg": 1.74,
+       "a": 41.68,
+       "e": 0.0439,
+       "i": 32.03,
+       "node": 269.47,
+       "peri": 158.6,
+       "q": 39.85,
+       "arc": "29   1   24 days"
+      },
+      {
+       "name": "2026 EZ176",
+       "score": 1.39,
+       "plane_deg": 3.9,
+       "a": 41.48,
+       "e": 0.0426,
+       "i": 26.98,
+       "node": 267.79,
+       "peri": 26.3,
+       "q": 39.71,
+       "arc": "11   1   90 days"
+      },
+      {
+       "name": "2026 EY140",
+       "score": 1.62,
+       "plane_deg": 7.37,
+       "a": 45.6,
+       "e": 0.0811,
+       "i": 29.28,
+       "node": 252.61,
+       "peri": 2.6,
+       "q": 41.9,
+       "arc": "19   1   97 days"
+      },
+      {
+       "name": "2026 GU22",
+       "score": 1.77,
+       "plane_deg": 6.89,
+       "a": 42.75,
+       "e": 0.0735,
+       "i": 28.07,
+       "node": 279.84,
+       "peri": 281.5,
+       "q": 39.6,
+       "arc": "25   1   98 days"
+      },
+      {
+       "name": "2023 DT6",
+       "score": 1.85,
+       "plane_deg": 4.28,
+       "a": 46.18,
+       "e": 0.1303,
+       "i": 28.24,
+       "node": 260.15,
+       "peri": 305.7,
+       "q": 40.16,
+       "arc": "14   1  114 days"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "2026 EN123",
+       "score": 1.17,
+       "plane_deg": 1.74,
+       "a": 41.68,
+       "e": 0.0439,
+       "i": 32.03,
+       "node": 269.47,
+       "peri": 158.6,
+       "q": 39.85,
+       "arc": "29   1   24 days"
+      },
+      {
+       "name": "2026 EO130",
+       "score": 2.3,
+       "plane_deg": 1.75,
+       "a": 40.81,
+       "e": 0.1227,
+       "i": 29.33,
+       "node": 265.31,
+       "peri": 195.9,
+       "q": 35.8,
+       "arc": "17   1   14 days"
+      },
+      {
+       "name": "2026 EZ176",
+       "score": 1.39,
+       "plane_deg": 3.9,
+       "a": 41.48,
+       "e": 0.0426,
+       "i": 26.98,
+       "node": 267.79,
+       "peri": 26.3,
+       "q": 39.71,
+       "arc": "11   1   90 days"
+      }
+     ]
+    },
+    "A24": {
+     "nearest": [
+      {
+       "name": "(499522) 2010 PL66",
+       "score": 1.98,
+       "plane_deg": 5.83,
+       "a": 21.26,
+       "e": 0.3841,
+       "i": 24.31,
+       "node": 8.54,
+       "peri": 96.2,
+       "q": 13.1,
+       "arc": "621  17 2010-2026"
+      },
+      {
+       "name": "(472651) 2015 DB216",
+       "score": 2.01,
+       "plane_deg": 7.68,
+       "a": 19.09,
+       "e": 0.3231,
+       "i": 37.76,
+       "node": 6.2,
+       "peri": 238.4,
+       "q": 12.92,
+       "arc": "292  18 2003-2026"
+      },
+      {
+       "name": "2014 UJ225",
+       "score": 2.28,
+       "plane_deg": 10.01,
+       "a": 23.42,
+       "e": 0.3836,
+       "i": 21.31,
+       "node": 18.92,
+       "peri": 82.3,
+       "q": 14.44,
+       "arc": "76   8 2012-2026"
+      },
+      {
+       "name": "(666802) 2010 UU110",
+       "score": 2.75,
+       "plane_deg": 4.99,
+       "a": 22.57,
+       "e": 0.2326,
+       "i": 26.76,
+       "node": 15.6,
+       "peri": 11.3,
+       "q": 17.32,
+       "arc": "124  12 2010-2025"
+      },
+      {
+       "name": "1999 JV127",
+       "score": 3.02,
+       "plane_deg": 5.13,
+       "a": 16.72,
+       "e": 0.3591,
+       "i": 25.51,
+       "node": 3.09,
+       "peri": 0.1,
+       "q": 10.72,
+       "arc": "44   1    8 days"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "(666802) 2010 UU110",
+       "score": 2.75,
+       "plane_deg": 4.99,
+       "a": 22.57,
+       "e": 0.2326,
+       "i": 26.76,
+       "node": 15.6,
+       "peri": 11.3,
+       "q": 17.32,
+       "arc": "124  12 2010-2025"
+      },
+      {
+       "name": "(499522) 2010 PL66",
+       "score": 1.98,
+       "plane_deg": 5.83,
+       "a": 21.26,
+       "e": 0.3841,
+       "i": 24.31,
+       "node": 8.54,
+       "peri": 96.2,
+       "q": 13.1,
+       "arc": "621  17 2010-2026"
+      },
+      {
+       "name": "2025 NY669",
+       "score": 3.86,
+       "plane_deg": 6.88,
+       "a": 30.97,
+       "e": 0.5105,
+       "i": 23.3,
+       "node": 6.21,
+       "peri": 136.2,
+       "q": 15.16,
+       "arc": "8   1   47 days"
+      }
+     ]
+    }
+   }
+  },
+  "JPL (a > 5 or q > 4.5 or e >= 1 or i > 90; all comets; TNO, CEN)": {
+   "objects": 31595,
+   "dates": {
+    "A19 2012-03-28": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "(2026 DF92)",
+       "sep_deg": 0.676,
+       "motion_east_north": [
+        -2.54,
+        1.25
+       ],
+       "cls": "au",
+       "arc": "59"
+      },
+      {
+       "name": "(2016 FU58)",
+       "sep_deg": 0.761,
+       "motion_east_north": [
+        -2.87,
+        1.06
+       ],
+       "cls": "au",
+       "arc": "4362"
+      },
+      {
+       "name": "(2026 DY92)",
+       "sep_deg": 0.784,
+       "motion_east_north": [
+        -2.59,
+        1.59
+       ],
+       "cls": "au",
+       "arc": "60"
+      },
+      {
+       "name": "523672 (2013 FJ28)",
+       "sep_deg": 0.878,
+       "motion_east_north": [
+        -3.48,
+        2.04
+       ],
+       "cls": "an",
+       "arc": "5083"
+      }
+     ],
+     "control_eris_arcsec": 50.06
+    },
+    "A19 2013-04-03": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "C/2019 E3 (ATLAS)",
+       "sep_deg": 0.27,
+       "motion_east_north": [
+        -6.24,
+        1.49
+       ],
+       "cls": "cu",
+       "arc": "5306"
+      },
+      {
+       "name": "721042 (2002 TT351)",
+       "sep_deg": 0.602,
+       "motion_east_north": [
+        -10.63,
+        5.42
+       ],
+       "cls": "an",
+       "arc": "8464"
+      },
+      {
+       "name": "614118 (2008 SP275)",
+       "sep_deg": 1.037,
+       "motion_east_north": [
+        -13.6,
+        7.93
+       ],
+       "cls": "an",
+       "arc": "8774"
+      },
+      {
+       "name": "228118 (2008 TZ111)",
+       "sep_deg": 1.121,
+       "motion_east_north": [
+        -13.53,
+        7.34
+       ],
+       "cls": "an",
+       "arc": "10747"
+      }
+     ],
+     "control_eris_arcsec": 49.93
+    },
+    "A19 2014-02-19": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "436142 (2009 UD76)",
+       "sep_deg": 0.139,
+       "motion_east_north": [
+        -16.52,
+        6.98
+       ],
+       "cls": "an",
+       "arc": "6342"
+      },
+      {
+       "name": "(2026 ER83)",
+       "sep_deg": 0.319,
+       "motion_east_north": [
+        -18.68,
+        4.64
+       ],
+       "cls": "au",
+       "arc": "2"
+      },
+      {
+       "name": "819106 (2014 EU66)",
+       "sep_deg": 0.473,
+       "motion_east_north": [
+        -16.73,
+        7.35
+       ],
+       "cls": "an",
+       "arc": "4779"
+      },
+      {
+       "name": "782541 (2014 EE180)",
+       "sep_deg": 0.481,
+       "motion_east_north": [
+        -16.39,
+        8.47
+       ],
+       "cls": "an",
+       "arc": "5571"
+      }
+     ],
+     "control_eris_arcsec": 50.08
+    },
+    "A19 2014-03-04": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "(2026 EW107)",
+       "sep_deg": 0.166,
+       "motion_east_north": [
+        -18.82,
+        7.65
+       ],
+       "cls": "au",
+       "arc": "11"
+      },
+      {
+       "name": "(2025 KH71)",
+       "sep_deg": 0.238,
+       "motion_east_north": [
+        -17.8,
+        8.78
+       ],
+       "cls": "au",
+       "arc": "6"
+      },
+      {
+       "name": "(2015 HO415)",
+       "sep_deg": 0.298,
+       "motion_east_north": [
+        -19.42,
+        6.26
+       ],
+       "cls": "au",
+       "arc": "3"
+      },
+      {
+       "name": "(2025 KQ67)",
+       "sep_deg": 0.361,
+       "motion_east_north": [
+        -20.47,
+        5.1
+       ],
+       "cls": "au",
+       "arc": "9"
+      }
+     ],
+     "control_eris_arcsec": 49.96
+    },
+    "A19 2014-03-05": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "(2026 EW107)",
+       "sep_deg": 0.098,
+       "motion_east_north": [
+        -18.81,
+        7.76
+       ],
+       "cls": "au",
+       "arc": "11"
+      },
+      {
+       "name": "(2015 HO415)",
+       "sep_deg": 0.278,
+       "motion_east_north": [
+        -19.41,
+        6.37
+       ],
+       "cls": "au",
+       "arc": "3"
+      },
+      {
+       "name": "(2025 KH71)",
+       "sep_deg": 0.324,
+       "motion_east_north": [
+        -17.79,
+        8.88
+       ],
+       "cls": "au",
+       "arc": "6"
+      },
+      {
+       "name": "780969 (2013 AH197)",
+       "sep_deg": 0.385,
+       "motion_east_north": [
+        -19.6,
+        6.32
+       ],
+       "cls": "an",
+       "arc": "5583"
+      }
+     ],
+     "control_eris_arcsec": 49.97
+    },
+    "A19 2015-02-25": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "(2026 BE18)",
+       "sep_deg": 0.288,
+       "motion_east_north": [
+        -2.84,
+        1.02
+       ],
+       "cls": "au",
+       "arc": "116"
+      },
+      {
+       "name": "C/2007 F5 (SOHO)",
+       "sep_deg": 0.785,
+       "motion_east_north": [
+        -1.14,
+        0.43
+       ],
+       "cls": "cu",
+       "arc": "1"
+      },
+      {
+       "name": "(2026 EO123)",
+       "sep_deg": 1.131,
+       "motion_east_north": [
+        -2.6,
+        0.97
+       ],
+       "cls": "au",
+       "arc": "39"
+      },
+      {
+       "name": "(2026 DD67)",
+       "sep_deg": 1.294,
+       "motion_east_north": [
+        -2.99,
+        1.18
+       ],
+       "cls": "au",
+       "arc": "66"
+      }
+     ],
+     "control_eris_arcsec": 49.91
+    },
+    "A19 2015-03-10": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "(2026 BE18)",
+       "sep_deg": 0.499,
+       "motion_east_north": [
+        -2.81,
+        1.22
+       ],
+       "cls": "au",
+       "arc": "116"
+      },
+      {
+       "name": "C/2007 F5 (SOHO)",
+       "sep_deg": 0.56,
+       "motion_east_north": [
+        -1.12,
+        0.49
+       ],
+       "cls": "cu",
+       "arc": "1"
+      },
+      {
+       "name": "(2026 EO123)",
+       "sep_deg": 0.991,
+       "motion_east_north": [
+        -2.57,
+        1.13
+       ],
+       "cls": "au",
+       "arc": "39"
+      },
+      {
+       "name": "535169 (2014 XX40)",
+       "sep_deg": 1.258,
+       "motion_east_north": [
+        -3.31,
+        1.75
+       ],
+       "cls": "an",
+       "arc": "4818"
+      }
+     ],
+     "control_eris_arcsec": 49.81
+    },
+    "A19 2019-06-06": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "857547 (2012 QQ14)",
+       "sep_deg": 0.924,
+       "motion_east_north": [
+        17.47,
+        3.35
+       ],
+       "cls": "an",
+       "arc": "5660"
+      },
+      {
+       "name": "753243 (2015 XO265)",
+       "sep_deg": 1.173,
+       "motion_east_north": [
+        18.56,
+        4.65
+       ],
+       "cls": "an",
+       "arc": "8000"
+      },
+      {
+       "name": "(2026 EK177)",
+       "sep_deg": 1.406,
+       "motion_east_north": [
+        1.61,
+        0.86
+       ],
+       "cls": "au",
+       "arc": "105"
+      },
+      {
+       "name": "(2026 BD18)",
+       "sep_deg": 1.419,
+       "motion_east_north": [
+        1.77,
+        1.24
+       ],
+       "cls": "au",
+       "arc": "104"
+      }
+     ],
+     "control_eris_arcsec": 49.22
+    },
+    "A19 2021-01-26": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "C/1989 R1 (Helin-Roman)",
+       "sep_deg": 1.001,
+       "motion_east_north": [
+        -2.51,
+        0.24
+       ],
+       "cls": "cu",
+       "arc": "54"
+      },
+      {
+       "name": "(2026 GJ21)",
+       "sep_deg": 1.065,
+       "motion_east_north": [
+        -3.0,
+        -0.13
+       ],
+       "cls": "au",
+       "arc": "24"
+      },
+      {
+       "name": "C/2012 J1 (Catalina)",
+       "sep_deg": 2.501,
+       "motion_east_north": [
+        -6.0,
+        0.14
+       ],
+       "cls": "cu",
+       "arc": "677"
+      },
+      {
+       "name": "C/2004 R2 (ASAS)",
+       "sep_deg": 2.703,
+       "motion_east_north": [
+        -0.4,
+        0.02
+       ],
+       "cls": "cu",
+       "arc": "18"
+      }
+     ],
+     "control_eris_arcsec": 49.45
+    },
+    "A32 2005-04-15": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "316179 (2010 EN65)",
+       "sep_deg": 0.948,
+       "motion_east_north": [
+        -0.42,
+        2.22
+       ],
+       "cls": "an",
+       "arc": "12216"
+      },
+      {
+       "name": "887035 (2023 RJ21)",
+       "sep_deg": 0.956,
+       "motion_east_north": [
+        2.53,
+        9.04
+       ],
+       "cls": "an",
+       "arc": "4796"
+      },
+      {
+       "name": "847060 (2021 JC28)",
+       "sep_deg": 0.989,
+       "motion_east_north": [
+        2.45,
+        9.32
+       ],
+       "cls": "an",
+       "arc": "4860"
+      },
+      {
+       "name": "774050 (2000 SE387)",
+       "sep_deg": 1.061,
+       "motion_east_north": [
+        3.49,
+        13.14
+       ],
+       "cls": "an",
+       "arc": "9203"
+      }
+     ],
+     "control_eris_arcsec": 50.9
+    },
+    "A5 2015-03-08": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "(2026 EW178)",
+       "sep_deg": 2.432,
+       "motion_east_north": [
+        -1.81,
+        1.16
+       ],
+       "cls": "au",
+       "arc": "77"
+      },
+      {
+       "name": "(2026 GD21)",
+       "sep_deg": 3.416,
+       "motion_east_north": [
+        -1.62,
+        1.0
+       ],
+       "cls": "au",
+       "arc": "7"
+      },
+      {
+       "name": "C/2002 X8 (SOHO)",
+       "sep_deg": 3.44,
+       "motion_east_north": [
+        -1.17,
+        0.67
+       ],
+       "cls": "cu",
+       "arc": "0"
+      },
+      {
+       "name": "(2017 DH177)",
+       "sep_deg": 3.531,
+       "motion_east_north": [
+        -4.79,
+        4.27
+       ],
+       "cls": "au",
+       "arc": "6236"
+      }
+     ],
+     "control_eris_arcsec": 49.82
+    },
+    "A24 2024-08-24": {
+     "without_a_place": 483,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "name": "373820 (2002 WG29)",
+       "sep_deg": 0.531,
+       "motion_east_north": [
+        -16.49,
+        -8.43
+       ],
+       "cls": "an",
+       "arc": "10894"
+      },
+      {
+       "name": "523726 (2014 MJ70)",
+       "sep_deg": 0.68,
+       "motion_east_north": [
+        -2.64,
+        -1.51
+       ],
+       "cls": "an",
+       "arc": "4053"
+      },
+      {
+       "name": "415265 (2012 RB5)",
+       "sep_deg": 0.753,
+       "motion_east_north": [
+        -18.64,
+        -4.91
+       ],
+       "cls": "an",
+       "arc": "8892"
+      },
+      {
+       "name": "17442 (1989 UO5)",
+       "sep_deg": 0.952,
+       "motion_east_north": [
+        -17.64,
+        -6.63
+       ],
+       "cls": "an",
+       "arc": "18819"
+      }
+     ],
+     "control_eris_arcsec": 49.23
+    }
+   },
+   "orbits": {
+    "A19": {
+     "nearest": [
+      {
+       "name": "(2025 DB51)",
+       "score": 3.71,
+       "plane_deg": 7.6,
+       "a": 489.75,
+       "e": 0.9721,
+       "i": 104.73,
+       "node": 357.17,
+       "peri": 109.0,
+       "q": 13.66,
+       "arc": "1419"
+      },
+      {
+       "name": "(2012 RQ22)",
+       "score": 3.86,
+       "plane_deg": 8.28,
+       "a": 73.19,
+       "e": 0.7905,
+       "i": 102.41,
+       "node": 343.91,
+       "peri": 272.6,
+       "q": 15.33,
+       "arc": ""
+      },
+      {
+       "name": "C/2014 S1 (PANSTARRS)",
+       "score": 6.94,
+       "plane_deg": 15.81,
+       "a": -10171.25,
+       "e": 1.0008,
+       "i": 123.8,
+       "node": 352.66,
+       "peri": 288.8,
+       "q": 8.14,
+       "arc": "607"
+      },
+      {
+       "name": "668643 (2012 DR30)",
+       "score": 6.99,
+       "plane_deg": 31.34,
+       "a": 980.74,
+       "e": 0.9852,
+       "i": 78.02,
+       "node": 341.37,
+       "peri": 195.2,
+       "q": 14.52,
+       "arc": "7249"
+      },
+      {
+       "name": "C/2019 E3 (ATLAS)",
+       "score": 7.04,
+       "plane_deg": 24.02,
+       "a": -11458.89,
+       "e": 1.0009,
+       "i": 84.3,
+       "node": 347.25,
+       "peri": 280.7,
+       "q": 10.31,
+       "arc": "5306"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "(2014 XU61)",
+       "score": 9.4,
+       "plane_deg": 31.03,
+       "a": 53.92,
+       "e": 0.5727,
+       "i": 138.48,
+       "node": 342.0,
+       "peri": 310.6,
+       "q": 23.04,
+       "arc": "4390"
+      },
+      {
+       "name": "(2012 UW177)",
+       "score": 17.95,
+       "plane_deg": 61.21,
+       "a": 30.3,
+       "e": 0.2637,
+       "i": 53.87,
+       "node": 20.0,
+       "peri": 35.1,
+       "q": 22.31,
+       "arc": "381"
+      },
+      {
+       "name": "(2015 FR561)",
+       "score": 14.45,
+       "plane_deg": 66.32,
+       "a": 46.06,
+       "e": 0.6493,
+       "i": 174.35,
+       "node": 2.11,
+       "peri": 321.1,
+       "q": 16.15,
+       "arc": "11"
+      }
+     ]
+    },
+    "A32": {
+     "nearest": [
+      {
+       "name": "(2017 CG56)",
+       "score": 2.17,
+       "plane_deg": 10.26,
+       "a": 47.45,
+       "e": 0.5977,
+       "i": 15.6,
+       "node": 283.43,
+       "peri": 257.8,
+       "q": 19.09,
+       "arc": "440"
+      },
+      {
+       "name": "545293 (2011 FX62)",
+       "score": 2.18,
+       "plane_deg": 9.41,
+       "a": 47.9,
+       "e": 0.5756,
+       "i": 18.3,
+       "node": 288.22,
+       "peri": 232.8,
+       "q": 20.33,
+       "arc": "7800"
+      },
+      {
+       "name": "(2017 CF56)",
+       "score": 2.48,
+       "plane_deg": 10.29,
+       "a": 55.3,
+       "e": 0.5982,
+       "i": 14.5,
+       "node": 274.16,
+       "peri": 278.5,
+       "q": 22.22,
+       "arc": "404"
+      },
+      {
+       "name": "(2025 MS351)",
+       "score": 2.56,
+       "plane_deg": 11.74,
+       "a": 49.78,
+       "e": 0.642,
+       "i": 25.14,
+       "node": 297.08,
+       "peri": 109.2,
+       "q": 17.82,
+       "arc": "4"
+      },
+      {
+       "name": "(2026 NA6)",
+       "score": 3.05,
+       "plane_deg": 5.46,
+       "a": 55.1,
+       "e": 0.5545,
+       "i": 22.79,
+       "node": 281.79,
+       "peri": 73.5,
+       "q": 24.55,
+       "arc": "7"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "(2019 AM122)",
+       "score": 7.27,
+       "plane_deg": 4.14,
+       "a": 23.67,
+       "e": 0.2741,
+       "i": 27.02,
+       "node": 276.81,
+       "peri": 76.4,
+       "q": 17.18,
+       "arc": "5051"
+      },
+      {
+       "name": "(2026 EL139)",
+       "score": 5.6,
+       "plane_deg": 4.35,
+       "a": 27.03,
+       "e": 0.3595,
+       "i": 21.11,
+       "node": 262.47,
+       "peri": 341.6,
+       "q": 17.31,
+       "arc": "86"
+      },
+      {
+       "name": "(2025 NB669)",
+       "score": 5.95,
+       "plane_deg": 4.76,
+       "a": 263.31,
+       "e": 0.9148,
+       "i": 24.86,
+       "node": 280.36,
+       "peri": 306.3,
+       "q": 22.43,
+       "arc": "32"
+      }
+     ]
+    },
+    "A5": {
+     "nearest": [
+      {
+       "name": "(2026 EN123)",
+       "score": 1.16,
+       "plane_deg": 1.73,
+       "a": 41.71,
+       "e": 0.0392,
+       "i": 32.03,
+       "node": 269.46,
+       "peri": 162.2,
+       "q": 40.08,
+       "arc": "24"
+      },
+      {
+       "name": "(2026 EZ176)",
+       "score": 1.39,
+       "plane_deg": 3.9,
+       "a": 41.48,
+       "e": 0.0426,
+       "i": 26.98,
+       "node": 267.79,
+       "peri": 26.3,
+       "q": 39.71,
+       "arc": "90"
+      },
+      {
+       "name": "(2014 WT625)",
+       "score": 1.5,
+       "plane_deg": 6.51,
+       "a": 48.24,
+       "e": 0.099,
+       "i": 27.14,
+       "node": 278.05,
+       "peri": 284.5,
+       "q": 43.46,
+       "arc": "4"
+      },
+      {
+       "name": "(2026 ED122)",
+       "score": 1.59,
+       "plane_deg": 7.8,
+       "a": 46.12,
+       "e": 0.0522,
+       "i": 26.54,
+       "node": 253.42,
+       "peri": 351.6,
+       "q": 43.71,
+       "arc": "26"
+      },
+      {
+       "name": "(2026 EY140)",
+       "score": 1.62,
+       "plane_deg": 7.37,
+       "a": 45.6,
+       "e": 0.0811,
+       "i": 29.28,
+       "node": 252.61,
+       "peri": 2.6,
+       "q": 41.9,
+       "arc": "97"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "(2026 EN123)",
+       "score": 1.16,
+       "plane_deg": 1.73,
+       "a": 41.71,
+       "e": 0.0392,
+       "i": 32.03,
+       "node": 269.46,
+       "peri": 162.2,
+       "q": 40.08,
+       "arc": "24"
+      },
+      {
+       "name": "(2026 EO130)",
+       "score": 2.3,
+       "plane_deg": 1.75,
+       "a": 40.81,
+       "e": 0.1227,
+       "i": 29.33,
+       "node": 265.31,
+       "peri": 195.9,
+       "q": 35.8,
+       "arc": "14"
+      },
+      {
+       "name": "(2026 EZ176)",
+       "score": 1.39,
+       "plane_deg": 3.9,
+       "a": 41.48,
+       "e": 0.0426,
+       "i": 26.98,
+       "node": 267.79,
+       "peri": 26.3,
+       "q": 39.71,
+       "arc": "90"
+      }
+     ]
+    },
+    "A24": {
+     "nearest": [
+      {
+       "name": "499522 (2010 PL66)",
+       "score": 1.98,
+       "plane_deg": 5.83,
+       "a": 21.26,
+       "e": 0.3841,
+       "i": 24.31,
+       "node": 8.54,
+       "peri": 96.2,
+       "q": 13.1,
+       "arc": "5687"
+      },
+      {
+       "name": "472651 (2015 DB216)",
+       "score": 2.01,
+       "plane_deg": 7.68,
+       "a": 19.09,
+       "e": 0.3231,
+       "i": 37.76,
+       "node": 6.2,
+       "peri": 238.4,
+       "q": 12.92,
+       "arc": "8133"
+      },
+      {
+       "name": "(2014 UJ225)",
+       "score": 2.28,
+       "plane_deg": 10.01,
+       "a": 23.42,
+       "e": 0.3836,
+       "i": 21.31,
+       "node": 18.92,
+       "peri": 82.3,
+       "q": 14.44,
+       "arc": "4851"
+      },
+      {
+       "name": "666802 (2010 UU110)",
+       "score": 2.75,
+       "plane_deg": 4.98,
+       "a": 22.57,
+       "e": 0.2326,
+       "i": 26.76,
+       "node": 15.6,
+       "peri": 11.3,
+       "q": 17.32,
+       "arc": "5235"
+      },
+      {
+       "name": "(1999 JV127)",
+       "score": 3.01,
+       "plane_deg": 5.12,
+       "a": 16.73,
+       "e": 0.359,
+       "i": 25.53,
+       "node": 3.09,
+       "peri": 0.1,
+       "q": 10.72,
+       "arc": "8"
+      }
+     ],
+     "nearest_plane_q_within_20pct": [
+      {
+       "name": "666802 (2010 UU110)",
+       "score": 2.75,
+       "plane_deg": 4.98,
+       "a": 22.57,
+       "e": 0.2326,
+       "i": 26.76,
+       "node": 15.6,
+       "peri": 11.3,
+       "q": 17.32,
+       "arc": "5235"
+      },
+      {
+       "name": "499522 (2010 PL66)",
+       "score": 1.98,
+       "plane_deg": 5.83,
+       "a": 21.26,
+       "e": 0.3841,
+       "i": 24.31,
+       "node": 8.54,
+       "peri": 96.2,
+       "q": 13.1,
+       "arc": "5687"
+      },
+      {
+       "name": "(2025 NY669)",
+       "score": 3.86,
+       "plane_deg": 6.88,
+       "a": 30.97,
+       "e": 0.5105,
+       "i": 23.3,
+       "node": 6.21,
+       "peri": 136.2,
+       "q": 15.16,
+       "arc": "47"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "tracklets_accepted": {
+  "A19": {
+   "within_3arcmin_all_years": [],
+   "nearest_all_years": [
+    {
+     "key": "94H0C8",
+     "stn": "699",
+     "jd": 2454207.69623,
+     "date": "2007-04-17T04:42",
+     "n": 4,
+     "span_h": 1.83,
+     "sep": 668.97,
+     "off": [
+      -109.6,
+      -659.94
+     ],
+     "S": 0.63,
+     "v": 3.86,
+     "dv": 74.07,
+     "mag": 19.9,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "94M02L",
+     "stn": "699",
+     "jd": 2454212.69557,
+     "date": "2007-04-22T04:41",
+     "n": 4,
+     "span_h": 1.31,
+     "sep": 744.73,
+     "off": [
+      674.82,
+      -315.02
+     ],
+     "S": 0.63,
+     "v": 3.63,
+     "dv": 21.41,
+     "mag": 19.4,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "VTD055",
+     "stn": "950",
+     "jd": 2455252.6426,
+     "date": "2010-02-25T03:25",
+     "n": 5,
+     "span_h": 0.16,
+     "sep": 854.33,
+     "off": [
+      -658.21,
+      544.64
+     ],
+     "S": 0.41,
+     "v": null,
+     "dv": null,
+     "mag": 20.6,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": null
+    }
+   ],
+   "S_arcsec": {
+    "1960": 4.94,
+    "1980": 3.24,
+    "1990": 2.31,
+    "2000": 1.35,
+    "2005": 0.87,
+    "2010": 0.44,
+    "2015": 0.17,
+    "2020": 0.08,
+    "2026": 0.92
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.34,
+    "of_these_motion_like_or_unknown": 0.04
+   },
+   "added_dates": {
+    "2013-04-03": {
+     "tracklets_in_15_days_whole_sky": 1339,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "UG3A088",
+       "stn": "703",
+       "jd": 2456385.71694,
+       "date": "2013-04-03T05:12",
+       "n": 4,
+       "span_h": 0.36,
+       "sep": 3679.3,
+       "off": [
+        -3503.23,
+        -1124.56
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 19.5,
+       "station_known": true
+      },
+      {
+       "key": "UG3A089",
+       "stn": "703",
+       "jd": 2456385.71694,
+       "date": "2013-04-03T05:12",
+       "n": 4,
+       "span_h": 0.36,
+       "sep": 3899.82,
+       "off": [
+        -3895.1,
+        191.75
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 20.7,
+       "station_known": true
+      },
+      {
+       "key": "UG871F6",
+       "stn": "G96",
+       "jd": 2456386.71914,
+       "date": "2013-04-04T05:15",
+       "n": 4,
+       "span_h": 0.29,
+       "sep": 4058.6,
+       "off": [
+        4009.31,
+        -630.6
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 20.9,
+       "station_known": true
+      }
+     ]
+    },
+    "2014-03-05": {
+     "tracklets_in_15_days_whole_sky": 3426,
+     "within_1deg": 4,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "VE22678",
+       "stn": "703",
+       "jd": 2456722.80256,
+       "date": "2014-03-06T07:15",
+       "n": 3,
+       "span_h": 0.22,
+       "sep": 3047.35,
+       "off": [
+        -2618.15,
+        -1559.36
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 19.4,
+       "station_known": true
+      },
+      {
+       "key": "P10anXg",
+       "stn": "F51",
+       "jd": 2456716.96794,
+       "date": "2014-02-28T11:13",
+       "n": 4,
+       "span_h": 0.87,
+       "sep": 3075.02,
+       "off": [
+        750.04,
+        -2982.14
+       ],
+       "S": 0.0,
+       "v": 5.76,
+       "dv": 30.87,
+       "mag": 21.8,
+       "station_known": true
+      },
+      {
+       "key": "P10anQu",
+       "stn": "F51",
+       "jd": 2456716.97398,
+       "date": "2014-02-28T11:22",
+       "n": 3,
+       "span_h": 0.58,
+       "sep": 3086.9,
+       "off": [
+        3033.22,
+        -573.19
+       ],
+       "S": 0.0,
+       "v": 5.76,
+       "dv": 24.62,
+       "mag": 21.8,
+       "station_known": true
+      }
+     ]
+    },
+    "2015-03-10": {
+     "tracklets_in_15_days_whole_sky": 1308,
+     "within_1deg": 1,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "WF0ACA5",
+       "stn": "703",
+       "jd": 2457097.75446,
+       "date": "2015-03-16T06:06",
+       "n": 2,
+       "span_h": 0.52,
+       "sep": 2645.57,
+       "off": [
+        2552.8,
+        694.45
+       ],
+       "S": 0.0,
+       "v": 5.87,
+       "dv": 26.51,
+       "mag": 20.3,
+       "station_known": true
+      },
+      {
+       "key": "WF0AB31",
+       "stn": "703",
+       "jd": 2457097.75277,
+       "date": "2015-03-16T06:03",
+       "n": 3,
+       "span_h": 0.52,
+       "sep": 11859.24,
+       "off": [
+        11384.24,
+        -3322.78
+       ],
+       "S": 0.0,
+       "v": 5.87,
+       "dv": 36.54,
+       "mag": 20.3,
+       "station_known": true
+      },
+      {
+       "key": "TVPS8XZ",
+       "stn": "F51",
+       "jd": 2457095.88752,
+       "date": "2015-03-14T09:18",
+       "n": 4,
+       "span_h": 0.87,
+       "sep": 21473.06,
+       "off": [
+        3746.3,
+        21143.74
+       ],
+       "S": 0.0,
+       "v": 5.91,
+       "dv": 46.62,
+       "mag": 21.2,
+       "station_known": true
+      }
+     ]
+    },
+    "2019-06-06": {
+     "tracklets_in_15_days_whole_sky": 5616,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "C0AYZ01",
+       "stn": "703",
+       "jd": 2458639.66037,
+       "date": "2019-06-05T03:50",
+       "n": 2,
+       "span_h": 0.43,
+       "sep": 50785.2,
+       "off": [
+        30132.84,
+        40879.68
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 18.5,
+       "station_known": true
+      },
+      {
+       "key": "H503847",
+       "stn": "T09",
+       "jd": 2458634.79597,
+       "date": "2019-05-31T07:06",
+       "n": 3,
+       "span_h": 1.74,
+       "sep": 61881.3,
+       "off": [
+        16691.49,
+        59587.66
+       ],
+       "S": 0.0,
+       "v": 1.28,
+       "dv": 35.66,
+       "mag": 23.9,
+       "station_known": true
+      },
+      {
+       "key": "H264055",
+       "stn": "T09",
+       "jd": 2458634.79249,
+       "date": "2019-05-31T07:01",
+       "n": 4,
+       "span_h": 1.74,
+       "sep": 63052.7,
+       "off": [
+        16658.24,
+        60812.38
+       ],
+       "S": 0.0,
+       "v": 1.28,
+       "dv": 33.07,
+       "mag": 23.8,
+       "station_known": true
+      }
+     ]
+    },
+    "2021-01-26": {
+     "tracklets_in_15_days_whole_sky": 125,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "S513687",
+       "stn": "Y00",
+       "jd": 2459242.70509,
+       "date": "2021-01-28T04:55",
+       "n": 3,
+       "span_h": 0.06,
+       "sep": 50116.42,
+       "off": [
+        48733.15,
+        -11693.41
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 14.6,
+       "station_known": true
+      },
+      {
+       "key": "P11cmq2",
+       "stn": "F51",
+       "jd": 2459235.99771,
+       "date": "2021-01-21T11:56",
+       "n": 3,
+       "span_h": 0.85,
+       "sep": 61011.58,
+       "off": [
+        -8249.72,
+        60451.26
+       ],
+       "S": 0.0,
+       "v": 6.83,
+       "dv": 16.65,
+       "mag": 21.6,
+       "station_known": true
+      },
+      {
+       "key": "11R1901",
+       "stn": "W95",
+       "jd": 2459242.81309,
+       "date": "2021-01-28T07:30",
+       "n": 4,
+       "span_h": 0.45,
+       "sep": 65539.18,
+       "off": [
+        30263.43,
+        -58133.54
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 18.3,
+       "station_known": true
+      }
+     ]
+    }
+   },
+   "planted": {
+    "planted": 44,
+    "found": 44
+   }
+  },
+  "A32": {
+   "within_3arcmin_all_years": [],
+   "nearest_all_years": [
+    {
+     "key": "PWC6UA6",
+     "stn": "644",
+     "jd": 2454104.86086,
+     "date": "2007-01-04T08:39",
+     "n": 3,
+     "span_h": 1.0,
+     "sep": 849.5,
+     "off": [
+      -796.83,
+      294.48
+     ],
+     "S": 0.17,
+     "v": 3.37,
+     "dv": 20.73,
+     "mag": 19.8,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "Jy8i1Ih",
+     "stn": "W84",
+     "jd": 2460766.73392,
+     "date": "2025-04-01T05:36",
+     "n": 5,
+     "span_h": 0.21,
+     "sep": 948.65,
+     "off": [
+      155.14,
+      935.88
+     ],
+     "S": 0.09,
+     "v": null,
+     "dv": null,
+     "mag": 22.5,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P11ft3N",
+     "stn": "F51",
+     "jd": 2459320.886,
+     "date": "2021-04-16T09:15",
+     "n": 4,
+     "span_h": 0.87,
+     "sep": 1011.8,
+     "off": [
+      1011.79,
+      -0.71
+     ],
+     "S": 0.1,
+     "v": 5.51,
+     "dv": 24.21,
+     "mag": 21.6,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "S_arcsec": {
+    "1960": 3.74,
+    "1980": 1.86,
+    "1990": 0.98,
+    "2000": 0.22,
+    "2005": 0.12,
+    "2010": 0.23,
+    "2015": 0.19,
+    "2020": 0.05,
+    "2026": 0.16
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.14,
+    "of_these_motion_like_or_unknown": 0.04
+   },
+   "added_dates": {
+    "2005-04-15": {
+     "tracklets_in_15_days_whole_sky": 1098,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "749002",
+       "stn": "699",
+       "jd": 2453469.6697,
+       "date": "2005-04-09T04:04",
+       "n": 4,
+       "span_h": 1.46,
+       "sep": 14099.95,
+       "off": [
+        1771.5,
+        13988.22
+       ],
+       "S": 0.0,
+       "v": 2.07,
+       "dv": 16.9,
+       "mag": 0.0,
+       "station_known": true
+      },
+      {
+       "key": "749008",
+       "stn": "699",
+       "jd": 2453469.6697,
+       "date": "2005-04-09T04:04",
+       "n": 4,
+       "span_h": 1.46,
+       "sep": 15738.71,
+       "off": [
+        2897.43,
+        15469.71
+       ],
+       "S": 0.0,
+       "v": 2.07,
+       "dv": 17.77,
+       "mag": 0.0,
+       "station_known": true
+      },
+      {
+       "key": "74B006",
+       "stn": "699",
+       "jd": 2453471.6779,
+       "date": "2005-04-11T04:16",
+       "n": 4,
+       "span_h": 1.52,
+       "sep": 16871.93,
+       "off": [
+        12052.24,
+        -11807.01
+       ],
+       "S": 0.0,
+       "v": 1.96,
+       "dv": 19.59,
+       "mag": 19.6,
+       "station_known": true
+      }
+     ]
+    }
+   },
+   "planted": {
+    "planted": 25,
+    "found": 25
+   }
+  },
+  "A24": {
+   "within_3arcmin_all_years": [],
+   "nearest_all_years": [
+    {
+     "key": "P22pRdw",
+     "stn": "F52",
+     "jd": 2461293.94839,
+     "date": "2026-09-10T10:45",
+     "n": 3,
+     "span_h": 0.56,
+     "sep": 394.59,
+     "off": [
+      20.87,
+      394.04
+     ],
+     "S": 0.29,
+     "v": 7.77,
+     "dv": 27.71,
+     "mag": 22.0,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "P21HYaN",
+     "stn": "F52",
+     "jd": 2460175.9609,
+     "date": "2023-08-19T11:03",
+     "n": 3,
+     "span_h": 0.49,
+     "sep": 645.05,
+     "off": [
+      -591.59,
+      -257.13
+     ],
+     "S": 0.08,
+     "v": 7.08,
+     "dv": 21.16,
+     "mag": 21.8,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "P11ZiK3",
+     "stn": "F51",
+     "jd": 2460580.87419,
+     "date": "2024-09-27T08:58",
+     "n": 3,
+     "span_h": 0.5,
+     "sep": 701.2,
+     "off": [
+      321.6,
+      -623.11
+     ],
+     "S": 0.13,
+     "v": 7.13,
+     "dv": 18.88,
+     "mag": 21.4,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "S_arcsec": {
+    "1960": 33.5,
+    "1980": 11.55,
+    "1990": 6.16,
+    "2000": 2.55,
+    "2005": 1.31,
+    "2010": 0.45,
+    "2015": 0.07,
+    "2020": 0.07,
+    "2026": 0.15
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.44,
+    "of_these_motion_like_or_unknown": 0.03
+   },
+   "added_dates": {
+    "2024-08-24": {
+     "tracklets_in_15_days_whole_sky": 2190,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "P21XyMs",
+       "stn": "F52",
+       "jd": 2460549.98036,
+       "date": "2024-08-27T11:31",
+       "n": 4,
+       "span_h": 0.81,
+       "sep": 4441.86,
+       "off": [
+        3490.88,
+        2746.61
+       ],
+       "S": 0.0,
+       "v": 7.37,
+       "dv": 26.61,
+       "mag": 21.6,
+       "station_known": true
+      },
+      {
+       "key": "P21XyM5",
+       "stn": "F52",
+       "jd": 2460549.98223,
+       "date": "2024-08-27T11:34",
+       "n": 3,
+       "span_h": 0.81,
+       "sep": 5290.13,
+       "off": [
+        3668.24,
+        3811.75
+       ],
+       "S": 0.0,
+       "v": 7.37,
+       "dv": 29.39,
+       "mag": 22.0,
+       "station_known": true
+      },
+      {
+       "key": "P21XyLV",
+       "stn": "F52",
+       "jd": 2460549.98102,
+       "date": "2024-08-27T11:32",
+       "n": 4,
+       "span_h": 0.81,
+       "sep": 7897.82,
+       "off": [
+        5076.89,
+        -6049.85
+       ],
+       "S": 0.0,
+       "v": 7.37,
+       "dv": 22.22,
+       "mag": 21.5,
+       "station_known": true
+      }
+     ]
+    }
+   },
+   "planted": {
+    "planted": 25,
+    "found": 25
+   }
+  },
+  "A6": {
+   "within_3arcmin_all_years": [
+    {
+     "key": "C1M76NP",
+     "stn": "V00",
+     "jd": 2461028.97308,
+     "date": "2025-12-19T11:21",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.01,
+     "off": [
+      0.01,
+      0.01
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 22.1,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P21qG2J",
+     "stn": "F52",
+     "jd": 2459608.79273,
+     "date": "2022-01-29T07:01",
+     "n": 4,
+     "span_h": 0.87,
+     "sep": 125.83,
+     "off": [
+      -119.38,
+      -39.79
+     ],
+     "S": 0.0,
+     "v": 8.25,
+     "dv": 27.06,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "nearest_all_years": [
+    {
+     "key": "C1M76NP",
+     "stn": "V00",
+     "jd": 2461028.97308,
+     "date": "2025-12-19T11:21",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.01,
+     "off": [
+      0.01,
+      0.01
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 22.1,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P21qG2J",
+     "stn": "F52",
+     "jd": 2459608.79273,
+     "date": "2022-01-29T07:01",
+     "n": 4,
+     "span_h": 0.87,
+     "sep": 125.83,
+     "off": [
+      -119.38,
+      -39.79
+     ],
+     "S": 0.0,
+     "v": 8.25,
+     "dv": 27.06,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "C0QPVP5",
+     "stn": "V00",
+     "jd": 2460379.74094,
+     "date": "2024-03-10T05:46",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 380.31,
+     "off": [
+      -357.1,
+      130.85
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 21.7,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": null
+    }
+   ],
+   "S_arcsec": {
+    "1960": 0.0,
+    "1980": 0.0,
+    "1990": 0.0,
+    "2000": 0.0,
+    "2005": 0.0,
+    "2010": 0.0,
+    "2015": 0.0,
+    "2020": 0.0,
+    "2026": 0.0
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.56,
+    "of_these_motion_like_or_unknown": 0.15
+   }
+  },
+  "A7": {
+   "within_3arcmin_all_years": [
+    {
+     "key": "LA10352",
+     "stn": "G37",
+     "jd": 2461030.98576,
+     "date": "2025-12-21T11:39",
+     "n": 3,
+     "span_h": 1.67,
+     "sep": 0.58,
+     "off": [
+      -0.51,
+      0.27
+     ],
+     "S": 0.0,
+     "v": 6.56,
+     "dv": 0.01,
+     "mag": 21.4,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": true
+    },
+    {
+     "key": "C1M26YP",
+     "stn": "V00",
+     "jd": 2461057.81878,
+     "date": "2026-01-17T07:39",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.75,
+     "off": [
+      -0.69,
+      0.29
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    }
+   ],
+   "nearest_all_years": [
+    {
+     "key": "LA10352",
+     "stn": "G37",
+     "jd": 2461030.98576,
+     "date": "2025-12-21T11:39",
+     "n": 3,
+     "span_h": 1.67,
+     "sep": 0.58,
+     "off": [
+      -0.51,
+      0.27
+     ],
+     "S": 0.0,
+     "v": 6.56,
+     "dv": 0.01,
+     "mag": 21.4,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": true
+    },
+    {
+     "key": "C1M26YP",
+     "stn": "V00",
+     "jd": 2461057.81878,
+     "date": "2026-01-17T07:39",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.75,
+     "off": [
+      -0.69,
+      0.29
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P12tmxr",
+     "stn": "F51",
+     "jd": 2461380.12681,
+     "date": "2026-12-05T15:02",
+     "n": 3,
+     "span_h": 0.58,
+     "sep": 312.13,
+     "off": [
+      -299.62,
+      87.48
+     ],
+     "S": 0.0,
+     "v": 5.39,
+     "dv": 21.17,
+     "mag": 20.4,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "S_arcsec": {
+    "1960": 0.0,
+    "1980": 0.0,
+    "1990": 0.0,
+    "2000": 0.0,
+    "2005": 0.0,
+    "2010": 0.0,
+    "2015": 0.0,
+    "2020": 0.0,
+    "2026": 0.0
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.3,
+    "of_these_motion_like_or_unknown": 0.11
+   }
+  }
+ },
+ "tracklets_all_added": {
+  "A19": {
+   "within_3arcmin_all_years": [],
+   "nearest_all_years": [
+    {
+     "key": "94H0C8",
+     "stn": "699",
+     "jd": 2454207.69623,
+     "date": "2007-04-17T04:42",
+     "n": 4,
+     "span_h": 1.83,
+     "sep": 669.23,
+     "off": [
+      -109.79,
+      -660.17
+     ],
+     "S": 0.37,
+     "v": 3.86,
+     "dv": 74.07,
+     "mag": 19.9,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "94M02L",
+     "stn": "699",
+     "jd": 2454212.69557,
+     "date": "2007-04-22T04:41",
+     "n": 4,
+     "span_h": 1.31,
+     "sep": 744.66,
+     "off": [
+      674.63,
+      -315.25
+     ],
+     "S": 0.37,
+     "v": 3.63,
+     "dv": 21.41,
+     "mag": 19.4,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "VTD055",
+     "stn": "950",
+     "jd": 2455252.6426,
+     "date": "2010-02-25T03:25",
+     "n": 5,
+     "span_h": 0.16,
+     "sep": 854.34,
+     "off": [
+      -658.35,
+      544.5
+     ],
+     "S": 0.23,
+     "v": null,
+     "dv": null,
+     "mag": 20.6,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": null
+    }
+   ],
+   "S_arcsec": {
+    "1960": 3.96,
+    "1980": 2.48,
+    "1990": 1.7,
+    "2000": 0.92,
+    "2005": 0.56,
+    "2010": 0.26,
+    "2015": 0.12,
+    "2020": 0.08,
+    "2026": 0.81
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.34,
+    "of_these_motion_like_or_unknown": 0.04
+   },
+   "added_dates": {
+    "2012-03-28": {
+     "tracklets_in_15_days_whole_sky": 1447,
+     "within_1deg": 2,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "2012Fi",
+       "stn": "568",
+       "jd": 2456014.80955,
+       "date": "2012-03-28T07:25",
+       "n": 3,
+       "span_h": 0.19,
+       "sep": 2133.71,
+       "off": [
+        -1748.04,
+        -1223.55
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 21.7,
+       "station_known": true
+      },
+      {
+       "key": "2012Fh",
+       "stn": "568",
+       "jd": 2456014.80955,
+       "date": "2012-03-28T07:25",
+       "n": 3,
+       "span_h": 0.19,
+       "sep": 2526.41,
+       "off": [
+        -1739.37,
+        -1832.3
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 22.2,
+       "station_known": true
+      },
+      {
+       "key": "TF85859",
+       "stn": "G96",
+       "jd": 2456008.79088,
+       "date": "2012-03-22T06:58",
+       "n": 4,
+       "span_h": 0.12,
+       "sep": 7264.64,
+       "off": [
+        5857.39,
+        -4297.2
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 22.0,
+       "station_known": true
+      }
+     ]
+    },
+    "2013-04-03": {
+     "tracklets_in_15_days_whole_sky": 1339,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "UG3A088",
+       "stn": "703",
+       "jd": 2456385.71694,
+       "date": "2013-04-03T05:12",
+       "n": 4,
+       "span_h": 0.36,
+       "sep": 3679.38,
+       "off": [
+        -3503.29,
+        -1124.63
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 19.5,
+       "station_known": true
+      },
+      {
+       "key": "UG3A089",
+       "stn": "703",
+       "jd": 2456385.71694,
+       "date": "2013-04-03T05:12",
+       "n": 4,
+       "span_h": 0.36,
+       "sep": 3899.87,
+       "off": [
+        -3895.16,
+        191.67
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 20.7,
+       "station_known": true
+      },
+      {
+       "key": "UG871F6",
+       "stn": "G96",
+       "jd": 2456386.71914,
+       "date": "2013-04-04T05:15",
+       "n": 4,
+       "span_h": 0.29,
+       "sep": 4058.56,
+       "off": [
+        4009.25,
+        -630.68
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 20.9,
+       "station_known": true
+      }
+     ]
+    },
+    "2014-02-19": {
+     "tracklets_in_15_days_whole_sky": 873,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "DH28B07",
+       "stn": "H15",
+       "jd": 2456710.84762,
+       "date": "2014-02-22T08:20",
+       "n": 2,
+       "span_h": 0.46,
+       "sep": 7692.27,
+       "off": [
+        -610.75,
+        -7667.99
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 19.9,
+       "station_known": true
+      },
+      {
+       "key": "DH19B09",
+       "stn": "H15",
+       "jd": 2456710.97532,
+       "date": "2014-02-22T11:24",
+       "n": 3,
+       "span_h": 0.69,
+       "sep": 8696.32,
+       "off": [
+        -412.52,
+        8686.53
+       ],
+       "S": 0.0,
+       "v": 5.63,
+       "dv": 21.38,
+       "mag": 19.1,
+       "station_known": true
+      },
+      {
+       "key": "DH18B05",
+       "stn": "H15",
+       "jd": 2456710.83325,
+       "date": "2014-02-22T07:59",
+       "n": 3,
+       "span_h": 0.49,
+       "sep": 8839.9,
+       "off": [
+        -8404.32,
+        2740.65
+       ],
+       "S": 0.0,
+       "v": 5.66,
+       "dv": 47.16,
+       "mag": 19.5,
+       "station_known": true
+      }
+     ]
+    },
+    "2014-03-04": {
+     "tracklets_in_15_days_whole_sky": 3308,
+     "within_1deg": 4,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "VE22678",
+       "stn": "703",
+       "jd": 2456722.80256,
+       "date": "2014-03-06T07:15",
+       "n": 3,
+       "span_h": 0.22,
+       "sep": 3047.41,
+       "off": [
+        -2618.2,
+        -1559.42
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 19.4,
+       "station_known": true
+      },
+      {
+       "key": "P10anXg",
+       "stn": "F51",
+       "jd": 2456716.96794,
+       "date": "2014-02-28T11:13",
+       "n": 4,
+       "span_h": 0.87,
+       "sep": 3075.05,
+       "off": [
+        749.99,
+        -2982.19
+       ],
+       "S": 0.0,
+       "v": 5.76,
+       "dv": 30.87,
+       "mag": 21.8,
+       "station_known": true
+      },
+      {
+       "key": "P10anQu",
+       "stn": "F51",
+       "jd": 2456716.97398,
+       "date": "2014-02-28T11:22",
+       "n": 3,
+       "span_h": 0.58,
+       "sep": 3086.86,
+       "off": [
+        3033.17,
+        -573.24
+       ],
+       "S": 0.0,
+       "v": 5.76,
+       "dv": 24.62,
+       "mag": 21.8,
+       "station_known": true
+      }
+     ]
+    },
+    "2014-03-05": {
+     "tracklets_in_15_days_whole_sky": 3441,
+     "within_1deg": 4,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "VE22678",
+       "stn": "703",
+       "jd": 2456722.80256,
+       "date": "2014-03-06T07:15",
+       "n": 3,
+       "span_h": 0.22,
+       "sep": 3047.41,
+       "off": [
+        -2618.2,
+        -1559.42
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 19.4,
+       "station_known": true
+      },
+      {
+       "key": "P10anXg",
+       "stn": "F51",
+       "jd": 2456716.96794,
+       "date": "2014-02-28T11:13",
+       "n": 4,
+       "span_h": 0.87,
+       "sep": 3075.05,
+       "off": [
+        749.99,
+        -2982.19
+       ],
+       "S": 0.0,
+       "v": 5.76,
+       "dv": 30.87,
+       "mag": 21.8,
+       "station_known": true
+      },
+      {
+       "key": "P10anQu",
+       "stn": "F51",
+       "jd": 2456716.97398,
+       "date": "2014-02-28T11:22",
+       "n": 3,
+       "span_h": 0.58,
+       "sep": 3086.86,
+       "off": [
+        3033.17,
+        -573.24
+       ],
+       "S": 0.0,
+       "v": 5.76,
+       "dv": 24.62,
+       "mag": 21.8,
+       "station_known": true
+      }
+     ]
+    },
+    "2015-02-25": {
+     "tracklets_in_15_days_whole_sky": 2586,
+     "within_1deg": 3,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "P10jlH9",
+       "stn": "F51",
+       "jd": 2457073.95309,
+       "date": "2015-02-20T10:52",
+       "n": 3,
+       "span_h": 0.61,
+       "sep": 2402.52,
+       "off": [
+        -2259.92,
+        815.4
+       ],
+       "S": 0.0,
+       "v": 5.85,
+       "dv": 25.72,
+       "mag": 22.0,
+       "station_known": true
+      },
+      {
+       "key": "P10jlu2",
+       "stn": "F51",
+       "jd": 2457073.95309,
+       "date": "2015-02-20T10:52",
+       "n": 3,
+       "span_h": 0.61,
+       "sep": 2420.84,
+       "off": [
+        -1490.08,
+        1907.91
+       ],
+       "S": 0.0,
+       "v": 5.85,
+       "dv": 38.54,
+       "mag": 21.5,
+       "station_known": true
+      },
+      {
+       "key": "P10jlLx",
+       "stn": "F51",
+       "jd": 2457073.94667,
+       "date": "2015-02-20T10:43",
+       "n": 4,
+       "span_h": 0.92,
+       "sep": 2555.59,
+       "off": [
+        -1658.71,
+        -1944.15
+       ],
+       "S": 0.0,
+       "v": 5.85,
+       "dv": 28.79,
+       "mag": 21.6,
+       "station_known": true
+      }
+     ]
+    },
+    "2015-03-10": {
+     "tracklets_in_15_days_whole_sky": 1308,
+     "within_1deg": 1,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "WF0ACA5",
+       "stn": "703",
+       "jd": 2457097.75446,
+       "date": "2015-03-16T06:06",
+       "n": 2,
+       "span_h": 0.52,
+       "sep": 2645.54,
+       "off": [
+        2552.77,
+        694.41
+       ],
+       "S": 0.0,
+       "v": 5.87,
+       "dv": 26.51,
+       "mag": 20.3,
+       "station_known": true
+      },
+      {
+       "key": "WF0AB31",
+       "stn": "703",
+       "jd": 2457097.75277,
+       "date": "2015-03-16T06:03",
+       "n": 3,
+       "span_h": 0.52,
+       "sep": 11859.23,
+       "off": [
+        11384.21,
+        -3322.82
+       ],
+       "S": 0.0,
+       "v": 5.87,
+       "dv": 36.54,
+       "mag": 20.3,
+       "station_known": true
+      },
+      {
+       "key": "TVPS8XZ",
+       "stn": "F51",
+       "jd": 2457095.88752,
+       "date": "2015-03-14T09:18",
+       "n": 4,
+       "span_h": 0.87,
+       "sep": 21473.02,
+       "off": [
+        3746.27,
+        21143.7
+       ],
+       "S": 0.0,
+       "v": 5.91,
+       "dv": 46.62,
+       "mag": 21.2,
+       "station_known": true
+      }
+     ]
+    },
+    "2019-06-06": {
+     "tracklets_in_15_days_whole_sky": 5616,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "C0AYZ01",
+       "stn": "703",
+       "jd": 2458639.66037,
+       "date": "2019-06-05T03:50",
+       "n": 2,
+       "span_h": 0.43,
+       "sep": 50785.2,
+       "off": [
+        30132.86,
+        40879.67
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 18.5,
+       "station_known": true
+      },
+      {
+       "key": "H503847",
+       "stn": "T09",
+       "jd": 2458634.79597,
+       "date": "2019-05-31T07:06",
+       "n": 3,
+       "span_h": 1.74,
+       "sep": 61881.29,
+       "off": [
+        16691.51,
+        59587.65
+       ],
+       "S": 0.0,
+       "v": 1.28,
+       "dv": 35.66,
+       "mag": 23.9,
+       "station_known": true
+      },
+      {
+       "key": "H264055",
+       "stn": "T09",
+       "jd": 2458634.79249,
+       "date": "2019-05-31T07:01",
+       "n": 4,
+       "span_h": 1.74,
+       "sep": 63052.69,
+       "off": [
+        16658.26,
+        60812.37
+       ],
+       "S": 0.0,
+       "v": 1.28,
+       "dv": 33.07,
+       "mag": 23.8,
+       "station_known": true
+      }
+     ]
+    },
+    "2021-01-26": {
+     "tracklets_in_15_days_whole_sky": 125,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "S513687",
+       "stn": "Y00",
+       "jd": 2459242.70509,
+       "date": "2021-01-28T04:55",
+       "n": 3,
+       "span_h": 0.06,
+       "sep": 50116.41,
+       "off": [
+        48733.14,
+        -11693.42
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 14.6,
+       "station_known": true
+      },
+      {
+       "key": "P11cmq2",
+       "stn": "F51",
+       "jd": 2459235.99771,
+       "date": "2021-01-21T11:56",
+       "n": 3,
+       "span_h": 0.85,
+       "sep": 61011.58,
+       "off": [
+        -8249.73,
+        60451.26
+       ],
+       "S": 0.0,
+       "v": 6.83,
+       "dv": 16.65,
+       "mag": 21.6,
+       "station_known": true
+      },
+      {
+       "key": "11R1901",
+       "stn": "W95",
+       "jd": 2459242.81309,
+       "date": "2021-01-28T07:30",
+       "n": 4,
+       "span_h": 0.45,
+       "sep": 65539.18,
+       "off": [
+        30263.42,
+        -58133.55
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 18.3,
+       "station_known": true
+      }
+     ]
+    }
+   },
+   "planted": {
+    "planted": 65,
+    "found": 65
+   }
+  },
+  "A32": {
+   "within_3arcmin_all_years": [],
+   "nearest_all_years": [
+    {
+     "key": "PWC6UA6",
+     "stn": "644",
+     "jd": 2454104.86086,
+     "date": "2007-01-04T08:39",
+     "n": 3,
+     "span_h": 1.0,
+     "sep": 849.5,
+     "off": [
+      -796.83,
+      294.48
+     ],
+     "S": 0.17,
+     "v": 3.37,
+     "dv": 20.73,
+     "mag": 19.8,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "Jy8i1Ih",
+     "stn": "W84",
+     "jd": 2460766.73392,
+     "date": "2025-04-01T05:36",
+     "n": 5,
+     "span_h": 0.21,
+     "sep": 948.65,
+     "off": [
+      155.14,
+      935.88
+     ],
+     "S": 0.09,
+     "v": null,
+     "dv": null,
+     "mag": 22.5,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P11ft3N",
+     "stn": "F51",
+     "jd": 2459320.886,
+     "date": "2021-04-16T09:15",
+     "n": 4,
+     "span_h": 0.87,
+     "sep": 1011.8,
+     "off": [
+      1011.79,
+      -0.71
+     ],
+     "S": 0.1,
+     "v": 5.51,
+     "dv": 24.21,
+     "mag": 21.6,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "S_arcsec": {
+    "1960": 3.74,
+    "1980": 1.86,
+    "1990": 0.98,
+    "2000": 0.22,
+    "2005": 0.12,
+    "2010": 0.23,
+    "2015": 0.19,
+    "2020": 0.05,
+    "2026": 0.16
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.1,
+    "of_these_motion_like_or_unknown": 0.03
+   },
+   "added_dates": {
+    "2005-04-15": {
+     "tracklets_in_15_days_whole_sky": 1098,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "749002",
+       "stn": "699",
+       "jd": 2453469.6697,
+       "date": "2005-04-09T04:04",
+       "n": 4,
+       "span_h": 1.46,
+       "sep": 14099.95,
+       "off": [
+        1771.5,
+        13988.22
+       ],
+       "S": 0.0,
+       "v": 2.07,
+       "dv": 16.9,
+       "mag": 0.0,
+       "station_known": true
+      },
+      {
+       "key": "749008",
+       "stn": "699",
+       "jd": 2453469.6697,
+       "date": "2005-04-09T04:04",
+       "n": 4,
+       "span_h": 1.46,
+       "sep": 15738.71,
+       "off": [
+        2897.43,
+        15469.71
+       ],
+       "S": 0.0,
+       "v": 2.07,
+       "dv": 17.77,
+       "mag": 0.0,
+       "station_known": true
+      },
+      {
+       "key": "74B006",
+       "stn": "699",
+       "jd": 2453471.6779,
+       "date": "2005-04-11T04:16",
+       "n": 4,
+       "span_h": 1.52,
+       "sep": 16871.93,
+       "off": [
+        12052.24,
+        -11807.01
+       ],
+       "S": 0.0,
+       "v": 1.96,
+       "dv": 19.59,
+       "mag": 19.6,
+       "station_known": true
+      }
+     ]
+    }
+   },
+   "planted": {
+    "planted": 25,
+    "found": 25
+   }
+  },
+  "A5": {
+   "within_3arcmin_all_years": [],
+   "nearest_all_years": [
+    {
+     "key": "I012184",
+     "stn": "H15",
+     "jd": 2457040.58843,
+     "date": "2015-01-18T02:07",
+     "n": 3,
+     "span_h": 0.54,
+     "sep": 888.43,
+     "off": [
+      169.15,
+      -872.18
+     ],
+     "S": 0.09,
+     "v": 2.91,
+     "dv": 25.69,
+     "mag": 18.3,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "DT23B08",
+     "stn": "T12",
+     "jd": 2459961.99468,
+     "date": "2023-01-17T11:52",
+     "n": 4,
+     "span_h": 0.14,
+     "sep": 912.31,
+     "off": [
+      -911.01,
+      48.69
+     ],
+     "S": 0.09,
+     "v": null,
+     "dv": null,
+     "mag": 23.2,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P226Ai3",
+     "stn": "F52",
+     "jd": 2460723.76267,
+     "date": "2025-02-17T06:18",
+     "n": 3,
+     "span_h": 0.59,
+     "sep": 1021.21,
+     "off": [
+      927.44,
+      -427.48
+     ],
+     "S": 0.19,
+     "v": 2.59,
+     "dv": 29.59,
+     "mag": 22.3,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "S_arcsec": {
+    "1960": 14.77,
+    "1980": 6.65,
+    "1990": 3.7,
+    "2000": 1.57,
+    "2005": 0.83,
+    "2010": 0.33,
+    "2015": 0.12,
+    "2020": 0.08,
+    "2026": 0.26
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.1,
+    "of_these_motion_like_or_unknown": 0.04
+   },
+   "added_dates": {
+    "2015-03-08": {
+     "tracklets_in_15_days_whole_sky": 645,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "WEBBCFB",
+       "stn": "G96",
+       "jd": 2457090.66417,
+       "date": "2015-03-09T03:56",
+       "n": 4,
+       "span_h": 0.53,
+       "sep": 42741.84,
+       "off": [
+        793.35,
+        42734.47
+       ],
+       "S": 0.0,
+       "v": 1.42,
+       "dv": 8.45,
+       "mag": 21.5,
+       "station_known": true
+      },
+      {
+       "key": "WE05A31",
+       "stn": "703",
+       "jd": 2457090.74197,
+       "date": "2015-03-09T05:48",
+       "n": 2,
+       "span_h": 0.29,
+       "sep": 44309.58,
+       "off": [
+        39453.1,
+        20169.09
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 17.3,
+       "station_known": true
+      },
+      {
+       "key": "WEBBCA5",
+       "stn": "G96",
+       "jd": 2457090.65902,
+       "date": "2015-03-09T03:48",
+       "n": 3,
+       "span_h": 0.35,
+       "sep": 46140.85,
+       "off": [
+        12988.8,
+        44274.92
+       ],
+       "S": 0.0,
+       "v": null,
+       "dv": null,
+       "mag": 20.8,
+       "station_known": true
+      }
+     ]
+    }
+   },
+   "planted": {
+    "planted": 25,
+    "found": 25
+   }
+  },
+  "A24": {
+   "within_3arcmin_all_years": [],
+   "nearest_all_years": [
+    {
+     "key": "P22pRdw",
+     "stn": "F52",
+     "jd": 2461293.94839,
+     "date": "2026-09-10T10:45",
+     "n": 3,
+     "span_h": 0.56,
+     "sep": 394.59,
+     "off": [
+      20.87,
+      394.04
+     ],
+     "S": 0.29,
+     "v": 7.77,
+     "dv": 27.71,
+     "mag": 22.0,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "P21HYaN",
+     "stn": "F52",
+     "jd": 2460175.9609,
+     "date": "2023-08-19T11:03",
+     "n": 3,
+     "span_h": 0.49,
+     "sep": 645.05,
+     "off": [
+      -591.59,
+      -257.13
+     ],
+     "S": 0.08,
+     "v": 7.08,
+     "dv": 21.16,
+     "mag": 21.8,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "P11ZiK3",
+     "stn": "F51",
+     "jd": 2460580.87419,
+     "date": "2024-09-27T08:58",
+     "n": 3,
+     "span_h": 0.5,
+     "sep": 701.2,
+     "off": [
+      321.6,
+      -623.11
+     ],
+     "S": 0.13,
+     "v": 7.13,
+     "dv": 18.88,
+     "mag": 21.4,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "S_arcsec": {
+    "1960": 33.5,
+    "1980": 11.55,
+    "1990": 6.16,
+    "2000": 2.55,
+    "2005": 1.31,
+    "2010": 0.45,
+    "2015": 0.07,
+    "2020": 0.07,
+    "2026": 0.15
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.27,
+    "of_these_motion_like_or_unknown": 0.01
+   },
+   "added_dates": {
+    "2024-08-24": {
+     "tracklets_in_15_days_whole_sky": 2190,
+     "within_1deg": 0,
+     "within_3arcmin": [],
+     "nearest": [
+      {
+       "key": "P21XyMs",
+       "stn": "F52",
+       "jd": 2460549.98036,
+       "date": "2024-08-27T11:31",
+       "n": 4,
+       "span_h": 0.81,
+       "sep": 4441.86,
+       "off": [
+        3490.88,
+        2746.61
+       ],
+       "S": 0.0,
+       "v": 7.37,
+       "dv": 26.61,
+       "mag": 21.6,
+       "station_known": true
+      },
+      {
+       "key": "P21XyM5",
+       "stn": "F52",
+       "jd": 2460549.98223,
+       "date": "2024-08-27T11:34",
+       "n": 3,
+       "span_h": 0.81,
+       "sep": 5290.13,
+       "off": [
+        3668.24,
+        3811.75
+       ],
+       "S": 0.0,
+       "v": 7.37,
+       "dv": 29.39,
+       "mag": 22.0,
+       "station_known": true
+      },
+      {
+       "key": "P21XyLV",
+       "stn": "F52",
+       "jd": 2460549.98102,
+       "date": "2024-08-27T11:32",
+       "n": 4,
+       "span_h": 0.81,
+       "sep": 7897.82,
+       "off": [
+        5076.89,
+        -6049.85
+       ],
+       "S": 0.0,
+       "v": 7.37,
+       "dv": 22.22,
+       "mag": 21.5,
+       "station_known": true
+      }
+     ]
+    }
+   },
+   "planted": {
+    "planted": 25,
+    "found": 25
+   }
+  },
+  "A6": {
+   "within_3arcmin_all_years": [
+    {
+     "key": "C1M76NP",
+     "stn": "V00",
+     "jd": 2461028.97308,
+     "date": "2025-12-19T11:21",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.01,
+     "off": [
+      0.01,
+      0.01
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 22.1,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P21qG2J",
+     "stn": "F52",
+     "jd": 2459608.79273,
+     "date": "2022-01-29T07:01",
+     "n": 4,
+     "span_h": 0.87,
+     "sep": 125.83,
+     "off": [
+      -119.38,
+      -39.79
+     ],
+     "S": 0.0,
+     "v": 8.25,
+     "dv": 27.06,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "nearest_all_years": [
+    {
+     "key": "C1M76NP",
+     "stn": "V00",
+     "jd": 2461028.97308,
+     "date": "2025-12-19T11:21",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.01,
+     "off": [
+      0.01,
+      0.01
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 22.1,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P21qG2J",
+     "stn": "F52",
+     "jd": 2459608.79273,
+     "date": "2022-01-29T07:01",
+     "n": 4,
+     "span_h": 0.87,
+     "sep": 125.83,
+     "off": [
+      -119.38,
+      -39.79
+     ],
+     "S": 0.0,
+     "v": 8.25,
+     "dv": 27.06,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    },
+    {
+     "key": "C0QPVP5",
+     "stn": "V00",
+     "jd": 2460379.74094,
+     "date": "2024-03-10T05:46",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 380.31,
+     "off": [
+      -357.1,
+      130.85
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 21.7,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": null
+    }
+   ],
+   "S_arcsec": {
+    "1960": 0.0,
+    "1980": 0.0,
+    "1990": 0.0,
+    "2000": 0.0,
+    "2005": 0.0,
+    "2010": 0.0,
+    "2015": 0.0,
+    "2020": 0.0,
+    "2026": 0.0
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.62,
+    "of_these_motion_like_or_unknown": 0.18
+   }
+  },
+  "A7": {
+   "within_3arcmin_all_years": [
+    {
+     "key": "LA10352",
+     "stn": "G37",
+     "jd": 2461030.98576,
+     "date": "2025-12-21T11:39",
+     "n": 3,
+     "span_h": 1.67,
+     "sep": 0.58,
+     "off": [
+      -0.51,
+      0.27
+     ],
+     "S": 0.0,
+     "v": 6.56,
+     "dv": 0.01,
+     "mag": 21.4,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": true
+    },
+    {
+     "key": "C1M26YP",
+     "stn": "V00",
+     "jd": 2461057.81878,
+     "date": "2026-01-17T07:39",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.75,
+     "off": [
+      -0.69,
+      0.29
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    }
+   ],
+   "nearest_all_years": [
+    {
+     "key": "LA10352",
+     "stn": "G37",
+     "jd": 2461030.98576,
+     "date": "2025-12-21T11:39",
+     "n": 3,
+     "span_h": 1.67,
+     "sep": 0.58,
+     "off": [
+      -0.51,
+      0.27
+     ],
+     "S": 0.0,
+     "v": 6.56,
+     "dv": 0.01,
+     "mag": 21.4,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": true
+    },
+    {
+     "key": "C1M26YP",
+     "stn": "V00",
+     "jd": 2461057.81878,
+     "date": "2026-01-17T07:39",
+     "n": 4,
+     "span_h": 0.4,
+     "sep": 0.75,
+     "off": [
+      -0.69,
+      0.29
+     ],
+     "S": 0.0,
+     "v": null,
+     "dv": null,
+     "mag": 21.5,
+     "station_known": true,
+     "within_strict_30arcsec": true,
+     "motion_like_ours": null
+    },
+    {
+     "key": "P12tmxr",
+     "stn": "F51",
+     "jd": 2461380.12681,
+     "date": "2026-12-05T15:02",
+     "n": 3,
+     "span_h": 0.58,
+     "sep": 312.13,
+     "off": [
+      -299.62,
+      87.48
+     ],
+     "S": 0.0,
+     "v": 5.39,
+     "dv": 21.17,
+     "mag": 20.4,
+     "station_known": true,
+     "within_strict_30arcsec": false,
+     "motion_like_ours": false
+    }
+   ],
+   "S_arcsec": {
+    "1960": 0.0,
+    "1980": 0.0,
+    "1990": 0.0,
+    "2000": 0.0,
+    "2005": 0.0,
+    "2010": 0.0,
+    "2015": 0.0,
+    "2020": 0.0,
+    "2026": 0.0
+   },
+   "days_not_testable": 0,
+   "moved_paths": {
+    "copies": 100,
+    "within_3arcmin_per_copy": 0.22,
+    "of_these_motion_like_or_unknown": 0.09
+   }
+  }
+ },
+ "designated_positions": {
+  "A19": {
+   "S_arcsec": {
+    "1949": 5.7,
+    "1959": 4.9,
+    "1969": 4.1,
+    "1979": 3.2,
+    "1989": 2.3,
+    "1999": 1.3,
+    "2009": 0.4,
+    "2019": 0.2
+   },
+   "not_testable_days": 0,
+   "lists": {
+    "unn": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 50,
+     "kept_per_copy": 0.02
+    },
+    "cmt": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 50,
+     "kept_per_copy": 0.0
+    }
+   }
+  },
+  "A32": {
+   "S_arcsec": {
+    "1949": 4.6,
+    "1959": 3.7,
+    "1969": 2.8,
+    "1979": 1.9,
+    "1989": 1.0,
+    "1999": 0.3,
+    "2009": 0.1,
+    "2019": 0.1
+   },
+   "not_testable_days": 0,
+   "lists": {
+    "unn": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 50,
+     "kept_per_copy": 0.02
+    },
+    "cmt": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 50,
+     "kept_per_copy": 0.0
+    }
+   }
+  },
+  "A24": {
+   "S_arcsec": {
+    "1949": 59.6,
+    "1959": 34.8,
+    "1969": 20.9,
+    "1979": 12.2,
+    "1989": 6.5,
+    "1999": 2.6,
+    "2009": 0.3,
+    "2019": 0.1
+   },
+   "not_testable_days": 0,
+   "lists": {
+    "unn": {
+     "kept": [],
+     "close_but_other_motion": [
+      {
+       "key": "K14WC5S",
+       "stn": "F52",
+       "jd": 2460553.97345,
+       "date": "2024-08-31T11:21",
+       "n": 3,
+       "span_h": 0.71,
+       "sep": 120.92,
+       "off": [
+        -75.14,
+        94.74
+       ],
+       "S": 0.1,
+       "v": 7.5,
+       "dv": 23.45,
+       "mag": 21.4,
+       "station_known": true,
+       "motion": false
+      },
+      {
+       "key": "K17N12J",
+       "stn": "F52",
+       "jd": 2460877.07676,
+       "date": "2025-07-20T13:50",
+       "n": 3,
+       "span_h": 0.49,
+       "sep": 183.04,
+       "off": [
+        167.69,
+        73.37
+       ],
+       "S": 0.2,
+       "v": 3.33,
+       "dv": 30.6,
+       "mag": 21.2,
+       "station_known": true,
+       "motion": false
+      }
+     ],
+     "copies": 50,
+     "kept_per_copy": 0.0
+    },
+    "cmt": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 50,
+     "kept_per_copy": 0.02
+    }
+   }
+  }
+ },
+ "designated_positions_all_added": {
+  "A19": {
+   "S_arcsec": {
+    "1949": 4.6,
+    "1959": 3.9,
+    "1969": 3.2,
+    "1979": 2.5,
+    "1989": 1.7,
+    "1999": 0.9,
+    "2009": 0.2,
+    "2019": 0.2
+   },
+   "not_testable_days": 0,
+   "lists": {
+    "unn": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    },
+    "cmt": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    }
+   }
+  },
+  "A32": {
+   "S_arcsec": {
+    "1949": 4.6,
+    "1959": 3.7,
+    "1969": 2.8,
+    "1979": 1.9,
+    "1989": 1.0,
+    "1999": 0.3,
+    "2009": 0.1,
+    "2019": 0.1
+   },
+   "not_testable_days": 0,
+   "lists": {
+    "unn": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    },
+    "cmt": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    }
+   }
+  },
+  "A5": {
+   "S_arcsec": {
+    "1949": 18.8,
+    "1959": 14.0,
+    "1969": 9.8,
+    "1979": 6.4,
+    "1989": 3.6,
+    "1999": 1.5,
+    "2009": 0.3,
+    "2019": 0.1
+   },
+   "not_testable_days": 0,
+   "lists": {
+    "unn": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    },
+    "cmt": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    }
+   }
+  },
+  "A24": {
+   "S_arcsec": {
+    "1949": 59.6,
+    "1959": 34.8,
+    "1969": 20.9,
+    "1979": 12.2,
+    "1989": 6.5,
+    "1999": 2.6,
+    "2009": 0.3,
+    "2019": 0.1
+   },
+   "not_testable_days": 0,
+   "lists": {
+    "unn": {
+     "kept": [],
+     "close_but_other_motion": [
+      {
+       "key": "K14WC5S",
+       "stn": "F52",
+       "jd": 2460553.97345,
+       "date": "2024-08-31T11:21",
+       "n": 3,
+       "span_h": 0.71,
+       "sep": 120.92,
+       "off": [
+        -75.14,
+        94.74
+       ],
+       "S": 0.1,
+       "v": 7.5,
+       "dv": 23.45,
+       "mag": 21.4,
+       "station_known": true,
+       "motion": false
+      },
+      {
+       "key": "K17N12J",
+       "stn": "F52",
+       "jd": 2460877.07676,
+       "date": "2025-07-20T13:50",
+       "n": 3,
+       "span_h": 0.49,
+       "sep": 183.04,
+       "off": [
+        167.69,
+        73.37
+       ],
+       "S": 0.2,
+       "v": 3.33,
+       "dv": 30.6,
+       "mag": 21.2,
+       "station_known": true,
+       "motion": false
+      }
+     ],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    },
+    "cmt": {
+     "kept": [],
+     "close_but_other_motion": [],
+     "copies": 20,
+     "kept_per_copy": 0.0
+    }
+   }
+  }
+ },
+ "orbit_screen_mpc": {
+  "objects": 242627,
+  "res": {
+   "A19": {
+    "kept": [],
+    "nearest": [
+     {
+      "name": "2014 EK338",
+      "sep_deg": [
+       0.474,
+       0.271,
+       0.389
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "9   1    4 days",
+      "U": "8",
+      "cls": "other",
+      "el": [
+       3.163,
+       0.036,
+       9.211,
+       214.867
+      ]
+     },
+     {
+      "name": "2014 EP154",
+      "sep_deg": [
+       0.604,
+       0.118,
+       0.497
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "10   1    5 days",
+      "U": "8",
+      "cls": "other",
+      "el": [
+       2.351,
+       0.17,
+       5.989,
+       257.297
+      ]
+     },
+     {
+      "name": "2014 EG301",
+      "sep_deg": [
+       0.311,
+       0.518,
+       0.727
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "8   1    4 days",
+      "U": "8",
+      "cls": "far",
+      "el": [
+       5.191,
+       0.115,
+       21.053,
+       188.698
+      ]
+     },
+     {
+      "name": "2014 EV319",
+      "sep_deg": [
+       0.282,
+       0.527,
+       0.774
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "8   1    3 days",
+      "U": "8",
+      "cls": "other",
+      "el": [
+       3.171,
+       0.033,
+       7.244,
+       254.048
+      ]
+     },
+     {
+      "name": "2014 EB348",
+      "sep_deg": [
+       0.481,
+       0.619,
+       0.801
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "8   1    2 days",
+      "U": "9",
+      "cls": "other",
+      "el": [
+       3.032,
+       0.237,
+       18.956,
+       325.371
+      ]
+     },
+     {
+      "name": "2014 EA311",
+      "sep_deg": [
+       0.833,
+       0.729,
+       0.65
+      ],
+      "S_deg": 0.0,
+      "last": 2456720.0,
+      "arc": "10   1    2 days",
+      "U": "8",
+      "cls": "other",
+      "el": [
+       3.199,
+       0.054,
+       6.823,
+       254.274
+      ]
+     }
+    ],
+    "not_testable": 294,
+    "kept_per_copy": 0.05,
+    "copies": 20
+   },
+   "A32": {
+    "kept": [],
+    "nearest": [
+     {
+      "name": "2026 GA21",
+      "sep_deg": [
+       1.049,
+       1.124,
+       1.207
+      ],
+      "S_deg": 0.0,
+      "last": 2461159.0,
+      "arc": "10   1   20 days",
+      "U": "9",
+      "cls": "far",
+      "el": [
+       48.053,
+       0.449,
+       18.934,
+       290.283
+      ]
+     },
+     {
+      "name": "2019 CS32",
+      "sep_deg": [
+       null,
+       null,
+       1.658
+      ],
+      "S_deg": 0.0013,
+      "last": 2461223.0,
+      "arc": "67   6 2014-2026",
+      "U": "2",
+      "cls": "far",
+      "el": [
+       52.652,
+       0.332,
+       19.124,
+       287.815
+      ]
+     },
+     {
+      "name": "2026 GP133",
+      "sep_deg": [
+       0.36,
+       1.133,
+       1.718
+      ],
+      "S_deg": 0.0,
+      "last": 2461235.0,
+      "arc": "17   1   92 days",
+      "U": "8",
+      "cls": "far",
+      "el": [
+       41.964,
+       0.126,
+       23.168,
+       276.794
+      ]
+     },
+     {
+      "name": "2014 FM69",
+      "sep_deg": [
+       null,
+       null,
+       1.877
+      ],
+      "S_deg": 0.0013,
+      "last": 2461200.0,
+      "arc": "15   2 2014-2026",
+      "U": "6",
+      "cls": "far",
+      "el": [
+       51.457,
+       0.264,
+       19.478,
+       332.438
+      ]
+     },
+     {
+      "name": "2022 EJ2",
+      "sep_deg": [
+       2.033,
+       1.643,
+       1.35
+      ],
+      "S_deg": 0.0,
+      "last": 2459644.0,
+      "arc": "12   1    3 days",
+      "U": "9",
+      "cls": "other",
+      "el": [
+       3.334,
+       0.477,
+       16.517,
+       320.945
+      ]
+     },
+     {
+      "name": "C/2002 CE10 (LINEAR) (old)",
+      "sep_deg": [
+       null,
+       null,
+       2.167
+      ],
+      "S_deg": 0.0013,
+      "last": 2458849.5,
+      "arc": "place of 1 January 2020",
+      "U": "C",
+      "cls": "comet",
+      "el": [
+       9.766,
+       0.789,
+       145.378,
+       147.557
+      ]
+     }
+    ],
+    "not_testable": 294,
+    "kept_per_copy": 0.0,
+    "copies": 20
+   },
+   "A24": {
+    "kept": [],
+    "nearest": [
+     {
+      "name": "2014 SR403",
+      "sep_deg": [
+       null,
+       null,
+       0.352
+      ],
+      "S_deg": 0.0167,
+      "last": 2458377.0,
+      "arc": "12   5 2014-2018",
+      "U": "6",
+      "cls": "far",
+      "el": [
+       55.433,
+       0.423,
+       27.465,
+       53.493
+      ]
+     },
+     {
+      "name": "2020 PA4",
+      "sep_deg": [
+       0.641,
+       0.112,
+       0.481
+      ],
+      "S_deg": 0.0,
+      "last": 2459078.0,
+      "arc": "13   1    2 days",
+      "U": "8",
+      "cls": "other",
+      "el": [
+       2.484,
+       0.51,
+       5.313,
+       26.79
+      ]
+     },
+     {
+      "name": "2014 RY86",
+      "sep_deg": [
+       null,
+       null,
+       0.931
+      ],
+      "S_deg": 0.0167,
+      "last": 2458377.0,
+      "arc": "13   4 2014-2018",
+      "U": "4",
+      "cls": "far",
+      "el": [
+       42.565,
+       0.183,
+       28.168,
+       14.321
+      ]
+     },
+     {
+      "name": "2014 RJ70",
+      "sep_deg": [
+       null,
+       null,
+       1.267
+      ],
+      "S_deg": 0.0167,
+      "last": 2458431.0,
+      "arc": "25   4 2014-2018",
+      "U": "4",
+      "cls": "far",
+      "el": [
+       46.703,
+       0.186,
+       26.475,
+       30.914
+      ]
+     },
+     {
+      "name": "2020 PL5",
+      "sep_deg": [
+       1.203,
+       1.264,
+       1.37
+      ],
+      "S_deg": 0.0,
+      "last": 2459079.0,
+      "arc": "15   1    3 days",
+      "U": "8",
+      "cls": "other",
+      "el": [
+       2.151,
+       0.331,
+       8.718,
+       19.254
+      ]
+     },
+     {
+      "name": "2026 RX112",
+      "sep_deg": [
+       1.499,
+       0.939,
+       0.549
+      ],
+      "S_deg": 0.0001,
+      "last": 2461298.0,
+      "arc": "9   1    9 days",
+      "U": "7",
+      "cls": "other",
+      "el": [
+       2.34,
+       0.235,
+       3.114,
+       96.048
+      ]
+     }
+    ],
+    "not_testable": 294,
+    "kept_per_copy": 0.15,
+    "copies": 20
+   }
+  }
+ },
+ "orbit_screen_jpl": {
+  "objects": 31595,
+  "res": {
+   "A19": {
+    "kept": [],
+    "nearest": [
+     {
+      "name": "(2014 EG301)",
+      "sep_deg": [
+       0.323,
+       0.53,
+       0.738
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "4",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       5.209,
+       0.116,
+       21.2,
+       188.63
+      ]
+     },
+     {
+      "name": "(2026 ER83)",
+      "sep_deg": [
+       0.943,
+       1.042,
+       1.141
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "2",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       5.186,
+       0.12,
+       9.17,
+       275.01
+      ]
+     },
+     {
+      "name": "(2014 ES320)",
+      "sep_deg": [
+       1.13,
+       1.266,
+       1.417
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "4",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       5.284,
+       0.027,
+       8.18,
+       269.23
+      ]
+     },
+     {
+      "name": "(2014 EY321)",
+      "sep_deg": [
+       1.284,
+       1.443,
+       1.609
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "4",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       5.343,
+       0.098,
+       9.73,
+       288.62
+      ]
+     },
+     {
+      "name": "(2014 ES66)",
+      "sep_deg": [
+       1.438,
+       1.57,
+       1.706
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "3",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       4.924,
+       0.01,
+       13.63,
+       205.23
+      ]
+     },
+     {
+      "name": "(2014 EU242)",
+      "sep_deg": [
+       1.636,
+       1.681,
+       1.731
+      ],
+      "S_deg": 0.0,
+      "last": 2456722.0,
+      "arc": "2",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       5.342,
+       0.023,
+       14.7,
+       195.36
+      ]
+     }
+    ],
+    "not_testable": 506,
+    "kept_per_copy": 0.0,
+    "copies": 20
+   },
+   "A32": {
+    "kept": [],
+    "nearest": [
+     {
+      "name": "(2026 GA21)",
+      "sep_deg": [
+       1.046,
+       1.12,
+       1.203
+      ],
+      "S_deg": 0.0,
+      "last": 2461159.0,
+      "arc": "20",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       48.056,
+       0.449,
+       18.93,
+       290.28
+      ]
+     },
+     {
+      "name": "(2026 GP133)",
+      "sep_deg": [
+       0.359,
+       1.131,
+       1.716
+      ],
+      "S_deg": 0.0,
+      "last": 2461235.0,
+      "arc": "92",
+      "U": "8",
+      "cls": "au",
+      "el": [
+       41.964,
+       0.126,
+       23.17,
+       276.79
+      ]
+     },
+     {
+      "name": "(2026 HP28)",
+      "sep_deg": [
+       2.745,
+       2.56,
+       2.352
+      ],
+      "S_deg": 0.0,
+      "last": 2461185.0,
+      "arc": "32",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       39.929,
+       0.067,
+       21.19,
+       359.71
+      ]
+     },
+     {
+      "name": "(2026 GK27)",
+      "sep_deg": [
+       2.079,
+       2.511,
+       2.985
+      ],
+      "S_deg": 0.0,
+      "last": 2461186.0,
+      "arc": "47",
+      "U": "8",
+      "cls": "au",
+      "el": [
+       104.411,
+       0.664,
+       19.03,
+       302.52
+      ]
+     },
+     {
+      "name": "(2026 GC22)",
+      "sep_deg": [
+       3.148,
+       2.775,
+       2.893
+      ],
+      "S_deg": 0.0,
+      "last": 2461235.0,
+      "arc": "93",
+      "U": "7",
+      "cls": "au",
+      "el": [
+       50.446,
+       0.257,
+       20.0,
+       303.9
+      ]
+     },
+     {
+      "name": "(2026 HD29)",
+      "sep_deg": [
+       3.294,
+       2.799,
+       2.313
+      ],
+      "S_deg": 0.0,
+      "last": 2461223.0,
+      "arc": "70",
+      "U": "8",
+      "cls": "au",
+      "el": [
+       43.369,
+       0.055,
+       20.84,
+       270.95
+      ]
+     }
+    ],
+    "not_testable": 506,
+    "kept_per_copy": 0.0,
+    "copies": 20
+   },
+   "A24": {
+    "kept": [],
+    "nearest": [
+     {
+      "name": "(2025 VH39)",
+      "sep_deg": [
+       2.215,
+       2.389,
+       2.463
+      ],
+      "S_deg": 0.0,
+      "last": 2461030.0,
+      "arc": "35",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       50.951,
+       0.455,
+       14.11,
+       117.25
+      ]
+     },
+     {
+      "name": "(2025 NF550)",
+      "sep_deg": [
+       2.709,
+       2.724,
+       2.756
+      ],
+      "S_deg": 0.0001,
+      "last": 2460879.0,
+      "arc": "21",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       47.47,
+       0.148,
+       21.9,
+       13.42
+      ]
+     },
+     {
+      "name": "(2025 NM561)",
+      "sep_deg": [
+       4.574,
+       4.559,
+       4.487
+      ],
+      "S_deg": 0.0001,
+      "last": 2460878.0,
+      "arc": "20",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       45.673,
+       0.154,
+       8.58,
+       75.67
+      ]
+     },
+     {
+      "name": "(2025 NK552)",
+      "sep_deg": [
+       4.643,
+       4.663,
+       4.716
+      ],
+      "S_deg": 0.0001,
+      "last": 2460879.0,
+      "arc": "21",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       43.296,
+       0.099,
+       8.28,
+       52.42
+      ]
+     },
+     {
+      "name": "(2025 NY669)",
+      "sep_deg": [
+       4.731,
+       4.757,
+       4.78
+      ],
+      "S_deg": 0.0001,
+      "last": 2460905.0,
+      "arc": "47",
+      "U": "9",
+      "cls": "au",
+      "el": [
+       30.968,
+       0.51,
+       23.3,
+       6.21
+      ]
+     },
+     {
+      "name": "(2025 NO670)",
+      "sep_deg": [
+       2.098,
+       2.946,
+       4.863
+      ],
+      "S_deg": 0.0001,
+      "last": 2461344.0,
+      "arc": "",
+      "U": "5",
+      "cls": "au",
+      "el": [
+       60.353,
+       0.404,
+       29.91,
+       7.46
+      ]
+     }
+    ],
+    "not_testable": 506,
+    "kept_per_copy": 0.0,
+    "copies": 20
+   }
+  }
+ },
+ "planets": {
+  "A19 2012-03-28": {
+   "Mars": {
+    "angle_deg": 15.4,
+    "hill_deg": 0.6
+   },
+   "Jupiter": {
+    "angle_deg": 124.9,
+    "hill_deg": 3.4
+   },
+   "Saturn": {
+    "angle_deg": 40.7,
+    "hill_deg": 2.9
+   },
+   "Uranus": {
+    "angle_deg": 161.8,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 163.0,
+    "hill_deg": 1.4
+   }
+  },
+  "A19 2013-04-03": {
+   "Mars": {
+    "angle_deg": 148.7,
+    "hill_deg": 0.2
+   },
+   "Jupiter": {
+    "angle_deg": 94.4,
+    "hill_deg": 3.6
+   },
+   "Saturn": {
+    "angle_deg": 54.2,
+    "hill_deg": 2.9
+   },
+   "Uranus": {
+    "angle_deg": 156.3,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 164.7,
+    "hill_deg": 1.4
+   }
+  },
+  "A19 2014-02-19": {
+   "Mars": {
+    "angle_deg": 41.4,
+    "hill_deg": 0.5
+   },
+   "Jupiter": {
+    "angle_deg": 67.1,
+    "hill_deg": 4.5
+   },
+   "Saturn": {
+    "angle_deg": 66.6,
+    "hill_deg": 2.7
+   },
+   "Uranus": {
+    "angle_deg": 154.8,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 163.2,
+    "hill_deg": 1.4
+   }
+  },
+  "A19 2014-03-04": {
+   "Mars": {
+    "angle_deg": 42.5,
+    "hill_deg": 0.6
+   },
+   "Jupiter": {
+    "angle_deg": 67.0,
+    "hill_deg": 4.3
+   },
+   "Saturn": {
+    "angle_deg": 67.2,
+    "hill_deg": 2.7
+   },
+   "Uranus": {
+    "angle_deg": 153.7,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 163.8,
+    "hill_deg": 1.4
+   }
+  },
+  "A19 2014-03-05": {
+   "Mars": {
+    "angle_deg": 42.5,
+    "hill_deg": 0.6
+   },
+   "Jupiter": {
+    "angle_deg": 67.0,
+    "hill_deg": 4.3
+   },
+   "Saturn": {
+    "angle_deg": 67.3,
+    "hill_deg": 2.7
+   },
+   "Uranus": {
+    "angle_deg": 153.6,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 163.9,
+    "hill_deg": 1.4
+   }
+  },
+  "A19 2015-02-25": {
+   "Mars": {
+    "angle_deg": 157.7,
+    "hill_deg": 0.2
+   },
+   "Jupiter": {
+    "angle_deg": 34.0,
+    "hill_deg": 4.7
+   },
+   "Saturn": {
+    "angle_deg": 79.1,
+    "hill_deg": 2.6
+   },
+   "Uranus": {
+    "angle_deg": 149.1,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 163.3,
+    "hill_deg": 1.4
+   }
+  },
+  "A19 2015-03-10": {
+   "Mars": {
+    "angle_deg": 149.0,
+    "hill_deg": 0.2
+   },
+   "Jupiter": {
+    "angle_deg": 34.8,
+    "hill_deg": 4.6
+   },
+   "Saturn": {
+    "angle_deg": 79.8,
+    "hill_deg": 2.7
+   },
+   "Uranus": {
+    "angle_deg": 148.0,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 163.8,
+    "hill_deg": 1.4
+   }
+  },
+  "A19 2019-06-06": {
+   "Mars": {
+    "angle_deg": 59.2,
+    "hill_deg": 0.2
+   },
+   "Jupiter": {
+    "angle_deg": 100.3,
+    "hill_deg": 4.8
+   },
+   "Saturn": {
+    "angle_deg": 126.2,
+    "hill_deg": 2.9
+   },
+   "Uranus": {
+    "angle_deg": 120.0,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 151.9,
+    "hill_deg": 1.5
+   }
+  },
+  "A19 2021-01-26": {
+   "Mars": {
+    "angle_deg": 116.5,
+    "hill_deg": 0.4
+   },
+   "Jupiter": {
+    "angle_deg": 135.5,
+    "hill_deg": 3.3
+   },
+   "Saturn": {
+    "angle_deg": 132.9,
+    "hill_deg": 2.4
+   },
+   "Uranus": {
+    "angle_deg": 117.6,
+    "hill_deg": 1.4
+   },
+   "Neptune": {
+    "angle_deg": 145.6,
+    "hill_deg": 1.4
+   }
+  },
+  "A32 2005-04-15": {
+   "Mars": {
+    "angle_deg": 158.6,
+    "hill_deg": 0.3
+   },
+   "Jupiter": {
+    "angle_deg": 57.1,
+    "hill_deg": 4.8
+   },
+   "Saturn": {
+    "angle_deg": 33.8,
+    "hill_deg": 2.6
+   },
+   "Uranus": {
+    "angle_deg": 150.9,
+    "hill_deg": 1.4
+   },
+   "Neptune": {
+    "angle_deg": 159.8,
+    "hill_deg": 1.5
+   }
+  },
+  "A5 2015-03-08": {
+   "Mars": {
+    "angle_deg": 97.0,
+    "hill_deg": 0.2
+   },
+   "Jupiter": {
+    "angle_deg": 28.3,
+    "hill_deg": 4.7
+   },
+   "Saturn": {
+    "angle_deg": 134.4,
+    "hill_deg": 2.7
+   },
+   "Uranus": {
+    "angle_deg": 94.5,
+    "hill_deg": 1.3
+   },
+   "Neptune": {
+    "angle_deg": 130.3,
+    "hill_deg": 1.4
+   }
+  },
+  "A24 2024-08-24": {
+   "Mars": {
+    "angle_deg": 97.6,
+    "hill_deg": 0.3
+   },
+   "Jupiter": {
+    "angle_deg": 92.8,
+    "hill_deg": 3.8
+   },
+   "Saturn": {
+    "angle_deg": 12.2,
+    "hill_deg": 2.9
+   },
+   "Uranus": {
+    "angle_deg": 72.7,
+    "hill_deg": 1.4
+   },
+   "Neptune": {
+    "angle_deg": 19.0,
+    "hill_deg": 1.5
+   }
+  }
+ },
+ "horizons_controls": {
+  "A19 2012-03-28": {
+   "136199 Eris": [
+    24.94478,
+    -3.72488,
+    1.393963,
+    0.731102
+   ],
+   "81298": [
+    15.70516,
+    1.59401,
+    77.74546,
+    18.90712
+   ]
+  },
+  "A19 2013-04-03": {
+   "136199 Eris": [
+    25.12253,
+    -3.44273,
+    1.440834,
+    0.709592
+   ],
+   "81298": [
+    83.86765,
+    2.28269,
+    39.31337,
+    17.06575
+   ]
+  },
+  "A19 2014-02-19": {
+   "136199 Eris": [
+    24.90707,
+    -3.39954,
+    0.847865,
+    0.705484
+   ],
+   "81298": [
+    166.63733,
+    -7.15191,
+    -29.871,
+    25.24639
+   ]
+  },
+  "A19 2014-03-04": {
+   "136199 Eris": [
+    24.98922,
+    -3.3371,
+    1.084406,
+    0.743878
+   ],
+   "81298": [
+    163.90651,
+    -4.64027,
+    -34.6866,
+    32.74801
+   ]
+  },
+  "A19 2014-03-05": {
+   "136199 Eris": [
+    24.99574,
+    -3.33261,
+    1.088067,
+    0.745479
+   ],
+   "81298": [
+    163.70416,
+    -4.44152,
+    -34.3799,
+    33.09787
+   ]
+  },
+  "A19 2015-02-25": {
+   "136199 Eris": [
+    25.06608,
+    -3.11574,
+    0.964852,
+    0.721548
+   ],
+   "81298": [
+    303.68434,
+    -4.09268,
+    98.36475,
+    21.7874
+   ]
+  },
+  "A19 2015-03-10": {
+   "136199 Eris": [
+    25.1565,
+    -3.05281,
+    1.178512,
+    0.746827
+   ],
+   "81298": [
+    312.01742,
+    -2.11722,
+    97.04924,
+    24.48194
+   ]
+  },
+  "A19 2019-06-06": {
+   "136199 Eris": [
+    26.44134,
+    -1.69195,
+    1.032356,
+    0.224187
+   ],
+   "81298": [
+    47.43417,
+    7.92879,
+    69.97754,
+    6.020587
+   ]
+  },
+  "A19 2021-01-26": {
+   "136199 Eris": [
+    25.68975,
+    -1.69361,
+    0.26723,
+    0.515142
+   ],
+   "81298": [
+    165.78491,
+    -9.72839,
+    -14.4166,
+    8.65761
+   ]
+  },
+  "A32 2005-04-15": {
+   "136199 Eris": [
+    24.24744,
+    -5.41951,
+    1.461552,
+    0.643367
+   ],
+   "81298": [
+    27.77761,
+    3.7099,
+    74.22806,
+    16.37016
+   ]
+  },
+  "A5 2015-03-08": {
+   "136199 Eris": [
+    25.14068,
+    -3.06308,
+    1.139331,
+    0.745195
+   ],
+   "81298": [
+    310.68667,
+    -2.45059,
+    97.52776,
+    24.12811
+   ]
+  },
+  "A24 2024-08-24": {
+   "136199 Eris": [
+    27.17143,
+    -0.45841,
+    -0.7476,
+    -0.4406
+   ],
+   "81298": [
+    156.68068,
+    2.8195,
+    59.62687,
+    -14.3482
+   ]
+  }
+ },
+ "orbits": {
+  "A19": {
+   "positions": 14,
+   "epoch": 2458509.5,
+   "state": [
+    -21.849975687789858,
+    10.82198990115095,
+    -6.646455664289366,
+    0.0038150347625768802,
+    0.0013358585721263893,
+    -0.00242954738270079
+   ],
+   "p": [
+    0.0002241138062458376,
+    6.702013421747193e-06,
+    -0.00011569151718996456,
+    -0.00012811077497378102,
+    0.04072659491780706,
+    -8.420168836668611e-05
+   ],
+   "F": [
+    [
+     -0.4283127186636933,
+     -0.9036305744223775,
+     0.0
+    ],
+    [
+     -0.2564519681075337,
+     0.12155591319716684,
+     0.958882968886493
+    ],
+    [
+     -0.8664759679787365,
+     0.4107017712840875,
+     -0.28380178290388636
+    ]
+   ],
+   "o0": [
+    -0.5721428793805182,
+    0.742579366230664,
+    0.32184986260539433
+   ],
+   "cov": [
+    [
+     8.16593079814454e-15,
+     -2.36748747511894e-16,
+     -5.298482033058625e-18,
+     5.624379472453786e-19,
+     1.3565865740526545e-14,
+     -2.485613832724026e-17
+    ],
+    [
+     -2.36748747511894e-16,
+     5.014058264561055e-15,
+     -1.79550052315932e-19,
+     -2.4951228199263193e-18,
+     -3.4184023738775346e-15,
+     -2.0162182164916452e-17
+    ],
+    [
+     -5.298482033058625e-18,
+     -1.7955005231593197e-19,
+     2.0702787161058026e-20,
+     6.678414226214132e-22,
+     -1.6454103052479067e-17,
+     4.1857804395182665e-20
+    ],
+    [
+     5.624379472453791e-19,
+     -2.4951228199263193e-18,
+     6.678414226214129e-22,
+     1.9560261432536296e-20,
+     8.407779760117142e-18,
+     5.052436934179885e-20
+    ],
+    [
+     1.3565865740526545e-14,
+     -3.418402373877534e-15,
+     -1.6454103052479064e-17,
+     8.407779760117142e-18,
+     5.090719116426974e-14,
+     -3.00934667828567e-17
+    ],
+    [
+     -2.485613832724026e-17,
+     -2.0162182164916452e-17,
+     4.1857804395182665e-20,
+     5.052436934179885e-20,
+     -3.009346678285669e-17,
+     5.834175369247182e-19
+    ]
+   ],
+   "chi2": 14.722470349700101,
+   "dof": 22,
+   "chance": 0.8738703428423723,
+   "max_sigma": 1.7765001712627413,
+   "converged": true,
+   "first": 2456385.6891522915,
+   "last": 2459240.732400463,
+   "el": {
+    "a": 264.84549941841374,
+    "e": 0.9241402614053535,
+    "i": 108.22367177703785,
+    "node": 350.1305638509667,
+    "q": 20.09111035384937,
+    "r": 25.269756780733545
+   }
+  },
+  "A32": {
+   "positions": 16,
+   "epoch": 2459275.5,
+   "state": [
+    -17.98002257280675,
+    -2.5003415266977305,
+    -10.018501098303286,
+    0.0020661652558747407,
+    -0.004260835367610399,
+    -0.000773496241663733
+   ],
+   "p": [
+    0.00015507782820808316,
+    -9.915702251808244e-06,
+    0.00022669062916988,
+    -6.745337284313165e-05,
+    0.04994122554247349,
+    -3.852354067781212e-05
+   ],
+   "F": [
+    [
+     0.16182220734984168,
+     -0.9868199294746862,
+     0.0
+    ],
+    [
+     -0.5000659565978961,
+     -0.08200257666082884,
+     0.8620960598870732
+    ],
+    [
+     -0.8507335730181665,
+     -0.1395062873585275,
+     -0.5067448899862573
+    ]
+   ],
+   "o0": [
+    -0.9459287908456762,
+    0.29611584133609,
+    0.12849535141581953
+   ],
+   "cov": [
+    [
+     8.224265501659944e-15,
+     -1.050149906966283e-15,
+     2.419569618953721e-18,
+     -5.539403912083484e-20,
+     -6.167602757719832e-15,
+     1.9743601621389332e-17
+    ],
+    [
+     -1.0501499069662839e-15,
+     4.669709144245899e-15,
+     -4.120071505396771e-19,
+     3.374872984315264e-19,
+     1.5712772408710824e-15,
+     -5.103086890506656e-18
+    ],
+    [
+     2.4195696189537184e-18,
+     -4.120071505396764e-19,
+     8.174505680019027e-21,
+     -1.487766072234019e-21,
+     -5.91489640440828e-18,
+     1.5993681800612992e-20
+    ],
+    [
+     -5.539403912083435e-20,
+     3.374872984315262e-19,
+     -1.4877660722340198e-21,
+     1.5773195125513719e-21,
+     7.307989334288603e-19,
+     -1.5584381968072416e-21
+    ],
+    [
+     -6.167602757719831e-15,
+     1.5712772408710814e-15,
+     -5.914896404408284e-18,
+     7.30798933428861e-19,
+     1.1511129461486566e-14,
+     -3.536987849137347e-17
+    ],
+    [
+     1.9743601621389332e-17,
+     -5.103086890506654e-18,
+     1.599368180061298e-20,
+     -1.55843819680724e-21,
+     -3.536987849137346e-17,
+     1.1121054160660883e-19
+    ]
+   ],
+   "chi2": 10.72413211628454,
+   "dof": 26,
+   "chance": 0.9963801523550329,
+   "max_sigma": 1.6976884179921585,
+   "converged": true,
+   "first": 2453475.7518455903,
+   "last": 2460783.8874622225,
+   "el": {
+    "a": 53.27237852106208,
+    "e": 0.6290740604744656,
+    "i": 24.65396656705238,
+    "node": 268.99580962392486,
+    "q": 19.760107053684845,
+    "r": 20.729752166514764
+   }
+  },
+  "A24": {
+   "positions": 30,
+   "epoch": 2458004.5,
+   "state": [
+    10.005828333169438,
+    -8.967770216346288,
+    -13.210026148995974,
+    0.002749914495047827,
+    0.0020858241707783225,
+    0.0024792779313938086
+   ],
+   "p": [
+    4.7786081154318894e-05,
+    4.64298240865705e-06,
+    0.00018785644146307833,
+    0.0001153488906286746,
+    0.05506802927168063,
+    -7.85578374203686e-05
+   ],
+   "F": [
+    [
+     0.6954991478850183,
+     0.7185269203663933,
+     0.0
+    ],
+    [
+     0.5187532831024236,
+     -0.5021279734046916,
+     0.6919266793490144
+    ],
+    [
+     0.4971679460319923,
+     -0.4812344158861499,
+     -0.7219677765697344
+    ]
+   ],
+   "o0": [
+    0.9769308703583529,
+    -0.22944385827498143,
+    -0.09961392769622383
+   ],
+   "cov": [
+    [
+     6.162678937747593e-15,
+     1.6957665790621741e-15,
+     2.368875940208195e-18,
+     2.2362340166726916e-18,
+     6.941798797278755e-15,
+     2.335859381276732e-17
+    ],
+    [
+     1.6957665790621747e-15,
+     4.141756028098086e-15,
+     1.642171973627484e-18,
+     7.901686193449565e-19,
+     3.50344258219878e-15,
+     1.2307488900467884e-17
+    ],
+    [
+     2.3688759402082006e-18,
+     1.6421719736274861e-18,
+     6.66864073858274e-21,
+     2.921410451560298e-21,
+     1.5626807305895543e-18,
+     1.3569421287654564e-20
+    ],
+    [
+     2.236234016672693e-18,
+     7.901686193449569e-19,
+     2.921410451560297e-21,
+     3.813246087108429e-21,
+     3.1486203206855656e-18,
+     1.3909859388940106e-20
+    ],
+    [
+     6.941798797278753e-15,
+     3.5034425821987765e-15,
+     1.5626807305895368e-18,
+     3.1486203206855587e-18,
+     2.4802709972052586e-14,
+     6.638757205727049e-17
+    ],
+    [
+     2.3358593812767323e-17,
+     1.2307488900467877e-17,
+     1.3569421287654512e-20,
+     1.390985938894009e-20,
+     6.638757205727054e-17,
+     1.9858215655683853e-19
+    ]
+   ],
+   "chi2": 48.232745205632675,
+   "dof": 54,
+   "chance": 0.6954108583467326,
+   "max_sigma": 2.333179800730036,
+   "converged": true,
+   "first": 2456856.6740478817,
+   "last": 2460546.886441447,
+   "el": {
+    "a": 22.163652414285444,
+    "e": 0.3302376729983095,
+    "i": 30.13605171032862,
+    "node": 7.885028685186571,
+    "q": 14.844379415848447,
+    "r": 18.845164211431022
+   }
+  }
+ }
+}

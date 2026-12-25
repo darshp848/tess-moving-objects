@@ -1,0 +1,90 @@
+{
+ "object": "TMOA32",
+ "sha256": "1370031e328463ad84ca651beee8ab01c2e4c2828ce943d9ed3de882d0758fe6",
+ "old_positions": 14,
+ "added": 2,
+ "counting_but_not_in_file": [],
+ "errors": [],
+ "notes": [
+  "line 23: comment over 80 characters"
+ ],
+ "all_within_3p5_combined": true,
+ "rows": [
+  {
+   "sub": "CFHT_MegaCam_789146",
+   "obsTime": "2005-04-15T06:01:35.275Z",
+   "image": "789146p",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.036",
+    0.036
+   ],
+   "rmsDec": [
+    "0.034",
+    0.034
+   ],
+   "mag": [
+    "23.12",
+    "Pi",
+    23.14,
+    23.12,
+    "i"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     0.155,
+     -0.031
+    ],
+    "prediction_error": [
+     0.621,
+     0.392
+    ],
+    "in_combined_errors": [
+     0.25,
+     -0.08
+    ],
+    "chi2_2d": 0.69
+   }
+  },
+  {
+   "sub": "CFHT_MegaCam_789147",
+   "obsTime": "2005-04-15T06:13:48.838Z",
+   "image": "789147p",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.050",
+    0.05
+   ],
+   "rmsDec": [
+    "0.046",
+    0.046
+   ],
+   "mag": [
+    "23.37",
+    "Pi",
+    23.34,
+    23.37,
+    "i"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     0.139,
+     -0.069
+    ],
+    "prediction_error": [
+     0.621,
+     0.392
+    ],
+    "in_combined_errors": [
+     0.22,
+     -0.17
+    ],
+    "chi2_2d": 0.09
+   }
+  }
+ ]
+}

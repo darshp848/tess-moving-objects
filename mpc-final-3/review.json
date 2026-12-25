@@ -1,0 +1,1198 @@
+{
+ "note": "Independent review, own N-body fitter (Sun + 8 planets from DE440s, RK4 4-day step, own light time). Made by an AI program. No astronomer has checked it. Nothing was sent.",
+ "not_finished": [
+  "TMOA24 fits",
+  "leave-night-out for all three",
+  "group rule (10 arcsec) for all three"
+ ],
+ "station_constants": {
+  "given": {
+   "W84": [
+    289.193583,
+    0.865097,
+    -0.500984
+   ],
+   "T14": [
+    204.530444,
+    0.941713,
+    0.337237
+   ]
+  },
+  "splits_py": {
+   "W84": [
+    289.19358,
+    0.865572,
+    -0.499793
+   ],
+   "T14": [
+    204.53109,
+    0.941717,
+    0.33724
+   ]
+  },
+  "differ": true,
+  "effect": "W84 differs by about 3 km and 8 km; under 0.001 arcsec at 20 au"
+ },
+ "sha256_16": {
+  "TMOA19": "c8b8d4b9c61afda8",
+  "TMOA24": "693f677273c9de49",
+  "TMOA32": "1370031e328463ad"
+ },
+ "fits": {
+  "TMOA19": {
+   "object": "TMOA19",
+   "joint": {
+    "n": 14,
+    "nights": 11,
+    "chi2": 13.513691876034487,
+    "dof": 22,
+    "chance": 0.9178375881726015,
+    "largest_resid_sigma": 1.8166509511824789,
+    "rms_arcsec": 0.043418274182686074,
+    "elements": {
+     "a_au": 264.5338766817535,
+     "e": 0.92405164458168,
+     "i_deg": 108.22047580551288,
+     "node_deg": 350.12895673050105,
+     "peri_deg": 260.70478916695197,
+     "M_deg": 359.0186947613284,
+     "q_au": 20.09091288641185,
+     "epoch_jd_tdb": 2458480.0,
+     "r_au": 25.331693169868437
+    }
+   },
+   "old": {
+    "n": 8,
+    "nights": 6,
+    "chi2": 10.82531710587007,
+    "dof": 10,
+    "chance": 0.37128848041576684,
+    "largest_resid_sigma": 1.7920661872929922,
+    "rms_arcsec": 0.04077668392458213,
+    "elements": {
+     "a_au": 264.51319656111383,
+     "e": 0.9240450461454358,
+     "i_deg": 108.22043974527962,
+     "node_deg": 350.12893938793917,
+     "peri_deg": 260.7040218215731,
+     "M_deg": 359.01858418028127,
+     "q_au": 20.09108763872267,
+     "epoch_jd_tdb": 2458480.0,
+     "r_au": 25.331720952422852
+    }
+   },
+   "added_vs_old_orbit": [
+    {
+     "sub": "DECam_193623_N20",
+     "t": "2013-04-03T04:31:15.574Z",
+     "miss_E_N": [
+      -0.109,
+      -0.145
+     ],
+     "pred_err": [
+      0.542,
+      0.695
+     ],
+     "z": [
+      -0.2,
+      -0.21
+     ],
+     "chi2_2d": 0.04279971146442193
+    },
+    {
+     "sub": "DECam_289797_N19",
+     "t": "2014-03-05T01:25:40.832Z",
+     "miss_E_N": [
+      -0.163,
+      -0.062
+     ],
+     "pred_err": [
+      0.45,
+      0.511
+     ],
+     "z": [
+      -0.34,
+      -0.12
+     ],
+     "chi2_2d": 0.19722935254096005
+    },
+    {
+     "sub": "DECam_420184_N1",
+     "t": "2015-03-10T04:26:46.642Z",
+     "miss_E_N": [
+      -0.033,
+      -0.067
+     ],
+     "pred_err": [
+      0.298,
+      0.347
+     ],
+     "z": [
+      -0.11,
+      -0.19
+     ],
+     "chi2_2d": 0.045573025812503165
+    },
+    {
+     "sub": "DECam_420185_N1",
+     "t": "2015-03-10T04:27:45.737Z",
+     "miss_E_N": [
+      -0.008,
+      -0.181
+     ],
+     "pred_err": [
+      0.298,
+      0.347
+     ],
+     "z": [
+      -0.03,
+      -0.51
+     ],
+     "chi2_2d": 0.9302528248281454
+    },
+    {
+     "sub": "DECam_862902_N3",
+     "t": "2019-06-06T23:08:52.307Z",
+     "miss_E_N": [
+      0.014,
+      0.059
+     ],
+     "pred_err": [
+      0.087,
+      0.072
+     ],
+     "z": [
+      0.11,
+      0.46
+     ],
+     "chi2_2d": 0.2878319783281567
+    },
+    {
+     "sub": "DECam_960161_S26",
+     "t": "2021-01-26T05:33:30.216Z",
+     "miss_E_N": [
+      -0.021,
+      -0.018
+     ],
+     "pred_err": [
+      0.091,
+      0.11
+     ],
+     "z": [
+      -0.22,
+      -0.15
+     ],
+     "chi2_2d": 0.04849373227429253
+    }
+   ]
+  },
+  "TMOA32": {
+   "object": "TMOA32",
+   "joint": {
+    "n": 16,
+    "nights": 12,
+    "chi2": 10.916809646305051,
+    "dof": 26,
+    "chance": 0.9958144304970946,
+    "largest_resid_sigma": 1.697805199101648,
+    "rms_arcsec": 0.03567686672507067,
+    "elements": {
+     "a_au": 52.91347190009342,
+     "e": 0.6265366621047953,
+     "i_deg": 24.66184743576086,
+     "node_deg": 268.94762942135225,
+     "peri_deg": 317.11177665748863,
+     "M_deg": 355.78555013108416,
+     "q_au": 19.761241835433008,
+     "epoch_jd_tdb": 2459687.0,
+     "r_au": 20.388851613568736
+    }
+   },
+   "old": {
+    "n": 14,
+    "nights": 11,
+    "chi2": 9.987317638297,
+    "dof": 22,
+    "chance": 0.9864193505916317,
+    "largest_resid_sigma": 1.805164823227874,
+    "rms_arcsec": 0.03597370753383426,
+    "elements": {
+     "a_au": 52.91281819032398,
+     "e": 0.6265324322855096,
+     "i_deg": 24.66185072531252,
+     "node_deg": 268.9476044334129,
+     "peri_deg": 317.1118932512199,
+     "M_deg": 355.78545530193367,
+     "q_au": 19.761221510459343,
+     "epoch_jd_tdb": 2459687.0,
+     "r_au": 20.38883322585137
+    }
+   },
+   "added_vs_old_orbit": [
+    {
+     "sub": "CFHT_MegaCam_789146",
+     "t": "2005-04-15T06:01:35.275Z",
+     "miss_E_N": [
+      0.156,
+      -0.033
+     ],
+     "pred_err": [
+      0.621,
+      0.392
+     ],
+     "z": [
+      0.25,
+      -0.08
+     ],
+     "chi2_2d": 0.6863952577702293
+    },
+    {
+     "sub": "CFHT_MegaCam_789147",
+     "t": "2005-04-15T06:13:48.838Z",
+     "miss_E_N": [
+      0.141,
+      -0.07
+     ],
+     "pred_err": [
+      0.621,
+      0.392
+     ],
+     "z": [
+      0.23,
+      -0.18
+     ],
+     "chi2_2d": 0.08720757935911073
+    }
+   ]
+  },
+  "TMOA24": "not finished"
+ },
+ "file_check": {
+  "A19": [
+   {
+    "image": "1534609p",
+    "t": "2012-03-28T07:25:40.636Z",
+    "arcs_sn": 9.1,
+    "second": [
+     [
+      "M12",
+      "not usable",
+      12.93
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "stars and object are trails 31 pixels long; a dead column crosses the trail 8 to 9 pixels from its middle",
+     "time from UTC-OBS plus half the exposure, no shutter times",
+     "time not checked with an asteroid in this image"
+    ]
+   },
+   {
+    "image": "1534610p",
+    "t": "2012-03-28T07:31:28.909Z",
+    "arcs_sn": 8.0,
+    "second": [
+     [
+      "M21",
+      "not seen",
+      5.73
+     ],
+     [
+      "M30",
+      "seen",
+      11.41
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "stars and object are trails 30 pixels long",
+     "the second program lies 0.16 arcsec east (0.9 sigma)",
+     "time from UTC-OBS plus half the exposure, no shutter times",
+     "time not checked with an asteroid in this image"
+    ],
+    "id": "M30",
+    "label": "seen",
+    "snr": 11.41,
+    "d_arcsec": [
+     -0.177,
+     -0.003
+    ],
+    "d_sigma": [
+     -0.59,
+     -0.02
+    ],
+    "dt": -0.01,
+    "counts_by_numbers": false,
+    "rule_fails": [],
+    "doubts": "Tie to Gaia has only 9 stars (fewer than 10). The header solution is off by 38 arcsec, so it was not used alone: header solution plus a linear correction from these stars. Leave-one-out scatter 0.06 arcsec per axis is taken as the tie error. 3 of the tie stars are crossed by a masked column (under 20 percent of the star footprint); the fit leaves masked pixels out. Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Star shape built from only 6 stars. The width ratio scales the whole trail shape, so it does not test the trail length alone. The other-night images are point-source images; a fixed source of this brightness would be above their 5 sigma limits. Same-night note: the sources of M12 and M30 (exposures 5.8 minutes apart) differ by -0.70 arcsec in RA and 0.17 arcsec in Dec (M30 minus M12). Both ties are weak and the M12 trail is cut by a masked column, so this difference is uncertain by a few tenths of an arcsec. Time doubt: UTCEND minus UTC-OBS is 347 s but EXPTIME is 300 s. The 47 s are taken to be readout after the shutter closed. If instead the shutter opened late, the middle time would be up to 47 s later.",
+    "strict4": null,
+    "offset_given": 1.0
+   },
+   {
+    "image": "decam-193623-N20",
+    "t": "2013-04-03T04:31:15.574Z",
+    "arcs_sn": 6.0,
+    "second": [
+     [
+      "M06",
+      "not seen",
+      4.01
+     ],
+     [
+      "M16",
+      "seen",
+      7.2
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "S/N 6.0",
+     "rule 3: only one other night (16 December 2018) is deep enough by our estimate; four more nights are empty at S/N 2.4 or less but shallower"
+    ],
+    "id": "M16",
+    "label": "seen",
+    "snr": 7.2,
+    "d_arcsec": [
+     0.005,
+     -0.006
+    ],
+    "d_sigma": [
+     0.04,
+     -0.05
+    ],
+    "dt": -0.07,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+    "strict4": null,
+    "offset_given": 1.09,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.091",
+      0.091
+     ],
+     "rmsDec": [
+      "0.091",
+      0.091
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "22.56",
+      "Pz",
+      22.56,
+      "z",
+      22.62
+     ],
+     "exp": [
+      "100",
+      100.0
+     ],
+     "remarks": "2013A-0741 expnum 193623",
+     "prog": "2013A-0741"
+    }
+   },
+   {
+    "image": "decam-286349-S5",
+    "t": "2014-02-19T06:34:24.261Z",
+    "arcs_sn": 5.3,
+    "second": [
+     [
+      "M11",
+      "not seen",
+      5.5
+     ],
+     [
+      "M19",
+      "not seen",
+      2.71
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "0.43 arcsec (2.7 sigma) east of the orbit",
+     "S/N 5.3 in the first program, 4.5 in the second",
+     "g 22.4, 0.9 mag brighter than two weeks later: noise or a faint fixed source may have a part in it",
+     "let in by the planted-copy clause of rule 2 after the review; the orbit is given with and without it",
+     "time not checked with an asteroid in this image"
+    ]
+   },
+   {
+    "image": "decam-289629-N19",
+    "t": "2014-03-04T03:43:38.122Z",
+    "arcs_sn": 11.3,
+    "second": [
+     [
+      "M05",
+      "not usable",
+      14.4
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "20 pixels from the edge of the good area by the first program (34 from the chip edge by the second); no error was added",
+     "time not checked with an asteroid in this image"
+    ]
+   },
+   {
+    "image": "decam-289670-N19",
+    "t": "2014-03-04T05:54:16.142Z",
+    "arcs_sn": 9.9,
+    "second": [
+     [
+      "M20",
+      "not usable",
+      13.5
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "wider than 96% of planted copies in the second program",
+     "time not checked with an asteroid in this image"
+    ]
+   },
+   {
+    "image": "decam-289711-N19",
+    "t": "2014-03-04T08:23:39.886Z",
+    "arcs_sn": 9.0,
+    "second": [
+     [
+      "M08",
+      "not usable",
+      11.1
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ]
+   },
+   {
+    "image": "decam-289797-N19",
+    "t": "2014-03-05T01:25:40.832Z",
+    "arcs_sn": 5.4,
+    "second": [
+     [
+      "M26",
+      "seen",
+      7.4
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "S/N 5.4",
+     "time not checked with an asteroid in this image"
+    ],
+    "id": "M26",
+    "label": "seen",
+    "snr": 7.4,
+    "d_arcsec": [
+     -0.051,
+     0.034
+    ],
+    "d_sigma": [
+     -0.22,
+     0.14
+    ],
+    "dt": -0.03,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+    "strict4": null,
+    "offset_given": 1.31,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.169",
+      0.169
+     ],
+     "rmsDec": [
+      "0.185",
+      0.185
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "23.48",
+      "Pg",
+      23.48,
+      "g",
+      23.36
+     ],
+     "exp": [
+      "160",
+      160.0
+     ],
+     "remarks": "2014A-0608 expnum 289797",
+     "prog": "2014A-0608"
+    }
+   },
+   {
+    "image": "decam-289843-N19",
+    "t": "2014-03-05T03:56:17.530Z",
+    "arcs_sn": 12.8,
+    "second": [
+     [
+      "M32",
+      "not usable",
+      16.7
+     ]
+    ],
+    "in_file": 0,
+    "faults": []
+   },
+   {
+    "image": "decam-289885-N19",
+    "t": "2014-03-05T06:10:55.075Z",
+    "arcs_sn": 10.0,
+    "second": [
+     [
+      "M03",
+      "not usable",
+      10.2
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ]
+   },
+   {
+    "image": "decam-414278-N14",
+    "t": "2015-02-25T09:05:17.088Z",
+    "arcs_sn": 5.7,
+    "second": [
+     [
+      "M04",
+      "seen",
+      5.4
+     ],
+     [
+      "M28",
+      "not seen",
+      2.48
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "S/N 5.7 in the first program, 4.4 in the second"
+    ],
+    "id": "M04",
+    "label": "seen",
+    "snr": 5.4,
+    "d_arcsec": [
+     -0.01,
+     0.031
+    ],
+    "d_sigma": [
+     -0.05,
+     0.13
+    ],
+    "dt": -0.09,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "LABEL DEPENDS ON A READING OF RULE 4. Strict reading: not seen, because the Legacy DR10 r stack shows S/N 7.2 within 1 arcsec. Reading used (written down before any image was opened, commit b6faec7): that stack holds this exposure and three more of the same night, so it cannot fail the place alone; the two deep-enough single exposures of other nights show nothing (S/N 1.7 and 1.8). S/N is only 5.4. A source of S/N 5.4 is at RA 162.1544949 Dec -6.7531704, 1.92 arcsec from the given place, mag 22.64 r, but it fails: rule 4: source of S/N 7.2 within 1 arcsec in the Legacy Surveys DR10 stack, band r (this stack band holds exposures of the measured night, so the signal may be the same object). If the stack band that holds same-night exposures were not counted, the label would be: seen Extra check, not counted for rule 4: the same source is in the two neighbouring exposures of the same night, 414277 (S/N 4.95) and 414279 (S/N 5.54), one minute before and after. So it is a sky source of that night, not a noise peak. Two other-night single exposures deep enough for it (541753, limit 22.86, and 803305, limit 23.72) show nothing (S/N 1.7 and 1.78). The r stack holds the four exposures of the measured night (414276 to 414279), which can explain the stack signal; this was not proven. By the letter of rule 4 the stack signal fails the place, so the label stays not seen. No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with. The other-night exposure 820539 S27 (r, 175 s, 2019-02-07) was not served by the viewer (status 500, three tries); 803305 S30 was used in its place.",
+    "strict4": "not seen",
+    "offset_given": 1.92
+   },
+   {
+    "image": "decam-420184-N1",
+    "t": "2015-03-10T04:26:46.642Z",
+    "arcs_sn": 5.4,
+    "second": [
+     [
+      "M24",
+      "seen",
+      7.2
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "S/N 5.4",
+     "time not checked with an asteroid in this image"
+    ],
+    "id": "M24",
+    "label": "seen",
+    "snr": 7.2,
+    "d_arcsec": [
+     0.011,
+     0.007
+    ],
+    "d_sigma": [
+     0.09,
+     0.06
+    ],
+    "dt": -0.04,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+    "strict4": null,
+    "offset_given": 0.87,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.089",
+      0.089
+     ],
+     "rmsDec": [
+      "0.083",
+      0.083
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "22.18",
+      "Pi",
+      22.18,
+      "i",
+      22.27
+     ],
+     "exp": [
+      "30",
+      30.0
+     ],
+     "remarks": "2015A-0163 expnum 420184",
+     "prog": "2015A-0163"
+    }
+   },
+   {
+    "image": "decam-420185-N1",
+    "t": "2015-03-10T04:27:45.737Z",
+    "arcs_sn": 6.9,
+    "second": [
+     [
+      "M07",
+      "not seen",
+      2.14
+     ],
+     [
+      "M10",
+      "seen",
+      9.5
+     ]
+    ],
+    "in_file": 1,
+    "faults": [],
+    "id": "M10",
+    "label": "seen",
+    "snr": 9.5,
+    "d_arcsec": [
+     -0.001,
+     0.012
+    ],
+    "d_sigma": [
+     -0.01,
+     0.13
+    ],
+    "dt": -0.04,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "No astronomer has checked this. Made by an AI program. false_peak_chance is the fraction of random clean places on the same chip whose best matched-filter S/N within 3 arcsec is as high; real stars and galaxies are among them, so it is an upper bound for noise. false_peak_chance_noise_only uses the sign-flipped map. The source S/N is from the refined fit and can be a little higher than the map value it is compared with.",
+    "strict4": null,
+    "offset_given": 1.4,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.075",
+      0.075
+     ],
+     "rmsDec": [
+      "0.075",
+      0.075
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "22.03",
+      "Pi",
+      22.03,
+      "i",
+      22.0
+     ],
+     "exp": [
+      "30",
+      30.0
+     ],
+     "remarks": "2015A-0163 expnum 420185",
+     "prog": "2015A-0163"
+    }
+   },
+   {
+    "image": "decam-862902-N3",
+    "t": "2019-06-06T23:08:52.307Z",
+    "arcs_sn": 7.0,
+    "second": [
+     [
+      "M18",
+      "seen",
+      8.34
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "narrow and long in the free fit of the second program (width 0.47, axis ratio 2.1), normal in the first (0.95; plain Gaussian axis ratio 1.36); a cosmic ray on top is possible"
+    ],
+    "id": "M18",
+    "label": "seen",
+    "snr": 8.34,
+    "d_arcsec": [
+     0.003,
+     -0.017
+    ],
+    "d_sigma": [
+     0.02,
+     -0.12
+    ],
+    "dt": -0.01,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "A fixed star lies about 3 arcsec from the source (seen on all other nights). Its wing may pull the position and the brightness. It was not fitted at the same time. false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+    "strict4": null,
+    "offset_given": 1.33,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.098",
+      0.098
+     ],
+     "rmsDec": [
+      "0.108",
+      0.108
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "22.63",
+      "Pg",
+      22.63,
+      "g",
+      22.78
+     ],
+     "exp": [
+      "90",
+      90.0
+     ],
+     "remarks": "2019A-0305 expnum 862902",
+     "prog": "2019A-0305"
+    }
+   },
+   {
+    "image": "decam-960161-S26",
+    "t": "2021-01-26T05:33:30.216Z",
+    "arcs_sn": 13.7,
+    "second": [
+     [
+      "M02",
+      "not seen",
+      2.38
+     ],
+     [
+      "M31",
+      "seen",
+      17.58
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "time not checked with an asteroid in this image"
+    ],
+    "id": "M31",
+    "label": "seen",
+    "snr": 17.58,
+    "d_arcsec": [
+     0.001,
+     0.001
+    ],
+    "d_sigma": [
+     0.03,
+     0.03
+    ],
+    "dt": -0.02,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "Only i-band images of other nights cover the place: three single exposures, all deep enough. false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+    "strict4": null,
+    "offset_given": 1.46,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.036",
+      0.036
+     ],
+     "rmsDec": [
+      "0.042",
+      0.042
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "21.74",
+      "Pi",
+      21.74,
+      "i",
+      21.74
+     ],
+     "exp": [
+      "64",
+      64.0
+     ],
+     "remarks": "2020B-0241 expnum 960161",
+     "prog": "2020B-0241"
+    }
+   }
+  ],
+  "A32": [
+   {
+    "image": "789146p",
+    "t": "2005-04-15T06:01:35.275Z",
+    "arcs_sn": 13.6,
+    "second": [
+     [
+      "M09",
+      "seen",
+      17.47
+     ],
+     [
+      "M14",
+      "not seen",
+      1.91
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "brighter than the prediction by about 0.4 mag in i (color of the object is not well known)"
+    ],
+    "id": "M09",
+    "label": "seen",
+    "snr": 17.47,
+    "d_arcsec": [
+     0.006,
+     -0.001
+    ],
+    "d_sigma": [
+     0.13,
+     -0.02
+    ],
+    "dt": 0.03,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Rule 5 note: sharp pixels (over 6 sigma above the 5x5 median) lie at [8.8] px from the source centre (FWHM is 4.1 px). A first version of the test, over the whole 25 px stamp, gave one pixel 7.6 sigma above the fitted shape and would have failed rule 5. The test was then limited to the footprint of the star shape (above 10% of its peak, plus 1 px), because a cosmic ray elsewhere in the stamp is not on the source; with that the highest pixel is 2.5 sigma. This change was made after seeing the first number, so the reader should weigh it. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+    "strict4": null,
+    "offset_given": 0.57,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.036",
+      0.036
+     ],
+     "rmsDec": [
+      "0.034",
+      0.034
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "T14",
+      "T14"
+     ],
+     "mag": [
+      "23.12",
+      "Pi",
+      23.12,
+      "i",
+      23.14
+     ],
+     "exp": [
+      "615",
+      615.07
+     ],
+     "remarks": "05AL02 expnum 789146",
+     "prog": "05AL02"
+    }
+   },
+   {
+    "image": "789147p",
+    "t": "2005-04-15T06:13:48.838Z",
+    "arcs_sn": 9.3,
+    "second": [
+     [
+      "M15",
+      "not usable",
+      null
+     ],
+     [
+      "M33",
+      "seen",
+      13.66
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "same night as 789146p, 12 minutes later",
+     "brighter than the prediction by about 0.2 mag"
+    ],
+    "id": "M33",
+    "label": "seen",
+    "snr": 13.66,
+    "d_arcsec": [
+     -0.007,
+     -0.014
+    ],
+    "d_sigma": [
+     -0.12,
+     -0.25
+    ],
+    "dt": -0.04,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "Centroid error is from a formula, not from planted copies. Pan-STARRS stack images could not be fetched (file not found); the Pan-STARRS stack catalog was used instead (catalog only). Legacy Surveys depth is a rough estimate from the cutout scatter. The magnitude has no color term. Same-night note: the sources of M09 and M33 (exposures 12.2 minutes apart) differ by -0.17 arcsec in RA and 0.29 arcsec in Dec (M33 minus M09). No ephemeris was used; this is only the difference of two measured positions. Time: MJD-OBS agrees with DATE-OBS and UTC-OBS to 0.01 s; no shutter clock times are in the header, so start plus half of EXPTIME was used.",
+    "strict4": null,
+    "offset_given": 1.03,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.050",
+      0.05
+     ],
+     "rmsDec": [
+      "0.046",
+      0.046
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "T14",
+      "T14"
+     ],
+     "mag": [
+      "23.37",
+      "Pi",
+      23.37,
+      "i",
+      23.34
+     ],
+     "exp": [
+      "615",
+      615.08
+     ],
+     "remarks": "05AL02 expnum 789147",
+     "prog": "05AL02"
+    }
+   }
+  ],
+  "A24": [
+   {
+    "image": "decam-1320908-N18",
+    "t": "2024-08-24T09:13:18.235Z",
+    "arcs_sn": 10.5,
+    "second": [
+     [
+      "M01",
+      "seen",
+      13.98
+     ],
+     [
+      "M23",
+      "not seen",
+      3.73
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "2.3 sigma east of the orbit; narrower than 97.5% of planted copies in the second program; seeing 1.6 arcsec",
+     "time not checked with an asteroid in this image"
+    ],
+    "id": "M01",
+    "label": "seen",
+    "snr": 13.98,
+    "d_arcsec": [
+     0.001,
+     -0.005
+    ],
+    "d_sigma": [
+     0.01,
+     -0.04
+    ],
+    "dt": -0.04,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "A fixed source lies about 4 to 5 arcsec away (seen on other nights), outside the search circle. Seeing was poor (1.6 arcsec). false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+    "strict4": null,
+    "offset_given": 1.01,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.097",
+      0.097
+     ],
+     "rmsDec": [
+      "0.081",
+      0.081
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "21.43",
+      "Pi",
+      21.43,
+      "i",
+      21.49
+     ],
+     "exp": [
+      "90",
+      90.0
+     ],
+     "remarks": "2019A-0305 expnum 1320908",
+     "prog": "2019A-0305"
+    }
+   },
+   {
+    "image": "decam-1320909-S29",
+    "t": "2024-08-24T09:15:19.357Z",
+    "arcs_sn": 10.2,
+    "second": [
+     [
+      "M17",
+      "seen",
+      13.38
+     ],
+     [
+      "M25",
+      "not seen",
+      1.96
+     ]
+    ],
+    "in_file": 1,
+    "faults": [
+     "seeing 1.6 arcsec",
+     "time not checked with an asteroid in this image"
+    ],
+    "id": "M17",
+    "label": "seen",
+    "snr": 13.38,
+    "d_arcsec": [
+     0.002,
+     0.004
+    ],
+    "d_sigma": [
+     0.02,
+     0.04
+    ],
+    "dt": -0.06,
+    "counts_by_numbers": true,
+    "rule_fails": [],
+    "doubts": "A fixed source lies about 4 to 5 arcsec away (seen on other nights), outside the search circle. Seeing was poor (1.6 arcsec). false_peak_chance is the share of random places of the chip with any source this strong inside 3 arcsec, real stars and galaxies included; the noise-only number is in false_peak_chance_noise_only",
+    "strict4": null,
+    "offset_given": 0.48,
+    "file_ok": {
+     "ra": true,
+     "dec": true,
+     "rmsRA": [
+      "0.094",
+      0.094
+     ],
+     "rmsDec": [
+      "0.088",
+      0.088
+     ],
+     "dt_file": 0.0,
+     "stn": [
+      "W84",
+      "W84"
+     ],
+     "mag": [
+      "21.43",
+      "Pi",
+      21.43,
+      "i",
+      21.52
+     ],
+     "exp": [
+      "90",
+      90.0
+     ],
+     "remarks": "2019A-0305 expnum 1320909",
+     "prog": "2019A-0305"
+    }
+   }
+  ],
+  "A5": [
+   {
+    "image": "c4d_150308_025451",
+    "t": "2015-03-08T02:52:48.660Z",
+    "arcs_sn": 16.4,
+    "second": [
+     [
+      "M13",
+      "not measured",
+      null
+     ],
+     [
+      "M22",
+      "not measured",
+      null
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "rule 3 rests on one other night and a stack (\"catalogue only\")",
+     "measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone",
+     "magnitude: VR light on the Pan-STARRS r scale"
+    ]
+   },
+   {
+    "image": "c4d_150308_025752",
+    "t": "2015-03-08T02:55:47.353Z",
+    "arcs_sn": 15.4,
+    "second": [
+     [
+      "M27",
+      "not measured",
+      null
+     ],
+     [
+      "M29",
+      "not measured",
+      null
+     ]
+    ],
+    "in_file": 0,
+    "faults": [
+     "rule 3 rests on one other night and a stack (\"catalogue only\")",
+     "measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone",
+     "magnitude: VR light on the Pan-STARRS r scale"
+    ]
+   }
+  ],
+  "A13": []
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "object": "TMOA19",
+ "sha256": "c8b8d4b9c61afda89b55104b10acb2fbabdee3aac23dd17a5d005653abd67dea",
+ "old_positions": 8,
+ "added": 6,
+ "counting_but_not_in_file": [
+  "decam-414278-N14"
+ ],
+ "errors": [],
+ "notes": [
+  "line 23: comment over 80 characters"
+ ],
+ "all_within_3p5_combined": true,
+ "rows": [
+  {
+   "sub": "DECam_193623_N20",
+   "obsTime": "2013-04-03T04:31:15.574Z",
+   "image": "decam-193623-N20",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.091",
+    0.091
+   ],
+   "rmsDec": [
+    "0.091",
+    0.091
+   ],
+   "mag": [
+    "22.56",
+    "Pz",
+    22.62,
+    22.56,
+    "z"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     -0.11,
+     -0.146
+    ],
+    "prediction_error": [
+     0.542,
+     0.695
+    ],
+    "in_combined_errors": [
+     -0.2,
+     -0.21
+    ],
+    "chi2_2d": 0.04
+   }
+  },
+  {
+   "sub": "DECam_289797_N19",
+   "obsTime": "2014-03-05T01:25:40.832Z",
+   "image": "decam-289797-N19",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.169",
+    0.169
+   ],
+   "rmsDec": [
+    "0.185",
+    0.185
+   ],
+   "mag": [
+    "23.48",
+    "Pg",
+    23.36,
+    23.48,
+    "g"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     -0.163,
+     -0.064
+    ],
+    "prediction_error": [
+     0.45,
+     0.511
+    ],
+    "in_combined_errors": [
+     -0.34,
+     -0.12
+    ],
+    "chi2_2d": 0.2
+   }
+  },
+  {
+   "sub": "DECam_420184_N1",
+   "obsTime": "2015-03-10T04:26:46.642Z",
+   "image": "decam-420184-N1",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.089",
+    0.089
+   ],
+   "rmsDec": [
+    "0.083",
+    0.083
+   ],
+   "mag": [
+    "22.18",
+    "Pi",
+    22.27,
+    22.18,
+    "i"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     -0.034,
+     -0.068
+    ],
+    "prediction_error": [
+     0.298,
+     0.347
+    ],
+    "in_combined_errors": [
+     -0.11,
+     -0.19
+    ],
+    "chi2_2d": 0.05
+   }
+  },
+  {
+   "sub": "DECam_420185_N1",
+   "obsTime": "2015-03-10T04:27:45.737Z",
+   "image": "decam-420185-N1",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.075",
+    0.075
+   ],
+   "rmsDec": [
+    "0.075",
+    0.075
+   ],
+   "mag": [
+    "22.03",
+    "Pi",
+    22.0,
+    22.03,
+    "i"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     -0.008,
+     -0.182
+    ],
+    "prediction_error": [
+     0.298,
+     0.347
+    ],
+    "in_combined_errors": [
+     -0.03,
+     -0.51
+    ],
+    "chi2_2d": 0.94
+   }
+  },
+  {
+   "sub": "DECam_862902_N3",
+   "obsTime": "2019-06-06T23:08:52.307Z",
+   "image": "decam-862902-N3",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.098",
+    0.098
+   ],
+   "rmsDec": [
+    "0.108",
+    0.108
+   ],
+   "mag": [
+    "22.63",
+    "Pg",
+    22.78,
+    22.63,
+    "g"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     0.014,
+     0.06
+    ],
+    "prediction_error": [
+     0.087,
+     0.072
+    ],
+    "in_combined_errors": [
+     0.11,
+     0.46
+    ],
+    "chi2_2d": 0.29
+   }
+  },
+  {
+   "sub": "DECam_960161_S26",
+   "obsTime": "2021-01-26T05:33:30.216Z",
+   "image": "decam-960161-S26",
+   "file_minus_header_s": 0.0,
+   "ra_file_minus_second_mas": 0.0,
+   "dec_file_minus_second_mas": 0.0,
+   "rmsRA": [
+    "0.036",
+    0.036
+   ],
+   "rmsDec": [
+    "0.042",
+    0.042
+   ],
+   "mag": [
+    "21.74",
+    "Pi",
+    21.74,
+    21.74,
+    "i"
+   ],
+   "against_old_orbit": {
+    "miss_E_N": [
+     -0.022,
+     -0.018
+    ],
+    "prediction_error": [
+     0.091,
+     0.11
+    ],
+    "in_combined_errors": [
+     -0.22,
+     -0.16
+    ],
+    "chi2_2d": 0.05
+   }
+  }
+ ]
+}
