@@ -2,7 +2,7 @@
 - Fast, 14 pixels a day and more: faint asteroids lift the forward count, so the reversed count is not a fair measure there. The 255 forward peaks of S43 2-4 are a cloud of Jupiter Trojans: 210 matched, 36 with asteroid light on the track, 12 unexplained (six of these move like Trojans).
 - All peaks of 7.5 or more, with place, motion and match: `peaks.csv`.
 
-**Known objects found blind** (sound orbits, beyond 4.5 au, 20 days or more on the chip): slow, down to V 22: @SLOWREC@. Fast, without S43 2-4: @FASTREC@. In S43 2-4: 125 of 145 Trojans brighter than V 21.5 (@TROJ@), 38 of 80 at V 21.5 to 22.
+**Known objects found blind** (sound orbits, beyond 4.5 au, 20 days or more on the chip): slow, down to V 22: @SLOWREC@. Fast, down to V 22, without S43 2-4: @FASTREC@. In S43 2-4: 125 of 145 Trojans brighter than V 21.5 (@TROJ@), 38 of 80 at V 21.5 to 22.
 
 ## P4: seen again from the ground
 A faint body beyond Neptune. First peak: Sector 83 camera 1 chip 3, slow, x 2014.0, y 1917.3, z 8.5 (18 September 2024: RA 347.50, Dec +14.70).
@@ -27,14 +27,30 @@ A faint body beyond Neptune. First peak: Sector 83 camera 1 chip 3, slow, x 2014
 - One TESS sector only. The 2015 image alone would not count for much.
 Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_2027.md`.
 
+## P1: linked in two TESS sectors, but not seen from the ground
+| | Sector 83 (September 2024) | Sector 70 (September and October 2023) |
+|---|---|---|
+| Chip, place, z | 1-4 fast (1539.9, 144.3), z 11.0 | 1-3 fast (706.3, 1273.3), z 11.5 |
+| Sky, mid-sector; speed | RA 0.618, Dec +9.406; 12.5 px/day | RA 343.176, Dec +0.986; 10.4 px/day |
+| V, on the pipeline's scale (about 0.45 too faint) | 21.8 | 22.1 |
+| Shape | point, all eight parts positive | point, seven of eight parts positive |
+
+- **Written before the look:** the box in Sector 70 was pushed at 02:36 UTC; the field was searched at 05:18 to 05:30. The peak lies in it. One bound orbit takes both sectors: probability 0.91, brightness ratio 0.92 of the expected. Chance links expected: 0.03.
+- **Orbit from TESS alone:** a about 19.3 au, e 0.57, tilt 7.6 deg, closest approach 8.4 au, 9.2 au from the Sun: a Centaur, if both peaks are one body. @P1ORBIT@
+- **Second code, raw images:** Sector 83 S/N 12.4, above all 2,680 shifted paths. Sector 70: @P1S70@
+- **Against it: three Mt Lemmon nights inside Sector 83 show nothing** where S/N 8 to 16 was expected. A known object of like speed and brightness shows there. A source up to 5 arcsec wide is excluded as well; one 20 arcsec wide, like a comet's haze, is not. @P1GROUND@
+- **Known?** @P1KNOWN@
+- S70 1-3 was added as a second look; its light check (0.71) is below our limit, and it is not a test of the field rule. Faint asteroids are many in that field: 77 fast forward peaks, 60 of them known.
+- No reviewer has tried to break the link. **Status: linked candidate.**
+
 ## The other unexplained peaks
 | | Peak | z | What was done | State |
 |---|---|---|---|---|
-| **P1** | S83 1-4 fast (1539.9, 144.3), 12.5 px/day, about 8 to 12 au, V 21.0 to 21.8 | 11.0 | @P1@ | **open; real light in TESS, no object found on the ground** |
 | P5 | S83 1-4 slow (1674.9, 525.8), 3.6 px/day, 38 to 55 au, V 22.0 to 22.8 | 7.7 | @P5@ | open |
 | P6 | S83 1-4 fast (358.2, 551.6), 11 px/day | 8.0 | @P6@ | open |
 | P7 | S43 1-1 fast (427.4, 1231.0), 15 px/day | 8.4 | @P7@ | open, doubtful |
 | P8 | S44 1-4 fast (1379.8, 306.6), 16 px/day | 8.1 | @P8@ | open, doubtful |
+| - | S70 1-3 slow, (1772, 1938) and (1787, 1940), two parts of one patch; fast (1569, 179) | 7.9 to 8.4 | pictures only | open, probably residue and noise |
 | P2, P3 | S42 1-2 fast (1747, 1090) and (1774, 1342) | 8.0, 8.0 | pictures only; field spoilt by scattered light | open, probably noise |
 | - | S42 1-2 fast (1547, 613); S43 1-1 slow (793, 256); S43 2-3 slow (1994, 868), (1996, 825) | 7.6 to 8.0 | half of the sector empty, or residue at the chip edge | false |
 | - | S44 1-4 fast, three peaks in rows 242 to 245 | 8.2 to 13.2 | place and motion of the planet Uranus and its smear | false |
@@ -47,7 +63,6 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 ## What was not checked
 - Lists that their authors hold back, MPEC texts, tracklets before 2010. The Legacy Surveys catalogue answered with errors.
 - ZTF gave almost no answers tonight, and the NOIRLab archive none. No outside images were opened for the peaks marked "not followed".
-- P1: DECam image of 26 August 2024 (region too large by our rule).
 - Peaks between z 6.5 and 7.5 were not linked to other sectors.
 - Slower than 1 or faster than 18 pixels a day, and backward orbits, were not searched.
 - 200-second fields: @DEEPTEST@
@@ -55,5 +70,5 @@ Positions: `follow/P4r3/positions.json`. Places for 2027: `follow/P4r3/places_20
 
 ## Next steps
 1. Somebody who measures such objects should look at the DECam images of P4 (`follow/P4r3/P4_decam_2017.png`, `follow/P4second/decam_stamps.png`). **Then the owner decides** whether to report it.
-2. P1 needs one deep image of the right night, or Sector 70 (`follow/P1/box_s0070.json`).
+2. P1 needs one deep image. @P1NEXT@
 3. The rest of Sectors 82 and 83 (S83 1-1, 1-2, S82 1-1): fresh sky, little scattered light, no Trojan flood.
