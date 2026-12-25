@@ -4,6 +4,10 @@ import sys, json, time, requests, numpy as np, cloud, orbfit
 from astropy.time import Time; from concurrent.futures import ThreadPoolExecutor
 obs = [tuple(o) for o in [[*q[:4], np.array(q[4]) if isinstance(q[4], list) else q[4]] for q in json.load(open(sys.argv[1]))]]; C = cloud.Cloud(sys.argv[3], n=4000, span=80); f = orbfit.fit(C, obs); print('chi2 %.1f' % f['chi'], f['el'], flush=True)
 lo, hi = Time(sys.argv[4]).mjd, Time(sys.argv[5]).mjd; G = np.arange(lo, hi, 5.); P = orbfit.where(f, list(G + 2.5), ['g96'] * len(G), n=300)
+def day(m, name):
+    """The list is one day late for some nights; the date in the file name is right (known fault, css_dates.py of branch archive-hunt)."""
+    n = name.split(':')[-1].replace('g96.19', 'g96_2019').split('_')[1][:8]
+    return m if not n.isdigit() else m - np.floor(m - Time(f'{n[:4]}-{n[4:6]}-{n[6:]}').mjd)
 def q(i):
     p = P[i]
     if p[2] > 400: return []
@@ -15,7 +19,7 @@ def q(i):
         time.sleep(3 + 3 * k)
     print('failed', i, flush=True); return []
 with ThreadPoolExecutor(2) as ex: L = {v['product_id']: v for r in ex.map(q, range(len(G))) for v in r}
-L = list(L.values()); m = [(v['mjd_start'] + v['mjd_stop']) / 2 for v in L]; print(len(L), 'images near', flush=True); W = orbfit.where(f, m, ['g96'] * len(m), n=300); out = []
+L = list(L.values()); m = [day((v['mjd_start'] + v['mjd_stop']) / 2, v['product_id']) for v in L]; print(len(L), 'images near', flush=True); W = orbfit.where(f, m, ['g96'] * len(m), n=300); out = []
 for v, t, p in zip(L, m, W):
     A = np.array([[float(x) for x in c.split(':')] for c in v['fov'].split(',')]); x = ((A[:, 0] - p[0] + 180) % 360 - 180) * np.cos(np.radians(p[1])) * 3600; y = (A[:, 1] - p[1]) * 3600; e = np.roll(x, -1) - x, np.roll(y, -1) - y; c = (x * e[1] - y * e[0]) / np.hypot(*e); s = c if c.sum() > 0 else -c
     if s.min() > 12: out.append(dict(product=v['product_id'], cutout=v['cutout_url'].split('?')[0], mjd=t, utc=Time(t, format='mjd').iso[:19], ra=p[0], dec=p[1], sig=[round(p[2], 2), round(p[3], 2)], exp=v['exposure'], maglimit=v['maglimit'], seeing=v['seeing']))
