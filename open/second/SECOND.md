@@ -142,3 +142,41 @@ In the grid search V has S/N 16.9; the fine fit on a denser grid gives 18.3. The
 - Main belt: with the distance held at 3 au the best chi2 is 18,402, at 4 au 3,690, at 5 au 192. No main-belt orbit fits.
 - The first program gives 6.27 au, a 14.3 (12.5 to 18.7), e 0.57, i 10.9, from TESS alone.
 - **Doubts:** the TESS points were made by the first program, not by me, and lie on smooth fitted tracks, so they are not independent of each other and the chance values are rough. The spacecraft place for S47 is from JPL Horizons. I did not check the newest object lists or single-night reports.
+
+## Object W, CFHT MegaCam, 2017 to 2022 (added 2026-12-25)
+Measured blind from rounded places, locked and pushed 03:55 UTC in `measured_W.json`; `open/pred/C35-cfht.md` was read after that. **No astronomer has checked this.**
+Seven images on five nights, each tied to Gaia DR3 with proper motions. I kept every source of S/N 5 or more within 63 arcsec of the given place that has no Pan-STARRS source within 0.9 arcsec: 238 entries, most of them cosmic rays (much sharper than a star) and faint galaxies below the depth of Pan-STARRS. All are in the locked file.
+
+**In each field exactly one source is star-like (width 0.7 to 1.4), between r 21 and 23, and absent from Pan-STARRS:**
+| Image | Middle (MJD, UTC) | RA | Dec | S/N | r | Width | Pan-STARRS at the place, S/N in r, i |
+|---|---|---|---|---|---|---|---|
+| 2184196 | 58018.537454 | 14.837236 | +24.365026 | 34 | 21.96 | 0.95 | -1.3, -0.9 |
+| 2184197 | 58018.538398 | 14.837198 | +24.365023 | 41 | 21.95 | 1.00 | -1.3, -0.9 |
+| 2184198 | 58018.539348 | 14.837147 | +24.365026 | 37 | 21.98 | 0.97 | -1.7, -0.2 |
+| 2506865 | 59079.492071 | 28.627448 | +35.442921 | 47 | 22.07 | 1.03 | 0.9, -0.3 |
+| 2770934 | 59780.562891 | 38.030648 | +40.838658 | 34 | 22.04 | 1.06 | 0.5, -0.1 |
+| 2780503 | 59822.534002 | 38.276116 | +41.991019 | 55 | 21.94 | 1.02 | -0.8, 1.7 |
+| 2780758 | 59823.574857 | 38.258838 | +42.013257 | 87 | 22.02 | 1.01 | 0.0, -0.2 |
+
+Error of each place 0.05 arcsec per axis (0.04 of it is an allowance I added for the plate solution). Error of r 0.01 to 0.03 plus the zero point, which scatters by 0.03 to 0.08 from star to star (0.15 to 0.18 in 2017, where the wide gri filter was compared with r). No bad pixel near any of them. In 2017 the source moves about 0.3 arcsec west in 2.7 minutes, about 6 to 7 arcsec an hour. Pictures: `images_W.png`.
+
+**They join on one bound orbit:** chi2 0.5 for 8, so my errors are too large; the places scatter by only about 0.01 arcsec.
+| Epoch (JD TDB) | a | e | i | node | peri | q | Distance from the Sun |
+|---|---|---|---|---|---|---|---|
+| 2458938.0 | 29.849 +- 0.003 | 0.3734 +- 0.0001 | 30.0884 | 352.713 | 25.706 +- 0.002 | 18.704 au | 19.02 au |
+
+Each night left out and predicted from the other four:
+| Night | Miss RA, Dec (arcsec) | Error of the prediction | Chance |
+|---|---|---|---|
+| 22 Sep 2017 | +0.96, +1.00 | 3.4 x 3.5 | 1.00 |
+| 18 Aug 2020 | -0.15, -0.13 | 0.55 x 0.44 | 0.96 |
+| 20 Jul 2022 | +0.01, +0.01 | 0.03 x 0.08 | 0.96 |
+| 31 Aug 2022 | -0.01, +0.01 | 0.03 x 0.04 | 0.95 |
+| 1 Sep 2022 | 0.00, -0.02 | 0.04 x 0.05 | 0.97 |
+
+**Other combinations:** among sources of r 21 to 23 there is only this one. With fainter star-like sources too (5, 16, 8, 21 and 33 on the five nights, 443,520 combinations) I tried every exchange of one night (78) and of two nights (2,185): **none fits.** The best has chi2 731 for 6. I did not try combinations in which three or more nights are different; with so many faint sources some of those may fit by chance, but they would be 1 to 3 mag fainter.
+
+**Compared with the first program (read after the lock):** same source in all four images it had measured. Differences: 0.05 arcsec in 2020 and under 0.1 arcsec in 2022, where its places are given only as rounded offsets. r agrees within 0.07. Its orbit from ZTF, TESS and the 2020 image: a 29.76 +- 0.01, e 0.371, i 30.097, q 18.72; mine from CFHT alone: 29.85, 0.373, 30.088, 18.70. The two differ in a and i by more than its given errors; the same orbit missed the 2022 places by 2.65 sigma. Its later fit with all four CFHT images it had is reported as good (chi2 19.9, chance 0.92), so this looks like a loose first orbit, not a conflict. I did not make the joint fit myself.
+Its places for 22 September 2017, written before it opened those images (error 0.45 x 0.09 arcsec), lie 0.06 to 0.07 arcsec from what I measured there. When I read its file, it held no result for 2017 yet. So 2017 is a prediction that my blind measurement confirms.
+
+**Doubts:** the places were given to me, so this tests the sources, not the search. In 2017 and 2020 the only proof that the source is not fixed is its absence in Pan-STARRS (about r 23) and the orbit; in August and September 2022 each source is also missing in the other night's image. JPL orbit table, asked today: no object near this a, e and i. JPL also knows no object within 3 arcmin of the place on 31 August 2022; SkyBoT did not answer. I did not check the newest lists or single-night reports.
