@@ -64,3 +64,15 @@ chi2 12.1 chance 0.978 {'a': 29.763, 'e': 0.371, 'i': 30.097, 'q': 18.72, 'node'
 2780758 59823.5748 r.MP9602 38.266312 42.017418 [9.42, 0.34]
 ```
 Rule as above. For nights with more than two images: a chain is a source in all images that hold the place but one. Next: 5 January 2022 (five i images; expected i about 21.8), then July to September 2022, then 22 September 2017.
+
+## July to September 2022 (opened after the push of 03:38 UTC): found on three nights
+| Image | Middle, UTC | S/N | r | Width | Off the place, E N (arcsec) | Sigma |
+|---|---|---|---|---|---|---|
+| 2770934 | 2022-07-20 13:30 | 25.8 | (no catalogue star list loaded) | 1.03 | -18.1, -11.6 | 2.65 |
+| 2780503 | 2022-08-31 12:49 | 37.5 | 21.97 | 0.98 | -20.0, -14.9 | 2.65 |
+| 2780758 | 2022-09-01 13:48 | 48.7 | 22.04 | 0.96 | -20.0, -14.9 | 2.65 |
+
+The three lie at the same distance along the long axis, as one orbit asks. In the other images of these nights the place is off the chips or in a gap (2770935: 2.6 sigma region partly on the chip, nothing measured), so no pair within a night exists; the pair test of the rule could not be made on any night. **One orbit through the 12 ZTF places, S17 and the four CFHT images: chi-square 19.9, chance 0.92; the CFHT images fit within 0.03 arcsec.** The images of 5 January 2022 do not hold the place.
+
+## Step 3, written 03:43 UTC: 22 September 2017
+Three images of 40 s in the wide gri filter: 2184196 at RA 14.837246 Dec +24.365043, 2184197 at 14.837205 +24.365040, 2184198 at 14.837163 +24.365036; error 0.45 x 0.09 arcsec. The files were loaded with the others at 03:41 and a search of them was started and stopped before it printed anything. **Pass:** a star-like source of S/N 5 in at least two of the images that hold the place, within 3 sigma plus 0.3 arcsec, at a brightness of 21 to 23, with no fixed star there.
