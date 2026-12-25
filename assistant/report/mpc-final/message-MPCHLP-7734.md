@@ -86,3 +86,16 @@ How would you like to receive them?
 3. or not at all, until the first positions have been looked at?
 
 Main doubts: four of the five added nights of TMOA19 have a single faint position, found near a predicted place. One of the two TMOA24 positions lies 0.23 arcsec (2.3 sigma) from the earlier orbit. As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.
+
+---
+A note about A35, sent on 25 December 2026 at 05:17 UTC:
+
+TMOA35, submission 2026-12-25T05:17:01.175_0000CRwj: 11 positions on 10 nights, 2016-09-01 to 2024-09-04, stations W84 and X11. One orbit fits all of them: a 43.98 au, e 0.373, i 19.4 deg, q 27.6 au (chi-square 7.2 for 16 degrees of freedom).
+
+Please note:
+- The image of 2016-09-01 comes from program 2016B-0288, a search for distant objects. The object also lies in that program's images of 2 and 5 September 2016. Its team may already have it. I found no published record, and I have not asked them.
+- The two X11 positions are faint (S/N 5 to 7), and 9 of the 10 nights have a single position.
+- Six weaker positions (2013 to 2023) are not in the file. They agree with the orbit.
+- 2025 VE39 is close by in August 2024 (232 arcsec), but one orbit does not fit both objects.
+
+As with the others, the search, the measurements and the checks were done with AI tools under my direction, and no astronomer has reviewed them.
