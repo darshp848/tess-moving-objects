@@ -18,7 +18,7 @@ from astropy.time import Time
 from scipy.ndimage import maximum_filter, gaussian_filter
 from search import known, geom, orbit, followup as fu
 AS = core.AS; SITE = dict(G96='G96', DECAM='W84', CFHT='T14', ZTF='I41', ztf='I41'); SIG = 8.; DAYS = 60.
-HALF = 400.; STEP = .75; NCOPY = 200; SN = 5.; BLANK = 3.5; RMAX = 120.; REFSN = 5.
+HALF = 400.; STEP = .75; NCOPY = 200; SN = 5.; BLANK = 3.5; RMAX = float(os.environ.get("FOLLOW_RMAX", 120)); REFSN = 5.
 log = lambda *a: print(time.strftime('%H:%M:%S', time.gmtime()), *a, flush=True)
 wrap = lambda d: (d + 180) % 360 - 180
 
@@ -85,6 +85,12 @@ class Cloud:
         h = s.X.copy(); k = int(round(s.t0 - core.TG)); sun = core.P[k, 0]; sv = (core.P[k + 1, 0] - core.P[k - 1, 0]) / 2; h[:, :3] -= sun; h[:, 3:] -= sv; el = orbit.elements(h[:, :3], h[:, 3:]); o = core.earth(np.array([s.t0]))[0]; return dict(bary=s.X, jd=np.full(len(s.X), s.t0), el=el, delta=np.linalg.norm(s.X[:, :3] - o, axis=1), Rsun=float(np.linalg.norm(o - sun)), V=V)
 
 
+def tight_cloud(P, G, n=2000, seed=0):
+    """Orbits around the best fit (errors taken as Gaussian), for data that fix the orbit well. The sampler of Cloud is made for loose orbits."""
+    T = tess_set(P); S = T + ground_set(G); o = one_orbit(P, T, G); fr, p = o['fr'], o['par']; w = np.repeat(1 / S.sig, 2); f = lambda q: core.off(q, S, fr).ravel() * w; J = np.stack([(f(p + h * (np.arange(6) == k)) - f(p - h * (np.arange(6) == k))) / 2 / h for k, h in enumerate((1e-7, 1e-7, 1e-9, 1e-9, 1e-6, 1e-8))], 1); g = np.sqrt((J ** 2).sum(0)); v, U = np.linalg.eigh((J / g).T @ (J / g)); X = p + (np.random.default_rng(seed).normal(size=(n, 6)) / np.sqrt(np.maximum(v, 1e-14))) @ U.T / g
+    C = Cloud.__new__(Cloud); C.t0 = C.T0 = fr.t0; C.fr = fr; X = X[(X[:, 4] > 1 / 300) & (X[:, 4] < .5)]; C.X = np.array([core.tostate(q, fr.F, fr.o0) for q in X]); el = C.tess_form(22.)['el']; C.X = C.X[el['e'] < 1]; C.chi2, C.neff = o['chi2'], len(C.X); C.fit = o; return C
+
+
 def ellipse(E, N):
     """95% ellipse: half axes and position angle of the long one (deg, north through east)."""
     c = np.cov(E, N); v, u = np.linalg.eigh(c); return 2.45 * np.sqrt(max(v[1], 0)), 2.45 * np.sqrt(max(v[0], 0)), float(np.degrees(np.arctan2(u[0, 1], u[1, 1])) % 180)
@@ -113,7 +119,7 @@ def cloud_cmd(field, idx, dates=(), sectors=None, name=None):
 
 
 def cloud_of(P, extra=None, n=3000, seed=0):
-    S = tess_set(P); S = S + ground_set(extra) if extra else S; t0 = float(np.round(np.mean(P['tess']['jd']) - core.TG) + core.TG); return Cloud(S, t0, n=n, seed=seed)
+    S = tess_set(P); extra = list(P.get('ground', [])) + list(extra or []); S = S + ground_set(extra) if extra else S; t0 = float(np.round(np.mean(P['tess']['jd']) - core.TG) + core.TG); return Cloud(S, t0, n=n, seed=seed)
 
 
 # ------------------------------------------------------------------ list
@@ -121,9 +127,10 @@ def decam_date(e): return float(np.interp(e, *DEC)) if e < DEC[0][-1] else 1e6
 DEC = ([775008, 998925, 1004502, 1261923, 1320859, 1326769, 1500000], [58348., 59352.4, 59367.4, 60302., 60546.3, 60564.1, 61150.])     # exposure number -> MJD, rough; checked in the header later
 
 
-def list_cmd(nm, days=DAYS):
+def list_cmd(nm, days=DAYS, skip=0.):
     P = json.load(open(out(nm) / 'cloud.json')); C = cloud_of(P, n=1200); L = []; bad = {}; T = C.t0; mj = T - 2400000.5
-    for d in np.arange(-days + 5, days, 10):              # Mt Lemmon
+    for d in np.arange(-days + 5, days, 10):              # Mt Lemmon; skip: days around mid-sector already done in round 1
+        if abs(d) < skip: continue
         r, dd, E, N = C.places([T + d - 5, T + d, T + d + 5], ['G96'] * 3); R = ellipse(E[:, 1], N[:, 1])[0]
         try: Z = fi.catch(r[1], dd[1], T + d - 5, T + d + 5, radius=1.)
         except IOError as e: bad.setdefault('G96', []).append([float(d), str(e)]); Z = []
@@ -132,6 +139,7 @@ def list_cmd(nm, days=DAYS):
     import requests
     seen = {}
     for d in np.arange(-days, days + .1, 10):                   # Legacy Surveys viewer: DECam
+        if abs(d) < skip: continue
         r, dd, E, N = C.places([T + d], ['DECAM']); k = (round(r[0], 1), round(dd[0], 1))
         for a in (-.1, .1) if False else (0,):
             if k in seen: continue
@@ -144,12 +152,13 @@ def list_cmd(nm, days=DAYS):
         v = dict(archive='DECAM', layer='ls-dr11', ccd=n, image=n)
         try: j, x = decam_time(v)
         except Exception as e: bad.setdefault('DECAM', []).append([n, str(e)[:80]]); continue
-        if abs(j - T) > days: continue
+        if abs(j - T) > days or abs(j - T) < skip: continue
         r, dd, E, N = C.places([j], ['DECAM']); a, d = fi.off(r[0], dd[0], E[:, 0], N[:, 0]); f = Poly(np.array(U[n]['radecs'])).contains_points(np.c_[a, d]).mean()
         if f > .3: L.append(dict(v, jd=j, day=j - T, exptime=x, filt=n[-1], share=round(float(f), 2), region=round(ellipse(E[:, 0], N[:, 0])[0], 1), depth=round({'g': 23.9, 'r': 23.5, 'i': 23., 'z': 22.3}.get(n[-1], 21.5) + 1.25 * np.log10(x / 90), 1)))
     log('  DECam', len(L) - n0, 'images'); n0 = len(L)
     try:                                                      # CFHT and everything else at CADC
         c, b = fu.cadc_list(C, int(days), log=lambda *a, **k: None); bad.update({'CADC': b} if b else {})
+        c = [x for x in c if abs(x['day']) >= skip]
         for x in c:
             if x['instrument'] == 'MegaPrime' and x['exptime'] >= 20 and x['public'] <= time.strftime('%Y-%m-%d') and x['filt'][:1] in 'griz': L.append(dict(region=round(ellipse(*[q[:, 0] for q in C.places([x['mjd'] + 2400000.5], ['CFHT'])[2:]])[0], 1), archive='CFHT', image=x['image'], jd=x['mjd'] + 2400000.5 + x['exptime'] / 2 / 86400, day=x['day'], exptime=x['exptime'], filt=x['filt'], share=x['share'], depth=round((24. if x['filt'][:1] in 'gr' else 23.3 if x['filt'][:1] == 'i' else 22.) + 1.25 * np.log10(x['exptime'] / 100), 1)))
         other = [x for x in c if x['instrument'] != 'MegaPrime']
@@ -313,7 +322,7 @@ def summed(M, U, o=(0., 0.)):
 
 def look_cmd(nm, shift=(0., 0.), tag='look', maxnights=14, ztf=False):
     """shift: move the whole test to an empty place (arcsec). It is part of the test of this program."""
-    P = json.load(open(out(nm) / 'cloud.json')); L = json.load(open(out(nm) / 'list.json'))['images']; C = cloud_of(P); T = tess_set(P); V = P['V']; far = [v for v in L if v.get('region', 0) > RMAX]; Q = nights([v for v in L if v.get('region', 0) <= RMAX], C); Q.sort(key=lambda q: (-(q[0]['depth'] >= 22), abs(q[0]['jd'] - P['t0']))); M, rep = [], [dict(archive=v['archive'], night=Time(v['jd'], format='jd').iso[:10], note='region larger than %.0f arcsec, not opened' % RMAX) for v in far[::4]]; t0 = time.time()
+    P = json.load(open(out(nm) / 'cloud.json')); L = json.load(open(out(nm) / 'list.json'))['images']; C = cloud_of(P); T = tess_set(P); T = T + ground_set(P['ground']) if P.get('ground') else T; V = P['V']; far = [v for v in L if v.get('region', 0) > RMAX]; Q = nights([v for v in L if v.get('region', 0) <= RMAX], C); Q.sort(key=lambda q: (-(q[0]['depth'] >= 22), abs(q[0]['jd'] - P['t0']))); M, rep = [], [dict(archive=v['archive'], night=Time(v['jd'], format='jd').iso[:10], note='region larger than %.0f arcsec, not opened' % RMAX) for v in far[::4]]; t0 = time.time()
     for q in Q[:maxnights]:
         import pickle; pk = fi.W / 'nights' / f"{nm}_{shift[0]:.0f}_{shift[1]:.0f}_{q[0]['image'][:24].replace(' ', '_')}.pkl"; pk.parent.mkdir(exist_ok=True)
         try:
@@ -365,8 +374,8 @@ def ztf_cmd(nm, C=None):
 
 if __name__ == '__main__':
     import argparse
-    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('cmd', choices=('cloud', 'list', 'look', 'ztf')); A.add_argument('what'); A.add_argument('index', nargs='?', default='0'); A.add_argument('--date', nargs='*', default=[]); A.add_argument('--nosectors', action='store_true'); A.add_argument('--name'); A.add_argument('--maxnights', type=int, default=14); a = A.parse_args()
+    A = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); A.add_argument('cmd', choices=('cloud', 'list', 'look', 'ztf')); A.add_argument('what'); A.add_argument('index', nargs='?', default='0'); A.add_argument('--date', nargs='*', default=[]); A.add_argument('--nosectors', action='store_true'); A.add_argument('--name'); A.add_argument('--days', type=float, default=DAYS); A.add_argument('--skip', type=float, default=0.); A.add_argument('--maxnights', type=int, default=14); a = A.parse_args()
     if a.cmd == 'cloud': cloud_cmd(a.what, a.index, a.date, 'none' if a.nosectors else None, a.name)
-    if a.cmd == 'list': list_cmd(a.what)
+    if a.cmd == 'list': list_cmd(a.what, a.days, a.skip)
     if a.cmd == 'look': look_cmd(a.what, maxnights=a.maxnights)
     if a.cmd == 'ztf': ztf_cmd(a.what)

@@ -42,3 +42,46 @@ Likely V: the pipeline value less 0.18 to 0.80 mag, the spread on ten known obje
 So Mt Lemmon alone will probably not reach S/N 5 on two nights. No spot there means little. The DECam night is the real test. The sum over all nights is support only.
 
 **P4, round 2, written 03:39 UTC before its images were opened.** Places: `P4r2/places.json`. 13 Mt Lemmon nights hold the region, 2023-09-16 to 2025-10-18. If P4 has G 22.6 as in the DECam image, each night gives S/N 2 to 4, so hardly any reaches 5 alone. All 13 added along one orbit should give about 8 to 11. **The fair test is that sum against shifted copies**; it is support, not "seen again".
+
+## P4: result, 25 December 2026, 04:01 UTC
+**Strong evidence from the ground for one real, slow object, but not called "seen again": a second program and a reviewer must look first.** It rests on one good DECam spot and on many weak Mt Lemmon nights, not on two clear nights.
+
+**Round 1** (within 60 days, region from TESS alone): DECam 26 August 2024, S/N 8.0, G 22.6 (expected 6 to 14), inside the region. By itself that means little: 0.64 such spots are expected in the region by chance. Mt Lemmon: four nights, no spot of S/N 5.
+Along the orbit through the DECam spot the four Mt Lemmon nights add up to S/N 6.8 (cloud read coarsely) to 8.0. Of 1000 sets with the nights shifted apart 1 does as well as 6.8; of 24 shifted places none as well as 8.0. **This test was thought of after the spot was seen.**
+
+**Round 2, a prediction** (places in `P4r2/places.json`, written before the images were opened; 13 Mt Lemmon nights, September 2023 to October 2025). Night after night, nearest region first; a night joins the orbit only after it was tested (`chain.py`, `P4r2/chain.json`):
+
+| Night | Region, arcsec (half axes) | S/N | Share of other places as good |
+|---|---|---|---|
+| 2024-11-23 | 6.7 x 3.3 | 4.2 | 0.002 |
+| 2024-12-13 | 2.8 x 1.6 | 2.0 (shallow night) | 0.18 |
+| 2024-12-24 | 4.4 x 1.8 | 4.2 | 0.001 |
+| 2023-12-17 | 14.8 x 3.7 | 4.0 | 0.012 |
+| 2023-12-05 | 1.3 x 1.1 | 4.7 | 0.001 |
+| 2023-11-05 | 1.3 x 0.9 | 4.2 | 0.001 |
+| 2023-10-11 | 2.5 x 0.8 | 5.6 | 0.001 |
+| 2023-09-16 | 2.3 x 0.7 | 4.9 | 0.001 |
+| 2025-10-18 | 5.0 x 1.0 | 3.5 | 0.005 |
+| 2025-10-15 | 5.1 x 1.0 | 5.0 | 0.001 |
+| 2025-06-20 | 1.8 x 0.6 | 2.7 (shallow night) | 0.044 |
+
+0.001 is the smallest share this test can give. All eleven together: 3 in 10^16 as a formal number. **Control:** the same chain moved by 60 arcsec, four times: no night joins, combined chance 0.07 to 0.4. The other two nights could not be used (stars, edge).
+- **Each night left out of the orbit in turn, and read at the exact place:** 16 of 16 usable nights are positive; S/N 14.5 for the 15 Mt Lemmon nights, 16.4 with DECam (`P4r2/leave_one_out.txt`).
+- **One orbit** takes all: chi-square 11 for 24 free numbers, largest ground residual 0.9 arcsec. a 41.62 (41.59 to 41.65) au, e 0.082 (0.078 to 0.086), tilt 31.04 deg, q 38.2 au, node 321.8, 44.2 au from the Sun in September 2024. Brightness: G 22.6 in the DECam image, 22.3 in the mean of Mt Lemmon.
+- **Known?** Nothing in the MPC orbit file of 25 December 2026 has this tilt, node and size (nearest: 2026 DT92, a 43.6, e 0.23, tilt 32.3). No tracklet within 1 arcmin of the path in the MPC file of isolated tracklets, 2016 to 2022. The published lists (OrbitSift, SkyDex, Giorgi) were checked only by the known-object desk with the loose TESS orbit. **They must be checked again with this orbit.**
+
+**What is weak**
+- By the letter of the rules two nights pass all cuts: DECam 8.0 and Mt Lemmon 15 October 2025 with 5.04, just at the limit. The spot of 5.6 on 11 October 2023 fails a cut of the spot list. The case is the sum, not these two.
+- Three faint peaks (S/N 4.4 to 5.0) were used to narrow the region before round 2, and two rules were added for round 2 before its images were opened.
+- The full round-2 run with 200 copies was stopped before its end. There is no `look.json` for it; the chain and its control replace it.
+- One program only. Motion inside a night was not tested.
+
+**Best next test: Sector 56, camera 1, CCD 3** (September 2022). With this orbit P4 enters the chip at x 2047 on about BTJD 2834.8 and runs to x 1987, y 1737 at the end, so it is on the chip for two thirds of the sector. The place is known to 0.1 px. Expected z about 7 at one fixed place. A sum along the predicted path is better than a blind search. It is not on 1-4. No other sector from 1 to 111 holds it.
+Older DECam images may show it too; that would be a third round and needs a new rule.
+
+## P5: result, same time
+**Open, weak support.** Region from TESS alone; five Mt Lemmon nights usable. The DECam image of 26 August 2024 has no usable image of another night to compare with, so it does not count.
+- One spot of S/N 5.4 (30 October 2024, G 21.9), and the other nights do not follow it: 48 of 288 shifted places do as well. Probably chance.
+- Best sum along any orbit of the TESS cloud: S/N 8.5, on a different orbit. Expected for G 22.2 to 22.5: 8 to 10. Of 300 sets with the nights shifted apart, 2 do as well. So there may be something, but no night shows it.
+- Round 2 is not done: its rule needs a spot that the other nights support.
+- **Second sector:** S42 2-2 holds 85% of the orbits (band x about 1718 to 1730, 105 px wide, y 953 to 2043, 3.1 to 3.7 px/day, expected z 7.5). S56 1-4 holds 40% (71 px wide, 3.6 to 4.2 px/day, expected z 8). Boxes: `P5/box_s0042.json`, `P5/box_s0056.json`.

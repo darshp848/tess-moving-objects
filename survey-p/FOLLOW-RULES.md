@@ -48,3 +48,9 @@ Reason: a reviewer (`REVIEW-PLAN.md`, point 4) found faults in the chance count 
 3. The program says "passes rules", not "seen again". **"Seen again" is said only after a second program and a reviewer agree.**
 4. A night counts as a contradiction only if at least 80% of the small region at the new place is usable. Reason: at the known object 2014 MA70 one DECam night was counted against it although a fixed source covers its place. This makes the rule looser, and it was changed after that test.
 5. The start track now follows the very path that the search summed (`va`, `vb`), not one rebuilt from the mean speed. The rebuilt one was up to 7 arcsec off at the ends for three fast peaks and up to 3 arcsec for slow ones. The places in the sky are read with the star solution of the field itself.
+
+## Addition of 25 December 2026, 03:32 UTC, before any image of a second round was opened
+Reason: P4 has one spot (DECam, S/N 8) and three faint peaks at Mt Lemmon (S/N 4.4 to 5.0) on one orbit with it. With the DECam spot alone the region a year away is 1.5 degrees long.
+1. **Round 2 may use faint peaks (S/N 3.5 to 5) that lie on the orbit through a spot of S/N 5 or more, to narrow the region.** They do not count as nights. The new places are written to a file before a new image is opened. If the faint peaks are noise, the region is wrong and round 2 finds nothing: this cannot make a false hit more likely.
+2. In round 2 the region may have a half axis of up to 200 arcsec (round 1: 120).
+3. A hit of round 2 must pass the same tests as in round 1. Chance is given for round 2 alone and for both rounds.
