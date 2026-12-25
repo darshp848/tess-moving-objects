@@ -63,7 +63,7 @@ def wcs(): return known.wcs_of(known.field(55, 1, 4))
 
 
 def known_():
-    """Asteroids to V 20 near the band every day, seen from TESS (SkyBoT, observer code C57)."""
+    """Asteroids to V 20 near the band every third day, seen from TESS (SkyBoT, observer code C57)."""
     z = np.load(D / 'c55.npz')['t']; w = wcs(); ra, de = w.all_pix2world([[1075, 56]], 0)[0]; A = {}; bad = []
     def one(t):
         try: r = fi.get('https://ssp.imcce.fr/webservices/skybot/api/conesearch.php', {'-ep': f'{t + 2457000:.4f}', '-ra': f'{ra:.4f}', '-dec': f'{de:.4f}', '-rd': '2.7', '-mime': 'text', '-output': 'basic', '-loc': 'C57', '-filter': 0, '-objFilter': '111', '-from': 'client'}, timeout=120, tries=4).text
@@ -71,7 +71,7 @@ def known_():
         return t, r
     from astropy.coordinates import Angle
     with ThreadPoolExecutor(3) as ex:
-        for t, r in ex.map(one, np.arange(z[0], z[-1] + 1, 1.)):
+        for t, r in ex.map(one, np.arange(z[0], z[-1] + 2, 3.)):
             L = [l.split('|') for l in r.splitlines() if l.count('|') >= 7 and l[0] != '#']
             if not L: bad.append((float(t), r[:120])); continue
             for l in L:
@@ -95,11 +95,11 @@ def run():
     for q in A.values():
         q = np.array(sorted(q))
         if len(q) < 2: continue
-        x, y = np.interp(t, q[:, 0], q[:, 1], np.nan, np.nan), np.interp(t, q[:, 0], q[:, 2], np.nan, np.nan)
+        from scipy.interpolate import interp1d; kd = 'cubic' if len(q) > 3 else 'linear'; x, y = [interp1d(q[:, 0], q[:, i], kd, bounds_error=False)(t) for i in (1, 2)]
         for k in np.where(np.isfinite(x) & (x > X0 - 3) & (x < X1 + 3) & (y > R0 - 3) & (y < R1 + 3))[0]:
             i0, i1, j0, j1 = max(0, int(x[k]) - X0 - 4), int(x[k]) - X0 + 6, max(0, int(y[k]) - R0 - 4), int(y[k]) - R0 + 6; m = np.hypot(xx[j0:j1, i0:i1] - x[k], yy[j0:j1, i0:i1] - y[k]) <= 2.; var[k, j0:j1, i0:i1][m] = 1e12; nm += int(m.sum())
-    print('pixels masked for asteroids', nm); B, Cx, tc = bundle(t); mid = B.mean(1, keepdims=True); PM = prf.model(55, 1, 4, 1070, 47); v, u = np.mgrid[-4:5, -4:5]; T = np.arange(len(t))
-    g = 8; ST = np.stack([[prf.stamp(PM, np.array([a / g]), np.array([b / g]), 4)[0] for a in range(-4, 5)] for b in range(-4, 5)]) ; ST = np.asarray(ST, 'f4')      # star shape at steps of 1/8 px
+    print('pixels masked for asteroids', nm); B, Cx, tc = bundle(t); mid = B.mean(1, keepdims=True); PM = prf.model(55, 1, 4, 1070, 47); v, u = np.mgrid[-2:3, -2:3]; T = np.arange(len(t))
+    g = 8; ST = np.stack([[prf.stamp(PM, np.array([a / g]), np.array([b / g]), 4)[0] for a in range(-4, 5)] for b in range(-4, 5)]) ; ST = np.asarray(ST, 'f4')[:, :, 2:7, 2:7]      # star shape at steps of 1/8 px
     iv = np.where(var < 1e11, 1 / var, 0); N = np.zeros((g + 1, g + 1), object)
     from scipy.ndimage import correlate
     def score(Q):
