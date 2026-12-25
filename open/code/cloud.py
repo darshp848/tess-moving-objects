@@ -34,7 +34,7 @@ class Cloud:
         for _ in range(4): k = np.einsum('ij,njk->nik', A, m.Y - m.pl(m.sky(p))); p[:, :2] += k[:, 0]; p[:, 2:4] += k[:, 1]
         chi = (((m.Y - m.pl(m.sky(p))) / g_)**2).sum((1, 2)); L = np.linalg.cholesky(np.linalg.inv(B.T @ B)) * g_; z = rng.normal(size=(len(d), 2, 2)); g = np.einsum('ij,njk->nik', L, z); p[:, :2] += g[:, 0]; p[:, 2:4] += g[:, 1]
         X, W = m.state(p); r = np.linalg.norm(X, axis=1); ok = (W * W).sum(1) < 2 * GM / r; w = np.exp(-(chi - chi[ok].min()) / 2) * ok * d**2 / ve**2; w /= w.sum(); k = rng.choice(len(d), n, p=w)
-        s.neff = float(1 / (w**2).sum()); s.chi = float(chi[ok].min()); s.p = p[k]; s.fr = {a: getattr(m, a) for a in ('R0', 'V0', 'n', 'e', 'q', 't0')}; s.S = orbit.pack(s.fr, s.p, np.zeros(n)); s.el = s.S['el']; s.mjd0 = m.t0 + 56999.5; s.span = 0; s.reach(span)
+        s.neff = float(1 / (w**2).sum()); s.chi = float(chi[ok].min()); s.p = p[k]; s.fr = {a: getattr(m, a) for a in ('R0', 'V0', 'n', 'e', 'q', 't0')}; s.S = orbit.pack(s.fr, s.p, np.zeros(n)); s.S['Rsun'] = float(np.linalg.norm(m.R0)); s.el = s.S['el']; s.mjd0 = m.t0 + 56999.5; s.span = 0; s.reach(span)
     def reach(s, span):
         if span > s.span: s.span = span; s.O = orbit.Orbits(s.S['bary'], s.S['jd'], tdb(s.mjd0 - span) - 3, tdb(s.mjd0 + span) + 3)
     def places(s, mjd, site=None):
