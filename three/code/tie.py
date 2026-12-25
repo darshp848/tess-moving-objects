@@ -61,8 +61,9 @@ def binned(d, bad, w, n=2):
 def make(name, d, bad, w, exp, mjd, zp, px, gain, n=1, snr=100, G=None):
     """Chip with measured star width, tied to Gaia. Gain stays in electrons per unit of the data."""
     if n > 1: d, bad, w = binned(d, bad, w, n); px *= n
-    import imgs; C = imgs.Arr(name, d, bad, w, exp, mjd, zp, px, gain); G = gaia(*[round(float(v), 2) for v in C.sky(d.shape[1] / 2, d.shape[0] / 2)]) if G is None else G; w, C.pre, C.npre, _ = prealign(d, bad, w, mjd, G, px); C.w = w; q = width(C, G)
+    import imgs; C = imgs.Arr(name, d, bad, w, exp, mjd, zp, px, gain); G = gaia(*[round(float(v), 2) for v in C.sky(d.shape[1] / 2, d.shape[0] / 2)]) if G is None else G; w, pre, npre, _ = prealign(d, bad, w, mjd, G, px); C.w = w; q = width(C, G)
     if q: C = imgs.Arr(name, d, bad, w, exp, mjd, zp, px, gain, q)
+    C.pre, C.npre = pre, npre
     return prepare(C, G, snr)
 def measure(C, x, y, band, floor=None):
     """Gaussian of the chip's star width at a place: sky place, S/N, magnitude, width, error per axis (rule of arcs/RULES.md)."""

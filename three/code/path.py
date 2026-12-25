@@ -1,7 +1,7 @@
 """Path of each object every 2 days, 1996 to 2026, with error ellipse and expected magnitude change.  path.py ORBITS.json -> S/q/path.npz
 dmag = 5 log(r delta) + 0.05 mag/deg x phase, zero point from the measured r-like magnitudes."""
 import sys, os, json, numpy as np, core, ours
-S = os.environ['S']; COL = dict(g=.6, r=0., i=-.15, z=-.2, Y=-.2, VR=0.)
+S = os.environ['S']; COL = dict(g=.6, r=0., i=-.15, z=-.2, Y=-.2, VR=0., u=2.)
 def phase(r, d, R): return np.degrees(np.arccos(np.clip((r * r + d * d - R * R) / (2 * r * d), -1, 1)))
 def geom(o, jd, stn=None):
     q = ours.place(o, jd, stn); R = np.linalg.norm(core.earth(core.utc2tdb(np.atleast_1d(jd))) - np.array([core.P[int(round(x - core.TG)), 0] for x in np.atleast_1d(jd)]), axis=1)

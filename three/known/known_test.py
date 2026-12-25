@@ -1,7 +1,7 @@
 """Known answers, part 2: known distant objects treated like ours. known_test.py UNN.npz CMT.npz OUT.json
 Chosen by a fixed seed: unnumbered objects of the MPC file, a over 15 au, eight or more oppositions (6 of them), 2 with i over 90 deg, and comet C/2014 UN271. "Ours": up to 12 positions, at most 2 a night, from two seasons in a row."""
 import sys, gzip, json, numpy as np, core
-from ours import solve; from core import Set, unit
+from mine import ours; solve = ours.solve; from core import Set, unit
 C = []; R = []
 for l in gzip.open(core.DL / 'mpc/MPCORB.DAT.gz', 'rt', encoding='latin1'):
     if len(l) < 200 or l[:5].strip().isdigit() and len(l[:7].strip()) <= 5: continue
