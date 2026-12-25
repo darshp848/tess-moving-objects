@@ -56,7 +56,7 @@ In each case the blind search over the TESS cloud came first, then the places we
 |---|---|---|---|---|---|
 | **C35** | 15.4 (unrelated clouds at most 7.2) | 15.3 (copies at most 3.9) | July and August 2020: 11.9 (4.0); September to November 2020: 17.6 (3.1); December 2020 to February 2021: 8.2 (3.9) | 283 images, S/N 32, r 22.0 | a 29.80 au, e 0.372, i 30.1, 18.95 au from the Sun |
 | **C44** | 9.6 (unrelated under 7.9) | 7.1 (5.0) | June to August 2020: 4.6 (4.4); January to March 2021: 4.0 (3.8); both by small margins | 187 images, S/N 13.3, r 22.4 | a 10.10 au, e 0.468, i 21.6, 6.19 au from the Sun |
-| **C50** | 6.9 (6.8), only just | 7.1 (6.0), small margin | March to May 2020: 6.0 (3.7); <!-- C50s2 -->August to November 2019: not read | 107 images, S/N 10.6, r 22.3 (without the later windows) | 46.2 au from the Sun, i 28.4, a 46 to 48 au, e 0.03 to 0.23 |
+| **C50** | 6.9 (6.8), only just | 7.1 (6.0), small margin | March to May 2020: 6.0 (3.7); August to November 2019: 6.6 (4.4) | 208 images, S/N 13.6, r 22.4 | a 46.0 to 46.8 au, e 0.09 to 0.16, i 28.36, 46.20 au from the Sun |
 | **C54** | 8.9 (unrelated at most 6.9) | 10.1 (4.3) | <!-- C54s1 -->February to April 2019: not read | 76 images, S/N 13.3, r 21.9 | 48.65 au from the Sun, i 24.1; a 67 to 90 au, q 35 to 40 au loose |
 | **C57** | 8.4 (unrelated at most 7.0) | no usable images | | 67 images, S/N 8.6, r 22.3 | 19.1 au from the Sun, i 19.8; a and e loose. Pointer only |
 
