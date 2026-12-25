@@ -1,0 +1,45 @@
+[
+ {
+  "ours": "A11",
+  "list": "new",
+  "name": "K15Xp0F",
+  "screen_sep": 968.69,
+  "station_unknown": 0,
+  "thinned_from": 66,
+  "n": 66,
+  "arc_days": 4012.71,
+  "our_place_misses_by_deg": [
+   0.2681,
+   65.9961,
+   105.6887
+  ],
+  "nights_far_outside": 16,
+  "conv_alone": true,
+  "el_alone": {
+   "a": 5.099,
+   "e": 0.83,
+   "i": 29.456,
+   "node": 264.391,
+   "q": 0.865,
+   "r": 7.281
+  },
+  "rms_alone": 96327.046,
+  "rms_joint": 254156.63,
+  "ours_max_sigma": 1458165.21,
+  "ours_chance": 0.0,
+  "ours_rms_arcsec": 44220.091,
+  "chi2": 41692347312502.61,
+  "converged": false,
+  "el": {
+   "a": 1.5,
+   "e": 0.943,
+   "i": 138.854,
+   "node": 58.852,
+   "q": 0.086,
+   "r": 2.899
+  },
+  "verdict": "DIFFERENT",
+  "why": "by its own other positions",
+  "first_verdict": "NOT DECIDED (no convergence)"
+ }
+]
