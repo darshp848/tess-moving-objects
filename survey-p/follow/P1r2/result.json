@@ -1,11 +1,6 @@
 {
- "when": "2026-12-25 05:37 UTC",
+ "when": "2026-12-25 05:38 UTC",
  "nights": [
-  {
-   "night": "2024-08-26 07:19",
-   "archive": "DECAM",
-   "note": "KeyError('depth')"
-  },
   {
    "night": "2023-09-19 05:25",
    "archive": "G96",
@@ -240,6 +235,40 @@
     "10": {
      "best_in_region_sigma": 1.4,
      "share_of_300_places_as_high": 0.773,
+     "places": 300
+    }
+   }
+  },
+  {
+   "night": "2024-08-26 07:19",
+   "archive": "DECAM",
+   "images": 1,
+   "others": 3,
+   "fwhm": 0.9,
+   "depth5_G": 23.58,
+   "region": [
+    28.9,
+    18.3,
+    61
+   ],
+   "usable": 0.77,
+   "counts": true,
+   "expected_sn": [
+    31.0,
+    53.8
+   ],
+   "highest_sn": 3.6,
+   "hits": [],
+   "spots_per_region_by_chance": 0.0083,
+   "wide": {
+    "5": {
+     "best_in_region_sigma": 2.1,
+     "share_of_300_places_as_high": 0.563,
+     "places": 300
+    },
+    "10": {
+     "best_in_region_sigma": 1.5,
+     "share_of_300_places_as_high": 0.647,
      "places": 300
     }
    }

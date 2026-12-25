@@ -1,0 +1,121 @@
+[
+ {
+  "track": "S83 alone",
+  "night": "2024-08-26 07:19",
+  "archive": "DECAM",
+  "ellipse": [
+   138.8,
+   39.9
+  ],
+  "usable": 0.62,
+  "highest_sn": 5.2,
+  "depth5": 23.58,
+  "spots": [
+   [
+    -9.3,
+    56.8,
+    5.16,
+    23.54
+   ]
+  ],
+  "note": ""
+ },
+ {
+  "track": "S83 alone",
+  "night": "2024-09-09 06:52",
+  "archive": "G96",
+  "ellipse": [
+   16.1,
+   15.4
+  ],
+  "usable": 0.92,
+  "highest_sn": 3.7,
+  "depth5": 22.1,
+  "spots": [],
+  "note": ""
+ },
+ {
+  "track": "S83 alone",
+  "night": "2024-09-24 06:57",
+  "archive": "G96",
+  "ellipse": [
+   17.8,
+   15.0
+  ],
+  "usable": 0.86,
+  "highest_sn": 3.3,
+  "depth5": 22.24,
+  "spots": [],
+  "note": ""
+ },
+ {
+  "track": "S83 alone",
+  "night": "2024-10-04 05:46",
+  "archive": "G96",
+  "ellipse": [
+   35.4,
+   27.2
+  ],
+  "usable": 0.97,
+  "highest_sn": 3.3,
+  "depth5": 22.11,
+  "spots": [],
+  "note": ""
+ },
+ {
+  "track": "S70 alone",
+  "night": "2023-09-19 05:25",
+  "archive": "G96",
+  "ellipse": [
+   25.3,
+   21.3
+  ],
+  "usable": 0.9,
+  "highest_sn": 2.6,
+  "depth5": 22.09,
+  "spots": [],
+  "note": ""
+ },
+ {
+  "track": "S70 alone",
+  "night": "2023-10-15 04:05",
+  "archive": "G96",
+  "ellipse": [
+   18.9,
+   17.4
+  ],
+  "usable": 0.91,
+  "highest_sn": 2.8,
+  "depth5": 21.25,
+  "spots": [],
+  "note": ""
+ },
+ {
+  "track": "S70 alone",
+  "night": "2023-11-06 04:05",
+  "archive": "G96",
+  "ellipse": [
+   260.0,
+   48.5
+  ],
+  "usable": 0.91,
+  "highest_sn": 3.9,
+  "depth5": 22.06,
+  "spots": [],
+  "note": ""
+ },
+ {
+  "track": "S70 alone",
+  "night": "2023-11-07 04:20",
+  "archive": "G96",
+  "ellipse": [
+   279.5,
+   50.2
+  ],
+  "usable": 0.92,
+  "highest_sn": 4.8,
+  "depth5": 22.05,
+  "spots": [],
+  "note": ""
+ }
+]

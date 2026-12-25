@@ -28,7 +28,7 @@ Across the path the error is 7 to 25 arcsec from 2020 to 2026. Before about 2018
 | 9,304 short-arc and published objects at their own dates | None within 4 sigma. The best joint fit misses by far (chi2 over 60,000) |
 | 1,995,591 isolated tracklets, 2010 to 2026 | 381 lie in the 4 sigma band, two of them move roughly like the orbit (June 2010, June 2014). Neither can be joined to the TESS places (chi2 569 and 747). Ten shifted bands have 0 to 6 such cases, so two is chance. **None from 2015 to 2026** |
 | OrbitSift v6 and Giorgi, 42,057 positions | None within 4 sigma |
-| SkyDex of 25 December 04:42 UTC, 1,262 tables, 112,644 positions | One position within 4 sigma (3.1): June 2019, 7 deg along the path, an older place of an object that Rubin reported and the MPC lists. Those are compared by place above |
+| SkyDex of 25 December 04:42 UTC, 1,262 tables, 112,644 positions | One position within 4 sigma (3.1): June 2019, 7 deg along the path, 2025 NH191, a Kuiper belt object (a 41.4 au) that is 45 deg from P1 in October 2023 |
 | 3,193 reported orbits (SkyDex, Giorgi, DTN and others) | One within 30% in size and near in plane: Z071, 5 deg off, i 3.5 |
 | Han et al. (arXiv 2611.18452) | None listed on S83 or on S70 1-3. All are 24 au or more away |
 

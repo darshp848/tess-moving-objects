@@ -64,3 +64,15 @@ An orbit shifted along itself (`leads`) fits by chance on 20 to 80% of random tr
 
 ## Update, 25 December 04:15 UTC
 S82 1-4, S83 1-3 and S83 1-4 were run again with the longer tracklet file: no class changed and no unexplained peak has a tracklet on its track. For an orbit from ground places, `desk/orbit_check.py CHAIN.json CLOUD.json OUT.json` compares it with every list; first use in `follow/P4known.md`.
+
+## Last fields, checked 25 December 2026, 05:32 UTC
+S82 1-3, S44 1-2 and S42 2-2: every peak of 7.5 or more is a known object. S70 1-3: 85 peaks, 60 known, 1 probably known, 20 CROSS, 4 unexplained:
+
+| Peak | z | px/day | RA, Dec at mid-sector | Note |
+|---|---|---|---|---|
+| fast (706.3, 1273.3) | 11.5 | 10.4 | 343.1765, +0.9858 | no list, tracklet or asteroid light. Linked with P1, see `follow/P1known.md`. The one-sector reverse test covered only 150 of 1,301 screened objects; the two-sector orbit replaces it |
+| fast (1569.1, 178.5) | 8.1 | 15.9 | 339.2841, -5.9940 | above 14 px/day, where many peaks are false |
+| slow (1771.9, 1937.7) | 8.4 | 2.2 | 349.0812, -3.2152 | next to the peak below; the only reverse fit is a one-day arc, chance |
+| slow (1787.5, 1939.8) | 7.9 | 3.2 | 349.1278, -3.2949 | 16 px from the peak above: probably one cause for both |
+
+One sector each, so these are peaks only. The JPL service was not asked for them.
