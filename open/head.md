@@ -25,7 +25,7 @@ A second program, written blind, found {SECOND} ([second/SECOND.md](second/SECON
 **Chance.** For C17 and C73 the search near the sector alone would not be enough: moved clouds often give a chain of three sources too (143 of 300 and 78 of 100). With the predicted images the chance is 0.004, 0.001 and under 0.003 for C17, C73 and C76. These are products of steps, not one count of the whole search as the rule asked. For C25, C35 and C44 the counts of each step are on their pages; no single number for the whole search was made.
 
 ## The strongest of the rest
-- **C54: found again, but one rule short.** {C54LINE}
+- **C54, the strongest open one:** {C54LINE}
 - **C50:** {C50LINE}
 - **C56:** a double source, two equal stars of light 1.5 arcsec apart, on 7 and 11 September 2018 in four images, 2.8 arcsec from the TESS track. Found by worker C of the main run. If it is one object, it is a wide pair about 40 au away. It lacks a predicted night; no further image holds the place. TESS S30 gives S/N 5.0, not enough.
 - **C39:** one night at Mt Lemmon shows a moving source with the right motion near the right place, seven times. Eight other nights and CFHT do not.

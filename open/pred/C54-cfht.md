@@ -33,3 +33,9 @@ The place is 1.0 sigma from the pushed one (error 50 x 3). Mean: **RA 97.383442,
 
 **Is it C54?** The orbit from the ZTF places and S6 alone, without S33, gives this place within 9.7 arcsec along the path and 0.5 across (error 17.0 x 1.6). The orbit from ZTF, S6 and CFHT, again without S33, meets the blind peak S33 1-2 slow (432.0, 1095.6) of December 2020 within 6.5 arcsec at mid-sector (error 22 x 1, TESS 12). All together: chi-square 12.9, chance 0.98; **a 75 au (72 to 78), e 0.50, i 24.15, q 37.5, 48.6 au from the Sun.**
 **What is missing under RULES.md:** a second night with single images, or a second sector at a place written before. S33 was found by searching the lists, not predicted.
+
+## Correction (04:35 UTC): this is not a pass
+The count of moved regions was still running when I wrote the result above. **12 of 100 moved regions hold a source that passes the same tests in the images** (three of the six used); the rule allows 1. The field is crowded, and faint stars missing from the Pan-STARRS catalogue pass as well. So the CFHT source may be a fixed star.
+- Pan-STARRS stacks at the place (through the CDS copy): i and z empty (S/N -1.3 and -0.4), r 1.8, g 4.9. Catalogue stars of r 22.0 to 22.3 give 1.9 to 4.7 in r, those of i 21.5 to 21.8 give 3.1 to 5.3 in i; 11% of random places are as high in g. That speaks a little against a fixed star of ordinary colour, and settles nothing.
+- Motion over 8.5 minutes, from the reviewer: 0.153 +- 0.075 arcsec north where 0.162 is predicted. A hint, no proof.
+- What stands without CFHT: the ZTF sums at pushed places, and the blind peak S33 on the orbit of ZTF and S6.
