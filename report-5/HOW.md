@@ -2,6 +2,8 @@
 
 25 December 2026. **Nothing about A36 has been sent to anyone.** AI programs did all of this; no astronomer has checked it. File: `assistant/report/mpc-a36/TMOA36.psv`, 11 positions on 8 nights, September 2000 to August 2024, three stations (645, T14, W84). Built by `report-5/build_a36_final.py` from branch `p4-1`.
 
+**Changed on 25 December 2026 after the last check** (branch `mpc-final-5`, PASS for the version 96aaf3cd0389d1f7), because it asked for it: the four magnitudes and their errors are now the ones that it measured against 80 to 100 Pan-STARRS stars each (two of the old ones rested on a standard zero point), and the comment gives the time error of the Sloan frames as 5 seconds instead of 1 minute. All positions, times and errors of the 11 lines are the same. New version: 3ef14e0e1c5b4c20.
+
 **The rule** is the one that was used for A19, A24, A32 and A35 (`report-4/HOW.md` on branch `report-4`): both programs see the source at S/N 5 or more; each passes its own rules; the places differ by at most 0.15 arcsec per axis and 3 combined errors; the times agree within 1 s; no session names a doubt that says the source may be something else. The place of the second program is written, with the larger of the two errors.
 
 **What the reader should know**
@@ -9,8 +11,8 @@
 - `survey-p` had counted only four agreed positions. `p4-1` measured everything again with other programs, as its task said beforehand, and there was no third try.
 - The second program was run without knowing which regions held the object. Both programs are the work of Claude models and use the same pixels and stars. A model of another family (GPT-6.3 Astra) is to measure the images before anything is sent.
 - **Others searched these images.** Six of the 11 positions come from the DECaLS survey, whose archive images another team searched for distant objects; three groups searched a public catalogue made from such images (`p4/known/KNOWN.md`). The file says so.
-- Magnitudes stand only at the r and i images of the Dark Energy Camera. In g the programs differ by up to 0.6 mag, which nobody could explain.
-- The time of the Sloan frames is certain to about 54 s only, which is 0.04 arcsec for this object.
+- Magnitudes stand only at the r and i images of the Dark Energy Camera.
+- The time of the Sloan frames is good to about 5 s (45 known asteroids in the same runs; `mpc-final-5/old-images.md`), which is 0.004 arcsec for this object.
 
 First number: first program, second number: second program. Difference: second minus first, east and north, in arcsec.
 
