@@ -25,7 +25,7 @@
 ],
 "C50": [
 "nothing",
-"GCT0346 was more than 90 deg away at that time"
+"Checked again with the ZTF orbit, a fair test for 2014 to 2026. The same orbit meets the blind peak S47 1-2 (1208.2, 258.5), z 7.8, within 23\""
 ],
 "C55": [
 "nothing",
@@ -126,5 +126,9 @@
 "C57": [
 "nothing",
 "Checked again with the ZTF orbit, which is loose after 2020"
+],
+"C54": [
+"nothing",
+"Checked again with the ZTF orbit; GCT0156 is over 10 deg away. A blind peak, S33 1-2 (432.0, 1095.6), z 7.8, may be the same object (pointer)"
 ]
 }
