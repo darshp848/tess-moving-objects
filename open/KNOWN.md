@@ -1,6 +1,6 @@
 # Known-object check of the 64 open signals
 
-Written 25 December 2026, 03:58 UTC by a helper of session open-1. No astronomer has checked this work. Nothing was sent to anyone.
+Written 25 December 2026, 03:59 UTC by a helper of session open-1. No astronomer has checked this work. Nothing was sent to anyone.
 
 **Four of the 64 are objects listed by others: C9, C28, C48 and C69.** A fifth, **C44, was measured by others** (Euclid, November 2023) and lies unlinked and without a name in the MPC tracklet file. For the other 59 no listed object was found in the lists below. That does not mean that nobody knows them.
 
@@ -37,7 +37,7 @@ All 64 were run again, each with three moved copies. **No further match.** The f
 - **A9 of this project** (S11 1-4 and S37 1-2, q 16.7 au, i 151): checked on the same repaired lists, because the same fault could have hidden a match. Nothing: no orbit on its own day, no tracklet, no published place (the nearest is 11 arcmin off, a list of stars), no orbit of like shape. It is not DSO0004.
 
 ## C25, C35, C39, C44 and C57, checked again with better orbits
-Written 25 December 2026, 03:58 UTC. Program `pin.py`: orbit from the ground or ZTF places and the blind TESS track, then all lists (repaired reported lists, all MPCORB orbits and comets at the date and on their own last day, tracklets of 1995 to 2026, published places), with moved copies. JPL sb_ident and SkyBoT at the dates.
+Written 25 December 2026, 03:59 UTC. Program `pin.py`: orbit from the ground or ZTF places and the blind TESS track, then all lists (repaired reported lists, all MPCORB orbits and comets at the date and on their own last day, tracklets of 1995 to 2026, published places), with moved copies. JPL sb_ident and SkyBoT at the dates.
 
 | | C25 | C35 | C39 | C44 |
 |---|---|---|---|---|
@@ -53,7 +53,7 @@ Written 25 December 2026, 03:58 UTC. Program `pin.py`: orbit from the ground or 
 
 - **C44, repeated with two DECam places** (orbit the same: a 10.10, e 0.468, i 21.61, q 5.37). Of 2.5 million tracklets from 1999 to 2026, only the three nights of ELC000Q lie in the error region. No other tracklet does, with any motion; ten moved copies give 0 each. No MPC orbit or comet on its own last day, no published place (the nearest, EUCC0014, is 2.6' off), no orbit of like shape.
 - **C35, repeated with the CFHT places** (a 29.80, e 0.372, i 30.10, q 18.71). The lists of 2025 and 2026 are now a strong test, and they hold nothing: no orbit on its own last day, no tracklet, no published place (the nearest is 23' off).
-- **C57** (S2 1-2; ZTF sum of 2018, S/N 8.4; a 33 (30 to 39), e 0.48, i 19.8, node 75.7, r 19.2 au): nothing listed fits. Nearest orbit 11.5' (an asteroid at 2.5 au), nearest distant one 1.4 deg (a comet at 12 au). Orbits of like plane (2016 GB370, 2026 SE12, 2010 XS58, 2025 NQ669) were 53 deg or more away. Two tracklets could be joined on paper (P10dgZK of 2014, ZTF2WrU of 2023), but they move 500 to 700" a day where the orbit asks for 95 to 160", so they are asteroids. The orbit is loose: 8' in 2020, 31' in 2022, 1.4 deg in 2024, so later lists test it weakly.
+- **C57** (S2 1-2; ZTF sum of 2018, S/N 8.4; a 33 (30 to 39), e 0.48, i 19.8, node 75.7, r 19.2 au): nothing listed fits. Nearest orbit 11.5' (an asteroid at 2.5 au), nearest distant one 1.4 deg (a comet at 12 au). JPL on 27 August and 16 September 2018: only asteroids that move 7 times faster, (656466) 95" away and 2022 FV17 181" away; SkyBoT agrees for the second date and failed for the first. Orbits of like plane (2016 GB370, 2026 SE12, 2010 XS58, 2025 NQ669) were 53 deg or more away. Two tracklets could be joined on paper (P10dgZK of 2014, ZTF2WrU of 2023), but they move 500 to 700" a day where the orbit asks for 95 to 160", so they are asteroids. The orbit is loose: 8' in 2020, 31' in 2022, 1.4 deg in 2024, so later lists test it weakly.
 - C35 and this project's A7 have like tilts but different planes (node 353 and 300). None of the five falls on another peak of z 7 or more of the project's fields with the right motion, so none is one of its A-objects.
 - Tracklets from spacecraft are treated by the older programs as seen from the Earth's centre. They were compared again for these five and for C17, C28, C73 and C76 with the parallax (for C35, C44 and C57 from the places of the spacecraft printed in the file): only ELC000Q fits. For the other signals a Euclid or other spacecraft tracklet could have been missed.
 - C25 and C39 have loose orbits: lists of 2024 and later test them weakly.
