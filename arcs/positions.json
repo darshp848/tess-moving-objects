@@ -4,6 +4,70 @@
   "trkSub": "TMOA19",
   "positions": [
    {
+    "image": "1534609p",
+    "stn": "T14",
+    "utc_mid": "2012-03-28T07:25:40.636Z",
+    "ra_deg": 166.2367119,
+    "dec_deg": -0.5817073,
+    "rms_ra": 0.128,
+    "rms_dec": 0.057,
+    "sn": 9.1,
+    "mag": 22.9,
+    "mag_err": 0.12,
+    "band": "r",
+    "exptime_s": 300.09,
+    "program": "12AH07",
+    "expnum": "1534609",
+    "n_gaia": 26,
+    "width_ratio": 0.99,
+    "telescope": "CFHT MegaCam",
+    "chip": "ccd00",
+    "miss_from_old_orbit": [
+     0.08,
+     0.022
+    ],
+    "error_of_old_orbit": [
+     0.05,
+     0.03
+    ],
+    "neighbour_max_fraction": 0.0,
+    "edge_px": 836.3,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "1534610p",
+    "stn": "T14",
+    "utc_mid": "2012-03-28T07:31:28.909Z",
+    "ra_deg": 166.2365405,
+    "dec_deg": -0.5816669,
+    "rms_ra": 0.187,
+    "rms_dec": 0.08,
+    "sn": 8.0,
+    "mag": 22.87,
+    "mag_err": 0.14,
+    "band": "r",
+    "exptime_s": 300.08,
+    "program": "12AH07",
+    "expnum": "1534610",
+    "n_gaia": 25,
+    "width_ratio": 0.91,
+    "telescope": "CFHT MegaCam",
+    "chip": "ccd00",
+    "miss_from_old_orbit": [
+     -0.059,
+     0.049
+    ],
+    "error_of_old_orbit": [
+     0.05,
+     0.03
+    ],
+    "neighbour_max_fraction": 0.0,
+    "edge_px": 834.7,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
     "image": "decam-193623-N20",
     "stn": "W84",
     "utc_mid": "2013-04-03T04:31:15.574Z",
@@ -224,6 +288,102 @@
     ],
     "neighbour_max_fraction": 0.18,
     "edge_px": 563.8,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-414278-N14",
+    "stn": "W84",
+    "utc_mid": "2015-02-25T09:05:17.088Z",
+    "ra_deg": 162.1544978,
+    "dec_deg": -6.7531789,
+    "rms_ra": 0.154,
+    "rms_dec": 0.146,
+    "sn": 5.7,
+    "mag": 22.41,
+    "mag_err": 0.19,
+    "band": "r",
+    "exptime_s": 30.0,
+    "program": "2015A-0110",
+    "expnum": "414278",
+    "n_gaia": 114,
+    "width_ratio": 0.76,
+    "telescope": "Blanco DECam",
+    "chip": "N14",
+    "miss_from_old_orbit": [
+     -0.075,
+     -0.106
+    ],
+    "error_of_old_orbit": [
+     0.46,
+     0.1
+    ],
+    "neighbour_max_fraction": 0.32,
+    "edge_px": 505.5,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-420184-N1",
+    "stn": "W84",
+    "utc_mid": "2015-03-10T04:26:46.642Z",
+    "ra_deg": 161.6571865,
+    "dec_deg": -6.6567139,
+    "rms_ra": 0.089,
+    "rms_dec": 0.083,
+    "sn": 5.4,
+    "mag": 22.18,
+    "mag_err": 0.2,
+    "band": "i",
+    "exptime_s": 30.0,
+    "program": "2015A-0163",
+    "expnum": "420184",
+    "n_gaia": 124,
+    "width_ratio": 1.32,
+    "telescope": "Blanco DECam",
+    "chip": "N1",
+    "miss_from_old_orbit": [
+     -0.045,
+     -0.075
+    ],
+    "error_of_old_orbit": [
+     0.45,
+     0.1
+    ],
+    "neighbour_max_fraction": 0.36,
+    "edge_px": 471.1,
+    "code2_dra": null,
+    "code2_ddec": null
+   },
+   {
+    "image": "decam-420185-N1",
+    "stn": "W84",
+    "utc_mid": "2015-03-10T04:27:45.737Z",
+    "ra_deg": 161.6571703,
+    "dec_deg": -6.656741,
+    "rms_ra": 0.065,
+    "rms_dec": 0.061,
+    "sn": 6.9,
+    "mag": 22.03,
+    "mag_err": 0.16,
+    "band": "i",
+    "exptime_s": 30.0,
+    "program": "2015A-0163",
+    "expnum": "420185",
+    "n_gaia": 129,
+    "width_ratio": 1.31,
+    "telescope": "Blanco DECam",
+    "chip": "N1",
+    "miss_from_old_orbit": [
+     -0.007,
+     -0.194
+    ],
+    "error_of_old_orbit": [
+     0.45,
+     0.1
+    ],
+    "neighbour_max_fraction": 0.35,
+    "edge_px": 715.2,
     "code2_dra": null,
     "code2_ddec": null
    },

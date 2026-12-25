@@ -1,0 +1,6 @@
+"""Frame list (one row per CCD) of SMOKA for given HSC exposures: which CCD holds the predicted place of A13."""
+import sys, re, html, urllib.parse, urllib.request, time
+for exp in sys.argv[1:]:
+    q = [('action', 'Search'), ('object', ''), ('resolver', 'SIMBAD'), ('coordsys', 'Equatorial'), ('equinox', 'J2000'), ('fieldofview', 'off'), ('RadOrRec', 'radius'), ('longitudeC', ''), ('latitudeC', ''), ('radius', '10.0'), ('date_obs', ''), ('exptime', ''), ('observer', ''), ('prop_id', ''), ('frameid', ''), ('exp_id', exp), ('dataset', ''), ('asciitable', 'Ascii'), ('frameorshot', 'Frame'), ('instruments', 'HSC'), ('obs_mod', 'IMAG'), ('data_typ', 'OBJECT'), ('obs_cat', 'Science Observation'), ('bandwidth_type', 'FILTER'), ('band', '')]+[('dispcol', x) for x in 'FRAMEID DATE_OBS OBS_MODE DATA_TYPE OBJECT FILTER RA2000 DEC2000 UT_START EXPTIME EXP_ID'.split()]+[('dispcol2', 'WCS')]+[('orderby', 'FRAMEID'), ('diff', '500'), ('output_equinox', 'J2000'), ('from', '0')]
+    t = urllib.request.urlopen(urllib.request.Request('https://smoka.nao.ac.jp/fssearch', data=urllib.parse.urlencode(q).encode(), headers={'User-Agent': 'python-client'}), timeout=90).read().decode('utf8', 'replace')
+    open(f'/tmp/w/a13/frames_{exp}.txt', 'w').write(html.unescape(re.sub(r'<[^>]*>', '', t))); print(exp, len(t)); time.sleep(1)

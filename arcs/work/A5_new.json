@@ -1,0 +1,256 @@
+{
+ "A5": {
+  "object": "A5",
+  "trkSub": "TMOA05",
+  "positions": [
+   {
+    "image": "c4d_150308_025451",
+    "stn": "W84",
+    "utc_mid": "2015-03-08T02:52:48.660Z",
+    "ra_deg": 109.0335546,
+    "dec_deg": 8.6329104,
+    "rms_ra": 0.04,
+    "rms_dec": 0.041,
+    "sn": 16.4,
+    "mag": 22.03,
+    "mag_err": 0.07,
+    "band": "VR",
+    "exptime_s": 150.0,
+    "program": "2015A-0371",
+    "expnum": "DEC15A_20150306_88029ca-VR-20150308T025133_oi",
+    "n_gaia": 753,
+    "width_ratio": 0.93,
+    "telescope": "Blanco DECam",
+    "chip": "N10",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "miss_east": 0.044,
+    "miss_north": 0.036,
+    "prediction_err": [
+     0.034,
+     0.028
+    ],
+    "miss_chi2_of_2": 1.4,
+    "faults": [
+     "rule 3 rests on one other night and a stack (\"catalogue only\")",
+     "measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone",
+     "magnitude: VR light on the Pan-STARRS r scale"
+    ],
+    "rules": {
+     "1_sn": {
+      "sn": 16.4,
+      "blank_places": 250,
+      "ok": true
+     },
+     "2_width": {
+      "width": 0.93,
+      "stars": [
+       0.99,
+       0.07
+      ],
+      "planted_95": [
+       0.86,
+       1.17
+      ],
+      "axis_ratio": {
+       "ratio": 1.17,
+       "planted_median": 1.14,
+       "planted_975": 1.42,
+       "gaussian_fit": 1.21,
+       "planted_as_long": [
+        0.34,
+        0.28
+       ]
+      },
+      "ok": true
+     },
+     "3_empty": {
+      "nights": [
+       {
+        "night": "2016-03-03",
+        "image": "c4d_160303_024402 and 024659 (raw, chip N10)",
+        "sn_max": 1.3,
+        "object_would_reach": 15,
+        "source": "mpc/A5.json of branch mpc-2, not repeated here"
+       }
+      ],
+      "stand_in": [
+       {
+        "image": "Pan-STARRS DR2 stack",
+        "band": "r",
+        "sn_max": 1.41,
+        "object_would_reach": 11.6,
+        "limit_5sigma": 22.92
+       },
+       {
+        "image": "Pan-STARRS DR2 stack",
+        "band": "i",
+        "sn_max": 0.59,
+        "object_would_reach": 10.3,
+        "limit_5sigma": 22.79
+       }
+      ],
+      "ok": true,
+      "note": "catalogue only: one other night plus a deep stack"
+     },
+     "4_blend": {
+      "source": "no Pan-STARRS stack source within 6 arcsec (r 22.9, i 22.8)",
+      "ok": true
+     },
+     "5_edge": {
+      "px": 208.0,
+      "ok": true
+     },
+     "6_defects": {
+      "masked_within_fwhm": 0,
+      "highest_excess_sigma": 2.0,
+      "ok": true
+     },
+     "7_gaia": {
+      "stars": 753,
+      "scatter": [
+       0.017,
+       0.024
+      ],
+      "order": 3,
+      "ok": true
+     },
+     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "9_second_code": "not done by this helper",
+     "c_chance": {
+      "expected": 0.000585,
+      "both_exposures": 0.000248,
+      "vanished": 40,
+      "starlike": 967,
+      "area_arcsec2": 483678.0,
+      "note": "upper limit: sources fainter than the Pan-STARRS stack count as vanished; none of them is brighter than 0.7 of the object"
+     }
+    }
+   },
+   {
+    "image": "c4d_150308_025752",
+    "stn": "W84",
+    "utc_mid": "2015-03-08T02:55:47.353Z",
+    "ra_deg": 109.0335375,
+    "dec_deg": 8.6329059,
+    "rms_ra": 0.04,
+    "rms_dec": 0.041,
+    "sn": 15.4,
+    "mag": 21.96,
+    "mag_err": 0.07,
+    "band": "VR",
+    "exptime_s": 150.0,
+    "program": "2015A-0371",
+    "expnum": "DEC15A_20150306_88029ca-VR-20150308T025432_oi",
+    "n_gaia": 750,
+    "width_ratio": 1.13,
+    "telescope": "Blanco DECam",
+    "chip": "N10",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "miss_east": 0.05,
+    "miss_north": -0.01,
+    "prediction_err": [
+     0.034,
+     0.028
+    ],
+    "miss_chi2_of_2": 0.9,
+    "faults": [
+     "rule 3 rests on one other night and a stack (\"catalogue only\")",
+     "measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone",
+     "magnitude: VR light on the Pan-STARRS r scale"
+    ],
+    "rules": {
+     "1_sn": {
+      "sn": 15.4,
+      "blank_places": 250,
+      "ok": true
+     },
+     "2_width": {
+      "width": 1.13,
+      "stars": [
+       0.94,
+       0.1
+      ],
+      "planted_95": [
+       0.84,
+       1.16
+      ],
+      "axis_ratio": {
+       "ratio": 1.17,
+       "planted_median": 1.13,
+       "planted_975": 1.32,
+       "gaussian_fit": 1.26,
+       "planted_as_long": [
+        0.25,
+        0.123
+       ]
+      },
+      "ok": true
+     },
+     "3_empty": {
+      "nights": [
+       {
+        "night": "2016-03-03",
+        "image": "c4d_160303_024402 and 024659 (raw, chip N10)",
+        "sn_max": 1.3,
+        "object_would_reach": 15,
+        "source": "mpc/A5.json of branch mpc-2, not repeated here"
+       }
+      ],
+      "stand_in": [
+       {
+        "image": "Pan-STARRS DR2 stack",
+        "band": "r",
+        "sn_max": 1.41,
+        "object_would_reach": 11.6,
+        "limit_5sigma": 22.92
+       },
+       {
+        "image": "Pan-STARRS DR2 stack",
+        "band": "i",
+        "sn_max": 0.59,
+        "object_would_reach": 10.3,
+        "limit_5sigma": 22.79
+       }
+      ],
+      "ok": true,
+      "note": "catalogue only: one other night plus a deep stack"
+     },
+     "4_blend": {
+      "source": "no Pan-STARRS stack source within 6 arcsec (r 22.9, i 22.8)",
+      "ok": true
+     },
+     "5_edge": {
+      "px": 290.0,
+      "ok": true
+     },
+     "6_defects": {
+      "masked_within_fwhm": 0,
+      "highest_excess_sigma": 1.6,
+      "ok": true
+     },
+     "7_gaia": {
+      "stars": 750,
+      "scatter": [
+       0.017,
+       0.023
+      ],
+      "order": 3,
+      "ok": true
+     },
+     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "9_second_code": "not done by this helper",
+     "c_chance": {
+      "expected": 0.000547,
+      "both_exposures": 0.000248,
+      "vanished": 43,
+      "starlike": 1062,
+      "area_arcsec2": 555376.0,
+      "note": "upper limit: sources fainter than the Pan-STARRS stack count as vanished; none of them is brighter than 0.7 of the object"
+     }
+    }
+   }
+  ]
+ }
+}

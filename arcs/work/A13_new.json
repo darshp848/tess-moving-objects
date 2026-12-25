@@ -1,0 +1,46 @@
+{
+ "A13": {
+  "object": "A13",
+  "trkSub": "TMOA13",
+  "positions": [],
+  "note": "No single exposure outside the known list passed arcs/RULES.md. See A13_exposures.json and A13_notes.md.",
+  "tests_not_accepted": {
+   "what": "Mt Lemmon, sums of four 30 s exposures, places from archive-hunt; compared with the orbit from the 10 old positions alone",
+   "rows": [
+    {
+     "utc_mid": "2020-12-19T08:40:45Z",
+     "stn": "G96",
+     "ra_deg": 120.8406,
+     "dec_deg": 40.38,
+     "rms": 0.3,
+     "sn": 6.2,
+     "miss_east_arcsec": 1.7,
+     "miss_north_arcsec": -0.62,
+     "chi2_of_2": 5.0
+    },
+    {
+     "utc_mid": "2021-02-15T06:05:54Z",
+     "stn": "G96",
+     "ra_deg": 119.25497,
+     "dec_deg": 40.61999,
+     "rms": 0.32,
+     "sn": 5.8,
+     "miss_east_arcsec": 0.56,
+     "miss_north_arcsec": 0.42,
+     "chi2_of_2": 2.7
+    },
+    {
+     "utc_mid": "2024-03-12T05:22:21Z",
+     "stn": "G96",
+     "ra_deg": 126.03415,
+     "dec_deg": 39.30006,
+     "rms": 0.33,
+     "sn": 5.1,
+     "miss_east_arcsec": 2.21,
+     "miss_north_arcsec": -0.1,
+     "chi2_of_2": 2.5
+    }
+   ]
+  }
+ }
+}

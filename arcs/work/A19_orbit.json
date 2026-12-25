@@ -1,0 +1,392 @@
+{
+ "old": {
+  "positions": 8,
+  "nights": 6,
+  "first": "2018-03-12T06:27:30.371",
+  "last": "2020-02-01T08:36:02.165",
+  "chi2": 10.83,
+  "dof": 10,
+  "chance": 0.3708,
+  "rms_arcsec": 0.0408,
+  "largest_residual_sigma": 1.79,
+  "epoch_jd_tdb": 2458508.5,
+  "elements": {
+   "r": [
+    25.271913,
+    0.00024
+   ],
+   "a": [
+    264.831852,
+    0.253351
+   ],
+   "e": [
+    0.924136,
+    7.4e-05
+   ],
+   "i": [
+    108.223503,
+    0.000139
+   ],
+   "q": [
+    20.091329,
+    0.000612
+   ]
+  },
+  "range_3sigma": {
+   "r": [
+    25.27099,
+    25.27284
+   ],
+   "a": [
+    263.83828,
+    265.83321
+   ],
+   "e": [
+    0.92385,
+    0.92443
+   ],
+   "i": [
+    108.22295,
+    108.22405
+   ],
+   "q": [
+    20.08883,
+    20.09383
+   ]
+  },
+  "groups": [
+   {
+    "group": "2018-03-12 to 2018-03-12",
+    "nights": 1,
+    "shift_3sigma_arcsec": 5.86,
+    "across": 0.4,
+    "fitted": [
+     0.955,
+     1.578
+    ],
+    "fitted_sigma": 0.9
+   },
+   {
+    "group": "2019-01-26 to 2019-02-16",
+    "nights": 4,
+    "shift_3sigma_arcsec": 17.34,
+    "across": 0.21,
+    "fitted": [
+     -2.064,
+     -3.486
+    ],
+    "fitted_sigma": 0.7
+   },
+   {
+    "group": "2020-02-01 to 2020-02-01",
+    "nights": 1,
+    "shift_3sigma_arcsec": 7.21,
+    "across": 0.43,
+    "fitted": [
+     -1.241,
+     -2.153
+    ],
+    "fitted_sigma": 1.0
+   }
+  ],
+  "nights_left_out": [
+   {
+    "night": "2018-03-12 W84",
+    "miss": 1.817,
+    "expected": 1.952,
+    "chance": 0.513
+   },
+   {
+    "night": "2019-01-26 W84",
+    "miss": 0.079,
+    "expected": 0.026,
+    "chance": 0.462
+   },
+   {
+    "night": "2019-01-28 W84",
+    "miss": 0.104,
+    "expected": 0.027,
+    "chance": 0.106
+   },
+   {
+    "night": "2019-01-29 W84",
+    "miss": 0.069,
+    "expected": 0.034,
+    "chance": 0.42
+   },
+   {
+    "night": "2019-02-16 W84",
+    "miss": 0.062,
+    "expected": 0.024,
+    "chance": 0.555
+   },
+   {
+    "night": "2020-02-01 W84",
+    "miss": 2.485,
+    "expected": 2.402,
+    "chance": 0.586
+   }
+  ],
+  "april_2027": {
+   "utc": "2027-04-15T00:00:00",
+   "ra": 118.81513,
+   "dec": -38.81806,
+   "err": [
+    3.41,
+    0.364
+   ]
+  }
+ },
+ "old + new": {
+  "positions": 22,
+  "nights": 14,
+  "first": "2012-03-28T07:25:40.636",
+  "last": "2021-01-26T05:33:30.216",
+  "chi2": 21.3,
+  "dof": 38,
+  "chance": 0.9869,
+  "rms_arcsec": 0.0462,
+  "largest_residual_sigma": 2.02,
+  "epoch_jd_tdb": 2458508.5,
+  "elements": {
+   "r": [
+    25.271832,
+    0.000127
+   ],
+   "a": [
+    264.802265,
+    0.080727
+   ],
+   "e": [
+    0.924128,
+    2.3e-05
+   ],
+   "i": [
+    108.22355,
+    3.2e-05
+   ],
+   "q": [
+    20.091133,
+    0.000185
+   ]
+  },
+  "range_3sigma": {
+   "r": [
+    25.27145,
+    25.27222
+   ],
+   "a": [
+    264.56215,
+    265.04277
+   ],
+   "e": [
+    0.92406,
+    0.92419
+   ],
+   "i": [
+    108.22345,
+    108.22364
+   ],
+   "q": [
+    20.09057,
+    20.0917
+   ]
+  },
+  "groups": [
+   {
+    "group": "2012-03-28 to 2012-03-28",
+    "nights": 1,
+    "shift_3sigma_arcsec": 0.34,
+    "across": 0.19,
+    "fitted": [
+     0.035,
+     0.052
+    ],
+    "fitted_sigma": 0.8
+   },
+   {
+    "group": "2013-04-03 to 2013-04-03",
+    "nights": 1,
+    "shift_3sigma_arcsec": 0.29,
+    "across": 0.27,
+    "fitted": [
+     -0.074,
+     -0.025
+    ],
+    "fitted_sigma": 0.8
+   },
+   {
+    "group": "2014-03-04 to 2014-03-05",
+    "nights": 2,
+    "shift_3sigma_arcsec": 0.15,
+    "across": 0.12,
+    "fitted": [
+     0.014,
+     0.016
+    ],
+    "fitted_sigma": 0.5
+   },
+   {
+    "group": "2015-02-25 to 2015-03-10",
+    "nights": 2,
+    "shift_3sigma_arcsec": 0.16,
+    "across": 0.15,
+    "fitted": [
+     -0.006,
+     -0.091
+    ],
+    "fitted_sigma": 1.8
+   },
+   {
+    "group": "2018-03-12 to 2018-03-12",
+    "nights": 1,
+    "shift_3sigma_arcsec": 0.13,
+    "across": 0.11,
+    "fitted": [
+     0.017,
+     0.013
+    ],
+    "fitted_sigma": 0.5
+   },
+   {
+    "group": "2019-01-26 to 2019-02-16",
+    "nights": 4,
+    "shift_3sigma_arcsec": 0.09,
+    "across": 0.08,
+    "fitted": [
+     -0.011,
+     0.007
+    ],
+    "fitted_sigma": 0.5
+   },
+   {
+    "group": "2019-06-06 to 2019-06-06",
+    "nights": 1,
+    "shift_3sigma_arcsec": 0.38,
+    "across": 0.29,
+    "fitted": [
+     0.039,
+     0.055
+    ],
+    "fitted_sigma": 0.7
+   },
+   {
+    "group": "2020-02-01 to 2020-02-01",
+    "nights": 1,
+    "shift_3sigma_arcsec": 0.11,
+    "across": 0.11,
+    "fitted": [
+     0.005,
+     0.0
+    ],
+    "fitted_sigma": 0.1
+   },
+   {
+    "group": "2021-01-26 to 2021-01-26",
+    "nights": 1,
+    "shift_3sigma_arcsec": 0.2,
+    "across": 0.13,
+    "fitted": [
+     -0.023,
+     -0.04
+    ],
+    "fitted_sigma": 0.7
+   }
+  ],
+  "nights_left_out": [
+   {
+    "night": "2012-03-28 T14",
+    "miss": 0.058,
+    "expected": 0.05,
+    "chance": 0.882
+   },
+   {
+    "night": "2013-04-03 W84",
+    "miss": 0.078,
+    "expected": 0.031,
+    "chance": 0.718
+   },
+   {
+    "night": "2014-03-04 W84",
+    "miss": 0.028,
+    "expected": 0.031,
+    "chance": 0.943
+   },
+   {
+    "night": "2014-03-05 W84",
+    "miss": 0.045,
+    "expected": 0.028,
+    "chance": 0.907
+   },
+   {
+    "night": "2015-02-25 W84",
+    "miss": 0.066,
+    "expected": 0.021,
+    "chance": 0.912
+   },
+   {
+    "night": "2015-03-10 W84",
+    "miss": 0.077,
+    "expected": 0.022,
+    "chance": 0.324
+   },
+   {
+    "night": "2018-03-12 W84",
+    "miss": 0.007,
+    "expected": 0.031,
+    "chance": 0.615
+   },
+   {
+    "night": "2019-01-26 W84",
+    "miss": 0.071,
+    "expected": 0.018,
+    "chance": 0.499
+   },
+   {
+    "night": "2019-01-28 W84",
+    "miss": 0.082,
+    "expected": 0.018,
+    "chance": 0.194
+   },
+   {
+    "night": "2019-01-29 W84",
+    "miss": 0.055,
+    "expected": 0.02,
+    "chance": 0.422
+   },
+   {
+    "night": "2019-02-16 W84",
+    "miss": 0.059,
+    "expected": 0.015,
+    "chance": 0.549
+   },
+   {
+    "night": "2019-06-06 W84",
+    "miss": 0.068,
+    "expected": 0.082,
+    "chance": 0.784
+   },
+   {
+    "night": "2020-02-01 W84",
+    "miss": 0.005,
+    "expected": 0.019,
+    "chance": 0.989
+   },
+   {
+    "night": "2021-01-26 W84",
+    "miss": 0.046,
+    "expected": 0.055,
+    "chance": 0.778
+   }
+  ],
+  "april_2027": {
+   "utc": "2027-04-15T00:00:00",
+   "ra": 118.81491,
+   "dec": -38.8181,
+   "err": [
+    0.44,
+    0.092
+   ]
+  }
+ }
+}

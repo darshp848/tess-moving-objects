@@ -1,0 +1,45 @@
+{
+ "lemmon_t": 1.1,
+ "lemmon_1sigma": [
+  1.0,
+  1.2
+ ],
+ "chi2_at_best": 17.2,
+ "chi2_at_old_orbit": 86.1,
+ "chi2_at_panstarrs_orbit": 19.5,
+ "numbers": 6,
+ "chance_at_panstarrs_orbit": 0.003,
+ "panstarrs_t": [
+  0.88,
+  0.09
+ ],
+ "misses_at_panstarrs_orbit": [
+  [
+   1.05,
+   -0.51
+  ],
+  [
+   0.02,
+   0.49
+  ],
+  [
+   0.24,
+   0.4
+  ]
+ ],
+ "misses_at_old_orbit": [
+  [
+   1.7,
+   -0.62
+  ],
+  [
+   0.56,
+   0.42
+  ],
+  [
+   2.21,
+   -0.1
+  ]
+ ],
+ "note": "errors of the night places as given in extra_mt_lemmon.md; sums, not single images"
+}

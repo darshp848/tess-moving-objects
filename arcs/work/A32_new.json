@@ -1,0 +1,343 @@
+{
+ "A32": {
+  "object": "A32",
+  "trkSub": "TMOA32",
+  "positions": [
+   {
+    "image": "789146p",
+    "stn": "T14",
+    "utc_mid": "2005-04-15T06:01:35.275Z",
+    "ra_deg": 134.8680974,
+    "dec_deg": -3.8197281,
+    "rms_ra": 0.036,
+    "rms_dec": 0.034,
+    "sn": 13.6,
+    "mag": 23.12,
+    "mag_err": 0.08,
+    "band": "i",
+    "exptime_s": 615.07,
+    "program": "05AL02",
+    "expnum": "789146",
+    "n_gaia": 30,
+    "width_ratio": 0.83,
+    "telescope": "CFHT MegaCam",
+    "chip": "ccd27",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "miss_east": 0.148,
+    "miss_north": -0.03,
+    "prediction_err": [
+     0.621,
+     0.392
+    ],
+    "miss_chi2_of_2": 0.6,
+    "faults": [
+     "brighter than the prediction by about 0.4 mag in i (color of the object is not well known)"
+    ],
+    "rules": {
+     "1_sn": {
+      "sn": 13.6,
+      "blank_places": 250,
+      "ok": true
+     },
+     "2_width": {
+      "width": 0.83,
+      "stars": [
+       1.0,
+       0.04
+      ],
+      "planted_95": [
+       0.79,
+       1.27
+      ],
+      "axis_ratio": {
+       "ratio": 1.28,
+       "planted_median": 1.16,
+       "planted_975": 1.44,
+       "gaussian_fit": 1.51,
+       "planted_as_long": [
+        0.125,
+        0.037
+       ]
+      },
+      "ok": true
+     },
+     "3_empty": {
+      "nights": [
+       {
+        "night": "2005-12-27",
+        "image": "831433p",
+        "band": "i",
+        "sn_max": 0.82,
+        "object_would_reach": 9.4,
+        "limit_5sigma": 23.81
+       },
+       {
+        "night": "2005-12-27",
+        "image": "831435p",
+        "band": "i",
+        "sn_max": 1.87,
+        "object_would_reach": 13.1,
+        "limit_5sigma": 24.17
+       },
+       {
+        "night": "2005-12-28",
+        "image": "831547p",
+        "band": "r",
+        "sn_max": 1.42,
+        "object_would_reach": 16.1,
+        "limit_5sigma": 24.39
+       },
+       {
+        "night": "2005-12-28",
+        "image": "831548p",
+        "band": "r",
+        "sn_max": 2.06,
+        "object_would_reach": 18.7,
+        "limit_5sigma": 24.55
+       },
+       {
+        "night": "2005-12-28",
+        "image": "831557p",
+        "band": "g",
+        "sn_max": 1.83,
+        "object_would_reach": 39.5,
+        "limit_5sigma": 25.37
+       },
+       {
+        "night": "2008-01-06",
+        "image": "963360p",
+        "band": "r",
+        "sn_max": 2.3,
+        "object_would_reach": 40.6,
+        "limit_5sigma": 25.4
+       },
+       {
+        "night": "2008-05-03",
+        "image": "986924p",
+        "band": "i",
+        "sn_max": 1.83,
+        "object_would_reach": 16.2,
+        "limit_5sigma": 24.4
+       },
+       {
+        "night": "2008-05-04",
+        "image": "987069p",
+        "band": "i",
+        "sn_max": 2.43,
+        "object_would_reach": 16.4,
+        "limit_5sigma": 24.41
+       }
+      ],
+      "rule": "highest S/N within 1 arcsec below 3.5",
+      "ok": true
+     },
+     "4_blend": {
+      "source": "nearest fixed light: about 2.9 to 3.3 arcsec away, r about 23.8; within 2 arcsec nothing above S/N 3.3 (g 25.8, r 25.9, i 25.0)",
+      "ok": true
+     },
+     "5_edge": {
+      "px": 563.0,
+      "ok": true
+     },
+     "6_defects": {
+      "masked_within_fwhm": 0,
+      "highest_excess_sigma": 2.2,
+      "ok": true
+     },
+     "7_gaia": {
+      "stars": 30,
+      "scatter": [
+       0.008,
+       0.006
+      ],
+      "order": 2,
+      "ok": true
+     },
+     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "9_second_code": "not done by this helper",
+     "c_chance": {
+      "expected": 0.0,
+      "upper_with_one_more": 0.000181,
+      "vanished": 0,
+      "starlike": 229,
+      "area_arcsec2": 57057.0,
+      "region_arcsec2": 10.3,
+      "other_nights": [
+       "831435p",
+       "986924p"
+      ]
+     }
+    }
+   },
+   {
+    "image": "789147p",
+    "stn": "T14",
+    "utc_mid": "2005-04-15T06:13:48.838Z",
+    "ra_deg": 134.8680529,
+    "dec_deg": -3.8196452,
+    "rms_ra": 0.05,
+    "rms_dec": 0.046,
+    "sn": 9.3,
+    "mag": 23.37,
+    "mag_err": 0.12,
+    "band": "i",
+    "exptime_s": 615.08,
+    "program": "05AL02",
+    "expnum": "789147",
+    "n_gaia": 20,
+    "width_ratio": 1.11,
+    "telescope": "CFHT MegaCam",
+    "chip": "ccd27",
+    "code2_dra": null,
+    "code2_ddec": null,
+    "miss_east": 0.146,
+    "miss_north": -0.054,
+    "prediction_err": [
+     0.621,
+     0.392
+    ],
+    "miss_chi2_of_2": 0.2,
+    "faults": [
+     "same night as 789146p, 12 minutes later",
+     "brighter than the prediction by about 0.2 mag"
+    ],
+    "rules": {
+     "1_sn": {
+      "sn": 9.3,
+      "blank_places": 250,
+      "ok": true
+     },
+     "2_width": {
+      "width": 1.11,
+      "stars": [
+       1.0,
+       0.03
+      ],
+      "planted_95": [
+       0.78,
+       1.42
+      ],
+      "axis_ratio": {
+       "ratio": 1.04,
+       "planted_median": 1.19,
+       "planted_975": 1.54,
+       "gaussian_fit": 1.21,
+       "planted_as_long": [
+        0.99,
+        0.707
+       ]
+      },
+      "ok": true
+     },
+     "3_empty": {
+      "nights": [
+       {
+        "night": "2005-12-27",
+        "image": "831433p",
+        "band": "i",
+        "sn_max": 1.34,
+        "object_would_reach": 8.2,
+        "limit_5sigma": 23.91
+       },
+       {
+        "night": "2005-12-27",
+        "image": "831435p",
+        "band": "i",
+        "sn_max": 2.04,
+        "object_would_reach": 11.8,
+        "limit_5sigma": 24.31
+       },
+       {
+        "night": "2005-12-28",
+        "image": "831547p",
+        "band": "r",
+        "sn_max": 1.45,
+        "object_would_reach": 14.8,
+        "limit_5sigma": 24.55
+       },
+       {
+        "night": "2005-12-28",
+        "image": "831548p",
+        "band": "r",
+        "sn_max": 2.59,
+        "object_would_reach": 16.6,
+        "limit_5sigma": 24.68
+       },
+       {
+        "night": "2005-12-28",
+        "image": "831557p",
+        "band": "g",
+        "sn_max": 1.79,
+        "object_would_reach": 31.8,
+        "limit_5sigma": 25.38
+       },
+       {
+        "night": "2008-01-06",
+        "image": "963360p",
+        "band": "r",
+        "sn_max": 1.95,
+        "object_would_reach": 29.5,
+        "limit_5sigma": 25.3
+       },
+       {
+        "night": "2008-05-03",
+        "image": "986924p",
+        "band": "i",
+        "sn_max": 1.52,
+        "object_would_reach": 11.1,
+        "limit_5sigma": 24.24
+       },
+       {
+        "night": "2008-05-04",
+        "image": "987069p",
+        "band": "i",
+        "sn_max": 1.5,
+        "object_would_reach": 11.2,
+        "limit_5sigma": 24.25
+       }
+      ],
+      "rule": "highest S/N within 1 arcsec below 3.5",
+      "ok": true
+     },
+     "4_blend": {
+      "source": "nearest fixed light: about 2.9 to 3.3 arcsec away, r about 23.8; within 2 arcsec nothing above S/N 3.3 (g 25.8, r 25.9, i 25.0)",
+      "ok": true
+     },
+     "5_edge": {
+      "px": 80.0,
+      "ok": true
+     },
+     "6_defects": {
+      "masked_within_fwhm": 0,
+      "highest_excess_sigma": 1.9,
+      "ok": true
+     },
+     "7_gaia": {
+      "stars": 20,
+      "scatter": [
+       0.008,
+       0.006
+      ],
+      "order": 2,
+      "ok": true
+     },
+     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "9_second_code": "not done by this helper",
+     "c_chance": {
+      "expected": 0.0,
+      "upper_with_one_more": 0.000213,
+      "vanished": 0,
+      "starlike": 117,
+      "area_arcsec2": 48550.0,
+      "region_arcsec2": 10.3,
+      "other_nights": [
+       "831435p",
+       "986924p"
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

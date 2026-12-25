@@ -45,3 +45,6 @@ Reason: no single image of another year that can be fetched shows A13 at S/N 5. 
 - Control: the same images and the same search on 300 tracks moved as a whole by 8 to 40 arcsec. The brightest 5% of fluxes per image caused by stars are avoided by leaving out places where the Pan-STARRS stack (deep, all years) has a source within 1.5 arcsec, for the object and the controls alike.
 - **Seen** if the best sum is S/N 6 or more, higher than in all 300 controls, the brightness is within 0.5 mag of the expected one, and both halves (2010 to 2012, 2013 to 2014, or odd and even images if one half is too weak) are positive at S/N 2.5 or more at the same orbit.
 - A sum is not a single exposure. It is never put into `positions.json` or into the main orbit. It is a test of the orbit, given beside the result.
+
+## 25 December 2026, 00:54 UTC: result of that test under the rule as written, and a second form chosen after seeing it
+**As written the test fails one clause.** The sum has S/N 13.4, 0.9 sigma from the old orbit, light 0.64 of the expected; 2 of 300 controls are as high (highest 33.8; 95% are under 3.4). Second form, chosen afterwards: an image is left out at a place where its light is more than 5 sigma above what A13 could give there (a cosmic ray, an asteroid or an unmasked star), for A13 and for the controls alike. Both forms are reported.

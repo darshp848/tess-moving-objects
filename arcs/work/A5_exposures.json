@@ -1,0 +1,256 @@
+[
+ {
+  "utc": "2009 to 2015",
+  "telescope": "Pan-STARRS single warps",
+  "id": "not listed one by one",
+  "band": "griz",
+  "exptime_s": "30-45",
+  "expected_sn": 3.8,
+  "measured_sn_or_limit": null,
+  "status": "listed only",
+  "reason": "object r 22.1, g 22.4, i 21.95; expected S/N at most about 4"
+ },
+ {
+  "utc": "2015-03-08T02:49:50",
+  "telescope": "Blanco DECam",
+  "id": "c4d_150308_025154 (419325)",
+  "band": "VR",
+  "exptime_s": 150,
+  "expected_sn": 16,
+  "measured_sn_or_limit": null,
+  "status": "not usable",
+  "reason": "place 6 px outside chip N10, in the gap"
+ },
+ {
+  "utc": "2015-03-08T02:52:48.660Z",
+  "telescope": "Blanco DECam",
+  "id": "DEC15A_20150306_88029ca-VR-20150308T025133_oi c4d_150308_025451 N10",
+  "band": "VR",
+  "exptime_s": 150.0,
+  "expected_sn": 16,
+  "measured_sn_or_limit": 16.4,
+  "status": "accepted",
+  "reason": "rule 3 rests on one other night and a stack (\"catalogue only\"); measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone; magnitude: VR light on the Pan-STARRS r scale",
+  "miss_arcsec": [
+   0.044,
+   0.036
+  ]
+ },
+ {
+  "utc": "2015-03-08T02:55:47.353Z",
+  "telescope": "Blanco DECam",
+  "id": "DEC15A_20150306_88029ca-VR-20150308T025432_oi c4d_150308_025752 N10",
+  "band": "VR",
+  "exptime_s": 150.0,
+  "expected_sn": 16,
+  "measured_sn_or_limit": 15.4,
+  "status": "accepted",
+  "reason": "rule 3 rests on one other night and a stack (\"catalogue only\"); measured before by session mpc-2 (0.02 arcsec or less from this place) and left out then for rule 3 alone; magnitude: VR light on the Pan-STARRS r scale",
+  "miss_arcsec": [
+   0.05,
+   -0.01
+  ]
+ },
+ {
+  "utc": "2015-10-27T06:41",
+  "telescope": "Blanco DECam",
+  "id": "c4d_151027_064040",
+  "band": "r",
+  "exptime_s": null,
+  "expected_sn": null,
+  "measured_sn_or_limit": null,
+  "status": "not usable",
+  "reason": "engineering exposure (HMap). Only raw. Two raw chips opened for their header map: the place falls about 9800 px from S1, by our estimate off the detectors"
+ },
+ {
+  "utc": "2019-11-13T08:38:50",
+  "telescope": "Blanco DECam",
+  "id": "907302 N25",
+  "band": "z",
+  "exptime_s": 122,
+  "expected_sn": 12,
+  "measured_sn_or_limit": null,
+  "status": "not accepted",
+  "reason": "rules 5 and 6: place 9 px from the chip edge in masked pixels; a source is visible, not measurable"
+ },
+ {
+  "utc": "2020-01-06T07:04:34",
+  "telescope": "Blanco DECam",
+  "id": "925203 S9",
+  "band": "g",
+  "exptime_s": 30,
+  "expected_sn": 8,
+  "measured_sn_or_limit": 3.9,
+  "status": "weak",
+  "reason": "seeing 1.74 arcsec, S/N under 5",
+  "miss_arcsec": [
+   0.143,
+   0.391
+  ]
+ },
+ {
+  "utc": "2020-02-02T02:25:49",
+  "telescope": "Blanco DECam",
+  "id": "928850 S4",
+  "band": "i",
+  "exptime_s": 75,
+  "expected_sn": 22,
+  "measured_sn_or_limit": null,
+  "status": "not accepted",
+  "reason": "rule 4: star of i 16.4 at 1.9 arcsec from the place; there on three other nights"
+ },
+ {
+  "utc": "2021-02-03T05:39:13.483Z",
+  "telescope": "Blanco DECam",
+  "id": "963181 N13",
+  "band": "i",
+  "exptime_s": 206,
+  "expected_sn": 12,
+  "measured_sn_or_limit": 11.5,
+  "status": "not accepted",
+  "reason": "rule 2: axis ratio 1.74 and 1.71 by two methods (limit 1.60); 2 of 100 planted copies are as long. All other rules pass. A faint neighbour could be the reason; not shown",
+  "miss_arcsec": [
+   -0.013,
+   0.011
+  ],
+  "measured": {
+   "image": "c4d_210203_053730",
+   "stn": "W84",
+   "utc_mid": "2021-02-03T05:39:13.483Z",
+   "ra_deg": 115.3761001,
+   "dec_deg": 4.1849217,
+   "rms_ra": 0.085,
+   "rms_dec": 0.076,
+   "sn": 11.5,
+   "mag": 21.99,
+   "mag_err": 0.09,
+   "band": "i",
+   "exptime_s": 206.0,
+   "program": "2021A-0149",
+   "expnum": "DEC21A_AZ20210201_99d9a04-i-20210203T053730_oi",
+   "n_gaia": 516,
+   "width_ratio": 0.92,
+   "telescope": "Blanco DECam",
+   "chip": "N13",
+   "code2_dra": null,
+   "code2_ddec": null,
+   "miss_east": -0.013,
+   "miss_north": 0.011,
+   "prediction_err": [
+    0.015,
+    0.015
+   ],
+   "miss_chi2_of_2": 0.0,
+   "faults": [
+    "poor seeing (1.6 arcsec)",
+    "emptiness: 13 November 2019 shows S/N 3.35 at 0.8 arcsec, just under the limit of 3.5; the two other nights show 2.3 and 2.6"
+   ],
+   "rules": {
+    "1_sn": {
+     "sn": 11.5,
+     "blank_places": 250,
+     "ok": true
+    },
+    "2_width": {
+     "width": 0.92,
+     "stars": [
+      1.0,
+      0.02
+     ],
+     "planted_95": [
+      0.8,
+      1.29
+     ],
+     "axis_ratio": {
+      "ratio": 1.74,
+      "planted_median": 1.18,
+      "planted_975": 1.57,
+      "gaussian_fit": 1.71,
+      "planted_as_long": [
+       0.015,
+       0.02
+      ]
+     },
+     "ok": false
+    },
+    "3_empty": {
+     "nights": [
+      {
+       "night": "2019-11-13",
+       "image": "decam-907300-S9",
+       "band": "z",
+       "sn_max": 3.35,
+       "object_would_reach": 7.9,
+       "limit_5sigma": 22.5
+      },
+      {
+       "night": "2023-01-28",
+       "image": "decam-1167851-N16",
+       "band": "g",
+       "sn_max": 2.32,
+       "object_would_reach": 15.5,
+       "limit_5sigma": 23.22
+      },
+      {
+       "night": "2019-12-11",
+       "image": "decam-916348-N13",
+       "band": "z",
+       "sn_max": 2.55,
+       "object_would_reach": 7.9,
+       "limit_5sigma": 22.49
+      }
+     ],
+     "ok": true
+    },
+    "4_blend": {
+     "source": "within 2 arcsec nothing above S/N 3.4 (z 22.9, g 24.0)",
+     "ok": true
+    },
+    "5_edge": {
+     "px": 638.0,
+     "ok": true
+    },
+    "6_defects": {
+     "masked_within_fwhm": 0,
+     "highest_excess_sigma": 2.5,
+     "ok": true
+    },
+    "7_gaia": {
+     "stars": 516,
+     "scatter": [
+      0.011,
+      0.012
+     ],
+     "order": 3,
+     "ok": true
+    },
+    "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+    "9_second_code": "not done by this helper",
+    "c_chance": {
+     "expected": 0.000182,
+     "upper_with_one_more": 0.000212,
+     "vanished": 6,
+     "starlike": 1129,
+     "area_arcsec2": 233503.0,
+     "region_arcsec2": 7.1,
+     "other_nights": [
+      "decam-907300-S9",
+      "decam-1167851-N16",
+      "decam-916348-N13"
+     ]
+    }
+   }
+  }
+ },
+ {
+  "utc": "2026-04-19T08:20",
+  "telescope": "CFHT MegaCam",
+  "id": "3303518",
+  "band": "CaHK (narrow)",
+  "exptime_s": 200,
+  "expected_sn": 1,
+  "measured_sn_or_limit": null,
+  "status": "listed only",
+  "reason": "expected S/N under 3"
+ }
+]

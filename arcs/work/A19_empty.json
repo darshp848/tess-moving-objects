@@ -1,0 +1,362 @@
+[
+{
+"place": "1534609p",
+"image": "decam-960179-N22",
+"night": "2021-01-26",
+"band": "i",
+"sn_max": 2.3,
+"would_be": 13.4
+},
+{
+"place": "1534610p",
+"image": "decam-960179-N22",
+"night": "2021-01-26",
+"band": "i",
+"sn_max": 2.0,
+"would_be": 12.4
+},
+{
+"place": "1534609p",
+"image": "decam-510956-N15",
+"night": "2016-01-13",
+"band": "z",
+"sn_max": 1.8,
+"would_be": 10.4
+},
+{
+"place": "1534610p",
+"image": "decam-510956-N15",
+"night": "2016-01-13",
+"band": "z",
+"sn_max": 1.8,
+"would_be": 10.6
+},
+{
+"place": "1534609p",
+"image": "decam-723445-N15",
+"night": "2018-02-20",
+"band": "r",
+"sn_max": 1.3,
+"would_be": 15.0
+},
+{
+"place": "1534610p",
+"image": "decam-723445-N15",
+"night": "2018-02-20",
+"band": "r",
+"sn_max": 1.2,
+"would_be": 14.2
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-541928-S21",
+"night": "2016-05-15",
+"band": "r",
+"sn_max": 1.3,
+"would_be": 0.9
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-803699-S25",
+"night": "2018-12-16",
+"band": "g",
+"sn_max": 2.2,
+"would_be": 7.3
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-971503-N22",
+"night": "2021-03-05",
+"band": "i",
+"sn_max": 2.4,
+"would_be": 3.4
+},
+{
+"place": "decam-289629-N19",
+"image": "decam-633965-N4",
+"night": "2017-03-27",
+"band": "g",
+"sn_max": 2.0,
+"would_be": 7.7
+},
+{
+"place": "decam-289670-N19",
+"image": "decam-633965-N4",
+"night": "2017-03-27",
+"band": "g",
+"sn_max": 2.7,
+"would_be": 8.8
+},
+{
+"place": "decam-289711-N19",
+"image": "decam-633965-N4",
+"night": "2017-03-27",
+"band": "g",
+"sn_max": 1.9,
+"would_be": 7.8
+},
+{
+"place": "decam-289797-N19",
+"image": "decam-633965-N4",
+"night": "2017-03-27",
+"band": "g",
+"sn_max": 2.1,
+"would_be": 7.5
+},
+{
+"place": "decam-289843-N19",
+"image": "decam-633965-N4",
+"night": "2017-03-27",
+"band": "g",
+"sn_max": 1.3,
+"would_be": 10.1
+},
+{
+"place": "decam-289885-N19",
+"image": "decam-633965-N4",
+"night": "2017-03-27",
+"band": "g",
+"sn_max": 2.1,
+"would_be": 10.0
+},
+{
+"place": "decam-289629-N19",
+"image": "decam-803330-N3",
+"night": "2018-12-15",
+"band": "g",
+"sn_max": 1.7,
+"would_be": 8.1
+},
+{
+"place": "decam-289670-N19",
+"image": "decam-803330-N3",
+"night": "2018-12-15",
+"band": "g",
+"sn_max": 1.1,
+"would_be": 9.8
+},
+{
+"place": "decam-289711-N19",
+"image": "decam-803330-N3",
+"night": "2018-12-15",
+"band": "g",
+"sn_max": 1.5,
+"would_be": 8.0
+},
+{
+"place": "decam-289797-N19",
+"image": "decam-803330-N3",
+"night": "2018-12-15",
+"band": "g",
+"sn_max": 1.8,
+"would_be": 7.2
+},
+{
+"place": "decam-289843-N19",
+"image": "decam-803330-N3",
+"night": "2018-12-15",
+"band": "g",
+"sn_max": 2.5,
+"would_be": 10.9
+},
+{
+"place": "decam-289885-N19",
+"image": "decam-803330-N3",
+"night": "2018-12-15",
+"band": "g",
+"sn_max": 1.1,
+"would_be": 9.6
+},
+{
+"place": "decam-289629-N19",
+"image": "decam-648014-N3",
+"night": "2017-05-14",
+"band": "z",
+"sn_max": 1.6,
+"would_be": 5.3
+},
+{
+"place": "decam-289670-N19",
+"image": "decam-648014-N3",
+"night": "2017-05-14",
+"band": "z",
+"sn_max": 1.6,
+"would_be": 5.7
+},
+{
+"place": "decam-289711-N19",
+"image": "decam-648014-N3",
+"night": "2017-05-14",
+"band": "z",
+"sn_max": 0.5,
+"would_be": 6.4
+},
+{
+"place": "decam-289797-N19",
+"image": "decam-648014-N3",
+"night": "2017-05-14",
+"band": "z",
+"sn_max": 2.7,
+"would_be": 4.9
+},
+{
+"place": "decam-289843-N19",
+"image": "decam-648014-N3",
+"night": "2017-05-14",
+"band": "z",
+"sn_max": 0.6,
+"would_be": 6.5
+},
+{
+"place": "decam-289885-N19",
+"image": "decam-648014-N3",
+"night": "2017-05-14",
+"band": "z",
+"sn_max": 2.6,
+"would_be": 6.5
+},
+{
+"place": "decam-862902-N3",
+"image": "decam-978632-S16",
+"night": "2021-03-29",
+"band": "i",
+"sn_max": 2.0,
+"would_be": 9.4
+},
+{
+"place": "decam-862902-N3",
+"image": "decam-729393-S19",
+"night": "2018-03-12",
+"band": "r",
+"sn_max": 2.3,
+"would_be": 21.1
+},
+{
+"place": "decam-862902-N3",
+"image": "decam-823870-S19",
+"night": "2019-02-16",
+"band": "i",
+"sn_max": 1.9,
+"would_be": 11.4
+},
+{
+"place": "decam-960161-S26",
+"image": "decam-626875-N9",
+"night": "2017-03-07",
+"band": "r",
+"sn_max": 1.0,
+"would_be": 23.8
+},
+{
+"place": "decam-960161-S26",
+"image": "decam-630262-N9",
+"night": "2017-03-15",
+"band": "i",
+"sn_max": 1.4,
+"would_be": 21.5
+},
+{
+"place": "decam-960161-S26",
+"image": "decam-605760-N24",
+"night": "2016-12-31",
+"band": "r",
+"sn_max": 1.6,
+"would_be": 23.8
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-803692-N28",
+"night": "2018-12-16",
+"band": "g",
+"sn_max": 1.9,
+"would_be": 5.8
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-986904-S7",
+"night": "2021-04-20",
+"band": "i",
+"sn_max": 0.5,
+"would_be": 3.7
+},
+{
+"place": "decam-193623-N20",
+"image": "decam-743007-N12",
+"night": "2018-05-06",
+"band": "g",
+"sn_max": 0.8,
+"would_be": 3.3
+},
+{
+"place": "decam-414278-N14",
+"image": "decam-541753-S28",
+"night": "2016-05-13",
+"band": "r",
+"sn_max": 1.1,
+"would_be": 5.8
+},
+{
+"place": "decam-414278-N14",
+"image": "decam-803306-S30",
+"night": "2018-12-15",
+"band": "g",
+"sn_max": 1.8,
+"would_be": 11.1
+},
+{
+"place": "decam-414278-N14",
+"image": "decam-634373-S27",
+"night": "2017-03-28",
+"band": "g",
+"sn_max": 1.8,
+"would_be": 11.8
+},
+{
+"place": "decam-420184-N1",
+"image": "decam-802989-N23",
+"night": "2018-12-14",
+"band": "g",
+"sn_max": 1.9,
+"would_be": 9.8
+},
+{
+"place": "decam-420185-N1",
+"image": "decam-802989-N23",
+"night": "2018-12-14",
+"band": "g",
+"sn_max": 2.5,
+"would_be": 13.5
+},
+{
+"place": "decam-420184-N1",
+"image": "decam-625690-N24",
+"night": "2017-03-04",
+"band": "g",
+"sn_max": 2.0,
+"would_be": 10.4
+},
+{
+"place": "decam-420185-N1",
+"image": "decam-625690-N24",
+"night": "2017-03-04",
+"band": "g",
+"sn_max": 1.8,
+"would_be": 12.0
+},
+{
+"place": "decam-420184-N1",
+"image": "decam-634373-S29",
+"night": "2017-03-28",
+"band": "g",
+"sn_max": 1.3,
+"would_be": 10.8
+},
+{
+"place": "decam-420185-N1",
+"image": "decam-634373-S29",
+"night": "2017-03-28",
+"band": "g",
+"sn_max": 1.1,
+"would_be": 11.1
+}
+]

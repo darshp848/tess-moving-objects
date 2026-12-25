@@ -49,6 +49,7 @@ def load(fid):
         f.update(gain=v['gain']*float(h0['EXPTIME']) if v['persec'] else v['gain'], chip=v['chip'], stn=v['stn'], band=v['band'], start=h0['DATE-OBS'], exp=float(h0['EXPTIME']),
                  program=h0['PROPID'], expnum=h0.get('FILENAME'), scale=v['scale'],
                  url='https://www.legacysurvey.org/viewer/image-data/%s/%s/' % (v['lay'], BOK[fid]), order=(1, 2, 3))
+        if iv.shape != d.shape: iv = np.ones(d.shape)          # some 2015 weight maps are 2 pixels larger than the image; the mask file alone is used then
         mask = (dq != 0) | (iv <= 0) | ~np.isfinite(d)
         f['hardmask'] = mask
         f['x0'], f['y0'], f['nx'], f['ny'] = 0, 0, d.shape[1], d.shape[0]

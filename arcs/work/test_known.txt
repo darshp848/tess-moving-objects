@@ -1,0 +1,20 @@
+DES=2002 MS4; at dates of A13 chi2 15.2 of 14 {'r': 46.7618, 'a': 41.8146, 'e': 0.1422, 'i': 17.6692, 'q': 35.8675}
+   2002-03-01 miss E -3.70 N -0.82 arcsec error 17.91 0.24 sigma 0.69
+   2005-03-01 miss E -2.29 N -0.56 arcsec error 11.07 0.20 sigma 0.68
+   2008-03-01 miss E -1.21 N -0.34 arcsec error 5.83 0.15 sigma 0.65
+   2011-03-01 miss E -0.48 N -0.17 arcsec error 2.23 0.10 sigma 0.60
+   2014-03-01 miss E -0.10 N -0.05 arcsec error 0.31 0.06 sigma 0.50
+   2017-03-01 miss E -0.07 N -0.00 arcsec error 0.09 0.01 sigma 0.73
+   2021-03-01 miss E -0.60 N -0.06 arcsec error 2.49 0.06 sigma 0.89
+   2024-03-01 miss E -1.44 N -0.20 arcsec error 6.41 0.11 sigma 0.85
+   2026-03-01 miss E -2.21 N -0.35 arcsec error 10.03 0.14 sigma 0.83
+DES=2008 KV42; at dates of A19 chi2 13.0 of 10 {'r': 26.1432, 'a': 41.6231, 'e': 0.4926, 'i': 103.397, 'q': 21.1196}
+   2002-03-01 miss E -1.02 N 7.73 arcsec error 10.92 0.27 sigma 0.73
+   2005-03-01 miss E -0.75 N 5.77 arcsec error 8.19 0.24 sigma 0.72
+   2008-03-01 miss E -0.51 N 3.92 arcsec error 5.62 0.20 sigma 0.71
+   2011-03-01 miss E -0.29 N 2.28 arcsec error 3.33 0.16 sigma 0.70
+   2014-03-01 miss E -0.12 N 0.95 arcsec error 1.46 0.11 sigma 0.67
+   2017-03-01 miss E -0.01 N 0.13 arcsec error 0.25 0.05 sigma 0.58
+   2021-03-01 miss E -0.05 N 0.28 arcsec error 0.21 0.07 sigma 1.35
+   2024-03-01 miss E -0.41 N 1.71 arcsec error 1.82 0.15 sigma 0.98
+   2026-03-01 miss E -1.04 N 3.41 arcsec error 3.88 0.21 sigma 0.94

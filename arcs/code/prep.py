@@ -29,7 +29,7 @@ def chip(i):
 def cats(n, ra, dec, r=.24):
     f = W + f'cat/gaia_{n}.csv'
     if not os.path.exists(f):
-        q = f"SELECT source_id,ra,dec,ra_error,dec_error,pmra,pmdec,pmra_error,pmdec_error,parallax,ruwe,phot_g_mean_mag,bp_rp FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT(ra,dec),CIRCLE({ra:.4f},{dec:.4f},{r}))"; b = get('https://gea.esac.esa.int/tap-server/tap/sync', post=dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q, MAXREC=200000))
+        q = f"SELECT source_id,ra,dec,ra_error,dec_error,pmra,pmdec,pmra_error,pmdec_error,parallax,ruwe,phot_g_mean_mag,bp_rp FROM gaia_dr3.gaia_source WHERE 't'=q3c_radial_query(ra,dec,{ra:.4f},{dec:.4f},{r})"; b = get('https://datalab.noirlab.edu/tap/sync', post=dict(REQUEST='doQuery', LANG='ADQL', FORMAT='csv', QUERY=q, MAXREC=200000), t=60)     # Data Lab's copy of Gaia DR3; the ESA archive answered 429 (too many requests) at 00:43 UTC and is left alone
         if isinstance(b, bytes) and b[:9] == b'source_id': open(f, 'wb').write(b)
         else: print('gaia failed', n, b[:80])
     f = W + f'cat/ps1_{n}.csv'; c = 'raMean,decMean,nDetections,qualityFlag,' + ','.join(f'{x}MeanPSFMag,{x}MeanPSFMagErr,{x}MeanPSFMagNpt,{x}MeanKronMag' for x in 'griz')
@@ -49,4 +49,4 @@ if __name__ == '__main__':
         else:
             ra, de, C = pred.at(s, f, [mid], [stn]); e = np.sqrt(np.linalg.eigvalsh(C[0])); v.update(target=o, ra=float(ra[0]), dec=float(de[0]), err=[float(e[1]), float(e[0])]); x, y = w.all_world2pix(ra[0], de[0], 0); q = fits.getdata(f'{W}img/{i}_dq.fits', 1); a, b = int(round(float(x))), int(round(float(y))); print(i, lay[i], mid[:19], v['band'], 'place %.6f %.6f' % (ra[0], de[0]), 'err', np.round(e[::-1], 2), 'xy %.0f %.0f of %d %d' % (x, y, nx, ny), 'mask codes', sorted(set(q[max(0, b-5):b+6, max(0, a-5):a+6].ravel().tolist())), 'gain', v['gain'], 'sat', v['sat'], flush=True)
         cats(i, cr, cd); View[i] = v
-    old = json.load(open(vf)) if os.path.exists(vf) else {}; old.update({k: View[k] for k in View if k not in old or k in (ks if 'ks' in globals() else ids)}); json.dump(old, open(vf, 'w'), indent=0)    # merge: another run may have added frames
+        old = json.load(open(vf)) if os.path.exists(vf) else {}; old[i] = v; json.dump(old, open(vf + '.new', 'w'), indent=0); os.replace(vf + '.new', vf)      # saved after every frame; another run may have added some
