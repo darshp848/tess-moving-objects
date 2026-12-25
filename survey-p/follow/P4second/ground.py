@@ -129,4 +129,53 @@ def lists():
     for o in out: print(o['night'], len(o['images']), o['images'][0]['exptime'], Time(o['jd'], format='jd').iso[:16], o['ra'], o['dec'])
 
 
+def legacy(ra, de):
+    """Legacy Surveys DR10 catalogue sources near a place, through the viewer."""
+    try: q = fi.get('https://www.legacysurvey.org/viewer/ls-dr10/cat.json', dict(ralo=ra - .0012, rahi=ra + .0012, declo=de - .0011, dechi=de + .0011), tries=2).json(); return [(round(float(np.hypot((a[0] - ra) * np.cos(np.radians(de)), a[1] - de) * 3600), 1), round(22.5 - 2.5 * np.log10(max(f.get('r', 0), 1e-3)), 1)) for a, f in zip(q['rd'], q['fluxes'])]
+    except Exception as e: return repr(e)[:60]
+
+
+def measure():
+    J = json.load(open(D / 'nights.json')); rg = np.random.default_rng(3); res = []; B = []; todo = J['nights'] + [dict(night=n, archive='DECAM') for n in J['decam'] if n[-1] == 'i']
+    for o in todo:
+        f = D / f"res_{o['night'].replace(' ', '_')}.npz"
+        if o['archive'] == 'G96':
+            r0, d0, jm, V, half, site = o['ra'], o['dec'], o['jd'], o['images'], 320., 'G96'
+            C = [v for v in fi.catch(r0, d0, Time('2019-11-20').jd, Time('2026-11-01').jd, radius=1.) if abs(v['jd'] - jm) > 4 and v['image'][:3] == 'g96']; C.sort(key=lambda v: abs(v['jd'] - jm)); C = C[:12]
+        else:
+            r0, d0 = sky(Y0, T0, Time('2024-08-26 06:30').jd, 'DECAM')[0]; a, w, mj, ex = deframe(o['night'], r0, d0); jm = mj + 2400000.5 + ex / 172800; print(o['night'], 'taken', Time(jm, format='jd').iso[:16], ex); r1 = sky(Y0, T0, jm, 'DECAM')[0]
+            if abs(jm - Time('2024-08-26 06:30').jd) > 2: print('  other date, place then', r1, 'arcsec from the cut', (wrap(r1 - [r0, d0]) * 3600).round()); o['jd'] = jm
+            r0, d0 = r1; V = [dict(archive='DECAM', image=o['night'], jd=jm, mjd=jm - 2400000.5)]; half, site = 200., 'DECAM'; b = [n for n in frames(r0, d0) if n[-1] in 'irz' and n not in J['decam'][4:6]]; b.sort(key=lambda n: 'irz'.index(n[-1])); C = [dict(archive='DECAM', image=n, jd=jm - 900, mjd=57500.) for n in b[:7]]
+        mot = lambda jd: (lambda q: (float(wrap(q[0] - r0) * np.cos(np.radians(d0)) * 3600), float((q[1] - d0) * 3600)))(sky(Y0, T0, jd, site)[0]); N = NightP(V, r0, d0, mot, C, half, o['night'])
+        if not N.I or len(N.R) < 2: print(o['night'], 'not usable', len(N.I), len(N.R), N.why[:3]); continue
+        P = N.rand(1500, rg); X, Y = np.r_[0, P[:, 0]], np.r_[0, P[:, 1]]; F, E, A = N.at(X[:, None] + GX, Y[:, None] + GY); z = F / E; i0 = int(np.argmin(np.hypot(GX, GY))); c = np.isfinite(z).mean(1) > .7; q = z[1:][c[1:]]; md, sd = np.median(q[:, i0]), 1.4826 * np.median(abs(q[:, i0] - np.median(q[:, i0]))); sd = max(sd, 1e-3); zz = (z - md) / sd; mx = np.nanmax(np.where(c[:, None], zz, np.nan), 1); r = mx[1:][c[1:]]; k = int(np.nanargmax(zz[0])) if np.isfinite(zz[0]).any() else 0; st, es = N.static(np.array([0.]), np.array([0.])); fb, eb = F[0, k], E[0, k] * sd; g_ = N.G; gd = np.hypot(wrap(g_[:, 0] - r0) * np.cos(np.radians(d0)), g_[:, 1] - d0) * 3600; fw = np.median([m.fw for m in N.I])
+        d = dict(night=o['night'], site=site, jd=float(np.mean([m.mjd for m in N.I]) + 2400000.5), ra0=r0, dec0=d0, images=len(N.I), other=len(N.R), fwhm=round(float(fw), 2), G5=round(float(22 - 2.5 * np.log10(5 * np.nanmedian(E[1:, i0]) * sd)), 2), exact=float(zz[0, i0]), best=float(mx[0]), dE=float(GX[k]), dN=float(GY[k]), G=float(22 - 2.5 * np.log10(max(fb, 1e-3))), Gerr=float(1.086 * eb / max(fb, 1e-3)), random=len(r), as_high=int((r >= mx[0]).sum()), covered=bool(not np.isfinite(zz[0, i0])), static_sn=float((st / es)[0]), static_flux=float(st[0]), gaia_near=round(float(gd.min()), 1), each=[round(float(v), 2) for v in (A[:, 0, i0] / np.array([m.ef for m in N.I]))], legacy=legacy(r0, d0), f0=float(F[0, i0]), e0=float(E[0, i0] * sd), off=[[round(float(v), 2) for v in m.off * m.ps] for m in N.I])
+        res.append(d); B.append((F[1:, i0][c[1:]] - md * E[1:, i0][c[1:]], E[1:, i0][c[1:]] * sd)); json.dump(res, open(D / 'ground.json', 'w'), indent=1); print({k_: (round(v, 2) if isinstance(v, float) else v) for k_, v in d.items() if k_ not in ('ra0', 'dec0', 'jd', 'off', 'site')}, N.why[:2], flush=True)
+    import pickle; pickle.dump(B, open(D / 'rand.pkl', 'wb')); total()
+
+
+def total():
+    import pickle; R = json.load(open(D / 'ground.json')); B = pickle.load(open(D / 'rand.pkl', 'rb')); rg = np.random.default_rng(5); other = ('2023-10-05', '2025-09-21', '2025-10-28', '2025-12-10')
+    for nm, sel in (('all Mt Lemmon', lambda r: r['site'] == 'G96'), ('named to me', lambda r: r['site'] == 'G96' and r['night'] not in other), ('not named', lambda r: r['night'] in other)):
+        k = [i for i, r in enumerate(R) if sel(r) and not r['covered']]
+        if not k: continue
+        w = np.array([1 / R[i]['e0']**2 for i in k]); s = sum(R[i]['f0'] * a for i, a in zip(k, w)) / w.sum()**.5; T = []
+        for _ in range(1000): j = [rg.integers(len(B[i][0])) for i in k]; f = np.array([B[i][0][q] for i, q in zip(k, j)]); e = np.array([B[i][1][q] for i, q in zip(k, j)]); T.append((f / e**2).sum() / (1 / e**2).sum()**.5)
+        T = np.array(T); print(f'SUM {nm}: {len(k)} nights, S/N {s:.1f}, mean light G {22 - 2.5 * np.log10(max(s / w.sum()**.5, 1e-3)):.2f}; 1000 shifted sets: scatter {T.std():.2f}, highest {T.max():.1f}, as high {(T >= s).sum()}')
+
+
+def fit():
+    """Own orbit from own places of nights seen."""
+    R = [r for r in json.load(open(D / 'ground.json')) if not r['covered'] and r['best'] >= 4 and r['as_high'] < .01 * r['random']]; jd = np.array([r['jd'] for r in R]); O, tdb = zip(*[observer(np.array([r['jd']]), r['site']) for r in R]); O = np.concatenate(O); tdb = np.concatenate(tdb); ra = np.array([r['ra0'] + r['dE'] / 3600 / np.cos(np.radians(r['dec0'])) for r in R]); de = np.array([r['dec0'] + r['dN'] / 3600 for r in R]); sg = np.array([np.hypot(r['fwhm'] / 2.355 * 1.414 / r['best'], .12) for r in R])
+    n = Y0[:3] / np.linalg.norm(Y0[:3]); sc = np.array([.01, .01, .01, 1e-5, 1e-5, 1e-5]); f = lambda p: (lambda q: np.r_[wrap(q[:, 0] - ra) * np.cos(np.radians(de)) * 3600 / sg, (q[:, 1] - de) * 3600 / sg])(radec(Y0 + p * sc, T0, O, tdb)); a = f(np.zeros(6)); print(len(R), 'places; orbit given: chi2', round(float(a @ a), 1), 'for', 2 * len(R), '; rms arcsec', round(float(np.sqrt(np.mean((a * np.r_[sg, sg])**2))), 2))
+    if len(R) < 4: return
+    s = least_squares(f, np.zeros(6), x_scale='jac'); Cv = np.linalg.pinv(s.jac.T @ s.jac); rg = np.random.default_rng(1); Y = Y0 + rg.multivariate_normal(s.x, Cv, 2000) * sc; Y[0] = Y0 + s.x * sc; E = np.array([elem(y) for y in Y]); print('own orbit: chi2', round(2 * s.cost, 1), 'for', 2 * len(R) - 6)
+    for nm, e, b, g in zip(('a', 'e', 'i', 'node', 'q', 'r'), E.T, E[0], elem(Y0)): print(f'  {nm}: {b:.4f}, 95% {np.percentile(e, 2.5):.4f} to {np.percentile(e, 97.5):.4f}; given {g:.4f}')
+    print('residuals of the own orbit, arcsec', [(r['night'], round(float(x * q), 2), round(float(y * q), 2)) for r, x, y, q in zip(R, s.fun[:len(R)], s.fun[len(R):], sg)]); np.save(D / 'own.npy', Y0 + s.x * sc)
+
+
+def elem(y):
+    s = body('sun'); h = np.linalg.solve(ROT, y[:3] - s(T0)); v = np.linalg.solve(ROT, y[3:] - s(T0, 1)); r = np.linalg.norm(h); a = 1 / (2 / r - v @ v / GM); L = np.cross(h, v); e = np.sqrt(max(0, 1 - L @ L / GM / a)); return a, e, np.degrees(np.arccos(L[2] / np.linalg.norm(L))), np.degrees(np.arctan2(L[0], -L[1])) % 360, a * (1 - e), r
+
+
 if __name__ == '__main__': [globals()[a]() for a in sys.argv[1:]]
