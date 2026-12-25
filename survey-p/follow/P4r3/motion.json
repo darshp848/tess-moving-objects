@@ -1,0 +1,142 @@
+{
+ "nights": [
+  {
+   "utc": "2024-09-07 05:41",
+   "images": 4,
+   "moves_arcsec": 1.1,
+   "sn_fixed": 1.6,
+   "sn_moving": 1.7
+  },
+  {
+   "utc": "2024-09-27 06:01",
+   "images": 4,
+   "moves_arcsec": 1.21,
+   "sn_fixed": 4.4,
+   "sn_moving": 4.7
+  },
+  {
+   "utc": "2024-10-04 04:51",
+   "images": 4,
+   "moves_arcsec": 1.06,
+   "sn_fixed": 6.5,
+   "sn_moving": 6.8
+  },
+  {
+   "utc": "2024-10-23 02:27",
+   "images": 4,
+   "moves_arcsec": 1.0,
+   "sn_fixed": 3.6,
+   "sn_moving": 4.1
+  },
+  {
+   "utc": "2023-09-16 05:59",
+   "images": 4,
+   "moves_arcsec": 1.12,
+   "sn_fixed": 4.8,
+   "sn_moving": 4.9
+  },
+  {
+   "utc": "2023-10-11 04:04",
+   "images": 4,
+   "moves_arcsec": 1.0,
+   "sn_fixed": 4.8,
+   "sn_moving": 4.7
+  },
+  {
+   "utc": "2023-11-05 04:41",
+   "images": 4,
+   "moves_arcsec": 0.69,
+   "sn_fixed": 4.4,
+   "sn_moving": 4.6
+  },
+  {
+   "utc": "2023-12-05 03:09",
+   "images": 4,
+   "moves_arcsec": 0.33,
+   "sn_fixed": 3.4,
+   "sn_moving": 3.3
+  },
+  {
+   "utc": "2023-12-17 01:44",
+   "images": 3,
+   "moves_arcsec": 0.26,
+   "sn_fixed": 3.3,
+   "sn_moving": 3.4
+  },
+  {
+   "utc": "2024-11-23 03:49",
+   "images": 4,
+   "moves_arcsec": 0.47,
+   "sn_fixed": 5.3,
+   "sn_moving": 5.2
+  },
+  {
+   "utc": "2024-12-13 02:45",
+   "images": 4,
+   "moves_arcsec": 0.36,
+   "sn_fixed": 0.7,
+   "sn_moving": 0.8
+  },
+  {
+   "utc": "2024-12-24 01:48",
+   "images": 4,
+   "moves_arcsec": 0.51,
+   "sn_fixed": 4.0,
+   "sn_moving": 3.9
+  },
+  {
+   "utc": "2025-06-20 09:25",
+   "images": 4,
+   "moves_arcsec": 0.61,
+   "sn_fixed": 2.5,
+   "sn_moving": 2.4
+  },
+  {
+   "utc": "2025-09-21 06:36",
+   "images": 4,
+   "moves_arcsec": 1.22,
+   "sn_fixed": 205.2,
+   "sn_moving": 200.8
+  },
+  {
+   "utc": "2025-10-15 03:13",
+   "images": 4,
+   "moves_arcsec": 1.06,
+   "sn_fixed": 5.5,
+   "sn_moving": 5.3
+  },
+  {
+   "utc": "2025-10-18 04:04",
+   "images": 4,
+   "moves_arcsec": 1.03,
+   "sn_fixed": 3.3,
+   "sn_moving": 3.5
+  }
+ ],
+ "k": [
+  -2.0,
+  -1.5,
+  -1.0,
+  -0.5,
+  0.0,
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "sum_sn": [
+  56.86,
+  59.48,
+  61.62,
+  63.14,
+  63.96,
+  64.0,
+  63.24,
+  61.69,
+  59.48,
+  53.71
+ ],
+ "chi2_gain_moving_over_fixed": -91.6,
+ "chi2_gain_moving_over_backward": 202.5
+}

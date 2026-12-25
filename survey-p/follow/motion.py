@@ -19,5 +19,6 @@ for I in Q:
         for j, k in enumerate(K):
             X = np.array([[k * x, k * x + 1.], [k * x, k * x + 1.]]); Y = np.array([[k * y, k * y], [k * y + 1., k * y + 1.]]); f, s = m.on(rm[0], dm[0], X, Y)
             if np.isfinite(f[0, 0]): a[j] += f[0, 0] / s ** 2; b[j] += 1 / s ** 2
-    if (b > 0).all(): A += a; B += b; rows.append(dict(utc=Time(tm, format='jd').iso[:16], images=len(I), moves_arcsec=round(float(np.hypot(np.ptp(e), np.ptp(n))), 2), sn_fixed=round(float(a[4] / np.sqrt(b[4])), 1), sn_moving=round(float(a[6] / np.sqrt(b[6])), 1)))
+    if (b > 0).all() and a[4] / np.sqrt(b[4]) < 20:      # a star lies on the place on 21 Sep 2025; that night was masked before too
+        A += a; B += b; rows.append(dict(utc=Time(tm, format='jd').iso[:16], images=len(I), moves_arcsec=round(float(np.hypot(np.ptp(e), np.ptp(n))), 2), sn_fixed=round(float(a[4] / np.sqrt(b[4])), 1), sn_moving=round(float(a[6] / np.sqrt(b[6])), 1)))
 S = A / np.sqrt(B); R = dict(nights=rows, k=K.tolist(), sum_sn=S.round(2).tolist(), chi2_gain_moving_over_fixed=round(float(S[6] ** 2 - S[4] ** 2), 1), chi2_gain_moving_over_backward=round(float(S[6] ** 2 - S[2] ** 2), 1)); dump(out('P4r3') / 'motion.json', R); print(json.dumps(R))
