@@ -1,0 +1,1059 @@
+{
+ "locked_utc": "2026-12-25 02:30:56",
+ "status": "Second program, measured blind. Known object: DSO0004 on SkyDex (Frank Liao), as told by the coordinator during the work. The flags use and passes_point_and_empty are the rules for stars and do not decide here. ZTF part skipped. Checked by no astronomer.",
+ "place": "Gaia DR3 stars of the chip, proper motion to the date, ICRS degrees; err_as = [RA*cos(Dec), Dec] in arcsec, 1 sigma",
+ "mag": "point-source magnitude against Pan-STARRS DR2 stars, no colour term",
+ "measurements": [
+  {
+   "object": "U",
+   "name": "c4d_210123_033052",
+   "exp": 959084,
+   "ccd": "S7",
+   "band": "i",
+   "exptime": 90.0,
+   "mid_mjd_utc": 59237.1469625,
+   "fwhm_as": 0.89,
+   "npsf": 47,
+   "ntie": 175,
+   "tie_rms_as": [
+    0.0127,
+    0.0107
+   ],
+   "tie_err_as": 0.0024,
+   "zp": 30.09098274358913,
+   "nzp": 7,
+   "zp_err": 0.013318700661531147,
+   "n_blank": 300,
+   "sigma": 125.30793426640749,
+   "blank_mean_over_sig": -0.017108233992247805,
+   "blank_frac_gt3": 0.0,
+   "m5": 23.09861130628076,
+   "peaks": [
+    {
+     "x": 1745.4932361670965,
+     "y": 1299.7687004642241,
+     "f": 597.627167395133,
+     "sn": 4.769268369906763,
+     "sn_grid": 4.558491693388888,
+     "off": 0.12010504834318148
+    }
+   ],
+   "ra": 145.6807342,
+   "dec": -14.4982032,
+   "err_as": [
+    0.139,
+    0.108
+   ],
+   "plant_pos_err_as": [
+    0.138,
+    0.107
+   ],
+   "sn": 4.769268369906763,
+   "sn_planted": 4.718707688278985,
+   "plant_recovered": 1.0,
+   "plant_flux_median": 1.0075472700362709,
+   "mag": 23.15,
+   "mag_err": 0.23,
+   "width": 0.97,
+   "width_stars": [
+    0.97,
+    1.0,
+    1.02
+   ],
+   "width_planted": [
+    0.5,
+    0.96,
+    1.82
+   ],
+   "chi2n": 0.9438029869150225,
+   "chi2n_planted": [
+    0.7601506981340278,
+    1.2371635232298588
+   ],
+   "masked_core": 0,
+   "masked_box": 0,
+   "dq_values": [
+    0
+   ],
+   "edge_px": 299.5067638329035,
+   "x": 1745.4932361670965,
+   "y": 1299.7687004642241,
+   "neighbours": [
+    [
+     0.01,
+     0.65
+    ],
+    [
+     5.39,
+     23.37
+    ]
+   ],
+   "nsc_near": [],
+   "empty": [
+    {
+     "exp": 963125,
+     "ccd": "S2",
+     "unusable": "Singular matrix"
+    },
+    {
+     "exp": 963410,
+     "ccd": "N1",
+     "band": "i",
+     "mjd": 59249.117,
+     "t": 90.0,
+     "sn": -1.49,
+     "best_within_1as": 0.11,
+     "expected_sn": 3.3,
+     "masked_core": 0
+    },
+    {
+     "exp": 967861,
+     "ccd": "S27",
+     "band": "i",
+     "mjd": 59269.1568,
+     "t": 80.0,
+     "sn": -0.11,
+     "best_within_1as": 1.62,
+     "expected_sn": 3.2,
+     "masked_core": 0
+    },
+    {
+     "exp": 626792,
+     "ccd": "N9",
+     "band": "r",
+     "mjd": 57819.136,
+     "t": 120.0,
+     "sn": -0.59,
+     "best_within_1as": 0.97,
+     "expected_sn": 4.8,
+     "masked_core": 0
+    }
+   ],
+   "circles_arcsec": [
+    1.5,
+    3.0,
+    5.0
+   ],
+   "circles": {
+    "exp": 959084,
+    "ccd": "S7",
+    "band": "i",
+    "mjd": 59237.147,
+    "neighbours_removed": [
+     [
+      5.39,
+      19.62
+     ],
+     [
+      14.71,
+      22.91
+     ]
+    ],
+    "sum": [
+     1431.4,
+     2968.2,
+     4084.1
+    ],
+    "sn": [
+     7.0,
+     4.9,
+     2.5
+    ],
+    "mag": [
+     22.2,
+     21.41,
+     21.06
+    ],
+    "mag_err": [
+     0.16,
+     0.22,
+     0.44
+    ],
+    "limit3": [
+     23.12,
+     21.94,
+     20.86
+    ],
+    "stars": 27,
+    "star_circle_over_psf": [
+     0.959,
+     1.041,
+     1.058
+    ],
+    "zp": 30.09098274358913,
+    "source_circle_over_psf": [
+     2.395,
+     4.967,
+     6.834
+    ],
+    "error_of_that": [
+     0.344,
+     1.013,
+     2.74
+    ]
+   },
+   "circles_other_nights": [
+    {
+     "exp": 963410,
+     "ccd": "N1",
+     "band": "i",
+     "mjd": 59249.117,
+     "neighbours_removed": [
+      [
+       5.43,
+       19.61
+      ]
+     ],
+     "sum": null,
+     "sn": null,
+     "mag": null,
+     "mag_err": null,
+     "limit3": [
+      23.18,
+      21.99,
+      21.05
+     ],
+     "stars": 43,
+     "star_circle_over_psf": [
+      0.836,
+      1.027,
+      1.066
+     ],
+     "zp": 30.108699556651832
+    },
+    {
+     "exp": 967861,
+     "ccd": "S27",
+     "band": "i",
+     "mjd": 59269.1568,
+     "neighbours_removed": [
+      [
+       5.37,
+       19.66
+      ]
+     ],
+     "sum": [
+      -43.3,
+      -230.9,
+      NaN
+     ],
+     "sn": [
+      -0.2,
+      -0.4,
+      NaN
+     ],
+     "mag": [
+      null,
+      null,
+      null
+     ],
+     "mag_err": [
+      5.46,
+      2.54,
+      NaN
+     ],
+     "limit3": [
+      23.0,
+      22.02,
+      21.16
+     ],
+     "stars": 31,
+     "star_circle_over_psf": [
+      0.931,
+      1.019,
+      1.038
+     ],
+     "zp": 30.039891463825253
+    },
+    {
+     "exp": 626792,
+     "ccd": "N9",
+     "band": "r",
+     "mjd": 57819.136,
+     "neighbours_removed": [
+      [
+       5.38,
+       19.78
+      ]
+     ],
+     "sum": [
+      78.1,
+      247.9,
+      117.1
+     ],
+     "sn": [
+      0.4,
+      0.5,
+      0.1
+     ],
+     "mag": [
+      25.71,
+      24.46,
+      25.27
+     ],
+     "mag_err": [
+      2.99,
+      2.14,
+      9.83
+     ],
+     "limit3": [
+      23.42,
+      22.53,
+      21.69
+     ],
+     "stars": 33,
+     "star_circle_over_psf": [
+      0.899,
+      1.024,
+      1.05
+     ],
+     "zp": 30.443771706642504
+    }
+   ],
+   "empty_ok_nights": 0,
+   "empty_bad": [],
+   "use": false,
+   "passes_point_and_empty": false,
+   "given_place": [
+    145.6807,
+    -14.4982
+   ]
+  },
+  {
+   "object": "U",
+   "name": "c4d_200201_074526",
+   "exp": 928641,
+   "ccd": "N4",
+   "band": "g",
+   "exptime": 90.0,
+   "mid_mjd_utc": 58880.3237435,
+   "fwhm_as": 0.89,
+   "npsf": 42,
+   "ntie": 271,
+   "tie_rms_as": [
+    0.0171,
+    0.0114
+   ],
+   "tie_err_as": 0.0026,
+   "zp": 29.872568606184295,
+   "nzp": 23,
+   "zp_err": 0.010921296732116476,
+   "n_blank": 300,
+   "sigma": 34.34040845773514,
+   "blank_mean_over_sig": -0.07772517285302845,
+   "blank_frac_gt3": 0.0,
+   "m5": 24.28562995405039,
+   "peaks": [
+    {
+     "x": 1390.3450372726124,
+     "y": 785.9047744277365,
+     "f": 324.0026318022011,
+     "sn": 9.43502556764784,
+     "sn_grid": 9.417073881204908,
+     "off": 0.28997320870834736
+    }
+   ],
+   "ra": 139.0179058,
+   "dec": -17.7353806,
+   "err_as": [
+    0.06,
+    0.058
+   ],
+   "plant_pos_err_as": [
+    0.056,
+    0.056
+   ],
+   "sn": 9.43502556764784,
+   "sn_planted": 9.200988438903487,
+   "plant_recovered": 1.0,
+   "plant_flux_median": 0.9987227254493406,
+   "mag": 23.596,
+   "mag_err": 0.119,
+   "width": 1.41,
+   "width_stars": [
+    0.96,
+    0.99,
+    1.02
+   ],
+   "width_planted": [
+    0.79,
+    1.01,
+    1.33
+   ],
+   "chi2n": 1.2679139792819385,
+   "chi2n_planted": [
+    0.7503514701733757,
+    1.2634700783560673
+   ],
+   "masked_core": 0,
+   "masked_box": 0,
+   "dq_values": [
+    0
+   ],
+   "edge_px": 654.6549627273876,
+   "x": 1390.3450372726124,
+   "y": 785.9047744277365,
+   "neighbours": [
+    [
+     0.17,
+     1.64
+    ]
+   ],
+   "nsc_near": [],
+   "empty": [
+    {
+     "exp": 741449,
+     "ccd": "N14",
+     "off": true
+    },
+    {
+     "exp": 1266691,
+     "ccd": "N19",
+     "band": "g",
+     "mjd": 60320.2386,
+     "t": 83.0,
+     "sn": 0.77,
+     "best_within_1as": 2.11,
+     "expected_sn": 6.6,
+     "masked_core": 0
+    },
+    {
+     "exp": 816634,
+     "ccd": "N4",
+     "band": "r",
+     "mjd": 58511.1554,
+     "t": 30.0,
+     "sn": -1.02,
+     "best_within_1as": 1.18,
+     "expected_sn": 7.0,
+     "masked_core": 0
+    },
+    {
+     "exp": 741450,
+     "ccd": "N14",
+     "off": true
+    }
+   ],
+   "circles_arcsec": [
+    1.5,
+    3.0,
+    5.0
+   ],
+   "circles": {
+    "exp": 928641,
+    "ccd": "N4",
+    "band": "g",
+    "mjd": 58880.3237,
+    "neighbours_removed": [
+     [
+      14.32,
+      19.81
+     ],
+     [
+      10.28,
+      23.3
+     ],
+     [
+      10.2,
+      20.5
+     ]
+    ],
+    "sum": [
+     719.4,
+     1455.5,
+     2177.0
+    ],
+    "sn": [
+     10.4,
+     8.8,
+     5.9
+    ],
+    "mag": [
+     22.73,
+     21.97,
+     21.53
+    ],
+    "mag_err": [
+     0.1,
+     0.12,
+     0.18
+    ],
+    "limit3": [
+     24.08,
+     23.13,
+     22.26
+    ],
+    "stars": 38,
+    "star_circle_over_psf": [
+     0.967,
+     1.012,
+     1.022
+    ],
+    "zp": 29.872568606184295,
+    "source_circle_over_psf": [
+     2.22,
+     4.491,
+     6.718
+    ],
+    "error_of_that": [
+     0.213,
+     0.511,
+     1.14
+    ]
+   },
+   "circles_other_nights": [
+    {
+     "exp": 741449,
+     "ccd": "N14",
+     "band": "g",
+     "mjd": 58240.9954,
+     "neighbours_removed": [],
+     "sum": null,
+     "sn": null,
+     "mag": null,
+     "mag_err": null,
+     "limit3": [
+      23.85,
+      22.84,
+      21.89
+     ],
+     "stars": 39,
+     "star_circle_over_psf": [
+      0.796,
+      0.995,
+      1.036
+     ],
+     "zp": 29.374022200841804
+    },
+    {
+     "exp": 1266691,
+     "ccd": "N19",
+     "band": "g",
+     "mjd": 60320.2386,
+     "neighbours_removed": [
+      [
+       14.43,
+       19.79
+      ],
+      [
+       10.43,
+       23.3
+      ],
+      [
+       10.27,
+       20.47
+      ]
+     ],
+     "sum": [
+      23.8,
+      -53.1,
+      -214.0
+     ],
+     "sn": [
+      0.3,
+      -0.3,
+      -0.5
+     ],
+     "mag": [
+      26.47,
+      null,
+      null
+     ],
+     "mag_err": [
+      3.28,
+      3.43,
+      2.14
+     ],
+     "limit3": [
+      24.08,
+      23.16,
+      22.16
+     ],
+     "stars": 35,
+     "star_circle_over_psf": [
+      0.956,
+      1.018,
+      1.035
+     ],
+     "zp": 29.914094427472875
+    },
+    {
+     "exp": 816634,
+     "ccd": "N4",
+     "band": "r",
+     "mjd": 58511.1554,
+     "neighbours_removed": [
+      [
+       14.36,
+       19.58
+      ],
+      [
+       10.35,
+       21.87
+      ],
+      [
+       10.19,
+       19.42
+      ]
+     ],
+     "sum": [
+      -12.3,
+      -54.3,
+      -202.0
+     ],
+     "sn": [
+      -0.2,
+      -0.3,
+      -0.6
+     ],
+     "mag": [
+      null,
+      null,
+      null
+     ],
+     "mag_err": [
+      5.08,
+      3.39,
+      1.74
+     ],
+     "limit3": [
+      23.43,
+      22.26,
+      21.55
+     ],
+     "stars": 42,
+     "star_circle_over_psf": [
+      0.967,
+      1.022,
+      1.035
+     ],
+     "zp": 29.02083852457414
+    },
+    {
+     "exp": 741450,
+     "ccd": "N14",
+     "band": "r",
+     "mjd": 58240.9966,
+     "neighbours_removed": [],
+     "sum": null,
+     "sn": null,
+     "mag": null,
+     "mag_err": null,
+     "limit3": [
+      23.88,
+      22.64,
+      21.67
+     ],
+     "stars": 44,
+     "star_circle_over_psf": [
+      0.85,
+      0.996,
+      1.027
+     ],
+     "zp": 30.109518166271798
+    }
+   ],
+   "empty_ok_nights": 2,
+   "empty_bad": [],
+   "use": false,
+   "passes_point_and_empty": false,
+   "given_place": [
+    139.0179,
+    -17.7353
+   ]
+  },
+  {
+   "object": "U",
+   "name": "c4d_190214_032327",
+   "exp": 823092,
+   "ccd": "N22",
+   "band": "i",
+   "exptime": 90.0,
+   "mid_mjd_utc": 58528.1418122,
+   "fwhm_as": 0.98,
+   "npsf": 42,
+   "ntie": 490,
+   "tie_rms_as": [
+    0.0078,
+    0.0067
+   ],
+   "tie_err_as": 0.0008,
+   "zp": 30.186828628415125,
+   "nzp": 49,
+   "zp_err": 0.01048951710349072,
+   "n_blank": 300,
+   "sigma": 122.38922363545132,
+   "blank_mean_over_sig": -0.11262679672279073,
+   "blank_frac_gt3": 0.0,
+   "m5": 23.22004566785707,
+   "peaks": [
+    {
+     "x": 1248.2731310206273,
+     "y": 1789.902231310778,
+     "f": 1030.3339725805702,
+     "sn": 8.418502397315013,
+     "sn_grid": 8.028043427959828,
+     "off": 0.4328321511648065
+    }
+   ],
+   "ra": 132.0779371,
+   "dec": -20.521015,
+   "err_as": [
+    0.07,
+    0.069
+   ],
+   "plant_pos_err_as": [
+    0.069,
+    0.068
+   ],
+   "sn": 8.418502397315013,
+   "sn_planted": 7.32101751279996,
+   "plant_recovered": 1.0,
+   "plant_flux_median": 1.0035959314700276,
+   "mag": 22.654,
+   "mag_err": 0.149,
+   "width": 1.4,
+   "width_stars": [
+    1.0,
+    1.0,
+    1.01
+   ],
+   "width_planted": [
+    0.72,
+    0.95,
+    1.36
+   ],
+   "chi2n": 1.0935374749324345,
+   "chi2n_planted": [
+    0.6737244264255018,
+    1.1660644895461534
+   ],
+   "masked_core": 0,
+   "masked_box": 0,
+   "dq_values": [
+    0
+   ],
+   "edge_px": 796.7268689793727,
+   "x": 1248.2731310206273,
+   "y": 1789.902231310778,
+   "neighbours": [
+    [
+     0.5,
+     2.49
+    ],
+    [
+     4.66,
+     40.07
+    ]
+   ],
+   "nsc_near": [],
+   "empty": [
+    {
+     "exp": 815414,
+     "ccd": "N22",
+     "band": "z",
+     "mjd": 58508.1447,
+     "t": 120.0,
+     "sn": 0.71,
+     "best_within_1as": 4.42,
+     "expected_sn": 3.5,
+     "masked_core": 0
+    },
+    {
+     "exp": 826993,
+     "ccd": "N22",
+     "band": "r",
+     "mjd": 58538.2201,
+     "t": 30.0,
+     "sn": 0.48,
+     "best_within_1as": 3.54,
+     "expected_sn": 8.2,
+     "masked_core": 0
+    },
+    {
+     "exp": 958350,
+     "ccd": "S22",
+     "unusable": "list index out of range"
+    },
+    {
+     "exp": 925829,
+     "ccd": "S22",
+     "band": "g",
+     "mjd": 58870.3026,
+     "t": 90.0,
+     "sn": -0.32,
+     "best_within_1as": 1.7,
+     "expected_sn": 6.3,
+     "masked_core": 0
+    }
+   ],
+   "circles_arcsec": [
+    1.5,
+    3.0,
+    5.0
+   ],
+   "circles": {
+    "exp": 823092,
+    "ccd": "N22",
+    "band": "i",
+    "mjd": 58528.1418,
+    "neighbours_removed": [
+     [
+      4.66,
+      18.63
+     ],
+     [
+      7.96,
+      20.33
+     ],
+     [
+      12.29,
+      20.6
+     ]
+    ],
+    "sum": [
+     2491.6,
+     5126.4,
+     7970.5
+    ],
+    "sn": [
+     12.5,
+     8.6,
+     3.9
+    ],
+    "mag": [
+     21.7,
+     20.91,
+     20.43
+    ],
+    "mag_err": [
+     0.09,
+     0.13,
+     0.28
+    ],
+    "limit3": [
+     23.24,
+     22.06,
+     20.73
+    ],
+    "stars": 37,
+    "star_circle_over_psf": [
+     0.921,
+     1.018,
+     1.035
+    ],
+    "zp": 30.186828628415125,
+    "source_circle_over_psf": [
+     2.417,
+     4.974,
+     7.733
+    ],
+    "error_of_that": [
+     0.194,
+     0.577,
+     1.963
+    ]
+   },
+   "circles_other_nights": [
+    {
+     "exp": 815414,
+     "ccd": "N22",
+     "band": "z",
+     "mjd": 58508.1447,
+     "neighbours_removed": [
+      [
+       4.7,
+       18.47
+      ],
+      [
+       8.02,
+       20.04
+      ],
+      [
+       12.27,
+       19.85
+      ]
+     ],
+     "sum": [
+      987.7,
+      1583.6,
+      1151.5
+     ],
+     "sn": [
+      3.1,
+      1.8,
+      0.5
+     ],
+     "mag": [
+      22.48,
+      21.97,
+      22.31
+     ],
+     "mag_err": [
+      0.35,
+      0.6,
+      2.3
+     ],
+     "limit3": [
+      22.51,
+      21.42,
+      20.31
+     ],
+     "stars": 31,
+     "star_circle_over_psf": [
+      0.914,
+      1.021,
+      1.042
+     ],
+     "zp": 29.96602627611385
+    },
+    {
+     "exp": 826993,
+     "ccd": "N22",
+     "band": "r",
+     "mjd": 58538.2201,
+     "neighbours_removed": [
+      [
+       4.68,
+       18.95
+      ],
+      [
+       7.06,
+       21.98
+      ],
+      [
+       8.34,
+       20.74
+      ],
+      [
+       12.23,
+       22.53
+      ]
+     ],
+     "sum": [
+      118.0,
+      293.5,
+      249.2
+     ],
+     "sn": [
+      1.6,
+      1.6,
+      0.5
+     ],
+     "mag": [
+      23.89,
+      22.9,
+      23.08
+     ],
+     "mag_err": [
+      0.68,
+      0.7,
+      2.23
+     ],
+     "limit3": [
+      23.21,
+      22.19,
+      21.1
+     ],
+     "stars": 46,
+     "star_circle_over_psf": [
+      0.967,
+      1.008,
+      1.013
+     ],
+     "zp": 29.071682295979976
+    },
+    {
+     "exp": 925829,
+     "ccd": "S22",
+     "band": "g",
+     "mjd": 58870.3026,
+     "neighbours_removed": [
+      [
+       4.73,
+       19.59
+      ],
+      [
+       7.92,
+       21.54
+      ]
+     ],
+     "sum": [
+      118.4,
+      460.6,
+      1047.6
+     ],
+     "sn": [
+      1.7,
+      2.7,
+      2.1
+     ],
+     "mag": [
+      24.71,
+      23.23,
+      22.34
+     ],
+     "mag_err": [
+      0.64,
+      0.4,
+      0.52
+     ],
+     "limit3": [
+      24.09,
+      23.12,
+      21.95
+     ],
+     "stars": 71,
+     "star_circle_over_psf": [
+      0.839,
+      1.013,
+      1.047
+     ],
+     "zp": 29.890704375996844
+    }
+   ],
+   "empty_ok_nights": 2,
+   "empty_bad": [],
+   "use": true,
+   "passes_point_and_empty": true,
+   "given_place": [
+    132.0779,
+    -20.5209
+   ]
+  },
+  {
+   "object": "U",
+   "name": "c4d_190224_051644",
+   "exp": 826993,
+   "ccd": "N9",
+   "band": "r",
+   "exptime": 30.0,
+   "mid_mjd_utc": 58538.2201381,
+   "fwhm_as": 0.89,
+   "npsf": 40,
+   "ntie": 606,
+   "tie_rms_as": [
+    0.0073,
+    0.0104
+   ],
+   "tie_err_as": 0.0008,
+   "zp": 29.06986268611054,
+   "nzp": 66,
+   "zp_err": 0.010463262289407691,
+   "n_blank": 300,
+   "sigma": 54.85762518655425,
+   "blank_mean_over_sig": -0.11370614157688193,
+   "blank_frac_gt3": 0.0033333333333333335,
+   "m5": 22.974345168133617,
+   "peaks": [],
+   "empty_ok_nights": 0,
+   "empty_bad": [],
+   "use": false,
+   "passes_point_and_empty": false,
+   "given_place": [
+    131.6987,
+    -20.2067
+   ]
+  }
+ ]
+}

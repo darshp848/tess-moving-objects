@@ -41,7 +41,9 @@ if any(p["off"]<=3 for p in pk):
     col=dict(g=.55,r=0,i=-.2,z=-.3)
     for e_,cc in EMPTY[name]:
         if not os.path.exists(f"{W}/chips/{e_}-{cc}-dq.fits.gz"): continue
-        k=Chip(W,e_,cc,g,ps,ra,de,rng); a,b_=k.pix(ra,de); q=k.fit(a,b_,free=False)
+        try: k=Chip(W,e_,cc,g,ps,ra,de,rng)
+        except Exception as ex: out["empty"].append(dict(exp=e_,ccd=cc,unusable=str(ex)[:80])); continue
+        a,b_=k.pix(ra,de); q=k.fit(a,b_,free=False)
         if q is None: out["empty"].append(dict(exp=e_,ccd=cc,off=True)); continue
         Bk=k.blanks(a,b_,200); s_=rob(k.forced(Bk)); best=max((k.fit(a+u,b_+v,free=False)["f"]/s_) for u in(-3,-1.5,0,1.5,3) for v in(-3,-1.5,0,1.5,3))
         mm=mag+(col[k.band]-col[c.band]); ii,jj=int(round(a)),int(round(b_))
