@@ -5,9 +5,9 @@
 | | Count | Signals |
 |---|---|---|
 | seen again | 3 | C17, C73, C76 |
-| false | 13 | C7, C12, C18, C24, C33, C40, C45, C51, C52, C62, C64, C65, C77 |
+| false | 16 | C2, C7, C12, C18, C24, C33, C36, C37, C40, C45, C51, C52, C62, C64, C65, C77 |
 | known to others | 3 | C9, C48, C69 |
-| open | 45 | C2, C4, C5, C6, C10, C13, C15, C16, C19, C21, C25, C27, C28, C34, C35, C36, C37, C38, C39, C41, C42, C44, C46, C47, C49, C50, C53, C54, C55, C56, C57, C59, C61, C63, C66, C67, C68, C70, C71, C72, C74, C75, C78, C79, C80 |
+| open | 42 | C4, C5, C6, C10, C13, C15, C16, C19, C21, C25, C27, C28, C34, C35, C38, C39, C41, C42, C44, C46, C47, C49, C50, C53, C54, C55, C56, C57, C59, C61, C63, C66, C67, C68, C70, C71, C72, C74, C75, C78, C79, C80 |
 
 "Seen again" follows rule list `RULES.md`: single images of several nights, at least one at a place written and pushed before, one orbit with the TESS track. "False" means: not a steady point of light, by a test that finds planted stars. "Open" means: nobody can tell from what we could look at.
 
@@ -20,15 +20,18 @@
 | C73 | S32 1-1 fast (678.6, 1219.7) | 10.5 | **A34.** See [C73.md](C73.md). |
 | C76 | S69 1-4 slow (588.3, 2001.5) | 8.4 | **A35.** See [C76.md](C76.md). |
 
-## False (13)
+## False (16)
 
 | | Signal | z | Reason |
 |---|---|---|---|
+| C2 | S28 1-3 fast (194.3, 1343.6) | 12.2 | Not in four CFHT images of 20 July 2020, 23 days before mid-sector (F1): 98 to 99% of planted stars found, two known asteroids found blind in the same images. On the reload it is 1.7 stars wide. A clean peak in TESS all the same; the cause is not known. |
 | C7 | S12 1-4 fast (529.3, 703.4) | 9.8 | Not in DECam images that would show it (F1): 6 June and 8 June 2019, 1.4 and 3.5 days after mid-sector. Difference images find 97 and 95% of planted stars 0.7 mag fainter than TESS asks. One leftover of S/N 6 on a star, on one night only. |
 | C12 | S9 1-3 fast (1741.6, 287.3) | 8.5 | Not in DECam images that would show it (F1): nights 34 days before and 44 days after mid-sector; 4% missed, just under the limit. The one passing source is gone 37 minutes later: an asteroid. |
 | C18 | S7 1-4 fast (301.0, 25.1) | 8.1 | Not in DECam images that would show it (F1): 3% missed, one image a night. One pair of sources did fit an orbit; its places of 13 December and 3 November 2018 are empty. |
 | C24 | S37 1-3 slow (1444.0, 1010.8) | 8.9 | Not in DECam images of three nights (F1, far under 1% missed). The reload of the sector gives S/N 2.5 where all copies give over 6.5 (F4). Probably residue of asteroid (407) Arachne. |
 | C33 | S48 1-2 fast (1976.8, 1036.2) | 10.2 | F3: on the reload the picture is 4.3 stars long; S/N 7.2 where copies give 14.6 or more. One half of the sector carries it. Probably residue of asteroid (292) Ludovica. |
+| C36 | S35 1-1 slow (1075.3, 648.2) | 9.6 | Not in three deep DECam r images of one night, 50 days after mid-sector (F1). Difference images find 96, 93 and 92% of planted stars; the best one counts: 4% missed. What passes in one image is gone in the next. |
+| C37 | S68 1-2 fast (415.7, 1116.0) | 9.4 | Not in the DECam g image of 19 July 2023, 24 days before mid-sector (F1): the difference image finds 98% of planted stars and holds only cosmic rays. |
 | C40 | S46 1-4 fast (677.8, 1736.9) | 9.1 | F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 9.3 to 2.2 (a steady source would keep 7.6). |
 | C45 | S46 1-4 fast (1286.7, 1464.7) | 8.7 | F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 6.8 to 2.0 (a steady source would keep 6.3). |
 | C51 | S46 1-4 fast (235.9, 1673.4) | 8.3 | F5: light lent by listed asteroids. Without the hours in which one is within 3 pixels S/N falls from 7.0 to 2.4 (a steady source would keep 6.1). This rule was written after these numbers were known. |
@@ -36,7 +39,7 @@
 | C62 | S46 1-4 fast (659.1, 1734.0) | 8.1 | F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 7.2 to 1.3 (a steady source would keep 6.2). |
 | C64 | S46 1-4 fast (899.0, 1875.2) | 8.0 | F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 7.5 to 2.4 (a steady source would keep 6.8). |
 | C65 | S46 1-4 fast (380.9, 1682.8) | 8.0 | F5: light lent by listed asteroids. Without the hours in which one is within 3 pixels S/N falls from 6.4 to 1.8 (a steady source would keep 5.6). This rule was written after these numbers were known. |
-| C77 | S32 1-2 slow (365.0, 1019.4) | 8.2 | Not in DECam images of six nights (F1, far under 1% missed), three of them two weeks before mid-sector. |
+| C77 | S32 1-2 slow (365.0, 1019.4) | 8.2 | Not in DECam images of six nights (F1), three of them two weeks before mid-sector. Difference images of those three find 99 to 100% of planted stars. |
 
 ## Known to others (3)
 
@@ -46,11 +49,10 @@
 | C48 | S29 1-1 slow (984.0, 527.7) | 8.6 | NSC0689 (F. Giorgi, Zenodo 25157200). 12 arcsec at mid-sector, and 4 arcsec from the S2 1-1 peak (883.6, 863.8). The list itself calls the object weak. |
 | C69 | S44 1-3 slow (524.8, 1282.4) | 14.7 | GCT0044 = 2026 WM7 (J. Jongma and G. Cerati; MPC). Within 4 arcsec of the whole track. |
 
-## Open (45)
+## Open (42)
 
 | | Signal | z | Reason |
 |---|---|---|---|
-| C2 | S28 1-3 fast (194.3, 1343.6) | 12.2 | Not followed to a decision yet.  |
 | C4 | S19 1-1 fast (1839.7, 1506.5) | 11.2 | Not followed to a decision yet.  |
 | C5 | S36 1-4 fast (792.1, 791.9) | 10.9 | Not followed to a decision yet.  |
 | C6 | S19 1-3 slow (53.1, 262.4) | 10.3 | Not followed to a decision yet.  |
@@ -65,8 +67,6 @@
 | C28 | S35 1-1 fast (1835.2, 672.8) | 35.0 | Probably a comet: strong (z 35) and stretched in TESS. One DECam image of 23 January 2021 has a faint source at a fitting place (S/N 6), no more than a hint. |
 | C34 | S68 1-2 slow (1075.8, 1386.7) | 9.9 | **Probably false.** Not in DECam images; 19% missed. No partner in S28 or S95 (older note). |
 | C35 | S17 1-1 fast (1156.9, 1519.9) | 9.6 | Not followed to a decision yet.  |
-| C36 | S35 1-1 slow (1075.3, 648.2) | 9.6 | **Probably false.** Not in three deep DECam r images of one night, 50 days after mid-sector; about 8 to 13% would be missed. |
-| C37 | S68 1-2 fast (415.7, 1116.0) | 9.4 | **Probably false.** Not in one DECam g image 24 days before mid-sector; 18% missed. |
 | C38 | S27 1-2 slow (380.2, 1361.9) | 9.4 | Not followed to a decision yet.  |
 | C39 | S46 1-4 fast (826.4, 1149.0) | 9.3 | The best of the S46 1-4 group: star-like on the reload (S/N 8.8), and 8.4 without the asteroid hours. S45 2-4 gives only 3.8, where 20 of 24 copies give more. No camera image. |
 | C41 | S61 1-4 fast (2042.7, 1132.9) | 9.1 | S/N 1.8 on the reload; under 5% of copies are so low, but only 64% reach 6.5, so F4 is not met. All light came from one half of the sector, and the path leaves the chip. |

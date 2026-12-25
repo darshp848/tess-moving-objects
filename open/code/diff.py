@@ -14,8 +14,13 @@ def sub(C, D):
     # scale in tiles, zero point and transparency change slowly over the chip
     d = a - k * d; d[bad] = 0; import warnings; warnings.filterwarnings('ignore'); from sep import Background; B = Background(d.astype(np.float32).copy(order='C'), mask=bad, bw=32, bh=32); d = d - B.back(); G = gaussian_filter(d, ref); t = 64; H, Wd = ny // t, nx // t; q_ = np.where(bad, np.nan, G)[:H * t, :Wd * t].reshape(H, t, Wd, t).transpose(0, 2, 1, 3).reshape(H, Wd, -1); mad = 1.4826 * np.nanmedian(abs(q_ - np.nanmedian(q_, 2, keepdims=True)), 2); mad = np.where(np.isfinite(mad) & (mad > 0), mad, np.nanmedian(mad)); base = map_coordinates(mad, np.indices((ny, nx)) / t - .5, order=1, mode='nearest'); sg = np.sqrt(base**2 + (.04 * np.maximum(k * G2, 0))**2)          # noise by tile, plus 4% of the light of any star under it
     return d, G / sg, sg, bad, ref, float(k), int(pk.sum())
-def run(no, key, nref=2, V=None):
-    e = [q for q in json.load(open(W + '/ccds.json'))[no] if key in q['image']][0]; C0 = cloud.Cloud(no, n=4000, span=80); V = V or C0.o['V']; m = e['mjd'] + e['exptime'] / 172800; A, D0 = C0.places(m, 'decam'); b = e['filt']; res = []
+def run(no, key, nref=2, V=None, fitted=None, images=None):
+    """fitted = OBS file: the region is then that of the orbit through TESS and OBS, images = the list written by years.py."""
+    C0 = cloud.Cloud(no, n=4000, span=80)
+    if fitted:
+        import orbfit; e = [q for q in json.load(open(images)) if key in q['image']][0]; e['chips'] = [[c[0], c[1], 0, c[3]] for c in e['chips']]; e['day'] = e['mjd'] - C0.mjd0; zp0 = {}
+    else: e = [q for q in json.load(open(W + '/ccds.json'))[no] if key in q['image']][0]
+    e = dict(e); V = V or C0.o['V']; m = e['mjd'] + e['exptime'] / 172800; A, D0 = C0.places(m, 'decam') if not fitted else orbfit.where(orbfit.fit(C0, [tuple(o) for o in json.load(open(fitted))]), [m], ['decam'], n=3000)[0][4:]; b = e['filt']; res = []
     for cn, ex, _, sh in e['chips']:
         if sh < .03: continue
         C = decam.Chip(f'decam-{ex}-{cn}', 25.); C.zp = decam.zeropoint(C, b); xy = C.pix(A, D0); ny, nx = C.a.shape; on = (xy[:, 0] > 15) & (xy[:, 0] < nx - 15) & (xy[:, 1] > 15) & (xy[:, 1] < ny - 15); L = [q for q in decam.listing(np.median(A[on]), np.median(D0[on])) if abs(q[2] - e['mjd']) > .6]; S = [q for q in L if q[1] == b] or [q for q in L if q[1] in 'griz']; by = {}; [by.setdefault(int(q[2] - .1), q) for q in sorted(S, key=lambda q: -q[3])]; S = list(by.values())[:7]; T_ = []; M = []
@@ -35,7 +40,10 @@ def run(no, key, nref=2, V=None):
         for (j, i), (ra, de), q in zip(pk[k], r[k], chi[k]):
             mg = C.zp - 2.5 * np.log10(sn[j, i] * sg[j, i] / f1 / C.exp); under = C.a[j, i] / C.rms; out.append((round(float(ra), 5), round(float(de), 5), round(float(sn[j, i]), 1), round(float(mg), 2), round(float(q), 1), round(float(under))))
         rng = np.random.default_rng(1); u = rng.choice(np.where(on)[0], 200); fl = C.exp * 10**(.4 * (C.zp - (V + decam.COL[b] + .7))) * f1; I, Jy = np.rint(xy[u]).astype(int).T; ok = ~mask[Jy, I]; add = fl / sg[Jy, I]; pr = np.mean(ok & (sn[Jy, I] + add >= 5) & (sn[Jy, I] > -4))
-        near_ = [o for o in out if abs(o[3] - (V + decam.COL[b])) < 1.3]; print(f"{no} {e['image'].split('/')[-1][:20]} {b} day {e['day']:+.1f} chip {cn} share {on.mean():.2f} against {[(t[0][0], t[0][1], 'stars %d' % t[7]) for t in M]} median noise {np.nanmedian(sg[sg < 1e9]):.2f} star {fl:.1f} planted {pr:.3f} of the part on the chip; sources in the cloud {len(out)}, right brightness {len(near_)}: {near_[:8]}; on the whole chip {len(pk)}", flush=True); res.append((float(on.mean() * pr), near_))
+        near_ = [o for o in out if abs(o[3] - (V + decam.COL[b])) < 1.3]; print(f"{no} {e['image'].split('/')[-1][:20]} {b} day {e['day']:+.1f} chip {cn} share {on.mean():.2f} against {[(t[0][0], t[0][1], 'stars %d' % t[7]) for t in M]} median noise {np.nanmedian(sg[sg < 1e9]):.2f} star {fl:.1f} planted {pr:.3f} of the part on the chip; sources in the cloud {len(out)}, right brightness {len(near_)}: {near_[:8]}; on the whole chip {len(pk)}", flush=True); res.append((float(on.mean() * pr), near_, m))
     return res
 if __name__ == '__main__':
-    for k in sys.argv[2:]: run(sys.argv[1], k)
+    a = sys.argv
+    if a[2] == 'fit': json.dump([run(a[1], k, fitted=a[3], images=a[4]) for k in a[5:]], open(f'{W}/{a[1]}_difffit.json', 'w'))
+    else:
+        for k in a[2:]: run(a[1], k)

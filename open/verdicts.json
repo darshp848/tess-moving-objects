@@ -45,15 +45,15 @@
  ],
  "C77": [
   "false",
-  "Not in DECam images of six nights (F1, far under 1% missed), three of them two weeks before mid-sector."
+  "Not in DECam images of six nights (F1), three of them two weeks before mid-sector. Difference images of those three find 99 to 100% of planted stars."
  ],
  "C40": [
   "false",
   "F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 9.3 to 2.2 (a steady source would keep 7.6)."
  ],
  "C2": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "Not in four CFHT images of 20 July 2020, 23 days before mid-sector (F1): 98 to 99% of planted stars found, two known asteroids found blind in the same images. On the reload it is 1.7 stars wide. A clean peak in TESS all the same; the cause is not known."
  ],
  "C4": [
   "open",
@@ -116,12 +116,12 @@
   "Not followed to a decision yet. "
  ],
  "C36": [
-  "open",
-  "**Probably false.** Not in three deep DECam r images of one night, 50 days after mid-sector; about 8 to 13% would be missed."
+  "false",
+  "Not in three deep DECam r images of one night, 50 days after mid-sector (F1). Difference images find 96, 93 and 92% of planted stars; the best one counts: 4% missed. What passes in one image is gone in the next."
  ],
  "C37": [
-  "open",
-  "**Probably false.** Not in one DECam g image 24 days before mid-sector; 18% missed."
+  "false",
+  "Not in the DECam g image of 19 July 2023, 24 days before mid-sector (F1): the difference image finds 98% of planted stars and holds only cosmic rays."
  ],
  "C38": [
   "open",
