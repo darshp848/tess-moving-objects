@@ -1,0 +1,337 @@
+{
+ "object": "TMOA14",
+ "lines": 29,
+ "nights": 11,
+ "nights_with_one_position": 7,
+ "errors": [],
+ "notes": [
+  "comment line longer than 80 characters: ! line One orbit fits these and the posi",
+  "comment line longer than 80 characters: ! line 7 of 11 nights have a single posi",
+  "comment line longer than 80 characters: ! line All code, measurements and checks",
+  "comment line longer than 80 characters: ! line One orbit fits these and the posi",
+  "comment line longer than 80 characters: ! line 7 of 11 nights have a single posi",
+  "comment line longer than 80 characters: ! line All code, measurements and checks",
+  "comment line longer than 80 characters: ! line One orbit fits these and the posi",
+  "comment line longer than 80 characters: ! line 7 of 11 nights have a single posi",
+  "comment line longer than 80 characters: ! line All code, measurements and checks",
+  "comment line longer than 80 characters: ! line One orbit fits these and the posi",
+  "comment line longer than 80 characters: ! line 7 of 11 nights have a single posi",
+  "comment line longer than 80 characters: ! line All code, measurements and checks",
+  "comment line longer than 80 characters: ! line One orbit fits these and the posi",
+  "comment line longer than 80 characters: ! line 7 of 11 nights have a single posi",
+  "comment line longer than 80 characters: ! line All code, measurements and checks"
+ ],
+ "comments": {
+  "T14": [
+   "Archival CFHT MegaCam images, CADC archive, 2 nights, 2009.",
+   "One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.",
+   "First seen in TESS images.",
+   "7 of 11 nights have a single position: these are archival images and cannot be repeated.",
+   "Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "No astronomer has checked them.",
+   "All code, measurements and checks: https://github.com/darshp848/tess-moving-objects"
+  ],
+  "F51": [
+   "Archival Pan-STARRS 1 single-exposure warps, MAST, 3 nights, 2012 to 2013.",
+   "One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.",
+   "First seen in TESS images.",
+   "7 of 11 nights have a single position: these are archival images and cannot be repeated.",
+   "Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "No astronomer has checked them.",
+   "All code, measurements and checks: https://github.com/darshp848/tess-moving-objects"
+  ],
+  "695": [
+   "Archival 90Prime images (BASS), Legacy Surveys, 3 nights, 2018.",
+   "One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.",
+   "Bok 2.3m: V00 is refused before 2019-08-12, so the Kitt Peak code 695 is used.",
+   "First seen in TESS images.",
+   "7 of 11 nights have a single position: these are archival images and cannot be repeated.",
+   "Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "No astronomer has checked them.",
+   "All code, measurements and checks: https://github.com/darshp848/tess-moving-objects"
+  ],
+  "I41": [
+   "Archival ZTF images, IRSA archive, 2 nights, 2021.",
+   "One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.",
+   "First seen in TESS images.",
+   "7 of 11 nights have a single position: these are archival images and cannot be repeated.",
+   "Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "No astronomer has checked them.",
+   "All code, measurements and checks: https://github.com/darshp848/tess-moving-objects"
+  ],
+  "G96": [
+   "Archival Catalina Sky Survey images, NASA PDS, 1 night, 2021.",
+   "One orbit fits these and the positions of the other stations (TMOA14). Times are mid-exposure.",
+   "First seen in TESS images.",
+   "7 of 11 nights have a single position: these are archival images and cannot be repeated.",
+   "Search, measurements and checks were done with AI tools (Claude and GPT).",
+   "No astronomer has checked them.",
+   "All code, measurements and checks: https://github.com/darshp848/tess-moving-objects"
+  ]
+ },
+ "rows": [
+  {
+   "sub": "CFHT_MegaCam_1147808",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.005,
+   "sn_of_record": 8.0
+  },
+  {
+   "sub": "CFHT_MegaCam_1147809",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.004,
+   "sn_of_record": 9.0
+  },
+  {
+   "sub": "CFHT_MegaCam_1147811",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.001,
+   "sn_of_record": 9.2
+  },
+  {
+   "sub": "CFHT_MegaCam_1147812",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.005,
+   "sn_of_record": 9.1
+  },
+  {
+   "sub": "CFHT_MegaCam_1147813",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.003,
+   "sn_of_record": 22.2
+  },
+  {
+   "sub": "CFHT_MegaCam_1147814",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.001,
+   "sn_of_record": 20.5
+  },
+  {
+   "sub": "CFHT_MegaCam_1147816",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.005,
+   "sn_of_record": 16.2
+  },
+  {
+   "sub": "CFHT_MegaCam_1147817",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.001,
+   "sn_of_record": 19.1
+  },
+  {
+   "sub": "CFHT_MegaCam_1148015",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.001,
+   "sn_of_record": 23.2
+  },
+  {
+   "sub": "CFHT_MegaCam_1148016",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.001,
+   "sn_of_record": 19.1
+  },
+  {
+   "sub": "CFHT_MegaCam_1148017",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.003,
+   "sn_of_record": 21.9
+  },
+  {
+   "sub": "CFHT_MegaCam_1148018",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.001,
+   "sn_of_record": 23.5
+  },
+  {
+   "sub": "CFHT_MegaCam_1148019",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.004,
+   "sn_of_record": 27.1
+  },
+  {
+   "sub": "CFHT_MegaCam_1148020",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.005,
+   "sn_of_record": 12.0
+  },
+  {
+   "sub": "CFHT_MegaCam_1148021",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.002,
+   "sn_of_record": 11.9
+  },
+  {
+   "sub": "CFHT_MegaCam_1148022",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.008,
+   "sn_of_record": 13.6
+  },
+  {
+   "sub": "CFHT_MegaCam_1148023",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": 0.007,
+   "sn_of_record": 12.4
+  },
+  {
+   "sub": "CFHT_MegaCam_1148024",
+   "stn": "T14",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "archive_start_plus_half_exposure_minus_file_s": -0.002,
+   "sn_of_record": 15.1
+  },
+  {
+   "sub": "ps1_1940.025.wrp.i.56224_55109",
+   "stn": "F51",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.13,
+   "name_start_plus_half_exposure_minus_file_s": -0.46,
+   "file_minus_other_system_E_N_arcsec": [
+    0.011,
+    -0.026
+   ],
+   "sn_of_record": 6.5
+  },
+  {
+   "sub": "ps1_2019.020.wrp.r.56621_30487",
+   "stn": "F51",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.23,
+   "name_start_plus_half_exposure_minus_file_s": -0.33,
+   "file_minus_other_system_E_N_arcsec": [
+    -0.019,
+    0.0
+   ],
+   "sn_of_record": 6.2
+  },
+  {
+   "sub": "ps1_2019.020.wrp.r.56621_31634",
+   "stn": "F51",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.18,
+   "name_start_plus_half_exposure_minus_file_s": -1.0,
+   "file_minus_other_system_E_N_arcsec": [
+    0.026,
+    -0.001
+   ],
+   "sn_of_record": 6.6
+  },
+  {
+   "sub": "ps1_2019.020.wrp.r.56625_33502",
+   "stn": "F51",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "name_start_plus_half_exposure_minus_file_s": -0.6,
+   "file_minus_other_system_E_N_arcsec": [
+    -0.004,
+    -0.0
+   ],
+   "sn_of_record": 5.3
+  },
+  {
+   "sub": "ps1_2019.020.wrp.r.56625_34659",
+   "stn": "F51",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.11,
+   "name_start_plus_half_exposure_minus_file_s": -0.2,
+   "file_minus_other_system_E_N_arcsec": [
+    -0.023,
+    0.048
+   ],
+   "sn_of_record": 5.0
+  },
+  {
+   "sub": "ksb_181212_094433_r",
+   "stn": "695",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "name_time_plus_half_exposure_minus_file_s": -0.3,
+   "sn_of_record": null
+  },
+  {
+   "sub": "ksb_181213_075822_r",
+   "stn": "695",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "name_time_plus_half_exposure_minus_file_s": -0.2,
+   "sn_of_record": null
+  },
+  {
+   "sub": "ksb_181214_061717_r",
+   "stn": "695",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "name_time_plus_half_exposure_minus_file_s": -0.4,
+   "sn_of_record": null
+  },
+  {
+   "sub": "ztf_20210113286863_748_zr_c12q4",
+   "stn": "I41",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.07,
+   "name_time_minus_file_s": -15.8,
+   "file_minus_other_system_E_N_arcsec": [
+    -0.01,
+    -0.037
+   ],
+   "sn_of_record": 6.8
+  },
+  {
+   "sub": "ztf_20210118408299_748_zr_c12q4",
+   "stn": "I41",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.0,
+   "name_time_minus_file_s": -17.9,
+   "file_minus_other_system_E_N_arcsec": [
+    0.0,
+    -0.002
+   ],
+   "sn_of_record": 5.3
+  },
+  {
+   "sub": "g96_20210114_2b_n47037_01_0004",
+   "stn": "G96",
+   "record_minus_file_time_s": 0.0,
+   "error_in_file_over_record": 1.04,
+   "file_minus_other_system_E_N_arcsec": [
+    0.085,
+    -0.111
+   ],
+   "sn_of_record": 6.0
+  }
+ ]
+}

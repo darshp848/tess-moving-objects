@@ -371,7 +371,118 @@
       "e": 0.35358
      }
     ],
-    "layup": "not done yet"
+    "layup": [
+     {
+      "night": 0,
+      "left_out": "2010-10-06 F51",
+      "positions": 1,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 15.67,
+      "miss_arcsec": 0.0529,
+      "east": 0.0021,
+      "north": -0.0529
+     },
+     {
+      "night": 1,
+      "left_out": "2011-11-02 809",
+      "positions": 1,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 14.66,
+      "miss_arcsec": 0.093,
+      "east": 0.0209,
+      "north": 0.0906
+     },
+     {
+      "night": 2,
+      "left_out": "2012-01-28 T14",
+      "positions": 1,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 15.6,
+      "miss_arcsec": 0.0314,
+      "east": 0.021,
+      "north": -0.0233
+     },
+     {
+      "night": 3,
+      "left_out": "2012-02-15 T14",
+      "positions": 1,
+      "flag": 0,
+      "start": "started from a state wrong by about 1 percent",
+      "chi2_rest": 15.44,
+      "miss_arcsec": 0.0444,
+      "east": -0.0404,
+      "north": -0.0185
+     },
+     {
+      "night": 4,
+      "left_out": "2014-08-13 W84",
+      "positions": 1,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 15.74,
+      "miss_arcsec": 0.0197,
+      "east": 0.0101,
+      "north": 0.0169
+     },
+     {
+      "night": 5,
+      "left_out": "2017-08-24 T14",
+      "positions": 2,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 15.53,
+      "miss_arcsec": 0.0212,
+      "east": 0.0014,
+      "north": -0.0212
+     },
+     {
+      "night": 6,
+      "left_out": "2017-11-24 T14",
+      "positions": 1,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 15.5,
+      "miss_arcsec": 0.0373,
+      "east": -0.0189,
+      "north": -0.0322
+     },
+     {
+      "night": 7,
+      "left_out": "2018-10-02 W84",
+      "positions": 2,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 14.03,
+      "miss_arcsec": 0.0489,
+      "east": -0.0433,
+      "north": 0.0227
+     },
+     {
+      "night": 8,
+      "left_out": "2018-11-03 W84",
+      "positions": 3,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 5.4,
+      "miss_arcsec": 0.0836,
+      "east": 0.0805,
+      "north": 0.0227
+     },
+     {
+      "night": 9,
+      "left_out": "2018-11-04 W84",
+      "positions": 1,
+      "flag": 0,
+      "start": "no start given",
+      "chi2_rest": 11.21,
+      "miss_arcsec": 0.15,
+      "east": -0.1109,
+      "north": -0.1009
+     }
+    ]
    },
    "H_G015_by_band": {
     "Pr": {
@@ -400,6 +511,495 @@
     "err_long_axis_arcsec": 0.47,
     "err_short_axis_arcsec": 0.06,
     "layup_minus_splits_arcsec": 0.0
+   }
+  },
+  "TMOA14": {
+   "result": "PASS",
+   "rules": {
+    "splits.py fits (chance at least 0.001, no residual over 3.5 sigma)": true,
+    "layup fits (same limits)": true,
+    "programs within 0.1 arcsec at every time": true,
+    "splits.py raises no flag": true,
+    "every orbit within 3 sigma farther than 5 au at the positions": true,
+    "at least 5 positions, 4 nights, 2 years": true,
+    "no known object or isolated tracklet matched today": true,
+    "no error in the file check": true,
+    "no group of nights movable by more than 10 arcsec": true
+   },
+   "positions": 29,
+   "nights": 11,
+   "first": "2009-12-13T06:07:29.479Z",
+   "last": "2021-01-18T09:48:14.937Z",
+   "frame": "heliocentric, ecliptic J2000",
+   "epoch_jd_tdb": 2458464.5,
+   "splits": {
+    "a_au": 26.86396,
+    "e": 0.4463439,
+    "i_deg": 24.889464,
+    "node_deg": 25.63996,
+    "peri_deg": 75.48279,
+    "M_deg": 357.710964,
+    "q_au": 14.8734,
+    "distance_from_sun_au": 14.90456,
+    "sigma": {
+     "a_au": 0.0006,
+     "e": 1e-05,
+     "i_deg": 8.7e-06,
+     "q_au": 5.3e-05
+    },
+    "rms_ra_arcsec": 0.0534,
+    "rms_dec_arcsec": 0.0536,
+    "rms_arcsec": 0.0535,
+    "chi2": 29.03,
+    "dof": 52,
+    "chance": 0.9959,
+    "largest_residual_sigma": 1.78,
+    "largest_residual_at": [
+     "2009-12-14T05:44:36.233Z",
+     "T14",
+     "Dec"
+    ],
+    "flags": []
+   },
+   "layup": {
+    "program": "layup 1.1.0 with ASSIST 1.2.3",
+    "start": "own start failed or did not end in 13 minutes; started from a state wrong by about 1 percent",
+    "chi2_after_each_pass": [
+     29.03197564568218,
+     29.03197564568218
+    ],
+    "a_au": 26.86396,
+    "e": 0.4463439,
+    "i_deg": 24.889464,
+    "node_deg": 25.63996,
+    "peri_deg": 75.48279,
+    "M_deg": 357.710964,
+    "q_au": 14.8734,
+    "distance_from_sun_au": 14.90456,
+    "sigma": {
+     "a_au": 0.0006,
+     "e": 1e-05,
+     "i_deg": 8.7e-06,
+     "q_au": 5.3e-05
+    },
+    "rms_arcsec": 0.0534,
+    "chi2": 29.03,
+    "dof": 52,
+    "chance": 0.9959,
+    "largest_residual_sigma": 1.78
+   },
+   "largest_difference_of_places_arcsec": 0.0003,
+   "same_with_second_engine_of_layup": 0.00029,
+   "range_3sigma": {
+    "a": [
+     26.86216,
+     26.86576
+    ],
+    "e": [
+     0.44631,
+     0.44638
+    ],
+    "i": [
+     24.88944,
+     24.88949
+    ],
+    "q": [
+     14.87324,
+     14.87356
+    ],
+    "r": [
+     14.90442,
+     14.9047
+    ]
+   },
+   "distance_from_sun_at_positions_within_3sigma_au": [
+    14.904,
+    18.111
+   ],
+   "unbound_or_inside_5_au_within_3sigma": false,
+   "sigmas_from_e_equal_1": 53140,
+   "next_best_distance_in_scan": [
+    {
+     "distance_from_telescope": 13.0,
+     "chi2": 628137010.0,
+     "r": 13.877,
+     "a": 18.18,
+     "e": 0.259
+    }
+   ],
+   "weakly_tested_nights": [],
+   "movable_groups": [
+    {
+     "group": "2009-12-13 to 2009-12-14",
+     "nights": 2,
+     "linear_largest_shift_3sigma_arcsec": 5.015106338108368,
+     "across_arcsec": 0.19106567622973603,
+     "offset_from_the_others_arcsec": [
+      -0.47719390793409944,
+      -0.37643767569103476
+     ],
+     "offset_chance": 0.847450471301961,
+     "refits_10_arcsec": 26,
+     "all_refits_ran": true,
+     "least_rise_of_chi2_after_10_arcsec": 31.44203779718087,
+     "at_direction_deg_from_east_to_north": 40.94857690271286,
+     "rise_at_linear_limit": [
+      11.179859122018353,
+      6.82176715776912
+     ],
+     "passes": true
+    },
+    {
+     "group": "2012-10-24 to 2012-10-24",
+     "nights": 1,
+     "linear_largest_shift_3sigma_arcsec": 0.37063402970602216,
+     "across_arcsec": 0.3144865926298287,
+     "offset_from_the_others_arcsec": [
+      0.1588586700170041,
+      -0.024130201046435408
+     ],
+     "offset_chance": 0.3843391541809695,
+     "refits_10_arcsec": 26,
+     "all_refits_ran": true,
+     "least_rise_of_chi2_after_10_arcsec": 6379.926721231141,
+     "at_direction_deg_from_east_to_north": 206.7769176068665,
+     "rise_at_linear_limit": [
+      2.6402171379187855,
+      15.35978491283159
+     ],
+     "passes": true
+    },
+    {
+     "group": "2013-11-25 to 2013-11-29",
+     "nights": 2,
+     "linear_largest_shift_3sigma_arcsec": 0.3139876481445217,
+     "across_arcsec": 0.15458335372759352,
+     "offset_from_the_others_arcsec": [
+      -0.07463060487312145,
+      -0.058660804089316454
+     ],
+     "offset_chance": 0.6577500765538851,
+     "refits_10_arcsec": 26,
+     "all_refits_ran": true,
+     "least_rise_of_chi2_after_10_arcsec": 8956.107108286998,
+     "at_direction_deg_from_east_to_north": 33.74746181354436,
+     "rise_at_linear_limit": [
+      14.42560105092247,
+      3.5743912316046824
+     ],
+     "passes": true
+    },
+    {
+     "group": "2018-12-12 to 2018-12-14",
+     "nights": 3,
+     "linear_largest_shift_3sigma_arcsec": 0.633541866112706,
+     "across_arcsec": 0.22906491209342505,
+     "offset_from_the_others_arcsec": [
+      0.1539649499807573,
+      0.0926338799227319
+     ],
+     "offset_chance": 0.4274045022619235,
+     "refits_10_arcsec": 26,
+     "all_refits_ran": true,
+     "least_rise_of_chi2_after_10_arcsec": 2169.661117898768,
+     "at_direction_deg_from_east_to_north": 184.27084138242168,
+     "rise_at_linear_limit": [
+      4.441659116621377,
+      13.558536457360422
+     ],
+     "passes": true
+    },
+    {
+     "group": "2021-01-13 to 2021-01-18",
+     "nights": 3,
+     "linear_largest_shift_3sigma_arcsec": 1.1521529280903648,
+     "across_arcsec": 0.3435997203482406,
+     "offset_from_the_others_arcsec": [
+      -0.48758836091765645,
+      -0.08404950585045864
+     ],
+     "offset_chance": 0.29762168461552213,
+     "refits_10_arcsec": 26,
+     "all_refits_ran": true,
+     "least_rise_of_chi2_after_10_arcsec": 612.1139571863329,
+     "at_direction_deg_from_east_to_north": 357.54123546414496,
+     "rise_at_linear_limit": [
+      16.55492724259039,
+      1.4455085591791956
+     ],
+     "passes": true
+    }
+   ],
+   "without_each_night": {
+    "splits": [
+     {
+      "left_out": "2009-12-13 T14",
+      "n": 8,
+      "miss": 0.01433,
+      "pred_err": 0.00874,
+      "p": 0.82097,
+      "chi2_rest": 18.22,
+      "dof_rest": 36,
+      "a": 26.86396,
+      "e": 0.44634
+     },
+     {
+      "left_out": "2009-12-14 T14",
+      "n": 10,
+      "miss": 0.01295,
+      "pred_err": 0.01108,
+      "p": 0.99313,
+      "chi2_rest": 21.24,
+      "dof_rest": 32,
+      "a": 26.86399,
+      "e": 0.44634
+     },
+     {
+      "left_out": "2012-10-24 F51",
+      "n": 1,
+      "miss": 0.16068,
+      "pred_err": 0.06669,
+      "p": 0.38434,
+      "chi2_rest": 27.12,
+      "dof_rest": 50,
+      "a": 26.86431,
+      "e": 0.44635
+     },
+     {
+      "left_out": "2013-11-25 F51",
+      "n": 2,
+      "miss": 0.01366,
+      "pred_err": 0.0569,
+      "p": 0.5972,
+      "chi2_rest": 26.26,
+      "dof_rest": 48,
+      "a": 26.86395,
+      "e": 0.44634
+     },
+     {
+      "left_out": "2013-11-29 F51",
+      "n": 2,
+      "miss": 0.06619,
+      "pred_err": 0.05431,
+      "p": 0.94592,
+      "chi2_rest": 28.29,
+      "dof_rest": 48,
+      "a": 26.86388,
+      "e": 0.44634
+     },
+     {
+      "left_out": "2018-12-12 695",
+      "n": 1,
+      "miss": 0.10698,
+      "pred_err": 0.04241,
+      "p": 0.17682,
+      "chi2_rest": 25.57,
+      "dof_rest": 50,
+      "a": 26.86414,
+      "e": 0.44635
+     },
+     {
+      "left_out": "2018-12-13 695",
+      "n": 1,
+      "miss": 0.10239,
+      "pred_err": 0.03441,
+      "p": 0.51531,
+      "chi2_rest": 27.71,
+      "dof_rest": 50,
+      "a": 26.86385,
+      "e": 0.44634
+     },
+     {
+      "left_out": "2018-12-14 695",
+      "n": 1,
+      "miss": 0.05184,
+      "pred_err": 0.04057,
+      "p": 0.66731,
+      "chi2_rest": 28.22,
+      "dof_rest": 50,
+      "a": 26.8639,
+      "e": 0.44634
+     },
+     {
+      "left_out": "2021-01-13 I41",
+      "n": 1,
+      "miss": 0.23604,
+      "pred_err": 0.14332,
+      "p": 0.39762,
+      "chi2_rest": 27.19,
+      "dof_rest": 50,
+      "a": 26.86383,
+      "e": 0.44634
+     },
+     {
+      "left_out": "2021-01-14 G96",
+      "n": 1,
+      "miss": 0.16883,
+      "pred_err": 0.11609,
+      "p": 0.84851,
+      "chi2_rest": 28.7,
+      "dof_rest": 50,
+      "a": 26.86407,
+      "e": 0.44635
+     },
+     {
+      "left_out": "2021-01-18 I41",
+      "n": 1,
+      "miss": 0.18739,
+      "pred_err": 0.12672,
+      "p": 0.69723,
+      "chi2_rest": 28.31,
+      "dof_rest": 50,
+      "a": 26.86368,
+      "e": 0.44634
+     }
+    ],
+    "layup": [
+     {
+      "night": 0,
+      "left_out": "2009-12-13 T14",
+      "positions": 8,
+      "flag": 0,
+      "start": "started from a state wrong by about 1 percent",
+      "chi2_rest": 18.22,
+      "miss_arcsec": 0.0143,
+      "east": -0.0002,
+      "north": 0.0143
+     },
+     {
+      "night": 1,
+      "left_out": "2009-12-14 T14",
+      "positions": 10,
+      "flag": 0,
+      "start": "started from a state wrong by about 1 percent",
+      "chi2_rest": 21.24,
+      "miss_arcsec": 0.0129,
+      "east": -0.0057,
+      "north": -0.0116
+     },
+     {
+      "night": 2,
+      "left_out": "2012-10-24 F51",
+      "positions": 1,
+      "flag": 0,
+      "start": "bk_native, no start given",
+      "chi2_rest": 27.12,
+      "miss_arcsec": 0.1608,
+      "east": 0.1589,
+      "north": -0.0242
+     },
+     {
+      "night": 3,
+      "left_out": "2013-11-25 F51",
+      "positions": 2,
+      "flag": 0,
+      "start": "bk_native, no start given",
+      "chi2_rest": 26.26,
+      "miss_arcsec": 0.0137,
+      "east": -0.009,
+      "north": -0.0104
+     },
+     {
+      "night": 4,
+      "left_out": "2013-11-29 F51",
+      "positions": 2,
+      "flag": 0,
+      "start": "bk_native, no start given",
+      "chi2_rest": 28.29,
+      "miss_arcsec": 0.0663,
+      "east": -0.0435,
+      "north": -0.05
+     },
+     {
+      "night": 5,
+      "left_out": "2018-12-12 695",
+      "positions": 1,
+      "flag": 0,
+      "start": "bk_native, no start given",
+      "chi2_rest": 25.57,
+      "miss_arcsec": 0.107,
+      "east": -0.0654,
+      "north": 0.0846
+     },
+     {
+      "night": 6,
+      "left_out": "2018-12-13 695",
+      "positions": 1,
+      "flag": 0,
+      "start": "bk_native, no start given",
+      "chi2_rest": 27.71,
+      "miss_arcsec": 0.1024,
+      "east": 0.1024,
+      "north": 0.0025
+     },
+     {
+      "night": 7,
+      "left_out": "2018-12-14 695",
+      "positions": 1,
+      "flag": 0,
+      "start": "bk_native, no start given",
+      "chi2_rest": 28.22,
+      "miss_arcsec": 0.0518,
+      "east": 0.0264,
+      "north": -0.0446
+     },
+     {
+      "night": 8,
+      "left_out": "2021-01-13 I41",
+      "positions": 1,
+      "flag": 0,
+      "start": "started from a state wrong by about 1 percent",
+      "chi2_rest": 27.19,
+      "miss_arcsec": 0.2358,
+      "east": -0.0694,
+      "north": -0.2253
+     },
+     {
+      "night": 9,
+      "left_out": "2021-01-14 G96",
+      "positions": 1,
+      "flag": 0,
+      "start": "started from a state wrong by about 1 percent",
+      "chi2_rest": 28.7,
+      "miss_arcsec": 0.1687,
+      "east": 0.1611,
+      "north": -0.0501
+     },
+     {
+      "night": 10,
+      "left_out": "2021-01-18 I41",
+      "positions": 1,
+      "flag": 0,
+      "start": "started from a state wrong by about 1 percent",
+      "chi2_rest": 28.31,
+      "miss_arcsec": 0.1875,
+      "east": -0.1865,
+      "north": 0.0195
+     }
+    ]
+   },
+   "H_G015_by_band": {
+    "Pz": {
+     "H": 9.6,
+     "positions": 9,
+     "scatter": 0.09
+    },
+    "Pr": {
+     "H": 9.97,
+     "positions": 11,
+     "scatter": 0.09
+    }
+   },
+   "place_2027_02_01": {
+    "utc": "2027-02-01T00:00:00Z",
+    "seen_from": "center of the Earth (500), astrometric ICRF",
+    "ra_deg": 166.14316,
+    "dec_deg": 28.79446,
+    "err_ra_cosdec_arcsec": 0.87,
+    "err_dec_arcsec": 0.69,
+    "err_long_axis_arcsec": 1.11,
+    "err_short_axis_arcsec": 0.03,
+    "layup_minus_splits_arcsec": 0.002
    }
   }
  }

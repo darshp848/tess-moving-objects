@@ -1,4 +1,4 @@
-"""Leave-one-night-out with layup: python leave_layup.py FILE.psv SPLITS_OUTPUT.json OUT.json [NIGHT_NUMBER GUESS]. Without a number: every night in its own process, 3 at a time, 50 s each;
+"""Leave-one-night-out with layup: python leave_layup.py FILE.psv SPLITS_OUTPUT.json OUT.json [NIGHT_NUMBER GUESS]. Without a number: every night in its own process, 3 at a time, 45 s each;
 layup's own search for a first orbit is tried first and, if it does not end in time, the start is the splits.py orbit made wrong by about 1 percent. Fits the other nights and compares the left-out places with the prediction (places only; the error of the prediction is in the splits.py test)."""
 import sys, os, subprocess, concurrent.futures, json, argparse, math, tempfile, numpy as np, run_layup as L
 from layup.orbitfit import orbitfit
@@ -19,7 +19,7 @@ def full_template(kw):                                       # a result row of t
 def fit(Q):
     os.environ['OMP_NUM_THREADS'] = '1'
     t = tempfile.mktemp(suffix='.psv'); open(t, 'w').write('provID|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat\n' + ''.join('|'.join([p['trkSub'], p['stn'], p['obsTime'], f"{float(p['ra']):.7f}", f"{float(p['dec']):.7f}", p['rmsRA'], p['rmsDec'], 'Gaia3']) + '\n' for p in Q)); d = CSVDataReader(t, 'psv', primary_id_column_name='provID').read_rows()
-    kw = dict(num_workers=1, primary_id_column_name='provID', weight_data='supplied', engine='cartesian'); r = orbitfit(d, None, **kw) if not GUESS else None; how = 'no start given'
+    kw = dict(num_workers=1, primary_id_column_name='provID', weight_data='supplied', engine=os.environ.get('ENGINE', 'cartesian')); r = orbitfit(d, None, **kw) if not GUESS else None; how = os.environ.get('ENGINE', 'cartesian') + ', no start given'
     if GUESS or int(r['flag'][0]):                                    # started from the splits.py state made wrong by about 1 percent, as in run_layup.py
         x = np.array(st['state']); g = np.random.default_rng(5); x[:3] *= 1 + g.normal(0, .01); x[3:] *= 1 + g.normal(0, .01, 3); q = r.copy() if r is not None else full_template(kw)
         for k, v in zip(('x', 'y', 'z', 'xdot', 'ydot', 'zdot'), x): q[k] = v
@@ -36,12 +36,13 @@ def fit(Q):
         if abs(o - c) < 1e-3: break
     return r, how
 def main():
+    R = []
     if ONE is None:
         def run(k):
             o = f'{out}.{k}'
             for extra in ([], ['guess']):
                 try:
-                    if subprocess.run([sys.executable, __file__, f, sp, o, str(k)] + extra, capture_output=True, timeout=50).returncode == 0: x = json.load(open(o))[0]; os.remove(o); return x
+                    if subprocess.run([sys.executable, __file__, f, sp, o, str(k)] + extra, capture_output=True, timeout=30 if extra == [] else 60).returncode == 0: x = json.load(open(o))[0]; os.remove(o); return dict(night=k) | x
                 except subprocess.TimeoutExpired: pass
             return dict(night=k, flag='did not run')
         with concurrent.futures.ThreadPoolExecutor(3) as ex: R = list(ex.map(run, range(len(nights()))))

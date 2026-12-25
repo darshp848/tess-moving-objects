@@ -1,0 +1,107 @@
+{
+ "object": "TMOA14",
+ "chi2": 29.032601237699698,
+ "groups": [
+  {
+   "group": "2009-12-13 to 2009-12-14",
+   "nights": 2,
+   "linear_largest_shift_3sigma_arcsec": 5.015106338108368,
+   "across_arcsec": 0.19106567622973603,
+   "offset_from_the_others_arcsec": [
+    -0.47719390793409944,
+    -0.37643767569103476
+   ],
+   "offset_chance": 0.847450471301961,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 31.44203779718087,
+   "at_direction_deg_from_east_to_north": 40.94857690271286,
+   "rise_at_linear_limit": [
+    11.179859122018353,
+    6.82176715776912
+   ],
+   "passes": true
+  },
+  {
+   "group": "2012-10-24 to 2012-10-24",
+   "nights": 1,
+   "linear_largest_shift_3sigma_arcsec": 0.37063402970602216,
+   "across_arcsec": 0.3144865926298287,
+   "offset_from_the_others_arcsec": [
+    0.1588586700170041,
+    -0.024130201046435408
+   ],
+   "offset_chance": 0.3843391541809695,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 6379.926721231141,
+   "at_direction_deg_from_east_to_north": 206.7769176068665,
+   "rise_at_linear_limit": [
+    2.6402171379187855,
+    15.35978491283159
+   ],
+   "passes": true
+  },
+  {
+   "group": "2013-11-25 to 2013-11-29",
+   "nights": 2,
+   "linear_largest_shift_3sigma_arcsec": 0.3139876481445217,
+   "across_arcsec": 0.15458335372759352,
+   "offset_from_the_others_arcsec": [
+    -0.07463060487312145,
+    -0.058660804089316454
+   ],
+   "offset_chance": 0.6577500765538851,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 8956.107108286998,
+   "at_direction_deg_from_east_to_north": 33.74746181354436,
+   "rise_at_linear_limit": [
+    14.42560105092247,
+    3.5743912316046824
+   ],
+   "passes": true
+  },
+  {
+   "group": "2018-12-12 to 2018-12-14",
+   "nights": 3,
+   "linear_largest_shift_3sigma_arcsec": 0.633541866112706,
+   "across_arcsec": 0.22906491209342505,
+   "offset_from_the_others_arcsec": [
+    0.1539649499807573,
+    0.0926338799227319
+   ],
+   "offset_chance": 0.4274045022619235,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 2169.661117898768,
+   "at_direction_deg_from_east_to_north": 184.27084138242168,
+   "rise_at_linear_limit": [
+    4.441659116621377,
+    13.558536457360422
+   ],
+   "passes": true
+  },
+  {
+   "group": "2021-01-13 to 2021-01-18",
+   "nights": 3,
+   "linear_largest_shift_3sigma_arcsec": 1.1521529280903648,
+   "across_arcsec": 0.3435997203482406,
+   "offset_from_the_others_arcsec": [
+    -0.48758836091765645,
+    -0.08404950585045864
+   ],
+   "offset_chance": 0.29762168461552213,
+   "refits_10_arcsec": 26,
+   "all_refits_ran": true,
+   "least_rise_of_chi2_after_10_arcsec": 612.1139571863329,
+   "at_direction_deg_from_east_to_north": 357.54123546414496,
+   "rise_at_linear_limit": [
+    16.55492724259039,
+    1.4455085591791956
+   ],
+   "passes": true
+  }
+ ],
+ "passes": true
+}

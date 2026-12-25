@@ -36,14 +36,14 @@ def elements(x, t):
 def main(f, out, ep, engine='cartesian', guess=None):
     P = read(f); ep = float(ep); nm = P[0]['trkSub']; t = tempfile.mktemp(suffix='.psv')
     open(t, 'w').write('provID|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat\n' + ''.join('|'.join([nm] + [p[k] for k in ('stn', 'obsTime')] + [f"{float(p['ra']):.7f}", f"{float(p['dec']):.7f}", p['rmsRA'], p['rmsDec'], 'Gaia3']) + '\n' for p in P))
-    kw = dict(num_workers=1, primary_id_column_name='provID', weight_data='supplied', engine=engine); d = CSVDataReader(t, 'psv', primary_id_column_name='provID').read_rows(); r = orbitfit(d, None, **kw); how = 'no start given'
-    if int(r['flag'][0]) and guess:                             # started from the splits.py state made wrong by about 1 percent
+    kw = dict(num_workers=1, primary_id_column_name='provID', weight_data='supplied', engine=engine); d = CSVDataReader(t, 'psv', primary_id_column_name='provID').read_rows(); r = orbitfit(d, None, **(kw | dict(engine='bk_native') if os.environ.get('FORCE') else kw)); how = 'no start given'      # FORCE: only the layout of this row is used, its numbers are replaced below
+    if (int(r['flag'][0]) or os.environ.get('FORCE')) and guess:                             # started from the splits.py state made wrong by about 1 percent
         s = json.load(open(guess)); x = np.array(s['state']); g = np.random.default_rng(5); x[:3] *= 1 + g.normal(0, .01); x[3:] *= 1 + g.normal(0, .01, 3); q = r.copy()
         for k, v in zip(('x', 'y', 'z', 'xdot', 'ydot', 'zdot'), x): q[k] = v
         q['epochMJD_TDB'] = s['epoch_jd_tdb'] - 2400000.5; q['flag'] = 0; q['FORMAT'] = 'BCART_EQ'
         for i in range(6):
             for j in range(6): q[f'cov_{i}_{j}'] = float(i == j) * 1e-6
-        r = orbitfit(d, None, initial_guess=q, **kw); how = 'own start failed; started from a state wrong by about 1 percent'
+        r = orbitfit(d, None, initial_guess=q, **kw); how = 'own start failed or did not end in 13 minutes; started from a state wrong by about 1 percent'
     # layup can stop early (TMOA14: chi-square 231 at its first stop). For every object its own result is given back as start until chi-square stands still.
     hist = [float(r['csq'][0])]
     for _ in range(12):
