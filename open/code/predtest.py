@@ -1,7 +1,7 @@
 """Opens images at places that were predicted and pushed before. predtest.py NO OBS.json IMAGES.json V KEY [KEY ...]  (KEY = part of the image name)
 Region: 3 sigma of the orbit through TESS and OBS. Counts the same search at 100 moved places."""
 import sys, os, json, numpy as np, cloud, orbfit, decam
-no, obsf, imf, V = sys.argv[1:5]; V = float(V); W = os.environ['OPEN_WORK']; obs = [tuple(o) for o in json.load(open(obsf))]; C0 = cloud.Cloud(no, n=4000, span=80); f = orbfit.fit(C0, obs); L = json.load(open(imf)); res = []
+no, obsf, imf, V = sys.argv[1:5]; V = float(V); W = os.environ['OPEN_WORK']; obs = [tuple([*o[:4], np.array(o[4]) if isinstance(o[4], list) else o[4]]) for o in json.load(open(obsf))]; C0 = cloud.Cloud(no, n=4000, span=80); f = orbfit.fit(C0, obs); L = json.load(open(imf)); res = []
 for key in sys.argv[5:]:
     for e in [e for e in L if key in e['image']]:
         mid = e['mjd'] + e['exptime'] / 172800; p = orbfit.where(f, [mid], ['decam'], n=1500)[0]; RA, DE = p[4], p[5]
