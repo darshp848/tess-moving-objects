@@ -1,5 +1,5 @@
 {
-"written": "2026-12-25 01:13 UTC",
+"written": "2026-12-25 01:18 UTC",
 "second_sector": {
 "C40": [
 {
@@ -349,6 +349,21 @@
 0.2
 ],
 "found": false
+},
+{
+"chip": "S45 2-4",
+"name": "2018 WA21",
+"V": 22.28,
+"r_au": 27.238,
+"rate_px_day": 2.3,
+"z": 6.74,
+"chance": 0.0033,
+"miss_px": [
+0.3,
+0.1,
+0.2
+],
+"found": true
 }
 ],
 "reload": {

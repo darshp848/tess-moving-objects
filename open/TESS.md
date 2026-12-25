@@ -1,6 +1,6 @@
 # TESS checks of the open signals (session open-1)
 
-Written 2026-12-25 01:13 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
+Written 2026-12-25 01:18 UTC by a program from `open/tess.json`. No astronomer has checked this work. Nothing was sent to anyone. Rules: `open/RULES.md`. Programs: `open/code/tess/`.
 
 **What this part can and cannot say.** A neighbouring TESS sector is about as deep as the first one, so a signal of S/N 8 to 9 gives only 3 to 5 there. "Not seen" is then no proof that it is false. The table shows how often planted copies came back; F2 is given only where 95% of copies 0.5 mag fainter came back, and nowhere else.
 
@@ -39,6 +39,7 @@ Known objects treated the same way (track in the other sector blurred, then clou
 | S45 2-1 | 2021 CK46 | 22.12 | 42.072 | 1.42 | 3.25 | 0.0473 | [0.2, 0.1, 0.0] | no |
 | S45 2-1 | 2021 DS15 | 22.39 | 42.854 | 1.44 | 3.95 | 0.0532 | [0.4, 0.3, 0.3] | no |
 | S45 2-1 | 2024 AW15 | 22.57 | 31.818 | 1.66 | 4.25 | 0.0166 | [0.7, 0.3, 0.2] | no |
+| S45 2-4 | 2018 WA21 | 22.28 | 27.238 | 2.3 | 6.74 | 0.0033 | [0.3, 0.1, 0.2] | yes |
 
 ## 2. First sector loaded again, cleaned in another way (rules F3, F4)
 Best path within 2 px of the survey's path. Copies have the survey's V and were put in beside the path. Width: signal over star, long x short axis; in brackets the value that 95% of single copies stay under. Halves: weaker over stronger flux (difference in sigma).
