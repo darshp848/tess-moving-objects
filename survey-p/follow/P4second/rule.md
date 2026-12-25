@@ -73,3 +73,5 @@ Same method as A: exact place, best within 1.5 arcsec, at least 200 random place
 | 2024-08-26 06:28 | 347.943402 | +14.822706 | -0.0, -0.0 |
 
 Added 04:32 UTC: the frame I first took for 21 August 2017 (670328-N27-r) is from 22 August 04:01 UTC by its header; it was not measured then. It is now measured as one more night that was not named to me. The frame for 21 August is 669945-S28-r.
+
+Added 04:39 UTC: one more frame not named to me, 24 August 2024 04:15 UTC (decam 1320762-S11-i), measured after this line.

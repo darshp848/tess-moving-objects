@@ -1,0 +1,58 @@
+{
+ "written": "2026-12-25 04:39 UTC",
+ "note": "predicted places before any image was opened",
+ "places": [
+  {
+   "archive": "G96g96",
+   "utc": "2021-09-10 09:08",
+   "images": 4,
+   "ra": 24.26138,
+   "dec": 0.46939,
+   "ellipse_arcsec_and_angle": [
+    64.4,
+    34.9,
+    97.1
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "G96g96",
+   "utc": "2021-10-10 08:26",
+   "images": 4,
+   "ra": 22.0411,
+   "dec": -0.52969,
+   "ellipse_arcsec_and_angle": [
+    19.6,
+    17.9,
+    36.2
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "G96g96",
+   "utc": "2021-10-29 06:36",
+   "images": 4,
+   "ra": 20.30654,
+   "dec": -1.00659,
+   "ellipse_arcsec_and_angle": [
+    237.1,
+    80.1,
+    49.7
+   ],
+   "opened": "no"
+  },
+  {
+   "archive": "G96g96",
+   "utc": "2021-11-11 05:06",
+   "images": 4,
+   "ra": 19.29107,
+   "dec": -1.14295,
+   "ellipse_arcsec_and_angle": [
+    575.8,
+    136.0,
+    53.6
+   ],
+   "opened": "no"
+  }
+ ]
+}
