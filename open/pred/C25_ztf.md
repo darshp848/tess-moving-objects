@@ -30,7 +30,7 @@ Written 2026-12-25 03:22 UTC, before any ZTF pixel of these dates was opened by 
 | 2022-02-18 05:19 | 1 (i) | 123.00708 +32.03653 | 61.2 |
 | 2022-02-19 07:52 | 1 (r) | 122.91422 +32.02676 | 64.0 |
 
-## Result (03:23 UTC, pixels opened after the push of 03:24 UTC): not passed, and a miss decides nothing
+## Result (03:23 UTC, pixels opened after the push of 03:22 UTC): not passed, and a miss decides nothing
 | | Asked | Found |
 |---|---|---|
 | Best member | S/N 6 | **4.6** (36 usable images on 19 nights; 7 dropped for depth or star residuals) |
