@@ -209,7 +209,7 @@ One orbit fits all positions of each object. a is the size of the orbit and q th
 A19 stands out: its orbit is tilted by 108 degrees, so, if the orbit is right, it goes around the Sun against the direction of the planets.
 
 ## Discussion
-No astronomer has checked this, and any of these objects may already be known under a name we did not find. Most nights have a single image, and both AI systems used the same images and star catalog. Main doubts:
+No astronomer has checked this, and any of these objects may already be known under a name we did not find. This matters most for A35 and A11: they lie in images that other teams took to search for distant objects, so those teams may already have them. Most nights have a single image, and both AI systems used the same images and star catalog. Main doubts:
 
 - A2: faint in five of its 15 images
 - A5: the first night was reduced from raw data by our own program, and its time could not be tested
