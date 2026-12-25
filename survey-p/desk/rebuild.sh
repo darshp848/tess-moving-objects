@@ -8,4 +8,4 @@ get $D/jpl/comets.json 'https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=full_
 get $D/jpl/de440s.bsp https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp
 for f in Table_S1_catalogue.csv Table_S4_L2_astrometry.csv Table_S5_linked_detections.csv; do get $D/giorgi/$f https://zenodo.org/api/records/25157200/files/$f/content; done; cp $D/giorgi/Table_S1_catalogue.csv $D/supp/
 get $D/sift/src.tgz https://arxiv.org/src/2611.14330; tar xzf $D/sift/src.tgz -C $D/sift/x; [ -d $D/skydex ] || git clone -q --depth 1 https://github.com/macrogrants/skydex $D/skydex
-R="nice -n 10 $P"; $R $T/tools/d/tess_ephem.py $D; $R $H/build_p.py $D; $R $H/itf_build_p.py $D; $R $T/tools/d/supplement.py $D $D/skydex; $R $H/our_orbits.py; $R $H/pub.py
+R="nice -n 10 $P"; $R $T/tools/d/tess_ephem.py $D; $R $H/build_p.py $D; $R $H/itf_all.py $D; $R $T/tools/d/supplement.py $D $D/skydex; $R $H/our_orbits.py; $R $H/pub.py

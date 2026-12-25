@@ -92,13 +92,6 @@
    "sn_moving": 2.4
   },
   {
-   "utc": "2025-09-21 06:36",
-   "images": 4,
-   "moves_arcsec": 1.22,
-   "sn_fixed": 205.2,
-   "sn_moving": 200.8
-  },
-  {
    "utc": "2025-10-15 03:13",
    "images": 4,
    "moves_arcsec": 1.06,
@@ -126,17 +119,17 @@
   3.0
  ],
  "sum_sn": [
-  56.86,
-  59.48,
-  61.62,
-  63.14,
-  63.96,
-  64.0,
-  63.24,
-  61.69,
-  59.48,
-  53.71
+  12.94,
+  13.66,
+  14.34,
+  14.92,
+  15.37,
+  15.64,
+  15.7,
+  15.54,
+  15.17,
+  13.95
  ],
- "chi2_gain_moving_over_fixed": -91.6,
- "chi2_gain_moving_over_backward": 202.5
+ "chi2_gain_moving_over_fixed": 10.2,
+ "chi2_gain_moving_over_backward": 41.0
 }

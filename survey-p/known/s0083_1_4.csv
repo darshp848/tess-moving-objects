@@ -1,6 +1,6 @@
 range,z,x,y,ra,dec,btjd,px_per_day,pa_deg,delta_fit,V,class,kind,by,leads
 fast,11.04,1539.9,144.3,0.6181,9.4061,3571.91,12.51,250.0,8.0,21.8,UNEXPLAINED,,,"crossed by (193613) 2001 CW13 V 16.7 (light 0.5, signal there 0.1); reverse: OrbitSift GCP0004 chi2 7.0 arc 0.0 d"
 fast,8.86,474.1,1286.9,352.513,12.8749,3571.91,17.9,220.3,9.0,22.6,CROSS,,"asteroid light 0.61 of the peak's own, 36% of the signal at those times: (48252) 2001 TL212 V 19.3",
-fast,7.98,358.2,551.6,353.6164,8.7424,3571.91,10.97,252.1,9.4,22.6,UNEXPLAINED,,,
-slow,7.67,1674.9,525.8,0.5634,11.6539,3571.91,3.61,246.7,48.7,22.8,UNEXPLAINED,,,
+fast,7.98,358.2,551.6,353.6164,8.7424,3571.91,10.97,252.1,9.4,22.6,UNEXPLAINED,,,reverse: 2001 OJ108 chi2 23.3 arc 1.0 d; reverse: 2001 OR108 chi2 31.0 arc 1.0 d
+slow,7.67,1674.9,525.8,0.5634,11.6539,3571.91,3.61,246.7,48.7,22.8,UNEXPLAINED,,,reverse: 2007 RP314 chi2 6.4 arc 2.0 d; reverse: 2007 RO314 chi2 8.5 arc 2.0 d
 fast,7.51,1883.4,1716.0,359.1686,18.3583,3571.91,15.04,234.6,6.3,22.7,CROSS,,"asteroid light 0.41 of the peak's own, 31% of the signal at those times: (122860) 2000 ST132 V 19.3",
