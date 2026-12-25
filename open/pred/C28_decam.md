@@ -22,3 +22,5 @@ Orbit through both sectors and the DECam place: q 17.87 au, e 0.97, i 55.15, nod
 
 **So the test as written is not passed.** What speaks for the two sources: both have more light than a point, and one orbit fits both TESS sectors and all three DECam places (chi2 10.6 for 10, chance 0.39). With the place of 1 February 2020 the argument of perihelion becomes 333.4 +- 0.1; the ZTF images alone, which were not used, give 333.7 (332.6 to 334.7). The TESS sectors with January 2021 only had left it open (331.6 +- 1.4).
 "Seen again" for C28 rests on the other route of rule 1: the DECam image of 23 January 2021 and TESS Sector 8 at a box written before, with ZTF as a third witness.
+
+**2026-12-25 02:22 UTC: this object is known.** It is DSO0004 on SkyDex, reported by Frank Liao on 17 December 2026 as a candidate comet, from TESS and DECam images, some of them the same. The credit is theirs. What is written above stays as a record and as a test of our chain.

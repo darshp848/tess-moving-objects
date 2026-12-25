@@ -5,9 +5,9 @@
 | | Count | Signals |
 |---|---|---|
 | seen again | 3 | C17, C73, C76 |
-| false | 16 | C2, C7, C12, C18, C24, C33, C36, C37, C40, C45, C51, C52, C62, C64, C65, C77 |
-| known to others | 3 | C9, C48, C69 |
-| open | 42 | C4, C5, C6, C10, C13, C15, C16, C19, C21, C25, C27, C28, C34, C35, C38, C39, C41, C42, C44, C46, C47, C49, C50, C53, C54, C55, C56, C57, C59, C61, C63, C66, C67, C68, C70, C71, C72, C74, C75, C78, C79, C80 |
+| false | 17 | C2, C7, C12, C18, C24, C33, C36, C37, C40, C45, C51, C52, C62, C64, C65, C71, C77 |
+| known to others | 4 | C9, C28, C48, C69 |
+| open | 40 | C4, C5, C6, C10, C13, C15, C16, C19, C21, C25, C27, C34, C35, C38, C39, C41, C42, C44, C46, C47, C49, C50, C53, C54, C55, C56, C57, C59, C61, C63, C66, C67, C68, C70, C72, C74, C75, C78, C79, C80 |
 
 "Seen again" follows rule list `RULES.md`: single images of several nights, at least one at a place written and pushed before, one orbit with the TESS track. "False" means: not a steady point of light, by a test that finds planted stars. "Open" means: nobody can tell from what we could look at.
 
@@ -20,7 +20,7 @@
 | C73 | S32 1-1 fast (678.6, 1219.7) | 10.5 | **A34.** See [C73.md](C73.md). |
 | C76 | S69 1-4 slow (588.3, 2001.5) | 8.4 | **A35.** See [C76.md](C76.md). |
 
-## False (16)
+## False (17)
 
 | | Signal | z | Reason |
 |---|---|---|---|
@@ -39,17 +39,19 @@
 | C62 | S46 1-4 fast (659.1, 1734.0) | 8.1 | F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 7.2 to 1.3 (a steady source would keep 6.2). |
 | C64 | S46 1-4 fast (899.0, 1875.2) | 8.0 | F3: the summed picture is too long for a star. The light is that of listed asteroids: without the hours in which one is within 3 pixels S/N falls from 7.5 to 2.4 (a steady source would keep 6.8). |
 | C65 | S46 1-4 fast (380.9, 1682.8) | 8.0 | F5: light lent by listed asteroids. Without the hours in which one is within 3 pixels S/N falls from 6.4 to 1.8 (a steady source would keep 5.6). This rule was written after these numbers were known. |
+| C71 | S27 1-1 slow (1582.4, 2040.4) | 11.0 | F3: on the reload S/N 9.0, but 1.7 stars wide across the path (95% of copies stay under 1.24). The path runs along the chip edge. |
 | C77 | S32 1-2 slow (365.0, 1019.4) | 8.2 | Not in DECam images of six nights (F1), three of them two weeks before mid-sector. Difference images of those three find 99 to 100% of planted stars. |
 
-## Known to others (3)
+## Known to others (4)
 
 | | Signal | z | Reason |
 |---|---|---|---|
 | C9 | S12 1-4 slow (917.3, 1765.0) | 8.7 | GCT0301 (G. Cerati, OrbitSift, arXiv 2611.14330v6). Its orbit from 16 published places passes within 8 arcsec of the whole track. |
+| C28 | S35 1-1 fast (1835.2, 672.8) | 35.0 | DSO0004 (Frank Liao, SkyDex, 17 December 2026, candidate comet; q 17.89 au, nearly parabolic, i 55.1). Before we knew this, our chain had found it again by itself: TESS S8 2-4 at S/N 48 in a box written before, ZTF at S/N 11 on places written before, and three DECam images. The older note "no match" was wrong: a list builder dropped orbits with e of 1 or more. |
 | C48 | S29 1-1 slow (984.0, 527.7) | 8.6 | NSC0689 (F. Giorgi, Zenodo 25157200). 12 arcsec at mid-sector, and 4 arcsec from the S2 1-1 peak (883.6, 863.8). The list itself calls the object weak. |
 | C69 | S44 1-3 slow (524.8, 1282.4) | 14.7 | GCT0044 = 2026 WM7 (J. Jongma and G. Cerati; MPC). Within 4 arcsec of the whole track. |
 
-## Open (42)
+## Open (40)
 
 | | Signal | z | Reason |
 |---|---|---|---|
@@ -64,7 +66,6 @@
 | C21 | S23 1-2 fast (1110.7, 1511.9) | 8.0 | Not followed to a decision yet.  |
 | C25 | S47 1-4 fast (1282.7, 1127.3) | 8.6 | Not followed to a decision yet.  |
 | C27 | S7 1-4 fast (1659.2, 1290.0) | 8.0 | Not followed to a decision yet.  |
-| C28 | S35 1-1 fast (1835.2, 672.8) | 35.0 | Probably a comet: strong (z 35) and stretched in TESS. One DECam image of 23 January 2021 has a faint source at a fitting place (S/N 6), no more than a hint. |
 | C34 | S68 1-2 slow (1075.8, 1386.7) | 9.9 | **Probably false.** Not in DECam images; 19% missed. No partner in S28 or S95 (older note). |
 | C35 | S17 1-1 fast (1156.9, 1519.9) | 9.6 | Not followed to a decision yet.  |
 | C38 | S27 1-2 slow (380.2, 1361.9) | 9.4 | Not followed to a decision yet.  |
@@ -87,10 +88,9 @@
 | C66 | S4 1-2 fast (252.4, 2003.2) | 8.0 | **Probably false.** Not in three DECam images of 7 November 2018, 6 days after mid-sector, but all are of one night and 8% would be missed there. |
 | C67 | S21 1-1 fast (781.8, 287.3) | 8.0 | Not followed to a decision yet.  |
 | C68 | S64 2-4 fast (83.3, 67.9) | 18.8 | Not followed to a decision yet.  |
-| C70 | S95 1-2 fast (145.2, 1176.6) | 11.9 | Not followed to a decision yet.  |
-| C71 | S27 1-1 slow (1582.4, 2040.4) | 11.0 | Not followed to a decision yet.  |
-| C72 | S44 1-3 fast (1960.6, 244.5) | 11.0 | Not followed to a decision yet.  |
-| C74 | S37 1-1 fast (1868.8, 962.3) | 10.1 | Not followed to a decision yet.  |
+| C70 | S95 1-2 fast (145.2, 1176.6) | 11.9 | Holds on the reload: S/N 6.8, star-like, both halves. The CFHT images named for it do not hold the place. |
+| C72 | S44 1-3 fast (1960.6, 244.5) | 11.0 | S43 2-2 counts against it: S/N 4.1 in the box, where all 24 copies of its brightness give more. Copies 0.5 mag fainter come back in 9 of 24 only, so it is not settled. |
+| C74 | S37 1-1 fast (1868.8, 962.3) | 10.1 | Holds on the reload: S/N 8.7, star-like, both halves, no asteroid light. No camera image; no partner in later sectors on file. |
 | C75 | S95 1-2 fast (1518.5, 1556.9) | 9.9 | Not followed to a decision yet.  |
 | C78 | S71 2-4 slow (2020.5, 1025.0) | 8.1 | A pair of DECam sources (13 November and 3 December 2023) fits, but S70 4-2 shows nothing on that orbit (S/N 0.3; none of 60 copies is as low). So the pair or the signal is false. |
 | C79 | S67 1-4 slow (625.8, 1801.7) | 10.7 | Weak trace: one DECam source on 17 June and one on 15 July 2023 (S/N 16 and 26), on one orbit with TESS; 0 of 150 moved clouds give such a pair. Against it: nothing on the predicted places of 2022 (planted 78 and 77%), and S/N 3.2 in S94 1-3, where 27 of 30 copies give more. |

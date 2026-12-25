@@ -100,8 +100,8 @@
   "Not followed to a decision yet. "
  ],
  "C28": [
-  "open",
-  "Probably a comet: strong (z 35) and stretched in TESS. One DECam image of 23 January 2021 has a faint source at a fitting place (S/N 6), no more than a hint."
+  "known to others",
+  "DSO0004 (Frank Liao, SkyDex, 17 December 2026, candidate comet; q 17.89 au, nearly parabolic, i 55.1). Before we knew this, our chain had found it again by itself: TESS S8 2-4 at S/N 48 in a box written before, ZTF at S/N 11 on places written before, and three DECam images. The older note \"no match\" was wrong: a list builder dropped orbits with e of 1 or more."
  ],
  "C33": [
   "false",
@@ -225,19 +225,19 @@
  ],
  "C70": [
   "open",
-  "Not followed to a decision yet. "
+  "Holds on the reload: S/N 6.8, star-like, both halves. The CFHT images named for it do not hold the place."
  ],
  "C71": [
-  "open",
-  "Not followed to a decision yet. "
+  "false",
+  "F3: on the reload S/N 9.0, but 1.7 stars wide across the path (95% of copies stay under 1.24). The path runs along the chip edge."
  ],
  "C72": [
   "open",
-  "Not followed to a decision yet. "
+  "S43 2-2 counts against it: S/N 4.1 in the box, where all 24 copies of its brightness give more. Copies 0.5 mag fainter come back in 9 of 24 only, so it is not settled."
  ],
  "C74": [
   "open",
-  "Not followed to a decision yet. "
+  "Holds on the reload: S/N 8.7, star-like, both halves, no asteroid light. No camera image; no partner in later sectors on file."
  ],
  "C75": [
   "open",
