@@ -29,7 +29,7 @@ def tracks(): return {o['no']: o for o in json.load(open(WORK + '/tracks.json'))
 class Cloud:
     def __init__(s, no, n=3000, sig=None, seed=0, span=130, track=None, sector=None):
         o = track or tracks()[no]; s.o = o; s.no = no; sig = sig or (12. if o['z'] >= 9 else 15.); s.sig = sig; m = s.m = M(sector or o['sector'], o['track']); rng = np.random.default_rng(seed); g_ = sig / 206264.806
-        ld = rng.uniform(np.log(2), np.log(200), 90000); d = np.exp(ld); ve = np.sqrt(2 * GM / np.linalg.norm(m.R0 + d[:, None] * m.n, axis=1)); p = np.zeros((len(d), 6)); p[:, 4] = ld; p[:, 5] = rng.uniform(-1, 1, len(d)) * ve * 1.02 / d
+        ld = rng.uniform(np.log(2), np.log(200), 90000); d = np.exp(ld); ve = np.sqrt(2 * GM / np.linalg.norm(m.R0 + d[:, None] * m.n, axis=1)); p = np.zeros((len(d), 6)); p[:, 4] = ld; p[:, 5] = (rng.uniform(-1, 1, len(d)) * ve * 1.02 - m.V0 @ m.n) / d   # repaired 00:58 UTC: the observer moves along the line of sight too
         B = np.c_[np.ones(9), m.dt]; A = np.linalg.pinv(B)
         for _ in range(4): k = np.einsum('ij,njk->nik', A, m.Y - m.pl(m.sky(p))); p[:, :2] += k[:, 0]; p[:, 2:4] += k[:, 1]
         chi = (((m.Y - m.pl(m.sky(p))) / g_)**2).sum((1, 2)); L = np.linalg.cholesky(np.linalg.inv(B.T @ B)) * g_; z = rng.normal(size=(len(d), 2, 2)); g = np.einsum('ij,njk->nik', L, z); p[:, :2] += g[:, 0]; p[:, 2:4] += g[:, 1]
