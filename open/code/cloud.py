@@ -11,6 +11,7 @@ SITES = dict(decam=(-30.16606, -70.81489, 2215.), ps1=(20.7072, -156.2558, 3055.
 def tdb(m): return m + 2400000.5 + 69.184 / 86400
 def site_xyz(site, mjd):
     """Barycentric place of the observer (au)."""
+    if isinstance(site, np.ndarray): return site                       # TESS or any other place given directly
     j = tdb(mjd); e = known.eph()[0, 3].compute(j) / known.AU + known.eph()[3, 399].compute(j) / known.AU
     if site is None: return np.asarray(e)
     la, lo, h = SITES[site] if isinstance(site, str) else site; a, f = 6378.137, 1 / 298.257223563; la = np.radians(la); N = a / np.sqrt(1 - f * (2 - f) * np.sin(la)**2); rx, rz = (N + h / 1000) * np.cos(la), (N * (1 - f)**2 + h / 1000) * np.sin(la)
