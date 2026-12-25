@@ -17,7 +17,7 @@ def find(f, lo=56200., hi=60600., step=4., smax=4000., log=print):
     T = table(); m, r, d = T['mjd'], T['ra'], T['dec']; g = np.arange(lo, hi + step, step); P = orbfit.where(f, list(g), [None] * len(g), n=60); a = np.unwrap([p[0] for p in P], period=360); b = np.array([p[1] for p in P]); s = np.array([p[2] for p in P])
     ok = (m > lo) & (m < hi); q = np.where(ok)[0]; ra = np.interp(m[q], g, a); de = np.interp(m[q], g, b); sg = np.interp(m[q], g, s); w = np.minimum(3 * sg / 3600, 1.5) + .18; k = q[(np.hypot(((r[q] - ra + 180) % 360 - 180) * np.cos(np.radians(de)), d[q] - de) < w) & (sg < smax)]
     if not len(k): return []
-    D = fits.open(CAT + '/decam-dr11.fits', memmap=True)[1].data; R = D[np.sort(k)]; out = {}; u = sorted(set(np.round(R['mjd_obs'].astype(float), 6)))
+    D = fits.open(CAT + '/decam-dr11.fits', memmap=True)[1].data; R = D[np.sort(k)]; out = {}; u = sorted({round(float(x), 6) for x in R['mjd_obs']})
     W = dict(zip(u, orbfit.where(f, [x + .0005 for x in u], ['decam'] * len(u), n=600)))
     N = {n: np.asarray(R[n]).astype(float) for n in ('crval1', 'crval2', 'crpix1', 'crpix2', 'cd1_1', 'cd1_2', 'cd2_1', 'cd2_2', 'width', 'height', 'exptime', 'sig1', 'fwhm', 'ccdzpt')}
     for i in range(len(R)):
