@@ -48,3 +48,7 @@ Reason: no single image of another year that can be fetched shows A13 at S/N 5. 
 
 ## 25 December 2026, 00:54 UTC: result of that test under the rule as written, and a second form chosen after seeing it
 **As written the test fails one clause.** The sum has S/N 13.4, 0.9 sigma from the old orbit, light 0.64 of the expected; 2 of 300 controls are as high (highest 33.8; 95% are under 3.4). Second form, chosen afterwards: an image is left out at a place where its light is more than 5 sigma above what A13 could give there (a cosmic ray, an asteroid or an unmasked star), for A13 and for the controls alike. Both forms are reported.
+
+## 25 December 2026, 01:09 UTC: after the review
+- Rule 2 says that below S/N 8 the range of planted copies may stand in for the width limits. The collecting program had only used the fixed limits. From now on the clause is applied to every image below S/N 8. This lets in one image of A19 that lies off the orbit (286349, 19 February 2014) if rules 3 to 7 hold too. The orbit is given with and without it.
+- Rule 8 and rule 9 are named for every position, also where they are not met.

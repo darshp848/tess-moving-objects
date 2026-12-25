@@ -115,7 +115,10 @@
       "order": 3,
       "ok": true
      },
-     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "8_time": {
+      "ok": true,
+      "note": "start plus half the exposure. Three asteroids in the first exposure (25844, 116581, 122281) against JPL Horizons: -7.7 +- 6.9, -5.7 +- 5.7, +13.8 +- 14.4 s; mean -5 +- 4 s"
+     },
      "9_second_code": "not done by this helper",
      "c_chance": {
       "expected": 0.000585,
@@ -239,7 +242,10 @@
       "order": 3,
       "ok": true
      },
-     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "8_time": {
+      "ok": true,
+      "note": "start plus half the exposure. Three asteroids in the first exposure (25844, 116581, 122281) against JPL Horizons: -7.7 +- 6.9, -5.7 +- 5.7, +13.8 +- 14.4 s; mean -5 +- 4 s. This second exposure was not tested by itself"
+     },
      "9_second_code": "not done by this helper",
      "c_chance": {
       "expected": 0.000547,

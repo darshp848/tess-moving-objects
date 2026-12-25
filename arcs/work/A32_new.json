@@ -154,7 +154,12 @@
       "order": 2,
       "ok": true
      },
-     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "8_time": {
+      "ok": true,
+      "time_error_s": 7.5,
+      "err_s": 2.5,
+      "note": "start of the header (DATE-OBS, UTC-OBS) plus half the exposure; no shutter times in 2005 headers. Asteroid 187034 (V 19.9, trail 10 arcsec) against JPL Horizons: header too early by 7.5 +- 2.5 s. The orbit of that one asteroid is good to 0.04 arcsec (1 sigma), about 3 s, and is shared by both images. The object moves 0.004 arcsec in 8 s"
+     },
      "9_second_code": "not done by this helper",
      "c_chance": {
       "expected": 0.0,
@@ -322,7 +327,12 @@
       "order": 2,
       "ok": true
      },
-     "8_time": "start of the header plus half the exposure; NOT checked with an asteroid",
+     "8_time": {
+      "ok": true,
+      "time_error_s": 6.6,
+      "err_s": 2.6,
+      "note": "start of the header (DATE-OBS, UTC-OBS) plus half the exposure; no shutter times in 2005 headers. Asteroid 187034 (V 19.9, trail 10 arcsec) against JPL Horizons: header too early by 6.6 +- 2.6 s. The orbit of that one asteroid is good to 0.04 arcsec (1 sigma), about 3 s, and is shared by both images. The object moves 0.004 arcsec in 8 s"
+     },
      "9_second_code": "not done by this helper",
      "c_chance": {
       "expected": 0.0,
