@@ -42,3 +42,8 @@ One night alone, or two nights that fail 6 or 7: **"weak trace"**, and the signa
 In `open/ORDER.md`, written from the TESS records and image lists only, pushed before any outside image is opened.
 
 Any later change is a dated line below this one.
+
+## Dated changes
+- **2026-12-25 01:43 UTC, F5, light lent by asteroids.** On the reload, all hours in which any listed asteroid of V 15 to 24 is within 3 pixels of the path are left out. The signal is false if the S/N falls under 4 and to less than half of what a steady source of the same flux would keep. **Written after the numbers of the eight S46 1-4 signals were known** (the idea came from C40), so for C51 and C65, which no older rule catches, this is a rule after the fact. For all signals reloaded later it is written before.
+- Same time, notes on how rules were used. The width rule: my program also asks for an axis ratio of at most 1.35 (1.9 below S/N 8). That was not in the written rule; it only ever threw sources out (C76, 3 July 2023 and 3 June 2019). "Two other nights deep enough": where only one other night was usable in look 1, it was accepted; the final places of the successes have at least two. C56 has a rule of its own for double sources (open/pred/C56.md). F1 multiplies the losses of different images as if they were independent; for images of one night this is too kind, and then the best single image counts.
+- The orbit cloud was repaired at 00:57 UTC (radial speed, see open/TESS.md). The F1 verdicts are computed again with the repaired cloud before the final version.
