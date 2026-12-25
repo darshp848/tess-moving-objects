@@ -29,3 +29,13 @@ Written 2026-12-25 03:22 UTC, before any ZTF pixel of these dates was opened by 
 | 2022-02-17 08:17 | 1 (r) | 123.08175 +32.04341 | 59.0 |
 | 2022-02-18 05:19 | 1 (i) | 123.00708 +32.03653 | 61.2 |
 | 2022-02-19 07:52 | 1 (r) | 122.91422 +32.02676 | 64.0 |
+
+## Result (03:23 UTC, pixels opened after the push of 03:24 UTC): not passed, and a miss decides nothing
+| | Asked | Found |
+|---|---|---|
+| Best member | S/N 6 | **4.6** (36 usable images on 19 nights; 7 dropped for depth or star residuals) |
+| Moved copies as high | at most 1 in 100, the true one counted | 1 of 224, so 2 in 225 = 0.009 |
+| Planted stars of r 21.9 that pass | half | 9 of 60 |
+
+The highest moved copy gives 4.65, the middle one 3.3. The best member is at r 22.7, fainter than expected. Same member: images before 4 January 4.9, after it -0.1; odd and even nights 4.2 and 2.2; g 3.5, r 3.0, i 1.5; highest single image 3.0.
+**Why the power is low.** A star of r 21.9 would give S/N 10 on its exact path, but the planted ones give 4.9 in the middle: 3000 members are too few to cover a bundle 40 to 70 arcsec wide in early November with a 2 arcsec star. This fault of the plan was seen only with the result. The found 4.6 is what a star of r 21.9 typically gives in this search; that is a remark, not support that counts, since the limit of 6 was fixed before. A repeat with a denser bundle would be a second look at the same pixels and was not made.
