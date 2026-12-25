@@ -1,0 +1,51 @@
+{
+ "when": "2026-12-25 05:06 UTC",
+ "signal": "P5",
+ "sector": 42,
+ "chip": "2-2",
+ "files": [
+  "s0042_2_2_slow.json"
+ ],
+ "brightness_scale": {
+  "peaks": 1,
+  "scatter": 0.0
+ },
+ "in_box": [],
+ "chance": {
+  "fwd": {
+   "peaks": 1,
+   "tries": 200,
+   "expected_in_box": 0.205,
+   "expected_and_speed": 0.0,
+   "expected_and_orbit": 0.0,
+   "expected_all": 0.0
+  },
+  "rev": {
+   "peaks": 2,
+   "tries": 400,
+   "expected_in_box": 0.255,
+   "expected_and_speed": 0.0,
+   "expected_and_orbit": 0.0,
+   "expected_all": 0.0
+  },
+  "the_links_themselves": {
+   "peaks": 0,
+   "tries": 0,
+   "expected_in_box": 0.0,
+   "expected_and_speed": 0.0,
+   "expected_and_orbit": 0.0,
+   "expected_all": 0.0
+  },
+  "reversed_at_their_own_place": [
+   {
+    "x": 1698.1436039544294,
+    "y": 1816.9404545971465,
+    "z": 6.690073013305664,
+    "step": 1
+   }
+  ]
+ },
+ "chance_links_expected": 0.0,
+ "links": [],
+ "verdict": "no link"
+}

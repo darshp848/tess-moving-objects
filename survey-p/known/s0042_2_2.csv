@@ -1,0 +1,2 @@
+range,z,x,y,ra,dec,btjd,px_per_day,pa_deg,delta_fit,V,class,kind,by,leads
+slow,32.7,236.7,502.5,9.7826,6.8222,2460.01,6.3,247.6,18.5,19.1,KNOWN,Centaur,"(2060) Chiron (Centaur, V 18.4, 0.0 px, dv 0.02)",
