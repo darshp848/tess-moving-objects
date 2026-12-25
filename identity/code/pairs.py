@@ -1,16 +1,16 @@
 """Joint fits of RULES.md for every pair the position screen kept. pairs.py OURS.json SCREEN.json... OUT.json REPORT_DIR LIST_DIR  (the lists as npz)
-One orbit for our positions and all published positions of that name; weights 0.5 arcsec (2 before 1995)."""
+One orbit for our positions and all published positions of that name; weights 0.5 arcsec (2 before 1995). --alone: the kept night of a designated object alone, as an isolated tracklet."""
 import sys, json, warnings, numpy as np, core, screen_pos as sp, ours
 from core import Set, Frame, fit, off, ranging, unit
 from scipy.stats import chi2; from concurrent.futures import ProcessPoolExecutor
-O = json.load(open(sys.argv[1])); outf, D, W = sys.argv[-3:]; Z = {}
+ALONE = '--alone' in sys.argv; sys.argv = [a for a in sys.argv if a != '--alone']; O = json.load(open(sys.argv[1])); outf, D, W = sys.argv[-3:]; Z = {}
 def lst(nm):
     if nm not in Z: L = sp.load(f'{W}/{nm}.npz'); L['K'] = None if 'names' in L else np.char.strip(np.ascontiguousarray(L['key'][L['s']]).view('S12').ravel()); Z[nm] = L
     return Z[nm]
 def theirs(nm, key, jd):
     """All positions of a designated object or named candidate; one tracklet of the isolated file."""
     L = lst(nm); i = np.flatnonzero(L['nid'] == list(L['names']).index(key)) if L['K'] is None else np.flatnonzero(L['K'] == key.encode()); T = L['jd'][L['s'][i]]
-    if nm == 'itf': i = i[[abs(T - jd).argmin()]]
+    if nm == 'itf' or ALONE: i = i[[abs(T - jd).argmin()]]
     x = np.concatenate([np.arange(L['s'][k], L['s'][k] + L['n'][k]) for k in i]); o = []; ok = []
     for j in x: a, known = sp.observer(L['jd'][[j]], L['stn'][j].tobytes().decode('latin1'), L['sat'][[j]]); o.append(a[0]); ok.append(known)
     ok = np.array(ok); y = x[ok]; return (Set(core.utc2tdb(L['jd'][y]), np.array(o)[ok], unit(L['ra'][y], L['dec'][y]), np.where(L['jd'][y] < 2449718, 2., .5)) if ok.any() else None), int((~ok).sum())
@@ -19,7 +19,9 @@ rms = lambda e: float(np.sqrt(np.mean(e**2)))
 def pair(a):
     k, nm, key, jd, sep = a
     try:
-        A, _ = ours.data(D + ('/signal3_positions.psv' if k == 'A1' else f'/mpc-final/TMOA{int(k[1:]):02d}.psv')); G, skip = theirs(nm, key, jd); R = dict(ours=k, list=nm, name=key, screen_sep=sep, station_unknown=skip)
+        b, _, night = k.partition('-'); A, jo = ours.data(D + ('/signal3_positions.psv' if b == 'A1' else f'/mpc-final/TMOA{int(b[1:]):02d}.psv'))
+        if night: A = A.pick(np.abs(jo - (float(np.datetime64(night).astype(int)) + 2440587.5)) > 1.)          # an orbit of leave_out.py: the same night left out here
+        G, skip = theirs(nm, key, jd); R = dict(ours=k, list=nm, name=key, screen_sep=sep, station_unknown=skip)
         if G is None: return {**R, 'verdict': 'NOT DECIDED', 'why': 'station without coordinates'}
         n = len(G.t); arc = float(np.ptp(G.t)); one = arc < .6; X = np.array(O[k]['state']); t0 = O[k]['epoch']
         if n > 60: j = np.unique((np.linspace(0, n - 3, 20).round().astype(int)[:, None] + np.arange(3)).ravel()); G = G.pick(j); R['thinned_from'] = n
@@ -44,7 +46,7 @@ if __name__ == '__main__':
     for f in sys.argv[2:-3]:
         for k, r in json.load(open(f)).items():
             for nm, l in r['lists'].items():
-                for x in l['kept']: J.setdefault((k, nm, x['key'], round(x['jd'], 1) if nm == 'itf' else 0), (k, nm, x['key'], x['jd'], x['sep']))
+                for x in l['kept']: J.setdefault((k, nm, x['key'], round(x['jd'], 1) if nm == 'itf' or ALONE else 0), (k, nm, x['key'], x['jd'], x['sep']))
     P = list(J.values()); print(len(P), 'pairs')
     for q in {p[1] for p in P}: lst(q)
     with ProcessPoolExecutor(2) as ex: R = list(ex.map(pair, P))

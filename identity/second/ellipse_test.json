@@ -1,0 +1,50 @@
+{
+"A2": {
+"fitted": 11,
+"predicted": 4,
+"max_sep": 0.6433303491905293,
+"max_long_axis": 3.2988817053735926,
+"max_x2": 0.02402320382221049,
+"conv": true
+},
+"A24": {
+"fitted": 8,
+"predicted": 20,
+"max_sep": 252.32595039186677,
+"max_long_axis": 405.30346574893844,
+"max_x2": 0.4047506829979113,
+"conv": true
+},
+"A27": {
+"fitted": 8,
+"predicted": 9,
+"max_sep": 760.7783274313784,
+"max_long_axis": 1335.268770801434,
+"max_x2": 0.5635924760920162,
+"conv": true
+},
+"A5": {
+"fitted": 9,
+"predicted": 4,
+"max_sep": 9.524223440979341,
+"max_long_axis": 16.645707360568654,
+"max_x2": 0.31948469360580306,
+"conv": true
+},
+"A1": {
+"fitted": 7,
+"predicted": 4,
+"max_sep": 10.501744958554127,
+"max_long_axis": 36.74316669262301,
+"max_x2": 0.10547640348336956,
+"conv": true
+},
+"A32": {
+"fitted": 3,
+"predicted": 11,
+"max_sep": 20.050378096168114,
+"max_long_axis": 69999.33511234207,
+"max_x2": 1.4531026616756385e-05,
+"conv": true
+}
+}

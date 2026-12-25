@@ -12,4 +12,4 @@ for f in ('orb_mpc', 'orb_jpl', 'orb_gio'):
     d = J(f)
     for k, r in d['res'].items(): orb.setdefault(k, {})[f[4:]] = dict(listed=d['objects'], kept=r['kept'], per_copy=r['kept_per_copy'], not_testable=r['not_testable'], nearest=[(x['name'], x['sep_deg'], x['arc']) for x in r['nearest'][:3]])
 json.dump(orb, open(R + '/screen_orbits.json', 'w'), indent=1)
-for f, g in (('pairs2', 'pairs'), ('pairs3', 'pairs_new'), ('nearest', 'nearest')): json.dump(J(f), open(f'{R}/{g}.json', 'w'), indent=1); print(g, Counter((r['ours'], r['verdict'], r.get('why', '')) for r in J(f)))
+for f, g in (('pairs2', 'pairs'), ('pairs3', 'pairs_new'), ('pairs_alone', 'pairs_night_alone'), ('pairs19', 'pairs_A19_end_night_left_out'), ('nearest', 'nearest')): json.dump(J(f), open(f'{R}/{g}.json', 'w'), indent=1); print(g, Counter((r['ours'], r['verdict'], r.get('why', '')) for r in J(f)))

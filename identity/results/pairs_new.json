@@ -24,16 +24,16 @@
    "r": 7.281
   },
   "rms_alone": 96327.046,
-  "rms_joint": 254156.63,
-  "ours_max_sigma": 1458165.21,
+  "rms_joint": 252431.444,
+  "ours_max_sigma": 1458175.99,
   "ours_chance": 0.0,
-  "ours_rms_arcsec": 44220.091,
-  "chi2": 41692347312502.61,
+  "ours_rms_arcsec": 44263.753,
+  "chi2": 41300746271163.555,
   "converged": false,
   "el": {
    "a": 1.5,
    "e": 0.943,
-   "i": 138.854,
+   "i": 138.853,
    "node": 58.852,
    "q": 0.086,
    "r": 2.899

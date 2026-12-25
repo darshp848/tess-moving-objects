@@ -1,0 +1,2064 @@
+[
+{
+"obj": "A11",
+"list": "unn",
+"name": "K24X04D",
+"tracklet_jd": 2460634.88028,
+"sep": 200.00256598611057,
+"lim": 1422.2541165841383,
+"motion": [
+3.5713351568118012,
+161.04386423147002
+],
+"other": {
+"nights_total": 12,
+"nights_S_under_1deg": 12,
+"inside": 1,
+"farther_than_10_limits": 11,
+"median_offset_deg": 19.113932291666668
+},
+"their_orbit_misses_ours_arcsec": [
+211421.56125367564,
+528975.386147637
+],
+"left_out": 2,
+"n_used": 49,
+"rms_alone": 0.296679018927417,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+211420.34399369586,
+528973.144022741
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 2552.8882285669956,
+"p_ours": 0.0,
+"max_ours": 31.861903221385525,
+"rms_theirs": 30.286189960726404,
+"chi2_all": 13559.927856613453,
+"el": {
+"a": 54.879,
+"e": 0.364,
+"i": 16.881,
+"node": 304.869,
+"q": 34.907,
+"r": 35.571
+}
+},
+"near_night_rms_alone": 0.22724347960096805,
+"joint_shared_0.0": {
+"conv": true,
+"chi2_ours": 81640067711.36131,
+"p_ours": 0.0,
+"max_ours": 116919.81341664027,
+"rms_theirs": 140798.52622202126,
+"chi2_all": 3967188165024.831,
+"el": {
+"a": -0.092,
+"e": 11.731,
+"i": 15.997,
+"node": 319.435,
+"q": 0.991,
+"r": 86.095
+}
+},
+"joint_shared_0.1": {
+"conv": false,
+"chi2_ours": 298956148893.9952,
+"p_ours": 0.0,
+"max_ours": 274017.8001721534,
+"rms_theirs": 82533.17483956051,
+"chi2_all": 1634054238917.0981,
+"el": {
+"a": -0.007,
+"e": 884.724,
+"i": 145.378,
+"node": 55.745,
+"q": 6.538,
+"r": 496.904
+}
+},
+"sec": 14.0
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K04T18C",
+"tracklet_jd": 2453293.67263,
+"sep": 645.6263980970589,
+"lim": 3111.634615538652,
+"motion": [
+3.2910746062407314,
+770.5923273002344
+],
+"other": {
+"nights_total": 5,
+"nights_S_under_1deg": 5,
+"inside": 1,
+"farther_than_10_limits": 2,
+"median_offset_deg": 0.8470810275607639
+},
+"their_orbit_misses_ours_arcsec": [
+212591.8776216905,
+332498.21869589173
+],
+"n_used": 32,
+"rms_alone": 0.7445535534113223,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+212591.83829015694,
+332498.08578478906
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 706.8231369697762,
+"p_ours": 2.4304616689067033e-147,
+"max_ours": 20.935921045684655,
+"rms_theirs": 36.031815562328354,
+"chi2_all": 31865.82472219332,
+"el": {
+"a": 53.277,
+"e": 0.338,
+"i": 16.882,
+"node": 304.822,
+"q": 35.261,
+"r": 35.559
+}
+},
+"near_night_rms_alone": 0.5145137516395998,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K18PE4B",
+"tracklet_jd": 2461004.065329,
+"sep": 436.5593154888795,
+"lim": 1819.9651760654,
+"motion": [
+3.569093013489555,
+24.08068166491962
+],
+"other": {
+"nights_total": 12,
+"nights_S_under_1deg": 12,
+"inside": 1,
+"farther_than_10_limits": 9,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+161254.6684421925,
+360443.60693599813
+],
+"left_out": 2,
+"n_used": 36,
+"rms_alone": 0.2555245669646163,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+161254.65369797227,
+360443.70710297005
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 12518.384575646282,
+"p_ours": 0.0,
+"max_ours": 72.28342040507663,
+"rms_theirs": 51.59027949014881,
+"chi2_all": 33810.84007861963,
+"el": {
+"a": 53.893,
+"e": 0.344,
+"i": 16.88,
+"node": 304.948,
+"q": 35.366,
+"r": 35.635
+}
+},
+"near_night_rms_alone": 3.510833468576701e-16,
+"joint_shared_0.0": {
+"conv": false,
+"chi2_ours": 159867706893.1218,
+"p_ours": 0.0,
+"max_ours": 270542.42602559656,
+"rms_theirs": 206979.49250119837,
+"chi2_all": 6328901192404.842,
+"el": {
+"a": -0.007,
+"e": 1505.062,
+"i": 18.848,
+"node": 342.282,
+"q": 11.127,
+"r": 458.396
+}
+},
+"joint_shared_0.1": {
+"conv": false,
+"chi2_ours": 2768643223091.581,
+"p_ours": 0.0,
+"max_ours": 1310973.0240308633,
+"rms_theirs": 125028.70035606791,
+"chi2_all": 5019676554524.329,
+"el": {
+"a": 3.33,
+"e": 0.719,
+"i": 6.869,
+"node": 330.315,
+"q": 0.935,
+"r": 3.061
+}
+},
+"sec": 13.9
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K15XG8X",
+"tracklet_jd": 2461026.83731,
+"sep": 517.8499313763533,
+"lim": 1778.9498301988895,
+"motion": [
+3.1184413951147887,
+2726.8940260201375
+],
+"other": {
+"nights_total": 16,
+"nights_S_under_1deg": 16,
+"inside": 1,
+"farther_than_10_limits": 16,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+72469.49517149878,
+424843.88751216745
+],
+"left_out": 13,
+"n_used": 103,
+"rms_alone": 0.4462510249718583,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+72477.16820423614,
+424841.19154552545
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 181937.4945285882,
+"p_ours": 0.0,
+"max_ours": 269.9025210720488,
+"rms_theirs": 193.22232986289242,
+"chi2_all": 480616.4445897435,
+"el": {
+"a": 55.91,
+"e": 0.364,
+"i": 16.875,
+"node": 305.23,
+"q": 35.571,
+"r": 35.832
+}
+},
+"near_night_rms_alone": 1.0048591735576161e-14,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K04T14K",
+"tracklet_jd": 2453295.32595,
+"sep": 926.5626280734709,
+"lim": 3111.634615538652,
+"motion": [
+3.2651329111631795,
+83.02424993882792
+],
+"other": {
+"nights_total": 17,
+"nights_S_under_1deg": 17,
+"inside": 3,
+"farther_than_10_limits": 10,
+"median_offset_deg": 9.427654079861112
+},
+"their_orbit_misses_ours_arcsec": [
+414652.65975182806,
+469185.79704038
+],
+"left_out": 1,
+"n_used": 60,
+"rms_alone": 0.640676217066713,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+414652.7151591341,
+469185.7701032747
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 981995.9019961794,
+"p_ours": 0.0,
+"max_ours": 790.6416353334763,
+"rms_theirs": 124.13326290904187,
+"chi2_all": 1290177.2412050855,
+"el": {
+"a": 50.108,
+"e": 0.324,
+"i": 16.905,
+"node": 303.918,
+"q": 33.881,
+"r": 34.956
+}
+},
+"near_night_rms_alone": 0.08362675773129435,
+"joint_shared_0.0": {
+"conv": true,
+"chi2_ours": 74598750731.2012,
+"p_ours": 0.0,
+"max_ours": 216332.80973928375,
+"rms_theirs": 73571.41417237834,
+"chi2_all": 1373659466728.873,
+"el": {
+"a": 14.684,
+"e": 0.857,
+"i": 16.627,
+"node": 294.33,
+"q": 2.107,
+"r": 13.111
+}
+},
+"joint_shared_0.1": {
+"conv": true,
+"chi2_ours": 45287134866.87474,
+"p_ours": 0.0,
+"max_ours": 186731.03612045274,
+"rms_theirs": 71283.7922277373,
+"chi2_all": 1264818103115.0073,
+"el": {
+"a": 254.783,
+"e": 0.986,
+"i": 16.395,
+"node": 294.194,
+"q": 3.542,
+"r": 12.62
+}
+},
+"sec": 16.8
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J87S23O",
+"tracklet_jd": 2447062.38509,
+"sep": 4122.563678956113,
+"lim": 13787.558147747062,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 1.1451888020833334
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K01T45B",
+"tracklet_jd": 2452224.48199,
+"sep": 1491.5158806104907,
+"lim": 4712.86342822997,
+"motion": [
+2.4344981869035913,
+148.70863468008088
+],
+"other": {
+"nights_total": 20,
+"nights_S_under_1deg": 20,
+"inside": 2,
+"farther_than_10_limits": 16,
+"median_offset_deg": 25.237456597222224
+},
+"their_orbit_misses_ours_arcsec": [
+534275.1869093205,
+572792.033474465
+],
+"left_out": 2,
+"n_used": 92,
+"rms_alone": 0.7591410679623277,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+534275.0756435381,
+572792.0611595873
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 135186.57139701777,
+"p_ours": 0.0,
+"max_ours": 287.92913343495803,
+"rms_theirs": 44.86841913356214,
+"chi2_all": 175450.0721079179,
+"el": {
+"a": 51.266,
+"e": 0.316,
+"i": 16.889,
+"node": 304.517,
+"q": 35.091,
+"r": 35.361
+}
+},
+"near_night_rms_alone": 1.2782470992430524,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K05O00W",
+"tracklet_jd": 2453600.52815,
+"sep": 889.5101763170859,
+"lim": 2513.524845158571,
+"motion": [
+1.946535663821206,
+359.8536992132382
+],
+"other": {
+"nights_total": 37,
+"nights_S_under_1deg": 37,
+"inside": 1,
+"farther_than_10_limits": 34,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+187996.11226569038,
+405405.89695574297
+],
+"left_out": 9,
+"n_used": 141,
+"rms_alone": 0.8001970321966339,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+187996.04859088943,
+405406.10248808283
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 263041.5319704316,
+"p_ours": 0.0,
+"max_ours": 421.27920433226797,
+"rms_theirs": 117.46913950742766,
+"chi2_all": 428629.51680981764,
+"el": {
+"a": 51.012,
+"e": 0.312,
+"i": 16.893,
+"node": 304.392,
+"q": 35.103,
+"r": 35.345
+}
+},
+"near_night_rms_alone": 0.08479543099644077,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J82Q02L",
+"tracklet_jd": 2445225.32988,
+"sep": 8381.822485622288,
+"lim": 17321.527924614944,
+"motion": null,
+"other": {
+"nights_total": 2,
+"nights_S_under_1deg": 2,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.993805202907986
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K15C32R",
+"tracklet_jd": 2460664.747146,
+"sep": 733.9096123286245,
+"lim": 1380.4021665650703,
+"motion": [
+2.930323108017815,
+34.63375596599796
+],
+"other": {
+"nights_total": 38,
+"nights_S_under_1deg": 38,
+"inside": 1,
+"farther_than_10_limits": 34,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+204868.9613002646,
+525339.0406265329
+],
+"left_out": 13,
+"n_used": 124,
+"rms_alone": 0.2250517873946716,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+204869.079717173,
+525339.0843768829
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 131925.59341418243,
+"p_ours": 0.0,
+"max_ours": 221.63822488610373,
+"rms_theirs": 91.87025355099838,
+"chi2_all": 266967.8892145782,
+"el": {
+"a": 54.819,
+"e": 0.348,
+"i": 16.876,
+"node": 305.188,
+"q": 35.744,
+"r": 35.827
+}
+},
+"near_night_rms_alone": 0.16948249914303226,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K20BB5B",
+"tracklet_jd": 2460664.770172,
+"sep": 767.5455378864756,
+"lim": 1380.4021665650703,
+"motion": [
+2.9284798773665255,
+14.615706533289588
+],
+"other": {
+"nights_total": 11,
+"nights_S_under_1deg": 11,
+"inside": 1,
+"farther_than_10_limits": 7,
+"median_offset_deg": 17.388684895833332
+},
+"their_orbit_misses_ours_arcsec": [
+201254.56668487424,
+326510.56571603246
+],
+"left_out": 3,
+"n_used": 36,
+"rms_alone": 0.2896112175809774,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+201254.5471119816,
+326510.6214531112
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 167818.3476946361,
+"p_ours": 0.0,
+"max_ours": 252.69428135628607,
+"rms_theirs": 100.7384616502063,
+"chi2_all": 330190.1501850375,
+"el": {
+"a": 53.61,
+"e": 0.364,
+"i": 16.889,
+"node": 304.437,
+"q": 34.077,
+"r": 35.269
+}
+},
+"near_night_rms_alone": 0.13852247615566118,
+"joint_shared_0.0": {
+"conv": false,
+"chi2_ours": 39142242639.197426,
+"p_ours": 0.0,
+"max_ours": 109078.5764896417,
+"rms_theirs": 148509.28455759064,
+"chi2_all": 3215063337011.468,
+"el": {
+"a": -0.007,
+"e": 172913.761,
+"i": 17.139,
+"node": 300.527,
+"q": 1279.286,
+"r": 1569.55
+}
+},
+"joint_shared_0.1": {
+"conv": false,
+"chi2_ours": 147111044718.92413,
+"p_ours": 0.0,
+"max_ours": 220001.58181569414,
+"rms_theirs": 141330.13685817862,
+"chi2_all": 3023396936865.54,
+"el": {
+"a": -0.007,
+"e": 158302.79,
+"i": 15.76,
+"node": 297.454,
+"q": 1171.153,
+"r": 1398.102
+}
+},
+"sec": 17.0
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J83P01N",
+"tracklet_jd": 2445553.43671,
+"sep": 9802.781674839787,
+"lim": 16405.37370573804,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 2.7230319552951388
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J90S00O",
+"tracklet_jd": 2448162.77266,
+"sep": 7011.10082285079,
+"lim": 11681.739219034265,
+"motion": [
+2.980334729233541,
+126.86570145459154
+],
+"other": {
+"nights_total": 5,
+"nights_S_under_1deg": 5,
+"inside": 2,
+"farther_than_10_limits": 0,
+"median_offset_deg": 5.666735026041667
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K21TC5T",
+"tracklet_jd": 2459514.867722,
+"sep": 316.2056154065864,
+"lim": 516.395904867179,
+"motion": [
+3.4117086955074636,
+26.053879111983154
+],
+"other": {
+"nights_total": 5,
+"nights_S_under_1deg": 5,
+"inside": 1,
+"farther_than_10_limits": 3,
+"median_offset_deg": 1.505483669704861
+},
+"their_orbit_misses_ours_arcsec": [
+104325.21456964518,
+390639.73936273356
+],
+"n_used": 18,
+"rms_alone": 0.23537080854747944,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+104407.79767313643,
+390654.1008518897
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 11246.809570928404,
+"p_ours": 0.0,
+"max_ours": 55.59704741094851,
+"rms_theirs": 62.86298891549084,
+"chi2_all": 58667.8740755979,
+"el": {
+"a": 52.792,
+"e": 0.325,
+"i": 16.88,
+"node": 304.961,
+"q": 35.613,
+"r": 35.653
+}
+},
+"near_night_rms_alone": 0.09761641257266077,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K13TG0J",
+"tracklet_jd": 2451459.869496,
+"sep": 3623.347570318475,
+"lim": 5788.706589157691,
+"motion": [
+3.187758766219039,
+44.81226788262484
+],
+"other": {
+"nights_total": 19,
+"nights_S_under_1deg": 19,
+"inside": 1,
+"farther_than_10_limits": 18,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+360960.22634618165,
+436493.49265474227
+],
+"left_out": 11,
+"n_used": 64,
+"rms_alone": 0.22104979577228825,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+360960.2184365486,
+436493.6710325805
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 26126110.57716173,
+"p_ours": 0.0,
+"max_ours": 3873.659541881132,
+"rms_theirs": 775.7813031556124,
+"chi2_all": 33348150.141071573,
+"el": {
+"a": 136.77,
+"e": 0.713,
+"i": 16.832,
+"node": 309.597,
+"q": 39.271,
+"r": 39.271
+}
+},
+"near_night_rms_alone": 0.011237614464562971,
+"joint_shared_0.0": {
+"conv": false,
+"chi2_ours": 1230066505629.966,
+"p_ours": 0.0,
+"max_ours": 878994.9222612609,
+"rms_theirs": 242133.32255664477,
+"chi2_all": 16238974254063.934,
+"el": {
+"a": -0.007,
+"e": 240701.329,
+"i": 158.839,
+"node": 85.341,
+"q": 1780.601,
+"r": 2018.548
+}
+},
+"joint_shared_0.1": {
+"conv": true,
+"chi2_ours": 488788927590.2578,
+"p_ours": 0.0,
+"max_ours": 336920.6054847788,
+"rms_theirs": 247616.75166714512,
+"chi2_all": 16185187188374.543,
+"el": {
+"a": -0.19,
+"e": 2.157,
+"i": 26.984,
+"node": 15.492,
+"q": 0.22,
+"r": 275.533
+}
+},
+"sec": 43.8
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J83P02K",
+"tracklet_jd": 2445559.44105,
+"sep": 10333.525711849239,
+"lim": 16438.290134529547,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 2.87045654296875
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J87W02V",
+"tracklet_jd": 2447117.27708,
+"sep": 9207.340177656823,
+"lim": 13760.188468576056,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 2.5576296657986113
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J83P02J",
+"tracklet_jd": 2445559.44105,
+"sep": 11014.530570776476,
+"lim": 16438.290134529547,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.0595770941840277
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K18X27R",
+"tracklet_jd": 2460261.811702,
+"sep": 742.0280364303518,
+"lim": 1070.941325682387,
+"motion": [
+3.5724128789836094,
+27.43011410314666
+],
+"other": {
+"nights_total": 12,
+"nights_S_under_1deg": 12,
+"inside": 1,
+"farther_than_10_limits": 11,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+243228.53900169322,
+518405.4992894658
+],
+"left_out": 4,
+"n_used": 37,
+"rms_alone": 0.18944959003075995,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+243228.5252843916,
+518405.507632979
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 2132613.4382249,
+"p_ours": 0.0,
+"max_ours": 886.7021812800142,
+"rms_theirs": 439.00321489073576,
+"chi2_all": 5216194.601175324,
+"el": {
+"a": 62.392,
+"e": 0.427,
+"i": 16.863,
+"node": 306.118,
+"q": 35.751,
+"r": 36.259
+}
+},
+"near_night_rms_alone": 0.14813553473582994,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K20U06Z",
+"tracklet_jd": 2460990.879003,
+"sep": 1320.1950008091053,
+"lim": 1834.6161095609207,
+"motion": [
+3.5347314587711285,
+115.09713568350423
+],
+"other": {
+"nights_total": 13,
+"nights_S_under_1deg": 13,
+"inside": 1,
+"farther_than_10_limits": 12,
+"median_offset_deg": 20.04494900173611
+},
+"their_orbit_misses_ours_arcsec": [
+371375.14196388656,
+584810.6479940964
+],
+"left_out": 6,
+"n_used": 46,
+"rms_alone": 0.26133603592585275,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+371375.6602814626,
+584811.4785435994
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 3742187.996245393,
+"p_ours": 0.0,
+"max_ours": 1254.389510603973,
+"rms_theirs": 437.2251435918044,
+"chi2_all": 6800841.215267377,
+"el": {
+"a": 70.012,
+"e": 0.495,
+"i": 16.857,
+"node": 306.537,
+"q": 35.345,
+"r": 36.486
+}
+},
+"near_night_rms_alone": 0.4976057346028928,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K19Q18H",
+"tracklet_jd": 2460973.783294,
+"sep": 1358.345103826215,
+"lim": 1856.0319909424493,
+"motion": [
+3.1601917618672357,
+21.75671739644338
+],
+"other": {
+"nights_total": 23,
+"nights_S_under_1deg": 23,
+"inside": 1,
+"farther_than_10_limits": 20,
+"median_offset_deg": 15.203001302083333
+},
+"their_orbit_misses_ours_arcsec": [
+210611.72471651464,
+392387.06730638695
+],
+"left_out": 3,
+"n_used": 82,
+"rms_alone": 0.2774477757994562,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+210611.92853625634,
+392387.0785555488
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 2770949.0427161334,
+"p_ours": 0.0,
+"max_ours": 1085.4057517443266,
+"rms_theirs": 397.2824329695198,
+"chi2_all": 5296282.347455029,
+"el": {
+"a": 46.136,
+"e": 0.245,
+"i": 16.914,
+"node": 303.408,
+"q": 34.844,
+"r": 34.864
+}
+},
+"near_night_rms_alone": 0.22306553825875525,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K01SQ9X",
+"tracklet_jd": 2452195.37766,
+"sep": 3490.850601040625,
+"lim": 4651.671180198676,
+"motion": [
+3.207410621270389,
+17.19671907478774
+],
+"other": {
+"nights_total": 8,
+"nights_S_under_1deg": 8,
+"inside": 1,
+"farther_than_10_limits": 3,
+"median_offset_deg": 3.981100802951389
+},
+"their_orbit_misses_ours_arcsec": [
+82339.13168305041,
+540156.7628088351
+],
+"left_out": 2,
+"n_used": 31,
+"rms_alone": 0.5634299160880593,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+82339.03226346086,
+540156.547048464
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 2057699.2179216852,
+"p_ours": 0.0,
+"max_ours": 1110.783252661033,
+"rms_theirs": 358.55208597836037,
+"chi2_all": 3086176.0047971527,
+"el": {
+"a": 61.721,
+"e": 0.408,
+"i": 16.856,
+"node": 306.191,
+"q": 36.545,
+"r": 36.545
+}
+},
+"near_night_rms_alone": 1.1749496091904413e-15,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K22U06A",
+"tracklet_jd": 2459876.088232,
+"sep": 585.5268472265099,
+"lim": 778.052039370996,
+"motion": [
+3.2738797983555696,
+390.10609310253835
+],
+"other": {
+"nights_total": 6,
+"nights_S_under_1deg": 6,
+"inside": 1,
+"farther_than_10_limits": 5,
+"median_offset_deg": 8.919164225260417
+},
+"their_orbit_misses_ours_arcsec": [
+253318.46517358228,
+493346.6308888402
+],
+"n_used": 32,
+"rms_alone": 2.7674980261728335,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+253335.56702143446,
+493355.4145222155
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 39.005506272155145,
+"p_ours": 4.903833335832412e-06,
+"max_ours": 2.8652568430018865,
+"rms_theirs": 3.9341139132407825,
+"chi2_all": 224.73253366041158,
+"el": {
+"a": 52.115,
+"e": 0.317,
+"i": 16.881,
+"node": 304.879,
+"q": 35.615,
+"r": 35.621
+}
+},
+"near_night_rms_alone": 0.014090781083317305,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K17DH2C",
+"tracklet_jd": 2460261.811702,
+"sep": 813.9287903118656,
+"lim": 1070.941325682387,
+"motion": [
+3.5724128789836094,
+37.01186407950041
+],
+"other": {
+"nights_total": 15,
+"nights_S_under_1deg": 15,
+"inside": 1,
+"farther_than_10_limits": 13,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+314363.70964617055,
+357585.54391836625
+],
+"left_out": 2,
+"n_used": 48,
+"rms_alone": 0.18178959694018793,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+314361.3692277363,
+357583.7091164818
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 252400.32455574084,
+"p_ours": 0.0,
+"max_ours": 307.68471932425916,
+"rms_theirs": 148.8946330265511,
+"chi2_all": 607114.112461522,
+"el": {
+"a": 60.231,
+"e": 0.431,
+"i": 16.875,
+"node": 305.23,
+"q": 34.276,
+"r": 35.731
+}
+},
+"near_night_rms_alone": 0.28799910038959936,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K21A02P",
+"tracklet_jd": 2459226.593182,
+"sep": 211.21303807435078,
+"lim": 274.00250896592064,
+"motion": [
+1.5181288563718471,
+115.54090816385131
+],
+"other": {
+"nights_total": 13,
+"nights_S_under_1deg": 13,
+"inside": 1,
+"farther_than_10_limits": 12,
+"median_offset_deg": 3.044849582248264
+},
+"their_orbit_misses_ours_arcsec": [
+220317.96500701233,
+509530.63141690765
+],
+"left_out": 1,
+"n_used": 51,
+"rms_alone": 0.39927073685631853,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+220318.0641207574,
+509530.96604605054
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 66678.44125020642,
+"p_ours": 0.0,
+"max_ours": 143.4844335161036,
+"rms_theirs": 113.24899635375156,
+"chi2_all": 271883.80405231897,
+"el": {
+"a": 54.922,
+"e": 0.386,
+"i": 16.885,
+"node": 304.579,
+"q": 33.696,
+"r": 35.265
+}
+},
+"near_night_rms_alone": 0.057882456769349215,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J85Q00V",
+"tracklet_jd": 2446299.51615,
+"sep": 11700.94793096669,
+"lim": 15059.330923022524,
+"motion": [
+2.818684110411187,
+34.07543247142543
+],
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.2508611382378474
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J83R05Q",
+"tracklet_jd": 2445579.3781,
+"sep": 12968.110151783401,
+"lim": 16556.585561508793,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.6022205946180557
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K17A28H",
+"tracklet_jd": 2460609.772079,
+"sep": 1143.5898953694377,
+"lim": 1448.7593873748128,
+"motion": [
+3.253541193097344,
+26.30736053690108
+],
+"other": {
+"nights_total": 12,
+"nights_S_under_1deg": 12,
+"inside": 1,
+"farther_than_10_limits": 11,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+377306.96476474457,
+444564.5323532907
+],
+"n_used": 44,
+"rms_alone": 0.4086318491589909,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+377306.7376882393,
+444564.4315851001
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 767803.001869625,
+"p_ours": 0.0,
+"max_ours": 550.1949633401094,
+"rms_theirs": 235.1556527709207,
+"chi2_all": 1652573.89835151,
+"el": {
+"a": 56.494,
+"e": 0.363,
+"i": 16.869,
+"node": 305.652,
+"q": 36.014,
+"r": 36.038
+}
+},
+"near_night_rms_alone": 0.4462785653693357,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J86R06T",
+"tracklet_jd": 2446680.40472,
+"sep": 11629.031591113226,
+"lim": 14421.888271976371,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.2303141276041667
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K18A33H",
+"tracklet_jd": 2460583.856369,
+"sep": 1190.263981942987,
+"lim": 1456.6326655485707,
+"motion": [
+2.2321801767336735,
+12.397240054751672
+],
+"other": {
+"nights_total": 31,
+"nights_S_under_1deg": 31,
+"inside": 1,
+"farther_than_10_limits": 28,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+396681.4349998298,
+538298.8738509298
+],
+"left_out": 11,
+"n_used": 106,
+"rms_alone": 0.24910238457746114,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+396681.3860896004,
+538298.8547378341
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 2196844.313494041,
+"p_ours": 0.0,
+"max_ours": 936.7558583282046,
+"rms_theirs": 389.78811132599844,
+"chi2_all": 4627800.661191464,
+"el": {
+"a": 49.164,
+"e": 0.317,
+"i": 16.911,
+"node": 303.494,
+"q": 33.559,
+"r": 34.801
+}
+},
+"near_night_rms_alone": 0.26018321952679613,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J87Q09D",
+"tracklet_jd": 2447038.23622,
+"sep": 11480.256618161537,
+"lim": 13679.08310070653,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.1890125868055557
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K01Q34E",
+"tracklet_jd": 2452150.17738,
+"sep": 3845.621035526372,
+"lim": 4504.3450791658715,
+"motion": [
+2.617674534459045,
+159.21923954411488
+],
+"other": {
+"nights_total": 64,
+"nights_S_under_1deg": 64,
+"inside": 1,
+"farther_than_10_limits": 54,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+42507.20285707703,
+82810.31341574788
+],
+"left_out": 12,
+"n_used": 138,
+"rms_alone": 0.3994537139938794,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+42507.15468741885,
+82810.2675501215
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 61167.70406261299,
+"p_ours": 0.0,
+"max_ours": 197.7995575612288,
+"rms_theirs": 45.44794618206043,
+"chi2_all": 85953.89380862252,
+"el": {
+"a": 56.818,
+"e": 0.409,
+"i": 16.888,
+"node": 304.554,
+"q": 33.582,
+"r": 35.356
+}
+},
+"near_night_rms_alone": 0.05450487642554194,
+"joint_shared_0.0": {
+"conv": true,
+"chi2_ours": 2094215521553.424,
+"p_ours": 0.0,
+"max_ours": 860953.37391056,
+"rms_theirs": 66882.34500191288,
+"chi2_all": 4563448457824.529,
+"el": {
+"a": 2.165,
+"e": 0.715,
+"i": 12.545,
+"node": 301.372,
+"q": 0.616,
+"r": 1.935
+}
+},
+"joint_shared_0.1": {
+"conv": true,
+"chi2_ours": 882535144160.6487,
+"p_ours": 0.0,
+"max_ours": 617331.826838494,
+"rms_theirs": 21389.17656061527,
+"chi2_all": 1135073418576.1768,
+"el": {
+"a": 2.163,
+"e": 0.727,
+"i": 9.028,
+"node": 295.14,
+"q": 0.591,
+"r": 1.904
+}
+},
+"sec": 21.6
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J99T22E",
+"tracklet_jd": 2460990.87854,
+"sep": 1608.830213308755,
+"lim": 1834.6161095609207,
+"motion": [
+3.5347808424902,
+38.665394785774
+],
+"other": {
+"nights_total": 12,
+"nights_S_under_1deg": 12,
+"inside": 1,
+"farther_than_10_limits": 9,
+"median_offset_deg": 19.563563368055554
+},
+"their_orbit_misses_ours_arcsec": [
+505372.4868400325,
+543340.4274221131
+],
+"left_out": 4,
+"n_used": 37,
+"rms_alone": 0.4032083544611921,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+505372.7064367912,
+543340.672858862
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 8766848.148329772,
+"p_ours": 0.0,
+"max_ours": 1951.514061203124,
+"rms_theirs": 683.0151986817876,
+"chi2_all": 16231004.334414922,
+"el": {
+"a": 43.913,
+"e": 0.24,
+"i": 16.949,
+"node": 302.212,
+"q": 33.358,
+"r": 34.249
+}
+},
+"near_night_rms_alone": 0.17050307900060663,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J87S19J",
+"tracklet_jd": 2447056.32776,
+"sep": 12203.681621447364,
+"lim": 13770.517073447636,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.3899492730034724
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K04RD2Z",
+"tracklet_jd": 2451878.71541,
+"sep": 4742.951842749127,
+"lim": 5275.029077810859,
+"motion": [
+1.4800941262643532,
+22.084186470993114
+],
+"other": {
+"nights_total": 20,
+"nights_S_under_1deg": 20,
+"inside": 1,
+"farther_than_10_limits": 19,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+426989.10599520174,
+471340.652288843
+],
+"left_out": 1,
+"n_used": 68,
+"rms_alone": 0.24910261585814913,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+426989.07168713916,
+471340.6412684944
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 39771077.92410212,
+"p_ours": 0.0,
+"max_ours": 4786.105930940308,
+"rms_theirs": 1535.7213268148205,
+"chi2_all": 58638597.873173095,
+"el": {
+"a": 234.508,
+"e": 0.828,
+"i": 16.835,
+"node": 310.719,
+"q": 40.224,
+"r": 40.224
+}
+},
+"near_night_rms_alone": 2.254873622441467e-16,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K02TG9D",
+"tracklet_jd": 2452529.00939,
+"sep": 3651.6615721314824,
+"lim": 4015.096125021501,
+"motion": [
+2.971712046758394,
+20.688792737729237
+],
+"other": {
+"nights_total": 37,
+"nights_S_under_1deg": 37,
+"inside": 1,
+"farther_than_10_limits": 31,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+425400.26553903,
+577254.0669565446
+],
+"left_out": 18,
+"n_used": 132,
+"rms_alone": 0.23229387083608247,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+425400.1838352248,
+577253.796340375
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 17755310.084531385,
+"p_ours": 0.0,
+"max_ours": 3409.7919626222974,
+"rms_theirs": 485.23259878331874,
+"chi2_all": 22464323.58297165,
+"el": {
+"a": 41.71,
+"e": 0.277,
+"i": 17.008,
+"node": 301.004,
+"q": 30.174,
+"r": 33.395
+}
+},
+"near_night_rms_alone": 0.32731272018852625,
+"joint_shared_0.0": {
+"conv": false,
+"chi2_ours": 923980080566.861,
+"p_ours": 0.0,
+"max_ours": 507224.47019399307,
+"rms_theirs": 127133.35732972961,
+"chi2_all": 9457986288817.22,
+"el": {
+"a": -0.007,
+"e": 110593.82,
+"i": 161.723,
+"node": 98.978,
+"q": 818.118,
+"r": 1359.942
+}
+},
+"joint_shared_0.1": {
+"conv": false,
+"chi2_ours": 788691994235.0702,
+"p_ours": 0.0,
+"max_ours": 397856.12080914644,
+"rms_theirs": 121855.71638272636,
+"chi2_all": 8628866639032.921,
+"el": {
+"a": -1.427,
+"e": 1.042,
+"i": 29.029,
+"node": 233.46,
+"q": 0.06,
+"r": 1.029
+}
+},
+"sec": 24.2
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K16U09O",
+"tracklet_jd": 2460990.87854,
+"sep": 1676.5800639753636,
+"lim": 1834.6161095609207,
+"motion": [
+3.5347808424902,
+35.98698701031605
+],
+"other": {
+"nights_total": 21,
+"nights_S_under_1deg": 21,
+"inside": 1,
+"farther_than_10_limits": 15,
+"median_offset_deg": 8.25744140625
+},
+"their_orbit_misses_ours_arcsec": [
+428658.79019556945,
+462658.35254822724
+],
+"left_out": 1,
+"n_used": 91,
+"rms_alone": 0.28248017962579874,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+428658.8910174876,
+462658.47065957985
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 900741.4634226173,
+"p_ours": 0.0,
+"max_ours": 623.523309754685,
+"rms_theirs": 214.1577134107879,
+"chi2_all": 1634557.8828360117,
+"el": {
+"a": 52.987,
+"e": 0.37,
+"i": 16.901,
+"node": 303.939,
+"q": 33.381,
+"r": 35.055
+}
+},
+"near_night_rms_alone": 0.13823441427878488,
+"joint_shared_0.0": {
+"conv": true,
+"chi2_ours": 42593319358.955124,
+"p_ours": 0.0,
+"max_ours": 118668.11481885704,
+"rms_theirs": 85038.33435710131,
+"chi2_all": 2674865984282.7324,
+"el": {
+"a": -0.108,
+"e": 4284.94,
+"i": 18.59,
+"node": 285.919,
+"q": 464.64,
+"r": 514.698
+}
+},
+"joint_shared_0.1": {
+"conv": true,
+"chi2_ours": 110946134688.68266,
+"p_ours": 0.0,
+"max_ours": 188160.6635444131,
+"rms_theirs": 81281.78275281134,
+"chi2_all": 2515795202209.6626,
+"el": {
+"a": -0.007,
+"e": 177463.875,
+"i": 18.475,
+"node": 281.49,
+"q": 1316.404,
+"r": 1582.994
+}
+},
+"sec": 10.3
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K23S95G",
+"tracklet_jd": 2460261.811702,
+"sep": 984.7337823590323,
+"lim": 1070.941325682387,
+"motion": [
+3.5724128789836094,
+35.53410111529157
+],
+"other": {
+"nights_total": 6,
+"nights_S_under_1deg": 6,
+"inside": 1,
+"farther_than_10_limits": 5,
+"median_offset_deg": 8.629330783420139
+},
+"their_orbit_misses_ours_arcsec": [
+388165.1610232066,
+447723.28741166124
+],
+"n_used": 18,
+"rms_alone": 0.2457403359437325,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+388164.7143469797,
+447722.5370348294
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 2364637.18222307,
+"p_ours": 0.0,
+"max_ours": 938.1288308528278,
+"rms_theirs": 471.7934426557801,
+"chi2_all": 5926062.022750956,
+"el": {
+"a": 46.66,
+"e": 0.252,
+"i": 16.909,
+"node": 303.536,
+"q": 34.886,
+"r": 34.922
+}
+},
+"near_night_rms_alone": 0.11327120821430367,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K23U08Z",
+"tracklet_jd": 2460239.779968,
+"sep": 1009.1748333554464,
+"lim": 1092.2693221560164,
+"motion": [
+3.173866862249852,
+349.7552860589935
+],
+"other": {
+"nights_total": 4,
+"nights_S_under_1deg": 4,
+"inside": 1,
+"farther_than_10_limits": 2,
+"median_offset_deg": 0.29590040418836805
+},
+"their_orbit_misses_ours_arcsec": [
+190859.7903429349,
+438883.5092626819
+],
+"n_used": 19,
+"rms_alone": 0.2845993721084048,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+190859.1317188385,
+438883.62169383344
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 876045.6249878115,
+"p_ours": 0.0,
+"max_ours": 571.7570656813435,
+"rms_theirs": 377.07672365776745,
+"chi2_all": 2582287.8912815275,
+"el": {
+"a": 63.748,
+"e": 0.462,
+"i": 16.87,
+"node": 305.606,
+"q": 34.326,
+"r": 35.925
+}
+},
+"near_night_rms_alone": 0.14325829755633132,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J83P01L",
+"tracklet_jd": 2445553.43671,
+"sep": 15157.419213959349,
+"lim": 16405.37370573804,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 4.210360243055556
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J87S18C",
+"tracklet_jd": 2447055.31252,
+"sep": 13012.824080355764,
+"lim": 13750.891862327288,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 3.6146921115451387
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "J83R05P",
+"tracklet_jd": 2445579.3781,
+"sep": 15834.894556119203,
+"lim": 16556.585561508793,
+"motion": null,
+"other": {
+"nights_total": 1,
+"nights_S_under_1deg": 1,
+"inside": 1,
+"farther_than_10_limits": 0,
+"median_offset_deg": 4.398553059895833
+},
+"note": "no orbit in the orbit file"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K13R96D",
+"tracklet_jd": 2451878.71411,
+"sep": 5059.835184573294,
+"lim": 5275.029077810859,
+"motion": [
+1.4802214392607675,
+26.484447871803344
+],
+"other": {
+"nights_total": 21,
+"nights_S_under_1deg": 21,
+"inside": 1,
+"farther_than_10_limits": 20,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+204041.8789576836,
+275844.11346878874
+],
+"left_out": 3,
+"n_used": 75,
+"rms_alone": 0.1996609789097744,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+204041.84931526886,
+275844.0863505096
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 41930204.280019894,
+"p_ours": 0.0,
+"max_ours": 4899.869772213272,
+"rms_theirs": 1549.818477226525,
+"chi2_all": 61145702.77884186,
+"el": {
+"a": 256.89,
+"e": 0.843,
+"i": 16.836,
+"node": 310.898,
+"q": 40.365,
+"r": 40.446
+}
+},
+"near_night_rms_alone": 3.5286168806578423e-16,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K16P67U",
+"tracklet_jd": 2459872.773516,
+"sep": 756.6098917295046,
+"lim": 780.9276998684932,
+"motion": [
+3.1789797363657786,
+24.497665359616093
+],
+"other": {
+"nights_total": 23,
+"nights_S_under_1deg": 23,
+"inside": 1,
+"farther_than_10_limits": 22,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+305478.28589029197,
+457959.6201528504
+],
+"left_out": 4,
+"n_used": 81,
+"rms_alone": 0.3140490315541257,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+305478.25688580854,
+457959.61197015643
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 914173.0349578578,
+"p_ours": 0.0,
+"max_ours": 545.0477455250959,
+"rms_theirs": 349.46087386092313,
+"chi2_all": 2868139.4727120986,
+"el": {
+"a": 56.706,
+"e": 0.365,
+"i": 16.869,
+"node": 305.699,
+"q": 36.019,
+"r": 36.05
+}
+},
+"near_night_rms_alone": 0.14126805631417347,
+"joint_shared_0.0": {
+"conv": true,
+"chi2_ours": 960348372780.9501,
+"p_ours": 0.0,
+"max_ours": 869000.6695761759,
+"rms_theirs": 230590.21783220128,
+"chi2_all": 18188027306189.215,
+"el": {
+"a": -0.008,
+"e": 127674.921,
+"i": 17.782,
+"node": 286.676,
+"q": 971.003,
+"r": 972.957
+}
+},
+"joint_shared_0.1": {
+"conv": false,
+"chi2_ours": 5144736320369.261,
+"p_ours": 0.0,
+"max_ours": 2155274.707595492,
+"rms_theirs": 148676.47604848506,
+"chi2_all": 12306657348152.686,
+"el": {
+"a": 3.115,
+"e": 0.593,
+"i": 18.248,
+"node": 242.744,
+"q": 1.268,
+"r": 1.638
+}
+},
+"sec": 11.4
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K05T71M",
+"tracklet_jd": 2460580.841922,
+"sep": 1425.1809584033958,
+"lim": 1456.6326655485707,
+"motion": [
+2.0822019655143387,
+30.509959910854608
+],
+"other": {
+"nights_total": 24,
+"nights_S_under_1deg": 24,
+"inside": 1,
+"farther_than_10_limits": 20,
+"median_offset_deg": 100.0
+},
+"their_orbit_misses_ours_arcsec": [
+356568.46910359524,
+447405.2491210023
+],
+"left_out": 10,
+"n_used": 81,
+"rms_alone": 0.2596519427369174,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+356568.415885463,
+447405.18591744726
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 213408.27449518917,
+"p_ours": 0.0,
+"max_ours": 289.4646662577905,
+"rms_theirs": 119.26895334198345,
+"chi2_all": 441009.6061958648,
+"el": {
+"a": 61.99,
+"e": 0.453,
+"i": 16.876,
+"node": 305.185,
+"q": 33.887,
+"r": 35.721
+}
+},
+"near_night_rms_alone": 0.5840851659702677,
+"joint_note": "joint fit of the full set not run"
+},
+{
+"obj": "A11",
+"list": "unn",
+"name": "K09WA6H",
+"tracklet_jd": 2455163.57141,
+"sep": 1168.922010251569,
+"lim": 1177.645277334118,
+"motion": [
+2.4543987687588085,
+518.553044109506
+],
+"other": {
+"nights_total": 14,
+"nights_S_under_1deg": 14,
+"inside": 1,
+"farther_than_10_limits": 12,
+"median_offset_deg": 20.353843315972224
+},
+"their_orbit_misses_ours_arcsec": [
+414798.1834234846,
+469345.690414968
+],
+"left_out": 3,
+"n_used": 70,
+"rms_alone": 0.7218531470296543,
+"alone_conv": true,
+"their_fit_misses_ours_arcsec": [
+414798.2122259297,
+469345.76324162196
+],
+"near_night": {
+"conv": true,
+"chi2_ours": 114327.69595648504,
+"p_ours": 0.0,
+"max_ours": 283.269209947433,
+"rms_theirs": 124.45191691982286,
+"chi2_all": 300187.0514567069,
+"el": {
+"a": 50.337,
+"e": 0.296,
+"i": 16.888,
+"node": 304.593,
+"q": 35.455,
+"r": 35.46
+}
+},
+"near_night_rms_alone": 0.14203778312775742,
+"joint_note": "joint fit of the full set not run"
+}
+]

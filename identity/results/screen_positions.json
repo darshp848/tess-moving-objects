@@ -14,36 +14,36 @@
   "lists": {
    "itf": {
     "kept": 0,
-    "per_copy": 0.005,
-    "copies": 200,
+    "per_copy": 0.0,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "cmt": {
     "kept": 0,
-    "per_copy": 0.02,
-    "copies": 200,
+    "per_copy": 0.04,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
-    "per_copy": 0.03,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
@@ -93,35 +93,35 @@
    "itf": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "cmt": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
-    "per_copy": 0.0,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
@@ -170,36 +170,36 @@
   "lists": {
    "itf": {
     "kept": 0,
-    "per_copy": 0.01,
-    "copies": 200,
+    "per_copy": 0.0,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "cmt": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
-    "per_copy": 0.035,
-    "copies": 200,
+    "per_copy": 0.05,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
@@ -249,35 +249,35 @@
    "itf": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "cmt": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
-    "per_copy": 0.005,
-    "copies": 200,
+    "per_copy": 0.0,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
@@ -326,8 +326,8 @@
   "lists": {
    "itf": {
     "kept": 8,
-    "per_copy": 7.785,
-    "copies": 200,
+    "per_copy": 5.9,
+    "copies": 100,
     "names": [
      "7VA72C4",
      "C1CLZ05",
@@ -342,8 +342,8 @@
    },
    "cmt": {
     "kept": 1,
-    "per_copy": 1.235,
-    "copies": 200,
+    "per_copy": 1.71,
+    "copies": 100,
     "names": [
      "CJ52H010"
     ],
@@ -352,21 +352,21 @@
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 10,
-    "per_copy": 14.26,
-    "copies": 200,
+    "per_copy": 13.82,
+    "copies": 100,
     "names": [
      "K00Sb3W",
      "K13B19D",
@@ -425,36 +425,36 @@
   "lists": {
    "itf": {
     "kept": 0,
-    "per_copy": 0.025,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "cmt": {
     "kept": 0,
-    "per_copy": 0.005,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
-    "per_copy": 0.065,
-    "copies": 200,
+    "per_copy": 0.06,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": [
      {
@@ -523,36 +523,36 @@
   "lists": {
    "itf": {
     "kept": 0,
-    "per_copy": 0.0,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "cmt": {
     "kept": 0,
-    "per_copy": 0.015,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
     "per_copy": 0.01,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
@@ -601,36 +601,36 @@
   "lists": {
    "itf": {
     "kept": 0,
-    "per_copy": 0.015,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "cmt": {
     "kept": 0,
-    "per_copy": 0.095,
-    "copies": 200,
+    "per_copy": 0.03,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
-    "per_copy": 0.095,
-    "copies": 200,
+    "per_copy": 0.09,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
@@ -679,8 +679,8 @@
   "lists": {
    "itf": {
     "kept": 7,
-    "per_copy": 8.48,
-    "copies": 200,
+    "per_copy": 8.53,
+    "copies": 100,
     "names": [
      "8T082EF",
      "C0MK5F5",
@@ -694,8 +694,8 @@
    },
    "cmt": {
     "kept": 117,
-    "per_copy": 111.05,
-    "copies": 200,
+    "per_copy": 107.77,
+    "copies": 100,
     "names": [
      "0001PJ82U010",
      "0027P",
@@ -711,22 +711,22 @@
    },
    "sift": {
     "kept": 0,
-    "per_copy": 0.01,
-    "copies": 200,
+    "per_copy": 0.04,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 58,
-    "per_copy": 50.295,
-    "copies": 200,
+    "per_copy": 51.01,
+    "copies": 100,
     "names": [
      "J82Q02L",
      "J83P01L",
@@ -818,8 +818,8 @@
   "lists": {
    "itf": {
     "kept": 0,
-    "per_copy": 0.005,
-    "copies": 200,
+    "per_copy": 0.0,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": [
      {
@@ -845,29 +845,29 @@
    },
    "cmt": {
     "kept": 0,
-    "per_copy": 0.0,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "sift": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "giorgi": {
     "kept": 0,
     "per_copy": 0.0,
-    "copies": 200,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": []
    },
    "unn": {
     "kept": 0,
-    "per_copy": 0.03,
-    "copies": 200,
+    "per_copy": 0.01,
+    "copies": 100,
     "names": [],
     "close_but_other_motion": [
      {

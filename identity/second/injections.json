@@ -1,0 +1,82 @@
+{
+"A19": {
+"n": 8,
+"found_own": 8,
+"own_max_arcsec": 0.08223578100436842,
+"shifted": 16,
+"shifted_in_store": 16,
+"shifted_found": 16.0
+},
+"A24": {
+"n": 28,
+"found_own": 28,
+"own_max_arcsec": 0.1452761856422204,
+"shifted": 56,
+"shifted_in_store": 56,
+"shifted_found": 56.0
+},
+"A27": {
+"n": 17,
+"found_own": 17,
+"own_max_arcsec": 0.10557578716055357,
+"shifted": 34,
+"shifted_in_store": 34,
+"shifted_found": 34.0
+},
+"A32": {
+"n": 14,
+"found_own": 14,
+"own_max_arcsec": 0.10895055725862851,
+"shifted": 28,
+"shifted_in_store": 28,
+"shifted_found": 28.0
+},
+"A14": {
+"n": 21,
+"found_own": 21,
+"own_max_arcsec": 0.08562938461997487,
+"shifted": 42,
+"shifted_in_store": 42,
+"shifted_found": 42.0
+},
+"A2": {
+"n": 15,
+"found_own": 15,
+"own_max_arcsec": 0.1836720890801639,
+"shifted": 30,
+"shifted_in_store": 30,
+"shifted_found": 30.0
+},
+"A5": {
+"n": 13,
+"found_own": 13,
+"own_max_arcsec": 0.2392343675883991,
+"shifted": 26,
+"shifted_in_store": 26,
+"shifted_found": 26.0
+},
+"A13": {
+"n": 10,
+"found_own": 10,
+"own_max_arcsec": 0.13883969682978334,
+"shifted": 20,
+"shifted_in_store": 20,
+"shifted_found": 20.0
+},
+"A11": {
+"n": 7,
+"found_own": 7,
+"own_max_arcsec": 0.14939424503036916,
+"shifted": 14,
+"shifted_in_store": 14,
+"shifted_found": 14.0
+},
+"A1": {
+"n": 11,
+"found_own": 11,
+"own_max_arcsec": 0.1746315763404836,
+"shifted": 22,
+"shifted_in_store": 22,
+"shifted_found": 22.0
+}
+}

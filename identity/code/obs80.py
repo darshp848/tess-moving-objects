@@ -31,8 +31,8 @@ def parse(b, end, jd, ra, de, mg, key, stn, sat, n):
         if t == 88 or t == 120 or t == 86 or t == 82: bad += 1; s = e + 1; continue          # X, x replaced; V roving, R radar
         y, g1 = num(b, s + 15, s + 19); m, g2 = num(b, s + 20, s + 22); d, g3 = num(b, s + 23, s + 32); h, g4 = num(b, s + 32, s + 34); q, g5 = num(b, s + 45, s + 47)
         if not (g1 and g2 and g3 and g4 and g5) or m < 1 or m > 12 or y < 1800: bad += 1; s = e + 1; continue
-        jd[n] = jdn(int(y), int(m), int(d)) - .5 + (d - int(d)); ra[n] = 15 * (h + num(b, s + 35, s + 37)[0] / 60 + num(b, s + 38, s + 44)[0] / 3600)
-        v = q + num(b, s + 48, s + 50)[0] / 60 + num(b, s + 51, s + 56)[0] / 3600; de[n] = -v if b[s + 44] == 45 else v; mg[n] = num(b, s + 65, s + 70)[0]
+        jd[n] = jdn(int(y), int(m), int(d)) - .5 + (d - int(d)); ra[n] = 15 * (h + (num(b, s + 35, s + 44)[0] / 60 if b[s + 37] == 46 else num(b, s + 35, s + 37)[0] / 60 + num(b, s + 38, s + 44)[0] / 3600))
+        v = q + (num(b, s + 48, s + 56)[0] / 60 if b[s + 50] == 46 else num(b, s + 48, s + 50)[0] / 60 + num(b, s + 51, s + 56)[0] / 3600); de[n] = -v if b[s + 44] == 45 else v; mg[n] = num(b, s + 65, s + 70)[0]
         for k in range(12): key[n, k] = b[s + k]
         for k in range(3): stn[n, k] = b[s + 77 + k]
         sat[n] = np.nan; n += 1; s = e + 1
