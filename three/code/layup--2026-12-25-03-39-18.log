@@ -1,0 +1,3 @@
+2026-12-25 03:39:18,797 - layup.utilities.layup_configs - 29507 - DEBUG - Using default config parameters.
+2026-12-25 03:39:18,797 - layup.bootstrap_cmdline - 29507 - INFO - Checking cache for existing files.
+2026-12-25 03:40:21,305 - layup.bootstrap_cmdline - 29507 - INFO - Checking cache after attempting to download and create files.

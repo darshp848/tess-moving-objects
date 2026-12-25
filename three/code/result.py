@@ -1,0 +1,14 @@
+"""three/RESULT.md from three/code/head.md (text) and the tables."""
+import json, os; H = os.path.dirname(os.path.abspath(__file__)) + '/'; J = json.load(open(H + '../positions.json')); O = json.load(open(H + '../orbits.json'))['objects']; t = open(H + 'head.md').read(); T = []
+T += ['## Orbits', '', 'From the positions that two programs share, images alone. Heliocentric, ecliptic J2000. Errors are 1 sigma and formal.', '', '| | A33 | A34 | A35 |', '|---|---|---|---|']; g = lambda f: [f(O[k]) for k in ('A33', 'A34', 'A35')]; row = lambda n, f: T.append('| ' + n + ' | ' + ' | '.join(g(f)) + ' |')
+row('Positions, nights', lambda o: f"{o['positions']}, {o['nights']}"); row('First, last', lambda o: o['first'][:10] + ', ' + o['last'][:10]); row('Epoch (JD TDB)', lambda o: str(o['epoch_jd_tdb']))
+for n, k, d in (('a (au)', 'a_au', 4), ('e', 'e', 5), ('i (deg)', 'i_deg', 4), ('q (au)', 'q_au', 4)): row(n, lambda o: f"{o['layup'][k]:.{d}f} +- {o['layup']['sigma'][k]:.1g}")
+for n, k in (('node (deg)', 'node_deg'), ('perihelion direction (deg)', 'peri_deg'), ('mean anomaly (deg)', 'M_deg')): row(n, lambda o: f"{o['layup'][k]:.4f}")
+row('distance from the Sun (au)', lambda o: f"{o['layup']['distance_from_sun_au']:.3f}"); row('chi-square, degrees of freedom, chance', lambda o: f"{o['layup']['chi2']:.1f}, {o['layup']['dof']}, {o['layup']['chance']:.3f}"); row('largest residual (sigma)', lambda o: f"{o['layup']['largest_residual_sigma']:.2f}"); row('rms per axis (arcsec)', lambda o: f"{o['layup']['rms_arcsec']:.3f}"); row('largest difference between two orbit programs (arcsec)', lambda o: str(o['largest_difference_of_places_arcsec'])); row('place on 1 February 2027', lambda o: f"{o['place_2027_02_01']['ra_deg']:.5f} {o['place_2027_02_01']['dec_deg']:+.5f}, {o['place_2027_02_01']['err_long_axis_arcsec']} arcsec")
+T += ['', '## Rules for a report (`tasks/mpc-final.md`)', '', '| Rule | A33 | A34 | A35 |', '|---|---|---|---|']
+for r in O['A33']['rules']: row(r, lambda o: {True: 'yes', False: '**no**'}.get(o['rules'][r], str(o['rules'][r])))
+T += ['', '## Positions', '', '"Second" is the second program minus the first, east and north, in arcsec. New ones of this session are marked.']
+for k in ('A33', 'A34', 'A35'):
+    T += ['', f'**{k}**', '', '| Middle, UTC | Telescope | Band | RA | Dec | Error | S/N | Mag | Second | Both agree | |', '|---|---|---|---|---|---|---|---|---|---|---|']
+    for p in J[k]['positions']: T.append(f"| {p['utc_mid'][:19].replace('T', ' ')} | {p['telescope']} | {p['band']} | {p['ra_deg']:.6f} | {p['dec_deg']:+.6f} | {max(p['rms_ra'], p['rms_dec']):.2f} | {p['sn']} | {p['mag']} | " + ('not measured' if p['code2_dra'] is None else f"{p['code2_dra']:+.2f}, {p['code2_ddec']:+.2f}") + f" | {'yes' if p['two_programs_agree'] else 'no'} | {'**new**' if p.get('session') else ''} |")
+open(H + '../RESULT.md', 'w').write(t.replace('<!--TABLES-->', '\n'.join(T)))

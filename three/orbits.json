@@ -1,0 +1,295 @@
+{
+ "note": "Made from single-image positions only (no TESS, no sums of images) that two programs measured separately, by AI programs. No astronomer has checked it. Nothing was sent to anyone. Errors are 1 sigma and formal.",
+ "objects": {
+  "A33": {
+   "rules": {
+    "both programs fit (chance at least 0.001, nothing over 3.5 sigma)": true,
+    "places of the programs within 0.1 arcsec at every time": true,
+    "splits.py raises no flag": true,
+    "every orbit within 3 sigma farther than 5 au at the positions": true,
+    "at least 5 positions, 4 nights, over a year or more": true,
+    "no known object or isolated tracklet matched": "check not finished"
+   },
+   "positions": 12,
+   "nights": 8,
+   "first": "2017-02-20T02:48:47.610Z",
+   "last": "2019-03-07T02:04:03.437Z",
+   "arc_years": 2.04,
+   "frame": "heliocentric, ecliptic J2000",
+   "epoch_jd_tdb": 2458508.5,
+   "splits": {
+    "a_au": 15.255221974277724,
+    "e": 0.5828706770756961,
+    "i_deg": 20.273832549047437,
+    "q_au": 6.363400413190428,
+    "distance_from_sun_au": 6.934826209921937,
+    "chi2": 36.15,
+    "dof": 18,
+    "chance": 0.006757227913980543,
+    "rms_arcsec": 0.1301,
+    "flags": [],
+    "ranges_3sigma": {
+     "r": [
+      6.934826209921937,
+      6.934733829777785,
+      6.934918592882711
+     ],
+     "a": [
+      15.255221974277724,
+      15.253767724825405,
+      15.256676548047063
+     ],
+     "e": [
+      0.5828706770756961,
+      0.5828326925389725,
+      0.5829086633027617
+     ],
+     "i": [
+      20.273832549047437,
+      20.27379404209311,
+      20.273871056154086
+     ],
+     "q": [
+      6.363400413190428,
+      6.363359815671319,
+      6.363441009545886
+     ]
+    },
+    "errors_raised_by": 1.42,
+    "weakly_tested_nights": [
+     "2017-02-20 W84"
+    ]
+   },
+   "layup": {
+    "program": "layup with ASSIST",
+    "start": "no start given",
+    "a_au": 15.255220188890359,
+    "e": 0.5828706269780709,
+    "i_deg": 20.273832565909142,
+    "node_deg": 229.7551216623509,
+    "peri_deg": 234.25480383421382,
+    "M_deg": 8.873817946360791,
+    "q_au": 6.363400432703313,
+    "distance_from_sun_au": 6.934826118808422,
+    "sigma": {
+     "a_au": 0.00029531990468667426,
+     "e": 7.712976111070861e-06,
+     "i_deg": 7.818897897980293e-06,
+     "q_au": 8.243257055865213e-06
+    },
+    "rms_arcsec": 0.13005160204785252,
+    "chi2": 36.122262191854695,
+    "dof": 18,
+    "chance": 0.006805824537182462,
+    "largest_residual_sigma": 3.1673190547129373
+   },
+   "largest_difference_of_places_arcsec": 0.0013,
+   "place_2027_02_01": {
+    "ra_deg": 231.4035874366695,
+    "dec_deg": -18.537831803534722,
+    "err_long_axis_arcsec": 2.47,
+    "other_program_differs_arcsec": 0.012
+   },
+   "barycentric_state_icrf": [
+    -5.218737598653413,
+    4.527711478110358,
+    -0.6517002375046528,
+    -0.006255840414774201,
+    -0.004521881423278594,
+    -0.0025380885342289675
+   ]
+  },
+  "A34": {
+   "rules": {
+    "both programs fit (chance at least 0.001, nothing over 3.5 sigma)": true,
+    "places of the programs within 0.1 arcsec at every time": true,
+    "splits.py raises no flag": true,
+    "every orbit within 3 sigma farther than 5 au at the positions": true,
+    "at least 5 positions, 4 nights, over a year or more": true,
+    "no known object or isolated tracklet matched": "check not finished"
+   },
+   "positions": 10,
+   "nights": 6,
+   "first": "2018-09-05T05:04:10.702Z",
+   "last": "2021-02-07T02:19:45.130Z",
+   "arc_years": 2.43,
+   "frame": "heliocentric, ecliptic J2000",
+   "epoch_jd_tdb": 2459244.5,
+   "splits": {
+    "a_au": 15.688504928437144,
+    "e": 0.6759577403116416,
+    "i_deg": 18.958008056739963,
+    "q_au": 5.083738588142723,
+    "distance_from_sun_au": 5.169670179761994,
+    "chi2": 22.91,
+    "dof": 14,
+    "chance": 0.06180865701138715,
+    "rms_arcsec": 0.0948,
+    "flags": [],
+    "ranges_3sigma": {
+     "r": [
+      5.169670179761994,
+      5.169106962592531,
+      5.170233534170226
+     ],
+     "a": [
+      15.688504928437144,
+      15.669155727692713,
+      15.70790638124669
+     ],
+     "e": [
+      0.6759577403116416,
+      0.675579469060518,
+      0.6763361506734632
+     ],
+     "i": [
+      18.958008056739963,
+      18.95789868997241,
+      18.958117419627886
+     ],
+     "q": [
+      5.083738588142723,
+      5.083306539975998,
+      5.084170662483586
+     ]
+    },
+    "errors_raised_by": 1.28,
+    "weakly_tested_nights": []
+   },
+   "layup": {
+    "program": "layup with ASSIST",
+    "start": "no start given",
+    "a_au": 15.688511179511163,
+    "e": 0.675957853732988,
+    "i_deg": 18.958008877966247,
+    "node_deg": 143.31774414861255,
+    "peri_deg": 269.9648731582478,
+    "M_deg": 2.378482481983191,
+    "q_au": 5.083738834342812,
+    "distance_from_sun_au": 5.169670400234875,
+    "sigma": {
+     "a_au": 0.004166624320697479,
+     "e": 8.136150318648443e-05,
+     "i_deg": 2.3519812147133147e-05,
+     "q_au": 9.291395755798384e-05
+    },
+    "rms_arcsec": 0.0948449923748084,
+    "chi2": 22.912735510228007,
+    "dof": 14,
+    "chance": 0.061704579378501954,
+    "largest_residual_sigma": 1.9747487443209721
+   },
+   "largest_difference_of_places_arcsec": 0.0007,
+   "place_2027_02_01": {
+    "ra_deg": 179.2861681075222,
+    "dec_deg": 11.066109184752548,
+    "err_long_axis_arcsec": 21.73,
+    "other_program_differs_arcsec": 0.035
+   },
+   "barycentric_state_icrf": [
+    1.6185035722315873,
+    4.89913380440695,
+    0.36872978211228546,
+    -0.008676257971450918,
+    0.0038984753040849133,
+    0.002281243416168178
+   ]
+  },
+  "A35": {
+   "rules": {
+    "both programs fit (chance at least 0.001, nothing over 3.5 sigma)": true,
+    "places of the programs within 0.1 arcsec at every time": true,
+    "splits.py raises no flag": true,
+    "every orbit within 3 sigma farther than 5 au at the positions": true,
+    "at least 5 positions, 4 nights, over a year or more": true,
+    "no known object or isolated tracklet matched": "check not finished"
+   },
+   "positions": 16,
+   "nights": 14,
+   "first": "2013-09-19T02:23:35.108Z",
+   "last": "2024-09-04T02:57:35.996Z",
+   "arc_years": 10.96,
+   "frame": "heliocentric, ecliptic J2000",
+   "epoch_jd_tdb": 2460128.5,
+   "splits": {
+    "a_au": 43.98693830408571,
+    "e": 0.37295147924327116,
+    "i_deg": 19.416521946951022,
+    "q_au": 27.581944596194447,
+    "distance_from_sun_au": 27.583317111303092,
+    "chi2": 29.47,
+    "dof": 26,
+    "chance": 0.2900494446135408,
+    "rms_arcsec": 0.0847,
+    "flags": [],
+    "ranges_3sigma": {
+     "r": [
+      27.583317111303092,
+      27.58291284627515,
+      27.58372138838886
+     ],
+     "a": [
+      43.98693830408571,
+      43.98166889172148,
+      43.99220913057266
+     ],
+     "e": [
+      0.37295147924327116,
+      0.37288537401856664,
+      0.37301758851836614
+     ],
+     "i": [
+      19.416521946951022,
+      19.41647561165769,
+      19.41656828248471
+     ],
+     "q": [
+      27.581944596194447,
+      27.581542022603212,
+      27.58234718102415
+     ]
+    },
+    "errors_raised_by": 1.06,
+    "weakly_tested_nights": []
+   },
+   "layup": {
+    "program": "layup with ASSIST",
+    "start": "no start given",
+    "a_au": 43.98693799492459,
+    "e": 0.37295147542127594,
+    "i_deg": 19.4165219350713,
+    "node_deg": 91.46860404010667,
+    "peri_deg": 248.94281777363287,
+    "M_deg": 0.46474956901694514,
+    "q_au": 27.581944570453278,
+    "distance_from_sun_au": 27.583317082066184,
+    "sigma": {
+     "a_au": 0.0014928934617338806,
+     "e": 1.872653654023739e-05,
+     "i_deg": 1.3125668163374854e-05,
+     "q_au": 0.00011404065902467497
+    },
+    "rms_arcsec": 0.08467768704413388,
+    "chi2": 29.472394194158902,
+    "dof": 26,
+    "chance": 0.290042264643857,
+    "largest_residual_sigma": 2.868507764158184
+   },
+   "largest_difference_of_places_arcsec": 0.0002,
+   "place_2027_02_01": {
+    "ra_deg": 358.51344697935406,
+    "dec_deg": -21.02267555552443,
+    "err_long_axis_arcsec": 0.09,
+    "other_program_differs_arcsec": 0.001
+   },
+   "barycentric_state_icrf": [
+    24.67643100104209,
+    -4.634469511323532,
+    -11.402995905867568,
+    0.0011635212190429943,
+    0.0034997756662916686,
+    0.0010358560324293731
+   ]
+  }
+ }
+}

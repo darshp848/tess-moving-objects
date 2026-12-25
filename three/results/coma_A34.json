@@ -1,0 +1,42 @@
+{
+"object": "A34",
+"images": [
+{
+"image": "c4d_210131_015951",
+"band": "i",
+"sn": 11.9,
+"fwhm": 0.9,
+"stars": 70,
+"ring_source_sn": 2.3,
+"extra": -0.075,
+"error": 0.31,
+"sigma": -0.2,
+"use": true,
+"star_ring": 0.107,
+"ring_arcsec": [
+1.4,
+2.7
+]
+},
+{
+"image": "c4d_210207_012850",
+"band": "r",
+"sn": 10.7,
+"fwhm": 1.13,
+"stars": 81,
+"ring_source_sn": 3.1,
+"extra": -0.154,
+"error": 0.298,
+"sigma": -0.5,
+"use": true,
+"star_ring": 0.086,
+"ring_arcsec": [
+1.7,
+3.4
+]
+}
+],
+"extra": -0.11605860338337734,
+"error": 0.21483488551948476,
+"limit3": 0.6445046565584542
+}
