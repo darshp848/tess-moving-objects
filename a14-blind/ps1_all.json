@@ -1,0 +1,1272 @@
+[
+{
+"id": "z55429.5236",
+"mjd": 55429.5236,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.z.55429_52360.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55429.52421",
+"mjd": 55429.52421,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.z.55429_52421.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55429.5247",
+"mjd": 55429.5247,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.z.55429_52470.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55429.53517",
+"mjd": 55429.53517,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.z.55429_53517.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55429.5358",
+"mjd": 55429.5358,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.z.55429_53580.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55429.53628",
+"mjd": 55429.53628,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.z.55429_53628.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55430.51412",
+"mjd": 55430.51412,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.y.55430_51412.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55430.51476",
+"mjd": 55430.51476,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.y.55430_51476.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55430.51578",
+"mjd": 55430.51578,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.y.55430_51578.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55430.52531",
+"mjd": 55430.52531,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.y.55430_52531.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55430.52594",
+"mjd": 55430.52594,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1773/028/rings.v3.skycell.1773.028.wrp.y.55430_52594.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55479.53803",
+"mjd": 55479.53803,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.g.55479_53803.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55479.5390695",
+"mjd": 55479.5390695,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.g.55479_53907.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55479.54963",
+"mjd": 55479.54963,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.g.55479_54963.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55479.55034",
+"mjd": 55479.55034,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.g.55479_55034.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55481.5605",
+"mjd": 55481.5605,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.r.55481_56050.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55481.56111",
+"mjd": 55481.56111,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.r.55481_56111.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55481.57146",
+"mjd": 55481.57146,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.r.55481_57146.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55481.57207",
+"mjd": 55481.57207,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.r.55481_57207.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i55483.55443",
+"mjd": 55483.55443,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.i.55483_55443.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i55483.5554885",
+"mjd": 55483.5554885,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.i.55483_55549.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i55483.5659",
+"mjd": 55483.5659,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.i.55483_56590.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i55483.56657",
+"mjd": 55483.56657,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1772/021/rings.v3.skycell.1772.021.wrp.i.55483_56657.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55508.2881",
+"mjd": 55508.2881,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1772/024/rings.v3.skycell.1772.024.wrp.g.55508_28810.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55508.29946",
+"mjd": 55508.29946,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1772/024/rings.v3.skycell.1772.024.wrp.g.55508_29946.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55508.30201",
+"mjd": 55508.30201,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1772/024/rings.v3.skycell.1772.024.wrp.g.55508_30201.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55515.487",
+"mjd": 55515.487,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1772/025/rings.v3.skycell.1772.025.wrp.r.55515_48700.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55515.49896",
+"mjd": 55515.49896,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1772/025/rings.v3.skycell.1772.025.wrp.r.55515_49896.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i55530.28561",
+"mjd": 55530.28561,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1772/016/rings.v3.skycell.1772.016.wrp.i.55530_28561.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55568.33688",
+"mjd": 55568.33688,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.y.55568_33688.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55568.34787",
+"mjd": 55568.34787,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.y.55568_34787.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55578.23579",
+"mjd": 55578.23579,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.z.55578_23579.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55579.29679",
+"mjd": 55579.29679,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.z.55579_29679.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55583.29034",
+"mjd": 55583.29034,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.y.55583_29034.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55583.30148",
+"mjd": 55583.30148,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.y.55583_30148.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55583.3075",
+"mjd": 55583.3075,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1772/018/rings.v3.skycell.1772.018.wrp.z.55583_30750.fits",
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.z.55583_30750.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55583.31918",
+"mjd": 55583.31918,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1772/018/rings.v3.skycell.1772.018.wrp.z.55583_31918.fits",
+"/rings.v3.skycell/1772/019/rings.v3.skycell.1772.019.wrp.z.55583_31918.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55843.39288",
+"mjd": 55843.39288,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1857/022/rings.v3.skycell.1857.022.wrp.z.55843_39288.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55843.39831",
+"mjd": 55843.39831,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1857/022/rings.v3.skycell.1857.022.wrp.z.55843_39831.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i55880.33881",
+"mjd": 55880.33881,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1857/026/rings.v3.skycell.1857.026.wrp.i.55880_33881.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55881.3016",
+"mjd": 55881.3016,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1857/026/rings.v3.skycell.1857.026.wrp.g.55881_30160.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g55881.31307",
+"mjd": 55881.31307,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1857/026/rings.v3.skycell.1857.026.wrp.g.55881_31307.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55890.27601",
+"mjd": 55890.27601,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1857/017/rings.v3.skycell.1857.017.wrp.r.55890_27601.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r55890.28727",
+"mjd": 55890.28727,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1857/017/rings.v3.skycell.1857.017.wrp.r.55890_28727.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55935.19706",
+"mjd": 55935.19706,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1856/000/rings.v3.skycell.1856.000.wrp.y.55935_19706.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55935.21005",
+"mjd": 55935.21005,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1856/000/rings.v3.skycell.1856.000.wrp.y.55935_21005.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55961.22141",
+"mjd": 55961.22141,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1856/000/rings.v3.skycell.1856.000.wrp.z.55961_22141.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z55961.23521",
+"mjd": 55961.23521,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1856/000/rings.v3.skycell.1856.000.wrp.z.55961_23521.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55966.22046",
+"mjd": 55966.22046,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1856/000/rings.v3.skycell.1856.000.wrp.y.55966_22046.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y55966.22109",
+"mjd": 55966.22109,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1856/000/rings.v3.skycell.1856.000.wrp.y.55966_22109.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56147.61219",
+"mjd": 56147.61219,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1940/002/rings.v3.skycell.1940.002.wrp.z.56147_61219.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56147.61316",
+"mjd": 56147.61316,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1940/002/rings.v3.skycell.1940.002.wrp.z.56147_61316.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56147.61926",
+"mjd": 56147.61926,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1940/002/rings.v3.skycell.1940.002.wrp.z.56147_61926.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56147.62334",
+"mjd": 56147.62334,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1940/002/rings.v3.skycell.1940.002.wrp.z.56147_62334.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56147.62431",
+"mjd": 56147.62431,
+"band": "z",
+"files": [
+"/rings.v3.skycell/1940/002/rings.v3.skycell.1940.002.wrp.z.56147_62431.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56172.53737",
+"mjd": 56172.53737,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1940/012/rings.v3.skycell.1940.012.wrp.y.56172_53737.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56172.54149",
+"mjd": 56172.54149,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1940/011/rings.v3.skycell.1940.011.wrp.y.56172_54149.fits",
+"/rings.v3.skycell/1940/012/rings.v3.skycell.1940.012.wrp.y.56172_54149.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56172.54247",
+"mjd": 56172.54247,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1940/011/rings.v3.skycell.1940.011.wrp.y.56172_54247.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56172.54838",
+"mjd": 56172.54838,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1940/012/rings.v3.skycell.1940.012.wrp.y.56172_54838.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56172.55248",
+"mjd": 56172.55248,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1940/011/rings.v3.skycell.1940.011.wrp.y.56172_55248.fits",
+"/rings.v3.skycell/1940/012/rings.v3.skycell.1940.012.wrp.y.56172_55248.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56172.55345",
+"mjd": 56172.55345,
+"band": "y",
+"files": [
+"/rings.v3.skycell/1940/011/rings.v3.skycell.1940.011.wrp.y.56172_55345.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56224.53671",
+"mjd": 56224.53671,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/025/rings.v3.skycell.1940.025.wrp.i.56224_53671.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56224.53737",
+"mjd": 56224.53737,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/025/rings.v3.skycell.1940.025.wrp.i.56224_53737.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56224.55109",
+"mjd": 56224.55109,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/025/rings.v3.skycell.1940.025.wrp.i.56224_55109.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56227.41321",
+"mjd": 56227.41321,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/026/rings.v3.skycell.1940.026.wrp.i.56227_41321.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56234.561",
+"mjd": 56234.561,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/026/rings.v3.skycell.1940.026.wrp.i.56234_56100.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56234.56168",
+"mjd": 56234.56168,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/026/rings.v3.skycell.1940.026.wrp.i.56234_56168.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56234.57293",
+"mjd": 56234.57293,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/026/rings.v3.skycell.1940.026.wrp.i.56234_57293.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56234.57359",
+"mjd": 56234.57359,
+"band": "i",
+"files": [
+"/rings.v3.skycell/1940/026/rings.v3.skycell.1940.026.wrp.i.56234_57359.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g56240.37236",
+"mjd": 56240.37236,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1940/027/rings.v3.skycell.1940.027.wrp.g.56240_37236.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g56240.38534",
+"mjd": 56240.38534,
+"band": "g",
+"files": [
+"/rings.v3.skycell/1940/027/rings.v3.skycell.1940.027.wrp.g.56240_38534.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56261.23862",
+"mjd": 56261.23862,
+"band": "r",
+"files": [
+"/rings.v3.skycell/1939/010/rings.v3.skycell.1939.010.wrp.r.56261_23862.fits",
+"/rings.v3.skycell/1940/029/rings.v3.skycell.1940.029.wrp.r.56261_23862.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56527.5672",
+"mjd": 56527.5672,
+"band": "z",
+"files": [
+"/rings.v3.skycell/2020/003/rings.v3.skycell.2020.003.wrp.z.56527_56720.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56570.63084",
+"mjd": 56570.63084,
+"band": "z",
+"files": [
+"/rings.v3.skycell/2020/024/rings.v3.skycell.2020.024.wrp.z.56570_63084.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "z56589.57729",
+"mjd": 56589.57729,
+"band": "z",
+"files": [
+"/rings.v3.skycell/2020/026/rings.v3.skycell.2020.026.wrp.z.56589_57729.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56589.59043",
+"mjd": 56589.59043,
+"band": "y",
+"files": [
+"/rings.v3.skycell/2020/026/rings.v3.skycell.2020.026.wrp.y.56589_59043.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56589.60343",
+"mjd": 56589.60343,
+"band": "y",
+"files": [
+"/rings.v3.skycell/2020/026/rings.v3.skycell.2020.026.wrp.y.56589_60343.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56621.30487",
+"mjd": 56621.30487,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.r.56621_30487.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56621.31634",
+"mjd": 56621.31634,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.r.56621_31634.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g56621.32844",
+"mjd": 56621.32844,
+"band": "g",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.g.56621_32844.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g56621.34059",
+"mjd": 56621.34059,
+"band": "g",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.g.56621_34059.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g56625.311",
+"mjd": 56625.311,
+"band": "g",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.g.56625_31100.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "g56625.3233",
+"mjd": 56625.3233,
+"band": "g",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.g.56625_32330.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56625.33502",
+"mjd": 56625.33502,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.r.56625_33502.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56625.34659",
+"mjd": 56625.34659,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2019/020/rings.v3.skycell.2019.020.wrp.r.56625_34659.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56635.31447",
+"mjd": 56635.31447,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2019/021/rings.v3.skycell.2019.021.wrp.i.56635_31447.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56635.32751",
+"mjd": 56635.32751,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2019/021/rings.v3.skycell.2019.021.wrp.i.56635_32751.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56704.23583",
+"mjd": 56704.23583,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2019/004/rings.v3.skycell.2019.004.wrp.i.56704_23583.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56704.24753",
+"mjd": 56704.24753,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2019/004/rings.v3.skycell.2019.004.wrp.i.56704_24753.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56704.25926",
+"mjd": 56704.25926,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2019/004/rings.v3.skycell.2019.004.wrp.i.56704_25926.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56713.26315",
+"mjd": 56713.26315,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2019/003/rings.v3.skycell.2019.003.wrp.r.56713_26315.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56883.63428",
+"mjd": 56883.63428,
+"band": "y",
+"files": [
+"/rings.v3.skycell/2022/089/rings.v3.skycell.2022.089.wrp.y.56883_63428.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "y56937.6408",
+"mjd": 56937.6408,
+"band": "y",
+"files": [
+"/rings.v3.skycell/2097/016/rings.v3.skycell.2097.016.wrp.y.56937_64080.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56938.47781",
+"mjd": 56938.47781,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2097/016/rings.v3.skycell.2097.016.wrp.i.56938_47781.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56938.49014",
+"mjd": 56938.49014,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2097/016/rings.v3.skycell.2097.016.wrp.i.56938_49014.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56938.50248",
+"mjd": 56938.50248,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2097/016/rings.v3.skycell.2097.016.wrp.i.56938_50248.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56938.5152536",
+"mjd": 56938.5152536,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2097/016/rings.v3.skycell.2097.016.wrp.i.56938_51525.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56965.38091",
+"mjd": 56965.38091,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2097/029/rings.v3.skycell.2097.029.wrp.i.56965_38091.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56965.40659",
+"mjd": 56965.40659,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2097/029/rings.v3.skycell.2097.029.wrp.i.56965_40659.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56965.41929",
+"mjd": 56965.41929,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2097/029/rings.v3.skycell.2097.029.wrp.i.56965_41929.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56993.32529",
+"mjd": 56993.32529,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2096/022/rings.v3.skycell.2096.022.wrp.i.56993_32529.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56993.33738",
+"mjd": 56993.33738,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2096/022/rings.v3.skycell.2096.022.wrp.i.56993_33738.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56993.3495",
+"mjd": 56993.3495,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2096/022/rings.v3.skycell.2096.022.wrp.i.56993_34950.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i56993.36162",
+"mjd": 56993.36162,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2096/022/rings.v3.skycell.2096.022.wrp.i.56993_36162.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.26744",
+"mjd": 56999.26744,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_26744.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.2701",
+"mjd": 56999.2701,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_27010.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.27876",
+"mjd": 56999.27876,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_27876.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.28142",
+"mjd": 56999.28142,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_28142.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.29024",
+"mjd": 56999.29024,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_29024.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.29288",
+"mjd": 56999.29288,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_29288.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.30175",
+"mjd": 56999.30175,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_30175.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "r56999.30439",
+"mjd": 56999.30439,
+"band": "r",
+"files": [
+"/rings.v3.skycell/2096/023/rings.v3.skycell.2096.023.wrp.r.56999_30439.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i57046.29006",
+"mjd": 57046.29006,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2096/006/rings.v3.skycell.2096.006.wrp.i.57046_29006.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i57046.3015",
+"mjd": 57046.3015,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2096/006/rings.v3.skycell.2096.006.wrp.i.57046_30150.fits"
+],
+"badflag": [
+"0"
+]
+},
+{
+"id": "i57046.31296",
+"mjd": 57046.31296,
+"band": "i",
+"files": [
+"/rings.v3.skycell/2096/006/rings.v3.skycell.2096.006.wrp.i.57046_31296.fits"
+],
+"badflag": [
+"0"
+]
+}
+]
