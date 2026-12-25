@@ -111,3 +111,15 @@ Rule and places were on `origin/survey-p` before an image was opened: `P4r3/plac
 
 ## P5, same time
 **No round 2.** Its only spot (30 October 2024, S/N 5.4) is not supported: on the orbit through it three deeper nights should show S/N 6 to 7 and give about 2. So there is no start that keeps the rules. P5 stays open, with weak support from the sum (2 of 300). The next test is a second TESS sector (S42 2-2).
+
+## Fast leftovers and false ones, 25 December 2026, 04:30 UTC
+No ground image was opened for any of these. Halves are z in the first and second half of the sector.
+
+| Name | Field, range | z | x, y | px/day | Halves | State | Reason |
+|---|---|---|---|---|---|---|---|
+| P6 | S83 1-4 fast | 7.98 | 358, 552 | 11.0 | 5.8, 5.8 | **open, first for round 1** | Small point beside a dark band; all eight parts positive (1.9 to 3.8); odd and even bins alike. No asteroid light. Two reverse leads with one-day arcs fit badly (chi-square 23 and 31) |
+| P7 | S43 1-1 fast | 8.35 | 427, 1231 | 15.1 | 5.6, 7.4 | open, last group (over 14 px/day) | Not false by the rules, but doubtful: a dark hole of a star lies beside it in two parts, and two other parts show a broad streak, not a point |
+| P8 | S44 1-4 fast | 8.08 | 1380, 307 | 16.0 | 5.2, 5.7 | open, last group (over 14 px/day) | Not false by the rules, but doubtful: streaks along the motion and dark star holes in several parts; one bin near S/N 8 at the start |
+| - | S43 1-1 slow | 7.8 | 793, 256 | 5.6 | 7.4, 1.9 | **false** | Rule (a): second half 1.9. The signal stops after one third of the sector, in a bright patch |
+| - | S43 2-3 slow | 7.8 | 1994, 868 | 2.1 | 6.2, 4.6 | **false** | Rule (b): broad residue along the chip edge, no point; a reversed peak lies beside it |
+| - | S43 2-3 slow | 7.6 | 1996, 825 | 2.4 | 5.3, 5.2 | **false** | Rule (b): same edge residue; odd bins 3.3, even bins 9.3 |
