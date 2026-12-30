@@ -1,11 +1,13 @@
-# Draft paper: twelve candidate outer solar system objects
+# From Faint Tracks in TESS Images to Twelve Candidate Orbits in the Outer Solar System
 
 **This is a draft. No astronomer has reviewed it, and it has not been submitted to arXiv or to a journal.** AI models did the research and wrote the text and the figures. The person named as author directed the work, is not an astronomer, and has not checked the results independently. The paper gives no affiliation, and a contact address is still missing.
 
-Read it here: [`TESS_candidates_paper_draft.pdf`](TESS_candidates_paper_draft.pdf) (15 pages, 25 December 2026). For the newest state of each object, and for objects that are not in the paper, see [`FINDINGS.md`](../FINDINGS.md).
+[Read the revised paper](TESS_candidates_paper_draft.pdf) · [Original PDF from 25 December 2026](https://github.com/darshp848/tess-moving-objects/blob/f82546652fceb622ceab2c713d0f56de799c242c/paper/TESS_candidates_paper_draft.pdf) · [Original LaTeX source](https://github.com/darshp848/tess-moving-objects/blob/f82546652fceb622ceab2c713d0f56de799c242c/paper/main.tex)
+
+The revision follows A1 (TMO0003) from a faint satellite signal to an orbit fitted from eight nights of ground observations. It explains the search thresholds, the checks on missing nights and the evidence still needed to establish a discovery. The data, fitted orbits and figures are unchanged. The paper describes the 25 December 2026 data set. See [the project findings](../FINDINGS.md) for additional observations and other candidates.
 
 ## How it was checked
-Three AI sessions read it: one compared the numbers with the records, one checked the references, one read it as a critical reviewer of the science (the notes of that one are not in this folder). Their points were worked in. AI sessions can share the same blind spots, so this is not a peer review.
+Three AI sessions reviewed an earlier draft. They checked the numbers, references and scientific reasoning. The notes from the scientific review are absent from this folder. The editorial revision uses the same measurements. Independent expert review is still needed.
 
 - `data/review_numbers.md`: the check of the numbers, made on an earlier version, with the errors it found
 - `data/refs_notes.md`: where each reference was looked up
